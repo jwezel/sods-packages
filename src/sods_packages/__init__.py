@@ -245,6 +245,23 @@ from sods_packages.imported.nix_algolia_cli import nix_algolia_cli
 from sods_packages.imported.nix_ali import nix_ali
 from sods_packages.imported.nix_aliae import nix_aliae
 from sods_packages.imported.nix_alice_lg import nix_alice_lg
+from sods_packages.imported.nix_alienarena import nix_alienarena
+from sods_packages.imported.nix_align import nix_align
+from sods_packages.imported.nix_alire import nix_alire
+from sods_packages.imported.nix_alist import nix_alist
+from sods_packages.imported.nix_alistral import nix_alistral
+from sods_packages.imported.nix_alive2 import nix_alive2
+from sods_packages.imported.nix_aliyun_cli import nix_aliyun_cli
+from sods_packages.imported.nix_aliyunpan import nix_aliyunpan
+from sods_packages.imported.nix_alkimia import nix_alkimia
+from sods_packages.imported.nix_all_the_package_names import nix_all_the_package_names
+from sods_packages.imported.nix_allegro import nix_allegro
+from sods_packages.imported.nix_alliance import nix_alliance
+from sods_packages.imported.nix_allmark import nix_allmark
+from sods_packages.imported.nix_allmytoes import nix_allmytoes
+from sods_packages.imported.nix_alloy5 import nix_alloy5
+from sods_packages.imported.nix_alloy6 import nix_alloy6
+from sods_packages.imported.nix_allure import nix_allure
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -508,6 +525,23 @@ PACKAGES: Map[str, Package] = Map([
   ('ali', nix_ali),
   ('aliae', nix_aliae),
   ('alice-lg', nix_alice_lg),
+  ('alienarena', nix_alienarena),
+  ('align', nix_align),
+  ('alire', nix_alire),
+  ('alist', nix_alist),
+  ('alistral', nix_alistral),
+  ('alive2', nix_alive2),
+  ('aliyun-cli', nix_aliyun_cli),
+  ('aliyunpan', nix_aliyunpan),
+  ('alkimia', nix_alkimia),
+  ('all-the-package-names', nix_all_the_package_names),
+  ('allegro', nix_allegro),
+  ('alliance', nix_alliance),
+  ('allmark', nix_allmark),
+  ('allmytoes', nix_allmytoes),
+  ('alloy5', nix_alloy5),
+  ('alloy6', nix_alloy6),
+  ('allure', nix_allure),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),

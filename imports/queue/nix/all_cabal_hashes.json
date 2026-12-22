@@ -1,0 +1,20 @@
+{
+  "attr": "all-cabal-hashes",
+  "error": "all-cabal-hashes: missing source metadata",
+  "metadata": {
+    "attr": "all-cabal-hashes",
+    "buildSystem": "gnu",
+    "description": "",
+    "homepage": "",
+    "license": "MIT",
+    "name": "all-cabal-hashes-16fcaf0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "all-cabal-hashes",
+    "source": null,
+    "version": "16fcaf0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

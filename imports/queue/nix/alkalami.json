@@ -1,0 +1,31 @@
+{
+  "attr": "alkalami",
+  "error": "alkalami: unsupported multiple outputs: webfont",
+  "metadata": {
+    "attr": "alkalami",
+    "buildSystem": "gnu",
+    "description": "Font for Arabic-based writing systems in the Kano region of Nigeria and in Niger",
+    "homepage": "https://software.sil.org/alkalami/",
+    "license": "OFL-1.1",
+    "name": "alkalami-3.000",
+    "outputs": [
+      "out",
+      "webfont"
+    ],
+    "pname": "alkalami",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-ra664VbUKc8XpULCWhLMVnc1mW4pqZvbvwuBvRQRhcY=",
+      "url": "https://software.sil.org/downloads/r/alkalami/Alkalami-3.000.zip",
+      "urls": [
+        "https://software.sil.org/downloads/r/alkalami/Alkalami-3.000.zip"
+      ]
+    },
+    "version": "3.000"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

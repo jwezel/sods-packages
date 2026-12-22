@@ -1,0 +1,31 @@
+{
+  "attr": "allegro5",
+  "error": "allegro: unsupported multiple outputs: dev",
+  "metadata": {
+    "attr": "allegro",
+    "buildSystem": "cmake",
+    "description": "Game programming library",
+    "homepage": "https://liballeg.org/",
+    "license": "Zlib",
+    "name": "allegro-5.2.11.3",
+    "outputs": [
+      "out",
+      "dev"
+    ],
+    "pname": "allegro",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "5.2.11.3",
+      "sha256": "sha256-Nyab9ytqMZT9no2MT0vDe9tDVxXc6dwScHZ1uMVh+nE=",
+      "url": "https://github.com/liballeg/allegro5/archive/5.2.11.3.tar.gz",
+      "urls": [
+        "https://github.com/liballeg/allegro5/archive/5.2.11.3.tar.gz"
+      ]
+    },
+    "version": "5.2.11.3"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
