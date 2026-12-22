@@ -1,0 +1,30 @@
+{
+  "attr": "abseil-cpp_202505",
+  "error": "package name already imported from abseil-cpp_202103: abseil-cpp",
+  "metadata": {
+    "attr": "abseil-cpp",
+    "buildSystem": "cmake",
+    "description": "Open-source collection of C++ code designed to augment the C++ standard library",
+    "homepage": "https://abseil.io/",
+    "license": "Apache-2.0",
+    "name": "abseil-cpp-20250512.2",
+    "outputs": [
+      "out"
+    ],
+    "pname": "abseil-cpp",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/20250512.2",
+      "sha256": "sha256-NMdCALDFGGNNGyN17nwpRYBh/hoQoU7YMk66YDJndxQ=",
+      "url": "https://github.com/abseil/abseil-cpp/archive/refs/tags/20250512.2.tar.gz",
+      "urls": [
+        "https://github.com/abseil/abseil-cpp/archive/refs/tags/20250512.2.tar.gz"
+      ]
+    },
+    "version": "20250512.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

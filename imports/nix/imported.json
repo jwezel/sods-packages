@@ -233,6 +233,102 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_abaddon"
   },
+  "abbaye-des-morts": {
+    "attr": "abbaye-des-morts",
+    "module": "nix_abbaye_des_morts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abbaye_des_morts"
+  },
+  "abc-verifier": {
+    "attr": "abc-verifier",
+    "module": "nix_abc_verifier",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abc_verifier"
+  },
+  "abcde": {
+    "attr": "abcde",
+    "module": "nix_abcde",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abcde"
+  },
+  "abcl": {
+    "attr": "abcl",
+    "module": "nix_abcl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abcl"
+  },
+  "abcm2ps": {
+    "attr": "abcm2ps",
+    "module": "nix_abcm2ps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abcm2ps"
+  },
+  "abcmidi": {
+    "attr": "abcmidi",
+    "module": "nix_abcmidi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abcmidi"
+  },
+  "abctl": {
+    "attr": "abctl",
+    "module": "nix_abctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abctl"
+  },
+  "abella": {
+    "attr": "abella",
+    "module": "nix_abella",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abella"
+  },
+  "abi-compliance-checker": {
+    "attr": "abi-compliance-checker",
+    "module": "nix_abi_compliance_checker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abi_compliance_checker"
+  },
+  "abi-dumper": {
+    "attr": "abi-dumper",
+    "module": "nix_abi_dumper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abi_dumper"
+  },
+  "abiword": {
+    "attr": "abiword",
+    "module": "nix_abiword",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abiword"
+  },
+  "abook": {
+    "attr": "abook",
+    "module": "nix_abook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abook"
+  },
+  "abootimg": {
+    "attr": "abootimg",
+    "module": "nix_abootimg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abootimg"
+  },
+  "abpoa": {
+    "attr": "abpoa",
+    "module": "nix_abpoa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abpoa"
+  },
+  "abracadabra": {
+    "attr": "abracadabra",
+    "module": "nix_abracadabra",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abracadabra"
+  },
+  "abseil-cpp": {
+    "attr": "abseil-cpp_202103",
+    "module": "nix_abseil_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abseil_cpp"
+  },
   "amb-plugins": {
     "attr": "AMB-plugins",
     "module": "nix_amb_plugins",

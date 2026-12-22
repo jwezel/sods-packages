@@ -44,6 +44,22 @@ from sods_packages.imported.nix_aasvg import nix_aasvg
 from sods_packages.imported.nix_ab_av1 import nix_ab_av1
 from sods_packages.imported.nix_aba import nix_aba
 from sods_packages.imported.nix_abaddon import nix_abaddon
+from sods_packages.imported.nix_abbaye_des_morts import nix_abbaye_des_morts
+from sods_packages.imported.nix_abc_verifier import nix_abc_verifier
+from sods_packages.imported.nix_abcde import nix_abcde
+from sods_packages.imported.nix_abcl import nix_abcl
+from sods_packages.imported.nix_abcm2ps import nix_abcm2ps
+from sods_packages.imported.nix_abcmidi import nix_abcmidi
+from sods_packages.imported.nix_abctl import nix_abctl
+from sods_packages.imported.nix_abella import nix_abella
+from sods_packages.imported.nix_abi_compliance_checker import nix_abi_compliance_checker
+from sods_packages.imported.nix_abi_dumper import nix_abi_dumper
+from sods_packages.imported.nix_abiword import nix_abiword
+from sods_packages.imported.nix_abook import nix_abook
+from sods_packages.imported.nix_abootimg import nix_abootimg
+from sods_packages.imported.nix_abpoa import nix_abpoa
+from sods_packages.imported.nix_abracadabra import nix_abracadabra
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -94,6 +110,22 @@ PACKAGES: Map[str, Package] = Map([
   ('ab-av1', nix_ab_av1),
   ('aba', nix_aba),
   ('abaddon', nix_abaddon),
+  ('abbaye-des-morts', nix_abbaye_des_morts),
+  ('abc-verifier', nix_abc_verifier),
+  ('abcde', nix_abcde),
+  ('abcl', nix_abcl),
+  ('abcm2ps', nix_abcm2ps),
+  ('abcmidi', nix_abcmidi),
+  ('abctl', nix_abctl),
+  ('abella', nix_abella),
+  ('abi-compliance-checker', nix_abi_compliance_checker),
+  ('abi-dumper', nix_abi_dumper),
+  ('abiword', nix_abiword),
+  ('abook', nix_abook),
+  ('abootimg', nix_abootimg),
+  ('abpoa', nix_abpoa),
+  ('abracadabra', nix_abracadabra),
+  ('abseil-cpp', nix_abseil_cpp),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
