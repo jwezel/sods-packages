@@ -329,6 +329,26 @@ from sods_packages.imported.nix_amrnb import nix_amrnb
 from sods_packages.imported.nix_amrwb import nix_amrwb
 from sods_packages.imported.nix_ams import nix_ams
 from sods_packages.imported.nix_amule import nix_amule
+from sods_packages.imported.nix_amule_api import nix_amule_api
+from sods_packages.imported.nix_amule_cmd import nix_amule_cmd
+from sods_packages.imported.nix_amule_daemon import nix_amule_daemon
+from sods_packages.imported.nix_amule_gui import nix_amule_gui
+from sods_packages.imported.nix_amule_web import nix_amule_web
+from sods_packages.imported.nix_analog import nix_analog
+from sods_packages.imported.nix_ananicy_cpp import nix_ananicy_cpp
+from sods_packages.imported.nix_ananicy_rules_cachyos import nix_ananicy_rules_cachyos
+from sods_packages.imported.nix_anarch import nix_anarch
+from sods_packages.imported.nix_anarchism import nix_anarchism
+from sods_packages.imported.nix_anchor import nix_anchor
+from sods_packages.imported.nix_ancient import nix_ancient
+from sods_packages.imported.nix_anda import nix_anda
+from sods_packages.imported.nix_andcli import nix_andcli
+from sods_packages.imported.nix_andi import nix_andi
+from sods_packages.imported.nix_android_backup_extractor import nix_android_backup_extractor
+from sods_packages.imported.nix_android_cli import nix_android_cli
+from sods_packages.imported.nix_android_file_transfer import nix_android_file_transfer
+from sods_packages.imported.nix_android_image_kitchen import nix_android_image_kitchen
+from sods_packages.imported.nix_android_mic import nix_android_mic
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -677,6 +697,26 @@ PACKAGES: Map[str, Package] = Map([
   ('amrwb', nix_amrwb),
   ('ams', nix_ams),
   ('amule', nix_amule),
+  ('amule-api', nix_amule_api),
+  ('amule-cmd', nix_amule_cmd),
+  ('amule-daemon', nix_amule_daemon),
+  ('amule-gui', nix_amule_gui),
+  ('amule-web', nix_amule_web),
+  ('analog', nix_analog),
+  ('ananicy-cpp', nix_ananicy_cpp),
+  ('ananicy-rules-cachyos', nix_ananicy_rules_cachyos),
+  ('anarch', nix_anarch),
+  ('anarchism', nix_anarchism),
+  ('anchor', nix_anchor),
+  ('ancient', nix_ancient),
+  ('anda', nix_anda),
+  ('andcli', nix_andcli),
+  ('andi', nix_andi),
+  ('android-backup-extractor', nix_android_backup_extractor),
+  ('android-cli', nix_android_cli),
+  ('android-file-transfer', nix_android_file_transfer),
+  ('android-image-kitchen', nix_android_image_kitchen),
+  ('android-mic', nix_android_mic),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

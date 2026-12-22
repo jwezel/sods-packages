@@ -1,0 +1,31 @@
+{
+  "attr": "androguard",
+  "error": "androguard: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "androguard",
+    "buildSystem": "gnu",
+    "description": "Tool and Python library to interact with Android Files",
+    "homepage": "https://github.com/androguard/androguard",
+    "license": "Apache-2.0",
+    "name": "androguard-4.1.4",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "androguard",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v4.1.4",
+      "sha256": "sha256-WajRUquDEzs0NanOLpb0gxnreqM8Jm/SxI2LYEifWxg=",
+      "url": "https://github.com/androguard/androguard/archive/refs/tags/v4.1.4.tar.gz",
+      "urls": [
+        "https://github.com/androguard/androguard/archive/refs/tags/v4.1.4.tar.gz"
+      ]
+    },
+    "version": "4.1.4"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

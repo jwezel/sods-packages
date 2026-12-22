@@ -1943,6 +1943,126 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_amule"
   },
+  "amule-api": {
+    "attr": "amule-api",
+    "module": "nix_amule_api",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amule_api"
+  },
+  "amule-cmd": {
+    "attr": "amule-cmd",
+    "module": "nix_amule_cmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amule_cmd"
+  },
+  "amule-daemon": {
+    "attr": "amule-daemon",
+    "module": "nix_amule_daemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amule_daemon"
+  },
+  "amule-gui": {
+    "attr": "amule-gui",
+    "module": "nix_amule_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amule_gui"
+  },
+  "amule-web": {
+    "attr": "amule-web",
+    "module": "nix_amule_web",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amule_web"
+  },
+  "analog": {
+    "attr": "analog",
+    "module": "nix_analog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_analog"
+  },
+  "ananicy-cpp": {
+    "attr": "ananicy-cpp",
+    "module": "nix_ananicy_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ananicy_cpp"
+  },
+  "ananicy-rules-cachyos": {
+    "attr": "ananicy-rules-cachyos",
+    "module": "nix_ananicy_rules_cachyos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ananicy_rules_cachyos"
+  },
+  "anarch": {
+    "attr": "anarch",
+    "module": "nix_anarch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anarch"
+  },
+  "anarchism": {
+    "attr": "anarchism",
+    "module": "nix_anarchism",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anarchism"
+  },
+  "anchor": {
+    "attr": "anchor",
+    "module": "nix_anchor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anchor"
+  },
+  "ancient": {
+    "attr": "ancient",
+    "module": "nix_ancient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ancient"
+  },
+  "anda": {
+    "attr": "anda",
+    "module": "nix_anda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anda"
+  },
+  "andcli": {
+    "attr": "andcli",
+    "module": "nix_andcli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_andcli"
+  },
+  "andi": {
+    "attr": "andi",
+    "module": "nix_andi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_andi"
+  },
+  "android-backup-extractor": {
+    "attr": "android-backup-extractor",
+    "module": "nix_android_backup_extractor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_android_backup_extractor"
+  },
+  "android-cli": {
+    "attr": "android-cli",
+    "module": "nix_android_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_android_cli"
+  },
+  "android-file-transfer": {
+    "attr": "android-file-transfer",
+    "module": "nix_android_file_transfer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_android_file_transfer"
+  },
+  "android-image-kitchen": {
+    "attr": "android-image-kitchen",
+    "module": "nix_android_image_kitchen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_android_image_kitchen"
+  },
+  "android-mic": {
+    "attr": "android-mic",
+    "module": "nix_android_mic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_android_mic"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",
