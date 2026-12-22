@@ -1,0 +1,30 @@
+{
+  "attr": "aapt",
+  "error": "aapt: unsupported source hash mode: recursive",
+  "metadata": {
+    "attr": "aapt",
+    "buildSystem": "gnu",
+    "description": "Build tool that compiles and packages Android app's resources",
+    "homepage": "https://developer.android.com/tools/aapt2",
+    "license": "Apache-2.0",
+    "name": "aapt-8.13.2-14304508",
+    "outputs": [
+      "out"
+    ],
+    "pname": "aapt",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-eiNY58ueDpcyKvAteRuKFVr3r22kOhwSADkaH3CRwKw=",
+      "url": "https://dl.google.com/android/maven2/com/android/tools/build/aapt2/8.13.2-14304508/aapt2-8.13.2-14304508-linux.jar",
+      "urls": [
+        "https://dl.google.com/android/maven2/com/android/tools/build/aapt2/8.13.2-14304508/aapt2-8.13.2-14304508-linux.jar"
+      ]
+    },
+    "version": "8.13.2-14304508"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

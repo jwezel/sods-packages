@@ -1,0 +1,30 @@
+{
+  "attr": "a2jmidid",
+  "error": "a2jmidid: unsupported build system: meson",
+  "metadata": {
+    "attr": "a2jmidid",
+    "buildSystem": "meson",
+    "description": "Daemon for exposing legacy ALSA sequencer applications in JACK MIDI system",
+    "homepage": "https://a2jmidid.ladish.org/",
+    "license": "GPL-2.0-only",
+    "name": "a2jmidid-12",
+    "outputs": [
+      "out"
+    ],
+    "pname": "a2jmidid",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/12",
+      "sha256": "sha256-PZKGhHmPMf0AucPruOLB9DniM5A3BKdghFCrd5pTzeM=",
+      "url": "https://gitea.ladish.org/LADI/a2jmidid.git",
+      "urls": [
+        "https://gitea.ladish.org/LADI/a2jmidid.git"
+      ]
+    },
+    "version": "12"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

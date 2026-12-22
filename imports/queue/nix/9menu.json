@@ -1,0 +1,30 @@
+{
+  "attr": "_9menu",
+  "error": "9menu: unsupported build system: meson",
+  "metadata": {
+    "attr": "9menu",
+    "buildSystem": "meson",
+    "description": "Simple X11 menu program for running commands",
+    "homepage": "https://github.com/arnoldrobbins/9menu",
+    "license": "GPL-3.0-or-later",
+    "name": "9menu-1.11",
+    "outputs": [
+      "out"
+    ],
+    "pname": "9menu",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/9menu-release-1.11",
+      "sha256": "sha256-J0vHArLH8WDCOvbbF4TYd9b75+5UkhnVdhbbeiUJ4SM=",
+      "url": "https://github.com/arnoldrobbins/9menu/archive/refs/tags/9menu-release-1.11.tar.gz",
+      "urls": [
+        "https://github.com/arnoldrobbins/9menu/archive/refs/tags/9menu-release-1.11.tar.gz"
+      ]
+    },
+    "version": "1.11"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

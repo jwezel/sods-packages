@@ -25,12 +25,25 @@ from sods_packages.imported.nix_pkg_7z2hashcat import nix_pkg_7z2hashcat
 from sods_packages.imported.nix_pkg_86box import nix_pkg_86box
 from sods_packages.imported.nix_pkg_90secondportraits import nix_pkg_90secondportraits
 from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
+from sods_packages.imported.nix_pkg_9ptls import nix_pkg_9ptls
 from sods_packages.imported.nix_SDL_audiolib import nix_SDL_audiolib
 from sods_packages.imported.nix_SDL_gfx import nix_SDL_gfx
 from sods_packages.imported.nix_SDL_net import nix_SDL_net
 from sods_packages.imported.nix_SDL_sixel import nix_SDL_sixel
 from sods_packages.imported.nix_SDL_sound import nix_SDL_sound
 from sods_packages.imported.nix_SDL_ttf import nix_SDL_ttf
+from sods_packages.imported.nix_a_keys_path import nix_a_keys_path
+from sods_packages.imported.nix_a4 import nix_a4
+from sods_packages.imported.nix_a52dec import nix_a52dec
+from sods_packages.imported.nix_aaa import nix_aaa
+from sods_packages.imported.nix_aacgain import nix_aacgain
+from sods_packages.imported.nix_aaphoto import nix_aaphoto
+from sods_packages.imported.nix_aarch64_esr_decoder import nix_aarch64_esr_decoder
+from sods_packages.imported.nix_aardvark_dns import nix_aardvark_dns
+from sods_packages.imported.nix_aasvg import nix_aasvg
+from sods_packages.imported.nix_ab_av1 import nix_ab_av1
+from sods_packages.imported.nix_aba import nix_aba
+from sods_packages.imported.nix_abaddon import nix_abaddon
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -62,12 +75,25 @@ PACKAGES: Map[str, Package] = Map([
   ('86box', nix_pkg_86box),
   ('90secondportraits', nix_pkg_90secondportraits),
   ('915resolution', nix_pkg_915resolution),
+  ('9ptls', nix_pkg_9ptls),
   ('SDL_audiolib', nix_SDL_audiolib),
   ('SDL_gfx', nix_SDL_gfx),
   ('SDL_net', nix_SDL_net),
   ('SDL_sixel', nix_SDL_sixel),
   ('SDL_sound', nix_SDL_sound),
   ('SDL_ttf', nix_SDL_ttf),
+  ('a-keys-path', nix_a_keys_path),
+  ('a4', nix_a4),
+  ('a52dec', nix_a52dec),
+  ('aaa', nix_aaa),
+  ('aacgain', nix_aacgain),
+  ('aaphoto', nix_aaphoto),
+  ('aarch64-esr-decoder', nix_aarch64_esr_decoder),
+  ('aardvark-dns', nix_aardvark_dns),
+  ('aasvg', nix_aasvg),
+  ('ab-av1', nix_ab_av1),
+  ('aba', nix_aba),
+  ('abaddon', nix_abaddon),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
