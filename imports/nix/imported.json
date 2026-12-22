@@ -35,6 +35,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_1password"
   },
+  "1password-cli": {
+    "attr": "_1password-cli",
+    "module": "nix_pkg_1password_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_1password_cli"
+  },
   "2048-in-terminal": {
     "attr": "_2048-in-terminal",
     "module": "nix_pkg_2048_in_terminal",
