@@ -1,0 +1,31 @@
+{
+  "attr": "ada",
+  "error": "ada: unsupported multiple outputs: dev",
+  "metadata": {
+    "attr": "ada",
+    "buildSystem": "cmake",
+    "description": "WHATWG-compliant and fast URL parser written in modern C",
+    "homepage": "https://github.com/ada-url/ada",
+    "license": "Apache-2.0 OR MIT",
+    "name": "ada-4.1.1",
+    "outputs": [
+      "out",
+      "dev"
+    ],
+    "pname": "ada",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v4.1.1",
+      "sha256": "sha256-Rwn8bKG6PEVUMCj0Oz6/BGFRH25IoyGf1iMWvGXm4r4=",
+      "url": "https://github.com/ada-url/ada/archive/refs/tags/v4.1.1.tar.gz",
+      "urls": [
+        "https://github.com/ada-url/ada/archive/refs/tags/v4.1.1.tar.gz"
+      ]
+    },
+    "version": "4.1.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

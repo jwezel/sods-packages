@@ -491,6 +491,96 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_activate_linux"
   },
+  "actkbd": {
+    "attr": "actkbd",
+    "module": "nix_actkbd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_actkbd"
+  },
+  "actool": {
+    "attr": "actool",
+    "module": "nix_actool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_actool"
+  },
+  "actual-server": {
+    "attr": "actual-server",
+    "module": "nix_actual_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_actual_server"
+  },
+  "acxi": {
+    "attr": "acxi",
+    "module": "nix_acxi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acxi"
+  },
+  "ad": {
+    "attr": "ad",
+    "module": "nix_ad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ad"
+  },
+  "ad-ldap-enum": {
+    "attr": "ad-ldap-enum",
+    "module": "nix_ad_ldap_enum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ad_ldap_enum"
+  },
+  "adalanche": {
+    "attr": "adalanche",
+    "module": "nix_adalanche",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adalanche"
+  },
+  "adapta-gtk-theme": {
+    "attr": "adapta-gtk-theme",
+    "module": "nix_adapta_gtk_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adapta_gtk_theme"
+  },
+  "adapta-kde-theme": {
+    "attr": "adapta-kde-theme",
+    "module": "nix_adapta_kde_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adapta_kde_theme"
+  },
+  "adaptagrams": {
+    "attr": "adaptagrams",
+    "module": "nix_adaptagrams",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adaptagrams"
+  },
+  "adaptivecpp": {
+    "attr": "adaptivecpp",
+    "module": "nix_adaptivecpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adaptivecpp"
+  },
+  "adbtuifm": {
+    "attr": "adbtuifm",
+    "module": "nix_adbtuifm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adbtuifm"
+  },
+  "adcli": {
+    "attr": "adcli",
+    "module": "nix_adcli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adcli"
+  },
+  "adcskiller": {
+    "attr": "adcskiller",
+    "module": "nix_adcskiller",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adcskiller"
+  },
+  "add-determinism": {
+    "attr": "add-determinism",
+    "module": "nix_add_determinism",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_add_determinism"
+  },
   "amb-plugins": {
     "attr": "AMB-plugins",
     "module": "nix_amb_plugins",

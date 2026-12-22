@@ -1,0 +1,31 @@
+{
+  "attr": "ad-miner",
+  "error": "ad-miner: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "ad-miner",
+    "buildSystem": "gnu",
+    "description": "Active Directory audit tool that leverages cypher queries to crunch data from Bloodhound",
+    "homepage": "https://github.com/AD-Security/AD_Miner",
+    "license": "GPL-3.0-only",
+    "name": "ad-miner-1.9.0",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "ad-miner",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v1.9.0",
+      "sha256": "sha256-OCNwX72LgFRXdz2DrM64kHSfHtQchk5MAzQRyUZTV+w=",
+      "url": "https://github.com/AD-Security/AD_Miner/archive/refs/tags/v1.9.0.tar.gz",
+      "urls": [
+        "https://github.com/AD-Security/AD_Miner/archive/refs/tags/v1.9.0.tar.gz"
+      ]
+    },
+    "version": "1.9.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

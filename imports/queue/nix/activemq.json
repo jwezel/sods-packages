@@ -1,0 +1,30 @@
+{
+  "attr": "activemq",
+  "error": "activemq: unsupported source URL: mirror://apache/activemq/6.2.4/apache-activemq-6.2.4-bin.tar.gz",
+  "metadata": {
+    "attr": "activemq",
+    "buildSystem": "gnu",
+    "description": "Messaging and Integration Patterns server written in Java",
+    "homepage": "https://activemq.apache.org/",
+    "license": "Apache-2.0",
+    "name": "activemq-6.2.4",
+    "outputs": [
+      "out"
+    ],
+    "pname": "activemq",
+    "source": {
+      "name": "apache-activemq-6.2.4-bin.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-/jvyO8cDQ666i8J53SXPS5WyBmN5GZwK6TVaDxXxJhM=",
+      "url": "mirror://apache/activemq/6.2.4/apache-activemq-6.2.4-bin.tar.gz",
+      "urls": [
+        "mirror://apache/activemq/6.2.4/apache-activemq-6.2.4-bin.tar.gz"
+      ]
+    },
+    "version": "6.2.4"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

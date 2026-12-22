@@ -1,0 +1,30 @@
+{
+  "attr": "adapta-backgrounds",
+  "error": "adapta-backgrounds: unsupported build system: meson",
+  "metadata": {
+    "attr": "adapta-backgrounds",
+    "buildSystem": "meson",
+    "description": "Wallpaper collection for adapta-project",
+    "homepage": "https://github.com/adapta-project/adapta-backgrounds",
+    "license": "GPL-2.0 OR CC-BY-SA-4.0",
+    "name": "adapta-backgrounds-0.5.3.1",
+    "outputs": [
+      "out"
+    ],
+    "pname": "adapta-backgrounds",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/0.5.3.1",
+      "sha256": "04hmbmzf97rsii8gpwy3wkljy5xhxmlsl34d63s6hfy05knclydj",
+      "url": "https://github.com/adapta-project/adapta-backgrounds/archive/refs/tags/0.5.3.1.tar.gz",
+      "urls": [
+        "https://github.com/adapta-project/adapta-backgrounds/archive/refs/tags/0.5.3.1.tar.gz"
+      ]
+    },
+    "version": "0.5.3.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

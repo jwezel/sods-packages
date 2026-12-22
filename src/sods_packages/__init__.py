@@ -87,6 +87,21 @@ from sods_packages.imported.nix_actiona import nix_actiona
 from sods_packages.imported.nix_actionlint import nix_actionlint
 from sods_packages.imported.nix_actions_languageserver import nix_actions_languageserver
 from sods_packages.imported.nix_activate_linux import nix_activate_linux
+from sods_packages.imported.nix_actkbd import nix_actkbd
+from sods_packages.imported.nix_actool import nix_actool
+from sods_packages.imported.nix_actual_server import nix_actual_server
+from sods_packages.imported.nix_acxi import nix_acxi
+from sods_packages.imported.nix_ad import nix_ad
+from sods_packages.imported.nix_ad_ldap_enum import nix_ad_ldap_enum
+from sods_packages.imported.nix_adalanche import nix_adalanche
+from sods_packages.imported.nix_adapta_gtk_theme import nix_adapta_gtk_theme
+from sods_packages.imported.nix_adapta_kde_theme import nix_adapta_kde_theme
+from sods_packages.imported.nix_adaptagrams import nix_adaptagrams
+from sods_packages.imported.nix_adaptivecpp import nix_adaptivecpp
+from sods_packages.imported.nix_adbtuifm import nix_adbtuifm
+from sods_packages.imported.nix_adcli import nix_adcli
+from sods_packages.imported.nix_adcskiller import nix_adcskiller
+from sods_packages.imported.nix_add_determinism import nix_add_determinism
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -180,6 +195,21 @@ PACKAGES: Map[str, Package] = Map([
   ('actionlint', nix_actionlint),
   ('actions-languageserver', nix_actions_languageserver),
   ('activate-linux', nix_activate_linux),
+  ('actkbd', nix_actkbd),
+  ('actool', nix_actool),
+  ('actual-server', nix_actual_server),
+  ('acxi', nix_acxi),
+  ('ad', nix_ad),
+  ('ad-ldap-enum', nix_ad_ldap_enum),
+  ('adalanche', nix_adalanche),
+  ('adapta-gtk-theme', nix_adapta_gtk_theme),
+  ('adapta-kde-theme', nix_adapta_kde_theme),
+  ('adaptagrams', nix_adaptagrams),
+  ('adaptivecpp', nix_adaptivecpp),
+  ('adbtuifm', nix_adbtuifm),
+  ('adcli', nix_adcli),
+  ('adcskiller', nix_adcskiller),
+  ('add-determinism', nix_add_determinism),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
