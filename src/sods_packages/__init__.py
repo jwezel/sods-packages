@@ -121,6 +121,17 @@ from sods_packages.imported.nix_adno import nix_adno
 from sods_packages.imported.nix_adns import nix_adns
 from sods_packages.imported.nix_adolc import nix_adolc
 from sods_packages.imported.nix_adoptopenjdk_icedtea_web import nix_adoptopenjdk_icedtea_web
+from sods_packages.imported.nix_adr_tools import nix_adr_tools
+from sods_packages.imported.nix_adreaper import nix_adreaper
+from sods_packages.imported.nix_adrgen import nix_adrgen
+from sods_packages.imported.nix_adriconf import nix_adriconf
+from sods_packages.imported.nix_adrs import nix_adrs
+from sods_packages.imported.nix_advancecomp import nix_advancecomp
+from sods_packages.imported.nix_aeacus import nix_aeacus
+from sods_packages.imported.nix_aegan import nix_aegan
+from sods_packages.imported.nix_aegis_rs import nix_aegis_rs
+from sods_packages.imported.nix_aegyptus import nix_aegyptus
+from sods_packages.imported.nix_aemu import nix_aemu
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -248,6 +259,17 @@ PACKAGES: Map[str, Package] = Map([
   ('adns', nix_adns),
   ('adolc', nix_adolc),
   ('adoptopenjdk-icedtea-web', nix_adoptopenjdk_icedtea_web),
+  ('adr-tools', nix_adr_tools),
+  ('adreaper', nix_adreaper),
+  ('adrgen', nix_adrgen),
+  ('adriconf', nix_adriconf),
+  ('adrs', nix_adrs),
+  ('advancecomp', nix_advancecomp),
+  ('aeacus', nix_aeacus),
+  ('aegan', nix_aegan),
+  ('aegis-rs', nix_aegis_rs),
+  ('aegyptus', nix_aegyptus),
+  ('aemu', nix_aemu),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),

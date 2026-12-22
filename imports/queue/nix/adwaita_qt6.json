@@ -1,0 +1,31 @@
+{
+  "attr": "adwaita-qt6",
+  "error": "adwaita-qt: unsupported multiple outputs: dev",
+  "metadata": {
+    "attr": "adwaita-qt",
+    "buildSystem": "cmake",
+    "description": "Style to bend Qt applications to look like they belong into GNOME Shell",
+    "homepage": "https://github.com/FedoraQt/adwaita-qt",
+    "license": "GPL-2.0-or-later",
+    "name": "adwaita-qt-1.4.2",
+    "outputs": [
+      "out",
+      "dev"
+    ],
+    "pname": "adwaita-qt",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/1.4.2",
+      "sha256": "sha256-K/+SL52C+M2OC4NL+mhBnm/9BwH0KNNTGIDmPwuUwkM=",
+      "url": "https://github.com/FedoraQt/adwaita-qt/archive/refs/tags/1.4.2.tar.gz",
+      "urls": [
+        "https://github.com/FedoraQt/adwaita-qt/archive/refs/tags/1.4.2.tar.gz"
+      ]
+    },
+    "version": "1.4.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

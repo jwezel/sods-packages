@@ -1,0 +1,30 @@
+{
+  "attr": "adwaita-icon-theme",
+  "error": "adwaita-icon-theme: unsupported build system: meson",
+  "metadata": {
+    "attr": "adwaita-icon-theme",
+    "buildSystem": "meson",
+    "description": "",
+    "homepage": "https://gitlab.gnome.org/GNOME/adwaita-icon-theme",
+    "license": "CC-BY-SA-3.0",
+    "name": "adwaita-icon-theme-51.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "adwaita-icon-theme",
+    "source": {
+      "name": "adwaita-icon-theme-51.0.tar.xz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-ulYc88ljBaRxefpWBYVq1pXJI46gf3CTrr2bqAxOMjs=",
+      "url": "mirror://gnome/sources/adwaita-icon-theme/51/adwaita-icon-theme-51.0.tar.xz",
+      "urls": [
+        "mirror://gnome/sources/adwaita-icon-theme/51/adwaita-icon-theme-51.0.tar.xz"
+      ]
+    },
+    "version": "51.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

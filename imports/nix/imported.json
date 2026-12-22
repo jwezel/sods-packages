@@ -695,6 +695,72 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_adoptopenjdk_icedtea_web"
   },
+  "adr-tools": {
+    "attr": "adr-tools",
+    "module": "nix_adr_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adr_tools"
+  },
+  "adreaper": {
+    "attr": "adreaper",
+    "module": "nix_adreaper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adreaper"
+  },
+  "adrgen": {
+    "attr": "adrgen",
+    "module": "nix_adrgen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adrgen"
+  },
+  "adriconf": {
+    "attr": "adriconf",
+    "module": "nix_adriconf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adriconf"
+  },
+  "adrs": {
+    "attr": "adrs",
+    "module": "nix_adrs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adrs"
+  },
+  "advancecomp": {
+    "attr": "advancecomp",
+    "module": "nix_advancecomp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_advancecomp"
+  },
+  "aeacus": {
+    "attr": "aeacus",
+    "module": "nix_aeacus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aeacus"
+  },
+  "aegan": {
+    "attr": "aegan",
+    "module": "nix_aegan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aegan"
+  },
+  "aegis-rs": {
+    "attr": "aegis-rs",
+    "module": "nix_aegis_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aegis_rs"
+  },
+  "aegyptus": {
+    "attr": "aegyptus",
+    "module": "nix_aegyptus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aegyptus"
+  },
+  "aemu": {
+    "attr": "aemu",
+    "module": "nix_aemu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aemu"
+  },
   "amb-plugins": {
     "attr": "AMB-plugins",
     "module": "nix_amb_plugins",

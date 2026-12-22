@@ -1,0 +1,31 @@
+{
+  "attr": "adpathfinder",
+  "error": "adpathfinder: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "adpathfinder",
+    "buildSystem": "gnu",
+    "description": "Attack path mapping for Active Directory, ADCS, SCCM and MSSQL",
+    "homepage": "https://github.com/NetSPI/AD-PathFinder",
+    "license": "BSD-3-Clause",
+    "name": "adpathfinder-1.2.2",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "adpathfinder",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v1.2.2",
+      "sha256": "sha256-Xu7CV3xOXsPn2Lmcu4EUM1j6vu4WL3zQV9a9CwI1vm0=",
+      "url": "https://github.com/NetSPI/AD-PathFinder/archive/refs/tags/v1.2.2.tar.gz",
+      "urls": [
+        "https://github.com/NetSPI/AD-PathFinder/archive/refs/tags/v1.2.2.tar.gz"
+      ]
+    },
+    "version": "1.2.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1,0 +1,30 @@
+{
+  "attr": "adw-gtk3",
+  "error": "adw-gtk3: unsupported build system: meson",
+  "metadata": {
+    "attr": "adw-gtk3",
+    "buildSystem": "meson",
+    "description": "Unofficial GTK 3 port of libadwaita",
+    "homepage": "https://github.com/lassekongo83/adw-gtk3",
+    "license": "LGPL-2.1-only",
+    "name": "adw-gtk3-6.5",
+    "outputs": [
+      "out"
+    ],
+    "pname": "adw-gtk3",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v6.5",
+      "sha256": "sha256-7tCmtSauWUEoQUvOVnL4Zq+Om+9bHUCl1mDUejxjP78=",
+      "url": "https://github.com/lassekongo83/adw-gtk3/archive/refs/tags/v6.5.tar.gz",
+      "urls": [
+        "https://github.com/lassekongo83/adw-gtk3/archive/refs/tags/v6.5.tar.gz"
+      ]
+    },
+    "version": "6.5"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1,0 +1,30 @@
+{
+  "attr": "adw-bluetooth",
+  "error": "adw-bluetooth: unsupported build system: meson",
+  "metadata": {
+    "attr": "adw-bluetooth",
+    "buildSystem": "meson",
+    "description": "GNOME Inspired LibAdwaita Bluetooth Applet",
+    "homepage": "https://github.com/ezratweaver/adw-bluetooth",
+    "license": "GPL-3.0-only",
+    "name": "adw-bluetooth-1.2.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "adw-bluetooth",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/1.2.0",
+      "sha256": "sha256-UQg2pEmRfTOt6QKdiL1Z86SeGYJ/zZ4XM09l7F/4+UU=",
+      "url": "https://github.com/ezratweaver/adw-bluetooth/archive/refs/tags/1.2.0.tar.gz",
+      "urls": [
+        "https://github.com/ezratweaver/adw-bluetooth/archive/refs/tags/1.2.0.tar.gz"
+      ]
+    },
+    "version": "1.2.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

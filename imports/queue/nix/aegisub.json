@@ -1,0 +1,30 @@
+{
+  "attr": "aegisub",
+  "error": "aegisub: unsupported build system: meson",
+  "metadata": {
+    "attr": "aegisub",
+    "buildSystem": "meson",
+    "description": "Advanced subtitle editor",
+    "homepage": "https://github.com/TypesettingTools/Aegisub",
+    "license": "BSD-3-Clause",
+    "name": "aegisub-3.5.1",
+    "outputs": [
+      "out"
+    ],
+    "pname": "aegisub",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v3.5.1",
+      "sha256": "sha256-3tL5TZpuxCzpoYlyWujvpryUspBq6piZsl4lSzu76kQ=",
+      "url": "https://github.com/TypesettingTools/aegisub/archive/refs/tags/v3.5.1.tar.gz",
+      "urls": [
+        "https://github.com/TypesettingTools/aegisub/archive/refs/tags/v3.5.1.tar.gz"
+      ]
+    },
+    "version": "3.5.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

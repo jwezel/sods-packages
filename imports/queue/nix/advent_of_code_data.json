@@ -1,0 +1,31 @@
+{
+  "attr": "advent-of-code-data",
+  "error": "advent-of-code-data: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "advent-of-code-data",
+    "buildSystem": "gnu",
+    "description": "Get your Advent of Code data with a single import statement",
+    "homepage": "https://github.com/wimglenn/advent-of-code-data",
+    "license": "MIT",
+    "name": "advent-of-code-data-2.2.1",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "advent-of-code-data",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v2.2.1",
+      "sha256": "sha256-MIyUak9631oi0zpobwUa9HDSrf1uwsSr+rRoPxrZoUU=",
+      "url": "https://github.com/wimglenn/advent-of-code-data/archive/refs/tags/v2.2.1.tar.gz",
+      "urls": [
+        "https://github.com/wimglenn/advent-of-code-data/archive/refs/tags/v2.2.1.tar.gz"
+      ]
+    },
+    "version": "2.2.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
