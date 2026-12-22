@@ -1,0 +1,31 @@
+{
+  "attr": "apachetomcatscanner",
+  "error": "apachetomcatscanner: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "apachetomcatscanner",
+    "buildSystem": "gnu",
+    "description": "Tool to scan for Apache Tomcat server vulnerabilities",
+    "homepage": "https://github.com/p0dalirius/ApacheTomcatScanner",
+    "license": "GPL-2.0-only",
+    "name": "apachetomcatscanner-3.8.2",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "apachetomcatscanner",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/3.8.2",
+      "sha256": "sha256-9gaue/XfxtU+5URYfg+uYaNcx8G3Eu9DgVEpj/lk8TY=",
+      "url": "https://github.com/p0dalirius/ApacheTomcatScanner/archive/refs/tags/3.8.2.tar.gz",
+      "urls": [
+        "https://github.com/p0dalirius/ApacheTomcatScanner/archive/refs/tags/3.8.2.tar.gz"
+      ]
+    },
+    "version": "3.8.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -2465,6 +2465,102 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_apache_users"
   },
+  "apbs": {
+    "attr": "apbs",
+    "module": "nix_apbs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apbs"
+  },
+  "apcpp": {
+    "attr": "apcpp",
+    "module": "nix_apcpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apcpp"
+  },
+  "ape": {
+    "attr": "ape",
+    "module": "nix_ape",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ape"
+  },
+  "ape-clex": {
+    "attr": "apeClex",
+    "module": "nix_ape_clex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ape_clex"
+  },
+  "aperture": {
+    "attr": "aperture",
+    "module": "nix_aperture",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aperture"
+  },
+  "apery": {
+    "attr": "apery",
+    "module": "nix_apery",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apery"
+  },
+  "apfel": {
+    "attr": "apfel",
+    "module": "nix_apfel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apfel"
+  },
+  "apfelgrid": {
+    "attr": "apfelgrid",
+    "module": "nix_apfelgrid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apfelgrid"
+  },
+  "apfs-fuse": {
+    "attr": "apfs-fuse",
+    "module": "nix_apfs_fuse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apfs_fuse"
+  },
+  "apfsprogs": {
+    "attr": "apfsprogs",
+    "module": "nix_apfsprogs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apfsprogs"
+  },
+  "apftool-rs": {
+    "attr": "apftool-rs",
+    "module": "nix_apftool_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apftool_rs"
+  },
+  "apg": {
+    "attr": "apg",
+    "module": "nix_apg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apg"
+  },
+  "apgdiff": {
+    "attr": "apgdiff",
+    "module": "nix_apgdiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apgdiff"
+  },
+  "aphorme": {
+    "attr": "aphorme",
+    "module": "nix_aphorme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aphorme"
+  },
+  "api-linter": {
+    "attr": "api-linter",
+    "module": "nix_api_linter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_api_linter"
+  },
+  "apidog": {
+    "attr": "apidog",
+    "module": "nix_apidog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apidog"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",

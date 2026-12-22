@@ -416,6 +416,22 @@ from sods_packages.imported.nix_aonsoku import nix_aonsoku
 from sods_packages.imported.nix_apache_answer import nix_apache_answer
 from sods_packages.imported.nix_apache_orc import nix_apache_orc
 from sods_packages.imported.nix_apache_users import nix_apache_users
+from sods_packages.imported.nix_apbs import nix_apbs
+from sods_packages.imported.nix_apcpp import nix_apcpp
+from sods_packages.imported.nix_ape import nix_ape
+from sods_packages.imported.nix_ape_clex import nix_ape_clex
+from sods_packages.imported.nix_aperture import nix_aperture
+from sods_packages.imported.nix_apery import nix_apery
+from sods_packages.imported.nix_apfel import nix_apfel
+from sods_packages.imported.nix_apfelgrid import nix_apfelgrid
+from sods_packages.imported.nix_apfs_fuse import nix_apfs_fuse
+from sods_packages.imported.nix_apfsprogs import nix_apfsprogs
+from sods_packages.imported.nix_apftool_rs import nix_apftool_rs
+from sods_packages.imported.nix_apg import nix_apg
+from sods_packages.imported.nix_apgdiff import nix_apgdiff
+from sods_packages.imported.nix_aphorme import nix_aphorme
+from sods_packages.imported.nix_api_linter import nix_api_linter
+from sods_packages.imported.nix_apidog import nix_apidog
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -852,6 +868,22 @@ PACKAGES: Map[str, Package] = Map([
   ('apache-answer', nix_apache_answer),
   ('apache-orc', nix_apache_orc),
   ('apache-users', nix_apache_users),
+  ('apbs', nix_apbs),
+  ('apcpp', nix_apcpp),
+  ('ape', nix_ape),
+  ('ape-clex', nix_ape_clex),
+  ('aperture', nix_aperture),
+  ('apery', nix_apery),
+  ('apfel', nix_apfel),
+  ('apfelgrid', nix_apfelgrid),
+  ('apfs-fuse', nix_apfs_fuse),
+  ('apfsprogs', nix_apfsprogs),
+  ('apftool-rs', nix_apftool_rs),
+  ('apg', nix_apg),
+  ('apgdiff', nix_apgdiff),
+  ('aphorme', nix_aphorme),
+  ('api-linter', nix_api_linter),
+  ('apidog', nix_apidog),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

@@ -1,0 +1,30 @@
+{
+  "attr": "apacheKafka",
+  "error": "apache-kafka: unsupported source URL: mirror://apache/kafka/4.4.0/kafka_2.13-4.4.0.tgz",
+  "metadata": {
+    "attr": "apache-kafka",
+    "buildSystem": "gnu",
+    "description": "High-throughput distributed messaging system",
+    "homepage": "https://kafka.apache.org",
+    "license": "Apache-2.0",
+    "name": "apache-kafka-2.13-4.4.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "apache-kafka",
+    "source": {
+      "name": "kafka_2.13-4.4.0.tgz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-XUbfFujb0ij+2Dw+b8QwaRbPPZFWGEp/wkYumtlxGn0=",
+      "url": "mirror://apache/kafka/4.4.0/kafka_2.13-4.4.0.tgz",
+      "urls": [
+        "mirror://apache/kafka/4.4.0/kafka_2.13-4.4.0.tgz"
+      ]
+    },
+    "version": "2.13-4.4.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

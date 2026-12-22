@@ -1,0 +1,31 @@
+{
+  "attr": "apc-temp-fetch",
+  "error": "apc-temp-fetch: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "apc-temp-fetch",
+    "buildSystem": "gnu",
+    "description": "Unified temperature fetcher interface to several UPS network adapters",
+    "homepage": "https://github.com/YZITE/APC_Temp_fetch",
+    "license": "Apache-2.0",
+    "name": "apc-temp-fetch-0.0.2",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "apc-temp-fetch",
+    "source": {
+      "name": "APC-Temp-fetch-0.0.2.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-lXGj/xrOkdMMYvuyVVSCojjQlzISFUT14VTn//iOARo=",
+      "url": "mirror://pypi/A/APC-Temp-fetch/APC-Temp-fetch-0.0.2.tar.gz",
+      "urls": [
+        "mirror://pypi/A/APC-Temp-fetch/APC-Temp-fetch-0.0.2.tar.gz"
+      ]
+    },
+    "version": "0.0.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
