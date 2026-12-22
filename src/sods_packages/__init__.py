@@ -170,6 +170,22 @@ from sods_packages.imported.nix_agebox import nix_agebox
 from sods_packages.imported.nix_agedu import nix_agedu
 from sods_packages.imported.nix_agenix_cli import nix_agenix_cli
 from sods_packages.imported.nix_agent_browser import nix_agent_browser
+from sods_packages.imported.nix_agentaps import nix_agentaps
+from sods_packages.imported.nix_agevault import nix_agevault
+from sods_packages.imported.nix_agg import nix_agg
+from sods_packages.imported.nix_agkozak_zsh_prompt import nix_agkozak_zsh_prompt
+from sods_packages.imported.nix_agneyastra import nix_agneyastra
+from sods_packages.imported.nix_agnos import nix_agnos
+from sods_packages.imported.nix_agola import nix_agola
+from sods_packages.imported.nix_agorakit import nix_agorakit
+from sods_packages.imported.nix_agru import nix_agru
+from sods_packages.imported.nix_aha import nix_aha
+from sods_packages.imported.nix_ahcpd import nix_ahcpd
+from sods_packages.imported.nix_ahk_x11 import nix_ahk_x11
+from sods_packages.imported.nix_ahoy import nix_ahoy
+from sods_packages.imported.nix_aiac import nix_aiac
+from sods_packages.imported.nix_aichat import nix_aichat
+from sods_packages.imported.nix_aide import nix_aide
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -348,6 +364,22 @@ PACKAGES: Map[str, Package] = Map([
   ('agedu', nix_agedu),
   ('agenix-cli', nix_agenix_cli),
   ('agent-browser', nix_agent_browser),
+  ('agentaps', nix_agentaps),
+  ('agevault', nix_agevault),
+  ('agg', nix_agg),
+  ('agkozak-zsh-prompt', nix_agkozak_zsh_prompt),
+  ('agneyastra', nix_agneyastra),
+  ('agnos', nix_agnos),
+  ('agola', nix_agola),
+  ('agorakit', nix_agorakit),
+  ('agru', nix_agru),
+  ('aha', nix_aha),
+  ('ahcpd', nix_ahcpd),
+  ('ahk_x11', nix_ahk_x11),
+  ('ahoy', nix_ahoy),
+  ('aiac', nix_aiac),
+  ('aichat', nix_aichat),
+  ('aide', nix_aide),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
