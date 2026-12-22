@@ -1,0 +1,31 @@
+{
+  "attr": "apple-sdk_26",
+  "error": "apple-sdk: unsupported source hash mode: recursive",
+  "metadata": {
+    "attr": "apple-sdk",
+    "buildSystem": "gnu",
+    "description": "Frameworks and libraries required for building packages on Darwin",
+    "homepage": "https://developer.apple.com",
+    "license": "",
+    "name": "apple-sdk-26.5",
+    "outputs": [
+      "out"
+    ],
+    "pname": "apple-sdk",
+    "source": {
+      "name": "macOS-SDK-26.5",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-IkDNtiO7PP4GI6OszCNWE1Xb4iepCUKwQHYUyc9NgNA=",
+      "url": "",
+      "urls": [
+        "https://swcdn.apple.com/content/downloads/09/08/047-91568-A_Y1CFZWQCD4/4xekpyz43i26dbp4enxfro8eb1q7wiujh5/CLTools_macOSNMOS_SDK.pkg",
+        "https://web.archive.org/web/20260512015547/https://swcdn.apple.com/content/downloads/09/08/047-91568-A_Y1CFZWQCD4/4xekpyz43i26dbp4enxfro8eb1q7wiujh5/CLTools_macOSNMOS_SDK.pkg"
+      ]
+    },
+    "version": "26.5"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

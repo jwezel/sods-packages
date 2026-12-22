@@ -460,6 +460,18 @@ from sods_packages.imported.nix_appcleaner import nix_appcleaner
 from sods_packages.imported.nix_appcsxcad import nix_appcsxcad
 from sods_packages.imported.nix_appgate_sdp import nix_appgate_sdp
 from sods_packages.imported.nix_appimageupdate import nix_appimageupdate
+from sods_packages.imported.nix_appindicator_sharp import nix_appindicator_sharp
+from sods_packages.imported.nix_appium_inspector import nix_appium_inspector
+from sods_packages.imported.nix_applesauce import nix_applesauce
+from sods_packages.imported.nix_applewin import nix_applewin
+from sods_packages.imported.nix_applgrid import nix_applgrid
+from sods_packages.imported.nix_application_title_bar import nix_application_title_bar
+from sods_packages.imported.nix_approxmc import nix_approxmc
+from sods_packages.imported.nix_apprun_cli import nix_apprun_cli
+from sods_packages.imported.nix_apps2samsung import nix_apps2samsung
+from sods_packages.imported.nix_apptainer import nix_apptainer
+from sods_packages.imported.nix_appvm import nix_appvm
+from sods_packages.imported.nix_apriltags import nix_apriltags
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -940,6 +952,18 @@ PACKAGES: Map[str, Package] = Map([
   ('appcsxcad', nix_appcsxcad),
   ('appgate-sdp', nix_appgate_sdp),
   ('appimageupdate', nix_appimageupdate),
+  ('appindicator-sharp', nix_appindicator_sharp),
+  ('appium-inspector', nix_appium_inspector),
+  ('applesauce', nix_applesauce),
+  ('applewin', nix_applewin),
+  ('applgrid', nix_applgrid),
+  ('application-title-bar', nix_application_title_bar),
+  ('approxmc', nix_approxmc),
+  ('apprun-cli', nix_apprun_cli),
+  ('apps2samsung', nix_apps2samsung),
+  ('apptainer', nix_apptainer),
+  ('appvm', nix_appvm),
+  ('apriltags', nix_apriltags),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

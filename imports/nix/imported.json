@@ -2729,6 +2729,78 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_appimageupdate"
   },
+  "appindicator-sharp": {
+    "attr": "appindicator-sharp",
+    "module": "nix_appindicator_sharp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_appindicator_sharp"
+  },
+  "appium-inspector": {
+    "attr": "appium-inspector",
+    "module": "nix_appium_inspector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_appium_inspector"
+  },
+  "applesauce": {
+    "attr": "applesauce",
+    "module": "nix_applesauce",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_applesauce"
+  },
+  "applewin": {
+    "attr": "applewin",
+    "module": "nix_applewin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_applewin"
+  },
+  "applgrid": {
+    "attr": "applgrid",
+    "module": "nix_applgrid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_applgrid"
+  },
+  "application-title-bar": {
+    "attr": "application-title-bar",
+    "module": "nix_application_title_bar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_application_title_bar"
+  },
+  "approxmc": {
+    "attr": "approxmc",
+    "module": "nix_approxmc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_approxmc"
+  },
+  "apprun-cli": {
+    "attr": "apprun-cli",
+    "module": "nix_apprun_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apprun_cli"
+  },
+  "apps2samsung": {
+    "attr": "apps2samsung",
+    "module": "nix_apps2samsung",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apps2samsung"
+  },
+  "apptainer": {
+    "attr": "apptainer",
+    "module": "nix_apptainer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apptainer"
+  },
+  "appvm": {
+    "attr": "appvm",
+    "module": "nix_appvm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_appvm"
+  },
+  "apriltags": {
+    "attr": "apriltag",
+    "module": "nix_apriltags",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apriltags"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",
