@@ -373,6 +373,20 @@ from sods_packages.imported.nix_anko import nix_anko
 from sods_packages.imported.nix_annot import nix_annot
 from sods_packages.imported.nix_anomaly_hex import nix_anomaly_hex
 from sods_packages.imported.nix_ansel import nix_ansel
+from sods_packages.imported.nix_ansible_language_server import nix_ansible_language_server
+from sods_packages.imported.nix_ansifilter import nix_ansifilter
+from sods_packages.imported.nix_ansilove import nix_ansilove
+from sods_packages.imported.nix_antares import nix_antares
+from sods_packages.imported.nix_ante import nix_ante
+from sods_packages.imported.nix_antidote import nix_antidote
+from sods_packages.imported.nix_antigen import nix_antigen
+from sods_packages.imported.nix_antigravity_acp import nix_antigravity_acp
+from sods_packages.imported.nix_antigravity_hub import nix_antigravity_hub
+from sods_packages.imported.nix_antigravity_ide import nix_antigravity_ide
+from sods_packages.imported.nix_antimatter_dimensions import nix_antimatter_dimensions
+from sods_packages.imported.nix_antimicrox import nix_antimicrox
+from sods_packages.imported.nix_antimony import nix_antimony
+from sods_packages.imported.nix_antiprism import nix_antiprism
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -766,6 +780,20 @@ PACKAGES: Map[str, Package] = Map([
   ('annot', nix_annot),
   ('anomaly-hex', nix_anomaly_hex),
   ('ansel', nix_ansel),
+  ('ansible-language-server', nix_ansible_language_server),
+  ('ansifilter', nix_ansifilter),
+  ('ansilove', nix_ansilove),
+  ('antares', nix_antares),
+  ('ante', nix_ante),
+  ('antidote', nix_antidote),
+  ('antigen', nix_antigen),
+  ('antigravity-acp', nix_antigravity_acp),
+  ('antigravity-hub', nix_antigravity_hub),
+  ('antigravity-ide', nix_antigravity_ide),
+  ('antimatter-dimensions', nix_antimatter_dimensions),
+  ('antimicrox', nix_antimicrox),
+  ('antimony', nix_antimony),
+  ('antiprism', nix_antiprism),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

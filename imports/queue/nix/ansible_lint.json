@@ -1,0 +1,31 @@
+{
+  "attr": "ansible-lint",
+  "error": "ansible-lint: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "ansible-lint",
+    "buildSystem": "gnu",
+    "description": "Best practices checker for Ansible",
+    "homepage": "https://github.com/ansible/ansible-lint",
+    "license": "MIT",
+    "name": "ansible-lint-26.11.1",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "ansible-lint",
+    "source": {
+      "name": "ansible_lint-26.11.1.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-QmT8rWwenrTx2O42kwLQ2QjpOXM48/sggUBxyuWtLU8=",
+      "url": "mirror://pypi/a/ansible_lint/ansible_lint-26.11.1.tar.gz",
+      "urls": [
+        "mirror://pypi/a/ansible_lint/ansible_lint-26.11.1.tar.gz"
+      ]
+    },
+    "version": "26.11.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

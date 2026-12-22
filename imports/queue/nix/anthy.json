@@ -1,0 +1,31 @@
+{
+  "attr": "anthy",
+  "error": "anthy: unsupported multiple outputs: dev",
+  "metadata": {
+    "attr": "anthy",
+    "buildSystem": "gnu",
+    "description": "Hiragana text to Kana Kanji mixed text Japanese input method",
+    "homepage": "https://web.archive.org/web/20250404073626/https://osdn.net/projects/anthy/",
+    "license": "GPL-2.0-or-later",
+    "name": "anthy-9100h",
+    "outputs": [
+      "out",
+      "dev"
+    ],
+    "pname": "anthy",
+    "source": {
+      "name": "anthy-9100h.tar.gz",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "0ism4zibcsa5nl77wwi12vdsfjys3waxcphn1p5s7d0qy1sz0mnj",
+      "url": "mirror://osdn/anthy/37536/anthy-9100h.tar.gz",
+      "urls": [
+        "mirror://osdn/anthy/37536/anthy-9100h.tar.gz"
+      ]
+    },
+    "version": "9100h"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

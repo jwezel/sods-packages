@@ -2207,6 +2207,90 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ansel"
   },
+  "ansible-language-server": {
+    "attr": "ansible-language-server",
+    "module": "nix_ansible_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ansible_language_server"
+  },
+  "ansifilter": {
+    "attr": "ansifilter",
+    "module": "nix_ansifilter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ansifilter"
+  },
+  "ansilove": {
+    "attr": "ansilove",
+    "module": "nix_ansilove",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ansilove"
+  },
+  "antares": {
+    "attr": "antares",
+    "module": "nix_antares",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antares"
+  },
+  "ante": {
+    "attr": "ante",
+    "module": "nix_ante",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ante"
+  },
+  "antidote": {
+    "attr": "antidote",
+    "module": "nix_antidote",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antidote"
+  },
+  "antigen": {
+    "attr": "antigen",
+    "module": "nix_antigen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antigen"
+  },
+  "antigravity-acp": {
+    "attr": "antigravity-acp",
+    "module": "nix_antigravity_acp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antigravity_acp"
+  },
+  "antigravity-hub": {
+    "attr": "antigravity-hub",
+    "module": "nix_antigravity_hub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antigravity_hub"
+  },
+  "antigravity-ide": {
+    "attr": "antigravity",
+    "module": "nix_antigravity_ide",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antigravity_ide"
+  },
+  "antimatter-dimensions": {
+    "attr": "antimatter-dimensions",
+    "module": "nix_antimatter_dimensions",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antimatter_dimensions"
+  },
+  "antimicrox": {
+    "attr": "antimicrox",
+    "module": "nix_antimicrox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antimicrox"
+  },
+  "antimony": {
+    "attr": "antimony",
+    "module": "nix_antimony",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antimony"
+  },
+  "antiprism": {
+    "attr": "antiprism",
+    "module": "nix_antiprism",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antiprism"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",

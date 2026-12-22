@@ -1,0 +1,31 @@
+{
+  "attr": "ansible-doctor",
+  "error": "ansible-doctor: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "ansible-doctor",
+    "buildSystem": "gnu",
+    "description": "Annotation based documentation for your Ansible roles",
+    "homepage": "https://github.com/thegeeklab/ansible-doctor",
+    "license": "GPL-3.0-only",
+    "name": "ansible-doctor-8.4.5",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "ansible-doctor",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v8.4.5",
+      "sha256": "sha256-Z7dqBVPe/+zPCCudWXcp7+lPDy/Q+51u/f/jtBcZea4=",
+      "url": "https://github.com/thegeeklab/ansible-doctor/archive/refs/tags/v8.4.5.tar.gz",
+      "urls": [
+        "https://github.com/thegeeklab/ansible-doctor/archive/refs/tags/v8.4.5.tar.gz"
+      ]
+    },
+    "version": "8.4.5"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

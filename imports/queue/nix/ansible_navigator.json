@@ -1,0 +1,31 @@
+{
+  "attr": "ansible-navigator",
+  "error": "ansible-navigator: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "ansible-navigator",
+    "buildSystem": "gnu",
+    "description": "Text-based user interface (TUI) for Ansible",
+    "homepage": "https://ansible.readthedocs.io/projects/navigator/",
+    "license": "Apache-2.0",
+    "name": "ansible-navigator-26.11.1",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "ansible-navigator",
+    "source": {
+      "name": "ansible_navigator-26.11.1.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-N6ndn0nRxq2GOQFxrQHZhAso29H9XVUI63ctSGgiJO8=",
+      "url": "mirror://pypi/a/ansible_navigator/ansible_navigator-26.11.1.tar.gz",
+      "urls": [
+        "mirror://pypi/a/ansible_navigator/ansible_navigator-26.11.1.tar.gz"
+      ]
+    },
+    "version": "26.11.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
