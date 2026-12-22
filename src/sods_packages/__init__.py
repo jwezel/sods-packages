@@ -33,6 +33,7 @@ from sods_packages.imported.nix_pkg_86box import nix_pkg_86box
 from sods_packages.imported.nix_pkg_90secondportraits import nix_pkg_90secondportraits
 from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
 from sods_packages.imported.nix_pkg_9ptls import nix_pkg_9ptls
+from sods_packages.imported.nix_ANTs import nix_ANTs
 from sods_packages.imported.nix_Albatross import nix_Albatross
 from sods_packages.imported.nix_SDL_audiolib import nix_SDL_audiolib
 from sods_packages.imported.nix_SDL_gfx import nix_SDL_gfx
@@ -388,6 +389,18 @@ from sods_packages.imported.nix_antimatter_dimensions import nix_antimatter_dime
 from sods_packages.imported.nix_antimicrox import nix_antimicrox
 from sods_packages.imported.nix_antimony import nix_antimony
 from sods_packages.imported.nix_antiprism import nix_antiprism
+from sods_packages.imported.nix_antiword import nix_antiword
+from sods_packages.imported.nix_antlr import nix_antlr
+from sods_packages.imported.nix_antonio import nix_antonio
+from sods_packages.imported.nix_antora import nix_antora
+from sods_packages.imported.nix_antora_lunr_extension import nix_antora_lunr_extension
+from sods_packages.imported.nix_antora_ui_default import nix_antora_ui_default
+from sods_packages.imported.nix_antsimulator import nix_antsimulator
+from sods_packages.imported.nix_antu_icons import nix_antu_icons
+from sods_packages.imported.nix_anubis import nix_anubis
+from sods_packages.imported.nix_anuko_time_tracker import nix_anuko_time_tracker
+from sods_packages.imported.nix_anup import nix_anup
+from sods_packages.imported.nix_any_nix_shell import nix_any_nix_shell
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -441,6 +454,7 @@ PACKAGES: Map[str, Package] = Map([
   ('90secondportraits', nix_pkg_90secondportraits),
   ('915resolution', nix_pkg_915resolution),
   ('9ptls', nix_pkg_9ptls),
+  ('ANTs', nix_ANTs),
   ('Albatross', nix_Albatross),
   ('SDL_audiolib', nix_SDL_audiolib),
   ('SDL_gfx', nix_SDL_gfx),
@@ -796,6 +810,18 @@ PACKAGES: Map[str, Package] = Map([
   ('antimicrox', nix_antimicrox),
   ('antimony', nix_antimony),
   ('antiprism', nix_antiprism),
+  ('antiword', nix_antiword),
+  ('antlr', nix_antlr),
+  ('antonio', nix_antonio),
+  ('antora', nix_antora),
+  ('antora-lunr-extension', nix_antora_lunr_extension),
+  ('antora-ui-default', nix_antora_ui_default),
+  ('antsimulator', nix_antsimulator),
+  ('antu-icons', nix_antu_icons),
+  ('anubis', nix_anubis),
+  ('anuko-time-tracker', nix_anuko_time_tracker),
+  ('anup', nix_anup),
+  ('any-nix-shell', nix_any_nix_shell),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

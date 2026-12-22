@@ -1,0 +1,30 @@
+{
+  "attr": "antlr2",
+  "error": "package name already imported from antlr: antlr",
+  "metadata": {
+    "attr": "antlr",
+    "buildSystem": "gnu",
+    "description": "Powerful parser generator",
+    "homepage": "https://www.antlr.org/",
+    "license": "BSD-3-Clause",
+    "name": "antlr-2.7.7",
+    "outputs": [
+      "out"
+    ],
+    "pname": "antlr",
+    "source": {
+      "name": "antlr-2.7.7.tar.gz",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "1ffvcwdw73id0dk6pj2mlxjvbg0662qacx4ylayqcxgg381fnfl5",
+      "url": "https://www.antlr2.org/download/antlr-2.7.7.tar.gz",
+      "urls": [
+        "https://www.antlr2.org/download/antlr-2.7.7.tar.gz"
+      ]
+    },
+    "version": "2.7.7"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

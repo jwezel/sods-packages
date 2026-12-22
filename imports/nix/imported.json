@@ -167,6 +167,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_9ptls"
   },
+  "ANTs": {
+    "attr": "ants",
+    "module": "nix_ANTs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ANTs"
+  },
   "Albatross": {
     "attr": "albatross",
     "module": "nix_Albatross",
@@ -2296,6 +2302,78 @@
     "module": "nix_antiprism",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_antiprism"
+  },
+  "antiword": {
+    "attr": "antiword",
+    "module": "nix_antiword",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antiword"
+  },
+  "antlr": {
+    "attr": "antlr",
+    "module": "nix_antlr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antlr"
+  },
+  "antonio": {
+    "attr": "antonio-font",
+    "module": "nix_antonio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antonio"
+  },
+  "antora": {
+    "attr": "antora",
+    "module": "nix_antora",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antora"
+  },
+  "antora-lunr-extension": {
+    "attr": "antora-lunr-extension",
+    "module": "nix_antora_lunr_extension",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antora_lunr_extension"
+  },
+  "antora-ui-default": {
+    "attr": "antora-ui-default",
+    "module": "nix_antora_ui_default",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antora_ui_default"
+  },
+  "antsimulator": {
+    "attr": "antsimulator",
+    "module": "nix_antsimulator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antsimulator"
+  },
+  "antu-icons": {
+    "attr": "antu-icons",
+    "module": "nix_antu_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antu_icons"
+  },
+  "anubis": {
+    "attr": "anubis",
+    "module": "nix_anubis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anubis"
+  },
+  "anuko-time-tracker": {
+    "attr": "anuko-time-tracker",
+    "module": "nix_anuko_time_tracker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anuko_time_tracker"
+  },
+  "anup": {
+    "attr": "anup",
+    "module": "nix_anup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anup"
+  },
+  "any-nix-shell": {
+    "attr": "any-nix-shell",
+    "module": "nix_any_nix_shell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_any_nix_shell"
   },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",

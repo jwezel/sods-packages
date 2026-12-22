@@ -1,0 +1,30 @@
+{
+  "attr": "anttweakbar",
+  "error": "AntTweakBar: unsupported source URL: mirror://sourceforge/project/anttweakbar/AntTweakBar_116.zip",
+  "metadata": {
+    "attr": "AntTweakBar",
+    "buildSystem": "gnu",
+    "description": "Add a light/intuitive GUI to OpenGL applications",
+    "homepage": "https://anttweakbar.sourceforge.net/",
+    "license": "Zlib",
+    "name": "AntTweakBar-1.16",
+    "outputs": [
+      "out"
+    ],
+    "pname": "AntTweakBar",
+    "source": {
+      "name": "AntTweakBar_116.zip",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "0z3frxpzf54cjs07m6kg09p7nljhr7140f4pznwi7srwq4cvgkpv",
+      "url": "mirror://sourceforge/project/anttweakbar/AntTweakBar_116.zip",
+      "urls": [
+        "mirror://sourceforge/project/anttweakbar/AntTweakBar_116.zip"
+      ]
+    },
+    "version": "1.16"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

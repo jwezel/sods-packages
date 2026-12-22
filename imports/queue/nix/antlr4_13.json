@@ -1,0 +1,30 @@
+{
+  "attr": "antlr4_13",
+  "error": "package name already imported from antlr: antlr",
+  "metadata": {
+    "attr": "antlr",
+    "buildSystem": "gnu",
+    "description": "Powerful parser generator",
+    "homepage": "https://www.antlr.org/",
+    "license": "BSD-3-Clause",
+    "name": "antlr-4.13.2",
+    "outputs": [
+      "out"
+    ],
+    "pname": "antlr",
+    "source": {
+      "name": "antlr-4.13.2-complete.jar",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-6uLfoRmmQydERnKv9j6ew1ogGA3FuAkLemq4USXfTXY=",
+      "url": "https://www.antlr.org/download/antlr-4.13.2-complete.jar",
+      "urls": [
+        "https://www.antlr.org/download/antlr-4.13.2-complete.jar"
+      ]
+    },
+    "version": "4.13.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
