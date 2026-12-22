@@ -119,6 +119,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_4ti2"
   },
+  "64gram": {
+    "attr": "_64gram",
+    "module": "nix_pkg_64gram",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_64gram"
+  },
   "6tunnel": {
     "attr": "_6tunnel",
     "module": "nix_pkg_6tunnel",
