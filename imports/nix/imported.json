@@ -107,6 +107,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_3proxy"
   },
+  "4th": {
+    "attr": "_4th",
+    "module": "nix_pkg_4th",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_4th"
+  },
   "4ti2": {
     "attr": "_4ti2",
     "module": "nix_pkg_4ti2",

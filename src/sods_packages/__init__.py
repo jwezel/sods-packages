@@ -23,6 +23,7 @@ from sods_packages.imported.nix_pkg_3beans import nix_pkg_3beans
 from sods_packages.imported.nix_pkg_3cpio import nix_pkg_3cpio
 from sods_packages.imported.nix_pkg_3mux import nix_pkg_3mux
 from sods_packages.imported.nix_pkg_3proxy import nix_pkg_3proxy
+from sods_packages.imported.nix_pkg_4th import nix_pkg_4th
 from sods_packages.imported.nix_pkg_4ti2 import nix_pkg_4ti2
 from sods_packages.imported.nix_pkg_6tunnel import nix_pkg_6tunnel
 from sods_packages.imported.nix_pkg_7_segment_font import nix_pkg_7_segment_font
@@ -430,6 +431,7 @@ PACKAGES: Map[str, Package] = Map([
   ('3cpio', nix_pkg_3cpio),
   ('3mux', nix_pkg_3mux),
   ('3proxy', nix_pkg_3proxy),
+  ('4th', nix_pkg_4th),
   ('4ti2', nix_pkg_4ti2),
   ('6tunnel', nix_pkg_6tunnel),
   ('7-segment-font', nix_pkg_7_segment_font),
