@@ -1,0 +1,31 @@
+{
+  "attr": "alt-ergo",
+  "error": "alt-ergo: unsupported multiple outputs: bin",
+  "metadata": {
+    "attr": "alt-ergo",
+    "buildSystem": "gnu",
+    "description": "High-performance theorem prover and SMT solver",
+    "homepage": "https://alt-ergo.ocamlpro.com/",
+    "license": "",
+    "name": "ocaml5.5.2-alt-ergo-2.6.5",
+    "outputs": [
+      "bin",
+      "out"
+    ],
+    "pname": "alt-ergo",
+    "source": {
+      "name": "alt-ergo-2.6.5.tbz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-iAmjBUOsalJlifcZjZ9IWDaRkJae/OszDmnkPEr1Lps=",
+      "url": "https://github.com/OCamlPro/alt-ergo/releases/download/v2.6.5/alt-ergo-2.6.5.tbz",
+      "urls": [
+        "https://github.com/OCamlPro/alt-ergo/releases/download/v2.6.5/alt-ergo-2.6.5.tbz"
+      ]
+    },
+    "version": "2.6.5"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

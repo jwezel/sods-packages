@@ -274,10 +274,27 @@ from sods_packages.imported.nix_alpnpass import nix_alpnpass
 from sods_packages.imported.nix_alps import nix_alps
 from sods_packages.imported.nix_alsa_scarlett_gui import nix_alsa_scarlett_gui
 from sods_packages.imported.nix_alsa_ucm_conf_asahi import nix_alsa_ucm_conf_asahi
+from sods_packages.imported.nix_alsaequal import nix_alsaequal
+from sods_packages.imported.nix_alt_tab_macos import nix_alt_tab_macos
+from sods_packages.imported.nix_altair import nix_altair
+from sods_packages.imported.nix_altermime import nix_altermime
+from sods_packages.imported.nix_alterx import nix_alterx
+from sods_packages.imported.nix_althttpd import nix_althttpd
+from sods_packages.imported.nix_altserver_linux import nix_altserver_linux
+from sods_packages.imported.nix_alttab import nix_alttab
+from sods_packages.imported.nix_altus import nix_altus
+from sods_packages.imported.nix_alure import nix_alure
+from sods_packages.imported.nix_alure2 import nix_alure2
+from sods_packages.imported.nix_alvr import nix_alvr
+from sods_packages.imported.nix_am2rlauncher import nix_am2rlauncher
+from sods_packages.imported.nix_amass import nix_amass
+from sods_packages.imported.nix_amazon_cloudwatch_agent import nix_amazon_cloudwatch_agent
+from sods_packages.imported.nix_amazon_ecr_credential_helper import nix_amazon_ecr_credential_helper
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
+from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
 from sods_packages.imported.nix_lastools import nix_lastools
 from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
 from sods_packages.imported.nix_lycheeslicer import nix_lycheeslicer
@@ -288,6 +305,7 @@ from sods_packages.imported.nix_marathon_infinity import nix_marathon_infinity
 from sods_packages.imported.nix_marathon_pheonix import nix_marathon_pheonix
 from sods_packages.imported.nix_marathon_red import nix_marathon_red
 from sods_packages.imported.nix_mma import nix_mma
+from sods_packages.imported.nix_opentracker import nix_opentracker
 from sods_packages.imported.nix_pathways_into_darkness import nix_pathways_into_darkness
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
 from sods_packages.imported.nix_rubicon_x import nix_rubicon_x
@@ -566,10 +584,27 @@ PACKAGES: Map[str, Package] = Map([
   ('alps', nix_alps),
   ('alsa-scarlett-gui', nix_alsa_scarlett_gui),
   ('alsa-ucm-conf-asahi', nix_alsa_ucm_conf_asahi),
+  ('alsaequal', nix_alsaequal),
+  ('alt-tab-macos', nix_alt_tab_macos),
+  ('altair', nix_altair),
+  ('altermime', nix_altermime),
+  ('alterx', nix_alterx),
+  ('althttpd', nix_althttpd),
+  ('altserver-linux', nix_altserver_linux),
+  ('alttab', nix_alttab),
+  ('altus', nix_altus),
+  ('alure', nix_alure),
+  ('alure2', nix_alure2),
+  ('alvr', nix_alvr),
+  ('am2rlauncher', nix_am2rlauncher),
+  ('amass', nix_amass),
+  ('amazon-cloudwatch-agent', nix_amazon_cloudwatch_agent),
+  ('amazon-ecr-credential-helper', nix_amazon_ecr_credential_helper),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
+  ('gtk-theme-framework', nix_gtk_theme_framework),
   ('lastools', nix_lastools),
   ('libxaw3d', nix_libxaw3d),
   ('lycheeslicer', nix_lycheeslicer),
@@ -580,6 +615,7 @@ PACKAGES: Map[str, Package] = Map([
   ('marathon-pheonix', nix_marathon_pheonix),
   ('marathon-red', nix_marathon_red),
   ('mma', nix_mma),
+  ('opentracker', nix_opentracker),
   ('pathways-into-darkness', nix_pathways_into_darkness),
   ('quadprogpp', nix_quadprogpp),
   ('rubicon-x', nix_rubicon_x),

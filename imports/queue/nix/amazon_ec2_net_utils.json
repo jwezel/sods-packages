@@ -1,0 +1,31 @@
+{
+  "attr": "amazon-ec2-net-utils",
+  "error": "amazon-ec2-net-utils: unsupported multiple outputs: man",
+  "metadata": {
+    "attr": "amazon-ec2-net-utils",
+    "buildSystem": "gnu",
+    "description": "Contains a set of utilities for managing elastic network interfaces on Amazon EC2",
+    "homepage": "https://github.com/amazonlinux/amazon-ec2-net-utils",
+    "license": "Apache-2.0",
+    "name": "amazon-ec2-net-utils-2.7.7",
+    "outputs": [
+      "out",
+      "man"
+    ],
+    "pname": "amazon-ec2-net-utils",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v2.7.7",
+      "sha256": "sha256-7dkVnjjupHVet/aY9SHtdswDTh2dWlhv0OVgYRRtKuI=",
+      "url": "https://github.com/amazonlinux/amazon-ec2-net-utils/archive/refs/tags/v2.7.7.tar.gz",
+      "urls": [
+        "https://github.com/amazonlinux/amazon-ec2-net-utils/archive/refs/tags/v2.7.7.tar.gz"
+      ]
+    },
+    "version": "2.7.7"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
