@@ -1,0 +1,33 @@
+{
+  "attr": "absolute",
+  "error": "absolute: unsupported multiple outputs: dev, doc, man",
+  "metadata": {
+    "attr": "absolute",
+    "buildSystem": "gnu",
+    "description": "A constraint solver based on abstract domains from the theory of abstract interpretation",
+    "homepage": "https://github.com/mpelleau/AbSolute",
+    "license": "LGPL-3.0-or-later",
+    "name": "ocaml5.5.2-absolute-0.3",
+    "outputs": [
+      "out",
+      "dev",
+      "man",
+      "doc"
+    ],
+    "pname": "absolute",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/0.3",
+      "sha256": "sha256-q2QxqZJn71MODJ1+Yf9m33qu8xERTqExMANqgk7aksQ=",
+      "url": "https://github.com/mpelleau/absolute/archive/refs/tags/0.3.tar.gz",
+      "urls": [
+        "https://github.com/mpelleau/absolute/archive/refs/tags/0.3.tar.gz"
+      ]
+    },
+    "version": "0.3"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

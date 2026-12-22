@@ -60,6 +60,17 @@ from sods_packages.imported.nix_abootimg import nix_abootimg
 from sods_packages.imported.nix_abpoa import nix_abpoa
 from sods_packages.imported.nix_abracadabra import nix_abracadabra
 from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_abtop import nix_abtop
+from sods_packages.imported.nix_abuild import nix_abuild
+from sods_packages.imported.nix_abuse import nix_abuse
+from sods_packages.imported.nix_acc import nix_acc
+from sods_packages.imported.nix_accuraterip_checksum import nix_accuraterip_checksum
+from sods_packages.imported.nix_acdi import nix_acdi
+from sods_packages.imported.nix_ace import nix_ace
+from sods_packages.imported.nix_ace_of_penguins import nix_ace_of_penguins
+from sods_packages.imported.nix_aces_container import nix_aces_container
+from sods_packages.imported.nix_acgtk import nix_acgtk
+from sods_packages.imported.nix_acl2 import nix_acl2
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -126,6 +137,17 @@ PACKAGES: Map[str, Package] = Map([
   ('abpoa', nix_abpoa),
   ('abracadabra', nix_abracadabra),
   ('abseil-cpp', nix_abseil_cpp),
+  ('abtop', nix_abtop),
+  ('abuild', nix_abuild),
+  ('abuse', nix_abuse),
+  ('acc', nix_acc),
+  ('accuraterip-checksum', nix_accuraterip_checksum),
+  ('acdi', nix_acdi),
+  ('ace', nix_ace),
+  ('ace-of-penguins', nix_ace_of_penguins),
+  ('aces-container', nix_aces_container),
+  ('acgtk', nix_acgtk),
+  ('acl2', nix_acl2),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),

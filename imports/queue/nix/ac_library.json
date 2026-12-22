@@ -1,0 +1,31 @@
+{
+  "attr": "ac-library",
+  "error": "ac-library: unsupported multiple outputs: dev",
+  "metadata": {
+    "attr": "ac-library",
+    "buildSystem": "cmake",
+    "description": "Official library of AtCoder",
+    "homepage": "https://github.com/atcoder/ac-library",
+    "license": "CC0-1.0",
+    "name": "ac-library-1.6",
+    "outputs": [
+      "dev",
+      "out"
+    ],
+    "pname": "ac-library",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v1.6",
+      "sha256": "sha256-1wwzN/JPS6daj1vDFuEN5z20tMdLfMvEKti0sxCVlHA=",
+      "url": "https://github.com/atcoder/ac-library.git",
+      "urls": [
+        "https://github.com/atcoder/ac-library.git"
+      ]
+    },
+    "version": "1.6"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

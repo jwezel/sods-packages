@@ -1,0 +1,30 @@
+{
+  "attr": "account-utils",
+  "error": "account-utils: unsupported build system: meson",
+  "metadata": {
+    "attr": "account-utils",
+    "buildSystem": "meson",
+    "description": "Services, utilities and PAM modules, which allow authentication and account management on systems with the NoNewPrivs flag set (no setuid/setgid binaries)",
+    "homepage": "https://github.com/thkukuk/account-utils",
+    "license": "",
+    "name": "account-utils-1.4.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "account-utils",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v1.4.0",
+      "sha256": "sha256-F0jM7qEpUjDjf0FTMfTNbD3WDoBShE0SyhDKzgI2K0k=",
+      "url": "https://github.com/thkukuk/account-utils/archive/refs/tags/v1.4.0.tar.gz",
+      "urls": [
+        "https://github.com/thkukuk/account-utils/archive/refs/tags/v1.4.0.tar.gz"
+      ]
+    },
+    "version": "1.4.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

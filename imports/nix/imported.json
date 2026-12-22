@@ -329,6 +329,72 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_abseil_cpp"
   },
+  "abtop": {
+    "attr": "abtop",
+    "module": "nix_abtop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abtop"
+  },
+  "abuild": {
+    "attr": "abuild",
+    "module": "nix_abuild",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abuild"
+  },
+  "abuse": {
+    "attr": "abuse",
+    "module": "nix_abuse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abuse"
+  },
+  "acc": {
+    "attr": "acc",
+    "module": "nix_acc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acc"
+  },
+  "accuraterip-checksum": {
+    "attr": "accuraterip-checksum",
+    "module": "nix_accuraterip_checksum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_accuraterip_checksum"
+  },
+  "acdi": {
+    "attr": "acdi",
+    "module": "nix_acdi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acdi"
+  },
+  "ace": {
+    "attr": "ace",
+    "module": "nix_ace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ace"
+  },
+  "ace-of-penguins": {
+    "attr": "ace-of-penguins",
+    "module": "nix_ace_of_penguins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ace_of_penguins"
+  },
+  "aces-container": {
+    "attr": "aces-container",
+    "module": "nix_aces_container",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aces_container"
+  },
+  "acgtk": {
+    "attr": "acgtk",
+    "module": "nix_acgtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acgtk"
+  },
+  "acl2": {
+    "attr": "acl2",
+    "module": "nix_acl2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acl2"
+  },
   "amb-plugins": {
     "attr": "AMB-plugins",
     "module": "nix_amb_plugins",

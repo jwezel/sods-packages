@@ -1,0 +1,31 @@
+{
+  "attr": "ack",
+  "error": "ack: unsupported multiple outputs: man",
+  "metadata": {
+    "attr": "ack",
+    "buildSystem": "gnu",
+    "description": "Grep-like tool tailored to working with large trees of source code",
+    "homepage": "https://beyondgrep.com",
+    "license": "Artistic-2.0",
+    "name": "perl5.42.3-ack-3.10.0",
+    "outputs": [
+      "out",
+      "man"
+    ],
+    "pname": "ack",
+    "source": {
+      "name": "ack-v3.10.0.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-Zeg8+zinH8pyXpoUqCAe6HHmKfxrECMeEwPdNQG6Vjo=",
+      "url": "mirror://cpan/authors/id/P/PE/PETDANCE/ack-v3.10.0.tar.gz",
+      "urls": [
+        "mirror://cpan/authors/id/P/PE/PETDANCE/ack-v3.10.0.tar.gz"
+      ]
+    },
+    "version": "3.10.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
