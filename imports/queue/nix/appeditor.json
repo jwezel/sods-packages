@@ -1,0 +1,30 @@
+{
+  "attr": "appeditor",
+  "error": "appeditor: unsupported build system: meson",
+  "metadata": {
+    "attr": "appeditor",
+    "buildSystem": "meson",
+    "description": "Edit the Pantheon desktop application menu",
+    "homepage": "https://github.com/donadigo/appeditor",
+    "license": "GPL-3.0-or-later",
+    "name": "appeditor-1.1.5",
+    "outputs": [
+      "out"
+    ],
+    "pname": "appeditor",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/1.1.5",
+      "sha256": "sha256-A0YasHw5osGrgUPiUPuRBnv1MR/Pth6jVHGEx/klOGY=",
+      "url": "https://github.com/donadigo/appeditor/archive/refs/tags/1.1.5.tar.gz",
+      "urls": [
+        "https://github.com/donadigo/appeditor/archive/refs/tags/1.1.5.tar.gz"
+      ]
+    },
+    "version": "1.1.5"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1,0 +1,30 @@
+{
+  "attr": "appfire-cli",
+  "error": "appfire-cli: unsupported source hash mode: recursive",
+  "metadata": {
+    "attr": "appfire-cli",
+    "buildSystem": "gnu",
+    "description": "Integrated family of CLIs for Atlassian, Atlassian-related, and other applications",
+    "homepage": "https://support.appfire.com/space/ACLI/60555464/Appfire+Command+Line+Interface+(CLI)",
+    "license": "",
+    "name": "appfire-cli-12.1.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "appfire-cli",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-6p8i5ec8IAygACdsdzP8g5u24mQZ7Ci684xuu/kAADo=",
+      "url": "https://appfire.atlassian.net/wiki/download/attachments/60562669/acli-12.1.0-distribution.zip",
+      "urls": [
+        "https://appfire.atlassian.net/wiki/download/attachments/60562669/acli-12.1.0-distribution.zip"
+      ]
+    },
+    "version": "12.1.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

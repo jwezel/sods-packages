@@ -2633,6 +2633,102 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_apngasm"
   },
+  "aporetic-bin": {
+    "attr": "aporetic-bin",
+    "module": "nix_aporetic_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aporetic_bin"
+  },
+  "apotris": {
+    "attr": "apotris",
+    "module": "nix_apotris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apotris"
+  },
+  "app-icon-preview": {
+    "attr": "app-icon-preview",
+    "module": "nix_app_icon_preview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_app_icon_preview"
+  },
+  "app2unit": {
+    "attr": "app2unit",
+    "module": "nix_app2unit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_app2unit"
+  },
+  "apparency": {
+    "attr": "apparency",
+    "module": "nix_apparency",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apparency"
+  },
+  "apparix": {
+    "attr": "apparix",
+    "module": "nix_apparix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apparix"
+  },
+  "apparmor-bin-utils": {
+    "attr": "apparmor-bin-utils",
+    "module": "nix_apparmor_bin_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apparmor_bin_utils"
+  },
+  "apparmor-init": {
+    "attr": "apparmor-init",
+    "module": "nix_apparmor_init",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apparmor_init"
+  },
+  "apparmor-pam": {
+    "attr": "apparmor-pam",
+    "module": "nix_apparmor_pam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apparmor_pam"
+  },
+  "apparmor-parser": {
+    "attr": "apparmor-parser",
+    "module": "nix_apparmor_parser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apparmor_parser"
+  },
+  "apparmor-profiles": {
+    "attr": "apparmor-profiles",
+    "module": "nix_apparmor_profiles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apparmor_profiles"
+  },
+  "apparmor-utils": {
+    "attr": "apparmor-utils",
+    "module": "nix_apparmor_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apparmor_utils"
+  },
+  "appcleaner": {
+    "attr": "appcleaner",
+    "module": "nix_appcleaner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_appcleaner"
+  },
+  "appcsxcad": {
+    "attr": "appcsxcad",
+    "module": "nix_appcsxcad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_appcsxcad"
+  },
+  "appgate-sdp": {
+    "attr": "appgate-sdp",
+    "module": "nix_appgate_sdp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_appgate_sdp"
+  },
+  "appimageupdate": {
+    "attr": "appimageupdate",
+    "module": "nix_appimageupdate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_appimageupdate"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",

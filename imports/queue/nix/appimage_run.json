@@ -1,0 +1,20 @@
+{
+  "attr": "appimage-run",
+  "error": "appimage-run: missing source metadata",
+  "metadata": {
+    "attr": "appimage-run",
+    "buildSystem": "gnu",
+    "description": "",
+    "homepage": "",
+    "license": "",
+    "name": "appimage-run-0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "appimage-run",
+    "source": null,
+    "version": "0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

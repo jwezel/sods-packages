@@ -444,6 +444,22 @@ from sods_packages.imported.nix_apktool import nix_apktool
 from sods_packages.imported.nix_apl2741_unicode import nix_apl2741_unicode
 from sods_packages.imported.nix_apl386 import nix_apl386
 from sods_packages.imported.nix_apngasm import nix_apngasm
+from sods_packages.imported.nix_aporetic_bin import nix_aporetic_bin
+from sods_packages.imported.nix_apotris import nix_apotris
+from sods_packages.imported.nix_app_icon_preview import nix_app_icon_preview
+from sods_packages.imported.nix_app2unit import nix_app2unit
+from sods_packages.imported.nix_apparency import nix_apparency
+from sods_packages.imported.nix_apparix import nix_apparix
+from sods_packages.imported.nix_apparmor_bin_utils import nix_apparmor_bin_utils
+from sods_packages.imported.nix_apparmor_init import nix_apparmor_init
+from sods_packages.imported.nix_apparmor_pam import nix_apparmor_pam
+from sods_packages.imported.nix_apparmor_parser import nix_apparmor_parser
+from sods_packages.imported.nix_apparmor_profiles import nix_apparmor_profiles
+from sods_packages.imported.nix_apparmor_utils import nix_apparmor_utils
+from sods_packages.imported.nix_appcleaner import nix_appcleaner
+from sods_packages.imported.nix_appcsxcad import nix_appcsxcad
+from sods_packages.imported.nix_appgate_sdp import nix_appgate_sdp
+from sods_packages.imported.nix_appimageupdate import nix_appimageupdate
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -908,6 +924,22 @@ PACKAGES: Map[str, Package] = Map([
   ('apl2741-unicode', nix_apl2741_unicode),
   ('apl386', nix_apl386),
   ('apngasm', nix_apngasm),
+  ('aporetic-bin', nix_aporetic_bin),
+  ('apotris', nix_apotris),
+  ('app-icon-preview', nix_app_icon_preview),
+  ('app2unit', nix_app2unit),
+  ('apparency', nix_apparency),
+  ('apparix', nix_apparix),
+  ('apparmor-bin-utils', nix_apparmor_bin_utils),
+  ('apparmor-init', nix_apparmor_init),
+  ('apparmor-pam', nix_apparmor_pam),
+  ('apparmor-parser', nix_apparmor_parser),
+  ('apparmor-profiles', nix_apparmor_profiles),
+  ('apparmor-utils', nix_apparmor_utils),
+  ('appcleaner', nix_appcleaner),
+  ('appcsxcad', nix_appcsxcad),
+  ('appgate-sdp', nix_appgate_sdp),
+  ('appimageupdate', nix_appimageupdate),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
