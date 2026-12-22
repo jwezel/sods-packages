@@ -23,6 +23,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_1fps"
   },
+  "1oom": {
+    "attr": "_1oom",
+    "module": "nix_pkg_1oom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_1oom"
+  },
   "1password": {
     "attr": "_1password-gui",
     "module": "nix_pkg_1password",
