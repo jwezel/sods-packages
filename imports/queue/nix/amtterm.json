@@ -1,0 +1,30 @@
+{
+  "attr": "amtterm",
+  "error": "amtterm: unsupported build system: meson",
+  "metadata": {
+    "attr": "amtterm",
+    "buildSystem": "meson",
+    "description": "Intel AMT\u00ae SoL client + tools",
+    "homepage": "https://gitlab.com/kraxel/amtterm",
+    "license": "GPL-2.0-or-later",
+    "name": "amtterm-1.8",
+    "outputs": [
+      "out"
+    ],
+    "pname": "amtterm",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/amtterm-1.8-1",
+      "sha256": "sha256-RedbapQgbtAeUmrz8hwuKeFusl/ePSspOjZxW8XYaag=",
+      "url": "https://gitlab.com/api/v4/projects/kraxel%2Famtterm/repository/archive.tar.gz?sha=refs%2Ftags%2Famtterm-1.8-1",
+      "urls": [
+        "https://gitlab.com/api/v4/projects/kraxel%2Famtterm/repository/archive.tar.gz?sha=refs%2Ftags%2Famtterm-1.8-1"
+      ]
+    },
+    "version": "1.8"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

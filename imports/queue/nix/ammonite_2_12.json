@@ -1,0 +1,30 @@
+{
+  "attr": "ammonite_2_12",
+  "error": "package name already imported from ammonite: ammonite",
+  "metadata": {
+    "attr": "ammonite",
+    "buildSystem": "gnu",
+    "description": "Improved Scala REPL, built for Scala 2.12",
+    "homepage": "https://github.com/com-lihaoyi/Ammonite",
+    "license": "MIT",
+    "name": "ammonite-3.0.9",
+    "outputs": [
+      "out"
+    ],
+    "pname": "ammonite",
+    "source": {
+      "name": "2.12-3.0.9",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-gMyTQDPmHsl6b3CBCsIHb/8z2FwL3+Txuz0siFgvSws=",
+      "url": "https://github.com/com-lihaoyi/Ammonite/releases/download/3.0.9/2.12-3.0.9",
+      "urls": [
+        "https://github.com/com-lihaoyi/Ammonite/releases/download/3.0.9/2.12-3.0.9"
+      ]
+    },
+    "version": "3.0.9"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

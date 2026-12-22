@@ -1,0 +1,20 @@
+{
+  "attr": "amoeba",
+  "error": "amoeba: missing source metadata",
+  "metadata": {
+    "attr": "amoeba",
+    "buildSystem": "gnu",
+    "description": "Fast-paced, polished OpenGL demonstration by Excess",
+    "homepage": "https://packages.qa.debian.org/a/amoeba.html",
+    "license": "GPL-2.0-only",
+    "name": "amoeba-1.1",
+    "outputs": [
+      "out"
+    ],
+    "pname": "amoeba",
+    "source": null,
+    "version": "1.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

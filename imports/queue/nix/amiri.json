@@ -1,0 +1,31 @@
+{
+  "attr": "amiri",
+  "error": "amiri: unsupported multiple outputs: doc",
+  "metadata": {
+    "attr": "amiri",
+    "buildSystem": "gnu",
+    "description": "Classical Arabic typeface in Naskh style",
+    "homepage": "https://www.amirifont.org/",
+    "license": "OFL-1.1",
+    "name": "amiri-1.003",
+    "outputs": [
+      "out",
+      "doc"
+    ],
+    "pname": "amiri",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-BsYPMBlRdzlkvyleZIxGDuGjmqhDlEJ4udj8zoKUSzA=",
+      "url": "https://github.com/aliftype/amiri/releases/download/1.003/Amiri-1.003.zip",
+      "urls": [
+        "https://github.com/aliftype/amiri/releases/download/1.003/Amiri-1.003.zip"
+      ]
+    },
+    "version": "1.003"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

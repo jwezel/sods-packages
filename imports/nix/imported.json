@@ -1859,6 +1859,90 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_amfora"
   },
+  "amiberry": {
+    "attr": "amiberry",
+    "module": "nix_amiberry",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amiberry"
+  },
+  "amidst": {
+    "attr": "amidst",
+    "module": "nix_amidst",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amidst"
+  },
+  "ammonite": {
+    "attr": "ammonite",
+    "module": "nix_ammonite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ammonite"
+  },
+  "amnezia-vpn": {
+    "attr": "amnezia-vpn",
+    "module": "nix_amnezia_vpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amnezia_vpn"
+  },
+  "amneziawg-go": {
+    "attr": "amneziawg-go",
+    "module": "nix_amneziawg_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amneziawg_go"
+  },
+  "amoeba-data": {
+    "attr": "amoeba-data",
+    "module": "nix_amoeba_data",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amoeba_data"
+  },
+  "among-sus-unstable": {
+    "attr": "among-sus",
+    "module": "nix_among_sus_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_among_sus_unstable"
+  },
+  "amp": {
+    "attr": "amp",
+    "module": "nix_amp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amp"
+  },
+  "amp-cli": {
+    "attr": "amp-cli",
+    "module": "nix_amp_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amp_cli"
+  },
+  "amqpcat": {
+    "attr": "amqpcat",
+    "module": "nix_amqpcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amqpcat"
+  },
+  "amrnb": {
+    "attr": "amrnb",
+    "module": "nix_amrnb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amrnb"
+  },
+  "amrwb": {
+    "attr": "amrwb",
+    "module": "nix_amrwb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amrwb"
+  },
+  "ams": {
+    "attr": "ams",
+    "module": "nix_ams",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ams"
+  },
+  "amule": {
+    "attr": "amule",
+    "module": "nix_amule",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amule"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",

@@ -315,6 +315,20 @@ from sods_packages.imported.nix_ament_cmake_core_jazzy import nix_ament_cmake_co
 from sods_packages.imported.nix_amf import nix_amf
 from sods_packages.imported.nix_amf_headers import nix_amf_headers
 from sods_packages.imported.nix_amfora import nix_amfora
+from sods_packages.imported.nix_amiberry import nix_amiberry
+from sods_packages.imported.nix_amidst import nix_amidst
+from sods_packages.imported.nix_ammonite import nix_ammonite
+from sods_packages.imported.nix_amnezia_vpn import nix_amnezia_vpn
+from sods_packages.imported.nix_amneziawg_go import nix_amneziawg_go
+from sods_packages.imported.nix_amoeba_data import nix_amoeba_data
+from sods_packages.imported.nix_among_sus_unstable import nix_among_sus_unstable
+from sods_packages.imported.nix_amp import nix_amp
+from sods_packages.imported.nix_amp_cli import nix_amp_cli
+from sods_packages.imported.nix_amqpcat import nix_amqpcat
+from sods_packages.imported.nix_amrnb import nix_amrnb
+from sods_packages.imported.nix_amrwb import nix_amrwb
+from sods_packages.imported.nix_ams import nix_ams
+from sods_packages.imported.nix_amule import nix_amule
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -649,6 +663,20 @@ PACKAGES: Map[str, Package] = Map([
   ('amf', nix_amf),
   ('amf-headers', nix_amf_headers),
   ('amfora', nix_amfora),
+  ('amiberry', nix_amiberry),
+  ('amidst', nix_amidst),
+  ('ammonite', nix_ammonite),
+  ('amnezia-vpn', nix_amnezia_vpn),
+  ('amneziawg-go', nix_amneziawg_go),
+  ('amoeba-data', nix_amoeba_data),
+  ('among-sus-unstable', nix_among_sus_unstable),
+  ('amp', nix_amp),
+  ('amp-cli', nix_amp_cli),
+  ('amqpcat', nix_amqpcat),
+  ('amrnb', nix_amrnb),
+  ('amrwb', nix_amrwb),
+  ('ams', nix_ams),
+  ('amule', nix_amule),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

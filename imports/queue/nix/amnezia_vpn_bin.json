@@ -1,0 +1,30 @@
+{
+  "attr": "amnezia-vpn-bin",
+  "error": "amnezia-vpn-bin: unsupported source hash mode: recursive",
+  "metadata": {
+    "attr": "amnezia-vpn-bin",
+    "buildSystem": "gnu",
+    "description": "Amnezia VPN Client (binary release)",
+    "homepage": "https://github.com/amnezia-vpn/amnezia-client",
+    "license": "GPL-3.0",
+    "name": "amnezia-vpn-bin-4.8.19.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "amnezia-vpn-bin",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-2bCP5yeaH0yQcjgwnrCgSnF1vafhrf+AlGyVPPgbK0k=",
+      "url": "https://github.com/amnezia-vpn/amnezia-client/releases/download/4.8.19.0/AmneziaVPN_4.8.19.0_linux_x64.tar",
+      "urls": [
+        "https://github.com/amnezia-vpn/amnezia-client/releases/download/4.8.19.0/AmneziaVPN_4.8.19.0_linux_x64.tar"
+      ]
+    },
+    "version": "4.8.19.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
