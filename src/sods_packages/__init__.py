@@ -401,6 +401,21 @@ from sods_packages.imported.nix_anubis import nix_anubis
 from sods_packages.imported.nix_anuko_time_tracker import nix_anuko_time_tracker
 from sods_packages.imported.nix_anup import nix_anup
 from sods_packages.imported.nix_any_nix_shell import nix_any_nix_shell
+from sods_packages.imported.nix_anydesk import nix_anydesk
+from sods_packages.imported.nix_anyrun import nix_anyrun
+from sods_packages.imported.nix_anyrun_provider import nix_anyrun_provider
+from sods_packages.imported.nix_anytone_emu import nix_anytone_emu
+from sods_packages.imported.nix_anytype import nix_anytype
+from sods_packages.imported.nix_anytype_cli import nix_anytype_cli
+from sods_packages.imported.nix_anytype_heart import nix_anytype_heart
+from sods_packages.imported.nix_anyzig import nix_anyzig
+from sods_packages.imported.nix_anyzls import nix_anyzls
+from sods_packages.imported.nix_aoc_cli import nix_aoc_cli
+from sods_packages.imported.nix_aocl_utils import nix_aocl_utils
+from sods_packages.imported.nix_aonsoku import nix_aonsoku
+from sods_packages.imported.nix_apache_answer import nix_apache_answer
+from sods_packages.imported.nix_apache_orc import nix_apache_orc
+from sods_packages.imported.nix_apache_users import nix_apache_users
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -822,6 +837,21 @@ PACKAGES: Map[str, Package] = Map([
   ('anuko-time-tracker', nix_anuko_time_tracker),
   ('anup', nix_anup),
   ('any-nix-shell', nix_any_nix_shell),
+  ('anydesk', nix_anydesk),
+  ('anyrun', nix_anyrun),
+  ('anyrun-provider', nix_anyrun_provider),
+  ('anytone-emu', nix_anytone_emu),
+  ('anytype', nix_anytype),
+  ('anytype-cli', nix_anytype_cli),
+  ('anytype-heart', nix_anytype_heart),
+  ('anyzig', nix_anyzig),
+  ('anyzls', nix_anyzls),
+  ('aoc-cli', nix_aoc_cli),
+  ('aocl-utils', nix_aocl_utils),
+  ('aonsoku', nix_aonsoku),
+  ('apache-answer', nix_apache_answer),
+  ('apache-orc', nix_apache_orc),
+  ('apache-users', nix_apache_users),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

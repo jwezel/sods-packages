@@ -1,0 +1,30 @@
+{
+  "attr": "apache-jena-fuseki",
+  "error": "apache-jena-fuseki: unsupported source URL: mirror://apache/jena/binaries/apache-jena-fuseki-5.1.0.tar.gz",
+  "metadata": {
+    "attr": "apache-jena-fuseki",
+    "buildSystem": "gnu",
+    "description": "SPARQL server",
+    "homepage": "https://jena.apache.org",
+    "license": "Apache-2.0",
+    "name": "apache-jena-fuseki-5.1.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "apache-jena-fuseki",
+    "source": {
+      "name": "apache-jena-fuseki-5.1.0.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-GcwXcLVM2txPC+kkHjEIpqK9dTkQEN9Jkka0EaJRO7Q=",
+      "url": "mirror://apache/jena/binaries/apache-jena-fuseki-5.1.0.tar.gz",
+      "urls": [
+        "mirror://apache/jena/binaries/apache-jena-fuseki-5.1.0.tar.gz"
+      ]
+    },
+    "version": "5.1.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

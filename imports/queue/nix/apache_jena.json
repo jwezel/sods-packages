@@ -1,0 +1,30 @@
+{
+  "attr": "apache-jena",
+  "error": "apache-jena: unsupported source URL: mirror://apache/jena/binaries/apache-jena-6.3.0.tar.gz",
+  "metadata": {
+    "attr": "apache-jena",
+    "buildSystem": "gnu",
+    "description": "RDF database",
+    "homepage": "https://jena.apache.org",
+    "license": "Apache-2.0",
+    "name": "apache-jena-6.3.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "apache-jena",
+    "source": {
+      "name": "apache-jena-6.3.0.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-QwOe1EtV7O6AEHIsuRApe0LV/TIcgGQu1Hcy/nFsrg8=",
+      "url": "mirror://apache/jena/binaries/apache-jena-6.3.0.tar.gz",
+      "urls": [
+        "mirror://apache/jena/binaries/apache-jena-6.3.0.tar.gz"
+      ]
+    },
+    "version": "6.3.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

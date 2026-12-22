@@ -1,0 +1,31 @@
+{
+  "attr": "ao3downloader",
+  "error": "ao3downloader: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "ao3downloader",
+    "buildSystem": "gnu",
+    "description": "Utility for downloading fanfiction in bulk from the Archive of Our Own",
+    "homepage": "https://nianeyna.dev/ao3downloader",
+    "license": "GPL-3.0",
+    "name": "ao3downloader-2026.7.0",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "ao3downloader",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v2026.7.0",
+      "sha256": "sha256-cyn4bWHKKfRGade8A1kAJRJzdcXCY46nGgVw5i0OUyQ=",
+      "url": "https://github.com/nianeyna/ao3downloader/archive/refs/tags/v2026.7.0.tar.gz",
+      "urls": [
+        "https://github.com/nianeyna/ao3downloader/archive/refs/tags/v2026.7.0.tar.gz"
+      ]
+    },
+    "version": "2026.7.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

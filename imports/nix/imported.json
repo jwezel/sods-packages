@@ -2375,6 +2375,96 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_any_nix_shell"
   },
+  "anydesk": {
+    "attr": "anydesk",
+    "module": "nix_anydesk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anydesk"
+  },
+  "anyrun": {
+    "attr": "anyrun",
+    "module": "nix_anyrun",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anyrun"
+  },
+  "anyrun-provider": {
+    "attr": "anyrun-provider",
+    "module": "nix_anyrun_provider",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anyrun_provider"
+  },
+  "anytone-emu": {
+    "attr": "anytone-emu",
+    "module": "nix_anytone_emu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anytone_emu"
+  },
+  "anytype": {
+    "attr": "anytype",
+    "module": "nix_anytype",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anytype"
+  },
+  "anytype-cli": {
+    "attr": "anytype-cli",
+    "module": "nix_anytype_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anytype_cli"
+  },
+  "anytype-heart": {
+    "attr": "anytype-heart",
+    "module": "nix_anytype_heart",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anytype_heart"
+  },
+  "anyzig": {
+    "attr": "anyzig",
+    "module": "nix_anyzig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anyzig"
+  },
+  "anyzls": {
+    "attr": "anyzls",
+    "module": "nix_anyzls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anyzls"
+  },
+  "aoc-cli": {
+    "attr": "aoc-cli",
+    "module": "nix_aoc_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aoc_cli"
+  },
+  "aocl-utils": {
+    "attr": "aocl-utils",
+    "module": "nix_aocl_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aocl_utils"
+  },
+  "aonsoku": {
+    "attr": "aonsoku",
+    "module": "nix_aonsoku",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aonsoku"
+  },
+  "apache-answer": {
+    "attr": "apache-answer",
+    "module": "nix_apache_answer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apache_answer"
+  },
+  "apache-orc": {
+    "attr": "apache-orc",
+    "module": "nix_apache_orc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apache_orc"
+  },
+  "apache-users": {
+    "attr": "apache-users",
+    "module": "nix_apache_users",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apache_users"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",

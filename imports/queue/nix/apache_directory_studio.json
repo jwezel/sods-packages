@@ -1,0 +1,30 @@
+{
+  "attr": "apache-directory-studio",
+  "error": "apache-directory-studio: unsupported source URL: mirror://apache/directory/studio/2.0.0.v20210717-M17/ApacheDirectoryStudio-2.0.0.v20210717-M17-linux.gtk.x86_64.tar.gz",
+  "metadata": {
+    "attr": "apache-directory-studio",
+    "buildSystem": "gnu",
+    "description": "Eclipse-based LDAP browser and directory client",
+    "homepage": "https://directory.apache.org/studio/",
+    "license": "Apache-2.0",
+    "name": "apache-directory-studio-2.0.0-M17",
+    "outputs": [
+      "out"
+    ],
+    "pname": "apache-directory-studio",
+    "source": {
+      "name": "ApacheDirectoryStudio-2.0.0.v20210717-M17-linux.gtk.x86_64.tar.gz",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "19zdspzv4n3mfgb1g45s3wh0vbvn6a9zjd4xi5x2afmdjkzlwxi4",
+      "url": "mirror://apache/directory/studio/2.0.0.v20210717-M17/ApacheDirectoryStudio-2.0.0.v20210717-M17-linux.gtk.x86_64.tar.gz",
+      "urls": [
+        "mirror://apache/directory/studio/2.0.0.v20210717-M17/ApacheDirectoryStudio-2.0.0.v20210717-M17-linux.gtk.x86_64.tar.gz"
+      ]
+    },
+    "version": "2.0.0-M17"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
