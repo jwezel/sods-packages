@@ -125,6 +125,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_64gram"
   },
+  "64tass": {
+    "attr": "_64tass",
+    "module": "nix_pkg_64tass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_64tass"
+  },
   "6tunnel": {
     "attr": "_6tunnel",
     "module": "nix_pkg_6tunnel",

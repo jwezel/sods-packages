@@ -26,6 +26,7 @@ from sods_packages.imported.nix_pkg_3proxy import nix_pkg_3proxy
 from sods_packages.imported.nix_pkg_4th import nix_pkg_4th
 from sods_packages.imported.nix_pkg_4ti2 import nix_pkg_4ti2
 from sods_packages.imported.nix_pkg_64gram import nix_pkg_64gram
+from sods_packages.imported.nix_pkg_64tass import nix_pkg_64tass
 from sods_packages.imported.nix_pkg_6tunnel import nix_pkg_6tunnel
 from sods_packages.imported.nix_pkg_7_segment_font import nix_pkg_7_segment_font
 from sods_packages.imported.nix_pkg_7kaa import nix_pkg_7kaa
@@ -496,7 +497,6 @@ from sods_packages.imported.nix_safehouse import nix_safehouse
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_stops import nix_stops
 from sods_packages.imported.nix_yuge import nix_yuge
-from sods_packages.ubuntu import UBUNTU_LIBRARIES
 
 PACKAGES: Map[str, Package] = Map([
   ('0xFFFF', nix_pkg_0xFFFF),
@@ -520,6 +520,7 @@ PACKAGES: Map[str, Package] = Map([
   ('4th', nix_pkg_4th),
   ('4ti2', nix_pkg_4ti2),
   ('64gram', nix_pkg_64gram),
+  ('64tass', nix_pkg_64tass),
   ('6tunnel', nix_pkg_6tunnel),
   ('7-segment-font', nix_pkg_7_segment_font),
   ('7kaa', nix_pkg_7kaa),
@@ -990,7 +991,6 @@ PACKAGES: Map[str, Package] = Map([
   ('sdl12-compat', nix_sdl12_compat),
   ('stops', nix_stops),
   ('yuge', nix_yuge),
-  *UBUNTU_LIBRARIES,
 ])
 
 __all__ = ['PACKAGES']
