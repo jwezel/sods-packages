@@ -1,0 +1,30 @@
+{
+  "attr": "alfis-nogui",
+  "error": "package name already imported from alfis: alfis",
+  "metadata": {
+    "attr": "alfis",
+    "buildSystem": "cargo",
+    "description": "Alternative Free Identity System",
+    "homepage": "https://alfis.name",
+    "license": "AGPL-3.0-only",
+    "name": "alfis-0.10.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "alfis",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v0.10.0",
+      "sha256": "sha256-guB9yGT+aliRORJE4iYKB2RAFuQOFkdzI0RCf0Y1pKI=",
+      "url": "https://github.com/Revertron/Alfis/archive/refs/tags/v0.10.0.tar.gz",
+      "urls": [
+        "https://github.com/Revertron/Alfis/archive/refs/tags/v0.10.0.tar.gz"
+      ]
+    },
+    "version": "0.10.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

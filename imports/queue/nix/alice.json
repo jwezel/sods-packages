@@ -1,0 +1,31 @@
+{
+  "attr": "alice",
+  "error": "alice: unsupported multiple outputs: webfont",
+  "metadata": {
+    "attr": "alice",
+    "buildSystem": "gnu",
+    "description": "Open-source font by Ksenia Erulevich",
+    "homepage": "https://github.com/cyrealtype/Alice",
+    "license": "OFL-1.1",
+    "name": "alice-2.003",
+    "outputs": [
+      "out",
+      "webfont"
+    ],
+    "pname": "alice",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-p+tE3DECfJyBIPyafGZ8jDYQ1lPb+iAnEwLyaUy7DW0=",
+      "url": "https://github.com/cyrealtype/Alice/releases/download/v2.003/Alice-v2.003.zip",
+      "urls": [
+        "https://github.com/cyrealtype/Alice/releases/download/v2.003/Alice-v2.003.zip"
+      ]
+    },
+    "version": "2.003"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

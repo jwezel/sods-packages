@@ -1,0 +1,31 @@
+{
+  "attr": "alerta-server",
+  "error": "alerta-server: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "alerta-server",
+    "buildSystem": "gnu",
+    "description": "Monitoring System server",
+    "homepage": "https://alerta.io",
+    "license": "Apache-2.0",
+    "name": "alerta-server-9.1.0",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "alerta-server",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v9.1.0",
+      "sha256": "sha256-w+DSMWrutn/8WOwIYtxFrIZ7VN5/w6jPPYhKMr+/rb4=",
+      "url": "https://github.com/alerta/alerta/archive/refs/tags/v9.1.0.tar.gz",
+      "urls": [
+        "https://github.com/alerta/alerta/archive/refs/tags/v9.1.0.tar.gz"
+      ]
+    },
+    "version": "9.1.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

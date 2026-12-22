@@ -1361,6 +1361,84 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_alejandra"
   },
+  "alertmanager-gotify-bridge": {
+    "attr": "alertmanager-gotify-bridge",
+    "module": "nix_alertmanager_gotify_bridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alertmanager_gotify_bridge"
+  },
+  "alertmanager-irc-relay": {
+    "attr": "alertmanager-irc-relay",
+    "module": "nix_alertmanager_irc_relay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alertmanager_irc_relay"
+  },
+  "alertmanager-ntfy": {
+    "attr": "alertmanager-ntfy",
+    "module": "nix_alertmanager_ntfy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alertmanager_ntfy"
+  },
+  "alertmanager-webhook-logger": {
+    "attr": "alertmanager-webhook-logger",
+    "module": "nix_alertmanager_webhook_logger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alertmanager_webhook_logger"
+  },
+  "alfaview": {
+    "attr": "alfaview",
+    "module": "nix_alfaview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alfaview"
+  },
+  "alfis": {
+    "attr": "alfis",
+    "module": "nix_alfis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alfis"
+  },
+  "alfred": {
+    "attr": "alfred",
+    "module": "nix_alfred",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alfred"
+  },
+  "algia": {
+    "attr": "algia",
+    "module": "nix_algia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_algia"
+  },
+  "alglib3": {
+    "attr": "alglib",
+    "module": "nix_alglib3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alglib3"
+  },
+  "algolia-cli": {
+    "attr": "algolia-cli",
+    "module": "nix_algolia_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_algolia_cli"
+  },
+  "ali": {
+    "attr": "ali",
+    "module": "nix_ali",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ali"
+  },
+  "aliae": {
+    "attr": "aliae",
+    "module": "nix_aliae",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aliae"
+  },
+  "alice-lg": {
+    "attr": "alice-lg",
+    "module": "nix_alice_lg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alice_lg"
+  },
   "amb-plugins": {
     "attr": "AMB-plugins",
     "module": "nix_amb_plugins",
@@ -1457,6 +1535,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_quadprogpp"
   },
+  "rubicon-x": {
+    "attr": "alephone-rubicon-x",
+    "module": "nix_rubicon_x",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rubicon_x"
+  },
   "safehouse": {
     "attr": "agent-safehouse",
     "module": "nix_safehouse",
@@ -1474,5 +1558,11 @@
     "module": "nix_stops",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_stops"
+  },
+  "yuge": {
+    "attr": "alephone-yuge",
+    "module": "nix_yuge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yuge"
   }
 }

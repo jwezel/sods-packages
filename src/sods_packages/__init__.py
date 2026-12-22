@@ -232,6 +232,19 @@ from sods_packages.imported.nix_alcove import nix_alcove
 from sods_packages.imported.nix_aldente import nix_aldente
 from sods_packages.imported.nix_ale import nix_ale
 from sods_packages.imported.nix_alejandra import nix_alejandra
+from sods_packages.imported.nix_alertmanager_gotify_bridge import nix_alertmanager_gotify_bridge
+from sods_packages.imported.nix_alertmanager_irc_relay import nix_alertmanager_irc_relay
+from sods_packages.imported.nix_alertmanager_ntfy import nix_alertmanager_ntfy
+from sods_packages.imported.nix_alertmanager_webhook_logger import nix_alertmanager_webhook_logger
+from sods_packages.imported.nix_alfaview import nix_alfaview
+from sods_packages.imported.nix_alfis import nix_alfis
+from sods_packages.imported.nix_alfred import nix_alfred
+from sods_packages.imported.nix_algia import nix_algia
+from sods_packages.imported.nix_alglib3 import nix_alglib3
+from sods_packages.imported.nix_algolia_cli import nix_algolia_cli
+from sods_packages.imported.nix_ali import nix_ali
+from sods_packages.imported.nix_aliae import nix_aliae
+from sods_packages.imported.nix_alice_lg import nix_alice_lg
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -248,9 +261,11 @@ from sods_packages.imported.nix_marathon_red import nix_marathon_red
 from sods_packages.imported.nix_mma import nix_mma
 from sods_packages.imported.nix_pathways_into_darkness import nix_pathways_into_darkness
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
+from sods_packages.imported.nix_rubicon_x import nix_rubicon_x
 from sods_packages.imported.nix_safehouse import nix_safehouse
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_stops import nix_stops
+from sods_packages.imported.nix_yuge import nix_yuge
 
 PACKAGES: Map[str, Package] = Map([
   ('0xFFFF', nix_pkg_0xFFFF),
@@ -480,6 +495,19 @@ PACKAGES: Map[str, Package] = Map([
   ('aldente', nix_aldente),
   ('ale', nix_ale),
   ('alejandra', nix_alejandra),
+  ('alertmanager-gotify-bridge', nix_alertmanager_gotify_bridge),
+  ('alertmanager-irc-relay', nix_alertmanager_irc_relay),
+  ('alertmanager-ntfy', nix_alertmanager_ntfy),
+  ('alertmanager-webhook-logger', nix_alertmanager_webhook_logger),
+  ('alfaview', nix_alfaview),
+  ('alfis', nix_alfis),
+  ('alfred', nix_alfred),
+  ('algia', nix_algia),
+  ('alglib3', nix_alglib3),
+  ('algolia-cli', nix_algolia_cli),
+  ('ali', nix_ali),
+  ('aliae', nix_aliae),
+  ('alice-lg', nix_alice_lg),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
@@ -496,9 +524,11 @@ PACKAGES: Map[str, Package] = Map([
   ('mma', nix_mma),
   ('pathways-into-darkness', nix_pathways_into_darkness),
   ('quadprogpp', nix_quadprogpp),
+  ('rubicon-x', nix_rubicon_x),
   ('safehouse', nix_safehouse),
   ('sdl12-compat', nix_sdl12_compat),
   ('stops', nix_stops),
+  ('yuge', nix_yuge),
 ])
 
 __all__ = ['PACKAGES']
