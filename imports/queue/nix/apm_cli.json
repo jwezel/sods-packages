@@ -1,0 +1,31 @@
+{
+  "attr": "apm-cli",
+  "error": "apm-cli: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "apm-cli",
+    "buildSystem": "gnu",
+    "description": "Agent Package Manager",
+    "homepage": "https://github.com/microsoft/apm",
+    "license": "MIT",
+    "name": "apm-cli-0.38.0",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "apm-cli",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v0.38.0",
+      "sha256": "sha256-3rMTcqLq/mjOaXUS4/9LRI1vvoi3ad8gIMyCZmGOCPg=",
+      "url": "https://github.com/microsoft/apm/archive/refs/tags/v0.38.0.tar.gz",
+      "urls": [
+        "https://github.com/microsoft/apm/archive/refs/tags/v0.38.0.tar.gz"
+      ]
+    },
+    "version": "0.38.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

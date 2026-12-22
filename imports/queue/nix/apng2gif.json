@@ -1,0 +1,30 @@
+{
+  "attr": "apng2gif",
+  "error": "apng2gif: unsupported source URL: mirror://sourceforge/apng2gif/apng2gif-1.8-src.zip",
+  "metadata": {
+    "attr": "apng2gif",
+    "buildSystem": "gnu",
+    "description": "Simple program that converts APNG files to animated GIF format",
+    "homepage": "https://apng2gif.sourceforge.net/",
+    "license": "Zlib",
+    "name": "apng2gif-1.8",
+    "outputs": [
+      "out"
+    ],
+    "pname": "apng2gif",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-qX8gmE0Lu2p15kL0y6cmX/bI0uk5Ehfi8ygt07BbgmU=",
+      "url": "mirror://sourceforge/apng2gif/apng2gif-1.8-src.zip",
+      "urls": [
+        "mirror://sourceforge/apng2gif/apng2gif-1.8-src.zip"
+      ]
+    },
+    "version": "1.8"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

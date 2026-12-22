@@ -432,6 +432,18 @@ from sods_packages.imported.nix_apgdiff import nix_apgdiff
 from sods_packages.imported.nix_aphorme import nix_aphorme
 from sods_packages.imported.nix_api_linter import nix_api_linter
 from sods_packages.imported.nix_apidog import nix_apidog
+from sods_packages.imported.nix_apify_cli import nix_apify_cli
+from sods_packages.imported.nix_apio_udev_rules import nix_apio_udev_rules
+from sods_packages.imported.nix_apitrace import nix_apitrace
+from sods_packages.imported.nix_apk_info import nix_apk_info
+from sods_packages.imported.nix_apkeditor import nix_apkeditor
+from sods_packages.imported.nix_apko import nix_apko
+from sods_packages.imported.nix_apkscope import nix_apkscope
+from sods_packages.imported.nix_apksigner import nix_apksigner
+from sods_packages.imported.nix_apktool import nix_apktool
+from sods_packages.imported.nix_apl2741_unicode import nix_apl2741_unicode
+from sods_packages.imported.nix_apl386 import nix_apl386
+from sods_packages.imported.nix_apngasm import nix_apngasm
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -884,6 +896,18 @@ PACKAGES: Map[str, Package] = Map([
   ('aphorme', nix_aphorme),
   ('api-linter', nix_api_linter),
   ('apidog', nix_apidog),
+  ('apify-cli', nix_apify_cli),
+  ('apio-udev-rules', nix_apio_udev_rules),
+  ('apitrace', nix_apitrace),
+  ('apk-info', nix_apk_info),
+  ('apkeditor', nix_apkeditor),
+  ('apko', nix_apko),
+  ('apkscope', nix_apkscope),
+  ('apksigner', nix_apksigner),
+  ('apktool', nix_apktool),
+  ('apl2741-unicode', nix_apl2741_unicode),
+  ('apl386', nix_apl386),
+  ('apngasm', nix_apngasm),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

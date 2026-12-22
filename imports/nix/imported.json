@@ -2561,6 +2561,78 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_apidog"
   },
+  "apify-cli": {
+    "attr": "apify-cli",
+    "module": "nix_apify_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apify_cli"
+  },
+  "apio-udev-rules": {
+    "attr": "apio-udev-rules",
+    "module": "nix_apio_udev_rules",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apio_udev_rules"
+  },
+  "apitrace": {
+    "attr": "apitrace",
+    "module": "nix_apitrace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apitrace"
+  },
+  "apk-info": {
+    "attr": "apk-info",
+    "module": "nix_apk_info",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apk_info"
+  },
+  "apkeditor": {
+    "attr": "apkeditor",
+    "module": "nix_apkeditor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apkeditor"
+  },
+  "apko": {
+    "attr": "apko",
+    "module": "nix_apko",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apko"
+  },
+  "apkscope": {
+    "attr": "apkscope",
+    "module": "nix_apkscope",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apkscope"
+  },
+  "apksigner": {
+    "attr": "apksigner",
+    "module": "nix_apksigner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apksigner"
+  },
+  "apktool": {
+    "attr": "apktool",
+    "module": "nix_apktool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apktool"
+  },
+  "apl2741-unicode": {
+    "attr": "apl2741-unicode",
+    "module": "nix_apl2741_unicode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apl2741_unicode"
+  },
+  "apl386": {
+    "attr": "apl386",
+    "module": "nix_apl386",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apl386"
+  },
+  "apngasm": {
+    "attr": "apngasm",
+    "module": "nix_apngasm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apngasm"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",

@@ -1,0 +1,31 @@
+{
+  "attr": "apkid",
+  "error": "apkid: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "apkid",
+    "buildSystem": "gnu",
+    "description": "Android Application Identifier",
+    "homepage": "https://github.com/rednaga/APKiD",
+    "license": "GPL-3.0-only",
+    "name": "apkid-3.1.0",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "apkid",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v3.1.0",
+      "sha256": "sha256-sX9HQUW+oB7vmlz3I0I/NwqOVGqR8j1WZXtDCISMkxY=",
+      "url": "https://github.com/rednaga/APKiD/archive/refs/tags/v3.1.0.tar.gz",
+      "urls": [
+        "https://github.com/rednaga/APKiD/archive/refs/tags/v3.1.0.tar.gz"
+      ]
+    },
+    "version": "3.1.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1,0 +1,31 @@
+{
+  "attr": "apl387",
+  "error": "apl387: unsupported multiple outputs: webfont",
+  "metadata": {
+    "attr": "apl387",
+    "buildSystem": "gnu",
+    "description": "Redrawn and extended version of Adrian Smith's classic APL385 font with clean rounded look",
+    "homepage": "https://dyalog.github.io/APL387",
+    "license": "Unlicense",
+    "name": "apl387-2026-11-24",
+    "outputs": [
+      "out",
+      "webfont"
+    ],
+    "pname": "apl387",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/2026-11-24",
+      "sha256": "sha256-IHxkt/plfdKm2PO60kRpxbtKbgkewOMYCumT993alwk=",
+      "url": "https://github.com/dyalog/APL387/archive/refs/tags/2026-11-24.tar.gz",
+      "urls": [
+        "https://github.com/dyalog/APL387/archive/refs/tags/2026-11-24.tar.gz"
+      ]
+    },
+    "version": "2026-11-24"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
