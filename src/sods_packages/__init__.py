@@ -102,6 +102,25 @@ from sods_packages.imported.nix_adbtuifm import nix_adbtuifm
 from sods_packages.imported.nix_adcli import nix_adcli
 from sods_packages.imported.nix_adcskiller import nix_adcskiller
 from sods_packages.imported.nix_add_determinism import nix_add_determinism
+from sods_packages.imported.nix_addchain import nix_addchain
+from sods_packages.imported.nix_addlicense import nix_addlicense
+from sods_packages.imported.nix_addr_book_combine import nix_addr_book_combine
+from sods_packages.imported.nix_adementary_theme import nix_adementary_theme
+from sods_packages.imported.nix_adenum import nix_adenum
+from sods_packages.imported.nix_adept import nix_adept
+from sods_packages.imported.nix_adguardhome import nix_adguardhome
+from sods_packages.imported.nix_adguardian import nix_adguardian
+from sods_packages.imported.nix_adhammer import nix_adhammer
+from sods_packages.imported.nix_adif_multitool import nix_adif_multitool
+from sods_packages.imported.nix_adios2 import nix_adios2
+from sods_packages.imported.nix_adlplug import nix_adlplug
+from sods_packages.imported.nix_adminer import nix_adminer
+from sods_packages.imported.nix_adminneo import nix_adminneo
+from sods_packages.imported.nix_adms import nix_adms
+from sods_packages.imported.nix_adno import nix_adno
+from sods_packages.imported.nix_adns import nix_adns
+from sods_packages.imported.nix_adolc import nix_adolc
+from sods_packages.imported.nix_adoptopenjdk_icedtea_web import nix_adoptopenjdk_icedtea_web
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -210,6 +229,25 @@ PACKAGES: Map[str, Package] = Map([
   ('adcli', nix_adcli),
   ('adcskiller', nix_adcskiller),
   ('add-determinism', nix_add_determinism),
+  ('addchain', nix_addchain),
+  ('addlicense', nix_addlicense),
+  ('addr-book-combine', nix_addr_book_combine),
+  ('adementary-theme', nix_adementary_theme),
+  ('adenum', nix_adenum),
+  ('adept', nix_adept),
+  ('adguardhome', nix_adguardhome),
+  ('adguardian', nix_adguardian),
+  ('adhammer', nix_adhammer),
+  ('adif-multitool', nix_adif_multitool),
+  ('adios2', nix_adios2),
+  ('adlplug', nix_adlplug),
+  ('adminer', nix_adminer),
+  ('adminneo', nix_adminneo),
+  ('adms', nix_adms),
+  ('adno', nix_adno),
+  ('adns', nix_adns),
+  ('adolc', nix_adolc),
+  ('adoptopenjdk-icedtea-web', nix_adoptopenjdk_icedtea_web),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),

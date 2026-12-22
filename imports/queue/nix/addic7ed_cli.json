@@ -1,0 +1,31 @@
+{
+  "attr": "addic7ed-cli",
+  "error": "addic7ed-cli: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "addic7ed-cli",
+    "buildSystem": "gnu",
+    "description": "Commandline access to addic7ed subtitles",
+    "homepage": "https://github.com/BenoitZugmeyer/addic7ed-cli",
+    "license": "MIT",
+    "name": "addic7ed-cli-1.4.6",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "addic7ed-cli",
+    "source": {
+      "name": "addic7ed-cli-1.4.6.tar.gz",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "182cpwxpdybsgl1nps850ysvvjbqlnx149kri4hxhgm58nqq0qf5",
+      "url": "mirror://pypi/a/addic7ed-cli/addic7ed-cli-1.4.6.tar.gz",
+      "urls": [
+        "mirror://pypi/a/addic7ed-cli/addic7ed-cli-1.4.6.tar.gz"
+      ]
+    },
+    "version": "1.4.6"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
