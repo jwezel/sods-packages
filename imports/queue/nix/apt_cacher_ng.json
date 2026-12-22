@@ -1,0 +1,30 @@
+{
+  "attr": "apt-cacher-ng",
+  "error": "apt-cacher-ng: unsupported source URL: mirror://debian/pool/main/a/apt-cacher-ng/apt-cacher-ng_3.7.5.orig.tar.xz",
+  "metadata": {
+    "attr": "apt-cacher-ng",
+    "buildSystem": "cmake",
+    "description": "Caching proxy specialized for Linux distribution files",
+    "homepage": "https://www.unix-ag.uni-kl.de/~bloch/acng/",
+    "license": "BSD-4-Clause",
+    "name": "apt-cacher-ng-3.7.5",
+    "outputs": [
+      "out"
+    ],
+    "pname": "apt-cacher-ng",
+    "source": {
+      "name": "apt-cacher-ng_3.7.5.orig.tar.xz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-LkiH1ocDljNJkqzNMx4Sy6ht/vhXUy9hC7BjWo4ykA0=",
+      "url": "mirror://debian/pool/main/a/apt-cacher-ng/apt-cacher-ng_3.7.5.orig.tar.xz",
+      "urls": [
+        "mirror://debian/pool/main/a/apt-cacher-ng/apt-cacher-ng_3.7.5.orig.tar.xz"
+      ]
+    },
+    "version": "3.7.5"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1,0 +1,31 @@
+{
+  "attr": "aprutil",
+  "error": "apr-util: unsupported multiple outputs: dev",
+  "metadata": {
+    "attr": "apr-util",
+    "buildSystem": "gnu",
+    "description": "Companion library to APR, the Apache Portable Runtime",
+    "homepage": "https://apr.apache.org/",
+    "license": "Apache-2.0",
+    "name": "apr-util-1.6.5",
+    "outputs": [
+      "out",
+      "dev"
+    ],
+    "pname": "apr-util",
+    "source": {
+      "name": "apr-util-1.6.5.tar.bz2",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-lt4d1vagR20tLnlkkm2MHdw7sOIQ4bGBLTulpFSjkuI=",
+      "url": "mirror://apache/apr/apr-util-1.6.5.tar.bz2",
+      "urls": [
+        "mirror://apache/apr/apr-util-1.6.5.tar.bz2"
+      ]
+    },
+    "version": "1.6.5"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

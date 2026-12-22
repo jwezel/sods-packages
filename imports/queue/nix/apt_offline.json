@@ -1,0 +1,32 @@
+{
+  "attr": "apt-offline",
+  "error": "apt-offline: unsupported multiple outputs: dist, man",
+  "metadata": {
+    "attr": "apt-offline",
+    "buildSystem": "gnu",
+    "description": "Offline APT package manager",
+    "homepage": "https://github.com/rickysarraf/apt-offline",
+    "license": "GPL-3.0-or-later",
+    "name": "apt-offline-1.8.6",
+    "outputs": [
+      "out",
+      "man",
+      "dist"
+    ],
+    "pname": "apt-offline",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v1.8.6",
+      "sha256": "sha256-PnU8vbEY+EpEv8D6Ap/iJqfwOWxpNytT+XDFCFD8XqU=",
+      "url": "https://github.com/rickysarraf/apt-offline/archive/refs/tags/v1.8.6.tar.gz",
+      "urls": [
+        "https://github.com/rickysarraf/apt-offline/archive/refs/tags/v1.8.6.tar.gz"
+      ]
+    },
+    "version": "1.8.6"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

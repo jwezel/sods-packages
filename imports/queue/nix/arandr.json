@@ -1,0 +1,31 @@
+{
+  "attr": "arandr",
+  "error": "arandr: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "arandr",
+    "buildSystem": "gnu",
+    "description": "Simple visual front end for XRandR",
+    "homepage": "https://christian.amsuess.com/tools/arandr/",
+    "license": "GPL-3.0-or-later",
+    "name": "arandr-0.1.11",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "arandr",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/0.1.11",
+      "sha256": "sha256-nQtfOKAnWKsy2DmvtRGJa4+Y9uGgX41BeHpd9m4d9YA=",
+      "url": "https://gitlab.com/api/v4/projects/arandr%2Farandr/repository/archive.tar.gz?sha=refs%2Ftags%2F0.1.11",
+      "urls": [
+        "https://gitlab.com/api/v4/projects/arandr%2Farandr/repository/archive.tar.gz?sha=refs%2Ftags%2F0.1.11"
+      ]
+    },
+    "version": "0.1.11"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

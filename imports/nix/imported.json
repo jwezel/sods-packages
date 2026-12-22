@@ -2813,6 +2813,108 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_apriltags"
   },
+  "aprx": {
+    "attr": "aprx",
+    "module": "nix_aprx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aprx"
+  },
+  "apt-dater": {
+    "attr": "apt-dater",
+    "module": "nix_apt_dater",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apt_dater"
+  },
+  "apt-mirror": {
+    "attr": "apt-mirror",
+    "module": "nix_apt_mirror",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apt_mirror"
+  },
+  "apt-swarm": {
+    "attr": "apt-swarm",
+    "module": "nix_apt_swarm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apt_swarm"
+  },
+  "aptakube": {
+    "attr": "aptakube",
+    "module": "nix_aptakube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aptakube"
+  },
+  "aptdec": {
+    "attr": "aptdec",
+    "module": "nix_aptdec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aptdec"
+  },
+  "aptly": {
+    "attr": "aptly",
+    "module": "nix_aptly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aptly"
+  },
+  "apulse": {
+    "attr": "apulse",
+    "module": "nix_apulse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apulse"
+  },
+  "apvlv": {
+    "attr": "apvlv",
+    "module": "nix_apvlv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apvlv"
+  },
+  "apx": {
+    "attr": "apx",
+    "module": "nix_apx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apx"
+  },
+  "aqbanking": {
+    "attr": "aqbanking",
+    "module": "nix_aqbanking",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aqbanking"
+  },
+  "aqua": {
+    "attr": "aqua",
+    "module": "nix_aqua",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aqua"
+  },
+  "aquosctl": {
+    "attr": "aquosctl",
+    "module": "nix_aquosctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aquosctl"
+  },
+  "arachne-pnr": {
+    "attr": "arachne-pnr",
+    "module": "nix_arachne_pnr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arachne_pnr"
+  },
+  "aragorn": {
+    "attr": "aragorn",
+    "module": "nix_aragorn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aragorn"
+  },
+  "aranym": {
+    "attr": "aranym",
+    "module": "nix_aranym",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aranym"
+  },
+  "arashi": {
+    "attr": "arashi",
+    "module": "nix_arashi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arashi"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",

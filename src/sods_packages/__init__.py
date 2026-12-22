@@ -474,6 +474,23 @@ from sods_packages.imported.nix_apps2samsung import nix_apps2samsung
 from sods_packages.imported.nix_apptainer import nix_apptainer
 from sods_packages.imported.nix_appvm import nix_appvm
 from sods_packages.imported.nix_apriltags import nix_apriltags
+from sods_packages.imported.nix_aprx import nix_aprx
+from sods_packages.imported.nix_apt_dater import nix_apt_dater
+from sods_packages.imported.nix_apt_mirror import nix_apt_mirror
+from sods_packages.imported.nix_apt_swarm import nix_apt_swarm
+from sods_packages.imported.nix_aptakube import nix_aptakube
+from sods_packages.imported.nix_aptdec import nix_aptdec
+from sods_packages.imported.nix_aptly import nix_aptly
+from sods_packages.imported.nix_apulse import nix_apulse
+from sods_packages.imported.nix_apvlv import nix_apvlv
+from sods_packages.imported.nix_apx import nix_apx
+from sods_packages.imported.nix_aqbanking import nix_aqbanking
+from sods_packages.imported.nix_aqua import nix_aqua
+from sods_packages.imported.nix_aquosctl import nix_aquosctl
+from sods_packages.imported.nix_arachne_pnr import nix_arachne_pnr
+from sods_packages.imported.nix_aragorn import nix_aragorn
+from sods_packages.imported.nix_aranym import nix_aranym
+from sods_packages.imported.nix_arashi import nix_arashi
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -968,6 +985,23 @@ PACKAGES: Map[str, Package] = Map([
   ('apptainer', nix_apptainer),
   ('appvm', nix_appvm),
   ('apriltags', nix_apriltags),
+  ('aprx', nix_aprx),
+  ('apt-dater', nix_apt_dater),
+  ('apt-mirror', nix_apt_mirror),
+  ('apt-swarm', nix_apt_swarm),
+  ('aptakube', nix_aptakube),
+  ('aptdec', nix_aptdec),
+  ('aptly', nix_aptly),
+  ('apulse', nix_apulse),
+  ('apvlv', nix_apvlv),
+  ('apx', nix_apx),
+  ('aqbanking', nix_aqbanking),
+  ('aqua', nix_aqua),
+  ('aquosctl', nix_aquosctl),
+  ('arachne-pnr', nix_arachne_pnr),
+  ('aragorn', nix_aragorn),
+  ('aranym', nix_aranym),
+  ('arashi', nix_arashi),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

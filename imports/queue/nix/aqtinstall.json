@@ -1,0 +1,31 @@
+{
+  "attr": "aqtinstall",
+  "error": "aqtinstall: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "aqtinstall",
+    "buildSystem": "gnu",
+    "description": "Unofficial Qt installer",
+    "homepage": "https://github.com/miurahr/aqtinstall",
+    "license": "MIT",
+    "name": "aqtinstall-3.3.0",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "aqtinstall",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v3.3.0",
+      "sha256": "sha256-CXG8GH1MSS2HhDA/SnqQP7mQG+/OfZ5P6JRG8ZIVlLs=",
+      "url": "https://github.com/miurahr/aqtinstall/archive/refs/tags/v3.3.0.tar.gz",
+      "urls": [
+        "https://github.com/miurahr/aqtinstall/archive/refs/tags/v3.3.0.tar.gz"
+      ]
+    },
+    "version": "3.3.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1,0 +1,32 @@
+{
+  "attr": "aquamarine",
+  "error": "aquamarine: unsupported multiple outputs: debug, dev",
+  "metadata": {
+    "attr": "aquamarine",
+    "buildSystem": "cmake",
+    "description": "Very light linux rendering backend library",
+    "homepage": "https://github.com/hyprwm/aquamarine",
+    "license": "BSD-3-Clause",
+    "name": "aquamarine-0.16.0",
+    "outputs": [
+      "out",
+      "dev",
+      "debug"
+    ],
+    "pname": "aquamarine",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v0.16.0",
+      "sha256": "sha256-/ccpiTctvwVY8msdVa3Ssj/iKV2LiY2+s72o0bUKFw4=",
+      "url": "https://github.com/hyprwm/aquamarine/archive/refs/tags/v0.16.0.tar.gz",
+      "urls": [
+        "https://github.com/hyprwm/aquamarine/archive/refs/tags/v0.16.0.tar.gz"
+      ]
+    },
+    "version": "0.16.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
