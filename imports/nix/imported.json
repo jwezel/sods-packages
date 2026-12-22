@@ -1709,11 +1709,137 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_amazon_ecr_credential_helper"
   },
+  "amazon-q-cli": {
+    "attr": "amazon-q-cli",
+    "module": "nix_amazon_q_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amazon_q_cli"
+  },
+  "amazon-ssm-agent": {
+    "attr": "amazon-ssm-agent",
+    "module": "nix_amazon_ssm_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amazon_ssm_agent"
+  },
   "amb-plugins": {
     "attr": "AMB-plugins",
     "module": "nix_amb_plugins",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_amb_plugins"
+  },
+  "amber": {
+    "attr": "amber",
+    "module": "nix_amber",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amber"
+  },
+  "amber-lang": {
+    "attr": "amber-lang",
+    "module": "nix_amber_lang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amber_lang"
+  },
+  "amber-lsp": {
+    "attr": "amber-lsp",
+    "module": "nix_amber_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amber_lsp"
+  },
+  "amber-secret": {
+    "attr": "amber-secret",
+    "module": "nix_amber_secret",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amber_secret"
+  },
+  "amberol": {
+    "attr": "amberol",
+    "module": "nix_amberol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amberol"
+  },
+  "amd-blis": {
+    "attr": "amd-blis",
+    "module": "nix_amd_blis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amd_blis"
+  },
+  "amd-libflame": {
+    "attr": "amd-libflame",
+    "module": "nix_amd_libflame",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amd_libflame"
+  },
+  "amd-ucodegen": {
+    "attr": "amd-ucodegen",
+    "module": "nix_amd_ucodegen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amd_ucodegen"
+  },
+  "amdctl": {
+    "attr": "amdctl",
+    "module": "nix_amdctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amdctl"
+  },
+  "amdenc": {
+    "attr": "amdenc",
+    "module": "nix_amdenc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amdenc"
+  },
+  "amdfwtool": {
+    "attr": "amdfwtool",
+    "module": "nix_amdfwtool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amdfwtool"
+  },
+  "amdgpu_top": {
+    "attr": "amdgpu_top",
+    "module": "nix_amdgpu_top",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amdgpu_top"
+  },
+  "amdtop": {
+    "attr": "amdtop",
+    "module": "nix_amdtop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amdtop"
+  },
+  "ameba": {
+    "attr": "ameba",
+    "module": "nix_ameba",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ameba"
+  },
+  "ameba-ls": {
+    "attr": "ameba-ls",
+    "module": "nix_ameba_ls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ameba_ls"
+  },
+  "ament-cmake-core-jazzy": {
+    "attr": "ament-cmake-core-jazzy",
+    "module": "nix_ament_cmake_core_jazzy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ament_cmake_core_jazzy"
+  },
+  "amf": {
+    "attr": "amf",
+    "module": "nix_amf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amf"
+  },
+  "amf-headers": {
+    "attr": "amf-headers",
+    "module": "nix_amf_headers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amf_headers"
+  },
+  "amfora": {
+    "attr": "amfora",
+    "module": "nix_amfora",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_amfora"
   },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",

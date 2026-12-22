@@ -290,7 +290,28 @@ from sods_packages.imported.nix_am2rlauncher import nix_am2rlauncher
 from sods_packages.imported.nix_amass import nix_amass
 from sods_packages.imported.nix_amazon_cloudwatch_agent import nix_amazon_cloudwatch_agent
 from sods_packages.imported.nix_amazon_ecr_credential_helper import nix_amazon_ecr_credential_helper
+from sods_packages.imported.nix_amazon_q_cli import nix_amazon_q_cli
+from sods_packages.imported.nix_amazon_ssm_agent import nix_amazon_ssm_agent
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
+from sods_packages.imported.nix_amber import nix_amber
+from sods_packages.imported.nix_amber_lang import nix_amber_lang
+from sods_packages.imported.nix_amber_lsp import nix_amber_lsp
+from sods_packages.imported.nix_amber_secret import nix_amber_secret
+from sods_packages.imported.nix_amberol import nix_amberol
+from sods_packages.imported.nix_amd_blis import nix_amd_blis
+from sods_packages.imported.nix_amd_libflame import nix_amd_libflame
+from sods_packages.imported.nix_amd_ucodegen import nix_amd_ucodegen
+from sods_packages.imported.nix_amdctl import nix_amdctl
+from sods_packages.imported.nix_amdenc import nix_amdenc
+from sods_packages.imported.nix_amdfwtool import nix_amdfwtool
+from sods_packages.imported.nix_amdgpu_top import nix_amdgpu_top
+from sods_packages.imported.nix_amdtop import nix_amdtop
+from sods_packages.imported.nix_ameba import nix_ameba
+from sods_packages.imported.nix_ameba_ls import nix_ameba_ls
+from sods_packages.imported.nix_ament_cmake_core_jazzy import nix_ament_cmake_core_jazzy
+from sods_packages.imported.nix_amf import nix_amf
+from sods_packages.imported.nix_amf_headers import nix_amf_headers
+from sods_packages.imported.nix_amfora import nix_amfora
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -600,7 +621,28 @@ PACKAGES: Map[str, Package] = Map([
   ('amass', nix_amass),
   ('amazon-cloudwatch-agent', nix_amazon_cloudwatch_agent),
   ('amazon-ecr-credential-helper', nix_amazon_ecr_credential_helper),
+  ('amazon-q-cli', nix_amazon_q_cli),
+  ('amazon-ssm-agent', nix_amazon_ssm_agent),
   ('amb-plugins', nix_amb_plugins),
+  ('amber', nix_amber),
+  ('amber-lang', nix_amber_lang),
+  ('amber-lsp', nix_amber_lsp),
+  ('amber-secret', nix_amber_secret),
+  ('amberol', nix_amberol),
+  ('amd-blis', nix_amd_blis),
+  ('amd-libflame', nix_amd_libflame),
+  ('amd-ucodegen', nix_amd_ucodegen),
+  ('amdctl', nix_amdctl),
+  ('amdenc', nix_amdenc),
+  ('amdfwtool', nix_amdfwtool),
+  ('amdgpu_top', nix_amdgpu_top),
+  ('amdtop', nix_amdtop),
+  ('ameba', nix_ameba),
+  ('ameba-ls', nix_ameba_ls),
+  ('ament-cmake-core-jazzy', nix_ament_cmake_core_jazzy),
+  ('amf', nix_amf),
+  ('amf-headers', nix_amf_headers),
+  ('amfora', nix_amfora),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

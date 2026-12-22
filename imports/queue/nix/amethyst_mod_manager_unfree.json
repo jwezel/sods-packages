@@ -1,0 +1,30 @@
+{
+  "attr": "amethyst-mod-manager-unfree",
+  "error": "amethyst-mod-manager: unsupported build system: meson",
+  "metadata": {
+    "attr": "amethyst-mod-manager",
+    "buildSystem": "meson",
+    "description": "Linux native mod manager for a variety of games",
+    "homepage": "https://github.com/ChrisDKN/Amethyst-Mod-Manager",
+    "license": "GPL-3.0-or-later",
+    "name": "amethyst-mod-manager-2.6.5",
+    "outputs": [
+      "out"
+    ],
+    "pname": "amethyst-mod-manager",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v2.6.5",
+      "sha256": "sha256-lSDqMeDeZipIyacO2iGoZQbIUF0R/1hwsZuoc5YuoKg=",
+      "url": "https://github.com/ChrisDKN/Amethyst-Mod-Manager/archive/refs/tags/v2.6.5.tar.gz",
+      "urls": [
+        "https://github.com/ChrisDKN/Amethyst-Mod-Manager/archive/refs/tags/v2.6.5.tar.gz"
+      ]
+    },
+    "version": "2.6.5"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
