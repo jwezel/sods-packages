@@ -13,6 +13,18 @@ from sods_packages.imported.nix_pkg_20kly import nix_pkg_20kly
 from sods_packages.imported.nix_pkg_2bwm import nix_pkg_2bwm
 from sods_packages.imported.nix_pkg_2ship2harkinian import nix_pkg_2ship2harkinian
 from sods_packages.imported.nix_pkg_389_ds_base import nix_pkg_389_ds_base
+from sods_packages.imported.nix_pkg_3beans import nix_pkg_3beans
+from sods_packages.imported.nix_pkg_3cpio import nix_pkg_3cpio
+from sods_packages.imported.nix_pkg_3mux import nix_pkg_3mux
+from sods_packages.imported.nix_pkg_3proxy import nix_pkg_3proxy
+from sods_packages.imported.nix_pkg_4ti2 import nix_pkg_4ti2
+from sods_packages.imported.nix_pkg_6tunnel import nix_pkg_6tunnel
+from sods_packages.imported.nix_pkg_7_segment_font import nix_pkg_7_segment_font
+from sods_packages.imported.nix_pkg_7kaa import nix_pkg_7kaa
+from sods_packages.imported.nix_pkg_7z2hashcat import nix_pkg_7z2hashcat
+from sods_packages.imported.nix_pkg_86box import nix_pkg_86box
+from sods_packages.imported.nix_pkg_90secondportraits import nix_pkg_90secondportraits
+from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
 from sods_packages.imported.nix_SDL_audiolib import nix_SDL_audiolib
 from sods_packages.imported.nix_SDL_gfx import nix_SDL_gfx
 from sods_packages.imported.nix_SDL_net import nix_SDL_net
@@ -38,6 +50,18 @@ PACKAGES: Map[str, Package] = Map([
   ('2bwm', nix_pkg_2bwm),
   ('2ship2harkinian', nix_pkg_2ship2harkinian),
   ('389-ds-base', nix_pkg_389_ds_base),
+  ('3beans', nix_pkg_3beans),
+  ('3cpio', nix_pkg_3cpio),
+  ('3mux', nix_pkg_3mux),
+  ('3proxy', nix_pkg_3proxy),
+  ('4ti2', nix_pkg_4ti2),
+  ('6tunnel', nix_pkg_6tunnel),
+  ('7-segment-font', nix_pkg_7_segment_font),
+  ('7kaa', nix_pkg_7kaa),
+  ('7z2hashcat', nix_pkg_7z2hashcat),
+  ('86box', nix_pkg_86box),
+  ('90secondportraits', nix_pkg_90secondportraits),
+  ('915resolution', nix_pkg_915resolution),
   ('SDL_audiolib', nix_SDL_audiolib),
   ('SDL_gfx', nix_SDL_gfx),
   ('SDL_net', nix_SDL_net),

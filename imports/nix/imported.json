@@ -47,6 +47,78 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_389_ds_base"
   },
+  "3beans": {
+    "attr": "_3beans",
+    "module": "nix_pkg_3beans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_3beans"
+  },
+  "3cpio": {
+    "attr": "_3cpio",
+    "module": "nix_pkg_3cpio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_3cpio"
+  },
+  "3mux": {
+    "attr": "_3mux",
+    "module": "nix_pkg_3mux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_3mux"
+  },
+  "3proxy": {
+    "attr": "_3proxy",
+    "module": "nix_pkg_3proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_3proxy"
+  },
+  "4ti2": {
+    "attr": "_4ti2",
+    "module": "nix_pkg_4ti2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_4ti2"
+  },
+  "6tunnel": {
+    "attr": "_6tunnel",
+    "module": "nix_pkg_6tunnel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_6tunnel"
+  },
+  "7-segment-font": {
+    "attr": "_7-segment-font",
+    "module": "nix_pkg_7_segment_font",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_7_segment_font"
+  },
+  "7kaa": {
+    "attr": "_7kaa",
+    "module": "nix_pkg_7kaa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_7kaa"
+  },
+  "7z2hashcat": {
+    "attr": "_7z2hashcat",
+    "module": "nix_pkg_7z2hashcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_7z2hashcat"
+  },
+  "86box": {
+    "attr": "_86Box",
+    "module": "nix_pkg_86box",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_86box"
+  },
+  "90secondportraits": {
+    "attr": "_90secondportraits",
+    "module": "nix_pkg_90secondportraits",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_90secondportraits"
+  },
+  "915resolution": {
+    "attr": "_915resolution",
+    "module": "nix_pkg_915resolution",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_915resolution"
+  },
   "SDL_audiolib": {
     "attr": "SDL_audiolib",
     "module": "nix_SDL_audiolib",

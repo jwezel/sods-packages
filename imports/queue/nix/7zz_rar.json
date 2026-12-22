@@ -1,0 +1,32 @@
+{
+  "attr": "_7zz-rar",
+  "error": "7zz: unsupported multiple outputs: doc, lib",
+  "metadata": {
+    "attr": "7zz",
+    "buildSystem": "gnu",
+    "description": "Command line version of the 7-Zip archiver utility",
+    "homepage": "https://7-zip.org",
+    "license": "LGPL-2.0-or-later OR BSD-3-Clause OR ",
+    "name": "7zz-26.06",
+    "outputs": [
+      "out",
+      "doc",
+      "lib"
+    ],
+    "pname": "7zz",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/26.06",
+      "sha256": "sha256-uHLCTqFPJdFG8RwSISiGAwSwNs3xN7tkofqMFlSwc5s=",
+      "url": "https://github.com/ip7z/7zip/archive/refs/tags/26.06.tar.gz",
+      "urls": [
+        "https://github.com/ip7z/7zip/archive/refs/tags/26.06.tar.gz"
+      ]
+    },
+    "version": "26.06"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
