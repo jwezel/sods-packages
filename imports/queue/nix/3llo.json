@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "_3llo",
   "error": "3llo: missing source metadata",
+  "last_triage_error": "3llo is a Ruby bundlerApp package (3llo 1.3.1 gem plus tty-prompt/pastel/tty-color/tty-cursor/tty-reader/tty-screen/wisper); its wrapper derivation exposes no src (the gem source lives under pkg.gems.3llo), and the host build toolchain has no ruby/gem/bundle interpreter and SODS has no Ruby build system, so the package cannot be built or run with available dependencies.",
   "metadata": {
     "attr": "3llo",
     "buildSystem": "gnu",
