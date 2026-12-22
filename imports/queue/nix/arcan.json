@@ -1,0 +1,33 @@
+{
+  "attr": "arcan",
+  "error": "arcan: unsupported multiple outputs: dev, lib, man",
+  "metadata": {
+    "attr": "arcan",
+    "buildSystem": "cmake",
+    "description": "Combined Display Server, Multimedia Framework, Game Engine",
+    "homepage": "https://arcan-fe.com/",
+    "license": "BSD-3-Clause OR GPL-2.0-or-later OR LGPL-2.0-or-later",
+    "name": "arcan-0.7.1",
+    "outputs": [
+      "out",
+      "dev",
+      "lib",
+      "man"
+    ],
+    "pname": "arcan",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/0.7.1",
+      "sha256": "sha256-rADO6xLkUa3iIOSOR96fr1mR7wAUJpsSPoVn+CTNyOo=",
+      "url": "https://codeberg.org/letoram/arcan/archive/refs/tags/0.7.1.tar.gz",
+      "urls": [
+        "https://codeberg.org/letoram/arcan/archive/refs/tags/0.7.1.tar.gz"
+      ]
+    },
+    "version": "0.7.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

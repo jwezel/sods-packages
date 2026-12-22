@@ -1,0 +1,28 @@
+{
+  "attr": "arch-install-scripts",
+  "error": "arch-install-scripts: unsupported source URL: missing",
+  "metadata": {
+    "attr": "arch-install-scripts",
+    "buildSystem": "gnu",
+    "description": "Useful scripts for installing Arch Linux",
+    "homepage": "https://github.com/archlinux/arch-install-scripts",
+    "license": "GPL-2.0-only",
+    "name": "arch-install-scripts-32",
+    "outputs": [
+      "out"
+    ],
+    "pname": "arch-install-scripts",
+    "source": {
+      "name": "arch-install-scripts-unresholved-32",
+      "outputHashAlgo": "",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "",
+      "url": null,
+      "urls": []
+    },
+    "version": "32"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

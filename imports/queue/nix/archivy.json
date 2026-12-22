@@ -1,0 +1,31 @@
+{
+  "attr": "archivy",
+  "error": "archivy: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "archivy",
+    "buildSystem": "gnu",
+    "description": "Self-hosted knowledge repository",
+    "homepage": "https://archivy.github.io",
+    "license": "MIT",
+    "name": "archivy-1.7.7",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "archivy",
+    "source": {
+      "name": "archivy-1.7.7.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-XFzWD4KAW5jt5BwXZvO0iZdJKpzC6dRkxNLv5N8XUfc=",
+      "url": "mirror://pypi/a/archivy/archivy-1.7.7.tar.gz",
+      "urls": [
+        "mirror://pypi/a/archivy/archivy-1.7.7.tar.gz"
+      ]
+    },
+    "version": "1.7.7"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1,0 +1,30 @@
+{
+  "attr": "arcticons-sans",
+  "error": "arcticons-sans: unsupported source hash mode: recursive",
+  "metadata": {
+    "attr": "arcticons-sans",
+    "buildSystem": "gnu",
+    "description": "Arcticons Sans",
+    "homepage": "https://github.com/arcticons-team/arcticons-font",
+    "license": "OFL-1.1",
+    "name": "arcticons-sans-0.593",
+    "outputs": [
+      "out"
+    ],
+    "pname": "arcticons-sans",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-OiLmSozKiVRbnefVMmPXRaKCHZb7brynfJew1NYrT0M=",
+      "url": "https://github.com/arcticons-team/arcticons-font/archive/refs/tags/0.593.zip",
+      "urls": [
+        "https://github.com/arcticons-team/arcticons-font/archive/refs/tags/0.593.zip"
+      ]
+    },
+    "version": "0.593"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

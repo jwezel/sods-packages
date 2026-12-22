@@ -1,0 +1,20 @@
+{
+  "attr": "arduino",
+  "error": "arduino: missing source metadata",
+  "metadata": {
+    "attr": "arduino",
+    "buildSystem": "gnu",
+    "description": "Open-source electronics prototyping platform",
+    "homepage": "https://www.arduino.cc/",
+    "license": "GPL-2.0",
+    "name": "arduino-1.8.19",
+    "outputs": [
+      "out"
+    ],
+    "pname": "arduino",
+    "source": null,
+    "version": "1.8.19"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

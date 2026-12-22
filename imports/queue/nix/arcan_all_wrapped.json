@@ -1,0 +1,20 @@
+{
+  "attr": "arcan-all-wrapped",
+  "error": "arcan-all-wrapped: missing source metadata",
+  "metadata": {
+    "attr": "arcan-all-wrapped",
+    "buildSystem": "gnu",
+    "description": "",
+    "homepage": "",
+    "license": "",
+    "name": "arcan-all-wrapped-0.7.1",
+    "outputs": [
+      "out"
+    ],
+    "pname": "arcan-all-wrapped",
+    "source": null,
+    "version": "0.7.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

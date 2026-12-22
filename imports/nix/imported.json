@@ -2915,11 +2915,77 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_arashi"
   },
+  "arc-icon-theme": {
+    "attr": "arc-icon-theme",
+    "module": "nix_arc_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arc_icon_theme"
+  },
+  "arc-kde-theme": {
+    "attr": "arc-kde-theme",
+    "module": "nix_arc_kde_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arc_kde_theme"
+  },
+  "arcanist": {
+    "attr": "arcanist",
+    "module": "nix_arcanist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arcanist"
+  },
+  "arcdps-log-manager": {
+    "attr": "arcdps-log-manager",
+    "module": "nix_arcdps_log_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arcdps_log_manager"
+  },
+  "archimede": {
+    "attr": "archimede",
+    "module": "nix_archimede",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_archimede"
+  },
+  "archipelago": {
+    "attr": "archipelago",
+    "module": "nix_archipelago",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_archipelago"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_archisteamfarm"
+  },
+  "archivemount": {
+    "attr": "archivemount",
+    "module": "nix_archivemount",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_archivemount"
+  },
+  "archon-lite": {
+    "attr": "archon-lite",
+    "module": "nix_archon_lite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_archon_lite"
+  },
+  "ardopc": {
+    "attr": "ardopc",
+    "module": "nix_ardopc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ardopc"
+  },
+  "ardugotools": {
+    "attr": "ardugotools",
+    "module": "nix_ardugotools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ardugotools"
+  },
+  "arduino-ci": {
+    "attr": "arduino-ci",
+    "module": "nix_arduino_ci",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arduino_ci"
   },
   "disnix-web-service": {
     "attr": "DisnixWebService",

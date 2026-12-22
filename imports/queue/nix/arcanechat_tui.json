@@ -1,0 +1,31 @@
+{
+  "attr": "arcanechat-tui",
+  "error": "arcanechat-tui: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "arcanechat-tui",
+    "buildSystem": "gnu",
+    "description": "Lightweight Delta Chat client",
+    "homepage": "https://github.com/ArcaneChat/arcanechat-tui",
+    "license": "GPL-3.0-or-later",
+    "name": "arcanechat-tui-0.12.0",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "arcanechat-tui",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v0.12.0",
+      "sha256": "sha256-seoXvlDG2xxdM9mAKe4Yo4juDslgrniv1LOTdXbplp0=",
+      "url": "https://github.com/ArcaneChat/arcanechat-tui/archive/refs/tags/v0.12.0.tar.gz",
+      "urls": [
+        "https://github.com/ArcaneChat/arcanechat-tui/archive/refs/tags/v0.12.0.tar.gz"
+      ]
+    },
+    "version": "0.12.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

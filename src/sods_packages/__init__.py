@@ -491,7 +491,18 @@ from sods_packages.imported.nix_arachne_pnr import nix_arachne_pnr
 from sods_packages.imported.nix_aragorn import nix_aragorn
 from sods_packages.imported.nix_aranym import nix_aranym
 from sods_packages.imported.nix_arashi import nix_arashi
+from sods_packages.imported.nix_arc_icon_theme import nix_arc_icon_theme
+from sods_packages.imported.nix_arc_kde_theme import nix_arc_kde_theme
+from sods_packages.imported.nix_arcanist import nix_arcanist
+from sods_packages.imported.nix_arcdps_log_manager import nix_arcdps_log_manager
+from sods_packages.imported.nix_archimede import nix_archimede
+from sods_packages.imported.nix_archipelago import nix_archipelago
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
+from sods_packages.imported.nix_archivemount import nix_archivemount
+from sods_packages.imported.nix_archon_lite import nix_archon_lite
+from sods_packages.imported.nix_ardopc import nix_ardopc
+from sods_packages.imported.nix_ardugotools import nix_ardugotools
+from sods_packages.imported.nix_arduino_ci import nix_arduino_ci
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
@@ -1002,7 +1013,18 @@ PACKAGES: Map[str, Package] = Map([
   ('aragorn', nix_aragorn),
   ('aranym', nix_aranym),
   ('arashi', nix_arashi),
+  ('arc-icon-theme', nix_arc_icon_theme),
+  ('arc-kde-theme', nix_arc_kde_theme),
+  ('arcanist', nix_arcanist),
+  ('arcdps-log-manager', nix_arcdps_log_manager),
+  ('archimede', nix_archimede),
+  ('archipelago', nix_archipelago),
   ('archisteamfarm', nix_archisteamfarm),
+  ('archivemount', nix_archivemount),
+  ('archon-lite', nix_archon_lite),
+  ('ardopc', nix_ardopc),
+  ('ardugotools', nix_ardugotools),
+  ('arduino-ci', nix_arduino_ci),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
   ('gtk-theme-framework', nix_gtk_theme_framework),

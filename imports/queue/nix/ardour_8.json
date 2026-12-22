@@ -1,0 +1,30 @@
+{
+  "attr": "ardour_8",
+  "error": "ardour: unsupported source URL: git://git.ardour.org/ardour/ardour.git",
+  "metadata": {
+    "attr": "ardour",
+    "buildSystem": "gnu",
+    "description": "Multi-track hard disk recording software",
+    "homepage": "https://ardour.org/",
+    "license": "GPL-2.0-or-later",
+    "name": "ardour-8.12",
+    "outputs": [
+      "out"
+    ],
+    "pname": "ardour",
+    "source": {
+      "name": "ardour",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "8.12",
+      "sha256": "sha256-4IgBQ53cwPA35YwNQyo+qBqsMGv+TLn6w1zaDX97erE=",
+      "url": "git://git.ardour.org/ardour/ardour.git",
+      "urls": [
+        "git://git.ardour.org/ardour/ardour.git"
+      ]
+    },
+    "version": "8.12"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

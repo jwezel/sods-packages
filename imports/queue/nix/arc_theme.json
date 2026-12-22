@@ -1,0 +1,30 @@
+{
+  "attr": "arc-theme",
+  "error": "arc-theme: unsupported build system: meson",
+  "metadata": {
+    "attr": "arc-theme",
+    "buildSystem": "meson",
+    "description": "Flat theme with transparent elements for GTK 3, GTK 2 and Gnome Shell",
+    "homepage": "https://github.com/jnsh/arc-theme",
+    "license": "GPL-3.0-only",
+    "name": "arc-theme-20221218-unstable-2025-10-18",
+    "outputs": [
+      "out"
+    ],
+    "pname": "arc-theme",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "94ac8c7d67d68de0cc688bbd4c3105b9815b446e",
+      "sha256": "sha256-vvZvJmsmeYcJT3xVQLg4tmYXEgHprWJls1fbxA3Jxnw=",
+      "url": "https://github.com/jnsh/arc-theme/archive/94ac8c7d67d68de0cc688bbd4c3105b9815b446e.tar.gz",
+      "urls": [
+        "https://github.com/jnsh/arc-theme/archive/94ac8c7d67d68de0cc688bbd4c3105b9815b446e.tar.gz"
+      ]
+    },
+    "version": "20221218-unstable-2025-10-18"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
