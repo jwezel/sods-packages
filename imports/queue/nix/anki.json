@@ -1,0 +1,33 @@
+{
+  "attr": "anki",
+  "error": "anki: unsupported multiple outputs: doc, lib, man",
+  "metadata": {
+    "attr": "anki",
+    "buildSystem": "cargo",
+    "description": "Spaced repetition flashcard program",
+    "homepage": "https://apps.ankiweb.net",
+    "license": "AGPL-3.0-or-later",
+    "name": "anki-26.09.4",
+    "outputs": [
+      "out",
+      "doc",
+      "man",
+      "lib"
+    ],
+    "pname": "anki",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "26.09.4",
+      "sha256": "sha256-T2bDhOHnP2cZQdzZqXvuCK+LwNzWAZsBZcHxVWNvlXU=",
+      "url": "https://github.com/ankitects/anki.git",
+      "urls": [
+        "https://github.com/ankitects/anki.git"
+      ]
+    },
+    "version": "26.09.4"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

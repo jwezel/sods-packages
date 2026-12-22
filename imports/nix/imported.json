@@ -2141,6 +2141,72 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ani_skip"
   },
+  "anilibria-winmaclinux": {
+    "attr": "anilibria-winmaclinux",
+    "module": "nix_anilibria_winmaclinux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anilibria_winmaclinux"
+  },
+  "animatch": {
+    "attr": "animatch",
+    "module": "nix_animatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_animatch"
+  },
+  "anime4k": {
+    "attr": "anime4k",
+    "module": "nix_anime4k",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anime4k"
+  },
+  "animeko": {
+    "attr": "animeko",
+    "module": "nix_animeko",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_animeko"
+  },
+  "ankama-launcher": {
+    "attr": "ankama-launcher",
+    "module": "nix_ankama_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ankama_launcher"
+  },
+  "anker-powerconf-c200-linux-tools": {
+    "attr": "anker-powerconf-c200-linux-tools",
+    "module": "nix_anker_powerconf_c200_linux_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anker_powerconf_c200_linux_tools"
+  },
+  "anki-sync-server": {
+    "attr": "anki-sync-server",
+    "module": "nix_anki_sync_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anki_sync_server"
+  },
+  "anko": {
+    "attr": "anko",
+    "module": "nix_anko",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anko"
+  },
+  "annot": {
+    "attr": "annot",
+    "module": "nix_annot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_annot"
+  },
+  "anomaly-hex": {
+    "attr": "anomaly-hex",
+    "module": "nix_anomaly_hex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anomaly_hex"
+  },
+  "ansel": {
+    "attr": "ansel",
+    "module": "nix_ansel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ansel"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",

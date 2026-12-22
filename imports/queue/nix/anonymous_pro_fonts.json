@@ -1,0 +1,30 @@
+{
+  "attr": "anonymous-pro-fonts",
+  "error": "anonymous-pro-fonts: unsupported source hash mode: recursive",
+  "metadata": {
+    "attr": "anonymous-pro-fonts",
+    "buildSystem": "gnu",
+    "description": "TrueType font set intended for source code",
+    "homepage": "https://www.marksimonson.com/fonts/view/anonymous-pro",
+    "license": "OFL-1.1",
+    "name": "anonymous-pro-fonts-1.002",
+    "outputs": [
+      "out"
+    ],
+    "pname": "anonymous-pro-fonts",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-FhyzV4By8XKN9EyukAknzml/7lUuV6Evnt6Ht3H6TUU=",
+      "url": "https://www.marksimonson.com/assets/content/fonts/AnonymousPro-1_002.zip",
+      "urls": [
+        "https://www.marksimonson.com/assets/content/fonts/AnonymousPro-1_002.zip"
+      ]
+    },
+    "version": "1.002"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1,0 +1,30 @@
+{
+  "attr": "ankacoder",
+  "error": "ankacoder: unsupported source hash mode: recursive",
+  "metadata": {
+    "attr": "ankacoder",
+    "buildSystem": "gnu",
+    "description": "Anka/Coder fonts",
+    "homepage": "https://code.google.com/archive/p/anka-coder-fonts",
+    "license": "OFL-1.1",
+    "name": "ankacoder-1.100",
+    "outputs": [
+      "out"
+    ],
+    "pname": "ankacoder",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-14ItaSQ/fO/WDq0O4SXGWnZgiM0kayJrWQgsKb7bsyY=",
+      "url": "https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/anka-coder-fonts/AnkaCoder.1.100.zip",
+      "urls": [
+        "https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/anka-coder-fonts/AnkaCoder.1.100.zip"
+      ]
+    },
+    "version": "1.100"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

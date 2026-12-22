@@ -1,0 +1,30 @@
+{
+  "attr": "annotation-mono",
+  "error": "annotation-mono: unsupported source hash mode: recursive",
+  "metadata": {
+    "attr": "annotation-mono",
+    "buildSystem": "gnu",
+    "description": "Lovingly crafted handwriting-style monospace font",
+    "homepage": "https://github.com/qwerasd205/AnnotationMono",
+    "license": "OFL-1.1",
+    "name": "annotation-mono-0.4",
+    "outputs": [
+      "out"
+    ],
+    "pname": "annotation-mono",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-6DEYTYAENNY/5oD9us9f7VtPae/it7qrFC3/UT1J+Qg=",
+      "url": "https://github.com/qwerasd205/AnnotationMono/releases/download/v0.4/AnnotationMono_v0.4.zip",
+      "urls": [
+        "https://github.com/qwerasd205/AnnotationMono/releases/download/v0.4/AnnotationMono_v0.4.zip"
+      ]
+    },
+    "version": "0.4"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

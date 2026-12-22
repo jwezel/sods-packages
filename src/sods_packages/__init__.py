@@ -362,6 +362,17 @@ from sods_packages.imported.nix_angsd import nix_angsd
 from sods_packages.imported.nix_angular_language_server import nix_angular_language_server
 from sods_packages.imported.nix_ani_cli import nix_ani_cli
 from sods_packages.imported.nix_ani_skip import nix_ani_skip
+from sods_packages.imported.nix_anilibria_winmaclinux import nix_anilibria_winmaclinux
+from sods_packages.imported.nix_animatch import nix_animatch
+from sods_packages.imported.nix_anime4k import nix_anime4k
+from sods_packages.imported.nix_animeko import nix_animeko
+from sods_packages.imported.nix_ankama_launcher import nix_ankama_launcher
+from sods_packages.imported.nix_anker_powerconf_c200_linux_tools import nix_anker_powerconf_c200_linux_tools
+from sods_packages.imported.nix_anki_sync_server import nix_anki_sync_server
+from sods_packages.imported.nix_anko import nix_anko
+from sods_packages.imported.nix_annot import nix_annot
+from sods_packages.imported.nix_anomaly_hex import nix_anomaly_hex
+from sods_packages.imported.nix_ansel import nix_ansel
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -744,6 +755,17 @@ PACKAGES: Map[str, Package] = Map([
   ('angular-language-server', nix_angular_language_server),
   ('ani-cli', nix_ani_cli),
   ('ani-skip', nix_ani_skip),
+  ('anilibria-winmaclinux', nix_anilibria_winmaclinux),
+  ('animatch', nix_animatch),
+  ('anime4k', nix_anime4k),
+  ('animeko', nix_animeko),
+  ('ankama-launcher', nix_ankama_launcher),
+  ('anker-powerconf-c200-linux-tools', nix_anker_powerconf_c200_linux_tools),
+  ('anki-sync-server', nix_anki_sync_server),
+  ('anko', nix_anko),
+  ('annot', nix_annot),
+  ('anomaly-hex', nix_anomaly_hex),
+  ('ansel', nix_ansel),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

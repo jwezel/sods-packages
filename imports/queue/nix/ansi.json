@@ -1,0 +1,30 @@
+{
+  "attr": "ansi",
+  "error": "ansi-escape-sequences-cli: unsupported source hash mode: recursive",
+  "metadata": {
+    "attr": "ansi-escape-sequences-cli",
+    "buildSystem": "cargo",
+    "description": "Quickly get ANSI escape sequences",
+    "homepage": "https://github.com/phip1611/ansi-escape-sequences-cli",
+    "license": "MIT",
+    "name": "ansi-escape-sequences-cli-0.2.3",
+    "outputs": [
+      "out"
+    ],
+    "pname": "ansi-escape-sequences-cli",
+    "source": {
+      "name": "ansi-escape-sequences-cli-0.2.3.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-/dyvhgNUPitSUGtQSEMPGqHED1YNGSKumIY6Rj0hnH0=",
+      "url": "https://static.crates.io/crates/ansi-escape-sequences-cli/0.2.3/download",
+      "urls": [
+        "https://static.crates.io/crates/ansi-escape-sequences-cli/0.2.3/download"
+      ]
+    },
+    "version": "0.2.3"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

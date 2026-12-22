@@ -1,0 +1,30 @@
+{
+  "attr": "annotator",
+  "error": "annotator: unsupported build system: meson",
+  "metadata": {
+    "attr": "annotator",
+    "buildSystem": "meson",
+    "description": "Image annotation for Elementary OS",
+    "homepage": "https://github.com/phase1geo/Annotator",
+    "license": "GPL-3.0-or-later",
+    "name": "annotator-2.0.3",
+    "outputs": [
+      "out"
+    ],
+    "pname": "annotator",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/2.0.3",
+      "sha256": "sha256-sDrm3e2LuCyxopNoMRn3anXnrHVJzvDeqBNvEE//4rM=",
+      "url": "https://github.com/phase1geo/annotator/archive/refs/tags/2.0.3.tar.gz",
+      "urls": [
+        "https://github.com/phase1geo/annotator/archive/refs/tags/2.0.3.tar.gz"
+      ]
+    },
+    "version": "2.0.3"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

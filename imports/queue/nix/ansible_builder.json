@@ -1,0 +1,31 @@
+{
+  "attr": "ansible-builder",
+  "error": "ansible-builder: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "ansible-builder",
+    "buildSystem": "gnu",
+    "description": "Ansible execution environment builder",
+    "homepage": "https://ansible-builder.readthedocs.io/en/stable/",
+    "license": "Apache-2.0",
+    "name": "ansible-builder-3.2.0",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "ansible-builder",
+    "source": {
+      "name": "ansible_builder-3.2.0.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-jNhjkBESeqpQRv1g5WrnU+tZkGG/ST7KLGt1xUz8YhI=",
+      "url": "mirror://pypi/a/ansible_builder/ansible_builder-3.2.0.tar.gz",
+      "urls": [
+        "mirror://pypi/a/ansible_builder/ansible_builder-3.2.0.tar.gz"
+      ]
+    },
+    "version": "3.2.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
