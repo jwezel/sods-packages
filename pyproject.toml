@@ -1,0 +1,16 @@
+[build-system]
+requires = ["poetry-core>=2.0"]
+build-backend = "poetry.core.masonry.api"
+
+[project]
+name = "sods-packages"
+version = "0.1.0"
+description = "Nixpkgs packages imported for SODS"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.entry-points."sods.package_sets"]
+nix = "sods_packages:PACKAGES"
+
+[tool.poetry]
+packages = [{ include = "sods_packages", from = "src" }]
