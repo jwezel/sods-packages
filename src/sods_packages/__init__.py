@@ -12,6 +12,7 @@ from sods_packages.imported.nix_pkg_1fps import nix_pkg_1fps
 from sods_packages.imported.nix_pkg_1oom import nix_pkg_1oom
 from sods_packages.imported.nix_pkg_1password import nix_pkg_1password
 from sods_packages.imported.nix_pkg_1password_cli import nix_pkg_1password_cli
+from sods_packages.imported.nix_pkg_1password_gui_beta import nix_pkg_1password_gui_beta
 from sods_packages.imported.nix_pkg_2048_in_terminal import nix_pkg_2048_in_terminal
 from sods_packages.imported.nix_pkg_20kly import nix_pkg_20kly
 from sods_packages.imported.nix_pkg_2bwm import nix_pkg_2bwm
@@ -344,6 +345,7 @@ PACKAGES: Map[str, Package] = Map([
   ('1oom', nix_pkg_1oom),
   ('1password', nix_pkg_1password),
   ('1password-cli', nix_pkg_1password_cli),
+  ('1password-gui-beta', nix_pkg_1password_gui_beta),
   ('2048-in-terminal', nix_pkg_2048_in_terminal),
   ('20kly', nix_pkg_20kly),
   ('2bwm', nix_pkg_2bwm),
