@@ -222,13 +222,29 @@ from sods_packages.imported.nix_alan import nix_alan
 from sods_packages.imported.nix_alan2 import nix_alan2
 from sods_packages.imported.nix_alarm_clock_applet import nix_alarm_clock_applet
 from sods_packages.imported.nix_albedo import nix_albedo
+from sods_packages.imported.nix_albert import nix_albert
+from sods_packages.imported.nix_albyhub import nix_albyhub
+from sods_packages.imported.nix_alchemy import nix_alchemy
+from sods_packages.imported.nix_alcom import nix_alcom
+from sods_packages.imported.nix_alcove import nix_alcove
+from sods_packages.imported.nix_aldente import nix_aldente
+from sods_packages.imported.nix_ale import nix_ale
+from sods_packages.imported.nix_alejandra import nix_alejandra
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
+from sods_packages.imported.nix_durandal import nix_durandal
 from sods_packages.imported.nix_lastools import nix_lastools
 from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
 from sods_packages.imported.nix_lycheeslicer import nix_lycheeslicer
+from sods_packages.imported.nix_marathon import nix_marathon
+from sods_packages.imported.nix_marathon_eternal import nix_marathon_eternal
+from sods_packages.imported.nix_marathon_evil import nix_marathon_evil
+from sods_packages.imported.nix_marathon_infinity import nix_marathon_infinity
+from sods_packages.imported.nix_marathon_pheonix import nix_marathon_pheonix
+from sods_packages.imported.nix_marathon_red import nix_marathon_red
 from sods_packages.imported.nix_mma import nix_mma
+from sods_packages.imported.nix_pathways_into_darkness import nix_pathways_into_darkness
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
 from sods_packages.imported.nix_safehouse import nix_safehouse
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
@@ -452,13 +468,29 @@ PACKAGES: Map[str, Package] = Map([
   ('alan2', nix_alan2),
   ('alarm-clock-applet', nix_alarm_clock_applet),
   ('albedo', nix_albedo),
+  ('albert', nix_albert),
+  ('albyhub', nix_albyhub),
+  ('alchemy', nix_alchemy),
+  ('alcom', nix_alcom),
+  ('alcove', nix_alcove),
+  ('aldente', nix_aldente),
+  ('ale', nix_ale),
+  ('alejandra', nix_alejandra),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
+  ('durandal', nix_durandal),
   ('lastools', nix_lastools),
   ('libxaw3d', nix_libxaw3d),
   ('lycheeslicer', nix_lycheeslicer),
+  ('marathon', nix_marathon),
+  ('marathon-eternal', nix_marathon_eternal),
+  ('marathon-evil', nix_marathon_evil),
+  ('marathon-infinity', nix_marathon_infinity),
+  ('marathon-pheonix', nix_marathon_pheonix),
+  ('marathon-red', nix_marathon_red),
   ('mma', nix_mma),
+  ('pathways-into-darkness', nix_pathways_into_darkness),
   ('quadprogpp', nix_quadprogpp),
   ('safehouse', nix_safehouse),
   ('sdl12-compat', nix_sdl12_compat),

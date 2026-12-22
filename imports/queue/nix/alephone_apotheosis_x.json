@@ -1,0 +1,28 @@
+{
+  "attr": "alephone-apotheosis-x",
+  "error": "apotheosis-x: unsupported source URL: missing",
+  "metadata": {
+    "attr": "apotheosis-x",
+    "buildSystem": "gnu",
+    "description": "Total conversion for Marathon Infinity running on the Aleph One engine",
+    "homepage": "https://simplici7y.com/items/apotheosis-x-5",
+    "license": "",
+    "name": "apotheosis-x-1.1",
+    "outputs": [
+      "out"
+    ],
+    "pname": "apotheosis-x",
+    "source": {
+      "name": "Apotheosis_X_1.1.zip",
+      "outputHashAlgo": "",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-4Y/RQQeN4VTpig8ZyxUpVHwzN8W8ciTBCkSzND8SMbs=",
+      "url": null,
+      "urls": []
+    },
+    "version": "1.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

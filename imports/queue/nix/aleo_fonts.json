@@ -1,0 +1,31 @@
+{
+  "attr": "aleo-fonts",
+  "error": "aleo-fonts: unsupported multiple outputs: webfont",
+  "metadata": {
+    "attr": "aleo-fonts",
+    "buildSystem": "gnu",
+    "description": "Slab serif typeface designed by Alessio Laiso",
+    "homepage": "https://github.com/AlessioLaiso/aleo",
+    "license": "OFL-1.1",
+    "name": "aleo-fonts-2.0.0-unstable-2023-06-03",
+    "outputs": [
+      "out",
+      "webfont"
+    ],
+    "pname": "aleo-fonts",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "ce875e48d9983031648e87f38b7a269f4fbf5eb5",
+      "sha256": "sha256-HSxP5/sLHQTujBVt1u93625EXEc42lxpt8W1//6ngWM=",
+      "url": "https://github.com/AlessioLaiso/aleo/archive/ce875e48d9983031648e87f38b7a269f4fbf5eb5.tar.gz",
+      "urls": [
+        "https://github.com/AlessioLaiso/aleo/archive/ce875e48d9983031648e87f38b7a269f4fbf5eb5.tar.gz"
+      ]
+    },
+    "version": "2.0.0-unstable-2023-06-03"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1301,6 +1301,54 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_albedo"
   },
+  "albert": {
+    "attr": "albert",
+    "module": "nix_albert",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_albert"
+  },
+  "albyhub": {
+    "attr": "albyhub",
+    "module": "nix_albyhub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_albyhub"
+  },
+  "alchemy": {
+    "attr": "alchemy",
+    "module": "nix_alchemy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alchemy"
+  },
+  "alcom": {
+    "attr": "alcom",
+    "module": "nix_alcom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alcom"
+  },
+  "alcove": {
+    "attr": "alcove",
+    "module": "nix_alcove",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alcove"
+  },
+  "aldente": {
+    "attr": "aldente",
+    "module": "nix_aldente",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aldente"
+  },
+  "ale": {
+    "attr": "ale",
+    "module": "nix_ale",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ale"
+  },
+  "alejandra": {
+    "attr": "alejandra",
+    "module": "nix_alejandra",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alejandra"
+  },
   "amb-plugins": {
     "attr": "AMB-plugins",
     "module": "nix_amb_plugins",
@@ -1318,6 +1366,12 @@
     "module": "nix_disnix_web_service",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_disnix_web_service"
+  },
+  "durandal": {
+    "attr": "alephone-durandal",
+    "module": "nix_durandal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_durandal"
   },
   "lastools": {
     "attr": "LAStools",
@@ -1337,11 +1391,53 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lycheeslicer"
   },
+  "marathon": {
+    "attr": "alephone-marathon",
+    "module": "nix_marathon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marathon"
+  },
+  "marathon-eternal": {
+    "attr": "alephone-eternal",
+    "module": "nix_marathon_eternal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marathon_eternal"
+  },
+  "marathon-evil": {
+    "attr": "alephone-evil",
+    "module": "nix_marathon_evil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marathon_evil"
+  },
+  "marathon-infinity": {
+    "attr": "alephone-infinity",
+    "module": "nix_marathon_infinity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marathon_infinity"
+  },
+  "marathon-pheonix": {
+    "attr": "alephone-pheonix",
+    "module": "nix_marathon_pheonix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marathon_pheonix"
+  },
+  "marathon-red": {
+    "attr": "alephone-red",
+    "module": "nix_marathon_red",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marathon_red"
+  },
   "mma": {
     "attr": "MMA",
     "module": "nix_mma",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mma"
+  },
+  "pathways-into-darkness": {
+    "attr": "alephone-pathways-into-darkness",
+    "module": "nix_pathways_into_darkness",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pathways_into_darkness"
   },
   "quadprogpp": {
     "attr": "QuadProgpp",

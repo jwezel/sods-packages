@@ -1,0 +1,31 @@
+{
+  "attr": "alephone",
+  "error": "alephone: unsupported multiple outputs: icons",
+  "metadata": {
+    "attr": "alephone",
+    "buildSystem": "gnu",
+    "description": "Aleph One is the open source continuation of Bungie\u2019s Marathon 2 game engine",
+    "homepage": "https://alephone.lhowon.org/",
+    "license": "GPL-3.0",
+    "name": "alephone-1.11",
+    "outputs": [
+      "out",
+      "icons"
+    ],
+    "pname": "alephone",
+    "source": {
+      "name": "AlephOne-20250829.tar.bz2",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-58RHA0qjXdhcpoNt2DZwNMT0USqg0U6XgdcDOUYJiAY=",
+      "url": "https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20250829/AlephOne-20250829.tar.bz2",
+      "urls": [
+        "https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20250829/AlephOne-20250829.tar.bz2"
+      ]
+    },
+    "version": "1.11"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1,0 +1,31 @@
+{
+  "attr": "alegreya-sans",
+  "error": "alegreya-sans: unsupported multiple outputs: webfont",
+  "metadata": {
+    "attr": "alegreya-sans",
+    "buildSystem": "gnu",
+    "description": "Humanist sans serif family with a calligraphic feeling",
+    "homepage": "https://www.huertatipografica.com/en/fonts/alegreya-sans-ht",
+    "license": "OFL-1.1",
+    "name": "alegreya-sans-2.008",
+    "outputs": [
+      "out",
+      "webfont"
+    ],
+    "pname": "alegreya-sans",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v2.008",
+      "sha256": "0xz5lq9fh0pj02ifazhddzh792qkxkz1z6ylj26d93wshc90jl5g",
+      "url": "https://github.com/huertatipografica/Alegreya-Sans/archive/refs/tags/v2.008.tar.gz",
+      "urls": [
+        "https://github.com/huertatipografica/Alegreya-Sans/archive/refs/tags/v2.008.tar.gz"
+      ]
+    },
+    "version": "2.008"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

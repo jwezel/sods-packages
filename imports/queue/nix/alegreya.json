@@ -1,0 +1,31 @@
+{
+  "attr": "alegreya",
+  "error": "alegreya: unsupported multiple outputs: webfont",
+  "metadata": {
+    "attr": "alegreya",
+    "buildSystem": "gnu",
+    "description": "Elegant and versatile font family for comfortable reading",
+    "homepage": "https://www.huertatipografica.com/en/fonts/alegreya-ht-pro",
+    "license": "OFL-1.1",
+    "name": "alegreya-2.008",
+    "outputs": [
+      "out",
+      "webfont"
+    ],
+    "pname": "alegreya",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v2.008",
+      "sha256": "1m5xr95y6qxxv2ryvhfck39d6q5hxsr51f530fshg53x48l2mpwr",
+      "url": "https://github.com/huertatipografica/Alegreya/archive/refs/tags/v2.008.tar.gz",
+      "urls": [
+        "https://github.com/huertatipografica/Alegreya/archive/refs/tags/v2.008.tar.gz"
+      ]
+    },
+    "version": "2.008"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
