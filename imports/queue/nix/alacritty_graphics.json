@@ -1,0 +1,31 @@
+{
+  "attr": "alacritty-graphics",
+  "error": "alacritty-graphics: unsupported multiple outputs: terminfo",
+  "metadata": {
+    "attr": "alacritty-graphics",
+    "buildSystem": "cargo",
+    "description": "Cross-platform, GPU-accelerated terminal emulator",
+    "homepage": "https://github.com/ayosec/alacritty",
+    "license": "Apache-2.0",
+    "name": "alacritty-graphics-0.17.0",
+    "outputs": [
+      "out",
+      "terminfo"
+    ],
+    "pname": "alacritty-graphics",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v0.17.0-graphics",
+      "sha256": "sha256-DdiioNKMVg9u4E4h7AysvaGJ6ys36ykTyJgjHWjIjjY=",
+      "url": "https://github.com/ayosec/alacritty/archive/refs/tags/v0.17.0-graphics.tar.gz",
+      "urls": [
+        "https://github.com/ayosec/alacritty/archive/refs/tags/v0.17.0-graphics.tar.gz"
+      ]
+    },
+    "version": "0.17.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

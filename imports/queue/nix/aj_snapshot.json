@@ -1,0 +1,30 @@
+{
+  "attr": "aj-snapshot",
+  "error": "aj-snapshot: unsupported source URL: mirror://sourceforge/aj-snapshot/aj-snapshot-0.9.9.tar.bz2",
+  "metadata": {
+    "attr": "aj-snapshot",
+    "buildSystem": "gnu",
+    "description": "Tool for storing/restoring JACK and/or ALSA connections to/from cml files",
+    "homepage": "http://aj-snapshot.sourceforge.net/",
+    "license": "GPL-2.0",
+    "name": "aj-snapshot-0.9.9",
+    "outputs": [
+      "out"
+    ],
+    "pname": "aj-snapshot",
+    "source": {
+      "name": "aj-snapshot-0.9.9.tar.bz2",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "0z8wd5yvxdmw1h1rj6km9h01xd4xmp4d86gczlix7hsc7zrf0wil",
+      "url": "mirror://sourceforge/aj-snapshot/aj-snapshot-0.9.9.tar.bz2",
+      "urls": [
+        "mirror://sourceforge/aj-snapshot/aj-snapshot-0.9.9.tar.bz2"
+      ]
+    },
+    "version": "0.9.9"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -125,6 +125,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_9ptls"
   },
+  "Albatross": {
+    "attr": "albatross",
+    "module": "nix_Albatross",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Albatross"
+  },
   "SDL_audiolib": {
     "attr": "SDL_audiolib",
     "module": "nix_SDL_audiolib",
@@ -652,6 +658,12 @@
     "module": "nix_adlplug",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_adlplug"
+  },
+  "admin-fe": {
+    "attr": "akkoma-admin-fe",
+    "module": "nix_admin_fe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_admin_fe"
   },
   "adminer": {
     "attr": "adminer",
@@ -1192,6 +1204,102 @@
     "module": "nix_airtame_application",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_airtame_application"
+  },
+  "airwave": {
+    "attr": "airwave",
+    "module": "nix_airwave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_airwave"
+  },
+  "airwin2rack": {
+    "attr": "airwin2rack",
+    "module": "nix_airwin2rack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_airwin2rack"
+  },
+  "airwindows": {
+    "attr": "airwindows",
+    "module": "nix_airwindows",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_airwindows"
+  },
+  "aitrack": {
+    "attr": "aitrack",
+    "module": "nix_aitrack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aitrack"
+  },
+  "aixlog": {
+    "attr": "aixlog",
+    "module": "nix_aixlog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aixlog"
+  },
+  "akkadian": {
+    "attr": "akkadian",
+    "module": "nix_akkadian",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_akkadian"
+  },
+  "akkoma": {
+    "attr": "akkoma",
+    "module": "nix_akkoma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_akkoma"
+  },
+  "akkoma-fe": {
+    "attr": "akkoma-fe",
+    "module": "nix_akkoma_fe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_akkoma_fe"
+  },
+  "akku": {
+    "attr": "akku",
+    "module": "nix_akku",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_akku"
+  },
+  "aks-mcp-server": {
+    "attr": "aks-mcp-server",
+    "module": "nix_aks_mcp_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aks_mcp_server"
+  },
+  "alacarte": {
+    "attr": "alacarte",
+    "module": "nix_alacarte",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alacarte"
+  },
+  "alacritty-theme": {
+    "attr": "alacritty-theme",
+    "module": "nix_alacritty_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alacritty_theme"
+  },
+  "alan": {
+    "attr": "alan",
+    "module": "nix_alan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alan"
+  },
+  "alan2": {
+    "attr": "alan_2",
+    "module": "nix_alan2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alan2"
+  },
+  "alarm-clock-applet": {
+    "attr": "alarm-clock-applet",
+    "module": "nix_alarm_clock_applet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alarm_clock_applet"
+  },
+  "albedo": {
+    "attr": "albedo",
+    "module": "nix_albedo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_albedo"
   },
   "amb-plugins": {
     "attr": "AMB-plugins",

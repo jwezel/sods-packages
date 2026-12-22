@@ -1,0 +1,30 @@
+{
+  "attr": "aisleriot",
+  "error": "aisleriot: unsupported build system: meson",
+  "metadata": {
+    "attr": "aisleriot",
+    "buildSystem": "meson",
+    "description": "Collection of patience games written in guile scheme",
+    "homepage": "https://gitlab.gnome.org/GNOME/aisleriot",
+    "license": "GPL-3.0-or-later",
+    "name": "aisleriot-3.22.35",
+    "outputs": [
+      "out"
+    ],
+    "pname": "aisleriot",
+    "source": {
+      "name": "aisleriot-3.22.35.tar.xz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-AeYEzXAJo2wMXxVCSpBORvg2LDBrpfa8cfrIpedGO/A=",
+      "url": "mirror://gnome/sources/aisleriot/3.22/aisleriot-3.22.35.tar.xz",
+      "urls": [
+        "mirror://gnome/sources/aisleriot/3.22/aisleriot-3.22.35.tar.xz"
+      ]
+    },
+    "version": "3.22.35"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

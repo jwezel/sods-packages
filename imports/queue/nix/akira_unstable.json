@@ -1,0 +1,30 @@
+{
+  "attr": "akira-unstable",
+  "error": "akira: unsupported build system: meson",
+  "metadata": {
+    "attr": "akira",
+    "buildSystem": "meson",
+    "description": "Native Linux Design application built in Vala and GTK",
+    "homepage": "https://github.com/akiraux/Akira",
+    "license": "GPL-3.0-or-later",
+    "name": "akira-0.0.16",
+    "outputs": [
+      "out"
+    ],
+    "pname": "akira",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v0.0.16",
+      "sha256": "sha256-qrqmSCwA0kQVFD1gzutks9gMr7My7nw/KJs/VPisa0w=",
+      "url": "https://github.com/akiraux/Akira/archive/refs/tags/v0.0.16.tar.gz",
+      "urls": [
+        "https://github.com/akiraux/Akira/archive/refs/tags/v0.0.16.tar.gz"
+      ]
+    },
+    "version": "0.0.16"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

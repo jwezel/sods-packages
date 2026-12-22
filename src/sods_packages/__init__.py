@@ -26,6 +26,7 @@ from sods_packages.imported.nix_pkg_86box import nix_pkg_86box
 from sods_packages.imported.nix_pkg_90secondportraits import nix_pkg_90secondportraits
 from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
 from sods_packages.imported.nix_pkg_9ptls import nix_pkg_9ptls
+from sods_packages.imported.nix_Albatross import nix_Albatross
 from sods_packages.imported.nix_SDL_audiolib import nix_SDL_audiolib
 from sods_packages.imported.nix_SDL_gfx import nix_SDL_gfx
 from sods_packages.imported.nix_SDL_net import nix_SDL_net
@@ -114,6 +115,7 @@ from sods_packages.imported.nix_adhammer import nix_adhammer
 from sods_packages.imported.nix_adif_multitool import nix_adif_multitool
 from sods_packages.imported.nix_adios2 import nix_adios2
 from sods_packages.imported.nix_adlplug import nix_adlplug
+from sods_packages.imported.nix_admin_fe import nix_admin_fe
 from sods_packages.imported.nix_adminer import nix_adminer
 from sods_packages.imported.nix_adminneo import nix_adminneo
 from sods_packages.imported.nix_adms import nix_adms
@@ -204,6 +206,22 @@ from sods_packages.imported.nix_airspy import nix_airspy
 from sods_packages.imported.nix_airspyhf import nix_airspyhf
 from sods_packages.imported.nix_airstrike import nix_airstrike
 from sods_packages.imported.nix_airtame_application import nix_airtame_application
+from sods_packages.imported.nix_airwave import nix_airwave
+from sods_packages.imported.nix_airwin2rack import nix_airwin2rack
+from sods_packages.imported.nix_airwindows import nix_airwindows
+from sods_packages.imported.nix_aitrack import nix_aitrack
+from sods_packages.imported.nix_aixlog import nix_aixlog
+from sods_packages.imported.nix_akkadian import nix_akkadian
+from sods_packages.imported.nix_akkoma import nix_akkoma
+from sods_packages.imported.nix_akkoma_fe import nix_akkoma_fe
+from sods_packages.imported.nix_akku import nix_akku
+from sods_packages.imported.nix_aks_mcp_server import nix_aks_mcp_server
+from sods_packages.imported.nix_alacarte import nix_alacarte
+from sods_packages.imported.nix_alacritty_theme import nix_alacritty_theme
+from sods_packages.imported.nix_alan import nix_alan
+from sods_packages.imported.nix_alan2 import nix_alan2
+from sods_packages.imported.nix_alarm_clock_applet import nix_alarm_clock_applet
+from sods_packages.imported.nix_albedo import nix_albedo
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -238,6 +256,7 @@ PACKAGES: Map[str, Package] = Map([
   ('90secondportraits', nix_pkg_90secondportraits),
   ('915resolution', nix_pkg_915resolution),
   ('9ptls', nix_pkg_9ptls),
+  ('Albatross', nix_Albatross),
   ('SDL_audiolib', nix_SDL_audiolib),
   ('SDL_gfx', nix_SDL_gfx),
   ('SDL_net', nix_SDL_net),
@@ -326,6 +345,7 @@ PACKAGES: Map[str, Package] = Map([
   ('adif-multitool', nix_adif_multitool),
   ('adios2', nix_adios2),
   ('adlplug', nix_adlplug),
+  ('admin-fe', nix_admin_fe),
   ('adminer', nix_adminer),
   ('adminneo', nix_adminneo),
   ('adms', nix_adms),
@@ -416,6 +436,22 @@ PACKAGES: Map[str, Package] = Map([
   ('airspyhf', nix_airspyhf),
   ('airstrike', nix_airstrike),
   ('airtame-application', nix_airtame_application),
+  ('airwave', nix_airwave),
+  ('airwin2rack', nix_airwin2rack),
+  ('airwindows', nix_airwindows),
+  ('aitrack', nix_aitrack),
+  ('aixlog', nix_aixlog),
+  ('akkadian', nix_akkadian),
+  ('akkoma', nix_akkoma),
+  ('akkoma-fe', nix_akkoma_fe),
+  ('akku', nix_akku),
+  ('aks-mcp-server', nix_aks_mcp_server),
+  ('alacarte', nix_alacarte),
+  ('alacritty-theme', nix_alacritty_theme),
+  ('alan', nix_alan),
+  ('alan2', nix_alan2),
+  ('alarm-clock-applet', nix_alarm_clock_applet),
+  ('albedo', nix_albedo),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
