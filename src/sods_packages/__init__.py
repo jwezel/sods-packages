@@ -71,6 +71,22 @@ from sods_packages.imported.nix_ace_of_penguins import nix_ace_of_penguins
 from sods_packages.imported.nix_aces_container import nix_aces_container
 from sods_packages.imported.nix_acgtk import nix_acgtk
 from sods_packages.imported.nix_acl2 import nix_acl2
+from sods_packages.imported.nix_acme_client import nix_acme_client
+from sods_packages.imported.nix_acme_dns import nix_acme_dns
+from sods_packages.imported.nix_acme_sh import nix_acme_sh
+from sods_packages.imported.nix_acorns import nix_acorns
+from sods_packages.imported.nix_acpica_tools import nix_acpica_tools
+from sods_packages.imported.nix_acpidump_all import nix_acpidump_all
+from sods_packages.imported.nix_acpilight import nix_acpilight
+from sods_packages.imported.nix_acr import nix_acr
+from sods_packages.imported.nix_acr_cli import nix_acr_cli
+from sods_packages.imported.nix_act import nix_act
+from sods_packages.imported.nix_act3 import nix_act3
+from sods_packages.imported.nix_action_validator import nix_action_validator
+from sods_packages.imported.nix_actiona import nix_actiona
+from sods_packages.imported.nix_actionlint import nix_actionlint
+from sods_packages.imported.nix_actions_languageserver import nix_actions_languageserver
+from sods_packages.imported.nix_activate_linux import nix_activate_linux
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -148,6 +164,22 @@ PACKAGES: Map[str, Package] = Map([
   ('aces-container', nix_aces_container),
   ('acgtk', nix_acgtk),
   ('acl2', nix_acl2),
+  ('acme-client', nix_acme_client),
+  ('acme-dns', nix_acme_dns),
+  ('acme.sh', nix_acme_sh),
+  ('acorns', nix_acorns),
+  ('acpica-tools', nix_acpica_tools),
+  ('acpidump-all', nix_acpidump_all),
+  ('acpilight', nix_acpilight),
+  ('acr', nix_acr),
+  ('acr-cli', nix_acr_cli),
+  ('act', nix_act),
+  ('act3', nix_act3),
+  ('action-validator', nix_action_validator),
+  ('actiona', nix_actiona),
+  ('actionlint', nix_actionlint),
+  ('actions-languageserver', nix_actions_languageserver),
+  ('activate-linux', nix_activate_linux),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),

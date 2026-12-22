@@ -395,6 +395,102 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_acl2"
   },
+  "acme-client": {
+    "attr": "acme-client",
+    "module": "nix_acme_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acme_client"
+  },
+  "acme-dns": {
+    "attr": "acme-dns",
+    "module": "nix_acme_dns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acme_dns"
+  },
+  "acme.sh": {
+    "attr": "acme-sh",
+    "module": "nix_acme_sh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acme_sh"
+  },
+  "acorns": {
+    "attr": "acorns",
+    "module": "nix_acorns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acorns"
+  },
+  "acpica-tools": {
+    "attr": "acpica-tools",
+    "module": "nix_acpica_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acpica_tools"
+  },
+  "acpidump-all": {
+    "attr": "acpidump-all",
+    "module": "nix_acpidump_all",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acpidump_all"
+  },
+  "acpilight": {
+    "attr": "acpilight",
+    "module": "nix_acpilight",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acpilight"
+  },
+  "acr": {
+    "attr": "acr",
+    "module": "nix_acr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acr"
+  },
+  "acr-cli": {
+    "attr": "acr-cli",
+    "module": "nix_acr_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acr_cli"
+  },
+  "act": {
+    "attr": "act",
+    "module": "nix_act",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_act"
+  },
+  "act3": {
+    "attr": "act3",
+    "module": "nix_act3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_act3"
+  },
+  "action-validator": {
+    "attr": "action-validator",
+    "module": "nix_action_validator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_action_validator"
+  },
+  "actiona": {
+    "attr": "actiona",
+    "module": "nix_actiona",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_actiona"
+  },
+  "actionlint": {
+    "attr": "actionlint",
+    "module": "nix_actionlint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_actionlint"
+  },
+  "actions-languageserver": {
+    "attr": "actions-languageserver",
+    "module": "nix_actions_languageserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_actions_languageserver"
+  },
+  "activate-linux": {
+    "attr": "activate-linux",
+    "module": "nix_activate_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_activate_linux"
+  },
   "amb-plugins": {
     "attr": "AMB-plugins",
     "module": "nix_amb_plugins",

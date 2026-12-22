@@ -1,0 +1,31 @@
+{
+  "attr": "acquire",
+  "error": "acquire: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "acquire",
+    "buildSystem": "gnu",
+    "description": "Tool to quickly gather forensic artifacts from disk images or a live system",
+    "homepage": "https://github.com/fox-it/acquire",
+    "license": "AGPL-3.0-only",
+    "name": "acquire-3.22",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "acquire",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/3.22",
+      "sha256": "sha256-CtzVHnQALqA5D0wJQ74lAw9HunVFZEkKvij6RQaQrBE=",
+      "url": "https://github.com/fox-it/acquire/archive/refs/tags/3.22.tar.gz",
+      "urls": [
+        "https://github.com/fox-it/acquire/archive/refs/tags/3.22.tar.gz"
+      ]
+    },
+    "version": "3.22"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

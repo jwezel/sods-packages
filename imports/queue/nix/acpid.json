@@ -1,0 +1,30 @@
+{
+  "attr": "acpid",
+  "error": "acpid: unsupported source URL: mirror://sourceforge/acpid2/acpid-2.0.34.tar.xz",
+  "metadata": {
+    "attr": "acpid",
+    "buildSystem": "gnu",
+    "description": "Daemon for delivering ACPI events to userspace programs",
+    "homepage": "https://sourceforge.net/projects/acpid2/",
+    "license": "GPL-2.0-or-later",
+    "name": "acpid-2.0.34",
+    "outputs": [
+      "out"
+    ],
+    "pname": "acpid",
+    "source": {
+      "name": "acpid-2.0.34.tar.xz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-LQlcjPy8hHyux0bWLNyNC/8ewbxy73xnTHIeBNpqszM=",
+      "url": "mirror://sourceforge/acpid2/acpid-2.0.34.tar.xz",
+      "urls": [
+        "mirror://sourceforge/acpid2/acpid-2.0.34.tar.xz"
+      ]
+    },
+    "version": "2.0.34"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
