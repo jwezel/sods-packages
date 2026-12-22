@@ -863,6 +863,132 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_afsctool"
   },
+  "afterburn": {
+    "attr": "afterburn",
+    "module": "nix_afterburn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_afterburn"
+  },
+  "afterglow-cursors-recolored": {
+    "attr": "afterglow-cursors-recolored",
+    "module": "nix_afterglow_cursors_recolored",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_afterglow_cursors_recolored"
+  },
+  "agari": {
+    "attr": "agari",
+    "module": "nix_agari",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_agari"
+  },
+  "agate": {
+    "attr": "agate",
+    "module": "nix_agate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_agate"
+  },
+  "agdsn-zsh-config": {
+    "attr": "agdsn-zsh-config",
+    "module": "nix_agdsn_zsh_config",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_agdsn_zsh_config"
+  },
+  "age": {
+    "attr": "age",
+    "module": "nix_age",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age"
+  },
+  "age-keylookup": {
+    "attr": "age-keylookup",
+    "module": "nix_age_keylookup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age_keylookup"
+  },
+  "age-plugin-1p": {
+    "attr": "age-plugin-1p",
+    "module": "nix_age_plugin_1p",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age_plugin_1p"
+  },
+  "age-plugin-fido2-hmac": {
+    "attr": "age-plugin-fido2-hmac",
+    "module": "nix_age_plugin_fido2_hmac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age_plugin_fido2_hmac"
+  },
+  "age-plugin-fido2prf": {
+    "attr": "age-plugin-fido2prf",
+    "module": "nix_age_plugin_fido2prf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age_plugin_fido2prf"
+  },
+  "age-plugin-keystore": {
+    "attr": "age-plugin-keystore",
+    "module": "nix_age_plugin_keystore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age_plugin_keystore"
+  },
+  "age-plugin-ledger": {
+    "attr": "age-plugin-ledger",
+    "module": "nix_age_plugin_ledger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age_plugin_ledger"
+  },
+  "age-plugin-openpgp-card": {
+    "attr": "age-plugin-openpgp-card",
+    "module": "nix_age_plugin_openpgp_card",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age_plugin_openpgp_card"
+  },
+  "age-plugin-se": {
+    "attr": "age-plugin-se",
+    "module": "nix_age_plugin_se",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age_plugin_se"
+  },
+  "age-plugin-sss": {
+    "attr": "age-plugin-sss",
+    "module": "nix_age_plugin_sss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age_plugin_sss"
+  },
+  "age-plugin-tpm": {
+    "attr": "age-plugin-tpm",
+    "module": "nix_age_plugin_tpm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age_plugin_tpm"
+  },
+  "age-plugin-yubikey": {
+    "attr": "age-plugin-yubikey",
+    "module": "nix_age_plugin_yubikey",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_age_plugin_yubikey"
+  },
+  "agebox": {
+    "attr": "agebox",
+    "module": "nix_agebox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_agebox"
+  },
+  "agedu": {
+    "attr": "agedu",
+    "module": "nix_agedu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_agedu"
+  },
+  "agenix-cli": {
+    "attr": "agenix-cli",
+    "module": "nix_agenix_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_agenix_cli"
+  },
+  "agent-browser": {
+    "attr": "agent-browser",
+    "module": "nix_agent_browser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_agent_browser"
+  },
   "amb-plugins": {
     "attr": "AMB-plugins",
     "module": "nix_amb_plugins",
@@ -910,6 +1036,12 @@
     "module": "nix_quadprogpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_quadprogpp"
+  },
+  "safehouse": {
+    "attr": "agent-safehouse",
+    "module": "nix_safehouse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_safehouse"
   },
   "sdl12-compat": {
     "attr": "SDL",

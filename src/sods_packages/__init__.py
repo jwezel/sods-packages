@@ -149,6 +149,27 @@ from sods_packages.imported.nix_afflib import nix_afflib
 from sods_packages.imported.nix_afio import nix_afio
 from sods_packages.imported.nix_aflplusplus import nix_aflplusplus
 from sods_packages.imported.nix_afsctool import nix_afsctool
+from sods_packages.imported.nix_afterburn import nix_afterburn
+from sods_packages.imported.nix_afterglow_cursors_recolored import nix_afterglow_cursors_recolored
+from sods_packages.imported.nix_agari import nix_agari
+from sods_packages.imported.nix_agate import nix_agate
+from sods_packages.imported.nix_agdsn_zsh_config import nix_agdsn_zsh_config
+from sods_packages.imported.nix_age import nix_age
+from sods_packages.imported.nix_age_keylookup import nix_age_keylookup
+from sods_packages.imported.nix_age_plugin_1p import nix_age_plugin_1p
+from sods_packages.imported.nix_age_plugin_fido2_hmac import nix_age_plugin_fido2_hmac
+from sods_packages.imported.nix_age_plugin_fido2prf import nix_age_plugin_fido2prf
+from sods_packages.imported.nix_age_plugin_keystore import nix_age_plugin_keystore
+from sods_packages.imported.nix_age_plugin_ledger import nix_age_plugin_ledger
+from sods_packages.imported.nix_age_plugin_openpgp_card import nix_age_plugin_openpgp_card
+from sods_packages.imported.nix_age_plugin_se import nix_age_plugin_se
+from sods_packages.imported.nix_age_plugin_sss import nix_age_plugin_sss
+from sods_packages.imported.nix_age_plugin_tpm import nix_age_plugin_tpm
+from sods_packages.imported.nix_age_plugin_yubikey import nix_age_plugin_yubikey
+from sods_packages.imported.nix_agebox import nix_agebox
+from sods_packages.imported.nix_agedu import nix_agedu
+from sods_packages.imported.nix_agenix_cli import nix_agenix_cli
+from sods_packages.imported.nix_agent_browser import nix_agent_browser
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -157,6 +178,7 @@ from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
 from sods_packages.imported.nix_lycheeslicer import nix_lycheeslicer
 from sods_packages.imported.nix_mma import nix_mma
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
+from sods_packages.imported.nix_safehouse import nix_safehouse
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_stops import nix_stops
 
@@ -305,6 +327,27 @@ PACKAGES: Map[str, Package] = Map([
   ('afio', nix_afio),
   ('aflplusplus', nix_aflplusplus),
   ('afsctool', nix_afsctool),
+  ('afterburn', nix_afterburn),
+  ('afterglow-cursors-recolored', nix_afterglow_cursors_recolored),
+  ('agari', nix_agari),
+  ('agate', nix_agate),
+  ('agdsn-zsh-config', nix_agdsn_zsh_config),
+  ('age', nix_age),
+  ('age-keylookup', nix_age_keylookup),
+  ('age-plugin-1p', nix_age_plugin_1p),
+  ('age-plugin-fido2-hmac', nix_age_plugin_fido2_hmac),
+  ('age-plugin-fido2prf', nix_age_plugin_fido2prf),
+  ('age-plugin-keystore', nix_age_plugin_keystore),
+  ('age-plugin-ledger', nix_age_plugin_ledger),
+  ('age-plugin-openpgp-card', nix_age_plugin_openpgp_card),
+  ('age-plugin-se', nix_age_plugin_se),
+  ('age-plugin-sss', nix_age_plugin_sss),
+  ('age-plugin-tpm', nix_age_plugin_tpm),
+  ('age-plugin-yubikey', nix_age_plugin_yubikey),
+  ('agebox', nix_agebox),
+  ('agedu', nix_agedu),
+  ('agenix-cli', nix_agenix_cli),
+  ('agent-browser', nix_agent_browser),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
@@ -313,6 +356,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lycheeslicer', nix_lycheeslicer),
   ('mma', nix_mma),
   ('quadprogpp', nix_quadprogpp),
+  ('safehouse', nix_safehouse),
   ('sdl12-compat', nix_sdl12_compat),
   ('stops', nix_stops),
 ])

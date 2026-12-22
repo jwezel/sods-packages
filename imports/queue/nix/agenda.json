@@ -1,0 +1,30 @@
+{
+  "attr": "agenda",
+  "error": "agenda: unsupported build system: meson",
+  "metadata": {
+    "attr": "agenda",
+    "buildSystem": "meson",
+    "description": "Simple, fast, no-nonsense to-do (task) list designed for elementary OS",
+    "homepage": "https://github.com/dahenson/agenda",
+    "license": "GPL-3.0-or-later",
+    "name": "agenda-1.2.1",
+    "outputs": [
+      "out"
+    ],
+    "pname": "agenda",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/1.2.1",
+      "sha256": "sha256-CjlGkG43FFDdKGuwevBeCCazOzLcH114bqihMWTykC8=",
+      "url": "https://github.com/dahenson/agenda/archive/refs/tags/1.2.1.tar.gz",
+      "urls": [
+        "https://github.com/dahenson/agenda/archive/refs/tags/1.2.1.tar.gz"
+      ]
+    },
+    "version": "1.2.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

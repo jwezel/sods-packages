@@ -1,0 +1,20 @@
+{
+  "attr": "agave",
+  "error": "agave: missing source metadata",
+  "metadata": {
+    "attr": "agave",
+    "buildSystem": "gnu",
+    "description": "TrueType monospaced typeface designed for X environments",
+    "homepage": "https://b.agaric.net/page/agave",
+    "license": "MIT OR OFL-1.1",
+    "name": "agave-39",
+    "outputs": [
+      "out"
+    ],
+    "pname": "agave",
+    "source": null,
+    "version": "39"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
