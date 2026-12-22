@@ -7,6 +7,7 @@ from sods.pkgs.package import Package
 
 from sods_packages.imported.nix_pkg_0xFFFF import nix_pkg_0xFFFF
 from sods_packages.imported.nix_pkg_0xpropo import nix_pkg_0xpropo
+from sods_packages.imported.nix_pkg_0xproto import nix_pkg_0xproto
 from sods_packages.imported.nix_pkg_1fps import nix_pkg_1fps
 from sods_packages.imported.nix_pkg_1password import nix_pkg_1password
 from sods_packages.imported.nix_pkg_2048_in_terminal import nix_pkg_2048_in_terminal
@@ -254,6 +255,7 @@ from sods_packages.imported.nix_stops import nix_stops
 PACKAGES: Map[str, Package] = Map([
   ('0xFFFF', nix_pkg_0xFFFF),
   ('0xpropo', nix_pkg_0xpropo),
+  ('0xproto', nix_pkg_0xproto),
   ('1fps', nix_pkg_1fps),
   ('1password', nix_pkg_1password),
   ('2048-in-terminal', nix_pkg_2048_in_terminal),
