@@ -1,0 +1,31 @@
+{
+  "attr": "aiovban-pyaudio",
+  "error": "aiovban-pyaudio: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "aiovban-pyaudio",
+    "buildSystem": "gnu",
+    "description": "PyAudio wrapper for aiovban",
+    "homepage": "https://github.com/wmbest2/aiovban/tree/main/aiovban_pyaudio",
+    "license": "MIT",
+    "name": "aiovban-pyaudio-0.2.8",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "aiovban-pyaudio",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v1.1.0",
+      "sha256": "sha256-yPp4+aQGJISTIFI/OoO7+mAR8daEytxrQn21SsFWEyc=",
+      "url": "https://github.com/wmbest2/aiovban/archive/refs/tags/v1.1.0.tar.gz",
+      "urls": [
+        "https://github.com/wmbest2/aiovban/archive/refs/tags/v1.1.0.tar.gz"
+      ]
+    },
+    "version": "0.2.8"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

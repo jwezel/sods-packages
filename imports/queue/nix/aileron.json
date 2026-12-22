@@ -1,0 +1,30 @@
+{
+  "attr": "aileron",
+  "error": "aileron: unsupported source hash mode: recursive",
+  "metadata": {
+    "attr": "aileron",
+    "buildSystem": "gnu",
+    "description": "Helvetica font in nine weights",
+    "homepage": "https://dotcolon.net/font/aileron/",
+    "license": "CC0-1.0",
+    "name": "aileron-0.102",
+    "outputs": [
+      "out"
+    ],
+    "pname": "aileron",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "",
+      "sha256": "sha256-Ht48gwJZrn0djo1yl6jHZ4+0b710FVwStiC1Zk5YXME=",
+      "url": "https://dotcolon.net/files/fonts/aileron_0102.zip",
+      "urls": [
+        "https://dotcolon.net/files/fonts/aileron_0102.zip"
+      ]
+    },
+    "version": "0.102"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

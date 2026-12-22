@@ -1,0 +1,32 @@
+{
+  "attr": "aiger",
+  "error": "aiger: unsupported multiple outputs: dev, lib",
+  "metadata": {
+    "attr": "aiger",
+    "buildSystem": "gnu",
+    "description": "And-Inverter Graph (AIG) utilities",
+    "homepage": "https://fmv.jku.at/aiger/",
+    "license": "MIT",
+    "name": "aiger-1.9.20",
+    "outputs": [
+      "out",
+      "dev",
+      "lib"
+    ],
+    "pname": "aiger",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/rel-1.9.20",
+      "sha256": "sha256-ggkxITuD8phq3VF6tGc/JWQGBhTfPxBdnRobKswYVa4=",
+      "url": "https://github.com/arminbiere/aiger/archive/refs/tags/rel-1.9.20.tar.gz",
+      "urls": [
+        "https://github.com/arminbiere/aiger/archive/refs/tags/rel-1.9.20.tar.gz"
+      ]
+    },
+    "version": "1.9.20"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

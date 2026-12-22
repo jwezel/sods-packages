@@ -1,0 +1,31 @@
+{
+  "attr": "aioblescan",
+  "error": "aioblescan: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "aioblescan",
+    "buildSystem": "gnu",
+    "description": "Library to listen for BLE advertized packets",
+    "homepage": "https://github.com/frawau/aioblescan",
+    "license": "MIT",
+    "name": "aioblescan-0.2.14",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "aioblescan",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/0.2.14",
+      "sha256": "sha256-JeA9jX566OSRiejdnlifbcNGm0J0C+xzA6zXDUyZ6jc=",
+      "url": "https://github.com/frawau/aioblescan/archive/refs/tags/0.2.14.tar.gz",
+      "urls": [
+        "https://github.com/frawau/aioblescan/archive/refs/tags/0.2.14.tar.gz"
+      ]
+    },
+    "version": "0.2.14"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

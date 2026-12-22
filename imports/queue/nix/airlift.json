@@ -1,0 +1,31 @@
+{
+  "attr": "airlift",
+  "error": "airlift: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "airlift",
+    "buildSystem": "gnu",
+    "description": "Flexible, configuration driven CLI for Apache Airflow local development",
+    "homepage": "https://github.com/jl178/airlift",
+    "license": "MIT",
+    "name": "airlift-0.4.0",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "airlift",
+    "source": {
+      "name": "airlift-0.4.0.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-JcW2FXl+SrdveRmG5bD1ttf6F3LwvGZQF4ZCTpDpPa8=",
+      "url": "mirror://pypi/a/airlift/airlift-0.4.0.tar.gz",
+      "urls": [
+        "mirror://pypi/a/airlift/airlift-0.4.0.tar.gz"
+      ]
+    },
+    "version": "0.4.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

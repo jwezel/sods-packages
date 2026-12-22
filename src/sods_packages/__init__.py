@@ -186,6 +186,24 @@ from sods_packages.imported.nix_ahoy import nix_ahoy
 from sods_packages.imported.nix_aiac import nix_aiac
 from sods_packages.imported.nix_aichat import nix_aichat
 from sods_packages.imported.nix_aide import nix_aide
+from sods_packages.imported.nix_aiken import nix_aiken
+from sods_packages.imported.nix_ain import nix_ain
+from sods_packages.imported.nix_air import nix_air
+from sods_packages.imported.nix_air_formatter import nix_air_formatter
+from sods_packages.imported.nix_airbuddy import nix_airbuddy
+from sods_packages.imported.nix_aircrack_ng import nix_aircrack_ng
+from sods_packages.imported.nix_airdrop_cli import nix_airdrop_cli
+from sods_packages.imported.nix_airgeddon import nix_airgeddon
+from sods_packages.imported.nix_airgorah import nix_airgorah
+from sods_packages.imported.nix_airlock import nix_airlock
+from sods_packages.imported.nix_airplay_cli import nix_airplay_cli
+from sods_packages.imported.nix_airscan import nix_airscan
+from sods_packages.imported.nix_airshipper import nix_airshipper
+from sods_packages.imported.nix_airsonic import nix_airsonic
+from sods_packages.imported.nix_airspy import nix_airspy
+from sods_packages.imported.nix_airspyhf import nix_airspyhf
+from sods_packages.imported.nix_airstrike import nix_airstrike
+from sods_packages.imported.nix_airtame_application import nix_airtame_application
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -380,6 +398,24 @@ PACKAGES: Map[str, Package] = Map([
   ('aiac', nix_aiac),
   ('aichat', nix_aichat),
   ('aide', nix_aide),
+  ('aiken', nix_aiken),
+  ('ain', nix_ain),
+  ('air', nix_air),
+  ('air-formatter', nix_air_formatter),
+  ('airbuddy', nix_airbuddy),
+  ('aircrack-ng', nix_aircrack_ng),
+  ('airdrop-cli', nix_airdrop_cli),
+  ('airgeddon', nix_airgeddon),
+  ('airgorah', nix_airgorah),
+  ('airlock', nix_airlock),
+  ('airplay-cli', nix_airplay_cli),
+  ('airscan', nix_airscan),
+  ('airshipper', nix_airshipper),
+  ('airsonic', nix_airsonic),
+  ('airspy', nix_airspy),
+  ('airspyhf', nix_airspyhf),
+  ('airstrike', nix_airstrike),
+  ('airtame-application', nix_airtame_application),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
