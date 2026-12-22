@@ -1,0 +1,2098 @@
+{
+  "attr": "argp-standalone",
+  "error": "argp-standalone: dependency package name already exists: zlib",
+  "metadata": {
+    "attr": "argp-standalone",
+    "buildSystem": "meson",
+    "dependencyGraph": {
+      "/nix/store/06m949d1hjj7d0373c60vw0lp7qxm3y6-util-linux-minimal-2.42.4.drv": {
+        "attr": "util-linux-minimal",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv",
+          "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv",
+          "/nix/store/5ia4whxcjh55qiij9br08a7fn3n84kcp-libcap-ng-0.9.6.drv"
+        ],
+        "description": "Set of system utilities for Linux",
+        "drvPath": "/nix/store/06m949d1hjj7d0373c60vw0lp7qxm3y6-util-linux-minimal-2.42.4.drv",
+        "homepage": "https://www.kernel.org/pub/linux/utils/util-linux/",
+        "license": "",
+        "name": "util-linux-minimal-2.42.4",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "lib",
+          "man",
+          "login",
+          "mount",
+          "swap",
+          "debug"
+        ],
+        "pname": "util-linux-minimal",
+        "source": {
+          "name": "util-linux-2.42.4.tar.xz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-+9YqEAq3u4dGugZhJVw8SBhbHpAhUHxiTaAfvGljMOw=",
+          "submodules": false,
+          "url": "https://cdn.kernel.org/pub/linux/utils/util-linux/v2.42/util-linux-2.42.4.tar.xz",
+          "urls": [
+            "https://cdn.kernel.org/pub/linux/utils/util-linux/v2.42/util-linux-2.42.4.tar.xz"
+          ]
+        },
+        "version": "2.42.4"
+      },
+      "/nix/store/0aqlmpvnf6jyw5lmfrwnpjbdg4rb9qfg-python3.14-pytest-mock-3.17.0.drv": {
+        "attr": "pytest-mock",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/6ya91naagv42v9z8v2fzb7653y5fjijl-python3.14-setuptools-83.0.0.drv",
+          "/nix/store/gibr6d387xm2mnh6ac401njx6ax29p5z-python3.14-setuptools-scm-10.2.1.drv",
+          "/nix/store/vifhh9hs3q6m1048w3hrdbvpbv5bv7pw-python3.14-pytest-asyncio-1.4.1.post1.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv",
+          "/nix/store/x9zglskaiwcv8wjk1m9qkv88gq2158sm-python3.14-pytest-9.1.1.drv"
+        ],
+        "description": "Thin wrapper around the mock package for easier use with pytest",
+        "drvPath": "/nix/store/0aqlmpvnf6jyw5lmfrwnpjbdg4rb9qfg-python3.14-pytest-mock-3.17.0.drv",
+        "homepage": "https://github.com/pytest-dev/pytest-mock",
+        "license": "MIT",
+        "name": "python3.14-pytest-mock-3.17.0",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "pytest-mock",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/v3.17.0",
+          "sha256": "sha256-scJGIydFhvg9R6BPjlWkrpAaYvSuQMj7yQm3gwvRGCQ=",
+          "submodules": false,
+          "url": "https://github.com/pytest-dev/pytest-mock/archive/refs/tags/v3.17.0.tar.gz",
+          "urls": [
+            "https://github.com/pytest-dev/pytest-mock/archive/refs/tags/v3.17.0.tar.gz"
+          ]
+        },
+        "version": "3.17.0"
+      },
+      "/nix/store/0j70yaqp4jycgsakz0cjw0m44ji5qf4p-pcre2-10.49.drv": {
+        "attr": "pcre2",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Perl Compatible Regular Expressions",
+        "drvPath": "/nix/store/0j70yaqp4jycgsakz0cjw0m44ji5qf4p-pcre2-10.49.drv",
+        "homepage": "https://www.pcre.org/",
+        "license": "BSD-3-Clause",
+        "name": "pcre2-10.49",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "doc",
+          "man",
+          "devdoc"
+        ],
+        "pname": "pcre2",
+        "source": {
+          "name": "pcre2-10.49.tar.bz2",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-U8FW4bpBaiDajmU5XaoTLaDYDnaRBCTKyj/Nrngx04Q=",
+          "submodules": false,
+          "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.49/pcre2-10.49.tar.bz2",
+          "urls": [
+            "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.49/pcre2-10.49.tar.bz2"
+          ]
+        },
+        "version": "10.49"
+      },
+      "/nix/store/137ja3f4vash0qbmb1ib8az12zl0n223-python3.14-packaging-26.3.drv": {
+        "attr": "packaging",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nr4alndlc145a6fbp78zf75ka4zdkw3v-python3.14-flit-core-3.12.0.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Core utilities for Python packages",
+        "drvPath": "/nix/store/137ja3f4vash0qbmb1ib8az12zl0n223-python3.14-packaging-26.3.drv",
+        "homepage": "https://packaging.pypa.io/",
+        "license": "BSD-2-Clause OR Apache-2.0",
+        "name": "python3.14-packaging-26.3",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "packaging",
+        "source": {
+          "name": "packaging-26.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-lO3CVkJK84di6zEwbu0ovrnw78UKiDdJLJ1v1gBK7Xk=",
+          "submodules": false,
+          "url": "mirror://pypi/p/packaging/packaging-26.3.tar.gz",
+          "urls": [
+            "mirror://pypi/p/packaging/packaging-26.3.tar.gz"
+          ]
+        },
+        "version": "26.3"
+      },
+      "/nix/store/1an4f4kld739pdxncc68z471c50sb5z5-bzip2-1.0.8.drv": {
+        "attr": "bzip2",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "High-quality data compression program",
+        "drvPath": "/nix/store/1an4f4kld739pdxncc68z471c50sb5z5-bzip2-1.0.8.drv",
+        "homepage": "https://www.sourceware.org/bzip2",
+        "license": "bzip2-1.0.6",
+        "name": "bzip2-1.0.8",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "man"
+        ],
+        "pname": "bzip2",
+        "source": {
+          "name": "bzip2-1.0.8.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-q1oDF27hBtPw+pDjgdpHjdrkBZGBU8yiSOaCzQxKImk=",
+          "submodules": false,
+          "url": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+          "urls": [
+            "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz"
+          ]
+        },
+        "version": "1.0.8"
+      },
+      "/nix/store/273zavjvaln05mr8ccr4zws7jnhfyr8d-gdbm-1.26.drv": {
+        "attr": "gdbm",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "GNU dbm key/value database library",
+        "drvPath": "/nix/store/273zavjvaln05mr8ccr4zws7jnhfyr8d-gdbm-1.26.drv",
+        "homepage": "https://www.gnu.org/software/gdbm/",
+        "license": "GPL-3.0-or-later",
+        "name": "gdbm-1.26",
+        "outputs": [
+          "out",
+          "dev",
+          "info",
+          "lib",
+          "man"
+        ],
+        "pname": "gdbm",
+        "source": {
+          "name": "gdbm-1.26.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-aiRQShTeSnRBA9y5Nr6Xbfb76IzP8mBl5UwcR5RvSl4=",
+          "submodules": false,
+          "url": "mirror://gnu/gdbm/gdbm-1.26.tar.gz",
+          "urls": [
+            "mirror://gnu/gdbm/gdbm-1.26.tar.gz"
+          ]
+        },
+        "version": "1.26"
+      },
+      "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv"
+        ],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "mirror://cpan/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "mirror://cpan/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/2hjqxxkyhhi1m9yisgdp639sxld81ap2-libtool-2.6.2.drv": {
+        "attr": "libtool",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv",
+          "/nix/store/dcrhkcy75ys2kmbx5wivpaaxs9km5mra-file-5.48.drv"
+        ],
+        "description": "GNU Libtool, a generic library support script",
+        "drvPath": "/nix/store/2hjqxxkyhhi1m9yisgdp639sxld81ap2-libtool-2.6.2.drv",
+        "homepage": "https://www.gnu.org/software/libtool/",
+        "license": "GPL-2.0-or-later",
+        "name": "libtool-2.6.2",
+        "outputs": [
+          "out",
+          "lib"
+        ],
+        "pname": "libtool",
+        "source": {
+          "name": "libtool-2.6.2.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-JK2zqprgNccPq6NEr1fXMhXriSgQRa9sfM0wd1H4sL8=",
+          "submodules": false,
+          "url": "mirror://gnu/libtool/libtool-2.6.2.tar.gz",
+          "urls": [
+            "mirror://gnu/libtool/libtool-2.6.2.tar.gz"
+          ]
+        },
+        "version": "2.6.2"
+      },
+      "/nix/store/2iyylppw438hg4yrfw7fwz7fyv9kzvb0-libxslt-1.1.45.drv": {
+        "attr": "libxslt",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/xxix55b9dv9id7q3bn4641hq9dymkjxb-libxml2-2.15.4.drv"
+        ],
+        "description": "C library and tools to do XSL transformations",
+        "drvPath": "/nix/store/2iyylppw438hg4yrfw7fwz7fyv9kzvb0-libxslt-1.1.45.drv",
+        "homepage": "https://gitlab.gnome.org/GNOME/libxslt",
+        "license": "MIT",
+        "name": "libxslt-1.1.45",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "doc",
+          "devdoc"
+        ],
+        "pname": "libxslt",
+        "source": {
+          "name": "libxslt-1.1.45.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ms/mhBnE0GpFxVAyGzISdi2S9BRlBiyk6hnmMu5dIW4=",
+          "submodules": false,
+          "url": "mirror://gnome/sources/libxslt/1.1/libxslt-1.1.45.tar.xz",
+          "urls": [
+            "mirror://gnome/sources/libxslt/1.1/libxslt-1.1.45.tar.xz"
+          ]
+        },
+        "version": "1.1.45"
+      },
+      "/nix/store/2k0mz969964x2w2hcia4gl7h7q7bqgwc-re2c-4.6.drv": {
+        "attr": "re2c",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Tool for writing very fast and very flexible scanners",
+        "drvPath": "/nix/store/2k0mz969964x2w2hcia4gl7h7q7bqgwc-re2c-4.6.drv",
+        "homepage": "https://re2c.org",
+        "license": "",
+        "name": "re2c-4.6",
+        "outputs": [
+          "out"
+        ],
+        "pname": "re2c",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "4.6",
+          "sha256": "sha256-Ks6+67MpQOCYn4+GxTHA/7cG2Ayfa4S5cfSLd1U1kac=",
+          "submodules": false,
+          "url": "https://github.com/skvadrik/re2c/archive/4.6.tar.gz",
+          "urls": [
+            "https://github.com/skvadrik/re2c/archive/4.6.tar.gz"
+          ]
+        },
+        "version": "4.6"
+      },
+      "/nix/store/34ijsdj3jyr3p3mi1z2ibjp545bvxxwi-python3.14-vcs-versioning-2.3.1.drv": {
+        "attr": "vcs-versioning",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/137ja3f4vash0qbmb1ib8az12zl0n223-python3.14-packaging-26.3.drv",
+          "/nix/store/6ya91naagv42v9z8v2fzb7653y5fjijl-python3.14-setuptools-83.0.0.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "The blessed package to manage your versions by scm tags",
+        "drvPath": "/nix/store/34ijsdj3jyr3p3mi1z2ibjp545bvxxwi-python3.14-vcs-versioning-2.3.1.drv",
+        "homepage": "https://github.com/pypa/setuptools-scm/tree/main/vcs-versioning",
+        "license": "MIT",
+        "name": "python3.14-vcs-versioning-2.3.1",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "vcs-versioning",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/vcs-versioning-v2.3.1",
+          "sha256": "sha256-vuIALTydsT5ndYeFWGMuvNxmRMqj9txPbp29ImBdMFc=",
+          "submodules": false,
+          "url": "https://github.com/pypa/setuptools-scm/archive/refs/tags/vcs-versioning-v2.3.1.tar.gz",
+          "urls": [
+            "https://github.com/pypa/setuptools-scm/archive/refs/tags/vcs-versioning-v2.3.1.tar.gz"
+          ]
+        },
+        "version": "2.3.1"
+      },
+      "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv": {
+        "attr": "gnum4",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "GNU M4, a macro processor",
+        "drvPath": "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv",
+        "homepage": "https://www.gnu.org/software/m4/",
+        "license": "GPL-3.0-or-later",
+        "name": "gnum4-1.4.21",
+        "outputs": [
+          "out"
+        ],
+        "pname": "gnum4",
+        "source": {
+          "name": "m4-1.4.21.tar.bz2",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-3Eh+EdLwyeAVVbsa8mvk6umD7I8HJnRlBbQycYbrIfw=",
+          "submodules": false,
+          "url": "mirror://gnu/m4/m4-1.4.21.tar.bz2",
+          "urls": [
+            "mirror://gnu/m4/m4-1.4.21.tar.bz2"
+          ]
+        },
+        "version": "1.4.21"
+      },
+      "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv": {
+        "attr": "libxcrypt",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv"
+        ],
+        "description": "Extended crypt library for descrypt, md5crypt, bcrypt, and others",
+        "drvPath": "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv",
+        "homepage": "https://github.com/besser82/libxcrypt/",
+        "license": "LGPL-2.1-or-later",
+        "name": "libxcrypt-4.5.2",
+        "outputs": [
+          "out",
+          "man"
+        ],
+        "pname": "libxcrypt",
+        "source": {
+          "name": "libxcrypt-4.5.2.tar.xz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-cVE6McAaQovM1TZ6Mv2V8RXW2sUPtbYMd51ceUKuwHE=",
+          "submodules": false,
+          "url": "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz",
+          "urls": [
+            "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz"
+          ]
+        },
+        "version": "4.5.2"
+      },
+      "/nix/store/38z45p5vyqmvaaqqnfknrlvrsa12qx95-expat-2.11.0.drv": {
+        "attr": "expat",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Stream-oriented XML parser library written in C",
+        "drvPath": "/nix/store/38z45p5vyqmvaaqqnfknrlvrsa12qx95-expat-2.11.0.drv",
+        "homepage": "https://libexpat.github.io/",
+        "license": "MIT",
+        "name": "expat-2.11.0",
+        "outputs": [
+          "out",
+          "dev"
+        ],
+        "pname": "expat",
+        "source": {
+          "name": "expat-2.11.0.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-YedhS2AiAcKKGJ2v7nj1vOruGSu95GqTB1L/Cc9VQvo=",
+          "submodules": false,
+          "url": "https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.xz",
+          "urls": [
+            "https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.xz"
+          ]
+        },
+        "version": "2.11.0"
+      },
+      "/nix/store/3rxlc0k7f6m358b9sq6pqrnlk0ipv9ha-readline-8.3p3.drv": {
+        "attr": "readline",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv"
+        ],
+        "description": "Library for interactive line editing",
+        "drvPath": "/nix/store/3rxlc0k7f6m358b9sq6pqrnlk0ipv9ha-readline-8.3p3.drv",
+        "homepage": "https://savannah.gnu.org/projects/readline/",
+        "license": "GPL-3.0-or-later",
+        "name": "readline-8.3p3",
+        "outputs": [
+          "out",
+          "dev",
+          "man",
+          "doc",
+          "info"
+        ],
+        "pname": "readline",
+        "source": {
+          "name": "readline-8.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-/lODIERngozUle6NHTwDen66E4nCK8agQfYnl2+QYcw=",
+          "submodules": false,
+          "url": "mirror://gnu/readline/readline-8.3.tar.gz",
+          "urls": [
+            "mirror://gnu/readline/readline-8.3.tar.gz"
+          ]
+        },
+        "version": "8.3p3"
+      },
+      "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv": {
+        "attr": "zlib",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Lossless data-compression library",
+        "drvPath": "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv",
+        "homepage": "https://zlib.net",
+        "license": "Zlib",
+        "name": "zlib-1.4",
+        "outputs": [
+          "out",
+          "dev",
+          "static"
+        ],
+        "pname": "zlib",
+        "source": {
+          "name": "zlib-1.4.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-At0Vl4NnenScBK290CtVuKK8x+BU9Rt2tUkZmpFq1YQ=",
+          "submodules": false,
+          "url": "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz",
+          "urls": [
+            "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz"
+          ]
+        },
+        "version": "1.4"
+      },
+      "/nix/store/5490dbwqq9iy7zgwsignnwzfndknbvji-mpdecimal-4.0.1.drv": {
+        "attr": "mpdecimal",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Library for arbitrary precision decimal floating point arithmetic",
+        "drvPath": "/nix/store/5490dbwqq9iy7zgwsignnwzfndknbvji-mpdecimal-4.0.1.drv",
+        "homepage": "https://www.bytereef.org/mpdecimal/index.html",
+        "license": "BSD-2-Clause",
+        "name": "mpdecimal-4.0.1",
+        "outputs": [
+          "out",
+          "cxx",
+          "doc",
+          "dev"
+        ],
+        "pname": "mpdecimal",
+        "source": {
+          "name": "mpdecimal-4.0.1.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ltM6u0uwBwx74P7UJGzThBYYgyX4IEaCFEcZOFRbGsg=",
+          "submodules": false,
+          "url": "https://www.bytereef.org/software/mpdecimal/releases/mpdecimal-4.0.1.tar.gz",
+          "urls": [
+            "https://www.bytereef.org/software/mpdecimal/releases/mpdecimal-4.0.1.tar.gz"
+          ]
+        },
+        "version": "4.0.1"
+      },
+      "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/5ia4whxcjh55qiij9br08a7fn3n84kcp-libcap-ng-0.9.6.drv": {
+        "attr": "libcap-ng",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/pyjai2xjd17kxav3x842krimdcw0bgcj-swig-4.5.1.drv"
+        ],
+        "description": "Library for working with POSIX capabilities",
+        "drvPath": "/nix/store/5ia4whxcjh55qiij9br08a7fn3n84kcp-libcap-ng-0.9.6.drv",
+        "homepage": "https://people.redhat.com/sgrubb/libcap-ng/",
+        "license": "LGPL-2.1",
+        "name": "libcap-ng-0.9.6",
+        "outputs": [
+          "out",
+          "dev",
+          "man"
+        ],
+        "pname": "libcap-ng",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/v0.9.6",
+          "sha256": "sha256-+2u3clE04++YfHbTCQAIY9uKmfks9fsPZnVQNE/CmvY=",
+          "submodules": false,
+          "url": "https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v0.9.6.tar.gz",
+          "urls": [
+            "https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v0.9.6.tar.gz"
+          ]
+        },
+        "version": "0.9.6"
+      },
+      "/nix/store/6647qnj0bh7akmplq1qgw5cki4nsk8y3-expect-5.45.4.drv": {
+        "attr": "expect",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv",
+          "/nix/store/xrac80jrc18sn6h56zpj7wpmbf910m4f-tcl-8.6.16.drv"
+        ],
+        "description": "Tool for automating interactive applications",
+        "drvPath": "/nix/store/6647qnj0bh7akmplq1qgw5cki4nsk8y3-expect-5.45.4.drv",
+        "homepage": "https://expect.sourceforge.net/",
+        "license": "",
+        "name": "expect-5.45.4",
+        "outputs": [
+          "out",
+          "dev"
+        ],
+        "pname": "expect",
+        "source": {
+          "name": "expect5.45.4.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-Safag7C92fRtBKBN7sGcd2e7mjI+QMR4H4nK92C5LDQ=",
+          "submodules": false,
+          "url": "mirror://sourceforge/expect/Expect/5.45.4/expect5.45.4.tar.gz",
+          "urls": [
+            "mirror://sourceforge/expect/Expect/5.45.4/expect5.45.4.tar.gz"
+          ]
+        },
+        "version": "5.45.4"
+      },
+      "/nix/store/67kgr1wb661nrx1ggbcishhxydzppd7q-python3.14-pygments-2.21.0.drv": {
+        "attr": "pygments",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv",
+          "/nix/store/zqjh8aqsdk1ia2ijb81hwg1zwabq3gan-python3.14-hatchling-1.33.0.drv"
+        ],
+        "description": "Generic syntax highlighter",
+        "drvPath": "/nix/store/67kgr1wb661nrx1ggbcishhxydzppd7q-python3.14-pygments-2.21.0.drv",
+        "homepage": "https://pygments.org/",
+        "license": "BSD-2-Clause",
+        "name": "python3.14-pygments-2.21.0",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "pygments",
+        "source": {
+          "name": "pygments-2.21.0.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-YQynUcm8JJKzjrmjin+8k+27stcYLtrzTmauST3uXIw=",
+          "submodules": false,
+          "url": "mirror://pypi/p/pygments/pygments-2.21.0.tar.gz",
+          "urls": [
+            "mirror://pypi/p/pygments/pygments-2.21.0.tar.gz"
+          ]
+        },
+        "version": "2.21.0"
+      },
+      "/nix/store/6acgs8fmw4ych5aqksbwnanm9dprmddc-python3.14-pluggy-1.7.0.drv": {
+        "attr": "pluggy",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/gibr6d387xm2mnh6ac401njx6ax29p5z-python3.14-setuptools-scm-10.2.1.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Plugin and hook calling mechanisms for Python",
+        "drvPath": "/nix/store/6acgs8fmw4ych5aqksbwnanm9dprmddc-python3.14-pluggy-1.7.0.drv",
+        "homepage": "https://github.com/pytest-dev/pluggy",
+        "license": "MIT",
+        "name": "python3.14-pluggy-1.7.0",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "pluggy",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/1.7.0",
+          "sha256": "sha256-wQr2dFG8gh58v9CbmNhLX3Znuj+JeBAm3SHXJXMztXA=",
+          "submodules": false,
+          "url": "https://github.com/pytest-dev/pluggy/archive/refs/tags/1.7.0.tar.gz",
+          "urls": [
+            "https://github.com/pytest-dev/pluggy/archive/refs/tags/1.7.0.tar.gz"
+          ]
+        },
+        "version": "1.7.0"
+      },
+      "/nix/store/6ya91naagv42v9z8v2fzb7653y5fjijl-python3.14-setuptools-83.0.0.drv": {
+        "attr": "setuptools",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Utilities to facilitate the installation of Python packages",
+        "drvPath": "/nix/store/6ya91naagv42v9z8v2fzb7653y5fjijl-python3.14-setuptools-83.0.0.drv",
+        "homepage": "https://github.com/pypa/setuptools",
+        "license": "MIT",
+        "name": "python3.14-setuptools-83.0.0",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "setuptools",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/v83.0.0",
+          "sha256": "sha256-Gn2gH2LnsgeX1MvDRBbnFnI6WjkjBFItU4SelowkjBc=",
+          "submodules": false,
+          "url": "https://github.com/pypa/setuptools/archive/refs/tags/v83.0.0.tar.gz",
+          "urls": [
+            "https://github.com/pypa/setuptools/archive/refs/tags/v83.0.0.tar.gz"
+          ]
+        },
+        "version": "83.0.0"
+      },
+      "/nix/store/7aj2jk3yabsfrp39jidlhypqffa9w1q1-asciidoc-10.2.1.drv": {
+        "attr": "asciidoc",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/0aqlmpvnf6jyw5lmfrwnpjbdg4rb9qfg-python3.14-pytest-mock-3.17.0.drv",
+          "/nix/store/6ya91naagv42v9z8v2fzb7653y5fjijl-python3.14-setuptools-83.0.0.drv",
+          "/nix/store/lgz7w7qijcpc24p4hgpbgyq5w7iq4d9x-unzip-6.0.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv",
+          "/nix/store/x9zglskaiwcv8wjk1m9qkv88gq2158sm-python3.14-pytest-9.1.1.drv"
+        ],
+        "description": "Text-based document generation system",
+        "drvPath": "/nix/store/7aj2jk3yabsfrp39jidlhypqffa9w1q1-asciidoc-10.2.1.drv",
+        "homepage": "https://asciidoc-py.github.io/",
+        "license": "GPL-2.0-or-later",
+        "name": "asciidoc-10.2.1",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "asciidoc",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/10.2.1",
+          "sha256": "sha256-td3C7xTWfSzdo9Bbz0dHW2oPaCQYmUE9H2sUFfg5HH0=",
+          "submodules": false,
+          "url": "https://github.com/asciidoc-py/asciidoc-py/archive/refs/tags/10.2.1.tar.gz",
+          "urls": [
+            "https://github.com/asciidoc-py/asciidoc-py/archive/refs/tags/10.2.1.tar.gz"
+          ]
+        },
+        "version": "10.2.1"
+      },
+      "/nix/store/7sfcqpkpmr8l3vzkz1vwammjx73zqgbm-nuke-refs.drv": {
+        "attr": "nuke-refs",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "drvPath": "/nix/store/7sfcqpkpmr8l3vzkz1vwammjx73zqgbm-nuke-refs.drv",
+        "homepage": "",
+        "license": "",
+        "name": "nuke-refs",
+        "outputs": [
+          "out"
+        ],
+        "pname": "",
+        "source": {
+          "name": "",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "",
+          "submodules": false,
+          "url": null,
+          "urls": []
+        },
+        "version": ""
+      },
+      "/nix/store/979zz074lhlwz5s0pq8pvh7859pfvf6l-python3.14-editables-0.6.drv": {
+        "attr": "editables",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nr4alndlc145a6fbp78zf75ka4zdkw3v-python3.14-flit-core-3.12.0.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Editable installations",
+        "drvPath": "/nix/store/979zz074lhlwz5s0pq8pvh7859pfvf6l-python3.14-editables-0.6.drv",
+        "homepage": "https://github.com/pfmoore/editables",
+        "license": "MIT",
+        "name": "python3.14-editables-0.6",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "editables",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/0.6",
+          "sha256": "sha256-U2IH1Bzu0k+hvNH6b3eT2W23BxfBeqOzNyp1Ig0bnOY=",
+          "submodules": false,
+          "url": "https://github.com/pfmoore/editables/archive/refs/tags/0.6.tar.gz",
+          "urls": [
+            "https://github.com/pfmoore/editables/archive/refs/tags/0.6.tar.gz"
+          ]
+        },
+        "version": "0.6"
+      },
+      "/nix/store/awasv0ipxv4plfirg655sgm97g368k3k-python3.14-iniconfig-2.3.0.drv": {
+        "attr": "iniconfig",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/6ya91naagv42v9z8v2fzb7653y5fjijl-python3.14-setuptools-83.0.0.drv",
+          "/nix/store/gibr6d387xm2mnh6ac401njx6ax29p5z-python3.14-setuptools-scm-10.2.1.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Brain-dead simple parsing of ini files",
+        "drvPath": "/nix/store/awasv0ipxv4plfirg655sgm97g368k3k-python3.14-iniconfig-2.3.0.drv",
+        "homepage": "https://github.com/pytest-dev/iniconfig",
+        "license": "MIT",
+        "name": "python3.14-iniconfig-2.3.0",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "iniconfig",
+        "source": {
+          "name": "iniconfig-2.3.0.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-x2MVx32waGUNScW1YxR3SngE3xb+5EAsHxnW0V2MRzA=",
+          "submodules": false,
+          "url": "mirror://pypi/i/iniconfig/iniconfig-2.3.0.tar.gz",
+          "urls": [
+            "mirror://pypi/i/iniconfig/iniconfig-2.3.0.tar.gz"
+          ]
+        },
+        "version": "2.3.0"
+      },
+      "/nix/store/bwxf0k56l7lfvnlyh3kyygwfj2di2ban-sqlite-3.54.1.drv": {
+        "attr": "sqlite",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv",
+          "/nix/store/lgz7w7qijcpc24p4hgpbgyq5w7iq4d9x-unzip-6.0.drv",
+          "/nix/store/xrac80jrc18sn6h56zpj7wpmbf910m4f-tcl-8.6.16.drv"
+        ],
+        "description": "Self-contained, serverless, zero-configuration, transactional SQL database engine",
+        "drvPath": "/nix/store/bwxf0k56l7lfvnlyh3kyygwfj2di2ban-sqlite-3.54.1.drv",
+        "homepage": "https://www.sqlite.org/",
+        "license": "blessing",
+        "name": "sqlite-3.54.1",
+        "outputs": [
+          "bin",
+          "dev",
+          "man",
+          "doc",
+          "out",
+          "debug"
+        ],
+        "pname": "sqlite",
+        "source": {
+          "name": "sqlite-src-3540100.zip",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-OH5/bK1Hl7F4SMB9RT3GYGkXuzVqbP5aOrr9OMJAxxs=",
+          "submodules": false,
+          "url": "https://sqlite.org/2026/sqlite-src-3540100.zip",
+          "urls": [
+            "https://sqlite.org/2026/sqlite-src-3540100.zip"
+          ]
+        },
+        "version": "3.54.1"
+      },
+      "/nix/store/dcrhkcy75ys2kmbx5wivpaaxs9km5mra-file-5.48.drv": {
+        "attr": "file",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv"
+        ],
+        "description": "Program that shows the type of files",
+        "drvPath": "/nix/store/dcrhkcy75ys2kmbx5wivpaaxs9km5mra-file-5.48.drv",
+        "homepage": "https://darwinsys.com/file",
+        "license": "BSD-2-Clause",
+        "name": "file-5.48",
+        "outputs": [
+          "out",
+          "dev",
+          "man"
+        ],
+        "pname": "file",
+        "source": {
+          "name": "file-5.48.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-7RRlaIOyOjZLQFfAVZXZMlLam8Rz0wEGUZUZ0NoUEoM=",
+          "submodules": false,
+          "url": "",
+          "urls": [
+            "https://astron.com/pub/file/file-5.48.tar.gz",
+            "https://distfiles.macports.org/file/file-5.48.tar.gz"
+          ]
+        },
+        "version": "5.48"
+      },
+      "/nix/store/dw9kg96czm9j7di2f3rv32nyzjidb6va-texinfo-7.3.drv": {
+        "attr": "texinfo",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        ],
+        "description": "GNU documentation system",
+        "drvPath": "/nix/store/dw9kg96czm9j7di2f3rv32nyzjidb6va-texinfo-7.3.drv",
+        "homepage": "https://www.gnu.org/software/texinfo/",
+        "license": "GPL-3.0-or-later",
+        "name": "texinfo-7.3",
+        "outputs": [
+          "out"
+        ],
+        "pname": "texinfo",
+        "source": {
+          "name": "texinfo-7.3.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-UfdOsPUc+phzuFJk391dRuiVfslbiPD7di9j2eFkxy4=",
+          "submodules": false,
+          "url": "mirror://gnu/texinfo/texinfo-7.3.tar.xz",
+          "urls": [
+            "mirror://gnu/texinfo/texinfo-7.3.tar.xz"
+          ]
+        },
+        "version": "7.3"
+      },
+      "/nix/store/g6yiak2nx5lma8zhkq7s6k092s715k5b-argp-standalone-1.5.0.drv": {
+        "attr": "argp-standalone",
+        "buildSystem": "meson",
+        "dependencies": [
+          "/nix/store/vd7rqnzy65snxb8y1rw8r8lwxxp1wp7r-meson-1.12.1.drv",
+          "/nix/store/y9ihy2gv5rqlayimvva1ysgg556y3hms-ninja-1.13.2.drv"
+        ],
+        "description": "Standalone version of arguments parsing functions from Glibc",
+        "drvPath": "/nix/store/g6yiak2nx5lma8zhkq7s6k092s715k5b-argp-standalone-1.5.0.drv",
+        "homepage": "https://github.com/argp-standalone/argp-standalone",
+        "license": "LGPL-2.1-or-later",
+        "name": "argp-standalone-1.5.0",
+        "outputs": [
+          "out"
+        ],
+        "pname": "argp-standalone",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/1.5.0",
+          "sha256": "jWnoWVnUVDQlsC9ru7oB9PdtZuyCCNqGnMqF/f2m0ZY=",
+          "submodules": false,
+          "url": "https://github.com/argp-standalone/argp-standalone/archive/refs/tags/1.5.0.tar.gz",
+          "urls": [
+            "https://github.com/argp-standalone/argp-standalone/archive/refs/tags/1.5.0.tar.gz"
+          ]
+        },
+        "version": "1.5.0"
+      },
+      "/nix/store/gibr6d387xm2mnh6ac401njx6ax29p5z-python3.14-setuptools-scm-10.2.1.drv": {
+        "attr": "setuptools-scm",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/34ijsdj3jyr3p3mi1z2ibjp545bvxxwi-python3.14-vcs-versioning-2.3.1.drv",
+          "/nix/store/6ya91naagv42v9z8v2fzb7653y5fjijl-python3.14-setuptools-83.0.0.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Handles managing your python package versions in scm metadata",
+        "drvPath": "/nix/store/gibr6d387xm2mnh6ac401njx6ax29p5z-python3.14-setuptools-scm-10.2.1.drv",
+        "homepage": "https://github.com/pypa/setuptools_scm/",
+        "license": "MIT",
+        "name": "python3.14-setuptools-scm-10.2.1",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "setuptools-scm",
+        "source": {
+          "name": "setuptools_scm-10.2.1.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-T6fdgs+MgA31nJoojJApmxZX/x7Pw/XMACh8Xb9eJ6k=",
+          "submodules": false,
+          "url": "mirror://pypi/s/setuptools_scm/setuptools_scm-10.2.1.tar.gz",
+          "urls": [
+            "mirror://pypi/s/setuptools_scm/setuptools_scm-10.2.1.tar.gz"
+          ]
+        },
+        "version": "10.2.1"
+      },
+      "/nix/store/gvy1s61mc12w9bgay397fnb6mwj1b4p0-autoconf-2.73.drv": {
+        "attr": "autoconf",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+          "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv",
+          "/nix/store/dw9kg96czm9j7di2f3rv32nyzjidb6va-texinfo-7.3.drv"
+        ],
+        "description": "Part of the GNU Build System",
+        "drvPath": "/nix/store/gvy1s61mc12w9bgay397fnb6mwj1b4p0-autoconf-2.73.drv",
+        "homepage": "https://www.gnu.org/software/autoconf/",
+        "license": "GPL-3.0-or-later",
+        "name": "autoconf-2.73",
+        "outputs": [
+          "out",
+          "doc"
+        ],
+        "pname": "autoconf",
+        "source": {
+          "name": "autoconf-2.73.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-n9ZyschCX6wvpn+gR3uZCYcmi5D/NtXwFtrle+DWtS4=",
+          "submodules": false,
+          "url": "mirror://gnu/autoconf/autoconf-2.73.tar.xz",
+          "urls": [
+            "mirror://gnu/autoconf/autoconf-2.73.tar.xz"
+          ]
+        },
+        "version": "2.73"
+      },
+      "/nix/store/gz8m0y0p1xqxdkjv3z1k7p539gg8lhyr-python3.14-trove-classifiers-2026.9.21.13.drv": {
+        "attr": "trove-classifiers",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/6ya91naagv42v9z8v2fzb7653y5fjijl-python3.14-setuptools-83.0.0.drv",
+          "/nix/store/shx1yn886975k9blxrldflkgfffdlg7q-python3.14-calver-2025.10.20.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Canonical source for classifiers on PyPI",
+        "drvPath": "/nix/store/gz8m0y0p1xqxdkjv3z1k7p539gg8lhyr-python3.14-trove-classifiers-2026.9.21.13.drv",
+        "homepage": "https://github.com/pypa/trove-classifiers",
+        "license": "Apache-2.0",
+        "name": "python3.14-trove-classifiers-2026.9.21.13",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "trove-classifiers",
+        "source": {
+          "name": "trove_classifiers-2026.9.21.13.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-Cp68jU4vPooihIxSWAMwNb7BejASrD/qFtuqdkSJ63E=",
+          "submodules": false,
+          "url": "mirror://pypi/t/trove_classifiers/trove_classifiers-2026.9.21.13.tar.gz",
+          "urls": [
+            "mirror://pypi/t/trove_classifiers/trove_classifiers-2026.9.21.13.tar.gz"
+          ]
+        },
+        "version": "2026.9.21.13"
+      },
+      "/nix/store/hi3iviy9n1jggxy0pg6878jh48bd13lj-python3.14-pathspec-1.1.1.drv": {
+        "attr": "pathspec",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nr4alndlc145a6fbp78zf75ka4zdkw3v-python3.14-flit-core-3.12.0.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Utility library for gitignore-style pattern matching of file paths",
+        "drvPath": "/nix/store/hi3iviy9n1jggxy0pg6878jh48bd13lj-python3.14-pathspec-1.1.1.drv",
+        "homepage": "https://github.com/cpburnz/python-path-specification",
+        "license": "MPL-2.0",
+        "name": "python3.14-pathspec-1.1.1",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "pathspec",
+        "source": {
+          "name": "pathspec-1.1.1.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-F9tezVJBBKEg4XOBTJA2epapjQfEWy4QwvORn/+Rv1o=",
+          "submodules": false,
+          "url": "mirror://pypi/p/pathspec/pathspec-1.1.1.tar.gz",
+          "urls": [
+            "mirror://pypi/p/pathspec/pathspec-1.1.1.tar.gz"
+          ]
+        },
+        "version": "1.1.1"
+      },
+      "/nix/store/jh59866ks8vs5hg24xdlkw2vrghiajf9-docbook-xml-4.5.drv": {
+        "attr": "docbook-xml",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/lgz7w7qijcpc24p4hgpbgyq5w7iq4d9x-unzip-6.0.drv"
+        ],
+        "description": "",
+        "drvPath": "/nix/store/jh59866ks8vs5hg24xdlkw2vrghiajf9-docbook-xml-4.5.drv",
+        "homepage": "",
+        "license": "",
+        "name": "docbook-xml-4.5",
+        "outputs": [
+          "out"
+        ],
+        "pname": "docbook-xml",
+        "source": {
+          "name": "docbook-xml-4.5.zip",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-Tk4DeiuDyYxslIGDkNS90/bhD27GLdeRiFlOJhkNx7Q=",
+          "submodules": false,
+          "url": "https://www.oasis-open.org/docbook/xml/4.5/docbook-xml-4.5.zip",
+          "urls": [
+            "https://www.oasis-open.org/docbook/xml/4.5/docbook-xml-4.5.zip"
+          ]
+        },
+        "version": "4.5"
+      },
+      "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv": {
+        "attr": "bash",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv"
+        ],
+        "description": "GNU Bourne-Again Shell, the de facto standard shell on Linux",
+        "drvPath": "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv",
+        "homepage": "https://www.gnu.org/software/bash/",
+        "license": "GPL-3.0-or-later",
+        "name": "bash-5.3p20",
+        "outputs": [
+          "out",
+          "dev",
+          "man",
+          "doc",
+          "info",
+          "debug"
+        ],
+        "pname": "bash",
+        "source": {
+          "name": "bash-5.3.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-DVzYaWX4aaJs9k9Lcb57lvkKO6iz104n6OnZ1VUPMbo=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz",
+          "urls": [
+            "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz"
+          ]
+        },
+        "version": "5.3p20"
+      },
+      "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/lgz7w7qijcpc24p4hgpbgyq5w7iq4d9x-unzip-6.0.drv": {
+        "attr": "unzip",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/1an4f4kld739pdxncc68z471c50sb5z5-bzip2-1.0.8.drv",
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        ],
+        "description": "Extraction utility for archives compressed in .zip format",
+        "drvPath": "/nix/store/lgz7w7qijcpc24p4hgpbgyq5w7iq4d9x-unzip-6.0.drv",
+        "homepage": "http://www.info-zip.org",
+        "license": "Info-ZIP",
+        "name": "unzip-6.0",
+        "outputs": [
+          "out"
+        ],
+        "pname": "unzip",
+        "source": {
+          "name": "unzip60.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-A22WmRZG0ESe0KqVLk++IbR2zplKvCduSdMOaGcIvTc=",
+          "submodules": false,
+          "url": "mirror://sourceforge/infozip/unzip60.tar.gz",
+          "urls": [
+            "mirror://sourceforge/infozip/unzip60.tar.gz"
+          ]
+        },
+        "version": "6.0"
+      },
+      "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv": {
+        "attr": "ncurses",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Free software emulation of curses in SVR4 and more",
+        "drvPath": "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv",
+        "homepage": "https://www.gnu.org/software/ncurses/",
+        "license": "MIT",
+        "name": "ncurses-6.6",
+        "outputs": [
+          "out",
+          "dev",
+          "man"
+        ],
+        "pname": "ncurses",
+        "source": {
+          "name": "ncurses-6.6.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-NVtMu+2ICwOBoExGYXt2VuNiWF1S6c+Epn4gCbdJ/xE=",
+          "submodules": false,
+          "url": "",
+          "urls": [
+            "https://invisible-island.net/archives/ncurses/ncurses-6.6.tar.gz",
+            "https://invisible-mirror.net/archives/ncurses/ncurses-6.6.tar.gz"
+          ]
+        },
+        "version": "6.6"
+      },
+      "/nix/store/nr4alndlc145a6fbp78zf75ka4zdkw3v-python3.14-flit-core-3.12.0.drv": {
+        "attr": "flit-core",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Distribution-building parts of Flit. See flit package for more information",
+        "drvPath": "/nix/store/nr4alndlc145a6fbp78zf75ka4zdkw3v-python3.14-flit-core-3.12.0.drv",
+        "homepage": "https://github.com/pypa/flit",
+        "license": "BSD-3-Clause",
+        "name": "python3.14-flit-core-3.12.0",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "flit-core",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "3.12.0",
+          "sha256": "sha256-oWV+KK22+iK99iCOCKCV1OCLq2Ef1bcYRKXT5GHwiL8=",
+          "submodules": false,
+          "url": "https://github.com/pypa/flit/archive/3.12.0.tar.gz",
+          "urls": [
+            "https://github.com/pypa/flit/archive/3.12.0.tar.gz"
+          ]
+        },
+        "version": "3.12.0"
+      },
+      "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv": {
+        "attr": "bison",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv",
+          "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv"
+        ],
+        "description": "Yacc-compatible parser generator",
+        "drvPath": "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv",
+        "homepage": "https://www.gnu.org/software/bison/",
+        "license": "GPL-3.0-or-later",
+        "name": "bison-3.8.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bison",
+        "source": {
+          "name": "bison-3.8.2.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-BsnhO99+sk1M62tZIFpPZ8LH5yExGWREMP6C+9FKCrs=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz",
+          "urls": [
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz"
+          ]
+        },
+        "version": "3.8.2"
+      },
+      "/nix/store/ppsibskky9nfadvk5bkn9yx00snn3928-bison-3.8.2.drv": {
+        "attr": "bison",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+          "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv"
+        ],
+        "description": "Yacc-compatible parser generator",
+        "drvPath": "/nix/store/ppsibskky9nfadvk5bkn9yx00snn3928-bison-3.8.2.drv",
+        "homepage": "https://www.gnu.org/software/bison/",
+        "license": "GPL-3.0-or-later",
+        "name": "bison-3.8.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bison",
+        "source": {
+          "name": "bison-3.8.2.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-BsnhO99+sk1M62tZIFpPZ8LH5yExGWREMP6C+9FKCrs=",
+          "submodules": false,
+          "url": "mirror://gnu/bison/bison-3.8.2.tar.gz",
+          "urls": [
+            "mirror://gnu/bison/bison-3.8.2.tar.gz"
+          ]
+        },
+        "version": "3.8.2"
+      },
+      "/nix/store/pyjai2xjd17kxav3x842krimdcw0bgcj-swig-4.5.1.drv": {
+        "attr": "swig",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/0j70yaqp4jycgsakz0cjw0m44ji5qf4p-pcre2-10.49.drv",
+          "/nix/store/2hjqxxkyhhi1m9yisgdp639sxld81ap2-libtool-2.6.2.drv",
+          "/nix/store/gvy1s61mc12w9bgay397fnb6mwj1b4p0-autoconf-2.73.drv",
+          "/nix/store/ppsibskky9nfadvk5bkn9yx00snn3928-bison-3.8.2.drv",
+          "/nix/store/qm9qdvnxk43i8wa152lszpbyrlqbplc9-automake-1.19.drv"
+        ],
+        "description": "Interface compiler that connects C/C++ code to higher-level languages",
+        "drvPath": "/nix/store/pyjai2xjd17kxav3x842krimdcw0bgcj-swig-4.5.1.drv",
+        "homepage": "https://swig.org/",
+        "license": "GPL-3.0-or-later",
+        "name": "swig-4.5.1",
+        "outputs": [
+          "out"
+        ],
+        "pname": "swig",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/v4.5.1",
+          "sha256": "sha256-4E27t+ut0XGqiu0pEi8mo/rfDdT2Rb2jaiSu1xufZfU=",
+          "submodules": false,
+          "url": "https://github.com/swig/swig/archive/refs/tags/v4.5.1.tar.gz",
+          "urls": [
+            "https://github.com/swig/swig/archive/refs/tags/v4.5.1.tar.gz"
+          ]
+        },
+        "version": "4.5.1"
+      },
+      "/nix/store/q4r949prrbaq6y972jssw4fygrxlhiwk-autoconf-archive-2024.10.16.drv": {
+        "attr": "autoconf-archive",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/z22ych5mmw7w3dmyag0sc10xpd848a72-xz-5.8.4.drv"
+        ],
+        "description": "Archive of autoconf m4 macros",
+        "drvPath": "/nix/store/q4r949prrbaq6y972jssw4fygrxlhiwk-autoconf-archive-2024.10.16.drv",
+        "homepage": "https://www.gnu.org/software/autoconf-archive/",
+        "license": "GPL-3.0",
+        "name": "autoconf-archive-2024.10.16",
+        "outputs": [
+          "out"
+        ],
+        "pname": "autoconf-archive",
+        "source": {
+          "name": "autoconf-archive-2024.10.16.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-e81dABkW86UO10NvT3AOPSsbrePtgDIZxZLWJQKlc2M=",
+          "submodules": false,
+          "url": "mirror://gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+          "urls": [
+            "mirror://gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz"
+          ]
+        },
+        "version": "2024.10.16"
+      },
+      "/nix/store/qm9qdvnxk43i8wa152lszpbyrlqbplc9-automake-1.19.drv": {
+        "attr": "automake",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+          "/nix/store/gvy1s61mc12w9bgay397fnb6mwj1b4p0-autoconf-2.73.drv"
+        ],
+        "description": "GNU standard-compliant makefile generator",
+        "drvPath": "/nix/store/qm9qdvnxk43i8wa152lszpbyrlqbplc9-automake-1.19.drv",
+        "homepage": "https://www.gnu.org/software/automake/",
+        "license": "GPL-2.0-or-later",
+        "name": "automake-1.19",
+        "outputs": [
+          "out"
+        ],
+        "pname": "automake",
+        "source": {
+          "name": "automake-1.19.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-4+LC46vzeJgTjbW2wdHcNckWDFl4vnlH0sdBcFJR1EU=",
+          "submodules": false,
+          "url": "mirror://gnu/automake/automake-1.19.tar.xz",
+          "urls": [
+            "mirror://gnu/automake/automake-1.19.tar.xz"
+          ]
+        },
+        "version": "1.19"
+      },
+      "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv": {
+        "attr": "openssl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv"
+        ],
+        "description": "Cryptographic library that implements the SSL and TLS protocols",
+        "drvPath": "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv",
+        "homepage": "https://www.openssl.org/",
+        "license": "Apache-2.0",
+        "name": "openssl-3.5.9",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "man",
+          "doc",
+          "debug"
+        ],
+        "pname": "openssl",
+        "source": {
+          "name": "openssl-3.5.9.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-YD9WAuLu8A13+9Qp003NWCK7MBdXobyc2yTGcPHrhZo=",
+          "submodules": false,
+          "url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz",
+          "urls": [
+            "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz"
+          ]
+        },
+        "version": "3.5.9"
+      },
+      "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv": {
+        "attr": "gnum4",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "GNU M4, a macro processor",
+        "drvPath": "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv",
+        "homepage": "https://www.gnu.org/software/m4/",
+        "license": "GPL-3.0-or-later",
+        "name": "gnum4-1.4.21",
+        "outputs": [
+          "out"
+        ],
+        "pname": "gnum4",
+        "source": {
+          "name": "m4-1.4.21.tar.bz2",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-3Eh+EdLwyeAVVbsa8mvk6umD7I8HJnRlBbQycYbrIfw=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2",
+          "urls": [
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2"
+          ]
+        },
+        "version": "1.4.21"
+      },
+      "/nix/store/sd2i0zx0jyzqx9grjaz604hrif1krl4a-zstd-1.6.0.drv": {
+        "attr": "zstd",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/dcrhkcy75ys2kmbx5wivpaaxs9km5mra-file-5.48.drv",
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv",
+          "/nix/store/vlc8x3nhc66zjngcg409lsb80j08krcn-cmake-minimal-4.5.0.drv"
+        ],
+        "description": "Zstandard real-time compression algorithm",
+        "drvPath": "/nix/store/sd2i0zx0jyzqx9grjaz604hrif1krl4a-zstd-1.6.0.drv",
+        "homepage": "https://facebook.github.io/zstd/",
+        "license": "BSD-3-Clause",
+        "name": "zstd-1.6.0",
+        "outputs": [
+          "bin",
+          "dev",
+          "man",
+          "out"
+        ],
+        "pname": "zstd",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/v1.6.0",
+          "sha256": "sha256-bzIcrgp7uYeJ+LEv6Nb9Nd41jGfJvUvDZ0nxQBu5Tvo=",
+          "submodules": false,
+          "url": "https://github.com/meta/zstd/archive/refs/tags/v1.6.0.tar.gz",
+          "urls": [
+            "https://github.com/meta/zstd/archive/refs/tags/v1.6.0.tar.gz"
+          ]
+        },
+        "version": "1.6.0"
+      },
+      "/nix/store/shx1yn886975k9blxrldflkgfffdlg7q-python3.14-calver-2025.10.20.drv": {
+        "attr": "calver",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/6ya91naagv42v9z8v2fzb7653y5fjijl-python3.14-setuptools-83.0.0.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Setuptools extension for CalVer package versions",
+        "drvPath": "/nix/store/shx1yn886975k9blxrldflkgfffdlg7q-python3.14-calver-2025.10.20.drv",
+        "homepage": "https://github.com/di/calver",
+        "license": "Apache-2.0",
+        "name": "python3.14-calver-2025.10.20",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "calver",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/2025.10.20",
+          "sha256": "sha256-8CfPQ4uMgKDqMMgutLdsjn/MaAVBJQAp1KqUfxzNMQw=",
+          "submodules": false,
+          "url": "https://github.com/di/calver/archive/refs/tags/2025.10.20.tar.gz",
+          "urls": [
+            "https://github.com/di/calver/archive/refs/tags/2025.10.20.tar.gz"
+          ]
+        },
+        "version": "2025.10.20"
+      },
+      "/nix/store/vd7rqnzy65snxb8y1rw8r8lwxxp1wp7r-meson-1.12.1.drv": {
+        "attr": "meson",
+        "buildSystem": "meson",
+        "dependencies": [
+          "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv",
+          "/nix/store/6ya91naagv42v9z8v2fzb7653y5fjijl-python3.14-setuptools-83.0.0.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv",
+          "/nix/store/y9ihy2gv5rqlayimvva1ysgg556y3hms-ninja-1.13.2.drv"
+        ],
+        "description": "Open source, fast and friendly build system made in Python",
+        "drvPath": "/nix/store/vd7rqnzy65snxb8y1rw8r8lwxxp1wp7r-meson-1.12.1.drv",
+        "homepage": "https://mesonbuild.com",
+        "license": "Apache-2.0",
+        "name": "meson-1.12.1",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "meson",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/1.12.1",
+          "sha256": "sha256-cQphgkEWNpjjs7DuV5+6KGDhsmQ4x09cH+FU0lfoB0Y=",
+          "submodules": false,
+          "url": "https://github.com/mesonbuild/meson/archive/refs/tags/1.12.1.tar.gz",
+          "urls": [
+            "https://github.com/mesonbuild/meson/archive/refs/tags/1.12.1.tar.gz"
+          ]
+        },
+        "version": "1.12.1"
+      },
+      "/nix/store/vifhh9hs3q6m1048w3hrdbvpbv5bv7pw-python3.14-pytest-asyncio-1.4.1.post1.drv": {
+        "attr": "pytest-asyncio",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/gibr6d387xm2mnh6ac401njx6ax29p5z-python3.14-setuptools-scm-10.2.1.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv",
+          "/nix/store/x9zglskaiwcv8wjk1m9qkv88gq2158sm-python3.14-pytest-9.1.1.drv"
+        ],
+        "description": "Library for testing asyncio code with pytest",
+        "drvPath": "/nix/store/vifhh9hs3q6m1048w3hrdbvpbv5bv7pw-python3.14-pytest-asyncio-1.4.1.post1.drv",
+        "homepage": "https://github.com/pytest-dev/pytest-asyncio",
+        "license": "Apache-2.0",
+        "name": "python3.14-pytest-asyncio-1.4.1.post1",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "pytest-asyncio",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/v1.4.1.post1",
+          "sha256": "sha256-4/fL+9JPhvOPB8Y5R/3vKOQhH48NiFhylg1c7NYBwcc=",
+          "submodules": false,
+          "url": "https://github.com/pytest-dev/pytest-asyncio/archive/refs/tags/v1.4.1.post1.tar.gz",
+          "urls": [
+            "https://github.com/pytest-dev/pytest-asyncio/archive/refs/tags/v1.4.1.post1.tar.gz"
+          ]
+        },
+        "version": "1.4.1.post1"
+      },
+      "/nix/store/vlc8x3nhc66zjngcg409lsb80j08krcn-cmake-minimal-4.5.0.drv": {
+        "attr": "cmake-minimal",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        ],
+        "description": "Cross-platform, open-source build system generator",
+        "drvPath": "/nix/store/vlc8x3nhc66zjngcg409lsb80j08krcn-cmake-minimal-4.5.0.drv",
+        "homepage": "https://cmake.org/",
+        "license": "BSD-3-Clause",
+        "name": "cmake-minimal-4.5.0",
+        "outputs": [
+          "out",
+          "debug"
+        ],
+        "pname": "cmake-minimal",
+        "source": {
+          "name": "cmake-4.5.0.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-QkNS1hM+hFXgINp4cAjo3GersYggrzUyVyqzVlfkkhM=",
+          "submodules": false,
+          "url": "https://cmake.org/files/v4.5/cmake-4.5.0.tar.gz",
+          "urls": [
+            "https://cmake.org/files/v4.5/cmake-4.5.0.tar.gz"
+          ]
+        },
+        "version": "4.5.0"
+      },
+      "/nix/store/wam6jxx2y20l7nqi3n6nhinbhaj4bq2y-dejagnu-1.6.3.drv": {
+        "attr": "dejagnu",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/6647qnj0bh7akmplq1qgw5cki4nsk8y3-expect-5.45.4.drv",
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        ],
+        "description": "Framework for testing other programs",
+        "drvPath": "/nix/store/wam6jxx2y20l7nqi3n6nhinbhaj4bq2y-dejagnu-1.6.3.drv",
+        "homepage": "https://www.gnu.org/software/dejagnu/",
+        "license": "GPL-2.0-or-later",
+        "name": "dejagnu-1.6.3",
+        "outputs": [
+          "out"
+        ],
+        "pname": "dejagnu",
+        "source": {
+          "name": "dejagnu-1.6.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-h9rvrNeVi0pp+IxoVtvRY0JhljxBQHnQw3H1ic1mouM=",
+          "submodules": false,
+          "url": "mirror://gnu/dejagnu/dejagnu-1.6.3.tar.gz",
+          "urls": [
+            "mirror://gnu/dejagnu/dejagnu-1.6.3.tar.gz"
+          ]
+        },
+        "version": "1.6.3"
+      },
+      "/nix/store/wv55w9sla8ypqf0ng0w6vhv1az29dxli-python3.14-tomlkit-0.15.2.drv": {
+        "attr": "tomlkit",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv",
+          "/nix/store/xlvdljc5kaqvzrbvr4j00xg3xcbzncck-python3.14-poetry-core-2.5.0.drv"
+        ],
+        "description": "Style-preserving TOML library for Python",
+        "drvPath": "/nix/store/wv55w9sla8ypqf0ng0w6vhv1az29dxli-python3.14-tomlkit-0.15.2.drv",
+        "homepage": "https://github.com/python-poetry/tomlkit",
+        "license": "MIT",
+        "name": "python3.14-tomlkit-0.15.2",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "tomlkit",
+        "source": {
+          "name": "tomlkit-0.15.2.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-g+MnVbodINk0C9Bp7pfp9iMrojRrY//LpCXeAffjJ6Y=",
+          "submodules": false,
+          "url": "mirror://pypi/t/tomlkit/tomlkit-0.15.2.tar.gz",
+          "urls": [
+            "mirror://pypi/t/tomlkit/tomlkit-0.15.2.tar.gz"
+          ]
+        },
+        "version": "0.15.2"
+      },
+      "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv": {
+        "attr": "python3",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/06m949d1hjj7d0373c60vw0lp7qxm3y6-util-linux-minimal-2.42.4.drv",
+          "/nix/store/1an4f4kld739pdxncc68z471c50sb5z5-bzip2-1.0.8.drv",
+          "/nix/store/273zavjvaln05mr8ccr4zws7jnhfyr8d-gdbm-1.26.drv",
+          "/nix/store/38z45p5vyqmvaaqqnfknrlvrsa12qx95-expat-2.11.0.drv",
+          "/nix/store/3rxlc0k7f6m358b9sq6pqrnlk0ipv9ha-readline-8.3p3.drv",
+          "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv",
+          "/nix/store/5490dbwqq9iy7zgwsignnwzfndknbvji-mpdecimal-4.0.1.drv",
+          "/nix/store/7sfcqpkpmr8l3vzkz1vwammjx73zqgbm-nuke-refs.drv",
+          "/nix/store/bwxf0k56l7lfvnlyh3kyygwfj2di2ban-sqlite-3.54.1.drv",
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv",
+          "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv",
+          "/nix/store/q4r949prrbaq6y972jssw4fygrxlhiwk-autoconf-archive-2024.10.16.drv",
+          "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv",
+          "/nix/store/sd2i0zx0jyzqx9grjaz604hrif1krl4a-zstd-1.6.0.drv",
+          "/nix/store/yrffjqg88rb0gsazg53v4nvz76q3cdqh-libffi-3.8.1.drv",
+          "/nix/store/z22ych5mmw7w3dmyag0sc10xpd848a72-xz-5.8.4.drv",
+          "/nix/store/zmpjxakdzc3phdan171x4axdlb9q9zhf-bluez-headers-5.87.drv"
+        ],
+        "description": "High-level dynamically-typed programming language",
+        "drvPath": "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv",
+        "homepage": "https://www.python.org",
+        "license": "Python-2.0",
+        "name": "python3-3.14.10",
+        "outputs": [
+          "out",
+          "debug"
+        ],
+        "pname": "python3",
+        "source": {
+          "name": "Python-3.14.10.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-3kFKVxGavvUnhNiZPjQdU67WNfwrBcJgfZ+YosW3IDI=",
+          "submodules": false,
+          "url": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+          "urls": [
+            "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz"
+          ]
+        },
+        "version": "3.14.10"
+      },
+      "/nix/store/x9zglskaiwcv8wjk1m9qkv88gq2158sm-python3.14-pytest-9.1.1.drv": {
+        "attr": "pytest",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/137ja3f4vash0qbmb1ib8az12zl0n223-python3.14-packaging-26.3.drv",
+          "/nix/store/67kgr1wb661nrx1ggbcishhxydzppd7q-python3.14-pygments-2.21.0.drv",
+          "/nix/store/6acgs8fmw4ych5aqksbwnanm9dprmddc-python3.14-pluggy-1.7.0.drv",
+          "/nix/store/6ya91naagv42v9z8v2fzb7653y5fjijl-python3.14-setuptools-83.0.0.drv",
+          "/nix/store/awasv0ipxv4plfirg655sgm97g368k3k-python3.14-iniconfig-2.3.0.drv",
+          "/nix/store/gibr6d387xm2mnh6ac401njx6ax29p5z-python3.14-setuptools-scm-10.2.1.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Framework for writing tests",
+        "drvPath": "/nix/store/x9zglskaiwcv8wjk1m9qkv88gq2158sm-python3.14-pytest-9.1.1.drv",
+        "homepage": "https://docs.pytest.org",
+        "license": "MIT",
+        "name": "python3.14-pytest-9.1.1",
+        "outputs": [
+          "out",
+          "testout",
+          "dist"
+        ],
+        "pname": "pytest",
+        "source": {
+          "name": "pytest-9.1.1.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-EIj73o8rSdlaVJoZVwevp6dqPOm8rcJrbXHw/9pf4xM=",
+          "submodules": false,
+          "url": "mirror://pypi/p/pytest/pytest-9.1.1.tar.gz",
+          "urls": [
+            "mirror://pypi/p/pytest/pytest-9.1.1.tar.gz"
+          ]
+        },
+        "version": "9.1.1"
+      },
+      "/nix/store/xlvdljc5kaqvzrbvr4j00xg3xcbzncck-python3.14-poetry-core-2.5.0.drv": {
+        "attr": "poetry-core",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Poetry PEP 517 Build Backend",
+        "drvPath": "/nix/store/xlvdljc5kaqvzrbvr4j00xg3xcbzncck-python3.14-poetry-core-2.5.0.drv",
+        "homepage": "https://github.com/python-poetry/poetry-core/",
+        "license": "MIT",
+        "name": "python3.14-poetry-core-2.5.0",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "poetry-core",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/2.5.0",
+          "sha256": "sha256-KEjdHHiXphtVqkq08VCSwmpw3r5SaDgftw1wxcujJPc=",
+          "submodules": false,
+          "url": "https://github.com/python-poetry/poetry-core/archive/refs/tags/2.5.0.tar.gz",
+          "urls": [
+            "https://github.com/python-poetry/poetry-core/archive/refs/tags/2.5.0.tar.gz"
+          ]
+        },
+        "version": "2.5.0"
+      },
+      "/nix/store/xrac80jrc18sn6h56zpj7wpmbf910m4f-tcl-8.6.16.drv": {
+        "attr": "tcl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        ],
+        "description": "Tcl scripting language",
+        "drvPath": "/nix/store/xrac80jrc18sn6h56zpj7wpmbf910m4f-tcl-8.6.16.drv",
+        "homepage": "https://www.tcl-lang.org/",
+        "license": "TCL",
+        "name": "tcl-8.6.16",
+        "outputs": [
+          "out",
+          "man"
+        ],
+        "pname": "tcl",
+        "source": {
+          "name": "tcl8.6.16-src.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-kcuPphdxxjwmLvtVMFm3x61nV6+lhXr2Jl5LC9wqFKU=",
+          "submodules": false,
+          "url": "mirror://sourceforge/tcl/tcl8.6.16-src.tar.gz",
+          "urls": [
+            "mirror://sourceforge/tcl/tcl8.6.16-src.tar.gz"
+          ]
+        },
+        "version": "8.6.16"
+      },
+      "/nix/store/xxix55b9dv9id7q3bn4641hq9dymkjxb-libxml2-2.15.4.drv": {
+        "attr": "libxml2",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "XML parsing library for C",
+        "drvPath": "/nix/store/xxix55b9dv9id7q3bn4641hq9dymkjxb-libxml2-2.15.4.drv",
+        "homepage": "https://gitlab.gnome.org/GNOME/libxml2",
+        "license": "MIT",
+        "name": "libxml2-2.15.4",
+        "outputs": [
+          "bin",
+          "dev",
+          "out"
+        ],
+        "pname": "libxml2",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/v2.15.4",
+          "sha256": "sha256-NHk5HIGBRmWwRbX2JMBmMDiIDdee2atZEfhz3QTgcOo=",
+          "submodules": false,
+          "url": "https://gitlab.gnome.org/api/v4/projects/GNOME%2Flibxml2/repository/archive.tar.gz?sha=refs%2Ftags%2Fv2.15.4",
+          "urls": [
+            "https://gitlab.gnome.org/api/v4/projects/GNOME%2Flibxml2/repository/archive.tar.gz?sha=refs%2Ftags%2Fv2.15.4"
+          ]
+        },
+        "version": "2.15.4"
+      },
+      "/nix/store/y9ihy2gv5rqlayimvva1ysgg556y3hms-ninja-1.13.2.drv": {
+        "attr": "ninja",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2iyylppw438hg4yrfw7fwz7fyv9kzvb0-libxslt-1.1.45.drv",
+          "/nix/store/2k0mz969964x2w2hcia4gl7h7q7bqgwc-re2c-4.6.drv",
+          "/nix/store/7aj2jk3yabsfrp39jidlhypqffa9w1q1-asciidoc-10.2.1.drv",
+          "/nix/store/jh59866ks8vs5hg24xdlkw2vrghiajf9-docbook-xml-4.5.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv",
+          "/nix/store/zm9r06kfqprzqsqh7jblsdzja95imgjs-docbook-xsl-nons-1.79.2.drv"
+        ],
+        "description": "Small build system with a focus on speed",
+        "drvPath": "/nix/store/y9ihy2gv5rqlayimvva1ysgg556y3hms-ninja-1.13.2.drv",
+        "homepage": "https://ninja-build.org/",
+        "license": "Apache-2.0",
+        "name": "ninja-1.13.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "ninja",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/v1.13.2",
+          "sha256": "sha256-D9HsIjv8EJ1qAdXFAKy260K77cCvopgQ2Fx6uXpt6VI=",
+          "submodules": false,
+          "url": "https://github.com/ninja-build/ninja/archive/refs/tags/v1.13.2.tar.gz",
+          "urls": [
+            "https://github.com/ninja-build/ninja/archive/refs/tags/v1.13.2.tar.gz"
+          ]
+        },
+        "version": "1.13.2"
+      },
+      "/nix/store/yrffjqg88rb0gsazg53v4nvz76q3cdqh-libffi-3.8.1.drv": {
+        "attr": "libffi",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/wam6jxx2y20l7nqi3n6nhinbhaj4bq2y-dejagnu-1.6.3.drv"
+        ],
+        "description": "Foreign function call interface library",
+        "drvPath": "/nix/store/yrffjqg88rb0gsazg53v4nvz76q3cdqh-libffi-3.8.1.drv",
+        "homepage": "http://sourceware.org/libffi/",
+        "license": "MIT",
+        "name": "libffi-3.8.1",
+        "outputs": [
+          "out",
+          "dev",
+          "man",
+          "info"
+        ],
+        "pname": "libffi",
+        "source": {
+          "name": "libffi-3.8.1.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-geh5wJTMXsMYbEhRDGOFrGs+hmGS6Lxxo1JFcDdX7kA=",
+          "submodules": false,
+          "url": "https://github.com/libffi/libffi/releases/download/v3.8.1/libffi-3.8.1.tar.gz",
+          "urls": [
+            "https://github.com/libffi/libffi/releases/download/v3.8.1/libffi-3.8.1.tar.gz"
+          ]
+        },
+        "version": "3.8.1"
+      },
+      "/nix/store/z22ych5mmw7w3dmyag0sc10xpd848a72-xz-5.8.4.drv": {
+        "attr": "xz",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "General-purpose data compression software, successor of LZMA",
+        "drvPath": "/nix/store/z22ych5mmw7w3dmyag0sc10xpd848a72-xz-5.8.4.drv",
+        "homepage": "https://tukaani.org/xz/",
+        "license": "GPL-2.0-or-later OR LGPL-2.1-or-later",
+        "name": "xz-5.8.4",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "man",
+          "doc"
+        ],
+        "pname": "xz",
+        "source": {
+          "name": "xz-5.8.4.tar.xz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-TOJAOP1CIeDRO8Gi3npNtW6QuSs791Mh9sFL5z9l3ks=",
+          "submodules": false,
+          "url": "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.xz",
+          "urls": [
+            "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.xz"
+          ]
+        },
+        "version": "5.8.4"
+      },
+      "/nix/store/zm9r06kfqprzqsqh7jblsdzja95imgjs-docbook-xsl-nons-1.79.2.drv": {
+        "attr": "docbook-xsl-nons",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "XSL stylesheets for transforming DocBook documents into HTML and various other formats",
+        "drvPath": "/nix/store/zm9r06kfqprzqsqh7jblsdzja95imgjs-docbook-xsl-nons-1.79.2.drv",
+        "homepage": "https://github.com/docbook/wiki/wiki/DocBookXslStylesheets",
+        "license": "MIT",
+        "name": "docbook-xsl-nons-1.79.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "docbook-xsl-nons",
+        "source": {
+          "name": "docbook-xsl-nons-1.79.2.tar.bz2",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "00i1hdyxim8jymv2dz68ix3wbs5w6isxm8ijb03qk3vs1g59x2zf",
+          "submodules": false,
+          "url": "https://github.com/docbook/xslt10-stylesheets/releases/download/release%2F1.79.2/docbook-xsl-nons-1.79.2.tar.bz2",
+          "urls": [
+            "https://github.com/docbook/xslt10-stylesheets/releases/download/release%2F1.79.2/docbook-xsl-nons-1.79.2.tar.bz2"
+          ]
+        },
+        "version": "1.79.2"
+      },
+      "/nix/store/zmpjxakdzc3phdan171x4axdlb9q9zhf-bluez-headers-5.87.drv": {
+        "attr": "bluez-headers",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Official Linux Bluetooth protocol stack",
+        "drvPath": "/nix/store/zmpjxakdzc3phdan171x4axdlb9q9zhf-bluez-headers-5.87.drv",
+        "homepage": "https://bluez.github.io/",
+        "license": "BSD-2-Clause OR GPL-2.0-or-later OR LGPL-2.1-or-later OR MIT",
+        "name": "bluez-headers-5.87",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bluez-headers",
+        "source": {
+          "name": "bluez-5.87.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-Jr3PLOvXMQxvWYhQYGsDfvDFFf5mCOvFTSLFDEwys18=",
+          "submodules": false,
+          "url": "mirror://kernel/linux/bluetooth/bluez-5.87.tar.xz",
+          "urls": [
+            "mirror://kernel/linux/bluetooth/bluez-5.87.tar.xz"
+          ]
+        },
+        "version": "5.87"
+      },
+      "/nix/store/zqjh8aqsdk1ia2ijb81hwg1zwabq3gan-python3.14-hatchling-1.33.0.drv": {
+        "attr": "hatchling",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/137ja3f4vash0qbmb1ib8az12zl0n223-python3.14-packaging-26.3.drv",
+          "/nix/store/6acgs8fmw4ych5aqksbwnanm9dprmddc-python3.14-pluggy-1.7.0.drv",
+          "/nix/store/979zz074lhlwz5s0pq8pvh7859pfvf6l-python3.14-editables-0.6.drv",
+          "/nix/store/gz8m0y0p1xqxdkjv3z1k7p539gg8lhyr-python3.14-trove-classifiers-2026.9.21.13.drv",
+          "/nix/store/hi3iviy9n1jggxy0pg6878jh48bd13lj-python3.14-pathspec-1.1.1.drv",
+          "/nix/store/wv55w9sla8ypqf0ng0w6vhv1az29dxli-python3.14-tomlkit-0.15.2.drv",
+          "/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv"
+        ],
+        "description": "Modern, extensible Python build backend",
+        "drvPath": "/nix/store/zqjh8aqsdk1ia2ijb81hwg1zwabq3gan-python3.14-hatchling-1.33.0.drv",
+        "homepage": "https://hatch.pypa.io/latest/",
+        "license": "MIT",
+        "name": "python3.14-hatchling-1.33.0",
+        "outputs": [
+          "out",
+          "dist"
+        ],
+        "pname": "hatchling",
+        "source": {
+          "name": "hatchling-1.33.0.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-TEIr1NVU/P9d5bc+lZb4XkHp+X9+VT2PdZXssxpie+8=",
+          "submodules": false,
+          "url": "mirror://pypi/h/hatchling/hatchling-1.33.0.tar.gz",
+          "urls": [
+            "mirror://pypi/h/hatchling/hatchling-1.33.0.tar.gz"
+          ]
+        },
+        "version": "1.33.0"
+      }
+    },
+    "description": "Standalone version of arguments parsing functions from Glibc",
+    "drvPath": "/nix/store/g6yiak2nx5lma8zhkq7s6k092s715k5b-argp-standalone-1.5.0.drv",
+    "homepage": "https://github.com/argp-standalone/argp-standalone",
+    "license": "LGPL-2.1-or-later",
+    "name": "argp-standalone-1.5.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "argp-standalone",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/1.5.0",
+      "sha256": "jWnoWVnUVDQlsC9ru7oB9PdtZuyCCNqGnMqF/f2m0ZY=",
+      "submodules": false,
+      "url": "https://github.com/argp-standalone/argp-standalone/archive/refs/tags/1.5.0.tar.gz",
+      "urls": [
+        "https://github.com/argp-standalone/argp-standalone/archive/refs/tags/1.5.0.tar.gz"
+      ]
+    },
+    "version": "1.5.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

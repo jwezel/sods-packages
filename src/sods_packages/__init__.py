@@ -503,6 +503,7 @@ from sods_packages.imported.nix_archon_lite import nix_archon_lite
 from sods_packages.imported.nix_ardopc import nix_ardopc
 from sods_packages.imported.nix_ardugotools import nix_ardugotools
 from sods_packages.imported.nix_arduino_ci import nix_arduino_ci
+from sods_packages.imported.nix_arduino_ide import nix_arduino_ide
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
@@ -1025,6 +1026,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ardopc', nix_ardopc),
   ('ardugotools', nix_ardugotools),
   ('arduino-ci', nix_arduino_ci),
+  ('arduino-ide', nix_arduino_ide),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
   ('gtk-theme-framework', nix_gtk_theme_framework),
