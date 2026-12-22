@@ -1541,6 +1541,72 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_allure"
   },
+  "almo": {
+    "attr": "almo",
+    "module": "nix_almo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_almo"
+  },
+  "alock": {
+    "attr": "alock",
+    "module": "nix_alock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alock"
+  },
+  "alp": {
+    "attr": "alp",
+    "module": "nix_alp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alp"
+  },
+  "alpaca-proxy": {
+    "attr": "alpaca-proxy",
+    "module": "nix_alpaca_proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alpaca_proxy"
+  },
+  "alpine": {
+    "attr": "alpine",
+    "module": "nix_alpine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alpine"
+  },
+  "alpine-make-rootfs": {
+    "attr": "alpine-make-rootfs",
+    "module": "nix_alpine_make_rootfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alpine_make_rootfs"
+  },
+  "alpine-make-vm-image": {
+    "attr": "alpine-make-vm-image",
+    "module": "nix_alpine_make_vm_image",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alpine_make_vm_image"
+  },
+  "alpnpass": {
+    "attr": "alpnpass",
+    "module": "nix_alpnpass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alpnpass"
+  },
+  "alps": {
+    "attr": "alps",
+    "module": "nix_alps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alps"
+  },
+  "alsa-scarlett-gui": {
+    "attr": "alsa-scarlett-gui",
+    "module": "nix_alsa_scarlett_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alsa_scarlett_gui"
+  },
+  "alsa-ucm-conf-asahi": {
+    "attr": "alsa-ucm-conf-asahi",
+    "module": "nix_alsa_ucm_conf_asahi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alsa_ucm_conf_asahi"
+  },
   "amb-plugins": {
     "attr": "AMB-plugins",
     "module": "nix_amb_plugins",

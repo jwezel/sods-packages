@@ -262,6 +262,17 @@ from sods_packages.imported.nix_allmytoes import nix_allmytoes
 from sods_packages.imported.nix_alloy5 import nix_alloy5
 from sods_packages.imported.nix_alloy6 import nix_alloy6
 from sods_packages.imported.nix_allure import nix_allure
+from sods_packages.imported.nix_almo import nix_almo
+from sods_packages.imported.nix_alock import nix_alock
+from sods_packages.imported.nix_alp import nix_alp
+from sods_packages.imported.nix_alpaca_proxy import nix_alpaca_proxy
+from sods_packages.imported.nix_alpine import nix_alpine
+from sods_packages.imported.nix_alpine_make_rootfs import nix_alpine_make_rootfs
+from sods_packages.imported.nix_alpine_make_vm_image import nix_alpine_make_vm_image
+from sods_packages.imported.nix_alpnpass import nix_alpnpass
+from sods_packages.imported.nix_alps import nix_alps
+from sods_packages.imported.nix_alsa_scarlett_gui import nix_alsa_scarlett_gui
+from sods_packages.imported.nix_alsa_ucm_conf_asahi import nix_alsa_ucm_conf_asahi
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -542,6 +553,17 @@ PACKAGES: Map[str, Package] = Map([
   ('alloy5', nix_alloy5),
   ('alloy6', nix_alloy6),
   ('allure', nix_allure),
+  ('almo', nix_almo),
+  ('alock', nix_alock),
+  ('alp', nix_alp),
+  ('alpaca-proxy', nix_alpaca_proxy),
+  ('alpine', nix_alpine),
+  ('alpine-make-rootfs', nix_alpine_make_rootfs),
+  ('alpine-make-vm-image', nix_alpine_make_vm_image),
+  ('alpnpass', nix_alpnpass),
+  ('alps', nix_alps),
+  ('alsa-scarlett-gui', nix_alsa_scarlett_gui),
+  ('alsa-ucm-conf-asahi', nix_alsa_ucm_conf_asahi),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),

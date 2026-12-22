@@ -1,0 +1,30 @@
+{
+  "attr": "alsa-topology-conf",
+  "error": "alsa-topology-conf: unsupported source URL: mirror://alsa/lib/alsa-topology-conf-1.2.5.1.tar.bz2",
+  "metadata": {
+    "attr": "alsa-topology-conf",
+    "buildSystem": "gnu",
+    "description": "ALSA topology configuration files",
+    "homepage": "https://www.alsa-project.org/",
+    "license": "BSD-3-Clause",
+    "name": "alsa-topology-conf-1.2.5.1",
+    "outputs": [
+      "out"
+    ],
+    "pname": "alsa-topology-conf",
+    "source": {
+      "name": "alsa-topology-conf-1.2.5.1.tar.bz2",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-98W64VRavNc4JLyX9OcsNA4Rq+oYi6DxwG9eCtd2sXk=",
+      "url": "mirror://alsa/lib/alsa-topology-conf-1.2.5.1.tar.bz2",
+      "urls": [
+        "mirror://alsa/lib/alsa-topology-conf-1.2.5.1.tar.bz2"
+      ]
+    },
+    "version": "1.2.5.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

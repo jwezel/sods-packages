@@ -1,0 +1,31 @@
+{
+  "attr": "almonds",
+  "error": "almonds: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "almonds",
+    "buildSystem": "gnu",
+    "description": "Terminal Mandelbrot fractal viewer",
+    "homepage": "https://github.com/Tenchi2xh/Almonds",
+    "license": "MIT",
+    "name": "almonds-1.25b",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "almonds",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/1.25b",
+      "sha256": "0j8d8jizivnfx8lpc4w6sbqj5hq35nfz0vdg7ld80sc5cs7jr3ws",
+      "url": "https://github.com/Tenchi2xh/Almonds/archive/refs/tags/1.25b.tar.gz",
+      "urls": [
+        "https://github.com/Tenchi2xh/Almonds/archive/refs/tags/1.25b.tar.gz"
+      ]
+    },
+    "version": "1.25b"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

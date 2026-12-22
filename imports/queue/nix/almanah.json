@@ -1,0 +1,30 @@
+{
+  "attr": "almanah",
+  "error": "almanah: unsupported build system: meson",
+  "metadata": {
+    "attr": "almanah",
+    "buildSystem": "meson",
+    "description": "Small GTK application to allow to keep a diary of your life",
+    "homepage": "https://gitlab.gnome.org/GNOME/almanah",
+    "license": "GPL-3.0-or-later",
+    "name": "almanah-0.12.4",
+    "outputs": [
+      "out"
+    ],
+    "pname": "almanah",
+    "source": {
+      "name": "almanah-0.12.4.tar.xz",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "DywW6Gkohf0lrX3Mw/UawrS4h2JOaOfqH2SulHkxlFI=",
+      "url": "mirror://gnome/sources/almanah/0.12/almanah-0.12.4.tar.xz",
+      "urls": [
+        "mirror://gnome/sources/almanah/0.12/almanah-0.12.4.tar.xz"
+      ]
+    },
+    "version": "0.12.4"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
