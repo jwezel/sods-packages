@@ -349,10 +349,24 @@ from sods_packages.imported.nix_android_cli import nix_android_cli
 from sods_packages.imported.nix_android_file_transfer import nix_android_file_transfer
 from sods_packages.imported.nix_android_image_kitchen import nix_android_image_kitchen
 from sods_packages.imported.nix_android_mic import nix_android_mic
+from sods_packages.imported.nix_android_ota_payload_extractor import nix_android_ota_payload_extractor
+from sods_packages.imported.nix_android_tools import nix_android_tools
+from sods_packages.imported.nix_andyetitmoves import nix_andyetitmoves
+from sods_packages.imported.nix_anewer import nix_anewer
+from sods_packages.imported.nix_angband import nix_angband
+from sods_packages.imported.nix_angelscript import nix_angelscript
+from sods_packages.imported.nix_angle_grinder import nix_angle_grinder
+from sods_packages.imported.nix_angrr import nix_angrr
+from sods_packages.imported.nix_angryoxide import nix_angryoxide
+from sods_packages.imported.nix_angsd import nix_angsd
+from sods_packages.imported.nix_angular_language_server import nix_angular_language_server
+from sods_packages.imported.nix_ani_cli import nix_ani_cli
+from sods_packages.imported.nix_ani_skip import nix_ani_skip
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
+from sods_packages.imported.nix_ipscan import nix_ipscan
 from sods_packages.imported.nix_lastools import nix_lastools
 from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
 from sods_packages.imported.nix_lycheeslicer import nix_lycheeslicer
@@ -717,10 +731,24 @@ PACKAGES: Map[str, Package] = Map([
   ('android-file-transfer', nix_android_file_transfer),
   ('android-image-kitchen', nix_android_image_kitchen),
   ('android-mic', nix_android_mic),
+  ('android-ota-payload-extractor', nix_android_ota_payload_extractor),
+  ('android-tools', nix_android_tools),
+  ('andyetitmoves', nix_andyetitmoves),
+  ('anewer', nix_anewer),
+  ('angband', nix_angband),
+  ('angelscript', nix_angelscript),
+  ('angle-grinder', nix_angle_grinder),
+  ('angrr', nix_angrr),
+  ('angryoxide', nix_angryoxide),
+  ('angsd', nix_angsd),
+  ('angular-language-server', nix_angular_language_server),
+  ('ani-cli', nix_ani_cli),
+  ('ani-skip', nix_ani_skip),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
   ('gtk-theme-framework', nix_gtk_theme_framework),
+  ('ipscan', nix_ipscan),
   ('lastools', nix_lastools),
   ('libxaw3d', nix_libxaw3d),
   ('lycheeslicer', nix_lycheeslicer),

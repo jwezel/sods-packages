@@ -1,0 +1,31 @@
+{
+  "attr": "angr-management",
+  "error": "angr-management: unsupported multiple outputs: dist",
+  "metadata": {
+    "attr": "angr-management",
+    "buildSystem": "gnu",
+    "description": "Graphical binary analysis tool powered by the angr binary analysis platform",
+    "homepage": "https://github.com/angr/angr-management",
+    "license": "BSD-2-Clause",
+    "name": "angr-management-10.0.8",
+    "outputs": [
+      "out",
+      "dist"
+    ],
+    "pname": "angr-management",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v10.0.8",
+      "sha256": "sha256-ynZsGZxyHdIzq4wLwHzmnSNNkOm6SyFvskZF78ITkqM=",
+      "url": "https://github.com/angr/angr-management/archive/refs/tags/v10.0.8.tar.gz",
+      "urls": [
+        "https://github.com/angr/angr-management/archive/refs/tags/v10.0.8.tar.gz"
+      ]
+    },
+    "version": "10.0.8"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

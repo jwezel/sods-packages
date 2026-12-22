@@ -2063,6 +2063,84 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_android_mic"
   },
+  "android-ota-payload-extractor": {
+    "attr": "android-ota-payload-extractor",
+    "module": "nix_android_ota_payload_extractor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_android_ota_payload_extractor"
+  },
+  "android-tools": {
+    "attr": "android-tools",
+    "module": "nix_android_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_android_tools"
+  },
+  "andyetitmoves": {
+    "attr": "andyetitmoves",
+    "module": "nix_andyetitmoves",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_andyetitmoves"
+  },
+  "anewer": {
+    "attr": "anewer",
+    "module": "nix_anewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anewer"
+  },
+  "angband": {
+    "attr": "angband",
+    "module": "nix_angband",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_angband"
+  },
+  "angelscript": {
+    "attr": "angelscript",
+    "module": "nix_angelscript",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_angelscript"
+  },
+  "angle-grinder": {
+    "attr": "angle-grinder",
+    "module": "nix_angle_grinder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_angle_grinder"
+  },
+  "angrr": {
+    "attr": "angrr",
+    "module": "nix_angrr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_angrr"
+  },
+  "angryoxide": {
+    "attr": "angryoxide",
+    "module": "nix_angryoxide",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_angryoxide"
+  },
+  "angsd": {
+    "attr": "angsd",
+    "module": "nix_angsd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_angsd"
+  },
+  "angular-language-server": {
+    "attr": "angular-language-server",
+    "module": "nix_angular_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_angular_language_server"
+  },
+  "ani-cli": {
+    "attr": "ani-cli",
+    "module": "nix_ani_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ani_cli"
+  },
+  "ani-skip": {
+    "attr": "ani-skip",
+    "module": "nix_ani_skip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ani_skip"
+  },
   "archisteamfarm": {
     "attr": "ArchiSteamFarm",
     "module": "nix_archisteamfarm",
@@ -2086,6 +2164,12 @@
     "module": "nix_gtk_theme_framework",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gtk_theme_framework"
+  },
+  "ipscan": {
+    "attr": "angryipscanner",
+    "module": "nix_ipscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipscan"
   },
   "lastools": {
     "attr": "LAStools",
