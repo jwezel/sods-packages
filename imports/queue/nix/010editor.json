@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "_010editor",
   "error": "010editor: unsupported source hash mode: recursive",
+  "last_triage_error": "hermes failed (exit 0) or build validation failed",
   "metadata": {
     "attr": "010editor",
     "buildSystem": "gnu",
