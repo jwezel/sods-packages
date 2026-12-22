@@ -17,6 +17,7 @@ from sods_packages.imported.nix_pkg_2048_in_terminal import nix_pkg_2048_in_term
 from sods_packages.imported.nix_pkg_20kly import nix_pkg_20kly
 from sods_packages.imported.nix_pkg_2bwm import nix_pkg_2bwm
 from sods_packages.imported.nix_pkg_2ship2harkinian import nix_pkg_2ship2harkinian
+from sods_packages.imported.nix_pkg_3270font import nix_pkg_3270font
 from sods_packages.imported.nix_pkg_389_ds_base import nix_pkg_389_ds_base
 from sods_packages.imported.nix_pkg_3beans import nix_pkg_3beans
 from sods_packages.imported.nix_pkg_3cpio import nix_pkg_3cpio
@@ -350,6 +351,7 @@ PACKAGES: Map[str, Package] = Map([
   ('20kly', nix_pkg_20kly),
   ('2bwm', nix_pkg_2bwm),
   ('2ship2harkinian', nix_pkg_2ship2harkinian),
+  ('3270font', nix_pkg_3270font),
   ('389-ds-base', nix_pkg_389_ds_base),
   ('3beans', nix_pkg_3beans),
   ('3cpio', nix_pkg_3cpio),
