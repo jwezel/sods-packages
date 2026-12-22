@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "_0x",
   "error": "0x: unsupported source hash mode: recursive",
+  "last_triage_error": "0x requires cargo/rustc and vendored crates.io dependencies (argh, colorous, palette) for an offline build, but no rust toolchain is available on the host; systemic recursive source hash support was added but package build fails with 'cargo: not found' (status 127).",
   "metadata": {
     "attr": "0x",
     "buildSystem": "cargo",
