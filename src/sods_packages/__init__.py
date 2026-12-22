@@ -132,6 +132,23 @@ from sods_packages.imported.nix_aegan import nix_aegan
 from sods_packages.imported.nix_aegis_rs import nix_aegis_rs
 from sods_packages.imported.nix_aegyptus import nix_aegyptus
 from sods_packages.imported.nix_aemu import nix_aemu
+from sods_packages.imported.nix_aeolus import nix_aeolus
+from sods_packages.imported.nix_aerc import nix_aerc
+from sods_packages.imported.nix_aerion import nix_aerion
+from sods_packages.imported.nix_aerion_creds import nix_aerion_creds
+from sods_packages.imported.nix_aerogramme import nix_aerogramme
+from sods_packages.imported.nix_aeron_cpp import nix_aeron_cpp
+from sods_packages.imported.nix_aerospike_server import nix_aerospike_server
+from sods_packages.imported.nix_aescrypt import nix_aescrypt
+from sods_packages.imported.nix_aesfix import nix_aesfix
+from sods_packages.imported.nix_aeskeyfind import nix_aeskeyfind
+from sods_packages.imported.nix_aether_lv2 import nix_aether_lv2
+from sods_packages.imported.nix_afetch import nix_afetch
+from sods_packages.imported.nix_affine import nix_affine
+from sods_packages.imported.nix_afflib import nix_afflib
+from sods_packages.imported.nix_afio import nix_afio
+from sods_packages.imported.nix_aflplusplus import nix_aflplusplus
+from sods_packages.imported.nix_afsctool import nix_afsctool
 from sods_packages.imported.nix_amb_plugins import nix_amb_plugins
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -141,6 +158,7 @@ from sods_packages.imported.nix_lycheeslicer import nix_lycheeslicer
 from sods_packages.imported.nix_mma import nix_mma
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
+from sods_packages.imported.nix_stops import nix_stops
 
 PACKAGES: Map[str, Package] = Map([
   ('0xFFFF', nix_pkg_0xFFFF),
@@ -270,6 +288,23 @@ PACKAGES: Map[str, Package] = Map([
   ('aegis-rs', nix_aegis_rs),
   ('aegyptus', nix_aegyptus),
   ('aemu', nix_aemu),
+  ('aeolus', nix_aeolus),
+  ('aerc', nix_aerc),
+  ('aerion', nix_aerion),
+  ('aerion-creds', nix_aerion_creds),
+  ('aerogramme', nix_aerogramme),
+  ('aeron-cpp', nix_aeron_cpp),
+  ('aerospike-server', nix_aerospike_server),
+  ('aescrypt', nix_aescrypt),
+  ('aesfix', nix_aesfix),
+  ('aeskeyfind', nix_aeskeyfind),
+  ('aether-lv2', nix_aether_lv2),
+  ('afetch', nix_afetch),
+  ('affine', nix_affine),
+  ('afflib', nix_afflib),
+  ('afio', nix_afio),
+  ('aflplusplus', nix_aflplusplus),
+  ('afsctool', nix_afsctool),
   ('amb-plugins', nix_amb_plugins),
   ('archisteamfarm', nix_archisteamfarm),
   ('disnix-web-service', nix_disnix_web_service),
@@ -279,6 +314,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mma', nix_mma),
   ('quadprogpp', nix_quadprogpp),
   ('sdl12-compat', nix_sdl12_compat),
+  ('stops', nix_stops),
 ])
 
 __all__ = ['PACKAGES']

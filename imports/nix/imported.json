@@ -761,6 +761,108 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aemu"
   },
+  "aeolus": {
+    "attr": "aeolus",
+    "module": "nix_aeolus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aeolus"
+  },
+  "aerc": {
+    "attr": "aerc",
+    "module": "nix_aerc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aerc"
+  },
+  "aerion": {
+    "attr": "aerion",
+    "module": "nix_aerion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aerion"
+  },
+  "aerion-creds": {
+    "attr": "aerion-creds",
+    "module": "nix_aerion_creds",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aerion_creds"
+  },
+  "aerogramme": {
+    "attr": "aerogramme",
+    "module": "nix_aerogramme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aerogramme"
+  },
+  "aeron-cpp": {
+    "attr": "aeron-cpp",
+    "module": "nix_aeron_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aeron_cpp"
+  },
+  "aerospike-server": {
+    "attr": "aerospike",
+    "module": "nix_aerospike_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aerospike_server"
+  },
+  "aescrypt": {
+    "attr": "aescrypt",
+    "module": "nix_aescrypt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aescrypt"
+  },
+  "aesfix": {
+    "attr": "aesfix",
+    "module": "nix_aesfix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aesfix"
+  },
+  "aeskeyfind": {
+    "attr": "aeskeyfind",
+    "module": "nix_aeskeyfind",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aeskeyfind"
+  },
+  "aether-lv2": {
+    "attr": "aether-lv2",
+    "module": "nix_aether_lv2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aether_lv2"
+  },
+  "afetch": {
+    "attr": "afetch",
+    "module": "nix_afetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_afetch"
+  },
+  "affine": {
+    "attr": "affine",
+    "module": "nix_affine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_affine"
+  },
+  "afflib": {
+    "attr": "afflib",
+    "module": "nix_afflib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_afflib"
+  },
+  "afio": {
+    "attr": "afio",
+    "module": "nix_afio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_afio"
+  },
+  "aflplusplus": {
+    "attr": "aflplusplus",
+    "module": "nix_aflplusplus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aflplusplus"
+  },
+  "afsctool": {
+    "attr": "afsctool",
+    "module": "nix_afsctool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_afsctool"
+  },
   "amb-plugins": {
     "attr": "AMB-plugins",
     "module": "nix_amb_plugins",
@@ -814,5 +916,11 @@
     "module": "nix_sdl12_compat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl12_compat"
+  },
+  "stops": {
+    "attr": "aeolus-stops",
+    "module": "nix_stops",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stops"
   }
 }

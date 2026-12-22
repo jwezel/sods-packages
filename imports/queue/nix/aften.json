@@ -1,0 +1,30 @@
+{
+  "attr": "aften",
+  "error": "aften: unsupported source URL: mirror://sourceforge/aften/aften-0.0.8.tar.bz2",
+  "metadata": {
+    "attr": "aften",
+    "buildSystem": "cmake",
+    "description": "Audio encoder which generates compressed audio streams based on ATSC A/52 specification",
+    "homepage": "https://aften.sourceforge.net/",
+    "license": "LGPL-2.1-only",
+    "name": "aften-0.0.8",
+    "outputs": [
+      "out"
+    ],
+    "pname": "aften",
+    "source": {
+      "name": "aften-0.0.8.tar.bz2",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "02hc5x9vkgng1v9bzvza9985ifrjd7fjr7nlpvazp4mv6dr89k47",
+      "url": "mirror://sourceforge/aften/aften-0.0.8.tar.bz2",
+      "urls": [
+        "mirror://sourceforge/aften/aften-0.0.8.tar.bz2"
+      ]
+    },
+    "version": "0.0.8"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1,0 +1,30 @@
+{
+  "attr": "aespipe",
+  "error": "aespipe: unsupported source URL: mirror://sourceforge/loop-aes/aespipe/aespipe-v2.4j.tar.bz2",
+  "metadata": {
+    "attr": "aespipe",
+    "buildSystem": "gnu",
+    "description": "AES encrypting or decrypting pipe",
+    "homepage": "https://loop-aes.sourceforge.net/aespipe.README",
+    "license": "GPL-2.0-only",
+    "name": "aespipe-2.4j",
+    "outputs": [
+      "out"
+    ],
+    "pname": "aespipe",
+    "source": {
+      "name": "aespipe-v2.4j.tar.bz2",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-RI/h5YYSwYSVFkXd2Sb8W9tk/E8vgox2bIKqESfpo+I=",
+      "url": "mirror://sourceforge/loop-aes/aespipe/aespipe-v2.4j.tar.bz2",
+      "urls": [
+        "mirror://sourceforge/loop-aes/aespipe/aespipe-v2.4j.tar.bz2"
+      ]
+    },
+    "version": "2.4j"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
