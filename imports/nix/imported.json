@@ -1205,6 +1205,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SOAP_Lite"
   },
+  "SPIRV-LLVM-Translator": {
+    "attr": "dependency:/nix/store/i9k83b982r9c6nlxg34hysnr5knikfdn-SPIRV-LLVM-Translator-21.1.12.drv",
+    "module": "nix_SPIRV_LLVM_Translator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SPIRV_LLVM_Translator"
+  },
   "SUPER": {
     "attr": "dependency:/nix/store/xmr6pfwnqr7lcs25fyqmkq7l82i62n4r-perl5.42.3-SUPER-1.20190531.drv",
     "module": "nix_SUPER",
@@ -6678,17 +6684,120 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_asuka"
   },
+  "asunder": {
+    "attr": "asunder",
+    "module": "nix_asunder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asunder"
+  },
+  "asus-wmi-screenpad-ctl": {
+    "attr": "asus-wmi-screenpad-ctl",
+    "module": "nix_asus_wmi_screenpad_ctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asus_wmi_screenpad_ctl"
+  },
+  "asusctl": {
+    "attr": "asusctl",
+    "module": "nix_asusctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asusctl"
+  },
+  "asymptote": {
+    "attr": "asymptote",
+    "module": "nix_asymptote",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asymptote"
+  },
   "async": {
     "attr": "dependency:/nix/store/hd67h6n7flhk4k9f5bi676l8g45qfb6a-async-2.2.6.drv",
     "module": "nix_async",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_async"
   },
+  "async-profiler": {
+    "attr": "async-profiler",
+    "module": "nix_async_profiler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_async_profiler"
+  },
+  "asyncapi": {
+    "attr": "asyncapi",
+    "module": "nix_asyncapi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asyncapi"
+  },
+  "at": {
+    "attr": "at",
+    "module": "nix_at",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_at"
+  },
   "at-spi2-core": {
+    "aliases": [
+      "at-spi2-atk",
+      "atk"
+    ],
     "attr": "dependency:/nix/store/dkgv2nxlrpc0vz076bkpqzp03vymh4hj-at-spi2-core-2.62.1.drv",
     "module": "nix_at_spi2_core",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_at_spi2_core"
+  },
+  "atac": {
+    "attr": "atac",
+    "module": "nix_atac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atac"
+  },
+  "atanks": {
+    "attr": "atanks",
+    "module": "nix_atanks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atanks"
+  },
+  "atari++": {
+    "attr": "ataripp",
+    "module": "nix_atari",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atari"
+  },
+  "atari800": {
+    "attr": "atari800",
+    "module": "nix_atari800",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atari800"
+  },
+  "atasm": {
+    "attr": "atasm",
+    "module": "nix_atasm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atasm"
+  },
+  "atftp": {
+    "attr": "atftp",
+    "module": "nix_atftp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atftp"
+  },
+  "ath9k-htc-blobless-firmware": {
+    "aliases": [
+      "ath9k-htc-blobless-firmware-unstable"
+    ],
+    "attr": "ath9k-htc-blobless-firmware",
+    "module": "nix_ath9k_htc_blobless_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ath9k_htc_blobless_firmware"
+  },
+  "athas": {
+    "attr": "athas",
+    "module": "nix_athas",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_athas"
+  },
+  "atheme": {
+    "attr": "atheme",
+    "module": "nix_atheme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atheme"
   },
   "athens": {
     "attr": "athens",
@@ -6721,6 +6830,9 @@
     "variable": "nix_atkinson_monolegible"
   },
   "atkmm": {
+    "aliases": [
+      "atkmm_2_36"
+    ],
     "attr": "dependency:/nix/store/p07cfs686s2vgba8r628vyb8j7b9wyby-atkmm-2.28.5.drv",
     "module": "nix_atkmm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -6737,6 +6849,12 @@
     "module": "nix_atlas",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_atlas"
+  },
+  "atlassian-plugin-sdk": {
+    "attr": "atlassian-plugin-sdk",
+    "module": "nix_atlassian_plugin_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atlassian_plugin_sdk"
   },
   "atlauncher": {
     "attr": "atlauncher",
@@ -9435,6 +9553,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_desktop_file_utils"
   },
+  "directx-headers": {
+    "attr": "dependency:/nix/store/9rawpkrs3xwg1imjsl3ad352gbsmykdm-directx-headers-1.619.1.drv",
+    "module": "nix_directx_headers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_directx_headers"
+  },
   "dirty-equals": {
     "attr": "dependency:/nix/store/waxlvh21ajzqcv3mjzzi2ji34r53hx88-python3.14-dirty-equals-0.11.0.drv",
     "module": "nix_dirty_equals",
@@ -11649,6 +11773,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmodplug"
   },
+  "libmowgli": {
+    "attr": "dependency:/nix/store/bhlf6v5d8w8bzqcmcf4xcm9igwpc23ry-libmowgli-2.1.3-unstable-2026-08-12.drv",
+    "module": "nix_libmowgli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmowgli"
+  },
   "libmpc": {
     "attr": "dependency:/nix/store/3m6zv5wprwb11vap6mznjkcdffcz0k5f-libmpc-1.4.1.drv",
     "module": "nix_libmpc",
@@ -11936,6 +12066,12 @@
     "module": "nix_libsigc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsigc"
+  },
+  "libsigsegv": {
+    "attr": "dependency:/nix/store/2q37nr9y5scy88sk4c6xbgyv2kidx5pp-libsigsegv-2.15.drv",
+    "module": "nix_libsigsegv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsigsegv"
   },
   "libslirp": {
     "attr": "dependency:local/libslirp-4.9.8",
@@ -12513,6 +12649,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_llhttp"
   },
+  "lm-sensors": {
+    "attr": "dependency:/nix/store/y2xjhxg9rvfi1yjmm1xmiz4im2rg9ids-lm-sensors-3.6.2.drv",
+    "module": "nix_lm_sensors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lm_sensors"
+  },
   "lmdb": {
     "attr": "dependency:/nix/store/pdvqxyrbkxvfhzpp81gnn6i9q7mlgjxq-lmdb-0.9.37.drv",
     "module": "nix_lmdb",
@@ -12813,11 +12955,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_merve"
   },
+  "mesa": {
+    "attr": "dependency:/nix/store/6pliypim7rnrkqb84p48sf2flpdh1ikj-mesa-26.3.2.drv",
+    "module": "nix_mesa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mesa"
+  },
   "mesa-gl-headers": {
     "attr": "dependency:/nix/store/jwvz8g5r75d833g9624avsw8qmh95x0i-mesa-gl-headers-25.1.0.drv",
     "module": "nix_mesa_gl_headers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mesa_gl_headers"
+  },
+  "mesa-libclc": {
+    "attr": "dependency:/nix/store/n62wjz4n5i17b06kgn4s0jh8n8qc1501-mesa-libclc-22.1.8.3.drv",
+    "module": "nix_mesa_libclc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mesa_libclc"
   },
   "mesa-libgbm": {
     "attr": "dependency:/nix/store/zynbmggbwzp3ikk5mpyv1nhwsipcsjq3-mesa-libgbm-26.1.3.drv",
@@ -14499,6 +14653,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qtest"
   },
+  "qtsvg": {
+    "attr": "dependency:/nix/store/wg69ybi86ph7yjj85jn87is0vyxbsfhj-qtsvg-5.15.19.drv",
+    "module": "nix_qtsvg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qtsvg"
+  },
   "qtx11extras": {
     "attr": "dependency:/nix/store/shmjv8lnqw4ydjd61kcpfvq7w4i3irb3-qtx11extras-5.15.19.drv",
     "module": "nix_qtx11extras",
@@ -14690,6 +14850,12 @@
     "module": "nix_ruby",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ruby"
+  },
+  "rust-cbindgen": {
+    "attr": "dependency:/nix/store/ivfna30s86kjn7yn4zr8lvx69v3rbx3c-rust-cbindgen-0.29.4.drv",
+    "module": "nix_rust_cbindgen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_cbindgen"
   },
   "rustc": {
     "attr": "dependency:/nix/store/iiq2wh0s6sx0ls83ynxii5kavdpclkha-rustc-wrapper-1.99.1.drv",
@@ -15863,6 +16029,12 @@
     "module": "nix_vector_stream",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vector_stream"
+  },
+  "venus-protocol": {
+    "attr": "dependency:/nix/store/avnb87bnljmm1gxzmxxk9q18lwzm5w2a-venus-protocol-1.1.3.drv",
+    "module": "nix_venus_protocol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_venus_protocol"
   },
   "vermin": {
     "attr": "dependency:/nix/store/r5il0jslnrarj34xfp9xb70b8k8zqjpi-python3.14-vermin-1.9.2.drv",
