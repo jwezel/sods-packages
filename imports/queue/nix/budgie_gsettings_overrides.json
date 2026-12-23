@@ -1,0 +1,45 @@
+{
+  "attr": "budgie-gsettings-overrides",
+  "error": "budgie-gsettings-overrides: missing version",
+  "metadata": {
+    "attr": "budgie-gsettings-overrides",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/lsigfssl9rxwb3mmc879mlcdi7qlqa8k-budgie-gsettings-overrides.drv": {
+        "attr": "budgie-gsettings-overrides",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/lsigfssl9rxwb3mmc879mlcdi7qlqa8k-budgie-gsettings-overrides.drv",
+        "homepage": "",
+        "license": "",
+        "name": "budgie-gsettings-overrides",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/lsigfssl9rxwb3mmc879mlcdi7qlqa8k-budgie-gsettings-overrides.drv",
+    "homepage": "",
+    "license": "",
+    "name": "budgie-gsettings-overrides",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
