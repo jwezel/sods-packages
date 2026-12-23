@@ -6,6 +6,7 @@ from sods.core.values import Map
 from sods.pkgs.package import Package
 
 from sods_packages.imported.nix_pkg_010editor import nix_pkg_010editor
+from sods_packages.imported.nix_pkg_0x import nix_pkg_0x
 from sods_packages.imported.nix_pkg_0xFFFF import nix_pkg_0xFFFF
 from sods_packages.imported.nix_pkg_0xpropo import nix_pkg_0xpropo
 from sods_packages.imported.nix_pkg_0xproto import nix_pkg_0xproto
@@ -689,6 +690,7 @@ from sods_packages.imported.nix_zlib import nix_zlib
 
 PACKAGES: Map[str, Package] = Map([
   ('010editor', nix_pkg_010editor),
+  ('0x', nix_pkg_0x),
   ('0xFFFF', nix_pkg_0xFFFF),
   ('0xpropo', nix_pkg_0xpropo),
   ('0xproto', nix_pkg_0xproto),
