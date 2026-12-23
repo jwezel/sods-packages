@@ -5,8 +5,6 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
-from sods_packages.imported.nix_cmake import nix_cmake
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_aws_lc = package(
   name='aws-lc',
@@ -22,8 +20,6 @@ nix_aws_lc = package(
   outputs=('out', 'bin', 'dev'),
   inputs=(
     nix_perl,
-    nix_cmake,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='General-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers',
