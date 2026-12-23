@@ -1,0 +1,39 @@
+{
+  "attr": "bashly",
+  "error": "bashly: missing source metadata",
+  "metadata": {
+    "attr": "bashly",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/avphyhsmwxh0pp9qj9248kaj3lmfvysh-bashly-1.4.0.drv": {
+        "attr": "bashly",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Bash command line framework and CLI generator",
+        "drvPath": "/nix/store/avphyhsmwxh0pp9qj9248kaj3lmfvysh-bashly-1.4.0.drv",
+        "homepage": "https://github.com/DannyBen/bashly",
+        "license": "MIT",
+        "name": "bashly-1.4.0",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bashly",
+        "source": null,
+        "version": "1.4.0"
+      }
+    },
+    "description": "Bash command line framework and CLI generator",
+    "drvPath": "/nix/store/avphyhsmwxh0pp9qj9248kaj3lmfvysh-bashly-1.4.0.drv",
+    "homepage": "https://github.com/DannyBen/bashly",
+    "license": "MIT",
+    "name": "bashly-1.4.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "bashly",
+    "source": null,
+    "version": "1.4.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
