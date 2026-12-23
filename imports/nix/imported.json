@@ -299,6 +299,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SDL2_image"
   },
+  "SDL2_mixer": {
+    "attr": "SDL2_mixer",
+    "module": "nix_SDL2_mixer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SDL2_mixer"
+  },
   "SDL3": {
     "attr": "dependency:local/SDL3-3.4.20",
     "module": "nix_sdl3",
