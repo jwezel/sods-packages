@@ -6188,6 +6188,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_alsa_plugins"
   },
+  "alsa-plugins-wrapper": {
+    "attr": "alsa-plugins-wrapper",
+    "module": "nix_alsa_plugins_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alsa_plugins_wrapper"
+  },
   "alsa-scarlett-gui": {
     "attr": "alsa-scarlett-gui",
     "module": "nix_alsa_scarlett_gui",

@@ -1030,6 +1030,7 @@ from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_alsa_lib_with_plugins import nix_alsa_lib_with_plugins
 from sods_packages.imported.nix_alsa_oss import nix_alsa_oss
 from sods_packages.imported.nix_alsa_plugins import nix_alsa_plugins
+from sods_packages.imported.nix_alsa_plugins_wrapper import nix_alsa_plugins_wrapper
 from sods_packages.imported.nix_alsa_scarlett_gui import nix_alsa_scarlett_gui
 from sods_packages.imported.nix_alsa_tools import nix_alsa_tools
 from sods_packages.imported.nix_alsa_topology_conf import nix_alsa_topology_conf
@@ -6178,6 +6179,7 @@ PACKAGES: Map[str, Package] = Map([
   ('alsa-lib-with-plugins', nix_alsa_lib_with_plugins),
   ('alsa-oss', nix_alsa_oss),
   ('alsa-plugins', nix_alsa_plugins),
+  ('alsa-plugins-wrapper', nix_alsa_plugins_wrapper),
   ('alsa-scarlett-gui', nix_alsa_scarlett_gui),
   ('alsa-tools', nix_alsa_tools),
   ('alsa-topology-conf', nix_alsa_topology_conf),
