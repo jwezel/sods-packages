@@ -53,6 +53,7 @@ from sods_packages.imported.nix_OVMF_inteltdx import nix_OVMF_inteltdx
 from sods_packages.imported.nix_OVMF_xen import nix_OVMF_xen
 from sods_packages.imported.nix_OVMFFull import nix_OVMFFull
 from sods_packages.imported.nix_sdl2 import nix_sdl2
+from sods_packages.imported.nix_sdl3 import nix_sdl3
 from sods_packages.imported.nix_SDL_audiolib import nix_SDL_audiolib
 from sods_packages.imported.nix_SDL_gfx import nix_SDL_gfx
 from sods_packages.imported.nix_SDL_net import nix_SDL_net
@@ -570,6 +571,7 @@ from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
 from sods_packages.imported.nix_rubicon_x import nix_rubicon_x
 from sods_packages.imported.nix_safehouse import nix_safehouse
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
+from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
 from sods_packages.imported.nix_stops import nix_stops
 from sods_packages.imported.nix_uasm import nix_uasm
 from sods_packages.imported.nix_xcb_proto import nix_xcb_proto
@@ -627,6 +629,7 @@ PACKAGES: Map[str, Package] = Map([
   ('OVMF-xen', nix_OVMF_xen),
   ('OVMFFull', nix_OVMFFull),
   ('SDL2', nix_sdl2),
+  ('SDL3', nix_sdl3),
   ('SDL_audiolib', nix_SDL_audiolib),
   ('SDL_gfx', nix_SDL_gfx),
   ('SDL_net', nix_SDL_net),
@@ -1144,6 +1147,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rubicon-x', nix_rubicon_x),
   ('safehouse', nix_safehouse),
   ('sdl12-compat', nix_sdl12_compat),
+  ('sdl2-compat', nix_sdl2_compat),
   ('stops', nix_stops),
   ('uasm', nix_uasm),
   ('xcb-proto', nix_xcb_proto),

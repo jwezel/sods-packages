@@ -287,6 +287,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl2"
   },
+  "SDL3": {
+    "attr": "dependency:local/SDL3-3.4.20",
+    "module": "nix_sdl3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdl3"
+  },
   "SDL_audiolib": {
     "attr": "SDL_audiolib",
     "module": "nix_SDL_audiolib",
@@ -3388,6 +3394,12 @@
     "module": "nix_sdl12_compat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl12_compat"
+  },
+  "sdl2-compat": {
+    "attr": "SDL2",
+    "module": "nix_sdl2_compat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdl2_compat"
   },
   "stops": {
     "attr": "aeolus-stops",
