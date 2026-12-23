@@ -13,11 +13,9 @@ from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_pixman import nix_pixman
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
-from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
 nix_cairo = package(
@@ -40,11 +38,9 @@ nix_cairo = package(
     nix_libxrender,
     nix_glib,
     nix_pixman,
-    nix_meson,
     nix_gtk_doc,
     nix_python3,
     nix_libpng_apng,
-    nix_ninja,
     nix_docbook_xsl_nons,
   ),
   impure_host_toolchain=True,

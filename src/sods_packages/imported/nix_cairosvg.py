@@ -4,13 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import setuptools_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_pillow import nix_pillow
-from sods_packages.imported.nix_setuptools import nix_setuptools
-from sods_packages.imported.nix_cairocffi import nix_cairocffi
-from sods_packages.imported.nix_tinycss2 import nix_tinycss2
-from sods_packages.imported.nix_cssselect2 import nix_cssselect2
-from sods_packages.imported.nix_defusedxml import nix_defusedxml
-from sods_packages.imported.nix_python3 import nix_python3
 
 nix_cairosvg = package(
   name='cairosvg',
@@ -24,15 +17,6 @@ nix_cairosvg = package(
   ),
   build_system=setuptools_build_system,
   outputs=('out', 'dist'),
-  inputs=(
-    nix_pillow,
-    nix_setuptools,
-    nix_cairocffi,
-    nix_tinycss2,
-    nix_cssselect2,
-    nix_defusedxml,
-    nix_python3,
-  ),
   impure_host_toolchain=True,
   synopsis='SVG converter based on Cairo',
   home_page='https://cairosvg.org',
