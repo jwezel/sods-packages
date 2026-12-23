@@ -41,6 +41,7 @@ from sods_packages.imported.nix_pkg_86box_with_roms import nix_pkg_86box_with_ro
 from sods_packages.imported.nix_pkg_90secondportraits import nix_pkg_90secondportraits
 from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
 from sods_packages.imported.nix_pkg_9base import nix_pkg_9base
+from sods_packages.imported.nix_pkg_9menu import nix_pkg_9menu
 from sods_packages.imported.nix_pkg_9ptls import nix_pkg_9ptls
 from sods_packages.imported.nix_ANTs import nix_ANTs
 from sods_packages.imported.nix_Albatross import nix_Albatross
@@ -527,11 +528,17 @@ from sods_packages.imported.nix_ipscan import nix_ipscan
 from sods_packages.imported.nix_lastools import nix_lastools
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libpng import nix_libpng
+from sods_packages.imported.nix_libpthread_stubs import nix_libpthread_stubs
 from sods_packages.imported.nix_libqmi import nix_libqmi
 from sods_packages.imported.nix_libqrtr_glib import nix_libqrtr_glib
 from sods_packages.imported.nix_libslirp import nix_libslirp
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
+from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libxslt import nix_libxslt
 from sods_packages.imported.nix_lycheeslicer import nix_lycheeslicer
@@ -554,6 +561,9 @@ from sods_packages.imported.nix_safehouse import nix_safehouse
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_stops import nix_stops
 from sods_packages.imported.nix_uasm import nix_uasm
+from sods_packages.imported.nix_xcb_proto import nix_xcb_proto
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_xtrans import nix_xtrans
 from sods_packages.imported.nix_yuge import nix_yuge
 from sods_packages.imported.nix_zlib import nix_zlib
 
@@ -594,6 +604,7 @@ PACKAGES: Map[str, Package] = Map([
   ('90secondportraits', nix_pkg_90secondportraits),
   ('915resolution', nix_pkg_915resolution),
   ('9base', nix_pkg_9base),
+  ('9menu', nix_pkg_9menu),
   ('9ptls', nix_pkg_9ptls),
   ('ANTs', nix_ANTs),
   ('Albatross', nix_Albatross),
@@ -1080,11 +1091,17 @@ PACKAGES: Map[str, Package] = Map([
   ('lastools', nix_lastools),
   ('libffi', nix_libffi),
   ('libpng', nix_libpng),
+  ('libpthread-stubs', nix_libpthread_stubs),
   ('libqmi', nix_libqmi),
   ('libqrtr-glib', nix_libqrtr_glib),
   ('libslirp', nix_libslirp),
   ('libsndfile', nix_libsndfile),
+  ('libx11', nix_libx11),
+  ('libxau', nix_libxau),
   ('libxaw3d', nix_libxaw3d),
+  ('libxcb', nix_libxcb),
+  ('libxdmcp', nix_libxdmcp),
+  ('libxext', nix_libxext),
   ('libxml2', nix_libxml2),
   ('libxslt', nix_libxslt),
   ('lycheeslicer', nix_lycheeslicer),
@@ -1107,6 +1124,9 @@ PACKAGES: Map[str, Package] = Map([
   ('sdl12-compat', nix_sdl12_compat),
   ('stops', nix_stops),
   ('uasm', nix_uasm),
+  ('xcb-proto', nix_xcb_proto),
+  ('xorgproto', nix_xorgproto),
+  ('xtrans', nix_xtrans),
   ('yuge', nix_yuge),
   ('zlib-sods', nix_zlib),
 ])

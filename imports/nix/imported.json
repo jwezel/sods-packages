@@ -215,6 +215,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_9base"
   },
+  "9menu": {
+    "attr": "_9menu",
+    "module": "nix_pkg_9menu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_9menu"
+  },
   "9ptls": {
     "attr": "_9ptls",
     "module": "nix_pkg_9ptls",
@@ -3131,6 +3137,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpng"
   },
+  "libpthread-stubs": {
+    "attr": "dependency:local/libpthread-stubs-0.5",
+    "module": "nix_libpthread_stubs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpthread_stubs"
+  },
   "libqmi": {
     "attr": "dependency:local/libqmi-1.38.0",
     "module": "nix_libqmi",
@@ -3155,11 +3167,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsndfile"
   },
+  "libx11": {
+    "attr": "dependency:local/libx11-1.8.14",
+    "module": "nix_libx11",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libx11"
+  },
+  "libxau": {
+    "attr": "dependency:local/libxau-1.0.12",
+    "module": "nix_libxau",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxau"
+  },
   "libxaw3d": {
     "attr": "Xaw3d",
     "module": "nix_libxaw3d",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxaw3d"
+  },
+  "libxcb": {
+    "attr": "dependency:local/libxcb-1.17.0",
+    "module": "nix_libxcb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxcb"
+  },
+  "libxdmcp": {
+    "attr": "dependency:local/libxdmcp-1.1.5",
+    "module": "nix_libxdmcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxdmcp"
+  },
+  "libxext": {
+    "attr": "dependency:local/libxext-1.3.7",
+    "module": "nix_libxext",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxext"
   },
   "libxml2": {
     "attr": "dependency:local/libxml2",
@@ -3292,6 +3334,24 @@
     "module": "nix_uasm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uasm"
+  },
+  "xcb-proto": {
+    "attr": "dependency:local/xcb-proto-1.17.0",
+    "module": "nix_xcb_proto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xcb_proto"
+  },
+  "xorgproto": {
+    "attr": "dependency:local/xorgproto-2025.1",
+    "module": "nix_xorgproto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xorgproto"
+  },
+  "xtrans": {
+    "attr": "dependency:local/xtrans-1.6.0",
+    "module": "nix_xtrans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xtrans"
   },
   "yuge": {
     "attr": "alephone-yuge",
