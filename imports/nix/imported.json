@@ -3125,6 +3125,36 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_arkpandora"
   },
+  "arsenal": {
+    "attr": "arsenal",
+    "module": "nix_arsenal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arsenal"
+  },
+  "artim-dark": {
+    "attr": "artim-dark",
+    "module": "nix_artim_dark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_artim_dark"
+  },
+  "artisan": {
+    "attr": "artisan",
+    "module": "nix_artisan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_artisan"
+  },
+  "artix-games-launcher": {
+    "attr": "artix-games-launcher",
+    "module": "nix_artix_games_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_artix_games_launcher"
+  },
+  "arxiv-latex-cleaner": {
+    "attr": "arxiv-latex-cleaner",
+    "module": "nix_arxiv_latex_cleaner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arxiv_latex_cleaner"
+  },
   "asmc-linux": {
     "attr": "dependency:/nix/store/hnwvyzygrngaq0vhzm4idna2b6zpcrxb-asmc-linux-2.41.drv",
     "module": "nix_asmc_linux",
@@ -3178,6 +3208,12 @@
     "module": "nix_ipscan",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ipscan"
+  },
+  "kanata-config-aekeynox": {
+    "attr": "arsenik",
+    "module": "nix_kanata_config_aekeynox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kanata_config_aekeynox"
   },
   "lastools": {
     "attr": "LAStools",

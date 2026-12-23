@@ -526,6 +526,11 @@ from sods_packages.imported.nix_aritim_dark import nix_aritim_dark
 from sods_packages.imported.nix_arj import nix_arj
 from sods_packages.imported.nix_arkenfox_userjs import nix_arkenfox_userjs
 from sods_packages.imported.nix_arkpandora import nix_arkpandora
+from sods_packages.imported.nix_arsenal import nix_arsenal
+from sods_packages.imported.nix_artim_dark import nix_artim_dark
+from sods_packages.imported.nix_artisan import nix_artisan
+from sods_packages.imported.nix_artix_games_launcher import nix_artix_games_launcher
+from sods_packages.imported.nix_arxiv_latex_cleaner import nix_arxiv_latex_cleaner
 from sods_packages.imported.nix_asmc_linux import nix_asmc_linux
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -535,6 +540,7 @@ from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
 from sods_packages.imported.nix_ipscan import nix_ipscan
+from sods_packages.imported.nix_kanata_config_aekeynox import nix_kanata_config_aekeynox
 from sods_packages.imported.nix_lastools import nix_lastools
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libpng import nix_libpng
@@ -1104,6 +1110,11 @@ PACKAGES: Map[str, Package] = Map([
   ('arj', nix_arj),
   ('arkenfox-userjs', nix_arkenfox_userjs),
   ('arkpandora', nix_arkpandora),
+  ('arsenal', nix_arsenal),
+  ('artim-dark', nix_artim_dark),
+  ('artisan', nix_artisan),
+  ('artix-games-launcher', nix_artix_games_launcher),
+  ('arxiv-latex-cleaner', nix_arxiv_latex_cleaner),
   ('asmc-linux', nix_asmc_linux),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
@@ -1113,6 +1124,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glib', nix_glib),
   ('gtk-theme-framework', nix_gtk_theme_framework),
   ('ipscan', nix_ipscan),
+  ('kanata-config-aekeynox', nix_kanata_config_aekeynox),
   ('lastools', nix_lastools),
   ('libffi', nix_libffi),
   ('libpng', nix_libpng),
