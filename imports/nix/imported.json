@@ -6080,6 +6080,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_allure"
   },
+  "almanah": {
+    "attr": "almanah",
+    "module": "nix_almanah",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_almanah"
+  },
   "almo": {
     "attr": "almo",
     "module": "nix_almo",

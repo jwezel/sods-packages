@@ -1012,6 +1012,7 @@ from sods_packages.imported.nix_allmytoes import nix_allmytoes
 from sods_packages.imported.nix_alloy5 import nix_alloy5
 from sods_packages.imported.nix_alloy6 import nix_alloy6
 from sods_packages.imported.nix_allure import nix_allure
+from sods_packages.imported.nix_almanah import nix_almanah
 from sods_packages.imported.nix_almo import nix_almo
 from sods_packages.imported.nix_almonds import nix_almonds
 from sods_packages.imported.nix_alock import nix_alock
@@ -6019,6 +6020,7 @@ PACKAGES: Map[str, Package] = Map([
   ('alloy5', nix_alloy5),
   ('alloy6', nix_alloy6),
   ('allure', nix_allure),
+  ('almanah', nix_almanah),
   ('almo', nix_almo),
   ('almonds', nix_almonds),
   ('alock', nix_alock),
