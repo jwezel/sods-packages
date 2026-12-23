@@ -1,5 +1,5 @@
 {
-  "attempts": 1,
+  "attempts": 0,
   "attr": "aider-chat-full",
   "error": "aider-chat-full: dependency graph has 1454 packages (limit 128)",
   "last_triage_error": "hermes failed (exit 1) or build validation failed",
