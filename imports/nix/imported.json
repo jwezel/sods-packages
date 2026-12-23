@@ -192,9 +192,6 @@
     "variable": "nix_pkg_86box"
   },
   "86box-with-roms": {
-    "aliases": [
-      "_86Box-with-roms"
-    ],
     "attr": "_86box-with-roms",
     "module": "nix_pkg_86box_with_roms",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -3229,6 +3226,30 @@
     "module": "nix_assyrian",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_assyrian"
+  },
+  "atkinson-hyperlegible": {
+    "attr": "atkinson-hyperlegible",
+    "module": "nix_atkinson_hyperlegible",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atkinson_hyperlegible"
+  },
+  "atkinson-hyperlegible-mono": {
+    "attr": "atkinson-hyperlegible-mono",
+    "module": "nix_atkinson_hyperlegible_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atkinson_hyperlegible_mono"
+  },
+  "atkinson-hyperlegible-next": {
+    "attr": "atkinson-hyperlegible-next",
+    "module": "nix_atkinson_hyperlegible_next",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atkinson_hyperlegible_next"
+  },
+  "atkinson-monolegible": {
+    "attr": "atkinson-monolegible",
+    "module": "nix_atkinson_monolegible",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atkinson_monolegible"
   },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",

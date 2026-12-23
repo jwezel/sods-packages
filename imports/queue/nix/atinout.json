@@ -1,0 +1,61 @@
+{
+  "attr": "atinout",
+  "error": "atinout: unsupported source URL: git://git.code.sf.net/p/atinout/code",
+  "metadata": {
+    "attr": "atinout",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/gbigqgrjzpbf1mq4qyzczwpa8bffdkzc-atinout-0.9.2-alpha.drv": {
+        "attr": "atinout",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Tool for talking to modems",
+        "drvPath": "/nix/store/gbigqgrjzpbf1mq4qyzczwpa8bffdkzc-atinout-0.9.2-alpha.drv",
+        "homepage": "https://atinout.sourceforge.net",
+        "license": "GPL-3.0",
+        "name": "atinout-0.9.2-alpha",
+        "outputs": [
+          "out"
+        ],
+        "pname": "atinout",
+        "source": {
+          "name": "code-4976a6c",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "recursive",
+          "rev": "4976a6cb5237373b7e23cd02d7cd5517f306e3f6",
+          "sha256": "0bninv2bklz7ly140cxx8iyaqjlq809jjx6xqpimn34ghwsaxbpv",
+          "submodules": true,
+          "url": "git://git.code.sf.net/p/atinout/code",
+          "urls": [
+            "git://git.code.sf.net/p/atinout/code"
+          ]
+        },
+        "version": "0.9.2-alpha"
+      }
+    },
+    "description": "Tool for talking to modems",
+    "drvPath": "/nix/store/gbigqgrjzpbf1mq4qyzczwpa8bffdkzc-atinout-0.9.2-alpha.drv",
+    "homepage": "https://atinout.sourceforge.net",
+    "license": "GPL-3.0",
+    "name": "atinout-0.9.2-alpha",
+    "outputs": [
+      "out"
+    ],
+    "pname": "atinout",
+    "source": {
+      "name": "code-4976a6c",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "recursive",
+      "rev": "4976a6cb5237373b7e23cd02d7cd5517f306e3f6",
+      "sha256": "0bninv2bklz7ly140cxx8iyaqjlq809jjx6xqpimn34ghwsaxbpv",
+      "submodules": true,
+      "url": "git://git.code.sf.net/p/atinout/code",
+      "urls": [
+        "git://git.code.sf.net/p/atinout/code"
+      ]
+    },
+    "version": "0.9.2-alpha"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

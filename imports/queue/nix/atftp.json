@@ -1,0 +1,621 @@
+{
+  "attr": "atftp",
+  "error": "atftp: duplicate dependency package name: perl",
+  "metadata": {
+    "attr": "atftp",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/0j70yaqp4jycgsakz0cjw0m44ji5qf4p-pcre2-10.49.drv": {
+        "attr": "pcre2",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Perl Compatible Regular Expressions",
+        "drvPath": "/nix/store/0j70yaqp4jycgsakz0cjw0m44ji5qf4p-pcre2-10.49.drv",
+        "homepage": "https://www.pcre.org/",
+        "license": "BSD-3-Clause",
+        "name": "pcre2-10.49",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "doc",
+          "man",
+          "devdoc"
+        ],
+        "pname": "pcre2",
+        "source": {
+          "name": "pcre2-10.49.tar.bz2",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-U8FW4bpBaiDajmU5XaoTLaDYDnaRBCTKyj/Nrngx04Q=",
+          "submodules": false,
+          "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.49/pcre2-10.49.tar.bz2",
+          "urls": [
+            "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.49/pcre2-10.49.tar.bz2"
+          ]
+        },
+        "version": "10.49"
+      },
+      "/nix/store/1fhxqc26xkrsjnlykqwi1zs4l578iv82-krb5-1.22.3.drv": {
+        "attr": "krb5",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+          "/nix/store/amx020271h6zfwmgq3wd2rg2wfs77s1l-keyutils-1.6.3.drv",
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv",
+          "/nix/store/nrkgi6ic1lbbxcfw6r59p3pj0h8k4pgm-byacc-20260126.drv",
+          "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv",
+          "/nix/store/rwy3b6kvgia3bakibkj727rm35sdfmm8-libedit-20260508-3.1.drv"
+        ],
+        "description": "MIT Kerberos 5",
+        "drvPath": "/nix/store/1fhxqc26xkrsjnlykqwi1zs4l578iv82-krb5-1.22.3.drv",
+        "homepage": "http://web.mit.edu/kerberos/",
+        "license": "MIT",
+        "name": "krb5-1.22.3",
+        "outputs": [
+          "out",
+          "lib",
+          "dev"
+        ],
+        "pname": "krb5",
+        "source": {
+          "name": "krb5-1.22.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-/pCvhEGtn6mwZLjlMHfO+3gqlvimgnawMdxUrxeJ/ws=",
+          "submodules": false,
+          "url": "https://kerberos.org/dist/krb5/1.22/krb5-1.22.3.tar.gz",
+          "urls": [
+            "https://kerberos.org/dist/krb5/1.22/krb5-1.22.3.tar.gz"
+          ]
+        },
+        "version": "1.22.3"
+      },
+      "/nix/store/1gj5siiwanbw2qdaph904psmhfvlr5xk-tcp-wrappers-7.6.q-36.drv": {
+        "attr": "tcp-wrappers",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/my7j4q45d370z95qqa4marwlhkf2mqcz-libnsl-2.0.1.drv"
+        ],
+        "description": "TCP Wrappers, a network logger, also known as TCPD or LOG_TCP",
+        "drvPath": "/nix/store/1gj5siiwanbw2qdaph904psmhfvlr5xk-tcp-wrappers-7.6.q-36.drv",
+        "homepage": "ftp://ftp.porcupine.org/pub/security/index.html",
+        "license": "TCP-wrappers",
+        "name": "tcp-wrappers-7.6.q-36",
+        "outputs": [
+          "out"
+        ],
+        "pname": "tcp-wrappers",
+        "source": {
+          "name": "tcp_wrappers_7.6.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-lUPXre33im3gsiHMu9GVLgi1E4cX9K3oFAObtImkMV0=",
+          "submodules": false,
+          "url": "http://ftp.porcupine.org/pub/security/tcp_wrappers_7.6.tar.gz",
+          "urls": [
+            "http://ftp.porcupine.org/pub/security/tcp_wrappers_7.6.tar.gz"
+          ]
+        },
+        "version": "7.6.q-36"
+      },
+      "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv"
+        ],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "mirror://cpan/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "mirror://cpan/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv": {
+        "attr": "libxcrypt",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv"
+        ],
+        "description": "Extended crypt library for descrypt, md5crypt, bcrypt, and others",
+        "drvPath": "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv",
+        "homepage": "https://github.com/besser82/libxcrypt/",
+        "license": "LGPL-2.1-or-later",
+        "name": "libxcrypt-4.5.2",
+        "outputs": [
+          "out",
+          "man"
+        ],
+        "pname": "libxcrypt",
+        "source": {
+          "name": "libxcrypt-4.5.2.tar.xz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-cVE6McAaQovM1TZ6Mv2V8RXW2sUPtbYMd51ceUKuwHE=",
+          "submodules": false,
+          "url": "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz",
+          "urls": [
+            "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz"
+          ]
+        },
+        "version": "4.5.2"
+      },
+      "/nix/store/3rxlc0k7f6m358b9sq6pqrnlk0ipv9ha-readline-8.3p3.drv": {
+        "attr": "readline",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv"
+        ],
+        "description": "Library for interactive line editing",
+        "drvPath": "/nix/store/3rxlc0k7f6m358b9sq6pqrnlk0ipv9ha-readline-8.3p3.drv",
+        "homepage": "https://savannah.gnu.org/projects/readline/",
+        "license": "GPL-3.0-or-later",
+        "name": "readline-8.3p3",
+        "outputs": [
+          "out",
+          "dev",
+          "man",
+          "doc",
+          "info"
+        ],
+        "pname": "readline",
+        "source": {
+          "name": "readline-8.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-/lODIERngozUle6NHTwDen66E4nCK8agQfYnl2+QYcw=",
+          "submodules": false,
+          "url": "mirror://gnu/readline/readline-8.3.tar.gz",
+          "urls": [
+            "mirror://gnu/readline/readline-8.3.tar.gz"
+          ]
+        },
+        "version": "8.3p3"
+      },
+      "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/92x2ii4qnwa61z7wg6y6s6icmkqb509v-atftp-0.8.1.drv": {
+        "attr": "atftp",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/0j70yaqp4jycgsakz0cjw0m44ji5qf4p-pcre2-10.49.drv",
+          "/nix/store/1gj5siiwanbw2qdaph904psmhfvlr5xk-tcp-wrappers-7.6.q-36.drv",
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+          "/nix/store/3rxlc0k7f6m358b9sq6pqrnlk0ipv9ha-readline-8.3p3.drv"
+        ],
+        "description": "Advanced tftp tools",
+        "drvPath": "/nix/store/92x2ii4qnwa61z7wg6y6s6icmkqb509v-atftp-0.8.1.drv",
+        "homepage": "https://sourceforge.net/projects/atftp/",
+        "license": "GPL-2.0-or-later",
+        "name": "atftp-0.8.1",
+        "outputs": [
+          "out"
+        ],
+        "pname": "atftp",
+        "source": {
+          "name": "atftp-0.8.1.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-lsvb0vFmFcicnbNr6bMG3hdtmhwD3LjLd3Ylv+BovCs=",
+          "submodules": false,
+          "url": "mirror://sourceforge/atftp/atftp-0.8.1.tar.gz",
+          "urls": [
+            "mirror://sourceforge/atftp/atftp-0.8.1.tar.gz"
+          ]
+        },
+        "version": "0.8.1"
+      },
+      "/nix/store/amx020271h6zfwmgq3wd2rg2wfs77s1l-keyutils-1.6.3.drv": {
+        "attr": "keyutils",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        ],
+        "description": "Tools used to control the Linux kernel key management system",
+        "drvPath": "/nix/store/amx020271h6zfwmgq3wd2rg2wfs77s1l-keyutils-1.6.3.drv",
+        "homepage": "https://people.redhat.com/dhowells/keyutils/",
+        "license": "GPL-2.0-or-later",
+        "name": "keyutils-1.6.3",
+        "outputs": [
+          "out",
+          "lib",
+          "dev",
+          "man"
+        ],
+        "pname": "keyutils",
+        "source": {
+          "name": "keyutils-1.6.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ph1XBhNq5MBb1I+GGGvP29iN2L1RB+Phlckkz8Gzm7Q=",
+          "submodules": false,
+          "url": "https://git.kernel.org/pub/scm/linux/kernel/git/dhowells/keyutils.git/snapshot/keyutils-1.6.3.tar.gz",
+          "urls": [
+            "https://git.kernel.org/pub/scm/linux/kernel/git/dhowells/keyutils.git/snapshot/keyutils-1.6.3.tar.gz"
+          ]
+        },
+        "version": "1.6.3"
+      },
+      "/nix/store/c9qmlhx82mz10b989brz1qz3iynh4dq9-libtirpc-1.3.7.drv": {
+        "attr": "libtirpc",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/1fhxqc26xkrsjnlykqwi1zs4l578iv82-krb5-1.22.3.drv"
+        ],
+        "description": "Transport-independent Sun RPC implementation (TI-RPC)",
+        "drvPath": "/nix/store/c9qmlhx82mz10b989brz1qz3iynh4dq9-libtirpc-1.3.7.drv",
+        "homepage": "https://sourceforge.net/projects/libtirpc/",
+        "license": "BSD-3-Clause",
+        "name": "libtirpc-1.3.7",
+        "outputs": [
+          "out",
+          "dev"
+        ],
+        "pname": "libtirpc",
+        "source": {
+          "name": "libtirpc-1.3.7.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-VGftEr3xzCp8O3oqCjIZozlq599gxN5IsHBRaG37GP4=",
+          "submodules": false,
+          "url": "https://git.linux-nfs.org/?p=steved/libtirpc.git;a=snapshot;h=refs/tags/libtirpc-1-3-7;sf=tgz",
+          "urls": [
+            "https://git.linux-nfs.org/?p=steved/libtirpc.git;a=snapshot;h=refs/tags/libtirpc-1-3-7;sf=tgz"
+          ]
+        },
+        "version": "1.3.7"
+      },
+      "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv": {
+        "attr": "bash",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv"
+        ],
+        "description": "GNU Bourne-Again Shell, the de facto standard shell on Linux",
+        "drvPath": "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv",
+        "homepage": "https://www.gnu.org/software/bash/",
+        "license": "GPL-3.0-or-later",
+        "name": "bash-5.3p20",
+        "outputs": [
+          "out",
+          "dev",
+          "man",
+          "doc",
+          "info",
+          "debug"
+        ],
+        "pname": "bash",
+        "source": {
+          "name": "bash-5.3.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-DVzYaWX4aaJs9k9Lcb57lvkKO6iz104n6OnZ1VUPMbo=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz",
+          "urls": [
+            "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz"
+          ]
+        },
+        "version": "5.3p20"
+      },
+      "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/my7j4q45d370z95qqa4marwlhkf2mqcz-libnsl-2.0.1.drv": {
+        "attr": "libnsl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/c9qmlhx82mz10b989brz1qz3iynh4dq9-libtirpc-1.3.7.drv"
+        ],
+        "description": "Client interface library for NIS(YP) and NIS+",
+        "drvPath": "/nix/store/my7j4q45d370z95qqa4marwlhkf2mqcz-libnsl-2.0.1.drv",
+        "homepage": "https://github.com/thkukuk/libnsl",
+        "license": "LGPL-2.1",
+        "name": "libnsl-2.0.1",
+        "outputs": [
+          "out",
+          "dev"
+        ],
+        "pname": "libnsl",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "v2.0.1",
+          "sha256": "sha256-bCToqXVE4RZcoZ2eTNZcVHyzKlWyIpSAssQCOZcfmEA=",
+          "submodules": false,
+          "url": "https://github.com/thkukuk/libnsl/archive/v2.0.1.tar.gz",
+          "urls": [
+            "https://github.com/thkukuk/libnsl/archive/v2.0.1.tar.gz"
+          ]
+        },
+        "version": "2.0.1"
+      },
+      "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv": {
+        "attr": "ncurses",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Free software emulation of curses in SVR4 and more",
+        "drvPath": "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv",
+        "homepage": "https://www.gnu.org/software/ncurses/",
+        "license": "MIT",
+        "name": "ncurses-6.6",
+        "outputs": [
+          "out",
+          "dev",
+          "man"
+        ],
+        "pname": "ncurses",
+        "source": {
+          "name": "ncurses-6.6.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-NVtMu+2ICwOBoExGYXt2VuNiWF1S6c+Epn4gCbdJ/xE=",
+          "submodules": false,
+          "url": "",
+          "urls": [
+            "https://invisible-island.net/archives/ncurses/ncurses-6.6.tar.gz",
+            "https://invisible-mirror.net/archives/ncurses/ncurses-6.6.tar.gz"
+          ]
+        },
+        "version": "6.6"
+      },
+      "/nix/store/nrkgi6ic1lbbxcfw6r59p3pj0h8k4pgm-byacc-20260126.drv": {
+        "attr": "byacc",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Berkeley YACC",
+        "drvPath": "/nix/store/nrkgi6ic1lbbxcfw6r59p3pj0h8k4pgm-byacc-20260126.drv",
+        "homepage": "https://invisible-island.net/byacc/byacc.html",
+        "license": "",
+        "name": "byacc-20260126",
+        "outputs": [
+          "out"
+        ],
+        "pname": "byacc",
+        "source": {
+          "name": "byacc-20260126.tgz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-thjF+0TC9fBIhD25D30bJPePR7B5E8jHuoyULT6ySwA=",
+          "submodules": false,
+          "url": "",
+          "urls": [
+            "https://invisible-mirror.net/archives/byacc/byacc-20260126.tgz",
+            "https://invisible-island.net/archives/byacc/byacc-20260126.tgz"
+          ]
+        },
+        "version": "20260126"
+      },
+      "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv": {
+        "attr": "bison",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv",
+          "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv"
+        ],
+        "description": "Yacc-compatible parser generator",
+        "drvPath": "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv",
+        "homepage": "https://www.gnu.org/software/bison/",
+        "license": "GPL-3.0-or-later",
+        "name": "bison-3.8.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bison",
+        "source": {
+          "name": "bison-3.8.2.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-BsnhO99+sk1M62tZIFpPZ8LH5yExGWREMP6C+9FKCrs=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz",
+          "urls": [
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz"
+          ]
+        },
+        "version": "3.8.2"
+      },
+      "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv": {
+        "attr": "openssl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv"
+        ],
+        "description": "Cryptographic library that implements the SSL and TLS protocols",
+        "drvPath": "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv",
+        "homepage": "https://www.openssl.org/",
+        "license": "Apache-2.0",
+        "name": "openssl-3.5.9",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "man",
+          "doc",
+          "debug"
+        ],
+        "pname": "openssl",
+        "source": {
+          "name": "openssl-3.5.9.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-YD9WAuLu8A13+9Qp003NWCK7MBdXobyc2yTGcPHrhZo=",
+          "submodules": false,
+          "url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz",
+          "urls": [
+            "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz"
+          ]
+        },
+        "version": "3.5.9"
+      },
+      "/nix/store/rwy3b6kvgia3bakibkj727rm35sdfmm8-libedit-20260508-3.1.drv": {
+        "attr": "libedit",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv"
+        ],
+        "description": "Port of the NetBSD Editline library (libedit)",
+        "drvPath": "/nix/store/rwy3b6kvgia3bakibkj727rm35sdfmm8-libedit-20260508-3.1.drv",
+        "homepage": "http://www.thrysoee.dk/editline/",
+        "license": "BSD-3-Clause",
+        "name": "libedit-20260508-3.1",
+        "outputs": [
+          "out",
+          "dev",
+          "man"
+        ],
+        "pname": "libedit",
+        "source": {
+          "name": "libedit-20260508-3.1.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-kfQtZXHdjZL67dE0ETTOWrygxdC0s1KBQYbTPysRJy4=",
+          "submodules": false,
+          "url": "https://thrysoee.dk/editline/libedit-20260508-3.1.tar.gz",
+          "urls": [
+            "https://thrysoee.dk/editline/libedit-20260508-3.1.tar.gz"
+          ]
+        },
+        "version": "20260508-3.1"
+      },
+      "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv": {
+        "attr": "gnum4",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "GNU M4, a macro processor",
+        "drvPath": "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv",
+        "homepage": "https://www.gnu.org/software/m4/",
+        "license": "GPL-3.0-or-later",
+        "name": "gnum4-1.4.21",
+        "outputs": [
+          "out"
+        ],
+        "pname": "gnum4",
+        "source": {
+          "name": "m4-1.4.21.tar.bz2",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-3Eh+EdLwyeAVVbsa8mvk6umD7I8HJnRlBbQycYbrIfw=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2",
+          "urls": [
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2"
+          ]
+        },
+        "version": "1.4.21"
+      }
+    },
+    "description": "Advanced tftp tools",
+    "drvPath": "/nix/store/92x2ii4qnwa61z7wg6y6s6icmkqb509v-atftp-0.8.1.drv",
+    "homepage": "https://sourceforge.net/projects/atftp/",
+    "license": "GPL-2.0-or-later",
+    "name": "atftp-0.8.1",
+    "outputs": [
+      "out"
+    ],
+    "pname": "atftp",
+    "source": {
+      "name": "atftp-0.8.1.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-lsvb0vFmFcicnbNr6bMG3hdtmhwD3LjLd3Ylv+BovCs=",
+      "submodules": false,
+      "url": "mirror://sourceforge/atftp/atftp-0.8.1.tar.gz",
+      "urls": [
+        "mirror://sourceforge/atftp/atftp-0.8.1.tar.gz"
+      ]
+    },
+    "version": "0.8.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

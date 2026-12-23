@@ -1,0 +1,92 @@
+{
+  "attr": "atasm",
+  "error": "atasm: dependency package name already exists: zlib",
+  "metadata": {
+    "attr": "atasm",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv": {
+        "attr": "zlib",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Lossless data-compression library",
+        "drvPath": "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv",
+        "homepage": "https://zlib.net",
+        "license": "Zlib",
+        "name": "zlib-1.4",
+        "outputs": [
+          "out",
+          "dev",
+          "static"
+        ],
+        "pname": "zlib",
+        "source": {
+          "name": "zlib-1.4.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-At0Vl4NnenScBK290CtVuKK8x+BU9Rt2tUkZmpFq1YQ=",
+          "submodules": false,
+          "url": "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz",
+          "urls": [
+            "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz"
+          ]
+        },
+        "version": "1.4"
+      },
+      "/nix/store/ia4hd98iqp2whpxjxprjyxqbnrgfnf9z-atasm-1.32.drv": {
+        "attr": "atasm",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv"
+        ],
+        "description": "Commandline 6502 assembler compatible with Mac/65",
+        "drvPath": "/nix/store/ia4hd98iqp2whpxjxprjyxqbnrgfnf9z-atasm-1.32.drv",
+        "homepage": "https://github.com/CycoPH/atasm",
+        "license": "GPL-2.0-or-later",
+        "name": "atasm-1.32",
+        "outputs": [
+          "out"
+        ],
+        "pname": "atasm",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/V1.32",
+          "sha256": "sha256-PaMnBKdQJ6NuzgWrjSUyWUV8x6z7Ymmqv5fjDXxfLV0=",
+          "submodules": false,
+          "url": "https://github.com/CycoPH/atasm/archive/refs/tags/V1.32.tar.gz",
+          "urls": [
+            "https://github.com/CycoPH/atasm/archive/refs/tags/V1.32.tar.gz"
+          ]
+        },
+        "version": "1.32"
+      }
+    },
+    "description": "Commandline 6502 assembler compatible with Mac/65",
+    "drvPath": "/nix/store/ia4hd98iqp2whpxjxprjyxqbnrgfnf9z-atasm-1.32.drv",
+    "homepage": "https://github.com/CycoPH/atasm",
+    "license": "GPL-2.0-or-later",
+    "name": "atasm-1.32",
+    "outputs": [
+      "out"
+    ],
+    "pname": "atasm",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/V1.32",
+      "sha256": "sha256-PaMnBKdQJ6NuzgWrjSUyWUV8x6z7Ymmqv5fjDXxfLV0=",
+      "submodules": false,
+      "url": "https://github.com/CycoPH/atasm/archive/refs/tags/V1.32.tar.gz",
+      "urls": [
+        "https://github.com/CycoPH/atasm/archive/refs/tags/V1.32.tar.gz"
+      ]
+    },
+    "version": "1.32"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

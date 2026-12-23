@@ -543,6 +543,10 @@ from sods_packages.imported.nix_asmc_linux import nix_asmc_linux
 from sods_packages.imported.nix_asn import nix_asn
 from sods_packages.imported.nix_asn1editor import nix_asn1editor
 from sods_packages.imported.nix_assyrian import nix_assyrian
+from sods_packages.imported.nix_atkinson_hyperlegible import nix_atkinson_hyperlegible
+from sods_packages.imported.nix_atkinson_hyperlegible_mono import nix_atkinson_hyperlegible_mono
+from sods_packages.imported.nix_atkinson_hyperlegible_next import nix_atkinson_hyperlegible_next
+from sods_packages.imported.nix_atkinson_monolegible import nix_atkinson_monolegible
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -1138,6 +1142,10 @@ PACKAGES: Map[str, Package] = Map([
   ('asn', nix_asn),
   ('asn1editor', nix_asn1editor),
   ('assyrian', nix_assyrian),
+  ('atkinson-hyperlegible', nix_atkinson_hyperlegible),
+  ('atkinson-hyperlegible-mono', nix_atkinson_hyperlegible_mono),
+  ('atkinson-hyperlegible-next', nix_atkinson_hyperlegible_next),
+  ('atkinson-monolegible', nix_atkinson_monolegible),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
