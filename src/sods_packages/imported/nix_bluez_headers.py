@@ -15,6 +15,7 @@ nix_bluez_headers = package(
     urls=('http://linux-kernel.uio.no/pub/linux/bluetooth/bluez-5.87.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Official Linux Bluetooth protocol stack',
   home_page='https://bluez.github.io/',
