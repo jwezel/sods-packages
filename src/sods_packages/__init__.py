@@ -750,6 +750,7 @@ from sods_packages.imported.nix_activemq import nix_activemq
 from sods_packages.imported.nix_activitywatch import nix_activitywatch
 from sods_packages.imported.nix_actkbd import nix_actkbd
 from sods_packages.imported.nix_actool import nix_actool
+from sods_packages.imported.nix_actor_framework import nix_actor_framework
 from sods_packages.imported.nix_actual_client import nix_actual_client
 from sods_packages.imported.nix_actual_server import nix_actual_server
 from sods_packages.imported.nix_acxi import nix_acxi
@@ -2033,6 +2034,7 @@ from sods_packages.imported.nix_bepasty import nix_bepasty
 from sods_packages.imported.nix_ber_metaocaml import nix_ber_metaocaml
 from sods_packages.imported.nix_berglas import nix_berglas
 from sods_packages.imported.nix_berk76_tetris import nix_berk76_tetris
+from sods_packages.imported.nix_berkeley_upc import nix_berkeley_upc
 from sods_packages.imported.nix_berry import nix_berry
 from sods_packages.imported.nix_besley import nix_besley
 from sods_packages.imported.nix_besu import nix_besu
@@ -2563,6 +2565,23 @@ from sods_packages.imported.nix_bumpp import nix_bumpp
 from sods_packages.imported.nix_bumpver import nix_bumpver
 from sods_packages.imported.nix_bun import nix_bun
 from sods_packages.imported.nix_bunbun import nix_bunbun
+from sods_packages.imported.nix_bundix import nix_bundix
+from sods_packages.imported.nix_bundler import nix_bundler
+from sods_packages.imported.nix_bundletool import nix_bundletool
+from sods_packages.imported.nix_bundlewrap import nix_bundlewrap
+from sods_packages.imported.nix_bunny import nix_bunny
+from sods_packages.imported.nix_bunnyfetch import nix_bunnyfetch
+from sods_packages.imported.nix_bunster import nix_bunster
+from sods_packages.imported.nix_bunyan_rs import nix_bunyan_rs
+from sods_packages.imported.nix_bup import nix_bup
+from sods_packages.imported.nix_bupstash import nix_bupstash
+from sods_packages.imported.nix_burp import nix_burp
+from sods_packages.imported.nix_burstui import nix_burstui
+from sods_packages.imported.nix_bustle import nix_bustle
+from sods_packages.imported.nix_bustools import nix_bustools
+from sods_packages.imported.nix_busybox import nix_busybox
+from sods_packages.imported.nix_but import nix_but
+from sods_packages.imported.nix_butane import nix_butane
 from sods_packages.imported.nix_butler import nix_butler
 from sods_packages.imported.nix_butt import nix_butt
 from sods_packages.imported.nix_buttercup_desktop import nix_buttercup_desktop
@@ -2633,6 +2652,7 @@ from sods_packages.imported.nix_cadzinho import nix_cadzinho
 from sods_packages.imported.nix_caelestia_cli import nix_caelestia_cli
 from sods_packages.imported.nix_caeml import nix_caeml
 from sods_packages.imported.nix_caerbannog import nix_caerbannog
+from sods_packages.imported.nix_caesura import nix_caesura
 from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_cairocffi import nix_cairocffi
 from sods_packages.imported.nix_cairomm import nix_cairomm
@@ -4627,6 +4647,7 @@ from sods_packages.imported.nix_totem_pl_parser import nix_totem_pl_parser
 from sods_packages.imported.nix_tox import nix_tox
 from sods_packages.imported.nix_tpm2_tss import nix_tpm2_tss
 from sods_packages.imported.nix_tqdm import nix_tqdm
+from sods_packages.imported.nix_tracel_cli import nix_tracel_cli
 from sods_packages.imported.nix_traitlets import nix_traitlets
 from sods_packages.imported.nix_transformers_base import nix_transformers_base
 from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
@@ -5622,6 +5643,7 @@ PACKAGES: Map[str, Package] = Map([
   ('activitywatch', nix_activitywatch),
   ('actkbd', nix_actkbd),
   ('actool', nix_actool),
+  ('actor-framework', nix_actor_framework),
   ('actual-client', nix_actual_client),
   ('actual-server', nix_actual_server),
   ('acxi', nix_acxi),
@@ -6905,6 +6927,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ber-metaocaml', nix_ber_metaocaml),
   ('berglas', nix_berglas),
   ('berk76-tetris', nix_berk76_tetris),
+  ('berkeley_upc', nix_berkeley_upc),
   ('berry', nix_berry),
   ('besley', nix_besley),
   ('besu', nix_besu),
@@ -7435,6 +7458,23 @@ PACKAGES: Map[str, Package] = Map([
   ('bumpver', nix_bumpver),
   ('bun', nix_bun),
   ('bunbun', nix_bunbun),
+  ('bundix', nix_bundix),
+  ('bundler', nix_bundler),
+  ('bundletool', nix_bundletool),
+  ('bundlewrap', nix_bundlewrap),
+  ('bunny', nix_bunny),
+  ('bunnyfetch', nix_bunnyfetch),
+  ('bunster', nix_bunster),
+  ('bunyan-rs', nix_bunyan_rs),
+  ('bup', nix_bup),
+  ('bupstash', nix_bupstash),
+  ('burp', nix_burp),
+  ('burstui', nix_burstui),
+  ('bustle', nix_bustle),
+  ('bustools', nix_bustools),
+  ('busybox', nix_busybox),
+  ('but', nix_but),
+  ('butane', nix_butane),
   ('butler', nix_butler),
   ('butt', nix_butt),
   ('buttercup-desktop', nix_buttercup_desktop),
@@ -7505,6 +7545,7 @@ PACKAGES: Map[str, Package] = Map([
   ('caelestia-cli', nix_caelestia_cli),
   ('caeml', nix_caeml),
   ('caerbannog', nix_caerbannog),
+  ('caesura', nix_caesura),
   ('cairo', nix_cairo),
   ('cairocffi', nix_cairocffi),
   ('cairomm', nix_cairomm),
@@ -9499,6 +9540,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tox', nix_tox),
   ('tpm2-tss', nix_tpm2_tss),
   ('tqdm', nix_tqdm),
+  ('tracel-cli', nix_tracel_cli),
   ('traitlets', nix_traitlets),
   ('transformers-base', nix_transformers_base),
   ('transformers-compat', nix_transformers_compat),
