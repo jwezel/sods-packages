@@ -504,6 +504,10 @@ from sods_packages.imported.nix_ardopc import nix_ardopc
 from sods_packages.imported.nix_ardugotools import nix_ardugotools
 from sods_packages.imported.nix_arduino_ci import nix_arduino_ci
 from sods_packages.imported.nix_arduino_ide import nix_arduino_ide
+from sods_packages.imported.nix_aritim_dark import nix_aritim_dark
+from sods_packages.imported.nix_arj import nix_arj
+from sods_packages.imported.nix_arkenfox_userjs import nix_arkenfox_userjs
+from sods_packages.imported.nix_arkpandora import nix_arkpandora
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
@@ -1027,6 +1031,10 @@ PACKAGES: Map[str, Package] = Map([
   ('ardugotools', nix_ardugotools),
   ('arduino-ci', nix_arduino_ci),
   ('arduino-ide', nix_arduino_ide),
+  ('aritim-dark', nix_aritim_dark),
+  ('arj', nix_arj),
+  ('arkenfox-userjs', nix_arkenfox_userjs),
+  ('arkpandora', nix_arkpandora),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
   ('gtk-theme-framework', nix_gtk_theme_framework),

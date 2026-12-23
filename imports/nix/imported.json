@@ -2993,6 +2993,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_arduino_ide"
   },
+  "aritim-dark": {
+    "attr": "aritim-dark",
+    "module": "nix_aritim_dark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aritim_dark"
+  },
+  "arj": {
+    "attr": "arj",
+    "module": "nix_arj",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arj"
+  },
+  "arkenfox-userjs": {
+    "attr": "arkenfox-userjs",
+    "module": "nix_arkenfox_userjs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arkenfox_userjs"
+  },
+  "arkpandora": {
+    "attr": "arkpandora_ttf",
+    "module": "nix_arkpandora",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arkpandora"
+  },
   "disnix-web-service": {
     "attr": "DisnixWebService",
     "module": "nix_disnix_web_service",
