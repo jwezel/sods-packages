@@ -15,6 +15,7 @@ nix_alsa_lib = package(
     urls=('http://alsa.cybermirror.org/lib/alsa-lib-1.2.16.1.tar.bz2', 'http://www.mirrorservice.org/sites/ftp.alsa-project.org/pub/lib/alsa-lib-1.2.16.1.tar.bz2'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   impure_host_toolchain=True,
   synopsis='ALSA, the Advanced Linux Sound Architecture libraries',

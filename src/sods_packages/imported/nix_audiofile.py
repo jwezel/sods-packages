@@ -15,6 +15,7 @@ nix_audiofile = package(
     url='https://audiofile.68k.org/audiofile-0.3.6.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man'),
   inputs=(
     nix_alsa_lib,
