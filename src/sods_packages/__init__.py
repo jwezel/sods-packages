@@ -2542,6 +2542,27 @@ from sods_packages.imported.nix_buildkit_nix import nix_buildkit_nix
 from sods_packages.imported.nix_buildkite_agent import nix_buildkite_agent
 from sods_packages.imported.nix_buildkite_agent_metrics import nix_buildkite_agent_metrics
 from sods_packages.imported.nix_buildkite_cli import nix_buildkite_cli
+from sods_packages.imported.nix_buildkite_test_collector_rust import nix_buildkite_test_collector_rust
+from sods_packages.imported.nix_buildstream import nix_buildstream
+from sods_packages.imported.nix_buildtorrent import nix_buildtorrent
+from sods_packages.imported.nix_buku import nix_buku
+from sods_packages.imported.nix_bukubrow_host import nix_bukubrow_host
+from sods_packages.imported.nix_bulk_extractor import nix_bulk_extractor
+from sods_packages.imported.nix_bulky import nix_bulky
+from sods_packages.imported.nix_bullet import nix_bullet
+from sods_packages.imported.nix_bulletty import nix_bulletty
+from sods_packages.imported.nix_bulloak import nix_bulloak
+from sods_packages.imported.nix_bullshit import nix_bullshit
+from sods_packages.imported.nix_bully import nix_bully
+from sods_packages.imported.nix_bulwark import nix_bulwark
+from sods_packages.imported.nix_bumblebee_status import nix_bumblebee_status
+from sods_packages.imported.nix_bump import nix_bump
+from sods_packages.imported.nix_bump_my_version import nix_bump_my_version
+from sods_packages.imported.nix_bump2version import nix_bump2version
+from sods_packages.imported.nix_bumpp import nix_bumpp
+from sods_packages.imported.nix_bumpver import nix_bumpver
+from sods_packages.imported.nix_bun import nix_bun
+from sods_packages.imported.nix_bunbun import nix_bunbun
 from sods_packages.imported.nix_butler import nix_butler
 from sods_packages.imported.nix_butt import nix_butt
 from sods_packages.imported.nix_buttercup_desktop import nix_buttercup_desktop
@@ -2768,6 +2789,7 @@ from sods_packages.imported.nix_dbus_deviation import nix_dbus_deviation
 from sods_packages.imported.nix_dbus_glib import nix_dbus_glib
 from sods_packages.imported.nix_dbus_python import nix_dbus_python
 from sods_packages.imported.nix_dconf import nix_dconf
+from sods_packages.imported.nix_dconf_editor import nix_dconf_editor
 from sods_packages.imported.nix_dec import nix_dec
 from sods_packages.imported.nix_decorator import nix_decorator
 from sods_packages.imported.nix_defcon import nix_defcon
@@ -3415,6 +3437,7 @@ from sods_packages.imported.nix_libgeotiff import nix_libgeotiff
 from sods_packages.imported.nix_libgit2 import nix_libgit2
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_libgnome_games_support import nix_libgnome_games_support
+from sods_packages.imported.nix_libgnomekbd import nix_libgnomekbd
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
 from sods_packages.imported.nix_libgphoto2 import nix_libgphoto2
 from sods_packages.imported.nix_libgpiod import nix_libgpiod
@@ -3455,6 +3478,7 @@ from sods_packages.imported.nix_liblo import nix_liblo
 from sods_packages.imported.nix_liblqr_1 import nix_liblqr_1
 from sods_packages.imported.nix_libltc import nix_libltc
 from sods_packages.imported.nix_libmad import nix_libmad
+from sods_packages.imported.nix_libmateweather import nix_libmateweather
 from sods_packages.imported.nix_libmatroska import nix_libmatroska
 from sods_packages.imported.nix_libmd import nix_libmd
 from sods_packages.imported.nix_libmeshb import nix_libmeshb
@@ -3626,6 +3650,7 @@ from sods_packages.imported.nix_libxi import nix_libxi
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
 from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
 from sods_packages.imported.nix_libxkbfile import nix_libxkbfile
+from sods_packages.imported.nix_libxklavier import nix_libxklavier
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libxmlb import nix_libxmlb
 from sods_packages.imported.nix_libxmu import nix_libxmu
@@ -3716,6 +3741,10 @@ from sods_packages.imported.nix_markdown import nix_markdown
 from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
 from sods_packages.imported.nix_markdown_unlit import nix_markdown_unlit
 from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_mate_common import nix_mate_common
+from sods_packages.imported.nix_mate_desktop import nix_mate_desktop
+from sods_packages.imported.nix_mate_menus import nix_mate_menus
+from sods_packages.imported.nix_mate_panel import nix_mate_panel
 from sods_packages.imported.nix_materialx import nix_materialx
 from sods_packages.imported.nix_math_functions import nix_math_functions
 from sods_packages.imported.nix_matio import nix_matio
@@ -3948,6 +3977,7 @@ from sods_packages.imported.nix_ounit2 import nix_ounit2
 from sods_packages.imported.nix_outcome import nix_outcome
 from sods_packages.imported.nix_p11_kit import nix_p11_kit
 from sods_packages.imported.nix_p7zip import nix_p7zip
+from sods_packages.imported.nix_pack import nix_pack
 from sods_packages.imported.nix_packaging import nix_packaging
 from sods_packages.imported.nix_pandas import nix_pandas
 from sods_packages.imported.nix_pandoc import nix_pandoc
@@ -4762,6 +4792,7 @@ from sods_packages.imported.nix_x264 import nix_x264
 from sods_packages.imported.nix_x265 import nix_x265
 from sods_packages.imported.nix_xa import nix_xa
 from sods_packages.imported.nix_xalan_c import nix_xalan_c
+from sods_packages.imported.nix_xapp import nix_xapp
 from sods_packages.imported.nix_xavs import nix_xavs
 from sods_packages.imported.nix_xavs2 import nix_xavs2
 from sods_packages.imported.nix_xbitmaps import nix_xbitmaps
@@ -7383,6 +7414,27 @@ PACKAGES: Map[str, Package] = Map([
   ('buildkite-agent', nix_buildkite_agent),
   ('buildkite-agent-metrics', nix_buildkite_agent_metrics),
   ('buildkite-cli', nix_buildkite_cli),
+  ('buildkite-test-collector-rust', nix_buildkite_test_collector_rust),
+  ('buildstream', nix_buildstream),
+  ('buildtorrent', nix_buildtorrent),
+  ('buku', nix_buku),
+  ('bukubrow-host', nix_bukubrow_host),
+  ('bulk_extractor', nix_bulk_extractor),
+  ('bulky', nix_bulky),
+  ('bullet', nix_bullet),
+  ('bulletty', nix_bulletty),
+  ('bulloak', nix_bulloak),
+  ('bullshit', nix_bullshit),
+  ('bully', nix_bully),
+  ('bulwark', nix_bulwark),
+  ('bumblebee-status', nix_bumblebee_status),
+  ('bump', nix_bump),
+  ('bump-my-version', nix_bump_my_version),
+  ('bump2version', nix_bump2version),
+  ('bumpp', nix_bumpp),
+  ('bumpver', nix_bumpver),
+  ('bun', nix_bun),
+  ('bunbun', nix_bunbun),
   ('butler', nix_butler),
   ('butt', nix_butt),
   ('buttercup-desktop', nix_buttercup_desktop),
@@ -7609,6 +7661,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dbus-glib', nix_dbus_glib),
   ('dbus-python', nix_dbus_python),
   ('dconf', nix_dconf),
+  ('dconf-editor', nix_dconf_editor),
   ('dec', nix_dec),
   ('decorator', nix_decorator),
   ('defcon', nix_defcon),
@@ -8256,6 +8309,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libgit2', nix_libgit2),
   ('libglvnd', nix_libglvnd),
   ('libgnome-games-support', nix_libgnome_games_support),
+  ('libgnomekbd', nix_libgnomekbd),
   ('libgpg-error', nix_libgpg_error),
   ('libgphoto2', nix_libgphoto2),
   ('libgpiod', nix_libgpiod),
@@ -8296,6 +8350,7 @@ PACKAGES: Map[str, Package] = Map([
   ('liblqr-1', nix_liblqr_1),
   ('libltc', nix_libltc),
   ('libmad', nix_libmad),
+  ('libmateweather', nix_libmateweather),
   ('libmatroska', nix_libmatroska),
   ('libmd', nix_libmd),
   ('libmeshb', nix_libmeshb),
@@ -8467,6 +8522,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxinerama', nix_libxinerama),
   ('libxkbcommon', nix_libxkbcommon),
   ('libxkbfile', nix_libxkbfile),
+  ('libxklavier', nix_libxklavier),
   ('libxml2', nix_libxml2),
   ('libxmlb', nix_libxmlb),
   ('libxmu', nix_libxmu),
@@ -8557,6 +8613,10 @@ PACKAGES: Map[str, Package] = Map([
   ('markdown-it-py', nix_markdown_it_py),
   ('markdown-unlit', nix_markdown_unlit),
   ('markupsafe', nix_markupsafe),
+  ('mate-common', nix_mate_common),
+  ('mate-desktop', nix_mate_desktop),
+  ('mate-menus', nix_mate_menus),
+  ('mate-panel', nix_mate_panel),
   ('materialx', nix_materialx),
   ('math-functions', nix_math_functions),
   ('matio', nix_matio),
@@ -8789,6 +8849,7 @@ PACKAGES: Map[str, Package] = Map([
   ('outcome', nix_outcome),
   ('p11-kit', nix_p11_kit),
   ('p7zip', nix_p7zip),
+  ('pack', nix_pack),
   ('packaging', nix_packaging),
   ('pandas', nix_pandas),
   ('pandoc', nix_pandoc),
@@ -9603,6 +9664,7 @@ PACKAGES: Map[str, Package] = Map([
   ('x265', nix_x265),
   ('xa', nix_xa),
   ('xalan-c', nix_xalan_c),
+  ('xapp', nix_xapp),
   ('xavs', nix_xavs),
   ('xavs2', nix_xavs2),
   ('xbitmaps', nix_xbitmaps),

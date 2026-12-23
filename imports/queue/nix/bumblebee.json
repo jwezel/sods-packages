@@ -1,0 +1,7 @@
+{
+  "attr": "bumblebee",
+  "error": "nix eval failed for bumblebee: unpacking 'github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6' into the Git cache...\nerror:\n       \u2026 while evaluating attribute 'dependencyGraph'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:189:3:\n          188|   drvPath = rootKey;\n          189|   dependencyGraph = dependencyGraph;\n             |   ^\n          190| }\n\n       \u2026 while calling the 'listToAttrs' builtin\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:182:21:\n          181|   };\n          182|   dependencyGraph = builtins.listToAttrs (map (node: {\n             |                     ^\n          183|     name = node.key;\n\n       (stack trace truncated; use '--show-trace' to show the full, detailed trace)\n\n       error: Use of NVIDIA Software requires license acceptance of the license:\n\n         - License For Customer Use of NVIDIA Software [1]\n\n       You can express acceptance by setting acceptLicense to true your nixpkgs.config.\n       Example:\n\n         configuration.nix:\n           nixpkgs.config.allowUnfree = true;\n           nixpkgs.config.nvidia.acceptLicense = true;\n\n         config.nix:\n           allowUnfree = true;\n           nvidia.acceptLicense = true;\n\n       [1]: https://www.nvidia.com/content/DriverDownloads/licence.php?lang=us",
+  "metadata": null,
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
