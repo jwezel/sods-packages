@@ -1,0 +1,762 @@
+{
+  "attr": "bc",
+  "error": "package name already exists: bc",
+  "metadata": {
+    "attr": "bc",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv"
+        ],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+            "https://cpan.perl.org/src/5.0/perl-5.42.3.tar.gz",
+            "https://mirrors.kernel.org/CPAN/src/5.0/perl-5.42.3.tar.gz",
+            "https://backpan.perl.org/src/5.0/perl-5.42.3.tar.gz",
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "mirror://cpan/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "mirror://cpan/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv": {
+        "attr": "gnum4",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "GNU M4, a macro processor",
+        "drvPath": "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv",
+        "homepage": "https://www.gnu.org/software/m4/",
+        "license": "GPL-3.0-or-later",
+        "name": "gnum4-1.4.21",
+        "outputs": [
+          "out"
+        ],
+        "pname": "gnum4",
+        "source": {
+          "name": "m4-1.4.21.tar.bz2",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2",
+            "https://ftp.nluug.nl/pub/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://mirrors.kernel.org/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://mirror.ibcp.fr/pub/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://mirror.dogado.de/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://mirror.tochlab.net/pub/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://ftp.gnu.org/pub/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2"
+          ],
+          "rev": "",
+          "sha256": "sha256-3Eh+EdLwyeAVVbsa8mvk6umD7I8HJnRlBbQycYbrIfw=",
+          "submodules": false,
+          "url": "mirror://gnu/m4/m4-1.4.21.tar.bz2",
+          "urls": [
+            "mirror://gnu/m4/m4-1.4.21.tar.bz2"
+          ]
+        },
+        "version": "1.4.21"
+      },
+      "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv": {
+        "attr": "libxcrypt",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv"
+        ],
+        "description": "Extended crypt library for descrypt, md5crypt, bcrypt, and others",
+        "drvPath": "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv",
+        "homepage": "https://github.com/besser82/libxcrypt/",
+        "license": "LGPL-2.1-or-later",
+        "name": "libxcrypt-4.5.2",
+        "outputs": [
+          "out",
+          "man"
+        ],
+        "pname": "libxcrypt",
+        "source": {
+          "name": "libxcrypt-4.5.2.tar.xz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz"
+          ],
+          "rev": "",
+          "sha256": "sha256-cVE6McAaQovM1TZ6Mv2V8RXW2sUPtbYMd51ceUKuwHE=",
+          "submodules": false,
+          "url": "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz",
+          "urls": [
+            "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz"
+          ]
+        },
+        "version": "4.5.2"
+      },
+      "/nix/store/3rxlc0k7f6m358b9sq6pqrnlk0ipv9ha-readline-8.3p3.drv": {
+        "attr": "readline",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv"
+        ],
+        "description": "Library for interactive line editing",
+        "drvPath": "/nix/store/3rxlc0k7f6m358b9sq6pqrnlk0ipv9ha-readline-8.3p3.drv",
+        "homepage": "https://savannah.gnu.org/projects/readline/",
+        "license": "GPL-3.0-or-later",
+        "name": "readline-8.3p3",
+        "outputs": [
+          "out",
+          "dev",
+          "man",
+          "doc",
+          "info"
+        ],
+        "pname": "readline",
+        "source": {
+          "name": "readline-8.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/readline/readline-8.3.tar.gz",
+            "https://ftp.nluug.nl/pub/gnu/readline/readline-8.3.tar.gz",
+            "https://mirrors.kernel.org/gnu/readline/readline-8.3.tar.gz",
+            "https://mirror.ibcp.fr/pub/gnu/readline/readline-8.3.tar.gz",
+            "https://mirror.dogado.de/gnu/readline/readline-8.3.tar.gz",
+            "https://mirror.tochlab.net/pub/gnu/readline/readline-8.3.tar.gz",
+            "https://ftp.gnu.org/pub/gnu/readline/readline-8.3.tar.gz",
+            "https://ftpmirror.gnu.org/readline/readline-8.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-/lODIERngozUle6NHTwDen66E4nCK8agQfYnl2+QYcw=",
+          "submodules": false,
+          "url": "mirror://gnu/readline/readline-8.3.tar.gz",
+          "urls": [
+            "mirror://gnu/readline/readline-8.3.tar.gz"
+          ]
+        },
+        "version": "8.3p3"
+      },
+      "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/72qzgkgsg0jsvxdxb97kw99wmbn8wywq-gettext-1.0.drv": {
+        "attr": "gettext",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        ],
+        "description": "Well integrated set of translation tools and documentation",
+        "drvPath": "/nix/store/72qzgkgsg0jsvxdxb97kw99wmbn8wywq-gettext-1.0.drv",
+        "homepage": "https://www.gnu.org/software/gettext/",
+        "license": "GPL-2.0-or-later",
+        "name": "gettext-1.0",
+        "outputs": [
+          "out",
+          "man",
+          "doc",
+          "info"
+        ],
+        "pname": "gettext",
+        "source": {
+          "name": "gettext-1.0.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/gettext/gettext-1.0.tar.gz",
+            "https://ftp.nluug.nl/pub/gnu/gettext/gettext-1.0.tar.gz",
+            "https://mirrors.kernel.org/gnu/gettext/gettext-1.0.tar.gz",
+            "https://mirror.ibcp.fr/pub/gnu/gettext/gettext-1.0.tar.gz",
+            "https://mirror.dogado.de/gnu/gettext/gettext-1.0.tar.gz",
+            "https://mirror.tochlab.net/pub/gnu/gettext/gettext-1.0.tar.gz",
+            "https://ftp.gnu.org/pub/gnu/gettext/gettext-1.0.tar.gz",
+            "https://ftpmirror.gnu.org/gettext/gettext-1.0.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-hdmbecmBpASHTALgNCF2z3XHaY4rUf5BAxz2Um2XTxo=",
+          "submodules": false,
+          "url": "mirror://gnu/gettext/gettext-1.0.tar.gz",
+          "urls": [
+            "mirror://gnu/gettext/gettext-1.0.tar.gz"
+          ]
+        },
+        "version": "1.0"
+      },
+      "/nix/store/a2ddm2rljc09jk1dpmyz97a9mw69lij5-help2man-1.49.3.drv": {
+        "attr": "help2man",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+          "/nix/store/72qzgkgsg0jsvxdxb97kw99wmbn8wywq-gettext-1.0.drv",
+          "/nix/store/z66wbyr91m300s6hjkaxqh1i3cm3wmlw-perl5.42.3-gettext-1.07.drv"
+        ],
+        "description": "Generate man pages from `--help' output",
+        "drvPath": "/nix/store/a2ddm2rljc09jk1dpmyz97a9mw69lij5-help2man-1.49.3.drv",
+        "homepage": "https://www.gnu.org/software/help2man/",
+        "license": "GPL-3.0-or-later",
+        "name": "help2man-1.49.3",
+        "outputs": [
+          "out"
+        ],
+        "pname": "help2man",
+        "source": {
+          "name": "help2man-1.49.3.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/help2man/help2man-1.49.3.tar.xz",
+            "https://ftp.nluug.nl/pub/gnu/help2man/help2man-1.49.3.tar.xz",
+            "https://mirrors.kernel.org/gnu/help2man/help2man-1.49.3.tar.xz",
+            "https://mirror.ibcp.fr/pub/gnu/help2man/help2man-1.49.3.tar.xz",
+            "https://mirror.dogado.de/gnu/help2man/help2man-1.49.3.tar.xz",
+            "https://mirror.tochlab.net/pub/gnu/help2man/help2man-1.49.3.tar.xz",
+            "https://ftp.gnu.org/pub/gnu/help2man/help2man-1.49.3.tar.xz",
+            "https://ftpmirror.gnu.org/help2man/help2man-1.49.3.tar.xz"
+          ],
+          "rev": "",
+          "sha256": "sha256-TX5P3vLspq/geiaCFRzqeHgeCk6PliIULZ9wwIOi/U8=",
+          "submodules": false,
+          "url": "mirror://gnu/help2man/help2man-1.49.3.tar.xz",
+          "urls": [
+            "mirror://gnu/help2man/help2man-1.49.3.tar.xz"
+          ]
+        },
+        "version": "1.49.3"
+      },
+      "/nix/store/dw9kg96czm9j7di2f3rv32nyzjidb6va-texinfo-7.3.drv": {
+        "attr": "texinfo",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        ],
+        "description": "GNU documentation system",
+        "drvPath": "/nix/store/dw9kg96czm9j7di2f3rv32nyzjidb6va-texinfo-7.3.drv",
+        "homepage": "https://www.gnu.org/software/texinfo/",
+        "license": "GPL-3.0-or-later",
+        "name": "texinfo-7.3",
+        "outputs": [
+          "out"
+        ],
+        "pname": "texinfo",
+        "source": {
+          "name": "texinfo-7.3.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/texinfo/texinfo-7.3.tar.xz",
+            "https://ftp.nluug.nl/pub/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://mirrors.kernel.org/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://mirror.ibcp.fr/pub/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://mirror.dogado.de/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://mirror.tochlab.net/pub/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://ftp.gnu.org/pub/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://ftpmirror.gnu.org/texinfo/texinfo-7.3.tar.xz"
+          ],
+          "rev": "",
+          "sha256": "sha256-UfdOsPUc+phzuFJk391dRuiVfslbiPD7di9j2eFkxy4=",
+          "submodules": false,
+          "url": "mirror://gnu/texinfo/texinfo-7.3.tar.xz",
+          "urls": [
+            "mirror://gnu/texinfo/texinfo-7.3.tar.xz"
+          ]
+        },
+        "version": "7.3"
+      },
+      "/nix/store/dxwfdnwksl89ji6jpkgdgdf221290npi-bc-1.08.2.drv": {
+        "attr": "bc",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/3rxlc0k7f6m358b9sq6pqrnlk0ipv9ha-readline-8.3p3.drv",
+          "/nix/store/dw9kg96czm9j7di2f3rv32nyzjidb6va-texinfo-7.3.drv",
+          "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv",
+          "/nix/store/nlqcvwngncf1x0i6f0bwygq6k62v4mrb-flex-2.6.4.drv",
+          "/nix/store/qj3gnccal6ifq27wsg88fcsqp50d8d84-lzip-1.26.drv",
+          "/nix/store/z8vmyh9nigqg01z29n12q7x8r4983apv-ed-1.22.6.drv"
+        ],
+        "description": "GNU software calculator",
+        "drvPath": "/nix/store/dxwfdnwksl89ji6jpkgdgdf221290npi-bc-1.08.2.drv",
+        "homepage": "https://www.gnu.org/software/bc/",
+        "license": "GPL-3.0-or-later",
+        "name": "bc-1.08.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bc",
+        "source": {
+          "name": "bc-1.08.2.tar.lz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/bc/bc-1.08.2.tar.lz",
+            "https://ftp.nluug.nl/pub/gnu/bc/bc-1.08.2.tar.lz",
+            "https://mirrors.kernel.org/gnu/bc/bc-1.08.2.tar.lz",
+            "https://mirror.ibcp.fr/pub/gnu/bc/bc-1.08.2.tar.lz",
+            "https://mirror.dogado.de/gnu/bc/bc-1.08.2.tar.lz",
+            "https://mirror.tochlab.net/pub/gnu/bc/bc-1.08.2.tar.lz",
+            "https://ftp.gnu.org/pub/gnu/bc/bc-1.08.2.tar.lz",
+            "https://ftpmirror.gnu.org/bc/bc-1.08.2.tar.lz"
+          ],
+          "rev": "",
+          "sha256": "sha256-eeMeAiqEsx3YCYFQY9S46lkLQJY3pSxQ7J9Cwr8zJxE=",
+          "submodules": false,
+          "url": "mirror://gnu/bc/bc-1.08.2.tar.lz",
+          "urls": [
+            "mirror://gnu/bc/bc-1.08.2.tar.lz"
+          ]
+        },
+        "version": "1.08.2"
+      },
+      "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv": {
+        "attr": "bash",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv"
+        ],
+        "description": "GNU Bourne-Again Shell, the de facto standard shell on Linux",
+        "drvPath": "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv",
+        "homepage": "https://www.gnu.org/software/bash/",
+        "license": "GPL-3.0-or-later",
+        "name": "bash-5.3p20",
+        "outputs": [
+          "out",
+          "dev",
+          "man",
+          "doc",
+          "info",
+          "debug"
+        ],
+        "pname": "bash",
+        "source": {
+          "name": "bash-5.3.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-DVzYaWX4aaJs9k9Lcb57lvkKO6iz104n6OnZ1VUPMbo=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz",
+          "urls": [
+            "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz"
+          ]
+        },
+        "version": "5.3p20"
+      },
+      "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv": {
+        "attr": "ncurses",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Free software emulation of curses in SVR4 and more",
+        "drvPath": "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv",
+        "homepage": "https://www.gnu.org/software/ncurses/",
+        "license": "MIT",
+        "name": "ncurses-6.6",
+        "outputs": [
+          "out",
+          "dev",
+          "man"
+        ],
+        "pname": "ncurses",
+        "source": {
+          "name": "ncurses-6.6.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://invisible-island.net/archives/ncurses/ncurses-6.6.tar.gz",
+            "https://invisible-mirror.net/archives/ncurses/ncurses-6.6.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-NVtMu+2ICwOBoExGYXt2VuNiWF1S6c+Epn4gCbdJ/xE=",
+          "submodules": false,
+          "url": "",
+          "urls": [
+            "https://invisible-island.net/archives/ncurses/ncurses-6.6.tar.gz",
+            "https://invisible-mirror.net/archives/ncurses/ncurses-6.6.tar.gz"
+          ]
+        },
+        "version": "6.6"
+      },
+      "/nix/store/nlqcvwngncf1x0i6f0bwygq6k62v4mrb-flex-2.6.4.drv": {
+        "attr": "flex",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv",
+          "/nix/store/a2ddm2rljc09jk1dpmyz97a9mw69lij5-help2man-1.49.3.drv",
+          "/nix/store/ppsibskky9nfadvk5bkn9yx00snn3928-bison-3.8.2.drv"
+        ],
+        "description": "Fast lexical analyser generator",
+        "drvPath": "/nix/store/nlqcvwngncf1x0i6f0bwygq6k62v4mrb-flex-2.6.4.drv",
+        "homepage": "https://github.com/westes/flex",
+        "license": "BSD-3-Clause-flex",
+        "name": "flex-2.6.4",
+        "outputs": [
+          "out"
+        ],
+        "pname": "flex",
+        "source": {
+          "name": "flex-2.6.4.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://github.com/westes/flex/releases/download/v2.6.4/flex-2.6.4.tar.gz",
+            "https://github.com/westes/flex/releases/download/v2.6.4/flex-2.6.4.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-6HquAyvwfCb4WsDtMlCZjDdiHZX4vXSLMfFbM8Re6ZU=",
+          "submodules": false,
+          "url": "https://github.com/westes/flex/releases/download/v2.6.4/flex-2.6.4.tar.gz",
+          "urls": [
+            "https://github.com/westes/flex/releases/download/v2.6.4/flex-2.6.4.tar.gz"
+          ]
+        },
+        "version": "2.6.4"
+      },
+      "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv": {
+        "attr": "bison",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv",
+          "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv"
+        ],
+        "description": "Yacc-compatible parser generator",
+        "drvPath": "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv",
+        "homepage": "https://www.gnu.org/software/bison/",
+        "license": "GPL-3.0-or-later",
+        "name": "bison-3.8.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bison",
+        "source": {
+          "name": "bison-3.8.2.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-BsnhO99+sk1M62tZIFpPZ8LH5yExGWREMP6C+9FKCrs=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz",
+          "urls": [
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz"
+          ]
+        },
+        "version": "3.8.2"
+      },
+      "/nix/store/ppsibskky9nfadvk5bkn9yx00snn3928-bison-3.8.2.drv": {
+        "attr": "bison",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+          "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv"
+        ],
+        "description": "Yacc-compatible parser generator",
+        "drvPath": "/nix/store/ppsibskky9nfadvk5bkn9yx00snn3928-bison-3.8.2.drv",
+        "homepage": "https://www.gnu.org/software/bison/",
+        "license": "GPL-3.0-or-later",
+        "name": "bison-3.8.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bison",
+        "source": {
+          "name": "bison-3.8.2.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz",
+            "https://ftp.nluug.nl/pub/gnu/bison/bison-3.8.2.tar.gz",
+            "https://mirrors.kernel.org/gnu/bison/bison-3.8.2.tar.gz",
+            "https://mirror.ibcp.fr/pub/gnu/bison/bison-3.8.2.tar.gz",
+            "https://mirror.dogado.de/gnu/bison/bison-3.8.2.tar.gz",
+            "https://mirror.tochlab.net/pub/gnu/bison/bison-3.8.2.tar.gz",
+            "https://ftp.gnu.org/pub/gnu/bison/bison-3.8.2.tar.gz",
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-BsnhO99+sk1M62tZIFpPZ8LH5yExGWREMP6C+9FKCrs=",
+          "submodules": false,
+          "url": "mirror://gnu/bison/bison-3.8.2.tar.gz",
+          "urls": [
+            "mirror://gnu/bison/bison-3.8.2.tar.gz"
+          ]
+        },
+        "version": "3.8.2"
+      },
+      "/nix/store/qj3gnccal6ifq27wsg88fcsqp50d8d84-lzip-1.26.drv": {
+        "attr": "lzip",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Lossless data compressor based on the LZMA algorithm",
+        "drvPath": "/nix/store/qj3gnccal6ifq27wsg88fcsqp50d8d84-lzip-1.26.drv",
+        "homepage": "https://www.nongnu.org/lzip/lzip.html",
+        "license": "GPL-2.0-or-later",
+        "name": "lzip-1.26",
+        "outputs": [
+          "out",
+          "man",
+          "info"
+        ],
+        "pname": "lzip",
+        "source": {
+          "name": "lzip-1.26.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://download.savannah.gnu.org/releases/lzip/lzip-1.26.tar.gz",
+            "https://download.savannah.nongnu.org/releases/lzip/lzip-1.26.tar.gz",
+            "https://mirror.easyname.at/nongnu/lzip/lzip-1.26.tar.gz",
+            "https://savannah.c3sl.ufpr.br/lzip/lzip-1.26.tar.gz",
+            "https://mirror.csclub.uwaterloo.ca/nongnu/lzip/lzip-1.26.tar.gz",
+            "https://mirror.cedia.org.ec/nongnu/lzip/lzip-1.26.tar.gz",
+            "https://ftp.igh.cnrs.fr/pub/nongnu/lzip/lzip-1.26.tar.gz",
+            "https://mirror6.layerjet.com/nongnulzip/lzip-1.26.tar.gz",
+            "https://mirror.netcologne.de/savannah/lzip/lzip-1.26.tar.gz",
+            "https://ftp.cc.uoc.gr/mirrors/nongnu.org/lzip/lzip-1.26.tar.gz",
+            "https://nongnu.uib.no/lzip/lzip-1.26.tar.gz",
+            "https://ftp.acc.umu.se/mirror/gnu.org/savannah/lzip/lzip-1.26.tar.gz",
+            "http://mirror2.klaus-uwe.me/nongnu/lzip/lzip-1.26.tar.gz",
+            "http://mirrors.fe.up.pt/pub/nongnu/lzip/lzip-1.26.tar.gz",
+            "http://ftp.twaren.net/Unix/NonGNU/lzip/lzip-1.26.tar.gz",
+            "http://savannah-nongnu-org.ip-connect.vn.ua/lzip/lzip-1.26.tar.gz",
+            "http://www.mirrorservice.org/sites/download.savannah.gnu.org/releases/lzip/lzip-1.26.tar.gz",
+            "http://gnu.mirrors.pair.com/savannah/savannah/lzip/lzip-1.26.tar.gz",
+            "https://download.savannah.gnu.org/releases/lzip/lzip-1.26.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-ZBzzCWFSXL47NAzIg0NsiFTp9QMvRZ9ETeR4K2IeZXI=",
+          "submodules": false,
+          "url": "mirror://savannah/lzip/lzip-1.26.tar.gz",
+          "urls": [
+            "mirror://savannah/lzip/lzip-1.26.tar.gz"
+          ]
+        },
+        "version": "1.26"
+      },
+      "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv": {
+        "attr": "gnum4",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "GNU M4, a macro processor",
+        "drvPath": "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv",
+        "homepage": "https://www.gnu.org/software/m4/",
+        "license": "GPL-3.0-or-later",
+        "name": "gnum4-1.4.21",
+        "outputs": [
+          "out"
+        ],
+        "pname": "gnum4",
+        "source": {
+          "name": "m4-1.4.21.tar.bz2",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2"
+          ],
+          "rev": "",
+          "sha256": "sha256-3Eh+EdLwyeAVVbsa8mvk6umD7I8HJnRlBbQycYbrIfw=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2",
+          "urls": [
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2"
+          ]
+        },
+        "version": "1.4.21"
+      },
+      "/nix/store/z66wbyr91m300s6hjkaxqh1i3cm3wmlw-perl5.42.3-gettext-1.07.drv": {
+        "attr": "gettext",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+          "/nix/store/72qzgkgsg0jsvxdxb97kw99wmbn8wywq-gettext-1.0.drv"
+        ],
+        "description": "Perl extension for emulating gettext-related API",
+        "drvPath": "/nix/store/z66wbyr91m300s6hjkaxqh1i3cm3wmlw-perl5.42.3-gettext-1.07.drv",
+        "homepage": "https://metacpan.org/dist/gettext",
+        "license": "Artistic-1.0 OR GPL-1.0-or-later",
+        "name": "perl5.42.3-gettext-1.07",
+        "outputs": [
+          "out",
+          "devdoc"
+        ],
+        "pname": "gettext",
+        "source": {
+          "name": "gettext-1.07.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://cpan.metacpan.org/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz",
+            "https://cpan.perl.org/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz",
+            "https://mirrors.kernel.org/CPAN/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz",
+            "https://backpan.perl.org/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz",
+            "https://cpan.metacpan.org/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-kJ1HlUaX58BCGPlykVt4e9EkTXXjvQFiC8Fn1bvEnBU=",
+          "submodules": false,
+          "url": "mirror://cpan/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz",
+          "urls": [
+            "mirror://cpan/authors/id/P/PV/PVANDRY/gettext-1.07.tar.gz"
+          ]
+        },
+        "version": "1.07"
+      },
+      "/nix/store/z8vmyh9nigqg01z29n12q7x8r4983apv-ed-1.22.6.drv": {
+        "attr": "ed",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv",
+          "/nix/store/qj3gnccal6ifq27wsg88fcsqp50d8d84-lzip-1.26.drv"
+        ],
+        "description": "GNU implementation of the standard Unix editor",
+        "drvPath": "/nix/store/z8vmyh9nigqg01z29n12q7x8r4983apv-ed-1.22.6.drv",
+        "homepage": "https://www.gnu.org/software/ed/",
+        "license": "GPL-3.0-or-later",
+        "name": "ed-1.22.6",
+        "outputs": [
+          "out"
+        ],
+        "pname": "ed",
+        "source": {
+          "name": "ed-1.22.6.tar.lz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/ed/ed-1.22.6.tar.lz",
+            "https://ftp.nluug.nl/pub/gnu/ed/ed-1.22.6.tar.lz",
+            "https://mirrors.kernel.org/gnu/ed/ed-1.22.6.tar.lz",
+            "https://mirror.ibcp.fr/pub/gnu/ed/ed-1.22.6.tar.lz",
+            "https://mirror.dogado.de/gnu/ed/ed-1.22.6.tar.lz",
+            "https://mirror.tochlab.net/pub/gnu/ed/ed-1.22.6.tar.lz",
+            "https://ftp.gnu.org/pub/gnu/ed/ed-1.22.6.tar.lz",
+            "https://ftpmirror.gnu.org/ed/ed-1.22.6.tar.lz"
+          ],
+          "rev": "",
+          "sha256": "sha256-PzOyITUhnDnDxpX3txccJWfT4qF8eYwKkGBzIMuyaPI=",
+          "submodules": false,
+          "url": "mirror://gnu/ed/ed-1.22.6.tar.lz",
+          "urls": [
+            "mirror://gnu/ed/ed-1.22.6.tar.lz"
+          ]
+        },
+        "version": "1.22.6"
+      }
+    },
+    "description": "GNU software calculator",
+    "drvPath": "/nix/store/dxwfdnwksl89ji6jpkgdgdf221290npi-bc-1.08.2.drv",
+    "homepage": "https://www.gnu.org/software/bc/",
+    "license": "GPL-3.0-or-later",
+    "name": "bc-1.08.2",
+    "outputs": [
+      "out"
+    ],
+    "pname": "bc",
+    "source": {
+      "name": "bc-1.08.2.tar.lz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "resolvedUrls": [
+        "https://ftpmirror.gnu.org/bc/bc-1.08.2.tar.lz",
+        "https://ftp.nluug.nl/pub/gnu/bc/bc-1.08.2.tar.lz",
+        "https://mirrors.kernel.org/gnu/bc/bc-1.08.2.tar.lz",
+        "https://mirror.ibcp.fr/pub/gnu/bc/bc-1.08.2.tar.lz",
+        "https://mirror.dogado.de/gnu/bc/bc-1.08.2.tar.lz",
+        "https://mirror.tochlab.net/pub/gnu/bc/bc-1.08.2.tar.lz",
+        "https://ftp.gnu.org/pub/gnu/bc/bc-1.08.2.tar.lz",
+        "https://ftpmirror.gnu.org/bc/bc-1.08.2.tar.lz"
+      ],
+      "rev": "",
+      "sha256": "sha256-eeMeAiqEsx3YCYFQY9S46lkLQJY3pSxQ7J9Cwr8zJxE=",
+      "submodules": false,
+      "url": "mirror://gnu/bc/bc-1.08.2.tar.lz",
+      "urls": [
+        "mirror://gnu/bc/bc-1.08.2.tar.lz"
+      ]
+    },
+    "version": "1.08.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
