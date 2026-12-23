@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "adw-bluetooth",
   "error": "spidermonkey: invalid source hash: 'sha512-xWn08ey63sTCSrYK9sj/A/bBKS57JEbtynzG9Vdb2NmOPunvuYd+upi9sVNUpMQmBRX4xv2aqdGYsmci9grl9A=='",
+  "last_triage_error": "hermes failed (exit 1) or build validation failed",
   "metadata": {
     "attr": "adw-bluetooth",
     "buildSystem": "meson",
