@@ -1,0 +1,45 @@
+{
+  "attr": "alsa-plugins-wrapper",
+  "error": "ap64: missing version",
+  "metadata": {
+    "attr": "ap64",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/6i7c765cz4bxl2ss77c2apnjbrfy21pd-ap64.drv": {
+        "attr": "ap64",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/6i7c765cz4bxl2ss77c2apnjbrfy21pd-ap64.drv",
+        "homepage": "",
+        "license": "",
+        "name": "ap64",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/6i7c765cz4bxl2ss77c2apnjbrfy21pd-ap64.drv",
+    "homepage": "",
+    "license": "",
+    "name": "ap64",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

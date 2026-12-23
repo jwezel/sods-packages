@@ -1,0 +1,53 @@
+{
+  "attr": "antigravity-ide-fhs",
+  "error": "antigravity-ide: missing source metadata",
+  "metadata": {
+    "attr": "antigravity-ide",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/67c3yjy0390pjlz0bsx24rw2dqzzv81f-antigravity-ide-2.10.0.drv": {
+        "attr": "antigravity-ide",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Wrapped variant of antigravity-ide which launches in a FHS compatible environment, should allow for easy usage of extensions without nix-specific modifications",
+        "doCheck": false,
+        "drvPath": "/nix/store/67c3yjy0390pjlz0bsx24rw2dqzzv81f-antigravity-ide-2.10.0.drv",
+        "homepage": "https://antigravity.google/product/antigravity-ide",
+        "license": "",
+        "name": "antigravity-ide-2.10.0",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [
+          "x86_64-linux",
+          "aarch64-linux",
+          "aarch64-darwin"
+        ],
+        "pname": "antigravity-ide",
+        "source": null,
+        "version": "2.10.0"
+      }
+    },
+    "description": "Wrapped variant of antigravity-ide which launches in a FHS compatible environment, should allow for easy usage of extensions without nix-specific modifications",
+    "doCheck": false,
+    "drvPath": "/nix/store/67c3yjy0390pjlz0bsx24rw2dqzzv81f-antigravity-ide-2.10.0.drv",
+    "homepage": "https://antigravity.google/product/antigravity-ide",
+    "license": "",
+    "name": "antigravity-ide-2.10.0",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [
+      "x86_64-linux",
+      "aarch64-linux",
+      "aarch64-darwin"
+    ],
+    "pname": "antigravity-ide",
+    "source": null,
+    "version": "2.10.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

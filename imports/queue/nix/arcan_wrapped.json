@@ -1,0 +1,45 @@
+{
+  "attr": "arcan-wrapped",
+  "error": "arcan-wrapped: missing source metadata",
+  "metadata": {
+    "attr": "arcan-wrapped",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/rrgppk9rx7506d1n4vrmfincjrkfk141-arcan-wrapped-0.7.1.drv": {
+        "attr": "arcan-wrapped",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/rrgppk9rx7506d1n4vrmfincjrkfk141-arcan-wrapped-0.7.1.drv",
+        "homepage": "",
+        "license": "",
+        "name": "arcan-wrapped-0.7.1",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [],
+        "pname": "arcan-wrapped",
+        "source": null,
+        "version": "0.7.1"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/rrgppk9rx7506d1n4vrmfincjrkfk141-arcan-wrapped-0.7.1.drv",
+    "homepage": "",
+    "license": "",
+    "name": "arcan-wrapped-0.7.1",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [],
+    "pname": "arcan-wrapped",
+    "source": null,
+    "version": "0.7.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

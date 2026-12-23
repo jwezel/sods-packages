@@ -104,6 +104,7 @@ from sods_packages.imported.nix_BinaryObjectScanner import nix_BinaryObjectScann
 from sods_packages.imported.nix_Blake3 import nix_Blake3
 from sods_packages.imported.nix_BoCA import nix_BoCA
 from sods_packages.imported.nix_BoilR import nix_BoilR
+from sods_packages.imported.nix_Boogie import nix_Boogie
 from sods_packages.imported.nix_Business_ISBN import nix_Business_ISBN
 from sods_packages.imported.nix_Business_ISBN_Data import nix_Business_ISBN_Data
 from sods_packages.imported.nix_Business_ISMN import nix_Business_ISMN
@@ -122,6 +123,7 @@ from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
 from sods_packages.imported.nix_Class_Singleton import nix_Class_Singleton
 from sods_packages.imported.nix_Class_Tiny import nix_Class_Tiny
 from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_CocoR import nix_CocoR
 from sods_packages.imported.nix_CommandLineParser import nix_CommandLineParser
 from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
 from sods_packages.imported.nix_Compress_Raw_Lzma import nix_Compress_Raw_Lzma
@@ -237,11 +239,13 @@ from sods_packages.imported.nix_Microsoft_Bcl_Memory import nix_Microsoft_Bcl_Me
 from sods_packages.imported.nix_Microsoft_Build import nix_Microsoft_Build
 from sods_packages.imported.nix_Microsoft_Build_Framework import nix_Microsoft_Build_Framework
 from sods_packages.imported.nix_Microsoft_Build_Tasks_Git import nix_Microsoft_Build_Tasks_Git
+from sods_packages.imported.nix_Microsoft_CSharp import nix_Microsoft_CSharp
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers import nix_Microsoft_CodeAnalysis_Analyzers
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp import nix_Microsoft_CodeAnalysis_CSharp
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common import nix_Microsoft_CodeAnalysis_Common
 from sods_packages.imported.nix_Microsoft_CodeCoverage import nix_Microsoft_CodeCoverage
 from sods_packages.imported.nix_Microsoft_DiaSymReader import nix_Microsoft_DiaSymReader
+from sods_packages.imported.nix_Microsoft_DotNet_InternalAbstractions import nix_Microsoft_DotNet_InternalAbstractions
 from sods_packages.imported.nix_Microsoft_Extensions_ApiDescription_Server import nix_Microsoft_Extensions_ApiDescription_Server
 from sods_packages.imported.nix_Microsoft_Extensions_Configuration import nix_Microsoft_Extensions_Configuration
 from sods_packages.imported.nix_Microsoft_Extensions_Configuration_Abstractions import nix_Microsoft_Extensions_Configuration_Abstractions
@@ -280,6 +284,8 @@ from sods_packages.imported.nix_Microsoft_VisualStudio_Threading import nix_Micr
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Analyzers import nix_Microsoft_VisualStudio_Threading_Analyzers
 from sods_packages.imported.nix_Microsoft_VisualStudio_Validation import nix_Microsoft_VisualStudio_Validation
 from sods_packages.imported.nix_Microsoft_VisualStudioEng_MicroBuild_Core import nix_Microsoft_VisualStudioEng_MicroBuild_Core
+from sods_packages.imported.nix_Microsoft_Win32_Primitives import nix_Microsoft_Win32_Primitives
+from sods_packages.imported.nix_Microsoft_Win32_Registry import nix_Microsoft_Win32_Registry
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents import nix_Microsoft_Win32_SystemEvents
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Module_Build_Tiny import nix_Module_Build_Tiny
@@ -295,6 +301,8 @@ from sods_packages.imported.nix_NETStandard_Library import nix_NETStandard_Libra
 from sods_packages.imported.nix_NLog import nix_NLog
 from sods_packages.imported.nix_NLog_Extensions_Logging import nix_NLog_Extensions_Logging
 from sods_packages.imported.nix_NStack_Core import nix_NStack_Core
+from sods_packages.imported.nix_NUnit import nix_NUnit
+from sods_packages.imported.nix_NUnit3TestAdapter import nix_NUnit3TestAdapter
 from sods_packages.imported.nix_NVorbis import nix_NVorbis
 from sods_packages.imported.nix_Nerdbank_Streams import nix_Nerdbank_Streams
 from sods_packages.imported.nix_Net_HTTP import nix_Net_HTTP
@@ -391,6 +399,7 @@ from sods_packages.imported.nix_Spectre_Console import nix_Spectre_Console
 from sods_packages.imported.nix_StateVar import nix_StateVar
 from sods_packages.imported.nix_StaticSitesClient_stable import nix_StaticSitesClient_stable
 from sods_packages.imported.nix_StbImageWriteSharp import nix_StbImageWriteSharp
+from sods_packages.imported.nix_StyleCop_Analyzers import nix_StyleCop_Analyzers
 from sods_packages.imported.nix_Sub_Exporter_Progressive import nix_Sub_Exporter_Progressive
 from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
 from sods_packages.imported.nix_Sub_Info import nix_Sub_Info
@@ -402,44 +411,111 @@ from sods_packages.imported.nix_Swashbuckle_AspNetCore_Swagger import nix_Swashb
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerGen import nix_Swashbuckle_AspNetCore_SwaggerGen
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerUI import nix_Swashbuckle_AspNetCore_SwaggerUI
 from sods_packages.imported.nix_Syntax_Keyword_Try import nix_Syntax_Keyword_Try
+from sods_packages.imported.nix_System_AppContext import nix_System_AppContext
 from sods_packages.imported.nix_System_Buffers import nix_System_Buffers
+from sods_packages.imported.nix_System_Collections import nix_System_Collections
+from sods_packages.imported.nix_System_Collections_Concurrent import nix_System_Collections_Concurrent
 from sods_packages.imported.nix_System_Collections_Immutable import nix_System_Collections_Immutable
+from sods_packages.imported.nix_System_Collections_NonGeneric import nix_System_Collections_NonGeneric
+from sods_packages.imported.nix_System_Collections_Specialized import nix_System_Collections_Specialized
+from sods_packages.imported.nix_System_ComponentModel import nix_System_ComponentModel
 from sods_packages.imported.nix_System_ComponentModel_Annotations import nix_System_ComponentModel_Annotations
+from sods_packages.imported.nix_System_ComponentModel_EventBasedAsync import nix_System_ComponentModel_EventBasedAsync
+from sods_packages.imported.nix_System_ComponentModel_Primitives import nix_System_ComponentModel_Primitives
+from sods_packages.imported.nix_System_ComponentModel_TypeConverter import nix_System_ComponentModel_TypeConverter
 from sods_packages.imported.nix_System_Configuration_ConfigurationManager import nix_System_Configuration_ConfigurationManager
+from sods_packages.imported.nix_System_Console import nix_System_Console
+from sods_packages.imported.nix_System_Diagnostics_Debug import nix_System_Diagnostics_Debug
 from sods_packages.imported.nix_System_Diagnostics_DiagnosticSource import nix_System_Diagnostics_DiagnosticSource
 from sods_packages.imported.nix_System_Diagnostics_EventLog import nix_System_Diagnostics_EventLog
+from sods_packages.imported.nix_System_Diagnostics_Process import nix_System_Diagnostics_Process
+from sods_packages.imported.nix_System_Diagnostics_TextWriterTraceListener import nix_System_Diagnostics_TextWriterTraceListener
+from sods_packages.imported.nix_System_Diagnostics_Tools import nix_System_Diagnostics_Tools
+from sods_packages.imported.nix_System_Diagnostics_TraceSource import nix_System_Diagnostics_TraceSource
+from sods_packages.imported.nix_System_Diagnostics_Tracing import nix_System_Diagnostics_Tracing
 from sods_packages.imported.nix_System_Drawing_Common import nix_System_Drawing_Common
+from sods_packages.imported.nix_System_Dynamic_Runtime import nix_System_Dynamic_Runtime
 from sods_packages.imported.nix_System_Formats_Asn1 import nix_System_Formats_Asn1
+from sods_packages.imported.nix_System_Globalization import nix_System_Globalization
+from sods_packages.imported.nix_System_Globalization_Calendars import nix_System_Globalization_Calendars
+from sods_packages.imported.nix_System_Globalization_Extensions import nix_System_Globalization_Extensions
 from sods_packages.imported.nix_System_IO import nix_System_IO
+from sods_packages.imported.nix_System_IO_Compression import nix_System_IO_Compression
+from sods_packages.imported.nix_System_IO_Compression_ZipFile import nix_System_IO_Compression_ZipFile
+from sods_packages.imported.nix_System_IO_FileSystem import nix_System_IO_FileSystem
 from sods_packages.imported.nix_System_IO_FileSystem_AccessControl import nix_System_IO_FileSystem_AccessControl
 from sods_packages.imported.nix_System_IO_FileSystem_Primitives import nix_System_IO_FileSystem_Primitives
 from sods_packages.imported.nix_System_IO_Hashing import nix_System_IO_Hashing
 from sods_packages.imported.nix_System_IO_Pipelines import nix_System_IO_Pipelines
+from sods_packages.imported.nix_System_Linq import nix_System_Linq
+from sods_packages.imported.nix_System_Linq_Async import nix_System_Linq_Async
+from sods_packages.imported.nix_System_Linq_Expressions import nix_System_Linq_Expressions
 from sods_packages.imported.nix_System_Memory import nix_System_Memory
+from sods_packages.imported.nix_System_Net_Http import nix_System_Net_Http
+from sods_packages.imported.nix_System_Net_NameResolution import nix_System_Net_NameResolution
+from sods_packages.imported.nix_System_Net_Primitives import nix_System_Net_Primitives
+from sods_packages.imported.nix_System_Net_Sockets import nix_System_Net_Sockets
 from sods_packages.imported.nix_System_Numerics_Tensors import nix_System_Numerics_Tensors
 from sods_packages.imported.nix_System_Numerics_Vectors import nix_System_Numerics_Vectors
+from sods_packages.imported.nix_System_ObjectModel import nix_System_ObjectModel
+from sods_packages.imported.nix_System_Private_DataContractSerialization import nix_System_Private_DataContractSerialization
 from sods_packages.imported.nix_System_Private_Uri import nix_System_Private_Uri
 from sods_packages.imported.nix_System_Reactive import nix_System_Reactive
+from sods_packages.imported.nix_System_Reflection import nix_System_Reflection
 from sods_packages.imported.nix_System_Reflection_Emit import nix_System_Reflection_Emit
+from sods_packages.imported.nix_System_Reflection_Emit_ILGeneration import nix_System_Reflection_Emit_ILGeneration
+from sods_packages.imported.nix_System_Reflection_Emit_Lightweight import nix_System_Reflection_Emit_Lightweight
+from sods_packages.imported.nix_System_Reflection_Extensions import nix_System_Reflection_Extensions
 from sods_packages.imported.nix_System_Reflection_Metadata import nix_System_Reflection_Metadata
 from sods_packages.imported.nix_System_Reflection_MetadataLoadContext import nix_System_Reflection_MetadataLoadContext
+from sods_packages.imported.nix_System_Reflection_Primitives import nix_System_Reflection_Primitives
+from sods_packages.imported.nix_System_Reflection_TypeExtensions import nix_System_Reflection_TypeExtensions
+from sods_packages.imported.nix_System_Resources_ResourceManager import nix_System_Resources_ResourceManager
 from sods_packages.imported.nix_System_Runtime import nix_System_Runtime
+from sods_packages.imported.nix_System_Runtime_Caching import nix_System_Runtime_Caching
 from sods_packages.imported.nix_System_Runtime_CompilerServices_Unsafe import nix_System_Runtime_CompilerServices_Unsafe
+from sods_packages.imported.nix_System_Runtime_Extensions import nix_System_Runtime_Extensions
 from sods_packages.imported.nix_System_Runtime_Handles import nix_System_Runtime_Handles
+from sods_packages.imported.nix_System_Runtime_InteropServices import nix_System_Runtime_InteropServices
+from sods_packages.imported.nix_System_Runtime_InteropServices_RuntimeInformation import nix_System_Runtime_InteropServices_RuntimeInformation
+from sods_packages.imported.nix_System_Runtime_Loader import nix_System_Runtime_Loader
+from sods_packages.imported.nix_System_Runtime_Numerics import nix_System_Runtime_Numerics
+from sods_packages.imported.nix_System_Runtime_Serialization_Json import nix_System_Runtime_Serialization_Json
+from sods_packages.imported.nix_System_Runtime_Serialization_Primitives import nix_System_Runtime_Serialization_Primitives
 from sods_packages.imported.nix_System_Security_AccessControl import nix_System_Security_AccessControl
+from sods_packages.imported.nix_System_Security_Claims import nix_System_Security_Claims
+from sods_packages.imported.nix_System_Security_Cryptography_Algorithms import nix_System_Security_Cryptography_Algorithms
+from sods_packages.imported.nix_System_Security_Cryptography_Cng import nix_System_Security_Cryptography_Cng
+from sods_packages.imported.nix_System_Security_Cryptography_Csp import nix_System_Security_Cryptography_Csp
+from sods_packages.imported.nix_System_Security_Cryptography_Encoding import nix_System_Security_Cryptography_Encoding
+from sods_packages.imported.nix_System_Security_Cryptography_OpenSsl import nix_System_Security_Cryptography_OpenSsl
 from sods_packages.imported.nix_System_Security_Cryptography_Pkcs import nix_System_Security_Cryptography_Pkcs
+from sods_packages.imported.nix_System_Security_Cryptography_Primitives import nix_System_Security_Cryptography_Primitives
 from sods_packages.imported.nix_System_Security_Cryptography_ProtectedData import nix_System_Security_Cryptography_ProtectedData
+from sods_packages.imported.nix_System_Security_Cryptography_X509Certificates import nix_System_Security_Cryptography_X509Certificates
 from sods_packages.imported.nix_System_Security_Permissions import nix_System_Security_Permissions
+from sods_packages.imported.nix_System_Security_Principal import nix_System_Security_Principal
 from sods_packages.imported.nix_System_Security_Principal_Windows import nix_System_Security_Principal_Windows
 from sods_packages.imported.nix_System_Text_Encoding import nix_System_Text_Encoding
 from sods_packages.imported.nix_System_Text_Encoding_CodePages import nix_System_Text_Encoding_CodePages
 from sods_packages.imported.nix_System_Text_Encoding_Extensions import nix_System_Text_Encoding_Extensions
 from sods_packages.imported.nix_System_Text_Encodings_Web import nix_System_Text_Encodings_Web
 from sods_packages.imported.nix_System_Text_Json import nix_System_Text_Json
+from sods_packages.imported.nix_System_Text_RegularExpressions import nix_System_Text_RegularExpressions
+from sods_packages.imported.nix_System_Threading import nix_System_Threading
 from sods_packages.imported.nix_System_Threading_Tasks import nix_System_Threading_Tasks
 from sods_packages.imported.nix_System_Threading_Tasks_Extensions import nix_System_Threading_Tasks_Extensions
+from sods_packages.imported.nix_System_Threading_Thread import nix_System_Threading_Thread
+from sods_packages.imported.nix_System_Threading_ThreadPool import nix_System_Threading_ThreadPool
+from sods_packages.imported.nix_System_Threading_Timer import nix_System_Threading_Timer
 from sods_packages.imported.nix_System_ValueTuple import nix_System_ValueTuple
 from sods_packages.imported.nix_System_Windows_Extensions import nix_System_Windows_Extensions
+from sods_packages.imported.nix_System_Xml_ReaderWriter import nix_System_Xml_ReaderWriter
+from sods_packages.imported.nix_System_Xml_XDocument import nix_System_Xml_XDocument
+from sods_packages.imported.nix_System_Xml_XPath import nix_System_Xml_XPath
+from sods_packages.imported.nix_System_Xml_XPath_XmlDocument import nix_System_Xml_XPath_XmlDocument
+from sods_packages.imported.nix_System_Xml_XmlDocument import nix_System_Xml_XmlDocument
+from sods_packages.imported.nix_System_Xml_XmlSerializer import nix_System_Xml_XmlSerializer
 from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
 from sods_packages.imported.nix_Term_Table import nix_Term_Table
 from sods_packages.imported.nix_Terminal_Gui import nix_Terminal_Gui
@@ -759,6 +835,7 @@ from sods_packages.imported.nix_aisleriot import nix_aisleriot
 from sods_packages.imported.nix_aitrack import nix_aitrack
 from sods_packages.imported.nix_aixlog import nix_aixlog
 from sods_packages.imported.nix_aj_snapshot import nix_aj_snapshot
+from sods_packages.imported.nix_aja_desktop_software import nix_aja_desktop_software
 from sods_packages.imported.nix_akira import nix_akira
 from sods_packages.imported.nix_akkadian import nix_akkadian
 from sods_packages.imported.nix_akkoma import nix_akkoma
@@ -949,6 +1026,8 @@ from sods_packages.imported.nix_android_file_transfer import nix_android_file_tr
 from sods_packages.imported.nix_android_image_kitchen import nix_android_image_kitchen
 from sods_packages.imported.nix_android_mic import nix_android_mic
 from sods_packages.imported.nix_android_ota_payload_extractor import nix_android_ota_payload_extractor
+from sods_packages.imported.nix_android_studio import nix_android_studio
+from sods_packages.imported.nix_android_studio_for_platform import nix_android_studio_for_platform
 from sods_packages.imported.nix_android_studio_tools import nix_android_studio_tools
 from sods_packages.imported.nix_android_tools import nix_android_tools
 from sods_packages.imported.nix_android_tv_remote import nix_android_tv_remote
@@ -1174,6 +1253,7 @@ from sods_packages.imported.nix_arcan import nix_arcan
 from sods_packages.imported.nix_arcanechat_tui import nix_arcanechat_tui
 from sods_packages.imported.nix_arcanist import nix_arcanist
 from sods_packages.imported.nix_arcdps_log_manager import nix_arcdps_log_manager
+from sods_packages.imported.nix_arch_install_scripts import nix_arch_install_scripts
 from sods_packages.imported.nix_archimede import nix_archimede
 from sods_packages.imported.nix_archimedes import nix_archimedes
 from sods_packages.imported.nix_archipelago import nix_archipelago
@@ -2099,7 +2179,25 @@ from sods_packages.imported.nix_bofhound import nix_bofhound
 from sods_packages.imported.nix_bogofilter_db import nix_bogofilter_db
 from sods_packages.imported.nix_bogofilter_sqlite import nix_bogofilter_sqlite
 from sods_packages.imported.nix_boinc import nix_boinc
+from sods_packages.imported.nix_boinctui import nix_boinctui
+from sods_packages.imported.nix_bolliedelayxt_lv2 import nix_bolliedelayxt_lv2
+from sods_packages.imported.nix_bolt import nix_bolt
+from sods_packages.imported.nix_bolt_launcher import nix_bolt_launcher
+from sods_packages.imported.nix_boltbrowser import nix_boltbrowser
+from sods_packages.imported.nix_bom import nix_bom
+from sods_packages.imported.nix_bombadillo import nix_bombadillo
+from sods_packages.imported.nix_bombardier import nix_bombardier
+from sods_packages.imported.nix_bomber_go import nix_bomber_go
+from sods_packages.imported.nix_bombsquad import nix_bombsquad
+from sods_packages.imported.nix_bomly import nix_bomly
+from sods_packages.imported.nix_bomutils import nix_bomutils
+from sods_packages.imported.nix_bonk import nix_bonk
 from sods_packages.imported.nix_bonmin import nix_bonmin
+from sods_packages.imported.nix_bonnie import nix_bonnie
+from sods_packages.imported.nix_bonnmotion import nix_bonnmotion
+from sods_packages.imported.nix_bonsai import nix_bonsai
+from sods_packages.imported.nix_bonzomatic import nix_bonzomatic
+from sods_packages.imported.nix_boofuzz import nix_boofuzz
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_boost_build import nix_boost_build
 from sods_packages.imported.nix_botan import nix_botan
@@ -2558,6 +2656,8 @@ from sods_packages.imported.nix_hackage_security import nix_hackage_security
 from sods_packages.imported.nix_half import nix_half
 from sods_packages.imported.nix_happy import nix_happy
 from sods_packages.imported.nix_happy_lib import nix_happy_lib
+from sods_packages.imported.nix_hare_ev import nix_hare_ev
+from sods_packages.imported.nix_hare_json import nix_hare_json
 from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
 from sods_packages.imported.nix_harfbuzz_icu import nix_harfbuzz_icu
 from sods_packages.imported.nix_harvid import nix_harvid
@@ -3593,10 +3693,47 @@ from sods_packages.imported.nix_rtmpdump import nix_rtmpdump
 from sods_packages.imported.nix_rubberband import nix_rubberband
 from sods_packages.imported.nix_rubicon_x import nix_rubicon_x
 from sods_packages.imported.nix_ruby import nix_ruby
+from sods_packages.imported.nix_runtime_any_System_Collections import nix_runtime_any_System_Collections
+from sods_packages.imported.nix_runtime_any_System_Diagnostics_Tools import nix_runtime_any_System_Diagnostics_Tools
+from sods_packages.imported.nix_runtime_any_System_Diagnostics_Tracing import nix_runtime_any_System_Diagnostics_Tracing
+from sods_packages.imported.nix_runtime_any_System_Globalization import nix_runtime_any_System_Globalization
+from sods_packages.imported.nix_runtime_any_System_Globalization_Calendars import nix_runtime_any_System_Globalization_Calendars
+from sods_packages.imported.nix_runtime_any_System_IO import nix_runtime_any_System_IO
+from sods_packages.imported.nix_runtime_any_System_Reflection import nix_runtime_any_System_Reflection
+from sods_packages.imported.nix_runtime_any_System_Reflection_Extensions import nix_runtime_any_System_Reflection_Extensions
+from sods_packages.imported.nix_runtime_any_System_Reflection_Primitives import nix_runtime_any_System_Reflection_Primitives
+from sods_packages.imported.nix_runtime_any_System_Resources_ResourceManager import nix_runtime_any_System_Resources_ResourceManager
 from sods_packages.imported.nix_runtime_any_System_Runtime import nix_runtime_any_System_Runtime
+from sods_packages.imported.nix_runtime_any_System_Runtime_Handles import nix_runtime_any_System_Runtime_Handles
+from sods_packages.imported.nix_runtime_any_System_Runtime_InteropServices import nix_runtime_any_System_Runtime_InteropServices
+from sods_packages.imported.nix_runtime_any_System_Text_Encoding import nix_runtime_any_System_Text_Encoding
+from sods_packages.imported.nix_runtime_any_System_Text_Encoding_Extensions import nix_runtime_any_System_Text_Encoding_Extensions
+from sods_packages.imported.nix_runtime_any_System_Threading_Tasks import nix_runtime_any_System_Threading_Tasks
+from sods_packages.imported.nix_runtime_any_System_Threading_Timer import nix_runtime_any_System_Threading_Timer
+from sods_packages.imported.nix_runtime_debian_8_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_debian_8_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_fedora_23_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_fedora_23_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_fedora_24_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_fedora_24_x64_runtime_native_System_Security_Cryptography_OpenSsl
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler import nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler
 from sods_packages.imported.nix_runtime_native_System import nix_runtime_native_System
+from sods_packages.imported.nix_runtime_native_System_IO_Compression import nix_runtime_native_System_IO_Compression
+from sods_packages.imported.nix_runtime_native_System_Net_Http import nix_runtime_native_System_Net_Http
+from sods_packages.imported.nix_runtime_native_System_Security_Cryptography import nix_runtime_native_System_Security_Cryptography
+from sods_packages.imported.nix_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_opensuse_13_2_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_opensuse_13_2_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_rhel_7_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_rhel_7_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_ubuntu_14_04_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_ubuntu_14_04_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_ubuntu_16_04_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_ubuntu_16_04_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_ubuntu_16_10_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_ubuntu_16_10_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_unix_Microsoft_Win32_Primitives import nix_runtime_unix_Microsoft_Win32_Primitives
+from sods_packages.imported.nix_runtime_unix_System_Console import nix_runtime_unix_System_Console
+from sods_packages.imported.nix_runtime_unix_System_Diagnostics_Debug import nix_runtime_unix_System_Diagnostics_Debug
+from sods_packages.imported.nix_runtime_unix_System_IO_FileSystem import nix_runtime_unix_System_IO_FileSystem
+from sods_packages.imported.nix_runtime_unix_System_Net_Primitives import nix_runtime_unix_System_Net_Primitives
+from sods_packages.imported.nix_runtime_unix_System_Net_Sockets import nix_runtime_unix_System_Net_Sockets
 from sods_packages.imported.nix_runtime_unix_System_Private_Uri import nix_runtime_unix_System_Private_Uri
+from sods_packages.imported.nix_runtime_unix_System_Runtime_Extensions import nix_runtime_unix_System_Runtime_Extensions
 from sods_packages.imported.nix_rust_cbindgen import nix_rust_cbindgen
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
@@ -3943,6 +4080,7 @@ from sods_packages.imported.nix_xdg import nix_xdg
 from sods_packages.imported.nix_xerces_c import nix_xerces_c
 from sods_packages.imported.nix_xevd import nix_xevd
 from sods_packages.imported.nix_xeve import nix_xeve
+from sods_packages.imported.nix_xinput import nix_xinput
 from sods_packages.imported.nix_xjadeo import nix_xjadeo
 from sods_packages.imported.nix_xkbcomp import nix_xkbcomp
 from sods_packages.imported.nix_xkbutils import nix_xkbutils
@@ -4099,6 +4237,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Blake3', nix_Blake3),
   ('BoCA', nix_BoCA),
   ('BoilR', nix_BoilR),
+  ('Boogie', nix_Boogie),
   ('Business-ISBN', nix_Business_ISBN),
   ('Business-ISBN-Data', nix_Business_ISBN_Data),
   ('Business-ISMN', nix_Business_ISMN),
@@ -4117,6 +4256,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Class-Singleton', nix_Class_Singleton),
   ('Class-Tiny', nix_Class_Tiny),
   ('Clone', nix_Clone),
+  ('CocoR', nix_CocoR),
   ('CommandLineParser', nix_CommandLineParser),
   ('Compress-Raw-Bzip2', nix_Compress_Raw_Bzip2),
   ('Compress-Raw-Lzma', nix_Compress_Raw_Lzma),
@@ -4232,11 +4372,13 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Build', nix_Microsoft_Build),
   ('Microsoft.Build.Framework', nix_Microsoft_Build_Framework),
   ('Microsoft.Build.Tasks.Git', nix_Microsoft_Build_Tasks_Git),
+  ('Microsoft.CSharp', nix_Microsoft_CSharp),
   ('Microsoft.CodeAnalysis.Analyzers', nix_Microsoft_CodeAnalysis_Analyzers),
   ('Microsoft.CodeAnalysis.CSharp', nix_Microsoft_CodeAnalysis_CSharp),
   ('Microsoft.CodeAnalysis.Common', nix_Microsoft_CodeAnalysis_Common),
   ('Microsoft.CodeCoverage', nix_Microsoft_CodeCoverage),
   ('Microsoft.DiaSymReader', nix_Microsoft_DiaSymReader),
+  ('Microsoft.DotNet.InternalAbstractions', nix_Microsoft_DotNet_InternalAbstractions),
   ('Microsoft.Extensions.ApiDescription.Server', nix_Microsoft_Extensions_ApiDescription_Server),
   ('Microsoft.Extensions.Configuration', nix_Microsoft_Extensions_Configuration),
   ('Microsoft.Extensions.Configuration.Abstractions', nix_Microsoft_Extensions_Configuration_Abstractions),
@@ -4275,6 +4417,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.VisualStudio.Threading.Analyzers', nix_Microsoft_VisualStudio_Threading_Analyzers),
   ('Microsoft.VisualStudio.Validation', nix_Microsoft_VisualStudio_Validation),
   ('Microsoft.VisualStudioEng.MicroBuild.Core', nix_Microsoft_VisualStudioEng_MicroBuild_Core),
+  ('Microsoft.Win32.Primitives', nix_Microsoft_Win32_Primitives),
+  ('Microsoft.Win32.Registry', nix_Microsoft_Win32_Registry),
   ('Microsoft.Win32.SystemEvents', nix_Microsoft_Win32_SystemEvents),
   ('Module-Build', nix_Module_Build),
   ('Module-Build-Tiny', nix_Module_Build_Tiny),
@@ -4290,6 +4434,8 @@ PACKAGES: Map[str, Package] = Map([
   ('NLog', nix_NLog),
   ('NLog.Extensions.Logging', nix_NLog_Extensions_Logging),
   ('NStack.Core', nix_NStack_Core),
+  ('NUnit', nix_NUnit),
+  ('NUnit3TestAdapter', nix_NUnit3TestAdapter),
   ('NVorbis', nix_NVorbis),
   ('Nerdbank.Streams', nix_Nerdbank_Streams),
   ('Net-HTTP', nix_Net_HTTP),
@@ -4386,6 +4532,7 @@ PACKAGES: Map[str, Package] = Map([
   ('StateVar', nix_StateVar),
   ('StaticSitesClient-stable', nix_StaticSitesClient_stable),
   ('StbImageWriteSharp', nix_StbImageWriteSharp),
+  ('StyleCop.Analyzers', nix_StyleCop_Analyzers),
   ('Sub-Exporter-Progressive', nix_Sub_Exporter_Progressive),
   ('Sub-Identify', nix_Sub_Identify),
   ('Sub-Info', nix_Sub_Info),
@@ -4397,44 +4544,111 @@ PACKAGES: Map[str, Package] = Map([
   ('Swashbuckle.AspNetCore.SwaggerGen', nix_Swashbuckle_AspNetCore_SwaggerGen),
   ('Swashbuckle.AspNetCore.SwaggerUI', nix_Swashbuckle_AspNetCore_SwaggerUI),
   ('Syntax-Keyword-Try', nix_Syntax_Keyword_Try),
+  ('System.AppContext', nix_System_AppContext),
   ('System.Buffers', nix_System_Buffers),
+  ('System.Collections', nix_System_Collections),
+  ('System.Collections.Concurrent', nix_System_Collections_Concurrent),
   ('System.Collections.Immutable', nix_System_Collections_Immutable),
+  ('System.Collections.NonGeneric', nix_System_Collections_NonGeneric),
+  ('System.Collections.Specialized', nix_System_Collections_Specialized),
+  ('System.ComponentModel', nix_System_ComponentModel),
   ('System.ComponentModel.Annotations', nix_System_ComponentModel_Annotations),
+  ('System.ComponentModel.EventBasedAsync', nix_System_ComponentModel_EventBasedAsync),
+  ('System.ComponentModel.Primitives', nix_System_ComponentModel_Primitives),
+  ('System.ComponentModel.TypeConverter', nix_System_ComponentModel_TypeConverter),
   ('System.Configuration.ConfigurationManager', nix_System_Configuration_ConfigurationManager),
+  ('System.Console', nix_System_Console),
+  ('System.Diagnostics.Debug', nix_System_Diagnostics_Debug),
   ('System.Diagnostics.DiagnosticSource', nix_System_Diagnostics_DiagnosticSource),
   ('System.Diagnostics.EventLog', nix_System_Diagnostics_EventLog),
+  ('System.Diagnostics.Process', nix_System_Diagnostics_Process),
+  ('System.Diagnostics.TextWriterTraceListener', nix_System_Diagnostics_TextWriterTraceListener),
+  ('System.Diagnostics.Tools', nix_System_Diagnostics_Tools),
+  ('System.Diagnostics.TraceSource', nix_System_Diagnostics_TraceSource),
+  ('System.Diagnostics.Tracing', nix_System_Diagnostics_Tracing),
   ('System.Drawing.Common', nix_System_Drawing_Common),
+  ('System.Dynamic.Runtime', nix_System_Dynamic_Runtime),
   ('System.Formats.Asn1', nix_System_Formats_Asn1),
+  ('System.Globalization', nix_System_Globalization),
+  ('System.Globalization.Calendars', nix_System_Globalization_Calendars),
+  ('System.Globalization.Extensions', nix_System_Globalization_Extensions),
   ('System.IO', nix_System_IO),
+  ('System.IO.Compression', nix_System_IO_Compression),
+  ('System.IO.Compression.ZipFile', nix_System_IO_Compression_ZipFile),
+  ('System.IO.FileSystem', nix_System_IO_FileSystem),
   ('System.IO.FileSystem.AccessControl', nix_System_IO_FileSystem_AccessControl),
   ('System.IO.FileSystem.Primitives', nix_System_IO_FileSystem_Primitives),
   ('System.IO.Hashing', nix_System_IO_Hashing),
   ('System.IO.Pipelines', nix_System_IO_Pipelines),
+  ('System.Linq', nix_System_Linq),
+  ('System.Linq.Async', nix_System_Linq_Async),
+  ('System.Linq.Expressions', nix_System_Linq_Expressions),
   ('System.Memory', nix_System_Memory),
+  ('System.Net.Http', nix_System_Net_Http),
+  ('System.Net.NameResolution', nix_System_Net_NameResolution),
+  ('System.Net.Primitives', nix_System_Net_Primitives),
+  ('System.Net.Sockets', nix_System_Net_Sockets),
   ('System.Numerics.Tensors', nix_System_Numerics_Tensors),
   ('System.Numerics.Vectors', nix_System_Numerics_Vectors),
+  ('System.ObjectModel', nix_System_ObjectModel),
+  ('System.Private.DataContractSerialization', nix_System_Private_DataContractSerialization),
   ('System.Private.Uri', nix_System_Private_Uri),
   ('System.Reactive', nix_System_Reactive),
+  ('System.Reflection', nix_System_Reflection),
   ('System.Reflection.Emit', nix_System_Reflection_Emit),
+  ('System.Reflection.Emit.ILGeneration', nix_System_Reflection_Emit_ILGeneration),
+  ('System.Reflection.Emit.Lightweight', nix_System_Reflection_Emit_Lightweight),
+  ('System.Reflection.Extensions', nix_System_Reflection_Extensions),
   ('System.Reflection.Metadata', nix_System_Reflection_Metadata),
   ('System.Reflection.MetadataLoadContext', nix_System_Reflection_MetadataLoadContext),
+  ('System.Reflection.Primitives', nix_System_Reflection_Primitives),
+  ('System.Reflection.TypeExtensions', nix_System_Reflection_TypeExtensions),
+  ('System.Resources.ResourceManager', nix_System_Resources_ResourceManager),
   ('System.Runtime', nix_System_Runtime),
+  ('System.Runtime.Caching', nix_System_Runtime_Caching),
   ('System.Runtime.CompilerServices.Unsafe', nix_System_Runtime_CompilerServices_Unsafe),
+  ('System.Runtime.Extensions', nix_System_Runtime_Extensions),
   ('System.Runtime.Handles', nix_System_Runtime_Handles),
+  ('System.Runtime.InteropServices', nix_System_Runtime_InteropServices),
+  ('System.Runtime.InteropServices.RuntimeInformation', nix_System_Runtime_InteropServices_RuntimeInformation),
+  ('System.Runtime.Loader', nix_System_Runtime_Loader),
+  ('System.Runtime.Numerics', nix_System_Runtime_Numerics),
+  ('System.Runtime.Serialization.Json', nix_System_Runtime_Serialization_Json),
+  ('System.Runtime.Serialization.Primitives', nix_System_Runtime_Serialization_Primitives),
   ('System.Security.AccessControl', nix_System_Security_AccessControl),
+  ('System.Security.Claims', nix_System_Security_Claims),
+  ('System.Security.Cryptography.Algorithms', nix_System_Security_Cryptography_Algorithms),
+  ('System.Security.Cryptography.Cng', nix_System_Security_Cryptography_Cng),
+  ('System.Security.Cryptography.Csp', nix_System_Security_Cryptography_Csp),
+  ('System.Security.Cryptography.Encoding', nix_System_Security_Cryptography_Encoding),
+  ('System.Security.Cryptography.OpenSsl', nix_System_Security_Cryptography_OpenSsl),
   ('System.Security.Cryptography.Pkcs', nix_System_Security_Cryptography_Pkcs),
+  ('System.Security.Cryptography.Primitives', nix_System_Security_Cryptography_Primitives),
   ('System.Security.Cryptography.ProtectedData', nix_System_Security_Cryptography_ProtectedData),
+  ('System.Security.Cryptography.X509Certificates', nix_System_Security_Cryptography_X509Certificates),
   ('System.Security.Permissions', nix_System_Security_Permissions),
+  ('System.Security.Principal', nix_System_Security_Principal),
   ('System.Security.Principal.Windows', nix_System_Security_Principal_Windows),
   ('System.Text.Encoding', nix_System_Text_Encoding),
   ('System.Text.Encoding.CodePages', nix_System_Text_Encoding_CodePages),
   ('System.Text.Encoding.Extensions', nix_System_Text_Encoding_Extensions),
   ('System.Text.Encodings.Web', nix_System_Text_Encodings_Web),
   ('System.Text.Json', nix_System_Text_Json),
+  ('System.Text.RegularExpressions', nix_System_Text_RegularExpressions),
+  ('System.Threading', nix_System_Threading),
   ('System.Threading.Tasks', nix_System_Threading_Tasks),
   ('System.Threading.Tasks.Extensions', nix_System_Threading_Tasks_Extensions),
+  ('System.Threading.Thread', nix_System_Threading_Thread),
+  ('System.Threading.ThreadPool', nix_System_Threading_ThreadPool),
+  ('System.Threading.Timer', nix_System_Threading_Timer),
   ('System.ValueTuple', nix_System_ValueTuple),
   ('System.Windows.Extensions', nix_System_Windows_Extensions),
+  ('System.Xml.ReaderWriter', nix_System_Xml_ReaderWriter),
+  ('System.Xml.XDocument', nix_System_Xml_XDocument),
+  ('System.Xml.XPath', nix_System_Xml_XPath),
+  ('System.Xml.XPath.XmlDocument', nix_System_Xml_XPath_XmlDocument),
+  ('System.Xml.XmlDocument', nix_System_Xml_XmlDocument),
+  ('System.Xml.XmlSerializer', nix_System_Xml_XmlSerializer),
   ('Task-Weaken', nix_Task_Weaken),
   ('Term-Table', nix_Term_Table),
   ('Terminal.Gui', nix_Terminal_Gui),
@@ -4754,6 +4968,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aitrack', nix_aitrack),
   ('aixlog', nix_aixlog),
   ('aj-snapshot', nix_aj_snapshot),
+  ('aja-desktop-software', nix_aja_desktop_software),
   ('akira', nix_akira),
   ('akkadian', nix_akkadian),
   ('akkoma', nix_akkoma),
@@ -4944,6 +5159,8 @@ PACKAGES: Map[str, Package] = Map([
   ('android-image-kitchen', nix_android_image_kitchen),
   ('android-mic', nix_android_mic),
   ('android-ota-payload-extractor', nix_android_ota_payload_extractor),
+  ('android-studio', nix_android_studio),
+  ('android-studio-for-platform', nix_android_studio_for_platform),
   ('android-studio-tools', nix_android_studio_tools),
   ('android-tools', nix_android_tools),
   ('android-tv-remote', nix_android_tv_remote),
@@ -5169,6 +5386,7 @@ PACKAGES: Map[str, Package] = Map([
   ('arcanechat-tui', nix_arcanechat_tui),
   ('arcanist', nix_arcanist),
   ('arcdps-log-manager', nix_arcdps_log_manager),
+  ('arch-install-scripts', nix_arch_install_scripts),
   ('archimede', nix_archimede),
   ('archimedes', nix_archimedes),
   ('archipelago', nix_archipelago),
@@ -6094,7 +6312,25 @@ PACKAGES: Map[str, Package] = Map([
   ('bogofilter-db', nix_bogofilter_db),
   ('bogofilter-sqlite', nix_bogofilter_sqlite),
   ('boinc', nix_boinc),
+  ('boinctui', nix_boinctui),
+  ('bolliedelayxt.lv2', nix_bolliedelayxt_lv2),
+  ('bolt', nix_bolt),
+  ('bolt-launcher', nix_bolt_launcher),
+  ('boltbrowser', nix_boltbrowser),
+  ('bom', nix_bom),
+  ('bombadillo', nix_bombadillo),
+  ('bombardier', nix_bombardier),
+  ('bomber-go', nix_bomber_go),
+  ('bombsquad', nix_bombsquad),
+  ('bomly', nix_bomly),
+  ('bomutils', nix_bomutils),
+  ('bonk', nix_bonk),
   ('bonmin', nix_bonmin),
+  ('bonnie++', nix_bonnie),
+  ('bonnmotion', nix_bonnmotion),
+  ('bonsai', nix_bonsai),
+  ('bonzomatic', nix_bonzomatic),
+  ('boofuzz', nix_boofuzz),
   ('boost', nix_boost),
   ('boost-build', nix_boost_build),
   ('botan', nix_botan),
@@ -6553,6 +6789,8 @@ PACKAGES: Map[str, Package] = Map([
   ('half', nix_half),
   ('happy', nix_happy),
   ('happy-lib', nix_happy_lib),
+  ('hare-ev', nix_hare_ev),
+  ('hare-json', nix_hare_json),
   ('harfbuzz', nix_harfbuzz),
   ('harfbuzz-icu', nix_harfbuzz_icu),
   ('harvid', nix_harvid),
@@ -7588,10 +7826,47 @@ PACKAGES: Map[str, Package] = Map([
   ('rubberband', nix_rubberband),
   ('rubicon-x', nix_rubicon_x),
   ('ruby', nix_ruby),
+  ('runtime.any.System.Collections', nix_runtime_any_System_Collections),
+  ('runtime.any.System.Diagnostics.Tools', nix_runtime_any_System_Diagnostics_Tools),
+  ('runtime.any.System.Diagnostics.Tracing', nix_runtime_any_System_Diagnostics_Tracing),
+  ('runtime.any.System.Globalization', nix_runtime_any_System_Globalization),
+  ('runtime.any.System.Globalization.Calendars', nix_runtime_any_System_Globalization_Calendars),
+  ('runtime.any.System.IO', nix_runtime_any_System_IO),
+  ('runtime.any.System.Reflection', nix_runtime_any_System_Reflection),
+  ('runtime.any.System.Reflection.Extensions', nix_runtime_any_System_Reflection_Extensions),
+  ('runtime.any.System.Reflection.Primitives', nix_runtime_any_System_Reflection_Primitives),
+  ('runtime.any.System.Resources.ResourceManager', nix_runtime_any_System_Resources_ResourceManager),
   ('runtime.any.System.Runtime', nix_runtime_any_System_Runtime),
+  ('runtime.any.System.Runtime.Handles', nix_runtime_any_System_Runtime_Handles),
+  ('runtime.any.System.Runtime.InteropServices', nix_runtime_any_System_Runtime_InteropServices),
+  ('runtime.any.System.Text.Encoding', nix_runtime_any_System_Text_Encoding),
+  ('runtime.any.System.Text.Encoding.Extensions', nix_runtime_any_System_Text_Encoding_Extensions),
+  ('runtime.any.System.Threading.Tasks', nix_runtime_any_System_Threading_Tasks),
+  ('runtime.any.System.Threading.Timer', nix_runtime_any_System_Threading_Timer),
+  ('runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_debian_8_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_fedora_23_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_fedora_24_x64_runtime_native_System_Security_Cryptography_OpenSsl),
   ('runtime.linux-x64.Microsoft.DotNet.ILCompiler', nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler),
   ('runtime.native.System', nix_runtime_native_System),
+  ('runtime.native.System.IO.Compression', nix_runtime_native_System_IO_Compression),
+  ('runtime.native.System.Net.Http', nix_runtime_native_System_Net_Http),
+  ('runtime.native.System.Security.Cryptography', nix_runtime_native_System_Security_Cryptography),
+  ('runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_opensuse_13_2_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_rhel_7_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_ubuntu_14_04_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_ubuntu_16_04_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_ubuntu_16_10_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.unix.Microsoft.Win32.Primitives', nix_runtime_unix_Microsoft_Win32_Primitives),
+  ('runtime.unix.System.Console', nix_runtime_unix_System_Console),
+  ('runtime.unix.System.Diagnostics.Debug', nix_runtime_unix_System_Diagnostics_Debug),
+  ('runtime.unix.System.IO.FileSystem', nix_runtime_unix_System_IO_FileSystem),
+  ('runtime.unix.System.Net.Primitives', nix_runtime_unix_System_Net_Primitives),
+  ('runtime.unix.System.Net.Sockets', nix_runtime_unix_System_Net_Sockets),
   ('runtime.unix.System.Private.Uri', nix_runtime_unix_System_Private_Uri),
+  ('runtime.unix.System.Runtime.Extensions', nix_runtime_unix_System_Runtime_Extensions),
   ('rust-cbindgen', nix_rust_cbindgen),
   ('rustc', nix_rustc),
   ('rustc-bootstrap', nix_rustc_bootstrap),
@@ -7938,6 +8213,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xerces-c', nix_xerces_c),
   ('xevd', nix_xevd),
   ('xeve', nix_xeve),
+  ('xinput', nix_xinput),
   ('xjadeo', nix_xjadeo),
   ('xkbcomp', nix_xkbcomp),
   ('xkbutils', nix_xkbutils),

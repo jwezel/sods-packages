@@ -1,0 +1,45 @@
+{
+  "attr": "arcan-all-wrapped",
+  "error": "arcan-all-wrapped: missing source metadata",
+  "metadata": {
+    "attr": "arcan-all-wrapped",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/5ficds8s43pvyk8r1pdvzrvbpnfiy25x-arcan-all-wrapped-0.7.1.drv": {
+        "attr": "arcan-all-wrapped",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/5ficds8s43pvyk8r1pdvzrvbpnfiy25x-arcan-all-wrapped-0.7.1.drv",
+        "homepage": "",
+        "license": "",
+        "name": "arcan-all-wrapped-0.7.1",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [],
+        "pname": "arcan-all-wrapped",
+        "source": null,
+        "version": "0.7.1"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/5ficds8s43pvyk8r1pdvzrvbpnfiy25x-arcan-all-wrapped-0.7.1.drv",
+    "homepage": "",
+    "license": "",
+    "name": "arcan-all-wrapped-0.7.1",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [],
+    "pname": "arcan-all-wrapped",
+    "source": null,
+    "version": "0.7.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
