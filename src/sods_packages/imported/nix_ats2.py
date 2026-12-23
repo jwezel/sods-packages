@@ -13,9 +13,10 @@ nix_ats2 = package(
     name='ATS2-Postiats-gmp-0.4.2.tgz',
     sha256='00zhfv78vmil3a8qcxrrczw9hmdxk2farhjar8h1cg13ba606s2i',
     url='https://downloads.sourceforge.net/ats2-lang/ATS2-Postiats-gmp-0.4.2.tgz',
-    urls=('https://prdownloads.sourceforge.net/ats2-lang/ATS2-Postiats-gmp-0.4.2.tgz',),
+    urls=('https://prdownloads.sourceforge.net/ats2-lang/ATS2-Postiats-gmp-0.4.2.tgz', 'https://netcologne.dl.sourceforge.net/sourceforge/ats2-lang/ATS2-Postiats-gmp-0.4.2.tgz', 'https://versaweb.dl.sourceforge.net/sourceforge/ats2-lang/ATS2-Postiats-gmp-0.4.2.tgz', 'https://freefr.dl.sourceforge.net/sourceforge/ats2-lang/ATS2-Postiats-gmp-0.4.2.tgz', 'https://osdn.dl.sourceforge.net/sourceforge/ats2-lang/ATS2-Postiats-gmp-0.4.2.tgz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_gmp_with_cxx,
   ),

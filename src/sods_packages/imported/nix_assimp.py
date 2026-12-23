@@ -7,7 +7,6 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_pugixml import nix_pugixml
 from sods.pkgs import zlib
 from sods_packages.imported.nix_rapidjson import nix_rapidjson
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_utf8cpp import nix_utf8cpp
 
 nix_assimp = package(
@@ -26,7 +25,6 @@ nix_assimp = package(
     nix_pugixml,
     zlib,
     nix_rapidjson,
-    nix_cmake,
     nix_utf8cpp,
   ),
   impure_host_toolchain=True,

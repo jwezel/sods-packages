@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_ladspa_header import nix_ladspa_header
 
 nix_amb_plugins = package(
   name='amb-plugins',
@@ -14,6 +15,10 @@ nix_amb_plugins = package(
     url='http://kokkinizita.linuxaudio.org/linuxaudio/downloads/AMB-plugins-0.8.1.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
+  inputs=(
+    nix_ladspa_header,
+  ),
   impure_host_toolchain=True,
   synopsis='Set of ambisonics ladspa plugins',
   home_page='http://kokkinizita.linuxaudio.org/linuxaudio/ladspa/index.html',

@@ -17,10 +17,8 @@ from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_json_glib import nix_json_glib
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
-from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
 nix_appstream_glib = package(
@@ -49,10 +47,8 @@ nix_appstream_glib = package(
     nix_fontconfig,
     nix_glib,
     nix_json_glib,
-    nix_meson,
     nix_gtk_doc,
     nix_gdk_pixbuf,
-    nix_ninja,
     nix_docbook_xsl_nons,
   ),
   impure_host_toolchain=True,

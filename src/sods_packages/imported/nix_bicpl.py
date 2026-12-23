@@ -6,7 +6,6 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libminc import nix_libminc
 from sods_packages.imported.nix_netpbm import nix_netpbm
-from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_bicpl = package(
   name='bicpl',
@@ -22,7 +21,6 @@ nix_bicpl = package(
   inputs=(
     nix_libminc,
     nix_netpbm,
-    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Brain Imaging Centre programming library',

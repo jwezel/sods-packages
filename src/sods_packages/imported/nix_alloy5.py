@@ -14,6 +14,7 @@ nix_alloy5 = package(
     url='https://github.com/AlloyTools/org.alloytools.alloy/releases/download/v5.1.0/org.alloytools.alloy.dist.jar',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Language & tool for relational models',
   home_page='https://alloytools.org/',
