@@ -269,6 +269,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_OVMF_inteltdx"
   },
+  "OVMF-xen": {
+    "attr": "OVMF-xen",
+    "module": "nix_OVMF_xen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_OVMF_xen"
+  },
   "OVMFFull": {
     "attr": "OVMFFull",
     "module": "nix_OVMFFull",

@@ -50,6 +50,7 @@ from sods_packages.imported.nix_OVMF import nix_OVMF
 from sods_packages.imported.nix_OVMF_amdsev import nix_OVMF_amdsev
 from sods_packages.imported.nix_OVMF_cloud_hypervisor import nix_OVMF_cloud_hypervisor
 from sods_packages.imported.nix_OVMF_inteltdx import nix_OVMF_inteltdx
+from sods_packages.imported.nix_OVMF_xen import nix_OVMF_xen
 from sods_packages.imported.nix_OVMFFull import nix_OVMFFull
 from sods_packages.imported.nix_sdl2 import nix_sdl2
 from sods_packages.imported.nix_SDL_audiolib import nix_SDL_audiolib
@@ -623,6 +624,7 @@ PACKAGES: Map[str, Package] = Map([
   ('OVMF-amdsev', nix_OVMF_amdsev),
   ('OVMF-cloud-hypervisor', nix_OVMF_cloud_hypervisor),
   ('OVMF-inteltdx', nix_OVMF_inteltdx),
+  ('OVMF-xen', nix_OVMF_xen),
   ('OVMFFull', nix_OVMFFull),
   ('SDL2', nix_sdl2),
   ('SDL_audiolib', nix_SDL_audiolib),
