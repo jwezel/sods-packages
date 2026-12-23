@@ -2863,6 +2863,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_agate"
   },
+  "agave": {
+    "attr": "agave",
+    "module": "nix_agave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_agave"
+  },
   "agdsn-zsh-config": {
     "attr": "agdsn-zsh-config",
     "module": "nix_agdsn_zsh_config",

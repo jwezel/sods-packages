@@ -478,6 +478,7 @@ from sods_packages.imported.nix_afterburn import nix_afterburn
 from sods_packages.imported.nix_afterglow_cursors_recolored import nix_afterglow_cursors_recolored
 from sods_packages.imported.nix_agari import nix_agari
 from sods_packages.imported.nix_agate import nix_agate
+from sods_packages.imported.nix_agave import nix_agave
 from sods_packages.imported.nix_agdsn_zsh_config import nix_agdsn_zsh_config
 from sods_packages.imported.nix_age import nix_age
 from sods_packages.imported.nix_age_keylookup import nix_age_keylookup
@@ -3989,6 +3990,7 @@ PACKAGES: Map[str, Package] = Map([
   ('afterglow-cursors-recolored', nix_afterglow_cursors_recolored),
   ('agari', nix_agari),
   ('agate', nix_agate),
+  ('agave', nix_agave),
   ('agdsn-zsh-config', nix_agdsn_zsh_config),
   ('age', nix_age),
   ('age-keylookup', nix_age_keylookup),
