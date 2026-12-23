@@ -8,6 +8,7 @@ from sods.pkgs.package import package
 from sods.pkgs.phases import Phase, Shell
 
 _FREETYPE_FLAGS = (
+  Text('-DBUILD_SHARED_LIBS=ON'),
   Text('-DFT_DISABLE_ZLIB=ON'),
   Text('-DFT_DISABLE_BZIP2=ON'),
   Text('-DFT_DISABLE_PNG=ON'),
