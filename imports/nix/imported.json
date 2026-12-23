@@ -2869,6 +2869,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_agave"
   },
+  "agdaWithPackages": {
+    "attr": "agda",
+    "module": "nix_agdaWithPackages",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_agdaWithPackages"
+  },
   "agdsn-zsh-config": {
     "attr": "agdsn-zsh-config",
     "module": "nix_agdsn_zsh_config",
