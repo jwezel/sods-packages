@@ -186,7 +186,7 @@
     "variable": "nix_pkg_81voltd"
   },
   "86box": {
-    "attr": "_86Box",
+    "attr": "_86box",
     "module": "nix_pkg_86box",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_86box"
@@ -220,6 +220,12 @@
     "module": "nix_Albatross",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Albatross"
+  },
+  "SDL2": {
+    "attr": "dependency:local/SDL2-2.32.10",
+    "module": "nix_sdl2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdl2"
   },
   "SDL_audiolib": {
     "attr": "SDL_audiolib",
@@ -3071,6 +3077,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_durandal"
   },
+  "freetype": {
+    "attr": "dependency:local/freetype-2.14.3",
+    "module": "nix_freetype",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_freetype"
+  },
   "glib": {
     "attr": "dependency:local/glib-2.82.4",
     "module": "nix_glib",
@@ -3101,6 +3113,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libffi"
   },
+  "libpng": {
+    "attr": "dependency:local/libpng-1.6.59",
+    "module": "nix_libpng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpng"
+  },
   "libqmi": {
     "attr": "dependency:local/libqmi-1.38.0",
     "module": "nix_libqmi",
@@ -3112,6 +3130,18 @@
     "module": "nix_libqrtr_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libqrtr_glib"
+  },
+  "libslirp": {
+    "attr": "dependency:local/libslirp-4.9.8",
+    "module": "nix_libslirp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libslirp"
+  },
+  "libsndfile": {
+    "attr": "dependency:local/libsndfile-1.2.2",
+    "module": "nix_libsndfile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsndfile"
   },
   "libxaw3d": {
     "attr": "Xaw3d",
@@ -3184,6 +3214,12 @@
     "module": "nix_modemmanager",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_modemmanager"
+  },
+  "openal-soft": {
+    "attr": "dependency:local/openal-soft-1.24.3",
+    "module": "nix_openal_soft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openal_soft"
   },
   "opentracker": {
     "attr": "alttpr-opentracker",

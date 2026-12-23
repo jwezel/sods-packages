@@ -42,6 +42,7 @@ from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
 from sods_packages.imported.nix_pkg_9ptls import nix_pkg_9ptls
 from sods_packages.imported.nix_ANTs import nix_ANTs
 from sods_packages.imported.nix_Albatross import nix_Albatross
+from sods_packages.imported.nix_sdl2 import nix_sdl2
 from sods_packages.imported.nix_SDL_audiolib import nix_SDL_audiolib
 from sods_packages.imported.nix_SDL_gfx import nix_SDL_gfx
 from sods_packages.imported.nix_SDL_net import nix_SDL_net
@@ -517,13 +518,17 @@ from sods_packages.imported.nix_asmc_linux import nix_asmc_linux
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
+from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
 from sods_packages.imported.nix_ipscan import nix_ipscan
 from sods_packages.imported.nix_lastools import nix_lastools
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libpng import nix_libpng
 from sods_packages.imported.nix_libqmi import nix_libqmi
 from sods_packages.imported.nix_libqrtr_glib import nix_libqrtr_glib
+from sods_packages.imported.nix_libslirp import nix_libslirp
+from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libxslt import nix_libxslt
@@ -536,6 +541,7 @@ from sods_packages.imported.nix_marathon_pheonix import nix_marathon_pheonix
 from sods_packages.imported.nix_marathon_red import nix_marathon_red
 from sods_packages.imported.nix_mma import nix_mma
 from sods_packages.imported.nix_modemmanager import nix_modemmanager
+from sods_packages.imported.nix_openal_soft import nix_openal_soft
 from sods_packages.imported.nix_opentracker import nix_opentracker
 from sods_packages.imported.nix_pathways_into_darkness import nix_pathways_into_darkness
 from sods_packages.imported.nix_pcre2 import nix_pcre2
@@ -587,6 +593,7 @@ PACKAGES: Map[str, Package] = Map([
   ('9ptls', nix_pkg_9ptls),
   ('ANTs', nix_ANTs),
   ('Albatross', nix_Albatross),
+  ('SDL2', nix_sdl2),
   ('SDL_audiolib', nix_SDL_audiolib),
   ('SDL_gfx', nix_SDL_gfx),
   ('SDL_net', nix_SDL_net),
@@ -1062,13 +1069,17 @@ PACKAGES: Map[str, Package] = Map([
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
+  ('freetype', nix_freetype),
   ('glib', nix_glib),
   ('gtk-theme-framework', nix_gtk_theme_framework),
   ('ipscan', nix_ipscan),
   ('lastools', nix_lastools),
   ('libffi', nix_libffi),
+  ('libpng', nix_libpng),
   ('libqmi', nix_libqmi),
   ('libqrtr-glib', nix_libqrtr_glib),
+  ('libslirp', nix_libslirp),
+  ('libsndfile', nix_libsndfile),
   ('libxaw3d', nix_libxaw3d),
   ('libxml2', nix_libxml2),
   ('libxslt', nix_libxslt),
@@ -1081,6 +1092,7 @@ PACKAGES: Map[str, Package] = Map([
   ('marathon-red', nix_marathon_red),
   ('mma', nix_mma),
   ('modemmanager', nix_modemmanager),
+  ('openal-soft', nix_openal_soft),
   ('opentracker', nix_opentracker),
   ('pathways-into-darkness', nix_pathways_into_darkness),
   ('pcre2', nix_pcre2),
