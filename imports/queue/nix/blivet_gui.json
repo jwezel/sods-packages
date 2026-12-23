@@ -1,0 +1,7 @@
+{
+  "attr": "blivet-gui",
+  "error": "nix eval failed for blivet-gui: error: attribute 'allowUnfree' already defined at \u00abstring\u00bb:1:130\n       at \u00abstring\u00bb:1:204:\n            1| let pkgs = import (builtins.getFlake \"github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6\") { config = { lib, ... }: { allowUnfree = true; allowBroken = true; allowInsecurePredicate = _: true; allowUnfree = true; allowBroken = true; allowUnsupportedSystem = true; handleEvalIssue = reason: msg: true; problems.matchers = lib.mkForce [ ]; }; }; extract = import \"/home/j/sods-import/sods/imports/nix/eval-package.nix\"; attrPath = pkgs.lib.splitString \".\" \"blivet-gui\"; pkg = pkgs.lib.attrByPath attrPath null pkgs; in if pkg == null then throw \"nix package not found: blivet-gui\" else extract { pkgs = pkgs; pkg = pkg; }\n             |                                                                                                                                                                                                            ^",
+  "metadata": null,
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
