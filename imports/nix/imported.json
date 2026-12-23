@@ -4306,6 +4306,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aide"
   },
+  "aider-chat": {
+    "attr": "aider-chat",
+    "module": "nix_aider_chat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aider_chat"
+  },
   "aiger": {
     "attr": "aiger",
     "module": "nix_aiger",
