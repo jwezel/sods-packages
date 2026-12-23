@@ -522,6 +522,7 @@ from sods_packages.imported.nix_asmc_linux import nix_asmc_linux
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
+from sods_packages.imported.nix_fabric import nix_fabric
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
@@ -1087,6 +1088,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
+  ('fabric', nix_fabric),
   ('freetype', nix_freetype),
   ('glib', nix_glib),
   ('gtk-theme-framework', nix_gtk_theme_framework),

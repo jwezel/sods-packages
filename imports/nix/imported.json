@@ -3101,6 +3101,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_durandal"
   },
+  "fabric": {
+    "attr": "Fabric",
+    "module": "nix_fabric",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fabric"
+  },
   "freetype": {
     "attr": "dependency:local/freetype-2.14.3",
     "module": "nix_freetype",
