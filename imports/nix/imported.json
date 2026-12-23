@@ -5206,6 +5206,24 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_alcove"
   },
+  "alda": {
+    "attr": "alda",
+    "module": "nix_alda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alda"
+  },
+  "alda-go-modules": {
+    "attr": "alda-go-modules",
+    "module": "nix_alda_go_modules",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alda_go_modules"
+  },
+  "alda-java-deps": {
+    "attr": "alda-java-deps",
+    "module": "nix_alda_java_deps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alda_java_deps"
+  },
   "aldente": {
     "attr": "aldente",
     "module": "nix_aldente",
@@ -17323,6 +17341,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_md2man"
   },
+  "go-toolchain-alda": {
+    "attr": "go-toolchain-alda",
+    "module": "nix_go_toolchain_alda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_toolchain_alda"
+  },
   "gobject-introspection-wrapped": {
     "attr": "dependency:/nix/store/2dsym5qwg837cdnxbvaqmjv0jl99wgb8-gobject-introspection-wrapped-1.86.0.drv",
     "module": "nix_gobject_introspection_wrapped",
@@ -18906,6 +18930,12 @@
     "module": "nix_knotifications",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_knotifications"
+  },
+  "kotlin-toolchain-alda": {
+    "attr": "kotlin-toolchain-alda",
+    "module": "nix_kotlin_toolchain_alda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kotlin_toolchain_alda"
   },
   "kpackage": {
     "attr": "dependency:/nix/store/jf108sjqfxayyw4l4bpf9g81s4k7pbl3-kpackage-6.33.0.drv",
@@ -22521,6 +22551,12 @@
     "module": "nix_openjdk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openjdk"
+  },
+  "openjdk-bin-alda": {
+    "attr": "openjdk-bin-alda",
+    "module": "nix_openjdk_bin_alda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openjdk_bin_alda"
   },
   "openjdk-headless": {
     "attr": "dependency:/nix/store/1bmn2zyrhhj7693fq93bx297w01cdxs1-openjdk-headless-21.0.13.1+2.drv",

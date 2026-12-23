@@ -868,6 +868,9 @@ from sods_packages.imported.nix_alchemy import nix_alchemy
 from sods_packages.imported.nix_alcom import nix_alcom
 from sods_packages.imported.nix_alcotest import nix_alcotest
 from sods_packages.imported.nix_alcove import nix_alcove
+from sods_packages.imported.nix_alda import nix_alda
+from sods_packages.imported.nix_alda_go_modules import nix_alda_go_modules
+from sods_packages.imported.nix_alda_java_deps import nix_alda_java_deps
 from sods_packages.imported.nix_aldente import nix_aldente
 from sods_packages.imported.nix_aldo import nix_aldo
 from sods_packages.imported.nix_ale import nix_ale
@@ -2855,6 +2858,7 @@ from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_go import nix_go
 from sods_packages.imported.nix_go_licenses import nix_go_licenses
 from sods_packages.imported.nix_go_md2man import nix_go_md2man
+from sods_packages.imported.nix_go_toolchain_alda import nix_go_toolchain_alda
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_godot import nix_godot
 from sods_packages.imported.nix_goocanvas import nix_goocanvas
@@ -3119,6 +3123,7 @@ from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
 from sods_packages.imported.nix_kjobwidgets import nix_kjobwidgets
 from sods_packages.imported.nix_kmod import nix_kmod
 from sods_packages.imported.nix_knotifications import nix_knotifications
+from sods_packages.imported.nix_kotlin_toolchain_alda import nix_kotlin_toolchain_alda
 from sods_packages.imported.nix_kpackage import nix_kpackage
 from sods_packages.imported.nix_kparts import nix_kparts
 from sods_packages.imported.nix_krb5 import nix_krb5
@@ -3721,6 +3726,7 @@ from sods_packages.imported.nix_openh264 import nix_openh264
 from sods_packages.imported.nix_openimagedenoise import nix_openimagedenoise
 from sods_packages.imported.nix_openimageio import nix_openimageio
 from sods_packages.imported.nix_openjdk import nix_openjdk
+from sods_packages.imported.nix_openjdk_bin_alda import nix_openjdk_bin_alda
 from sods_packages.imported.nix_openjdk_headless import nix_openjdk_headless
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_openjph import nix_openjph
@@ -5508,6 +5514,9 @@ PACKAGES: Map[str, Package] = Map([
   ('alcom', nix_alcom),
   ('alcotest', nix_alcotest),
   ('alcove', nix_alcove),
+  ('alda', nix_alda),
+  ('alda-go-modules', nix_alda_go_modules),
+  ('alda-java-deps', nix_alda_java_deps),
   ('aldente', nix_aldente),
   ('aldo', nix_aldo),
   ('ale', nix_ale),
@@ -7495,6 +7504,7 @@ PACKAGES: Map[str, Package] = Map([
   ('go', nix_go),
   ('go-licenses', nix_go_licenses),
   ('go-md2man', nix_go_md2man),
+  ('go-toolchain-alda', nix_go_toolchain_alda),
   ('gobject-introspection-wrapped', nix_gobject_introspection_wrapped),
   ('godot', nix_godot),
   ('goocanvas', nix_goocanvas),
@@ -7759,6 +7769,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kjobwidgets', nix_kjobwidgets),
   ('kmod', nix_kmod),
   ('knotifications', nix_knotifications),
+  ('kotlin-toolchain-alda', nix_kotlin_toolchain_alda),
   ('kpackage', nix_kpackage),
   ('kparts', nix_kparts),
   ('krb5', nix_krb5),
@@ -8361,6 +8372,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openimagedenoise', nix_openimagedenoise),
   ('openimageio', nix_openimageio),
   ('openjdk', nix_openjdk),
+  ('openjdk-bin-alda', nix_openjdk_bin_alda),
   ('openjdk-headless', nix_openjdk_headless),
   ('openjpeg', nix_openjpeg),
   ('openjph', nix_openjph),
