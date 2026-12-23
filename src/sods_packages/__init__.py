@@ -262,6 +262,7 @@ from sods_packages.imported.nix_aapt import nix_aapt
 from sods_packages.imported.nix_aarch64_esr_decoder import nix_aarch64_esr_decoder
 from sods_packages.imported.nix_aardvark_dns import nix_aardvark_dns
 from sods_packages.imported.nix_aasvg import nix_aasvg
+from sods_packages.imported.nix_aaxtomp3 import nix_aaxtomp3
 from sods_packages.imported.nix_ab_av1 import nix_ab_av1
 from sods_packages.imported.nix_aba import nix_aba
 from sods_packages.imported.nix_abaddon import nix_abaddon
@@ -1990,6 +1991,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aarch64-esr-decoder', nix_aarch64_esr_decoder),
   ('aardvark-dns', nix_aardvark_dns),
   ('aasvg', nix_aasvg),
+  ('aaxtomp3', nix_aaxtomp3),
   ('ab-av1', nix_ab_av1),
   ('aba', nix_aba),
   ('abaddon', nix_abaddon),

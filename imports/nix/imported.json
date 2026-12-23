@@ -1547,6 +1547,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aasvg"
   },
+  "aaxtomp3": {
+    "attr": "aaxtomp3",
+    "module": "nix_aaxtomp3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aaxtomp3"
+  },
   "ab-av1": {
     "attr": "ab-av1",
     "module": "nix_ab_av1",
