@@ -6116,6 +6116,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_alp"
   },
+  "alpaca": {
+    "attr": "alpaca",
+    "module": "nix_alpaca",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alpaca"
+  },
   "alpaca-proxy": {
     "attr": "alpaca-proxy",
     "module": "nix_alpaca_proxy",

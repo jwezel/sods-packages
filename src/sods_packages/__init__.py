@@ -1018,6 +1018,7 @@ from sods_packages.imported.nix_almonds import nix_almonds
 from sods_packages.imported.nix_alock import nix_alock
 from sods_packages.imported.nix_alot import nix_alot
 from sods_packages.imported.nix_alp import nix_alp
+from sods_packages.imported.nix_alpaca import nix_alpaca
 from sods_packages.imported.nix_alpaca_proxy import nix_alpaca_proxy
 from sods_packages.imported.nix_alpine import nix_alpine
 from sods_packages.imported.nix_alpine_make_rootfs import nix_alpine_make_rootfs
@@ -6090,6 +6091,7 @@ PACKAGES: Map[str, Package] = Map([
   ('alock', nix_alock),
   ('alot', nix_alot),
   ('alp', nix_alp),
+  ('alpaca', nix_alpaca),
   ('alpaca-proxy', nix_alpaca_proxy),
   ('alpine', nix_alpine),
   ('alpine-make-rootfs', nix_alpine_make_rootfs),
