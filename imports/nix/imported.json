@@ -6170,6 +6170,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_alsa_lib"
   },
+  "alsa-lib-with-plugins": {
+    "attr": "alsa-lib-with-plugins",
+    "module": "nix_alsa_lib_with_plugins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alsa_lib_with_plugins"
+  },
   "alsa-oss": {
     "attr": "alsa-oss",
     "module": "nix_alsa_oss",

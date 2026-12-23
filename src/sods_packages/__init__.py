@@ -1027,6 +1027,7 @@ from sods_packages.imported.nix_alpnpass import nix_alpnpass
 from sods_packages.imported.nix_alps import nix_alps
 from sods_packages.imported.nix_alsa_firmware import nix_alsa_firmware
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_alsa_lib_with_plugins import nix_alsa_lib_with_plugins
 from sods_packages.imported.nix_alsa_oss import nix_alsa_oss
 from sods_packages.imported.nix_alsa_plugins import nix_alsa_plugins
 from sods_packages.imported.nix_alsa_scarlett_gui import nix_alsa_scarlett_gui
@@ -6149,6 +6150,7 @@ PACKAGES: Map[str, Package] = Map([
   ('alps', nix_alps),
   ('alsa-firmware', nix_alsa_firmware),
   ('alsa-lib', nix_alsa_lib),
+  ('alsa-lib-with-plugins', nix_alsa_lib_with_plugins),
   ('alsa-oss', nix_alsa_oss),
   ('alsa-plugins', nix_alsa_plugins),
   ('alsa-scarlett-gui', nix_alsa_scarlett_gui),
