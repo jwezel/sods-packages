@@ -378,6 +378,7 @@ from sods_packages.imported.nix_ad_ldap_enum import nix_ad_ldap_enum
 from sods_packages.imported.nix_ad_miner import nix_ad_miner
 from sods_packages.imported.nix_ada import nix_ada
 from sods_packages.imported.nix_adafruit_ampy import nix_adafruit_ampy
+from sods_packages.imported.nix_adafruit_nrfutil import nix_adafruit_nrfutil
 from sods_packages.imported.nix_adalanche import nix_adalanche
 from sods_packages.imported.nix_adapta_backgrounds import nix_adapta_backgrounds
 from sods_packages.imported.nix_adapta_gtk_theme import nix_adapta_gtk_theme
@@ -3338,6 +3339,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ad-miner', nix_ad_miner),
   ('ada', nix_ada),
   ('adafruit-ampy', nix_adafruit_ampy),
+  ('adafruit-nrfutil', nix_adafruit_nrfutil),
   ('adalanche', nix_adalanche),
   ('adapta-backgrounds', nix_adapta_backgrounds),
   ('adapta-gtk-theme', nix_adapta_gtk_theme),
