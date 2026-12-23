@@ -454,6 +454,7 @@ from sods_packages.imported.nix_aerc import nix_aerc
 from sods_packages.imported.nix_aerion import nix_aerion
 from sods_packages.imported.nix_aerion_creds import nix_aerion_creds
 from sods_packages.imported.nix_aerogramme import nix_aerogramme
+from sods_packages.imported.nix_aeron import nix_aeron
 from sods_packages.imported.nix_aeron_cpp import nix_aeron_cpp
 from sods_packages.imported.nix_aerospike_server import nix_aerospike_server
 from sods_packages.imported.nix_aescrypt import nix_aescrypt
@@ -3859,6 +3860,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aerion', nix_aerion),
   ('aerion-creds', nix_aerion_creds),
   ('aerogramme', nix_aerogramme),
+  ('aeron', nix_aeron),
   ('aeron-cpp', nix_aeron_cpp),
   ('aerospike-server', nix_aerospike_server),
   ('aescrypt', nix_aescrypt),
