@@ -102,6 +102,8 @@ from sods_packages.imported.nix_BeautyLine import nix_BeautyLine
 from sods_packages.imported.nix_Bend import nix_Bend
 from sods_packages.imported.nix_BinaryObjectScanner import nix_BinaryObjectScanner
 from sods_packages.imported.nix_Blake3 import nix_Blake3
+from sods_packages.imported.nix_BoCA import nix_BoCA
+from sods_packages.imported.nix_BoilR import nix_BoilR
 from sods_packages.imported.nix_Business_ISBN import nix_Business_ISBN
 from sods_packages.imported.nix_Business_ISBN_Data import nix_Business_ISBN_Data
 from sods_packages.imported.nix_Business_ISMN import nix_Business_ISMN
@@ -120,6 +122,7 @@ from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
 from sods_packages.imported.nix_Class_Singleton import nix_Class_Singleton
 from sods_packages.imported.nix_Class_Tiny import nix_Class_Tiny
 from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_CommandLineParser import nix_CommandLineParser
 from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
 from sods_packages.imported.nix_Compress_Raw_Lzma import nix_Compress_Raw_Lzma
 from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
@@ -289,6 +292,9 @@ from sods_packages.imported.nix_Mozilla_CA import nix_Mozilla_CA
 from sods_packages.imported.nix_NAudio_Core import nix_NAudio_Core
 from sods_packages.imported.nix_NAudio_Vorbis import nix_NAudio_Vorbis
 from sods_packages.imported.nix_NETStandard_Library import nix_NETStandard_Library
+from sods_packages.imported.nix_NLog import nix_NLog
+from sods_packages.imported.nix_NLog_Extensions_Logging import nix_NLog_Extensions_Logging
+from sods_packages.imported.nix_NStack_Core import nix_NStack_Core
 from sods_packages.imported.nix_NVorbis import nix_NVorbis
 from sods_packages.imported.nix_Nerdbank_Streams import nix_Nerdbank_Streams
 from sods_packages.imported.nix_Net_HTTP import nix_Net_HTTP
@@ -436,6 +442,7 @@ from sods_packages.imported.nix_System_ValueTuple import nix_System_ValueTuple
 from sods_packages.imported.nix_System_Windows_Extensions import nix_System_Windows_Extensions
 from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
 from sods_packages.imported.nix_Term_Table import nix_Term_Table
+from sods_packages.imported.nix_Terminal_Gui import nix_Terminal_Gui
 from sods_packages.imported.nix_TerraFX_Interop_Windows import nix_TerraFX_Interop_Windows
 from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
 from sods_packages.imported.nix_Test_Differences import nix_Test_Differences
@@ -2072,7 +2079,25 @@ from sods_packages.imported.nix_blugon import nix_blugon
 from sods_packages.imported.nix_blur_effect import nix_blur_effect
 from sods_packages.imported.nix_bmake import nix_bmake
 from sods_packages.imported.nix_bmaptool import nix_bmaptool
+from sods_packages.imported.nix_bmc_tools import nix_bmc_tools
+from sods_packages.imported.nix_bmm import nix_bmm
+from sods_packages.imported.nix_bmon import nix_bmon
+from sods_packages.imported.nix_bmputil import nix_bmputil
+from sods_packages.imported.nix_bmrsa import nix_bmrsa
+from sods_packages.imported.nix_bms_to_osu import nix_bms_to_osu
+from sods_packages.imported.nix_bngblaster import nix_bngblaster
+from sods_packages.imported.nix_boa import nix_boa
+from sods_packages.imported.nix_boat_cli import nix_boat_cli
+from sods_packages.imported.nix_boatswain import nix_boatswain
+from sods_packages.imported.nix_bob import nix_bob
+from sods_packages.imported.nix_bobby import nix_bobby
+from sods_packages.imported.nix_bobgen import nix_bobgen
+from sods_packages.imported.nix_bodoni_moda import nix_bodoni_moda
 from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
+from sods_packages.imported.nix_bofhound import nix_bofhound
+from sods_packages.imported.nix_bogofilter_db import nix_bogofilter_db
+from sods_packages.imported.nix_bogofilter_sqlite import nix_bogofilter_sqlite
+from sods_packages.imported.nix_boinc import nix_boinc
 from sods_packages.imported.nix_bonmin import nix_bonmin
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_boost_build import nix_boost_build
@@ -2525,6 +2550,7 @@ from sods_packages.imported.nix_guile import nix_guile
 from sods_packages.imported.nix_gumbo import nix_gumbo
 from sods_packages.imported.nix_gupnp import nix_gupnp
 from sods_packages.imported.nix_gupnp_igd import nix_gupnp_igd
+from sods_packages.imported.nix_gusb import nix_gusb
 from sods_packages.imported.nix_h11 import nix_h11
 from sods_packages.imported.nix_hackage_db import nix_hackage_db
 from sods_packages.imported.nix_hackage_security import nix_hackage_security
@@ -2766,6 +2792,7 @@ from sods_packages.imported.nix_libcdio import nix_libcdio
 from sods_packages.imported.nix_libcdio_paranoia import nix_libcdio_paranoia
 from sods_packages.imported.nix_libconfig import nix_libconfig
 from sods_packages.imported.nix_libconfuse import nix_libconfuse
+from sods_packages.imported.nix_libcpuid import nix_libcpuid
 from sods_packages.imported.nix_libcue import nix_libcue
 from sods_packages.imported.nix_libdaemon import nix_libdaemon
 from sods_packages.imported.nix_libdatrie import nix_libdatrie
@@ -2775,6 +2802,7 @@ from sods_packages.imported.nix_libde265 import nix_libde265
 from sods_packages.imported.nix_libdecor import nix_libdecor
 from sods_packages.imported.nix_libdeflate import nix_libdeflate
 from sods_packages.imported.nix_libdicom import nix_libdicom
+from sods_packages.imported.nix_libdict import nix_libdict
 from sods_packages.imported.nix_libdisplay_info import nix_libdisplay_info
 from sods_packages.imported.nix_libdovi import nix_libdovi
 from sods_packages.imported.nix_libdrm import nix_libdrm
@@ -2879,6 +2907,7 @@ from sods_packages.imported.nix_libotr import nix_libotr
 from sods_packages.imported.nix_libpaper import nix_libpaper
 from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
+from sods_packages.imported.nix_libpeas import nix_libpeas
 from sods_packages.imported.nix_libpipeline import nix_libpipeline
 from sods_packages.imported.nix_libpkg_config import nix_libpkg_config
 from sods_packages.imported.nix_libplacebo import nix_libplacebo
@@ -3633,6 +3662,7 @@ from sods_packages.imported.nix_sleuthkit import nix_sleuthkit
 from sods_packages.imported.nix_smallcheck import nix_smallcheck
 from sods_packages.imported.nix_smartypants import nix_smartypants
 from sods_packages.imported.nix_smmap import nix_smmap
+from sods_packages.imported.nix_smooth import nix_smooth
 from sods_packages.imported.nix_snappy import nix_snappy
 from sods_packages.imported.nix_sndio import nix_sndio
 from sods_packages.imported.nix_sniffio import nix_sniffio
@@ -3828,6 +3858,7 @@ from sods_packages.imported.nix_upx import nix_upx
 from sods_packages.imported.nix_urdfdom import nix_urdfdom
 from sods_packages.imported.nix_urdfdom_headers import nix_urdfdom_headers
 from sods_packages.imported.nix_uri import nix_uri
+from sods_packages.imported.nix_uriparser import nix_uriparser
 from sods_packages.imported.nix_urllib3 import nix_urllib3
 from sods_packages.imported.nix_usbutils import nix_usbutils
 from sods_packages.imported.nix_usrsctp import nix_usrsctp
@@ -4065,6 +4096,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Bend', nix_Bend),
   ('BinaryObjectScanner', nix_BinaryObjectScanner),
   ('Blake3', nix_Blake3),
+  ('BoCA', nix_BoCA),
+  ('BoilR', nix_BoilR),
   ('Business-ISBN', nix_Business_ISBN),
   ('Business-ISBN-Data', nix_Business_ISBN_Data),
   ('Business-ISMN', nix_Business_ISMN),
@@ -4083,6 +4116,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Class-Singleton', nix_Class_Singleton),
   ('Class-Tiny', nix_Class_Tiny),
   ('Clone', nix_Clone),
+  ('CommandLineParser', nix_CommandLineParser),
   ('Compress-Raw-Bzip2', nix_Compress_Raw_Bzip2),
   ('Compress-Raw-Lzma', nix_Compress_Raw_Lzma),
   ('Compress-Raw-Zlib', nix_Compress_Raw_Zlib),
@@ -4252,6 +4286,9 @@ PACKAGES: Map[str, Package] = Map([
   ('NAudio.Core', nix_NAudio_Core),
   ('NAudio.Vorbis', nix_NAudio_Vorbis),
   ('NETStandard.Library', nix_NETStandard_Library),
+  ('NLog', nix_NLog),
+  ('NLog.Extensions.Logging', nix_NLog_Extensions_Logging),
+  ('NStack.Core', nix_NStack_Core),
   ('NVorbis', nix_NVorbis),
   ('Nerdbank.Streams', nix_Nerdbank_Streams),
   ('Net-HTTP', nix_Net_HTTP),
@@ -4399,6 +4436,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Windows.Extensions', nix_System_Windows_Extensions),
   ('Task-Weaken', nix_Task_Weaken),
   ('Term-Table', nix_Term_Table),
+  ('Terminal.Gui', nix_Terminal_Gui),
   ('TerraFX.Interop.Windows', nix_TerraFX_Interop_Windows),
   ('Test-Deep', nix_Test_Deep),
   ('Test-Differences', nix_Test_Differences),
@@ -6035,7 +6073,25 @@ PACKAGES: Map[str, Package] = Map([
   ('blur-effect', nix_blur_effect),
   ('bmake', nix_bmake),
   ('bmaptool', nix_bmaptool),
+  ('bmc-tools', nix_bmc_tools),
+  ('bmm', nix_bmm),
+  ('bmon', nix_bmon),
+  ('bmputil', nix_bmputil),
+  ('bmrsa', nix_bmrsa),
+  ('bms-to-osu', nix_bms_to_osu),
+  ('bngblaster', nix_bngblaster),
+  ('boa', nix_boa),
+  ('boat-cli', nix_boat_cli),
+  ('boatswain', nix_boatswain),
+  ('bob', nix_bob),
+  ('bobby', nix_bobby),
+  ('bobgen', nix_bobgen),
+  ('bodoni-moda', nix_bodoni_moda),
   ('boehm-gc', nix_boehm_gc),
+  ('bofhound', nix_bofhound),
+  ('bogofilter-db', nix_bogofilter_db),
+  ('bogofilter-sqlite', nix_bogofilter_sqlite),
+  ('boinc', nix_boinc),
   ('bonmin', nix_bonmin),
   ('boost', nix_boost),
   ('boost-build', nix_boost_build),
@@ -6488,6 +6544,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gumbo', nix_gumbo),
   ('gupnp', nix_gupnp),
   ('gupnp-igd', nix_gupnp_igd),
+  ('gusb', nix_gusb),
   ('h11', nix_h11),
   ('hackage-db', nix_hackage_db),
   ('hackage-security', nix_hackage_security),
@@ -6729,6 +6786,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcdio-paranoia', nix_libcdio_paranoia),
   ('libconfig', nix_libconfig),
   ('libconfuse', nix_libconfuse),
+  ('libcpuid', nix_libcpuid),
   ('libcue', nix_libcue),
   ('libdaemon', nix_libdaemon),
   ('libdatrie', nix_libdatrie),
@@ -6738,6 +6796,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdecor', nix_libdecor),
   ('libdeflate', nix_libdeflate),
   ('libdicom', nix_libdicom),
+  ('libdict', nix_libdict),
   ('libdisplay-info', nix_libdisplay_info),
   ('libdovi', nix_libdovi),
   ('libdrm', nix_libdrm),
@@ -6842,6 +6901,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libpaper', nix_libpaper),
   ('libpcap', nix_libpcap),
   ('libpciaccess', nix_libpciaccess),
+  ('libpeas', nix_libpeas),
   ('libpipeline', nix_libpipeline),
   ('libpkg-config', nix_libpkg_config),
   ('libplacebo', nix_libplacebo),
@@ -7596,6 +7656,7 @@ PACKAGES: Map[str, Package] = Map([
   ('smallcheck', nix_smallcheck),
   ('smartypants', nix_smartypants),
   ('smmap', nix_smmap),
+  ('smooth', nix_smooth),
   ('snappy', nix_snappy),
   ('sndio', nix_sndio),
   ('sniffio', nix_sniffio),
@@ -7791,6 +7852,7 @@ PACKAGES: Map[str, Package] = Map([
   ('urdfdom', nix_urdfdom),
   ('urdfdom-headers', nix_urdfdom_headers),
   ('uri', nix_uri),
+  ('uriparser', nix_uriparser),
   ('urllib3', nix_urllib3),
   ('usbutils', nix_usbutils),
   ('usrsctp', nix_usrsctp),
