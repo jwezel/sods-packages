@@ -1,0 +1,39 @@
+{
+  "attr": "asciidoctor",
+  "error": "asciidoctor: missing source metadata",
+  "metadata": {
+    "attr": "asciidoctor",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/r01z1cc02hc36pfza6xparfcbwag8iky-asciidoctor-2.0.26.drv": {
+        "attr": "asciidoctor",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Faster Asciidoc processor written in Ruby",
+        "drvPath": "/nix/store/r01z1cc02hc36pfza6xparfcbwag8iky-asciidoctor-2.0.26.drv",
+        "homepage": "https://asciidoctor.org/",
+        "license": "MIT",
+        "name": "asciidoctor-2.0.26",
+        "outputs": [
+          "out"
+        ],
+        "pname": "asciidoctor",
+        "source": null,
+        "version": "2.0.26"
+      }
+    },
+    "description": "Faster Asciidoc processor written in Ruby",
+    "drvPath": "/nix/store/r01z1cc02hc36pfza6xparfcbwag8iky-asciidoctor-2.0.26.drv",
+    "homepage": "https://asciidoctor.org/",
+    "license": "MIT",
+    "name": "asciidoctor-2.0.26",
+    "outputs": [
+      "out"
+    ],
+    "pname": "asciidoctor",
+    "source": null,
+    "version": "2.0.26"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

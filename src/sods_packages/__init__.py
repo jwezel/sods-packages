@@ -532,6 +532,12 @@ from sods_packages.imported.nix_artim_dark import nix_artim_dark
 from sods_packages.imported.nix_artisan import nix_artisan
 from sods_packages.imported.nix_artix_games_launcher import nix_artix_games_launcher
 from sods_packages.imported.nix_arxiv_latex_cleaner import nix_arxiv_latex_cleaner
+from sods_packages.imported.nix_asc_key_to_qr_code_gif import nix_asc_key_to_qr_code_gif
+from sods_packages.imported.nix_ascii import nix_ascii
+from sods_packages.imported.nix_asciidoc import nix_asciidoc
+from sods_packages.imported.nix_asciidoc_full import nix_asciidoc_full
+from sods_packages.imported.nix_asciidoc_full_with_plugins import nix_asciidoc_full_with_plugins
+from sods_packages.imported.nix_asciimol import nix_asciimol
 from sods_packages.imported.nix_asmc_linux import nix_asmc_linux
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -1117,6 +1123,12 @@ PACKAGES: Map[str, Package] = Map([
   ('artisan', nix_artisan),
   ('artix-games-launcher', nix_artix_games_launcher),
   ('arxiv-latex-cleaner', nix_arxiv_latex_cleaner),
+  ('asc-key-to-qr-code-gif', nix_asc_key_to_qr_code_gif),
+  ('ascii', nix_ascii),
+  ('asciidoc', nix_asciidoc),
+  ('asciidoc-full', nix_asciidoc_full),
+  ('asciidoc-full-with-plugins', nix_asciidoc_full_with_plugins),
+  ('asciimol', nix_asciimol),
   ('asmc-linux', nix_asmc_linux),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),

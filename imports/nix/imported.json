@@ -3161,6 +3161,42 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_arxiv_latex_cleaner"
   },
+  "asc-key-to-qr-code-gif": {
+    "attr": "asc-key-to-qr-code-gif",
+    "module": "nix_asc_key_to_qr_code_gif",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asc_key_to_qr_code_gif"
+  },
+  "ascii": {
+    "attr": "ascii",
+    "module": "nix_ascii",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ascii"
+  },
+  "asciidoc": {
+    "attr": "asciidoc",
+    "module": "nix_asciidoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asciidoc"
+  },
+  "asciidoc-full": {
+    "attr": "asciidoc-full",
+    "module": "nix_asciidoc_full",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asciidoc_full"
+  },
+  "asciidoc-full-with-plugins": {
+    "attr": "asciidoc-full-with-plugins",
+    "module": "nix_asciidoc_full_with_plugins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asciidoc_full_with_plugins"
+  },
+  "asciimol": {
+    "attr": "asciimol",
+    "module": "nix_asciimol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asciimol"
+  },
   "asmc-linux": {
     "attr": "dependency:/nix/store/hnwvyzygrngaq0vhzm4idna2b6zpcrxb-asmc-linux-2.41.drv",
     "module": "nix_asmc_linux",
