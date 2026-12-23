@@ -2821,6 +2821,31 @@ from sods_packages.imported.nix_cargo_fuzz import nix_cargo_fuzz
 from sods_packages.imported.nix_cargo_geiger import nix_cargo_geiger
 from sods_packages.imported.nix_cargo_generate import nix_cargo_generate
 from sods_packages.imported.nix_cargo_gra import nix_cargo_gra
+from sods_packages.imported.nix_cargo_group_imports import nix_cargo_group_imports
+from sods_packages.imported.nix_cargo_guppy import nix_cargo_guppy
+from sods_packages.imported.nix_cargo_hack import nix_cargo_hack
+from sods_packages.imported.nix_cargo_hakari import nix_cargo_hakari
+from sods_packages.imported.nix_cargo_hf2 import nix_cargo_hf2
+from sods_packages.imported.nix_cargo_i18n import nix_cargo_i18n
+from sods_packages.imported.nix_cargo_info import nix_cargo_info
+from sods_packages.imported.nix_cargo_insta import nix_cargo_insta
+from sods_packages.imported.nix_cargo_lambda import nix_cargo_lambda
+from sods_packages.imported.nix_cargo_leptos import nix_cargo_leptos
+from sods_packages.imported.nix_cargo_license import nix_cargo_license
+from sods_packages.imported.nix_cargo_limit import nix_cargo_limit
+from sods_packages.imported.nix_cargo_llvm_cov import nix_cargo_llvm_cov
+from sods_packages.imported.nix_cargo_llvm_lines import nix_cargo_llvm_lines
+from sods_packages.imported.nix_cargo_local_registry import nix_cargo_local_registry
+from sods_packages.imported.nix_cargo_lock import nix_cargo_lock
+from sods_packages.imported.nix_cargo_machete import nix_cargo_machete
+from sods_packages.imported.nix_cargo_make import nix_cargo_make
+from sods_packages.imported.nix_cargo_minimal_versions import nix_cargo_minimal_versions
+from sods_packages.imported.nix_cargo_mobile2 import nix_cargo_mobile2
+from sods_packages.imported.nix_cargo_modules import nix_cargo_modules
+from sods_packages.imported.nix_cargo_mommy import nix_cargo_mommy
+from sods_packages.imported.nix_cargo_msrv import nix_cargo_msrv
+from sods_packages.imported.nix_cargo_mutants import nix_cargo_mutants
+from sods_packages.imported.nix_cargo_ndk import nix_cargo_ndk
 from sods_packages.imported.nix_casadi import nix_casadi
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
 from sods_packages.imported.nix_casilda import nix_casilda
@@ -7944,6 +7969,31 @@ PACKAGES: Map[str, Package] = Map([
   ('cargo-geiger', nix_cargo_geiger),
   ('cargo-generate', nix_cargo_generate),
   ('cargo-gra', nix_cargo_gra),
+  ('cargo-group-imports', nix_cargo_group_imports),
+  ('cargo-guppy', nix_cargo_guppy),
+  ('cargo-hack', nix_cargo_hack),
+  ('cargo-hakari', nix_cargo_hakari),
+  ('cargo-hf2', nix_cargo_hf2),
+  ('cargo-i18n', nix_cargo_i18n),
+  ('cargo-info', nix_cargo_info),
+  ('cargo-insta', nix_cargo_insta),
+  ('cargo-lambda', nix_cargo_lambda),
+  ('cargo-leptos', nix_cargo_leptos),
+  ('cargo-license', nix_cargo_license),
+  ('cargo-limit', nix_cargo_limit),
+  ('cargo-llvm-cov', nix_cargo_llvm_cov),
+  ('cargo-llvm-lines', nix_cargo_llvm_lines),
+  ('cargo-local-registry', nix_cargo_local_registry),
+  ('cargo-lock', nix_cargo_lock),
+  ('cargo-machete', nix_cargo_machete),
+  ('cargo-make', nix_cargo_make),
+  ('cargo-minimal-versions', nix_cargo_minimal_versions),
+  ('cargo-mobile2', nix_cargo_mobile2),
+  ('cargo-modules', nix_cargo_modules),
+  ('cargo-mommy', nix_cargo_mommy),
+  ('cargo-msrv', nix_cargo_msrv),
+  ('cargo-mutants', nix_cargo_mutants),
+  ('cargo-ndk', nix_cargo_ndk),
   ('casadi', nix_casadi),
   ('case-insensitive', nix_case_insensitive),
   ('casilda', nix_casilda),

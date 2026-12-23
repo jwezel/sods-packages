@@ -17163,6 +17163,156 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cargo_gra"
   },
+  "cargo-group-imports": {
+    "attr": "cargo-group-imports",
+    "module": "nix_cargo_group_imports",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_group_imports"
+  },
+  "cargo-guppy": {
+    "attr": "cargo-guppy",
+    "module": "nix_cargo_guppy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_guppy"
+  },
+  "cargo-hack": {
+    "attr": "cargo-hack",
+    "module": "nix_cargo_hack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_hack"
+  },
+  "cargo-hakari": {
+    "attr": "cargo-hakari",
+    "module": "nix_cargo_hakari",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_hakari"
+  },
+  "cargo-hf2": {
+    "attr": "cargo-hf2",
+    "module": "nix_cargo_hf2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_hf2"
+  },
+  "cargo-i18n": {
+    "attr": "cargo-i18n",
+    "module": "nix_cargo_i18n",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_i18n"
+  },
+  "cargo-info": {
+    "attr": "cargo-info",
+    "module": "nix_cargo_info",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_info"
+  },
+  "cargo-insta": {
+    "attr": "cargo-insta",
+    "module": "nix_cargo_insta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_insta"
+  },
+  "cargo-lambda": {
+    "attr": "cargo-lambda",
+    "module": "nix_cargo_lambda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_lambda"
+  },
+  "cargo-leptos": {
+    "attr": "cargo-leptos",
+    "module": "nix_cargo_leptos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_leptos"
+  },
+  "cargo-license": {
+    "attr": "cargo-license",
+    "module": "nix_cargo_license",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_license"
+  },
+  "cargo-limit": {
+    "attr": "cargo-limit",
+    "module": "nix_cargo_limit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_limit"
+  },
+  "cargo-llvm-cov": {
+    "attr": "cargo-llvm-cov",
+    "module": "nix_cargo_llvm_cov",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_llvm_cov"
+  },
+  "cargo-llvm-lines": {
+    "attr": "cargo-llvm-lines",
+    "module": "nix_cargo_llvm_lines",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_llvm_lines"
+  },
+  "cargo-local-registry": {
+    "attr": "cargo-local-registry",
+    "module": "nix_cargo_local_registry",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_local_registry"
+  },
+  "cargo-lock": {
+    "attr": "cargo-lock",
+    "module": "nix_cargo_lock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_lock"
+  },
+  "cargo-machete": {
+    "attr": "cargo-machete",
+    "module": "nix_cargo_machete",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_machete"
+  },
+  "cargo-make": {
+    "attr": "cargo-make",
+    "module": "nix_cargo_make",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_make"
+  },
+  "cargo-minimal-versions": {
+    "attr": "cargo-minimal-versions",
+    "module": "nix_cargo_minimal_versions",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_minimal_versions"
+  },
+  "cargo-mobile2": {
+    "attr": "cargo-mobile2",
+    "module": "nix_cargo_mobile2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_mobile2"
+  },
+  "cargo-modules": {
+    "attr": "cargo-modules",
+    "module": "nix_cargo_modules",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_modules"
+  },
+  "cargo-mommy": {
+    "attr": "cargo-mommy",
+    "module": "nix_cargo_mommy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_mommy"
+  },
+  "cargo-msrv": {
+    "attr": "cargo-msrv",
+    "module": "nix_cargo_msrv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_msrv"
+  },
+  "cargo-mutants": {
+    "attr": "cargo-mutants",
+    "module": "nix_cargo_mutants",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_mutants"
+  },
+  "cargo-ndk": {
+    "attr": "cargo-ndk",
+    "module": "nix_cargo_ndk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_ndk"
+  },
   "casadi": {
     "attr": "dependency:/nix/store/9wp7gv4isdcav5iijr5f1ywffk70zqmd-casadi-3.8.1.drv",
     "module": "nix_casadi",
