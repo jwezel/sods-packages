@@ -3617,6 +3617,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aws_adfs"
   },
+  "aws-encryption-sdk-cli": {
+    "attr": "aws-encryption-sdk-cli",
+    "module": "nix_aws_encryption_sdk_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_encryption_sdk_cli"
+  },
+  "aws-gate": {
+    "attr": "aws-gate",
+    "module": "nix_aws_gate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_gate"
+  },
+  "aws-mfa": {
+    "attr": "aws-mfa",
+    "module": "nix_aws_mfa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_mfa"
+  },
+  "aws-sam-cli": {
+    "attr": "aws-sam-cli",
+    "module": "nix_aws_sam_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_sam_cli"
+  },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",
     "module": "nix_dbus",

@@ -607,6 +607,10 @@ from sods_packages.imported.nix_await import nix_await
 from sods_packages.imported.nix_awk_language_server import nix_awk_language_server
 from sods_packages.imported.nix_awkaster import nix_awkaster
 from sods_packages.imported.nix_aws_adfs import nix_aws_adfs
+from sods_packages.imported.nix_aws_encryption_sdk_cli import nix_aws_encryption_sdk_cli
+from sods_packages.imported.nix_aws_gate import nix_aws_gate
+from sods_packages.imported.nix_aws_mfa import nix_aws_mfa
+from sods_packages.imported.nix_aws_sam_cli import nix_aws_sam_cli
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -1269,6 +1273,10 @@ PACKAGES: Map[str, Package] = Map([
   ('awk-language-server', nix_awk_language_server),
   ('awkaster', nix_awkaster),
   ('aws-adfs', nix_aws_adfs),
+  ('aws-encryption-sdk-cli', nix_aws_encryption_sdk_cli),
+  ('aws-gate', nix_aws_gate),
+  ('aws-mfa', nix_aws_mfa),
+  ('aws-sam-cli', nix_aws_sam_cli),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
