@@ -1075,18 +1075,35 @@ from sods_packages.imported.nix_asnmap import nix_asnmap
 from sods_packages.imported.nix_asouldocs import nix_asouldocs
 from sods_packages.imported.nix_aspcud import nix_aspcud
 from sods_packages.imported.nix_aspectj import nix_aspectj
+from sods_packages.imported.nix_aspell import nix_aspell
+from sods_packages.imported.nix_asphalt import nix_asphalt
+from sods_packages.imported.nix_asphyxia import nix_asphyxia
+from sods_packages.imported.nix_aspino import nix_aspino
+from sods_packages.imported.nix_assaultcube import nix_assaultcube
+from sods_packages.imported.nix_assemblyscript import nix_assemblyscript
 from sods_packages.imported.nix_assetfinder import nix_assetfinder
 from sods_packages.imported.nix_assh import nix_assh
 from sods_packages.imported.nix_assign_lb_ip import nix_assign_lb_ip
 from sods_packages.imported.nix_assimp import nix_assimp
 from sods_packages.imported.nix_assoc import nix_assoc
 from sods_packages.imported.nix_assyrian import nix_assyrian
+from sods_packages.imported.nix_ast_grep import nix_ast_grep
 from sods_packages.imported.nix_ast_serialize import nix_ast_serialize
 from sods_packages.imported.nix_astartectl import nix_astartectl
+from sods_packages.imported.nix_astc_encoder import nix_astc_encoder
+from sods_packages.imported.nix_asterisk import nix_asterisk
+from sods_packages.imported.nix_asterisk_ldap import nix_asterisk_ldap
 from sods_packages.imported.nix_astor import nix_astor
+from sods_packages.imported.nix_astral import nix_astral
+from sods_packages.imported.nix_astro_language_server import nix_astro_language_server
 from sods_packages.imported.nix_astroid import nix_astroid
+from sods_packages.imported.nix_astrolabe_generator import nix_astrolabe_generator
 from sods_packages.imported.nix_astrolog import nix_astrolog
+from sods_packages.imported.nix_astromenace import nix_astromenace
+from sods_packages.imported.nix_astroterm import nix_astroterm
 from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_astyle import nix_astyle
+from sods_packages.imported.nix_asuka import nix_asuka
 from sods_packages.imported.nix_async import nix_async
 from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
 from sods_packages.imported.nix_athens import nix_athens
@@ -1548,6 +1565,7 @@ from sods_packages.imported.nix_distributive import nix_distributive
 from sods_packages.imported.nix_distutils import nix_distutils
 from sods_packages.imported.nix_djvulibre import nix_djvulibre
 from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_dmidecode import nix_dmidecode
 from sods_packages.imported.nix_dnspython import nix_dnspython
 from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
@@ -1617,6 +1635,7 @@ from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_fontforge import nix_fontforge
 from sods_packages.imported.nix_fonttools import nix_fonttools
 from sods_packages.imported.nix_free import nix_free
+from sods_packages.imported.nix_freealut import nix_freealut
 from sods_packages.imported.nix_freeglut import nix_freeglut
 from sods_packages.imported.nix_freeglut_mupdf import nix_freeglut_mupdf
 from sods_packages.imported.nix_freetype import nix_freetype
@@ -1736,6 +1755,7 @@ from sods_packages.imported.nix_icoutils import nix_icoutils
 from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_idna import nix_idna
 from sods_packages.imported.nix_ijs import nix_ijs
+from sods_packages.imported.nix_iksemel import nix_iksemel
 from sods_packages.imported.nix_imagemagick import nix_imagemagick
 from sods_packages.imported.nix_imagesize import nix_imagesize
 from sods_packages.imported.nix_imath import nix_imath
@@ -1961,6 +1981,7 @@ from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_libsodium import nix_libsodium
 from sods_packages.imported.nix_libsoup import nix_libsoup
 from sods_packages.imported.nix_libspatialaudio import nix_libspatialaudio
+from sods_packages.imported.nix_libsrtp import nix_libsrtp
 from sods_packages.imported.nix_libssh import nix_libssh
 from sods_packages.imported.nix_libssh2 import nix_libssh2
 from sods_packages.imported.nix_libstartup_notification import nix_libstartup_notification
@@ -2145,6 +2166,7 @@ from sods_packages.imported.nix_netpbm import nix_netpbm
 from sods_packages.imported.nix_nettle import nix_nettle
 from sods_packages.imported.nix_network_uri import nix_network_uri
 from sods_packages.imported.nix_networkx import nix_networkx
+from sods_packages.imported.nix_newt import nix_newt
 from sods_packages.imported.nix_nghttp2 import nix_nghttp2
 from sods_packages.imported.nix_nifticlib import nix_nifticlib
 from sods_packages.imported.nix_ninja import nix_ninja
@@ -3742,18 +3764,35 @@ PACKAGES: Map[str, Package] = Map([
   ('asouldocs', nix_asouldocs),
   ('aspcud', nix_aspcud),
   ('aspectj', nix_aspectj),
+  ('aspell', nix_aspell),
+  ('asphalt', nix_asphalt),
+  ('asphyxia', nix_asphyxia),
+  ('aspino', nix_aspino),
+  ('assaultcube', nix_assaultcube),
+  ('assemblyscript', nix_assemblyscript),
   ('assetfinder', nix_assetfinder),
   ('assh', nix_assh),
   ('assign-lb-ip', nix_assign_lb_ip),
   ('assimp', nix_assimp),
   ('assoc', nix_assoc),
   ('assyrian', nix_assyrian),
+  ('ast-grep', nix_ast_grep),
   ('ast-serialize', nix_ast_serialize),
   ('astartectl', nix_astartectl),
+  ('astc-encoder', nix_astc_encoder),
+  ('asterisk', nix_asterisk),
+  ('asterisk-ldap', nix_asterisk_ldap),
   ('astor', nix_astor),
+  ('astral', nix_astral),
+  ('astro-language-server', nix_astro_language_server),
   ('astroid', nix_astroid),
+  ('astrolabe-generator', nix_astrolabe_generator),
   ('astrolog', nix_astrolog),
+  ('astromenace', nix_astromenace),
+  ('astroterm', nix_astroterm),
   ('asttokens', nix_asttokens),
+  ('astyle', nix_astyle),
+  ('asuka', nix_asuka),
   ('async', nix_async),
   ('at-spi2-core', nix_at_spi2_core),
   ('athens', nix_athens),
@@ -4215,6 +4254,7 @@ PACKAGES: Map[str, Package] = Map([
   ('distutils', nix_distutils),
   ('djvulibre', nix_djvulibre),
   ('dlist', nix_dlist),
+  ('dmidecode', nix_dmidecode),
   ('dnspython', nix_dnspython),
   ('docbook-xml', nix_docbook_xml),
   ('docbook-xsl-nons', nix_docbook_xsl_nons),
@@ -4284,6 +4324,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fontforge', nix_fontforge),
   ('fonttools', nix_fonttools),
   ('free', nix_free),
+  ('freealut', nix_freealut),
   ('freeglut', nix_freeglut),
   ('freeglut-mupdf', nix_freeglut_mupdf),
   ('freetype', nix_freetype),
@@ -4403,6 +4444,7 @@ PACKAGES: Map[str, Package] = Map([
   ('icu4c', nix_icu4c),
   ('idna', nix_idna),
   ('ijs', nix_ijs),
+  ('iksemel', nix_iksemel),
   ('imagemagick', nix_imagemagick),
   ('imagesize', nix_imagesize),
   ('imath', nix_imath),
@@ -4628,6 +4670,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libsodium', nix_libsodium),
   ('libsoup', nix_libsoup),
   ('libspatialaudio', nix_libspatialaudio),
+  ('libsrtp', nix_libsrtp),
   ('libssh', nix_libssh),
   ('libssh2', nix_libssh2),
   ('libstartup-notification', nix_libstartup_notification),
@@ -4812,6 +4855,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nettle', nix_nettle),
   ('network-uri', nix_network_uri),
   ('networkx', nix_networkx),
+  ('newt', nix_newt),
   ('nghttp2', nix_nghttp2),
   ('nifticlib', nix_nifticlib),
   ('ninja', nix_ninja),
