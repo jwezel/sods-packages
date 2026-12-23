@@ -4125,6 +4125,9 @@
     "variable": "nix_safehouse"
   },
   "sdl12-compat": {
+    "aliases": [
+      "SDL_compat"
+    ],
     "attr": "SDL",
     "module": "nix_sdl12_compat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",

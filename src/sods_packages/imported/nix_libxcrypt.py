@@ -4,7 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_perl import nix_perl
 
 nix_libxcrypt = package(
   name='libxcrypt',
@@ -16,9 +15,6 @@ nix_libxcrypt = package(
   ),
   build_system=gnu_build_system,
   outputs=('out', 'man'),
-  inputs=(
-    nix_perl,
-  ),
   impure_host_toolchain=True,
   synopsis='Extended crypt library for descrypt, md5crypt, bcrypt, and others',
   home_page='https://github.com/besser82/libxcrypt/',
