@@ -803,6 +803,7 @@ from sods_packages.imported.nix_aichat import nix_aichat
 from sods_packages.imported.nix_aide import nix_aide
 from sods_packages.imported.nix_aider_chat import nix_aider_chat
 from sods_packages.imported.nix_aider_chat_bedrock import nix_aider_chat_bedrock
+from sods_packages.imported.nix_aider_chat_browser import nix_aider_chat_browser
 from sods_packages.imported.nix_aiger import nix_aiger
 from sods_packages.imported.nix_aiken import nix_aiken
 from sods_packages.imported.nix_aileron import nix_aileron
@@ -4936,6 +4937,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aide', nix_aide),
   ('aider-chat', nix_aider_chat),
   ('aider-chat-bedrock', nix_aider_chat_bedrock),
+  ('aider-chat-browser', nix_aider_chat_browser),
   ('aiger', nix_aiger),
   ('aiken', nix_aiken),
   ('aileron', nix_aileron),

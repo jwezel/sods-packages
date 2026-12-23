@@ -4816,6 +4816,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aider_chat_bedrock"
   },
+  "aider-chat-browser": {
+    "attr": "aider-chat-with-browser",
+    "module": "nix_aider_chat_browser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aider_chat_browser"
+  },
   "aiger": {
     "attr": "aiger",
     "module": "nix_aiger",
