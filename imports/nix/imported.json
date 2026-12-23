@@ -7743,6 +7743,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aporetic_bin"
   },
+  "apotheosis-x": {
+    "attr": "alephone-apotheosis-x",
+    "module": "nix_apotheosis_x",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apotheosis_x"
+  },
   "apotris": {
     "attr": "apotris",
     "module": "nix_apotris",
