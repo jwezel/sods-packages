@@ -98,6 +98,7 @@ from sods_packages.imported.nix_abtop import nix_abtop
 from sods_packages.imported.nix_abuild import nix_abuild
 from sods_packages.imported.nix_abuse import nix_abuse
 from sods_packages.imported.nix_acc import nix_acc
+from sods_packages.imported.nix_acct import nix_acct
 from sods_packages.imported.nix_accuraterip_checksum import nix_accuraterip_checksum
 from sods_packages.imported.nix_acdi import nix_acdi
 from sods_packages.imported.nix_ace import nix_ace
@@ -109,9 +110,12 @@ from sods_packages.imported.nix_acme_client import nix_acme_client
 from sods_packages.imported.nix_acme_dns import nix_acme_dns
 from sods_packages.imported.nix_acme_sh import nix_acme_sh
 from sods_packages.imported.nix_acorns import nix_acorns
+from sods_packages.imported.nix_acpi import nix_acpi
 from sods_packages.imported.nix_acpica_tools import nix_acpica_tools
+from sods_packages.imported.nix_acpid import nix_acpid
 from sods_packages.imported.nix_acpidump_all import nix_acpidump_all
 from sods_packages.imported.nix_acpilight import nix_acpilight
+from sods_packages.imported.nix_acpitool import nix_acpitool
 from sods_packages.imported.nix_acr import nix_acr
 from sods_packages.imported.nix_acr_cli import nix_acr_cli
 from sods_packages.imported.nix_act import nix_act
@@ -121,6 +125,7 @@ from sods_packages.imported.nix_actiona import nix_actiona
 from sods_packages.imported.nix_actionlint import nix_actionlint
 from sods_packages.imported.nix_actions_languageserver import nix_actions_languageserver
 from sods_packages.imported.nix_activate_linux import nix_activate_linux
+from sods_packages.imported.nix_activemq import nix_activemq
 from sods_packages.imported.nix_actkbd import nix_actkbd
 from sods_packages.imported.nix_actool import nix_actool
 from sods_packages.imported.nix_actual_server import nix_actual_server
@@ -177,6 +182,7 @@ from sods_packages.imported.nix_aerospike_server import nix_aerospike_server
 from sods_packages.imported.nix_aescrypt import nix_aescrypt
 from sods_packages.imported.nix_aesfix import nix_aesfix
 from sods_packages.imported.nix_aeskeyfind import nix_aeskeyfind
+from sods_packages.imported.nix_aespipe import nix_aespipe
 from sods_packages.imported.nix_aether_lv2 import nix_aether_lv2
 from sods_packages.imported.nix_afetch import nix_afetch
 from sods_packages.imported.nix_affine import nix_affine
@@ -302,7 +308,10 @@ from sods_packages.imported.nix_alpine_make_rootfs import nix_alpine_make_rootfs
 from sods_packages.imported.nix_alpine_make_vm_image import nix_alpine_make_vm_image
 from sods_packages.imported.nix_alpnpass import nix_alpnpass
 from sods_packages.imported.nix_alps import nix_alps
+from sods_packages.imported.nix_alsa_firmware import nix_alsa_firmware
 from sods_packages.imported.nix_alsa_scarlett_gui import nix_alsa_scarlett_gui
+from sods_packages.imported.nix_alsa_topology_conf import nix_alsa_topology_conf
+from sods_packages.imported.nix_alsa_ucm_conf import nix_alsa_ucm_conf
 from sods_packages.imported.nix_alsa_ucm_conf_asahi import nix_alsa_ucm_conf_asahi
 from sods_packages.imported.nix_alsaequal import nix_alsaequal
 from sods_packages.imported.nix_alt_tab_macos import nix_alt_tab_macos
@@ -403,6 +412,7 @@ from sods_packages.imported.nix_ansel import nix_ansel
 from sods_packages.imported.nix_ansible_language_server import nix_ansible_language_server
 from sods_packages.imported.nix_ansifilter import nix_ansifilter
 from sods_packages.imported.nix_ansilove import nix_ansilove
+from sods_packages.imported.nix_ant import nix_ant
 from sods_packages.imported.nix_antares import nix_antares
 from sods_packages.imported.nix_ante import nix_ante
 from sods_packages.imported.nix_antidote import nix_antidote
@@ -439,6 +449,7 @@ from sods_packages.imported.nix_aoc_cli import nix_aoc_cli
 from sods_packages.imported.nix_aocl_utils import nix_aocl_utils
 from sods_packages.imported.nix_aonsoku import nix_aonsoku
 from sods_packages.imported.nix_apache_answer import nix_apache_answer
+from sods_packages.imported.nix_apache_directory_server import nix_apache_directory_server
 from sods_packages.imported.nix_apache_orc import nix_apache_orc
 from sods_packages.imported.nix_apache_users import nix_apache_users
 from sods_packages.imported.nix_apbs import nix_apbs
@@ -724,6 +735,7 @@ PACKAGES: Map[str, Package] = Map([
   ('abuild', nix_abuild),
   ('abuse', nix_abuse),
   ('acc', nix_acc),
+  ('acct', nix_acct),
   ('accuraterip-checksum', nix_accuraterip_checksum),
   ('acdi', nix_acdi),
   ('ace', nix_ace),
@@ -735,9 +747,12 @@ PACKAGES: Map[str, Package] = Map([
   ('acme-dns', nix_acme_dns),
   ('acme.sh', nix_acme_sh),
   ('acorns', nix_acorns),
+  ('acpi', nix_acpi),
   ('acpica-tools', nix_acpica_tools),
+  ('acpid', nix_acpid),
   ('acpidump-all', nix_acpidump_all),
   ('acpilight', nix_acpilight),
+  ('acpitool', nix_acpitool),
   ('acr', nix_acr),
   ('acr-cli', nix_acr_cli),
   ('act', nix_act),
@@ -747,6 +762,7 @@ PACKAGES: Map[str, Package] = Map([
   ('actionlint', nix_actionlint),
   ('actions-languageserver', nix_actions_languageserver),
   ('activate-linux', nix_activate_linux),
+  ('activemq', nix_activemq),
   ('actkbd', nix_actkbd),
   ('actool', nix_actool),
   ('actual-server', nix_actual_server),
@@ -803,6 +819,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aescrypt', nix_aescrypt),
   ('aesfix', nix_aesfix),
   ('aeskeyfind', nix_aeskeyfind),
+  ('aespipe', nix_aespipe),
   ('aether-lv2', nix_aether_lv2),
   ('afetch', nix_afetch),
   ('affine', nix_affine),
@@ -928,7 +945,10 @@ PACKAGES: Map[str, Package] = Map([
   ('alpine-make-vm-image', nix_alpine_make_vm_image),
   ('alpnpass', nix_alpnpass),
   ('alps', nix_alps),
+  ('alsa-firmware', nix_alsa_firmware),
   ('alsa-scarlett-gui', nix_alsa_scarlett_gui),
+  ('alsa-topology-conf', nix_alsa_topology_conf),
+  ('alsa-ucm-conf', nix_alsa_ucm_conf),
   ('alsa-ucm-conf-asahi', nix_alsa_ucm_conf_asahi),
   ('alsaequal', nix_alsaequal),
   ('alt-tab-macos', nix_alt_tab_macos),
@@ -1029,6 +1049,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ansible-language-server', nix_ansible_language_server),
   ('ansifilter', nix_ansifilter),
   ('ansilove', nix_ansilove),
+  ('ant', nix_ant),
   ('antares', nix_antares),
   ('ante', nix_ante),
   ('antidote', nix_antidote),
@@ -1065,6 +1086,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aocl-utils', nix_aocl_utils),
   ('aonsoku', nix_aonsoku),
   ('apache-answer', nix_apache_answer),
+  ('apache-directory-server', nix_apache_directory_server),
   ('apache-orc', nix_apache_orc),
   ('apache-users', nix_apache_users),
   ('apbs', nix_apbs),

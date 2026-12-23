@@ -186,12 +186,18 @@
     "variable": "nix_pkg_81voltd"
   },
   "86box": {
+    "aliases": [
+      "_86Box"
+    ],
     "attr": "_86box",
     "module": "nix_pkg_86box",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_86box"
   },
   "86box-with-roms": {
+    "aliases": [
+      "_86Box-with-roms"
+    ],
     "attr": "_86box-with-roms",
     "module": "nix_pkg_86box_with_roms",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -557,6 +563,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_acc"
   },
+  "acct": {
+    "attr": "acct",
+    "module": "nix_acct",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acct"
+  },
   "accuraterip-checksum": {
     "attr": "accuraterip-checksum",
     "module": "nix_accuraterip_checksum",
@@ -623,11 +635,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_acorns"
   },
+  "acpi": {
+    "attr": "acpi",
+    "module": "nix_acpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acpi"
+  },
   "acpica-tools": {
     "attr": "acpica-tools",
     "module": "nix_acpica_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_acpica_tools"
+  },
+  "acpid": {
+    "attr": "acpid",
+    "module": "nix_acpid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acpid"
   },
   "acpidump-all": {
     "attr": "acpidump-all",
@@ -640,6 +664,12 @@
     "module": "nix_acpilight",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_acpilight"
+  },
+  "acpitool": {
+    "attr": "acpitool",
+    "module": "nix_acpitool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acpitool"
   },
   "acr": {
     "attr": "acr",
@@ -694,6 +724,12 @@
     "module": "nix_activate_linux",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_activate_linux"
+  },
+  "activemq": {
+    "attr": "activemq",
+    "module": "nix_activemq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_activemq"
   },
   "actkbd": {
     "attr": "actkbd",
@@ -1030,6 +1066,12 @@
     "module": "nix_aeskeyfind",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aeskeyfind"
+  },
+  "aespipe": {
+    "attr": "aespipe",
+    "module": "nix_aespipe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aespipe"
   },
   "aether-lv2": {
     "attr": "aether-lv2",
@@ -1781,11 +1823,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_alps"
   },
+  "alsa-firmware": {
+    "attr": "alsa-firmware",
+    "module": "nix_alsa_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alsa_firmware"
+  },
   "alsa-scarlett-gui": {
     "attr": "alsa-scarlett-gui",
     "module": "nix_alsa_scarlett_gui",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_alsa_scarlett_gui"
+  },
+  "alsa-topology-conf": {
+    "attr": "alsa-topology-conf",
+    "module": "nix_alsa_topology_conf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alsa_topology_conf"
+  },
+  "alsa-ucm-conf": {
+    "attr": "alsa-ucm-conf",
+    "module": "nix_alsa_ucm_conf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_alsa_ucm_conf"
   },
   "alsa-ucm-conf-asahi": {
     "attr": "alsa-ucm-conf-asahi",
@@ -2387,6 +2447,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ansilove"
   },
+  "ant": {
+    "attr": "ant",
+    "module": "nix_ant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ant"
+  },
   "antares": {
     "attr": "antares",
     "module": "nix_antares",
@@ -2602,6 +2668,12 @@
     "module": "nix_apache_answer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_apache_answer"
+  },
+  "apache-directory-server": {
+    "attr": "apache-directory-server",
+    "module": "nix_apache_directory_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apache_directory_server"
   },
   "apache-orc": {
     "attr": "apache-orc",

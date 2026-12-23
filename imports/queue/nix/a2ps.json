@@ -1,0 +1,652 @@
+{
+  "attr": "a2ps",
+  "error": "a2ps: duplicate dependency package name: perl",
+  "metadata": {
+    "attr": "a2ps",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv"
+        ],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+            "https://cpan.perl.org/src/5.0/perl-5.42.3.tar.gz",
+            "https://mirrors.kernel.org/CPAN/src/5.0/perl-5.42.3.tar.gz",
+            "https://backpan.perl.org/src/5.0/perl-5.42.3.tar.gz",
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "mirror://cpan/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "mirror://cpan/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv": {
+        "attr": "gnum4",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "GNU M4, a macro processor",
+        "drvPath": "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv",
+        "homepage": "https://www.gnu.org/software/m4/",
+        "license": "GPL-3.0-or-later",
+        "name": "gnum4-1.4.21",
+        "outputs": [
+          "out"
+        ],
+        "pname": "gnum4",
+        "source": {
+          "name": "m4-1.4.21.tar.bz2",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2",
+            "https://ftp.nluug.nl/pub/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://mirrors.kernel.org/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://mirror.ibcp.fr/pub/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://mirror.dogado.de/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://mirror.tochlab.net/pub/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://ftp.gnu.org/pub/gnu/m4/m4-1.4.21.tar.bz2",
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2"
+          ],
+          "rev": "",
+          "sha256": "sha256-3Eh+EdLwyeAVVbsa8mvk6umD7I8HJnRlBbQycYbrIfw=",
+          "submodules": false,
+          "url": "mirror://gnu/m4/m4-1.4.21.tar.bz2",
+          "urls": [
+            "mirror://gnu/m4/m4-1.4.21.tar.bz2"
+          ]
+        },
+        "version": "1.4.21"
+      },
+      "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv": {
+        "attr": "libxcrypt",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv"
+        ],
+        "description": "Extended crypt library for descrypt, md5crypt, bcrypt, and others",
+        "drvPath": "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv",
+        "homepage": "https://github.com/besser82/libxcrypt/",
+        "license": "LGPL-2.1-or-later",
+        "name": "libxcrypt-4.5.2",
+        "outputs": [
+          "out",
+          "man"
+        ],
+        "pname": "libxcrypt",
+        "source": {
+          "name": "libxcrypt-4.5.2.tar.xz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz"
+          ],
+          "rev": "",
+          "sha256": "sha256-cVE6McAaQovM1TZ6Mv2V8RXW2sUPtbYMd51ceUKuwHE=",
+          "submodules": false,
+          "url": "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz",
+          "urls": [
+            "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz"
+          ]
+        },
+        "version": "4.5.2"
+      },
+      "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv": {
+        "attr": "zlib",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Lossless data-compression library",
+        "drvPath": "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv",
+        "homepage": "https://zlib.net",
+        "license": "Zlib",
+        "name": "zlib-1.4",
+        "outputs": [
+          "out",
+          "dev",
+          "static"
+        ],
+        "pname": "zlib",
+        "source": {
+          "name": "zlib-1.4.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-At0Vl4NnenScBK290CtVuKK8x+BU9Rt2tUkZmpFq1YQ=",
+          "submodules": false,
+          "url": "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz",
+          "urls": [
+            "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz"
+          ]
+        },
+        "version": "1.4"
+      },
+      "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/6lvxansq8x2mkl6a6h133j2l3bbkjydd-gperf-3.3.drv": {
+        "attr": "gperf",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Perfect hash function generator",
+        "drvPath": "/nix/store/6lvxansq8x2mkl6a6h133j2l3bbkjydd-gperf-3.3.drv",
+        "homepage": "https://www.gnu.org/software/gperf/",
+        "license": "GPL-3.0-or-later",
+        "name": "gperf-3.3",
+        "outputs": [
+          "out"
+        ],
+        "pname": "gperf",
+        "source": {
+          "name": "gperf-3.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/gperf/gperf-3.3.tar.gz",
+            "https://ftp.nluug.nl/pub/gnu/gperf/gperf-3.3.tar.gz",
+            "https://mirrors.kernel.org/gnu/gperf/gperf-3.3.tar.gz",
+            "https://mirror.ibcp.fr/pub/gnu/gperf/gperf-3.3.tar.gz",
+            "https://mirror.dogado.de/gnu/gperf/gperf-3.3.tar.gz",
+            "https://mirror.tochlab.net/pub/gnu/gperf/gperf-3.3.tar.gz",
+            "https://ftp.gnu.org/pub/gnu/gperf/gperf-3.3.tar.gz",
+            "https://ftpmirror.gnu.org/gperf/gperf-3.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-/Yfgq6fkOuBUg3r9bNTbA6PyaT3rNhkIXm7Z2NlgStg=",
+          "submodules": false,
+          "url": "mirror://gnu/gperf/gperf-3.3.tar.gz",
+          "urls": [
+            "mirror://gnu/gperf/gperf-3.3.tar.gz"
+          ]
+        },
+        "version": "3.3"
+      },
+      "/nix/store/dcrhkcy75ys2kmbx5wivpaaxs9km5mra-file-5.48.drv": {
+        "attr": "file",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv"
+        ],
+        "description": "Program that shows the type of files",
+        "drvPath": "/nix/store/dcrhkcy75ys2kmbx5wivpaaxs9km5mra-file-5.48.drv",
+        "homepage": "https://darwinsys.com/file",
+        "license": "BSD-2-Clause",
+        "name": "file-5.48",
+        "outputs": [
+          "out",
+          "dev",
+          "man"
+        ],
+        "pname": "file",
+        "source": {
+          "name": "file-5.48.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://astron.com/pub/file/file-5.48.tar.gz",
+            "https://distfiles.macports.org/file/file-5.48.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-7RRlaIOyOjZLQFfAVZXZMlLam8Rz0wEGUZUZ0NoUEoM=",
+          "submodules": false,
+          "url": "",
+          "urls": [
+            "https://astron.com/pub/file/file-5.48.tar.gz",
+            "https://distfiles.macports.org/file/file-5.48.tar.gz"
+          ]
+        },
+        "version": "5.48"
+      },
+      "/nix/store/dw9kg96czm9j7di2f3rv32nyzjidb6va-texinfo-7.3.drv": {
+        "attr": "texinfo",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        ],
+        "description": "GNU documentation system",
+        "drvPath": "/nix/store/dw9kg96czm9j7di2f3rv32nyzjidb6va-texinfo-7.3.drv",
+        "homepage": "https://www.gnu.org/software/texinfo/",
+        "license": "GPL-3.0-or-later",
+        "name": "texinfo-7.3",
+        "outputs": [
+          "out"
+        ],
+        "pname": "texinfo",
+        "source": {
+          "name": "texinfo-7.3.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/texinfo/texinfo-7.3.tar.xz",
+            "https://ftp.nluug.nl/pub/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://mirrors.kernel.org/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://mirror.ibcp.fr/pub/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://mirror.dogado.de/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://mirror.tochlab.net/pub/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://ftp.gnu.org/pub/gnu/texinfo/texinfo-7.3.tar.xz",
+            "https://ftpmirror.gnu.org/texinfo/texinfo-7.3.tar.xz"
+          ],
+          "rev": "",
+          "sha256": "sha256-UfdOsPUc+phzuFJk391dRuiVfslbiPD7di9j2eFkxy4=",
+          "submodules": false,
+          "url": "mirror://gnu/texinfo/texinfo-7.3.tar.xz",
+          "urls": [
+            "mirror://gnu/texinfo/texinfo-7.3.tar.xz"
+          ]
+        },
+        "version": "7.3"
+      },
+      "/nix/store/gvy1s61mc12w9bgay397fnb6mwj1b4p0-autoconf-2.73.drv": {
+        "attr": "autoconf",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+          "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv",
+          "/nix/store/dw9kg96czm9j7di2f3rv32nyzjidb6va-texinfo-7.3.drv"
+        ],
+        "description": "Part of the GNU Build System",
+        "drvPath": "/nix/store/gvy1s61mc12w9bgay397fnb6mwj1b4p0-autoconf-2.73.drv",
+        "homepage": "https://www.gnu.org/software/autoconf/",
+        "license": "GPL-3.0-or-later",
+        "name": "autoconf-2.73",
+        "outputs": [
+          "out",
+          "doc"
+        ],
+        "pname": "autoconf",
+        "source": {
+          "name": "autoconf-2.73.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/autoconf/autoconf-2.73.tar.xz",
+            "https://ftp.nluug.nl/pub/gnu/autoconf/autoconf-2.73.tar.xz",
+            "https://mirrors.kernel.org/gnu/autoconf/autoconf-2.73.tar.xz",
+            "https://mirror.ibcp.fr/pub/gnu/autoconf/autoconf-2.73.tar.xz",
+            "https://mirror.dogado.de/gnu/autoconf/autoconf-2.73.tar.xz",
+            "https://mirror.tochlab.net/pub/gnu/autoconf/autoconf-2.73.tar.xz",
+            "https://ftp.gnu.org/pub/gnu/autoconf/autoconf-2.73.tar.xz",
+            "https://ftpmirror.gnu.org/autoconf/autoconf-2.73.tar.xz"
+          ],
+          "rev": "",
+          "sha256": "sha256-n9ZyschCX6wvpn+gR3uZCYcmi5D/NtXwFtrle+DWtS4=",
+          "submodules": false,
+          "url": "mirror://gnu/autoconf/autoconf-2.73.tar.xz",
+          "urls": [
+            "mirror://gnu/autoconf/autoconf-2.73.tar.xz"
+          ]
+        },
+        "version": "2.73"
+      },
+      "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv": {
+        "attr": "bash",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv"
+        ],
+        "description": "GNU Bourne-Again Shell, the de facto standard shell on Linux",
+        "drvPath": "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv",
+        "homepage": "https://www.gnu.org/software/bash/",
+        "license": "GPL-3.0-or-later",
+        "name": "bash-5.3p20",
+        "outputs": [
+          "out",
+          "dev",
+          "man",
+          "doc",
+          "info",
+          "debug"
+        ],
+        "pname": "bash",
+        "source": {
+          "name": "bash-5.3.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-DVzYaWX4aaJs9k9Lcb57lvkKO6iz104n6OnZ1VUPMbo=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz",
+          "urls": [
+            "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz"
+          ]
+        },
+        "version": "5.3p20"
+      },
+      "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv": {
+        "attr": "bison",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv",
+          "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv"
+        ],
+        "description": "Yacc-compatible parser generator",
+        "drvPath": "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv",
+        "homepage": "https://www.gnu.org/software/bison/",
+        "license": "GPL-3.0-or-later",
+        "name": "bison-3.8.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bison",
+        "source": {
+          "name": "bison-3.8.2.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-BsnhO99+sk1M62tZIFpPZ8LH5yExGWREMP6C+9FKCrs=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz",
+          "urls": [
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz"
+          ]
+        },
+        "version": "3.8.2"
+      },
+      "/nix/store/p8frjznrby4qhbdaba6jw7qxnk3rkmrq-boehm-gc-8.2.12.drv": {
+        "attr": "boehm-gc",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Boehm-Demers-Weiser conservative garbage collector for C and C++",
+        "drvPath": "/nix/store/p8frjznrby4qhbdaba6jw7qxnk3rkmrq-boehm-gc-8.2.12.drv",
+        "homepage": "https://hboehm.info/gc/",
+        "license": "Boehm-GC",
+        "name": "boehm-gc-8.2.12",
+        "outputs": [
+          "out",
+          "dev",
+          "doc",
+          "debug"
+        ],
+        "pname": "boehm-gc",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://github.com/bdwgc/bdwgc/archive/refs/tags/v8.2.12.tar.gz",
+            "https://github.com/bdwgc/bdwgc/archive/refs/tags/v8.2.12.tar.gz"
+          ],
+          "rev": "refs/tags/v8.2.12",
+          "sha256": "sha256-5yeAB5Y92YjOutwRXBJkMxoOLkmzmqIJs4PirKX89fE=",
+          "submodules": false,
+          "url": "https://github.com/bdwgc/bdwgc/archive/refs/tags/v8.2.12.tar.gz",
+          "urls": [
+            "https://github.com/bdwgc/bdwgc/archive/refs/tags/v8.2.12.tar.gz"
+          ]
+        },
+        "version": "8.2.12"
+      },
+      "/nix/store/ppsibskky9nfadvk5bkn9yx00snn3928-bison-3.8.2.drv": {
+        "attr": "bison",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+          "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv"
+        ],
+        "description": "Yacc-compatible parser generator",
+        "drvPath": "/nix/store/ppsibskky9nfadvk5bkn9yx00snn3928-bison-3.8.2.drv",
+        "homepage": "https://www.gnu.org/software/bison/",
+        "license": "GPL-3.0-or-later",
+        "name": "bison-3.8.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bison",
+        "source": {
+          "name": "bison-3.8.2.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz",
+            "https://ftp.nluug.nl/pub/gnu/bison/bison-3.8.2.tar.gz",
+            "https://mirrors.kernel.org/gnu/bison/bison-3.8.2.tar.gz",
+            "https://mirror.ibcp.fr/pub/gnu/bison/bison-3.8.2.tar.gz",
+            "https://mirror.dogado.de/gnu/bison/bison-3.8.2.tar.gz",
+            "https://mirror.tochlab.net/pub/gnu/bison/bison-3.8.2.tar.gz",
+            "https://ftp.gnu.org/pub/gnu/bison/bison-3.8.2.tar.gz",
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-BsnhO99+sk1M62tZIFpPZ8LH5yExGWREMP6C+9FKCrs=",
+          "submodules": false,
+          "url": "mirror://gnu/bison/bison-3.8.2.tar.gz",
+          "urls": [
+            "mirror://gnu/bison/bison-3.8.2.tar.gz"
+          ]
+        },
+        "version": "3.8.2"
+      },
+      "/nix/store/qb7x2wds1j3m79pzjsyk54hj63dljvbw-libpaper-2.2.8.drv": {
+        "attr": "libpaper",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Library for handling paper characteristics",
+        "drvPath": "/nix/store/qb7x2wds1j3m79pzjsyk54hj63dljvbw-libpaper-2.2.8.drv",
+        "homepage": "https://github.com/rrthomas/libpaper",
+        "license": "GPL-2.0-only OR GPL-3.0-or-later OR MIT OR ",
+        "name": "libpaper-2.2.8",
+        "outputs": [
+          "out"
+        ],
+        "pname": "libpaper",
+        "source": {
+          "name": "libpaper-2.2.8.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://github.com/rrthomas/libpaper/releases/download/v2.2.8/libpaper-2.2.8.tar.gz",
+            "https://github.com/rrthomas/libpaper/releases/download/v2.2.8/libpaper-2.2.8.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-HjMFcWkBkYdOykFex2iJ3RG6uYh6IwLWo2Zc0IHE13s=",
+          "submodules": false,
+          "url": "https://github.com/rrthomas/libpaper/releases/download/v2.2.8/libpaper-2.2.8.tar.gz",
+          "urls": [
+            "https://github.com/rrthomas/libpaper/releases/download/v2.2.8/libpaper-2.2.8.tar.gz"
+          ]
+        },
+        "version": "2.2.8"
+      },
+      "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv": {
+        "attr": "gnum4",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "GNU M4, a macro processor",
+        "drvPath": "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv",
+        "homepage": "https://www.gnu.org/software/m4/",
+        "license": "GPL-3.0-or-later",
+        "name": "gnum4-1.4.21",
+        "outputs": [
+          "out"
+        ],
+        "pname": "gnum4",
+        "source": {
+          "name": "m4-1.4.21.tar.bz2",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2"
+          ],
+          "rev": "",
+          "sha256": "sha256-3Eh+EdLwyeAVVbsa8mvk6umD7I8HJnRlBbQycYbrIfw=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2",
+          "urls": [
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2"
+          ]
+        },
+        "version": "1.4.21"
+      },
+      "/nix/store/vpgkmvcqs2n3lq0day8my9k3qhc6hxkw-a2ps-4.15.8.drv": {
+        "attr": "a2ps",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+          "/nix/store/6lvxansq8x2mkl6a6h133j2l3bbkjydd-gperf-3.3.drv",
+          "/nix/store/dcrhkcy75ys2kmbx5wivpaaxs9km5mra-file-5.48.drv",
+          "/nix/store/gvy1s61mc12w9bgay397fnb6mwj1b4p0-autoconf-2.73.drv",
+          "/nix/store/p8frjznrby4qhbdaba6jw7qxnk3rkmrq-boehm-gc-8.2.12.drv",
+          "/nix/store/ppsibskky9nfadvk5bkn9yx00snn3928-bison-3.8.2.drv",
+          "/nix/store/qb7x2wds1j3m79pzjsyk54hj63dljvbw-libpaper-2.2.8.drv"
+        ],
+        "description": "Anything to PostScript converter and pretty-printer",
+        "drvPath": "/nix/store/vpgkmvcqs2n3lq0day8my9k3qhc6hxkw-a2ps-4.15.8.drv",
+        "homepage": "https://www.gnu.org/software/a2ps/",
+        "license": "GPL-3.0-or-later",
+        "name": "a2ps-4.15.8",
+        "outputs": [
+          "out"
+        ],
+        "pname": "a2ps",
+        "source": {
+          "name": "a2ps-4.15.8.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/a2ps/a2ps-4.15.8.tar.gz",
+            "https://ftp.nluug.nl/pub/gnu/a2ps/a2ps-4.15.8.tar.gz",
+            "https://mirrors.kernel.org/gnu/a2ps/a2ps-4.15.8.tar.gz",
+            "https://mirror.ibcp.fr/pub/gnu/a2ps/a2ps-4.15.8.tar.gz",
+            "https://mirror.dogado.de/gnu/a2ps/a2ps-4.15.8.tar.gz",
+            "https://mirror.tochlab.net/pub/gnu/a2ps/a2ps-4.15.8.tar.gz",
+            "https://ftp.gnu.org/pub/gnu/a2ps/a2ps-4.15.8.tar.gz",
+            "https://ftpmirror.gnu.org/a2ps/a2ps-4.15.8.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-jRORWjbrv6jnsjazUMyBrccUrLIXoY6NjGB0fArTU/k=",
+          "submodules": false,
+          "url": "mirror://gnu/a2ps/a2ps-4.15.8.tar.gz",
+          "urls": [
+            "mirror://gnu/a2ps/a2ps-4.15.8.tar.gz"
+          ]
+        },
+        "version": "4.15.8"
+      }
+    },
+    "description": "Anything to PostScript converter and pretty-printer",
+    "drvPath": "/nix/store/vpgkmvcqs2n3lq0day8my9k3qhc6hxkw-a2ps-4.15.8.drv",
+    "homepage": "https://www.gnu.org/software/a2ps/",
+    "license": "GPL-3.0-or-later",
+    "name": "a2ps-4.15.8",
+    "outputs": [
+      "out"
+    ],
+    "pname": "a2ps",
+    "source": {
+      "name": "a2ps-4.15.8.tar.gz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "resolvedUrls": [
+        "https://ftpmirror.gnu.org/a2ps/a2ps-4.15.8.tar.gz",
+        "https://ftp.nluug.nl/pub/gnu/a2ps/a2ps-4.15.8.tar.gz",
+        "https://mirrors.kernel.org/gnu/a2ps/a2ps-4.15.8.tar.gz",
+        "https://mirror.ibcp.fr/pub/gnu/a2ps/a2ps-4.15.8.tar.gz",
+        "https://mirror.dogado.de/gnu/a2ps/a2ps-4.15.8.tar.gz",
+        "https://mirror.tochlab.net/pub/gnu/a2ps/a2ps-4.15.8.tar.gz",
+        "https://ftp.gnu.org/pub/gnu/a2ps/a2ps-4.15.8.tar.gz",
+        "https://ftpmirror.gnu.org/a2ps/a2ps-4.15.8.tar.gz"
+      ],
+      "rev": "",
+      "sha256": "sha256-jRORWjbrv6jnsjazUMyBrccUrLIXoY6NjGB0fArTU/k=",
+      "submodules": false,
+      "url": "mirror://gnu/a2ps/a2ps-4.15.8.tar.gz",
+      "urls": [
+        "mirror://gnu/a2ps/a2ps-4.15.8.tar.gz"
+      ]
+    },
+    "version": "4.15.8"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
