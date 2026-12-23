@@ -155,6 +155,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_7z2hashcat"
   },
+  "7zip-zstd": {
+    "attr": "_7zip-zstd",
+    "module": "nix_pkg_7zip_zstd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_7zip_zstd"
+  },
   "86box": {
     "attr": "_86Box",
     "module": "nix_pkg_86box",
@@ -3016,6 +3022,12 @@
     "module": "nix_arkpandora",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_arkpandora"
+  },
+  "asmc-linux": {
+    "attr": "dependency:/nix/store/hnwvyzygrngaq0vhzm4idna2b6zpcrxb-asmc-linux-2.41.drv",
+    "module": "nix_asmc_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asmc_linux"
   },
   "disnix-web-service": {
     "attr": "DisnixWebService",

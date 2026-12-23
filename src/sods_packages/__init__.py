@@ -31,6 +31,7 @@ from sods_packages.imported.nix_pkg_6tunnel import nix_pkg_6tunnel
 from sods_packages.imported.nix_pkg_7_segment_font import nix_pkg_7_segment_font
 from sods_packages.imported.nix_pkg_7kaa import nix_pkg_7kaa
 from sods_packages.imported.nix_pkg_7z2hashcat import nix_pkg_7z2hashcat
+from sods_packages.imported.nix_pkg_7zip_zstd import nix_pkg_7zip_zstd
 from sods_packages.imported.nix_pkg_86box import nix_pkg_86box
 from sods_packages.imported.nix_pkg_90secondportraits import nix_pkg_90secondportraits
 from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
@@ -508,6 +509,7 @@ from sods_packages.imported.nix_aritim_dark import nix_aritim_dark
 from sods_packages.imported.nix_arj import nix_arj
 from sods_packages.imported.nix_arkenfox_userjs import nix_arkenfox_userjs
 from sods_packages.imported.nix_arkpandora import nix_arkpandora
+from sods_packages.imported.nix_asmc_linux import nix_asmc_linux
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
@@ -558,6 +560,7 @@ PACKAGES: Map[str, Package] = Map([
   ('7-segment-font', nix_pkg_7_segment_font),
   ('7kaa', nix_pkg_7kaa),
   ('7z2hashcat', nix_pkg_7z2hashcat),
+  ('7zip-zstd', nix_pkg_7zip_zstd),
   ('86box', nix_pkg_86box),
   ('90secondportraits', nix_pkg_90secondportraits),
   ('915resolution', nix_pkg_915resolution),
@@ -1035,6 +1038,7 @@ PACKAGES: Map[str, Package] = Map([
   ('arj', nix_arj),
   ('arkenfox-userjs', nix_arkenfox_userjs),
   ('arkpandora', nix_arkpandora),
+  ('asmc-linux', nix_asmc_linux),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
   ('gtk-theme-framework', nix_gtk_theme_framework),
