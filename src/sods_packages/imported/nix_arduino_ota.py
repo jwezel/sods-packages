@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_go import nix_go
 
 nix_arduino_ota = package(
   name='arduino-ota',
@@ -12,12 +13,13 @@ nix_arduino_ota = package(
     name='source',
     sha256='0gwpl2pb2xlaylys1wjfnqcp380m1aszlz4anll32g3zwn8lr8qx',
     url='https://github.com/arduino/arduinoOTA/archive/refs/tags/1.4.1.tar.gz',
-    method='git-fetch',
-    commit='refs/tags/1.4.1',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
+  inputs=(
+    nix_go,
+  ),
   impure_host_toolchain=True,
   synopsis='Tool for uploading programs to Arduino boards over a network',
   home_page='https://github.com/arduino/arduinoOTA',

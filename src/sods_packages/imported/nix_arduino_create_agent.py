@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_go import nix_go
 
 nix_arduino_create_agent = package(
   name='arduino-create-agent',
@@ -12,12 +13,13 @@ nix_arduino_create_agent = package(
     name='source',
     sha256='04pjqkggr2y5ngf9r3a073hf2vivypjdqcd0v883qadsqw6cpgig',
     url='https://github.com/arduino/arduino-create-agent/archive/1.7.0.tar.gz',
-    method='git-fetch',
-    commit='1.7.0',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
+  inputs=(
+    nix_go,
+  ),
   impure_host_toolchain=True,
   synopsis='Agent to upload code to any USB connected Arduino board directly from the browser',
   home_page='https://github.com/arduino/arduino-create-agent',

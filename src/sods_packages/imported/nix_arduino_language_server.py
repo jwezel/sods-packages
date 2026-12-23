@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_go import nix_go
 
 nix_arduino_language_server = package(
   name='arduino-language-server',
@@ -12,12 +13,13 @@ nix_arduino_language_server = package(
     name='source',
     sha256='0m6n538lalp2hackjjvq319igrkl1cfpr7vz440bwv45jhkxn15p',
     url='https://github.com/arduino/arduino-language-server/archive/refs/tags/0.7.7.tar.gz',
-    method='git-fetch',
-    commit='refs/tags/0.7.7',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
+  inputs=(
+    nix_go,
+  ),
   impure_host_toolchain=True,
   synopsis='Arduino Language Server based on Clangd to Arduino code autocompletion',
   home_page='https://github.com/arduino/arduino-language-server',
