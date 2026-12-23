@@ -388,6 +388,7 @@ from sods_packages.imported.nix_adaptivecpp import nix_adaptivecpp
 from sods_packages.imported.nix_adbtuifm import nix_adbtuifm
 from sods_packages.imported.nix_adcli import nix_adcli
 from sods_packages.imported.nix_adcskiller import nix_adcskiller
+from sods_packages.imported.nix_add_bin_to_path_hook import nix_add_bin_to_path_hook
 from sods_packages.imported.nix_add_determinism import nix_add_determinism
 from sods_packages.imported.nix_addchain import nix_addchain
 from sods_packages.imported.nix_addic7ed_cli import nix_addic7ed_cli
@@ -3349,6 +3350,7 @@ PACKAGES: Map[str, Package] = Map([
   ('adbtuifm', nix_adbtuifm),
   ('adcli', nix_adcli),
   ('adcskiller', nix_adcskiller),
+  ('add-bin-to-path-hook', nix_add_bin_to_path_hook),
   ('add-determinism', nix_add_determinism),
   ('addchain', nix_addchain),
   ('addic7ed-cli', nix_addic7ed_cli),
@@ -4230,7 +4232,6 @@ PACKAGES: Map[str, Package] = Map([
   ('avr8-burn-omat', nix_avr8_burn_omat),
   ('avra', nix_avra),
   ('avrdude', nix_avrdude),
-  ('avro-c', nix_avro_c),
   ('avro-c++', nix_avro_c),
   ('avro-tools', nix_avro_tools),
   ('aw-watcher-steam', nix_aw_watcher_steam),

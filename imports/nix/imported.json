@@ -2320,6 +2320,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_adcskiller"
   },
+  "add-bin-to-path-hook": {
+    "attr": "addBinToPathHook",
+    "module": "nix_add_bin_to_path_hook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_add_bin_to_path_hook"
+  },
   "add-determinism": {
     "attr": "add-determinism",
     "module": "nix_add_determinism",
@@ -7703,13 +7709,10 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_avrdude"
   },
-  "avro-c": {
-    "attr": "avro-c",
-    "module": "nix_avro_c",
-    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "variable": "nix_avro_c"
-  },
   "avro-c++": {
+    "aliases": [
+      "avro-c"
+    ],
     "attr": "avro-cpp",
     "module": "nix_avro_c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
