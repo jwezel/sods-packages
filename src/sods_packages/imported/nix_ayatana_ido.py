@@ -5,7 +5,6 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_glib import nix_glib
 
 nix_ayatana_ido = package(
@@ -21,7 +20,6 @@ nix_ayatana_ido = package(
   build_system=cmake_build_system,
   inputs=(
     nix_gtk_3,
-    nix_cmake,
     nix_glib,
   ),
   impure_host_toolchain=True,
