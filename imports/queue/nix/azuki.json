@@ -1,0 +1,39 @@
+{
+  "attr": "azuki",
+  "error": "azuki: missing source metadata",
+  "metadata": {
+    "attr": "azuki",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/lr26c9rilmnxdyji6a37xylpf7y16qav-azuki-0-unstable-2021-07-02.drv": {
+        "attr": "azuki",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Azuki Font",
+        "drvPath": "/nix/store/lr26c9rilmnxdyji6a37xylpf7y16qav-azuki-0-unstable-2021-07-02.drv",
+        "homepage": "http://azukifont.com/font/azuki.html",
+        "license": "",
+        "name": "azuki-0-unstable-2021-07-02",
+        "outputs": [
+          "out"
+        ],
+        "pname": "azuki",
+        "source": null,
+        "version": "0-unstable-2021-07-02"
+      }
+    },
+    "description": "Azuki Font",
+    "drvPath": "/nix/store/lr26c9rilmnxdyji6a37xylpf7y16qav-azuki-0-unstable-2021-07-02.drv",
+    "homepage": "http://azukifont.com/font/azuki.html",
+    "license": "",
+    "name": "azuki-0-unstable-2021-07-02",
+    "outputs": [
+      "out"
+    ],
+    "pname": "azuki",
+    "source": null,
+    "version": "0-unstable-2021-07-02"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

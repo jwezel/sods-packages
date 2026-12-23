@@ -3731,6 +3731,36 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_awstats"
   },
+  "ayatana-webmail": {
+    "attr": "ayatana-webmail",
+    "module": "nix_ayatana_webmail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ayatana_webmail"
+  },
+  "azeret-mono": {
+    "attr": "azeret-mono",
+    "module": "nix_azeret_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_azeret_mono"
+  },
+  "azure-cli": {
+    "attr": "azure-cli",
+    "module": "nix_azure_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_azure_cli"
+  },
+  "azurefox": {
+    "attr": "azurefox",
+    "module": "nix_azurefox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_azurefox"
+  },
+  "b2sum": {
+    "attr": "b2sum",
+    "module": "nix_b2sum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_b2sum"
+  },
   "common-sense": {
     "attr": "dependency:/nix/store/4250jgr66d3snmbldmbr96znvizpl43x-perl5.42.3-common-sense-3.75.drv",
     "module": "nix_common_sense",

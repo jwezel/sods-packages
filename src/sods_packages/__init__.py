@@ -626,6 +626,11 @@ from sods_packages.imported.nix_awscli2 import nix_awscli2
 from sods_packages.imported.nix_awscurl import nix_awscurl
 from sods_packages.imported.nix_awslimitchecker import nix_awslimitchecker
 from sods_packages.imported.nix_awstats import nix_awstats
+from sods_packages.imported.nix_ayatana_webmail import nix_ayatana_webmail
+from sods_packages.imported.nix_azeret_mono import nix_azeret_mono
+from sods_packages.imported.nix_azure_cli import nix_azure_cli
+from sods_packages.imported.nix_azurefox import nix_azurefox
+from sods_packages.imported.nix_b2sum import nix_b2sum
 from sods_packages.imported.nix_common_sense import nix_common_sense
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -1310,6 +1315,11 @@ PACKAGES: Map[str, Package] = Map([
   ('awscurl', nix_awscurl),
   ('awslimitchecker', nix_awslimitchecker),
   ('awstats', nix_awstats),
+  ('ayatana-webmail', nix_ayatana_webmail),
+  ('azeret-mono', nix_azeret_mono),
+  ('azure-cli', nix_azure_cli),
+  ('azurefox', nix_azurefox),
+  ('b2sum', nix_b2sum),
   ('common-sense', nix_common_sense),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
