@@ -186,6 +186,9 @@
     "variable": "nix_pkg_81voltd"
   },
   "86box": {
+    "aliases": [
+      "_86Box"
+    ],
     "attr": "_86box",
     "module": "nix_pkg_86box",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
