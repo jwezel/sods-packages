@@ -538,6 +538,7 @@ from sods_packages.imported.nix_asciidoc import nix_asciidoc
 from sods_packages.imported.nix_asciidoc_full import nix_asciidoc_full
 from sods_packages.imported.nix_asciidoc_full_with_plugins import nix_asciidoc_full_with_plugins
 from sods_packages.imported.nix_asciimol import nix_asciimol
+from sods_packages.imported.nix_asl import nix_asl
 from sods_packages.imported.nix_asmc_linux import nix_asmc_linux
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -1129,6 +1130,7 @@ PACKAGES: Map[str, Package] = Map([
   ('asciidoc-full', nix_asciidoc_full),
   ('asciidoc-full-with-plugins', nix_asciidoc_full_with_plugins),
   ('asciimol', nix_asciimol),
+  ('asl', nix_asl),
   ('asmc-linux', nix_asmc_linux),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),

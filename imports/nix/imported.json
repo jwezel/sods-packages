@@ -3197,6 +3197,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_asciimol"
   },
+  "asl": {
+    "attr": "asl",
+    "module": "nix_asl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asl"
+  },
   "asmc-linux": {
     "attr": "dependency:/nix/store/hnwvyzygrngaq0vhzm4idna2b6zpcrxb-asmc-linux-2.41.drv",
     "module": "nix_asmc_linux",
