@@ -4,12 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_curl import nix_curl
-from sods.pkgs import sqlite
-from sods_packages.imported.nix_rustc import nix_rustc
-from sods_packages.imported.nix_openssl import nix_openssl
-from sods_packages.imported.nix_cargo import nix_cargo
-from sods_packages.imported.nix_libgit2 import nix_libgit2
 
 nix_cargo_c = package(
   name='cargo-c',
@@ -22,14 +16,6 @@ nix_cargo_c = package(
     directory=True,
   ),
   build_system=cargo_build_system,
-  inputs=(
-    nix_curl,
-    sqlite,
-    nix_rustc,
-    nix_openssl,
-    nix_cargo,
-    nix_libgit2,
-  ),
   impure_host_toolchain=True,
   synopsis='Cargo subcommand to build and install C-ABI compatible dynamic and static libraries',
   home_page='https://github.com/lu-zero/cargo-c',

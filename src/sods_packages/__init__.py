@@ -2335,6 +2335,7 @@ from sods_packages.imported.nix_boot import nix_boot
 from sods_packages.imported.nix_bootc import nix_bootc
 from sods_packages.imported.nix_bootdev_cli import nix_bootdev_cli
 from sods_packages.imported.nix_bootil import nix_bootil
+from sods_packages.imported.nix_bootimage import nix_bootimage
 from sods_packages.imported.nix_bootiso import nix_bootiso
 from sods_packages.imported.nix_bootloadhid import nix_bootloadhid
 from sods_packages.imported.nix_bootmac import nix_bootmac
@@ -2770,8 +2771,31 @@ from sods_packages.imported.nix_cargo_apk import nix_cargo_apk
 from sods_packages.imported.nix_cargo_arc import nix_cargo_arc
 from sods_packages.imported.nix_cargo_audit import nix_cargo_audit
 from sods_packages.imported.nix_cargo_auditable import nix_cargo_auditable
+from sods_packages.imported.nix_cargo_autoinherit import nix_cargo_autoinherit
+from sods_packages.imported.nix_cargo_bazel import nix_cargo_bazel
+from sods_packages.imported.nix_cargo_benchcmp import nix_cargo_benchcmp
+from sods_packages.imported.nix_cargo_binstall import nix_cargo_binstall
+from sods_packages.imported.nix_cargo_binutils import nix_cargo_binutils
+from sods_packages.imported.nix_cargo_bisect_rustc import nix_cargo_bisect_rustc
+from sods_packages.imported.nix_cargo_bitbake import nix_cargo_bitbake
+from sods_packages.imported.nix_cargo_bloat import nix_cargo_bloat
+from sods_packages.imported.nix_cargo_bolero import nix_cargo_bolero
 from sods_packages.imported.nix_cargo_bootstrap import nix_cargo_bootstrap
+from sods_packages.imported.nix_cargo_bump import nix_cargo_bump
+from sods_packages.imported.nix_cargo_bundle import nix_cargo_bundle
+from sods_packages.imported.nix_cargo_bundle_licenses import nix_cargo_bundle_licenses
 from sods_packages.imported.nix_cargo_c import nix_cargo_c
+from sods_packages.imported.nix_cargo_cache import nix_cargo_cache
+from sods_packages.imported.nix_cargo_careful import nix_cargo_careful
+from sods_packages.imported.nix_cargo_chef import nix_cargo_chef
+from sods_packages.imported.nix_cargo_clean_all import nix_cargo_clean_all
+from sods_packages.imported.nix_cargo_clean_recursive import nix_cargo_clean_recursive
+from sods_packages.imported.nix_cargo_clone import nix_cargo_clone
+from sods_packages.imported.nix_cargo_codspeed import nix_cargo_codspeed
+from sods_packages.imported.nix_cargo_component import nix_cargo_component
+from sods_packages.imported.nix_cargo_cooldown import nix_cargo_cooldown
+from sods_packages.imported.nix_cargo_cranky import nix_cargo_cranky
+from sods_packages.imported.nix_cargo_crev import nix_cargo_crev
 from sods_packages.imported.nix_casadi import nix_casadi
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
 from sods_packages.imported.nix_casilda import nix_casilda
@@ -7408,6 +7432,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bootc', nix_bootc),
   ('bootdev-cli', nix_bootdev_cli),
   ('bootil', nix_bootil),
+  ('bootimage', nix_bootimage),
   ('bootiso', nix_bootiso),
   ('bootloadhid', nix_bootloadhid),
   ('bootmac', nix_bootmac),
@@ -7843,8 +7868,31 @@ PACKAGES: Map[str, Package] = Map([
   ('cargo-arc', nix_cargo_arc),
   ('cargo-audit', nix_cargo_audit),
   ('cargo-auditable', nix_cargo_auditable),
+  ('cargo-autoinherit', nix_cargo_autoinherit),
+  ('cargo-bazel', nix_cargo_bazel),
+  ('cargo-benchcmp', nix_cargo_benchcmp),
+  ('cargo-binstall', nix_cargo_binstall),
+  ('cargo-binutils', nix_cargo_binutils),
+  ('cargo-bisect-rustc', nix_cargo_bisect_rustc),
+  ('cargo-bitbake', nix_cargo_bitbake),
+  ('cargo-bloat', nix_cargo_bloat),
+  ('cargo-bolero', nix_cargo_bolero),
   ('cargo-bootstrap', nix_cargo_bootstrap),
+  ('cargo-bump', nix_cargo_bump),
+  ('cargo-bundle', nix_cargo_bundle),
+  ('cargo-bundle-licenses', nix_cargo_bundle_licenses),
   ('cargo-c', nix_cargo_c),
+  ('cargo-cache', nix_cargo_cache),
+  ('cargo-careful', nix_cargo_careful),
+  ('cargo-chef', nix_cargo_chef),
+  ('cargo-clean-all', nix_cargo_clean_all),
+  ('cargo-clean-recursive', nix_cargo_clean_recursive),
+  ('cargo-clone', nix_cargo_clone),
+  ('cargo-codspeed', nix_cargo_codspeed),
+  ('cargo-component', nix_cargo_component),
+  ('cargo-cooldown', nix_cargo_cooldown),
+  ('cargo-cranky', nix_cargo_cranky),
+  ('cargo-crev', nix_cargo_crev),
   ('casadi', nix_casadi),
   ('case-insensitive', nix_case_insensitive),
   ('casilda', nix_casilda),
