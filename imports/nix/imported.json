@@ -4354,6 +4354,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aider_chat"
   },
+  "aider-chat-bedrock": {
+    "attr": "aider-chat-with-bedrock",
+    "module": "nix_aider_chat_bedrock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aider_chat_bedrock"
+  },
   "aiger": {
     "attr": "aiger",
     "module": "nix_aiger",
