@@ -3761,6 +3761,69 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_b2sum"
   },
+  "b4": {
+    "attr": "b4",
+    "module": "nix_b4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_b4"
+  },
+  "b43-firmware": {
+    "attr": "b43Firmware_5_1_138",
+    "module": "nix_b43_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_b43_firmware"
+  },
+  "b43-fwcutter": {
+    "aliases": [
+      "b43FirmwareCutter"
+    ],
+    "attr": "b43-fwcutter",
+    "module": "nix_b43_fwcutter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_b43_fwcutter"
+  },
+  "b43Firmware_6_30_163_46": {
+    "attr": "b43Firmware_6_30_163_46",
+    "module": "nix_b43Firmware_6_30_163_46",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_b43Firmware_6_30_163_46"
+  },
+  "b612": {
+    "attr": "b612",
+    "module": "nix_b612",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_b612"
+  },
+  "babeld": {
+    "attr": "babeld",
+    "module": "nix_babeld",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_babeld"
+  },
+  "babelstone-han": {
+    "attr": "babelstone-han",
+    "module": "nix_babelstone_han",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_babelstone_han"
+  },
+  "baboossh": {
+    "attr": "baboossh",
+    "module": "nix_baboossh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_baboossh"
+  },
+  "backblaze-b2": {
+    "attr": "backblaze-b2",
+    "module": "nix_backblaze_b2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_backblaze_b2"
+  },
+  "backgroundremover": {
+    "attr": "backgroundremover",
+    "module": "nix_backgroundremover",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_backgroundremover"
+  },
   "common-sense": {
     "attr": "dependency:/nix/store/4250jgr66d3snmbldmbr96znvizpl43x-perl5.42.3-common-sense-3.75.drv",
     "module": "nix_common_sense",

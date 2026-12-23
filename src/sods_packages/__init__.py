@@ -631,6 +631,16 @@ from sods_packages.imported.nix_azeret_mono import nix_azeret_mono
 from sods_packages.imported.nix_azure_cli import nix_azure_cli
 from sods_packages.imported.nix_azurefox import nix_azurefox
 from sods_packages.imported.nix_b2sum import nix_b2sum
+from sods_packages.imported.nix_b4 import nix_b4
+from sods_packages.imported.nix_b43_firmware import nix_b43_firmware
+from sods_packages.imported.nix_b43_fwcutter import nix_b43_fwcutter
+from sods_packages.imported.nix_b43Firmware_6_30_163_46 import nix_b43Firmware_6_30_163_46
+from sods_packages.imported.nix_b612 import nix_b612
+from sods_packages.imported.nix_babeld import nix_babeld
+from sods_packages.imported.nix_babelstone_han import nix_babelstone_han
+from sods_packages.imported.nix_baboossh import nix_baboossh
+from sods_packages.imported.nix_backblaze_b2 import nix_backblaze_b2
+from sods_packages.imported.nix_backgroundremover import nix_backgroundremover
 from sods_packages.imported.nix_common_sense import nix_common_sense
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
@@ -1320,6 +1330,16 @@ PACKAGES: Map[str, Package] = Map([
   ('azure-cli', nix_azure_cli),
   ('azurefox', nix_azurefox),
   ('b2sum', nix_b2sum),
+  ('b4', nix_b4),
+  ('b43-firmware', nix_b43_firmware),
+  ('b43-fwcutter', nix_b43_fwcutter),
+  ('b43Firmware_6_30_163_46', nix_b43Firmware_6_30_163_46),
+  ('b612', nix_b612),
+  ('babeld', nix_babeld),
+  ('babelstone-han', nix_babelstone_han),
+  ('baboossh', nix_baboossh),
+  ('backblaze-b2', nix_backblaze_b2),
+  ('backgroundremover', nix_backgroundremover),
   ('common-sense', nix_common_sense),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
