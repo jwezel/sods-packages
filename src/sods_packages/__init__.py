@@ -43,6 +43,7 @@ from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
 from sods_packages.imported.nix_pkg_9base import nix_pkg_9base
 from sods_packages.imported.nix_pkg_9menu import nix_pkg_9menu
 from sods_packages.imported.nix_pkg_9ptls import nix_pkg_9ptls
+from sods_packages.imported.nix_pkg_9router import nix_pkg_9router
 from sods_packages.imported.nix_ANTs import nix_ANTs
 from sods_packages.imported.nix_Albatross import nix_Albatross
 from sods_packages.imported.nix_sdl2 import nix_sdl2
@@ -550,6 +551,7 @@ from sods_packages.imported.nix_marathon_pheonix import nix_marathon_pheonix
 from sods_packages.imported.nix_marathon_red import nix_marathon_red
 from sods_packages.imported.nix_mma import nix_mma
 from sods_packages.imported.nix_modemmanager import nix_modemmanager
+from sods_packages.imported.nix_nodejs import nix_nodejs
 from sods_packages.imported.nix_openal_soft import nix_openal_soft
 from sods_packages.imported.nix_opentracker import nix_opentracker
 from sods_packages.imported.nix_pathways_into_darkness import nix_pathways_into_darkness
@@ -606,6 +608,7 @@ PACKAGES: Map[str, Package] = Map([
   ('9base', nix_pkg_9base),
   ('9menu', nix_pkg_9menu),
   ('9ptls', nix_pkg_9ptls),
+  ('9router', nix_pkg_9router),
   ('ANTs', nix_ANTs),
   ('Albatross', nix_Albatross),
   ('SDL2', nix_sdl2),
@@ -1113,6 +1116,7 @@ PACKAGES: Map[str, Package] = Map([
   ('marathon-red', nix_marathon_red),
   ('mma', nix_mma),
   ('modemmanager', nix_modemmanager),
+  ('nodejs', nix_nodejs),
   ('openal-soft', nix_openal_soft),
   ('opentracker', nix_opentracker),
   ('pathways-into-darkness', nix_pathways_into_darkness),

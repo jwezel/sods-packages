@@ -227,6 +227,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_9ptls"
   },
+  "9router": {
+    "attr": "_9router",
+    "module": "nix_pkg_9router",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_9router"
+  },
   "ANTs": {
     "attr": "ants",
     "module": "nix_ANTs",
@@ -3268,6 +3274,12 @@
     "module": "nix_modemmanager",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_modemmanager"
+  },
+  "nodejs": {
+    "attr": "dependency:local/nodejs-24.22.3",
+    "module": "nix_nodejs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nodejs"
   },
   "openal-soft": {
     "attr": "dependency:local/openal-soft-1.24.3",
