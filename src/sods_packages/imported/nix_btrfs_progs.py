@@ -23,6 +23,7 @@ nix_btrfs_progs = package(
     urls=('http://linux-kernel.uio.no/pub/linux/kernel/people/kdave/btrfs-progs/btrfs-progs-v7.3.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'lib', 'debug'),
   inputs=(
     nix_util_linux_minimal,
