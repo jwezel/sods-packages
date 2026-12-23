@@ -48,6 +48,7 @@ from sods_packages.imported.nix_pkg_9ptls import nix_pkg_9ptls
 from sods_packages.imported.nix_pkg_9router import nix_pkg_9router
 from sods_packages.imported.nix_ANTs import nix_ANTs
 from sods_packages.imported.nix_Albatross import nix_Albatross
+from sods_packages.imported.nix_AutomaticComponentToolkit import nix_AutomaticComponentToolkit
 from sods_packages.imported.nix_CPAN_Meta_Check import nix_CPAN_Meta_Check
 from sods_packages.imported.nix_Canary_Stability import nix_Canary_Stability
 from sods_packages.imported.nix_Capture_Tiny import nix_Capture_Tiny
@@ -610,12 +611,20 @@ from sods_packages.imported.nix_assh import nix_assh
 from sods_packages.imported.nix_assign_lb_ip import nix_assign_lb_ip
 from sods_packages.imported.nix_assyrian import nix_assyrian
 from sods_packages.imported.nix_astartectl import nix_astartectl
+from sods_packages.imported.nix_astrolog import nix_astrolog
+from sods_packages.imported.nix_athens import nix_athens
 from sods_packages.imported.nix_atkinson_hyperlegible import nix_atkinson_hyperlegible
 from sods_packages.imported.nix_atkinson_hyperlegible_mono import nix_atkinson_hyperlegible_mono
 from sods_packages.imported.nix_atkinson_hyperlegible_next import nix_atkinson_hyperlegible_next
 from sods_packages.imported.nix_atkinson_monolegible import nix_atkinson_monolegible
+from sods_packages.imported.nix_atlantis import nix_atlantis
+from sods_packages.imported.nix_atlas import nix_atlas
 from sods_packages.imported.nix_atlauncher import nix_atlauncher
+from sods_packages.imported.nix_atmos import nix_atmos
 from sods_packages.imported.nix_atomic_operator import nix_atomic_operator
+from sods_packages.imported.nix_atomic_swap import nix_atomic_swap
+from sods_packages.imported.nix_atool import nix_atool
+from sods_packages.imported.nix_atproto_goat import nix_atproto_goat
 from sods_packages.imported.nix_ats_acc import nix_ats_acc
 from sods_packages.imported.nix_ats2 import nix_ats2
 from sods_packages.imported.nix_attempto_clex import nix_attempto_clex
@@ -623,14 +632,24 @@ from sods_packages.imported.nix_audible_cli import nix_audible_cli
 from sods_packages.imported.nix_audiness import nix_audiness
 from sods_packages.imported.nix_audiomatch import nix_audiomatch
 from sods_packages.imported.nix_audiosource import nix_audiosource
+from sods_packages.imported.nix_auditbeat import nix_auditbeat
+from sods_packages.imported.nix_augustus_go import nix_augustus_go
 from sods_packages.imported.nix_aurulent_sans import nix_aurulent_sans
 from sods_packages.imported.nix_ausweiskopie import nix_ausweiskopie
+from sods_packages.imported.nix_auth0_cli import nix_auth0_cli
+from sods_packages.imported.nix_authelia import nix_authelia
+from sods_packages.imported.nix_authz0 import nix_authz0
 from sods_packages.imported.nix_auto_cpufreq import nix_auto_cpufreq
 from sods_packages.imported.nix_autobloody import nix_autobloody
+from sods_packages.imported.nix_autobrr import nix_autobrr
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_autodock_vina import nix_autodock_vina
 from sods_packages.imported.nix_autoenv import nix_autoenv
 from sods_packages.imported.nix_autoflake import nix_autoflake
 from sods_packages.imported.nix_autokey import nix_autokey
 from sods_packages.imported.nix_automysqlbackup import nix_automysqlbackup
+from sods_packages.imported.nix_autorestic import nix_autorestic
+from sods_packages.imported.nix_autospotting import nix_autospotting
 from sods_packages.imported.nix_autosuspend import nix_autosuspend
 from sods_packages.imported.nix_autotalent import nix_autotalent
 from sods_packages.imported.nix_autotiling import nix_autotiling
@@ -676,6 +695,13 @@ from sods_packages.imported.nix_bagels import nix_bagels
 from sods_packages.imported.nix_baikal import nix_baikal
 from sods_packages.imported.nix_bakelite import nix_bakelite
 from sods_packages.imported.nix_bakoma_ttf import nix_bakoma_ttf
+from sods_packages.imported.nix_ballerina import nix_ballerina
+from sods_packages.imported.nix_balls import nix_balls
+from sods_packages.imported.nix_bambuddy import nix_bambuddy
+from sods_packages.imported.nix_bandcamp_collection_downloader import nix_bandcamp_collection_downloader
+from sods_packages.imported.nix_bandcampsync import nix_bandcampsync
+from sods_packages.imported.nix_boost import nix_boost
+from sods_packages.imported.nix_boost_build import nix_boost_build
 from sods_packages.imported.nix_common_sense import nix_common_sense
 from sods_packages.imported.nix_composer import nix_composer
 from sods_packages.imported.nix_composer_phar import nix_composer_phar
@@ -691,6 +717,7 @@ from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_go import nix_go
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
+from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_ipscan import nix_ipscan
 from sods_packages.imported.nix_kanata_config_aekeynox import nix_kanata_config_aekeynox
 from sods_packages.imported.nix_lastools import nix_lastools
@@ -790,6 +817,7 @@ PACKAGES: Map[str, Package] = Map([
   ('9router', nix_pkg_9router),
   ('ANTs', nix_ANTs),
   ('Albatross', nix_Albatross),
+  ('AutomaticComponentToolkit', nix_AutomaticComponentToolkit),
   ('CPAN-Meta-Check', nix_CPAN_Meta_Check),
   ('Canary-Stability', nix_Canary_Stability),
   ('Capture-Tiny', nix_Capture_Tiny),
@@ -1352,12 +1380,20 @@ PACKAGES: Map[str, Package] = Map([
   ('assign-lb-ip', nix_assign_lb_ip),
   ('assyrian', nix_assyrian),
   ('astartectl', nix_astartectl),
+  ('astrolog', nix_astrolog),
+  ('athens', nix_athens),
   ('atkinson-hyperlegible', nix_atkinson_hyperlegible),
   ('atkinson-hyperlegible-mono', nix_atkinson_hyperlegible_mono),
   ('atkinson-hyperlegible-next', nix_atkinson_hyperlegible_next),
   ('atkinson-monolegible', nix_atkinson_monolegible),
+  ('atlantis', nix_atlantis),
+  ('atlas', nix_atlas),
   ('atlauncher', nix_atlauncher),
+  ('atmos', nix_atmos),
   ('atomic-operator', nix_atomic_operator),
+  ('atomic-swap', nix_atomic_swap),
+  ('atool', nix_atool),
+  ('atproto-goat', nix_atproto_goat),
   ('ats-acc', nix_ats_acc),
   ('ats2', nix_ats2),
   ('attempto-clex', nix_attempto_clex),
@@ -1365,14 +1401,24 @@ PACKAGES: Map[str, Package] = Map([
   ('audiness', nix_audiness),
   ('audiomatch', nix_audiomatch),
   ('audiosource', nix_audiosource),
+  ('auditbeat', nix_auditbeat),
+  ('augustus-go', nix_augustus_go),
   ('aurulent-sans', nix_aurulent_sans),
   ('ausweiskopie', nix_ausweiskopie),
+  ('auth0-cli', nix_auth0_cli),
+  ('authelia', nix_authelia),
+  ('authz0', nix_authz0),
   ('auto-cpufreq', nix_auto_cpufreq),
   ('autobloody', nix_autobloody),
+  ('autobrr', nix_autobrr),
+  ('autoconf', nix_autoconf),
+  ('autodock-vina', nix_autodock_vina),
   ('autoenv', nix_autoenv),
   ('autoflake', nix_autoflake),
   ('autokey', nix_autokey),
   ('automysqlbackup', nix_automysqlbackup),
+  ('autorestic', nix_autorestic),
+  ('autospotting', nix_autospotting),
   ('autosuspend', nix_autosuspend),
   ('autotalent', nix_autotalent),
   ('autotiling', nix_autotiling),
@@ -1418,6 +1464,13 @@ PACKAGES: Map[str, Package] = Map([
   ('baikal', nix_baikal),
   ('bakelite', nix_bakelite),
   ('bakoma-ttf', nix_bakoma_ttf),
+  ('ballerina', nix_ballerina),
+  ('balls', nix_balls),
+  ('bambuddy', nix_bambuddy),
+  ('bandcamp-collection-downloader', nix_bandcamp_collection_downloader),
+  ('bandcampsync', nix_bandcampsync),
+  ('boost', nix_boost),
+  ('boost-build', nix_boost_build),
   ('common-sense', nix_common_sense),
   ('composer', nix_composer),
   ('composer-phar', nix_composer_phar),
@@ -1433,6 +1486,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gnum4', nix_gnum4),
   ('go', nix_go),
   ('gtk-theme-framework', nix_gtk_theme_framework),
+  ('icu4c', nix_icu4c),
   ('ipscan', nix_ipscan),
   ('kanata-config-aekeynox', nix_kanata_config_aekeynox),
   ('lastools', nix_lastools),
