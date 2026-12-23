@@ -542,6 +542,7 @@ from sods_packages.imported.nix_asl import nix_asl
 from sods_packages.imported.nix_asmc_linux import nix_asmc_linux
 from sods_packages.imported.nix_asn import nix_asn
 from sods_packages.imported.nix_asn1editor import nix_asn1editor
+from sods_packages.imported.nix_assyrian import nix_assyrian
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -1136,6 +1137,7 @@ PACKAGES: Map[str, Package] = Map([
   ('asmc-linux', nix_asmc_linux),
   ('asn', nix_asn),
   ('asn1editor', nix_asn1editor),
+  ('assyrian', nix_assyrian),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
