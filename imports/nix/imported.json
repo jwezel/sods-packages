@@ -16415,6 +16415,64 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_calver"
   },
+  "calyx-vpn": {
+    "attr": "calyx-vpn",
+    "module": "nix_calyx_vpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_calyx_vpn"
+  },
+  "cambalache": {
+    "attr": "cambalache",
+    "module": "nix_cambalache",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cambalache"
+  },
+  "cambia": {
+    "attr": "cambia",
+    "module": "nix_cambia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cambia"
+  },
+  "cambrinary": {
+    "attr": "cambrinary",
+    "module": "nix_cambrinary",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cambrinary"
+  },
+  "camera-streamer": {
+    "attr": "camera-streamer",
+    "module": "nix_camera_streamer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_camera_streamer"
+  },
+  "cameractrls": {
+    "aliases": [
+      "cameractrls-gtk3",
+      "cameractrls-gtk4"
+    ],
+    "attr": "cameractrls",
+    "module": "nix_cameractrls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cameractrls"
+  },
+  "cameradar": {
+    "attr": "cameradar",
+    "module": "nix_cameradar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cameradar"
+  },
+  "camilladsp": {
+    "attr": "camilladsp",
+    "module": "nix_camilladsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_camilladsp"
+  },
+  "camingo-code": {
+    "attr": "camingo-code",
+    "module": "nix_camingo_code",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_camingo_code"
+  },
   "camlimages": {
     "attr": "dependency:/nix/store/b0cf0ragl4kbxsna6c2jvhgw5nkc00rf-ocaml4.14.5-camlimages-5.0.5.drv",
     "module": "nix_camlimages",
@@ -16426,6 +16484,90 @@
     "module": "nix_camlp_streams",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_camlp_streams"
+  },
+  "camset": {
+    "attr": "camset",
+    "module": "nix_camset",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_camset"
+  },
+  "camunda-modeler": {
+    "attr": "camunda-modeler",
+    "module": "nix_camunda_modeler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_camunda_modeler"
+  },
+  "can-utils": {
+    "attr": "can-utils",
+    "module": "nix_can_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_can_utils"
+  },
+  "canaille": {
+    "attr": "canaille",
+    "module": "nix_canaille",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_canaille"
+  },
+  "canard": {
+    "attr": "canard",
+    "module": "nix_canard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_canard"
+  },
+  "candle": {
+    "attr": "candle",
+    "module": "nix_candle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_candle"
+  },
+  "candy-icons": {
+    "attr": "candy-icons",
+    "module": "nix_candy_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_candy_icons"
+  },
+  "caneda": {
+    "attr": "caneda",
+    "module": "nix_caneda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_caneda"
+  },
+  "canfigger": {
+    "attr": "canfigger",
+    "module": "nix_canfigger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_canfigger"
+  },
+  "cannelloni": {
+    "attr": "cannelloni",
+    "module": "nix_cannelloni",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cannelloni"
+  },
+  "cano": {
+    "attr": "cano",
+    "module": "nix_cano",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cano"
+  },
+  "canokey-qemu": {
+    "attr": "canokey-qemu",
+    "module": "nix_canokey_qemu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_canokey_qemu"
+  },
+  "canokey-usbip": {
+    "attr": "canokey-usbip",
+    "module": "nix_canokey_usbip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_canokey_usbip"
+  },
+  "canon-capt": {
+    "attr": "canon-capt",
+    "module": "nix_canon_capt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_canon_capt"
   },
   "capnproto": {
     "attr": "dependency:/nix/store/bjvb8pnbwjjrbfmz4rijljhnfv21n282-capnproto-1.5.0.drv",
@@ -16474,6 +16616,12 @@
     "module": "nix_case_insensitive",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_case_insensitive"
+  },
+  "casilda": {
+    "attr": "dependency:/nix/store/17ymsb8bnkd4h7c3jp10ycfqh3k3dmaq-casilda-1.2.2.drv",
+    "module": "nix_casilda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_casilda"
   },
   "cassava": {
     "attr": "dependency:/nix/store/nfsx6f57yzazz0624m6px0x44392ax0k-cassava-0.5.4.1.drv",
@@ -22853,6 +23001,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_littleutils"
   },
+  "live555": {
+    "attr": "dependency:/nix/store/xpk8w00mkrwnrj6v7kfhibd6jcd6q65j-live555-2026.12.04.drv",
+    "module": "nix_live555",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_live555"
+  },
   "lksctp-tools": {
     "attr": "dependency:/nix/store/iijhw5x59j2gx78xdqhc45z342q9xqsp-lksctp-tools-1.0.21.drv",
     "module": "nix_lksctp_tools",
@@ -26425,6 +26579,12 @@
     "module": "nix_quirc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_quirc"
+  },
+  "qwt": {
+    "attr": "dependency:/nix/store/m7w4mc7diq5v8jg24g6m4pkrk5zjx1nn-qwt-6.1.6.drv",
+    "module": "nix_qwt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qwt"
   },
   "ragel": {
     "attr": "dependency:/nix/store/9k00g45m1hqrk0ijc1ck04jzj89ql7hy-ragel-6.10.drv",

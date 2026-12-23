@@ -2699,8 +2699,31 @@ from sods_packages.imported.nix_calligraphy import nix_calligraphy
 from sods_packages.imported.nix_calligraplan import nix_calligraplan
 from sods_packages.imported.nix_calls import nix_calls
 from sods_packages.imported.nix_calver import nix_calver
+from sods_packages.imported.nix_calyx_vpn import nix_calyx_vpn
+from sods_packages.imported.nix_cambalache import nix_cambalache
+from sods_packages.imported.nix_cambia import nix_cambia
+from sods_packages.imported.nix_cambrinary import nix_cambrinary
+from sods_packages.imported.nix_camera_streamer import nix_camera_streamer
+from sods_packages.imported.nix_cameractrls import nix_cameractrls
+from sods_packages.imported.nix_cameradar import nix_cameradar
+from sods_packages.imported.nix_camilladsp import nix_camilladsp
+from sods_packages.imported.nix_camingo_code import nix_camingo_code
 from sods_packages.imported.nix_camlimages import nix_camlimages
 from sods_packages.imported.nix_camlp_streams import nix_camlp_streams
+from sods_packages.imported.nix_camset import nix_camset
+from sods_packages.imported.nix_camunda_modeler import nix_camunda_modeler
+from sods_packages.imported.nix_can_utils import nix_can_utils
+from sods_packages.imported.nix_canaille import nix_canaille
+from sods_packages.imported.nix_canard import nix_canard
+from sods_packages.imported.nix_candle import nix_candle
+from sods_packages.imported.nix_candy_icons import nix_candy_icons
+from sods_packages.imported.nix_caneda import nix_caneda
+from sods_packages.imported.nix_canfigger import nix_canfigger
+from sods_packages.imported.nix_cannelloni import nix_cannelloni
+from sods_packages.imported.nix_cano import nix_cano
+from sods_packages.imported.nix_canokey_qemu import nix_canokey_qemu
+from sods_packages.imported.nix_canokey_usbip import nix_canokey_usbip
+from sods_packages.imported.nix_canon_capt import nix_canon_capt
 from sods_packages.imported.nix_capnproto import nix_capnproto
 from sods_packages.imported.nix_capstone import nix_capstone
 from sods_packages.imported.nix_capturer import nix_capturer
@@ -2709,6 +2732,7 @@ from sods_packages.imported.nix_cargo_bootstrap import nix_cargo_bootstrap
 from sods_packages.imported.nix_cargo_c import nix_cargo_c
 from sods_packages.imported.nix_casadi import nix_casadi
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_casilda import nix_casilda
 from sods_packages.imported.nix_cassava import nix_cassava
 from sods_packages.imported.nix_catch2 import nix_catch2
 from sods_packages.imported.nix_cattrs import nix_cattrs
@@ -3772,6 +3796,7 @@ from sods_packages.imported.nix_linux_pam import nix_linux_pam
 from sods_packages.imported.nix_lirc import nix_lirc
 from sods_packages.imported.nix_lit import nix_lit
 from sods_packages.imported.nix_littleutils import nix_littleutils
+from sods_packages.imported.nix_live555 import nix_live555
 from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
 from sods_packages.imported.nix_llama_cpp import nix_llama_cpp
 from sods_packages.imported.nix_llhttp import nix_llhttp
@@ -4367,6 +4392,7 @@ from sods_packages.imported.nix_quickcheck_unicode import nix_quickcheck_unicode
 from sods_packages.imported.nix_quickder import nix_quickder
 from sods_packages.imported.nix_quickmem import nix_quickmem
 from sods_packages.imported.nix_quirc import nix_quirc
+from sods_packages.imported.nix_qwt import nix_qwt
 from sods_packages.imported.nix_ragel import nix_ragel
 from sods_packages.imported.nix_ram import nix_ram
 from sods_packages.imported.nix_random import nix_random
@@ -7680,8 +7706,31 @@ PACKAGES: Map[str, Package] = Map([
   ('calligraplan', nix_calligraplan),
   ('calls', nix_calls),
   ('calver', nix_calver),
+  ('calyx-vpn', nix_calyx_vpn),
+  ('cambalache', nix_cambalache),
+  ('cambia', nix_cambia),
+  ('cambrinary', nix_cambrinary),
+  ('camera-streamer', nix_camera_streamer),
+  ('cameractrls', nix_cameractrls),
+  ('cameradar', nix_cameradar),
+  ('camilladsp', nix_camilladsp),
+  ('camingo-code', nix_camingo_code),
   ('camlimages', nix_camlimages),
   ('camlp-streams', nix_camlp_streams),
+  ('camset', nix_camset),
+  ('camunda-modeler', nix_camunda_modeler),
+  ('can-utils', nix_can_utils),
+  ('canaille', nix_canaille),
+  ('canard', nix_canard),
+  ('candle', nix_candle),
+  ('candy-icons', nix_candy_icons),
+  ('caneda', nix_caneda),
+  ('canfigger', nix_canfigger),
+  ('cannelloni', nix_cannelloni),
+  ('cano', nix_cano),
+  ('canokey-qemu', nix_canokey_qemu),
+  ('canokey-usbip', nix_canokey_usbip),
+  ('canon-capt', nix_canon_capt),
   ('capnproto', nix_capnproto),
   ('capstone', nix_capstone),
   ('capturer', nix_capturer),
@@ -7690,6 +7739,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cargo-c', nix_cargo_c),
   ('casadi', nix_casadi),
   ('case-insensitive', nix_case_insensitive),
+  ('casilda', nix_casilda),
   ('cassava', nix_cassava),
   ('catch2', nix_catch2),
   ('cattrs', nix_cattrs),
@@ -8753,6 +8803,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lirc', nix_lirc),
   ('lit', nix_lit),
   ('littleutils', nix_littleutils),
+  ('live555', nix_live555),
   ('lksctp-tools', nix_lksctp_tools),
   ('llama-cpp', nix_llama_cpp),
   ('llhttp', nix_llhttp),
@@ -9348,6 +9399,7 @@ PACKAGES: Map[str, Package] = Map([
   ('quickder', nix_quickder),
   ('quickmem', nix_quickmem),
   ('quirc', nix_quirc),
+  ('qwt', nix_qwt),
   ('ragel', nix_ragel),
   ('ram', nix_ram),
   ('random', nix_random),
