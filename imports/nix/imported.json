@@ -9869,6 +9869,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bfs"
   },
+  "bfscripts": {
+    "attr": "bfscripts",
+    "module": "nix_bfscripts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bfscripts"
+  },
   "bftools": {
     "attr": "bftools",
     "module": "nix_bftools",
@@ -9898,6 +9904,12 @@
     "module": "nix_bgpq4",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bgpq4"
+  },
+  "bgs": {
+    "attr": "bgs",
+    "module": "nix_bgs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bgs"
   },
   "bibata-caelestia": {
     "attr": "bibata-caelestia",
@@ -9946,6 +9958,12 @@
     "module": "nix_biblesync",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_biblesync"
+  },
+  "bibletime": {
+    "attr": "bibletime",
+    "module": "nix_bibletime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bibletime"
   },
   "biboumi": {
     "attr": "biboumi",
@@ -10037,6 +10055,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bigloo"
   },
+  "biglybt": {
+    "attr": "biglybt",
+    "module": "nix_biglybt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_biglybt"
+  },
   "bign-handheld-thumbnailer": {
     "attr": "bign-handheld-thumbnailer",
     "module": "nix_bign_handheld_thumbnailer",
@@ -10060,6 +10084,12 @@
     "module": "nix_bigstringaf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bigstringaf"
+  },
+  "bikeshed": {
+    "attr": "bikeshed",
+    "module": "nix_bikeshed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bikeshed"
   },
   "bili-live-tool": {
     "attr": "bili-live-tool",
@@ -10103,11 +10133,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bin2c"
   },
+  "binary": {
+    "attr": "binary",
+    "module": "nix_binary",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_binary"
+  },
   "binaryen": {
     "attr": "binaryen",
     "module": "nix_binaryen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_binaryen"
+  },
+  "binaryninja-free": {
+    "attr": "binaryninja-free",
+    "module": "nix_binaryninja_free",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_binaryninja_free"
   },
   "binaryornot": {
     "attr": "dependency:/nix/store/bqkq6xcwrh1mh102x36rrkxnxjq5zgb8-python3.14-binaryornot-0.6.0.drv",
@@ -10260,6 +10302,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bird_lg"
   },
+  "birdtray": {
+    "attr": "birdtray",
+    "module": "nix_birdtray",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_birdtray"
+  },
   "birdwatcher": {
     "attr": "birdwatcher",
     "module": "nix_birdwatcher",
@@ -10308,6 +10356,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bitbake_setup"
   },
+  "bitbox": {
+    "attr": "bitbox",
+    "module": "nix_bitbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitbox"
+  },
   "bitbox-bridge": {
     "attr": "bitbox-bridge",
     "module": "nix_bitbox_bridge",
@@ -10319,6 +10373,30 @@
     "module": "nix_bitbucket_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bitbucket_cli"
+  },
+  "bitcoin": {
+    "attr": "bitcoin",
+    "module": "nix_bitcoin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitcoin"
+  },
+  "bitcoin-knots": {
+    "attr": "bitcoin-knots",
+    "module": "nix_bitcoin_knots",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitcoin_knots"
+  },
+  "bitcoind": {
+    "attr": "bitcoind",
+    "module": "nix_bitcoind",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitcoind"
+  },
+  "bitcoind-knots": {
+    "attr": "bitcoind-knots",
+    "module": "nix_bitcoind_knots",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitcoind_knots"
   },
   "bitcrook": {
     "attr": "bitcrook",
@@ -10368,11 +10446,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bitlbee_steam"
   },
+  "bitmagnet": {
+    "attr": "bitmagnet",
+    "module": "nix_bitmagnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitmagnet"
+  },
+  "bitmap": {
+    "attr": "bitmap",
+    "module": "nix_bitmap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitmap"
+  },
+  "bitrise": {
+    "attr": "bitrise",
+    "module": "nix_bitrise",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitrise"
+  },
+  "bitritter": {
+    "attr": "bitritter",
+    "module": "nix_bitritter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitritter"
+  },
+  "bitsnpicas": {
+    "attr": "bitsnpicas",
+    "module": "nix_bitsnpicas",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitsnpicas"
+  },
   "bitvec": {
     "attr": "dependency:/nix/store/pgd9ghr354ym8jv5b3yr5niglpbvx7mz-bitvec-1.1.6.0.drv",
     "module": "nix_bitvec",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bitvec"
+  },
+  "bitwarden-cli": {
+    "attr": "bitwarden-cli",
+    "module": "nix_bitwarden_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitwarden_cli"
+  },
+  "bitwarden-desktop": {
+    "attr": "bitwarden-desktop",
+    "module": "nix_bitwarden_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitwarden_desktop"
+  },
+  "bitwarden-directory-connector": {
+    "attr": "bitwarden-directory-connector",
+    "module": "nix_bitwarden_directory_connector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitwarden_directory_connector"
+  },
+  "bitwarden-directory-connector-cli": {
+    "attr": "bitwarden-directory-connector-cli",
+    "module": "nix_bitwarden_directory_connector_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitwarden_directory_connector_cli"
+  },
+  "bitwarden-menu": {
+    "attr": "bitwarden-menu",
+    "module": "nix_bitwarden_menu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitwarden_menu"
   },
   "blasfeo": {
     "attr": "dependency:/nix/store/q6fvm9wyq19xry8539fcg549nglirhnd-blasfeo-0.1.4.3.drv",
@@ -10968,6 +11106,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_camlp_streams"
   },
+  "capnproto": {
+    "attr": "dependency:/nix/store/bjvb8pnbwjjrbfmz4rijljhnfv21n282-capnproto-1.5.0.drv",
+    "module": "nix_capnproto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_capnproto"
+  },
   "capturer": {
     "attr": "dependency:/nix/store/9zkqxqv4nan92abvqc3vahmdzc2ic4s2-python3.14-capturer-3.0.drv",
     "module": "nix_capturer",
@@ -11183,6 +11327,12 @@
     "module": "nix_clp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_clp"
+  },
+  "clucene-core": {
+    "attr": "dependency:/nix/store/zk7mhpmvnrzsfmzp34wipd8iz44983i0-clucene-core-2.3.3.4.drv",
+    "module": "nix_clucene_core",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clucene_core"
   },
   "clutter": {
     "attr": "dependency:/nix/store/2lfmmimqp352lxq6bhnnwh66ib61vv34-clutter-1.26.4.drv",
@@ -15012,6 +15162,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsysprof_capture"
   },
+  "libsystemtap": {
+    "attr": "dependency:/nix/store/w3j58l2kignsg3p32xa7wknwp12zr09r-libsystemtap-5.5.drv",
+    "module": "nix_libsystemtap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsystemtap"
+  },
   "libtasn1": {
     "attr": "dependency:/nix/store/ymdkqifr2dkwjjh73fk7cn4b1pr97r2v-libtasn1-4.21.0.drv",
     "module": "nix_libtasn1",
@@ -18405,6 +18561,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rpds_py"
   },
+  "rpm": {
+    "attr": "dependency:/nix/store/4mcnzxk5mpbaaf1vdaahn9ya6j6xrpid-rpm-6.1.0.drv",
+    "module": "nix_rpm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpm"
+  },
+  "rpm-sequoia": {
+    "attr": "dependency:/nix/store/5gvagv4gic6hds5cp6s4ngvjib9cjdg0-rpm-sequoia-1.10.3.drv",
+    "module": "nix_rpm_sequoia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpm_sequoia"
+  },
   "rsync": {
     "attr": "dependency:/nix/store/prkp1rnrqwdjjsj98glf20g0r15chg85-rsync-3.5.2.drv",
     "module": "nix_rsync",
@@ -19181,6 +19349,18 @@
     "module": "nix_swig",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_swig"
+  },
+  "sword": {
+    "attr": "dependency:/nix/store/7xrf8jfz1332gv1pi2j3sa2yy48hxf43-sword-1.9.0.drv",
+    "module": "nix_sword",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sword"
+  },
+  "swt": {
+    "attr": "dependency:/nix/store/r7inkac8x1hbijk2665dhbm1vpgzcfns-swt-4.41.drv",
+    "module": "nix_swt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swt"
   },
   "swtpm": {
     "attr": "dependency:/nix/store/78lq4xmslhq0m3x56xvm81cvgx11xi51-swtpm-0.10.1-unstable-2026-05-21.drv",
@@ -20279,6 +20459,12 @@
     "module": "nix_xavs2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xavs2"
+  },
+  "xbitmaps": {
+    "attr": "dependency:/nix/store/7r2wnh45fqic55ng9ayzbhasdiafalcv-xbitmaps-1.1.3.drv",
+    "module": "nix_xbitmaps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xbitmaps"
   },
   "xbyak": {
     "attr": "dependency:/nix/store/wahpkys0grwznxa9n961z2kv9ybk48dz-xbyak-7.47.drv",
