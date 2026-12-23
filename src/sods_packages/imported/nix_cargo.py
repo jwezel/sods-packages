@@ -9,7 +9,6 @@ from sods.pkgs import zlib
 from sods.pkgs import sqlite
 from sods.pkgs import file
 from sods_packages.imported.nix_openssl import nix_openssl
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
 from sods_packages.imported.nix_cargo_bootstrap import nix_cargo_bootstrap
 from sods_packages.imported.nix_python3 import nix_python3
@@ -30,7 +29,6 @@ nix_cargo = package(
     sqlite,
     file,
     nix_openssl,
-    nix_cmake,
     nix_rustc_bootstrap,
     nix_cargo_bootstrap,
     nix_python3,
