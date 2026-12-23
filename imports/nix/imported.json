@@ -1139,12 +1139,6 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SDL2_ttf"
   },
-  "SDL3": {
-    "attr": "dependency:local/SDL3-3.4.20",
-    "module": "nix_sdl3",
-    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "variable": "nix_sdl3"
-  },
   "SDL_audiolib": {
     "attr": "SDL_audiolib",
     "module": "nix_SDL_audiolib",
@@ -2179,6 +2173,12 @@
     "module": "nix_activemq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_activemq"
+  },
+  "activitywatch": {
+    "attr": "activitywatch",
+    "module": "nix_activitywatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_activitywatch"
   },
   "actkbd": {
     "attr": "actkbd",

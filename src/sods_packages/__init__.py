@@ -194,7 +194,6 @@ from sods_packages.imported.nix_SDL2_mixer import nix_SDL2_mixer
 from sods_packages.imported.nix_SDL2_net import nix_SDL2_net
 from sods_packages.imported.nix_SDL2_sound import nix_SDL2_sound
 from sods_packages.imported.nix_SDL2_ttf import nix_SDL2_ttf
-from sods_packages.imported.nix_sdl3 import nix_sdl3
 from sods_packages.imported.nix_SDL_audiolib import nix_SDL_audiolib
 from sods_packages.imported.nix_SDL_gfx import nix_SDL_gfx
 from sods_packages.imported.nix_SDL_image import nix_SDL_image
@@ -367,6 +366,7 @@ from sods_packages.imported.nix_actionlint import nix_actionlint
 from sods_packages.imported.nix_actions_languageserver import nix_actions_languageserver
 from sods_packages.imported.nix_activate_linux import nix_activate_linux
 from sods_packages.imported.nix_activemq import nix_activemq
+from sods_packages.imported.nix_activitywatch import nix_activitywatch
 from sods_packages.imported.nix_actkbd import nix_actkbd
 from sods_packages.imported.nix_actool import nix_actool
 from sods_packages.imported.nix_actual_server import nix_actual_server
@@ -2839,7 +2839,6 @@ PACKAGES: Map[str, Package] = Map([
   ('SDL2_net', nix_SDL2_net),
   ('SDL2_sound', nix_SDL2_sound),
   ('SDL2_ttf', nix_SDL2_ttf),
-  ('SDL3', nix_sdl3),
   ('SDL_audiolib', nix_SDL_audiolib),
   ('SDL_gfx', nix_SDL_gfx),
   ('SDL_image', nix_SDL_image),
@@ -3012,6 +3011,7 @@ PACKAGES: Map[str, Package] = Map([
   ('actions-languageserver', nix_actions_languageserver),
   ('activate-linux', nix_activate_linux),
   ('activemq', nix_activemq),
+  ('activitywatch', nix_activitywatch),
   ('actkbd', nix_actkbd),
   ('actool', nix_actool),
   ('actual-server', nix_actual_server),
