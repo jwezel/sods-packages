@@ -52,6 +52,7 @@ from sods_packages.imported.nix_Algorithm_Diff import nix_Algorithm_Diff
 from sods_packages.imported.nix_Alien_Build import nix_Alien_Build
 from sods_packages.imported.nix_Alien_Build_Plugin_Download_GitLab import nix_Alien_Build_Plugin_Download_GitLab
 from sods_packages.imported.nix_Alien_Libxml2 import nix_Alien_Libxml2
+from sods_packages.imported.nix_AntTweakBar import nix_AntTweakBar
 from sods_packages.imported.nix_App_FatPacker import nix_App_FatPacker
 from sods_packages.imported.nix_Archive_Cpio import nix_Archive_Cpio
 from sods_packages.imported.nix_Archive_Zip import nix_Archive_Zip
@@ -766,11 +767,14 @@ from sods_packages.imported.nix_antu_icons import nix_antu_icons
 from sods_packages.imported.nix_anubis import nix_anubis
 from sods_packages.imported.nix_anuko_time_tracker import nix_anuko_time_tracker
 from sods_packages.imported.nix_anup import nix_anup
+from sods_packages.imported.nix_anvil_editor import nix_anvil_editor
 from sods_packages.imported.nix_any_nix_shell import nix_any_nix_shell
+from sods_packages.imported.nix_anybadge import nix_anybadge
 from sods_packages.imported.nix_anydesk import nix_anydesk
 from sods_packages.imported.nix_anyk import nix_anyk
 from sods_packages.imported.nix_anyrun import nix_anyrun
 from sods_packages.imported.nix_anyrun_provider import nix_anyrun_provider
+from sods_packages.imported.nix_anystyle_cli import nix_anystyle_cli
 from sods_packages.imported.nix_anytone_emu import nix_anytone_emu
 from sods_packages.imported.nix_anytree import nix_anytree
 from sods_packages.imported.nix_anytype import nix_anytype
@@ -778,12 +782,18 @@ from sods_packages.imported.nix_anytype_cli import nix_anytype_cli
 from sods_packages.imported.nix_anytype_heart import nix_anytype_heart
 from sods_packages.imported.nix_anyzig import nix_anyzig
 from sods_packages.imported.nix_anyzls import nix_anyzls
+from sods_packages.imported.nix_ao3downloader import nix_ao3downloader
 from sods_packages.imported.nix_aoc_cli import nix_aoc_cli
 from sods_packages.imported.nix_aocl_utils import nix_aocl_utils
 from sods_packages.imported.nix_aonsoku import nix_aonsoku
+from sods_packages.imported.nix_apache_airflow import nix_apache_airflow
 from sods_packages.imported.nix_apache_answer import nix_apache_answer
 from sods_packages.imported.nix_apache_directory_server import nix_apache_directory_server
+from sods_packages.imported.nix_apache_flex_sdk import nix_apache_flex_sdk
+from sods_packages.imported.nix_apache_httpd import nix_apache_httpd
 from sods_packages.imported.nix_apache_jena import nix_apache_jena
+from sods_packages.imported.nix_apache_jena_fuseki import nix_apache_jena_fuseki
+from sods_packages.imported.nix_apache_kafka import nix_apache_kafka
 from sods_packages.imported.nix_apache_orc import nix_apache_orc
 from sods_packages.imported.nix_apache_users import nix_apache_users
 from sods_packages.imported.nix_apbs import nix_apbs
@@ -2204,6 +2214,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Alien-Build', nix_Alien_Build),
   ('Alien-Build-Plugin-Download-GitLab', nix_Alien_Build_Plugin_Download_GitLab),
   ('Alien-Libxml2', nix_Alien_Libxml2),
+  ('AntTweakBar', nix_AntTweakBar),
   ('App-FatPacker', nix_App_FatPacker),
   ('Archive-Cpio', nix_Archive_Cpio),
   ('Archive-Zip', nix_Archive_Zip),
@@ -2918,11 +2929,14 @@ PACKAGES: Map[str, Package] = Map([
   ('anubis', nix_anubis),
   ('anuko-time-tracker', nix_anuko_time_tracker),
   ('anup', nix_anup),
+  ('anvil-editor', nix_anvil_editor),
   ('any-nix-shell', nix_any_nix_shell),
+  ('anybadge', nix_anybadge),
   ('anydesk', nix_anydesk),
   ('anyk', nix_anyk),
   ('anyrun', nix_anyrun),
   ('anyrun-provider', nix_anyrun_provider),
+  ('anystyle-cli', nix_anystyle_cli),
   ('anytone-emu', nix_anytone_emu),
   ('anytree', nix_anytree),
   ('anytype', nix_anytype),
@@ -2930,12 +2944,18 @@ PACKAGES: Map[str, Package] = Map([
   ('anytype-heart', nix_anytype_heart),
   ('anyzig', nix_anyzig),
   ('anyzls', nix_anyzls),
+  ('ao3downloader', nix_ao3downloader),
   ('aoc-cli', nix_aoc_cli),
   ('aocl-utils', nix_aocl_utils),
   ('aonsoku', nix_aonsoku),
+  ('apache-airflow', nix_apache_airflow),
   ('apache-answer', nix_apache_answer),
   ('apache-directory-server', nix_apache_directory_server),
+  ('apache-flex-sdk', nix_apache_flex_sdk),
+  ('apache-httpd', nix_apache_httpd),
   ('apache-jena', nix_apache_jena),
+  ('apache-jena-fuseki', nix_apache_jena_fuseki),
+  ('apache-kafka', nix_apache_kafka),
   ('apache-orc', nix_apache_orc),
   ('apache-users', nix_apache_users),
   ('apbs', nix_apbs),

@@ -287,6 +287,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Alien_Libxml2"
   },
+  "AntTweakBar": {
+    "attr": "anttweakbar",
+    "module": "nix_AntTweakBar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_AntTweakBar"
+  },
   "App-FatPacker": {
     "attr": "dependency:/nix/store/4xzk3smkgr7pphr1r4sr4021kwqyxvrq-perl5.42.3-App-FatPacker-0.010008.drv",
     "module": "nix_App_FatPacker",
@@ -4534,6 +4540,18 @@
     "variable": "nix_antiword"
   },
   "antlr": {
+    "aliases": [
+      "antlr2",
+      "antlr3",
+      "antlr3_4",
+      "antlr3_5",
+      "antlr4",
+      "antlr4_10",
+      "antlr4_11",
+      "antlr4_12",
+      "antlr4_13",
+      "antlr4_9"
+    ],
     "attr": "antlr",
     "module": "nix_antlr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -4593,11 +4611,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_anup"
   },
+  "anvil-editor": {
+    "attr": "anvil-editor",
+    "module": "nix_anvil_editor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anvil_editor"
+  },
   "any-nix-shell": {
     "attr": "any-nix-shell",
     "module": "nix_any_nix_shell",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_any_nix_shell"
+  },
+  "anybadge": {
+    "attr": "anybadge",
+    "module": "nix_anybadge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anybadge"
   },
   "anydesk": {
     "attr": "anydesk",
@@ -4622,6 +4652,12 @@
     "module": "nix_anyrun_provider",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_anyrun_provider"
+  },
+  "anystyle-cli": {
+    "attr": "anystyle-cli",
+    "module": "nix_anystyle_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anystyle_cli"
   },
   "anytone-emu": {
     "attr": "anytone-emu",
@@ -4665,6 +4701,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_anyzls"
   },
+  "ao3downloader": {
+    "attr": "ao3downloader",
+    "module": "nix_ao3downloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ao3downloader"
+  },
   "aoc-cli": {
     "attr": "aoc-cli",
     "module": "nix_aoc_cli",
@@ -4683,6 +4725,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aonsoku"
   },
+  "apache-airflow": {
+    "attr": "apache-airflow",
+    "module": "nix_apache_airflow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apache_airflow"
+  },
   "apache-answer": {
     "attr": "apache-answer",
     "module": "nix_apache_answer",
@@ -4695,11 +4743,42 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_apache_directory_server"
   },
+  "apache-flex-sdk": {
+    "attr": "apache-flex-sdk",
+    "module": "nix_apache_flex_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apache_flex_sdk"
+  },
+  "apache-httpd": {
+    "aliases": [
+      "apacheHttpd_2_4"
+    ],
+    "attr": "apacheHttpd",
+    "module": "nix_apache_httpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apache_httpd"
+  },
   "apache-jena": {
     "attr": "apache-jena",
     "module": "nix_apache_jena",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_apache_jena"
+  },
+  "apache-jena-fuseki": {
+    "attr": "apache-jena-fuseki",
+    "module": "nix_apache_jena_fuseki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apache_jena_fuseki"
+  },
+  "apache-kafka": {
+    "aliases": [
+      "apacheKafka_4_2",
+      "apacheKafka_4_3"
+    ],
+    "attr": "apacheKafka",
+    "module": "nix_apache_kafka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apache_kafka"
   },
   "apache-orc": {
     "attr": "apache-orc",
