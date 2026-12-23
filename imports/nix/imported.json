@@ -5368,6 +5368,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aider_chat_playwright"
   },
+  "aider-chat-playwright-browser-help-bedrock": {
+    "attr": "aider-chat-full",
+    "module": "nix_aider_chat_playwright_browser_help_bedrock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aider_chat_playwright_browser_help_bedrock"
+  },
   "aiger": {
     "attr": "aiger",
     "module": "nix_aiger",
