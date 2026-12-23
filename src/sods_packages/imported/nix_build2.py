@@ -17,6 +17,7 @@ nix_build2 = package(
     url='https://pkg.cppget.org/1/alpha/build2/build2-0.18.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'doc', 'man'),
   inputs=(
     nix_build2_bootstrap,

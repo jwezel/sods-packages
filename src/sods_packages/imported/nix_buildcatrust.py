@@ -4,8 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import setuptools_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_flit_core import nix_flit_core
-from sods_packages.imported.nix_python3 import nix_python3
 
 nix_buildcatrust = package(
   name='buildcatrust',
@@ -18,10 +16,6 @@ nix_buildcatrust = package(
   ),
   build_system=setuptools_build_system,
   outputs=('out', 'dist'),
-  inputs=(
-    nix_flit_core,
-    nix_python3,
-  ),
   impure_host_toolchain=True,
   synopsis='Build SSL/TLS trust stores',
   home_page='https://github.com/lukegb/buildcatrust',

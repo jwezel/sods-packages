@@ -11729,6 +11729,9 @@
     "variable": "nix_bazel"
   },
   "bazel-buildtools": {
+    "aliases": [
+      "buildifier"
+    ],
     "attr": "bazel-buildtools",
     "module": "nix_bazel_buildtools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -15318,11 +15321,59 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_budgie_systemmonitor_applet"
   },
+  "budgie-user-indicator-redux": {
+    "attr": "budgie-user-indicator-redux",
+    "module": "nix_budgie_user_indicator_redux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_budgie_user_indicator_redux"
+  },
+  "budslink": {
+    "attr": "budslink",
+    "module": "nix_budslink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_budslink"
+  },
   "buf": {
-    "attr": "dependency:/nix/store/hlwlmsywm1x3rgsvfx63ak9rvg3nwi8f-buf-1.76.0.drv",
+    "attr": "buf",
     "module": "nix_buf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_buf"
+  },
+  "buffer": {
+    "attr": "buffer",
+    "module": "nix_buffer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buffer"
+  },
+  "buffrs": {
+    "attr": "buffrs",
+    "module": "nix_buffrs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buffrs"
+  },
+  "buffybox": {
+    "attr": "buffybox",
+    "module": "nix_buffybox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buffybox"
+  },
+  "bufisk": {
+    "attr": "bufisk",
+    "module": "nix_bufisk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bufisk"
+  },
+  "bugdom": {
+    "attr": "bugdom",
+    "module": "nix_bugdom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bugdom"
+  },
+  "bugstalker": {
+    "attr": "bugstalker",
+    "module": "nix_bugstalker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bugstalker"
   },
   "build": {
     "attr": "dependency:/nix/store/pdjgy8zbhy7v1yz5ni4zfihzrv9l0klq-python3.14-build-1.5.1.drv",
@@ -15331,22 +15382,76 @@
     "variable": "nix_build"
   },
   "build2": {
-    "attr": "dependency:/nix/store/xa3m68wda1q0m0s5ysrispkwd000dzmy-build2-0.18.1.drv",
+    "attr": "build2",
     "module": "nix_build2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_build2"
   },
   "build2-bootstrap": {
-    "attr": "dependency:/nix/store/crvkx8y4nfah0hf949y0f3kfngf2hrml-build2-bootstrap-0.18.1.drv",
+    "attr": "build2-bootstrap",
     "module": "nix_build2_bootstrap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_build2_bootstrap"
   },
+  "buildah": {
+    "attr": "buildah-unwrapped",
+    "module": "nix_buildah",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buildah"
+  },
+  "buildbot": {
+    "attr": "buildbot",
+    "module": "nix_buildbot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buildbot"
+  },
+  "buildbot_worker": {
+    "attr": "buildbot-worker",
+    "module": "nix_buildbot_worker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buildbot_worker"
+  },
+  "buildbox": {
+    "attr": "buildbox",
+    "module": "nix_buildbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buildbox"
+  },
   "buildcatrust": {
-    "attr": "dependency:/nix/store/fyj9lr4hh26ipyvs8k6xaqi6skl4gb6y-python3.14-buildcatrust-0.5.1.drv",
+    "attr": "buildcatrust",
     "module": "nix_buildcatrust",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_buildcatrust"
+  },
+  "buildkit": {
+    "attr": "buildkit",
+    "module": "nix_buildkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buildkit"
+  },
+  "buildkit-nix": {
+    "attr": "buildkit-nix",
+    "module": "nix_buildkit_nix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buildkit_nix"
+  },
+  "buildkite-agent": {
+    "attr": "buildkite-agent",
+    "module": "nix_buildkite_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buildkite_agent"
+  },
+  "buildkite-agent-metrics": {
+    "attr": "buildkite-agent-metrics",
+    "module": "nix_buildkite_agent_metrics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buildkite_agent_metrics"
+  },
+  "buildkite-cli": {
+    "attr": "buildkite-cli",
+    "module": "nix_buildkite_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_buildkite_cli"
   },
   "butler": {
     "attr": "butler",

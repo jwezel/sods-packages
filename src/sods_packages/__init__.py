@@ -2520,11 +2520,28 @@ from sods_packages.imported.nix_budgie_desktop_view import nix_budgie_desktop_vi
 from sods_packages.imported.nix_budgie_media_player_applet import nix_budgie_media_player_applet
 from sods_packages.imported.nix_budgie_session import nix_budgie_session
 from sods_packages.imported.nix_budgie_systemmonitor_applet import nix_budgie_systemmonitor_applet
+from sods_packages.imported.nix_budgie_user_indicator_redux import nix_budgie_user_indicator_redux
+from sods_packages.imported.nix_budslink import nix_budslink
 from sods_packages.imported.nix_buf import nix_buf
+from sods_packages.imported.nix_buffer import nix_buffer
+from sods_packages.imported.nix_buffrs import nix_buffrs
+from sods_packages.imported.nix_buffybox import nix_buffybox
+from sods_packages.imported.nix_bufisk import nix_bufisk
+from sods_packages.imported.nix_bugdom import nix_bugdom
+from sods_packages.imported.nix_bugstalker import nix_bugstalker
 from sods_packages.imported.nix_build import nix_build
 from sods_packages.imported.nix_build2 import nix_build2
 from sods_packages.imported.nix_build2_bootstrap import nix_build2_bootstrap
+from sods_packages.imported.nix_buildah import nix_buildah
+from sods_packages.imported.nix_buildbot import nix_buildbot
+from sods_packages.imported.nix_buildbot_worker import nix_buildbot_worker
+from sods_packages.imported.nix_buildbox import nix_buildbox
 from sods_packages.imported.nix_buildcatrust import nix_buildcatrust
+from sods_packages.imported.nix_buildkit import nix_buildkit
+from sods_packages.imported.nix_buildkit_nix import nix_buildkit_nix
+from sods_packages.imported.nix_buildkite_agent import nix_buildkite_agent
+from sods_packages.imported.nix_buildkite_agent_metrics import nix_buildkite_agent_metrics
+from sods_packages.imported.nix_buildkite_cli import nix_buildkite_cli
 from sods_packages.imported.nix_butler import nix_butler
 from sods_packages.imported.nix_butt import nix_butt
 from sods_packages.imported.nix_buttercup_desktop import nix_buttercup_desktop
@@ -7344,11 +7361,28 @@ PACKAGES: Map[str, Package] = Map([
   ('budgie-media-player-applet', nix_budgie_media_player_applet),
   ('budgie-session', nix_budgie_session),
   ('budgie-systemmonitor-applet', nix_budgie_systemmonitor_applet),
+  ('budgie-user-indicator-redux', nix_budgie_user_indicator_redux),
+  ('budslink', nix_budslink),
   ('buf', nix_buf),
+  ('buffer', nix_buffer),
+  ('buffrs', nix_buffrs),
+  ('buffybox', nix_buffybox),
+  ('bufisk', nix_bufisk),
+  ('bugdom', nix_bugdom),
+  ('bugstalker', nix_bugstalker),
   ('build', nix_build),
   ('build2', nix_build2),
   ('build2-bootstrap', nix_build2_bootstrap),
+  ('buildah', nix_buildah),
+  ('buildbot', nix_buildbot),
+  ('buildbot_worker', nix_buildbot_worker),
+  ('buildbox', nix_buildbox),
   ('buildcatrust', nix_buildcatrust),
+  ('buildkit', nix_buildkit),
+  ('buildkit-nix', nix_buildkit_nix),
+  ('buildkite-agent', nix_buildkite_agent),
+  ('buildkite-agent-metrics', nix_buildkite_agent_metrics),
+  ('buildkite-cli', nix_buildkite_cli),
   ('butler', nix_butler),
   ('butt', nix_butt),
   ('buttercup-desktop', nix_buttercup_desktop),
