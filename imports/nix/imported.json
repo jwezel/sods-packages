@@ -5425,6 +5425,138 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bender"
   },
+  "bendsql": {
+    "attr": "bendsql",
+    "module": "nix_bendsql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bendsql"
+  },
+  "beneath-a-steel-sky": {
+    "attr": "beneath-a-steel-sky",
+    "module": "nix_beneath_a_steel_sky",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_beneath_a_steel_sky"
+  },
+  "benhsm-minesweeper": {
+    "attr": "benhsm-minesweeper",
+    "module": "nix_benhsm_minesweeper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_benhsm_minesweeper"
+  },
+  "benthos": {
+    "attr": "benthos",
+    "module": "nix_benthos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_benthos"
+  },
+  "bento": {
+    "attr": "bento",
+    "module": "nix_bento",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bento"
+  },
+  "bento4": {
+    "attr": "bento4",
+    "module": "nix_bento4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bento4"
+  },
+  "bentopdf": {
+    "attr": "bentopdf",
+    "module": "nix_bentopdf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bentopdf"
+  },
+  "benzene": {
+    "attr": "benzene",
+    "module": "nix_benzene",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_benzene"
+  },
+  "beon": {
+    "attr": "beon",
+    "module": "nix_beon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_beon"
+  },
+  "bepass": {
+    "attr": "bepass",
+    "module": "nix_bepass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bepass"
+  },
+  "ber-metaocaml": {
+    "attr": "ber_metaocaml",
+    "module": "nix_ber_metaocaml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ber_metaocaml"
+  },
+  "berglas": {
+    "attr": "berglas",
+    "module": "nix_berglas",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_berglas"
+  },
+  "berk76-tetris": {
+    "attr": "berk76-tetris",
+    "module": "nix_berk76_tetris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_berk76_tetris"
+  },
+  "berry": {
+    "attr": "berry",
+    "module": "nix_berry",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_berry"
+  },
+  "besley": {
+    "attr": "besley",
+    "module": "nix_besley",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_besley"
+  },
+  "besu": {
+    "attr": "besu",
+    "module": "nix_besu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_besu"
+  },
+  "beszel": {
+    "attr": "beszel",
+    "module": "nix_beszel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_beszel"
+  },
+  "betaflight-configurator": {
+    "attr": "betaflight-configurator",
+    "module": "nix_betaflight_configurator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_betaflight_configurator"
+  },
+  "better-adb-sync": {
+    "attr": "better-adb-sync",
+    "module": "nix_better_adb_sync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_better_adb_sync"
+  },
+  "better-commits": {
+    "attr": "better-commits",
+    "module": "nix_better_commits",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_better_commits"
+  },
+  "better-control": {
+    "attr": "better-control",
+    "module": "nix_better_control",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_better_control"
+  },
+  "betteralign": {
+    "attr": "betteralign",
+    "module": "nix_betteralign",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_betteralign"
+  },
   "bigstringaf": {
     "attr": "dependency:/nix/store/kfr27fmgmg4vj3jv56720nv7h40gyyfb-ocaml5.5.2-bigstringaf-0.10.0.drv",
     "module": "nix_bigstringaf",
@@ -6199,6 +6331,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jansson"
   },
+  "jemalloc": {
+    "attr": "dependency:/nix/store/g674h5w4fm65c22mglibkwds43wzzndi-jemalloc-5.4.0.drv",
+    "module": "nix_jemalloc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jemalloc"
+  },
   "jinja2": {
     "attr": "dependency:/nix/store/jf4ccy8y5ppld8hnp2j87zn7ns2qsnr7-python3.14-jinja2-3.1.6.drv",
     "module": "nix_jinja2",
@@ -6378,6 +6516,12 @@
     "module": "nix_libfido2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libfido2"
+  },
+  "libfontenc": {
+    "attr": "dependency:/nix/store/c7faaxqwnyy7wjvpf7kaqvan04njl85g-libfontenc-1.1.10.drv",
+    "module": "nix_libfontenc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libfontenc"
   },
   "libgcrypt": {
     "attr": "dependency:/nix/store/rphjmgrmrmz2l1h9yywrmzrf8rvch1ja-libgcrypt-1.12.4.drv",
@@ -6727,6 +6871,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxfixes"
   },
+  "libxft": {
+    "attr": "dependency:/nix/store/a37a7xy7ri2spxjpm5hp1s3k34zli4x6-libxft-2.3.9.drv",
+    "module": "nix_libxft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxft"
+  },
   "libxi": {
     "attr": "dependency:/nix/store/w15kyz6ckv2683c17fshdbhkxi5xgm60-libxi-1.8.4.drv",
     "module": "nix_libxi",
@@ -6948,6 +7098,12 @@
     "module": "nix_meson_python",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_meson_python"
+  },
+  "mkfontscale": {
+    "attr": "dependency:/nix/store/y9hd1rlxwc0lkrxi261249acshc8kwvl-mkfontscale-1.2.4.drv",
+    "module": "nix_mkfontscale",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mkfontscale"
   },
   "mma": {
     "attr": "MMA",

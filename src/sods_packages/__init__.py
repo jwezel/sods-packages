@@ -904,6 +904,28 @@ from sods_packages.imported.nix_benchexec import nix_benchexec
 from sods_packages.imported.nix_bencodetools import nix_bencodetools
 from sods_packages.imported.nix_bend2 import nix_bend2
 from sods_packages.imported.nix_bender import nix_bender
+from sods_packages.imported.nix_bendsql import nix_bendsql
+from sods_packages.imported.nix_beneath_a_steel_sky import nix_beneath_a_steel_sky
+from sods_packages.imported.nix_benhsm_minesweeper import nix_benhsm_minesweeper
+from sods_packages.imported.nix_benthos import nix_benthos
+from sods_packages.imported.nix_bento import nix_bento
+from sods_packages.imported.nix_bento4 import nix_bento4
+from sods_packages.imported.nix_bentopdf import nix_bentopdf
+from sods_packages.imported.nix_benzene import nix_benzene
+from sods_packages.imported.nix_beon import nix_beon
+from sods_packages.imported.nix_bepass import nix_bepass
+from sods_packages.imported.nix_ber_metaocaml import nix_ber_metaocaml
+from sods_packages.imported.nix_berglas import nix_berglas
+from sods_packages.imported.nix_berk76_tetris import nix_berk76_tetris
+from sods_packages.imported.nix_berry import nix_berry
+from sods_packages.imported.nix_besley import nix_besley
+from sods_packages.imported.nix_besu import nix_besu
+from sods_packages.imported.nix_beszel import nix_beszel
+from sods_packages.imported.nix_betaflight_configurator import nix_betaflight_configurator
+from sods_packages.imported.nix_better_adb_sync import nix_better_adb_sync
+from sods_packages.imported.nix_better_commits import nix_better_commits
+from sods_packages.imported.nix_better_control import nix_better_control
+from sods_packages.imported.nix_betteralign import nix_betteralign
 from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
 from sods_packages.imported.nix_bluez_headers import nix_bluez_headers
 from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
@@ -1033,6 +1055,7 @@ from sods_packages.imported.nix_iptables import nix_iptables
 from sods_packages.imported.nix_isl import nix_isl
 from sods_packages.imported.nix_jane_street_headers import nix_jane_street_headers
 from sods_packages.imported.nix_jansson import nix_jansson
+from sods_packages.imported.nix_jemalloc import nix_jemalloc
 from sods_packages.imported.nix_jinja2 import nix_jinja2
 from sods_packages.imported.nix_jq import nix_jq
 from sods_packages.imported.nix_json_c import nix_json_c
@@ -1063,6 +1086,7 @@ from sods_packages.imported.nix_libev import nix_libev
 from sods_packages.imported.nix_libevent import nix_libevent
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libfido2 import nix_libfido2
+from sods_packages.imported.nix_libfontenc import nix_libfontenc
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
 from sods_packages.imported.nix_libgit2 import nix_libgit2
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
@@ -1121,6 +1145,7 @@ from sods_packages.imported.nix_libxcursor import nix_libxcursor
 from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libxft import nix_libxft
 from sods_packages.imported.nix_libxi import nix_libxi
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
 from sods_packages.imported.nix_libxml2 import nix_libxml2
@@ -1158,6 +1183,7 @@ from sods_packages.imported.nix_menhirSdk import nix_menhirSdk
 from sods_packages.imported.nix_merve import nix_merve
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_meson_python import nix_meson_python
+from sods_packages.imported.nix_mkfontscale import nix_mkfontscale
 from sods_packages.imported.nix_mma import nix_mma
 from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_modemmanager import nix_modemmanager
@@ -2256,6 +2282,28 @@ PACKAGES: Map[str, Package] = Map([
   ('bencodetools', nix_bencodetools),
   ('bend2', nix_bend2),
   ('bender', nix_bender),
+  ('bendsql', nix_bendsql),
+  ('beneath-a-steel-sky', nix_beneath_a_steel_sky),
+  ('benhsm-minesweeper', nix_benhsm_minesweeper),
+  ('benthos', nix_benthos),
+  ('bento', nix_bento),
+  ('bento4', nix_bento4),
+  ('bentopdf', nix_bentopdf),
+  ('benzene', nix_benzene),
+  ('beon', nix_beon),
+  ('bepass', nix_bepass),
+  ('ber-metaocaml', nix_ber_metaocaml),
+  ('berglas', nix_berglas),
+  ('berk76-tetris', nix_berk76_tetris),
+  ('berry', nix_berry),
+  ('besley', nix_besley),
+  ('besu', nix_besu),
+  ('beszel', nix_beszel),
+  ('betaflight-configurator', nix_betaflight_configurator),
+  ('better-adb-sync', nix_better_adb_sync),
+  ('better-commits', nix_better_commits),
+  ('better-control', nix_better_control),
+  ('betteralign', nix_betteralign),
   ('bigstringaf', nix_bigstringaf),
   ('bluez-headers', nix_bluez_headers),
   ('boehm-gc', nix_boehm_gc),
@@ -2385,6 +2433,7 @@ PACKAGES: Map[str, Package] = Map([
   ('isl', nix_isl),
   ('jane-street-headers', nix_jane_street_headers),
   ('jansson', nix_jansson),
+  ('jemalloc', nix_jemalloc),
   ('jinja2', nix_jinja2),
   ('jq', nix_jq),
   ('json-c', nix_json_c),
@@ -2415,6 +2464,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libevent', nix_libevent),
   ('libffi', nix_libffi),
   ('libfido2', nix_libfido2),
+  ('libfontenc', nix_libfontenc),
   ('libgcrypt', nix_libgcrypt),
   ('libgit2', nix_libgit2),
   ('libgpg-error', nix_libgpg_error),
@@ -2473,6 +2523,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxdmcp', nix_libxdmcp),
   ('libxext', nix_libxext),
   ('libxfixes', nix_libxfixes),
+  ('libxft', nix_libxft),
   ('libxi', nix_libxi),
   ('libxinerama', nix_libxinerama),
   ('libxml2', nix_libxml2),
@@ -2510,6 +2561,7 @@ PACKAGES: Map[str, Package] = Map([
   ('merve', nix_merve),
   ('meson', nix_meson),
   ('meson-python', nix_meson_python),
+  ('mkfontscale', nix_mkfontscale),
   ('mma', nix_mma),
   ('mock', nix_mock),
   ('modemmanager', nix_modemmanager),
