@@ -287,6 +287,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl2"
   },
+  "SDL2_gfx": {
+    "attr": "SDL2_gfx",
+    "module": "nix_SDL2_gfx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SDL2_gfx"
+  },
   "SDL3": {
     "attr": "dependency:local/SDL3-3.4.20",
     "module": "nix_sdl3",
