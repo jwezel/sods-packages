@@ -1,0 +1,61 @@
+{
+  "attr": "asmc-linux",
+  "error": "package name already imported from dependency:/nix/store/hnwvyzygrngaq0vhzm4idna2b6zpcrxb-asmc-linux-2.41.drv: asmc-linux",
+  "metadata": {
+    "attr": "asmc-linux",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/hnwvyzygrngaq0vhzm4idna2b6zpcrxb-asmc-linux-2.41.drv": {
+        "attr": "asmc-linux",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "MASM-compatible assembler",
+        "drvPath": "/nix/store/hnwvyzygrngaq0vhzm4idna2b6zpcrxb-asmc-linux-2.41.drv",
+        "homepage": "https://github.com/nidud/asmc_linux",
+        "license": "GPL-2.0-or-later",
+        "name": "asmc-linux-2.41",
+        "outputs": [
+          "out"
+        ],
+        "pname": "asmc-linux",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/v2.41",
+          "sha256": "sha256-2Otg/l0xwNfp0x9wStCTh06Y+/b0vKHELvRsJfkeRK0=",
+          "submodules": false,
+          "url": "https://github.com/nidud/asmc_linux/archive/refs/tags/v2.41.tar.gz",
+          "urls": [
+            "https://github.com/nidud/asmc_linux/archive/refs/tags/v2.41.tar.gz"
+          ]
+        },
+        "version": "2.41"
+      }
+    },
+    "description": "MASM-compatible assembler",
+    "drvPath": "/nix/store/hnwvyzygrngaq0vhzm4idna2b6zpcrxb-asmc-linux-2.41.drv",
+    "homepage": "https://github.com/nidud/asmc_linux",
+    "license": "GPL-2.0-or-later",
+    "name": "asmc-linux-2.41",
+    "outputs": [
+      "out"
+    ],
+    "pname": "asmc-linux",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v2.41",
+      "sha256": "sha256-2Otg/l0xwNfp0x9wStCTh06Y+/b0vKHELvRsJfkeRK0=",
+      "submodules": false,
+      "url": "https://github.com/nidud/asmc_linux/archive/refs/tags/v2.41.tar.gz",
+      "urls": [
+        "https://github.com/nidud/asmc_linux/archive/refs/tags/v2.41.tar.gz"
+      ]
+    },
+    "version": "2.41"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

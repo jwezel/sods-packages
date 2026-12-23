@@ -1,0 +1,39 @@
+{
+  "attr": "asmrepl",
+  "error": "asmrepl: missing source metadata",
+  "metadata": {
+    "attr": "asmrepl",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/1vbhl4af6vkq48glrk5dd2q84skl8g3z-asmrepl-1.2.0.drv": {
+        "attr": "asmrepl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "REPL for x86-64 assembly language",
+        "drvPath": "/nix/store/1vbhl4af6vkq48glrk5dd2q84skl8g3z-asmrepl-1.2.0.drv",
+        "homepage": "https://github.com/tenderlove/asmrepl",
+        "license": "Apache-2.0",
+        "name": "asmrepl-1.2.0",
+        "outputs": [
+          "out"
+        ],
+        "pname": "asmrepl",
+        "source": null,
+        "version": "1.2.0"
+      }
+    },
+    "description": "REPL for x86-64 assembly language",
+    "drvPath": "/nix/store/1vbhl4af6vkq48glrk5dd2q84skl8g3z-asmrepl-1.2.0.drv",
+    "homepage": "https://github.com/tenderlove/asmrepl",
+    "license": "Apache-2.0",
+    "name": "asmrepl-1.2.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "asmrepl",
+    "source": null,
+    "version": "1.2.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

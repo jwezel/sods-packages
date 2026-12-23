@@ -3212,6 +3212,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_asmc_linux"
   },
+  "asn": {
+    "attr": "asn",
+    "module": "nix_asn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asn"
+  },
+  "asn1editor": {
+    "attr": "asn1editor",
+    "module": "nix_asn1editor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asn1editor"
+  },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",
     "module": "nix_dbus",
