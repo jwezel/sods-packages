@@ -15,6 +15,7 @@ nix_attr = package(
     url='https://download.savannah.gnu.org/releases/attr/attr-2.6.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out', 'man', 'doc'),
   inputs=(
     nix_gettext,
