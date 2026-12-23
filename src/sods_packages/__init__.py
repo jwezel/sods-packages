@@ -555,6 +555,10 @@ from sods_packages.imported.nix_atomic_operator import nix_atomic_operator
 from sods_packages.imported.nix_ats_acc import nix_ats_acc
 from sods_packages.imported.nix_ats2 import nix_ats2
 from sods_packages.imported.nix_attempto_clex import nix_attempto_clex
+from sods_packages.imported.nix_audible_cli import nix_audible_cli
+from sods_packages.imported.nix_audiness import nix_audiness
+from sods_packages.imported.nix_audiomatch import nix_audiomatch
+from sods_packages.imported.nix_audiosource import nix_audiosource
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -1164,6 +1168,10 @@ PACKAGES: Map[str, Package] = Map([
   ('ats-acc', nix_ats_acc),
   ('ats2', nix_ats2),
   ('attempto-clex', nix_attempto_clex),
+  ('audible-cli', nix_audible_cli),
+  ('audiness', nix_audiness),
+  ('audiomatch', nix_audiomatch),
+  ('audiosource', nix_audiosource),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

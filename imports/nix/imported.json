@@ -3299,6 +3299,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_attempto_clex"
   },
+  "audible-cli": {
+    "attr": "audible-cli",
+    "module": "nix_audible_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_audible_cli"
+  },
+  "audiness": {
+    "attr": "audiness",
+    "module": "nix_audiness",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_audiness"
+  },
+  "audiomatch": {
+    "attr": "audiomatch",
+    "module": "nix_audiomatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_audiomatch"
+  },
+  "audiosource": {
+    "attr": "audiosource",
+    "module": "nix_audiosource",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_audiosource"
+  },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",
     "module": "nix_dbus",

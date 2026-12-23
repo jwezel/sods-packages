@@ -1,0 +1,95 @@
+{
+  "attr": "audiofile",
+  "error": "alsa-lib: unsupported mirror site: mirror://alsa/",
+  "metadata": {
+    "attr": "audiofile",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/b7lz35isv3qzmxdx6arkhks9vlkag57m-audiofile-0.3.6.drv": {
+        "attr": "audiofile",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/rxidfdpdfs79iydxp2ir61m8hc36nqkd-alsa-lib-1.2.16.1.drv"
+        ],
+        "description": "Library for reading and writing audio files in various formats",
+        "drvPath": "/nix/store/b7lz35isv3qzmxdx6arkhks9vlkag57m-audiofile-0.3.6.drv",
+        "homepage": "http://www.68k.org/~michael/audiofile/",
+        "license": "LGPL-2.1-or-later",
+        "name": "audiofile-0.3.6",
+        "outputs": [
+          "out",
+          "dev",
+          "man"
+        ],
+        "pname": "audiofile",
+        "source": {
+          "name": "audiofile-0.3.6.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "0rb927zknk9kmhprd8rdr4azql4gn2dp75a36iazx2xhkbqhvind",
+          "submodules": false,
+          "url": "https://audiofile.68k.org/audiofile-0.3.6.tar.gz",
+          "urls": [
+            "https://audiofile.68k.org/audiofile-0.3.6.tar.gz"
+          ]
+        },
+        "version": "0.3.6"
+      },
+      "/nix/store/rxidfdpdfs79iydxp2ir61m8hc36nqkd-alsa-lib-1.2.16.1.drv": {
+        "attr": "alsa-lib",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "ALSA, the Advanced Linux Sound Architecture libraries",
+        "drvPath": "/nix/store/rxidfdpdfs79iydxp2ir61m8hc36nqkd-alsa-lib-1.2.16.1.drv",
+        "homepage": "http://www.alsa-project.org/",
+        "license": "LGPL-2.1-or-later",
+        "name": "alsa-lib-1.2.16.1",
+        "outputs": [
+          "out",
+          "dev"
+        ],
+        "pname": "alsa-lib",
+        "source": {
+          "name": "alsa-lib-1.2.16.1.tar.bz2",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-90Dbf0iCVZRP/UQoQW7jOQqWdChWkWQz30aMKBQ2SA4=",
+          "submodules": false,
+          "url": "mirror://alsa/lib/alsa-lib-1.2.16.1.tar.bz2",
+          "urls": [
+            "mirror://alsa/lib/alsa-lib-1.2.16.1.tar.bz2"
+          ]
+        },
+        "version": "1.2.16.1"
+      }
+    },
+    "description": "Library for reading and writing audio files in various formats",
+    "drvPath": "/nix/store/b7lz35isv3qzmxdx6arkhks9vlkag57m-audiofile-0.3.6.drv",
+    "homepage": "http://www.68k.org/~michael/audiofile/",
+    "license": "LGPL-2.1-or-later",
+    "name": "audiofile-0.3.6",
+    "outputs": [
+      "out",
+      "dev",
+      "man"
+    ],
+    "pname": "audiofile",
+    "source": {
+      "name": "audiofile-0.3.6.tar.gz",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "0rb927zknk9kmhprd8rdr4azql4gn2dp75a36iazx2xhkbqhvind",
+      "submodules": false,
+      "url": "https://audiofile.68k.org/audiofile-0.3.6.tar.gz",
+      "urls": [
+        "https://audiofile.68k.org/audiofile-0.3.6.tar.gz"
+      ]
+    },
+    "version": "0.3.6"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
