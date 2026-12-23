@@ -4,20 +4,23 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_gtest import nix_gtest
 
 nix_abseil_cpp = package(
   name='abseil-cpp',
-  version='20210324.2',
+  version='20260817.0',
   source=origin(
     name='source',
-    sha256='0g9rbhk3mwjdfxk7cscd04vm8fphd5flz9yykpgvyy1nwa34zk3x',
-    url='https://github.com/abseil/abseil-cpp/archive/20210324.2.tar.gz',
-    method='git-fetch',
-    commit='20210324.2',
+    sha256='1wrlnim8klhskyx4n0xb90xgbrax5dfhshxiz7jgixx5i0xlnjq8',
+    url='https://github.com/abseil/abseil-cpp/archive/refs/tags/20260817.0.tar.gz',
     recursive=True,
     directory=True,
   ),
   build_system=cmake_build_system,
+  outputs=('out', 'dev', 'testing'),
+  inputs=(
+    nix_gtest,
+  ),
   impure_host_toolchain=True,
   synopsis='Open-source collection of C++ code designed to augment the C++ standard library',
   home_page='https://abseil.io/',

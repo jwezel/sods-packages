@@ -1758,16 +1758,7 @@
     "variable": "nix_abracadabra"
   },
   "abseil-cpp": {
-    "aliases": [
-      "abseil-cpp_202401",
-      "abseil-cpp_202407",
-      "abseil-cpp_202505",
-      "abseil-cpp_202508",
-      "abseil-cpp_202601",
-      "abseil-cpp_202605",
-      "abseil-cpp_202608"
-    ],
-    "attr": "abseil-cpp_202103",
+    "attr": "abseil-cpp",
     "module": "nix_abseil_cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_abseil_cpp"
