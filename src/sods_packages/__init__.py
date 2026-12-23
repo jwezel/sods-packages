@@ -35,6 +35,7 @@ from sods_packages.imported.nix_pkg_7zip_zstd import nix_pkg_7zip_zstd
 from sods_packages.imported.nix_pkg_7zip_zstd_rar import nix_pkg_7zip_zstd_rar
 from sods_packages.imported.nix_pkg_7zz import nix_pkg_7zz
 from sods_packages.imported.nix_pkg_7zz_rar import nix_pkg_7zz_rar
+from sods_packages.imported.nix_pkg_81voltd import nix_pkg_81voltd
 from sods_packages.imported.nix_pkg_86box import nix_pkg_86box
 from sods_packages.imported.nix_pkg_90secondportraits import nix_pkg_90secondportraits
 from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
@@ -513,12 +514,19 @@ from sods_packages.imported.nix_arj import nix_arj
 from sods_packages.imported.nix_arkenfox_userjs import nix_arkenfox_userjs
 from sods_packages.imported.nix_arkpandora import nix_arkpandora
 from sods_packages.imported.nix_asmc_linux import nix_asmc_linux
+from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
 from sods_packages.imported.nix_ipscan import nix_ipscan
 from sods_packages.imported.nix_lastools import nix_lastools
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libqmi import nix_libqmi
+from sods_packages.imported.nix_libqrtr_glib import nix_libqrtr_glib
 from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxslt import nix_libxslt
 from sods_packages.imported.nix_lycheeslicer import nix_lycheeslicer
 from sods_packages.imported.nix_marathon import nix_marathon
 from sods_packages.imported.nix_marathon_eternal import nix_marathon_eternal
@@ -527,8 +535,11 @@ from sods_packages.imported.nix_marathon_infinity import nix_marathon_infinity
 from sods_packages.imported.nix_marathon_pheonix import nix_marathon_pheonix
 from sods_packages.imported.nix_marathon_red import nix_marathon_red
 from sods_packages.imported.nix_mma import nix_mma
+from sods_packages.imported.nix_modemmanager import nix_modemmanager
 from sods_packages.imported.nix_opentracker import nix_opentracker
 from sods_packages.imported.nix_pathways_into_darkness import nix_pathways_into_darkness
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_qrtr import nix_qrtr
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
 from sods_packages.imported.nix_rubicon_x import nix_rubicon_x
 from sods_packages.imported.nix_safehouse import nix_safehouse
@@ -536,6 +547,7 @@ from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_stops import nix_stops
 from sods_packages.imported.nix_uasm import nix_uasm
 from sods_packages.imported.nix_yuge import nix_yuge
+from sods_packages.imported.nix_zlib import nix_zlib
 
 PACKAGES: Map[str, Package] = Map([
   ('0xFFFF', nix_pkg_0xFFFF),
@@ -568,6 +580,7 @@ PACKAGES: Map[str, Package] = Map([
   ('7zip-zstd-rar', nix_pkg_7zip_zstd_rar),
   ('7zz', nix_pkg_7zz),
   ('7zz-rar', nix_pkg_7zz_rar),
+  ('81voltd', nix_pkg_81voltd),
   ('86box', nix_pkg_86box),
   ('90secondportraits', nix_pkg_90secondportraits),
   ('915resolution', nix_pkg_915resolution),
@@ -1046,12 +1059,19 @@ PACKAGES: Map[str, Package] = Map([
   ('arkenfox-userjs', nix_arkenfox_userjs),
   ('arkpandora', nix_arkpandora),
   ('asmc-linux', nix_asmc_linux),
+  ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
+  ('glib', nix_glib),
   ('gtk-theme-framework', nix_gtk_theme_framework),
   ('ipscan', nix_ipscan),
   ('lastools', nix_lastools),
+  ('libffi', nix_libffi),
+  ('libqmi', nix_libqmi),
+  ('libqrtr-glib', nix_libqrtr_glib),
   ('libxaw3d', nix_libxaw3d),
+  ('libxml2', nix_libxml2),
+  ('libxslt', nix_libxslt),
   ('lycheeslicer', nix_lycheeslicer),
   ('marathon', nix_marathon),
   ('marathon-eternal', nix_marathon_eternal),
@@ -1060,8 +1080,11 @@ PACKAGES: Map[str, Package] = Map([
   ('marathon-pheonix', nix_marathon_pheonix),
   ('marathon-red', nix_marathon_red),
   ('mma', nix_mma),
+  ('modemmanager', nix_modemmanager),
   ('opentracker', nix_opentracker),
   ('pathways-into-darkness', nix_pathways_into_darkness),
+  ('pcre2', nix_pcre2),
+  ('qrtr', nix_qrtr),
   ('quadprogpp', nix_quadprogpp),
   ('rubicon-x', nix_rubicon_x),
   ('safehouse', nix_safehouse),
@@ -1069,6 +1092,7 @@ PACKAGES: Map[str, Package] = Map([
   ('stops', nix_stops),
   ('uasm', nix_uasm),
   ('yuge', nix_yuge),
+  ('zlib-sods', nix_zlib),
 ])
 
 __all__ = ['PACKAGES']
