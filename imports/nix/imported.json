@@ -413,6 +413,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aaphoto"
   },
+  "aapt": {
+    "attr": "aapt",
+    "module": "nix_aapt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aapt"
+  },
   "aarch64-esr-decoder": {
     "attr": "aarch64-esr-decoder",
     "module": "nix_aarch64_esr_decoder",
@@ -1349,6 +1355,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aiken"
   },
+  "aileron": {
+    "attr": "aileron",
+    "module": "nix_aileron",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aileron"
+  },
   "ain": {
     "attr": "ain",
     "module": "nix_ain",
@@ -2249,6 +2261,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_anda"
   },
+  "andagii": {
+    "attr": "andagii",
+    "module": "nix_andagii",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_andagii"
+  },
   "andcli": {
     "attr": "andcli",
     "module": "nix_andcli",
@@ -2296,6 +2314,12 @@
     "module": "nix_android_ota_payload_extractor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_android_ota_payload_extractor"
+  },
+  "android-studio-tools": {
+    "attr": "android-studio-tools",
+    "module": "nix_android_studio_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_android_studio_tools"
   },
   "android-tools": {
     "attr": "android-tools",
@@ -2393,6 +2417,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_animeko"
   },
+  "ankacoder": {
+    "attr": "ankacoder",
+    "module": "nix_ankacoder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ankacoder"
+  },
+  "ankacoder-condensed": {
+    "attr": "ankacoder-condensed",
+    "module": "nix_ankacoder_condensed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ankacoder_condensed"
+  },
   "ankama-launcher": {
     "attr": "ankama-launcher",
     "module": "nix_ankama_launcher",
@@ -2417,17 +2453,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_anko"
   },
+  "annapurna-sil": {
+    "attr": "annapurna-sil",
+    "module": "nix_annapurna_sil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_annapurna_sil"
+  },
   "annot": {
     "attr": "annot",
     "module": "nix_annot",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_annot"
   },
+  "annotation-mono": {
+    "attr": "annotation-mono",
+    "module": "nix_annotation_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_annotation_mono"
+  },
   "anomaly-hex": {
     "attr": "anomaly-hex",
     "module": "nix_anomaly_hex",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_anomaly_hex"
+  },
+  "anonymous-pro-fonts": {
+    "attr": "anonymous-pro-fonts",
+    "module": "nix_anonymous_pro_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anonymous_pro_fonts"
+  },
+  "anonymousPro": {
+    "attr": "anonymousPro",
+    "module": "nix_anonymousPro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anonymousPro"
   },
   "ansel": {
     "attr": "ansel",
@@ -2602,6 +2662,12 @@
     "module": "nix_anydesk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_anydesk"
+  },
+  "anyk": {
+    "attr": "anyk",
+    "module": "nix_anyk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anyk"
   },
   "anyrun": {
     "attr": "anyrun",

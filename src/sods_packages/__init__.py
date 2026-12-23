@@ -73,6 +73,7 @@ from sods_packages.imported.nix_a52dec import nix_a52dec
 from sods_packages.imported.nix_aaa import nix_aaa
 from sods_packages.imported.nix_aacgain import nix_aacgain
 from sods_packages.imported.nix_aaphoto import nix_aaphoto
+from sods_packages.imported.nix_aapt import nix_aapt
 from sods_packages.imported.nix_aarch64_esr_decoder import nix_aarch64_esr_decoder
 from sods_packages.imported.nix_aardvark_dns import nix_aardvark_dns
 from sods_packages.imported.nix_aasvg import nix_aasvg
@@ -229,6 +230,7 @@ from sods_packages.imported.nix_aiac import nix_aiac
 from sods_packages.imported.nix_aichat import nix_aichat
 from sods_packages.imported.nix_aide import nix_aide
 from sods_packages.imported.nix_aiken import nix_aiken
+from sods_packages.imported.nix_aileron import nix_aileron
 from sods_packages.imported.nix_ain import nix_ain
 from sods_packages.imported.nix_air import nix_air
 from sods_packages.imported.nix_air_formatter import nix_air_formatter
@@ -379,6 +381,7 @@ from sods_packages.imported.nix_anarchism import nix_anarchism
 from sods_packages.imported.nix_anchor import nix_anchor
 from sods_packages.imported.nix_ancient import nix_ancient
 from sods_packages.imported.nix_anda import nix_anda
+from sods_packages.imported.nix_andagii import nix_andagii
 from sods_packages.imported.nix_andcli import nix_andcli
 from sods_packages.imported.nix_andi import nix_andi
 from sods_packages.imported.nix_android_backup_extractor import nix_android_backup_extractor
@@ -387,6 +390,7 @@ from sods_packages.imported.nix_android_file_transfer import nix_android_file_tr
 from sods_packages.imported.nix_android_image_kitchen import nix_android_image_kitchen
 from sods_packages.imported.nix_android_mic import nix_android_mic
 from sods_packages.imported.nix_android_ota_payload_extractor import nix_android_ota_payload_extractor
+from sods_packages.imported.nix_android_studio_tools import nix_android_studio_tools
 from sods_packages.imported.nix_android_tools import nix_android_tools
 from sods_packages.imported.nix_andyetitmoves import nix_andyetitmoves
 from sods_packages.imported.nix_anewer import nix_anewer
@@ -403,12 +407,18 @@ from sods_packages.imported.nix_anilibria_winmaclinux import nix_anilibria_winma
 from sods_packages.imported.nix_animatch import nix_animatch
 from sods_packages.imported.nix_anime4k import nix_anime4k
 from sods_packages.imported.nix_animeko import nix_animeko
+from sods_packages.imported.nix_ankacoder import nix_ankacoder
+from sods_packages.imported.nix_ankacoder_condensed import nix_ankacoder_condensed
 from sods_packages.imported.nix_ankama_launcher import nix_ankama_launcher
 from sods_packages.imported.nix_anker_powerconf_c200_linux_tools import nix_anker_powerconf_c200_linux_tools
 from sods_packages.imported.nix_anki_sync_server import nix_anki_sync_server
 from sods_packages.imported.nix_anko import nix_anko
+from sods_packages.imported.nix_annapurna_sil import nix_annapurna_sil
 from sods_packages.imported.nix_annot import nix_annot
+from sods_packages.imported.nix_annotation_mono import nix_annotation_mono
 from sods_packages.imported.nix_anomaly_hex import nix_anomaly_hex
+from sods_packages.imported.nix_anonymous_pro_fonts import nix_anonymous_pro_fonts
+from sods_packages.imported.nix_anonymousPro import nix_anonymousPro
 from sods_packages.imported.nix_ansel import nix_ansel
 from sods_packages.imported.nix_ansible_language_server import nix_ansible_language_server
 from sods_packages.imported.nix_ansifilter import nix_ansifilter
@@ -438,6 +448,7 @@ from sods_packages.imported.nix_anuko_time_tracker import nix_anuko_time_tracker
 from sods_packages.imported.nix_anup import nix_anup
 from sods_packages.imported.nix_any_nix_shell import nix_any_nix_shell
 from sods_packages.imported.nix_anydesk import nix_anydesk
+from sods_packages.imported.nix_anyk import nix_anyk
 from sods_packages.imported.nix_anyrun import nix_anyrun
 from sods_packages.imported.nix_anyrun_provider import nix_anyrun_provider
 from sods_packages.imported.nix_anytone_emu import nix_anytone_emu
@@ -716,6 +727,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aaa', nix_aaa),
   ('aacgain', nix_aacgain),
   ('aaphoto', nix_aaphoto),
+  ('aapt', nix_aapt),
   ('aarch64-esr-decoder', nix_aarch64_esr_decoder),
   ('aardvark-dns', nix_aardvark_dns),
   ('aasvg', nix_aasvg),
@@ -872,6 +884,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aichat', nix_aichat),
   ('aide', nix_aide),
   ('aiken', nix_aiken),
+  ('aileron', nix_aileron),
   ('ain', nix_ain),
   ('air', nix_air),
   ('air-formatter', nix_air_formatter),
@@ -1022,6 +1035,7 @@ PACKAGES: Map[str, Package] = Map([
   ('anchor', nix_anchor),
   ('ancient', nix_ancient),
   ('anda', nix_anda),
+  ('andagii', nix_andagii),
   ('andcli', nix_andcli),
   ('andi', nix_andi),
   ('android-backup-extractor', nix_android_backup_extractor),
@@ -1030,6 +1044,7 @@ PACKAGES: Map[str, Package] = Map([
   ('android-image-kitchen', nix_android_image_kitchen),
   ('android-mic', nix_android_mic),
   ('android-ota-payload-extractor', nix_android_ota_payload_extractor),
+  ('android-studio-tools', nix_android_studio_tools),
   ('android-tools', nix_android_tools),
   ('andyetitmoves', nix_andyetitmoves),
   ('anewer', nix_anewer),
@@ -1046,12 +1061,18 @@ PACKAGES: Map[str, Package] = Map([
   ('animatch', nix_animatch),
   ('anime4k', nix_anime4k),
   ('animeko', nix_animeko),
+  ('ankacoder', nix_ankacoder),
+  ('ankacoder-condensed', nix_ankacoder_condensed),
   ('ankama-launcher', nix_ankama_launcher),
   ('anker-powerconf-c200-linux-tools', nix_anker_powerconf_c200_linux_tools),
   ('anki-sync-server', nix_anki_sync_server),
   ('anko', nix_anko),
+  ('annapurna-sil', nix_annapurna_sil),
   ('annot', nix_annot),
+  ('annotation-mono', nix_annotation_mono),
   ('anomaly-hex', nix_anomaly_hex),
+  ('anonymous-pro-fonts', nix_anonymous_pro_fonts),
+  ('anonymousPro', nix_anonymousPro),
   ('ansel', nix_ansel),
   ('ansible-language-server', nix_ansible_language_server),
   ('ansifilter', nix_ansifilter),
@@ -1081,6 +1102,7 @@ PACKAGES: Map[str, Package] = Map([
   ('anup', nix_anup),
   ('any-nix-shell', nix_any_nix_shell),
   ('anydesk', nix_anydesk),
+  ('anyk', nix_anyk),
   ('anyrun', nix_anyrun),
   ('anyrun-provider', nix_anyrun_provider),
   ('anytone-emu', nix_anytone_emu),
