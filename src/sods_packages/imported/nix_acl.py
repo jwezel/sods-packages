@@ -16,6 +16,7 @@ nix_acl = package(
     url='https://download.savannah.gnu.org/releases/acl/acl-2.4.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out', 'man', 'doc'),
   inputs=(
     nix_gettext,

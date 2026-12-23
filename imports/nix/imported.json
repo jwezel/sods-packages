@@ -1884,7 +1884,7 @@
     "variable": "nix_ack"
   },
   "acl": {
-    "attr": "dependency:/nix/store/xymln62a0cgrbg60npyv97dhsk602kc4-acl-2.4.0.drv",
+    "attr": "acl",
     "module": "nix_acl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_acl"
