@@ -572,6 +572,7 @@ from sods_packages.imported.nix_rubicon_x import nix_rubicon_x
 from sods_packages.imported.nix_safehouse import nix_safehouse
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
+from sods_packages.imported.nix_sdl2_pango import nix_sdl2_pango
 from sods_packages.imported.nix_stops import nix_stops
 from sods_packages.imported.nix_uasm import nix_uasm
 from sods_packages.imported.nix_xcb_proto import nix_xcb_proto
@@ -1148,6 +1149,7 @@ PACKAGES: Map[str, Package] = Map([
   ('safehouse', nix_safehouse),
   ('sdl12-compat', nix_sdl12_compat),
   ('sdl2-compat', nix_sdl2_compat),
+  ('sdl2-pango', nix_sdl2_pango),
   ('stops', nix_stops),
   ('uasm', nix_uasm),
   ('xcb-proto', nix_xcb_proto),
