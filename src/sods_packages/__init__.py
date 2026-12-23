@@ -563,6 +563,10 @@ from sods_packages.imported.nix_audiosource import nix_audiosource
 from sods_packages.imported.nix_aurulent_sans import nix_aurulent_sans
 from sods_packages.imported.nix_ausweiskopie import nix_ausweiskopie
 from sods_packages.imported.nix_auto_cpufreq import nix_auto_cpufreq
+from sods_packages.imported.nix_autobloody import nix_autobloody
+from sods_packages.imported.nix_autoenv import nix_autoenv
+from sods_packages.imported.nix_autoflake import nix_autoflake
+from sods_packages.imported.nix_autokey import nix_autokey
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -1180,6 +1184,10 @@ PACKAGES: Map[str, Package] = Map([
   ('aurulent-sans', nix_aurulent_sans),
   ('ausweiskopie', nix_ausweiskopie),
   ('auto-cpufreq', nix_auto_cpufreq),
+  ('autobloody', nix_autobloody),
+  ('autoenv', nix_autoenv),
+  ('autoflake', nix_autoflake),
+  ('autokey', nix_autokey),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

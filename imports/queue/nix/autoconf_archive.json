@@ -1,0 +1,94 @@
+{
+  "attr": "autoconf-archive",
+  "error": "autoconf-archive: dependency package name already exists: xz",
+  "metadata": {
+    "attr": "autoconf-archive",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/q4r949prrbaq6y972jssw4fygrxlhiwk-autoconf-archive-2024.10.16.drv": {
+        "attr": "autoconf-archive",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/z22ych5mmw7w3dmyag0sc10xpd848a72-xz-5.8.4.drv"
+        ],
+        "description": "Archive of autoconf m4 macros",
+        "drvPath": "/nix/store/q4r949prrbaq6y972jssw4fygrxlhiwk-autoconf-archive-2024.10.16.drv",
+        "homepage": "https://www.gnu.org/software/autoconf-archive/",
+        "license": "GPL-3.0",
+        "name": "autoconf-archive-2024.10.16",
+        "outputs": [
+          "out"
+        ],
+        "pname": "autoconf-archive",
+        "source": {
+          "name": "autoconf-archive-2024.10.16.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-e81dABkW86UO10NvT3AOPSsbrePtgDIZxZLWJQKlc2M=",
+          "submodules": false,
+          "url": "mirror://gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+          "urls": [
+            "mirror://gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz"
+          ]
+        },
+        "version": "2024.10.16"
+      },
+      "/nix/store/z22ych5mmw7w3dmyag0sc10xpd848a72-xz-5.8.4.drv": {
+        "attr": "xz",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "General-purpose data compression software, successor of LZMA",
+        "drvPath": "/nix/store/z22ych5mmw7w3dmyag0sc10xpd848a72-xz-5.8.4.drv",
+        "homepage": "https://tukaani.org/xz/",
+        "license": "GPL-2.0-or-later OR LGPL-2.1-or-later",
+        "name": "xz-5.8.4",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "man",
+          "doc"
+        ],
+        "pname": "xz",
+        "source": {
+          "name": "xz-5.8.4.tar.xz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-TOJAOP1CIeDRO8Gi3npNtW6QuSs791Mh9sFL5z9l3ks=",
+          "submodules": false,
+          "url": "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.xz",
+          "urls": [
+            "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.xz"
+          ]
+        },
+        "version": "5.8.4"
+      }
+    },
+    "description": "Archive of autoconf m4 macros",
+    "drvPath": "/nix/store/q4r949prrbaq6y972jssw4fygrxlhiwk-autoconf-archive-2024.10.16.drv",
+    "homepage": "https://www.gnu.org/software/autoconf-archive/",
+    "license": "GPL-3.0",
+    "name": "autoconf-archive-2024.10.16",
+    "outputs": [
+      "out"
+    ],
+    "pname": "autoconf-archive",
+    "source": {
+      "name": "autoconf-archive-2024.10.16.tar.xz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-e81dABkW86UO10NvT3AOPSsbrePtgDIZxZLWJQKlc2M=",
+      "submodules": false,
+      "url": "mirror://gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+      "urls": [
+        "mirror://gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz"
+      ]
+    },
+    "version": "2024.10.16"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

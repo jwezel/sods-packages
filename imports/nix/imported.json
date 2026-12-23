@@ -3347,6 +3347,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_auto_cpufreq"
   },
+  "autobloody": {
+    "attr": "autobloody",
+    "module": "nix_autobloody",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_autobloody"
+  },
+  "autoenv": {
+    "attr": "autoenv",
+    "module": "nix_autoenv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_autoenv"
+  },
+  "autoflake": {
+    "attr": "autoflake",
+    "module": "nix_autoflake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_autoflake"
+  },
+  "autokey": {
+    "attr": "autokey",
+    "module": "nix_autokey",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_autokey"
+  },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",
     "module": "nix_dbus",

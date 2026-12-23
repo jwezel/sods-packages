@@ -1,0 +1,66 @@
+{
+  "attr": "autoPatchelfHook",
+  "error": "auto-patchelf: unsupported source URL: missing",
+  "metadata": {
+    "attr": "auto-patchelf-hook",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/0cqdr12kdk5y82hzajvpy8ifdaz0hs0r-auto-patchelf-0-unstable-2024-08-14.drv": {
+        "attr": "auto-patchelf",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Automatically patch ELF binaries using patchelf",
+        "drvPath": "/nix/store/0cqdr12kdk5y82hzajvpy8ifdaz0hs0r-auto-patchelf-0-unstable-2024-08-14.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "auto-patchelf-0-unstable-2024-08-14",
+        "outputs": [
+          "out"
+        ],
+        "pname": "auto-patchelf",
+        "source": {
+          "name": "",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "",
+          "submodules": false,
+          "url": null,
+          "urls": []
+        },
+        "version": "0-unstable-2024-08-14"
+      },
+      "/nix/store/33nxr5galn63bc1gd2m8z3w6b4xcjlf5-auto-patchelf-hook.drv": {
+        "attr": "auto-patchelf-hook",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/0cqdr12kdk5y82hzajvpy8ifdaz0hs0r-auto-patchelf-0-unstable-2024-08-14.drv"
+        ],
+        "description": "",
+        "drvPath": "/nix/store/33nxr5galn63bc1gd2m8z3w6b4xcjlf5-auto-patchelf-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "auto-patchelf-hook",
+        "outputs": [
+          "out"
+        ],
+        "pname": "auto-patchelf-hook",
+        "source": null,
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "drvPath": "/nix/store/33nxr5galn63bc1gd2m8z3w6b4xcjlf5-auto-patchelf-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "auto-patchelf-hook",
+    "outputs": [
+      "out"
+    ],
+    "pname": "auto-patchelf-hook",
+    "source": null,
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
