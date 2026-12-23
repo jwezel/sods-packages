@@ -450,6 +450,7 @@ from sods_packages.imported.nix_aocl_utils import nix_aocl_utils
 from sods_packages.imported.nix_aonsoku import nix_aonsoku
 from sods_packages.imported.nix_apache_answer import nix_apache_answer
 from sods_packages.imported.nix_apache_directory_server import nix_apache_directory_server
+from sods_packages.imported.nix_apache_jena import nix_apache_jena
 from sods_packages.imported.nix_apache_orc import nix_apache_orc
 from sods_packages.imported.nix_apache_users import nix_apache_users
 from sods_packages.imported.nix_apbs import nix_apbs
@@ -531,6 +532,7 @@ from sods_packages.imported.nix_arc_kde_theme import nix_arc_kde_theme
 from sods_packages.imported.nix_arcanist import nix_arcanist
 from sods_packages.imported.nix_arcdps_log_manager import nix_arcdps_log_manager
 from sods_packages.imported.nix_archimede import nix_archimede
+from sods_packages.imported.nix_archimedes import nix_archimedes
 from sods_packages.imported.nix_archipelago import nix_archipelago
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_archivemount import nix_archivemount
@@ -583,6 +585,7 @@ from sods_packages.imported.nix_automysqlbackup import nix_automysqlbackup
 from sods_packages.imported.nix_autosuspend import nix_autosuspend
 from sods_packages.imported.nix_autotalent import nix_autotalent
 from sods_packages.imported.nix_autotiling import nix_autotiling
+from sods_packages.imported.nix_autotrash import nix_autotrash
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -1087,6 +1090,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aonsoku', nix_aonsoku),
   ('apache-answer', nix_apache_answer),
   ('apache-directory-server', nix_apache_directory_server),
+  ('apache-jena', nix_apache_jena),
   ('apache-orc', nix_apache_orc),
   ('apache-users', nix_apache_users),
   ('apbs', nix_apbs),
@@ -1168,6 +1172,7 @@ PACKAGES: Map[str, Package] = Map([
   ('arcanist', nix_arcanist),
   ('arcdps-log-manager', nix_arcdps_log_manager),
   ('archimede', nix_archimede),
+  ('archimedes', nix_archimedes),
   ('archipelago', nix_archipelago),
   ('archisteamfarm', nix_archisteamfarm),
   ('archivemount', nix_archivemount),
@@ -1220,6 +1225,7 @@ PACKAGES: Map[str, Package] = Map([
   ('autosuspend', nix_autosuspend),
   ('autotalent', nix_autotalent),
   ('autotiling', nix_autotiling),
+  ('autotrash', nix_autotrash),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),

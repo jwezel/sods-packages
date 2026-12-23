@@ -1,0 +1,153 @@
+{
+  "attr": "apng2gif",
+  "error": "apng2gif: dependency package name already exists: zlib",
+  "metadata": {
+    "attr": "apng2gif",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/1c41xgryrnk69f33vnc2c99fd2ay5kd6-apng2gif-1.8.drv": {
+        "attr": "apng2gif",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/xwy7qsgq02wrwn0q83vqldjmxx1rkwz4-libpng-apng-1.6.59.drv"
+        ],
+        "description": "Simple program that converts APNG files to animated GIF format",
+        "drvPath": "/nix/store/1c41xgryrnk69f33vnc2c99fd2ay5kd6-apng2gif-1.8.drv",
+        "homepage": "https://apng2gif.sourceforge.net/",
+        "license": "Zlib",
+        "name": "apng2gif-1.8",
+        "outputs": [
+          "out"
+        ],
+        "pname": "apng2gif",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://downloads.sourceforge.net/apng2gif/apng2gif-1.8-src.zip",
+            "https://prdownloads.sourceforge.net/apng2gif/apng2gif-1.8-src.zip",
+            "https://netcologne.dl.sourceforge.net/sourceforge/apng2gif/apng2gif-1.8-src.zip",
+            "https://versaweb.dl.sourceforge.net/sourceforge/apng2gif/apng2gif-1.8-src.zip",
+            "https://freefr.dl.sourceforge.net/sourceforge/apng2gif/apng2gif-1.8-src.zip",
+            "https://osdn.dl.sourceforge.net/sourceforge/apng2gif/apng2gif-1.8-src.zip",
+            "https://downloads.sourceforge.net/apng2gif/apng2gif-1.8-src.zip"
+          ],
+          "rev": "",
+          "sha256": "sha256-qX8gmE0Lu2p15kL0y6cmX/bI0uk5Ehfi8ygt07BbgmU=",
+          "submodules": false,
+          "url": "mirror://sourceforge/apng2gif/apng2gif-1.8-src.zip",
+          "urls": [
+            "mirror://sourceforge/apng2gif/apng2gif-1.8-src.zip"
+          ]
+        },
+        "version": "1.8"
+      },
+      "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv": {
+        "attr": "zlib",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Lossless data-compression library",
+        "drvPath": "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv",
+        "homepage": "https://zlib.net",
+        "license": "Zlib",
+        "name": "zlib-1.4",
+        "outputs": [
+          "out",
+          "dev",
+          "static"
+        ],
+        "pname": "zlib",
+        "source": {
+          "name": "zlib-1.4.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-At0Vl4NnenScBK290CtVuKK8x+BU9Rt2tUkZmpFq1YQ=",
+          "submodules": false,
+          "url": "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz",
+          "urls": [
+            "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz"
+          ]
+        },
+        "version": "1.4"
+      },
+      "/nix/store/xwy7qsgq02wrwn0q83vqldjmxx1rkwz4-libpng-apng-1.6.59.drv": {
+        "attr": "libpng-apng",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/4hdxddf52ip3mzb49bn8isqysda26vy3-zlib-1.4.drv"
+        ],
+        "description": "Official reference implementation for the PNG file format with animation patch",
+        "drvPath": "/nix/store/xwy7qsgq02wrwn0q83vqldjmxx1rkwz4-libpng-apng-1.6.59.drv",
+        "homepage": "http://www.libpng.org/pub/png/libpng.html",
+        "license": "libpng-2.0",
+        "name": "libpng-apng-1.6.59",
+        "outputs": [
+          "out",
+          "dev",
+          "man"
+        ],
+        "pname": "libpng-apng",
+        "source": {
+          "name": "libpng-1.6.59.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://downloads.sourceforge.net/libpng/libpng-1.6.59.tar.xz",
+            "https://prdownloads.sourceforge.net/libpng/libpng-1.6.59.tar.xz",
+            "https://netcologne.dl.sourceforge.net/sourceforge/libpng/libpng-1.6.59.tar.xz",
+            "https://versaweb.dl.sourceforge.net/sourceforge/libpng/libpng-1.6.59.tar.xz",
+            "https://freefr.dl.sourceforge.net/sourceforge/libpng/libpng-1.6.59.tar.xz",
+            "https://osdn.dl.sourceforge.net/sourceforge/libpng/libpng-1.6.59.tar.xz",
+            "https://downloads.sourceforge.net/libpng/libpng-1.6.59.tar.xz"
+          ],
+          "rev": "",
+          "sha256": "sha256-2A3So4o3+APLm2rHsUvW503cO2VHgKg4C9+TUj/bQ4k=",
+          "submodules": false,
+          "url": "mirror://sourceforge/libpng/libpng-1.6.59.tar.xz",
+          "urls": [
+            "mirror://sourceforge/libpng/libpng-1.6.59.tar.xz"
+          ]
+        },
+        "version": "1.6.59"
+      }
+    },
+    "description": "Simple program that converts APNG files to animated GIF format",
+    "drvPath": "/nix/store/1c41xgryrnk69f33vnc2c99fd2ay5kd6-apng2gif-1.8.drv",
+    "homepage": "https://apng2gif.sourceforge.net/",
+    "license": "Zlib",
+    "name": "apng2gif-1.8",
+    "outputs": [
+      "out"
+    ],
+    "pname": "apng2gif",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "resolvedUrls": [
+        "https://downloads.sourceforge.net/apng2gif/apng2gif-1.8-src.zip",
+        "https://prdownloads.sourceforge.net/apng2gif/apng2gif-1.8-src.zip",
+        "https://netcologne.dl.sourceforge.net/sourceforge/apng2gif/apng2gif-1.8-src.zip",
+        "https://versaweb.dl.sourceforge.net/sourceforge/apng2gif/apng2gif-1.8-src.zip",
+        "https://freefr.dl.sourceforge.net/sourceforge/apng2gif/apng2gif-1.8-src.zip",
+        "https://osdn.dl.sourceforge.net/sourceforge/apng2gif/apng2gif-1.8-src.zip",
+        "https://downloads.sourceforge.net/apng2gif/apng2gif-1.8-src.zip"
+      ],
+      "rev": "",
+      "sha256": "sha256-qX8gmE0Lu2p15kL0y6cmX/bI0uk5Ehfi8ygt07BbgmU=",
+      "submodules": false,
+      "url": "mirror://sourceforge/apng2gif/apng2gif-1.8-src.zip",
+      "urls": [
+        "mirror://sourceforge/apng2gif/apng2gif-1.8-src.zip"
+      ]
+    },
+    "version": "1.8"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

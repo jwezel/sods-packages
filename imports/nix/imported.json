@@ -2675,6 +2675,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_apache_directory_server"
   },
+  "apache-jena": {
+    "attr": "apache-jena",
+    "module": "nix_apache_jena",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apache_jena"
+  },
   "apache-orc": {
     "attr": "apache-orc",
     "module": "nix_apache_orc",
@@ -3161,6 +3167,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_archimede"
   },
+  "archimedes": {
+    "attr": "archimedes",
+    "module": "nix_archimedes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_archimedes"
+  },
   "archipelago": {
     "attr": "archipelago",
     "module": "nix_archipelago",
@@ -3472,6 +3484,12 @@
     "module": "nix_autotiling",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_autotiling"
+  },
+  "autotrash": {
+    "attr": "autotrash",
+    "module": "nix_autotrash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_autotrash"
   },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",
