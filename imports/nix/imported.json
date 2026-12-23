@@ -3497,6 +3497,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_autotrash"
   },
+  "avell-unofficial-control-center": {
+    "attr": "avell-unofficial-control-center",
+    "module": "nix_avell_unofficial_control_center",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_avell_unofficial_control_center"
+  },
+  "avra": {
+    "attr": "avra",
+    "module": "nix_avra",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_avra"
+  },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",
     "module": "nix_dbus",

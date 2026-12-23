@@ -587,6 +587,8 @@ from sods_packages.imported.nix_autosuspend import nix_autosuspend
 from sods_packages.imported.nix_autotalent import nix_autotalent
 from sods_packages.imported.nix_autotiling import nix_autotiling
 from sods_packages.imported.nix_autotrash import nix_autotrash
+from sods_packages.imported.nix_avell_unofficial_control_center import nix_avell_unofficial_control_center
+from sods_packages.imported.nix_avra import nix_avra
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -1228,6 +1230,8 @@ PACKAGES: Map[str, Package] = Map([
   ('autotalent', nix_autotalent),
   ('autotiling', nix_autotiling),
   ('autotrash', nix_autotrash),
+  ('avell-unofficial-control-center', nix_avell_unofficial_control_center),
+  ('avra', nix_avra),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
