@@ -796,8 +796,11 @@ from sods_packages.imported.nix_apache_jena_fuseki import nix_apache_jena_fuseki
 from sods_packages.imported.nix_apache_kafka import nix_apache_kafka
 from sods_packages.imported.nix_apache_orc import nix_apache_orc
 from sods_packages.imported.nix_apache_users import nix_apache_users
+from sods_packages.imported.nix_apachetomcatscanner import nix_apachetomcatscanner
 from sods_packages.imported.nix_apbs import nix_apbs
+from sods_packages.imported.nix_apc_temp_fetch import nix_apc_temp_fetch
 from sods_packages.imported.nix_apcpp import nix_apcpp
+from sods_packages.imported.nix_apcupsd import nix_apcupsd
 from sods_packages.imported.nix_ape import nix_ape
 from sods_packages.imported.nix_ape_clex import nix_ape_clex
 from sods_packages.imported.nix_aperture import nix_aperture
@@ -813,17 +816,28 @@ from sods_packages.imported.nix_aphorme import nix_aphorme
 from sods_packages.imported.nix_api_linter import nix_api_linter
 from sods_packages.imported.nix_apidog import nix_apidog
 from sods_packages.imported.nix_apify_cli import nix_apify_cli
+from sods_packages.imported.nix_apio import nix_apio
 from sods_packages.imported.nix_apio_udev_rules import nix_apio_udev_rules
 from sods_packages.imported.nix_apitrace import nix_apitrace
 from sods_packages.imported.nix_apk_info import nix_apk_info
+from sods_packages.imported.nix_apk_tools import nix_apk_tools
 from sods_packages.imported.nix_apkeditor import nix_apkeditor
+from sods_packages.imported.nix_apkeep import nix_apkeep
+from sods_packages.imported.nix_apkg import nix_apkg
+from sods_packages.imported.nix_apkid import nix_apkid
+from sods_packages.imported.nix_apkleaks import nix_apkleaks
 from sods_packages.imported.nix_apko import nix_apko
 from sods_packages.imported.nix_apkscope import nix_apkscope
+from sods_packages.imported.nix_apksigcopier import nix_apksigcopier
 from sods_packages.imported.nix_apksigner import nix_apksigner
 from sods_packages.imported.nix_apktool import nix_apktool
 from sods_packages.imported.nix_apl2741_unicode import nix_apl2741_unicode
 from sods_packages.imported.nix_apl386 import nix_apl386
+from sods_packages.imported.nix_apl387 import nix_apl387
+from sods_packages.imported.nix_apm_cli import nix_apm_cli
+from sods_packages.imported.nix_apng2gif import nix_apng2gif
 from sods_packages.imported.nix_apngasm import nix_apngasm
+from sods_packages.imported.nix_apngopt import nix_apngopt
 from sods_packages.imported.nix_aporetic_bin import nix_aporetic_bin
 from sods_packages.imported.nix_apotris import nix_apotris
 from sods_packages.imported.nix_app_icon_preview import nix_app_icon_preview
@@ -838,8 +852,11 @@ from sods_packages.imported.nix_apparmor_profiles import nix_apparmor_profiles
 from sods_packages.imported.nix_apparmor_utils import nix_apparmor_utils
 from sods_packages.imported.nix_appcleaner import nix_appcleaner
 from sods_packages.imported.nix_appcsxcad import nix_appcsxcad
+from sods_packages.imported.nix_appdaemon import nix_appdaemon
 from sods_packages.imported.nix_appdirs import nix_appdirs
+from sods_packages.imported.nix_appeditor import nix_appeditor
 from sods_packages.imported.nix_appfire_cli import nix_appfire_cli
+from sods_packages.imported.nix_appflowy import nix_appflowy
 from sods_packages.imported.nix_appgate_sdp import nix_appgate_sdp
 from sods_packages.imported.nix_appimageupdate import nix_appimageupdate
 from sods_packages.imported.nix_appindicator_sharp import nix_appindicator_sharp
@@ -848,6 +865,9 @@ from sods_packages.imported.nix_applesauce import nix_applesauce
 from sods_packages.imported.nix_applewin import nix_applewin
 from sods_packages.imported.nix_applgrid import nix_applgrid
 from sods_packages.imported.nix_application_title_bar import nix_application_title_bar
+from sods_packages.imported.nix_appmenu_glib_translator import nix_appmenu_glib_translator
+from sods_packages.imported.nix_appres import nix_appres
+from sods_packages.imported.nix_apprise import nix_apprise
 from sods_packages.imported.nix_approxmc import nix_approxmc
 from sods_packages.imported.nix_apprun_cli import nix_apprun_cli
 from sods_packages.imported.nix_apps2samsung import nix_apps2samsung
@@ -1410,6 +1430,7 @@ from sods_packages.imported.nix_flit_core import nix_flit_core
 from sods_packages.imported.nix_fmt import nix_fmt
 from sods_packages.imported.nix_font_util import nix_font_util
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_fontforge import nix_fontforge
 from sods_packages.imported.nix_freeglut import nix_freeglut
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_freezegun import nix_freezegun
@@ -1440,6 +1461,7 @@ from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_gmp import nix_gmp
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_gnome_common import nix_gnome_common
 from sods_packages.imported.nix_gnugrep import nix_gnugrep
 from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_gnupg import nix_gnupg
@@ -1544,6 +1566,7 @@ from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_
 from sods_packages.imported.nix_jst_config import nix_jst_config
 from sods_packages.imported.nix_kanata_config_aekeynox import nix_kanata_config_aekeynox
 from sods_packages.imported.nix_kbd import nix_kbd
+from sods_packages.imported.nix_keybinder3 import nix_keybinder3
 from sods_packages.imported.nix_keyutils import nix_keyutils
 from sods_packages.imported.nix_kmod import nix_kmod
 from sods_packages.imported.nix_krb5 import nix_krb5
@@ -1735,6 +1758,9 @@ from sods_packages.imported.nix_llhttp import nix_llhttp
 from sods_packages.imported.nix_lndir import nix_lndir
 from sods_packages.imported.nix_logs import nix_logs
 from sods_packages.imported.nix_lsprotocol import nix_lsprotocol
+from sods_packages.imported.nix_lua import nix_lua
+from sods_packages.imported.nix_lua_zlib import nix_lua_zlib
+from sods_packages.imported.nix_luarocks_bootstrap import nix_luarocks_bootstrap
 from sods_packages.imported.nix_lv2 import nix_lv2
 from sods_packages.imported.nix_lwt import nix_lwt
 from sods_packages.imported.nix_lxml import nix_lxml
@@ -1767,6 +1793,7 @@ from sods_packages.imported.nix_menhirSdk import nix_menhirSdk
 from sods_packages.imported.nix_mercurial import nix_mercurial
 from sods_packages.imported.nix_merve import nix_merve
 from sods_packages.imported.nix_mesa_gl_headers import nix_mesa_gl_headers
+from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_meson_python import nix_meson_python
 from sods_packages.imported.nix_metis import nix_metis
@@ -2133,6 +2160,7 @@ from sods_packages.imported.nix_webencodings import nix_webencodings
 from sods_packages.imported.nix_webrtcvad import nix_webrtcvad
 from sods_packages.imported.nix_wheel import nix_wheel
 from sods_packages.imported.nix_wheezy_template import nix_wheezy_template
+from sods_packages.imported.nix_woff2 import nix_woff2
 from sods_packages.imported.nix_wrapt import nix_wrapt
 from sods_packages.imported.nix_x264 import nix_x264
 from sods_packages.imported.nix_x265 import nix_x265
@@ -2156,6 +2184,7 @@ from sods_packages.imported.nix_yelp_tools import nix_yelp_tools
 from sods_packages.imported.nix_yelp_xsl import nix_yelp_xsl
 from sods_packages.imported.nix_yojson import nix_yojson
 from sods_packages.imported.nix_yuge import nix_yuge
+from sods_packages.imported.nix_zeromq import nix_zeromq
 from sods_packages.imported.nix_zimg import nix_zimg
 from sods_packages.imported.nix_zip import nix_zip
 from sods_packages.imported.nix_zipp import nix_zipp
@@ -2163,6 +2192,7 @@ from sods_packages.imported.nix_zlib_ng import nix_zlib_ng
 from sods_packages.imported.nix_zlib import nix_zlib
 from sods_packages.imported.nix_zope_event import nix_zope_event
 from sods_packages.imported.nix_zope_interface import nix_zope_interface
+from sods_packages.imported.nix_zopfli import nix_zopfli
 from sods_packages.imported.nix_zvbi import nix_zvbi
 from sods_packages.imported.nix_zziplib import nix_zziplib
 
@@ -2958,8 +2988,11 @@ PACKAGES: Map[str, Package] = Map([
   ('apache-kafka', nix_apache_kafka),
   ('apache-orc', nix_apache_orc),
   ('apache-users', nix_apache_users),
+  ('apachetomcatscanner', nix_apachetomcatscanner),
   ('apbs', nix_apbs),
+  ('apc-temp-fetch', nix_apc_temp_fetch),
   ('apcpp', nix_apcpp),
+  ('apcupsd', nix_apcupsd),
   ('ape', nix_ape),
   ('ape-clex', nix_ape_clex),
   ('aperture', nix_aperture),
@@ -2975,17 +3008,28 @@ PACKAGES: Map[str, Package] = Map([
   ('api-linter', nix_api_linter),
   ('apidog', nix_apidog),
   ('apify-cli', nix_apify_cli),
+  ('apio', nix_apio),
   ('apio-udev-rules', nix_apio_udev_rules),
   ('apitrace', nix_apitrace),
   ('apk-info', nix_apk_info),
+  ('apk-tools', nix_apk_tools),
   ('apkeditor', nix_apkeditor),
+  ('apkeep', nix_apkeep),
+  ('apkg', nix_apkg),
+  ('apkid', nix_apkid),
+  ('apkleaks', nix_apkleaks),
   ('apko', nix_apko),
   ('apkscope', nix_apkscope),
+  ('apksigcopier', nix_apksigcopier),
   ('apksigner', nix_apksigner),
   ('apktool', nix_apktool),
   ('apl2741-unicode', nix_apl2741_unicode),
   ('apl386', nix_apl386),
+  ('apl387', nix_apl387),
+  ('apm-cli', nix_apm_cli),
+  ('apng2gif', nix_apng2gif),
   ('apngasm', nix_apngasm),
+  ('apngopt', nix_apngopt),
   ('aporetic-bin', nix_aporetic_bin),
   ('apotris', nix_apotris),
   ('app-icon-preview', nix_app_icon_preview),
@@ -3000,8 +3044,11 @@ PACKAGES: Map[str, Package] = Map([
   ('apparmor-utils', nix_apparmor_utils),
   ('appcleaner', nix_appcleaner),
   ('appcsxcad', nix_appcsxcad),
+  ('appdaemon', nix_appdaemon),
   ('appdirs', nix_appdirs),
+  ('appeditor', nix_appeditor),
   ('appfire-cli', nix_appfire_cli),
+  ('appflowy', nix_appflowy),
   ('appgate-sdp', nix_appgate_sdp),
   ('appimageupdate', nix_appimageupdate),
   ('appindicator-sharp', nix_appindicator_sharp),
@@ -3010,6 +3057,9 @@ PACKAGES: Map[str, Package] = Map([
   ('applewin', nix_applewin),
   ('applgrid', nix_applgrid),
   ('application-title-bar', nix_application_title_bar),
+  ('appmenu-glib-translator', nix_appmenu_glib_translator),
+  ('appres', nix_appres),
+  ('apprise', nix_apprise),
   ('approxmc', nix_approxmc),
   ('apprun-cli', nix_apprun_cli),
   ('apps2samsung', nix_apps2samsung),
@@ -3572,6 +3622,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fmt', nix_fmt),
   ('font-util', nix_font_util),
   ('fontconfig', nix_fontconfig),
+  ('fontforge', nix_fontforge),
   ('freeglut', nix_freeglut),
   ('freetype', nix_freetype),
   ('freezegun', nix_freezegun),
@@ -3602,6 +3653,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glu', nix_glu),
   ('gmp', nix_gmp),
   ('gmp-with-cxx', nix_gmp_with_cxx),
+  ('gnome-common', nix_gnome_common),
   ('gnugrep', nix_gnugrep),
   ('gnum4', nix_gnum4),
   ('gnupg', nix_gnupg),
@@ -3706,6 +3758,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jst-config', nix_jst_config),
   ('kanata-config-aekeynox', nix_kanata_config_aekeynox),
   ('kbd', nix_kbd),
+  ('keybinder3', nix_keybinder3),
   ('keyutils', nix_keyutils),
   ('kmod', nix_kmod),
   ('krb5', nix_krb5),
@@ -3897,6 +3950,9 @@ PACKAGES: Map[str, Package] = Map([
   ('lndir', nix_lndir),
   ('logs', nix_logs),
   ('lsprotocol', nix_lsprotocol),
+  ('lua', nix_lua),
+  ('lua-zlib', nix_lua_zlib),
+  ('luarocks_bootstrap', nix_luarocks_bootstrap),
   ('lv2', nix_lv2),
   ('lwt', nix_lwt),
   ('lxml', nix_lxml),
@@ -3929,6 +3985,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mercurial', nix_mercurial),
   ('merve', nix_merve),
   ('mesa-gl-headers', nix_mesa_gl_headers),
+  ('mesa-libgbm', nix_mesa_libgbm),
   ('meson', nix_meson),
   ('meson-python', nix_meson_python),
   ('metis', nix_metis),
@@ -4295,6 +4352,7 @@ PACKAGES: Map[str, Package] = Map([
   ('webrtcvad', nix_webrtcvad),
   ('wheel', nix_wheel),
   ('wheezy.template', nix_wheezy_template),
+  ('woff2', nix_woff2),
   ('wrapt', nix_wrapt),
   ('x264', nix_x264),
   ('x265', nix_x265),
@@ -4318,6 +4376,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yelp-xsl', nix_yelp_xsl),
   ('yojson', nix_yojson),
   ('yuge', nix_yuge),
+  ('zeromq', nix_zeromq),
   ('zimg', nix_zimg),
   ('zip', nix_zip),
   ('zipp', nix_zipp),
@@ -4325,6 +4384,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zlib-sods', nix_zlib),
   ('zope-event', nix_zope_event),
   ('zope-interface', nix_zope_interface),
+  ('zopfli', nix_zopfli),
   ('zvbi', nix_zvbi),
   ('zziplib', nix_zziplib),
 ])
