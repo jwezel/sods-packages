@@ -161,6 +161,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_7zip_zstd"
   },
+  "7zip-zstd-rar": {
+    "attr": "_7zip-zstd-rar",
+    "module": "nix_pkg_7zip_zstd_rar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_7zip_zstd_rar"
+  },
   "86box": {
     "attr": "_86Box",
     "module": "nix_pkg_86box",
@@ -3154,6 +3160,12 @@
     "module": "nix_stops",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_stops"
+  },
+  "uasm": {
+    "attr": "dependency:/nix/store/k1qg4gv6l5b7p67wv3kz64mdc906l10z-uasm-2.57.drv",
+    "module": "nix_uasm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uasm"
   },
   "yuge": {
     "attr": "alephone-yuge",

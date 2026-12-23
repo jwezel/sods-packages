@@ -32,6 +32,7 @@ from sods_packages.imported.nix_pkg_7_segment_font import nix_pkg_7_segment_font
 from sods_packages.imported.nix_pkg_7kaa import nix_pkg_7kaa
 from sods_packages.imported.nix_pkg_7z2hashcat import nix_pkg_7z2hashcat
 from sods_packages.imported.nix_pkg_7zip_zstd import nix_pkg_7zip_zstd
+from sods_packages.imported.nix_pkg_7zip_zstd_rar import nix_pkg_7zip_zstd_rar
 from sods_packages.imported.nix_pkg_86box import nix_pkg_86box
 from sods_packages.imported.nix_pkg_90secondportraits import nix_pkg_90secondportraits
 from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
@@ -531,6 +532,7 @@ from sods_packages.imported.nix_rubicon_x import nix_rubicon_x
 from sods_packages.imported.nix_safehouse import nix_safehouse
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_stops import nix_stops
+from sods_packages.imported.nix_uasm import nix_uasm
 from sods_packages.imported.nix_yuge import nix_yuge
 
 PACKAGES: Map[str, Package] = Map([
@@ -561,6 +563,7 @@ PACKAGES: Map[str, Package] = Map([
   ('7kaa', nix_pkg_7kaa),
   ('7z2hashcat', nix_pkg_7z2hashcat),
   ('7zip-zstd', nix_pkg_7zip_zstd),
+  ('7zip-zstd-rar', nix_pkg_7zip_zstd_rar),
   ('86box', nix_pkg_86box),
   ('90secondportraits', nix_pkg_90secondportraits),
   ('915resolution', nix_pkg_915resolution),
@@ -1060,6 +1063,7 @@ PACKAGES: Map[str, Package] = Map([
   ('safehouse', nix_safehouse),
   ('sdl12-compat', nix_sdl12_compat),
   ('stops', nix_stops),
+  ('uasm', nix_uasm),
   ('yuge', nix_yuge),
 ])
 
