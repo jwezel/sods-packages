@@ -1,0 +1,49 @@
+{
+  "attr": "aws-workspaces",
+  "error": "aws-workspaces: missing source metadata",
+  "metadata": {
+    "attr": "aws-workspaces",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/2r8i9gx0xw1m4a74ln04jypw0pqwfj8l-aws-workspaces-2026.0.5677-1.drv": {
+        "attr": "aws-workspaces",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Client for Amazon WorkSpaces, a managed, secure Desktop-as-a-Service (DaaS) solution",
+        "doCheck": false,
+        "drvPath": "/nix/store/2r8i9gx0xw1m4a74ln04jypw0pqwfj8l-aws-workspaces-2026.0.5677-1.drv",
+        "homepage": "https://clients.amazonworkspaces.com",
+        "license": "",
+        "name": "aws-workspaces-2026.0.5677-1",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "aws-workspaces",
+        "source": null,
+        "version": "2026.0.5677-1"
+      }
+    },
+    "description": "Client for Amazon WorkSpaces, a managed, secure Desktop-as-a-Service (DaaS) solution",
+    "doCheck": false,
+    "drvPath": "/nix/store/2r8i9gx0xw1m4a74ln04jypw0pqwfj8l-aws-workspaces-2026.0.5677-1.drv",
+    "homepage": "https://clients.amazonworkspaces.com",
+    "license": "",
+    "name": "aws-workspaces-2026.0.5677-1",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "aws-workspaces",
+    "source": null,
+    "version": "2026.0.5677-1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

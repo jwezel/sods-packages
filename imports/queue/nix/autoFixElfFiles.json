@@ -1,0 +1,45 @@
+{
+  "attr": "autoFixElfFiles",
+  "error": "auto-fix-elf-files: missing source metadata",
+  "metadata": {
+    "attr": "auto-fix-elf-files",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/rppqa72ghlc9cjjrl47adywjvx4rgjdc-auto-fix-elf-files.drv": {
+        "attr": "auto-fix-elf-files",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/rppqa72ghlc9cjjrl47adywjvx4rgjdc-auto-fix-elf-files.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "auto-fix-elf-files",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [],
+        "pname": "auto-fix-elf-files",
+        "source": null,
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/rppqa72ghlc9cjjrl47adywjvx4rgjdc-auto-fix-elf-files.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "auto-fix-elf-files",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [],
+    "pname": "auto-fix-elf-files",
+    "source": null,
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

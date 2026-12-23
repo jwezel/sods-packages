@@ -1808,6 +1808,7 @@ from sods_packages.imported.nix_bashmount import nix_bashmount
 from sods_packages.imported.nix_bashplotlib import nix_bashplotlib
 from sods_packages.imported.nix_bashrun2 import nix_bashrun2
 from sods_packages.imported.nix_bashunit import nix_bashunit
+from sods_packages.imported.nix_bashup_events3_2_unstable import nix_bashup_events3_2_unstable
 from sods_packages.imported.nix_basicswap import nix_basicswap
 from sods_packages.imported.nix_basiliskii import nix_basiliskii
 from sods_packages.imported.nix_basilk import nix_basilk
@@ -5942,6 +5943,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bashplotlib', nix_bashplotlib),
   ('bashrun2', nix_bashrun2),
   ('bashunit', nix_bashunit),
+  ('bashup-events3.2-unstable', nix_bashup_events3_2_unstable),
   ('basicswap', nix_basicswap),
   ('basiliskii', nix_basiliskii),
   ('basilk', nix_basilk),

@@ -1,0 +1,45 @@
+{
+  "attr": "av1an",
+  "error": "av1an: missing source metadata",
+  "metadata": {
+    "attr": "av1an",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/9a22yb5zf67816a42kb9z0pr9h8k4rzw-av1an-0.5.2.drv": {
+        "attr": "av1an",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Cross-platform command-line encoding framework",
+        "doCheck": false,
+        "drvPath": "/nix/store/9a22yb5zf67816a42kb9z0pr9h8k4rzw-av1an-0.5.2.drv",
+        "homepage": "https://github.com/rust-av/Av1an",
+        "license": "GPL-3.0-only",
+        "name": "av1an-0.5.2",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [],
+        "pname": "av1an",
+        "source": null,
+        "version": "0.5.2"
+      }
+    },
+    "description": "Cross-platform command-line encoding framework",
+    "doCheck": false,
+    "drvPath": "/nix/store/9a22yb5zf67816a42kb9z0pr9h8k4rzw-av1an-0.5.2.drv",
+    "homepage": "https://github.com/rust-av/Av1an",
+    "license": "GPL-3.0-only",
+    "name": "av1an-0.5.2",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [],
+    "pname": "av1an",
+    "source": null,
+    "version": "0.5.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

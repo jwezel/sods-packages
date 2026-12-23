@@ -10967,6 +10967,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bashunit"
   },
+  "bashup-events3.2-unstable": {
+    "attr": "bashup-events32",
+    "module": "nix_bashup_events3_2_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bashup_events3_2_unstable"
+  },
   "basicswap": {
     "attr": "basicswap",
     "module": "nix_basicswap",
