@@ -1,0 +1,39 @@
+{
+  "attr": "bitcomet",
+  "error": "bitcomet: missing source metadata",
+  "metadata": {
+    "attr": "bitcomet",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/iv30z50pvc6n9hy8gzr7bfxs5g3xhxbf-bitcomet-2.23.1.drv": {
+        "attr": "bitcomet",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "BitTorrent download client",
+        "drvPath": "/nix/store/iv30z50pvc6n9hy8gzr7bfxs5g3xhxbf-bitcomet-2.23.1.drv",
+        "homepage": "https://www.bitcomet.com",
+        "license": "",
+        "name": "bitcomet-2.23.1",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bitcomet",
+        "source": null,
+        "version": "2.23.1"
+      }
+    },
+    "description": "BitTorrent download client",
+    "drvPath": "/nix/store/iv30z50pvc6n9hy8gzr7bfxs5g3xhxbf-bitcomet-2.23.1.drv",
+    "homepage": "https://www.bitcomet.com",
+    "license": "",
+    "name": "bitcomet-2.23.1",
+    "outputs": [
+      "out"
+    ],
+    "pname": "bitcomet",
+    "source": null,
+    "version": "2.23.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
