@@ -14371,11 +14371,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bruteforce_luks"
   },
+  "bruteforce-salted-openssl": {
+    "attr": "bruteforce-salted-openssl",
+    "module": "nix_bruteforce_salted_openssl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bruteforce_salted_openssl"
+  },
+  "bruteforce-wallet": {
+    "attr": "bruteforce-wallet",
+    "module": "nix_bruteforce_wallet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bruteforce_wallet"
+  },
+  "brutespray": {
+    "attr": "brutespray",
+    "module": "nix_brutespray",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_brutespray"
+  },
+  "brutus": {
+    "attr": "brutus",
+    "module": "nix_brutus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_brutus"
+  },
+  "brygada-1918": {
+    "attr": "brygada-1918",
+    "module": "nix_brygada_1918",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_brygada_1918"
+  },
+  "bs-manager": {
+    "attr": "bs-manager",
+    "module": "nix_bs_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bs_manager"
+  },
+  "bs2b-lv2": {
+    "attr": "bs2b-lv2",
+    "module": "nix_bs2b_lv2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bs2b_lv2"
+  },
   "bsb-http-chunked": {
     "attr": "dependency:/nix/store/qpwpw5651y3g4133ylfd57dya9mv8ij9-bsb-http-chunked-0.0.0.4.drv",
     "module": "nix_bsb_http_chunked",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bsb_http_chunked"
+  },
+  "bsc": {
+    "attr": "bsc",
+    "module": "nix_bsc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bsc"
+  },
+  "bschaffl": {
+    "attr": "bschaffl",
+    "module": "nix_bschaffl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bschaffl"
+  },
+  "bsd-finger": {
+    "attr": "bsd-finger",
+    "module": "nix_bsd_finger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bsd_finger"
+  },
+  "bsd-fingerd": {
+    "attr": "bsd-fingerd",
+    "module": "nix_bsd_fingerd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bsd_fingerd"
+  },
+  "bsd-games": {
+    "attr": "bsdgames",
+    "module": "nix_bsd_games",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bsd_games"
+  },
+  "bsdbuild": {
+    "attr": "bsdbuild",
+    "module": "nix_bsdbuild",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bsdbuild"
+  },
+  "bsdiff": {
+    "attr": "bsdiff",
+    "module": "nix_bsdiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bsdiff"
+  },
+  "bsequencer": {
+    "attr": "bsequencer",
+    "module": "nix_bsequencer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bsequencer"
+  },
+  "bshapr": {
+    "attr": "bshapr",
+    "module": "nix_bshapr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bshapr"
+  },
+  "bsky-cli": {
+    "attr": "bsky-cli",
+    "module": "nix_bsky_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bsky_cli"
+  },
+  "bslizr": {
+    "attr": "bslizr",
+    "module": "nix_bslizr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bslizr"
+  },
+  "bsnes-hd": {
+    "attr": "bsnes-hd",
+    "module": "nix_bsnes_hd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bsnes_hd"
+  },
+  "bsp-layout": {
+    "attr": "bsp-layout",
+    "module": "nix_bsp_layout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bsp_layout"
+  },
+  "bspwm": {
+    "attr": "bspwm",
+    "module": "nix_bspwm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bspwm"
+  },
+  "bstone": {
+    "attr": "bstone",
+    "module": "nix_bstone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bstone"
+  },
+  "bstring": {
+    "attr": "bstring",
+    "module": "nix_bstring",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bstring"
   },
   "bt-fw-converter": {
     "attr": "dependency:/nix/store/q8wykmccgyps41xm3q5jmylcsqfbyx8a-bt-fw-converter-2017-02-19.drv",

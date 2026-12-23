@@ -2364,7 +2364,30 @@ from sods_packages.imported.nix_brutalmaze import nix_brutalmaze
 from sods_packages.imported.nix_brutecraber import nix_brutecraber
 from sods_packages.imported.nix_brutefir import nix_brutefir
 from sods_packages.imported.nix_bruteforce_luks import nix_bruteforce_luks
+from sods_packages.imported.nix_bruteforce_salted_openssl import nix_bruteforce_salted_openssl
+from sods_packages.imported.nix_bruteforce_wallet import nix_bruteforce_wallet
+from sods_packages.imported.nix_brutespray import nix_brutespray
+from sods_packages.imported.nix_brutus import nix_brutus
+from sods_packages.imported.nix_brygada_1918 import nix_brygada_1918
+from sods_packages.imported.nix_bs_manager import nix_bs_manager
+from sods_packages.imported.nix_bs2b_lv2 import nix_bs2b_lv2
 from sods_packages.imported.nix_bsb_http_chunked import nix_bsb_http_chunked
+from sods_packages.imported.nix_bsc import nix_bsc
+from sods_packages.imported.nix_bschaffl import nix_bschaffl
+from sods_packages.imported.nix_bsd_finger import nix_bsd_finger
+from sods_packages.imported.nix_bsd_fingerd import nix_bsd_fingerd
+from sods_packages.imported.nix_bsd_games import nix_bsd_games
+from sods_packages.imported.nix_bsdbuild import nix_bsdbuild
+from sods_packages.imported.nix_bsdiff import nix_bsdiff
+from sods_packages.imported.nix_bsequencer import nix_bsequencer
+from sods_packages.imported.nix_bshapr import nix_bshapr
+from sods_packages.imported.nix_bsky_cli import nix_bsky_cli
+from sods_packages.imported.nix_bslizr import nix_bslizr
+from sods_packages.imported.nix_bsnes_hd import nix_bsnes_hd
+from sods_packages.imported.nix_bsp_layout import nix_bsp_layout
+from sods_packages.imported.nix_bspwm import nix_bspwm
+from sods_packages.imported.nix_bstone import nix_bstone
+from sods_packages.imported.nix_bstring import nix_bstring
 from sods_packages.imported.nix_bt_fw_converter import nix_bt_fw_converter
 from sods_packages.imported.nix_btor2tools import nix_btor2tools
 from sods_packages.imported.nix_btrfs_progs import nix_btrfs_progs
@@ -6981,7 +7004,30 @@ PACKAGES: Map[str, Package] = Map([
   ('brutecraber', nix_brutecraber),
   ('brutefir', nix_brutefir),
   ('bruteforce-luks', nix_bruteforce_luks),
+  ('bruteforce-salted-openssl', nix_bruteforce_salted_openssl),
+  ('bruteforce-wallet', nix_bruteforce_wallet),
+  ('brutespray', nix_brutespray),
+  ('brutus', nix_brutus),
+  ('brygada-1918', nix_brygada_1918),
+  ('bs-manager', nix_bs_manager),
+  ('bs2b-lv2', nix_bs2b_lv2),
   ('bsb-http-chunked', nix_bsb_http_chunked),
+  ('bsc', nix_bsc),
+  ('bschaffl', nix_bschaffl),
+  ('bsd-finger', nix_bsd_finger),
+  ('bsd-fingerd', nix_bsd_fingerd),
+  ('bsd-games', nix_bsd_games),
+  ('bsdbuild', nix_bsdbuild),
+  ('bsdiff', nix_bsdiff),
+  ('bsequencer', nix_bsequencer),
+  ('bshapr', nix_bshapr),
+  ('bsky-cli', nix_bsky_cli),
+  ('bslizr', nix_bslizr),
+  ('bsnes-hd', nix_bsnes_hd),
+  ('bsp-layout', nix_bsp_layout),
+  ('bspwm', nix_bspwm),
+  ('bstone', nix_bstone),
+  ('bstring', nix_bstring),
   ('bt-fw-converter', nix_bt_fw_converter),
   ('btor2tools', nix_btor2tools),
   ('btrfs-progs', nix_btrfs_progs),
