@@ -46,6 +46,7 @@ from sods_packages.imported.nix_pkg_9ptls import nix_pkg_9ptls
 from sods_packages.imported.nix_pkg_9router import nix_pkg_9router
 from sods_packages.imported.nix_ANTs import nix_ANTs
 from sods_packages.imported.nix_Albatross import nix_Albatross
+from sods_packages.imported.nix_OVMF import nix_OVMF
 from sods_packages.imported.nix_sdl2 import nix_sdl2
 from sods_packages.imported.nix_SDL_audiolib import nix_SDL_audiolib
 from sods_packages.imported.nix_SDL_gfx import nix_SDL_gfx
@@ -535,6 +536,7 @@ from sods_packages.imported.nix_libqmi import nix_libqmi
 from sods_packages.imported.nix_libqrtr_glib import nix_libqrtr_glib
 from sods_packages.imported.nix_libslirp import nix_libslirp
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
+from sods_packages.imported.nix_libuuid import nix_libuuid
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
@@ -552,6 +554,7 @@ from sods_packages.imported.nix_marathon_pheonix import nix_marathon_pheonix
 from sods_packages.imported.nix_marathon_red import nix_marathon_red
 from sods_packages.imported.nix_mma import nix_mma
 from sods_packages.imported.nix_modemmanager import nix_modemmanager
+from sods_packages.imported.nix_nasm import nix_nasm
 from sods_packages.imported.nix_nodejs import nix_nodejs
 from sods_packages.imported.nix_openal_soft import nix_openal_soft
 from sods_packages.imported.nix_opentracker import nix_opentracker
@@ -612,6 +615,7 @@ PACKAGES: Map[str, Package] = Map([
   ('9router', nix_pkg_9router),
   ('ANTs', nix_ANTs),
   ('Albatross', nix_Albatross),
+  ('OVMF', nix_OVMF),
   ('SDL2', nix_sdl2),
   ('SDL_audiolib', nix_SDL_audiolib),
   ('SDL_gfx', nix_SDL_gfx),
@@ -1101,6 +1105,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libqrtr-glib', nix_libqrtr_glib),
   ('libslirp', nix_libslirp),
   ('libsndfile', nix_libsndfile),
+  ('libuuid', nix_libuuid),
   ('libx11', nix_libx11),
   ('libxau', nix_libxau),
   ('libxaw3d', nix_libxaw3d),
@@ -1118,6 +1123,7 @@ PACKAGES: Map[str, Package] = Map([
   ('marathon-red', nix_marathon_red),
   ('mma', nix_mma),
   ('modemmanager', nix_modemmanager),
+  ('nasm', nix_nasm),
   ('nodejs', nix_nodejs),
   ('openal-soft', nix_openal_soft),
   ('opentracker', nix_opentracker),

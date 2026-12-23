@@ -245,6 +245,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Albatross"
   },
+  "OVMF": {
+    "attr": "OVMF",
+    "module": "nix_OVMF",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_OVMF"
+  },
   "SDL2": {
     "attr": "dependency:local/SDL2-2.32.10",
     "module": "nix_sdl2",
@@ -3179,6 +3185,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsndfile"
   },
+  "libuuid": {
+    "attr": "libuuid",
+    "module": "nix_libuuid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libuuid"
+  },
   "libx11": {
     "attr": "dependency:local/libx11-1.8.14",
     "module": "nix_libx11",
@@ -3280,6 +3292,12 @@
     "module": "nix_modemmanager",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_modemmanager"
+  },
+  "nasm": {
+    "attr": "nasm",
+    "module": "nix_nasm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nasm"
   },
   "nodejs": {
     "attr": "dependency:local/nodejs-24.22.3",
