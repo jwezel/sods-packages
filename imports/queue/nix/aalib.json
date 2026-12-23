@@ -1,0 +1,123 @@
+{
+  "attr": "aalib",
+  "error": "package name already imported from dependency:/nix/store/4fk5bpvxbq1c0v4nv4r7m4hykfyrfjiz-aalib-1.4rc5.drv: aalib",
+  "metadata": {
+    "attr": "aalib",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/4fk5bpvxbq1c0v4nv4r7m4hykfyrfjiz-aalib-1.4rc5.drv": {
+        "attr": "aalib",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv"
+        ],
+        "description": "ASCII art graphics library",
+        "drvPath": "/nix/store/4fk5bpvxbq1c0v4nv4r7m4hykfyrfjiz-aalib-1.4rc5.drv",
+        "homepage": "https://aa-project.sourceforge.net/aalib/",
+        "license": "LGPL-2.0",
+        "name": "aalib-1.4rc5",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "man",
+          "info"
+        ],
+        "pname": "aalib",
+        "source": {
+          "name": "aalib-1.4rc5.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://downloads.sourceforge.net/aa-project/aalib-1.4rc5.tar.gz",
+            "https://prdownloads.sourceforge.net/aa-project/aalib-1.4rc5.tar.gz",
+            "https://netcologne.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz",
+            "https://versaweb.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz",
+            "https://freefr.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz",
+            "https://osdn.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz",
+            "https://downloads.sourceforge.net/aa-project/aalib-1.4rc5.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "1vkh19gb76agvh4h87ysbrgy82hrw88lnsvhynjf4vng629dmpgv",
+          "submodules": false,
+          "url": "mirror://sourceforge/aa-project/aalib-1.4rc5.tar.gz",
+          "urls": [
+            "mirror://sourceforge/aa-project/aalib-1.4rc5.tar.gz"
+          ]
+        },
+        "version": "1.4rc5"
+      },
+      "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv": {
+        "attr": "ncurses",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Free software emulation of curses in SVR4 and more",
+        "drvPath": "/nix/store/nfh3m3g20509d5c855nlcnq3ljzmc7vs-ncurses-6.6.drv",
+        "homepage": "https://www.gnu.org/software/ncurses/",
+        "license": "MIT",
+        "name": "ncurses-6.6",
+        "outputs": [
+          "out",
+          "dev",
+          "man"
+        ],
+        "pname": "ncurses",
+        "source": {
+          "name": "ncurses-6.6.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://invisible-island.net/archives/ncurses/ncurses-6.6.tar.gz",
+            "https://invisible-mirror.net/archives/ncurses/ncurses-6.6.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-NVtMu+2ICwOBoExGYXt2VuNiWF1S6c+Epn4gCbdJ/xE=",
+          "submodules": false,
+          "url": "",
+          "urls": [
+            "https://invisible-island.net/archives/ncurses/ncurses-6.6.tar.gz",
+            "https://invisible-mirror.net/archives/ncurses/ncurses-6.6.tar.gz"
+          ]
+        },
+        "version": "6.6"
+      }
+    },
+    "description": "ASCII art graphics library",
+    "drvPath": "/nix/store/4fk5bpvxbq1c0v4nv4r7m4hykfyrfjiz-aalib-1.4rc5.drv",
+    "homepage": "https://aa-project.sourceforge.net/aalib/",
+    "license": "LGPL-2.0",
+    "name": "aalib-1.4rc5",
+    "outputs": [
+      "bin",
+      "dev",
+      "out",
+      "man",
+      "info"
+    ],
+    "pname": "aalib",
+    "source": {
+      "name": "aalib-1.4rc5.tar.gz",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "resolvedUrls": [
+        "https://downloads.sourceforge.net/aa-project/aalib-1.4rc5.tar.gz",
+        "https://prdownloads.sourceforge.net/aa-project/aalib-1.4rc5.tar.gz",
+        "https://netcologne.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz",
+        "https://versaweb.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz",
+        "https://freefr.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz",
+        "https://osdn.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz",
+        "https://downloads.sourceforge.net/aa-project/aalib-1.4rc5.tar.gz"
+      ],
+      "rev": "",
+      "sha256": "1vkh19gb76agvh4h87ysbrgy82hrw88lnsvhynjf4vng629dmpgv",
+      "submodules": false,
+      "url": "mirror://sourceforge/aa-project/aalib-1.4rc5.tar.gz",
+      "urls": [
+        "mirror://sourceforge/aa-project/aalib-1.4rc5.tar.gz"
+      ]
+    },
+    "version": "1.4rc5"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
