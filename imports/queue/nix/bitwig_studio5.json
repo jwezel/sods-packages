@@ -1,0 +1,45 @@
+{
+  "attr": "bitwig-studio5",
+  "error": "bitwig-studio: missing source metadata",
+  "metadata": {
+    "attr": "bitwig-studio",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/6yf7kcasyd7p1xibwv34r7hzciznqmav-bitwig-studio-5.3.13.drv": {
+        "attr": "bitwig-studio",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/6yf7kcasyd7p1xibwv34r7hzciznqmav-bitwig-studio-5.3.13.drv",
+        "homepage": "",
+        "license": "",
+        "name": "bitwig-studio-5.3.13",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [],
+        "pname": "bitwig-studio",
+        "source": null,
+        "version": "5.3.13"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/6yf7kcasyd7p1xibwv34r7hzciznqmav-bitwig-studio-5.3.13.drv",
+    "homepage": "",
+    "license": "",
+    "name": "bitwig-studio-5.3.13",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [],
+    "pname": "bitwig-studio",
+    "source": null,
+    "version": "5.3.13"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

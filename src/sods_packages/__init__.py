@@ -1744,7 +1744,28 @@ from sods_packages.imported.nix_bitwarden_desktop import nix_bitwarden_desktop
 from sods_packages.imported.nix_bitwarden_directory_connector import nix_bitwarden_directory_connector
 from sods_packages.imported.nix_bitwarden_directory_connector_cli import nix_bitwarden_directory_connector_cli
 from sods_packages.imported.nix_bitwarden_menu import nix_bitwarden_menu
+from sods_packages.imported.nix_bitwig_studio import nix_bitwig_studio
+from sods_packages.imported.nix_bitwig_studio_beta import nix_bitwig_studio_beta
+from sods_packages.imported.nix_bitwig_studio_unwrapped import nix_bitwig_studio_unwrapped
 from sods_packages.imported.nix_bitwig_studio6 import nix_bitwig_studio6
+from sods_packages.imported.nix_bitwise import nix_bitwise
+from sods_packages.imported.nix_bitwuzla import nix_bitwuzla
+from sods_packages.imported.nix_biwascheme import nix_biwascheme
+from sods_packages.imported.nix_biz_ud_gothic import nix_biz_ud_gothic
+from sods_packages.imported.nix_bjumblr import nix_bjumblr
+from sods_packages.imported.nix_bk import nix_bk
+from sods_packages.imported.nix_bk_rom_compressor import nix_bk_rom_compressor
+from sods_packages.imported.nix_bkcrack import nix_bkcrack
+from sods_packages.imported.nix_bklk import nix_bklk
+from sods_packages.imported.nix_bkt import nix_bkt
+from sods_packages.imported.nix_black import nix_black
+from sods_packages.imported.nix_black_hole_solver import nix_black_hole_solver
+from sods_packages.imported.nix_black_macchiato import nix_black_macchiato
+from sods_packages.imported.nix_blackbox_terminal import nix_blackbox_terminal
+from sods_packages.imported.nix_blackchocobo import nix_blackchocobo
+from sods_packages.imported.nix_blacken_docs import nix_blacken_docs
+from sods_packages.imported.nix_blackfire import nix_blackfire
+from sods_packages.imported.nix_blackmagic import nix_blackmagic
 from sods_packages.imported.nix_blasfeo import nix_blasfeo
 from sods_packages.imported.nix_blaze_builder import nix_blaze_builder
 from sods_packages.imported.nix_blessed import nix_blessed
@@ -1763,6 +1784,7 @@ from sods_packages.imported.nix_botocore import nix_botocore
 from sods_packages.imported.nix_bpftools import nix_bpftools
 from sods_packages.imported.nix_breeze_icons import nix_breeze_icons
 from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_btor2tools import nix_btor2tools
 from sods_packages.imported.nix_btrfs_progs import nix_btrfs_progs
 from sods_packages.imported.nix_buf import nix_buf
 from sods_packages.imported.nix_build import nix_build
@@ -2001,6 +2023,7 @@ from sods_packages.imported.nix_dos2unix import nix_dos2unix
 from sods_packages.imported.nix_dotconf import nix_dotconf
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_dpkg import nix_dpkg
+from sods_packages.imported.nix_drat_trim import nix_drat_trim
 from sods_packages.imported.nix_dtc import nix_dtc
 from sods_packages.imported.nix_duktape import nix_duktape
 from sods_packages.imported.nix_dune import nix_dune
@@ -2050,6 +2073,7 @@ from sods_packages.imported.nix_fatrop import nix_fatrop
 from sods_packages.imported.nix_faust_cchardet import nix_faust_cchardet
 from sods_packages.imported.nix_fdk_aac import nix_fdk_aac
 from sods_packages.imported.nix_feedgen import nix_feedgen
+from sods_packages.imported.nix_ff7tk import nix_ff7tk
 from sods_packages.imported.nix_ffado import nix_ffado
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_ffmpeg_full import nix_ffmpeg_full
@@ -2095,6 +2119,7 @@ from sods_packages.imported.nix_game_music_emu import nix_game_music_emu
 from sods_packages.imported.nix_gavl import nix_gavl
 from sods_packages.imported.nix_gbenchmark import nix_gbenchmark
 from sods_packages.imported.nix_gcc import nix_gcc
+from sods_packages.imported.nix_gcc_arm_embedded import nix_gcc_arm_embedded
 from sods_packages.imported.nix_gd import nix_gd
 from sods_packages.imported.nix_gdbm import nix_gdbm
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
@@ -2321,6 +2346,7 @@ from sods_packages.imported.nix_kexec_tools import nix_kexec_tools
 from sods_packages.imported.nix_keybinder3 import nix_keybinder3
 from sods_packages.imported.nix_keyring import nix_keyring
 from sods_packages.imported.nix_keyutils import nix_keyutils
+from sods_packages.imported.nix_kissat import nix_kissat
 from sods_packages.imported.nix_kissfft_double import nix_kissfft_double
 from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
 from sods_packages.imported.nix_kmod import nix_kmod
@@ -2428,6 +2454,7 @@ from sods_packages.imported.nix_libgit2 import nix_libgit2
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_libgnome_games_support import nix_libgnome_games_support
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
+from sods_packages.imported.nix_libgpiod import nix_libgpiod
 from sods_packages.imported.nix_libgsf import nix_libgsf
 from sods_packages.imported.nix_libgtop import nix_libgtop
 from sods_packages.imported.nix_libgudev import nix_libgudev
@@ -3114,6 +3141,7 @@ from sods_packages.imported.nix_rhash import nix_rhash
 from sods_packages.imported.nix_rhino import nix_rhino
 from sods_packages.imported.nix_rich import nix_rich
 from sods_packages.imported.nix_rich_rst import nix_rich_rst
+from sods_packages.imported.nix_rinutils import nix_rinutils
 from sods_packages.imported.nix_rnnoise import nix_rnnoise
 from sods_packages.imported.nix_robin_map import nix_robin_map
 from sods_packages.imported.nix_roc_toolkit import nix_roc_toolkit
@@ -3260,6 +3288,7 @@ from sods_packages.imported.nix_sword import nix_sword
 from sods_packages.imported.nix_swt import nix_swt
 from sods_packages.imported.nix_swtpm import nix_swtpm
 from sods_packages.imported.nix_syb import nix_syb
+from sods_packages.imported.nix_symfpu import nix_symfpu
 from sods_packages.imported.nix_sympy import nix_sympy
 from sods_packages.imported.nix_syrupy import nix_syrupy
 from sods_packages.imported.nix_systemd import nix_systemd
@@ -5256,7 +5285,28 @@ PACKAGES: Map[str, Package] = Map([
   ('bitwarden-directory-connector', nix_bitwarden_directory_connector),
   ('bitwarden-directory-connector-cli', nix_bitwarden_directory_connector_cli),
   ('bitwarden-menu', nix_bitwarden_menu),
+  ('bitwig-studio', nix_bitwig_studio),
+  ('bitwig-studio-beta', nix_bitwig_studio_beta),
+  ('bitwig-studio-unwrapped', nix_bitwig_studio_unwrapped),
   ('bitwig-studio6', nix_bitwig_studio6),
+  ('bitwise', nix_bitwise),
+  ('bitwuzla', nix_bitwuzla),
+  ('biwascheme', nix_biwascheme),
+  ('biz-ud-gothic', nix_biz_ud_gothic),
+  ('bjumblr', nix_bjumblr),
+  ('bk', nix_bk),
+  ('bk_rom_compressor', nix_bk_rom_compressor),
+  ('bkcrack', nix_bkcrack),
+  ('bklk', nix_bklk),
+  ('bkt', nix_bkt),
+  ('black', nix_black),
+  ('black-hole-solver', nix_black_hole_solver),
+  ('black-macchiato', nix_black_macchiato),
+  ('blackbox-terminal', nix_blackbox_terminal),
+  ('blackchocobo', nix_blackchocobo),
+  ('blacken-docs', nix_blacken_docs),
+  ('blackfire', nix_blackfire),
+  ('blackmagic', nix_blackmagic),
   ('blasfeo', nix_blasfeo),
   ('blaze-builder', nix_blaze_builder),
   ('blessed', nix_blessed),
@@ -5275,6 +5325,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bpftools', nix_bpftools),
   ('breeze-icons', nix_breeze_icons),
   ('brotli', nix_brotli),
+  ('btor2tools', nix_btor2tools),
   ('btrfs-progs', nix_btrfs_progs),
   ('buf', nix_buf),
   ('build', nix_build),
@@ -5513,6 +5564,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dotconf', nix_dotconf),
   ('doxygen', nix_doxygen),
   ('dpkg', nix_dpkg),
+  ('drat-trim', nix_drat_trim),
   ('dtc', nix_dtc),
   ('duktape', nix_duktape),
   ('dune', nix_dune),
@@ -5562,6 +5614,7 @@ PACKAGES: Map[str, Package] = Map([
   ('faust-cchardet', nix_faust_cchardet),
   ('fdk-aac', nix_fdk_aac),
   ('feedgen', nix_feedgen),
+  ('ff7tk', nix_ff7tk),
   ('ffado', nix_ffado),
   ('ffmpeg', nix_ffmpeg),
   ('ffmpeg-full', nix_ffmpeg_full),
@@ -5607,6 +5660,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gavl', nix_gavl),
   ('gbenchmark', nix_gbenchmark),
   ('gcc', nix_gcc),
+  ('gcc-arm-embedded', nix_gcc_arm_embedded),
   ('gd', nix_gd),
   ('gdbm', nix_gdbm),
   ('gdk-pixbuf', nix_gdk_pixbuf),
@@ -5833,6 +5887,7 @@ PACKAGES: Map[str, Package] = Map([
   ('keybinder3', nix_keybinder3),
   ('keyring', nix_keyring),
   ('keyutils', nix_keyutils),
+  ('kissat', nix_kissat),
   ('kissfft-double', nix_kissfft_double),
   ('kiwisolver', nix_kiwisolver),
   ('kmod', nix_kmod),
@@ -5940,6 +5995,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libglvnd', nix_libglvnd),
   ('libgnome-games-support', nix_libgnome_games_support),
   ('libgpg-error', nix_libgpg_error),
+  ('libgpiod', nix_libgpiod),
   ('libgsf', nix_libgsf),
   ('libgtop', nix_libgtop),
   ('libgudev', nix_libgudev),
@@ -6626,6 +6682,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rhino', nix_rhino),
   ('rich', nix_rich),
   ('rich-rst', nix_rich_rst),
+  ('rinutils', nix_rinutils),
   ('rnnoise', nix_rnnoise),
   ('robin-map', nix_robin_map),
   ('roc-toolkit', nix_roc_toolkit),
@@ -6772,6 +6829,7 @@ PACKAGES: Map[str, Package] = Map([
   ('swt', nix_swt),
   ('swtpm', nix_swtpm),
   ('syb', nix_syb),
+  ('symfpu', nix_symfpu),
   ('sympy', nix_sympy),
   ('syrupy', nix_syrupy),
   ('systemd', nix_systemd),
