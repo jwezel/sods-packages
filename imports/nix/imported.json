@@ -3824,11 +3824,77 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_backgroundremover"
   },
+  "badchars": {
+    "attr": "badchars",
+    "module": "nix_badchars",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_badchars"
+  },
+  "baddns": {
+    "attr": "baddns",
+    "module": "nix_baddns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_baddns"
+  },
+  "badkeys": {
+    "attr": "badkeys",
+    "module": "nix_badkeys",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_badkeys"
+  },
+  "badsecrets": {
+    "attr": "badsecrets",
+    "module": "nix_badsecrets",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_badsecrets"
+  },
+  "baekmuk-ttf": {
+    "attr": "baekmuk-ttf",
+    "module": "nix_baekmuk_ttf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_baekmuk_ttf"
+  },
+  "bagels": {
+    "attr": "bagels",
+    "module": "nix_bagels",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bagels"
+  },
+  "baikal": {
+    "attr": "baikal",
+    "module": "nix_baikal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_baikal"
+  },
+  "bakelite": {
+    "attr": "bakelite",
+    "module": "nix_bakelite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bakelite"
+  },
+  "bakoma-ttf": {
+    "attr": "bakoma_ttf",
+    "module": "nix_bakoma_ttf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bakoma_ttf"
+  },
   "common-sense": {
     "attr": "dependency:/nix/store/4250jgr66d3snmbldmbr96znvizpl43x-perl5.42.3-common-sense-3.75.drv",
     "module": "nix_common_sense",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_common_sense"
+  },
+  "composer": {
+    "attr": "dependency:/nix/store/mdgh7i27cjf7vy4z439abgyy0s44554b-composer-2.11.4.drv",
+    "module": "nix_composer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_composer"
+  },
+  "composer-phar": {
+    "attr": "dependency:/nix/store/s6psmf2f92yi485qd8sgn5cjr4rw5k07-composer-phar-2.11.4.drv",
+    "module": "nix_composer_phar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_composer_phar"
   },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",

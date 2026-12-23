@@ -641,7 +641,18 @@ from sods_packages.imported.nix_babelstone_han import nix_babelstone_han
 from sods_packages.imported.nix_baboossh import nix_baboossh
 from sods_packages.imported.nix_backblaze_b2 import nix_backblaze_b2
 from sods_packages.imported.nix_backgroundremover import nix_backgroundremover
+from sods_packages.imported.nix_badchars import nix_badchars
+from sods_packages.imported.nix_baddns import nix_baddns
+from sods_packages.imported.nix_badkeys import nix_badkeys
+from sods_packages.imported.nix_badsecrets import nix_badsecrets
+from sods_packages.imported.nix_baekmuk_ttf import nix_baekmuk_ttf
+from sods_packages.imported.nix_bagels import nix_bagels
+from sods_packages.imported.nix_baikal import nix_baikal
+from sods_packages.imported.nix_bakelite import nix_bakelite
+from sods_packages.imported.nix_bakoma_ttf import nix_bakoma_ttf
 from sods_packages.imported.nix_common_sense import nix_common_sense
+from sods_packages.imported.nix_composer import nix_composer
+from sods_packages.imported.nix_composer_phar import nix_composer_phar
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -1340,7 +1351,18 @@ PACKAGES: Map[str, Package] = Map([
   ('baboossh', nix_baboossh),
   ('backblaze-b2', nix_backblaze_b2),
   ('backgroundremover', nix_backgroundremover),
+  ('badchars', nix_badchars),
+  ('baddns', nix_baddns),
+  ('badkeys', nix_badkeys),
+  ('badsecrets', nix_badsecrets),
+  ('baekmuk-ttf', nix_baekmuk_ttf),
+  ('bagels', nix_bagels),
+  ('baikal', nix_baikal),
+  ('bakelite', nix_bakelite),
+  ('bakoma-ttf', nix_bakoma_ttf),
   ('common-sense', nix_common_sense),
+  ('composer', nix_composer),
+  ('composer-phar', nix_composer_phar),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
