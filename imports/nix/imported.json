@@ -1952,6 +1952,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_acltoolkit_ad"
   },
+  "acme": {
+    "attr": "acme",
+    "module": "nix_acme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acme"
+  },
   "acme-client": {
     "attr": "acme-client",
     "module": "nix_acme_client",
