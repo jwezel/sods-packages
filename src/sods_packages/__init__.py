@@ -33,6 +33,7 @@ from sods_packages.imported.nix_pkg_7kaa import nix_pkg_7kaa
 from sods_packages.imported.nix_pkg_7z2hashcat import nix_pkg_7z2hashcat
 from sods_packages.imported.nix_pkg_7zip_zstd import nix_pkg_7zip_zstd
 from sods_packages.imported.nix_pkg_7zip_zstd_rar import nix_pkg_7zip_zstd_rar
+from sods_packages.imported.nix_pkg_7zz import nix_pkg_7zz
 from sods_packages.imported.nix_pkg_86box import nix_pkg_86box
 from sods_packages.imported.nix_pkg_90secondportraits import nix_pkg_90secondportraits
 from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
@@ -564,6 +565,7 @@ PACKAGES: Map[str, Package] = Map([
   ('7z2hashcat', nix_pkg_7z2hashcat),
   ('7zip-zstd', nix_pkg_7zip_zstd),
   ('7zip-zstd-rar', nix_pkg_7zip_zstd_rar),
+  ('7zz', nix_pkg_7zz),
   ('86box', nix_pkg_86box),
   ('90secondportraits', nix_pkg_90secondportraits),
   ('915resolution', nix_pkg_915resolution),
