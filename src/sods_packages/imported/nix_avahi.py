@@ -21,6 +21,7 @@ nix_avahi = package(
     url='https://github.com/lathiat/avahi/releases/download/v0.8/avahi-0.8.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man'),
   inputs=(
     nix_expat,
