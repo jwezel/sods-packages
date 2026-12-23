@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "R",
   "error": "R: unsupported multiple outputs: man, tex",
+  "last_triage_error": "R requires a Fortran compiler; no host gfortran is available in the sandbox, so a gfortran SODS package must be built from gcc-16.2.0 source, which did not finish within the triage budget.",
   "metadata": {
     "attr": "R",
     "buildSystem": "gnu",
