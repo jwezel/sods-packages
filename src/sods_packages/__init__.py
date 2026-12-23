@@ -2067,6 +2067,7 @@ from sods_packages.imported.nix_bitmap import nix_bitmap
 from sods_packages.imported.nix_bitrise import nix_bitrise
 from sods_packages.imported.nix_bitritter import nix_bitritter
 from sods_packages.imported.nix_bitsnpicas import nix_bitsnpicas
+from sods_packages.imported.nix_bitstring import nix_bitstring
 from sods_packages.imported.nix_bitvec import nix_bitvec
 from sods_packages.imported.nix_bitwarden_cli import nix_bitwarden_cli
 from sods_packages.imported.nix_bitwarden_desktop import nix_bitwarden_desktop
@@ -2337,9 +2338,32 @@ from sods_packages.imported.nix_broadlink_cli import nix_broadlink_cli
 from sods_packages.imported.nix_brogue_ce import nix_brogue_ce
 from sods_packages.imported.nix_broken_sword_2_5 import nix_broken_sword_2_5
 from sods_packages.imported.nix_bront_fonts import nix_bront_fonts
+from sods_packages.imported.nix_brook import nix_brook
+from sods_packages.imported.nix_broom import nix_broom
+from sods_packages.imported.nix_broot import nix_broot
+from sods_packages.imported.nix_brotab import nix_brotab
+from sods_packages.imported.nix_brother_udev_rule_type1 import nix_brother_udev_rule_type1
 from sods_packages.imported.nix_brotli import nix_brotli
 from sods_packages.imported.nix_brotlicffi import nix_brotlicffi
+from sods_packages.imported.nix_brows import nix_brows
+from sods_packages.imported.nix_browser_sync import nix_browser_sync
+from sods_packages.imported.nix_browserpass import nix_browserpass
+from sods_packages.imported.nix_browsers import nix_browsers
+from sods_packages.imported.nix_browsh import nix_browsh
+from sods_packages.imported.nix_browsr import nix_browsr
+from sods_packages.imported.nix_brscan4 import nix_brscan4
+from sods_packages.imported.nix_brscan5 import nix_brscan5
+from sods_packages.imported.nix_bruijn import nix_bruijn
+from sods_packages.imported.nix_bruno import nix_bruno
+from sods_packages.imported.nix_bruno_bin import nix_bruno_bin
+from sods_packages.imported.nix_bruno_cli import nix_bruno_cli
 from sods_packages.imported.nix_brunsli import nix_brunsli
+from sods_packages.imported.nix_brush import nix_brush
+from sods_packages.imported.nix_brush_splat import nix_brush_splat
+from sods_packages.imported.nix_brutalmaze import nix_brutalmaze
+from sods_packages.imported.nix_brutecraber import nix_brutecraber
+from sods_packages.imported.nix_brutefir import nix_brutefir
+from sods_packages.imported.nix_bruteforce_luks import nix_bruteforce_luks
 from sods_packages.imported.nix_bsb_http_chunked import nix_bsb_http_chunked
 from sods_packages.imported.nix_bt_fw_converter import nix_bt_fw_converter
 from sods_packages.imported.nix_btor2tools import nix_btor2tools
@@ -3497,6 +3521,7 @@ from sods_packages.imported.nix_mdbook import nix_mdbook
 from sods_packages.imported.nix_mdit_py_plugins import nix_mdit_py_plugins
 from sods_packages.imported.nix_mdurl import nix_mdurl
 from sods_packages.imported.nix_mdx import nix_mdx
+from sods_packages.imported.nix_megaparsec import nix_megaparsec
 from sods_packages.imported.nix_menhir import nix_menhir
 from sods_packages.imported.nix_menhirGLR import nix_menhirGLR
 from sods_packages.imported.nix_menhirLib import nix_menhirLib
@@ -3728,6 +3753,7 @@ from sods_packages.imported.nix_paramiko import nix_paramiko
 from sods_packages.imported.nix_parse import nix_parse
 from sods_packages.imported.nix_parse_type import nix_parse_type
 from sods_packages.imported.nix_parsec_class import nix_parsec_class
+from sods_packages.imported.nix_parser_combinators import nix_parser_combinators
 from sods_packages.imported.nix_parso import nix_parso
 from sods_packages.imported.nix_partd import nix_partd
 from sods_packages.imported.nix_partio import nix_partio
@@ -6658,6 +6684,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bitrise', nix_bitrise),
   ('bitritter', nix_bitritter),
   ('bitsnpicas', nix_bitsnpicas),
+  ('bitstring', nix_bitstring),
   ('bitvec', nix_bitvec),
   ('bitwarden-cli', nix_bitwarden_cli),
   ('bitwarden-desktop', nix_bitwarden_desktop),
@@ -6928,9 +6955,32 @@ PACKAGES: Map[str, Package] = Map([
   ('brogue-ce', nix_brogue_ce),
   ('broken-sword-2.5', nix_broken_sword_2_5),
   ('bront_fonts', nix_bront_fonts),
+  ('brook', nix_brook),
+  ('broom', nix_broom),
+  ('broot', nix_broot),
+  ('brotab', nix_brotab),
+  ('brother-udev-rule-type1', nix_brother_udev_rule_type1),
   ('brotli', nix_brotli),
   ('brotlicffi', nix_brotlicffi),
+  ('brows', nix_brows),
+  ('browser-sync', nix_browser_sync),
+  ('browserpass', nix_browserpass),
+  ('browsers', nix_browsers),
+  ('browsh', nix_browsh),
+  ('browsr', nix_browsr),
+  ('brscan4', nix_brscan4),
+  ('brscan5', nix_brscan5),
+  ('bruijn', nix_bruijn),
+  ('bruno', nix_bruno),
+  ('bruno-bin', nix_bruno_bin),
+  ('bruno-cli', nix_bruno_cli),
   ('brunsli', nix_brunsli),
+  ('brush', nix_brush),
+  ('brush-splat', nix_brush_splat),
+  ('brutalmaze', nix_brutalmaze),
+  ('brutecraber', nix_brutecraber),
+  ('brutefir', nix_brutefir),
+  ('bruteforce-luks', nix_bruteforce_luks),
   ('bsb-http-chunked', nix_bsb_http_chunked),
   ('bt-fw-converter', nix_bt_fw_converter),
   ('btor2tools', nix_btor2tools),
@@ -8088,6 +8138,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mdit-py-plugins', nix_mdit_py_plugins),
   ('mdurl', nix_mdurl),
   ('mdx', nix_mdx),
+  ('megaparsec', nix_megaparsec),
   ('menhir', nix_menhir),
   ('menhirGLR', nix_menhirGLR),
   ('menhirLib', nix_menhirLib),
@@ -8319,6 +8370,7 @@ PACKAGES: Map[str, Package] = Map([
   ('parse', nix_parse),
   ('parse-type', nix_parse_type),
   ('parsec-class', nix_parsec_class),
+  ('parser-combinators', nix_parser_combinators),
   ('parso', nix_parso),
   ('partd', nix_partd),
   ('partio', nix_partio),
