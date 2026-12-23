@@ -1810,6 +1810,7 @@ from sods_packages.imported.nix_bashplotlib import nix_bashplotlib
 from sods_packages.imported.nix_bashrun2 import nix_bashrun2
 from sods_packages.imported.nix_bashunit import nix_bashunit
 from sods_packages.imported.nix_bashup_events3_2_unstable import nix_bashup_events3_2_unstable
+from sods_packages.imported.nix_bashup_events4_4_unstable import nix_bashup_events4_4_unstable
 from sods_packages.imported.nix_basicswap import nix_basicswap
 from sods_packages.imported.nix_basiliskii import nix_basiliskii
 from sods_packages.imported.nix_basilk import nix_basilk
@@ -1820,6 +1821,7 @@ from sods_packages.imported.nix_batctl import nix_batctl
 from sods_packages.imported.nix_batik import nix_batik
 from sods_packages.imported.nix_batmon import nix_batmon
 from sods_packages.imported.nix_bato import nix_bato
+from sods_packages.imported.nix_bats import nix_bats
 from sods_packages.imported.nix_batsignal import nix_batsignal
 from sods_packages.imported.nix_batticonplus import nix_batticonplus
 from sods_packages.imported.nix_baudline import nix_baudline
@@ -2201,6 +2203,13 @@ from sods_packages.imported.nix_bonnmotion import nix_bonnmotion
 from sods_packages.imported.nix_bonsai import nix_bonsai
 from sods_packages.imported.nix_bonzomatic import nix_bonzomatic
 from sods_packages.imported.nix_boofuzz import nix_boofuzz
+from sods_packages.imported.nix_boohu import nix_boohu
+from sods_packages.imported.nix_book_summary import nix_book_summary
+from sods_packages.imported.nix_bookorbit import nix_bookorbit
+from sods_packages.imported.nix_bookstack import nix_bookstack
+from sods_packages.imported.nix_boolstuff import nix_boolstuff
+from sods_packages.imported.nix_boomerang import nix_boomerang
+from sods_packages.imported.nix_boops import nix_boops
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_boost_build import nix_boost_build
 from sods_packages.imported.nix_botan import nix_botan
@@ -5946,6 +5955,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bashrun2', nix_bashrun2),
   ('bashunit', nix_bashunit),
   ('bashup-events3.2-unstable', nix_bashup_events3_2_unstable),
+  ('bashup-events4.4-unstable', nix_bashup_events4_4_unstable),
   ('basicswap', nix_basicswap),
   ('basiliskii', nix_basiliskii),
   ('basilk', nix_basilk),
@@ -5956,6 +5966,7 @@ PACKAGES: Map[str, Package] = Map([
   ('batik', nix_batik),
   ('batmon', nix_batmon),
   ('bato', nix_bato),
+  ('bats', nix_bats),
   ('batsignal', nix_batsignal),
   ('batticonplus', nix_batticonplus),
   ('baudline', nix_baudline),
@@ -6337,6 +6348,13 @@ PACKAGES: Map[str, Package] = Map([
   ('bonsai', nix_bonsai),
   ('bonzomatic', nix_bonzomatic),
   ('boofuzz', nix_boofuzz),
+  ('boohu', nix_boohu),
+  ('book-summary', nix_book_summary),
+  ('bookorbit', nix_bookorbit),
+  ('bookstack', nix_bookstack),
+  ('boolstuff', nix_boolstuff),
+  ('boomerang', nix_boomerang),
+  ('boops', nix_boops),
   ('boost', nix_boost),
   ('boost-build', nix_boost_build),
   ('botan', nix_botan),

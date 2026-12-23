@@ -1,0 +1,49 @@
+{
+  "attr": "beyond-identity",
+  "error": "beyond-identity: missing source metadata",
+  "metadata": {
+    "attr": "beyond-identity",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/ligk1k34bzm52r5qi4f2wf70f0bd86fr-beyond-identity-2.97.0-0.drv": {
+        "attr": "beyond-identity",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Passwordless MFA identities for workforces, customers, and developers",
+        "doCheck": false,
+        "drvPath": "/nix/store/ligk1k34bzm52r5qi4f2wf70f0bd86fr-beyond-identity-2.97.0-0.drv",
+        "homepage": "https://www.beyondidentity.com",
+        "license": "",
+        "name": "beyond-identity-2.97.0-0",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "beyond-identity",
+        "source": null,
+        "version": "2.97.0-0"
+      }
+    },
+    "description": "Passwordless MFA identities for workforces, customers, and developers",
+    "doCheck": false,
+    "drvPath": "/nix/store/ligk1k34bzm52r5qi4f2wf70f0bd86fr-beyond-identity-2.97.0-0.drv",
+    "homepage": "https://www.beyondidentity.com",
+    "license": "",
+    "name": "beyond-identity-2.97.0-0",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "beyond-identity",
+    "source": null,
+    "version": "2.97.0-0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

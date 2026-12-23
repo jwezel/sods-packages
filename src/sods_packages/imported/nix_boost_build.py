@@ -8,14 +8,16 @@ from sods.pkgs import bison
 
 nix_boost_build = package(
   name='boost-build',
-  version='boost-1.86.0',
+  version='4.4.1',
   source=origin(
-    name='boost_1_86_0.tar.bz2',
-    sha256='0fsisws4vqk4mvdw0caz1i6zllp3k6sbmm3n3xxcpch10kj8iv8v',
-    url='https://downloads.sourceforge.net/boost/boost_1_86_0.tar.bz2',
-    urls=('https://prdownloads.sourceforge.net/boost/boost_1_86_0.tar.bz2', 'https://netcologne.dl.sourceforge.net/sourceforge/boost/boost_1_86_0.tar.bz2', 'https://versaweb.dl.sourceforge.net/sourceforge/boost/boost_1_86_0.tar.bz2', 'https://freefr.dl.sourceforge.net/sourceforge/boost/boost_1_86_0.tar.bz2', 'https://osdn.dl.sourceforge.net/sourceforge/boost/boost_1_86_0.tar.bz2', 'https://boostorg.jfrog.io/artifactory/main/release/1.86.0/source/boost_1_86_0.tar.bz2'),
+    name='source',
+    sha256='1r4rwlq87ydmsdqrik4ly5iai796qalvw7603mridg2nwcbbnf54',
+    url='https://github.com/boostorg/build/archive/refs/tags/4.4.1.tar.gz',
+    recursive=True,
+    directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     bison,
   ),

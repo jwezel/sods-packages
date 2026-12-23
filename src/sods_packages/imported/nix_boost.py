@@ -7,30 +7,30 @@ from sods.pkgs.package import package
 from sods.pkgs import bzip2
 from sods.pkgs import zlib
 from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_boost_build import nix_boost_build
 from sods.pkgs import zstd
 from sods.pkgs import which
 from sods.pkgs import xz
-from sods_packages.imported.nix_boost_build import nix_boost_build
 
 nix_boost = package(
   name='boost',
-  version='1.86.0',
+  version='1.91.0',
   source=origin(
-    name='boost_1_86_0.tar.bz2',
-    sha256='0fsisws4vqk4mvdw0caz1i6zllp3k6sbmm3n3xxcpch10kj8iv8v',
-    url='https://downloads.sourceforge.net/boost/boost_1_86_0.tar.bz2',
-    urls=('https://prdownloads.sourceforge.net/boost/boost_1_86_0.tar.bz2', 'https://netcologne.dl.sourceforge.net/sourceforge/boost/boost_1_86_0.tar.bz2', 'https://versaweb.dl.sourceforge.net/sourceforge/boost/boost_1_86_0.tar.bz2', 'https://freefr.dl.sourceforge.net/sourceforge/boost/boost_1_86_0.tar.bz2', 'https://osdn.dl.sourceforge.net/sourceforge/boost/boost_1_86_0.tar.bz2', 'https://boostorg.jfrog.io/artifactory/main/release/1.86.0/source/boost_1_86_0.tar.bz2'),
+    name='boost_1_91_0.tar.bz2',
+    sha256='1xb42bsxaicvrnqcvlim0x6fla4hppz3f1d9vxmmqf8k9476npny',
+    url='https://archives.boost.io/release/1.91.0/source/boost_1_91_0.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     bzip2,
     zlib,
     nix_icu4c,
+    nix_boost_build,
     zstd,
     which,
     xz,
-    nix_boost_build,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of C++ libraries',

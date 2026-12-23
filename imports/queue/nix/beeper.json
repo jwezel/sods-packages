@@ -1,0 +1,73 @@
+{
+  "attr": "beeper",
+  "error": "beeper: unsupported source URL: missing",
+  "metadata": {
+    "attr": "beeper",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/gvgqq47bj4lh04qxrams4c9rsg55yfsn-beeper-4.3.418.drv": {
+        "attr": "beeper",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Universal chat app",
+        "doCheck": false,
+        "drvPath": "/nix/store/gvgqq47bj4lh04qxrams4c9rsg55yfsn-beeper-4.3.418.drv",
+        "homepage": "https://beeper.com",
+        "license": "",
+        "name": "beeper-4.3.418",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [
+          "aarch64-darwin",
+          "aarch64-linux",
+          "x86_64-linux"
+        ],
+        "pname": "beeper",
+        "source": {
+          "name": "beeper-4.3.418-extracted",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [],
+          "rev": "",
+          "sha256": "",
+          "submodules": false,
+          "url": null,
+          "urls": []
+        },
+        "version": "4.3.418"
+      }
+    },
+    "description": "Universal chat app",
+    "doCheck": false,
+    "drvPath": "/nix/store/gvgqq47bj4lh04qxrams4c9rsg55yfsn-beeper-4.3.418.drv",
+    "homepage": "https://beeper.com",
+    "license": "",
+    "name": "beeper-4.3.418",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [
+      "aarch64-darwin",
+      "aarch64-linux",
+      "x86_64-linux"
+    ],
+    "pname": "beeper",
+    "source": {
+      "name": "beeper-4.3.418-extracted",
+      "outputHashAlgo": "",
+      "outputHashMode": "flat",
+      "resolvedUrls": [],
+      "rev": "",
+      "sha256": "",
+      "submodules": false,
+      "url": null,
+      "urls": []
+    },
+    "version": "4.3.418"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
