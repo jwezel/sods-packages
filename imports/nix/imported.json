@@ -2245,7 +2245,7 @@
     "variable": "nix_ad_miner"
   },
   "ada": {
-    "attr": "dependency:/nix/store/d91gcay9ibzmfg1pdiajk7v9qi6qaq9m-ada-4.1.1.drv",
+    "attr": "ada",
     "module": "nix_ada",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ada"
