@@ -1272,7 +1272,6 @@ from sods_packages.imported.nix_avr8_burn_omat import nix_avr8_burn_omat
 from sods_packages.imported.nix_avra import nix_avra
 from sods_packages.imported.nix_avrdude import nix_avrdude
 from sods_packages.imported.nix_avro_c import nix_avro_c
-from sods_packages.imported.nix_avro_c import nix_avro_c
 from sods_packages.imported.nix_avro_tools import nix_avro_tools
 from sods_packages.imported.nix_aw_watcher_steam import nix_aw_watcher_steam
 from sods_packages.imported.nix_await import nix_await
@@ -1612,7 +1611,28 @@ from sods_packages.imported.nix_bypass_url_parser import nix_bypass_url_parser
 from sods_packages.imported.nix_bytecode_viewer import nix_bytecode_viewer
 from sods_packages.imported.nix_byzanz import nix_byzanz
 from sods_packages.imported.nix_bzflag import nix_bzflag
+from sods_packages.imported.nix_bzip3 import nix_bzip3
+from sods_packages.imported.nix_bzmenu import nix_bzmenu
 from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_c_ascii_render import nix_c_ascii_render
+from sods_packages.imported.nix_c_blosc import nix_c_blosc
+from sods_packages.imported.nix_c_blosc2 import nix_c_blosc2
+from sods_packages.imported.nix_c_for_go import nix_c_for_go
+from sods_packages.imported.nix_c_graph import nix_c_graph
+from sods_packages.imported.nix_c_intro_and_ref import nix_c_intro_and_ref
+from sods_packages.imported.nix_c_periphery import nix_c_periphery
+from sods_packages.imported.nix_c_siphash import nix_c_siphash
+from sods_packages.imported.nix_c_stdaux import nix_c_stdaux
+from sods_packages.imported.nix_c2000_cgt import nix_c2000_cgt
+from sods_packages.imported.nix_c2FmZQ import nix_c2FmZQ
+from sods_packages.imported.nix_c2ffi_llvm_21_1_0 import nix_c2ffi_llvm_21_1_0
+from sods_packages.imported.nix_c2nim import nix_c2nim
+from sods_packages.imported.nix_c2patool import nix_c2patool
+from sods_packages.imported.nix_c3_lsp import nix_c3_lsp
+from sods_packages.imported.nix_c3c import nix_c3c
+from sods_packages.imported.nix_c64_debugger import nix_c64_debugger
+from sods_packages.imported.nix_c99sh import nix_c99sh
+from sods_packages.imported.nix_cabal_cli import nix_cabal_cli
 from sods_packages.imported.nix_cachetools import nix_cachetools
 from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_cairomm import nix_cairomm
@@ -2512,6 +2532,7 @@ from sods_packages.imported.nix_patchelf import nix_patchelf
 from sods_packages.imported.nix_path import nix_path
 from sods_packages.imported.nix_pathspec import nix_pathspec
 from sods_packages.imported.nix_pathways_into_darkness import nix_pathways_into_darkness
+from sods_packages.imported.nix_patsh import nix_patsh
 from sods_packages.imported.nix_pcaudiolib import nix_pcaudiolib
 from sods_packages.imported.nix_pcffont import nix_pcffont
 from sods_packages.imported.nix_pciutils import nix_pciutils
@@ -2909,6 +2930,7 @@ from sods_packages.imported.nix_unixodbc import nix_unixodbc
 from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
 from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
 from sods_packages.imported.nix_unzip import nix_unzip
+from sods_packages.imported.nix_upx import nix_upx
 from sods_packages.imported.nix_urdfdom import nix_urdfdom
 from sods_packages.imported.nix_urdfdom_headers import nix_urdfdom_headers
 from sods_packages.imported.nix_uri import nix_uri
@@ -2999,6 +3021,7 @@ from sods_packages.imported.nix_yodl import nix_yodl
 from sods_packages.imported.nix_yojson import nix_yojson
 from sods_packages.imported.nix_yuge import nix_yuge
 from sods_packages.imported.nix_zeromq import nix_zeromq
+from sods_packages.imported.nix_zfp import nix_zfp
 from sods_packages.imported.nix_zig import nix_zig
 from sods_packages.imported.nix_zimg import nix_zimg
 from sods_packages.imported.nix_zint import nix_zint
@@ -4622,7 +4645,28 @@ PACKAGES: Map[str, Package] = Map([
   ('bytecode-viewer', nix_bytecode_viewer),
   ('byzanz', nix_byzanz),
   ('bzflag', nix_bzflag),
+  ('bzip3', nix_bzip3),
+  ('bzmenu', nix_bzmenu),
   ('c-ares', nix_c_ares),
+  ('c-ascii-render', nix_c_ascii_render),
+  ('c-blosc', nix_c_blosc),
+  ('c-blosc2', nix_c_blosc2),
+  ('c-for-go', nix_c_for_go),
+  ('c-graph', nix_c_graph),
+  ('c-intro-and-ref', nix_c_intro_and_ref),
+  ('c-periphery', nix_c_periphery),
+  ('c-siphash', nix_c_siphash),
+  ('c-stdaux', nix_c_stdaux),
+  ('c2000-cgt', nix_c2000_cgt),
+  ('c2FmZQ', nix_c2FmZQ),
+  ('c2ffi-llvm-21.1.0', nix_c2ffi_llvm_21_1_0),
+  ('c2nim', nix_c2nim),
+  ('c2patool', nix_c2patool),
+  ('c3-lsp', nix_c3_lsp),
+  ('c3c', nix_c3c),
+  ('c64-debugger', nix_c64_debugger),
+  ('c99sh', nix_c99sh),
+  ('cabal-cli', nix_cabal_cli),
   ('cachetools', nix_cachetools),
   ('cairo', nix_cairo),
   ('cairomm', nix_cairomm),
@@ -5522,6 +5566,7 @@ PACKAGES: Map[str, Package] = Map([
   ('path', nix_path),
   ('pathspec', nix_pathspec),
   ('pathways-into-darkness', nix_pathways_into_darkness),
+  ('patsh', nix_patsh),
   ('pcaudiolib', nix_pcaudiolib),
   ('pcffont', nix_pcffont),
   ('pciutils', nix_pciutils),
@@ -5919,6 +5964,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unliftio-core', nix_unliftio_core),
   ('unordered-containers', nix_unordered_containers),
   ('unzip', nix_unzip),
+  ('upx', nix_upx),
   ('urdfdom', nix_urdfdom),
   ('urdfdom-headers', nix_urdfdom_headers),
   ('uri', nix_uri),
@@ -6009,6 +6055,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yojson', nix_yojson),
   ('yuge', nix_yuge),
   ('zeromq', nix_zeromq),
+  ('zfp', nix_zfp),
   ('zig', nix_zig),
   ('zimg', nix_zimg),
   ('zint', nix_zint),
