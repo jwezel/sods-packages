@@ -2665,6 +2665,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aegis_rs"
   },
+  "aegisub": {
+    "attr": "aegisub",
+    "module": "nix_aegisub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aegisub"
+  },
   "aegyptus": {
     "attr": "aegyptus",
     "module": "nix_aegyptus",

@@ -445,6 +445,7 @@ from sods_packages.imported.nix_adwsteamgtk import nix_adwsteamgtk
 from sods_packages.imported.nix_aeacus import nix_aeacus
 from sods_packages.imported.nix_aegan import nix_aegan
 from sods_packages.imported.nix_aegis_rs import nix_aegis_rs
+from sods_packages.imported.nix_aegisub import nix_aegisub
 from sods_packages.imported.nix_aegyptus import nix_aegyptus
 from sods_packages.imported.nix_aemu import nix_aemu
 from sods_packages.imported.nix_aeolus import nix_aeolus
@@ -3817,6 +3818,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aeacus', nix_aeacus),
   ('aegan', nix_aegan),
   ('aegis-rs', nix_aegis_rs),
+  ('aegisub', nix_aegisub),
   ('aegyptus', nix_aegyptus),
   ('aemu', nix_aemu),
   ('aeolus', nix_aeolus),
