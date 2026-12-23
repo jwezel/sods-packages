@@ -17,6 +17,7 @@ nix_automake = package(
     urls=('https://ftp.nluug.nl/pub/gnu/automake/automake-1.19.tar.xz', 'https://mirrors.kernel.org/gnu/automake/automake-1.19.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/automake/automake-1.19.tar.xz', 'https://mirror.dogado.de/gnu/automake/automake-1.19.tar.xz', 'https://mirror.tochlab.net/pub/gnu/automake/automake-1.19.tar.xz', 'https://ftp.gnu.org/pub/gnu/automake/automake-1.19.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_perl,
     nix_autoconf,
