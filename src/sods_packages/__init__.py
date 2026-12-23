@@ -550,6 +550,7 @@ from sods_packages.imported.nix_archipelago import nix_archipelago
 from sods_packages.imported.nix_archisteamfarm import nix_archisteamfarm
 from sods_packages.imported.nix_archivemount import nix_archivemount
 from sods_packages.imported.nix_archon_lite import nix_archon_lite
+from sods_packages.imported.nix_arcticons_sans import nix_arcticons_sans
 from sods_packages.imported.nix_ardopc import nix_ardopc
 from sods_packages.imported.nix_ardugotools import nix_ardugotools
 from sods_packages.imported.nix_arduino_ci import nix_arduino_ci
@@ -601,6 +602,11 @@ from sods_packages.imported.nix_autotiling import nix_autotiling
 from sods_packages.imported.nix_autotrash import nix_autotrash
 from sods_packages.imported.nix_avell_unofficial_control_center import nix_avell_unofficial_control_center
 from sods_packages.imported.nix_avra import nix_avra
+from sods_packages.imported.nix_aw_watcher_steam import nix_aw_watcher_steam
+from sods_packages.imported.nix_await import nix_await
+from sods_packages.imported.nix_awk_language_server import nix_awk_language_server
+from sods_packages.imported.nix_awkaster import nix_awkaster
+from sods_packages.imported.nix_aws_adfs import nix_aws_adfs
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -656,6 +662,7 @@ from sods_packages.imported.nix_uasm import nix_uasm
 from sods_packages.imported.nix_xcb_proto import nix_xcb_proto
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_xtrans import nix_xtrans
+from sods_packages.imported.nix_yarn import nix_yarn
 from sods_packages.imported.nix_yuge import nix_yuge
 from sods_packages.imported.nix_zlib import nix_zlib
 
@@ -1205,6 +1212,7 @@ PACKAGES: Map[str, Package] = Map([
   ('archisteamfarm', nix_archisteamfarm),
   ('archivemount', nix_archivemount),
   ('archon-lite', nix_archon_lite),
+  ('arcticons-sans', nix_arcticons_sans),
   ('ardopc', nix_ardopc),
   ('ardugotools', nix_ardugotools),
   ('arduino-ci', nix_arduino_ci),
@@ -1256,6 +1264,11 @@ PACKAGES: Map[str, Package] = Map([
   ('autotrash', nix_autotrash),
   ('avell-unofficial-control-center', nix_avell_unofficial_control_center),
   ('avra', nix_avra),
+  ('aw-watcher-steam', nix_aw_watcher_steam),
+  ('await', nix_await),
+  ('awk-language-server', nix_awk_language_server),
+  ('awkaster', nix_awkaster),
+  ('aws-adfs', nix_aws_adfs),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
@@ -1311,6 +1324,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xcb-proto', nix_xcb_proto),
   ('xorgproto', nix_xorgproto),
   ('xtrans', nix_xtrans),
+  ('yarn', nix_yarn),
   ('yuge', nix_yuge),
   ('zlib-sods', nix_zlib),
 ])

@@ -3275,6 +3275,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_archon_lite"
   },
+  "arcticons-sans": {
+    "attr": "arcticons-sans",
+    "module": "nix_arcticons_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arcticons_sans"
+  },
   "ardopc": {
     "attr": "ardopc",
     "module": "nix_ardopc",
@@ -3580,6 +3586,36 @@
     "module": "nix_avra",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_avra"
+  },
+  "aw-watcher-steam": {
+    "attr": "aw-watcher-steam",
+    "module": "nix_aw_watcher_steam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aw_watcher_steam"
+  },
+  "await": {
+    "attr": "await",
+    "module": "nix_await",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_await"
+  },
+  "awk-language-server": {
+    "attr": "awk-language-server",
+    "module": "nix_awk_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_awk_language_server"
+  },
+  "awkaster": {
+    "attr": "awkaster",
+    "module": "nix_awkaster",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_awkaster"
+  },
+  "aws-adfs": {
+    "attr": "aws-adfs",
+    "module": "nix_aws_adfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_adfs"
   },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",
@@ -3910,6 +3946,12 @@
     "module": "nix_xtrans",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xtrans"
+  },
+  "yarn": {
+    "attr": "dependency:/nix/store/nkjjhpms88nh7p8c5dikwnswmn50armr-yarn-1.22.22.drv",
+    "module": "nix_yarn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yarn"
   },
   "yuge": {
     "attr": "alephone-yuge",
