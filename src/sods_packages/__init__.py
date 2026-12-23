@@ -369,6 +369,7 @@ from sods_packages.imported.nix_activemq import nix_activemq
 from sods_packages.imported.nix_activitywatch import nix_activitywatch
 from sods_packages.imported.nix_actkbd import nix_actkbd
 from sods_packages.imported.nix_actool import nix_actool
+from sods_packages.imported.nix_actual_client import nix_actual_client
 from sods_packages.imported.nix_actual_server import nix_actual_server
 from sods_packages.imported.nix_acxi import nix_acxi
 from sods_packages.imported.nix_ad import nix_ad
@@ -3035,6 +3036,7 @@ PACKAGES: Map[str, Package] = Map([
   ('activitywatch', nix_activitywatch),
   ('actkbd', nix_actkbd),
   ('actool', nix_actool),
+  ('actual-client', nix_actual_client),
   ('actual-server', nix_actual_server),
   ('acxi', nix_acxi),
   ('ad', nix_ad),
