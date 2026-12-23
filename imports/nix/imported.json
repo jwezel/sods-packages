@@ -2332,6 +2332,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_add_determinism"
   },
+  "add-driver-runpath-hook": {
+    "attr": "addDriverRunpath",
+    "module": "nix_add_driver_runpath",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_add_driver_runpath"
+  },
   "addchain": {
     "attr": "addchain",
     "module": "nix_addchain",

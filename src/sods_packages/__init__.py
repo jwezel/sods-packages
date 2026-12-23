@@ -390,6 +390,7 @@ from sods_packages.imported.nix_adcli import nix_adcli
 from sods_packages.imported.nix_adcskiller import nix_adcskiller
 from sods_packages.imported.nix_add_bin_to_path_hook import nix_add_bin_to_path_hook
 from sods_packages.imported.nix_add_determinism import nix_add_determinism
+from sods_packages.imported.nix_add_driver_runpath import nix_add_driver_runpath
 from sods_packages.imported.nix_addchain import nix_addchain
 from sods_packages.imported.nix_addic7ed_cli import nix_addic7ed_cli
 from sods_packages.imported.nix_addlicense import nix_addlicense
@@ -3400,6 +3401,7 @@ PACKAGES: Map[str, Package] = Map([
   ('adcskiller', nix_adcskiller),
   ('add-bin-to-path-hook', nix_add_bin_to_path_hook),
   ('add-determinism', nix_add_determinism),
+  ('add-driver-runpath-hook', nix_add_driver_runpath),
   ('addchain', nix_addchain),
   ('addic7ed-cli', nix_addic7ed_cli),
   ('addlicense', nix_addlicense),
