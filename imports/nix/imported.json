@@ -2803,6 +2803,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_affine"
   },
+  "affine-bin": {
+    "attr": "affine-bin",
+    "module": "nix_affine_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_affine_bin"
+  },
   "afflib": {
     "attr": "afflib",
     "module": "nix_afflib",

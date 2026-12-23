@@ -468,6 +468,7 @@ from sods_packages.imported.nix_aewan import nix_aewan
 from sods_packages.imported.nix_afetch import nix_afetch
 from sods_packages.imported.nix_afew import nix_afew
 from sods_packages.imported.nix_affine import nix_affine
+from sods_packages.imported.nix_affine_bin import nix_affine_bin
 from sods_packages.imported.nix_afflib import nix_afflib
 from sods_packages.imported.nix_afio import nix_afio
 from sods_packages.imported.nix_aflplusplus import nix_aflplusplus
@@ -3978,6 +3979,7 @@ PACKAGES: Map[str, Package] = Map([
   ('afetch', nix_afetch),
   ('afew', nix_afew),
   ('affine', nix_affine),
+  ('affine-bin', nix_affine_bin),
   ('afflib', nix_afflib),
   ('afio', nix_afio),
   ('aflplusplus', nix_aflplusplus),
