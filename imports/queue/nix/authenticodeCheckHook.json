@@ -1,0 +1,39 @@
+{
+  "attr": "authenticodeCheckHook",
+  "error": "authenticode-check-hook: missing source metadata",
+  "metadata": {
+    "attr": "authenticode-check-hook",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/g0yf6g50m4lr5ygmqbklg1idkv05sicn-authenticode-check-hook.drv": {
+        "attr": "authenticode-check-hook",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Setup hook for verifying Authenticode signatures",
+        "drvPath": "/nix/store/g0yf6g50m4lr5ygmqbklg1idkv05sicn-authenticode-check-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "authenticode-check-hook",
+        "outputs": [
+          "out"
+        ],
+        "pname": "authenticode-check-hook",
+        "source": null,
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Setup hook for verifying Authenticode signatures",
+    "drvPath": "/nix/store/g0yf6g50m4lr5ygmqbklg1idkv05sicn-authenticode-check-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "authenticode-check-hook",
+    "outputs": [
+      "out"
+    ],
+    "pname": "authenticode-check-hook",
+    "source": null,
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
