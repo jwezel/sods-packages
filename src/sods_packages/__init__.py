@@ -2796,6 +2796,30 @@ from sods_packages.imported.nix_cargo_component import nix_cargo_component
 from sods_packages.imported.nix_cargo_cooldown import nix_cargo_cooldown
 from sods_packages.imported.nix_cargo_cranky import nix_cargo_cranky
 from sods_packages.imported.nix_cargo_crev import nix_cargo_crev
+from sods_packages.imported.nix_cargo_criterion import nix_cargo_criterion
+from sods_packages.imported.nix_cargo_cross import nix_cargo_cross
+from sods_packages.imported.nix_cargo_cyclonedx import nix_cargo_cyclonedx
+from sods_packages.imported.nix_cargo_deadlinks import nix_cargo_deadlinks
+from sods_packages.imported.nix_cargo_deb import nix_cargo_deb
+from sods_packages.imported.nix_cargo_deny import nix_cargo_deny
+from sods_packages.imported.nix_cargo_depgraph import nix_cargo_depgraph
+from sods_packages.imported.nix_cargo_dephell import nix_cargo_dephell
+from sods_packages.imported.nix_cargo_diet import nix_cargo_diet
+from sods_packages.imported.nix_cargo_dist import nix_cargo_dist
+from sods_packages.imported.nix_cargo_docset import nix_cargo_docset
+from sods_packages.imported.nix_cargo_duplicates import nix_cargo_duplicates
+from sods_packages.imported.nix_cargo_edit import nix_cargo_edit
+from sods_packages.imported.nix_cargo_embassy import nix_cargo_embassy
+from sods_packages.imported.nix_cargo_expand import nix_cargo_expand
+from sods_packages.imported.nix_cargo_feature import nix_cargo_feature
+from sods_packages.imported.nix_cargo_feature_combinations import nix_cargo_feature_combinations
+from sods_packages.imported.nix_cargo_features_manager import nix_cargo_features_manager
+from sods_packages.imported.nix_cargo_flamegraph import nix_cargo_flamegraph
+from sods_packages.imported.nix_cargo_fund import nix_cargo_fund
+from sods_packages.imported.nix_cargo_fuzz import nix_cargo_fuzz
+from sods_packages.imported.nix_cargo_geiger import nix_cargo_geiger
+from sods_packages.imported.nix_cargo_generate import nix_cargo_generate
+from sods_packages.imported.nix_cargo_gra import nix_cargo_gra
 from sods_packages.imported.nix_casadi import nix_casadi
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
 from sods_packages.imported.nix_casilda import nix_casilda
@@ -3030,6 +3054,7 @@ from sods_packages.imported.nix_entropy import nix_entropy
 from sods_packages.imported.nix_ephemeral_port_reserve import nix_ephemeral_port_reserve
 from sods_packages.imported.nix_erf import nix_erf
 from sods_packages.imported.nix_espeak_ng import nix_espeak_ng
+from sods_packages.imported.nix_espmonitor import nix_espmonitor
 from sods_packages.imported.nix_eventlet import nix_eventlet
 from sods_packages.imported.nix_evolution_data_server import nix_evolution_data_server
 from sods_packages.imported.nix_ewmh import nix_ewmh
@@ -7893,6 +7918,30 @@ PACKAGES: Map[str, Package] = Map([
   ('cargo-cooldown', nix_cargo_cooldown),
   ('cargo-cranky', nix_cargo_cranky),
   ('cargo-crev', nix_cargo_crev),
+  ('cargo-criterion', nix_cargo_criterion),
+  ('cargo-cross', nix_cargo_cross),
+  ('cargo-cyclonedx', nix_cargo_cyclonedx),
+  ('cargo-deadlinks', nix_cargo_deadlinks),
+  ('cargo-deb', nix_cargo_deb),
+  ('cargo-deny', nix_cargo_deny),
+  ('cargo-depgraph', nix_cargo_depgraph),
+  ('cargo-dephell', nix_cargo_dephell),
+  ('cargo-diet', nix_cargo_diet),
+  ('cargo-dist', nix_cargo_dist),
+  ('cargo-docset', nix_cargo_docset),
+  ('cargo-duplicates', nix_cargo_duplicates),
+  ('cargo-edit', nix_cargo_edit),
+  ('cargo-embassy', nix_cargo_embassy),
+  ('cargo-expand', nix_cargo_expand),
+  ('cargo-feature', nix_cargo_feature),
+  ('cargo-feature-combinations', nix_cargo_feature_combinations),
+  ('cargo-features-manager', nix_cargo_features_manager),
+  ('cargo-flamegraph', nix_cargo_flamegraph),
+  ('cargo-fund', nix_cargo_fund),
+  ('cargo-fuzz', nix_cargo_fuzz),
+  ('cargo-geiger', nix_cargo_geiger),
+  ('cargo-generate', nix_cargo_generate),
+  ('cargo-gra', nix_cargo_gra),
   ('casadi', nix_casadi),
   ('case-insensitive', nix_case_insensitive),
   ('casilda', nix_casilda),
@@ -8127,6 +8176,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ephemeral-port-reserve', nix_ephemeral_port_reserve),
   ('erf', nix_erf),
   ('espeak-ng', nix_espeak_ng),
+  ('espmonitor', nix_espmonitor),
   ('eventlet', nix_eventlet),
   ('evolution-data-server', nix_evolution_data_server),
   ('ewmh', nix_ewmh),
