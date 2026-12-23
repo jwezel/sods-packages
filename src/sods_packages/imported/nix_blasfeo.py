@@ -4,7 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_blasfeo = package(
   name='blasfeo',
@@ -17,9 +16,6 @@ nix_blasfeo = package(
     directory=True,
   ),
   build_system=cmake_build_system,
-  inputs=(
-    nix_cmake,
-  ),
   impure_host_toolchain=True,
   synopsis='Basic linear algebra subroutines for embedded optimization',
   home_page='https://github.com/giaf/blasfeo',
