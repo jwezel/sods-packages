@@ -1,0 +1,187 @@
+{
+  "attr": "armTrustedFirmwareTools",
+  "error": "armTrustedFirmwareTools: duplicate dependency package name: perl",
+  "metadata": {
+    "attr": "arm-trusted-firmware",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv"
+        ],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "mirror://cpan/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "mirror://cpan/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv": {
+        "attr": "libxcrypt",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv"
+        ],
+        "description": "Extended crypt library for descrypt, md5crypt, bcrypt, and others",
+        "drvPath": "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv",
+        "homepage": "https://github.com/besser82/libxcrypt/",
+        "license": "LGPL-2.1-or-later",
+        "name": "libxcrypt-4.5.2",
+        "outputs": [
+          "out",
+          "man"
+        ],
+        "pname": "libxcrypt",
+        "source": {
+          "name": "libxcrypt-4.5.2.tar.xz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-cVE6McAaQovM1TZ6Mv2V8RXW2sUPtbYMd51ceUKuwHE=",
+          "submodules": false,
+          "url": "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz",
+          "urls": [
+            "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz"
+          ]
+        },
+        "version": "4.5.2"
+      },
+      "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/amvx51s8famyxihhjxdnbibs2zzlzbh3-arm-trusted-firmware-2.14.0.drv": {
+        "attr": "arm-trusted-firmware",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv"
+        ],
+        "description": "Reference implementation of secure world software for ARMv8-A",
+        "drvPath": "/nix/store/amvx51s8famyxihhjxdnbibs2zzlzbh3-arm-trusted-firmware-2.14.0.drv",
+        "homepage": "https://github.com/ARM-software/arm-trusted-firmware",
+        "license": "BSD-3-Clause",
+        "name": "arm-trusted-firmware-2.14.0",
+        "outputs": [
+          "out"
+        ],
+        "pname": "arm-trusted-firmware",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "rev": "refs/tags/v2.14.0",
+          "sha256": "sha256-7imeQocGMSyGXTEhNs4s0bcDxZpbLSSkOyI7c5UxqVs=",
+          "submodules": false,
+          "url": "https://github.com/ARM-software/arm-trusted-firmware/archive/refs/tags/v2.14.0.tar.gz",
+          "urls": [
+            "https://github.com/ARM-software/arm-trusted-firmware/archive/refs/tags/v2.14.0.tar.gz"
+          ]
+        },
+        "version": "2.14.0"
+      },
+      "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv": {
+        "attr": "openssl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv"
+        ],
+        "description": "Cryptographic library that implements the SSL and TLS protocols",
+        "drvPath": "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv",
+        "homepage": "https://www.openssl.org/",
+        "license": "Apache-2.0",
+        "name": "openssl-3.5.9",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "man",
+          "doc",
+          "debug"
+        ],
+        "pname": "openssl",
+        "source": {
+          "name": "openssl-3.5.9.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-YD9WAuLu8A13+9Qp003NWCK7MBdXobyc2yTGcPHrhZo=",
+          "submodules": false,
+          "url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz",
+          "urls": [
+            "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz"
+          ]
+        },
+        "version": "3.5.9"
+      }
+    },
+    "description": "Reference implementation of secure world software for ARMv8-A",
+    "drvPath": "/nix/store/amvx51s8famyxihhjxdnbibs2zzlzbh3-arm-trusted-firmware-2.14.0.drv",
+    "homepage": "https://github.com/ARM-software/arm-trusted-firmware",
+    "license": "BSD-3-Clause",
+    "name": "arm-trusted-firmware-2.14.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "arm-trusted-firmware",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "rev": "refs/tags/v2.14.0",
+      "sha256": "sha256-7imeQocGMSyGXTEhNs4s0bcDxZpbLSSkOyI7c5UxqVs=",
+      "submodules": false,
+      "url": "https://github.com/ARM-software/arm-trusted-firmware/archive/refs/tags/v2.14.0.tar.gz",
+      "urls": [
+        "https://github.com/ARM-software/arm-trusted-firmware/archive/refs/tags/v2.14.0.tar.gz"
+      ]
+    },
+    "version": "2.14.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
