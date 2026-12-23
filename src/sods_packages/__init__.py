@@ -344,6 +344,7 @@ from sods_packages.imported.nix_acpid import nix_acpid
 from sods_packages.imported.nix_acpidump_all import nix_acpidump_all
 from sods_packages.imported.nix_acpilight import nix_acpilight
 from sods_packages.imported.nix_acpitool import nix_acpitool
+from sods_packages.imported.nix_acquire import nix_acquire
 from sods_packages.imported.nix_acr import nix_acr
 from sods_packages.imported.nix_acr_cli import nix_acr_cli
 from sods_packages.imported.nix_acsccid import nix_acsccid
@@ -2689,6 +2690,7 @@ PACKAGES: Map[str, Package] = Map([
   ('acpidump-all', nix_acpidump_all),
   ('acpilight', nix_acpilight),
   ('acpitool', nix_acpitool),
+  ('acquire', nix_acquire),
   ('acr', nix_acr),
   ('acr-cli', nix_acr_cli),
   ('acsccid', nix_acsccid),

@@ -2042,6 +2042,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_acpitool"
   },
+  "acquire": {
+    "attr": "acquire",
+    "module": "nix_acquire",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acquire"
+  },
   "acr": {
     "attr": "acr",
     "module": "nix_acr",
