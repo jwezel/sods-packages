@@ -124,6 +124,7 @@ from sods_packages.imported.nix_HTTP_Message import nix_HTTP_Message
 from sods_packages.imported.nix_HTTP_Negotiate import nix_HTTP_Negotiate
 from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
 from sods_packages.imported.nix_IO_HTML import nix_IO_HTML
+from sods_packages.imported.nix_IO_SessionData import nix_IO_SessionData
 from sods_packages.imported.nix_IO_Socket_SSL import nix_IO_Socket_SSL
 from sods_packages.imported.nix_IO_String import nix_IO_String
 from sods_packages.imported.nix_IPC_Run3 import nix_IPC_Run3
@@ -192,6 +193,7 @@ from sods_packages.imported.nix_SDL_sound import nix_SDL_sound
 from sods_packages.imported.nix_SDL_stretch import nix_SDL_stretch
 from sods_packages.imported.nix_SDL_ttf import nix_SDL_ttf
 from sods_packages.imported.nix_SGMLSpm import nix_SGMLSpm
+from sods_packages.imported.nix_SOAP_Lite import nix_SOAP_Lite
 from sods_packages.imported.nix_SUPER import nix_SUPER
 from sods_packages.imported.nix_SabreTools_ASN1 import nix_SabreTools_ASN1
 from sods_packages.imported.nix_SabreTools_Compression import nix_SabreTools_Compression
@@ -214,6 +216,7 @@ from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
 from sods_packages.imported.nix_Syntax_Keyword_Try import nix_Syntax_Keyword_Try
 from sods_packages.imported.nix_System_IO_Hashing import nix_System_IO_Hashing
 from sods_packages.imported.nix_System_Text_Encoding_CodePages import nix_System_Text_Encoding_CodePages
+from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
 from sods_packages.imported.nix_Term_Table import nix_Term_Table
 from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
 from sods_packages.imported.nix_Test_Differences import nix_Test_Differences
@@ -226,6 +229,7 @@ from sods_packages.imported.nix_Test_MockModule import nix_Test_MockModule
 from sods_packages.imported.nix_Test_Needs import nix_Test_Needs
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
 from sods_packages.imported.nix_Test_RequiresInternet import nix_Test_RequiresInternet
+from sods_packages.imported.nix_Test_Warn import nix_Test_Warn
 from sods_packages.imported.nix_Test_Warnings import nix_Test_Warnings
 from sods_packages.imported.nix_Test_Without_Module import nix_Test_Without_Module
 from sods_packages.imported.nix_Test2_Plugin_NoWarnings import nix_Test2_Plugin_NoWarnings
@@ -252,6 +256,7 @@ from sods_packages.imported.nix_XML_LibXML_Simple import nix_XML_LibXML_Simple
 from sods_packages.imported.nix_XML_LibXSLT import nix_XML_LibXSLT
 from sods_packages.imported.nix_XML_NamespaceSupport import nix_XML_NamespaceSupport
 from sods_packages.imported.nix_XML_Parser import nix_XML_Parser
+from sods_packages.imported.nix_XML_Parser_Lite import nix_XML_Parser_Lite
 from sods_packages.imported.nix_XML_SAX import nix_XML_SAX
 from sods_packages.imported.nix_XML_SAX_Base import nix_XML_SAX_Base
 from sods_packages.imported.nix_XML_Writer import nix_XML_Writer
@@ -648,20 +653,25 @@ from sods_packages.imported.nix_ammonite import nix_ammonite
 from sods_packages.imported.nix_amnezia_vpn import nix_amnezia_vpn
 from sods_packages.imported.nix_amnezia_vpn_bin import nix_amnezia_vpn_bin
 from sods_packages.imported.nix_amneziawg_go import nix_amneziawg_go
+from sods_packages.imported.nix_amneziawg_tools import nix_amneziawg_tools
+from sods_packages.imported.nix_amoco import nix_amoco
 from sods_packages.imported.nix_amoeba_data import nix_amoeba_data
 from sods_packages.imported.nix_among_sus_unstable import nix_among_sus_unstable
 from sods_packages.imported.nix_amp import nix_amp
 from sods_packages.imported.nix_amp_cli import nix_amp_cli
+from sods_packages.imported.nix_amphetype import nix_amphetype
 from sods_packages.imported.nix_amqpcat import nix_amqpcat
 from sods_packages.imported.nix_amrnb import nix_amrnb
 from sods_packages.imported.nix_amrwb import nix_amrwb
 from sods_packages.imported.nix_ams import nix_ams
+from sods_packages.imported.nix_amtterm import nix_amtterm
 from sods_packages.imported.nix_amule import nix_amule
 from sods_packages.imported.nix_amule_api import nix_amule_api
 from sods_packages.imported.nix_amule_cmd import nix_amule_cmd
 from sods_packages.imported.nix_amule_daemon import nix_amule_daemon
 from sods_packages.imported.nix_amule_gui import nix_amule_gui
 from sods_packages.imported.nix_amule_web import nix_amule_web
+from sods_packages.imported.nix_anakron import nix_anakron
 from sods_packages.imported.nix_analog import nix_analog
 from sods_packages.imported.nix_ananicy_cpp import nix_ananicy_cpp
 from sods_packages.imported.nix_ananicy_rules_cachyos import nix_ananicy_rules_cachyos
@@ -672,7 +682,10 @@ from sods_packages.imported.nix_ancient import nix_ancient
 from sods_packages.imported.nix_anda import nix_anda
 from sods_packages.imported.nix_andagii import nix_andagii
 from sods_packages.imported.nix_andcli import nix_andcli
+from sods_packages.imported.nix_anders import nix_anders
 from sods_packages.imported.nix_andi import nix_andi
+from sods_packages.imported.nix_andika import nix_andika
+from sods_packages.imported.nix_androguard import nix_androguard
 from sods_packages.imported.nix_android_backup_extractor import nix_android_backup_extractor
 from sods_packages.imported.nix_android_cli import nix_android_cli
 from sods_packages.imported.nix_android_file_transfer import nix_android_file_transfer
@@ -681,11 +694,15 @@ from sods_packages.imported.nix_android_mic import nix_android_mic
 from sods_packages.imported.nix_android_ota_payload_extractor import nix_android_ota_payload_extractor
 from sods_packages.imported.nix_android_studio_tools import nix_android_studio_tools
 from sods_packages.imported.nix_android_tools import nix_android_tools
+from sods_packages.imported.nix_android_tv_remote import nix_android_tv_remote
 from sods_packages.imported.nix_andyetitmoves import nix_andyetitmoves
 from sods_packages.imported.nix_anewer import nix_anewer
 from sods_packages.imported.nix_angband import nix_angband
 from sods_packages.imported.nix_angelscript import nix_angelscript
+from sods_packages.imported.nix_angie import nix_angie
+from sods_packages.imported.nix_angie_console_light import nix_angie_console_light
 from sods_packages.imported.nix_angle_grinder import nix_angle_grinder
+from sods_packages.imported.nix_angr_management import nix_angr_management
 from sods_packages.imported.nix_angrr import nix_angrr
 from sods_packages.imported.nix_angryoxide import nix_angryoxide
 from sods_packages.imported.nix_angsd import nix_angsd
@@ -701,9 +718,11 @@ from sods_packages.imported.nix_ankacoder import nix_ankacoder
 from sods_packages.imported.nix_ankacoder_condensed import nix_ankacoder_condensed
 from sods_packages.imported.nix_ankama_launcher import nix_ankama_launcher
 from sods_packages.imported.nix_anker_powerconf_c200_linux_tools import nix_anker_powerconf_c200_linux_tools
+from sods_packages.imported.nix_anki import nix_anki
 from sods_packages.imported.nix_anki_sync_server import nix_anki_sync_server
 from sods_packages.imported.nix_anko import nix_anko
 from sods_packages.imported.nix_annapurna_sil import nix_annapurna_sil
+from sods_packages.imported.nix_annextimelog import nix_annextimelog
 from sods_packages.imported.nix_annot import nix_annot
 from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
 from sods_packages.imported.nix_annotation_mono import nix_annotation_mono
@@ -711,12 +730,21 @@ from sods_packages.imported.nix_anomaly_hex import nix_anomaly_hex
 from sods_packages.imported.nix_anonymous_pro_fonts import nix_anonymous_pro_fonts
 from sods_packages.imported.nix_anonymousPro import nix_anonymousPro
 from sods_packages.imported.nix_ansel import nix_ansel
+from sods_packages.imported.nix_ansi_escape_sequences_cli import nix_ansi_escape_sequences_cli
+from sods_packages.imported.nix_ansi2html import nix_ansi2html
+from sods_packages.imported.nix_ansible_builder import nix_ansible_builder
+from sods_packages.imported.nix_ansible_cmdb import nix_ansible_cmdb
+from sods_packages.imported.nix_ansible_core import nix_ansible_core
+from sods_packages.imported.nix_ansible_doctor import nix_ansible_doctor
 from sods_packages.imported.nix_ansible_language_server import nix_ansible_language_server
+from sods_packages.imported.nix_ansible_lint import nix_ansible_lint
+from sods_packages.imported.nix_ansible_navigator import nix_ansible_navigator
 from sods_packages.imported.nix_ansifilter import nix_ansifilter
 from sods_packages.imported.nix_ansilove import nix_ansilove
 from sods_packages.imported.nix_ant import nix_ant
 from sods_packages.imported.nix_antares import nix_antares
 from sods_packages.imported.nix_ante import nix_ante
+from sods_packages.imported.nix_antfs_cli import nix_antfs_cli
 from sods_packages.imported.nix_antidote import nix_antidote
 from sods_packages.imported.nix_antigen import nix_antigen
 from sods_packages.imported.nix_antigravity_acp import nix_antigravity_acp
@@ -2247,6 +2275,7 @@ PACKAGES: Map[str, Package] = Map([
   ('HTTP-Negotiate', nix_HTTP_Negotiate),
   ('IO-Compress', nix_IO_Compress),
   ('IO-HTML', nix_IO_HTML),
+  ('IO-SessionData', nix_IO_SessionData),
   ('IO-Socket-SSL', nix_IO_Socket_SSL),
   ('IO-String', nix_IO_String),
   ('IPC-Run3', nix_IPC_Run3),
@@ -2315,6 +2344,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SDL_stretch', nix_SDL_stretch),
   ('SDL_ttf', nix_SDL_ttf),
   ('SGMLSpm', nix_SGMLSpm),
+  ('SOAP-Lite', nix_SOAP_Lite),
   ('SUPER', nix_SUPER),
   ('SabreTools.ASN1', nix_SabreTools_ASN1),
   ('SabreTools.Compression', nix_SabreTools_Compression),
@@ -2337,6 +2367,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Syntax-Keyword-Try', nix_Syntax_Keyword_Try),
   ('System.IO.Hashing', nix_System_IO_Hashing),
   ('System.Text.Encoding.CodePages', nix_System_Text_Encoding_CodePages),
+  ('Task-Weaken', nix_Task_Weaken),
   ('Term-Table', nix_Term_Table),
   ('Test-Deep', nix_Test_Deep),
   ('Test-Differences', nix_Test_Differences),
@@ -2349,6 +2380,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Test-Needs', nix_Test_Needs),
   ('Test-Requires', nix_Test_Requires),
   ('Test-RequiresInternet', nix_Test_RequiresInternet),
+  ('Test-Warn', nix_Test_Warn),
   ('Test-Warnings', nix_Test_Warnings),
   ('Test-Without-Module', nix_Test_Without_Module),
   ('Test2-Plugin-NoWarnings', nix_Test2_Plugin_NoWarnings),
@@ -2375,6 +2407,7 @@ PACKAGES: Map[str, Package] = Map([
   ('XML-LibXSLT', nix_XML_LibXSLT),
   ('XML-NamespaceSupport', nix_XML_NamespaceSupport),
   ('XML-Parser', nix_XML_Parser),
+  ('XML-Parser-Lite', nix_XML_Parser_Lite),
   ('XML-SAX', nix_XML_SAX),
   ('XML-SAX-Base', nix_XML_SAX_Base),
   ('XML-Writer', nix_XML_Writer),
@@ -2771,20 +2804,25 @@ PACKAGES: Map[str, Package] = Map([
   ('amnezia-vpn', nix_amnezia_vpn),
   ('amnezia-vpn-bin', nix_amnezia_vpn_bin),
   ('amneziawg-go', nix_amneziawg_go),
+  ('amneziawg-tools', nix_amneziawg_tools),
+  ('amoco', nix_amoco),
   ('amoeba-data', nix_amoeba_data),
   ('among-sus-unstable', nix_among_sus_unstable),
   ('amp', nix_amp),
   ('amp-cli', nix_amp_cli),
+  ('amphetype', nix_amphetype),
   ('amqpcat', nix_amqpcat),
   ('amrnb', nix_amrnb),
   ('amrwb', nix_amrwb),
   ('ams', nix_ams),
+  ('amtterm', nix_amtterm),
   ('amule', nix_amule),
   ('amule-api', nix_amule_api),
   ('amule-cmd', nix_amule_cmd),
   ('amule-daemon', nix_amule_daemon),
   ('amule-gui', nix_amule_gui),
   ('amule-web', nix_amule_web),
+  ('anakron', nix_anakron),
   ('analog', nix_analog),
   ('ananicy-cpp', nix_ananicy_cpp),
   ('ananicy-rules-cachyos', nix_ananicy_rules_cachyos),
@@ -2795,7 +2833,10 @@ PACKAGES: Map[str, Package] = Map([
   ('anda', nix_anda),
   ('andagii', nix_andagii),
   ('andcli', nix_andcli),
+  ('anders', nix_anders),
   ('andi', nix_andi),
+  ('andika', nix_andika),
+  ('androguard', nix_androguard),
   ('android-backup-extractor', nix_android_backup_extractor),
   ('android-cli', nix_android_cli),
   ('android-file-transfer', nix_android_file_transfer),
@@ -2804,11 +2845,15 @@ PACKAGES: Map[str, Package] = Map([
   ('android-ota-payload-extractor', nix_android_ota_payload_extractor),
   ('android-studio-tools', nix_android_studio_tools),
   ('android-tools', nix_android_tools),
+  ('android-tv-remote', nix_android_tv_remote),
   ('andyetitmoves', nix_andyetitmoves),
   ('anewer', nix_anewer),
   ('angband', nix_angband),
   ('angelscript', nix_angelscript),
+  ('angie', nix_angie),
+  ('angie-console-light', nix_angie_console_light),
   ('angle-grinder', nix_angle_grinder),
+  ('angr-management', nix_angr_management),
   ('angrr', nix_angrr),
   ('angryoxide', nix_angryoxide),
   ('angsd', nix_angsd),
@@ -2824,9 +2869,11 @@ PACKAGES: Map[str, Package] = Map([
   ('ankacoder-condensed', nix_ankacoder_condensed),
   ('ankama-launcher', nix_ankama_launcher),
   ('anker-powerconf-c200-linux-tools', nix_anker_powerconf_c200_linux_tools),
+  ('anki', nix_anki),
   ('anki-sync-server', nix_anki_sync_server),
   ('anko', nix_anko),
   ('annapurna-sil', nix_annapurna_sil),
+  ('annextimelog', nix_annextimelog),
   ('annot', nix_annot),
   ('annotated-doc', nix_annotated_doc),
   ('annotation-mono', nix_annotation_mono),
@@ -2834,12 +2881,21 @@ PACKAGES: Map[str, Package] = Map([
   ('anonymous-pro-fonts', nix_anonymous_pro_fonts),
   ('anonymousPro', nix_anonymousPro),
   ('ansel', nix_ansel),
+  ('ansi-escape-sequences-cli', nix_ansi_escape_sequences_cli),
+  ('ansi2html', nix_ansi2html),
+  ('ansible-builder', nix_ansible_builder),
+  ('ansible-cmdb', nix_ansible_cmdb),
+  ('ansible-core', nix_ansible_core),
+  ('ansible-doctor', nix_ansible_doctor),
   ('ansible-language-server', nix_ansible_language_server),
+  ('ansible-lint', nix_ansible_lint),
+  ('ansible-navigator', nix_ansible_navigator),
   ('ansifilter', nix_ansifilter),
   ('ansilove', nix_ansilove),
   ('ant', nix_ant),
   ('antares', nix_antares),
   ('ante', nix_ante),
+  ('antfs-cli', nix_antfs_cli),
   ('antidote', nix_antidote),
   ('antigen', nix_antigen),
   ('antigravity-acp', nix_antigravity_acp),
