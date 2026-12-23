@@ -7808,6 +7808,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_avrdude"
   },
+  "avrdudess": {
+    "attr": "avrdudess",
+    "module": "nix_avrdudess",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_avrdudess"
+  },
   "avro-c++": {
     "aliases": [
       "avro-c"
@@ -7823,17 +7829,53 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_avro_tools"
   },
+  "avy": {
+    "attr": "avy",
+    "module": "nix_avy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_avy"
+  },
   "aw-watcher-steam": {
     "attr": "aw-watcher-steam",
     "module": "nix_aw_watcher_steam",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aw_watcher_steam"
   },
+  "aw-watcher-window-wayland": {
+    "attr": "aw-watcher-window-wayland",
+    "module": "nix_aw_watcher_window_wayland",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aw_watcher_window_wayland"
+  },
   "await": {
     "attr": "await",
     "module": "nix_await",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_await"
+  },
+  "awakened-poe-trade": {
+    "attr": "awakened-poe-trade",
+    "module": "nix_awakened_poe_trade",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_awakened_poe_trade"
+  },
+  "awatcher": {
+    "attr": "awatcher",
+    "module": "nix_awatcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_awatcher"
+  },
+  "awesome": {
+    "attr": "awesome",
+    "module": "nix_awesome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_awesome"
+  },
+  "awesomebump": {
+    "attr": "awesomebump",
+    "module": "nix_awesomebump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_awesomebump"
   },
   "awk-language-server": {
     "attr": "awk-language-server",
@@ -7852,6 +7894,84 @@
     "module": "nix_aws_adfs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aws_adfs"
+  },
+  "aws-assume-role": {
+    "attr": "aws-assume-role",
+    "module": "nix_aws_assume_role",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_assume_role"
+  },
+  "aws-c-auth": {
+    "attr": "aws-c-auth",
+    "module": "nix_aws_c_auth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_c_auth"
+  },
+  "aws-c-cal": {
+    "attr": "aws-c-cal",
+    "module": "nix_aws_c_cal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_c_cal"
+  },
+  "aws-c-common": {
+    "attr": "aws-c-common",
+    "module": "nix_aws_c_common",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_c_common"
+  },
+  "aws-c-compression": {
+    "attr": "aws-c-compression",
+    "module": "nix_aws_c_compression",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_c_compression"
+  },
+  "aws-c-event-stream": {
+    "attr": "aws-c-event-stream",
+    "module": "nix_aws_c_event_stream",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_c_event_stream"
+  },
+  "aws-c-http": {
+    "attr": "aws-c-http",
+    "module": "nix_aws_c_http",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_c_http"
+  },
+  "aws-c-io": {
+    "attr": "aws-c-io",
+    "module": "nix_aws_c_io",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_c_io"
+  },
+  "aws-c-mqtt": {
+    "attr": "aws-c-mqtt",
+    "module": "nix_aws_c_mqtt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_c_mqtt"
+  },
+  "aws-c-s3": {
+    "attr": "aws-c-s3",
+    "module": "nix_aws_c_s3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_c_s3"
+  },
+  "aws-c-sdkutils": {
+    "attr": "aws-c-sdkutils",
+    "module": "nix_aws_c_sdkutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_c_sdkutils"
+  },
+  "aws-cdk-cli": {
+    "attr": "aws-cdk-cli",
+    "module": "nix_aws_cdk_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_cdk_cli"
+  },
+  "aws-checksums": {
+    "attr": "dependency:/nix/store/g896jn9dm583rirkj7bqa1r4zp46w1zs-aws-checksums-1.0.0.drv",
+    "module": "nix_aws_checksums",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_checksums"
   },
   "aws-encryption-sdk-cli": {
     "attr": "aws-encryption-sdk-cli",
@@ -14435,6 +14555,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxdamage"
   },
+  "libxdg-basedir": {
+    "attr": "dependency:/nix/store/d54jcxdasf32ln616gd5izbhg7l3jz0p-libxdg-basedir-1.2.3.drv",
+    "module": "nix_libxdg_basedir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxdg_basedir"
+  },
   "libxdmcp": {
     "attr": "dependency:local/libxdmcp-1.1.5",
     "module": "nix_libxdmcp",
@@ -16994,6 +17120,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qtquick3d"
   },
+  "qtscript": {
+    "attr": "dependency:/nix/store/x7p8s71xmwvh3d1l2rrkj0an61w79mk9-qtscript-5.15.19.drv",
+    "module": "nix_qtscript",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qtscript"
+  },
   "qtscxml": {
     "attr": "dependency:/nix/store/40pynd7jw9b56zbz22ygx0jsv4qngd6m-qtscxml-6.12.1.drv",
     "module": "nix_qtscxml",
@@ -17341,6 +17473,12 @@
     "module": "nix_rustc_bootstrap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rustc_bootstrap"
+  },
+  "s2n-tls": {
+    "attr": "dependency:/nix/store/zxi6kq1rfnjsxxb0ddm5k3511dpmm70w-s2n-tls-1.7.14.drv",
+    "module": "nix_s2n_tls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s2n_tls"
   },
   "safe": {
     "attr": "dependency:/nix/store/zgi454ln53glbm189rdj3qy88sis0qig-safe-0.3.21.drv",
@@ -19042,6 +19180,12 @@
     "module": "nix_xcb_proto",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xcb_proto"
+  },
+  "xcb-util-xrm": {
+    "attr": "dependency:/nix/store/h23qyjqan0a9njma7qh14xcysgljbk6g-xcb-util-xrm-1.3.drv",
+    "module": "nix_xcb_util_xrm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xcb_util_xrm"
   },
   "xcur2png": {
     "attr": "dependency:/nix/store/l6iym77n26f5lmal3lncl7y3sdh8j1q3-xcur2png-0.7.1.drv",

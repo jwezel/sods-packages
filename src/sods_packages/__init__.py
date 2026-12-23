@@ -1286,13 +1286,33 @@ from sods_packages.imported.nix_avogadrolibs import nix_avogadrolibs
 from sods_packages.imported.nix_avr8_burn_omat import nix_avr8_burn_omat
 from sods_packages.imported.nix_avra import nix_avra
 from sods_packages.imported.nix_avrdude import nix_avrdude
+from sods_packages.imported.nix_avrdudess import nix_avrdudess
 from sods_packages.imported.nix_avro_c import nix_avro_c
 from sods_packages.imported.nix_avro_tools import nix_avro_tools
+from sods_packages.imported.nix_avy import nix_avy
 from sods_packages.imported.nix_aw_watcher_steam import nix_aw_watcher_steam
+from sods_packages.imported.nix_aw_watcher_window_wayland import nix_aw_watcher_window_wayland
 from sods_packages.imported.nix_await import nix_await
+from sods_packages.imported.nix_awakened_poe_trade import nix_awakened_poe_trade
+from sods_packages.imported.nix_awatcher import nix_awatcher
+from sods_packages.imported.nix_awesome import nix_awesome
+from sods_packages.imported.nix_awesomebump import nix_awesomebump
 from sods_packages.imported.nix_awk_language_server import nix_awk_language_server
 from sods_packages.imported.nix_awkaster import nix_awkaster
 from sods_packages.imported.nix_aws_adfs import nix_aws_adfs
+from sods_packages.imported.nix_aws_assume_role import nix_aws_assume_role
+from sods_packages.imported.nix_aws_c_auth import nix_aws_c_auth
+from sods_packages.imported.nix_aws_c_cal import nix_aws_c_cal
+from sods_packages.imported.nix_aws_c_common import nix_aws_c_common
+from sods_packages.imported.nix_aws_c_compression import nix_aws_c_compression
+from sods_packages.imported.nix_aws_c_event_stream import nix_aws_c_event_stream
+from sods_packages.imported.nix_aws_c_http import nix_aws_c_http
+from sods_packages.imported.nix_aws_c_io import nix_aws_c_io
+from sods_packages.imported.nix_aws_c_mqtt import nix_aws_c_mqtt
+from sods_packages.imported.nix_aws_c_s3 import nix_aws_c_s3
+from sods_packages.imported.nix_aws_c_sdkutils import nix_aws_c_sdkutils
+from sods_packages.imported.nix_aws_cdk_cli import nix_aws_cdk_cli
+from sods_packages.imported.nix_aws_checksums import nix_aws_checksums
 from sods_packages.imported.nix_aws_encryption_sdk_cli import nix_aws_encryption_sdk_cli
 from sods_packages.imported.nix_aws_gate import nix_aws_gate
 from sods_packages.imported.nix_aws_lc import nix_aws_lc
@@ -2384,6 +2404,7 @@ from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 from sods_packages.imported.nix_libxcursor import nix_libxcursor
 from sods_packages.imported.nix_libxcvt import nix_libxcvt
 from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_libxdg_basedir import nix_libxdg_basedir
 from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
@@ -2810,6 +2831,7 @@ from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
 from sods_packages.imported.nix_qtest import nix_qtest
 from sods_packages.imported.nix_qtmultimedia import nix_qtmultimedia
 from sods_packages.imported.nix_qtquick3d import nix_qtquick3d
+from sods_packages.imported.nix_qtscript import nix_qtscript
 from sods_packages.imported.nix_qtscxml import nix_qtscxml
 from sods_packages.imported.nix_qtshadertools import nix_qtshadertools
 from sods_packages.imported.nix_qtsvg import nix_qtsvg
@@ -2868,6 +2890,7 @@ from sods_packages.imported.nix_ruby import nix_ruby
 from sods_packages.imported.nix_rust_cbindgen import nix_rust_cbindgen
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
+from sods_packages.imported.nix_s2n_tls import nix_s2n_tls
 from sods_packages.imported.nix_safe import nix_safe
 from sods_packages.imported.nix_safe_exceptions import nix_safe_exceptions
 from sods_packages.imported.nix_safehouse import nix_safehouse
@@ -3151,6 +3174,7 @@ from sods_packages.imported.nix_xa import nix_xa
 from sods_packages.imported.nix_xavs import nix_xavs
 from sods_packages.imported.nix_xavs2 import nix_xavs2
 from sods_packages.imported.nix_xcb_proto import nix_xcb_proto
+from sods_packages.imported.nix_xcb_util_xrm import nix_xcb_util_xrm
 from sods_packages.imported.nix_xcur2png import nix_xcur2png
 from sods_packages.imported.nix_xdg import nix_xdg
 from sods_packages.imported.nix_xevd import nix_xevd
@@ -4478,13 +4502,33 @@ PACKAGES: Map[str, Package] = Map([
   ('avr8-burn-omat', nix_avr8_burn_omat),
   ('avra', nix_avra),
   ('avrdude', nix_avrdude),
+  ('avrdudess', nix_avrdudess),
   ('avro-c++', nix_avro_c),
   ('avro-tools', nix_avro_tools),
+  ('avy', nix_avy),
   ('aw-watcher-steam', nix_aw_watcher_steam),
+  ('aw-watcher-window-wayland', nix_aw_watcher_window_wayland),
   ('await', nix_await),
+  ('awakened-poe-trade', nix_awakened_poe_trade),
+  ('awatcher', nix_awatcher),
+  ('awesome', nix_awesome),
+  ('awesomebump', nix_awesomebump),
   ('awk-language-server', nix_awk_language_server),
   ('awkaster', nix_awkaster),
   ('aws-adfs', nix_aws_adfs),
+  ('aws-assume-role', nix_aws_assume_role),
+  ('aws-c-auth', nix_aws_c_auth),
+  ('aws-c-cal', nix_aws_c_cal),
+  ('aws-c-common', nix_aws_c_common),
+  ('aws-c-compression', nix_aws_c_compression),
+  ('aws-c-event-stream', nix_aws_c_event_stream),
+  ('aws-c-http', nix_aws_c_http),
+  ('aws-c-io', nix_aws_c_io),
+  ('aws-c-mqtt', nix_aws_c_mqtt),
+  ('aws-c-s3', nix_aws_c_s3),
+  ('aws-c-sdkutils', nix_aws_c_sdkutils),
+  ('aws-cdk-cli', nix_aws_cdk_cli),
+  ('aws-checksums', nix_aws_checksums),
   ('aws-encryption-sdk-cli', nix_aws_encryption_sdk_cli),
   ('aws-gate', nix_aws_gate),
   ('aws-lc', nix_aws_lc),
@@ -5576,6 +5620,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxcursor', nix_libxcursor),
   ('libxcvt', nix_libxcvt),
   ('libxdamage', nix_libxdamage),
+  ('libxdg-basedir', nix_libxdg_basedir),
   ('libxdmcp', nix_libxdmcp),
   ('libxext', nix_libxext),
   ('libxfixes', nix_libxfixes),
@@ -6002,6 +6047,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtest', nix_qtest),
   ('qtmultimedia', nix_qtmultimedia),
   ('qtquick3d', nix_qtquick3d),
+  ('qtscript', nix_qtscript),
   ('qtscxml', nix_qtscxml),
   ('qtshadertools', nix_qtshadertools),
   ('qtsvg', nix_qtsvg),
@@ -6060,6 +6106,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rust-cbindgen', nix_rust_cbindgen),
   ('rustc', nix_rustc),
   ('rustc-bootstrap', nix_rustc_bootstrap),
+  ('s2n-tls', nix_s2n_tls),
   ('safe', nix_safe),
   ('safe-exceptions', nix_safe_exceptions),
   ('safehouse', nix_safehouse),
@@ -6343,6 +6390,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xavs', nix_xavs),
   ('xavs2', nix_xavs2),
   ('xcb-proto', nix_xcb_proto),
+  ('xcb-util-xrm', nix_xcb_util_xrm),
   ('xcur2png', nix_xcur2png),
   ('xdg', nix_xdg),
   ('xevd', nix_xevd),
