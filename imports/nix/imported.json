@@ -257,6 +257,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Albatross"
   },
+  "CPAN-Meta-Check": {
+    "attr": "dependency:/nix/store/qi4y5bfgzd1fq39m6gjjwj7plwivgx2r-perl5.42.3-CPAN-Meta-Check-0.018.drv",
+    "module": "nix_CPAN_Meta_Check",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_CPAN_Meta_Check"
+  },
+  "Canary-Stability": {
+    "attr": "dependency:/nix/store/g1dn7gjga2whz837c9qii1396p2595m5-perl5.42.3-Canary-Stability-2013.drv",
+    "module": "nix_Canary_Stability",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Canary_Stability"
+  },
+  "Capture-Tiny": {
+    "attr": "dependency:/nix/store/27mjma90cl94y2jy2an7gn2x29910ysk-perl5.42.3-Capture-Tiny-0.48.drv",
+    "module": "nix_Capture_Tiny",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Capture_Tiny"
+  },
+  "JSON-XS": {
+    "attr": "dependency:/nix/store/z0r8pa0w9qzydcclapc73qiw6370br21-perl5.42.3-JSON-XS-4.06.drv",
+    "module": "nix_JSON_XS",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_JSON_XS"
+  },
   "OVMF": {
     "attr": "OVMF",
     "module": "nix_OVMF",
@@ -388,6 +412,24 @@
     "module": "nix_SDL_ttf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SDL_ttf"
+  },
+  "Test-Deep": {
+    "attr": "dependency:/nix/store/ls7ni76dx8rawr6by3rrxbrqjsaqlcyv-perl5.42.3-Test-Deep-1.204.drv",
+    "module": "nix_Test_Deep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Test_Deep"
+  },
+  "Try-Tiny": {
+    "attr": "dependency:/nix/store/fmaii91qawag76vv0f9lbbb7k57bi86l-perl5.42.3-Try-Tiny-0.31.drv",
+    "module": "nix_Try_Tiny",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Try_Tiny"
+  },
+  "Types-Serialiser": {
+    "attr": "dependency:/nix/store/yz70wpah1p81f6pnsm07n0y48cc8l9in-perl5.42.3-Types-Serialiser-1.01.drv",
+    "module": "nix_Types_Serialiser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Types_Serialiser"
   },
   "a-keys-path": {
     "attr": "a-keys-path",
@@ -3647,6 +3689,48 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aws_sam_cli"
   },
+  "aws-sso-util": {
+    "attr": "aws-sso-util",
+    "module": "nix_aws_sso_util",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_sso_util"
+  },
+  "awscli": {
+    "attr": "awscli",
+    "module": "nix_awscli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_awscli"
+  },
+  "awscli2": {
+    "attr": "awscli2",
+    "module": "nix_awscli2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_awscli2"
+  },
+  "awscurl": {
+    "attr": "awscurl",
+    "module": "nix_awscurl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_awscurl"
+  },
+  "awslimitchecker": {
+    "attr": "awslimitchecker",
+    "module": "nix_awslimitchecker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_awslimitchecker"
+  },
+  "awstats": {
+    "attr": "awstats",
+    "module": "nix_awstats",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_awstats"
+  },
+  "common-sense": {
+    "attr": "dependency:/nix/store/4250jgr66d3snmbldmbr96znvizpl43x-perl5.42.3-common-sense-3.75.drv",
+    "module": "nix_common_sense",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_common_sense"
+  },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",
     "module": "nix_dbus",
@@ -3791,6 +3875,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxcb"
   },
+  "libxcrypt": {
+    "attr": "dependency:/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv",
+    "module": "nix_libxcrypt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxcrypt"
+  },
   "libxdmcp": {
     "attr": "dependency:local/libxdmcp-1.1.5",
     "module": "nix_libxdmcp",
@@ -3904,6 +3994,12 @@
     "module": "nix_pcre2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pcre2"
+  },
+  "perl": {
+    "attr": "dependency:/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+    "module": "nix_perl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perl"
   },
   "qrtr": {
     "attr": "dependency:local/qrtr-1.2",

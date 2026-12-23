@@ -1,0 +1,495 @@
+{
+  "attr": "axel",
+  "error": "axel: dependency package name already exists: bash",
+  "metadata": {
+    "attr": "axel",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv"
+        ],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+            "https://cpan.perl.org/src/5.0/perl-5.42.3.tar.gz",
+            "https://mirrors.kernel.org/CPAN/src/5.0/perl-5.42.3.tar.gz",
+            "https://backpan.perl.org/src/5.0/perl-5.42.3.tar.gz",
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "mirror://cpan/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "mirror://cpan/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv": {
+        "attr": "libxcrypt",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv"
+        ],
+        "description": "Extended crypt library for descrypt, md5crypt, bcrypt, and others",
+        "drvPath": "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv",
+        "homepage": "https://github.com/besser82/libxcrypt/",
+        "license": "LGPL-2.1-or-later",
+        "name": "libxcrypt-4.5.2",
+        "outputs": [
+          "out",
+          "man"
+        ],
+        "pname": "libxcrypt",
+        "source": {
+          "name": "libxcrypt-4.5.2.tar.xz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz"
+          ],
+          "rev": "",
+          "sha256": "sha256-cVE6McAaQovM1TZ6Mv2V8RXW2sUPtbYMd51ceUKuwHE=",
+          "submodules": false,
+          "url": "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz",
+          "urls": [
+            "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz"
+          ]
+        },
+        "version": "4.5.2"
+      },
+      "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/72qzgkgsg0jsvxdxb97kw99wmbn8wywq-gettext-1.0.drv": {
+        "attr": "gettext",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        ],
+        "description": "Well integrated set of translation tools and documentation",
+        "drvPath": "/nix/store/72qzgkgsg0jsvxdxb97kw99wmbn8wywq-gettext-1.0.drv",
+        "homepage": "https://www.gnu.org/software/gettext/",
+        "license": "GPL-2.0-or-later",
+        "name": "gettext-1.0",
+        "outputs": [
+          "out",
+          "man",
+          "doc",
+          "info"
+        ],
+        "pname": "gettext",
+        "source": {
+          "name": "gettext-1.0.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/gettext/gettext-1.0.tar.gz",
+            "https://ftp.nluug.nl/pub/gnu/gettext/gettext-1.0.tar.gz",
+            "https://mirrors.kernel.org/gnu/gettext/gettext-1.0.tar.gz",
+            "https://mirror.ibcp.fr/pub/gnu/gettext/gettext-1.0.tar.gz",
+            "https://mirror.dogado.de/gnu/gettext/gettext-1.0.tar.gz",
+            "https://mirror.tochlab.net/pub/gnu/gettext/gettext-1.0.tar.gz",
+            "https://ftp.gnu.org/pub/gnu/gettext/gettext-1.0.tar.gz",
+            "https://ftpmirror.gnu.org/gettext/gettext-1.0.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-hdmbecmBpASHTALgNCF2z3XHaY4rUf5BAxz2Um2XTxo=",
+          "submodules": false,
+          "url": "mirror://gnu/gettext/gettext-1.0.tar.gz",
+          "urls": [
+            "mirror://gnu/gettext/gettext-1.0.tar.gz"
+          ]
+        },
+        "version": "1.0"
+      },
+      "/nix/store/7i1y9xgmd28xxmq9627absrl8vblbpaq-txt2man-1.7.1.drv": {
+        "attr": "txt2man",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        ],
+        "description": "Convert flat ASCII text to man page format",
+        "drvPath": "/nix/store/7i1y9xgmd28xxmq9627absrl8vblbpaq-txt2man-1.7.1.drv",
+        "homepage": "http://mvertes.free.fr/",
+        "license": "GPL-2.0-or-later",
+        "name": "txt2man-1.7.1",
+        "outputs": [
+          "out"
+        ],
+        "pname": "txt2man",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://github.com/mvertes/txt2man/archive/txt2man-1.7.1.tar.gz",
+            "https://github.com/mvertes/txt2man/archive/txt2man-1.7.1.tar.gz"
+          ],
+          "rev": "txt2man-1.7.1",
+          "sha256": "sha256-Aqi5PNNaaM/tr9A/7vKeafYKYIs/kHbwHzE7+R/9r9s=",
+          "submodules": false,
+          "url": "https://github.com/mvertes/txt2man/archive/txt2man-1.7.1.tar.gz",
+          "urls": [
+            "https://github.com/mvertes/txt2man/archive/txt2man-1.7.1.tar.gz"
+          ]
+        },
+        "version": "1.7.1"
+      },
+      "/nix/store/86g1ms6bqdj1wzbn1sxym5rnxz1xzaql-axel-2.17.14.drv": {
+        "attr": "axel",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/72qzgkgsg0jsvxdxb97kw99wmbn8wywq-gettext-1.0.drv",
+          "/nix/store/7i1y9xgmd28xxmq9627absrl8vblbpaq-txt2man-1.7.1.drv",
+          "/nix/store/q4r949prrbaq6y972jssw4fygrxlhiwk-autoconf-archive-2024.10.16.drv",
+          "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv"
+        ],
+        "description": "Console downloading program with some features for parallel connections for faster downloading",
+        "drvPath": "/nix/store/86g1ms6bqdj1wzbn1sxym5rnxz1xzaql-axel-2.17.14.drv",
+        "homepage": "https://github.com/axel-download-accelerator/axel",
+        "license": "GPL-2.0-or-later",
+        "name": "axel-2.17.14",
+        "outputs": [
+          "out"
+        ],
+        "pname": "axel",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://github.com/axel-download-accelerator/axel/archive/refs/tags/v2.17.14.tar.gz",
+            "https://github.com/axel-download-accelerator/axel/archive/refs/tags/v2.17.14.tar.gz"
+          ],
+          "rev": "refs/tags/v2.17.14",
+          "sha256": "sha256-5GUna5k8GhAx1Xe8n9IvXT7IO6gksxCLh+sMANlxTBM=",
+          "submodules": false,
+          "url": "https://github.com/axel-download-accelerator/axel/archive/refs/tags/v2.17.14.tar.gz",
+          "urls": [
+            "https://github.com/axel-download-accelerator/axel/archive/refs/tags/v2.17.14.tar.gz"
+          ]
+        },
+        "version": "2.17.14"
+      },
+      "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv": {
+        "attr": "bash",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv"
+        ],
+        "description": "GNU Bourne-Again Shell, the de facto standard shell on Linux",
+        "drvPath": "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv",
+        "homepage": "https://www.gnu.org/software/bash/",
+        "license": "GPL-3.0-or-later",
+        "name": "bash-5.3p20",
+        "outputs": [
+          "out",
+          "dev",
+          "man",
+          "doc",
+          "info",
+          "debug"
+        ],
+        "pname": "bash",
+        "source": {
+          "name": "bash-5.3.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-DVzYaWX4aaJs9k9Lcb57lvkKO6iz104n6OnZ1VUPMbo=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz",
+          "urls": [
+            "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz"
+          ]
+        },
+        "version": "5.3p20"
+      },
+      "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv": {
+        "attr": "bison",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/jv5vr5nvarid0s8d65xs12p1srxvqxvc-perl-5.42.3.drv",
+          "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv"
+        ],
+        "description": "Yacc-compatible parser generator",
+        "drvPath": "/nix/store/nwlaf5szlfg4r3pcmhwfzabkj8m466pq-bison-3.8.2.drv",
+        "homepage": "https://www.gnu.org/software/bison/",
+        "license": "GPL-3.0-or-later",
+        "name": "bison-3.8.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "bison",
+        "source": {
+          "name": "bison-3.8.2.tar.gz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-BsnhO99+sk1M62tZIFpPZ8LH5yExGWREMP6C+9FKCrs=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz",
+          "urls": [
+            "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.gz"
+          ]
+        },
+        "version": "3.8.2"
+      },
+      "/nix/store/q4r949prrbaq6y972jssw4fygrxlhiwk-autoconf-archive-2024.10.16.drv": {
+        "attr": "autoconf-archive",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/z22ych5mmw7w3dmyag0sc10xpd848a72-xz-5.8.4.drv"
+        ],
+        "description": "Archive of autoconf m4 macros",
+        "drvPath": "/nix/store/q4r949prrbaq6y972jssw4fygrxlhiwk-autoconf-archive-2024.10.16.drv",
+        "homepage": "https://www.gnu.org/software/autoconf-archive/",
+        "license": "GPL-3.0",
+        "name": "autoconf-archive-2024.10.16",
+        "outputs": [
+          "out"
+        ],
+        "pname": "autoconf-archive",
+        "source": {
+          "name": "autoconf-archive-2024.10.16.tar.xz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+            "https://ftp.nluug.nl/pub/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+            "https://mirrors.kernel.org/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+            "https://mirror.ibcp.fr/pub/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+            "https://mirror.dogado.de/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+            "https://mirror.tochlab.net/pub/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+            "https://ftp.gnu.org/pub/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+            "https://ftpmirror.gnu.org/autoconf-archive/autoconf-archive-2024.10.16.tar.xz"
+          ],
+          "rev": "",
+          "sha256": "sha256-e81dABkW86UO10NvT3AOPSsbrePtgDIZxZLWJQKlc2M=",
+          "submodules": false,
+          "url": "mirror://gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz",
+          "urls": [
+            "mirror://gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz"
+          ]
+        },
+        "version": "2024.10.16"
+      },
+      "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv": {
+        "attr": "openssl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv"
+        ],
+        "description": "Cryptographic library that implements the SSL and TLS protocols",
+        "drvPath": "/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv",
+        "homepage": "https://www.openssl.org/",
+        "license": "Apache-2.0",
+        "name": "openssl-3.5.9",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "man",
+          "doc",
+          "debug"
+        ],
+        "pname": "openssl",
+        "source": {
+          "name": "openssl-3.5.9.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz",
+            "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz"
+          ],
+          "rev": "",
+          "sha256": "sha256-YD9WAuLu8A13+9Qp003NWCK7MBdXobyc2yTGcPHrhZo=",
+          "submodules": false,
+          "url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz",
+          "urls": [
+            "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz"
+          ]
+        },
+        "version": "3.5.9"
+      },
+      "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv": {
+        "attr": "gnum4",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "GNU M4, a macro processor",
+        "drvPath": "/nix/store/rz9w66i76nsgg20wb7qv8vbipw5zjrv3-gnum4-1.4.21.drv",
+        "homepage": "https://www.gnu.org/software/m4/",
+        "license": "GPL-3.0-or-later",
+        "name": "gnum4-1.4.21",
+        "outputs": [
+          "out"
+        ],
+        "pname": "gnum4",
+        "source": {
+          "name": "m4-1.4.21.tar.bz2",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2"
+          ],
+          "rev": "",
+          "sha256": "sha256-3Eh+EdLwyeAVVbsa8mvk6umD7I8HJnRlBbQycYbrIfw=",
+          "submodules": false,
+          "url": "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2",
+          "urls": [
+            "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.bz2"
+          ]
+        },
+        "version": "1.4.21"
+      },
+      "/nix/store/z22ych5mmw7w3dmyag0sc10xpd848a72-xz-5.8.4.drv": {
+        "attr": "xz",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "General-purpose data compression software, successor of LZMA",
+        "drvPath": "/nix/store/z22ych5mmw7w3dmyag0sc10xpd848a72-xz-5.8.4.drv",
+        "homepage": "https://tukaani.org/xz/",
+        "license": "GPL-2.0-or-later OR LGPL-2.1-or-later",
+        "name": "xz-5.8.4",
+        "outputs": [
+          "bin",
+          "dev",
+          "out",
+          "man",
+          "doc"
+        ],
+        "pname": "xz",
+        "source": {
+          "name": "xz-5.8.4.tar.xz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.xz"
+          ],
+          "rev": "",
+          "sha256": "sha256-TOJAOP1CIeDRO8Gi3npNtW6QuSs791Mh9sFL5z9l3ks=",
+          "submodules": false,
+          "url": "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.xz",
+          "urls": [
+            "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.xz"
+          ]
+        },
+        "version": "5.8.4"
+      }
+    },
+    "description": "Console downloading program with some features for parallel connections for faster downloading",
+    "drvPath": "/nix/store/86g1ms6bqdj1wzbn1sxym5rnxz1xzaql-axel-2.17.14.drv",
+    "homepage": "https://github.com/axel-download-accelerator/axel",
+    "license": "GPL-2.0-or-later",
+    "name": "axel-2.17.14",
+    "outputs": [
+      "out"
+    ],
+    "pname": "axel",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "resolvedUrls": [
+        "https://github.com/axel-download-accelerator/axel/archive/refs/tags/v2.17.14.tar.gz",
+        "https://github.com/axel-download-accelerator/axel/archive/refs/tags/v2.17.14.tar.gz"
+      ],
+      "rev": "refs/tags/v2.17.14",
+      "sha256": "sha256-5GUna5k8GhAx1Xe8n9IvXT7IO6gksxCLh+sMANlxTBM=",
+      "submodules": false,
+      "url": "https://github.com/axel-download-accelerator/axel/archive/refs/tags/v2.17.14.tar.gz",
+      "urls": [
+        "https://github.com/axel-download-accelerator/axel/archive/refs/tags/v2.17.14.tar.gz"
+      ]
+    },
+    "version": "2.17.14"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

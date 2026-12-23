@@ -47,6 +47,10 @@ from sods_packages.imported.nix_pkg_9ptls import nix_pkg_9ptls
 from sods_packages.imported.nix_pkg_9router import nix_pkg_9router
 from sods_packages.imported.nix_ANTs import nix_ANTs
 from sods_packages.imported.nix_Albatross import nix_Albatross
+from sods_packages.imported.nix_CPAN_Meta_Check import nix_CPAN_Meta_Check
+from sods_packages.imported.nix_Canary_Stability import nix_Canary_Stability
+from sods_packages.imported.nix_Capture_Tiny import nix_Capture_Tiny
+from sods_packages.imported.nix_JSON_XS import nix_JSON_XS
 from sods_packages.imported.nix_OVMF import nix_OVMF
 from sods_packages.imported.nix_OVMF_amdsev import nix_OVMF_amdsev
 from sods_packages.imported.nix_OVMF_cloud_hypervisor import nix_OVMF_cloud_hypervisor
@@ -69,6 +73,9 @@ from sods_packages.imported.nix_SDL_net import nix_SDL_net
 from sods_packages.imported.nix_SDL_sixel import nix_SDL_sixel
 from sods_packages.imported.nix_SDL_sound import nix_SDL_sound
 from sods_packages.imported.nix_SDL_ttf import nix_SDL_ttf
+from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Types_Serialiser import nix_Types_Serialiser
 from sods_packages.imported.nix_a_keys_path import nix_a_keys_path
 from sods_packages.imported.nix_a4 import nix_a4
 from sods_packages.imported.nix_a52dec import nix_a52dec
@@ -612,6 +619,13 @@ from sods_packages.imported.nix_aws_encryption_sdk_cli import nix_aws_encryption
 from sods_packages.imported.nix_aws_gate import nix_aws_gate
 from sods_packages.imported.nix_aws_mfa import nix_aws_mfa
 from sods_packages.imported.nix_aws_sam_cli import nix_aws_sam_cli
+from sods_packages.imported.nix_aws_sso_util import nix_aws_sso_util
+from sods_packages.imported.nix_awscli import nix_awscli
+from sods_packages.imported.nix_awscli2 import nix_awscli2
+from sods_packages.imported.nix_awscurl import nix_awscurl
+from sods_packages.imported.nix_awslimitchecker import nix_awslimitchecker
+from sods_packages.imported.nix_awstats import nix_awstats
+from sods_packages.imported.nix_common_sense import nix_common_sense
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -636,6 +650,7 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
 from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libxml2 import nix_libxml2
@@ -655,6 +670,7 @@ from sods_packages.imported.nix_openal_soft import nix_openal_soft
 from sods_packages.imported.nix_opentracker import nix_opentracker
 from sods_packages.imported.nix_pathways_into_darkness import nix_pathways_into_darkness
 from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_qrtr import nix_qrtr
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
 from sods_packages.imported.nix_rubicon_x import nix_rubicon_x
@@ -714,6 +730,10 @@ PACKAGES: Map[str, Package] = Map([
   ('9router', nix_pkg_9router),
   ('ANTs', nix_ANTs),
   ('Albatross', nix_Albatross),
+  ('CPAN-Meta-Check', nix_CPAN_Meta_Check),
+  ('Canary-Stability', nix_Canary_Stability),
+  ('Capture-Tiny', nix_Capture_Tiny),
+  ('JSON-XS', nix_JSON_XS),
   ('OVMF', nix_OVMF),
   ('OVMF-amdsev', nix_OVMF_amdsev),
   ('OVMF-cloud-hypervisor', nix_OVMF_cloud_hypervisor),
@@ -736,6 +756,9 @@ PACKAGES: Map[str, Package] = Map([
   ('SDL_sixel', nix_SDL_sixel),
   ('SDL_sound', nix_SDL_sound),
   ('SDL_ttf', nix_SDL_ttf),
+  ('Test-Deep', nix_Test_Deep),
+  ('Try-Tiny', nix_Try_Tiny),
+  ('Types-Serialiser', nix_Types_Serialiser),
   ('a-keys-path', nix_a_keys_path),
   ('a4', nix_a4),
   ('a52dec', nix_a52dec),
@@ -1279,6 +1302,13 @@ PACKAGES: Map[str, Package] = Map([
   ('aws-gate', nix_aws_gate),
   ('aws-mfa', nix_aws_mfa),
   ('aws-sam-cli', nix_aws_sam_cli),
+  ('aws-sso-util', nix_aws_sso_util),
+  ('awscli', nix_awscli),
+  ('awscli2', nix_awscli2),
+  ('awscurl', nix_awscurl),
+  ('awslimitchecker', nix_awslimitchecker),
+  ('awstats', nix_awstats),
+  ('common-sense', nix_common_sense),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
@@ -1303,6 +1333,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxau', nix_libxau),
   ('libxaw3d', nix_libxaw3d),
   ('libxcb', nix_libxcb),
+  ('libxcrypt', nix_libxcrypt),
   ('libxdmcp', nix_libxdmcp),
   ('libxext', nix_libxext),
   ('libxml2', nix_libxml2),
@@ -1322,6 +1353,7 @@ PACKAGES: Map[str, Package] = Map([
   ('opentracker', nix_opentracker),
   ('pathways-into-darkness', nix_pathways_into_darkness),
   ('pcre2', nix_pcre2),
+  ('perl', nix_perl),
   ('qrtr', nix_qrtr),
   ('quadprogpp', nix_quadprogpp),
   ('rubicon-x', nix_rubicon_x),
