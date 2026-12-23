@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "a2jmidid",
   "error": "a2jmidid: unsupported build system: meson",
+  "last_triage_error": "a2jmidid converted to meson and its Nix dependency graph was imported, but the dependency toolchain build (perl/openssl/python3/gettext chain) exceeded the triage budget before a2jmidid itself could be built and verified.",
   "metadata": {
     "attr": "a2jmidid",
     "buildSystem": "meson",
