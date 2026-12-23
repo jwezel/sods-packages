@@ -73,6 +73,7 @@ from sods_packages.imported.nix_SDL_mixer import nix_SDL_mixer
 from sods_packages.imported.nix_SDL_net import nix_SDL_net
 from sods_packages.imported.nix_SDL_sixel import nix_SDL_sixel
 from sods_packages.imported.nix_SDL_sound import nix_SDL_sound
+from sods_packages.imported.nix_SDL_stretch import nix_SDL_stretch
 from sods_packages.imported.nix_SDL_ttf import nix_SDL_ttf
 from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
 from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
@@ -783,6 +784,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SDL_net', nix_SDL_net),
   ('SDL_sixel', nix_SDL_sixel),
   ('SDL_sound', nix_SDL_sound),
+  ('SDL_stretch', nix_SDL_stretch),
   ('SDL_ttf', nix_SDL_ttf),
   ('Test-Deep', nix_Test_Deep),
   ('Try-Tiny', nix_Try_Tiny),
