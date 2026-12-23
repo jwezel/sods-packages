@@ -1,0 +1,122 @@
+{
+  "attr": "ats2",
+  "error": "package name already imported from dependency:/nix/store/w6g1i5440jx0yja33yhr5a4yjir8lp7b-ats2-0.4.2.drv: ats2",
+  "metadata": {
+    "attr": "ats2",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv": {
+        "attr": "gnum4",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "GNU M4, a macro processor",
+        "drvPath": "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv",
+        "homepage": "https://www.gnu.org/software/m4/",
+        "license": "GPL-3.0-or-later",
+        "name": "gnum4-1.4.21",
+        "outputs": [
+          "out"
+        ],
+        "pname": "gnum4",
+        "source": {
+          "name": "m4-1.4.21.tar.bz2",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-3Eh+EdLwyeAVVbsa8mvk6umD7I8HJnRlBbQycYbrIfw=",
+          "submodules": false,
+          "url": "mirror://gnu/m4/m4-1.4.21.tar.bz2",
+          "urls": [
+            "mirror://gnu/m4/m4-1.4.21.tar.bz2"
+          ]
+        },
+        "version": "1.4.21"
+      },
+      "/nix/store/dx7lbxi2hvvc3z2cgd9g3w537r2x4jfg-gmp-with-cxx-6.3.0.drv": {
+        "attr": "gmp-with-cxx",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv"
+        ],
+        "description": "GNU multiple precision arithmetic library",
+        "drvPath": "/nix/store/dx7lbxi2hvvc3z2cgd9g3w537r2x4jfg-gmp-with-cxx-6.3.0.drv",
+        "homepage": "https://gmplib.org/",
+        "license": "",
+        "name": "gmp-with-cxx-6.3.0",
+        "outputs": [
+          "out",
+          "dev",
+          "info"
+        ],
+        "pname": "gmp-with-cxx",
+        "source": {
+          "name": "gmp-6.3.0.tar.bz2",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-rCghGnz7YJuuLiyNYFjWbI/pZDT3QM9v4uR7AA0cIMs=",
+          "submodules": false,
+          "url": "",
+          "urls": [
+            "mirror://gnu/gmp/gmp-6.3.0.tar.bz2",
+            "ftp://ftp.gmplib.org/pub/gmp-6.3.0/gmp-6.3.0.tar.bz2"
+          ]
+        },
+        "version": "6.3.0"
+      },
+      "/nix/store/w6g1i5440jx0yja33yhr5a4yjir8lp7b-ats2-0.4.2.drv": {
+        "attr": "ats2",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/dx7lbxi2hvvc3z2cgd9g3w537r2x4jfg-gmp-with-cxx-6.3.0.drv"
+        ],
+        "description": "Functional programming language with dependent types",
+        "drvPath": "/nix/store/w6g1i5440jx0yja33yhr5a4yjir8lp7b-ats2-0.4.2.drv",
+        "homepage": "http://www.ats-lang.org",
+        "license": "GPL-3.0-or-later",
+        "name": "ats2-0.4.2",
+        "outputs": [
+          "out"
+        ],
+        "pname": "ats2",
+        "source": {
+          "name": "ATS2-Postiats-gmp-0.4.2.tgz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-UWgDjFojPBYgykrCrJyYvVWY+Gc5d4aRGjTWjc528AM=",
+          "submodules": false,
+          "url": "mirror://sourceforge/ats2-lang/ATS2-Postiats-gmp-0.4.2.tgz",
+          "urls": [
+            "mirror://sourceforge/ats2-lang/ATS2-Postiats-gmp-0.4.2.tgz"
+          ]
+        },
+        "version": "0.4.2"
+      }
+    },
+    "description": "Functional programming language with dependent types",
+    "drvPath": "/nix/store/w6g1i5440jx0yja33yhr5a4yjir8lp7b-ats2-0.4.2.drv",
+    "homepage": "http://www.ats-lang.org",
+    "license": "GPL-3.0-or-later",
+    "name": "ats2-0.4.2",
+    "outputs": [
+      "out"
+    ],
+    "pname": "ats2",
+    "source": {
+      "name": "ATS2-Postiats-gmp-0.4.2.tgz",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "sha256-UWgDjFojPBYgykrCrJyYvVWY+Gc5d4aRGjTWjc528AM=",
+      "submodules": false,
+      "url": "mirror://sourceforge/ats2-lang/ATS2-Postiats-gmp-0.4.2.tgz",
+      "urls": [
+        "mirror://sourceforge/ats2-lang/ATS2-Postiats-gmp-0.4.2.tgz"
+      ]
+    },
+    "version": "0.4.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

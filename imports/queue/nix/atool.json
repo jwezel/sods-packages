@@ -1,0 +1,153 @@
+{
+  "attr": "atool",
+  "error": "atool: duplicate dependency package name: perl",
+  "metadata": {
+    "attr": "atool",
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv"
+        ],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "mirror://cpan/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "mirror://cpan/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv": {
+        "attr": "libxcrypt",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv"
+        ],
+        "description": "Extended crypt library for descrypt, md5crypt, bcrypt, and others",
+        "drvPath": "/nix/store/37ncfpx1zwd3dv78zan8pjryn8inci8i-libxcrypt-4.5.2.drv",
+        "homepage": "https://github.com/besser82/libxcrypt/",
+        "license": "LGPL-2.1-or-later",
+        "name": "libxcrypt-4.5.2",
+        "outputs": [
+          "out",
+          "man"
+        ],
+        "pname": "libxcrypt",
+        "source": {
+          "name": "libxcrypt-4.5.2.tar.xz",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-cVE6McAaQovM1TZ6Mv2V8RXW2sUPtbYMd51ceUKuwHE=",
+          "submodules": false,
+          "url": "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz",
+          "urls": [
+            "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz"
+          ]
+        },
+        "version": "4.5.2"
+      },
+      "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv": {
+        "attr": "perl",
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Standard implementation of the Perl 5 programming language",
+        "drvPath": "/nix/store/5d2wqnc65cnz8hfrip2x8kmplcbcf3yr-perl-5.42.3.drv",
+        "homepage": "https://www.perl.org/",
+        "license": "Artistic-1.0",
+        "name": "perl-5.42.3",
+        "outputs": [
+          "out",
+          "man",
+          "devdoc"
+        ],
+        "pname": "perl",
+        "source": {
+          "name": "perl-5.42.3.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "sha256-ETd0CYWDe1zfFfDPq5Miedy0NS+RL+1vwUTotPCCNic=",
+          "submodules": false,
+          "url": "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz",
+          "urls": [
+            "https://cpan.metacpan.org/src/5.0/perl-5.42.3.tar.gz"
+          ]
+        },
+        "version": "5.42.3"
+      },
+      "/nix/store/bvv6llp3502bbzmsqrll2qa3iz358hly-atool-0.39.0.drv": {
+        "attr": "atool",
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv"
+        ],
+        "description": "Archive command line helper",
+        "drvPath": "/nix/store/bvv6llp3502bbzmsqrll2qa3iz358hly-atool-0.39.0.drv",
+        "homepage": "https://www.nongnu.org/atool",
+        "license": "GPL-3.0",
+        "name": "atool-0.39.0",
+        "outputs": [
+          "out"
+        ],
+        "pname": "atool",
+        "source": {
+          "name": "atool-0.39.0.tar.gz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "rev": "",
+          "sha256": "aaf60095884abb872e25f8e919a8a63d0dabaeca46faeba87d12812d6efc703b",
+          "submodules": false,
+          "url": "mirror://savannah/atool/atool-0.39.0.tar.gz",
+          "urls": [
+            "mirror://savannah/atool/atool-0.39.0.tar.gz"
+          ]
+        },
+        "version": "0.39.0"
+      }
+    },
+    "description": "Archive command line helper",
+    "drvPath": "/nix/store/bvv6llp3502bbzmsqrll2qa3iz358hly-atool-0.39.0.drv",
+    "homepage": "https://www.nongnu.org/atool",
+    "license": "GPL-3.0",
+    "name": "atool-0.39.0",
+    "outputs": [
+      "out"
+    ],
+    "pname": "atool",
+    "source": {
+      "name": "atool-0.39.0.tar.gz",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "rev": "",
+      "sha256": "aaf60095884abb872e25f8e919a8a63d0dabaeca46faeba87d12812d6efc703b",
+      "submodules": false,
+      "url": "mirror://savannah/atool/atool-0.39.0.tar.gz",
+      "urls": [
+        "mirror://savannah/atool/atool-0.39.0.tar.gz"
+      ]
+    },
+    "version": "0.39.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

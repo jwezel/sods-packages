@@ -480,6 +480,7 @@ from sods_packages.imported.nix_apparmor_profiles import nix_apparmor_profiles
 from sods_packages.imported.nix_apparmor_utils import nix_apparmor_utils
 from sods_packages.imported.nix_appcleaner import nix_appcleaner
 from sods_packages.imported.nix_appcsxcad import nix_appcsxcad
+from sods_packages.imported.nix_appfire_cli import nix_appfire_cli
 from sods_packages.imported.nix_appgate_sdp import nix_appgate_sdp
 from sods_packages.imported.nix_appimageupdate import nix_appimageupdate
 from sods_packages.imported.nix_appindicator_sharp import nix_appindicator_sharp
@@ -548,12 +549,19 @@ from sods_packages.imported.nix_atkinson_hyperlegible import nix_atkinson_hyperl
 from sods_packages.imported.nix_atkinson_hyperlegible_mono import nix_atkinson_hyperlegible_mono
 from sods_packages.imported.nix_atkinson_hyperlegible_next import nix_atkinson_hyperlegible_next
 from sods_packages.imported.nix_atkinson_monolegible import nix_atkinson_monolegible
+from sods_packages.imported.nix_atlauncher import nix_atlauncher
+from sods_packages.imported.nix_atomic_operator import nix_atomic_operator
+from sods_packages.imported.nix_ats_acc import nix_ats_acc
+from sods_packages.imported.nix_ats2 import nix_ats2
+from sods_packages.imported.nix_attempto_clex import nix_attempto_clex
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
 from sods_packages.imported.nix_fabric import nix_fabric
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
 from sods_packages.imported.nix_ipscan import nix_ipscan
 from sods_packages.imported.nix_kanata_config_aekeynox import nix_kanata_config_aekeynox
@@ -1080,6 +1088,7 @@ PACKAGES: Map[str, Package] = Map([
   ('apparmor-utils', nix_apparmor_utils),
   ('appcleaner', nix_appcleaner),
   ('appcsxcad', nix_appcsxcad),
+  ('appfire-cli', nix_appfire_cli),
   ('appgate-sdp', nix_appgate_sdp),
   ('appimageupdate', nix_appimageupdate),
   ('appindicator-sharp', nix_appindicator_sharp),
@@ -1148,12 +1157,19 @@ PACKAGES: Map[str, Package] = Map([
   ('atkinson-hyperlegible-mono', nix_atkinson_hyperlegible_mono),
   ('atkinson-hyperlegible-next', nix_atkinson_hyperlegible_next),
   ('atkinson-monolegible', nix_atkinson_monolegible),
+  ('atlauncher', nix_atlauncher),
+  ('atomic-operator', nix_atomic_operator),
+  ('ats-acc', nix_ats_acc),
+  ('ats2', nix_ats2),
+  ('attempto-clex', nix_attempto_clex),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
   ('fabric', nix_fabric),
   ('freetype', nix_freetype),
   ('glib', nix_glib),
+  ('gmp-with-cxx', nix_gmp_with_cxx),
+  ('gnum4', nix_gnum4),
   ('gtk-theme-framework', nix_gtk_theme_framework),
   ('ipscan', nix_ipscan),
   ('kanata-config-aekeynox', nix_kanata_config_aekeynox),

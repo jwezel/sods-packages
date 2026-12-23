@@ -2849,6 +2849,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_appcsxcad"
   },
+  "appfire-cli": {
+    "attr": "atlassian-cli",
+    "module": "nix_appfire_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_appfire_cli"
+  },
   "appgate-sdp": {
     "attr": "appgate-sdp",
     "module": "nix_appgate_sdp",
@@ -3257,6 +3263,36 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_atkinson_monolegible"
   },
+  "atlauncher": {
+    "attr": "atlauncher",
+    "module": "nix_atlauncher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atlauncher"
+  },
+  "atomic-operator": {
+    "attr": "atomic-operator",
+    "module": "nix_atomic_operator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atomic_operator"
+  },
+  "ats-acc": {
+    "attr": "ats-acc",
+    "module": "nix_ats_acc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ats_acc"
+  },
+  "ats2": {
+    "attr": "dependency:/nix/store/w6g1i5440jx0yja33yhr5a4yjir8lp7b-ats2-0.4.2.drv",
+    "module": "nix_ats2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ats2"
+  },
+  "attempto-clex": {
+    "attr": "attemptoClex",
+    "module": "nix_attempto_clex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_attempto_clex"
+  },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",
     "module": "nix_dbus",
@@ -3292,6 +3328,18 @@
     "module": "nix_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glib"
+  },
+  "gmp-with-cxx": {
+    "attr": "dependency:/nix/store/dx7lbxi2hvvc3z2cgd9g3w537r2x4jfg-gmp-with-cxx-6.3.0.drv",
+    "module": "nix_gmp_with_cxx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gmp_with_cxx"
+  },
+  "gnum4": {
+    "attr": "dependency:/nix/store/37cq38mm6iz5rl3lksp6mzkfvvqflw4l-gnum4-1.4.21.drv",
+    "module": "nix_gnum4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnum4"
   },
   "gtk-theme-framework": {
     "attr": "amarena-theme",
