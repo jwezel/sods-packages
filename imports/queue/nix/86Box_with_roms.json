@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "_86Box-with-roms",
   "error": "package name already imported from _86Box: 86box",
+  "last_triage_error": "hermes failed (exit 124) or build validation failed",
   "metadata": {
     "attr": "86box",
     "buildSystem": "cmake",
