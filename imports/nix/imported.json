@@ -13425,6 +13425,19 @@
     "variable": "nix_boops"
   },
   "boost": {
+    "aliases": [
+      "boost178",
+      "boost179",
+      "boost181",
+      "boost183",
+      "boost186",
+      "boost187",
+      "boost188",
+      "boost190",
+      "boost191",
+      "boost192",
+      "boost193"
+    ],
     "attr": "boost",
     "module": "nix_boost",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -13435,6 +13448,90 @@
     "module": "nix_boost_build",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_boost_build"
+  },
+  "boost-sml": {
+    "attr": "boost-sml",
+    "module": "nix_boost_sml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_boost_sml"
+  },
+  "booster": {
+    "attr": "booster",
+    "module": "nix_booster",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_booster"
+  },
+  "boot": {
+    "attr": "boot",
+    "module": "nix_boot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_boot"
+  },
+  "bootc": {
+    "attr": "bootc",
+    "module": "nix_bootc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bootc"
+  },
+  "bootdev-cli": {
+    "attr": "bootdev-cli",
+    "module": "nix_bootdev_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bootdev_cli"
+  },
+  "bootil": {
+    "attr": "bootil",
+    "module": "nix_bootil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bootil"
+  },
+  "bootiso": {
+    "attr": "bootiso",
+    "module": "nix_bootiso",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bootiso"
+  },
+  "bootloadhid": {
+    "attr": "bootloadhid",
+    "module": "nix_bootloadhid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bootloadhid"
+  },
+  "bootmac": {
+    "attr": "bootmac",
+    "module": "nix_bootmac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bootmac"
+  },
+  "bootspec": {
+    "attr": "bootspec",
+    "module": "nix_bootspec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bootspec"
+  },
+  "bootspec-lix": {
+    "attr": "bootspec-lix",
+    "module": "nix_bootspec_lix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bootspec_lix"
+  },
+  "bootstrap-studio": {
+    "attr": "bootstrap-studio",
+    "module": "nix_bootstrap_studio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bootstrap_studio"
+  },
+  "bootterm": {
+    "attr": "bootterm",
+    "module": "nix_bootterm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bootterm"
+  },
+  "bootvine": {
+    "attr": "bootvine",
+    "module": "nix_bootvine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bootvine"
   },
   "botan": {
     "attr": "dependency:/nix/store/smbaf7pam6ca7a25v6pf3a3bqrhh335x-botan-3.14.1.drv",
@@ -21190,6 +21287,12 @@
     "module": "nix_ppxlib_jane",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ppxlib_jane"
+  },
+  "premake": {
+    "attr": "dependency:/nix/store/2ihmm7i6c6xanbf4a8v6w646wp2nb5k0-premake-4.3.drv",
+    "module": "nix_premake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_premake"
   },
   "pretend": {
     "attr": "dependency:/nix/store/6rpxz8xx2vq572ypb2dgn33k4b809qmq-python3.14-pretend-1.0.9.drv",

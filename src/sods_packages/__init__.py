@@ -2212,6 +2212,20 @@ from sods_packages.imported.nix_boomerang import nix_boomerang
 from sods_packages.imported.nix_boops import nix_boops
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_boost_build import nix_boost_build
+from sods_packages.imported.nix_boost_sml import nix_boost_sml
+from sods_packages.imported.nix_booster import nix_booster
+from sods_packages.imported.nix_boot import nix_boot
+from sods_packages.imported.nix_bootc import nix_bootc
+from sods_packages.imported.nix_bootdev_cli import nix_bootdev_cli
+from sods_packages.imported.nix_bootil import nix_bootil
+from sods_packages.imported.nix_bootiso import nix_bootiso
+from sods_packages.imported.nix_bootloadhid import nix_bootloadhid
+from sods_packages.imported.nix_bootmac import nix_bootmac
+from sods_packages.imported.nix_bootspec import nix_bootspec
+from sods_packages.imported.nix_bootspec_lix import nix_bootspec_lix
+from sods_packages.imported.nix_bootstrap_studio import nix_bootstrap_studio
+from sods_packages.imported.nix_bootterm import nix_bootterm
+from sods_packages.imported.nix_bootvine import nix_bootvine
 from sods_packages.imported.nix_botan import nix_botan
 from sods_packages.imported.nix_boto3 import nix_boto3
 from sods_packages.imported.nix_botocore import nix_botocore
@@ -3503,6 +3517,7 @@ from sods_packages.imported.nix_ppx_optcomp import nix_ppx_optcomp
 from sods_packages.imported.nix_ppx_sexp_conv import nix_ppx_sexp_conv
 from sods_packages.imported.nix_ppxlib import nix_ppxlib
 from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_premake import nix_premake
 from sods_packages.imported.nix_pretend import nix_pretend
 from sods_packages.imported.nix_pretty_hex import nix_pretty_hex
 from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
@@ -6357,6 +6372,20 @@ PACKAGES: Map[str, Package] = Map([
   ('boops', nix_boops),
   ('boost', nix_boost),
   ('boost-build', nix_boost_build),
+  ('boost-sml', nix_boost_sml),
+  ('booster', nix_booster),
+  ('boot', nix_boot),
+  ('bootc', nix_bootc),
+  ('bootdev-cli', nix_bootdev_cli),
+  ('bootil', nix_bootil),
+  ('bootiso', nix_bootiso),
+  ('bootloadhid', nix_bootloadhid),
+  ('bootmac', nix_bootmac),
+  ('bootspec', nix_bootspec),
+  ('bootspec-lix', nix_bootspec_lix),
+  ('bootstrap-studio', nix_bootstrap_studio),
+  ('bootterm', nix_bootterm),
+  ('bootvine', nix_bootvine),
   ('botan', nix_botan),
   ('boto3', nix_boto3),
   ('botocore', nix_botocore),
@@ -7648,6 +7677,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ppx_sexp_conv', nix_ppx_sexp_conv),
   ('ppxlib', nix_ppxlib),
   ('ppxlib_jane', nix_ppxlib_jane),
+  ('premake', nix_premake),
   ('pretend', nix_pretend),
   ('pretty-hex', nix_pretty_hex),
   ('prettyprinter', nix_prettyprinter),
