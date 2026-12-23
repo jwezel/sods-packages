@@ -4,6 +4,15 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_openjdk import nix_openjdk
+from sods_packages.imported.nix_libusb_compat import nix_libusb_compat
+from sods.pkgs import readline
+from sods_packages.imported.nix_ncurses_abi5_compat import nix_ncurses_abi5_compat
+from sods.pkgs import zlib
+from sods_packages.imported.nix_ant import nix_ant
+from sods_packages.imported.nix_libusb import nix_libusb
+from sods_packages.imported.nix_unzip import nix_unzip
+from sods_packages.imported.nix_glib import nix_glib
 
 nix_arduino_core = package(
   name='arduino-core',
@@ -12,12 +21,21 @@ nix_arduino_core = package(
     name='source',
     sha256='0130chnfgqxlhc18zw0flz44mdyggjnlb1lk6kzw25rrcxyfzqr3',
     url='https://github.com/arduino/Arduino/archive/1.8.19.tar.gz',
-    method='git-fetch',
-    commit='1.8.19',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
+  inputs=(
+    nix_openjdk,
+    nix_libusb_compat,
+    readline,
+    nix_ncurses_abi5_compat,
+    zlib,
+    nix_ant,
+    nix_libusb,
+    nix_unzip,
+    nix_glib,
+  ),
   impure_host_toolchain=True,
   synopsis='Open-source electronics prototyping platform',
   home_page='https://www.arduino.cc/',

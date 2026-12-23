@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_pyserial import nix_pyserial
 
 nix_arduino_mk = package(
   name='arduino-mk',
@@ -12,12 +13,13 @@ nix_arduino_mk = package(
     name='source',
     sha256='0flpl97d2231gp51n3y4qvf3y1l8xzafi1sgpwc305vwc2h4dl2x',
     url='https://github.com/sudar/Arduino-Makefile/archive/refs/tags/1.6.0.tar.gz',
-    method='git-fetch',
-    commit='refs/tags/1.6.0',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
+  inputs=(
+    nix_pyserial,
+  ),
   impure_host_toolchain=True,
   synopsis='Makefile for Arduino sketches',
   home_page='https://github.com/sudar/Arduino-Makefile',

@@ -4,6 +4,8 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_nodejs import nix_nodejs
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_ares_cli = package(
   name='ares-cli',
@@ -12,12 +14,14 @@ nix_ares_cli = package(
     name='source',
     sha256='17q3rzaisxpb2pcyrffyjywisklg39dzshgcx0g0ic1kx5prj8yf',
     url='https://github.com/webos-tools/cli/archive/v3.2.6.tar.gz',
-    method='git-fetch',
-    commit='v3.2.6',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
+  inputs=(
+    nix_nodejs,
+    nix_python3,
+  ),
   impure_host_toolchain=True,
   synopsis='Collection of commands used for creating, packaging, installing, and launching web apps for LG webOS TV',
   home_page='https://webostv.developer.lge.com/develop/tools/cli-introduction',
