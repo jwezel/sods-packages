@@ -399,6 +399,7 @@ from sods_packages.imported.nix_advi import nix_advi
 from sods_packages.imported.nix_adw_gtk3 import nix_adw_gtk3
 from sods_packages.imported.nix_adwaita_fonts import nix_adwaita_fonts
 from sods_packages.imported.nix_adwaita_icon_theme import nix_adwaita_icon_theme
+from sods_packages.imported.nix_adwaita_qt import nix_adwaita_qt
 from sods_packages.imported.nix_aeacus import nix_aeacus
 from sods_packages.imported.nix_aegan import nix_aegan
 from sods_packages.imported.nix_aegis_rs import nix_aegis_rs
@@ -416,12 +417,15 @@ from sods_packages.imported.nix_aesfix import nix_aesfix
 from sods_packages.imported.nix_aeskeyfind import nix_aeskeyfind
 from sods_packages.imported.nix_aespipe import nix_aespipe
 from sods_packages.imported.nix_aether_lv2 import nix_aether_lv2
+from sods_packages.imported.nix_aewan import nix_aewan
 from sods_packages.imported.nix_afetch import nix_afetch
+from sods_packages.imported.nix_afew import nix_afew
 from sods_packages.imported.nix_affine import nix_affine
 from sods_packages.imported.nix_afflib import nix_afflib
 from sods_packages.imported.nix_afio import nix_afio
 from sods_packages.imported.nix_aflplusplus import nix_aflplusplus
 from sods_packages.imported.nix_afsctool import nix_afsctool
+from sods_packages.imported.nix_aften import nix_aften
 from sods_packages.imported.nix_afterburn import nix_afterburn
 from sods_packages.imported.nix_afterglow_cursors_recolored import nix_afterglow_cursors_recolored
 from sods_packages.imported.nix_agari import nix_agari
@@ -441,11 +445,16 @@ from sods_packages.imported.nix_age_plugin_tpm import nix_age_plugin_tpm
 from sods_packages.imported.nix_age_plugin_yubikey import nix_age_plugin_yubikey
 from sods_packages.imported.nix_agebox import nix_agebox
 from sods_packages.imported.nix_agedu import nix_agedu
+from sods_packages.imported.nix_agenda import nix_agenda
 from sods_packages.imported.nix_agenix_cli import nix_agenix_cli
 from sods_packages.imported.nix_agent_browser import nix_agent_browser
 from sods_packages.imported.nix_agentaps import nix_agentaps
+from sods_packages.imported.nix_agentic_radar import nix_agentic_radar
+from sods_packages.imported.nix_agentsploit import nix_agentsploit
 from sods_packages.imported.nix_agevault import nix_agevault
 from sods_packages.imported.nix_agg import nix_agg
+from sods_packages.imported.nix_aggregate6 import nix_aggregate6
+from sods_packages.imported.nix_agi import nix_agi
 from sods_packages.imported.nix_agkozak_zsh_prompt import nix_agkozak_zsh_prompt
 from sods_packages.imported.nix_agneyastra import nix_agneyastra
 from sods_packages.imported.nix_agnos import nix_agnos
@@ -459,9 +468,13 @@ from sods_packages.imported.nix_ahoy import nix_ahoy
 from sods_packages.imported.nix_aiac import nix_aiac
 from sods_packages.imported.nix_aichat import nix_aichat
 from sods_packages.imported.nix_aide import nix_aide
+from sods_packages.imported.nix_aiger import nix_aiger
 from sods_packages.imported.nix_aiken import nix_aiken
 from sods_packages.imported.nix_aileron import nix_aileron
 from sods_packages.imported.nix_ain import nix_ain
+from sods_packages.imported.nix_aioblescan import nix_aioblescan
+from sods_packages.imported.nix_aiodnsbrute import nix_aiodnsbrute
+from sods_packages.imported.nix_aiovban_pyaudio import nix_aiovban_pyaudio
 from sods_packages.imported.nix_air import nix_air
 from sods_packages.imported.nix_air_formatter import nix_air_formatter
 from sods_packages.imported.nix_airbuddy import nix_airbuddy
@@ -469,6 +482,7 @@ from sods_packages.imported.nix_aircrack_ng import nix_aircrack_ng
 from sods_packages.imported.nix_airdrop_cli import nix_airdrop_cli
 from sods_packages.imported.nix_airgeddon import nix_airgeddon
 from sods_packages.imported.nix_airgorah import nix_airgorah
+from sods_packages.imported.nix_airlift import nix_airlift
 from sods_packages.imported.nix_airlock import nix_airlock
 from sods_packages.imported.nix_airplay_cli import nix_airplay_cli
 from sods_packages.imported.nix_airscan import nix_airscan
@@ -1314,6 +1328,7 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_google_re2 import nix_google_re2
 from sods_packages.imported.nix_gperf import nix_gperf
 from sods_packages.imported.nix_gperftools import nix_gperftools
+from sods_packages.imported.nix_granite import nix_granite
 from sods_packages.imported.nix_graphics import nix_graphics
 from sods_packages.imported.nix_graphite2 import nix_graphite2
 from sods_packages.imported.nix_graphviz import nix_graphviz
@@ -1418,6 +1433,7 @@ from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libfido2 import nix_libfido2
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
+from sods_packages.imported.nix_libgee import nix_libgee
 from sods_packages.imported.nix_libgit2 import nix_libgit2
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
@@ -1542,6 +1558,7 @@ from sods_packages.imported.nix_linux_pam import nix_linux_pam
 from sods_packages.imported.nix_lit import nix_lit
 from sods_packages.imported.nix_littleutils import nix_littleutils
 from sods_packages.imported.nix_llhttp import nix_llhttp
+from sods_packages.imported.nix_lndir import nix_lndir
 from sods_packages.imported.nix_lsprotocol import nix_lsprotocol
 from sods_packages.imported.nix_lv2 import nix_lv2
 from sods_packages.imported.nix_lxml import nix_lxml
@@ -1557,6 +1574,7 @@ from sods_packages.imported.nix_marathon_evil import nix_marathon_evil
 from sods_packages.imported.nix_marathon_infinity import nix_marathon_infinity
 from sods_packages.imported.nix_marathon_pheonix import nix_marathon_pheonix
 from sods_packages.imported.nix_marathon_red import nix_marathon_red
+from sods_packages.imported.nix_mariadb_connector_c import nix_mariadb_connector_c
 from sods_packages.imported.nix_markdown import nix_markdown
 from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
 from sods_packages.imported.nix_markupsafe import nix_markupsafe
@@ -1733,7 +1751,9 @@ from sods_packages.imported.nix_qcheck import nix_qcheck
 from sods_packages.imported.nix_qcheck_core import nix_qcheck_core
 from sods_packages.imported.nix_qcheck_ounit import nix_qcheck_ounit
 from sods_packages.imported.nix_qrtr import nix_qrtr
+from sods_packages.imported.nix_qtbase import nix_qtbase
 from sods_packages.imported.nix_qtest import nix_qtest
+from sods_packages.imported.nix_qtx11extras import nix_qtx11extras
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
 from sods_packages.imported.nix_rav1e import nix_rav1e
 from sods_packages.imported.nix_rdma_core import nix_rdma_core
@@ -2270,6 +2290,7 @@ PACKAGES: Map[str, Package] = Map([
   ('adw-gtk3', nix_adw_gtk3),
   ('adwaita-fonts', nix_adwaita_fonts),
   ('adwaita-icon-theme', nix_adwaita_icon_theme),
+  ('adwaita-qt', nix_adwaita_qt),
   ('aeacus', nix_aeacus),
   ('aegan', nix_aegan),
   ('aegis-rs', nix_aegis_rs),
@@ -2287,12 +2308,15 @@ PACKAGES: Map[str, Package] = Map([
   ('aeskeyfind', nix_aeskeyfind),
   ('aespipe', nix_aespipe),
   ('aether-lv2', nix_aether_lv2),
+  ('aewan', nix_aewan),
   ('afetch', nix_afetch),
+  ('afew', nix_afew),
   ('affine', nix_affine),
   ('afflib', nix_afflib),
   ('afio', nix_afio),
   ('aflplusplus', nix_aflplusplus),
   ('afsctool', nix_afsctool),
+  ('aften', nix_aften),
   ('afterburn', nix_afterburn),
   ('afterglow-cursors-recolored', nix_afterglow_cursors_recolored),
   ('agari', nix_agari),
@@ -2312,11 +2336,16 @@ PACKAGES: Map[str, Package] = Map([
   ('age-plugin-yubikey', nix_age_plugin_yubikey),
   ('agebox', nix_agebox),
   ('agedu', nix_agedu),
+  ('agenda', nix_agenda),
   ('agenix-cli', nix_agenix_cli),
   ('agent-browser', nix_agent_browser),
   ('agentaps', nix_agentaps),
+  ('agentic-radar', nix_agentic_radar),
+  ('agentsploit', nix_agentsploit),
   ('agevault', nix_agevault),
   ('agg', nix_agg),
+  ('aggregate6', nix_aggregate6),
+  ('agi', nix_agi),
   ('agkozak-zsh-prompt', nix_agkozak_zsh_prompt),
   ('agneyastra', nix_agneyastra),
   ('agnos', nix_agnos),
@@ -2330,9 +2359,13 @@ PACKAGES: Map[str, Package] = Map([
   ('aiac', nix_aiac),
   ('aichat', nix_aichat),
   ('aide', nix_aide),
+  ('aiger', nix_aiger),
   ('aiken', nix_aiken),
   ('aileron', nix_aileron),
   ('ain', nix_ain),
+  ('aioblescan', nix_aioblescan),
+  ('aiodnsbrute', nix_aiodnsbrute),
+  ('aiovban-pyaudio', nix_aiovban_pyaudio),
   ('air', nix_air),
   ('air-formatter', nix_air_formatter),
   ('airbuddy', nix_airbuddy),
@@ -2340,6 +2373,7 @@ PACKAGES: Map[str, Package] = Map([
   ('airdrop-cli', nix_airdrop_cli),
   ('airgeddon', nix_airgeddon),
   ('airgorah', nix_airgorah),
+  ('airlift', nix_airlift),
   ('airlock', nix_airlock),
   ('airplay-cli', nix_airplay_cli),
   ('airscan', nix_airscan),
@@ -3185,6 +3219,7 @@ PACKAGES: Map[str, Package] = Map([
   ('google-re2', nix_google_re2),
   ('gperf', nix_gperf),
   ('gperftools', nix_gperftools),
+  ('granite', nix_granite),
   ('graphics', nix_graphics),
   ('graphite2', nix_graphite2),
   ('graphviz', nix_graphviz),
@@ -3289,6 +3324,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libfido2', nix_libfido2),
   ('libfontenc', nix_libfontenc),
   ('libgcrypt', nix_libgcrypt),
+  ('libgee', nix_libgee),
   ('libgit2', nix_libgit2),
   ('libglvnd', nix_libglvnd),
   ('libgpg-error', nix_libgpg_error),
@@ -3413,6 +3449,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lit', nix_lit),
   ('littleutils', nix_littleutils),
   ('llhttp', nix_llhttp),
+  ('lndir', nix_lndir),
   ('lsprotocol', nix_lsprotocol),
   ('lv2', nix_lv2),
   ('lxml', nix_lxml),
@@ -3428,6 +3465,7 @@ PACKAGES: Map[str, Package] = Map([
   ('marathon-infinity', nix_marathon_infinity),
   ('marathon-pheonix', nix_marathon_pheonix),
   ('marathon-red', nix_marathon_red),
+  ('mariadb-connector-c', nix_mariadb_connector_c),
   ('markdown', nix_markdown),
   ('markdown-it-py', nix_markdown_it_py),
   ('markupsafe', nix_markupsafe),
@@ -3604,7 +3642,9 @@ PACKAGES: Map[str, Package] = Map([
   ('qcheck-core', nix_qcheck_core),
   ('qcheck-ounit', nix_qcheck_ounit),
   ('qrtr', nix_qrtr),
+  ('qtbase', nix_qtbase),
   ('qtest', nix_qtest),
+  ('qtx11extras', nix_qtx11extras),
   ('quadprogpp', nix_quadprogpp),
   ('rav1e', nix_rav1e),
   ('rdma-core', nix_rdma_core),
