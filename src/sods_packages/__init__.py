@@ -40,6 +40,7 @@ from sods_packages.imported.nix_pkg_86box import nix_pkg_86box
 from sods_packages.imported.nix_pkg_86box_with_roms import nix_pkg_86box_with_roms
 from sods_packages.imported.nix_pkg_90secondportraits import nix_pkg_90secondportraits
 from sods_packages.imported.nix_pkg_915resolution import nix_pkg_915resolution
+from sods_packages.imported.nix_pkg_9base import nix_pkg_9base
 from sods_packages.imported.nix_pkg_9ptls import nix_pkg_9ptls
 from sods_packages.imported.nix_ANTs import nix_ANTs
 from sods_packages.imported.nix_Albatross import nix_Albatross
@@ -592,6 +593,7 @@ PACKAGES: Map[str, Package] = Map([
   ('86box-with-roms', nix_pkg_86box_with_roms),
   ('90secondportraits', nix_pkg_90secondportraits),
   ('915resolution', nix_pkg_915resolution),
+  ('9base', nix_pkg_9base),
   ('9ptls', nix_pkg_9ptls),
   ('ANTs', nix_ANTs),
   ('Albatross', nix_Albatross),
