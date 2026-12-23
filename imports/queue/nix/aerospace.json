@@ -1,0 +1,79 @@
+{
+  "attr": "aerospace",
+  "error": "aerospace: not available on the import host platform (Nixpkgs platforms: aarch64-darwin)",
+  "metadata": {
+    "attr": "aerospace",
+    "availableOnHost": false,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/xqimn8pxdapbp837lw44y0y4c5fa2wkb-aerospace-0.21.3-Beta.drv": {
+        "attr": "aerospace",
+        "availableOnHost": false,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "i3-like tiling window manager for macOS",
+        "doCheck": false,
+        "drvPath": "/nix/store/xqimn8pxdapbp837lw44y0y4c5fa2wkb-aerospace-0.21.3-Beta.drv",
+        "homepage": "https://github.com/nikitabobko/AeroSpace",
+        "license": "MIT",
+        "name": "aerospace-0.21.3-Beta",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [
+          "aarch64-darwin"
+        ],
+        "pname": "aerospace",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://github.com/nikitabobko/AeroSpace/releases/download/v0.21.3-Beta/AeroSpace-v0.21.3-Beta.zip",
+            "https://github.com/nikitabobko/AeroSpace/releases/download/v0.21.3-Beta/AeroSpace-v0.21.3-Beta.zip"
+          ],
+          "rev": "",
+          "sha256": "sha256-JHXtF3IKUbge7z2cMBi4L9IruiByNPCIKugLe4ymvys=",
+          "submodules": false,
+          "url": "https://github.com/nikitabobko/AeroSpace/releases/download/v0.21.3-Beta/AeroSpace-v0.21.3-Beta.zip",
+          "urls": [
+            "https://github.com/nikitabobko/AeroSpace/releases/download/v0.21.3-Beta/AeroSpace-v0.21.3-Beta.zip"
+          ]
+        },
+        "version": "0.21.3-Beta"
+      }
+    },
+    "description": "i3-like tiling window manager for macOS",
+    "doCheck": false,
+    "drvPath": "/nix/store/xqimn8pxdapbp837lw44y0y4c5fa2wkb-aerospace-0.21.3-Beta.drv",
+    "homepage": "https://github.com/nikitabobko/AeroSpace",
+    "license": "MIT",
+    "name": "aerospace-0.21.3-Beta",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [
+      "aarch64-darwin"
+    ],
+    "pname": "aerospace",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "resolvedUrls": [
+        "https://github.com/nikitabobko/AeroSpace/releases/download/v0.21.3-Beta/AeroSpace-v0.21.3-Beta.zip",
+        "https://github.com/nikitabobko/AeroSpace/releases/download/v0.21.3-Beta/AeroSpace-v0.21.3-Beta.zip"
+      ],
+      "rev": "",
+      "sha256": "sha256-JHXtF3IKUbge7z2cMBi4L9IruiByNPCIKugLe4ymvys=",
+      "submodules": false,
+      "url": "https://github.com/nikitabobko/AeroSpace/releases/download/v0.21.3-Beta/AeroSpace-v0.21.3-Beta.zip",
+      "urls": [
+        "https://github.com/nikitabobko/AeroSpace/releases/download/v0.21.3-Beta/AeroSpace-v0.21.3-Beta.zip"
+      ]
+    },
+    "version": "0.21.3-Beta"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}
