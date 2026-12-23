@@ -2404,6 +2404,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_adhammer"
   },
+  "adi1090x-plymouth-themes": {
+    "attr": "adi1090x-plymouth-themes",
+    "module": "nix_adi1090x_plymouth_themes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_adi1090x_plymouth_themes"
+  },
   "adidnsdump": {
     "attr": "adidnsdump",
     "module": "nix_adidnsdump",

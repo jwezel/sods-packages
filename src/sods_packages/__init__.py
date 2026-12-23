@@ -402,6 +402,7 @@ from sods_packages.imported.nix_adept import nix_adept
 from sods_packages.imported.nix_adguardhome import nix_adguardhome
 from sods_packages.imported.nix_adguardian import nix_adguardian
 from sods_packages.imported.nix_adhammer import nix_adhammer
+from sods_packages.imported.nix_adi1090x_plymouth_themes import nix_adi1090x_plymouth_themes
 from sods_packages.imported.nix_adidnsdump import nix_adidnsdump
 from sods_packages.imported.nix_adif_multitool import nix_adif_multitool
 from sods_packages.imported.nix_adios2 import nix_adios2
@@ -3436,6 +3437,7 @@ PACKAGES: Map[str, Package] = Map([
   ('adguardhome', nix_adguardhome),
   ('adguardian', nix_adguardian),
   ('adhammer', nix_adhammer),
+  ('adi1090x-plymouth-themes', nix_adi1090x_plymouth_themes),
   ('adidnsdump', nix_adidnsdump),
   ('adif-multitool', nix_adif_multitool),
   ('adios2', nix_adios2),
