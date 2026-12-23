@@ -10855,11 +10855,158 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_blessed"
   },
+  "bleur": {
+    "attr": "bleur",
+    "module": "nix_bleur",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bleur"
+  },
+  "blflash": {
+    "attr": "blflash",
+    "module": "nix_blflash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blflash"
+  },
+  "blightmud": {
+    "aliases": [
+      "blightmud-tts"
+    ],
+    "attr": "blightmud",
+    "module": "nix_blightmud",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blightmud"
+  },
+  "blink": {
+    "attr": "blink",
+    "module": "nix_blink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blink"
+  },
+  "blink-electron": {
+    "attr": "blink-electron",
+    "module": "nix_blink_electron",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blink_electron"
+  },
+  "blink-qt": {
+    "attr": "blink-qt",
+    "module": "nix_blink_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blink_qt"
+  },
+  "blink1": {
+    "attr": "blink1-tool",
+    "module": "nix_blink1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blink1"
+  },
   "blinker": {
     "attr": "dependency:/nix/store/cd730617v95bckyi0aha5rgi1piwc6dp-python3.14-blinker-1.9.0.drv",
     "module": "nix_blinker",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_blinker"
+  },
+  "blint": {
+    "attr": "blint",
+    "module": "nix_blint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blint"
+  },
+  "blis": {
+    "attr": "blis",
+    "module": "nix_blis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blis"
+  },
+  "blisp": {
+    "attr": "blisp",
+    "module": "nix_blisp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blisp"
+  },
+  "bliss": {
+    "attr": "bliss",
+    "module": "nix_bliss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bliss"
+  },
+  "blitz++": {
+    "attr": "blitz",
+    "module": "nix_blitz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blitz"
+  },
+  "blivet-gui": {
+    "attr": "blivet-gui",
+    "module": "nix_blivet_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blivet_gui"
+  },
+  "blktrace": {
+    "attr": "blktrace",
+    "module": "nix_blktrace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blktrace"
+  },
+  "bloat": {
+    "attr": "bloat",
+    "module": "nix_bloat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bloat"
+  },
+  "bloaty": {
+    "attr": "bloaty",
+    "module": "nix_bloaty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bloaty"
+  },
+  "blobby-volley": {
+    "attr": "blobby",
+    "module": "nix_blobby_volley",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blobby_volley"
+  },
+  "blobdrop": {
+    "attr": "blobdrop",
+    "module": "nix_blobdrop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blobdrop"
+  },
+  "blobfuse": {
+    "attr": "blobfuse",
+    "module": "nix_blobfuse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blobfuse"
+  },
+  "blobs.gg": {
+    "attr": "blobs_gg",
+    "module": "nix_blobs_gg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blobs_gg"
+  },
+  "blobtools": {
+    "attr": "blobtools",
+    "module": "nix_blobtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blobtools"
+  },
+  "blobwars": {
+    "attr": "blobwars",
+    "module": "nix_blobwars",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blobwars"
+  },
+  "blockattack": {
+    "attr": "blockattack",
+    "module": "nix_blockattack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blockattack"
+  },
+  "blockbench": {
+    "attr": "blockbench",
+    "module": "nix_blockbench",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blockbench"
   },
   "blst": {
     "attr": "dependency:/nix/store/0ph41lnmffxzykf7hy3pk1il5gpc3d9r-blst-0.3.17.drv",
@@ -11448,6 +11595,12 @@
     "module": "nix_capnproto",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_capnproto"
+  },
+  "capstone": {
+    "attr": "dependency:/nix/store/6zsfn3rnirizm675mqdfj417akcym4wc-capstone-5.0.9.drv",
+    "module": "nix_capstone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_capstone"
   },
   "capturer": {
     "attr": "dependency:/nix/store/9zkqxqv4nan92abvqc3vahmdzc2ic4s2-python3.14-capturer-3.0.drv",
@@ -17149,6 +17302,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_node_gyp"
   },
+  "node-gyp-build": {
+    "attr": "dependency:/nix/store/b7ykifqwj32sn4r4dpp22bz30wymwz43-node-gyp-build-4.8.4.drv",
+    "module": "nix_node_gyp_build",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_node_gyp_build"
+  },
   "nodejs": {
     "attr": "dependency:local/nodejs-24.22.3",
     "module": "nix_nodejs",
@@ -17877,6 +18036,12 @@
     "module": "nix_pexpect",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pexpect"
+  },
+  "physfs": {
+    "attr": "dependency:/nix/store/06678zx10sc2vg8zjsnh9r8nkkfm4sc9-physfs-3.2.0.drv",
+    "module": "nix_physfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_physfs"
   },
   "picasso": {
     "attr": "dependency:/nix/store/7zxixzx9scv2wp28q97zi9q3hjrqyh0x-ocaml5.5.2-picasso-0.4.drv",

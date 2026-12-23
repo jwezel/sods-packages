@@ -1788,7 +1788,31 @@ from sods_packages.imported.nix_blend2d import nix_blend2d
 from sods_packages.imported.nix_blender import nix_blender
 from sods_packages.imported.nix_blesh import nix_blesh
 from sods_packages.imported.nix_blessed import nix_blessed
+from sods_packages.imported.nix_bleur import nix_bleur
+from sods_packages.imported.nix_blflash import nix_blflash
+from sods_packages.imported.nix_blightmud import nix_blightmud
+from sods_packages.imported.nix_blink import nix_blink
+from sods_packages.imported.nix_blink_electron import nix_blink_electron
+from sods_packages.imported.nix_blink_qt import nix_blink_qt
+from sods_packages.imported.nix_blink1 import nix_blink1
 from sods_packages.imported.nix_blinker import nix_blinker
+from sods_packages.imported.nix_blint import nix_blint
+from sods_packages.imported.nix_blis import nix_blis
+from sods_packages.imported.nix_blisp import nix_blisp
+from sods_packages.imported.nix_bliss import nix_bliss
+from sods_packages.imported.nix_blitz import nix_blitz
+from sods_packages.imported.nix_blivet_gui import nix_blivet_gui
+from sods_packages.imported.nix_blktrace import nix_blktrace
+from sods_packages.imported.nix_bloat import nix_bloat
+from sods_packages.imported.nix_bloaty import nix_bloaty
+from sods_packages.imported.nix_blobby_volley import nix_blobby_volley
+from sods_packages.imported.nix_blobdrop import nix_blobdrop
+from sods_packages.imported.nix_blobfuse import nix_blobfuse
+from sods_packages.imported.nix_blobs_gg import nix_blobs_gg
+from sods_packages.imported.nix_blobtools import nix_blobtools
+from sods_packages.imported.nix_blobwars import nix_blobwars
+from sods_packages.imported.nix_blockattack import nix_blockattack
+from sods_packages.imported.nix_blockbench import nix_blockbench
 from sods_packages.imported.nix_blst import nix_blst
 from sods_packages.imported.nix_blueprint_compiler import nix_blueprint_compiler
 from sods_packages.imported.nix_bluez import nix_bluez
@@ -1886,6 +1910,7 @@ from sods_packages.imported.nix_calver import nix_calver
 from sods_packages.imported.nix_camlimages import nix_camlimages
 from sods_packages.imported.nix_camlp_streams import nix_camlp_streams
 from sods_packages.imported.nix_capnproto import nix_capnproto
+from sods_packages.imported.nix_capstone import nix_capstone
 from sods_packages.imported.nix_capturer import nix_capturer
 from sods_packages.imported.nix_cargo import nix_cargo
 from sods_packages.imported.nix_cargo_bootstrap import nix_cargo_bootstrap
@@ -2836,6 +2861,7 @@ from sods_packages.imported.nix_nifticlib import nix_nifticlib
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
 from sods_packages.imported.nix_node_gyp import nix_node_gyp
+from sods_packages.imported.nix_node_gyp_build import nix_node_gyp_build
 from sods_packages.imported.nix_nodejs import nix_nodejs
 from sods_packages.imported.nix_nodejs_slim import nix_nodejs_slim
 from sods_packages.imported.nix_nothunks import nix_nothunks
@@ -2957,6 +2983,7 @@ from sods_packages.imported.nix_pdf2svg import nix_pdf2svg
 from sods_packages.imported.nix_pdm_backend import nix_pdm_backend
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_pexpect import nix_pexpect
+from sods_packages.imported.nix_physfs import nix_physfs
 from sods_packages.imported.nix_picasso import nix_picasso
 from sods_packages.imported.nix_pickleshare import nix_pickleshare
 from sods_packages.imported.nix_pillow import nix_pillow
@@ -5375,7 +5402,31 @@ PACKAGES: Map[str, Package] = Map([
   ('blender', nix_blender),
   ('blesh', nix_blesh),
   ('blessed', nix_blessed),
+  ('bleur', nix_bleur),
+  ('blflash', nix_blflash),
+  ('blightmud', nix_blightmud),
+  ('blink', nix_blink),
+  ('blink-electron', nix_blink_electron),
+  ('blink-qt', nix_blink_qt),
+  ('blink1', nix_blink1),
   ('blinker', nix_blinker),
+  ('blint', nix_blint),
+  ('blis', nix_blis),
+  ('blisp', nix_blisp),
+  ('bliss', nix_bliss),
+  ('blitz++', nix_blitz),
+  ('blivet-gui', nix_blivet_gui),
+  ('blktrace', nix_blktrace),
+  ('bloat', nix_bloat),
+  ('bloaty', nix_bloaty),
+  ('blobby-volley', nix_blobby_volley),
+  ('blobdrop', nix_blobdrop),
+  ('blobfuse', nix_blobfuse),
+  ('blobs.gg', nix_blobs_gg),
+  ('blobtools', nix_blobtools),
+  ('blobwars', nix_blobwars),
+  ('blockattack', nix_blockattack),
+  ('blockbench', nix_blockbench),
   ('blst', nix_blst),
   ('blueprint-compiler', nix_blueprint_compiler),
   ('bluez', nix_bluez),
@@ -5473,6 +5524,7 @@ PACKAGES: Map[str, Package] = Map([
   ('camlimages', nix_camlimages),
   ('camlp-streams', nix_camlp_streams),
   ('capnproto', nix_capnproto),
+  ('capstone', nix_capstone),
   ('capturer', nix_capturer),
   ('cargo', nix_cargo),
   ('cargo-bootstrap', nix_cargo_bootstrap),
@@ -6423,6 +6475,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ninja', nix_ninja),
   ('nlohmann_json', nix_nlohmann_json),
   ('node-gyp', nix_node_gyp),
+  ('node-gyp-build', nix_node_gyp_build),
   ('nodejs', nix_nodejs),
   ('nodejs-slim', nix_nodejs_slim),
   ('nothunks', nix_nothunks),
@@ -6544,6 +6597,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pdm-backend', nix_pdm_backend),
   ('perl', nix_perl),
   ('pexpect', nix_pexpect),
+  ('physfs', nix_physfs),
   ('picasso', nix_picasso),
   ('pickleshare', nix_pickleshare),
   ('pillow', nix_pillow),
