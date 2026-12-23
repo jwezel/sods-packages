@@ -1003,6 +1003,7 @@ from sods_packages.imported.nix_aliyun_cli import nix_aliyun_cli
 from sods_packages.imported.nix_aliyunpan import nix_aliyunpan
 from sods_packages.imported.nix_alkalami import nix_alkalami
 from sods_packages.imported.nix_alkimia import nix_alkimia
+from sods_packages.imported.nix_all_cabal_hashes import nix_all_cabal_hashes
 from sods_packages.imported.nix_all_the_package_names import nix_all_the_package_names
 from sods_packages.imported.nix_allegro import nix_allegro
 from sods_packages.imported.nix_alliance import nix_alliance
@@ -5983,6 +5984,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aliyunpan', nix_aliyunpan),
   ('alkalami', nix_alkalami),
   ('alkimia', nix_alkimia),
+  ('all-cabal-hashes', nix_all_cabal_hashes),
   ('all-the-package-names', nix_all_the_package_names),
   ('allegro', nix_allegro),
   ('alliance', nix_alliance),
