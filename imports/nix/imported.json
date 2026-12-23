@@ -1584,7 +1584,7 @@
     "variable": "nix_aactivator"
   },
   "aalib": {
-    "attr": "dependency:/nix/store/4fk5bpvxbq1c0v4nv4r7m4hykfyrfjiz-aalib-1.4rc5.drv",
+    "attr": "aalib",
     "module": "nix_aalib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aalib"
