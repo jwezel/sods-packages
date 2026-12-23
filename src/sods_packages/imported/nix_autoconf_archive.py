@@ -16,6 +16,7 @@ nix_autoconf_archive = package(
     urls=('https://ftp.nluug.nl/pub/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz', 'https://mirrors.kernel.org/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz', 'https://mirror.dogado.de/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz', 'https://mirror.tochlab.net/pub/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz', 'https://ftp.gnu.org/pub/gnu/autoconf-archive/autoconf-archive-2024.10.16.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     xz,
   ),

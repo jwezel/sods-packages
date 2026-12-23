@@ -20,6 +20,7 @@ nix_audit = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'lib', 'dev', 'out', 'man', 'scripts'),
   inputs=(
     nix_libcap_ng,

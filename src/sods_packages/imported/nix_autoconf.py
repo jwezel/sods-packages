@@ -6,23 +6,26 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_texinfo import nix_texinfo
 
 nix_autoconf = package(
   name='autoconf',
-  version='2.69',
+  version='2.73',
   source=origin(
-    name='autoconf-2.69.tar.xz',
-    sha256='113nlmidxy9kjr45kg9x3ngar4951mvag1js2a3j8nxcz34wxsv4',
-    url='https://ftpmirror.gnu.org/autoconf/autoconf-2.69.tar.xz',
-    urls=('https://ftp.nluug.nl/pub/gnu/autoconf/autoconf-2.69.tar.xz', 'https://mirrors.kernel.org/gnu/autoconf/autoconf-2.69.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/autoconf/autoconf-2.69.tar.xz', 'https://mirror.dogado.de/gnu/autoconf/autoconf-2.69.tar.xz', 'https://mirror.tochlab.net/pub/gnu/autoconf/autoconf-2.69.tar.xz', 'https://ftp.gnu.org/pub/gnu/autoconf/autoconf-2.69.tar.xz'),
+    name='autoconf-2.73.tar.xz',
+    sha256='0bmmsvh7prfs2vqdadpzj25jd1q9k5xlg83zlqpsqps2r2qp5mlz',
+    url='https://ftpmirror.gnu.org/autoconf/autoconf-2.73.tar.xz',
+    urls=('https://ftp.nluug.nl/pub/gnu/autoconf/autoconf-2.73.tar.xz', 'https://mirrors.kernel.org/gnu/autoconf/autoconf-2.73.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/autoconf/autoconf-2.73.tar.xz', 'https://mirror.dogado.de/gnu/autoconf/autoconf-2.73.tar.xz', 'https://mirror.tochlab.net/pub/gnu/autoconf/autoconf-2.73.tar.xz', 'https://ftp.gnu.org/pub/gnu/autoconf/autoconf-2.73.tar.xz'),
   ),
   build_system=gnu_build_system,
+  outputs=('out', 'doc'),
   inputs=(
     nix_perl,
     nix_gnum4,
+    nix_texinfo,
   ),
   impure_host_toolchain=True,
   synopsis='Part of the GNU Build System',
   home_page='https://www.gnu.org/software/autoconf/',
-  license='GPL-2.0-or-later',
+  license='GPL-3.0-or-later',
 )
