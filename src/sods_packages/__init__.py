@@ -1046,17 +1046,34 @@ from sods_packages.imported.nix_asciijump import nix_asciijump
 from sods_packages.imported.nix_asciimol import nix_asciimol
 from sods_packages.imported.nix_asciinema import nix_asciinema
 from sods_packages.imported.nix_asciinema_scenario import nix_asciinema_scenario
+from sods_packages.imported.nix_asciipat import nix_asciipat
 from sods_packages.imported.nix_asciiquarium import nix_asciiquarium
+from sods_packages.imported.nix_asciiquarium_transparent import nix_asciiquarium_transparent
+from sods_packages.imported.nix_asdbctl import nix_asdbctl
+from sods_packages.imported.nix_asdf import nix_asdf
 from sods_packages.imported.nix_asdf_vm import nix_asdf_vm
+from sods_packages.imported.nix_aseprite import nix_aseprite
+from sods_packages.imported.nix_aseq2json import nix_aseq2json
+from sods_packages.imported.nix_asfa import nix_asfa
+from sods_packages.imported.nix_asha_pipewire_sink import nix_asha_pipewire_sink
+from sods_packages.imported.nix_ashell import nix_ashell
+from sods_packages.imported.nix_ashpd_demo import nix_ashpd_demo
+from sods_packages.imported.nix_ashuffle import nix_ashuffle
 from sods_packages.imported.nix_asio import nix_asio
+from sods_packages.imported.nix_askalono import nix_askalono
 from sods_packages.imported.nix_asl import nix_asl
+from sods_packages.imported.nix_asleap import nix_asleap
+from sods_packages.imported.nix_asm_lsp import nix_asm_lsp
 from sods_packages.imported.nix_asmc_linux import nix_asmc_linux
 from sods_packages.imported.nix_asmfmt import nix_asmfmt
+from sods_packages.imported.nix_asmjit import nix_asmjit
 from sods_packages.imported.nix_asn import nix_asn
 from sods_packages.imported.nix_asn1c import nix_asn1c
 from sods_packages.imported.nix_asn1editor import nix_asn1editor
 from sods_packages.imported.nix_asnmap import nix_asnmap
 from sods_packages.imported.nix_asouldocs import nix_asouldocs
+from sods_packages.imported.nix_aspcud import nix_aspcud
+from sods_packages.imported.nix_aspectj import nix_aspectj
 from sods_packages.imported.nix_assetfinder import nix_assetfinder
 from sods_packages.imported.nix_assh import nix_assh
 from sods_packages.imported.nix_assign_lb_ip import nix_assign_lb_ip
@@ -1472,9 +1489,11 @@ from sods_packages.imported.nix_check import nix_check
 from sods_packages.imported.nix_cjson import nix_cjson
 from sods_packages.imported.nix_click import nix_click
 from sods_packages.imported.nix_clickgen import nix_clickgen
+from sods_packages.imported.nix_clingo import nix_clingo
 from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
 from sods_packages.imported.nix_clp import nix_clp
 from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_cmark import nix_cmark
 from sods_packages.imported.nix_cmdargs import nix_cmdargs
 from sods_packages.imported.nix_cmdliner import nix_cmdliner
 from sods_packages.imported.nix_cmocka import nix_cmocka
@@ -1639,6 +1658,7 @@ from sods_packages.imported.nix_glslang import nix_glslang
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_gmp import nix_gmp
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_gn import nix_gn
 from sods_packages.imported.nix_gnome_common import nix_gnome_common
 from sods_packages.imported.nix_gnugrep import nix_gnugrep
 from sods_packages.imported.nix_gnum4 import nix_gnum4
@@ -2430,6 +2450,7 @@ from sods_packages.imported.nix_simdjson import nix_simdjson
 from sods_packages.imported.nix_simdutf import nix_simdutf
 from sods_packages.imported.nix_simple_reflect import nix_simple_reflect
 from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_skia_aseprite import nix_skia_aseprite
 from sods_packages.imported.nix_skia_pathops import nix_skia_pathops
 from sods_packages.imported.nix_slang import nix_slang
 from sods_packages.imported.nix_sleqp import nix_sleqp
@@ -3691,17 +3712,34 @@ PACKAGES: Map[str, Package] = Map([
   ('asciimol', nix_asciimol),
   ('asciinema', nix_asciinema),
   ('asciinema-scenario', nix_asciinema_scenario),
+  ('asciipat', nix_asciipat),
   ('asciiquarium', nix_asciiquarium),
+  ('asciiquarium-transparent', nix_asciiquarium_transparent),
+  ('asdbctl', nix_asdbctl),
+  ('asdf', nix_asdf),
   ('asdf-vm', nix_asdf_vm),
+  ('aseprite', nix_aseprite),
+  ('aseq2json', nix_aseq2json),
+  ('asfa', nix_asfa),
+  ('asha-pipewire-sink', nix_asha_pipewire_sink),
+  ('ashell', nix_ashell),
+  ('ashpd-demo', nix_ashpd_demo),
+  ('ashuffle', nix_ashuffle),
   ('asio', nix_asio),
+  ('askalono', nix_askalono),
   ('asl', nix_asl),
+  ('asleap', nix_asleap),
+  ('asm-lsp', nix_asm_lsp),
   ('asmc-linux', nix_asmc_linux),
   ('asmfmt', nix_asmfmt),
+  ('asmjit', nix_asmjit),
   ('asn', nix_asn),
   ('asn1c', nix_asn1c),
   ('asn1editor', nix_asn1editor),
   ('asnmap', nix_asnmap),
   ('asouldocs', nix_asouldocs),
+  ('aspcud', nix_aspcud),
+  ('aspectj', nix_aspectj),
   ('assetfinder', nix_assetfinder),
   ('assh', nix_assh),
   ('assign-lb-ip', nix_assign_lb_ip),
@@ -4117,9 +4155,11 @@ PACKAGES: Map[str, Package] = Map([
   ('cjson', nix_cjson),
   ('click', nix_click),
   ('clickgen', nix_clickgen),
+  ('clingo', nix_clingo),
   ('cloudpickle', nix_cloudpickle),
   ('clp', nix_clp),
   ('cmake', nix_cmake),
+  ('cmark', nix_cmark),
   ('cmdargs', nix_cmdargs),
   ('cmdliner', nix_cmdliner),
   ('cmocka', nix_cmocka),
@@ -4284,6 +4324,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glu', nix_glu),
   ('gmp', nix_gmp),
   ('gmp-with-cxx', nix_gmp_with_cxx),
+  ('gn', nix_gn),
   ('gnome-common', nix_gnome_common),
   ('gnugrep', nix_gnugrep),
   ('gnum4', nix_gnum4),
@@ -5075,6 +5116,7 @@ PACKAGES: Map[str, Package] = Map([
   ('simdutf', nix_simdutf),
   ('simple-reflect', nix_simple_reflect),
   ('six', nix_six),
+  ('skia-aseprite', nix_skia_aseprite),
   ('skia-pathops', nix_skia_pathops),
   ('slang', nix_slang),
   ('sleqp', nix_sleqp),
