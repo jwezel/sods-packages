@@ -3371,6 +3371,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_autokey"
   },
+  "automysqlbackup": {
+    "attr": "automysqlbackup",
+    "module": "nix_automysqlbackup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_automysqlbackup"
+  },
+  "autosuspend": {
+    "attr": "autosuspend",
+    "module": "nix_autosuspend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_autosuspend"
+  },
+  "autotalent": {
+    "attr": "autotalent",
+    "module": "nix_autotalent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_autotalent"
+  },
+  "autotiling": {
+    "attr": "autotiling",
+    "module": "nix_autotiling",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_autotiling"
+  },
   "dbus": {
     "attr": "dependency:local/dbus-1.16.4",
     "module": "nix_dbus",

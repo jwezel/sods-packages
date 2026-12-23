@@ -567,6 +567,10 @@ from sods_packages.imported.nix_autobloody import nix_autobloody
 from sods_packages.imported.nix_autoenv import nix_autoenv
 from sods_packages.imported.nix_autoflake import nix_autoflake
 from sods_packages.imported.nix_autokey import nix_autokey
+from sods_packages.imported.nix_automysqlbackup import nix_automysqlbackup
+from sods_packages.imported.nix_autosuspend import nix_autosuspend
+from sods_packages.imported.nix_autotalent import nix_autotalent
+from sods_packages.imported.nix_autotiling import nix_autotiling
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
 from sods_packages.imported.nix_durandal import nix_durandal
@@ -1188,6 +1192,10 @@ PACKAGES: Map[str, Package] = Map([
   ('autoenv', nix_autoenv),
   ('autoflake', nix_autoflake),
   ('autokey', nix_autokey),
+  ('automysqlbackup', nix_automysqlbackup),
+  ('autosuspend', nix_autosuspend),
+  ('autotalent', nix_autotalent),
+  ('autotiling', nix_autotiling),
   ('dbus', nix_dbus),
   ('disnix-web-service', nix_disnix_web_service),
   ('durandal', nix_durandal),
