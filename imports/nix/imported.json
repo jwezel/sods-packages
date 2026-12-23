@@ -1928,6 +1928,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_acl2"
   },
+  "acli": {
+    "attr": "acli",
+    "module": "nix_acli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_acli"
+  },
   "aclpubcheck": {
     "attr": "aclpubcheck",
     "module": "nix_aclpubcheck",

@@ -325,6 +325,7 @@ from sods_packages.imported.nix_acgtk import nix_acgtk
 from sods_packages.imported.nix_ack import nix_ack
 from sods_packages.imported.nix_acl import nix_acl
 from sods_packages.imported.nix_acl2 import nix_acl2
+from sods_packages.imported.nix_acli import nix_acli
 from sods_packages.imported.nix_aclpubcheck import nix_aclpubcheck
 from sods_packages.imported.nix_acltoolkit_ad import nix_acltoolkit_ad
 from sods_packages.imported.nix_acme_client import nix_acme_client
@@ -2476,6 +2477,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ack', nix_ack),
   ('acl', nix_acl),
   ('acl2', nix_acl2),
+  ('acli', nix_acli),
   ('aclpubcheck', nix_aclpubcheck),
   ('acltoolkit-ad', nix_acltoolkit_ad),
   ('acme-client', nix_acme_client),
