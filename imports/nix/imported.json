@@ -191,6 +191,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_86box"
   },
+  "86box-with-roms": {
+    "attr": "_86box-with-roms",
+    "module": "nix_pkg_86box_with_roms",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_86box_with_roms"
+  },
   "90secondportraits": {
     "attr": "_90secondportraits",
     "module": "nix_pkg_90secondportraits",
