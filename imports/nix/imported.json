@@ -347,6 +347,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SDL_gfx"
   },
+  "SDL_image": {
+    "attr": "SDL_image",
+    "module": "nix_SDL_image",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SDL_image"
+  },
   "SDL_net": {
     "attr": "SDL_net",
     "module": "nix_SDL_net",

@@ -62,6 +62,7 @@ from sods_packages.imported.nix_SDL2_ttf import nix_SDL2_ttf
 from sods_packages.imported.nix_sdl3 import nix_sdl3
 from sods_packages.imported.nix_SDL_audiolib import nix_SDL_audiolib
 from sods_packages.imported.nix_SDL_gfx import nix_SDL_gfx
+from sods_packages.imported.nix_SDL_image import nix_SDL_image
 from sods_packages.imported.nix_SDL_net import nix_SDL_net
 from sods_packages.imported.nix_SDL_sixel import nix_SDL_sixel
 from sods_packages.imported.nix_SDL_sound import nix_SDL_sound
@@ -702,6 +703,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SDL3', nix_sdl3),
   ('SDL_audiolib', nix_SDL_audiolib),
   ('SDL_gfx', nix_SDL_gfx),
+  ('SDL_image', nix_SDL_image),
   ('SDL_net', nix_SDL_net),
   ('SDL_sixel', nix_SDL_sixel),
   ('SDL_sound', nix_SDL_sound),
