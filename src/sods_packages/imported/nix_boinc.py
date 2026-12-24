@@ -7,10 +7,23 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_wxwidgets import nix_wxwidgets
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_gtk_3 import nix_gtk_3
+from sods_packages.imported.nix_libx11 import nix_libx11
 from sods.pkgs import sqlite
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_glu import nix_glu
+from sods_packages.imported.nix_libnotify import nix_libnotify
 from sods_packages.imported.nix_patchelf import nix_patchelf
 from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_freeglut import nix_freeglut
 from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libxmu import nix_libxmu
+from sods_packages.imported.nix_libxscrnsaver import nix_libxscrnsaver
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_boinc = package(
   name='boinc',
@@ -28,10 +41,23 @@ nix_boinc = package(
     nix_libtool,
     nix_gnum4,
     nix_curl,
+    nix_wxwidgets,
+    nix_libxcb,
+    nix_gtk_3,
+    nix_libx11,
     sqlite,
+    nix_libglvnd,
+    nix_glu,
+    nix_libnotify,
     nix_patchelf,
     nix_autoconf,
+    nix_freeglut,
     nix_automake,
+    nix_libxmu,
+    nix_libxscrnsaver,
+    nix_libxi,
+    nix_libxcb_util,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Free software for distributed and grid computing',
