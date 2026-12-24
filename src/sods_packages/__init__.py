@@ -1905,6 +1905,7 @@ from sods_packages.imported.nix_asciipat import nix_asciipat
 from sods_packages.imported.nix_asciiquarium import nix_asciiquarium
 from sods_packages.imported.nix_asciiquarium_transparent import nix_asciiquarium_transparent
 from sods_packages.imported.nix_asdbctl import nix_asdbctl
+from sods_packages.imported.nix_asdcplib import nix_asdcplib
 from sods_packages.imported.nix_asdf import nix_asdf
 from sods_packages.imported.nix_asdf_vm import nix_asdf_vm
 from sods_packages.imported.nix_aseprite import nix_aseprite
@@ -5050,7 +5051,31 @@ from sods_packages.imported.nix_dcp import nix_dcp
 from sods_packages.imported.nix_dcp375cw_cupswrapper import nix_dcp375cw_cupswrapper
 from sods_packages.imported.nix_dcp375cw_lpr import nix_dcp375cw_lpr
 from sods_packages.imported.nix_dcp9020cdw_cupswrapper import nix_dcp9020cdw_cupswrapper
+from sods_packages.imported.nix_dcp9020cdw_lpr import nix_dcp9020cdw_lpr
+from sods_packages.imported.nix_dcpj785dw_cupswrapper import nix_dcpj785dw_cupswrapper
+from sods_packages.imported.nix_dcpj785dw_lpr import nix_dcpj785dw_lpr
+from sods_packages.imported.nix_dcpomatic import nix_dcpomatic
+from sods_packages.imported.nix_dcraw import nix_dcraw
+from sods_packages.imported.nix_dcrctl import nix_dcrctl
+from sods_packages.imported.nix_dcrd import nix_dcrd
+from sods_packages.imported.nix_dcrwallet import nix_dcrwallet
+from sods_packages.imported.nix_dcs import nix_dcs
+from sods_packages.imported.nix_dcv import nix_dcv
+from sods_packages.imported.nix_dcw_gmt import nix_dcw_gmt
+from sods_packages.imported.nix_dd_rescue import nix_dd_rescue
+from sods_packages.imported.nix_ddate import nix_ddate
+from sods_packages.imported.nix_ddccontrol import nix_ddccontrol
+from sods_packages.imported.nix_ddccontrol_db import nix_ddccontrol_db
+from sods_packages.imported.nix_ddccontrol_dbgen import nix_ddccontrol_dbgen
+from sods_packages.imported.nix_ddclient import nix_ddclient
+from sods_packages.imported.nix_ddcui import nix_ddcui
 from sods_packages.imported.nix_ddcutil import nix_ddcutil
+from sods_packages.imported.nix_ddcutil_service import nix_ddcutil_service
+from sods_packages.imported.nix_ddd import nix_ddd
+from sods_packages.imported.nix_ddev import nix_ddev
+from sods_packages.imported.nix_ddgr import nix_ddgr
+from sods_packages.imported.nix_ddh import nix_ddh
+from sods_packages.imported.nix_ddhx import nix_ddhx
 from sods_packages.imported.nix_ddt import nix_ddt
 from sods_packages.imported.nix_ddx import nix_ddx
 from sods_packages.imported.nix_dec import nix_dec
@@ -5790,6 +5815,7 @@ from sods_packages.imported.nix_lens import nix_lens
 from sods_packages.imported.nix_lens_aeson import nix_lens_aeson
 from sods_packages.imported.nix_lensfun import nix_lensfun
 from sods_packages.imported.nix_leptonica import nix_leptonica
+from sods_packages.imported.nix_leqm_nrt import nix_leqm_nrt
 from sods_packages.imported.nix_lerc import nix_lerc
 from sods_packages.imported.nix_less import nix_less
 from sods_packages.imported.nix_level_zero import nix_level_zero
@@ -5860,12 +5886,14 @@ from sods_packages.imported.nix_libcst import nix_libcst
 from sods_packages.imported.nix_libcue import nix_libcue
 from sods_packages.imported.nix_libcupsfilters import nix_libcupsfilters
 from sods_packages.imported.nix_libcwtch import nix_libcwtch
+from sods_packages.imported.nix_libcxml import nix_libcxml
 from sods_packages.imported.nix_libdaemon import nix_libdaemon
 from sods_packages.imported.nix_libdatovka import nix_libdatovka
 from sods_packages.imported.nix_libdatrie import nix_libdatrie
 from sods_packages.imported.nix_libdbi import nix_libdbi
 from sods_packages.imported.nix_libdbusmenu_gtk3 import nix_libdbusmenu_gtk3
 from sods_packages.imported.nix_libdc1394 import nix_libdc1394
+from sods_packages.imported.nix_libdcp import nix_libdcp
 from sods_packages.imported.nix_libde265 import nix_libde265
 from sods_packages.imported.nix_libdecor import nix_libdecor
 from sods_packages.imported.nix_libdeflate import nix_libdeflate
@@ -6108,6 +6136,7 @@ from sods_packages.imported.nix_libssh import nix_libssh
 from sods_packages.imported.nix_libssh2 import nix_libssh2
 from sods_packages.imported.nix_libstartup_notification import nix_libstartup_notification
 from sods_packages.imported.nix_libstemmer import nix_libstemmer
+from sods_packages.imported.nix_libsub import nix_libsub
 from sods_packages.imported.nix_libsysprof_capture import nix_libsysprof_capture
 from sods_packages.imported.nix_libsystemtap import nix_libsystemtap
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
@@ -6126,6 +6155,7 @@ from sods_packages.imported.nix_libtorrent_rasterbar import nix_libtorrent_raste
 from sods_packages.imported.nix_libtpms import nix_libtpms
 from sods_packages.imported.nix_libtraceevent import nix_libtraceevent
 from sods_packages.imported.nix_libtracefs import nix_libtracefs
+from sods_packages.imported.nix_libttf import nix_libttf
 from sods_packages.imported.nix_libudev_zero import nix_libudev_zero
 from sods_packages.imported.nix_libudev0_shim import nix_libudev0_shim
 from sods_packages.imported.nix_libuev import nix_libuev
@@ -7828,6 +7858,7 @@ from sods_packages.imported.nix_xmlbird import nix_xmlbird
 from sods_packages.imported.nix_xmldiff import nix_xmldiff
 from sods_packages.imported.nix_xmlm import nix_xmlm
 from sods_packages.imported.nix_xmlschema import nix_xmlschema
+from sods_packages.imported.nix_xmlsec import nix_xmlsec
 from sods_packages.imported.nix_xmlstarlet import nix_xmlstarlet
 from sods_packages.imported.nix_xmlto import nix_xmlto
 from sods_packages.imported.nix_xmltodict import nix_xmltodict
@@ -7879,6 +7910,7 @@ from sods_packages.imported.nix_yodl import nix_yodl
 from sods_packages.imported.nix_yojson import nix_yojson
 from sods_packages.imported.nix_youseedee import nix_youseedee
 from sods_packages.imported.nix_yuge import nix_yuge
+from sods_packages.imported.nix_yuicompressor import nix_yuicompressor
 from sods_packages.imported.nix_z3 import nix_z3
 from sods_packages.imported.nix_zarchive import nix_zarchive
 from sods_packages.imported.nix_zbar import nix_zbar
@@ -9816,6 +9848,7 @@ PACKAGES: Map[str, Package] = Map([
   ('asciiquarium', nix_asciiquarium),
   ('asciiquarium-transparent', nix_asciiquarium_transparent),
   ('asdbctl', nix_asdbctl),
+  ('asdcplib', nix_asdcplib),
   ('asdf', nix_asdf),
   ('asdf-vm', nix_asdf_vm),
   ('aseprite', nix_aseprite),
@@ -12961,7 +12994,31 @@ PACKAGES: Map[str, Package] = Map([
   ('dcp375cw-cupswrapper', nix_dcp375cw_cupswrapper),
   ('dcp375cw-lpr', nix_dcp375cw_lpr),
   ('dcp9020cdw-cupswrapper', nix_dcp9020cdw_cupswrapper),
+  ('dcp9020cdw-lpr', nix_dcp9020cdw_lpr),
+  ('dcpj785dw-cupswrapper', nix_dcpj785dw_cupswrapper),
+  ('dcpj785dw-lpr', nix_dcpj785dw_lpr),
+  ('dcpomatic', nix_dcpomatic),
+  ('dcraw', nix_dcraw),
+  ('dcrctl', nix_dcrctl),
+  ('dcrd', nix_dcrd),
+  ('dcrwallet', nix_dcrwallet),
+  ('dcs', nix_dcs),
+  ('dcv', nix_dcv),
+  ('dcw-gmt', nix_dcw_gmt),
+  ('dd_rescue', nix_dd_rescue),
+  ('ddate', nix_ddate),
+  ('ddccontrol', nix_ddccontrol),
+  ('ddccontrol-db', nix_ddccontrol_db),
+  ('ddccontrol-dbgen', nix_ddccontrol_dbgen),
+  ('ddclient', nix_ddclient),
+  ('ddcui', nix_ddcui),
   ('ddcutil', nix_ddcutil),
+  ('ddcutil-service', nix_ddcutil_service),
+  ('ddd', nix_ddd),
+  ('ddev', nix_ddev),
+  ('ddgr', nix_ddgr),
+  ('ddh', nix_ddh),
+  ('ddhx', nix_ddhx),
   ('ddt', nix_ddt),
   ('ddx', nix_ddx),
   ('dec', nix_dec),
@@ -13701,6 +13758,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lens-aeson', nix_lens_aeson),
   ('lensfun', nix_lensfun),
   ('leptonica', nix_leptonica),
+  ('leqm-nrt', nix_leqm_nrt),
   ('lerc', nix_lerc),
   ('less', nix_less),
   ('level-zero', nix_level_zero),
@@ -13771,12 +13829,14 @@ PACKAGES: Map[str, Package] = Map([
   ('libcue', nix_libcue),
   ('libcupsfilters', nix_libcupsfilters),
   ('libcwtch', nix_libcwtch),
+  ('libcxml', nix_libcxml),
   ('libdaemon', nix_libdaemon),
   ('libdatovka', nix_libdatovka),
   ('libdatrie', nix_libdatrie),
   ('libdbi', nix_libdbi),
   ('libdbusmenu-gtk3', nix_libdbusmenu_gtk3),
   ('libdc1394', nix_libdc1394),
+  ('libdcp', nix_libdcp),
   ('libde265', nix_libde265),
   ('libdecor', nix_libdecor),
   ('libdeflate', nix_libdeflate),
@@ -14019,6 +14079,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libssh2', nix_libssh2),
   ('libstartup-notification', nix_libstartup_notification),
   ('libstemmer', nix_libstemmer),
+  ('libsub', nix_libsub),
   ('libsysprof-capture', nix_libsysprof_capture),
   ('libsystemtap', nix_libsystemtap),
   ('libtasn1', nix_libtasn1),
@@ -14037,6 +14098,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libtpms', nix_libtpms),
   ('libtraceevent', nix_libtraceevent),
   ('libtracefs', nix_libtracefs),
+  ('libttf', nix_libttf),
   ('libudev-zero', nix_libudev_zero),
   ('libudev0-shim', nix_libudev0_shim),
   ('libuev', nix_libuev),
@@ -15739,6 +15801,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xmldiff', nix_xmldiff),
   ('xmlm', nix_xmlm),
   ('xmlschema', nix_xmlschema),
+  ('xmlsec', nix_xmlsec),
   ('xmlstarlet', nix_xmlstarlet),
   ('xmlto', nix_xmlto),
   ('xmltodict', nix_xmltodict),
@@ -15790,6 +15853,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yojson', nix_yojson),
   ('youseedee', nix_youseedee),
   ('yuge', nix_yuge),
+  ('yuicompressor', nix_yuicompressor),
   ('z3', nix_z3),
   ('zarchive', nix_zarchive),
   ('zbar', nix_zbar),
