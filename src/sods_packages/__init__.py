@@ -2059,6 +2059,7 @@ from sods_packages.imported.nix_aspell_python_py3 import nix_aspell_python_py3
 from sods_packages.imported.nix_asphalt import nix_asphalt
 from sods_packages.imported.nix_asphyxia import nix_asphyxia
 from sods_packages.imported.nix_aspino import nix_aspino
+from sods_packages.imported.nix_aspnetcore_runtime_wrapped import nix_aspnetcore_runtime_wrapped
 from sods_packages.imported.nix_assaultcube import nix_assaultcube
 from sods_packages.imported.nix_assemblyscript import nix_assemblyscript
 from sods_packages.imported.nix_assetfinder import nix_assetfinder
@@ -5784,6 +5785,12 @@ from sods_packages.imported.nix_dotenvx import nix_dotenvx
 from sods_packages.imported.nix_dotenvy import nix_dotenvy
 from sods_packages.imported.nix_dotfiles import nix_dotfiles
 from sods_packages.imported.nix_dotgen import nix_dotgen
+from sods_packages.imported.nix_dotherside import nix_dotherside
+from sods_packages.imported.nix_dotmatch import nix_dotmatch
+from sods_packages.imported.nix_dotnet_aspnetcore_runtime_wrapped import nix_dotnet_aspnetcore_runtime_wrapped
+from sods_packages.imported.nix_dotnet_runtime_wrapped import nix_dotnet_runtime_wrapped
+from sods_packages.imported.nix_dotnet_sdk import nix_dotnet_sdk
+from sods_packages.imported.nix_dotnet_sdk_wrapped import nix_dotnet_sdk_wrapped
 from sods_packages.imported.nix_double_conversion import nix_double_conversion
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_dpkg import nix_dpkg
@@ -10932,6 +10939,7 @@ PACKAGES: Map[str, Package] = Map([
   ('asphalt', nix_asphalt),
   ('asphyxia', nix_asphyxia),
   ('aspino', nix_aspino),
+  ('aspnetcore-runtime-wrapped', nix_aspnetcore_runtime_wrapped),
   ('assaultcube', nix_assaultcube),
   ('assemblyscript', nix_assemblyscript),
   ('assetfinder', nix_assetfinder),
@@ -14657,6 +14665,12 @@ PACKAGES: Map[str, Package] = Map([
   ('dotenvy', nix_dotenvy),
   ('dotfiles', nix_dotfiles),
   ('dotgen', nix_dotgen),
+  ('dotherside', nix_dotherside),
+  ('dotmatch', nix_dotmatch),
+  ('dotnet-aspnetcore-runtime-wrapped', nix_dotnet_aspnetcore_runtime_wrapped),
+  ('dotnet-runtime-wrapped', nix_dotnet_runtime_wrapped),
+  ('dotnet-sdk', nix_dotnet_sdk),
+  ('dotnet-sdk-wrapped', nix_dotnet_sdk_wrapped),
   ('double-conversion', nix_double_conversion),
   ('doxygen', nix_doxygen),
   ('dpkg', nix_dpkg),

@@ -12444,6 +12444,15 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aspino"
   },
+  "aspnetcore-runtime-wrapped": {
+    "aliases": [
+      "dotnet-aspnetcore_7"
+    ],
+    "attr": "dotnet-aspnetcore_6",
+    "module": "nix_aspnetcore_runtime_wrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aspnetcore_runtime_wrapped"
+  },
   "assaultcube": {
     "attr": "assaultcube",
     "module": "nix_assaultcube",
@@ -35273,6 +35282,62 @@
     "module": "nix_dotgen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dotgen"
+  },
+  "dotherside": {
+    "attr": "dotherside",
+    "module": "nix_dotherside",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotherside"
+  },
+  "dotmatch": {
+    "attr": "dotmatch",
+    "module": "nix_dotmatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotmatch"
+  },
+  "dotnet-aspnetcore-runtime-wrapped": {
+    "aliases": [
+      "dotnet-aspnetcore_10",
+      "dotnet-aspnetcore_11",
+      "dotnet-aspnetcore_8",
+      "dotnet-aspnetcore_9"
+    ],
+    "attr": "dotnet-aspnetcore",
+    "module": "nix_dotnet_aspnetcore_runtime_wrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotnet_aspnetcore_runtime_wrapped"
+  },
+  "dotnet-runtime-wrapped": {
+    "aliases": [
+      "dotnet-runtime_10",
+      "dotnet-runtime_11",
+      "dotnet-runtime_6",
+      "dotnet-runtime_7",
+      "dotnet-runtime_8",
+      "dotnet-runtime_9"
+    ],
+    "attr": "dotnet-runtime",
+    "module": "nix_dotnet_runtime_wrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotnet_runtime_wrapped"
+  },
+  "dotnet-sdk": {
+    "attr": "dotnet-sdk_8",
+    "module": "nix_dotnet_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotnet_sdk"
+  },
+  "dotnet-sdk-wrapped": {
+    "aliases": [
+      "dotnet-sdk_10",
+      "dotnet-sdk_11",
+      "dotnet-sdk_6",
+      "dotnet-sdk_7"
+    ],
+    "attr": "dotnet-sdk",
+    "module": "nix_dotnet_sdk_wrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotnet_sdk_wrapped"
   },
   "double-conversion": {
     "attr": "dependency:/nix/store/x2baj2y4rfhr4m28vy4szwbfng36j6yl-double-conversion-3.4.0.drv",
