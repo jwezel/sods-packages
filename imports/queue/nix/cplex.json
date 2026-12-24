@@ -1,7 +1,9 @@
 {
+  "attempts": 1,
   "attr": "cplex",
   "error": "nix eval failed for cplex: unpacking 'github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6' into the Git cache...\nerror:\n       \u2026 while evaluating attribute 'buildSystem'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:250:7:\n          249|       license = license;\n          250|       buildSystem = buildSystem;\n             |       ^\n          251|       packageKind = packageKind;\n\n       \u2026 while evaluating a branch condition\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:220:9:\n          219|       buildSystem =\n          220|         if isFetchOnly then \"fetchurl\"\n             |         ^\n          221|         else if hasInput \"cmake\" then \"cmake\"\n\n       (stack trace truncated; use '--show-trace' to show the full, detailed trace)\n\n       error: This nix expression requires that the cplex installer is already\n       downloaded to your machine. Get it from IBM:\n       https://www.ibm.com/support/pages/downloading-ibm-ilog-cplex-optimization-studio-2211\n\n       Set `cplex.releasePath = /path/to/download;` in your\n       ~/.config/nixpkgs/config.nix for `nix-*` commands, or\n       `config.cplex.releasePath = /path/to/download;` in your\n       `configuration.nix` for NixOS.",
+  "last_triage_error": "cplex is source-unavailable: its Nixpkgs recipe requires a user-supplied IBM ILOG CPLEX 22.11 installer via releasePath (license-specific, hash differs per user) and throws when it is absent. No upstream URL or fixed hash exists for SODS to fetch.",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
