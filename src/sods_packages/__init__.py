@@ -4760,6 +4760,30 @@ from sods_packages.imported.nix_cups_brother_hl3170cdw import nix_cups_brother_h
 from sods_packages.imported.nix_cups_brother_hll2310d import nix_cups_brother_hll2310d
 from sods_packages.imported.nix_cups_brother_hll2350dw import nix_cups_brother_hll2350dw
 from sods_packages.imported.nix_cups_brother_hll2375dw import nix_cups_brother_hll2375dw
+from sods_packages.imported.nix_cups_brother_hll3230cdw import nix_cups_brother_hll3230cdw
+from sods_packages.imported.nix_cups_brother_mfcl2710dw import nix_cups_brother_mfcl2710dw
+from sods_packages.imported.nix_cups_brother_mfcl2750dw import nix_cups_brother_mfcl2750dw
+from sods_packages.imported.nix_cups_brother_mfcl2800dw import nix_cups_brother_mfcl2800dw
+from sods_packages.imported.nix_cups_browsed import nix_cups_browsed
+from sods_packages.imported.nix_cups_dymo import nix_cups_dymo
+from sods_packages.imported.nix_cups_filters import nix_cups_filters
+from sods_packages.imported.nix_cups_idprt_barcode import nix_cups_idprt_barcode
+from sods_packages.imported.nix_cups_idprt_mt888 import nix_cups_idprt_mt888
+from sods_packages.imported.nix_cups_idprt_mt890 import nix_cups_idprt_mt890
+from sods_packages.imported.nix_cups_idprt_sp900 import nix_cups_idprt_sp900
+from sods_packages.imported.nix_cups_idprt_tspl import nix_cups_idprt_tspl
+from sods_packages.imported.nix_cups_kyocera import nix_cups_kyocera
+from sods_packages.imported.nix_cups_kyocera_3500_4500 import nix_cups_kyocera_3500_4500
+from sods_packages.imported.nix_cups_kyocera_ecosys_m552x_p502x import nix_cups_kyocera_ecosys_m552x_p502x
+from sods_packages.imported.nix_cups_kyodialog import nix_cups_kyodialog
+from sods_packages.imported.nix_cups_pdf_to_pdf import nix_cups_pdf_to_pdf
+from sods_packages.imported.nix_cups_pk_helper import nix_cups_pk_helper
+from sods_packages.imported.nix_cups_printers import nix_cups_printers
+from sods_packages.imported.nix_cups_toshiba_estudio import nix_cups_toshiba_estudio
+from sods_packages.imported.nix_cups_zj_58 import nix_cups_zj_58
+from sods_packages.imported.nix_cura_appimage import nix_cura_appimage
+from sods_packages.imported.nix_curaengine import nix_curaengine
+from sods_packages.imported.nix_curie import nix_curie
 from sods_packages.imported.nix_curl import nix_curl
 from sods_packages.imported.nix_curlpp import nix_curlpp
 from sods_packages.imported.nix_cxxopts import nix_cxxopts
@@ -5582,6 +5606,7 @@ from sods_packages.imported.nix_libcpr import nix_libcpr
 from sods_packages.imported.nix_libcpuid import nix_libcpuid
 from sods_packages.imported.nix_libcst import nix_libcst
 from sods_packages.imported.nix_libcue import nix_libcue
+from sods_packages.imported.nix_libcupsfilters import nix_libcupsfilters
 from sods_packages.imported.nix_libdaemon import nix_libdaemon
 from sods_packages.imported.nix_libdatrie import nix_libdatrie
 from sods_packages.imported.nix_libdbi import nix_libdbi
@@ -5766,6 +5791,7 @@ from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libpoly import nix_libpoly
 from sods_packages.imported.nix_libportal import nix_libportal
 from sods_packages.imported.nix_libportal_gtk4 import nix_libportal_gtk4
+from sods_packages.imported.nix_libppd import nix_libppd
 from sods_packages.imported.nix_libpq import nix_libpq
 from sods_packages.imported.nix_libproxy import nix_libproxy
 from sods_packages.imported.nix_libpsl import nix_libpsl
@@ -6640,6 +6666,7 @@ from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
 from sods_packages.imported.nix_pyotp import nix_pyotp
 from sods_packages.imported.nix_pypandoc import nix_pypandoc
 from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_pypdf3 import nix_pypdf3
 from sods_packages.imported.nix_pypng import nix_pypng
 from sods_packages.imported.nix_pyproject_api import nix_pyproject_api
 from sods_packages.imported.nix_pyproject_hooks import nix_pyproject_hooks
@@ -6784,6 +6811,7 @@ from sods_packages.imported.nix_rapidfuzz_cpp import nix_rapidfuzz_cpp
 from sods_packages.imported.nix_rapidjson import nix_rapidjson
 from sods_packages.imported.nix_raptor2 import nix_raptor2
 from sods_packages.imported.nix_rasqal import nix_rasqal
+from sods_packages.imported.nix_rastertosag_gdi import nix_rastertosag_gdi
 from sods_packages.imported.nix_rav1e import nix_rav1e
 from sods_packages.imported.nix_raw_strings_qq import nix_raw_strings_qq
 from sods_packages.imported.nix_rdfind import nix_rdfind
@@ -6808,6 +6836,7 @@ from sods_packages.imported.nix_regex_base import nix_regex_base
 from sods_packages.imported.nix_regex_posix import nix_regex_posix
 from sods_packages.imported.nix_regex_tdfa import nix_regex_tdfa
 from sods_packages.imported.nix_rename import nix_rename
+from sods_packages.imported.nix_reportlab import nix_reportlab
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_requests_file import nix_requests_file
 from sods_packages.imported.nix_requests_futures import nix_requests_futures
@@ -12348,6 +12377,30 @@ PACKAGES: Map[str, Package] = Map([
   ('cups-brother-hll2310d', nix_cups_brother_hll2310d),
   ('cups-brother-hll2350dw', nix_cups_brother_hll2350dw),
   ('cups-brother-hll2375dw', nix_cups_brother_hll2375dw),
+  ('cups-brother-hll3230cdw', nix_cups_brother_hll3230cdw),
+  ('cups-brother-mfcl2710dw', nix_cups_brother_mfcl2710dw),
+  ('cups-brother-mfcl2750dw', nix_cups_brother_mfcl2750dw),
+  ('cups-brother-mfcl2800dw', nix_cups_brother_mfcl2800dw),
+  ('cups-browsed', nix_cups_browsed),
+  ('cups-dymo', nix_cups_dymo),
+  ('cups-filters', nix_cups_filters),
+  ('cups-idprt-barcode', nix_cups_idprt_barcode),
+  ('cups-idprt-mt888', nix_cups_idprt_mt888),
+  ('cups-idprt-mt890', nix_cups_idprt_mt890),
+  ('cups-idprt-sp900', nix_cups_idprt_sp900),
+  ('cups-idprt-tspl', nix_cups_idprt_tspl),
+  ('cups-kyocera', nix_cups_kyocera),
+  ('cups-kyocera-3500-4500', nix_cups_kyocera_3500_4500),
+  ('cups-kyocera-ecosys-m552x-p502x', nix_cups_kyocera_ecosys_m552x_p502x),
+  ('cups-kyodialog', nix_cups_kyodialog),
+  ('cups-pdf-to-pdf', nix_cups_pdf_to_pdf),
+  ('cups-pk-helper', nix_cups_pk_helper),
+  ('cups-printers', nix_cups_printers),
+  ('cups-toshiba-estudio', nix_cups_toshiba_estudio),
+  ('cups-zj-58', nix_cups_zj_58),
+  ('cura-appimage', nix_cura_appimage),
+  ('curaengine', nix_curaengine),
+  ('curie', nix_curie),
   ('curl', nix_curl),
   ('curlpp', nix_curlpp),
   ('cxxopts', nix_cxxopts),
@@ -13170,6 +13223,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcpuid', nix_libcpuid),
   ('libcst', nix_libcst),
   ('libcue', nix_libcue),
+  ('libcupsfilters', nix_libcupsfilters),
   ('libdaemon', nix_libdaemon),
   ('libdatrie', nix_libdatrie),
   ('libdbi', nix_libdbi),
@@ -13354,6 +13408,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libpoly', nix_libpoly),
   ('libportal', nix_libportal),
   ('libportal-gtk4', nix_libportal_gtk4),
+  ('libppd', nix_libppd),
   ('libpq', nix_libpq),
   ('libproxy', nix_libproxy),
   ('libpsl', nix_libpsl),
@@ -14228,6 +14283,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyotp', nix_pyotp),
   ('pypandoc', nix_pypandoc),
   ('pyparsing', nix_pyparsing),
+  ('pypdf3', nix_pypdf3),
   ('pypng', nix_pypng),
   ('pyproject-api', nix_pyproject_api),
   ('pyproject-hooks', nix_pyproject_hooks),
@@ -14372,6 +14428,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rapidjson', nix_rapidjson),
   ('raptor2', nix_raptor2),
   ('rasqal', nix_rasqal),
+  ('rastertosag-gdi', nix_rastertosag_gdi),
   ('rav1e', nix_rav1e),
   ('raw-strings-qq', nix_raw_strings_qq),
   ('rdfind', nix_rdfind),
@@ -14396,6 +14453,7 @@ PACKAGES: Map[str, Package] = Map([
   ('regex-posix', nix_regex_posix),
   ('regex-tdfa', nix_regex_tdfa),
   ('rename', nix_rename),
+  ('reportlab', nix_reportlab),
   ('requests', nix_requests),
   ('requests-file', nix_requests_file),
   ('requests-futures', nix_requests_futures),
