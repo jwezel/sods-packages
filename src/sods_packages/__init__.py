@@ -3210,6 +3210,29 @@ from sods_packages.imported.nix_chcase import nix_chcase
 from sods_packages.imported.nix_cheat import nix_cheat
 from sods_packages.imported.nix_cheating_daddy import nix_cheating_daddy
 from sods_packages.imported.nix_check import nix_check
+from sods_packages.imported.nix_check_if_email_exists import nix_check_if_email_exists
+from sods_packages.imported.nix_check_jsonschema import nix_check_jsonschema
+from sods_packages.imported.nix_check_sieve import nix_check_sieve
+from sods_packages.imported.nix_check50 import nix_check50
+from sods_packages.imported.nix_checkbashisms import nix_checkbashisms
+from sods_packages.imported.nix_checkinstall import nix_checkinstall
+from sods_packages.imported.nix_checkip import nix_checkip
+from sods_packages.imported.nix_checkmake import nix_checkmake
+from sods_packages.imported.nix_checkmate import nix_checkmate
+from sods_packages.imported.nix_checkov import nix_checkov
+from sods_packages.imported.nix_checkpolicy import nix_checkpolicy
+from sods_packages.imported.nix_checkpwn import nix_checkpwn
+from sods_packages.imported.nix_checkra1n import nix_checkra1n
+from sods_packages.imported.nix_checksec import nix_checksec
+from sods_packages.imported.nix_checkstyle import nix_checkstyle
+from sods_packages.imported.nix_cheese import nix_cheese
+from sods_packages.imported.nix_cheesecutter import nix_cheesecutter
+from sods_packages.imported.nix_chelf import nix_chelf
+from sods_packages.imported.nix_chemacs2 import nix_chemacs2
+from sods_packages.imported.nix_cherry import nix_cherry
+from sods_packages.imported.nix_cherry_studio import nix_cherry_studio
+from sods_packages.imported.nix_cherrybomb import nix_cherrybomb
+from sods_packages.imported.nix_cherrytree import nix_cherrytree
 from sods_packages.imported.nix_chromaprint import nix_chromaprint
 from sods_packages.imported.nix_cifs_utils import nix_cifs_utils
 from sods_packages.imported.nix_citeproc import nix_citeproc
@@ -3224,6 +3247,7 @@ from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
 from sods_packages.imported.nix_clp import nix_clp
 from sods_packages.imported.nix_clucene_core import nix_clucene_core
 from sods_packages.imported.nix_clutter import nix_clutter
+from sods_packages.imported.nix_clutter_gst import nix_clutter_gst
 from sods_packages.imported.nix_clutter_gtk import nix_clutter_gtk
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_cmark import nix_cmark
@@ -3500,6 +3524,7 @@ from sods_packages.imported.nix_fontmath import nix_fontmath
 from sods_packages.imported.nix_fontparts import nix_fontparts
 from sods_packages.imported.nix_fontpens import nix_fontpens
 from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_fonttosfnt import nix_fonttosfnt
 from sods_packages.imported.nix_forbiddenfruit import nix_forbiddenfruit
 from sods_packages.imported.nix_free import nix_free
 from sods_packages.imported.nix_freealut import nix_freealut
@@ -3590,6 +3615,7 @@ from sods_packages.imported.nix_gnome_common import nix_gnome_common
 from sods_packages.imported.nix_gnome_desktop import nix_gnome_desktop
 from sods_packages.imported.nix_gnome_online_accounts import nix_gnome_online_accounts
 from sods_packages.imported.nix_gnome_settings_daemon import nix_gnome_settings_daemon
+from sods_packages.imported.nix_gnome_video_effects import nix_gnome_video_effects
 from sods_packages.imported.nix_gnugrep import nix_gnugrep
 from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_gnupg import nix_gnupg
@@ -4266,6 +4292,7 @@ from sods_packages.imported.nix_libxinerama import nix_libxinerama
 from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
 from sods_packages.imported.nix_libxkbfile import nix_libxkbfile
 from sods_packages.imported.nix_libxklavier import nix_libxklavier
+from sods_packages.imported.nix_libxml import nix_libxml
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libxmlb import nix_libxmlb
 from sods_packages.imported.nix_libxmu import nix_libxmu
@@ -8794,6 +8821,29 @@ PACKAGES: Map[str, Package] = Map([
   ('cheat', nix_cheat),
   ('cheating-daddy', nix_cheating_daddy),
   ('check', nix_check),
+  ('check-if-email-exists', nix_check_if_email_exists),
+  ('check-jsonschema', nix_check_jsonschema),
+  ('check-sieve', nix_check_sieve),
+  ('check50', nix_check50),
+  ('checkbashisms', nix_checkbashisms),
+  ('checkinstall', nix_checkinstall),
+  ('checkip', nix_checkip),
+  ('checkmake', nix_checkmake),
+  ('checkmate', nix_checkmate),
+  ('checkov', nix_checkov),
+  ('checkpolicy', nix_checkpolicy),
+  ('checkpwn', nix_checkpwn),
+  ('checkra1n', nix_checkra1n),
+  ('checksec', nix_checksec),
+  ('checkstyle', nix_checkstyle),
+  ('cheese', nix_cheese),
+  ('cheesecutter', nix_cheesecutter),
+  ('chelf', nix_chelf),
+  ('chemacs2', nix_chemacs2),
+  ('cherry', nix_cherry),
+  ('cherry-studio', nix_cherry_studio),
+  ('cherrybomb', nix_cherrybomb),
+  ('cherrytree', nix_cherrytree),
   ('chromaprint', nix_chromaprint),
   ('cifs-utils', nix_cifs_utils),
   ('citeproc', nix_citeproc),
@@ -8808,6 +8858,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clp', nix_clp),
   ('clucene-core', nix_clucene_core),
   ('clutter', nix_clutter),
+  ('clutter-gst', nix_clutter_gst),
   ('clutter-gtk', nix_clutter_gtk),
   ('cmake', nix_cmake),
   ('cmark', nix_cmark),
@@ -9084,6 +9135,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fontparts', nix_fontparts),
   ('fontpens', nix_fontpens),
   ('fonttools', nix_fonttools),
+  ('fonttosfnt', nix_fonttosfnt),
   ('forbiddenfruit', nix_forbiddenfruit),
   ('free', nix_free),
   ('freealut', nix_freealut),
@@ -9174,6 +9226,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gnome-desktop', nix_gnome_desktop),
   ('gnome-online-accounts', nix_gnome_online_accounts),
   ('gnome-settings-daemon', nix_gnome_settings_daemon),
+  ('gnome-video-effects', nix_gnome_video_effects),
   ('gnugrep', nix_gnugrep),
   ('gnum4', nix_gnum4),
   ('gnupg', nix_gnupg),
@@ -9850,6 +9903,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxkbcommon', nix_libxkbcommon),
   ('libxkbfile', nix_libxkbfile),
   ('libxklavier', nix_libxklavier),
+  ('libxml++', nix_libxml),
   ('libxml2', nix_libxml2),
   ('libxmlb', nix_libxmlb),
   ('libxmu', nix_libxmu),
