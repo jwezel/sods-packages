@@ -2888,6 +2888,31 @@ from sods_packages.imported.nix_cargo_udeps import nix_cargo_udeps
 from sods_packages.imported.nix_cargo_ui import nix_cargo_ui
 from sods_packages.imported.nix_cargo_unfmt import nix_cargo_unfmt
 from sods_packages.imported.nix_cargo_unused_features import nix_cargo_unused_features
+from sods_packages.imported.nix_cargo_update import nix_cargo_update
+from sods_packages.imported.nix_cargo_v5 import nix_cargo_v5
+from sods_packages.imported.nix_cargo_valgrind import nix_cargo_valgrind
+from sods_packages.imported.nix_cargo_vet import nix_cargo_vet
+from sods_packages.imported.nix_cargo_wasi import nix_cargo_wasi
+from sods_packages.imported.nix_cargo_watch import nix_cargo_watch
+from sods_packages.imported.nix_cargo_whatfeatures import nix_cargo_whatfeatures
+from sods_packages.imported.nix_cargo_wipe import nix_cargo_wipe
+from sods_packages.imported.nix_cargo_wizard import nix_cargo_wizard
+from sods_packages.imported.nix_cargo_workspaces import nix_cargo_workspaces
+from sods_packages.imported.nix_cargo_xbuild import nix_cargo_xbuild
+from sods_packages.imported.nix_cargo_xwin import nix_cargo_xwin
+from sods_packages.imported.nix_cargo_zigbuild import nix_cargo_zigbuild
+from sods_packages.imported.nix_cargo2junit import nix_cargo2junit
+from sods_packages.imported.nix_caribou import nix_caribou
+from sods_packages.imported.nix_cariddi import nix_cariddi
+from sods_packages.imported.nix_carl import nix_carl
+from sods_packages.imported.nix_carla import nix_carla
+from sods_packages.imported.nix_carlito import nix_carlito
+from sods_packages.imported.nix_caroline import nix_caroline
+from sods_packages.imported.nix_carps_cups import nix_carps_cups
+from sods_packages.imported.nix_cartero import nix_cartero
+from sods_packages.imported.nix_carto import nix_carto
+from sods_packages.imported.nix_cartography import nix_cartography
+from sods_packages.imported.nix_cartridges import nix_cartridges
 from sods_packages.imported.nix_casadi import nix_casadi
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
 from sods_packages.imported.nix_casilda import nix_casilda
@@ -4445,6 +4470,7 @@ from sods_packages.imported.nix_pygments import nix_pygments
 from sods_packages.imported.nix_pygobject import nix_pygobject
 from sods_packages.imported.nix_pyhamcrest import nix_pyhamcrest
 from sods_packages.imported.nix_pyjwt import nix_pyjwt
+from sods_packages.imported.nix_pyliblo3 import nix_pyliblo3
 from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
 from sods_packages.imported.nix_pymongo import nix_pymongo
 from sods_packages.imported.nix_pynacl import nix_pynacl
@@ -4579,6 +4605,7 @@ from sods_packages.imported.nix_raptor2 import nix_raptor2
 from sods_packages.imported.nix_rasqal import nix_rasqal
 from sods_packages.imported.nix_rav1e import nix_rav1e
 from sods_packages.imported.nix_raw_strings_qq import nix_raw_strings_qq
+from sods_packages.imported.nix_rdflib import nix_rdflib
 from sods_packages.imported.nix_rdma_core import nix_rdma_core
 from sods_packages.imported.nix_re import nix_re
 from sods_packages.imported.nix_re_assert import nix_re_assert
@@ -8079,6 +8106,31 @@ PACKAGES: Map[str, Package] = Map([
   ('cargo-ui', nix_cargo_ui),
   ('cargo-unfmt', nix_cargo_unfmt),
   ('cargo-unused-features', nix_cargo_unused_features),
+  ('cargo-update', nix_cargo_update),
+  ('cargo-v5', nix_cargo_v5),
+  ('cargo-valgrind', nix_cargo_valgrind),
+  ('cargo-vet', nix_cargo_vet),
+  ('cargo-wasi', nix_cargo_wasi),
+  ('cargo-watch', nix_cargo_watch),
+  ('cargo-whatfeatures', nix_cargo_whatfeatures),
+  ('cargo-wipe', nix_cargo_wipe),
+  ('cargo-wizard', nix_cargo_wizard),
+  ('cargo-workspaces', nix_cargo_workspaces),
+  ('cargo-xbuild', nix_cargo_xbuild),
+  ('cargo-xwin', nix_cargo_xwin),
+  ('cargo-zigbuild', nix_cargo_zigbuild),
+  ('cargo2junit', nix_cargo2junit),
+  ('caribou', nix_caribou),
+  ('cariddi', nix_cariddi),
+  ('carl', nix_carl),
+  ('carla', nix_carla),
+  ('carlito', nix_carlito),
+  ('caroline', nix_caroline),
+  ('carps-cups', nix_carps_cups),
+  ('cartero', nix_cartero),
+  ('carto', nix_carto),
+  ('cartography', nix_cartography),
+  ('cartridges', nix_cartridges),
   ('casadi', nix_casadi),
   ('case-insensitive', nix_case_insensitive),
   ('casilda', nix_casilda),
@@ -9636,6 +9688,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pygobject', nix_pygobject),
   ('pyhamcrest', nix_pyhamcrest),
   ('pyjwt', nix_pyjwt),
+  ('pyliblo3', nix_pyliblo3),
   ('pymdown-extensions', nix_pymdown_extensions),
   ('pymongo', nix_pymongo),
   ('pynacl', nix_pynacl),
@@ -9770,6 +9823,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rasqal', nix_rasqal),
   ('rav1e', nix_rav1e),
   ('raw-strings-qq', nix_raw_strings_qq),
+  ('rdflib', nix_rdflib),
   ('rdma-core', nix_rdma_core),
   ('re', nix_re),
   ('re-assert', nix_re_assert),
