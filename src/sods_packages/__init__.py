@@ -3283,7 +3283,29 @@ from sods_packages.imported.nix_chow_centaur import nix_chow_centaur
 from sods_packages.imported.nix_chow_kick import nix_chow_kick
 from sods_packages.imported.nix_chow_phaser import nix_chow_phaser
 from sods_packages.imported.nix_chow_tape_model import nix_chow_tape_model
+from sods_packages.imported.nix_chroma import nix_chroma
 from sods_packages.imported.nix_chromaprint import nix_chromaprint
+from sods_packages.imported.nix_chrome_export import nix_chrome_export
+from sods_packages.imported.nix_chrome_pak_customizer import nix_chrome_pak_customizer
+from sods_packages.imported.nix_chrome_token_signing import nix_chrome_token_signing
+from sods_packages.imported.nix_chromium_bsu import nix_chromium_bsu
+from sods_packages.imported.nix_chromium_hsts_preload_list import nix_chromium_hsts_preload_list
+from sods_packages.imported.nix_chroncal import nix_chroncal
+from sods_packages.imported.nix_chrony import nix_chrony
+from sods_packages.imported.nix_chrpath import nix_chrpath
+from sods_packages.imported.nix_chruby import nix_chruby
+from sods_packages.imported.nix_chruby_fish import nix_chruby_fish
+from sods_packages.imported.nix_chrysalis import nix_chrysalis
+from sods_packages.imported.nix_chsrc import nix_chsrc
+from sods_packages.imported.nix_cht_sh import nix_cht_sh
+from sods_packages.imported.nix_chuck import nix_chuck
+from sods_packages.imported.nix_chuckya import nix_chuckya
+from sods_packages.imported.nix_chuffed import nix_chuffed
+from sods_packages.imported.nix_chunk import nix_chunk
+from sods_packages.imported.nix_chunkfs import nix_chunkfs
+from sods_packages.imported.nix_chunksync import nix_chunksync
+from sods_packages.imported.nix_ciano import nix_ciano
+from sods_packages.imported.nix_ciao import nix_ciao
 from sods_packages.imported.nix_cifs_utils import nix_cifs_utils
 from sods_packages.imported.nix_citeproc import nix_citeproc
 from sods_packages.imported.nix_cjson import nix_cjson
@@ -3591,6 +3613,7 @@ from sods_packages.imported.nix_frozenlist import nix_frozenlist
 from sods_packages.imported.nix_fs_io import nix_fs_io
 from sods_packages.imported.nix_fsspec import nix_fsspec
 from sods_packages.imported.nix_fstrm import nix_fstrm
+from sods_packages.imported.nix_ftgl import nix_ftgl
 from sods_packages.imported.nix_furo import nix_furo
 from sods_packages.imported.nix_fuse import nix_fuse
 from sods_packages.imported.nix_fuzzyfinder import nix_fuzzyfinder
@@ -3652,6 +3675,7 @@ from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_glibmm import nix_glibmm
 from sods_packages.imported.nix_glm import nix_glm
 from sods_packages.imported.nix_glog import nix_glog
+from sods_packages.imported.nix_glpng import nix_glpng
 from sods_packages.imported.nix_glslang import nix_glslang
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_glyphsets import nix_glyphsets
@@ -4786,6 +4810,7 @@ from sods_packages.imported.nix_ppl import nix_ppl
 from sods_packages.imported.nix_pplite import nix_pplite
 from sods_packages.imported.nix_ppp import nix_ppp
 from sods_packages.imported.nix_pprint import nix_pprint
+from sods_packages.imported.nix_pps_tools import nix_pps_tools
 from sods_packages.imported.nix_ppx_assert import nix_ppx_assert
 from sods_packages.imported.nix_ppx_base import nix_ppx_base
 from sods_packages.imported.nix_ppx_blob import nix_ppx_blob
@@ -4992,6 +5017,7 @@ from sods_packages.imported.nix_qtwebsockets import nix_qtwebsockets
 from sods_packages.imported.nix_qtwebview import nix_qtwebview
 from sods_packages.imported.nix_qtx11extras import nix_qtx11extras
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
+from sods_packages.imported.nix_quesoglc import nix_quesoglc
 from sods_packages.imported.nix_quick_sasl import nix_quick_sasl
 from sods_packages.imported.nix_quickcheck_classes import nix_quickcheck_classes
 from sods_packages.imported.nix_quickcheck_classes_base import nix_quickcheck_classes_base
@@ -8948,7 +8974,29 @@ PACKAGES: Map[str, Package] = Map([
   ('chow-kick', nix_chow_kick),
   ('chow-phaser', nix_chow_phaser),
   ('chow-tape-model', nix_chow_tape_model),
+  ('chroma', nix_chroma),
   ('chromaprint', nix_chromaprint),
+  ('chrome-export', nix_chrome_export),
+  ('chrome-pak-customizer', nix_chrome_pak_customizer),
+  ('chrome-token-signing', nix_chrome_token_signing),
+  ('chromium-bsu', nix_chromium_bsu),
+  ('chromium-hsts-preload-list', nix_chromium_hsts_preload_list),
+  ('chroncal', nix_chroncal),
+  ('chrony', nix_chrony),
+  ('chrpath', nix_chrpath),
+  ('chruby', nix_chruby),
+  ('chruby-fish', nix_chruby_fish),
+  ('chrysalis', nix_chrysalis),
+  ('chsrc', nix_chsrc),
+  ('cht.sh', nix_cht_sh),
+  ('chuck', nix_chuck),
+  ('chuckya', nix_chuckya),
+  ('chuffed', nix_chuffed),
+  ('chunk', nix_chunk),
+  ('chunkfs', nix_chunkfs),
+  ('chunksync', nix_chunksync),
+  ('ciano', nix_ciano),
+  ('ciao', nix_ciao),
   ('cifs-utils', nix_cifs_utils),
   ('citeproc', nix_citeproc),
   ('cjson', nix_cjson),
@@ -9256,6 +9304,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fs-io', nix_fs_io),
   ('fsspec', nix_fsspec),
   ('fstrm', nix_fstrm),
+  ('ftgl', nix_ftgl),
   ('furo', nix_furo),
   ('fuse', nix_fuse),
   ('fuzzyfinder', nix_fuzzyfinder),
@@ -9317,6 +9366,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glibmm', nix_glibmm),
   ('glm', nix_glm),
   ('glog', nix_glog),
+  ('glpng', nix_glpng),
   ('glslang', nix_glslang),
   ('glu', nix_glu),
   ('glyphsets', nix_glyphsets),
@@ -10451,6 +10501,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pplite', nix_pplite),
   ('ppp', nix_ppp),
   ('pprint', nix_pprint),
+  ('pps-tools', nix_pps_tools),
   ('ppx_assert', nix_ppx_assert),
   ('ppx_base', nix_ppx_base),
   ('ppx_blob', nix_ppx_blob),
@@ -10657,6 +10708,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtwebview', nix_qtwebview),
   ('qtx11extras', nix_qtx11extras),
   ('quadprogpp', nix_quadprogpp),
+  ('quesoglc', nix_quesoglc),
   ('quick-sasl', nix_quick_sasl),
   ('quickcheck-classes', nix_quickcheck_classes),
   ('quickcheck-classes-base', nix_quickcheck_classes_base),
