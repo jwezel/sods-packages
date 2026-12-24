@@ -4997,8 +4997,25 @@ from sods_packages.imported.nix_dawncut import nix_dawncut
 from sods_packages.imported.nix_dayon import nix_dayon
 from sods_packages.imported.nix_dazel import nix_dazel
 from sods_packages.imported.nix_db import nix_db
+from sods_packages.imported.nix_dbacl import nix_dbacl
+from sods_packages.imported.nix_dbc_parser_cpp import nix_dbc_parser_cpp
 from sods_packages.imported.nix_dbcsr import nix_dbcsr
+from sods_packages.imported.nix_dbd import nix_dbd
+from sods_packages.imported.nix_dbeaver_bin import nix_dbeaver_bin
+from sods_packages.imported.nix_dbgate import nix_dbgate
+from sods_packages.imported.nix_dbip_asn_lite import nix_dbip_asn_lite
+from sods_packages.imported.nix_dbip_city_lite import nix_dbip_city_lite
+from sods_packages.imported.nix_dbip_country_lite import nix_dbip_country_lite
+from sods_packages.imported.nix_dblab import nix_dblab
 from sods_packages.imported.nix_dblatex import nix_dblatex
+from sods_packages.imported.nix_dblatex_full import nix_dblatex_full
+from sods_packages.imported.nix_dbmail import nix_dbmail
+from sods_packages.imported.nix_dbmate import nix_dbmate
+from sods_packages.imported.nix_dbmonster import nix_dbmonster
+from sods_packages.imported.nix_dbqn import nix_dbqn
+from sods_packages.imported.nix_dbqn_native import nix_dbqn_native
+from sods_packages.imported.nix_dbt_core import nix_dbt_core
+from sods_packages.imported.nix_dbtpl import nix_dbtpl
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_dbus_cplusplus import nix_dbus_cplusplus
 from sods_packages.imported.nix_dbus_deviation import nix_dbus_deviation
@@ -6176,6 +6193,7 @@ from sods_packages.imported.nix_libxxf86vm import nix_libxxf86vm
 from sods_packages.imported.nix_libyaml import nix_libyaml
 from sods_packages.imported.nix_libytnef import nix_libytnef
 from sods_packages.imported.nix_libyuv import nix_libyuv
+from sods_packages.imported.nix_libzdb import nix_libzdb
 from sods_packages.imported.nix_libzen import nix_libzen
 from sods_packages.imported.nix_libzip import nix_libzip
 from sods_packages.imported.nix_lifted_async import nix_lifted_async
@@ -6310,6 +6328,7 @@ from sods_packages.imported.nix_metalang99 import nix_metalang99
 from sods_packages.imported.nix_metis import nix_metis
 from sods_packages.imported.nix_mew import nix_mew
 from sods_packages.imported.nix_mew_vi import nix_mew_vi
+from sods_packages.imported.nix_mhash import nix_mhash
 from sods_packages.imported.nix_microlens import nix_microlens
 from sods_packages.imported.nix_microlens_aeson import nix_microlens_aeson
 from sods_packages.imported.nix_microsoft_gsl import nix_microsoft_gsl
@@ -12854,8 +12873,25 @@ PACKAGES: Map[str, Package] = Map([
   ('dayon', nix_dayon),
   ('dazel', nix_dazel),
   ('db', nix_db),
+  ('dbacl', nix_dbacl),
+  ('dbc-parser-cpp', nix_dbc_parser_cpp),
   ('dbcsr', nix_dbcsr),
+  ('dbd', nix_dbd),
+  ('dbeaver-bin', nix_dbeaver_bin),
+  ('dbgate', nix_dbgate),
+  ('dbip-asn-lite', nix_dbip_asn_lite),
+  ('dbip-city-lite', nix_dbip_city_lite),
+  ('dbip-country-lite', nix_dbip_country_lite),
+  ('dblab', nix_dblab),
   ('dblatex', nix_dblatex),
+  ('dblatex-full', nix_dblatex_full),
+  ('dbmail', nix_dbmail),
+  ('dbmate', nix_dbmate),
+  ('dbmonster', nix_dbmonster),
+  ('dbqn', nix_dbqn),
+  ('dbqn-native', nix_dbqn_native),
+  ('dbt-core', nix_dbt_core),
+  ('dbtpl', nix_dbtpl),
   ('dbus', nix_dbus),
   ('dbus-cplusplus', nix_dbus_cplusplus),
   ('dbus-deviation', nix_dbus_deviation),
@@ -14033,6 +14069,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libyaml', nix_libyaml),
   ('libytnef', nix_libytnef),
   ('libyuv', nix_libyuv),
+  ('libzdb', nix_libzdb),
   ('libzen', nix_libzen),
   ('libzip', nix_libzip),
   ('lifted-async', nix_lifted_async),
@@ -14167,6 +14204,7 @@ PACKAGES: Map[str, Package] = Map([
   ('metis', nix_metis),
   ('mew', nix_mew),
   ('mew_vi', nix_mew_vi),
+  ('mhash', nix_mhash),
   ('microlens', nix_microlens),
   ('microlens-aeson', nix_microlens_aeson),
   ('microsoft-gsl', nix_microsoft_gsl),
