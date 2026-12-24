@@ -1759,6 +1759,7 @@ from sods_packages.imported.nix_apache_airflow import nix_apache_airflow
 from sods_packages.imported.nix_apache_answer import nix_apache_answer
 from sods_packages.imported.nix_apache_directory_server import nix_apache_directory_server
 from sods_packages.imported.nix_apache_directory_studio import nix_apache_directory_studio
+from sods_packages.imported.nix_apache_druid import nix_apache_druid
 from sods_packages.imported.nix_apache_flex_sdk import nix_apache_flex_sdk
 from sods_packages.imported.nix_apache_httpd import nix_apache_httpd
 from sods_packages.imported.nix_apache_jena import nix_apache_jena
@@ -5867,7 +5868,29 @@ from sods_packages.imported.nix_droast import nix_droast
 from sods_packages.imported.nix_drogon import nix_drogon
 from sods_packages.imported.nix_droidcam import nix_droidcam
 from sods_packages.imported.nix_droidmote import nix_droidmote
+from sods_packages.imported.nix_drone_cli import nix_drone_cli
+from sods_packages.imported.nix_drone_runner_docker import nix_drone_runner_docker
+from sods_packages.imported.nix_drone_runner_ssh import nix_drone_runner_ssh
+from sods_packages.imported.nix_drone_scp import nix_drone_scp
 from sods_packages.imported.nix_drone_io import nix_drone_io
+from sods_packages.imported.nix_drone_io_oss import nix_drone_io_oss
+from sods_packages.imported.nix_droopy import nix_droopy
+from sods_packages.imported.nix_dropbear import nix_dropbear
+from sods_packages.imported.nix_dropbox_cli import nix_dropbox_cli
+from sods_packages.imported.nix_dropwatch import nix_dropwatch
+from sods_packages.imported.nix_drum_machine import nix_drum_machine
+from sods_packages.imported.nix_drumgizmo import nix_drumgizmo
+from sods_packages.imported.nix_drumkv1 import nix_drumkv1
+from sods_packages.imported.nix_drupal import nix_drupal
+from sods_packages.imported.nix_dry import nix_dry
+from sods_packages.imported.nix_ds4u import nix_ds4u
+from sods_packages.imported.nix_dscanner import nix_dscanner
+from sods_packages.imported.nix_dsda_doom import nix_dsda_doom
+from sods_packages.imported.nix_dsda_launcher import nix_dsda_launcher
+from sods_packages.imported.nix_dsdcc import nix_dsdcc
+from sods_packages.imported.nix_dsf2flac import nix_dsf2flac
+from sods_packages.imported.nix_dsnet import nix_dsnet
+from sods_packages.imported.nix_dsp import nix_dsp
 from sods_packages.imported.nix_dtach import nix_dtach
 from sods_packages.imported.nix_dtc import nix_dtc
 from sods_packages.imported.nix_dtools import nix_dtools
@@ -5886,6 +5909,7 @@ from sods_packages.imported.nix_duration import nix_duration
 from sods_packages.imported.nix_dux_calendar import nix_dux_calendar
 from sods_packages.imported.nix_dux_gop import nix_dux_gop
 from sods_packages.imported.nix_dux_greeter import nix_dux_greeter
+from sods_packages.imported.nix_dux_search import nix_dux_search
 from sods_packages.imported.nix_dux_shell import nix_dux_shell
 from sods_packages.imported.nix_dwarf_fortress_full import nix_dwarf_fortress_full
 from sods_packages.imported.nix_dwz import nix_dwz
@@ -6959,6 +6983,7 @@ from sods_packages.imported.nix_libsigsegv import nix_libsigsegv
 from sods_packages.imported.nix_libslirp import nix_libslirp
 from sods_packages.imported.nix_libsm import nix_libsm
 from sods_packages.imported.nix_libsmbios import nix_libsmbios
+from sods_packages.imported.nix_libsmf import nix_libsmf
 from sods_packages.imported.nix_libsmi import nix_libsmi
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_libsodium import nix_libsodium
@@ -7072,6 +7097,7 @@ from sods_packages.imported.nix_libxklavier import nix_libxklavier
 from sods_packages.imported.nix_libxml import nix_libxml
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libxmlb import nix_libxmlb
+from sods_packages.imported.nix_libxmp import nix_libxmp
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_libxp import nix_libxp
 from sods_packages.imported.nix_libxpm import nix_libxpm
@@ -7207,6 +7233,7 @@ from sods_packages.imported.nix_matrix_dendrite import nix_matrix_dendrite
 from sods_packages.imported.nix_maven import nix_maven
 from sods_packages.imported.nix_maxminddb import nix_maxminddb
 from sods_packages.imported.nix_mbedtls import nix_mbedtls
+from sods_packages.imported.nix_mbelib import nix_mbelib
 from sods_packages.imported.nix_mccabe import nix_mccabe
 from sods_packages.imported.nix_mcl_cpp_utility_lib import nix_mcl_cpp_utility_lib
 from sods_packages.imported.nix_mcp import nix_mcp
@@ -7250,6 +7277,7 @@ from sods_packages.imported.nix_microlens_mtl import nix_microlens_mtl
 from sods_packages.imported.nix_microlens_th import nix_microlens_th
 from sods_packages.imported.nix_microsoft_gsl import nix_microsoft_gsl
 from sods_packages.imported.nix_microstache import nix_microstache
+from sods_packages.imported.nix_mido import nix_mido
 from sods_packages.imported.nix_mimalloc import nix_mimalloc
 from sods_packages.imported.nix_mime_types import nix_mime_types
 from sods_packages.imported.nix_mimic import nix_mimic
@@ -7882,6 +7910,7 @@ from sods_packages.imported.nix_pyfiglet import nix_pyfiglet
 from sods_packages.imported.nix_pyflakes import nix_pyflakes
 from sods_packages.imported.nix_pygal import nix_pygal
 from sods_packages.imported.nix_pygame import nix_pygame
+from sods_packages.imported.nix_pygame_ce import nix_pygame_ce
 from sods_packages.imported.nix_pygit2 import nix_pygit2
 from sods_packages.imported.nix_pygithub import nix_pygithub
 from sods_packages.imported.nix_pygls import nix_pygls
@@ -8255,6 +8284,7 @@ from sods_packages.imported.nix_semirings import nix_semirings
 from sods_packages.imported.nix_semver import nix_semver
 from sods_packages.imported.nix_sepaxml import nix_sepaxml
 from sods_packages.imported.nix_serd import nix_serd
+from sods_packages.imported.nix_serialdv import nix_serialdv
 from sods_packages.imported.nix_serialise import nix_serialise
 from sods_packages.imported.nix_servant import nix_servant
 from sods_packages.imported.nix_servant_server import nix_servant_server
@@ -8358,6 +8388,7 @@ from sods_packages.imported.nix_speexdsp import nix_speexdsp
 from sods_packages.imported.nix_spelll import nix_spelll
 from sods_packages.imported.nix_spglib import nix_spglib
 from sods_packages.imported.nix_sphinx import nix_sphinx
+from sods_packages.imported.nix_sphinx_autoapi import nix_sphinx_autoapi
 from sods_packages.imported.nix_sphinx_autodoc_typehints import nix_sphinx_autodoc_typehints
 from sods_packages.imported.nix_sphinx_basic_ng import nix_sphinx_basic_ng
 from sods_packages.imported.nix_sphinx_better_theme import nix_sphinx_better_theme
@@ -8944,6 +8975,8 @@ from sods_packages.imported.nix_zint import nix_zint
 from sods_packages.imported.nix_zip import nix_zip
 from sods_packages.imported.nix_zip_archive import nix_zip_archive
 from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_zita_convolver import nix_zita_convolver
+from sods_packages.imported.nix_zita_resampler import nix_zita_resampler
 from sods_packages.imported.nix_zix import nix_zix
 from sods_packages.imported.nix_zlib_ng import nix_zlib_ng
 from sods_packages.imported.nix_zlib import nix_zlib
@@ -10717,6 +10750,7 @@ PACKAGES: Map[str, Package] = Map([
   ('apache-answer', nix_apache_answer),
   ('apache-directory-server', nix_apache_directory_server),
   ('apache-directory-studio', nix_apache_directory_studio),
+  ('apache-druid', nix_apache_druid),
   ('apache-flex-sdk', nix_apache_flex_sdk),
   ('apache-httpd', nix_apache_httpd),
   ('apache-jena', nix_apache_jena),
@@ -14825,7 +14859,29 @@ PACKAGES: Map[str, Package] = Map([
   ('drogon', nix_drogon),
   ('droidcam', nix_droidcam),
   ('droidmote', nix_droidmote),
+  ('drone-cli', nix_drone_cli),
+  ('drone-runner-docker', nix_drone_runner_docker),
+  ('drone-runner-ssh', nix_drone_runner_ssh),
+  ('drone-scp', nix_drone_scp),
   ('drone.io', nix_drone_io),
+  ('drone.io-oss', nix_drone_io_oss),
+  ('droopy', nix_droopy),
+  ('dropbear', nix_dropbear),
+  ('dropbox-cli', nix_dropbox_cli),
+  ('dropwatch', nix_dropwatch),
+  ('drum-machine', nix_drum_machine),
+  ('drumgizmo', nix_drumgizmo),
+  ('drumkv1', nix_drumkv1),
+  ('drupal', nix_drupal),
+  ('dry', nix_dry),
+  ('ds4u', nix_ds4u),
+  ('dscanner', nix_dscanner),
+  ('dsda-doom', nix_dsda_doom),
+  ('dsda-launcher', nix_dsda_launcher),
+  ('dsdcc', nix_dsdcc),
+  ('dsf2flac', nix_dsf2flac),
+  ('dsnet', nix_dsnet),
+  ('dsp', nix_dsp),
   ('dtach', nix_dtach),
   ('dtc', nix_dtc),
   ('dtools', nix_dtools),
@@ -14844,6 +14900,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dux-calendar', nix_dux_calendar),
   ('dux-gop', nix_dux_gop),
   ('dux-greeter', nix_dux_greeter),
+  ('dux-search', nix_dux_search),
   ('dux-shell', nix_dux_shell),
   ('dwarf-fortress-full', nix_dwarf_fortress_full),
   ('dwz', nix_dwz),
@@ -15917,6 +15974,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libslirp', nix_libslirp),
   ('libsm', nix_libsm),
   ('libsmbios', nix_libsmbios),
+  ('libsmf', nix_libsmf),
   ('libsmi', nix_libsmi),
   ('libsndfile', nix_libsndfile),
   ('libsodium', nix_libsodium),
@@ -16030,6 +16088,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxml++', nix_libxml),
   ('libxml2', nix_libxml2),
   ('libxmlb', nix_libxmlb),
+  ('libxmp', nix_libxmp),
   ('libxmu', nix_libxmu),
   ('libxp', nix_libxp),
   ('libxpm', nix_libxpm),
@@ -16165,6 +16224,7 @@ PACKAGES: Map[str, Package] = Map([
   ('maven', nix_maven),
   ('maxminddb', nix_maxminddb),
   ('mbedtls', nix_mbedtls),
+  ('mbelib', nix_mbelib),
   ('mccabe', nix_mccabe),
   ('mcl-cpp-utility-lib', nix_mcl_cpp_utility_lib),
   ('mcp', nix_mcp),
@@ -16208,6 +16268,7 @@ PACKAGES: Map[str, Package] = Map([
   ('microlens-th', nix_microlens_th),
   ('microsoft-gsl', nix_microsoft_gsl),
   ('microstache', nix_microstache),
+  ('mido', nix_mido),
   ('mimalloc', nix_mimalloc),
   ('mime-types', nix_mime_types),
   ('mimic', nix_mimic),
@@ -16840,6 +16901,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyflakes', nix_pyflakes),
   ('pygal', nix_pygal),
   ('pygame', nix_pygame),
+  ('pygame-ce', nix_pygame_ce),
   ('pygit2', nix_pygit2),
   ('pygithub', nix_pygithub),
   ('pygls', nix_pygls),
@@ -17213,6 +17275,7 @@ PACKAGES: Map[str, Package] = Map([
   ('semver', nix_semver),
   ('sepaxml', nix_sepaxml),
   ('serd', nix_serd),
+  ('serialdv', nix_serialdv),
   ('serialise', nix_serialise),
   ('servant', nix_servant),
   ('servant-server', nix_servant_server),
@@ -17316,6 +17379,7 @@ PACKAGES: Map[str, Package] = Map([
   ('spelll', nix_spelll),
   ('spglib', nix_spglib),
   ('sphinx', nix_sphinx),
+  ('sphinx-autoapi', nix_sphinx_autoapi),
   ('sphinx-autodoc-typehints', nix_sphinx_autodoc_typehints),
   ('sphinx-basic-ng', nix_sphinx_basic_ng),
   ('sphinx-better-theme', nix_sphinx_better_theme),
@@ -17902,6 +17966,8 @@ PACKAGES: Map[str, Package] = Map([
   ('zip', nix_zip),
   ('zip-archive', nix_zip_archive),
   ('zipp', nix_zipp),
+  ('zita-convolver', nix_zita_convolver),
+  ('zita-resampler', nix_zita_resampler),
   ('zix', nix_zix),
   ('zlib-ng', nix_zlib_ng),
   ('zlib-sods', nix_zlib),
