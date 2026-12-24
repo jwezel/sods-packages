@@ -5074,6 +5074,7 @@ from sods_packages.imported.nix_curly import nix_curly
 from sods_packages.imported.nix_curseofwar import nix_curseofwar
 from sods_packages.imported.nix_curseradio import nix_curseradio
 from sods_packages.imported.nix_cursewords import nix_cursewords
+from sods_packages.imported.nix_cursor import nix_cursor
 from sods_packages.imported.nix_cursor_cli import nix_cursor_cli
 from sods_packages.imported.nix_cursor_clip import nix_cursor_clip
 from sods_packages.imported.nix_curtail import nix_curtail
@@ -14369,6 +14370,7 @@ PACKAGES: Map[str, Package] = Map([
   ('curseofwar', nix_curseofwar),
   ('curseradio', nix_curseradio),
   ('cursewords', nix_cursewords),
+  ('cursor', nix_cursor),
   ('cursor-cli', nix_cursor_cli),
   ('cursor-clip', nix_cursor_clip),
   ('curtail', nix_curtail),

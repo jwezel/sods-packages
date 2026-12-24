@@ -30922,6 +30922,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cursewords"
   },
+  "cursor": {
+    "attr": "code-cursor",
+    "module": "nix_cursor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cursor"
+  },
   "cursor-cli": {
     "attr": "cursor-cli",
     "module": "nix_cursor_cli",
