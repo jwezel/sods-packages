@@ -16,13 +16,11 @@ from sods_packages.imported.nix_highs import nix_highs
 from sods_packages.imported.nix_mumps import nix_mumps
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_blasfeo import nix_blasfeo
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_fatrop import nix_fatrop
 from sods_packages.imported.nix_cbc import nix_cbc
 from sods_packages.imported.nix_osqp import nix_osqp
 from sods_packages.imported.nix_sleqp import nix_sleqp
 from sods_packages.imported.nix_clp import nix_clp
-from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_superscs import nix_superscs
 
 nix_casadi = package(
@@ -49,13 +47,11 @@ nix_casadi = package(
     nix_mumps,
     nix_swig,
     nix_blasfeo,
-    nix_cmake,
     nix_fatrop,
     nix_cbc,
     nix_osqp,
     nix_sleqp,
     nix_clp,
-    nix_ninja,
     nix_superscs,
   ),
   impure_host_toolchain=True,
