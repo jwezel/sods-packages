@@ -4,26 +4,20 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_cmake import nix_cmake
-from sods_packages.imported.nix_python3 import nix_python3
 
 nix_catch2 = package(
   name='catch2',
-  version='3.16.1',
+  version='2.13.10',
   source=origin(
     name='source',
-    sha256='15f02ig7rwq2m3xgmb78v911f8pwld3rnjmqagbhhqxnbbf9vdag',
-    url='https://github.com/catchorg/Catch2/archive/refs/tags/v3.16.1.tar.gz',
+    sha256='1dcwp41963vga22hm32hj609wxgfn0a6p9impcw8dxqj477gcx2y',
+    url='https://github.com/catchorg/Catch2/archive/refs/tags/v2.13.10.tar.gz',
     recursive=True,
     directory=True,
   ),
   build_system=cmake_build_system,
-  inputs=(
-    nix_cmake,
-    nix_python3,
-  ),
   impure_host_toolchain=True,
-  synopsis='Modern, C++-native, test framework for unit-tests',
-  home_page='https://github.com/catchorg/Catch2',
+  synopsis='Multi-paradigm automated test framework for C++ and Objective-C (and, maybe, C)',
+  home_page='http://catch-lib.net',
   license='BSL-1.0',
 )
