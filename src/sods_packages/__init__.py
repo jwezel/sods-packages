@@ -480,6 +480,7 @@ from sods_packages.imported.nix_Humanizer_Core_zh_CN import nix_Humanizer_Core_z
 from sods_packages.imported.nix_Humanizer_Core_zh_Hans import nix_Humanizer_Core_zh_Hans
 from sods_packages.imported.nix_Humanizer_Core_zh_Hant import nix_Humanizer_Core_zh_Hant
 from sods_packages.imported.nix_ICSharpCode_Decompiler import nix_ICSharpCode_Decompiler
+from sods_packages.imported.nix_ILRepack_Lib import nix_ILRepack_Lib
 from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
 from sods_packages.imported.nix_IO_Compress_Brotli import nix_IO_Compress_Brotli
 from sods_packages.imported.nix_IO_HTML import nix_IO_HTML
@@ -586,11 +587,14 @@ from sods_packages.imported.nix_Microsoft_Build_Tasks_Git import nix_Microsoft_B
 from sods_packages.imported.nix_Microsoft_Build_Utilities_Core import nix_Microsoft_Build_Utilities_Core
 from sods_packages.imported.nix_Microsoft_CSharp import nix_Microsoft_CSharp
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers import nix_Microsoft_CodeAnalysis_Analyzers
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers_3_11_0 import nix_Microsoft_CodeAnalysis_Analyzers_3_11_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_BannedApiAnalyzers import nix_Microsoft_CodeAnalysis_BannedApiAnalyzers
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp import nix_Microsoft_CodeAnalysis_CSharp
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_4_13_0 import nix_Microsoft_CodeAnalysis_CSharp_4_13_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_Scripting import nix_Microsoft_CodeAnalysis_CSharp_Scripting
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_Workspaces import nix_Microsoft_CodeAnalysis_CSharp_Workspaces
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common import nix_Microsoft_CodeAnalysis_Common
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_4_13_0 import nix_Microsoft_CodeAnalysis_Common_4_13_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_ResxSourceGenerator import nix_Microsoft_CodeAnalysis_ResxSourceGenerator
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Scripting_Common import nix_Microsoft_CodeAnalysis_Scripting_Common
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_Common import nix_Microsoft_CodeAnalysis_Workspaces_Common
@@ -1006,6 +1010,7 @@ from sods_packages.imported.nix_System_Collections_Immutable import nix_System_C
 from sods_packages.imported.nix_System_Collections_NonGeneric import nix_System_Collections_NonGeneric
 from sods_packages.imported.nix_System_Collections_Specialized import nix_System_Collections_Specialized
 from sods_packages.imported.nix_System_CommandLine import nix_System_CommandLine
+from sods_packages.imported.nix_System_CommandLine_2_0_0 import nix_System_CommandLine_2_0_0
 from sods_packages.imported.nix_System_CommandLine_NamingConventionBinder import nix_System_CommandLine_NamingConventionBinder
 from sods_packages.imported.nix_System_ComponentModel import nix_System_ComponentModel
 from sods_packages.imported.nix_System_ComponentModel_Annotations import nix_System_ComponentModel_Annotations
@@ -1231,6 +1236,7 @@ from sods_packages.imported.nix_XS_Parse_Sublike import nix_XS_Parse_Sublike
 from sods_packages.imported.nix_Xaml_Behaviors import nix_Xaml_Behaviors
 from sods_packages.imported.nix_YAML_LibYAML import nix_YAML_LibYAML
 from sods_packages.imported.nix_YAML_Tiny import nix_YAML_Tiny
+from sods_packages.imported.nix_YamlDotNet import nix_YamlDotNet
 from sods_packages.imported.nix_YoutubeExplode import nix_YoutubeExplode
 from sods_packages.imported.nix_ZstdSharp_Port import nix_ZstdSharp_Port
 from sods_packages.imported.nix_a_keys_path import nix_a_keys_path
@@ -6438,8 +6444,29 @@ from sods_packages.imported.nix_emitter import nix_emitter
 from sods_packages.imported.nix_emma import nix_emma
 from sods_packages.imported.nix_emmet_language_server import nix_emmet_language_server
 from sods_packages.imported.nix_emmet_ls import nix_emmet_ls
+from sods_packages.imported.nix_emmy_lua_code_style import nix_emmy_lua_code_style
+from sods_packages.imported.nix_emmylua_check import nix_emmylua_check
+from sods_packages.imported.nix_emmylua_doc_cli import nix_emmylua_doc_cli
+from sods_packages.imported.nix_emmylua_formatter import nix_emmylua_formatter
+from sods_packages.imported.nix_emmylua_ls import nix_emmylua_ls
+from sods_packages.imported.nix_emocli import nix_emocli
 from sods_packages.imported.nix_emoji import nix_emoji
+from sods_packages.imported.nix_emoji_picker import nix_emoji_picker
+from sods_packages.imported.nix_emoji_runner import nix_emoji_runner
+from sods_packages.imported.nix_emojify import nix_emojify
+from sods_packages.imported.nix_emojipick import nix_emojipick
 from sods_packages.imported.nix_emojis import nix_emojis
+from sods_packages.imported.nix_emote import nix_emote
+from sods_packages.imported.nix_empire_compiler import nix_empire_compiler
+from sods_packages.imported.nix_emplace import nix_emplace
+from sods_packages.imported.nix_empserver import nix_empserver
+from sods_packages.imported.nix_emptty import nix_emptty
+from sods_packages.imported.nix_empty import nix_empty
+from sods_packages.imported.nix_empty_epsilon import nix_empty_epsilon
+from sods_packages.imported.nix_emscripten import nix_emscripten
+from sods_packages.imported.nix_emu2 import nix_emu2
+from sods_packages.imported.nix_emuflight_configurator import nix_emuflight_configurator
+from sods_packages.imported.nix_emulsion import nix_emulsion
 from sods_packages.imported.nix_enchant import nix_enchant
 from sods_packages.imported.nix_enet import nix_enet
 from sods_packages.imported.nix_entropy import nix_entropy
@@ -6699,6 +6726,7 @@ from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_glibmm import nix_glibmm
 from sods_packages.imported.nix_glibmm_2_90_0 import nix_glibmm_2_90_0
 from sods_packages.imported.nix_glm import nix_glm
+from sods_packages.imported.nix_glm_1_0_1 import nix_glm_1_0_1
 from sods_packages.imported.nix_glog import nix_glog
 from sods_packages.imported.nix_glpng import nix_glpng
 from sods_packages.imported.nix_glslang import nix_glslang
@@ -7157,6 +7185,7 @@ from sods_packages.imported.nix_kparts import nix_kparts
 from sods_packages.imported.nix_kpmcore import nix_kpmcore
 from sods_packages.imported.nix_krb5 import nix_krb5
 from sods_packages.imported.nix_kronosnet import nix_kronosnet
+from sods_packages.imported.nix_krunner import nix_krunner
 from sods_packages.imported.nix_kservice import nix_kservice
 from sods_packages.imported.nix_kstatusnotifieritem import nix_kstatusnotifieritem
 from sods_packages.imported.nix_ksvg import nix_ksvg
@@ -8929,6 +8958,7 @@ from sods_packages.imported.nix_sepaxml import nix_sepaxml
 from sods_packages.imported.nix_serd import nix_serd
 from sods_packages.imported.nix_serialdv import nix_serialdv
 from sods_packages.imported.nix_serialise import nix_serialise
+from sods_packages.imported.nix_serious_proton import nix_serious_proton
 from sods_packages.imported.nix_servant import nix_servant
 from sods_packages.imported.nix_servant_server import nix_servant_server
 from sods_packages.imported.nix_service_identity import nix_service_identity
@@ -8946,6 +8976,7 @@ from sods_packages.imported.nix_sexpdata import nix_sexpdata
 from sods_packages.imported.nix_sexplib import nix_sexplib
 from sods_packages.imported.nix_sexplib0 import nix_sexplib0
 from sods_packages.imported.nix_sfml import nix_sfml
+from sods_packages.imported.nix_sfml_3_0_2 import nix_sfml_3_0_2
 from sods_packages.imported.nix_sfsexp import nix_sfsexp
 from sods_packages.imported.nix_sh import nix_sh
 from sods_packages.imported.nix_sha import nix_sha
@@ -10165,6 +10196,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Humanizer.Core.zh-Hans', nix_Humanizer_Core_zh_Hans),
   ('Humanizer.Core.zh-Hant', nix_Humanizer_Core_zh_Hant),
   ('ICSharpCode.Decompiler', nix_ICSharpCode_Decompiler),
+  ('ILRepack.Lib', nix_ILRepack_Lib),
   ('IO-Compress', nix_IO_Compress),
   ('IO-Compress-Brotli', nix_IO_Compress_Brotli),
   ('IO-HTML', nix_IO_HTML),
@@ -10271,11 +10303,14 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Build.Utilities.Core', nix_Microsoft_Build_Utilities_Core),
   ('Microsoft.CSharp', nix_Microsoft_CSharp),
   ('Microsoft.CodeAnalysis.Analyzers', nix_Microsoft_CodeAnalysis_Analyzers),
+  ('Microsoft.CodeAnalysis.Analyzers-3.11.0', nix_Microsoft_CodeAnalysis_Analyzers_3_11_0),
   ('Microsoft.CodeAnalysis.BannedApiAnalyzers', nix_Microsoft_CodeAnalysis_BannedApiAnalyzers),
   ('Microsoft.CodeAnalysis.CSharp', nix_Microsoft_CodeAnalysis_CSharp),
+  ('Microsoft.CodeAnalysis.CSharp-4.13.0', nix_Microsoft_CodeAnalysis_CSharp_4_13_0),
   ('Microsoft.CodeAnalysis.CSharp.Scripting', nix_Microsoft_CodeAnalysis_CSharp_Scripting),
   ('Microsoft.CodeAnalysis.CSharp.Workspaces', nix_Microsoft_CodeAnalysis_CSharp_Workspaces),
   ('Microsoft.CodeAnalysis.Common', nix_Microsoft_CodeAnalysis_Common),
+  ('Microsoft.CodeAnalysis.Common-4.13.0', nix_Microsoft_CodeAnalysis_Common_4_13_0),
   ('Microsoft.CodeAnalysis.ResxSourceGenerator', nix_Microsoft_CodeAnalysis_ResxSourceGenerator),
   ('Microsoft.CodeAnalysis.Scripting.Common', nix_Microsoft_CodeAnalysis_Scripting_Common),
   ('Microsoft.CodeAnalysis.Workspaces.Common', nix_Microsoft_CodeAnalysis_Workspaces_Common),
@@ -10691,6 +10726,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Collections.NonGeneric', nix_System_Collections_NonGeneric),
   ('System.Collections.Specialized', nix_System_Collections_Specialized),
   ('System.CommandLine', nix_System_CommandLine),
+  ('System.CommandLine-2.0.0', nix_System_CommandLine_2_0_0),
   ('System.CommandLine.NamingConventionBinder', nix_System_CommandLine_NamingConventionBinder),
   ('System.ComponentModel', nix_System_ComponentModel),
   ('System.ComponentModel.Annotations', nix_System_ComponentModel_Annotations),
@@ -10916,6 +10952,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Xaml.Behaviors', nix_Xaml_Behaviors),
   ('YAML-LibYAML', nix_YAML_LibYAML),
   ('YAML-Tiny', nix_YAML_Tiny),
+  ('YamlDotNet', nix_YamlDotNet),
   ('YoutubeExplode', nix_YoutubeExplode),
   ('ZstdSharp.Port', nix_ZstdSharp_Port),
   ('a-keys-path', nix_a_keys_path),
@@ -16123,8 +16160,29 @@ PACKAGES: Map[str, Package] = Map([
   ('emma', nix_emma),
   ('emmet-language-server', nix_emmet_language_server),
   ('emmet-ls', nix_emmet_ls),
+  ('emmy-lua-code-style', nix_emmy_lua_code_style),
+  ('emmylua_check', nix_emmylua_check),
+  ('emmylua_doc_cli', nix_emmylua_doc_cli),
+  ('emmylua_formatter', nix_emmylua_formatter),
+  ('emmylua_ls', nix_emmylua_ls),
+  ('emocli', nix_emocli),
   ('emoji', nix_emoji),
+  ('emoji-picker', nix_emoji_picker),
+  ('emoji-runner', nix_emoji_runner),
+  ('emojify', nix_emojify),
+  ('emojipick', nix_emojipick),
   ('emojis', nix_emojis),
+  ('emote', nix_emote),
+  ('empire-compiler', nix_empire_compiler),
+  ('emplace', nix_emplace),
+  ('empserver', nix_empserver),
+  ('emptty', nix_emptty),
+  ('empty', nix_empty),
+  ('empty-epsilon', nix_empty_epsilon),
+  ('emscripten', nix_emscripten),
+  ('emu2', nix_emu2),
+  ('emuflight-configurator', nix_emuflight_configurator),
+  ('emulsion', nix_emulsion),
   ('enchant', nix_enchant),
   ('enet', nix_enet),
   ('entropy', nix_entropy),
@@ -16384,6 +16442,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glibmm', nix_glibmm),
   ('glibmm-2.90.0', nix_glibmm_2_90_0),
   ('glm', nix_glm),
+  ('glm-1.0.1', nix_glm_1_0_1),
   ('glog', nix_glog),
   ('glpng', nix_glpng),
   ('glslang', nix_glslang),
@@ -16842,6 +16901,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kpmcore', nix_kpmcore),
   ('krb5', nix_krb5),
   ('kronosnet', nix_kronosnet),
+  ('krunner', nix_krunner),
   ('kservice', nix_kservice),
   ('kstatusnotifieritem', nix_kstatusnotifieritem),
   ('ksvg', nix_ksvg),
@@ -18614,6 +18674,7 @@ PACKAGES: Map[str, Package] = Map([
   ('serd', nix_serd),
   ('serialdv', nix_serialdv),
   ('serialise', nix_serialise),
+  ('serious-proton', nix_serious_proton),
   ('servant', nix_servant),
   ('servant-server', nix_servant_server),
   ('service-identity', nix_service_identity),
@@ -18631,6 +18692,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sexplib', nix_sexplib),
   ('sexplib0', nix_sexplib0),
   ('sfml', nix_sfml),
+  ('sfml-3.0.2', nix_sfml_3_0_2),
   ('sfsexp', nix_sfsexp),
   ('sh', nix_sh),
   ('sha', nix_sha),
