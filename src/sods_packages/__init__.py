@@ -2864,6 +2864,30 @@ from sods_packages.imported.nix_cargo_rdme import nix_cargo_rdme
 from sods_packages.imported.nix_cargo_readme import nix_cargo_readme
 from sods_packages.imported.nix_cargo_release import nix_cargo_release
 from sods_packages.imported.nix_cargo_risczero import nix_cargo_risczero
+from sods_packages.imported.nix_cargo_rr import nix_cargo_rr
+from sods_packages.imported.nix_cargo_run_bin import nix_cargo_run_bin
+from sods_packages.imported.nix_cargo_sbom import nix_cargo_sbom
+from sods_packages.imported.nix_cargo_seek import nix_cargo_seek
+from sods_packages.imported.nix_cargo_semver_checks import nix_cargo_semver_checks
+from sods_packages.imported.nix_cargo_shear import nix_cargo_shear
+from sods_packages.imported.nix_cargo_show_asm import nix_cargo_show_asm
+from sods_packages.imported.nix_cargo_shuttle import nix_cargo_shuttle
+from sods_packages.imported.nix_cargo_sonar import nix_cargo_sonar
+from sods_packages.imported.nix_cargo_sort import nix_cargo_sort
+from sods_packages.imported.nix_cargo_sort_derives import nix_cargo_sort_derives
+from sods_packages.imported.nix_cargo_spellcheck import nix_cargo_spellcheck
+from sods_packages.imported.nix_cargo_supply_chain import nix_cargo_supply_chain
+from sods_packages.imported.nix_cargo_sweep import nix_cargo_sweep
+from sods_packages.imported.nix_cargo_swift import nix_cargo_swift
+from sods_packages.imported.nix_cargo_tally import nix_cargo_tally
+from sods_packages.imported.nix_cargo_tarpaulin import nix_cargo_tarpaulin
+from sods_packages.imported.nix_cargo_temp import nix_cargo_temp
+from sods_packages.imported.nix_cargo_toml_lint import nix_cargo_toml_lint
+from sods_packages.imported.nix_cargo_typify import nix_cargo_typify
+from sods_packages.imported.nix_cargo_udeps import nix_cargo_udeps
+from sods_packages.imported.nix_cargo_ui import nix_cargo_ui
+from sods_packages.imported.nix_cargo_unfmt import nix_cargo_unfmt
+from sods_packages.imported.nix_cargo_unused_features import nix_cargo_unused_features
 from sods_packages.imported.nix_casadi import nix_casadi
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
 from sods_packages.imported.nix_casilda import nix_casilda
@@ -4840,6 +4864,7 @@ from sods_packages.imported.nix_tasty_kat import nix_tasty_kat
 from sods_packages.imported.nix_tasty_lua import nix_tasty_lua
 from sods_packages.imported.nix_tasty_quickcheck import nix_tasty_quickcheck
 from sods_packages.imported.nix_tasty_smallcheck import nix_tasty_smallcheck
+from sods_packages.imported.nix_tauri import nix_tauri
 from sods_packages.imported.nix_tcl import nix_tcl
 from sods_packages.imported.nix_tcp_wrappers import nix_tcp_wrappers
 from sods_packages.imported.nix_tdb import nix_tdb
@@ -8030,6 +8055,30 @@ PACKAGES: Map[str, Package] = Map([
   ('cargo-readme', nix_cargo_readme),
   ('cargo-release', nix_cargo_release),
   ('cargo-risczero', nix_cargo_risczero),
+  ('cargo-rr', nix_cargo_rr),
+  ('cargo-run-bin', nix_cargo_run_bin),
+  ('cargo-sbom', nix_cargo_sbom),
+  ('cargo-seek', nix_cargo_seek),
+  ('cargo-semver-checks', nix_cargo_semver_checks),
+  ('cargo-shear', nix_cargo_shear),
+  ('cargo-show-asm', nix_cargo_show_asm),
+  ('cargo-shuttle', nix_cargo_shuttle),
+  ('cargo-sonar', nix_cargo_sonar),
+  ('cargo-sort', nix_cargo_sort),
+  ('cargo-sort-derives', nix_cargo_sort_derives),
+  ('cargo-spellcheck', nix_cargo_spellcheck),
+  ('cargo-supply-chain', nix_cargo_supply_chain),
+  ('cargo-sweep', nix_cargo_sweep),
+  ('cargo-swift', nix_cargo_swift),
+  ('cargo-tally', nix_cargo_tally),
+  ('cargo-tarpaulin', nix_cargo_tarpaulin),
+  ('cargo-temp', nix_cargo_temp),
+  ('cargo-toml-lint', nix_cargo_toml_lint),
+  ('cargo-typify', nix_cargo_typify),
+  ('cargo-udeps', nix_cargo_udeps),
+  ('cargo-ui', nix_cargo_ui),
+  ('cargo-unfmt', nix_cargo_unfmt),
+  ('cargo-unused-features', nix_cargo_unused_features),
   ('casadi', nix_casadi),
   ('case-insensitive', nix_case_insensitive),
   ('casilda', nix_casilda),
@@ -10006,6 +10055,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tasty-lua', nix_tasty_lua),
   ('tasty-quickcheck', nix_tasty_quickcheck),
   ('tasty-smallcheck', nix_tasty_smallcheck),
+  ('tauri', nix_tauri),
   ('tcl', nix_tcl),
   ('tcp-wrappers', nix_tcp_wrappers),
   ('tdb', nix_tdb),

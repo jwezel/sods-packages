@@ -17431,6 +17431,150 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cargo_risczero"
   },
+  "cargo-rr": {
+    "attr": "cargo-rr",
+    "module": "nix_cargo_rr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_rr"
+  },
+  "cargo-run-bin": {
+    "attr": "cargo-run-bin",
+    "module": "nix_cargo_run_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_run_bin"
+  },
+  "cargo-sbom": {
+    "attr": "cargo-sbom",
+    "module": "nix_cargo_sbom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_sbom"
+  },
+  "cargo-seek": {
+    "attr": "cargo-seek",
+    "module": "nix_cargo_seek",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_seek"
+  },
+  "cargo-semver-checks": {
+    "attr": "cargo-semver-checks",
+    "module": "nix_cargo_semver_checks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_semver_checks"
+  },
+  "cargo-shear": {
+    "attr": "cargo-shear",
+    "module": "nix_cargo_shear",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_shear"
+  },
+  "cargo-show-asm": {
+    "attr": "cargo-show-asm",
+    "module": "nix_cargo_show_asm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_show_asm"
+  },
+  "cargo-shuttle": {
+    "attr": "cargo-shuttle",
+    "module": "nix_cargo_shuttle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_shuttle"
+  },
+  "cargo-sonar": {
+    "attr": "cargo-sonar",
+    "module": "nix_cargo_sonar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_sonar"
+  },
+  "cargo-sort": {
+    "attr": "cargo-sort",
+    "module": "nix_cargo_sort",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_sort"
+  },
+  "cargo-sort-derives": {
+    "attr": "cargo-sort-derives",
+    "module": "nix_cargo_sort_derives",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_sort_derives"
+  },
+  "cargo-spellcheck": {
+    "attr": "cargo-spellcheck",
+    "module": "nix_cargo_spellcheck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_spellcheck"
+  },
+  "cargo-supply-chain": {
+    "attr": "cargo-supply-chain",
+    "module": "nix_cargo_supply_chain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_supply_chain"
+  },
+  "cargo-sweep": {
+    "attr": "cargo-sweep",
+    "module": "nix_cargo_sweep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_sweep"
+  },
+  "cargo-swift": {
+    "attr": "cargo-swift",
+    "module": "nix_cargo_swift",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_swift"
+  },
+  "cargo-tally": {
+    "attr": "cargo-tally",
+    "module": "nix_cargo_tally",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_tally"
+  },
+  "cargo-tarpaulin": {
+    "attr": "cargo-tarpaulin",
+    "module": "nix_cargo_tarpaulin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_tarpaulin"
+  },
+  "cargo-temp": {
+    "attr": "cargo-temp",
+    "module": "nix_cargo_temp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_temp"
+  },
+  "cargo-toml-lint": {
+    "attr": "cargo-toml-lint",
+    "module": "nix_cargo_toml_lint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_toml_lint"
+  },
+  "cargo-typify": {
+    "attr": "cargo-typify",
+    "module": "nix_cargo_typify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_typify"
+  },
+  "cargo-udeps": {
+    "attr": "cargo-udeps",
+    "module": "nix_cargo_udeps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_udeps"
+  },
+  "cargo-ui": {
+    "attr": "cargo-ui",
+    "module": "nix_cargo_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_ui"
+  },
+  "cargo-unfmt": {
+    "attr": "cargo-unfmt",
+    "module": "nix_cargo_unfmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_unfmt"
+  },
+  "cargo-unused-features": {
+    "attr": "cargo-unused-features",
+    "module": "nix_cargo_unused_features",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cargo_unused_features"
+  },
   "casadi": {
     "attr": "dependency:/nix/store/9wp7gv4isdcav5iijr5f1ywffk70zqmd-casadi-3.8.1.drv",
     "module": "nix_casadi",
@@ -29292,6 +29436,12 @@
     "module": "nix_tasty_smallcheck",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tasty_smallcheck"
+  },
+  "tauri": {
+    "attr": "cargo-tauri",
+    "module": "nix_tauri",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tauri"
   },
   "tcl": {
     "attr": "dependency:/nix/store/xrac80jrc18sn6h56zpj7wpmbf910m4f-tcl-8.6.16.drv",
