@@ -9550,6 +9550,9 @@
     "variable": "nix_archipelago"
   },
   "archisteamfarm": {
+    "aliases": [
+      "ArchiSteamFarm"
+    ],
     "attr": "archisteamfarm",
     "module": "nix_archisteamfarm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -14401,6 +14404,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_biscuit_cli"
   },
+  "bisonc++": {
+    "attr": "bisoncpp",
+    "module": "nix_bisonc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bisonc"
+  },
   "bisq1": {
     "attr": "bisq1",
     "module": "nix_bisq1",
@@ -15355,6 +15364,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bobby"
   },
+  "bobcat": {
+    "attr": "bobcat",
+    "module": "nix_bobcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bobcat"
+  },
   "bobgen": {
     "attr": "bobgen",
     "module": "nix_bobgen",
@@ -16033,6 +16048,9 @@
     "variable": "nix_brakeman"
   },
   "brasero": {
+    "aliases": [
+      "brasero-unwrapped"
+    ],
     "attr": "brasero",
     "module": "nix_brasero",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -16905,6 +16923,9 @@
     "variable": "nix_build2_bootstrap"
   },
   "buildah": {
+    "aliases": [
+      "buildah-unwrapped"
+    ],
     "attr": "buildah",
     "module": "nix_buildah",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -26767,6 +26788,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flatpak"
   },
+  "flexc++": {
+    "attr": "dependency:/nix/store/8ppyb5pqfal2pyl7gqy9v8s7s6pg9cki-flexc++-2.05.00.drv",
+    "module": "nix_flexc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flexc"
+  },
   "flexcache": {
     "attr": "dependency:/nix/store/8lwg777ac18nigd2b70rn8wjzr3b74fw-python3.14-flexcache-0.3.drv",
     "module": "nix_flexcache",
@@ -30762,6 +30789,12 @@
     "module": "nix_libmikmod",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmikmod"
+  },
+  "libmilter": {
+    "attr": "dependency:/nix/store/y2j0qvw4rfhvfgkslmpm5ssrlfnrxyfq-libmilter-8.18.2.drv",
+    "module": "nix_libmilter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmilter"
   },
   "libminc": {
     "attr": "dependency:/nix/store/5q061049flp7vpb5pxdbr9vwr7i1lg3z-libminc-2.5.0.drv",

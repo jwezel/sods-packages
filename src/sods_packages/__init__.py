@@ -2374,6 +2374,7 @@ from sods_packages.imported.nix_bird_lg import nix_bird_lg
 from sods_packages.imported.nix_birdtray import nix_birdtray
 from sods_packages.imported.nix_birdwatcher import nix_birdwatcher
 from sods_packages.imported.nix_biscuit_cli import nix_biscuit_cli
+from sods_packages.imported.nix_bisonc import nix_bisonc
 from sods_packages.imported.nix_bisq1 import nix_bisq1
 from sods_packages.imported.nix_bisq2 import nix_bisq2
 from sods_packages.imported.nix_bit import nix_bit
@@ -2530,6 +2531,7 @@ from sods_packages.imported.nix_boat_cli import nix_boat_cli
 from sods_packages.imported.nix_boatswain import nix_boatswain
 from sods_packages.imported.nix_bob import nix_bob
 from sods_packages.imported.nix_bobby import nix_bobby
+from sods_packages.imported.nix_bobcat import nix_bobcat
 from sods_packages.imported.nix_bobgen import nix_bobgen
 from sods_packages.imported.nix_bodoni_moda import nix_bodoni_moda
 from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
@@ -4397,6 +4399,7 @@ from sods_packages.imported.nix_flasgger import nix_flasgger
 from sods_packages.imported.nix_flask import nix_flask
 from sods_packages.imported.nix_flatbuffers import nix_flatbuffers
 from sods_packages.imported.nix_flatpak import nix_flatpak
+from sods_packages.imported.nix_flexc import nix_flexc
 from sods_packages.imported.nix_flexcache import nix_flexcache
 from sods_packages.imported.nix_flexparser import nix_flexparser
 from sods_packages.imported.nix_flint import nix_flint
@@ -5063,6 +5066,7 @@ from sods_packages.imported.nix_libmeshb import nix_libmeshb
 from sods_packages.imported.nix_libmicrodns import nix_libmicrodns
 from sods_packages.imported.nix_libmicrohttpd import nix_libmicrohttpd
 from sods_packages.imported.nix_libmikmod import nix_libmikmod
+from sods_packages.imported.nix_libmilter import nix_libmilter
 from sods_packages.imported.nix_libminc import nix_libminc
 from sods_packages.imported.nix_libmirage import nix_libmirage
 from sods_packages.imported.nix_libmms import nix_libmms
@@ -9159,6 +9163,7 @@ PACKAGES: Map[str, Package] = Map([
   ('birdtray', nix_birdtray),
   ('birdwatcher', nix_birdwatcher),
   ('biscuit-cli', nix_biscuit_cli),
+  ('bisonc++', nix_bisonc),
   ('bisq1', nix_bisq1),
   ('bisq2', nix_bisq2),
   ('bit', nix_bit),
@@ -9315,6 +9320,7 @@ PACKAGES: Map[str, Package] = Map([
   ('boatswain', nix_boatswain),
   ('bob', nix_bob),
   ('bobby', nix_bobby),
+  ('bobcat', nix_bobcat),
   ('bobgen', nix_bobgen),
   ('bodoni-moda', nix_bodoni_moda),
   ('boehm-gc', nix_boehm_gc),
@@ -11182,6 +11188,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flask', nix_flask),
   ('flatbuffers', nix_flatbuffers),
   ('flatpak', nix_flatpak),
+  ('flexc++', nix_flexc),
   ('flexcache', nix_flexcache),
   ('flexparser', nix_flexparser),
   ('flint', nix_flint),
@@ -11848,6 +11855,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmicrodns', nix_libmicrodns),
   ('libmicrohttpd', nix_libmicrohttpd),
   ('libmikmod', nix_libmikmod),
+  ('libmilter', nix_libmilter),
   ('libminc', nix_libminc),
   ('libmirage', nix_libmirage),
   ('libmms', nix_libmms),
