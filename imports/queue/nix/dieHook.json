@@ -1,0 +1,49 @@
+{
+  "attr": "dieHook",
+  "error": "die-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "die-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/wklm6z41p7vnl1a2z57ppc1nvynfpa4h-die-hook.drv": {
+        "attr": "die-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/wklm6z41p7vnl1a2z57ppc1nvynfpa4h-die-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "die-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "die-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/wklm6z41p7vnl1a2z57ppc1nvynfpa4h-die-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "die-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "die-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

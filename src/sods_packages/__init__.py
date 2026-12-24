@@ -5349,7 +5349,30 @@ from sods_packages.imported.nix_dialog import nix_dialog
 from sods_packages.imported.nix_dialogbox import nix_dialogbox
 from sods_packages.imported.nix_diamond import nix_diamond
 from sods_packages.imported.nix_diceware import nix_diceware
+from sods_packages.imported.nix_dico import nix_dico
+from sods_packages.imported.nix_dict_cc_py import nix_dict_cc_py
+from sods_packages.imported.nix_dictd import nix_dictd
+from sods_packages.imported.nix_diction import nix_diction
+from sods_packages.imported.nix_dictu import nix_dictu
+from sods_packages.imported.nix_didder import nix_didder
+from sods_packages.imported.nix_didu import nix_didu
+from sods_packages.imported.nix_didyoumean import nix_didyoumean
+from sods_packages.imported.nix_diebahn import nix_diebahn
+from sods_packages.imported.nix_diego import nix_diego
+from sods_packages.imported.nix_dieharder import nix_dieharder
+from sods_packages.imported.nix_diesel_cli import nix_diesel_cli
+from sods_packages.imported.nix_diesel_cli_ext import nix_diesel_cli_ext
 from sods_packages.imported.nix_diff_loc import nix_diff_loc
+from sods_packages.imported.nix_diff_pdf import nix_diff_pdf
+from sods_packages.imported.nix_diff_so_fancy import nix_diff_so_fancy
+from sods_packages.imported.nix_diff2html_cli import nix_diff2html_cli
+from sods_packages.imported.nix_diffedit3 import nix_diffedit3
+from sods_packages.imported.nix_diffnav import nix_diffnav
+from sods_packages.imported.nix_diffoci import nix_diffoci
+from sods_packages.imported.nix_diffoscope import nix_diffoscope
+from sods_packages.imported.nix_diffpdf import nix_diffpdf
+from sods_packages.imported.nix_diffr import nix_diffr
+from sods_packages.imported.nix_diffsitter import nix_diffsitter
 from sods_packages.imported.nix_diffstat import nix_diffstat
 from sods_packages.imported.nix_digest import nix_digest
 from sods_packages.imported.nix_digestif import nix_digestif
@@ -5752,6 +5775,7 @@ from sods_packages.imported.nix_groups import nix_groups
 from sods_packages.imported.nix_grpc import nix_grpc
 from sods_packages.imported.nix_grpcio import nix_grpcio
 from sods_packages.imported.nix_grpcio_tools import nix_grpcio_tools
+from sods_packages.imported.nix_gsasl import nix_gsasl
 from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
 from sods_packages.imported.nix_gsl import nix_gsl
 from sods_packages.imported.nix_gsm import nix_gsm
@@ -6316,6 +6340,7 @@ from sods_packages.imported.nix_libliftoff import nix_libliftoff
 from sods_packages.imported.nix_liblo import nix_liblo
 from sods_packages.imported.nix_liblqr_1 import nix_liblqr_1
 from sods_packages.imported.nix_libltc import nix_libltc
+from sods_packages.imported.nix_libmaa import nix_libmaa
 from sods_packages.imported.nix_libmad import nix_libmad
 from sods_packages.imported.nix_libmanette import nix_libmanette
 from sods_packages.imported.nix_libmateweather import nix_libmateweather
@@ -13695,7 +13720,30 @@ PACKAGES: Map[str, Package] = Map([
   ('dialogbox', nix_dialogbox),
   ('diamond', nix_diamond),
   ('diceware', nix_diceware),
+  ('dico', nix_dico),
+  ('dict.cc.py', nix_dict_cc_py),
+  ('dictd', nix_dictd),
+  ('diction', nix_diction),
+  ('dictu', nix_dictu),
+  ('didder', nix_didder),
+  ('didu', nix_didu),
+  ('didyoumean', nix_didyoumean),
+  ('diebahn', nix_diebahn),
+  ('diego', nix_diego),
+  ('dieharder', nix_dieharder),
+  ('diesel-cli', nix_diesel_cli),
+  ('diesel-cli-ext', nix_diesel_cli_ext),
   ('diff-loc', nix_diff_loc),
+  ('diff-pdf', nix_diff_pdf),
+  ('diff-so-fancy', nix_diff_so_fancy),
+  ('diff2html-cli', nix_diff2html_cli),
+  ('diffedit3', nix_diffedit3),
+  ('diffnav', nix_diffnav),
+  ('diffoci', nix_diffoci),
+  ('diffoscope', nix_diffoscope),
+  ('diffpdf', nix_diffpdf),
+  ('diffr', nix_diffr),
+  ('diffsitter', nix_diffsitter),
   ('diffstat', nix_diffstat),
   ('digest', nix_digest),
   ('digestif', nix_digestif),
@@ -14098,6 +14146,7 @@ PACKAGES: Map[str, Package] = Map([
   ('grpc', nix_grpc),
   ('grpcio', nix_grpcio),
   ('grpcio-tools', nix_grpcio_tools),
+  ('gsasl', nix_gsasl),
   ('gsettings-desktop-schemas', nix_gsettings_desktop_schemas),
   ('gsl', nix_gsl),
   ('gsm', nix_gsm),
@@ -14662,6 +14711,7 @@ PACKAGES: Map[str, Package] = Map([
   ('liblo', nix_liblo),
   ('liblqr-1', nix_liblqr_1),
   ('libltc', nix_libltc),
+  ('libmaa', nix_libmaa),
   ('libmad', nix_libmad),
   ('libmanette', nix_libmanette),
   ('libmateweather', nix_libmateweather),
