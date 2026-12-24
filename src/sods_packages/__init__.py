@@ -789,6 +789,7 @@ from sods_packages.imported.nix_Swashbuckle_AspNetCore_Swagger import nix_Swashb
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerGen import nix_Swashbuckle_AspNetCore_SwaggerGen
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerUI import nix_Swashbuckle_AspNetCore_SwaggerUI
 from sods_packages.imported.nix_Syntax_Keyword_Try import nix_Syntax_Keyword_Try
+from sods_packages.imported.nix_Sys_CPU import nix_Sys_CPU
 from sods_packages.imported.nix_System_AppContext import nix_System_AppContext
 from sods_packages.imported.nix_System_Buffers import nix_System_Buffers
 from sods_packages.imported.nix_System_ClientModel import nix_System_ClientModel
@@ -4663,7 +4664,27 @@ from sods_packages.imported.nix_crystal import nix_crystal
 from sods_packages.imported.nix_crystal_binary import nix_crystal_binary
 from sods_packages.imported.nix_crystal_dock import nix_crystal_dock
 from sods_packages.imported.nix_crystal2nix import nix_crystal2nix
+from sods_packages.imported.nix_crystalline import nix_crystalline
+from sods_packages.imported.nix_crystfel import nix_crystfel
+from sods_packages.imported.nix_csa import nix_csa
+from sods_packages.imported.nix_csaf_tool import nix_csaf_tool
+from sods_packages.imported.nix_cscope import nix_cscope
+from sods_packages.imported.nix_csdp import nix_csdp
+from sods_packages.imported.nix_csdr import nix_csdr
 from sods_packages.imported.nix_csexp import nix_csexp
+from sods_packages.imported.nix_csfml import nix_csfml
+from sods_packages.imported.nix_cshatag import nix_cshatag
+from sods_packages.imported.nix_csmapi import nix_csmapi
+from sods_packages.imported.nix_csmith import nix_csmith
+from sods_packages.imported.nix_csol import nix_csol
+from sods_packages.imported.nix_csound import nix_csound
+from sods_packages.imported.nix_csound_manual import nix_csound_manual
+from sods_packages.imported.nix_csound_qt import nix_csound_qt
+from sods_packages.imported.nix_cspell import nix_cspell
+from sods_packages.imported.nix_css_checker import nix_css_checker
+from sods_packages.imported.nix_css_html_js_minify import nix_css_html_js_minify
+from sods_packages.imported.nix_css_variables_language_server import nix_css_variables_language_server
+from sods_packages.imported.nix_csso_cli import nix_csso_cli
 from sods_packages.imported.nix_cssselect import nix_cssselect
 from sods_packages.imported.nix_cssselect2 import nix_cssselect2
 from sods_packages.imported.nix_cstruct import nix_cstruct
@@ -4860,6 +4881,7 @@ from sods_packages.imported.nix_fastnumbers import nix_fastnumbers
 from sods_packages.imported.nix_fatrop import nix_fatrop
 from sods_packages.imported.nix_faust_cchardet import nix_faust_cchardet
 from sods_packages.imported.nix_fcft import nix_fcft
+from sods_packages.imported.nix_fdip import nix_fdip
 from sods_packages.imported.nix_fdk_aac import nix_fdk_aac
 from sods_packages.imported.nix_feedbackd import nix_feedbackd
 from sods_packages.imported.nix_feedgen import nix_feedgen
@@ -5138,6 +5160,7 @@ from sods_packages.imported.nix_haxl import nix_haxl
 from sods_packages.imported.nix_hdf import nix_hdf
 from sods_packages.imported.nix_hdf5_cpp import nix_hdf5_cpp
 from sods_packages.imported.nix_hdf5_cpp_fortran import nix_hdf5_cpp_fortran
+from sods_packages.imported.nix_hdf5_external_filter_plugins import nix_hdf5_external_filter_plugins
 from sods_packages.imported.nix_hdf5_fortran_mpi import nix_hdf5_fortran_mpi
 from sods_packages.imported.nix_hdf5_threadsafe import nix_hdf5_threadsafe
 from sods_packages.imported.nix_hdrhistogram_c import nix_hdrhistogram_c
@@ -5398,6 +5421,7 @@ from sods_packages.imported.nix_kxmlgui import nix_kxmlgui
 from sods_packages.imported.nix_kytea import nix_kytea
 from sods_packages.imported.nix_kyua import nix_kyua
 from sods_packages.imported.nix_ladspa_header import nix_ladspa_header
+from sods_packages.imported.nix_ladspa_sdk import nix_ladspa_sdk
 from sods_packages.imported.nix_lambda_term import nix_lambda_term
 from sods_packages.imported.nix_lame import nix_lame
 from sods_packages.imported.nix_langcodes import nix_langcodes
@@ -5472,6 +5496,7 @@ from sods_packages.imported.nix_libcanberra import nix_libcanberra
 from sods_packages.imported.nix_libcap import nix_libcap
 from sods_packages.imported.nix_libcap_ng import nix_libcap_ng
 from sods_packages.imported.nix_libcbor import nix_libcbor
+from sods_packages.imported.nix_libccp4 import nix_libccp4
 from sods_packages.imported.nix_libcddb import nix_libcddb
 from sods_packages.imported.nix_libcdio import nix_libcdio
 from sods_packages.imported.nix_libcdio_paranoia import nix_libcdio_paranoia
@@ -6018,6 +6043,7 @@ from sods_packages.imported.nix_mono import nix_mono
 from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
 from sods_packages.imported.nix_more_itertools import nix_more_itertools
 from sods_packages.imported.nix_moreutils import nix_moreutils
+from sods_packages.imported.nix_mosflm import nix_mosflm
 from sods_packages.imported.nix_mosquitto import nix_mosquitto
 from sods_packages.imported.nix_motif import nix_motif
 from sods_packages.imported.nix_motor import nix_motor
@@ -6027,6 +6053,7 @@ from sods_packages.imported.nix_mpg123 import nix_mpg123
 from sods_packages.imported.nix_mpmath import nix_mpmath
 from sods_packages.imported.nix_mpv import nix_mpv
 from sods_packages.imported.nix_msgpack import nix_msgpack
+from sods_packages.imported.nix_msgpack_c import nix_msgpack_c
 from sods_packages.imported.nix_msgpack_cxx import nix_msgpack_cxx
 from sods_packages.imported.nix_msgspec import nix_msgspec
 from sods_packages.imported.nix_mstore import nix_mstore
@@ -6334,6 +6361,7 @@ from sods_packages.imported.nix_pickleshare import nix_pickleshare
 from sods_packages.imported.nix_picosvg import nix_picosvg
 from sods_packages.imported.nix_pikepdf import nix_pikepdf
 from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_pinkindexer import nix_pinkindexer
 from sods_packages.imported.nix_pinocchio import nix_pinocchio
 from sods_packages.imported.nix_pint import nix_pint
 from sods_packages.imported.nix_pip import nix_pip
@@ -7387,6 +7415,7 @@ from sods_packages.imported.nix_xeve import nix_xeve
 from sods_packages.imported.nix_xfce4_dev_tools import nix_xfce4_dev_tools
 from sods_packages.imported.nix_xfconf import nix_xfconf
 from sods_packages.imported.nix_xfsprogs import nix_xfsprogs
+from sods_packages.imported.nix_xgandalf import nix_xgandalf
 from sods_packages.imported.nix_xinput import nix_xinput
 from sods_packages.imported.nix_xjadeo import nix_xjadeo
 from sods_packages.imported.nix_xkbcomp import nix_xkbcomp
@@ -8263,6 +8292,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Swashbuckle.AspNetCore.SwaggerGen', nix_Swashbuckle_AspNetCore_SwaggerGen),
   ('Swashbuckle.AspNetCore.SwaggerUI', nix_Swashbuckle_AspNetCore_SwaggerUI),
   ('Syntax-Keyword-Try', nix_Syntax_Keyword_Try),
+  ('Sys-CPU', nix_Sys_CPU),
   ('System.AppContext', nix_System_AppContext),
   ('System.Buffers', nix_System_Buffers),
   ('System.ClientModel', nix_System_ClientModel),
@@ -12137,7 +12167,27 @@ PACKAGES: Map[str, Package] = Map([
   ('crystal-binary', nix_crystal_binary),
   ('crystal-dock', nix_crystal_dock),
   ('crystal2nix', nix_crystal2nix),
+  ('crystalline', nix_crystalline),
+  ('crystfel', nix_crystfel),
+  ('csa', nix_csa),
+  ('csaf-tool', nix_csaf_tool),
+  ('cscope', nix_cscope),
+  ('csdp', nix_csdp),
+  ('csdr', nix_csdr),
   ('csexp', nix_csexp),
+  ('csfml', nix_csfml),
+  ('cshatag', nix_cshatag),
+  ('csmapi', nix_csmapi),
+  ('csmith', nix_csmith),
+  ('csol', nix_csol),
+  ('csound', nix_csound),
+  ('csound-manual', nix_csound_manual),
+  ('csound-qt', nix_csound_qt),
+  ('cspell', nix_cspell),
+  ('css-checker', nix_css_checker),
+  ('css-html-js-minify', nix_css_html_js_minify),
+  ('css-variables-language-server', nix_css_variables_language_server),
+  ('csso-cli', nix_csso_cli),
   ('cssselect', nix_cssselect),
   ('cssselect2', nix_cssselect2),
   ('cstruct', nix_cstruct),
@@ -12334,6 +12384,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fatrop', nix_fatrop),
   ('faust-cchardet', nix_faust_cchardet),
   ('fcft', nix_fcft),
+  ('fdip', nix_fdip),
   ('fdk-aac', nix_fdk_aac),
   ('feedbackd', nix_feedbackd),
   ('feedgen', nix_feedgen),
@@ -12612,6 +12663,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hdf', nix_hdf),
   ('hdf5-cpp', nix_hdf5_cpp),
   ('hdf5-cpp-fortran', nix_hdf5_cpp_fortran),
+  ('hdf5-external-filter-plugins', nix_hdf5_external_filter_plugins),
   ('hdf5-fortran-mpi', nix_hdf5_fortran_mpi),
   ('hdf5-threadsafe', nix_hdf5_threadsafe),
   ('hdrhistogram_c', nix_hdrhistogram_c),
@@ -12872,6 +12924,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kytea', nix_kytea),
   ('kyua', nix_kyua),
   ('ladspa-header', nix_ladspa_header),
+  ('ladspa-sdk', nix_ladspa_sdk),
   ('lambda-term', nix_lambda_term),
   ('lame', nix_lame),
   ('langcodes', nix_langcodes),
@@ -12946,6 +12999,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcap', nix_libcap),
   ('libcap-ng', nix_libcap_ng),
   ('libcbor', nix_libcbor),
+  ('libccp4', nix_libccp4),
   ('libcddb', nix_libcddb),
   ('libcdio', nix_libcdio),
   ('libcdio-paranoia', nix_libcdio_paranoia),
@@ -13492,6 +13546,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mono-traversable', nix_mono_traversable),
   ('more-itertools', nix_more_itertools),
   ('moreutils', nix_moreutils),
+  ('mosflm', nix_mosflm),
   ('mosquitto', nix_mosquitto),
   ('motif', nix_motif),
   ('motor', nix_motor),
@@ -13501,6 +13556,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mpmath', nix_mpmath),
   ('mpv', nix_mpv),
   ('msgpack', nix_msgpack),
+  ('msgpack-c', nix_msgpack_c),
   ('msgpack-cxx', nix_msgpack_cxx),
   ('msgspec', nix_msgspec),
   ('mstore', nix_mstore),
@@ -13808,6 +13864,7 @@ PACKAGES: Map[str, Package] = Map([
   ('picosvg', nix_picosvg),
   ('pikepdf', nix_pikepdf),
   ('pillow', nix_pillow),
+  ('pinkindexer', nix_pinkindexer),
   ('pinocchio', nix_pinocchio),
   ('pint', nix_pint),
   ('pip', nix_pip),
@@ -14861,6 +14918,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xfce4-dev-tools', nix_xfce4_dev_tools),
   ('xfconf', nix_xfconf),
   ('xfsprogs', nix_xfsprogs),
+  ('xgandalf', nix_xgandalf),
   ('xinput', nix_xinput),
   ('xjadeo', nix_xjadeo),
   ('xkbcomp', nix_xkbcomp),
