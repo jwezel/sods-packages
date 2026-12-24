@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "clang-analyzer",
   "error": "clang-analyzer: missing source hash",
+  "last_triage_error": "Main-repo fix applied in sods/imports/nix/eval-package.nix: source wrappers such as LLVM's clang-src runCommand now recover the underlying fixed-output fetch derivation's hash/mode from its .drv referenced by buildCommand string context (fixedOutputHashFromDrv + wrapperSourceHash, feeding sourceMetadata), and sods/tests/importers/test_nix.py was updated; offline pytest suite passes. clang-analyzer was re-imported and generated at sods-packages/src/sods_packages/imported/nix_clang_analyzer.py, then patched with the Nixpkgs custom install phases (copy clang/tools/scan-build and scan-view scripts, strip .bat/CMakeLists, wrap scan-build) because the project has no top-level configure. Remaining work: the dependency build chain still fails before clang-analyzer can be built \u2014 the last sods build stopped with 'build of mpdecimal-4.0.1 failed with status 2' (log: /home/j/sods-import/triage/logs/builds/sb2i8743xzww6w74q8qxwj0kybkk8gr4-mpdecimal-4.0.1.drv.log), a dependency of nix_python3. Fix mpdecimal (and any subsequent nix_perl/nix_python3 dependency build failures), then rerun the clang-analyzer build with the updated package phases to verify and promote/remove the queue entry.",
   "metadata": {
     "attr": "clang-analyzer",
     "availableOnHost": true,
