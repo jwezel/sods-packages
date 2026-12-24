@@ -1,0 +1,317 @@
+{
+  "aerospace": {
+    "attr": "aerospace",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "apple-sdk": {
+    "attr": "apple-sdk",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "apple-sdk_14": {
+    "attr": "apple-sdk_14",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "apple-sdk_15": {
+    "attr": "apple-sdk_15",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "apple-sdk_26": {
+    "attr": "apple-sdk_26",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "apple-sdk_27": {
+    "attr": "apple-sdk_27",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "arq": {
+    "attr": "arq",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "auge": {
+    "attr": "auge",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "autokbisw": {
+    "attr": "autokbisw",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "autoraise": {
+    "attr": "autoraise",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "bartender": {
+    "attr": "bartender",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "battery-toolkit": {
+    "attr": "battery-toolkit",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "bbedit": {
+    "attr": "bbedit",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "betterdisplay": {
+    "attr": "betterdisplay",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "blackhole": {
+    "attr": "blackhole",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "bluesnooze": {
+    "attr": "bluesnooze",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "bluetility": {
+    "attr": "bluetility",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "blueutil": {
+    "attr": "blueutil",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "bold": {
+    "attr": "bold",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "caffeine": {
+    "attr": "caffeine",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "calendr": {
+    "attr": "calendr",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "cctools": {
+    "attr": "cctools",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "chatgpt-classic": {
+    "attr": "chatgpt-classic",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "choose-gui": {
+    "attr": "choose-gui",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "claude-usage-tracker": {
+    "attr": "claude-usage-tracker",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "clavy": {
+    "attr": "clavy",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "clipaste": {
+    "attr": "clipaste",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "clippy-copy": {
+    "attr": "clippy-copy",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "cmux": {
+    "attr": "cmux",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "cocoapods": {
+    "attr": "cocoapods",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "cocoapods-beta": {
+    "attr": "cocoapods-beta",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "coconutbattery": {
+    "attr": "coconutbattery",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "codexbar": {
+    "attr": "codexbar",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "contacts": {
+    "attr": "contacts",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "container": {
+    "attr": "container",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "create-dmg": {
+    "attr": "create-dmg",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "crossover": {
+    "attr": "crossover",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "cyberduck": {
+    "attr": "cyberduck",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "daisydisk": {
+    "attr": "daisydisk",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "dark-mode-notify": {
+    "attr": "dark-mode-notify",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "deck-app": {
+    "attr": "deck-app",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "dedup-darwin": {
+    "attr": "dedup-darwin",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "defaultbrowser": {
+    "attr": "defaultbrowser",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "desktoppr": {
+    "attr": "desktoppr",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "discrete-scroll": {
+    "attr": "discrete-scroll",
+    "filter": {
+      "metadata.platforms": "aarch64-darwin"
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  }
+}

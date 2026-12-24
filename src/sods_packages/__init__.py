@@ -3368,6 +3368,7 @@ from sods_packages.imported.nix_cargo_apk import nix_cargo_apk
 from sods_packages.imported.nix_cargo_arc import nix_cargo_arc
 from sods_packages.imported.nix_cargo_audit import nix_cargo_audit
 from sods_packages.imported.nix_cargo_auditable import nix_cargo_auditable
+from sods_packages.imported.nix_cargo_auditable_cargo_wrapper import nix_cargo_auditable_cargo_wrapper
 from sods_packages.imported.nix_cargo_autoinherit import nix_cargo_autoinherit
 from sods_packages.imported.nix_cargo_bazel import nix_cargo_bazel
 from sods_packages.imported.nix_cargo_benchcmp import nix_cargo_benchcmp
@@ -11870,6 +11871,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cargo-arc', nix_cargo_arc),
   ('cargo-audit', nix_cargo_audit),
   ('cargo-auditable', nix_cargo_auditable),
+  ('cargo-auditable-cargo-wrapper', nix_cargo_auditable_cargo_wrapper),
   ('cargo-autoinherit', nix_cargo_autoinherit),
   ('cargo-bazel', nix_cargo_bazel),
   ('cargo-benchcmp', nix_cargo_benchcmp),
