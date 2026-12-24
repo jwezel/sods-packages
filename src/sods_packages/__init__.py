@@ -2175,9 +2175,7 @@ from sods_packages.imported.nix_aztfexport import nix_aztfexport
 from sods_packages.imported.nix_azuki import nix_azuki
 from sods_packages.imported.nix_azure_artifacts_credprovider import nix_azure_artifacts_credprovider
 from sods_packages.imported.nix_azure_cli import nix_azure_cli
-from sods_packages.imported.nix_azure_functions_core_tools import (
-  nix_azure_functions_core_tools,
-)
+from sods_packages.imported.nix_azure_functions_core_tools import nix_azure_functions_core_tools
 from sods_packages.imported.nix_azure_mcp import nix_azure_mcp
 from sods_packages.imported.nix_azure_sdk_for_cpp_core import nix_azure_sdk_for_cpp_core
 from sods_packages.imported.nix_azure_sdk_for_cpp_identity import nix_azure_sdk_for_cpp_identity
@@ -2407,6 +2405,7 @@ from sods_packages.imported.nix_bedops import nix_bedops
 from sods_packages.imported.nix_bedtools import nix_bedtools
 from sods_packages.imported.nix_bee import nix_bee
 from sods_packages.imported.nix_beebeep import nix_beebeep
+from sods_packages.imported.nix_beeper import nix_beeper
 from sods_packages.imported.nix_beecrypt import nix_beecrypt
 from sods_packages.imported.nix_beedii import nix_beedii
 from sods_packages.imported.nix_beefi import nix_beefi
@@ -9765,6 +9764,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bedtools', nix_bedtools),
   ('bee', nix_bee),
   ('beebeep', nix_beebeep),
+  ('beeper', nix_beeper),
   ('beecrypt', nix_beecrypt),
   ('beedii', nix_beedii),
   ('beefi', nix_beefi),
