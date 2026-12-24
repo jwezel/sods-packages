@@ -136,10 +136,13 @@ from sods_packages.imported.nix_ChasingBottoms import nix_ChasingBottoms
 from sods_packages.imported.nix_Class_Accessor import nix_Class_Accessor
 from sods_packages.imported.nix_Class_Data_Inheritable import nix_Class_Data_Inheritable
 from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_Class_Method_Modifiers import nix_Class_Method_Modifiers
 from sods_packages.imported.nix_Class_Singleton import nix_Class_Singleton
 from sods_packages.imported.nix_Class_Tiny import nix_Class_Tiny
 from sods_packages.imported.nix_ClassiCube import nix_ClassiCube
 from sods_packages.imported.nix_CliWrap import nix_CliWrap
+from sods_packages.imported.nix_Clipper import nix_Clipper
+from sods_packages.imported.nix_Cloak import nix_Cloak
 from sods_packages.imported.nix_Clone import nix_Clone
 from sods_packages.imported.nix_CocoR import nix_CocoR
 from sods_packages.imported.nix_CommandLineParser import nix_CommandLineParser
@@ -377,6 +380,7 @@ from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
 from sods_packages.imported.nix_Mojo_DOM58 import nix_Mojo_DOM58
 from sods_packages.imported.nix_Mono_TextTemplating import nix_Mono_TextTemplating
 from sods_packages.imported.nix_Mono_Unix import nix_Mono_Unix
+from sods_packages.imported.nix_Moo import nix_Moo
 from sods_packages.imported.nix_Moq import nix_Moq
 from sods_packages.imported.nix_Mozilla_CA import nix_Mozilla_CA
 from sods_packages.imported.nix_NAudio_Core import nix_NAudio_Core
@@ -434,6 +438,7 @@ from sods_packages.imported.nix_OpenMcdf import nix_OpenMcdf
 from sods_packages.imported.nix_Otp_NET import nix_Otp_NET
 from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
 from sods_packages.imported.nix_PadWalker import nix_PadWalker
+from sods_packages.imported.nix_Parallel_ForkManager import nix_Parallel_ForkManager
 from sods_packages.imported.nix_Params_Validate import nix_Params_Validate
 from sods_packages.imported.nix_Params_ValidationCompiler import nix_Params_ValidationCompiler
 from sods_packages.imported.nix_Parse_RecDescent import nix_Parse_RecDescent
@@ -3489,8 +3494,29 @@ from sods_packages.imported.nix_cliphist import nix_cliphist
 from sods_packages.imported.nix_clipman import nix_clipman
 from sods_packages.imported.nix_clipmenu import nix_clipmenu
 from sods_packages.imported.nix_clipnotify import nix_clipnotify
+from sods_packages.imported.nix_clipp import nix_clipp
 from sods_packages.imported.nix_clipper2 import nix_clipper2
+from sods_packages.imported.nix_clippy import nix_clippy
+from sods_packages.imported.nix_clippy_sarif import nix_clippy_sarif
+from sods_packages.imported.nix_clipqr import nix_clipqr
+from sods_packages.imported.nix_cliproxyapi import nix_cliproxyapi
+from sods_packages.imported.nix_clips import nix_clips
+from sods_packages.imported.nix_clipse import nix_clipse
+from sods_packages.imported.nix_clipse_x11 import nix_clipse_x11
+from sods_packages.imported.nix_clipster import nix_clipster
+from sods_packages.imported.nix_cliqr import nix_cliqr
+from sods_packages.imported.nix_cliquer import nix_cliquer
+from sods_packages.imported.nix_cliscord import nix_cliscord
+from sods_packages.imported.nix_clisp import nix_clisp
+from sods_packages.imported.nix_clive import nix_clive
+from sods_packages.imported.nix_clj_kondo import nix_clj_kondo
+from sods_packages.imported.nix_cljfmt import nix_cljfmt
+from sods_packages.imported.nix_cljstyle import nix_cljstyle
+from sods_packages.imported.nix_cln import nix_cln
+from sods_packages.imported.nix_cloak import nix_cloak
+from sods_packages.imported.nix_cloc import nix_cloc
 from sods_packages.imported.nix_clock import nix_clock
+from sods_packages.imported.nix_clock_rs import nix_clock_rs
 from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
 from sods_packages.imported.nix_clp import nix_clp
 from sods_packages.imported.nix_clucene_core import nix_clucene_core
@@ -4305,6 +4331,7 @@ from sods_packages.imported.nix_libexif import nix_libexif
 from sods_packages.imported.nix_libexsid import nix_libexsid
 from sods_packages.imported.nix_libfabric import nix_libfabric
 from sods_packages.imported.nix_libfaketime import nix_libfaketime
+from sods_packages.imported.nix_libffcall import nix_libffcall
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libfido2 import nix_libfido2
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
@@ -5640,6 +5667,7 @@ from sods_packages.imported.nix_trustme import nix_trustme
 from sods_packages.imported.nix_truststore import nix_truststore
 from sods_packages.imported.nix_ttfautohint import nix_ttfautohint
 from sods_packages.imported.nix_ttfautohint_py import nix_ttfautohint_py
+from sods_packages.imported.nix_ttyd import nix_ttyd
 from sods_packages.imported.nix_turtle import nix_turtle
 from sods_packages.imported.nix_twine import nix_twine
 from sods_packages.imported.nix_twisted import nix_twisted
@@ -5808,6 +5836,7 @@ from sods_packages.imported.nix_xbyak import nix_xbyak
 from sods_packages.imported.nix_xcb_imdkit import nix_xcb_imdkit
 from sods_packages.imported.nix_xcb_proto import nix_xcb_proto
 from sods_packages.imported.nix_xcb_util_xrm import nix_xcb_util_xrm
+from sods_packages.imported.nix_xclip import nix_xclip
 from sods_packages.imported.nix_xcur2png import nix_xcur2png
 from sods_packages.imported.nix_xcursorgen import nix_xcursorgen
 from sods_packages.imported.nix_xdg import nix_xdg
@@ -6026,10 +6055,13 @@ PACKAGES: Map[str, Package] = Map([
   ('Class-Accessor', nix_Class_Accessor),
   ('Class-Data-Inheritable', nix_Class_Data_Inheritable),
   ('Class-Inspector', nix_Class_Inspector),
+  ('Class-Method-Modifiers', nix_Class_Method_Modifiers),
   ('Class-Singleton', nix_Class_Singleton),
   ('Class-Tiny', nix_Class_Tiny),
   ('ClassiCube', nix_ClassiCube),
   ('CliWrap', nix_CliWrap),
+  ('Clipper', nix_Clipper),
+  ('Cloak', nix_Cloak),
   ('Clone', nix_Clone),
   ('CocoR', nix_CocoR),
   ('CommandLineParser', nix_CommandLineParser),
@@ -6267,6 +6299,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Mojo-DOM58', nix_Mojo_DOM58),
   ('Mono.TextTemplating', nix_Mono_TextTemplating),
   ('Mono.Unix', nix_Mono_Unix),
+  ('Moo', nix_Moo),
   ('Moq', nix_Moq),
   ('Mozilla-CA', nix_Mozilla_CA),
   ('NAudio.Core', nix_NAudio_Core),
@@ -6324,6 +6357,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Otp.NET', nix_Otp_NET),
   ('Package-Stash', nix_Package_Stash),
   ('PadWalker', nix_PadWalker),
+  ('Parallel-ForkManager', nix_Parallel_ForkManager),
   ('Params-Validate', nix_Params_Validate),
   ('Params-ValidationCompiler', nix_Params_ValidationCompiler),
   ('Parse-RecDescent', nix_Parse_RecDescent),
@@ -9379,8 +9413,29 @@ PACKAGES: Map[str, Package] = Map([
   ('clipman', nix_clipman),
   ('clipmenu', nix_clipmenu),
   ('clipnotify', nix_clipnotify),
+  ('clipp', nix_clipp),
   ('clipper2', nix_clipper2),
+  ('clippy', nix_clippy),
+  ('clippy-sarif', nix_clippy_sarif),
+  ('clipqr', nix_clipqr),
+  ('cliproxyapi', nix_cliproxyapi),
+  ('clips', nix_clips),
+  ('clipse', nix_clipse),
+  ('clipse-x11', nix_clipse_x11),
+  ('clipster', nix_clipster),
+  ('cliqr', nix_cliqr),
+  ('cliquer', nix_cliquer),
+  ('cliscord', nix_cliscord),
+  ('clisp', nix_clisp),
+  ('clive', nix_clive),
+  ('clj-kondo', nix_clj_kondo),
+  ('cljfmt', nix_cljfmt),
+  ('cljstyle', nix_cljstyle),
+  ('cln', nix_cln),
+  ('cloak', nix_cloak),
+  ('cloc', nix_cloc),
   ('clock', nix_clock),
+  ('clock-rs', nix_clock_rs),
   ('cloudpickle', nix_cloudpickle),
   ('clp', nix_clp),
   ('clucene-core', nix_clucene_core),
@@ -10195,6 +10250,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libexsid', nix_libexsid),
   ('libfabric', nix_libfabric),
   ('libfaketime', nix_libfaketime),
+  ('libffcall', nix_libffcall),
   ('libffi', nix_libffi),
   ('libfido2', nix_libfido2),
   ('libfontenc', nix_libfontenc),
@@ -11530,6 +11586,7 @@ PACKAGES: Map[str, Package] = Map([
   ('truststore', nix_truststore),
   ('ttfautohint', nix_ttfautohint),
   ('ttfautohint-py', nix_ttfautohint_py),
+  ('ttyd', nix_ttyd),
   ('turtle', nix_turtle),
   ('twine', nix_twine),
   ('twisted', nix_twisted),
@@ -11698,6 +11755,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xcb-imdkit', nix_xcb_imdkit),
   ('xcb-proto', nix_xcb_proto),
   ('xcb-util-xrm', nix_xcb_util_xrm),
+  ('xclip', nix_xclip),
   ('xcur2png', nix_xcur2png),
   ('xcursorgen', nix_xcursorgen),
   ('xdg', nix_xdg),
