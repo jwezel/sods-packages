@@ -16681,6 +16681,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bolt_launcher"
   },
+  "bolt_19": {
+    "attr": "bolt_19",
+    "module": "nix_bolt_19",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bolt_19"
+  },
   "boltbrowser": {
     "attr": "boltbrowser",
     "module": "nix_boltbrowser",

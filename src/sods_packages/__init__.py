@@ -2748,6 +2748,7 @@ from sods_packages.imported.nix_boinctui import nix_boinctui
 from sods_packages.imported.nix_bolliedelayxt_lv2 import nix_bolliedelayxt_lv2
 from sods_packages.imported.nix_bolt import nix_bolt
 from sods_packages.imported.nix_bolt_launcher import nix_bolt_launcher
+from sods_packages.imported.nix_bolt_19 import nix_bolt_19
 from sods_packages.imported.nix_boltbrowser import nix_boltbrowser
 from sods_packages.imported.nix_bom import nix_bom
 from sods_packages.imported.nix_bombadillo import nix_bombadillo
@@ -10382,6 +10383,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bolliedelayxt.lv2', nix_bolliedelayxt_lv2),
   ('bolt', nix_bolt),
   ('bolt-launcher', nix_bolt_launcher),
+  ('bolt_19', nix_bolt_19),
   ('boltbrowser', nix_boltbrowser),
   ('bom', nix_bom),
   ('bombadillo', nix_bombadillo),
