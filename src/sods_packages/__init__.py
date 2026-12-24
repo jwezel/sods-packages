@@ -5469,8 +5469,30 @@ from sods_packages.imported.nix_discourse_mail_receiver import nix_discourse_mai
 from sods_packages.imported.nix_discover_overlay import nix_discover_overlay
 from sods_packages.imported.nix_disfetch import nix_disfetch
 from sods_packages.imported.nix_disk_filltest import nix_disk_filltest
+from sods_packages.imported.nix_disk_indicator import nix_disk_indicator
+from sods_packages.imported.nix_diskbloom import nix_diskbloom
 from sods_packages.imported.nix_diskcache import nix_diskcache
+from sods_packages.imported.nix_diskgraph import nix_diskgraph
+from sods_packages.imported.nix_disko import nix_disko
+from sods_packages.imported.nix_diskonaut_ng import nix_diskonaut_ng
+from sods_packages.imported.nix_diskrsync import nix_diskrsync
+from sods_packages.imported.nix_diskscan import nix_diskscan
+from sods_packages.imported.nix_disktree import nix_disktree
+from sods_packages.imported.nix_disktui import nix_disktui
+from sods_packages.imported.nix_diskus import nix_diskus
+from sods_packages.imported.nix_diskwatch import nix_diskwatch
+from sods_packages.imported.nix_dislocker import nix_dislocker
+from sods_packages.imported.nix_dismap import nix_dismap
+from sods_packages.imported.nix_dismember import nix_dismember
+from sods_packages.imported.nix_disnix import nix_disnix
 from sods_packages.imported.nix_disnix_web_service import nix_disnix_web_service
+from sods_packages.imported.nix_disnixos import nix_disnixos
+from sods_packages.imported.nix_disorderfs import nix_disorderfs
+from sods_packages.imported.nix_display3d import nix_display3d
+from sods_packages.imported.nix_displaycal import nix_displaycal
+from sods_packages.imported.nix_dissent import nix_dissent
+from sods_packages.imported.nix_distant import nix_distant
+from sods_packages.imported.nix_distcc import nix_distcc
 from sods_packages.imported.nix_distlib import nix_distlib
 from sods_packages.imported.nix_distribution_nixpkgs import nix_distribution_nixpkgs
 from sods_packages.imported.nix_distributive import nix_distributive
@@ -5538,6 +5560,7 @@ from sods_packages.imported.nix_dwz import nix_dwz
 from sods_packages.imported.nix_dyn import nix_dyn
 from sods_packages.imported.nix_dynarmic import nix_dynarmic
 from sods_packages.imported.nix_dyncall import nix_dyncall
+from sods_packages.imported.nix_dysnomia import nix_dysnomia
 from sods_packages.imported.nix_e2fsprogs import nix_e2fsprogs
 from sods_packages.imported.nix_easy_file import nix_easy_file
 from sods_packages.imported.nix_ebook_tools import nix_ebook_tools
@@ -7878,6 +7901,7 @@ from sods_packages.imported.nix_sop_core import nix_sop_core
 from sods_packages.imported.nix_sord import nix_sord
 from sods_packages.imported.nix_sorted_list import nix_sorted_list
 from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_sound_theme_freedesktop import nix_sound_theme_freedesktop
 from sods_packages.imported.nix_sounddevice import nix_sounddevice
 from sods_packages.imported.nix_soundtouch import nix_soundtouch
 from sods_packages.imported.nix_soupsieve import nix_soupsieve
@@ -13947,8 +13971,30 @@ PACKAGES: Map[str, Package] = Map([
   ('discover-overlay', nix_discover_overlay),
   ('disfetch', nix_disfetch),
   ('disk-filltest', nix_disk_filltest),
+  ('disk-indicator', nix_disk_indicator),
+  ('diskbloom', nix_diskbloom),
   ('diskcache', nix_diskcache),
+  ('diskgraph', nix_diskgraph),
+  ('disko', nix_disko),
+  ('diskonaut-ng', nix_diskonaut_ng),
+  ('diskrsync', nix_diskrsync),
+  ('diskscan', nix_diskscan),
+  ('disktree', nix_disktree),
+  ('disktui', nix_disktui),
+  ('diskus', nix_diskus),
+  ('diskwatch', nix_diskwatch),
+  ('dislocker', nix_dislocker),
+  ('dismap', nix_dismap),
+  ('dismember', nix_dismember),
+  ('disnix', nix_disnix),
   ('disnix-web-service', nix_disnix_web_service),
+  ('disnixos', nix_disnixos),
+  ('disorderfs', nix_disorderfs),
+  ('display3d', nix_display3d),
+  ('displaycal', nix_displaycal),
+  ('dissent', nix_dissent),
+  ('distant', nix_distant),
+  ('distcc', nix_distcc),
   ('distlib', nix_distlib),
   ('distribution-nixpkgs', nix_distribution_nixpkgs),
   ('distributive', nix_distributive),
@@ -14016,6 +14062,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dyn', nix_dyn),
   ('dynarmic', nix_dynarmic),
   ('dyncall', nix_dyncall),
+  ('dysnomia', nix_dysnomia),
   ('e2fsprogs', nix_e2fsprogs),
   ('easy-file', nix_easy_file),
   ('ebook-tools', nix_ebook_tools),
@@ -16356,6 +16403,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sord', nix_sord),
   ('sorted-list', nix_sorted_list),
   ('sortedcontainers', nix_sortedcontainers),
+  ('sound-theme-freedesktop', nix_sound_theme_freedesktop),
   ('sounddevice', nix_sounddevice),
   ('soundtouch', nix_soundtouch),
   ('soupsieve', nix_soupsieve),

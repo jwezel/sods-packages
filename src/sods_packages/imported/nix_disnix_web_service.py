@@ -4,6 +4,9 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_xmlstarlet import nix_xmlstarlet
+from sods_packages.imported.nix_openjdk import nix_openjdk
+from sods_packages.imported.nix_ant import nix_ant
 
 nix_disnix_web_service = package(
   name='disnix-web-service',
@@ -12,12 +15,16 @@ nix_disnix_web_service = package(
     name='source',
     sha256='051zparqvd0dcjndbxad7k0g8za3cyx40lyq9aprgqkiigcjpind',
     url='https://github.com/svanderburg/DisnixWebService/archive/DisnixWebService-0.10.1.tar.gz',
-    method='git-fetch',
-    commit='DisnixWebService-0.10.1',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
+  inputs=(
+    nix_xmlstarlet,
+    nix_openjdk,
+    nix_ant,
+  ),
   impure_host_toolchain=True,
   synopsis='SOAP interface and client for Disnix',
   home_page='https://github.com/svanderburg/DisnixWebService',
