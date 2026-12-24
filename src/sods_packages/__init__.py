@@ -3259,6 +3259,30 @@ from sods_packages.imported.nix_chipmunk import nix_chipmunk
 from sods_packages.imported.nix_chipsec import nix_chipsec
 from sods_packages.imported.nix_chiptrack import nix_chiptrack
 from sods_packages.imported.nix_chiri import nix_chiri
+from sods_packages.imported.nix_chirp import nix_chirp
+from sods_packages.imported.nix_chirpstack_concentratord import nix_chirpstack_concentratord
+from sods_packages.imported.nix_chirpstack_fuota_server import nix_chirpstack_fuota_server
+from sods_packages.imported.nix_chirpstack_gateway_bridge import nix_chirpstack_gateway_bridge
+from sods_packages.imported.nix_chirpstack_gateway_mesh import nix_chirpstack_gateway_mesh
+from sods_packages.imported.nix_chirpstack_mqtt_forwarder import nix_chirpstack_mqtt_forwarder
+from sods_packages.imported.nix_chirpstack_packet_multiplexer import nix_chirpstack_packet_multiplexer
+from sods_packages.imported.nix_chirpstack_rest_api import nix_chirpstack_rest_api
+from sods_packages.imported.nix_chirpstack_udp_forwarder import nix_chirpstack_udp_forwarder
+from sods_packages.imported.nix_chisel import nix_chisel
+from sods_packages.imported.nix_chkbit import nix_chkbit
+from sods_packages.imported.nix_chkcrontab import nix_chkcrontab
+from sods_packages.imported.nix_chmlib import nix_chmlib
+from sods_packages.imported.nix_chntpw import nix_chntpw
+from sods_packages.imported.nix_chocolate_doom import nix_chocolate_doom
+from sods_packages.imported.nix_cholmod_extra import nix_cholmod_extra
+from sods_packages.imported.nix_chonburi import nix_chonburi
+from sods_packages.imported.nix_choose import nix_choose
+from sods_packages.imported.nix_choparp import nix_choparp
+from sods_packages.imported.nix_chopchop import nix_chopchop
+from sods_packages.imported.nix_chow_centaur import nix_chow_centaur
+from sods_packages.imported.nix_chow_kick import nix_chow_kick
+from sods_packages.imported.nix_chow_phaser import nix_chow_phaser
+from sods_packages.imported.nix_chow_tape_model import nix_chow_tape_model
 from sods_packages.imported.nix_chromaprint import nix_chromaprint
 from sods_packages.imported.nix_cifs_utils import nix_cifs_utils
 from sods_packages.imported.nix_citeproc import nix_citeproc
@@ -8900,6 +8924,30 @@ PACKAGES: Map[str, Package] = Map([
   ('chipsec', nix_chipsec),
   ('chiptrack', nix_chiptrack),
   ('chiri', nix_chiri),
+  ('chirp', nix_chirp),
+  ('chirpstack-concentratord', nix_chirpstack_concentratord),
+  ('chirpstack-fuota-server', nix_chirpstack_fuota_server),
+  ('chirpstack-gateway-bridge', nix_chirpstack_gateway_bridge),
+  ('chirpstack-gateway-mesh', nix_chirpstack_gateway_mesh),
+  ('chirpstack-mqtt-forwarder', nix_chirpstack_mqtt_forwarder),
+  ('chirpstack-packet-multiplexer', nix_chirpstack_packet_multiplexer),
+  ('chirpstack-rest-api', nix_chirpstack_rest_api),
+  ('chirpstack-udp-forwarder', nix_chirpstack_udp_forwarder),
+  ('chisel', nix_chisel),
+  ('chkbit', nix_chkbit),
+  ('chkcrontab', nix_chkcrontab),
+  ('chmlib', nix_chmlib),
+  ('chntpw', nix_chntpw),
+  ('chocolate-doom', nix_chocolate_doom),
+  ('cholmod-extra', nix_cholmod_extra),
+  ('chonburi', nix_chonburi),
+  ('choose', nix_choose),
+  ('choparp', nix_choparp),
+  ('chopchop', nix_chopchop),
+  ('chow-centaur', nix_chow_centaur),
+  ('chow-kick', nix_chow_kick),
+  ('chow-phaser', nix_chow_phaser),
+  ('chow-tape-model', nix_chow_tape_model),
   ('chromaprint', nix_chromaprint),
   ('cifs-utils', nix_cifs_utils),
   ('citeproc', nix_citeproc),

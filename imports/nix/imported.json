@@ -19845,6 +19845,150 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_chiri"
   },
+  "chirp": {
+    "attr": "chirp",
+    "module": "nix_chirp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chirp"
+  },
+  "chirpstack-concentratord": {
+    "attr": "chirpstack-concentratord",
+    "module": "nix_chirpstack_concentratord",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chirpstack_concentratord"
+  },
+  "chirpstack-fuota-server": {
+    "attr": "chirpstack-fuota-server",
+    "module": "nix_chirpstack_fuota_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chirpstack_fuota_server"
+  },
+  "chirpstack-gateway-bridge": {
+    "attr": "chirpstack-gateway-bridge",
+    "module": "nix_chirpstack_gateway_bridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chirpstack_gateway_bridge"
+  },
+  "chirpstack-gateway-mesh": {
+    "attr": "chirpstack-gateway-mesh",
+    "module": "nix_chirpstack_gateway_mesh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chirpstack_gateway_mesh"
+  },
+  "chirpstack-mqtt-forwarder": {
+    "attr": "chirpstack-mqtt-forwarder",
+    "module": "nix_chirpstack_mqtt_forwarder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chirpstack_mqtt_forwarder"
+  },
+  "chirpstack-packet-multiplexer": {
+    "attr": "chirpstack-packet-multiplexer",
+    "module": "nix_chirpstack_packet_multiplexer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chirpstack_packet_multiplexer"
+  },
+  "chirpstack-rest-api": {
+    "attr": "chirpstack-rest-api",
+    "module": "nix_chirpstack_rest_api",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chirpstack_rest_api"
+  },
+  "chirpstack-udp-forwarder": {
+    "attr": "chirpstack-udp-forwarder",
+    "module": "nix_chirpstack_udp_forwarder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chirpstack_udp_forwarder"
+  },
+  "chisel": {
+    "attr": "chisel",
+    "module": "nix_chisel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chisel"
+  },
+  "chkbit": {
+    "attr": "chkbit",
+    "module": "nix_chkbit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chkbit"
+  },
+  "chkcrontab": {
+    "attr": "chkcrontab",
+    "module": "nix_chkcrontab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chkcrontab"
+  },
+  "chmlib": {
+    "attr": "chmlib",
+    "module": "nix_chmlib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chmlib"
+  },
+  "chntpw": {
+    "attr": "chntpw",
+    "module": "nix_chntpw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chntpw"
+  },
+  "chocolate-doom": {
+    "attr": "chocolate-doom",
+    "module": "nix_chocolate_doom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chocolate_doom"
+  },
+  "cholmod-extra": {
+    "attr": "cholmod-extra",
+    "module": "nix_cholmod_extra",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cholmod_extra"
+  },
+  "chonburi": {
+    "attr": "chonburi-font",
+    "module": "nix_chonburi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chonburi"
+  },
+  "choose": {
+    "attr": "choose",
+    "module": "nix_choose",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_choose"
+  },
+  "choparp": {
+    "attr": "choparp",
+    "module": "nix_choparp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_choparp"
+  },
+  "chopchop": {
+    "attr": "chopchop",
+    "module": "nix_chopchop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chopchop"
+  },
+  "chow-centaur": {
+    "attr": "chow-centaur",
+    "module": "nix_chow_centaur",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chow_centaur"
+  },
+  "chow-kick": {
+    "attr": "chow-kick",
+    "module": "nix_chow_kick",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chow_kick"
+  },
+  "chow-phaser": {
+    "attr": "chow-phaser",
+    "module": "nix_chow_phaser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chow_phaser"
+  },
+  "chow-tape-model": {
+    "attr": "chow-tape-model",
+    "module": "nix_chow_tape_model",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chow_tape_model"
+  },
   "chromaprint": {
     "attr": "dependency:/nix/store/jd7wwvp2qb1dlx8daw8ssqf1pnif5nqb-chromaprint-1.6.1.drv",
     "module": "nix_chromaprint",
