@@ -3328,7 +3328,28 @@ from sods_packages.imported.nix_cinnamon_settings_daemon import nix_cinnamon_set
 from sods_packages.imported.nix_cinnamon_translations import nix_cinnamon_translations
 from sods_packages.imported.nix_cinny_desktop import nix_cinny_desktop
 from sods_packages.imported.nix_cinny_unwrapped import nix_cinny_unwrapped
+from sods_packages.imported.nix_cinzel import nix_cinzel
+from sods_packages.imported.nix_cipher import nix_cipher
+from sods_packages.imported.nix_ciphey import nix_ciphey
+from sods_packages.imported.nix_circle_flags import nix_circle_flags
+from sods_packages.imported.nix_circleci_cli import nix_circleci_cli
+from sods_packages.imported.nix_circom import nix_circom
+from sods_packages.imported.nix_circt import nix_circt
+from sods_packages.imported.nix_circt_llvm import nix_circt_llvm
+from sods_packages.imported.nix_circt_sv_lang import nix_circt_sv_lang
+from sods_packages.imported.nix_circuit_artist import nix_circuit_artist
+from sods_packages.imported.nix_circumflex import nix_circumflex
+from sods_packages.imported.nix_circup import nix_circup
+from sods_packages.imported.nix_circus import nix_circus
+from sods_packages.imported.nix_cirrus_cli import nix_cirrus_cli
+from sods_packages.imported.nix_cirrusgo import nix_cirrusgo
+from sods_packages.imported.nix_cista import nix_cista
+from sods_packages.imported.nix_citations import nix_citations
 from sods_packages.imported.nix_citeproc import nix_citeproc
+from sods_packages.imported.nix_citron import nix_citron
+from sods_packages.imported.nix_civetweb import nix_civetweb
+from sods_packages.imported.nix_civicrm_core import nix_civicrm_core
+from sods_packages.imported.nix_civo import nix_civo
 from sods_packages.imported.nix_cjson import nix_cjson
 from sods_packages.imported.nix_cli11 import nix_cli11
 from sods_packages.imported.nix_click import nix_click
@@ -5083,6 +5104,7 @@ from sods_packages.imported.nix_regex_applicative import nix_regex_applicative
 from sods_packages.imported.nix_regex_base import nix_regex_base
 from sods_packages.imported.nix_regex_posix import nix_regex_posix
 from sods_packages.imported.nix_regex_tdfa import nix_regex_tdfa
+from sods_packages.imported.nix_rename import nix_rename
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_requests_toolbelt import nix_requests_toolbelt
 from sods_packages.imported.nix_resolv import nix_resolv
@@ -5692,6 +5714,7 @@ from sods_packages.imported.nix_yodl import nix_yodl
 from sods_packages.imported.nix_yojson import nix_yojson
 from sods_packages.imported.nix_youseedee import nix_youseedee
 from sods_packages.imported.nix_yuge import nix_yuge
+from sods_packages.imported.nix_z3 import nix_z3
 from sods_packages.imported.nix_zarchive import nix_zarchive
 from sods_packages.imported.nix_zenity import nix_zenity
 from sods_packages.imported.nix_zeromq import nix_zeromq
@@ -9042,7 +9065,28 @@ PACKAGES: Map[str, Package] = Map([
   ('cinnamon-translations', nix_cinnamon_translations),
   ('cinny-desktop', nix_cinny_desktop),
   ('cinny-unwrapped', nix_cinny_unwrapped),
+  ('cinzel', nix_cinzel),
+  ('cipher', nix_cipher),
+  ('ciphey', nix_ciphey),
+  ('circle-flags', nix_circle_flags),
+  ('circleci-cli', nix_circleci_cli),
+  ('circom', nix_circom),
+  ('circt', nix_circt),
+  ('circt-llvm', nix_circt_llvm),
+  ('circt-sv-lang', nix_circt_sv_lang),
+  ('circuit-artist', nix_circuit_artist),
+  ('circumflex', nix_circumflex),
+  ('circup', nix_circup),
+  ('circus', nix_circus),
+  ('cirrus-cli', nix_cirrus_cli),
+  ('cirrusgo', nix_cirrusgo),
+  ('cista', nix_cista),
+  ('citations', nix_citations),
   ('citeproc', nix_citeproc),
+  ('citron', nix_citron),
+  ('civetweb', nix_civetweb),
+  ('civicrm-core', nix_civicrm_core),
+  ('civo', nix_civo),
   ('cjson', nix_cjson),
   ('cli11', nix_cli11),
   ('click', nix_click),
@@ -10797,6 +10841,7 @@ PACKAGES: Map[str, Package] = Map([
   ('regex-base', nix_regex_base),
   ('regex-posix', nix_regex_posix),
   ('regex-tdfa', nix_regex_tdfa),
+  ('rename', nix_rename),
   ('requests', nix_requests),
   ('requests-toolbelt', nix_requests_toolbelt),
   ('resolv', nix_resolv),
@@ -11406,6 +11451,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yojson', nix_yojson),
   ('youseedee', nix_youseedee),
   ('yuge', nix_yuge),
+  ('z3', nix_z3),
   ('zarchive', nix_zarchive),
   ('zenity', nix_zenity),
   ('zeromq', nix_zeromq),

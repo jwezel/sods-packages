@@ -1,0 +1,69 @@
+{
+  "attr": "ciscoPacketTracer9",
+  "error": "cisco-packet-tracer: unsupported source URL: missing",
+  "metadata": {
+    "attr": "cisco-packet-tracer",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/gm07fih5jn3fpxaaxxfah7dk3wam7xp8-cisco-packet-tracer-9.0.1.drv": {
+        "attr": "cisco-packet-tracer",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Network simulation tool from Cisco",
+        "doCheck": false,
+        "drvPath": "/nix/store/gm07fih5jn3fpxaaxxfah7dk3wam7xp8-cisco-packet-tracer-9.0.1.drv",
+        "homepage": "https://www.netacad.com/courses/packet-tracer",
+        "license": "",
+        "name": "cisco-packet-tracer-9.0.1",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "cisco-packet-tracer",
+        "source": {
+          "name": "cisco-packet-tracer-appimage-9.0.1",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [],
+          "rev": "",
+          "sha256": "",
+          "submodules": false,
+          "url": null,
+          "urls": []
+        },
+        "version": "9.0.1"
+      }
+    },
+    "description": "Network simulation tool from Cisco",
+    "doCheck": false,
+    "drvPath": "/nix/store/gm07fih5jn3fpxaaxxfah7dk3wam7xp8-cisco-packet-tracer-9.0.1.drv",
+    "homepage": "https://www.netacad.com/courses/packet-tracer",
+    "license": "",
+    "name": "cisco-packet-tracer-9.0.1",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "cisco-packet-tracer",
+    "source": {
+      "name": "cisco-packet-tracer-appimage-9.0.1",
+      "outputHashAlgo": "",
+      "outputHashMode": "flat",
+      "resolvedUrls": [],
+      "rev": "",
+      "sha256": "",
+      "submodules": false,
+      "url": null,
+      "urls": []
+    },
+    "version": "9.0.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
