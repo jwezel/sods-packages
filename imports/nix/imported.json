@@ -33443,6 +33443,9 @@
     "variable": "nix_disnix"
   },
   "disnix-web-service": {
+    "aliases": [
+      "DisnixWebService"
+    ],
     "attr": "disnix-web-service",
     "module": "nix_disnix_web_service",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -33490,11 +33493,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_distcc"
   },
+  "distgen": {
+    "attr": "distgen",
+    "module": "nix_distgen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_distgen"
+  },
   "distlib": {
     "attr": "dependency:/nix/store/xi3if8f49d86q3raxm0ps24c6avhssj1-python3.14-distlib-0.4.3.drv",
     "module": "nix_distlib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_distlib"
+  },
+  "distrho-ports": {
+    "attr": "distrho-ports",
+    "module": "nix_distrho_ports",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_distrho_ports"
+  },
+  "distribution": {
+    "attr": "distribution",
+    "module": "nix_distribution",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_distribution"
   },
   "distribution-nixpkgs": {
     "attr": "dependency:/nix/store/kqpl0vi4p9pwjqdrkcxr2cd3ka93xlhl-distribution-nixpkgs-1.7.1.1.drv",
@@ -33514,11 +33535,89 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_distro"
   },
+  "distro-info-data": {
+    "attr": "distro-info-data",
+    "module": "nix_distro_info_data",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_distro_info_data"
+  },
+  "distrobox": {
+    "attr": "distrobox",
+    "module": "nix_distrobox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_distrobox"
+  },
+  "distrobox-tui": {
+    "attr": "distrobox-tui",
+    "module": "nix_distrobox_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_distrobox_tui"
+  },
+  "distrobuilder": {
+    "attr": "distrobuilder",
+    "module": "nix_distrobuilder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_distrobuilder"
+  },
+  "distroshelf": {
+    "attr": "distroshelf",
+    "module": "nix_distroshelf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_distroshelf"
+  },
   "distutils": {
     "attr": "dependency:/nix/store/icj69v7snwi1863sy8g7qh86d6331bvq-python3.14-distutils-83.0.0.drv",
     "module": "nix_distutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_distutils"
+  },
+  "diswall": {
+    "attr": "diswall",
+    "module": "nix_diswall",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_diswall"
+  },
+  "dit": {
+    "attr": "dit",
+    "module": "nix_dit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dit"
+  },
+  "dita-ot": {
+    "attr": "dita-ot",
+    "module": "nix_dita_ot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dita_ot"
+  },
+  "ditaa": {
+    "attr": "ditaa",
+    "module": "nix_ditaa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ditaa"
+  },
+  "diun": {
+    "attr": "diun",
+    "module": "nix_diun",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_diun"
+  },
+  "dive": {
+    "attr": "dive",
+    "module": "nix_dive",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dive"
+  },
+  "dix": {
+    "attr": "dix",
+    "module": "nix_dix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dix"
+  },
+  "diylc": {
+    "attr": "diylc",
+    "module": "nix_diylc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_diylc"
   },
   "django": {
     "attr": "dependency:/nix/store/wr52rb004f5k2hflivigz828izq5m5wr-python3.14-django-5.2.19.drv",
@@ -33531,6 +33630,36 @@
     "module": "nix_django_configurations",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_django_configurations"
+  },
+  "django-upgrade": {
+    "attr": "django-upgrade",
+    "module": "nix_django_upgrade",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_django_upgrade"
+  },
+  "djbdns": {
+    "attr": "djbdns",
+    "module": "nix_djbdns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_djbdns"
+  },
+  "djenrandom": {
+    "attr": "djenrandom",
+    "module": "nix_djenrandom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_djenrandom"
+  },
+  "djent": {
+    "attr": "djent",
+    "module": "nix_djent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_djent"
+  },
+  "djgpp": {
+    "attr": "djgpp",
+    "module": "nix_djgpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_djgpp"
   },
   "djot": {
     "attr": "dependency:/nix/store/khgxkqzgdcgssmd1jc2b8lw29qf5vlk1-djot-0.1.4.2.drv",
@@ -36393,6 +36522,12 @@
     "module": "nix_hiredis",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hiredis"
+  },
+  "hivex": {
+    "attr": "dependency:/nix/store/4y026cizp71y38p7vgwb463vgix4wgxq-hivex-1.3.24.drv",
+    "module": "nix_hivex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hivex"
   },
   "hmap": {
     "attr": "dependency:/nix/store/a0mlfv6xwfkh45pyig3gcd4kqjcihd9a-ocaml5.5.2-hmap-0.8.1.drv",
@@ -50667,6 +50802,12 @@
     "module": "nix_wildmidi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wildmidi"
+  },
+  "wimlib": {
+    "attr": "dependency:/nix/store/bklmk518vw0qlx353hs96scrwzagbzm1-wimlib-1.14.5.drv",
+    "module": "nix_wimlib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wimlib"
   },
   "wireless-tools": {
     "attr": "dependency:/nix/store/f90i3g0y6qggj38hyz7sig7qdrxacn3h-wireless-tools-30.pre9.drv",

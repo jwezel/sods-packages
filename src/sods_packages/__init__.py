@@ -5494,13 +5494,34 @@ from sods_packages.imported.nix_displaycal import nix_displaycal
 from sods_packages.imported.nix_dissent import nix_dissent
 from sods_packages.imported.nix_distant import nix_distant
 from sods_packages.imported.nix_distcc import nix_distcc
+from sods_packages.imported.nix_distgen import nix_distgen
 from sods_packages.imported.nix_distlib import nix_distlib
+from sods_packages.imported.nix_distrho_ports import nix_distrho_ports
+from sods_packages.imported.nix_distribution import nix_distribution
 from sods_packages.imported.nix_distribution_nixpkgs import nix_distribution_nixpkgs
 from sods_packages.imported.nix_distributive import nix_distributive
 from sods_packages.imported.nix_distro import nix_distro
+from sods_packages.imported.nix_distro_info_data import nix_distro_info_data
+from sods_packages.imported.nix_distrobox import nix_distrobox
+from sods_packages.imported.nix_distrobox_tui import nix_distrobox_tui
+from sods_packages.imported.nix_distrobuilder import nix_distrobuilder
+from sods_packages.imported.nix_distroshelf import nix_distroshelf
 from sods_packages.imported.nix_distutils import nix_distutils
+from sods_packages.imported.nix_diswall import nix_diswall
+from sods_packages.imported.nix_dit import nix_dit
+from sods_packages.imported.nix_dita_ot import nix_dita_ot
+from sods_packages.imported.nix_ditaa import nix_ditaa
+from sods_packages.imported.nix_diun import nix_diun
+from sods_packages.imported.nix_dive import nix_dive
+from sods_packages.imported.nix_dix import nix_dix
+from sods_packages.imported.nix_diylc import nix_diylc
 from sods_packages.imported.nix_django import nix_django
 from sods_packages.imported.nix_django_configurations import nix_django_configurations
+from sods_packages.imported.nix_django_upgrade import nix_django_upgrade
+from sods_packages.imported.nix_djbdns import nix_djbdns
+from sods_packages.imported.nix_djenrandom import nix_djenrandom
+from sods_packages.imported.nix_djent import nix_djent
+from sods_packages.imported.nix_djgpp import nix_djgpp
 from sods_packages.imported.nix_djot import nix_djot
 from sods_packages.imported.nix_djvulibre import nix_djvulibre
 from sods_packages.imported.nix_dlib import nix_dlib
@@ -5978,6 +5999,7 @@ from sods_packages.imported.nix_hicolor_icon_theme import nix_hicolor_icon_theme
 from sods_packages.imported.nix_hidapi import nix_hidapi
 from sods_packages.imported.nix_highs import nix_highs
 from sods_packages.imported.nix_hiredis import nix_hiredis
+from sods_packages.imported.nix_hivex import nix_hivex
 from sods_packages.imported.nix_hmap import nix_hmap
 from sods_packages.imported.nix_hmat_oss import nix_hmat_oss
 from sods_packages.imported.nix_hnix import nix_hnix
@@ -8356,6 +8378,7 @@ from sods_packages.imported.nix_wheezy_template import nix_wheezy_template
 from sods_packages.imported.nix_wherefrom_compat import nix_wherefrom_compat
 from sods_packages.imported.nix_whisper_cpp import nix_whisper_cpp
 from sods_packages.imported.nix_wildmidi import nix_wildmidi
+from sods_packages.imported.nix_wimlib import nix_wimlib
 from sods_packages.imported.nix_wireless_tools import nix_wireless_tools
 from sods_packages.imported.nix_wireshark_cli import nix_wireshark_cli
 from sods_packages.imported.nix_witherable import nix_witherable
@@ -13997,13 +14020,34 @@ PACKAGES: Map[str, Package] = Map([
   ('dissent', nix_dissent),
   ('distant', nix_distant),
   ('distcc', nix_distcc),
+  ('distgen', nix_distgen),
   ('distlib', nix_distlib),
+  ('distrho-ports', nix_distrho_ports),
+  ('distribution', nix_distribution),
   ('distribution-nixpkgs', nix_distribution_nixpkgs),
   ('distributive', nix_distributive),
   ('distro', nix_distro),
+  ('distro-info-data', nix_distro_info_data),
+  ('distrobox', nix_distrobox),
+  ('distrobox-tui', nix_distrobox_tui),
+  ('distrobuilder', nix_distrobuilder),
+  ('distroshelf', nix_distroshelf),
   ('distutils', nix_distutils),
+  ('diswall', nix_diswall),
+  ('dit', nix_dit),
+  ('dita-ot', nix_dita_ot),
+  ('ditaa', nix_ditaa),
+  ('diun', nix_diun),
+  ('dive', nix_dive),
+  ('dix', nix_dix),
+  ('diylc', nix_diylc),
   ('django', nix_django),
   ('django-configurations', nix_django_configurations),
+  ('django-upgrade', nix_django_upgrade),
+  ('djbdns', nix_djbdns),
+  ('djenrandom', nix_djenrandom),
+  ('djent', nix_djent),
+  ('djgpp', nix_djgpp),
   ('djot', nix_djot),
   ('djvulibre', nix_djvulibre),
   ('dlib', nix_dlib),
@@ -14481,6 +14525,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hidapi', nix_hidapi),
   ('highs', nix_highs),
   ('hiredis', nix_hiredis),
+  ('hivex', nix_hivex),
   ('hmap', nix_hmap),
   ('hmat-oss', nix_hmat_oss),
   ('hnix', nix_hnix),
@@ -16859,6 +16904,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wherefrom-compat', nix_wherefrom_compat),
   ('whisper-cpp', nix_whisper_cpp),
   ('wildmidi', nix_wildmidi),
+  ('wimlib', nix_wimlib),
   ('wireless-tools', nix_wireless_tools),
   ('wireshark-cli', nix_wireshark_cli),
   ('witherable', nix_witherable),
