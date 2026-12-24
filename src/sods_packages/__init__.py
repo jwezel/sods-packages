@@ -3616,7 +3616,31 @@ from sods_packages.imported.nix_cnquery import nix_cnquery
 from sods_packages.imported.nix_cns11643_kai import nix_cns11643_kai
 from sods_packages.imported.nix_cnspec import nix_cnspec
 from sods_packages.imported.nix_cnsprcy import nix_cnsprcy
+from sods_packages.imported.nix_cnstrokeorder import nix_cnstrokeorder
+from sods_packages.imported.nix_cntb import nix_cntb
+from sods_packages.imported.nix_cntlm import nix_cntlm
+from sods_packages.imported.nix_cntr import nix_cntr
 from sods_packages.imported.nix_coal import nix_coal
+from sods_packages.imported.nix_coan import nix_coan
+from sods_packages.imported.nix_cobalt import nix_cobalt
+from sods_packages.imported.nix_cobang import nix_cobang
+from sods_packages.imported.nix_cobra_cli import nix_cobra_cli
+from sods_packages.imported.nix_coc_basedpyright import nix_coc_basedpyright
+from sods_packages.imported.nix_coc_clangd import nix_coc_clangd
+from sods_packages.imported.nix_coc_css import nix_coc_css
+from sods_packages.imported.nix_coc_diagnostic import nix_coc_diagnostic
+from sods_packages.imported.nix_coc_docker import nix_coc_docker
+from sods_packages.imported.nix_coc_emmet import nix_coc_emmet
+from sods_packages.imported.nix_coc_eslint import nix_coc_eslint
+from sods_packages.imported.nix_coc_explorer import nix_coc_explorer
+from sods_packages.imported.nix_coc_flutter import nix_coc_flutter
+from sods_packages.imported.nix_coc_git import nix_coc_git
+from sods_packages.imported.nix_coc_haxe import nix_coc_haxe
+from sods_packages.imported.nix_coc_highlight import nix_coc_highlight
+from sods_packages.imported.nix_coc_html import nix_coc_html
+from sods_packages.imported.nix_coc_java import nix_coc_java
+from sods_packages.imported.nix_coc_jest import nix_coc_jest
+from sods_packages.imported.nix_coc_json import nix_coc_json
 from sods_packages.imported.nix_code_page import nix_code_page
 from sods_packages.imported.nix_codec2 import nix_codec2
 from sods_packages.imported.nix_cogl import nix_cogl
@@ -3818,6 +3842,7 @@ from sods_packages.imported.nix_ephemeral_port_reserve import nix_ephemeral_port
 from sods_packages.imported.nix_eradicate import nix_eradicate
 from sods_packages.imported.nix_erf import nix_erf
 from sods_packages.imported.nix_erlang import nix_erlang
+from sods_packages.imported.nix_esbuild import nix_esbuild
 from sods_packages.imported.nix_espeak_ng import nix_espeak_ng
 from sods_packages.imported.nix_espmonitor import nix_espmonitor
 from sods_packages.imported.nix_eventlet import nix_eventlet
@@ -4040,7 +4065,10 @@ from sods_packages.imported.nix_gst_libav import nix_gst_libav
 from sods_packages.imported.nix_gst_plugins_bad import nix_gst_plugins_bad
 from sods_packages.imported.nix_gst_plugins_base import nix_gst_plugins_base
 from sods_packages.imported.nix_gst_plugins_good import nix_gst_plugins_good
+from sods_packages.imported.nix_gst_plugins_rs import nix_gst_plugins_rs
 from sods_packages.imported.nix_gst_plugins_ugly import nix_gst_plugins_ugly
+from sods_packages.imported.nix_gst_python import nix_gst_python
+from sods_packages.imported.nix_gst_rtsp_server import nix_gst_rtsp_server
 from sods_packages.imported.nix_gstreamer import nix_gstreamer
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
@@ -4732,6 +4760,7 @@ from sods_packages.imported.nix_lm_sensors import nix_lm_sensors
 from sods_packages.imported.nix_lmdb import nix_lmdb
 from sods_packages.imported.nix_lndir import nix_lndir
 from sods_packages.imported.nix_locket import nix_locket
+from sods_packages.imported.nix_logbook import nix_logbook
 from sods_packages.imported.nix_logging_facade import nix_logging_facade
 from sods_packages.imported.nix_logict import nix_logict
 from sods_packages.imported.nix_logs import nix_logs
@@ -5406,6 +5435,7 @@ from sods_packages.imported.nix_readme_renderer import nix_readme_renderer
 from sods_packages.imported.nix_rebar3 import nix_rebar3
 from sods_packages.imported.nix_recastai import nix_recastai
 from sods_packages.imported.nix_recv import nix_recv
+from sods_packages.imported.nix_redis import nix_redis
 from sods_packages.imported.nix_referencing import nix_referencing
 from sods_packages.imported.nix_reflection import nix_reflection
 from sods_packages.imported.nix_regex import nix_regex
@@ -5639,6 +5669,7 @@ from sods_packages.imported.nix_split import nix_split
 from sods_packages.imported.nix_splitmix import nix_splitmix
 from sods_packages.imported.nix_spooles import nix_spooles
 from sods_packages.imported.nix_spral import nix_spral
+from sods_packages.imported.nix_sqlalchemy import nix_sqlalchemy
 from sods_packages.imported.nix_sqlite_orm import nix_sqlite_orm
 from sods_packages.imported.nix_squashfs_tools import nix_squashfs_tools
 from sods_packages.imported.nix_sratom import nix_sratom
@@ -6049,6 +6080,7 @@ from sods_packages.imported.nix_youseedee import nix_youseedee
 from sods_packages.imported.nix_yuge import nix_yuge
 from sods_packages.imported.nix_z3 import nix_z3
 from sods_packages.imported.nix_zarchive import nix_zarchive
+from sods_packages.imported.nix_zbar import nix_zbar
 from sods_packages.imported.nix_zenity import nix_zenity
 from sods_packages.imported.nix_zeromq import nix_zeromq
 from sods_packages.imported.nix_zfp import nix_zfp
@@ -9686,7 +9718,31 @@ PACKAGES: Map[str, Package] = Map([
   ('cns11643-kai', nix_cns11643_kai),
   ('cnspec', nix_cnspec),
   ('cnsprcy', nix_cnsprcy),
+  ('cnstrokeorder', nix_cnstrokeorder),
+  ('cntb', nix_cntb),
+  ('cntlm', nix_cntlm),
+  ('cntr', nix_cntr),
   ('coal', nix_coal),
+  ('coan', nix_coan),
+  ('cobalt', nix_cobalt),
+  ('cobang', nix_cobang),
+  ('cobra-cli', nix_cobra_cli),
+  ('coc-basedpyright', nix_coc_basedpyright),
+  ('coc-clangd', nix_coc_clangd),
+  ('coc-css', nix_coc_css),
+  ('coc-diagnostic', nix_coc_diagnostic),
+  ('coc-docker', nix_coc_docker),
+  ('coc-emmet', nix_coc_emmet),
+  ('coc-eslint', nix_coc_eslint),
+  ('coc-explorer', nix_coc_explorer),
+  ('coc-flutter', nix_coc_flutter),
+  ('coc-git', nix_coc_git),
+  ('coc-haxe', nix_coc_haxe),
+  ('coc-highlight', nix_coc_highlight),
+  ('coc-html', nix_coc_html),
+  ('coc-java', nix_coc_java),
+  ('coc-jest', nix_coc_jest),
+  ('coc-json', nix_coc_json),
   ('code-page', nix_code_page),
   ('codec2', nix_codec2),
   ('cogl', nix_cogl),
@@ -9888,6 +9944,7 @@ PACKAGES: Map[str, Package] = Map([
   ('eradicate', nix_eradicate),
   ('erf', nix_erf),
   ('erlang', nix_erlang),
+  ('esbuild', nix_esbuild),
   ('espeak-ng', nix_espeak_ng),
   ('espmonitor', nix_espmonitor),
   ('eventlet', nix_eventlet),
@@ -10110,7 +10167,10 @@ PACKAGES: Map[str, Package] = Map([
   ('gst-plugins-bad', nix_gst_plugins_bad),
   ('gst-plugins-base', nix_gst_plugins_base),
   ('gst-plugins-good', nix_gst_plugins_good),
+  ('gst-plugins-rs', nix_gst_plugins_rs),
   ('gst-plugins-ugly', nix_gst_plugins_ugly),
+  ('gst-python', nix_gst_python),
+  ('gst-rtsp-server', nix_gst_rtsp_server),
   ('gstreamer', nix_gstreamer),
   ('gtest', nix_gtest),
   ('gtk+3', nix_gtk_3),
@@ -10802,6 +10862,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lmdb', nix_lmdb),
   ('lndir', nix_lndir),
   ('locket', nix_locket),
+  ('logbook', nix_logbook),
   ('logging-facade', nix_logging_facade),
   ('logict', nix_logict),
   ('logs', nix_logs),
@@ -11476,6 +11537,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rebar3', nix_rebar3),
   ('recastai', nix_recastai),
   ('recv', nix_recv),
+  ('redis', nix_redis),
   ('referencing', nix_referencing),
   ('reflection', nix_reflection),
   ('regex', nix_regex),
@@ -11709,6 +11771,7 @@ PACKAGES: Map[str, Package] = Map([
   ('splitmix', nix_splitmix),
   ('spooles', nix_spooles),
   ('spral', nix_spral),
+  ('sqlalchemy', nix_sqlalchemy),
   ('sqlite_orm', nix_sqlite_orm),
   ('squashfs-tools', nix_squashfs_tools),
   ('sratom', nix_sratom),
@@ -12119,6 +12182,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yuge', nix_yuge),
   ('z3', nix_z3),
   ('zarchive', nix_zarchive),
+  ('zbar', nix_zbar),
   ('zenity', nix_zenity),
   ('zeromq', nix_zeromq),
   ('zfp', nix_zfp),

@@ -12,7 +12,6 @@ from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_ghostscript_with_X import nix_ghostscript_with_X
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_graphviz import nix_graphviz
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_assimp import nix_assimp
 from sods_packages.imported.nix_qhull import nix_qhull
 from sods_packages.imported.nix_eigen import nix_eigen
@@ -38,7 +37,6 @@ nix_coal = package(
     nix_ghostscript_with_X,
     nix_boost,
     nix_graphviz,
-    nix_cmake,
     nix_assimp,
     nix_qhull,
     nix_eigen,
