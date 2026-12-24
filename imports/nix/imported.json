@@ -13331,12 +13331,6 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_atheme"
   },
-  "athens": {
-    "attr": "athens",
-    "module": "nix_athens",
-    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "variable": "nix_athens"
-  },
   "atinout": {
     "attr": "atinout",
     "module": "nix_atinout",
@@ -23261,22 +23255,6 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_centrifugo"
   },
-  "ceph": {
-    "aliases": [
-      "ceph-client",
-      "ceph-dev"
-    ],
-    "attr": "ceph",
-    "module": "nix_ceph",
-    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "variable": "nix_ceph"
-  },
-  "ceph-csi": {
-    "attr": "ceph-csi",
-    "module": "nix_ceph_csi",
-    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "variable": "nix_ceph_csi"
-  },
   "ceptre": {
     "attr": "ceptre",
     "module": "nix_ceptre",
@@ -32130,12 +32108,6 @@
     "module": "nix_davtest",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_davtest"
-  },
-  "dawarich": {
-    "attr": "dawarich",
-    "module": "nix_dawarich",
-    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "variable": "nix_dawarich"
   },
   "dawn": {
     "attr": "dawn",

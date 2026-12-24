@@ -2204,7 +2204,6 @@ from sods_packages.imported.nix_atftp import nix_atftp
 from sods_packages.imported.nix_ath9k_htc_blobless_firmware import nix_ath9k_htc_blobless_firmware
 from sods_packages.imported.nix_athas import nix_athas
 from sods_packages.imported.nix_atheme import nix_atheme
-from sods_packages.imported.nix_athens import nix_athens
 from sods_packages.imported.nix_atinout import nix_atinout
 from sods_packages.imported.nix_atkinson_hyperlegible import nix_atkinson_hyperlegible
 from sods_packages.imported.nix_atkinson_hyperlegible_mono import nix_atkinson_hyperlegible_mono
@@ -3824,8 +3823,6 @@ from sods_packages.imported.nix_censor import nix_censor
 from sods_packages.imported.nix_cent import nix_cent
 from sods_packages.imported.nix_centerpiece import nix_centerpiece
 from sods_packages.imported.nix_centrifugo import nix_centrifugo
-from sods_packages.imported.nix_ceph import nix_ceph
-from sods_packages.imported.nix_ceph_csi import nix_ceph_csi
 from sods_packages.imported.nix_ceptre import nix_ceptre
 from sods_packages.imported.nix_cerbero import nix_cerbero
 from sods_packages.imported.nix_cerberus import nix_cerberus
@@ -5274,7 +5271,6 @@ from sods_packages.imported.nix_davix_copy import nix_davix_copy
 from sods_packages.imported.nix_davmail import nix_davmail
 from sods_packages.imported.nix_davs2 import nix_davs2
 from sods_packages.imported.nix_davtest import nix_davtest
-from sods_packages.imported.nix_dawarich import nix_dawarich
 from sods_packages.imported.nix_dawn import nix_dawn
 from sods_packages.imported.nix_dawncut import nix_dawncut
 from sods_packages.imported.nix_dayon import nix_dayon
@@ -11750,7 +11746,6 @@ PACKAGES: Map[str, Package] = Map([
   ('ath9k-htc-blobless-firmware', nix_ath9k_htc_blobless_firmware),
   ('athas', nix_athas),
   ('atheme', nix_atheme),
-  ('athens', nix_athens),
   ('atinout', nix_atinout),
   ('atkinson-hyperlegible', nix_atkinson_hyperlegible),
   ('atkinson-hyperlegible-mono', nix_atkinson_hyperlegible_mono),
@@ -13370,8 +13365,6 @@ PACKAGES: Map[str, Package] = Map([
   ('cent', nix_cent),
   ('centerpiece', nix_centerpiece),
   ('centrifugo', nix_centrifugo),
-  ('ceph', nix_ceph),
-  ('ceph-csi', nix_ceph_csi),
   ('ceptre', nix_ceptre),
   ('cerbero', nix_cerbero),
   ('cerberus', nix_cerberus),
@@ -14820,7 +14813,6 @@ PACKAGES: Map[str, Package] = Map([
   ('davmail', nix_davmail),
   ('davs2', nix_davs2),
   ('davtest', nix_davtest),
-  ('dawarich', nix_dawarich),
   ('dawn', nix_dawn),
   ('dawncut', nix_dawncut),
   ('dayon', nix_dayon),
