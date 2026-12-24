@@ -4,8 +4,8 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_rocq import nix_rocq
 from sods_packages.imported.nix_dune import nix_dune
+from sods_packages.imported.nix_rocq import nix_rocq
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods.pkgs import ncurses
@@ -13,19 +13,19 @@ from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
 
 nix_coq = package(
   name='coq',
-  version='9.2.1',
+  version='9.3.1',
   source=origin(
     name='source',
-    sha256='0lvh3kxr7p812w1r1hil3hwjq8q8g8vxi05fpzlmd2ccjzwirvpk',
-    url='https://github.com/coq/coq/archive/V9.2.1.zip',
+    sha256='1r15idd27627zzirrp0jp3phn8zcp7b2wj66mkzd4hfn4kwwn30c',
+    url='https://github.com/coq/coq/archive/V9.3.1.zip',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
-    nix_rocq,
     nix_dune,
+    nix_rocq,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     ncurses,
