@@ -2979,6 +2979,7 @@ from sods_packages.imported.nix_budgie_desktop import nix_budgie_desktop
 from sods_packages.imported.nix_budgie_desktop_services import nix_budgie_desktop_services
 from sods_packages.imported.nix_budgie_desktop_view import nix_budgie_desktop_view
 from sods_packages.imported.nix_budgie_desktop_with_plugins import nix_budgie_desktop_with_plugins
+from sods_packages.imported.nix_budgie_gsettings_overrides import nix_budgie_gsettings_overrides
 from sods_packages.imported.nix_budgie_media_player_applet import nix_budgie_media_player_applet
 from sods_packages.imported.nix_budgie_session import nix_budgie_session
 from sods_packages.imported.nix_budgie_systemmonitor_applet import nix_budgie_systemmonitor_applet
@@ -10644,6 +10645,7 @@ PACKAGES: Map[str, Package] = Map([
   ('budgie-desktop-services', nix_budgie_desktop_services),
   ('budgie-desktop-view', nix_budgie_desktop_view),
   ('budgie-desktop-with-plugins', nix_budgie_desktop_with_plugins),
+  ('budgie-gsettings-overrides', nix_budgie_gsettings_overrides),
   ('budgie-media-player-applet', nix_budgie_media_player_applet),
   ('budgie-session', nix_budgie_session),
   ('budgie-systemmonitor-applet', nix_budgie_systemmonitor_applet),

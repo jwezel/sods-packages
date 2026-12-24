@@ -18107,6 +18107,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_budgie_desktop_with_plugins"
   },
+  "budgie-gsettings-overrides": {
+    "attr": "budgie-gsettings-overrides",
+    "module": "nix_budgie_gsettings_overrides",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_budgie_gsettings_overrides"
+  },
   "budgie-media-player-applet": {
     "attr": "budgie-media-player-applet",
     "module": "nix_budgie_media_player_applet",
