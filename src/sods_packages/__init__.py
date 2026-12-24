@@ -2696,6 +2696,7 @@ from sods_packages.imported.nix_bloodhound_ce import nix_bloodhound_ce
 from sods_packages.imported.nix_bloodspilot_client import nix_bloodspilot_client
 from sods_packages.imported.nix_bloodspilot_xpilot_fxi_server import nix_bloodspilot_xpilot_fxi_server
 from sods_packages.imported.nix_bloomrpc import nix_bloomrpc
+from sods_packages.imported.nix_bloop import nix_bloop
 from sods_packages.imported.nix_blowfish_tools import nix_blowfish_tools
 from sods_packages.imported.nix_blst import nix_blst
 from sods_packages.imported.nix_bluebubbles import nix_bluebubbles
@@ -10226,6 +10227,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bloodspilot-client', nix_bloodspilot_client),
   ('bloodspilot-xpilot-fxi-server', nix_bloodspilot_xpilot_fxi_server),
   ('bloomrpc', nix_bloomrpc),
+  ('bloop', nix_bloop),
   ('blowfish-tools', nix_blowfish_tools),
   ('blst', nix_blst),
   ('bluebubbles', nix_bluebubbles),
