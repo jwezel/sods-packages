@@ -3112,9 +3112,31 @@ from sods_packages.imported.nix_certigo import nix_certigo
 from sods_packages.imported.nix_certinfo import nix_certinfo
 from sods_packages.imported.nix_certinfo_go import nix_certinfo_go
 from sods_packages.imported.nix_certipy_ad import nix_certipy_ad
+from sods_packages.imported.nix_certmgr import nix_certmgr
+from sods_packages.imported.nix_certmitm import nix_certmitm
+from sods_packages.imported.nix_certspotter import nix_certspotter
+from sods_packages.imported.nix_certstrap import nix_certstrap
+from sods_packages.imported.nix_certstream_server_go import nix_certstream_server_go
+from sods_packages.imported.nix_certsync import nix_certsync
+from sods_packages.imported.nix_cewl import nix_cewl
+from sods_packages.imported.nix_cewler import nix_cewler
+from sods_packages.imported.nix_cf import nix_cf
+from sods_packages.imported.nix_cf_hero import nix_cf_hero
+from sods_packages.imported.nix_cf_terraforming import nix_cf_terraforming
+from sods_packages.imported.nix_cf_tool import nix_cf_tool
+from sods_packages.imported.nix_cf_vault import nix_cf_vault
+from sods_packages.imported.nix_cfait import nix_cfait
+from sods_packages.imported.nix_cfclient import nix_cfclient
+from sods_packages.imported.nix_cfdg import nix_cfdg
+from sods_packages.imported.nix_cfdyndns import nix_cfdyndns
+from sods_packages.imported.nix_cffconvert import nix_cffconvert
 from sods_packages.imported.nix_cffi import nix_cffi
 from sods_packages.imported.nix_cffsubr import nix_cffsubr
 from sods_packages.imported.nix_cfitsio import nix_cfitsio
+from sods_packages.imported.nix_cflow import nix_cflow
+from sods_packages.imported.nix_cfm import nix_cfm
+from sods_packages.imported.nix_cfn_changeset_viewer import nix_cfn_changeset_viewer
+from sods_packages.imported.nix_cfonts import nix_cfonts
 from sods_packages.imported.nix_cgif import nix_cgif
 from sods_packages.imported.nix_cgl import nix_cgl
 from sods_packages.imported.nix_chameleon import nix_chameleon
@@ -3293,6 +3315,7 @@ from sods_packages.imported.nix_dotconf import nix_dotconf
 from sods_packages.imported.nix_double_conversion import nix_double_conversion
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_dpkg import nix_dpkg
+from sods_packages.imported.nix_dpkt import nix_dpkt
 from sods_packages.imported.nix_draco import nix_draco
 from sods_packages.imported.nix_drat_trim import nix_drat_trim
 from sods_packages.imported.nix_dtc import nix_dtc
@@ -4218,6 +4241,7 @@ from sods_packages.imported.nix_logs import nix_logs
 from sods_packages.imported.nix_loguru import nix_loguru
 from sods_packages.imported.nix_loudmouth import nix_loudmouth
 from sods_packages.imported.nix_louvain_community import nix_louvain_community
+from sods_packages.imported.nix_lowdown import nix_lowdown
 from sods_packages.imported.nix_lpeg import nix_lpeg
 from sods_packages.imported.nix_lrdf import nix_lrdf
 from sods_packages.imported.nix_lsof import nix_lsof
@@ -4332,6 +4356,7 @@ from sods_packages.imported.nix_monad_par_extras import nix_monad_par_extras
 from sods_packages.imported.nix_monad_parallel import nix_monad_parallel
 from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
 from sods_packages.imported.nix_more_itertools import nix_more_itertools
+from sods_packages.imported.nix_moreutils import nix_moreutils
 from sods_packages.imported.nix_motif import nix_motif
 from sods_packages.imported.nix_motor import nix_motor
 from sods_packages.imported.nix_mpdecimal import nix_mpdecimal
@@ -8581,9 +8606,31 @@ PACKAGES: Map[str, Package] = Map([
   ('certinfo', nix_certinfo),
   ('certinfo-go', nix_certinfo_go),
   ('certipy-ad', nix_certipy_ad),
+  ('certmgr', nix_certmgr),
+  ('certmitm', nix_certmitm),
+  ('certspotter', nix_certspotter),
+  ('certstrap', nix_certstrap),
+  ('certstream-server-go', nix_certstream_server_go),
+  ('certsync', nix_certsync),
+  ('cewl', nix_cewl),
+  ('cewler', nix_cewler),
+  ('cf', nix_cf),
+  ('cf-hero', nix_cf_hero),
+  ('cf-terraforming', nix_cf_terraforming),
+  ('cf-tool', nix_cf_tool),
+  ('cf-vault', nix_cf_vault),
+  ('cfait', nix_cfait),
+  ('cfclient', nix_cfclient),
+  ('cfdg', nix_cfdg),
+  ('cfdyndns', nix_cfdyndns),
+  ('cffconvert', nix_cffconvert),
   ('cffi', nix_cffi),
   ('cffsubr', nix_cffsubr),
   ('cfitsio', nix_cfitsio),
+  ('cflow', nix_cflow),
+  ('cfm', nix_cfm),
+  ('cfn-changeset-viewer', nix_cfn_changeset_viewer),
+  ('cfonts', nix_cfonts),
   ('cgif', nix_cgif),
   ('cgl', nix_cgl),
   ('chameleon', nix_chameleon),
@@ -8762,6 +8809,7 @@ PACKAGES: Map[str, Package] = Map([
   ('double-conversion', nix_double_conversion),
   ('doxygen', nix_doxygen),
   ('dpkg', nix_dpkg),
+  ('dpkt', nix_dpkt),
   ('draco', nix_draco),
   ('drat-trim', nix_drat_trim),
   ('dtc', nix_dtc),
@@ -9687,6 +9735,7 @@ PACKAGES: Map[str, Package] = Map([
   ('loguru', nix_loguru),
   ('loudmouth', nix_loudmouth),
   ('louvain-community', nix_louvain_community),
+  ('lowdown', nix_lowdown),
   ('lpeg', nix_lpeg),
   ('lrdf', nix_lrdf),
   ('lsof', nix_lsof),
@@ -9801,6 +9850,7 @@ PACKAGES: Map[str, Package] = Map([
   ('monad-parallel', nix_monad_parallel),
   ('mono-traversable', nix_mono_traversable),
   ('more-itertools', nix_more_itertools),
+  ('moreutils', nix_moreutils),
   ('motif', nix_motif),
   ('motor', nix_motor),
   ('mpdecimal', nix_mpdecimal),

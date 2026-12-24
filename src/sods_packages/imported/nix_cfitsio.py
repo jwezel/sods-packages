@@ -7,7 +7,6 @@ from sods.pkgs.package import package
 from sods.pkgs import bzip2
 from sods_packages.imported.nix_curl import nix_curl
 from sods.pkgs import zlib
-from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_cfitsio = package(
   name='cfitsio',
@@ -25,7 +24,6 @@ nix_cfitsio = package(
     bzip2,
     nix_curl,
     zlib,
-    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library for reading and writing FITS data files',
