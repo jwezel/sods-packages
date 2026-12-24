@@ -1,0 +1,53 @@
+{
+  "attr": "davinci-resolve",
+  "error": "davinci-resolve: missing source metadata",
+  "metadata": {
+    "attr": "davinci-resolve",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/mjwanhnb484drfdr7qrimc3h2skwk54x-davinci-resolve-21.2.1.drv": {
+        "attr": "davinci-resolve",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Professional video editing, color, effects and audio post-processing",
+        "doCheck": false,
+        "drvPath": "/nix/store/mjwanhnb484drfdr7qrimc3h2skwk54x-davinci-resolve-21.2.1.drv",
+        "homepage": "https://www.blackmagicdesign.com/products/davinciresolve",
+        "license": "",
+        "name": "davinci-resolve-21.2.1",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "davinci-resolve",
+        "source": null,
+        "sourceReason": "missing",
+        "version": "21.2.1"
+      }
+    },
+    "description": "Professional video editing, color, effects and audio post-processing",
+    "doCheck": false,
+    "drvPath": "/nix/store/mjwanhnb484drfdr7qrimc3h2skwk54x-davinci-resolve-21.2.1.drv",
+    "homepage": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "license": "",
+    "name": "davinci-resolve-21.2.1",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "davinci-resolve",
+    "source": null,
+    "sourceReason": "missing",
+    "version": "21.2.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

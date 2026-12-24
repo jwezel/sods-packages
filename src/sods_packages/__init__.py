@@ -4976,8 +4976,26 @@ from sods_packages.imported.nix_datamash import nix_datamash
 from sods_packages.imported.nix_datamodel_code_generator import nix_datamodel_code_generator
 from sods_packages.imported.nix_datasette import nix_datasette
 from sods_packages.imported.nix_dataspell import nix_dataspell
+from sods_packages.imported.nix_datatrove import nix_datatrove
+from sods_packages.imported.nix_datatype99 import nix_datatype99
+from sods_packages.imported.nix_datefmt import nix_datefmt
+from sods_packages.imported.nix_datefudge import nix_datefudge
+from sods_packages.imported.nix_dateutils import nix_dateutils
+from sods_packages.imported.nix_datovka import nix_datovka
+from sods_packages.imported.nix_datree import nix_datree
 from sods_packages.imported.nix_dav1d import nix_dav1d
+from sods_packages.imported.nix_davfs2 import nix_davfs2
+from sods_packages.imported.nix_davis import nix_davis
+from sods_packages.imported.nix_davix import nix_davix
+from sods_packages.imported.nix_davix_copy import nix_davix_copy
+from sods_packages.imported.nix_davmail import nix_davmail
 from sods_packages.imported.nix_davs2 import nix_davs2
+from sods_packages.imported.nix_davtest import nix_davtest
+from sods_packages.imported.nix_dawarich import nix_dawarich
+from sods_packages.imported.nix_dawn import nix_dawn
+from sods_packages.imported.nix_dawncut import nix_dawncut
+from sods_packages.imported.nix_dayon import nix_dayon
+from sods_packages.imported.nix_dazel import nix_dazel
 from sods_packages.imported.nix_db import nix_db
 from sods_packages.imported.nix_dbcsr import nix_dbcsr
 from sods_packages.imported.nix_dblatex import nix_dblatex
@@ -5377,6 +5395,7 @@ from sods_packages.imported.nix_grpcio_tools import nix_grpcio_tools
 from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
 from sods_packages.imported.nix_gsl import nix_gsl
 from sods_packages.imported.nix_gsm import nix_gsm
+from sods_packages.imported.nix_gsoap import nix_gsoap
 from sods_packages.imported.nix_gsound import nix_gsound
 from sods_packages.imported.nix_gspell import nix_gspell
 from sods_packages.imported.nix_gssdp import nix_gssdp
@@ -5798,6 +5817,7 @@ from sods_packages.imported.nix_libcue import nix_libcue
 from sods_packages.imported.nix_libcupsfilters import nix_libcupsfilters
 from sods_packages.imported.nix_libcwtch import nix_libcwtch
 from sods_packages.imported.nix_libdaemon import nix_libdaemon
+from sods_packages.imported.nix_libdatovka import nix_libdatovka
 from sods_packages.imported.nix_libdatrie import nix_libdatrie
 from sods_packages.imported.nix_libdbi import nix_libdbi
 from sods_packages.imported.nix_libdbusmenu_gtk3 import nix_libdbusmenu_gtk3
@@ -6286,6 +6306,7 @@ from sods_packages.imported.nix_meshoptimizer import nix_meshoptimizer
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_meson_python import nix_meson_python
 from sods_packages.imported.nix_messagepack import nix_messagepack
+from sods_packages.imported.nix_metalang99 import nix_metalang99
 from sods_packages.imported.nix_metis import nix_metis
 from sods_packages.imported.nix_mew import nix_mew
 from sods_packages.imported.nix_mew_vi import nix_mew_vi
@@ -12812,8 +12833,26 @@ PACKAGES: Map[str, Package] = Map([
   ('datamodel-code-generator', nix_datamodel_code_generator),
   ('datasette', nix_datasette),
   ('dataspell', nix_dataspell),
+  ('datatrove', nix_datatrove),
+  ('datatype99', nix_datatype99),
+  ('datefmt', nix_datefmt),
+  ('datefudge', nix_datefudge),
+  ('dateutils', nix_dateutils),
+  ('datovka', nix_datovka),
+  ('datree', nix_datree),
   ('dav1d', nix_dav1d),
+  ('davfs2', nix_davfs2),
+  ('davis', nix_davis),
+  ('davix', nix_davix),
+  ('davix-copy', nix_davix_copy),
+  ('davmail', nix_davmail),
   ('davs2', nix_davs2),
+  ('davtest', nix_davtest),
+  ('dawarich', nix_dawarich),
+  ('dawn', nix_dawn),
+  ('dawncut', nix_dawncut),
+  ('dayon', nix_dayon),
+  ('dazel', nix_dazel),
   ('db', nix_db),
   ('dbcsr', nix_dbcsr),
   ('dblatex', nix_dblatex),
@@ -13213,6 +13252,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gsettings-desktop-schemas', nix_gsettings_desktop_schemas),
   ('gsl', nix_gsl),
   ('gsm', nix_gsm),
+  ('gsoap', nix_gsoap),
   ('gsound', nix_gsound),
   ('gspell', nix_gspell),
   ('gssdp', nix_gssdp),
@@ -13634,6 +13674,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcupsfilters', nix_libcupsfilters),
   ('libcwtch', nix_libcwtch),
   ('libdaemon', nix_libdaemon),
+  ('libdatovka', nix_libdatovka),
   ('libdatrie', nix_libdatrie),
   ('libdbi', nix_libdbi),
   ('libdbusmenu-gtk3', nix_libdbusmenu_gtk3),
@@ -14122,6 +14163,7 @@ PACKAGES: Map[str, Package] = Map([
   ('meson', nix_meson),
   ('meson-python', nix_meson_python),
   ('messagepack', nix_messagepack),
+  ('metalang99', nix_metalang99),
   ('metis', nix_metis),
   ('mew', nix_mew),
   ('mew_vi', nix_mew_vi),

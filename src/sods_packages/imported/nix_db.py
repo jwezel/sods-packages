@@ -7,11 +7,11 @@ from sods.pkgs.package import package
 
 nix_db = package(
   name='db',
-  version='4.8.30',
+  version='5.3.28',
   source=origin(
-    name='db-4.8.30.tar.gz',
-    sha256='0ampbl2f0hb1nix195kz1syrqqxpmvnvnfvphambj7xjrl3iljg0',
-    url='https://download.oracle.com/berkeley-db/db-4.8.30.tar.gz',
+    name='db-5.3.28.tar.gz',
+    sha256='0a1n5hbl7027fbz5lm0vp0zzfp1hmxnz14wx3zl9563h83br5ag0',
+    url='https://download.oracle.com/berkeley-db/db-5.3.28.tar.gz',
   ),
   build_system=gnu_build_system,
   outputs=('bin', 'out', 'dev'),

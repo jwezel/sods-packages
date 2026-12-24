@@ -30333,20 +30333,132 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dataspell"
   },
+  "datatrove": {
+    "attr": "datatrove",
+    "module": "nix_datatrove",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datatrove"
+  },
+  "datatype99": {
+    "attr": "datatype99",
+    "module": "nix_datatype99",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datatype99"
+  },
+  "datefmt": {
+    "attr": "datefmt",
+    "module": "nix_datefmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datefmt"
+  },
+  "datefudge": {
+    "attr": "datefudge",
+    "module": "nix_datefudge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datefudge"
+  },
+  "dateutils": {
+    "attr": "dateutils",
+    "module": "nix_dateutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dateutils"
+  },
+  "datovka": {
+    "attr": "datovka",
+    "module": "nix_datovka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datovka"
+  },
+  "datree": {
+    "attr": "datree",
+    "module": "nix_datree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datree"
+  },
   "dav1d": {
-    "attr": "dependency:/nix/store/3jn0gdz0xcjim0cbb1q74rn3wj4pwlhl-dav1d-1.5.3.drv",
+    "attr": "dav1d",
     "module": "nix_dav1d",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dav1d"
   },
+  "davfs2": {
+    "attr": "davfs2",
+    "module": "nix_davfs2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_davfs2"
+  },
+  "davis": {
+    "attr": "davis",
+    "module": "nix_davis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_davis"
+  },
+  "davix": {
+    "attr": "davix",
+    "module": "nix_davix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_davix"
+  },
+  "davix-copy": {
+    "attr": "davix-copy",
+    "module": "nix_davix_copy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_davix_copy"
+  },
+  "davmail": {
+    "attr": "davmail",
+    "module": "nix_davmail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_davmail"
+  },
   "davs2": {
-    "attr": "dependency:/nix/store/cnbapvmv07si4bacz28shrlxnjdi5prh-davs2-1.7.drv",
+    "attr": "davs2",
     "module": "nix_davs2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_davs2"
   },
+  "davtest": {
+    "attr": "davtest",
+    "module": "nix_davtest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_davtest"
+  },
+  "dawarich": {
+    "attr": "dawarich",
+    "module": "nix_dawarich",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dawarich"
+  },
+  "dawn": {
+    "attr": "dawn",
+    "module": "nix_dawn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dawn"
+  },
+  "dawncut": {
+    "attr": "dawncut",
+    "module": "nix_dawncut",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dawncut"
+  },
+  "dayon": {
+    "attr": "dayon",
+    "module": "nix_dayon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dayon"
+  },
+  "dazel": {
+    "attr": "dazel",
+    "module": "nix_dazel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dazel"
+  },
   "db": {
-    "attr": "dependency:/nix/store/n8pfm2908vsx3g9h08bqh7n9r564ny8f-db-4.8.30.drv",
+    "aliases": [
+      "db4",
+      "db48"
+    ],
+    "attr": "db",
     "module": "nix_db",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_db"
@@ -32738,6 +32850,12 @@
     "module": "nix_gsm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gsm"
+  },
+  "gsoap": {
+    "attr": "dependency:/nix/store/isv0kr3kjd3m01f9g06q81k39azqmm8k-gsoap-2.8.148.drv",
+    "module": "nix_gsoap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gsoap"
   },
   "gsound": {
     "attr": "dependency:/nix/store/9y2fk7kgdmk02nb2212ikcqbq13dvygz-gsound-1.0.3.drv",
@@ -35264,6 +35382,12 @@
     "module": "nix_libdaemon",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libdaemon"
+  },
+  "libdatovka": {
+    "attr": "dependency:/nix/store/wbwa0ss699k9x2zdp01xgz3ckxa907mm-libdatovka-0.7.2.drv",
+    "module": "nix_libdatovka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libdatovka"
   },
   "libdatrie": {
     "attr": "dependency:/nix/store/bgdqd5lgrsrqy7hxmjb2x1qvmfg9z6zx-libdatrie-2019-12-20.drv",
@@ -38192,6 +38316,12 @@
     "module": "nix_messagepack",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_messagepack"
+  },
+  "metalang99": {
+    "attr": "dependency:/nix/store/0pkng4afwl9kzk7rcx2b4wx8g5lld01s-metalang99-1.13.5.drv",
+    "module": "nix_metalang99",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metalang99"
   },
   "metis": {
     "attr": "dependency:/nix/store/asmjps3l8nv2aznbja4jyb6grcqqnwdm-metis-5.2.1.drv",
