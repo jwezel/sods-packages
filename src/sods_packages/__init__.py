@@ -333,6 +333,7 @@ from sods_packages.imported.nix_File_ReadBackwards import nix_File_ReadBackwards
 from sods_packages.imported.nix_File_Remove import nix_File_Remove
 from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
 from sods_packages.imported.nix_File_ShareDir_Install import nix_File_ShareDir_Install
+from sods_packages.imported.nix_File_Slurp import nix_File_Slurp
 from sods_packages.imported.nix_File_Slurper import nix_File_Slurper
 from sods_packages.imported.nix_File_Touch import nix_File_Touch
 from sods_packages.imported.nix_File_Which import nix_File_Which
@@ -896,6 +897,7 @@ from sods_packages.imported.nix_SDL_sixel import nix_SDL_sixel
 from sods_packages.imported.nix_SDL_sound import nix_SDL_sound
 from sods_packages.imported.nix_SDL_stretch import nix_SDL_stretch
 from sods_packages.imported.nix_SDL_ttf import nix_SDL_ttf
+from sods_packages.imported.nix_SDL_ttf_2_0_11_unstable_2026_07_05 import nix_SDL_ttf_2_0_11_unstable_2026_07_05
 from sods_packages.imported.nix_SGMLSpm import nix_SGMLSpm
 from sods_packages.imported.nix_SHA import nix_SHA
 from sods_packages.imported.nix_SIRIUS import nix_SIRIUS
@@ -3986,6 +3988,13 @@ from sods_packages.imported.nix_chiaki_ng import nix_chiaki_ng
 from sods_packages.imported.nix_chibi_scheme import nix_chibi_scheme
 from sods_packages.imported.nix_chicago95 import nix_chicago95
 from sods_packages.imported.nix_chicken import nix_chicken
+from sods_packages.imported.nix_chicken_args import nix_chicken_args
+from sods_packages.imported.nix_chicken_egg2nix import nix_chicken_egg2nix
+from sods_packages.imported.nix_chicken_matchable import nix_chicken_matchable
+from sods_packages.imported.nix_chicken_srfi_1 import nix_chicken_srfi_1
+from sods_packages.imported.nix_chicken_srfi_13 import nix_chicken_srfi_13
+from sods_packages.imported.nix_chicken_srfi_14 import nix_chicken_srfi_14
+from sods_packages.imported.nix_chicken_srfi_37 import nix_chicken_srfi_37
 from sods_packages.imported.nix_chipass import nix_chipass
 from sods_packages.imported.nix_chipmunk import nix_chipmunk
 from sods_packages.imported.nix_chipsec import nix_chipsec
@@ -5784,6 +5793,7 @@ from sods_packages.imported.nix_doc2dash import nix_doc2dash
 from sods_packages.imported.nix_doc2go import nix_doc2go
 from sods_packages.imported.nix_docbook_sgml import nix_docbook_sgml
 from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 from sods_packages.imported.nix_docbook_xsl_ns import nix_docbook_xsl_ns
 from sods_packages.imported.nix_docbook2X import nix_docbook2X
@@ -6254,8 +6264,30 @@ from sods_packages.imported.nix_eemusic import nix_eemusic
 from sods_packages.imported.nix_eepers import nix_eepers
 from sods_packages.imported.nix_eff import nix_eff
 from sods_packages.imported.nix_effectcraft import nix_effectcraft
+from sods_packages.imported.nix_efficient_compression_tool import nix_efficient_compression_tool
+from sods_packages.imported.nix_effitask import nix_effitask
+from sods_packages.imported.nix_efibooteditor import nix_efibooteditor
+from sods_packages.imported.nix_efibootmgr import nix_efibootmgr
+from sods_packages.imported.nix_efitools import nix_efitools
+from sods_packages.imported.nix_efivar import nix_efivar
+from sods_packages.imported.nix_eflite import nix_eflite
+from sods_packages.imported.nix_efm_langserver import nix_efm_langserver
+from sods_packages.imported.nix_efmt import nix_efmt
+from sods_packages.imported.nix_efont_unicode import nix_efont_unicode
+from sods_packages.imported.nix_eg25_manager import nix_eg25_manager
+from sods_packages.imported.nix_egctl import nix_egctl
+from sods_packages.imported.nix_eget import nix_eget
+from sods_packages.imported.nix_eggdbus import nix_eggdbus
+from sods_packages.imported.nix_eggdrop import nix_eggdrop
+from sods_packages.imported.nix_egglog import nix_egglog
+from sods_packages.imported.nix_eggnog_mapper import nix_eggnog_mapper
+from sods_packages.imported.nix_egl_gbm import nix_egl_gbm
 from sods_packages.imported.nix_egl_wayland import nix_egl_wayland
+from sods_packages.imported.nix_egl_wayland2 import nix_egl_wayland2
+from sods_packages.imported.nix_egl_x11 import nix_egl_x11
 from sods_packages.imported.nix_eglexternalplatform import nix_eglexternalplatform
+from sods_packages.imported.nix_ego import nix_ego
+from sods_packages.imported.nix_egoboo import nix_egoboo
 from sods_packages.imported.nix_eigen import nix_eigen
 from sods_packages.imported.nix_eio import nix_eio
 from sods_packages.imported.nix_eio_linux import nix_eio_linux
@@ -6478,6 +6510,7 @@ from sods_packages.imported.nix_geomet import nix_geomet
 from sods_packages.imported.nix_geos import nix_geos
 from sods_packages.imported.nix_getopt import nix_getopt
 from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_gettext_1_07 import nix_gettext_1_07
 from sods_packages.imported.nix_gevent import nix_gevent
 from sods_packages.imported.nix_gexiv2 import nix_gexiv2
 from sods_packages.imported.nix_gflags import nix_gflags
@@ -6552,6 +6585,7 @@ from sods_packages.imported.nix_gnome_online_accounts import nix_gnome_online_ac
 from sods_packages.imported.nix_gnome_settings_daemon import nix_gnome_settings_daemon
 from sods_packages.imported.nix_gnome_user_share import nix_gnome_user_share
 from sods_packages.imported.nix_gnome_video_effects import nix_gnome_video_effects
+from sods_packages.imported.nix_gnu_efi import nix_gnu_efi
 from sods_packages.imported.nix_gnugrep import nix_gnugrep
 from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_gnupg import nix_gnupg
@@ -6692,6 +6726,7 @@ from sods_packages.imported.nix_hdf5_threadsafe import nix_hdf5_threadsafe
 from sods_packages.imported.nix_hdrhistogram_c import nix_hdrhistogram_c
 from sods_packages.imported.nix_hedgehog import nix_hedgehog
 from sods_packages.imported.nix_help2man import nix_help2man
+from sods_packages.imported.nix_help2man_1_49_3 import nix_help2man_1_49_3
 from sods_packages.imported.nix_here import nix_here
 from sods_packages.imported.nix_hevm import nix_hevm
 from sods_packages.imported.nix_hexdump import nix_hexdump
@@ -7179,6 +7214,7 @@ from sods_packages.imported.nix_libgnomekbd import nix_libgnomekbd
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
 from sods_packages.imported.nix_libgphoto2 import nix_libgphoto2
 from sods_packages.imported.nix_libgpiod import nix_libgpiod
+from sods_packages.imported.nix_libgpiod_2_2_4 import nix_libgpiod_2_2_4
 from sods_packages.imported.nix_libgsf import nix_libgsf
 from sods_packages.imported.nix_libgtop import nix_libgtop
 from sods_packages.imported.nix_libgudev import nix_libgudev
@@ -7230,6 +7266,7 @@ from sods_packages.imported.nix_libmanette import nix_libmanette
 from sods_packages.imported.nix_libmateweather import nix_libmateweather
 from sods_packages.imported.nix_libmatroska import nix_libmatroska
 from sods_packages.imported.nix_libmaxminddb import nix_libmaxminddb
+from sods_packages.imported.nix_libmbim import nix_libmbim
 from sods_packages.imported.nix_libmcfp import nix_libmcfp
 from sods_packages.imported.nix_libmd import nix_libmd
 from sods_packages.imported.nix_libmemcached import nix_libmemcached
@@ -7317,7 +7354,9 @@ from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_libpwquality import nix_libpwquality
 from sods_packages.imported.nix_libqb import nix_libqb
 from sods_packages.imported.nix_libqmi import nix_libqmi
+from sods_packages.imported.nix_libqmi_1_38_0 import nix_libqmi_1_38_0
 from sods_packages.imported.nix_libqrtr_glib import nix_libqrtr_glib
+from sods_packages.imported.nix_libqrtr_glib_1_4_0 import nix_libqrtr_glib_1_4_0
 from sods_packages.imported.nix_libqtpas import nix_libqtpas
 from sods_packages.imported.nix_libraqm import nix_libraqm
 from sods_packages.imported.nix_librashader import nix_librashader
@@ -7721,6 +7760,7 @@ from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_mockery import nix_mockery
 from sods_packages.imported.nix_mod import nix_mod
 from sods_packages.imported.nix_modemmanager import nix_modemmanager
+from sods_packages.imported.nix_modemmanager_1_24_2 import nix_modemmanager_1_24_2
 from sods_packages.imported.nix_modern_uri import nix_modern_uri
 from sods_packages.imported.nix_monad_control import nix_monad_control
 from sods_packages.imported.nix_monad_loops import nix_monad_loops
@@ -8671,6 +8711,7 @@ from sods_packages.imported.nix_sane_backends import nix_sane_backends
 from sods_packages.imported.nix_sassc import nix_sassc
 from sods_packages.imported.nix_sbc import nix_sbc
 from sods_packages.imported.nix_sbcl import nix_sbcl
+from sods_packages.imported.nix_sbsigntool import nix_sbsigntool
 from sods_packages.imported.nix_scalapack import nix_scalapack
 from sods_packages.imported.nix_scales import nix_scales
 from sods_packages.imported.nix_scdoc import nix_scdoc
@@ -9784,6 +9825,7 @@ PACKAGES: Map[str, Package] = Map([
   ('File-Remove', nix_File_Remove),
   ('File-ShareDir', nix_File_ShareDir),
   ('File-ShareDir-Install', nix_File_ShareDir_Install),
+  ('File-Slurp', nix_File_Slurp),
   ('File-Slurper', nix_File_Slurper),
   ('File-Touch', nix_File_Touch),
   ('File-Which', nix_File_Which),
@@ -10347,6 +10389,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SDL_sound', nix_SDL_sound),
   ('SDL_stretch', nix_SDL_stretch),
   ('SDL_ttf', nix_SDL_ttf),
+  ('SDL_ttf-2.0.11-unstable-2026-07-05', nix_SDL_ttf_2_0_11_unstable_2026_07_05),
   ('SGMLSpm', nix_SGMLSpm),
   ('SHA', nix_SHA),
   ('SIRIUS', nix_SIRIUS),
@@ -13437,6 +13480,13 @@ PACKAGES: Map[str, Package] = Map([
   ('chibi-scheme', nix_chibi_scheme),
   ('chicago95', nix_chicago95),
   ('chicken', nix_chicken),
+  ('chicken-args', nix_chicken_args),
+  ('chicken-egg2nix', nix_chicken_egg2nix),
+  ('chicken-matchable', nix_chicken_matchable),
+  ('chicken-srfi-1', nix_chicken_srfi_1),
+  ('chicken-srfi-13', nix_chicken_srfi_13),
+  ('chicken-srfi-14', nix_chicken_srfi_14),
+  ('chicken-srfi-37', nix_chicken_srfi_37),
   ('chipass', nix_chipass),
   ('chipmunk', nix_chipmunk),
   ('chipsec', nix_chipsec),
@@ -15235,6 +15285,7 @@ PACKAGES: Map[str, Package] = Map([
   ('doc2go', nix_doc2go),
   ('docbook-sgml', nix_docbook_sgml),
   ('docbook-xml', nix_docbook_xml),
+  ('docbook-xml-4.3', nix_docbook_xml_4_3),
   ('docbook-xsl-nons', nix_docbook_xsl_nons),
   ('docbook-xsl-ns', nix_docbook_xsl_ns),
   ('docbook2X', nix_docbook2X),
@@ -15705,8 +15756,30 @@ PACKAGES: Map[str, Package] = Map([
   ('eepers', nix_eepers),
   ('eff', nix_eff),
   ('effectcraft', nix_effectcraft),
+  ('efficient-compression-tool', nix_efficient_compression_tool),
+  ('effitask', nix_effitask),
+  ('efibooteditor', nix_efibooteditor),
+  ('efibootmgr', nix_efibootmgr),
+  ('efitools', nix_efitools),
+  ('efivar', nix_efivar),
+  ('eflite', nix_eflite),
+  ('efm-langserver', nix_efm_langserver),
+  ('efmt', nix_efmt),
+  ('efont-unicode', nix_efont_unicode),
+  ('eg25-manager', nix_eg25_manager),
+  ('egctl', nix_egctl),
+  ('eget', nix_eget),
+  ('eggdbus', nix_eggdbus),
+  ('eggdrop', nix_eggdrop),
+  ('egglog', nix_egglog),
+  ('eggnog-mapper', nix_eggnog_mapper),
+  ('egl-gbm', nix_egl_gbm),
   ('egl-wayland', nix_egl_wayland),
+  ('egl-wayland2', nix_egl_wayland2),
+  ('egl-x11', nix_egl_x11),
   ('eglexternalplatform', nix_eglexternalplatform),
+  ('ego', nix_ego),
+  ('egoboo', nix_egoboo),
   ('eigen', nix_eigen),
   ('eio', nix_eio),
   ('eio_linux', nix_eio_linux),
@@ -15929,6 +16002,7 @@ PACKAGES: Map[str, Package] = Map([
   ('geos', nix_geos),
   ('getopt', nix_getopt),
   ('gettext', nix_gettext),
+  ('gettext-1.07', nix_gettext_1_07),
   ('gevent', nix_gevent),
   ('gexiv2', nix_gexiv2),
   ('gflags', nix_gflags),
@@ -16003,6 +16077,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gnome-settings-daemon', nix_gnome_settings_daemon),
   ('gnome-user-share', nix_gnome_user_share),
   ('gnome-video-effects', nix_gnome_video_effects),
+  ('gnu-efi', nix_gnu_efi),
   ('gnugrep', nix_gnugrep),
   ('gnum4', nix_gnum4),
   ('gnupg', nix_gnupg),
@@ -16143,6 +16218,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hdrhistogram_c', nix_hdrhistogram_c),
   ('hedgehog', nix_hedgehog),
   ('help2man', nix_help2man),
+  ('help2man-1.49.3', nix_help2man_1_49_3),
   ('here', nix_here),
   ('hevm', nix_hevm),
   ('hexdump', nix_hexdump),
@@ -16630,6 +16706,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libgpg-error', nix_libgpg_error),
   ('libgphoto2', nix_libgphoto2),
   ('libgpiod', nix_libgpiod),
+  ('libgpiod-2.2.4', nix_libgpiod_2_2_4),
   ('libgsf', nix_libgsf),
   ('libgtop', nix_libgtop),
   ('libgudev', nix_libgudev),
@@ -16681,6 +16758,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmateweather', nix_libmateweather),
   ('libmatroska', nix_libmatroska),
   ('libmaxminddb', nix_libmaxminddb),
+  ('libmbim', nix_libmbim),
   ('libmcfp', nix_libmcfp),
   ('libmd', nix_libmd),
   ('libmemcached', nix_libmemcached),
@@ -16768,7 +16846,9 @@ PACKAGES: Map[str, Package] = Map([
   ('libpwquality', nix_libpwquality),
   ('libqb', nix_libqb),
   ('libqmi', nix_libqmi),
+  ('libqmi-1.38.0', nix_libqmi_1_38_0),
   ('libqrtr-glib', nix_libqrtr_glib),
+  ('libqrtr-glib-1.4.0', nix_libqrtr_glib_1_4_0),
   ('libqtpas', nix_libqtpas),
   ('libraqm', nix_libraqm),
   ('librashader', nix_librashader),
@@ -17172,6 +17252,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mockery', nix_mockery),
   ('mod', nix_mod),
   ('modemmanager', nix_modemmanager),
+  ('modemmanager-1.24.2', nix_modemmanager_1_24_2),
   ('modern-uri', nix_modern_uri),
   ('monad-control', nix_monad_control),
   ('monad-loops', nix_monad_loops),
@@ -18122,6 +18203,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sassc', nix_sassc),
   ('sbc', nix_sbc),
   ('sbcl', nix_sbcl),
+  ('sbsigntool', nix_sbsigntool),
   ('scalapack', nix_scalapack),
   ('scales', nix_scales),
   ('scdoc', nix_scdoc),
