@@ -3711,8 +3711,30 @@ from sods_packages.imported.nix_codesearch import nix_codesearch
 from sods_packages.imported.nix_codesnap import nix_codesnap
 from sods_packages.imported.nix_codespell import nix_codespell
 from sods_packages.imported.nix_codespelunker import nix_codespelunker
+from sods_packages.imported.nix_codevis import nix_codevis
+from sods_packages.imported.nix_codex import nix_codex
+from sods_packages.imported.nix_codex_acp import nix_codex_acp
+from sods_packages.imported.nix_codex_relay import nix_codex_relay
+from sods_packages.imported.nix_codex_security import nix_codex_security
+from sods_packages.imported.nix_codipack import nix_codipack
+from sods_packages.imported.nix_codon import nix_codon
+from sods_packages.imported.nix_codux import nix_codux
+from sods_packages.imported.nix_coercer import nix_coercer
+from sods_packages.imported.nix_coeurl import nix_coeurl
+from sods_packages.imported.nix_coffeegrindsize import nix_coffeegrindsize
+from sods_packages.imported.nix_coffeescript import nix_coffeescript
+from sods_packages.imported.nix_cog import nix_cog
+from sods_packages.imported.nix_cogfly import nix_cogfly
+from sods_packages.imported.nix_cogitator import nix_cogitator
 from sods_packages.imported.nix_cogl import nix_cogl
+from sods_packages.imported.nix_cohomcalg import nix_cohomcalg
+from sods_packages.imported.nix_coin import nix_coin
+from sods_packages.imported.nix_coinlive import nix_coinlive
+from sods_packages.imported.nix_coinmp import nix_coinmp
+from sods_packages.imported.nix_cointop import nix_cointop
 from sods_packages.imported.nix_coinutils import nix_coinutils
+from sods_packages.imported.nix_colcon_core import nix_colcon_core
+from sods_packages.imported.nix_coldsnap import nix_coldsnap
 from sods_packages.imported.nix_colorama import nix_colorama
 from sods_packages.imported.nix_colord import nix_colord
 from sods_packages.imported.nix_colord_gtk import nix_colord_gtk
@@ -9925,8 +9947,30 @@ PACKAGES: Map[str, Package] = Map([
   ('codesnap', nix_codesnap),
   ('codespell', nix_codespell),
   ('codespelunker', nix_codespelunker),
+  ('codevis', nix_codevis),
+  ('codex', nix_codex),
+  ('codex-acp', nix_codex_acp),
+  ('codex-relay', nix_codex_relay),
+  ('codex-security', nix_codex_security),
+  ('codipack', nix_codipack),
+  ('codon', nix_codon),
+  ('codux', nix_codux),
+  ('coercer', nix_coercer),
+  ('coeurl', nix_coeurl),
+  ('coffeegrindsize', nix_coffeegrindsize),
+  ('coffeescript', nix_coffeescript),
+  ('cog', nix_cog),
+  ('cogfly', nix_cogfly),
+  ('cogitator', nix_cogitator),
   ('cogl', nix_cogl),
+  ('cohomcalg', nix_cohomcalg),
+  ('coin', nix_coin),
+  ('coinlive', nix_coinlive),
+  ('coinmp', nix_coinmp),
+  ('cointop', nix_cointop),
   ('coinutils', nix_coinutils),
+  ('colcon-core', nix_colcon_core),
+  ('coldsnap', nix_coldsnap),
   ('colorama', nix_colorama),
   ('colord', nix_colord),
   ('colord-gtk', nix_colord_gtk),

@@ -22589,17 +22589,152 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_codespelunker"
   },
+  "codevis": {
+    "attr": "codevis",
+    "module": "nix_codevis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codevis"
+  },
+  "codex": {
+    "attr": "codex",
+    "module": "nix_codex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codex"
+  },
+  "codex-acp": {
+    "attr": "codex-acp",
+    "module": "nix_codex_acp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codex_acp"
+  },
+  "codex-relay": {
+    "attr": "codex-relay",
+    "module": "nix_codex_relay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codex_relay"
+  },
+  "codex-security": {
+    "attr": "codex-security",
+    "module": "nix_codex_security",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codex_security"
+  },
+  "codipack": {
+    "attr": "codipack",
+    "module": "nix_codipack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codipack"
+  },
+  "codon": {
+    "attr": "codon",
+    "module": "nix_codon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codon"
+  },
+  "codux": {
+    "attr": "codux",
+    "module": "nix_codux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codux"
+  },
+  "coercer": {
+    "attr": "coercer",
+    "module": "nix_coercer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coercer"
+  },
+  "coeurl": {
+    "attr": "coeurl",
+    "module": "nix_coeurl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coeurl"
+  },
+  "coffeegrindsize": {
+    "attr": "coffeegrindsize",
+    "module": "nix_coffeegrindsize",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coffeegrindsize"
+  },
+  "coffeescript": {
+    "attr": "coffeescript",
+    "module": "nix_coffeescript",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coffeescript"
+  },
+  "cog": {
+    "attr": "cog",
+    "module": "nix_cog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cog"
+  },
+  "cogfly": {
+    "attr": "cogfly",
+    "module": "nix_cogfly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cogfly"
+  },
+  "cogitator": {
+    "attr": "cogitator",
+    "module": "nix_cogitator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cogitator"
+  },
   "cogl": {
-    "attr": "dependency:/nix/store/gndrcy8jzhd4sm7daarxnvaxi26lyrnd-cogl-1.22.8.drv",
+    "attr": "cogl",
     "module": "nix_cogl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cogl"
   },
+  "cohomcalg": {
+    "attr": "cohomcalg",
+    "module": "nix_cohomcalg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cohomcalg"
+  },
+  "coin": {
+    "attr": "coin3d",
+    "module": "nix_coin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coin"
+  },
+  "coinlive": {
+    "attr": "coinlive",
+    "module": "nix_coinlive",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coinlive"
+  },
+  "coinmp": {
+    "attr": "coinmp",
+    "module": "nix_coinmp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coinmp"
+  },
+  "cointop": {
+    "attr": "cointop",
+    "module": "nix_cointop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cointop"
+  },
   "coinutils": {
+    "aliases": [
+      "coin-utils"
+    ],
     "attr": "dependency:/nix/store/q64pq91in7ipazxvj7mzssyy86q29bzm-coinutils-2.11.10.drv",
     "module": "nix_coinutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_coinutils"
+  },
+  "colcon-core": {
+    "attr": "colcon",
+    "module": "nix_colcon_core",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_colcon_core"
+  },
+  "coldsnap": {
+    "attr": "coldsnap",
+    "module": "nix_coldsnap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coldsnap"
   },
   "colorama": {
     "attr": "dependency:/nix/store/1y2jww8d5irshvycs8j28wqcadcvkari-python3.14-colorama-0.4.6.drv",
