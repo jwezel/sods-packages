@@ -24017,6 +24017,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cinnamon_desktop"
   },
+  "cinnamon-gsettings-overrides": {
+    "attr": "cinnamon-gsettings-overrides",
+    "module": "nix_cinnamon_gsettings_overrides",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cinnamon_gsettings_overrides"
+  },
   "cinnamon-menus": {
     "attr": "cinnamon-menus",
     "module": "nix_cinnamon_menus",

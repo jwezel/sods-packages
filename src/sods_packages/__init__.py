@@ -3947,6 +3947,7 @@ from sods_packages.imported.nix_cine import nix_cine
 from sods_packages.imported.nix_cinelerra_cv import nix_cinelerra_cv
 from sods_packages.imported.nix_cinnamon_control_center import nix_cinnamon_control_center
 from sods_packages.imported.nix_cinnamon_desktop import nix_cinnamon_desktop
+from sods_packages.imported.nix_cinnamon_gsettings_overrides import nix_cinnamon_gsettings_overrides
 from sods_packages.imported.nix_cinnamon_menus import nix_cinnamon_menus
 from sods_packages.imported.nix_cinnamon_session import nix_cinnamon_session
 from sods_packages.imported.nix_cinnamon_settings_daemon import nix_cinnamon_settings_daemon
@@ -12767,6 +12768,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cinelerra-cv', nix_cinelerra_cv),
   ('cinnamon-control-center', nix_cinnamon_control_center),
   ('cinnamon-desktop', nix_cinnamon_desktop),
+  ('cinnamon-gsettings-overrides', nix_cinnamon_gsettings_overrides),
   ('cinnamon-menus', nix_cinnamon_menus),
   ('cinnamon-session', nix_cinnamon_session),
   ('cinnamon-settings-daemon', nix_cinnamon_settings_daemon),
