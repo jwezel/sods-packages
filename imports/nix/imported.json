@@ -22040,6 +22040,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ccache"
   },
+  "ccache-links-wrapper": {
+    "attr": "ccacheWrapper",
+    "module": "nix_ccache_links_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ccache_links_wrapper"
+  },
   "ccase": {
     "attr": "ccase",
     "module": "nix_ccase",

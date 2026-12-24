@@ -3623,6 +3623,7 @@ from sods_packages.imported.nix_cc1541 import nix_cc1541
 from sods_packages.imported.nix_cc2538_bsl import nix_cc2538_bsl
 from sods_packages.imported.nix_cc65 import nix_cc65
 from sods_packages.imported.nix_ccache import nix_ccache
+from sods_packages.imported.nix_ccache_links_wrapper import nix_ccache_links_wrapper
 from sods_packages.imported.nix_ccase import nix_ccase
 from sods_packages.imported.nix_ccat import nix_ccat
 from sods_packages.imported.nix_cccc import nix_cccc
@@ -12188,6 +12189,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cc2538-bsl', nix_cc2538_bsl),
   ('cc65', nix_cc65),
   ('ccache', nix_ccache),
+  ('ccache-links-wrapper', nix_ccache_links_wrapper),
   ('ccase', nix_ccase),
   ('ccat', nix_ccat),
   ('cccc', nix_cccc),
