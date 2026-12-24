@@ -1,0 +1,49 @@
+{
+  "attr": "edido",
+  "error": "edido: missing source metadata",
+  "metadata": {
+    "attr": "edido",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/i1cbcqsd0k29b9abv1qvjxgvizvaxing-edido.drv": {
+        "attr": "edido",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Tool to apply display configuration from `boot.kernelParams`",
+        "doCheck": false,
+        "drvPath": "/nix/store/i1cbcqsd0k29b9abv1qvjxgvizvaxing-edido.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "edido",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "version": ""
+      }
+    },
+    "description": "Tool to apply display configuration from `boot.kernelParams`",
+    "doCheck": false,
+    "drvPath": "/nix/store/i1cbcqsd0k29b9abv1qvjxgvizvaxing-edido.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "edido",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
