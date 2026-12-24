@@ -91,14 +91,20 @@ from sods_packages.imported.nix_AutomaticComponentToolkit import nix_AutomaticCo
 from sods_packages.imported.nix_Avalonia import nix_Avalonia
 from sods_packages.imported.nix_Avalonia_Angle_Windows_Natives import nix_Avalonia_Angle_Windows_Natives
 from sods_packages.imported.nix_Avalonia_AvaloniaEdit import nix_Avalonia_AvaloniaEdit
+from sods_packages.imported.nix_Avalonia_BuildServices import nix_Avalonia_BuildServices
 from sods_packages.imported.nix_Avalonia_Controls_DataGrid import nix_Avalonia_Controls_DataGrid
 from sods_packages.imported.nix_Avalonia_Desktop import nix_Avalonia_Desktop
 from sods_packages.imported.nix_Avalonia_Diagnostics import nix_Avalonia_Diagnostics
+from sods_packages.imported.nix_Avalonia_Fonts_Inter import nix_Avalonia_Fonts_Inter
 from sods_packages.imported.nix_Avalonia_FreeDesktop import nix_Avalonia_FreeDesktop
+from sods_packages.imported.nix_Avalonia_FreeDesktop_AtSpi import nix_Avalonia_FreeDesktop_AtSpi
+from sods_packages.imported.nix_Avalonia_HarfBuzz import nix_Avalonia_HarfBuzz
 from sods_packages.imported.nix_Avalonia_Markup_Xaml_Loader import nix_Avalonia_Markup_Xaml_Loader
 from sods_packages.imported.nix_Avalonia_Native import nix_Avalonia_Native
 from sods_packages.imported.nix_Avalonia_Remote_Protocol import nix_Avalonia_Remote_Protocol
 from sods_packages.imported.nix_Avalonia_Skia import nix_Avalonia_Skia
+from sods_packages.imported.nix_Avalonia_Themes_Fluent import nix_Avalonia_Themes_Fluent
+from sods_packages.imported.nix_Avalonia_Wayland import nix_Avalonia_Wayland
 from sods_packages.imported.nix_Avalonia_Win32 import nix_Avalonia_Win32
 from sods_packages.imported.nix_Avalonia_X11 import nix_Avalonia_X11
 from sods_packages.imported.nix_Azure_Bicep_Internal_RoslynAnalyzers import nix_Azure_Bicep_Internal_RoslynAnalyzers
@@ -179,6 +185,7 @@ from sods_packages.imported.nix_CocoR import nix_CocoR
 from sods_packages.imported.nix_ColPack import nix_ColPack
 from sods_packages.imported.nix_Collision import nix_Collision
 from sods_packages.imported.nix_CommandLineParser import nix_CommandLineParser
+from sods_packages.imported.nix_CommunityToolkit_Mvvm import nix_CommunityToolkit_Mvvm
 from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
 from sods_packages.imported.nix_Compress_Raw_Lzma import nix_Compress_Raw_Lzma
 from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
@@ -412,6 +419,7 @@ from sods_packages.imported.nix_MenhirLib import nix_MenhirLib
 from sods_packages.imported.nix_MessagePack import nix_MessagePack
 from sods_packages.imported.nix_MessagePack_Annotations import nix_MessagePack_Annotations
 from sods_packages.imported.nix_MessagePackAnalyzer import nix_MessagePackAnalyzer
+from sods_packages.imported.nix_MicroCom_Runtime import nix_MicroCom_Runtime
 from sods_packages.imported.nix_Microsoft_ApplicationInsights import nix_Microsoft_ApplicationInsights
 from sods_packages.imported.nix_Microsoft_AspNet_SignalR_Client import nix_Microsoft_AspNet_SignalR_Client
 from sods_packages.imported.nix_Microsoft_AspNet_WebApi_Client import nix_Microsoft_AspNet_WebApi_Client
@@ -465,6 +473,7 @@ from sods_packages.imported.nix_Microsoft_EntityFrameworkCore_Design import nix_
 from sods_packages.imported.nix_Microsoft_EntityFrameworkCore_Relational import nix_Microsoft_EntityFrameworkCore_Relational
 from sods_packages.imported.nix_Microsoft_EntityFrameworkCore_Sqlite import nix_Microsoft_EntityFrameworkCore_Sqlite
 from sods_packages.imported.nix_Microsoft_EntityFrameworkCore_Sqlite_Core import nix_Microsoft_EntityFrameworkCore_Sqlite_Core
+from sods_packages.imported.nix_Microsoft_Extensions_AI_Abstractions import nix_Microsoft_Extensions_AI_Abstractions
 from sods_packages.imported.nix_Microsoft_Extensions_ApiDescription_Server import nix_Microsoft_Extensions_ApiDescription_Server
 from sods_packages.imported.nix_Microsoft_Extensions_Caching_Abstractions import nix_Microsoft_Extensions_Caching_Abstractions
 from sods_packages.imported.nix_Microsoft_Extensions_Caching_Memory import nix_Microsoft_Extensions_Caching_Memory
@@ -553,6 +562,8 @@ from sods_packages.imported.nix_Microsoft_Win32_Registry_AccessControl import ni
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents import nix_Microsoft_Win32_SystemEvents
 from sods_packages.imported.nix_Microsoft_Windows_Compatibility import nix_Microsoft_Windows_Compatibility
 from sods_packages.imported.nix_MimeKit_Core import nix_MimeKit_Core
+from sods_packages.imported.nix_ModelContextProtocol import nix_ModelContextProtocol
+from sods_packages.imported.nix_ModelContextProtocol_Core import nix_ModelContextProtocol_Core
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Module_Build_Tiny import nix_Module_Build_Tiny
 from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
@@ -587,6 +598,7 @@ from sods_packages.imported.nix_NStack_Core import nix_NStack_Core
 from sods_packages.imported.nix_NUnit import nix_NUnit
 from sods_packages.imported.nix_NUnit3TestAdapter import nix_NUnit3TestAdapter
 from sods_packages.imported.nix_NVorbis import nix_NVorbis
+from sods_packages.imported.nix_NWayland import nix_NWayland
 from sods_packages.imported.nix_Nerdbank_GitVersioning import nix_Nerdbank_GitVersioning
 from sods_packages.imported.nix_Nerdbank_Streams import nix_Nerdbank_Streams
 from sods_packages.imported.nix_Net_DNS import nix_Net_DNS
@@ -730,6 +742,7 @@ from sods_packages.imported.nix_Serilog_Extensions_Hosting import nix_Serilog_Ex
 from sods_packages.imported.nix_Serilog_Extensions_Logging import nix_Serilog_Extensions_Logging
 from sods_packages.imported.nix_Serilog_Formatting_Compact import nix_Serilog_Formatting_Compact
 from sods_packages.imported.nix_Serilog_Settings_Configuration import nix_Serilog_Settings_Configuration
+from sods_packages.imported.nix_Serilog_Sinks_Async import nix_Serilog_Sinks_Async
 from sods_packages.imported.nix_Serilog_Sinks_Console import nix_Serilog_Sinks_Console
 from sods_packages.imported.nix_Serilog_Sinks_Debug import nix_Serilog_Sinks_Debug
 from sods_packages.imported.nix_Serilog_Sinks_File import nix_Serilog_Sinks_File
@@ -4589,8 +4602,29 @@ from sods_packages.imported.nix_crossfire_gridarta import nix_crossfire_gridarta
 from sods_packages.imported.nix_crossfire_jxclient import nix_crossfire_jxclient
 from sods_packages.imported.nix_crossfire_maps import nix_crossfire_maps
 from sods_packages.imported.nix_crossfire_server import nix_crossfire_server
+from sods_packages.imported.nix_crossguid import nix_crossguid
+from sods_packages.imported.nix_crossmacro import nix_crossmacro
+from sods_packages.imported.nix_crossmacro_daemon import nix_crossmacro_daemon
+from sods_packages.imported.nix_crosspatch import nix_crosspatch
+from sods_packages.imported.nix_crosspipe import nix_crosspipe
+from sods_packages.imported.nix_crossplane import nix_crossplane
+from sods_packages.imported.nix_crossplane_cli import nix_crossplane_cli
+from sods_packages.imported.nix_crosswords import nix_crosswords
+from sods_packages.imported.nix_crosvm import nix_crosvm
+from sods_packages.imported.nix_crow import nix_crow
+from sods_packages.imported.nix_crow_translate import nix_crow_translate
 from sods_packages.imported.nix_crowbar import nix_crowbar
+from sods_packages.imported.nix_crowdin_cli import nix_crowdin_cli
+from sods_packages.imported.nix_crowdsec import nix_crowdsec
+from sods_packages.imported.nix_crowdsec_firewall_bouncer import nix_crowdsec_firewall_bouncer
+from sods_packages.imported.nix_crrcsim import nix_crrcsim
+from sods_packages.imported.nix_crudini import nix_crudini
+from sods_packages.imported.nix_cruft import nix_cruft
+from sods_packages.imported.nix_cruise import nix_cruise
+from sods_packages.imported.nix_crumbs import nix_crumbs
+from sods_packages.imported.nix_crun import nix_crun
 from sods_packages.imported.nix_crunch import nix_crunch
+from sods_packages.imported.nix_crusader import nix_crusader
 from sods_packages.imported.nix_crypto import nix_crypto
 from sods_packages.imported.nix_crypto_api import nix_crypto_api
 from sods_packages.imported.nix_crypto_api_tests import nix_crypto_api_tests
@@ -5526,6 +5560,7 @@ from sods_packages.imported.nix_libindicator import nix_libindicator
 from sods_packages.imported.nix_libinput import nix_libinput
 from sods_packages.imported.nix_libipt import nix_libipt
 from sods_packages.imported.nix_libiptcdata import nix_libiptcdata
+from sods_packages.imported.nix_libipuz import nix_libipuz
 from sods_packages.imported.nix_libiscsi import nix_libiscsi
 from sods_packages.imported.nix_libisofs import nix_libisofs
 from sods_packages.imported.nix_libjack2 import nix_libjack2
@@ -5534,6 +5569,8 @@ from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libjuice import nix_libjuice
 from sods_packages.imported.nix_libjxl import nix_libjxl
 from sods_packages.imported.nix_libkate import nix_libkate
+from sods_packages.imported.nix_libkrun import nix_libkrun
+from sods_packages.imported.nix_libkrunfw import nix_libkrunfw
 from sods_packages.imported.nix_libksba import nix_libksba
 from sods_packages.imported.nix_liblapack import nix_liblapack
 from sods_packages.imported.nix_liblas import nix_liblas
@@ -6293,6 +6330,7 @@ from sods_packages.imported.nix_pkginfo import nix_pkginfo
 from sods_packages.imported.nix_plasma_activities import nix_plasma_activities
 from sods_packages.imported.nix_plasma_wayland_protocols import nix_plasma_wayland_protocols
 from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_plib import nix_plib
 from sods_packages.imported.nix_plotutils import nix_plotutils
 from sods_packages.imported.nix_pluggy import nix_pluggy
 from sods_packages.imported.nix_pluginbase import nix_pluginbase
@@ -7506,14 +7544,20 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia', nix_Avalonia),
   ('Avalonia.Angle.Windows.Natives', nix_Avalonia_Angle_Windows_Natives),
   ('Avalonia.AvaloniaEdit', nix_Avalonia_AvaloniaEdit),
+  ('Avalonia.BuildServices', nix_Avalonia_BuildServices),
   ('Avalonia.Controls.DataGrid', nix_Avalonia_Controls_DataGrid),
   ('Avalonia.Desktop', nix_Avalonia_Desktop),
   ('Avalonia.Diagnostics', nix_Avalonia_Diagnostics),
+  ('Avalonia.Fonts.Inter', nix_Avalonia_Fonts_Inter),
   ('Avalonia.FreeDesktop', nix_Avalonia_FreeDesktop),
+  ('Avalonia.FreeDesktop.AtSpi', nix_Avalonia_FreeDesktop_AtSpi),
+  ('Avalonia.HarfBuzz', nix_Avalonia_HarfBuzz),
   ('Avalonia.Markup.Xaml.Loader', nix_Avalonia_Markup_Xaml_Loader),
   ('Avalonia.Native', nix_Avalonia_Native),
   ('Avalonia.Remote.Protocol', nix_Avalonia_Remote_Protocol),
   ('Avalonia.Skia', nix_Avalonia_Skia),
+  ('Avalonia.Themes.Fluent', nix_Avalonia_Themes_Fluent),
+  ('Avalonia.Wayland', nix_Avalonia_Wayland),
   ('Avalonia.Win32', nix_Avalonia_Win32),
   ('Avalonia.X11', nix_Avalonia_X11),
   ('Azure.Bicep.Internal.RoslynAnalyzers', nix_Azure_Bicep_Internal_RoslynAnalyzers),
@@ -7594,6 +7638,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ColPack', nix_ColPack),
   ('Collision', nix_Collision),
   ('CommandLineParser', nix_CommandLineParser),
+  ('CommunityToolkit.Mvvm', nix_CommunityToolkit_Mvvm),
   ('Compress-Raw-Bzip2', nix_Compress_Raw_Bzip2),
   ('Compress-Raw-Lzma', nix_Compress_Raw_Lzma),
   ('Compress-Raw-Zlib', nix_Compress_Raw_Zlib),
@@ -7827,6 +7872,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MessagePack', nix_MessagePack),
   ('MessagePack.Annotations', nix_MessagePack_Annotations),
   ('MessagePackAnalyzer', nix_MessagePackAnalyzer),
+  ('MicroCom.Runtime', nix_MicroCom_Runtime),
   ('Microsoft.ApplicationInsights', nix_Microsoft_ApplicationInsights),
   ('Microsoft.AspNet.SignalR.Client', nix_Microsoft_AspNet_SignalR_Client),
   ('Microsoft.AspNet.WebApi.Client', nix_Microsoft_AspNet_WebApi_Client),
@@ -7880,6 +7926,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.EntityFrameworkCore.Relational', nix_Microsoft_EntityFrameworkCore_Relational),
   ('Microsoft.EntityFrameworkCore.Sqlite', nix_Microsoft_EntityFrameworkCore_Sqlite),
   ('Microsoft.EntityFrameworkCore.Sqlite.Core', nix_Microsoft_EntityFrameworkCore_Sqlite_Core),
+  ('Microsoft.Extensions.AI.Abstractions', nix_Microsoft_Extensions_AI_Abstractions),
   ('Microsoft.Extensions.ApiDescription.Server', nix_Microsoft_Extensions_ApiDescription_Server),
   ('Microsoft.Extensions.Caching.Abstractions', nix_Microsoft_Extensions_Caching_Abstractions),
   ('Microsoft.Extensions.Caching.Memory', nix_Microsoft_Extensions_Caching_Memory),
@@ -7968,6 +8015,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Win32.SystemEvents', nix_Microsoft_Win32_SystemEvents),
   ('Microsoft.Windows.Compatibility', nix_Microsoft_Windows_Compatibility),
   ('MimeKit.Core', nix_MimeKit_Core),
+  ('ModelContextProtocol', nix_ModelContextProtocol),
+  ('ModelContextProtocol.Core', nix_ModelContextProtocol_Core),
   ('Module-Build', nix_Module_Build),
   ('Module-Build-Tiny', nix_Module_Build_Tiny),
   ('Module-Implementation', nix_Module_Implementation),
@@ -8002,6 +8051,7 @@ PACKAGES: Map[str, Package] = Map([
   ('NUnit', nix_NUnit),
   ('NUnit3TestAdapter', nix_NUnit3TestAdapter),
   ('NVorbis', nix_NVorbis),
+  ('NWayland', nix_NWayland),
   ('Nerdbank.GitVersioning', nix_Nerdbank_GitVersioning),
   ('Nerdbank.Streams', nix_Nerdbank_Streams),
   ('Net-DNS', nix_Net_DNS),
@@ -8145,6 +8195,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Serilog.Extensions.Logging', nix_Serilog_Extensions_Logging),
   ('Serilog.Formatting.Compact', nix_Serilog_Formatting_Compact),
   ('Serilog.Settings.Configuration', nix_Serilog_Settings_Configuration),
+  ('Serilog.Sinks.Async', nix_Serilog_Sinks_Async),
   ('Serilog.Sinks.Console', nix_Serilog_Sinks_Console),
   ('Serilog.Sinks.Debug', nix_Serilog_Sinks_Debug),
   ('Serilog.Sinks.File', nix_Serilog_Sinks_File),
@@ -12004,8 +12055,29 @@ PACKAGES: Map[str, Package] = Map([
   ('crossfire-jxclient', nix_crossfire_jxclient),
   ('crossfire-maps', nix_crossfire_maps),
   ('crossfire-server', nix_crossfire_server),
+  ('crossguid', nix_crossguid),
+  ('crossmacro', nix_crossmacro),
+  ('crossmacro-daemon', nix_crossmacro_daemon),
+  ('crosspatch', nix_crosspatch),
+  ('crosspipe', nix_crosspipe),
+  ('crossplane', nix_crossplane),
+  ('crossplane-cli', nix_crossplane_cli),
+  ('crosswords', nix_crosswords),
+  ('crosvm', nix_crosvm),
+  ('crow', nix_crow),
+  ('crow-translate', nix_crow_translate),
   ('crowbar', nix_crowbar),
+  ('crowdin-cli', nix_crowdin_cli),
+  ('crowdsec', nix_crowdsec),
+  ('crowdsec-firewall-bouncer', nix_crowdsec_firewall_bouncer),
+  ('crrcsim', nix_crrcsim),
+  ('crudini', nix_crudini),
+  ('cruft', nix_cruft),
+  ('cruise', nix_cruise),
+  ('crumbs', nix_crumbs),
+  ('crun', nix_crun),
   ('crunch', nix_crunch),
+  ('crusader', nix_crusader),
   ('crypto++', nix_crypto),
   ('crypto-api', nix_crypto_api),
   ('crypto-api-tests', nix_crypto_api_tests),
@@ -12941,6 +13013,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libinput', nix_libinput),
   ('libipt', nix_libipt),
   ('libiptcdata', nix_libiptcdata),
+  ('libipuz', nix_libipuz),
   ('libiscsi', nix_libiscsi),
   ('libisofs', nix_libisofs),
   ('libjack2', nix_libjack2),
@@ -12949,6 +13022,8 @@ PACKAGES: Map[str, Package] = Map([
   ('libjuice', nix_libjuice),
   ('libjxl', nix_libjxl),
   ('libkate', nix_libkate),
+  ('libkrun', nix_libkrun),
+  ('libkrunfw', nix_libkrunfw),
   ('libksba', nix_libksba),
   ('liblapack', nix_liblapack),
   ('liblas', nix_liblas),
@@ -13708,6 +13783,7 @@ PACKAGES: Map[str, Package] = Map([
   ('plasma-activities', nix_plasma_activities),
   ('plasma-wayland-protocols', nix_plasma_wayland_protocols),
   ('platformdirs', nix_platformdirs),
+  ('plib', nix_plib),
   ('plotutils', nix_plotutils),
   ('pluggy', nix_pluggy),
   ('pluginbase', nix_pluginbase),
