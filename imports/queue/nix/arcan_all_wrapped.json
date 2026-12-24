@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "arcan-all-wrapped",
   "error": "arcan-all-wrapped: missing source metadata",
+  "last_triage_error": "arcan-all-wrapped is a Nixpkgs symlinkJoin wrapper over arcan, cat9, durden and pipeworld with no source of its own; the core arcan-0.7.1 dependency cannot be provided as a buildable SODS package within budget: the imported arcan package has a 689-package dependency closure (ffmpeg, libvlc, mupdf, tesseract, ruby, valgrind, wayland/x11 stack) absent from the build store, and its direct inputs also fail to build (e.g. luajit-2.1.1791890110 fails with './configure: not found' because Nixpkgs builds it with make, not autotools).",
   "metadata": {
     "attr": "arcan-all-wrapped",
     "availableOnHost": true,
