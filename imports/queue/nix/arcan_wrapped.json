@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "arcan-wrapped",
   "error": "arcan-wrapped: missing source metadata",
+  "last_triage_error": "arcan-wrapped is a Nixpkgs symlinkJoin wrapper over arcan with no source of its own; the required core dependency arcan-0.7.1 cannot be provided as a buildable SODS package within budget: its imported dependency closure spans 689 packages (ffmpeg, libvlc, mupdf, tesseract, ruby, valgrind, wayland/x11 stack, etc.) absent from the build store, and direct dependencies already fail to build (luajit-2.1.1791890110 fails with './configure: not found' because Nixpkgs builds it with make, not autotools).",
   "metadata": {
     "attr": "arcan-wrapped",
     "availableOnHost": true,
