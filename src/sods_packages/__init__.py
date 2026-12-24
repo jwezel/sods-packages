@@ -3039,8 +3039,10 @@ from sods_packages.imported.nix_boomerang import nix_boomerang
 from sods_packages.imported.nix_boops import nix_boops
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_boost_1_86_0 import nix_boost_1_86_0
+from sods_packages.imported.nix_boost_1_92_0 import nix_boost_1_92_0
 from sods_packages.imported.nix_boost_build import nix_boost_build
 from sods_packages.imported.nix_boost_build_boost_1_86_0 import nix_boost_build_boost_1_86_0
+from sods_packages.imported.nix_boost_build_boost_1_92_0 import nix_boost_build_boost_1_92_0
 from sods_packages.imported.nix_boost_sml import nix_boost_sml
 from sods_packages.imported.nix_booster import nix_booster
 from sods_packages.imported.nix_boot import nix_boot
@@ -6411,10 +6413,31 @@ from sods_packages.imported.nix_emacs_lsp_booster import nix_emacs_lsp_booster
 from sods_packages.imported.nix_emacs_mozc import nix_emacs_mozc
 from sods_packages.imported.nix_emacs_nox import nix_emacs_nox
 from sods_packages.imported.nix_emacs_pgtk import nix_emacs_pgtk
+from sods_packages.imported.nix_emacsclient_commands import nix_emacsclient_commands
+from sods_packages.imported.nix_emacspeak import nix_emacspeak
+from sods_packages.imported.nix_email_git import nix_email_git
 from sods_packages.imported.nix_email_validate import nix_email_validate
 from sods_packages.imported.nix_email_validator import nix_email_validator
+from sods_packages.imported.nix_embedxpl import nix_embedxpl
+from sods_packages.imported.nix_embellish import nix_embellish
+from sods_packages.imported.nix_ember_cli import nix_ember_cli
+from sods_packages.imported.nix_ember_language_server import nix_ember_language_server
+from sods_packages.imported.nix_emblem import nix_emblem
+from sods_packages.imported.nix_emborg import nix_emborg
+from sods_packages.imported.nix_emboss import nix_emboss
 from sods_packages.imported.nix_embree import nix_embree
+from sods_packages.imported.nix_emcee import nix_emcee
+from sods_packages.imported.nix_emerald_legacy_launcher import nix_emerald_legacy_launcher
+from sods_packages.imported.nix_emerald_legacy_launcher_unwrapped import nix_emerald_legacy_launcher_unwrapped
+from sods_packages.imported.nix_emgucv import nix_emgucv
+from sods_packages.imported.nix_emhash import nix_emhash
 from sods_packages.imported.nix_emile import nix_emile
+from sods_packages.imported.nix_emilua import nix_emilua
+from sods_packages.imported.nix_emissary import nix_emissary
+from sods_packages.imported.nix_emitter import nix_emitter
+from sods_packages.imported.nix_emma import nix_emma
+from sods_packages.imported.nix_emmet_language_server import nix_emmet_language_server
+from sods_packages.imported.nix_emmet_ls import nix_emmet_ls
 from sods_packages.imported.nix_emoji import nix_emoji
 from sods_packages.imported.nix_emojis import nix_emojis
 from sods_packages.imported.nix_enchant import nix_enchant
@@ -7716,6 +7739,7 @@ from sods_packages.imported.nix_lua_5_2_4 import nix_lua_5_2_4
 from sods_packages.imported.nix_lua_arbitrary import nix_lua_arbitrary
 from sods_packages.imported.nix_lua_zlib import nix_lua_zlib
 from sods_packages.imported.nix_luajit import nix_luajit
+from sods_packages.imported.nix_luajit_2_1_20260824 import nix_luajit_2_1_20260824
 from sods_packages.imported.nix_luarocks_bootstrap import nix_luarocks_bootstrap
 from sods_packages.imported.nix_lucid import nix_lucid
 from sods_packages.imported.nix_lukko import nix_lukko
@@ -9157,6 +9181,7 @@ from sods_packages.imported.nix_tblite import nix_tblite
 from sods_packages.imported.nix_tcb import nix_tcb
 from sods_packages.imported.nix_tcl import nix_tcl
 from sods_packages.imported.nix_tclap import nix_tclap
+from sods_packages.imported.nix_tclx import nix_tclx
 from sods_packages.imported.nix_tcp_wrappers import nix_tcp_wrappers
 from sods_packages.imported.nix_tcpdump import nix_tcpdump
 from sods_packages.imported.nix_tcpip import nix_tcpip
@@ -12699,8 +12724,10 @@ PACKAGES: Map[str, Package] = Map([
   ('boops', nix_boops),
   ('boost', nix_boost),
   ('boost-1.86.0', nix_boost_1_86_0),
+  ('boost-1.92.0', nix_boost_1_92_0),
   ('boost-build', nix_boost_build),
   ('boost-build-boost-1.86.0', nix_boost_build_boost_1_86_0),
+  ('boost-build-boost-1.92.0', nix_boost_build_boost_1_92_0),
   ('boost-sml', nix_boost_sml),
   ('booster', nix_booster),
   ('boot', nix_boot),
@@ -16071,10 +16098,31 @@ PACKAGES: Map[str, Package] = Map([
   ('emacs-mozc', nix_emacs_mozc),
   ('emacs-nox', nix_emacs_nox),
   ('emacs-pgtk', nix_emacs_pgtk),
+  ('emacsclient-commands', nix_emacsclient_commands),
+  ('emacspeak', nix_emacspeak),
+  ('email-git', nix_email_git),
   ('email-validate', nix_email_validate),
   ('email-validator', nix_email_validator),
+  ('embedxpl', nix_embedxpl),
+  ('embellish', nix_embellish),
+  ('ember-cli', nix_ember_cli),
+  ('ember-language-server', nix_ember_language_server),
+  ('emblem', nix_emblem),
+  ('emborg', nix_emborg),
+  ('emboss', nix_emboss),
   ('embree', nix_embree),
+  ('emcee', nix_emcee),
+  ('emerald-legacy-launcher', nix_emerald_legacy_launcher),
+  ('emerald-legacy-launcher-unwrapped', nix_emerald_legacy_launcher_unwrapped),
+  ('emgucv', nix_emgucv),
+  ('emhash', nix_emhash),
   ('emile', nix_emile),
+  ('emilua', nix_emilua),
+  ('emissary', nix_emissary),
+  ('emitter', nix_emitter),
+  ('emma', nix_emma),
+  ('emmet-language-server', nix_emmet_language_server),
+  ('emmet-ls', nix_emmet_ls),
   ('emoji', nix_emoji),
   ('emojis', nix_emojis),
   ('enchant', nix_enchant),
@@ -17376,6 +17424,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lua-arbitrary', nix_lua_arbitrary),
   ('lua-zlib', nix_lua_zlib),
   ('luajit', nix_luajit),
+  ('luajit-2.1-20260824', nix_luajit_2_1_20260824),
   ('luarocks_bootstrap', nix_luarocks_bootstrap),
   ('lucid', nix_lucid),
   ('lukko', nix_lukko),
@@ -18817,6 +18866,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tcb', nix_tcb),
   ('tcl', nix_tcl),
   ('tclap', nix_tclap),
+  ('tclx', nix_tclx),
   ('tcp-wrappers', nix_tcp_wrappers),
   ('tcpdump', nix_tcpdump),
   ('tcpip', nix_tcpip),

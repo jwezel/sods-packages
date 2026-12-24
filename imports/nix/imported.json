@@ -18447,6 +18447,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_boost_1_86_0"
   },
+  "boost-1.92.0": {
+    "attr": "dependency:/nix/store/j2mk5nqxh31z72yb5yalajinfb0mhyqx-boost-1.92.0.drv",
+    "module": "nix_boost_1_92_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_boost_1_92_0"
+  },
   "boost-build": {
     "attr": "boost-build",
     "module": "nix_boost_build",
@@ -18458,6 +18464,12 @@
     "module": "nix_boost_build_boost_1_86_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_boost_build_boost_1_86_0"
+  },
+  "boost-build-boost-1.92.0": {
+    "attr": "dependency:/nix/store/dl07ing0y3admc6mz90z177nh248vw87-boost-build-boost-1.92.0.drv",
+    "module": "nix_boost_build_boost_1_92_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_boost_build_boost_1_92_0"
   },
   "boost-sml": {
     "attr": "boost-sml",
@@ -39117,6 +39129,9 @@
     "variable": "nix_emacs_anywhere"
   },
   "emacs-gtk3": {
+    "aliases": [
+      "emacs31-gtk3"
+    ],
     "attr": "emacs-gtk",
     "module": "nix_emacs_gtk3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -39135,16 +39150,40 @@
     "variable": "nix_emacs_mozc"
   },
   "emacs-nox": {
+    "aliases": [
+      "emacs31-nox"
+    ],
     "attr": "emacs-nox",
     "module": "nix_emacs_nox",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_emacs_nox"
   },
   "emacs-pgtk": {
+    "aliases": [
+      "emacs31-pgtk"
+    ],
     "attr": "emacs-pgtk",
     "module": "nix_emacs_pgtk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_emacs_pgtk"
+  },
+  "emacsclient-commands": {
+    "attr": "emacsclient-commands",
+    "module": "nix_emacsclient_commands",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emacsclient_commands"
+  },
+  "emacspeak": {
+    "attr": "emacspeak",
+    "module": "nix_emacspeak",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emacspeak"
+  },
+  "email-git": {
+    "attr": "email",
+    "module": "nix_email_git",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_email_git"
   },
   "email-validate": {
     "attr": "dependency:/nix/store/c5j75q282949f2gdlws99cwphjkz8fsy-email-validate-2.3.2.21.drv",
@@ -39158,17 +39197,125 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_email_validator"
   },
+  "embedxpl": {
+    "attr": "embedxpl",
+    "module": "nix_embedxpl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_embedxpl"
+  },
+  "embellish": {
+    "attr": "embellish",
+    "module": "nix_embellish",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_embellish"
+  },
+  "ember-cli": {
+    "attr": "ember-cli",
+    "module": "nix_ember_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ember_cli"
+  },
+  "ember-language-server": {
+    "attr": "ember-language-server",
+    "module": "nix_ember_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ember_language_server"
+  },
+  "emblem": {
+    "attr": "emblem",
+    "module": "nix_emblem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emblem"
+  },
+  "emborg": {
+    "attr": "emborg",
+    "module": "nix_emborg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emborg"
+  },
+  "emboss": {
+    "attr": "emboss",
+    "module": "nix_emboss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emboss"
+  },
   "embree": {
-    "attr": "dependency:/nix/store/6dhcf4nfj5sd21yrj7yi2xcfp8laajg2-embree-4.4.1.drv",
+    "attr": "embree",
     "module": "nix_embree",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_embree"
+  },
+  "emcee": {
+    "attr": "emcee",
+    "module": "nix_emcee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emcee"
+  },
+  "emerald-legacy-launcher": {
+    "attr": "emerald-legacy-launcher",
+    "module": "nix_emerald_legacy_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emerald_legacy_launcher"
+  },
+  "emerald-legacy-launcher-unwrapped": {
+    "attr": "emerald-legacy-launcher-unwrapped",
+    "module": "nix_emerald_legacy_launcher_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emerald_legacy_launcher_unwrapped"
+  },
+  "emgucv": {
+    "attr": "emgucv",
+    "module": "nix_emgucv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emgucv"
+  },
+  "emhash": {
+    "attr": "emhash",
+    "module": "nix_emhash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emhash"
   },
   "emile": {
     "attr": "dependency:/nix/store/vxh883xxf4fdpjg8lkg3jyfqlbcjpncz-ocaml5.5.2-emile-1.1.drv",
     "module": "nix_emile",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_emile"
+  },
+  "emilua": {
+    "attr": "emilua",
+    "module": "nix_emilua",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emilua"
+  },
+  "emissary": {
+    "attr": "emissary",
+    "module": "nix_emissary",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emissary"
+  },
+  "emitter": {
+    "attr": "emitter",
+    "module": "nix_emitter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emitter"
+  },
+  "emma": {
+    "attr": "emma",
+    "module": "nix_emma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emma"
+  },
+  "emmet-language-server": {
+    "attr": "emmet-language-server",
+    "module": "nix_emmet_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emmet_language_server"
+  },
+  "emmet-ls": {
+    "attr": "emmet-ls",
+    "module": "nix_emmet_ls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emmet_ls"
   },
   "emoji": {
     "attr": "dependency:/nix/store/ygxdg0hidfmyimizhm80vvw1hfvjb881-python3.14-emoji-2.16.0.drv",
@@ -46978,6 +47125,12 @@
     "module": "nix_luajit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_luajit"
+  },
+  "luajit-2.1-20260824": {
+    "attr": "dependency:/nix/store/fv1izsh6fbg9g3if9kbd8g8x8pd0f2zk-luajit-2.1-20260824.drv",
+    "module": "nix_luajit_2_1_20260824",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luajit_2_1_20260824"
   },
   "luarocks_bootstrap": {
     "attr": "dependency:/nix/store/3sa8qd9ki1rfkbjfshd31b2xw60akz2v-luarocks_bootstrap-3.13.0.drv",
@@ -55630,6 +55783,12 @@
     "module": "nix_tclap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tclap"
+  },
+  "tclx": {
+    "attr": "dependency:/nix/store/rh6zkp0h7qcxkdggazsfsalk6f2wq115-tclx-9.0.0.drv",
+    "module": "nix_tclx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tclx"
   },
   "tcp-wrappers": {
     "attr": "dependency:/nix/store/1gj5siiwanbw2qdaph904psmhfvlr5xk-tcp-wrappers-7.6.q-36.drv",

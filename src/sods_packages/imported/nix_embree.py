@@ -9,7 +9,6 @@ from sods_packages.imported.nix_glfw import nix_glfw
 from sods_packages.imported.nix_ispc import nix_ispc
 from sods_packages.imported.nix_onetbb import nix_onetbb
 from sods_packages.imported.nix_libpthread_stubs import nix_libpthread_stubs
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_openimageio import nix_openimageio
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
@@ -31,7 +30,6 @@ nix_embree = package(
     nix_ispc,
     nix_onetbb,
     nix_libpthread_stubs,
-    nix_cmake,
     nix_openimageio,
     nix_libpng_apng,
     nix_libjpeg_turbo,
