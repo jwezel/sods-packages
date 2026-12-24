@@ -1,6 +1,6 @@
 {
   "attr": "bison",
-  "error": "package name already exists: bison",
+  "error": "bison: already provided by the built-in SODS package set",
   "metadata": {
     "attr": "bison",
     "availableOnHost": true,
@@ -623,5 +623,5 @@
     "version": "3.8.2"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "already-provided"
 }

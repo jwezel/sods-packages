@@ -1,6 +1,6 @@
 {
   "attr": "bc",
-  "error": "package name already exists: bc",
+  "error": "bc: already provided by the built-in SODS package set",
   "metadata": {
     "attr": "bc",
     "availableOnHost": true,
@@ -2205,5 +2205,5 @@
     "version": "1.08.2"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "already-provided"
 }
