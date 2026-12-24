@@ -4483,11 +4483,32 @@ from sods_packages.imported.nix_cppe import nix_cppe
 from sods_packages.imported.nix_cppfront import nix_cppfront
 from sods_packages.imported.nix_cppi import nix_cppi
 from sods_packages.imported.nix_cppitertools import nix_cppitertools
+from sods_packages.imported.nix_cpplint import nix_cpplint
+from sods_packages.imported.nix_cppman import nix_cppman
 from sods_packages.imported.nix_cppo import nix_cppo
+from sods_packages.imported.nix_cppreference_doc import nix_cppreference_doc
+from sods_packages.imported.nix_cpptest import nix_cpptest
+from sods_packages.imported.nix_cpptoml import nix_cpptoml
+from sods_packages.imported.nix_cpptrace import nix_cpptrace
 from sods_packages.imported.nix_cppunit import nix_cppunit
+from sods_packages.imported.nix_cpputest import nix_cpputest
 from sods_packages.imported.nix_cppy import nix_cppy
+from sods_packages.imported.nix_cppzmq import nix_cppzmq
+from sods_packages.imported.nix_cproto import nix_cproto
 from sods_packages.imported.nix_cpu import nix_cpu
+from sods_packages.imported.nix_cpu_energy_meter import nix_cpu_energy_meter
+from sods_packages.imported.nix_cpu_x import nix_cpu_x
+from sods_packages.imported.nix_cpu_features import nix_cpu_features
+from sods_packages.imported.nix_cpufetch import nix_cpufetch
+from sods_packages.imported.nix_cpufrequtils import nix_cpufrequtils
+from sods_packages.imported.nix_cpuid import nix_cpuid
 from sods_packages.imported.nix_cpuinfo import nix_cpuinfo
+from sods_packages.imported.nix_cpulimit import nix_cpulimit
+from sods_packages.imported.nix_cpuminer import nix_cpuminer
+from sods_packages.imported.nix_cpupower_gui import nix_cpupower_gui
+from sods_packages.imported.nix_cpuset import nix_cpuset
+from sods_packages.imported.nix_cpustat import nix_cpustat
+from sods_packages.imported.nix_cpx import nix_cpx
 from sods_packages.imported.nix_cracklib import nix_cracklib
 from sods_packages.imported.nix_cram import nix_cram
 from sods_packages.imported.nix_crc32c import nix_crc32c
@@ -5294,6 +5315,7 @@ from sods_packages.imported.nix_libamplsolver import nix_libamplsolver
 from sods_packages.imported.nix_libao import nix_libao
 from sods_packages.imported.nix_libaom import nix_libaom
 from sods_packages.imported.nix_libapparmor import nix_libapparmor
+from sods_packages.imported.nix_libappindicator_gtk3 import nix_libappindicator_gtk3
 from sods_packages.imported.nix_libarchive import nix_libarchive
 from sods_packages.imported.nix_libargon2 import nix_libargon2
 from sods_packages.imported.nix_libaribcaption import nix_libaribcaption
@@ -5334,6 +5356,7 @@ from sods_packages.imported.nix_libcmatrix import nix_libcmatrix
 from sods_packages.imported.nix_libcommuni import nix_libcommuni
 from sods_packages.imported.nix_libconfig import nix_libconfig
 from sods_packages.imported.nix_libconfuse import nix_libconfuse
+from sods_packages.imported.nix_libcpr import nix_libcpr
 from sods_packages.imported.nix_libcpuid import nix_libcpuid
 from sods_packages.imported.nix_libcst import nix_libcst
 from sods_packages.imported.nix_libcue import nix_libcue
@@ -5357,6 +5380,7 @@ from sods_packages.imported.nix_libdvbpsi import nix_libdvbpsi
 from sods_packages.imported.nix_libdvdcss import nix_libdvdcss
 from sods_packages.imported.nix_libdvdnav import nix_libdvdnav
 from sods_packages.imported.nix_libdvdread import nix_libdvdread
+from sods_packages.imported.nix_libdwarf import nix_libdwarf
 from sods_packages.imported.nix_libe57format import nix_libe57format
 from sods_packages.imported.nix_libeatmydata import nix_libeatmydata
 from sods_packages.imported.nix_libebml import nix_libebml
@@ -5422,6 +5446,7 @@ from sods_packages.imported.nix_libilbc import nix_libilbc
 from sods_packages.imported.nix_libimagequant import nix_libimagequant
 from sods_packages.imported.nix_libimobiledevice import nix_libimobiledevice
 from sods_packages.imported.nix_libimobiledevice_glue import nix_libimobiledevice_glue
+from sods_packages.imported.nix_libindicator import nix_libindicator
 from sods_packages.imported.nix_libinput import nix_libinput
 from sods_packages.imported.nix_libipt import nix_libipt
 from sods_packages.imported.nix_libiptcdata import nix_libiptcdata
@@ -11790,11 +11815,32 @@ PACKAGES: Map[str, Package] = Map([
   ('cppfront', nix_cppfront),
   ('cppi', nix_cppi),
   ('cppitertools', nix_cppitertools),
+  ('cpplint', nix_cpplint),
+  ('cppman', nix_cppman),
   ('cppo', nix_cppo),
+  ('cppreference-doc', nix_cppreference_doc),
+  ('cpptest', nix_cpptest),
+  ('cpptoml', nix_cpptoml),
+  ('cpptrace', nix_cpptrace),
   ('cppunit', nix_cppunit),
+  ('cpputest', nix_cpputest),
   ('cppy', nix_cppy),
+  ('cppzmq', nix_cppzmq),
+  ('cproto', nix_cproto),
   ('cpu', nix_cpu),
+  ('cpu-energy-meter', nix_cpu_energy_meter),
+  ('cpu-x', nix_cpu_x),
+  ('cpu_features', nix_cpu_features),
+  ('cpufetch', nix_cpufetch),
+  ('cpufrequtils', nix_cpufrequtils),
+  ('cpuid', nix_cpuid),
   ('cpuinfo', nix_cpuinfo),
+  ('cpulimit', nix_cpulimit),
+  ('cpuminer', nix_cpuminer),
+  ('cpupower-gui', nix_cpupower_gui),
+  ('cpuset', nix_cpuset),
+  ('cpustat', nix_cpustat),
+  ('cpx', nix_cpx),
   ('cracklib', nix_cracklib),
   ('cram', nix_cram),
   ('crc32c', nix_crc32c),
@@ -12601,6 +12647,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libao', nix_libao),
   ('libaom', nix_libaom),
   ('libapparmor', nix_libapparmor),
+  ('libappindicator-gtk3', nix_libappindicator_gtk3),
   ('libarchive', nix_libarchive),
   ('libargon2', nix_libargon2),
   ('libaribcaption', nix_libaribcaption),
@@ -12641,6 +12688,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcommuni', nix_libcommuni),
   ('libconfig', nix_libconfig),
   ('libconfuse', nix_libconfuse),
+  ('libcpr', nix_libcpr),
   ('libcpuid', nix_libcpuid),
   ('libcst', nix_libcst),
   ('libcue', nix_libcue),
@@ -12664,6 +12712,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdvdcss', nix_libdvdcss),
   ('libdvdnav', nix_libdvdnav),
   ('libdvdread', nix_libdvdread),
+  ('libdwarf', nix_libdwarf),
   ('libe57format', nix_libe57format),
   ('libeatmydata', nix_libeatmydata),
   ('libebml', nix_libebml),
@@ -12729,6 +12778,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libimagequant', nix_libimagequant),
   ('libimobiledevice', nix_libimobiledevice),
   ('libimobiledevice-glue', nix_libimobiledevice_glue),
+  ('libindicator', nix_libindicator),
   ('libinput', nix_libinput),
   ('libipt', nix_libipt),
   ('libiptcdata', nix_libiptcdata),
