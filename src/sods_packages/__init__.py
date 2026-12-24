@@ -6229,11 +6229,31 @@ from sods_packages.imported.nix_edgetx import nix_edgetx
 from sods_packages.imported.nix_edhm_ui import nix_edhm_ui
 from sods_packages.imported.nix_edid_generator import nix_edid_generator
 from sods_packages.imported.nix_edir import nix_edir
+from sods_packages.imported.nix_edit import nix_edit
 from sods_packages.imported.nix_edit_distance import nix_edit_distance
 from sods_packages.imported.nix_editables import nix_editables
 from sods_packages.imported.nix_editline import nix_editline
 from sods_packages.imported.nix_editorconfig import nix_editorconfig
+from sods_packages.imported.nix_editorconfig_checker import nix_editorconfig_checker
 from sods_packages.imported.nix_editorconfig_core_c import nix_editorconfig_core_c
+from sods_packages.imported.nix_editres import nix_editres
+from sods_packages.imported.nix_edl import nix_edl
+from sods_packages.imported.nix_edlib import nix_edlib
+from sods_packages.imported.nix_edlin import nix_edlin
+from sods_packages.imported.nix_edmarketconnector import nix_edmarketconnector
+from sods_packages.imported.nix_edname import nix_edname
+from sods_packages.imported.nix_edukai import nix_edukai
+from sods_packages.imported.nix_eduke32 import nix_eduke32
+from sods_packages.imported.nix_eduli import nix_eduli
+from sods_packages.imported.nix_edusong import nix_edusong
+from sods_packages.imported.nix_eduvpn_client import nix_eduvpn_client
+from sods_packages.imported.nix_edwin import nix_edwin
+from sods_packages.imported.nix_edwood import nix_edwood
+from sods_packages.imported.nix_ee import nix_ee
+from sods_packages.imported.nix_eemusic import nix_eemusic
+from sods_packages.imported.nix_eepers import nix_eepers
+from sods_packages.imported.nix_eff import nix_eff
+from sods_packages.imported.nix_effectcraft import nix_effectcraft
 from sods_packages.imported.nix_egl_wayland import nix_egl_wayland
 from sods_packages.imported.nix_eglexternalplatform import nix_eglexternalplatform
 from sods_packages.imported.nix_eigen import nix_eigen
@@ -6928,6 +6948,7 @@ from sods_packages.imported.nix_kexec_tools import nix_kexec_tools
 from sods_packages.imported.nix_keybinder3 import nix_keybinder3
 from sods_packages.imported.nix_keyring import nix_keyring
 from sods_packages.imported.nix_keys import nix_keys
+from sods_packages.imported.nix_keystone_engine import nix_keystone_engine
 from sods_packages.imported.nix_keyutils import nix_keyutils
 from sods_packages.imported.nix_kfilemetadata import nix_kfilemetadata
 from sods_packages.imported.nix_kglobalaccel import nix_kglobalaccel
@@ -7860,6 +7881,7 @@ from sods_packages.imported.nix_oauthlib import nix_oauthlib
 from sods_packages.imported.nix_obfs4 import nix_obfs4
 from sods_packages.imported.nix_objgraph import nix_objgraph
 from sods_packages.imported.nix_ocaml import nix_ocaml
+from sods_packages.imported.nix_ocaml_5_2_1 import nix_ocaml_5_2_1
 from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
 from sods_packages.imported.nix_ocaml_react import nix_ocaml_react
 from sods_packages.imported.nix_ocaml_solo5 import nix_ocaml_solo5
@@ -7877,6 +7899,7 @@ from sods_packages.imported.nix_ocaml4_14_5_topkg import nix_ocaml4_14_5_topkg
 from sods_packages.imported.nix_ocaml4_14_5_uchar import nix_ocaml4_14_5_uchar
 from sods_packages.imported.nix_ocaml4_14_5_uucd import nix_ocaml4_14_5_uucd
 from sods_packages.imported.nix_ocaml4_14_5_zarith import nix_ocaml4_14_5_zarith
+from sods_packages.imported.nix_ocaml5_2_1_findlib import nix_ocaml5_2_1_findlib
 from sods_packages.imported.nix_ocaml5_5_2_apron import nix_ocaml5_5_2_apron
 from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
 from sods_packages.imported.nix_ocaml5_5_2_bos import nix_ocaml5_5_2_bos
@@ -8278,6 +8301,7 @@ from sods_packages.imported.nix_pycountry import nix_pycountry
 from sods_packages.imported.nix_pycparser import nix_pycparser
 from sods_packages.imported.nix_pycryptodome import nix_pycryptodome
 from sods_packages.imported.nix_pycryptodome_test_vectors import nix_pycryptodome_test_vectors
+from sods_packages.imported.nix_pycryptodomex import nix_pycryptodomex
 from sods_packages.imported.nix_pycurl import nix_pycurl
 from sods_packages.imported.nix_pydantic import nix_pydantic
 from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
@@ -8386,6 +8410,7 @@ from sods_packages.imported.nix_python3_minimal import nix_python3_minimal
 from sods_packages.imported.nix_pythran import nix_pythran
 from sods_packages.imported.nix_pytz import nix_pytz
 from sods_packages.imported.nix_pyu2f import nix_pyu2f
+from sods_packages.imported.nix_pyusb import nix_pyusb
 from sods_packages.imported.nix_pyxdg import nix_pyxdg
 from sods_packages.imported.nix_pyyaml import nix_pyyaml
 from sods_packages.imported.nix_pyyaml_env_tag import nix_pyyaml_env_tag
@@ -8484,6 +8509,7 @@ from sods_packages.imported.nix_rasqal import nix_rasqal
 from sods_packages.imported.nix_rastertosag_gdi import nix_rastertosag_gdi
 from sods_packages.imported.nix_rav1e import nix_rav1e
 from sods_packages.imported.nix_raw_strings_qq import nix_raw_strings_qq
+from sods_packages.imported.nix_raylib import nix_raylib
 from sods_packages.imported.nix_rcssmin import nix_rcssmin
 from sods_packages.imported.nix_rdfind import nix_rdfind
 from sods_packages.imported.nix_rdflib import nix_rdflib
@@ -15654,11 +15680,31 @@ PACKAGES: Map[str, Package] = Map([
   ('edhm-ui', nix_edhm_ui),
   ('edid-generator', nix_edid_generator),
   ('edir', nix_edir),
+  ('edit', nix_edit),
   ('edit-distance', nix_edit_distance),
   ('editables', nix_editables),
   ('editline', nix_editline),
   ('editorconfig', nix_editorconfig),
+  ('editorconfig-checker', nix_editorconfig_checker),
   ('editorconfig-core-c', nix_editorconfig_core_c),
+  ('editres', nix_editres),
+  ('edl', nix_edl),
+  ('edlib', nix_edlib),
+  ('edlin', nix_edlin),
+  ('edmarketconnector', nix_edmarketconnector),
+  ('edname', nix_edname),
+  ('edukai', nix_edukai),
+  ('eduke32', nix_eduke32),
+  ('eduli', nix_eduli),
+  ('edusong', nix_edusong),
+  ('eduvpn-client', nix_eduvpn_client),
+  ('edwin', nix_edwin),
+  ('edwood', nix_edwood),
+  ('ee', nix_ee),
+  ('eemusic', nix_eemusic),
+  ('eepers', nix_eepers),
+  ('eff', nix_eff),
+  ('effectcraft', nix_effectcraft),
   ('egl-wayland', nix_egl_wayland),
   ('eglexternalplatform', nix_eglexternalplatform),
   ('eigen', nix_eigen),
@@ -16353,6 +16399,7 @@ PACKAGES: Map[str, Package] = Map([
   ('keybinder3', nix_keybinder3),
   ('keyring', nix_keyring),
   ('keys', nix_keys),
+  ('keystone-engine', nix_keystone_engine),
   ('keyutils', nix_keyutils),
   ('kfilemetadata', nix_kfilemetadata),
   ('kglobalaccel', nix_kglobalaccel),
@@ -17285,6 +17332,7 @@ PACKAGES: Map[str, Package] = Map([
   ('obfs4', nix_obfs4),
   ('objgraph', nix_objgraph),
   ('ocaml', nix_ocaml),
+  ('ocaml-5.2.1', nix_ocaml_5_2_1),
   ('ocaml-compiler-libs', nix_ocaml_compiler_libs),
   ('ocaml-react', nix_ocaml_react),
   ('ocaml-solo5', nix_ocaml_solo5),
@@ -17302,6 +17350,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml4.14.5-uchar', nix_ocaml4_14_5_uchar),
   ('ocaml4.14.5-uucd', nix_ocaml4_14_5_uucd),
   ('ocaml4.14.5-zarith', nix_ocaml4_14_5_zarith),
+  ('ocaml5.2.1-findlib', nix_ocaml5_2_1_findlib),
   ('ocaml5.5.2-apron', nix_ocaml5_5_2_apron),
   ('ocaml5.5.2-astring', nix_ocaml5_5_2_astring),
   ('ocaml5.5.2-bos', nix_ocaml5_5_2_bos),
@@ -17703,6 +17752,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pycparser', nix_pycparser),
   ('pycryptodome', nix_pycryptodome),
   ('pycryptodome-test-vectors', nix_pycryptodome_test_vectors),
+  ('pycryptodomex', nix_pycryptodomex),
   ('pycurl', nix_pycurl),
   ('pydantic', nix_pydantic),
   ('pydantic-core', nix_pydantic_core),
@@ -17811,6 +17861,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pythran', nix_pythran),
   ('pytz', nix_pytz),
   ('pyu2f', nix_pyu2f),
+  ('pyusb', nix_pyusb),
   ('pyxdg', nix_pyxdg),
   ('pyyaml', nix_pyyaml),
   ('pyyaml-env-tag', nix_pyyaml_env_tag),
@@ -17909,6 +17960,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rastertosag-gdi', nix_rastertosag_gdi),
   ('rav1e', nix_rav1e),
   ('raw-strings-qq', nix_raw_strings_qq),
+  ('raylib', nix_raylib),
   ('rcssmin', nix_rcssmin),
   ('rdfind', nix_rdfind),
   ('rdflib', nix_rdflib),
