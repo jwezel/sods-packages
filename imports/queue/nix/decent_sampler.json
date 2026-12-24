@@ -1,0 +1,53 @@
+{
+  "attr": "decent-sampler",
+  "error": "decent-sampler: missing source metadata",
+  "metadata": {
+    "attr": "decent-sampler",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/jjv79phnk3vh2ylfrrsiwq6n6a5hzl9g-decent-sampler-1.43.2.drv": {
+        "attr": "decent-sampler",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Audio sample player",
+        "doCheck": false,
+        "drvPath": "/nix/store/jjv79phnk3vh2ylfrrsiwq6n6a5hzl9g-decent-sampler-1.43.2.drv",
+        "homepage": "https://www.decentsamples.com/product/decent-sampler-plugin/",
+        "license": "",
+        "name": "decent-sampler-1.43.2",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "decent-sampler",
+        "source": null,
+        "sourceReason": "missing",
+        "version": "1.43.2"
+      }
+    },
+    "description": "Audio sample player",
+    "doCheck": false,
+    "drvPath": "/nix/store/jjv79phnk3vh2ylfrrsiwq6n6a5hzl9g-decent-sampler-1.43.2.drv",
+    "homepage": "https://www.decentsamples.com/product/decent-sampler-plugin/",
+    "license": "",
+    "name": "decent-sampler-1.43.2",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "decent-sampler",
+    "source": null,
+    "sourceReason": "missing",
+    "version": "1.43.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
