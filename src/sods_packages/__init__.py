@@ -4785,7 +4785,24 @@ from sods_packages.imported.nix_cura_appimage import nix_cura_appimage
 from sods_packages.imported.nix_curaengine import nix_curaengine
 from sods_packages.imported.nix_curie import nix_curie
 from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_curl_impersonate import nix_curl_impersonate
+from sods_packages.imported.nix_curlconverter import nix_curlconverter
+from sods_packages.imported.nix_curlie import nix_curlie
 from sods_packages.imported.nix_curlpp import nix_curlpp
+from sods_packages.imported.nix_curseofwar import nix_curseofwar
+from sods_packages.imported.nix_curseradio import nix_curseradio
+from sods_packages.imported.nix_cursewords import nix_cursewords
+from sods_packages.imported.nix_cursor_cli import nix_cursor_cli
+from sods_packages.imported.nix_cursor_clip import nix_cursor_clip
+from sods_packages.imported.nix_curtail import nix_curtail
+from sods_packages.imported.nix_curv import nix_curv
+from sods_packages.imported.nix_cutecapture import nix_cutecapture
+from sods_packages.imported.nix_cutechess import nix_cutechess
+from sods_packages.imported.nix_cutecom import nix_cutecom
+from sods_packages.imported.nix_cutecosmic import nix_cutecosmic
+from sods_packages.imported.nix_cutee import nix_cutee
+from sods_packages.imported.nix_cutefetch import nix_cutefetch
+from sods_packages.imported.nix_cutemaze import nix_cutemaze
 from sods_packages.imported.nix_cxxopts import nix_cxxopts
 from sods_packages.imported.nix_cycler import nix_cycler
 from sods_packages.imported.nix_cyclopts import nix_cyclopts
@@ -12402,7 +12419,24 @@ PACKAGES: Map[str, Package] = Map([
   ('curaengine', nix_curaengine),
   ('curie', nix_curie),
   ('curl', nix_curl),
+  ('curl-impersonate', nix_curl_impersonate),
+  ('curlconverter', nix_curlconverter),
+  ('curlie', nix_curlie),
   ('curlpp', nix_curlpp),
+  ('curseofwar', nix_curseofwar),
+  ('curseradio', nix_curseradio),
+  ('cursewords', nix_cursewords),
+  ('cursor-cli', nix_cursor_cli),
+  ('cursor-clip', nix_cursor_clip),
+  ('curtail', nix_curtail),
+  ('curv', nix_curv),
+  ('cutecapture', nix_cutecapture),
+  ('cutechess', nix_cutechess),
+  ('cutecom', nix_cutecom),
+  ('cutecosmic', nix_cutecosmic),
+  ('cutee', nix_cutee),
+  ('cutefetch', nix_cutefetch),
+  ('cutemaze', nix_cutemaze),
   ('cxxopts', nix_cxxopts),
   ('cycler', nix_cycler),
   ('cyclopts', nix_cyclopts),

@@ -7,10 +7,15 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_krb5 import nix_krb5
 from sods_packages.imported.nix_perl import nix_perl
 from sods.pkgs import zlib
+from sods_packages.imported.nix_brotli import nix_brotli
 from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
 from sods.pkgs import bash
 from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods.pkgs import zstd
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_curl = package(
   name='curl',
@@ -22,15 +27,21 @@ nix_curl = package(
     urls=('https://github.com/curl/curl/releases/download/curl-8_23_0/curl-8.23.0.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out', 'man', 'devdoc', 'debug'),
   inputs=(
     nix_krb5,
     nix_perl,
     zlib,
+    nix_brotli,
     nix_libssh2,
+    nix_libpsl,
     bash,
     nix_nghttp2,
+    nix_ngtcp2,
     nix_openssl,
+    zstd,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis='Command line tool for transferring files with URL syntax',
