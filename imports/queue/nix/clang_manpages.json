@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "clang-manpages",
   "error": "clang-manpages: missing source hash",
+  "last_triage_error": "hermes failed (exit 124) or build validation failed",
   "metadata": {
     "attr": "clang-manpages",
     "availableOnHost": true,
