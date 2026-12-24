@@ -4126,6 +4126,7 @@ from sods_packages.imported.nix_clojure_mcp_light import nix_clojure_mcp_light
 from sods_packages.imported.nix_clolcat import nix_clolcat
 from sods_packages.imported.nix_clonehero import nix_clonehero
 from sods_packages.imported.nix_cloneit import nix_cloneit
+from sods_packages.imported.nix_clooj import nix_clooj
 from sods_packages.imported.nix_closure_compiler import nix_closure_compiler
 from sods_packages.imported.nix_cloud_custodian import nix_cloud_custodian
 from sods_packages.imported.nix_cloud_hypervisor import nix_cloud_hypervisor
@@ -13200,6 +13201,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clolcat', nix_clolcat),
   ('clonehero', nix_clonehero),
   ('cloneit', nix_cloneit),
+  ('clooj', nix_clooj),
   ('closure-compiler', nix_closure_compiler),
   ('cloud-custodian', nix_cloud_custodian),
   ('cloud-hypervisor', nix_cloud_hypervisor),
