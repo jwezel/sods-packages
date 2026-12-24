@@ -177,6 +177,7 @@ from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflic
 from sods_packages.imported.nix_EFCore_NamingConventions import nix_EFCore_NamingConventions
 from sods_packages.imported.nix_Encode_EUCJPASCII import nix_Encode_EUCJPASCII
 from sods_packages.imported.nix_Encode_HanExtra import nix_Encode_HanExtra
+from sods_packages.imported.nix_Encode_IMAPUTF7 import nix_Encode_IMAPUTF7
 from sods_packages.imported.nix_Encode_JIS2K import nix_Encode_JIS2K
 from sods_packages.imported.nix_Encode_Locale import nix_Encode_Locale
 from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
@@ -682,6 +683,7 @@ from sods_packages.imported.nix_Test_File_ShareDir import nix_Test_File_ShareDir
 from sods_packages.imported.nix_Test_LeakTrace import nix_Test_LeakTrace
 from sods_packages.imported.nix_Test_MockModule import nix_Test_MockModule
 from sods_packages.imported.nix_Test_Needs import nix_Test_Needs
+from sods_packages.imported.nix_Test_NoWarnings import nix_Test_NoWarnings
 from sods_packages.imported.nix_Test_Pod import nix_Test_Pod
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
 from sods_packages.imported.nix_Test_RequiresInternet import nix_Test_RequiresInternet
@@ -3925,9 +3927,34 @@ from sods_packages.imported.nix_consul_alerts import nix_consul_alerts
 from sods_packages.imported.nix_consul_template import nix_consul_template
 from sods_packages.imported.nix_contact import nix_contact
 from sods_packages.imported.nix_container_structure_test import nix_container_structure_test
+from sods_packages.imported.nix_container2wasm import nix_container2wasm
+from sods_packages.imported.nix_containerd import nix_containerd
+from sods_packages.imported.nix_containerlab import nix_containerlab
 from sods_packages.imported.nix_containers import nix_containers
+from sods_packages.imported.nix_containers_shortnames import nix_containers_shortnames
+from sods_packages.imported.nix_containeryard import nix_containeryard
+from sods_packages.imported.nix_context_mapper_cli import nix_context_mapper_cli
+from sods_packages.imported.nix_context_mode import nix_context_mode
+from sods_packages.imported.nix_context7_mcp import nix_context7_mcp
+from sods_packages.imported.nix_contour import nix_contour
 from sods_packages.imported.nix_contourpy import nix_contourpy
+from sods_packages.imported.nix_contrast import nix_contrast
 from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_controku import nix_controku
+from sods_packages.imported.nix_convbin import nix_convbin
+from sods_packages.imported.nix_convchain import nix_convchain
+from sods_packages.imported.nix_convco import nix_convco
+from sods_packages.imported.nix_conventional_changelog_cli import nix_conventional_changelog_cli
+from sods_packages.imported.nix_converged_security_suite import nix_converged_security_suite
+from sods_packages.imported.nix_converseen import nix_converseen
+from sods_packages.imported.nix_convertall import nix_convertall
+from sods_packages.imported.nix_convertlit import nix_convertlit
+from sods_packages.imported.nix_convertwithmoss import nix_convertwithmoss
+from sods_packages.imported.nix_convertx import nix_convertx
+from sods_packages.imported.nix_convey import nix_convey
+from sods_packages.imported.nix_convfont import nix_convfont
+from sods_packages.imported.nix_convimg import nix_convimg
+from sods_packages.imported.nix_convmv import nix_convmv
 from sods_packages.imported.nix_cookie import nix_cookie
 from sods_packages.imported.nix_coordgenlibs import nix_coordgenlibs
 from sods_packages.imported.nix_coq import nix_coq
@@ -4286,6 +4313,7 @@ from sods_packages.imported.nix_gjs import nix_gjs
 from sods_packages.imported.nix_gklib import nix_gklib
 from sods_packages.imported.nix_gl2ps import nix_gl2ps
 from sods_packages.imported.nix_glad2 import nix_glad2
+from sods_packages.imported.nix_glaze import nix_glaze
 from sods_packages.imported.nix_glew import nix_glew
 from sods_packages.imported.nix_glfw import nix_glfw
 from sods_packages.imported.nix_glib import nix_glib
@@ -4303,6 +4331,7 @@ from sods_packages.imported.nix_glycin_loaders import nix_glycin_loaders
 from sods_packages.imported.nix_glyphsets import nix_glyphsets
 from sods_packages.imported.nix_glyphslib import nix_glyphslib
 from sods_packages.imported.nix_gmap import nix_gmap
+from sods_packages.imported.nix_gmime import nix_gmime
 from sods_packages.imported.nix_gmobile import nix_gmobile
 from sods_packages.imported.nix_gmp import nix_gmp
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
@@ -4983,6 +5012,7 @@ from sods_packages.imported.nix_libudev_zero import nix_libudev_zero
 from sods_packages.imported.nix_libuev import nix_libuev
 from sods_packages.imported.nix_libultrahdr import nix_libultrahdr
 from sods_packages.imported.nix_libunarr import nix_libunarr
+from sods_packages.imported.nix_libunicode import nix_libunicode
 from sods_packages.imported.nix_libunistring import nix_libunistring
 from sods_packages.imported.nix_libunwind import nix_libunwind
 from sods_packages.imported.nix_libupnp import nix_libupnp
@@ -5853,6 +5883,7 @@ from sods_packages.imported.nix_recv import nix_recv
 from sods_packages.imported.nix_redis import nix_redis
 from sods_packages.imported.nix_referencing import nix_referencing
 from sods_packages.imported.nix_reflection import nix_reflection
+from sods_packages.imported.nix_reflection_cpp import nix_reflection_cpp
 from sods_packages.imported.nix_regex import nix_regex
 from sods_packages.imported.nix_regex_applicative import nix_regex_applicative
 from sods_packages.imported.nix_regex_base import nix_regex_base
@@ -6164,6 +6195,7 @@ from sods_packages.imported.nix_tagged import nix_tagged
 from sods_packages.imported.nix_taglib import nix_taglib
 from sods_packages.imported.nix_taglib_extras import nix_taglib_extras
 from sods_packages.imported.nix_tagsoup import nix_tagsoup
+from sods_packages.imported.nix_tailwindcss_4 import nix_tailwindcss_4
 from sods_packages.imported.nix_talloc import nix_talloc
 from sods_packages.imported.nix_tar_unix import nix_tar_unix
 from sods_packages.imported.nix_taskflow import nix_taskflow
@@ -6187,6 +6219,7 @@ from sods_packages.imported.nix_tdb import nix_tdb
 from sods_packages.imported.nix_tde2e import nix_tde2e
 from sods_packages.imported.nix_tecla import nix_tecla
 from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_termbench_pro import nix_termbench_pro
 from sods_packages.imported.nix_termcolor import nix_termcolor
 from sods_packages.imported.nix_terminal_size import nix_terminal_size
 from sods_packages.imported.nix_tesseract import nix_tesseract
@@ -6741,6 +6774,7 @@ PACKAGES: Map[str, Package] = Map([
   ('EFCore.NamingConventions', nix_EFCore_NamingConventions),
   ('Encode-EUCJPASCII', nix_Encode_EUCJPASCII),
   ('Encode-HanExtra', nix_Encode_HanExtra),
+  ('Encode-IMAPUTF7', nix_Encode_IMAPUTF7),
   ('Encode-JIS2K', nix_Encode_JIS2K),
   ('Encode-Locale', nix_Encode_Locale),
   ('Eval-Closure', nix_Eval_Closure),
@@ -7246,6 +7280,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Test-LeakTrace', nix_Test_LeakTrace),
   ('Test-MockModule', nix_Test_MockModule),
   ('Test-Needs', nix_Test_Needs),
+  ('Test-NoWarnings', nix_Test_NoWarnings),
   ('Test-Pod', nix_Test_Pod),
   ('Test-Requires', nix_Test_Requires),
   ('Test-RequiresInternet', nix_Test_RequiresInternet),
@@ -10489,9 +10524,34 @@ PACKAGES: Map[str, Package] = Map([
   ('consul-template', nix_consul_template),
   ('contact', nix_contact),
   ('container-structure-test', nix_container_structure_test),
+  ('container2wasm', nix_container2wasm),
+  ('containerd', nix_containerd),
+  ('containerlab', nix_containerlab),
   ('containers', nix_containers),
+  ('containers-shortnames', nix_containers_shortnames),
+  ('containeryard', nix_containeryard),
+  ('context-mapper-cli', nix_context_mapper_cli),
+  ('context-mode', nix_context_mode),
+  ('context7-mcp', nix_context7_mcp),
+  ('contour', nix_contour),
   ('contourpy', nix_contourpy),
+  ('contrast', nix_contrast),
   ('contravariant', nix_contravariant),
+  ('controku', nix_controku),
+  ('convbin', nix_convbin),
+  ('convchain', nix_convchain),
+  ('convco', nix_convco),
+  ('conventional-changelog-cli', nix_conventional_changelog_cli),
+  ('converged-security-suite', nix_converged_security_suite),
+  ('converseen', nix_converseen),
+  ('convertall', nix_convertall),
+  ('convertlit', nix_convertlit),
+  ('convertwithmoss', nix_convertwithmoss),
+  ('convertx', nix_convertx),
+  ('convey', nix_convey),
+  ('convfont', nix_convfont),
+  ('convimg', nix_convimg),
+  ('convmv', nix_convmv),
   ('cookie', nix_cookie),
   ('coordgenlibs', nix_coordgenlibs),
   ('coq', nix_coq),
@@ -10850,6 +10910,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gklib', nix_gklib),
   ('gl2ps', nix_gl2ps),
   ('glad2', nix_glad2),
+  ('glaze', nix_glaze),
   ('glew', nix_glew),
   ('glfw', nix_glfw),
   ('glib', nix_glib),
@@ -10867,6 +10928,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glyphsets', nix_glyphsets),
   ('glyphslib', nix_glyphslib),
   ('gmap', nix_gmap),
+  ('gmime', nix_gmime),
   ('gmobile', nix_gmobile),
   ('gmp', nix_gmp),
   ('gmp-with-cxx', nix_gmp_with_cxx),
@@ -11547,6 +11609,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libuev', nix_libuev),
   ('libultrahdr', nix_libultrahdr),
   ('libunarr', nix_libunarr),
+  ('libunicode', nix_libunicode),
   ('libunistring', nix_libunistring),
   ('libunwind', nix_libunwind),
   ('libupnp', nix_libupnp),
@@ -12417,6 +12480,7 @@ PACKAGES: Map[str, Package] = Map([
   ('redis', nix_redis),
   ('referencing', nix_referencing),
   ('reflection', nix_reflection),
+  ('reflection-cpp', nix_reflection_cpp),
   ('regex', nix_regex),
   ('regex-applicative', nix_regex_applicative),
   ('regex-base', nix_regex_base),
@@ -12728,6 +12792,7 @@ PACKAGES: Map[str, Package] = Map([
   ('taglib', nix_taglib),
   ('taglib-extras', nix_taglib_extras),
   ('tagsoup', nix_tagsoup),
+  ('tailwindcss_4', nix_tailwindcss_4),
   ('talloc', nix_talloc),
   ('tar-unix', nix_tar_unix),
   ('taskflow', nix_taskflow),
@@ -12751,6 +12816,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tde2e', nix_tde2e),
   ('tecla', nix_tecla),
   ('temporary', nix_temporary),
+  ('termbench-pro', nix_termbench_pro),
   ('termcolor', nix_termcolor),
   ('terminal-size', nix_terminal_size),
   ('tesseract', nix_tesseract),
