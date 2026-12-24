@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "angle",
   "error": "angle: missing source metadata",
+  "last_triage_error": "angle: source-less Nixpkgs recipe (gclient2nix imports 65 pinned gitiles repos from info.json; no single src/url/hash to convert) built with gn/ninja, which SODS has no build system for; its 262-node dependency graph also exceeds the importer limit of 128 packages",
   "metadata": {
     "attr": "angle",
     "availableOnHost": true,
