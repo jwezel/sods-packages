@@ -1,0 +1,45 @@
+{
+  "attr": "copyDesktopItems",
+  "error": "copy-desktop-items-hook: missing source metadata",
+  "metadata": {
+    "attr": "copy-desktop-items-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/ffc2grycypc2w1zqjchbgz0cm3h26g2q-copy-desktop-items-hook.drv": {
+        "attr": "copy-desktop-items-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/ffc2grycypc2w1zqjchbgz0cm3h26g2q-copy-desktop-items-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "copy-desktop-items-hook",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [],
+        "pname": "copy-desktop-items-hook",
+        "source": null,
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/ffc2grycypc2w1zqjchbgz0cm3h26g2q-copy-desktop-items-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "copy-desktop-items-hook",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [],
+    "pname": "copy-desktop-items-hook",
+    "source": null,
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
