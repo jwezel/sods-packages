@@ -1384,6 +1384,7 @@ from sods_packages.imported.nix_appimage_run_tests import nix_appimage_run_tests
 from sods_packages.imported.nix_appimageupdate import nix_appimageupdate
 from sods_packages.imported.nix_appindicator_sharp import nix_appindicator_sharp
 from sods_packages.imported.nix_appium_inspector import nix_appium_inspector
+from sods_packages.imported.nix_apple_cursor import nix_apple_cursor
 from sods_packages.imported.nix_applesauce import nix_applesauce
 from sods_packages.imported.nix_applewin import nix_applewin
 from sods_packages.imported.nix_applgrid import nix_applgrid
@@ -7620,6 +7621,7 @@ PACKAGES: Map[str, Package] = Map([
   ('appimageupdate', nix_appimageupdate),
   ('appindicator-sharp', nix_appindicator_sharp),
   ('appium-inspector', nix_appium_inspector),
+  ('apple_cursor', nix_apple_cursor),
   ('applesauce', nix_applesauce),
   ('applewin', nix_applewin),
   ('applgrid', nix_applgrid),
