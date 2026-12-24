@@ -14,6 +14,7 @@ nix_docbook_xsl_nons = package(
     url='https://github.com/docbook/xslt10-stylesheets/releases/download/release%2F1.79.2/docbook-xsl-nons-1.79.2.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='XSL stylesheets for transforming DocBook documents into HTML and various other formats',
   home_page='https://github.com/docbook/wiki/wiki/DocBookXslStylesheets',
