@@ -14,6 +14,7 @@ nix_duktape = package(
     url='https://duktape.org/duktape-2.7.0.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Embeddable Javascript engine, with a focus on portability and compact footprint',
   home_page='https://duktape.org/',

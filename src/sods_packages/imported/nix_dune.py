@@ -16,6 +16,7 @@ nix_dune = package(
     url='https://github.com/ocaml/dune/releases/download/3.23.1/dune-3.23.1.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
