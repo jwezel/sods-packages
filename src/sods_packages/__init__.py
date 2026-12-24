@@ -3904,9 +3904,27 @@ from sods_packages.imported.nix_conmon import nix_conmon
 from sods_packages.imported.nix_conmon_rs import nix_conmon_rs
 from sods_packages.imported.nix_connect import nix_connect
 from sods_packages.imported.nix_connect_box3 import nix_connect_box3
+from sods_packages.imported.nix_connectome_workbench import nix_connectome_workbench
+from sods_packages.imported.nix_connman import nix_connman
+from sods_packages.imported.nix_connman_notify import nix_connman_notify
+from sods_packages.imported.nix_connman_dmenu import nix_connman_dmenu
+from sods_packages.imported.nix_conntrack_tools import nix_conntrack_tools
+from sods_packages.imported.nix_conpass import nix_conpass
+from sods_packages.imported.nix_conserve import nix_conserve
+from sods_packages.imported.nix_conserver import nix_conserver
 from sods_packages.imported.nix_console_bridge import nix_console_bridge
+from sods_packages.imported.nix_console_setup import nix_console_setup
+from sods_packages.imported.nix_conspy import nix_conspy
 from sods_packages.imported.nix_constantly import nix_constantly
 from sods_packages.imported.nix_constraints import nix_constraints
+from sods_packages.imported.nix_constrict import nix_constrict
+from sods_packages.imported.nix_construct import nix_construct
+from sods_packages.imported.nix_construo import nix_construo
+from sods_packages.imported.nix_consul import nix_consul
+from sods_packages.imported.nix_consul_alerts import nix_consul_alerts
+from sods_packages.imported.nix_consul_template import nix_consul_template
+from sods_packages.imported.nix_contact import nix_contact
+from sods_packages.imported.nix_container_structure_test import nix_container_structure_test
 from sods_packages.imported.nix_containers import nix_containers
 from sods_packages.imported.nix_contourpy import nix_contourpy
 from sods_packages.imported.nix_contravariant import nix_contravariant
@@ -4022,6 +4040,7 @@ from sods_packages.imported.nix_djot import nix_djot
 from sods_packages.imported.nix_djvulibre import nix_djvulibre
 from sods_packages.imported.nix_dlib import nix_dlib
 from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_dmenu import nix_dmenu
 from sods_packages.imported.nix_dmidecode import nix_dmidecode
 from sods_packages.imported.nix_dnsmasq import nix_dnsmasq
 from sods_packages.imported.nix_dnspython import nix_dnspython
@@ -4854,6 +4873,8 @@ from sods_packages.imported.nix_libndctl import nix_libndctl
 from sods_packages.imported.nix_libndp import nix_libndp
 from sods_packages.imported.nix_libnet import nix_libnet
 from sods_packages.imported.nix_libnetfilter_conntrack import nix_libnetfilter_conntrack
+from sods_packages.imported.nix_libnetfilter_cthelper import nix_libnetfilter_cthelper
+from sods_packages.imported.nix_libnetfilter_cttimeout import nix_libnetfilter_cttimeout
 from sods_packages.imported.nix_libnetfilter_queue import nix_libnetfilter_queue
 from sods_packages.imported.nix_libnfnetlink import nix_libnfnetlink
 from sods_packages.imported.nix_libnfs import nix_libnfs
@@ -5368,6 +5389,7 @@ from sods_packages.imported.nix_oniguruma import nix_oniguruma
 from sods_packages.imported.nix_onnx import nix_onnx
 from sods_packages.imported.nix_onnxruntime import nix_onnxruntime
 from sods_packages.imported.nix_open_browser import nix_open_browser
+from sods_packages.imported.nix_open_relay_constructium import nix_open_relay_constructium
 from sods_packages.imported.nix_openal_soft import nix_openal_soft
 from sods_packages.imported.nix_openapv import nix_openapv
 from sods_packages.imported.nix_openav_artyfx import nix_openav_artyfx
@@ -5378,6 +5400,7 @@ from sods_packages.imported.nix_opencl_clhpp import nix_opencl_clhpp
 from sods_packages.imported.nix_opencl_headers import nix_opencl_headers
 from sods_packages.imported.nix_opencl_icd_loader import nix_opencl_icd_loader
 from sods_packages.imported.nix_opencolorio import nix_opencolorio
+from sods_packages.imported.nix_openconnect import nix_openconnect
 from sods_packages.imported.nix_opencore_amr import nix_opencore_amr
 from sods_packages.imported.nix_opencv import nix_opencv
 from sods_packages.imported.nix_openexr import nix_openexr
@@ -5426,6 +5449,7 @@ from sods_packages.imported.nix_orjson import nix_orjson
 from sods_packages.imported.nix_osi import nix_osi
 from sods_packages.imported.nix_osqp import nix_osqp
 from sods_packages.imported.nix_ostree import nix_ostree
+from sods_packages.imported.nix_otf2bdf import nix_otf2bdf
 from sods_packages.imported.nix_ots_python import nix_ots_python
 from sods_packages.imported.nix_ounit2 import nix_ounit2
 from sods_packages.imported.nix_outcome import nix_outcome
@@ -5542,6 +5566,7 @@ from sods_packages.imported.nix_pplite import nix_pplite
 from sods_packages.imported.nix_ppp import nix_ppp
 from sods_packages.imported.nix_pprint import nix_pprint
 from sods_packages.imported.nix_pps_tools import nix_pps_tools
+from sods_packages.imported.nix_pptp import nix_pptp
 from sods_packages.imported.nix_ppx_assert import nix_ppx_assert
 from sods_packages.imported.nix_ppx_base import nix_ppx_base
 from sods_packages.imported.nix_ppx_bench import nix_ppx_bench
@@ -6090,6 +6115,7 @@ from sods_packages.imported.nix_stdune import nix_stdune
 from sods_packages.imported.nix_stem import nix_stem
 from sods_packages.imported.nix_stepcode import nix_stepcode
 from sods_packages.imported.nix_stevedore import nix_stevedore
+from sods_packages.imported.nix_stoken import nix_stoken
 from sods_packages.imported.nix_stops import nix_stops
 from sods_packages.imported.nix_strace import nix_strace
 from sods_packages.imported.nix_streaming import nix_streaming
@@ -6305,6 +6331,7 @@ from sods_packages.imported.nix_unicodedata2 import nix_unicodedata2
 from sods_packages.imported.nix_unidata_blocks import nix_unidata_blocks
 from sods_packages.imported.nix_unidecode import nix_unidecode
 from sods_packages.imported.nix_unifdef import nix_unifdef
+from sods_packages.imported.nix_unifont import nix_unifont
 from sods_packages.imported.nix_uniplate import nix_uniplate
 from sods_packages.imported.nix_unittest_cpp import nix_unittest_cpp
 from sods_packages.imported.nix_unity_test import nix_unity_test
@@ -10441,9 +10468,27 @@ PACKAGES: Map[str, Package] = Map([
   ('conmon-rs', nix_conmon_rs),
   ('connect', nix_connect),
   ('connect-box3', nix_connect_box3),
+  ('connectome-workbench', nix_connectome_workbench),
+  ('connman', nix_connman),
+  ('connman-notify', nix_connman_notify),
+  ('connman_dmenu', nix_connman_dmenu),
+  ('conntrack-tools', nix_conntrack_tools),
+  ('conpass', nix_conpass),
+  ('conserve', nix_conserve),
+  ('conserver', nix_conserver),
   ('console-bridge', nix_console_bridge),
+  ('console-setup', nix_console_setup),
+  ('conspy', nix_conspy),
   ('constantly', nix_constantly),
   ('constraints', nix_constraints),
+  ('constrict', nix_constrict),
+  ('construct', nix_construct),
+  ('construo', nix_construo),
+  ('consul', nix_consul),
+  ('consul-alerts', nix_consul_alerts),
+  ('consul-template', nix_consul_template),
+  ('contact', nix_contact),
+  ('container-structure-test', nix_container_structure_test),
   ('containers', nix_containers),
   ('contourpy', nix_contourpy),
   ('contravariant', nix_contravariant),
@@ -10559,6 +10604,7 @@ PACKAGES: Map[str, Package] = Map([
   ('djvulibre', nix_djvulibre),
   ('dlib', nix_dlib),
   ('dlist', nix_dlist),
+  ('dmenu', nix_dmenu),
   ('dmidecode', nix_dmidecode),
   ('dnsmasq', nix_dnsmasq),
   ('dnspython', nix_dnspython),
@@ -11391,6 +11437,8 @@ PACKAGES: Map[str, Package] = Map([
   ('libndp', nix_libndp),
   ('libnet', nix_libnet),
   ('libnetfilter_conntrack', nix_libnetfilter_conntrack),
+  ('libnetfilter_cthelper', nix_libnetfilter_cthelper),
+  ('libnetfilter_cttimeout', nix_libnetfilter_cttimeout),
   ('libnetfilter_queue', nix_libnetfilter_queue),
   ('libnfnetlink', nix_libnfnetlink),
   ('libnfs', nix_libnfs),
@@ -11905,6 +11953,7 @@ PACKAGES: Map[str, Package] = Map([
   ('onnx', nix_onnx),
   ('onnxruntime', nix_onnxruntime),
   ('open-browser', nix_open_browser),
+  ('open-relay-constructium', nix_open_relay_constructium),
   ('openal-soft', nix_openal_soft),
   ('openapv', nix_openapv),
   ('openav-artyfx', nix_openav_artyfx),
@@ -11915,6 +11964,7 @@ PACKAGES: Map[str, Package] = Map([
   ('opencl-headers', nix_opencl_headers),
   ('opencl-icd-loader', nix_opencl_icd_loader),
   ('opencolorio', nix_opencolorio),
+  ('openconnect', nix_openconnect),
   ('opencore-amr', nix_opencore_amr),
   ('opencv', nix_opencv),
   ('openexr', nix_openexr),
@@ -11963,6 +12013,7 @@ PACKAGES: Map[str, Package] = Map([
   ('osi', nix_osi),
   ('osqp', nix_osqp),
   ('ostree', nix_ostree),
+  ('otf2bdf', nix_otf2bdf),
   ('ots-python', nix_ots_python),
   ('ounit2', nix_ounit2),
   ('outcome', nix_outcome),
@@ -12079,6 +12130,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ppp', nix_ppp),
   ('pprint', nix_pprint),
   ('pps-tools', nix_pps_tools),
+  ('pptp', nix_pptp),
   ('ppx_assert', nix_ppx_assert),
   ('ppx_base', nix_ppx_base),
   ('ppx_bench', nix_ppx_bench),
@@ -12627,6 +12679,7 @@ PACKAGES: Map[str, Package] = Map([
   ('stem', nix_stem),
   ('stepcode', nix_stepcode),
   ('stevedore', nix_stevedore),
+  ('stoken', nix_stoken),
   ('stops', nix_stops),
   ('strace', nix_strace),
   ('streaming', nix_streaming),
@@ -12842,6 +12895,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unidata-blocks', nix_unidata_blocks),
   ('unidecode', nix_unidecode),
   ('unifdef', nix_unifdef),
+  ('unifont', nix_unifont),
   ('uniplate', nix_uniplate),
   ('unittest-cpp', nix_unittest_cpp),
   ('unity-test', nix_unity_test),
