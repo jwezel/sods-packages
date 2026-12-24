@@ -20967,23 +20967,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_clearly_u"
   },
+  "clematis": {
+    "attr": "clematis",
+    "module": "nix_clematis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clematis"
+  },
+  "clementine": {
+    "attr": "clementine",
+    "module": "nix_clementine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clementine"
+  },
+  "clever-tools": {
+    "attr": "clever-tools",
+    "module": "nix_clever_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clever_tools"
+  },
+  "clevercsv": {
+    "attr": "clevercsv",
+    "module": "nix_clevercsv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clevercsv"
+  },
+  "clevis": {
+    "attr": "clevis",
+    "module": "nix_clevis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clevis"
+  },
+  "clex": {
+    "attr": "clex",
+    "module": "nix_clex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clex"
+  },
+  "clfft": {
+    "attr": "clfft",
+    "module": "nix_clfft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clfft"
+  },
+  "clhep": {
+    "attr": "clhep",
+    "module": "nix_clhep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clhep"
+  },
+  "cli-tips": {
+    "attr": "cli-tips",
+    "module": "nix_cli_tips",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cli_tips"
+  },
   "cli11": {
-    "attr": "dependency:/nix/store/fnyr6rdx7xahdsciz0jrzcc55gqqm692-cli11-2.7.2.drv",
+    "attr": "cli11",
     "module": "nix_cli11",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cli11"
   },
+  "cli50": {
+    "attr": "cli50",
+    "module": "nix_cli50",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cli50"
+  },
+  "cli53": {
+    "attr": "cli53",
+    "module": "nix_cli53",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cli53"
+  },
+  "cliam": {
+    "attr": "cliam",
+    "module": "nix_cliam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cliam"
+  },
+  "cliamp": {
+    "attr": "cliamp",
+    "module": "nix_cliamp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cliamp"
+  },
+  "clib": {
+    "attr": "clib",
+    "module": "nix_clib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clib"
+  },
   "click": {
-    "attr": "dependency:/nix/store/czxwha4nms8m2bbhvk1prbc8pclh2dqm-python3.14-click-8.5.1.drv",
+    "attr": "click",
     "module": "nix_click",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_click"
   },
+  "clickable": {
+    "attr": "clickable",
+    "module": "nix_clickable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clickable"
+  },
+  "clickclack": {
+    "attr": "clickclack",
+    "module": "nix_clickclack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clickclack"
+  },
   "clickgen": {
-    "attr": "dependency:/nix/store/fjaaqcjs6pnhjghcwx8ri165rs1gnm8k-python3.14-clickgen-2.2.5.drv",
+    "attr": "clickgen",
     "module": "nix_clickgen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_clickgen"
+  },
+  "clickhouse": {
+    "aliases": [
+      "clickhouse-lts"
+    ],
+    "attr": "clickhouse",
+    "module": "nix_clickhouse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clickhouse"
+  },
+  "clickhouse-backup": {
+    "attr": "clickhouse-backup",
+    "module": "nix_clickhouse_backup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clickhouse_backup"
+  },
+  "clickhouse-cli": {
+    "attr": "clickhouse-cli",
+    "module": "nix_clickhouse_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clickhouse_cli"
+  },
+  "clickhouse-cpp": {
+    "attr": "clickhouse-cpp",
+    "module": "nix_clickhouse_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clickhouse_cpp"
   },
   "clingo": {
     "attr": "dependency:/nix/store/5p2flvqh6gsx3bw99gsay7k0ziiy9x60-clingo-5.8.3.drv",
@@ -27729,6 +27852,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lukko"
   },
+  "luksmeta": {
+    "attr": "dependency:/nix/store/bmb3m7nhyylyiw21dsbdvdd19qh5ppxq-luksmeta-10.drv",
+    "module": "nix_luksmeta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luksmeta"
+  },
   "lv2": {
     "attr": "dependency:/nix/store/q828xnx6vhvwhikmnvsscw457zcj9c5w-lv2-1.18.10.drv",
     "module": "nix_lv2",
@@ -29172,11 +29301,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openblas"
   },
+  "opencl-clhpp": {
+    "attr": "dependency:/nix/store/ci97r7hq7lky83h9xvx3f0217yhsbbgi-opencl-clhpp-2026.05.29.drv",
+    "module": "nix_opencl_clhpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opencl_clhpp"
+  },
   "opencl-headers": {
     "attr": "dependency:/nix/store/a7wwgdil8rnzlxvi971xk824v9sjx5pm-opencl-headers-2026.05.29.drv",
     "module": "nix_opencl_headers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opencl_headers"
+  },
+  "opencl-icd-loader": {
+    "attr": "dependency:/nix/store/rsc3x7qz4818aj6hp8xikp29ql0kzax6-opencl-icd-loader-2026.05.29.drv",
+    "module": "nix_opencl_icd_loader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opencl_icd_loader"
   },
   "opencolorio": {
     "attr": "dependency:/nix/store/vfnb6mvcizg24i56vgxmbvagls7wm26d-opencolorio-2.5.2.drv",
@@ -32685,6 +32826,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_spandsp"
   },
+  "sparsehash": {
+    "attr": "dependency:/nix/store/s8380mjpjvka9yn91ljcj8ak2mhshq0l-sparsehash-2.0.4.drv",
+    "module": "nix_sparsehash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sparsehash"
+  },
   "spdlog": {
     "attr": "dependency:/nix/store/zqnbigrqqbakm99mi70xyv94m746x0jn-spdlog-1.17.0.drv",
     "module": "nix_spdlog",
@@ -33740,6 +33887,12 @@
     "module": "nix_tox",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tox"
+  },
+  "tpm2-tools": {
+    "attr": "dependency:/nix/store/8plk1wqvjz9x9avdm7zw3929wyi5b3m6-tpm2-tools-5.8.drv",
+    "module": "nix_tpm2_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tpm2_tools"
   },
   "tpm2-tss": {
     "attr": "dependency:/nix/store/x6d26bvnmx5hjy4z5117r4nn1crnji05-tpm2-tss-4.2.2.drv",

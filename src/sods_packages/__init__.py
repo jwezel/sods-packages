@@ -3444,9 +3444,29 @@ from sods_packages.imported.nix_cleanit import nix_cleanit
 from sods_packages.imported.nix_cleanuparr import nix_cleanuparr
 from sods_packages.imported.nix_clearlooks_phenix import nix_clearlooks_phenix
 from sods_packages.imported.nix_clearly_u import nix_clearly_u
+from sods_packages.imported.nix_clematis import nix_clematis
+from sods_packages.imported.nix_clementine import nix_clementine
+from sods_packages.imported.nix_clever_tools import nix_clever_tools
+from sods_packages.imported.nix_clevercsv import nix_clevercsv
+from sods_packages.imported.nix_clevis import nix_clevis
+from sods_packages.imported.nix_clex import nix_clex
+from sods_packages.imported.nix_clfft import nix_clfft
+from sods_packages.imported.nix_clhep import nix_clhep
+from sods_packages.imported.nix_cli_tips import nix_cli_tips
 from sods_packages.imported.nix_cli11 import nix_cli11
+from sods_packages.imported.nix_cli50 import nix_cli50
+from sods_packages.imported.nix_cli53 import nix_cli53
+from sods_packages.imported.nix_cliam import nix_cliam
+from sods_packages.imported.nix_cliamp import nix_cliamp
+from sods_packages.imported.nix_clib import nix_clib
 from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_clickable import nix_clickable
+from sods_packages.imported.nix_clickclack import nix_clickclack
 from sods_packages.imported.nix_clickgen import nix_clickgen
+from sods_packages.imported.nix_clickhouse import nix_clickhouse
+from sods_packages.imported.nix_clickhouse_backup import nix_clickhouse_backup
+from sods_packages.imported.nix_clickhouse_cli import nix_clickhouse_cli
+from sods_packages.imported.nix_clickhouse_cpp import nix_clickhouse_cpp
 from sods_packages.imported.nix_clingo import nix_clingo
 from sods_packages.imported.nix_clipper2 import nix_clipper2
 from sods_packages.imported.nix_clock import nix_clock
@@ -4571,6 +4591,7 @@ from sods_packages.imported.nix_lua_zlib import nix_lua_zlib
 from sods_packages.imported.nix_luajit import nix_luajit
 from sods_packages.imported.nix_luarocks_bootstrap import nix_luarocks_bootstrap
 from sods_packages.imported.nix_lukko import nix_lukko
+from sods_packages.imported.nix_luksmeta import nix_luksmeta
 from sods_packages.imported.nix_lv2 import nix_lv2
 from sods_packages.imported.nix_lvm2 import nix_lvm2
 from sods_packages.imported.nix_lwt import nix_lwt
@@ -4811,7 +4832,9 @@ from sods_packages.imported.nix_openapv import nix_openapv
 from sods_packages.imported.nix_openav_artyfx import nix_openav_artyfx
 from sods_packages.imported.nix_openbabel import nix_openbabel
 from sods_packages.imported.nix_openblas import nix_openblas
+from sods_packages.imported.nix_opencl_clhpp import nix_opencl_clhpp
 from sods_packages.imported.nix_opencl_headers import nix_opencl_headers
+from sods_packages.imported.nix_opencl_icd_loader import nix_opencl_icd_loader
 from sods_packages.imported.nix_opencolorio import nix_opencolorio
 from sods_packages.imported.nix_opencore_amr import nix_opencore_amr
 from sods_packages.imported.nix_opencv import nix_opencv
@@ -5396,6 +5419,7 @@ from sods_packages.imported.nix_source_highlight import nix_source_highlight
 from sods_packages.imported.nix_sox import nix_sox
 from sods_packages.imported.nix_soxr import nix_soxr
 from sods_packages.imported.nix_spandsp import nix_spandsp
+from sods_packages.imported.nix_sparsehash import nix_sparsehash
 from sods_packages.imported.nix_spdlog import nix_spdlog
 from sods_packages.imported.nix_speech_dispatcher import nix_speech_dispatcher
 from sods_packages.imported.nix_speex import nix_speex
@@ -5572,6 +5596,7 @@ from sods_packages.imported.nix_tor import nix_tor
 from sods_packages.imported.nix_tornado import nix_tornado
 from sods_packages.imported.nix_totem_pl_parser import nix_totem_pl_parser
 from sods_packages.imported.nix_tox import nix_tox
+from sods_packages.imported.nix_tpm2_tools import nix_tpm2_tools
 from sods_packages.imported.nix_tpm2_tss import nix_tpm2_tss
 from sods_packages.imported.nix_tqdm import nix_tqdm
 from sods_packages.imported.nix_tracel_cli import nix_tracel_cli
@@ -9284,9 +9309,29 @@ PACKAGES: Map[str, Package] = Map([
   ('cleanuparr', nix_cleanuparr),
   ('clearlooks-phenix', nix_clearlooks_phenix),
   ('clearly-u', nix_clearly_u),
+  ('clematis', nix_clematis),
+  ('clementine', nix_clementine),
+  ('clever-tools', nix_clever_tools),
+  ('clevercsv', nix_clevercsv),
+  ('clevis', nix_clevis),
+  ('clex', nix_clex),
+  ('clfft', nix_clfft),
+  ('clhep', nix_clhep),
+  ('cli-tips', nix_cli_tips),
   ('cli11', nix_cli11),
+  ('cli50', nix_cli50),
+  ('cli53', nix_cli53),
+  ('cliam', nix_cliam),
+  ('cliamp', nix_cliamp),
+  ('clib', nix_clib),
   ('click', nix_click),
+  ('clickable', nix_clickable),
+  ('clickclack', nix_clickclack),
   ('clickgen', nix_clickgen),
+  ('clickhouse', nix_clickhouse),
+  ('clickhouse-backup', nix_clickhouse_backup),
+  ('clickhouse-cli', nix_clickhouse_cli),
+  ('clickhouse-cpp', nix_clickhouse_cpp),
   ('clingo', nix_clingo),
   ('clipper2', nix_clipper2),
   ('clock', nix_clock),
@@ -10411,6 +10456,7 @@ PACKAGES: Map[str, Package] = Map([
   ('luajit', nix_luajit),
   ('luarocks_bootstrap', nix_luarocks_bootstrap),
   ('lukko', nix_lukko),
+  ('luksmeta', nix_luksmeta),
   ('lv2', nix_lv2),
   ('lvm2', nix_lvm2),
   ('lwt', nix_lwt),
@@ -10651,7 +10697,9 @@ PACKAGES: Map[str, Package] = Map([
   ('openav-artyfx', nix_openav_artyfx),
   ('openbabel', nix_openbabel),
   ('openblas', nix_openblas),
+  ('opencl-clhpp', nix_opencl_clhpp),
   ('opencl-headers', nix_opencl_headers),
+  ('opencl-icd-loader', nix_opencl_icd_loader),
   ('opencolorio', nix_opencolorio),
   ('opencore-amr', nix_opencore_amr),
   ('opencv', nix_opencv),
@@ -11236,6 +11284,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sox', nix_sox),
   ('soxr', nix_soxr),
   ('spandsp', nix_spandsp),
+  ('sparsehash', nix_sparsehash),
   ('spdlog', nix_spdlog),
   ('speech-dispatcher', nix_speech_dispatcher),
   ('speex', nix_speex),
@@ -11412,6 +11461,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tornado', nix_tornado),
   ('totem-pl-parser', nix_totem_pl_parser),
   ('tox', nix_tox),
+  ('tpm2-tools', nix_tpm2_tools),
   ('tpm2-tss', nix_tpm2_tss),
   ('tqdm', nix_tqdm),
   ('tracel-cli', nix_tracel_cli),

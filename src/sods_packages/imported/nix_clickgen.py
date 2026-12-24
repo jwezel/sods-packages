@@ -4,13 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import setuptools_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_toml import nix_toml
-from sods_packages.imported.nix_pillow import nix_pillow
-from sods_packages.imported.nix_setuptools import nix_setuptools
-from sods_packages.imported.nix_attrs import nix_attrs
-from sods_packages.imported.nix_pyyaml import nix_pyyaml
-from sods_packages.imported.nix_numpy import nix_numpy
-from sods_packages.imported.nix_python3 import nix_python3
 
 nix_clickgen = package(
   name='clickgen',
@@ -24,15 +17,6 @@ nix_clickgen = package(
   ),
   build_system=setuptools_build_system,
   outputs=('out', 'dist'),
-  inputs=(
-    nix_toml,
-    nix_pillow,
-    nix_setuptools,
-    nix_attrs,
-    nix_pyyaml,
-    nix_numpy,
-    nix_python3,
-  ),
   impure_host_toolchain=True,
   synopsis='Hassle-free cursor building toolbox',
   home_page='https://github.com/ful1e5/clickgen',
