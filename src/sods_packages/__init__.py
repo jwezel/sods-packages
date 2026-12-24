@@ -4682,6 +4682,7 @@ from sods_packages.imported.nix_corectrl import nix_corectrl
 from sods_packages.imported.nix_coredns import nix_coredns
 from sods_packages.imported.nix_corefonts import nix_corefonts
 from sods_packages.imported.nix_corepack import nix_corepack
+from sods_packages.imported.nix_corepack_nodejs import nix_corepack_nodejs
 from sods_packages.imported.nix_corerad import nix_corerad
 from sods_packages.imported.nix_coreutils_full import nix_coreutils_full
 from sods_packages.imported.nix_corkscrew import nix_corkscrew
@@ -7933,6 +7934,7 @@ from sods_packages.imported.nix_node_gyp import nix_node_gyp
 from sods_packages.imported.nix_node_gyp_build import nix_node_gyp_build
 from sods_packages.imported.nix_node_pre_gyp import nix_node_pre_gyp
 from sods_packages.imported.nix_nodejs import nix_nodejs
+from sods_packages.imported.nix_nodejs_22_24_0 import nix_nodejs_22_24_0
 from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
 from sods_packages.imported.nix_nodejs_slim import nix_nodejs_slim
 from sods_packages.imported.nix_nodtool import nix_nodtool
@@ -14224,6 +14226,7 @@ PACKAGES: Map[str, Package] = Map([
   ('coredns', nix_coredns),
   ('corefonts', nix_corefonts),
   ('corepack', nix_corepack),
+  ('corepack-nodejs', nix_corepack_nodejs),
   ('corerad', nix_corerad),
   ('coreutils-full', nix_coreutils_full),
   ('corkscrew', nix_corkscrew),
@@ -17475,6 +17478,7 @@ PACKAGES: Map[str, Package] = Map([
   ('node-gyp-build', nix_node_gyp_build),
   ('node-pre-gyp', nix_node_pre_gyp),
   ('nodejs', nix_nodejs),
+  ('nodejs-22.24.0', nix_nodejs_22_24_0),
   ('nodejs-24.22.3', nix_nodejs_24_22_3),
   ('nodejs-slim', nix_nodejs_slim),
   ('nodtool', nix_nodtool),

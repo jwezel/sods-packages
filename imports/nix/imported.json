@@ -28524,6 +28524,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_corepack"
   },
+  "corepack-nodejs": {
+    "attr": "corepack_22",
+    "module": "nix_corepack_nodejs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_corepack_nodejs"
+  },
   "corerad": {
     "attr": "corerad",
     "module": "nix_corerad",
@@ -48268,6 +48274,12 @@
     "module": "nix_nodejs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nodejs"
+  },
+  "nodejs-22.24.0": {
+    "attr": "dependency:local/nodejs-22.24.0",
+    "module": "nix_nodejs_22_24_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nodejs_22_24_0"
   },
   "nodejs-24.22.3": {
     "attr": "dependency:/nix/store/y7cni2663607w5nniszrwm85xac6lkxk-nodejs-24.22.3.drv",
