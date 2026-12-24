@@ -5251,7 +5251,25 @@ from sods_packages.imported.nix_deptry import nix_deptry
 from sods_packages.imported.nix_deputy import nix_deputy
 from sods_packages.imported.nix_deqp_runner import nix_deqp_runner
 from sods_packages.imported.nix_der_ascii import nix_der_ascii
+from sods_packages.imported.nix_descent3 import nix_descent3
+from sods_packages.imported.nix_descent3_unwrapped import nix_descent3_unwrapped
+from sods_packages.imported.nix_desed import nix_desed
+from sods_packages.imported.nix_design import nix_design
+from sods_packages.imported.nix_deskew import nix_deskew
+from sods_packages.imported.nix_deskflow import nix_deskflow
+from sods_packages.imported.nix_deskreen import nix_deskreen
 from sods_packages.imported.nix_desktop_file_utils import nix_desktop_file_utils
+from sods_packages.imported.nix_desmume import nix_desmume
+from sods_packages.imported.nix_desync import nix_desync
+from sods_packages.imported.nix_detach import nix_detach
+from sods_packages.imported.nix_detect import nix_detect
+from sods_packages.imported.nix_detect_it_easy import nix_detect_it_easy
+from sods_packages.imported.nix_detect_secrets import nix_detect_secrets
+from sods_packages.imported.nix_detekt import nix_detekt
+from sods_packages.imported.nix_deterministic_zip import nix_deterministic_zip
+from sods_packages.imported.nix_dethrace import nix_dethrace
+from sods_packages.imported.nix_detox import nix_detox
+from sods_packages.imported.nix_deutex import nix_deutex
 from sods_packages.imported.nix_dev86 import nix_dev86
 from sods_packages.imported.nix_dftd4 import nix_dftd4
 from sods_packages.imported.nix_diff_loc import nix_diff_loc
@@ -7281,6 +7299,7 @@ from sods_packages.imported.nix_qtshadertools import nix_qtshadertools
 from sods_packages.imported.nix_qtspeech import nix_qtspeech
 from sods_packages.imported.nix_qtsvg import nix_qtsvg
 from sods_packages.imported.nix_qttools import nix_qttools
+from sods_packages.imported.nix_qttranslations import nix_qttranslations
 from sods_packages.imported.nix_qtwayland import nix_qtwayland
 from sods_packages.imported.nix_qtwebchannel import nix_qtwebchannel
 from sods_packages.imported.nix_qtwebengine import nix_qtwebengine
@@ -13409,7 +13428,25 @@ PACKAGES: Map[str, Package] = Map([
   ('deputy', nix_deputy),
   ('deqp-runner', nix_deqp_runner),
   ('der-ascii', nix_der_ascii),
+  ('descent3', nix_descent3),
+  ('descent3-unwrapped', nix_descent3_unwrapped),
+  ('desed', nix_desed),
+  ('design', nix_design),
+  ('deskew', nix_deskew),
+  ('deskflow', nix_deskflow),
+  ('deskreen', nix_deskreen),
   ('desktop-file-utils', nix_desktop_file_utils),
+  ('desmume', nix_desmume),
+  ('desync', nix_desync),
+  ('detach', nix_detach),
+  ('detect', nix_detect),
+  ('detect-it-easy', nix_detect_it_easy),
+  ('detect-secrets', nix_detect_secrets),
+  ('detekt', nix_detekt),
+  ('deterministic-zip', nix_deterministic_zip),
+  ('dethrace', nix_dethrace),
+  ('detox', nix_detox),
+  ('deutex', nix_deutex),
   ('dev86', nix_dev86),
   ('dftd4', nix_dftd4),
   ('diff-loc', nix_diff_loc),
@@ -15439,6 +15476,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtspeech', nix_qtspeech),
   ('qtsvg', nix_qtsvg),
   ('qttools', nix_qttools),
+  ('qttranslations', nix_qttranslations),
   ('qtwayland', nix_qtwayland),
   ('qtwebchannel', nix_qtwebchannel),
   ('qtwebengine', nix_qtwebengine),

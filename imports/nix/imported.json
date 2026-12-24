@@ -32004,14 +32004,122 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_der_ascii"
   },
+  "descent3": {
+    "attr": "descent3",
+    "module": "nix_descent3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_descent3"
+  },
+  "descent3-unwrapped": {
+    "attr": "descent3-unwrapped",
+    "module": "nix_descent3_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_descent3_unwrapped"
+  },
+  "desed": {
+    "attr": "desed",
+    "module": "nix_desed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_desed"
+  },
+  "design": {
+    "attr": "design",
+    "module": "nix_design",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_design"
+  },
+  "deskew": {
+    "attr": "deskew",
+    "module": "nix_deskew",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deskew"
+  },
+  "deskflow": {
+    "attr": "deskflow",
+    "module": "nix_deskflow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deskflow"
+  },
+  "deskreen": {
+    "attr": "deskreen",
+    "module": "nix_deskreen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deskreen"
+  },
   "desktop-file-utils": {
-    "attr": "dependency:/nix/store/h1dmwgx9amlqfwi6i8x58d0wh57lqas7-desktop-file-utils-0.28.drv",
+    "attr": "desktop-file-utils",
     "module": "nix_desktop_file_utils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_desktop_file_utils"
   },
+  "desmume": {
+    "attr": "desmume",
+    "module": "nix_desmume",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_desmume"
+  },
+  "desync": {
+    "attr": "desync",
+    "module": "nix_desync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_desync"
+  },
+  "detach": {
+    "attr": "detach",
+    "module": "nix_detach",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_detach"
+  },
+  "detect": {
+    "attr": "detect",
+    "module": "nix_detect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_detect"
+  },
+  "detect-it-easy": {
+    "attr": "detect-it-easy",
+    "module": "nix_detect_it_easy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_detect_it_easy"
+  },
+  "detect-secrets": {
+    "attr": "detect-secrets",
+    "module": "nix_detect_secrets",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_detect_secrets"
+  },
+  "detekt": {
+    "attr": "detekt",
+    "module": "nix_detekt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_detekt"
+  },
+  "deterministic-zip": {
+    "attr": "deterministic-zip",
+    "module": "nix_deterministic_zip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deterministic_zip"
+  },
+  "dethrace": {
+    "attr": "dethrace",
+    "module": "nix_dethrace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dethrace"
+  },
+  "detox": {
+    "attr": "detox",
+    "module": "nix_detox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_detox"
+  },
+  "deutex": {
+    "attr": "deutex",
+    "module": "nix_deutex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deutex"
+  },
   "dev86": {
-    "attr": "dependency:/nix/store/6xcf39vqbgq1x30w3j86q5ldj3hgxr2z-dev86-1.0.1-unstable-2026-05-15.drv",
+    "attr": "dev86",
     "module": "nix_dev86",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dev86"
@@ -44186,6 +44294,12 @@
     "module": "nix_qttools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qttools"
+  },
+  "qttranslations": {
+    "attr": "dependency:/nix/store/gczc96gydnch1lz58fq5y7hqznhkqdw5-qttranslations-6.12.1.drv",
+    "module": "nix_qttranslations",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qttranslations"
   },
   "qtwayland": {
     "attr": "dependency:/nix/store/rxkbym37jfasavdhlxl7ryb7kl06j7d0-qtwayland-6.12.1.drv",
