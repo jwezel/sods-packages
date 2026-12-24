@@ -4739,7 +4739,27 @@ from sods_packages.imported.nix_cue import nix_cue
 from sods_packages.imported.nix_cue2pops import nix_cue2pops
 from sods_packages.imported.nix_cuelsp import nix_cuelsp
 from sods_packages.imported.nix_cuetools import nix_cuetools
+from sods_packages.imported.nix_cuetsy import nix_cuetsy
+from sods_packages.imported.nix_culmus import nix_culmus
+from sods_packages.imported.nix_culvert import nix_culvert
+from sods_packages.imported.nix_cum import nix_cum
+from sods_packages.imported.nix_cuneiform import nix_cuneiform
+from sods_packages.imported.nix_cunicu import nix_cunicu
 from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_cups_bjnp import nix_cups_bjnp
+from sods_packages.imported.nix_cups_brother_dcp1610wlpr import nix_cups_brother_dcp1610wlpr
+from sods_packages.imported.nix_cups_brother_dcpl2550dw import nix_cups_brother_dcpl2550dw
+from sods_packages.imported.nix_cups_brother_dcpl3550cdw import nix_cups_brother_dcpl3550cdw
+from sods_packages.imported.nix_cups_brother_dcpt310 import nix_cups_brother_dcpt310
+from sods_packages.imported.nix_cups_brother_dcpt720dw import nix_cups_brother_dcpt720dw
+from sods_packages.imported.nix_cups_brother_dcpt725dw import nix_cups_brother_dcpt725dw
+from sods_packages.imported.nix_cups_brother_hl1110 import nix_cups_brother_hl1110
+from sods_packages.imported.nix_cups_brother_hl1210W import nix_cups_brother_hl1210W
+from sods_packages.imported.nix_cups_brother_hl3150cdn import nix_cups_brother_hl3150cdn
+from sods_packages.imported.nix_cups_brother_hl3170cdw import nix_cups_brother_hl3170cdw
+from sods_packages.imported.nix_cups_brother_hll2310d import nix_cups_brother_hll2310d
+from sods_packages.imported.nix_cups_brother_hll2350dw import nix_cups_brother_hll2350dw
+from sods_packages.imported.nix_cups_brother_hll2375dw import nix_cups_brother_hll2375dw
 from sods_packages.imported.nix_curl import nix_curl
 from sods_packages.imported.nix_curlpp import nix_curlpp
 from sods_packages.imported.nix_cxxopts import nix_cxxopts
@@ -6541,6 +6561,8 @@ from sods_packages.imported.nix_protobuf_c import nix_protobuf_c
 from sods_packages.imported.nix_protobuf_net import nix_protobuf_net
 from sods_packages.imported.nix_protobuf_net_Core import nix_protobuf_net_Core
 from sods_packages.imported.nix_protoc_gen_dart import nix_protoc_gen_dart
+from sods_packages.imported.nix_protoc_gen_go import nix_protoc_gen_go
+from sods_packages.imported.nix_protoc_gen_go_grpc import nix_protoc_gen_go_grpc
 from sods_packages.imported.nix_protoletariat import nix_protoletariat
 from sods_packages.imported.nix_protolude import nix_protolude
 from sods_packages.imported.nix_proxsuite import nix_proxsuite
@@ -12305,7 +12327,27 @@ PACKAGES: Map[str, Package] = Map([
   ('cue2pops', nix_cue2pops),
   ('cuelsp', nix_cuelsp),
   ('cuetools', nix_cuetools),
+  ('cuetsy', nix_cuetsy),
+  ('culmus', nix_culmus),
+  ('culvert', nix_culvert),
+  ('cum', nix_cum),
+  ('cuneiform', nix_cuneiform),
+  ('cunicu', nix_cunicu),
   ('cups', nix_cups),
+  ('cups-bjnp', nix_cups_bjnp),
+  ('cups-brother-dcp1610wlpr', nix_cups_brother_dcp1610wlpr),
+  ('cups-brother-dcpl2550dw', nix_cups_brother_dcpl2550dw),
+  ('cups-brother-dcpl3550cdw', nix_cups_brother_dcpl3550cdw),
+  ('cups-brother-dcpt310', nix_cups_brother_dcpt310),
+  ('cups-brother-dcpt720dw', nix_cups_brother_dcpt720dw),
+  ('cups-brother-dcpt725dw', nix_cups_brother_dcpt725dw),
+  ('cups-brother-hl1110', nix_cups_brother_hl1110),
+  ('cups-brother-hl1210W', nix_cups_brother_hl1210W),
+  ('cups-brother-hl3150cdn', nix_cups_brother_hl3150cdn),
+  ('cups-brother-hl3170cdw', nix_cups_brother_hl3170cdw),
+  ('cups-brother-hll2310d', nix_cups_brother_hll2310d),
+  ('cups-brother-hll2350dw', nix_cups_brother_hll2350dw),
+  ('cups-brother-hll2375dw', nix_cups_brother_hll2375dw),
   ('curl', nix_curl),
   ('curlpp', nix_curlpp),
   ('cxxopts', nix_cxxopts),
@@ -14107,6 +14149,8 @@ PACKAGES: Map[str, Package] = Map([
   ('protobuf-net', nix_protobuf_net),
   ('protobuf-net.Core', nix_protobuf_net_Core),
   ('protoc-gen-dart', nix_protoc_gen_dart),
+  ('protoc-gen-go', nix_protoc_gen_go),
+  ('protoc-gen-go-grpc', nix_protoc_gen_go_grpc),
   ('protoletariat', nix_protoletariat),
   ('protolude', nix_protolude),
   ('proxsuite', nix_proxsuite),

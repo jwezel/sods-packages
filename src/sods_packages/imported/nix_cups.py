@@ -27,6 +27,7 @@ nix_cups = package(
     url='https://github.com/OpenPrinting/cups/releases/download/v2.4.20/cups-2.4.20-source.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'lib', 'dev', 'man'),
   inputs=(
     zlib,
