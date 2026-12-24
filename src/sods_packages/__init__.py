@@ -4626,14 +4626,21 @@ from sods_packages.imported.nix_crumbs import nix_crumbs
 from sods_packages.imported.nix_crun import nix_crun
 from sods_packages.imported.nix_crunch import nix_crunch
 from sods_packages.imported.nix_crusader import nix_crusader
+from sods_packages.imported.nix_crush import nix_crush
+from sods_packages.imported.nix_crypt4gh import nix_crypt4gh
 from sods_packages.imported.nix_crypto import nix_crypto
 from sods_packages.imported.nix_crypto_api import nix_crypto_api
 from sods_packages.imported.nix_crypto_api_tests import nix_crypto_api_tests
+from sods_packages.imported.nix_crypto_tracker import nix_crypto_tracker
+from sods_packages.imported.nix_cryptodev_linux import nix_cryptodev_linux
 from sods_packages.imported.nix_cryptography import nix_cryptography
 from sods_packages.imported.nix_cryptography_vectors import nix_cryptography_vectors
 from sods_packages.imported.nix_cryptohash_md5 import nix_cryptohash_md5
 from sods_packages.imported.nix_cryptohash_sha1 import nix_cryptohash_sha1
 from sods_packages.imported.nix_cryptohash_sha256 import nix_cryptohash_sha256
+from sods_packages.imported.nix_cryptolyzer import nix_cryptolyzer
+from sods_packages.imported.nix_cryptomator import nix_cryptomator
+from sods_packages.imported.nix_cryptomator_cli import nix_cryptomator_cli
 from sods_packages.imported.nix_cryptominisat import nix_cryptominisat
 from sods_packages.imported.nix_crypton import nix_crypton
 from sods_packages.imported.nix_crypton_asn1_encoding import nix_crypton_asn1_encoding
@@ -4646,9 +4653,16 @@ from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
 from sods_packages.imported.nix_crypton_x509_store import nix_crypton_x509_store
 from sods_packages.imported.nix_crypton_x509_system import nix_crypton_x509_system
 from sods_packages.imported.nix_crypton_x509_validation import nix_crypton_x509_validation
+from sods_packages.imported.nix_cryptop import nix_cryptop
+from sods_packages.imported.nix_cryptor import nix_cryptor
+from sods_packages.imported.nix_cryptoscan import nix_cryptoscan
+from sods_packages.imported.nix_cryptoverif import nix_cryptoverif
+from sods_packages.imported.nix_cryptpad import nix_cryptpad
 from sods_packages.imported.nix_cryptsetup import nix_cryptsetup
 from sods_packages.imported.nix_crystal import nix_crystal
 from sods_packages.imported.nix_crystal_binary import nix_crystal_binary
+from sods_packages.imported.nix_crystal_dock import nix_crystal_dock
+from sods_packages.imported.nix_crystal2nix import nix_crystal2nix
 from sods_packages.imported.nix_csexp import nix_csexp
 from sods_packages.imported.nix_cssselect import nix_cssselect
 from sods_packages.imported.nix_cssselect2 import nix_cssselect2
@@ -5393,6 +5407,7 @@ from sods_packages.imported.nix_language_nix import nix_language_nix
 from sods_packages.imported.nix_lark import nix_lark
 from sods_packages.imported.nix_lastools import nix_lastools
 from sods_packages.imported.nix_laszip import nix_laszip
+from sods_packages.imported.nix_layer_shell_qt import nix_layer_shell_qt
 from sods_packages.imported.nix_lcevcdec import nix_lcevcdec
 from sods_packages.imported.nix_lcms2 import nix_lcms2
 from sods_packages.imported.nix_lcov import nix_lcov
@@ -6256,6 +6271,7 @@ from sods_packages.imported.nix_pack import nix_pack
 from sods_packages.imported.nix_packaging import nix_packaging
 from sods_packages.imported.nix_paginate import nix_paginate
 from sods_packages.imported.nix_pagmo2 import nix_pagmo2
+from sods_packages.imported.nix_pahole import nix_pahole
 from sods_packages.imported.nix_pandas import nix_pandas
 from sods_packages.imported.nix_pandoc import nix_pandoc
 from sods_packages.imported.nix_pandoc_cli import nix_pandoc_cli
@@ -6665,6 +6681,7 @@ from sods_packages.imported.nix_raptor2 import nix_raptor2
 from sods_packages.imported.nix_rasqal import nix_rasqal
 from sods_packages.imported.nix_rav1e import nix_rav1e
 from sods_packages.imported.nix_raw_strings_qq import nix_raw_strings_qq
+from sods_packages.imported.nix_rdfind import nix_rdfind
 from sods_packages.imported.nix_rdflib import nix_rdflib
 from sods_packages.imported.nix_rdkafka import nix_rdkafka
 from sods_packages.imported.nix_rdma_core import nix_rdma_core
@@ -6787,6 +6804,7 @@ from sods_packages.imported.nix_runtime_unix_System_Runtime_Extensions import ni
 from sods_packages.imported.nix_runtime_win_arm64_runtime_native_System_Data_SqlClient_sni import nix_runtime_win_arm64_runtime_native_System_Data_SqlClient_sni
 from sods_packages.imported.nix_runtime_win_x64_runtime_native_System_Data_SqlClient_sni import nix_runtime_win_x64_runtime_native_System_Data_SqlClient_sni
 from sods_packages.imported.nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni import nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni
+from sods_packages.imported.nix_rust_bindgen_unwrapped import nix_rust_bindgen_unwrapped
 from sods_packages.imported.nix_rust_cbindgen import nix_rust_cbindgen
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
@@ -7451,6 +7469,8 @@ from sods_packages.imported.nix_zopfli import nix_zopfli
 from sods_packages.imported.nix_zpaq import nix_zpaq
 from sods_packages.imported.nix_zsh import nix_zsh
 from sods_packages.imported.nix_zstandard import nix_zstandard
+from sods_packages.imported.nix_zulu_ca_fx_jdk import nix_zulu_ca_fx_jdk
+from sods_packages.imported.nix_zulu_ca_jdk import nix_zulu_ca_jdk
 from sods_packages.imported.nix_zvbi import nix_zvbi
 from sods_packages.imported.nix_zxcvbn_c import nix_zxcvbn_c
 from sods_packages.imported.nix_zxing_cpp import nix_zxing_cpp
@@ -12080,14 +12100,21 @@ PACKAGES: Map[str, Package] = Map([
   ('crun', nix_crun),
   ('crunch', nix_crunch),
   ('crusader', nix_crusader),
+  ('crush', nix_crush),
+  ('crypt4gh', nix_crypt4gh),
   ('crypto++', nix_crypto),
   ('crypto-api', nix_crypto_api),
   ('crypto-api-tests', nix_crypto_api_tests),
+  ('crypto-tracker', nix_crypto_tracker),
+  ('cryptodev-linux', nix_cryptodev_linux),
   ('cryptography', nix_cryptography),
   ('cryptography-vectors', nix_cryptography_vectors),
   ('cryptohash-md5', nix_cryptohash_md5),
   ('cryptohash-sha1', nix_cryptohash_sha1),
   ('cryptohash-sha256', nix_cryptohash_sha256),
+  ('cryptolyzer', nix_cryptolyzer),
+  ('cryptomator', nix_cryptomator),
+  ('cryptomator-cli', nix_cryptomator_cli),
   ('cryptominisat', nix_cryptominisat),
   ('crypton', nix_crypton),
   ('crypton-asn1-encoding', nix_crypton_asn1_encoding),
@@ -12100,9 +12127,16 @@ PACKAGES: Map[str, Package] = Map([
   ('crypton-x509-store', nix_crypton_x509_store),
   ('crypton-x509-system', nix_crypton_x509_system),
   ('crypton-x509-validation', nix_crypton_x509_validation),
+  ('cryptop', nix_cryptop),
+  ('cryptor', nix_cryptor),
+  ('cryptoscan', nix_cryptoscan),
+  ('cryptoverif', nix_cryptoverif),
+  ('cryptpad', nix_cryptpad),
   ('cryptsetup', nix_cryptsetup),
   ('crystal', nix_crystal),
   ('crystal-binary', nix_crystal_binary),
+  ('crystal-dock', nix_crystal_dock),
+  ('crystal2nix', nix_crystal2nix),
   ('csexp', nix_csexp),
   ('cssselect', nix_cssselect),
   ('cssselect2', nix_cssselect2),
@@ -12847,6 +12881,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lark', nix_lark),
   ('lastools', nix_lastools),
   ('laszip', nix_laszip),
+  ('layer-shell-qt', nix_layer_shell_qt),
   ('lcevcdec', nix_lcevcdec),
   ('lcms2', nix_lcms2),
   ('lcov', nix_lcov),
@@ -13710,6 +13745,7 @@ PACKAGES: Map[str, Package] = Map([
   ('packaging', nix_packaging),
   ('paginate', nix_paginate),
   ('pagmo2', nix_pagmo2),
+  ('pahole', nix_pahole),
   ('pandas', nix_pandas),
   ('pandoc', nix_pandoc),
   ('pandoc-cli', nix_pandoc_cli),
@@ -14119,6 +14155,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rasqal', nix_rasqal),
   ('rav1e', nix_rav1e),
   ('raw-strings-qq', nix_raw_strings_qq),
+  ('rdfind', nix_rdfind),
   ('rdflib', nix_rdflib),
   ('rdkafka', nix_rdkafka),
   ('rdma-core', nix_rdma_core),
@@ -14241,6 +14278,7 @@ PACKAGES: Map[str, Package] = Map([
   ('runtime.win-arm64.runtime.native.System.Data.SqlClient.sni', nix_runtime_win_arm64_runtime_native_System_Data_SqlClient_sni),
   ('runtime.win-x64.runtime.native.System.Data.SqlClient.sni', nix_runtime_win_x64_runtime_native_System_Data_SqlClient_sni),
   ('runtime.win-x86.runtime.native.System.Data.SqlClient.sni', nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni),
+  ('rust-bindgen-unwrapped', nix_rust_bindgen_unwrapped),
   ('rust-cbindgen', nix_rust_cbindgen),
   ('rustc', nix_rustc),
   ('rustc-bootstrap', nix_rustc_bootstrap),
@@ -14905,6 +14943,8 @@ PACKAGES: Map[str, Package] = Map([
   ('zpaq', nix_zpaq),
   ('zsh', nix_zsh),
   ('zstandard', nix_zstandard),
+  ('zulu-ca-fx-jdk', nix_zulu_ca_fx_jdk),
+  ('zulu-ca-jdk', nix_zulu_ca_jdk),
   ('zvbi', nix_zvbi),
   ('zxcvbn-c', nix_zxcvbn_c),
   ('zxing-cpp', nix_zxing_cpp),

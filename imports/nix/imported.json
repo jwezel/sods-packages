@@ -28182,7 +28182,22 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_crusader"
   },
+  "crush": {
+    "attr": "crush",
+    "module": "nix_crush",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_crush"
+  },
+  "crypt4gh": {
+    "attr": "crypt4gh",
+    "module": "nix_crypt4gh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_crypt4gh"
+  },
   "crypto++": {
+    "aliases": [
+      "cryptopp"
+    ],
     "attr": "dependency:/nix/store/zgga15g52892d0m6jy1cmcdy1zsp1yn0-crypto++-8.9.0.drv",
     "module": "nix_crypto",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -28199,6 +28214,18 @@
     "module": "nix_crypto_api_tests",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_crypto_api_tests"
+  },
+  "crypto-tracker": {
+    "attr": "crypto-tracker",
+    "module": "nix_crypto_tracker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_crypto_tracker"
+  },
+  "cryptodev-linux": {
+    "attr": "cryptodev",
+    "module": "nix_cryptodev_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cryptodev_linux"
   },
   "cryptography": {
     "attr": "dependency:/nix/store/5fnl8h9xgklqrlf015mcmqrrpgknvirb-python3.14-cryptography-50.0.2.drv",
@@ -28230,8 +28257,26 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cryptohash_sha256"
   },
+  "cryptolyzer": {
+    "attr": "cryptolyzer",
+    "module": "nix_cryptolyzer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cryptolyzer"
+  },
+  "cryptomator": {
+    "attr": "cryptomator",
+    "module": "nix_cryptomator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cryptomator"
+  },
+  "cryptomator-cli": {
+    "attr": "cryptomator-cli",
+    "module": "nix_cryptomator_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cryptomator_cli"
+  },
   "cryptominisat": {
-    "attr": "dependency:/nix/store/mpb6mfmk18z7kd76wp4gn7lvv2c0qxbg-cryptominisat-5.11.21.drv",
+    "attr": "cryptominisat",
     "module": "nix_cryptominisat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cryptominisat"
@@ -28302,14 +28347,52 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_crypton_x509_validation"
   },
+  "cryptop": {
+    "attr": "cryptop",
+    "module": "nix_cryptop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cryptop"
+  },
+  "cryptor": {
+    "attr": "cryptor",
+    "module": "nix_cryptor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cryptor"
+  },
+  "cryptoscan": {
+    "attr": "cryptoscan",
+    "module": "nix_cryptoscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cryptoscan"
+  },
+  "cryptoverif": {
+    "attr": "cryptoverif",
+    "module": "nix_cryptoverif",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cryptoverif"
+  },
+  "cryptpad": {
+    "attr": "cryptpad",
+    "module": "nix_cryptpad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cryptpad"
+  },
   "cryptsetup": {
-    "attr": "dependency:/nix/store/hw5y62bknx9sk6whl2p23nfwd28rsafz-cryptsetup-2.8.8.drv",
+    "attr": "cryptsetup",
     "module": "nix_cryptsetup",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cryptsetup"
   },
   "crystal": {
-    "attr": "dependency:/nix/store/wf7j4id2rw42hvkwsigmad7cflhzhlkj-crystal-1.21.1.drv",
+    "aliases": [
+      "crystal_1_16",
+      "crystal_1_17",
+      "crystal_1_18",
+      "crystal_1_19",
+      "crystal_1_20",
+      "crystal_1_21"
+    ],
+    "attr": "crystal",
     "module": "nix_crystal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_crystal"
@@ -28319,6 +28402,18 @@
     "module": "nix_crystal_binary",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_crystal_binary"
+  },
+  "crystal-dock": {
+    "attr": "crystal-dock",
+    "module": "nix_crystal_dock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_crystal_dock"
+  },
+  "crystal2nix": {
+    "attr": "crystal2nix",
+    "module": "nix_crystal2nix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_crystal2nix"
   },
   "csexp": {
     "attr": "dependency:/nix/store/xy084r3dvi9xid9dvm5jjivjrrgb2cmk-ocaml5.5.2-csexp-1.5.2.drv",
@@ -32786,6 +32881,12 @@
     "module": "nix_laszip",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_laszip"
+  },
+  "layer-shell-qt": {
+    "attr": "dependency:/nix/store/rxgc8lkm41vlv3ki8pis6nxzjfzagy5d-layer-shell-qt-6.8.4.drv",
+    "module": "nix_layer_shell_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_layer_shell_qt"
   },
   "lcevcdec": {
     "attr": "dependency:/nix/store/9cxk7v2khpcbc42cgvx6z3jkcxnd5s80-lcevcdec-4.3.1.drv",
@@ -37968,6 +38069,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pagmo2"
   },
+  "pahole": {
+    "attr": "dependency:/nix/store/fywa29jnfb4bkkadq8cz1agpjrspqs6k-pahole-1.32.drv",
+    "module": "nix_pahole",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pahole"
+  },
   "pandas": {
     "attr": "dependency:/nix/store/1qi7izfmpiwcq3fnljd04k4pqm36qkah-python3.14-pandas-3.0.4.drv",
     "module": "nix_pandas",
@@ -40422,6 +40529,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_raw_strings_qq"
   },
+  "rdfind": {
+    "attr": "dependency:/nix/store/hsaij3xhjkpchrh99zx0x7zx7l7v3lp8-rdfind-1.8.0.drv",
+    "module": "nix_rdfind",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rdfind"
+  },
   "rdflib": {
     "attr": "dependency:/nix/store/1awnw7rbryzn41nyd60j8w7i32ha1ygv-python3.14-rdflib-7.6.0.drv",
     "module": "nix_rdflib",
@@ -41153,6 +41266,12 @@
     "module": "nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni"
+  },
+  "rust-bindgen-unwrapped": {
+    "attr": "dependency:/nix/store/m1lr48g39jbdw7zp5nci1nav2wsjrf1f-rust-bindgen-unwrapped-0.72.1.drv",
+    "module": "nix_rust_bindgen_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_bindgen_unwrapped"
   },
   "rust-cbindgen": {
     "attr": "dependency:/nix/store/ivfna30s86kjn7yn4zr8lvx69v3rbx3c-rust-cbindgen-0.29.4.drv",
@@ -45140,6 +45259,18 @@
     "module": "nix_zstandard",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zstandard"
+  },
+  "zulu-ca-fx-jdk": {
+    "attr": "dependency:/nix/store/wvkpjcihrblll7y2p7xb18qj77l0h3zl-zulu-ca-fx-jdk-27.0.1.0.3.drv",
+    "module": "nix_zulu_ca_fx_jdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zulu_ca_fx_jdk"
+  },
+  "zulu-ca-jdk": {
+    "attr": "dependency:/nix/store/61apvl89bnq5pj2ygxmsqkg6ps2fs4pv-zulu-ca-jdk-25.0.5.1.drv",
+    "module": "nix_zulu_ca_jdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zulu_ca_jdk"
   },
   "zvbi": {
     "attr": "dependency:/nix/store/xz61qy7hh84hgcx5i95k47dyly16mwq9-zvbi-0.2.46.drv",

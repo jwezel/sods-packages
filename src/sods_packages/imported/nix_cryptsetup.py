@@ -18,7 +18,7 @@ nix_cryptsetup = package(
     name='cryptsetup-2.8.8.tar.xz',
     sha256='0dgf9s2sm3hknkxxms0wlmaaazdajdqbqxqb5s1wqzyxya2sdkrs',
     url='https://cdn.kernel.org/pub/linux/utils/cryptsetup/v2.8/cryptsetup-2.8.8.tar.xz',
-    urls=('http://linux-kernel.uio.no/pub/linux/utils/cryptsetup/v2.8/cryptsetup-2.8.8.tar.xz',),
+    urls=('http://linux-kernel.uio.no/pub/linux/utils/cryptsetup/v2.8/cryptsetup-2.8.8.tar.xz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.kernel.org/pub/linux/utils/cryptsetup/v2.8/cryptsetup-2.8.8.tar.xz'),
   ),
   build_system=gnu_build_system,
   outputs=('bin', 'out', 'dev', 'man', 'debug'),
