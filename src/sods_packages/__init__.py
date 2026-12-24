@@ -148,6 +148,7 @@ from sods_packages.imported.nix_Business_ISBN import nix_Business_ISBN
 from sods_packages.imported.nix_Business_ISBN_Data import nix_Business_ISBN_Data
 from sods_packages.imported.nix_Business_ISMN import nix_Business_ISMN
 from sods_packages.imported.nix_Business_ISSN import nix_Business_ISSN
+from sods_packages.imported.nix_CDDB_get import nix_CDDB_get
 from sods_packages.imported.nix_CEmu import nix_CEmu
 from sods_packages.imported.nix_CLPS2C_Compiler import nix_CLPS2C_Compiler
 from sods_packages.imported.nix_CLProver import nix_CLProver
@@ -184,6 +185,7 @@ from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
 from sods_packages.imported.nix_Config_AutoConf import nix_Config_AutoConf
 from sods_packages.imported.nix_CopyQ import nix_CopyQ
 from sods_packages.imported.nix_Cpanel_JSON_XS import nix_Cpanel_JSON_XS
+from sods_packages.imported.nix_CroMagRally import nix_CroMagRally
 from sods_packages.imported.nix_Crypt_Argon2 import nix_Crypt_Argon2
 from sods_packages.imported.nix_Crypt_Bcrypt import nix_Crypt_Bcrypt
 from sods_packages.imported.nix_Crypt_Passphrase import nix_Crypt_Passphrase
@@ -4561,10 +4563,32 @@ from sods_packages.imported.nix_cri_o import nix_cri_o
 from sods_packages.imported.nix_cri_tools import nix_cri_tools
 from sods_packages.imported.nix_crictty import nix_crictty
 from sods_packages.imported.nix_crimson import nix_crimson
+from sods_packages.imported.nix_crimson_pro import nix_crimson_pro
+from sods_packages.imported.nix_crip import nix_crip
+from sods_packages.imported.nix_crispy_doom import nix_crispy_doom
+from sods_packages.imported.nix_critcmp import nix_critcmp
 from sods_packages.imported.nix_criterion import nix_criterion
 from sods_packages.imported.nix_criterion_measurement import nix_criterion_measurement
+from sods_packages.imported.nix_critiq import nix_critiq
+from sods_packages.imported.nix_criu import nix_criu
+from sods_packages.imported.nix_crlfsuite import nix_crlfsuite
+from sods_packages.imported.nix_crlfuzz import nix_crlfuzz
+from sods_packages.imported.nix_croaring import nix_croaring
+from sods_packages.imported.nix_croc import nix_croc
 from sods_packages.imported.nix_crocoddyl import nix_crocoddyl
+from sods_packages.imported.nix_cron import nix_cron
 from sods_packages.imported.nix_cron_converter import nix_cron_converter
+from sods_packages.imported.nix_croncpp import nix_croncpp
+from sods_packages.imported.nix_cronet_go import nix_cronet_go
+from sods_packages.imported.nix_cronie import nix_cronie
+from sods_packages.imported.nix_cronutils import nix_cronutils
+from sods_packages.imported.nix_cropgui import nix_cropgui
+from sods_packages.imported.nix_cross_seed import nix_cross_seed
+from sods_packages.imported.nix_crossfire_arch import nix_crossfire_arch
+from sods_packages.imported.nix_crossfire_gridarta import nix_crossfire_gridarta
+from sods_packages.imported.nix_crossfire_jxclient import nix_crossfire_jxclient
+from sods_packages.imported.nix_crossfire_maps import nix_crossfire_maps
+from sods_packages.imported.nix_crossfire_server import nix_crossfire_server
 from sods_packages.imported.nix_crowbar import nix_crowbar
 from sods_packages.imported.nix_crunch import nix_crunch
 from sods_packages.imported.nix_crypto import nix_crypto
@@ -4713,6 +4737,7 @@ from sods_packages.imported.nix_durandal import nix_durandal
 from sods_packages.imported.nix_duration import nix_duration
 from sods_packages.imported.nix_dyn import nix_dyn
 from sods_packages.imported.nix_dynarmic import nix_dynarmic
+from sods_packages.imported.nix_dyncall import nix_dyncall
 from sods_packages.imported.nix_e2fsprogs import nix_e2fsprogs
 from sods_packages.imported.nix_easy_file import nix_easy_file
 from sods_packages.imported.nix_ech_config import nix_ech_config
@@ -5979,6 +6004,7 @@ from sods_packages.imported.nix_nanoarrow import nix_nanoarrow
 from sods_packages.imported.nix_nanobind import nix_nanobind
 from sods_packages.imported.nix_nanoemoji import nix_nanoemoji
 from sods_packages.imported.nix_nanoflann import nix_nanoflann
+from sods_packages.imported.nix_nanomsg import nix_nanomsg
 from sods_packages.imported.nix_nanopb import nix_nanopb
 from sods_packages.imported.nix_nanopb_runtime import nix_nanopb_runtime
 from sods_packages.imported.nix_nanospec import nix_nanospec
@@ -7537,6 +7563,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Business-ISBN-Data', nix_Business_ISBN_Data),
   ('Business-ISMN', nix_Business_ISMN),
   ('Business-ISSN', nix_Business_ISSN),
+  ('CDDB_get', nix_CDDB_get),
   ('CEmu', nix_CEmu),
   ('CLPS2C-Compiler', nix_CLPS2C_Compiler),
   ('CLProver++', nix_CLProver),
@@ -7573,6 +7600,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Config-AutoConf', nix_Config_AutoConf),
   ('CopyQ', nix_CopyQ),
   ('Cpanel-JSON-XS', nix_Cpanel_JSON_XS),
+  ('CroMagRally', nix_CroMagRally),
   ('Crypt-Argon2', nix_Crypt_Argon2),
   ('Crypt-Bcrypt', nix_Crypt_Bcrypt),
   ('Crypt-Passphrase', nix_Crypt_Passphrase),
@@ -11950,10 +11978,32 @@ PACKAGES: Map[str, Package] = Map([
   ('cri-tools', nix_cri_tools),
   ('crictty', nix_crictty),
   ('crimson', nix_crimson),
+  ('crimson-pro', nix_crimson_pro),
+  ('crip', nix_crip),
+  ('crispy-doom', nix_crispy_doom),
+  ('critcmp', nix_critcmp),
   ('criterion', nix_criterion),
   ('criterion-measurement', nix_criterion_measurement),
+  ('critiq', nix_critiq),
+  ('criu', nix_criu),
+  ('crlfsuite', nix_crlfsuite),
+  ('crlfuzz', nix_crlfuzz),
+  ('croaring', nix_croaring),
+  ('croc', nix_croc),
   ('crocoddyl', nix_crocoddyl),
+  ('cron', nix_cron),
   ('cron-converter', nix_cron_converter),
+  ('croncpp', nix_croncpp),
+  ('cronet-go', nix_cronet_go),
+  ('cronie', nix_cronie),
+  ('cronutils', nix_cronutils),
+  ('cropgui', nix_cropgui),
+  ('cross-seed', nix_cross_seed),
+  ('crossfire-arch', nix_crossfire_arch),
+  ('crossfire-gridarta', nix_crossfire_gridarta),
+  ('crossfire-jxclient', nix_crossfire_jxclient),
+  ('crossfire-maps', nix_crossfire_maps),
+  ('crossfire-server', nix_crossfire_server),
   ('crowbar', nix_crowbar),
   ('crunch', nix_crunch),
   ('crypto++', nix_crypto),
@@ -12102,6 +12152,7 @@ PACKAGES: Map[str, Package] = Map([
   ('duration', nix_duration),
   ('dyn', nix_dyn),
   ('dynarmic', nix_dynarmic),
+  ('dyncall', nix_dyncall),
   ('e2fsprogs', nix_e2fsprogs),
   ('easy-file', nix_easy_file),
   ('ech-config', nix_ech_config),
@@ -13368,6 +13419,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nanobind', nix_nanobind),
   ('nanoemoji', nix_nanoemoji),
   ('nanoflann', nix_nanoflann),
+  ('nanomsg', nix_nanomsg),
   ('nanopb', nix_nanopb),
   ('nanopb-runtime', nix_nanopb_runtime),
   ('nanospec', nix_nanospec),

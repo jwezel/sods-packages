@@ -12,7 +12,6 @@ from sods_packages.imported.nix_ipopt import nix_ipopt
 from sods_packages.imported.nix_ghostscript_with_X import nix_ghostscript_with_X
 from sods_packages.imported.nix_pinocchio import nix_pinocchio
 from sods_packages.imported.nix_graphviz import nix_graphviz
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 
 nix_crocoddyl = package(
@@ -36,7 +35,6 @@ nix_crocoddyl = package(
     nix_ghostscript_with_X,
     nix_pinocchio,
     nix_graphviz,
-    nix_cmake,
     nix_ffmpeg,
   ),
   impure_host_toolchain=True,
