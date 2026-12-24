@@ -1,8 +1,8 @@
 {
-  "attempts": 1,
+  "attempts": 0,
   "attr": "caelestia-shell",
   "error": "caelestia-m3shapes: missing version",
-  "last_triage_error": "Importer now converts caelestia-shell and its versionless helper derivations (version fallback '0') and planning no longer exponentially hashes deep package graphs; package was imported but the full Qt6/quickshell dependency closure could not be built and verified within the session budget.",
+  "last_triage_error": "requeued: the needs-human outcome was budget exhaustion, not a definitive conclusion \u2014 the session converted caelestia-shell (version fallback '0' for versionless helpers such as caelestia-m3shapes) and was still building the Qt6/quickshell dependency closure when its session budget ran out. Both fixes are now landed upstream (sods 0715901), so the importer retry should convert this attr; then continue building and verifying the package with the warm triage store.",
   "metadata": {
     "attr": "caelestia-shell",
     "availableOnHost": true,
@@ -64053,5 +64053,5 @@
     "version": "2.5.0"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-human"
+  "status": "needs-triage"
 }
