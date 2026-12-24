@@ -5559,8 +5559,26 @@ from sods_packages.imported.nix_dm_sans import nix_dm_sans
 from sods_packages.imported.nix_dma import nix_dma
 from sods_packages.imported.nix_dmalloc import nix_dmalloc
 from sods_packages.imported.nix_dmarc_metrics_exporter import nix_dmarc_metrics_exporter
+from sods_packages.imported.nix_dmarc_report_converter import nix_dmarc_report_converter
+from sods_packages.imported.nix_dmd import nix_dmd
+from sods_packages.imported.nix_dmensamenu import nix_dmensamenu
 from sods_packages.imported.nix_dmenu import nix_dmenu
+from sods_packages.imported.nix_dmenu_bluetooth import nix_dmenu_bluetooth
+from sods_packages.imported.nix_dmenu_rs import nix_dmenu_rs
+from sods_packages.imported.nix_dmenu_wayland import nix_dmenu_wayland
+from sods_packages.imported.nix_dmg2img import nix_dmg2img
 from sods_packages.imported.nix_dmidecode import nix_dmidecode
+from sods_packages.imported.nix_dmitry import nix_dmitry
+from sods_packages.imported.nix_dmlive import nix_dmlive
+from sods_packages.imported.nix_dmraid import nix_dmraid
+from sods_packages.imported.nix_dmrconfig import nix_dmrconfig
+from sods_packages.imported.nix_dms import nix_dms
+from sods_packages.imported.nix_dmsdos import nix_dmsdos
+from sods_packages.imported.nix_dmtcp import nix_dmtcp
+from sods_packages.imported.nix_dmtx_utils import nix_dmtx_utils
+from sods_packages.imported.nix_dn42_registry_wizard import nix_dn42_registry_wizard
+from sods_packages.imported.nix_dnadd import nix_dnadd
+from sods_packages.imported.nix_dnd_tools import nix_dnd_tools
 from sods_packages.imported.nix_dnsmasq import nix_dnsmasq
 from sods_packages.imported.nix_dnspython import nix_dnspython
 from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
@@ -5610,6 +5628,8 @@ from sods_packages.imported.nix_durandal import nix_durandal
 from sods_packages.imported.nix_duration import nix_duration
 from sods_packages.imported.nix_dux_calendar import nix_dux_calendar
 from sods_packages.imported.nix_dux_gop import nix_dux_gop
+from sods_packages.imported.nix_dux_greeter import nix_dux_greeter
+from sods_packages.imported.nix_dux_shell import nix_dux_shell
 from sods_packages.imported.nix_dwarf_fortress_full import nix_dwarf_fortress_full
 from sods_packages.imported.nix_dwz import nix_dwz
 from sods_packages.imported.nix_dyn import nix_dyn
@@ -6423,6 +6443,7 @@ from sods_packages.imported.nix_libdicom import nix_libdicom
 from sods_packages.imported.nix_libdict import nix_libdict
 from sods_packages.imported.nix_libdiscid import nix_libdiscid
 from sods_packages.imported.nix_libdisplay_info import nix_libdisplay_info
+from sods_packages.imported.nix_libdmtx import nix_libdmtx
 from sods_packages.imported.nix_libdovi import nix_libdovi
 from sods_packages.imported.nix_libdrm import nix_libdrm
 from sods_packages.imported.nix_libdv import nix_libdv
@@ -6828,6 +6849,7 @@ from sods_packages.imported.nix_lunasvg import nix_lunasvg
 from sods_packages.imported.nix_lutok import nix_lutok
 from sods_packages.imported.nix_lv2 import nix_lv2
 from sods_packages.imported.nix_lvm2 import nix_lvm2
+from sods_packages.imported.nix_lvm2_with_dmeventd import nix_lvm2_with_dmeventd
 from sods_packages.imported.nix_lwt import nix_lwt
 from sods_packages.imported.nix_lwt_react import nix_lwt_react
 from sods_packages.imported.nix_lwt_ssl import nix_lwt_ssl
@@ -14125,8 +14147,26 @@ PACKAGES: Map[str, Package] = Map([
   ('dma', nix_dma),
   ('dmalloc', nix_dmalloc),
   ('dmarc-metrics-exporter', nix_dmarc_metrics_exporter),
+  ('dmarc-report-converter', nix_dmarc_report_converter),
+  ('dmd', nix_dmd),
+  ('dmensamenu', nix_dmensamenu),
   ('dmenu', nix_dmenu),
+  ('dmenu-bluetooth', nix_dmenu_bluetooth),
+  ('dmenu-rs', nix_dmenu_rs),
+  ('dmenu-wayland', nix_dmenu_wayland),
+  ('dmg2img', nix_dmg2img),
   ('dmidecode', nix_dmidecode),
+  ('dmitry', nix_dmitry),
+  ('dmlive', nix_dmlive),
+  ('dmraid', nix_dmraid),
+  ('dmrconfig', nix_dmrconfig),
+  ('dms', nix_dms),
+  ('dmsdos', nix_dmsdos),
+  ('dmtcp', nix_dmtcp),
+  ('dmtx-utils', nix_dmtx_utils),
+  ('dn42-registry-wizard', nix_dn42_registry_wizard),
+  ('dnadd', nix_dnadd),
+  ('dnd-tools', nix_dnd_tools),
   ('dnsmasq', nix_dnsmasq),
   ('dnspython', nix_dnspython),
   ('docbook-xml', nix_docbook_xml),
@@ -14176,6 +14216,8 @@ PACKAGES: Map[str, Package] = Map([
   ('duration', nix_duration),
   ('dux-calendar', nix_dux_calendar),
   ('dux-gop', nix_dux_gop),
+  ('dux-greeter', nix_dux_greeter),
+  ('dux-shell', nix_dux_shell),
   ('dwarf-fortress-full', nix_dwarf_fortress_full),
   ('dwz', nix_dwz),
   ('dyn', nix_dyn),
@@ -14989,6 +15031,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdict', nix_libdict),
   ('libdiscid', nix_libdiscid),
   ('libdisplay-info', nix_libdisplay_info),
+  ('libdmtx', nix_libdmtx),
   ('libdovi', nix_libdovi),
   ('libdrm', nix_libdrm),
   ('libdv', nix_libdv),
@@ -15394,6 +15437,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lutok', nix_lutok),
   ('lv2', nix_lv2),
   ('lvm2', nix_lvm2),
+  ('lvm2-with-dmeventd', nix_lvm2_with_dmeventd),
   ('lwt', nix_lwt),
   ('lwt_react', nix_lwt_react),
   ('lwt_ssl', nix_lwt_ssl),
