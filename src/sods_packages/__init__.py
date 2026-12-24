@@ -4512,8 +4512,30 @@ from sods_packages.imported.nix_cpupower_gui import nix_cpupower_gui
 from sods_packages.imported.nix_cpuset import nix_cpuset
 from sods_packages.imported.nix_cpustat import nix_cpustat
 from sods_packages.imported.nix_cpx import nix_cpx
+from sods_packages.imported.nix_cq import nix_cq
+from sods_packages.imported.nix_cqlsh_rs import nix_cqlsh_rs
+from sods_packages.imported.nix_crab_hole import nix_crab_hole
+from sods_packages.imported.nix_crabz import nix_crabz
+from sods_packages.imported.nix_crack_hash import nix_crack_hash
+from sods_packages.imported.nix_crackle import nix_crackle
 from sods_packages.imported.nix_cracklib import nix_cracklib
+from sods_packages.imported.nix_crackql import nix_crackql
+from sods_packages.imported.nix_crackxls import nix_crackxls
+from sods_packages.imported.nix_craft_fonts import nix_craft_fonts
+from sods_packages.imported.nix_craft_i18n import nix_craft_i18n
+from sods_packages.imported.nix_craftos_pc import nix_craftos_pc
+from sods_packages.imported.nix_craftos_pc_accelerated import nix_craftos_pc_accelerated
 from sods_packages.imported.nix_cram import nix_cram
+from sods_packages.imported.nix_cramfsprogs import nix_cramfsprogs
+from sods_packages.imported.nix_cramfsswap import nix_cramfsswap
+from sods_packages.imported.nix_crate2nix import nix_crate2nix
+from sods_packages.imported.nix_cratedb import nix_cratedb
+from sods_packages.imported.nix_crates_lsp import nix_crates_lsp
+from sods_packages.imported.nix_crates_tui import nix_crates_tui
+from sods_packages.imported.nix_crawl import nix_crawl
+from sods_packages.imported.nix_crawl_tiles import nix_crawl_tiles
+from sods_packages.imported.nix_crawley import nix_crawley
+from sods_packages.imported.nix_crc import nix_crc
 from sods_packages.imported.nix_crc32c import nix_crc32c
 from sods_packages.imported.nix_criterion import nix_criterion
 from sods_packages.imported.nix_criterion_measurement import nix_criterion_measurement
@@ -4917,6 +4939,7 @@ from sods_packages.imported.nix_gnused import nix_gnused
 from sods_packages.imported.nix_gnutar import nix_gnutar
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_go import nix_go
+from sods_packages.imported.nix_go_containerregistry import nix_go_containerregistry
 from sods_packages.imported.nix_go_licenses import nix_go_licenses
 from sods_packages.imported.nix_go_md2man import nix_go_md2man
 from sods_packages.imported.nix_go_toolchain_alda import nix_go_toolchain_alda
@@ -6224,6 +6247,8 @@ from sods_packages.imported.nix_plumed import nix_plumed
 from sods_packages.imported.nix_ply import nix_ply
 from sods_packages.imported.nix_pm_utils import nix_pm_utils
 from sods_packages.imported.nix_pmix import nix_pmix
+from sods_packages.imported.nix_pngcrush import nix_pngcrush
+from sods_packages.imported.nix_pngpp import nix_pngpp
 from sods_packages.imported.nix_pngquant import nix_pngquant
 from sods_packages.imported.nix_pnpm import nix_pnpm
 from sods_packages.imported.nix_po4a import nix_po4a
@@ -11845,8 +11870,30 @@ PACKAGES: Map[str, Package] = Map([
   ('cpuset', nix_cpuset),
   ('cpustat', nix_cpustat),
   ('cpx', nix_cpx),
+  ('cq', nix_cq),
+  ('cqlsh-rs', nix_cqlsh_rs),
+  ('crab-hole', nix_crab_hole),
+  ('crabz', nix_crabz),
+  ('crack-hash', nix_crack_hash),
+  ('crackle', nix_crackle),
   ('cracklib', nix_cracklib),
+  ('crackql', nix_crackql),
+  ('crackxls', nix_crackxls),
+  ('craft-fonts', nix_craft_fonts),
+  ('craft-i18n', nix_craft_i18n),
+  ('craftos-pc', nix_craftos_pc),
+  ('craftos-pc-accelerated', nix_craftos_pc_accelerated),
   ('cram', nix_cram),
+  ('cramfsprogs', nix_cramfsprogs),
+  ('cramfsswap', nix_cramfsswap),
+  ('crate2nix', nix_crate2nix),
+  ('cratedb', nix_cratedb),
+  ('crates-lsp', nix_crates_lsp),
+  ('crates-tui', nix_crates_tui),
+  ('crawl', nix_crawl),
+  ('crawl-tiles', nix_crawl_tiles),
+  ('crawley', nix_crawley),
+  ('crc', nix_crc),
   ('crc32c', nix_crc32c),
   ('criterion', nix_criterion),
   ('criterion-measurement', nix_criterion_measurement),
@@ -12250,6 +12297,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gnutar', nix_gnutar),
   ('gnutls', nix_gnutls),
   ('go', nix_go),
+  ('go-containerregistry', nix_go_containerregistry),
   ('go-licenses', nix_go_licenses),
   ('go-md2man', nix_go_md2man),
   ('go-toolchain-alda', nix_go_toolchain_alda),
@@ -13557,6 +13605,8 @@ PACKAGES: Map[str, Package] = Map([
   ('ply', nix_ply),
   ('pm-utils', nix_pm_utils),
   ('pmix', nix_pmix),
+  ('pngcrush', nix_pngcrush),
+  ('pngpp', nix_pngpp),
   ('pngquant', nix_pngquant),
   ('pnpm', nix_pnpm),
   ('po4a', nix_po4a),
