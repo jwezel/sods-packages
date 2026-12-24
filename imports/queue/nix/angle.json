@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "angle",
   "error": "angle: missing source metadata",
+  "last_triage_error": "hermes failed (exit 124) or build validation failed",
   "metadata": {
     "attr": "angle",
     "availableOnHost": true,
