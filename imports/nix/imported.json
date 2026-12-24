@@ -17964,6 +17964,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_blueprint_compiler"
   },
+  "blueprint-compiler-0.22.2": {
+    "attr": "dependency:/nix/store/yzxj0xamws3zdzwz6iqx72w8x9sszl42-blueprint-compiler-0.22.2.drv",
+    "module": "nix_blueprint_compiler_0_22_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_blueprint_compiler_0_22_2"
+  },
   "bluesnarfer": {
     "attr": "bluesnarfer",
     "module": "nix_bluesnarfer",
@@ -38566,17 +38572,109 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_eks_node_viewer"
   },
+  "eksctl": {
+    "attr": "eksctl",
+    "module": "nix_eksctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eksctl"
+  },
+  "ela-widget-tools": {
+    "attr": "ela-widget-tools",
+    "module": "nix_ela_widget_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ela_widget_tools"
+  },
+  "elan": {
+    "attr": "elan",
+    "module": "nix_elan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elan"
+  },
+  "elastic": {
+    "attr": "elastic",
+    "module": "nix_elastic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elastic"
+  },
   "elastic-transport": {
     "attr": "dependency:/nix/store/i7zb7nfg4pl15icay4y5sj925y0civgi-python3.14-elastic-transport-8.17.1.drv",
     "module": "nix_elastic_transport",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_elastic_transport"
   },
+  "elasticmq-server": {
+    "attr": "elasticmq-server-bin",
+    "module": "nix_elasticmq_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elasticmq_server"
+  },
   "elasticsearch": {
-    "attr": "dependency:/nix/store/7irzmkvxf8c22l5cggckwi839z88w879-python3.14-elasticsearch-8.19.3.drv",
+    "aliases": [
+      "elasticsearch7"
+    ],
+    "attr": "elasticsearch",
     "module": "nix_elasticsearch",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_elasticsearch"
+  },
+  "elasticsearch-curator": {
+    "attr": "elasticsearch-curator",
+    "module": "nix_elasticsearch_curator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elasticsearch_curator"
+  },
+  "elastix": {
+    "attr": "elastix",
+    "module": "nix_elastix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elastix"
+  },
+  "electricsheep": {
+    "attr": "electricsheep",
+    "module": "nix_electricsheep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_electricsheep"
+  },
+  "electron": {
+    "aliases": [
+      "electron_41",
+      "electron_41-bin",
+      "electron_43-bin"
+    ],
+    "attr": "electron-bin",
+    "module": "nix_electron",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_electron"
+  },
+  "electron-cash": {
+    "attr": "electron-cash",
+    "module": "nix_electron_cash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_electron_cash"
+  },
+  "electron-chromedriver": {
+    "aliases": [
+      "electron-chromedriver_41",
+      "electron-chromedriver_43",
+      "electron-chromedriver_44",
+      "electron-chromedriver_45"
+    ],
+    "attr": "electron-chromedriver",
+    "module": "nix_electron_chromedriver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_electron_chromedriver"
+  },
+  "electron-fiddle": {
+    "attr": "electron-fiddle",
+    "module": "nix_electron_fiddle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_electron_fiddle"
+  },
+  "electron-mail": {
+    "attr": "electron-mail",
+    "module": "nix_electron_mail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_electron_mail"
   },
   "elementary-icon-theme": {
     "attr": "dependency:/nix/store/alj7yh8iwnd0girs26yaj1bivpayzqjh-elementary-icon-theme-9.0.0.drv",
@@ -39082,6 +39180,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ffmpeg"
   },
+  "ffmpeg-7.1.6": {
+    "attr": "dependency:/nix/store/b7hs6zhni2n0njz4nflgxmwva3sxn2i4-ffmpeg-7.1.6.drv",
+    "module": "nix_ffmpeg_7_1_6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffmpeg_7_1_6"
+  },
   "ffmpeg-full": {
     "attr": "dependency:/nix/store/y1h1brlfl9yj4g2x4p6frazznkpd7a1q-ffmpeg-full-9.0.2.drv",
     "module": "nix_ffmpeg_full",
@@ -39237,6 +39341,12 @@
     "module": "nix_flaky",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flaky"
+  },
+  "flam3": {
+    "attr": "dependency:/nix/store/s7h8x8ijlqcrbys6x89nniq3mq6kvfl7-flam3-3.1.1+date=2018-04-12.drv",
+    "module": "nix_flam3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flam3"
   },
   "flann": {
     "attr": "dependency:/nix/store/6r5lqsv8f24a38d50zzrrp1hlayjzmvf-flann-1.9.2.drv",
@@ -40114,6 +40224,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glaze"
   },
+  "glee": {
+    "attr": "dependency:/nix/store/npkshj76ka4d8xhl9f0hz68z85fg2i2s-glee-20170205-f727ec7.drv",
+    "module": "nix_glee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glee"
+  },
   "glew": {
     "attr": "dependency:/nix/store/gc91n5d364m3qf4358wqn0rsd63qi48i-glew-2.3.1.drv",
     "module": "nix_glew",
@@ -40791,6 +40907,12 @@
     "module": "nix_gtksourceview",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gtksourceview"
+  },
+  "gtksourceview-5.22.0": {
+    "attr": "dependency:/nix/store/3761619mbj08z5g6xhvimf37383llzcn-gtksourceview-5.22.0.drv",
+    "module": "nix_gtksourceview_5_22_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtksourceview_5_22_0"
   },
   "gtkspell": {
     "attr": "dependency:/nix/store/96hs2snpfdxpzsjlcvry7jvkrl7sfjv8-gtkspell-3.0.10.drv",
@@ -46297,6 +46419,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lua"
   },
+  "lua-5.1.5": {
+    "attr": "dependency:/nix/store/iz5nrs1y96hyhykkvlrscivp5gr4pjj3-lua-5.1.5.drv",
+    "module": "nix_lua_5_1_5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lua_5_1_5"
+  },
   "lua-5.2.4": {
     "attr": "dependency:/nix/store/q9vjrarc9bvfhn5n4a0awgsjkmykc4wd-lua-5.2.4.drv",
     "module": "nix_lua_5_2_4",
@@ -48951,6 +49079,12 @@
     "module": "nix_openjdk_headless",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openjdk_headless"
+  },
+  "openjdk-headless-11.0.33.1+1": {
+    "attr": "dependency:/nix/store/j5j9411gzbyx7fzk01yx5x8x9pvi6jw9-openjdk-headless-11.0.33.1+1.drv",
+    "module": "nix_openjdk_headless_11_0_33_1_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openjdk_headless_11_0_33_1_1"
   },
   "openjpeg": {
     "attr": "dependency:/nix/store/xzqa02mnvhzvq1cr04ns44bq1cvgnc2x-openjpeg-2.5.4.drv",
@@ -54882,6 +55016,12 @@
     "module": "nix_tecla",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tecla"
+  },
+  "template-glib": {
+    "attr": "dependency:/nix/store/ngcx5jsz2d70rmn7mw70aq7pr294j3ri-template-glib-3.40.0.drv",
+    "module": "nix_template_glib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_template_glib"
   },
   "template-haskell-compat-v0208": {
     "attr": "dependency:/nix/store/cz1cyxqpyrl50caxjkkf51jh7w843652-template-haskell-compat-v0208-0.1.9.6.drv",

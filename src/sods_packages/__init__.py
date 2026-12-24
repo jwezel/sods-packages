@@ -2963,6 +2963,7 @@ from sods_packages.imported.nix_bluemail import nix_bluemail
 from sods_packages.imported.nix_blueman import nix_blueman
 from sods_packages.imported.nix_bluemap import nix_bluemap
 from sods_packages.imported.nix_blueprint_compiler import nix_blueprint_compiler
+from sods_packages.imported.nix_blueprint_compiler_0_22_2 import nix_blueprint_compiler_0_22_2
 from sods_packages.imported.nix_bluesnarfer import nix_bluesnarfer
 from sods_packages.imported.nix_bluespec import nix_bluespec
 from sods_packages.imported.nix_bluetooth_battery import nix_bluetooth_battery
@@ -6318,8 +6319,21 @@ from sods_packages.imported.nix_ekam import nix_ekam
 from sods_packages.imported.nix_ekho import nix_ekho
 from sods_packages.imported.nix_ekrhyper import nix_ekrhyper
 from sods_packages.imported.nix_eks_node_viewer import nix_eks_node_viewer
+from sods_packages.imported.nix_eksctl import nix_eksctl
+from sods_packages.imported.nix_ela_widget_tools import nix_ela_widget_tools
+from sods_packages.imported.nix_elan import nix_elan
+from sods_packages.imported.nix_elastic import nix_elastic
 from sods_packages.imported.nix_elastic_transport import nix_elastic_transport
+from sods_packages.imported.nix_elasticmq_server import nix_elasticmq_server
 from sods_packages.imported.nix_elasticsearch import nix_elasticsearch
+from sods_packages.imported.nix_elasticsearch_curator import nix_elasticsearch_curator
+from sods_packages.imported.nix_elastix import nix_elastix
+from sods_packages.imported.nix_electricsheep import nix_electricsheep
+from sods_packages.imported.nix_electron import nix_electron
+from sods_packages.imported.nix_electron_cash import nix_electron_cash
+from sods_packages.imported.nix_electron_chromedriver import nix_electron_chromedriver
+from sods_packages.imported.nix_electron_fiddle import nix_electron_fiddle
+from sods_packages.imported.nix_electron_mail import nix_electron_mail
 from sods_packages.imported.nix_elementary_icon_theme import nix_elementary_icon_theme
 from sods_packages.imported.nix_elementpath import nix_elementpath
 from sods_packages.imported.nix_elfutils import nix_elfutils
@@ -6404,6 +6418,7 @@ from sods_packages.imported.nix_fenics_ufl import nix_fenics_ufl
 from sods_packages.imported.nix_ff7tk import nix_ff7tk
 from sods_packages.imported.nix_ffado import nix_ffado
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
+from sods_packages.imported.nix_ffmpeg_7_1_6 import nix_ffmpeg_7_1_6
 from sods_packages.imported.nix_ffmpeg_full import nix_ffmpeg_full
 from sods_packages.imported.nix_ffmpeg_headless import nix_ffmpeg_headless
 from sods_packages.imported.nix_ffmpeg_python import nix_ffmpeg_python
@@ -6430,6 +6445,7 @@ from sods_packages.imported.nix_fizz import nix_fizz
 from sods_packages.imported.nix_flac import nix_flac
 from sods_packages.imported.nix_flake8 import nix_flake8
 from sods_packages.imported.nix_flaky import nix_flaky
+from sods_packages.imported.nix_flam3 import nix_flam3
 from sods_packages.imported.nix_flann import nix_flann
 from sods_packages.imported.nix_flare_capa import nix_flare_capa
 from sods_packages.imported.nix_flasgger import nix_flasgger
@@ -6576,6 +6592,7 @@ from sods_packages.imported.nix_gklib import nix_gklib
 from sods_packages.imported.nix_gl2ps import nix_gl2ps
 from sods_packages.imported.nix_glad2 import nix_glad2
 from sods_packages.imported.nix_glaze import nix_glaze
+from sods_packages.imported.nix_glee import nix_glee
 from sods_packages.imported.nix_glew import nix_glew
 from sods_packages.imported.nix_glfw import nix_glfw
 from sods_packages.imported.nix_glib import nix_glib
@@ -6689,6 +6706,7 @@ from sods_packages.imported.nix_gtk4 import nix_gtk4
 from sods_packages.imported.nix_gtkmm import nix_gtkmm
 from sods_packages.imported.nix_gtkmm_4_24_0 import nix_gtkmm_4_24_0
 from sods_packages.imported.nix_gtksourceview import nix_gtksourceview
+from sods_packages.imported.nix_gtksourceview_5_22_0 import nix_gtksourceview_5_22_0
 from sods_packages.imported.nix_gtkspell import nix_gtkspell
 from sods_packages.imported.nix_gtmathematics import nix_gtmathematics
 from sods_packages.imported.nix_gts import nix_gts
@@ -7606,6 +7624,7 @@ from sods_packages.imported.nix_lsp_types import nix_lsp_types
 from sods_packages.imported.nix_lsprotocol import nix_lsprotocol
 from sods_packages.imported.nix_lttng_ust import nix_lttng_ust
 from sods_packages.imported.nix_lua import nix_lua
+from sods_packages.imported.nix_lua_5_1_5 import nix_lua_5_1_5
 from sods_packages.imported.nix_lua_5_2_4 import nix_lua_5_2_4
 from sods_packages.imported.nix_lua_arbitrary import nix_lua_arbitrary
 from sods_packages.imported.nix_lua_zlib import nix_lua_zlib
@@ -8048,6 +8067,7 @@ from sods_packages.imported.nix_openimageio import nix_openimageio
 from sods_packages.imported.nix_openjdk import nix_openjdk
 from sods_packages.imported.nix_openjdk_bin_alda import nix_openjdk_bin_alda
 from sods_packages.imported.nix_openjdk_headless import nix_openjdk_headless
+from sods_packages.imported.nix_openjdk_headless_11_0_33_1_1 import nix_openjdk_headless_11_0_33_1_1
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_openjph import nix_openjph
 from sods_packages.imported.nix_openldap import nix_openldap
@@ -9036,6 +9056,7 @@ from sods_packages.imported.nix_tcpip import nix_tcpip
 from sods_packages.imported.nix_tdb import nix_tdb
 from sods_packages.imported.nix_tde2e import nix_tde2e
 from sods_packages.imported.nix_tecla import nix_tecla
+from sods_packages.imported.nix_template_glib import nix_template_glib
 from sods_packages.imported.nix_template_haskell_compat_v0208 import nix_template_haskell_compat_v0208
 from sods_packages.imported.nix_tempora import nix_tempora
 from sods_packages.imported.nix_temporary import nix_temporary
@@ -12488,6 +12509,7 @@ PACKAGES: Map[str, Package] = Map([
   ('blueman', nix_blueman),
   ('bluemap', nix_bluemap),
   ('blueprint-compiler', nix_blueprint_compiler),
+  ('blueprint-compiler-0.22.2', nix_blueprint_compiler_0_22_2),
   ('bluesnarfer', nix_bluesnarfer),
   ('bluespec', nix_bluespec),
   ('bluetooth_battery', nix_bluetooth_battery),
@@ -15843,8 +15865,21 @@ PACKAGES: Map[str, Package] = Map([
   ('ekho', nix_ekho),
   ('ekrhyper', nix_ekrhyper),
   ('eks-node-viewer', nix_eks_node_viewer),
+  ('eksctl', nix_eksctl),
+  ('ela-widget-tools', nix_ela_widget_tools),
+  ('elan', nix_elan),
+  ('elastic', nix_elastic),
   ('elastic-transport', nix_elastic_transport),
+  ('elasticmq-server', nix_elasticmq_server),
   ('elasticsearch', nix_elasticsearch),
+  ('elasticsearch-curator', nix_elasticsearch_curator),
+  ('elastix', nix_elastix),
+  ('electricsheep', nix_electricsheep),
+  ('electron', nix_electron),
+  ('electron-cash', nix_electron_cash),
+  ('electron-chromedriver', nix_electron_chromedriver),
+  ('electron-fiddle', nix_electron_fiddle),
+  ('electron-mail', nix_electron_mail),
   ('elementary-icon-theme', nix_elementary_icon_theme),
   ('elementpath', nix_elementpath),
   ('elfutils', nix_elfutils),
@@ -15929,6 +15964,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ff7tk', nix_ff7tk),
   ('ffado', nix_ffado),
   ('ffmpeg', nix_ffmpeg),
+  ('ffmpeg-7.1.6', nix_ffmpeg_7_1_6),
   ('ffmpeg-full', nix_ffmpeg_full),
   ('ffmpeg-headless', nix_ffmpeg_headless),
   ('ffmpeg-python', nix_ffmpeg_python),
@@ -15955,6 +15991,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flac', nix_flac),
   ('flake8', nix_flake8),
   ('flaky', nix_flaky),
+  ('flam3', nix_flam3),
   ('flann', nix_flann),
   ('flare-capa', nix_flare_capa),
   ('flasgger', nix_flasgger),
@@ -16101,6 +16138,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gl2ps', nix_gl2ps),
   ('glad2', nix_glad2),
   ('glaze', nix_glaze),
+  ('glee', nix_glee),
   ('glew', nix_glew),
   ('glfw', nix_glfw),
   ('glib', nix_glib),
@@ -16214,6 +16252,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gtkmm', nix_gtkmm),
   ('gtkmm-4.24.0', nix_gtkmm_4_24_0),
   ('gtksourceview', nix_gtksourceview),
+  ('gtksourceview-5.22.0', nix_gtksourceview_5_22_0),
   ('gtkspell', nix_gtkspell),
   ('gtmathematics', nix_gtmathematics),
   ('gts', nix_gts),
@@ -17131,6 +17170,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lsprotocol', nix_lsprotocol),
   ('lttng-ust', nix_lttng_ust),
   ('lua', nix_lua),
+  ('lua-5.1.5', nix_lua_5_1_5),
   ('lua-5.2.4', nix_lua_5_2_4),
   ('lua-arbitrary', nix_lua_arbitrary),
   ('lua-zlib', nix_lua_zlib),
@@ -17573,6 +17613,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openjdk', nix_openjdk),
   ('openjdk-bin-alda', nix_openjdk_bin_alda),
   ('openjdk-headless', nix_openjdk_headless),
+  ('openjdk-headless-11.0.33.1+1', nix_openjdk_headless_11_0_33_1_1),
   ('openjpeg', nix_openjpeg),
   ('openjph', nix_openjph),
   ('openldap', nix_openldap),
@@ -18561,6 +18602,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tdb', nix_tdb),
   ('tde2e', nix_tde2e),
   ('tecla', nix_tecla),
+  ('template-glib', nix_template_glib),
   ('template-haskell-compat-v0208', nix_template_haskell_compat_v0208),
   ('tempora', nix_tempora),
   ('temporary', nix_temporary),
