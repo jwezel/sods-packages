@@ -2988,8 +2988,28 @@ from sods_packages.imported.nix_cbeams import nix_cbeams
 from sods_packages.imported.nix_cbfmt import nix_cbfmt
 from sods_packages.imported.nix_cbfstool import nix_cbfstool
 from sods_packages.imported.nix_cbftp import nix_cbftp
+from sods_packages.imported.nix_cbirds import nix_cbirds
+from sods_packages.imported.nix_cbmbasic import nix_cbmbasic
+from sods_packages.imported.nix_cbmc import nix_cbmc
+from sods_packages.imported.nix_cbmc_viewer import nix_cbmc_viewer
+from sods_packages.imported.nix_cbmem import nix_cbmem
+from sods_packages.imported.nix_cbmp import nix_cbmp
+from sods_packages.imported.nix_cbom import nix_cbom
+from sods_packages.imported.nix_cbonsai import nix_cbonsai
 from sods_packages.imported.nix_cbor2 import nix_cbor2
 from sods_packages.imported.nix_cborg import nix_cborg
+from sods_packages.imported.nix_cbqn import nix_cbqn
+from sods_packages.imported.nix_cbqn_standalone import nix_cbqn_standalone
+from sods_packages.imported.nix_cbrowser import nix_cbrowser
+from sods_packages.imported.nix_cbtemulator import nix_cbtemulator
+from sods_packages.imported.nix_cc_switch import nix_cc_switch
+from sods_packages.imported.nix_cc_switch_cli import nix_cc_switch_cli
+from sods_packages.imported.nix_cc_token import nix_cc_token
+from sods_packages.imported.nix_cc_tool import nix_cc_tool
+from sods_packages.imported.nix_cc1541 import nix_cc1541
+from sods_packages.imported.nix_cc2538_bsl import nix_cc2538_bsl
+from sods_packages.imported.nix_cc65 import nix_cc65
+from sods_packages.imported.nix_ccache import nix_ccache
 from sods_packages.imported.nix_ccid import nix_ccid
 from sods_packages.imported.nix_cdparanoia_iii import nix_cdparanoia_iii
 from sods_packages.imported.nix_celt import nix_celt
@@ -3474,6 +3494,7 @@ from sods_packages.imported.nix_hfst_ospell import nix_hfst_ospell
 from sods_packages.imported.nix_hicolor_icon_theme import nix_hicolor_icon_theme
 from sods_packages.imported.nix_hidapi import nix_hidapi
 from sods_packages.imported.nix_highs import nix_highs
+from sods_packages.imported.nix_hiredis import nix_hiredis
 from sods_packages.imported.nix_hmap import nix_hmap
 from sods_packages.imported.nix_hooks_exe import nix_hooks_exe
 from sods_packages.imported.nix_hopenssl import nix_hopenssl
@@ -5181,6 +5202,7 @@ from sods_packages.imported.nix_vobject import nix_vobject
 from sods_packages.imported.nix_void import nix_void
 from sods_packages.imported.nix_volk import nix_volk
 from sods_packages.imported.nix_volume_key import nix_volume_key
+from sods_packages.imported.nix_voluptuous import nix_voluptuous
 from sods_packages.imported.nix_vte import nix_vte
 from sods_packages.imported.nix_vttlib import nix_vttlib
 from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
@@ -8304,8 +8326,28 @@ PACKAGES: Map[str, Package] = Map([
   ('cbfmt', nix_cbfmt),
   ('cbfstool', nix_cbfstool),
   ('cbftp', nix_cbftp),
+  ('cbirds', nix_cbirds),
+  ('cbmbasic', nix_cbmbasic),
+  ('cbmc', nix_cbmc),
+  ('cbmc-viewer', nix_cbmc_viewer),
+  ('cbmem', nix_cbmem),
+  ('cbmp', nix_cbmp),
+  ('cbom', nix_cbom),
+  ('cbonsai', nix_cbonsai),
   ('cbor2', nix_cbor2),
   ('cborg', nix_cborg),
+  ('cbqn', nix_cbqn),
+  ('cbqn-standalone', nix_cbqn_standalone),
+  ('cbrowser', nix_cbrowser),
+  ('cbtemulator', nix_cbtemulator),
+  ('cc-switch', nix_cc_switch),
+  ('cc-switch-cli', nix_cc_switch_cli),
+  ('cc-token', nix_cc_token),
+  ('cc-tool', nix_cc_tool),
+  ('cc1541', nix_cc1541),
+  ('cc2538-bsl', nix_cc2538_bsl),
+  ('cc65', nix_cc65),
+  ('ccache', nix_ccache),
   ('ccid', nix_ccid),
   ('cdparanoia-iii', nix_cdparanoia_iii),
   ('celt', nix_celt),
@@ -8790,6 +8832,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hicolor-icon-theme', nix_hicolor_icon_theme),
   ('hidapi', nix_hidapi),
   ('highs', nix_highs),
+  ('hiredis', nix_hiredis),
   ('hmap', nix_hmap),
   ('hooks-exe', nix_hooks_exe),
   ('hopenssl', nix_hopenssl),
@@ -10497,6 +10540,7 @@ PACKAGES: Map[str, Package] = Map([
   ('void', nix_void),
   ('volk', nix_volk),
   ('volume_key', nix_volume_key),
+  ('voluptuous', nix_voluptuous),
   ('vte', nix_vte),
   ('vttlib', nix_vttlib),
   ('vulkan-headers', nix_vulkan_headers),

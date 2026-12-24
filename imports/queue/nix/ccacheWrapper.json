@@ -1,0 +1,45 @@
+{
+  "attr": "ccacheWrapper",
+  "error": "ccache-links-wrapper: missing source metadata",
+  "metadata": {
+    "attr": "ccache-links-wrapper",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/qjapli0fjy351jczfhf91j1amf07gfzj-ccache-links-wrapper-4.14.4.drv": {
+        "attr": "ccache-links-wrapper",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "System C compiler (wrapper script)",
+        "doCheck": false,
+        "drvPath": "/nix/store/qjapli0fjy351jczfhf91j1amf07gfzj-ccache-links-wrapper-4.14.4.drv",
+        "homepage": "",
+        "license": "",
+        "name": "ccache-links-wrapper-4.14.4",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [],
+        "pname": "ccache-links-wrapper",
+        "source": null,
+        "version": "4.14.4"
+      }
+    },
+    "description": "System C compiler (wrapper script)",
+    "doCheck": false,
+    "drvPath": "/nix/store/qjapli0fjy351jczfhf91j1amf07gfzj-ccache-links-wrapper-4.14.4.drv",
+    "homepage": "",
+    "license": "",
+    "name": "ccache-links-wrapper-4.14.4",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [],
+    "pname": "ccache-links-wrapper",
+    "source": null,
+    "version": "4.14.4"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
