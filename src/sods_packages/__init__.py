@@ -149,6 +149,19 @@ from sods_packages.imported.nix_Blake3 import nix_Blake3
 from sods_packages.imported.nix_BoCA import nix_BoCA
 from sods_packages.imported.nix_BoilR import nix_BoilR
 from sods_packages.imported.nix_Boogie import nix_Boogie
+from sods_packages.imported.nix_Boogie_AbstractInterpretation import nix_Boogie_AbstractInterpretation
+from sods_packages.imported.nix_Boogie_BaseTypes import nix_Boogie_BaseTypes
+from sods_packages.imported.nix_Boogie_CodeContractsExtender import nix_Boogie_CodeContractsExtender
+from sods_packages.imported.nix_Boogie_Concurrency import nix_Boogie_Concurrency
+from sods_packages.imported.nix_Boogie_Core import nix_Boogie_Core
+from sods_packages.imported.nix_Boogie_ExecutionEngine import nix_Boogie_ExecutionEngine
+from sods_packages.imported.nix_Boogie_Graph import nix_Boogie_Graph
+from sods_packages.imported.nix_Boogie_Houdini import nix_Boogie_Houdini
+from sods_packages.imported.nix_Boogie_Model import nix_Boogie_Model
+from sods_packages.imported.nix_Boogie_Provers_LeanAuto import nix_Boogie_Provers_LeanAuto
+from sods_packages.imported.nix_Boogie_Provers_SMTLib import nix_Boogie_Provers_SMTLib
+from sods_packages.imported.nix_Boogie_VCExpr import nix_Boogie_VCExpr
+from sods_packages.imported.nix_Boogie_VCGeneration import nix_Boogie_VCGeneration
 from sods_packages.imported.nix_BouncyCastle_Cryptography import nix_BouncyCastle_Cryptography
 from sods_packages.imported.nix_Business_ISBN import nix_Business_ISBN
 from sods_packages.imported.nix_Business_ISBN_Data import nix_Business_ISBN_Data
@@ -206,6 +219,7 @@ from sods_packages.imported.nix_CycloneDX_Core import nix_CycloneDX_Core
 from sods_packages.imported.nix_CycloneDX_Spdx import nix_CycloneDX_Spdx
 from sods_packages.imported.nix_CycloneDX_Spdx_Interop import nix_CycloneDX_Spdx_Interop
 from sods_packages.imported.nix_CycloneDX_Utils import nix_CycloneDX_Utils
+from sods_packages.imported.nix_Dafny import nix_Dafny
 from sods_packages.imported.nix_Dapper import nix_Dapper
 from sods_packages.imported.nix_Data_Compare import nix_Data_Compare
 from sods_packages.imported.nix_Data_Dump import nix_Data_Dump
@@ -471,6 +485,7 @@ from sods_packages.imported.nix_Microsoft_Diagnostics_Tracing_EventRegister impo
 from sods_packages.imported.nix_Microsoft_Diagnostics_Tracing_TraceEvent import nix_Microsoft_Diagnostics_Tracing_TraceEvent
 from sods_packages.imported.nix_Microsoft_DotNet_ILCompiler import nix_Microsoft_DotNet_ILCompiler
 from sods_packages.imported.nix_Microsoft_DotNet_InternalAbstractions import nix_Microsoft_DotNet_InternalAbstractions
+from sods_packages.imported.nix_Microsoft_DotNet_PlatformAbstractions import nix_Microsoft_DotNet_PlatformAbstractions
 from sods_packages.imported.nix_Microsoft_EntityFrameworkCore import nix_Microsoft_EntityFrameworkCore
 from sods_packages.imported.nix_Microsoft_EntityFrameworkCore_Abstractions import nix_Microsoft_EntityFrameworkCore_Abstractions
 from sods_packages.imported.nix_Microsoft_EntityFrameworkCore_Analyzers import nix_Microsoft_EntityFrameworkCore_Analyzers
@@ -545,6 +560,7 @@ from sods_packages.imported.nix_Microsoft_PowerPlatform_ResourceStack import nix
 from sods_packages.imported.nix_Microsoft_SourceLink_Common import nix_Microsoft_SourceLink_Common
 from sods_packages.imported.nix_Microsoft_SourceLink_GitHub import nix_Microsoft_SourceLink_GitHub
 from sods_packages.imported.nix_Microsoft_TestPlatform_AdapterUtilities import nix_Microsoft_TestPlatform_AdapterUtilities
+from sods_packages.imported.nix_Microsoft_TestPlatform_Extensions_TrxLogger import nix_Microsoft_TestPlatform_Extensions_TrxLogger
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel import nix_Microsoft_TestPlatform_ObjectModel
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost import nix_Microsoft_TestPlatform_TestHost
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_CodeCoverage import nix_Microsoft_Testing_Extensions_CodeCoverage
@@ -595,6 +611,8 @@ from sods_packages.imported.nix_NBitcoin_Altcoins import nix_NBitcoin_Altcoins
 from sods_packages.imported.nix_NBitpayClient import nix_NBitpayClient
 from sods_packages.imported.nix_NETStandard_Library import nix_NETStandard_Library
 from sods_packages.imported.nix_NETStandard_Library_Ref import nix_NETStandard_Library_Ref
+from sods_packages.imported.nix_NJsonSchema import nix_NJsonSchema
+from sods_packages.imported.nix_NJsonSchema_Annotations import nix_NJsonSchema_Annotations
 from sods_packages.imported.nix_NLog import nix_NLog
 from sods_packages.imported.nix_NLog_Extensions_Logging import nix_NLog_Extensions_Logging
 from sods_packages.imported.nix_NLog_Web_AspNetCore import nix_NLog_Web_AspNetCore
@@ -604,6 +622,7 @@ from sods_packages.imported.nix_NUnit import nix_NUnit
 from sods_packages.imported.nix_NUnit3TestAdapter import nix_NUnit3TestAdapter
 from sods_packages.imported.nix_NVorbis import nix_NVorbis
 from sods_packages.imported.nix_NWayland import nix_NWayland
+from sods_packages.imported.nix_Namotion_Reflection import nix_Namotion_Reflection
 from sods_packages.imported.nix_Nerdbank_GitVersioning import nix_Nerdbank_GitVersioning
 from sods_packages.imported.nix_Nerdbank_Streams import nix_Nerdbank_Streams
 from sods_packages.imported.nix_Net_DNS import nix_Net_DNS
@@ -694,6 +713,7 @@ from sods_packages.imported.nix_Quartz_Extensions_DependencyInjection import nix
 from sods_packages.imported.nix_Quartz_Extensions_Hosting import nix_Quartz_Extensions_Hosting
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_R import nix_R
+from sods_packages.imported.nix_RangeTree import nix_RangeTree
 from sods_packages.imported.nix_Readonly import nix_Readonly
 from sods_packages.imported.nix_Readonly_XS import nix_Readonly_XS
 from sods_packages.imported.nix_ReferenceTrimmer import nix_ReferenceTrimmer
@@ -867,6 +887,7 @@ from sods_packages.imported.nix_System_Net_Http import nix_System_Net_Http
 from sods_packages.imported.nix_System_Net_NameResolution import nix_System_Net_NameResolution
 from sods_packages.imported.nix_System_Net_Primitives import nix_System_Net_Primitives
 from sods_packages.imported.nix_System_Net_Sockets import nix_System_Net_Sockets
+from sods_packages.imported.nix_System_Net_WebSockets import nix_System_Net_WebSockets
 from sods_packages.imported.nix_System_Numerics_Tensors import nix_System_Numerics_Tensors
 from sods_packages.imported.nix_System_Numerics_Vectors import nix_System_Numerics_Vectors
 from sods_packages.imported.nix_System_ObjectModel import nix_System_ObjectModel
@@ -990,6 +1011,7 @@ from sods_packages.imported.nix_Time_Piece import nix_Time_Piece
 from sods_packages.imported.nix_TimeDate import nix_TimeDate
 from sods_packages.imported.nix_Tmds_DBus import nix_Tmds_DBus
 from sods_packages.imported.nix_Tmds_DBus_Protocol import nix_Tmds_DBus_Protocol
+from sods_packages.imported.nix_Tomlyn import nix_Tomlyn
 from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 from sods_packages.imported.nix_Types_Serialiser import nix_Types_Serialiser
 from sods_packages.imported.nix_URI import nix_URI
@@ -4864,6 +4886,26 @@ from sods_packages.imported.nix_cyrus_sasl import nix_cyrus_sasl
 from sods_packages.imported.nix_cyrus_sasl_xoauth2 import nix_cyrus_sasl_xoauth2
 from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_cython_test_exception_raiser import nix_cython_test_exception_raiser
+from sods_packages.imported.nix_cytoscape import nix_cytoscape
+from sods_packages.imported.nix_cz_cli import nix_cz_cli
+from sods_packages.imported.nix_czkawka import nix_czkawka
+from sods_packages.imported.nix_czmq import nix_czmq
+from sods_packages.imported.nix_d_seams import nix_d_seams
+from sods_packages.imported.nix_d_spy import nix_d_spy
+from sods_packages.imported.nix_d2 import nix_d2
+from sods_packages.imported.nix_d2codingfont import nix_d2codingfont
+from sods_packages.imported.nix_d2hs import nix_d2hs
+from sods_packages.imported.nix_dab_lib import nix_dab_lib
+from sods_packages.imported.nix_dabet import nix_dabet
+from sods_packages.imported.nix_dablin import nix_dablin
+from sods_packages.imported.nix_dabtools import nix_dabtools
+from sods_packages.imported.nix_dadadodo import nix_dadadodo
+from sods_packages.imported.nix_dae import nix_dae
+from sods_packages.imported.nix_daemon import nix_daemon
+from sods_packages.imported.nix_daemonize import nix_daemonize
+from sods_packages.imported.nix_daemontools import nix_daemontools
+from sods_packages.imported.nix_daggerfall_unity import nix_daggerfall_unity
+from sods_packages.imported.nix_daggerfall_unity_unfree import nix_daggerfall_unity_unfree
 from sods_packages.imported.nix_dart_sass import nix_dart_sass
 from sods_packages.imported.nix_dask import nix_dask
 from sods_packages.imported.nix_data_default import nix_data_default
@@ -5948,6 +5990,7 @@ from sods_packages.imported.nix_libtpms import nix_libtpms
 from sods_packages.imported.nix_libtraceevent import nix_libtraceevent
 from sods_packages.imported.nix_libtracefs import nix_libtracefs
 from sods_packages.imported.nix_libudev_zero import nix_libudev_zero
+from sods_packages.imported.nix_libudev0_shim import nix_libudev0_shim
 from sods_packages.imported.nix_libuev import nix_libuev
 from sods_packages.imported.nix_libultrahdr import nix_libultrahdr
 from sods_packages.imported.nix_libunarr import nix_libunarr
@@ -6957,6 +7000,7 @@ from sods_packages.imported.nix_rsa import nix_rsa
 from sods_packages.imported.nix_rstr import nix_rstr
 from sods_packages.imported.nix_rsync import nix_rsync
 from sods_packages.imported.nix_rtaudio import nix_rtaudio
+from sods_packages.imported.nix_rtl_sdr_blog import nix_rtl_sdr_blog
 from sods_packages.imported.nix_rtmidi import nix_rtmidi
 from sods_packages.imported.nix_rtmpdump import nix_rtmpdump
 from sods_packages.imported.nix_ruamel_base import nix_ruamel_base
@@ -7860,6 +7904,19 @@ PACKAGES: Map[str, Package] = Map([
   ('BoCA', nix_BoCA),
   ('BoilR', nix_BoilR),
   ('Boogie', nix_Boogie),
+  ('Boogie.AbstractInterpretation', nix_Boogie_AbstractInterpretation),
+  ('Boogie.BaseTypes', nix_Boogie_BaseTypes),
+  ('Boogie.CodeContractsExtender', nix_Boogie_CodeContractsExtender),
+  ('Boogie.Concurrency', nix_Boogie_Concurrency),
+  ('Boogie.Core', nix_Boogie_Core),
+  ('Boogie.ExecutionEngine', nix_Boogie_ExecutionEngine),
+  ('Boogie.Graph', nix_Boogie_Graph),
+  ('Boogie.Houdini', nix_Boogie_Houdini),
+  ('Boogie.Model', nix_Boogie_Model),
+  ('Boogie.Provers.LeanAuto', nix_Boogie_Provers_LeanAuto),
+  ('Boogie.Provers.SMTLib', nix_Boogie_Provers_SMTLib),
+  ('Boogie.VCExpr', nix_Boogie_VCExpr),
+  ('Boogie.VCGeneration', nix_Boogie_VCGeneration),
   ('BouncyCastle.Cryptography', nix_BouncyCastle_Cryptography),
   ('Business-ISBN', nix_Business_ISBN),
   ('Business-ISBN-Data', nix_Business_ISBN_Data),
@@ -7917,6 +7974,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CycloneDX.Spdx', nix_CycloneDX_Spdx),
   ('CycloneDX.Spdx.Interop', nix_CycloneDX_Spdx_Interop),
   ('CycloneDX.Utils', nix_CycloneDX_Utils),
+  ('Dafny', nix_Dafny),
   ('Dapper', nix_Dapper),
   ('Data-Compare', nix_Data_Compare),
   ('Data-Dump', nix_Data_Dump),
@@ -8182,6 +8240,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Diagnostics.Tracing.TraceEvent', nix_Microsoft_Diagnostics_Tracing_TraceEvent),
   ('Microsoft.DotNet.ILCompiler', nix_Microsoft_DotNet_ILCompiler),
   ('Microsoft.DotNet.InternalAbstractions', nix_Microsoft_DotNet_InternalAbstractions),
+  ('Microsoft.DotNet.PlatformAbstractions', nix_Microsoft_DotNet_PlatformAbstractions),
   ('Microsoft.EntityFrameworkCore', nix_Microsoft_EntityFrameworkCore),
   ('Microsoft.EntityFrameworkCore.Abstractions', nix_Microsoft_EntityFrameworkCore_Abstractions),
   ('Microsoft.EntityFrameworkCore.Analyzers', nix_Microsoft_EntityFrameworkCore_Analyzers),
@@ -8256,6 +8315,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.SourceLink.Common', nix_Microsoft_SourceLink_Common),
   ('Microsoft.SourceLink.GitHub', nix_Microsoft_SourceLink_GitHub),
   ('Microsoft.TestPlatform.AdapterUtilities', nix_Microsoft_TestPlatform_AdapterUtilities),
+  ('Microsoft.TestPlatform.Extensions.TrxLogger', nix_Microsoft_TestPlatform_Extensions_TrxLogger),
   ('Microsoft.TestPlatform.ObjectModel', nix_Microsoft_TestPlatform_ObjectModel),
   ('Microsoft.TestPlatform.TestHost', nix_Microsoft_TestPlatform_TestHost),
   ('Microsoft.Testing.Extensions.CodeCoverage', nix_Microsoft_Testing_Extensions_CodeCoverage),
@@ -8306,6 +8366,8 @@ PACKAGES: Map[str, Package] = Map([
   ('NBitpayClient', nix_NBitpayClient),
   ('NETStandard.Library', nix_NETStandard_Library),
   ('NETStandard.Library.Ref', nix_NETStandard_Library_Ref),
+  ('NJsonSchema', nix_NJsonSchema),
+  ('NJsonSchema.Annotations', nix_NJsonSchema_Annotations),
   ('NLog', nix_NLog),
   ('NLog.Extensions.Logging', nix_NLog_Extensions_Logging),
   ('NLog.Web.AspNetCore', nix_NLog_Web_AspNetCore),
@@ -8315,6 +8377,7 @@ PACKAGES: Map[str, Package] = Map([
   ('NUnit3TestAdapter', nix_NUnit3TestAdapter),
   ('NVorbis', nix_NVorbis),
   ('NWayland', nix_NWayland),
+  ('Namotion.Reflection', nix_Namotion_Reflection),
   ('Nerdbank.GitVersioning', nix_Nerdbank_GitVersioning),
   ('Nerdbank.Streams', nix_Nerdbank_Streams),
   ('Net-DNS', nix_Net_DNS),
@@ -8405,6 +8468,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Quartz.Extensions.Hosting', nix_Quartz_Extensions_Hosting),
   ('QuickCheck', nix_QuickCheck),
   ('R', nix_R),
+  ('RangeTree', nix_RangeTree),
   ('Readonly', nix_Readonly),
   ('Readonly-XS', nix_Readonly_XS),
   ('ReferenceTrimmer', nix_ReferenceTrimmer),
@@ -8578,6 +8642,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Net.NameResolution', nix_System_Net_NameResolution),
   ('System.Net.Primitives', nix_System_Net_Primitives),
   ('System.Net.Sockets', nix_System_Net_Sockets),
+  ('System.Net.WebSockets', nix_System_Net_WebSockets),
   ('System.Numerics.Tensors', nix_System_Numerics_Tensors),
   ('System.Numerics.Vectors', nix_System_Numerics_Vectors),
   ('System.ObjectModel', nix_System_ObjectModel),
@@ -8701,6 +8766,7 @@ PACKAGES: Map[str, Package] = Map([
   ('TimeDate', nix_TimeDate),
   ('Tmds.DBus', nix_Tmds_DBus),
   ('Tmds.DBus.Protocol', nix_Tmds_DBus_Protocol),
+  ('Tomlyn', nix_Tomlyn),
   ('Try-Tiny', nix_Try_Tiny),
   ('Types-Serialiser', nix_Types_Serialiser),
   ('URI', nix_URI),
@@ -12575,6 +12641,26 @@ PACKAGES: Map[str, Package] = Map([
   ('cyrus-sasl-xoauth2', nix_cyrus_sasl_xoauth2),
   ('cython', nix_cython),
   ('cython-test-exception-raiser', nix_cython_test_exception_raiser),
+  ('cytoscape', nix_cytoscape),
+  ('cz-cli', nix_cz_cli),
+  ('czkawka', nix_czkawka),
+  ('czmq', nix_czmq),
+  ('d-seams', nix_d_seams),
+  ('d-spy', nix_d_spy),
+  ('d2', nix_d2),
+  ('d2codingfont', nix_d2codingfont),
+  ('d2hs', nix_d2hs),
+  ('dab_lib', nix_dab_lib),
+  ('dabet', nix_dabet),
+  ('dablin', nix_dablin),
+  ('dabtools', nix_dabtools),
+  ('dadadodo', nix_dadadodo),
+  ('dae', nix_dae),
+  ('daemon', nix_daemon),
+  ('daemonize', nix_daemonize),
+  ('daemontools', nix_daemontools),
+  ('daggerfall-unity', nix_daggerfall_unity),
+  ('daggerfall-unity-unfree', nix_daggerfall_unity_unfree),
   ('dart-sass', nix_dart_sass),
   ('dask', nix_dask),
   ('data-default', nix_data_default),
@@ -13659,6 +13745,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libtraceevent', nix_libtraceevent),
   ('libtracefs', nix_libtracefs),
   ('libudev-zero', nix_libudev_zero),
+  ('libudev0-shim', nix_libudev0_shim),
   ('libuev', nix_libuev),
   ('libultrahdr', nix_libultrahdr),
   ('libunarr', nix_libunarr),
@@ -14668,6 +14755,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rstr', nix_rstr),
   ('rsync', nix_rsync),
   ('rtaudio', nix_rtaudio),
+  ('rtl-sdr-blog', nix_rtl_sdr_blog),
   ('rtmidi', nix_rtmidi),
   ('rtmpdump', nix_rtmpdump),
   ('ruamel-base', nix_ruamel_base),
