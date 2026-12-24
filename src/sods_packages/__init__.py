@@ -3822,10 +3822,24 @@ from sods_packages.imported.nix_commitlint_rs import nix_commitlint_rs
 from sods_packages.imported.nix_commitmsgfmt import nix_commitmsgfmt
 from sods_packages.imported.nix_committed import nix_committed
 from sods_packages.imported.nix_commix import nix_commix
+from sods_packages.imported.nix_common_licenses import nix_common_licenses
+from sods_packages.imported.nix_common_proxies import nix_common_proxies
 from sods_packages.imported.nix_common_sense import nix_common_sense
 from sods_packages.imported.nix_commonmark import nix_commonmark
 from sods_packages.imported.nix_commonmark_extensions import nix_commonmark_extensions
 from sods_packages.imported.nix_commonmark_pandoc import nix_commonmark_pandoc
+from sods_packages.imported.nix_commons_bcel import nix_commons_bcel
+from sods_packages.imported.nix_commons_bsf import nix_commons_bsf
+from sods_packages.imported.nix_commons_compress import nix_commons_compress
+from sods_packages.imported.nix_commons_daemon import nix_commons_daemon
+from sods_packages.imported.nix_commons_fileupload import nix_commons_fileupload
+from sods_packages.imported.nix_commons_io import nix_commons_io
+from sods_packages.imported.nix_commons_lang import nix_commons_lang
+from sods_packages.imported.nix_commons_logging import nix_commons_logging
+from sods_packages.imported.nix_commons_math import nix_commons_math
+from sods_packages.imported.nix_communi import nix_communi
+from sods_packages.imported.nix_communique import nix_communique
+from sods_packages.imported.nix_comodoro import nix_comodoro
 from sods_packages.imported.nix_comonad import nix_comonad
 from sods_packages.imported.nix_composer import nix_composer
 from sods_packages.imported.nix_composer_phar import nix_composer_phar
@@ -4632,6 +4646,7 @@ from sods_packages.imported.nix_libcdr import nix_libcdr
 from sods_packages.imported.nix_libchewing import nix_libchewing
 from sods_packages.imported.nix_libcloudproviders import nix_libcloudproviders
 from sods_packages.imported.nix_libcmatrix import nix_libcmatrix
+from sods_packages.imported.nix_libcommuni import nix_libcommuni
 from sods_packages.imported.nix_libconfig import nix_libconfig
 from sods_packages.imported.nix_libconfuse import nix_libconfuse
 from sods_packages.imported.nix_libcpuid import nix_libcpuid
@@ -10252,10 +10267,24 @@ PACKAGES: Map[str, Package] = Map([
   ('commitmsgfmt', nix_commitmsgfmt),
   ('committed', nix_committed),
   ('commix', nix_commix),
+  ('common-licenses', nix_common_licenses),
+  ('common-proxies', nix_common_proxies),
   ('common-sense', nix_common_sense),
   ('commonmark', nix_commonmark),
   ('commonmark-extensions', nix_commonmark_extensions),
   ('commonmark-pandoc', nix_commonmark_pandoc),
+  ('commons-bcel', nix_commons_bcel),
+  ('commons-bsf', nix_commons_bsf),
+  ('commons-compress', nix_commons_compress),
+  ('commons-daemon', nix_commons_daemon),
+  ('commons-fileupload', nix_commons_fileupload),
+  ('commons-io', nix_commons_io),
+  ('commons-lang', nix_commons_lang),
+  ('commons-logging', nix_commons_logging),
+  ('commons-math', nix_commons_math),
+  ('communi', nix_communi),
+  ('communique', nix_communique),
+  ('comodoro', nix_comodoro),
   ('comonad', nix_comonad),
   ('composer', nix_composer),
   ('composer-phar', nix_composer_phar),
@@ -11062,6 +11091,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libchewing', nix_libchewing),
   ('libcloudproviders', nix_libcloudproviders),
   ('libcmatrix', nix_libcmatrix),
+  ('libcommuni', nix_libcommuni),
   ('libconfig', nix_libconfig),
   ('libconfuse', nix_libconfuse),
   ('libcpuid', nix_libcpuid),

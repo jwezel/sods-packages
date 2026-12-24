@@ -1,0 +1,45 @@
+{
+  "attr": "common-updater-scripts",
+  "error": "common-updater-scripts: missing version",
+  "metadata": {
+    "attr": "common-updater-scripts",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/hn39qd4v4r1b59x1cnddy9nfs5ig42hx-common-updater-scripts.drv": {
+        "attr": "common-updater-scripts",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/hn39qd4v4r1b59x1cnddy9nfs5ig42hx-common-updater-scripts.drv",
+        "homepage": "",
+        "license": "",
+        "name": "common-updater-scripts",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/hn39qd4v4r1b59x1cnddy9nfs5ig42hx-common-updater-scripts.drv",
+    "homepage": "",
+    "license": "",
+    "name": "common-updater-scripts",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

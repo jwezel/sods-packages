@@ -23270,6 +23270,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_commix"
   },
+  "common-licenses": {
+    "attr": "common-licenses",
+    "module": "nix_common_licenses",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_common_licenses"
+  },
+  "common-proxies": {
+    "attr": "common-proxies",
+    "module": "nix_common_proxies",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_common_proxies"
+  },
   "common-sense": {
     "attr": "dependency:/nix/store/4250jgr66d3snmbldmbr96znvizpl43x-perl5.42.3-common-sense-3.75.drv",
     "module": "nix_common_sense",
@@ -23293,6 +23305,105 @@
     "module": "nix_commonmark_pandoc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_commonmark_pandoc"
+  },
+  "commons-bcel": {
+    "aliases": [
+      "commonsBcel"
+    ],
+    "attr": "commons-bcel",
+    "module": "nix_commons_bcel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commons_bcel"
+  },
+  "commons-bsf": {
+    "aliases": [
+      "commonsBsf"
+    ],
+    "attr": "commons-bsf",
+    "module": "nix_commons_bsf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commons_bsf"
+  },
+  "commons-compress": {
+    "aliases": [
+      "commonsCompress"
+    ],
+    "attr": "commons-compress",
+    "module": "nix_commons_compress",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commons_compress"
+  },
+  "commons-daemon": {
+    "aliases": [
+      "commonsDaemon"
+    ],
+    "attr": "commons-daemon",
+    "module": "nix_commons_daemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commons_daemon"
+  },
+  "commons-fileupload": {
+    "aliases": [
+      "commonsFileUpload"
+    ],
+    "attr": "commons-fileupload",
+    "module": "nix_commons_fileupload",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commons_fileupload"
+  },
+  "commons-io": {
+    "aliases": [
+      "commonsIo"
+    ],
+    "attr": "commons-io",
+    "module": "nix_commons_io",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commons_io"
+  },
+  "commons-lang": {
+    "aliases": [
+      "commonsLang"
+    ],
+    "attr": "commons-lang",
+    "module": "nix_commons_lang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commons_lang"
+  },
+  "commons-logging": {
+    "aliases": [
+      "commonsLogging"
+    ],
+    "attr": "commons-logging",
+    "module": "nix_commons_logging",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commons_logging"
+  },
+  "commons-math": {
+    "aliases": [
+      "commonsMath"
+    ],
+    "attr": "commons-math",
+    "module": "nix_commons_math",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commons_math"
+  },
+  "communi": {
+    "attr": "communi",
+    "module": "nix_communi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_communi"
+  },
+  "communique": {
+    "attr": "communique",
+    "module": "nix_communique",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_communique"
+  },
+  "comodoro": {
+    "attr": "comodoro",
+    "module": "nix_comodoro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_comodoro"
   },
   "comonad": {
     "attr": "dependency:/nix/store/si6f7hsvk4na63b9s4jxgqylv6ksl76z-comonad-5.0.10.drv",
@@ -28132,6 +28243,12 @@
     "module": "nix_libcmatrix",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcmatrix"
+  },
+  "libcommuni": {
+    "attr": "dependency:/nix/store/2dcgk3lrhv7a3csn86hp6yi2ldllj70p-libcommuni-3.7.0.drv",
+    "module": "nix_libcommuni",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcommuni"
   },
   "libconfig": {
     "attr": "dependency:/nix/store/2yp9l0kxwgv35fzjmx4abclakq18s9qs-libconfig-1.8.2.drv",
