@@ -3297,6 +3297,7 @@ from sods_packages.imported.nix_cano import nix_cano
 from sods_packages.imported.nix_canokey_qemu import nix_canokey_qemu
 from sods_packages.imported.nix_canokey_usbip import nix_canokey_usbip
 from sods_packages.imported.nix_canon_capt import nix_canon_capt
+from sods_packages.imported.nix_canon_cups_ufr2 import nix_canon_cups_ufr2
 from sods_packages.imported.nix_cansina import nix_cansina
 from sods_packages.imported.nix_cantarell_fonts import nix_cantarell_fonts
 from sods_packages.imported.nix_cantata import nix_cantata
@@ -11668,6 +11669,7 @@ PACKAGES: Map[str, Package] = Map([
   ('canokey-qemu', nix_canokey_qemu),
   ('canokey-usbip', nix_canokey_usbip),
   ('canon-capt', nix_canon_capt),
+  ('canon-cups-ufr2', nix_canon_cups_ufr2),
   ('cansina', nix_cansina),
   ('cantarell-fonts', nix_cantarell_fonts),
   ('cantata', nix_cantata),

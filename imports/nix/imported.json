@@ -20050,6 +20050,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_canon_capt"
   },
+  "canon-cups-ufr2": {
+    "attr": "canon-cups-ufr2",
+    "module": "nix_canon_cups_ufr2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_canon_cups_ufr2"
+  },
   "cansina": {
     "attr": "cansina",
     "module": "nix_cansina",
