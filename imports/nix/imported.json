@@ -27397,6 +27397,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_common_sense"
   },
+  "common-updater-scripts": {
+    "attr": "common-updater-scripts",
+    "module": "nix_common_updater_scripts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_common_updater_scripts"
+  },
   "commonmark": {
     "attr": "dependency:/nix/store/53smdwyrrg3rav69fy6ii4xyiy5548b8-commonmark-0.3.drv",
     "module": "nix_commonmark",

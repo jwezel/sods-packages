@@ -4503,6 +4503,7 @@ from sods_packages.imported.nix_commix import nix_commix
 from sods_packages.imported.nix_common_licenses import nix_common_licenses
 from sods_packages.imported.nix_common_proxies import nix_common_proxies
 from sods_packages.imported.nix_common_sense import nix_common_sense
+from sods_packages.imported.nix_common_updater_scripts import nix_common_updater_scripts
 from sods_packages.imported.nix_commonmark import nix_commonmark
 from sods_packages.imported.nix_commonmark_extensions import nix_commonmark_extensions
 from sods_packages.imported.nix_commonmark_pandoc import nix_commonmark_pandoc
@@ -13876,6 +13877,7 @@ PACKAGES: Map[str, Package] = Map([
   ('common-licenses', nix_common_licenses),
   ('common-proxies', nix_common_proxies),
   ('common-sense', nix_common_sense),
+  ('common-updater-scripts', nix_common_updater_scripts),
   ('commonmark', nix_commonmark),
   ('commonmark-extensions', nix_commonmark_extensions),
   ('commonmark-pandoc', nix_commonmark_pandoc),
