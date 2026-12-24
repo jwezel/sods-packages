@@ -32902,11 +32902,152 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ding_libs"
   },
+  "dinghy": {
+    "attr": "dinghy",
+    "module": "nix_dinghy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dinghy"
+  },
+  "dingtalk-workspace-cli": {
+    "attr": "dingtalk-workspace-cli",
+    "module": "nix_dingtalk_workspace_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dingtalk_workspace_cli"
+  },
+  "dinish": {
+    "attr": "dinish",
+    "module": "nix_dinish",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dinish"
+  },
+  "dinit": {
+    "attr": "dinit",
+    "module": "nix_dinit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dinit"
+  },
+  "dino": {
+    "attr": "dino",
+    "module": "nix_dino",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dino"
+  },
+  "diod": {
+    "attr": "diod",
+    "module": "nix_diod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_diod"
+  },
+  "diodon": {
+    "attr": "diodon",
+    "module": "nix_diodon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_diodon"
+  },
+  "dioxionary": {
+    "attr": "dioxionary",
+    "module": "nix_dioxionary",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dioxionary"
+  },
+  "dioxus-cli": {
+    "attr": "dioxus-cli",
+    "module": "nix_dioxus_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dioxus_cli"
+  },
+  "dipc": {
+    "attr": "dipc",
+    "module": "nix_dipc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dipc"
+  },
+  "dippi": {
+    "attr": "dippi",
+    "module": "nix_dippi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dippi"
+  },
+  "dirb": {
+    "attr": "dirb",
+    "module": "nix_dirb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dirb"
+  },
+  "dirbuster": {
+    "attr": "dirbuster",
+    "module": "nix_dirbuster",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dirbuster"
+  },
+  "dircolors-solarized": {
+    "attr": "dircolors-solarized",
+    "module": "nix_dircolors_solarized",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dircolors_solarized"
+  },
+  "dirdiff": {
+    "attr": "dirdiff",
+    "module": "nix_dirdiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dirdiff"
+  },
+  "directfb": {
+    "attr": "directfb",
+    "module": "nix_directfb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_directfb"
+  },
   "directx-headers": {
-    "attr": "dependency:/nix/store/9rawpkrs3xwg1imjsl3ad352gbsmykdm-directx-headers-1.619.1.drv",
+    "attr": "directx-headers",
     "module": "nix_directx_headers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_directx_headers"
+  },
+  "directx-shader-compiler": {
+    "attr": "directx-shader-compiler",
+    "module": "nix_directx_shader_compiler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_directx_shader_compiler"
+  },
+  "direnv": {
+    "attr": "direnv",
+    "module": "nix_direnv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_direnv"
+  },
+  "direvent": {
+    "attr": "direvent",
+    "module": "nix_direvent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_direvent"
+  },
+  "direwolf": {
+    "aliases": [
+      "direwolf-unstable"
+    ],
+    "attr": "direwolf",
+    "module": "nix_direwolf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_direwolf"
+  },
+  "dirlock": {
+    "attr": "dirlock",
+    "module": "nix_dirlock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dirlock"
+  },
+  "dirsearch": {
+    "attr": "dirsearch",
+    "module": "nix_dirsearch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dirsearch"
+  },
+  "dirstalk": {
+    "attr": "dirstalk",
+    "module": "nix_dirstalk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dirstalk"
   },
   "dirty-equals": {
     "attr": "dependency:/nix/store/waxlvh21ajzqcv3mjzzi2ji34r53hx88-python3.14-dirty-equals-0.11.0.drv",
@@ -34107,6 +34248,12 @@
     "module": "nix_fluidsynth",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fluidsynth"
+  },
+  "flux": {
+    "attr": "dependency:/nix/store/303c21kxx823lzxdgpl2r39dgms2mky5-flux-2013-09-20.drv",
+    "module": "nix_flux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flux"
   },
   "fmlist": {
     "attr": "dependency:/nix/store/l9anac891f4i16g63a4d48n9gfv0m148-fmlist-0.9.5.drv",
@@ -39039,6 +39186,12 @@
     "module": "nix_libogg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libogg"
+  },
+  "libomemo-c": {
+    "attr": "dependency:/nix/store/v5d0vaqylqqnv74ncsh65z7qnfr9a4q0-libomemo-c-0.5.1.drv",
+    "module": "nix_libomemo_c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libomemo_c"
   },
   "libopenmpt": {
     "attr": "dependency:/nix/store/9bgcgl4ljhi1h3q78c3ly74iz1389hs4-libopenmpt-0.8.10.drv",
@@ -50769,6 +50922,12 @@
     "module": "nix_zed",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zed"
+  },
+  "zeitgeist": {
+    "attr": "dependency:/nix/store/z14367p072f18nyykrjaqdbz7vb113xn-zeitgeist-1.0.4.drv",
+    "module": "nix_zeitgeist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zeitgeist"
   },
   "zenity": {
     "attr": "dependency:/nix/store/scfb65ln0m97kq6g0mm6njj7ik8vjn7s-zenity-4.2.2.drv",

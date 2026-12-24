@@ -5397,7 +5397,30 @@ from sods_packages.imported.nix_din import nix_din
 from sods_packages.imported.nix_dina_font import nix_dina_font
 from sods_packages.imported.nix_ding import nix_ding
 from sods_packages.imported.nix_ding_libs import nix_ding_libs
+from sods_packages.imported.nix_dinghy import nix_dinghy
+from sods_packages.imported.nix_dingtalk_workspace_cli import nix_dingtalk_workspace_cli
+from sods_packages.imported.nix_dinish import nix_dinish
+from sods_packages.imported.nix_dinit import nix_dinit
+from sods_packages.imported.nix_dino import nix_dino
+from sods_packages.imported.nix_diod import nix_diod
+from sods_packages.imported.nix_diodon import nix_diodon
+from sods_packages.imported.nix_dioxionary import nix_dioxionary
+from sods_packages.imported.nix_dioxus_cli import nix_dioxus_cli
+from sods_packages.imported.nix_dipc import nix_dipc
+from sods_packages.imported.nix_dippi import nix_dippi
+from sods_packages.imported.nix_dirb import nix_dirb
+from sods_packages.imported.nix_dirbuster import nix_dirbuster
+from sods_packages.imported.nix_dircolors_solarized import nix_dircolors_solarized
+from sods_packages.imported.nix_dirdiff import nix_dirdiff
+from sods_packages.imported.nix_directfb import nix_directfb
 from sods_packages.imported.nix_directx_headers import nix_directx_headers
+from sods_packages.imported.nix_directx_shader_compiler import nix_directx_shader_compiler
+from sods_packages.imported.nix_direnv import nix_direnv
+from sods_packages.imported.nix_direvent import nix_direvent
+from sods_packages.imported.nix_direwolf import nix_direwolf
+from sods_packages.imported.nix_dirlock import nix_dirlock
+from sods_packages.imported.nix_dirsearch import nix_dirsearch
+from sods_packages.imported.nix_dirstalk import nix_dirstalk
 from sods_packages.imported.nix_dirty_equals import nix_dirty_equals
 from sods_packages.imported.nix_discount import nix_discount
 from sods_packages.imported.nix_diskcache import nix_diskcache
@@ -5598,6 +5621,7 @@ from sods_packages.imported.nix_flite import nix_flite
 from sods_packages.imported.nix_flocq import nix_flocq
 from sods_packages.imported.nix_fltk import nix_fltk
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
+from sods_packages.imported.nix_flux import nix_flux
 from sods_packages.imported.nix_fmlist import nix_fmlist
 from sods_packages.imported.nix_fmt import nix_fmt
 from sods_packages.imported.nix_foldl import nix_foldl
@@ -6420,6 +6444,7 @@ from sods_packages.imported.nix_libnvme import nix_libnvme
 from sods_packages.imported.nix_libodb import nix_libodb
 from sods_packages.imported.nix_libodb_sqlite import nix_libodb_sqlite
 from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_libomemo_c import nix_libomemo_c
 from sods_packages.imported.nix_libopenmpt import nix_libopenmpt
 from sods_packages.imported.nix_liboping import nix_liboping
 from sods_packages.imported.nix_libopus import nix_libopus
@@ -8374,6 +8399,7 @@ from sods_packages.imported.nix_zarchive import nix_zarchive
 from sods_packages.imported.nix_zbar import nix_zbar
 from sods_packages.imported.nix_zchunk import nix_zchunk
 from sods_packages.imported.nix_zed import nix_zed
+from sods_packages.imported.nix_zeitgeist import nix_zeitgeist
 from sods_packages.imported.nix_zenity import nix_zenity
 from sods_packages.imported.nix_zensical import nix_zensical
 from sods_packages.imported.nix_zensical_ui import nix_zensical_ui
@@ -13798,7 +13824,30 @@ PACKAGES: Map[str, Package] = Map([
   ('dina-font', nix_dina_font),
   ('ding', nix_ding),
   ('ding-libs', nix_ding_libs),
+  ('dinghy', nix_dinghy),
+  ('dingtalk-workspace-cli', nix_dingtalk_workspace_cli),
+  ('dinish', nix_dinish),
+  ('dinit', nix_dinit),
+  ('dino', nix_dino),
+  ('diod', nix_diod),
+  ('diodon', nix_diodon),
+  ('dioxionary', nix_dioxionary),
+  ('dioxus-cli', nix_dioxus_cli),
+  ('dipc', nix_dipc),
+  ('dippi', nix_dippi),
+  ('dirb', nix_dirb),
+  ('dirbuster', nix_dirbuster),
+  ('dircolors-solarized', nix_dircolors_solarized),
+  ('dirdiff', nix_dirdiff),
+  ('directfb', nix_directfb),
   ('directx-headers', nix_directx_headers),
+  ('directx-shader-compiler', nix_directx_shader_compiler),
+  ('direnv', nix_direnv),
+  ('direvent', nix_direvent),
+  ('direwolf', nix_direwolf),
+  ('dirlock', nix_dirlock),
+  ('dirsearch', nix_dirsearch),
+  ('dirstalk', nix_dirstalk),
   ('dirty-equals', nix_dirty_equals),
   ('discount', nix_discount),
   ('diskcache', nix_diskcache),
@@ -13999,6 +14048,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flocq', nix_flocq),
   ('fltk', nix_fltk),
   ('fluidsynth', nix_fluidsynth),
+  ('flux', nix_flux),
   ('fmlist', nix_fmlist),
   ('fmt', nix_fmt),
   ('foldl', nix_foldl),
@@ -14821,6 +14871,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libodb', nix_libodb),
   ('libodb-sqlite', nix_libodb_sqlite),
   ('libogg', nix_libogg),
+  ('libomemo-c', nix_libomemo_c),
   ('libopenmpt', nix_libopenmpt),
   ('liboping', nix_liboping),
   ('libopus', nix_libopus),
@@ -16775,6 +16826,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zbar', nix_zbar),
   ('zchunk', nix_zchunk),
   ('zed', nix_zed),
+  ('zeitgeist', nix_zeitgeist),
   ('zenity', nix_zenity),
   ('zensical', nix_zensical),
   ('zensical-ui', nix_zensical_ui),
