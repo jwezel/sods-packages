@@ -3912,6 +3912,7 @@ from sods_packages.imported.nix_chromaprint import nix_chromaprint
 from sods_packages.imported.nix_chrome_export import nix_chrome_export
 from sods_packages.imported.nix_chrome_pak_customizer import nix_chrome_pak_customizer
 from sods_packages.imported.nix_chrome_token_signing import nix_chrome_token_signing
+from sods_packages.imported.nix_chromedriver import nix_chromedriver
 from sods_packages.imported.nix_chromium_bsu import nix_chromium_bsu
 from sods_packages.imported.nix_chromium_hsts_preload_list import nix_chromium_hsts_preload_list
 from sods_packages.imported.nix_chroncal import nix_chroncal
@@ -12642,6 +12643,7 @@ PACKAGES: Map[str, Package] = Map([
   ('chrome-export', nix_chrome_export),
   ('chrome-pak-customizer', nix_chrome_pak_customizer),
   ('chrome-token-signing', nix_chrome_token_signing),
+  ('chromedriver', nix_chromedriver),
   ('chromium-bsu', nix_chromium_bsu),
   ('chromium-hsts-preload-list', nix_chromium_hsts_preload_list),
   ('chroncal', nix_chroncal),
