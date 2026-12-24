@@ -4770,6 +4770,7 @@ from sods_packages.imported.nix_cosmic_theme_bundles import nix_cosmic_theme_bun
 from sods_packages.imported.nix_cosmic_viewer import nix_cosmic_viewer
 from sods_packages.imported.nix_cosmic_wallpapers import nix_cosmic_wallpapers
 from sods_packages.imported.nix_cosmic_workspaces_epoch import nix_cosmic_workspaces_epoch
+from sods_packages.imported.nix_cosmocc import nix_cosmocc
 from sods_packages.imported.nix_cosmopolitan import nix_cosmopolitan
 from sods_packages.imported.nix_cot import nix_cot
 from sods_packages.imported.nix_cotp import nix_cotp
@@ -14429,6 +14430,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cosmic-viewer', nix_cosmic_viewer),
   ('cosmic-wallpapers', nix_cosmic_wallpapers),
   ('cosmic-workspaces-epoch', nix_cosmic_workspaces_epoch),
+  ('cosmocc', nix_cosmocc),
   ('cosmopolitan', nix_cosmopolitan),
   ('cot', nix_cot),
   ('cotp', nix_cotp),
