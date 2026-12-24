@@ -1102,6 +1102,7 @@ from sods_packages.imported.nix_amnezia_vpn_bin import nix_amnezia_vpn_bin
 from sods_packages.imported.nix_amneziawg_go import nix_amneziawg_go
 from sods_packages.imported.nix_amneziawg_tools import nix_amneziawg_tools
 from sods_packages.imported.nix_amoco import nix_amoco
+from sods_packages.imported.nix_amoeba import nix_amoeba
 from sods_packages.imported.nix_amoeba_data import nix_amoeba_data
 from sods_packages.imported.nix_among_sus_unstable import nix_among_sus_unstable
 from sods_packages.imported.nix_amp import nix_amp
@@ -6499,6 +6500,7 @@ PACKAGES: Map[str, Package] = Map([
   ('amneziawg-go', nix_amneziawg_go),
   ('amneziawg-tools', nix_amneziawg_tools),
   ('amoco', nix_amoco),
+  ('amoeba', nix_amoeba),
   ('amoeba-data', nix_amoeba_data),
   ('among-sus-unstable', nix_among_sus_unstable),
   ('amp', nix_amp),
