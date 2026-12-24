@@ -2127,6 +2127,7 @@ from sods_packages.imported.nix_bililiverecorder import nix_bililiverecorder
 from sods_packages.imported.nix_biliup_rs import nix_biliup_rs
 from sods_packages.imported.nix_bin2c import nix_bin2c
 from sods_packages.imported.nix_binary import nix_binary
+from sods_packages.imported.nix_binary_instances import nix_binary_instances
 from sods_packages.imported.nix_binary_orphans import nix_binary_orphans
 from sods_packages.imported.nix_binaryen import nix_binaryen
 from sods_packages.imported.nix_binaryninja_free import nix_binaryninja_free
@@ -2657,6 +2658,7 @@ from sods_packages.imported.nix_cabal_cli import nix_cabal_cli
 from sods_packages.imported.nix_cabal_doctest import nix_cabal_doctest
 from sods_packages.imported.nix_cabal_gild import nix_cabal_gild
 from sods_packages.imported.nix_cabal_install import nix_cabal_install
+from sods_packages.imported.nix_cabal_install_parsers import nix_cabal_install_parsers
 from sods_packages.imported.nix_cabal_install_solver import nix_cabal_install_solver
 from sods_packages.imported.nix_cabal2nix import nix_cabal2nix
 from sods_packages.imported.nix_cabextract import nix_cabextract
@@ -3159,10 +3161,34 @@ from sods_packages.imported.nix_cgreen import nix_cgreen
 from sods_packages.imported.nix_cgt_calc import nix_cgt_calc
 from sods_packages.imported.nix_cgtcalc import nix_cgtcalc
 from sods_packages.imported.nix_cgui import nix_cgui
+from sods_packages.imported.nix_ch341eeprom import nix_ch341eeprom
+from sods_packages.imported.nix_chafa import nix_chafa
+from sods_packages.imported.nix_chain_bench import nix_chain_bench
+from sods_packages.imported.nix_chainctl import nix_chainctl
+from sods_packages.imported.nix_chainsaw import nix_chainsaw
+from sods_packages.imported.nix_chalk import nix_chalk
+from sods_packages.imported.nix_chamber import nix_chamber
 from sods_packages.imported.nix_chameleon import nix_chameleon
+from sods_packages.imported.nix_chameleon_cli import nix_chameleon_cli
+from sods_packages.imported.nix_chameleonultragui import nix_chameleonultragui
+from sods_packages.imported.nix_chameleos import nix_chameleos
+from sods_packages.imported.nix_chance import nix_chance
+from sods_packages.imported.nix_changedetection_io import nix_changedetection_io
+from sods_packages.imported.nix_changelog_d import nix_changelog_d
+from sods_packages.imported.nix_changelog_merge import nix_changelog_merge
+from sods_packages.imported.nix_changelogen import nix_changelogen
+from sods_packages.imported.nix_changelogger import nix_changelogger
+from sods_packages.imported.nix_changelogging import nix_changelogging
+from sods_packages.imported.nix_changetower import nix_changetower
+from sods_packages.imported.nix_changie import nix_changie
+from sods_packages.imported.nix_chaos import nix_chaos
 from sods_packages.imported.nix_character_encoding_utils import nix_character_encoding_utils
 from sods_packages.imported.nix_character_ps import nix_character_ps
+from sods_packages.imported.nix_charasay import nix_charasay
 from sods_packages.imported.nix_chardet import nix_chardet
+from sods_packages.imported.nix_charge_lnd import nix_charge_lnd
+from sods_packages.imported.nix_charis import nix_charis
+from sods_packages.imported.nix_charles import nix_charles
 from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
 from sods_packages.imported.nix_check import nix_check
 from sods_packages.imported.nix_chromaprint import nix_chromaprint
@@ -3422,6 +3448,7 @@ from sods_packages.imported.nix_filelock import nix_filelock
 from sods_packages.imported.nix_filepattern import nix_filepattern
 from sods_packages.imported.nix_filesystem import nix_filesystem
 from sods_packages.imported.nix_filetype import nix_filetype
+from sods_packages.imported.nix_filtrable import nix_filtrable
 from sods_packages.imported.nix_fire import nix_fire
 from sods_packages.imported.nix_firebird import nix_firebird
 from sods_packages.imported.nix_fish import nix_fish
@@ -3462,6 +3489,7 @@ from sods_packages.imported.nix_freexl import nix_freexl
 from sods_packages.imported.nix_freezegun import nix_freezegun
 from sods_packages.imported.nix_frei0r_plugins import nix_frei0r_plugins
 from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_frontmatter import nix_frontmatter
 from sods_packages.imported.nix_frozenlist import nix_frozenlist
 from sods_packages.imported.nix_fs_io import nix_fs_io
 from sods_packages.imported.nix_fsspec import nix_fsspec
@@ -3486,6 +3514,7 @@ from sods_packages.imported.nix_gdbm import nix_gdbm
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_gen import nix_gen
 from sods_packages.imported.nix_generic_deriving import nix_generic_deriving
+from sods_packages.imported.nix_generic_lens_lite import nix_generic_lens_lite
 from sods_packages.imported.nix_generically import nix_generically
 from sods_packages.imported.nix_generics_sop import nix_generics_sop
 from sods_packages.imported.nix_gengetopt import nix_gengetopt
@@ -4273,6 +4302,7 @@ from sods_packages.imported.nix_lua_arbitrary import nix_lua_arbitrary
 from sods_packages.imported.nix_lua_zlib import nix_lua_zlib
 from sods_packages.imported.nix_luajit import nix_luajit
 from sods_packages.imported.nix_luarocks_bootstrap import nix_luarocks_bootstrap
+from sods_packages.imported.nix_lukko import nix_lukko
 from sods_packages.imported.nix_lv2 import nix_lv2
 from sods_packages.imported.nix_lvm2 import nix_lvm2
 from sods_packages.imported.nix_lwt import nix_lwt
@@ -4895,6 +4925,7 @@ from sods_packages.imported.nix_recv import nix_recv
 from sods_packages.imported.nix_referencing import nix_referencing
 from sods_packages.imported.nix_reflection import nix_reflection
 from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_regex_applicative import nix_regex_applicative
 from sods_packages.imported.nix_regex_base import nix_regex_base
 from sods_packages.imported.nix_regex_posix import nix_regex_posix
 from sods_packages.imported.nix_regex_tdfa import nix_regex_tdfa
@@ -5508,6 +5539,7 @@ from sods_packages.imported.nix_yojson import nix_yojson
 from sods_packages.imported.nix_youseedee import nix_youseedee
 from sods_packages.imported.nix_yuge import nix_yuge
 from sods_packages.imported.nix_zarchive import nix_zarchive
+from sods_packages.imported.nix_zenity import nix_zenity
 from sods_packages.imported.nix_zeromq import nix_zeromq
 from sods_packages.imported.nix_zfp import nix_zfp
 from sods_packages.imported.nix_zig import nix_zig
@@ -7654,6 +7686,7 @@ PACKAGES: Map[str, Package] = Map([
   ('biliup-rs', nix_biliup_rs),
   ('bin2c', nix_bin2c),
   ('binary', nix_binary),
+  ('binary-instances', nix_binary_instances),
   ('binary-orphans', nix_binary_orphans),
   ('binaryen', nix_binaryen),
   ('binaryninja-free', nix_binaryninja_free),
@@ -8184,6 +8217,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cabal-doctest', nix_cabal_doctest),
   ('cabal-gild', nix_cabal_gild),
   ('cabal-install', nix_cabal_install),
+  ('cabal-install-parsers', nix_cabal_install_parsers),
   ('cabal-install-solver', nix_cabal_install_solver),
   ('cabal2nix', nix_cabal2nix),
   ('cabextract', nix_cabextract),
@@ -8686,10 +8720,34 @@ PACKAGES: Map[str, Package] = Map([
   ('cgt-calc', nix_cgt_calc),
   ('cgtcalc', nix_cgtcalc),
   ('cgui', nix_cgui),
+  ('ch341eeprom', nix_ch341eeprom),
+  ('chafa', nix_chafa),
+  ('chain-bench', nix_chain_bench),
+  ('chainctl', nix_chainctl),
+  ('chainsaw', nix_chainsaw),
+  ('chalk', nix_chalk),
+  ('chamber', nix_chamber),
   ('chameleon', nix_chameleon),
+  ('chameleon-cli', nix_chameleon_cli),
+  ('chameleonultragui', nix_chameleonultragui),
+  ('chameleos', nix_chameleos),
+  ('chance', nix_chance),
+  ('changedetection-io', nix_changedetection_io),
+  ('changelog-d', nix_changelog_d),
+  ('changelog-merge', nix_changelog_merge),
+  ('changelogen', nix_changelogen),
+  ('changelogger', nix_changelogger),
+  ('changelogging', nix_changelogging),
+  ('changetower', nix_changetower),
+  ('changie', nix_changie),
+  ('chaos', nix_chaos),
   ('character-encoding-utils', nix_character_encoding_utils),
   ('character-ps', nix_character_ps),
+  ('charasay', nix_charasay),
   ('chardet', nix_chardet),
+  ('charge-lnd', nix_charge_lnd),
+  ('charis', nix_charis),
+  ('charles', nix_charles),
   ('charset-normalizer', nix_charset_normalizer),
   ('check', nix_check),
   ('chromaprint', nix_chromaprint),
@@ -8949,6 +9007,7 @@ PACKAGES: Map[str, Package] = Map([
   ('filepattern', nix_filepattern),
   ('filesystem', nix_filesystem),
   ('filetype', nix_filetype),
+  ('filtrable', nix_filtrable),
   ('fire', nix_fire),
   ('firebird', nix_firebird),
   ('fish', nix_fish),
@@ -8989,6 +9048,7 @@ PACKAGES: Map[str, Package] = Map([
   ('freezegun', nix_freezegun),
   ('frei0r-plugins', nix_frei0r_plugins),
   ('fribidi', nix_fribidi),
+  ('frontmatter', nix_frontmatter),
   ('frozenlist', nix_frozenlist),
   ('fs-io', nix_fs_io),
   ('fsspec', nix_fsspec),
@@ -9013,6 +9073,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gdk-pixbuf', nix_gdk_pixbuf),
   ('gen', nix_gen),
   ('generic-deriving', nix_generic_deriving),
+  ('generic-lens-lite', nix_generic_lens_lite),
   ('generically', nix_generically),
   ('generics-sop', nix_generics_sop),
   ('gengetopt', nix_gengetopt),
@@ -9800,6 +9861,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lua-zlib', nix_lua_zlib),
   ('luajit', nix_luajit),
   ('luarocks_bootstrap', nix_luarocks_bootstrap),
+  ('lukko', nix_lukko),
   ('lv2', nix_lv2),
   ('lvm2', nix_lvm2),
   ('lwt', nix_lwt),
@@ -10422,6 +10484,7 @@ PACKAGES: Map[str, Package] = Map([
   ('referencing', nix_referencing),
   ('reflection', nix_reflection),
   ('regex', nix_regex),
+  ('regex-applicative', nix_regex_applicative),
   ('regex-base', nix_regex_base),
   ('regex-posix', nix_regex_posix),
   ('regex-tdfa', nix_regex_tdfa),
@@ -11035,6 +11098,7 @@ PACKAGES: Map[str, Package] = Map([
   ('youseedee', nix_youseedee),
   ('yuge', nix_yuge),
   ('zarchive', nix_zarchive),
+  ('zenity', nix_zenity),
   ('zeromq', nix_zeromq),
   ('zfp', nix_zfp),
   ('zig', nix_zig),
