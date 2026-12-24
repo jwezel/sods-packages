@@ -26419,6 +26419,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cockpit_zfs"
   },
+  "cockroachdb": {
+    "attr": "cockroachdb",
+    "module": "nix_cockroachdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cockroachdb"
+  },
   "cocogitto": {
     "attr": "cocogitto",
     "module": "nix_cocogitto",

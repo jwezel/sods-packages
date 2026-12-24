@@ -4343,6 +4343,7 @@ from sods_packages.imported.nix_cockpit_files import nix_cockpit_files
 from sods_packages.imported.nix_cockpit_machines import nix_cockpit_machines
 from sods_packages.imported.nix_cockpit_podman import nix_cockpit_podman
 from sods_packages.imported.nix_cockpit_zfs import nix_cockpit_zfs
+from sods_packages.imported.nix_cockroachdb import nix_cockroachdb
 from sods_packages.imported.nix_cocogitto import nix_cocogitto
 from sods_packages.imported.nix_cocom import nix_cocom
 from sods_packages.imported.nix_coconut import nix_coconut
@@ -13547,6 +13548,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cockpit-machines', nix_cockpit_machines),
   ('cockpit-podman', nix_cockpit_podman),
   ('cockpit-zfs', nix_cockpit_zfs),
+  ('cockroachdb', nix_cockroachdb),
   ('cocogitto', nix_cocogitto),
   ('cocom', nix_cocom),
   ('coconut', nix_coconut),
