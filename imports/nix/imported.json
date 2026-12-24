@@ -884,6 +884,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_CLProver"
   },
+  "COSTA": {
+    "attr": "costa",
+    "module": "nix_COSTA",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_COSTA"
+  },
   "CPAN-Meta-Check": {
     "attr": "dependency:/nix/store/qi4y5bfgzd1fq39m6gjjwj7plwivgx2r-perl5.42.3-CPAN-Meta-Check-0.018.drv",
     "module": "nix_CPAN_Meta_Check",
@@ -16472,6 +16478,9 @@
     "variable": "nix_bogofilter_sqlite"
   },
   "boinc": {
+    "aliases": [
+      "boinc-headless"
+    ],
     "attr": "boinc",
     "module": "nix_boinc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -26855,6 +26864,132 @@
     "module": "nix_cosmic_player",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cosmic_player"
+  },
+  "cosmic-protocols": {
+    "attr": "cosmic-protocols",
+    "module": "nix_cosmic_protocols",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_protocols"
+  },
+  "cosmic-randr": {
+    "attr": "cosmic-randr",
+    "module": "nix_cosmic_randr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_randr"
+  },
+  "cosmic-reader": {
+    "attr": "cosmic-reader",
+    "module": "nix_cosmic_reader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_reader"
+  },
+  "cosmic-screenshot": {
+    "attr": "cosmic-screenshot",
+    "module": "nix_cosmic_screenshot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_screenshot"
+  },
+  "cosmic-session": {
+    "attr": "cosmic-session",
+    "module": "nix_cosmic_session",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_session"
+  },
+  "cosmic-settings": {
+    "attr": "cosmic-settings",
+    "module": "nix_cosmic_settings",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_settings"
+  },
+  "cosmic-settings-daemon": {
+    "attr": "cosmic-settings-daemon",
+    "module": "nix_cosmic_settings_daemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_settings_daemon"
+  },
+  "cosmic-sound-theme": {
+    "attr": "cosmic-sound-theme",
+    "module": "nix_cosmic_sound_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_sound_theme"
+  },
+  "cosmic-store": {
+    "attr": "cosmic-store",
+    "module": "nix_cosmic_store",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_store"
+  },
+  "cosmic-term": {
+    "attr": "cosmic-term",
+    "module": "nix_cosmic_term",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_term"
+  },
+  "cosmic-theme-bundles": {
+    "attr": "cosmic-theme-bundles",
+    "module": "nix_cosmic_theme_bundles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_theme_bundles"
+  },
+  "cosmic-viewer": {
+    "attr": "cosmic-viewer",
+    "module": "nix_cosmic_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_viewer"
+  },
+  "cosmic-wallpapers": {
+    "attr": "cosmic-wallpapers",
+    "module": "nix_cosmic_wallpapers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_wallpapers"
+  },
+  "cosmic-workspaces-epoch": {
+    "attr": "cosmic-workspaces-epoch",
+    "module": "nix_cosmic_workspaces_epoch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_workspaces_epoch"
+  },
+  "cosmopolitan": {
+    "attr": "cosmopolitan",
+    "module": "nix_cosmopolitan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmopolitan"
+  },
+  "cot": {
+    "attr": "cot",
+    "module": "nix_cot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cot"
+  },
+  "cotp": {
+    "attr": "cotp",
+    "module": "nix_cotp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cotp"
+  },
+  "coturn": {
+    "attr": "coturn",
+    "module": "nix_coturn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coturn"
+  },
+  "couchbase-shell": {
+    "attr": "couchbase-shell",
+    "module": "nix_couchbase_shell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_couchbase_shell"
+  },
+  "couchdb": {
+    "attr": "couchdb3",
+    "module": "nix_couchdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_couchdb"
+  },
+  "couchdb-dump": {
+    "attr": "couchdb-dump",
+    "module": "nix_couchdb_dump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_couchdb_dump"
   },
   "coverage": {
     "attr": "dependency:/nix/store/zr6n6xhdr95km5vrff12r27k387li7ip-python3.14-coverage-7.18.0.drv",
@@ -39809,6 +39944,12 @@
     "module": "nix_sbcl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sbcl"
+  },
+  "scalapack": {
+    "attr": "dependency:/nix/store/ji6q1hzj2hcsdhm89gazasrxjnva3bz1-scalapack-2.2.3.drv",
+    "module": "nix_scalapack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scalapack"
   },
   "scales": {
     "attr": "dependency:/nix/store/zmhjkvklvrx46793cd21vfvh3xfcpwsx-python3.14-scales-1.0.9.drv",

@@ -151,6 +151,7 @@ from sods_packages.imported.nix_Business_ISSN import nix_Business_ISSN
 from sods_packages.imported.nix_CEmu import nix_CEmu
 from sods_packages.imported.nix_CLPS2C_Compiler import nix_CLPS2C_Compiler
 from sods_packages.imported.nix_CLProver import nix_CLProver
+from sods_packages.imported.nix_COSTA import nix_COSTA
 from sods_packages.imported.nix_CPAN_Meta_Check import nix_CPAN_Meta_Check
 from sods_packages.imported.nix_CUnit import nix_CUnit
 from sods_packages.imported.nix_Cabal import nix_Cabal
@@ -4406,6 +4407,27 @@ from sods_packages.imported.nix_cosmic_osd import nix_cosmic_osd
 from sods_packages.imported.nix_cosmic_osk import nix_cosmic_osk
 from sods_packages.imported.nix_cosmic_panel import nix_cosmic_panel
 from sods_packages.imported.nix_cosmic_player import nix_cosmic_player
+from sods_packages.imported.nix_cosmic_protocols import nix_cosmic_protocols
+from sods_packages.imported.nix_cosmic_randr import nix_cosmic_randr
+from sods_packages.imported.nix_cosmic_reader import nix_cosmic_reader
+from sods_packages.imported.nix_cosmic_screenshot import nix_cosmic_screenshot
+from sods_packages.imported.nix_cosmic_session import nix_cosmic_session
+from sods_packages.imported.nix_cosmic_settings import nix_cosmic_settings
+from sods_packages.imported.nix_cosmic_settings_daemon import nix_cosmic_settings_daemon
+from sods_packages.imported.nix_cosmic_sound_theme import nix_cosmic_sound_theme
+from sods_packages.imported.nix_cosmic_store import nix_cosmic_store
+from sods_packages.imported.nix_cosmic_term import nix_cosmic_term
+from sods_packages.imported.nix_cosmic_theme_bundles import nix_cosmic_theme_bundles
+from sods_packages.imported.nix_cosmic_viewer import nix_cosmic_viewer
+from sods_packages.imported.nix_cosmic_wallpapers import nix_cosmic_wallpapers
+from sods_packages.imported.nix_cosmic_workspaces_epoch import nix_cosmic_workspaces_epoch
+from sods_packages.imported.nix_cosmopolitan import nix_cosmopolitan
+from sods_packages.imported.nix_cot import nix_cot
+from sods_packages.imported.nix_cotp import nix_cotp
+from sods_packages.imported.nix_coturn import nix_coturn
+from sods_packages.imported.nix_couchbase_shell import nix_couchbase_shell
+from sods_packages.imported.nix_couchdb import nix_couchdb
+from sods_packages.imported.nix_couchdb_dump import nix_couchdb_dump
 from sods_packages.imported.nix_coverage import nix_coverage
 from sods_packages.imported.nix_coverlet_collector import nix_coverlet_collector
 from sods_packages.imported.nix_cpio import nix_cpio
@@ -6564,6 +6586,7 @@ from sods_packages.imported.nix_sane_backends import nix_sane_backends
 from sods_packages.imported.nix_sassc import nix_sassc
 from sods_packages.imported.nix_sbc import nix_sbc
 from sods_packages.imported.nix_sbcl import nix_sbcl
+from sods_packages.imported.nix_scalapack import nix_scalapack
 from sods_packages.imported.nix_scales import nix_scales
 from sods_packages.imported.nix_scdoc import nix_scdoc
 from sods_packages.imported.nix_schema import nix_schema
@@ -7355,6 +7378,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CEmu', nix_CEmu),
   ('CLPS2C-Compiler', nix_CLPS2C_Compiler),
   ('CLProver++', nix_CLProver),
+  ('COSTA', nix_COSTA),
   ('CPAN-Meta-Check', nix_CPAN_Meta_Check),
   ('CUnit', nix_CUnit),
   ('Cabal', nix_Cabal),
@@ -11610,6 +11634,27 @@ PACKAGES: Map[str, Package] = Map([
   ('cosmic-osk', nix_cosmic_osk),
   ('cosmic-panel', nix_cosmic_panel),
   ('cosmic-player', nix_cosmic_player),
+  ('cosmic-protocols', nix_cosmic_protocols),
+  ('cosmic-randr', nix_cosmic_randr),
+  ('cosmic-reader', nix_cosmic_reader),
+  ('cosmic-screenshot', nix_cosmic_screenshot),
+  ('cosmic-session', nix_cosmic_session),
+  ('cosmic-settings', nix_cosmic_settings),
+  ('cosmic-settings-daemon', nix_cosmic_settings_daemon),
+  ('cosmic-sound-theme', nix_cosmic_sound_theme),
+  ('cosmic-store', nix_cosmic_store),
+  ('cosmic-term', nix_cosmic_term),
+  ('cosmic-theme-bundles', nix_cosmic_theme_bundles),
+  ('cosmic-viewer', nix_cosmic_viewer),
+  ('cosmic-wallpapers', nix_cosmic_wallpapers),
+  ('cosmic-workspaces-epoch', nix_cosmic_workspaces_epoch),
+  ('cosmopolitan', nix_cosmopolitan),
+  ('cot', nix_cot),
+  ('cotp', nix_cotp),
+  ('coturn', nix_coturn),
+  ('couchbase-shell', nix_couchbase_shell),
+  ('couchdb', nix_couchdb),
+  ('couchdb-dump', nix_couchdb_dump),
   ('coverage', nix_coverage),
   ('coverlet.collector', nix_coverlet_collector),
   ('cpio', nix_cpio),
@@ -13768,6 +13813,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sassc', nix_sassc),
   ('sbc', nix_sbc),
   ('sbcl', nix_sbcl),
+  ('scalapack', nix_scalapack),
   ('scales', nix_scales),
   ('scdoc', nix_scdoc),
   ('schema', nix_schema),
