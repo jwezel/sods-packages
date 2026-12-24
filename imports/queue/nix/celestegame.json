@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "celestegame",
   "error": "celeste: missing source metadata",
+  "last_triage_error": "celestegame is a buildFHSEnv wrapper around celeste-unwrapped 1.4.0.0 (pkgs/by-name/ce/celestegame/celeste.nix). Its source is fetchItchIo (itch.io upload 12748042 of https://maddymakesgamesinc.itch.io/celeste), a gated download that requires NIX_ITCHIO_API_KEY for a purchased game and exposes no public URL; no directly fetchable upstream URL exists, and the wrapper is an FHS/binary wrapper with no source of its own.",
   "metadata": {
     "attr": "celeste",
     "availableOnHost": true,
@@ -49,5 +51,5 @@
     "version": "1.4.0.0"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
