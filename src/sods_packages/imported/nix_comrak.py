@@ -4,25 +4,20 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_python3 import nix_python3
 
 nix_comrak = package(
   name='comrak',
-  version='0.0.16',
+  version='1.3.0',
   source=origin(
     name='source',
-    sha256='1h096wawmwn9w6cak87jhpp52dsrng0jxgxa6flfjgvk9ny1jrsv',
-    url='https://github.com/lmmx/comrak/archive/refs/tags/py-0.0.16.tar.gz',
+    sha256='0xj6vikxw51iwjnz9h2zgghc7iq7h0gyn2qw1hadll407ii4fffy',
+    url='https://github.com/kivikakk/comrak/archive/v1.3.0.tar.gz',
     recursive=True,
     directory=True,
   ),
   build_system=cargo_build_system,
-  outputs=('out', 'dist'),
-  inputs=(
-    nix_python3,
-  ),
   impure_host_toolchain=True,
-  synopsis='Python bindings for the Comrak Rust library, a fast CommonMark/GFM parser',
-  home_page='https://github.com/lmmx/comrak',
-  license='MIT',
+  synopsis='CommonMark-compatible GitHub Flavored Markdown parser and formatter',
+  home_page='https://github.com/kivikakk/comrak',
+  license='BSD-2-Clause',
 )
