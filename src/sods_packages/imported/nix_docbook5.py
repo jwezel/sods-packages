@@ -15,6 +15,7 @@ nix_docbook5 = package(
     url='https://www.docbook.org/xml/5.0.1/docbook-5.0.1.zip',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_unzip,
   ),

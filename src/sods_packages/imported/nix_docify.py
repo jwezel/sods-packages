@@ -4,10 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import setuptools_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_tqdm import nix_tqdm
-from sods_packages.imported.nix_libcst import nix_libcst
-from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_hatchling import nix_hatchling
 
 nix_docify = package(
   name='docify',
@@ -21,12 +17,6 @@ nix_docify = package(
   ),
   build_system=setuptools_build_system,
   outputs=('out', 'dist'),
-  inputs=(
-    nix_tqdm,
-    nix_libcst,
-    nix_python3,
-    nix_hatchling,
-  ),
   impure_host_toolchain=True,
   synopsis='Script to add docstrings to Python type stubs using reflection',
   home_page='https://github.com/atoerien/docify',
