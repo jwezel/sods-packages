@@ -3234,6 +3234,31 @@ from sods_packages.imported.nix_cherry import nix_cherry
 from sods_packages.imported.nix_cherry_studio import nix_cherry_studio
 from sods_packages.imported.nix_cherrybomb import nix_cherrybomb
 from sods_packages.imported.nix_cherrytree import nix_cherrytree
+from sods_packages.imported.nix_chess_clock import nix_chess_clock
+from sods_packages.imported.nix_chess_tui import nix_chess_tui
+from sods_packages.imported.nix_chessdb import nix_chessdb
+from sods_packages.imported.nix_chessh import nix_chessh
+from sods_packages.imported.nix_chessx import nix_chessx
+from sods_packages.imported.nix_chewing_editor import nix_chewing_editor
+from sods_packages.imported.nix_chez_matchable import nix_chez_matchable
+from sods_packages.imported.nix_chez_mit import nix_chez_mit
+from sods_packages.imported.nix_chez_scheme import nix_chez_scheme
+from sods_packages.imported.nix_chez_scheme_racket import nix_chez_scheme_racket
+from sods_packages.imported.nix_chez_scmutils import nix_chez_scmutils
+from sods_packages.imported.nix_chez_srfi import nix_chez_srfi
+from sods_packages.imported.nix_chezmoi import nix_chezmoi
+from sods_packages.imported.nix_chglog import nix_chglog
+from sods_packages.imported.nix_chhoto_url import nix_chhoto_url
+from sods_packages.imported.nix_chiaki import nix_chiaki
+from sods_packages.imported.nix_chiaki_ng import nix_chiaki_ng
+from sods_packages.imported.nix_chibi_scheme import nix_chibi_scheme
+from sods_packages.imported.nix_chicago95 import nix_chicago95
+from sods_packages.imported.nix_chicken import nix_chicken
+from sods_packages.imported.nix_chipass import nix_chipass
+from sods_packages.imported.nix_chipmunk import nix_chipmunk
+from sods_packages.imported.nix_chipsec import nix_chipsec
+from sods_packages.imported.nix_chiptrack import nix_chiptrack
+from sods_packages.imported.nix_chiri import nix_chiri
 from sods_packages.imported.nix_chromaprint import nix_chromaprint
 from sods_packages.imported.nix_cifs_utils import nix_cifs_utils
 from sods_packages.imported.nix_citeproc import nix_citeproc
@@ -4008,6 +4033,7 @@ from sods_packages.imported.nix_libcddb import nix_libcddb
 from sods_packages.imported.nix_libcdio import nix_libcdio
 from sods_packages.imported.nix_libcdio_paranoia import nix_libcdio_paranoia
 from sods_packages.imported.nix_libcdr import nix_libcdr
+from sods_packages.imported.nix_libchewing import nix_libchewing
 from sods_packages.imported.nix_libcmatrix import nix_libcmatrix
 from sods_packages.imported.nix_libconfig import nix_libconfig
 from sods_packages.imported.nix_libconfuse import nix_libconfuse
@@ -4490,6 +4516,8 @@ from sods_packages.imported.nix_namespace_clean import nix_namespace_clean
 from sods_packages.imported.nix_nanoarrow import nix_nanoarrow
 from sods_packages.imported.nix_nanobind import nix_nanobind
 from sods_packages.imported.nix_nanoemoji import nix_nanoemoji
+from sods_packages.imported.nix_nanopb import nix_nanopb
+from sods_packages.imported.nix_nanopb_runtime import nix_nanopb_runtime
 from sods_packages.imported.nix_nanospec import nix_nanospec
 from sods_packages.imported.nix_nasm import nix_nasm
 from sods_packages.imported.nix_nbclient import nix_nbclient
@@ -5611,6 +5639,7 @@ from sods_packages.imported.nix_zpaq import nix_zpaq
 from sods_packages.imported.nix_zsh import nix_zsh
 from sods_packages.imported.nix_zstandard import nix_zstandard
 from sods_packages.imported.nix_zvbi import nix_zvbi
+from sods_packages.imported.nix_zxcvbn_c import nix_zxcvbn_c
 from sods_packages.imported.nix_zxing_cpp import nix_zxing_cpp
 from sods_packages.imported.nix_zycore import nix_zycore
 from sods_packages.imported.nix_zydis import nix_zydis
@@ -8846,6 +8875,31 @@ PACKAGES: Map[str, Package] = Map([
   ('cherry-studio', nix_cherry_studio),
   ('cherrybomb', nix_cherrybomb),
   ('cherrytree', nix_cherrytree),
+  ('chess-clock', nix_chess_clock),
+  ('chess-tui', nix_chess_tui),
+  ('chessdb', nix_chessdb),
+  ('chessh', nix_chessh),
+  ('chessx', nix_chessx),
+  ('chewing-editor', nix_chewing_editor),
+  ('chez-matchable', nix_chez_matchable),
+  ('chez-mit', nix_chez_mit),
+  ('chez-scheme', nix_chez_scheme),
+  ('chez-scheme-racket', nix_chez_scheme_racket),
+  ('chez-scmutils', nix_chez_scmutils),
+  ('chez-srfi', nix_chez_srfi),
+  ('chezmoi', nix_chezmoi),
+  ('chglog', nix_chglog),
+  ('chhoto-url', nix_chhoto_url),
+  ('chiaki', nix_chiaki),
+  ('chiaki-ng', nix_chiaki_ng),
+  ('chibi-scheme', nix_chibi_scheme),
+  ('chicago95', nix_chicago95),
+  ('chicken', nix_chicken),
+  ('chipass', nix_chipass),
+  ('chipmunk', nix_chipmunk),
+  ('chipsec', nix_chipsec),
+  ('chiptrack', nix_chiptrack),
+  ('chiri', nix_chiri),
   ('chromaprint', nix_chromaprint),
   ('cifs-utils', nix_cifs_utils),
   ('citeproc', nix_citeproc),
@@ -9620,6 +9674,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcdio', nix_libcdio),
   ('libcdio-paranoia', nix_libcdio_paranoia),
   ('libcdr', nix_libcdr),
+  ('libchewing', nix_libchewing),
   ('libcmatrix', nix_libcmatrix),
   ('libconfig', nix_libconfig),
   ('libconfuse', nix_libconfuse),
@@ -10102,6 +10157,8 @@ PACKAGES: Map[str, Package] = Map([
   ('nanoarrow', nix_nanoarrow),
   ('nanobind', nix_nanobind),
   ('nanoemoji', nix_nanoemoji),
+  ('nanopb', nix_nanopb),
+  ('nanopb-runtime', nix_nanopb_runtime),
   ('nanospec', nix_nanospec),
   ('nasm', nix_nasm),
   ('nbclient', nix_nbclient),
@@ -11223,6 +11280,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zsh', nix_zsh),
   ('zstandard', nix_zstandard),
   ('zvbi', nix_zvbi),
+  ('zxcvbn-c', nix_zxcvbn_c),
   ('zxing-cpp', nix_zxing_cpp),
   ('zycore', nix_zycore),
   ('zydis', nix_zydis),

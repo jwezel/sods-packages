@@ -19695,6 +19695,156 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cherrytree"
   },
+  "chess-clock": {
+    "attr": "chess-clock",
+    "module": "nix_chess_clock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chess_clock"
+  },
+  "chess-tui": {
+    "attr": "chess-tui",
+    "module": "nix_chess_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chess_tui"
+  },
+  "chessdb": {
+    "attr": "chessdb",
+    "module": "nix_chessdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chessdb"
+  },
+  "chessh": {
+    "attr": "chessh",
+    "module": "nix_chessh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chessh"
+  },
+  "chessx": {
+    "attr": "chessx",
+    "module": "nix_chessx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chessx"
+  },
+  "chewing-editor": {
+    "attr": "chewing-editor",
+    "module": "nix_chewing_editor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chewing_editor"
+  },
+  "chez-matchable": {
+    "attr": "chez-matchable",
+    "module": "nix_chez_matchable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chez_matchable"
+  },
+  "chez-mit": {
+    "attr": "chez-mit",
+    "module": "nix_chez_mit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chez_mit"
+  },
+  "chez-scheme": {
+    "attr": "chez",
+    "module": "nix_chez_scheme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chez_scheme"
+  },
+  "chez-scheme-racket": {
+    "attr": "chez-racket",
+    "module": "nix_chez_scheme_racket",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chez_scheme_racket"
+  },
+  "chez-scmutils": {
+    "attr": "chez-scmutils",
+    "module": "nix_chez_scmutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chez_scmutils"
+  },
+  "chez-srfi": {
+    "attr": "chez-srfi",
+    "module": "nix_chez_srfi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chez_srfi"
+  },
+  "chezmoi": {
+    "attr": "chezmoi",
+    "module": "nix_chezmoi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chezmoi"
+  },
+  "chglog": {
+    "attr": "chglog",
+    "module": "nix_chglog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chglog"
+  },
+  "chhoto-url": {
+    "attr": "chhoto-url",
+    "module": "nix_chhoto_url",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chhoto_url"
+  },
+  "chiaki": {
+    "attr": "chiaki",
+    "module": "nix_chiaki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chiaki"
+  },
+  "chiaki-ng": {
+    "attr": "chiaki-ng",
+    "module": "nix_chiaki_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chiaki_ng"
+  },
+  "chibi-scheme": {
+    "attr": "chibi",
+    "module": "nix_chibi_scheme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chibi_scheme"
+  },
+  "chicago95": {
+    "attr": "chicago95",
+    "module": "nix_chicago95",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chicago95"
+  },
+  "chicken": {
+    "attr": "chicken",
+    "module": "nix_chicken",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chicken"
+  },
+  "chipass": {
+    "attr": "chipass",
+    "module": "nix_chipass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chipass"
+  },
+  "chipmunk": {
+    "attr": "chipmunk",
+    "module": "nix_chipmunk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chipmunk"
+  },
+  "chipsec": {
+    "attr": "chipsec",
+    "module": "nix_chipsec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chipsec"
+  },
+  "chiptrack": {
+    "attr": "chiptrack",
+    "module": "nix_chiptrack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chiptrack"
+  },
+  "chiri": {
+    "attr": "chiri",
+    "module": "nix_chiri",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chiri"
+  },
   "chromaprint": {
     "attr": "dependency:/nix/store/jd7wwvp2qb1dlx8daw8ssqf1pnif5nqb-chromaprint-1.6.1.drv",
     "module": "nix_chromaprint",
@@ -24339,6 +24489,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcdr"
   },
+  "libchewing": {
+    "attr": "dependency:/nix/store/xsqmkzi28v959k8092jc5dkk123ajp61-libchewing-0.13.1.drv",
+    "module": "nix_libchewing",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libchewing"
+  },
   "libcmatrix": {
     "attr": "dependency:/nix/store/wira5airraa57rzb14mk0z5hi9gpfiw9-libcmatrix-0.0.4.drv",
     "module": "nix_libcmatrix",
@@ -27230,6 +27386,18 @@
     "module": "nix_nanoemoji",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nanoemoji"
+  },
+  "nanopb": {
+    "attr": "dependency:/nix/store/dyxi9m0gf7dblp7jyy8yflm4zbka2qq1-nanopb-0.4.9.1.drv",
+    "module": "nix_nanopb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nanopb"
+  },
+  "nanopb-runtime": {
+    "attr": "dependency:/nix/store/8l9l2c23l2dnxd556jv83217pvrk6z0n-nanopb-runtime-0.4.9.1.drv",
+    "module": "nix_nanopb_runtime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nanopb_runtime"
   },
   "nanospec": {
     "attr": "dependency:/nix/store/skrc2cygsyqi9qr46xixch06jff42n8q-nanospec-0.2.2.drv",
@@ -33962,6 +34130,12 @@
     "module": "nix_zvbi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zvbi"
+  },
+  "zxcvbn-c": {
+    "attr": "dependency:/nix/store/v53ir4kxphnhqy475ahac1gjmfigv4yf-zxcvbn-c-2.7.drv",
+    "module": "nix_zxcvbn_c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zxcvbn_c"
   },
   "zxing-cpp": {
     "attr": "dependency:/nix/store/1m0frygkyrc8q083k0py0d5snrgiyc1n-zxing-cpp-3.1.1.drv",
