@@ -3832,6 +3832,7 @@ from sods_packages.imported.nix_censor import nix_censor
 from sods_packages.imported.nix_cent import nix_cent
 from sods_packages.imported.nix_centerpiece import nix_centerpiece
 from sods_packages.imported.nix_centrifugo import nix_centrifugo
+from sods_packages.imported.nix_ceph_csi import nix_ceph_csi
 from sods_packages.imported.nix_ceptre import nix_ceptre
 from sods_packages.imported.nix_cerbero import nix_cerbero
 from sods_packages.imported.nix_cerberus import nix_cerberus
@@ -6370,7 +6371,20 @@ from sods_packages.imported.nix_elf2nucleus import nix_elf2nucleus
 from sods_packages.imported.nix_elf2uf2_rs import nix_elf2uf2_rs
 from sods_packages.imported.nix_elfcat import nix_elfcat
 from sods_packages.imported.nix_elfdeps import nix_elfdeps
+from sods_packages.imported.nix_elfinfo import nix_elfinfo
+from sods_packages.imported.nix_elfio import nix_elfio
+from sods_packages.imported.nix_elfkickers import nix_elfkickers
+from sods_packages.imported.nix_elftool import nix_elftool
 from sods_packages.imported.nix_elfutils import nix_elfutils
+from sods_packages.imported.nix_elfx86exts import nix_elfx86exts
+from sods_packages.imported.nix_eli import nix_eli
+from sods_packages.imported.nix_elinks import nix_elinks
+from sods_packages.imported.nix_eliot_tree import nix_eliot_tree
+from sods_packages.imported.nix_elixir import nix_elixir
+from sods_packages.imported.nix_elixir_ls import nix_elixir_ls
+from sods_packages.imported.nix_eliza import nix_eliza
+from sods_packages.imported.nix_elk import nix_elk
+from sods_packages.imported.nix_elkhound import nix_elkhound
 from sods_packages.imported.nix_ell import nix_ell
 from sods_packages.imported.nix_emacs import nix_emacs
 from sods_packages.imported.nix_emacs_nox import nix_emacs_nox
@@ -7221,6 +7235,7 @@ from sods_packages.imported.nix_libconfig import nix_libconfig
 from sods_packages.imported.nix_libconfuse import nix_libconfuse
 from sods_packages.imported.nix_libcpr import nix_libcpr
 from sods_packages.imported.nix_libcpuid import nix_libcpuid
+from sods_packages.imported.nix_libcss import nix_libcss
 from sods_packages.imported.nix_libcst import nix_libcst
 from sods_packages.imported.nix_libcue import nix_libcue
 from sods_packages.imported.nix_libcupsfilters import nix_libcupsfilters
@@ -7244,6 +7259,7 @@ from sods_packages.imported.nix_libdiscid import nix_libdiscid
 from sods_packages.imported.nix_libdisplay_info import nix_libdisplay_info
 from sods_packages.imported.nix_libdmtx import nix_libdmtx
 from sods_packages.imported.nix_libdnf import nix_libdnf
+from sods_packages.imported.nix_libdom import nix_libdom
 from sods_packages.imported.nix_libdovi import nix_libdovi
 from sods_packages.imported.nix_libdrm import nix_libdrm
 from sods_packages.imported.nix_libdv import nix_libdv
@@ -7309,6 +7325,7 @@ from sods_packages.imported.nix_libgxps import nix_libgxps
 from sods_packages.imported.nix_libhandy import nix_libhandy
 from sods_packages.imported.nix_libharu import nix_libharu
 from sods_packages.imported.nix_libheif import nix_libheif
+from sods_packages.imported.nix_libhubbub import nix_libhubbub
 from sods_packages.imported.nix_libhwy import nix_libhwy
 from sods_packages.imported.nix_libiberty import nix_libiberty
 from sods_packages.imported.nix_libical import nix_libical
@@ -7415,6 +7432,7 @@ from sods_packages.imported.nix_libotf import nix_libotf
 from sods_packages.imported.nix_libotr import nix_libotr
 from sods_packages.imported.nix_libpanel import nix_libpanel
 from sods_packages.imported.nix_libpaper import nix_libpaper
+from sods_packages.imported.nix_libparserutils import nix_libparserutils
 from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
 from sods_packages.imported.nix_libpeas import nix_libpeas
@@ -7555,6 +7573,7 @@ from sods_packages.imported.nix_libvori import nix_libvori
 from sods_packages.imported.nix_libvpl import nix_libvpl
 from sods_packages.imported.nix_libvpx import nix_libvpx
 from sods_packages.imported.nix_libwacom import nix_libwacom
+from sods_packages.imported.nix_libwapcaplet import nix_libwapcaplet
 from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libwebsockets import nix_libwebsockets
 from sods_packages.imported.nix_libwignernj import nix_libwignernj
@@ -7937,6 +7956,7 @@ from sods_packages.imported.nix_netcdf import nix_netcdf
 from sods_packages.imported.nix_netifaces import nix_netifaces
 from sods_packages.imported.nix_netpbm import nix_netpbm
 from sods_packages.imported.nix_netperf import nix_netperf
+from sods_packages.imported.nix_netsurf_buildsystem import nix_netsurf_buildsystem
 from sods_packages.imported.nix_nettle import nix_nettle
 from sods_packages.imported.nix_network import nix_network
 from sods_packages.imported.nix_network_bsd import nix_network_bsd
@@ -13445,6 +13465,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cent', nix_cent),
   ('centerpiece', nix_centerpiece),
   ('centrifugo', nix_centrifugo),
+  ('ceph-csi', nix_ceph_csi),
   ('ceptre', nix_ceptre),
   ('cerbero', nix_cerbero),
   ('cerberus', nix_cerberus),
@@ -15983,7 +16004,20 @@ PACKAGES: Map[str, Package] = Map([
   ('elf2uf2-rs', nix_elf2uf2_rs),
   ('elfcat', nix_elfcat),
   ('elfdeps', nix_elfdeps),
+  ('elfinfo', nix_elfinfo),
+  ('elfio', nix_elfio),
+  ('elfkickers', nix_elfkickers),
+  ('elftool', nix_elftool),
   ('elfutils', nix_elfutils),
+  ('elfx86exts', nix_elfx86exts),
+  ('eli', nix_eli),
+  ('elinks', nix_elinks),
+  ('eliot-tree', nix_eliot_tree),
+  ('elixir', nix_elixir),
+  ('elixir-ls', nix_elixir_ls),
+  ('eliza', nix_eliza),
+  ('elk', nix_elk),
+  ('elkhound', nix_elkhound),
   ('ell', nix_ell),
   ('emacs', nix_emacs),
   ('emacs-nox', nix_emacs_nox),
@@ -16834,6 +16868,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libconfuse', nix_libconfuse),
   ('libcpr', nix_libcpr),
   ('libcpuid', nix_libcpuid),
+  ('libcss', nix_libcss),
   ('libcst', nix_libcst),
   ('libcue', nix_libcue),
   ('libcupsfilters', nix_libcupsfilters),
@@ -16857,6 +16892,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdisplay-info', nix_libdisplay_info),
   ('libdmtx', nix_libdmtx),
   ('libdnf', nix_libdnf),
+  ('libdom', nix_libdom),
   ('libdovi', nix_libdovi),
   ('libdrm', nix_libdrm),
   ('libdv', nix_libdv),
@@ -16922,6 +16958,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libhandy', nix_libhandy),
   ('libharu', nix_libharu),
   ('libheif', nix_libheif),
+  ('libhubbub', nix_libhubbub),
   ('libhwy', nix_libhwy),
   ('libiberty', nix_libiberty),
   ('libical', nix_libical),
@@ -17028,6 +17065,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libotr', nix_libotr),
   ('libpanel', nix_libpanel),
   ('libpaper', nix_libpaper),
+  ('libparserutils', nix_libparserutils),
   ('libpcap', nix_libpcap),
   ('libpciaccess', nix_libpciaccess),
   ('libpeas', nix_libpeas),
@@ -17168,6 +17206,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libvpl', nix_libvpl),
   ('libvpx', nix_libvpx),
   ('libwacom', nix_libwacom),
+  ('libwapcaplet', nix_libwapcaplet),
   ('libwebp', nix_libwebp),
   ('libwebsockets', nix_libwebsockets),
   ('libwignernj', nix_libwignernj),
@@ -17550,6 +17589,7 @@ PACKAGES: Map[str, Package] = Map([
   ('netifaces', nix_netifaces),
   ('netpbm', nix_netpbm),
   ('netperf', nix_netperf),
+  ('netsurf-buildsystem', nix_netsurf_buildsystem),
   ('nettle', nix_nettle),
   ('network', nix_network),
   ('network-bsd', nix_network_bsd),

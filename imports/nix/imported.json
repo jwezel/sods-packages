@@ -23309,6 +23309,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_centrifugo"
   },
+  "ceph-csi": {
+    "attr": "ceph-csi",
+    "module": "nix_ceph_csi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ceph_csi"
+  },
   "ceptre": {
     "attr": "ceptre",
     "module": "nix_ceptre",
@@ -38893,14 +38899,96 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_elfdeps"
   },
+  "elfinfo": {
+    "attr": "elfinfo",
+    "module": "nix_elfinfo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elfinfo"
+  },
+  "elfio": {
+    "attr": "elfio",
+    "module": "nix_elfio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elfio"
+  },
+  "elfkickers": {
+    "attr": "elfkickers",
+    "module": "nix_elfkickers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elfkickers"
+  },
+  "elftool": {
+    "attr": "elftool",
+    "module": "nix_elftool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elftool"
+  },
   "elfutils": {
-    "attr": "dependency:/nix/store/p33cjf97pyv6xg0b91jb2vf0qgpl3q55-elfutils-0.195.drv",
+    "attr": "elfutils",
     "module": "nix_elfutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_elfutils"
   },
+  "elfx86exts": {
+    "attr": "elfx86exts",
+    "module": "nix_elfx86exts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elfx86exts"
+  },
+  "eli": {
+    "attr": "eli",
+    "module": "nix_eli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eli"
+  },
+  "elinks": {
+    "attr": "elinks",
+    "module": "nix_elinks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elinks"
+  },
+  "eliot-tree": {
+    "attr": "eliot-tree",
+    "module": "nix_eliot_tree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eliot_tree"
+  },
+  "elixir": {
+    "aliases": [
+      "elixir_1_18",
+      "elixir_1_19"
+    ],
+    "attr": "elixir",
+    "module": "nix_elixir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elixir"
+  },
+  "elixir-ls": {
+    "attr": "elixir-ls",
+    "module": "nix_elixir_ls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elixir_ls"
+  },
+  "eliza": {
+    "attr": "eliza",
+    "module": "nix_eliza",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eliza"
+  },
+  "elk": {
+    "attr": "elk",
+    "module": "nix_elk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elk"
+  },
+  "elkhound": {
+    "attr": "elkhound",
+    "module": "nix_elkhound",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elkhound"
+  },
   "ell": {
-    "attr": "dependency:/nix/store/2papy4ag2dri626fkskxysbyq3yjyc4c-ell-0.83.drv",
+    "attr": "ell",
     "module": "nix_ell",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ell"
@@ -43999,6 +44087,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcpuid"
   },
+  "libcss": {
+    "attr": "dependency:/nix/store/fvy39n9mdpff0kn47msd920r66i97fpy-libcss-0.9.2.drv",
+    "module": "nix_libcss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcss"
+  },
   "libcst": {
     "attr": "dependency:/nix/store/wvdx69x570c9v0krbw7yaa5k1r2pbyqx-python3.14-libcst-1.9.0.drv",
     "module": "nix_libcst",
@@ -44136,6 +44230,12 @@
     "module": "nix_libdnf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libdnf"
+  },
+  "libdom": {
+    "attr": "dependency:/nix/store/3qfv3l8c5ny21kcqps3n5y8s2rz4sami-libdom-0.4.2.drv",
+    "module": "nix_libdom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libdom"
   },
   "libdovi": {
     "attr": "dependency:/nix/store/4h11552bapvrhgqdslb5gf7h4s2d9x76-libdovi-3.3.1.drv",
@@ -44529,6 +44629,12 @@
     "module": "nix_libheif",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libheif"
+  },
+  "libhubbub": {
+    "attr": "dependency:/nix/store/3vvhikrpb1iyaglyb2h01qnnjq6yl4sf-libhubbub-0.3.8.drv",
+    "module": "nix_libhubbub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libhubbub"
   },
   "libhwy": {
     "attr": "dependency:/nix/store/7xxfj2h2d0j4axly2radmf92a8ap44ai-libhwy-1.4.0.drv",
@@ -45165,6 +45271,12 @@
     "module": "nix_libpaper",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpaper"
+  },
+  "libparserutils": {
+    "attr": "dependency:/nix/store/fx2lyggpx95z9v88mkry7bamgl12jn80-libparserutils-0.2.5.drv",
+    "module": "nix_libparserutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libparserutils"
   },
   "libpcap": {
     "attr": "dependency:/nix/store/qfjpmy5qgp2kbijx7jy4ibr4r2p2gqkw-libpcap-1.10.7.drv",
@@ -46005,6 +46117,12 @@
     "module": "nix_libwacom",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwacom"
+  },
+  "libwapcaplet": {
+    "attr": "dependency:/nix/store/a0qsp1b6fb6jckzd2c5rdqsmqvskax3v-libwapcaplet-0.4.3.drv",
+    "module": "nix_libwapcaplet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libwapcaplet"
   },
   "libwebp": {
     "attr": "dependency:/nix/store/ymbhsk49dkj3yax2hrizgncffrk4ws56-libwebp-1.6.0.drv",
@@ -48297,6 +48415,12 @@
     "module": "nix_netperf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_netperf"
+  },
+  "netsurf-buildsystem": {
+    "attr": "dependency:/nix/store/37p3fc05s7pv8ia71xhf5rhvc2nkvqcw-netsurf-buildsystem-1.10.drv",
+    "module": "nix_netsurf_buildsystem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_netsurf_buildsystem"
   },
   "nettle": {
     "attr": "dependency:/nix/store/ipa604lifp0cgl7gl4wj4mzxhw9k93br-nettle-3.10.2.drv",
