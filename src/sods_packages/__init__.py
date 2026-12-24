@@ -3071,6 +3071,7 @@ from sods_packages.imported.nix_bunyan_rs import nix_bunyan_rs
 from sods_packages.imported.nix_bup import nix_bup
 from sods_packages.imported.nix_bupstash import nix_bupstash
 from sods_packages.imported.nix_burp import nix_burp
+from sods_packages.imported.nix_burpsuite import nix_burpsuite
 from sods_packages.imported.nix_burstui import nix_burstui
 from sods_packages.imported.nix_bustle import nix_bustle
 from sods_packages.imported.nix_bustools import nix_bustools
@@ -10906,6 +10907,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bup', nix_bup),
   ('bupstash', nix_bupstash),
   ('burp', nix_burp),
+  ('burpsuite', nix_burpsuite),
   ('burstui', nix_burstui),
   ('bustle', nix_bustle),
   ('bustools', nix_bustools),
