@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "aroccStdenv",
   "error": "stdenv-linux: unsupported build system: unknown",
+  "last_triage_error": "aroccStdenv is a Nix stdenv build environment (metadata pname stdenv-linux, no source), not a standalone package; importer now classifies stdenv variants as not-a-package instead of unsupported build system",
   "metadata": {
     "attr": "stdenv-linux",
     "availableOnHost": true,
