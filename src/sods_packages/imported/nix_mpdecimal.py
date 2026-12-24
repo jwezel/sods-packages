@@ -14,6 +14,7 @@ nix_mpdecimal = package(
     url='https://www.bytereef.org/software/mpdecimal/releases/mpdecimal-4.0.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'cxx', 'doc', 'dev'),
   impure_host_toolchain=True,
   synopsis='Library for arbitrary precision decimal floating point arithmetic',

@@ -44750,7 +44750,7 @@
     "variable": "nix_motor"
   },
   "mpdecimal": {
-    "attr": "dependency:/nix/store/5490dbwqq9iy7zgwsignnwzfndknbvji-mpdecimal-4.0.1.drv",
+    "attr": "mpdecimal",
     "module": "nix_mpdecimal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mpdecimal"
