@@ -1218,6 +1218,7 @@ from sods_packages.imported.nix_antigravity_acp import nix_antigravity_acp
 from sods_packages.imported.nix_antigravity_cli import nix_antigravity_cli
 from sods_packages.imported.nix_antigravity_hub import nix_antigravity_hub
 from sods_packages.imported.nix_antigravity_ide import nix_antigravity_ide
+from sods_packages.imported.nix_antigravity_ide_fhs import nix_antigravity_ide_fhs
 from sods_packages.imported.nix_antimatter_dimensions import nix_antimatter_dimensions
 from sods_packages.imported.nix_antimicrox import nix_antimicrox
 from sods_packages.imported.nix_antimony import nix_antimony
@@ -6978,6 +6979,7 @@ PACKAGES: Map[str, Package] = Map([
   ('antigravity-cli', nix_antigravity_cli),
   ('antigravity-hub', nix_antigravity_hub),
   ('antigravity-ide', nix_antigravity_ide),
+  ('antigravity-ide-fhs', nix_antigravity_ide_fhs),
   ('antimatter-dimensions', nix_antimatter_dimensions),
   ('antimicrox', nix_antimicrox),
   ('antimony', nix_antimony),

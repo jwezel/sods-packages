@@ -7327,6 +7327,15 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_antigravity_ide"
   },
+  "antigravity-ide-fhs": {
+    "aliases": [
+      "antigravity-fhs"
+    ],
+    "attr": "antigravity-ide-fhs",
+    "module": "nix_antigravity_ide_fhs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antigravity_ide_fhs"
+  },
   "antimatter-dimensions": {
     "attr": "antimatter-dimensions",
     "module": "nix_antimatter_dimensions",
