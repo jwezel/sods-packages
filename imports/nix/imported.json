@@ -15838,6 +15838,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bazel"
   },
+  "bazel-9.3.3": {
+    "attr": "dependency:/nix/store/vg7y5z0ifc6159g1lnswkc414pw3mznl-bazel-9.3.3.drv",
+    "module": "nix_bazel_9_3_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bazel_9_3_3"
+  },
   "bazel-buildtools": {
     "aliases": [
       "buildifier",
@@ -35421,6 +35427,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_docbook_xml"
   },
+  "docbook-xml-4.2": {
+    "attr": "dependency:/nix/store/jylv7c9dmbgvh1phxjnrr3mjsr91359b-docbook-xml-4.2.drv",
+    "module": "nix_docbook_xml_4_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docbook_xml_4_2"
+  },
   "docbook-xml-4.3": {
     "attr": "dependency:/nix/store/6q3klipg32zj5k6h33kyfjgfgy5cn909-docbook-xml-4.3.drv",
     "module": "nix_docbook_xml_4_3",
@@ -38993,17 +39005,140 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ell"
   },
+  "elliptic_curves": {
+    "attr": "elliptic_curves",
+    "module": "nix_elliptic_curves",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elliptic_curves"
+  },
+  "elm-land": {
+    "attr": "elm-land",
+    "module": "nix_elm_land",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elm_land"
+  },
+  "elm2nix": {
+    "attr": "elm2nix",
+    "module": "nix_elm2nix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elm2nix"
+  },
+  "elmerfem": {
+    "attr": "elmerfem",
+    "module": "nix_elmerfem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elmerfem"
+  },
+  "elogind": {
+    "attr": "elogind",
+    "module": "nix_elogind",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elogind"
+  },
+  "eloquent": {
+    "attr": "eloquent",
+    "module": "nix_eloquent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eloquent"
+  },
+  "elpa": {
+    "attr": "elpa",
+    "module": "nix_elpa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elpa"
+  },
+  "eltclsh": {
+    "attr": "eltclsh",
+    "module": "nix_eltclsh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eltclsh"
+  },
+  "eludris": {
+    "attr": "eludris",
+    "module": "nix_eludris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eludris"
+  },
+  "elvis": {
+    "attr": "elvis",
+    "module": "nix_elvis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elvis"
+  },
+  "elvis-erlang": {
+    "attr": "elvis-erlang",
+    "module": "nix_elvis_erlang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elvis_erlang"
+  },
+  "elvish": {
+    "attr": "elvish",
+    "module": "nix_elvish",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elvish"
+  },
+  "em": {
+    "attr": "em",
+    "module": "nix_em",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_em"
+  },
+  "em100": {
+    "attr": "em100",
+    "module": "nix_em100",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_em100"
+  },
   "emacs": {
-    "attr": "dependency:/nix/store/2hd4d1zi29kxikf91bnil92qcs4sanl6-emacs-31.1.drv",
+    "aliases": [
+      "emacs31"
+    ],
+    "attr": "emacs",
     "module": "nix_emacs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_emacs"
   },
+  "emacs-all-the-icons-fonts": {
+    "attr": "emacs-all-the-icons-fonts",
+    "module": "nix_emacs_all_the_icons_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emacs_all_the_icons_fonts"
+  },
+  "emacs-anywhere": {
+    "attr": "emacs-anywhere",
+    "module": "nix_emacs_anywhere",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emacs_anywhere"
+  },
+  "emacs-gtk3": {
+    "attr": "emacs-gtk",
+    "module": "nix_emacs_gtk3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emacs_gtk3"
+  },
+  "emacs-lsp-booster": {
+    "attr": "emacs-lsp-booster",
+    "module": "nix_emacs_lsp_booster",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emacs_lsp_booster"
+  },
+  "emacs-mozc": {
+    "attr": "emacs-mozc",
+    "module": "nix_emacs_mozc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emacs_mozc"
+  },
   "emacs-nox": {
-    "attr": "dependency:/nix/store/9xp6ca9kcdycgz5ipm5b73ga5n80xymx-emacs-nox-31.1.drv",
+    "attr": "emacs-nox",
     "module": "nix_emacs_nox",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_emacs_nox"
+  },
+  "emacs-pgtk": {
+    "attr": "emacs-pgtk",
+    "module": "nix_emacs_pgtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_emacs_pgtk"
   },
   "email-validate": {
     "attr": "dependency:/nix/store/c5j75q282949f2gdlws99cwphjkz8fsy-email-validate-2.3.2.21.drv",
@@ -39130,6 +39265,12 @@
     "module": "nix_ethernet",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ethernet"
+  },
+  "eudev": {
+    "attr": "dependency:/nix/store/2yyxbzia9a96nazzdm4hbil5yilcq23l-eudev-3.3.1.drv",
+    "module": "nix_eudev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eudev"
   },
   "eventlet": {
     "attr": "dependency:/nix/store/h9wl9w8mzfdr5y01s4f7v7s1p8y5kcq4-python3.14-eventlet-0.41.0.drv",
@@ -46190,6 +46331,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxaw3d"
   },
+  "libxaw3d-1.6.6": {
+    "attr": "dependency:/nix/store/yqnmikkxmb0p9dc9k3ldn16jgi1zyjy6-libxaw3d-1.6.6.drv",
+    "module": "nix_libxaw3d_1_6_6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxaw3d_1_6_6"
+  },
   "libxc": {
     "attr": "dependency:/nix/store/llkg6cf39jvvfaf9p1i10pwn77s59yaq-libxc-7.1.2.drv",
     "module": "nix_libxc",
@@ -52655,6 +52802,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qwt"
   },
+  "qwt-6.3.0": {
+    "attr": "dependency:/nix/store/za1d0mbprhlszh87bhx9yjxq22nc2vbx-qwt-6.3.0.drv",
+    "module": "nix_qwt_6_3_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qwt_6_3_0"
+  },
   "rabbitmq-c": {
     "attr": "dependency:/nix/store/lncqvdb4vs13jjk0kyqq6d2mr9wzrxcw-rabbitmq-c-0.15.0.drv",
     "module": "nix_rabbitmq_c",
@@ -57781,6 +57934,12 @@
     "module": "nix_xdg_basedir",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xdg_basedir"
+  },
+  "xdg-desktop-portal": {
+    "attr": "dependency:/nix/store/46hm5kssd8ijbj8rjvy8xwxxjqfc79ka-xdg-desktop-portal-1.22.1.drv",
+    "module": "nix_xdg_desktop_portal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xdg_desktop_portal"
   },
   "xdg-utils": {
     "attr": "dependency:/nix/store/xyg401l0xzy0339zm4fik9kc3w5vr83l-xdg-utils-1.2.1.drv",

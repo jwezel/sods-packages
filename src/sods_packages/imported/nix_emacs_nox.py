@@ -17,7 +17,7 @@ from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_
 from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods.pkgs import ncurses
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_emacs_nox = package(
   name='emacs-nox',
@@ -48,7 +48,7 @@ nix_emacs_nox = package(
     nix_libwebp,
     nix_gnutls,
     ncurses,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Extensible, customizable GNU text editor',

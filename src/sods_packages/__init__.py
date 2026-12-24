@@ -2615,6 +2615,7 @@ from sods_packages.imported.nix_bazaar import nix_bazaar
 from sods_packages.imported.nix_bazarr import nix_bazarr
 from sods_packages.imported.nix_bazecor import nix_bazecor
 from sods_packages.imported.nix_bazel import nix_bazel
+from sods_packages.imported.nix_bazel_9_3_3 import nix_bazel_9_3_3
 from sods_packages.imported.nix_bazel_buildtools import nix_bazel_buildtools
 from sods_packages.imported.nix_bazel_gazelle import nix_bazel_gazelle
 from sods_packages.imported.nix_bazel_kazel import nix_bazel_kazel
@@ -5812,6 +5813,7 @@ from sods_packages.imported.nix_doc2dash import nix_doc2dash
 from sods_packages.imported.nix_doc2go import nix_doc2go
 from sods_packages.imported.nix_docbook_sgml import nix_docbook_sgml
 from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_2 import nix_docbook_xml_4_2
 from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 from sods_packages.imported.nix_docbook_xsl_ns import nix_docbook_xsl_ns
@@ -6386,8 +6388,28 @@ from sods_packages.imported.nix_eliza import nix_eliza
 from sods_packages.imported.nix_elk import nix_elk
 from sods_packages.imported.nix_elkhound import nix_elkhound
 from sods_packages.imported.nix_ell import nix_ell
+from sods_packages.imported.nix_elliptic_curves import nix_elliptic_curves
+from sods_packages.imported.nix_elm_land import nix_elm_land
+from sods_packages.imported.nix_elm2nix import nix_elm2nix
+from sods_packages.imported.nix_elmerfem import nix_elmerfem
+from sods_packages.imported.nix_elogind import nix_elogind
+from sods_packages.imported.nix_eloquent import nix_eloquent
+from sods_packages.imported.nix_elpa import nix_elpa
+from sods_packages.imported.nix_eltclsh import nix_eltclsh
+from sods_packages.imported.nix_eludris import nix_eludris
+from sods_packages.imported.nix_elvis import nix_elvis
+from sods_packages.imported.nix_elvis_erlang import nix_elvis_erlang
+from sods_packages.imported.nix_elvish import nix_elvish
+from sods_packages.imported.nix_em import nix_em
+from sods_packages.imported.nix_em100 import nix_em100
 from sods_packages.imported.nix_emacs import nix_emacs
+from sods_packages.imported.nix_emacs_all_the_icons_fonts import nix_emacs_all_the_icons_fonts
+from sods_packages.imported.nix_emacs_anywhere import nix_emacs_anywhere
+from sods_packages.imported.nix_emacs_gtk3 import nix_emacs_gtk3
+from sods_packages.imported.nix_emacs_lsp_booster import nix_emacs_lsp_booster
+from sods_packages.imported.nix_emacs_mozc import nix_emacs_mozc
 from sods_packages.imported.nix_emacs_nox import nix_emacs_nox
+from sods_packages.imported.nix_emacs_pgtk import nix_emacs_pgtk
 from sods_packages.imported.nix_email_validate import nix_email_validate
 from sods_packages.imported.nix_email_validator import nix_email_validator
 from sods_packages.imported.nix_embree import nix_embree
@@ -6409,6 +6431,7 @@ from sods_packages.imported.nix_espeak_ng import nix_espeak_ng
 from sods_packages.imported.nix_espmonitor import nix_espmonitor
 from sods_packages.imported.nix_eth_hash import nix_eth_hash
 from sods_packages.imported.nix_ethernet import nix_ethernet
+from sods_packages.imported.nix_eudev import nix_eudev
 from sods_packages.imported.nix_eventlet import nix_eventlet
 from sods_packages.imported.nix_evince import nix_evince
 from sods_packages.imported.nix_evolution_data_server import nix_evolution_data_server
@@ -7585,6 +7608,7 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_libxaw import nix_libxaw
 from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
+from sods_packages.imported.nix_libxaw3d_1_6_6 import nix_libxaw3d_1_6_6
 from sods_packages.imported.nix_libxc import nix_libxc
 from sods_packages.imported.nix_libxcb import nix_libxcb
 from sods_packages.imported.nix_libxcb_cursor import nix_libxcb_cursor
@@ -8662,6 +8686,7 @@ from sods_packages.imported.nix_quickmem import nix_quickmem
 from sods_packages.imported.nix_quilt import nix_quilt
 from sods_packages.imported.nix_quirc import nix_quirc
 from sods_packages.imported.nix_qwt import nix_qwt
+from sods_packages.imported.nix_qwt_6_3_0 import nix_qwt_6_3_0
 from sods_packages.imported.nix_rabbitmq_c import nix_rabbitmq_c
 from sods_packages.imported.nix_radish_bdd import nix_radish_bdd
 from sods_packages.imported.nix_raft_cowsql import nix_raft_cowsql
@@ -9515,6 +9540,7 @@ from sods_packages.imported.nix_xcur2png import nix_xcur2png
 from sods_packages.imported.nix_xcursorgen import nix_xcursorgen
 from sods_packages.imported.nix_xdg import nix_xdg
 from sods_packages.imported.nix_xdg_basedir import nix_xdg_basedir
+from sods_packages.imported.nix_xdg_desktop_portal import nix_xdg_desktop_portal
 from sods_packages.imported.nix_xdg_utils import nix_xdg_utils
 from sods_packages.imported.nix_xdg_utils_cxx import nix_xdg_utils_cxx
 from sods_packages.imported.nix_xdpyinfo import nix_xdpyinfo
@@ -12248,6 +12274,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bazarr', nix_bazarr),
   ('bazecor', nix_bazecor),
   ('bazel', nix_bazel),
+  ('bazel-9.3.3', nix_bazel_9_3_3),
   ('bazel-buildtools', nix_bazel_buildtools),
   ('bazel-gazelle', nix_bazel_gazelle),
   ('bazel-kazel', nix_bazel_kazel),
@@ -15445,6 +15472,7 @@ PACKAGES: Map[str, Package] = Map([
   ('doc2go', nix_doc2go),
   ('docbook-sgml', nix_docbook_sgml),
   ('docbook-xml', nix_docbook_xml),
+  ('docbook-xml-4.2', nix_docbook_xml_4_2),
   ('docbook-xml-4.3', nix_docbook_xml_4_3),
   ('docbook-xsl-nons', nix_docbook_xsl_nons),
   ('docbook-xsl-ns', nix_docbook_xsl_ns),
@@ -16019,8 +16047,28 @@ PACKAGES: Map[str, Package] = Map([
   ('elk', nix_elk),
   ('elkhound', nix_elkhound),
   ('ell', nix_ell),
+  ('elliptic_curves', nix_elliptic_curves),
+  ('elm-land', nix_elm_land),
+  ('elm2nix', nix_elm2nix),
+  ('elmerfem', nix_elmerfem),
+  ('elogind', nix_elogind),
+  ('eloquent', nix_eloquent),
+  ('elpa', nix_elpa),
+  ('eltclsh', nix_eltclsh),
+  ('eludris', nix_eludris),
+  ('elvis', nix_elvis),
+  ('elvis-erlang', nix_elvis_erlang),
+  ('elvish', nix_elvish),
+  ('em', nix_em),
+  ('em100', nix_em100),
   ('emacs', nix_emacs),
+  ('emacs-all-the-icons-fonts', nix_emacs_all_the_icons_fonts),
+  ('emacs-anywhere', nix_emacs_anywhere),
+  ('emacs-gtk3', nix_emacs_gtk3),
+  ('emacs-lsp-booster', nix_emacs_lsp_booster),
+  ('emacs-mozc', nix_emacs_mozc),
   ('emacs-nox', nix_emacs_nox),
+  ('emacs-pgtk', nix_emacs_pgtk),
   ('email-validate', nix_email_validate),
   ('email-validator', nix_email_validator),
   ('embree', nix_embree),
@@ -16042,6 +16090,7 @@ PACKAGES: Map[str, Package] = Map([
   ('espmonitor', nix_espmonitor),
   ('eth-hash', nix_eth_hash),
   ('ethernet', nix_ethernet),
+  ('eudev', nix_eudev),
   ('eventlet', nix_eventlet),
   ('evince', nix_evince),
   ('evolution-data-server', nix_evolution_data_server),
@@ -17218,6 +17267,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxau', nix_libxau),
   ('libxaw', nix_libxaw),
   ('libxaw3d', nix_libxaw3d),
+  ('libxaw3d-1.6.6', nix_libxaw3d_1_6_6),
   ('libxc', nix_libxc),
   ('libxcb', nix_libxcb),
   ('libxcb-cursor', nix_libxcb_cursor),
@@ -18295,6 +18345,7 @@ PACKAGES: Map[str, Package] = Map([
   ('quilt', nix_quilt),
   ('quirc', nix_quirc),
   ('qwt', nix_qwt),
+  ('qwt-6.3.0', nix_qwt_6_3_0),
   ('rabbitmq-c', nix_rabbitmq_c),
   ('radish-bdd', nix_radish_bdd),
   ('raft-cowsql', nix_raft_cowsql),
@@ -19148,6 +19199,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xcursorgen', nix_xcursorgen),
   ('xdg', nix_xdg),
   ('xdg-basedir', nix_xdg_basedir),
+  ('xdg-desktop-portal', nix_xdg_desktop_portal),
   ('xdg-utils', nix_xdg_utils),
   ('xdg-utils-cxx', nix_xdg_utils_cxx),
   ('xdpyinfo', nix_xdpyinfo),

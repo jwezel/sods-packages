@@ -28,8 +28,8 @@ from sods_packages.imported.nix_m17n_lib import nix_m17n_lib
 from sods_packages.imported.nix_libxi import nix_libxi
 from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
-from sods_packages.imported.nix_libxml2 import nix_libxml2
-from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libxaw3d_1_6_6 import nix_libxaw3d_1_6_6
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_emacs = package(
@@ -72,8 +72,8 @@ nix_emacs = package(
     nix_libxi,
     nix_cairo,
     nix_libpng_apng,
-    nix_libxml2,
-    nix_libxaw3d,
+    nix_libxml2_2_15_4,
+    nix_libxaw3d_1_6_6,
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
