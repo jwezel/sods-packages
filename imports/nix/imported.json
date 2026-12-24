@@ -30189,6 +30189,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dask"
   },
+  "dasm": {
+    "attr": "dasm",
+    "module": "nix_dasm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dasm"
+  },
   "data-default": {
     "attr": "dependency:/nix/store/1ak1vaqdvixg13cpzhhxdnia6d8jdfpp-data-default-0.8.0.2.drv",
     "module": "nix_data_default",
@@ -30213,11 +30219,113 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_data_ordlist"
   },
+  "databricks-cli": {
+    "attr": "databricks-cli",
+    "module": "nix_databricks_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_databricks_cli"
+  },
+  "databricks-sql-cli": {
+    "attr": "databricks-sql-cli",
+    "module": "nix_databricks_sql_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_databricks_sql_cli"
+  },
+  "dataclass-wizard": {
+    "attr": "dataclass-wizard",
+    "module": "nix_dataclass_wizard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dataclass_wizard"
+  },
   "dataclasses-json": {
     "attr": "dependency:/nix/store/xnpq6h1ad32hf0gky9brgc8kjpdqb4dd-python3.14-dataclasses-json-0.6.7.drv",
     "module": "nix_dataclasses_json",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dataclasses_json"
+  },
+  "datadog-agent": {
+    "attr": "datadog-agent",
+    "module": "nix_datadog_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datadog_agent"
+  },
+  "datadog-process-agent": {
+    "attr": "datadog-process-agent",
+    "module": "nix_datadog_process_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datadog_process_agent"
+  },
+  "datadog-pup": {
+    "attr": "datadog-pup",
+    "module": "nix_datadog_pup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datadog_pup"
+  },
+  "dataexplorer": {
+    "attr": "dataexplorer",
+    "module": "nix_dataexplorer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dataexplorer"
+  },
+  "dataform": {
+    "attr": "dataform",
+    "module": "nix_dataform",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dataform"
+  },
+  "datafusion-cli": {
+    "attr": "datafusion-cli",
+    "module": "nix_datafusion_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datafusion_cli"
+  },
+  "datagrip": {
+    "attr": "datagrip",
+    "module": "nix_datagrip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datagrip"
+  },
+  "datalab-platform": {
+    "attr": "datalab",
+    "module": "nix_datalab_platform",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datalab_platform"
+  },
+  "datalad": {
+    "attr": "datalad",
+    "module": "nix_datalad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datalad"
+  },
+  "datalad-gooey": {
+    "attr": "datalad-gooey",
+    "module": "nix_datalad_gooey",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datalad_gooey"
+  },
+  "datamash": {
+    "attr": "datamash",
+    "module": "nix_datamash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datamash"
+  },
+  "datamodel-code-generator": {
+    "attr": "datamodel-code-generator",
+    "module": "nix_datamodel_code_generator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datamodel_code_generator"
+  },
+  "datasette": {
+    "attr": "datasette",
+    "module": "nix_datasette",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_datasette"
+  },
+  "dataspell": {
+    "attr": "dataspell",
+    "module": "nix_dataspell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dataspell"
   },
   "dav1d": {
     "attr": "dependency:/nix/store/3jn0gdz0xcjim0cbb1q74rn3wj4pwlhl-dav1d-1.5.3.drv",

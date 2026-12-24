@@ -4952,11 +4952,29 @@ from sods_packages.imported.nix_dashing import nix_dashing
 from sods_packages.imported.nix_dasht import nix_dasht
 from sods_packages.imported.nix_dashy_ui import nix_dashy_ui
 from sods_packages.imported.nix_dask import nix_dask
+from sods_packages.imported.nix_dasm import nix_dasm
 from sods_packages.imported.nix_data_default import nix_data_default
 from sods_packages.imported.nix_data_default_class import nix_data_default_class
 from sods_packages.imported.nix_data_fix import nix_data_fix
 from sods_packages.imported.nix_data_ordlist import nix_data_ordlist
+from sods_packages.imported.nix_databricks_cli import nix_databricks_cli
+from sods_packages.imported.nix_databricks_sql_cli import nix_databricks_sql_cli
+from sods_packages.imported.nix_dataclass_wizard import nix_dataclass_wizard
 from sods_packages.imported.nix_dataclasses_json import nix_dataclasses_json
+from sods_packages.imported.nix_datadog_agent import nix_datadog_agent
+from sods_packages.imported.nix_datadog_process_agent import nix_datadog_process_agent
+from sods_packages.imported.nix_datadog_pup import nix_datadog_pup
+from sods_packages.imported.nix_dataexplorer import nix_dataexplorer
+from sods_packages.imported.nix_dataform import nix_dataform
+from sods_packages.imported.nix_datafusion_cli import nix_datafusion_cli
+from sods_packages.imported.nix_datagrip import nix_datagrip
+from sods_packages.imported.nix_datalab_platform import nix_datalab_platform
+from sods_packages.imported.nix_datalad import nix_datalad
+from sods_packages.imported.nix_datalad_gooey import nix_datalad_gooey
+from sods_packages.imported.nix_datamash import nix_datamash
+from sods_packages.imported.nix_datamodel_code_generator import nix_datamodel_code_generator
+from sods_packages.imported.nix_datasette import nix_datasette
+from sods_packages.imported.nix_dataspell import nix_dataspell
 from sods_packages.imported.nix_dav1d import nix_dav1d
 from sods_packages.imported.nix_davs2 import nix_davs2
 from sods_packages.imported.nix_db import nix_db
@@ -12769,11 +12787,29 @@ PACKAGES: Map[str, Package] = Map([
   ('dasht', nix_dasht),
   ('dashy-ui', nix_dashy_ui),
   ('dask', nix_dask),
+  ('dasm', nix_dasm),
   ('data-default', nix_data_default),
   ('data-default-class', nix_data_default_class),
   ('data-fix', nix_data_fix),
   ('data-ordlist', nix_data_ordlist),
+  ('databricks-cli', nix_databricks_cli),
+  ('databricks-sql-cli', nix_databricks_sql_cli),
+  ('dataclass-wizard', nix_dataclass_wizard),
   ('dataclasses-json', nix_dataclasses_json),
+  ('datadog-agent', nix_datadog_agent),
+  ('datadog-process-agent', nix_datadog_process_agent),
+  ('datadog-pup', nix_datadog_pup),
+  ('dataexplorer', nix_dataexplorer),
+  ('dataform', nix_dataform),
+  ('datafusion-cli', nix_datafusion_cli),
+  ('datagrip', nix_datagrip),
+  ('datalab-platform', nix_datalab_platform),
+  ('datalad', nix_datalad),
+  ('datalad-gooey', nix_datalad_gooey),
+  ('datamash', nix_datamash),
+  ('datamodel-code-generator', nix_datamodel_code_generator),
+  ('datasette', nix_datasette),
+  ('dataspell', nix_dataspell),
   ('dav1d', nix_dav1d),
   ('davs2', nix_davs2),
   ('db', nix_db),
