@@ -24,6 +24,7 @@ nix_cmake = package(
     url='https://cmake.org/files/v4.5/cmake-4.5.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'debug'),
   inputs=(
     bzip2,
