@@ -1149,6 +1149,7 @@ from sods_packages.imported.nix_android_file_transfer import nix_android_file_tr
 from sods_packages.imported.nix_android_image_kitchen import nix_android_image_kitchen
 from sods_packages.imported.nix_android_mic import nix_android_mic
 from sods_packages.imported.nix_android_ota_payload_extractor import nix_android_ota_payload_extractor
+from sods_packages.imported.nix_android_sdk_cmdline_tools import nix_android_sdk_cmdline_tools
 from sods_packages.imported.nix_android_studio import nix_android_studio
 from sods_packages.imported.nix_android_studio_for_platform import nix_android_studio_for_platform
 from sods_packages.imported.nix_android_studio_tools import nix_android_studio_tools
@@ -6760,6 +6761,7 @@ PACKAGES: Map[str, Package] = Map([
   ('android-image-kitchen', nix_android_image_kitchen),
   ('android-mic', nix_android_mic),
   ('android-ota-payload-extractor', nix_android_ota_payload_extractor),
+  ('android-sdk-cmdline-tools', nix_android_sdk_cmdline_tools),
   ('android-studio', nix_android_studio),
   ('android-studio-for-platform', nix_android_studio_for_platform),
   ('android-studio-tools', nix_android_studio_tools),

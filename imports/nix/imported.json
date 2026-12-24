@@ -6913,6 +6913,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_android_ota_payload_extractor"
   },
+  "android-sdk-cmdline-tools": {
+    "attr": "androidsdk",
+    "module": "nix_android_sdk_cmdline_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_android_sdk_cmdline_tools"
+  },
   "android-studio": {
     "attr": "android-studio",
     "module": "nix_android_studio",
