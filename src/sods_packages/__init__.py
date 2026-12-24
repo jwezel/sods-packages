@@ -5678,7 +5678,28 @@ from sods_packages.imported.nix_docker_compose import nix_docker_compose
 from sods_packages.imported.nix_docker_compose_language_service import nix_docker_compose_language_service
 from sods_packages.imported.nix_docker_credential_atcr import nix_docker_credential_atcr
 from sods_packages.imported.nix_docker_credential_env import nix_docker_credential_env
+from sods_packages.imported.nix_docker_credential_gcr import nix_docker_credential_gcr
+from sods_packages.imported.nix_docker_credential_helpers import nix_docker_credential_helpers
+from sods_packages.imported.nix_docker_gc import nix_docker_gc
+from sods_packages.imported.nix_docker_init import nix_docker_init
+from sods_packages.imported.nix_docker_language_server import nix_docker_language_server
+from sods_packages.imported.nix_docker_ls import nix_docker_ls
+from sods_packages.imported.nix_docker_sbom import nix_docker_sbom
+from sods_packages.imported.nix_docker_sbx import nix_docker_sbx
+from sods_packages.imported.nix_docker_slim import nix_docker_slim
+from sods_packages.imported.nix_docker_vackup import nix_docker_vackup
+from sods_packages.imported.nix_dockerfile_language_server import nix_dockerfile_language_server
+from sods_packages.imported.nix_dockerfile_pin import nix_dockerfile_pin
+from sods_packages.imported.nix_dockerfmt import nix_dockerfmt
+from sods_packages.imported.nix_dockfmt import nix_dockfmt
+from sods_packages.imported.nix_dockle import nix_dockle
+from sods_packages.imported.nix_dockmate import nix_dockmate
+from sods_packages.imported.nix_dockrtui import nix_dockrtui
+from sods_packages.imported.nix_dockstarter import nix_dockstarter
 from sods_packages.imported.nix_doclayout import nix_doclayout
+from sods_packages.imported.nix_doclifter import nix_doclifter
+from sods_packages.imported.nix_docling import nix_docling
+from sods_packages.imported.nix_docling_serve import nix_docling_serve
 from sods_packages.imported.nix_docopt import nix_docopt
 from sods_packages.imported.nix_docopt_ng import nix_docopt_ng
 from sods_packages.imported.nix_docstring_parser import nix_docstring_parser
@@ -6036,6 +6057,7 @@ from sods_packages.imported.nix_google_auth import nix_google_auth
 from sods_packages.imported.nix_google_cloud_cpp import nix_google_cloud_cpp
 from sods_packages.imported.nix_google_re2 import nix_google_re2
 from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_gotestsum import nix_gotestsum
 from sods_packages.imported.nix_gpac import nix_gpac
 from sods_packages.imported.nix_gperf import nix_gperf
 from sods_packages.imported.nix_gperftools import nix_gperftools
@@ -14441,7 +14463,28 @@ PACKAGES: Map[str, Package] = Map([
   ('docker-compose-language-service', nix_docker_compose_language_service),
   ('docker-credential-atcr', nix_docker_credential_atcr),
   ('docker-credential-env', nix_docker_credential_env),
+  ('docker-credential-gcr', nix_docker_credential_gcr),
+  ('docker-credential-helpers', nix_docker_credential_helpers),
+  ('docker-gc', nix_docker_gc),
+  ('docker-init', nix_docker_init),
+  ('docker-language-server', nix_docker_language_server),
+  ('docker-ls', nix_docker_ls),
+  ('docker-sbom', nix_docker_sbom),
+  ('docker-sbx', nix_docker_sbx),
+  ('docker-slim', nix_docker_slim),
+  ('docker-vackup', nix_docker_vackup),
+  ('dockerfile-language-server', nix_dockerfile_language_server),
+  ('dockerfile-pin', nix_dockerfile_pin),
+  ('dockerfmt', nix_dockerfmt),
+  ('dockfmt', nix_dockfmt),
+  ('dockle', nix_dockle),
+  ('dockmate', nix_dockmate),
+  ('dockrtui', nix_dockrtui),
+  ('dockstarter', nix_dockstarter),
   ('doclayout', nix_doclayout),
+  ('doclifter', nix_doclifter),
+  ('docling', nix_docling),
+  ('docling-serve', nix_docling_serve),
   ('docopt', nix_docopt),
   ('docopt-ng', nix_docopt_ng),
   ('docstring-parser', nix_docstring_parser),
@@ -14799,6 +14842,7 @@ PACKAGES: Map[str, Package] = Map([
   ('google-cloud-cpp', nix_google_cloud_cpp),
   ('google-re2', nix_google_re2),
   ('googleapis-common-protos', nix_googleapis_common_protos),
+  ('gotestsum', nix_gotestsum),
   ('gpac', nix_gpac),
   ('gperf', nix_gperf),
   ('gperftools', nix_gperftools),

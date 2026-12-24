@@ -34587,7 +34587,9 @@
   },
   "docker": {
     "aliases": [
-      "docker-client"
+      "docker-client",
+      "docker_25",
+      "docker_29"
     ],
     "attr": "docker",
     "module": "nix_docker",
@@ -34630,11 +34632,140 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_docker_credential_env"
   },
+  "docker-credential-gcr": {
+    "attr": "docker-credential-gcr",
+    "module": "nix_docker_credential_gcr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docker_credential_gcr"
+  },
+  "docker-credential-helpers": {
+    "attr": "docker-credential-helpers",
+    "module": "nix_docker_credential_helpers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docker_credential_helpers"
+  },
+  "docker-gc": {
+    "attr": "docker-gc",
+    "module": "nix_docker_gc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docker_gc"
+  },
+  "docker-init": {
+    "attr": "docker-init",
+    "module": "nix_docker_init",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docker_init"
+  },
+  "docker-language-server": {
+    "attr": "docker-language-server",
+    "module": "nix_docker_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docker_language_server"
+  },
+  "docker-ls": {
+    "attr": "docker-ls",
+    "module": "nix_docker_ls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docker_ls"
+  },
+  "docker-sbom": {
+    "attr": "docker-sbom",
+    "module": "nix_docker_sbom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docker_sbom"
+  },
+  "docker-sbx": {
+    "attr": "docker-sbx",
+    "module": "nix_docker_sbx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docker_sbx"
+  },
+  "docker-slim": {
+    "attr": "docker-slim",
+    "module": "nix_docker_slim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docker_slim"
+  },
+  "docker-vackup": {
+    "attr": "docker-vackup",
+    "module": "nix_docker_vackup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docker_vackup"
+  },
+  "dockerfile-language-server": {
+    "aliases": [
+      "dockerfile-language-server-nodejs"
+    ],
+    "attr": "dockerfile-language-server",
+    "module": "nix_dockerfile_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dockerfile_language_server"
+  },
+  "dockerfile-pin": {
+    "attr": "dockerfile-pin",
+    "module": "nix_dockerfile_pin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dockerfile_pin"
+  },
+  "dockerfmt": {
+    "attr": "dockerfmt",
+    "module": "nix_dockerfmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dockerfmt"
+  },
+  "dockfmt": {
+    "attr": "dockfmt",
+    "module": "nix_dockfmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dockfmt"
+  },
+  "dockle": {
+    "attr": "dockle",
+    "module": "nix_dockle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dockle"
+  },
+  "dockmate": {
+    "attr": "dockmate",
+    "module": "nix_dockmate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dockmate"
+  },
+  "dockrtui": {
+    "attr": "dockrtui",
+    "module": "nix_dockrtui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dockrtui"
+  },
+  "dockstarter": {
+    "attr": "dockstarter",
+    "module": "nix_dockstarter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dockstarter"
+  },
   "doclayout": {
     "attr": "dependency:/nix/store/20rx2a3kji0y6zcp3h2r5hfx0ab97g84-doclayout-0.5.0.3.drv",
     "module": "nix_doclayout",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_doclayout"
+  },
+  "doclifter": {
+    "attr": "doclifter",
+    "module": "nix_doclifter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_doclifter"
+  },
+  "docling": {
+    "attr": "docling",
+    "module": "nix_docling",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docling"
+  },
+  "docling-serve": {
+    "attr": "docling-serve",
+    "module": "nix_docling_serve",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_docling_serve"
   },
   "docopt": {
     "attr": "dependency:/nix/store/0fwkpqjf35f6w6ysjv0hy69fbfclxs9d-python3.14-docopt-0.6.2.drv",
@@ -36777,6 +36908,12 @@
     "module": "nix_googleapis_common_protos",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_googleapis_common_protos"
+  },
+  "gotestsum": {
+    "attr": "dependency:/nix/store/i4yhn9jw6gc7rr7ics9kpifqr4n0dpkm-gotestsum-1.13.0.drv",
+    "module": "nix_gotestsum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gotestsum"
   },
   "gpac": {
     "attr": "dependency:/nix/store/7vyfzj4c1d4ka3qx145y9ijgwwr6v33y-gpac-26.07.0.drv",
