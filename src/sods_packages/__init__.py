@@ -2345,6 +2345,7 @@ from sods_packages.imported.nix_base91 import nix_base91
 from sods_packages.imported.nix_base_bigstring import nix_base_bigstring
 from sods_packages.imported.nix_base_quickcheck import nix_base_quickcheck
 from sods_packages.imported.nix_basedpyright import nix_basedpyright
+from sods_packages.imported.nix_basement import nix_basement
 from sods_packages.imported.nix_basex import nix_basex
 from sods_packages.imported.nix_basez import nix_basez
 from sods_packages.imported.nix_bash_completion import nix_bash_completion
@@ -4689,6 +4690,7 @@ from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
 from sods_packages.imported.nix_crypton_x509_store import nix_crypton_x509_store
 from sods_packages.imported.nix_crypton_x509_system import nix_crypton_x509_system
 from sods_packages.imported.nix_crypton_x509_validation import nix_crypton_x509_validation
+from sods_packages.imported.nix_cryptonite import nix_cryptonite
 from sods_packages.imported.nix_cryptop import nix_cryptop
 from sods_packages.imported.nix_cryptor import nix_cryptor
 from sods_packages.imported.nix_cryptoscan import nix_cryptoscan
@@ -4907,11 +4909,33 @@ from sods_packages.imported.nix_daemonize import nix_daemonize
 from sods_packages.imported.nix_daemontools import nix_daemontools
 from sods_packages.imported.nix_daggerfall_unity import nix_daggerfall_unity
 from sods_packages.imported.nix_daggerfall_unity_unfree import nix_daggerfall_unity_unfree
+from sods_packages.imported.nix_daikhan import nix_daikhan
+from sods_packages.imported.nix_dailies import nix_dailies
+from sods_packages.imported.nix_daktari import nix_daktari
+from sods_packages.imported.nix_daktilo import nix_daktilo
+from sods_packages.imported.nix_dalfox import nix_dalfox
+from sods_packages.imported.nix_dalphaball import nix_dalphaball
+from sods_packages.imported.nix_damon import nix_damon
+from sods_packages.imported.nix_dancing_script import nix_dancing_script
+from sods_packages.imported.nix_danger_gitlab import nix_danger_gitlab
+from sods_packages.imported.nix_dante import nix_dante
+from sods_packages.imported.nix_dapl import nix_dapl
+from sods_packages.imported.nix_dapl_native import nix_dapl_native
+from sods_packages.imported.nix_dapper import nix_dapper
+from sods_packages.imported.nix_dapr_cli import nix_dapr_cli
+from sods_packages.imported.nix_daqp import nix_daqp
+from sods_packages.imported.nix_dar import nix_dar
+from sods_packages.imported.nix_darcs import nix_darcs
+from sods_packages.imported.nix_darcs_to_git import nix_darcs_to_git
+from sods_packages.imported.nix_darkhttpd import nix_darkhttpd
+from sods_packages.imported.nix_darkice import nix_darkice
+from sods_packages.imported.nix_darklua import nix_darklua
 from sods_packages.imported.nix_dart_sass import nix_dart_sass
 from sods_packages.imported.nix_dask import nix_dask
 from sods_packages.imported.nix_data_default import nix_data_default
 from sods_packages.imported.nix_data_default_class import nix_data_default_class
 from sods_packages.imported.nix_data_fix import nix_data_fix
+from sods_packages.imported.nix_data_ordlist import nix_data_ordlist
 from sods_packages.imported.nix_dataclasses_json import nix_dataclasses_json
 from sods_packages.imported.nix_dav1d import nix_dav1d
 from sods_packages.imported.nix_davs2 import nix_davs2
@@ -5009,6 +5033,7 @@ from sods_packages.imported.nix_dune_rpc import nix_dune_rpc
 from sods_packages.imported.nix_dune_site import nix_dune_site
 from sods_packages.imported.nix_durandal import nix_durandal
 from sods_packages.imported.nix_duration import nix_duration
+from sods_packages.imported.nix_dux_calendar import nix_dux_calendar
 from sods_packages.imported.nix_dyn import nix_dyn
 from sods_packages.imported.nix_dynarmic import nix_dynarmic
 from sods_packages.imported.nix_dyncall import nix_dyncall
@@ -5148,6 +5173,7 @@ from sods_packages.imported.nix_fonttosfnt import nix_fonttosfnt
 from sods_packages.imported.nix_forbiddenfruit import nix_forbiddenfruit
 from sods_packages.imported.nix_foreign_store import nix_foreign_store
 from sods_packages.imported.nix_formatting import nix_formatting
+from sods_packages.imported.nix_foundation import nix_foundation
 from sods_packages.imported.nix_fparser import nix_fparser
 from sods_packages.imported.nix_fpc import nix_fpc
 from sods_packages.imported.nix_fpc_binary import nix_fpc_binary
@@ -5416,6 +5442,7 @@ from sods_packages.imported.nix_hspec_golden import nix_hspec_golden
 from sods_packages.imported.nix_hspec_meta import nix_hspec_meta
 from sods_packages.imported.nix_hspec_wai import nix_hspec_wai
 from sods_packages.imported.nix_hspell import nix_hspell
+from sods_packages.imported.nix_html import nix_html
 from sods_packages.imported.nix_html2text import nix_html2text
 from sods_packages.imported.nix_html5lib import nix_html5lib
 from sods_packages.imported.nix_htslib import nix_htslib
@@ -5979,6 +6006,7 @@ from sods_packages.imported.nix_libtasn1 import nix_libtasn1
 from sods_packages.imported.nix_libtatsu import nix_libtatsu
 from sods_packages.imported.nix_libthai import nix_libthai
 from sods_packages.imported.nix_libtheora import nix_libtheora
+from sods_packages.imported.nix_libthreadar import nix_libthreadar
 from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_libtiger import nix_libtiger
 from sods_packages.imported.nix_libtins import nix_libtins
@@ -6196,6 +6224,7 @@ from sods_packages.imported.nix_mdurl import nix_mdurl
 from sods_packages.imported.nix_mdx import nix_mdx
 from sods_packages.imported.nix_megaparsec import nix_megaparsec
 from sods_packages.imported.nix_memcached import nix_memcached
+from sods_packages.imported.nix_memory import nix_memory
 from sods_packages.imported.nix_menhir import nix_menhir
 from sods_packages.imported.nix_menhirGLR import nix_menhirGLR
 from sods_packages.imported.nix_menhirLib import nix_menhirLib
@@ -6250,6 +6279,7 @@ from sods_packages.imported.nix_ml_dtypes import nix_ml_dtypes
 from sods_packages.imported.nix_mlkem import nix_mlkem
 from sods_packages.imported.nix_mlton import nix_mlton
 from sods_packages.imported.nix_mma import nix_mma
+from sods_packages.imported.nix_mmap import nix_mmap
 from sods_packages.imported.nix_mmorph import nix_mmorph
 from sods_packages.imported.nix_mmtf_cpp import nix_mmtf_cpp
 from sods_packages.imported.nix_mobile_broadband_provider_info import nix_mobile_broadband_provider_info
@@ -10101,6 +10131,7 @@ PACKAGES: Map[str, Package] = Map([
   ('base_bigstring', nix_base_bigstring),
   ('base_quickcheck', nix_base_quickcheck),
   ('basedpyright', nix_basedpyright),
+  ('basement', nix_basement),
   ('basex', nix_basex),
   ('basez', nix_basez),
   ('bash-completion', nix_bash_completion),
@@ -12445,6 +12476,7 @@ PACKAGES: Map[str, Package] = Map([
   ('crypton-x509-store', nix_crypton_x509_store),
   ('crypton-x509-system', nix_crypton_x509_system),
   ('crypton-x509-validation', nix_crypton_x509_validation),
+  ('cryptonite', nix_cryptonite),
   ('cryptop', nix_cryptop),
   ('cryptor', nix_cryptor),
   ('cryptoscan', nix_cryptoscan),
@@ -12663,11 +12695,33 @@ PACKAGES: Map[str, Package] = Map([
   ('daemontools', nix_daemontools),
   ('daggerfall-unity', nix_daggerfall_unity),
   ('daggerfall-unity-unfree', nix_daggerfall_unity_unfree),
+  ('daikhan', nix_daikhan),
+  ('dailies', nix_dailies),
+  ('daktari', nix_daktari),
+  ('daktilo', nix_daktilo),
+  ('dalfox', nix_dalfox),
+  ('dalphaball', nix_dalphaball),
+  ('damon', nix_damon),
+  ('dancing-script', nix_dancing_script),
+  ('danger-gitlab', nix_danger_gitlab),
+  ('dante', nix_dante),
+  ('dapl', nix_dapl),
+  ('dapl-native', nix_dapl_native),
+  ('dapper', nix_dapper),
+  ('dapr-cli', nix_dapr_cli),
+  ('daqp', nix_daqp),
+  ('dar', nix_dar),
+  ('darcs', nix_darcs),
+  ('darcs-to-git', nix_darcs_to_git),
+  ('darkhttpd', nix_darkhttpd),
+  ('darkice', nix_darkice),
+  ('darklua', nix_darklua),
   ('dart-sass', nix_dart_sass),
   ('dask', nix_dask),
   ('data-default', nix_data_default),
   ('data-default-class', nix_data_default_class),
   ('data-fix', nix_data_fix),
+  ('data-ordlist', nix_data_ordlist),
   ('dataclasses-json', nix_dataclasses_json),
   ('dav1d', nix_dav1d),
   ('davs2', nix_davs2),
@@ -12765,6 +12819,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dune-site', nix_dune_site),
   ('durandal', nix_durandal),
   ('duration', nix_duration),
+  ('dux-calendar', nix_dux_calendar),
   ('dyn', nix_dyn),
   ('dynarmic', nix_dynarmic),
   ('dyncall', nix_dyncall),
@@ -12904,6 +12959,7 @@ PACKAGES: Map[str, Package] = Map([
   ('forbiddenfruit', nix_forbiddenfruit),
   ('foreign-store', nix_foreign_store),
   ('formatting', nix_formatting),
+  ('foundation', nix_foundation),
   ('fparser', nix_fparser),
   ('fpc', nix_fpc),
   ('fpc-binary', nix_fpc_binary),
@@ -13172,6 +13228,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hspec-meta', nix_hspec_meta),
   ('hspec-wai', nix_hspec_wai),
   ('hspell', nix_hspell),
+  ('html', nix_html),
   ('html2text', nix_html2text),
   ('html5lib', nix_html5lib),
   ('htslib', nix_htslib),
@@ -13735,6 +13792,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libtatsu', nix_libtatsu),
   ('libthai', nix_libthai),
   ('libtheora', nix_libtheora),
+  ('libthreadar', nix_libthreadar),
   ('libtiff', nix_libtiff),
   ('libtiger', nix_libtiger),
   ('libtins', nix_libtins),
@@ -13952,6 +14010,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mdx', nix_mdx),
   ('megaparsec', nix_megaparsec),
   ('memcached', nix_memcached),
+  ('memory', nix_memory),
   ('menhir', nix_menhir),
   ('menhirGLR', nix_menhirGLR),
   ('menhirLib', nix_menhirLib),
@@ -14006,6 +14065,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mlkem', nix_mlkem),
   ('mlton', nix_mlton),
   ('mma', nix_mma),
+  ('mmap', nix_mmap),
   ('mmorph', nix_mmorph),
   ('mmtf-cpp', nix_mmtf_cpp),
   ('mobile-broadband-provider-info', nix_mobile_broadband_provider_info),
