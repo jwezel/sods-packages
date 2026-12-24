@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "blucontrol",
   "error": "blucontrol-with-packages: missing source metadata",
+  "last_triage_error": "blucontrol-with-packages: source-less Haskell ghcWithPackages wrapper (Nixpkgs package.nix has no fetchable src; retry still reports missing source metadata). Its real upstream source is Hackage blucontrol-0.7.1.0, a Cabal package needing GHC/Cabal plus Haskell dependencies (libx11, libxrandr, data-default, hspec, QuickCheck); no GHC/Cabal host toolchain or matching SODS packages exist, so it cannot be built within budget.",
   "metadata": {
     "attr": "blucontrol-with-packages",
     "availableOnHost": true,
@@ -135,5 +137,5 @@
     "version": "9.12.4.20261102"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
