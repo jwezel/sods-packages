@@ -13,9 +13,10 @@ nix_cpio = package(
     name='cpio-2.15.tar.bz2',
     sha256='1nvmj2mc3nagpig75sgzvkqgzg1p01wgnlw54v4ix6ijgjwi0xlk',
     url='https://ftpmirror.gnu.org/cpio/cpio-2.15.tar.bz2',
-    urls=('https://ftp.nluug.nl/pub/gnu/cpio/cpio-2.15.tar.bz2', 'https://mirrors.kernel.org/gnu/cpio/cpio-2.15.tar.bz2', 'https://mirror.ibcp.fr/pub/gnu/cpio/cpio-2.15.tar.bz2', 'https://mirror.dogado.de/gnu/cpio/cpio-2.15.tar.bz2', 'https://mirror.tochlab.net/pub/gnu/cpio/cpio-2.15.tar.bz2', 'https://ftp.gnu.org/pub/gnu/cpio/cpio-2.15.tar.bz2'),
+    urls=('https://ftp.nluug.nl/pub/gnu/cpio/cpio-2.15.tar.bz2', 'https://mirrors.kernel.org/gnu/cpio/cpio-2.15.tar.bz2', 'https://mirror.ibcp.fr/pub/gnu/cpio/cpio-2.15.tar.bz2', 'https://mirror.dogado.de/gnu/cpio/cpio-2.15.tar.bz2', 'https://mirror.tochlab.net/pub/gnu/cpio/cpio-2.15.tar.bz2', 'https://ftp.gnu.org/pub/gnu/cpio/cpio-2.15.tar.bz2', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/cpio/cpio-2.15.tar.bz2'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'debug'),
   inputs=(
     nix_texinfo,

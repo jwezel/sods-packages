@@ -4459,9 +4459,30 @@ from sods_packages.imported.nix_cp2k import nix_cp2k
 from sods_packages.imported.nix_cp437 import nix_cp437
 from sods_packages.imported.nix_cpak import nix_cpak
 from sods_packages.imported.nix_cpat import nix_cpat
+from sods_packages.imported.nix_cpc import nix_cpc
+from sods_packages.imported.nix_cpcfs import nix_cpcfs
+from sods_packages.imported.nix_cpcm_x import nix_cpcm_x
+from sods_packages.imported.nix_cpeditor import nix_cpeditor
 from sods_packages.imported.nix_cpio import nix_cpio
+from sods_packages.imported.nix_cplay_ng import nix_cplay_ng
+from sods_packages.imported.nix_cpm_cmake import nix_cpm_cmake
+from sods_packages.imported.nix_cpond import nix_cpond
+from sods_packages.imported.nix_cpp_hocon import nix_cpp_hocon
+from sods_packages.imported.nix_cpp_interop_clang_repl import nix_cpp_interop_clang_repl
+from sods_packages.imported.nix_cpp_ipfs_http_client import nix_cpp_ipfs_http_client
 from sods_packages.imported.nix_cpp_jwt import nix_cpp_jwt
+from sods_packages.imported.nix_cpp_redis import nix_cpp_redis
+from sods_packages.imported.nix_cpp_utilities import nix_cpp_utilities
 from sods_packages.imported.nix_cppad import nix_cppad
+from sods_packages.imported.nix_cppcheck import nix_cppcheck
+from sods_packages.imported.nix_cppclean import nix_cppclean
+from sods_packages.imported.nix_cppcms import nix_cppcms
+from sods_packages.imported.nix_cppcodec import nix_cppcodec
+from sods_packages.imported.nix_cppdb import nix_cppdb
+from sods_packages.imported.nix_cppe import nix_cppe
+from sods_packages.imported.nix_cppfront import nix_cppfront
+from sods_packages.imported.nix_cppi import nix_cppi
+from sods_packages.imported.nix_cppitertools import nix_cppitertools
 from sods_packages.imported.nix_cppo import nix_cppo
 from sods_packages.imported.nix_cppunit import nix_cppunit
 from sods_packages.imported.nix_cppy import nix_cppy
@@ -5247,6 +5268,7 @@ from sods_packages.imported.nix_ldacbt import nix_ldacbt
 from sods_packages.imported.nix_ldb import nix_ldb
 from sods_packages.imported.nix_ldc import nix_ldc
 from sods_packages.imported.nix_ldc_bootstrap import nix_ldc_bootstrap
+from sods_packages.imported.nix_leatherman import nix_leatherman
 from sods_packages.imported.nix_legacy_cgi import nix_legacy_cgi
 from sods_packages.imported.nix_lemon_graph import nix_lemon_graph
 from sods_packages.imported.nix_lens import nix_lens
@@ -5943,6 +5965,7 @@ from sods_packages.imported.nix_ntk import nix_ntk
 from sods_packages.imported.nix_ntl import nix_ntl
 from sods_packages.imported.nix_numactl import nix_numactl
 from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_numsa import nix_numsa
 from sods_packages.imported.nix_nuspell import nix_nuspell
 from sods_packages.imported.nix_nv_codec_headers import nix_nv_codec_headers
 from sods_packages.imported.nix_nvim_hs import nix_nvim_hs
@@ -11743,9 +11766,30 @@ PACKAGES: Map[str, Package] = Map([
   ('cp437', nix_cp437),
   ('cpak', nix_cpak),
   ('cpat', nix_cpat),
+  ('cpc', nix_cpc),
+  ('cpcfs', nix_cpcfs),
+  ('cpcm-x', nix_cpcm_x),
+  ('cpeditor', nix_cpeditor),
   ('cpio', nix_cpio),
+  ('cplay-ng', nix_cplay_ng),
+  ('cpm-cmake', nix_cpm_cmake),
+  ('cpond', nix_cpond),
+  ('cpp-hocon', nix_cpp_hocon),
+  ('cpp-interop-clang-repl', nix_cpp_interop_clang_repl),
+  ('cpp-ipfs-http-client', nix_cpp_ipfs_http_client),
   ('cpp-jwt', nix_cpp_jwt),
+  ('cpp-redis', nix_cpp_redis),
+  ('cpp-utilities', nix_cpp_utilities),
   ('cppad', nix_cppad),
+  ('cppcheck', nix_cppcheck),
+  ('cppclean', nix_cppclean),
+  ('cppcms', nix_cppcms),
+  ('cppcodec', nix_cppcodec),
+  ('cppdb', nix_cppdb),
+  ('cppe', nix_cppe),
+  ('cppfront', nix_cppfront),
+  ('cppi', nix_cppi),
+  ('cppitertools', nix_cppitertools),
   ('cppo', nix_cppo),
   ('cppunit', nix_cppunit),
   ('cppy', nix_cppy),
@@ -12531,6 +12575,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ldb', nix_ldb),
   ('ldc', nix_ldc),
   ('ldc-bootstrap', nix_ldc_bootstrap),
+  ('leatherman', nix_leatherman),
   ('legacy-cgi', nix_legacy_cgi),
   ('lemon-graph', nix_lemon_graph),
   ('lens', nix_lens),
@@ -13227,6 +13272,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ntl', nix_ntl),
   ('numactl', nix_numactl),
   ('numpy', nix_numpy),
+  ('numsa', nix_numsa),
   ('nuspell', nix_nuspell),
   ('nv-codec-headers', nix_nv_codec_headers),
   ('nvim-hs', nix_nvim_hs),

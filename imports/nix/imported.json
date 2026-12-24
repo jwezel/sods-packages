@@ -27177,23 +27177,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cpat"
   },
+  "cpc": {
+    "attr": "cpc",
+    "module": "nix_cpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cpc"
+  },
+  "cpcfs": {
+    "attr": "cpcfs",
+    "module": "nix_cpcfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cpcfs"
+  },
+  "cpcm-x": {
+    "attr": "cpcm-x",
+    "module": "nix_cpcm_x",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cpcm_x"
+  },
+  "cpeditor": {
+    "attr": "cpeditor",
+    "module": "nix_cpeditor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cpeditor"
+  },
   "cpio": {
-    "attr": "dependency:/nix/store/lrf7my5456czi20hhfjbd7blh39kvwx5-cpio-2.15.drv",
+    "attr": "cpio",
     "module": "nix_cpio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cpio"
   },
+  "cplay-ng": {
+    "attr": "cplay-ng",
+    "module": "nix_cplay_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cplay_ng"
+  },
+  "cpm-cmake": {
+    "attr": "cpm-cmake",
+    "module": "nix_cpm_cmake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cpm_cmake"
+  },
+  "cpond": {
+    "attr": "cpond",
+    "module": "nix_cpond",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cpond"
+  },
+  "cpp-hocon": {
+    "attr": "cpp-hocon",
+    "module": "nix_cpp_hocon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cpp_hocon"
+  },
+  "cpp-interop-clang-repl": {
+    "attr": "cpp-interop",
+    "module": "nix_cpp_interop_clang_repl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cpp_interop_clang_repl"
+  },
+  "cpp-ipfs-http-client": {
+    "attr": "cpp-ipfs-http-client",
+    "module": "nix_cpp_ipfs_http_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cpp_ipfs_http_client"
+  },
   "cpp-jwt": {
-    "attr": "dependency:/nix/store/l7w1qdjihm80mvfs3c6rsj1c78mw9icz-cpp-jwt-1.5.1.drv",
+    "attr": "cpp-jwt",
     "module": "nix_cpp_jwt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cpp_jwt"
   },
+  "cpp-redis": {
+    "attr": "cpp-redis",
+    "module": "nix_cpp_redis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cpp_redis"
+  },
+  "cpp-utilities": {
+    "attr": "cpp-utilities",
+    "module": "nix_cpp_utilities",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cpp_utilities"
+  },
   "cppad": {
-    "attr": "dependency:/nix/store/l682bw9z2s1jr13pi4s9mcpaw45ix1xd-cppad-20260000.0.drv",
+    "attr": "cppad",
     "module": "nix_cppad",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cppad"
+  },
+  "cppcheck": {
+    "attr": "cppcheck",
+    "module": "nix_cppcheck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cppcheck"
+  },
+  "cppclean": {
+    "attr": "cppclean",
+    "module": "nix_cppclean",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cppclean"
+  },
+  "cppcms": {
+    "attr": "cppcms",
+    "module": "nix_cppcms",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cppcms"
+  },
+  "cppcodec": {
+    "attr": "cppcodec",
+    "module": "nix_cppcodec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cppcodec"
+  },
+  "cppdb": {
+    "attr": "cppdb",
+    "module": "nix_cppdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cppdb"
+  },
+  "cppe": {
+    "attr": "cppe",
+    "module": "nix_cppe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cppe"
+  },
+  "cppfront": {
+    "attr": "cppfront",
+    "module": "nix_cppfront",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cppfront"
+  },
+  "cppi": {
+    "attr": "cppi",
+    "module": "nix_cppi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cppi"
+  },
+  "cppitertools": {
+    "attr": "cppitertools",
+    "module": "nix_cppitertools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cppitertools"
   },
   "cppo": {
     "attr": "dependency:/nix/store/s8kiqghnwvwpvb7vbc0vkmq5360ih7bi-ocaml5.5.2-cppo-1.8.0.drv",
@@ -31908,6 +32034,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ldc_bootstrap"
   },
+  "leatherman": {
+    "attr": "dependency:/nix/store/dqql74lc03jwn93ywvj53kbxjk6c8gl4-leatherman-1.12.13.drv",
+    "module": "nix_leatherman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leatherman"
+  },
   "legacy-cgi": {
     "attr": "dependency:/nix/store/0168ch10v98885ivisx195rqrxnvbjvd-python3.14-legacy-cgi-2.6.4.drv",
     "module": "nix_legacy_cgi",
@@ -36086,6 +36218,12 @@
     "module": "nix_numpy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_numpy"
+  },
+  "numsa": {
+    "attr": "dependency:/nix/store/4hkrh6dcg89qihgzq9fd8jmv4fglq256-numsa-0.2.0.drv",
+    "module": "nix_numsa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_numsa"
   },
   "nuspell": {
     "attr": "dependency:/nix/store/94c31qgpgcwmnhjab0sw1k42ihzrsg3r-nuspell-5.1.9.drv",
