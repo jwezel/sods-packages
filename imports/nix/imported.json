@@ -35127,23 +35127,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_doppler"
   },
+  "doq": {
+    "attr": "doq",
+    "module": "nix_doq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_doq"
+  },
+  "dorion": {
+    "attr": "dorion",
+    "module": "nix_dorion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dorion"
+  },
+  "dorkscout": {
+    "attr": "dorkscout",
+    "module": "nix_dorkscout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dorkscout"
+  },
   "dos2unix": {
-    "attr": "dependency:/nix/store/hrda5lc4mgwd5xlj3ddq0jmb6hxjxfy5-dos2unix-7.5.7.drv",
+    "attr": "dos2unix",
     "module": "nix_dos2unix",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dos2unix"
   },
+  "dosage": {
+    "aliases": [
+      "dosage-tracker"
+    ],
+    "attr": "dosage",
+    "module": "nix_dosage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dosage"
+  },
+  "dosbox": {
+    "attr": "dosbox",
+    "module": "nix_dosbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dosbox"
+  },
+  "dosbox-staging": {
+    "attr": "dosbox-staging",
+    "module": "nix_dosbox_staging",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dosbox_staging"
+  },
+  "dosbox-x": {
+    "attr": "dosbox-x",
+    "module": "nix_dosbox_x",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dosbox_x"
+  },
+  "dosemu-fonts": {
+    "attr": "dosemu_fonts",
+    "module": "nix_dosemu_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dosemu_fonts"
+  },
   "dosfstools": {
-    "attr": "dependency:/nix/store/793ydm5nkk9n0rr2ilrzhaj3318d1lcp-dosfstools-4.2.drv",
+    "attr": "dosfstools",
     "module": "nix_dosfstools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dosfstools"
   },
+  "dosis": {
+    "attr": "dosis",
+    "module": "nix_dosis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dosis"
+  },
+  "dot-language-server": {
+    "attr": "dot-language-server",
+    "module": "nix_dot_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dot_language_server"
+  },
+  "dot-merlin-reader": {
+    "attr": "dot-merlin-reader",
+    "module": "nix_dot_merlin_reader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dot_merlin_reader"
+  },
+  "dot2tex": {
+    "attr": "dot2tex",
+    "module": "nix_dot2tex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dot2tex"
+  },
+  "dotacat": {
+    "attr": "dotacat",
+    "module": "nix_dotacat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotacat"
+  },
+  "dotagents": {
+    "attr": "dotagents",
+    "module": "nix_dotagents",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotagents"
+  },
+  "dotbot": {
+    "attr": "dotbot",
+    "module": "nix_dotbot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotbot"
+  },
   "dotconf": {
-    "attr": "dependency:/nix/store/f5nylkz5dwkzykjk11rsp118fgf9dl4l-dotconf-1.4.1.drv",
+    "attr": "dotconf",
     "module": "nix_dotconf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dotconf"
+  },
+  "dotenv-cli": {
+    "attr": "dotenv-cli",
+    "module": "nix_dotenv_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotenv_cli"
+  },
+  "dotenv-linter": {
+    "attr": "dotenv-linter",
+    "module": "nix_dotenv_linter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotenv_linter"
+  },
+  "dotenvx": {
+    "attr": "dotenvx",
+    "module": "nix_dotenvx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotenvx"
+  },
+  "dotenvy": {
+    "attr": "dotenvy",
+    "module": "nix_dotenvy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotenvy"
+  },
+  "dotfiles": {
+    "attr": "dotfiles",
+    "module": "nix_dotfiles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotfiles"
   },
   "dotgen": {
     "attr": "dependency:/nix/store/q0jgww98l7iz8pyq2lpbjsv5pbr8g47x-dotgen-0.4.3.drv",
@@ -38535,6 +38658,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ieee754"
   },
+  "iir1": {
+    "attr": "dependency:/nix/store/61cmf3wr354qhmva2m1j03hpy8b1i2fl-iir1-1.10.0.drv",
+    "module": "nix_iir1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iir1"
+  },
   "ijs": {
     "attr": "dependency:/nix/store/7mlbdnssgnx3ikqnqn84vza7wv4ngr61-ijs-10.08.0.drv",
     "module": "nix_ijs",
@@ -41115,6 +41244,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmsym"
   },
+  "libmt32emu": {
+    "attr": "dependency:/nix/store/6bixial01y6y04383d68r7dy53di90px-libmt32emu-2.8.6.drv",
+    "module": "nix_libmt32emu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmt32emu"
+  },
   "libmtp": {
     "attr": "dependency:/nix/store/balxbyvhdyrilmx076l4im414vjrsy9v-libmtp-1.1.23.drv",
     "module": "nix_libmtp",
@@ -43286,6 +43421,12 @@
     "module": "nix_mergedeep",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mergedeep"
+  },
+  "merlin-lib": {
+    "attr": "dependency:/nix/store/vjy90df5fvp2d5zxcc660yk27cqgqiyl-ocaml5.5.2-merlin-lib-5.9.1-505.drv",
+    "module": "nix_merlin_lib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_merlin_lib"
   },
   "merve": {
     "attr": "dependency:/nix/store/wfzrkayy9gk51xmqkfqlgxrh2hpi7n4m-merve-1.2.2.drv",
@@ -53456,6 +53597,12 @@
     "module": "nix_yq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yq"
+  },
+  "yq-go": {
+    "attr": "dependency:/nix/store/26zv3dynvh2jdkq1s6qqxbya2zc96g0g-yq-go-4.54.1.drv",
+    "module": "nix_yq_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yq_go"
   },
   "yuge": {
     "attr": "alephone-yuge",

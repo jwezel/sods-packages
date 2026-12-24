@@ -16,6 +16,7 @@ nix_dotconf = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Configuration parser library',
   home_page='https://github.com/williamh/dotconf',

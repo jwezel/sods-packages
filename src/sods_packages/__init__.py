@@ -5760,9 +5760,29 @@ from sods_packages.imported.nix_door_knocker import nix_door_knocker
 from sods_packages.imported.nix_dopamine import nix_dopamine
 from sods_packages.imported.nix_dopewars import nix_dopewars
 from sods_packages.imported.nix_doppler import nix_doppler
+from sods_packages.imported.nix_doq import nix_doq
+from sods_packages.imported.nix_dorion import nix_dorion
+from sods_packages.imported.nix_dorkscout import nix_dorkscout
 from sods_packages.imported.nix_dos2unix import nix_dos2unix
+from sods_packages.imported.nix_dosage import nix_dosage
+from sods_packages.imported.nix_dosbox import nix_dosbox
+from sods_packages.imported.nix_dosbox_staging import nix_dosbox_staging
+from sods_packages.imported.nix_dosbox_x import nix_dosbox_x
+from sods_packages.imported.nix_dosemu_fonts import nix_dosemu_fonts
 from sods_packages.imported.nix_dosfstools import nix_dosfstools
+from sods_packages.imported.nix_dosis import nix_dosis
+from sods_packages.imported.nix_dot_language_server import nix_dot_language_server
+from sods_packages.imported.nix_dot_merlin_reader import nix_dot_merlin_reader
+from sods_packages.imported.nix_dot2tex import nix_dot2tex
+from sods_packages.imported.nix_dotacat import nix_dotacat
+from sods_packages.imported.nix_dotagents import nix_dotagents
+from sods_packages.imported.nix_dotbot import nix_dotbot
 from sods_packages.imported.nix_dotconf import nix_dotconf
+from sods_packages.imported.nix_dotenv_cli import nix_dotenv_cli
+from sods_packages.imported.nix_dotenv_linter import nix_dotenv_linter
+from sods_packages.imported.nix_dotenvx import nix_dotenvx
+from sods_packages.imported.nix_dotenvy import nix_dotenvy
+from sods_packages.imported.nix_dotfiles import nix_dotfiles
 from sods_packages.imported.nix_dotgen import nix_dotgen
 from sods_packages.imported.nix_double_conversion import nix_double_conversion
 from sods_packages.imported.nix_doxygen import nix_doxygen
@@ -6328,6 +6348,7 @@ from sods_packages.imported.nix_id3lib import nix_id3lib
 from sods_packages.imported.nix_id3v2 import nix_id3v2
 from sods_packages.imported.nix_idna import nix_idna
 from sods_packages.imported.nix_ieee754 import nix_ieee754
+from sods_packages.imported.nix_iir1 import nix_iir1
 from sods_packages.imported.nix_ijs import nix_ijs
 from sods_packages.imported.nix_iksemel import nix_iksemel
 from sods_packages.imported.nix_imagemagick import nix_imagemagick
@@ -6758,6 +6779,7 @@ from sods_packages.imported.nix_libmpeg2 import nix_libmpeg2
 from sods_packages.imported.nix_libmpg123 import nix_libmpg123
 from sods_packages.imported.nix_libmspack import nix_libmspack
 from sods_packages.imported.nix_libmsym import nix_libmsym
+from sods_packages.imported.nix_libmt32emu import nix_libmt32emu
 from sods_packages.imported.nix_libmtp import nix_libmtp
 from sods_packages.imported.nix_libmusicbrainz import nix_libmusicbrainz
 from sods_packages.imported.nix_libmysofa import nix_libmysofa
@@ -7120,6 +7142,7 @@ from sods_packages.imported.nix_menhirLib import nix_menhirLib
 from sods_packages.imported.nix_menhirSdk import nix_menhirSdk
 from sods_packages.imported.nix_mercurial import nix_mercurial
 from sods_packages.imported.nix_mergedeep import nix_mergedeep
+from sods_packages.imported.nix_merlin_lib import nix_merlin_lib
 from sods_packages.imported.nix_merve import nix_merve
 from sods_packages.imported.nix_mesa import nix_mesa
 from sods_packages.imported.nix_mesa_demos import nix_mesa_demos
@@ -8814,6 +8837,7 @@ from sods_packages.imported.nix_yodl import nix_yodl
 from sods_packages.imported.nix_yojson import nix_yojson
 from sods_packages.imported.nix_youseedee import nix_youseedee
 from sods_packages.imported.nix_yq import nix_yq
+from sods_packages.imported.nix_yq_go import nix_yq_go
 from sods_packages.imported.nix_yuge import nix_yuge
 from sods_packages.imported.nix_yuicompressor import nix_yuicompressor
 from sods_packages.imported.nix_z3 import nix_z3
@@ -14609,9 +14633,29 @@ PACKAGES: Map[str, Package] = Map([
   ('dopamine', nix_dopamine),
   ('dopewars', nix_dopewars),
   ('doppler', nix_doppler),
+  ('doq', nix_doq),
+  ('dorion', nix_dorion),
+  ('dorkscout', nix_dorkscout),
   ('dos2unix', nix_dos2unix),
+  ('dosage', nix_dosage),
+  ('dosbox', nix_dosbox),
+  ('dosbox-staging', nix_dosbox_staging),
+  ('dosbox-x', nix_dosbox_x),
+  ('dosemu-fonts', nix_dosemu_fonts),
   ('dosfstools', nix_dosfstools),
+  ('dosis', nix_dosis),
+  ('dot-language-server', nix_dot_language_server),
+  ('dot-merlin-reader', nix_dot_merlin_reader),
+  ('dot2tex', nix_dot2tex),
+  ('dotacat', nix_dotacat),
+  ('dotagents', nix_dotagents),
+  ('dotbot', nix_dotbot),
   ('dotconf', nix_dotconf),
+  ('dotenv-cli', nix_dotenv_cli),
+  ('dotenv-linter', nix_dotenv_linter),
+  ('dotenvx', nix_dotenvx),
+  ('dotenvy', nix_dotenvy),
+  ('dotfiles', nix_dotfiles),
   ('dotgen', nix_dotgen),
   ('double-conversion', nix_double_conversion),
   ('doxygen', nix_doxygen),
@@ -15177,6 +15221,7 @@ PACKAGES: Map[str, Package] = Map([
   ('id3v2', nix_id3v2),
   ('idna', nix_idna),
   ('ieee754', nix_ieee754),
+  ('iir1', nix_iir1),
   ('ijs', nix_ijs),
   ('iksemel', nix_iksemel),
   ('imagemagick', nix_imagemagick),
@@ -15607,6 +15652,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmpg123', nix_libmpg123),
   ('libmspack', nix_libmspack),
   ('libmsym', nix_libmsym),
+  ('libmt32emu', nix_libmt32emu),
   ('libmtp', nix_libmtp),
   ('libmusicbrainz', nix_libmusicbrainz),
   ('libmysofa', nix_libmysofa),
@@ -15969,6 +16015,7 @@ PACKAGES: Map[str, Package] = Map([
   ('menhirSdk', nix_menhirSdk),
   ('mercurial', nix_mercurial),
   ('mergedeep', nix_mergedeep),
+  ('merlin-lib', nix_merlin_lib),
   ('merve', nix_merve),
   ('mesa', nix_mesa),
   ('mesa-demos', nix_mesa_demos),
@@ -17663,6 +17710,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yojson', nix_yojson),
   ('youseedee', nix_youseedee),
   ('yq', nix_yq),
+  ('yq-go', nix_yq_go),
   ('yuge', nix_yuge),
   ('yuicompressor', nix_yuicompressor),
   ('z3', nix_z3),
