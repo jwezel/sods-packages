@@ -3027,6 +3027,7 @@ from sods_packages.imported.nix_build2 import nix_build2
 from sods_packages.imported.nix_build2_bootstrap import nix_build2_bootstrap
 from sods_packages.imported.nix_buildah import nix_buildah
 from sods_packages.imported.nix_buildbot import nix_buildbot
+from sods_packages.imported.nix_buildbot_with_plugins import nix_buildbot_with_plugins
 from sods_packages.imported.nix_buildbot_worker import nix_buildbot_worker
 from sods_packages.imported.nix_buildbox import nix_buildbox
 from sods_packages.imported.nix_buildcatrust import nix_buildcatrust
@@ -10782,6 +10783,7 @@ PACKAGES: Map[str, Package] = Map([
   ('build2-bootstrap', nix_build2_bootstrap),
   ('buildah', nix_buildah),
   ('buildbot', nix_buildbot),
+  ('buildbot-with-plugins', nix_buildbot_with_plugins),
   ('buildbot_worker', nix_buildbot_worker),
   ('buildbox', nix_buildbox),
   ('buildcatrust', nix_buildcatrust),

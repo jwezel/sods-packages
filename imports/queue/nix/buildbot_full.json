@@ -1,8 +1,0 @@
-{
-  "attr": "buildbot-full",
-  "canonical": "buildbot-ui",
-  "error": "buildbot-with-plugins: already queued for triage as buildbot-ui",
-  "metadata": null,
-  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "already-queued"
-}
