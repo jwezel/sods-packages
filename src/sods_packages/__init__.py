@@ -124,6 +124,7 @@ from sods_packages.imported.nix_Business_ISBN_Data import nix_Business_ISBN_Data
 from sods_packages.imported.nix_Business_ISMN import nix_Business_ISMN
 from sods_packages.imported.nix_Business_ISSN import nix_Business_ISSN
 from sods_packages.imported.nix_CEmu import nix_CEmu
+from sods_packages.imported.nix_CLProver import nix_CLProver
 from sods_packages.imported.nix_CPAN_Meta_Check import nix_CPAN_Meta_Check
 from sods_packages.imported.nix_CUnit import nix_CUnit
 from sods_packages.imported.nix_Cabal import nix_Cabal
@@ -3541,9 +3542,27 @@ from sods_packages.imported.nix_cloudflare_cli import nix_cloudflare_cli
 from sods_packages.imported.nix_cloudflare_ddns import nix_cloudflare_ddns
 from sods_packages.imported.nix_cloudflare_dynamic_dns import nix_cloudflare_dynamic_dns
 from sods_packages.imported.nix_cloudflare_dyndns import nix_cloudflare_dyndns
+from sods_packages.imported.nix_cloudflare_speed_cli import nix_cloudflare_speed_cli
+from sods_packages.imported.nix_cloudflare_utils import nix_cloudflare_utils
+from sods_packages.imported.nix_cloudflare_warp import nix_cloudflare_warp
+from sods_packages.imported.nix_cloudflared import nix_cloudflared
+from sods_packages.imported.nix_cloudfoundry_cli import nix_cloudfoundry_cli
+from sods_packages.imported.nix_cloudfox import nix_cloudfox
+from sods_packages.imported.nix_cloudgoat import nix_cloudgoat
+from sods_packages.imported.nix_cloudhunter import nix_cloudhunter
+from sods_packages.imported.nix_cloudlens import nix_cloudlens
+from sods_packages.imported.nix_cloudlist import nix_cloudlist
+from sods_packages.imported.nix_cloudlog import nix_cloudlog
+from sods_packages.imported.nix_cloudmonkey import nix_cloudmonkey
 from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
+from sods_packages.imported.nix_cloudprober import nix_cloudprober
+from sods_packages.imported.nix_cloudquery import nix_cloudquery
+from sods_packages.imported.nix_cloudrecon import nix_cloudrecon
+from sods_packages.imported.nix_cloudsmith_cli import nix_cloudsmith_cli
 from sods_packages.imported.nix_clp import nix_clp
+from sods_packages.imported.nix_clpeak import nix_clpeak
 from sods_packages.imported.nix_clucene_core import nix_clucene_core
+from sods_packages.imported.nix_clustal_omega import nix_clustal_omega
 from sods_packages.imported.nix_clutter import nix_clutter
 from sods_packages.imported.nix_clutter_gst import nix_clutter_gst
 from sods_packages.imported.nix_clutter_gtk import nix_clutter_gtk
@@ -5332,6 +5351,7 @@ from sods_packages.imported.nix_regex_posix import nix_regex_posix
 from sods_packages.imported.nix_regex_tdfa import nix_regex_tdfa
 from sods_packages.imported.nix_rename import nix_rename
 from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_requests_file import nix_requests_file
 from sods_packages.imported.nix_requests_toolbelt import nix_requests_toolbelt
 from sods_packages.imported.nix_resolv import nix_resolv
 from sods_packages.imported.nix_resourcet import nix_resourcet
@@ -5601,6 +5621,7 @@ from sods_packages.imported.nix_sword import nix_sword
 from sods_packages.imported.nix_swt import nix_swt
 from sods_packages.imported.nix_swtpm import nix_swtpm
 from sods_packages.imported.nix_syb import nix_syb
+from sods_packages.imported.nix_sybil import nix_sybil
 from sods_packages.imported.nix_symfpu import nix_symfpu
 from sods_packages.imported.nix_sympy import nix_sympy
 from sods_packages.imported.nix_syntax_highlighting import nix_syntax_highlighting
@@ -5683,6 +5704,7 @@ from sods_packages.imported.nix_tinyxxd import nix_tinyxxd
 from sods_packages.imported.nix_tk import nix_tk
 from sods_packages.imported.nix_tkinter import nix_tkinter
 from sods_packages.imported.nix_tl_expected import nix_tl_expected
+from sods_packages.imported.nix_tldextract import nix_tldextract
 from sods_packages.imported.nix_tlottie import nix_tlottie
 from sods_packages.imported.nix_tls import nix_tls
 from sods_packages.imported.nix_tmux import nix_tmux
@@ -5918,6 +5940,7 @@ from sods_packages.imported.nix_xml_security_c import nix_xml_security_c
 from sods_packages.imported.nix_xml_types import nix_xml_types
 from sods_packages.imported.nix_xmldiff import nix_xmldiff
 from sods_packages.imported.nix_xmlto import nix_xmlto
+from sods_packages.imported.nix_xmltodict import nix_xmltodict
 from sods_packages.imported.nix_xorg_server import nix_xorg_server
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_xrandr import nix_xrandr
@@ -6102,6 +6125,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Business-ISMN', nix_Business_ISMN),
   ('Business-ISSN', nix_Business_ISSN),
   ('CEmu', nix_CEmu),
+  ('CLProver++', nix_CLProver),
   ('CPAN-Meta-Check', nix_CPAN_Meta_Check),
   ('CUnit', nix_CUnit),
   ('Cabal', nix_Cabal),
@@ -9519,9 +9543,27 @@ PACKAGES: Map[str, Package] = Map([
   ('cloudflare-ddns', nix_cloudflare_ddns),
   ('cloudflare-dynamic-dns', nix_cloudflare_dynamic_dns),
   ('cloudflare-dyndns', nix_cloudflare_dyndns),
+  ('cloudflare-speed-cli', nix_cloudflare_speed_cli),
+  ('cloudflare-utils', nix_cloudflare_utils),
+  ('cloudflare-warp', nix_cloudflare_warp),
+  ('cloudflared', nix_cloudflared),
+  ('cloudfoundry-cli', nix_cloudfoundry_cli),
+  ('cloudfox', nix_cloudfox),
+  ('cloudgoat', nix_cloudgoat),
+  ('cloudhunter', nix_cloudhunter),
+  ('cloudlens', nix_cloudlens),
+  ('cloudlist', nix_cloudlist),
+  ('cloudlog', nix_cloudlog),
+  ('cloudmonkey', nix_cloudmonkey),
   ('cloudpickle', nix_cloudpickle),
+  ('cloudprober', nix_cloudprober),
+  ('cloudquery', nix_cloudquery),
+  ('cloudrecon', nix_cloudrecon),
+  ('cloudsmith-cli', nix_cloudsmith_cli),
   ('clp', nix_clp),
+  ('clpeak', nix_clpeak),
   ('clucene-core', nix_clucene_core),
+  ('clustal-omega', nix_clustal_omega),
   ('clutter', nix_clutter),
   ('clutter-gst', nix_clutter_gst),
   ('clutter-gtk', nix_clutter_gtk),
@@ -11310,6 +11352,7 @@ PACKAGES: Map[str, Package] = Map([
   ('regex-tdfa', nix_regex_tdfa),
   ('rename', nix_rename),
   ('requests', nix_requests),
+  ('requests-file', nix_requests_file),
   ('requests-toolbelt', nix_requests_toolbelt),
   ('resolv', nix_resolv),
   ('resourcet', nix_resourcet),
@@ -11579,6 +11622,7 @@ PACKAGES: Map[str, Package] = Map([
   ('swt', nix_swt),
   ('swtpm', nix_swtpm),
   ('syb', nix_syb),
+  ('sybil', nix_sybil),
   ('symfpu', nix_symfpu),
   ('sympy', nix_sympy),
   ('syntax-highlighting', nix_syntax_highlighting),
@@ -11661,6 +11705,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tk', nix_tk),
   ('tkinter', nix_tkinter),
   ('tl-expected', nix_tl_expected),
+  ('tldextract', nix_tldextract),
   ('tlottie', nix_tlottie),
   ('tls', nix_tls),
   ('tmux', nix_tmux),
@@ -11896,6 +11941,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xml-types', nix_xml_types),
   ('xmldiff', nix_xmldiff),
   ('xmlto', nix_xmlto),
+  ('xmltodict', nix_xmltodict),
   ('xorg-server', nix_xorg_server),
   ('xorgproto', nix_xorgproto),
   ('xrandr', nix_xrandr),
