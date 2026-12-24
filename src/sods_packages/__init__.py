@@ -2141,6 +2141,7 @@ from sods_packages.imported.nix_aws_sso_cli import nix_aws_sso_cli
 from sods_packages.imported.nix_aws_sso_creds import nix_aws_sso_creds
 from sods_packages.imported.nix_aws_sso_util import nix_aws_sso_util
 from sods_packages.imported.nix_aws_vault import nix_aws_vault
+from sods_packages.imported.nix_aws_workspaces import nix_aws_workspaces
 from sods_packages.imported.nix_awsbck import nix_awsbck
 from sods_packages.imported.nix_awscli import nix_awscli
 from sods_packages.imported.nix_awscli2 import nix_awscli2
@@ -9424,6 +9425,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aws-sso-creds', nix_aws_sso_creds),
   ('aws-sso-util', nix_aws_sso_util),
   ('aws-vault', nix_aws_vault),
+  ('aws-workspaces', nix_aws_workspaces),
   ('awsbck', nix_awsbck),
   ('awscli', nix_awscli),
   ('awscli2', nix_awscli2),

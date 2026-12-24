@@ -12968,6 +12968,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aws_vault"
   },
+  "aws-workspaces": {
+    "attr": "aws-workspaces",
+    "module": "nix_aws_workspaces",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aws_workspaces"
+  },
   "awsbck": {
     "attr": "awsbck",
     "module": "nix_awsbck",
