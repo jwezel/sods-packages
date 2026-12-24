@@ -6064,7 +6064,28 @@ from sods_packages.imported.nix_dux_greeter import nix_dux_greeter
 from sods_packages.imported.nix_dux_search import nix_dux_search
 from sods_packages.imported.nix_dux_shell import nix_dux_shell
 from sods_packages.imported.nix_dvb_apps import nix_dvb_apps
+from sods_packages.imported.nix_dvc import nix_dvc
+from sods_packages.imported.nix_dvd_rw_tools import nix_dvd_rw_tools
+from sods_packages.imported.nix_dvd_slideshow import nix_dvd_slideshow
+from sods_packages.imported.nix_dvd_vr import nix_dvd_vr
+from sods_packages.imported.nix_dvdauthor import nix_dvdauthor
+from sods_packages.imported.nix_dvdbackup import nix_dvdbackup
+from sods_packages.imported.nix_dvdisaster import nix_dvdisaster
+from sods_packages.imported.nix_dvdstyler import nix_dvdstyler
+from sods_packages.imported.nix_dvgrab import nix_dvgrab
+from sods_packages.imported.nix_dvr_scan import nix_dvr_scan
+from sods_packages.imported.nix_dvtm import nix_dvtm
+from sods_packages.imported.nix_dvtm_unstable import nix_dvtm_unstable
 from sods_packages.imported.nix_dwarf_fortress_full import nix_dwarf_fortress_full
+from sods_packages.imported.nix_dwarf_therapist import nix_dwarf_therapist
+from sods_packages.imported.nix_dwarf2json import nix_dwarf2json
+from sods_packages.imported.nix_dwarfs import nix_dwarfs
+from sods_packages.imported.nix_dwdiff import nix_dwdiff
+from sods_packages.imported.nix_dwl import nix_dwl
+from sods_packages.imported.nix_dwlb import nix_dwlb
+from sods_packages.imported.nix_dwm import nix_dwm
+from sods_packages.imported.nix_dwm_status import nix_dwm_status
+from sods_packages.imported.nix_dwmbar import nix_dwmbar
 from sods_packages.imported.nix_dwz import nix_dwz
 from sods_packages.imported.nix_dyn import nix_dyn
 from sods_packages.imported.nix_dynarmic import nix_dynarmic
@@ -7835,6 +7856,7 @@ from sods_packages.imported.nix_pango import nix_pango
 from sods_packages.imported.nix_pangomm import nix_pangomm
 from sods_packages.imported.nix_par2cmdline import nix_par2cmdline
 from sods_packages.imported.nix_parallel import nix_parallel
+from sods_packages.imported.nix_parallel_hashmap import nix_parallel_hashmap
 from sods_packages.imported.nix_parameterized import nix_parameterized
 from sods_packages.imported.nix_paramiko import nix_paramiko
 from sods_packages.imported.nix_parany import nix_parany
@@ -8949,6 +8971,7 @@ from sods_packages.imported.nix_validators import nix_validators
 from sods_packages.imported.nix_vamp_plugin_sdk import nix_vamp_plugin_sdk
 from sods_packages.imported.nix_variantslib import nix_variantslib
 from sods_packages.imported.nix_vault import nix_vault
+from sods_packages.imported.nix_vcdimager import nix_vcdimager
 from sods_packages.imported.nix_vcr import nix_vcr
 from sods_packages.imported.nix_vcrpy import nix_vcrpy
 from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
@@ -9041,6 +9064,7 @@ from sods_packages.imported.nix_wrapt import nix_wrapt
 from sods_packages.imported.nix_wslay import nix_wslay
 from sods_packages.imported.nix_wsproto import nix_wsproto
 from sods_packages.imported.nix_wxpython import nix_wxpython
+from sods_packages.imported.nix_wxsvg import nix_wxsvg
 from sods_packages.imported.nix_wxwidgets import nix_wxwidgets
 from sods_packages.imported.nix_x264 import nix_x264
 from sods_packages.imported.nix_x265 import nix_x265
@@ -9073,6 +9097,8 @@ from sods_packages.imported.nix_xfce4_dev_tools import nix_xfce4_dev_tools
 from sods_packages.imported.nix_xfconf import nix_xfconf
 from sods_packages.imported.nix_xfsprogs import nix_xfsprogs
 from sods_packages.imported.nix_xgandalf import nix_xgandalf
+from sods_packages.imported.nix_xine_lib import nix_xine_lib
+from sods_packages.imported.nix_xine_ui import nix_xine_ui
 from sods_packages.imported.nix_xinput import nix_xinput
 from sods_packages.imported.nix_xjadeo import nix_xjadeo
 from sods_packages.imported.nix_xkbcomp import nix_xkbcomp
@@ -15242,7 +15268,28 @@ PACKAGES: Map[str, Package] = Map([
   ('dux-search', nix_dux_search),
   ('dux-shell', nix_dux_shell),
   ('dvb-apps', nix_dvb_apps),
+  ('dvc', nix_dvc),
+  ('dvd+rw-tools', nix_dvd_rw_tools),
+  ('dvd-slideshow', nix_dvd_slideshow),
+  ('dvd-vr', nix_dvd_vr),
+  ('dvdauthor', nix_dvdauthor),
+  ('dvdbackup', nix_dvdbackup),
+  ('dvdisaster', nix_dvdisaster),
+  ('dvdstyler', nix_dvdstyler),
+  ('dvgrab', nix_dvgrab),
+  ('dvr-scan', nix_dvr_scan),
+  ('dvtm', nix_dvtm),
+  ('dvtm-unstable', nix_dvtm_unstable),
   ('dwarf-fortress-full', nix_dwarf_fortress_full),
+  ('dwarf-therapist', nix_dwarf_therapist),
+  ('dwarf2json', nix_dwarf2json),
+  ('dwarfs', nix_dwarfs),
+  ('dwdiff', nix_dwdiff),
+  ('dwl', nix_dwl),
+  ('dwlb', nix_dwlb),
+  ('dwm', nix_dwm),
+  ('dwm-status', nix_dwm_status),
+  ('dwmbar', nix_dwmbar),
   ('dwz', nix_dwz),
   ('dyn', nix_dyn),
   ('dynarmic', nix_dynarmic),
@@ -17013,6 +17060,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pangomm', nix_pangomm),
   ('par2cmdline', nix_par2cmdline),
   ('parallel', nix_parallel),
+  ('parallel-hashmap', nix_parallel_hashmap),
   ('parameterized', nix_parameterized),
   ('paramiko', nix_paramiko),
   ('parany', nix_parany),
@@ -18127,6 +18175,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vamp-plugin-sdk', nix_vamp_plugin_sdk),
   ('variantslib', nix_variantslib),
   ('vault', nix_vault),
+  ('vcdimager', nix_vcdimager),
   ('vcr', nix_vcr),
   ('vcrpy', nix_vcrpy),
   ('vcs-versioning', nix_vcs_versioning),
@@ -18219,6 +18268,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wslay', nix_wslay),
   ('wsproto', nix_wsproto),
   ('wxpython', nix_wxpython),
+  ('wxsvg', nix_wxsvg),
   ('wxwidgets', nix_wxwidgets),
   ('x264', nix_x264),
   ('x265', nix_x265),
@@ -18251,6 +18301,8 @@ PACKAGES: Map[str, Package] = Map([
   ('xfconf', nix_xfconf),
   ('xfsprogs', nix_xfsprogs),
   ('xgandalf', nix_xgandalf),
+  ('xine-lib', nix_xine_lib),
+  ('xine-ui', nix_xine_ui),
   ('xinput', nix_xinput),
   ('xjadeo', nix_xjadeo),
   ('xkbcomp', nix_xkbcomp),
