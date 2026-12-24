@@ -1,0 +1,69 @@
+{
+  "attr": "descent1-assets",
+  "error": "descent1-assets: source has no fetchable URL",
+  "metadata": {
+    "attr": "descent1-assets",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/hvibifws7wwqggiy4mi0lfaj3pxvf12f-descent1-assets-2.0.0.7.drv": {
+        "attr": "descent1-assets",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Descent 1 assets from GOG",
+        "doCheck": false,
+        "drvPath": "/nix/store/hvibifws7wwqggiy4mi0lfaj3pxvf12f-descent1-assets-2.0.0.7.drv",
+        "homepage": "https://www.dxx-rebirth.com/",
+        "license": "",
+        "name": "descent1-assets-2.0.0.7",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "descent1-assets",
+        "source": {
+          "name": "setup_descent12_2.0.0.7.exe",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "resolvedUrls": [],
+          "rev": "",
+          "sha256": "1r1drbfda6czg21f9qqiiwgnkpszxgmcn5bafp5ljddh34swkn3f",
+          "submodules": false,
+          "url": null,
+          "urls": []
+        },
+        "sourceReason": null,
+        "version": "2.0.0.7"
+      }
+    },
+    "description": "Descent 1 assets from GOG",
+    "doCheck": false,
+    "drvPath": "/nix/store/hvibifws7wwqggiy4mi0lfaj3pxvf12f-descent1-assets-2.0.0.7.drv",
+    "homepage": "https://www.dxx-rebirth.com/",
+    "license": "",
+    "name": "descent1-assets-2.0.0.7",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "descent1-assets",
+    "source": {
+      "name": "setup_descent12_2.0.0.7.exe",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "resolvedUrls": [],
+      "rev": "",
+      "sha256": "1r1drbfda6czg21f9qqiiwgnkpszxgmcn5bafp5ljddh34swkn3f",
+      "submodules": false,
+      "url": null,
+      "urls": []
+    },
+    "sourceReason": null,
+    "version": "2.0.0.7"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "source-unavailable"
+}
