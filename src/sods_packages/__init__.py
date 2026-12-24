@@ -1356,6 +1356,8 @@ from sods_packages.imported.nix_apngasm import nix_apngasm
 from sods_packages.imported.nix_apngopt import nix_apngopt
 from sods_packages.imported.nix_pkg_aporetic import nix_pkg_aporetic
 from sods_packages.imported.nix_aporetic_bin import nix_aporetic_bin
+from sods_packages.imported.nix_apostrophe import nix_apostrophe
+from sods_packages.imported.nix_apostrophe_deps import nix_apostrophe_deps
 from sods_packages.imported.nix_apotheosis_x import nix_apotheosis_x
 from sods_packages.imported.nix_apotris import nix_apotris
 from sods_packages.imported.nix_app_icon_preview import nix_app_icon_preview
@@ -4579,6 +4581,7 @@ from sods_packages.imported.nix_libsoundio import nix_libsoundio
 from sods_packages.imported.nix_libsoup import nix_libsoup
 from sods_packages.imported.nix_libspatialaudio import nix_libspatialaudio
 from sods_packages.imported.nix_libspatialite import nix_libspatialite
+from sods_packages.imported.nix_libspelling import nix_libspelling
 from sods_packages.imported.nix_libspnav import nix_libspnav
 from sods_packages.imported.nix_libsrtp import nix_libsrtp
 from sods_packages.imported.nix_libssh import nix_libssh
@@ -5039,6 +5042,7 @@ from sods_packages.imported.nix_pandoc_lua_engine import nix_pandoc_lua_engine
 from sods_packages.imported.nix_pandoc_lua_marshal import nix_pandoc_lua_marshal
 from sods_packages.imported.nix_pandoc_server import nix_pandoc_server
 from sods_packages.imported.nix_pandoc_types import nix_pandoc_types
+from sods_packages.imported.nix_pandocfilters import nix_pandocfilters
 from sods_packages.imported.nix_pango import nix_pango
 from sods_packages.imported.nix_pangomm import nix_pangomm
 from sods_packages.imported.nix_parallel import nix_parallel
@@ -5230,6 +5234,7 @@ from sods_packages.imported.nix_pynacl import nix_pynacl
 from sods_packages.imported.nix_pyopengl import nix_pyopengl
 from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
 from sods_packages.imported.nix_pyotp import nix_pyotp
+from sods_packages.imported.nix_pypandoc import nix_pypandoc
 from sods_packages.imported.nix_pyparsing import nix_pyparsing
 from sods_packages.imported.nix_pypng import nix_pypng
 from sods_packages.imported.nix_pyproject_api import nix_pyproject_api
@@ -7395,6 +7400,8 @@ PACKAGES: Map[str, Package] = Map([
   ('apngopt', nix_apngopt),
   ('aporetic', nix_pkg_aporetic),
   ('aporetic-bin', nix_aporetic_bin),
+  ('apostrophe', nix_apostrophe),
+  ('apostrophe-deps', nix_apostrophe_deps),
   ('apotheosis-x', nix_apotheosis_x),
   ('apotris', nix_apotris),
   ('app-icon-preview', nix_app_icon_preview),
@@ -10618,6 +10625,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libsoup', nix_libsoup),
   ('libspatialaudio', nix_libspatialaudio),
   ('libspatialite', nix_libspatialite),
+  ('libspelling', nix_libspelling),
   ('libspnav', nix_libspnav),
   ('libsrtp', nix_libsrtp),
   ('libssh', nix_libssh),
@@ -11078,6 +11086,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pandoc-lua-marshal', nix_pandoc_lua_marshal),
   ('pandoc-server', nix_pandoc_server),
   ('pandoc-types', nix_pandoc_types),
+  ('pandocfilters', nix_pandocfilters),
   ('pango', nix_pango),
   ('pangomm', nix_pangomm),
   ('parallel', nix_parallel),
@@ -11269,6 +11278,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyopengl', nix_pyopengl),
   ('pyopenssl', nix_pyopenssl),
   ('pyotp', nix_pyotp),
+  ('pypandoc', nix_pypandoc),
   ('pyparsing', nix_pyparsing),
   ('pypng', nix_pypng),
   ('pyproject-api', nix_pyproject_api),

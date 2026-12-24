@@ -8181,6 +8181,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aporetic_bin"
   },
+  "apostrophe": {
+    "attr": "apostrophe",
+    "module": "nix_apostrophe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apostrophe"
+  },
+  "apostrophe-deps": {
+    "attr": "apostrophe",
+    "module": "nix_apostrophe_deps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apostrophe_deps"
+  },
   "apotheosis-x": {
     "attr": "alephone-apotheosis-x",
     "module": "nix_apotheosis_x",
@@ -27788,6 +27800,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libspatialite"
   },
+  "libspelling": {
+    "attr": "dependency:/nix/store/q5wbgwf6n9zjrd2vipc29qhl2gs4rhrl-libspelling-0.4.10.drv",
+    "module": "nix_libspelling",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libspelling"
+  },
   "libspnav": {
     "attr": "dependency:/nix/store/njvzqhpa40id4qpgjs0yv1ni4xz442wz-libspnav-1.2.drv",
     "module": "nix_libspnav",
@@ -30551,6 +30569,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pandoc_types"
   },
+  "pandocfilters": {
+    "attr": "dependency:/nix/store/wpag0y5dfg7lfb3hyfkbqwyw0mnxsfw1-python3.12-pandocfilters-1.5.1.drv",
+    "module": "nix_pandocfilters",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandocfilters"
+  },
   "pango": {
     "attr": "dependency:/nix/store/5s3afyrh24fkbhn560mfwb6rzl8nklr8-pango-1.58.2.drv",
     "module": "nix_pango",
@@ -31696,6 +31720,12 @@
     "module": "nix_pyotp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyotp"
+  },
+  "pypandoc": {
+    "attr": "dependency:/nix/store/qqr0jvma9d4kn6fnxkg7y6hz66vqcj5y-python3.12-pypandoc-1.16.2.drv",
+    "module": "nix_pypandoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pypandoc"
   },
   "pyparsing": {
     "attr": "dependency:/nix/store/b6yv9khd5gkqniwx73l006pnskvmd5d7-python3.14-pyparsing-3.3.2.drv",
