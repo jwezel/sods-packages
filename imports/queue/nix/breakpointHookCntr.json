@@ -1,45 +1,8 @@
 {
   "attr": "breakpointHookCntr",
-  "error": "breakpoint-hook: missing source metadata",
-  "metadata": {
-    "attr": "breakpoint-hook",
-    "availableOnHost": true,
-    "buildSystem": "gnu",
-    "dependencyGraph": {
-      "/nix/store/i39828jdm4np4m1ngw11ddnmd3izkg4b-breakpoint-hook.drv": {
-        "attr": "breakpoint-hook",
-        "availableOnHost": true,
-        "buildSystem": "gnu",
-        "dependencies": [],
-        "description": "",
-        "doCheck": false,
-        "drvPath": "/nix/store/i39828jdm4np4m1ngw11ddnmd3izkg4b-breakpoint-hook.drv",
-        "homepage": "",
-        "license": "MIT",
-        "name": "breakpoint-hook",
-        "outputs": [
-          "out"
-        ],
-        "platforms": [],
-        "pname": "breakpoint-hook",
-        "source": null,
-        "version": "26.05pre-git"
-      }
-    },
-    "description": "",
-    "doCheck": false,
-    "drvPath": "/nix/store/i39828jdm4np4m1ngw11ddnmd3izkg4b-breakpoint-hook.drv",
-    "homepage": "",
-    "license": "MIT",
-    "name": "breakpoint-hook",
-    "outputs": [
-      "out"
-    ],
-    "platforms": [],
-    "pname": "breakpoint-hook",
-    "source": null,
-    "version": "26.05pre-git"
-  },
+  "canonical": "breakpointHook",
+  "error": "breakpoint-hook: already queued for triage as breakpointHook",
+  "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "already-queued"
 }
