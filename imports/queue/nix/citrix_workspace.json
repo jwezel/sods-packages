@@ -1,8 +1,7 @@
 {
-  "attr": "citrix_workspace",
+  "attr": "citrix-workspace",
   "error": "citrix-workspace: source has no fetchable URL",
   "metadata": {
-    "aliasOf": "citrix-workspace",
     "attr": "citrix-workspace",
     "availableOnHost": true,
     "buildSystem": "gnu",
