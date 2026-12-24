@@ -137,6 +137,7 @@ from sods_packages.imported.nix_Class_Data_Inheritable import nix_Class_Data_Inh
 from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
 from sods_packages.imported.nix_Class_Singleton import nix_Class_Singleton
 from sods_packages.imported.nix_Class_Tiny import nix_Class_Tiny
+from sods_packages.imported.nix_ClassiCube import nix_ClassiCube
 from sods_packages.imported.nix_Clone import nix_Clone
 from sods_packages.imported.nix_CocoR import nix_CocoR
 from sods_packages.imported.nix_CommandLineParser import nix_CommandLineParser
@@ -3370,6 +3371,20 @@ from sods_packages.imported.nix_clairvoyance import nix_clairvoyance
 from sods_packages.imported.nix_clairvoyant import nix_clairvoyant
 from sods_packages.imported.nix_clang_tidy_sarif import nix_clang_tidy_sarif
 from sods_packages.imported.nix_clang_uml import nix_clang_uml
+from sods_packages.imported.nix_clangbuildanalyzer import nix_clangbuildanalyzer
+from sods_packages.imported.nix_clanlib import nix_clanlib
+from sods_packages.imported.nix_clap import nix_clap
+from sods_packages.imported.nix_clapboard import nix_clapboard
+from sods_packages.imported.nix_clapgrep import nix_clapgrep
+from sods_packages.imported.nix_clapper_enhancers import nix_clapper_enhancers
+from sods_packages.imported.nix_clapper_unwrapped import nix_clapper_unwrapped
+from sods_packages.imported.nix_clarity_city import nix_clarity_city
+from sods_packages.imported.nix_clash_meta import nix_clash_meta
+from sods_packages.imported.nix_clash_nyanpasu import nix_clash_nyanpasu
+from sods_packages.imported.nix_clash_rs import nix_clash_rs
+from sods_packages.imported.nix_clash_verge_rev import nix_clash_verge_rev
+from sods_packages.imported.nix_clashtui import nix_clashtui
+from sods_packages.imported.nix_clasp import nix_clasp
 from sods_packages.imported.nix_cli11 import nix_cli11
 from sods_packages.imported.nix_click import nix_click
 from sods_packages.imported.nix_clickgen import nix_clickgen
@@ -4177,6 +4192,7 @@ from sods_packages.imported.nix_libedit import nix_libedit
 from sods_packages.imported.nix_libei import nix_libei
 from sods_packages.imported.nix_libelf import nix_libelf
 from sods_packages.imported.nix_libepoxy import nix_libepoxy
+from sods_packages.imported.nix_liberation_fonts import nix_liberation_fonts
 from sods_packages.imported.nix_libev import nix_libev
 from sods_packages.imported.nix_libevdev import nix_libevdev
 from sods_packages.imported.nix_libevent import nix_libevent
@@ -5219,6 +5235,7 @@ from sods_packages.imported.nix_samba import nix_samba
 from sods_packages.imported.nix_sane_backends import nix_sane_backends
 from sods_packages.imported.nix_sassc import nix_sassc
 from sods_packages.imported.nix_sbc import nix_sbc
+from sods_packages.imported.nix_sbcl import nix_sbcl
 from sods_packages.imported.nix_scales import nix_scales
 from sods_packages.imported.nix_scdoc import nix_scdoc
 from sods_packages.imported.nix_schema import nix_schema
@@ -5898,6 +5915,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Class-Inspector', nix_Class_Inspector),
   ('Class-Singleton', nix_Class_Singleton),
   ('Class-Tiny', nix_Class_Tiny),
+  ('ClassiCube', nix_ClassiCube),
   ('Clone', nix_Clone),
   ('CocoR', nix_CocoR),
   ('CommandLineParser', nix_CommandLineParser),
@@ -9131,6 +9149,20 @@ PACKAGES: Map[str, Package] = Map([
   ('clairvoyant', nix_clairvoyant),
   ('clang-tidy-sarif', nix_clang_tidy_sarif),
   ('clang-uml', nix_clang_uml),
+  ('clangbuildanalyzer', nix_clangbuildanalyzer),
+  ('clanlib', nix_clanlib),
+  ('clap', nix_clap),
+  ('clapboard', nix_clapboard),
+  ('clapgrep', nix_clapgrep),
+  ('clapper-enhancers', nix_clapper_enhancers),
+  ('clapper-unwrapped', nix_clapper_unwrapped),
+  ('clarity-city', nix_clarity_city),
+  ('clash-meta', nix_clash_meta),
+  ('clash-nyanpasu', nix_clash_nyanpasu),
+  ('clash-rs', nix_clash_rs),
+  ('clash-verge-rev', nix_clash_verge_rev),
+  ('clashtui', nix_clashtui),
+  ('clasp', nix_clasp),
   ('cli11', nix_cli11),
   ('click', nix_click),
   ('clickgen', nix_clickgen),
@@ -9938,6 +9970,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libei', nix_libei),
   ('libelf', nix_libelf),
   ('libepoxy', nix_libepoxy),
+  ('liberation-fonts', nix_liberation_fonts),
   ('libev', nix_libev),
   ('libevdev', nix_libevdev),
   ('libevent', nix_libevent),
@@ -10980,6 +11013,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sane-backends', nix_sane_backends),
   ('sassc', nix_sassc),
   ('sbc', nix_sbc),
+  ('sbcl', nix_sbcl),
   ('scales', nix_scales),
   ('scdoc', nix_scdoc),
   ('schema', nix_schema),

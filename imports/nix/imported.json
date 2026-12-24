@@ -797,6 +797,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Class_Tiny"
   },
+  "ClassiCube": {
+    "attr": "classicube",
+    "module": "nix_ClassiCube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ClassiCube"
+  },
   "Clone": {
     "attr": "dependency:/nix/store/p4vsq2yvy6azbz9f1r4n43kyq0aigh0b-perl5.42.3-Clone-0.46.drv",
     "module": "nix_Clone",
@@ -20514,6 +20520,90 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_clang_uml"
   },
+  "clangbuildanalyzer": {
+    "attr": "clangbuildanalyzer",
+    "module": "nix_clangbuildanalyzer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clangbuildanalyzer"
+  },
+  "clanlib": {
+    "attr": "clanlib",
+    "module": "nix_clanlib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clanlib"
+  },
+  "clap": {
+    "attr": "clap",
+    "module": "nix_clap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clap"
+  },
+  "clapboard": {
+    "attr": "clapboard",
+    "module": "nix_clapboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clapboard"
+  },
+  "clapgrep": {
+    "attr": "clapgrep",
+    "module": "nix_clapgrep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clapgrep"
+  },
+  "clapper-enhancers": {
+    "attr": "clapper-enhancers",
+    "module": "nix_clapper_enhancers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clapper_enhancers"
+  },
+  "clapper-unwrapped": {
+    "attr": "clapper-unwrapped",
+    "module": "nix_clapper_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clapper_unwrapped"
+  },
+  "clarity-city": {
+    "attr": "clarity-city",
+    "module": "nix_clarity_city",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clarity_city"
+  },
+  "clash-meta": {
+    "attr": "clash-meta",
+    "module": "nix_clash_meta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clash_meta"
+  },
+  "clash-nyanpasu": {
+    "attr": "clash-nyanpasu",
+    "module": "nix_clash_nyanpasu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clash_nyanpasu"
+  },
+  "clash-rs": {
+    "attr": "clash-rs",
+    "module": "nix_clash_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clash_rs"
+  },
+  "clash-verge-rev": {
+    "attr": "clash-verge-rev",
+    "module": "nix_clash_verge_rev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clash_verge_rev"
+  },
+  "clashtui": {
+    "attr": "clashtui",
+    "module": "nix_clashtui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clashtui"
+  },
+  "clasp": {
+    "attr": "clasp-common-lisp",
+    "module": "nix_clasp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clasp"
+  },
   "cli11": {
     "attr": "dependency:/nix/store/fnyr6rdx7xahdsciz0jrzcc55gqqm692-cli11-2.7.2.drv",
     "module": "nix_cli11",
@@ -25355,6 +25445,12 @@
     "module": "nix_libepoxy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libepoxy"
+  },
+  "liberation-fonts": {
+    "attr": "dependency:/nix/store/8m1n23sza4kypy6qgvc5bz134jng980s-liberation-fonts-2.1.5.drv",
+    "module": "nix_liberation_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liberation_fonts"
   },
   "libev": {
     "attr": "dependency:/nix/store/mya3pmj2b6i59mmaani7y45993949dl2-libev-4.33.drv",
@@ -31610,6 +31706,12 @@
     "module": "nix_sbc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sbc"
+  },
+  "sbcl": {
+    "attr": "dependency:/nix/store/8layvb9sjvhnw5r3bz8ixr9q0bbirnfz-sbcl-2.6.9.drv",
+    "module": "nix_sbcl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sbcl"
   },
   "scales": {
     "attr": "dependency:/nix/store/zmhjkvklvrx46793cd21vfvh3xfcpwsx-python3.14-scales-1.0.9.drv",
