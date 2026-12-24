@@ -1591,6 +1591,7 @@ from sods_packages.imported.nix_aspcud import nix_aspcud
 from sods_packages.imported.nix_aspectj import nix_aspectj
 from sods_packages.imported.nix_aspectlib import nix_aspectlib
 from sods_packages.imported.nix_aspell import nix_aspell
+from sods_packages.imported.nix_aspell_python_py3 import nix_aspell_python_py3
 from sods_packages.imported.nix_asphalt import nix_asphalt
 from sods_packages.imported.nix_asphyxia import nix_asphyxia
 from sods_packages.imported.nix_aspino import nix_aspino
@@ -3685,7 +3686,29 @@ from sods_packages.imported.nix_code_page import nix_code_page
 from sods_packages.imported.nix_code_server import nix_code_server
 from sods_packages.imported.nix_code_theme_converter import nix_code_theme_converter
 from sods_packages.imported.nix_code2prompt import nix_code2prompt
+from sods_packages.imported.nix_codebase_memory_mcp import nix_codebase_memory_mcp
+from sods_packages.imported.nix_codeblocks import nix_codeblocks
+from sods_packages.imported.nix_codebook import nix_codebook
+from sods_packages.imported.nix_codebraid import nix_codebraid
+from sods_packages.imported.nix_codebuff import nix_codebuff
 from sods_packages.imported.nix_codec2 import nix_codec2
+from sods_packages.imported.nix_codechecker_unwrapped import nix_codechecker_unwrapped
+from sods_packages.imported.nix_codecov_cli import nix_codecov_cli
+from sods_packages.imported.nix_codecrafters_cli import nix_codecrafters_cli
+from sods_packages.imported.nix_codecserver import nix_codecserver
+from sods_packages.imported.nix_codediff_watcher import nix_codediff_watcher
+from sods_packages.imported.nix_codefresh import nix_codefresh
+from sods_packages.imported.nix_codegrab import nix_codegrab
+from sods_packages.imported.nix_codegraph import nix_codegraph
+from sods_packages.imported.nix_codeium import nix_codeium
+from sods_packages.imported.nix_codemov import nix_codemov
+from sods_packages.imported.nix_codeowners import nix_codeowners
+from sods_packages.imported.nix_codeql import nix_codeql
+from sods_packages.imported.nix_coder import nix_coder
+from sods_packages.imported.nix_codesearch import nix_codesearch
+from sods_packages.imported.nix_codesnap import nix_codesnap
+from sods_packages.imported.nix_codespell import nix_codespell
+from sods_packages.imported.nix_codespelunker import nix_codespelunker
 from sods_packages.imported.nix_cogl import nix_cogl
 from sods_packages.imported.nix_coinutils import nix_coinutils
 from sods_packages.imported.nix_colorama import nix_colorama
@@ -7780,6 +7803,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aspectj', nix_aspectj),
   ('aspectlib', nix_aspectlib),
   ('aspell', nix_aspell),
+  ('aspell-python-py3', nix_aspell_python_py3),
   ('asphalt', nix_asphalt),
   ('asphyxia', nix_asphyxia),
   ('aspino', nix_aspino),
@@ -9874,7 +9898,29 @@ PACKAGES: Map[str, Package] = Map([
   ('code-server', nix_code_server),
   ('code-theme-converter', nix_code_theme_converter),
   ('code2prompt', nix_code2prompt),
+  ('codebase-memory-mcp', nix_codebase_memory_mcp),
+  ('codeblocks', nix_codeblocks),
+  ('codebook', nix_codebook),
+  ('codebraid', nix_codebraid),
+  ('codebuff', nix_codebuff),
   ('codec2', nix_codec2),
+  ('codechecker-unwrapped', nix_codechecker_unwrapped),
+  ('codecov-cli', nix_codecov_cli),
+  ('codecrafters-cli', nix_codecrafters_cli),
+  ('codecserver', nix_codecserver),
+  ('codediff-watcher', nix_codediff_watcher),
+  ('codefresh', nix_codefresh),
+  ('codegrab', nix_codegrab),
+  ('codegraph', nix_codegraph),
+  ('codeium', nix_codeium),
+  ('codemov', nix_codemov),
+  ('codeowners', nix_codeowners),
+  ('codeql', nix_codeql),
+  ('coder', nix_coder),
+  ('codesearch', nix_codesearch),
+  ('codesnap', nix_codesnap),
+  ('codespell', nix_codespell),
+  ('codespelunker', nix_codespelunker),
   ('cogl', nix_cogl),
   ('coinutils', nix_coinutils),
   ('colorama', nix_colorama),

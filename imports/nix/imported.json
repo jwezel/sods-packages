@@ -9621,6 +9621,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aspell"
   },
+  "aspell-python-py3": {
+    "attr": "dependency:/nix/store/sr13sm29g1glhr9xpw47bny19zg97yaz-python3.14-aspell-python-py3-1.15.drv",
+    "module": "nix_aspell_python_py3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aspell_python_py3"
+  },
   "asphalt": {
     "attr": "asphalt",
     "module": "nix_asphalt",
@@ -22430,11 +22436,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_code2prompt"
   },
+  "codebase-memory-mcp": {
+    "attr": "codebase-memory-mcp",
+    "module": "nix_codebase_memory_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codebase_memory_mcp"
+  },
+  "codeblocks": {
+    "aliases": [
+      "codeblocksFull"
+    ],
+    "attr": "codeblocks",
+    "module": "nix_codeblocks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codeblocks"
+  },
+  "codebook": {
+    "attr": "codebook",
+    "module": "nix_codebook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codebook"
+  },
+  "codebraid": {
+    "attr": "codebraid",
+    "module": "nix_codebraid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codebraid"
+  },
+  "codebuff": {
+    "attr": "codebuff",
+    "module": "nix_codebuff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codebuff"
+  },
   "codec2": {
-    "attr": "dependency:/nix/store/ja1nnj6zl996xp5i34jsvy57yfs4k5d3-codec2-1.2.0.drv",
+    "attr": "codec2",
     "module": "nix_codec2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_codec2"
+  },
+  "codechecker-unwrapped": {
+    "attr": "codechecker-unwrapped",
+    "module": "nix_codechecker_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codechecker_unwrapped"
+  },
+  "codecov-cli": {
+    "attr": "codecov-cli",
+    "module": "nix_codecov_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codecov_cli"
+  },
+  "codecrafters-cli": {
+    "attr": "codecrafters-cli",
+    "module": "nix_codecrafters_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codecrafters_cli"
+  },
+  "codecserver": {
+    "attr": "codecserver",
+    "module": "nix_codecserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codecserver"
+  },
+  "codediff-watcher": {
+    "attr": "codediff-watcher",
+    "module": "nix_codediff_watcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codediff_watcher"
+  },
+  "codefresh": {
+    "attr": "codefresh",
+    "module": "nix_codefresh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codefresh"
+  },
+  "codegrab": {
+    "attr": "codegrab",
+    "module": "nix_codegrab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codegrab"
+  },
+  "codegraph": {
+    "attr": "codegraph",
+    "module": "nix_codegraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codegraph"
+  },
+  "codeium": {
+    "attr": "codeium",
+    "module": "nix_codeium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codeium"
+  },
+  "codemov": {
+    "attr": "codemov",
+    "module": "nix_codemov",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codemov"
+  },
+  "codeowners": {
+    "attr": "codeowners",
+    "module": "nix_codeowners",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codeowners"
+  },
+  "codeql": {
+    "attr": "codeql",
+    "module": "nix_codeql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codeql"
+  },
+  "coder": {
+    "attr": "coder",
+    "module": "nix_coder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coder"
+  },
+  "codesearch": {
+    "attr": "codesearch",
+    "module": "nix_codesearch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codesearch"
+  },
+  "codesnap": {
+    "attr": "codesnap",
+    "module": "nix_codesnap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codesnap"
+  },
+  "codespell": {
+    "attr": "codespell",
+    "module": "nix_codespell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codespell"
+  },
+  "codespelunker": {
+    "attr": "codespelunker",
+    "module": "nix_codespelunker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_codespelunker"
   },
   "cogl": {
     "attr": "dependency:/nix/store/gndrcy8jzhd4sm7daarxnvaxi26lyrnd-cogl-1.22.8.drv",
