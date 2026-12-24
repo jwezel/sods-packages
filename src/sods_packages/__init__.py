@@ -5913,7 +5913,28 @@ from sods_packages.imported.nix_dterm import nix_dterm
 from sods_packages.imported.nix_dtool import nix_dtool
 from sods_packages.imported.nix_dtools import nix_dtools
 from sods_packages.imported.nix_dtop import nix_dtop
+from sods_packages.imported.nix_dtrx import nix_dtrx
+from sods_packages.imported.nix_dts_lsp import nix_dts_lsp
 from sods_packages.imported.nix_dtschema import nix_dtschema
+from sods_packages.imported.nix_dtsfmt import nix_dtsfmt
+from sods_packages.imported.nix_dtui import nix_dtui
+from sods_packages.imported.nix_dtv_scan_tables import nix_dtv_scan_tables
+from sods_packages.imported.nix_dua import nix_dua
+from sods_packages.imported.nix_dualsensectl import nix_dualsensectl
+from sods_packages.imported.nix_duat import nix_duat
+from sods_packages.imported.nix_dub import nix_dub
+from sods_packages.imported.nix_dublin_traceroute import nix_dublin_traceroute
+from sods_packages.imported.nix_duc import nix_duc
+from sods_packages.imported.nix_duckdb import nix_duckdb
+from sods_packages.imported.nix_duckdb_odbc import nix_duckdb_odbc
+from sods_packages.imported.nix_ducker import nix_ducker
+from sods_packages.imported.nix_duckling_proxy import nix_duckling_proxy
+from sods_packages.imported.nix_duckmarines import nix_duckmarines
+from sods_packages.imported.nix_duckscript_cli import nix_duckscript_cli
+from sods_packages.imported.nix_duckx import nix_duckx
+from sods_packages.imported.nix_duden import nix_duden
+from sods_packages.imported.nix_duf import nix_duf
+from sods_packages.imported.nix_duff import nix_duff
 from sods_packages.imported.nix_duktape import nix_duktape
 from sods_packages.imported.nix_dunamai import nix_dunamai
 from sods_packages.imported.nix_dune import nix_dune
@@ -7175,6 +7196,7 @@ from sods_packages.imported.nix_logs import nix_logs
 from sods_packages.imported.nix_loguru import nix_loguru
 from sods_packages.imported.nix_loudmouth import nix_loudmouth
 from sods_packages.imported.nix_louvain_community import nix_louvain_community
+from sods_packages.imported.nix_love import nix_love
 from sods_packages.imported.nix_lowdown import nix_lowdown
 from sods_packages.imported.nix_lpeg import nix_lpeg
 from sods_packages.imported.nix_lrdf import nix_lrdf
@@ -8632,6 +8654,7 @@ from sods_packages.imported.nix_tls import nix_tls
 from sods_packages.imported.nix_tls_mirage import nix_tls_mirage
 from sods_packages.imported.nix_tmux import nix_tmux
 from sods_packages.imported.nix_tokenize_rt import nix_tokenize_rt
+from sods_packages.imported.nix_tokyocabinet import nix_tokyocabinet
 from sods_packages.imported.nix_toluapp import nix_toluapp
 from sods_packages.imported.nix_toml import nix_toml
 from sods_packages.imported.nix_toml_f import nix_toml_f
@@ -14928,7 +14951,28 @@ PACKAGES: Map[str, Package] = Map([
   ('dtool', nix_dtool),
   ('dtools', nix_dtools),
   ('dtop', nix_dtop),
+  ('dtrx', nix_dtrx),
+  ('dts-lsp', nix_dts_lsp),
   ('dtschema', nix_dtschema),
+  ('dtsfmt', nix_dtsfmt),
+  ('dtui', nix_dtui),
+  ('dtv-scan-tables', nix_dtv_scan_tables),
+  ('dua', nix_dua),
+  ('dualsensectl', nix_dualsensectl),
+  ('duat', nix_duat),
+  ('dub', nix_dub),
+  ('dublin-traceroute', nix_dublin_traceroute),
+  ('duc', nix_duc),
+  ('duckdb', nix_duckdb),
+  ('duckdb-odbc', nix_duckdb_odbc),
+  ('ducker', nix_ducker),
+  ('duckling-proxy', nix_duckling_proxy),
+  ('duckmarines', nix_duckmarines),
+  ('duckscript_cli', nix_duckscript_cli),
+  ('duckx', nix_duckx),
+  ('duden', nix_duden),
+  ('duf', nix_duf),
+  ('duff', nix_duff),
   ('duktape', nix_duktape),
   ('dunamai', nix_dunamai),
   ('dune', nix_dune),
@@ -16190,6 +16234,7 @@ PACKAGES: Map[str, Package] = Map([
   ('loguru', nix_loguru),
   ('loudmouth', nix_loudmouth),
   ('louvain-community', nix_louvain_community),
+  ('love', nix_love),
   ('lowdown', nix_lowdown),
   ('lpeg', nix_lpeg),
   ('lrdf', nix_lrdf),
@@ -17647,6 +17692,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tls-mirage', nix_tls_mirage),
   ('tmux', nix_tmux),
   ('tokenize-rt', nix_tokenize_rt),
+  ('tokyocabinet', nix_tokyocabinet),
   ('toluapp', nix_toluapp),
   ('toml', nix_toml),
   ('toml-f', nix_toml_f),

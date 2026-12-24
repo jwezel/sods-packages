@@ -1,0 +1,49 @@
+{
+  "attr": "dubSetupHook",
+  "error": "dub-setup-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "dub-setup-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/j8lrm1yj9lr2vvfv3qap79cmrhncv9ii-dub-setup-hook.drv": {
+        "attr": "dub-setup-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/j8lrm1yj9lr2vvfv3qap79cmrhncv9ii-dub-setup-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "dub-setup-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "dub-setup-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/j8lrm1yj9lr2vvfv3qap79cmrhncv9ii-dub-setup-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "dub-setup-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "dub-setup-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}
