@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "appimage-run",
   "error": "appimage-run: missing source metadata",
+  "last_triage_error": "Build of appimage-run did not finish within the triage session budget: manual package added, local-origin/multi-output importer fixes applied, and perl/squashfs-tools dependency fixes landed, but the full dependency build was still running when the budget expired.",
   "metadata": {
     "attr": "appimage-run",
     "availableOnHost": true,
