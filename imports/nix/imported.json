@@ -13172,6 +13172,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_azure_cli"
   },
+  "azure-functions-core-tools": {
+    "attr": "azure-functions-core-tools",
+    "module": "nix_azure_functions_core_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_azure_functions_core_tools"
+  },
   "azure-mcp": {
     "attr": "azure-mcp",
     "module": "nix_azure_mcp",

@@ -2175,6 +2175,9 @@ from sods_packages.imported.nix_aztfexport import nix_aztfexport
 from sods_packages.imported.nix_azuki import nix_azuki
 from sods_packages.imported.nix_azure_artifacts_credprovider import nix_azure_artifacts_credprovider
 from sods_packages.imported.nix_azure_cli import nix_azure_cli
+from sods_packages.imported.nix_azure_functions_core_tools import (
+  nix_azure_functions_core_tools,
+)
 from sods_packages.imported.nix_azure_mcp import nix_azure_mcp
 from sods_packages.imported.nix_azure_sdk_for_cpp_core import nix_azure_sdk_for_cpp_core
 from sods_packages.imported.nix_azure_sdk_for_cpp_identity import nix_azure_sdk_for_cpp_identity
@@ -9507,6 +9510,7 @@ PACKAGES: Map[str, Package] = Map([
   ('azuki', nix_azuki),
   ('azure-artifacts-credprovider', nix_azure_artifacts_credprovider),
   ('azure-cli', nix_azure_cli),
+  ('azure-functions-core-tools', nix_azure_functions_core_tools),
   ('azure-mcp', nix_azure_mcp),
   ('azure-sdk-for-cpp-core', nix_azure_sdk_for_cpp_core),
   ('azure-sdk-for-cpp-identity', nix_azure_sdk_for_cpp_identity),
