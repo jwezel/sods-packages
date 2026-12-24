@@ -3799,7 +3799,28 @@ from sods_packages.imported.nix_comedilib import nix_comedilib
 from sods_packages.imported.nix_comet_gog import nix_comet_gog
 from sods_packages.imported.nix_comfortaa import nix_comfortaa
 from sods_packages.imported.nix_comfyui import nix_comfyui
+from sods_packages.imported.nix_comic_mono_font import nix_comic_mono_font
+from sods_packages.imported.nix_comic_neue import nix_comic_neue
+from sods_packages.imported.nix_comic_relief import nix_comic_relief
+from sods_packages.imported.nix_comical import nix_comical
+from sods_packages.imported.nix_comigo import nix_comigo
+from sods_packages.imported.nix_comixcursors import nix_comixcursors
 from sods_packages.imported.nix_comm import nix_comm
+from sods_packages.imported.nix_comma import nix_comma
+from sods_packages.imported.nix_commafeed import nix_commafeed
+from sods_packages.imported.nix_commandergenius import nix_commandergenius
+from sods_packages.imported.nix_commet_chat import nix_commet_chat
+from sods_packages.imported.nix_commit import nix_commit
+from sods_packages.imported.nix_commit_formatter import nix_commit_formatter
+from sods_packages.imported.nix_commit_mono import nix_commit_mono
+from sods_packages.imported.nix_commit_notifier import nix_commit_notifier
+from sods_packages.imported.nix_commitizen import nix_commitizen
+from sods_packages.imported.nix_commitizen_go import nix_commitizen_go
+from sods_packages.imported.nix_commitlint import nix_commitlint
+from sods_packages.imported.nix_commitlint_rs import nix_commitlint_rs
+from sods_packages.imported.nix_commitmsgfmt import nix_commitmsgfmt
+from sods_packages.imported.nix_committed import nix_committed
+from sods_packages.imported.nix_commix import nix_commix
 from sods_packages.imported.nix_common_sense import nix_common_sense
 from sods_packages.imported.nix_commonmark import nix_commonmark
 from sods_packages.imported.nix_commonmark_extensions import nix_commonmark_extensions
@@ -5003,6 +5024,7 @@ from sods_packages.imported.nix_malcontent import nix_malcontent
 from sods_packages.imported.nix_man_db import nix_man_db
 from sods_packages.imported.nix_managed import nix_managed
 from sods_packages.imported.nix_mandoc import nix_mandoc
+from sods_packages.imported.nix_mandown import nix_mandown
 from sods_packages.imported.nix_mangohud import nix_mangohud
 from sods_packages.imported.nix_manifold import nix_manifold
 from sods_packages.imported.nix_marathon import nix_marathon
@@ -5028,6 +5050,7 @@ from sods_packages.imported.nix_math_functions import nix_math_functions
 from sods_packages.imported.nix_matio import nix_matio
 from sods_packages.imported.nix_matplotlib import nix_matplotlib
 from sods_packages.imported.nix_matplotlib_inline import nix_matplotlib_inline
+from sods_packages.imported.nix_matrix import nix_matrix
 from sods_packages.imported.nix_maven import nix_maven
 from sods_packages.imported.nix_mbedtls import nix_mbedtls
 from sods_packages.imported.nix_mccabe import nix_mccabe
@@ -10205,7 +10228,28 @@ PACKAGES: Map[str, Package] = Map([
   ('comet-gog', nix_comet_gog),
   ('comfortaa', nix_comfortaa),
   ('comfyui', nix_comfyui),
+  ('comic-mono-font', nix_comic_mono_font),
+  ('comic-neue', nix_comic_neue),
+  ('comic-relief', nix_comic_relief),
+  ('comical', nix_comical),
+  ('comigo', nix_comigo),
+  ('comixcursors', nix_comixcursors),
   ('comm', nix_comm),
+  ('comma', nix_comma),
+  ('commafeed', nix_commafeed),
+  ('commandergenius', nix_commandergenius),
+  ('commet-chat', nix_commet_chat),
+  ('commit', nix_commit),
+  ('commit-formatter', nix_commit_formatter),
+  ('commit-mono', nix_commit_mono),
+  ('commit-notifier', nix_commit_notifier),
+  ('commitizen', nix_commitizen),
+  ('commitizen-go', nix_commitizen_go),
+  ('commitlint', nix_commitlint),
+  ('commitlint-rs', nix_commitlint_rs),
+  ('commitmsgfmt', nix_commitmsgfmt),
+  ('committed', nix_committed),
+  ('commix', nix_commix),
   ('common-sense', nix_common_sense),
   ('commonmark', nix_commonmark),
   ('commonmark-extensions', nix_commonmark_extensions),
@@ -11409,6 +11453,7 @@ PACKAGES: Map[str, Package] = Map([
   ('man-db', nix_man_db),
   ('managed', nix_managed),
   ('mandoc', nix_mandoc),
+  ('mandown', nix_mandown),
   ('mangohud', nix_mangohud),
   ('manifold', nix_manifold),
   ('marathon', nix_marathon),
@@ -11434,6 +11479,7 @@ PACKAGES: Map[str, Package] = Map([
   ('matio', nix_matio),
   ('matplotlib', nix_matplotlib),
   ('matplotlib-inline', nix_matplotlib_inline),
+  ('matrix', nix_matrix),
   ('maven', nix_maven),
   ('mbedtls', nix_mbedtls),
   ('mccabe', nix_mccabe),

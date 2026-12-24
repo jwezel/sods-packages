@@ -7622,6 +7622,9 @@
     "variable": "nix_antigravity_hub"
   },
   "antigravity-ide": {
+    "aliases": [
+      "antigravity"
+    ],
     "attr": "antigravity-ide",
     "module": "nix_antigravity_ide",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -23129,11 +23132,137 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_comfyui"
   },
+  "comic-mono-font": {
+    "attr": "comic-mono",
+    "module": "nix_comic_mono_font",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_comic_mono_font"
+  },
+  "comic-neue": {
+    "attr": "comic-neue",
+    "module": "nix_comic_neue",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_comic_neue"
+  },
+  "comic-relief": {
+    "attr": "comic-relief",
+    "module": "nix_comic_relief",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_comic_relief"
+  },
+  "comical": {
+    "attr": "comical",
+    "module": "nix_comical",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_comical"
+  },
+  "comigo": {
+    "attr": "comigo",
+    "module": "nix_comigo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_comigo"
+  },
+  "comixcursors": {
+    "attr": "comixcursors",
+    "module": "nix_comixcursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_comixcursors"
+  },
   "comm": {
     "attr": "dependency:/nix/store/kv3iw41r7508zpi4f0mbnz8hyb0qamaz-python3.14-comm-0.2.3.drv",
     "module": "nix_comm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_comm"
+  },
+  "comma": {
+    "attr": "comma",
+    "module": "nix_comma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_comma"
+  },
+  "commafeed": {
+    "attr": "commafeed",
+    "module": "nix_commafeed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commafeed"
+  },
+  "commandergenius": {
+    "attr": "commandergenius",
+    "module": "nix_commandergenius",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commandergenius"
+  },
+  "commet-chat": {
+    "attr": "commet-chat",
+    "module": "nix_commet_chat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commet_chat"
+  },
+  "commit": {
+    "attr": "commit",
+    "module": "nix_commit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commit"
+  },
+  "commit-formatter": {
+    "attr": "commit-formatter",
+    "module": "nix_commit_formatter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commit_formatter"
+  },
+  "commit-mono": {
+    "attr": "commit-mono",
+    "module": "nix_commit_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commit_mono"
+  },
+  "commit-notifier": {
+    "attr": "commit-notifier",
+    "module": "nix_commit_notifier",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commit_notifier"
+  },
+  "commitizen": {
+    "attr": "commitizen",
+    "module": "nix_commitizen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commitizen"
+  },
+  "commitizen-go": {
+    "attr": "commitizen-go",
+    "module": "nix_commitizen_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commitizen_go"
+  },
+  "commitlint": {
+    "attr": "commitlint",
+    "module": "nix_commitlint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commitlint"
+  },
+  "commitlint-rs": {
+    "attr": "commitlint-rs",
+    "module": "nix_commitlint_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commitlint_rs"
+  },
+  "commitmsgfmt": {
+    "attr": "commitmsgfmt",
+    "module": "nix_commitmsgfmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commitmsgfmt"
+  },
+  "committed": {
+    "attr": "committed",
+    "module": "nix_committed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_committed"
+  },
+  "commix": {
+    "attr": "commix",
+    "module": "nix_commix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_commix"
   },
   "common-sense": {
     "attr": "dependency:/nix/store/4250jgr66d3snmbldmbr96znvizpl43x-perl5.42.3-common-sense-3.75.drv",
@@ -30356,6 +30485,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mandoc"
   },
+  "mandown": {
+    "attr": "comic-mandown",
+    "module": "nix_mandown",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mandown"
+  },
   "mangohud": {
     "attr": "dependency:/nix/store/slim0kfl4cmv0bd8458wb5i6q9lk9wcx-mangohud-0.8.4.drv",
     "module": "nix_mangohud",
@@ -30505,6 +30640,12 @@
     "module": "nix_matplotlib_inline",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_matplotlib_inline"
+  },
+  "matrix": {
+    "attr": "dependency:/nix/store/njrwrgnwj8daaa9cm1g1zrzc0ipj1fli-matrix-6.1.1.drv",
+    "module": "nix_matrix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matrix"
   },
   "maven": {
     "attr": "dependency:/nix/store/rx8yhxglmqxn1xm2rw8xwpf9fz7g8gmz-maven-3.10.2.drv",
