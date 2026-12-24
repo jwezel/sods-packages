@@ -5730,12 +5730,36 @@ from sods_packages.imported.nix_dokieli import nix_dokieli
 from sods_packages.imported.nix_dokuwiki import nix_dokuwiki
 from sods_packages.imported.nix_dolbybcsoftwaredecode import nix_dolbybcsoftwaredecode
 from sods_packages.imported.nix_dolfinx import nix_dolfinx
+from sods_packages.imported.nix_dolibarr import nix_dolibarr
 from sods_packages.imported.nix_dolmen import nix_dolmen
 from sods_packages.imported.nix_dolmen_loop import nix_dolmen_loop
 from sods_packages.imported.nix_dolmen_type import nix_dolmen_type
+from sods_packages.imported.nix_dolphin_emu import nix_dolphin_emu
+from sods_packages.imported.nix_dolphin_emu_primehack import nix_dolphin_emu_primehack
+from sods_packages.imported.nix_dolt import nix_dolt
+from sods_packages.imported.nix_domain_check import nix_domain_check
 from sods_packages.imported.nix_domain_local_await import nix_domain_local_await
 from sods_packages.imported.nix_domain_name import nix_domain_name
 from sods_packages.imported.nix_domain_shims import nix_domain_shims
+from sods_packages.imported.nix_domination import nix_domination
+from sods_packages.imported.nix_domine import nix_domine
+from sods_packages.imported.nix_domino_chain import nix_domino_chain
+from sods_packages.imported.nix_domoticz import nix_domoticz
+from sods_packages.imported.nix_donkey import nix_donkey
+from sods_packages.imported.nix_donpapi import nix_donpapi
+from sods_packages.imported.nix_doodle import nix_doodle
+from sods_packages.imported.nix_dooit import nix_dooit
+from sods_packages.imported.nix_dooit_extras import nix_dooit_extras
+from sods_packages.imported.nix_dool import nix_dool
+from sods_packages.imported.nix_doom_bcc import nix_doom_bcc
+from sods_packages.imported.nix_doomretro import nix_doomretro
+from sods_packages.imported.nix_doomrunner import nix_doomrunner
+from sods_packages.imported.nix_doomseeker import nix_doomseeker
+from sods_packages.imported.nix_doona import nix_doona
+from sods_packages.imported.nix_door_knocker import nix_door_knocker
+from sods_packages.imported.nix_dopamine import nix_dopamine
+from sods_packages.imported.nix_dopewars import nix_dopewars
+from sods_packages.imported.nix_doppler import nix_doppler
 from sods_packages.imported.nix_dos2unix import nix_dos2unix
 from sods_packages.imported.nix_dosfstools import nix_dosfstools
 from sods_packages.imported.nix_dotconf import nix_dotconf
@@ -5935,6 +5959,7 @@ from sods_packages.imported.nix_fpc import nix_fpc
 from sods_packages.imported.nix_fpc_binary import nix_fpc_binary
 from sods_packages.imported.nix_free import nix_free
 from sods_packages.imported.nix_freealut import nix_freealut
+from sods_packages.imported.nix_freefont_ttf import nix_freefont_ttf
 from sods_packages.imported.nix_freeglut import nix_freeglut
 from sods_packages.imported.nix_freeglut_mupdf import nix_freeglut_mupdf
 from sods_packages.imported.nix_freeipmi import nix_freeipmi
@@ -6633,6 +6658,7 @@ from sods_packages.imported.nix_libewf_legacy import nix_libewf_legacy
 from sods_packages.imported.nix_libexecinfo import nix_libexecinfo
 from sods_packages.imported.nix_libexif import nix_libexif
 from sods_packages.imported.nix_libexsid import nix_libexsid
+from sods_packages.imported.nix_libextractor import nix_libextractor
 from sods_packages.imported.nix_libfabric import nix_libfabric
 from sods_packages.imported.nix_libfaketime import nix_libfaketime
 from sods_packages.imported.nix_libffcall import nix_libffcall
@@ -6838,6 +6864,7 @@ from sods_packages.imported.nix_libspatialite import nix_libspatialite
 from sods_packages.imported.nix_libspectre import nix_libspectre
 from sods_packages.imported.nix_libspelling import nix_libspelling
 from sods_packages.imported.nix_libspnav import nix_libspnav
+from sods_packages.imported.nix_libspng import nix_libspng
 from sods_packages.imported.nix_libsrs2 import nix_libsrs2
 from sods_packages.imported.nix_libsrtp import nix_libsrtp
 from sods_packages.imported.nix_libssh import nix_libssh
@@ -7608,6 +7635,7 @@ from sods_packages.imported.nix_postgresql_libpq import nix_postgresql_libpq
 from sods_packages.imported.nix_postgresql_libpq_pkgconfig import nix_postgresql_libpq_pkgconfig
 from sods_packages.imported.nix_postgresql_simple import nix_postgresql_simple
 from sods_packages.imported.nix_potrace import nix_potrace
+from sods_packages.imported.nix_povray import nix_povray
 from sods_packages.imported.nix_pp import nix_pp
 from sods_packages.imported.nix_pp_loc import nix_pp_loc
 from sods_packages.imported.nix_ppl import nix_ppl
@@ -14551,12 +14579,36 @@ PACKAGES: Map[str, Package] = Map([
   ('dokuwiki', nix_dokuwiki),
   ('dolbybcsoftwaredecode', nix_dolbybcsoftwaredecode),
   ('dolfinx', nix_dolfinx),
+  ('dolibarr', nix_dolibarr),
   ('dolmen', nix_dolmen),
   ('dolmen_loop', nix_dolmen_loop),
   ('dolmen_type', nix_dolmen_type),
+  ('dolphin-emu', nix_dolphin_emu),
+  ('dolphin-emu-primehack', nix_dolphin_emu_primehack),
+  ('dolt', nix_dolt),
+  ('domain-check', nix_domain_check),
   ('domain-local-await', nix_domain_local_await),
   ('domain-name', nix_domain_name),
   ('domain_shims', nix_domain_shims),
+  ('domination', nix_domination),
+  ('domine', nix_domine),
+  ('domino-chain', nix_domino_chain),
+  ('domoticz', nix_domoticz),
+  ('donkey', nix_donkey),
+  ('donpapi', nix_donpapi),
+  ('doodle', nix_doodle),
+  ('dooit', nix_dooit),
+  ('dooit-extras', nix_dooit_extras),
+  ('dool', nix_dool),
+  ('doom-bcc', nix_doom_bcc),
+  ('doomretro', nix_doomretro),
+  ('doomrunner', nix_doomrunner),
+  ('doomseeker', nix_doomseeker),
+  ('doona', nix_doona),
+  ('door-knocker', nix_door_knocker),
+  ('dopamine', nix_dopamine),
+  ('dopewars', nix_dopewars),
+  ('doppler', nix_doppler),
   ('dos2unix', nix_dos2unix),
   ('dosfstools', nix_dosfstools),
   ('dotconf', nix_dotconf),
@@ -14756,6 +14808,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fpc-binary', nix_fpc_binary),
   ('free', nix_free),
   ('freealut', nix_freealut),
+  ('freefont-ttf', nix_freefont_ttf),
   ('freeglut', nix_freeglut),
   ('freeglut-mupdf', nix_freeglut_mupdf),
   ('freeipmi', nix_freeipmi),
@@ -15454,6 +15507,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libexecinfo', nix_libexecinfo),
   ('libexif', nix_libexif),
   ('libexsid', nix_libexsid),
+  ('libextractor', nix_libextractor),
   ('libfabric', nix_libfabric),
   ('libfaketime', nix_libfaketime),
   ('libffcall', nix_libffcall),
@@ -15659,6 +15713,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libspectre', nix_libspectre),
   ('libspelling', nix_libspelling),
   ('libspnav', nix_libspnav),
+  ('libspng', nix_libspng),
   ('libsrs2', nix_libsrs2),
   ('libsrtp', nix_libsrtp),
   ('libssh', nix_libssh),
@@ -16429,6 +16484,7 @@ PACKAGES: Map[str, Package] = Map([
   ('postgresql-libpq-pkgconfig', nix_postgresql_libpq_pkgconfig),
   ('postgresql-simple', nix_postgresql_simple),
   ('potrace', nix_potrace),
+  ('povray', nix_povray),
   ('pp', nix_pp),
   ('pp_loc', nix_pp_loc),
   ('ppl', nix_ppl),
