@@ -1,0 +1,47 @@
+{
+  "attr": "copyPkgconfigItems",
+  "error": "copy-pkg-config-items-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "copy-pkg-config-items-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/8g7r32wixsnmhvgrqsnk3riq58n64ffx-copy-pkg-config-items-hook.drv": {
+        "attr": "copy-pkg-config-items-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/8g7r32wixsnmhvgrqsnk3riq58n64ffx-copy-pkg-config-items-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "copy-pkg-config-items-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "copy-pkg-config-items-hook",
+        "source": null,
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/8g7r32wixsnmhvgrqsnk3riq58n64ffx-copy-pkg-config-items-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "copy-pkg-config-items-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "copy-pkg-config-items-hook",
+    "source": null,
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

@@ -1,0 +1,47 @@
+{
+  "attr": "checkPhaseThreadLimitHook",
+  "error": "check-phase-thread-limit-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "check-phase-thread-limit-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/y99h15rk21jnmd8jizn4nkc6l0mcybzl-check-phase-thread-limit-hook.drv": {
+        "attr": "check-phase-thread-limit-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/y99h15rk21jnmd8jizn4nkc6l0mcybzl-check-phase-thread-limit-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "check-phase-thread-limit-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "check-phase-thread-limit-hook",
+        "source": null,
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/y99h15rk21jnmd8jizn4nkc6l0mcybzl-check-phase-thread-limit-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "check-phase-thread-limit-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "check-phase-thread-limit-hook",
+    "source": null,
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

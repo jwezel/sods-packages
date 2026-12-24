@@ -125,6 +125,7 @@ from sods_packages.imported.nix_Business_ISBN_Data import nix_Business_ISBN_Data
 from sods_packages.imported.nix_Business_ISMN import nix_Business_ISMN
 from sods_packages.imported.nix_Business_ISSN import nix_Business_ISSN
 from sods_packages.imported.nix_CEmu import nix_CEmu
+from sods_packages.imported.nix_CLPS2C_Compiler import nix_CLPS2C_Compiler
 from sods_packages.imported.nix_CLProver import nix_CLProver
 from sods_packages.imported.nix_CPAN_Meta_Check import nix_CPAN_Meta_Check
 from sods_packages.imported.nix_CUnit import nix_CUnit
@@ -3278,6 +3279,8 @@ from sods_packages.imported.nix_ccze import nix_ccze
 from sods_packages.imported.nix_cd_discid import nix_cd_discid
 from sods_packages.imported.nix_cd_hit import nix_cd_hit
 from sods_packages.imported.nix_cdb import nix_cdb
+from sods_packages.imported.nix_cddl import nix_cddl
+from sods_packages.imported.nix_cddlc import nix_cddlc
 from sods_packages.imported.nix_cddlib import nix_cddlib
 from sods_packages.imported.nix_cde import nix_cde
 from sods_packages.imported.nix_cdecl import nix_cdecl
@@ -3305,6 +3308,7 @@ from sods_packages.imported.nix_cdxgen import nix_cdxgen
 from sods_packages.imported.nix_cdxj_indexer import nix_cdxj_indexer
 from sods_packages.imported.nix_cecdaemon import nix_cecdaemon
 from sods_packages.imported.nix_cedar import nix_cedar
+from sods_packages.imported.nix_ceedling import nix_ceedling
 from sods_packages.imported.nix_cef_binary import nix_cef_binary
 from sods_packages.imported.nix_cegui import nix_cegui
 from sods_packages.imported.nix_cel_go import nix_cel_go
@@ -3368,6 +3372,7 @@ from sods_packages.imported.nix_cfitsio import nix_cfitsio
 from sods_packages.imported.nix_cflow import nix_cflow
 from sods_packages.imported.nix_cfm import nix_cfm
 from sods_packages.imported.nix_cfn_changeset_viewer import nix_cfn_changeset_viewer
+from sods_packages.imported.nix_cfn_nag import nix_cfn_nag
 from sods_packages.imported.nix_cfonts import nix_cfonts
 from sods_packages.imported.nix_cfr import nix_cfr
 from sods_packages.imported.nix_cfripper import nix_cfripper
@@ -3457,6 +3462,7 @@ from sods_packages.imported.nix_checksec import nix_checksec
 from sods_packages.imported.nix_checkstyle import nix_checkstyle
 from sods_packages.imported.nix_cheese import nix_cheese
 from sods_packages.imported.nix_cheesecutter import nix_cheesecutter
+from sods_packages.imported.nix_chef_cli import nix_chef_cli
 from sods_packages.imported.nix_chelf import nix_chelf
 from sods_packages.imported.nix_chemacs2 import nix_chemacs2
 from sods_packages.imported.nix_cherry import nix_cherry
@@ -3779,6 +3785,7 @@ from sods_packages.imported.nix_cmrc import nix_cmrc
 from sods_packages.imported.nix_cmrt import nix_cmrt
 from sods_packages.imported.nix_cmst import nix_cmst
 from sods_packages.imported.nix_cmt import nix_cmt
+from sods_packages.imported.nix_cmucl_binary import nix_cmucl_binary
 from sods_packages.imported.nix_cmus import nix_cmus
 from sods_packages.imported.nix_cmusfm import nix_cmusfm
 from sods_packages.imported.nix_cni import nix_cni
@@ -3867,6 +3874,7 @@ from sods_packages.imported.nix_codebook import nix_codebook
 from sods_packages.imported.nix_codebraid import nix_codebraid
 from sods_packages.imported.nix_codebuff import nix_codebuff
 from sods_packages.imported.nix_codec2 import nix_codec2
+from sods_packages.imported.nix_codechecker import nix_codechecker
 from sods_packages.imported.nix_codechecker_unwrapped import nix_codechecker_unwrapped
 from sods_packages.imported.nix_codecov_cli import nix_codecov_cli
 from sods_packages.imported.nix_codecrafters_cli import nix_codecrafters_cli
@@ -3944,6 +3952,7 @@ from sods_packages.imported.nix_colorfuldarkglobal6_kde import nix_colorfuldarkg
 from sods_packages.imported.nix_colorgrind import nix_colorgrind
 from sods_packages.imported.nix_colorized_logs import nix_colorized_logs
 from sods_packages.imported.nix_colorless import nix_colorless
+from sods_packages.imported.nix_colorls import nix_colorls
 from sods_packages.imported.nix_colormake import nix_colormake
 from sods_packages.imported.nix_colorpanes import nix_colorpanes
 from sods_packages.imported.nix_colort import nix_colort
@@ -3951,6 +3960,7 @@ from sods_packages.imported.nix_colorz import nix_colorz
 from sods_packages.imported.nix_colour import nix_colour
 from sods_packages.imported.nix_coloursum import nix_coloursum
 from sods_packages.imported.nix_colstr import nix_colstr
+from sods_packages.imported.nix_coltrane import nix_coltrane
 from sods_packages.imported.nix_comaps import nix_comaps
 from sods_packages.imported.nix_combinatorial_designs import nix_combinatorial_designs
 from sods_packages.imported.nix_comby import nix_comby
@@ -4002,11 +4012,13 @@ from sods_packages.imported.nix_communique import nix_communique
 from sods_packages.imported.nix_comodoro import nix_comodoro
 from sods_packages.imported.nix_comonad import nix_comonad
 from sods_packages.imported.nix_compare50 import nix_compare50
+from sods_packages.imported.nix_compass import nix_compass
 from sods_packages.imported.nix_compcert import nix_compcert
 from sods_packages.imported.nix_compdb import nix_compdb
 from sods_packages.imported.nix_compile_daemon import nix_compile_daemon
 from sods_packages.imported.nix_compiledb import nix_compiledb
 from sods_packages.imported.nix_complete_alias import nix_complete_alias
+from sods_packages.imported.nix_completely import nix_completely
 from sods_packages.imported.nix_complexity import nix_complexity
 from sods_packages.imported.nix_complgen import nix_complgen
 from sods_packages.imported.nix_compose2nix import nix_compose2nix
@@ -4127,6 +4139,7 @@ from sods_packages.imported.nix_copr_cli import nix_copr_cli
 from sods_packages.imported.nix_copybara import nix_copybara
 from sods_packages.imported.nix_copygen import nix_copygen
 from sods_packages.imported.nix_copyparty import nix_copyparty
+from sods_packages.imported.nix_copyparty_full_buggy import nix_copyparty_full_buggy
 from sods_packages.imported.nix_coq import nix_coq
 from sods_packages.imported.nix_coq2html import nix_coq2html
 from sods_packages.imported.nix_core import nix_core
@@ -6897,6 +6910,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Business-ISMN', nix_Business_ISMN),
   ('Business-ISSN', nix_Business_ISSN),
   ('CEmu', nix_CEmu),
+  ('CLPS2C-Compiler', nix_CLPS2C_Compiler),
   ('CLProver++', nix_CLProver),
   ('CPAN-Meta-Check', nix_CPAN_Meta_Check),
   ('CUnit', nix_CUnit),
@@ -10050,6 +10064,8 @@ PACKAGES: Map[str, Package] = Map([
   ('cd-discid', nix_cd_discid),
   ('cd-hit', nix_cd_hit),
   ('cdb', nix_cdb),
+  ('cddl', nix_cddl),
+  ('cddlc', nix_cddlc),
   ('cddlib', nix_cddlib),
   ('cde', nix_cde),
   ('cdecl', nix_cdecl),
@@ -10077,6 +10093,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cdxj-indexer', nix_cdxj_indexer),
   ('cecdaemon', nix_cecdaemon),
   ('cedar', nix_cedar),
+  ('ceedling', nix_ceedling),
   ('cef-binary', nix_cef_binary),
   ('cegui', nix_cegui),
   ('cel-go', nix_cel_go),
@@ -10140,6 +10157,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cflow', nix_cflow),
   ('cfm', nix_cfm),
   ('cfn-changeset-viewer', nix_cfn_changeset_viewer),
+  ('cfn-nag', nix_cfn_nag),
   ('cfonts', nix_cfonts),
   ('cfr', nix_cfr),
   ('cfripper', nix_cfripper),
@@ -10229,6 +10247,7 @@ PACKAGES: Map[str, Package] = Map([
   ('checkstyle', nix_checkstyle),
   ('cheese', nix_cheese),
   ('cheesecutter', nix_cheesecutter),
+  ('chef-cli', nix_chef_cli),
   ('chelf', nix_chelf),
   ('chemacs2', nix_chemacs2),
   ('cherry', nix_cherry),
@@ -10551,6 +10570,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cmrt', nix_cmrt),
   ('cmst', nix_cmst),
   ('cmt', nix_cmt),
+  ('cmucl-binary', nix_cmucl_binary),
   ('cmus', nix_cmus),
   ('cmusfm', nix_cmusfm),
   ('cni', nix_cni),
@@ -10639,6 +10659,7 @@ PACKAGES: Map[str, Package] = Map([
   ('codebraid', nix_codebraid),
   ('codebuff', nix_codebuff),
   ('codec2', nix_codec2),
+  ('codechecker', nix_codechecker),
   ('codechecker-unwrapped', nix_codechecker_unwrapped),
   ('codecov-cli', nix_codecov_cli),
   ('codecrafters-cli', nix_codecrafters_cli),
@@ -10716,6 +10737,7 @@ PACKAGES: Map[str, Package] = Map([
   ('colorgrind', nix_colorgrind),
   ('colorized-logs', nix_colorized_logs),
   ('colorless', nix_colorless),
+  ('colorls', nix_colorls),
   ('colormake', nix_colormake),
   ('colorpanes', nix_colorpanes),
   ('colort', nix_colort),
@@ -10723,6 +10745,7 @@ PACKAGES: Map[str, Package] = Map([
   ('colour', nix_colour),
   ('coloursum', nix_coloursum),
   ('colstr', nix_colstr),
+  ('coltrane', nix_coltrane),
   ('comaps', nix_comaps),
   ('combinatorial_designs', nix_combinatorial_designs),
   ('comby', nix_comby),
@@ -10774,11 +10797,13 @@ PACKAGES: Map[str, Package] = Map([
   ('comodoro', nix_comodoro),
   ('comonad', nix_comonad),
   ('compare50', nix_compare50),
+  ('compass', nix_compass),
   ('compcert', nix_compcert),
   ('compdb', nix_compdb),
   ('compile-daemon', nix_compile_daemon),
   ('compiledb', nix_compiledb),
   ('complete-alias', nix_complete_alias),
+  ('completely', nix_completely),
   ('complexity', nix_complexity),
   ('complgen', nix_complgen),
   ('compose2nix', nix_compose2nix),
@@ -10899,6 +10924,7 @@ PACKAGES: Map[str, Package] = Map([
   ('copybara', nix_copybara),
   ('copygen', nix_copygen),
   ('copyparty', nix_copyparty),
+  ('copyparty-full-buggy', nix_copyparty_full_buggy),
   ('coq', nix_coq),
   ('coq2html', nix_coq2html),
   ('core', nix_core),
