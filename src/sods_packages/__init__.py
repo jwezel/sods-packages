@@ -1481,6 +1481,7 @@ from sods_packages.imported.nix_ain import nix_ain
 from sods_packages.imported.nix_aioblescan import nix_aioblescan
 from sods_packages.imported.nix_aiodns import nix_aiodns
 from sods_packages.imported.nix_aiodnsbrute import nix_aiodnsbrute
+from sods_packages.imported.nix_aiofiles import nix_aiofiles
 from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
 from sods_packages.imported.nix_aiohttp import nix_aiohttp
 from sods_packages.imported.nix_aioresponses import nix_aioresponses
@@ -2248,7 +2249,9 @@ from sods_packages.imported.nix_audiobookshelf import nix_audiobookshelf
 from sods_packages.imported.nix_audiofile import nix_audiofile
 from sods_packages.imported.nix_audiomatch import nix_audiomatch
 from sods_packages.imported.nix_audion import nix_audion
+from sods_packages.imported.nix_audioop_lts import nix_audioop_lts
 from sods_packages.imported.nix_audioreach_topology import nix_audioreach_topology
+from sods_packages.imported.nix_audioread import nix_audioread
 from sods_packages.imported.nix_audiosource import nix_audiosource
 from sods_packages.imported.nix_audiothekar import nix_audiothekar
 from sods_packages.imported.nix_audiowaveform import nix_audiowaveform
@@ -5417,6 +5420,7 @@ from sods_packages.imported.nix_depot_cli import nix_depot_cli
 from sods_packages.imported.nix_depotdownloader import nix_depotdownloader
 from sods_packages.imported.nix_depr import nix_depr
 from sods_packages.imported.nix_deprecated import nix_deprecated
+from sods_packages.imported.nix_deprecation import nix_deprecation
 from sods_packages.imported.nix_deps_fnl import nix_deps_fnl
 from sods_packages.imported.nix_depthcharge_tools import nix_depthcharge_tools
 from sods_packages.imported.nix_deptry import nix_deptry
@@ -6101,10 +6105,31 @@ from sods_packages.imported.nix_dyn import nix_dyn
 from sods_packages.imported.nix_dynacat import nix_dynacat
 from sods_packages.imported.nix_dynamic_colors import nix_dynamic_colors
 from sods_packages.imported.nix_dynamips import nix_dynamips
+from sods_packages.imported.nix_dynamodb_local import nix_dynamodb_local
 from sods_packages.imported.nix_dynarmic import nix_dynarmic
 from sods_packages.imported.nix_dyncall import nix_dyncall
+from sods_packages.imported.nix_dyndnsc import nix_dyndnsc
+from sods_packages.imported.nix_dynein import nix_dynein
+from sods_packages.imported.nix_dynisland import nix_dynisland
+from sods_packages.imported.nix_dysk import nix_dysk
 from sods_packages.imported.nix_dysnomia import nix_dysnomia
+from sods_packages.imported.nix_dzen2 import nix_dzen2
+from sods_packages.imported.nix_e_imzo import nix_e_imzo
+from sods_packages.imported.nix_e_imzo_manager import nix_e_imzo_manager
+from sods_packages.imported.nix_e16 import nix_e16
+from sods_packages.imported.nix_e1s import nix_e1s
 from sods_packages.imported.nix_e2fsprogs import nix_e2fsprogs
+from sods_packages.imported.nix_e2tools import nix_e2tools
+from sods_packages.imported.nix_e57inspector import nix_e57inspector
+from sods_packages.imported.nix_ea import nix_ea
+from sods_packages.imported.nix_each import nix_each
+from sods_packages.imported.nix_eaglemode import nix_eaglemode
+from sods_packages.imported.nix_ear2ctl import nix_ear2ctl
+from sods_packages.imported.nix_earbuds import nix_earbuds
+from sods_packages.imported.nix_earlybird import nix_earlybird
+from sods_packages.imported.nix_earlyoom import nix_earlyoom
+from sods_packages.imported.nix_eartag import nix_eartag
+from sods_packages.imported.nix_earthbuild import nix_earthbuild
 from sods_packages.imported.nix_easy_file import nix_easy_file
 from sods_packages.imported.nix_ebook_tools import nix_ebook_tools
 from sods_packages.imported.nix_ech_config import nix_ech_config
@@ -6172,6 +6197,7 @@ from sods_packages.imported.nix_extlib import nix_extlib
 from sods_packages.imported.nix_extra import nix_extra
 from sods_packages.imported.nix_extra_cmake_modules import nix_extra_cmake_modules
 from sods_packages.imported.nix_extractpdfmark import nix_extractpdfmark
+from sods_packages.imported.nix_eyed3 import nix_eyed3
 from sods_packages.imported.nix_faac import nix_faac
 from sods_packages.imported.nix_faad2 import nix_faad2
 from sods_packages.imported.nix_fabric import nix_fabric
@@ -8093,6 +8119,7 @@ from sods_packages.imported.nix_pwdlib import nix_pwdlib
 from sods_packages.imported.nix_py import nix_py
 from sods_packages.imported.nix_py_cpuinfo2 import nix_py_cpuinfo2
 from sods_packages.imported.nix_pyaaf2 import nix_pyaaf2
+from sods_packages.imported.nix_pyacoustid import nix_pyacoustid
 from sods_packages.imported.nix_pyarrow import nix_pyarrow
 from sods_packages.imported.nix_pyasn1 import nix_pyasn1
 from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
@@ -8162,6 +8189,7 @@ from sods_packages.imported.nix_pyside6 import nix_pyside6
 from sods_packages.imported.nix_pysocks import nix_pysocks
 from sods_packages.imported.nix_pystemmer import nix_pystemmer
 from sods_packages.imported.nix_pystring import nix_pystring
+from sods_packages.imported.nix_pytaglib import nix_pytaglib
 from sods_packages.imported.nix_pytest import nix_pytest
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_pytest_bdd import nix_pytest_bdd
@@ -8204,6 +8232,7 @@ from sods_packages.imported.nix_python_dbusmock import nix_python_dbusmock
 from sods_packages.imported.nix_python_discovery import nix_python_discovery
 from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
 from sods_packages.imported.nix_python_lorem import nix_python_lorem
+from sods_packages.imported.nix_python_magic import nix_python_magic
 from sods_packages.imported.nix_python_memcached import nix_python_memcached
 from sods_packages.imported.nix_python_multipart import nix_python_multipart
 from sods_packages.imported.nix_python_ulid import nix_python_ulid
@@ -8643,7 +8672,10 @@ from sods_packages.imported.nix_ssl import nix_ssl
 from sods_packages.imported.nix_sssd import nix_sssd
 from sods_packages.imported.nix_stack_data import nix_stack_data
 from sods_packages.imported.nix_stanc import nix_stanc
+from sods_packages.imported.nix_standard_aifc import nix_standard_aifc
+from sods_packages.imported.nix_standard_chunk import nix_standard_chunk
 from sods_packages.imported.nix_standard_pkg_resources import nix_standard_pkg_resources
+from sods_packages.imported.nix_standard_sunau import nix_standard_sunau
 from sods_packages.imported.nix_starlark import nix_starlark
 from sods_packages.imported.nix_starlette import nix_starlette
 from sods_packages.imported.nix_statistics import nix_statistics
@@ -10698,6 +10730,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aioblescan', nix_aioblescan),
   ('aiodns', nix_aiodns),
   ('aiodnsbrute', nix_aiodnsbrute),
+  ('aiofiles', nix_aiofiles),
   ('aiohappyeyeballs', nix_aiohappyeyeballs),
   ('aiohttp', nix_aiohttp),
   ('aioresponses', nix_aioresponses),
@@ -11465,7 +11498,9 @@ PACKAGES: Map[str, Package] = Map([
   ('audiofile', nix_audiofile),
   ('audiomatch', nix_audiomatch),
   ('audion', nix_audion),
+  ('audioop-lts', nix_audioop_lts),
   ('audioreach-topology', nix_audioreach_topology),
+  ('audioread', nix_audioread),
   ('audiosource', nix_audiosource),
   ('audiothekar', nix_audiothekar),
   ('audiowaveform', nix_audiowaveform),
@@ -14634,6 +14669,7 @@ PACKAGES: Map[str, Package] = Map([
   ('depotdownloader', nix_depotdownloader),
   ('depr', nix_depr),
   ('deprecated', nix_deprecated),
+  ('deprecation', nix_deprecation),
   ('deps.fnl', nix_deps_fnl),
   ('depthcharge-tools', nix_depthcharge_tools),
   ('deptry', nix_deptry),
@@ -15318,10 +15354,31 @@ PACKAGES: Map[str, Package] = Map([
   ('dynacat', nix_dynacat),
   ('dynamic-colors', nix_dynamic_colors),
   ('dynamips', nix_dynamips),
+  ('dynamodb-local', nix_dynamodb_local),
   ('dynarmic', nix_dynarmic),
   ('dyncall', nix_dyncall),
+  ('dyndnsc', nix_dyndnsc),
+  ('dynein', nix_dynein),
+  ('dynisland', nix_dynisland),
+  ('dysk', nix_dysk),
   ('dysnomia', nix_dysnomia),
+  ('dzen2', nix_dzen2),
+  ('e-imzo', nix_e_imzo),
+  ('e-imzo-manager', nix_e_imzo_manager),
+  ('e16', nix_e16),
+  ('e1s', nix_e1s),
   ('e2fsprogs', nix_e2fsprogs),
+  ('e2tools', nix_e2tools),
+  ('e57inspector', nix_e57inspector),
+  ('ea', nix_ea),
+  ('each', nix_each),
+  ('eaglemode', nix_eaglemode),
+  ('ear2ctl', nix_ear2ctl),
+  ('earbuds', nix_earbuds),
+  ('earlybird', nix_earlybird),
+  ('earlyoom', nix_earlyoom),
+  ('eartag', nix_eartag),
+  ('earthbuild', nix_earthbuild),
   ('easy-file', nix_easy_file),
   ('ebook-tools', nix_ebook_tools),
   ('ech-config', nix_ech_config),
@@ -15389,6 +15446,7 @@ PACKAGES: Map[str, Package] = Map([
   ('extra', nix_extra),
   ('extra-cmake-modules', nix_extra_cmake_modules),
   ('extractpdfmark', nix_extractpdfmark),
+  ('eyed3', nix_eyed3),
   ('faac', nix_faac),
   ('faad2', nix_faad2),
   ('fabric', nix_fabric),
@@ -17310,6 +17368,7 @@ PACKAGES: Map[str, Package] = Map([
   ('py', nix_py),
   ('py-cpuinfo2', nix_py_cpuinfo2),
   ('pyaaf2', nix_pyaaf2),
+  ('pyacoustid', nix_pyacoustid),
   ('pyarrow', nix_pyarrow),
   ('pyasn1', nix_pyasn1),
   ('pyasn1-modules', nix_pyasn1_modules),
@@ -17379,6 +17438,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pysocks', nix_pysocks),
   ('pystemmer', nix_pystemmer),
   ('pystring', nix_pystring),
+  ('pytaglib', nix_pytaglib),
   ('pytest', nix_pytest),
   ('pytest-asyncio', nix_pytest_asyncio),
   ('pytest-bdd', nix_pytest_bdd),
@@ -17421,6 +17481,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-discovery', nix_python_discovery),
   ('python-dotenv', nix_python_dotenv),
   ('python-lorem', nix_python_lorem),
+  ('python-magic', nix_python_magic),
   ('python-memcached', nix_python_memcached),
   ('python-multipart', nix_python_multipart),
   ('python-ulid', nix_python_ulid),
@@ -17860,7 +17921,10 @@ PACKAGES: Map[str, Package] = Map([
   ('sssd', nix_sssd),
   ('stack-data', nix_stack_data),
   ('stanc', nix_stanc),
+  ('standard-aifc', nix_standard_aifc),
+  ('standard-chunk', nix_standard_chunk),
   ('standard-pkg-resources', nix_standard_pkg_resources),
+  ('standard-sunau', nix_standard_sunau),
   ('starlark', nix_starlark),
   ('starlette', nix_starlette),
   ('statistics', nix_statistics),

@@ -19,7 +19,7 @@ nix_e2fsprogs = package(
     name='e2fsprogs-1.47.4.tar.xz',
     sha256='02yvx19qc43x3rzsi1fc192850wlna1xj65ksfihdq6vrf4g6nzx',
     url='https://cdn.kernel.org/pub/linux/kernel/people/tytso/e2fsprogs/v1.47.4/e2fsprogs-1.47.4.tar.xz',
-    urls=('http://linux-kernel.uio.no/pub/linux/kernel/people/tytso/e2fsprogs/v1.47.4/e2fsprogs-1.47.4.tar.xz',),
+    urls=('http://linux-kernel.uio.no/pub/linux/kernel/people/tytso/e2fsprogs/v1.47.4/e2fsprogs-1.47.4.tar.xz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.kernel.org/pub/linux/kernel/people/tytso/e2fsprogs/v1.47.4/e2fsprogs-1.47.4.tar.xz'),
   ),
   build_system=gnu_build_system,
   outputs=('bin', 'dev', 'out', 'man', 'info', 'scripts', 'fuse2fs'),
