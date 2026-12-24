@@ -1589,6 +1589,7 @@ from sods_packages.imported.nix_arcticons_sans import nix_arcticons_sans
 from sods_packages.imported.nix_ardopc import nix_ardopc
 from sods_packages.imported.nix_ardour import nix_ardour
 from sods_packages.imported.nix_ardugotools import nix_ardugotools
+from sods_packages.imported.nix_arduino import nix_arduino
 from sods_packages.imported.nix_arduino_ci import nix_arduino_ci
 from sods_packages.imported.nix_arduino_core import nix_arduino_core
 from sods_packages.imported.nix_arduino_create_agent import nix_arduino_create_agent
@@ -8378,6 +8379,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ardopc', nix_ardopc),
   ('ardour', nix_ardour),
   ('ardugotools', nix_ardugotools),
+  ('arduino', nix_arduino),
   ('arduino-ci', nix_arduino_ci),
   ('arduino-core', nix_arduino_core),
   ('arduino-create-agent', nix_arduino_create_agent),
