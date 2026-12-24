@@ -1,0 +1,59 @@
+{
+  "attr": "dxvk",
+  "error": "dxvk: missing source metadata",
+  "metadata": {
+    "attr": "dxvk",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/4qhri26sfrnkgqczm56f7sgi9j0ys97f-dxvk-3.1.1.drv": {
+        "attr": "dxvk",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Setup script for DXVK",
+        "doCheck": false,
+        "drvPath": "/nix/store/4qhri26sfrnkgqczm56f7sgi9j0ys97f-dxvk-3.1.1.drv",
+        "homepage": "https://github.com/doitsujin/dxvk",
+        "license": "Zlib",
+        "name": "dxvk-3.1.1",
+        "outputs": [
+          "out",
+          "bin",
+          "lib"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "i686-linux",
+          "x86_64-linux"
+        ],
+        "pname": "dxvk",
+        "source": null,
+        "sourceReason": "missing",
+        "version": "3.1.1"
+      }
+    },
+    "description": "Setup script for DXVK",
+    "doCheck": false,
+    "drvPath": "/nix/store/4qhri26sfrnkgqczm56f7sgi9j0ys97f-dxvk-3.1.1.drv",
+    "homepage": "https://github.com/doitsujin/dxvk",
+    "license": "Zlib",
+    "name": "dxvk-3.1.1",
+    "outputs": [
+      "out",
+      "bin",
+      "lib"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "i686-linux",
+      "x86_64-linux"
+    ],
+    "pname": "dxvk",
+    "source": null,
+    "sourceReason": "missing",
+    "version": "3.1.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

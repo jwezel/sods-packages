@@ -6087,8 +6087,20 @@ from sods_packages.imported.nix_dwlb import nix_dwlb
 from sods_packages.imported.nix_dwm import nix_dwm
 from sods_packages.imported.nix_dwm_status import nix_dwm_status
 from sods_packages.imported.nix_dwmbar import nix_dwmbar
+from sods_packages.imported.nix_dwmblocks import nix_dwmblocks
+from sods_packages.imported.nix_dwproton_bin import nix_dwproton_bin
+from sods_packages.imported.nix_dwt1_shell_color_scripts import nix_dwt1_shell_color_scripts
 from sods_packages.imported.nix_dwz import nix_dwz
+from sods_packages.imported.nix_dxa import nix_dxa
+from sods_packages.imported.nix_dxvk import nix_dxvk
+from sods_packages.imported.nix_dxx_rebirth import nix_dxx_rebirth
+from sods_packages.imported.nix_dydisnix import nix_dydisnix
+from sods_packages.imported.nix_dyff import nix_dyff
+from sods_packages.imported.nix_dylib import nix_dylib
 from sods_packages.imported.nix_dyn import nix_dyn
+from sods_packages.imported.nix_dynacat import nix_dynacat
+from sods_packages.imported.nix_dynamic_colors import nix_dynamic_colors
+from sods_packages.imported.nix_dynamips import nix_dynamips
 from sods_packages.imported.nix_dynarmic import nix_dynarmic
 from sods_packages.imported.nix_dyncall import nix_dyncall
 from sods_packages.imported.nix_dysnomia import nix_dysnomia
@@ -15292,8 +15304,20 @@ PACKAGES: Map[str, Package] = Map([
   ('dwm', nix_dwm),
   ('dwm-status', nix_dwm_status),
   ('dwmbar', nix_dwmbar),
+  ('dwmblocks', nix_dwmblocks),
+  ('dwproton-bin', nix_dwproton_bin),
+  ('dwt1-shell-color-scripts', nix_dwt1_shell_color_scripts),
   ('dwz', nix_dwz),
+  ('dxa', nix_dxa),
+  ('dxvk', nix_dxvk),
+  ('dxx-rebirth', nix_dxx_rebirth),
+  ('dydisnix', nix_dydisnix),
+  ('dyff', nix_dyff),
+  ('dylib', nix_dylib),
   ('dyn', nix_dyn),
+  ('dynacat', nix_dynacat),
+  ('dynamic-colors', nix_dynamic_colors),
+  ('dynamips', nix_dynamips),
   ('dynarmic', nix_dynarmic),
   ('dyncall', nix_dyncall),
   ('dysnomia', nix_dysnomia),
