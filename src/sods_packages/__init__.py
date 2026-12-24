@@ -219,6 +219,10 @@ from sods_packages.imported.nix_Cpanel_JSON_XS import nix_Cpanel_JSON_XS
 from sods_packages.imported.nix_CroMagRally import nix_CroMagRally
 from sods_packages.imported.nix_Crypt_Argon2 import nix_Crypt_Argon2
 from sods_packages.imported.nix_Crypt_Bcrypt import nix_Crypt_Bcrypt
+from sods_packages.imported.nix_Crypt_OpenSSL_Bignum import nix_Crypt_OpenSSL_Bignum
+from sods_packages.imported.nix_Crypt_OpenSSL_Guess import nix_Crypt_OpenSSL_Guess
+from sods_packages.imported.nix_Crypt_OpenSSL_RSA import nix_Crypt_OpenSSL_RSA
+from sods_packages.imported.nix_Crypt_OpenSSL_Random import nix_Crypt_OpenSSL_Random
 from sods_packages.imported.nix_Crypt_Passphrase import nix_Crypt_Passphrase
 from sods_packages.imported.nix_Crypt_Passphrase_Argon2 import nix_Crypt_Passphrase_Argon2
 from sods_packages.imported.nix_Crypt_Passphrase_Bcrypt import nix_Crypt_Passphrase_Bcrypt
@@ -227,12 +231,14 @@ from sods_packages.imported.nix_Crypt_Random_TESHA2 import nix_Crypt_Random_TESH
 from sods_packages.imported.nix_Crypt_SSLeay import nix_Crypt_SSLeay
 from sods_packages.imported.nix_Crypt_SysRandom import nix_Crypt_SysRandom
 from sods_packages.imported.nix_CryptSharpStandard import nix_CryptSharpStandard
+from sods_packages.imported.nix_CryptX import nix_CryptX
 from sods_packages.imported.nix_CsvHelper import nix_CsvHelper
 from sods_packages.imported.nix_CycloneDX_Core import nix_CycloneDX_Core
 from sods_packages.imported.nix_CycloneDX_Spdx import nix_CycloneDX_Spdx
 from sods_packages.imported.nix_CycloneDX_Spdx_Interop import nix_CycloneDX_Spdx_Interop
 from sods_packages.imported.nix_CycloneDX_Utils import nix_CycloneDX_Utils
 from sods_packages.imported.nix_DB_File import nix_DB_File
+from sods_packages.imported.nix_DL_POLY_Classic import nix_DL_POLY_Classic
 from sods_packages.imported.nix_Dafny import nix_Dafny
 from sods_packages.imported.nix_Dapper import nix_Dapper
 from sods_packages.imported.nix_Data_Compare import nix_Data_Compare
@@ -269,6 +275,7 @@ from sods_packages.imported.nix_Encode_IMAPUTF7 import nix_Encode_IMAPUTF7
 from sods_packages.imported.nix_Encode_JIS2K import nix_Encode_JIS2K
 from sods_packages.imported.nix_Encode_Locale import nix_Encode_Locale
 from sods_packages.imported.nix_Env_Path import nix_Env_Path
+from sods_packages.imported.nix_Error import nix_Error
 from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
 from sods_packages.imported.nix_Exception_Class import nix_Exception_Class
 from sods_packages.imported.nix_Exporter_Lite import nix_Exporter_Lite
@@ -472,6 +479,7 @@ from sods_packages.imported.nix_LiveChartsCore_SkiaSharpView import nix_LiveChar
 from sods_packages.imported.nix_Log_Log4perl import nix_Log_Log4perl
 from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
 from sods_packages.imported.nix_MIME_Charset import nix_MIME_Charset
+from sods_packages.imported.nix_MIME_tools import nix_MIME_tools
 from sods_packages.imported.nix_MNI_Perllib import nix_MNI_Perllib
 from sods_packages.imported.nix_MRO_Compat import nix_MRO_Compat
 from sods_packages.imported.nix_MSTest import nix_MSTest
@@ -479,7 +487,10 @@ from sods_packages.imported.nix_MSTest_Analyzers import nix_MSTest_Analyzers
 from sods_packages.imported.nix_MSTest_TestAdapter import nix_MSTest_TestAdapter
 from sods_packages.imported.nix_MSTest_TestFramework import nix_MSTest_TestFramework
 from sods_packages.imported.nix_MacBundle import nix_MacBundle
+from sods_packages.imported.nix_Mail_AuthenticationResults import nix_Mail_AuthenticationResults
+from sods_packages.imported.nix_Mail_DKIM import nix_Mail_DKIM
 from sods_packages.imported.nix_MailKit import nix_MailKit
+from sods_packages.imported.nix_MailTools import nix_MailTools
 from sods_packages.imported.nix_Markdig import nix_Markdig
 from sods_packages.imported.nix_Markdig_Signed import nix_Markdig_Signed
 from sods_packages.imported.nix_Material_Avalonia import nix_Material_Avalonia
@@ -685,11 +696,13 @@ from sods_packages.imported.nix_Namotion_Reflection import nix_Namotion_Reflecti
 from sods_packages.imported.nix_Nerdbank_GitVersioning import nix_Nerdbank_GitVersioning
 from sods_packages.imported.nix_Nerdbank_Streams import nix_Nerdbank_Streams
 from sods_packages.imported.nix_Net_DNS import nix_Net_DNS
+from sods_packages.imported.nix_Net_DNS_Resolver_Mock import nix_Net_DNS_Resolver_Mock
 from sods_packages.imported.nix_Net_Domain_TLD import nix_Net_Domain_TLD
 from sods_packages.imported.nix_Net_HTTP import nix_Net_HTTP
 from sods_packages.imported.nix_Net_IDN_Encode import nix_Net_IDN_Encode
 from sods_packages.imported.nix_Net_IP import nix_Net_IP
 from sods_packages.imported.nix_Net_SSLeay import nix_Net_SSLeay
+from sods_packages.imported.nix_Net_Server import nix_Net_Server
 from sods_packages.imported.nix_Net_Codecrete_QrCodeGenerator import nix_Net_Codecrete_QrCodeGenerator
 from sods_packages.imported.nix_NetAddr_IP import nix_NetAddr_IP
 from sods_packages.imported.nix_Newtonsoft_Json import nix_Newtonsoft_Json
@@ -5522,10 +5535,29 @@ from sods_packages.imported.nix_djbdns import nix_djbdns
 from sods_packages.imported.nix_djenrandom import nix_djenrandom
 from sods_packages.imported.nix_djent import nix_djent
 from sods_packages.imported.nix_djgpp import nix_djgpp
+from sods_packages.imported.nix_djhtml import nix_djhtml
+from sods_packages.imported.nix_djlint import nix_djlint
 from sods_packages.imported.nix_djot import nix_djot
+from sods_packages.imported.nix_djot_js import nix_djot_js
+from sods_packages.imported.nix_djv import nix_djv
+from sods_packages.imported.nix_djview import nix_djview
 from sods_packages.imported.nix_djvulibre import nix_djvulibre
+from sods_packages.imported.nix_dk import nix_dk
+from sods_packages.imported.nix_dkh import nix_dkh
+from sods_packages.imported.nix_dkimproxy import nix_dkimproxy
+from sods_packages.imported.nix_dkimpy import nix_dkimpy
+from sods_packages.imported.nix_dl_librescore import nix_dl_librescore
+from sods_packages.imported.nix_dleyna import nix_dleyna
+from sods_packages.imported.nix_dli import nix_dli
 from sods_packages.imported.nix_dlib import nix_dlib
 from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_dlpack import nix_dlpack
+from sods_packages.imported.nix_dlx import nix_dlx
+from sods_packages.imported.nix_dm_mono import nix_dm_mono
+from sods_packages.imported.nix_dm_sans import nix_dm_sans
+from sods_packages.imported.nix_dma import nix_dma
+from sods_packages.imported.nix_dmalloc import nix_dmalloc
+from sods_packages.imported.nix_dmarc_metrics_exporter import nix_dmarc_metrics_exporter
 from sods_packages.imported.nix_dmenu import nix_dmenu
 from sods_packages.imported.nix_dmidecode import nix_dmidecode
 from sods_packages.imported.nix_dnsmasq import nix_dnsmasq
@@ -5667,6 +5699,7 @@ from sods_packages.imported.nix_fcft import nix_fcft
 from sods_packages.imported.nix_fcl import nix_fcl
 from sods_packages.imported.nix_fdip import nix_fdip
 from sods_packages.imported.nix_fdk_aac import nix_fdk_aac
+from sods_packages.imported.nix_feather_tk import nix_feather_tk
 from sods_packages.imported.nix_feedbackd import nix_feedbackd
 from sods_packages.imported.nix_feedgen import nix_feedgen
 from sods_packages.imported.nix_ff7tk import nix_ff7tk
@@ -5949,6 +5982,8 @@ from sods_packages.imported.nix_guile_quickcheck import nix_guile_quickcheck
 from sods_packages.imported.nix_gumbo import nix_gumbo
 from sods_packages.imported.nix_gunicorn import nix_gunicorn
 from sods_packages.imported.nix_gupnp import nix_gupnp
+from sods_packages.imported.nix_gupnp_av import nix_gupnp_av
+from sods_packages.imported.nix_gupnp_dlna import nix_gupnp_dlna
 from sods_packages.imported.nix_gupnp_igd import nix_gupnp_igd
 from sods_packages.imported.nix_gusb import nix_gusb
 from sods_packages.imported.nix_gvfs import nix_gvfs
@@ -6788,6 +6823,7 @@ from sods_packages.imported.nix_luarocks_bootstrap import nix_luarocks_bootstrap
 from sods_packages.imported.nix_lucid import nix_lucid
 from sods_packages.imported.nix_lukko import nix_lukko
 from sods_packages.imported.nix_luksmeta import nix_luksmeta
+from sods_packages.imported.nix_lunasvg import nix_lunasvg
 from sods_packages.imported.nix_lutok import nix_lutok
 from sods_packages.imported.nix_lv2 import nix_lv2
 from sods_packages.imported.nix_lvm2 import nix_lvm2
@@ -6985,6 +7021,7 @@ from sods_packages.imported.nix_nanopb_runtime import nix_nanopb_runtime
 from sods_packages.imported.nix_nanospec import nix_nanospec
 from sods_packages.imported.nix_nanosvg import nix_nanosvg
 from sods_packages.imported.nix_nasm import nix_nasm
+from sods_packages.imported.nix_nativefiledialog_extended import nix_nativefiledialog_extended
 from sods_packages.imported.nix_natsort import nix_natsort
 from sods_packages.imported.nix_nautilus import nix_nautilus
 from sods_packages.imported.nix_nautilus_python import nix_nautilus_python
@@ -7304,6 +7341,7 @@ from sods_packages.imported.nix_plotutils import nix_plotutils
 from sods_packages.imported.nix_pluggy import nix_pluggy
 from sods_packages.imported.nix_pluginbase import nix_pluginbase
 from sods_packages.imported.nix_plumed import nix_plumed
+from sods_packages.imported.nix_plutovg import nix_plutovg
 from sods_packages.imported.nix_ply import nix_ply
 from sods_packages.imported.nix_pm_utils import nix_pm_utils
 from sods_packages.imported.nix_pmix import nix_pmix
@@ -8147,6 +8185,7 @@ from sods_packages.imported.nix_tl_expected import nix_tl_expected
 from sods_packages.imported.nix_tldextract import nix_tldextract
 from sods_packages.imported.nix_tllist import nix_tllist
 from sods_packages.imported.nix_tlottie import nix_tlottie
+from sods_packages.imported.nix_tlrender import nix_tlrender
 from sods_packages.imported.nix_tls import nix_tls
 from sods_packages.imported.nix_tmux import nix_tmux
 from sods_packages.imported.nix_tokenize_rt import nix_tokenize_rt
@@ -8745,6 +8784,10 @@ PACKAGES: Map[str, Package] = Map([
   ('CroMagRally', nix_CroMagRally),
   ('Crypt-Argon2', nix_Crypt_Argon2),
   ('Crypt-Bcrypt', nix_Crypt_Bcrypt),
+  ('Crypt-OpenSSL-Bignum', nix_Crypt_OpenSSL_Bignum),
+  ('Crypt-OpenSSL-Guess', nix_Crypt_OpenSSL_Guess),
+  ('Crypt-OpenSSL-RSA', nix_Crypt_OpenSSL_RSA),
+  ('Crypt-OpenSSL-Random', nix_Crypt_OpenSSL_Random),
   ('Crypt-Passphrase', nix_Crypt_Passphrase),
   ('Crypt-Passphrase-Argon2', nix_Crypt_Passphrase_Argon2),
   ('Crypt-Passphrase-Bcrypt', nix_Crypt_Passphrase_Bcrypt),
@@ -8753,12 +8796,14 @@ PACKAGES: Map[str, Package] = Map([
   ('Crypt-SSLeay', nix_Crypt_SSLeay),
   ('Crypt-SysRandom', nix_Crypt_SysRandom),
   ('CryptSharpStandard', nix_CryptSharpStandard),
+  ('CryptX', nix_CryptX),
   ('CsvHelper', nix_CsvHelper),
   ('CycloneDX.Core', nix_CycloneDX_Core),
   ('CycloneDX.Spdx', nix_CycloneDX_Spdx),
   ('CycloneDX.Spdx.Interop', nix_CycloneDX_Spdx_Interop),
   ('CycloneDX.Utils', nix_CycloneDX_Utils),
   ('DB_File', nix_DB_File),
+  ('DL_POLY_Classic', nix_DL_POLY_Classic),
   ('Dafny', nix_Dafny),
   ('Dapper', nix_Dapper),
   ('Data-Compare', nix_Data_Compare),
@@ -8795,6 +8840,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Encode-JIS2K', nix_Encode_JIS2K),
   ('Encode-Locale', nix_Encode_Locale),
   ('Env-Path', nix_Env_Path),
+  ('Error', nix_Error),
   ('Eval-Closure', nix_Eval_Closure),
   ('Exception-Class', nix_Exception_Class),
   ('Exporter-Lite', nix_Exporter_Lite),
@@ -8998,6 +9044,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Log-Log4perl', nix_Log_Log4perl),
   ('MIME-Base32', nix_MIME_Base32),
   ('MIME-Charset', nix_MIME_Charset),
+  ('MIME-tools', nix_MIME_tools),
   ('MNI-Perllib', nix_MNI_Perllib),
   ('MRO-Compat', nix_MRO_Compat),
   ('MSTest', nix_MSTest),
@@ -9005,7 +9052,10 @@ PACKAGES: Map[str, Package] = Map([
   ('MSTest.TestAdapter', nix_MSTest_TestAdapter),
   ('MSTest.TestFramework', nix_MSTest_TestFramework),
   ('MacBundle', nix_MacBundle),
+  ('Mail-AuthenticationResults', nix_Mail_AuthenticationResults),
+  ('Mail-DKIM', nix_Mail_DKIM),
   ('MailKit', nix_MailKit),
+  ('MailTools', nix_MailTools),
   ('Markdig', nix_Markdig),
   ('Markdig.Signed', nix_Markdig_Signed),
   ('Material.Avalonia', nix_Material_Avalonia),
@@ -9211,11 +9261,13 @@ PACKAGES: Map[str, Package] = Map([
   ('Nerdbank.GitVersioning', nix_Nerdbank_GitVersioning),
   ('Nerdbank.Streams', nix_Nerdbank_Streams),
   ('Net-DNS', nix_Net_DNS),
+  ('Net-DNS-Resolver-Mock', nix_Net_DNS_Resolver_Mock),
   ('Net-Domain-TLD', nix_Net_Domain_TLD),
   ('Net-HTTP', nix_Net_HTTP),
   ('Net-IDN-Encode', nix_Net_IDN_Encode),
   ('Net-IP', nix_Net_IP),
   ('Net-SSLeay', nix_Net_SSLeay),
+  ('Net-Server', nix_Net_Server),
   ('Net.Codecrete.QrCodeGenerator', nix_Net_Codecrete_QrCodeGenerator),
   ('NetAddr-IP', nix_NetAddr_IP),
   ('Newtonsoft.Json', nix_Newtonsoft_Json),
@@ -14048,10 +14100,29 @@ PACKAGES: Map[str, Package] = Map([
   ('djenrandom', nix_djenrandom),
   ('djent', nix_djent),
   ('djgpp', nix_djgpp),
+  ('djhtml', nix_djhtml),
+  ('djlint', nix_djlint),
   ('djot', nix_djot),
+  ('djot-js', nix_djot_js),
+  ('djv', nix_djv),
+  ('djview', nix_djview),
   ('djvulibre', nix_djvulibre),
+  ('dk', nix_dk),
+  ('dkh', nix_dkh),
+  ('dkimproxy', nix_dkimproxy),
+  ('dkimpy', nix_dkimpy),
+  ('dl-librescore', nix_dl_librescore),
+  ('dleyna', nix_dleyna),
+  ('dli', nix_dli),
   ('dlib', nix_dlib),
   ('dlist', nix_dlist),
+  ('dlpack', nix_dlpack),
+  ('dlx', nix_dlx),
+  ('dm-mono', nix_dm_mono),
+  ('dm-sans', nix_dm_sans),
+  ('dma', nix_dma),
+  ('dmalloc', nix_dmalloc),
+  ('dmarc-metrics-exporter', nix_dmarc_metrics_exporter),
   ('dmenu', nix_dmenu),
   ('dmidecode', nix_dmidecode),
   ('dnsmasq', nix_dnsmasq),
@@ -14193,6 +14264,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fcl', nix_fcl),
   ('fdip', nix_fdip),
   ('fdk-aac', nix_fdk_aac),
+  ('feather-tk', nix_feather_tk),
   ('feedbackd', nix_feedbackd),
   ('feedgen', nix_feedgen),
   ('ff7tk', nix_ff7tk),
@@ -14475,6 +14547,8 @@ PACKAGES: Map[str, Package] = Map([
   ('gumbo', nix_gumbo),
   ('gunicorn', nix_gunicorn),
   ('gupnp', nix_gupnp),
+  ('gupnp-av', nix_gupnp_av),
+  ('gupnp-dlna', nix_gupnp_dlna),
   ('gupnp-igd', nix_gupnp_igd),
   ('gusb', nix_gusb),
   ('gvfs', nix_gvfs),
@@ -15314,6 +15388,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lucid', nix_lucid),
   ('lukko', nix_lukko),
   ('luksmeta', nix_luksmeta),
+  ('lunasvg', nix_lunasvg),
   ('lutok', nix_lutok),
   ('lv2', nix_lv2),
   ('lvm2', nix_lvm2),
@@ -15511,6 +15586,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nanospec', nix_nanospec),
   ('nanosvg', nix_nanosvg),
   ('nasm', nix_nasm),
+  ('nativefiledialog-extended', nix_nativefiledialog_extended),
   ('natsort', nix_natsort),
   ('nautilus', nix_nautilus),
   ('nautilus-python', nix_nautilus_python),
@@ -15830,6 +15906,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pluggy', nix_pluggy),
   ('pluginbase', nix_pluginbase),
   ('plumed', nix_plumed),
+  ('plutovg', nix_plutovg),
   ('ply', nix_ply),
   ('pm-utils', nix_pm_utils),
   ('pmix', nix_pmix),
@@ -16673,6 +16750,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tldextract', nix_tldextract),
   ('tllist', nix_tllist),
   ('tlottie', nix_tlottie),
+  ('tlrender', nix_tlrender),
   ('tls', nix_tls),
   ('tmux', nix_tmux),
   ('tokenize-rt', nix_tokenize_rt),
