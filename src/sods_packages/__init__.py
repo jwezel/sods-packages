@@ -230,6 +230,7 @@ from sods_packages.imported.nix_IPC_Run3 import nix_IPC_Run3
 from sods_packages.imported.nix_IPC_System_Simple import nix_IPC_System_Simple
 from sods_packages.imported.nix_Iced import nix_Iced
 from sods_packages.imported.nix_Image_ExifTool import nix_Image_ExifTool
+from sods_packages.imported.nix_Image_Magick import nix_Image_Magick
 from sods_packages.imported.nix_Importer import nix_Importer
 from sods_packages.imported.nix_IndexRange import nix_IndexRange
 from sods_packages.imported.nix_IsExternalInit import nix_IsExternalInit
@@ -631,6 +632,7 @@ from sods_packages.imported.nix_Text_CSV_XS import nix_Text_CSV_XS
 from sods_packages.imported.nix_Text_CharWidth import nix_Text_CharWidth
 from sods_packages.imported.nix_Text_Diff import nix_Text_Diff
 from sods_packages.imported.nix_Text_Glob import nix_Text_Glob
+from sods_packages.imported.nix_Text_NSP import nix_Text_NSP
 from sods_packages.imported.nix_Text_Roman import nix_Text_Roman
 from sods_packages.imported.nix_Text_WrapI18N import nix_Text_WrapI18N
 from sods_packages.imported.nix_Tie_Cycle import nix_Tie_Cycle
@@ -3010,7 +3012,28 @@ from sods_packages.imported.nix_cc1541 import nix_cc1541
 from sods_packages.imported.nix_cc2538_bsl import nix_cc2538_bsl
 from sods_packages.imported.nix_cc65 import nix_cc65
 from sods_packages.imported.nix_ccache import nix_ccache
+from sods_packages.imported.nix_ccase import nix_ccase
+from sods_packages.imported.nix_cccc import nix_cccc
+from sods_packages.imported.nix_ccd2iso import nix_ccd2iso
+from sods_packages.imported.nix_ccemux import nix_ccemux
+from sods_packages.imported.nix_ccextractor import nix_ccextractor
 from sods_packages.imported.nix_ccid import nix_ccid
+from sods_packages.imported.nix_ccl import nix_ccl
+from sods_packages.imported.nix_ccls import nix_ccls
+from sods_packages.imported.nix_ccmeter import nix_ccmeter
+from sods_packages.imported.nix_cconv import nix_cconv
+from sods_packages.imported.nix_ccrtp import nix_ccrtp
+from sods_packages.imported.nix_ccrypt import nix_ccrypt
+from sods_packages.imported.nix_ccsymbols import nix_ccsymbols
+from sods_packages.imported.nix_cctag import nix_cctag
+from sods_packages.imported.nix_cctv_viewer import nix_cctv_viewer
+from sods_packages.imported.nix_cctz import nix_cctz
+from sods_packages.imported.nix_ccusage import nix_ccusage
+from sods_packages.imported.nix_ccze import nix_ccze
+from sods_packages.imported.nix_cd_discid import nix_cd_discid
+from sods_packages.imported.nix_cd_hit import nix_cd_hit
+from sods_packages.imported.nix_cdb import nix_cdb
+from sods_packages.imported.nix_cddlib import nix_cddlib
 from sods_packages.imported.nix_cdparanoia_iii import nix_cdparanoia_iii
 from sods_packages.imported.nix_celt import nix_celt
 from sods_packages.imported.nix_cement import nix_cement
@@ -3081,6 +3104,7 @@ from sods_packages.imported.nix_contourpy import nix_contourpy
 from sods_packages.imported.nix_contravariant import nix_contravariant
 from sods_packages.imported.nix_cookie import nix_cookie
 from sods_packages.imported.nix_coordgenlibs import nix_coordgenlibs
+from sods_packages.imported.nix_corrosion import nix_corrosion
 from sods_packages.imported.nix_coverlet_collector import nix_coverlet_collector
 from sods_packages.imported.nix_cpio import nix_cpio
 from sods_packages.imported.nix_cpp_jwt import nix_cpp_jwt
@@ -3158,6 +3182,7 @@ from sods_packages.imported.nix_dejagnu import nix_dejagnu
 from sods_packages.imported.nix_dense_linear_algebra import nix_dense_linear_algebra
 from sods_packages.imported.nix_deprecated import nix_deprecated
 from sods_packages.imported.nix_desktop_file_utils import nix_desktop_file_utils
+from sods_packages.imported.nix_diffstat import nix_diffstat
 from sods_packages.imported.nix_digest import nix_digest
 from sods_packages.imported.nix_ding_libs import nix_ding_libs
 from sods_packages.imported.nix_directx_headers import nix_directx_headers
@@ -3414,6 +3439,7 @@ from sods_packages.imported.nix_gom import nix_gom
 from sods_packages.imported.nix_goocanvas import nix_goocanvas
 from sods_packages.imported.nix_google_cloud_cpp import nix_google_cloud_cpp
 from sods_packages.imported.nix_google_re2 import nix_google_re2
+from sods_packages.imported.nix_gpac import nix_gpac
 from sods_packages.imported.nix_gperf import nix_gperf
 from sods_packages.imported.nix_gperftools import nix_gperftools
 from sods_packages.imported.nix_gpg import nix_gpg
@@ -4702,6 +4728,7 @@ from sods_packages.imported.nix_quickcheck_io import nix_quickcheck_io
 from sods_packages.imported.nix_quickcheck_unicode import nix_quickcheck_unicode
 from sods_packages.imported.nix_quickder import nix_quickder
 from sods_packages.imported.nix_quickmem import nix_quickmem
+from sods_packages.imported.nix_quilt import nix_quilt
 from sods_packages.imported.nix_quirc import nix_quirc
 from sods_packages.imported.nix_qwt import nix_qwt
 from sods_packages.imported.nix_radish_bdd import nix_radish_bdd
@@ -5119,6 +5146,7 @@ from sods_packages.imported.nix_uasm import nix_uasm
 from sods_packages.imported.nix_uavs3d import nix_uavs3d
 from sods_packages.imported.nix_ucc import nix_ucc
 from sods_packages.imported.nix_uchardet import nix_uchardet
+from sods_packages.imported.nix_ucommon import nix_ucommon
 from sods_packages.imported.nix_ucx import nix_ucx
 from sods_packages.imported.nix_udisks import nix_udisks
 from sods_packages.imported.nix_udns import nix_udns
@@ -5568,6 +5596,7 @@ PACKAGES: Map[str, Package] = Map([
   ('IPC-System-Simple', nix_IPC_System_Simple),
   ('Iced', nix_Iced),
   ('Image-ExifTool', nix_Image_ExifTool),
+  ('Image-Magick', nix_Image_Magick),
   ('Importer', nix_Importer),
   ('IndexRange', nix_IndexRange),
   ('IsExternalInit', nix_IsExternalInit),
@@ -5969,6 +5998,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Text-CharWidth', nix_Text_CharWidth),
   ('Text-Diff', nix_Text_Diff),
   ('Text-Glob', nix_Text_Glob),
+  ('Text-NSP', nix_Text_NSP),
   ('Text-Roman', nix_Text_Roman),
   ('Text-WrapI18N', nix_Text_WrapI18N),
   ('Tie-Cycle', nix_Tie_Cycle),
@@ -8348,7 +8378,28 @@ PACKAGES: Map[str, Package] = Map([
   ('cc2538-bsl', nix_cc2538_bsl),
   ('cc65', nix_cc65),
   ('ccache', nix_ccache),
+  ('ccase', nix_ccase),
+  ('cccc', nix_cccc),
+  ('ccd2iso', nix_ccd2iso),
+  ('ccemux', nix_ccemux),
+  ('ccextractor', nix_ccextractor),
   ('ccid', nix_ccid),
+  ('ccl', nix_ccl),
+  ('ccls', nix_ccls),
+  ('ccmeter', nix_ccmeter),
+  ('cconv', nix_cconv),
+  ('ccrtp', nix_ccrtp),
+  ('ccrypt', nix_ccrypt),
+  ('ccsymbols', nix_ccsymbols),
+  ('cctag', nix_cctag),
+  ('cctv-viewer', nix_cctv_viewer),
+  ('cctz', nix_cctz),
+  ('ccusage', nix_ccusage),
+  ('ccze', nix_ccze),
+  ('cd-discid', nix_cd_discid),
+  ('cd-hit', nix_cd_hit),
+  ('cdb', nix_cdb),
+  ('cddlib', nix_cddlib),
   ('cdparanoia-iii', nix_cdparanoia_iii),
   ('celt', nix_celt),
   ('cement', nix_cement),
@@ -8419,6 +8470,7 @@ PACKAGES: Map[str, Package] = Map([
   ('contravariant', nix_contravariant),
   ('cookie', nix_cookie),
   ('coordgenlibs', nix_coordgenlibs),
+  ('corrosion', nix_corrosion),
   ('coverlet.collector', nix_coverlet_collector),
   ('cpio', nix_cpio),
   ('cpp-jwt', nix_cpp_jwt),
@@ -8496,6 +8548,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dense-linear-algebra', nix_dense_linear_algebra),
   ('deprecated', nix_deprecated),
   ('desktop-file-utils', nix_desktop_file_utils),
+  ('diffstat', nix_diffstat),
   ('digest', nix_digest),
   ('ding-libs', nix_ding_libs),
   ('directx-headers', nix_directx_headers),
@@ -8752,6 +8805,7 @@ PACKAGES: Map[str, Package] = Map([
   ('goocanvas', nix_goocanvas),
   ('google-cloud-cpp', nix_google_cloud_cpp),
   ('google-re2', nix_google_re2),
+  ('gpac', nix_gpac),
   ('gperf', nix_gperf),
   ('gperftools', nix_gperftools),
   ('gpg', nix_gpg),
@@ -10040,6 +10094,7 @@ PACKAGES: Map[str, Package] = Map([
   ('quickcheck-unicode', nix_quickcheck_unicode),
   ('quickder', nix_quickder),
   ('quickmem', nix_quickmem),
+  ('quilt', nix_quilt),
   ('quirc', nix_quirc),
   ('qwt', nix_qwt),
   ('radish-bdd', nix_radish_bdd),
@@ -10457,6 +10512,7 @@ PACKAGES: Map[str, Package] = Map([
   ('uavs3d', nix_uavs3d),
   ('ucc', nix_ucc),
   ('uchardet', nix_uchardet),
+  ('ucommon', nix_ucommon),
   ('ucx', nix_ucx),
   ('udisks', nix_udisks),
   ('udns', nix_udns),
