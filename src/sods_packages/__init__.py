@@ -3350,7 +3350,25 @@ from sods_packages.imported.nix_citron import nix_citron
 from sods_packages.imported.nix_civetweb import nix_civetweb
 from sods_packages.imported.nix_civicrm_core import nix_civicrm_core
 from sods_packages.imported.nix_civo import nix_civo
+from sods_packages.imported.nix_cjdns import nix_cjdns
+from sods_packages.imported.nix_cjdns_tools import nix_cjdns_tools
+from sods_packages.imported.nix_cjose import nix_cjose
+from sods_packages.imported.nix_cjs import nix_cjs
 from sods_packages.imported.nix_cjson import nix_cjson
+from sods_packages.imported.nix_ckan import nix_ckan
+from sods_packages.imported.nix_ckb_next import nix_ckb_next
+from sods_packages.imported.nix_ckbcomp import nix_ckbcomp
+from sods_packages.imported.nix_ckdl import nix_ckdl
+from sods_packages.imported.nix_cksfv import nix_cksfv
+from sods_packages.imported.nix_cl import nix_cl
+from sods_packages.imported.nix_cl_launch import nix_cl_launch
+from sods_packages.imported.nix_cl_wordle import nix_cl_wordle
+from sods_packages.imported.nix_clac import nix_clac
+from sods_packages.imported.nix_clair import nix_clair
+from sods_packages.imported.nix_clairvoyance import nix_clairvoyance
+from sods_packages.imported.nix_clairvoyant import nix_clairvoyant
+from sods_packages.imported.nix_clang_tidy_sarif import nix_clang_tidy_sarif
+from sods_packages.imported.nix_clang_uml import nix_clang_uml
 from sods_packages.imported.nix_cli11 import nix_cli11
 from sods_packages.imported.nix_click import nix_click
 from sods_packages.imported.nix_clickgen import nix_clickgen
@@ -3564,6 +3582,7 @@ from sods_packages.imported.nix_enet import nix_enet
 from sods_packages.imported.nix_entropy import nix_entropy
 from sods_packages.imported.nix_ephemeral_port_reserve import nix_ephemeral_port_reserve
 from sods_packages.imported.nix_erf import nix_erf
+from sods_packages.imported.nix_erlang import nix_erlang
 from sods_packages.imported.nix_espeak_ng import nix_espeak_ng
 from sods_packages.imported.nix_espmonitor import nix_espmonitor
 from sods_packages.imported.nix_eventlet import nix_eventlet
@@ -4174,6 +4193,7 @@ from sods_packages.imported.nix_libftdi import nix_libftdi
 from sods_packages.imported.nix_libfyaml import nix_libfyaml
 from sods_packages.imported.nix_libgccjit import nix_libgccjit
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
+from sods_packages.imported.nix_libgdiplus import nix_libgdiplus
 from sods_packages.imported.nix_libgee import nix_libgee
 from sods_packages.imported.nix_libgeotiff import nix_libgeotiff
 from sods_packages.imported.nix_libgit2 import nix_libgit2
@@ -4573,6 +4593,7 @@ from sods_packages.imported.nix_monad_control import nix_monad_control
 from sods_packages.imported.nix_monad_par import nix_monad_par
 from sods_packages.imported.nix_monad_par_extras import nix_monad_par_extras
 from sods_packages.imported.nix_monad_parallel import nix_monad_parallel
+from sods_packages.imported.nix_mono import nix_mono
 from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
 from sods_packages.imported.nix_more_itertools import nix_more_itertools
 from sods_packages.imported.nix_moreutils import nix_moreutils
@@ -5061,6 +5082,7 @@ from sods_packages.imported.nix_qtwebsockets import nix_qtwebsockets
 from sods_packages.imported.nix_qtwebview import nix_qtwebview
 from sods_packages.imported.nix_qtx11extras import nix_qtx11extras
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
+from sods_packages.imported.nix_quazip import nix_quazip
 from sods_packages.imported.nix_quesoglc import nix_quesoglc
 from sods_packages.imported.nix_quick_sasl import nix_quick_sasl
 from sods_packages.imported.nix_quickcheck_classes import nix_quickcheck_classes
@@ -5095,6 +5117,7 @@ from sods_packages.imported.nix_re_assert import nix_re_assert
 from sods_packages.imported.nix_re2 import nix_re2
 from sods_packages.imported.nix_re2c import nix_re2c
 from sods_packages.imported.nix_readme_renderer import nix_readme_renderer
+from sods_packages.imported.nix_rebar3 import nix_rebar3
 from sods_packages.imported.nix_recastai import nix_recastai
 from sods_packages.imported.nix_recv import nix_recv
 from sods_packages.imported.nix_referencing import nix_referencing
@@ -9087,7 +9110,25 @@ PACKAGES: Map[str, Package] = Map([
   ('civetweb', nix_civetweb),
   ('civicrm-core', nix_civicrm_core),
   ('civo', nix_civo),
+  ('cjdns', nix_cjdns),
+  ('cjdns-tools', nix_cjdns_tools),
+  ('cjose', nix_cjose),
+  ('cjs', nix_cjs),
   ('cjson', nix_cjson),
+  ('ckan', nix_ckan),
+  ('ckb-next', nix_ckb_next),
+  ('ckbcomp', nix_ckbcomp),
+  ('ckdl', nix_ckdl),
+  ('cksfv', nix_cksfv),
+  ('cl', nix_cl),
+  ('cl-launch', nix_cl_launch),
+  ('cl-wordle', nix_cl_wordle),
+  ('clac', nix_clac),
+  ('clair', nix_clair),
+  ('clairvoyance', nix_clairvoyance),
+  ('clairvoyant', nix_clairvoyant),
+  ('clang-tidy-sarif', nix_clang_tidy_sarif),
+  ('clang-uml', nix_clang_uml),
   ('cli11', nix_cli11),
   ('click', nix_click),
   ('clickgen', nix_clickgen),
@@ -9301,6 +9342,7 @@ PACKAGES: Map[str, Package] = Map([
   ('entropy', nix_entropy),
   ('ephemeral-port-reserve', nix_ephemeral_port_reserve),
   ('erf', nix_erf),
+  ('erlang', nix_erlang),
   ('espeak-ng', nix_espeak_ng),
   ('espmonitor', nix_espmonitor),
   ('eventlet', nix_eventlet),
@@ -9911,6 +9953,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libfyaml', nix_libfyaml),
   ('libgccjit', nix_libgccjit),
   ('libgcrypt', nix_libgcrypt),
+  ('libgdiplus', nix_libgdiplus),
   ('libgee', nix_libgee),
   ('libgeotiff', nix_libgeotiff),
   ('libgit2', nix_libgit2),
@@ -10310,6 +10353,7 @@ PACKAGES: Map[str, Package] = Map([
   ('monad-par', nix_monad_par),
   ('monad-par-extras', nix_monad_par_extras),
   ('monad-parallel', nix_monad_parallel),
+  ('mono', nix_mono),
   ('mono-traversable', nix_mono_traversable),
   ('more-itertools', nix_more_itertools),
   ('moreutils', nix_moreutils),
@@ -10798,6 +10842,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtwebview', nix_qtwebview),
   ('qtx11extras', nix_qtx11extras),
   ('quadprogpp', nix_quadprogpp),
+  ('quazip', nix_quazip),
   ('quesoglc', nix_quesoglc),
   ('quick-sasl', nix_quick_sasl),
   ('quickcheck-classes', nix_quickcheck_classes),
@@ -10832,6 +10877,7 @@ PACKAGES: Map[str, Package] = Map([
   ('re2', nix_re2),
   ('re2c', nix_re2c),
   ('readme-renderer', nix_readme_renderer),
+  ('rebar3', nix_rebar3),
   ('recastai', nix_recastai),
   ('recv', nix_recv),
   ('referencing', nix_referencing),
