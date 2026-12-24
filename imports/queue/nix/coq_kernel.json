@@ -1,0 +1,49 @@
+{
+  "attr": "coq-kernel",
+  "error": "coq-jupyter: missing source metadata",
+  "metadata": {
+    "attr": "coq-jupyter",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/mhm6w544z4skdhqp83ds1zvnkmvwn9q3-coq-kernel-launcher.drv": {
+        "attr": "coq-jupyter",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/mhm6w544z4skdhqp83ds1zvnkmvwn9q3-coq-kernel-launcher.drv",
+        "homepage": "",
+        "license": "",
+        "name": "coq-kernel-launcher",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "coq-jupyter",
+        "source": null,
+        "sourceReason": "missing",
+        "version": "1.6.0"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/mhm6w544z4skdhqp83ds1zvnkmvwn9q3-coq-kernel-launcher.drv",
+    "homepage": "",
+    "license": "",
+    "name": "coq-kernel-launcher",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "coq-jupyter",
+    "source": null,
+    "sourceReason": "missing",
+    "version": "1.6.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

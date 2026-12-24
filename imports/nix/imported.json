@@ -25391,16 +25391,42 @@
     "variable": "nix_copywrite"
   },
   "coq": {
+    "aliases": [
+      "coq_8_10",
+      "coq_8_11",
+      "coq_8_12",
+      "coq_8_13",
+      "coq_8_14",
+      "coq_8_15",
+      "coq_8_16",
+      "coq_8_17",
+      "coq_8_18",
+      "coq_8_19",
+      "coq_8_20",
+      "coq_8_7",
+      "coq_8_8",
+      "coq_8_9",
+      "coq_9_0",
+      "coq_9_1",
+      "coq_9_2",
+      "coq_9_3"
+    ],
     "attr": "coq",
     "module": "nix_coq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_coq"
   },
   "coq2html": {
-    "attr": "dependency:/nix/store/cfrnbafr82hhxic4bz67295kzqsnp461-coq2html-1.4.drv",
+    "attr": "coq2html",
     "module": "nix_coq2html",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_coq2html"
+  },
+  "cordova": {
+    "attr": "cordova",
+    "module": "nix_cordova",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cordova"
   },
   "core": {
     "attr": "dependency:/nix/store/gs62gcdjc3z0wyx8y113psmfjq9xh4zi-ocaml5.5.2-core-0.17.2.drv",
@@ -25419,6 +25445,30 @@
     "module": "nix_core_unix",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_core_unix"
+  },
+  "coreboot-utils": {
+    "attr": "coreboot-utils",
+    "module": "nix_coreboot_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coreboot_utils"
+  },
+  "corectrl": {
+    "attr": "corectrl",
+    "module": "nix_corectrl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_corectrl"
+  },
+  "coredns": {
+    "attr": "coredns",
+    "module": "nix_coredns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coredns"
+  },
+  "corefonts": {
+    "attr": "corefonts",
+    "module": "nix_corefonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_corefonts"
   },
   "corrosion": {
     "attr": "dependency:/nix/store/f3qqnjji777gsjijhhna3nifd6a1vz8r-corrosion-0.6.1.drv",
@@ -32952,6 +33002,12 @@
     "module": "nix_mesa",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mesa"
+  },
+  "mesa-demos": {
+    "attr": "dependency:/nix/store/vbh0041wm44aqcqaqwiark98n8i855fp-mesa-demos-9.0.0.drv",
+    "module": "nix_mesa_demos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mesa_demos"
   },
   "mesa-gl-headers": {
     "attr": "dependency:/nix/store/jwvz8g5r75d833g9624avsw8qmh95x0i-mesa-gl-headers-25.1.0.drv",

@@ -4168,9 +4168,14 @@ from sods_packages.imported.nix_copyright_update import nix_copyright_update
 from sods_packages.imported.nix_copywrite import nix_copywrite
 from sods_packages.imported.nix_coq import nix_coq
 from sods_packages.imported.nix_coq2html import nix_coq2html
+from sods_packages.imported.nix_cordova import nix_cordova
 from sods_packages.imported.nix_core import nix_core
 from sods_packages.imported.nix_core_kernel import nix_core_kernel
 from sods_packages.imported.nix_core_unix import nix_core_unix
+from sods_packages.imported.nix_coreboot_utils import nix_coreboot_utils
+from sods_packages.imported.nix_corectrl import nix_corectrl
+from sods_packages.imported.nix_coredns import nix_coredns
+from sods_packages.imported.nix_corefonts import nix_corefonts
 from sods_packages.imported.nix_corrosion import nix_corrosion
 from sods_packages.imported.nix_coverlet_collector import nix_coverlet_collector
 from sods_packages.imported.nix_cpio import nix_cpio
@@ -5426,6 +5431,7 @@ from sods_packages.imported.nix_mercurial import nix_mercurial
 from sods_packages.imported.nix_mergedeep import nix_mergedeep
 from sods_packages.imported.nix_merve import nix_merve
 from sods_packages.imported.nix_mesa import nix_mesa
+from sods_packages.imported.nix_mesa_demos import nix_mesa_demos
 from sods_packages.imported.nix_mesa_gl_headers import nix_mesa_gl_headers
 from sods_packages.imported.nix_mesa_libclc import nix_mesa_libclc
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
@@ -10994,9 +11000,14 @@ PACKAGES: Map[str, Package] = Map([
   ('copywrite', nix_copywrite),
   ('coq', nix_coq),
   ('coq2html', nix_coq2html),
+  ('cordova', nix_cordova),
   ('core', nix_core),
   ('core_kernel', nix_core_kernel),
   ('core_unix', nix_core_unix),
+  ('coreboot-utils', nix_coreboot_utils),
+  ('corectrl', nix_corectrl),
+  ('coredns', nix_coredns),
+  ('corefonts', nix_corefonts),
   ('corrosion', nix_corrosion),
   ('coverlet.collector', nix_coverlet_collector),
   ('cpio', nix_cpio),
@@ -12252,6 +12263,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mergedeep', nix_mergedeep),
   ('merve', nix_merve),
   ('mesa', nix_mesa),
+  ('mesa-demos', nix_mesa_demos),
   ('mesa-gl-headers', nix_mesa_gl_headers),
   ('mesa-libclc', nix_mesa_libclc),
   ('mesa-libgbm', nix_mesa_libgbm),
