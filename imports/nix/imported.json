@@ -18028,11 +18028,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_catppuccin_hyprland"
   },
+  "catppuccin-kvantum": {
+    "attr": "catppuccin-kvantum",
+    "module": "nix_catppuccin_kvantum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_catppuccin_kvantum"
+  },
+  "catppuccin-papirus-folders": {
+    "attr": "catppuccin-papirus-folders",
+    "module": "nix_catppuccin_papirus_folders",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_catppuccin_papirus_folders"
+  },
+  "catppuccin-plymouth": {
+    "attr": "catppuccin-plymouth",
+    "module": "nix_catppuccin_plymouth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_catppuccin_plymouth"
+  },
+  "catppuccin-qt5ct": {
+    "attr": "catppuccin-qt5ct",
+    "module": "nix_catppuccin_qt5ct",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_catppuccin_qt5ct"
+  },
+  "catppuccin-sddm": {
+    "attr": "catppuccin-sddm",
+    "module": "nix_catppuccin_sddm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_catppuccin_sddm"
+  },
+  "catppuccin-sddm-corners": {
+    "attr": "catppuccin-sddm-corners",
+    "module": "nix_catppuccin_sddm_corners",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_catppuccin_sddm_corners"
+  },
   "catppuccin-whiskers": {
-    "attr": "dependency:/nix/store/z6ill5kwwwg7pvq59xy3r7n610bcj0c1-catppuccin-whiskers-2.10.0.drv",
+    "attr": "catppuccin-whiskers",
     "module": "nix_catppuccin_whiskers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_catppuccin_whiskers"
+  },
+  "catppuccinifier-cli": {
+    "attr": "catppuccinifier-cli",
+    "module": "nix_catppuccinifier_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_catppuccinifier_cli"
+  },
+  "catppuccinifier-gui": {
+    "attr": "catppuccinifier-gui",
+    "module": "nix_catppuccinifier_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_catppuccinifier_gui"
+  },
+  "catt": {
+    "attr": "catt",
+    "module": "nix_catt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_catt"
   },
   "cattrs": {
     "attr": "dependency:/nix/store/77d2jg4mrfda4g9x0lk8yzq4ygj5vqqh-python3.14-cattrs-26.1.0.drv",
@@ -18040,11 +18094,95 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cattrs"
   },
+  "caudec": {
+    "attr": "caudec",
+    "module": "nix_caudec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_caudec"
+  },
+  "cauwugo": {
+    "attr": "cauwugo",
+    "module": "nix_cauwugo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cauwugo"
+  },
+  "cava": {
+    "attr": "cava",
+    "module": "nix_cava",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cava"
+  },
+  "cavalcade": {
+    "attr": "cavalcade",
+    "module": "nix_cavalcade",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cavalcade"
+  },
+  "cavasik": {
+    "attr": "cavasik",
+    "module": "nix_cavasik",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cavasik"
+  },
+  "cavif": {
+    "attr": "cavif",
+    "module": "nix_cavif",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cavif"
+  },
+  "cayley": {
+    "attr": "cayley",
+    "module": "nix_cayley",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cayley"
+  },
+  "cbatticon": {
+    "attr": "cbatticon",
+    "module": "nix_cbatticon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cbatticon"
+  },
   "cbc": {
-    "attr": "dependency:/nix/store/sakn54ack3vwp1f45x9gr21y09jnkc0r-cbc-2.10.12.drv",
+    "attr": "cbc",
     "module": "nix_cbc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cbc"
+  },
+  "cbconvert": {
+    "attr": "cbconvert",
+    "module": "nix_cbconvert",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cbconvert"
+  },
+  "cbconvert-gui": {
+    "attr": "cbconvert-gui",
+    "module": "nix_cbconvert_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cbconvert_gui"
+  },
+  "cbeams": {
+    "attr": "cbeams",
+    "module": "nix_cbeams",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cbeams"
+  },
+  "cbfmt": {
+    "attr": "cbfmt",
+    "module": "nix_cbfmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cbfmt"
+  },
+  "cbfstool": {
+    "attr": "cbfstool",
+    "module": "nix_cbfstool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cbfstool"
+  },
+  "cbftp": {
+    "attr": "cbftp",
+    "module": "nix_cbftp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cbftp"
   },
   "cbor2": {
     "attr": "dependency:/nix/store/ylxzzdlwf097jndg0mn11a560pix5qxl-python3.14-cbor2-6.1.4.drv",
@@ -24028,6 +24166,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libultrahdr"
   },
+  "libunarr": {
+    "attr": "dependency:/nix/store/943r1j4k9djwg4vrp636vkr7c012xa64-libunarr-1.2.1.drv",
+    "module": "nix_libunarr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libunarr"
+  },
   "libunistring": {
     "attr": "dependency:/nix/store/a18cm4nc4dpn8jm1xbaj4z0wabffyxra-libunistring-1.4.2.drv",
     "module": "nix_libunistring",
@@ -27390,6 +27534,12 @@
     "module": "nix_pydantic_core",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pydantic_core"
+  },
+  "pydbus": {
+    "attr": "dependency:/nix/store/s81qynjdbamhp37wn9byvh68sqcjjf6j-python3.14-pydbus-0.6.0.drv",
+    "module": "nix_pydbus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pydbus"
   },
   "pyelftools": {
     "attr": "dependency:/nix/store/bwg4f5fad7b4353v6d5kaw90yajzsg0p-python3.14-pyelftools-0.32.drv",

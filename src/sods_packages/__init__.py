@@ -2962,9 +2962,32 @@ from sods_packages.imported.nix_catppuccin_fcitx5 import nix_catppuccin_fcitx5
 from sods_packages.imported.nix_catppuccin_grub import nix_catppuccin_grub
 from sods_packages.imported.nix_catppuccin_gtk import nix_catppuccin_gtk
 from sods_packages.imported.nix_catppuccin_hyprland import nix_catppuccin_hyprland
+from sods_packages.imported.nix_catppuccin_kvantum import nix_catppuccin_kvantum
+from sods_packages.imported.nix_catppuccin_papirus_folders import nix_catppuccin_papirus_folders
+from sods_packages.imported.nix_catppuccin_plymouth import nix_catppuccin_plymouth
+from sods_packages.imported.nix_catppuccin_qt5ct import nix_catppuccin_qt5ct
+from sods_packages.imported.nix_catppuccin_sddm import nix_catppuccin_sddm
+from sods_packages.imported.nix_catppuccin_sddm_corners import nix_catppuccin_sddm_corners
 from sods_packages.imported.nix_catppuccin_whiskers import nix_catppuccin_whiskers
+from sods_packages.imported.nix_catppuccinifier_cli import nix_catppuccinifier_cli
+from sods_packages.imported.nix_catppuccinifier_gui import nix_catppuccinifier_gui
+from sods_packages.imported.nix_catt import nix_catt
 from sods_packages.imported.nix_cattrs import nix_cattrs
+from sods_packages.imported.nix_caudec import nix_caudec
+from sods_packages.imported.nix_cauwugo import nix_cauwugo
+from sods_packages.imported.nix_cava import nix_cava
+from sods_packages.imported.nix_cavalcade import nix_cavalcade
+from sods_packages.imported.nix_cavasik import nix_cavasik
+from sods_packages.imported.nix_cavif import nix_cavif
+from sods_packages.imported.nix_cayley import nix_cayley
+from sods_packages.imported.nix_cbatticon import nix_cbatticon
 from sods_packages.imported.nix_cbc import nix_cbc
+from sods_packages.imported.nix_cbconvert import nix_cbconvert
+from sods_packages.imported.nix_cbconvert_gui import nix_cbconvert_gui
+from sods_packages.imported.nix_cbeams import nix_cbeams
+from sods_packages.imported.nix_cbfmt import nix_cbfmt
+from sods_packages.imported.nix_cbfstool import nix_cbfstool
+from sods_packages.imported.nix_cbftp import nix_cbftp
 from sods_packages.imported.nix_cbor2 import nix_cbor2
 from sods_packages.imported.nix_cborg import nix_cborg
 from sods_packages.imported.nix_ccid import nix_ccid
@@ -3962,6 +3985,7 @@ from sods_packages.imported.nix_libtracefs import nix_libtracefs
 from sods_packages.imported.nix_libudev_zero import nix_libudev_zero
 from sods_packages.imported.nix_libuev import nix_libuev
 from sods_packages.imported.nix_libultrahdr import nix_libultrahdr
+from sods_packages.imported.nix_libunarr import nix_libunarr
 from sods_packages.imported.nix_libunistring import nix_libunistring
 from sods_packages.imported.nix_libunwind import nix_libunwind
 from sods_packages.imported.nix_libupnp import nix_libupnp
@@ -4522,6 +4546,7 @@ from sods_packages.imported.nix_pycryptodome_test_vectors import nix_pycryptodom
 from sods_packages.imported.nix_pycurl import nix_pycurl
 from sods_packages.imported.nix_pydantic import nix_pydantic
 from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
+from sods_packages.imported.nix_pydbus import nix_pydbus
 from sods_packages.imported.nix_pyelftools import nix_pyelftools
 from sods_packages.imported.nix_pyfakefs import nix_pyfakefs
 from sods_packages.imported.nix_pyfiglet import nix_pyfiglet
@@ -8253,9 +8278,32 @@ PACKAGES: Map[str, Package] = Map([
   ('catppuccin-grub', nix_catppuccin_grub),
   ('catppuccin-gtk', nix_catppuccin_gtk),
   ('catppuccin-hyprland', nix_catppuccin_hyprland),
+  ('catppuccin-kvantum', nix_catppuccin_kvantum),
+  ('catppuccin-papirus-folders', nix_catppuccin_papirus_folders),
+  ('catppuccin-plymouth', nix_catppuccin_plymouth),
+  ('catppuccin-qt5ct', nix_catppuccin_qt5ct),
+  ('catppuccin-sddm', nix_catppuccin_sddm),
+  ('catppuccin-sddm-corners', nix_catppuccin_sddm_corners),
   ('catppuccin-whiskers', nix_catppuccin_whiskers),
+  ('catppuccinifier-cli', nix_catppuccinifier_cli),
+  ('catppuccinifier-gui', nix_catppuccinifier_gui),
+  ('catt', nix_catt),
   ('cattrs', nix_cattrs),
+  ('caudec', nix_caudec),
+  ('cauwugo', nix_cauwugo),
+  ('cava', nix_cava),
+  ('cavalcade', nix_cavalcade),
+  ('cavasik', nix_cavasik),
+  ('cavif', nix_cavif),
+  ('cayley', nix_cayley),
+  ('cbatticon', nix_cbatticon),
   ('cbc', nix_cbc),
+  ('cbconvert', nix_cbconvert),
+  ('cbconvert-gui', nix_cbconvert_gui),
+  ('cbeams', nix_cbeams),
+  ('cbfmt', nix_cbfmt),
+  ('cbfstool', nix_cbfstool),
+  ('cbftp', nix_cbftp),
   ('cbor2', nix_cbor2),
   ('cborg', nix_cborg),
   ('ccid', nix_ccid),
@@ -9253,6 +9301,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libudev-zero', nix_libudev_zero),
   ('libuev', nix_libuev),
   ('libultrahdr', nix_libultrahdr),
+  ('libunarr', nix_libunarr),
   ('libunistring', nix_libunistring),
   ('libunwind', nix_libunwind),
   ('libupnp', nix_libupnp),
@@ -9813,6 +9862,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pycurl', nix_pycurl),
   ('pydantic', nix_pydantic),
   ('pydantic-core', nix_pydantic_core),
+  ('pydbus', nix_pydbus),
   ('pyelftools', nix_pyelftools),
   ('pyfakefs', nix_pyfakefs),
   ('pyfiglet', nix_pyfiglet),
