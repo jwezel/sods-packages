@@ -2585,6 +2585,7 @@ from sods_packages.imported.nix_bitcoin import nix_bitcoin
 from sods_packages.imported.nix_bitcoin_knots import nix_bitcoin_knots
 from sods_packages.imported.nix_bitcoind import nix_bitcoind
 from sods_packages.imported.nix_bitcoind_knots import nix_bitcoind_knots
+from sods_packages.imported.nix_bitcomet import nix_bitcomet
 from sods_packages.imported.nix_bitcrook import nix_bitcrook
 from sods_packages.imported.nix_bite import nix_bite
 from sods_packages.imported.nix_bitfocus_companion import nix_bitfocus_companion
@@ -10038,6 +10039,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bitcoin-knots', nix_bitcoin_knots),
   ('bitcoind', nix_bitcoind),
   ('bitcoind-knots', nix_bitcoind_knots),
+  ('bitcomet', nix_bitcomet),
   ('bitcrook', nix_bitcrook),
   ('bite', nix_bite),
   ('bitfocus-companion', nix_bitfocus_companion),

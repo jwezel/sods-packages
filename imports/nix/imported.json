@@ -15673,6 +15673,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bitcoind_knots"
   },
+  "bitcomet": {
+    "attr": "bitcomet",
+    "module": "nix_bitcomet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bitcomet"
+  },
   "bitcrook": {
     "attr": "bitcrook",
     "module": "nix_bitcrook",
