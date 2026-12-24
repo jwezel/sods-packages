@@ -1600,6 +1600,7 @@ from sods_packages.imported.nix_ares import nix_ares
 from sods_packages.imported.nix_ares_cli import nix_ares_cli
 from sods_packages.imported.nix_ares_rs import nix_ares_rs
 from sods_packages.imported.nix_arf import nix_arf
+from sods_packages.imported.nix_arf_wrapper import nix_arf_wrapper
 from sods_packages.imported.nix_arftracksat import nix_arftracksat
 from sods_packages.imported.nix_argagg import nix_argagg
 from sods_packages.imported.nix_argbash import nix_argbash
@@ -8371,6 +8372,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ares-cli', nix_ares_cli),
   ('ares-rs', nix_ares_rs),
   ('arf', nix_arf),
+  ('arf-wrapper', nix_arf_wrapper),
   ('arftracksat', nix_arftracksat),
   ('argagg', nix_argagg),
   ('argbash', nix_argbash),

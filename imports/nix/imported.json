@@ -9669,6 +9669,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_arf"
   },
+  "arf-wrapper": {
+    "attr": "arfWrapper",
+    "module": "nix_arf_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arf_wrapper"
+  },
   "arftracksat": {
     "attr": "arftracksat",
     "module": "nix_arftracksat",
