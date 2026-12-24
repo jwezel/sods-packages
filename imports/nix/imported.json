@@ -12239,6 +12239,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_auto_epp"
   },
+  "auto-fix-elf-files": {
+    "attr": "autoFixElfFiles",
+    "module": "nix_auto_fix_elf_files",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_auto_fix_elf_files"
+  },
   "auto-multiple-choice": {
     "attr": "auto-multiple-choice",
     "module": "nix_auto_multiple_choice",

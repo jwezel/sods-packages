@@ -2021,6 +2021,7 @@ from sods_packages.imported.nix_auto_changelog import nix_auto_changelog
 from sods_packages.imported.nix_auto_cpufreq import nix_auto_cpufreq
 from sods_packages.imported.nix_auto_editor import nix_auto_editor
 from sods_packages.imported.nix_auto_epp import nix_auto_epp
+from sods_packages.imported.nix_auto_fix_elf_files import nix_auto_fix_elf_files
 from sods_packages.imported.nix_auto_multiple_choice import nix_auto_multiple_choice
 from sods_packages.imported.nix_auto_update import nix_auto_update
 from sods_packages.imported.nix_autobloody import nix_autobloody
@@ -9224,6 +9225,7 @@ PACKAGES: Map[str, Package] = Map([
   ('auto-cpufreq', nix_auto_cpufreq),
   ('auto-editor', nix_auto_editor),
   ('auto-epp', nix_auto_epp),
+  ('auto-fix-elf-files', nix_auto_fix_elf_files),
   ('auto-multiple-choice', nix_auto_multiple_choice),
   ('auto-update', nix_auto_update),
   ('autobloody', nix_autobloody),
