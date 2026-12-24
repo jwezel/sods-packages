@@ -1663,6 +1663,8 @@ from sods_packages.imported.nix_armbian_firmware import nix_armbian_firmware
 from sods_packages.imported.nix_armips import nix_armips
 from sods_packages.imported.nix_armitage import nix_armitage
 from sods_packages.imported.nix_arnis import nix_arnis
+from sods_packages.imported.nix_arocc import nix_arocc
+from sods_packages.imported.nix_arocc_wrapper import nix_arocc_wrapper
 from sods_packages.imported.nix_arouteserver import nix_arouteserver
 from sods_packages.imported.nix_arp_scan import nix_arp_scan
 from sods_packages.imported.nix_arp_scan_rs import nix_arp_scan_rs
@@ -6854,6 +6856,7 @@ from sods_packages.imported.nix_zeromq import nix_zeromq
 from sods_packages.imported.nix_zfp import nix_zfp
 from sods_packages.imported.nix_zfs import nix_zfs
 from sods_packages.imported.nix_zig import nix_zig
+from sods_packages.imported.nix_zig_toolchain import nix_zig_toolchain
 from sods_packages.imported.nix_zimg import nix_zimg
 from sods_packages.imported.nix_zint import nix_zint
 from sods_packages.imported.nix_zip import nix_zip
@@ -8534,6 +8537,8 @@ PACKAGES: Map[str, Package] = Map([
   ('armips', nix_armips),
   ('armitage', nix_armitage),
   ('arnis', nix_arnis),
+  ('arocc', nix_arocc),
+  ('arocc-wrapper', nix_arocc_wrapper),
   ('arouteserver', nix_arouteserver),
   ('arp-scan', nix_arp_scan),
   ('arp-scan-rs', nix_arp_scan_rs),
@@ -13725,6 +13730,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zfp', nix_zfp),
   ('zfs', nix_zfs),
   ('zig', nix_zig),
+  ('zig-toolchain', nix_zig_toolchain),
   ('zimg', nix_zimg),
   ('zint', nix_zint),
   ('zip', nix_zip),

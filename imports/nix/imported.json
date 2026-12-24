@@ -10050,6 +10050,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_arnis"
   },
+  "arocc": {
+    "attr": "arocc",
+    "module": "nix_arocc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arocc"
+  },
+  "arocc-wrapper": {
+    "attr": "arocc",
+    "module": "nix_arocc_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arocc_wrapper"
+  },
   "arouteserver": {
     "attr": "arouteserver",
     "module": "nix_arouteserver",
@@ -41546,6 +41558,12 @@
     "module": "nix_zig",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zig"
+  },
+  "zig-toolchain": {
+    "attr": "zig_0_16",
+    "module": "nix_zig_toolchain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zig_toolchain"
   },
   "zimg": {
     "attr": "dependency:/nix/store/804nqvvml5392vndqs13jcc1qc4y96zh-zimg-3.0.6.drv",
