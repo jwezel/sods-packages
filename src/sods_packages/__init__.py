@@ -3467,7 +3467,27 @@ from sods_packages.imported.nix_clickhouse import nix_clickhouse
 from sods_packages.imported.nix_clickhouse_backup import nix_clickhouse_backup
 from sods_packages.imported.nix_clickhouse_cli import nix_clickhouse_cli
 from sods_packages.imported.nix_clickhouse_cpp import nix_clickhouse_cpp
+from sods_packages.imported.nix_client_ip_echo import nix_client_ip_echo
+from sods_packages.imported.nix_cliflux import nix_cliflux
+from sods_packages.imported.nix_clifm import nix_clifm
+from sods_packages.imported.nix_clight import nix_clight
+from sods_packages.imported.nix_clight_gui import nix_clight_gui
+from sods_packages.imported.nix_clightd import nix_clightd
+from sods_packages.imported.nix_clightning import nix_clightning
+from sods_packages.imported.nix_cline import nix_cline
+from sods_packages.imported.nix_clinfo import nix_clinfo
+from sods_packages.imported.nix_cling import nix_cling
+from sods_packages.imported.nix_clingcon import nix_clingcon
 from sods_packages.imported.nix_clingo import nix_clingo
+from sods_packages.imported.nix_clini import nix_clini
+from sods_packages.imported.nix_clink import nix_clink
+from sods_packages.imported.nix_clion import nix_clion
+from sods_packages.imported.nix_clipboard_jh import nix_clipboard_jh
+from sods_packages.imported.nix_clipcat import nix_clipcat
+from sods_packages.imported.nix_cliphist import nix_cliphist
+from sods_packages.imported.nix_clipman import nix_clipman
+from sods_packages.imported.nix_clipmenu import nix_clipmenu
+from sods_packages.imported.nix_clipnotify import nix_clipnotify
 from sods_packages.imported.nix_clipper2 import nix_clipper2
 from sods_packages.imported.nix_clock import nix_clock
 from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
@@ -3584,6 +3604,7 @@ from sods_packages.imported.nix_dbus_glib import nix_dbus_glib
 from sods_packages.imported.nix_dbus_python import nix_dbus_python
 from sods_packages.imported.nix_dconf import nix_dconf
 from sods_packages.imported.nix_dconf_editor import nix_dconf_editor
+from sods_packages.imported.nix_ddcutil import nix_ddcutil
 from sods_packages.imported.nix_dec import nix_dec
 from sods_packages.imported.nix_decorator import nix_decorator
 from sods_packages.imported.nix_defcon import nix_defcon
@@ -4316,6 +4337,7 @@ from sods_packages.imported.nix_libid3tag import nix_libid3tag
 from sods_packages.imported.nix_libidn import nix_libidn
 from sods_packages.imported.nix_libiec61883 import nix_libiec61883
 from sods_packages.imported.nix_libieee1284 import nix_libieee1284
+from sods_packages.imported.nix_libiio import nix_libiio
 from sods_packages.imported.nix_libilbc import nix_libilbc
 from sods_packages.imported.nix_libimagequant import nix_libimagequant
 from sods_packages.imported.nix_libimobiledevice import nix_libimobiledevice
@@ -4352,6 +4374,7 @@ from sods_packages.imported.nix_libmms import nix_libmms
 from sods_packages.imported.nix_libmng import nix_libmng
 from sods_packages.imported.nix_libmnl import nix_libmnl
 from sods_packages.imported.nix_libmodplug import nix_libmodplug
+from sods_packages.imported.nix_libmodule import nix_libmodule
 from sods_packages.imported.nix_libmowgli import nix_libmowgli
 from sods_packages.imported.nix_libmpc import nix_libmpc
 from sods_packages.imported.nix_libmpdclient import nix_libmpdclient
@@ -5810,6 +5833,7 @@ from sods_packages.imported.nix_xorg_server import nix_xorg_server
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_xrandr import nix_xrandr
 from sods_packages.imported.nix_xrdb import nix_xrdb
+from sods_packages.imported.nix_xsel import nix_xsel
 from sods_packages.imported.nix_xset import nix_xset
 from sods_packages.imported.nix_xstatic import nix_xstatic
 from sods_packages.imported.nix_xstatic_asciinema_player import nix_xstatic_asciinema_player
@@ -9332,7 +9356,27 @@ PACKAGES: Map[str, Package] = Map([
   ('clickhouse-backup', nix_clickhouse_backup),
   ('clickhouse-cli', nix_clickhouse_cli),
   ('clickhouse-cpp', nix_clickhouse_cpp),
+  ('client-ip-echo', nix_client_ip_echo),
+  ('cliflux', nix_cliflux),
+  ('clifm', nix_clifm),
+  ('clight', nix_clight),
+  ('clight-gui', nix_clight_gui),
+  ('clightd', nix_clightd),
+  ('clightning', nix_clightning),
+  ('cline', nix_cline),
+  ('clinfo', nix_clinfo),
+  ('cling', nix_cling),
+  ('clingcon', nix_clingcon),
   ('clingo', nix_clingo),
+  ('clini', nix_clini),
+  ('clink', nix_clink),
+  ('clion', nix_clion),
+  ('clipboard-jh', nix_clipboard_jh),
+  ('clipcat', nix_clipcat),
+  ('cliphist', nix_cliphist),
+  ('clipman', nix_clipman),
+  ('clipmenu', nix_clipmenu),
+  ('clipnotify', nix_clipnotify),
   ('clipper2', nix_clipper2),
   ('clock', nix_clock),
   ('cloudpickle', nix_cloudpickle),
@@ -9449,6 +9493,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dbus-python', nix_dbus_python),
   ('dconf', nix_dconf),
   ('dconf-editor', nix_dconf_editor),
+  ('ddcutil', nix_ddcutil),
   ('dec', nix_dec),
   ('decorator', nix_decorator),
   ('defcon', nix_defcon),
@@ -10181,6 +10226,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libidn', nix_libidn),
   ('libiec61883', nix_libiec61883),
   ('libieee1284', nix_libieee1284),
+  ('libiio', nix_libiio),
   ('libilbc', nix_libilbc),
   ('libimagequant', nix_libimagequant),
   ('libimobiledevice', nix_libimobiledevice),
@@ -10217,6 +10263,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmng', nix_libmng),
   ('libmnl', nix_libmnl),
   ('libmodplug', nix_libmodplug),
+  ('libmodule', nix_libmodule),
   ('libmowgli', nix_libmowgli),
   ('libmpc', nix_libmpc),
   ('libmpdclient', nix_libmpdclient),
@@ -11675,6 +11722,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xorgproto', nix_xorgproto),
   ('xrandr', nix_xrandr),
   ('xrdb', nix_xrdb),
+  ('xsel', nix_xsel),
   ('xset', nix_xset),
   ('xstatic', nix_xstatic),
   ('xstatic-asciinema-player', nix_xstatic_asciinema_player),
