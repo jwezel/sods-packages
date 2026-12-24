@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "clang-tools",
   "error": "clang-tools: missing source metadata",
+  "last_triage_error": "clang-tools 21.1.8 is a source-less Nixpkgs aggregation wrapper (dontUnpack=true, pkgs/development/compilers/llvm/common/clang-tools/default.nix): it has no upstream URL/hash and only symlinks/copies binaries from clang-unwrapped (clang-21.1.8 out/lib/python outputs) and clang-wrapper-21.1.8. Building it requires a full LLVM/clang 21.1.8 toolchain package, which is not provided in SODS; clang-unwrapped itself is not in the queue dependency graph and building LLVM+clang from source is not a compact manual package.",
   "metadata": {
     "attr": "clang-tools",
     "availableOnHost": true,
@@ -583,5 +585,5 @@
     "version": "21.1.8"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
