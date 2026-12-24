@@ -1,0 +1,87 @@
+{
+  "attr": "device-tree_rpi",
+  "error": "raspberrypi-dtbs: missing source metadata",
+  "metadata": {
+    "attr": "raspberrypi-dtbs",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/5rv0y73kdfyagmx7i6kagwrqbjvq3qhl-raspberrypi-firmware-1.20260915.drv": {
+        "attr": "raspberrypi-firmware",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Firmware for the Raspberry Pi board",
+        "doCheck": false,
+        "drvPath": "/nix/store/5rv0y73kdfyagmx7i6kagwrqbjvq3qhl-raspberrypi-firmware-1.20260915.drv",
+        "homepage": "https://github.com/raspberrypi/firmware",
+        "license": "",
+        "name": "raspberrypi-firmware-1.20260915",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "raspberrypi-firmware",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://github.com/raspberrypi/firmware/archive/1.20260915.tar.gz",
+            "https://github.com/raspberrypi/firmware/archive/1.20260915.tar.gz"
+          ],
+          "rev": "1.20260915",
+          "sha256": "sha256-vZxjq5icaVdlQUn5saJhJskW59xxr8IBO9iRULO6ppg=",
+          "submodules": false,
+          "url": "https://github.com/raspberrypi/firmware/archive/1.20260915.tar.gz",
+          "urls": [
+            "https://github.com/raspberrypi/firmware/archive/1.20260915.tar.gz"
+          ]
+        },
+        "sourceReason": null,
+        "version": "1.20260915"
+      },
+      "/nix/store/wkamphj06kwyddmm7wnhrbpxjii9xl6h-raspberrypi-dtbs-1.20260915.drv": {
+        "attr": "raspberrypi-dtbs",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/5rv0y73kdfyagmx7i6kagwrqbjvq3qhl-raspberrypi-firmware-1.20260915.drv"
+        ],
+        "description": "DTBs for the Raspberry Pi",
+        "doCheck": false,
+        "drvPath": "/nix/store/wkamphj06kwyddmm7wnhrbpxjii9xl6h-raspberrypi-dtbs-1.20260915.drv",
+        "homepage": "https://github.com/raspberrypi/firmware",
+        "license": "",
+        "name": "raspberrypi-dtbs-1.20260915",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "raspberrypi-dtbs",
+        "source": null,
+        "sourceReason": "missing",
+        "version": "1.20260915"
+      }
+    },
+    "description": "DTBs for the Raspberry Pi",
+    "doCheck": false,
+    "drvPath": "/nix/store/wkamphj06kwyddmm7wnhrbpxjii9xl6h-raspberrypi-dtbs-1.20260915.drv",
+    "homepage": "https://github.com/raspberrypi/firmware",
+    "license": "",
+    "name": "raspberrypi-dtbs-1.20260915",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "raspberrypi-dtbs",
+    "source": null,
+    "sourceReason": "missing",
+    "version": "1.20260915"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
