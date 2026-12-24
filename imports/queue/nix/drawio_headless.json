@@ -1,0 +1,49 @@
+{
+  "attr": "drawio-headless",
+  "error": "drawio-headless-32.6.10: missing source metadata",
+  "metadata": {
+    "attr": "drawio-headless-32.6.10",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/40b7ffwyw9ndyjxdb89151sq2pg1n7l4-drawio-headless-32.6.10.drv": {
+        "attr": "drawio-headless-32.6.10",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "xvfb wrapper around drawio",
+        "doCheck": false,
+        "drvPath": "/nix/store/40b7ffwyw9ndyjxdb89151sq2pg1n7l4-drawio-headless-32.6.10.drv",
+        "homepage": "",
+        "license": "GPL-3.0-only",
+        "name": "drawio-headless-32.6.10",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "version": ""
+      }
+    },
+    "description": "xvfb wrapper around drawio",
+    "doCheck": false,
+    "drvPath": "/nix/store/40b7ffwyw9ndyjxdb89151sq2pg1n7l4-drawio-headless-32.6.10.drv",
+    "homepage": "",
+    "license": "GPL-3.0-only",
+    "name": "drawio-headless-32.6.10",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

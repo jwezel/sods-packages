@@ -5847,6 +5847,27 @@ from sods_packages.imported.nix_drascula_the_vampire_strikes_back import nix_dra
 from sods_packages.imported.nix_drasl import nix_drasl
 from sods_packages.imported.nix_drat import nix_drat
 from sods_packages.imported.nix_drat_trim import nix_drat_trim
+from sods_packages.imported.nix_draupnir import nix_draupnir
+from sods_packages.imported.nix_drawing import nix_drawing
+from sods_packages.imported.nix_drawio import nix_drawio
+from sods_packages.imported.nix_drawpile import nix_drawpile
+from sods_packages.imported.nix_drawterm import nix_drawterm
+from sods_packages.imported.nix_drawy import nix_drawy
+from sods_packages.imported.nix_drbd import nix_drbd
+from sods_packages.imported.nix_dreamchess import nix_dreamchess
+from sods_packages.imported.nix_dreamweb import nix_dreamweb
+from sods_packages.imported.nix_drift import nix_drift
+from sods_packages.imported.nix_driftctl import nix_driftctl
+from sods_packages.imported.nix_driftnet import nix_driftnet
+from sods_packages.imported.nix_drill import nix_drill
+from sods_packages.imported.nix_drip import nix_drip
+from sods_packages.imported.nix_drive import nix_drive
+from sods_packages.imported.nix_drm_info import nix_drm_info
+from sods_packages.imported.nix_droast import nix_droast
+from sods_packages.imported.nix_drogon import nix_drogon
+from sods_packages.imported.nix_droidcam import nix_droidcam
+from sods_packages.imported.nix_droidmote import nix_droidmote
+from sods_packages.imported.nix_drone_io import nix_drone_io
 from sods_packages.imported.nix_dtach import nix_dtach
 from sods_packages.imported.nix_dtc import nix_dtc
 from sods_packages.imported.nix_dtools import nix_dtools
@@ -6872,6 +6893,7 @@ from sods_packages.imported.nix_libopenmpt import nix_libopenmpt
 from sods_packages.imported.nix_liboping import nix_liboping
 from sods_packages.imported.nix_libopus import nix_libopus
 from sods_packages.imported.nix_libosinfo import nix_libosinfo
+from sods_packages.imported.nix_libossp_uuid import nix_libossp_uuid
 from sods_packages.imported.nix_libotf import nix_libotf
 from sods_packages.imported.nix_libotr import nix_libotr
 from sods_packages.imported.nix_libpanel import nix_libpanel
@@ -7424,6 +7446,7 @@ from sods_packages.imported.nix_noto_fonts_cjk_sans import nix_noto_fonts_cjk_sa
 from sods_packages.imported.nix_nottui import nix_nottui
 from sods_packages.imported.nix_nottui_unix import nix_nottui_unix
 from sods_packages.imported.nix_notty_community import nix_notty_community
+from sods_packages.imported.nix_npm_lockfile_fix import nix_npm_lockfile_fix
 from sods_packages.imported.nix_npth import nix_npth
 from sods_packages.imported.nix_nspr import nix_nspr
 from sods_packages.imported.nix_nss import nix_nss
@@ -14782,6 +14805,27 @@ PACKAGES: Map[str, Package] = Map([
   ('drasl', nix_drasl),
   ('drat', nix_drat),
   ('drat-trim', nix_drat_trim),
+  ('draupnir', nix_draupnir),
+  ('drawing', nix_drawing),
+  ('drawio', nix_drawio),
+  ('drawpile', nix_drawpile),
+  ('drawterm', nix_drawterm),
+  ('drawy', nix_drawy),
+  ('drbd', nix_drbd),
+  ('dreamchess', nix_dreamchess),
+  ('dreamweb', nix_dreamweb),
+  ('drift', nix_drift),
+  ('driftctl', nix_driftctl),
+  ('driftnet', nix_driftnet),
+  ('drill', nix_drill),
+  ('drip', nix_drip),
+  ('drive', nix_drive),
+  ('drm_info', nix_drm_info),
+  ('droast', nix_droast),
+  ('drogon', nix_drogon),
+  ('droidcam', nix_droidcam),
+  ('droidmote', nix_droidmote),
+  ('drone.io', nix_drone_io),
   ('dtach', nix_dtach),
   ('dtc', nix_dtc),
   ('dtools', nix_dtools),
@@ -15807,6 +15851,7 @@ PACKAGES: Map[str, Package] = Map([
   ('liboping', nix_liboping),
   ('libopus', nix_libopus),
   ('libosinfo', nix_libosinfo),
+  ('libossp-uuid', nix_libossp_uuid),
   ('libotf', nix_libotf),
   ('libotr', nix_libotr),
   ('libpanel', nix_libpanel),
@@ -16359,6 +16404,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nottui', nix_nottui),
   ('nottui-unix', nix_nottui_unix),
   ('notty-community', nix_notty_community),
+  ('npm-lockfile-fix', nix_npm_lockfile_fix),
   ('npth', nix_npth),
   ('nspr', nix_nspr),
   ('nss', nix_nss),
