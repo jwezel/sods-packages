@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "clang",
   "error": "clang-wrapper: missing source metadata",
+  "last_triage_error": "clang maps to Nixpkgs' source-less clang-wrapper (cc-wrapper around llvmPackages.clang-unwrapped); importer retry still reports 'clang-wrapper: missing source metadata'. No repository changes applied. Verified a real upstream fetchable artifact exists: https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.8/LLVM-21.1.8-Linux-X64.tar.xz (sha256 b3b7f2801d15d50736acea3c73982994d025b01c2f035b91ae3b49d1b575732b, 2019005384 bytes; archive root LLVM-21.1.8-Linux-X64). Extracting only bin/{clang,clang++,clang-21,clang-cpp}, lib/libclang-cpp.so*, and lib/clang/21/include/* yields 430 MB. Remaining work: add a compact manual package (e.g. name='clang-wrapper', version='21.1.8', trivial_build_system with UNPACK_SCRIPT or a selective tar extraction install phase, origin(url=..., sha256=flat hex/SRI)), register it in imports/nix/imported.json and src/sods_packages/__init__.py, remove imports/queue/nix/clang.json, run sods build, and run the offline pytest suite. Downloaded test artifacts remain at /home/j/sods-import/triage/scratch/LLVM-21.1.8-Linux-X64.tar.xz and /home/j/sods-import/triage/scratch/llvm-extract.",
   "metadata": {
     "attr": "clang-wrapper",
     "availableOnHost": true,
