@@ -2407,12 +2407,12 @@ from sods_packages.imported.nix_bedops import nix_bedops
 from sods_packages.imported.nix_bedtools import nix_bedtools
 from sods_packages.imported.nix_bee import nix_bee
 from sods_packages.imported.nix_beebeep import nix_beebeep
-from sods_packages.imported.nix_beeper import nix_beeper
 from sods_packages.imported.nix_beecrypt import nix_beecrypt
 from sods_packages.imported.nix_beedii import nix_beedii
 from sods_packages.imported.nix_beefi import nix_beefi
 from sods_packages.imported.nix_beekeeper_studio import nix_beekeeper_studio
 from sods_packages.imported.nix_beep import nix_beep
+from sods_packages.imported.nix_beeper import nix_beeper
 from sods_packages.imported.nix_beeref import nix_beeref
 from sods_packages.imported.nix_bees import nix_bees
 from sods_packages.imported.nix_beets import nix_beets
@@ -2466,6 +2466,7 @@ from sods_packages.imported.nix_betterlockscreen import nix_betterlockscreen
 from sods_packages.imported.nix_betula import nix_betula
 from sods_packages.imported.nix_bevelbar import nix_bevelbar
 from sods_packages.imported.nix_beyond_all_reason import nix_beyond_all_reason
+from sods_packages.imported.nix_beyond_identity import nix_beyond_identity
 from sods_packages.imported.nix_bezel import nix_bezel
 from sods_packages.imported.nix_bfcal import nix_bfcal
 from sods_packages.imported.nix_bfetch import nix_bfetch
@@ -9795,12 +9796,12 @@ PACKAGES: Map[str, Package] = Map([
   ('bedtools', nix_bedtools),
   ('bee', nix_bee),
   ('beebeep', nix_beebeep),
-  ('beeper', nix_beeper),
   ('beecrypt', nix_beecrypt),
   ('beedii', nix_beedii),
   ('beefi', nix_beefi),
   ('beekeeper-studio', nix_beekeeper_studio),
   ('beep', nix_beep),
+  ('beeper', nix_beeper),
   ('beeref', nix_beeref),
   ('bees', nix_bees),
   ('beets', nix_beets),
@@ -9854,6 +9855,7 @@ PACKAGES: Map[str, Package] = Map([
   ('betula', nix_betula),
   ('bevelbar', nix_bevelbar),
   ('beyond-all-reason', nix_beyond_all_reason),
+  ('beyond-identity', nix_beyond_identity),
   ('bezel', nix_bezel),
   ('bfcal', nix_bfcal),
   ('bfetch', nix_bfetch),

@@ -14952,6 +14952,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_beyond_all_reason"
   },
+  "beyond-identity": {
+    "attr": "beyond-identity",
+    "module": "nix_beyond_identity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_beyond_identity"
+  },
   "bezel": {
     "attr": "bezel",
     "module": "nix_bezel",
