@@ -5891,9 +5891,29 @@ from sods_packages.imported.nix_dsdcc import nix_dsdcc
 from sods_packages.imported.nix_dsf2flac import nix_dsf2flac
 from sods_packages.imported.nix_dsnet import nix_dsnet
 from sods_packages.imported.nix_dsp import nix_dsp
+from sods_packages.imported.nix_dsq import nix_dsq
+from sods_packages.imported.nix_dsremote import nix_dsremote
+from sods_packages.imported.nix_dssat import nix_dssat
+from sods_packages.imported.nix_dssd import nix_dssd
+from sods_packages.imported.nix_dssi import nix_dssi
+from sods_packages.imported.nix_dssp import nix_dssp
+from sods_packages.imported.nix_dstask import nix_dstask
+from sods_packages.imported.nix_dstep import nix_dstep
+from sods_packages.imported.nix_dstp import nix_dstp
+from sods_packages.imported.nix_dsview import nix_dsview
+from sods_packages.imported.nix_dsvpn import nix_dsvpn
+from sods_packages.imported.nix_dt import nix_dt
+from sods_packages.imported.nix_dt8852 import nix_dt8852
 from sods_packages.imported.nix_dtach import nix_dtach
 from sods_packages.imported.nix_dtc import nix_dtc
+from sods_packages.imported.nix_dtcmp import nix_dtcmp
+from sods_packages.imported.nix_dte import nix_dte
+from sods_packages.imported.nix_dtee import nix_dtee
+from sods_packages.imported.nix_dterm import nix_dterm
+from sods_packages.imported.nix_dtool import nix_dtool
 from sods_packages.imported.nix_dtools import nix_dtools
+from sods_packages.imported.nix_dtop import nix_dtop
+from sods_packages.imported.nix_dtschema import nix_dtschema
 from sods_packages.imported.nix_duktape import nix_duktape
 from sods_packages.imported.nix_dunamai import nix_dunamai
 from sods_packages.imported.nix_dune import nix_dune
@@ -6726,6 +6746,7 @@ from sods_packages.imported.nix_libcdio_paranoia import nix_libcdio_paranoia
 from sods_packages.imported.nix_libcdr import nix_libcdr
 from sods_packages.imported.nix_libchardet import nix_libchardet
 from sods_packages.imported.nix_libchewing import nix_libchewing
+from sods_packages.imported.nix_libcifpp import nix_libcifpp
 from sods_packages.imported.nix_libcloudproviders import nix_libcloudproviders
 from sods_packages.imported.nix_libcmatrix import nix_libcmatrix
 from sods_packages.imported.nix_libcommuni import nix_libcommuni
@@ -6862,6 +6883,7 @@ from sods_packages.imported.nix_libmanette import nix_libmanette
 from sods_packages.imported.nix_libmateweather import nix_libmateweather
 from sods_packages.imported.nix_libmatroska import nix_libmatroska
 from sods_packages.imported.nix_libmaxminddb import nix_libmaxminddb
+from sods_packages.imported.nix_libmcfp import nix_libmcfp
 from sods_packages.imported.nix_libmd import nix_libmd
 from sods_packages.imported.nix_libmemcached import nix_libmemcached
 from sods_packages.imported.nix_libmeshb import nix_libmeshb
@@ -6969,6 +6991,7 @@ from sods_packages.imported.nix_librttopo import nix_librttopo
 from sods_packages.imported.nix_libs3 import nix_libs3
 from sods_packages.imported.nix_libsakura import nix_libsakura
 from sods_packages.imported.nix_libsamplerate import nix_libsamplerate
+from sods_packages.imported.nix_libsane_dsseries import nix_libsane_dsseries
 from sods_packages.imported.nix_libsass import nix_libsass
 from sods_packages.imported.nix_libseccomp import nix_libseccomp
 from sods_packages.imported.nix_libsecret import nix_libsecret
@@ -7176,6 +7199,7 @@ from sods_packages.imported.nix_lv2 import nix_lv2
 from sods_packages.imported.nix_lvm2 import nix_lvm2
 from sods_packages.imported.nix_lvm2_with_dmeventd import nix_lvm2_with_dmeventd
 from sods_packages.imported.nix_lwd import nix_lwd
+from sods_packages.imported.nix_lwgrp import nix_lwgrp
 from sods_packages.imported.nix_lwt import nix_lwt
 from sods_packages.imported.nix_lwt_dllist import nix_lwt_dllist
 from sods_packages.imported.nix_lwt_react import nix_lwt_react
@@ -14882,9 +14906,29 @@ PACKAGES: Map[str, Package] = Map([
   ('dsf2flac', nix_dsf2flac),
   ('dsnet', nix_dsnet),
   ('dsp', nix_dsp),
+  ('dsq', nix_dsq),
+  ('dsremote', nix_dsremote),
+  ('dssat', nix_dssat),
+  ('dssd', nix_dssd),
+  ('dssi', nix_dssi),
+  ('dssp', nix_dssp),
+  ('dstask', nix_dstask),
+  ('dstep', nix_dstep),
+  ('dstp', nix_dstp),
+  ('dsview', nix_dsview),
+  ('dsvpn', nix_dsvpn),
+  ('dt', nix_dt),
+  ('dt8852', nix_dt8852),
   ('dtach', nix_dtach),
   ('dtc', nix_dtc),
+  ('dtcmp', nix_dtcmp),
+  ('dte', nix_dte),
+  ('dtee', nix_dtee),
+  ('dterm', nix_dterm),
+  ('dtool', nix_dtool),
   ('dtools', nix_dtools),
+  ('dtop', nix_dtop),
+  ('dtschema', nix_dtschema),
   ('duktape', nix_duktape),
   ('dunamai', nix_dunamai),
   ('dune', nix_dune),
@@ -15717,6 +15761,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcdr', nix_libcdr),
   ('libchardet', nix_libchardet),
   ('libchewing', nix_libchewing),
+  ('libcifpp', nix_libcifpp),
   ('libcloudproviders', nix_libcloudproviders),
   ('libcmatrix', nix_libcmatrix),
   ('libcommuni', nix_libcommuni),
@@ -15853,6 +15898,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmateweather', nix_libmateweather),
   ('libmatroska', nix_libmatroska),
   ('libmaxminddb', nix_libmaxminddb),
+  ('libmcfp', nix_libmcfp),
   ('libmd', nix_libmd),
   ('libmemcached', nix_libmemcached),
   ('libmeshb', nix_libmeshb),
@@ -15960,6 +16006,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libs3', nix_libs3),
   ('libsakura', nix_libsakura),
   ('libsamplerate', nix_libsamplerate),
+  ('libsane-dsseries', nix_libsane_dsseries),
   ('libsass', nix_libsass),
   ('libseccomp', nix_libseccomp),
   ('libsecret', nix_libsecret),
@@ -16167,6 +16214,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lvm2', nix_lvm2),
   ('lvm2-with-dmeventd', nix_lvm2_with_dmeventd),
   ('lwd', nix_lwd),
+  ('lwgrp', nix_lwgrp),
   ('lwt', nix_lwt),
   ('lwt-dllist', nix_lwt_dllist),
   ('lwt_react', nix_lwt_react),
