@@ -147,6 +147,7 @@ from sods_packages.imported.nix_CsvHelper import nix_CsvHelper
 from sods_packages.imported.nix_Dapper import nix_Dapper
 from sods_packages.imported.nix_Data_Compare import nix_Data_Compare
 from sods_packages.imported.nix_Data_Dump import nix_Data_Dump
+from sods_packages.imported.nix_Data_Hexdumper import nix_Data_Hexdumper
 from sods_packages.imported.nix_Data_Uniqid import nix_Data_Uniqid
 from sods_packages.imported.nix_Date_Calc import nix_Date_Calc
 from sods_packages.imported.nix_Date_Simple import nix_Date_Simple
@@ -411,6 +412,7 @@ from sods_packages.imported.nix_Path_Tiny import nix_Path_Tiny
 from sods_packages.imported.nix_PerlIO_utf8_strict import nix_PerlIO_utf8_strict
 from sods_packages.imported.nix_PkgConfig import nix_PkgConfig
 from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
+from sods_packages.imported.nix_Pod_Perldoc import nix_Pod_Perldoc
 from sods_packages.imported.nix_PolySharp import nix_PolySharp
 from sods_packages.imported.nix_PowerArgs import nix_PowerArgs
 from sods_packages.imported.nix_QRCoder import nix_QRCoder
@@ -479,6 +481,7 @@ from sods_packages.imported.nix_Spectre_Console import nix_Spectre_Console
 from sods_packages.imported.nix_StateVar import nix_StateVar
 from sods_packages.imported.nix_StaticSitesClient_stable import nix_StaticSitesClient_stable
 from sods_packages.imported.nix_StbImageWriteSharp import nix_StbImageWriteSharp
+from sods_packages.imported.nix_String_Escape import nix_String_Escape
 from sods_packages.imported.nix_StyleCop_Analyzers import nix_StyleCop_Analyzers
 from sods_packages.imported.nix_Sub_Exporter_Progressive import nix_Sub_Exporter_Progressive
 from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
@@ -3034,7 +3037,28 @@ from sods_packages.imported.nix_cd_discid import nix_cd_discid
 from sods_packages.imported.nix_cd_hit import nix_cd_hit
 from sods_packages.imported.nix_cdb import nix_cdb
 from sods_packages.imported.nix_cddlib import nix_cddlib
+from sods_packages.imported.nix_cde import nix_cde
+from sods_packages.imported.nix_cdecl import nix_cdecl
+from sods_packages.imported.nix_cdecl_blocks import nix_cdecl_blocks
+from sods_packages.imported.nix_cdecrypt import nix_cdecrypt
+from sods_packages.imported.nix_cdemu_client import nix_cdemu_client
+from sods_packages.imported.nix_cdemu_daemon import nix_cdemu_daemon
+from sods_packages.imported.nix_cdi2iso import nix_cdi2iso
+from sods_packages.imported.nix_cdimgtools import nix_cdimgtools
+from sods_packages.imported.nix_cdist import nix_cdist
+from sods_packages.imported.nix_cdk import nix_cdk
+from sods_packages.imported.nix_cdk_go import nix_cdk_go
+from sods_packages.imported.nix_cdk8s_cli import nix_cdk8s_cli
+from sods_packages.imported.nix_cdktn_cli import nix_cdktn_cli
+from sods_packages.imported.nix_cdncheck import nix_cdncheck
+from sods_packages.imported.nix_cdo import nix_cdo
+from sods_packages.imported.nix_cdogs_sdl import nix_cdogs_sdl
 from sods_packages.imported.nix_cdparanoia_iii import nix_cdparanoia_iii
+from sods_packages.imported.nix_cdpr import nix_cdpr
+from sods_packages.imported.nix_cdrdao import nix_cdrdao
+from sods_packages.imported.nix_cdrkit import nix_cdrkit
+from sods_packages.imported.nix_cdrtools import nix_cdrtools
+from sods_packages.imported.nix_cdvd import nix_cdvd
 from sods_packages.imported.nix_celt import nix_celt
 from sods_packages.imported.nix_cement import nix_cement
 from sods_packages.imported.nix_cereal import nix_cereal
@@ -3283,6 +3307,7 @@ from sods_packages.imported.nix_extra_cmake_modules import nix_extra_cmake_modul
 from sods_packages.imported.nix_faad2 import nix_faad2
 from sods_packages.imported.nix_fabric import nix_fabric
 from sods_packages.imported.nix_fakeroot import nix_fakeroot
+from sods_packages.imported.nix_faketty import nix_faketty
 from sods_packages.imported.nix_fast_float import nix_fast_float
 from sods_packages.imported.nix_fast_logger import nix_fast_logger
 from sods_packages.imported.nix_fastjsonschema import nix_fastjsonschema
@@ -3914,6 +3939,7 @@ from sods_packages.imported.nix_libmicrodns import nix_libmicrodns
 from sods_packages.imported.nix_libmicrohttpd import nix_libmicrohttpd
 from sods_packages.imported.nix_libmikmod import nix_libmikmod
 from sods_packages.imported.nix_libminc import nix_libminc
+from sods_packages.imported.nix_libmirage import nix_libmirage
 from sods_packages.imported.nix_libmms import nix_libmms
 from sods_packages.imported.nix_libmng import nix_libmng
 from sods_packages.imported.nix_libmnl import nix_libmnl
@@ -4237,6 +4263,7 @@ from sods_packages.imported.nix_mjpegtools import nix_mjpegtools
 from sods_packages.imported.nix_mkdocs import nix_mkdocs
 from sods_packages.imported.nix_mkdocs_get_deps import nix_mkdocs_get_deps
 from sods_packages.imported.nix_mkfontscale import nix_mkfontscale
+from sods_packages.imported.nix_mksh import nix_mksh
 from sods_packages.imported.nix_ml_dtypes import nix_ml_dtypes
 from sods_packages.imported.nix_mlkem import nix_mlkem
 from sods_packages.imported.nix_mma import nix_mma
@@ -4288,6 +4315,7 @@ from sods_packages.imported.nix_nbclient import nix_nbclient
 from sods_packages.imported.nix_nbformat import nix_nbformat
 from sods_packages.imported.nix_nbmake import nix_nbmake
 from sods_packages.imported.nix_nbytes import nix_nbytes
+from sods_packages.imported.nix_ncompress import nix_ncompress
 from sods_packages.imported.nix_ncurses_abi5_compat import nix_ncurses_abi5_compat
 from sods_packages.imported.nix_neon import nix_neon
 from sods_packages.imported.nix_nest_asyncio import nix_nest_asyncio
@@ -4876,6 +4904,7 @@ from sods_packages.imported.nix_serialise import nix_serialise
 from sods_packages.imported.nix_servant import nix_servant
 from sods_packages.imported.nix_servant_server import nix_servant_server
 from sods_packages.imported.nix_service_identity import nix_service_identity
+from sods_packages.imported.nix_sessreg import nix_sessreg
 from sods_packages.imported.nix_setenv import nix_setenv
 from sods_packages.imported.nix_setproctitle import nix_setproctitle
 from sods_packages.imported.nix_setuptools import nix_setuptools
@@ -5315,6 +5344,8 @@ from sods_packages.imported.nix_xmlto import nix_xmlto
 from sods_packages.imported.nix_xorg_server import nix_xorg_server
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_xrandr import nix_xrandr
+from sods_packages.imported.nix_xrdb import nix_xrdb
+from sods_packages.imported.nix_xset import nix_xset
 from sods_packages.imported.nix_xstatic import nix_xstatic
 from sods_packages.imported.nix_xstatic_asciinema_player import nix_xstatic_asciinema_player
 from sods_packages.imported.nix_xstatic_bootbox import nix_xstatic_bootbox
@@ -5513,6 +5544,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Dapper', nix_Dapper),
   ('Data-Compare', nix_Data_Compare),
   ('Data-Dump', nix_Data_Dump),
+  ('Data-Hexdumper', nix_Data_Hexdumper),
   ('Data-Uniqid', nix_Data_Uniqid),
   ('Date-Calc', nix_Date_Calc),
   ('Date-Simple', nix_Date_Simple),
@@ -5777,6 +5809,7 @@ PACKAGES: Map[str, Package] = Map([
   ('PerlIO-utf8_strict', nix_PerlIO_utf8_strict),
   ('PkgConfig', nix_PkgConfig),
   ('Pod-Parser', nix_Pod_Parser),
+  ('Pod-Perldoc', nix_Pod_Perldoc),
   ('PolySharp', nix_PolySharp),
   ('PowerArgs', nix_PowerArgs),
   ('QRCoder', nix_QRCoder),
@@ -5845,6 +5878,7 @@ PACKAGES: Map[str, Package] = Map([
   ('StateVar', nix_StateVar),
   ('StaticSitesClient-stable', nix_StaticSitesClient_stable),
   ('StbImageWriteSharp', nix_StbImageWriteSharp),
+  ('String-Escape', nix_String_Escape),
   ('StyleCop.Analyzers', nix_StyleCop_Analyzers),
   ('Sub-Exporter-Progressive', nix_Sub_Exporter_Progressive),
   ('Sub-Identify', nix_Sub_Identify),
@@ -8400,7 +8434,28 @@ PACKAGES: Map[str, Package] = Map([
   ('cd-hit', nix_cd_hit),
   ('cdb', nix_cdb),
   ('cddlib', nix_cddlib),
+  ('cde', nix_cde),
+  ('cdecl', nix_cdecl),
+  ('cdecl-blocks', nix_cdecl_blocks),
+  ('cdecrypt', nix_cdecrypt),
+  ('cdemu-client', nix_cdemu_client),
+  ('cdemu-daemon', nix_cdemu_daemon),
+  ('cdi2iso', nix_cdi2iso),
+  ('cdimgtools', nix_cdimgtools),
+  ('cdist', nix_cdist),
+  ('cdk', nix_cdk),
+  ('cdk-go', nix_cdk_go),
+  ('cdk8s-cli', nix_cdk8s_cli),
+  ('cdktn-cli', nix_cdktn_cli),
+  ('cdncheck', nix_cdncheck),
+  ('cdo', nix_cdo),
+  ('cdogs-sdl', nix_cdogs_sdl),
   ('cdparanoia-iii', nix_cdparanoia_iii),
+  ('cdpr', nix_cdpr),
+  ('cdrdao', nix_cdrdao),
+  ('cdrkit', nix_cdrkit),
+  ('cdrtools', nix_cdrtools),
+  ('cdvd', nix_cdvd),
   ('celt', nix_celt),
   ('cement', nix_cement),
   ('cereal', nix_cereal),
@@ -8649,6 +8704,7 @@ PACKAGES: Map[str, Package] = Map([
   ('faad2', nix_faad2),
   ('fabric', nix_fabric),
   ('fakeroot', nix_fakeroot),
+  ('faketty', nix_faketty),
   ('fast-float', nix_fast_float),
   ('fast-logger', nix_fast_logger),
   ('fastjsonschema', nix_fastjsonschema),
@@ -9280,6 +9336,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmicrohttpd', nix_libmicrohttpd),
   ('libmikmod', nix_libmikmod),
   ('libminc', nix_libminc),
+  ('libmirage', nix_libmirage),
   ('libmms', nix_libmms),
   ('libmng', nix_libmng),
   ('libmnl', nix_libmnl),
@@ -9603,6 +9660,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mkdocs', nix_mkdocs),
   ('mkdocs-get-deps', nix_mkdocs_get_deps),
   ('mkfontscale', nix_mkfontscale),
+  ('mksh', nix_mksh),
   ('ml-dtypes', nix_ml_dtypes),
   ('mlkem', nix_mlkem),
   ('mma', nix_mma),
@@ -9654,6 +9712,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nbformat', nix_nbformat),
   ('nbmake', nix_nbmake),
   ('nbytes', nix_nbytes),
+  ('ncompress', nix_ncompress),
   ('ncurses-abi5-compat', nix_ncurses_abi5_compat),
   ('neon', nix_neon),
   ('nest-asyncio', nix_nest_asyncio),
@@ -10242,6 +10301,7 @@ PACKAGES: Map[str, Package] = Map([
   ('servant', nix_servant),
   ('servant-server', nix_servant_server),
   ('service-identity', nix_service_identity),
+  ('sessreg', nix_sessreg),
   ('setenv', nix_setenv),
   ('setproctitle', nix_setproctitle),
   ('setuptools', nix_setuptools),
@@ -10681,6 +10741,8 @@ PACKAGES: Map[str, Package] = Map([
   ('xorg-server', nix_xorg_server),
   ('xorgproto', nix_xorgproto),
   ('xrandr', nix_xrandr),
+  ('xrdb', nix_xrdb),
+  ('xset', nix_xset),
   ('xstatic', nix_xstatic),
   ('xstatic-asciinema-player', nix_xstatic_asciinema_player),
   ('xstatic-bootbox', nix_xstatic_bootbox),

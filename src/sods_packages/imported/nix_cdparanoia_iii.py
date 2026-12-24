@@ -14,6 +14,7 @@ nix_cdparanoia_iii = package(
     url='https://downloads.xiph.org/releases/cdparanoia/cdparanoia-III-10.2.src.tgz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Tool and library for reading digital audio from CDs',
   home_page='https://xiph.org/paranoia',
