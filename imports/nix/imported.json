@@ -28583,11 +28583,125 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cstruct_lwt"
   },
+  "csv": {
+    "attr": "dependency:/nix/store/cij1w47ww6z82q52k54zf95f83ksndbd-ocaml5.5.2-csv-2.4.drv",
+    "module": "nix_csv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csv"
+  },
+  "csv-tui": {
+    "attr": "csv-tui",
+    "module": "nix_csv_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csv_tui"
+  },
+  "csv2latex": {
+    "attr": "csv2latex",
+    "module": "nix_csv2latex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csv2latex"
+  },
+  "csv2md": {
+    "attr": "csv2md",
+    "module": "nix_csv2md",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csv2md"
+  },
+  "csv2odf": {
+    "attr": "csv2odf",
+    "module": "nix_csv2odf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csv2odf"
+  },
+  "csv2parquet": {
+    "attr": "csv2parquet",
+    "module": "nix_csv2parquet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csv2parquet"
+  },
+  "csv2svg": {
+    "attr": "csv2svg",
+    "module": "nix_csv2svg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csv2svg"
+  },
+  "csvdiff": {
+    "attr": "csvdiff",
+    "module": "nix_csvdiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csvdiff"
+  },
+  "csview": {
+    "attr": "csview",
+    "module": "nix_csview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csview"
+  },
+  "csvkit": {
+    "attr": "csvkit",
+    "module": "nix_csvkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csvkit"
+  },
+  "csvlens": {
+    "attr": "csvlens",
+    "module": "nix_csvlens",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csvlens"
+  },
+  "csvq": {
+    "attr": "csvq",
+    "module": "nix_csvq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csvq"
+  },
+  "csvquote": {
+    "attr": "csvquote",
+    "module": "nix_csvquote",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csvquote"
+  },
+  "csvs-to-sqlite": {
+    "attr": "csvs-to-sqlite",
+    "module": "nix_csvs_to_sqlite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csvs_to_sqlite"
+  },
+  "csvtk": {
+    "attr": "csvtk",
+    "module": "nix_csvtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csvtk"
+  },
+  "csvtool": {
+    "attr": "csvtool",
+    "module": "nix_csvtool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csvtool"
+  },
+  "csxcad": {
+    "attr": "csxcad",
+    "module": "nix_csxcad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_csxcad"
+  },
+  "ctagdrc": {
+    "attr": "ctagdrc",
+    "module": "nix_ctagdrc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ctagdrc"
+  },
   "ctags": {
-    "attr": "dependency:/nix/store/0nrszc368hg2469n56bq46mhll1f1c2c-ctags-816.drv",
+    "attr": "ctags",
     "module": "nix_ctags",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ctags"
+  },
+  "ctags-lsp": {
+    "attr": "ctags-lsp",
+    "module": "nix_ctags_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ctags_lsp"
   },
   "ctemplate": {
     "attr": "dependency:/nix/store/2q3f3qhsclv4hs7i0j3ibsfgn6r0hcf3-ctemplate-2.4.drv",
@@ -28603,6 +28717,30 @@
     "module": "nix_ctl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ctl"
+  },
+  "ctlptl": {
+    "attr": "ctlptl",
+    "module": "nix_ctlptl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ctlptl"
+  },
+  "ctmg": {
+    "attr": "ctmg",
+    "module": "nix_ctmg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ctmg"
+  },
+  "ctodo": {
+    "attr": "ctodo",
+    "module": "nix_ctodo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ctodo"
+  },
+  "ctop": {
+    "attr": "ctop",
+    "module": "nix_ctop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ctop"
   },
   "cubeb": {
     "attr": "dependency:/nix/store/4j223s140ppxwjfbp2xvj5s75mrha5cp-cubeb-0-unstable-2026-12-03.drv",
@@ -30109,6 +30247,12 @@
     "module": "nix_formatting",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_formatting"
+  },
+  "fparser": {
+    "attr": "dependency:/nix/store/z71g1hnp6bsix1xkzh18jk1gqj5nd8n3-fparser-0-unstable-2025-06-23.drv",
+    "module": "nix_fparser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fparser"
   },
   "free": {
     "attr": "dependency:/nix/store/s0hq6ay0mhpz7z2nvi1m3i0mz9ddp0xp-free-5.2.drv",
@@ -43352,6 +43496,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tinysparql"
   },
+  "tinyxml": {
+    "attr": "dependency:/nix/store/l1z85d63h0d0fgkbq61ckg7crw5j3zy5-tinyxml-2.6.2.drv",
+    "module": "nix_tinyxml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinyxml"
+  },
   "tinyxml2": {
     "attr": "dependency:/nix/store/hj8nj4f37zx652mmwdw9iyigbgmz2809-tinyxml2-11.0.0.drv",
     "module": "nix_tinyxml2",
@@ -44011,6 +44161,12 @@
     "module": "nix_unity_test",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unity_test"
+  },
+  "universal-ctags": {
+    "attr": "dependency:/nix/store/rgknb81k6fb02sf9nbq96r2l64w1rahr-universal-ctags-6.2.1.drv",
+    "module": "nix_universal_ctags",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_universal_ctags"
   },
   "unix-compat": {
     "attr": "dependency:/nix/store/x94ifrg9wqin5qxqm7nx7c78b2afxc1q-unix-compat-0.7.4.1.drv",

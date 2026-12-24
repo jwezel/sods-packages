@@ -4690,9 +4690,32 @@ from sods_packages.imported.nix_cssselect import nix_cssselect
 from sods_packages.imported.nix_cssselect2 import nix_cssselect2
 from sods_packages.imported.nix_cstruct import nix_cstruct
 from sods_packages.imported.nix_cstruct_lwt import nix_cstruct_lwt
+from sods_packages.imported.nix_csv import nix_csv
+from sods_packages.imported.nix_csv_tui import nix_csv_tui
+from sods_packages.imported.nix_csv2latex import nix_csv2latex
+from sods_packages.imported.nix_csv2md import nix_csv2md
+from sods_packages.imported.nix_csv2odf import nix_csv2odf
+from sods_packages.imported.nix_csv2parquet import nix_csv2parquet
+from sods_packages.imported.nix_csv2svg import nix_csv2svg
+from sods_packages.imported.nix_csvdiff import nix_csvdiff
+from sods_packages.imported.nix_csview import nix_csview
+from sods_packages.imported.nix_csvkit import nix_csvkit
+from sods_packages.imported.nix_csvlens import nix_csvlens
+from sods_packages.imported.nix_csvq import nix_csvq
+from sods_packages.imported.nix_csvquote import nix_csvquote
+from sods_packages.imported.nix_csvs_to_sqlite import nix_csvs_to_sqlite
+from sods_packages.imported.nix_csvtk import nix_csvtk
+from sods_packages.imported.nix_csvtool import nix_csvtool
+from sods_packages.imported.nix_csxcad import nix_csxcad
+from sods_packages.imported.nix_ctagdrc import nix_ctagdrc
 from sods_packages.imported.nix_ctags import nix_ctags
+from sods_packages.imported.nix_ctags_lsp import nix_ctags_lsp
 from sods_packages.imported.nix_ctemplate import nix_ctemplate
 from sods_packages.imported.nix_ctl import nix_ctl
+from sods_packages.imported.nix_ctlptl import nix_ctlptl
+from sods_packages.imported.nix_ctmg import nix_ctmg
+from sods_packages.imported.nix_ctodo import nix_ctodo
+from sods_packages.imported.nix_ctop import nix_ctop
 from sods_packages.imported.nix_cubeb import nix_cubeb
 from sods_packages.imported.nix_cudd import nix_cudd
 from sods_packages.imported.nix_cups import nix_cups
@@ -4944,6 +4967,7 @@ from sods_packages.imported.nix_fonttosfnt import nix_fonttosfnt
 from sods_packages.imported.nix_forbiddenfruit import nix_forbiddenfruit
 from sods_packages.imported.nix_foreign_store import nix_foreign_store
 from sods_packages.imported.nix_formatting import nix_formatting
+from sods_packages.imported.nix_fparser import nix_fparser
 from sods_packages.imported.nix_free import nix_free
 from sods_packages.imported.nix_freealut import nix_freealut
 from sods_packages.imported.nix_freeglut import nix_freeglut
@@ -7150,6 +7174,7 @@ from sods_packages.imported.nix_tinycmmc import nix_tinycmmc
 from sods_packages.imported.nix_tinycss2 import nix_tinycss2
 from sods_packages.imported.nix_tinygltf import nix_tinygltf
 from sods_packages.imported.nix_tinysparql import nix_tinysparql
+from sods_packages.imported.nix_tinyxml import nix_tinyxml
 from sods_packages.imported.nix_tinyxml2 import nix_tinyxml2
 from sods_packages.imported.nix_tinyxxd import nix_tinyxxd
 from sods_packages.imported.nix_tk import nix_tk
@@ -7260,6 +7285,7 @@ from sods_packages.imported.nix_unifont import nix_unifont
 from sods_packages.imported.nix_uniplate import nix_uniplate
 from sods_packages.imported.nix_unittest_cpp import nix_unittest_cpp
 from sods_packages.imported.nix_unity_test import nix_unity_test
+from sods_packages.imported.nix_universal_ctags import nix_universal_ctags
 from sods_packages.imported.nix_unix_compat import nix_unix_compat
 from sods_packages.imported.nix_unix_time import nix_unix_time
 from sods_packages.imported.nix_unixodbc import nix_unixodbc
@@ -12194,9 +12220,32 @@ PACKAGES: Map[str, Package] = Map([
   ('cssselect2', nix_cssselect2),
   ('cstruct', nix_cstruct),
   ('cstruct-lwt', nix_cstruct_lwt),
+  ('csv', nix_csv),
+  ('csv-tui', nix_csv_tui),
+  ('csv2latex', nix_csv2latex),
+  ('csv2md', nix_csv2md),
+  ('csv2odf', nix_csv2odf),
+  ('csv2parquet', nix_csv2parquet),
+  ('csv2svg', nix_csv2svg),
+  ('csvdiff', nix_csvdiff),
+  ('csview', nix_csview),
+  ('csvkit', nix_csvkit),
+  ('csvlens', nix_csvlens),
+  ('csvq', nix_csvq),
+  ('csvquote', nix_csvquote),
+  ('csvs-to-sqlite', nix_csvs_to_sqlite),
+  ('csvtk', nix_csvtk),
+  ('csvtool', nix_csvtool),
+  ('csxcad', nix_csxcad),
+  ('ctagdrc', nix_ctagdrc),
   ('ctags', nix_ctags),
+  ('ctags-lsp', nix_ctags_lsp),
   ('ctemplate', nix_ctemplate),
   ('ctl', nix_ctl),
+  ('ctlptl', nix_ctlptl),
+  ('ctmg', nix_ctmg),
+  ('ctodo', nix_ctodo),
+  ('ctop', nix_ctop),
   ('cubeb', nix_cubeb),
   ('cudd', nix_cudd),
   ('cups', nix_cups),
@@ -12448,6 +12497,7 @@ PACKAGES: Map[str, Package] = Map([
   ('forbiddenfruit', nix_forbiddenfruit),
   ('foreign-store', nix_foreign_store),
   ('formatting', nix_formatting),
+  ('fparser', nix_fparser),
   ('free', nix_free),
   ('freealut', nix_freealut),
   ('freeglut', nix_freeglut),
@@ -14654,6 +14704,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tinycss2', nix_tinycss2),
   ('tinygltf', nix_tinygltf),
   ('tinysparql', nix_tinysparql),
+  ('tinyxml', nix_tinyxml),
   ('tinyxml2', nix_tinyxml2),
   ('tinyxxd', nix_tinyxxd),
   ('tk', nix_tk),
@@ -14764,6 +14815,7 @@ PACKAGES: Map[str, Package] = Map([
   ('uniplate', nix_uniplate),
   ('unittest-cpp', nix_unittest_cpp),
   ('unity-test', nix_unity_test),
+  ('universal-ctags', nix_universal_ctags),
   ('unix-compat', nix_unix_compat),
   ('unix-time', nix_unix_time),
   ('unixodbc', nix_unixodbc),

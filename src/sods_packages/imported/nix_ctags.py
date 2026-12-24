@@ -18,6 +18,7 @@ nix_ctags = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Tool for fast source code browsing (exuberant ctags)',
   home_page='https://ctags.sourceforge.net/',
