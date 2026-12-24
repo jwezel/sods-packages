@@ -1083,6 +1083,7 @@ from sods_packages.imported.nix_amdtop import nix_amdtop
 from sods_packages.imported.nix_ameba import nix_ameba
 from sods_packages.imported.nix_ameba_ls import nix_ameba_ls
 from sods_packages.imported.nix_ament_cmake_core_jazzy import nix_ament_cmake_core_jazzy
+from sods_packages.imported.nix_amethyst_mod_manager import nix_amethyst_mod_manager
 from sods_packages.imported.nix_amf import nix_amf
 from sods_packages.imported.nix_amf_headers import nix_amf_headers
 from sods_packages.imported.nix_amfora import nix_amfora
@@ -6373,6 +6374,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ameba', nix_ameba),
   ('ameba-ls', nix_ameba_ls),
   ('ament-cmake-core-jazzy', nix_ament_cmake_core_jazzy),
+  ('amethyst-mod-manager', nix_amethyst_mod_manager),
   ('amf', nix_amf),
   ('amf-headers', nix_amf_headers),
   ('amfora', nix_amfora),
