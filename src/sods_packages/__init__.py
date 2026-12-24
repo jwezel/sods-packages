@@ -4720,6 +4720,7 @@ from sods_packages.imported.nix_corsair_scan import nix_corsair_scan
 from sods_packages.imported.nix_corsix_th import nix_corsix_th
 from sods_packages.imported.nix_cortex_command_community_project import nix_cortex_command_community_project
 from sods_packages.imported.nix_cortex_tools import nix_cortex_tools
+from sods_packages.imported.nix_corteza import nix_corteza
 from sods_packages.imported.nix_corto import nix_corto
 from sods_packages.imported.nix_corundum import nix_corundum
 from sods_packages.imported.nix_cosh import nix_cosh
@@ -14332,6 +14333,7 @@ PACKAGES: Map[str, Package] = Map([
   ('corsix-th', nix_corsix_th),
   ('cortex-command-community-project', nix_cortex_command_community_project),
   ('cortex-tools', nix_cortex_tools),
+  ('corteza', nix_corteza),
   ('corto', nix_corto),
   ('corundum', nix_corundum),
   ('cosh', nix_cosh),

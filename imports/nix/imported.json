@@ -28752,6 +28752,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cortex_tools"
   },
+  "corteza": {
+    "attr": "corteza",
+    "module": "nix_corteza",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_corteza"
+  },
   "corto": {
     "attr": "corto",
     "module": "nix_corto",
