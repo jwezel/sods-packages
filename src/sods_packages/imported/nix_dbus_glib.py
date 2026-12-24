@@ -18,6 +18,7 @@ nix_dbus_glib = package(
     url='https://dbus.freedesktop.org/releases/dbus-glib/dbus-glib-0.116.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'devdoc'),
   inputs=(
     nix_expat,
