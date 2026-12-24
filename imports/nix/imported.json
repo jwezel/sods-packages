@@ -31323,11 +31323,95 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dee"
   },
+  "deej": {
+    "attr": "deej",
+    "module": "nix_deej",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deej"
+  },
+  "deep-translator": {
+    "attr": "deep-translator",
+    "module": "nix_deep_translator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deep_translator"
+  },
+  "deepcool-digital-linux": {
+    "attr": "deepcool-digital-linux",
+    "module": "nix_deepcool_digital_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deepcool_digital_linux"
+  },
+  "deepdiff": {
+    "attr": "deepdiff",
+    "module": "nix_deepdiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deepdiff"
+  },
+  "deepfilternet": {
+    "attr": "deepfilternet",
+    "module": "nix_deepfilternet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deepfilternet"
+  },
+  "deepgit": {
+    "attr": "deepgit",
+    "module": "nix_deepgit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deepgit"
+  },
   "deepmerge": {
     "attr": "dependency:/nix/store/jjjdvfwq9zb9iar38in90byqxaak0j8q-python3.14-deepmerge-3.0.1.drv",
     "module": "nix_deepmerge",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_deepmerge"
+  },
+  "deepsecrets": {
+    "attr": "deepsecrets",
+    "module": "nix_deepsecrets",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deepsecrets"
+  },
+  "deepseek-harness": {
+    "attr": "deepseek-harness",
+    "module": "nix_deepseek_harness",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deepseek_harness"
+  },
+  "deepsource": {
+    "attr": "deepsource",
+    "module": "nix_deepsource",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deepsource"
+  },
+  "deeptools": {
+    "attr": "deeptools",
+    "module": "nix_deeptools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deeptools"
+  },
+  "deer": {
+    "attr": "deer",
+    "module": "nix_deer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deer"
+  },
+  "deezer-desktop": {
+    "attr": "deezer-desktop",
+    "module": "nix_deezer_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deezer_desktop"
+  },
+  "deezer-enhanced": {
+    "attr": "deezer-enhanced",
+    "module": "nix_deezer_enhanced",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deezer_enhanced"
+  },
+  "deface": {
+    "attr": "deface",
+    "module": "nix_deface",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deface"
   },
   "defcon": {
     "attr": "dependency:/nix/store/d9rp027qlywf55l3kqk06j4d9840mcr1-python3.14-defcon-0.12.2.drv",
@@ -31335,11 +31419,62 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_defcon"
   },
+  "deff": {
+    "attr": "deff",
+    "module": "nix_deff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deff"
+  },
+  "defmt-print": {
+    "attr": "defmt-print",
+    "module": "nix_defmt_print",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_defmt_print"
+  },
+  "defuddle": {
+    "aliases": [
+      "defuddle-cli"
+    ],
+    "attr": "defuddle",
+    "module": "nix_defuddle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_defuddle"
+  },
   "defusedxml": {
     "attr": "dependency:/nix/store/rgw4a27i1i4gn6i4hkxm9j9nc8axs8bs-python3.14-defusedxml-0.8.0rc2.drv",
     "module": "nix_defusedxml",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_defusedxml"
+  },
+  "degate": {
+    "attr": "degate",
+    "module": "nix_degate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_degate"
+  },
+  "degit": {
+    "attr": "degit",
+    "module": "nix_degit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_degit"
+  },
+  "deheader": {
+    "attr": "deheader",
+    "module": "nix_deheader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deheader"
+  },
+  "dehinter": {
+    "attr": "dehinter",
+    "module": "nix_dehinter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dehinter"
+  },
+  "dehydrated": {
+    "attr": "dehydrated",
+    "module": "nix_dehydrated",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dehydrated"
   },
   "dejagnu": {
     "attr": "dependency:/nix/store/wam6jxx2y20l7nqi3n6nhinbhaj4bq2y-dejagnu-1.6.3.drv",

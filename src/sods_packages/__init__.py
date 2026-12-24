@@ -5138,9 +5138,31 @@ from sods_packages.imported.nix_deconz import nix_deconz
 from sods_packages.imported.nix_decorator import nix_decorator
 from sods_packages.imported.nix_dedup import nix_dedup
 from sods_packages.imported.nix_dee import nix_dee
+from sods_packages.imported.nix_deej import nix_deej
+from sods_packages.imported.nix_deep_translator import nix_deep_translator
+from sods_packages.imported.nix_deepcool_digital_linux import nix_deepcool_digital_linux
+from sods_packages.imported.nix_deepdiff import nix_deepdiff
+from sods_packages.imported.nix_deepfilternet import nix_deepfilternet
+from sods_packages.imported.nix_deepgit import nix_deepgit
 from sods_packages.imported.nix_deepmerge import nix_deepmerge
+from sods_packages.imported.nix_deepsecrets import nix_deepsecrets
+from sods_packages.imported.nix_deepseek_harness import nix_deepseek_harness
+from sods_packages.imported.nix_deepsource import nix_deepsource
+from sods_packages.imported.nix_deeptools import nix_deeptools
+from sods_packages.imported.nix_deer import nix_deer
+from sods_packages.imported.nix_deezer_desktop import nix_deezer_desktop
+from sods_packages.imported.nix_deezer_enhanced import nix_deezer_enhanced
+from sods_packages.imported.nix_deface import nix_deface
 from sods_packages.imported.nix_defcon import nix_defcon
+from sods_packages.imported.nix_deff import nix_deff
+from sods_packages.imported.nix_defmt_print import nix_defmt_print
+from sods_packages.imported.nix_defuddle import nix_defuddle
 from sods_packages.imported.nix_defusedxml import nix_defusedxml
+from sods_packages.imported.nix_degate import nix_degate
+from sods_packages.imported.nix_degit import nix_degit
+from sods_packages.imported.nix_deheader import nix_deheader
+from sods_packages.imported.nix_dehinter import nix_dehinter
+from sods_packages.imported.nix_dehydrated import nix_dehydrated
 from sods_packages.imported.nix_dejagnu import nix_dejagnu
 from sods_packages.imported.nix_dense_linear_algebra import nix_dense_linear_algebra
 from sods_packages.imported.nix_deprecated import nix_deprecated
@@ -13181,9 +13203,31 @@ PACKAGES: Map[str, Package] = Map([
   ('decorator', nix_decorator),
   ('dedup', nix_dedup),
   ('dee', nix_dee),
+  ('deej', nix_deej),
+  ('deep-translator', nix_deep_translator),
+  ('deepcool-digital-linux', nix_deepcool_digital_linux),
+  ('deepdiff', nix_deepdiff),
+  ('deepfilternet', nix_deepfilternet),
+  ('deepgit', nix_deepgit),
   ('deepmerge', nix_deepmerge),
+  ('deepsecrets', nix_deepsecrets),
+  ('deepseek-harness', nix_deepseek_harness),
+  ('deepsource', nix_deepsource),
+  ('deeptools', nix_deeptools),
+  ('deer', nix_deer),
+  ('deezer-desktop', nix_deezer_desktop),
+  ('deezer-enhanced', nix_deezer_enhanced),
+  ('deface', nix_deface),
   ('defcon', nix_defcon),
+  ('deff', nix_deff),
+  ('defmt-print', nix_defmt_print),
+  ('defuddle', nix_defuddle),
   ('defusedxml', nix_defusedxml),
+  ('degate', nix_degate),
+  ('degit', nix_degit),
+  ('deheader', nix_deheader),
+  ('dehinter', nix_dehinter),
+  ('dehydrated', nix_dehydrated),
   ('dejagnu', nix_dejagnu),
   ('dense-linear-algebra', nix_dense_linear_algebra),
   ('deprecated', nix_deprecated),
