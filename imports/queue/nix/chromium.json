@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "chromium",
   "error": "chromium: missing source metadata",
+  "last_triage_error": "chromium: top-level Nixpkgs attribute is a source-less wrapper (stdenv.mkDerivation with buildCommand, no src); the real derivation chromium.browser fetches Chromium source and builds with GN, and its dependency graph has 692 packages (limit 128), so the importer will not expand it and a compact manual SODS build is not feasible",
   "metadata": {
     "attr": "chromium",
     "availableOnHost": true,
@@ -64984,5 +64986,5 @@
     "version": "159.0.8154.107"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
