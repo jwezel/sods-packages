@@ -20127,11 +20127,131 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ciao"
   },
+  "cicero-tui": {
+    "attr": "cicero-tui",
+    "module": "nix_cicero_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cicero_tui"
+  },
+  "cider-2": {
+    "attr": "cider-2",
+    "module": "nix_cider_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cider_2"
+  },
+  "ciderpress2": {
+    "attr": "ciderpress2",
+    "module": "nix_ciderpress2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ciderpress2"
+  },
+  "cidr-merger": {
+    "attr": "cidr-merger",
+    "module": "nix_cidr_merger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cidr_merger"
+  },
+  "cidrgrep": {
+    "attr": "cidrgrep",
+    "module": "nix_cidrgrep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cidrgrep"
+  },
+  "cie-middleware-linux": {
+    "attr": "cie-middleware-linux",
+    "module": "nix_cie_middleware_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cie_middleware_linux"
+  },
+  "ciel": {
+    "attr": "ciel",
+    "module": "nix_ciel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ciel"
+  },
   "cifs-utils": {
-    "attr": "dependency:/nix/store/ah4cjfym6m5yr6k9m4k3czwrfxzab0ml-cifs-utils-7.9.drv",
+    "attr": "cifs-utils",
     "module": "nix_cifs_utils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cifs_utils"
+  },
+  "ciftilib": {
+    "attr": "ciftilib",
+    "module": "nix_ciftilib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ciftilib"
+  },
+  "cilium-cli": {
+    "attr": "cilium-cli",
+    "module": "nix_cilium_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cilium_cli"
+  },
+  "cimg": {
+    "attr": "cimg",
+    "module": "nix_cimg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cimg"
+  },
+  "cine": {
+    "attr": "cine",
+    "module": "nix_cine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cine"
+  },
+  "cinelerra-cv": {
+    "attr": "cinelerra",
+    "module": "nix_cinelerra_cv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cinelerra_cv"
+  },
+  "cinnamon-control-center": {
+    "attr": "cinnamon-control-center",
+    "module": "nix_cinnamon_control_center",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cinnamon_control_center"
+  },
+  "cinnamon-desktop": {
+    "attr": "cinnamon-desktop",
+    "module": "nix_cinnamon_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cinnamon_desktop"
+  },
+  "cinnamon-menus": {
+    "attr": "cinnamon-menus",
+    "module": "nix_cinnamon_menus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cinnamon_menus"
+  },
+  "cinnamon-session": {
+    "attr": "cinnamon-session",
+    "module": "nix_cinnamon_session",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cinnamon_session"
+  },
+  "cinnamon-settings-daemon": {
+    "attr": "cinnamon-settings-daemon",
+    "module": "nix_cinnamon_settings_daemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cinnamon_settings_daemon"
+  },
+  "cinnamon-translations": {
+    "attr": "cinnamon-translations",
+    "module": "nix_cinnamon_translations",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cinnamon_translations"
+  },
+  "cinny-desktop": {
+    "attr": "cinny-desktop",
+    "module": "nix_cinny_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cinny_desktop"
+  },
+  "cinny-unwrapped": {
+    "attr": "cinny",
+    "module": "nix_cinny_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cinny_unwrapped"
   },
   "citeproc": {
     "attr": "dependency:/nix/store/70hhgs1vd7nb98imffja4lzw81sjfifx-citeproc-0.13.0.1.drv",
@@ -21524,6 +21644,12 @@
     "module": "nix_extra_cmake_modules",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_extra_cmake_modules"
+  },
+  "faac": {
+    "attr": "dependency:/nix/store/z057ax19vqfcdvykk4rmdjmw084ghvfc-faac-1.50.drv",
+    "module": "nix_faac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_faac"
   },
   "faad2": {
     "attr": "dependency:/nix/store/xjcy2nhv6l5kmqlwn9s5ls8m7w8ppsv8-faad2-2.11.4.drv",
@@ -25004,6 +25130,12 @@
     "module": "nix_libewf_legacy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libewf_legacy"
+  },
+  "libexecinfo": {
+    "attr": "dependency:/nix/store/0k4pmznbar7l7cjsrb2md6k7l44cpq1c-libexecinfo-1.1.drv",
+    "module": "nix_libexecinfo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libexecinfo"
   },
   "libexif": {
     "attr": "dependency:/nix/store/97a3grhbqp6jdva2g2v2k3w3qqzg047y-libexif-0.6.26.drv",

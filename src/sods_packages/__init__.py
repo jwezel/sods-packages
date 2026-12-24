@@ -3306,7 +3306,27 @@ from sods_packages.imported.nix_chunkfs import nix_chunkfs
 from sods_packages.imported.nix_chunksync import nix_chunksync
 from sods_packages.imported.nix_ciano import nix_ciano
 from sods_packages.imported.nix_ciao import nix_ciao
+from sods_packages.imported.nix_cicero_tui import nix_cicero_tui
+from sods_packages.imported.nix_cider_2 import nix_cider_2
+from sods_packages.imported.nix_ciderpress2 import nix_ciderpress2
+from sods_packages.imported.nix_cidr_merger import nix_cidr_merger
+from sods_packages.imported.nix_cidrgrep import nix_cidrgrep
+from sods_packages.imported.nix_cie_middleware_linux import nix_cie_middleware_linux
+from sods_packages.imported.nix_ciel import nix_ciel
 from sods_packages.imported.nix_cifs_utils import nix_cifs_utils
+from sods_packages.imported.nix_ciftilib import nix_ciftilib
+from sods_packages.imported.nix_cilium_cli import nix_cilium_cli
+from sods_packages.imported.nix_cimg import nix_cimg
+from sods_packages.imported.nix_cine import nix_cine
+from sods_packages.imported.nix_cinelerra_cv import nix_cinelerra_cv
+from sods_packages.imported.nix_cinnamon_control_center import nix_cinnamon_control_center
+from sods_packages.imported.nix_cinnamon_desktop import nix_cinnamon_desktop
+from sods_packages.imported.nix_cinnamon_menus import nix_cinnamon_menus
+from sods_packages.imported.nix_cinnamon_session import nix_cinnamon_session
+from sods_packages.imported.nix_cinnamon_settings_daemon import nix_cinnamon_settings_daemon
+from sods_packages.imported.nix_cinnamon_translations import nix_cinnamon_translations
+from sods_packages.imported.nix_cinny_desktop import nix_cinny_desktop
+from sods_packages.imported.nix_cinny_unwrapped import nix_cinny_unwrapped
 from sods_packages.imported.nix_citeproc import nix_citeproc
 from sods_packages.imported.nix_cjson import nix_cjson
 from sods_packages.imported.nix_cli11 import nix_cli11
@@ -3539,6 +3559,7 @@ from sods_packages.imported.nix_expect import nix_expect
 from sods_packages.imported.nix_extlib import nix_extlib
 from sods_packages.imported.nix_extra import nix_extra
 from sods_packages.imported.nix_extra_cmake_modules import nix_extra_cmake_modules
+from sods_packages.imported.nix_faac import nix_faac
 from sods_packages.imported.nix_faad2 import nix_faad2
 from sods_packages.imported.nix_fabric import nix_fabric
 from sods_packages.imported.nix_fakeroot import nix_fakeroot
@@ -4119,6 +4140,7 @@ from sods_packages.imported.nix_libevdev import nix_libevdev
 from sods_packages.imported.nix_libevent import nix_libevent
 from sods_packages.imported.nix_libewf import nix_libewf
 from sods_packages.imported.nix_libewf_legacy import nix_libewf_legacy
+from sods_packages.imported.nix_libexecinfo import nix_libexecinfo
 from sods_packages.imported.nix_libexif import nix_libexif
 from sods_packages.imported.nix_libexsid import nix_libexsid
 from sods_packages.imported.nix_libfabric import nix_libfabric
@@ -8997,7 +9019,27 @@ PACKAGES: Map[str, Package] = Map([
   ('chunksync', nix_chunksync),
   ('ciano', nix_ciano),
   ('ciao', nix_ciao),
+  ('cicero-tui', nix_cicero_tui),
+  ('cider-2', nix_cider_2),
+  ('ciderpress2', nix_ciderpress2),
+  ('cidr-merger', nix_cidr_merger),
+  ('cidrgrep', nix_cidrgrep),
+  ('cie-middleware-linux', nix_cie_middleware_linux),
+  ('ciel', nix_ciel),
   ('cifs-utils', nix_cifs_utils),
+  ('ciftilib', nix_ciftilib),
+  ('cilium-cli', nix_cilium_cli),
+  ('cimg', nix_cimg),
+  ('cine', nix_cine),
+  ('cinelerra-cv', nix_cinelerra_cv),
+  ('cinnamon-control-center', nix_cinnamon_control_center),
+  ('cinnamon-desktop', nix_cinnamon_desktop),
+  ('cinnamon-menus', nix_cinnamon_menus),
+  ('cinnamon-session', nix_cinnamon_session),
+  ('cinnamon-settings-daemon', nix_cinnamon_settings_daemon),
+  ('cinnamon-translations', nix_cinnamon_translations),
+  ('cinny-desktop', nix_cinny_desktop),
+  ('cinny-unwrapped', nix_cinny_unwrapped),
   ('citeproc', nix_citeproc),
   ('cjson', nix_cjson),
   ('cli11', nix_cli11),
@@ -9230,6 +9272,7 @@ PACKAGES: Map[str, Package] = Map([
   ('extlib', nix_extlib),
   ('extra', nix_extra),
   ('extra-cmake-modules', nix_extra_cmake_modules),
+  ('faac', nix_faac),
   ('faad2', nix_faad2),
   ('fabric', nix_fabric),
   ('fakeroot', nix_fakeroot),
@@ -9810,6 +9853,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libevent', nix_libevent),
   ('libewf', nix_libewf),
   ('libewf-legacy', nix_libewf_legacy),
+  ('libexecinfo', nix_libexecinfo),
   ('libexif', nix_libexif),
   ('libexsid', nix_libexsid),
   ('libfabric', nix_libfabric),
