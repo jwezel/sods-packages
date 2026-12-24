@@ -1379,6 +1379,8 @@ from sods_packages.imported.nix_appeditor import nix_appeditor
 from sods_packages.imported.nix_appfire_cli import nix_appfire_cli
 from sods_packages.imported.nix_appflowy import nix_appflowy
 from sods_packages.imported.nix_appgate_sdp import nix_appgate_sdp
+from sods_packages.imported.nix_appimage_run import nix_appimage_run
+from sods_packages.imported.nix_appimage_run_tests import nix_appimage_run_tests
 from sods_packages.imported.nix_appimageupdate import nix_appimageupdate
 from sods_packages.imported.nix_appindicator_sharp import nix_appindicator_sharp
 from sods_packages.imported.nix_appium_inspector import nix_appium_inspector
@@ -7591,6 +7593,8 @@ PACKAGES: Map[str, Package] = Map([
   ('appfire-cli', nix_appfire_cli),
   ('appflowy', nix_appflowy),
   ('appgate-sdp', nix_appgate_sdp),
+  ('appimage-run', nix_appimage_run),
+  ('appimage-run-tests', nix_appimage_run_tests),
   ('appimageupdate', nix_appimageupdate),
   ('appindicator-sharp', nix_appindicator_sharp),
   ('appium-inspector', nix_appium_inspector),
