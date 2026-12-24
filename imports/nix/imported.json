@@ -26700,6 +26700,156 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cosmic_comp"
   },
+  "cosmic-design-demo": {
+    "attr": "cosmic-design-demo",
+    "module": "nix_cosmic_design_demo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_design_demo"
+  },
+  "cosmic-edit": {
+    "attr": "cosmic-edit",
+    "module": "nix_cosmic_edit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_edit"
+  },
+  "cosmic-ext-applet-caffeine": {
+    "attr": "cosmic-ext-applet-caffeine",
+    "module": "nix_cosmic_ext_applet_caffeine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_ext_applet_caffeine"
+  },
+  "cosmic-ext-applet-external-monitor-brightness": {
+    "attr": "cosmic-ext-applet-external-monitor-brightness",
+    "module": "nix_cosmic_ext_applet_external_monitor_brightness",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_ext_applet_external_monitor_brightness"
+  },
+  "cosmic-ext-applet-mare-player": {
+    "attr": "cosmic-ext-applet-mare-player",
+    "module": "nix_cosmic_ext_applet_mare_player",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_ext_applet_mare_player"
+  },
+  "cosmic-ext-applet-minimon": {
+    "attr": "cosmic-ext-applet-minimon",
+    "module": "nix_cosmic_ext_applet_minimon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_ext_applet_minimon"
+  },
+  "cosmic-ext-applet-privacy-indicator": {
+    "attr": "cosmic-ext-applet-privacy-indicator",
+    "module": "nix_cosmic_ext_applet_privacy_indicator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_ext_applet_privacy_indicator"
+  },
+  "cosmic-ext-applet-sysinfo": {
+    "attr": "cosmic-ext-applet-sysinfo",
+    "module": "nix_cosmic_ext_applet_sysinfo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_ext_applet_sysinfo"
+  },
+  "cosmic-ext-applet-weather": {
+    "attr": "cosmic-ext-applet-weather",
+    "module": "nix_cosmic_ext_applet_weather",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_ext_applet_weather"
+  },
+  "cosmic-ext-applet-workspace-icons": {
+    "attr": "cosmic-ext-applet-workspace-icons",
+    "module": "nix_cosmic_ext_applet_workspace_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_ext_applet_workspace_icons"
+  },
+  "cosmic-ext-calculator": {
+    "attr": "cosmic-ext-calculator",
+    "module": "nix_cosmic_ext_calculator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_ext_calculator"
+  },
+  "cosmic-ext-ctl": {
+    "attr": "cosmic-ext-ctl",
+    "module": "nix_cosmic_ext_ctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_ext_ctl"
+  },
+  "cosmic-ext-tweaks": {
+    "attr": "cosmic-ext-tweaks",
+    "module": "nix_cosmic_ext_tweaks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_ext_tweaks"
+  },
+  "cosmic-files": {
+    "attr": "cosmic-files",
+    "module": "nix_cosmic_files",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_files"
+  },
+  "cosmic-greeter": {
+    "attr": "cosmic-greeter",
+    "module": "nix_cosmic_greeter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_greeter"
+  },
+  "cosmic-icons": {
+    "attr": "cosmic-icons",
+    "module": "nix_cosmic_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_icons"
+  },
+  "cosmic-idle": {
+    "attr": "cosmic-idle",
+    "module": "nix_cosmic_idle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_idle"
+  },
+  "cosmic-initial-setup": {
+    "attr": "cosmic-initial-setup",
+    "module": "nix_cosmic_initial_setup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_initial_setup"
+  },
+  "cosmic-launcher": {
+    "attr": "cosmic-launcher",
+    "module": "nix_cosmic_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_launcher"
+  },
+  "cosmic-monitor": {
+    "attr": "cosmic-monitor",
+    "module": "nix_cosmic_monitor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_monitor"
+  },
+  "cosmic-notifications": {
+    "attr": "cosmic-notifications",
+    "module": "nix_cosmic_notifications",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_notifications"
+  },
+  "cosmic-osd": {
+    "attr": "cosmic-osd",
+    "module": "nix_cosmic_osd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_osd"
+  },
+  "cosmic-osk": {
+    "attr": "cosmic-osk",
+    "module": "nix_cosmic_osk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_osk"
+  },
+  "cosmic-panel": {
+    "attr": "cosmic-panel",
+    "module": "nix_cosmic_panel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_panel"
+  },
+  "cosmic-player": {
+    "attr": "cosmic-player",
+    "module": "nix_cosmic_player",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cosmic_player"
+  },
   "coverage": {
     "attr": "dependency:/nix/store/zr6n6xhdr95km5vrff12r27k387li7ip-python3.14-coverage-7.18.0.drv",
     "module": "nix_coverage",
@@ -36947,6 +37097,12 @@
     "module": "nix_pooch",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pooch"
+  },
+  "pop-icon-theme": {
+    "attr": "dependency:/nix/store/nr3pg41fpqzb5cq7dfl1kb97v0hck9aw-pop-icon-theme-3.5.1.drv",
+    "module": "nix_pop_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pop_icon_theme"
   },
   "poppler-data": {
     "attr": "dependency:/nix/store/rrf0398g1dgbpjfmdxxgfgl8a7gdz0rc-poppler-data-0.4.12.drv",

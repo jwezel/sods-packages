@@ -4380,6 +4380,31 @@ from sods_packages.imported.nix_cosmic_app_library import nix_cosmic_app_library
 from sods_packages.imported.nix_cosmic_applets import nix_cosmic_applets
 from sods_packages.imported.nix_cosmic_bg import nix_cosmic_bg
 from sods_packages.imported.nix_cosmic_comp import nix_cosmic_comp
+from sods_packages.imported.nix_cosmic_design_demo import nix_cosmic_design_demo
+from sods_packages.imported.nix_cosmic_edit import nix_cosmic_edit
+from sods_packages.imported.nix_cosmic_ext_applet_caffeine import nix_cosmic_ext_applet_caffeine
+from sods_packages.imported.nix_cosmic_ext_applet_external_monitor_brightness import nix_cosmic_ext_applet_external_monitor_brightness
+from sods_packages.imported.nix_cosmic_ext_applet_mare_player import nix_cosmic_ext_applet_mare_player
+from sods_packages.imported.nix_cosmic_ext_applet_minimon import nix_cosmic_ext_applet_minimon
+from sods_packages.imported.nix_cosmic_ext_applet_privacy_indicator import nix_cosmic_ext_applet_privacy_indicator
+from sods_packages.imported.nix_cosmic_ext_applet_sysinfo import nix_cosmic_ext_applet_sysinfo
+from sods_packages.imported.nix_cosmic_ext_applet_weather import nix_cosmic_ext_applet_weather
+from sods_packages.imported.nix_cosmic_ext_applet_workspace_icons import nix_cosmic_ext_applet_workspace_icons
+from sods_packages.imported.nix_cosmic_ext_calculator import nix_cosmic_ext_calculator
+from sods_packages.imported.nix_cosmic_ext_ctl import nix_cosmic_ext_ctl
+from sods_packages.imported.nix_cosmic_ext_tweaks import nix_cosmic_ext_tweaks
+from sods_packages.imported.nix_cosmic_files import nix_cosmic_files
+from sods_packages.imported.nix_cosmic_greeter import nix_cosmic_greeter
+from sods_packages.imported.nix_cosmic_icons import nix_cosmic_icons
+from sods_packages.imported.nix_cosmic_idle import nix_cosmic_idle
+from sods_packages.imported.nix_cosmic_initial_setup import nix_cosmic_initial_setup
+from sods_packages.imported.nix_cosmic_launcher import nix_cosmic_launcher
+from sods_packages.imported.nix_cosmic_monitor import nix_cosmic_monitor
+from sods_packages.imported.nix_cosmic_notifications import nix_cosmic_notifications
+from sods_packages.imported.nix_cosmic_osd import nix_cosmic_osd
+from sods_packages.imported.nix_cosmic_osk import nix_cosmic_osk
+from sods_packages.imported.nix_cosmic_panel import nix_cosmic_panel
+from sods_packages.imported.nix_cosmic_player import nix_cosmic_player
 from sods_packages.imported.nix_coverage import nix_coverage
 from sods_packages.imported.nix_coverlet_collector import nix_coverlet_collector
 from sods_packages.imported.nix_cpio import nix_cpio
@@ -6087,6 +6112,7 @@ from sods_packages.imported.nix_polib import nix_polib
 from sods_packages.imported.nix_polkit import nix_polkit
 from sods_packages.imported.nix_polkit_qt_1 import nix_polkit_qt_1
 from sods_packages.imported.nix_pooch import nix_pooch
+from sods_packages.imported.nix_pop_icon_theme import nix_pop_icon_theme
 from sods_packages.imported.nix_poppler_data import nix_poppler_data
 from sods_packages.imported.nix_poppler_glib import nix_poppler_glib
 from sods_packages.imported.nix_poppler_qt5 import nix_poppler_qt5
@@ -11557,6 +11583,31 @@ PACKAGES: Map[str, Package] = Map([
   ('cosmic-applets', nix_cosmic_applets),
   ('cosmic-bg', nix_cosmic_bg),
   ('cosmic-comp', nix_cosmic_comp),
+  ('cosmic-design-demo', nix_cosmic_design_demo),
+  ('cosmic-edit', nix_cosmic_edit),
+  ('cosmic-ext-applet-caffeine', nix_cosmic_ext_applet_caffeine),
+  ('cosmic-ext-applet-external-monitor-brightness', nix_cosmic_ext_applet_external_monitor_brightness),
+  ('cosmic-ext-applet-mare-player', nix_cosmic_ext_applet_mare_player),
+  ('cosmic-ext-applet-minimon', nix_cosmic_ext_applet_minimon),
+  ('cosmic-ext-applet-privacy-indicator', nix_cosmic_ext_applet_privacy_indicator),
+  ('cosmic-ext-applet-sysinfo', nix_cosmic_ext_applet_sysinfo),
+  ('cosmic-ext-applet-weather', nix_cosmic_ext_applet_weather),
+  ('cosmic-ext-applet-workspace-icons', nix_cosmic_ext_applet_workspace_icons),
+  ('cosmic-ext-calculator', nix_cosmic_ext_calculator),
+  ('cosmic-ext-ctl', nix_cosmic_ext_ctl),
+  ('cosmic-ext-tweaks', nix_cosmic_ext_tweaks),
+  ('cosmic-files', nix_cosmic_files),
+  ('cosmic-greeter', nix_cosmic_greeter),
+  ('cosmic-icons', nix_cosmic_icons),
+  ('cosmic-idle', nix_cosmic_idle),
+  ('cosmic-initial-setup', nix_cosmic_initial_setup),
+  ('cosmic-launcher', nix_cosmic_launcher),
+  ('cosmic-monitor', nix_cosmic_monitor),
+  ('cosmic-notifications', nix_cosmic_notifications),
+  ('cosmic-osd', nix_cosmic_osd),
+  ('cosmic-osk', nix_cosmic_osk),
+  ('cosmic-panel', nix_cosmic_panel),
+  ('cosmic-player', nix_cosmic_player),
   ('coverage', nix_coverage),
   ('coverlet.collector', nix_coverlet_collector),
   ('cpio', nix_cpio),
@@ -13264,6 +13315,7 @@ PACKAGES: Map[str, Package] = Map([
   ('polkit', nix_polkit),
   ('polkit-qt-1', nix_polkit_qt_1),
   ('pooch', nix_pooch),
+  ('pop-icon-theme', nix_pop_icon_theme),
   ('poppler-data', nix_poppler_data),
   ('poppler-glib', nix_poppler_glib),
   ('poppler-qt5', nix_poppler_qt5),
