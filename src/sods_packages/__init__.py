@@ -207,6 +207,7 @@ from sods_packages.imported.nix_Fmod5Sharp import nix_Fmod5Sharp
 from sods_packages.imported.nix_FosterFramework import nix_FosterFramework
 from sods_packages.imported.nix_FsToolkit_ErrorHandling import nix_FsToolkit_ErrorHandling
 from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
+from sods_packages.imported.nix_Getopt_Tabular import nix_Getopt_Tabular
 from sods_packages.imported.nix_Glob import nix_Glob
 from sods_packages.imported.nix_GraphQL import nix_GraphQL
 from sods_packages.imported.nix_GraphQL_Parser import nix_GraphQL_Parser
@@ -266,6 +267,7 @@ from sods_packages.imported.nix_List_UtilsBy import nix_List_UtilsBy
 from sods_packages.imported.nix_Log_Log4perl import nix_Log_Log4perl
 from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
 from sods_packages.imported.nix_MIME_Charset import nix_MIME_Charset
+from sods_packages.imported.nix_MNI_Perllib import nix_MNI_Perllib
 from sods_packages.imported.nix_MRO_Compat import nix_MRO_Compat
 from sods_packages.imported.nix_MSTest import nix_MSTest
 from sods_packages.imported.nix_MSTest_Analyzers import nix_MSTest_Analyzers
@@ -693,6 +695,7 @@ from sods_packages.imported.nix_Text_CSV import nix_Text_CSV
 from sods_packages.imported.nix_Text_CSV_XS import nix_Text_CSV_XS
 from sods_packages.imported.nix_Text_CharWidth import nix_Text_CharWidth
 from sods_packages.imported.nix_Text_Diff import nix_Text_Diff
+from sods_packages.imported.nix_Text_Format import nix_Text_Format
 from sods_packages.imported.nix_Text_Glob import nix_Text_Glob
 from sods_packages.imported.nix_Text_NSP import nix_Text_NSP
 from sods_packages.imported.nix_Text_Roman import nix_Text_Roman
@@ -3876,8 +3879,31 @@ from sods_packages.imported.nix_conduit import nix_conduit
 from sods_packages.imported.nix_conduit_extra import nix_conduit_extra
 from sods_packages.imported.nix_conduit_lwt import nix_conduit_lwt
 from sods_packages.imported.nix_conduit_lwt_unix import nix_conduit_lwt_unix
+from sods_packages.imported.nix_conduktor_ctl import nix_conduktor_ctl
+from sods_packages.imported.nix_confclerk import nix_confclerk
+from sods_packages.imported.nix_confd import nix_confd
+from sods_packages.imported.nix_confd_calico import nix_confd_calico
+from sods_packages.imported.nix_confetty import nix_confetty
+from sods_packages.imported.nix_config_store import nix_config_store
 from sods_packages.imported.nix_configobj import nix_configobj
+from sods_packages.imported.nix_configurable_http_proxy import nix_configurable_http_proxy
+from sods_packages.imported.nix_confluencepot import nix_confluencepot
+from sods_packages.imported.nix_confluent_cli import nix_confluent_cli
+from sods_packages.imported.nix_confluent_platform import nix_confluent_platform
+from sods_packages.imported.nix_conform import nix_conform
+from sods_packages.imported.nix_conftest import nix_conftest
+from sods_packages.imported.nix_confy import nix_confy
+from sods_packages.imported.nix_confy_tui import nix_confy_tui
+from sods_packages.imported.nix_conglomerate import nix_conglomerate
+from sods_packages.imported.nix_conjure import nix_conjure
 from sods_packages.imported.nix_conjure_tor import nix_conjure_tor
+from sods_packages.imported.nix_conkeyscan import nix_conkeyscan
+from sods_packages.imported.nix_conky import nix_conky
+from sods_packages.imported.nix_conman import nix_conman
+from sods_packages.imported.nix_conmon import nix_conmon
+from sods_packages.imported.nix_conmon_rs import nix_conmon_rs
+from sods_packages.imported.nix_connect import nix_connect
+from sods_packages.imported.nix_connect_box3 import nix_connect_box3
 from sods_packages.imported.nix_console_bridge import nix_console_bridge
 from sods_packages.imported.nix_constantly import nix_constantly
 from sods_packages.imported.nix_constraints import nix_constraints
@@ -4170,6 +4196,7 @@ from sods_packages.imported.nix_free import nix_free
 from sods_packages.imported.nix_freealut import nix_freealut
 from sods_packages.imported.nix_freeglut import nix_freeglut
 from sods_packages.imported.nix_freeglut_mupdf import nix_freeglut_mupdf
+from sods_packages.imported.nix_freeipmi import nix_freeipmi
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_freetype_py import nix_freetype_py
 from sods_packages.imported.nix_freexl import nix_freexl
@@ -5144,6 +5171,7 @@ from sods_packages.imported.nix_microsoft_gsl import nix_microsoft_gsl
 from sods_packages.imported.nix_microstache import nix_microstache
 from sods_packages.imported.nix_mimalloc import nix_mimalloc
 from sods_packages.imported.nix_mime_types import nix_mime_types
+from sods_packages.imported.nix_minc_tools import nix_minc_tools
 from sods_packages.imported.nix_minica import nix_minica
 from sods_packages.imported.nix_ministream import nix_ministream
 from sods_packages.imported.nix_miniupnpc import nix_miniupnpc
@@ -6189,6 +6217,7 @@ from sods_packages.imported.nix_tlottie import nix_tlottie
 from sods_packages.imported.nix_tls import nix_tls
 from sods_packages.imported.nix_tmux import nix_tmux
 from sods_packages.imported.nix_tokenize_rt import nix_tokenize_rt
+from sods_packages.imported.nix_toluapp import nix_toluapp
 from sods_packages.imported.nix_toml import nix_toml
 from sods_packages.imported.nix_toml_parser import nix_toml_parser
 from sods_packages.imported.nix_toml11 import nix_toml11
@@ -6367,6 +6396,7 @@ from sods_packages.imported.nix_wai_extra import nix_wai_extra
 from sods_packages.imported.nix_wai_logger import nix_wai_logger
 from sods_packages.imported.nix_waitress import nix_waitress
 from sods_packages.imported.nix_wallet_engine import nix_wallet_engine
+from sods_packages.imported.nix_wand import nix_wand
 from sods_packages.imported.nix_warp import nix_warp
 from sods_packages.imported.nix_watchdog import nix_watchdog
 from sods_packages.imported.nix_wavpack import nix_wavpack
@@ -6389,6 +6419,7 @@ from sods_packages.imported.nix_wheezy_template import nix_wheezy_template
 from sods_packages.imported.nix_wherefrom_compat import nix_wherefrom_compat
 from sods_packages.imported.nix_whisper_cpp import nix_whisper_cpp
 from sods_packages.imported.nix_wildmidi import nix_wildmidi
+from sods_packages.imported.nix_wireless_tools import nix_wireless_tools
 from sods_packages.imported.nix_witherable import nix_witherable
 from sods_packages.imported.nix_wl_pprint import nix_wl_pprint
 from sods_packages.imported.nix_wl_pprint_annotated import nix_wl_pprint_annotated
@@ -6713,6 +6744,7 @@ PACKAGES: Map[str, Package] = Map([
   ('FosterFramework', nix_FosterFramework),
   ('FsToolkit.ErrorHandling', nix_FsToolkit_ErrorHandling),
   ('Getopt-Long', nix_Getopt_Long),
+  ('Getopt-Tabular', nix_Getopt_Tabular),
   ('Glob', nix_Glob),
   ('GraphQL', nix_GraphQL),
   ('GraphQL-Parser', nix_GraphQL_Parser),
@@ -6772,6 +6804,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Log-Log4perl', nix_Log_Log4perl),
   ('MIME-Base32', nix_MIME_Base32),
   ('MIME-Charset', nix_MIME_Charset),
+  ('MNI-Perllib', nix_MNI_Perllib),
   ('MRO-Compat', nix_MRO_Compat),
   ('MSTest', nix_MSTest),
   ('MSTest.Analyzers', nix_MSTest_Analyzers),
@@ -7199,6 +7232,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Text-CSV_XS', nix_Text_CSV_XS),
   ('Text-CharWidth', nix_Text_CharWidth),
   ('Text-Diff', nix_Text_Diff),
+  ('Text-Format', nix_Text_Format),
   ('Text-Glob', nix_Text_Glob),
   ('Text-NSP', nix_Text_NSP),
   ('Text-Roman', nix_Text_Roman),
@@ -10382,8 +10416,31 @@ PACKAGES: Map[str, Package] = Map([
   ('conduit-extra', nix_conduit_extra),
   ('conduit-lwt', nix_conduit_lwt),
   ('conduit-lwt-unix', nix_conduit_lwt_unix),
+  ('conduktor-ctl', nix_conduktor_ctl),
+  ('confclerk', nix_confclerk),
+  ('confd', nix_confd),
+  ('confd-calico', nix_confd_calico),
+  ('confetty', nix_confetty),
+  ('config-store', nix_config_store),
   ('configobj', nix_configobj),
+  ('configurable-http-proxy', nix_configurable_http_proxy),
+  ('confluencepot', nix_confluencepot),
+  ('confluent-cli', nix_confluent_cli),
+  ('confluent-platform', nix_confluent_platform),
+  ('conform', nix_conform),
+  ('conftest', nix_conftest),
+  ('confy', nix_confy),
+  ('confy-tui', nix_confy_tui),
+  ('conglomerate', nix_conglomerate),
+  ('conjure', nix_conjure),
   ('conjure-tor', nix_conjure_tor),
+  ('conkeyscan', nix_conkeyscan),
+  ('conky', nix_conky),
+  ('conman', nix_conman),
+  ('conmon', nix_conmon),
+  ('conmon-rs', nix_conmon_rs),
+  ('connect', nix_connect),
+  ('connect-box3', nix_connect_box3),
   ('console-bridge', nix_console_bridge),
   ('constantly', nix_constantly),
   ('constraints', nix_constraints),
@@ -10676,6 +10733,7 @@ PACKAGES: Map[str, Package] = Map([
   ('freealut', nix_freealut),
   ('freeglut', nix_freeglut),
   ('freeglut-mupdf', nix_freeglut_mupdf),
+  ('freeipmi', nix_freeipmi),
   ('freetype', nix_freetype),
   ('freetype-py', nix_freetype_py),
   ('freexl', nix_freexl),
@@ -11650,6 +11708,7 @@ PACKAGES: Map[str, Package] = Map([
   ('microstache', nix_microstache),
   ('mimalloc', nix_mimalloc),
   ('mime-types', nix_mime_types),
+  ('minc-tools', nix_minc_tools),
   ('minica', nix_minica),
   ('ministream', nix_ministream),
   ('miniupnpc', nix_miniupnpc),
@@ -12695,6 +12754,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tls', nix_tls),
   ('tmux', nix_tmux),
   ('tokenize-rt', nix_tokenize_rt),
+  ('toluapp', nix_toluapp),
   ('toml', nix_toml),
   ('toml-parser', nix_toml_parser),
   ('toml11', nix_toml11),
@@ -12873,6 +12933,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wai-logger', nix_wai_logger),
   ('waitress', nix_waitress),
   ('wallet-engine', nix_wallet_engine),
+  ('wand', nix_wand),
   ('warp', nix_warp),
   ('watchdog', nix_watchdog),
   ('wavpack', nix_wavpack),
@@ -12895,6 +12956,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wherefrom-compat', nix_wherefrom_compat),
   ('whisper-cpp', nix_whisper_cpp),
   ('wildmidi', nix_wildmidi),
+  ('wireless-tools', nix_wireless_tools),
   ('witherable', nix_witherable),
   ('wl-pprint', nix_wl_pprint),
   ('wl-pprint-annotated', nix_wl_pprint_annotated),
