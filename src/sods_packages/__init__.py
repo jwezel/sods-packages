@@ -1434,6 +1434,7 @@ from sods_packages.imported.nix_arashi import nix_arashi
 from sods_packages.imported.nix_aravis import nix_aravis
 from sods_packages.imported.nix_arc_icon_theme import nix_arc_icon_theme
 from sods_packages.imported.nix_arc_kde_theme import nix_arc_kde_theme
+from sods_packages.imported.nix_arc_theme import nix_arc_theme
 from sods_packages.imported.nix_arcan import nix_arcan
 from sods_packages.imported.nix_arcanechat_tui import nix_arcanechat_tui
 from sods_packages.imported.nix_arcanist import nix_arcanist
@@ -7863,6 +7864,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aravis', nix_aravis),
   ('arc-icon-theme', nix_arc_icon_theme),
   ('arc-kde-theme', nix_arc_kde_theme),
+  ('arc-theme', nix_arc_theme),
   ('arcan', nix_arcan),
   ('arcanechat-tui', nix_arcanechat_tui),
   ('arcanist', nix_arcanist),

@@ -8664,6 +8664,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_arc_kde_theme"
   },
+  "arc-theme": {
+    "attr": "arc-theme",
+    "module": "nix_arc_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arc_theme"
+  },
   "arcan": {
     "attr": "arcan",
     "module": "nix_arcan",

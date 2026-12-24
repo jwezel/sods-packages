@@ -44,7 +44,7 @@ nix_perl = package(
         ),
       ),
     ),
-    Phase('build', (Shell(Text('make')),)),
+    Phase('build', (Shell(Text('make -j"${SODS_JOBS:-1}"')),)),
     Phase('install', (Shell(Text('make install')),)),
   ),
   outputs=('out', 'man', 'devdoc'),

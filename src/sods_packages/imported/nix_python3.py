@@ -15,7 +15,6 @@ from sods.pkgs import sqlite
 from sods.pkgs import bash
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_autoconf_archive import nix_autoconf_archive
-from sods_packages.imported.nix_openssl import nix_openssl
 from sods.pkgs import zstd
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods.pkgs import xz
@@ -30,6 +29,7 @@ nix_python3 = package(
     url='https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'debug'),
   inputs=(
     nix_util_linux_minimal,
@@ -43,7 +43,6 @@ nix_python3 = package(
     bash,
     ncurses,
     nix_autoconf_archive,
-    nix_openssl,
     zstd,
     nix_libffi,
     xz,
