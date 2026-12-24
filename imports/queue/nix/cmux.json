@@ -1,0 +1,203 @@
+{
+  "attr": "cmux",
+  "error": "cmux: not available on the import host platform (Nixpkgs platforms: aarch64-darwin)",
+  "metadata": {
+    "attr": "cmux",
+    "availableOnHost": false,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/05m415dg3fi43qq3mpmpvjcpcif6mvvj-7zz-26.06.drv": {
+        "attr": "7zz",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/hnwvyzygrngaq0vhzm4idna2b6zpcrxb-asmc-linux-2.41.drv"
+        ],
+        "description": "Command line version of the 7-Zip archiver utility",
+        "doCheck": false,
+        "drvPath": "/nix/store/05m415dg3fi43qq3mpmpvjcpcif6mvvj-7zz-26.06.drv",
+        "homepage": "https://7-zip.org",
+        "license": "LGPL-2.0-or-later OR BSD-3-Clause",
+        "name": "7zz-26.06",
+        "outputs": [
+          "out",
+          "doc",
+          "lib"
+        ],
+        "platforms": [
+          "x86_64-linux",
+          "aarch64-darwin",
+          "aarch64-linux",
+          "i686-cygwin",
+          "x86_64-cygwin",
+          "i686-freebsd",
+          "x86_64-freebsd",
+          "aarch64-freebsd",
+          "x86_64-solaris",
+          "arc-linux",
+          "armv5tel-linux",
+          "armv6l-linux",
+          "armv7a-linux",
+          "armv7l-linux",
+          "i686-linux",
+          "loongarch64-linux",
+          "m68k-linux",
+          "sh4-linux",
+          "microblaze-linux",
+          "microblazeel-linux",
+          "mips-linux",
+          "mips64-linux",
+          "mips64el-linux",
+          "mipsel-linux",
+          "powerpc-linux",
+          "powerpc64-linux",
+          "powerpc64le-linux",
+          "riscv32-linux",
+          "riscv64-linux",
+          "s390-linux",
+          "s390x-linux",
+          "aarch64-netbsd",
+          "armv6l-netbsd",
+          "armv7a-netbsd",
+          "armv7l-netbsd",
+          "i686-netbsd",
+          "m68k-netbsd",
+          "mipsel-netbsd",
+          "powerpc-netbsd",
+          "riscv32-netbsd",
+          "riscv64-netbsd",
+          "x86_64-netbsd",
+          "i686-openbsd",
+          "x86_64-openbsd",
+          "x86_64-redox",
+          "aarch64-windows",
+          "arm64ec-windows",
+          "x86_64-windows",
+          "i686-windows"
+        ],
+        "pname": "7zz",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://github.com/ip7z/7zip/archive/refs/tags/26.06.tar.gz",
+            "https://github.com/ip7z/7zip/archive/refs/tags/26.06.tar.gz"
+          ],
+          "rev": "refs/tags/26.06",
+          "sha256": "sha256-N9NDcem1+lHEusM23oi/XW1QTNRvCDsMiYZXReYE7k4=",
+          "submodules": false,
+          "url": "https://github.com/ip7z/7zip/archive/refs/tags/26.06.tar.gz",
+          "urls": [
+            "https://github.com/ip7z/7zip/archive/refs/tags/26.06.tar.gz"
+          ]
+        },
+        "version": "26.06"
+      },
+      "/nix/store/ayindrcl1zfgfa8zz8qajv9mjy1crhzj-cmux-0.65.2.2.drv": {
+        "attr": "cmux",
+        "availableOnHost": false,
+        "buildSystem": "gnu",
+        "dependencies": [
+          "/nix/store/05m415dg3fi43qq3mpmpvjcpcif6mvvj-7zz-26.06.drv"
+        ],
+        "description": "Native macOS terminal built on Ghostty, designed for AI coding agents",
+        "doCheck": false,
+        "drvPath": "/nix/store/ayindrcl1zfgfa8zz8qajv9mjy1crhzj-cmux-0.65.2.2.drv",
+        "homepage": "https://cmux.com",
+        "license": "GPL-3.0-or-later",
+        "name": "cmux-0.65.2.2",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [
+          "aarch64-darwin"
+        ],
+        "pname": "cmux",
+        "source": {
+          "name": "cmux-macos.dmg",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://github.com/manaflow-ai/cmux/releases/download/v0.65.2.2/cmux-macos.dmg",
+            "https://github.com/manaflow-ai/cmux/releases/download/v0.65.2.2/cmux-macos.dmg"
+          ],
+          "rev": "",
+          "sha256": "sha256-GOiEjhnU4I/wrvsw8YD9s+r7PzLws2E5Q1GljlBdOX8=",
+          "submodules": false,
+          "url": "https://github.com/manaflow-ai/cmux/releases/download/v0.65.2.2/cmux-macos.dmg",
+          "urls": [
+            "https://github.com/manaflow-ai/cmux/releases/download/v0.65.2.2/cmux-macos.dmg"
+          ]
+        },
+        "version": "0.65.2.2"
+      },
+      "/nix/store/hnwvyzygrngaq0vhzm4idna2b6zpcrxb-asmc-linux-2.41.drv": {
+        "attr": "asmc-linux",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "MASM-compatible assembler",
+        "doCheck": false,
+        "drvPath": "/nix/store/hnwvyzygrngaq0vhzm4idna2b6zpcrxb-asmc-linux-2.41.drv",
+        "homepage": "https://github.com/nidud/asmc_linux",
+        "license": "GPL-2.0-or-later",
+        "name": "asmc-linux-2.41",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [],
+        "pname": "asmc-linux",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://github.com/nidud/asmc_linux/archive/refs/tags/v2.41.tar.gz",
+            "https://github.com/nidud/asmc_linux/archive/refs/tags/v2.41.tar.gz"
+          ],
+          "rev": "refs/tags/v2.41",
+          "sha256": "sha256-2Otg/l0xwNfp0x9wStCTh06Y+/b0vKHELvRsJfkeRK0=",
+          "submodules": false,
+          "url": "https://github.com/nidud/asmc_linux/archive/refs/tags/v2.41.tar.gz",
+          "urls": [
+            "https://github.com/nidud/asmc_linux/archive/refs/tags/v2.41.tar.gz"
+          ]
+        },
+        "version": "2.41"
+      }
+    },
+    "description": "Native macOS terminal built on Ghostty, designed for AI coding agents",
+    "doCheck": false,
+    "drvPath": "/nix/store/ayindrcl1zfgfa8zz8qajv9mjy1crhzj-cmux-0.65.2.2.drv",
+    "homepage": "https://cmux.com",
+    "license": "GPL-3.0-or-later",
+    "name": "cmux-0.65.2.2",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [
+      "aarch64-darwin"
+    ],
+    "pname": "cmux",
+    "source": {
+      "name": "cmux-macos.dmg",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "resolvedUrls": [
+        "https://github.com/manaflow-ai/cmux/releases/download/v0.65.2.2/cmux-macos.dmg",
+        "https://github.com/manaflow-ai/cmux/releases/download/v0.65.2.2/cmux-macos.dmg"
+      ],
+      "rev": "",
+      "sha256": "sha256-GOiEjhnU4I/wrvsw8YD9s+r7PzLws2E5Q1GljlBdOX8=",
+      "submodules": false,
+      "url": "https://github.com/manaflow-ai/cmux/releases/download/v0.65.2.2/cmux-macos.dmg",
+      "urls": [
+        "https://github.com/manaflow-ai/cmux/releases/download/v0.65.2.2/cmux-macos.dmg"
+      ]
+    },
+    "version": "0.65.2.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}

@@ -1,0 +1,55 @@
+{
+  "attr": "cmucl_binary",
+  "error": "cmucl-binary: missing source metadata",
+  "metadata": {
+    "attr": "cmucl-binary",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/5zpzr06s44waplchyx0qlykb7njs744l-cmucl-binary-21d.drv": {
+        "attr": "cmucl-binary",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "CMU implementation of Common Lisp",
+        "doCheck": false,
+        "drvPath": "/nix/store/5zpzr06s44waplchyx0qlykb7njs744l-cmucl-binary-21d.drv",
+        "homepage": "http://www.cons.org/cmucl/",
+        "license": "",
+        "name": "cmucl-binary-21d",
+        "outputs": [
+          "out",
+          "doc",
+          "man"
+        ],
+        "platforms": [
+          "i686-linux",
+          "x86_64-linux"
+        ],
+        "pname": "cmucl-binary",
+        "source": null,
+        "version": "21d"
+      }
+    },
+    "description": "CMU implementation of Common Lisp",
+    "doCheck": false,
+    "drvPath": "/nix/store/5zpzr06s44waplchyx0qlykb7njs744l-cmucl-binary-21d.drv",
+    "homepage": "http://www.cons.org/cmucl/",
+    "license": "",
+    "name": "cmucl-binary-21d",
+    "outputs": [
+      "out",
+      "doc",
+      "man"
+    ],
+    "platforms": [
+      "i686-linux",
+      "x86_64-linux"
+    ],
+    "pname": "cmucl-binary",
+    "source": null,
+    "version": "21d"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

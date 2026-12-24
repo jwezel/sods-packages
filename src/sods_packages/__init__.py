@@ -3593,9 +3593,29 @@ from sods_packages.imported.nix_cmd_polkit import nix_cmd_polkit
 from sods_packages.imported.nix_cmd_wrapped import nix_cmd_wrapped
 from sods_packages.imported.nix_cmdargs import nix_cmdargs
 from sods_packages.imported.nix_cmdliner import nix_cmdliner
+from sods_packages.imported.nix_cmdstan import nix_cmdstan
+from sods_packages.imported.nix_cmigemo import nix_cmigemo
 from sods_packages.imported.nix_cminpack import nix_cminpack
 from sods_packages.imported.nix_cmocka import nix_cmocka
+from sods_packages.imported.nix_cmospwd import nix_cmospwd
+from sods_packages.imported.nix_cmph import nix_cmph
 from sods_packages.imported.nix_cmrc import nix_cmrc
+from sods_packages.imported.nix_cmrt import nix_cmrt
+from sods_packages.imported.nix_cmst import nix_cmst
+from sods_packages.imported.nix_cmt import nix_cmt
+from sods_packages.imported.nix_cmus import nix_cmus
+from sods_packages.imported.nix_cmusfm import nix_cmusfm
+from sods_packages.imported.nix_cni import nix_cni
+from sods_packages.imported.nix_cni_plugin_flannel import nix_cni_plugin_flannel
+from sods_packages.imported.nix_cni_plugins import nix_cni_plugins
+from sods_packages.imported.nix_cnijfilter import nix_cnijfilter
+from sods_packages.imported.nix_cnijfilter2 import nix_cnijfilter2
+from sods_packages.imported.nix_cnping import nix_cnping
+from sods_packages.imported.nix_cnpypp import nix_cnpypp
+from sods_packages.imported.nix_cnquery import nix_cnquery
+from sods_packages.imported.nix_cns11643_kai import nix_cns11643_kai
+from sods_packages.imported.nix_cnspec import nix_cnspec
+from sods_packages.imported.nix_cnsprcy import nix_cnsprcy
 from sods_packages.imported.nix_coal import nix_coal
 from sods_packages.imported.nix_code_page import nix_code_page
 from sods_packages.imported.nix_codec2 import nix_codec2
@@ -4492,6 +4512,7 @@ from sods_packages.imported.nix_libmodplug import nix_libmodplug
 from sods_packages.imported.nix_libmodule import nix_libmodule
 from sods_packages.imported.nix_libmowgli import nix_libmowgli
 from sods_packages.imported.nix_libmpc import nix_libmpc
+from sods_packages.imported.nix_libmpcdec import nix_libmpcdec
 from sods_packages.imported.nix_libmpdclient import nix_libmpdclient
 from sods_packages.imported.nix_libmpeg2 import nix_libmpeg2
 from sods_packages.imported.nix_libmpg123 import nix_libmpg123
@@ -4904,6 +4925,7 @@ from sods_packages.imported.nix_nghttp2 import nix_nghttp2
 from sods_packages.imported.nix_nh3 import nix_nh3
 from sods_packages.imported.nix_nifticlib import nix_nifticlib
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_nkf import nix_nkf
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
 from sods_packages.imported.nix_nlopt import nix_nlopt
 from sods_packages.imported.nix_node_gyp import nix_node_gyp
@@ -4942,6 +4964,7 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
 from sods_packages.imported.nix_ocaml5_5_2_lem import nix_ocaml5_5_2_lem
 from sods_packages.imported.nix_ocaml5_5_2_mlgmpidl import nix_ocaml5_5_2_mlgmpidl
+from sods_packages.imported.nix_ocaml5_5_2_mtime import nix_ocaml5_5_2_mtime
 from sods_packages.imported.nix_ocaml5_5_2_num import nix_ocaml5_5_2_num
 from sods_packages.imported.nix_ocaml5_5_2_ocamlbuild import nix_ocaml5_5_2_ocamlbuild
 from sods_packages.imported.nix_ocaml5_5_2_ounit import nix_ocaml5_5_2_ounit
@@ -5140,10 +5163,12 @@ from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
 from sods_packages.imported.nix_ppx_deriving import nix_ppx_deriving
 from sods_packages.imported.nix_ppx_enumerate import nix_ppx_enumerate
 from sods_packages.imported.nix_ppx_expect import nix_ppx_expect
+from sods_packages.imported.nix_ppx_expect_nobase import nix_ppx_expect_nobase
 from sods_packages.imported.nix_ppx_globalize import nix_ppx_globalize
 from sods_packages.imported.nix_ppx_hash import nix_ppx_hash
 from sods_packages.imported.nix_ppx_here import nix_ppx_here
 from sods_packages.imported.nix_ppx_inline_test import nix_ppx_inline_test
+from sods_packages.imported.nix_ppx_inline_test_nobase import nix_ppx_inline_test_nobase
 from sods_packages.imported.nix_ppx_optcomp import nix_ppx_optcomp
 from sods_packages.imported.nix_ppx_sexp_conv import nix_ppx_sexp_conv
 from sods_packages.imported.nix_ppxlib import nix_ppxlib
@@ -5620,6 +5645,7 @@ from sods_packages.imported.nix_sratom import nix_sratom
 from sods_packages.imported.nix_srt import nix_srt
 from sods_packages.imported.nix_sssd import nix_sssd
 from sods_packages.imported.nix_stack_data import nix_stack_data
+from sods_packages.imported.nix_stanc import nix_stanc
 from sods_packages.imported.nix_starlette import nix_starlette
 from sods_packages.imported.nix_statistics import nix_statistics
 from sods_packages.imported.nix_stb import nix_stb
@@ -9637,9 +9663,29 @@ PACKAGES: Map[str, Package] = Map([
   ('cmd-wrapped', nix_cmd_wrapped),
   ('cmdargs', nix_cmdargs),
   ('cmdliner', nix_cmdliner),
+  ('cmdstan', nix_cmdstan),
+  ('cmigemo', nix_cmigemo),
   ('cminpack', nix_cminpack),
   ('cmocka', nix_cmocka),
+  ('cmospwd', nix_cmospwd),
+  ('cmph', nix_cmph),
   ('cmrc', nix_cmrc),
+  ('cmrt', nix_cmrt),
+  ('cmst', nix_cmst),
+  ('cmt', nix_cmt),
+  ('cmus', nix_cmus),
+  ('cmusfm', nix_cmusfm),
+  ('cni', nix_cni),
+  ('cni-plugin-flannel', nix_cni_plugin_flannel),
+  ('cni-plugins', nix_cni_plugins),
+  ('cnijfilter', nix_cnijfilter),
+  ('cnijfilter2', nix_cnijfilter2),
+  ('cnping', nix_cnping),
+  ('cnpypp', nix_cnpypp),
+  ('cnquery', nix_cnquery),
+  ('cns11643-kai', nix_cns11643_kai),
+  ('cnspec', nix_cnspec),
+  ('cnsprcy', nix_cnsprcy),
   ('coal', nix_coal),
   ('code-page', nix_code_page),
   ('codec2', nix_codec2),
@@ -10536,6 +10582,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmodule', nix_libmodule),
   ('libmowgli', nix_libmowgli),
   ('libmpc', nix_libmpc),
+  ('libmpcdec', nix_libmpcdec),
   ('libmpdclient', nix_libmpdclient),
   ('libmpeg2', nix_libmpeg2),
   ('libmpg123', nix_libmpg123),
@@ -10948,6 +10995,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nh3', nix_nh3),
   ('nifticlib', nix_nifticlib),
   ('ninja', nix_ninja),
+  ('nkf', nix_nkf),
   ('nlohmann_json', nix_nlohmann_json),
   ('nlopt', nix_nlopt),
   ('node-gyp', nix_node_gyp),
@@ -10986,6 +11034,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml5.5.2-fmt', nix_ocaml5_5_2_fmt),
   ('ocaml5.5.2-lem', nix_ocaml5_5_2_lem),
   ('ocaml5.5.2-mlgmpidl', nix_ocaml5_5_2_mlgmpidl),
+  ('ocaml5.5.2-mtime', nix_ocaml5_5_2_mtime),
   ('ocaml5.5.2-num', nix_ocaml5_5_2_num),
   ('ocaml5.5.2-ocamlbuild', nix_ocaml5_5_2_ocamlbuild),
   ('ocaml5.5.2-ounit', nix_ocaml5_5_2_ounit),
@@ -11184,10 +11233,12 @@ PACKAGES: Map[str, Package] = Map([
   ('ppx_deriving', nix_ppx_deriving),
   ('ppx_enumerate', nix_ppx_enumerate),
   ('ppx_expect', nix_ppx_expect),
+  ('ppx_expect_nobase', nix_ppx_expect_nobase),
   ('ppx_globalize', nix_ppx_globalize),
   ('ppx_hash', nix_ppx_hash),
   ('ppx_here', nix_ppx_here),
   ('ppx_inline_test', nix_ppx_inline_test),
+  ('ppx_inline_test_nobase', nix_ppx_inline_test_nobase),
   ('ppx_optcomp', nix_ppx_optcomp),
   ('ppx_sexp_conv', nix_ppx_sexp_conv),
   ('ppxlib', nix_ppxlib),
@@ -11664,6 +11715,7 @@ PACKAGES: Map[str, Package] = Map([
   ('srt', nix_srt),
   ('sssd', nix_sssd),
   ('stack-data', nix_stack_data),
+  ('stanc', nix_stanc),
   ('starlette', nix_starlette),
   ('statistics', nix_statistics),
   ('stb', nix_stb),
