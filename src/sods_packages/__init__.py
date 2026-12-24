@@ -2847,6 +2847,23 @@ from sods_packages.imported.nix_cargo_mommy import nix_cargo_mommy
 from sods_packages.imported.nix_cargo_msrv import nix_cargo_msrv
 from sods_packages.imported.nix_cargo_mutants import nix_cargo_mutants
 from sods_packages.imported.nix_cargo_ndk import nix_cargo_ndk
+from sods_packages.imported.nix_cargo_nextest import nix_cargo_nextest
+from sods_packages.imported.nix_cargo_outdated import nix_cargo_outdated
+from sods_packages.imported.nix_cargo_pgo import nix_cargo_pgo
+from sods_packages.imported.nix_cargo_pgrx import nix_cargo_pgrx
+from sods_packages.imported.nix_cargo_pio import nix_cargo_pio
+from sods_packages.imported.nix_cargo_play import nix_cargo_play
+from sods_packages.imported.nix_cargo_plumbing import nix_cargo_plumbing
+from sods_packages.imported.nix_cargo_preflight import nix_cargo_preflight
+from sods_packages.imported.nix_cargo_pretty import nix_cargo_pretty
+from sods_packages.imported.nix_cargo_profiler import nix_cargo_profiler
+from sods_packages.imported.nix_cargo_psp import nix_cargo_psp
+from sods_packages.imported.nix_cargo_public_api import nix_cargo_public_api
+from sods_packages.imported.nix_cargo_rail import nix_cargo_rail
+from sods_packages.imported.nix_cargo_rdme import nix_cargo_rdme
+from sods_packages.imported.nix_cargo_readme import nix_cargo_readme
+from sods_packages.imported.nix_cargo_release import nix_cargo_release
+from sods_packages.imported.nix_cargo_risczero import nix_cargo_risczero
 from sods_packages.imported.nix_casadi import nix_casadi
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
 from sods_packages.imported.nix_casilda import nix_casilda
@@ -7996,6 +8013,23 @@ PACKAGES: Map[str, Package] = Map([
   ('cargo-msrv', nix_cargo_msrv),
   ('cargo-mutants', nix_cargo_mutants),
   ('cargo-ndk', nix_cargo_ndk),
+  ('cargo-nextest', nix_cargo_nextest),
+  ('cargo-outdated', nix_cargo_outdated),
+  ('cargo-pgo', nix_cargo_pgo),
+  ('cargo-pgrx', nix_cargo_pgrx),
+  ('cargo-pio', nix_cargo_pio),
+  ('cargo-play', nix_cargo_play),
+  ('cargo-plumbing', nix_cargo_plumbing),
+  ('cargo-preflight', nix_cargo_preflight),
+  ('cargo-pretty', nix_cargo_pretty),
+  ('cargo-profiler', nix_cargo_profiler),
+  ('cargo-psp', nix_cargo_psp),
+  ('cargo-public-api', nix_cargo_public_api),
+  ('cargo-rail', nix_cargo_rail),
+  ('cargo-rdme', nix_cargo_rdme),
+  ('cargo-readme', nix_cargo_readme),
+  ('cargo-release', nix_cargo_release),
+  ('cargo-risczero', nix_cargo_risczero),
   ('casadi', nix_casadi),
   ('case-insensitive', nix_case_insensitive),
   ('casilda', nix_casilda),
