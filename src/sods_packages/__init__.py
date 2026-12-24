@@ -1348,6 +1348,7 @@ from sods_packages.imported.nix_apm_cli import nix_apm_cli
 from sods_packages.imported.nix_apng2gif import nix_apng2gif
 from sods_packages.imported.nix_apngasm import nix_apngasm
 from sods_packages.imported.nix_apngopt import nix_apngopt
+from sods_packages.imported.nix_pkg_aporetic import nix_pkg_aporetic
 from sods_packages.imported.nix_aporetic_bin import nix_aporetic_bin
 from sods_packages.imported.nix_apotheosis_x import nix_apotheosis_x
 from sods_packages.imported.nix_apotris import nix_apotris
@@ -7237,6 +7238,7 @@ PACKAGES: Map[str, Package] = Map([
   ('apng2gif', nix_apng2gif),
   ('apngasm', nix_apngasm),
   ('apngopt', nix_apngopt),
+  ('aporetic', nix_pkg_aporetic),
   ('aporetic-bin', nix_aporetic_bin),
   ('apotheosis-x', nix_apotheosis_x),
   ('apotris', nix_apotris),
