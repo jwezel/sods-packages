@@ -4804,6 +4804,29 @@ from sods_packages.imported.nix_cutecosmic import nix_cutecosmic
 from sods_packages.imported.nix_cutee import nix_cutee
 from sods_packages.imported.nix_cutefetch import nix_cutefetch
 from sods_packages.imported.nix_cutemaze import nix_cutemaze
+from sods_packages.imported.nix_cutentr import nix_cutentr
+from sods_packages.imported.nix_cutter import nix_cutter
+from sods_packages.imported.nix_cuyo import nix_cuyo
+from sods_packages.imported.nix_cv import nix_cv
+from sods_packages.imported.nix_cvc3 import nix_cvc3
+from sods_packages.imported.nix_cvc4 import nix_cvc4
+from sods_packages.imported.nix_cvc5 import nix_cvc5
+from sods_packages.imported.nix_cve_bin_tool import nix_cve_bin_tool
+from sods_packages.imported.nix_cve_prioritizer import nix_cve_prioritizer
+from sods_packages.imported.nix_cvehound import nix_cvehound
+from sods_packages.imported.nix_cvelib import nix_cvelib
+from sods_packages.imported.nix_cvise import nix_cvise
+from sods_packages.imported.nix_cvs import nix_cvs
+from sods_packages.imported.nix_cvs_fast_export import nix_cvs_fast_export
+from sods_packages.imported.nix_cvs2svn import nix_cvs2svn
+from sods_packages.imported.nix_cvsps import nix_cvsps
+from sods_packages.imported.nix_cvsq import nix_cvsq
+from sods_packages.imported.nix_cw import nix_cw
+from sods_packages.imported.nix_cwal import nix_cwal
+from sods_packages.imported.nix_cwebbin import nix_cwebbin
+from sods_packages.imported.nix_cwltool import nix_cwltool
+from sods_packages.imported.nix_cwm import nix_cwm
+from sods_packages.imported.nix_cwtch_ui import nix_cwtch_ui
 from sods_packages.imported.nix_cxxopts import nix_cxxopts
 from sods_packages.imported.nix_cycler import nix_cycler
 from sods_packages.imported.nix_cyclopts import nix_cyclopts
@@ -5575,6 +5598,7 @@ from sods_packages.imported.nix_libaec import nix_libaec
 from sods_packages.imported.nix_libaio import nix_libaio
 from sods_packages.imported.nix_libajantv2 import nix_libajantv2
 from sods_packages.imported.nix_libamplsolver import nix_libamplsolver
+from sods_packages.imported.nix_libantlr3c import nix_libantlr3c
 from sods_packages.imported.nix_libao import nix_libao
 from sods_packages.imported.nix_libaom import nix_libaom
 from sods_packages.imported.nix_libapparmor import nix_libapparmor
@@ -5625,6 +5649,7 @@ from sods_packages.imported.nix_libcpuid import nix_libcpuid
 from sods_packages.imported.nix_libcst import nix_libcst
 from sods_packages.imported.nix_libcue import nix_libcue
 from sods_packages.imported.nix_libcupsfilters import nix_libcupsfilters
+from sods_packages.imported.nix_libcwtch import nix_libcwtch
 from sods_packages.imported.nix_libdaemon import nix_libdaemon
 from sods_packages.imported.nix_libdatrie import nix_libdatrie
 from sods_packages.imported.nix_libdbi import nix_libdbi
@@ -6466,6 +6491,7 @@ from sods_packages.imported.nix_pdf2svg import nix_pdf2svg
 from sods_packages.imported.nix_pdm_backend import nix_pdm_backend
 from sods_packages.imported.nix_pds import nix_pds
 from sods_packages.imported.nix_pdsadmin import nix_pdsadmin
+from sods_packages.imported.nix_pebble import nix_pebble
 from sods_packages.imported.nix_peewee import nix_peewee
 from sods_packages.imported.nix_pefile import nix_pefile
 from sods_packages.imported.nix_pendulum import nix_pendulum
@@ -6689,6 +6715,7 @@ from sods_packages.imported.nix_pypng import nix_pypng
 from sods_packages.imported.nix_pyproject_api import nix_pyproject_api
 from sods_packages.imported.nix_pyproject_hooks import nix_pyproject_hooks
 from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
+from sods_packages.imported.nix_pypy import nix_pypy
 from sods_packages.imported.nix_pyqt_builder import nix_pyqt_builder
 from sods_packages.imported.nix_pyqt5 import nix_pyqt5
 from sods_packages.imported.nix_pyqt5_sip import nix_pyqt5_sip
@@ -6875,6 +6902,7 @@ from sods_packages.imported.nix_rich_rst import nix_rich_rst
 from sods_packages.imported.nix_rich_toolkit import nix_rich_toolkit
 from sods_packages.imported.nix_riemann_c_client import nix_riemann_c_client
 from sods_packages.imported.nix_rinutils import nix_rinutils
+from sods_packages.imported.nix_rizin import nix_rizin
 from sods_packages.imported.nix_rnnoise import nix_rnnoise
 from sods_packages.imported.nix_robin_hood_hashing import nix_robin_hood_hashing
 from sods_packages.imported.nix_robin_map import nix_robin_map
@@ -7260,6 +7288,7 @@ from sods_packages.imported.nix_th_reify_many import nix_th_reify_many
 from sods_packages.imported.nix_these import nix_these
 from sods_packages.imported.nix_threadweaver import nix_threadweaver
 from sods_packages.imported.nix_thrift import nix_thrift
+from sods_packages.imported.nix_tie import nix_tie
 from sods_packages.imported.nix_tiledb import nix_tiledb
 from sods_packages.imported.nix_time_compat import nix_time_compat
 from sods_packages.imported.nix_time_hourglass import nix_time_hourglass
@@ -7470,6 +7499,7 @@ from sods_packages.imported.nix_vulkan_memory_allocator import nix_vulkan_memory
 from sods_packages.imported.nix_vulkan_tools import nix_vulkan_tools
 from sods_packages.imported.nix_vulkan_utility_libraries import nix_vulkan_utility_libraries
 from sods_packages.imported.nix_vulkan_validation_layers import nix_vulkan_validation_layers
+from sods_packages.imported.nix_vulnx import nix_vulnx
 from sods_packages.imported.nix_vulture import nix_vulture
 from sods_packages.imported.nix_vvenc import nix_vvenc
 from sods_packages.imported.nix_w3m import nix_w3m
@@ -12439,6 +12469,29 @@ PACKAGES: Map[str, Package] = Map([
   ('cutee', nix_cutee),
   ('cutefetch', nix_cutefetch),
   ('cutemaze', nix_cutemaze),
+  ('cutentr', nix_cutentr),
+  ('cutter', nix_cutter),
+  ('cuyo', nix_cuyo),
+  ('cv', nix_cv),
+  ('cvc3', nix_cvc3),
+  ('cvc4', nix_cvc4),
+  ('cvc5', nix_cvc5),
+  ('cve-bin-tool', nix_cve_bin_tool),
+  ('cve-prioritizer', nix_cve_prioritizer),
+  ('cvehound', nix_cvehound),
+  ('cvelib', nix_cvelib),
+  ('cvise', nix_cvise),
+  ('cvs', nix_cvs),
+  ('cvs-fast-export', nix_cvs_fast_export),
+  ('cvs2svn', nix_cvs2svn),
+  ('cvsps', nix_cvsps),
+  ('cvsq', nix_cvsq),
+  ('cw', nix_cw),
+  ('cwal', nix_cwal),
+  ('cwebbin', nix_cwebbin),
+  ('cwltool', nix_cwltool),
+  ('cwm', nix_cwm),
+  ('cwtch-ui', nix_cwtch_ui),
   ('cxxopts', nix_cxxopts),
   ('cycler', nix_cycler),
   ('cyclopts', nix_cyclopts),
@@ -13210,6 +13263,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libaio', nix_libaio),
   ('libajantv2', nix_libajantv2),
   ('libamplsolver', nix_libamplsolver),
+  ('libantlr3c', nix_libantlr3c),
   ('libao', nix_libao),
   ('libaom', nix_libaom),
   ('libapparmor', nix_libapparmor),
@@ -13260,6 +13314,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcst', nix_libcst),
   ('libcue', nix_libcue),
   ('libcupsfilters', nix_libcupsfilters),
+  ('libcwtch', nix_libcwtch),
   ('libdaemon', nix_libdaemon),
   ('libdatrie', nix_libdatrie),
   ('libdbi', nix_libdbi),
@@ -14101,6 +14156,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pdm-backend', nix_pdm_backend),
   ('pds', nix_pds),
   ('pdsadmin', nix_pdsadmin),
+  ('pebble', nix_pebble),
   ('peewee', nix_peewee),
   ('pefile', nix_pefile),
   ('pendulum', nix_pendulum),
@@ -14324,6 +14380,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyproject-api', nix_pyproject_api),
   ('pyproject-hooks', nix_pyproject_hooks),
   ('pyproject-metadata', nix_pyproject_metadata),
+  ('pypy', nix_pypy),
   ('pyqt-builder', nix_pyqt_builder),
   ('pyqt5', nix_pyqt5),
   ('pyqt5-sip', nix_pyqt5_sip),
@@ -14510,6 +14567,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rich-toolkit', nix_rich_toolkit),
   ('riemann-c-client', nix_riemann_c_client),
   ('rinutils', nix_rinutils),
+  ('rizin', nix_rizin),
   ('rnnoise', nix_rnnoise),
   ('robin-hood-hashing', nix_robin_hood_hashing),
   ('robin-map', nix_robin_map),
@@ -14895,6 +14953,7 @@ PACKAGES: Map[str, Package] = Map([
   ('these', nix_these),
   ('threadweaver', nix_threadweaver),
   ('thrift', nix_thrift),
+  ('tie', nix_tie),
   ('tiledb', nix_tiledb),
   ('time-compat', nix_time_compat),
   ('time-hourglass', nix_time_hourglass),
@@ -15105,6 +15164,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vulkan-tools', nix_vulkan_tools),
   ('vulkan-utility-libraries', nix_vulkan_utility_libraries),
   ('vulkan-validation-layers', nix_vulkan_validation_layers),
+  ('vulnx', nix_vulnx),
   ('vulture', nix_vulture),
   ('vvenc', nix_vvenc),
   ('w3m', nix_w3m),
