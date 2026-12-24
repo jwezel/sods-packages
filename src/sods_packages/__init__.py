@@ -226,6 +226,7 @@ from sods_packages.imported.nix_Encode_Locale import nix_Encode_Locale
 from sods_packages.imported.nix_Env_Path import nix_Env_Path
 from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
 from sods_packages.imported.nix_Exception_Class import nix_Exception_Class
+from sods_packages.imported.nix_Exporter_Lite import nix_Exporter_Lite
 from sods_packages.imported.nix_Exporter_Tiny import nix_Exporter_Tiny
 from sods_packages.imported.nix_ExtUtils_Builder import nix_ExtUtils_Builder
 from sods_packages.imported.nix_ExtUtils_Builder_Compiler import nix_ExtUtils_Builder_Compiler
@@ -922,6 +923,7 @@ from sods_packages.imported.nix_System_Xml_XmlDocument import nix_System_Xml_Xml
 from sods_packages.imported.nix_System_Xml_XmlSerializer import nix_System_Xml_XmlSerializer
 from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
 from sods_packages.imported.nix_Term_Table import nix_Term_Table
+from sods_packages.imported.nix_TermReadKey import nix_TermReadKey
 from sods_packages.imported.nix_Terminal_Gui import nix_Terminal_Gui
 from sods_packages.imported.nix_TerraFX_Interop_Windows import nix_TerraFX_Interop_Windows
 from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
@@ -4536,6 +4538,28 @@ from sods_packages.imported.nix_crawl_tiles import nix_crawl_tiles
 from sods_packages.imported.nix_crawley import nix_crawley
 from sods_packages.imported.nix_crc import nix_crc
 from sods_packages.imported.nix_crc32c import nix_crc32c
+from sods_packages.imported.nix_crc64fast_nvme import nix_crc64fast_nvme
+from sods_packages.imported.nix_crcpp import nix_crcpp
+from sods_packages.imported.nix_crd2pulumi import nix_crd2pulumi
+from sods_packages.imported.nix_cre2 import nix_cre2
+from sods_packages.imported.nix_createrepo_c import nix_createrepo_c
+from sods_packages.imported.nix_credential_detector import nix_credential_detector
+from sods_packages.imported.nix_credhub_cli import nix_credhub_cli
+from sods_packages.imported.nix_creds import nix_creds
+from sods_packages.imported.nix_credspy import nix_credspy
+from sods_packages.imported.nix_credstash import nix_credstash
+from sods_packages.imported.nix_credsweeper import nix_credsweeper
+from sods_packages.imported.nix_creduce import nix_creduce
+from sods_packages.imported.nix_credwolf import nix_credwolf
+from sods_packages.imported.nix_creek import nix_creek
+from sods_packages.imported.nix_creep import nix_creep
+from sods_packages.imported.nix_crengine_ng import nix_crengine_ng
+from sods_packages.imported.nix_crewai import nix_crewai
+from sods_packages.imported.nix_crex import nix_crex
+from sods_packages.imported.nix_cri_o import nix_cri_o
+from sods_packages.imported.nix_cri_tools import nix_cri_tools
+from sods_packages.imported.nix_crictty import nix_crictty
+from sods_packages.imported.nix_crimson import nix_crimson
 from sods_packages.imported.nix_criterion import nix_criterion
 from sods_packages.imported.nix_criterion_measurement import nix_criterion_measurement
 from sods_packages.imported.nix_crocoddyl import nix_crocoddyl
@@ -4760,6 +4784,7 @@ from sods_packages.imported.nix_fastjsonschema import nix_fastjsonschema
 from sods_packages.imported.nix_fastnumbers import nix_fastnumbers
 from sods_packages.imported.nix_fatrop import nix_fatrop
 from sods_packages.imported.nix_faust_cchardet import nix_faust_cchardet
+from sods_packages.imported.nix_fcft import nix_fcft
 from sods_packages.imported.nix_fdk_aac import nix_fdk_aac
 from sods_packages.imported.nix_feedbackd import nix_feedbackd
 from sods_packages.imported.nix_feedgen import nix_feedgen
@@ -5511,6 +5536,7 @@ from sods_packages.imported.nix_libmnl import nix_libmnl
 from sods_packages.imported.nix_libmodbus import nix_libmodbus
 from sods_packages.imported.nix_libmodplug import nix_libmodplug
 from sods_packages.imported.nix_libmodule import nix_libmodule
+from sods_packages.imported.nix_libmodulemd import nix_libmodulemd
 from sods_packages.imported.nix_libmowgli import nix_libmowgli
 from sods_packages.imported.nix_libmpc import nix_libmpc
 from sods_packages.imported.nix_libmpcdec import nix_libmpcdec
@@ -5955,6 +5981,7 @@ from sods_packages.imported.nix_nanoflann import nix_nanoflann
 from sods_packages.imported.nix_nanopb import nix_nanopb
 from sods_packages.imported.nix_nanopb_runtime import nix_nanopb_runtime
 from sods_packages.imported.nix_nanospec import nix_nanospec
+from sods_packages.imported.nix_nanosvg import nix_nanosvg
 from sods_packages.imported.nix_nasm import nix_nasm
 from sods_packages.imported.nix_natsort import nix_natsort
 from sods_packages.imported.nix_nautilus import nix_nautilus
@@ -7016,6 +7043,7 @@ from sods_packages.imported.nix_tk import nix_tk
 from sods_packages.imported.nix_tkinter import nix_tkinter
 from sods_packages.imported.nix_tl_expected import nix_tl_expected
 from sods_packages.imported.nix_tldextract import nix_tldextract
+from sods_packages.imported.nix_tllist import nix_tllist
 from sods_packages.imported.nix_tlottie import nix_tlottie
 from sods_packages.imported.nix_tls import nix_tls
 from sods_packages.imported.nix_tmux import nix_tmux
@@ -7333,6 +7361,7 @@ from sods_packages.imported.nix_yuge import nix_yuge
 from sods_packages.imported.nix_z3 import nix_z3
 from sods_packages.imported.nix_zarchive import nix_zarchive
 from sods_packages.imported.nix_zbar import nix_zbar
+from sods_packages.imported.nix_zchunk import nix_zchunk
 from sods_packages.imported.nix_zed import nix_zed
 from sods_packages.imported.nix_zenity import nix_zenity
 from sods_packages.imported.nix_zensical import nix_zensical
@@ -7585,6 +7614,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Env-Path', nix_Env_Path),
   ('Eval-Closure', nix_Eval_Closure),
   ('Exception-Class', nix_Exception_Class),
+  ('Exporter-Lite', nix_Exporter_Lite),
   ('Exporter-Tiny', nix_Exporter_Tiny),
   ('ExtUtils-Builder', nix_ExtUtils_Builder),
   ('ExtUtils-Builder-Compiler', nix_ExtUtils_Builder_Compiler),
@@ -8281,6 +8311,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Xml.XmlSerializer', nix_System_Xml_XmlSerializer),
   ('Task-Weaken', nix_Task_Weaken),
   ('Term-Table', nix_Term_Table),
+  ('TermReadKey', nix_TermReadKey),
   ('Terminal.Gui', nix_Terminal_Gui),
   ('TerraFX.Interop.Windows', nix_TerraFX_Interop_Windows),
   ('Test-Deep', nix_Test_Deep),
@@ -11895,6 +11926,28 @@ PACKAGES: Map[str, Package] = Map([
   ('crawley', nix_crawley),
   ('crc', nix_crc),
   ('crc32c', nix_crc32c),
+  ('crc64fast-nvme', nix_crc64fast_nvme),
+  ('crcpp', nix_crcpp),
+  ('crd2pulumi', nix_crd2pulumi),
+  ('cre2', nix_cre2),
+  ('createrepo_c', nix_createrepo_c),
+  ('credential-detector', nix_credential_detector),
+  ('credhub-cli', nix_credhub_cli),
+  ('creds', nix_creds),
+  ('credspy', nix_credspy),
+  ('credstash', nix_credstash),
+  ('credsweeper', nix_credsweeper),
+  ('creduce', nix_creduce),
+  ('credwolf', nix_credwolf),
+  ('creek', nix_creek),
+  ('creep', nix_creep),
+  ('crengine-ng', nix_crengine_ng),
+  ('crewai', nix_crewai),
+  ('crex', nix_crex),
+  ('cri-o', nix_cri_o),
+  ('cri-tools', nix_cri_tools),
+  ('crictty', nix_crictty),
+  ('crimson', nix_crimson),
   ('criterion', nix_criterion),
   ('criterion-measurement', nix_criterion_measurement),
   ('crocoddyl', nix_crocoddyl),
@@ -12119,6 +12172,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fastnumbers', nix_fastnumbers),
   ('fatrop', nix_fatrop),
   ('faust-cchardet', nix_faust_cchardet),
+  ('fcft', nix_fcft),
   ('fdk-aac', nix_fdk_aac),
   ('feedbackd', nix_feedbackd),
   ('feedgen', nix_feedgen),
@@ -12870,6 +12924,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmodbus', nix_libmodbus),
   ('libmodplug', nix_libmodplug),
   ('libmodule', nix_libmodule),
+  ('libmodulemd', nix_libmodulemd),
   ('libmowgli', nix_libmowgli),
   ('libmpc', nix_libmpc),
   ('libmpcdec', nix_libmpcdec),
@@ -13314,6 +13369,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nanopb', nix_nanopb),
   ('nanopb-runtime', nix_nanopb_runtime),
   ('nanospec', nix_nanospec),
+  ('nanosvg', nix_nanosvg),
   ('nasm', nix_nasm),
   ('natsort', nix_natsort),
   ('nautilus', nix_nautilus),
@@ -14375,6 +14431,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tkinter', nix_tkinter),
   ('tl-expected', nix_tl_expected),
   ('tldextract', nix_tldextract),
+  ('tllist', nix_tllist),
   ('tlottie', nix_tlottie),
   ('tls', nix_tls),
   ('tmux', nix_tmux),
@@ -14692,6 +14749,7 @@ PACKAGES: Map[str, Package] = Map([
   ('z3', nix_z3),
   ('zarchive', nix_zarchive),
   ('zbar', nix_zbar),
+  ('zchunk', nix_zchunk),
   ('zed', nix_zed),
   ('zenity', nix_zenity),
   ('zensical', nix_zensical),
