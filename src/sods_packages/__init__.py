@@ -1934,6 +1934,7 @@ from sods_packages.imported.nix_atanks import nix_atanks
 from sods_packages.imported.nix_atari import nix_atari
 from sods_packages.imported.nix_atari800 import nix_atari800
 from sods_packages.imported.nix_atasm import nix_atasm
+from sods_packages.imported.nix_atf import nix_atf
 from sods_packages.imported.nix_atftp import nix_atftp
 from sods_packages.imported.nix_ath9k_htc_blobless_firmware import nix_ath9k_htc_blobless_firmware
 from sods_packages.imported.nix_athas import nix_athas
@@ -5143,6 +5144,7 @@ from sods_packages.imported.nix_kwidgetsaddons import nix_kwidgetsaddons
 from sods_packages.imported.nix_kwindowsystem import nix_kwindowsystem
 from sods_packages.imported.nix_kxmlgui import nix_kxmlgui
 from sods_packages.imported.nix_kytea import nix_kytea
+from sods_packages.imported.nix_kyua import nix_kyua
 from sods_packages.imported.nix_ladspa_header import nix_ladspa_header
 from sods_packages.imported.nix_lambda_term import nix_lambda_term
 from sods_packages.imported.nix_lame import nix_lame
@@ -5613,6 +5615,7 @@ from sods_packages.imported.nix_luajit import nix_luajit
 from sods_packages.imported.nix_luarocks_bootstrap import nix_luarocks_bootstrap
 from sods_packages.imported.nix_lukko import nix_lukko
 from sods_packages.imported.nix_luksmeta import nix_luksmeta
+from sods_packages.imported.nix_lutok import nix_lutok
 from sods_packages.imported.nix_lv2 import nix_lv2
 from sods_packages.imported.nix_lvm2 import nix_lvm2
 from sods_packages.imported.nix_lwt import nix_lwt
@@ -9108,6 +9111,7 @@ PACKAGES: Map[str, Package] = Map([
   ('atari++', nix_atari),
   ('atari800', nix_atari800),
   ('atasm', nix_atasm),
+  ('atf', nix_atf),
   ('atftp', nix_atftp),
   ('ath9k-htc-blobless-firmware', nix_ath9k_htc_blobless_firmware),
   ('athas', nix_athas),
@@ -12317,6 +12321,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kwindowsystem', nix_kwindowsystem),
   ('kxmlgui', nix_kxmlgui),
   ('kytea', nix_kytea),
+  ('kyua', nix_kyua),
   ('ladspa-header', nix_ladspa_header),
   ('lambda-term', nix_lambda_term),
   ('lame', nix_lame),
@@ -12787,6 +12792,7 @@ PACKAGES: Map[str, Package] = Map([
   ('luarocks_bootstrap', nix_luarocks_bootstrap),
   ('lukko', nix_lukko),
   ('luksmeta', nix_luksmeta),
+  ('lutok', nix_lutok),
   ('lv2', nix_lv2),
   ('lvm2', nix_lvm2),
   ('lwt', nix_lwt),

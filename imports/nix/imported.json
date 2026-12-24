@@ -11702,6 +11702,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_atasm"
   },
+  "atf": {
+    "attr": "atf",
+    "module": "nix_atf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_atf"
+  },
   "atftp": {
     "attr": "atftp",
     "module": "nix_atftp",
@@ -31281,6 +31287,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kytea"
   },
+  "kyua": {
+    "attr": "dependency:/nix/store/6mjy7w5n8a1ry0mn5jww69z6cnkwxbxq-kyua-0.13-unstable-2024-01-22.drv",
+    "module": "nix_kyua",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kyua"
+  },
   "ladspa-header": {
     "attr": "dependency:/nix/store/aix59i1i3li7bch8d3fji8gdn7z7519k-ladspa-header-1.17.drv",
     "module": "nix_ladspa_header",
@@ -34100,6 +34112,12 @@
     "module": "nix_luksmeta",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_luksmeta"
+  },
+  "lutok": {
+    "attr": "dependency:/nix/store/mkr09pjx52h91lnz4gmkj6v174rq4zs3-lutok-0.4.drv",
+    "module": "nix_lutok",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lutok"
   },
   "lv2": {
     "attr": "dependency:/nix/store/q828xnx6vhvwhikmnvsscw457zcj9c5w-lv2-1.18.10.drv",
