@@ -1599,6 +1599,8 @@ from sods_packages.imported.nix_ardour import nix_ardour
 from sods_packages.imported.nix_ardugotools import nix_ardugotools
 from sods_packages.imported.nix_arduino import nix_arduino
 from sods_packages.imported.nix_arduino_ci import nix_arduino_ci
+from sods_packages.imported.nix_arduino_cli import nix_arduino_cli
+from sods_packages.imported.nix_arduino_cli_go_modules import nix_arduino_cli_go_modules
 from sods_packages.imported.nix_arduino_core import nix_arduino_core
 from sods_packages.imported.nix_arduino_create_agent import nix_arduino_create_agent
 from sods_packages.imported.nix_arduino_ide import nix_arduino_ide
@@ -4563,6 +4565,7 @@ from sods_packages.imported.nix_go import nix_go
 from sods_packages.imported.nix_go_licenses import nix_go_licenses
 from sods_packages.imported.nix_go_md2man import nix_go_md2man
 from sods_packages.imported.nix_go_toolchain_alda import nix_go_toolchain_alda
+from sods_packages.imported.nix_go_toolchain_arduino import nix_go_toolchain_arduino
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_godot import nix_godot
 from sods_packages.imported.nix_gom import nix_gom
@@ -8422,6 +8425,8 @@ PACKAGES: Map[str, Package] = Map([
   ('ardugotools', nix_ardugotools),
   ('arduino', nix_arduino),
   ('arduino-ci', nix_arduino_ci),
+  ('arduino-cli', nix_arduino_cli),
+  ('arduino-cli-go-modules', nix_arduino_cli_go_modules),
   ('arduino-core', nix_arduino_core),
   ('arduino-create-agent', nix_arduino_create_agent),
   ('arduino-ide', nix_arduino_ide),
@@ -11386,6 +11391,7 @@ PACKAGES: Map[str, Package] = Map([
   ('go-licenses', nix_go_licenses),
   ('go-md2man', nix_go_md2man),
   ('go-toolchain-alda', nix_go_toolchain_alda),
+  ('go-toolchain-arduino', nix_go_toolchain_arduino),
   ('gobject-introspection-wrapped', nix_gobject_introspection_wrapped),
   ('godot', nix_godot),
   ('gom', nix_gom),

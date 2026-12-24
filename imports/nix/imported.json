@@ -9663,6 +9663,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_arduino_ci"
   },
+  "arduino-cli": {
+    "attr": "arduino-cli",
+    "module": "nix_arduino_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arduino_cli"
+  },
+  "arduino-cli-go-modules": {
+    "attr": "arduino-cli-go-modules",
+    "module": "nix_arduino_cli_go_modules",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arduino_cli_go_modules"
+  },
   "arduino-core": {
     "attr": "arduino-core-unwrapped",
     "module": "nix_arduino_core",
@@ -27774,6 +27786,12 @@
     "module": "nix_go_toolchain_alda",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_toolchain_alda"
+  },
+  "go-toolchain-arduino": {
+    "attr": "go-toolchain-arduino",
+    "module": "nix_go_toolchain_arduino",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_toolchain_arduino"
   },
   "gobject-introspection-wrapped": {
     "attr": "dependency:/nix/store/2dsym5qwg837cdnxbvaqmjv0jl99wgb8-gobject-introspection-wrapped-1.86.0.drv",
