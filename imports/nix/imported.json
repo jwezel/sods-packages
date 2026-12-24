@@ -18617,6 +18617,9 @@
     "variable": "nix_cdk8s_cli"
   },
   "cdktn-cli": {
+    "aliases": [
+      "cdktf-cli"
+    ],
     "attr": "cdktn-cli",
     "module": "nix_cdktn_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -18642,6 +18645,7 @@
   },
   "cdparanoia-iii": {
     "aliases": [
+      "cdparanoia",
       "cdparanoiaIII"
     ],
     "attr": "cdparanoia-iii",
@@ -19098,17 +19102,140 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cfonts"
   },
+  "cfr": {
+    "attr": "cfr",
+    "module": "nix_cfr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cfr"
+  },
+  "cfripper": {
+    "attr": "cfripper",
+    "module": "nix_cfripper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cfripper"
+  },
+  "cfs-zen-tweaks": {
+    "attr": "cfs-zen-tweaks",
+    "module": "nix_cfs_zen_tweaks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cfs_zen_tweaks"
+  },
+  "cfspeedtest": {
+    "attr": "cfspeedtest",
+    "module": "nix_cfspeedtest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cfspeedtest"
+  },
+  "cfssl": {
+    "attr": "cfssl",
+    "module": "nix_cfssl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cfssl"
+  },
+  "cfv": {
+    "attr": "cfv",
+    "module": "nix_cfv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cfv"
+  },
+  "cg-term": {
+    "attr": "cgterm",
+    "module": "nix_cg_term",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cg_term"
+  },
+  "cg3": {
+    "attr": "cg3",
+    "module": "nix_cg3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cg3"
+  },
+  "cgal": {
+    "aliases": [
+      "cgal_5"
+    ],
+    "attr": "cgal",
+    "module": "nix_cgal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cgal"
+  },
+  "cgdb": {
+    "attr": "cgdb",
+    "module": "nix_cgdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cgdb"
+  },
   "cgif": {
-    "attr": "dependency:/nix/store/ilf8x7rrwxyjd9y2sswmhazmpvk8nzjc-cgif-0.5.4.drv",
+    "attr": "cgif",
     "module": "nix_cgif",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cgif"
   },
+  "cgiserver": {
+    "attr": "cgiserver",
+    "module": "nix_cgiserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cgiserver"
+  },
+  "cgit": {
+    "attr": "cgit",
+    "module": "nix_cgit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cgit"
+  },
   "cgl": {
-    "attr": "dependency:/nix/store/zpc5aca4x61bjj392iwbh9yzpfhdmmgn-cgl-0.60.10.drv",
+    "attr": "cgl",
     "module": "nix_cgl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cgl"
+  },
+  "cglm": {
+    "attr": "cglm",
+    "module": "nix_cglm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cglm"
+  },
+  "cgminer": {
+    "attr": "cgminer",
+    "module": "nix_cgminer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cgminer"
+  },
+  "cgns": {
+    "attr": "cgns",
+    "module": "nix_cgns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cgns"
+  },
+  "cgoban": {
+    "attr": "cgoban",
+    "module": "nix_cgoban",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cgoban"
+  },
+  "cgreen": {
+    "attr": "cgreen",
+    "module": "nix_cgreen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cgreen"
+  },
+  "cgt-calc": {
+    "attr": "cgt-calc",
+    "module": "nix_cgt_calc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cgt_calc"
+  },
+  "cgtcalc": {
+    "attr": "cgtcalc",
+    "module": "nix_cgtcalc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cgtcalc"
+  },
+  "cgui": {
+    "attr": "cgui",
+    "module": "nix_cgui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cgui"
   },
   "chameleon": {
     "attr": "dependency:/nix/store/05zy6k4qz0q27ag7vqyfvaqzwzwczilv-python3.14-chameleon-4.6.0.drv",
@@ -31031,6 +31158,84 @@
     "module": "nix_svt_av1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_svt_av1"
+  },
+  "swift-argument-parser": {
+    "attr": "dependency:/nix/store/8mhnsy6mxkf7qrgl7i9c2rrjc137sm95-swift-argument-parser-1.8.2.drv",
+    "module": "nix_swift_argument_parser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_argument_parser"
+  },
+  "swift-asn1": {
+    "attr": "dependency:/nix/store/1flikv3iwkbzzqspf2508nv4fhba2x6j-swift-asn1-1.7.5.drv",
+    "module": "nix_swift_asn1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_asn1"
+  },
+  "swift-build": {
+    "attr": "dependency:/nix/store/vc02qqgznfm3vkdpwalq1jmpd6k5m3na-swift-build-6.4.2.drv",
+    "module": "nix_swift_build",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_build"
+  },
+  "swift-certificates": {
+    "attr": "dependency:/nix/store/cizaqq69cmml2say7kd6c6rdlgwrsq92-swift-certificates-1.21.2.drv",
+    "module": "nix_swift_certificates",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_certificates"
+  },
+  "swift-collections": {
+    "attr": "dependency:/nix/store/x6lm5h5w8562lshwm1jl2j0aql8v175l-swift-collections-1.7.6.drv",
+    "module": "nix_swift_collections",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_collections"
+  },
+  "swift-crypto": {
+    "attr": "dependency:/nix/store/3n0nxg01dycqsfbc84ba41gpbdb1240a-swift-crypto-5.2.0.drv",
+    "module": "nix_swift_crypto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_crypto"
+  },
+  "swift-driver": {
+    "attr": "dependency:/nix/store/fr19saf93ng2jfx23y4i29a3wgr6k7ff-swift-driver-6.4.2.drv",
+    "module": "nix_swift_driver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_driver"
+  },
+  "swift-llbuild": {
+    "attr": "dependency:/nix/store/6ddb6q30h69ysias9njqvwywprjizq1n-swift-llbuild-6.4.2.drv",
+    "module": "nix_swift_llbuild",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_llbuild"
+  },
+  "swift-syntax": {
+    "attr": "dependency:/nix/store/9qcfxzjqjvwk7b2gcvz0mr39b3bgxis5-swift-syntax-6.4.2.drv",
+    "module": "nix_swift_syntax",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_syntax"
+  },
+  "swift-system": {
+    "attr": "dependency:/nix/store/sjn5dqawxzcaclifhq2lj5ar373g0fxg-swift-system-1.9.0.drv",
+    "module": "nix_swift_system",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_system"
+  },
+  "swift-tools-protocols": {
+    "attr": "dependency:/nix/store/r6b8cjm9yqxck363n4g582l00xgqx14g-swift-tools-protocols-6.4.2.drv",
+    "module": "nix_swift_tools_protocols",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_tools_protocols"
+  },
+  "swift-tools-support-core": {
+    "attr": "dependency:/nix/store/law4dp3znd93zw2a9r4923r6f3cmdxrm-swift-tools-support-core-6.4.2.drv",
+    "module": "nix_swift_tools_support_core",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_tools_support_core"
+  },
+  "swiftpm": {
+    "attr": "dependency:/nix/store/h1006l988b2lr85rlfmxrypax6mqh8yn-swiftpm-6.4.2.drv",
+    "module": "nix_swiftpm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swiftpm"
   },
   "swig": {
     "attr": "dependency:/nix/store/pyjai2xjd17kxav3x842krimdcw0bgcj-swig-4.5.1.drv",

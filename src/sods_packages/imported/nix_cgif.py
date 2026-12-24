@@ -4,8 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_cgif = package(
   name='cgif',
@@ -18,10 +16,6 @@ nix_cgif = package(
     directory=True,
   ),
   build_system=meson_build_system,
-  inputs=(
-    nix_meson,
-    nix_ninja,
-  ),
   impure_host_toolchain=True,
   synopsis='GIF encoder written in C',
   home_page='https://github.com/dloebl/cgif',

@@ -3137,8 +3137,28 @@ from sods_packages.imported.nix_cflow import nix_cflow
 from sods_packages.imported.nix_cfm import nix_cfm
 from sods_packages.imported.nix_cfn_changeset_viewer import nix_cfn_changeset_viewer
 from sods_packages.imported.nix_cfonts import nix_cfonts
+from sods_packages.imported.nix_cfr import nix_cfr
+from sods_packages.imported.nix_cfripper import nix_cfripper
+from sods_packages.imported.nix_cfs_zen_tweaks import nix_cfs_zen_tweaks
+from sods_packages.imported.nix_cfspeedtest import nix_cfspeedtest
+from sods_packages.imported.nix_cfssl import nix_cfssl
+from sods_packages.imported.nix_cfv import nix_cfv
+from sods_packages.imported.nix_cg_term import nix_cg_term
+from sods_packages.imported.nix_cg3 import nix_cg3
+from sods_packages.imported.nix_cgal import nix_cgal
+from sods_packages.imported.nix_cgdb import nix_cgdb
 from sods_packages.imported.nix_cgif import nix_cgif
+from sods_packages.imported.nix_cgiserver import nix_cgiserver
+from sods_packages.imported.nix_cgit import nix_cgit
 from sods_packages.imported.nix_cgl import nix_cgl
+from sods_packages.imported.nix_cglm import nix_cglm
+from sods_packages.imported.nix_cgminer import nix_cgminer
+from sods_packages.imported.nix_cgns import nix_cgns
+from sods_packages.imported.nix_cgoban import nix_cgoban
+from sods_packages.imported.nix_cgreen import nix_cgreen
+from sods_packages.imported.nix_cgt_calc import nix_cgt_calc
+from sods_packages.imported.nix_cgtcalc import nix_cgtcalc
+from sods_packages.imported.nix_cgui import nix_cgui
 from sods_packages.imported.nix_chameleon import nix_chameleon
 from sods_packages.imported.nix_character_encoding_utils import nix_character_encoding_utils
 from sods_packages.imported.nix_character_ps import nix_character_ps
@@ -5125,6 +5145,19 @@ from sods_packages.imported.nix_superlu import nix_superlu
 from sods_packages.imported.nix_superscs import nix_superscs
 from sods_packages.imported.nix_sure import nix_sure
 from sods_packages.imported.nix_svt_av1 import nix_svt_av1
+from sods_packages.imported.nix_swift_argument_parser import nix_swift_argument_parser
+from sods_packages.imported.nix_swift_asn1 import nix_swift_asn1
+from sods_packages.imported.nix_swift_build import nix_swift_build
+from sods_packages.imported.nix_swift_certificates import nix_swift_certificates
+from sods_packages.imported.nix_swift_collections import nix_swift_collections
+from sods_packages.imported.nix_swift_crypto import nix_swift_crypto
+from sods_packages.imported.nix_swift_driver import nix_swift_driver
+from sods_packages.imported.nix_swift_llbuild import nix_swift_llbuild
+from sods_packages.imported.nix_swift_syntax import nix_swift_syntax
+from sods_packages.imported.nix_swift_system import nix_swift_system
+from sods_packages.imported.nix_swift_tools_protocols import nix_swift_tools_protocols
+from sods_packages.imported.nix_swift_tools_support_core import nix_swift_tools_support_core
+from sods_packages.imported.nix_swiftpm import nix_swiftpm
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_sword import nix_sword
 from sods_packages.imported.nix_swt import nix_swt
@@ -8631,8 +8664,28 @@ PACKAGES: Map[str, Package] = Map([
   ('cfm', nix_cfm),
   ('cfn-changeset-viewer', nix_cfn_changeset_viewer),
   ('cfonts', nix_cfonts),
+  ('cfr', nix_cfr),
+  ('cfripper', nix_cfripper),
+  ('cfs-zen-tweaks', nix_cfs_zen_tweaks),
+  ('cfspeedtest', nix_cfspeedtest),
+  ('cfssl', nix_cfssl),
+  ('cfv', nix_cfv),
+  ('cg-term', nix_cg_term),
+  ('cg3', nix_cg3),
+  ('cgal', nix_cgal),
+  ('cgdb', nix_cgdb),
   ('cgif', nix_cgif),
+  ('cgiserver', nix_cgiserver),
+  ('cgit', nix_cgit),
   ('cgl', nix_cgl),
+  ('cglm', nix_cglm),
+  ('cgminer', nix_cgminer),
+  ('cgns', nix_cgns),
+  ('cgoban', nix_cgoban),
+  ('cgreen', nix_cgreen),
+  ('cgt-calc', nix_cgt_calc),
+  ('cgtcalc', nix_cgtcalc),
+  ('cgui', nix_cgui),
   ('chameleon', nix_chameleon),
   ('character-encoding-utils', nix_character_encoding_utils),
   ('character-ps', nix_character_ps),
@@ -10619,6 +10672,19 @@ PACKAGES: Map[str, Package] = Map([
   ('superscs', nix_superscs),
   ('sure', nix_sure),
   ('svt-av1', nix_svt_av1),
+  ('swift-argument-parser', nix_swift_argument_parser),
+  ('swift-asn1', nix_swift_asn1),
+  ('swift-build', nix_swift_build),
+  ('swift-certificates', nix_swift_certificates),
+  ('swift-collections', nix_swift_collections),
+  ('swift-crypto', nix_swift_crypto),
+  ('swift-driver', nix_swift_driver),
+  ('swift-llbuild', nix_swift_llbuild),
+  ('swift-syntax', nix_swift_syntax),
+  ('swift-system', nix_swift_system),
+  ('swift-tools-protocols', nix_swift_tools_protocols),
+  ('swift-tools-support-core', nix_swift_tools_support_core),
+  ('swiftpm', nix_swiftpm),
   ('swig', nix_swig),
   ('sword', nix_sword),
   ('swt', nix_swt),
