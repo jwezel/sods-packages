@@ -31476,11 +31476,125 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dehydrated"
   },
+  "deja": {
+    "attr": "deja",
+    "module": "nix_deja",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deja"
+  },
+  "deja-dup": {
+    "attr": "deja-dup",
+    "module": "nix_deja_dup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deja_dup"
+  },
   "dejagnu": {
-    "attr": "dependency:/nix/store/wam6jxx2y20l7nqi3n6nhinbhaj4bq2y-dejagnu-1.6.3.drv",
+    "attr": "dejagnu",
     "module": "nix_dejagnu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dejagnu"
+  },
+  "dejsonlz4": {
+    "attr": "dejsonlz4",
+    "module": "nix_dejsonlz4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dejsonlz4"
+  },
+  "delayarchitect": {
+    "attr": "delayarchitect",
+    "module": "nix_delayarchitect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_delayarchitect"
+  },
+  "delfin": {
+    "attr": "delfin",
+    "module": "nix_delfin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_delfin"
+  },
+  "delineate": {
+    "attr": "delineate",
+    "module": "nix_delineate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_delineate"
+  },
+  "dell-bios-fan-control": {
+    "attr": "dell-bios-fan-control",
+    "module": "nix_dell_bios_fan_control",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dell_bios_fan_control"
+  },
+  "dell-command-configure": {
+    "attr": "dell-command-configure",
+    "module": "nix_dell_command_configure",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dell_command_configure"
+  },
+  "delly": {
+    "attr": "delly",
+    "module": "nix_delly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_delly"
+  },
+  "delsum": {
+    "attr": "delsum",
+    "module": "nix_delsum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_delsum"
+  },
+  "delta": {
+    "attr": "delta",
+    "module": "nix_delta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_delta"
+  },
+  "deltachat-desktop": {
+    "attr": "deltachat-desktop",
+    "module": "nix_deltachat_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deltachat_desktop"
+  },
+  "deltachat-repl": {
+    "attr": "deltachat-repl",
+    "module": "nix_deltachat_repl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deltachat_repl"
+  },
+  "deltachat-rpc-server": {
+    "attr": "deltachat-rpc-server",
+    "module": "nix_deltachat_rpc_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deltachat_rpc_server"
+  },
+  "deltachat-tauri": {
+    "attr": "deltachat-tauri",
+    "module": "nix_deltachat_tauri",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deltachat_tauri"
+  },
+  "deluge-gtk": {
+    "attr": "deluge-gtk",
+    "module": "nix_deluge_gtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deluge_gtk"
+  },
+  "deluged": {
+    "attr": "deluged",
+    "module": "nix_deluged",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_deluged"
+  },
+  "delve": {
+    "attr": "delve",
+    "module": "nix_delve",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_delve"
+  },
+  "demoit": {
+    "attr": "demoit",
+    "module": "nix_demoit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_demoit"
   },
   "dense-linear-algebra": {
     "attr": "dependency:/nix/store/af7kqwc8zhp633knc1sy7lx59gpn1w06-dense-linear-algebra-0.1.0.0.drv",
@@ -44025,6 +44139,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rename"
   },
+  "rencode": {
+    "attr": "dependency:/nix/store/9kli7rz8zf4g608fjl0qv08nwlg37g30-python3.14-rencode-1.0.8.drv",
+    "module": "nix_rencode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rencode"
+  },
   "reportlab": {
     "attr": "dependency:/nix/store/fis6y2angz3gqr3g0dr5p5f0vnrz6h7y-python3.14-reportlab-5.1.3.drv",
     "module": "nix_reportlab",
@@ -45755,6 +45875,12 @@
     "module": "nix_stanc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_stanc"
+  },
+  "standard-pkg-resources": {
+    "attr": "dependency:/nix/store/3xihxxwnlgginanqbn3a5j7ynj0mgfhp-python3.14-standard-pkg-resources-1.0.0.drv",
+    "module": "nix_standard_pkg_resources",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_standard_pkg_resources"
   },
   "starlark": {
     "attr": "dependency:/nix/store/m4k5ya5wy27l05id5y0zjbszczdk5kzc-python3.14-starlark-0.5.0.drv",
@@ -48689,6 +48815,12 @@
     "module": "nix_youseedee",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_youseedee"
+  },
+  "yq": {
+    "attr": "dependency:/nix/store/1f44pmq4r02j44mxnsf52dak7ag1xl5w-python3.14-yq-3.4.3.drv",
+    "module": "nix_yq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yq"
   },
   "yuge": {
     "attr": "alephone-yuge",

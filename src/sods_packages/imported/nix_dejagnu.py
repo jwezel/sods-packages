@@ -14,7 +14,7 @@ nix_dejagnu = package(
     name='dejagnu-1.6.3.tar.gz',
     sha256='1qx2cv6qkxbiqg87jh217jb62hk3s7dmcs4cz1llm2wmsynfznl7',
     url='https://ftpmirror.gnu.org/dejagnu/dejagnu-1.6.3.tar.gz',
-    urls=('https://ftp.nluug.nl/pub/gnu/dejagnu/dejagnu-1.6.3.tar.gz', 'https://mirrors.kernel.org/gnu/dejagnu/dejagnu-1.6.3.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/dejagnu/dejagnu-1.6.3.tar.gz', 'https://mirror.dogado.de/gnu/dejagnu/dejagnu-1.6.3.tar.gz', 'https://mirror.tochlab.net/pub/gnu/dejagnu/dejagnu-1.6.3.tar.gz', 'https://ftp.gnu.org/pub/gnu/dejagnu/dejagnu-1.6.3.tar.gz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/dejagnu/dejagnu-1.6.3.tar.gz', 'https://mirrors.kernel.org/gnu/dejagnu/dejagnu-1.6.3.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/dejagnu/dejagnu-1.6.3.tar.gz', 'https://mirror.dogado.de/gnu/dejagnu/dejagnu-1.6.3.tar.gz', 'https://mirror.tochlab.net/pub/gnu/dejagnu/dejagnu-1.6.3.tar.gz', 'https://ftp.gnu.org/pub/gnu/dejagnu/dejagnu-1.6.3.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/dejagnu/dejagnu-1.6.3.tar.gz'),
   ),
   build_system=gnu_build_system,
   inputs=(

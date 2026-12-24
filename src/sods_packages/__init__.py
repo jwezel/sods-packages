@@ -5163,7 +5163,26 @@ from sods_packages.imported.nix_degit import nix_degit
 from sods_packages.imported.nix_deheader import nix_deheader
 from sods_packages.imported.nix_dehinter import nix_dehinter
 from sods_packages.imported.nix_dehydrated import nix_dehydrated
+from sods_packages.imported.nix_deja import nix_deja
+from sods_packages.imported.nix_deja_dup import nix_deja_dup
 from sods_packages.imported.nix_dejagnu import nix_dejagnu
+from sods_packages.imported.nix_dejsonlz4 import nix_dejsonlz4
+from sods_packages.imported.nix_delayarchitect import nix_delayarchitect
+from sods_packages.imported.nix_delfin import nix_delfin
+from sods_packages.imported.nix_delineate import nix_delineate
+from sods_packages.imported.nix_dell_bios_fan_control import nix_dell_bios_fan_control
+from sods_packages.imported.nix_dell_command_configure import nix_dell_command_configure
+from sods_packages.imported.nix_delly import nix_delly
+from sods_packages.imported.nix_delsum import nix_delsum
+from sods_packages.imported.nix_delta import nix_delta
+from sods_packages.imported.nix_deltachat_desktop import nix_deltachat_desktop
+from sods_packages.imported.nix_deltachat_repl import nix_deltachat_repl
+from sods_packages.imported.nix_deltachat_rpc_server import nix_deltachat_rpc_server
+from sods_packages.imported.nix_deltachat_tauri import nix_deltachat_tauri
+from sods_packages.imported.nix_deluge_gtk import nix_deluge_gtk
+from sods_packages.imported.nix_deluged import nix_deluged
+from sods_packages.imported.nix_delve import nix_delve
+from sods_packages.imported.nix_demoit import nix_demoit
 from sods_packages.imported.nix_dense_linear_algebra import nix_dense_linear_algebra
 from sods_packages.imported.nix_deprecated import nix_deprecated
 from sods_packages.imported.nix_desktop_file_utils import nix_desktop_file_utils
@@ -7254,6 +7273,7 @@ from sods_packages.imported.nix_regex_posix import nix_regex_posix
 from sods_packages.imported.nix_regex_tdfa import nix_regex_tdfa
 from sods_packages.imported.nix_remarshal import nix_remarshal
 from sods_packages.imported.nix_rename import nix_rename
+from sods_packages.imported.nix_rencode import nix_rencode
 from sods_packages.imported.nix_reportlab import nix_reportlab
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_requests_file import nix_requests_file
@@ -7542,6 +7562,7 @@ from sods_packages.imported.nix_ssl import nix_ssl
 from sods_packages.imported.nix_sssd import nix_sssd
 from sods_packages.imported.nix_stack_data import nix_stack_data
 from sods_packages.imported.nix_stanc import nix_stanc
+from sods_packages.imported.nix_standard_pkg_resources import nix_standard_pkg_resources
 from sods_packages.imported.nix_starlark import nix_starlark
 from sods_packages.imported.nix_starlette import nix_starlette
 from sods_packages.imported.nix_statistics import nix_statistics
@@ -8031,6 +8052,7 @@ from sods_packages.imported.nix_yelp_xsl import nix_yelp_xsl
 from sods_packages.imported.nix_yodl import nix_yodl
 from sods_packages.imported.nix_yojson import nix_yojson
 from sods_packages.imported.nix_youseedee import nix_youseedee
+from sods_packages.imported.nix_yq import nix_yq
 from sods_packages.imported.nix_yuge import nix_yuge
 from sods_packages.imported.nix_yuicompressor import nix_yuicompressor
 from sods_packages.imported.nix_z3 import nix_z3
@@ -13228,7 +13250,26 @@ PACKAGES: Map[str, Package] = Map([
   ('deheader', nix_deheader),
   ('dehinter', nix_dehinter),
   ('dehydrated', nix_dehydrated),
+  ('deja', nix_deja),
+  ('deja-dup', nix_deja_dup),
   ('dejagnu', nix_dejagnu),
+  ('dejsonlz4', nix_dejsonlz4),
+  ('delayarchitect', nix_delayarchitect),
+  ('delfin', nix_delfin),
+  ('delineate', nix_delineate),
+  ('dell-bios-fan-control', nix_dell_bios_fan_control),
+  ('dell-command-configure', nix_dell_command_configure),
+  ('delly', nix_delly),
+  ('delsum', nix_delsum),
+  ('delta', nix_delta),
+  ('deltachat-desktop', nix_deltachat_desktop),
+  ('deltachat-repl', nix_deltachat_repl),
+  ('deltachat-rpc-server', nix_deltachat_rpc_server),
+  ('deltachat-tauri', nix_deltachat_tauri),
+  ('deluge-gtk', nix_deluge_gtk),
+  ('deluged', nix_deluged),
+  ('delve', nix_delve),
+  ('demoit', nix_demoit),
   ('dense-linear-algebra', nix_dense_linear_algebra),
   ('deprecated', nix_deprecated),
   ('desktop-file-utils', nix_desktop_file_utils),
@@ -15319,6 +15360,7 @@ PACKAGES: Map[str, Package] = Map([
   ('regex-tdfa', nix_regex_tdfa),
   ('remarshal', nix_remarshal),
   ('rename', nix_rename),
+  ('rencode', nix_rencode),
   ('reportlab', nix_reportlab),
   ('requests', nix_requests),
   ('requests-file', nix_requests_file),
@@ -15607,6 +15649,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sssd', nix_sssd),
   ('stack-data', nix_stack_data),
   ('stanc', nix_stanc),
+  ('standard-pkg-resources', nix_standard_pkg_resources),
   ('starlark', nix_starlark),
   ('starlette', nix_starlette),
   ('statistics', nix_statistics),
@@ -16096,6 +16139,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yodl', nix_yodl),
   ('yojson', nix_yojson),
   ('youseedee', nix_youseedee),
+  ('yq', nix_yq),
   ('yuge', nix_yuge),
   ('yuicompressor', nix_yuicompressor),
   ('z3', nix_z3),
