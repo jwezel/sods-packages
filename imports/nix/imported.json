@@ -7093,6 +7093,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_anki"
   },
+  "anki-bin": {
+    "attr": "anki-bin",
+    "module": "nix_anki_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_anki_bin"
+  },
   "anki-sync-server": {
     "attr": "anki-sync-server",
     "module": "nix_anki_sync_server",

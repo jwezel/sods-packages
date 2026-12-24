@@ -1179,6 +1179,7 @@ from sods_packages.imported.nix_ankacoder_condensed import nix_ankacoder_condens
 from sods_packages.imported.nix_ankama_launcher import nix_ankama_launcher
 from sods_packages.imported.nix_anker_powerconf_c200_linux_tools import nix_anker_powerconf_c200_linux_tools
 from sods_packages.imported.nix_anki import nix_anki
+from sods_packages.imported.nix_anki_bin import nix_anki_bin
 from sods_packages.imported.nix_anki_sync_server import nix_anki_sync_server
 from sods_packages.imported.nix_anko import nix_anko
 from sods_packages.imported.nix_annapurna_sil import nix_annapurna_sil
@@ -6892,6 +6893,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ankama-launcher', nix_ankama_launcher),
   ('anker-powerconf-c200-linux-tools', nix_anker_powerconf_c200_linux_tools),
   ('anki', nix_anki),
+  ('anki-bin', nix_anki_bin),
   ('anki-sync-server', nix_anki_sync_server),
   ('anko', nix_anko),
   ('annapurna-sil', nix_annapurna_sil),
