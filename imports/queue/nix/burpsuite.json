@@ -1,0 +1,59 @@
+{
+  "attr": "burpsuite",
+  "error": "burpsuite: missing source metadata",
+  "metadata": {
+    "attr": "burpsuite",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/h1fsrgqi7lddkm88scn8g8r9zax06ips-burpsuite-2026.10.1.drv": {
+        "attr": "burpsuite",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Integrated platform for performing security testing of web applications",
+        "doCheck": false,
+        "drvPath": "/nix/store/h1fsrgqi7lddkm88scn8g8r9zax06ips-burpsuite-2026.10.1.drv",
+        "homepage": "https://portswigger.net/burp/",
+        "license": "",
+        "name": "burpsuite-2026.10.1",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux",
+          "aarch64-linux",
+          "powerpc64le-linux",
+          "riscv64-linux",
+          "aarch64-darwin"
+        ],
+        "pname": "burpsuite",
+        "source": null,
+        "version": "2026.10.1"
+      }
+    },
+    "description": "Integrated platform for performing security testing of web applications",
+    "doCheck": false,
+    "drvPath": "/nix/store/h1fsrgqi7lddkm88scn8g8r9zax06ips-burpsuite-2026.10.1.drv",
+    "homepage": "https://portswigger.net/burp/",
+    "license": "",
+    "name": "burpsuite-2026.10.1",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux",
+      "aarch64-linux",
+      "powerpc64le-linux",
+      "riscv64-linux",
+      "aarch64-darwin"
+    ],
+    "pname": "burpsuite",
+    "source": null,
+    "version": "2026.10.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

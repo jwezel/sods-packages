@@ -2595,6 +2595,7 @@ from sods_packages.imported.nix_botan import nix_botan
 from sods_packages.imported.nix_boto3 import nix_boto3
 from sods_packages.imported.nix_botocore import nix_botocore
 from sods_packages.imported.nix_bottle import nix_bottle
+from sods_packages.imported.nix_bottles import nix_bottles
 from sods_packages.imported.nix_bottles_unwrapped import nix_bottles_unwrapped
 from sods_packages.imported.nix_bottom import nix_bottom
 from sods_packages.imported.nix_bottom_rs import nix_bottom_rs
@@ -2634,6 +2635,7 @@ from sods_packages.imported.nix_bqn386 import nix_bqn386
 from sods_packages.imported.nix_braa import nix_braa
 from sods_packages.imported.nix_braincurses import nix_braincurses
 from sods_packages.imported.nix_brainflow import nix_brainflow
+from sods_packages.imported.nix_brakeman import nix_brakeman
 from sods_packages.imported.nix_brasero import nix_brasero
 from sods_packages.imported.nix_brave import nix_brave
 from sods_packages.imported.nix_brave_origin import nix_brave_origin
@@ -2713,6 +2715,7 @@ from sods_packages.imported.nix_bsd_games import nix_bsd_games
 from sods_packages.imported.nix_bsdbuild import nix_bsdbuild
 from sods_packages.imported.nix_bsdiff import nix_bsdiff
 from sods_packages.imported.nix_bsequencer import nix_bsequencer
+from sods_packages.imported.nix_bsh import nix_bsh
 from sods_packages.imported.nix_bshapr import nix_bshapr
 from sods_packages.imported.nix_bsky_cli import nix_bsky_cli
 from sods_packages.imported.nix_bslizr import nix_bslizr
@@ -2748,6 +2751,7 @@ from sods_packages.imported.nix_btrsync import nix_btrsync
 from sods_packages.imported.nix_bttf import nix_bttf
 from sods_packages.imported.nix_bubblemail import nix_bubblemail
 from sods_packages.imported.nix_bubblewrap import nix_bubblewrap
+from sods_packages.imported.nix_buck2 import nix_buck2
 from sods_packages.imported.nix_buckets import nix_buckets
 from sods_packages.imported.nix_buckle import nix_buckle
 from sods_packages.imported.nix_bucklespring import nix_bucklespring
@@ -2759,6 +2763,7 @@ from sods_packages.imported.nix_budgie_control_center import nix_budgie_control_
 from sods_packages.imported.nix_budgie_desktop import nix_budgie_desktop
 from sods_packages.imported.nix_budgie_desktop_services import nix_budgie_desktop_services
 from sods_packages.imported.nix_budgie_desktop_view import nix_budgie_desktop_view
+from sods_packages.imported.nix_budgie_desktop_with_plugins import nix_budgie_desktop_with_plugins
 from sods_packages.imported.nix_budgie_media_player_applet import nix_budgie_media_player_applet
 from sods_packages.imported.nix_budgie_session import nix_budgie_session
 from sods_packages.imported.nix_budgie_systemmonitor_applet import nix_budgie_systemmonitor_applet
@@ -2792,6 +2797,7 @@ from sods_packages.imported.nix_bukubrow_host import nix_bukubrow_host
 from sods_packages.imported.nix_bulk_extractor import nix_bulk_extractor
 from sods_packages.imported.nix_bulky import nix_bulky
 from sods_packages.imported.nix_bullet import nix_bullet
+from sods_packages.imported.nix_bulletml import nix_bulletml
 from sods_packages.imported.nix_bulletty import nix_bulletty
 from sods_packages.imported.nix_bulloak import nix_bulloak
 from sods_packages.imported.nix_bullshit import nix_bullshit
@@ -2807,6 +2813,7 @@ from sods_packages.imported.nix_bun import nix_bun
 from sods_packages.imported.nix_bunbun import nix_bunbun
 from sods_packages.imported.nix_bundix import nix_bundix
 from sods_packages.imported.nix_bundler import nix_bundler
+from sods_packages.imported.nix_bundler_audit import nix_bundler_audit
 from sods_packages.imported.nix_bundletool import nix_bundletool
 from sods_packages.imported.nix_bundlewrap import nix_bundlewrap
 from sods_packages.imported.nix_bunny import nix_bunny
@@ -2889,6 +2896,7 @@ from sods_packages.imported.nix_cadaver import nix_cadaver
 from sods_packages.imported.nix_cadcraft import nix_cadcraft
 from sods_packages.imported.nix_caddy import nix_caddy
 from sods_packages.imported.nix_cadical import nix_cadical
+from sods_packages.imported.nix_cadre import nix_cadre
 from sods_packages.imported.nix_cadvisor import nix_cadvisor
 from sods_packages.imported.nix_cadzinho import nix_cadzinho
 from sods_packages.imported.nix_caelestia_cli import nix_caelestia_cli
@@ -3170,6 +3178,7 @@ from sods_packages.imported.nix_castty import nix_castty
 from sods_packages.imported.nix_castxml import nix_castxml
 from sods_packages.imported.nix_casync import nix_casync
 from sods_packages.imported.nix_cat9 import nix_cat9
+from sods_packages.imported.nix_cat9_wrapped import nix_cat9_wrapped
 from sods_packages.imported.nix_cataclysm_dda import nix_cataclysm_dda
 from sods_packages.imported.nix_cataclysm_dda_git import nix_cataclysm_dda_git
 from sods_packages.imported.nix_catalyst import nix_catalyst
@@ -3189,6 +3198,7 @@ from sods_packages.imported.nix_catimg import nix_catimg
 from sods_packages.imported.nix_catnest import nix_catnest
 from sods_packages.imported.nix_catnip import nix_catnip
 from sods_packages.imported.nix_cato_client import nix_cato_client
+from sods_packages.imported.nix_catppuccin import nix_catppuccin
 from sods_packages.imported.nix_catppuccin_catwalk import nix_catppuccin_catwalk
 from sods_packages.imported.nix_catppuccin_cursors import nix_catppuccin_cursors
 from sods_packages.imported.nix_catppuccin_discord import nix_catppuccin_discord
@@ -3230,6 +3240,7 @@ from sods_packages.imported.nix_cbmem import nix_cbmem
 from sods_packages.imported.nix_cbmp import nix_cbmp
 from sods_packages.imported.nix_cbom import nix_cbom
 from sods_packages.imported.nix_cbonsai import nix_cbonsai
+from sods_packages.imported.nix_cbor_diag import nix_cbor_diag
 from sods_packages.imported.nix_cbor2 import nix_cbor2
 from sods_packages.imported.nix_cborg import nix_cborg
 from sods_packages.imported.nix_cbqn import nix_cbqn
@@ -9355,6 +9366,7 @@ PACKAGES: Map[str, Package] = Map([
   ('boto3', nix_boto3),
   ('botocore', nix_botocore),
   ('bottle', nix_bottle),
+  ('bottles', nix_bottles),
   ('bottles-unwrapped', nix_bottles_unwrapped),
   ('bottom', nix_bottom),
   ('bottom-rs', nix_bottom_rs),
@@ -9394,6 +9406,7 @@ PACKAGES: Map[str, Package] = Map([
   ('braa', nix_braa),
   ('braincurses', nix_braincurses),
   ('brainflow', nix_brainflow),
+  ('brakeman', nix_brakeman),
   ('brasero', nix_brasero),
   ('brave', nix_brave),
   ('brave-origin', nix_brave_origin),
@@ -9473,6 +9486,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bsdbuild', nix_bsdbuild),
   ('bsdiff', nix_bsdiff),
   ('bsequencer', nix_bsequencer),
+  ('bsh', nix_bsh),
   ('bshapr', nix_bshapr),
   ('bsky-cli', nix_bsky_cli),
   ('bslizr', nix_bslizr),
@@ -9508,6 +9522,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bttf', nix_bttf),
   ('bubblemail', nix_bubblemail),
   ('bubblewrap', nix_bubblewrap),
+  ('buck2', nix_buck2),
   ('buckets', nix_buckets),
   ('buckle', nix_buckle),
   ('bucklespring', nix_bucklespring),
@@ -9519,6 +9534,7 @@ PACKAGES: Map[str, Package] = Map([
   ('budgie-desktop', nix_budgie_desktop),
   ('budgie-desktop-services', nix_budgie_desktop_services),
   ('budgie-desktop-view', nix_budgie_desktop_view),
+  ('budgie-desktop-with-plugins', nix_budgie_desktop_with_plugins),
   ('budgie-media-player-applet', nix_budgie_media_player_applet),
   ('budgie-session', nix_budgie_session),
   ('budgie-systemmonitor-applet', nix_budgie_systemmonitor_applet),
@@ -9552,6 +9568,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bulk_extractor', nix_bulk_extractor),
   ('bulky', nix_bulky),
   ('bullet', nix_bullet),
+  ('bulletml', nix_bulletml),
   ('bulletty', nix_bulletty),
   ('bulloak', nix_bulloak),
   ('bullshit', nix_bullshit),
@@ -9567,6 +9584,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bunbun', nix_bunbun),
   ('bundix', nix_bundix),
   ('bundler', nix_bundler),
+  ('bundler-audit', nix_bundler_audit),
   ('bundletool', nix_bundletool),
   ('bundlewrap', nix_bundlewrap),
   ('bunny', nix_bunny),
@@ -9649,6 +9667,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cadcraft', nix_cadcraft),
   ('caddy', nix_caddy),
   ('cadical', nix_cadical),
+  ('cadre', nix_cadre),
   ('cadvisor', nix_cadvisor),
   ('cadzinho', nix_cadzinho),
   ('caelestia-cli', nix_caelestia_cli),
@@ -9930,6 +9949,7 @@ PACKAGES: Map[str, Package] = Map([
   ('castxml', nix_castxml),
   ('casync', nix_casync),
   ('cat9', nix_cat9),
+  ('cat9-wrapped', nix_cat9_wrapped),
   ('cataclysm-dda', nix_cataclysm_dda),
   ('cataclysm-dda-git', nix_cataclysm_dda_git),
   ('catalyst', nix_catalyst),
@@ -9949,6 +9969,7 @@ PACKAGES: Map[str, Package] = Map([
   ('catnest', nix_catnest),
   ('catnip', nix_catnip),
   ('cato-client', nix_cato_client),
+  ('catppuccin', nix_catppuccin),
   ('catppuccin-catwalk', nix_catppuccin_catwalk),
   ('catppuccin-cursors', nix_catppuccin_cursors),
   ('catppuccin-discord', nix_catppuccin_discord),
@@ -9990,6 +10011,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cbmp', nix_cbmp),
   ('cbom', nix_cbom),
   ('cbonsai', nix_cbonsai),
+  ('cbor-diag', nix_cbor_diag),
   ('cbor2', nix_cbor2),
   ('cborg', nix_cborg),
   ('cbqn', nix_cbqn),

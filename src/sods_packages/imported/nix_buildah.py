@@ -4,14 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_libselinux import nix_libselinux
-from sods_packages.imported.nix_libseccomp import nix_libseccomp
-from sods_packages.imported.nix_libapparmor import nix_libapparmor
-from sods_packages.imported.nix_go import nix_go
-from sods_packages.imported.nix_go_md2man import nix_go_md2man
-from sods_packages.imported.nix_gpgme import nix_gpgme
-from sods_packages.imported.nix_btrfs_progs import nix_btrfs_progs
-from sods_packages.imported.nix_lvm2 import nix_lvm2
 
 nix_buildah = package(
   name='buildah',
@@ -26,16 +18,6 @@ nix_buildah = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man'),
-  inputs=(
-    nix_libselinux,
-    nix_libseccomp,
-    nix_libapparmor,
-    nix_go,
-    nix_go_md2man,
-    nix_gpgme,
-    nix_btrfs_progs,
-    nix_lvm2,
-  ),
   impure_host_toolchain=True,
   synopsis='Tool which facilitates building OCI images',
   home_page='https://buildah.io/',

@@ -4,22 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_monad_par_extras import nix_monad_par_extras
-from sods_packages.imported.nix_lens import nix_lens
-from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
-from sods_packages.imported.nix_hopenssl import nix_hopenssl
-from sods_packages.imported.nix_tasty_golden import nix_tasty_golden
-from sods_packages.imported.nix_hpack import nix_hpack
-from sods_packages.imported.nix_hackage_db import nix_hackage_db
-from sods_packages.imported.nix_yaml import nix_yaml
-from sods_packages.imported.nix_distribution_nixpkgs import nix_distribution_nixpkgs
-from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
-from sods_packages.imported.nix_monad_par import nix_monad_par
-from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
-from sods_packages.imported.nix_language_nix import nix_language_nix
-from sods_packages.imported.nix_split import nix_split
-from sods_packages.imported.nix_aeson import nix_aeson
-from sods_packages.imported.nix_tasty import nix_tasty
 
 nix_cabal2nix = package(
   name='cabal2nix',
@@ -30,24 +14,7 @@ nix_cabal2nix = package(
     url='https://hackage.haskell.org/package/cabal2nix-2.21.3.tar.gz',
   ),
   build_system=gnu_build_system,
-  inputs=(
-    nix_monad_par_extras,
-    nix_lens,
-    nix_ansi_terminal,
-    nix_hopenssl,
-    nix_tasty_golden,
-    nix_hpack,
-    nix_hackage_db,
-    nix_yaml,
-    nix_distribution_nixpkgs,
-    nix_optparse_applicative,
-    nix_monad_par,
-    nix_prettyprinter,
-    nix_language_nix,
-    nix_split,
-    nix_aeson,
-    nix_tasty,
-  ),
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Convert Cabal files into Nix build instructions',
   home_page='https://hackage.haskell.org/package/cabal2nix',
