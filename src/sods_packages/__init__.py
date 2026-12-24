@@ -108,9 +108,11 @@ from sods_packages.imported.nix_Avalonia_Native import nix_Avalonia_Native
 from sods_packages.imported.nix_Avalonia_Remote_Protocol import nix_Avalonia_Remote_Protocol
 from sods_packages.imported.nix_Avalonia_Skia import nix_Avalonia_Skia
 from sods_packages.imported.nix_Avalonia_Themes_Fluent import nix_Avalonia_Themes_Fluent
+from sods_packages.imported.nix_Avalonia_Themes_Simple import nix_Avalonia_Themes_Simple
 from sods_packages.imported.nix_Avalonia_Wayland import nix_Avalonia_Wayland
 from sods_packages.imported.nix_Avalonia_Win32 import nix_Avalonia_Win32
 from sods_packages.imported.nix_Avalonia_X11 import nix_Avalonia_X11
+from sods_packages.imported.nix_AvaloniaUI_DiagnosticsSupport import nix_AvaloniaUI_DiagnosticsSupport
 from sods_packages.imported.nix_Azure_Bicep_Internal_RoslynAnalyzers import nix_Azure_Bicep_Internal_RoslynAnalyzers
 from sods_packages.imported.nix_Azure_Bicep_Types import nix_Azure_Bicep_Types
 from sods_packages.imported.nix_Azure_Bicep_Types_Az import nix_Azure_Bicep_Types_Az
@@ -268,6 +270,8 @@ from sods_packages.imported.nix_Disarm import nix_Disarm
 from sods_packages.imported.nix_Dist_Build import nix_Dist_Build
 from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
 from sods_packages.imported.nix_Docnet_Core import nix_Docnet_Core
+from sods_packages.imported.nix_Downloader import nix_Downloader
+from sods_packages.imported.nix_DryIoc_dll import nix_DryIoc_dll
 from sods_packages.imported.nix_EFCore_NamingConventions import nix_EFCore_NamingConventions
 from sods_packages.imported.nix_EV import nix_EV
 from sods_packages.imported.nix_Encode_EUCJPASCII import nix_Encode_EUCJPASCII
@@ -291,6 +295,7 @@ from sods_packages.imported.nix_ExtUtils_InstallPaths import nix_ExtUtils_Instal
 from sods_packages.imported.nix_ExtUtils_LibBuilder import nix_ExtUtils_LibBuilder
 from sods_packages.imported.nix_ExtUtils_PkgConfig import nix_ExtUtils_PkgConfig
 from sods_packages.imported.nix_FFI_CheckLib import nix_FFI_CheckLib
+from sods_packages.imported.nix_FFMpegCore import nix_FFMpegCore
 from sods_packages.imported.nix_FSharp_Collections_ParallelSeq import nix_FSharp_Collections_ParallelSeq
 from sods_packages.imported.nix_FSharp_Core import nix_FSharp_Core
 from sods_packages.imported.nix_Fido2 import nix_Fido2
@@ -452,6 +457,7 @@ from sods_packages.imported.nix_Image_ExifTool import nix_Image_ExifTool
 from sods_packages.imported.nix_Image_Magick import nix_Image_Magick
 from sods_packages.imported.nix_Importer import nix_Importer
 from sods_packages.imported.nix_IndexRange import nix_IndexRange
+from sods_packages.imported.nix_Instances import nix_Instances
 from sods_packages.imported.nix_IsExternalInit import nix_IsExternalInit
 from sods_packages.imported.nix_JSON import nix_JSON
 from sods_packages.imported.nix_JSON_Validator import nix_JSON_Validator
@@ -600,6 +606,7 @@ from sods_packages.imported.nix_Microsoft_Extensions_ObjectPool import nix_Micro
 from sods_packages.imported.nix_Microsoft_Extensions_Options import nix_Microsoft_Extensions_Options
 from sods_packages.imported.nix_Microsoft_Extensions_Options_ConfigurationExtensions import nix_Microsoft_Extensions_Options_ConfigurationExtensions
 from sods_packages.imported.nix_Microsoft_Extensions_Primitives import nix_Microsoft_Extensions_Primitives
+from sods_packages.imported.nix_Microsoft_IO_RecyclableMemoryStream import nix_Microsoft_IO_RecyclableMemoryStream
 from sods_packages.imported.nix_Microsoft_Identity_Abstractions import nix_Microsoft_Identity_Abstractions
 from sods_packages.imported.nix_Microsoft_Identity_Client import nix_Microsoft_Identity_Client
 from sods_packages.imported.nix_Microsoft_Identity_Client_Broker import nix_Microsoft_Identity_Client_Broker
@@ -794,6 +801,12 @@ from sods_packages.imported.nix_Polly_Extensions_Http import nix_Polly_Extension
 from sods_packages.imported.nix_PolySharp import nix_PolySharp
 from sods_packages.imported.nix_PowerArgs import nix_PowerArgs
 from sods_packages.imported.nix_PowerKit import nix_PowerKit
+from sods_packages.imported.nix_Prism_Avalonia import nix_Prism_Avalonia
+from sods_packages.imported.nix_Prism_Container_Abstractions import nix_Prism_Container_Abstractions
+from sods_packages.imported.nix_Prism_Container_DryIoc import nix_Prism_Container_DryIoc
+from sods_packages.imported.nix_Prism_Core import nix_Prism_Core
+from sods_packages.imported.nix_Prism_DryIoc_Avalonia import nix_Prism_DryIoc_Avalonia
+from sods_packages.imported.nix_Prism_Events import nix_Prism_Events
 from sods_packages.imported.nix_QRCoder import nix_QRCoder
 from sods_packages.imported.nix_Quartz import nix_Quartz
 from sods_packages.imported.nix_Quartz_Extensions_DependencyInjection import nix_Quartz_Extensions_DependencyInjection
@@ -1141,6 +1154,7 @@ from sods_packages.imported.nix_XML_SAX_Base import nix_XML_SAX_Base
 from sods_packages.imported.nix_XML_Writer import nix_XML_Writer
 from sods_packages.imported.nix_XS_Parse_Keyword import nix_XS_Parse_Keyword
 from sods_packages.imported.nix_XS_Parse_Sublike import nix_XS_Parse_Sublike
+from sods_packages.imported.nix_Xaml_Behaviors import nix_Xaml_Behaviors
 from sods_packages.imported.nix_YAML_LibYAML import nix_YAML_LibYAML
 from sods_packages.imported.nix_YAML_Tiny import nix_YAML_Tiny
 from sods_packages.imported.nix_YoutubeExplode import nix_YoutubeExplode
@@ -5791,8 +5805,24 @@ from sods_packages.imported.nix_dotnet_aspnetcore_runtime_wrapped import nix_dot
 from sods_packages.imported.nix_dotnet_runtime_wrapped import nix_dotnet_runtime_wrapped
 from sods_packages.imported.nix_dotnet_sdk import nix_dotnet_sdk
 from sods_packages.imported.nix_dotnet_sdk_wrapped import nix_dotnet_sdk_wrapped
+from sods_packages.imported.nix_dotool import nix_dotool
+from sods_packages.imported.nix_dotslash import nix_dotslash
+from sods_packages.imported.nix_dotter import nix_dotter
 from sods_packages.imported.nix_double_conversion import nix_double_conversion
+from sods_packages.imported.nix_double_entry_generator import nix_double_entry_generator
+from sods_packages.imported.nix_doublecmd import nix_doublecmd
+from sods_packages.imported.nix_doujinshi_dl import nix_doujinshi_dl
+from sods_packages.imported.nix_doulos_sil import nix_doulos_sil
+from sods_packages.imported.nix_dovecot import nix_dovecot
+from sods_packages.imported.nix_dovecot_fts_flatcurve import nix_dovecot_fts_flatcurve
+from sods_packages.imported.nix_dovecot_pigeonhole import nix_dovecot_pigeonhole
+from sods_packages.imported.nix_dovecot_exporter import nix_dovecot_exporter
+from sods_packages.imported.nix_dovi_tool import nix_dovi_tool
+from sods_packages.imported.nix_downkyicore import nix_downkyicore
+from sods_packages.imported.nix_doxx import nix_doxx
 from sods_packages.imported.nix_doxygen import nix_doxygen
+from sods_packages.imported.nix_doxygen_awesome_css import nix_doxygen_awesome_css
+from sods_packages.imported.nix_dpdk import nix_dpdk
 from sods_packages.imported.nix_dpkg import nix_dpkg
 from sods_packages.imported.nix_dpkt import nix_dpkt
 from sods_packages.imported.nix_draco import nix_draco
@@ -6378,10 +6408,12 @@ from sods_packages.imported.nix_inih import nix_inih
 from sods_packages.imported.nix_iniparser import nix_iniparser
 from sods_packages.imported.nix_inkscape import nix_inkscape
 from sods_packages.imported.nix_inline_snapshot import nix_inline_snapshot
+from sods_packages.imported.nix_inotify_tools import nix_inotify_tools
 from sods_packages.imported.nix_inspection_testing import nix_inspection_testing
 from sods_packages.imported.nix_int_repr import nix_int_repr
 from sods_packages.imported.nix_integer_conversion import nix_integer_conversion
 from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_intel_ipsec_mb import nix_intel_ipsec_mb
 from sods_packages.imported.nix_interpolate import nix_interpolate
 from sods_packages.imported.nix_intltool import nix_intltool
 from sods_packages.imported.nix_invariant import nix_invariant
@@ -6687,6 +6719,7 @@ from sods_packages.imported.nix_libexecinfo import nix_libexecinfo
 from sods_packages.imported.nix_libexif import nix_libexif
 from sods_packages.imported.nix_libexsid import nix_libexsid
 from sods_packages.imported.nix_libextractor import nix_libextractor
+from sods_packages.imported.nix_libexttextcat import nix_libexttextcat
 from sods_packages.imported.nix_libfabric import nix_libfabric
 from sods_packages.imported.nix_libfaketime import nix_libfaketime
 from sods_packages.imported.nix_libffcall import nix_libffcall
@@ -8988,9 +9021,11 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia.Remote.Protocol', nix_Avalonia_Remote_Protocol),
   ('Avalonia.Skia', nix_Avalonia_Skia),
   ('Avalonia.Themes.Fluent', nix_Avalonia_Themes_Fluent),
+  ('Avalonia.Themes.Simple', nix_Avalonia_Themes_Simple),
   ('Avalonia.Wayland', nix_Avalonia_Wayland),
   ('Avalonia.Win32', nix_Avalonia_Win32),
   ('Avalonia.X11', nix_Avalonia_X11),
+  ('AvaloniaUI.DiagnosticsSupport', nix_AvaloniaUI_DiagnosticsSupport),
   ('Azure.Bicep.Internal.RoslynAnalyzers', nix_Azure_Bicep_Internal_RoslynAnalyzers),
   ('Azure.Bicep.Types', nix_Azure_Bicep_Types),
   ('Azure.Bicep.Types.Az', nix_Azure_Bicep_Types_Az),
@@ -9148,6 +9183,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Dist-Build', nix_Dist_Build),
   ('Dist-CheckConflicts', nix_Dist_CheckConflicts),
   ('Docnet.Core', nix_Docnet_Core),
+  ('Downloader', nix_Downloader),
+  ('DryIoc.dll', nix_DryIoc_dll),
   ('EFCore.NamingConventions', nix_EFCore_NamingConventions),
   ('EV', nix_EV),
   ('Encode-EUCJPASCII', nix_Encode_EUCJPASCII),
@@ -9171,6 +9208,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ExtUtils-LibBuilder', nix_ExtUtils_LibBuilder),
   ('ExtUtils-PkgConfig', nix_ExtUtils_PkgConfig),
   ('FFI-CheckLib', nix_FFI_CheckLib),
+  ('FFMpegCore', nix_FFMpegCore),
   ('FSharp.Collections.ParallelSeq', nix_FSharp_Collections_ParallelSeq),
   ('FSharp.Core', nix_FSharp_Core),
   ('Fido2', nix_Fido2),
@@ -9332,6 +9370,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Image-Magick', nix_Image_Magick),
   ('Importer', nix_Importer),
   ('IndexRange', nix_IndexRange),
+  ('Instances', nix_Instances),
   ('IsExternalInit', nix_IsExternalInit),
   ('JSON', nix_JSON),
   ('JSON-Validator', nix_JSON_Validator),
@@ -9480,6 +9519,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Extensions.Options', nix_Microsoft_Extensions_Options),
   ('Microsoft.Extensions.Options.ConfigurationExtensions', nix_Microsoft_Extensions_Options_ConfigurationExtensions),
   ('Microsoft.Extensions.Primitives', nix_Microsoft_Extensions_Primitives),
+  ('Microsoft.IO.RecyclableMemoryStream', nix_Microsoft_IO_RecyclableMemoryStream),
   ('Microsoft.Identity.Abstractions', nix_Microsoft_Identity_Abstractions),
   ('Microsoft.Identity.Client', nix_Microsoft_Identity_Client),
   ('Microsoft.Identity.Client.Broker', nix_Microsoft_Identity_Client_Broker),
@@ -9674,6 +9714,12 @@ PACKAGES: Map[str, Package] = Map([
   ('PolySharp', nix_PolySharp),
   ('PowerArgs', nix_PowerArgs),
   ('PowerKit', nix_PowerKit),
+  ('Prism.Avalonia', nix_Prism_Avalonia),
+  ('Prism.Container.Abstractions', nix_Prism_Container_Abstractions),
+  ('Prism.Container.DryIoc', nix_Prism_Container_DryIoc),
+  ('Prism.Core', nix_Prism_Core),
+  ('Prism.DryIoc.Avalonia', nix_Prism_DryIoc_Avalonia),
+  ('Prism.Events', nix_Prism_Events),
   ('QRCoder', nix_QRCoder),
   ('Quartz', nix_Quartz),
   ('Quartz.Extensions.DependencyInjection', nix_Quartz_Extensions_DependencyInjection),
@@ -10021,6 +10067,7 @@ PACKAGES: Map[str, Package] = Map([
   ('XML-Writer', nix_XML_Writer),
   ('XS-Parse-Keyword', nix_XS_Parse_Keyword),
   ('XS-Parse-Sublike', nix_XS_Parse_Sublike),
+  ('Xaml.Behaviors', nix_Xaml_Behaviors),
   ('YAML-LibYAML', nix_YAML_LibYAML),
   ('YAML-Tiny', nix_YAML_Tiny),
   ('YoutubeExplode', nix_YoutubeExplode),
@@ -14671,8 +14718,24 @@ PACKAGES: Map[str, Package] = Map([
   ('dotnet-runtime-wrapped', nix_dotnet_runtime_wrapped),
   ('dotnet-sdk', nix_dotnet_sdk),
   ('dotnet-sdk-wrapped', nix_dotnet_sdk_wrapped),
+  ('dotool', nix_dotool),
+  ('dotslash', nix_dotslash),
+  ('dotter', nix_dotter),
   ('double-conversion', nix_double_conversion),
+  ('double-entry-generator', nix_double_entry_generator),
+  ('doublecmd', nix_doublecmd),
+  ('doujinshi-dl', nix_doujinshi_dl),
+  ('doulos-sil', nix_doulos_sil),
+  ('dovecot', nix_dovecot),
+  ('dovecot-fts-flatcurve', nix_dovecot_fts_flatcurve),
+  ('dovecot-pigeonhole', nix_dovecot_pigeonhole),
+  ('dovecot_exporter', nix_dovecot_exporter),
+  ('dovi-tool', nix_dovi_tool),
+  ('downkyicore', nix_downkyicore),
+  ('doxx', nix_doxx),
   ('doxygen', nix_doxygen),
+  ('doxygen-awesome-css', nix_doxygen_awesome_css),
+  ('dpdk', nix_dpdk),
   ('dpkg', nix_dpkg),
   ('dpkt', nix_dpkt),
   ('draco', nix_draco),
@@ -15258,10 +15321,12 @@ PACKAGES: Map[str, Package] = Map([
   ('iniparser', nix_iniparser),
   ('inkscape', nix_inkscape),
   ('inline-snapshot', nix_inline_snapshot),
+  ('inotify-tools', nix_inotify_tools),
   ('inspection-testing', nix_inspection_testing),
   ('int_repr', nix_int_repr),
   ('integer-conversion', nix_integer_conversion),
   ('integer-logarithms', nix_integer_logarithms),
+  ('intel-ipsec-mb', nix_intel_ipsec_mb),
   ('interpolate', nix_interpolate),
   ('intltool', nix_intltool),
   ('invariant', nix_invariant),
@@ -15567,6 +15632,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libexif', nix_libexif),
   ('libexsid', nix_libexsid),
   ('libextractor', nix_libextractor),
+  ('libexttextcat', nix_libexttextcat),
   ('libfabric', nix_libfabric),
   ('libfaketime', nix_libfaketime),
   ('libffcall', nix_libffcall),
