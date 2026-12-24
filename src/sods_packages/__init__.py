@@ -122,6 +122,7 @@ from sods_packages.imported.nix_Business_ISBN import nix_Business_ISBN
 from sods_packages.imported.nix_Business_ISBN_Data import nix_Business_ISBN_Data
 from sods_packages.imported.nix_Business_ISMN import nix_Business_ISMN
 from sods_packages.imported.nix_Business_ISSN import nix_Business_ISSN
+from sods_packages.imported.nix_CEmu import nix_CEmu
 from sods_packages.imported.nix_CPAN_Meta_Check import nix_CPAN_Meta_Check
 from sods_packages.imported.nix_CUnit import nix_CUnit
 from sods_packages.imported.nix_Cabal import nix_Cabal
@@ -192,6 +193,7 @@ from sods_packages.imported.nix_File_Which import nix_File_Which
 from sods_packages.imported.nix_File_chdir import nix_File_chdir
 from sods_packages.imported.nix_FluentAssertions import nix_FluentAssertions
 from sods_packages.imported.nix_Fmod5Sharp import nix_Fmod5Sharp
+from sods_packages.imported.nix_FosterFramework import nix_FosterFramework
 from sods_packages.imported.nix_FsToolkit_ErrorHandling import nix_FsToolkit_ErrorHandling
 from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
 from sods_packages.imported.nix_Glob import nix_Glob
@@ -463,12 +465,16 @@ from sods_packages.imported.nix_Serilog_Sinks_Console import nix_Serilog_Sinks_C
 from sods_packages.imported.nix_Serilog_Sinks_Debug import nix_Serilog_Sinks_Debug
 from sods_packages.imported.nix_Serilog_Sinks_File import nix_Serilog_Sinks_File
 from sods_packages.imported.nix_SharpCompress import nix_SharpCompress
+from sods_packages.imported.nix_SharpGLTF_Core import nix_SharpGLTF_Core
+from sods_packages.imported.nix_SharpGLTF_Runtime import nix_SharpGLTF_Runtime
 from sods_packages.imported.nix_SkiaSharp import nix_SkiaSharp
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_Linux import nix_SkiaSharp_NativeAssets_Linux
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_Linux_NoDependencies import nix_SkiaSharp_NativeAssets_Linux_NoDependencies
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_WebAssembly import nix_SkiaSharp_NativeAssets_WebAssembly
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_Win32 import nix_SkiaSharp_NativeAssets_Win32
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_macOS import nix_SkiaSharp_NativeAssets_macOS
+from sods_packages.imported.nix_Sledge_Formats import nix_Sledge_Formats
+from sods_packages.imported.nix_Sledge_Formats_Map import nix_Sledge_Formats_Map
 from sods_packages.imported.nix_SocketIO_Core import nix_SocketIO_Core
 from sods_packages.imported.nix_SocketIO_Serializer_Core import nix_SocketIO_Serializer_Core
 from sods_packages.imported.nix_SocketIO_Serializer_SystemTextJson import nix_SocketIO_Serializer_SystemTextJson
@@ -3060,8 +3066,27 @@ from sods_packages.imported.nix_cdrdao import nix_cdrdao
 from sods_packages.imported.nix_cdrkit import nix_cdrkit
 from sods_packages.imported.nix_cdrtools import nix_cdrtools
 from sods_packages.imported.nix_cdvd import nix_cdvd
+from sods_packages.imported.nix_cdxgen import nix_cdxgen
+from sods_packages.imported.nix_cdxj_indexer import nix_cdxj_indexer
+from sods_packages.imported.nix_cecdaemon import nix_cecdaemon
+from sods_packages.imported.nix_cedar import nix_cedar
+from sods_packages.imported.nix_cef_binary import nix_cef_binary
+from sods_packages.imported.nix_cegui import nix_cegui
+from sods_packages.imported.nix_cel_go import nix_cel_go
+from sods_packages.imported.nix_celeste_classic import nix_celeste_classic
+from sods_packages.imported.nix_celeste_classic_pm import nix_celeste_classic_pm
+from sods_packages.imported.nix_celeste64 import nix_celeste64
+from sods_packages.imported.nix_celestia import nix_celestia
+from sods_packages.imported.nix_celf import nix_celf
+from sods_packages.imported.nix_cell import nix_cell
+from sods_packages.imported.nix_celluloid import nix_celluloid
 from sods_packages.imported.nix_celt import nix_celt
 from sods_packages.imported.nix_cement import nix_cement
+from sods_packages.imported.nix_cemu import nix_cemu
+from sods_packages.imported.nix_cen64 import nix_cen64
+from sods_packages.imported.nix_censor import nix_censor
+from sods_packages.imported.nix_cent import nix_cent
+from sods_packages.imported.nix_centerpiece import nix_centerpiece
 from sods_packages.imported.nix_cereal import nix_cereal
 from sods_packages.imported.nix_ceres_solver import nix_ceres_solver
 from sods_packages.imported.nix_certifi import nix_certifi
@@ -3627,6 +3652,7 @@ from sods_packages.imported.nix_iksemel import nix_iksemel
 from sods_packages.imported.nix_imagemagick import nix_imagemagick
 from sods_packages.imported.nix_imagesize import nix_imagesize
 from sods_packages.imported.nix_imath import nix_imath
+from sods_packages.imported.nix_imgui import nix_imgui
 from sods_packages.imported.nix_imlib2 import nix_imlib2
 from sods_packages.imported.nix_immutables import nix_immutables
 from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
@@ -4286,11 +4312,13 @@ from sods_packages.imported.nix_mpdecimal import nix_mpdecimal
 from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods_packages.imported.nix_mpg123 import nix_mpg123
 from sods_packages.imported.nix_mpmath import nix_mpmath
+from sods_packages.imported.nix_mpv import nix_mpv
 from sods_packages.imported.nix_msgpack import nix_msgpack
 from sods_packages.imported.nix_msgpack_cxx import nix_msgpack_cxx
 from sods_packages.imported.nix_msgspec import nix_msgspec
 from sods_packages.imported.nix_mtdev import nix_mtdev
 from sods_packages.imported.nix_mtl_compat import nix_mtl_compat
+from sods_packages.imported.nix_mujs import nix_mujs
 from sods_packages.imported.nix_multidict import nix_multidict
 from sods_packages.imported.nix_multipart import nix_multipart
 from sods_packages.imported.nix_mumps import nix_mumps
@@ -4391,6 +4419,8 @@ from sods_packages.imported.nix_octomap import nix_octomap
 from sods_packages.imported.nix_oelint_adv import nix_oelint_adv
 from sods_packages.imported.nix_oelint_data import nix_oelint_data
 from sods_packages.imported.nix_oelint_parser import nix_oelint_parser
+from sods_packages.imported.nix_ogre import nix_ogre
+from sods_packages.imported.nix_ois import nix_ois
 from sods_packages.imported.nix_old_locale import nix_old_locale
 from sods_packages.imported.nix_old_time import nix_old_time
 from sods_packages.imported.nix_olefile import nix_olefile
@@ -4511,6 +4541,7 @@ from sods_packages.imported.nix_pikepdf import nix_pikepdf
 from sods_packages.imported.nix_pillow import nix_pillow
 from sods_packages.imported.nix_pinocchio import nix_pinocchio
 from sods_packages.imported.nix_pip import nix_pip
+from sods_packages.imported.nix_pipcl import nix_pipcl
 from sods_packages.imported.nix_pipewire import nix_pipewire
 from sods_packages.imported.nix_pixel_font_builder import nix_pixel_font_builder
 from sods_packages.imported.nix_pixel_font_knife import nix_pixel_font_knife
@@ -4639,6 +4670,8 @@ from sods_packages.imported.nix_pyjwt import nix_pyjwt
 from sods_packages.imported.nix_pyliblo3 import nix_pyliblo3
 from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
 from sods_packages.imported.nix_pymongo import nix_pymongo
+from sods_packages.imported.nix_pymupdf import nix_pymupdf
+from sods_packages.imported.nix_pymupdf_fonts import nix_pymupdf_fonts
 from sods_packages.imported.nix_pynacl import nix_pynacl
 from sods_packages.imported.nix_pyopengl import nix_pyopengl
 from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
@@ -5308,6 +5341,7 @@ from sods_packages.imported.nix_word8 import nix_word8
 from sods_packages.imported.nix_wrapt import nix_wrapt
 from sods_packages.imported.nix_wslay import nix_wslay
 from sods_packages.imported.nix_wsproto import nix_wsproto
+from sods_packages.imported.nix_wxwidgets import nix_wxwidgets
 from sods_packages.imported.nix_x264 import nix_x264
 from sods_packages.imported.nix_x265 import nix_x265
 from sods_packages.imported.nix_xa import nix_xa
@@ -5520,6 +5554,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Business-ISBN-Data', nix_Business_ISBN_Data),
   ('Business-ISMN', nix_Business_ISMN),
   ('Business-ISSN', nix_Business_ISSN),
+  ('CEmu', nix_CEmu),
   ('CPAN-Meta-Check', nix_CPAN_Meta_Check),
   ('CUnit', nix_CUnit),
   ('Cabal', nix_Cabal),
@@ -5590,6 +5625,7 @@ PACKAGES: Map[str, Package] = Map([
   ('File-chdir', nix_File_chdir),
   ('FluentAssertions', nix_FluentAssertions),
   ('Fmod5Sharp', nix_Fmod5Sharp),
+  ('FosterFramework', nix_FosterFramework),
   ('FsToolkit.ErrorHandling', nix_FsToolkit_ErrorHandling),
   ('Getopt-Long', nix_Getopt_Long),
   ('Glob', nix_Glob),
@@ -5861,12 +5897,16 @@ PACKAGES: Map[str, Package] = Map([
   ('Serilog.Sinks.Debug', nix_Serilog_Sinks_Debug),
   ('Serilog.Sinks.File', nix_Serilog_Sinks_File),
   ('SharpCompress', nix_SharpCompress),
+  ('SharpGLTF.Core', nix_SharpGLTF_Core),
+  ('SharpGLTF.Runtime', nix_SharpGLTF_Runtime),
   ('SkiaSharp', nix_SkiaSharp),
   ('SkiaSharp.NativeAssets.Linux', nix_SkiaSharp_NativeAssets_Linux),
   ('SkiaSharp.NativeAssets.Linux.NoDependencies', nix_SkiaSharp_NativeAssets_Linux_NoDependencies),
   ('SkiaSharp.NativeAssets.WebAssembly', nix_SkiaSharp_NativeAssets_WebAssembly),
   ('SkiaSharp.NativeAssets.Win32', nix_SkiaSharp_NativeAssets_Win32),
   ('SkiaSharp.NativeAssets.macOS', nix_SkiaSharp_NativeAssets_macOS),
+  ('Sledge.Formats', nix_Sledge_Formats),
+  ('Sledge.Formats.Map', nix_Sledge_Formats_Map),
   ('SocketIO.Core', nix_SocketIO_Core),
   ('SocketIO.Serializer.Core', nix_SocketIO_Serializer_Core),
   ('SocketIO.Serializer.SystemTextJson', nix_SocketIO_Serializer_SystemTextJson),
@@ -8458,8 +8498,27 @@ PACKAGES: Map[str, Package] = Map([
   ('cdrkit', nix_cdrkit),
   ('cdrtools', nix_cdrtools),
   ('cdvd', nix_cdvd),
+  ('cdxgen', nix_cdxgen),
+  ('cdxj-indexer', nix_cdxj_indexer),
+  ('cecdaemon', nix_cecdaemon),
+  ('cedar', nix_cedar),
+  ('cef-binary', nix_cef_binary),
+  ('cegui', nix_cegui),
+  ('cel-go', nix_cel_go),
+  ('celeste-classic', nix_celeste_classic),
+  ('celeste-classic-pm', nix_celeste_classic_pm),
+  ('celeste64', nix_celeste64),
+  ('celestia', nix_celestia),
+  ('celf', nix_celf),
+  ('cell', nix_cell),
+  ('celluloid', nix_celluloid),
   ('celt', nix_celt),
   ('cement', nix_cement),
+  ('cemu', nix_cemu),
+  ('cen64', nix_cen64),
+  ('censor', nix_censor),
+  ('cent', nix_cent),
+  ('centerpiece', nix_centerpiece),
   ('cereal', nix_cereal),
   ('ceres-solver', nix_ceres_solver),
   ('certifi', nix_certifi),
@@ -9025,6 +9084,7 @@ PACKAGES: Map[str, Package] = Map([
   ('imagemagick', nix_imagemagick),
   ('imagesize', nix_imagesize),
   ('imath', nix_imath),
+  ('imgui', nix_imgui),
   ('imlib2', nix_imlib2),
   ('immutables', nix_immutables),
   ('importlib-metadata', nix_importlib_metadata),
@@ -9684,11 +9744,13 @@ PACKAGES: Map[str, Package] = Map([
   ('mpfr', nix_mpfr),
   ('mpg123', nix_mpg123),
   ('mpmath', nix_mpmath),
+  ('mpv', nix_mpv),
   ('msgpack', nix_msgpack),
   ('msgpack-cxx', nix_msgpack_cxx),
   ('msgspec', nix_msgspec),
   ('mtdev', nix_mtdev),
   ('mtl-compat', nix_mtl_compat),
+  ('mujs', nix_mujs),
   ('multidict', nix_multidict),
   ('multipart', nix_multipart),
   ('mumps', nix_mumps),
@@ -9789,6 +9851,8 @@ PACKAGES: Map[str, Package] = Map([
   ('oelint-adv', nix_oelint_adv),
   ('oelint-data', nix_oelint_data),
   ('oelint-parser', nix_oelint_parser),
+  ('ogre', nix_ogre),
+  ('ois', nix_ois),
   ('old-locale', nix_old_locale),
   ('old-time', nix_old_time),
   ('olefile', nix_olefile),
@@ -9909,6 +9973,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pillow', nix_pillow),
   ('pinocchio', nix_pinocchio),
   ('pip', nix_pip),
+  ('pipcl', nix_pipcl),
   ('pipewire', nix_pipewire),
   ('pixel-font-builder', nix_pixel_font_builder),
   ('pixel-font-knife', nix_pixel_font_knife),
@@ -10037,6 +10102,8 @@ PACKAGES: Map[str, Package] = Map([
   ('pyliblo3', nix_pyliblo3),
   ('pymdown-extensions', nix_pymdown_extensions),
   ('pymongo', nix_pymongo),
+  ('pymupdf', nix_pymupdf),
+  ('pymupdf-fonts', nix_pymupdf_fonts),
   ('pynacl', nix_pynacl),
   ('pyopengl', nix_pyopengl),
   ('pyopenssl', nix_pyopenssl),
@@ -10706,6 +10773,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wrapt', nix_wrapt),
   ('wslay', nix_wslay),
   ('wsproto', nix_wsproto),
+  ('wxwidgets', nix_wxwidgets),
   ('x264', nix_x264),
   ('x265', nix_x265),
   ('xa', nix_xa),
