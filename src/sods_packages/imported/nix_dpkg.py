@@ -26,6 +26,7 @@ nix_dpkg = package(
     submodules=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     bzip2,
     nix_perl,

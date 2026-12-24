@@ -5823,12 +5823,33 @@ from sods_packages.imported.nix_doxx import nix_doxx
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_doxygen_awesome_css import nix_doxygen_awesome_css
 from sods_packages.imported.nix_dpdk import nix_dpdk
+from sods_packages.imported.nix_dpic import nix_dpic
 from sods_packages.imported.nix_dpkg import nix_dpkg
 from sods_packages.imported.nix_dpkt import nix_dpkt
+from sods_packages.imported.nix_dpms_off import nix_dpms_off
+from sods_packages.imported.nix_dpp import nix_dpp
+from sods_packages.imported.nix_dprint import nix_dprint
+from sods_packages.imported.nix_dps8m import nix_dps8m
+from sods_packages.imported.nix_dpt_rp1_py import nix_dpt_rp1_py
+from sods_packages.imported.nix_dput_ng import nix_dput_ng
+from sods_packages.imported.nix_dq import nix_dq
+from sods_packages.imported.nix_dr14_tmeter import nix_dr14_tmeter
 from sods_packages.imported.nix_draco import nix_draco
+from sods_packages.imported.nix_dracula_icon_theme import nix_dracula_icon_theme
+from sods_packages.imported.nix_dracula_theme import nix_dracula_theme
+from sods_packages.imported.nix_dracut import nix_dracut
+from sods_packages.imported.nix_drafting_mono import nix_drafting_mono
+from sods_packages.imported.nix_dragon_drop import nix_dragon_drop
+from sods_packages.imported.nix_dragonfly_reverb import nix_dragonfly_reverb
+from sods_packages.imported.nix_dragonflydb import nix_dragonflydb
+from sods_packages.imported.nix_drake import nix_drake
+from sods_packages.imported.nix_drascula_the_vampire_strikes_back import nix_drascula_the_vampire_strikes_back
+from sods_packages.imported.nix_drasl import nix_drasl
+from sods_packages.imported.nix_drat import nix_drat
 from sods_packages.imported.nix_drat_trim import nix_drat_trim
 from sods_packages.imported.nix_dtach import nix_dtach
 from sods_packages.imported.nix_dtc import nix_dtc
+from sods_packages.imported.nix_dtools import nix_dtools
 from sods_packages.imported.nix_duktape import nix_duktape
 from sods_packages.imported.nix_dunamai import nix_dunamai
 from sods_packages.imported.nix_dune import nix_dune
@@ -6157,6 +6178,7 @@ from sods_packages.imported.nix_go_bindata_assetfs import nix_go_bindata_assetfs
 from sods_packages.imported.nix_go_containerregistry import nix_go_containerregistry
 from sods_packages.imported.nix_go_licenses import nix_go_licenses
 from sods_packages.imported.nix_go_md2man import nix_go_md2man
+from sods_packages.imported.nix_go_swag import nix_go_swag
 from sods_packages.imported.nix_go_toolchain_alda import nix_go_toolchain_alda
 from sods_packages.imported.nix_go_toolchain_arduino import nix_go_toolchain_arduino
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
@@ -14736,12 +14758,33 @@ PACKAGES: Map[str, Package] = Map([
   ('doxygen', nix_doxygen),
   ('doxygen-awesome-css', nix_doxygen_awesome_css),
   ('dpdk', nix_dpdk),
+  ('dpic', nix_dpic),
   ('dpkg', nix_dpkg),
   ('dpkt', nix_dpkt),
+  ('dpms-off', nix_dpms_off),
+  ('dpp', nix_dpp),
+  ('dprint', nix_dprint),
+  ('dps8m', nix_dps8m),
+  ('dpt-rp1-py', nix_dpt_rp1_py),
+  ('dput-ng', nix_dput_ng),
+  ('dq', nix_dq),
+  ('dr14_tmeter', nix_dr14_tmeter),
   ('draco', nix_draco),
+  ('dracula-icon-theme', nix_dracula_icon_theme),
+  ('dracula-theme', nix_dracula_theme),
+  ('dracut', nix_dracut),
+  ('drafting-mono', nix_drafting_mono),
+  ('dragon-drop', nix_dragon_drop),
+  ('dragonfly-reverb', nix_dragonfly_reverb),
+  ('dragonflydb', nix_dragonflydb),
+  ('drake', nix_drake),
+  ('drascula-the-vampire-strikes-back', nix_drascula_the_vampire_strikes_back),
+  ('drasl', nix_drasl),
+  ('drat', nix_drat),
   ('drat-trim', nix_drat_trim),
   ('dtach', nix_dtach),
   ('dtc', nix_dtc),
+  ('dtools', nix_dtools),
   ('duktape', nix_duktape),
   ('dunamai', nix_dunamai),
   ('dune', nix_dune),
@@ -15070,6 +15113,7 @@ PACKAGES: Map[str, Package] = Map([
   ('go-containerregistry', nix_go_containerregistry),
   ('go-licenses', nix_go_licenses),
   ('go-md2man', nix_go_md2man),
+  ('go-swag', nix_go_swag),
   ('go-toolchain-alda', nix_go_toolchain_alda),
   ('go-toolchain-arduino', nix_go_toolchain_arduino),
   ('gobject-introspection-wrapped', nix_gobject_introspection_wrapped),
