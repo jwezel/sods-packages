@@ -3189,7 +3189,26 @@ from sods_packages.imported.nix_chardet import nix_chardet
 from sods_packages.imported.nix_charge_lnd import nix_charge_lnd
 from sods_packages.imported.nix_charis import nix_charis
 from sods_packages.imported.nix_charles import nix_charles
+from sods_packages.imported.nix_charliecloud import nix_charliecloud
+from sods_packages.imported.nix_charls import nix_charls
+from sods_packages.imported.nix_charm import nix_charm
+from sods_packages.imported.nix_charm_freeze import nix_charm_freeze
+from sods_packages.imported.nix_chars import nix_chars
 from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_chart_testing import nix_chart_testing
+from sods_packages.imported.nix_chase import nix_chase
+from sods_packages.imported.nix_chatblade import nix_chatblade
+from sods_packages.imported.nix_chatd import nix_chatd
+from sods_packages.imported.nix_chatgpt import nix_chatgpt
+from sods_packages.imported.nix_chatgpt_shell_cli import nix_chatgpt_shell_cli
+from sods_packages.imported.nix_chatterino2 import nix_chatterino2
+from sods_packages.imported.nix_chatterino7 import nix_chatterino7
+from sods_packages.imported.nix_chatty import nix_chatty
+from sods_packages.imported.nix_chawan import nix_chawan
+from sods_packages.imported.nix_chayang import nix_chayang
+from sods_packages.imported.nix_chcase import nix_chcase
+from sods_packages.imported.nix_cheat import nix_cheat
+from sods_packages.imported.nix_cheating_daddy import nix_cheating_daddy
 from sods_packages.imported.nix_check import nix_check
 from sods_packages.imported.nix_chromaprint import nix_chromaprint
 from sods_packages.imported.nix_cifs_utils import nix_cifs_utils
@@ -3344,6 +3363,9 @@ from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 from sods_packages.imported.nix_docbook_xsl_ns import nix_docbook_xsl_ns
 from sods_packages.imported.nix_docbook2X import nix_docbook2X
 from sods_packages.imported.nix_docbook5 import nix_docbook5
+from sods_packages.imported.nix_docker import nix_docker
+from sods_packages.imported.nix_docker_buildx import nix_docker_buildx
+from sods_packages.imported.nix_docker_compose import nix_docker_compose
 from sods_packages.imported.nix_doclayout import nix_doclayout
 from sods_packages.imported.nix_docopt import nix_docopt
 from sods_packages.imported.nix_docopt_ng import nix_docopt_ng
@@ -3959,6 +3981,7 @@ from sods_packages.imported.nix_libcddb import nix_libcddb
 from sods_packages.imported.nix_libcdio import nix_libcdio
 from sods_packages.imported.nix_libcdio_paranoia import nix_libcdio_paranoia
 from sods_packages.imported.nix_libcdr import nix_libcdr
+from sods_packages.imported.nix_libcmatrix import nix_libcmatrix
 from sods_packages.imported.nix_libconfig import nix_libconfig
 from sods_packages.imported.nix_libconfuse import nix_libconfuse
 from sods_packages.imported.nix_libcpuid import nix_libcpuid
@@ -4527,6 +4550,7 @@ from sods_packages.imported.nix_ois import nix_ois
 from sods_packages.imported.nix_old_locale import nix_old_locale
 from sods_packages.imported.nix_old_time import nix_old_time
 from sods_packages.imported.nix_olefile import nix_olefile
+from sods_packages.imported.nix_olm import nix_olm
 from sods_packages.imported.nix_omd import nix_omd
 from sods_packages.imported.nix_onenote_parser import nix_onenote_parser
 from sods_packages.imported.nix_onetbb import nix_onetbb
@@ -4862,6 +4886,7 @@ from sods_packages.imported.nix_qtgraphicaleffects import nix_qtgraphicaleffects
 from sods_packages.imported.nix_qtgraphs import nix_qtgraphs
 from sods_packages.imported.nix_qthttpserver import nix_qthttpserver
 from sods_packages.imported.nix_qtimageformats import nix_qtimageformats
+from sods_packages.imported.nix_qtkeychain import nix_qtkeychain
 from sods_packages.imported.nix_qtlocation import nix_qtlocation
 from sods_packages.imported.nix_qtmultimedia import nix_qtmultimedia
 from sods_packages.imported.nix_qtnetworkauth import nix_qtnetworkauth
@@ -8748,7 +8773,26 @@ PACKAGES: Map[str, Package] = Map([
   ('charge-lnd', nix_charge_lnd),
   ('charis', nix_charis),
   ('charles', nix_charles),
+  ('charliecloud', nix_charliecloud),
+  ('charls', nix_charls),
+  ('charm', nix_charm),
+  ('charm-freeze', nix_charm_freeze),
+  ('chars', nix_chars),
   ('charset-normalizer', nix_charset_normalizer),
+  ('chart-testing', nix_chart_testing),
+  ('chase', nix_chase),
+  ('chatblade', nix_chatblade),
+  ('chatd', nix_chatd),
+  ('chatgpt', nix_chatgpt),
+  ('chatgpt-shell-cli', nix_chatgpt_shell_cli),
+  ('chatterino2', nix_chatterino2),
+  ('chatterino7', nix_chatterino7),
+  ('chatty', nix_chatty),
+  ('chawan', nix_chawan),
+  ('chayang', nix_chayang),
+  ('chcase', nix_chcase),
+  ('cheat', nix_cheat),
+  ('cheating-daddy', nix_cheating_daddy),
   ('check', nix_check),
   ('chromaprint', nix_chromaprint),
   ('cifs-utils', nix_cifs_utils),
@@ -8903,6 +8947,9 @@ PACKAGES: Map[str, Package] = Map([
   ('docbook-xsl-ns', nix_docbook_xsl_ns),
   ('docbook2X', nix_docbook2X),
   ('docbook5', nix_docbook5),
+  ('docker', nix_docker),
+  ('docker-buildx', nix_docker_buildx),
+  ('docker-compose', nix_docker_compose),
   ('doclayout', nix_doclayout),
   ('docopt', nix_docopt),
   ('docopt-ng', nix_docopt_ng),
@@ -9518,6 +9565,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcdio', nix_libcdio),
   ('libcdio-paranoia', nix_libcdio_paranoia),
   ('libcdr', nix_libcdr),
+  ('libcmatrix', nix_libcmatrix),
   ('libconfig', nix_libconfig),
   ('libconfuse', nix_libconfuse),
   ('libcpuid', nix_libcpuid),
@@ -10086,6 +10134,7 @@ PACKAGES: Map[str, Package] = Map([
   ('old-locale', nix_old_locale),
   ('old-time', nix_old_time),
   ('olefile', nix_olefile),
+  ('olm', nix_olm),
   ('omd', nix_omd),
   ('onenote_parser', nix_onenote_parser),
   ('onetbb', nix_onetbb),
@@ -10421,6 +10470,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtgraphs', nix_qtgraphs),
   ('qthttpserver', nix_qthttpserver),
   ('qtimageformats', nix_qtimageformats),
+  ('qtkeychain', nix_qtkeychain),
   ('qtlocation', nix_qtlocation),
   ('qtmultimedia', nix_qtmultimedia),
   ('qtnetworkauth', nix_qtnetworkauth),

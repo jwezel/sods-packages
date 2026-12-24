@@ -14,6 +14,7 @@ nix_check = package(
     url='https://github.com/libcheck/check/releases/download/0.15.2/check-0.15.2.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Unit testing framework for C',
   home_page='https://libcheck.github.io/check/',

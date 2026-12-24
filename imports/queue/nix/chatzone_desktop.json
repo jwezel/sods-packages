@@ -1,0 +1,69 @@
+{
+  "attr": "chatzone-desktop",
+  "error": "chatzone-desktop: unsupported source URL: missing",
+  "metadata": {
+    "attr": "chatzone-desktop",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/g4xgv071nl48b3fdincyhhnxqf4fk69i-chatzone-desktop-5.8.1.drv": {
+        "attr": "chatzone-desktop",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Ozon corporate messenger",
+        "doCheck": false,
+        "drvPath": "/nix/store/g4xgv071nl48b3fdincyhhnxqf4fk69i-chatzone-desktop-5.8.1.drv",
+        "homepage": "https://apps.o3team.ru/",
+        "license": "",
+        "name": "chatzone-desktop-5.8.1",
+        "outputs": [
+          "out"
+        ],
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "chatzone-desktop",
+        "source": {
+          "name": "chatzone-desktop-5.8.1",
+          "outputHashAlgo": "",
+          "outputHashMode": "flat",
+          "resolvedUrls": [],
+          "rev": "",
+          "sha256": "",
+          "submodules": false,
+          "url": null,
+          "urls": []
+        },
+        "version": "5.8.1"
+      }
+    },
+    "description": "Ozon corporate messenger",
+    "doCheck": false,
+    "drvPath": "/nix/store/g4xgv071nl48b3fdincyhhnxqf4fk69i-chatzone-desktop-5.8.1.drv",
+    "homepage": "https://apps.o3team.ru/",
+    "license": "",
+    "name": "chatzone-desktop-5.8.1",
+    "outputs": [
+      "out"
+    ],
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "chatzone-desktop",
+    "source": {
+      "name": "chatzone-desktop-5.8.1",
+      "outputHashAlgo": "",
+      "outputHashMode": "flat",
+      "resolvedUrls": [],
+      "rev": "",
+      "sha256": "",
+      "submodules": false,
+      "url": null,
+      "urls": []
+    },
+    "version": "5.8.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
