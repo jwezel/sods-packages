@@ -8776,8 +8776,32 @@ from sods_packages.imported.nix_git_identity import nix_git_identity
 from sods_packages.imported.nix_git_igitt import nix_git_igitt
 from sods_packages.imported.nix_git_ignore import nix_git_ignore
 from sods_packages.imported.nix_git_imerge import nix_git_imerge
+from sods_packages.imported.nix_git_instafix import nix_git_instafix
+from sods_packages.imported.nix_git_interactive_rebase_tool import nix_git_interactive_rebase_tool
+from sods_packages.imported.nix_git_jump import nix_git_jump
+from sods_packages.imported.nix_git_latexdiff import nix_git_latexdiff
 from sods_packages.imported.nix_git_lfs import nix_git_lfs
+from sods_packages.imported.nix_git_lfs_transfer import nix_git_lfs_transfer
+from sods_packages.imported.nix_git_ls import nix_git_ls
+from sods_packages.imported.nix_git_machete import nix_git_machete
+from sods_packages.imported.nix_git_metrics import nix_git_metrics
 from sods_packages.imported.nix_git_minimal import nix_git_minimal
+from sods_packages.imported.nix_git_mit import nix_git_mit
+from sods_packages.imported.nix_git_msgraph import nix_git_msgraph
+from sods_packages.imported.nix_git_my import nix_git_my
+from sods_packages.imported.nix_git_nomad import nix_git_nomad
+from sods_packages.imported.nix_git_octopus import nix_git_octopus
+from sods_packages.imported.nix_git_of_theseus import nix_git_of_theseus
+from sods_packages.imported.nix_git_open import nix_git_open
+from sods_packages.imported.nix_git_pages import nix_git_pages
+from sods_packages.imported.nix_git_pages_cli import nix_git_pages_cli
+from sods_packages.imported.nix_git_pkgs import nix_git_pkgs
+from sods_packages.imported.nix_git_point import nix_git_point
+from sods_packages.imported.nix_git_pr import nix_git_pr
+from sods_packages.imported.nix_git_privacy import nix_git_privacy
+from sods_packages.imported.nix_git_prole import nix_git_prole
+from sods_packages.imported.nix_git_protonmail import nix_git_protonmail
+from sods_packages.imported.nix_git_ps_rs import nix_git_ps_rs
 from sods_packages.imported.nix_git_with_svn import nix_git_with_svn
 from sods_packages.imported.nix_git_fame import nix_git_fame
 from sods_packages.imported.nix_gitdb import nix_gitdb
@@ -20937,8 +20961,32 @@ PACKAGES: Map[str, Package] = Map([
   ('git-igitt', nix_git_igitt),
   ('git-ignore', nix_git_ignore),
   ('git-imerge', nix_git_imerge),
+  ('git-instafix', nix_git_instafix),
+  ('git-interactive-rebase-tool', nix_git_interactive_rebase_tool),
+  ('git-jump', nix_git_jump),
+  ('git-latexdiff', nix_git_latexdiff),
   ('git-lfs', nix_git_lfs),
+  ('git-lfs-transfer', nix_git_lfs_transfer),
+  ('git-ls', nix_git_ls),
+  ('git-machete', nix_git_machete),
+  ('git-metrics', nix_git_metrics),
   ('git-minimal', nix_git_minimal),
+  ('git-mit', nix_git_mit),
+  ('git-msgraph', nix_git_msgraph),
+  ('git-my', nix_git_my),
+  ('git-nomad', nix_git_nomad),
+  ('git-octopus', nix_git_octopus),
+  ('git-of-theseus', nix_git_of_theseus),
+  ('git-open', nix_git_open),
+  ('git-pages', nix_git_pages),
+  ('git-pages-cli', nix_git_pages_cli),
+  ('git-pkgs', nix_git_pkgs),
+  ('git-point', nix_git_point),
+  ('git-pr', nix_git_pr),
+  ('git-privacy', nix_git_privacy),
+  ('git-prole', nix_git_prole),
+  ('git-protonmail', nix_git_protonmail),
+  ('git-ps-rs', nix_git_ps_rs),
   ('git-with-svn', nix_git_with_svn),
   ('git_fame', nix_git_fame),
   ('gitdb', nix_gitdb),

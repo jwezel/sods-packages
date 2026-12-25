@@ -53810,17 +53810,161 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_git_imerge"
   },
+  "git-instafix": {
+    "attr": "git-instafix",
+    "module": "nix_git_instafix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_instafix"
+  },
+  "git-interactive-rebase-tool": {
+    "attr": "git-interactive-rebase-tool",
+    "module": "nix_git_interactive_rebase_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_interactive_rebase_tool"
+  },
+  "git-jump": {
+    "attr": "git-jump",
+    "module": "nix_git_jump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_jump"
+  },
+  "git-latexdiff": {
+    "attr": "git-latexdiff",
+    "module": "nix_git_latexdiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_latexdiff"
+  },
   "git-lfs": {
-    "attr": "dependency:/nix/store/kj0gmlv5sj4zl9yscxkbil9q07xyd8xr-git-lfs-1.2.5.drv",
+    "attr": "git-lfs",
     "module": "nix_git_lfs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_git_lfs"
+  },
+  "git-lfs-transfer": {
+    "attr": "git-lfs-transfer",
+    "module": "nix_git_lfs_transfer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_lfs_transfer"
+  },
+  "git-ls": {
+    "attr": "git-ls",
+    "module": "nix_git_ls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_ls"
+  },
+  "git-machete": {
+    "attr": "git-machete",
+    "module": "nix_git_machete",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_machete"
+  },
+  "git-metrics": {
+    "attr": "git-metrics",
+    "module": "nix_git_metrics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_metrics"
   },
   "git-minimal": {
     "attr": "dependency:/nix/store/5ghvcd5n6iqwnbcanlwkbp8s2c7z1ibx-git-minimal-2.56.1.drv",
     "module": "nix_git_minimal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_git_minimal"
+  },
+  "git-mit": {
+    "attr": "git-mit",
+    "module": "nix_git_mit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_mit"
+  },
+  "git-msgraph": {
+    "attr": "git-msgraph",
+    "module": "nix_git_msgraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_msgraph"
+  },
+  "git-my": {
+    "attr": "git-my",
+    "module": "nix_git_my",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_my"
+  },
+  "git-nomad": {
+    "attr": "git-nomad",
+    "module": "nix_git_nomad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_nomad"
+  },
+  "git-octopus": {
+    "attr": "git-octopus",
+    "module": "nix_git_octopus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_octopus"
+  },
+  "git-of-theseus": {
+    "attr": "git-of-theseus",
+    "module": "nix_git_of_theseus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_of_theseus"
+  },
+  "git-open": {
+    "attr": "git-open",
+    "module": "nix_git_open",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_open"
+  },
+  "git-pages": {
+    "attr": "git-pages",
+    "module": "nix_git_pages",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_pages"
+  },
+  "git-pages-cli": {
+    "attr": "git-pages-cli",
+    "module": "nix_git_pages_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_pages_cli"
+  },
+  "git-pkgs": {
+    "attr": "git-pkgs",
+    "module": "nix_git_pkgs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_pkgs"
+  },
+  "git-point": {
+    "attr": "git-point",
+    "module": "nix_git_point",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_point"
+  },
+  "git-pr": {
+    "attr": "git-pr",
+    "module": "nix_git_pr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_pr"
+  },
+  "git-privacy": {
+    "attr": "git-privacy",
+    "module": "nix_git_privacy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_privacy"
+  },
+  "git-prole": {
+    "attr": "git-prole",
+    "module": "nix_git_prole",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_prole"
+  },
+  "git-protonmail": {
+    "attr": "git-protonmail",
+    "module": "nix_git_protonmail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_protonmail"
+  },
+  "git-ps-rs": {
+    "attr": "git-ps-rs",
+    "module": "nix_git_ps_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_ps_rs"
   },
   "git-with-svn": {
     "attr": "git-doc",

@@ -4,31 +4,26 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_http_types import nix_http_types
-from sods_packages.imported.nix_network_uri import nix_network_uri
-from sods_packages.imported.nix_http_client import nix_http_client
-from sods_packages.imported.nix_aeson import nix_aeson
-from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_git import nix_git
+from sods_packages.imported.nix_go import nix_go
 
 nix_git_lfs = package(
   name='git-lfs',
-  version='1.2.5',
+  version='3.8.1',
   source=origin(
-    name='git-lfs-1.2.5.tar.gz',
-    sha256='1lzlz9v05iabpkw09bgxxv4nj5yk7a0vzg6rx0kr0qrsir8c3jh2',
-    url='https://hackage.haskell.org/package/git-lfs-1.2.5.tar.gz',
+    name='source',
+    sha256='0fyfxs8hlnsmqd3lp7s3rfzkvmh8kndgf2pzg68nrlidfy13780y',
+    url='https://github.com/git-lfs/git-lfs/archive/refs/tags/v3.8.1.tar.gz',
+    recursive=True,
+    directory=True,
   ),
   build_system=gnu_build_system,
-  outputs=('out', 'doc'),
   inputs=(
-    nix_http_types,
-    nix_network_uri,
-    nix_http_client,
-    nix_aeson,
-    nix_case_insensitive,
+    nix_git,
+    nix_go,
   ),
   impure_host_toolchain=True,
-  synopsis='git-lfs protocol',
-  home_page='https://hackage.haskell.org/package/git-lfs',
-  license='AGPL-3.0-only',
+  synopsis='Git extension for versioning large files',
+  home_page='https://git-lfs.github.com/',
+  license='MIT',
 )
