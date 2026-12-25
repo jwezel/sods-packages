@@ -51468,6 +51468,42 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_genact"
   },
+  "genann": {
+    "attr": "genann",
+    "module": "nix_genann",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genann"
+  },
+  "gendef": {
+    "attr": "gendef",
+    "module": "nix_gendef",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gendef"
+  },
+  "genealogos-api": {
+    "attr": "genealogos-api",
+    "module": "nix_genealogos_api",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genealogos_api"
+  },
+  "genealogos-cli": {
+    "attr": "genealogos-cli",
+    "module": "nix_genealogos_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genealogos_cli"
+  },
+  "genefer": {
+    "attr": "genefer",
+    "module": "nix_genefer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genefer"
+  },
+  "genemichaels": {
+    "attr": "genemichaels",
+    "module": "nix_genemichaels",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genemichaels"
+  },
   "generic-arbitrary": {
     "attr": "dependency:/nix/store/s6lxp95k40ghds2gky1hs85ikzsmr6l0-generic-arbitrary-1.0.1.2.drv",
     "module": "nix_generic_arbitrary",
@@ -51498,6 +51534,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_generic_lens_lite"
   },
+  "generic-sycl-components": {
+    "attr": "generic-sycl-components",
+    "module": "nix_generic_sycl_components",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_generic_sycl_components"
+  },
   "generically": {
     "attr": "dependency:/nix/store/m8ymwr0zwvd2sj8carz7rahrdrrm1z8p-generically-0.1.1.drv",
     "module": "nix_generically",
@@ -51510,11 +51552,113 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_generics_sop"
   },
+  "genesys": {
+    "attr": "genesys",
+    "module": "nix_genesys",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genesys"
+  },
+  "genext2fs": {
+    "attr": "genext2fs",
+    "module": "nix_genext2fs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genext2fs"
+  },
   "gengetopt": {
-    "attr": "dependency:/nix/store/3d6m4a8sl53v36sglv5vfi7ixi3vf2hj-gengetopt-2.23.drv",
+    "attr": "gengetopt",
     "module": "nix_gengetopt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gengetopt"
+  },
+  "genimage": {
+    "attr": "genimage",
+    "module": "nix_genimage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genimage"
+  },
+  "genmap": {
+    "attr": "genmap",
+    "module": "nix_genmap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genmap"
+  },
+  "genpass": {
+    "attr": "genpass",
+    "module": "nix_genpass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genpass"
+  },
+  "genromfs": {
+    "attr": "genromfs",
+    "module": "nix_genromfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genromfs"
+  },
+  "gensio": {
+    "attr": "gensio",
+    "module": "nix_gensio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gensio"
+  },
+  "gensort": {
+    "attr": "gensort",
+    "module": "nix_gensort",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gensort"
+  },
+  "gentium": {
+    "attr": "gentium",
+    "module": "nix_gentium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gentium"
+  },
+  "gentium-book": {
+    "attr": "gentium-book",
+    "module": "nix_gentium_book",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gentium_book"
+  },
+  "gentium-book-basic": {
+    "attr": "gentium-book-basic",
+    "module": "nix_gentium_book_basic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gentium_book_basic"
+  },
+  "gentium-plus": {
+    "attr": "gentium-plus",
+    "module": "nix_gentium_plus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gentium_plus"
+  },
+  "genxword": {
+    "attr": "genxword",
+    "module": "nix_genxword",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genxword"
+  },
+  "genymotion": {
+    "attr": "genymotion",
+    "module": "nix_genymotion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genymotion"
+  },
+  "genzai": {
+    "attr": "genzai",
+    "module": "nix_genzai",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genzai"
+  },
+  "geo": {
+    "attr": "geo",
+    "module": "nix_geo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geo"
+  },
+  "geobug": {
+    "attr": "geobug",
+    "module": "nix_geobug",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geobug"
   },
   "geoclue": {
     "attr": "dependency:/nix/store/83m44p42pz32dpf7rpki50ki9s4mk847-geoclue-2.8.2.drv",

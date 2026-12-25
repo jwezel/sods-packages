@@ -8394,14 +8394,38 @@ from sods_packages.imported.nix_gen_license import nix_gen_license
 from sods_packages.imported.nix_gen_oath_safe import nix_gen_oath_safe
 from sods_packages.imported.nix_gen6dns import nix_gen6dns
 from sods_packages.imported.nix_genact import nix_genact
+from sods_packages.imported.nix_genann import nix_genann
+from sods_packages.imported.nix_gendef import nix_gendef
+from sods_packages.imported.nix_genealogos_api import nix_genealogos_api
+from sods_packages.imported.nix_genealogos_cli import nix_genealogos_cli
+from sods_packages.imported.nix_genefer import nix_genefer
+from sods_packages.imported.nix_genemichaels import nix_genemichaels
 from sods_packages.imported.nix_generic_arbitrary import nix_generic_arbitrary
 from sods_packages.imported.nix_generic_deriving import nix_generic_deriving
 from sods_packages.imported.nix_generic_lens import nix_generic_lens
 from sods_packages.imported.nix_generic_lens_core import nix_generic_lens_core
 from sods_packages.imported.nix_generic_lens_lite import nix_generic_lens_lite
+from sods_packages.imported.nix_generic_sycl_components import nix_generic_sycl_components
 from sods_packages.imported.nix_generically import nix_generically
 from sods_packages.imported.nix_generics_sop import nix_generics_sop
+from sods_packages.imported.nix_genesys import nix_genesys
+from sods_packages.imported.nix_genext2fs import nix_genext2fs
 from sods_packages.imported.nix_gengetopt import nix_gengetopt
+from sods_packages.imported.nix_genimage import nix_genimage
+from sods_packages.imported.nix_genmap import nix_genmap
+from sods_packages.imported.nix_genpass import nix_genpass
+from sods_packages.imported.nix_genromfs import nix_genromfs
+from sods_packages.imported.nix_gensio import nix_gensio
+from sods_packages.imported.nix_gensort import nix_gensort
+from sods_packages.imported.nix_gentium import nix_gentium
+from sods_packages.imported.nix_gentium_book import nix_gentium_book
+from sods_packages.imported.nix_gentium_book_basic import nix_gentium_book_basic
+from sods_packages.imported.nix_gentium_plus import nix_gentium_plus
+from sods_packages.imported.nix_genxword import nix_genxword
+from sods_packages.imported.nix_genymotion import nix_genymotion
+from sods_packages.imported.nix_genzai import nix_genzai
+from sods_packages.imported.nix_geo import nix_geo
+from sods_packages.imported.nix_geobug import nix_geobug
 from sods_packages.imported.nix_geoclue import nix_geoclue
 from sods_packages.imported.nix_geocode_glib import nix_geocode_glib
 from sods_packages.imported.nix_geogram import nix_geogram
@@ -20133,14 +20157,38 @@ PACKAGES: Map[str, Package] = Map([
   ('gen-oath-safe', nix_gen_oath_safe),
   ('gen6dns', nix_gen6dns),
   ('genact', nix_genact),
+  ('genann', nix_genann),
+  ('gendef', nix_gendef),
+  ('genealogos-api', nix_genealogos_api),
+  ('genealogos-cli', nix_genealogos_cli),
+  ('genefer', nix_genefer),
+  ('genemichaels', nix_genemichaels),
   ('generic-arbitrary', nix_generic_arbitrary),
   ('generic-deriving', nix_generic_deriving),
   ('generic-lens', nix_generic_lens),
   ('generic-lens-core', nix_generic_lens_core),
   ('generic-lens-lite', nix_generic_lens_lite),
+  ('generic-sycl-components', nix_generic_sycl_components),
   ('generically', nix_generically),
   ('generics-sop', nix_generics_sop),
+  ('genesys', nix_genesys),
+  ('genext2fs', nix_genext2fs),
   ('gengetopt', nix_gengetopt),
+  ('genimage', nix_genimage),
+  ('genmap', nix_genmap),
+  ('genpass', nix_genpass),
+  ('genromfs', nix_genromfs),
+  ('gensio', nix_gensio),
+  ('gensort', nix_gensort),
+  ('gentium', nix_gentium),
+  ('gentium-book', nix_gentium_book),
+  ('gentium-book-basic', nix_gentium_book_basic),
+  ('gentium-plus', nix_gentium_plus),
+  ('genxword', nix_genxword),
+  ('genymotion', nix_genymotion),
+  ('genzai', nix_genzai),
+  ('geo', nix_geo),
+  ('geobug', nix_geobug),
   ('geoclue', nix_geoclue),
   ('geocode-glib', nix_geocode_glib),
   ('geogram', nix_geogram),

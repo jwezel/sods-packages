@@ -4,7 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_help2man import nix_help2man
+from sods_packages.imported.nix_help2man_1_49_3 import nix_help2man_1_49_3
 from sods_packages.imported.nix_texinfo import nix_texinfo
 
 nix_gengetopt = package(
@@ -14,11 +14,11 @@ nix_gengetopt = package(
     name='gengetopt-2.23.tar.xz',
     sha256='1b44fn0apsgawyqa4alx2qj5hls334mhbszxsy6rfr0q074swhdr',
     url='https://ftpmirror.gnu.org/gengetopt/gengetopt-2.23.tar.xz',
-    urls=('https://ftp.nluug.nl/pub/gnu/gengetopt/gengetopt-2.23.tar.xz', 'https://mirrors.kernel.org/gnu/gengetopt/gengetopt-2.23.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/gengetopt/gengetopt-2.23.tar.xz', 'https://mirror.dogado.de/gnu/gengetopt/gengetopt-2.23.tar.xz', 'https://mirror.tochlab.net/pub/gnu/gengetopt/gengetopt-2.23.tar.xz', 'https://ftp.gnu.org/pub/gnu/gengetopt/gengetopt-2.23.tar.xz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/gengetopt/gengetopt-2.23.tar.xz', 'https://mirrors.kernel.org/gnu/gengetopt/gengetopt-2.23.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/gengetopt/gengetopt-2.23.tar.xz', 'https://mirror.dogado.de/gnu/gengetopt/gengetopt-2.23.tar.xz', 'https://mirror.tochlab.net/pub/gnu/gengetopt/gengetopt-2.23.tar.xz', 'https://ftp.gnu.org/pub/gnu/gengetopt/gengetopt-2.23.tar.xz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/gengetopt/gengetopt-2.23.tar.xz'),
   ),
   build_system=gnu_build_system,
   inputs=(
-    nix_help2man,
+    nix_help2man_1_49_3,
     nix_texinfo,
   ),
   impure_host_toolchain=True,
