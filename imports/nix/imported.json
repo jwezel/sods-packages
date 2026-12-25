@@ -2165,6 +2165,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Eval_Closure"
   },
+  "EventStore": {
+    "attr": "eventstore",
+    "module": "nix_EventStore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_EventStore"
+  },
   "Exception-Class": {
     "attr": "dependency:/nix/store/0gn82apgh418qa2lx4l660m8ld0v66mw-perl5.42.3-Exception-Class-1.45.drv",
     "module": "nix_Exception_Class",

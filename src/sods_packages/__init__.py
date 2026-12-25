@@ -364,6 +364,7 @@ from sods_packages.imported.nix_Encode_Locale import nix_Encode_Locale
 from sods_packages.imported.nix_Env_Path import nix_Env_Path
 from sods_packages.imported.nix_Error import nix_Error
 from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
+from sods_packages.imported.nix_EventStore import nix_EventStore
 from sods_packages.imported.nix_Exception_Class import nix_Exception_Class
 from sods_packages.imported.nix_Exporter_Lite import nix_Exporter_Lite
 from sods_packages.imported.nix_Exporter_Tiny import nix_Exporter_Tiny
@@ -12358,6 +12359,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Env-Path', nix_Env_Path),
   ('Error', nix_Error),
   ('Eval-Closure', nix_Eval_Closure),
+  ('EventStore', nix_EventStore),
   ('Exception-Class', nix_Exception_Class),
   ('Exporter-Lite', nix_Exporter_Lite),
   ('Exporter-Tiny', nix_Exporter_Tiny),
