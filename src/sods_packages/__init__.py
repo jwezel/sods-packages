@@ -3914,6 +3914,7 @@ from sods_packages.imported.nix_cgui import nix_cgui
 from sods_packages.imported.nix_ch341eeprom import nix_ch341eeprom
 from sods_packages.imported.nix_chafa import nix_chafa
 from sods_packages.imported.nix_chain_bench import nix_chain_bench
+from sods_packages.imported.nix_chain_desktop_wallet import nix_chain_desktop_wallet
 from sods_packages.imported.nix_chainctl import nix_chainctl
 from sods_packages.imported.nix_chainsaw import nix_chainsaw
 from sods_packages.imported.nix_chalk import nix_chalk
@@ -13653,6 +13654,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ch341eeprom', nix_ch341eeprom),
   ('chafa', nix_chafa),
   ('chain-bench', nix_chain_bench),
+  ('chain-desktop-wallet', nix_chain_desktop_wallet),
   ('chainctl', nix_chainctl),
   ('chainsaw', nix_chainsaw),
   ('chalk', nix_chalk),

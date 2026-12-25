@@ -23810,6 +23810,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_chain_bench"
   },
+  "chain-desktop-wallet": {
+    "attr": "crypto-org-wallet",
+    "module": "nix_chain_desktop_wallet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chain_desktop_wallet"
+  },
   "chainctl": {
     "attr": "chainctl",
     "module": "nix_chainctl",
