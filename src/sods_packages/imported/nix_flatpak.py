@@ -26,14 +26,14 @@ from sods_packages.imported.nix_glib_networking import nix_glib_networking
 from sods.pkgs import bison
 from sods_packages.imported.nix_gpgme import nix_gpgme
 from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
-from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods.pkgs import zstd
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_dconf import nix_dconf
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
@@ -70,14 +70,14 @@ nix_flatpak = package(
     bison,
     nix_gpgme,
     nix_gsettings_desktop_schemas,
-    nix_glib,
+    nix_glib_2_90_1,
     zstd,
     nix_json_glib,
     nix_dconf,
     nix_gtk_doc,
     nix_python3,
     nix_wayland_protocols,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_gdk_pixbuf,
     nix_docbook_xsl_nons,
   ),

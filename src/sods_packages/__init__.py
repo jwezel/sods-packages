@@ -7441,9 +7441,28 @@ from sods_packages.imported.nix_flaresolverr import nix_flaresolverr
 from sods_packages.imported.nix_flarum import nix_flarum
 from sods_packages.imported.nix_flasgger import nix_flasgger
 from sods_packages.imported.nix_flashbench_unstable import nix_flashbench_unstable
+from sods_packages.imported.nix_flashmq import nix_flashmq
+from sods_packages.imported.nix_flashprint import nix_flashprint
+from sods_packages.imported.nix_flashprog import nix_flashprog
+from sods_packages.imported.nix_flashrom import nix_flashrom
 from sods_packages.imported.nix_flask import nix_flask
+from sods_packages.imported.nix_flask_unsign import nix_flask_unsign
+from sods_packages.imported.nix_flasm import nix_flasm
+from sods_packages.imported.nix_flat_remix_gnome import nix_flat_remix_gnome
+from sods_packages.imported.nix_flat_remix_gtk import nix_flat_remix_gtk
+from sods_packages.imported.nix_flat_remix_icon_theme import nix_flat_remix_icon_theme
 from sods_packages.imported.nix_flatbuffers import nix_flatbuffers
+from sods_packages.imported.nix_flatcc import nix_flatcc
+from sods_packages.imported.nix_flatito import nix_flatito
 from sods_packages.imported.nix_flatpak import nix_flatpak
+from sods_packages.imported.nix_flatpak_builder import nix_flatpak_builder
+from sods_packages.imported.nix_flatpak_builder_tools import nix_flatpak_builder_tools
+from sods_packages.imported.nix_flatpak_xdg_utils import nix_flatpak_xdg_utils
+from sods_packages.imported.nix_flatter import nix_flatter
+from sods_packages.imported.nix_flavours import nix_flavours
+from sods_packages.imported.nix_flawfinder import nix_flawfinder
+from sods_packages.imported.nix_flawz import nix_flawz
+from sods_packages.imported.nix_fldigi import nix_fldigi
 from sods_packages.imported.nix_flexc import nix_flexc
 from sods_packages.imported.nix_flexcache import nix_flexcache
 from sods_packages.imported.nix_flexparser import nix_flexparser
@@ -7485,6 +7504,7 @@ from sods_packages.imported.nix_fox import nix_fox
 from sods_packages.imported.nix_fparser import nix_fparser
 from sods_packages.imported.nix_fpc import nix_fpc
 from sods_packages.imported.nix_fpc_binary import nix_fpc_binary
+from sods_packages.imported.nix_fplll import nix_fplll
 from sods_packages.imported.nix_frameworkintegration import nix_frameworkintegration
 from sods_packages.imported.nix_free import nix_free
 from sods_packages.imported.nix_freealut import nix_freealut
@@ -7741,6 +7761,7 @@ from sods_packages.imported.nix_hackage_security import nix_hackage_security
 from sods_packages.imported.nix_hackrf import nix_hackrf
 from sods_packages.imported.nix_half import nix_half
 from sods_packages.imported.nix_hamlib import nix_hamlib
+from sods_packages.imported.nix_hamlib_4_7_2 import nix_hamlib_4_7_2
 from sods_packages.imported.nix_happy import nix_happy
 from sods_packages.imported.nix_happy_eyeballs import nix_happy_eyeballs
 from sods_packages.imported.nix_happy_eyeballs_mirage import nix_happy_eyeballs_mirage
@@ -8334,6 +8355,7 @@ from sods_packages.imported.nix_libiscsi import nix_libiscsi
 from sods_packages.imported.nix_libisofs import nix_libisofs
 from sods_packages.imported.nix_libite import nix_libite
 from sods_packages.imported.nix_libjack2 import nix_libjack2
+from sods_packages.imported.nix_libjaylink import nix_libjaylink
 from sods_packages.imported.nix_libjodycode import nix_libjodycode
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libjuice import nix_libjuice
@@ -9599,6 +9621,7 @@ from sods_packages.imported.nix_python_socks import nix_python_socks
 from sods_packages.imported.nix_python_ulid import nix_python_ulid
 from sods_packages.imported.nix_python_xlib import nix_python_xlib
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_python3_3_11_18 import nix_python3_3_11_18
 from sods_packages.imported.nix_python3_minimal import nix_python3_minimal
 from sods_packages.imported.nix_pythran import nix_pythran
 from sods_packages.imported.nix_pytz import nix_pytz
@@ -18153,9 +18176,28 @@ PACKAGES: Map[str, Package] = Map([
   ('flarum', nix_flarum),
   ('flasgger', nix_flasgger),
   ('flashbench-unstable', nix_flashbench_unstable),
+  ('flashmq', nix_flashmq),
+  ('flashprint', nix_flashprint),
+  ('flashprog', nix_flashprog),
+  ('flashrom', nix_flashrom),
   ('flask', nix_flask),
+  ('flask-unsign', nix_flask_unsign),
+  ('flasm', nix_flasm),
+  ('flat-remix-gnome', nix_flat_remix_gnome),
+  ('flat-remix-gtk', nix_flat_remix_gtk),
+  ('flat-remix-icon-theme', nix_flat_remix_icon_theme),
   ('flatbuffers', nix_flatbuffers),
+  ('flatcc', nix_flatcc),
+  ('flatito', nix_flatito),
   ('flatpak', nix_flatpak),
+  ('flatpak-builder', nix_flatpak_builder),
+  ('flatpak-builder-tools', nix_flatpak_builder_tools),
+  ('flatpak-xdg-utils', nix_flatpak_xdg_utils),
+  ('flatter', nix_flatter),
+  ('flavours', nix_flavours),
+  ('flawfinder', nix_flawfinder),
+  ('flawz', nix_flawz),
+  ('fldigi', nix_fldigi),
   ('flexc++', nix_flexc),
   ('flexcache', nix_flexcache),
   ('flexparser', nix_flexparser),
@@ -18197,6 +18239,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fparser', nix_fparser),
   ('fpc', nix_fpc),
   ('fpc-binary', nix_fpc_binary),
+  ('fplll', nix_fplll),
   ('frameworkintegration', nix_frameworkintegration),
   ('free', nix_free),
   ('freealut', nix_freealut),
@@ -18453,6 +18496,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hackrf', nix_hackrf),
   ('half', nix_half),
   ('hamlib', nix_hamlib),
+  ('hamlib-4.7.2', nix_hamlib_4_7_2),
   ('happy', nix_happy),
   ('happy-eyeballs', nix_happy_eyeballs),
   ('happy-eyeballs-mirage', nix_happy_eyeballs_mirage),
@@ -19046,6 +19090,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libisofs', nix_libisofs),
   ('libite', nix_libite),
   ('libjack2', nix_libjack2),
+  ('libjaylink', nix_libjaylink),
   ('libjodycode', nix_libjodycode),
   ('libjpeg-turbo', nix_libjpeg_turbo),
   ('libjuice', nix_libjuice),
@@ -20311,6 +20356,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-ulid', nix_python_ulid),
   ('python-xlib', nix_python_xlib),
   ('python3', nix_python3),
+  ('python3-3.11.18', nix_python3_3_11_18),
   ('python3-minimal', nix_python3_minimal),
   ('pythran', nix_pythran),
   ('pytz', nix_pytz),
