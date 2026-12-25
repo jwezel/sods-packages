@@ -9372,8 +9372,29 @@ from sods_packages.imported.nix_go_ecoflow_exporter import nix_go_ecoflow_export
 from sods_packages.imported.nix_go_enum import nix_go_enum
 from sods_packages.imported.nix_go_errorlint import nix_go_errorlint
 from sods_packages.imported.nix_go_ethereum import nix_go_ethereum
+from sods_packages.imported.nix_go_exploitdb import nix_go_exploitdb
+from sods_packages.imported.nix_go_font import nix_go_font
+from sods_packages.imported.nix_go_graft import nix_go_graft
+from sods_packages.imported.nix_go_grip import nix_go_grip
+from sods_packages.imported.nix_go_hass_agent import nix_go_hass_agent
+from sods_packages.imported.nix_go_httpbin import nix_go_httpbin
+from sods_packages.imported.nix_go_i18n import nix_go_i18n
+from sods_packages.imported.nix_go_import_lint import nix_go_import_lint
+from sods_packages.imported.nix_go_ios import nix_go_ios
+from sods_packages.imported.nix_go_jet import nix_go_jet
+from sods_packages.imported.nix_go_jira import nix_go_jira
+from sods_packages.imported.nix_go_jsonnet import nix_go_jsonnet
+from sods_packages.imported.nix_go_jsonschema import nix_go_jsonschema
+from sods_packages.imported.nix_go_judge import nix_go_judge
+from sods_packages.imported.nix_go_junit_report import nix_go_junit_report
+from sods_packages.imported.nix_go_landlock import nix_go_landlock
+from sods_packages.imported.nix_go_libp2p_daemon import nix_go_libp2p_daemon
+from sods_packages.imported.nix_go_librespot import nix_go_librespot
+from sods_packages.imported.nix_go_licence_detector import nix_go_licence_detector
+from sods_packages.imported.nix_go_license_detector import nix_go_license_detector
 from sods_packages.imported.nix_go_licenses import nix_go_licenses
 from sods_packages.imported.nix_go_md2man import nix_go_md2man
+from sods_packages.imported.nix_go_migrate import nix_go_migrate
 from sods_packages.imported.nix_go_mockery_2 import nix_go_mockery_2
 from sods_packages.imported.nix_go_swag import nix_go_swag
 from sods_packages.imported.nix_go_toolchain_alda import nix_go_toolchain_alda
@@ -22225,8 +22246,29 @@ PACKAGES: Map[str, Package] = Map([
   ('go-enum', nix_go_enum),
   ('go-errorlint', nix_go_errorlint),
   ('go-ethereum', nix_go_ethereum),
+  ('go-exploitdb', nix_go_exploitdb),
+  ('go-font', nix_go_font),
+  ('go-graft', nix_go_graft),
+  ('go-grip', nix_go_grip),
+  ('go-hass-agent', nix_go_hass_agent),
+  ('go-httpbin', nix_go_httpbin),
+  ('go-i18n', nix_go_i18n),
+  ('go-import-lint', nix_go_import_lint),
+  ('go-ios', nix_go_ios),
+  ('go-jet', nix_go_jet),
+  ('go-jira', nix_go_jira),
+  ('go-jsonnet', nix_go_jsonnet),
+  ('go-jsonschema', nix_go_jsonschema),
+  ('go-judge', nix_go_judge),
+  ('go-junit-report', nix_go_junit_report),
+  ('go-landlock', nix_go_landlock),
+  ('go-libp2p-daemon', nix_go_libp2p_daemon),
+  ('go-librespot', nix_go_librespot),
+  ('go-licence-detector', nix_go_licence_detector),
+  ('go-license-detector', nix_go_license_detector),
   ('go-licenses', nix_go_licenses),
   ('go-md2man', nix_go_md2man),
+  ('go-migrate', nix_go_migrate),
   ('go-mockery_2', nix_go_mockery_2),
   ('go-swag', nix_go_swag),
   ('go-toolchain-alda', nix_go_toolchain_alda),

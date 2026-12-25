@@ -57395,6 +57395,10 @@
     "variable": "nix_go_chromecast"
   },
   "go-containerregistry": {
+    "aliases": [
+      "crane",
+      "gcrane"
+    ],
     "attr": "go-containerregistry",
     "module": "nix_go_containerregistry",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -57472,17 +57476,143 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_ethereum"
   },
+  "go-exploitdb": {
+    "attr": "go-exploitdb",
+    "module": "nix_go_exploitdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_exploitdb"
+  },
+  "go-font": {
+    "attr": "go-font",
+    "module": "nix_go_font",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_font"
+  },
+  "go-graft": {
+    "attr": "go-graft",
+    "module": "nix_go_graft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_graft"
+  },
+  "go-grip": {
+    "attr": "go-grip",
+    "module": "nix_go_grip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_grip"
+  },
+  "go-hass-agent": {
+    "attr": "go-hass-agent",
+    "module": "nix_go_hass_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_hass_agent"
+  },
+  "go-httpbin": {
+    "attr": "go-httpbin",
+    "module": "nix_go_httpbin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_httpbin"
+  },
+  "go-i18n": {
+    "attr": "go-i18n",
+    "module": "nix_go_i18n",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_i18n"
+  },
+  "go-import-lint": {
+    "attr": "go-import-lint",
+    "module": "nix_go_import_lint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_import_lint"
+  },
+  "go-ios": {
+    "attr": "go-ios",
+    "module": "nix_go_ios",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_ios"
+  },
+  "go-jet": {
+    "attr": "go-jet",
+    "module": "nix_go_jet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_jet"
+  },
+  "go-jira": {
+    "attr": "go-jira",
+    "module": "nix_go_jira",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_jira"
+  },
+  "go-jsonnet": {
+    "attr": "go-jsonnet",
+    "module": "nix_go_jsonnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_jsonnet"
+  },
+  "go-jsonschema": {
+    "attr": "go-jsonschema",
+    "module": "nix_go_jsonschema",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_jsonschema"
+  },
+  "go-judge": {
+    "attr": "go-judge",
+    "module": "nix_go_judge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_judge"
+  },
+  "go-junit-report": {
+    "attr": "go-junit-report",
+    "module": "nix_go_junit_report",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_junit_report"
+  },
+  "go-landlock": {
+    "attr": "go-landlock",
+    "module": "nix_go_landlock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_landlock"
+  },
+  "go-libp2p-daemon": {
+    "attr": "go-libp2p-daemon",
+    "module": "nix_go_libp2p_daemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_libp2p_daemon"
+  },
+  "go-librespot": {
+    "attr": "go-librespot",
+    "module": "nix_go_librespot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_librespot"
+  },
+  "go-licence-detector": {
+    "attr": "go-licence-detector",
+    "module": "nix_go_licence_detector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_licence_detector"
+  },
+  "go-license-detector": {
+    "attr": "go-license-detector",
+    "module": "nix_go_license_detector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_license_detector"
+  },
   "go-licenses": {
-    "attr": "dependency:/nix/store/vyxcl8xppz9bv1kb6k7a8bqdimadxz0w-go-licenses-2.0.1.drv",
+    "attr": "go-licenses",
     "module": "nix_go_licenses",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_licenses"
   },
   "go-md2man": {
-    "attr": "dependency:/nix/store/dcrjhmi7hl4rk42rfph5ad4zr45kp415-go-md2man-2.0.7.drv",
+    "attr": "go-md2man",
     "module": "nix_go_md2man",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_md2man"
+  },
+  "go-migrate": {
+    "attr": "go-migrate",
+    "module": "nix_go_migrate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_migrate"
   },
   "go-mockery_2": {
     "attr": "dependency:/nix/store/ygrjs6j4p198pyi8z5659la0qfiklri1-go-mockery_2-2.53.8.drv",
