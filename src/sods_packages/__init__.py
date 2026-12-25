@@ -111,6 +111,7 @@ from sods_packages.imported.nix_AutomaticComponentToolkit import nix_AutomaticCo
 from sods_packages.imported.nix_Avalonia import nix_Avalonia
 from sods_packages.imported.nix_Avalonia_12_1_0 import nix_Avalonia_12_1_0
 from sods_packages.imported.nix_Avalonia_12_1_1 import nix_Avalonia_12_1_1
+from sods_packages.imported.nix_Avalonia_12_1_4 import nix_Avalonia_12_1_4
 from sods_packages.imported.nix_Avalonia_Angle_Windows_Natives import nix_Avalonia_Angle_Windows_Natives
 from sods_packages.imported.nix_Avalonia_Angle_Windows_Natives_2_1_27548_20260419 import nix_Avalonia_Angle_Windows_Natives_2_1_27548_20260419
 from sods_packages.imported.nix_Avalonia_AvaloniaEdit import nix_Avalonia_AvaloniaEdit
@@ -120,29 +121,39 @@ from sods_packages.imported.nix_Avalonia_Controls_DataGrid import nix_Avalonia_C
 from sods_packages.imported.nix_Avalonia_Controls_DataGrid_12_1_2 import nix_Avalonia_Controls_DataGrid_12_1_2
 from sods_packages.imported.nix_Avalonia_Desktop import nix_Avalonia_Desktop
 from sods_packages.imported.nix_Avalonia_Desktop_12_1_1 import nix_Avalonia_Desktop_12_1_1
+from sods_packages.imported.nix_Avalonia_Desktop_12_1_4 import nix_Avalonia_Desktop_12_1_4
 from sods_packages.imported.nix_Avalonia_Diagnostics import nix_Avalonia_Diagnostics
 from sods_packages.imported.nix_Avalonia_Fonts_Inter import nix_Avalonia_Fonts_Inter
 from sods_packages.imported.nix_Avalonia_FreeDesktop import nix_Avalonia_FreeDesktop
 from sods_packages.imported.nix_Avalonia_FreeDesktop_12_1_1 import nix_Avalonia_FreeDesktop_12_1_1
+from sods_packages.imported.nix_Avalonia_FreeDesktop_12_1_4 import nix_Avalonia_FreeDesktop_12_1_4
 from sods_packages.imported.nix_Avalonia_FreeDesktop_AtSpi import nix_Avalonia_FreeDesktop_AtSpi
 from sods_packages.imported.nix_Avalonia_FreeDesktop_AtSpi_12_1_1 import nix_Avalonia_FreeDesktop_AtSpi_12_1_1
+from sods_packages.imported.nix_Avalonia_FreeDesktop_AtSpi_12_1_4 import nix_Avalonia_FreeDesktop_AtSpi_12_1_4
 from sods_packages.imported.nix_Avalonia_HarfBuzz import nix_Avalonia_HarfBuzz
 from sods_packages.imported.nix_Avalonia_HarfBuzz_12_1_1 import nix_Avalonia_HarfBuzz_12_1_1
+from sods_packages.imported.nix_Avalonia_HarfBuzz_12_1_4 import nix_Avalonia_HarfBuzz_12_1_4
 from sods_packages.imported.nix_Avalonia_Markup_Xaml_Loader import nix_Avalonia_Markup_Xaml_Loader
 from sods_packages.imported.nix_Avalonia_Native import nix_Avalonia_Native
 from sods_packages.imported.nix_Avalonia_Native_12_1_1 import nix_Avalonia_Native_12_1_1
+from sods_packages.imported.nix_Avalonia_Native_12_1_4 import nix_Avalonia_Native_12_1_4
 from sods_packages.imported.nix_Avalonia_Remote_Protocol import nix_Avalonia_Remote_Protocol
 from sods_packages.imported.nix_Avalonia_Remote_Protocol_12_1_1 import nix_Avalonia_Remote_Protocol_12_1_1
+from sods_packages.imported.nix_Avalonia_Remote_Protocol_12_1_4 import nix_Avalonia_Remote_Protocol_12_1_4
 from sods_packages.imported.nix_Avalonia_Skia import nix_Avalonia_Skia
 from sods_packages.imported.nix_Avalonia_Skia_12_1_1 import nix_Avalonia_Skia_12_1_1
+from sods_packages.imported.nix_Avalonia_Skia_12_1_4 import nix_Avalonia_Skia_12_1_4
 from sods_packages.imported.nix_Avalonia_Themes_Fluent import nix_Avalonia_Themes_Fluent
 from sods_packages.imported.nix_Avalonia_Themes_Fluent_12_1_1 import nix_Avalonia_Themes_Fluent_12_1_1
+from sods_packages.imported.nix_Avalonia_Themes_Fluent_12_1_4 import nix_Avalonia_Themes_Fluent_12_1_4
 from sods_packages.imported.nix_Avalonia_Themes_Simple import nix_Avalonia_Themes_Simple
 from sods_packages.imported.nix_Avalonia_Wayland import nix_Avalonia_Wayland
 from sods_packages.imported.nix_Avalonia_Win32 import nix_Avalonia_Win32
 from sods_packages.imported.nix_Avalonia_Win32_12_1_1 import nix_Avalonia_Win32_12_1_1
+from sods_packages.imported.nix_Avalonia_Win32_12_1_4 import nix_Avalonia_Win32_12_1_4
 from sods_packages.imported.nix_Avalonia_X11 import nix_Avalonia_X11
 from sods_packages.imported.nix_Avalonia_X11_12_1_1 import nix_Avalonia_X11_12_1_1
+from sods_packages.imported.nix_Avalonia_X11_12_1_4 import nix_Avalonia_X11_12_1_4
 from sods_packages.imported.nix_AvaloniaUI_DiagnosticsSupport import nix_AvaloniaUI_DiagnosticsSupport
 from sods_packages.imported.nix_Azure_Bicep_Internal_RoslynAnalyzers import nix_Azure_Bicep_Internal_RoslynAnalyzers
 from sods_packages.imported.nix_Azure_Bicep_Types import nix_Azure_Bicep_Types
@@ -826,10 +837,14 @@ from sods_packages.imported.nix_Microsoft_IO_RecyclableMemoryStream import nix_M
 from sods_packages.imported.nix_Microsoft_Identity_Abstractions import nix_Microsoft_Identity_Abstractions
 from sods_packages.imported.nix_Microsoft_Identity_Client import nix_Microsoft_Identity_Client
 from sods_packages.imported.nix_Microsoft_Identity_Client_4_76_0 import nix_Microsoft_Identity_Client_4_76_0
+from sods_packages.imported.nix_Microsoft_Identity_Client_4_91_1 import nix_Microsoft_Identity_Client_4_91_1
 from sods_packages.imported.nix_Microsoft_Identity_Client_Broker import nix_Microsoft_Identity_Client_Broker
+from sods_packages.imported.nix_Microsoft_Identity_Client_Broker_4_91_1 import nix_Microsoft_Identity_Client_Broker_4_91_1
 from sods_packages.imported.nix_Microsoft_Identity_Client_Extensions_Msal import nix_Microsoft_Identity_Client_Extensions_Msal
 from sods_packages.imported.nix_Microsoft_Identity_Client_Extensions_Msal_4_76_0 import nix_Microsoft_Identity_Client_Extensions_Msal_4_76_0
+from sods_packages.imported.nix_Microsoft_Identity_Client_Extensions_Msal_4_91_1 import nix_Microsoft_Identity_Client_Extensions_Msal_4_91_1
 from sods_packages.imported.nix_Microsoft_Identity_Client_NativeInterop import nix_Microsoft_Identity_Client_NativeInterop
+from sods_packages.imported.nix_Microsoft_Identity_Client_NativeInterop_0_20_6 import nix_Microsoft_Identity_Client_NativeInterop_0_20_6
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions import nix_Microsoft_IdentityModel_Abstractions
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_6_35_0 import nix_Microsoft_IdentityModel_Abstractions_6_35_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_17_0 import nix_Microsoft_IdentityModel_Abstractions_8_17_0
@@ -1230,7 +1245,9 @@ from sods_packages.imported.nix_SpFFT import nix_SpFFT
 from sods_packages.imported.nix_Specio import nix_Specio
 from sods_packages.imported.nix_Specio_Library_Path_Tiny import nix_Specio_Library_Path_Tiny
 from sods_packages.imported.nix_Spectre_Console import nix_Spectre_Console
+from sods_packages.imported.nix_Spectre_Console_0_57_2 import nix_Spectre_Console_0_57_2
 from sods_packages.imported.nix_Spectre_Console_Ansi import nix_Spectre_Console_Ansi
+from sods_packages.imported.nix_Spectre_Console_Ansi_0_57_2 import nix_Spectre_Console_Ansi_0_57_2
 from sods_packages.imported.nix_Spectre_Console_Testing import nix_Spectre_Console_Testing
 from sods_packages.imported.nix_Sprache_StrongNamed import nix_Sprache_StrongNamed
 from sods_packages.imported.nix_SshNet_Agent import nix_SshNet_Agent
@@ -8716,6 +8733,26 @@ from sods_packages.imported.nix_git_bars import nix_git_bars
 from sods_packages.imported.nix_git_big_picture import nix_git_big_picture
 from sods_packages.imported.nix_git_branchless import nix_git_branchless
 from sods_packages.imported.nix_git_brunch import nix_git_brunch
+from sods_packages.imported.nix_git_bug import nix_git_bug
+from sods_packages.imported.nix_git_bug_migration import nix_git_bug_migration
+from sods_packages.imported.nix_git_buildpackage import nix_git_buildpackage
+from sods_packages.imported.nix_git_cache import nix_git_cache
+from sods_packages.imported.nix_git_chain import nix_git_chain
+from sods_packages.imported.nix_git_chglog import nix_git_chglog
+from sods_packages.imported.nix_git_cinnabar import nix_git_cinnabar
+from sods_packages.imported.nix_git_cliff import nix_git_cliff
+from sods_packages.imported.nix_git_codereview import nix_git_codereview
+from sods_packages.imported.nix_git_cola import nix_git_cola
+from sods_packages.imported.nix_git_conventional_commits import nix_git_conventional_commits
+from sods_packages.imported.nix_git_crecord import nix_git_crecord
+from sods_packages.imported.nix_git_credential_aol import nix_git_credential_aol
+from sods_packages.imported.nix_git_credential_email import nix_git_credential_email
+from sods_packages.imported.nix_git_credential_gmail import nix_git_credential_gmail
+from sods_packages.imported.nix_git_credential_gopass import nix_git_credential_gopass
+from sods_packages.imported.nix_git_credential_keepassxc import nix_git_credential_keepassxc
+from sods_packages.imported.nix_git_credential_manager import nix_git_credential_manager
+from sods_packages.imported.nix_git_credential_oauth import nix_git_credential_oauth
+from sods_packages.imported.nix_git_credential_outlook import nix_git_credential_outlook
 from sods_packages.imported.nix_git_lfs import nix_git_lfs
 from sods_packages.imported.nix_git_minimal import nix_git_minimal
 from sods_packages.imported.nix_gitdb import nix_gitdb
@@ -8792,6 +8829,7 @@ from sods_packages.imported.nix_google_auth import nix_google_auth
 from sods_packages.imported.nix_google_cloud_cpp import nix_google_cloud_cpp
 from sods_packages.imported.nix_google_re2 import nix_google_re2
 from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_gopass import nix_gopass
 from sods_packages.imported.nix_gotestsum import nix_gotestsum
 from sods_packages.imported.nix_gpac import nix_gpac
 from sods_packages.imported.nix_gperf import nix_gperf
@@ -10556,6 +10594,7 @@ from sods_packages.imported.nix_persistent_template import nix_persistent_templa
 from sods_packages.imported.nix_persistent_test import nix_persistent_test
 from sods_packages.imported.nix_petsc import nix_petsc
 from sods_packages.imported.nix_pexpect import nix_pexpect
+from sods_packages.imported.nix_pgpy import nix_pgpy
 from sods_packages.imported.nix_phonenumbers import nix_phonenumbers
 from sods_packages.imported.nix_php import nix_php
 from sods_packages.imported.nix_physfs import nix_physfs
@@ -12208,6 +12247,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia', nix_Avalonia),
   ('Avalonia-12.1.0', nix_Avalonia_12_1_0),
   ('Avalonia-12.1.1', nix_Avalonia_12_1_1),
+  ('Avalonia-12.1.4', nix_Avalonia_12_1_4),
   ('Avalonia.Angle.Windows.Natives', nix_Avalonia_Angle_Windows_Natives),
   ('Avalonia.Angle.Windows.Natives-2.1.27548.20260419', nix_Avalonia_Angle_Windows_Natives_2_1_27548_20260419),
   ('Avalonia.AvaloniaEdit', nix_Avalonia_AvaloniaEdit),
@@ -12217,29 +12257,39 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia.Controls.DataGrid-12.1.2', nix_Avalonia_Controls_DataGrid_12_1_2),
   ('Avalonia.Desktop', nix_Avalonia_Desktop),
   ('Avalonia.Desktop-12.1.1', nix_Avalonia_Desktop_12_1_1),
+  ('Avalonia.Desktop-12.1.4', nix_Avalonia_Desktop_12_1_4),
   ('Avalonia.Diagnostics', nix_Avalonia_Diagnostics),
   ('Avalonia.Fonts.Inter', nix_Avalonia_Fonts_Inter),
   ('Avalonia.FreeDesktop', nix_Avalonia_FreeDesktop),
   ('Avalonia.FreeDesktop-12.1.1', nix_Avalonia_FreeDesktop_12_1_1),
+  ('Avalonia.FreeDesktop-12.1.4', nix_Avalonia_FreeDesktop_12_1_4),
   ('Avalonia.FreeDesktop.AtSpi', nix_Avalonia_FreeDesktop_AtSpi),
   ('Avalonia.FreeDesktop.AtSpi-12.1.1', nix_Avalonia_FreeDesktop_AtSpi_12_1_1),
+  ('Avalonia.FreeDesktop.AtSpi-12.1.4', nix_Avalonia_FreeDesktop_AtSpi_12_1_4),
   ('Avalonia.HarfBuzz', nix_Avalonia_HarfBuzz),
   ('Avalonia.HarfBuzz-12.1.1', nix_Avalonia_HarfBuzz_12_1_1),
+  ('Avalonia.HarfBuzz-12.1.4', nix_Avalonia_HarfBuzz_12_1_4),
   ('Avalonia.Markup.Xaml.Loader', nix_Avalonia_Markup_Xaml_Loader),
   ('Avalonia.Native', nix_Avalonia_Native),
   ('Avalonia.Native-12.1.1', nix_Avalonia_Native_12_1_1),
+  ('Avalonia.Native-12.1.4', nix_Avalonia_Native_12_1_4),
   ('Avalonia.Remote.Protocol', nix_Avalonia_Remote_Protocol),
   ('Avalonia.Remote.Protocol-12.1.1', nix_Avalonia_Remote_Protocol_12_1_1),
+  ('Avalonia.Remote.Protocol-12.1.4', nix_Avalonia_Remote_Protocol_12_1_4),
   ('Avalonia.Skia', nix_Avalonia_Skia),
   ('Avalonia.Skia-12.1.1', nix_Avalonia_Skia_12_1_1),
+  ('Avalonia.Skia-12.1.4', nix_Avalonia_Skia_12_1_4),
   ('Avalonia.Themes.Fluent', nix_Avalonia_Themes_Fluent),
   ('Avalonia.Themes.Fluent-12.1.1', nix_Avalonia_Themes_Fluent_12_1_1),
+  ('Avalonia.Themes.Fluent-12.1.4', nix_Avalonia_Themes_Fluent_12_1_4),
   ('Avalonia.Themes.Simple', nix_Avalonia_Themes_Simple),
   ('Avalonia.Wayland', nix_Avalonia_Wayland),
   ('Avalonia.Win32', nix_Avalonia_Win32),
   ('Avalonia.Win32-12.1.1', nix_Avalonia_Win32_12_1_1),
+  ('Avalonia.Win32-12.1.4', nix_Avalonia_Win32_12_1_4),
   ('Avalonia.X11', nix_Avalonia_X11),
   ('Avalonia.X11-12.1.1', nix_Avalonia_X11_12_1_1),
+  ('Avalonia.X11-12.1.4', nix_Avalonia_X11_12_1_4),
   ('AvaloniaUI.DiagnosticsSupport', nix_AvaloniaUI_DiagnosticsSupport),
   ('Azure.Bicep.Internal.RoslynAnalyzers', nix_Azure_Bicep_Internal_RoslynAnalyzers),
   ('Azure.Bicep.Types', nix_Azure_Bicep_Types),
@@ -12923,10 +12973,14 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Identity.Abstractions', nix_Microsoft_Identity_Abstractions),
   ('Microsoft.Identity.Client', nix_Microsoft_Identity_Client),
   ('Microsoft.Identity.Client-4.76.0', nix_Microsoft_Identity_Client_4_76_0),
+  ('Microsoft.Identity.Client-4.91.1', nix_Microsoft_Identity_Client_4_91_1),
   ('Microsoft.Identity.Client.Broker', nix_Microsoft_Identity_Client_Broker),
+  ('Microsoft.Identity.Client.Broker-4.91.1', nix_Microsoft_Identity_Client_Broker_4_91_1),
   ('Microsoft.Identity.Client.Extensions.Msal', nix_Microsoft_Identity_Client_Extensions_Msal),
   ('Microsoft.Identity.Client.Extensions.Msal-4.76.0', nix_Microsoft_Identity_Client_Extensions_Msal_4_76_0),
+  ('Microsoft.Identity.Client.Extensions.Msal-4.91.1', nix_Microsoft_Identity_Client_Extensions_Msal_4_91_1),
   ('Microsoft.Identity.Client.NativeInterop', nix_Microsoft_Identity_Client_NativeInterop),
+  ('Microsoft.Identity.Client.NativeInterop-0.20.6', nix_Microsoft_Identity_Client_NativeInterop_0_20_6),
   ('Microsoft.IdentityModel.Abstractions', nix_Microsoft_IdentityModel_Abstractions),
   ('Microsoft.IdentityModel.Abstractions-6.35.0', nix_Microsoft_IdentityModel_Abstractions_6_35_0),
   ('Microsoft.IdentityModel.Abstractions-8.17.0', nix_Microsoft_IdentityModel_Abstractions_8_17_0),
@@ -13327,7 +13381,9 @@ PACKAGES: Map[str, Package] = Map([
   ('Specio', nix_Specio),
   ('Specio-Library-Path-Tiny', nix_Specio_Library_Path_Tiny),
   ('Spectre.Console', nix_Spectre_Console),
+  ('Spectre.Console-0.57.2', nix_Spectre_Console_0_57_2),
   ('Spectre.Console.Ansi', nix_Spectre_Console_Ansi),
+  ('Spectre.Console.Ansi-0.57.2', nix_Spectre_Console_Ansi_0_57_2),
   ('Spectre.Console.Testing', nix_Spectre_Console_Testing),
   ('Sprache.StrongNamed', nix_Sprache_StrongNamed),
   ('SshNet.Agent', nix_SshNet_Agent),
@@ -20813,6 +20869,26 @@ PACKAGES: Map[str, Package] = Map([
   ('git-big-picture', nix_git_big_picture),
   ('git-branchless', nix_git_branchless),
   ('git-brunch', nix_git_brunch),
+  ('git-bug', nix_git_bug),
+  ('git-bug-migration', nix_git_bug_migration),
+  ('git-buildpackage', nix_git_buildpackage),
+  ('git-cache', nix_git_cache),
+  ('git-chain', nix_git_chain),
+  ('git-chglog', nix_git_chglog),
+  ('git-cinnabar', nix_git_cinnabar),
+  ('git-cliff', nix_git_cliff),
+  ('git-codereview', nix_git_codereview),
+  ('git-cola', nix_git_cola),
+  ('git-conventional-commits', nix_git_conventional_commits),
+  ('git-crecord', nix_git_crecord),
+  ('git-credential-aol', nix_git_credential_aol),
+  ('git-credential-email', nix_git_credential_email),
+  ('git-credential-gmail', nix_git_credential_gmail),
+  ('git-credential-gopass', nix_git_credential_gopass),
+  ('git-credential-keepassxc', nix_git_credential_keepassxc),
+  ('git-credential-manager', nix_git_credential_manager),
+  ('git-credential-oauth', nix_git_credential_oauth),
+  ('git-credential-outlook', nix_git_credential_outlook),
   ('git-lfs', nix_git_lfs),
   ('git-minimal', nix_git_minimal),
   ('gitdb', nix_gitdb),
@@ -20889,6 +20965,7 @@ PACKAGES: Map[str, Package] = Map([
   ('google-cloud-cpp', nix_google_cloud_cpp),
   ('google-re2', nix_google_re2),
   ('googleapis-common-protos', nix_googleapis_common_protos),
+  ('gopass', nix_gopass),
   ('gotestsum', nix_gotestsum),
   ('gpac', nix_gpac),
   ('gperf', nix_gperf),
@@ -22653,6 +22730,7 @@ PACKAGES: Map[str, Package] = Map([
   ('persistent-test', nix_persistent_test),
   ('petsc', nix_petsc),
   ('pexpect', nix_pexpect),
+  ('pgpy', nix_pgpy),
   ('phonenumbers', nix_phonenumbers),
   ('php', nix_php),
   ('physfs', nix_physfs),
