@@ -2183,6 +2183,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Flootty"
   },
+  "Fluent-icon-theme": {
+    "attr": "fluent-icon-theme",
+    "module": "nix_Fluent_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Fluent_icon_theme"
+  },
   "FluentAssertions": {
     "attr": "dependency:/nix/store/vp98wr0ynj8l6dnf7jcjz7ym9f1m1mai-FluentAssertions-5.9.0.drv",
     "module": "nix_FluentAssertions",
@@ -45956,8 +45962,25 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flpsed"
   },
+  "flrig": {
+    "attr": "flrig",
+    "module": "nix_flrig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flrig"
+  },
   "fltk": {
-    "attr": "dependency:/nix/store/ji1px2dqd73zbpadd549aniqqrm2irkq-fltk-1.3.11.drv",
+    "aliases": [
+      "fltk-minimal",
+      "fltk13",
+      "fltk13-minimal",
+      "fltk14",
+      "fltk14-minimal",
+      "fltk_1_3",
+      "fltk_1_3-minimal",
+      "fltk_1_4",
+      "fltk_1_4-minimal"
+    ],
+    "attr": "fltk",
     "module": "nix_fltk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fltk"
@@ -45968,11 +45991,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fltk_1_4_5"
   },
+  "fltrator": {
+    "attr": "fltrator",
+    "module": "nix_fltrator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fltrator"
+  },
+  "fltrdr": {
+    "attr": "fltrdr",
+    "module": "nix_fltrdr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fltrdr"
+  },
+  "fluent-bit": {
+    "attr": "fluent-bit",
+    "module": "nix_fluent_bit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluent_bit"
+  },
+  "fluent-gtk-theme": {
+    "attr": "fluent-gtk-theme",
+    "module": "nix_fluent_gtk_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluent_gtk_theme"
+  },
+  "fluent-reader": {
+    "attr": "fluent-reader",
+    "module": "nix_fluent_reader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluent_reader"
+  },
+  "fluentd": {
+    "attr": "fluentd",
+    "module": "nix_fluentd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluentd"
+  },
+  "fluere": {
+    "attr": "fluere",
+    "module": "nix_fluere",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluere"
+  },
+  "fluffychat-linux": {
+    "attr": "fluffychat",
+    "module": "nix_fluffychat_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluffychat_linux"
+  },
+  "fluffychat-web": {
+    "attr": "fluffychat-web",
+    "module": "nix_fluffychat_web",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluffychat_web"
+  },
+  "fluida-lv2": {
+    "attr": "fluida-lv2",
+    "module": "nix_fluida_lv2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluida_lv2"
+  },
+  "fluidd": {
+    "attr": "fluidd",
+    "module": "nix_fluidd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluidd"
+  },
   "fluidsynth": {
-    "attr": "dependency:/nix/store/nky39jg3230mxarc85x4paq8c3f4865w-fluidsynth-2.5.6.drv",
+    "attr": "fluidsynth",
     "module": "nix_fluidsynth",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fluidsynth"
+  },
+  "flutter-wrapped": {
+    "attr": "flutter",
+    "module": "nix_flutter_wrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flutter_wrapped"
   },
   "flux": {
     "attr": "dependency:/nix/store/303c21kxx823lzxdgpl2r39dgms2mky5-flux-2013-09-20.drv",
@@ -48589,6 +48684,12 @@
     "module": "nix_icu4c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_icu4c"
+  },
+  "icu4c-63.1": {
+    "attr": "dependency:/nix/store/h5awgafcimzi878p96kwymg79qg3vn2r-icu4c-63.1.drv",
+    "module": "nix_icu4c_63_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icu4c_63_1"
   },
   "icu4c-73.2": {
     "attr": "dependency:/nix/store/zqs4s92hzcy8aj3rfp1mhannciz22v8l-icu4c-73.2.drv",

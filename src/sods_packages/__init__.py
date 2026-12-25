@@ -367,6 +367,7 @@ from sods_packages.imported.nix_File_chdir import nix_File_chdir
 from sods_packages.imported.nix_File_pushd import nix_File_pushd
 from sods_packages.imported.nix_FlameGraph import nix_FlameGraph
 from sods_packages.imported.nix_Flootty import nix_Flootty
+from sods_packages.imported.nix_Fluent_icon_theme import nix_Fluent_icon_theme
 from sods_packages.imported.nix_FluentAssertions import nix_FluentAssertions
 from sods_packages.imported.nix_FluentAssertions_6_12_2 import nix_FluentAssertions_6_12_2
 from sods_packages.imported.nix_FluentFTP import nix_FluentFTP
@@ -7519,9 +7520,22 @@ from sods_packages.imported.nix_flowblade import nix_flowblade
 from sods_packages.imported.nix_flowgger import nix_flowgger
 from sods_packages.imported.nix_flowtime import nix_flowtime
 from sods_packages.imported.nix_flpsed import nix_flpsed
+from sods_packages.imported.nix_flrig import nix_flrig
 from sods_packages.imported.nix_fltk import nix_fltk
 from sods_packages.imported.nix_fltk_1_4_5 import nix_fltk_1_4_5
+from sods_packages.imported.nix_fltrator import nix_fltrator
+from sods_packages.imported.nix_fltrdr import nix_fltrdr
+from sods_packages.imported.nix_fluent_bit import nix_fluent_bit
+from sods_packages.imported.nix_fluent_gtk_theme import nix_fluent_gtk_theme
+from sods_packages.imported.nix_fluent_reader import nix_fluent_reader
+from sods_packages.imported.nix_fluentd import nix_fluentd
+from sods_packages.imported.nix_fluere import nix_fluere
+from sods_packages.imported.nix_fluffychat_linux import nix_fluffychat_linux
+from sods_packages.imported.nix_fluffychat_web import nix_fluffychat_web
+from sods_packages.imported.nix_fluida_lv2 import nix_fluida_lv2
+from sods_packages.imported.nix_fluidd import nix_fluidd
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
+from sods_packages.imported.nix_flutter_wrapped import nix_flutter_wrapped
 from sods_packages.imported.nix_flux import nix_flux
 from sods_packages.imported.nix_fluxbox import nix_fluxbox
 from sods_packages.imported.nix_fmlist import nix_fmlist
@@ -7958,6 +7972,7 @@ from sods_packages.imported.nix_icmake import nix_icmake
 from sods_packages.imported.nix_icoextract import nix_icoextract
 from sods_packages.imported.nix_icoutils import nix_icoutils
 from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_icu4c_63_1 import nix_icu4c_63_1
 from sods_packages.imported.nix_icu4c_73_2 import nix_icu4c_73_2
 from sods_packages.imported.nix_id import nix_id
 from sods_packages.imported.nix_id3lib import nix_id3lib
@@ -11176,6 +11191,7 @@ PACKAGES: Map[str, Package] = Map([
   ('File-pushd', nix_File_pushd),
   ('FlameGraph', nix_FlameGraph),
   ('Flootty', nix_Flootty),
+  ('Fluent-icon-theme', nix_Fluent_icon_theme),
   ('FluentAssertions', nix_FluentAssertions),
   ('FluentAssertions-6.12.2', nix_FluentAssertions_6_12_2),
   ('FluentFTP', nix_FluentFTP),
@@ -18328,9 +18344,22 @@ PACKAGES: Map[str, Package] = Map([
   ('flowgger', nix_flowgger),
   ('flowtime', nix_flowtime),
   ('flpsed', nix_flpsed),
+  ('flrig', nix_flrig),
   ('fltk', nix_fltk),
   ('fltk-1.4.5', nix_fltk_1_4_5),
+  ('fltrator', nix_fltrator),
+  ('fltrdr', nix_fltrdr),
+  ('fluent-bit', nix_fluent_bit),
+  ('fluent-gtk-theme', nix_fluent_gtk_theme),
+  ('fluent-reader', nix_fluent_reader),
+  ('fluentd', nix_fluentd),
+  ('fluere', nix_fluere),
+  ('fluffychat-linux', nix_fluffychat_linux),
+  ('fluffychat-web', nix_fluffychat_web),
+  ('fluida-lv2', nix_fluida_lv2),
+  ('fluidd', nix_fluidd),
   ('fluidsynth', nix_fluidsynth),
+  ('flutter-wrapped', nix_flutter_wrapped),
   ('flux', nix_flux),
   ('fluxbox', nix_fluxbox),
   ('fmlist', nix_fmlist),
@@ -18767,6 +18796,7 @@ PACKAGES: Map[str, Package] = Map([
   ('icoextract', nix_icoextract),
   ('icoutils', nix_icoutils),
   ('icu4c', nix_icu4c),
+  ('icu4c-63.1', nix_icu4c_63_1),
   ('icu4c-73.2', nix_icu4c_73_2),
   ('id', nix_id),
   ('id3lib', nix_id3lib),

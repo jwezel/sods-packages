@@ -8,7 +8,6 @@ from sods_packages.imported.nix_libjack2 import nix_libjack2
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_gcc import nix_gcc
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 
 nix_fluidsynth = package(
@@ -31,7 +30,6 @@ nix_fluidsynth = package(
     nix_libpulseaudio,
     nix_gcc,
     nix_libsndfile,
-    nix_cmake,
     nix_alsa_lib,
   ),
   impure_host_toolchain=True,
