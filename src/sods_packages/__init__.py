@@ -8992,15 +8992,28 @@ from sods_packages.imported.nix_gladtex import nix_gladtex
 from sods_packages.imported.nix_glamoroustoolkit import nix_glamoroustoolkit
 from sods_packages.imported.nix_glance import nix_glance
 from sods_packages.imported.nix_glance_agent import nix_glance_agent
+from sods_packages.imported.nix_glances import nix_glances
+from sods_packages.imported.nix_glasgow import nix_glasgow
+from sods_packages.imported.nix_glasskube import nix_glasskube
+from sods_packages.imported.nix_glasstty_ttf import nix_glasstty_ttf
+from sods_packages.imported.nix_glauth import nix_glauth
+from sods_packages.imported.nix_glava import nix_glava
+from sods_packages.imported.nix_glaxnimate import nix_glaxnimate
 from sods_packages.imported.nix_glaze import nix_glaze
+from sods_packages.imported.nix_glbinding import nix_glbinding
+from sods_packages.imported.nix_glci import nix_glci
+from sods_packages.imported.nix_gle import nix_gle
+from sods_packages.imported.nix_gleam import nix_gleam
 from sods_packages.imported.nix_glee import nix_glee
 from sods_packages.imported.nix_glew import nix_glew
 from sods_packages.imported.nix_glfw import nix_glfw
+from sods_packages.imported.nix_glfw_minecraft import nix_glfw_minecraft
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_glib_networking import nix_glib_networking
 from sods_packages.imported.nix_glib_testing import nix_glib_testing
 from sods_packages.imported.nix_glibc import nix_glibc
+from sods_packages.imported.nix_glibc_info import nix_glibc_info
 from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_glibmm import nix_glibmm
 from sods_packages.imported.nix_glibmm_2_90_0 import nix_glibmm_2_90_0
@@ -21377,15 +21390,28 @@ PACKAGES: Map[str, Package] = Map([
   ('glamoroustoolkit', nix_glamoroustoolkit),
   ('glance', nix_glance),
   ('glance-agent', nix_glance_agent),
+  ('glances', nix_glances),
+  ('glasgow', nix_glasgow),
+  ('glasskube', nix_glasskube),
+  ('glasstty-ttf', nix_glasstty_ttf),
+  ('glauth', nix_glauth),
+  ('glava', nix_glava),
+  ('glaxnimate', nix_glaxnimate),
   ('glaze', nix_glaze),
+  ('glbinding', nix_glbinding),
+  ('glci', nix_glci),
+  ('gle', nix_gle),
+  ('gleam', nix_gleam),
   ('glee', nix_glee),
   ('glew', nix_glew),
   ('glfw', nix_glfw),
+  ('glfw-minecraft', nix_glfw_minecraft),
   ('glib', nix_glib),
   ('glib-2.90.1', nix_glib_2_90_1),
   ('glib-networking', nix_glib_networking),
   ('glib-testing', nix_glib_testing),
   ('glibc', nix_glibc),
+  ('glibc-info', nix_glibc_info),
   ('glibc-locales', nix_glibc_locales),
   ('glibmm', nix_glibmm),
   ('glibmm-2.90.0', nix_glibmm_2_90_0),

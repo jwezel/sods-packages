@@ -4,7 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
@@ -22,7 +22,7 @@ nix_glib_testing = package(
   build_system=meson_build_system,
   outputs=('out', 'dev', 'devdoc', 'installedTests'),
   inputs=(
-    nix_docbook_xml,
+    nix_docbook_xml_4_3,
     nix_glib,
     nix_gtk_doc,
     nix_docbook_xsl_nons,

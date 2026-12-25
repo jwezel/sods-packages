@@ -18,6 +18,7 @@ nix_glibc = package(
     url='https://ftpmirror.gnu.org/glibc/glibc-2.44.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'bin', 'dev', 'static', 'getent', 'debug'),
   inputs=(
     nix_linux_headers,

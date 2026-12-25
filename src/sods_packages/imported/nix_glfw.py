@@ -13,7 +13,6 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_libxcursor import nix_libxcursor
 from sods_packages.imported.nix_libxxf86vm import nix_libxxf86vm
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_libxi import nix_libxi
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
@@ -40,7 +39,6 @@ nix_glfw = package(
     nix_libglvnd,
     nix_libxcursor,
     nix_libxxf86vm,
-    nix_cmake,
     nix_libxi,
     nix_wayland_protocols,
     nix_libxinerama,

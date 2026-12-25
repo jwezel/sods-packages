@@ -6,7 +6,6 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_glu import nix_glu
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_libxi import nix_libxi
 
@@ -24,7 +23,6 @@ nix_glew = package(
   inputs=(
     nix_libxext,
     nix_glu,
-    nix_cmake,
     nix_libxmu,
     nix_libxi,
   ),

@@ -55134,32 +55134,112 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glance_agent"
   },
+  "glances": {
+    "attr": "glances",
+    "module": "nix_glances",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glances"
+  },
+  "glasgow": {
+    "attr": "glasgow",
+    "module": "nix_glasgow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glasgow"
+  },
+  "glasskube": {
+    "attr": "glasskube",
+    "module": "nix_glasskube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glasskube"
+  },
+  "glasstty-ttf": {
+    "attr": "glasstty-ttf",
+    "module": "nix_glasstty_ttf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glasstty_ttf"
+  },
+  "glauth": {
+    "attr": "glauth",
+    "module": "nix_glauth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glauth"
+  },
+  "glava": {
+    "attr": "glava",
+    "module": "nix_glava",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glava"
+  },
+  "glaxnimate": {
+    "attr": "glaxnimate",
+    "module": "nix_glaxnimate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glaxnimate"
+  },
   "glaze": {
-    "attr": "dependency:/nix/store/ym8gvijypf0hgpqiwh0vd8zgc9phn38w-glaze-9.0.0.drv",
+    "attr": "glaze",
     "module": "nix_glaze",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glaze"
   },
+  "glbinding": {
+    "attr": "glbinding",
+    "module": "nix_glbinding",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glbinding"
+  },
+  "glci": {
+    "attr": "glci",
+    "module": "nix_glci",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glci"
+  },
+  "gle": {
+    "attr": "gle",
+    "module": "nix_gle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gle"
+  },
+  "gleam": {
+    "attr": "gleam",
+    "module": "nix_gleam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gleam"
+  },
   "glee": {
-    "attr": "dependency:/nix/store/npkshj76ka4d8xhl9f0hz68z85fg2i2s-glee-20170205-f727ec7.drv",
+    "attr": "glee",
     "module": "nix_glee",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glee"
   },
   "glew": {
-    "attr": "dependency:/nix/store/gc91n5d364m3qf4358wqn0rsd63qi48i-glew-2.3.1.drv",
+    "aliases": [
+      "glew110",
+      "glew_1_10"
+    ],
+    "attr": "glew",
     "module": "nix_glew",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glew"
   },
   "glfw": {
-    "attr": "dependency:/nix/store/fibf5i0d5qn92djp4qlpi3j7m4ryws47-glfw-3.4.drv",
+    "aliases": [
+      "glfw2",
+      "glfw3"
+    ],
+    "attr": "glfw",
     "module": "nix_glfw",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glfw"
   },
+  "glfw-minecraft": {
+    "attr": "glfw3-minecraft",
+    "module": "nix_glfw_minecraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glfw_minecraft"
+  },
   "glib": {
-    "attr": "dependency:local/glib-2.82.4",
+    "attr": "glib",
     "module": "nix_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glib"
@@ -55171,26 +55251,28 @@
     "variable": "nix_glib_2_90_1"
   },
   "glib-networking": {
-    "attr": "dependency:/nix/store/pmbs3sxrlpdaxr8277gvvkpay5r6yhic-glib-networking-2.90.0.drv",
+    "attr": "glib-networking",
     "module": "nix_glib_networking",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glib_networking"
   },
   "glib-testing": {
-    "attr": "dependency:/nix/store/i4r9zw2ki07n312r6p0ch5j3izaqp87y-glib-testing-0.2.0.drv",
+    "attr": "glib-testing",
     "module": "nix_glib_testing",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glib_testing"
   },
   "glibc": {
-    "aliases": [
-      "getconf",
-      "getent"
-    ],
-    "attr": "dependency:/nix/store/cdmb7ba2vi4w76rf0icdikw9mkcd66ih-glibc-2.44-79.drv",
+    "attr": "glibc",
     "module": "nix_glibc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glibc"
+  },
+  "glibc-info": {
+    "attr": "glibcInfo",
+    "module": "nix_glibc_info",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glibc_info"
   },
   "glibc-locales": {
     "attr": "dependency:/nix/store/hx2gyfympd8wd7dljzfscam719540frs-glibc-locales-2.44-79.drv",

@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_openssl import nix_openssl
 
 nix_glaze = package(
   name='glaze',
@@ -16,6 +17,9 @@ nix_glaze = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_openssl,
+  ),
   impure_host_toolchain=True,
   synopsis='Extremely fast, in memory, JSON and interface library for modern C++',
   home_page='https://stephenberry.github.io/glaze/',
