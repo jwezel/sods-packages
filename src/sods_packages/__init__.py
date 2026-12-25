@@ -6622,6 +6622,7 @@ from sods_packages.imported.nix_ecwolf import nix_ecwolf
 from sods_packages.imported.nix_ed25519 import nix_ed25519
 from sods_packages.imported.nix_edac_utils import nix_edac_utils
 from sods_packages.imported.nix_edb import nix_edb
+from sods_packages.imported.nix_eddie import nix_eddie
 from sods_packages.imported.nix_eddy import nix_eddy
 from sods_packages.imported.nix_eden import nix_eden
 from sods_packages.imported.nix_edencommon import nix_edencommon
@@ -18065,6 +18066,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ed25519', nix_ed25519),
   ('edac-utils', nix_edac_utils),
   ('edb', nix_edb),
+  ('eddie', nix_eddie),
   ('eddy', nix_eddy),
   ('eden', nix_eden),
   ('edencommon', nix_edencommon),
