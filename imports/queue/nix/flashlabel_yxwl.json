@@ -1,7 +1,0 @@
-{
-  "attr": "flashlabel-yxwl",
-  "error": "nix eval failed for flashlabel-yxwl: unpacking 'github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6' into the Git cache...\nerror:\n       \u2026 while evaluating attribute 'dependencyGraph'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:493:3:\n          492|   drvPath = rootKey;\n          493|   dependencyGraph = dependencyGraph;\n             |   ^\n          494| }\n\n       \u2026 while evaluating attribute '\"/nix/store/1hqgqzc0dzq6rvxrllp735ziqx8hgpay-python3.14-toml-0.10.2.drv\"'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:488:5:\n          487|     name = node.key;\n          488|     value = nodeMetadata node;\n             |     ^\n          489|   }) closure);\n\n       (stack trace truncated; use '--show-trace' to show the full, detailed trace)\n\n       error: expected a Boolean but found null: null\n       at /home/j/sods-import/sods/imports/nix/eval-package.nix:388:11:\n          387|           || buildSystemNames != [ ]\n          388|           || (effective.pyproject or false)\n             |           ^\n          389|         ) then",
-  "metadata": null,
-  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
-}
