@@ -7407,12 +7407,28 @@ from sods_packages.imported.nix_firezone_headless_client import nix_firezone_hea
 from sods_packages.imported.nix_firezone_relay import nix_firezone_relay
 from sods_packages.imported.nix_firmware_updater import nix_firmware_updater
 from sods_packages.imported.nix_fish import nix_fish
+from sods_packages.imported.nix_fish_irssi import nix_fish_irssi
+from sods_packages.imported.nix_fish_lsp import nix_fish_lsp
+from sods_packages.imported.nix_fishnet import nix_fishnet
+from sods_packages.imported.nix_fission import nix_fission
+from sods_packages.imported.nix_fits_cloudctl import nix_fits_cloudctl
+from sods_packages.imported.nix_fitsverify import nix_fitsverify
+from sods_packages.imported.nix_fixedsys_excelsior import nix_fixedsys_excelsior
+from sods_packages.imported.nix_fixjson import nix_fixjson
 from sods_packages.imported.nix_fixtures import nix_fixtures
 from sods_packages.imported.nix_fizz import nix_fizz
+from sods_packages.imported.nix_fjo import nix_fjo
 from sods_packages.imported.nix_flac import nix_flac
+from sods_packages.imported.nix_flac2mp3 import nix_flac2mp3
+from sods_packages.imported.nix_flaca import nix_flaca
+from sods_packages.imported.nix_flaci import nix_flaci
+from sods_packages.imported.nix_flake_checker import nix_flake_checker
+from sods_packages.imported.nix_flake_du import nix_flake_du
+from sods_packages.imported.nix_flake_edit import nix_flake_edit
 from sods_packages.imported.nix_flake8 import nix_flake8
 from sods_packages.imported.nix_flaky import nix_flaky
 from sods_packages.imported.nix_flam3 import nix_flam3
+from sods_packages.imported.nix_flame import nix_flame
 from sods_packages.imported.nix_flann import nix_flann
 from sods_packages.imported.nix_flare_capa import nix_flare_capa
 from sods_packages.imported.nix_flasgger import nix_flasgger
@@ -18094,12 +18110,28 @@ PACKAGES: Map[str, Package] = Map([
   ('firezone-relay', nix_firezone_relay),
   ('firmware-updater', nix_firmware_updater),
   ('fish', nix_fish),
+  ('fish-irssi', nix_fish_irssi),
+  ('fish-lsp', nix_fish_lsp),
+  ('fishnet', nix_fishnet),
+  ('fission', nix_fission),
+  ('fits-cloudctl', nix_fits_cloudctl),
+  ('fitsverify', nix_fitsverify),
+  ('fixedsys-excelsior', nix_fixedsys_excelsior),
+  ('fixjson', nix_fixjson),
   ('fixtures', nix_fixtures),
   ('fizz', nix_fizz),
+  ('fjo', nix_fjo),
   ('flac', nix_flac),
+  ('flac2mp3', nix_flac2mp3),
+  ('flaca', nix_flaca),
+  ('flaci', nix_flaci),
+  ('flake-checker', nix_flake_checker),
+  ('flake-du', nix_flake_du),
+  ('flake-edit', nix_flake_edit),
   ('flake8', nix_flake8),
   ('flaky', nix_flaky),
   ('flam3', nix_flam3),
+  ('flame', nix_flame),
   ('flann', nix_flann),
   ('flare-capa', nix_flare_capa),
   ('flasgger', nix_flasgger),

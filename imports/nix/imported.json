@@ -45260,10 +45260,61 @@
     "variable": "nix_firmware_updater"
   },
   "fish": {
+    "aliases": [
+      "fishMinimal"
+    ],
     "attr": "fish",
     "module": "nix_fish",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fish"
+  },
+  "fish-irssi": {
+    "attr": "fish-irssi",
+    "module": "nix_fish_irssi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fish_irssi"
+  },
+  "fish-lsp": {
+    "attr": "fish-lsp",
+    "module": "nix_fish_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fish_lsp"
+  },
+  "fishnet": {
+    "attr": "fishnet",
+    "module": "nix_fishnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fishnet"
+  },
+  "fission": {
+    "attr": "fission",
+    "module": "nix_fission",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fission"
+  },
+  "fits-cloudctl": {
+    "attr": "fits-cloudctl",
+    "module": "nix_fits_cloudctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fits_cloudctl"
+  },
+  "fitsverify": {
+    "attr": "fitsverify",
+    "module": "nix_fitsverify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fitsverify"
+  },
+  "fixedsys-excelsior": {
+    "attr": "fixedsys-excelsior",
+    "module": "nix_fixedsys_excelsior",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fixedsys_excelsior"
+  },
+  "fixjson": {
+    "attr": "fixjson",
+    "module": "nix_fixjson",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fixjson"
   },
   "fixtures": {
     "attr": "dependency:/nix/store/r9316racwan9v3hcws8gxdcdiihqavkf-python3.14-fixtures-4.3.2.drv",
@@ -45272,16 +45323,58 @@
     "variable": "nix_fixtures"
   },
   "fizz": {
-    "attr": "dependency:/nix/store/7a1mhr56j1zy6wp4164kjsg4g83iawlx-fizz-2026.07.27.00.drv",
+    "attr": "fizz",
     "module": "nix_fizz",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fizz"
+  },
+  "fjo": {
+    "attr": "fjo",
+    "module": "nix_fjo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fjo"
   },
   "flac": {
     "attr": "dependency:/nix/store/5aq7ck8rqz9zpvqnqmmr4rnl9rnfjhm4-flac-1.5.0.drv",
     "module": "nix_flac",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flac"
+  },
+  "flac2mp3": {
+    "attr": "flac2mp3",
+    "module": "nix_flac2mp3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flac2mp3"
+  },
+  "flaca": {
+    "attr": "flaca",
+    "module": "nix_flaca",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flaca"
+  },
+  "flaci": {
+    "attr": "flaci",
+    "module": "nix_flaci",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flaci"
+  },
+  "flake-checker": {
+    "attr": "flake-checker",
+    "module": "nix_flake_checker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flake_checker"
+  },
+  "flake-du": {
+    "attr": "flake-du",
+    "module": "nix_flake_du",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flake_du"
+  },
+  "flake-edit": {
+    "attr": "flake-edit",
+    "module": "nix_flake_edit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flake_edit"
   },
   "flake8": {
     "attr": "dependency:/nix/store/pgffpcszvn8qvyv2hf62b7c66jc1zkzj-python3.14-flake8-7.5.0.drv",
@@ -45296,10 +45389,16 @@
     "variable": "nix_flaky"
   },
   "flam3": {
-    "attr": "dependency:/nix/store/s7h8x8ijlqcrbys6x89nniq3mq6kvfl7-flam3-3.1.1+date=2018-04-12.drv",
+    "attr": "flam3",
     "module": "nix_flam3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flam3"
+  },
+  "flame": {
+    "attr": "flame",
+    "module": "nix_flame",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flame"
   },
   "flann": {
     "attr": "dependency:/nix/store/6r5lqsv8f24a38d50zzrrp1hlayjzmvf-flann-1.9.2.drv",
