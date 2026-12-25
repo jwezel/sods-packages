@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "diagrams-builder",
   "error": "diagrams-builder: missing source metadata",
+  "last_triage_error": "diagrams-builder is a source-less Haskell makeWrapper recipe (pkgs/by-name/di/diagrams-builder/package.nix): its buildCommand only wraps binaries from haskellPackages.diagrams-builder built against ghcWithPackages. Its upstream Hackage source is https://hackage.haskell.org/package/diagrams-builder-0.8.0.6.tar.gz, but building it requires a GHC/Haskell toolchain, which is not available as a SODS package (no ghc in sods.PACKAGES).",
   "metadata": {
     "attr": "diagrams-builder",
     "availableOnHost": true,
@@ -207,5 +209,5 @@
     "version": "0.8.0.6"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
