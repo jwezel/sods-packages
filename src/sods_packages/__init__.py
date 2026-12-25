@@ -7765,7 +7765,10 @@ from sods_packages.imported.nix_flarectl import nix_flarectl
 from sods_packages.imported.nix_flaresolverr import nix_flaresolverr
 from sods_packages.imported.nix_flarum import nix_flarum
 from sods_packages.imported.nix_flasgger import nix_flasgger
+from sods_packages.imported.nix_flashback import nix_flashback
 from sods_packages.imported.nix_flashbench_unstable import nix_flashbench_unstable
+from sods_packages.imported.nix_flashfocus import nix_flashfocus
+from sods_packages.imported.nix_flashgbx import nix_flashgbx
 from sods_packages.imported.nix_flashmq import nix_flashmq
 from sods_packages.imported.nix_flashprint import nix_flashprint
 from sods_packages.imported.nix_flashprog import nix_flashprog
@@ -8940,8 +8943,29 @@ from sods_packages.imported.nix_gitless import nix_gitless
 from sods_packages.imported.nix_gitlint import nix_gitlint
 from sods_packages.imported.nix_gitlogue import nix_gitlogue
 from sods_packages.imported.nix_gitls import nix_gitls
+from sods_packages.imported.nix_gitmoji_cli import nix_gitmoji_cli
+from sods_packages.imported.nix_gitmux import nix_gitmux
+from sods_packages.imported.nix_gitnapped import nix_gitnapped
+from sods_packages.imported.nix_gitnr import nix_gitnr
+from sods_packages.imported.nix_gitnuro import nix_gitnuro
+from sods_packages.imported.nix_gitolite import nix_gitolite
+from sods_packages.imported.nix_gitopper import nix_gitopper
+from sods_packages.imported.nix_gitoxide import nix_gitoxide
+from sods_packages.imported.nix_gitprompt_rs import nix_gitprompt_rs
+from sods_packages.imported.nix_gitpulsar import nix_gitpulsar
 from sods_packages.imported.nix_gitpython import nix_gitpython
+from sods_packages.imported.nix_gitqlient import nix_gitqlient
 from sods_packages.imported.nix_gitrev import nix_gitrev
+from sods_packages.imported.nix_gitrs import nix_gitrs
+from sods_packages.imported.nix_gitsign import nix_gitsign
+from sods_packages.imported.nix_gitsnip import nix_gitsnip
+from sods_packages.imported.nix_gitstats import nix_gitstats
+from sods_packages.imported.nix_gitstatus import nix_gitstatus
+from sods_packages.imported.nix_gitte import nix_gitte
+from sods_packages.imported.nix_gittuf import nix_gittuf
+from sods_packages.imported.nix_gitty import nix_gitty
+from sods_packages.imported.nix_gittype import nix_gittype
+from sods_packages.imported.nix_gittyup import nix_gittyup
 from sods_packages.imported.nix_gitup import nix_gitup
 from sods_packages.imported.nix_givaro import nix_givaro
 from sods_packages.imported.nix_gjs import nix_gjs
@@ -11322,6 +11346,7 @@ from sods_packages.imported.nix_rocksdb import nix_rocksdb
 from sods_packages.imported.nix_rocksdb_9_10_0 import nix_rocksdb_9_10_0
 from sods_packages.imported.nix_rocq import nix_rocq
 from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
+from sods_packages.imported.nix_romkatv_libgit2 import nix_romkatv_libgit2
 from sods_packages.imported.nix_rosezipper import nix_rosezipper
 from sods_packages.imported.nix_row_types import nix_row_types
 from sods_packages.imported.nix_rpcsvc_proto import nix_rpcsvc_proto
@@ -20104,7 +20129,10 @@ PACKAGES: Map[str, Package] = Map([
   ('flaresolverr', nix_flaresolverr),
   ('flarum', nix_flarum),
   ('flasgger', nix_flasgger),
+  ('flashback', nix_flashback),
   ('flashbench-unstable', nix_flashbench_unstable),
+  ('flashfocus', nix_flashfocus),
+  ('flashgbx', nix_flashgbx),
   ('flashmq', nix_flashmq),
   ('flashprint', nix_flashprint),
   ('flashprog', nix_flashprog),
@@ -21279,8 +21307,29 @@ PACKAGES: Map[str, Package] = Map([
   ('gitlint', nix_gitlint),
   ('gitlogue', nix_gitlogue),
   ('gitls', nix_gitls),
+  ('gitmoji-cli', nix_gitmoji_cli),
+  ('gitmux', nix_gitmux),
+  ('gitnapped', nix_gitnapped),
+  ('gitnr', nix_gitnr),
+  ('gitnuro', nix_gitnuro),
+  ('gitolite', nix_gitolite),
+  ('gitopper', nix_gitopper),
+  ('gitoxide', nix_gitoxide),
+  ('gitprompt-rs', nix_gitprompt_rs),
+  ('gitpulsar', nix_gitpulsar),
   ('gitpython', nix_gitpython),
+  ('gitqlient', nix_gitqlient),
   ('gitrev', nix_gitrev),
+  ('gitrs', nix_gitrs),
+  ('gitsign', nix_gitsign),
+  ('gitsnip', nix_gitsnip),
+  ('gitstats', nix_gitstats),
+  ('gitstatus', nix_gitstatus),
+  ('gitte', nix_gitte),
+  ('gittuf', nix_gittuf),
+  ('gitty', nix_gitty),
+  ('gittype', nix_gittype),
+  ('gittyup', nix_gittyup),
   ('gitup', nix_gitup),
   ('givaro', nix_givaro),
   ('gjs', nix_gjs),
@@ -23661,6 +23710,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rocksdb-9.10.0', nix_rocksdb_9_10_0),
   ('rocq', nix_rocq),
   ('roman-numerals', nix_roman_numerals),
+  ('romkatv_libgit2', nix_romkatv_libgit2),
   ('rosezipper', nix_rosezipper),
   ('row-types', nix_row_types),
   ('rpcsvc-proto', nix_rpcsvc_proto),
