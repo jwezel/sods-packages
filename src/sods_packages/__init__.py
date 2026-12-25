@@ -6889,11 +6889,32 @@ from sods_packages.imported.nix_exaile import nix_exaile
 from sods_packages.imported.nix_examine import nix_examine
 from sods_packages.imported.nix_example_robot_data import nix_example_robot_data
 from sods_packages.imported.nix_exatorrent import nix_exatorrent
+from sods_packages.imported.nix_excalidraw_cli import nix_excalidraw_cli
+from sods_packages.imported.nix_excalidraw_export import nix_excalidraw_export
+from sods_packages.imported.nix_excalifont import nix_excalifont
 from sods_packages.imported.nix_exceptiongroup import nix_exceptiongroup
+from sods_packages.imported.nix_exe2hex import nix_exe2hex
+from sods_packages.imported.nix_execline import nix_execline
+from sods_packages.imported.nix_execline_man_pages import nix_execline_man_pages
 from sods_packages.imported.nix_execnet import nix_execnet
 from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_executor import nix_executor
+from sods_packages.imported.nix_exegol import nix_exegol
 from sods_packages.imported.nix_exempi import nix_exempi
+from sods_packages.imported.nix_exercise_timer import nix_exercise_timer
+from sods_packages.imported.nix_exercism import nix_exercism
+from sods_packages.imported.nix_exfat import nix_exfat
+from sods_packages.imported.nix_exfatprogs import nix_exfatprogs
+from sods_packages.imported.nix_exhaustive import nix_exhaustive
+from sods_packages.imported.nix_exhibit import nix_exhibit
+from sods_packages.imported.nix_exif import nix_exif
+from sods_packages.imported.nix_exificient import nix_exificient
+from sods_packages.imported.nix_exiflooter import nix_exiflooter
+from sods_packages.imported.nix_exifprobe import nix_exifprobe
+from sods_packages.imported.nix_exiftags import nix_exiftags
+from sods_packages.imported.nix_exim import nix_exim
 from sods_packages.imported.nix_exiv2 import nix_exiv2
+from sods_packages.imported.nix_exo import nix_exo
 from sods_packages.imported.nix_expandvars import nix_expandvars
 from sods_packages.imported.nix_expat import nix_expat
 from sods_packages.imported.nix_expect import nix_expect
@@ -6905,6 +6926,7 @@ from sods_packages.imported.nix_extra import nix_extra
 from sods_packages.imported.nix_extra_cmake_modules import nix_extra_cmake_modules
 from sods_packages.imported.nix_extractpdfmark import nix_extractpdfmark
 from sods_packages.imported.nix_eyed3 import nix_eyed3
+from sods_packages.imported.nix_f3d import nix_f3d
 from sods_packages.imported.nix_faac import nix_faac
 from sods_packages.imported.nix_faad2 import nix_faad2
 from sods_packages.imported.nix_fabric import nix_fabric
@@ -8011,6 +8033,7 @@ from sods_packages.imported.nix_libspatialaudio import nix_libspatialaudio
 from sods_packages.imported.nix_libspatialite import nix_libspatialite
 from sods_packages.imported.nix_libspectre import nix_libspectre
 from sods_packages.imported.nix_libspelling import nix_libspelling
+from sods_packages.imported.nix_libspf2 import nix_libspf2
 from sods_packages.imported.nix_libspnav import nix_libspnav
 from sods_packages.imported.nix_libspng import nix_libspng
 from sods_packages.imported.nix_libsrs2 import nix_libsrs2
@@ -8637,6 +8660,7 @@ from sods_packages.imported.nix_opencolorio import nix_opencolorio
 from sods_packages.imported.nix_openconnect import nix_openconnect
 from sods_packages.imported.nix_opencore_amr import nix_opencore_amr
 from sods_packages.imported.nix_opencv import nix_opencv
+from sods_packages.imported.nix_opendmarc import nix_opendmarc
 from sods_packages.imported.nix_openexr import nix_openexr
 from sods_packages.imported.nix_openfec import nix_openfec
 from sods_packages.imported.nix_openh264 import nix_openh264
@@ -9459,6 +9483,7 @@ from sods_packages.imported.nix_singleton_bool import nix_singleton_bool
 from sods_packages.imported.nix_sip import nix_sip
 from sods_packages.imported.nix_sirit import nix_sirit
 from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_skalibs import nix_skalibs
 from sods_packages.imported.nix_skia_aseprite import nix_skia_aseprite
 from sods_packages.imported.nix_skia_pathops import nix_skia_pathops
 from sods_packages.imported.nix_skylighting import nix_skylighting
@@ -17072,11 +17097,32 @@ PACKAGES: Map[str, Package] = Map([
   ('examine', nix_examine),
   ('example-robot-data', nix_example_robot_data),
   ('exatorrent', nix_exatorrent),
+  ('excalidraw-cli', nix_excalidraw_cli),
+  ('excalidraw_export', nix_excalidraw_export),
+  ('excalifont', nix_excalifont),
   ('exceptiongroup', nix_exceptiongroup),
+  ('exe2hex', nix_exe2hex),
+  ('execline', nix_execline),
+  ('execline-man-pages', nix_execline_man_pages),
   ('execnet', nix_execnet),
   ('executing', nix_executing),
+  ('executor', nix_executor),
+  ('exegol', nix_exegol),
   ('exempi', nix_exempi),
+  ('exercise-timer', nix_exercise_timer),
+  ('exercism', nix_exercism),
+  ('exfat', nix_exfat),
+  ('exfatprogs', nix_exfatprogs),
+  ('exhaustive', nix_exhaustive),
+  ('exhibit', nix_exhibit),
+  ('exif', nix_exif),
+  ('exificient', nix_exificient),
+  ('exiflooter', nix_exiflooter),
+  ('exifprobe', nix_exifprobe),
+  ('exiftags', nix_exiftags),
+  ('exim', nix_exim),
   ('exiv2', nix_exiv2),
+  ('exo', nix_exo),
   ('expandvars', nix_expandvars),
   ('expat', nix_expat),
   ('expect', nix_expect),
@@ -17088,6 +17134,7 @@ PACKAGES: Map[str, Package] = Map([
   ('extra-cmake-modules', nix_extra_cmake_modules),
   ('extractpdfmark', nix_extractpdfmark),
   ('eyed3', nix_eyed3),
+  ('f3d', nix_f3d),
   ('faac', nix_faac),
   ('faad2', nix_faad2),
   ('fabric', nix_fabric),
@@ -18194,6 +18241,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libspatialite', nix_libspatialite),
   ('libspectre', nix_libspectre),
   ('libspelling', nix_libspelling),
+  ('libspf2', nix_libspf2),
   ('libspnav', nix_libspnav),
   ('libspng', nix_libspng),
   ('libsrs2', nix_libsrs2),
@@ -18820,6 +18868,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openconnect', nix_openconnect),
   ('opencore-amr', nix_opencore_amr),
   ('opencv', nix_opencv),
+  ('opendmarc', nix_opendmarc),
   ('openexr', nix_openexr),
   ('openfec', nix_openfec),
   ('openh264', nix_openh264),
@@ -19642,6 +19691,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sip', nix_sip),
   ('sirit', nix_sirit),
   ('six', nix_six),
+  ('skalibs', nix_skalibs),
   ('skia-aseprite', nix_skia_aseprite),
   ('skia-pathops', nix_skia_pathops),
   ('skylighting', nix_skylighting),
