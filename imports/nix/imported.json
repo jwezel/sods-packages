@@ -46616,6 +46616,156 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_ibm_type1"
   },
+  "font-isas-misc": {
+    "attr": "font-isas-misc",
+    "module": "nix_font_isas_misc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_isas_misc"
+  },
+  "font-jis-misc": {
+    "attr": "font-jis-misc",
+    "module": "nix_font_jis_misc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_jis_misc"
+  },
+  "font-manager": {
+    "attr": "font-manager",
+    "module": "nix_font_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_manager"
+  },
+  "font-micro-misc": {
+    "attr": "font-micro-misc",
+    "module": "nix_font_micro_misc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_micro_misc"
+  },
+  "font-misc-cyrillic": {
+    "attr": "font-misc-cyrillic",
+    "module": "nix_font_misc_cyrillic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_misc_cyrillic"
+  },
+  "font-misc-ethiopic": {
+    "attr": "font-misc-ethiopic",
+    "module": "nix_font_misc_ethiopic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_misc_ethiopic"
+  },
+  "font-misc-meltho": {
+    "attr": "font-misc-meltho",
+    "module": "nix_font_misc_meltho",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_misc_meltho"
+  },
+  "font-misc-misc": {
+    "attr": "font-misc-misc",
+    "module": "nix_font_misc_misc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_misc_misc"
+  },
+  "font-mutt-misc": {
+    "attr": "font-mutt-misc",
+    "module": "nix_font_mutt_misc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_mutt_misc"
+  },
+  "font-schumacher-misc": {
+    "attr": "font-schumacher-misc",
+    "module": "nix_font_schumacher_misc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_schumacher_misc"
+  },
+  "font-screen-cyrillic": {
+    "attr": "font-screen-cyrillic",
+    "module": "nix_font_screen_cyrillic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_screen_cyrillic"
+  },
+  "font-smc-anjalioldlipi": {
+    "attr": "font-smc-anjalioldlipi",
+    "module": "nix_font_smc_anjalioldlipi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_anjalioldlipi"
+  },
+  "font-smc-chilanka": {
+    "attr": "font-smc-chilanka",
+    "module": "nix_font_smc_chilanka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_chilanka"
+  },
+  "font-smc-dyuthi": {
+    "attr": "font-smc-dyuthi",
+    "module": "nix_font_smc_dyuthi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_dyuthi"
+  },
+  "font-smc-gayathri": {
+    "attr": "font-smc-gayathri",
+    "module": "nix_font_smc_gayathri",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_gayathri"
+  },
+  "font-smc-karumbi": {
+    "attr": "font-smc-karumbi",
+    "module": "nix_font_smc_karumbi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_karumbi"
+  },
+  "font-smc-keraleeyam": {
+    "attr": "font-smc-keraleeyam",
+    "module": "nix_font_smc_keraleeyam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_keraleeyam"
+  },
+  "font-smc-malini": {
+    "attr": "font-smc-malini",
+    "module": "nix_font_smc_malini",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_malini"
+  },
+  "font-smc-manjari": {
+    "attr": "font-smc-manjari",
+    "module": "nix_font_smc_manjari",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_manjari"
+  },
+  "font-smc-meera": {
+    "attr": "font-smc-meera",
+    "module": "nix_font_smc_meera",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_meera"
+  },
+  "font-smc-nupuram": {
+    "attr": "font-smc-nupuram",
+    "module": "nix_font_smc_nupuram",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_nupuram"
+  },
+  "font-smc-rachana": {
+    "attr": "font-smc-rachana",
+    "module": "nix_font_smc_rachana",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_rachana"
+  },
+  "font-smc-raghumalayalamsans": {
+    "attr": "font-smc-raghumalayalamsans",
+    "module": "nix_font_smc_raghumalayalamsans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_raghumalayalamsans"
+  },
+  "font-smc-suruma": {
+    "attr": "font-smc-suruma",
+    "module": "nix_font_smc_suruma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_suruma"
+  },
+  "font-smc-uroob": {
+    "attr": "font-smc-uroob",
+    "module": "nix_font_smc_uroob",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_smc_uroob"
+  },
   "font-util": {
     "attr": "dependency:/nix/store/zflb6w3khaqxddh7s7spr0k9y1fjlxnf-font-util-1.4.2.drv",
     "module": "nix_font_util",

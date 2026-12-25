@@ -7623,6 +7623,31 @@ from sods_packages.imported.nix_font_daewoo_misc import nix_font_daewoo_misc
 from sods_packages.imported.nix_font_dec_misc import nix_font_dec_misc
 from sods_packages.imported.nix_font_encodings import nix_font_encodings
 from sods_packages.imported.nix_font_ibm_type1 import nix_font_ibm_type1
+from sods_packages.imported.nix_font_isas_misc import nix_font_isas_misc
+from sods_packages.imported.nix_font_jis_misc import nix_font_jis_misc
+from sods_packages.imported.nix_font_manager import nix_font_manager
+from sods_packages.imported.nix_font_micro_misc import nix_font_micro_misc
+from sods_packages.imported.nix_font_misc_cyrillic import nix_font_misc_cyrillic
+from sods_packages.imported.nix_font_misc_ethiopic import nix_font_misc_ethiopic
+from sods_packages.imported.nix_font_misc_meltho import nix_font_misc_meltho
+from sods_packages.imported.nix_font_misc_misc import nix_font_misc_misc
+from sods_packages.imported.nix_font_mutt_misc import nix_font_mutt_misc
+from sods_packages.imported.nix_font_schumacher_misc import nix_font_schumacher_misc
+from sods_packages.imported.nix_font_screen_cyrillic import nix_font_screen_cyrillic
+from sods_packages.imported.nix_font_smc_anjalioldlipi import nix_font_smc_anjalioldlipi
+from sods_packages.imported.nix_font_smc_chilanka import nix_font_smc_chilanka
+from sods_packages.imported.nix_font_smc_dyuthi import nix_font_smc_dyuthi
+from sods_packages.imported.nix_font_smc_gayathri import nix_font_smc_gayathri
+from sods_packages.imported.nix_font_smc_karumbi import nix_font_smc_karumbi
+from sods_packages.imported.nix_font_smc_keraleeyam import nix_font_smc_keraleeyam
+from sods_packages.imported.nix_font_smc_malini import nix_font_smc_malini
+from sods_packages.imported.nix_font_smc_manjari import nix_font_smc_manjari
+from sods_packages.imported.nix_font_smc_meera import nix_font_smc_meera
+from sods_packages.imported.nix_font_smc_nupuram import nix_font_smc_nupuram
+from sods_packages.imported.nix_font_smc_rachana import nix_font_smc_rachana
+from sods_packages.imported.nix_font_smc_raghumalayalamsans import nix_font_smc_raghumalayalamsans
+from sods_packages.imported.nix_font_smc_suruma import nix_font_smc_suruma
+from sods_packages.imported.nix_font_smc_uroob import nix_font_smc_uroob
 from sods_packages.imported.nix_font_util import nix_font_util
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_fontfeatures import nix_fontfeatures
@@ -18531,6 +18556,31 @@ PACKAGES: Map[str, Package] = Map([
   ('font-dec-misc', nix_font_dec_misc),
   ('font-encodings', nix_font_encodings),
   ('font-ibm-type1', nix_font_ibm_type1),
+  ('font-isas-misc', nix_font_isas_misc),
+  ('font-jis-misc', nix_font_jis_misc),
+  ('font-manager', nix_font_manager),
+  ('font-micro-misc', nix_font_micro_misc),
+  ('font-misc-cyrillic', nix_font_misc_cyrillic),
+  ('font-misc-ethiopic', nix_font_misc_ethiopic),
+  ('font-misc-meltho', nix_font_misc_meltho),
+  ('font-misc-misc', nix_font_misc_misc),
+  ('font-mutt-misc', nix_font_mutt_misc),
+  ('font-schumacher-misc', nix_font_schumacher_misc),
+  ('font-screen-cyrillic', nix_font_screen_cyrillic),
+  ('font-smc-anjalioldlipi', nix_font_smc_anjalioldlipi),
+  ('font-smc-chilanka', nix_font_smc_chilanka),
+  ('font-smc-dyuthi', nix_font_smc_dyuthi),
+  ('font-smc-gayathri', nix_font_smc_gayathri),
+  ('font-smc-karumbi', nix_font_smc_karumbi),
+  ('font-smc-keraleeyam', nix_font_smc_keraleeyam),
+  ('font-smc-malini', nix_font_smc_malini),
+  ('font-smc-manjari', nix_font_smc_manjari),
+  ('font-smc-meera', nix_font_smc_meera),
+  ('font-smc-nupuram', nix_font_smc_nupuram),
+  ('font-smc-rachana', nix_font_smc_rachana),
+  ('font-smc-raghumalayalamsans', nix_font_smc_raghumalayalamsans),
+  ('font-smc-suruma', nix_font_smc_suruma),
+  ('font-smc-uroob', nix_font_smc_uroob),
   ('font-util', nix_font_util),
   ('fontconfig', nix_fontconfig),
   ('fontfeatures', nix_fontfeatures),
