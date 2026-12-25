@@ -1,0 +1,81 @@
+{
+  "attr": "gpu-burn",
+  "error": "gpu-burn: not available on the import host platform",
+  "metadata": {
+    "attr": "gpu-burn",
+    "availableOnHost": false,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/vfqiqmqynawhnnmch5w5w993bk382lqh-gpu-burn-0-unstable-2026-05-27.drv": {
+        "attr": "gpu-burn",
+        "availableOnHost": false,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Multi-GPU CUDA stress test",
+        "doCheck": false,
+        "drvPath": "/nix/store/vfqiqmqynawhnnmch5w5w993bk382lqh-gpu-burn-0-unstable-2026-05-27.drv",
+        "homepage": "http://wili.cc/blog/gpu-burn.html",
+        "license": "BSD-2-Clause",
+        "name": "gpu-burn-0-unstable-2026-05-27",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "gpu-burn",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://github.com/wilicc/gpu-burn/archive/dfc30426a45613a36b5da53ef901a1e29d3db374.tar.gz",
+            "https://github.com/wilicc/gpu-burn/archive/dfc30426a45613a36b5da53ef901a1e29d3db374.tar.gz"
+          ],
+          "rev": "dfc30426a45613a36b5da53ef901a1e29d3db374",
+          "sha256": "sha256-/gDD6t3gGtPEZVageQyVRIb87gTa0yeygE45zmOVli4=",
+          "submodules": false,
+          "url": "https://github.com/wilicc/gpu-burn/archive/dfc30426a45613a36b5da53ef901a1e29d3db374.tar.gz",
+          "urls": [
+            "https://github.com/wilicc/gpu-burn/archive/dfc30426a45613a36b5da53ef901a1e29d3db374.tar.gz"
+          ]
+        },
+        "sourceReason": null,
+        "sourceRoot": "",
+        "version": "0-unstable-2026-05-27"
+      }
+    },
+    "description": "Multi-GPU CUDA stress test",
+    "doCheck": false,
+    "drvPath": "/nix/store/vfqiqmqynawhnnmch5w5w993bk382lqh-gpu-burn-0-unstable-2026-05-27.drv",
+    "homepage": "http://wili.cc/blog/gpu-burn.html",
+    "license": "BSD-2-Clause",
+    "name": "gpu-burn-0-unstable-2026-05-27",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "gpu-burn",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "resolvedUrls": [
+        "https://github.com/wilicc/gpu-burn/archive/dfc30426a45613a36b5da53ef901a1e29d3db374.tar.gz",
+        "https://github.com/wilicc/gpu-burn/archive/dfc30426a45613a36b5da53ef901a1e29d3db374.tar.gz"
+      ],
+      "rev": "dfc30426a45613a36b5da53ef901a1e29d3db374",
+      "sha256": "sha256-/gDD6t3gGtPEZVageQyVRIb87gTa0yeygE45zmOVli4=",
+      "submodules": false,
+      "url": "https://github.com/wilicc/gpu-burn/archive/dfc30426a45613a36b5da53ef901a1e29d3db374.tar.gz",
+      "urls": [
+        "https://github.com/wilicc/gpu-burn/archive/dfc30426a45613a36b5da53ef901a1e29d3db374.tar.gz"
+      ]
+    },
+    "sourceReason": null,
+    "sourceRoot": "",
+    "version": "0-unstable-2026-05-27"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}

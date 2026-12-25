@@ -60214,11 +60214,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gpsd"
   },
+  "gpsprune": {
+    "attr": "gpsprune",
+    "module": "nix_gpsprune",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpsprune"
+  },
+  "gpt-cli": {
+    "attr": "gpt-cli",
+    "module": "nix_gpt_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpt_cli"
+  },
+  "gpt2tc": {
+    "attr": "gpt2tc",
+    "module": "nix_gpt2tc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpt2tc"
+  },
+  "gptcommit": {
+    "attr": "gptcommit",
+    "module": "nix_gptcommit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gptcommit"
+  },
   "gptfdisk": {
-    "attr": "dependency:/nix/store/f0bfy7k8g097bgvwpv5yr6axg31j0ld4-gptfdisk-1.0.10.drv",
+    "attr": "gptfdisk",
     "module": "nix_gptfdisk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gptfdisk"
+  },
+  "gptman": {
+    "attr": "gptman",
+    "module": "nix_gptman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gptman"
+  },
+  "gptscript": {
+    "attr": "gptscript",
+    "module": "nix_gptscript",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gptscript"
+  },
+  "gpu-screen-recorder": {
+    "attr": "gpu-screen-recorder",
+    "module": "nix_gpu_screen_recorder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpu_screen_recorder"
+  },
+  "gpu-screen-recorder-gtk": {
+    "attr": "gpu-screen-recorder-gtk",
+    "module": "nix_gpu_screen_recorder_gtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpu_screen_recorder_gtk"
+  },
+  "gpu-screen-recorder-notification": {
+    "attr": "gpu-screen-recorder-notification",
+    "module": "nix_gpu_screen_recorder_notification",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpu_screen_recorder_notification"
+  },
+  "gpu-screen-recorder-ui": {
+    "attr": "gpu-screen-recorder-ui",
+    "module": "nix_gpu_screen_recorder_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpu_screen_recorder_ui"
+  },
+  "gpu-switch-unstable": {
+    "attr": "gpu-switch",
+    "module": "nix_gpu_switch_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpu_switch_unstable"
+  },
+  "gpu-usage-waybar": {
+    "attr": "gpu-usage-waybar",
+    "module": "nix_gpu_usage_waybar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpu_usage_waybar"
+  },
+  "gpu-viewer": {
+    "attr": "gpu-viewer",
+    "module": "nix_gpu_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpu_viewer"
+  },
+  "gpufetch": {
+    "attr": "gpufetch",
+    "module": "nix_gpufetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpufetch"
+  },
+  "gpupad": {
+    "attr": "gpupad",
+    "module": "nix_gpupad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpupad"
+  },
+  "gpustat": {
+    "attr": "gpustat",
+    "module": "nix_gpustat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpustat"
+  },
+  "gputils": {
+    "attr": "gputils",
+    "module": "nix_gputils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gputils"
+  },
+  "gpuvis": {
+    "attr": "gpuvis",
+    "module": "nix_gpuvis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpuvis"
+  },
+  "gpx": {
+    "attr": "gpx",
+    "module": "nix_gpx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpx"
+  },
+  "gpx-animator": {
+    "attr": "gpx-animator",
+    "module": "nix_gpx_animator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpx_animator"
+  },
+  "gpx-viewer": {
+    "attr": "gpx-viewer",
+    "module": "nix_gpx_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpx_viewer"
+  },
+  "gpxlab": {
+    "attr": "gpxlab",
+    "module": "nix_gpxlab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpxlab"
+  },
+  "gpxsee": {
+    "attr": "gpxsee",
+    "module": "nix_gpxsee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpxsee"
   },
   "gr-osmosdr": {
     "attr": "dependency:/nix/store/94z11xbh6y7shhykc6k7518lj5bs83gj-gr-osmosdr-0.2.6.drv",
@@ -63837,6 +63975,12 @@
     "module": "nix_libcerf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcerf"
+  },
+  "libchamplain": {
+    "attr": "dependency:/nix/store/27bgn76n4g4fxnn8ix2gff7548ibzc2n-libchamplain-0.12.21.drv",
+    "module": "nix_libchamplain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libchamplain"
   },
   "libchardet": {
     "attr": "dependency:/nix/store/4vq1yjh6jk9k50awf1hyx8lv4s1jrlly-libchardet-1.0.6.drv",

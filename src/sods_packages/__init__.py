@@ -9819,7 +9819,30 @@ from sods_packages.imported.nix_gprolog import nix_gprolog
 from sods_packages.imported.nix_gpsbabel import nix_gpsbabel
 from sods_packages.imported.nix_gpscorrelate import nix_gpscorrelate
 from sods_packages.imported.nix_gpsd import nix_gpsd
+from sods_packages.imported.nix_gpsprune import nix_gpsprune
+from sods_packages.imported.nix_gpt_cli import nix_gpt_cli
+from sods_packages.imported.nix_gpt2tc import nix_gpt2tc
+from sods_packages.imported.nix_gptcommit import nix_gptcommit
 from sods_packages.imported.nix_gptfdisk import nix_gptfdisk
+from sods_packages.imported.nix_gptman import nix_gptman
+from sods_packages.imported.nix_gptscript import nix_gptscript
+from sods_packages.imported.nix_gpu_screen_recorder import nix_gpu_screen_recorder
+from sods_packages.imported.nix_gpu_screen_recorder_gtk import nix_gpu_screen_recorder_gtk
+from sods_packages.imported.nix_gpu_screen_recorder_notification import nix_gpu_screen_recorder_notification
+from sods_packages.imported.nix_gpu_screen_recorder_ui import nix_gpu_screen_recorder_ui
+from sods_packages.imported.nix_gpu_switch_unstable import nix_gpu_switch_unstable
+from sods_packages.imported.nix_gpu_usage_waybar import nix_gpu_usage_waybar
+from sods_packages.imported.nix_gpu_viewer import nix_gpu_viewer
+from sods_packages.imported.nix_gpufetch import nix_gpufetch
+from sods_packages.imported.nix_gpupad import nix_gpupad
+from sods_packages.imported.nix_gpustat import nix_gpustat
+from sods_packages.imported.nix_gputils import nix_gputils
+from sods_packages.imported.nix_gpuvis import nix_gpuvis
+from sods_packages.imported.nix_gpx import nix_gpx
+from sods_packages.imported.nix_gpx_animator import nix_gpx_animator
+from sods_packages.imported.nix_gpx_viewer import nix_gpx_viewer
+from sods_packages.imported.nix_gpxlab import nix_gpxlab
+from sods_packages.imported.nix_gpxsee import nix_gpxsee
 from sods_packages.imported.nix_gr_osmosdr import nix_gr_osmosdr
 from sods_packages.imported.nix_graalvm_ce import nix_graalvm_ce
 from sods_packages.imported.nix_grail import nix_grail
@@ -10423,6 +10446,7 @@ from sods_packages.imported.nix_libcdio import nix_libcdio
 from sods_packages.imported.nix_libcdio_paranoia import nix_libcdio_paranoia
 from sods_packages.imported.nix_libcdr import nix_libcdr
 from sods_packages.imported.nix_libcerf import nix_libcerf
+from sods_packages.imported.nix_libchamplain import nix_libchamplain
 from sods_packages.imported.nix_libchardet import nix_libchardet
 from sods_packages.imported.nix_libchewing import nix_libchewing
 from sods_packages.imported.nix_libcifpp import nix_libcifpp
@@ -23115,7 +23139,30 @@ PACKAGES: Map[str, Package] = Map([
   ('gpsbabel', nix_gpsbabel),
   ('gpscorrelate', nix_gpscorrelate),
   ('gpsd', nix_gpsd),
+  ('gpsprune', nix_gpsprune),
+  ('gpt-cli', nix_gpt_cli),
+  ('gpt2tc', nix_gpt2tc),
+  ('gptcommit', nix_gptcommit),
   ('gptfdisk', nix_gptfdisk),
+  ('gptman', nix_gptman),
+  ('gptscript', nix_gptscript),
+  ('gpu-screen-recorder', nix_gpu_screen_recorder),
+  ('gpu-screen-recorder-gtk', nix_gpu_screen_recorder_gtk),
+  ('gpu-screen-recorder-notification', nix_gpu_screen_recorder_notification),
+  ('gpu-screen-recorder-ui', nix_gpu_screen_recorder_ui),
+  ('gpu-switch-unstable', nix_gpu_switch_unstable),
+  ('gpu-usage-waybar', nix_gpu_usage_waybar),
+  ('gpu-viewer', nix_gpu_viewer),
+  ('gpufetch', nix_gpufetch),
+  ('gpupad', nix_gpupad),
+  ('gpustat', nix_gpustat),
+  ('gputils', nix_gputils),
+  ('gpuvis', nix_gpuvis),
+  ('gpx', nix_gpx),
+  ('gpx-animator', nix_gpx_animator),
+  ('gpx-viewer', nix_gpx_viewer),
+  ('gpxlab', nix_gpxlab),
+  ('gpxsee', nix_gpxsee),
   ('gr-osmosdr', nix_gr_osmosdr),
   ('graalvm-ce', nix_graalvm_ce),
   ('grail', nix_grail),
@@ -23719,6 +23766,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcdio-paranoia', nix_libcdio_paranoia),
   ('libcdr', nix_libcdr),
   ('libcerf', nix_libcerf),
+  ('libchamplain', nix_libchamplain),
   ('libchardet', nix_libchardet),
   ('libchewing', nix_libchewing),
   ('libcifpp', nix_libcifpp),
