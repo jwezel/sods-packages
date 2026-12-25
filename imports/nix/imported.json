@@ -60041,7 +60041,7 @@
     "variable": "nix_gperf"
   },
   "gperftools": {
-    "attr": "dependency:/nix/store/czq4s9krgs2jzic9ri54ymyjf5iq92z8-gperftools-2.18.1.drv",
+    "attr": "gperftools",
     "module": "nix_gperftools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gperftools"
@@ -60052,26 +60052,89 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gpg"
   },
+  "gpg-mdp": {
+    "attr": "gpg-mdp",
+    "module": "nix_gpg_mdp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpg_mdp"
+  },
+  "gpg-tui": {
+    "attr": "gpg-tui",
+    "module": "nix_gpg_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpg_tui"
+  },
   "gpgme": {
-    "attr": "dependency:/nix/store/qb8p8k0x2fdv777gycdviv0pw2c7djyq-gpgme-2.3.1.drv",
+    "attr": "gpgme",
     "module": "nix_gpgme",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gpgme"
   },
   "gpgmepp": {
-    "attr": "dependency:/nix/store/3iyi4j17qw0zw9j7g8y926c2xmykj12h-gpgmepp-2.2.0.drv",
+    "attr": "gpgmepp",
     "module": "nix_gpgmepp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gpgmepp"
   },
+  "gphoto2": {
+    "attr": "gphoto2",
+    "module": "nix_gphoto2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gphoto2"
+  },
+  "gphoto2fs": {
+    "attr": "gphoto2fs",
+    "module": "nix_gphoto2fs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gphoto2fs"
+  },
+  "gpick": {
+    "attr": "gpick",
+    "module": "nix_gpick",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpick"
+  },
+  "gping": {
+    "attr": "gping",
+    "module": "nix_gping",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gping"
+  },
+  "gpio-utils": {
+    "attr": "gpio-utils",
+    "module": "nix_gpio_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpio_utils"
+  },
+  "gplates": {
+    "attr": "gplates",
+    "module": "nix_gplates",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gplates"
+  },
   "gpm": {
-    "attr": "dependency:/nix/store/bxc5f6dw9vscm893jx9srgsahgl0zpdq-gpm-1.20.7-unstable-2020-06-17.drv",
+    "aliases": [
+      "gpm-ncurses"
+    ],
+    "attr": "gpm",
     "module": "nix_gpm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gpm"
   },
+  "gpodder": {
+    "attr": "gpodder",
+    "module": "nix_gpodder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpodder"
+  },
+  "gpp": {
+    "attr": "gpp",
+    "module": "nix_gpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpp"
+  },
   "gprbuild": {
-    "attr": "dependency:/nix/store/2x7blx41j5jyyn30c8fda6094pm1dnxq-gprbuild-25.0.0.drv",
+    "attr": "gprbuild",
     "module": "nix_gprbuild",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gprbuild"
@@ -60081,6 +60144,57 @@
     "module": "nix_gprbuild_boot",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gprbuild_boot"
+  },
+  "gpredict": {
+    "attr": "gpredict",
+    "module": "nix_gpredict",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpredict"
+  },
+  "gprename": {
+    "attr": "gprename",
+    "module": "nix_gprename",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gprename"
+  },
+  "gprof2dot": {
+    "attr": "gprof2dot",
+    "module": "nix_gprof2dot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gprof2dot"
+  },
+  "gprojector": {
+    "attr": "gprojector",
+    "module": "nix_gprojector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gprojector"
+  },
+  "gprolog": {
+    "attr": "gprolog",
+    "module": "nix_gprolog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gprolog"
+  },
+  "gpsbabel": {
+    "aliases": [
+      "gpsbabel-gui"
+    ],
+    "attr": "gpsbabel",
+    "module": "nix_gpsbabel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpsbabel"
+  },
+  "gpscorrelate": {
+    "attr": "gpscorrelate",
+    "module": "nix_gpscorrelate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpscorrelate"
+  },
+  "gpsd": {
+    "attr": "gpsd",
+    "module": "nix_gpsd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gpsd"
   },
   "gptfdisk": {
     "attr": "dependency:/nix/store/f0bfy7k8g097bgvwpv5yr6axg31j0ld4-gptfdisk-1.0.10.drv",

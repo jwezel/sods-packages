@@ -9793,11 +9793,29 @@ from sods_packages.imported.nix_gpd_pocket_4_pipewire import nix_gpd_pocket_4_pi
 from sods_packages.imported.nix_gperf import nix_gperf
 from sods_packages.imported.nix_gperftools import nix_gperftools
 from sods_packages.imported.nix_gpg import nix_gpg
+from sods_packages.imported.nix_gpg_mdp import nix_gpg_mdp
+from sods_packages.imported.nix_gpg_tui import nix_gpg_tui
 from sods_packages.imported.nix_gpgme import nix_gpgme
 from sods_packages.imported.nix_gpgmepp import nix_gpgmepp
+from sods_packages.imported.nix_gphoto2 import nix_gphoto2
+from sods_packages.imported.nix_gphoto2fs import nix_gphoto2fs
+from sods_packages.imported.nix_gpick import nix_gpick
+from sods_packages.imported.nix_gping import nix_gping
+from sods_packages.imported.nix_gpio_utils import nix_gpio_utils
+from sods_packages.imported.nix_gplates import nix_gplates
 from sods_packages.imported.nix_gpm import nix_gpm
+from sods_packages.imported.nix_gpodder import nix_gpodder
+from sods_packages.imported.nix_gpp import nix_gpp
 from sods_packages.imported.nix_gprbuild import nix_gprbuild
 from sods_packages.imported.nix_gprbuild_boot import nix_gprbuild_boot
+from sods_packages.imported.nix_gpredict import nix_gpredict
+from sods_packages.imported.nix_gprename import nix_gprename
+from sods_packages.imported.nix_gprof2dot import nix_gprof2dot
+from sods_packages.imported.nix_gprojector import nix_gprojector
+from sods_packages.imported.nix_gprolog import nix_gprolog
+from sods_packages.imported.nix_gpsbabel import nix_gpsbabel
+from sods_packages.imported.nix_gpscorrelate import nix_gpscorrelate
+from sods_packages.imported.nix_gpsd import nix_gpsd
 from sods_packages.imported.nix_gptfdisk import nix_gptfdisk
 from sods_packages.imported.nix_gr_osmosdr import nix_gr_osmosdr
 from sods_packages.imported.nix_graalvm_ce import nix_graalvm_ce
@@ -23066,11 +23084,29 @@ PACKAGES: Map[str, Package] = Map([
   ('gperf', nix_gperf),
   ('gperftools', nix_gperftools),
   ('gpg', nix_gpg),
+  ('gpg-mdp', nix_gpg_mdp),
+  ('gpg-tui', nix_gpg_tui),
   ('gpgme', nix_gpgme),
   ('gpgmepp', nix_gpgmepp),
+  ('gphoto2', nix_gphoto2),
+  ('gphoto2fs', nix_gphoto2fs),
+  ('gpick', nix_gpick),
+  ('gping', nix_gping),
+  ('gpio-utils', nix_gpio_utils),
+  ('gplates', nix_gplates),
   ('gpm', nix_gpm),
+  ('gpodder', nix_gpodder),
+  ('gpp', nix_gpp),
   ('gprbuild', nix_gprbuild),
   ('gprbuild-boot', nix_gprbuild_boot),
+  ('gpredict', nix_gpredict),
+  ('gprename', nix_gprename),
+  ('gprof2dot', nix_gprof2dot),
+  ('gprojector', nix_gprojector),
+  ('gprolog', nix_gprolog),
+  ('gpsbabel', nix_gpsbabel),
+  ('gpscorrelate', nix_gpscorrelate),
+  ('gpsd', nix_gpsd),
   ('gptfdisk', nix_gptfdisk),
   ('gr-osmosdr', nix_gr_osmosdr),
   ('graalvm-ce', nix_graalvm_ce),
