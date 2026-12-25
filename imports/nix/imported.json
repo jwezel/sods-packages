@@ -34831,6 +34831,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_devin_desktop"
   },
+  "devmode": {
+    "attr": "devmode",
+    "module": "nix_devmode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_devmode"
+  },
   "devour": {
     "attr": "devour",
     "module": "nix_devour",

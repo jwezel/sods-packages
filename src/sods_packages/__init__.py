@@ -5720,6 +5720,7 @@ from sods_packages.imported.nix_devilspie2 import nix_devilspie2
 from sods_packages.imported.nix_devilutionx import nix_devilutionx
 from sods_packages.imported.nix_devin_cli import nix_devin_cli
 from sods_packages.imported.nix_devin_desktop import nix_devin_desktop
+from sods_packages.imported.nix_devmode import nix_devmode
 from sods_packages.imported.nix_devour import nix_devour
 from sods_packages.imported.nix_devpi_client import nix_devpi_client
 from sods_packages.imported.nix_devpod import nix_devpod
@@ -16317,6 +16318,7 @@ PACKAGES: Map[str, Package] = Map([
   ('devilutionx', nix_devilutionx),
   ('devin-cli', nix_devin_cli),
   ('devin-desktop', nix_devin_desktop),
+  ('devmode', nix_devmode),
   ('devour', nix_devour),
   ('devpi-client', nix_devpi_client),
   ('devpod', nix_devpod),
