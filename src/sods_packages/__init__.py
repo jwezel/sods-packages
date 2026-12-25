@@ -6915,12 +6915,31 @@ from sods_packages.imported.nix_exiftags import nix_exiftags
 from sods_packages.imported.nix_exim import nix_exim
 from sods_packages.imported.nix_exiv2 import nix_exiv2
 from sods_packages.imported.nix_exo import nix_exo
+from sods_packages.imported.nix_exomizer import nix_exomizer
+from sods_packages.imported.nix_exonerate import nix_exonerate
+from sods_packages.imported.nix_exoscale_cli import nix_exoscale_cli
 from sods_packages.imported.nix_expandvars import nix_expandvars
 from sods_packages.imported.nix_expat import nix_expat
 from sods_packages.imported.nix_expect import nix_expect
 from sods_packages.imported.nix_expect_test_helpers_core import nix_expect_test_helpers_core
+from sods_packages.imported.nix_expected_lite import nix_expected_lite
+from sods_packages.imported.nix_expenses import nix_expenses
+from sods_packages.imported.nix_experienced_pixel_dungeon import nix_experienced_pixel_dungeon
+from sods_packages.imported.nix_explain import nix_explain
+from sods_packages.imported.nix_explex import nix_explex
+from sods_packages.imported.nix_explex_nf import nix_explex_nf
+from sods_packages.imported.nix_expliot import nix_expliot
+from sods_packages.imported.nix_explo import nix_explo
+from sods_packages.imported.nix_exploitdb import nix_exploitdb
+from sods_packages.imported.nix_exportarr import nix_exportarr
+from sods_packages.imported.nix_exposor import nix_exposor
+from sods_packages.imported.nix_expr import nix_expr
+from sods_packages.imported.nix_expresslrs_configurator import nix_expresslrs_configurator
 from sods_packages.imported.nix_exprtk import nix_exprtk
+from sods_packages.imported.nix_ext3grep import nix_ext3grep
+from sods_packages.imported.nix_ext4magic import nix_ext4magic
 from sods_packages.imported.nix_extensible_exceptions import nix_extensible_exceptions
+from sods_packages.imported.nix_external_editor_revived import nix_external_editor_revived
 from sods_packages.imported.nix_extlib import nix_extlib
 from sods_packages.imported.nix_extra import nix_extra
 from sods_packages.imported.nix_extra_cmake_modules import nix_extra_cmake_modules
@@ -17123,12 +17142,31 @@ PACKAGES: Map[str, Package] = Map([
   ('exim', nix_exim),
   ('exiv2', nix_exiv2),
   ('exo', nix_exo),
+  ('exomizer', nix_exomizer),
+  ('exonerate', nix_exonerate),
+  ('exoscale-cli', nix_exoscale_cli),
   ('expandvars', nix_expandvars),
   ('expat', nix_expat),
   ('expect', nix_expect),
   ('expect_test_helpers_core', nix_expect_test_helpers_core),
+  ('expected-lite', nix_expected_lite),
+  ('expenses', nix_expenses),
+  ('experienced-pixel-dungeon', nix_experienced_pixel_dungeon),
+  ('explain', nix_explain),
+  ('explex', nix_explex),
+  ('explex-nf', nix_explex_nf),
+  ('expliot', nix_expliot),
+  ('explo', nix_explo),
+  ('exploitdb', nix_exploitdb),
+  ('exportarr', nix_exportarr),
+  ('exposor', nix_exposor),
+  ('expr', nix_expr),
+  ('expresslrs-configurator', nix_expresslrs_configurator),
   ('exprtk', nix_exprtk),
+  ('ext3grep', nix_ext3grep),
+  ('ext4magic', nix_ext4magic),
   ('extensible-exceptions', nix_extensible_exceptions),
+  ('external-editor-revived', nix_external_editor_revived),
   ('extlib', nix_extlib),
   ('extra', nix_extra),
   ('extra-cmake-modules', nix_extra_cmake_modules),

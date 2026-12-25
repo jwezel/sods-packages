@@ -17,6 +17,7 @@ nix_expect = package(
     urls=('https://prdownloads.sourceforge.net/expect/Expect/5.45.4/expect5.45.4.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/expect/Expect/5.45.4/expect5.45.4.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/expect/Expect/5.45.4/expect5.45.4.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/expect/Expect/5.45.4/expect5.45.4.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/expect/Expect/5.45.4/expect5.45.4.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     bash,

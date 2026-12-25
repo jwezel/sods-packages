@@ -42216,6 +42216,24 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_exo"
   },
+  "exomizer": {
+    "attr": "exomizer",
+    "module": "nix_exomizer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_exomizer"
+  },
+  "exonerate": {
+    "attr": "exonerate",
+    "module": "nix_exonerate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_exonerate"
+  },
+  "exoscale-cli": {
+    "attr": "exoscale-cli",
+    "module": "nix_exoscale_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_exoscale_cli"
+  },
   "expandvars": {
     "attr": "dependency:/nix/store/shhx86jw1gvkl6hvzvdckl8iyyyy43wv-python3.14-expandvars-1.1.2.drv",
     "module": "nix_expandvars",
@@ -42223,13 +42241,13 @@
     "variable": "nix_expandvars"
   },
   "expat": {
-    "attr": "dependency:/nix/store/38z45p5vyqmvaaqqnfknrlvrsa12qx95-expat-2.11.0.drv",
+    "attr": "expat",
     "module": "nix_expat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_expat"
   },
   "expect": {
-    "attr": "dependency:/nix/store/6647qnj0bh7akmplq1qgw5cki4nsk8y3-expect-5.45.4.drv",
+    "attr": "expect",
     "module": "nix_expect",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_expect"
@@ -42240,17 +42258,113 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_expect_test_helpers_core"
   },
+  "expected-lite": {
+    "attr": "expected-lite",
+    "module": "nix_expected_lite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_expected_lite"
+  },
+  "expenses": {
+    "attr": "expenses",
+    "module": "nix_expenses",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_expenses"
+  },
+  "experienced-pixel-dungeon": {
+    "attr": "experienced-pixel-dungeon",
+    "module": "nix_experienced_pixel_dungeon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_experienced_pixel_dungeon"
+  },
+  "explain": {
+    "attr": "explain",
+    "module": "nix_explain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_explain"
+  },
+  "explex": {
+    "attr": "explex",
+    "module": "nix_explex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_explex"
+  },
+  "explex-nf": {
+    "attr": "explex-nf",
+    "module": "nix_explex_nf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_explex_nf"
+  },
+  "expliot": {
+    "attr": "expliot",
+    "module": "nix_expliot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_expliot"
+  },
+  "explo": {
+    "attr": "explo",
+    "module": "nix_explo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_explo"
+  },
+  "exploitdb": {
+    "attr": "exploitdb",
+    "module": "nix_exploitdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_exploitdb"
+  },
+  "exportarr": {
+    "attr": "exportarr",
+    "module": "nix_exportarr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_exportarr"
+  },
+  "exposor": {
+    "attr": "exposor",
+    "module": "nix_exposor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_exposor"
+  },
+  "expr": {
+    "attr": "expr",
+    "module": "nix_expr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_expr"
+  },
+  "expresslrs-configurator": {
+    "attr": "expresslrs-configurator",
+    "module": "nix_expresslrs_configurator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_expresslrs_configurator"
+  },
   "exprtk": {
-    "attr": "dependency:/nix/store/b6nb4zjx88n5bib7ilvvvkwxl6x7dlfb-exprtk-0.0.3.drv",
+    "attr": "exprtk",
     "module": "nix_exprtk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_exprtk"
+  },
+  "ext3grep": {
+    "attr": "ext3grep",
+    "module": "nix_ext3grep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ext3grep"
+  },
+  "ext4magic": {
+    "attr": "ext4magic",
+    "module": "nix_ext4magic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ext4magic"
   },
   "extensible-exceptions": {
     "attr": "dependency:/nix/store/smvqnba03xcqssx26xhp8whw6sw404ql-extensible-exceptions-0.1.1.4.drv",
     "module": "nix_extensible_exceptions",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_extensible_exceptions"
+  },
+  "external-editor-revived": {
+    "attr": "external-editor-revived",
+    "module": "nix_external_editor_revived",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_external_editor_revived"
   },
   "extlib": {
     "attr": "dependency:/nix/store/0kx6i95yw6lin2qabx7srvg4bq9gvh9f-ocaml5.5.2-extlib-1.8.0.drv",
