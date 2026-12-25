@@ -7396,6 +7396,16 @@ from sods_packages.imported.nix_firefox_unwrapped import nix_firefox_unwrapped
 from sods_packages.imported.nix_firefox_decrypt import nix_firefox_decrypt
 from sods_packages.imported.nix_firefoxpwa import nix_firefoxpwa
 from sods_packages.imported.nix_firefoxpwa_unwrapped import nix_firefoxpwa_unwrapped
+from sods_packages.imported.nix_firehol import nix_firehol
+from sods_packages.imported.nix_firejail import nix_firejail
+from sods_packages.imported.nix_fireplace import nix_fireplace
+from sods_packages.imported.nix_firestarter import nix_firestarter
+from sods_packages.imported.nix_firewalk import nix_firewalk
+from sods_packages.imported.nix_firewalld import nix_firewalld
+from sods_packages.imported.nix_firezone_gateway import nix_firezone_gateway
+from sods_packages.imported.nix_firezone_headless_client import nix_firezone_headless_client
+from sods_packages.imported.nix_firezone_relay import nix_firezone_relay
+from sods_packages.imported.nix_firmware_updater import nix_firmware_updater
 from sods_packages.imported.nix_fish import nix_fish
 from sods_packages.imported.nix_fixtures import nix_fixtures
 from sods_packages.imported.nix_fizz import nix_fizz
@@ -7834,6 +7844,7 @@ from sods_packages.imported.nix_humanize import nix_humanize
 from sods_packages.imported.nix_hunspell import nix_hunspell
 from sods_packages.imported.nix_hwdata import nix_hwdata
 from sods_packages.imported.nix_hwloc import nix_hwloc
+from sods_packages.imported.nix_hwloc_2_2_0 import nix_hwloc_2_2_0
 from sods_packages.imported.nix_hxd import nix_hxd
 from sods_packages.imported.nix_hyperframe import nix_hyperframe
 from sods_packages.imported.nix_hyperlink import nix_hyperlink
@@ -7901,10 +7912,13 @@ from sods_packages.imported.nix_ipaddr_sexp import nix_ipaddr_sexp
 from sods_packages.imported.nix_iperf import nix_iperf
 from sods_packages.imported.nix_ipmitool import nix_ipmitool
 from sods_packages.imported.nix_ipopt import nix_ipopt
+from sods_packages.imported.nix_iprange import nix_iprange
 from sods_packages.imported.nix_iproute import nix_iproute
 from sods_packages.imported.nix_iproute2 import nix_iproute2
 from sods_packages.imported.nix_ipscan import nix_ipscan
+from sods_packages.imported.nix_ipset import nix_ipset
 from sods_packages.imported.nix_iptables import nix_iptables
+from sods_packages.imported.nix_iputils import nix_iputils
 from sods_packages.imported.nix_ipykernel import nix_ipykernel
 from sods_packages.imported.nix_ipynb import nix_ipynb
 from sods_packages.imported.nix_ipython import nix_ipython
@@ -8195,6 +8209,7 @@ from sods_packages.imported.nix_libdict import nix_libdict
 from sods_packages.imported.nix_libdiscid import nix_libdiscid
 from sods_packages.imported.nix_libdisplay_info import nix_libdisplay_info
 from sods_packages.imported.nix_libdmtx import nix_libdmtx
+from sods_packages.imported.nix_libdnet import nix_libdnet
 from sods_packages.imported.nix_libdnf import nix_libdnf
 from sods_packages.imported.nix_libdom import nix_libdom
 from sods_packages.imported.nix_libdovi import nix_libdovi
@@ -10261,6 +10276,7 @@ from sods_packages.imported.nix_tqdm import nix_tqdm
 from sods_packages.imported.nix_trace import nix_trace
 from sods_packages.imported.nix_trace_tef import nix_trace_tef
 from sods_packages.imported.nix_tracel_cli import nix_tracel_cli
+from sods_packages.imported.nix_traceroute import nix_traceroute
 from sods_packages.imported.nix_tractor import nix_tractor
 from sods_packages.imported.nix_traitlets import nix_traitlets
 from sods_packages.imported.nix_transformers_base import nix_transformers_base
@@ -10493,6 +10509,7 @@ from sods_packages.imported.nix_wheel import nix_wheel
 from sods_packages.imported.nix_wheezy_template import nix_wheezy_template
 from sods_packages.imported.nix_wherefrom_compat import nix_wherefrom_compat
 from sods_packages.imported.nix_whisper_cpp import nix_whisper_cpp
+from sods_packages.imported.nix_whois import nix_whois
 from sods_packages.imported.nix_why3 import nix_why3
 from sods_packages.imported.nix_wildmidi import nix_wildmidi
 from sods_packages.imported.nix_wimlib import nix_wimlib
@@ -18066,6 +18083,16 @@ PACKAGES: Map[str, Package] = Map([
   ('firefox_decrypt', nix_firefox_decrypt),
   ('firefoxpwa', nix_firefoxpwa),
   ('firefoxpwa-unwrapped', nix_firefoxpwa_unwrapped),
+  ('firehol', nix_firehol),
+  ('firejail', nix_firejail),
+  ('fireplace', nix_fireplace),
+  ('firestarter', nix_firestarter),
+  ('firewalk', nix_firewalk),
+  ('firewalld', nix_firewalld),
+  ('firezone-gateway', nix_firezone_gateway),
+  ('firezone-headless-client', nix_firezone_headless_client),
+  ('firezone-relay', nix_firezone_relay),
+  ('firmware-updater', nix_firmware_updater),
   ('fish', nix_fish),
   ('fixtures', nix_fixtures),
   ('fizz', nix_fizz),
@@ -18504,6 +18531,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hunspell', nix_hunspell),
   ('hwdata', nix_hwdata),
   ('hwloc', nix_hwloc),
+  ('hwloc-2.2.0', nix_hwloc_2_2_0),
   ('hxd', nix_hxd),
   ('hyperframe', nix_hyperframe),
   ('hyperlink', nix_hyperlink),
@@ -18571,10 +18599,13 @@ PACKAGES: Map[str, Package] = Map([
   ('iperf', nix_iperf),
   ('ipmitool', nix_ipmitool),
   ('ipopt', nix_ipopt),
+  ('iprange', nix_iprange),
   ('iproute', nix_iproute),
   ('iproute2', nix_iproute2),
   ('ipscan', nix_ipscan),
+  ('ipset', nix_ipset),
   ('iptables', nix_iptables),
+  ('iputils', nix_iputils),
   ('ipykernel', nix_ipykernel),
   ('ipynb', nix_ipynb),
   ('ipython', nix_ipython),
@@ -18865,6 +18896,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdiscid', nix_libdiscid),
   ('libdisplay-info', nix_libdisplay_info),
   ('libdmtx', nix_libdmtx),
+  ('libdnet', nix_libdnet),
   ('libdnf', nix_libdnf),
   ('libdom', nix_libdom),
   ('libdovi', nix_libdovi),
@@ -20931,6 +20963,7 @@ PACKAGES: Map[str, Package] = Map([
   ('trace', nix_trace),
   ('trace-tef', nix_trace_tef),
   ('tracel-cli', nix_tracel_cli),
+  ('traceroute', nix_traceroute),
   ('tractor', nix_tractor),
   ('traitlets', nix_traitlets),
   ('transformers-base', nix_transformers_base),
@@ -21163,6 +21196,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wheezy.template', nix_wheezy_template),
   ('wherefrom-compat', nix_wherefrom_compat),
   ('whisper-cpp', nix_whisper_cpp),
+  ('whois', nix_whois),
   ('why3', nix_why3),
   ('wildmidi', nix_wildmidi),
   ('wimlib', nix_wimlib),

@@ -45199,8 +45199,68 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_firefoxpwa_unwrapped"
   },
+  "firehol": {
+    "attr": "firehol",
+    "module": "nix_firehol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firehol"
+  },
+  "firejail": {
+    "attr": "firejail",
+    "module": "nix_firejail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firejail"
+  },
+  "fireplace": {
+    "attr": "fireplace",
+    "module": "nix_fireplace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fireplace"
+  },
+  "firestarter": {
+    "attr": "firestarter",
+    "module": "nix_firestarter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firestarter"
+  },
+  "firewalk": {
+    "attr": "firewalk",
+    "module": "nix_firewalk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firewalk"
+  },
+  "firewalld": {
+    "attr": "firewalld",
+    "module": "nix_firewalld",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firewalld"
+  },
+  "firezone-gateway": {
+    "attr": "firezone-gateway",
+    "module": "nix_firezone_gateway",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firezone_gateway"
+  },
+  "firezone-headless-client": {
+    "attr": "firezone-headless-client",
+    "module": "nix_firezone_headless_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firezone_headless_client"
+  },
+  "firezone-relay": {
+    "attr": "firezone-relay",
+    "module": "nix_firezone_relay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firezone_relay"
+  },
+  "firmware-updater": {
+    "attr": "firmware-updater",
+    "module": "nix_firmware_updater",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firmware_updater"
+  },
   "fish": {
-    "attr": "dependency:/nix/store/09vcfv543fciab088p02kxw5bgpa1yg5-fish-4.9.3.drv",
+    "attr": "fish",
     "module": "nix_fish",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fish"
@@ -47827,6 +47887,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hwloc"
   },
+  "hwloc-2.2.0": {
+    "attr": "dependency:/nix/store/w7x11k4y0yrdkq0lk05b4lql61i8ivx8-hwloc-2.2.0.drv",
+    "module": "nix_hwloc_2_2_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hwloc_2_2_0"
+  },
   "hxd": {
     "attr": "dependency:/nix/store/1hy0fandk1a0s0kg556psnfg2qxm99w6-ocaml5.5.2-hxd-0.5.0.drv",
     "module": "nix_hxd",
@@ -48229,6 +48295,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ipopt"
   },
+  "iprange": {
+    "attr": "dependency:/nix/store/ajy056ig7k9kh3jv8s1vp93w136dpgax-iprange-2.1.1.drv",
+    "module": "nix_iprange",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iprange"
+  },
   "iproute": {
     "attr": "dependency:/nix/store/gqsvs2s89rrwaazvg77fysf5cdw7ics6-iproute-1.7.15.drv",
     "module": "nix_iproute",
@@ -48247,11 +48319,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ipscan"
   },
+  "ipset": {
+    "attr": "dependency:/nix/store/vxh2ipqw3pdy92819baygbnr5x56xlcg-ipset-7.24.drv",
+    "module": "nix_ipset",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipset"
+  },
   "iptables": {
     "attr": "dependency:/nix/store/lws8ry79a91z28a4bdflag1017f6whdx-iptables-1.8.13.drv",
     "module": "nix_iptables",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_iptables"
+  },
+  "iputils": {
+    "attr": "dependency:/nix/store/1wxcvns1d3ym9s0hw372m2h8dsr08b46-iputils-20250605.drv",
+    "module": "nix_iputils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iputils"
   },
   "ipykernel": {
     "attr": "dependency:/nix/store/mkkb43zkd4sd19yf3n1jz4xn5a32lgdj-python3.14-ipykernel-7.3.0.drv",
@@ -49992,6 +50076,12 @@
     "module": "nix_libdmtx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libdmtx"
+  },
+  "libdnet": {
+    "attr": "dependency:/nix/store/w87416bqymq987z3hvc34c4wsdpw5w9i-libdnet-1.18.3.drv",
+    "module": "nix_libdnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libdnet"
   },
   "libdnf": {
     "attr": "dependency:/nix/store/79ww39xv4p49yrkkd2xk8h05z8picmb8-libdnf-0.77.0.drv",
@@ -62398,6 +62488,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tracel_cli"
   },
+  "traceroute": {
+    "attr": "dependency:/nix/store/jfa6xj0jzal4xwvclxnwwc509skfxb5f-traceroute-2.1.6.drv",
+    "module": "nix_traceroute",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_traceroute"
+  },
   "tractor": {
     "attr": "dependency:/nix/store/i1q6q90d3v5x2s9mgpqf450hf6zyxa9p-tractor-5.2.0.drv",
     "module": "nix_tractor",
@@ -63795,6 +63891,12 @@
     "module": "nix_whisper_cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_whisper_cpp"
+  },
+  "whois": {
+    "attr": "dependency:/nix/store/b9iydkrghwi06ci0j2ypvk75b5bw1p40-whois-5.6.6.drv",
+    "module": "nix_whois",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_whois"
   },
   "why3": {
     "attr": "dependency:/nix/store/0sknzmsm091h8i77bqpyahn85216qbsf-why3-1.8.2.drv",

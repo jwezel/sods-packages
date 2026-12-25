@@ -13,9 +13,7 @@ from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_gnugrep import nix_gnugrep
 from sods_packages.imported.nix_gnused import nix_gnused
 from sods_packages.imported.nix_man_db import nix_man_db
-from sods_packages.imported.nix_cmake import nix_cmake
-from sods_packages.imported.nix_cargo import nix_cargo
-from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
 
 nix_fish = package(
   name='fish',
@@ -39,9 +37,7 @@ nix_fish = package(
     nix_gnugrep,
     nix_gnused,
     nix_man_db,
-    nix_cmake,
-    nix_cargo,
-    nix_ninja,
+    nix_cargo_1_99_1,
   ),
   impure_host_toolchain=True,
   synopsis='Smart and user-friendly command line shell',
