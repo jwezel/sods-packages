@@ -1,8 +1,6 @@
 {
-  "attempts": 1,
   "attr": "gccgo",
   "error": "gccgo-wrapper: missing source metadata",
-  "last_triage_error": "Applied systemic wrapper-source fix in imports/nix/eval-package.nix: cc-wrapper derivations (gccgo/gfortran/clang, detected by cc+targetPrefix+bintools) now resolve to their underlying `cc` compiler for source, metadata, outputs and dependencies; updated tests/importers/test_nix.py and the offline pytest suite passed. Re-ran importer and generated sods-packages/src/sods_packages/imported/nix_gccgo.py (gccgo 16.2.0 from gcc-16.2.0.tar.xz), added manifest/registry entries and removed the gccgo queue entry. Remaining: finish `sods build gccgo` (dependency builds completed and mpfr/gccgo build was still running when the session budget expired); if the next session finds stale placeholder output directories from the interrupted build, remove the unregistered empty store paths before re-running the build.",
   "metadata": {
     "attr": "gccgo-wrapper",
     "availableOnHost": true,

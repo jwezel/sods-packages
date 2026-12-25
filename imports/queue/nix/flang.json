@@ -1,8 +1,6 @@
 {
-  "attempts": 1,
   "attr": "flang",
   "error": "flang-wrapper: missing source metadata",
-  "last_triage_error": "Importer fix applied: imports/nix/eval-package.nix now resolves cc-wrapper derivations through their `cc` attribute (pname *-wrapper), so flang retry imports as flang-wrapper (cmake) instead of failing with 'missing source metadata'; generated src/sods_packages/imported/nix_flang_wrapper.py plus manifest/registry updates and removed imports/queue/nix/flang.json. Remaining: add/update tests for the cc-wrapper source fallback and run the offline pytest suite; the build command was still running when the session timed out after 180s. The generated package currently gets inputs python3/libxml2/libffi but omits libllvm, libclang and mlir because eval-package.nix/directDependencies does not follow runCommand source wrappers for graph edges, and flang's cmake configure needs LLVM/MLIR (Nix cmakeFlags are not imported); finish by supplying/building the LLVM/MLIR dependencies (or a manual package with proper FLANG_STANDALONE_BUILD/LLVM_DIR/MLIR_DIR flags) and verify the SODS build.",
   "metadata": {
     "attr": "flang-wrapper",
     "availableOnHost": true,
