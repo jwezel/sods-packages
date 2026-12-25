@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "dediprog-sf100",
   "error": "dediprog-sf100-linux: invalid package name/version: 'dediprog-sf100-linux-1.14.21,x'",
+  "last_triage_error": "Session budget exhausted while the dependency build was still progressing (OpenSSL 3.5.9 was compiling/installing man pages; the rest of the chain after OpenSSL remains). Applied fixes: (1) sods/importers/nix.py already had the store-safe version fallback (1.14.21,x -> 1.14.21-x) covered by tests/importers/test_nix.py; (2) sods/src/sods/lang/plan.py now resolves relative local origin paths (built-in bash/readline patches) against the repository root so `sods build` works from the sods-packages cwd, with a new regression test in tests/lang/test_origin.py and the full offline pytest suite passing; (3) sods-packages/src/sods_packages/imported/nix_openssl.py now uses OpenSSL's `./Configure linux-$(uname -m)` configure phase and skips `make check`; (4) sods-packages/src/sods_packages/imported/nix_texinfo.py skips its long test suite. Also removed stale unregistered libxcrypt/texinfo output directories from the store. Remaining work: finish building dediprog-sf100-linux and its remaining dependencies, fix any further dependency build failures, verify `sods build --store-dir /home/j/sods-import/triage/store --db /home/j/sods-import/triage/state/db/db.sqlite --log-dir /home/j/sods-import/triage/logs/builds dediprog-sf100-linux` succeeds from /home/j/sods-import/triage/sods-packages (if an interrupted build left an unregistered store output, remove that orphan), then remove the queue entry and write the built outcome. The dediprog generated module, manifest entry and registry entry are already present.",
   "metadata": {
     "attr": "dediprog-sf100-linux",
     "availableOnHost": true,
