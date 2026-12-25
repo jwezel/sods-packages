@@ -272,6 +272,7 @@ from sods_packages.imported.nix_CycloneDX_Core import nix_CycloneDX_Core
 from sods_packages.imported.nix_CycloneDX_Spdx import nix_CycloneDX_Spdx
 from sods_packages.imported.nix_CycloneDX_Spdx_Interop import nix_CycloneDX_Spdx_Interop
 from sods_packages.imported.nix_CycloneDX_Utils import nix_CycloneDX_Utils
+from sods_packages.imported.nix_DBI import nix_DBI
 from sods_packages.imported.nix_DB_File import nix_DB_File
 from sods_packages.imported.nix_DL_POLY_Classic import nix_DL_POLY_Classic
 from sods_packages.imported.nix_Dafny import nix_Dafny
@@ -559,6 +560,7 @@ from sods_packages.imported.nix_JsonSchema_Net import nix_JsonSchema_Net
 from sods_packages.imported.nix_JsonSignature import nix_JsonSignature
 from sods_packages.imported.nix_JuicyPixels import nix_JuicyPixels
 from sods_packages.imported.nix_K4os_Compression_LZ4 import nix_K4os_Compression_LZ4
+from sods_packages.imported.nix_KDSingleApplication import nix_KDSingleApplication
 from sods_packages.imported.nix_KeraLua import nix_KeraLua
 from sods_packages.imported.nix_LNURL import nix_LNURL
 from sods_packages.imported.nix_LWP_MediaTypes import nix_LWP_MediaTypes
@@ -7669,9 +7671,29 @@ from sods_packages.imported.nix_fontpens import nix_fontpens
 from sods_packages.imported.nix_fontpreview import nix_fontpreview
 from sods_packages.imported.nix_fonttools import nix_fonttools
 from sods_packages.imported.nix_fonttosfnt import nix_fonttosfnt
+from sods_packages.imported.nix_foo2zjs import nix_foo2zjs
+from sods_packages.imported.nix_foodfetch import nix_foodfetch
+from sods_packages.imported.nix_foomatic_db import nix_foomatic_db
+from sods_packages.imported.nix_foomatic_db_engine import nix_foomatic_db_engine
+from sods_packages.imported.nix_foomatic_db_nonfree import nix_foomatic_db_nonfree
+from sods_packages.imported.nix_foomatic_filters import nix_foomatic_filters
 from sods_packages.imported.nix_foonathan_memory import nix_foonathan_memory
+from sods_packages.imported.nix_foot import nix_foot
+from sods_packages.imported.nix_footage import nix_footage
+from sods_packages.imported.nix_footswitch import nix_footswitch
+from sods_packages.imported.nix_fooyin import nix_fooyin
+from sods_packages.imported.nix_fop import nix_fop
+from sods_packages.imported.nix_fopnu import nix_fopnu
+from sods_packages.imported.nix_forbidden import nix_forbidden
 from sods_packages.imported.nix_forbiddenfruit import nix_forbiddenfruit
+from sods_packages.imported.nix_ford import nix_ford
+from sods_packages.imported.nix_forecast import nix_forecast
 from sods_packages.imported.nix_foreign_store import nix_foreign_store
+from sods_packages.imported.nix_foreman import nix_foreman
+from sods_packages.imported.nix_foremost import nix_foremost
+from sods_packages.imported.nix_forge_mtg import nix_forge_mtg
+from sods_packages.imported.nix_forge_sparks import nix_forge_sparks
+from sods_packages.imported.nix_forgejo import nix_forgejo
 from sods_packages.imported.nix_formatting import nix_formatting
 from sods_packages.imported.nix_fortune_mod import nix_fortune_mod
 from sods_packages.imported.nix_foundation import nix_foundation
@@ -8644,6 +8666,7 @@ from sods_packages.imported.nix_libportal_gtk3 import nix_libportal_gtk3
 from sods_packages.imported.nix_libportal_gtk4 import nix_libportal_gtk4
 from sods_packages.imported.nix_libppd import nix_libppd
 from sods_packages.imported.nix_libpq import nix_libpq
+from sods_packages.imported.nix_libprojectm import nix_libprojectm
 from sods_packages.imported.nix_libproxy import nix_libproxy
 from sods_packages.imported.nix_libpsl import nix_libpsl
 from sods_packages.imported.nix_libpsm2 import nix_libpsm2
@@ -10696,6 +10719,7 @@ from sods_packages.imported.nix_versioneer import nix_versioneer
 from sods_packages.imported.nix_vharfbuzz import nix_vharfbuzz
 from sods_packages.imported.nix_vid_stab import nix_vid_stab
 from sods_packages.imported.nix_vigra import nix_vigra
+from sods_packages.imported.nix_vim import nix_vim
 from sods_packages.imported.nix_vim_full import nix_vim_full
 from sods_packages.imported.nix_vips import nix_vips
 from sods_packages.imported.nix_virglrenderer import nix_virglrenderer
@@ -11216,6 +11240,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CycloneDX.Spdx', nix_CycloneDX_Spdx),
   ('CycloneDX.Spdx.Interop', nix_CycloneDX_Spdx_Interop),
   ('CycloneDX.Utils', nix_CycloneDX_Utils),
+  ('DBI', nix_DBI),
   ('DB_File', nix_DB_File),
   ('DL_POLY_Classic', nix_DL_POLY_Classic),
   ('Dafny', nix_Dafny),
@@ -11503,6 +11528,7 @@ PACKAGES: Map[str, Package] = Map([
   ('JsonSignature', nix_JsonSignature),
   ('JuicyPixels', nix_JuicyPixels),
   ('K4os.Compression.LZ4', nix_K4os_Compression_LZ4),
+  ('KDSingleApplication', nix_KDSingleApplication),
   ('KeraLua', nix_KeraLua),
   ('LNURL', nix_LNURL),
   ('LWP-MediaTypes', nix_LWP_MediaTypes),
@@ -18613,9 +18639,29 @@ PACKAGES: Map[str, Package] = Map([
   ('fontpreview', nix_fontpreview),
   ('fonttools', nix_fonttools),
   ('fonttosfnt', nix_fonttosfnt),
+  ('foo2zjs', nix_foo2zjs),
+  ('foodfetch', nix_foodfetch),
+  ('foomatic-db', nix_foomatic_db),
+  ('foomatic-db-engine', nix_foomatic_db_engine),
+  ('foomatic-db-nonfree', nix_foomatic_db_nonfree),
+  ('foomatic-filters', nix_foomatic_filters),
   ('foonathan-memory', nix_foonathan_memory),
+  ('foot', nix_foot),
+  ('footage', nix_footage),
+  ('footswitch', nix_footswitch),
+  ('fooyin', nix_fooyin),
+  ('fop', nix_fop),
+  ('fopnu', nix_fopnu),
+  ('forbidden', nix_forbidden),
   ('forbiddenfruit', nix_forbiddenfruit),
+  ('ford', nix_ford),
+  ('forecast', nix_forecast),
   ('foreign-store', nix_foreign_store),
+  ('foreman', nix_foreman),
+  ('foremost', nix_foremost),
+  ('forge-mtg', nix_forge_mtg),
+  ('forge-sparks', nix_forge_sparks),
+  ('forgejo', nix_forgejo),
   ('formatting', nix_formatting),
   ('fortune-mod', nix_fortune_mod),
   ('foundation', nix_foundation),
@@ -19588,6 +19634,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libportal-gtk4', nix_libportal_gtk4),
   ('libppd', nix_libppd),
   ('libpq', nix_libpq),
+  ('libprojectm', nix_libprojectm),
   ('libproxy', nix_libproxy),
   ('libpsl', nix_libpsl),
   ('libpsm2', nix_libpsm2),
@@ -21640,6 +21687,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vharfbuzz', nix_vharfbuzz),
   ('vid.stab', nix_vid_stab),
   ('vigra', nix_vigra),
+  ('vim', nix_vim),
   ('vim-full', nix_vim_full),
   ('vips', nix_vips),
   ('virglrenderer', nix_virglrenderer),

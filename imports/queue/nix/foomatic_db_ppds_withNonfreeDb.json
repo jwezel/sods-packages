@@ -1,0 +1,8 @@
+{
+  "attr": "foomatic-db-ppds-withNonfreeDb",
+  "canonical": "foomatic-db-ppds",
+  "error": "foomatic-db-ppds: already queued for triage as foomatic-db-ppds",
+  "metadata": null,
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "already-queued"
+}
