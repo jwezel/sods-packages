@@ -5591,6 +5591,7 @@ from sods_packages.imported.nix_cryptography_vectors import nix_cryptography_vec
 from sods_packages.imported.nix_cryptohash_md5 import nix_cryptohash_md5
 from sods_packages.imported.nix_cryptohash_sha1 import nix_cryptohash_sha1
 from sods_packages.imported.nix_cryptohash_sha256 import nix_cryptohash_sha256
+from sods_packages.imported.nix_cryptokit import nix_cryptokit
 from sods_packages.imported.nix_cryptolyzer import nix_cryptolyzer
 from sods_packages.imported.nix_cryptomator import nix_cryptomator
 from sods_packages.imported.nix_cryptomator_cli import nix_cryptomator_cli
@@ -8436,6 +8437,7 @@ from sods_packages.imported.nix_fuse import nix_fuse
 from sods_packages.imported.nix_fuse_archive import nix_fuse_archive
 from sods_packages.imported.nix_fuse_emulator import nix_fuse_emulator
 from sods_packages.imported.nix_fuse_overlayfs import nix_fuse_overlayfs
+from sods_packages.imported.nix_fuse3 import nix_fuse3
 from sods_packages.imported.nix_fusee_interfacee_tk import nix_fusee_interfacee_tk
 from sods_packages.imported.nix_fusee_nano import nix_fusee_nano
 from sods_packages.imported.nix_fusesoc import nix_fusesoc
@@ -8539,6 +8541,7 @@ from sods_packages.imported.nix_ganttproject_bin import nix_ganttproject_bin
 from sods_packages.imported.nix_gap import nix_gap
 from sods_packages.imported.nix_gapcast import nix_gapcast
 from sods_packages.imported.nix_gaphor import nix_gaphor
+from sods_packages.imported.nix_gapi_ocaml import nix_gapi_ocaml
 from sods_packages.imported.nix_gapless import nix_gapless
 from sods_packages.imported.nix_gappa import nix_gappa
 from sods_packages.imported.nix_garage import nix_garage
@@ -9658,14 +9661,35 @@ from sods_packages.imported.nix_google_cloud_kms import nix_google_cloud_kms
 from sods_packages.imported.nix_google_cloud_monitoring import nix_google_cloud_monitoring
 from sods_packages.imported.nix_google_cloud_pubsub import nix_google_cloud_pubsub
 from sods_packages.imported.nix_google_cloud_sdk import nix_google_cloud_sdk
+from sods_packages.imported.nix_google_cloud_sql_proxy import nix_google_cloud_sql_proxy
 from sods_packages.imported.nix_google_cloud_storage import nix_google_cloud_storage
 from sods_packages.imported.nix_google_cloud_testutils import nix_google_cloud_testutils
+from sods_packages.imported.nix_google_compute_engine import nix_google_compute_engine
 from sods_packages.imported.nix_google_crc32c import nix_google_crc32c
+from sods_packages.imported.nix_google_cursor import nix_google_cursor
+from sods_packages.imported.nix_google_drive_ocamlfuse import nix_google_drive_ocamlfuse
+from sods_packages.imported.nix_google_fonts import nix_google_fonts
 from sods_packages.imported.nix_google_genai import nix_google_genai
+from sods_packages.imported.nix_google_guest_configs import nix_google_guest_configs
+from sods_packages.imported.nix_google_guest_oslogin import nix_google_guest_oslogin
+from sods_packages.imported.nix_google_java_format import nix_google_java_format
+from sods_packages.imported.nix_google_lighthouse import nix_google_lighthouse
+from sods_packages.imported.nix_google_play import nix_google_play
 from sods_packages.imported.nix_google_re2 import nix_google_re2
 from sods_packages.imported.nix_google_resumable_media import nix_google_resumable_media
 from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_googleearth_pro import nix_googleearth_pro
+from sods_packages.imported.nix_googlesans_code import nix_googlesans_code
+from sods_packages.imported.nix_goose import nix_goose
+from sods_packages.imported.nix_goose_cli import nix_goose_cli
+from sods_packages.imported.nix_gopacked import nix_gopacked
 from sods_packages.imported.nix_gopass import nix_gopass
+from sods_packages.imported.nix_gopass_hibp import nix_gopass_hibp
+from sods_packages.imported.nix_gopass_jsonapi import nix_gopass_jsonapi
+from sods_packages.imported.nix_gopass_summon_provider import nix_gopass_summon_provider
+from sods_packages.imported.nix_gopatch import nix_gopatch
+from sods_packages.imported.nix_gopeed import nix_gopeed
+from sods_packages.imported.nix_goperf import nix_goperf
 from sods_packages.imported.nix_gotestsum import nix_gotestsum
 from sods_packages.imported.nix_gpac import nix_gpac
 from sods_packages.imported.nix_gperf import nix_gperf
@@ -9748,6 +9772,7 @@ from sods_packages.imported.nix_gts import nix_gts
 from sods_packages.imported.nix_gtts import nix_gtts
 from sods_packages.imported.nix_gtts_token import nix_gtts_token
 from sods_packages.imported.nix_gucharmap import nix_gucharmap
+from sods_packages.imported.nix_guest_agent import nix_guest_agent
 from sods_packages.imported.nix_guile import nix_guile
 from sods_packages.imported.nix_guile_fibers import nix_guile_fibers
 from sods_packages.imported.nix_guile_gcrypt import nix_guile_gcrypt
@@ -10737,6 +10762,7 @@ from sods_packages.imported.nix_libxkbfile import nix_libxkbfile
 from sods_packages.imported.nix_libxklavier import nix_libxklavier
 from sods_packages.imported.nix_libxml import nix_libxml
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_13_9 import nix_libxml2_2_13_9
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libxmlb import nix_libxmlb
 from sods_packages.imported.nix_libxmlxx5 import nix_libxmlxx5
@@ -10847,6 +10873,7 @@ from sods_packages.imported.nix_lwt_5_9_1 import nix_lwt_5_9_1
 from sods_packages.imported.nix_lwt_dllist import nix_lwt_dllist
 from sods_packages.imported.nix_lwt_log import nix_lwt_log
 from sods_packages.imported.nix_lwt_ppx import nix_lwt_ppx
+from sods_packages.imported.nix_lwt_ppx_6_1_2 import nix_lwt_ppx_6_1_2
 from sods_packages.imported.nix_lwt_react import nix_lwt_react
 from sods_packages.imported.nix_lwt_ssl import nix_lwt_ssl
 from sods_packages.imported.nix_lxml import nix_lxml
@@ -11288,6 +11315,7 @@ from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
 from sods_packages.imported.nix_ocplib_simplex import nix_ocplib_simplex
 from sods_packages.imported.nix_octave import nix_octave
 from sods_packages.imported.nix_octomap import nix_octomap
+from sods_packages.imported.nix_ocurl import nix_ocurl
 from sods_packages.imported.nix_ode import nix_ode
 from sods_packages.imported.nix_oelint_adv import nix_oelint_adv
 from sods_packages.imported.nix_oelint_data import nix_oelint_data
@@ -11416,6 +11444,7 @@ from sods_packages.imported.nix_osqp import nix_osqp
 from sods_packages.imported.nix_ostree import nix_ostree
 from sods_packages.imported.nix_otf2 import nix_otf2
 from sods_packages.imported.nix_otf2bdf import nix_otf2bdf
+from sods_packages.imported.nix_otoml import nix_otoml
 from sods_packages.imported.nix_ots_python import nix_ots_python
 from sods_packages.imported.nix_ounit2 import nix_ounit2
 from sods_packages.imported.nix_outcome import nix_outcome
@@ -12608,6 +12637,7 @@ from sods_packages.imported.nix_timeout_decorator import nix_timeout_decorator
 from sods_packages.imported.nix_timezone import nix_timezone
 from sods_packages.imported.nix_timidity import nix_timidity
 from sods_packages.imported.nix_tiny_proxy import nix_tiny_proxy
+from sods_packages.imported.nix_tiny_httpd import nix_tiny_httpd
 from sods_packages.imported.nix_tinycmmc import nix_tinycmmc
 from sods_packages.imported.nix_tinycss2 import nix_tinycss2
 from sods_packages.imported.nix_tinygltf import nix_tinygltf
@@ -18716,6 +18746,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cryptohash-md5', nix_cryptohash_md5),
   ('cryptohash-sha1', nix_cryptohash_sha1),
   ('cryptohash-sha256', nix_cryptohash_sha256),
+  ('cryptokit', nix_cryptokit),
   ('cryptolyzer', nix_cryptolyzer),
   ('cryptomator', nix_cryptomator),
   ('cryptomator-cli', nix_cryptomator_cli),
@@ -21561,6 +21592,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fuse-archive', nix_fuse_archive),
   ('fuse-emulator', nix_fuse_emulator),
   ('fuse-overlayfs', nix_fuse_overlayfs),
+  ('fuse3', nix_fuse3),
   ('fusee-interfacee-tk', nix_fusee_interfacee_tk),
   ('fusee-nano', nix_fusee_nano),
   ('fusesoc', nix_fusesoc),
@@ -21664,6 +21696,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gap', nix_gap),
   ('gapcast', nix_gapcast),
   ('gaphor', nix_gaphor),
+  ('gapi-ocaml', nix_gapi_ocaml),
   ('gapless', nix_gapless),
   ('gappa', nix_gappa),
   ('garage', nix_garage),
@@ -22783,14 +22816,35 @@ PACKAGES: Map[str, Package] = Map([
   ('google-cloud-monitoring', nix_google_cloud_monitoring),
   ('google-cloud-pubsub', nix_google_cloud_pubsub),
   ('google-cloud-sdk', nix_google_cloud_sdk),
+  ('google-cloud-sql-proxy', nix_google_cloud_sql_proxy),
   ('google-cloud-storage', nix_google_cloud_storage),
   ('google-cloud-testutils', nix_google_cloud_testutils),
+  ('google-compute-engine', nix_google_compute_engine),
   ('google-crc32c', nix_google_crc32c),
+  ('google-cursor', nix_google_cursor),
+  ('google-drive-ocamlfuse', nix_google_drive_ocamlfuse),
+  ('google-fonts', nix_google_fonts),
   ('google-genai', nix_google_genai),
+  ('google-guest-configs', nix_google_guest_configs),
+  ('google-guest-oslogin', nix_google_guest_oslogin),
+  ('google-java-format', nix_google_java_format),
+  ('google-lighthouse', nix_google_lighthouse),
+  ('google-play', nix_google_play),
   ('google-re2', nix_google_re2),
   ('google-resumable-media', nix_google_resumable_media),
   ('googleapis-common-protos', nix_googleapis_common_protos),
+  ('googleearth-pro', nix_googleearth_pro),
+  ('googlesans-code', nix_googlesans_code),
+  ('goose', nix_goose),
+  ('goose-cli', nix_goose_cli),
+  ('gopacked', nix_gopacked),
   ('gopass', nix_gopass),
+  ('gopass-hibp', nix_gopass_hibp),
+  ('gopass-jsonapi', nix_gopass_jsonapi),
+  ('gopass-summon-provider', nix_gopass_summon_provider),
+  ('gopatch', nix_gopatch),
+  ('gopeed', nix_gopeed),
+  ('goperf', nix_goperf),
   ('gotestsum', nix_gotestsum),
   ('gpac', nix_gpac),
   ('gperf', nix_gperf),
@@ -22873,6 +22927,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gtts', nix_gtts),
   ('gtts-token', nix_gtts_token),
   ('gucharmap', nix_gucharmap),
+  ('guest-agent', nix_guest_agent),
   ('guile', nix_guile),
   ('guile-fibers', nix_guile_fibers),
   ('guile-gcrypt', nix_guile_gcrypt),
@@ -23862,6 +23917,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxklavier', nix_libxklavier),
   ('libxml++', nix_libxml),
   ('libxml2', nix_libxml2),
+  ('libxml2-2.13.9', nix_libxml2_2_13_9),
   ('libxml2-2.15.4', nix_libxml2_2_15_4),
   ('libxmlb', nix_libxmlb),
   ('libxmlxx5', nix_libxmlxx5),
@@ -23972,6 +24028,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lwt-dllist', nix_lwt_dllist),
   ('lwt_log', nix_lwt_log),
   ('lwt_ppx', nix_lwt_ppx),
+  ('lwt_ppx-6.1.2', nix_lwt_ppx_6_1_2),
   ('lwt_react', nix_lwt_react),
   ('lwt_ssl', nix_lwt_ssl),
   ('lxml', nix_lxml),
@@ -24413,6 +24470,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocplib-simplex', nix_ocplib_simplex),
   ('octave', nix_octave),
   ('octomap', nix_octomap),
+  ('ocurl', nix_ocurl),
   ('ode', nix_ode),
   ('oelint-adv', nix_oelint_adv),
   ('oelint-data', nix_oelint_data),
@@ -24541,6 +24599,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ostree', nix_ostree),
   ('otf2', nix_otf2),
   ('otf2bdf', nix_otf2bdf),
+  ('otoml', nix_otoml),
   ('ots-python', nix_ots_python),
   ('ounit2', nix_ounit2),
   ('outcome', nix_outcome),
@@ -25733,6 +25792,7 @@ PACKAGES: Map[str, Package] = Map([
   ('timezone', nix_timezone),
   ('timidity', nix_timidity),
   ('tiny-proxy', nix_tiny_proxy),
+  ('tiny_httpd', nix_tiny_httpd),
   ('tinycmmc', nix_tinycmmc),
   ('tinycss2', nix_tinycss2),
   ('tinygltf', nix_tinygltf),
