@@ -7554,9 +7554,27 @@ from sods_packages.imported.nix_flvstreamer import nix_flvstreamer
 from sods_packages.imported.nix_flwrap import nix_flwrap
 from sods_packages.imported.nix_fly import nix_fly
 from sods_packages.imported.nix_flycast import nix_flycast
+from sods_packages.imported.nix_flyctl import nix_flyctl
+from sods_packages.imported.nix_flye import nix_flye
+from sods_packages.imported.nix_flying_carpet import nix_flying_carpet
+from sods_packages.imported.nix_flyline import nix_flyline
+from sods_packages.imported.nix_flyspray import nix_flyspray
+from sods_packages.imported.nix_flytectl import nix_flytectl
+from sods_packages.imported.nix_flyway import nix_flyway
+from sods_packages.imported.nix_flywheel_cli import nix_flywheel_cli
+from sods_packages.imported.nix_fm import nix_fm
+from sods_packages.imported.nix_fm_tune import nix_fm_tune
+from sods_packages.imported.nix_fmd_server import nix_fmd_server
+from sods_packages.imported.nix_fmit import nix_fmit
 from sods_packages.imported.nix_fmlist import nix_fmlist
+from sods_packages.imported.nix_fmod import nix_fmod
 from sods_packages.imported.nix_fmt import nix_fmt
 from sods_packages.imported.nix_fmt_11_2_0 import nix_fmt_11_2_0
+from sods_packages.imported.nix_fmtoy import nix_fmtoy
+from sods_packages.imported.nix_fn import nix_fn
+from sods_packages.imported.nix_fna3d import nix_fna3d
+from sods_packages.imported.nix_fnc import nix_fnc
+from sods_packages.imported.nix_fnlfmt import nix_fnlfmt
 from sods_packages.imported.nix_foldl import nix_foldl
 from sods_packages.imported.nix_folks import nix_folks
 from sods_packages.imported.nix_folly import nix_folly
@@ -8665,6 +8683,7 @@ from sods_packages.imported.nix_libva import nix_libva
 from sods_packages.imported.nix_libva_minimal import nix_libva_minimal
 from sods_packages.imported.nix_libvdpau import nix_libvdpau
 from sods_packages.imported.nix_libvdwxc import nix_libvdwxc
+from sods_packages.imported.nix_libvgm import nix_libvgm
 from sods_packages.imported.nix_libvirt import nix_libvirt
 from sods_packages.imported.nix_libvisio import nix_libvisio
 from sods_packages.imported.nix_libvlc import nix_libvlc
@@ -9851,6 +9870,7 @@ from sods_packages.imported.nix_recurring_ical_events import nix_recurring_ical_
 from sods_packages.imported.nix_recv import nix_recv
 from sods_packages.imported.nix_redis import nix_redis
 from sods_packages.imported.nix_ref_tf import nix_ref_tf
+from sods_packages.imported.nix_reference_fmus import nix_reference_fmus
 from sods_packages.imported.nix_referencing import nix_referencing
 from sods_packages.imported.nix_reflection import nix_reflection
 from sods_packages.imported.nix_reflection_cpp import nix_reflection_cpp
@@ -10504,6 +10524,7 @@ from sods_packages.imported.nix_unagi_chan import nix_unagi_chan
 from sods_packages.imported.nix_unbound import nix_unbound
 from sods_packages.imported.nix_unbounded_delays import nix_unbounded_delays
 from sods_packages.imported.nix_uncertainties import nix_uncertainties
+from sods_packages.imported.nix_undmg import nix_undmg
 from sods_packages.imported.nix_unicode_collation import nix_unicode_collation
 from sods_packages.imported.nix_unicode_data import nix_unicode_data
 from sods_packages.imported.nix_unicode_transforms import nix_unicode_transforms
@@ -18394,9 +18415,27 @@ PACKAGES: Map[str, Package] = Map([
   ('flwrap', nix_flwrap),
   ('fly', nix_fly),
   ('flycast', nix_flycast),
+  ('flyctl', nix_flyctl),
+  ('flye', nix_flye),
+  ('flying-carpet', nix_flying_carpet),
+  ('flyline', nix_flyline),
+  ('flyspray', nix_flyspray),
+  ('flytectl', nix_flytectl),
+  ('flyway', nix_flyway),
+  ('flywheel-cli', nix_flywheel_cli),
+  ('fm', nix_fm),
+  ('fm-tune', nix_fm_tune),
+  ('fmd-server', nix_fmd_server),
+  ('fmit', nix_fmit),
   ('fmlist', nix_fmlist),
+  ('fmod', nix_fmod),
   ('fmt', nix_fmt),
   ('fmt-11.2.0', nix_fmt_11_2_0),
+  ('fmtoy', nix_fmtoy),
+  ('fn', nix_fn),
+  ('fna3d', nix_fna3d),
+  ('fnc', nix_fnc),
+  ('fnlfmt', nix_fnlfmt),
   ('foldl', nix_foldl),
   ('folks', nix_folks),
   ('folly', nix_folly),
@@ -19505,6 +19544,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libva-minimal', nix_libva_minimal),
   ('libvdpau', nix_libvdpau),
   ('libvdwxc', nix_libvdwxc),
+  ('libvgm', nix_libvgm),
   ('libvirt', nix_libvirt),
   ('libvisio', nix_libvisio),
   ('libvlc', nix_libvlc),
@@ -20691,6 +20731,7 @@ PACKAGES: Map[str, Package] = Map([
   ('recv', nix_recv),
   ('redis', nix_redis),
   ('ref-tf', nix_ref_tf),
+  ('reference-fmus', nix_reference_fmus),
   ('referencing', nix_referencing),
   ('reflection', nix_reflection),
   ('reflection-cpp', nix_reflection_cpp),
@@ -21344,6 +21385,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unbound', nix_unbound),
   ('unbounded-delays', nix_unbounded_delays),
   ('uncertainties', nix_uncertainties),
+  ('undmg', nix_undmg),
   ('unicode-collation', nix_unicode_collation),
   ('unicode-data', nix_unicode_data),
   ('unicode-transforms', nix_unicode_transforms),
