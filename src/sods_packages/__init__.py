@@ -6403,6 +6403,7 @@ from sods_packages.imported.nix_dua import nix_dua
 from sods_packages.imported.nix_dualsensectl import nix_dualsensectl
 from sods_packages.imported.nix_duat import nix_duat
 from sods_packages.imported.nix_dub import nix_dub
+from sods_packages.imported.nix_dub_to_nix import nix_dub_to_nix
 from sods_packages.imported.nix_dublin_traceroute import nix_dublin_traceroute
 from sods_packages.imported.nix_duc import nix_duc
 from sods_packages.imported.nix_duckdb import nix_duckdb
@@ -17662,6 +17663,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dualsensectl', nix_dualsensectl),
   ('duat', nix_duat),
   ('dub', nix_dub),
+  ('dub-to-nix', nix_dub_to_nix),
   ('dublin-traceroute', nix_dublin_traceroute),
   ('duc', nix_duc),
   ('duckdb', nix_duckdb),

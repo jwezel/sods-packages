@@ -39036,6 +39036,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dub"
   },
+  "dub-to-nix": {
+    "attr": "dub-to-nix",
+    "module": "nix_dub_to_nix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dub_to_nix"
+  },
   "dublin-traceroute": {
     "attr": "dublin-traceroute",
     "module": "nix_dublin_traceroute",
