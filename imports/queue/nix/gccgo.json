@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "gccgo",
   "error": "gccgo-wrapper: missing source metadata",
+  "last_triage_error": "Applied package fix in sods-packages/src/sods_packages/imported/nix_gccgo.py: importer conversion added gccgo (source gcc-16.2.0, manifest + registry entries, queue entry removed), and package was amended with GCC-specific configure_flags (--enable-languages=c,c++,go,jit, --disable-bootstrap, --disable-multilib, --disable-nls, --enable-host-shared, --disable-libstdcxx-pch, --without-included-gettext, --with-system-zlib, --enable-static, --disable-libcc1, --enable-default-pie, --enable-threads=posix, --enable-__cxa_atexit), an out-of-tree configure phase (mkdir ../build; ../source/configure) plus zlib removal, and bison/flex inputs. Remaining work: rebuild dependencies gettext (and verify flex which completed) then run and iterate on `sods build gccgo`; GCC stage1 compilation was not reached before session budget expiry. On retry remove any stale empty unregistered store placeholder directories before building.",
   "metadata": {
     "attr": "gccgo-wrapper",
     "availableOnHost": true,
