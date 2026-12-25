@@ -7006,9 +7006,29 @@ from sods_packages.imported.nix_fairywren import nix_fairywren
 from sods_packages.imported.nix_faiss import nix_faiss
 from sods_packages.imported.nix_fake_gcs_server import nix_fake_gcs_server
 from sods_packages.imported.nix_fake_useragent import nix_fake_useragent
+from sods_packages.imported.nix_fakechroot import nix_fakechroot
+from sods_packages.imported.nix_fakehttp import nix_fakehttp
 from sods_packages.imported.nix_faker import nix_faker
 from sods_packages.imported.nix_fakeroot import nix_fakeroot
+from sods_packages.imported.nix_fakeroute import nix_fakeroute
+from sods_packages.imported.nix_fakesip import nix_fakesip
 from sods_packages.imported.nix_faketty import nix_faketty
+from sods_packages.imported.nix_falco import nix_falco
+from sods_packages.imported.nix_falco_plugin_container import nix_falco_plugin_container
+from sods_packages.imported.nix_falcoctl import nix_falcoctl
+from sods_packages.imported.nix_fallout_ce import nix_fallout_ce
+from sods_packages.imported.nix_fallout2_ce import nix_fallout2_ce
+from sods_packages.imported.nix_famistudio import nix_famistudio
+from sods_packages.imported.nix_famly_fetch import nix_famly_fetch
+from sods_packages.imported.nix_fan2go import nix_fan2go
+from sods_packages.imported.nix_fanbox_dl import nix_fanbox_dl
+from sods_packages.imported.nix_fanctl import nix_fanctl
+from sods_packages.imported.nix_fancy_cat import nix_fancy_cat
+from sods_packages.imported.nix_fanficfare import nix_fanficfare
+from sods_packages.imported.nix_fangfrisch import nix_fangfrisch
+from sods_packages.imported.nix_fantasque_sans_mono import nix_fantasque_sans_mono
+from sods_packages.imported.nix_fanwood import nix_fanwood
+from sods_packages.imported.nix_faq import nix_faq
 from sods_packages.imported.nix_faraday import nix_faraday
 from sods_packages.imported.nix_farith import nix_farith
 from sods_packages.imported.nix_fast_float import nix_fast_float
@@ -10031,6 +10051,7 @@ from sods_packages.imported.nix_v4l_utils import nix_v4l_utils
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_valgrind import nix_valgrind
 from sods_packages.imported.nix_validators import nix_validators
+from sods_packages.imported.nix_valijson import nix_valijson
 from sods_packages.imported.nix_vamp_plugin_sdk import nix_vamp_plugin_sdk
 from sods_packages.imported.nix_variantslib import nix_variantslib
 from sods_packages.imported.nix_vault import nix_vault
@@ -17296,9 +17317,29 @@ PACKAGES: Map[str, Package] = Map([
   ('faiss', nix_faiss),
   ('fake-gcs-server', nix_fake_gcs_server),
   ('fake-useragent', nix_fake_useragent),
+  ('fakechroot', nix_fakechroot),
+  ('fakehttp', nix_fakehttp),
   ('faker', nix_faker),
   ('fakeroot', nix_fakeroot),
+  ('fakeroute', nix_fakeroute),
+  ('fakesip', nix_fakesip),
   ('faketty', nix_faketty),
+  ('falco', nix_falco),
+  ('falco-plugin-container', nix_falco_plugin_container),
+  ('falcoctl', nix_falcoctl),
+  ('fallout-ce', nix_fallout_ce),
+  ('fallout2-ce', nix_fallout2_ce),
+  ('famistudio', nix_famistudio),
+  ('famly-fetch', nix_famly_fetch),
+  ('fan2go', nix_fan2go),
+  ('fanbox-dl', nix_fanbox_dl),
+  ('fanctl', nix_fanctl),
+  ('fancy-cat', nix_fancy_cat),
+  ('fanficfare', nix_fanficfare),
+  ('fangfrisch', nix_fangfrisch),
+  ('fantasque-sans-mono', nix_fantasque_sans_mono),
+  ('fanwood', nix_fanwood),
+  ('faq', nix_faq),
   ('faraday', nix_faraday),
   ('farith', nix_farith),
   ('fast-float', nix_fast_float),
@@ -20321,6 +20362,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vala', nix_vala),
   ('valgrind', nix_valgrind),
   ('validators', nix_validators),
+  ('valijson', nix_valijson),
   ('vamp-plugin-sdk', nix_vamp_plugin_sdk),
   ('variantslib', nix_variantslib),
   ('vault', nix_vault),

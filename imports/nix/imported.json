@@ -42780,6 +42780,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fake_useragent"
   },
+  "fakechroot": {
+    "attr": "fakechroot",
+    "module": "nix_fakechroot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fakechroot"
+  },
+  "fakehttp": {
+    "attr": "fakehttp",
+    "module": "nix_fakehttp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fakehttp"
+  },
   "faker": {
     "attr": "dependency:/nix/store/i8yz1z7cqgbiklc8ir65rmgwhd6g5qcj-python3.14-faker-40.37.0.drv",
     "module": "nix_faker",
@@ -42787,16 +42799,124 @@
     "variable": "nix_faker"
   },
   "fakeroot": {
-    "attr": "dependency:/nix/store/fbdbhvws58p7nxb8c6yqs88wh50y8rwp-fakeroot-1.38.1.drv",
+    "attr": "fakeroot",
     "module": "nix_fakeroot",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fakeroot"
   },
+  "fakeroute": {
+    "attr": "fakeroute",
+    "module": "nix_fakeroute",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fakeroute"
+  },
+  "fakesip": {
+    "attr": "fakesip",
+    "module": "nix_fakesip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fakesip"
+  },
   "faketty": {
-    "attr": "dependency:/nix/store/yv1a5lmgjpp61j7b0ki92x00qq8ixbqz-faketty-1.0.21.drv",
+    "attr": "faketty",
     "module": "nix_faketty",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_faketty"
+  },
+  "falco": {
+    "attr": "falco",
+    "module": "nix_falco",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_falco"
+  },
+  "falco-plugin-container": {
+    "attr": "falco-plugin-container",
+    "module": "nix_falco_plugin_container",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_falco_plugin_container"
+  },
+  "falcoctl": {
+    "attr": "falcoctl",
+    "module": "nix_falcoctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_falcoctl"
+  },
+  "fallout-ce": {
+    "attr": "fallout-ce",
+    "module": "nix_fallout_ce",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fallout_ce"
+  },
+  "fallout2-ce": {
+    "attr": "fallout2-ce",
+    "module": "nix_fallout2_ce",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fallout2_ce"
+  },
+  "famistudio": {
+    "attr": "famistudio",
+    "module": "nix_famistudio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_famistudio"
+  },
+  "famly-fetch": {
+    "attr": "famly-fetch",
+    "module": "nix_famly_fetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_famly_fetch"
+  },
+  "fan2go": {
+    "attr": "fan2go",
+    "module": "nix_fan2go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fan2go"
+  },
+  "fanbox-dl": {
+    "attr": "fanbox-dl",
+    "module": "nix_fanbox_dl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fanbox_dl"
+  },
+  "fanctl": {
+    "attr": "fanctl",
+    "module": "nix_fanctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fanctl"
+  },
+  "fancy-cat": {
+    "attr": "fancy-cat",
+    "module": "nix_fancy_cat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fancy_cat"
+  },
+  "fanficfare": {
+    "attr": "fanficfare",
+    "module": "nix_fanficfare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fanficfare"
+  },
+  "fangfrisch": {
+    "attr": "fangfrisch",
+    "module": "nix_fangfrisch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fangfrisch"
+  },
+  "fantasque-sans-mono": {
+    "attr": "fantasque-sans-mono",
+    "module": "nix_fantasque_sans_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fantasque_sans_mono"
+  },
+  "fanwood": {
+    "attr": "fanwood",
+    "module": "nix_fanwood",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fanwood"
+  },
+  "faq": {
+    "attr": "faq",
+    "module": "nix_faq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_faq"
   },
   "faraday": {
     "attr": "dependency:/nix/store/f1wxap3irrlk17w3ywihg057rz60k0m9-ocaml5.5.2-faraday-0.8.2.drv",
@@ -60944,6 +61064,12 @@
     "module": "nix_validators",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_validators"
+  },
+  "valijson": {
+    "attr": "dependency:/nix/store/1qpzvrnsfp8aa9fc134q7iiz8ykdwrca-valijson-1.1.4.drv",
+    "module": "nix_valijson",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_valijson"
   },
   "vamp-plugin-sdk": {
     "attr": "dependency:/nix/store/g6rzynnnxv4qq4g4bbr19mpwgd0npd51-vamp-plugin-sdk-2.10.drv",

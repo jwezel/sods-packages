@@ -1,0 +1,49 @@
+{
+  "attr": "fakeNss",
+  "error": "fake-nss: missing source metadata",
+  "metadata": {
+    "attr": "fake-nss",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/073svl8mzz3xy6wrmshy076h726iqc5b-fake-nss.drv": {
+        "attr": "fake-nss",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/073svl8mzz3xy6wrmshy076h726iqc5b-fake-nss.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "fake-nss",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/073svl8mzz3xy6wrmshy076h726iqc5b-fake-nss.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "fake-nss",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
