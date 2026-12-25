@@ -9843,8 +9843,26 @@ from sods_packages.imported.nix_gpx_animator import nix_gpx_animator
 from sods_packages.imported.nix_gpx_viewer import nix_gpx_viewer
 from sods_packages.imported.nix_gpxlab import nix_gpxlab
 from sods_packages.imported.nix_gpxsee import nix_gpxsee
+from sods_packages.imported.nix_gpython import nix_gpython
+from sods_packages.imported.nix_gql import nix_gql
+from sods_packages.imported.nix_gqlgen import nix_gqlgen
+from sods_packages.imported.nix_gqlgenc import nix_gqlgenc
+from sods_packages.imported.nix_gqlint import nix_gqlint
+from sods_packages.imported.nix_gqmqtt import nix_gqmqtt
+from sods_packages.imported.nix_gqrx import nix_gqrx
+from sods_packages.imported.nix_gr_dect2 import nix_gr_dect2
 from sods_packages.imported.nix_gr_osmosdr import nix_gr_osmosdr
 from sods_packages.imported.nix_graalvm_ce import nix_graalvm_ce
+from sods_packages.imported.nix_grabserial import nix_grabserial
+from sods_packages.imported.nix_gradescope_submit import nix_gradescope_submit
+from sods_packages.imported.nix_gradia import nix_gradia
+from sods_packages.imported.nix_gradient import nix_gradient
+from sods_packages.imported.nix_gradient_cli import nix_gradient_cli
+from sods_packages.imported.nix_gradient_frontend import nix_gradient_frontend
+from sods_packages.imported.nix_gradle import nix_gradle
+from sods_packages.imported.nix_gradle_completion import nix_gradle_completion
+from sods_packages.imported.nix_gradle_dependency_tree_diff import nix_gradle_dependency_tree_diff
+from sods_packages.imported.nix_gradle_native_platform import nix_gradle_native_platform
 from sods_packages.imported.nix_grail import nix_grail
 from sods_packages.imported.nix_granite import nix_granite
 from sods_packages.imported.nix_graphene import nix_graphene
@@ -10336,6 +10354,7 @@ from sods_packages.imported.nix_kyua import nix_kyua
 from sods_packages.imported.nix_ladspa_header import nix_ladspa_header
 from sods_packages.imported.nix_ladspa_sdk import nix_ladspa_sdk
 from sods_packages.imported.nix_lambda_term import nix_lambda_term
+from sods_packages.imported.nix_lambdasoup import nix_lambdasoup
 from sods_packages.imported.nix_lame import nix_lame
 from sods_packages.imported.nix_langchain_core import nix_langchain_core
 from sods_packages.imported.nix_langchain_protocol import nix_langchain_protocol
@@ -11082,6 +11101,7 @@ from sods_packages.imported.nix_markdown import nix_markdown
 from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
 from sods_packages.imported.nix_markdown_unlit import nix_markdown_unlit
 from sods_packages.imported.nix_markdown2 import nix_markdown2
+from sods_packages.imported.nix_markup import nix_markup
 from sods_packages.imported.nix_markupsafe import nix_markupsafe
 from sods_packages.imported.nix_marshmallow import nix_marshmallow
 from sods_packages.imported.nix_mate_common import nix_mate_common
@@ -11421,6 +11441,7 @@ from sods_packages.imported.nix_ocaml_5_2_1 import nix_ocaml_5_2_1
 from sods_packages.imported.nix_ocaml_5_3_0 import nix_ocaml_5_3_0
 from sods_packages.imported.nix_ocaml_5_4_1 import nix_ocaml_5_4_1
 from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_ocaml_iso8601 import nix_ocaml_iso8601
 from sods_packages.imported.nix_ocaml_react import nix_ocaml_react
 from sods_packages.imported.nix_ocaml_solo5 import nix_ocaml_solo5
 from sods_packages.imported.nix_ocaml_syntax_shims import nix_ocaml_syntax_shims
@@ -12826,6 +12847,7 @@ from sods_packages.imported.nix_tokenize_rt import nix_tokenize_rt
 from sods_packages.imported.nix_tokyocabinet import nix_tokyocabinet
 from sods_packages.imported.nix_toluapp import nix_toluapp
 from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_toml_7_1_0 import nix_toml_7_1_0
 from sods_packages.imported.nix_toml_f import nix_toml_f
 from sods_packages.imported.nix_toml_parser import nix_toml_parser
 from sods_packages.imported.nix_toml11 import nix_toml11
@@ -23163,8 +23185,26 @@ PACKAGES: Map[str, Package] = Map([
   ('gpx-viewer', nix_gpx_viewer),
   ('gpxlab', nix_gpxlab),
   ('gpxsee', nix_gpxsee),
+  ('gpython', nix_gpython),
+  ('gql', nix_gql),
+  ('gqlgen', nix_gqlgen),
+  ('gqlgenc', nix_gqlgenc),
+  ('gqlint', nix_gqlint),
+  ('gqmqtt', nix_gqmqtt),
+  ('gqrx', nix_gqrx),
+  ('gr-dect2', nix_gr_dect2),
   ('gr-osmosdr', nix_gr_osmosdr),
   ('graalvm-ce', nix_graalvm_ce),
+  ('grabserial', nix_grabserial),
+  ('gradescope_submit', nix_gradescope_submit),
+  ('gradia', nix_gradia),
+  ('gradient', nix_gradient),
+  ('gradient-cli', nix_gradient_cli),
+  ('gradient-frontend', nix_gradient_frontend),
+  ('gradle', nix_gradle),
+  ('gradle-completion', nix_gradle_completion),
+  ('gradle-dependency-tree-diff', nix_gradle_dependency_tree_diff),
+  ('gradle-native-platform', nix_gradle_native_platform),
   ('grail', nix_grail),
   ('granite', nix_granite),
   ('graphene', nix_graphene),
@@ -23656,6 +23696,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ladspa-header', nix_ladspa_header),
   ('ladspa-sdk', nix_ladspa_sdk),
   ('lambda-term', nix_lambda_term),
+  ('lambdasoup', nix_lambdasoup),
   ('lame', nix_lame),
   ('langchain-core', nix_langchain_core),
   ('langchain-protocol', nix_langchain_protocol),
@@ -24402,6 +24443,7 @@ PACKAGES: Map[str, Package] = Map([
   ('markdown-it-py', nix_markdown_it_py),
   ('markdown-unlit', nix_markdown_unlit),
   ('markdown2', nix_markdown2),
+  ('markup', nix_markup),
   ('markupsafe', nix_markupsafe),
   ('marshmallow', nix_marshmallow),
   ('mate-common', nix_mate_common),
@@ -24741,6 +24783,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml-5.3.0', nix_ocaml_5_3_0),
   ('ocaml-5.4.1', nix_ocaml_5_4_1),
   ('ocaml-compiler-libs', nix_ocaml_compiler_libs),
+  ('ocaml-iso8601', nix_ocaml_iso8601),
   ('ocaml-react', nix_ocaml_react),
   ('ocaml-solo5', nix_ocaml_solo5),
   ('ocaml-syntax-shims', nix_ocaml_syntax_shims),
@@ -26146,6 +26189,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tokyocabinet', nix_tokyocabinet),
   ('toluapp', nix_toluapp),
   ('toml', nix_toml),
+  ('toml-7.1.0', nix_toml_7_1_0),
   ('toml-f', nix_toml_f),
   ('toml-parser', nix_toml_parser),
   ('toml11', nix_toml11),
