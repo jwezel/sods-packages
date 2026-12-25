@@ -9628,10 +9628,27 @@ from sods_packages.imported.nix_gomobile import nix_gomobile
 from sods_packages.imported.nix_gomodifytags import nix_gomodifytags
 from sods_packages.imported.nix_gomp import nix_gomp
 from sods_packages.imported.nix_gomplate import nix_gomplate
+from sods_packages.imported.nix_gomtree import nix_gomtree
+from sods_packages.imported.nix_gomuks_desktop import nix_gomuks_desktop
+from sods_packages.imported.nix_gomuks_web import nix_gomuks_web
+from sods_packages.imported.nix_gonic import nix_gonic
+from sods_packages.imported.nix_gonzo import nix_gonzo
+from sods_packages.imported.nix_goobook import nix_goobook
 from sods_packages.imported.nix_goocanvas import nix_goocanvas
 from sods_packages.imported.nix_goocanvas_2_0_4 import nix_goocanvas_2_0_4
+from sods_packages.imported.nix_goocanvasmm import nix_goocanvasmm
+from sods_packages.imported.nix_goodhosts import nix_goodhosts
+from sods_packages.imported.nix_goodvibes import nix_goodvibes
+from sods_packages.imported.nix_goofcord import nix_goofcord
+from sods_packages.imported.nix_goofys import nix_goofys
+from sods_packages.imported.nix_google_alloydb_auth_proxy import nix_google_alloydb_auth_proxy
 from sods_packages.imported.nix_google_api_core import nix_google_api_core
+from sods_packages.imported.nix_google_api_java_client import nix_google_api_java_client
 from sods_packages.imported.nix_google_auth import nix_google_auth
+from sods_packages.imported.nix_google_authenticator_libpam import nix_google_authenticator_libpam
+from sods_packages.imported.nix_google_chat_linux import nix_google_chat_linux
+from sods_packages.imported.nix_google_chrome import nix_google_chrome
+from sods_packages.imported.nix_google_cloud_bigtable_tool import nix_google_cloud_bigtable_tool
 from sods_packages.imported.nix_google_cloud_core import nix_google_cloud_core
 from sods_packages.imported.nix_google_cloud_cpp import nix_google_cloud_cpp
 from sods_packages.imported.nix_google_cloud_firestore import nix_google_cloud_firestore
@@ -9639,6 +9656,7 @@ from sods_packages.imported.nix_google_cloud_iam import nix_google_cloud_iam
 from sods_packages.imported.nix_google_cloud_kms import nix_google_cloud_kms
 from sods_packages.imported.nix_google_cloud_monitoring import nix_google_cloud_monitoring
 from sods_packages.imported.nix_google_cloud_pubsub import nix_google_cloud_pubsub
+from sods_packages.imported.nix_google_cloud_sdk import nix_google_cloud_sdk
 from sods_packages.imported.nix_google_cloud_storage import nix_google_cloud_storage
 from sods_packages.imported.nix_google_cloud_testutils import nix_google_cloud_testutils
 from sods_packages.imported.nix_google_crc32c import nix_google_crc32c
@@ -22734,10 +22752,27 @@ PACKAGES: Map[str, Package] = Map([
   ('gomodifytags', nix_gomodifytags),
   ('gomp', nix_gomp),
   ('gomplate', nix_gomplate),
+  ('gomtree', nix_gomtree),
+  ('gomuks-desktop', nix_gomuks_desktop),
+  ('gomuks-web', nix_gomuks_web),
+  ('gonic', nix_gonic),
+  ('gonzo', nix_gonzo),
+  ('goobook', nix_goobook),
   ('goocanvas', nix_goocanvas),
   ('goocanvas-2.0.4', nix_goocanvas_2_0_4),
+  ('goocanvasmm', nix_goocanvasmm),
+  ('goodhosts', nix_goodhosts),
+  ('goodvibes', nix_goodvibes),
+  ('goofcord', nix_goofcord),
+  ('goofys', nix_goofys),
+  ('google-alloydb-auth-proxy', nix_google_alloydb_auth_proxy),
   ('google-api-core', nix_google_api_core),
+  ('google-api-java-client', nix_google_api_java_client),
   ('google-auth', nix_google_auth),
+  ('google-authenticator-libpam', nix_google_authenticator_libpam),
+  ('google-chat-linux', nix_google_chat_linux),
+  ('google-chrome', nix_google_chrome),
+  ('google-cloud-bigtable-tool', nix_google_cloud_bigtable_tool),
   ('google-cloud-core', nix_google_cloud_core),
   ('google-cloud-cpp', nix_google_cloud_cpp),
   ('google-cloud-firestore', nix_google_cloud_firestore),
@@ -22745,6 +22780,7 @@ PACKAGES: Map[str, Package] = Map([
   ('google-cloud-kms', nix_google_cloud_kms),
   ('google-cloud-monitoring', nix_google_cloud_monitoring),
   ('google-cloud-pubsub', nix_google_cloud_pubsub),
+  ('google-cloud-sdk', nix_google_cloud_sdk),
   ('google-cloud-storage', nix_google_cloud_storage),
   ('google-cloud-testutils', nix_google_cloud_testutils),
   ('google-crc32c', nix_google_crc32c),

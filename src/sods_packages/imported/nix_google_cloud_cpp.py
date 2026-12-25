@@ -7,7 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_gbenchmark import nix_gbenchmark
 from sods_packages.imported.nix_c_ares import nix_c_ares
 from sods_packages.imported.nix_curl import nix_curl
-from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
 from sods_packages.imported.nix_crc32c import nix_crc32c
 from sods_packages.imported.nix_gtest import nix_gtest
@@ -29,7 +29,7 @@ nix_google_cloud_cpp = package(
     nix_gbenchmark,
     nix_c_ares,
     nix_curl,
-    nix_protobuf,
+    nix_protobuf_36_2,
     nix_nlohmann_json,
     nix_crc32c,
     nix_gtest,

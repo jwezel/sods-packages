@@ -13305,6 +13305,9 @@
     "variable": "nix_amb_plugins"
   },
   "amber": {
+    "aliases": [
+      "google-amber"
+    ],
     "attr": "amber",
     "module": "nix_amber",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -28841,6 +28844,9 @@
     "variable": "nix_clashtui"
   },
   "clasp": {
+    "aliases": [
+      "google-clasp"
+    ],
     "attr": "clasp-common-lisp",
     "module": "nix_clasp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -59041,7 +59047,49 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gomplate"
   },
+  "gomtree": {
+    "attr": "gomtree",
+    "module": "nix_gomtree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomtree"
+  },
+  "gomuks-desktop": {
+    "attr": "gomuks-desktop",
+    "module": "nix_gomuks_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomuks_desktop"
+  },
+  "gomuks-web": {
+    "attr": "gomuks-web",
+    "module": "nix_gomuks_web",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomuks_web"
+  },
+  "gonic": {
+    "attr": "gonic",
+    "module": "nix_gonic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gonic"
+  },
+  "gonzo": {
+    "attr": "gonzo",
+    "module": "nix_gonzo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gonzo"
+  },
+  "goobook": {
+    "attr": "goobook",
+    "module": "nix_goobook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goobook"
+  },
   "goocanvas": {
+    "aliases": [
+      "goocanvas2",
+      "goocanvas3",
+      "goocanvas_2",
+      "goocanvas_3"
+    ],
     "attr": "dependency:/nix/store/79qr4yz5qmjc59n5k15vbvyd74pgkjyi-goocanvas-3.0.0.drv",
     "module": "nix_goocanvas",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -59053,17 +59101,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_goocanvas_2_0_4"
   },
+  "goocanvasmm": {
+    "attr": "goocanvasmm2",
+    "module": "nix_goocanvasmm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goocanvasmm"
+  },
+  "goodhosts": {
+    "attr": "goodhosts",
+    "module": "nix_goodhosts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goodhosts"
+  },
+  "goodvibes": {
+    "attr": "goodvibes",
+    "module": "nix_goodvibes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goodvibes"
+  },
+  "goofcord": {
+    "attr": "goofcord",
+    "module": "nix_goofcord",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goofcord"
+  },
+  "goofys": {
+    "attr": "goofys",
+    "module": "nix_goofys",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goofys"
+  },
+  "google-alloydb-auth-proxy": {
+    "attr": "google-alloydb-auth-proxy",
+    "module": "nix_google_alloydb_auth_proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_google_alloydb_auth_proxy"
+  },
   "google-api-core": {
     "attr": "dependency:/nix/store/2fjvb2b40ncsgqccmsm32qm7vq4dx1ym-python3.14-google-api-core-2.29.0.drv",
     "module": "nix_google_api_core",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_google_api_core"
   },
+  "google-api-java-client": {
+    "attr": "google-api-java-client",
+    "module": "nix_google_api_java_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_google_api_java_client"
+  },
   "google-auth": {
     "attr": "dependency:/nix/store/dg2ddd110pggm5pla9lgm3qqwxkymp82-python3.14-google-auth-2.57.0.drv",
     "module": "nix_google_auth",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_google_auth"
+  },
+  "google-authenticator-libpam": {
+    "attr": "google-authenticator",
+    "module": "nix_google_authenticator_libpam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_google_authenticator_libpam"
+  },
+  "google-chat-linux": {
+    "attr": "google-chat-linux",
+    "module": "nix_google_chat_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_google_chat_linux"
+  },
+  "google-chrome": {
+    "attr": "google-chrome",
+    "module": "nix_google_chrome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_google_chrome"
+  },
+  "google-cloud-bigtable-tool": {
+    "attr": "google-cloud-bigtable-tool",
+    "module": "nix_google_cloud_bigtable_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_google_cloud_bigtable_tool"
   },
   "google-cloud-core": {
     "attr": "dependency:/nix/store/4dlgfvpk1kjaa1572p5g2pysnx2qwnys-python3.14-google-cloud-core-2.5.0.drv",
@@ -59072,7 +59186,7 @@
     "variable": "nix_google_cloud_core"
   },
   "google-cloud-cpp": {
-    "attr": "dependency:/nix/store/sbk79y94a9axgd19aahg94ys7sv1a954-google-cloud-cpp-2.44.0.drv",
+    "attr": "google-cloud-cpp",
     "module": "nix_google_cloud_cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_google_cloud_cpp"
@@ -59106,6 +59220,12 @@
     "module": "nix_google_cloud_pubsub",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_google_cloud_pubsub"
+  },
+  "google-cloud-sdk": {
+    "attr": "google-cloud-sdk",
+    "module": "nix_google_cloud_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_google_cloud_sdk"
   },
   "google-cloud-storage": {
     "attr": "dependency:/nix/store/wy97lilbc4a0fap10dqrgh8kgcff0a0x-python3.14-google-cloud-storage-3.12.0.drv",
