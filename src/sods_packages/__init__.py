@@ -7319,6 +7319,7 @@ from sods_packages.imported.nix_factorio_space_age import nix_factorio_space_age
 from sods_packages.imported.nix_factoriolab import nix_factoriolab
 from sods_packages.imported.nix_factplusplus import nix_factplusplus
 from sods_packages.imported.nix_fadein import nix_fadein
+from sods_packages.imported.nix_fah_client import nix_fah_client
 from sods_packages.imported.nix_fahrplan import nix_fahrplan
 from sods_packages.imported.nix_fail import nix_fail
 from sods_packages.imported.nix_fail2ban import nix_fail2ban
@@ -19683,6 +19684,7 @@ PACKAGES: Map[str, Package] = Map([
   ('factoriolab', nix_factoriolab),
   ('factplusplus', nix_factplusplus),
   ('fadein', nix_fadein),
+  ('fah-client', nix_fah_client),
   ('fahrplan', nix_fahrplan),
   ('fail', nix_fail),
   ('fail2ban', nix_fail2ban),
