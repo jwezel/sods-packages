@@ -366,6 +366,7 @@ from sods_packages.imported.nix_File_Which import nix_File_Which
 from sods_packages.imported.nix_File_chdir import nix_File_chdir
 from sods_packages.imported.nix_File_pushd import nix_File_pushd
 from sods_packages.imported.nix_FlameGraph import nix_FlameGraph
+from sods_packages.imported.nix_Flootty import nix_Flootty
 from sods_packages.imported.nix_FluentAssertions import nix_FluentAssertions
 from sods_packages.imported.nix_FluentAssertions_6_12_2 import nix_FluentAssertions_6_12_2
 from sods_packages.imported.nix_FluentFTP import nix_FluentFTP
@@ -6265,6 +6266,7 @@ from sods_packages.imported.nix_dtcmp import nix_dtcmp
 from sods_packages.imported.nix_dte import nix_dte
 from sods_packages.imported.nix_dtee import nix_dtee
 from sods_packages.imported.nix_dterm import nix_dterm
+from sods_packages.imported.nix_dtoa import nix_dtoa
 from sods_packages.imported.nix_dtool import nix_dtool
 from sods_packages.imported.nix_dtools import nix_dtools
 from sods_packages.imported.nix_dtop import nix_dtop
@@ -7338,6 +7340,7 @@ from sods_packages.imported.nix_fileshare import nix_fileshare
 from sods_packages.imported.nix_fileshelter import nix_fileshelter
 from sods_packages.imported.nix_filesystem import nix_filesystem
 from sods_packages.imported.nix_filetype import nix_filetype
+from sods_packages.imported.nix_fileutils import nix_fileutils
 from sods_packages.imported.nix_filezilla import nix_filezilla
 from sods_packages.imported.nix_filius import nix_filius
 from sods_packages.imported.nix_filmcraft import nix_filmcraft
@@ -7488,11 +7491,33 @@ from sods_packages.imported.nix_flightgear import nix_flightgear
 from sods_packages.imported.nix_flink import nix_flink
 from sods_packages.imported.nix_flint import nix_flint
 from sods_packages.imported.nix_flintlock import nix_flintlock
+from sods_packages.imported.nix_flip import nix_flip
+from sods_packages.imported.nix_flip_link import nix_flip_link
+from sods_packages.imported.nix_flips import nix_flips
+from sods_packages.imported.nix_flirc import nix_flirc
+from sods_packages.imported.nix_flirt import nix_flirt
 from sods_packages.imported.nix_flit_core import nix_flit_core
 from sods_packages.imported.nix_flit_scm import nix_flit_scm
 from sods_packages.imported.nix_flite import nix_flite
+from sods_packages.imported.nix_flitter import nix_flitter
+from sods_packages.imported.nix_flix import nix_flix
+from sods_packages.imported.nix_fllog import nix_fllog
+from sods_packages.imported.nix_flmsg import nix_flmsg
 from sods_packages.imported.nix_flock import nix_flock
+from sods_packages.imported.nix_flockit import nix_flockit
 from sods_packages.imported.nix_flocq import nix_flocq
+from sods_packages.imported.nix_flood import nix_flood
+from sods_packages.imported.nix_flood_for_transmission import nix_flood_for_transmission
+from sods_packages.imported.nix_flopoco import nix_flopoco
+from sods_packages.imported.nix_florist import nix_florist
+from sods_packages.imported.nix_flottbot import nix_flottbot
+from sods_packages.imported.nix_flow import nix_flow
+from sods_packages.imported.nix_flow_control import nix_flow_control
+from sods_packages.imported.nix_flow_state import nix_flow_state
+from sods_packages.imported.nix_flowblade import nix_flowblade
+from sods_packages.imported.nix_flowgger import nix_flowgger
+from sods_packages.imported.nix_flowtime import nix_flowtime
+from sods_packages.imported.nix_flpsed import nix_flpsed
 from sods_packages.imported.nix_fltk import nix_fltk
 from sods_packages.imported.nix_fltk_1_4_5 import nix_fltk_1_4_5
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
@@ -7706,6 +7731,8 @@ from sods_packages.imported.nix_gpg import nix_gpg
 from sods_packages.imported.nix_gpgme import nix_gpgme
 from sods_packages.imported.nix_gpgmepp import nix_gpgmepp
 from sods_packages.imported.nix_gpm import nix_gpm
+from sods_packages.imported.nix_gprbuild import nix_gprbuild
+from sods_packages.imported.nix_gprbuild_boot import nix_gprbuild_boot
 from sods_packages.imported.nix_gptfdisk import nix_gptfdisk
 from sods_packages.imported.nix_graalvm_ce import nix_graalvm_ce
 from sods_packages.imported.nix_granite import nix_granite
@@ -7962,6 +7989,7 @@ from sods_packages.imported.nix_inih import nix_inih
 from sods_packages.imported.nix_iniparser import nix_iniparser
 from sods_packages.imported.nix_inkscape import nix_inkscape
 from sods_packages.imported.nix_inline_snapshot import nix_inline_snapshot
+from sods_packages.imported.nix_inotify import nix_inotify
 from sods_packages.imported.nix_inotify_tools import nix_inotify_tools
 from sods_packages.imported.nix_inspection_testing import nix_inspection_testing
 from sods_packages.imported.nix_int_repr import nix_int_repr
@@ -8275,6 +8303,7 @@ from sods_packages.imported.nix_libdicom import nix_libdicom
 from sods_packages.imported.nix_libdict import nix_libdict
 from sods_packages.imported.nix_libdiscid import nix_libdiscid
 from sods_packages.imported.nix_libdisplay_info import nix_libdisplay_info
+from sods_packages.imported.nix_libdivsufsort import nix_libdivsufsort
 from sods_packages.imported.nix_libdmtx import nix_libdmtx
 from sods_packages.imported.nix_libdnet import nix_libdnet
 from sods_packages.imported.nix_libdnf import nix_libdnf
@@ -8309,6 +8338,7 @@ from sods_packages.imported.nix_libexif import nix_libexif
 from sods_packages.imported.nix_libexsid import nix_libexsid
 from sods_packages.imported.nix_libextractor import nix_libextractor
 from sods_packages.imported.nix_libexttextcat import nix_libexttextcat
+from sods_packages.imported.nix_libf2c import nix_libf2c
 from sods_packages.imported.nix_libfabric import nix_libfabric
 from sods_packages.imported.nix_libfaketime import nix_libfaketime
 from sods_packages.imported.nix_libfastjson import nix_libfastjson
@@ -8721,6 +8751,7 @@ from sods_packages.imported.nix_loudmouth import nix_loudmouth
 from sods_packages.imported.nix_louvain_community import nix_louvain_community
 from sods_packages.imported.nix_love import nix_love
 from sods_packages.imported.nix_lowdown import nix_lowdown
+from sods_packages.imported.nix_lp_solve import nix_lp_solve
 from sods_packages.imported.nix_lpeg import nix_lpeg
 from sods_packages.imported.nix_lrdf import nix_lrdf
 from sods_packages.imported.nix_lru import nix_lru
@@ -8752,7 +8783,10 @@ from sods_packages.imported.nix_lvm2_with_dmeventd import nix_lvm2_with_dmeventd
 from sods_packages.imported.nix_lwd import nix_lwd
 from sods_packages.imported.nix_lwgrp import nix_lwgrp
 from sods_packages.imported.nix_lwt import nix_lwt
+from sods_packages.imported.nix_lwt_5_9_1 import nix_lwt_5_9_1
 from sods_packages.imported.nix_lwt_dllist import nix_lwt_dllist
+from sods_packages.imported.nix_lwt_log import nix_lwt_log
+from sods_packages.imported.nix_lwt_ppx import nix_lwt_ppx
 from sods_packages.imported.nix_lwt_react import nix_lwt_react
 from sods_packages.imported.nix_lwt_ssl import nix_lwt_ssl
 from sods_packages.imported.nix_lxml import nix_lxml
@@ -8941,6 +8975,7 @@ from sods_packages.imported.nix_mosquitto import nix_mosquitto
 from sods_packages.imported.nix_motif import nix_motif
 from sods_packages.imported.nix_motor import nix_motor
 from sods_packages.imported.nix_mpdecimal import nix_mpdecimal
+from sods_packages.imported.nix_mpfi import nix_mpfi
 from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods_packages.imported.nix_mpg123 import nix_mpg123
 from sods_packages.imported.nix_mpmath import nix_mpmath
@@ -9093,6 +9128,7 @@ from sods_packages.imported.nix_objgraph import nix_objgraph
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml_4_14_5 import nix_ocaml_4_14_5
 from sods_packages.imported.nix_ocaml_5_2_1 import nix_ocaml_5_2_1
+from sods_packages.imported.nix_ocaml_5_3_0 import nix_ocaml_5_3_0
 from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
 from sods_packages.imported.nix_ocaml_react import nix_ocaml_react
 from sods_packages.imported.nix_ocaml_solo5 import nix_ocaml_solo5
@@ -9111,6 +9147,8 @@ from sods_packages.imported.nix_ocaml4_14_5_uchar import nix_ocaml4_14_5_uchar
 from sods_packages.imported.nix_ocaml4_14_5_uucd import nix_ocaml4_14_5_uucd
 from sods_packages.imported.nix_ocaml4_14_5_zarith import nix_ocaml4_14_5_zarith
 from sods_packages.imported.nix_ocaml5_2_1_findlib import nix_ocaml5_2_1_findlib
+from sods_packages.imported.nix_ocaml5_3_0_findlib import nix_ocaml5_3_0_findlib
+from sods_packages.imported.nix_ocaml5_3_0_ocamlbuild import nix_ocaml5_3_0_ocamlbuild
 from sods_packages.imported.nix_ocaml5_5_2_apron import nix_ocaml5_5_2_apron
 from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
 from sods_packages.imported.nix_ocaml5_5_2_bos import nix_ocaml5_5_2_bos
@@ -9421,6 +9459,7 @@ from sods_packages.imported.nix_ppx_cstruct import nix_ppx_cstruct
 from sods_packages.imported.nix_ppx_custom_printf import nix_ppx_custom_printf
 from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
 from sods_packages.imported.nix_ppx_deriving import nix_ppx_deriving
+from sods_packages.imported.nix_ppx_deriving_6_0_3 import nix_ppx_deriving_6_0_3
 from sods_packages.imported.nix_ppx_deriving_yojson import nix_ppx_deriving_yojson
 from sods_packages.imported.nix_ppx_diff import nix_ppx_diff
 from sods_packages.imported.nix_ppx_disable_unused_warnings import nix_ppx_disable_unused_warnings
@@ -9429,6 +9468,7 @@ from sods_packages.imported.nix_ppx_expect import nix_ppx_expect
 from sods_packages.imported.nix_ppx_expect_nobase import nix_ppx_expect_nobase
 from sods_packages.imported.nix_ppx_fields_conv import nix_ppx_fields_conv
 from sods_packages.imported.nix_ppx_fixed_literal import nix_ppx_fixed_literal
+from sods_packages.imported.nix_ppx_gen_rec import nix_ppx_gen_rec
 from sods_packages.imported.nix_ppx_globalize import nix_ppx_globalize
 from sods_packages.imported.nix_ppx_hash import nix_ppx_hash
 from sods_packages.imported.nix_ppx_here import nix_ppx_here
@@ -9437,6 +9477,7 @@ from sods_packages.imported.nix_ppx_inline_test import nix_ppx_inline_test
 from sods_packages.imported.nix_ppx_inline_test_nobase import nix_ppx_inline_test_nobase
 from sods_packages.imported.nix_ppx_jane import nix_ppx_jane
 from sods_packages.imported.nix_ppx_let import nix_ppx_let
+from sods_packages.imported.nix_ppx_let_0_17_0 import nix_ppx_let_0_17_0
 from sods_packages.imported.nix_ppx_log import nix_ppx_log
 from sods_packages.imported.nix_ppx_module_timer import nix_ppx_module_timer
 from sods_packages.imported.nix_ppx_optcomp import nix_ppx_optcomp
@@ -9453,6 +9494,7 @@ from sods_packages.imported.nix_ppx_tydi import nix_ppx_tydi
 from sods_packages.imported.nix_ppx_typerep_conv import nix_ppx_typerep_conv
 from sods_packages.imported.nix_ppx_variants_conv import nix_ppx_variants_conv
 from sods_packages.imported.nix_ppxlib import nix_ppxlib
+from sods_packages.imported.nix_ppxlib_0_34_0 import nix_ppxlib_0_34_0
 from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
 from sods_packages.imported.nix_premake import nix_premake
 from sods_packages.imported.nix_pretend import nix_pretend
@@ -9931,6 +9973,7 @@ from sods_packages.imported.nix_sbcl import nix_sbcl
 from sods_packages.imported.nix_sbsigntool import nix_sbsigntool
 from sods_packages.imported.nix_scalapack import nix_scalapack
 from sods_packages.imported.nix_scales import nix_scales
+from sods_packages.imported.nix_scalp import nix_scalp
 from sods_packages.imported.nix_scdoc import nix_scdoc
 from sods_packages.imported.nix_schema import nix_schema
 from sods_packages.imported.nix_schroedinger import nix_schroedinger
@@ -10053,6 +10096,7 @@ from sods_packages.imported.nix_socksio import nix_socksio
 from sods_packages.imported.nix_sofia_sip import nix_sofia_sip
 from sods_packages.imported.nix_soil import nix_soil
 from sods_packages.imported.nix_solid import nix_solid
+from sods_packages.imported.nix_sollya import nix_sollya
 from sods_packages.imported.nix_solo5 import nix_solo5
 from sods_packages.imported.nix_some import nix_some
 from sods_packages.imported.nix_sonic_unstable import nix_sonic_unstable
@@ -10165,6 +10209,7 @@ from sods_packages.imported.nix_superlu_dist import nix_superlu_dist
 from sods_packages.imported.nix_superscs import nix_superscs
 from sods_packages.imported.nix_sure import nix_sure
 from sods_packages.imported.nix_svt_av1 import nix_svt_av1
+from sods_packages.imported.nix_swh_plugins import nix_swh_plugins
 from sods_packages.imported.nix_swhid_core import nix_swhid_core
 from sods_packages.imported.nix_swift_argument_parser import nix_swift_argument_parser
 from sods_packages.imported.nix_swift_asn1 import nix_swift_asn1
@@ -10520,6 +10565,7 @@ from sods_packages.imported.nix_vim_full import nix_vim_full
 from sods_packages.imported.nix_vips import nix_vips
 from sods_packages.imported.nix_virglrenderer import nix_virglrenderer
 from sods_packages.imported.nix_virtualenv import nix_virtualenv
+from sods_packages.imported.nix_visitors import nix_visitors
 from sods_packages.imported.nix_viskores import nix_viskores
 from sods_packages.imported.nix_vkbasalt_cli import nix_vkbasalt_cli
 from sods_packages.imported.nix_vlc import nix_vlc
@@ -10565,6 +10611,7 @@ from sods_packages.imported.nix_wavpack import nix_wavpack
 from sods_packages.imported.nix_wayland import nix_wayland
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
+from sods_packages.imported.nix_wcpg import nix_wcpg
 from sods_packages.imported.nix_wcslib import nix_wcslib
 from sods_packages.imported.nix_wcwidth import nix_wcwidth
 from sods_packages.imported.nix_webencodings import nix_webencodings
@@ -10602,6 +10649,7 @@ from sods_packages.imported.nix_wreq import nix_wreq
 from sods_packages.imported.nix_wslay import nix_wslay
 from sods_packages.imported.nix_wsproto import nix_wsproto
 from sods_packages.imported.nix_wt import nix_wt
+from sods_packages.imported.nix_wtf8 import nix_wtf8
 from sods_packages.imported.nix_wxpython import nix_wxpython
 from sods_packages.imported.nix_wxsvg import nix_wxsvg
 from sods_packages.imported.nix_wxwidgets import nix_wxwidgets
@@ -10652,6 +10700,7 @@ from sods_packages.imported.nix_xml import nix_xml
 from sods_packages.imported.nix_xml_conduit import nix_xml_conduit
 from sods_packages.imported.nix_xml_security_c import nix_xml_security_c
 from sods_packages.imported.nix_xml_types import nix_xml_types
+from sods_packages.imported.nix_xmlada import nix_xmlada
 from sods_packages.imported.nix_xmlbird import nix_xmlbird
 from sods_packages.imported.nix_xmldiff import nix_xmldiff
 from sods_packages.imported.nix_xmlm import nix_xmlm
@@ -11125,6 +11174,7 @@ PACKAGES: Map[str, Package] = Map([
   ('File-chdir', nix_File_chdir),
   ('File-pushd', nix_File_pushd),
   ('FlameGraph', nix_FlameGraph),
+  ('Flootty', nix_Flootty),
   ('FluentAssertions', nix_FluentAssertions),
   ('FluentAssertions-6.12.2', nix_FluentAssertions_6_12_2),
   ('FluentFTP', nix_FluentFTP),
@@ -17024,6 +17074,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dte', nix_dte),
   ('dtee', nix_dtee),
   ('dterm', nix_dterm),
+  ('dtoa', nix_dtoa),
   ('dtool', nix_dtool),
   ('dtools', nix_dtools),
   ('dtop', nix_dtop),
@@ -18097,6 +18148,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fileshelter', nix_fileshelter),
   ('filesystem', nix_filesystem),
   ('filetype', nix_filetype),
+  ('fileutils', nix_fileutils),
   ('filezilla', nix_filezilla),
   ('filius', nix_filius),
   ('filmcraft', nix_filmcraft),
@@ -18247,11 +18299,33 @@ PACKAGES: Map[str, Package] = Map([
   ('flink', nix_flink),
   ('flint', nix_flint),
   ('flintlock', nix_flintlock),
+  ('flip', nix_flip),
+  ('flip-link', nix_flip_link),
+  ('flips', nix_flips),
+  ('flirc', nix_flirc),
+  ('flirt', nix_flirt),
   ('flit-core', nix_flit_core),
   ('flit-scm', nix_flit_scm),
   ('flite', nix_flite),
+  ('flitter', nix_flitter),
+  ('flix', nix_flix),
+  ('fllog', nix_fllog),
+  ('flmsg', nix_flmsg),
   ('flock', nix_flock),
+  ('flockit', nix_flockit),
   ('flocq', nix_flocq),
+  ('flood', nix_flood),
+  ('flood-for-transmission', nix_flood_for_transmission),
+  ('flopoco', nix_flopoco),
+  ('florist', nix_florist),
+  ('flottbot', nix_flottbot),
+  ('flow', nix_flow),
+  ('flow-control', nix_flow_control),
+  ('flow_state', nix_flow_state),
+  ('flowblade', nix_flowblade),
+  ('flowgger', nix_flowgger),
+  ('flowtime', nix_flowtime),
+  ('flpsed', nix_flpsed),
   ('fltk', nix_fltk),
   ('fltk-1.4.5', nix_fltk_1_4_5),
   ('fluidsynth', nix_fluidsynth),
@@ -18465,6 +18539,8 @@ PACKAGES: Map[str, Package] = Map([
   ('gpgme', nix_gpgme),
   ('gpgmepp', nix_gpgmepp),
   ('gpm', nix_gpm),
+  ('gprbuild', nix_gprbuild),
+  ('gprbuild-boot', nix_gprbuild_boot),
   ('gptfdisk', nix_gptfdisk),
   ('graalvm-ce', nix_graalvm_ce),
   ('granite', nix_granite),
@@ -18721,6 +18797,7 @@ PACKAGES: Map[str, Package] = Map([
   ('iniparser', nix_iniparser),
   ('inkscape', nix_inkscape),
   ('inline-snapshot', nix_inline_snapshot),
+  ('inotify', nix_inotify),
   ('inotify-tools', nix_inotify_tools),
   ('inspection-testing', nix_inspection_testing),
   ('int_repr', nix_int_repr),
@@ -19034,6 +19111,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdict', nix_libdict),
   ('libdiscid', nix_libdiscid),
   ('libdisplay-info', nix_libdisplay_info),
+  ('libdivsufsort', nix_libdivsufsort),
   ('libdmtx', nix_libdmtx),
   ('libdnet', nix_libdnet),
   ('libdnf', nix_libdnf),
@@ -19068,6 +19146,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libexsid', nix_libexsid),
   ('libextractor', nix_libextractor),
   ('libexttextcat', nix_libexttextcat),
+  ('libf2c', nix_libf2c),
   ('libfabric', nix_libfabric),
   ('libfaketime', nix_libfaketime),
   ('libfastjson', nix_libfastjson),
@@ -19480,6 +19559,7 @@ PACKAGES: Map[str, Package] = Map([
   ('louvain-community', nix_louvain_community),
   ('love', nix_love),
   ('lowdown', nix_lowdown),
+  ('lp_solve', nix_lp_solve),
   ('lpeg', nix_lpeg),
   ('lrdf', nix_lrdf),
   ('lru', nix_lru),
@@ -19511,7 +19591,10 @@ PACKAGES: Map[str, Package] = Map([
   ('lwd', nix_lwd),
   ('lwgrp', nix_lwgrp),
   ('lwt', nix_lwt),
+  ('lwt-5.9.1', nix_lwt_5_9_1),
   ('lwt-dllist', nix_lwt_dllist),
+  ('lwt_log', nix_lwt_log),
+  ('lwt_ppx', nix_lwt_ppx),
   ('lwt_react', nix_lwt_react),
   ('lwt_ssl', nix_lwt_ssl),
   ('lxml', nix_lxml),
@@ -19700,6 +19783,7 @@ PACKAGES: Map[str, Package] = Map([
   ('motif', nix_motif),
   ('motor', nix_motor),
   ('mpdecimal', nix_mpdecimal),
+  ('mpfi', nix_mpfi),
   ('mpfr', nix_mpfr),
   ('mpg123', nix_mpg123),
   ('mpmath', nix_mpmath),
@@ -19852,6 +19936,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml', nix_ocaml),
   ('ocaml-4.14.5', nix_ocaml_4_14_5),
   ('ocaml-5.2.1', nix_ocaml_5_2_1),
+  ('ocaml-5.3.0', nix_ocaml_5_3_0),
   ('ocaml-compiler-libs', nix_ocaml_compiler_libs),
   ('ocaml-react', nix_ocaml_react),
   ('ocaml-solo5', nix_ocaml_solo5),
@@ -19870,6 +19955,8 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml4.14.5-uucd', nix_ocaml4_14_5_uucd),
   ('ocaml4.14.5-zarith', nix_ocaml4_14_5_zarith),
   ('ocaml5.2.1-findlib', nix_ocaml5_2_1_findlib),
+  ('ocaml5.3.0-findlib', nix_ocaml5_3_0_findlib),
+  ('ocaml5.3.0-ocamlbuild', nix_ocaml5_3_0_ocamlbuild),
   ('ocaml5.5.2-apron', nix_ocaml5_5_2_apron),
   ('ocaml5.5.2-astring', nix_ocaml5_5_2_astring),
   ('ocaml5.5.2-bos', nix_ocaml5_5_2_bos),
@@ -20180,6 +20267,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ppx_custom_printf', nix_ppx_custom_printf),
   ('ppx_derivers', nix_ppx_derivers),
   ('ppx_deriving', nix_ppx_deriving),
+  ('ppx_deriving-6.0.3', nix_ppx_deriving_6_0_3),
   ('ppx_deriving_yojson', nix_ppx_deriving_yojson),
   ('ppx_diff', nix_ppx_diff),
   ('ppx_disable_unused_warnings', nix_ppx_disable_unused_warnings),
@@ -20188,6 +20276,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ppx_expect_nobase', nix_ppx_expect_nobase),
   ('ppx_fields_conv', nix_ppx_fields_conv),
   ('ppx_fixed_literal', nix_ppx_fixed_literal),
+  ('ppx_gen_rec', nix_ppx_gen_rec),
   ('ppx_globalize', nix_ppx_globalize),
   ('ppx_hash', nix_ppx_hash),
   ('ppx_here', nix_ppx_here),
@@ -20196,6 +20285,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ppx_inline_test_nobase', nix_ppx_inline_test_nobase),
   ('ppx_jane', nix_ppx_jane),
   ('ppx_let', nix_ppx_let),
+  ('ppx_let-0.17.0', nix_ppx_let_0_17_0),
   ('ppx_log', nix_ppx_log),
   ('ppx_module_timer', nix_ppx_module_timer),
   ('ppx_optcomp', nix_ppx_optcomp),
@@ -20212,6 +20302,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ppx_typerep_conv', nix_ppx_typerep_conv),
   ('ppx_variants_conv', nix_ppx_variants_conv),
   ('ppxlib', nix_ppxlib),
+  ('ppxlib-0.34.0', nix_ppxlib_0_34_0),
   ('ppxlib_jane', nix_ppxlib_jane),
   ('premake', nix_premake),
   ('pretend', nix_pretend),
@@ -20690,6 +20781,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sbsigntool', nix_sbsigntool),
   ('scalapack', nix_scalapack),
   ('scales', nix_scales),
+  ('scalp', nix_scalp),
   ('scdoc', nix_scdoc),
   ('schema', nix_schema),
   ('schroedinger', nix_schroedinger),
@@ -20812,6 +20904,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sofia-sip', nix_sofia_sip),
   ('soil', nix_soil),
   ('solid', nix_solid),
+  ('sollya', nix_sollya),
   ('solo5', nix_solo5),
   ('some', nix_some),
   ('sonic-unstable', nix_sonic_unstable),
@@ -20924,6 +21017,7 @@ PACKAGES: Map[str, Package] = Map([
   ('superscs', nix_superscs),
   ('sure', nix_sure),
   ('svt-av1', nix_svt_av1),
+  ('swh-plugins', nix_swh_plugins),
   ('swhid_core', nix_swhid_core),
   ('swift-argument-parser', nix_swift_argument_parser),
   ('swift-asn1', nix_swift_asn1),
@@ -21279,6 +21373,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vips', nix_vips),
   ('virglrenderer', nix_virglrenderer),
   ('virtualenv', nix_virtualenv),
+  ('visitors', nix_visitors),
   ('viskores', nix_viskores),
   ('vkbasalt-cli', nix_vkbasalt_cli),
   ('vlc', nix_vlc),
@@ -21324,6 +21419,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wayland', nix_wayland),
   ('wayland-protocols', nix_wayland_protocols),
   ('wayland-scanner', nix_wayland_scanner),
+  ('wcpg', nix_wcpg),
   ('wcslib', nix_wcslib),
   ('wcwidth', nix_wcwidth),
   ('webencodings', nix_webencodings),
@@ -21361,6 +21457,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wslay', nix_wslay),
   ('wsproto', nix_wsproto),
   ('wt', nix_wt),
+  ('wtf8', nix_wtf8),
   ('wxpython', nix_wxpython),
   ('wxsvg', nix_wxsvg),
   ('wxwidgets', nix_wxwidgets),
@@ -21411,6 +21508,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xml-conduit', nix_xml_conduit),
   ('xml-security-c', nix_xml_security_c),
   ('xml-types', nix_xml_types),
+  ('xmlada', nix_xmlada),
   ('xmlbird', nix_xmlbird),
   ('xmldiff', nix_xmldiff),
   ('xmlm', nix_xmlm),
