@@ -10654,6 +10654,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aemu"
   },
+  "aemu-0.1.2": {
+    "attr": "dependency:/nix/store/ynvbczrd7kplv95ff9vpq13fdca7bf6x-aemu-0.1.2.drv",
+    "module": "nix_aemu_0_1_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aemu_0_1_2"
+  },
   "aenum": {
     "attr": "dependency:/nix/store/wzw51xg5x8dmwqlz5q54h2rnnf6dyfns-python3.14-aenum-3.1.17.drv",
     "module": "nix_aenum",
@@ -51942,8 +51948,14 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_getoptions"
   },
+  "getsploit": {
+    "attr": "getsploit",
+    "module": "nix_getsploit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_getsploit"
+  },
   "gettext": {
-    "attr": "dependency:/nix/store/r88ggxllp8razmx6y5yk50b5xpdwx1az-gettext-1.0.drv",
+    "attr": "gettext",
     "module": "nix_gettext",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gettext"
@@ -51953,6 +51965,12 @@
     "module": "nix_gettext_1_07",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gettext_1_07"
+  },
+  "getxbook": {
+    "attr": "getxbook",
+    "module": "nix_getxbook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_getxbook"
   },
   "gevent": {
     "attr": "dependency:/nix/store/vlcq7dii4f4rvw7380sd9f27z8ykm9rj-python3.14-gevent-26.8.0.drv",
@@ -51966,7 +51984,17 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_geventhttpclient"
   },
+  "gex": {
+    "attr": "gex",
+    "module": "nix_gex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gex"
+  },
   "gexiv2": {
+    "aliases": [
+      "gexiv2_0_10",
+      "gexiv2_0_16"
+    ],
     "attr": "dependency:/nix/store/bqbbpx3mn0a9ynq512fd0wlxmki07l3h-gexiv2-0.16.2.drv",
     "module": "nix_gexiv2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -51978,8 +52006,44 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gexiv2_0_14_6"
   },
+  "gf": {
+    "attr": "gf",
+    "module": "nix_gf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gf"
+  },
+  "gf2x": {
+    "attr": "gf2x",
+    "module": "nix_gf2x",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gf2x"
+  },
+  "gfal2": {
+    "attr": "gfal2",
+    "module": "nix_gfal2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gfal2"
+  },
+  "gfal2-python": {
+    "attr": "dependency:/nix/store/bcvfwnjvia52ji145gh2mpyccckapc3x-python3.14-gfal2-python-1.13.1.drv",
+    "module": "nix_gfal2_python",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gfal2_python"
+  },
+  "gfal2-util": {
+    "attr": "gfal2-util",
+    "module": "nix_gfal2_util",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gfal2_util"
+  },
+  "gfan": {
+    "attr": "gfan",
+    "module": "nix_gfan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gfan"
+  },
   "gflags": {
-    "attr": "dependency:/nix/store/q5m03gibmhhyz7bn51mkgp5zvjjz437k-gflags-2.3.1.drv",
+    "attr": "gflags",
     "module": "nix_gflags",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gflags"
@@ -51996,11 +52060,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gfmetadata"
   },
+  "gfold": {
+    "attr": "gfold",
+    "module": "nix_gfold",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gfold"
+  },
+  "gforth": {
+    "attr": "gforth",
+    "module": "nix_gforth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gforth"
+  },
+  "gforth-boot": {
+    "attr": "dependency:/nix/store/b1ndl4018m4pxpldgc17bp85s2s41gwi-gforth-boot-0.7.3.drv",
+    "module": "nix_gforth_boot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gforth_boot"
+  },
   "gfortran": {
     "attr": "dependency:/nix/store/cs7nn03y99r8afz7r7lvgp11wf8pib9x-gfortran-16.2.0.drv",
     "module": "nix_gfortran",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gfortran"
+  },
+  "gfs2-utils": {
+    "attr": "gfs2-utils",
+    "module": "nix_gfs2_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gfs2_utils"
+  },
+  "gfshare": {
+    "attr": "gfshare",
+    "module": "nix_gfshare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gfshare"
   },
   "gfsubsets": {
     "attr": "dependency:/nix/store/4bbl9wi7rq1pcmf7nfgycmzn1x6df8fi-python3.14-gfsubsets-2025.11.04.drv",
@@ -52009,13 +52103,25 @@
     "variable": "nix_gfsubsets"
   },
   "gftools": {
-    "attr": "dependency:/nix/store/rmsdqv4zvr95n51jijfzg5rsahmhp57p-python3.14-gftools-0.10.9.drv",
+    "attr": "gftools",
     "module": "nix_gftools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gftools"
   },
+  "gftp": {
+    "attr": "gftp",
+    "module": "nix_gftp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gftp"
+  },
+  "gfxreconstruct": {
+    "attr": "gfxreconstruct",
+    "module": "nix_gfxreconstruct",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gfxreconstruct"
+  },
   "gfxstream": {
-    "attr": "dependency:/nix/store/9yzysgpp78qpcn2n56xcbw821nn1kch8-gfxstream-0.1.2.drv",
+    "attr": "gfxstream",
     "module": "nix_gfxstream",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gfxstream"
@@ -60481,6 +60587,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mpg123"
   },
+  "mpir": {
+    "attr": "dependency:/nix/store/03aca2890hxh74898n2hf758af567017-mpir-3.0.0.drv",
+    "module": "nix_mpir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mpir"
+  },
   "mpmath": {
     "attr": "dependency:/nix/store/4qmn2clz8233nz3n9cv3zmy8f9bq2h4c-python3.14-mpmath-1.4.1.drv",
     "module": "nix_mpmath",
@@ -66802,6 +66914,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scipy"
   },
+  "scitokens-cpp": {
+    "attr": "dependency:/nix/store/kp6x1cqs62g7qmljyh71qfkgraz7ky01-scitokens-cpp-1.4.1.drv",
+    "module": "nix_scitokens_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scitokens_cpp"
+  },
   "scons": {
     "attr": "dependency:/nix/store/ml90q34wzn0dkgq1ncwddd3mr2gbx7zc-scons-4.10.1.drv",
     "module": "nix_scons",
@@ -68328,6 +68446,12 @@
     "module": "nix_swig",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_swig"
+  },
+  "swig-3.0.9-forth": {
+    "attr": "dependency:/nix/store/p6x53g935vffip15796ma0f37wb11i9d-swig-3.0.9-forth.drv",
+    "module": "nix_swig_3_0_9_forth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swig_3_0_9_forth"
   },
   "sword": {
     "attr": "dependency:/nix/store/7xrf8jfz1332gv1pi2j3sa2yy48hxf43-sword-1.9.0.drv",
@@ -70507,6 +70631,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_voluptuous"
   },
+  "voms": {
+    "attr": "dependency:/nix/store/nb98w5m4isfmf1j72b54h229fbyfrq3m-voms-2.1.4.drv",
+    "module": "nix_voms",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_voms"
+  },
   "vorbis-tools": {
     "attr": "dependency:/nix/store/y7vr56kmbhnzj8k3bcip6hgxw93yq5rs-vorbis-tools-1.4.3.drv",
     "module": "nix_vorbis_tools",
@@ -71370,6 +71500,12 @@
     "module": "nix_xrdb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xrdb"
+  },
+  "xrootd": {
+    "attr": "dependency:/nix/store/pj8jk8cz0z2v93dgzyni2nz81ak53p1n-xrootd-6.0.2.drv",
+    "module": "nix_xrootd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xrootd"
   },
   "xsel": {
     "attr": "dependency:/nix/store/lbd2mdmk9avadxs2ffzmcihxv460hlff-xsel-1.2.1.drv",

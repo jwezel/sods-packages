@@ -1775,6 +1775,7 @@ from sods_packages.imported.nix_aegis_rs import nix_aegis_rs
 from sods_packages.imported.nix_aegisub import nix_aegisub
 from sods_packages.imported.nix_aegyptus import nix_aegyptus
 from sods_packages.imported.nix_aemu import nix_aemu
+from sods_packages.imported.nix_aemu_0_1_2 import nix_aemu_0_1_2
 from sods_packages.imported.nix_aenum import nix_aenum
 from sods_packages.imported.nix_aeolus import nix_aeolus
 from sods_packages.imported.nix_aerc import nix_aerc
@@ -8470,18 +8471,34 @@ from sods_packages.imported.nix_geticons import nix_geticons
 from sods_packages.imported.nix_getmail6 import nix_getmail6
 from sods_packages.imported.nix_getopt import nix_getopt
 from sods_packages.imported.nix_getoptions import nix_getoptions
+from sods_packages.imported.nix_getsploit import nix_getsploit
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_gettext_1_07 import nix_gettext_1_07
+from sods_packages.imported.nix_getxbook import nix_getxbook
 from sods_packages.imported.nix_gevent import nix_gevent
 from sods_packages.imported.nix_geventhttpclient import nix_geventhttpclient
+from sods_packages.imported.nix_gex import nix_gex
 from sods_packages.imported.nix_gexiv2 import nix_gexiv2
 from sods_packages.imported.nix_gexiv2_0_14_6 import nix_gexiv2_0_14_6
+from sods_packages.imported.nix_gf import nix_gf
+from sods_packages.imported.nix_gf2x import nix_gf2x
+from sods_packages.imported.nix_gfal2 import nix_gfal2
+from sods_packages.imported.nix_gfal2_python import nix_gfal2_python
+from sods_packages.imported.nix_gfal2_util import nix_gfal2_util
+from sods_packages.imported.nix_gfan import nix_gfan
 from sods_packages.imported.nix_gflags import nix_gflags
 from sods_packages.imported.nix_gflanguages import nix_gflanguages
 from sods_packages.imported.nix_gfmetadata import nix_gfmetadata
+from sods_packages.imported.nix_gfold import nix_gfold
+from sods_packages.imported.nix_gforth import nix_gforth
+from sods_packages.imported.nix_gforth_boot import nix_gforth_boot
 from sods_packages.imported.nix_gfortran import nix_gfortran
+from sods_packages.imported.nix_gfs2_utils import nix_gfs2_utils
+from sods_packages.imported.nix_gfshare import nix_gfshare
 from sods_packages.imported.nix_gfsubsets import nix_gfsubsets
 from sods_packages.imported.nix_gftools import nix_gftools
+from sods_packages.imported.nix_gftp import nix_gftp
+from sods_packages.imported.nix_gfxreconstruct import nix_gfxreconstruct
 from sods_packages.imported.nix_gfxstream import nix_gfxstream
 from sods_packages.imported.nix_ghc_exactprint import nix_ghc_exactprint
 from sods_packages.imported.nix_ghc_lib_parser import nix_ghc_lib_parser
@@ -9891,6 +9908,7 @@ from sods_packages.imported.nix_mpdecimal import nix_mpdecimal
 from sods_packages.imported.nix_mpfi import nix_mpfi
 from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods_packages.imported.nix_mpg123 import nix_mpg123
+from sods_packages.imported.nix_mpir import nix_mpir
 from sods_packages.imported.nix_mpmath import nix_mpmath
 from sods_packages.imported.nix_mpv import nix_mpv
 from sods_packages.imported.nix_msgpack import nix_msgpack
@@ -10943,6 +10961,7 @@ from sods_packages.imported.nix_scientific import nix_scientific
 from sods_packages.imported.nix_scikit_build import nix_scikit_build
 from sods_packages.imported.nix_scikit_build_core import nix_scikit_build_core
 from sods_packages.imported.nix_scipy import nix_scipy
+from sods_packages.imported.nix_scitokens_cpp import nix_scitokens_cpp
 from sods_packages.imported.nix_scons import nix_scons
 from sods_packages.imported.nix_scotch import nix_scotch
 from sods_packages.imported.nix_screen import nix_screen
@@ -11197,6 +11216,7 @@ from sods_packages.imported.nix_swift_tools_protocols import nix_swift_tools_pro
 from sods_packages.imported.nix_swift_tools_support_core import nix_swift_tools_support_core
 from sods_packages.imported.nix_swiftpm import nix_swiftpm
 from sods_packages.imported.nix_swig import nix_swig
+from sods_packages.imported.nix_swig_3_0_9_forth import nix_swig_3_0_9_forth
 from sods_packages.imported.nix_sword import nix_sword
 from sods_packages.imported.nix_swt import nix_swt
 from sods_packages.imported.nix_swtpm import nix_swtpm
@@ -11559,6 +11579,7 @@ from sods_packages.imported.nix_void import nix_void
 from sods_packages.imported.nix_volk import nix_volk
 from sods_packages.imported.nix_volume_key import nix_volume_key
 from sods_packages.imported.nix_voluptuous import nix_voluptuous
+from sods_packages.imported.nix_voms import nix_voms
 from sods_packages.imported.nix_vorbis_tools import nix_vorbis_tools
 from sods_packages.imported.nix_vte import nix_vte
 from sods_packages.imported.nix_vtk import nix_vtk
@@ -11703,6 +11724,7 @@ from sods_packages.imported.nix_xpm_pixbuf import nix_xpm_pixbuf
 from sods_packages.imported.nix_xqilla import nix_xqilla
 from sods_packages.imported.nix_xrandr import nix_xrandr
 from sods_packages.imported.nix_xrdb import nix_xrdb
+from sods_packages.imported.nix_xrootd import nix_xrootd
 from sods_packages.imported.nix_xsel import nix_xsel
 from sods_packages.imported.nix_xset import nix_xset
 from sods_packages.imported.nix_xsettingsd import nix_xsettingsd
@@ -13578,6 +13600,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aegisub', nix_aegisub),
   ('aegyptus', nix_aegyptus),
   ('aemu', nix_aemu),
+  ('aemu-0.1.2', nix_aemu_0_1_2),
   ('aenum', nix_aenum),
   ('aeolus', nix_aeolus),
   ('aerc', nix_aerc),
@@ -20273,18 +20296,34 @@ PACKAGES: Map[str, Package] = Map([
   ('getmail6', nix_getmail6),
   ('getopt', nix_getopt),
   ('getoptions', nix_getoptions),
+  ('getsploit', nix_getsploit),
   ('gettext', nix_gettext),
   ('gettext-1.07', nix_gettext_1_07),
+  ('getxbook', nix_getxbook),
   ('gevent', nix_gevent),
   ('geventhttpclient', nix_geventhttpclient),
+  ('gex', nix_gex),
   ('gexiv2', nix_gexiv2),
   ('gexiv2-0.14.6', nix_gexiv2_0_14_6),
+  ('gf', nix_gf),
+  ('gf2x', nix_gf2x),
+  ('gfal2', nix_gfal2),
+  ('gfal2-python', nix_gfal2_python),
+  ('gfal2-util', nix_gfal2_util),
+  ('gfan', nix_gfan),
   ('gflags', nix_gflags),
   ('gflanguages', nix_gflanguages),
   ('gfmetadata', nix_gfmetadata),
+  ('gfold', nix_gfold),
+  ('gforth', nix_gforth),
+  ('gforth-boot', nix_gforth_boot),
   ('gfortran', nix_gfortran),
+  ('gfs2-utils', nix_gfs2_utils),
+  ('gfshare', nix_gfshare),
   ('gfsubsets', nix_gfsubsets),
   ('gftools', nix_gftools),
+  ('gftp', nix_gftp),
+  ('gfxreconstruct', nix_gfxreconstruct),
   ('gfxstream', nix_gfxstream),
   ('ghc-exactprint', nix_ghc_exactprint),
   ('ghc-lib-parser', nix_ghc_lib_parser),
@@ -21694,6 +21733,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mpfi', nix_mpfi),
   ('mpfr', nix_mpfr),
   ('mpg123', nix_mpg123),
+  ('mpir', nix_mpir),
   ('mpmath', nix_mpmath),
   ('mpv', nix_mpv),
   ('msgpack', nix_msgpack),
@@ -22746,6 +22786,7 @@ PACKAGES: Map[str, Package] = Map([
   ('scikit-build', nix_scikit_build),
   ('scikit-build-core', nix_scikit_build_core),
   ('scipy', nix_scipy),
+  ('scitokens-cpp', nix_scitokens_cpp),
   ('scons', nix_scons),
   ('scotch', nix_scotch),
   ('screen', nix_screen),
@@ -23000,6 +23041,7 @@ PACKAGES: Map[str, Package] = Map([
   ('swift-tools-support-core', nix_swift_tools_support_core),
   ('swiftpm', nix_swiftpm),
   ('swig', nix_swig),
+  ('swig-3.0.9-forth', nix_swig_3_0_9_forth),
   ('sword', nix_sword),
   ('swt', nix_swt),
   ('swtpm', nix_swtpm),
@@ -23362,6 +23404,7 @@ PACKAGES: Map[str, Package] = Map([
   ('volk', nix_volk),
   ('volume_key', nix_volume_key),
   ('voluptuous', nix_voluptuous),
+  ('voms', nix_voms),
   ('vorbis-tools', nix_vorbis_tools),
   ('vte', nix_vte),
   ('vtk', nix_vtk),
@@ -23506,6 +23549,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xqilla', nix_xqilla),
   ('xrandr', nix_xrandr),
   ('xrdb', nix_xrdb),
+  ('xrootd', nix_xrootd),
   ('xsel', nix_xsel),
   ('xset', nix_xset),
   ('xsettingsd', nix_xsettingsd),

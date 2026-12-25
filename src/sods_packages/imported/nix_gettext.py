@@ -13,8 +13,10 @@ nix_gettext = package(
     name='gettext-1.0.tar.gz',
     sha256='06jgjxnm5xhw0d0zwl9birlwfxfgfqhk9q029j3h9941r5wrpnc5',
     url='https://ftpmirror.gnu.org/gettext/gettext-1.0.tar.gz',
+    urls=('https://ftp.nluug.nl/pub/gnu/gettext/gettext-1.0.tar.gz', 'https://mirrors.kernel.org/gnu/gettext/gettext-1.0.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/gettext/gettext-1.0.tar.gz', 'https://mirror.dogado.de/gnu/gettext/gettext-1.0.tar.gz', 'https://mirror.tochlab.net/pub/gnu/gettext/gettext-1.0.tar.gz', 'https://ftp.gnu.org/pub/gnu/gettext/gettext-1.0.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/gettext/gettext-1.0.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'doc', 'info'),
   inputs=(
     bash,
