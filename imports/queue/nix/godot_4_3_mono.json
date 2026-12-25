@@ -1,0 +1,8 @@
+{
+  "attr": "godot_4_3-mono",
+  "canonical": "godot-mono",
+  "error": "godot-mono-wrapper: already queued for triage as godot-mono",
+  "metadata": null,
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "already-queued"
+}

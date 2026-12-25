@@ -58061,7 +58061,13 @@
     "variable": "nix_godns"
   },
   "godot": {
-    "attr": "dependency:/nix/store/wcjjpm6kfn90kbzwkwwa5mayzj0393wb-godot-4.4.1-stable.drv",
+    "aliases": [
+      "godot_4",
+      "godot_4_3",
+      "godot_4_4",
+      "godot_4_5"
+    ],
+    "attr": "godot",
     "module": "nix_godot",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_godot"
@@ -58071,6 +58077,84 @@
     "module": "nix_godot_4_7_2_stable",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_godot_4_7_2_stable"
+  },
+  "godot-export-templates-bin": {
+    "aliases": [
+      "godot_4-export-templates-bin",
+      "godot_4_3-export-templates-bin",
+      "godot_4_4-export-templates-bin",
+      "godot_4_5-export-templates-bin"
+    ],
+    "attr": "godot-export-templates-bin",
+    "module": "nix_godot_export_templates_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot_export_templates_bin"
+  },
+  "godot-mcp": {
+    "attr": "godot-mcp",
+    "module": "nix_godot_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot_mcp"
+  },
+  "godot3": {
+    "attr": "godot3",
+    "module": "nix_godot3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot3"
+  },
+  "godot3-debug-server": {
+    "attr": "godot3-debug-server",
+    "module": "nix_godot3_debug_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot3_debug_server"
+  },
+  "godot3-export-templates": {
+    "attr": "godot3-export-templates",
+    "module": "nix_godot3_export_templates",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot3_export_templates"
+  },
+  "godot3-headless": {
+    "attr": "godot3-headless",
+    "module": "nix_godot3_headless",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot3_headless"
+  },
+  "godot3-mono": {
+    "attr": "godot3-mono",
+    "module": "nix_godot3_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot3_mono"
+  },
+  "godot3-mono-debug-server": {
+    "attr": "godot3-mono-debug-server",
+    "module": "nix_godot3_mono_debug_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot3_mono_debug_server"
+  },
+  "godot3-mono-export-templates": {
+    "attr": "godot3-mono-export-templates",
+    "module": "nix_godot3_mono_export_templates",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot3_mono_export_templates"
+  },
+  "godot3-mono-headless": {
+    "attr": "godot3-mono-headless",
+    "module": "nix_godot3_mono_headless",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot3_mono_headless"
+  },
+  "godot3-mono-server": {
+    "attr": "godot3-mono-server",
+    "module": "nix_godot3_mono_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot3_mono_server"
+  },
+  "godot3-server": {
+    "attr": "godot3-server",
+    "module": "nix_godot3_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godot3_server"
   },
   "goffice": {
     "attr": "dependency:/nix/store/1911xrfbkjgi96w287a2dr579r9d87a4-goffice-0.10.61.drv",

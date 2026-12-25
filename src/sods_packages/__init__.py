@@ -9470,6 +9470,18 @@ from sods_packages.imported.nix_godini import nix_godini
 from sods_packages.imported.nix_godns import nix_godns
 from sods_packages.imported.nix_godot import nix_godot
 from sods_packages.imported.nix_godot_4_7_2_stable import nix_godot_4_7_2_stable
+from sods_packages.imported.nix_godot_export_templates_bin import nix_godot_export_templates_bin
+from sods_packages.imported.nix_godot_mcp import nix_godot_mcp
+from sods_packages.imported.nix_godot3 import nix_godot3
+from sods_packages.imported.nix_godot3_debug_server import nix_godot3_debug_server
+from sods_packages.imported.nix_godot3_export_templates import nix_godot3_export_templates
+from sods_packages.imported.nix_godot3_headless import nix_godot3_headless
+from sods_packages.imported.nix_godot3_mono import nix_godot3_mono
+from sods_packages.imported.nix_godot3_mono_debug_server import nix_godot3_mono_debug_server
+from sods_packages.imported.nix_godot3_mono_export_templates import nix_godot3_mono_export_templates
+from sods_packages.imported.nix_godot3_mono_headless import nix_godot3_mono_headless
+from sods_packages.imported.nix_godot3_mono_server import nix_godot3_mono_server
+from sods_packages.imported.nix_godot3_server import nix_godot3_server
 from sods_packages.imported.nix_goffice import nix_goffice
 from sods_packages.imported.nix_gom import nix_gom
 from sods_packages.imported.nix_goocanvas import nix_goocanvas
@@ -22416,6 +22428,18 @@ PACKAGES: Map[str, Package] = Map([
   ('godns', nix_godns),
   ('godot', nix_godot),
   ('godot-4.7.2-stable', nix_godot_4_7_2_stable),
+  ('godot-export-templates-bin', nix_godot_export_templates_bin),
+  ('godot-mcp', nix_godot_mcp),
+  ('godot3', nix_godot3),
+  ('godot3-debug-server', nix_godot3_debug_server),
+  ('godot3-export-templates', nix_godot3_export_templates),
+  ('godot3-headless', nix_godot3_headless),
+  ('godot3-mono', nix_godot3_mono),
+  ('godot3-mono-debug-server', nix_godot3_mono_debug_server),
+  ('godot3-mono-export-templates', nix_godot3_mono_export_templates),
+  ('godot3-mono-headless', nix_godot3_mono_headless),
+  ('godot3-mono-server', nix_godot3_mono_server),
+  ('godot3-server', nix_godot3_server),
   ('goffice', nix_goffice),
   ('gom', nix_gom),
   ('goocanvas', nix_goocanvas),

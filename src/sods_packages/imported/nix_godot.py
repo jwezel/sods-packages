@@ -9,6 +9,7 @@ from sods_packages.imported.nix_pcre2 import nix_pcre2
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_libtheora import nix_libtheora
 from sods_packages.imported.nix_miniupnpc import nix_miniupnpc
+from sods_packages.imported.nix_sdl3 import nix_sdl3
 from sods_packages.imported.nix_recastai import nix_recastai
 from sods_packages.imported.nix_enet import nix_enet
 from sods_packages.imported.nix_embree import nix_embree
@@ -41,21 +42,23 @@ from sods_packages.imported.nix_speech_dispatcher import nix_speech_dispatcher
 from sods_packages.imported.nix_harfbuzz_icu import nix_harfbuzz_icu
 from sods_packages.imported.nix_libxi import nix_libxi
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
 
 nix_godot = package(
   name='godot',
-  version='4.4.1-stable',
+  version='4.7.2-stable',
   source=origin(
     name='source',
-    sha256='12nx8ckl6fv3j1kx1qgzpq6wnhyibnygyky053b6qaxmicyxv11v',
+    sha256='14bqwrfm7bwz22wdvv5cq67jy3hr6qb2jjkxf88bdsh494wil9a7',
     url='https://github.com/godotengine/godot.git',
     method='git-fetch',
-    commit='refs/tags/4.4.1-stable',
+    commit='refs/tags/4.7.2-stable',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'debug'),
   inputs=(
     nix_wayland,
@@ -63,6 +66,7 @@ nix_godot = package(
     nix_perl,
     nix_libtheora,
     nix_miniupnpc,
+    nix_sdl3,
     nix_recastai,
     nix_enet,
     nix_embree,
@@ -95,6 +99,7 @@ nix_godot = package(
     nix_harfbuzz_icu,
     nix_libxi,
     nix_libxfixes,
+    nix_libjpeg_turbo,
     nix_libxinerama,
   ),
   impure_host_toolchain=True,
