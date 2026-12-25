@@ -45620,7 +45620,76 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fldigi"
   },
+  "fleet": {
+    "attr": "fleet",
+    "module": "nix_fleet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fleet"
+  },
+  "fleet-desktop": {
+    "attr": "fleet-desktop",
+    "module": "nix_fleet_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fleet_desktop"
+  },
+  "fleet-orbit": {
+    "attr": "fleet-orbit",
+    "module": "nix_fleet_orbit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fleet_orbit"
+  },
+  "fleetctl": {
+    "attr": "fleetctl",
+    "module": "nix_fleetctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fleetctl"
+  },
+  "fleeting-plugin-aws": {
+    "attr": "fleeting-plugin-aws",
+    "module": "nix_fleeting_plugin_aws",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fleeting_plugin_aws"
+  },
+  "fleng": {
+    "attr": "fleng",
+    "module": "nix_fleng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fleng"
+  },
+  "flent": {
+    "attr": "flent",
+    "module": "nix_flent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flent"
+  },
+  "flet-client-flutter": {
+    "attr": "flet-client-flutter",
+    "module": "nix_flet_client_flutter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flet_client_flutter"
+  },
+  "flex-launcher": {
+    "attr": "flex-launcher",
+    "module": "nix_flex_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flex_launcher"
+  },
+  "flex-ncat": {
+    "attr": "flex-ncat",
+    "module": "nix_flex_ncat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flex_ncat"
+  },
+  "flex-ndax": {
+    "attr": "flex-ndax",
+    "module": "nix_flex_ndax",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flex_ndax"
+  },
   "flexc++": {
+    "aliases": [
+      "flexcpp"
+    ],
     "attr": "dependency:/nix/store/8ppyb5pqfal2pyl7gqy9v8s7s6pg9cki-flexc++-2.05.00.drv",
     "module": "nix_flexc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -45632,17 +45701,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flexcache"
   },
+  "flexget": {
+    "attr": "flexget",
+    "module": "nix_flexget",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flexget"
+  },
+  "flexibee": {
+    "attr": "flexibee",
+    "module": "nix_flexibee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flexibee"
+  },
+  "flexoptix-app": {
+    "attr": "flexoptix-app",
+    "module": "nix_flexoptix_app",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flexoptix_app"
+  },
   "flexparser": {
     "attr": "dependency:/nix/store/sdna8cky4bxx7wxz5xm1w4hjczaha431-python3.14-flexparser-0.4.drv",
     "module": "nix_flexparser",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flexparser"
   },
+  "flight-of-the-amazon-queen": {
+    "attr": "flight-of-the-amazon-queen",
+    "module": "nix_flight_of_the_amazon_queen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flight_of_the_amazon_queen"
+  },
+  "flightcore": {
+    "attr": "flightcore",
+    "module": "nix_flightcore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flightcore"
+  },
+  "flightdeck": {
+    "attr": "flightdeck",
+    "module": "nix_flightdeck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flightdeck"
+  },
+  "flightgear": {
+    "attr": "flightgear",
+    "module": "nix_flightgear",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flightgear"
+  },
+  "flink": {
+    "attr": "flink",
+    "module": "nix_flink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flink"
+  },
   "flint": {
-    "attr": "dependency:/nix/store/qm8hlkp329d7gpsh0sbpb7jbpli6k3g4-flint-3.6.0.drv",
+    "aliases": [
+      "flint3"
+    ],
+    "attr": "flint",
     "module": "nix_flint",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flint"
+  },
+  "flintlock": {
+    "attr": "flintlock",
+    "module": "nix_flintlock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flintlock"
   },
   "flit-core": {
     "attr": "dependency:/nix/store/nr4alndlc145a6fbp78zf75ka4zdkw3v-python3.14-flit-core-3.12.0.drv",
@@ -55214,6 +55340,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nv_codec_headers"
   },
+  "nv-codec-headers-11.1.5.2": {
+    "attr": "dependency:/nix/store/8cglikncir8hn6zdxb1clcyil8b97pjn-nv-codec-headers-11.1.5.2.drv",
+    "module": "nix_nv_codec_headers_11_1_5_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nv_codec_headers_11_1_5_2"
+  },
   "nvim-hs": {
     "attr": "dependency:/nix/store/j9hh4kfppca57q8vrchgrydgvv594w9c-nvim-hs-2.3.2.6.drv",
     "module": "nix_nvim_hs",
@@ -55945,6 +56077,12 @@
     "module": "nix_openscenegraph",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openscenegraph"
+  },
+  "openscenegraph-2024-build": {
+    "attr": "dependency:/nix/store/hyrp4p70wcpcf22iw2ss9iggdbz1z0gj-openscenegraph-2024-build.drv",
+    "module": "nix_openscenegraph_2024_build",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openscenegraph_2024_build"
   },
   "openshadinglanguage": {
     "attr": "dependency:/nix/store/v49s46c69mmma2bqglv2j912fn9qhmz3-openshadinglanguage-1.15.8.0.drv",
@@ -60772,6 +60910,12 @@
     "module": "nix_simdutf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_simdutf"
+  },
+  "simgear": {
+    "attr": "dependency:/nix/store/7yfyqc3yd1bnkhmvcs62fb8khh22ij9k-simgear-2024.1.7.drv",
+    "module": "nix_simgear",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simgear"
   },
   "simple-dftd3": {
     "attr": "dependency:/nix/store/hcxj6qz7hw8lxqa2cq168yck13b9777q-simple-dftd3-1.6.0.drv",

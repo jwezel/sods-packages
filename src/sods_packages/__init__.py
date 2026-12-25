@@ -7464,10 +7464,30 @@ from sods_packages.imported.nix_flavours import nix_flavours
 from sods_packages.imported.nix_flawfinder import nix_flawfinder
 from sods_packages.imported.nix_flawz import nix_flawz
 from sods_packages.imported.nix_fldigi import nix_fldigi
+from sods_packages.imported.nix_fleet import nix_fleet
+from sods_packages.imported.nix_fleet_desktop import nix_fleet_desktop
+from sods_packages.imported.nix_fleet_orbit import nix_fleet_orbit
+from sods_packages.imported.nix_fleetctl import nix_fleetctl
+from sods_packages.imported.nix_fleeting_plugin_aws import nix_fleeting_plugin_aws
+from sods_packages.imported.nix_fleng import nix_fleng
+from sods_packages.imported.nix_flent import nix_flent
+from sods_packages.imported.nix_flet_client_flutter import nix_flet_client_flutter
+from sods_packages.imported.nix_flex_launcher import nix_flex_launcher
+from sods_packages.imported.nix_flex_ncat import nix_flex_ncat
+from sods_packages.imported.nix_flex_ndax import nix_flex_ndax
 from sods_packages.imported.nix_flexc import nix_flexc
 from sods_packages.imported.nix_flexcache import nix_flexcache
+from sods_packages.imported.nix_flexget import nix_flexget
+from sods_packages.imported.nix_flexibee import nix_flexibee
+from sods_packages.imported.nix_flexoptix_app import nix_flexoptix_app
 from sods_packages.imported.nix_flexparser import nix_flexparser
+from sods_packages.imported.nix_flight_of_the_amazon_queen import nix_flight_of_the_amazon_queen
+from sods_packages.imported.nix_flightcore import nix_flightcore
+from sods_packages.imported.nix_flightdeck import nix_flightdeck
+from sods_packages.imported.nix_flightgear import nix_flightgear
+from sods_packages.imported.nix_flink import nix_flink
 from sods_packages.imported.nix_flint import nix_flint
+from sods_packages.imported.nix_flintlock import nix_flintlock
 from sods_packages.imported.nix_flit_core import nix_flit_core
 from sods_packages.imported.nix_flit_scm import nix_flit_scm
 from sods_packages.imported.nix_flite import nix_flite
@@ -9062,6 +9082,7 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_numsa import nix_numsa
 from sods_packages.imported.nix_nuspell import nix_nuspell
 from sods_packages.imported.nix_nv_codec_headers import nix_nv_codec_headers
+from sods_packages.imported.nix_nv_codec_headers_11_1_5_2 import nix_nv_codec_headers_11_1_5_2
 from sods_packages.imported.nix_nvim_hs import nix_nvim_hs
 from sods_packages.imported.nix_nvim_hs_contrib import nix_nvim_hs_contrib
 from sods_packages.imported.nix_oaknut import nix_oaknut
@@ -9184,6 +9205,7 @@ from sods_packages.imported.nix_openmpi import nix_openmpi
 from sods_packages.imported.nix_openpace import nix_openpace
 from sods_packages.imported.nix_openpgl import nix_openpgl
 from sods_packages.imported.nix_openscenegraph import nix_openscenegraph
+from sods_packages.imported.nix_openscenegraph_2024_build import nix_openscenegraph_2024_build
 from sods_packages.imported.nix_openshadinglanguage import nix_openshadinglanguage
 from sods_packages.imported.nix_openslide import nix_openslide
 from sods_packages.imported.nix_opensp import nix_opensp
@@ -9988,6 +10010,7 @@ from sods_packages.imported.nix_silently import nix_silently
 from sods_packages.imported.nix_simde import nix_simde
 from sods_packages.imported.nix_simdjson import nix_simdjson
 from sods_packages.imported.nix_simdutf import nix_simdutf
+from sods_packages.imported.nix_simgear import nix_simgear
 from sods_packages.imported.nix_simple_dftd3 import nix_simple_dftd3
 from sods_packages.imported.nix_simple_reflect import nix_simple_reflect
 from sods_packages.imported.nix_simple_sendfile import nix_simple_sendfile
@@ -18200,10 +18223,30 @@ PACKAGES: Map[str, Package] = Map([
   ('flawfinder', nix_flawfinder),
   ('flawz', nix_flawz),
   ('fldigi', nix_fldigi),
+  ('fleet', nix_fleet),
+  ('fleet-desktop', nix_fleet_desktop),
+  ('fleet-orbit', nix_fleet_orbit),
+  ('fleetctl', nix_fleetctl),
+  ('fleeting-plugin-aws', nix_fleeting_plugin_aws),
+  ('fleng', nix_fleng),
+  ('flent', nix_flent),
+  ('flet-client-flutter', nix_flet_client_flutter),
+  ('flex-launcher', nix_flex_launcher),
+  ('flex-ncat', nix_flex_ncat),
+  ('flex-ndax', nix_flex_ndax),
   ('flexc++', nix_flexc),
   ('flexcache', nix_flexcache),
+  ('flexget', nix_flexget),
+  ('flexibee', nix_flexibee),
+  ('flexoptix-app', nix_flexoptix_app),
   ('flexparser', nix_flexparser),
+  ('flight-of-the-amazon-queen', nix_flight_of_the_amazon_queen),
+  ('flightcore', nix_flightcore),
+  ('flightdeck', nix_flightdeck),
+  ('flightgear', nix_flightgear),
+  ('flink', nix_flink),
   ('flint', nix_flint),
+  ('flintlock', nix_flintlock),
   ('flit-core', nix_flit_core),
   ('flit-scm', nix_flit_scm),
   ('flite', nix_flite),
@@ -19798,6 +19841,7 @@ PACKAGES: Map[str, Package] = Map([
   ('numsa', nix_numsa),
   ('nuspell', nix_nuspell),
   ('nv-codec-headers', nix_nv_codec_headers),
+  ('nv-codec-headers-11.1.5.2', nix_nv_codec_headers_11_1_5_2),
   ('nvim-hs', nix_nvim_hs),
   ('nvim-hs-contrib', nix_nvim_hs_contrib),
   ('oaknut', nix_oaknut),
@@ -19920,6 +19964,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openpace', nix_openpace),
   ('openpgl', nix_openpgl),
   ('openscenegraph', nix_openscenegraph),
+  ('openscenegraph-2024-build', nix_openscenegraph_2024_build),
   ('openshadinglanguage', nix_openshadinglanguage),
   ('openslide', nix_openslide),
   ('opensp', nix_opensp),
@@ -20724,6 +20769,7 @@ PACKAGES: Map[str, Package] = Map([
   ('simde', nix_simde),
   ('simdjson', nix_simdjson),
   ('simdutf', nix_simdutf),
+  ('simgear', nix_simgear),
   ('simple-dftd3', nix_simple_dftd3),
   ('simple-reflect', nix_simple_reflect),
   ('simple-sendfile', nix_simple_sendfile),
