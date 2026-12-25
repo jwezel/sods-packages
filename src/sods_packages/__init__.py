@@ -557,6 +557,7 @@ from sods_packages.imported.nix_LWP_MediaTypes import nix_LWP_MediaTypes
 from sods_packages.imported.nix_LWP_Protocol_https import nix_LWP_Protocol_https
 from sods_packages.imported.nix_Lingua_Translit import nix_Lingua_Translit
 from sods_packages.imported.nix_LinkEmbedder import nix_LinkEmbedder
+from sods_packages.imported.nix_Linux_DesktopFiles import nix_Linux_DesktopFiles
 from sods_packages.imported.nix_List_AllUtils import nix_List_AllUtils
 from sods_packages.imported.nix_List_MoreUtils import nix_List_MoreUtils
 from sods_packages.imported.nix_List_MoreUtils_XS import nix_List_MoreUtils_XS
@@ -7111,8 +7112,29 @@ from sods_packages.imported.nix_faust2jackrust import nix_faust2jackrust
 from sods_packages.imported.nix_faust2jaqt import nix_faust2jaqt
 from sods_packages.imported.nix_faust2ladspa import nix_faust2ladspa
 from sods_packages.imported.nix_faust2lv2 import nix_faust2lv2
+from sods_packages.imported.nix_faust2sc_py import nix_faust2sc_py
+from sods_packages.imported.nix_faust2sndfile import nix_faust2sndfile
+from sods_packages.imported.nix_faustfmt import nix_faustfmt
+from sods_packages.imported.nix_faustlive import nix_faustlive
+from sods_packages.imported.nix_faustlsp import nix_faustlsp
+from sods_packages.imported.nix_fava import nix_fava
+from sods_packages.imported.nix_fava_investor import nix_fava_investor
+from sods_packages.imported.nix_favirecon import nix_favirecon
+from sods_packages.imported.nix_fawltydeps import nix_fawltydeps
 from sods_packages.imported.nix_fb303 import nix_fb303
+from sods_packages.imported.nix_fbc import nix_fbc
+from sods_packages.imported.nix_fbcat import nix_fbcat
+from sods_packages.imported.nix_fbida import nix_fbida
+from sods_packages.imported.nix_fblog import nix_fblog
+from sods_packages.imported.nix_fbmark import nix_fbmark
+from sods_packages.imported.nix_fbmenugen import nix_fbmenugen
+from sods_packages.imported.nix_fbset import nix_fbset
+from sods_packages.imported.nix_fbterm import nix_fbterm
 from sods_packages.imported.nix_fbthrift import nix_fbthrift
+from sods_packages.imported.nix_fbv import nix_fbv
+from sods_packages.imported.nix_fbvnc import nix_fbvnc
+from sods_packages.imported.nix_fcast_client import nix_fcast_client
+from sods_packages.imported.nix_fcast_receiver import nix_fcast_receiver
 from sods_packages.imported.nix_fcft import nix_fcft
 from sods_packages.imported.nix_fcl import nix_fcl
 from sods_packages.imported.nix_fd import nix_fd
@@ -7175,6 +7197,7 @@ from sods_packages.imported.nix_fltk import nix_fltk
 from sods_packages.imported.nix_fltk_1_4_5 import nix_fltk_1_4_5
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
 from sods_packages.imported.nix_flux import nix_flux
+from sods_packages.imported.nix_fluxbox import nix_fluxbox
 from sods_packages.imported.nix_fmlist import nix_fmlist
 from sods_packages.imported.nix_fmt import nix_fmt
 from sods_packages.imported.nix_fmt_11_2_0 import nix_fmt_11_2_0
@@ -8020,6 +8043,7 @@ from sods_packages.imported.nix_libhwy import nix_libhwy
 from sods_packages.imported.nix_libiberty import nix_libiberty
 from sods_packages.imported.nix_libical import nix_libical
 from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libiconv import nix_libiconv
 from sods_packages.imported.nix_libid3tag import nix_libid3tag
 from sods_packages.imported.nix_libidn import nix_libidn
 from sods_packages.imported.nix_libiec61883 import nix_libiec61883
@@ -8230,6 +8254,7 @@ from sods_packages.imported.nix_libtorrent_rasterbar import nix_libtorrent_raste
 from sods_packages.imported.nix_libtpms import nix_libtpms
 from sods_packages.imported.nix_libtraceevent import nix_libtraceevent
 from sods_packages.imported.nix_libtracefs import nix_libtracefs
+from sods_packages.imported.nix_libtsm import nix_libtsm
 from sods_packages.imported.nix_libttf import nix_libttf
 from sods_packages.imported.nix_libudev_zero import nix_libudev_zero
 from sods_packages.imported.nix_libudev0_shim import nix_libudev0_shim
@@ -9797,6 +9822,7 @@ from sods_packages.imported.nix_strip_ansi_escape import nix_strip_ansi_escape
 from sods_packages.imported.nix_strip_nondeterminism import nix_strip_nondeterminism
 from sods_packages.imported.nix_suil import nix_suil
 from sods_packages.imported.nix_suitesparse import nix_suitesparse
+from sods_packages.imported.nix_supercollider import nix_supercollider
 from sods_packages.imported.nix_superlu import nix_superlu
 from sods_packages.imported.nix_superlu_dist import nix_superlu_dist
 from sods_packages.imported.nix_superscs import nix_superscs
@@ -10948,6 +10974,7 @@ PACKAGES: Map[str, Package] = Map([
   ('LWP-Protocol-https', nix_LWP_Protocol_https),
   ('Lingua-Translit', nix_Lingua_Translit),
   ('LinkEmbedder', nix_LinkEmbedder),
+  ('Linux-DesktopFiles', nix_Linux_DesktopFiles),
   ('List-AllUtils', nix_List_AllUtils),
   ('List-MoreUtils', nix_List_MoreUtils),
   ('List-MoreUtils-XS', nix_List_MoreUtils_XS),
@@ -17502,8 +17529,29 @@ PACKAGES: Map[str, Package] = Map([
   ('faust2jaqt', nix_faust2jaqt),
   ('faust2ladspa', nix_faust2ladspa),
   ('faust2lv2', nix_faust2lv2),
+  ('faust2sc.py', nix_faust2sc_py),
+  ('faust2sndfile', nix_faust2sndfile),
+  ('faustfmt', nix_faustfmt),
+  ('faustlive', nix_faustlive),
+  ('faustlsp', nix_faustlsp),
+  ('fava', nix_fava),
+  ('fava-investor', nix_fava_investor),
+  ('favirecon', nix_favirecon),
+  ('fawltydeps', nix_fawltydeps),
   ('fb303', nix_fb303),
+  ('fbc', nix_fbc),
+  ('fbcat', nix_fbcat),
+  ('fbida', nix_fbida),
+  ('fblog', nix_fblog),
+  ('fbmark', nix_fbmark),
+  ('fbmenugen', nix_fbmenugen),
+  ('fbset', nix_fbset),
+  ('fbterm', nix_fbterm),
   ('fbthrift', nix_fbthrift),
+  ('fbv', nix_fbv),
+  ('fbvnc', nix_fbvnc),
+  ('fcast-client', nix_fcast_client),
+  ('fcast-receiver', nix_fcast_receiver),
   ('fcft', nix_fcft),
   ('fcl', nix_fcl),
   ('fd', nix_fd),
@@ -17566,6 +17614,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fltk-1.4.5', nix_fltk_1_4_5),
   ('fluidsynth', nix_fluidsynth),
   ('flux', nix_flux),
+  ('fluxbox', nix_fluxbox),
   ('fmlist', nix_fmlist),
   ('fmt', nix_fmt),
   ('fmt-11.2.0', nix_fmt_11_2_0),
@@ -18411,6 +18460,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libiberty', nix_libiberty),
   ('libical', nix_libical),
   ('libice', nix_libice),
+  ('libiconv', nix_libiconv),
   ('libid3tag', nix_libid3tag),
   ('libidn', nix_libidn),
   ('libiec61883', nix_libiec61883),
@@ -18621,6 +18671,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libtpms', nix_libtpms),
   ('libtraceevent', nix_libtraceevent),
   ('libtracefs', nix_libtracefs),
+  ('libtsm', nix_libtsm),
   ('libttf', nix_libttf),
   ('libudev-zero', nix_libudev_zero),
   ('libudev0-shim', nix_libudev0_shim),
@@ -20188,6 +20239,7 @@ PACKAGES: Map[str, Package] = Map([
   ('strip-nondeterminism', nix_strip_nondeterminism),
   ('suil', nix_suil),
   ('suitesparse', nix_suitesparse),
+  ('supercollider', nix_supercollider),
   ('superlu', nix_superlu),
   ('superlu_dist', nix_superlu_dist),
   ('superscs', nix_superscs),
