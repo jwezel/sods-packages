@@ -7397,6 +7397,7 @@ from sods_packages.imported.nix_ffizer import nix_ffizer
 from sods_packages.imported.nix_fflas_ffpack import nix_fflas_ffpack
 from sods_packages.imported.nix_fflinuxprint import nix_fflinuxprint
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
+from sods_packages.imported.nix_ffmpeg_4_4_9 import nix_ffmpeg_4_4_9
 from sods_packages.imported.nix_ffmpeg_7_1_6 import nix_ffmpeg_7_1_6
 from sods_packages.imported.nix_ffmpeg_8_1_3 import nix_ffmpeg_8_1_3
 from sods_packages.imported.nix_ffmpeg_9_0_2 import nix_ffmpeg_9_0_2
@@ -7954,10 +7955,32 @@ from sods_packages.imported.nix_frequest import nix_frequest
 from sods_packages.imported.nix_frescobaldi import nix_frescobaldi
 from sods_packages.imported.nix_fresh import nix_fresh
 from sods_packages.imported.nix_freshfetch import nix_freshfetch
+from sods_packages.imported.nix_fretboard import nix_fretboard
 from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_fricas import nix_fricas
+from sods_packages.imported.nix_friction import nix_friction
+from sods_packages.imported.nix_frida_tools import nix_frida_tools
+from sods_packages.imported.nix_frink import nix_frink
+from sods_packages.imported.nix_friture import nix_friture
+from sods_packages.imported.nix_fritz_exporter import nix_fritz_exporter
+from sods_packages.imported.nix_fritzing import nix_fritzing
+from sods_packages.imported.nix_frobby import nix_frobby
+from sods_packages.imported.nix_frodo4 import nix_frodo4
+from sods_packages.imported.nix_frog import nix_frog
+from sods_packages.imported.nix_frog_protocols import nix_frog_protocols
+from sods_packages.imported.nix_frogatto import nix_frogatto
+from sods_packages.imported.nix_frogdata import nix_frogdata
+from sods_packages.imported.nix_frogmouth import nix_frogmouth
+from sods_packages.imported.nix_froide import nix_froide
+from sods_packages.imported.nix_froide_govplan import nix_froide_govplan
+from sods_packages.imported.nix_fromager import nix_fromager
 from sods_packages.imported.nix_frontmatter import nix_frontmatter
+from sods_packages.imported.nix_frostwire import nix_frostwire
+from sods_packages.imported.nix_frotz import nix_frotz
+from sods_packages.imported.nix_frozen import nix_frozen
 from sods_packages.imported.nix_frozen_containers import nix_frozen_containers
 from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_frp import nix_frp
 from sods_packages.imported.nix_fs_io import nix_fs_io
 from sods_packages.imported.nix_fsspec import nix_fsspec
 from sods_packages.imported.nix_fstrm import nix_fstrm
@@ -8753,6 +8776,7 @@ from sods_packages.imported.nix_libffcall import nix_libffcall
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libfido2 import nix_libfido2
 from sods_packages.imported.nix_libfilezilla import nix_libfilezilla
+from sods_packages.imported.nix_libfolia import nix_libfolia
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
 from sods_packages.imported.nix_libfprint import nix_libfprint
 from sods_packages.imported.nix_libfprint_tod import nix_libfprint_tod
@@ -8930,6 +8954,7 @@ from sods_packages.imported.nix_libpsl import nix_libpsl
 from sods_packages.imported.nix_libpsm2 import nix_libpsm2
 from sods_packages.imported.nix_libpst import nix_libpst
 from sods_packages.imported.nix_libpthread_stubs import nix_libpthread_stubs
+from sods_packages.imported.nix_libptytty import nix_libptytty
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_libpwquality import nix_libpwquality
 from sods_packages.imported.nix_libqb import nix_libqb
@@ -9001,6 +9026,7 @@ from sods_packages.imported.nix_libstemmer import nix_libstemmer
 from sods_packages.imported.nix_libsub import nix_libsub
 from sods_packages.imported.nix_libsysprof_capture import nix_libsysprof_capture
 from sods_packages.imported.nix_libsystemtap import nix_libsystemtap
+from sods_packages.imported.nix_libtar import nix_libtar
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
 from sods_packages.imported.nix_libtatsu import nix_libtatsu
 from sods_packages.imported.nix_libthai import nix_libthai
@@ -9260,6 +9286,7 @@ from sods_packages.imported.nix_maven import nix_maven
 from sods_packages.imported.nix_maxminddb import nix_maxminddb
 from sods_packages.imported.nix_mbedtls import nix_mbedtls
 from sods_packages.imported.nix_mbelib import nix_mbelib
+from sods_packages.imported.nix_mbt import nix_mbt
 from sods_packages.imported.nix_mccabe import nix_mccabe
 from sods_packages.imported.nix_mcl_cpp_utility_lib import nix_mcl_cpp_utility_lib
 from sods_packages.imported.nix_mcp import nix_mcp
@@ -9534,6 +9561,7 @@ from sods_packages.imported.nix_numsa import nix_numsa
 from sods_packages.imported.nix_nuspell import nix_nuspell
 from sods_packages.imported.nix_nv_codec_headers import nix_nv_codec_headers
 from sods_packages.imported.nix_nv_codec_headers_11_1_5_2 import nix_nv_codec_headers_11_1_5_2
+from sods_packages.imported.nix_nv_codec_headers_9_1_23_1 import nix_nv_codec_headers_9_1_23_1
 from sods_packages.imported.nix_nvim_hs import nix_nvim_hs
 from sods_packages.imported.nix_nvim_hs_contrib import nix_nvim_hs_contrib
 from sods_packages.imported.nix_oaknut import nix_oaknut
@@ -10147,6 +10175,7 @@ from sods_packages.imported.nix_qqc2_desktop_style import nix_qqc2_desktop_style
 from sods_packages.imported.nix_qrcode import nix_qrcode
 from sods_packages.imported.nix_qrencode import nix_qrencode
 from sods_packages.imported.nix_qrtr import nix_qrtr
+from sods_packages.imported.nix_qscintilla_qt5 import nix_qscintilla_qt5
 from sods_packages.imported.nix_qt3d import nix_qt3d
 from sods_packages.imported.nix_qt5compat import nix_qt5compat
 from sods_packages.imported.nix_qtbase import nix_qtbase
@@ -10295,6 +10324,7 @@ from sods_packages.imported.nix_rinutils import nix_rinutils
 from sods_packages.imported.nix_ripgrep import nix_ripgrep
 from sods_packages.imported.nix_rizin import nix_rizin
 from sods_packages.imported.nix_rjsmin import nix_rjsmin
+from sods_packages.imported.nix_rlwrap import nix_rlwrap
 from sods_packages.imported.nix_rnnoise import nix_rnnoise
 from sods_packages.imported.nix_robin_hood_hashing import nix_robin_hood_hashing
 from sods_packages.imported.nix_robin_map import nix_robin_map
@@ -10778,8 +10808,10 @@ from sods_packages.imported.nix_threadpoolctl import nix_threadpoolctl
 from sods_packages.imported.nix_threadweaver import nix_threadweaver
 from sods_packages.imported.nix_thrift import nix_thrift
 from sods_packages.imported.nix_tibs import nix_tibs
+from sods_packages.imported.nix_ticcutils import nix_ticcutils
 from sods_packages.imported.nix_tie import nix_tie
 from sods_packages.imported.nix_tiledb import nix_tiledb
+from sods_packages.imported.nix_timbl import nix_timbl
 from sods_packages.imported.nix_time_compat import nix_time_compat
 from sods_packages.imported.nix_time_hourglass import nix_time_hourglass
 from sods_packages.imported.nix_time_locale_compat import nix_time_locale_compat
@@ -10896,6 +10928,8 @@ from sods_packages.imported.nix_ucc import nix_ucc
 from sods_packages.imported.nix_uchardet import nix_uchardet
 from sods_packages.imported.nix_ucl import nix_ucl
 from sods_packages.imported.nix_ucommon import nix_ucommon
+from sods_packages.imported.nix_ucto import nix_ucto
+from sods_packages.imported.nix_uctodata import nix_uctodata
 from sods_packages.imported.nix_ucx import nix_ucx
 from sods_packages.imported.nix_udisks import nix_udisks
 from sods_packages.imported.nix_udns import nix_udns
@@ -18657,6 +18691,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fflas-ffpack', nix_fflas_ffpack),
   ('fflinuxprint', nix_fflinuxprint),
   ('ffmpeg', nix_ffmpeg),
+  ('ffmpeg-4.4.9', nix_ffmpeg_4_4_9),
   ('ffmpeg-7.1.6', nix_ffmpeg_7_1_6),
   ('ffmpeg-8.1.3', nix_ffmpeg_8_1_3),
   ('ffmpeg-9.0.2', nix_ffmpeg_9_0_2),
@@ -19214,10 +19249,32 @@ PACKAGES: Map[str, Package] = Map([
   ('frescobaldi', nix_frescobaldi),
   ('fresh', nix_fresh),
   ('freshfetch', nix_freshfetch),
+  ('fretboard', nix_fretboard),
   ('fribidi', nix_fribidi),
+  ('fricas', nix_fricas),
+  ('friction', nix_friction),
+  ('frida-tools', nix_frida_tools),
+  ('frink', nix_frink),
+  ('friture', nix_friture),
+  ('fritz-exporter', nix_fritz_exporter),
+  ('fritzing', nix_fritzing),
+  ('frobby', nix_frobby),
+  ('frodo4', nix_frodo4),
+  ('frog', nix_frog),
+  ('frog-protocols', nix_frog_protocols),
+  ('frogatto', nix_frogatto),
+  ('frogdata', nix_frogdata),
+  ('frogmouth', nix_frogmouth),
+  ('froide', nix_froide),
+  ('froide-govplan', nix_froide_govplan),
+  ('fromager', nix_fromager),
   ('frontmatter', nix_frontmatter),
+  ('frostwire', nix_frostwire),
+  ('frotz', nix_frotz),
+  ('frozen', nix_frozen),
   ('frozen-containers', nix_frozen_containers),
   ('frozenlist', nix_frozenlist),
+  ('frp', nix_frp),
   ('fs-io', nix_fs_io),
   ('fsspec', nix_fsspec),
   ('fstrm', nix_fstrm),
@@ -20013,6 +20070,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libffi', nix_libffi),
   ('libfido2', nix_libfido2),
   ('libfilezilla', nix_libfilezilla),
+  ('libfolia', nix_libfolia),
   ('libfontenc', nix_libfontenc),
   ('libfprint', nix_libfprint),
   ('libfprint-tod', nix_libfprint_tod),
@@ -20190,6 +20248,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libpsm2', nix_libpsm2),
   ('libpst', nix_libpst),
   ('libpthread-stubs', nix_libpthread_stubs),
+  ('libptytty', nix_libptytty),
   ('libpulseaudio', nix_libpulseaudio),
   ('libpwquality', nix_libpwquality),
   ('libqb', nix_libqb),
@@ -20261,6 +20320,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libsub', nix_libsub),
   ('libsysprof-capture', nix_libsysprof_capture),
   ('libsystemtap', nix_libsystemtap),
+  ('libtar', nix_libtar),
   ('libtasn1', nix_libtasn1),
   ('libtatsu', nix_libtatsu),
   ('libthai', nix_libthai),
@@ -20520,6 +20580,7 @@ PACKAGES: Map[str, Package] = Map([
   ('maxminddb', nix_maxminddb),
   ('mbedtls', nix_mbedtls),
   ('mbelib', nix_mbelib),
+  ('mbt', nix_mbt),
   ('mccabe', nix_mccabe),
   ('mcl-cpp-utility-lib', nix_mcl_cpp_utility_lib),
   ('mcp', nix_mcp),
@@ -20794,6 +20855,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nuspell', nix_nuspell),
   ('nv-codec-headers', nix_nv_codec_headers),
   ('nv-codec-headers-11.1.5.2', nix_nv_codec_headers_11_1_5_2),
+  ('nv-codec-headers-9.1.23.1', nix_nv_codec_headers_9_1_23_1),
   ('nvim-hs', nix_nvim_hs),
   ('nvim-hs-contrib', nix_nvim_hs_contrib),
   ('oaknut', nix_oaknut),
@@ -21407,6 +21469,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qrcode', nix_qrcode),
   ('qrencode', nix_qrencode),
   ('qrtr', nix_qrtr),
+  ('qscintilla-qt5', nix_qscintilla_qt5),
   ('qt3d', nix_qt3d),
   ('qt5compat', nix_qt5compat),
   ('qtbase', nix_qtbase),
@@ -21555,6 +21618,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ripgrep', nix_ripgrep),
   ('rizin', nix_rizin),
   ('rjsmin', nix_rjsmin),
+  ('rlwrap', nix_rlwrap),
   ('rnnoise', nix_rnnoise),
   ('robin-hood-hashing', nix_robin_hood_hashing),
   ('robin-map', nix_robin_map),
@@ -22038,8 +22102,10 @@ PACKAGES: Map[str, Package] = Map([
   ('threadweaver', nix_threadweaver),
   ('thrift', nix_thrift),
   ('tibs', nix_tibs),
+  ('ticcutils', nix_ticcutils),
   ('tie', nix_tie),
   ('tiledb', nix_tiledb),
+  ('timbl', nix_timbl),
   ('time-compat', nix_time_compat),
   ('time-hourglass', nix_time_hourglass),
   ('time-locale-compat', nix_time_locale_compat),
@@ -22156,6 +22222,8 @@ PACKAGES: Map[str, Package] = Map([
   ('uchardet', nix_uchardet),
   ('ucl', nix_ucl),
   ('ucommon', nix_ucommon),
+  ('ucto', nix_ucto),
+  ('uctodata', nix_uctodata),
   ('ucx', nix_ucx),
   ('udisks', nix_udisks),
   ('udns', nix_udns),
