@@ -8753,8 +8753,32 @@ from sods_packages.imported.nix_git_credential_keepassxc import nix_git_credenti
 from sods_packages.imported.nix_git_credential_manager import nix_git_credential_manager
 from sods_packages.imported.nix_git_credential_oauth import nix_git_credential_oauth
 from sods_packages.imported.nix_git_credential_outlook import nix_git_credential_outlook
+from sods_packages.imported.nix_git_credential_yahoo import nix_git_credential_yahoo
+from sods_packages.imported.nix_git_crypt import nix_git_crypt
+from sods_packages.imported.nix_git_delete_merged_branches import nix_git_delete_merged_branches
+from sods_packages.imported.nix_git_dive import nix_git_dive
+from sods_packages.imported.nix_git_dumper import nix_git_dumper
+from sods_packages.imported.nix_git_extras import nix_git_extras
+from sods_packages.imported.nix_git_fast_export import nix_git_fast_export
+from sods_packages.imported.nix_git_filter_repo import nix_git_filter_repo
+from sods_packages.imported.nix_git_fire import nix_git_fire
+from sods_packages.imported.nix_git_fixup import nix_git_fixup
+from sods_packages.imported.nix_git_ftp import nix_git_ftp
+from sods_packages.imported.nix_git_gamble import nix_git_gamble
+from sods_packages.imported.nix_git_get import nix_git_get
+from sods_packages.imported.nix_git_gone import nix_git_gone
+from sods_packages.imported.nix_git_gr import nix_git_gr
+from sods_packages.imported.nix_git_graph import nix_git_graph
+from sods_packages.imported.nix_git_hound import nix_git_hound
+from sods_packages.imported.nix_git_hub import nix_git_hub
+from sods_packages.imported.nix_git_identity import nix_git_identity
+from sods_packages.imported.nix_git_igitt import nix_git_igitt
+from sods_packages.imported.nix_git_ignore import nix_git_ignore
+from sods_packages.imported.nix_git_imerge import nix_git_imerge
 from sods_packages.imported.nix_git_lfs import nix_git_lfs
 from sods_packages.imported.nix_git_minimal import nix_git_minimal
+from sods_packages.imported.nix_git_with_svn import nix_git_with_svn
+from sods_packages.imported.nix_git_fame import nix_git_fame
 from sods_packages.imported.nix_gitdb import nix_gitdb
 from sods_packages.imported.nix_githash import nix_githash
 from sods_packages.imported.nix_gitpython import nix_gitpython
@@ -20889,8 +20913,32 @@ PACKAGES: Map[str, Package] = Map([
   ('git-credential-manager', nix_git_credential_manager),
   ('git-credential-oauth', nix_git_credential_oauth),
   ('git-credential-outlook', nix_git_credential_outlook),
+  ('git-credential-yahoo', nix_git_credential_yahoo),
+  ('git-crypt', nix_git_crypt),
+  ('git-delete-merged-branches', nix_git_delete_merged_branches),
+  ('git-dive', nix_git_dive),
+  ('git-dumper', nix_git_dumper),
+  ('git-extras', nix_git_extras),
+  ('git-fast-export', nix_git_fast_export),
+  ('git-filter-repo', nix_git_filter_repo),
+  ('git-fire', nix_git_fire),
+  ('git-fixup', nix_git_fixup),
+  ('git-ftp', nix_git_ftp),
+  ('git-gamble', nix_git_gamble),
+  ('git-get', nix_git_get),
+  ('git-gone', nix_git_gone),
+  ('git-gr', nix_git_gr),
+  ('git-graph', nix_git_graph),
+  ('git-hound', nix_git_hound),
+  ('git-hub', nix_git_hub),
+  ('git-identity', nix_git_identity),
+  ('git-igitt', nix_git_igitt),
+  ('git-ignore', nix_git_ignore),
+  ('git-imerge', nix_git_imerge),
   ('git-lfs', nix_git_lfs),
   ('git-minimal', nix_git_minimal),
+  ('git-with-svn', nix_git_with_svn),
+  ('git_fame', nix_git_fame),
   ('gitdb', nix_gitdb),
   ('githash', nix_githash),
   ('gitpython', nix_gitpython),
