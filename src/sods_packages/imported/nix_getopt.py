@@ -14,6 +14,7 @@ nix_getopt = package(
     url='https://frodo.looijaard.name/system/files/software/getopt/getopt-1.1.6.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Parses command-line arguments from shell scripts',
   home_page='https://frodo.looijaard.name/project/getopt',

@@ -8450,7 +8450,25 @@ from sods_packages.imported.nix_gephgui_wry import nix_gephgui_wry
 from sods_packages.imported.nix_gephi import nix_gephi
 from sods_packages.imported.nix_gerbera import nix_gerbera
 from sods_packages.imported.nix_gerbil import nix_gerbil
+from sods_packages.imported.nix_gerbolyze import nix_gerbolyze
+from sods_packages.imported.nix_gerbv import nix_gerbv
+from sods_packages.imported.nix_germinal import nix_germinal
+from sods_packages.imported.nix_gerrit import nix_gerrit
+from sods_packages.imported.nix_gerrit_queue import nix_gerrit_queue
+from sods_packages.imported.nix_gersemi import nix_gersemi
+from sods_packages.imported.nix_get_google_fonts import nix_get_google_fonts
+from sods_packages.imported.nix_get_graphql_schema import nix_get_graphql_schema
+from sods_packages.imported.nix_get_iplayer import nix_get_iplayer
+from sods_packages.imported.nix_getdata import nix_getdata
+from sods_packages.imported.nix_getdns import nix_getdns
+from sods_packages.imported.nix_getdp import nix_getdp
+from sods_packages.imported.nix_geteduroam import nix_geteduroam
+from sods_packages.imported.nix_geteduroam_cli import nix_geteduroam_cli
+from sods_packages.imported.nix_geteltorito import nix_geteltorito
+from sods_packages.imported.nix_geticons import nix_geticons
+from sods_packages.imported.nix_getmail6 import nix_getmail6
 from sods_packages.imported.nix_getopt import nix_getopt
+from sods_packages.imported.nix_getoptions import nix_getoptions
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_gettext_1_07 import nix_gettext_1_07
 from sods_packages.imported.nix_gevent import nix_gevent
@@ -9011,6 +9029,7 @@ from sods_packages.imported.nix_krb5 import nix_krb5
 from sods_packages.imported.nix_kronosnet import nix_kronosnet
 from sods_packages.imported.nix_krunner import nix_krunner
 from sods_packages.imported.nix_kservice import nix_kservice
+from sods_packages.imported.nix_ksh import nix_ksh
 from sods_packages.imported.nix_kstatusnotifieritem import nix_kstatusnotifieritem
 from sods_packages.imported.nix_ksvg import nix_ksvg
 from sods_packages.imported.nix_ktexteditor import nix_ktexteditor
@@ -10985,6 +11004,7 @@ from sods_packages.imported.nix_sharutils import nix_sharutils
 from sods_packages.imported.nix_shell import nix_shell
 from sods_packages.imported.nix_shell_escape import nix_shell_escape
 from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_shellspec import nix_shellspec
 from sods_packages.imported.nix_sherpa_onnx import nix_sherpa_onnx
 from sods_packages.imported.nix_shiboken6 import nix_shiboken6
 from sods_packages.imported.nix_shiboken6_generator import nix_shiboken6_generator
@@ -11728,6 +11748,7 @@ from sods_packages.imported.nix_yarl import nix_yarl
 from sods_packages.imported.nix_yarn import nix_yarn
 from sods_packages.imported.nix_yarn_berry import nix_yarn_berry
 from sods_packages.imported.nix_yascreen import nix_yascreen
+from sods_packages.imported.nix_yash import nix_yash
 from sods_packages.imported.nix_yasm import nix_yasm
 from sods_packages.imported.nix_yaxmldiff import nix_yaxmldiff
 from sods_packages.imported.nix_yelp_tools import nix_yelp_tools
@@ -20231,7 +20252,25 @@ PACKAGES: Map[str, Package] = Map([
   ('gephi', nix_gephi),
   ('gerbera', nix_gerbera),
   ('gerbil', nix_gerbil),
+  ('gerbolyze', nix_gerbolyze),
+  ('gerbv', nix_gerbv),
+  ('germinal', nix_germinal),
+  ('gerrit', nix_gerrit),
+  ('gerrit-queue', nix_gerrit_queue),
+  ('gersemi', nix_gersemi),
+  ('get-google-fonts', nix_get_google_fonts),
+  ('get-graphql-schema', nix_get_graphql_schema),
+  ('get_iplayer', nix_get_iplayer),
+  ('getdata', nix_getdata),
+  ('getdns', nix_getdns),
+  ('getdp', nix_getdp),
+  ('geteduroam', nix_geteduroam),
+  ('geteduroam-cli', nix_geteduroam_cli),
+  ('geteltorito', nix_geteltorito),
+  ('geticons', nix_geticons),
+  ('getmail6', nix_getmail6),
   ('getopt', nix_getopt),
+  ('getoptions', nix_getoptions),
   ('gettext', nix_gettext),
   ('gettext-1.07', nix_gettext_1_07),
   ('gevent', nix_gevent),
@@ -20792,6 +20831,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kronosnet', nix_kronosnet),
   ('krunner', nix_krunner),
   ('kservice', nix_kservice),
+  ('ksh', nix_ksh),
   ('kstatusnotifieritem', nix_kstatusnotifieritem),
   ('ksvg', nix_ksvg),
   ('ktexteditor', nix_ktexteditor),
@@ -22766,6 +22806,7 @@ PACKAGES: Map[str, Package] = Map([
   ('shell', nix_shell),
   ('shell-escape', nix_shell_escape),
   ('shellingham', nix_shellingham),
+  ('shellspec', nix_shellspec),
   ('sherpa-onnx', nix_sherpa_onnx),
   ('shiboken6', nix_shiboken6),
   ('shiboken6-generator', nix_shiboken6_generator),
@@ -23509,6 +23550,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yarn', nix_yarn),
   ('yarn-berry', nix_yarn_berry),
   ('yascreen', nix_yascreen),
+  ('yash', nix_yash),
   ('yasm', nix_yasm),
   ('yaxmldiff', nix_yaxmldiff),
   ('yelp-tools', nix_yelp_tools),
