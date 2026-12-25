@@ -9768,7 +9768,28 @@ from sods_packages.imported.nix_gource import nix_gource
 from sods_packages.imported.nix_govc import nix_govc
 from sods_packages.imported.nix_govee2mqtt import nix_govee2mqtt
 from sods_packages.imported.nix_goverlay import nix_goverlay
+from sods_packages.imported.nix_govers import nix_govers
+from sods_packages.imported.nix_goverter import nix_goverter
+from sods_packages.imported.nix_goverview import nix_goverview
+from sods_packages.imported.nix_govulncheck import nix_govulncheck
+from sods_packages.imported.nix_gow import nix_gow
+from sods_packages.imported.nix_gowall import nix_gowall
+from sods_packages.imported.nix_gowebly import nix_gowebly
+from sods_packages.imported.nix_gowitness import nix_gowitness
+from sods_packages.imported.nix_gowrap import nix_gowrap
+from sods_packages.imported.nix_gox import nix_gox
+from sods_packages.imported.nix_goxel import nix_goxel
+from sods_packages.imported.nix_goxlr_utility import nix_goxlr_utility
+from sods_packages.imported.nix_gp_saml_gui import nix_gp_saml_gui
+from sods_packages.imported.nix_gp2c import nix_gp2c
+from sods_packages.imported.nix_gpa import nix_gpa
 from sods_packages.imported.nix_gpac import nix_gpac
+from sods_packages.imported.nix_gpart import nix_gpart
+from sods_packages.imported.nix_gparted import nix_gparted
+from sods_packages.imported.nix_gpaste import nix_gpaste
+from sods_packages.imported.nix_gpauth import nix_gpauth
+from sods_packages.imported.nix_gpclient import nix_gpclient
+from sods_packages.imported.nix_gpd_pocket_4_pipewire import nix_gpd_pocket_4_pipewire
 from sods_packages.imported.nix_gperf import nix_gperf
 from sods_packages.imported.nix_gperftools import nix_gperftools
 from sods_packages.imported.nix_gpg import nix_gpg
@@ -23020,7 +23041,28 @@ PACKAGES: Map[str, Package] = Map([
   ('govc', nix_govc),
   ('govee2mqtt', nix_govee2mqtt),
   ('goverlay', nix_goverlay),
+  ('govers', nix_govers),
+  ('goverter', nix_goverter),
+  ('goverview', nix_goverview),
+  ('govulncheck', nix_govulncheck),
+  ('gow', nix_gow),
+  ('gowall', nix_gowall),
+  ('gowebly', nix_gowebly),
+  ('gowitness', nix_gowitness),
+  ('gowrap', nix_gowrap),
+  ('gox', nix_gox),
+  ('goxel', nix_goxel),
+  ('goxlr-utility', nix_goxlr_utility),
+  ('gp-saml-gui', nix_gp_saml_gui),
+  ('gp2c', nix_gp2c),
+  ('gpa', nix_gpa),
   ('gpac', nix_gpac),
+  ('gpart', nix_gpart),
+  ('gparted', nix_gparted),
+  ('gpaste', nix_gpaste),
+  ('gpauth', nix_gpauth),
+  ('gpclient', nix_gpclient),
+  ('gpd-pocket-4-pipewire', nix_gpd_pocket_4_pipewire),
   ('gperf', nix_gperf),
   ('gperftools', nix_gperftools),
   ('gpg', nix_gpg),
