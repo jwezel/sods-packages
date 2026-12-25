@@ -41788,6 +41788,7 @@
   },
   "electron": {
     "aliases": [
+      "electron",
       "electron_41",
       "electron_41-bin",
       "electron_43-bin",
