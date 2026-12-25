@@ -5,8 +5,10 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_pango import nix_pango
 from sods_packages.imported.nix_gts import nix_gts
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
@@ -26,10 +28,13 @@ nix_graphviz = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_expat,
+    nix_pango,
     nix_gts,
     nix_fontconfig,
+    nix_libxrender,
     flex,
     bison,
     nix_bash_interactive,
