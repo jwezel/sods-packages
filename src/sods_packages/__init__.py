@@ -8110,8 +8110,25 @@ from sods_packages.imported.nix_fx_cast_bridge import nix_fx_cast_bridge
 from sods_packages.imported.nix_fx_sh import nix_fx_sh
 from sods_packages.imported.nix_fxlinuxprint import nix_fxlinuxprint
 from sods_packages.imported.nix_fxlinuxprintutil import nix_fxlinuxprintutil
+from sods_packages.imported.nix_fyi import nix_fyi
+from sods_packages.imported.nix_fyne import nix_fyne
 from sods_packages.imported.nix_fypp import nix_fypp
+from sods_packages.imported.nix_fzf import nix_fzf
+from sods_packages.imported.nix_fzf_git_sh import nix_fzf_git_sh
+from sods_packages.imported.nix_fzf_make import nix_fzf_make
+from sods_packages.imported.nix_fzf_obc import nix_fzf_obc
+from sods_packages.imported.nix_fzf_preview import nix_fzf_preview
+from sods_packages.imported.nix_fzf_zsh_plugin import nix_fzf_zsh_plugin
 from sods_packages.imported.nix_fzssh import nix_fzssh
+from sods_packages.imported.nix_fzy import nix_fzy
+from sods_packages.imported.nix_g_ls import nix_g_ls
+from sods_packages.imported.nix_g_wrap import nix_g_wrap
+from sods_packages.imported.nix_g15daemon import nix_g15daemon
+from sods_packages.imported.nix_g203_led import nix_g203_led
+from sods_packages.imported.nix_g2o import nix_g2o
+from sods_packages.imported.nix_g3kb_switch import nix_g3kb_switch
+from sods_packages.imported.nix_g3proxy import nix_g3proxy
+from sods_packages.imported.nix_g810_led import nix_g810_led
 from sods_packages.imported.nix_game_music_emu import nix_game_music_emu
 from sods_packages.imported.nix_gamemode import nix_gamemode
 from sods_packages.imported.nix_gamescope import nix_gamescope
@@ -8327,6 +8344,7 @@ from sods_packages.imported.nix_gtts_token import nix_gtts_token
 from sods_packages.imported.nix_gucharmap import nix_gucharmap
 from sods_packages.imported.nix_guile import nix_guile
 from sods_packages.imported.nix_guile_gcrypt import nix_guile_gcrypt
+from sods_packages.imported.nix_guile_lib import nix_guile_lib
 from sods_packages.imported.nix_guile_lzma import nix_guile_lzma
 from sods_packages.imported.nix_guile_quickcheck import nix_guile_quickcheck
 from sods_packages.imported.nix_gumbo import nix_gumbo
@@ -8905,6 +8923,8 @@ from sods_packages.imported.nix_libfreeaptx import nix_libfreeaptx
 from sods_packages.imported.nix_libftdi import nix_libftdi
 from sods_packages.imported.nix_libftdi_0_20 import nix_libftdi_0_20
 from sods_packages.imported.nix_libfyaml import nix_libfyaml
+from sods_packages.imported.nix_libg15 import nix_libg15
+from sods_packages.imported.nix_libg15render import nix_libg15render
 from sods_packages.imported.nix_libgccjit import nix_libgccjit
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
 from sods_packages.imported.nix_libgdiplus import nix_libgdiplus
@@ -9081,6 +9101,7 @@ from sods_packages.imported.nix_libptytty import nix_libptytty
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_libpwquality import nix_libpwquality
 from sods_packages.imported.nix_libqb import nix_libqb
+from sods_packages.imported.nix_libqglviewer import nix_libqglviewer
 from sods_packages.imported.nix_libqmi import nix_libqmi
 from sods_packages.imported.nix_libqmi_1_38_0 import nix_libqmi_1_38_0
 from sods_packages.imported.nix_libqrtr_glib import nix_libqrtr_glib
@@ -19554,8 +19575,25 @@ PACKAGES: Map[str, Package] = Map([
   ('fx-sh', nix_fx_sh),
   ('fxlinuxprint', nix_fxlinuxprint),
   ('fxlinuxprintutil', nix_fxlinuxprintutil),
+  ('fyi', nix_fyi),
+  ('fyne', nix_fyne),
   ('fypp', nix_fypp),
+  ('fzf', nix_fzf),
+  ('fzf-git-sh', nix_fzf_git_sh),
+  ('fzf-make', nix_fzf_make),
+  ('fzf-obc', nix_fzf_obc),
+  ('fzf-preview', nix_fzf_preview),
+  ('fzf-zsh-plugin', nix_fzf_zsh_plugin),
   ('fzssh', nix_fzssh),
+  ('fzy', nix_fzy),
+  ('g-ls', nix_g_ls),
+  ('g-wrap', nix_g_wrap),
+  ('g15daemon', nix_g15daemon),
+  ('g203-led', nix_g203_led),
+  ('g2o', nix_g2o),
+  ('g3kb-switch', nix_g3kb_switch),
+  ('g3proxy', nix_g3proxy),
+  ('g810-led', nix_g810_led),
   ('game-music-emu', nix_game_music_emu),
   ('gamemode', nix_gamemode),
   ('gamescope', nix_gamescope),
@@ -19771,6 +19809,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gucharmap', nix_gucharmap),
   ('guile', nix_guile),
   ('guile-gcrypt', nix_guile_gcrypt),
+  ('guile-lib', nix_guile_lib),
   ('guile-lzma', nix_guile_lzma),
   ('guile-quickcheck', nix_guile_quickcheck),
   ('gumbo', nix_gumbo),
@@ -20349,6 +20388,8 @@ PACKAGES: Map[str, Package] = Map([
   ('libftdi', nix_libftdi),
   ('libftdi-0.20', nix_libftdi_0_20),
   ('libfyaml', nix_libfyaml),
+  ('libg15', nix_libg15),
+  ('libg15render', nix_libg15render),
   ('libgccjit', nix_libgccjit),
   ('libgcrypt', nix_libgcrypt),
   ('libgdiplus', nix_libgdiplus),
@@ -20525,6 +20566,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libpulseaudio', nix_libpulseaudio),
   ('libpwquality', nix_libpwquality),
   ('libqb', nix_libqb),
+  ('libqglviewer', nix_libqglviewer),
   ('libqmi', nix_libqmi),
   ('libqmi-1.38.0', nix_libqmi_1_38_0),
   ('libqrtr-glib', nix_libqrtr_glib),
