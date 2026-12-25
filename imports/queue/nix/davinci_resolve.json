@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "davinci-resolve",
   "error": "davinci-resolve: missing source metadata",
+  "last_triage_error": "davinci-resolve is a source-less FHS binary wrapper (buildFHSEnv over an unfree .run installer). Its source is a runCommandLocal that dynamically obtains a download URL from Blackmagic's registration API with no static upstream URL or hash; importer retry still reports missing source metadata. Needs manual packaging of the proprietary binary source.",
   "metadata": {
     "attr": "davinci-resolve",
     "availableOnHost": true,
@@ -49,5 +51,5 @@
     "version": "21.2.1"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
