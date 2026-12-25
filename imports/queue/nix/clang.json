@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "clang",
   "error": "clang-wrapper: missing source metadata",
+  "last_triage_error": "clang-21.1.8: converted from source build to compact manual package using the official upstream LLVM-21.1.8-Linux-X64.tar.xz release (verified upstream URL and sha256); also fixed bluez-headers header-only phases in the package repo. Remaining: finish unpacking/copying the 2GB release into the SODS store and run the offline test suite. The clang build was still packaging at session end.",
   "metadata": {
     "attr": "clang-wrapper",
     "availableOnHost": true,
