@@ -39791,6 +39791,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dxx_rebirth"
   },
+  "dyalog": {
+    "attr": "dyalog",
+    "module": "nix_dyalog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dyalog"
+  },
   "dydisnix": {
     "attr": "dydisnix",
     "module": "nix_dydisnix",

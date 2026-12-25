@@ -6524,6 +6524,7 @@ from sods_packages.imported.nix_dwz import nix_dwz
 from sods_packages.imported.nix_dxa import nix_dxa
 from sods_packages.imported.nix_dxvk import nix_dxvk
 from sods_packages.imported.nix_dxx_rebirth import nix_dxx_rebirth
+from sods_packages.imported.nix_dyalog import nix_dyalog
 from sods_packages.imported.nix_dydisnix import nix_dydisnix
 from sods_packages.imported.nix_dyff import nix_dyff
 from sods_packages.imported.nix_dylib import nix_dylib
@@ -17938,6 +17939,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dxa', nix_dxa),
   ('dxvk', nix_dxvk),
   ('dxx-rebirth', nix_dxx_rebirth),
+  ('dyalog', nix_dyalog),
   ('dydisnix', nix_dydisnix),
   ('dyff', nix_dyff),
   ('dylib', nix_dylib),
