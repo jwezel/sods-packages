@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "d1x-rebirth-full",
   "error": "d1x-rebirth-full: missing source metadata",
+  "last_triage_error": "d1x-rebirth-full is a wrapper around dxx-rebirth plus descent1-assets; descent1-assets uses requireFile for the unfree GOG installer setup_descent12_2.0.0.7.exe with no fetchable URL (queued descent1-assets is source-unavailable), so the required dependency cannot be provided as a SODS package",
   "metadata": {
     "attr": "d1x-rebirth-full",
     "availableOnHost": true,
@@ -95,5 +97,5 @@
     "version": "2.0.0.7"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
