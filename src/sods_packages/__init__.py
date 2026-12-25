@@ -4791,6 +4791,7 @@ from sods_packages.imported.nix_clib import nix_clib
 from sods_packages.imported.nix_click import nix_click
 from sods_packages.imported.nix_click_8_5_1 import nix_click_8_5_1
 from sods_packages.imported.nix_click_didyoumean import nix_click_didyoumean
+from sods_packages.imported.nix_click_log import nix_click_log
 from sods_packages.imported.nix_click_plugins import nix_click_plugins
 from sods_packages.imported.nix_clickable import nix_clickable
 from sods_packages.imported.nix_clickclack import nix_clickclack
@@ -6122,6 +6123,7 @@ from sods_packages.imported.nix_dependency_track_exporter import nix_dependency_
 from sods_packages.imported.nix_deploy_rs import nix_deploy_rs
 from sods_packages.imported.nix_deployer import nix_deployer
 from sods_packages.imported.nix_depot_cli import nix_depot_cli
+from sods_packages.imported.nix_depot_tools import nix_depot_tools
 from sods_packages.imported.nix_depotdownloader import nix_depotdownloader
 from sods_packages.imported.nix_depr import nix_depr
 from sods_packages.imported.nix_deprecated import nix_deprecated
@@ -8624,6 +8626,7 @@ from sods_packages.imported.nix_gcfflasher import nix_gcfflasher
 from sods_packages.imported.nix_gci import nix_gci
 from sods_packages.imported.nix_gcl import nix_gcl
 from sods_packages.imported.nix_gcli import nix_gcli
+from sods_packages.imported.nix_gclient2nix import nix_gclient2nix
 from sods_packages.imported.nix_gcolor3 import nix_gcolor3
 from sods_packages.imported.nix_gcompris import nix_gcompris
 from sods_packages.imported.nix_gcov2lcov import nix_gcov2lcov
@@ -11376,6 +11379,7 @@ from sods_packages.imported.nix_numba import nix_numba
 from sods_packages.imported.nix_numexpr import nix_numexpr
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_numsa import nix_numsa
+from sods_packages.imported.nix_nurl import nix_nurl
 from sods_packages.imported.nix_nuspell import nix_nuspell
 from sods_packages.imported.nix_nv_codec_headers import nix_nv_codec_headers
 from sods_packages.imported.nix_nv_codec_headers_11_1_5_2 import nix_nv_codec_headers_11_1_5_2
@@ -11529,6 +11533,7 @@ from sods_packages.imported.nix_openslide import nix_openslide
 from sods_packages.imported.nix_opensp import nix_opensp
 from sods_packages.imported.nix_openssh import nix_openssh
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_openssl_gclient import nix_openssl_gclient
 from sods_packages.imported.nix_openstep_plist import nix_openstep_plist
 from sods_packages.imported.nix_opensubdiv import nix_opensubdiv
 from sods_packages.imported.nix_opentelemetry_api import nix_opentelemetry_api
@@ -18082,6 +18087,7 @@ PACKAGES: Map[str, Package] = Map([
   ('click', nix_click),
   ('click-8.5.1', nix_click_8_5_1),
   ('click-didyoumean', nix_click_didyoumean),
+  ('click-log', nix_click_log),
   ('click-plugins', nix_click_plugins),
   ('clickable', nix_clickable),
   ('clickclack', nix_clickclack),
@@ -19413,6 +19419,7 @@ PACKAGES: Map[str, Package] = Map([
   ('deploy-rs', nix_deploy_rs),
   ('deployer', nix_deployer),
   ('depot-cli', nix_depot_cli),
+  ('depot-tools', nix_depot_tools),
   ('depotdownloader', nix_depotdownloader),
   ('depr', nix_depr),
   ('deprecated', nix_deprecated),
@@ -21915,6 +21922,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gci', nix_gci),
   ('gcl', nix_gcl),
   ('gcli', nix_gcli),
+  ('gclient2nix', nix_gclient2nix),
   ('gcolor3', nix_gcolor3),
   ('gcompris', nix_gcompris),
   ('gcov2lcov', nix_gcov2lcov),
@@ -24667,6 +24675,7 @@ PACKAGES: Map[str, Package] = Map([
   ('numexpr', nix_numexpr),
   ('numpy', nix_numpy),
   ('numsa', nix_numsa),
+  ('nurl', nix_nurl),
   ('nuspell', nix_nuspell),
   ('nv-codec-headers', nix_nv_codec_headers),
   ('nv-codec-headers-11.1.5.2', nix_nv_codec_headers_11_1_5_2),
@@ -24820,6 +24829,7 @@ PACKAGES: Map[str, Package] = Map([
   ('opensp', nix_opensp),
   ('openssh', nix_openssh),
   ('openssl', nix_openssl),
+  ('openssl-gclient', nix_openssl_gclient),
   ('openstep-plist', nix_openstep_plist),
   ('opensubdiv', nix_opensubdiv),
   ('opentelemetry-api', nix_opentelemetry_api),
