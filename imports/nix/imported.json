@@ -43563,11 +43563,144 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fcast_receiver"
   },
+  "fceux": {
+    "aliases": [
+      "fceux-qt5",
+      "fceux-qt6"
+    ],
+    "attr": "fceux",
+    "module": "nix_fceux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fceux"
+  },
   "fcft": {
-    "attr": "dependency:/nix/store/5i69wfg2s47n7jjislrzcxnqsww4fl0k-fcft-3.3.3.drv",
+    "attr": "fcft",
     "module": "nix_fcft",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fcft"
+  },
+  "fcgi": {
+    "attr": "fcgi",
+    "module": "nix_fcgi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcgi"
+  },
+  "fcgiwrap": {
+    "attr": "fcgiwrap",
+    "module": "nix_fcgiwrap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcgiwrap"
+  },
+  "fcitx5": {
+    "attr": "fcitx5",
+    "module": "nix_fcitx5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5"
+  },
+  "fcitx5-anthy": {
+    "attr": "fcitx5-anthy",
+    "module": "nix_fcitx5_anthy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_anthy"
+  },
+  "fcitx5-areca": {
+    "attr": "fcitx5-areca",
+    "module": "nix_fcitx5_areca",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_areca"
+  },
+  "fcitx5-array": {
+    "attr": "fcitx5-array",
+    "module": "nix_fcitx5_array",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_array"
+  },
+  "fcitx5-bamboo": {
+    "attr": "fcitx5-bamboo",
+    "module": "nix_fcitx5_bamboo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_bamboo"
+  },
+  "fcitx5-black-simplicity": {
+    "attr": "fcitx5-black-simplicity",
+    "module": "nix_fcitx5_black_simplicity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_black_simplicity"
+  },
+  "fcitx5-chewing": {
+    "attr": "fcitx5-chewing",
+    "module": "nix_fcitx5_chewing",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_chewing"
+  },
+  "fcitx5-fluent": {
+    "attr": "fcitx5-fluent",
+    "module": "nix_fcitx5_fluent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_fluent"
+  },
+  "fcitx5-gtk": {
+    "attr": "fcitx5-gtk",
+    "module": "nix_fcitx5_gtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_gtk"
+  },
+  "fcitx5-hangul": {
+    "attr": "fcitx5-hangul",
+    "module": "nix_fcitx5_hangul",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_hangul"
+  },
+  "fcitx5-inflex-themes": {
+    "attr": "fcitx5-inflex-themes",
+    "module": "nix_fcitx5_inflex_themes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_inflex_themes"
+  },
+  "fcitx5-lotus": {
+    "attr": "fcitx5-lotus",
+    "module": "nix_fcitx5_lotus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_lotus"
+  },
+  "fcitx5-lua": {
+    "attr": "fcitx5-lua",
+    "module": "nix_fcitx5_lua",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_lua"
+  },
+  "fcitx5-m17n": {
+    "attr": "fcitx5-m17n",
+    "module": "nix_fcitx5_m17n",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_m17n"
+  },
+  "fcitx5-material-color": {
+    "attr": "fcitx5-material-color",
+    "module": "nix_fcitx5_material_color",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_material_color"
+  },
+  "fcitx5-mcbopomofo": {
+    "attr": "fcitx5-mcbopomofo",
+    "module": "nix_fcitx5_mcbopomofo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_mcbopomofo"
+  },
+  "fcitx5-mellow-themes": {
+    "attr": "fcitx5-mellow-themes",
+    "module": "nix_fcitx5_mellow_themes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_mellow_themes"
+  },
+  "fcitx5-mozc": {
+    "aliases": [
+      "fcitx5-mozc-ut"
+    ],
+    "attr": "fcitx5-mozc",
+    "module": "nix_fcitx5_mozc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fcitx5_mozc"
   },
   "fcl": {
     "attr": "dependency:/nix/store/p2y2ca5xsmp303ndwm5mbbifz1wy72d2-fcl-0.7.0.drv",
@@ -43652,6 +43785,12 @@
     "module": "nix_ffmpeg_7_1_6",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ffmpeg_7_1_6"
+  },
+  "ffmpeg-8.1.3": {
+    "attr": "dependency:/nix/store/g7ajpdk25cvzn1xaqikvb0aada7a2wvc-ffmpeg-8.1.3.drv",
+    "module": "nix_ffmpeg_8_1_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffmpeg_8_1_3"
   },
   "ffmpeg-9.0.2": {
     "attr": "dependency:/nix/store/z4h9j6h3gb126p34l347zb5ba1bw68bj-ffmpeg-9.0.2.drv",
@@ -48972,6 +49111,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libhandy"
   },
+  "libhangul": {
+    "attr": "dependency:/nix/store/xrp9l6hlzw3xs957si0vzfij1wry1nll-libhangul-0.2.0.drv",
+    "module": "nix_libhangul",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libhangul"
+  },
   "libharu": {
     "attr": "dependency:/nix/store/q2z9f7iyyqpbnn4rzslfqgsss74pcr64-libharu-2.4.6.drv",
     "module": "nix_libharu",
@@ -51227,6 +51372,12 @@
     "module": "nix_lua_5_4_9",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lua_5_4_9"
+  },
+  "lua-5.5.1": {
+    "attr": "dependency:/nix/store/577zsl6wiqszk8i12g4jsg07iq97sija-lua-5.5.1.drv",
+    "module": "nix_lua_5_5_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lua_5_5_1"
   },
   "lua-arbitrary": {
     "attr": "dependency:/nix/store/0q4bx3xlmzkz5n2l4ybqc5hzs8x7di70-lua-arbitrary-1.0.1.2.drv",

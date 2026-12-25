@@ -7135,7 +7135,28 @@ from sods_packages.imported.nix_fbv import nix_fbv
 from sods_packages.imported.nix_fbvnc import nix_fbvnc
 from sods_packages.imported.nix_fcast_client import nix_fcast_client
 from sods_packages.imported.nix_fcast_receiver import nix_fcast_receiver
+from sods_packages.imported.nix_fceux import nix_fceux
 from sods_packages.imported.nix_fcft import nix_fcft
+from sods_packages.imported.nix_fcgi import nix_fcgi
+from sods_packages.imported.nix_fcgiwrap import nix_fcgiwrap
+from sods_packages.imported.nix_fcitx5 import nix_fcitx5
+from sods_packages.imported.nix_fcitx5_anthy import nix_fcitx5_anthy
+from sods_packages.imported.nix_fcitx5_areca import nix_fcitx5_areca
+from sods_packages.imported.nix_fcitx5_array import nix_fcitx5_array
+from sods_packages.imported.nix_fcitx5_bamboo import nix_fcitx5_bamboo
+from sods_packages.imported.nix_fcitx5_black_simplicity import nix_fcitx5_black_simplicity
+from sods_packages.imported.nix_fcitx5_chewing import nix_fcitx5_chewing
+from sods_packages.imported.nix_fcitx5_fluent import nix_fcitx5_fluent
+from sods_packages.imported.nix_fcitx5_gtk import nix_fcitx5_gtk
+from sods_packages.imported.nix_fcitx5_hangul import nix_fcitx5_hangul
+from sods_packages.imported.nix_fcitx5_inflex_themes import nix_fcitx5_inflex_themes
+from sods_packages.imported.nix_fcitx5_lotus import nix_fcitx5_lotus
+from sods_packages.imported.nix_fcitx5_lua import nix_fcitx5_lua
+from sods_packages.imported.nix_fcitx5_m17n import nix_fcitx5_m17n
+from sods_packages.imported.nix_fcitx5_material_color import nix_fcitx5_material_color
+from sods_packages.imported.nix_fcitx5_mcbopomofo import nix_fcitx5_mcbopomofo
+from sods_packages.imported.nix_fcitx5_mellow_themes import nix_fcitx5_mellow_themes
+from sods_packages.imported.nix_fcitx5_mozc import nix_fcitx5_mozc
 from sods_packages.imported.nix_fcl import nix_fcl
 from sods_packages.imported.nix_fd import nix_fd
 from sods_packages.imported.nix_fdip import nix_fdip
@@ -7150,6 +7171,7 @@ from sods_packages.imported.nix_ff7tk import nix_ff7tk
 from sods_packages.imported.nix_ffado import nix_ffado
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_ffmpeg_7_1_6 import nix_ffmpeg_7_1_6
+from sods_packages.imported.nix_ffmpeg_8_1_3 import nix_ffmpeg_8_1_3
 from sods_packages.imported.nix_ffmpeg_9_0_2 import nix_ffmpeg_9_0_2
 from sods_packages.imported.nix_ffmpeg_full import nix_ffmpeg_full
 from sods_packages.imported.nix_ffmpeg_headless import nix_ffmpeg_headless
@@ -8036,6 +8058,7 @@ from sods_packages.imported.nix_libgudev import nix_libgudev
 from sods_packages.imported.nix_libgweather import nix_libgweather
 from sods_packages.imported.nix_libgxps import nix_libgxps
 from sods_packages.imported.nix_libhandy import nix_libhandy
+from sods_packages.imported.nix_libhangul import nix_libhangul
 from sods_packages.imported.nix_libharu import nix_libharu
 from sods_packages.imported.nix_libheif import nix_libheif
 from sods_packages.imported.nix_libhubbub import nix_libhubbub
@@ -8412,6 +8435,7 @@ from sods_packages.imported.nix_lua import nix_lua
 from sods_packages.imported.nix_lua_5_1_5 import nix_lua_5_1_5
 from sods_packages.imported.nix_lua_5_2_4 import nix_lua_5_2_4
 from sods_packages.imported.nix_lua_5_4_9 import nix_lua_5_4_9
+from sods_packages.imported.nix_lua_5_5_1 import nix_lua_5_5_1
 from sods_packages.imported.nix_lua_arbitrary import nix_lua_arbitrary
 from sods_packages.imported.nix_lua_zlib import nix_lua_zlib
 from sods_packages.imported.nix_luajit import nix_luajit
@@ -17552,7 +17576,28 @@ PACKAGES: Map[str, Package] = Map([
   ('fbvnc', nix_fbvnc),
   ('fcast-client', nix_fcast_client),
   ('fcast-receiver', nix_fcast_receiver),
+  ('fceux', nix_fceux),
   ('fcft', nix_fcft),
+  ('fcgi', nix_fcgi),
+  ('fcgiwrap', nix_fcgiwrap),
+  ('fcitx5', nix_fcitx5),
+  ('fcitx5-anthy', nix_fcitx5_anthy),
+  ('fcitx5-areca', nix_fcitx5_areca),
+  ('fcitx5-array', nix_fcitx5_array),
+  ('fcitx5-bamboo', nix_fcitx5_bamboo),
+  ('fcitx5-black-simplicity', nix_fcitx5_black_simplicity),
+  ('fcitx5-chewing', nix_fcitx5_chewing),
+  ('fcitx5-fluent', nix_fcitx5_fluent),
+  ('fcitx5-gtk', nix_fcitx5_gtk),
+  ('fcitx5-hangul', nix_fcitx5_hangul),
+  ('fcitx5-inflex-themes', nix_fcitx5_inflex_themes),
+  ('fcitx5-lotus', nix_fcitx5_lotus),
+  ('fcitx5-lua', nix_fcitx5_lua),
+  ('fcitx5-m17n', nix_fcitx5_m17n),
+  ('fcitx5-material-color', nix_fcitx5_material_color),
+  ('fcitx5-mcbopomofo', nix_fcitx5_mcbopomofo),
+  ('fcitx5-mellow-themes', nix_fcitx5_mellow_themes),
+  ('fcitx5-mozc', nix_fcitx5_mozc),
   ('fcl', nix_fcl),
   ('fd', nix_fd),
   ('fdip', nix_fdip),
@@ -17567,6 +17612,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ffado', nix_ffado),
   ('ffmpeg', nix_ffmpeg),
   ('ffmpeg-7.1.6', nix_ffmpeg_7_1_6),
+  ('ffmpeg-8.1.3', nix_ffmpeg_8_1_3),
   ('ffmpeg-9.0.2', nix_ffmpeg_9_0_2),
   ('ffmpeg-full', nix_ffmpeg_full),
   ('ffmpeg-headless', nix_ffmpeg_headless),
@@ -18453,6 +18499,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libgweather', nix_libgweather),
   ('libgxps', nix_libgxps),
   ('libhandy', nix_libhandy),
+  ('libhangul', nix_libhangul),
   ('libharu', nix_libharu),
   ('libheif', nix_libheif),
   ('libhubbub', nix_libhubbub),
@@ -18829,6 +18876,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lua-5.1.5', nix_lua_5_1_5),
   ('lua-5.2.4', nix_lua_5_2_4),
   ('lua-5.4.9', nix_lua_5_4_9),
+  ('lua-5.5.1', nix_lua_5_5_1),
   ('lua-arbitrary', nix_lua_arbitrary),
   ('lua-zlib', nix_lua_zlib),
   ('luajit', nix_luajit),
