@@ -31098,6 +31098,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cups_brother_hll2310d"
   },
+  "cups-brother-hll2340dw": {
+    "attr": "cups-brother-hll2340dw",
+    "module": "nix_cups_brother_hll2340dw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cups_brother_hll2340dw"
+  },
   "cups-brother-hll2350dw": {
     "attr": "cups-brother-hll2350dw",
     "module": "nix_cups_brother_hll2350dw",

@@ -5106,6 +5106,7 @@ from sods_packages.imported.nix_cups_brother_hl3140cw import nix_cups_brother_hl
 from sods_packages.imported.nix_cups_brother_hl3150cdn import nix_cups_brother_hl3150cdn
 from sods_packages.imported.nix_cups_brother_hl3170cdw import nix_cups_brother_hl3170cdw
 from sods_packages.imported.nix_cups_brother_hll2310d import nix_cups_brother_hll2310d
+from sods_packages.imported.nix_cups_brother_hll2340dw import nix_cups_brother_hll2340dw
 from sods_packages.imported.nix_cups_brother_hll2350dw import nix_cups_brother_hll2350dw
 from sods_packages.imported.nix_cups_brother_hll2375dw import nix_cups_brother_hll2375dw
 from sods_packages.imported.nix_cups_brother_hll3230cdw import nix_cups_brother_hll3230cdw
@@ -15059,6 +15060,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cups-brother-hl3150cdn', nix_cups_brother_hl3150cdn),
   ('cups-brother-hl3170cdw', nix_cups_brother_hl3170cdw),
   ('cups-brother-hll2310d', nix_cups_brother_hll2310d),
+  ('cups-brother-hll2340dw', nix_cups_brother_hll2340dw),
   ('cups-brother-hll2350dw', nix_cups_brother_hll2350dw),
   ('cups-brother-hll2375dw', nix_cups_brother_hll2375dw),
   ('cups-brother-hll3230cdw', nix_cups_brother_hll3230cdw),
