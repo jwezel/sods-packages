@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "drawio-headless",
   "error": "drawio-headless-32.6.10: missing source metadata",
+  "last_triage_error": "hermes failed (exit 1) or build validation failed",
   "metadata": {
     "attr": "drawio-headless-32.6.10",
     "availableOnHost": true,
