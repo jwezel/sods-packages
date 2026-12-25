@@ -209,6 +209,7 @@ from sods_packages.imported.nix_CLProver import nix_CLProver
 from sods_packages.imported.nix_COSTA import nix_COSTA
 from sods_packages.imported.nix_CPAN_Meta_Check import nix_CPAN_Meta_Check
 from sods_packages.imported.nix_CSharpier_MsBuild import nix_CSharpier_MsBuild
+from sods_packages.imported.nix_CT10nlo import nix_CT10nlo
 from sods_packages.imported.nix_CUnit import nix_CUnit
 from sods_packages.imported.nix_Cabal import nix_Cabal
 from sods_packages.imported.nix_Cabal_syntax import nix_Cabal_syntax
@@ -6492,6 +6493,7 @@ from sods_packages.imported.nix_efibooteditor import nix_efibooteditor
 from sods_packages.imported.nix_efibootmgr import nix_efibootmgr
 from sods_packages.imported.nix_efitools import nix_efitools
 from sods_packages.imported.nix_efivar import nix_efivar
+from sods_packages.imported.nix_efl import nix_efl
 from sods_packages.imported.nix_eflite import nix_eflite
 from sods_packages.imported.nix_efm_langserver import nix_efm_langserver
 from sods_packages.imported.nix_efmt import nix_efmt
@@ -7057,9 +7059,32 @@ from sods_packages.imported.nix_fastahack import nix_fastahack
 from sods_packages.imported.nix_fastapi import nix_fastapi
 from sods_packages.imported.nix_fastapi_cli import nix_fastapi_cli
 from sods_packages.imported.nix_fastapi_github_oidc import nix_fastapi_github_oidc
+from sods_packages.imported.nix_fastcap import nix_fastcap
+from sods_packages.imported.nix_fastcdr import nix_fastcdr
+from sods_packages.imported.nix_fastchess import nix_fastchess
+from sods_packages.imported.nix_fastcompmgr import nix_fastcompmgr
+from sods_packages.imported.nix_fastcov import nix_fastcov
+from sods_packages.imported.nix_fastcrw import nix_fastcrw
+from sods_packages.imported.nix_fastd import nix_fastd
+from sods_packages.imported.nix_fastd_exporter import nix_fastd_exporter
+from sods_packages.imported.nix_fastdds import nix_fastdds
+from sods_packages.imported.nix_fastddsgen import nix_fastddsgen
 from sods_packages.imported.nix_fasteners import nix_fasteners
+from sods_packages.imported.nix_fastfetch import nix_fastfetch
+from sods_packages.imported.nix_fastfetch_unwrapped import nix_fastfetch_unwrapped
+from sods_packages.imported.nix_fastflix import nix_fastflix
+from sods_packages.imported.nix_fastgron import nix_fastgron
+from sods_packages.imported.nix_fasthenry import nix_fasthenry
 from sods_packages.imported.nix_fastimport import nix_fastimport
+from sods_packages.imported.nix_fastjar import nix_fastjar
+from sods_packages.imported.nix_fastjet import nix_fastjet
+from sods_packages.imported.nix_fastjet_contrib import nix_fastjet_contrib
 from sods_packages.imported.nix_fastjsonschema import nix_fastjsonschema
+from sods_packages.imported.nix_fastlane import nix_fastlane
+from sods_packages.imported.nix_fastly import nix_fastly
+from sods_packages.imported.nix_fastmod import nix_fastmod
+from sods_packages.imported.nix_fastnetmon_advanced import nix_fastnetmon_advanced
+from sods_packages.imported.nix_fastnlo_toolkit import nix_fastnlo_toolkit
 from sods_packages.imported.nix_fastnumbers import nix_fastnumbers
 from sods_packages.imported.nix_fatrop import nix_fatrop
 from sods_packages.imported.nix_faust_cchardet import nix_faust_cchardet
@@ -7144,6 +7169,7 @@ from sods_packages.imported.nix_fontparts import nix_fontparts
 from sods_packages.imported.nix_fontpens import nix_fontpens
 from sods_packages.imported.nix_fonttools import nix_fonttools
 from sods_packages.imported.nix_fonttosfnt import nix_fonttosfnt
+from sods_packages.imported.nix_foonathan_memory import nix_foonathan_memory
 from sods_packages.imported.nix_forbiddenfruit import nix_forbiddenfruit
 from sods_packages.imported.nix_foreign_store import nix_foreign_store
 from sods_packages.imported.nix_formatting import nix_formatting
@@ -7797,6 +7823,7 @@ from sods_packages.imported.nix_less import nix_less
 from sods_packages.imported.nix_level_zero import nix_level_zero
 from sods_packages.imported.nix_leveldb import nix_leveldb
 from sods_packages.imported.nix_levenshtein import nix_levenshtein
+from sods_packages.imported.nix_lhapdf import nix_lhapdf
 from sods_packages.imported.nix_lhasa import nix_lhasa
 from sods_packages.imported.nix_lib2geom import nix_lib2geom
 from sods_packages.imported.nix_lib45d import nix_lib45d
@@ -8788,6 +8815,7 @@ from sods_packages.imported.nix_openh264 import nix_openh264
 from sods_packages.imported.nix_openimagedenoise import nix_openimagedenoise
 from sods_packages.imported.nix_openimageio import nix_openimageio
 from sods_packages.imported.nix_openjdk import nix_openjdk
+from sods_packages.imported.nix_openjdk_11_0_33_1_1 import nix_openjdk_11_0_33_1_1
 from sods_packages.imported.nix_openjdk_bin_alda import nix_openjdk_bin_alda
 from sods_packages.imported.nix_openjdk_headless import nix_openjdk_headless
 from sods_packages.imported.nix_openjdk_headless_11_0_33_1_1 import nix_openjdk_headless_11_0_33_1_1
@@ -10291,6 +10319,7 @@ from sods_packages.imported.nix_yascreen import nix_yascreen
 from sods_packages.imported.nix_yasm import nix_yasm
 from sods_packages.imported.nix_yelp_tools import nix_yelp_tools
 from sods_packages.imported.nix_yelp_xsl import nix_yelp_xsl
+from sods_packages.imported.nix_yoda import nix_yoda
 from sods_packages.imported.nix_yodl import nix_yodl
 from sods_packages.imported.nix_yojson import nix_yojson
 from sods_packages.imported.nix_youseedee import nix_youseedee
@@ -10298,6 +10327,7 @@ from sods_packages.imported.nix_yq import nix_yq
 from sods_packages.imported.nix_yq_go import nix_yq_go
 from sods_packages.imported.nix_yuge import nix_yuge
 from sods_packages.imported.nix_yuicompressor import nix_yuicompressor
+from sods_packages.imported.nix_yyjson import nix_yyjson
 from sods_packages.imported.nix_z3 import nix_z3
 from sods_packages.imported.nix_zarchive import nix_zarchive
 from sods_packages.imported.nix_zbar import nix_zbar
@@ -10544,6 +10574,7 @@ PACKAGES: Map[str, Package] = Map([
   ('COSTA', nix_COSTA),
   ('CPAN-Meta-Check', nix_CPAN_Meta_Check),
   ('CSharpier.MsBuild', nix_CSharpier_MsBuild),
+  ('CT10nlo', nix_CT10nlo),
   ('CUnit', nix_CUnit),
   ('Cabal', nix_Cabal),
   ('Cabal-syntax', nix_Cabal_syntax),
@@ -16827,6 +16858,7 @@ PACKAGES: Map[str, Package] = Map([
   ('efibootmgr', nix_efibootmgr),
   ('efitools', nix_efitools),
   ('efivar', nix_efivar),
+  ('efl', nix_efl),
   ('eflite', nix_eflite),
   ('efm-langserver', nix_efm_langserver),
   ('efmt', nix_efmt),
@@ -17392,9 +17424,32 @@ PACKAGES: Map[str, Package] = Map([
   ('fastapi', nix_fastapi),
   ('fastapi-cli', nix_fastapi_cli),
   ('fastapi-github-oidc', nix_fastapi_github_oidc),
+  ('fastcap', nix_fastcap),
+  ('fastcdr', nix_fastcdr),
+  ('fastchess', nix_fastchess),
+  ('fastcompmgr', nix_fastcompmgr),
+  ('fastcov', nix_fastcov),
+  ('fastcrw', nix_fastcrw),
+  ('fastd', nix_fastd),
+  ('fastd-exporter', nix_fastd_exporter),
+  ('fastdds', nix_fastdds),
+  ('fastddsgen', nix_fastddsgen),
   ('fasteners', nix_fasteners),
+  ('fastfetch', nix_fastfetch),
+  ('fastfetch-unwrapped', nix_fastfetch_unwrapped),
+  ('fastflix', nix_fastflix),
+  ('fastgron', nix_fastgron),
+  ('fasthenry', nix_fasthenry),
   ('fastimport', nix_fastimport),
+  ('fastjar', nix_fastjar),
+  ('fastjet', nix_fastjet),
+  ('fastjet-contrib', nix_fastjet_contrib),
   ('fastjsonschema', nix_fastjsonschema),
+  ('fastlane', nix_fastlane),
+  ('fastly', nix_fastly),
+  ('fastmod', nix_fastmod),
+  ('fastnetmon-advanced', nix_fastnetmon_advanced),
+  ('fastnlo-toolkit', nix_fastnlo_toolkit),
   ('fastnumbers', nix_fastnumbers),
   ('fatrop', nix_fatrop),
   ('faust-cchardet', nix_faust_cchardet),
@@ -17479,6 +17534,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fontpens', nix_fontpens),
   ('fonttools', nix_fonttools),
   ('fonttosfnt', nix_fonttosfnt),
+  ('foonathan-memory', nix_foonathan_memory),
   ('forbiddenfruit', nix_forbiddenfruit),
   ('foreign-store', nix_foreign_store),
   ('formatting', nix_formatting),
@@ -18132,6 +18188,7 @@ PACKAGES: Map[str, Package] = Map([
   ('level-zero', nix_level_zero),
   ('leveldb', nix_leveldb),
   ('levenshtein', nix_levenshtein),
+  ('lhapdf', nix_lhapdf),
   ('lhasa', nix_lhasa),
   ('lib2geom', nix_lib2geom),
   ('lib45d', nix_lib45d),
@@ -19123,6 +19180,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openimagedenoise', nix_openimagedenoise),
   ('openimageio', nix_openimageio),
   ('openjdk', nix_openjdk),
+  ('openjdk-11.0.33.1+1', nix_openjdk_11_0_33_1_1),
   ('openjdk-bin-alda', nix_openjdk_bin_alda),
   ('openjdk-headless', nix_openjdk_headless),
   ('openjdk-headless-11.0.33.1+1', nix_openjdk_headless_11_0_33_1_1),
@@ -20626,6 +20684,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yasm', nix_yasm),
   ('yelp-tools', nix_yelp_tools),
   ('yelp-xsl', nix_yelp_xsl),
+  ('yoda', nix_yoda),
   ('yodl', nix_yodl),
   ('yojson', nix_yojson),
   ('youseedee', nix_youseedee),
@@ -20633,6 +20692,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yq-go', nix_yq_go),
   ('yuge', nix_yuge),
   ('yuicompressor', nix_yuicompressor),
+  ('yyjson', nix_yyjson),
   ('z3', nix_z3),
   ('zarchive', nix_zarchive),
   ('zbar', nix_zbar),
