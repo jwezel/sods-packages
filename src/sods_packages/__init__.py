@@ -502,6 +502,7 @@ from sods_packages.imported.nix_Grpc_Net_Common import nix_Grpc_Net_Common
 from sods_packages.imported.nix_Grpc_Tools import nix_Grpc_Tools
 from sods_packages.imported.nix_Gtk3 import nix_Gtk3
 from sods_packages.imported.nix_Gtk3_SimpleList import nix_Gtk3_SimpleList
+from sods_packages.imported.nix_HStringTemplate import nix_HStringTemplate
 from sods_packages.imported.nix_HTML_Form import nix_HTML_Form
 from sods_packages.imported.nix_HTML_Parser import nix_HTML_Parser
 from sods_packages.imported.nix_HTML_Tagset import nix_HTML_Tagset
@@ -5030,6 +5031,7 @@ from sods_packages.imported.nix_conceal import nix_conceal
 from sods_packages.imported.nix_concessio import nix_concessio
 from sods_packages.imported.nix_concord import nix_concord
 from sods_packages.imported.nix_concord_tui import nix_concord_tui
+from sods_packages.imported.nix_concurrent_extra import nix_concurrent_extra
 from sods_packages.imported.nix_concurrent_output import nix_concurrent_output
 from sods_packages.imported.nix_concurrently import nix_concurrently
 from sods_packages.imported.nix_conda_shell import nix_conda_shell
@@ -7640,6 +7642,7 @@ from sods_packages.imported.nix_files_to_prompt import nix_files_to_prompt
 from sods_packages.imported.nix_filesender import nix_filesender
 from sods_packages.imported.nix_fileshare import nix_fileshare
 from sods_packages.imported.nix_fileshelter import nix_fileshelter
+from sods_packages.imported.nix_filestore import nix_filestore
 from sods_packages.imported.nix_filesystem import nix_filesystem
 from sods_packages.imported.nix_filetype import nix_filetype
 from sods_packages.imported.nix_fileutils import nix_fileutils
@@ -8873,7 +8876,30 @@ from sods_packages.imported.nix_gitea_mcp_server import nix_gitea_mcp_server
 from sods_packages.imported.nix_gitfetch import nix_gitfetch
 from sods_packages.imported.nix_gitflow import nix_gitflow
 from sods_packages.imported.nix_gitfourchette import nix_gitfourchette
+from sods_packages.imported.nix_gitg import nix_gitg
 from sods_packages.imported.nix_githash import nix_githash
+from sods_packages.imported.nix_githooks import nix_githooks
+from sods_packages.imported.nix_github_act_runner import nix_github_act_runner
+from sods_packages.imported.nix_github_backup import nix_github_backup
+from sods_packages.imported.nix_github_commenter import nix_github_commenter
+from sods_packages.imported.nix_github_copilot_app import nix_github_copilot_app
+from sods_packages.imported.nix_github_copilot_cli import nix_github_copilot_cli
+from sods_packages.imported.nix_github_copilot_intellij_agent import nix_github_copilot_intellij_agent
+from sods_packages.imported.nix_github_desktop import nix_github_desktop
+from sods_packages.imported.nix_github_distributed_owners import nix_github_distributed_owners
+from sods_packages.imported.nix_github_linguist import nix_github_linguist
+from sods_packages.imported.nix_github_markdown_toc_go import nix_github_markdown_toc_go
+from sods_packages.imported.nix_github_mcp_server import nix_github_mcp_server
+from sods_packages.imported.nix_github_release import nix_github_release
+from sods_packages.imported.nix_github_to_sops import nix_github_to_sops
+from sods_packages.imported.nix_github_to_sqlite import nix_github_to_sqlite
+from sods_packages.imported.nix_github_changelog_generator import nix_github_changelog_generator
+from sods_packages.imported.nix_gitify import nix_gitify
+from sods_packages.imported.nix_gitingest import nix_gitingest
+from sods_packages.imported.nix_gitit import nix_gitit
+from sods_packages.imported.nix_gitjacker import nix_gitjacker
+from sods_packages.imported.nix_gitkraken import nix_gitkraken
+from sods_packages.imported.nix_gitlab import nix_gitlab
 from sods_packages.imported.nix_gitpython import nix_gitpython
 from sods_packages.imported.nix_gitrev import nix_gitrev
 from sods_packages.imported.nix_gitup import nix_gitup
@@ -8916,6 +8942,7 @@ from sods_packages.imported.nix_gnome_autoar import nix_gnome_autoar
 from sods_packages.imported.nix_gnome_common import nix_gnome_common
 from sods_packages.imported.nix_gnome_desktop import nix_gnome_desktop
 from sods_packages.imported.nix_gnome_doc_utils import nix_gnome_doc_utils
+from sods_packages.imported.nix_gnome_keyring import nix_gnome_keyring
 from sods_packages.imported.nix_gnome_online_accounts import nix_gnome_online_accounts
 from sods_packages.imported.nix_gnome_settings_daemon import nix_gnome_settings_daemon
 from sods_packages.imported.nix_gnome_user_share import nix_gnome_user_share
@@ -9011,6 +9038,7 @@ from sods_packages.imported.nix_gtk4_layer_shell import nix_gtk4_layer_shell
 from sods_packages.imported.nix_gtkmm import nix_gtkmm
 from sods_packages.imported.nix_gtkmm_4_24_0 import nix_gtkmm_4_24_0
 from sods_packages.imported.nix_gtksourceview import nix_gtksourceview
+from sods_packages.imported.nix_gtksourceview_4_8_4 import nix_gtksourceview_4_8_4
 from sods_packages.imported.nix_gtksourceview_5_22_0 import nix_gtksourceview_5_22_0
 from sods_packages.imported.nix_gtksourceviewmm import nix_gtksourceviewmm
 from sods_packages.imported.nix_gtkspell import nix_gtkspell
@@ -9043,6 +9071,7 @@ from sods_packages.imported.nix_hackrf import nix_hackrf
 from sods_packages.imported.nix_half import nix_half
 from sods_packages.imported.nix_hamlib import nix_hamlib
 from sods_packages.imported.nix_hamlib_4_7_2 import nix_hamlib_4_7_2
+from sods_packages.imported.nix_happstack_server import nix_happstack_server
 from sods_packages.imported.nix_happy import nix_happy
 from sods_packages.imported.nix_happy_eyeballs import nix_happy_eyeballs
 from sods_packages.imported.nix_happy_eyeballs_mirage import nix_happy_eyeballs_mirage
@@ -9100,6 +9129,7 @@ from sods_packages.imported.nix_hmat_oss import nix_hmat_oss
 from sods_packages.imported.nix_hnix import nix_hnix
 from sods_packages.imported.nix_hnix_store_core import nix_hnix_store_core
 from sods_packages.imported.nix_hnix_store_remote import nix_hnix_store_remote
+from sods_packages.imported.nix_hoauth2 import nix_hoauth2
 from sods_packages.imported.nix_hooks_exe import nix_hooks_exe
 from sods_packages.imported.nix_hopenssl import nix_hopenssl
 from sods_packages.imported.nix_hostname import nix_hostname
@@ -9320,6 +9350,7 @@ from sods_packages.imported.nix_js_of_ocaml import nix_js_of_ocaml
 from sods_packages.imported.nix_js_of_ocaml_compiler import nix_js_of_ocaml_compiler
 from sods_packages.imported.nix_js_of_ocaml_ppx import nix_js_of_ocaml_ppx
 from sods_packages.imported.nix_jsbeautifier import nix_jsbeautifier
+from sods_packages.imported.nix_json import nix_json
 from sods_packages.imported.nix_json_c import nix_json_c
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_jsoncons import nix_jsoncons
@@ -9546,6 +9577,7 @@ from sods_packages.imported.nix_libcxml import nix_libcxml
 from sods_packages.imported.nix_libdaemon import nix_libdaemon
 from sods_packages.imported.nix_libdatovka import nix_libdatovka
 from sods_packages.imported.nix_libdatrie import nix_libdatrie
+from sods_packages.imported.nix_libdazzle import nix_libdazzle
 from sods_packages.imported.nix_libdbi import nix_libdbi
 from sods_packages.imported.nix_libdbusmenu_gtk3 import nix_libdbusmenu_gtk3
 from sods_packages.imported.nix_libdc1394 import nix_libdc1394
@@ -9626,6 +9658,7 @@ from sods_packages.imported.nix_libgepub import nix_libgepub
 from sods_packages.imported.nix_libghostty_vt import nix_libghostty_vt
 from sods_packages.imported.nix_libgig import nix_libgig
 from sods_packages.imported.nix_libgit2 import nix_libgit2
+from sods_packages.imported.nix_libgit2_glib import nix_libgit2_glib
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_libglycin import nix_libglycin
 from sods_packages.imported.nix_libglycin_gtk4 import nix_libglycin_gtk4
@@ -11184,6 +11217,7 @@ from sods_packages.imported.nix_readerwriterqueue import nix_readerwriterqueue
 from sods_packages.imported.nix_readme_renderer import nix_readme_renderer
 from sods_packages.imported.nix_rebar3 import nix_rebar3
 from sods_packages.imported.nix_rebase import nix_rebase
+from sods_packages.imported.nix_recaptcha import nix_recaptcha
 from sods_packages.imported.nix_recastai import nix_recastai
 from sods_packages.imported.nix_recode import nix_recode
 from sods_packages.imported.nix_recurring_ical_events import nix_recurring_ical_events
@@ -11388,6 +11422,7 @@ from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
 from sods_packages.imported.nix_semigroups import nix_semigroups
 from sods_packages.imported.nix_semirings import nix_semirings
 from sods_packages.imported.nix_semver import nix_semver
+from sods_packages.imported.nix_sendfile import nix_sendfile
 from sods_packages.imported.nix_sepaxml import nix_sepaxml
 from sods_packages.imported.nix_serd import nix_serd
 from sods_packages.imported.nix_serialdv import nix_serialdv
@@ -11738,6 +11773,7 @@ from sods_packages.imported.nix_th_reify_many import nix_th_reify_many
 from sods_packages.imported.nix_these import nix_these
 from sods_packages.imported.nix_thread_table import nix_thread_table
 from sods_packages.imported.nix_threadpoolctl import nix_threadpoolctl
+from sods_packages.imported.nix_threads import nix_threads
 from sods_packages.imported.nix_threadweaver import nix_threadweaver
 from sods_packages.imported.nix_thrift import nix_thrift
 from sods_packages.imported.nix_tibs import nix_tibs
@@ -11920,10 +11956,13 @@ from sods_packages.imported.nix_upx import nix_upx
 from sods_packages.imported.nix_urdfdom import nix_urdfdom
 from sods_packages.imported.nix_urdfdom_headers import nix_urdfdom_headers
 from sods_packages.imported.nix_uri import nix_uri
+from sods_packages.imported.nix_uri_bytestring import nix_uri_bytestring
+from sods_packages.imported.nix_uri_bytestring_aeson import nix_uri_bytestring_aeson
 from sods_packages.imported.nix_uri_encode import nix_uri_encode
 from sods_packages.imported.nix_uri_sexp import nix_uri_sexp
 from sods_packages.imported.nix_uring import nix_uring
 from sods_packages.imported.nix_uriparser import nix_uriparser
+from sods_packages.imported.nix_url import nix_url
 from sods_packages.imported.nix_urllib3 import nix_urllib3
 from sods_packages.imported.nix_urllib3_future import nix_urllib3_future
 from sods_packages.imported.nix_usbredir import nix_usbredir
@@ -12757,6 +12796,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Grpc.Tools', nix_Grpc_Tools),
   ('Gtk3', nix_Gtk3),
   ('Gtk3-SimpleList', nix_Gtk3_SimpleList),
+  ('HStringTemplate', nix_HStringTemplate),
   ('HTML-Form', nix_HTML_Form),
   ('HTML-Parser', nix_HTML_Parser),
   ('HTML-Tagset', nix_HTML_Tagset),
@@ -17285,6 +17325,7 @@ PACKAGES: Map[str, Package] = Map([
   ('concessio', nix_concessio),
   ('concord', nix_concord),
   ('concord-tui', nix_concord_tui),
+  ('concurrent-extra', nix_concurrent_extra),
   ('concurrent-output', nix_concurrent_output),
   ('concurrently', nix_concurrently),
   ('conda-shell', nix_conda_shell),
@@ -19895,6 +19936,7 @@ PACKAGES: Map[str, Package] = Map([
   ('filesender', nix_filesender),
   ('fileshare', nix_fileshare),
   ('fileshelter', nix_fileshelter),
+  ('filestore', nix_filestore),
   ('filesystem', nix_filesystem),
   ('filetype', nix_filetype),
   ('fileutils', nix_fileutils),
@@ -21128,7 +21170,30 @@ PACKAGES: Map[str, Package] = Map([
   ('gitfetch', nix_gitfetch),
   ('gitflow', nix_gitflow),
   ('gitfourchette', nix_gitfourchette),
+  ('gitg', nix_gitg),
   ('githash', nix_githash),
+  ('githooks', nix_githooks),
+  ('github-act-runner', nix_github_act_runner),
+  ('github-backup', nix_github_backup),
+  ('github-commenter', nix_github_commenter),
+  ('github-copilot-app', nix_github_copilot_app),
+  ('github-copilot-cli', nix_github_copilot_cli),
+  ('github-copilot-intellij-agent', nix_github_copilot_intellij_agent),
+  ('github-desktop', nix_github_desktop),
+  ('github-distributed-owners', nix_github_distributed_owners),
+  ('github-linguist', nix_github_linguist),
+  ('github-markdown-toc-go', nix_github_markdown_toc_go),
+  ('github-mcp-server', nix_github_mcp_server),
+  ('github-release', nix_github_release),
+  ('github-to-sops', nix_github_to_sops),
+  ('github-to-sqlite', nix_github_to_sqlite),
+  ('github_changelog_generator', nix_github_changelog_generator),
+  ('gitify', nix_gitify),
+  ('gitingest', nix_gitingest),
+  ('gitit', nix_gitit),
+  ('gitjacker', nix_gitjacker),
+  ('gitkraken', nix_gitkraken),
+  ('gitlab', nix_gitlab),
   ('gitpython', nix_gitpython),
   ('gitrev', nix_gitrev),
   ('gitup', nix_gitup),
@@ -21171,6 +21236,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gnome-common', nix_gnome_common),
   ('gnome-desktop', nix_gnome_desktop),
   ('gnome-doc-utils', nix_gnome_doc_utils),
+  ('gnome-keyring', nix_gnome_keyring),
   ('gnome-online-accounts', nix_gnome_online_accounts),
   ('gnome-settings-daemon', nix_gnome_settings_daemon),
   ('gnome-user-share', nix_gnome_user_share),
@@ -21266,6 +21332,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gtkmm', nix_gtkmm),
   ('gtkmm-4.24.0', nix_gtkmm_4_24_0),
   ('gtksourceview', nix_gtksourceview),
+  ('gtksourceview-4.8.4', nix_gtksourceview_4_8_4),
   ('gtksourceview-5.22.0', nix_gtksourceview_5_22_0),
   ('gtksourceviewmm', nix_gtksourceviewmm),
   ('gtkspell', nix_gtkspell),
@@ -21298,6 +21365,7 @@ PACKAGES: Map[str, Package] = Map([
   ('half', nix_half),
   ('hamlib', nix_hamlib),
   ('hamlib-4.7.2', nix_hamlib_4_7_2),
+  ('happstack-server', nix_happstack_server),
   ('happy', nix_happy),
   ('happy-eyeballs', nix_happy_eyeballs),
   ('happy-eyeballs-mirage', nix_happy_eyeballs_mirage),
@@ -21355,6 +21423,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hnix', nix_hnix),
   ('hnix-store-core', nix_hnix_store_core),
   ('hnix-store-remote', nix_hnix_store_remote),
+  ('hoauth2', nix_hoauth2),
   ('hooks-exe', nix_hooks_exe),
   ('hopenssl', nix_hopenssl),
   ('hostname', nix_hostname),
@@ -21575,6 +21644,7 @@ PACKAGES: Map[str, Package] = Map([
   ('js_of_ocaml-compiler', nix_js_of_ocaml_compiler),
   ('js_of_ocaml-ppx', nix_js_of_ocaml_ppx),
   ('jsbeautifier', nix_jsbeautifier),
+  ('json', nix_json),
   ('json-c', nix_json_c),
   ('json-glib', nix_json_glib),
   ('jsoncons', nix_jsoncons),
@@ -21801,6 +21871,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdaemon', nix_libdaemon),
   ('libdatovka', nix_libdatovka),
   ('libdatrie', nix_libdatrie),
+  ('libdazzle', nix_libdazzle),
   ('libdbi', nix_libdbi),
   ('libdbusmenu-gtk3', nix_libdbusmenu_gtk3),
   ('libdc1394', nix_libdc1394),
@@ -21881,6 +21952,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libghostty-vt', nix_libghostty_vt),
   ('libgig', nix_libgig),
   ('libgit2', nix_libgit2),
+  ('libgit2-glib', nix_libgit2_glib),
   ('libglvnd', nix_libglvnd),
   ('libglycin', nix_libglycin),
   ('libglycin-gtk4', nix_libglycin_gtk4),
@@ -23439,6 +23511,7 @@ PACKAGES: Map[str, Package] = Map([
   ('readme-renderer', nix_readme_renderer),
   ('rebar3', nix_rebar3),
   ('rebase', nix_rebase),
+  ('recaptcha', nix_recaptcha),
   ('recastai', nix_recastai),
   ('recode', nix_recode),
   ('recurring-ical-events', nix_recurring_ical_events),
@@ -23643,6 +23716,7 @@ PACKAGES: Map[str, Package] = Map([
   ('semigroups', nix_semigroups),
   ('semirings', nix_semirings),
   ('semver', nix_semver),
+  ('sendfile', nix_sendfile),
   ('sepaxml', nix_sepaxml),
   ('serd', nix_serd),
   ('serialdv', nix_serialdv),
@@ -23993,6 +24067,7 @@ PACKAGES: Map[str, Package] = Map([
   ('these', nix_these),
   ('thread-table', nix_thread_table),
   ('threadpoolctl', nix_threadpoolctl),
+  ('threads', nix_threads),
   ('threadweaver', nix_threadweaver),
   ('thrift', nix_thrift),
   ('tibs', nix_tibs),
@@ -24175,10 +24250,13 @@ PACKAGES: Map[str, Package] = Map([
   ('urdfdom', nix_urdfdom),
   ('urdfdom-headers', nix_urdfdom_headers),
   ('uri', nix_uri),
+  ('uri-bytestring', nix_uri_bytestring),
+  ('uri-bytestring-aeson', nix_uri_bytestring_aeson),
   ('uri-encode', nix_uri_encode),
   ('uri-sexp', nix_uri_sexp),
   ('uring', nix_uring),
   ('uriparser', nix_uriparser),
+  ('url', nix_url),
   ('urllib3', nix_urllib3),
   ('urllib3-future', nix_urllib3_future),
   ('usbredir', nix_usbredir),
