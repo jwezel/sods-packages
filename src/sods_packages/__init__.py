@@ -7754,6 +7754,7 @@ from sods_packages.imported.nix_firectl import nix_firectl
 from sods_packages.imported.nix_firefly import nix_firefly
 from sods_packages.imported.nix_firefly_desktop import nix_firefly_desktop
 from sods_packages.imported.nix_firefly_iii import nix_firefly_iii
+from sods_packages.imported.nix_firefly_iii_data_importer import nix_firefly_iii_data_importer
 from sods_packages.imported.nix_firefox import nix_firefox
 from sods_packages.imported.nix_firefox_bin import nix_firefox_bin
 from sods_packages.imported.nix_firefox_bin_unwrapped import nix_firefox_bin_unwrapped
@@ -20435,6 +20436,7 @@ PACKAGES: Map[str, Package] = Map([
   ('firefly', nix_firefly),
   ('firefly-desktop', nix_firefly_desktop),
   ('firefly-iii', nix_firefly_iii),
+  ('firefly-iii-data-importer', nix_firefly_iii_data_importer),
   ('firefox', nix_firefox),
   ('firefox-bin', nix_firefox_bin),
   ('firefox-bin-unwrapped', nix_firefox_bin_unwrapped),
