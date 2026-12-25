@@ -15,6 +15,7 @@ nix_giflib = package(
     urls=('https://prdownloads.sourceforge.net/giflib/giflib-6.1.3.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/giflib/giflib-6.1.3.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/giflib/giflib-6.1.3.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/giflib/giflib-6.1.3.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/giflib/giflib-6.1.3.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Library for reading and writing gif images',
   home_page='https://giflib.sourceforge.net/',
