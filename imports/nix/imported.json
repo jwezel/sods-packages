@@ -37837,6 +37837,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_distcc_links_wrapper"
   },
+  "distcc-masq-gcc": {
+    "attr": "distccMasquerade",
+    "module": "nix_distcc_masquerade",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_distcc_masquerade"
+  },
   "distgen": {
     "attr": "distgen",
     "module": "nix_distgen",
@@ -41549,6 +41555,12 @@
     "module": "nix_edid_generator",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_edid_generator"
+  },
+  "edido": {
+    "attr": "edido",
+    "module": "nix_edido",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_edido"
   },
   "edir": {
     "attr": "edir",

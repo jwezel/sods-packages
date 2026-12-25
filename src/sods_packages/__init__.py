@@ -6217,6 +6217,7 @@ from sods_packages.imported.nix_dissent import nix_dissent
 from sods_packages.imported.nix_distant import nix_distant
 from sods_packages.imported.nix_distcc import nix_distcc
 from sods_packages.imported.nix_distcc_links_wrapper import nix_distcc_links_wrapper
+from sods_packages.imported.nix_distcc_masquerade import nix_distcc_masquerade
 from sods_packages.imported.nix_distgen import nix_distgen
 from sods_packages.imported.nix_distlib import nix_distlib
 from sods_packages.imported.nix_distrho_ports import nix_distrho_ports
@@ -6815,6 +6816,7 @@ from sods_packages.imported.nix_edgetpu_compiler import nix_edgetpu_compiler
 from sods_packages.imported.nix_edgetx import nix_edgetx
 from sods_packages.imported.nix_edhm_ui import nix_edhm_ui
 from sods_packages.imported.nix_edid_generator import nix_edid_generator
+from sods_packages.imported.nix_edido import nix_edido
 from sods_packages.imported.nix_edir import nix_edir
 from sods_packages.imported.nix_edit import nix_edit
 from sods_packages.imported.nix_edit_distance import nix_edit_distance
@@ -18896,6 +18898,7 @@ PACKAGES: Map[str, Package] = Map([
   ('distant', nix_distant),
   ('distcc', nix_distcc),
   ('distcc-links-wrapper', nix_distcc_links_wrapper),
+  ('distcc-masq-gcc', nix_distcc_masquerade),
   ('distgen', nix_distgen),
   ('distlib', nix_distlib),
   ('distrho-ports', nix_distrho_ports),
@@ -19494,6 +19497,7 @@ PACKAGES: Map[str, Package] = Map([
   ('edgetx', nix_edgetx),
   ('edhm-ui', nix_edhm_ui),
   ('edid-generator', nix_edid_generator),
+  ('edido', nix_edido),
   ('edir', nix_edir),
   ('edit', nix_edit),
   ('edit-distance', nix_edit_distance),
