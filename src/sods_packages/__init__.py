@@ -6540,7 +6540,29 @@ from sods_packages.imported.nix_eog import nix_eog
 from sods_packages.imported.nix_eom import nix_eom
 from sods_packages.imported.nix_eos_installer import nix_eos_installer
 from sods_packages.imported.nix_eot_utilities import nix_eot_utilities
+from sods_packages.imported.nix_epeg import nix_epeg
+from sods_packages.imported.nix_epgstation import nix_epgstation
 from sods_packages.imported.nix_ephemeral_port_reserve import nix_ephemeral_port_reserve
+from sods_packages.imported.nix_ephemeralpg import nix_ephemeralpg
+from sods_packages.imported.nix_epic_games_launcher import nix_epic_games_launcher
+from sods_packages.imported.nix_epic5 import nix_epic5
+from sods_packages.imported.nix_epilys_bb import nix_epilys_bb
+from sods_packages.imported.nix_epiphany import nix_epiphany
+from sods_packages.imported.nix_eplot import nix_eplot
+from sods_packages.imported.nix_epm import nix_epm
+from sods_packages.imported.nix_epr import nix_epr
+from sods_packages.imported.nix_eprover import nix_eprover
+from sods_packages.imported.nix_epson_201106w import nix_epson_201106w
+from sods_packages.imported.nix_epson_201401w import nix_epson_201401w
+from sods_packages.imported.nix_epson_202101w import nix_epson_202101w
+from sods_packages.imported.nix_epson_alc1100 import nix_epson_alc1100
+from sods_packages.imported.nix_epson_escpr import nix_epson_escpr
+from sods_packages.imported.nix_epson_inkjet_printer_escpr2 import nix_epson_inkjet_printer_escpr2
+from sods_packages.imported.nix_epson_inkjet_printer_workforce_635_nx625_series import nix_epson_inkjet_printer_workforce_635_nx625_series
+from sods_packages.imported.nix_epson_inkjet_printer_workforce_840_series import nix_epson_inkjet_printer_workforce_840_series
+from sods_packages.imported.nix_epson_tm_t88vi import nix_epson_tm_t88vi
+from sods_packages.imported.nix_epson_201207w import nix_epson_201207w
+from sods_packages.imported.nix_epson_201310w import nix_epson_201310w
 from sods_packages.imported.nix_eqaf import nix_eqaf
 from sods_packages.imported.nix_eradicate import nix_eradicate
 from sods_packages.imported.nix_erf import nix_erf
@@ -7130,6 +7152,7 @@ from sods_packages.imported.nix_ipython import nix_ipython
 from sods_packages.imported.nix_ipython_pygments_lexers import nix_ipython_pygments_lexers
 from sods_packages.imported.nix_isa_l import nix_isa_l
 from sods_packages.imported.nix_isal import nix_isal
+from sods_packages.imported.nix_iscan import nix_iscan
 from sods_packages.imported.nix_isl import nix_isl
 from sods_packages.imported.nix_iso_codes import nix_iso_codes
 from sods_packages.imported.nix_iso3166 import nix_iso3166
@@ -8591,6 +8614,7 @@ from sods_packages.imported.nix_psqlodbc import nix_psqlodbc
 from sods_packages.imported.nix_psqueues import nix_psqueues
 from sods_packages.imported.nix_pstoedit import nix_pstoedit
 from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_psutils import nix_psutils
 from sods_packages.imported.nix_psycopg2 import nix_psycopg2
 from sods_packages.imported.nix_ptex import nix_ptex
 from sods_packages.imported.nix_pth import nix_pth
@@ -16340,7 +16364,29 @@ PACKAGES: Map[str, Package] = Map([
   ('eom', nix_eom),
   ('eos-installer', nix_eos_installer),
   ('eot_utilities', nix_eot_utilities),
+  ('epeg', nix_epeg),
+  ('epgstation', nix_epgstation),
   ('ephemeral-port-reserve', nix_ephemeral_port_reserve),
+  ('ephemeralpg', nix_ephemeralpg),
+  ('epic-games-launcher', nix_epic_games_launcher),
+  ('epic5', nix_epic5),
+  ('epilys-bb', nix_epilys_bb),
+  ('epiphany', nix_epiphany),
+  ('eplot', nix_eplot),
+  ('epm', nix_epm),
+  ('epr', nix_epr),
+  ('eprover', nix_eprover),
+  ('epson-201106w', nix_epson_201106w),
+  ('epson-201401w', nix_epson_201401w),
+  ('epson-202101w', nix_epson_202101w),
+  ('epson-alc1100', nix_epson_alc1100),
+  ('epson-escpr', nix_epson_escpr),
+  ('epson-inkjet-printer-escpr2', nix_epson_inkjet_printer_escpr2),
+  ('epson-inkjet-printer-workforce-635-nx625-series', nix_epson_inkjet_printer_workforce_635_nx625_series),
+  ('epson-inkjet-printer-workforce-840-series', nix_epson_inkjet_printer_workforce_840_series),
+  ('epson-tm-t88vi', nix_epson_tm_t88vi),
+  ('epson_201207w', nix_epson_201207w),
+  ('epson_201310w', nix_epson_201310w),
   ('eqaf', nix_eqaf),
   ('eradicate', nix_eradicate),
   ('erf', nix_erf),
@@ -16930,6 +16976,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ipython-pygments-lexers', nix_ipython_pygments_lexers),
   ('isa-l', nix_isa_l),
   ('isal', nix_isal),
+  ('iscan', nix_iscan),
   ('isl', nix_isl),
   ('iso-codes', nix_iso_codes),
   ('iso3166', nix_iso3166),
@@ -18391,6 +18438,7 @@ PACKAGES: Map[str, Package] = Map([
   ('psqueues', nix_psqueues),
   ('pstoedit', nix_pstoedit),
   ('psutil', nix_psutil),
+  ('psutils', nix_psutils),
   ('psycopg2', nix_psycopg2),
   ('ptex', nix_ptex),
   ('pth', nix_pth),

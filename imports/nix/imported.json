@@ -39933,11 +39933,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_eot_utilities"
   },
+  "epeg": {
+    "attr": "epeg",
+    "module": "nix_epeg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epeg"
+  },
+  "epgstation": {
+    "attr": "epgstation",
+    "module": "nix_epgstation",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epgstation"
+  },
   "ephemeral-port-reserve": {
     "attr": "dependency:/nix/store/1qj8iiqkh13zvn910snaknhpz3s73sjh-python3.14-ephemeral-port-reserve-1.1.4.drv",
     "module": "nix_ephemeral_port_reserve",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ephemeral_port_reserve"
+  },
+  "ephemeralpg": {
+    "attr": "ephemeralpg",
+    "module": "nix_ephemeralpg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ephemeralpg"
+  },
+  "epic-games-launcher": {
+    "attr": "epic-games-launcher",
+    "module": "nix_epic_games_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epic_games_launcher"
+  },
+  "epic5": {
+    "attr": "epic5",
+    "module": "nix_epic5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epic5"
+  },
+  "epilys-bb": {
+    "attr": "epilys-bb",
+    "module": "nix_epilys_bb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epilys_bb"
+  },
+  "epiphany": {
+    "attr": "epiphany",
+    "module": "nix_epiphany",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epiphany"
+  },
+  "eplot": {
+    "attr": "eplot",
+    "module": "nix_eplot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eplot"
+  },
+  "epm": {
+    "attr": "epm",
+    "module": "nix_epm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epm"
+  },
+  "epr": {
+    "attr": "epr",
+    "module": "nix_epr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epr"
+  },
+  "eprover": {
+    "aliases": [
+      "eprover-ho"
+    ],
+    "attr": "eprover",
+    "module": "nix_eprover",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eprover"
+  },
+  "epson-201106w": {
+    "attr": "epson-201106w",
+    "module": "nix_epson_201106w",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epson_201106w"
+  },
+  "epson-201401w": {
+    "attr": "epson-201401w",
+    "module": "nix_epson_201401w",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epson_201401w"
+  },
+  "epson-202101w": {
+    "attr": "epson-202101w",
+    "module": "nix_epson_202101w",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epson_202101w"
+  },
+  "epson-alc1100": {
+    "attr": "epson-alc1100",
+    "module": "nix_epson_alc1100",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epson_alc1100"
+  },
+  "epson-escpr": {
+    "attr": "epson-escpr",
+    "module": "nix_epson_escpr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epson_escpr"
+  },
+  "epson-inkjet-printer-escpr2": {
+    "attr": "epson-escpr2",
+    "module": "nix_epson_inkjet_printer_escpr2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epson_inkjet_printer_escpr2"
+  },
+  "epson-inkjet-printer-workforce-635-nx625-series": {
+    "attr": "epson-workforce-635-nx625-series",
+    "module": "nix_epson_inkjet_printer_workforce_635_nx625_series",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epson_inkjet_printer_workforce_635_nx625_series"
+  },
+  "epson-inkjet-printer-workforce-840-series": {
+    "attr": "epson-inkjet-printer-workforce-840-series",
+    "module": "nix_epson_inkjet_printer_workforce_840_series",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epson_inkjet_printer_workforce_840_series"
+  },
+  "epson-tm-t88vi": {
+    "attr": "epson-tm-t88vi",
+    "module": "nix_epson_tm_t88vi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epson_tm_t88vi"
+  },
+  "epson_201207w": {
+    "attr": "epson_201207w",
+    "module": "nix_epson_201207w",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epson_201207w"
+  },
+  "epson_201310w": {
+    "attr": "epson_201310w",
+    "module": "nix_epson_201310w",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epson_201310w"
   },
   "eqaf": {
     "attr": "dependency:/nix/store/wfxdvx24xvvfkk8zsc9m418i4g4g44mg-ocaml5.5.2-eqaf-0.10.drv",
@@ -43472,6 +43607,12 @@
     "module": "nix_isal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_isal"
+  },
+  "iscan": {
+    "attr": "epkowa",
+    "module": "nix_iscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iscan"
   },
   "isl": {
     "attr": "dependency:/nix/store/20bdkqnb256357qznb9yf442q9fvhr01-isl-0.20.drv",
@@ -52244,6 +52385,12 @@
     "module": "nix_psutil",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_psutil"
+  },
+  "psutils": {
+    "attr": "dependency:/nix/store/9iygf1m368z35pxy3f5ij9lj50vj3yk3-psutils-17.drv",
+    "module": "nix_psutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_psutils"
   },
   "psycopg2": {
     "attr": "dependency:/nix/store/q5i557lin5lrwlqsra4j2g1yx1bkcy1b-python3.14-psycopg2-2.9.12.drv",
