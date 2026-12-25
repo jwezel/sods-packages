@@ -49622,6 +49622,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_foomatic_db_nonfree"
   },
+  "foomatic-db-ppds": {
+    "attr": "foomatic-db-ppds",
+    "module": "nix_foomatic_db_ppds",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_foomatic_db_ppds"
+  },
   "foomatic-filters": {
     "attr": "foomatic-filters",
     "module": "nix_foomatic_filters",

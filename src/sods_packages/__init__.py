@@ -8099,6 +8099,7 @@ from sods_packages.imported.nix_foodfetch import nix_foodfetch
 from sods_packages.imported.nix_foomatic_db import nix_foomatic_db
 from sods_packages.imported.nix_foomatic_db_engine import nix_foomatic_db_engine
 from sods_packages.imported.nix_foomatic_db_nonfree import nix_foomatic_db_nonfree
+from sods_packages.imported.nix_foomatic_db_ppds import nix_foomatic_db_ppds
 from sods_packages.imported.nix_foomatic_filters import nix_foomatic_filters
 from sods_packages.imported.nix_foonathan_memory import nix_foonathan_memory
 from sods_packages.imported.nix_foot import nix_foot
@@ -21022,6 +21023,7 @@ PACKAGES: Map[str, Package] = Map([
   ('foomatic-db', nix_foomatic_db),
   ('foomatic-db-engine', nix_foomatic_db_engine),
   ('foomatic-db-nonfree', nix_foomatic_db_nonfree),
+  ('foomatic-db-ppds', nix_foomatic_db_ppds),
   ('foomatic-filters', nix_foomatic_filters),
   ('foonathan-memory', nix_foonathan_memory),
   ('foot', nix_foot),
