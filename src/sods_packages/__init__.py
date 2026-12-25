@@ -6991,7 +6991,20 @@ from sods_packages.imported.nix_fac_build import nix_fac_build
 from sods_packages.imported.nix_facedetect import nix_facedetect
 from sods_packages.imported.nix_facetimehd_firmware import nix_facetimehd_firmware
 from sods_packages.imported.nix_facter import nix_facter
+from sods_packages.imported.nix_factorio_alpha import nix_factorio_alpha
+from sods_packages.imported.nix_factorio_demo import nix_factorio_demo
+from sods_packages.imported.nix_factorio_headless import nix_factorio_headless
+from sods_packages.imported.nix_factorio_space_age import nix_factorio_space_age
+from sods_packages.imported.nix_factoriolab import nix_factoriolab
+from sods_packages.imported.nix_factplusplus import nix_factplusplus
+from sods_packages.imported.nix_fadein import nix_fadein
+from sods_packages.imported.nix_fahrplan import nix_fahrplan
+from sods_packages.imported.nix_fail2ban import nix_fail2ban
+from sods_packages.imported.nix_faircamp import nix_faircamp
+from sods_packages.imported.nix_fairymax import nix_fairymax
+from sods_packages.imported.nix_fairywren import nix_fairywren
 from sods_packages.imported.nix_faiss import nix_faiss
+from sods_packages.imported.nix_fake_gcs_server import nix_fake_gcs_server
 from sods_packages.imported.nix_fake_useragent import nix_fake_useragent
 from sods_packages.imported.nix_faker import nix_faker
 from sods_packages.imported.nix_fakeroot import nix_fakeroot
@@ -8709,6 +8722,8 @@ from sods_packages.imported.nix_opam_repository import nix_opam_repository
 from sods_packages.imported.nix_opam_state import nix_opam_state
 from sods_packages.imported.nix_open_browser import nix_open_browser
 from sods_packages.imported.nix_open_relay_constructium import nix_open_relay_constructium
+from sods_packages.imported.nix_open_relay_fairfax import nix_open_relay_fairfax
+from sods_packages.imported.nix_open_relay_fairfax_hd import nix_open_relay_fairfax_hd
 from sods_packages.imported.nix_openai import nix_openai
 from sods_packages.imported.nix_openal_soft import nix_openal_soft
 from sods_packages.imported.nix_openapv import nix_openapv
@@ -8815,6 +8830,8 @@ from sods_packages.imported.nix_pandocfilters import nix_pandocfilters
 from sods_packages.imported.nix_pango import nix_pango
 from sods_packages.imported.nix_pangomm import nix_pangomm
 from sods_packages.imported.nix_pangomm_2_58_0 import nix_pangomm_2_58_0
+from sods_packages.imported.nix_papirus_folders import nix_papirus_folders
+from sods_packages.imported.nix_papirus_icon_theme import nix_papirus_icon_theme
 from sods_packages.imported.nix_par2cmdline import nix_par2cmdline
 from sods_packages.imported.nix_parallel import nix_parallel
 from sods_packages.imported.nix_parallel_hashmap import nix_parallel_hashmap
@@ -17264,7 +17281,20 @@ PACKAGES: Map[str, Package] = Map([
   ('facedetect', nix_facedetect),
   ('facetimehd-firmware', nix_facetimehd_firmware),
   ('facter', nix_facter),
+  ('factorio-alpha', nix_factorio_alpha),
+  ('factorio-demo', nix_factorio_demo),
+  ('factorio-headless', nix_factorio_headless),
+  ('factorio-space-age', nix_factorio_space_age),
+  ('factoriolab', nix_factoriolab),
+  ('factplusplus', nix_factplusplus),
+  ('fadein', nix_fadein),
+  ('fahrplan', nix_fahrplan),
+  ('fail2ban', nix_fail2ban),
+  ('faircamp', nix_faircamp),
+  ('fairymax', nix_fairymax),
+  ('fairywren', nix_fairywren),
   ('faiss', nix_faiss),
+  ('fake-gcs-server', nix_fake_gcs_server),
   ('fake-useragent', nix_fake_useragent),
   ('faker', nix_faker),
   ('fakeroot', nix_fakeroot),
@@ -18982,6 +19012,8 @@ PACKAGES: Map[str, Package] = Map([
   ('opam-state', nix_opam_state),
   ('open-browser', nix_open_browser),
   ('open-relay-constructium', nix_open_relay_constructium),
+  ('open-relay-fairfax', nix_open_relay_fairfax),
+  ('open-relay-fairfax-hd', nix_open_relay_fairfax_hd),
   ('openai', nix_openai),
   ('openal-soft', nix_openal_soft),
   ('openapv', nix_openapv),
@@ -19088,6 +19120,8 @@ PACKAGES: Map[str, Package] = Map([
   ('pango', nix_pango),
   ('pangomm', nix_pangomm),
   ('pangomm-2.58.0', nix_pangomm_2_58_0),
+  ('papirus-folders', nix_papirus_folders),
+  ('papirus-icon-theme', nix_papirus_icon_theme),
   ('par2cmdline', nix_par2cmdline),
   ('parallel', nix_parallel),
   ('parallel-hashmap', nix_parallel_hashmap),

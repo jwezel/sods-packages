@@ -42675,11 +42675,104 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_facter"
   },
+  "factorio-alpha": {
+    "aliases": [
+      "factorio-experimental"
+    ],
+    "attr": "factorio",
+    "module": "nix_factorio_alpha",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_factorio_alpha"
+  },
+  "factorio-demo": {
+    "aliases": [
+      "factorio-demo-experimental"
+    ],
+    "attr": "factorio-demo",
+    "module": "nix_factorio_demo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_factorio_demo"
+  },
+  "factorio-headless": {
+    "aliases": [
+      "factorio-headless-experimental"
+    ],
+    "attr": "factorio-headless",
+    "module": "nix_factorio_headless",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_factorio_headless"
+  },
+  "factorio-space-age": {
+    "aliases": [
+      "factorio-space-age-experimental"
+    ],
+    "attr": "factorio-space-age",
+    "module": "nix_factorio_space_age",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_factorio_space_age"
+  },
+  "factoriolab": {
+    "attr": "factoriolab",
+    "module": "nix_factoriolab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_factoriolab"
+  },
+  "factplusplus": {
+    "attr": "factplusplus",
+    "module": "nix_factplusplus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_factplusplus"
+  },
+  "fadein": {
+    "attr": "fadein",
+    "module": "nix_fadein",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fadein"
+  },
+  "fahrplan": {
+    "attr": "fahrplan",
+    "module": "nix_fahrplan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fahrplan"
+  },
+  "fail2ban": {
+    "attr": "fail2ban",
+    "module": "nix_fail2ban",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fail2ban"
+  },
+  "faircamp": {
+    "attr": "faircamp",
+    "module": "nix_faircamp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_faircamp"
+  },
+  "fairymax": {
+    "attr": "fairymax",
+    "module": "nix_fairymax",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fairymax"
+  },
+  "fairywren": {
+    "attr": "fairywren",
+    "module": "nix_fairywren",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fairywren"
+  },
   "faiss": {
-    "attr": "dependency:/nix/store/sifk8sf2aai9ha2bj291hazvpkrwq4na-faiss-1.16.1.drv",
+    "aliases": [
+      "faissWithCuda"
+    ],
+    "attr": "faiss",
     "module": "nix_faiss",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_faiss"
+  },
+  "fake-gcs-server": {
+    "attr": "fake-gcs-server",
+    "module": "nix_fake_gcs_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fake_gcs_server"
   },
   "fake-useragent": {
     "attr": "dependency:/nix/store/zk2cq8wqpjqks0w1rg3a0j2p67yg14p6-python3.14-fake-useragent-2.2.0.drv",
@@ -52989,6 +53082,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_open_relay_constructium"
   },
+  "open-relay-fairfax": {
+    "attr": "fairfax",
+    "module": "nix_open_relay_fairfax",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_relay_fairfax"
+  },
+  "open-relay-fairfax-hd": {
+    "attr": "fairfax-hd",
+    "module": "nix_open_relay_fairfax_hd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_relay_fairfax_hd"
+  },
   "openai": {
     "attr": "dependency:/nix/store/vdlgrvg9rw6rr1gwacmml2hrbai58572-python3.14-openai-3.14.1.drv",
     "module": "nix_openai",
@@ -53624,6 +53729,18 @@
     "module": "nix_pangomm_2_58_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pangomm_2_58_0"
+  },
+  "papirus-folders": {
+    "attr": "dependency:/nix/store/lwksqysilr03nk99jqhx4hp3pmyzc537-papirus-folders-1.14.0.drv",
+    "module": "nix_papirus_folders",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_papirus_folders"
+  },
+  "papirus-icon-theme": {
+    "attr": "dependency:/nix/store/7dwqndmlgsdq6fjcczyfx15sk4zawmi7-papirus-icon-theme-20260801.drv",
+    "module": "nix_papirus_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_papirus_icon_theme"
   },
   "par2cmdline": {
     "attr": "dependency:/nix/store/40xx0k5886n2sq4i0qmhn6syyqv8pyhi-par2cmdline-1.4.0.drv",
