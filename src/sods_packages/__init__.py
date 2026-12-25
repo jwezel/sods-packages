@@ -5630,6 +5630,7 @@ from sods_packages.imported.nix_deface import nix_deface
 from sods_packages.imported.nix_defcon import nix_defcon
 from sods_packages.imported.nix_deff import nix_deff
 from sods_packages.imported.nix_defmt_print import nix_defmt_print
+from sods_packages.imported.nix_defold import nix_defold
 from sods_packages.imported.nix_defuddle import nix_defuddle
 from sods_packages.imported.nix_defusedxml import nix_defusedxml
 from sods_packages.imported.nix_degate import nix_degate
@@ -16102,6 +16103,7 @@ PACKAGES: Map[str, Package] = Map([
   ('defcon', nix_defcon),
   ('deff', nix_deff),
   ('defmt-print', nix_defmt_print),
+  ('defold', nix_defold),
   ('defuddle', nix_defuddle),
   ('defusedxml', nix_defusedxml),
   ('degate', nix_degate),

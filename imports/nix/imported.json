@@ -34284,6 +34284,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_defmt_print"
   },
+  "defold": {
+    "attr": "defold",
+    "module": "nix_defold",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_defold"
+  },
   "defuddle": {
     "aliases": [
       "defuddle-cli"
