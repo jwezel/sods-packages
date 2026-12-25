@@ -4,15 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_libseccomp import nix_libseccomp
-from sods_packages.imported.nix_librsvg import nix_librsvg
-from sods_packages.imported.nix_gettext import nix_gettext
-from sods_packages.imported.nix_rustc import nix_rustc
-from sods_packages.imported.nix_libjxl import nix_libjxl
-from sods_packages.imported.nix_cairo import nix_cairo
-from sods_packages.imported.nix_cargo import nix_cargo
-from sods_packages.imported.nix_libxml2 import nix_libxml2
-from sods_packages.imported.nix_libheif import nix_libheif
 
 nix_glycin_loaders = package(
   name='glycin-loaders',
@@ -23,17 +14,6 @@ nix_glycin_loaders = package(
     url='https://download.gnome.org/sources/glycin/2.2/glycin-2.2.3.tar.xz',
   ),
   build_system=cargo_build_system,
-  inputs=(
-    nix_libseccomp,
-    nix_librsvg,
-    nix_gettext,
-    nix_rustc,
-    nix_libjxl,
-    nix_cairo,
-    nix_cargo,
-    nix_libxml2,
-    nix_libheif,
-  ),
   impure_host_toolchain=True,
   synopsis='Glycin loaders for several formats',
   home_page='https://gitlab.gnome.org/GNOME/glycin',

@@ -9087,16 +9087,31 @@ from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_glucose import nix_glucose
 from sods_packages.imported.nix_glucose_syrup import nix_glucose_syrup
 from sods_packages.imported.nix_gluesql import nix_gluesql
+from sods_packages.imported.nix_glui import nix_glui
+from sods_packages.imported.nix_glusterfs import nix_glusterfs
 from sods_packages.imported.nix_glycin_loaders import nix_glycin_loaders
+from sods_packages.imported.nix_glycin_thumbnailer import nix_glycin_thumbnailer
 from sods_packages.imported.nix_glyphsets import nix_glyphsets
 from sods_packages.imported.nix_glyphslib import nix_glyphslib
+from sods_packages.imported.nix_glyr import nix_glyr
+from sods_packages.imported.nix_gmad import nix_gmad
+from sods_packages.imported.nix_gmailctl import nix_gmailctl
 from sods_packages.imported.nix_gmap import nix_gmap
+from sods_packages.imported.nix_gmetronome import nix_gmetronome
 from sods_packages.imported.nix_gmic import nix_gmic
+from sods_packages.imported.nix_gmic_qt import nix_gmic_qt
+from sods_packages.imported.nix_gmid import nix_gmid
 from sods_packages.imported.nix_gmime import nix_gmime
+from sods_packages.imported.nix_gmm import nix_gmm
+from sods_packages.imported.nix_gmnitohtml import nix_gmnitohtml
 from sods_packages.imported.nix_gmobile import nix_gmobile
 from sods_packages.imported.nix_gmp import nix_gmp
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_gmpy2 import nix_gmpy2
+from sods_packages.imported.nix_gmqcc import nix_gmqcc
+from sods_packages.imported.nix_gmrender_resurrect import nix_gmrender_resurrect
+from sods_packages.imported.nix_gmrun import nix_gmrun
+from sods_packages.imported.nix_gmsh import nix_gmsh
 from sods_packages.imported.nix_gn import nix_gn
 from sods_packages.imported.nix_gnome_autoar import nix_gnome_autoar
 from sods_packages.imported.nix_gnome_common import nix_gnome_common
@@ -21553,16 +21568,31 @@ PACKAGES: Map[str, Package] = Map([
   ('glucose', nix_glucose),
   ('glucose-syrup', nix_glucose_syrup),
   ('gluesql', nix_gluesql),
+  ('glui', nix_glui),
+  ('glusterfs', nix_glusterfs),
   ('glycin-loaders', nix_glycin_loaders),
+  ('glycin-thumbnailer', nix_glycin_thumbnailer),
   ('glyphsets', nix_glyphsets),
   ('glyphslib', nix_glyphslib),
+  ('glyr', nix_glyr),
+  ('gmad', nix_gmad),
+  ('gmailctl', nix_gmailctl),
   ('gmap', nix_gmap),
+  ('gmetronome', nix_gmetronome),
   ('gmic', nix_gmic),
+  ('gmic-qt', nix_gmic_qt),
+  ('gmid', nix_gmid),
   ('gmime', nix_gmime),
+  ('gmm', nix_gmm),
+  ('gmnitohtml', nix_gmnitohtml),
   ('gmobile', nix_gmobile),
   ('gmp', nix_gmp),
   ('gmp-with-cxx', nix_gmp_with_cxx),
   ('gmpy2', nix_gmpy2),
+  ('gmqcc', nix_gmqcc),
+  ('gmrender-resurrect', nix_gmrender_resurrect),
+  ('gmrun', nix_gmrun),
+  ('gmsh', nix_gmsh),
   ('gn', nix_gn),
   ('gnome-autoar', nix_gnome_autoar),
   ('gnome-common', nix_gnome_common),

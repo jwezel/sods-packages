@@ -6,30 +6,25 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods.pkgs import zlib
-from sods_packages.imported.nix_libunistring import nix_libunistring
-from sods_packages.imported.nix_gnupg import nix_gnupg
-from sods_packages.imported.nix_gpgme import nix_gpgme
 from sods_packages.imported.nix_glib import nix_glib
-from sods_packages.imported.nix_vala import nix_vala
+from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
 
 nix_gmime = package(
   name='gmime',
-  version='3.2.15',
+  version='2.6.23',
   source=origin(
-    name='gmime-3.2.15.tar.xz',
-    sha256='1i5m08nwz05jayyzvwycl822jwi6n0nzg5awkg1hx5r73942mkc4',
-    url='https://github.com/jstedfast/gmime/releases/download/3.2.15/gmime-3.2.15.tar.xz',
+    name='gmime-2.6.23.tar.xz',
+    sha256='0slzlzcr3h8jikpz5a5amqd0csqh2m40gdk910ws2hnaf5m6hjbi',
+    url='https://download.gnome.org/sources/gmime/2.6/gmime-2.6.23.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_gobject_introspection_wrapped,
     zlib,
-    nix_libunistring,
-    nix_gnupg,
-    nix_gpgme,
     nix_glib,
-    nix_vala,
+    nix_libgpg_error,
   ),
   impure_host_toolchain=True,
   synopsis='C/C++ library for creating, editing and parsing MIME messages and structures',
