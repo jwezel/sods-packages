@@ -14219,6 +14219,9 @@
     "variable": "nix_android_sdk_cmdline_tools"
   },
   "android-studio": {
+    "aliases": [
+      "android-studio-full"
+    ],
     "attr": "android-studio",
     "module": "nix_android_studio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -22458,6 +22461,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_boost"
   },
+  "boost-1.83.0": {
+    "attr": "dependency:/nix/store/g80ck0124jzsspnnl5lkw9xzp4092np0-boost-1.83.0.drv",
+    "module": "nix_boost_1_83_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_boost_1_83_0"
+  },
   "boost-1.86.0": {
     "attr": "dependency:/nix/store/g69s4dhlay7r8xc26h7fqk0vdvd7amyw-boost-1.86.0.drv",
     "module": "nix_boost_1_86_0",
@@ -22481,6 +22490,12 @@
     "module": "nix_boost_build",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_boost_build"
+  },
+  "boost-build-boost-1.83.0": {
+    "attr": "dependency:/nix/store/s34cf531yi97n16s9hpzmrimd29ngd79-boost-build-boost-1.83.0.drv",
+    "module": "nix_boost_build_boost_1_83_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_boost_build_boost_1_83_0"
   },
   "boost-build-boost-1.86.0": {
     "attr": "dependency:/nix/store/zr1h352z5d93srw0k8zjy6jwixa9sb48-boost-build-boost-1.86.0.drv",
@@ -24038,6 +24053,12 @@
     "module": "nix_bulwark",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_bulwark"
+  },
+  "bumblebee": {
+    "attr": "bumblebee",
+    "module": "nix_bumblebee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_bumblebee"
   },
   "bumblebee-status": {
     "attr": "bumblebee-status",
@@ -29250,6 +29271,18 @@
     "module": "nix_clang",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_clang"
+  },
+  "clang-analyzer": {
+    "attr": "clang-analyzer",
+    "module": "nix_clang_analyzer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clang_analyzer"
+  },
+  "clang-manpages": {
+    "attr": "clang-manpages",
+    "module": "nix_clang_manpages",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clang_manpages"
   },
   "clang-tidy-sarif": {
     "attr": "clang-tidy-sarif",
@@ -37343,6 +37376,12 @@
     "module": "nix_decorator",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_decorator"
+  },
+  "dediprog-sf100-linux": {
+    "attr": "dediprog-sf100",
+    "module": "nix_dediprog_sf100_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dediprog_sf100_linux"
   },
   "dedup": {
     "attr": "dedup",
@@ -54480,7 +54519,7 @@
     "variable": "nix_gforth_boot"
   },
   "gfortran": {
-    "attr": "dependency:/nix/store/cs7nn03y99r8afz7r7lvgp11wf8pib9x-gfortran-16.2.0.drv",
+    "attr": "gfortran",
     "module": "nix_gfortran",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gfortran"
@@ -57514,6 +57553,18 @@
     "module": "nix_gn",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gn"
+  },
+  "gnat": {
+    "attr": "gnat",
+    "module": "nix_gnat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnat"
+  },
+  "gnat-bootstrap": {
+    "attr": "gnat-bootstrap",
+    "module": "nix_gnat_bootstrap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnat_bootstrap"
   },
   "gnet": {
     "attr": "gnet",
@@ -61146,6 +61197,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_grantlee"
   },
+  "grap": {
+    "attr": "grap",
+    "module": "nix_grap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grap"
+  },
   "graph-cli": {
     "attr": "graph-cli",
     "module": "nix_graph_cli",
@@ -61886,12 +61943,92 @@
     "aliases": [
       "grub2_efi",
       "grub2_ieee1275",
-      "grub2_light"
+      "grub2_light",
+      "grub2_xen",
+      "grub2_xen_pvh"
     ],
     "attr": "grub2",
     "module": "nix_grub",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_grub"
+  },
+  "grummage": {
+    "attr": "grummage",
+    "module": "nix_grummage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grummage"
+  },
+  "grunt-cli": {
+    "attr": "grunt-cli",
+    "module": "nix_grunt_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grunt_cli"
+  },
+  "gruppled-black-cursors": {
+    "attr": "gruppled-black-cursors",
+    "module": "nix_gruppled_black_cursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gruppled_black_cursors"
+  },
+  "gruppled-black-lite-cursors": {
+    "attr": "gruppled-black-lite-cursors",
+    "module": "nix_gruppled_black_lite_cursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gruppled_black_lite_cursors"
+  },
+  "gruppled-white-cursors": {
+    "attr": "gruppled-white-cursors",
+    "module": "nix_gruppled_white_cursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gruppled_white_cursors"
+  },
+  "gruppled-white-lite-cursors": {
+    "attr": "gruppled-white-lite-cursors",
+    "module": "nix_gruppled_white_lite_cursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gruppled_white_lite_cursors"
+  },
+  "gruut": {
+    "attr": "gruut",
+    "module": "nix_gruut",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gruut"
+  },
+  "gruut-ipa": {
+    "attr": "gruut-ipa",
+    "module": "nix_gruut_ipa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gruut_ipa"
+  },
+  "gruvbox-dark-gtk": {
+    "attr": "gruvbox-dark-gtk",
+    "module": "nix_gruvbox_dark_gtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gruvbox_dark_gtk"
+  },
+  "gruvbox-dark-icons-gtk": {
+    "attr": "gruvbox-dark-icons-gtk",
+    "module": "nix_gruvbox_dark_icons_gtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gruvbox_dark_icons_gtk"
+  },
+  "gruvbox-gtk-theme": {
+    "attr": "gruvbox-gtk-theme",
+    "module": "nix_gruvbox_gtk_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gruvbox_gtk_theme"
+  },
+  "gruvbox-kvantum": {
+    "attr": "gruvbox-kvantum",
+    "module": "nix_gruvbox_kvantum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gruvbox_kvantum"
+  },
+  "gruvbox-plus-icons": {
+    "attr": "gruvbox-plus-icons",
+    "module": "nix_gruvbox_plus_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gruvbox_plus_icons"
   },
   "gsasl": {
     "attr": "dependency:/nix/store/xk0g5hmmjwzac6kci4j250vaghkydr0p-gsasl-2.2.3.drv",
@@ -66996,6 +67133,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpeas_1_38_1"
   },
+  "libpfm": {
+    "attr": "dependency:/nix/store/rwjz0iwbqm2jvapjva91830p8p4i6xbr-libpfm-4.14.1.drv",
+    "module": "nix_libpfm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpfm"
+  },
   "libphonenumber": {
     "attr": "dependency:/nix/store/1fjbqz1g2cl8xwp77dinl2sfw8sppza3-libphonenumber-9.0.45.drv",
     "module": "nix_libphonenumber",
@@ -68555,6 +68698,12 @@
     "module": "nix_llhttp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_llhttp"
+  },
+  "llvm": {
+    "attr": "dependency:/nix/store/4l8rwgs2f1v5l1x0fr82q881bprsxkw3-llvm-21.1.8.drv",
+    "module": "nix_llvm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_llvm"
   },
   "llvmlite": {
     "attr": "dependency:/nix/store/gn7679i0pvvqscw6kg13kykyrk1j8pb1-python3.14-llvmlite-0.49.0.drv",

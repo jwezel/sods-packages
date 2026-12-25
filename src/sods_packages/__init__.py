@@ -3706,10 +3706,12 @@ from sods_packages.imported.nix_boolstuff import nix_boolstuff
 from sods_packages.imported.nix_boomerang import nix_boomerang
 from sods_packages.imported.nix_boops import nix_boops
 from sods_packages.imported.nix_boost import nix_boost
+from sods_packages.imported.nix_boost_1_83_0 import nix_boost_1_83_0
 from sods_packages.imported.nix_boost_1_86_0 import nix_boost_1_86_0
 from sods_packages.imported.nix_boost_1_88_0 import nix_boost_1_88_0
 from sods_packages.imported.nix_boost_1_92_0 import nix_boost_1_92_0
 from sods_packages.imported.nix_boost_build import nix_boost_build
+from sods_packages.imported.nix_boost_build_boost_1_83_0 import nix_boost_build_boost_1_83_0
 from sods_packages.imported.nix_boost_build_boost_1_86_0 import nix_boost_build_boost_1_86_0
 from sods_packages.imported.nix_boost_build_boost_1_88_0 import nix_boost_build_boost_1_88_0
 from sods_packages.imported.nix_boost_build_boost_1_92_0 import nix_boost_build_boost_1_92_0
@@ -3964,6 +3966,7 @@ from sods_packages.imported.nix_bulloak import nix_bulloak
 from sods_packages.imported.nix_bullshit import nix_bullshit
 from sods_packages.imported.nix_bully import nix_bully
 from sods_packages.imported.nix_bulwark import nix_bulwark
+from sods_packages.imported.nix_bumblebee import nix_bumblebee
 from sods_packages.imported.nix_bumblebee_status import nix_bumblebee_status
 from sods_packages.imported.nix_bump import nix_bump
 from sods_packages.imported.nix_bump_my_version import nix_bump_my_version
@@ -4817,6 +4820,8 @@ from sods_packages.imported.nix_clairvoyant import nix_clairvoyant
 from sods_packages.imported.nix_clamav import nix_clamav
 from sods_packages.imported.nix_clamtk import nix_clamtk
 from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_clang_analyzer import nix_clang_analyzer
+from sods_packages.imported.nix_clang_manpages import nix_clang_manpages
 from sods_packages.imported.nix_clang_tidy_sarif import nix_clang_tidy_sarif
 from sods_packages.imported.nix_clang_uml import nix_clang_uml
 from sods_packages.imported.nix_clangbuildanalyzer import nix_clangbuildanalyzer
@@ -6138,6 +6143,7 @@ from sods_packages.imported.nix_decoder import nix_decoder
 from sods_packages.imported.nix_decompress import nix_decompress
 from sods_packages.imported.nix_deconz import nix_deconz
 from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_dediprog_sf100_linux import nix_dediprog_sf100_linux
 from sods_packages.imported.nix_dedup import nix_dedup
 from sods_packages.imported.nix_dee import nix_dee
 from sods_packages.imported.nix_deej import nix_deej
@@ -9381,6 +9387,8 @@ from sods_packages.imported.nix_gmrun import nix_gmrun
 from sods_packages.imported.nix_gmsh import nix_gmsh
 from sods_packages.imported.nix_gmt import nix_gmt
 from sods_packages.imported.nix_gn import nix_gn
+from sods_packages.imported.nix_gnat import nix_gnat
+from sods_packages.imported.nix_gnat_bootstrap import nix_gnat_bootstrap
 from sods_packages.imported.nix_gnet import nix_gnet
 from sods_packages.imported.nix_gnfc import nix_gnfc
 from sods_packages.imported.nix_gnirehtet import nix_gnirehtet
@@ -9972,6 +9980,7 @@ from sods_packages.imported.nix_granian import nix_granian
 from sods_packages.imported.nix_granite import nix_granite
 from sods_packages.imported.nix_granted import nix_granted
 from sods_packages.imported.nix_grantlee import nix_grantlee
+from sods_packages.imported.nix_grap import nix_grap
 from sods_packages.imported.nix_graph_cli import nix_graph_cli
 from sods_packages.imported.nix_graph_easy import nix_graph_easy
 from sods_packages.imported.nix_graphene import nix_graphene
@@ -10092,6 +10101,19 @@ from sods_packages.imported.nix_grpcui import nix_grpcui
 from sods_packages.imported.nix_grpcurl import nix_grpcurl
 from sods_packages.imported.nix_grsync import nix_grsync
 from sods_packages.imported.nix_grub import nix_grub
+from sods_packages.imported.nix_grummage import nix_grummage
+from sods_packages.imported.nix_grunt_cli import nix_grunt_cli
+from sods_packages.imported.nix_gruppled_black_cursors import nix_gruppled_black_cursors
+from sods_packages.imported.nix_gruppled_black_lite_cursors import nix_gruppled_black_lite_cursors
+from sods_packages.imported.nix_gruppled_white_cursors import nix_gruppled_white_cursors
+from sods_packages.imported.nix_gruppled_white_lite_cursors import nix_gruppled_white_lite_cursors
+from sods_packages.imported.nix_gruut import nix_gruut
+from sods_packages.imported.nix_gruut_ipa import nix_gruut_ipa
+from sods_packages.imported.nix_gruvbox_dark_gtk import nix_gruvbox_dark_gtk
+from sods_packages.imported.nix_gruvbox_dark_icons_gtk import nix_gruvbox_dark_icons_gtk
+from sods_packages.imported.nix_gruvbox_gtk_theme import nix_gruvbox_gtk_theme
+from sods_packages.imported.nix_gruvbox_kvantum import nix_gruvbox_kvantum
+from sods_packages.imported.nix_gruvbox_plus_icons import nix_gruvbox_plus_icons
 from sods_packages.imported.nix_gsasl import nix_gsasl
 from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
 from sods_packages.imported.nix_gshhg_gmt import nix_gshhg_gmt
@@ -10942,6 +10964,7 @@ from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
 from sods_packages.imported.nix_libpeas import nix_libpeas
 from sods_packages.imported.nix_libpeas_1_38_1 import nix_libpeas_1_38_1
+from sods_packages.imported.nix_libpfm import nix_libpfm
 from sods_packages.imported.nix_libphonenumber import nix_libphonenumber
 from sods_packages.imported.nix_libpipeline import nix_libpipeline
 from sods_packages.imported.nix_libpkg_config import nix_libpkg_config
@@ -11202,6 +11225,7 @@ from sods_packages.imported.nix_live555 import nix_live555
 from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
 from sods_packages.imported.nix_llama_cpp import nix_llama_cpp
 from sods_packages.imported.nix_llhttp import nix_llhttp
+from sods_packages.imported.nix_llvm import nix_llvm
 from sods_packages.imported.nix_llvmlite import nix_llvmlite
 from sods_packages.imported.nix_lm_sensors import nix_lm_sensors
 from sods_packages.imported.nix_lmdb import nix_lmdb
@@ -17271,10 +17295,12 @@ PACKAGES: Map[str, Package] = Map([
   ('boomerang', nix_boomerang),
   ('boops', nix_boops),
   ('boost', nix_boost),
+  ('boost-1.83.0', nix_boost_1_83_0),
   ('boost-1.86.0', nix_boost_1_86_0),
   ('boost-1.88.0', nix_boost_1_88_0),
   ('boost-1.92.0', nix_boost_1_92_0),
   ('boost-build', nix_boost_build),
+  ('boost-build-boost-1.83.0', nix_boost_build_boost_1_83_0),
   ('boost-build-boost-1.86.0', nix_boost_build_boost_1_86_0),
   ('boost-build-boost-1.88.0', nix_boost_build_boost_1_88_0),
   ('boost-build-boost-1.92.0', nix_boost_build_boost_1_92_0),
@@ -17529,6 +17555,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bullshit', nix_bullshit),
   ('bully', nix_bully),
   ('bulwark', nix_bulwark),
+  ('bumblebee', nix_bumblebee),
   ('bumblebee-status', nix_bumblebee_status),
   ('bump', nix_bump),
   ('bump-my-version', nix_bump_my_version),
@@ -18382,6 +18409,8 @@ PACKAGES: Map[str, Package] = Map([
   ('clamav', nix_clamav),
   ('clamtk', nix_clamtk),
   ('clang', nix_clang),
+  ('clang-analyzer', nix_clang_analyzer),
+  ('clang-manpages', nix_clang_manpages),
   ('clang-tidy-sarif', nix_clang_tidy_sarif),
   ('clang-uml', nix_clang_uml),
   ('clangbuildanalyzer', nix_clangbuildanalyzer),
@@ -19703,6 +19732,7 @@ PACKAGES: Map[str, Package] = Map([
   ('decompress', nix_decompress),
   ('deconz', nix_deconz),
   ('decorator', nix_decorator),
+  ('dediprog-sf100-linux', nix_dediprog_sf100_linux),
   ('dedup', nix_dedup),
   ('dee', nix_dee),
   ('deej', nix_deej),
@@ -22946,6 +22976,8 @@ PACKAGES: Map[str, Package] = Map([
   ('gmsh', nix_gmsh),
   ('gmt', nix_gmt),
   ('gn', nix_gn),
+  ('gnat', nix_gnat),
+  ('gnat-bootstrap', nix_gnat_bootstrap),
   ('gnet', nix_gnet),
   ('gnfc', nix_gnfc),
   ('gnirehtet', nix_gnirehtet),
@@ -23537,6 +23569,7 @@ PACKAGES: Map[str, Package] = Map([
   ('granite', nix_granite),
   ('granted', nix_granted),
   ('grantlee', nix_grantlee),
+  ('grap', nix_grap),
   ('graph-cli', nix_graph_cli),
   ('graph-easy', nix_graph_easy),
   ('graphene', nix_graphene),
@@ -23657,6 +23690,19 @@ PACKAGES: Map[str, Package] = Map([
   ('grpcurl', nix_grpcurl),
   ('grsync', nix_grsync),
   ('grub', nix_grub),
+  ('grummage', nix_grummage),
+  ('grunt-cli', nix_grunt_cli),
+  ('gruppled-black-cursors', nix_gruppled_black_cursors),
+  ('gruppled-black-lite-cursors', nix_gruppled_black_lite_cursors),
+  ('gruppled-white-cursors', nix_gruppled_white_cursors),
+  ('gruppled-white-lite-cursors', nix_gruppled_white_lite_cursors),
+  ('gruut', nix_gruut),
+  ('gruut-ipa', nix_gruut_ipa),
+  ('gruvbox-dark-gtk', nix_gruvbox_dark_gtk),
+  ('gruvbox-dark-icons-gtk', nix_gruvbox_dark_icons_gtk),
+  ('gruvbox-gtk-theme', nix_gruvbox_gtk_theme),
+  ('gruvbox-kvantum', nix_gruvbox_kvantum),
+  ('gruvbox-plus-icons', nix_gruvbox_plus_icons),
   ('gsasl', nix_gsasl),
   ('gsettings-desktop-schemas', nix_gsettings_desktop_schemas),
   ('gshhg-gmt', nix_gshhg_gmt),
@@ -24507,6 +24553,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libpciaccess', nix_libpciaccess),
   ('libpeas', nix_libpeas),
   ('libpeas-1.38.1', nix_libpeas_1_38_1),
+  ('libpfm', nix_libpfm),
   ('libphonenumber', nix_libphonenumber),
   ('libpipeline', nix_libpipeline),
   ('libpkg-config', nix_libpkg_config),
@@ -24767,6 +24814,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lksctp-tools', nix_lksctp_tools),
   ('llama-cpp', nix_llama_cpp),
   ('llhttp', nix_llhttp),
+  ('llvm', nix_llvm),
   ('llvmlite', nix_llvmlite),
   ('lm-sensors', nix_lm_sensors),
   ('lmdb', nix_lmdb),

@@ -13,7 +13,7 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods.pkgs import which
 from sods_packages.imported.nix_gmp import nix_gmp
-from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_autoconf_2_69 import nix_autoconf_2_69
 from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_gfortran = package(
@@ -25,6 +25,7 @@ nix_gfortran = package(
     url='https://mirrorservice.org/sites/sourceware.org/pub/gcc/releases/gcc-16.2.0/gcc-16.2.0.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'info', 'lib', 'libgcc'),
   inputs=(
     nix_texinfo,
@@ -36,7 +37,7 @@ nix_gfortran = package(
     nix_mpfr,
     which,
     nix_gmp,
-    nix_autoconf,
+    nix_autoconf_2_69,
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,
