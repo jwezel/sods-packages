@@ -60466,7 +60466,8 @@
       "gradle-unwrapped",
       "gradle_8",
       "gradle_8-unwrapped",
-      "gradle_9"
+      "gradle_9",
+      "gradle_9-unwrapped"
     ],
     "attr": "gradle",
     "module": "nix_gradle",
@@ -60491,17 +60492,143 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gradle_native_platform"
   },
+  "gradlew-fdroid": {
+    "attr": "gradlew-fdroid",
+    "module": "nix_gradlew_fdroid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gradlew_fdroid"
+  },
+  "gradm": {
+    "attr": "gradm",
+    "module": "nix_gradm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gradm"
+  },
+  "grafana": {
+    "attr": "grafana",
+    "module": "nix_grafana",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grafana"
+  },
+  "grafana-alloy": {
+    "attr": "grafana-alloy",
+    "module": "nix_grafana_alloy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grafana_alloy"
+  },
+  "grafana-dash-n-grab": {
+    "attr": "grafana-dash-n-grab",
+    "module": "nix_grafana_dash_n_grab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grafana_dash_n_grab"
+  },
+  "grafana-dashboard-linter": {
+    "attr": "grafana-dashboard-linter",
+    "module": "nix_grafana_dashboard_linter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grafana_dashboard_linter"
+  },
+  "grafana-image-renderer": {
+    "attr": "grafana-image-renderer",
+    "module": "nix_grafana_image_renderer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grafana_image_renderer"
+  },
+  "grafana-kiosk": {
+    "attr": "grafana-kiosk",
+    "module": "nix_grafana_kiosk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grafana_kiosk"
+  },
+  "grafana-loki": {
+    "attr": "grafana-loki",
+    "module": "nix_grafana_loki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grafana_loki"
+  },
+  "grafana-to-ntfy": {
+    "attr": "grafana-to-ntfy",
+    "module": "nix_grafana_to_ntfy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grafana_to_ntfy"
+  },
+  "grafanactl": {
+    "attr": "grafanactl",
+    "module": "nix_grafanactl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grafanactl"
+  },
+  "graff": {
+    "attr": "graff",
+    "module": "nix_graff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_graff"
+  },
+  "grafterm": {
+    "attr": "grafterm",
+    "module": "nix_grafterm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grafterm"
+  },
+  "grafx2": {
+    "attr": "grafx2",
+    "module": "nix_grafx2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grafx2"
+  },
   "grail": {
-    "attr": "dependency:/nix/store/9apqqfw1cylrmjw1mf8cbv3nlp7xpwbz-grail-3.1.1.drv",
+    "attr": "grail",
     "module": "nix_grail",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_grail"
+  },
+  "grails": {
+    "attr": "grails",
+    "module": "nix_grails",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grails"
+  },
+  "gram": {
+    "attr": "gram",
+    "module": "nix_gram",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gram"
+  },
+  "gramma": {
+    "attr": "gramma",
+    "module": "nix_gramma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gramma"
+  },
+  "gramps": {
+    "attr": "gramps",
+    "module": "nix_gramps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gramps"
+  },
+  "grandorgue": {
+    "attr": "grandorgue",
+    "module": "nix_grandorgue",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grandorgue"
+  },
+  "granian": {
+    "attr": "granian",
+    "module": "nix_granian",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_granian"
   },
   "granite": {
     "attr": "dependency:/nix/store/f9x3p6ik790w01l1z3xz6rarbp29c39q-granite-6.2.0.drv",
     "module": "nix_granite",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_granite"
+  },
+  "granted": {
+    "attr": "granted",
+    "module": "nix_granted",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_granted"
   },
   "graphene": {
     "attr": "dependency:/nix/store/7w6zazlskszcz4yd28a9iva6g03bkcjh-graphene-1.10.8.drv",
@@ -64945,6 +65072,12 @@
     "module": "nix_libice",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libice"
+  },
+  "libicns": {
+    "attr": "dependency:/nix/store/crrd722l2sva4cbwxnzd05w2bzb5xs6s-libicns-0.8.1-unstable-2022-04-10.drv",
+    "module": "nix_libicns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libicns"
   },
   "libiconv": {
     "attr": "dependency:/nix/store/wlqs5hnjjic6ww1zaivjwq46i0smcrbn-libiconv-1.19.drv",
@@ -74846,6 +74979,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_repline"
   },
+  "reporter": {
+    "attr": "grafana-reporter",
+    "module": "nix_reporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reporter"
+  },
   "reportlab": {
     "attr": "dependency:/nix/store/fis6y2angz3gqr3g0dr5p5f0vnrz6h7y-python3.14-reportlab-5.1.3.drv",
     "module": "nix_reportlab",
@@ -80161,6 +80300,12 @@
     "module": "nix_wimlib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wimlib"
+  },
+  "wire": {
+    "attr": "dependency:/nix/store/yi1r6l46c6psk2w7xsyycd3kmlhzkfq4-wire-0.7.0.drv",
+    "module": "nix_wire",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wire"
   },
   "wireless-tools": {
     "attr": "dependency:/nix/store/f90i3g0y6qggj38hyz7sig7qdrxacn3h-wireless-tools-30.pre9.drv",

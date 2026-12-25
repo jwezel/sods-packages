@@ -9863,8 +9863,29 @@ from sods_packages.imported.nix_gradle import nix_gradle
 from sods_packages.imported.nix_gradle_completion import nix_gradle_completion
 from sods_packages.imported.nix_gradle_dependency_tree_diff import nix_gradle_dependency_tree_diff
 from sods_packages.imported.nix_gradle_native_platform import nix_gradle_native_platform
+from sods_packages.imported.nix_gradlew_fdroid import nix_gradlew_fdroid
+from sods_packages.imported.nix_gradm import nix_gradm
+from sods_packages.imported.nix_grafana import nix_grafana
+from sods_packages.imported.nix_grafana_alloy import nix_grafana_alloy
+from sods_packages.imported.nix_grafana_dash_n_grab import nix_grafana_dash_n_grab
+from sods_packages.imported.nix_grafana_dashboard_linter import nix_grafana_dashboard_linter
+from sods_packages.imported.nix_grafana_image_renderer import nix_grafana_image_renderer
+from sods_packages.imported.nix_grafana_kiosk import nix_grafana_kiosk
+from sods_packages.imported.nix_grafana_loki import nix_grafana_loki
+from sods_packages.imported.nix_grafana_to_ntfy import nix_grafana_to_ntfy
+from sods_packages.imported.nix_grafanactl import nix_grafanactl
+from sods_packages.imported.nix_graff import nix_graff
+from sods_packages.imported.nix_grafterm import nix_grafterm
+from sods_packages.imported.nix_grafx2 import nix_grafx2
 from sods_packages.imported.nix_grail import nix_grail
+from sods_packages.imported.nix_grails import nix_grails
+from sods_packages.imported.nix_gram import nix_gram
+from sods_packages.imported.nix_gramma import nix_gramma
+from sods_packages.imported.nix_gramps import nix_gramps
+from sods_packages.imported.nix_grandorgue import nix_grandorgue
+from sods_packages.imported.nix_granian import nix_granian
 from sods_packages.imported.nix_granite import nix_granite
+from sods_packages.imported.nix_granted import nix_granted
 from sods_packages.imported.nix_graphene import nix_graphene
 from sods_packages.imported.nix_graphics import nix_graphics
 from sods_packages.imported.nix_graphicsmagick import nix_graphicsmagick
@@ -10605,6 +10626,7 @@ from sods_packages.imported.nix_libhwy import nix_libhwy
 from sods_packages.imported.nix_libiberty import nix_libiberty
 from sods_packages.imported.nix_libical import nix_libical
 from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libicns import nix_libicns
 from sods_packages.imported.nix_libiconv import nix_libiconv
 from sods_packages.imported.nix_libid3tag import nix_libid3tag
 from sods_packages.imported.nix_libidn import nix_libidn
@@ -12253,6 +12275,7 @@ from sods_packages.imported.nix_rename import nix_rename
 from sods_packages.imported.nix_rencode import nix_rencode
 from sods_packages.imported.nix_replace_megaparsec import nix_replace_megaparsec
 from sods_packages.imported.nix_repline import nix_repline
+from sods_packages.imported.nix_reporter import nix_reporter
 from sods_packages.imported.nix_reportlab import nix_reportlab
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_requests_file import nix_requests_file
@@ -13137,6 +13160,7 @@ from sods_packages.imported.nix_whois import nix_whois
 from sods_packages.imported.nix_why3 import nix_why3
 from sods_packages.imported.nix_wildmidi import nix_wildmidi
 from sods_packages.imported.nix_wimlib import nix_wimlib
+from sods_packages.imported.nix_wire import nix_wire
 from sods_packages.imported.nix_wireless_tools import nix_wireless_tools
 from sods_packages.imported.nix_wireshark_cli import nix_wireshark_cli
 from sods_packages.imported.nix_witch import nix_witch
@@ -23205,8 +23229,29 @@ PACKAGES: Map[str, Package] = Map([
   ('gradle-completion', nix_gradle_completion),
   ('gradle-dependency-tree-diff', nix_gradle_dependency_tree_diff),
   ('gradle-native-platform', nix_gradle_native_platform),
+  ('gradlew-fdroid', nix_gradlew_fdroid),
+  ('gradm', nix_gradm),
+  ('grafana', nix_grafana),
+  ('grafana-alloy', nix_grafana_alloy),
+  ('grafana-dash-n-grab', nix_grafana_dash_n_grab),
+  ('grafana-dashboard-linter', nix_grafana_dashboard_linter),
+  ('grafana-image-renderer', nix_grafana_image_renderer),
+  ('grafana-kiosk', nix_grafana_kiosk),
+  ('grafana-loki', nix_grafana_loki),
+  ('grafana-to-ntfy', nix_grafana_to_ntfy),
+  ('grafanactl', nix_grafanactl),
+  ('graff', nix_graff),
+  ('grafterm', nix_grafterm),
+  ('grafx2', nix_grafx2),
   ('grail', nix_grail),
+  ('grails', nix_grails),
+  ('gram', nix_gram),
+  ('gramma', nix_gramma),
+  ('gramps', nix_gramps),
+  ('grandorgue', nix_grandorgue),
+  ('granian', nix_granian),
   ('granite', nix_granite),
+  ('granted', nix_granted),
   ('graphene', nix_graphene),
   ('graphics', nix_graphics),
   ('graphicsmagick', nix_graphicsmagick),
@@ -23947,6 +23992,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libiberty', nix_libiberty),
   ('libical', nix_libical),
   ('libice', nix_libice),
+  ('libicns', nix_libicns),
   ('libiconv', nix_libiconv),
   ('libid3tag', nix_libid3tag),
   ('libidn', nix_libidn),
@@ -25595,6 +25641,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rencode', nix_rencode),
   ('replace-megaparsec', nix_replace_megaparsec),
   ('repline', nix_repline),
+  ('reporter', nix_reporter),
   ('reportlab', nix_reportlab),
   ('requests', nix_requests),
   ('requests-file', nix_requests_file),
@@ -26479,6 +26526,7 @@ PACKAGES: Map[str, Package] = Map([
   ('why3', nix_why3),
   ('wildmidi', nix_wildmidi),
   ('wimlib', nix_wimlib),
+  ('wire', nix_wire),
   ('wireless-tools', nix_wireless_tools),
   ('wireshark-cli', nix_wireshark_cli),
   ('witch', nix_witch),
