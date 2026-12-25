@@ -7238,8 +7238,26 @@ from sods_packages.imported.nix_ferrishot import nix_ferrishot
 from sods_packages.imported.nix_ferron import nix_ferron
 from sods_packages.imported.nix_ferrum import nix_ferrum
 from sods_packages.imported.nix_fertilizer import nix_fertilizer
+from sods_packages.imported.nix_fet_sh import nix_fet_sh
+from sods_packages.imported.nix_fetch import nix_fetch
+from sods_packages.imported.nix_fetch_scm import nix_fetch_scm
+from sods_packages.imported.nix_fetchit import nix_fetchit
+from sods_packages.imported.nix_fetchmail import nix_fetchmail
+from sods_packages.imported.nix_fetchtastic import nix_fetchtastic
+from sods_packages.imported.nix_fetchutils import nix_fetchutils
+from sods_packages.imported.nix_feyngame import nix_feyngame
+from sods_packages.imported.nix_ff2mpv import nix_ff2mpv
+from sods_packages.imported.nix_ff2mpv_go import nix_ff2mpv_go
+from sods_packages.imported.nix_ff2mpv_rust import nix_ff2mpv_rust
 from sods_packages.imported.nix_ff7tk import nix_ff7tk
 from sods_packages.imported.nix_ffado import nix_ffado
+from sods_packages.imported.nix_ffcast import nix_ffcast
+from sods_packages.imported.nix_fff import nix_fff
+from sods_packages.imported.nix_fff_mcp import nix_fff_mcp
+from sods_packages.imported.nix_fffuu import nix_fffuu
+from sods_packages.imported.nix_ffizer import nix_ffizer
+from sods_packages.imported.nix_fflas_ffpack import nix_fflas_ffpack
+from sods_packages.imported.nix_fflinuxprint import nix_fflinuxprint
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_ffmpeg_7_1_6 import nix_ffmpeg_7_1_6
 from sods_packages.imported.nix_ffmpeg_8_1_3 import nix_ffmpeg_8_1_3
@@ -7420,6 +7438,7 @@ from sods_packages.imported.nix_gitdb import nix_gitdb
 from sods_packages.imported.nix_githash import nix_githash
 from sods_packages.imported.nix_gitpython import nix_gitpython
 from sods_packages.imported.nix_gitrev import nix_gitrev
+from sods_packages.imported.nix_givaro import nix_givaro
 from sods_packages.imported.nix_gjs import nix_gjs
 from sods_packages.imported.nix_gklib import nix_gklib
 from sods_packages.imported.nix_gl2ps import nix_gl2ps
@@ -17760,8 +17779,26 @@ PACKAGES: Map[str, Package] = Map([
   ('ferron', nix_ferron),
   ('ferrum', nix_ferrum),
   ('fertilizer', nix_fertilizer),
+  ('fet-sh', nix_fet_sh),
+  ('fetch', nix_fetch),
+  ('fetch-scm', nix_fetch_scm),
+  ('fetchit', nix_fetchit),
+  ('fetchmail', nix_fetchmail),
+  ('fetchtastic', nix_fetchtastic),
+  ('fetchutils', nix_fetchutils),
+  ('feyngame', nix_feyngame),
+  ('ff2mpv', nix_ff2mpv),
+  ('ff2mpv-go', nix_ff2mpv_go),
+  ('ff2mpv-rust', nix_ff2mpv_rust),
   ('ff7tk', nix_ff7tk),
   ('ffado', nix_ffado),
+  ('ffcast', nix_ffcast),
+  ('fff', nix_fff),
+  ('fff-mcp', nix_fff_mcp),
+  ('fffuu', nix_fffuu),
+  ('ffizer', nix_ffizer),
+  ('fflas-ffpack', nix_fflas_ffpack),
+  ('fflinuxprint', nix_fflinuxprint),
   ('ffmpeg', nix_ffmpeg),
   ('ffmpeg-7.1.6', nix_ffmpeg_7_1_6),
   ('ffmpeg-8.1.3', nix_ffmpeg_8_1_3),
@@ -17942,6 +17979,7 @@ PACKAGES: Map[str, Package] = Map([
   ('githash', nix_githash),
   ('gitpython', nix_gitpython),
   ('gitrev', nix_gitrev),
+  ('givaro', nix_givaro),
   ('gjs', nix_gjs),
   ('gklib', nix_gklib),
   ('gl2ps', nix_gl2ps),

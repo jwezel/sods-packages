@@ -5,11 +5,11 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
-from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
+from sods_packages.imported.nix_qtdeclarative_6_12_1 import nix_qtdeclarative_6_12_1
 from sods_packages.imported.nix_qt5compat import nix_qt5compat
-from sods_packages.imported.nix_qtsvg import nix_qtsvg
-from sods_packages.imported.nix_qtbase import nix_qtbase
-from sods_packages.imported.nix_qttools import nix_qttools
+from sods_packages.imported.nix_qtsvg_6_12_1 import nix_qtsvg_6_12_1
+from sods_packages.imported.nix_qtbase_6_12_1 import nix_qtbase_6_12_1
+from sods_packages.imported.nix_qttools_6_12_1 import nix_qttools_6_12_1
 
 nix_ff7tk = package(
   name='ff7tk',
@@ -24,11 +24,11 @@ nix_ff7tk = package(
   build_system=cmake_build_system,
   inputs=(
     zlib,
-    nix_qtdeclarative,
+    nix_qtdeclarative_6_12_1,
     nix_qt5compat,
-    nix_qtsvg,
-    nix_qtbase,
-    nix_qttools,
+    nix_qtsvg_6_12_1,
+    nix_qtbase_6_12_1,
+    nix_qttools_6_12_1,
   ),
   impure_host_toolchain=True,
   synopsis='Toolkit for making tools to edit Final Fantasy VII',

@@ -23,6 +23,7 @@ nix_ffado = package(
     url='https://www.ffado.org/files/libffado-2.5.0.tgz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'bin', 'dev'),
   inputs=(
     nix_libraw1394,

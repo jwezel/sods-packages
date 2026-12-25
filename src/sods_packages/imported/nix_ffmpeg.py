@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import bzip2
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libdvdnav import nix_libdvdnav
 from sods_packages.imported.nix_dav1d import nix_dav1d
 from sods_packages.imported.nix_libtheora import nix_libtheora
 from sods.pkgs import zlib
@@ -29,6 +30,7 @@ from sods_packages.imported.nix_speex import nix_speex
 from sods_packages.imported.nix_v4l_utils import nix_v4l_utils
 from sods_packages.imported.nix_ocl_icd import nix_ocl_icd
 from sods_packages.imported.nix_libssh import nix_libssh
+from sods_packages.imported.nix_libdvdread import nix_libdvdread
 from sods_packages.imported.nix_texinfo import nix_texinfo
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_lame import nix_lame
@@ -38,6 +40,7 @@ from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_x265 import nix_x265
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_openapv import nix_openapv
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
 from sods_packages.imported.nix_svt_av1 import nix_svt_av1
 from sods_packages.imported.nix_libbluray import nix_libbluray
@@ -49,7 +52,7 @@ from sods_packages.imported.nix_librist import nix_librist
 from sods_packages.imported.nix_libva import nix_libva
 from sods_packages.imported.nix_libaom import nix_libaom
 from sods_packages.imported.nix_soxr import nix_soxr
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_zvbi import nix_zvbi
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods.pkgs import xz
@@ -58,13 +61,13 @@ from sods_packages.imported.nix_amf_headers import nix_amf_headers
 
 nix_ffmpeg = package(
   name='ffmpeg',
-  version='6.1.7',
+  version='9.0.2',
   source=origin(
     name='ffmpeg',
-    sha256='0mgqvaw6jv4qpfmvs1ajy9w008p76l6fmhk3x40mq1xr42c6b3vs',
+    sha256='1ga1gcgjqi4a1gkkdyn9f02nc6f43fgv729bqi4s45qjydarrkpx',
     url='https://git.ffmpeg.org/ffmpeg.git',
     method='git-fetch',
-    commit='n6.1.7',
+    commit='n9.0.2',
     recursive=True,
     directory=True,
     submodules=True,
@@ -74,6 +77,7 @@ nix_ffmpeg = package(
   inputs=(
     bzip2,
     nix_perl,
+    nix_libdvdnav,
     nix_dav1d,
     nix_libtheora,
     zlib,
@@ -97,6 +101,7 @@ nix_ffmpeg = package(
     nix_v4l_utils,
     nix_ocl_icd,
     nix_libssh,
+    nix_libdvdread,
     nix_texinfo,
     nix_gmp_with_cxx,
     nix_lame,
@@ -106,6 +111,7 @@ nix_ffmpeg = package(
     nix_x265,
     nix_gnutls,
     nix_fribidi,
+    nix_openapv,
     nix_sdl2_compat,
     nix_svt_av1,
     nix_libbluray,
@@ -117,7 +123,7 @@ nix_ffmpeg = package(
     nix_libva,
     nix_libaom,
     nix_soxr,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_zvbi,
     nix_openjpeg,
     xz,

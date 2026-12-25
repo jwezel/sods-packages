@@ -44197,20 +44197,134 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fertilizer"
   },
+  "fet-sh": {
+    "attr": "fet-sh",
+    "module": "nix_fet_sh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fet_sh"
+  },
+  "fetch": {
+    "attr": "fetch",
+    "module": "nix_fetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fetch"
+  },
+  "fetch-scm": {
+    "attr": "fetch-scm",
+    "module": "nix_fetch_scm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fetch_scm"
+  },
+  "fetchit": {
+    "attr": "fetchit",
+    "module": "nix_fetchit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fetchit"
+  },
+  "fetchmail": {
+    "aliases": [
+      "fetchmail_7"
+    ],
+    "attr": "fetchmail",
+    "module": "nix_fetchmail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fetchmail"
+  },
+  "fetchtastic": {
+    "attr": "fetchtastic",
+    "module": "nix_fetchtastic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fetchtastic"
+  },
+  "fetchutils": {
+    "attr": "fetchutils",
+    "module": "nix_fetchutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fetchutils"
+  },
+  "feyngame": {
+    "attr": "feyngame",
+    "module": "nix_feyngame",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_feyngame"
+  },
+  "ff2mpv": {
+    "attr": "ff2mpv",
+    "module": "nix_ff2mpv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ff2mpv"
+  },
+  "ff2mpv-go": {
+    "attr": "ff2mpv-go",
+    "module": "nix_ff2mpv_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ff2mpv_go"
+  },
+  "ff2mpv-rust": {
+    "attr": "ff2mpv-rust",
+    "module": "nix_ff2mpv_rust",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ff2mpv_rust"
+  },
   "ff7tk": {
-    "attr": "dependency:/nix/store/ipr1a2gdhakiff0bsdwn9p2p876cfgjk-ff7tk-1.3.1.drv",
+    "attr": "ff7tk",
     "module": "nix_ff7tk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ff7tk"
   },
   "ffado": {
-    "attr": "dependency:/nix/store/mln5gzn4xkkf6f8bmkc6yz57hnfvmn8h-ffado-2.5.0.drv",
+    "aliases": [
+      "ffado-mixer"
+    ],
+    "attr": "ffado",
     "module": "nix_ffado",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ffado"
   },
+  "ffcast": {
+    "attr": "ffcast",
+    "module": "nix_ffcast",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffcast"
+  },
+  "fff": {
+    "attr": "fff",
+    "module": "nix_fff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fff"
+  },
+  "fff-mcp": {
+    "attr": "fff-mcp",
+    "module": "nix_fff_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fff_mcp"
+  },
+  "fffuu": {
+    "attr": "fffuu",
+    "module": "nix_fffuu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fffuu"
+  },
+  "ffizer": {
+    "attr": "ffizer",
+    "module": "nix_ffizer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffizer"
+  },
+  "fflas-ffpack": {
+    "attr": "fflas-ffpack",
+    "module": "nix_fflas_ffpack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fflas_ffpack"
+  },
+  "fflinuxprint": {
+    "attr": "fflinuxprint",
+    "module": "nix_fflinuxprint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fflinuxprint"
+  },
   "ffmpeg": {
-    "attr": "dependency:/nix/store/w8j47p19dj2m2m7jp5zas3nr4zlz4wdl-ffmpeg-6.1.7.drv",
+    "attr": "ffmpeg",
     "module": "nix_ffmpeg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ffmpeg"
@@ -45288,6 +45402,12 @@
     "module": "nix_gitrev",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gitrev"
+  },
+  "givaro": {
+    "attr": "dependency:/nix/store/cfyprf8pjiijicm4gdd87ml9zl9zld1p-givaro-4.2.1.drv",
+    "module": "nix_givaro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_givaro"
   },
   "gjs": {
     "attr": "dependency:/nix/store/w0vxbhazr2vf8fr7qiqz4r4ljjgwymha-gjs-1.90.1.drv",
