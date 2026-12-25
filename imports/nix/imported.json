@@ -44576,6 +44576,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_facedetect"
   },
+  "facetimehd-calibration": {
+    "attr": "facetimehd-calibration",
+    "module": "nix_facetimehd_calibration",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_facetimehd_calibration"
+  },
   "facetimehd-firmware": {
     "attr": "facetimehd-firmware",
     "module": "nix_facetimehd_firmware",
