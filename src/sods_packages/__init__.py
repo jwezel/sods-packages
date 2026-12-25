@@ -6257,6 +6257,7 @@ from sods_packages.imported.nix_drone_io import nix_drone_io
 from sods_packages.imported.nix_drone_io_oss import nix_drone_io_oss
 from sods_packages.imported.nix_droopy import nix_droopy
 from sods_packages.imported.nix_dropbear import nix_dropbear
+from sods_packages.imported.nix_dropbox import nix_dropbox
 from sods_packages.imported.nix_dropbox_cli import nix_dropbox_cli
 from sods_packages.imported.nix_dropwatch import nix_dropwatch
 from sods_packages.imported.nix_drum_machine import nix_drum_machine
@@ -17326,6 +17327,7 @@ PACKAGES: Map[str, Package] = Map([
   ('drone.io-oss', nix_drone_io_oss),
   ('droopy', nix_droopy),
   ('dropbear', nix_dropbear),
+  ('dropbox', nix_dropbox),
   ('dropbox-cli', nix_dropbox_cli),
   ('dropwatch', nix_dropwatch),
   ('drum-machine', nix_drum_machine),
