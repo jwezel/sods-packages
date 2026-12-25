@@ -6153,6 +6153,7 @@ from sods_packages.imported.nix_dot2tex import nix_dot2tex
 from sods_packages.imported.nix_dotacat import nix_dotacat
 from sods_packages.imported.nix_dotagents import nix_dotagents
 from sods_packages.imported.nix_dotbot import nix_dotbot
+from sods_packages.imported.nix_dotcolon_fonts import nix_dotcolon_fonts
 from sods_packages.imported.nix_dotconf import nix_dotconf
 from sods_packages.imported.nix_dotenv_cli import nix_dotenv_cli
 from sods_packages.imported.nix_dotenv_linter import nix_dotenv_linter
@@ -17086,6 +17087,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dotacat', nix_dotacat),
   ('dotagents', nix_dotagents),
   ('dotbot', nix_dotbot),
+  ('dotcolon-fonts', nix_dotcolon_fonts),
   ('dotconf', nix_dotconf),
   ('dotenv-cli', nix_dotenv_cli),
   ('dotenv-linter', nix_dotenv_linter),
