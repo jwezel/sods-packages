@@ -58744,6 +58744,150 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gofumpt"
   },
+  "gogcli": {
+    "attr": "gogcli",
+    "module": "nix_gogcli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gogcli"
+  },
+  "gogdl": {
+    "attr": "gogdl",
+    "module": "nix_gogdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gogdl"
+  },
+  "gogetdoc-unstable": {
+    "attr": "gogetdoc",
+    "module": "nix_gogetdoc_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gogetdoc_unstable"
+  },
+  "gogg": {
+    "attr": "gogg",
+    "module": "nix_gogg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gogg"
+  },
+  "gogh": {
+    "attr": "gogh",
+    "module": "nix_gogh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gogh"
+  },
+  "gogogadget": {
+    "attr": "gogogadget",
+    "module": "nix_gogogadget",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gogogadget"
+  },
+  "gogui": {
+    "attr": "gogui",
+    "module": "nix_gogui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gogui"
+  },
+  "gogup": {
+    "attr": "gogup",
+    "module": "nix_gogup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gogup"
+  },
+  "gohufont": {
+    "attr": "gohufont",
+    "module": "nix_gohufont",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gohufont"
+  },
+  "goimapnotify": {
+    "attr": "goimapnotify",
+    "module": "nix_goimapnotify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goimapnotify"
+  },
+  "goimports-reviser": {
+    "attr": "goimports-reviser",
+    "module": "nix_goimports_reviser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goimports_reviser"
+  },
+  "gojo": {
+    "attr": "gojo",
+    "module": "nix_gojo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gojo"
+  },
+  "gojq": {
+    "attr": "gojq",
+    "module": "nix_gojq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gojq"
+  },
+  "gojsontoyaml": {
+    "attr": "gojsontoyaml",
+    "module": "nix_gojsontoyaml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gojsontoyaml"
+  },
+  "gokapi": {
+    "attr": "gokapi",
+    "module": "nix_gokapi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gokapi"
+  },
+  "gokart": {
+    "attr": "gokart",
+    "module": "nix_gokart",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gokart"
+  },
+  "gokey": {
+    "attr": "gokey",
+    "module": "nix_gokey",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gokey"
+  },
+  "gokrazy": {
+    "attr": "gokrazy",
+    "module": "nix_gokrazy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gokrazy"
+  },
+  "gol": {
+    "attr": "gol",
+    "module": "nix_gol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gol"
+  },
+  "goland": {
+    "attr": "goland",
+    "module": "nix_goland",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goland"
+  },
+  "golangci-lint": {
+    "attr": "golangci-lint",
+    "module": "nix_golangci_lint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_golangci_lint"
+  },
+  "golangci-lint-langserver": {
+    "attr": "golangci-lint-langserver",
+    "module": "nix_golangci_lint_langserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_golangci_lint_langserver"
+  },
+  "golazo": {
+    "attr": "golazo",
+    "module": "nix_golazo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_golazo"
+  },
+  "goldberg-emu": {
+    "attr": "goldberg-emu",
+    "module": "nix_goldberg_emu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goldberg_emu"
+  },
   "gom": {
     "attr": "dependency:/nix/store/ryvxiyp75cmdi12jvjlr2knb8m0zz5lz-gom-0.5.6.drv",
     "module": "nix_gom",

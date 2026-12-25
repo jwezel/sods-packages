@@ -9579,6 +9579,30 @@ from sods_packages.imported.nix_goflow import nix_goflow
 from sods_packages.imported.nix_goflow2 import nix_goflow2
 from sods_packages.imported.nix_gofu import nix_gofu
 from sods_packages.imported.nix_gofumpt import nix_gofumpt
+from sods_packages.imported.nix_gogcli import nix_gogcli
+from sods_packages.imported.nix_gogdl import nix_gogdl
+from sods_packages.imported.nix_gogetdoc_unstable import nix_gogetdoc_unstable
+from sods_packages.imported.nix_gogg import nix_gogg
+from sods_packages.imported.nix_gogh import nix_gogh
+from sods_packages.imported.nix_gogogadget import nix_gogogadget
+from sods_packages.imported.nix_gogui import nix_gogui
+from sods_packages.imported.nix_gogup import nix_gogup
+from sods_packages.imported.nix_gohufont import nix_gohufont
+from sods_packages.imported.nix_goimapnotify import nix_goimapnotify
+from sods_packages.imported.nix_goimports_reviser import nix_goimports_reviser
+from sods_packages.imported.nix_gojo import nix_gojo
+from sods_packages.imported.nix_gojq import nix_gojq
+from sods_packages.imported.nix_gojsontoyaml import nix_gojsontoyaml
+from sods_packages.imported.nix_gokapi import nix_gokapi
+from sods_packages.imported.nix_gokart import nix_gokart
+from sods_packages.imported.nix_gokey import nix_gokey
+from sods_packages.imported.nix_gokrazy import nix_gokrazy
+from sods_packages.imported.nix_gol import nix_gol
+from sods_packages.imported.nix_goland import nix_goland
+from sods_packages.imported.nix_golangci_lint import nix_golangci_lint
+from sods_packages.imported.nix_golangci_lint_langserver import nix_golangci_lint_langserver
+from sods_packages.imported.nix_golazo import nix_golazo
+from sods_packages.imported.nix_goldberg_emu import nix_goldberg_emu
 from sods_packages.imported.nix_gom import nix_gom
 from sods_packages.imported.nix_goocanvas import nix_goocanvas
 from sods_packages.imported.nix_goocanvas_2_0_4 import nix_goocanvas_2_0_4
@@ -22635,6 +22659,30 @@ PACKAGES: Map[str, Package] = Map([
   ('goflow2', nix_goflow2),
   ('gofu', nix_gofu),
   ('gofumpt', nix_gofumpt),
+  ('gogcli', nix_gogcli),
+  ('gogdl', nix_gogdl),
+  ('gogetdoc-unstable', nix_gogetdoc_unstable),
+  ('gogg', nix_gogg),
+  ('gogh', nix_gogh),
+  ('gogogadget', nix_gogogadget),
+  ('gogui', nix_gogui),
+  ('gogup', nix_gogup),
+  ('gohufont', nix_gohufont),
+  ('goimapnotify', nix_goimapnotify),
+  ('goimports-reviser', nix_goimports_reviser),
+  ('gojo', nix_gojo),
+  ('gojq', nix_gojq),
+  ('gojsontoyaml', nix_gojsontoyaml),
+  ('gokapi', nix_gokapi),
+  ('gokart', nix_gokart),
+  ('gokey', nix_gokey),
+  ('gokrazy', nix_gokrazy),
+  ('gol', nix_gol),
+  ('goland', nix_goland),
+  ('golangci-lint', nix_golangci_lint),
+  ('golangci-lint-langserver', nix_golangci_lint_langserver),
+  ('golazo', nix_golazo),
+  ('goldberg-emu', nix_goldberg_emu),
   ('gom', nix_gom),
   ('goocanvas', nix_goocanvas),
   ('goocanvas-2.0.4', nix_goocanvas_2_0_4),
