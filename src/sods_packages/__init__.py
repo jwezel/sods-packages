@@ -8501,6 +8501,7 @@ from sods_packages.imported.nix_galah import nix_galah
 from sods_packages.imported.nix_galario import nix_galario
 from sods_packages.imported.nix_galatia_sil import nix_galatia_sil
 from sods_packages.imported.nix_galaxis import nix_galaxis
+from sods_packages.imported.nix_galaxy_buds_client import nix_galaxy_buds_client
 from sods_packages.imported.nix_galculator import nix_galculator
 from sods_packages.imported.nix_gale import nix_gale
 from sods_packages.imported.nix_galen import nix_galen
@@ -21625,6 +21626,7 @@ PACKAGES: Map[str, Package] = Map([
   ('galario', nix_galario),
   ('galatia-sil', nix_galatia_sil),
   ('galaxis', nix_galaxis),
+  ('galaxy-buds-client', nix_galaxy_buds_client),
   ('galculator', nix_galculator),
   ('gale', nix_gale),
   ('galen', nix_galen),
