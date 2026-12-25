@@ -7986,6 +7986,7 @@ from sods_packages.imported.nix_frp import nix_frp
 from sods_packages.imported.nix_frr import nix_frr
 from sods_packages.imported.nix_frugally_deep import nix_frugally_deep
 from sods_packages.imported.nix_fs_io import nix_fs_io
+from sods_packages.imported.nix_fs_uae_launcher import nix_fs_uae_launcher
 from sods_packages.imported.nix_fs_watcher_lsp import nix_fs_watcher_lsp
 from sods_packages.imported.nix_fsarchiver import nix_fsarchiver
 from sods_packages.imported.nix_fsatrace import nix_fsatrace
@@ -8007,9 +8008,28 @@ from sods_packages.imported.nix_fsrx import nix_fsrx
 from sods_packages.imported.nix_fsspec import nix_fsspec
 from sods_packages.imported.nix_fst import nix_fst
 from sods_packages.imported.nix_fstar import nix_fstar
+from sods_packages.imported.nix_fstl import nix_fstl
+from sods_packages.imported.nix_fstrcmp import nix_fstrcmp
 from sods_packages.imported.nix_fstrm import nix_fstrm
+from sods_packages.imported.nix_fsuae import nix_fsuae
+from sods_packages.imported.nix_fsv import nix_fsv
 from sods_packages.imported.nix_fsverity_utils import nix_fsverity_utils
+from sods_packages.imported.nix_fswatch import nix_fswatch
+from sods_packages.imported.nix_fswebcam import nix_fswebcam
+from sods_packages.imported.nix_ft2_clone import nix_ft2_clone
+from sods_packages.imported.nix_ftb_app import nix_ftb_app
+from sods_packages.imported.nix_fte import nix_fte
+from sods_packages.imported.nix_fteqw import nix_fteqw
 from sods_packages.imported.nix_ftgl import nix_ftgl
+from sods_packages.imported.nix_ftop import nix_ftop
+from sods_packages.imported.nix_ftx_prog import nix_ftx_prog
+from sods_packages.imported.nix_ftxui import nix_ftxui
+from sods_packages.imported.nix_fuc import nix_fuc
+from sods_packages.imported.nix_fuchsia_cursor import nix_fuchsia_cursor
+from sods_packages.imported.nix_fujprog import nix_fujprog
+from sods_packages.imported.nix_fulcio import nix_fulcio
+from sods_packages.imported.nix_fulcrum import nix_fulcrum
+from sods_packages.imported.nix_fum import nix_fum
 from sods_packages.imported.nix_functionalplus import nix_functionalplus
 from sods_packages.imported.nix_furo import nix_furo
 from sods_packages.imported.nix_fuse import nix_fuse
@@ -8807,6 +8827,7 @@ from sods_packages.imported.nix_libfprint import nix_libfprint
 from sods_packages.imported.nix_libfprint_tod import nix_libfprint_tod
 from sods_packages.imported.nix_libfreeaptx import nix_libfreeaptx
 from sods_packages.imported.nix_libftdi import nix_libftdi
+from sods_packages.imported.nix_libftdi_0_20 import nix_libftdi_0_20
 from sods_packages.imported.nix_libfyaml import nix_libfyaml
 from sods_packages.imported.nix_libgccjit import nix_libgccjit
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
@@ -10118,6 +10139,8 @@ from sods_packages.imported.nix_pypy import nix_pypy
 from sods_packages.imported.nix_pyqt_builder import nix_pyqt_builder
 from sods_packages.imported.nix_pyqt5 import nix_pyqt5
 from sods_packages.imported.nix_pyqt5_sip import nix_pyqt5_sip
+from sods_packages.imported.nix_pyqt6 import nix_pyqt6
+from sods_packages.imported.nix_pyqt6_sip import nix_pyqt6_sip
 from sods_packages.imported.nix_pyquery import nix_pyquery
 from sods_packages.imported.nix_pyserial import nix_pyserial
 from sods_packages.imported.nix_pyside6 import nix_pyside6
@@ -10254,6 +10277,7 @@ from sods_packages.imported.nix_qttranslations import nix_qttranslations
 from sods_packages.imported.nix_qtwayland import nix_qtwayland
 from sods_packages.imported.nix_qtwayland_5_15_19 import nix_qtwayland_5_15_19
 from sods_packages.imported.nix_qtwebchannel import nix_qtwebchannel
+from sods_packages.imported.nix_qtwebchannel_6_12_1 import nix_qtwebchannel_6_12_1
 from sods_packages.imported.nix_qtwebengine import nix_qtwebengine
 from sods_packages.imported.nix_qtwebsockets import nix_qtwebsockets
 from sods_packages.imported.nix_qtwebsockets_5_15_19 import nix_qtwebsockets_5_15_19
@@ -10365,6 +10389,7 @@ from sods_packages.imported.nix_robin_hood_hashing import nix_robin_hood_hashing
 from sods_packages.imported.nix_robin_map import nix_robin_map
 from sods_packages.imported.nix_roc_toolkit import nix_roc_toolkit
 from sods_packages.imported.nix_rocksdb import nix_rocksdb
+from sods_packages.imported.nix_rocksdb_9_10_0 import nix_rocksdb_9_10_0
 from sods_packages.imported.nix_rocq import nix_rocq
 from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
 from sods_packages.imported.nix_rosezipper import nix_rosezipper
@@ -19319,6 +19344,7 @@ PACKAGES: Map[str, Package] = Map([
   ('frr', nix_frr),
   ('frugally-deep', nix_frugally_deep),
   ('fs-io', nix_fs_io),
+  ('fs-uae-launcher', nix_fs_uae_launcher),
   ('fs-watcher-lsp', nix_fs_watcher_lsp),
   ('fsarchiver', nix_fsarchiver),
   ('fsatrace', nix_fsatrace),
@@ -19340,9 +19366,28 @@ PACKAGES: Map[str, Package] = Map([
   ('fsspec', nix_fsspec),
   ('fst', nix_fst),
   ('fstar', nix_fstar),
+  ('fstl', nix_fstl),
+  ('fstrcmp', nix_fstrcmp),
   ('fstrm', nix_fstrm),
+  ('fsuae', nix_fsuae),
+  ('fsv', nix_fsv),
   ('fsverity-utils', nix_fsverity_utils),
+  ('fswatch', nix_fswatch),
+  ('fswebcam', nix_fswebcam),
+  ('ft2-clone', nix_ft2_clone),
+  ('ftb-app', nix_ftb_app),
+  ('fte', nix_fte),
+  ('fteqw', nix_fteqw),
   ('ftgl', nix_ftgl),
+  ('ftop', nix_ftop),
+  ('ftx-prog', nix_ftx_prog),
+  ('ftxui', nix_ftxui),
+  ('fuc', nix_fuc),
+  ('fuchsia-cursor', nix_fuchsia_cursor),
+  ('fujprog', nix_fujprog),
+  ('fulcio', nix_fulcio),
+  ('fulcrum', nix_fulcrum),
+  ('fum', nix_fum),
   ('functionalplus', nix_functionalplus),
   ('furo', nix_furo),
   ('fuse', nix_fuse),
@@ -20140,6 +20185,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libfprint-tod', nix_libfprint_tod),
   ('libfreeaptx', nix_libfreeaptx),
   ('libftdi', nix_libftdi),
+  ('libftdi-0.20', nix_libftdi_0_20),
   ('libfyaml', nix_libfyaml),
   ('libgccjit', nix_libgccjit),
   ('libgcrypt', nix_libgcrypt),
@@ -21451,6 +21497,8 @@ PACKAGES: Map[str, Package] = Map([
   ('pyqt-builder', nix_pyqt_builder),
   ('pyqt5', nix_pyqt5),
   ('pyqt5-sip', nix_pyqt5_sip),
+  ('pyqt6', nix_pyqt6),
+  ('pyqt6-sip', nix_pyqt6_sip),
   ('pyquery', nix_pyquery),
   ('pyserial', nix_pyserial),
   ('pyside6', nix_pyside6),
@@ -21587,6 +21635,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtwayland', nix_qtwayland),
   ('qtwayland-5.15.19', nix_qtwayland_5_15_19),
   ('qtwebchannel', nix_qtwebchannel),
+  ('qtwebchannel-6.12.1', nix_qtwebchannel_6_12_1),
   ('qtwebengine', nix_qtwebengine),
   ('qtwebsockets', nix_qtwebsockets),
   ('qtwebsockets-5.15.19', nix_qtwebsockets_5_15_19),
@@ -21698,6 +21747,7 @@ PACKAGES: Map[str, Package] = Map([
   ('robin-map', nix_robin_map),
   ('roc-toolkit', nix_roc_toolkit),
   ('rocksdb', nix_rocksdb),
+  ('rocksdb-9.10.0', nix_rocksdb_9_10_0),
   ('rocq', nix_rocq),
   ('roman-numerals', nix_roman_numerals),
   ('rosezipper', nix_rosezipper),
