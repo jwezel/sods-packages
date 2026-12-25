@@ -6226,6 +6226,7 @@ from sods_packages.imported.nix_drawy import nix_drawy
 from sods_packages.imported.nix_drbd import nix_drbd
 from sods_packages.imported.nix_dreamchess import nix_dreamchess
 from sods_packages.imported.nix_dreamweb import nix_dreamweb
+from sods_packages.imported.nix_dri_pkgconfig_stub import nix_dri_pkgconfig_stub
 from sods_packages.imported.nix_drift import nix_drift
 from sods_packages.imported.nix_driftctl import nix_driftctl
 from sods_packages.imported.nix_driftnet import nix_driftnet
@@ -17244,6 +17245,7 @@ PACKAGES: Map[str, Package] = Map([
   ('drbd', nix_drbd),
   ('dreamchess', nix_dreamchess),
   ('dreamweb', nix_dreamweb),
+  ('dri-pkgconfig-stub', nix_dri_pkgconfig_stub),
   ('drift', nix_drift),
   ('driftctl', nix_driftctl),
   ('driftnet', nix_driftnet),

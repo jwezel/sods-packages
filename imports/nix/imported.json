@@ -37974,6 +37974,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dreamweb"
   },
+  "dri-pkgconfig-stub": {
+    "attr": "dri-pkgconfig-stub",
+    "module": "nix_dri_pkgconfig_stub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dri_pkgconfig_stub"
+  },
   "drift": {
     "attr": "drift",
     "module": "nix_drift",
