@@ -47868,6 +47868,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fixtures"
   },
+  "fixup-yarn-lock": {
+    "attr": "fixup-yarn-lock",
+    "module": "nix_fixup_yarn_lock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fixup_yarn_lock"
+  },
   "fizz": {
     "attr": "fizz",
     "module": "nix_fizz",

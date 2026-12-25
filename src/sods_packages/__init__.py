@@ -7836,6 +7836,7 @@ from sods_packages.imported.nix_fix import nix_fix
 from sods_packages.imported.nix_fixedsys_excelsior import nix_fixedsys_excelsior
 from sods_packages.imported.nix_fixjson import nix_fixjson
 from sods_packages.imported.nix_fixtures import nix_fixtures
+from sods_packages.imported.nix_fixup_yarn_lock import nix_fixup_yarn_lock
 from sods_packages.imported.nix_fizz import nix_fizz
 from sods_packages.imported.nix_fjo import nix_fjo
 from sods_packages.imported.nix_flac import nix_flac
@@ -20652,6 +20653,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fixedsys-excelsior', nix_fixedsys_excelsior),
   ('fixjson', nix_fixjson),
   ('fixtures', nix_fixtures),
+  ('fixup-yarn-lock', nix_fixup_yarn_lock),
   ('fizz', nix_fizz),
   ('fjo', nix_fjo),
   ('flac', nix_flac),
