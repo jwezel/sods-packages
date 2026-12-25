@@ -265,6 +265,8 @@ from sods_packages.imported.nix_Crypt_SysRandom import nix_Crypt_SysRandom
 from sods_packages.imported.nix_CryptSharpStandard import nix_CryptSharpStandard
 from sods_packages.imported.nix_CryptX import nix_CryptX
 from sods_packages.imported.nix_CsvHelper import nix_CsvHelper
+from sods_packages.imported.nix_Curses import nix_Curses
+from sods_packages.imported.nix_Curses_UI import nix_Curses_UI
 from sods_packages.imported.nix_CycloneDX_Core import nix_CycloneDX_Core
 from sods_packages.imported.nix_CycloneDX_Spdx import nix_CycloneDX_Spdx
 from sods_packages.imported.nix_CycloneDX_Spdx_Interop import nix_CycloneDX_Spdx_Interop
@@ -313,6 +315,7 @@ from sods_packages.imported.nix_DryIoc_dll import nix_DryIoc_dll
 from sods_packages.imported.nix_Duplicati_StreamUtil import nix_Duplicati_StreamUtil
 from sods_packages.imported.nix_EFCore_NamingConventions import nix_EFCore_NamingConventions
 from sods_packages.imported.nix_EV import nix_EV
+from sods_packages.imported.nix_EZminc import nix_EZminc
 from sods_packages.imported.nix_Encode_EUCJPASCII import nix_Encode_EUCJPASCII
 from sods_packages.imported.nix_Encode_HanExtra import nix_Encode_HanExtra
 from sods_packages.imported.nix_Encode_IMAPUTF7 import nix_Encode_IMAPUTF7
@@ -1374,6 +1377,7 @@ from sods_packages.imported.nix_Tomlyn import nix_Tomlyn
 from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 from sods_packages.imported.nix_Types_Serialiser import nix_Types_Serialiser
 from sods_packages.imported.nix_URI import nix_URI
+from sods_packages.imported.nix_URI_Find import nix_URI_Find
 from sods_packages.imported.nix_Unicode_LineBreak import nix_Unicode_LineBreak
 from sods_packages.imported.nix_Unicode_UTF8 import nix_Unicode_UTF8
 from sods_packages.imported.nix_UnshieldSharp import nix_UnshieldSharp
@@ -1540,6 +1544,7 @@ from sods_packages.imported.nix_adi1090x_plymouth_themes import nix_adi1090x_ply
 from sods_packages.imported.nix_adidnsdump import nix_adidnsdump
 from sods_packages.imported.nix_adif_multitool import nix_adif_multitool
 from sods_packages.imported.nix_adios2 import nix_adios2
+from sods_packages.imported.nix_adios2_2_12_1 import nix_adios2_2_12_1
 from sods_packages.imported.nix_adjunctions import nix_adjunctions
 from sods_packages.imported.nix_adlplug import nix_adlplug
 from sods_packages.imported.nix_admin_fe import nix_admin_fe
@@ -6940,11 +6945,32 @@ from sods_packages.imported.nix_ext3grep import nix_ext3grep
 from sods_packages.imported.nix_ext4magic import nix_ext4magic
 from sods_packages.imported.nix_extensible_exceptions import nix_extensible_exceptions
 from sods_packages.imported.nix_external_editor_revived import nix_external_editor_revived
+from sods_packages.imported.nix_extest import nix_extest
+from sods_packages.imported.nix_extism_cli import nix_extism_cli
+from sods_packages.imported.nix_extism_js import nix_extism_js
 from sods_packages.imported.nix_extlib import nix_extlib
 from sods_packages.imported.nix_extra import nix_extra
 from sods_packages.imported.nix_extra_cmake_modules import nix_extra_cmake_modules
+from sods_packages.imported.nix_extra_container import nix_extra_container
+from sods_packages.imported.nix_extrace import nix_extrace
+from sods_packages.imported.nix_extract_dtb import nix_extract_dtb
+from sods_packages.imported.nix_extract_xiso import nix_extract_xiso
+from sods_packages.imported.nix_extract_url import nix_extract_url
 from sods_packages.imported.nix_extractpdfmark import nix_extractpdfmark
+from sods_packages.imported.nix_extremetuxracer import nix_extremetuxracer
+from sods_packages.imported.nix_extrude import nix_extrude
+from sods_packages.imported.nix_extundelete import nix_extundelete
+from sods_packages.imported.nix_exult import nix_exult
+from sods_packages.imported.nix_eye_witness import nix_eye_witness
 from sods_packages.imported.nix_eyed3 import nix_eyed3
+from sods_packages.imported.nix_eyedropper import nix_eyedropper
+from sods_packages.imported.nix_eza import nix_eza
+from sods_packages.imported.nix_ezno import nix_ezno
+from sods_packages.imported.nix_ezquake import nix_ezquake
+from sods_packages.imported.nix_ezra_sil import nix_ezra_sil
+from sods_packages.imported.nix_ezstream import nix_ezstream
+from sods_packages.imported.nix_eztrace import nix_eztrace
+from sods_packages.imported.nix_f1_8 import nix_f1_8
 from sods_packages.imported.nix_f3d import nix_f3d
 from sods_packages.imported.nix_faac import nix_faac
 from sods_packages.imported.nix_faad2 import nix_faad2
@@ -7522,6 +7548,7 @@ from sods_packages.imported.nix_isort import nix_isort
 from sods_packages.imported.nix_ispc import nix_ispc
 from sods_packages.imported.nix_iter import nix_iter
 from sods_packages.imported.nix_itk import nix_itk
+from sods_packages.imported.nix_itk_5_2_1 import nix_itk_5_2_1
 from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
 from sods_packages.imported.nix_itstool import nix_itstool
 from sods_packages.imported.nix_iverilog import nix_iverilog
@@ -8744,6 +8771,7 @@ from sods_packages.imported.nix_osi import nix_osi
 from sods_packages.imported.nix_osm_gps_map import nix_osm_gps_map
 from sods_packages.imported.nix_osqp import nix_osqp
 from sods_packages.imported.nix_ostree import nix_ostree
+from sods_packages.imported.nix_otf2 import nix_otf2
 from sods_packages.imported.nix_otf2bdf import nix_otf2bdf
 from sods_packages.imported.nix_ots_python import nix_ots_python
 from sods_packages.imported.nix_ounit2 import nix_ounit2
@@ -9681,6 +9709,7 @@ from sods_packages.imported.nix_tabulate import nix_tabulate
 from sods_packages.imported.nix_tag_expressions import nix_tag_expressions
 from sods_packages.imported.nix_tagged import nix_tagged
 from sods_packages.imported.nix_taglib import nix_taglib
+from sods_packages.imported.nix_taglib_2_2_1 import nix_taglib_2_2_1
 from sods_packages.imported.nix_taglib_extras import nix_taglib_extras
 from sods_packages.imported.nix_tagsoup import nix_tagsoup
 from sods_packages.imported.nix_tailwindcss_4 import nix_tailwindcss_4
@@ -10492,6 +10521,8 @@ PACKAGES: Map[str, Package] = Map([
   ('CryptSharpStandard', nix_CryptSharpStandard),
   ('CryptX', nix_CryptX),
   ('CsvHelper', nix_CsvHelper),
+  ('Curses', nix_Curses),
+  ('Curses-UI', nix_Curses_UI),
   ('CycloneDX.Core', nix_CycloneDX_Core),
   ('CycloneDX.Spdx', nix_CycloneDX_Spdx),
   ('CycloneDX.Spdx.Interop', nix_CycloneDX_Spdx_Interop),
@@ -10540,6 +10571,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Duplicati.StreamUtil', nix_Duplicati_StreamUtil),
   ('EFCore.NamingConventions', nix_EFCore_NamingConventions),
   ('EV', nix_EV),
+  ('EZminc', nix_EZminc),
   ('Encode-EUCJPASCII', nix_Encode_EUCJPASCII),
   ('Encode-HanExtra', nix_Encode_HanExtra),
   ('Encode-IMAPUTF7', nix_Encode_IMAPUTF7),
@@ -11601,6 +11633,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Try-Tiny', nix_Try_Tiny),
   ('Types-Serialiser', nix_Types_Serialiser),
   ('URI', nix_URI),
+  ('URI-Find', nix_URI_Find),
   ('Unicode-LineBreak', nix_Unicode_LineBreak),
   ('Unicode-UTF8', nix_Unicode_UTF8),
   ('UnshieldSharp', nix_UnshieldSharp),
@@ -11767,6 +11800,7 @@ PACKAGES: Map[str, Package] = Map([
   ('adidnsdump', nix_adidnsdump),
   ('adif-multitool', nix_adif_multitool),
   ('adios2', nix_adios2),
+  ('adios2-2.12.1', nix_adios2_2_12_1),
   ('adjunctions', nix_adjunctions),
   ('adlplug', nix_adlplug),
   ('admin-fe', nix_admin_fe),
@@ -17167,11 +17201,32 @@ PACKAGES: Map[str, Package] = Map([
   ('ext4magic', nix_ext4magic),
   ('extensible-exceptions', nix_extensible_exceptions),
   ('external-editor-revived', nix_external_editor_revived),
+  ('extest', nix_extest),
+  ('extism-cli', nix_extism_cli),
+  ('extism-js', nix_extism_js),
   ('extlib', nix_extlib),
   ('extra', nix_extra),
   ('extra-cmake-modules', nix_extra_cmake_modules),
+  ('extra-container', nix_extra_container),
+  ('extrace', nix_extrace),
+  ('extract-dtb', nix_extract_dtb),
+  ('extract-xiso', nix_extract_xiso),
+  ('extract_url', nix_extract_url),
   ('extractpdfmark', nix_extractpdfmark),
+  ('extremetuxracer', nix_extremetuxracer),
+  ('extrude', nix_extrude),
+  ('extundelete', nix_extundelete),
+  ('exult', nix_exult),
+  ('eye-witness', nix_eye_witness),
   ('eyed3', nix_eyed3),
+  ('eyedropper', nix_eyedropper),
+  ('eza', nix_eza),
+  ('ezno', nix_ezno),
+  ('ezquake', nix_ezquake),
+  ('ezra-sil', nix_ezra_sil),
+  ('ezstream', nix_ezstream),
+  ('eztrace', nix_eztrace),
+  ('f1_8', nix_f1_8),
   ('f3d', nix_f3d),
   ('faac', nix_faac),
   ('faad2', nix_faad2),
@@ -17749,6 +17804,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ispc', nix_ispc),
   ('iter', nix_iter),
   ('itk', nix_itk),
+  ('itk-5.2.1', nix_itk_5_2_1),
   ('itsdangerous', nix_itsdangerous),
   ('itstool', nix_itstool),
   ('iverilog', nix_iverilog),
@@ -18971,6 +19027,7 @@ PACKAGES: Map[str, Package] = Map([
   ('osm-gps-map', nix_osm_gps_map),
   ('osqp', nix_osqp),
   ('ostree', nix_ostree),
+  ('otf2', nix_otf2),
   ('otf2bdf', nix_otf2bdf),
   ('ots-python', nix_ots_python),
   ('ounit2', nix_ounit2),
@@ -19908,6 +19965,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tag-expressions', nix_tag_expressions),
   ('tagged', nix_tagged),
   ('taglib', nix_taglib),
+  ('taglib-2.2.1', nix_taglib_2_2_1),
   ('taglib-extras', nix_taglib_extras),
   ('tagsoup', nix_tagsoup),
   ('tailwindcss_4', nix_tailwindcss_4),

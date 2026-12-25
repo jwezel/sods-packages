@@ -4,10 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import setuptools_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_filetype import nix_filetype
-from sods_packages.imported.nix_deprecation import nix_deprecation
-from sods_packages.imported.nix_setuptools import nix_setuptools
-from sods_packages.imported.nix_python3 import nix_python3
 
 nix_eyed3 = package(
   name='eyed3',
@@ -21,12 +17,6 @@ nix_eyed3 = package(
   ),
   build_system=setuptools_build_system,
   outputs=('out', 'dist'),
-  inputs=(
-    nix_filetype,
-    nix_deprecation,
-    nix_setuptools,
-    nix_python3,
-  ),
   impure_host_toolchain=True,
   synopsis='Python module and command line program for processing ID3 tags',
   home_page='https://eyed3.nicfit.net/',
