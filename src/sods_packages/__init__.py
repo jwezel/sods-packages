@@ -5047,6 +5047,7 @@ from sods_packages.imported.nix_csxcad import nix_csxcad
 from sods_packages.imported.nix_ctagdrc import nix_ctagdrc
 from sods_packages.imported.nix_ctags import nix_ctags
 from sods_packages.imported.nix_ctags_lsp import nix_ctags_lsp
+from sods_packages.imported.nix_ctags_wrapped import nix_ctags_wrapped
 from sods_packages.imported.nix_ctemplate import nix_ctemplate
 from sods_packages.imported.nix_ctl import nix_ctl
 from sods_packages.imported.nix_ctlptl import nix_ctlptl
@@ -14846,6 +14847,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ctagdrc', nix_ctagdrc),
   ('ctags', nix_ctags),
   ('ctags-lsp', nix_ctags_lsp),
+  ('ctags-wrapped', nix_ctags_wrapped),
   ('ctemplate', nix_ctemplate),
   ('ctl', nix_ctl),
   ('ctlptl', nix_ctlptl),
