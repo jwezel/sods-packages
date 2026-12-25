@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "edido",
   "error": "edido: missing source metadata",
+  "last_triage_error": "edido is a source-less Nixpkgs writeShellApplication (pkgs/by-name/ed/edido/package.nix) whose entire program is the nixpkgs-local file edido.sh embedded via builtins.readFile; it has no version, homepage, or upstream source URL/hash. Importer retry still yields 'missing source metadata'.",
   "metadata": {
     "attr": "edido",
     "availableOnHost": true,
@@ -45,5 +47,5 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
