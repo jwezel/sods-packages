@@ -2843,6 +2843,7 @@ from sods_packages.imported.nix_ausaxs import nix_ausaxs
 from sods_packages.imported.nix_ausweisapp import nix_ausweisapp
 from sods_packages.imported.nix_ausweiskopie import nix_ausweiskopie
 from sods_packages.imported.nix_autenticacao_gov_pt_bin import nix_autenticacao_gov_pt_bin
+from sods_packages.imported.nix_auth import nix_auth
 from sods_packages.imported.nix_auth0_cli import nix_auth0_cli
 from sods_packages.imported.nix_authelia import nix_authelia
 from sods_packages.imported.nix_authenticate_oauth import nix_authenticate_oauth
@@ -9744,6 +9745,29 @@ from sods_packages.imported.nix_gotestdox import nix_gotestdox
 from sods_packages.imported.nix_gotestfmt import nix_gotestfmt
 from sods_packages.imported.nix_gotests import nix_gotests
 from sods_packages.imported.nix_gotestsum import nix_gotestsum
+from sods_packages.imported.nix_gotestwaf import nix_gotestwaf
+from sods_packages.imported.nix_gotify_cli import nix_gotify_cli
+from sods_packages.imported.nix_gotify_desktop import nix_gotify_desktop
+from sods_packages.imported.nix_gotify_server import nix_gotify_server
+from sods_packages.imported.nix_gotip import nix_gotip
+from sods_packages.imported.nix_gotlsaflare import nix_gotlsaflare
+from sods_packages.imported.nix_gotmplfmt import nix_gotmplfmt
+from sods_packages.imported.nix_gotmplfmt_hugo import nix_gotmplfmt_hugo
+from sods_packages.imported.nix_goto import nix_goto
+from sods_packages.imported.nix_gotools import nix_gotools
+from sods_packages.imported.nix_gotop import nix_gotop
+from sods_packages.imported.nix_gotosocial import nix_gotosocial
+from sods_packages.imported.nix_gotraceui import nix_gotraceui
+from sods_packages.imported.nix_gotree import nix_gotree
+from sods_packages.imported.nix_gotrue import nix_gotrue
+from sods_packages.imported.nix_gotty import nix_gotty
+from sods_packages.imported.nix_gotypist import nix_gotypist
+from sods_packages.imported.nix_goudy_bookletter_1911 import nix_goudy_bookletter_1911
+from sods_packages.imported.nix_goupile import nix_goupile
+from sods_packages.imported.nix_gource import nix_gource
+from sods_packages.imported.nix_govc import nix_govc
+from sods_packages.imported.nix_govee2mqtt import nix_govee2mqtt
+from sods_packages.imported.nix_goverlay import nix_goverlay
 from sods_packages.imported.nix_gpac import nix_gpac
 from sods_packages.imported.nix_gperf import nix_gperf
 from sods_packages.imported.nix_gperftools import nix_gperftools
@@ -10263,6 +10287,7 @@ from sods_packages.imported.nix_lastools import nix_lastools
 from sods_packages.imported.nix_laszip import nix_laszip
 from sods_packages.imported.nix_layer_shell_qt import nix_layer_shell_qt
 from sods_packages.imported.nix_lazarus_gtk3 import nix_lazarus_gtk3
+from sods_packages.imported.nix_lazarus_qt6 import nix_lazarus_qt6
 from sods_packages.imported.nix_lazy_object_proxy import nix_lazy_object_proxy
 from sods_packages.imported.nix_lcevcdec import nix_lcevcdec
 from sods_packages.imported.nix_lcms2 import nix_lcms2
@@ -16070,6 +16095,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ausweisapp', nix_ausweisapp),
   ('ausweiskopie', nix_ausweiskopie),
   ('autenticacao-gov-pt-bin', nix_autenticacao_gov_pt_bin),
+  ('auth', nix_auth),
   ('auth0-cli', nix_auth0_cli),
   ('authelia', nix_authelia),
   ('authenticate-oauth', nix_authenticate_oauth),
@@ -22971,6 +22997,29 @@ PACKAGES: Map[str, Package] = Map([
   ('gotestfmt', nix_gotestfmt),
   ('gotests', nix_gotests),
   ('gotestsum', nix_gotestsum),
+  ('gotestwaf', nix_gotestwaf),
+  ('gotify-cli', nix_gotify_cli),
+  ('gotify-desktop', nix_gotify_desktop),
+  ('gotify-server', nix_gotify_server),
+  ('gotip', nix_gotip),
+  ('gotlsaflare', nix_gotlsaflare),
+  ('gotmplfmt', nix_gotmplfmt),
+  ('gotmplfmt-hugo', nix_gotmplfmt_hugo),
+  ('goto', nix_goto),
+  ('gotools', nix_gotools),
+  ('gotop', nix_gotop),
+  ('gotosocial', nix_gotosocial),
+  ('gotraceui', nix_gotraceui),
+  ('gotree', nix_gotree),
+  ('gotrue', nix_gotrue),
+  ('gotty', nix_gotty),
+  ('gotypist', nix_gotypist),
+  ('goudy-bookletter-1911', nix_goudy_bookletter_1911),
+  ('goupile', nix_goupile),
+  ('gource', nix_gource),
+  ('govc', nix_govc),
+  ('govee2mqtt', nix_govee2mqtt),
+  ('goverlay', nix_goverlay),
   ('gpac', nix_gpac),
   ('gperf', nix_gperf),
   ('gperftools', nix_gperftools),
@@ -23490,6 +23539,7 @@ PACKAGES: Map[str, Package] = Map([
   ('laszip', nix_laszip),
   ('layer-shell-qt', nix_layer_shell_qt),
   ('lazarus-gtk3', nix_lazarus_gtk3),
+  ('lazarus-qt6', nix_lazarus_qt6),
   ('lazy-object-proxy', nix_lazy_object_proxy),
   ('lcevcdec', nix_lcevcdec),
   ('lcms2', nix_lcms2),
