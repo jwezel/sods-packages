@@ -5730,6 +5730,7 @@ from sods_packages.imported.nix_devin_desktop import nix_devin_desktop
 from sods_packages.imported.nix_devmode import nix_devmode
 from sods_packages.imported.nix_devour import nix_devour
 from sods_packages.imported.nix_devpi_client import nix_devpi_client
+from sods_packages.imported.nix_devpi_server import nix_devpi_server
 from sods_packages.imported.nix_devpod import nix_devpod
 from sods_packages.imported.nix_devpod_desktop import nix_devpod_desktop
 from sods_packages.imported.nix_devspace import nix_devspace
@@ -16382,6 +16383,7 @@ PACKAGES: Map[str, Package] = Map([
   ('devmode', nix_devmode),
   ('devour', nix_devour),
   ('devpi-client', nix_devpi_client),
+  ('devpi-server', nix_devpi_server),
   ('devpod', nix_devpod),
   ('devpod-desktop', nix_devpod_desktop),
   ('devspace', nix_devspace),

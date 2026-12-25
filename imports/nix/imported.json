@@ -34891,6 +34891,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_devpi_client"
   },
+  "devpi-server": {
+    "attr": "devpi-server",
+    "module": "nix_devpi_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_devpi_server"
+  },
   "devpod": {
     "attr": "devpod",
     "module": "nix_devpod",
