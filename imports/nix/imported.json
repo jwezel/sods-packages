@@ -39771,17 +39771,161 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_enter_tex"
   },
+  "entire": {
+    "attr": "entire",
+    "module": "nix_entire",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_entire"
+  },
+  "entr": {
+    "attr": "entr",
+    "module": "nix_entr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_entr"
+  },
   "entropy": {
-    "attr": "dependency:/nix/store/kxn7l87hhjgdblzcx8rr4xbkgx5l6iz9-entropy-0.4.1.11.drv",
+    "attr": "entropy",
     "module": "nix_entropy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_entropy"
+  },
+  "entt": {
+    "attr": "entt",
+    "module": "nix_entt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_entt"
+  },
+  "entwine": {
+    "attr": "entwine",
+    "module": "nix_entwine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_entwine"
+  },
+  "enum4linux": {
+    "attr": "enum4linux",
+    "module": "nix_enum4linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_enum4linux"
+  },
+  "enum4linux-ng": {
+    "attr": "enum4linux-ng",
+    "module": "nix_enum4linux_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_enum4linux_ng"
+  },
+  "enumer": {
+    "attr": "enumer",
+    "module": "nix_enumer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_enumer"
+  },
+  "enumerepo": {
+    "attr": "enumerepo",
+    "module": "nix_enumerepo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_enumerepo"
   },
   "env-locale": {
     "attr": "dependency:/nix/store/lcg2ij2fzjsr9263qfv85skna8rqm4d5-env-locale-1.0.0.1.drv",
     "module": "nix_env_locale",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_env_locale"
+  },
+  "envchain": {
+    "attr": "envchain",
+    "module": "nix_envchain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_envchain"
+  },
+  "envconsul": {
+    "attr": "envconsul",
+    "module": "nix_envconsul",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_envconsul"
+  },
+  "envdiff": {
+    "attr": "envdiff",
+    "module": "nix_envdiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_envdiff"
+  },
+  "envfs": {
+    "attr": "envfs",
+    "module": "nix_envfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_envfs"
+  },
+  "envio": {
+    "attr": "envio",
+    "module": "nix_envio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_envio"
+  },
+  "envoluntary": {
+    "attr": "envoluntary",
+    "module": "nix_envoluntary",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_envoluntary"
+  },
+  "envoy": {
+    "attr": "envoy",
+    "module": "nix_envoy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_envoy"
+  },
+  "envoy-bin": {
+    "attr": "envoy-bin",
+    "module": "nix_envoy_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_envoy_bin"
+  },
+  "envsubst": {
+    "attr": "envsubst",
+    "module": "nix_envsubst",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_envsubst"
+  },
+  "envypn-font": {
+    "attr": "envypn-font",
+    "module": "nix_envypn_font",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_envypn_font"
+  },
+  "enyo-launcher": {
+    "attr": "enyo-launcher",
+    "module": "nix_enyo_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_enyo_launcher"
+  },
+  "enzyme": {
+    "attr": "enzyme",
+    "module": "nix_enzyme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_enzyme"
+  },
+  "eog": {
+    "attr": "eog",
+    "module": "nix_eog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eog"
+  },
+  "eom": {
+    "attr": "eom",
+    "module": "nix_eom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eom"
+  },
+  "eos-installer": {
+    "attr": "eos-installer",
+    "module": "nix_eos_installer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eos_installer"
+  },
+  "eot_utilities": {
+    "attr": "eot_utilities",
+    "module": "nix_eot_utilities",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eot_utilities"
   },
   "ephemeral-port-reserve": {
     "attr": "dependency:/nix/store/1qj8iiqkh13zvn910snaknhpz3s73sjh-python3.14-ephemeral-port-reserve-1.1.4.drv",
@@ -46151,6 +46295,12 @@
     "module": "nix_libportal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libportal"
+  },
+  "libportal-gtk3": {
+    "attr": "dependency:/nix/store/36dz4yqivpcxahcw650wag53gfns3hrh-libportal-gtk3-0.9.1.drv",
+    "module": "nix_libportal_gtk3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libportal_gtk3"
   },
   "libportal-gtk4": {
     "attr": "dependency:/nix/store/ywimmv8zgdqczgx3qx6j1gwsahyldhjw-libportal-gtk4-0.9.1.drv",

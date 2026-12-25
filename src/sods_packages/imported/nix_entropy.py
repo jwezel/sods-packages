@@ -4,19 +4,24 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_go import nix_go
 
 nix_entropy = package(
   name='entropy',
-  version='0.4.1.11',
+  version='1.0.7',
   source=origin(
-    name='entropy-0.4.1.11.tar.gz',
-    sha256='1slj5n783k2amsx2hqs5qwvcw4rgfhdhgmiyg7cii0wg4w0mmpgm',
-    url='https://hackage.haskell.org/package/entropy-0.4.1.11.tar.gz',
+    name='source',
+    sha256='08jlzbpf6hvkv47pqkas3ja69mal2214j31asf28kdwxkm49cgss',
+    url='https://github.com/EwenQuim/entropy/archive/v1.0.7.tar.gz',
+    recursive=True,
+    directory=True,
   ),
   build_system=gnu_build_system,
-  outputs=('out', 'doc'),
+  inputs=(
+    nix_go,
+  ),
   impure_host_toolchain=True,
-  synopsis='A platform independent entropy source',
-  home_page='https://hackage.haskell.org/package/entropy',
-  license='BSD-3-Clause',
+  synopsis='Tool to scan your codebase for high entropy lines, which are often secrets',
+  home_page='https://github.com/EwenQuim/entropy',
+  license='MIT',
 )

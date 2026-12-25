@@ -6513,8 +6513,32 @@ from sods_packages.imported.nix_ente_cli import nix_ente_cli
 from sods_packages.imported.nix_ente_desktop import nix_ente_desktop
 from sods_packages.imported.nix_ente_web_photos import nix_ente_web_photos
 from sods_packages.imported.nix_enter_tex import nix_enter_tex
+from sods_packages.imported.nix_entire import nix_entire
+from sods_packages.imported.nix_entr import nix_entr
 from sods_packages.imported.nix_entropy import nix_entropy
+from sods_packages.imported.nix_entt import nix_entt
+from sods_packages.imported.nix_entwine import nix_entwine
+from sods_packages.imported.nix_enum4linux import nix_enum4linux
+from sods_packages.imported.nix_enum4linux_ng import nix_enum4linux_ng
+from sods_packages.imported.nix_enumer import nix_enumer
+from sods_packages.imported.nix_enumerepo import nix_enumerepo
 from sods_packages.imported.nix_env_locale import nix_env_locale
+from sods_packages.imported.nix_envchain import nix_envchain
+from sods_packages.imported.nix_envconsul import nix_envconsul
+from sods_packages.imported.nix_envdiff import nix_envdiff
+from sods_packages.imported.nix_envfs import nix_envfs
+from sods_packages.imported.nix_envio import nix_envio
+from sods_packages.imported.nix_envoluntary import nix_envoluntary
+from sods_packages.imported.nix_envoy import nix_envoy
+from sods_packages.imported.nix_envoy_bin import nix_envoy_bin
+from sods_packages.imported.nix_envsubst import nix_envsubst
+from sods_packages.imported.nix_envypn_font import nix_envypn_font
+from sods_packages.imported.nix_enyo_launcher import nix_enyo_launcher
+from sods_packages.imported.nix_enzyme import nix_enzyme
+from sods_packages.imported.nix_eog import nix_eog
+from sods_packages.imported.nix_eom import nix_eom
+from sods_packages.imported.nix_eos_installer import nix_eos_installer
+from sods_packages.imported.nix_eot_utilities import nix_eot_utilities
 from sods_packages.imported.nix_ephemeral_port_reserve import nix_ephemeral_port_reserve
 from sods_packages.imported.nix_eqaf import nix_eqaf
 from sods_packages.imported.nix_eradicate import nix_eradicate
@@ -7576,6 +7600,7 @@ from sods_packages.imported.nix_libpng import nix_libpng
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libpoly import nix_libpoly
 from sods_packages.imported.nix_libportal import nix_libportal
+from sods_packages.imported.nix_libportal_gtk3 import nix_libportal_gtk3
 from sods_packages.imported.nix_libportal_gtk4 import nix_libportal_gtk4
 from sods_packages.imported.nix_libppd import nix_libppd
 from sods_packages.imported.nix_libpq import nix_libpq
@@ -16287,8 +16312,32 @@ PACKAGES: Map[str, Package] = Map([
   ('ente-desktop', nix_ente_desktop),
   ('ente-web-photos', nix_ente_web_photos),
   ('enter-tex', nix_enter_tex),
+  ('entire', nix_entire),
+  ('entr', nix_entr),
   ('entropy', nix_entropy),
+  ('entt', nix_entt),
+  ('entwine', nix_entwine),
+  ('enum4linux', nix_enum4linux),
+  ('enum4linux-ng', nix_enum4linux_ng),
+  ('enumer', nix_enumer),
+  ('enumerepo', nix_enumerepo),
   ('env-locale', nix_env_locale),
+  ('envchain', nix_envchain),
+  ('envconsul', nix_envconsul),
+  ('envdiff', nix_envdiff),
+  ('envfs', nix_envfs),
+  ('envio', nix_envio),
+  ('envoluntary', nix_envoluntary),
+  ('envoy', nix_envoy),
+  ('envoy-bin', nix_envoy_bin),
+  ('envsubst', nix_envsubst),
+  ('envypn-font', nix_envypn_font),
+  ('enyo-launcher', nix_enyo_launcher),
+  ('enzyme', nix_enzyme),
+  ('eog', nix_eog),
+  ('eom', nix_eom),
+  ('eos-installer', nix_eos_installer),
+  ('eot_utilities', nix_eot_utilities),
   ('ephemeral-port-reserve', nix_ephemeral_port_reserve),
   ('eqaf', nix_eqaf),
   ('eradicate', nix_eradicate),
@@ -17350,6 +17399,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libpng-apng', nix_libpng_apng),
   ('libpoly', nix_libpoly),
   ('libportal', nix_libportal),
+  ('libportal-gtk3', nix_libportal_gtk3),
   ('libportal-gtk4', nix_libportal_gtk4),
   ('libppd', nix_libppd),
   ('libpq', nix_libpq),
