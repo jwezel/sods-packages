@@ -8802,12 +8802,37 @@ from sods_packages.imported.nix_git_privacy import nix_git_privacy
 from sods_packages.imported.nix_git_prole import nix_git_prole
 from sods_packages.imported.nix_git_protonmail import nix_git_protonmail
 from sods_packages.imported.nix_git_ps_rs import nix_git_ps_rs
+from sods_packages.imported.nix_git_publish import nix_git_publish
+from sods_packages.imported.nix_git_pw import nix_git_pw
+from sods_packages.imported.nix_git_quick_stats import nix_git_quick_stats
+from sods_packages.imported.nix_git_quickfix import nix_git_quickfix
+from sods_packages.imported.nix_git_radar import nix_git_radar
+from sods_packages.imported.nix_git_recent import nix_git_recent
+from sods_packages.imported.nix_git_releaser import nix_git_releaser
+from sods_packages.imported.nix_git_relevant_history import nix_git_relevant_history
+from sods_packages.imported.nix_git_remote_codecommit import nix_git_remote_codecommit
+from sods_packages.imported.nix_git_remote_gcrypt import nix_git_remote_gcrypt
+from sods_packages.imported.nix_git_remote_hg import nix_git_remote_hg
+from sods_packages.imported.nix_git_reparent import nix_git_reparent
+from sods_packages.imported.nix_git_repo import nix_git_repo
+from sods_packages.imported.nix_git_review import nix_git_review
+from sods_packages.imported.nix_git_revise import nix_git_revise
+from sods_packages.imported.nix_git_run import nix_git_run
+from sods_packages.imported.nix_git_secret import nix_git_secret
+from sods_packages.imported.nix_git_secrets import nix_git_secrets
+from sods_packages.imported.nix_git_seriate import nix_git_seriate
+from sods_packages.imported.nix_git_series import nix_git_series
+from sods_packages.imported.nix_git_sim import nix_git_sim
+from sods_packages.imported.nix_git_sizer import nix_git_sizer
+from sods_packages.imported.nix_git_smash import nix_git_smash
+from sods_packages.imported.nix_git_spice import nix_git_spice
 from sods_packages.imported.nix_git_with_svn import nix_git_with_svn
 from sods_packages.imported.nix_git_fame import nix_git_fame
 from sods_packages.imported.nix_gitdb import nix_gitdb
 from sods_packages.imported.nix_githash import nix_githash
 from sods_packages.imported.nix_gitpython import nix_gitpython
 from sods_packages.imported.nix_gitrev import nix_gitrev
+from sods_packages.imported.nix_gitup import nix_gitup
 from sods_packages.imported.nix_givaro import nix_givaro
 from sods_packages.imported.nix_gjs import nix_gjs
 from sods_packages.imported.nix_gklib import nix_gklib
@@ -20987,12 +21012,37 @@ PACKAGES: Map[str, Package] = Map([
   ('git-prole', nix_git_prole),
   ('git-protonmail', nix_git_protonmail),
   ('git-ps-rs', nix_git_ps_rs),
+  ('git-publish', nix_git_publish),
+  ('git-pw', nix_git_pw),
+  ('git-quick-stats', nix_git_quick_stats),
+  ('git-quickfix', nix_git_quickfix),
+  ('git-radar', nix_git_radar),
+  ('git-recent', nix_git_recent),
+  ('git-releaser', nix_git_releaser),
+  ('git-relevant-history', nix_git_relevant_history),
+  ('git-remote-codecommit', nix_git_remote_codecommit),
+  ('git-remote-gcrypt', nix_git_remote_gcrypt),
+  ('git-remote-hg', nix_git_remote_hg),
+  ('git-reparent', nix_git_reparent),
+  ('git-repo', nix_git_repo),
+  ('git-review', nix_git_review),
+  ('git-revise', nix_git_revise),
+  ('git-run', nix_git_run),
+  ('git-secret', nix_git_secret),
+  ('git-secrets', nix_git_secrets),
+  ('git-seriate', nix_git_seriate),
+  ('git-series', nix_git_series),
+  ('git-sim', nix_git_sim),
+  ('git-sizer', nix_git_sizer),
+  ('git-smash', nix_git_smash),
+  ('git-spice', nix_git_spice),
   ('git-with-svn', nix_git_with_svn),
   ('git_fame', nix_git_fame),
   ('gitdb', nix_gitdb),
   ('githash', nix_githash),
   ('gitpython', nix_gitpython),
   ('gitrev', nix_gitrev),
+  ('gitup', nix_gitup),
   ('givaro', nix_givaro),
   ('gjs', nix_gjs),
   ('gklib', nix_gklib),
