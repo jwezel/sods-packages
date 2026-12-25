@@ -4,12 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_itstool import nix_itstool
-from sods_packages.imported.nix_gettext import nix_gettext
-from sods_packages.imported.nix_rustc import nix_rustc
-from sods_packages.imported.nix_glib import nix_glib
-from sods_packages.imported.nix_cargo import nix_cargo
-from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_gnome_user_share = package(
   name='gnome-user-share',
@@ -20,14 +14,6 @@ nix_gnome_user_share = package(
     url='https://download.gnome.org/sources/gnome-user-share/48/gnome-user-share-48.3.tar.xz',
   ),
   build_system=cargo_build_system,
-  inputs=(
-    nix_itstool,
-    nix_gettext,
-    nix_rustc,
-    nix_glib,
-    nix_cargo,
-    nix_libxml2,
-  ),
   impure_host_toolchain=True,
   synopsis='Service that exports the contents of the Public folder in your home directory on the local network',
   home_page='https://gitlab.gnome.org/GNOME/gnome-user-share',
