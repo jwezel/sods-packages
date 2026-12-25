@@ -7264,7 +7264,15 @@ from sods_packages.imported.nix_ffmpeg_8_1_3 import nix_ffmpeg_8_1_3
 from sods_packages.imported.nix_ffmpeg_9_0_2 import nix_ffmpeg_9_0_2
 from sods_packages.imported.nix_ffmpeg_full import nix_ffmpeg_full
 from sods_packages.imported.nix_ffmpeg_headless import nix_ffmpeg_headless
+from sods_packages.imported.nix_ffmpeg_livepeer import nix_ffmpeg_livepeer
+from sods_packages.imported.nix_ffmpeg_normalize import nix_ffmpeg_normalize
 from sods_packages.imported.nix_ffmpeg_python import nix_ffmpeg_python
+from sods_packages.imported.nix_ffmpegthumbnailer import nix_ffmpegthumbnailer
+from sods_packages.imported.nix_ffmpreg import nix_ffmpreg
+from sods_packages.imported.nix_ffms import nix_ffms
+from sods_packages.imported.nix_ffpb import nix_ffpb
+from sods_packages.imported.nix_ffsend import nix_ffsend
+from sods_packages.imported.nix_ffsubsync import nix_ffsubsync
 from sods_packages.imported.nix_fftw_double import nix_fftw_double
 from sods_packages.imported.nix_fftw_single import nix_fftw_single
 from sods_packages.imported.nix_fields import nix_fields
@@ -8270,6 +8278,7 @@ from sods_packages.imported.nix_libpipeline import nix_libpipeline
 from sods_packages.imported.nix_libpkg_config import nix_libpkg_config
 from sods_packages.imported.nix_libpkgmanifest import nix_libpkgmanifest
 from sods_packages.imported.nix_libplacebo import nix_libplacebo
+from sods_packages.imported.nix_libplacebo_7_387_0 import nix_libplacebo_7_387_0
 from sods_packages.imported.nix_libplasma import nix_libplasma
 from sods_packages.imported.nix_libplist import nix_libplist
 from sods_packages.imported.nix_libpng import nix_libpng
@@ -17805,7 +17814,15 @@ PACKAGES: Map[str, Package] = Map([
   ('ffmpeg-9.0.2', nix_ffmpeg_9_0_2),
   ('ffmpeg-full', nix_ffmpeg_full),
   ('ffmpeg-headless', nix_ffmpeg_headless),
+  ('ffmpeg-livepeer', nix_ffmpeg_livepeer),
+  ('ffmpeg-normalize', nix_ffmpeg_normalize),
   ('ffmpeg-python', nix_ffmpeg_python),
+  ('ffmpegthumbnailer', nix_ffmpegthumbnailer),
+  ('ffmpreg', nix_ffmpreg),
+  ('ffms', nix_ffms),
+  ('ffpb', nix_ffpb),
+  ('ffsend', nix_ffsend),
+  ('ffsubsync', nix_ffsubsync),
   ('fftw-double', nix_fftw_double),
   ('fftw-single', nix_fftw_single),
   ('fields', nix_fields),
@@ -18811,6 +18828,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libpkg-config', nix_libpkg_config),
   ('libpkgmanifest', nix_libpkgmanifest),
   ('libplacebo', nix_libplacebo),
+  ('libplacebo-7.387.0', nix_libplacebo_7_387_0),
   ('libplasma', nix_libplasma),
   ('libplist', nix_libplist),
   ('libpng', nix_libpng),

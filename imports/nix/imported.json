@@ -44324,6 +44324,13 @@
     "variable": "nix_fflinuxprint"
   },
   "ffmpeg": {
+    "aliases": [
+      "ffmpeg_4",
+      "ffmpeg_6",
+      "ffmpeg_7",
+      "ffmpeg_8",
+      "ffmpeg_9"
+    ],
     "attr": "ffmpeg",
     "module": "nix_ffmpeg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -44348,22 +44355,84 @@
     "variable": "nix_ffmpeg_9_0_2"
   },
   "ffmpeg-full": {
-    "attr": "dependency:/nix/store/y1h1brlfl9yj4g2x4p6frazznkpd7a1q-ffmpeg-full-9.0.2.drv",
+    "aliases": [
+      "ffmpeg_4-full",
+      "ffmpeg_6-full",
+      "ffmpeg_7-full",
+      "ffmpeg_8-full",
+      "ffmpeg_9-full"
+    ],
+    "attr": "ffmpeg-full",
     "module": "nix_ffmpeg_full",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ffmpeg_full"
   },
   "ffmpeg-headless": {
-    "attr": "dependency:/nix/store/k20x605zkkkz994gm18xjx27ffzs839j-ffmpeg-headless-9.0.2.drv",
+    "aliases": [
+      "ffmpeg_4-headless",
+      "ffmpeg_6-headless",
+      "ffmpeg_7-headless",
+      "ffmpeg_8-headless",
+      "ffmpeg_9-headless"
+    ],
+    "attr": "ffmpeg-headless",
     "module": "nix_ffmpeg_headless",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ffmpeg_headless"
+  },
+  "ffmpeg-livepeer": {
+    "attr": "ffmpeg-livepeer",
+    "module": "nix_ffmpeg_livepeer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffmpeg_livepeer"
+  },
+  "ffmpeg-normalize": {
+    "attr": "ffmpeg-normalize",
+    "module": "nix_ffmpeg_normalize",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffmpeg_normalize"
   },
   "ffmpeg-python": {
     "attr": "dependency:/nix/store/xw41hmyx0x92jgy4chfvbzbkfix31ad9-python3.14-ffmpeg-python-0.2.0-unstable-2022-07-11.drv",
     "module": "nix_ffmpeg_python",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ffmpeg_python"
+  },
+  "ffmpegthumbnailer": {
+    "attr": "ffmpegthumbnailer",
+    "module": "nix_ffmpegthumbnailer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffmpegthumbnailer"
+  },
+  "ffmpreg": {
+    "attr": "ffmpreg",
+    "module": "nix_ffmpreg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffmpreg"
+  },
+  "ffms": {
+    "attr": "ffms",
+    "module": "nix_ffms",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffms"
+  },
+  "ffpb": {
+    "attr": "ffpb",
+    "module": "nix_ffpb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffpb"
+  },
+  "ffsend": {
+    "attr": "ffsend",
+    "module": "nix_ffsend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffsend"
+  },
+  "ffsubsync": {
+    "attr": "ffsubsync",
+    "module": "nix_ffsubsync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffsubsync"
   },
   "fftw-double": {
     "attr": "dependency:/nix/store/lip7fy5qfdiv85y3l1ldj9sxjlgph6d9-fftw-double-3.3.11.drv",
@@ -50397,6 +50466,12 @@
     "module": "nix_libplacebo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libplacebo"
+  },
+  "libplacebo-7.387.0": {
+    "attr": "dependency:/nix/store/pv7wfn8vwjds1d5d3ahkjr87g3yz41ii-libplacebo-7.387.0.drv",
+    "module": "nix_libplacebo_7_387_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libplacebo_7_387_0"
   },
   "libplasma": {
     "attr": "dependency:/nix/store/xrlrap9qpf9j0iax3rkjsqc55k149iqi-libplasma-6.8.4.drv",

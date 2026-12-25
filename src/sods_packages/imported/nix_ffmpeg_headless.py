@@ -49,7 +49,7 @@ from sods_packages.imported.nix_libva_minimal import nix_libva_minimal
 from sods_packages.imported.nix_librist import nix_librist
 from sods_packages.imported.nix_libaom import nix_libaom
 from sods_packages.imported.nix_soxr import nix_soxr
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_zvbi import nix_zvbi
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods.pkgs import xz
@@ -117,7 +117,7 @@ nix_ffmpeg_headless = package(
     nix_librist,
     nix_libaom,
     nix_soxr,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_zvbi,
     nix_openjpeg,
     xz,

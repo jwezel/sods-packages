@@ -90,7 +90,7 @@ from sods_packages.imported.nix_libmysofa import nix_libmysofa
 from sods_packages.imported.nix_vvenc import nix_vvenc
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
 from sods_packages.imported.nix_lcms2 import nix_lcms2
-from sods_packages.imported.nix_libplacebo import nix_libplacebo
+from sods_packages.imported.nix_libplacebo_7_387_0 import nix_libplacebo_7_387_0
 from sods_packages.imported.nix_xeve import nix_xeve
 from sods_packages.imported.nix_libilbc import nix_libilbc
 from sods_packages.imported.nix_svt_av1 import nix_svt_av1
@@ -108,7 +108,7 @@ from sods_packages.imported.nix_libva import nix_libva
 from sods_packages.imported.nix_libaom import nix_libaom
 from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_soxr import nix_soxr
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_zvbi import nix_zvbi
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods.pkgs import xz
@@ -218,7 +218,7 @@ nix_ffmpeg_full = package(
     nix_vvenc,
     nix_sdl2_compat,
     nix_lcms2,
-    nix_libplacebo,
+    nix_libplacebo_7_387_0,
     nix_xeve,
     nix_libilbc,
     nix_svt_av1,
@@ -236,7 +236,7 @@ nix_ffmpeg_full = package(
     nix_libaom,
     nix_cairo,
     nix_soxr,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_zvbi,
     nix_openjpeg,
     xz,
