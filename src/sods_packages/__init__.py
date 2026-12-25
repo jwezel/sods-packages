@@ -8369,8 +8369,30 @@ from sods_packages.imported.nix_gede import nix_gede
 from sods_packages.imported.nix_gedit import nix_gedit
 from sods_packages.imported.nix_geek_life import nix_geek_life
 from sods_packages.imported.nix_geekbench import nix_geekbench
+from sods_packages.imported.nix_geeqie import nix_geeqie
+from sods_packages.imported.nix_geesefs import nix_geesefs
+from sods_packages.imported.nix_gef import nix_gef
+from sods_packages.imported.nix_gefyra import nix_gefyra
+from sods_packages.imported.nix_gegl import nix_gegl
+from sods_packages.imported.nix_geis import nix_geis
+from sods_packages.imported.nix_geist_font import nix_geist_font
 from sods_packages.imported.nix_gel import nix_gel
+from sods_packages.imported.nix_gelasio import nix_gelasio
+from sods_packages.imported.nix_gelly import nix_gelly
+from sods_packages.imported.nix_gem_unstable import nix_gem_unstable
+from sods_packages.imported.nix_gema import nix_gema
+from sods_packages.imported.nix_gemget import nix_gemget
+from sods_packages.imported.nix_gemini_cli import nix_gemini_cli
+from sods_packages.imported.nix_gemini_cli_bin import nix_gemini_cli_bin
+from sods_packages.imported.nix_geminicommit import nix_geminicommit
+from sods_packages.imported.nix_gemmi import nix_gemmi
+from sods_packages.imported.nix_gemrb import nix_gemrb
+from sods_packages.imported.nix_gemstash import nix_gemstash
 from sods_packages.imported.nix_gen import nix_gen
+from sods_packages.imported.nix_gen_license import nix_gen_license
+from sods_packages.imported.nix_gen_oath_safe import nix_gen_oath_safe
+from sods_packages.imported.nix_gen6dns import nix_gen6dns
+from sods_packages.imported.nix_genact import nix_genact
 from sods_packages.imported.nix_generic_arbitrary import nix_generic_arbitrary
 from sods_packages.imported.nix_generic_deriving import nix_generic_deriving
 from sods_packages.imported.nix_generic_lens import nix_generic_lens
@@ -8512,6 +8534,7 @@ from sods_packages.imported.nix_gprbuild import nix_gprbuild
 from sods_packages.imported.nix_gprbuild_boot import nix_gprbuild_boot
 from sods_packages.imported.nix_gptfdisk import nix_gptfdisk
 from sods_packages.imported.nix_graalvm_ce import nix_graalvm_ce
+from sods_packages.imported.nix_grail import nix_grail
 from sods_packages.imported.nix_granite import nix_granite
 from sods_packages.imported.nix_graphene import nix_graphene
 from sods_packages.imported.nix_graphics import nix_graphics
@@ -9281,6 +9304,7 @@ from sods_packages.imported.nix_libnl import nix_libnl
 from sods_packages.imported.nix_libnma import nix_libnma
 from sods_packages.imported.nix_libnoise import nix_libnoise
 from sods_packages.imported.nix_libnotify import nix_libnotify
+from sods_packages.imported.nix_libnsgif import nix_libnsgif
 from sods_packages.imported.nix_libnsl import nix_libnsl
 from sods_packages.imported.nix_libnvme import nix_libnvme
 from sods_packages.imported.nix_libodb import nix_libodb
@@ -9368,6 +9392,7 @@ from sods_packages.imported.nix_libselinux import nix_libselinux
 from sods_packages.imported.nix_libsepol import nix_libsepol
 from sods_packages.imported.nix_libserialport import nix_libserialport
 from sods_packages.imported.nix_libshout import nix_libshout
+from sods_packages.imported.nix_libshumate import nix_libshumate
 from sods_packages.imported.nix_libsidplayfp import nix_libsidplayfp
 from sods_packages.imported.nix_libsigc import nix_libsigc
 from sods_packages.imported.nix_libsigc_3_8_1 import nix_libsigc_3_8_1
@@ -9390,6 +9415,7 @@ from sods_packages.imported.nix_libspectre import nix_libspectre
 from sods_packages.imported.nix_libspectrum import nix_libspectrum
 from sods_packages.imported.nix_libspelling import nix_libspelling
 from sods_packages.imported.nix_libspf2 import nix_libspf2
+from sods_packages.imported.nix_libspiro import nix_libspiro
 from sods_packages.imported.nix_libspnav import nix_libspnav
 from sods_packages.imported.nix_libspng import nix_libspng
 from sods_packages.imported.nix_libsrs2 import nix_libsrs2
@@ -9663,6 +9689,7 @@ from sods_packages.imported.nix_matplotlib_inline import nix_matplotlib_inline
 from sods_packages.imported.nix_matrix import nix_matrix
 from sods_packages.imported.nix_matrix_dendrite import nix_matrix_dendrite
 from sods_packages.imported.nix_maven import nix_maven
+from sods_packages.imported.nix_maxflow import nix_maxflow
 from sods_packages.imported.nix_maxminddb import nix_maxminddb
 from sods_packages.imported.nix_mbedtls import nix_mbedtls
 from sods_packages.imported.nix_mbelib import nix_mbelib
@@ -10271,6 +10298,7 @@ from sods_packages.imported.nix_pointed import nix_pointed
 from sods_packages.imported.nix_polib import nix_polib
 from sods_packages.imported.nix_polkit import nix_polkit
 from sods_packages.imported.nix_polkit_qt_1 import nix_polkit_qt_1
+from sods_packages.imported.nix_poly2tri_c import nix_poly2tri_c
 from sods_packages.imported.nix_pooch import nix_pooch
 from sods_packages.imported.nix_pop_icon_theme import nix_pop_icon_theme
 from sods_packages.imported.nix_poppler_data import nix_poppler_data
@@ -20079,8 +20107,30 @@ PACKAGES: Map[str, Package] = Map([
   ('gedit', nix_gedit),
   ('geek-life', nix_geek_life),
   ('geekbench', nix_geekbench),
+  ('geeqie', nix_geeqie),
+  ('geesefs', nix_geesefs),
+  ('gef', nix_gef),
+  ('gefyra', nix_gefyra),
+  ('gegl', nix_gegl),
+  ('geis', nix_geis),
+  ('geist-font', nix_geist_font),
   ('gel', nix_gel),
+  ('gelasio', nix_gelasio),
+  ('gelly', nix_gelly),
+  ('gem-unstable', nix_gem_unstable),
+  ('gema', nix_gema),
+  ('gemget', nix_gemget),
+  ('gemini-cli', nix_gemini_cli),
+  ('gemini-cli-bin', nix_gemini_cli_bin),
+  ('geminicommit', nix_geminicommit),
+  ('gemmi', nix_gemmi),
+  ('gemrb', nix_gemrb),
+  ('gemstash', nix_gemstash),
   ('gen', nix_gen),
+  ('gen-license', nix_gen_license),
+  ('gen-oath-safe', nix_gen_oath_safe),
+  ('gen6dns', nix_gen6dns),
+  ('genact', nix_genact),
   ('generic-arbitrary', nix_generic_arbitrary),
   ('generic-deriving', nix_generic_deriving),
   ('generic-lens', nix_generic_lens),
@@ -20222,6 +20272,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gprbuild-boot', nix_gprbuild_boot),
   ('gptfdisk', nix_gptfdisk),
   ('graalvm-ce', nix_graalvm_ce),
+  ('grail', nix_grail),
   ('granite', nix_granite),
   ('graphene', nix_graphene),
   ('graphics', nix_graphics),
@@ -20991,6 +21042,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libnma', nix_libnma),
   ('libnoise', nix_libnoise),
   ('libnotify', nix_libnotify),
+  ('libnsgif', nix_libnsgif),
   ('libnsl', nix_libnsl),
   ('libnvme', nix_libnvme),
   ('libodb', nix_libodb),
@@ -21078,6 +21130,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libsepol', nix_libsepol),
   ('libserialport', nix_libserialport),
   ('libshout', nix_libshout),
+  ('libshumate', nix_libshumate),
   ('libsidplayfp', nix_libsidplayfp),
   ('libsigc++', nix_libsigc),
   ('libsigc++-3.8.1', nix_libsigc_3_8_1),
@@ -21100,6 +21153,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libspectrum', nix_libspectrum),
   ('libspelling', nix_libspelling),
   ('libspf2', nix_libspf2),
+  ('libspiro', nix_libspiro),
   ('libspnav', nix_libspnav),
   ('libspng', nix_libspng),
   ('libsrs2', nix_libsrs2),
@@ -21373,6 +21427,7 @@ PACKAGES: Map[str, Package] = Map([
   ('matrix', nix_matrix),
   ('matrix-dendrite', nix_matrix_dendrite),
   ('maven', nix_maven),
+  ('maxflow', nix_maxflow),
   ('maxminddb', nix_maxminddb),
   ('mbedtls', nix_mbedtls),
   ('mbelib', nix_mbelib),
@@ -21981,6 +22036,7 @@ PACKAGES: Map[str, Package] = Map([
   ('polib', nix_polib),
   ('polkit', nix_polkit),
   ('polkit-qt-1', nix_polkit_qt_1),
+  ('poly2tri-c', nix_poly2tri_c),
   ('pooch', nix_pooch),
   ('pop-icon-theme', nix_pop_icon_theme),
   ('poppler-data', nix_poppler_data),
