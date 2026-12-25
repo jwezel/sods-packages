@@ -6646,6 +6646,7 @@ from sods_packages.imported.nix_edlib import nix_edlib
 from sods_packages.imported.nix_edlin import nix_edlin
 from sods_packages.imported.nix_edmarketconnector import nix_edmarketconnector
 from sods_packages.imported.nix_edname import nix_edname
+from sods_packages.imported.nix_edopro_application import nix_edopro_application
 from sods_packages.imported.nix_edukai import nix_edukai
 from sods_packages.imported.nix_eduke32 import nix_eduke32
 from sods_packages.imported.nix_eduli import nix_eduli
@@ -18161,6 +18162,7 @@ PACKAGES: Map[str, Package] = Map([
   ('edlin', nix_edlin),
   ('edmarketconnector', nix_edmarketconnector),
   ('edname', nix_edname),
+  ('edopro-application', nix_edopro_application),
   ('edukai', nix_edukai),
   ('eduke32', nix_eduke32),
   ('eduli', nix_eduli),
