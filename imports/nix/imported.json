@@ -58894,11 +58894,152 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_goldberg_emu"
   },
+  "goldboot": {
+    "attr": "goldboot",
+    "module": "nix_goldboot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goldboot"
+  },
+  "golden-cheetah": {
+    "aliases": [
+      "golden-cheetah-bin"
+    ],
+    "attr": "golden-cheetah",
+    "module": "nix_golden_cheetah",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_golden_cheetah"
+  },
+  "goldendict-ng": {
+    "attr": "goldendict-ng",
+    "module": "nix_goldendict_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goldendict_ng"
+  },
+  "goldilocks": {
+    "attr": "goldilocks",
+    "module": "nix_goldilocks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goldilocks"
+  },
+  "golds": {
+    "attr": "golds",
+    "module": "nix_golds",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_golds"
+  },
+  "golem": {
+    "attr": "golem",
+    "module": "nix_golem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_golem"
+  },
+  "golex": {
+    "attr": "golex",
+    "module": "nix_golex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_golex"
+  },
+  "golines": {
+    "attr": "golines",
+    "module": "nix_golines",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_golines"
+  },
+  "golink": {
+    "attr": "golink",
+    "module": "nix_golink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_golink"
+  },
+  "golint": {
+    "attr": "golint",
+    "module": "nix_golint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_golint"
+  },
+  "gollama": {
+    "attr": "gollama",
+    "module": "nix_gollama",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gollama"
+  },
+  "gollum": {
+    "attr": "gollum",
+    "module": "nix_gollum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gollum"
+  },
+  "golly": {
+    "attr": "golly",
+    "module": "nix_golly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_golly"
+  },
   "gom": {
-    "attr": "dependency:/nix/store/ryvxiyp75cmdi12jvjlr2knb8m0zz5lz-gom-0.5.6.drv",
+    "attr": "gom",
     "module": "nix_gom",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gom"
+  },
+  "gomacro": {
+    "attr": "gomacro",
+    "module": "nix_gomacro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomacro"
+  },
+  "gomanagedocker": {
+    "attr": "gomanagedocker",
+    "module": "nix_gomanagedocker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomanagedocker"
+  },
+  "gomapenum": {
+    "attr": "gomapenum",
+    "module": "nix_gomapenum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomapenum"
+  },
+  "gomarkdoc": {
+    "attr": "gomarkdoc",
+    "module": "nix_gomarkdoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomarkdoc"
+  },
+  "gomatrix": {
+    "attr": "gomatrix",
+    "module": "nix_gomatrix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomatrix"
+  },
+  "gomi": {
+    "attr": "gomi",
+    "module": "nix_gomi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomi"
+  },
+  "gomobile": {
+    "attr": "gomobile",
+    "module": "nix_gomobile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomobile"
+  },
+  "gomodifytags": {
+    "attr": "gomodifytags",
+    "module": "nix_gomodifytags",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomodifytags"
+  },
+  "gomp": {
+    "attr": "gomp",
+    "module": "nix_gomp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomp"
+  },
+  "gomplate": {
+    "attr": "gomplate",
+    "module": "nix_gomplate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gomplate"
   },
   "goocanvas": {
     "attr": "dependency:/nix/store/79qr4yz5qmjc59n5k15vbvyd74pgkjyi-goocanvas-3.0.0.drv",
@@ -63007,6 +63148,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libeatmydata"
   },
+  "libeb": {
+    "attr": "dependency:/nix/store/58c8mzqgql1hvk5p6k2d4yv91683aa4z-libeb-4.4.3.drv",
+    "module": "nix_libeb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libeb"
+  },
   "libebml": {
     "attr": "dependency:/nix/store/nb2py82a0p8q9km4qbyrfgifbrnc6d07-libebml-1.4.7.drv",
     "module": "nix_libebml",
@@ -65598,6 +65745,12 @@
     "module": "nix_libzen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libzen"
+  },
+  "libzim": {
+    "attr": "dependency:/nix/store/qd52h4pgvq1fvq1qvj73jsfl0xfz0rhj-libzim-9.8.2.drv",
+    "module": "nix_libzim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libzim"
   },
   "libzip": {
     "attr": "dependency:/nix/store/9q9j3bf7v4k77wmd2pwpryn4mdahibnq-libzip-1.11.4.drv",

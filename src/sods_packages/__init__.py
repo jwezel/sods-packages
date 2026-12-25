@@ -9604,7 +9604,30 @@ from sods_packages.imported.nix_golangci_lint import nix_golangci_lint
 from sods_packages.imported.nix_golangci_lint_langserver import nix_golangci_lint_langserver
 from sods_packages.imported.nix_golazo import nix_golazo
 from sods_packages.imported.nix_goldberg_emu import nix_goldberg_emu
+from sods_packages.imported.nix_goldboot import nix_goldboot
+from sods_packages.imported.nix_golden_cheetah import nix_golden_cheetah
+from sods_packages.imported.nix_goldendict_ng import nix_goldendict_ng
+from sods_packages.imported.nix_goldilocks import nix_goldilocks
+from sods_packages.imported.nix_golds import nix_golds
+from sods_packages.imported.nix_golem import nix_golem
+from sods_packages.imported.nix_golex import nix_golex
+from sods_packages.imported.nix_golines import nix_golines
+from sods_packages.imported.nix_golink import nix_golink
+from sods_packages.imported.nix_golint import nix_golint
+from sods_packages.imported.nix_gollama import nix_gollama
+from sods_packages.imported.nix_gollum import nix_gollum
+from sods_packages.imported.nix_golly import nix_golly
 from sods_packages.imported.nix_gom import nix_gom
+from sods_packages.imported.nix_gomacro import nix_gomacro
+from sods_packages.imported.nix_gomanagedocker import nix_gomanagedocker
+from sods_packages.imported.nix_gomapenum import nix_gomapenum
+from sods_packages.imported.nix_gomarkdoc import nix_gomarkdoc
+from sods_packages.imported.nix_gomatrix import nix_gomatrix
+from sods_packages.imported.nix_gomi import nix_gomi
+from sods_packages.imported.nix_gomobile import nix_gomobile
+from sods_packages.imported.nix_gomodifytags import nix_gomodifytags
+from sods_packages.imported.nix_gomp import nix_gomp
+from sods_packages.imported.nix_gomplate import nix_gomplate
 from sods_packages.imported.nix_goocanvas import nix_goocanvas
 from sods_packages.imported.nix_goocanvas_2_0_4 import nix_goocanvas_2_0_4
 from sods_packages.imported.nix_google_api_core import nix_google_api_core
@@ -10289,6 +10312,7 @@ from sods_packages.imported.nix_libdvdread import nix_libdvdread
 from sods_packages.imported.nix_libdwarf import nix_libdwarf
 from sods_packages.imported.nix_libe57format import nix_libe57format
 from sods_packages.imported.nix_libeatmydata import nix_libeatmydata
+from sods_packages.imported.nix_libeb import nix_libeb
 from sods_packages.imported.nix_libebml import nix_libebml
 from sods_packages.imported.nix_libebur128 import nix_libebur128
 from sods_packages.imported.nix_libeconf import nix_libeconf
@@ -10721,6 +10745,7 @@ from sods_packages.imported.nix_libytnef import nix_libytnef
 from sods_packages.imported.nix_libyuv import nix_libyuv
 from sods_packages.imported.nix_libzdb import nix_libzdb
 from sods_packages.imported.nix_libzen import nix_libzen
+from sods_packages.imported.nix_libzim import nix_libzim
 from sods_packages.imported.nix_libzip import nix_libzip
 from sods_packages.imported.nix_libzippp import nix_libzippp
 from sods_packages.imported.nix_lief import nix_lief
@@ -22685,7 +22710,30 @@ PACKAGES: Map[str, Package] = Map([
   ('golangci-lint-langserver', nix_golangci_lint_langserver),
   ('golazo', nix_golazo),
   ('goldberg-emu', nix_goldberg_emu),
+  ('goldboot', nix_goldboot),
+  ('golden-cheetah', nix_golden_cheetah),
+  ('goldendict-ng', nix_goldendict_ng),
+  ('goldilocks', nix_goldilocks),
+  ('golds', nix_golds),
+  ('golem', nix_golem),
+  ('golex', nix_golex),
+  ('golines', nix_golines),
+  ('golink', nix_golink),
+  ('golint', nix_golint),
+  ('gollama', nix_gollama),
+  ('gollum', nix_gollum),
+  ('golly', nix_golly),
   ('gom', nix_gom),
+  ('gomacro', nix_gomacro),
+  ('gomanagedocker', nix_gomanagedocker),
+  ('gomapenum', nix_gomapenum),
+  ('gomarkdoc', nix_gomarkdoc),
+  ('gomatrix', nix_gomatrix),
+  ('gomi', nix_gomi),
+  ('gomobile', nix_gomobile),
+  ('gomodifytags', nix_gomodifytags),
+  ('gomp', nix_gomp),
+  ('gomplate', nix_gomplate),
   ('goocanvas', nix_goocanvas),
   ('goocanvas-2.0.4', nix_goocanvas_2_0_4),
   ('google-api-core', nix_google_api_core),
@@ -23370,6 +23418,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdwarf', nix_libdwarf),
   ('libe57format', nix_libe57format),
   ('libeatmydata', nix_libeatmydata),
+  ('libeb', nix_libeb),
   ('libebml', nix_libebml),
   ('libebur128', nix_libebur128),
   ('libeconf', nix_libeconf),
@@ -23802,6 +23851,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libyuv', nix_libyuv),
   ('libzdb', nix_libzdb),
   ('libzen', nix_libzen),
+  ('libzim', nix_libzim),
   ('libzip', nix_libzip),
   ('libzippp', nix_libzippp),
   ('lief', nix_lief),
