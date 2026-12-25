@@ -57919,11 +57919,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gobgpd"
   },
+  "gobi_loader": {
+    "attr": "gobi_loader",
+    "module": "nix_gobi_loader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gobi_loader"
+  },
+  "gobject-introspection": {
+    "attr": "gobject-introspection-unwrapped",
+    "module": "nix_gobject_introspection",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gobject_introspection"
+  },
   "gobject-introspection-wrapped": {
+    "aliases": [
+      "gobject-introspection"
+    ],
     "attr": "dependency:/nix/store/2dsym5qwg837cdnxbvaqmjv0jl99wgb8-gobject-introspection-wrapped-1.86.0.drv",
     "module": "nix_gobject_introspection_wrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gobject_introspection_wrapped"
+  },
+  "goblob": {
+    "attr": "goblob",
+    "module": "nix_goblob",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goblob"
+  },
+  "gobuster": {
+    "attr": "gobuster",
+    "module": "nix_gobuster",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gobuster"
+  },
+  "gocatcli": {
+    "attr": "gocatcli",
+    "module": "nix_gocatcli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gocatcli"
+  },
+  "gocd-agent": {
+    "attr": "gocd-agent",
+    "module": "nix_gocd_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gocd_agent"
+  },
+  "gocd-server": {
+    "attr": "gocd-server",
+    "module": "nix_gocd_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gocd_server"
+  },
+  "gocheat": {
+    "attr": "gocheat",
+    "module": "nix_gocheat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gocheat"
+  },
+  "gocode-gomod": {
+    "attr": "gocode-gomod",
+    "module": "nix_gocode_gomod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gocode_gomod"
+  },
+  "goconst": {
+    "attr": "goconst",
+    "module": "nix_goconst",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goconst"
+  },
+  "gocover-cobertura": {
+    "attr": "gocover-cobertura",
+    "module": "nix_gocover_cobertura",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gocover_cobertura"
+  },
+  "gocovsh": {
+    "attr": "gocovsh",
+    "module": "nix_gocovsh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gocovsh"
+  },
+  "gocr": {
+    "attr": "gocr",
+    "module": "nix_gocr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gocr"
+  },
+  "gocron": {
+    "attr": "gocron",
+    "module": "nix_gocron",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gocron"
+  },
+  "gocryptfs": {
+    "attr": "gocryptfs",
+    "module": "nix_gocryptfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gocryptfs"
+  },
+  "goctl": {
+    "attr": "goctl",
+    "module": "nix_goctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goctl"
+  },
+  "gocyclo": {
+    "attr": "gocyclo",
+    "module": "nix_gocyclo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gocyclo"
+  },
+  "goda": {
+    "attr": "goda",
+    "module": "nix_goda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goda"
+  },
+  "godef": {
+    "attr": "godef",
+    "module": "nix_godef",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godef"
+  },
+  "godevccu": {
+    "attr": "godevccu",
+    "module": "nix_godevccu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godevccu"
+  },
+  "godini": {
+    "attr": "godini",
+    "module": "nix_godini",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godini"
+  },
+  "godns": {
+    "attr": "godns",
+    "module": "nix_godns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_godns"
   },
   "godot": {
     "attr": "dependency:/nix/store/wcjjpm6kfn90kbzwkwwa5mayzj0393wb-godot-4.4.1-stable.drv",

@@ -9445,7 +9445,29 @@ from sods_packages.imported.nix_gobby import nix_gobby
 from sods_packages.imported.nix_gobetween import nix_gobetween
 from sods_packages.imported.nix_gobgp import nix_gobgp
 from sods_packages.imported.nix_gobgpd import nix_gobgpd
+from sods_packages.imported.nix_gobi_loader import nix_gobi_loader
+from sods_packages.imported.nix_gobject_introspection import nix_gobject_introspection
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
+from sods_packages.imported.nix_goblob import nix_goblob
+from sods_packages.imported.nix_gobuster import nix_gobuster
+from sods_packages.imported.nix_gocatcli import nix_gocatcli
+from sods_packages.imported.nix_gocd_agent import nix_gocd_agent
+from sods_packages.imported.nix_gocd_server import nix_gocd_server
+from sods_packages.imported.nix_gocheat import nix_gocheat
+from sods_packages.imported.nix_gocode_gomod import nix_gocode_gomod
+from sods_packages.imported.nix_goconst import nix_goconst
+from sods_packages.imported.nix_gocover_cobertura import nix_gocover_cobertura
+from sods_packages.imported.nix_gocovsh import nix_gocovsh
+from sods_packages.imported.nix_gocr import nix_gocr
+from sods_packages.imported.nix_gocron import nix_gocron
+from sods_packages.imported.nix_gocryptfs import nix_gocryptfs
+from sods_packages.imported.nix_goctl import nix_goctl
+from sods_packages.imported.nix_gocyclo import nix_gocyclo
+from sods_packages.imported.nix_goda import nix_goda
+from sods_packages.imported.nix_godef import nix_godef
+from sods_packages.imported.nix_godevccu import nix_godevccu
+from sods_packages.imported.nix_godini import nix_godini
+from sods_packages.imported.nix_godns import nix_godns
 from sods_packages.imported.nix_godot import nix_godot
 from sods_packages.imported.nix_godot_4_7_2_stable import nix_godot_4_7_2_stable
 from sods_packages.imported.nix_goffice import nix_goffice
@@ -22369,7 +22391,29 @@ PACKAGES: Map[str, Package] = Map([
   ('gobetween', nix_gobetween),
   ('gobgp', nix_gobgp),
   ('gobgpd', nix_gobgpd),
+  ('gobi_loader', nix_gobi_loader),
+  ('gobject-introspection', nix_gobject_introspection),
   ('gobject-introspection-wrapped', nix_gobject_introspection_wrapped),
+  ('goblob', nix_goblob),
+  ('gobuster', nix_gobuster),
+  ('gocatcli', nix_gocatcli),
+  ('gocd-agent', nix_gocd_agent),
+  ('gocd-server', nix_gocd_server),
+  ('gocheat', nix_gocheat),
+  ('gocode-gomod', nix_gocode_gomod),
+  ('goconst', nix_goconst),
+  ('gocover-cobertura', nix_gocover_cobertura),
+  ('gocovsh', nix_gocovsh),
+  ('gocr', nix_gocr),
+  ('gocron', nix_gocron),
+  ('gocryptfs', nix_gocryptfs),
+  ('goctl', nix_goctl),
+  ('gocyclo', nix_gocyclo),
+  ('goda', nix_goda),
+  ('godef', nix_godef),
+  ('godevccu', nix_godevccu),
+  ('godini', nix_godini),
+  ('godns', nix_godns),
   ('godot', nix_godot),
   ('godot-4.7.2-stable', nix_godot_4_7_2_stable),
   ('goffice', nix_goffice),
