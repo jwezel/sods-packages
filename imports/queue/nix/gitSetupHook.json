@@ -1,0 +1,51 @@
+{
+  "attr": "gitSetupHook",
+  "error": "gitSetupHook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "gitSetupHook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/zfih278l03kk990zqa7hkasmfj5fn4bb-gitSetupHook.drv": {
+        "attr": "gitSetupHook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/zfih278l03kk990zqa7hkasmfj5fn4bb-gitSetupHook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "gitSetupHook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "gitSetupHook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/zfih278l03kk990zqa7hkasmfj5fn4bb-gitSetupHook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "gitSetupHook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "gitSetupHook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

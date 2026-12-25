@@ -53871,6 +53871,9 @@
     "variable": "nix_git_metrics"
   },
   "git-minimal": {
+    "aliases": [
+      "gitMinimal"
+    ],
     "attr": "dependency:/nix/store/5ghvcd5n6iqwnbcanlwkbp8s2c7z1ibx-git-minimal-2.56.1.drv",
     "module": "nix_git_minimal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -54045,6 +54048,9 @@
     "variable": "nix_git_reparent"
   },
   "git-repo": {
+    "aliases": [
+      "gitRepo"
+    ],
     "attr": "git-repo",
     "module": "nix_git_repo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -54255,6 +54261,10 @@
     "variable": "nix_git_who"
   },
   "git-with-svn": {
+    "aliases": [
+      "gitFull",
+      "gitSVN"
+    ],
     "attr": "git-doc",
     "module": "nix_git_with_svn",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -54272,17 +54282,125 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_git_worktree_switcher"
   },
+  "git-wt": {
+    "attr": "git-wt",
+    "module": "nix_git_wt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_wt"
+  },
+  "git-xet": {
+    "attr": "git-xet",
+    "module": "nix_git_xet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_xet"
+  },
+  "git2-cpp": {
+    "attr": "git2-cpp",
+    "module": "nix_git2_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git2_cpp"
+  },
+  "git2cl": {
+    "attr": "git2cl",
+    "module": "nix_git2cl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git2cl"
+  },
   "git_fame": {
     "attr": "git-fame",
     "module": "nix_git_fame",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_git_fame"
   },
+  "gita": {
+    "attr": "gita",
+    "module": "nix_gita",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gita"
+  },
+  "gitaly": {
+    "attr": "gitaly",
+    "module": "nix_gitaly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitaly"
+  },
+  "gitbatch": {
+    "attr": "gitbatch",
+    "module": "nix_gitbatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitbatch"
+  },
+  "gitbeaker-cli": {
+    "attr": "gitbeaker-cli",
+    "module": "nix_gitbeaker_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitbeaker_cli"
+  },
+  "gitbutler": {
+    "attr": "gitbutler",
+    "module": "nix_gitbutler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitbutler"
+  },
+  "gitcomet": {
+    "attr": "gitcomet",
+    "module": "nix_gitcomet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitcomet"
+  },
+  "gitcs": {
+    "attr": "gitcs",
+    "module": "nix_gitcs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitcs"
+  },
   "gitdb": {
     "attr": "dependency:/nix/store/w6vvvysmkbpsg66kc5hgfgsw9zfbyb03-python3.14-gitdb-4.0.12.drv",
     "module": "nix_gitdb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gitdb"
+  },
+  "gitea": {
+    "attr": "gitea",
+    "module": "nix_gitea",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitea"
+  },
+  "gitea-actions-runner": {
+    "attr": "gitea-actions-runner",
+    "module": "nix_gitea_actions_runner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitea_actions_runner"
+  },
+  "gitea-cli": {
+    "attr": "gitea-cli",
+    "module": "nix_gitea_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitea_cli"
+  },
+  "gitea-mcp-server": {
+    "attr": "gitea-mcp-server",
+    "module": "nix_gitea_mcp_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitea_mcp_server"
+  },
+  "gitfetch": {
+    "attr": "gitfetch",
+    "module": "nix_gitfetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitfetch"
+  },
+  "gitflow": {
+    "attr": "gitflow",
+    "module": "nix_gitflow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitflow"
+  },
+  "gitfourchette": {
+    "attr": "gitfourchette",
+    "module": "nix_gitfourchette",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitfourchette"
   },
   "githash": {
     "attr": "dependency:/nix/store/hvlqi9szzl6rdvayi90kis67h6q3s6n4-githash-0.1.7.0.drv",

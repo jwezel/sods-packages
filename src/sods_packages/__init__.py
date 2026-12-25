@@ -8853,8 +8853,26 @@ from sods_packages.imported.nix_git_who import nix_git_who
 from sods_packages.imported.nix_git_with_svn import nix_git_with_svn
 from sods_packages.imported.nix_git_workspace import nix_git_workspace
 from sods_packages.imported.nix_git_worktree_switcher import nix_git_worktree_switcher
+from sods_packages.imported.nix_git_wt import nix_git_wt
+from sods_packages.imported.nix_git_xet import nix_git_xet
+from sods_packages.imported.nix_git2_cpp import nix_git2_cpp
+from sods_packages.imported.nix_git2cl import nix_git2cl
 from sods_packages.imported.nix_git_fame import nix_git_fame
+from sods_packages.imported.nix_gita import nix_gita
+from sods_packages.imported.nix_gitaly import nix_gitaly
+from sods_packages.imported.nix_gitbatch import nix_gitbatch
+from sods_packages.imported.nix_gitbeaker_cli import nix_gitbeaker_cli
+from sods_packages.imported.nix_gitbutler import nix_gitbutler
+from sods_packages.imported.nix_gitcomet import nix_gitcomet
+from sods_packages.imported.nix_gitcs import nix_gitcs
 from sods_packages.imported.nix_gitdb import nix_gitdb
+from sods_packages.imported.nix_gitea import nix_gitea
+from sods_packages.imported.nix_gitea_actions_runner import nix_gitea_actions_runner
+from sods_packages.imported.nix_gitea_cli import nix_gitea_cli
+from sods_packages.imported.nix_gitea_mcp_server import nix_gitea_mcp_server
+from sods_packages.imported.nix_gitfetch import nix_gitfetch
+from sods_packages.imported.nix_gitflow import nix_gitflow
+from sods_packages.imported.nix_gitfourchette import nix_gitfourchette
 from sods_packages.imported.nix_githash import nix_githash
 from sods_packages.imported.nix_gitpython import nix_gitpython
 from sods_packages.imported.nix_gitrev import nix_gitrev
@@ -21090,8 +21108,26 @@ PACKAGES: Map[str, Package] = Map([
   ('git-with-svn', nix_git_with_svn),
   ('git-workspace', nix_git_workspace),
   ('git-worktree-switcher', nix_git_worktree_switcher),
+  ('git-wt', nix_git_wt),
+  ('git-xet', nix_git_xet),
+  ('git2-cpp', nix_git2_cpp),
+  ('git2cl', nix_git2cl),
   ('git_fame', nix_git_fame),
+  ('gita', nix_gita),
+  ('gitaly', nix_gitaly),
+  ('gitbatch', nix_gitbatch),
+  ('gitbeaker-cli', nix_gitbeaker_cli),
+  ('gitbutler', nix_gitbutler),
+  ('gitcomet', nix_gitcomet),
+  ('gitcs', nix_gitcs),
   ('gitdb', nix_gitdb),
+  ('gitea', nix_gitea),
+  ('gitea-actions-runner', nix_gitea_actions_runner),
+  ('gitea-cli', nix_gitea_cli),
+  ('gitea-mcp-server', nix_gitea_mcp_server),
+  ('gitfetch', nix_gitfetch),
+  ('gitflow', nix_gitflow),
+  ('gitfourchette', nix_gitfourchette),
   ('githash', nix_githash),
   ('gitpython', nix_gitpython),
   ('gitrev', nix_gitrev),
