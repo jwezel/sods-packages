@@ -2026,6 +2026,8 @@ from sods_packages.imported.nix_apache_answer import nix_apache_answer
 from sods_packages.imported.nix_apache_directory_server import nix_apache_directory_server
 from sods_packages.imported.nix_apache_directory_studio import nix_apache_directory_studio
 from sods_packages.imported.nix_apache_druid import nix_apache_druid
+from sods_packages.imported.nix_apache_felix import nix_apache_felix
+from sods_packages.imported.nix_apache_felix_remoteshell_bundle import nix_apache_felix_remoteshell_bundle
 from sods_packages.imported.nix_apache_flex_sdk import nix_apache_flex_sdk
 from sods_packages.imported.nix_apache_httpd import nix_apache_httpd
 from sods_packages.imported.nix_apache_jena import nix_apache_jena
@@ -7210,9 +7212,31 @@ from sods_packages.imported.nix_feedgnuplot import nix_feedgnuplot
 from sods_packages.imported.nix_feedr import nix_feedr
 from sods_packages.imported.nix_feh import nix_feh
 from sods_packages.imported.nix_fehlstart import nix_fehlstart
+from sods_packages.imported.nix_feishin import nix_feishin
+from sods_packages.imported.nix_feishu import nix_feishu
+from sods_packages.imported.nix_feishu_cli import nix_feishu_cli
+from sods_packages.imported.nix_felix import nix_felix
+from sods_packages.imported.nix_femtolisp import nix_femtolisp
+from sods_packages.imported.nix_fence import nix_fence
+from sods_packages.imported.nix_fend import nix_fend
 from sods_packages.imported.nix_fenics_basix import nix_fenics_basix
 from sods_packages.imported.nix_fenics_ffcx import nix_fenics_ffcx
 from sods_packages.imported.nix_fenics_ufl import nix_fenics_ufl
+from sods_packages.imported.nix_fennel import nix_fennel
+from sods_packages.imported.nix_fennel_ls import nix_fennel_ls
+from sods_packages.imported.nix_fenrir import nix_fenrir
+from sods_packages.imported.nix_ferdium import nix_ferdium
+from sods_packages.imported.nix_ferium import nix_ferium
+from sods_packages.imported.nix_ferm import nix_ferm
+from sods_packages.imported.nix_fermi2 import nix_fermi2
+from sods_packages.imported.nix_fermyon_spin import nix_fermyon_spin
+from sods_packages.imported.nix_fernglas import nix_fernglas
+from sods_packages.imported.nix_feroxbuster import nix_feroxbuster
+from sods_packages.imported.nix_ferretdb import nix_ferretdb
+from sods_packages.imported.nix_ferrishot import nix_ferrishot
+from sods_packages.imported.nix_ferron import nix_ferron
+from sods_packages.imported.nix_ferrum import nix_ferrum
+from sods_packages.imported.nix_fertilizer import nix_fertilizer
 from sods_packages.imported.nix_ff7tk import nix_ff7tk
 from sods_packages.imported.nix_ffado import nix_ffado
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
@@ -12523,6 +12547,8 @@ PACKAGES: Map[str, Package] = Map([
   ('apache-directory-server', nix_apache_directory_server),
   ('apache-directory-studio', nix_apache_directory_studio),
   ('apache-druid', nix_apache_druid),
+  ('apache-felix', nix_apache_felix),
+  ('apache-felix-remoteshell-bundle', nix_apache_felix_remoteshell_bundle),
   ('apache-flex-sdk', nix_apache_flex_sdk),
   ('apache-httpd', nix_apache_httpd),
   ('apache-jena', nix_apache_jena),
@@ -17707,9 +17733,31 @@ PACKAGES: Map[str, Package] = Map([
   ('feedr', nix_feedr),
   ('feh', nix_feh),
   ('fehlstart', nix_fehlstart),
+  ('feishin', nix_feishin),
+  ('feishu', nix_feishu),
+  ('feishu-cli', nix_feishu_cli),
+  ('felix', nix_felix),
+  ('femtolisp', nix_femtolisp),
+  ('fence', nix_fence),
+  ('fend', nix_fend),
   ('fenics-basix', nix_fenics_basix),
   ('fenics-ffcx', nix_fenics_ffcx),
   ('fenics-ufl', nix_fenics_ufl),
+  ('fennel', nix_fennel),
+  ('fennel-ls', nix_fennel_ls),
+  ('fenrir', nix_fenrir),
+  ('ferdium', nix_ferdium),
+  ('ferium', nix_ferium),
+  ('ferm', nix_ferm),
+  ('fermi2', nix_fermi2),
+  ('fermyon-spin', nix_fermyon_spin),
+  ('fernglas', nix_fernglas),
+  ('feroxbuster', nix_feroxbuster),
+  ('ferretdb', nix_ferretdb),
+  ('ferrishot', nix_ferrishot),
+  ('ferron', nix_ferron),
+  ('ferrum', nix_ferrum),
+  ('fertilizer', nix_fertilizer),
   ('ff7tk', nix_ff7tk),
   ('ffado', nix_ffado),
   ('ffmpeg', nix_ffmpeg),
