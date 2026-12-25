@@ -5642,6 +5642,7 @@ from sods_packages.imported.nix_dehydrated import nix_dehydrated
 from sods_packages.imported.nix_deja import nix_deja
 from sods_packages.imported.nix_deja_dup import nix_deja_dup
 from sods_packages.imported.nix_dejagnu import nix_dejagnu
+from sods_packages.imported.nix_dejavu_fonts import nix_dejavu_fonts
 from sods_packages.imported.nix_dejsonlz4 import nix_dejsonlz4
 from sods_packages.imported.nix_delayarchitect import nix_delayarchitect
 from sods_packages.imported.nix_delfin import nix_delfin
@@ -16138,6 +16139,7 @@ PACKAGES: Map[str, Package] = Map([
   ('deja', nix_deja),
   ('deja-dup', nix_deja_dup),
   ('dejagnu', nix_dejagnu),
+  ('dejavu-fonts', nix_dejavu_fonts),
   ('dejsonlz4', nix_dejsonlz4),
   ('delayarchitect', nix_delayarchitect),
   ('delfin', nix_delfin),

@@ -34359,6 +34359,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dejagnu"
   },
+  "dejavu-fonts": {
+    "attr": "dejavu_fonts",
+    "module": "nix_dejavu_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dejavu_fonts"
+  },
   "dejsonlz4": {
     "attr": "dejsonlz4",
     "module": "nix_dejsonlz4",
