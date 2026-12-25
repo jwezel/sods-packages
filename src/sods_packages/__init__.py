@@ -6167,6 +6167,7 @@ from sods_packages.imported.nix_dotnet_aspnetcore_runtime_wrapped import nix_dot
 from sods_packages.imported.nix_dotnet_runtime_wrapped import nix_dotnet_runtime_wrapped
 from sods_packages.imported.nix_dotnet_sdk import nix_dotnet_sdk
 from sods_packages.imported.nix_dotnet_sdk_wrapped import nix_dotnet_sdk_wrapped
+from sods_packages.imported.nix_dotnetbuildhelpers import nix_dotnetbuildhelpers
 from sods_packages.imported.nix_dotool import nix_dotool
 from sods_packages.imported.nix_dotslash import nix_dotslash
 from sods_packages.imported.nix_dotter import nix_dotter
@@ -17110,6 +17111,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dotnet-runtime-wrapped', nix_dotnet_runtime_wrapped),
   ('dotnet-sdk', nix_dotnet_sdk),
   ('dotnet-sdk-wrapped', nix_dotnet_sdk_wrapped),
+  ('dotnetbuildhelpers', nix_dotnetbuildhelpers),
   ('dotool', nix_dotool),
   ('dotslash', nix_dotslash),
   ('dotter', nix_dotter),
