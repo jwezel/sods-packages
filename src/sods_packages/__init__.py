@@ -6889,6 +6889,7 @@ from sods_packages.imported.nix_emplace import nix_emplace
 from sods_packages.imported.nix_empserver import nix_empserver
 from sods_packages.imported.nix_emptty import nix_emptty
 from sods_packages.imported.nix_empty import nix_empty
+from sods_packages.imported.nix_empty_directory import nix_empty_directory
 from sods_packages.imported.nix_empty_epsilon import nix_empty_epsilon
 from sods_packages.imported.nix_emscripten import nix_emscripten
 from sods_packages.imported.nix_emu2 import nix_emu2
@@ -18598,6 +18599,7 @@ PACKAGES: Map[str, Package] = Map([
   ('empserver', nix_empserver),
   ('emptty', nix_emptty),
   ('empty', nix_empty),
+  ('empty-directory', nix_empty_directory),
   ('empty-epsilon', nix_empty_epsilon),
   ('emscripten', nix_emscripten),
   ('emu2', nix_emu2),
