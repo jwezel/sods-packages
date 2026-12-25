@@ -8084,8 +8084,31 @@ from sods_packages.imported.nix_futhark import nix_futhark
 from sods_packages.imported.nix_futhark_data import nix_futhark_data
 from sods_packages.imported.nix_futhark_manifest import nix_futhark_manifest
 from sods_packages.imported.nix_futhark_server import nix_futhark_server
+from sods_packages.imported.nix_futility import nix_futility
+from sods_packages.imported.nix_fuzzdb import nix_fuzzdb
+from sods_packages.imported.nix_fuzzel import nix_fuzzel
 from sods_packages.imported.nix_fuzzyfinder import nix_fuzzyfinder
+from sods_packages.imported.nix_fuzzylite import nix_fuzzylite
+from sods_packages.imported.nix_fverb import nix_fverb
+from sods_packages.imported.nix_fvm import nix_fvm
 from sods_packages.imported.nix_fvs2 import nix_fvs2
+from sods_packages.imported.nix_fvwm import nix_fvwm
+from sods_packages.imported.nix_fvwm3 import nix_fvwm3
+from sods_packages.imported.nix_fw import nix_fw
+from sods_packages.imported.nix_fw_ectool import nix_fw_ectool
+from sods_packages.imported.nix_fw_fanctrl import nix_fw_fanctrl
+from sods_packages.imported.nix_fwanalyzer import nix_fwanalyzer
+from sods_packages.imported.nix_fwbuilder import nix_fwbuilder
+from sods_packages.imported.nix_fwknop import nix_fwknop
+from sods_packages.imported.nix_fwts import nix_fwts
+from sods_packages.imported.nix_fwup import nix_fwup
+from sods_packages.imported.nix_fwupd import nix_fwupd
+from sods_packages.imported.nix_fwupd_efi import nix_fwupd_efi
+from sods_packages.imported.nix_fx import nix_fx
+from sods_packages.imported.nix_fx_cast_bridge import nix_fx_cast_bridge
+from sods_packages.imported.nix_fx_sh import nix_fx_sh
+from sods_packages.imported.nix_fxlinuxprint import nix_fxlinuxprint
+from sods_packages.imported.nix_fxlinuxprintutil import nix_fxlinuxprintutil
 from sods_packages.imported.nix_fypp import nix_fypp
 from sods_packages.imported.nix_fzssh import nix_fzssh
 from sods_packages.imported.nix_game_music_emu import nix_game_music_emu
@@ -8937,6 +8960,7 @@ from sods_packages.imported.nix_libisofs import nix_libisofs
 from sods_packages.imported.nix_libite import nix_libite
 from sods_packages.imported.nix_libjack2 import nix_libjack2
 from sods_packages.imported.nix_libjaylink import nix_libjaylink
+from sods_packages.imported.nix_libjcat import nix_libjcat
 from sods_packages.imported.nix_libjodycode import nix_libjodycode
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libjuice import nix_libjuice
@@ -9533,6 +9557,7 @@ from sods_packages.imported.nix_mstore import nix_mstore
 from sods_packages.imported.nix_mt_940 import nix_mt_940
 from sods_packages.imported.nix_mtdev import nix_mtdev
 from sods_packages.imported.nix_mtl_compat import nix_mtl_compat
+from sods_packages.imported.nix_mtools import nix_mtools
 from sods_packages.imported.nix_mujs import nix_mujs
 from sods_packages.imported.nix_multicharge import nix_multicharge
 from sods_packages.imported.nix_multidict import nix_multidict
@@ -9637,6 +9662,7 @@ from sods_packages.imported.nix_node_gyp_build import nix_node_gyp_build
 from sods_packages.imported.nix_node_pre_gyp import nix_node_pre_gyp
 from sods_packages.imported.nix_nodejs import nix_nodejs
 from sods_packages.imported.nix_nodejs_22_24_0 import nix_nodejs_22_24_0
+from sods_packages.imported.nix_nodejs_22_24_0_lhJqZCIn import nix_nodejs_22_24_0_lhJqZCIn
 from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
 from sods_packages.imported.nix_nodejs_slim import nix_nodejs_slim
 from sods_packages.imported.nix_nodtool import nix_nodtool
@@ -11276,6 +11302,7 @@ from sods_packages.imported.nix_xcb_util_xrm import nix_xcb_util_xrm
 from sods_packages.imported.nix_xclip import nix_xclip
 from sods_packages.imported.nix_xcur2png import nix_xcur2png
 from sods_packages.imported.nix_xcursorgen import nix_xcursorgen
+from sods_packages.imported.nix_xdelta import nix_xdelta
 from sods_packages.imported.nix_xdg import nix_xdg
 from sods_packages.imported.nix_xdg_basedir import nix_xdg_basedir
 from sods_packages.imported.nix_xdg_desktop_portal import nix_xdg_desktop_portal
@@ -11391,6 +11418,7 @@ from sods_packages.imported.nix_zfp import nix_zfp
 from sods_packages.imported.nix_zfs import nix_zfs
 from sods_packages.imported.nix_zig import nix_zig
 from sods_packages.imported.nix_zig_0_16_0 import nix_zig_0_16_0
+from sods_packages.imported.nix_zig_0_17_1 import nix_zig_0_17_1
 from sods_packages.imported.nix_zig_toolchain import nix_zig_toolchain
 from sods_packages.imported.nix_zimg import nix_zimg
 from sods_packages.imported.nix_zint import nix_zint
@@ -19499,8 +19527,31 @@ PACKAGES: Map[str, Package] = Map([
   ('futhark-data', nix_futhark_data),
   ('futhark-manifest', nix_futhark_manifest),
   ('futhark-server', nix_futhark_server),
+  ('futility', nix_futility),
+  ('fuzzdb', nix_fuzzdb),
+  ('fuzzel', nix_fuzzel),
   ('fuzzyfinder', nix_fuzzyfinder),
+  ('fuzzylite', nix_fuzzylite),
+  ('fverb', nix_fverb),
+  ('fvm', nix_fvm),
   ('fvs2', nix_fvs2),
+  ('fvwm', nix_fvwm),
+  ('fvwm3', nix_fvwm3),
+  ('fw', nix_fw),
+  ('fw-ectool', nix_fw_ectool),
+  ('fw-fanctrl', nix_fw_fanctrl),
+  ('fwanalyzer', nix_fwanalyzer),
+  ('fwbuilder', nix_fwbuilder),
+  ('fwknop', nix_fwknop),
+  ('fwts', nix_fwts),
+  ('fwup', nix_fwup),
+  ('fwupd', nix_fwupd),
+  ('fwupd-efi', nix_fwupd_efi),
+  ('fx', nix_fx),
+  ('fx-cast-bridge', nix_fx_cast_bridge),
+  ('fx-sh', nix_fx_sh),
+  ('fxlinuxprint', nix_fxlinuxprint),
+  ('fxlinuxprintutil', nix_fxlinuxprintutil),
   ('fypp', nix_fypp),
   ('fzssh', nix_fzssh),
   ('game-music-emu', nix_game_music_emu),
@@ -20352,6 +20403,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libite', nix_libite),
   ('libjack2', nix_libjack2),
   ('libjaylink', nix_libjaylink),
+  ('libjcat', nix_libjcat),
   ('libjodycode', nix_libjodycode),
   ('libjpeg-turbo', nix_libjpeg_turbo),
   ('libjuice', nix_libjuice),
@@ -20948,6 +21000,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mt-940', nix_mt_940),
   ('mtdev', nix_mtdev),
   ('mtl-compat', nix_mtl_compat),
+  ('mtools', nix_mtools),
   ('mujs', nix_mujs),
   ('multicharge', nix_multicharge),
   ('multidict', nix_multidict),
@@ -21052,6 +21105,7 @@ PACKAGES: Map[str, Package] = Map([
   ('node-pre-gyp', nix_node_pre_gyp),
   ('nodejs', nix_nodejs),
   ('nodejs-22.24.0', nix_nodejs_22_24_0),
+  ('nodejs-22.24.0-lhJqZCIn', nix_nodejs_22_24_0_lhJqZCIn),
   ('nodejs-24.22.3', nix_nodejs_24_22_3),
   ('nodejs-slim', nix_nodejs_slim),
   ('nodtool', nix_nodtool),
@@ -22691,6 +22745,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xclip', nix_xclip),
   ('xcur2png', nix_xcur2png),
   ('xcursorgen', nix_xcursorgen),
+  ('xdelta', nix_xdelta),
   ('xdg', nix_xdg),
   ('xdg-basedir', nix_xdg_basedir),
   ('xdg-desktop-portal', nix_xdg_desktop_portal),
@@ -22806,6 +22861,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zfs', nix_zfs),
   ('zig', nix_zig),
   ('zig-0.16.0', nix_zig_0_16_0),
+  ('zig-0.17.1', nix_zig_0_17_1),
   ('zig-toolchain', nix_zig_toolchain),
   ('zimg', nix_zimg),
   ('zint', nix_zint),
