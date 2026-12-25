@@ -421,6 +421,7 @@ from sods_packages.imported.nix_GDGraph import nix_GDGraph
 from sods_packages.imported.nix_GDTextUtil import nix_GDTextUtil
 from sods_packages.imported.nix_GameNetworkingSockets import nix_GameNetworkingSockets
 from sods_packages.imported.nix_Games_Solitaire_Verify import nix_Games_Solitaire_Verify
+from sods_packages.imported.nix_GeoIPJava import nix_GeoIPJava
 from sods_packages.imported.nix_GetText_NET import nix_GetText_NET
 from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
 from sods_packages.imported.nix_Getopt_Long_Descriptive import nix_Getopt_Long_Descriptive
@@ -8426,13 +8427,27 @@ from sods_packages.imported.nix_genymotion import nix_genymotion
 from sods_packages.imported.nix_genzai import nix_genzai
 from sods_packages.imported.nix_geo import nix_geo
 from sods_packages.imported.nix_geobug import nix_geobug
+from sods_packages.imported.nix_geoclock import nix_geoclock
 from sods_packages.imported.nix_geoclue import nix_geoclue
 from sods_packages.imported.nix_geocode_glib import nix_geocode_glib
+from sods_packages.imported.nix_geode_cli import nix_geode_cli
+from sods_packages.imported.nix_geogebra import nix_geogebra
 from sods_packages.imported.nix_geogram import nix_geogram
+from sods_packages.imported.nix_geographiclib import nix_geographiclib
 from sods_packages.imported.nix_geoip import nix_geoip
+from sods_packages.imported.nix_geoip_tools import nix_geoip_tools
 from sods_packages.imported.nix_geoip2 import nix_geoip2
+from sods_packages.imported.nix_geoipupdate import nix_geoipupdate
+from sods_packages.imported.nix_geomcpp import nix_geomcpp
 from sods_packages.imported.nix_geomet import nix_geomet
+from sods_packages.imported.nix_geonkick import nix_geonkick
+from sods_packages.imported.nix_geopard import nix_geopard
 from sods_packages.imported.nix_geos import nix_geos
+from sods_packages.imported.nix_geoserver import nix_geoserver
+from sods_packages.imported.nix_geph5 import nix_geph5
+from sods_packages.imported.nix_gephgui_wry import nix_gephgui_wry
+from sods_packages.imported.nix_gephi import nix_gephi
+from sods_packages.imported.nix_gerbera import nix_gerbera
 from sods_packages.imported.nix_gerbil import nix_gerbil
 from sods_packages.imported.nix_getopt import nix_getopt
 from sods_packages.imported.nix_gettext import nix_gettext
@@ -8791,6 +8806,7 @@ from sods_packages.imported.nix_icoutils import nix_icoutils
 from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_icu4c_63_1 import nix_icu4c_63_1
 from sods_packages.imported.nix_icu4c_73_2 import nix_icu4c_73_2
+from sods_packages.imported.nix_icu4c_77_1 import nix_icu4c_77_1
 from sods_packages.imported.nix_id import nix_id
 from sods_packages.imported.nix_id3lib import nix_id3lib
 from sods_packages.imported.nix_id3v2 import nix_id3v2
@@ -9580,6 +9596,7 @@ from sods_packages.imported.nix_libyuv import nix_libyuv
 from sods_packages.imported.nix_libzdb import nix_libzdb
 from sods_packages.imported.nix_libzen import nix_libzen
 from sods_packages.imported.nix_libzip import nix_libzip
+from sods_packages.imported.nix_libzippp import nix_libzippp
 from sods_packages.imported.nix_lifted_async import nix_lifted_async
 from sods_packages.imported.nix_lifted_base import nix_lifted_base
 from sods_packages.imported.nix_lillydap import nix_lillydap
@@ -12184,6 +12201,7 @@ PACKAGES: Map[str, Package] = Map([
   ('GDTextUtil', nix_GDTextUtil),
   ('GameNetworkingSockets', nix_GameNetworkingSockets),
   ('Games-Solitaire-Verify', nix_Games_Solitaire_Verify),
+  ('GeoIPJava', nix_GeoIPJava),
   ('GetText.NET', nix_GetText_NET),
   ('Getopt-Long', nix_Getopt_Long),
   ('Getopt-Long-Descriptive', nix_Getopt_Long_Descriptive),
@@ -20189,13 +20207,27 @@ PACKAGES: Map[str, Package] = Map([
   ('genzai', nix_genzai),
   ('geo', nix_geo),
   ('geobug', nix_geobug),
+  ('geoclock', nix_geoclock),
   ('geoclue', nix_geoclue),
   ('geocode-glib', nix_geocode_glib),
+  ('geode-cli', nix_geode_cli),
+  ('geogebra', nix_geogebra),
   ('geogram', nix_geogram),
+  ('geographiclib', nix_geographiclib),
   ('geoip', nix_geoip),
+  ('geoip-tools', nix_geoip_tools),
   ('geoip2', nix_geoip2),
+  ('geoipupdate', nix_geoipupdate),
+  ('geomcpp', nix_geomcpp),
   ('geomet', nix_geomet),
+  ('geonkick', nix_geonkick),
+  ('geopard', nix_geopard),
   ('geos', nix_geos),
+  ('geoserver', nix_geoserver),
+  ('geph5', nix_geph5),
+  ('gephgui-wry', nix_gephgui_wry),
+  ('gephi', nix_gephi),
+  ('gerbera', nix_gerbera),
   ('gerbil', nix_gerbil),
   ('getopt', nix_getopt),
   ('gettext', nix_gettext),
@@ -20554,6 +20586,7 @@ PACKAGES: Map[str, Package] = Map([
   ('icu4c', nix_icu4c),
   ('icu4c-63.1', nix_icu4c_63_1),
   ('icu4c-73.2', nix_icu4c_73_2),
+  ('icu4c-77.1', nix_icu4c_77_1),
   ('id', nix_id),
   ('id3lib', nix_id3lib),
   ('id3v2', nix_id3v2),
@@ -21343,6 +21376,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libzdb', nix_libzdb),
   ('libzen', nix_libzen),
   ('libzip', nix_libzip),
+  ('libzippp', nix_libzippp),
   ('lifted-async', nix_lifted_async),
   ('lifted-base', nix_lifted_base),
   ('lillydap', nix_lillydap),

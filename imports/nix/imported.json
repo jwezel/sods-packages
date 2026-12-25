@@ -2507,6 +2507,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Games_Solitaire_Verify"
   },
+  "GeoIPJava": {
+    "attr": "geoipjava",
+    "module": "nix_GeoIPJava",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_GeoIPJava"
+  },
   "GetText.NET": {
     "attr": "dependency:/nix/store/51j41gadsam2hrrkb1lcmkm6n7y69qyb-GetText.NET-1.9.14.drv",
     "module": "nix_GetText_NET",
@@ -51660,29 +51666,69 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_geobug"
   },
+  "geoclock": {
+    "attr": "geoclock",
+    "module": "nix_geoclock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geoclock"
+  },
   "geoclue": {
+    "aliases": [
+      "geoclue2",
+      "geoclue2-with-demo-agent"
+    ],
     "attr": "dependency:/nix/store/83m44p42pz32dpf7rpki50ki9s4mk847-geoclue-2.8.2.drv",
     "module": "nix_geoclue",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_geoclue"
   },
   "geocode-glib": {
+    "aliases": [
+      "geocode-glib_2"
+    ],
     "attr": "dependency:/nix/store/54cq6cmwf73phpna9cxz6yiivb428sfx-geocode-glib-3.26.4.drv",
     "module": "nix_geocode_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_geocode_glib"
   },
+  "geode-cli": {
+    "attr": "geode-cli",
+    "module": "nix_geode_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geode_cli"
+  },
+  "geogebra": {
+    "aliases": [
+      "geogebra6"
+    ],
+    "attr": "geogebra",
+    "module": "nix_geogebra",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geogebra"
+  },
   "geogram": {
-    "attr": "dependency:/nix/store/ynsrcj5v0knmgqc6v75ac0475qrhidhw-geogram-1.9.9.drv",
+    "attr": "geogram",
     "module": "nix_geogram",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_geogram"
   },
+  "geographiclib": {
+    "attr": "geographiclib",
+    "module": "nix_geographiclib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geographiclib"
+  },
   "geoip": {
-    "attr": "dependency:/nix/store/9x78pf37b5nlkppvgd8a6nx3nky95i8y-geoip-1.6.12.drv",
+    "attr": "geoip",
     "module": "nix_geoip",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_geoip"
+  },
+  "geoip-tools": {
+    "attr": "geoipWithDatabase",
+    "module": "nix_geoip_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geoip_tools"
   },
   "geoip2": {
     "attr": "dependency:/nix/store/0g8291cz7m4w9f9d42abni89g5jmgza8-python3.14-geoip2-5.3.0.drv",
@@ -51690,20 +51736,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_geoip2"
   },
+  "geoipupdate": {
+    "attr": "geoipupdate",
+    "module": "nix_geoipupdate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geoipupdate"
+  },
+  "geomcpp": {
+    "attr": "geomcpp",
+    "module": "nix_geomcpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geomcpp"
+  },
   "geomet": {
     "attr": "dependency:/nix/store/kb2xwbd3rjsgqpm8337srpdn28d81lgc-python3.14-geomet-1.1.0.drv",
     "module": "nix_geomet",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_geomet"
   },
+  "geonkick": {
+    "attr": "geonkick",
+    "module": "nix_geonkick",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geonkick"
+  },
+  "geopard": {
+    "attr": "geopard",
+    "module": "nix_geopard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geopard"
+  },
   "geos": {
-    "attr": "dependency:/nix/store/2m7x30llqdcha13r3dd4jpvy3ylz6323-geos-3.14.1.drv",
+    "attr": "geos",
     "module": "nix_geos",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_geos"
   },
+  "geoserver": {
+    "attr": "geoserver",
+    "module": "nix_geoserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geoserver"
+  },
+  "geph5": {
+    "attr": "geph",
+    "module": "nix_geph5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geph5"
+  },
+  "gephgui-wry": {
+    "attr": "gephgui-wry",
+    "module": "nix_gephgui_wry",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gephgui_wry"
+  },
+  "gephi": {
+    "attr": "gephi",
+    "module": "nix_gephi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gephi"
+  },
+  "gerbera": {
+    "attr": "gerbera",
+    "module": "nix_gerbera",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gerbera"
+  },
   "gerbil": {
-    "attr": "fosrl-gerbil",
+    "attr": "gerbil",
     "module": "nix_gerbil",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gerbil"
@@ -53855,6 +53955,12 @@
     "module": "nix_icu4c_73_2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_icu4c_73_2"
+  },
+  "icu4c-77.1": {
+    "attr": "dependency:/nix/store/waacmqyzlkrcks6iwkln5hyhdj05qcg2-icu4c-77.1.drv",
+    "module": "nix_icu4c_77_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icu4c_77_1"
   },
   "id": {
     "attr": "dependency:/nix/store/sh0s6a5z8whk0ncj9q0zw558kxc2y9qi-python3.14-id-1.6.1.drv",
@@ -58592,6 +58698,12 @@
     "module": "nix_libzip",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libzip"
+  },
+  "libzippp": {
+    "attr": "dependency:/nix/store/s7xh8s3wd0iyxz4ys1d2z4wv04zjpll5-libzippp-7.1-1.10.1.drv",
+    "module": "nix_libzippp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libzippp"
   },
   "lifted-async": {
     "attr": "dependency:/nix/store/97mhw2j3a0x0yz5abbims0wjawkgxcz4-lifted-async-0.11.0.drv",

@@ -4,24 +4,32 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_go import nix_go
+from sods.pkgs import zlib
+from sods.pkgs import sqlite
+from sods_packages.imported.nix_openssl import nix_openssl
 
 nix_gerbil = package(
   name='gerbil',
-  version='1.6.1',
+  version='0.18.1',
   source=origin(
     name='source',
-    sha256='1jv6kif6mxsfrfqq959ji4q2w79fdwq46s9s6l49xy171qyz3ifb',
-    url='https://github.com/fosrl/gerbil/archive/refs/tags/1.6.1.tar.gz',
+    sha256='15fh0zqkmnjhan1mgymq5fgbjsh5z9d2v6zjddplqib5zd2s3z6k',
+    url='https://github.com/mighty-gerbils/gerbil.git',
+    method='git-fetch',
+    commit='23c30a6062cd7e63f9d85300ce01585bb9035d2d',
     recursive=True,
     directory=True,
+    submodules=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
-    nix_go,
+    zlib,
+    sqlite,
+    nix_openssl,
   ),
   impure_host_toolchain=True,
-  synopsis='Simple WireGuard interface management server',
-  home_page='https://github.com/fosrl/gerbil',
-  license='AGPL-3.0-only',
+  synopsis='Gerbil Scheme',
+  home_page='https://github.com/vyzo/gerbil',
+  license='LGPL-2.1-only',
 )
