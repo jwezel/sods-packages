@@ -6893,6 +6893,7 @@ from sods_packages.imported.nix_empty import nix_empty
 from sods_packages.imported.nix_empty_directory import nix_empty_directory
 from sods_packages.imported.nix_empty_epsilon import nix_empty_epsilon
 from sods_packages.imported.nix_empty_file import nix_empty_file
+from sods_packages.imported.nix_empty_pdf import nix_empty_pdf
 from sods_packages.imported.nix_emscripten import nix_emscripten
 from sods_packages.imported.nix_emu2 import nix_emu2
 from sods_packages.imported.nix_emuflight_configurator import nix_emuflight_configurator
@@ -18673,6 +18674,7 @@ PACKAGES: Map[str, Package] = Map([
   ('empty-directory', nix_empty_directory),
   ('empty-epsilon', nix_empty_epsilon),
   ('empty-file', nix_empty_file),
+  ('empty-pdf', nix_empty_pdf),
   ('emscripten', nix_emscripten),
   ('emu2', nix_emu2),
   ('emuflight-configurator', nix_emuflight_configurator),
