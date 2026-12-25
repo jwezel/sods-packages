@@ -7025,6 +7025,7 @@ from sods_packages.imported.nix_erosmb import nix_erosmb
 from sods_packages.imported.nix_errands import nix_errands
 from sods_packages.imported.nix_errbot import nix_errbot
 from sods_packages.imported.nix_errcheck import nix_errcheck
+from sods_packages.imported.nix_ersatztv import nix_ersatztv
 from sods_packages.imported.nix_ersatztv_next import nix_ersatztv_next
 from sods_packages.imported.nix_es import nix_es
 from sods_packages.imported.nix_es_de import nix_es_de
@@ -18827,6 +18828,7 @@ PACKAGES: Map[str, Package] = Map([
   ('errands', nix_errands),
   ('errbot', nix_errbot),
   ('errcheck', nix_errcheck),
+  ('ersatztv', nix_ersatztv),
   ('ersatztv-next', nix_ersatztv_next),
   ('es', nix_es),
   ('es-de', nix_es_de),

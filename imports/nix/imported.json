@@ -42864,6 +42864,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_errcheck"
   },
+  "ersatztv": {
+    "attr": "ersatztv",
+    "module": "nix_ersatztv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ersatztv"
+  },
   "ersatztv-next": {
     "attr": "ersatztv-next",
     "module": "nix_ersatztv_next",
