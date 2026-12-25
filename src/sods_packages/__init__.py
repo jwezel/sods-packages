@@ -4816,6 +4816,7 @@ from sods_packages.imported.nix_clairvoyance import nix_clairvoyance
 from sods_packages.imported.nix_clairvoyant import nix_clairvoyant
 from sods_packages.imported.nix_clamav import nix_clamav
 from sods_packages.imported.nix_clamtk import nix_clamtk
+from sods_packages.imported.nix_clang import nix_clang
 from sods_packages.imported.nix_clang_tidy_sarif import nix_clang_tidy_sarif
 from sods_packages.imported.nix_clang_uml import nix_clang_uml
 from sods_packages.imported.nix_clangbuildanalyzer import nix_clangbuildanalyzer
@@ -8030,6 +8031,7 @@ from sods_packages.imported.nix_flamelens import nix_flamelens
 from sods_packages.imported.nix_flamerobin import nix_flamerobin
 from sods_packages.imported.nix_flameshot import nix_flameshot
 from sods_packages.imported.nix_flamp import nix_flamp
+from sods_packages.imported.nix_flang import nix_flang
 from sods_packages.imported.nix_flann import nix_flann
 from sods_packages.imported.nix_flannel import nix_flannel
 from sods_packages.imported.nix_flap_alerted import nix_flap_alerted
@@ -18336,6 +18338,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clairvoyant', nix_clairvoyant),
   ('clamav', nix_clamav),
   ('clamtk', nix_clamtk),
+  ('clang', nix_clang),
   ('clang-tidy-sarif', nix_clang_tidy_sarif),
   ('clang-uml', nix_clang_uml),
   ('clangbuildanalyzer', nix_clangbuildanalyzer),
@@ -21550,6 +21553,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flamerobin', nix_flamerobin),
   ('flameshot', nix_flameshot),
   ('flamp', nix_flamp),
+  ('flang', nix_flang),
   ('flann', nix_flann),
   ('flannel', nix_flannel),
   ('flap-alerted', nix_flap_alerted),
