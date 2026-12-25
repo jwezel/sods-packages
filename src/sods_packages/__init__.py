@@ -9886,11 +9886,29 @@ from sods_packages.imported.nix_grandorgue import nix_grandorgue
 from sods_packages.imported.nix_granian import nix_granian
 from sods_packages.imported.nix_granite import nix_granite
 from sods_packages.imported.nix_granted import nix_granted
+from sods_packages.imported.nix_grantlee import nix_grantlee
+from sods_packages.imported.nix_graph_cli import nix_graph_cli
+from sods_packages.imported.nix_graph_easy import nix_graph_easy
 from sods_packages.imported.nix_graphene import nix_graphene
+from sods_packages.imported.nix_graphene_hardened_malloc import nix_graphene_hardened_malloc
+from sods_packages.imported.nix_graphest import nix_graphest
+from sods_packages.imported.nix_graphhopper import nix_graphhopper
 from sods_packages.imported.nix_graphics import nix_graphics
 from sods_packages.imported.nix_graphicsmagick import nix_graphicsmagick
+from sods_packages.imported.nix_graphify import nix_graphify
+from sods_packages.imported.nix_graphinder import nix_graphinder
+from sods_packages.imported.nix_graphite import nix_graphite
+from sods_packages.imported.nix_graphite_cursors import nix_graphite_cursors
+from sods_packages.imported.nix_graphite_gtk_theme import nix_graphite_gtk_theme
 from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_graphlan import nix_graphlan
+from sods_packages.imported.nix_graphpython import nix_graphpython
+from sods_packages.imported.nix_graphql_client import nix_graphql_client
 from sods_packages.imported.nix_graphql_core import nix_graphql_core
+from sods_packages.imported.nix_graphql_language_service_cli import nix_graphql_language_service_cli
+from sods_packages.imported.nix_graphqlmaker import nix_graphqlmaker
+from sods_packages.imported.nix_graphqlmap import nix_graphqlmap
+from sods_packages.imported.nix_graphqurl import nix_graphqurl
 from sods_packages.imported.nix_graphviz import nix_graphviz
 from sods_packages.imported.nix_greenlet import nix_greenlet
 from sods_packages.imported.nix_greenx import nix_greenx
@@ -23252,11 +23270,29 @@ PACKAGES: Map[str, Package] = Map([
   ('granian', nix_granian),
   ('granite', nix_granite),
   ('granted', nix_granted),
+  ('grantlee', nix_grantlee),
+  ('graph-cli', nix_graph_cli),
+  ('graph-easy', nix_graph_easy),
   ('graphene', nix_graphene),
+  ('graphene-hardened-malloc', nix_graphene_hardened_malloc),
+  ('graphest', nix_graphest),
+  ('graphhopper', nix_graphhopper),
   ('graphics', nix_graphics),
   ('graphicsmagick', nix_graphicsmagick),
+  ('graphify', nix_graphify),
+  ('graphinder', nix_graphinder),
+  ('graphite', nix_graphite),
+  ('graphite-cursors', nix_graphite_cursors),
+  ('graphite-gtk-theme', nix_graphite_gtk_theme),
   ('graphite2', nix_graphite2),
+  ('graphlan', nix_graphlan),
+  ('graphpython', nix_graphpython),
+  ('graphql-client', nix_graphql_client),
   ('graphql-core', nix_graphql_core),
+  ('graphql-language-service-cli', nix_graphql_language_service_cli),
+  ('graphqlmaker', nix_graphqlmaker),
+  ('graphqlmap', nix_graphqlmap),
+  ('graphqurl', nix_graphqurl),
   ('graphviz', nix_graphviz),
   ('greenlet', nix_greenlet),
   ('greenx', nix_greenx),

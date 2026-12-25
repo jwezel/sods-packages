@@ -16,7 +16,7 @@ from sods.pkgs import bash
 from sods_packages.imported.nix_graphviz import nix_graphviz
 from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libheif import nix_libheif
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
@@ -46,7 +46,7 @@ nix_graphicsmagick = package(
     nix_graphviz,
     nix_libtiff,
     nix_libpng_apng,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_libheif,
     nix_libjpeg_turbo,
     xz,

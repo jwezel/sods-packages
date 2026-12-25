@@ -5,7 +5,6 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_freetype import nix_freetype
-from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_graphite2 = package(
   name='graphite2',
@@ -19,7 +18,6 @@ nix_graphite2 = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_freetype,
-    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Advanced font engine',
