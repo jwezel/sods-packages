@@ -10172,10 +10172,26 @@ from sods_packages.imported.nix_gtk_frdp import nix_gtk_frdp
 from sods_packages.imported.nix_gtk_gnutella import nix_gtk_gnutella
 from sods_packages.imported.nix_gtk_layer_shell import nix_gtk_layer_shell
 from sods_packages.imported.nix_gtk_nocsd import nix_gtk_nocsd
+from sods_packages.imported.nix_gtk_server import nix_gtk_server
+from sods_packages.imported.nix_gtk_session_lock import nix_gtk_session_lock
+from sods_packages.imported.nix_gtk_sharp import nix_gtk_sharp
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
 from sods_packages.imported.nix_gtk_vnc import nix_gtk_vnc
 from sods_packages.imported.nix_gtk4 import nix_gtk4
 from sods_packages.imported.nix_gtk4_layer_shell import nix_gtk4_layer_shell
+from sods_packages.imported.nix_gtkclipblock import nix_gtkclipblock
+from sods_packages.imported.nix_gtkd import nix_gtkd
+from sods_packages.imported.nix_gtkdatabox import nix_gtkdatabox
+from sods_packages.imported.nix_gtkdialog import nix_gtkdialog
+from sods_packages.imported.nix_gtkglext import nix_gtkglext
+from sods_packages.imported.nix_gtkgreet import nix_gtkgreet
+from sods_packages.imported.nix_gtkhash import nix_gtkhash
+from sods_packages.imported.nix_gtkhtml import nix_gtkhtml
+from sods_packages.imported.nix_gtklock import nix_gtklock
+from sods_packages.imported.nix_gtklock_playerctl_module import nix_gtklock_playerctl_module
+from sods_packages.imported.nix_gtklock_powerbar_module import nix_gtklock_powerbar_module
+from sods_packages.imported.nix_gtklock_userinfo_module import nix_gtklock_userinfo_module
+from sods_packages.imported.nix_gtklock_virtkb_module import nix_gtklock_virtkb_module
 from sods_packages.imported.nix_gtkmm import nix_gtkmm
 from sods_packages.imported.nix_gtkmm_4_24_0 import nix_gtkmm_4_24_0
 from sods_packages.imported.nix_gtksourceview import nix_gtksourceview
@@ -12009,6 +12025,7 @@ from sods_packages.imported.nix_pinocchio import nix_pinocchio
 from sods_packages.imported.nix_pint import nix_pint
 from sods_packages.imported.nix_pip import nix_pip
 from sods_packages.imported.nix_pipcl import nix_pipcl
+from sods_packages.imported.nix_pipe_viewer import nix_pipe_viewer
 from sods_packages.imported.nix_pipewire import nix_pipewire
 from sods_packages.imported.nix_pivy import nix_pivy
 from sods_packages.imported.nix_pixel_font_builder import nix_pixel_font_builder
@@ -12020,6 +12037,7 @@ from sods_packages.imported.nix_pkginfo import nix_pkginfo
 from sods_packages.imported.nix_plasma_activities import nix_plasma_activities
 from sods_packages.imported.nix_plasma_wayland_protocols import nix_plasma_wayland_protocols
 from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_playerctl import nix_playerctl
 from sods_packages.imported.nix_plib import nix_plib
 from sods_packages.imported.nix_plog import nix_plog
 from sods_packages.imported.nix_plotutils import nix_plotutils
@@ -23795,10 +23813,26 @@ PACKAGES: Map[str, Package] = Map([
   ('gtk-gnutella', nix_gtk_gnutella),
   ('gtk-layer-shell', nix_gtk_layer_shell),
   ('gtk-nocsd', nix_gtk_nocsd),
+  ('gtk-server', nix_gtk_server),
+  ('gtk-session-lock', nix_gtk_session_lock),
+  ('gtk-sharp', nix_gtk_sharp),
   ('gtk-theme-framework', nix_gtk_theme_framework),
   ('gtk-vnc', nix_gtk_vnc),
   ('gtk4', nix_gtk4),
   ('gtk4-layer-shell', nix_gtk4_layer_shell),
+  ('gtkclipblock', nix_gtkclipblock),
+  ('gtkd', nix_gtkd),
+  ('gtkdatabox', nix_gtkdatabox),
+  ('gtkdialog', nix_gtkdialog),
+  ('gtkglext', nix_gtkglext),
+  ('gtkgreet', nix_gtkgreet),
+  ('gtkhash', nix_gtkhash),
+  ('gtkhtml', nix_gtkhtml),
+  ('gtklock', nix_gtklock),
+  ('gtklock-playerctl-module', nix_gtklock_playerctl_module),
+  ('gtklock-powerbar-module', nix_gtklock_powerbar_module),
+  ('gtklock-userinfo-module', nix_gtklock_userinfo_module),
+  ('gtklock-virtkb-module', nix_gtklock_virtkb_module),
   ('gtkmm', nix_gtkmm),
   ('gtkmm-4.24.0', nix_gtkmm_4_24_0),
   ('gtksourceview', nix_gtksourceview),
@@ -25632,6 +25666,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pint', nix_pint),
   ('pip', nix_pip),
   ('pipcl', nix_pipcl),
+  ('pipe-viewer', nix_pipe_viewer),
   ('pipewire', nix_pipewire),
   ('pivy', nix_pivy),
   ('pixel-font-builder', nix_pixel_font_builder),
@@ -25643,6 +25678,7 @@ PACKAGES: Map[str, Package] = Map([
   ('plasma-activities', nix_plasma_activities),
   ('plasma-wayland-protocols', nix_plasma_wayland_protocols),
   ('platformdirs', nix_platformdirs),
+  ('playerctl', nix_playerctl),
   ('plib', nix_plib),
   ('plog', nix_plog),
   ('plotutils', nix_plotutils),

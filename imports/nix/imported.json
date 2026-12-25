@@ -62340,12 +62340,20 @@
     "variable": "nix_gtimelog"
   },
   "gtk+": {
+    "aliases": [
+      "gtk2",
+      "gtk2-x11"
+    ],
     "attr": "dependency:/nix/store/q9n2hdrbj477zjdm3l1i071vagsbqqql-gtk+-2.24.33.drv",
     "module": "nix_gtk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gtk"
   },
   "gtk+3": {
+    "aliases": [
+      "gtk3",
+      "gtk3-x11"
+    ],
     "attr": "dependency:/nix/store/awwj2g4z4qi64xwxrncwvymwwhbk0fhy-gtk+3-3.24.52.drv",
     "module": "nix_gtk_3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -62364,6 +62372,9 @@
     "variable": "nix_gtk_frdp"
   },
   "gtk-gnutella": {
+    "aliases": [
+      "gtkgnutella"
+    ],
     "attr": "gtk-gnutella",
     "module": "nix_gtk_gnutella",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -62381,6 +62392,24 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gtk_nocsd"
   },
+  "gtk-server": {
+    "attr": "gtk-server",
+    "module": "nix_gtk_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtk_server"
+  },
+  "gtk-session-lock": {
+    "attr": "gtk-session-lock",
+    "module": "nix_gtk_session_lock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtk_session_lock"
+  },
+  "gtk-sharp": {
+    "attr": "gtk-sharp-3_0",
+    "module": "nix_gtk_sharp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtk_sharp"
+  },
   "gtk-theme-framework": {
     "aliases": [
       "gruvterial-theme"
@@ -62391,22 +62420,100 @@
     "variable": "nix_gtk_theme_framework"
   },
   "gtk-vnc": {
-    "attr": "dependency:/nix/store/3l5nvk9rk8v5ic80h8v5dkkshpm936a2-gtk-vnc-1.6.1.drv",
+    "attr": "gtk-vnc",
     "module": "nix_gtk_vnc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gtk_vnc"
   },
   "gtk4": {
-    "attr": "dependency:/nix/store/kla6l9qkq1jp1w1l2da6895lb3qv90s2-gtk4-4.24.1.drv",
+    "attr": "gtk4",
     "module": "nix_gtk4",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gtk4"
   },
   "gtk4-layer-shell": {
-    "attr": "dependency:/nix/store/ngrxn5aw3gn7wy889lp7npi6xq83dnzx-gtk4-layer-shell-1.3.0.drv",
+    "attr": "gtk4-layer-shell",
     "module": "nix_gtk4_layer_shell",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gtk4_layer_shell"
+  },
+  "gtkclipblock": {
+    "attr": "gtkclipblock",
+    "module": "nix_gtkclipblock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtkclipblock"
+  },
+  "gtkd": {
+    "attr": "gtkd",
+    "module": "nix_gtkd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtkd"
+  },
+  "gtkdatabox": {
+    "attr": "gtkdatabox",
+    "module": "nix_gtkdatabox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtkdatabox"
+  },
+  "gtkdialog": {
+    "attr": "gtkdialog",
+    "module": "nix_gtkdialog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtkdialog"
+  },
+  "gtkglext": {
+    "attr": "gtkglext",
+    "module": "nix_gtkglext",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtkglext"
+  },
+  "gtkgreet": {
+    "attr": "gtkgreet",
+    "module": "nix_gtkgreet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtkgreet"
+  },
+  "gtkhash": {
+    "attr": "gtkhash",
+    "module": "nix_gtkhash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtkhash"
+  },
+  "gtkhtml": {
+    "attr": "gtkhtml",
+    "module": "nix_gtkhtml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtkhtml"
+  },
+  "gtklock": {
+    "attr": "gtklock",
+    "module": "nix_gtklock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtklock"
+  },
+  "gtklock-playerctl-module": {
+    "attr": "gtklock-playerctl-module",
+    "module": "nix_gtklock_playerctl_module",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtklock_playerctl_module"
+  },
+  "gtklock-powerbar-module": {
+    "attr": "gtklock-powerbar-module",
+    "module": "nix_gtklock_powerbar_module",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtklock_powerbar_module"
+  },
+  "gtklock-userinfo-module": {
+    "attr": "gtklock-userinfo-module",
+    "module": "nix_gtklock_userinfo_module",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtklock_userinfo_module"
+  },
+  "gtklock-virtkb-module": {
+    "attr": "gtklock-virtkb-module",
+    "module": "nix_gtklock_virtkb_module",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtklock_virtkb_module"
   },
   "gtkmm": {
     "attr": "dependency:/nix/store/733gjprv9gpic2xanblrwkzny8vw73cm-gtkmm-3.24.11.drv",
@@ -73418,6 +73525,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pipcl"
   },
+  "pipe-viewer": {
+    "attr": "gtk-pipe-viewer",
+    "module": "nix_pipe_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pipe_viewer"
+  },
   "pipewire": {
     "attr": "dependency:/nix/store/rfnvysgkwj28d2ri2kxwyn0rcmavv11i-pipewire-1.6.12.drv",
     "module": "nix_pipewire",
@@ -73483,6 +73596,12 @@
     "module": "nix_platformdirs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_platformdirs"
+  },
+  "playerctl": {
+    "attr": "dependency:/nix/store/aw84rx1cc7vfx8mnrhvsp21szrsq14w7-playerctl-2.4.1.drv",
+    "module": "nix_playerctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_playerctl"
   },
   "plib": {
     "attr": "dependency:/nix/store/4km853l5bxb46ayxrg2c2n1nxnyahjrj-plib-1.8.5.drv",
