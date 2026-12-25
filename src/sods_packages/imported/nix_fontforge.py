@@ -11,11 +11,10 @@ from sods_packages.imported.nix_zeromq import nix_zeromq
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_giflib import nix_giflib
 from sods_packages.imported.nix_libtiff import nix_libtiff
-from sods_packages.imported.nix_cmake import nix_cmake
-from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_woff2 import nix_woff2
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_fontforge = package(
@@ -37,11 +36,10 @@ nix_fontforge = package(
     nix_freetype,
     nix_giflib,
     nix_libtiff,
-    nix_cmake,
-    nix_glib,
+    nix_glib_2_90_1,
     nix_woff2,
     nix_libpng_apng,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,

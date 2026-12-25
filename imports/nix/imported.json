@@ -46635,24 +46635,36 @@
     "variable": "nix_font_config_info"
   },
   "font-cronyx-cyrillic": {
+    "aliases": [
+      "fontcronyxcyrillic"
+    ],
     "attr": "font-cronyx-cyrillic",
     "module": "nix_font_cronyx_cyrillic",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_cronyx_cyrillic"
   },
   "font-cursor-misc": {
+    "aliases": [
+      "fontcursormisc"
+    ],
     "attr": "font-cursor-misc",
     "module": "nix_font_cursor_misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_cursor_misc"
   },
   "font-daewoo-misc": {
+    "aliases": [
+      "fontdaewoomisc"
+    ],
     "attr": "font-daewoo-misc",
     "module": "nix_font_daewoo_misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_daewoo_misc"
   },
   "font-dec-misc": {
+    "aliases": [
+      "fontdecmisc"
+    ],
     "attr": "font-dec-misc",
     "module": "nix_font_dec_misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -46665,18 +46677,27 @@
     "variable": "nix_font_encodings"
   },
   "font-ibm-type1": {
+    "aliases": [
+      "fontibmtype1"
+    ],
     "attr": "font-ibm-type1",
     "module": "nix_font_ibm_type1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_ibm_type1"
   },
   "font-isas-misc": {
+    "aliases": [
+      "fontisasmisc"
+    ],
     "attr": "font-isas-misc",
     "module": "nix_font_isas_misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_isas_misc"
   },
   "font-jis-misc": {
+    "aliases": [
+      "fontjismisc"
+    ],
     "attr": "font-jis-misc",
     "module": "nix_font_jis_misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -46689,48 +46710,72 @@
     "variable": "nix_font_manager"
   },
   "font-micro-misc": {
+    "aliases": [
+      "fontmicromisc"
+    ],
     "attr": "font-micro-misc",
     "module": "nix_font_micro_misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_micro_misc"
   },
   "font-misc-cyrillic": {
+    "aliases": [
+      "fontmisccyrillic"
+    ],
     "attr": "font-misc-cyrillic",
     "module": "nix_font_misc_cyrillic",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_misc_cyrillic"
   },
   "font-misc-ethiopic": {
+    "aliases": [
+      "fontmiscethiopic"
+    ],
     "attr": "font-misc-ethiopic",
     "module": "nix_font_misc_ethiopic",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_misc_ethiopic"
   },
   "font-misc-meltho": {
+    "aliases": [
+      "fontmiscmeltho"
+    ],
     "attr": "font-misc-meltho",
     "module": "nix_font_misc_meltho",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_misc_meltho"
   },
   "font-misc-misc": {
+    "aliases": [
+      "fontmiscmisc"
+    ],
     "attr": "font-misc-misc",
     "module": "nix_font_misc_misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_misc_misc"
   },
   "font-mutt-misc": {
+    "aliases": [
+      "fontmuttmisc"
+    ],
     "attr": "font-mutt-misc",
     "module": "nix_font_mutt_misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_mutt_misc"
   },
   "font-schumacher-misc": {
+    "aliases": [
+      "fontschumachermisc"
+    ],
     "attr": "font-schumacher-misc",
     "module": "nix_font_schumacher_misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_schumacher_misc"
   },
   "font-screen-cyrillic": {
+    "aliases": [
+      "fontscreencyrillic"
+    ],
     "attr": "font-screen-cyrillic",
     "module": "nix_font_screen_cyrillic",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -46821,18 +46866,27 @@
     "variable": "nix_font_smc_uroob"
   },
   "font-sony-misc": {
+    "aliases": [
+      "fontsonymisc"
+    ],
     "attr": "font-sony-misc",
     "module": "nix_font_sony_misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_sony_misc"
   },
   "font-sun-misc": {
+    "aliases": [
+      "fontsunmisc"
+    ],
     "attr": "font-sun-misc",
     "module": "nix_font_sun_misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_sun_misc"
   },
   "font-util": {
+    "aliases": [
+      "fontutil"
+    ],
     "attr": "font-util",
     "module": "nix_font_util",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -46880,8 +46934,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fontfeatures"
   },
+  "fontfor": {
+    "attr": "fontfor",
+    "module": "nix_fontfor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fontfor"
+  },
   "fontforge": {
-    "attr": "dependency:/nix/store/bhqpklqc3kspyjhklkyv650c3ip276yn-fontforge-20251009.drv",
+    "aliases": [
+      "fontforge-fonttools",
+      "fontforge-gtk"
+    ],
+    "attr": "fontforge",
     "module": "nix_fontforge",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fontforge"
@@ -46910,14 +46974,20 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fontpens"
   },
+  "fontpreview": {
+    "attr": "fontpreview",
+    "module": "nix_fontpreview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fontpreview"
+  },
   "fonttools": {
-    "attr": "dependency:/nix/store/7n0j6w2xs7dx42m8657k2x07ivd81iji-python3.14-fonttools-4.63.0.drv",
+    "attr": "fonttools",
     "module": "nix_fonttools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fonttools"
   },
   "fonttosfnt": {
-    "attr": "dependency:/nix/store/yvj9xaflbx69240mfl32ri7a3wr4ran4-fonttosfnt-1.2.5.drv",
+    "attr": "fonttosfnt",
     "module": "nix_fonttosfnt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fonttosfnt"

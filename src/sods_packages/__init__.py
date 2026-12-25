@@ -7659,11 +7659,13 @@ from sods_packages.imported.nix_fontbakery import nix_fontbakery
 from sods_packages.imported.nix_fontc import nix_fontc
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_fontfeatures import nix_fontfeatures
+from sods_packages.imported.nix_fontfor import nix_fontfor
 from sods_packages.imported.nix_fontforge import nix_fontforge
 from sods_packages.imported.nix_fontmake import nix_fontmake
 from sods_packages.imported.nix_fontmath import nix_fontmath
 from sods_packages.imported.nix_fontparts import nix_fontparts
 from sods_packages.imported.nix_fontpens import nix_fontpens
+from sods_packages.imported.nix_fontpreview import nix_fontpreview
 from sods_packages.imported.nix_fonttools import nix_fonttools
 from sods_packages.imported.nix_fonttosfnt import nix_fonttosfnt
 from sods_packages.imported.nix_foonathan_memory import nix_foonathan_memory
@@ -18600,11 +18602,13 @@ PACKAGES: Map[str, Package] = Map([
   ('fontc', nix_fontc),
   ('fontconfig', nix_fontconfig),
   ('fontfeatures', nix_fontfeatures),
+  ('fontfor', nix_fontfor),
   ('fontforge', nix_fontforge),
   ('fontmake', nix_fontmake),
   ('fontmath', nix_fontmath),
   ('fontparts', nix_fontparts),
   ('fontpens', nix_fontpens),
+  ('fontpreview', nix_fontpreview),
   ('fonttools', nix_fonttools),
   ('fonttosfnt', nix_fonttosfnt),
   ('foonathan-memory', nix_foonathan_memory),
