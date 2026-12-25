@@ -7649,7 +7649,14 @@ from sods_packages.imported.nix_font_smc_rachana import nix_font_smc_rachana
 from sods_packages.imported.nix_font_smc_raghumalayalamsans import nix_font_smc_raghumalayalamsans
 from sods_packages.imported.nix_font_smc_suruma import nix_font_smc_suruma
 from sods_packages.imported.nix_font_smc_uroob import nix_font_smc_uroob
+from sods_packages.imported.nix_font_sony_misc import nix_font_sony_misc
+from sods_packages.imported.nix_font_sun_misc import nix_font_sun_misc
 from sods_packages.imported.nix_font_util import nix_font_util
+from sods_packages.imported.nix_font_v import nix_font_v
+from sods_packages.imported.nix_font_winitzki_cyrillic import nix_font_winitzki_cyrillic
+from sods_packages.imported.nix_font_xfree86_type1 import nix_font_xfree86_type1
+from sods_packages.imported.nix_fontbakery import nix_fontbakery
+from sods_packages.imported.nix_fontc import nix_fontc
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_fontfeatures import nix_fontfeatures
 from sods_packages.imported.nix_fontforge import nix_fontforge
@@ -18583,7 +18590,14 @@ PACKAGES: Map[str, Package] = Map([
   ('font-smc-raghumalayalamsans', nix_font_smc_raghumalayalamsans),
   ('font-smc-suruma', nix_font_smc_suruma),
   ('font-smc-uroob', nix_font_smc_uroob),
+  ('font-sony-misc', nix_font_sony_misc),
+  ('font-sun-misc', nix_font_sun_misc),
   ('font-util', nix_font_util),
+  ('font-v', nix_font_v),
+  ('font-winitzki-cyrillic', nix_font_winitzki_cyrillic),
+  ('font-xfree86-type1', nix_font_xfree86_type1),
+  ('fontbakery', nix_fontbakery),
+  ('fontc', nix_fontc),
   ('fontconfig', nix_fontconfig),
   ('fontfeatures', nix_fontfeatures),
   ('fontforge', nix_fontforge),
