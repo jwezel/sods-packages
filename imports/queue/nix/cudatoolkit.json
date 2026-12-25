@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "cudatoolkit",
   "error": "cuda-merged: missing source metadata",
+  "last_triage_error": "cuda-merged (cudatoolkit) is a source-less symlinkJoin aggregator: pkgs/development/cuda-modules/packages/cudatoolkit.nix merges 65 outputs from split CUDA redistributable packages (cuda_nvcc, cuda_cudart, libcublas, etc.) exposed only as store-path strings in paths, and has no src or upstream URL/hash of its own. It requires those CUDA component packages to be packaged in SODS first.",
   "metadata": {
     "attr": "cuda-merged",
     "availableOnHost": true,
@@ -45,5 +47,5 @@
     "version": "13.5"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
