@@ -9395,10 +9395,32 @@ from sods_packages.imported.nix_go_license_detector import nix_go_license_detect
 from sods_packages.imported.nix_go_licenses import nix_go_licenses
 from sods_packages.imported.nix_go_md2man import nix_go_md2man
 from sods_packages.imported.nix_go_migrate import nix_go_migrate
+from sods_packages.imported.nix_go_minimock import nix_go_minimock
+from sods_packages.imported.nix_go_mockery import nix_go_mockery
 from sods_packages.imported.nix_go_mockery_2 import nix_go_mockery_2
+from sods_packages.imported.nix_go_mod_graph_chart import nix_go_mod_graph_chart
+from sods_packages.imported.nix_go_mod_upgrade import nix_go_mod_upgrade
+from sods_packages.imported.nix_go_mtpfs import nix_go_mtpfs
+from sods_packages.imported.nix_go_musicfox import nix_go_musicfox
+from sods_packages.imported.nix_go_org import nix_go_org
+from sods_packages.imported.nix_go_outline import nix_go_outline
+from sods_packages.imported.nix_go_passbolt_cli import nix_go_passbolt_cli
+from sods_packages.imported.nix_go_protobuf import nix_go_protobuf
+from sods_packages.imported.nix_go_rice import nix_go_rice
+from sods_packages.imported.nix_go_sct import nix_go_sct
+from sods_packages.imported.nix_go_secdump import nix_go_secdump
+from sods_packages.imported.nix_go_sendxmpp import nix_go_sendxmpp
+from sods_packages.imported.nix_go_shadowsocks2 import nix_go_shadowsocks2
 from sods_packages.imported.nix_go_swag import nix_go_swag
+from sods_packages.imported.nix_go_swagger import nix_go_swagger
+from sods_packages.imported.nix_go_symbols import nix_go_symbols
+from sods_packages.imported.nix_go_task import nix_go_task
+from sods_packages.imported.nix_go_toml import nix_go_toml
 from sods_packages.imported.nix_go_toolchain_alda import nix_go_toolchain_alda
 from sods_packages.imported.nix_go_toolchain_arduino import nix_go_toolchain_arduino
+from sods_packages.imported.nix_go_tools import nix_go_tools
+from sods_packages.imported.nix_go_tpc import nix_go_tpc
+from sods_packages.imported.nix_go_xmlstruct import nix_go_xmlstruct
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_godot import nix_godot
 from sods_packages.imported.nix_godot_4_7_2_stable import nix_godot_4_7_2_stable
@@ -10806,6 +10828,7 @@ from sods_packages.imported.nix_moreutils import nix_moreutils
 from sods_packages.imported.nix_mosflm import nix_mosflm
 from sods_packages.imported.nix_mosquitto import nix_mosquitto
 from sods_packages.imported.nix_motif import nix_motif
+from sods_packages.imported.nix_motion import nix_motion
 from sods_packages.imported.nix_moto import nix_moto
 from sods_packages.imported.nix_motor import nix_motor
 from sods_packages.imported.nix_mountpoints import nix_mountpoints
@@ -22269,10 +22292,32 @@ PACKAGES: Map[str, Package] = Map([
   ('go-licenses', nix_go_licenses),
   ('go-md2man', nix_go_md2man),
   ('go-migrate', nix_go_migrate),
+  ('go-minimock', nix_go_minimock),
+  ('go-mockery', nix_go_mockery),
   ('go-mockery_2', nix_go_mockery_2),
+  ('go-mod-graph-chart', nix_go_mod_graph_chart),
+  ('go-mod-upgrade', nix_go_mod_upgrade),
+  ('go-mtpfs', nix_go_mtpfs),
+  ('go-musicfox', nix_go_musicfox),
+  ('go-org', nix_go_org),
+  ('go-outline', nix_go_outline),
+  ('go-passbolt-cli', nix_go_passbolt_cli),
+  ('go-protobuf', nix_go_protobuf),
+  ('go-rice', nix_go_rice),
+  ('go-sct', nix_go_sct),
+  ('go-secdump', nix_go_secdump),
+  ('go-sendxmpp', nix_go_sendxmpp),
+  ('go-shadowsocks2', nix_go_shadowsocks2),
   ('go-swag', nix_go_swag),
+  ('go-swagger', nix_go_swagger),
+  ('go-symbols', nix_go_symbols),
+  ('go-task', nix_go_task),
+  ('go-toml', nix_go_toml),
   ('go-toolchain-alda', nix_go_toolchain_alda),
   ('go-toolchain-arduino', nix_go_toolchain_arduino),
+  ('go-tools', nix_go_tools),
+  ('go-tpc', nix_go_tpc),
+  ('go-xmlstruct', nix_go_xmlstruct),
   ('gobject-introspection-wrapped', nix_gobject_introspection_wrapped),
   ('godot', nix_godot),
   ('godot-4.7.2-stable', nix_godot_4_7_2_stable),
@@ -23680,6 +23725,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mosflm', nix_mosflm),
   ('mosquitto', nix_mosquitto),
   ('motif', nix_motif),
+  ('motion', nix_motion),
   ('moto', nix_moto),
   ('motor', nix_motor),
   ('mountpoints', nix_mountpoints),

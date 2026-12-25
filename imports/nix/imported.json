@@ -57614,17 +57614,131 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_migrate"
   },
+  "go-minimock": {
+    "attr": "go-minimock",
+    "module": "nix_go_minimock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_minimock"
+  },
+  "go-mockery": {
+    "attr": "go-mockery",
+    "module": "nix_go_mockery",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_mockery"
+  },
   "go-mockery_2": {
-    "attr": "dependency:/nix/store/ygrjs6j4p198pyi8z5659la0qfiklri1-go-mockery_2-2.53.8.drv",
+    "attr": "go-mockery_2",
     "module": "nix_go_mockery_2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_mockery_2"
   },
+  "go-mod-graph-chart": {
+    "attr": "go-mod-graph-chart",
+    "module": "nix_go_mod_graph_chart",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_mod_graph_chart"
+  },
+  "go-mod-upgrade": {
+    "attr": "go-mod-upgrade",
+    "module": "nix_go_mod_upgrade",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_mod_upgrade"
+  },
+  "go-mtpfs": {
+    "attr": "go-mtpfs",
+    "module": "nix_go_mtpfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_mtpfs"
+  },
+  "go-musicfox": {
+    "attr": "go-musicfox",
+    "module": "nix_go_musicfox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_musicfox"
+  },
+  "go-org": {
+    "attr": "go-org",
+    "module": "nix_go_org",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_org"
+  },
+  "go-outline": {
+    "attr": "go-outline",
+    "module": "nix_go_outline",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_outline"
+  },
+  "go-passbolt-cli": {
+    "attr": "go-passbolt-cli",
+    "module": "nix_go_passbolt_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_passbolt_cli"
+  },
+  "go-protobuf": {
+    "attr": "go-protobuf",
+    "module": "nix_go_protobuf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_protobuf"
+  },
+  "go-rice": {
+    "attr": "go-rice",
+    "module": "nix_go_rice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_rice"
+  },
+  "go-sct": {
+    "attr": "go-sct",
+    "module": "nix_go_sct",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_sct"
+  },
+  "go-secdump": {
+    "attr": "go-secdump",
+    "module": "nix_go_secdump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_secdump"
+  },
+  "go-sendxmpp": {
+    "attr": "go-sendxmpp",
+    "module": "nix_go_sendxmpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_sendxmpp"
+  },
+  "go-shadowsocks2": {
+    "attr": "go-shadowsocks2",
+    "module": "nix_go_shadowsocks2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_shadowsocks2"
+  },
   "go-swag": {
-    "attr": "dependency:/nix/store/h71svspvfgbic70bdsskbs3lscfymlg0-go-swag-1.16.6.drv",
+    "attr": "go-swag",
     "module": "nix_go_swag",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_swag"
+  },
+  "go-swagger": {
+    "attr": "go-swagger",
+    "module": "nix_go_swagger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_swagger"
+  },
+  "go-symbols": {
+    "attr": "go-symbols",
+    "module": "nix_go_symbols",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_symbols"
+  },
+  "go-task": {
+    "attr": "go-task",
+    "module": "nix_go_task",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_task"
+  },
+  "go-toml": {
+    "attr": "go-toml",
+    "module": "nix_go_toml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_toml"
   },
   "go-toolchain-alda": {
     "attr": "go-toolchain-alda",
@@ -57637,6 +57751,24 @@
     "module": "nix_go_toolchain_arduino",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_toolchain_arduino"
+  },
+  "go-tools": {
+    "attr": "go-tools",
+    "module": "nix_go_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_tools"
+  },
+  "go-tpc": {
+    "attr": "go-tpc",
+    "module": "nix_go_tpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_tpc"
+  },
+  "go-xmlstruct": {
+    "attr": "go-xmlstruct",
+    "module": "nix_go_xmlstruct",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_xmlstruct"
   },
   "gobject-introspection-wrapped": {
     "attr": "dependency:/nix/store/2dsym5qwg837cdnxbvaqmjv0jl99wgb8-gobject-introspection-wrapped-1.86.0.drv",
@@ -66082,6 +66214,12 @@
     "module": "nix_motif",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_motif"
+  },
+  "motion": {
+    "attr": "go-motion",
+    "module": "nix_motion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_motion"
   },
   "moto": {
     "attr": "dependency:/nix/store/y28ggswrw6cp2dcv1q5bzlcd9kaxyhsr-python3.14-moto-5.2.3.drv",
