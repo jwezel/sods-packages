@@ -8129,6 +8129,28 @@ from sods_packages.imported.nix_g2o import nix_g2o
 from sods_packages.imported.nix_g3kb_switch import nix_g3kb_switch
 from sods_packages.imported.nix_g3proxy import nix_g3proxy
 from sods_packages.imported.nix_g810_led import nix_g810_led
+from sods_packages.imported.nix_g933_utils import nix_g933_utils
+from sods_packages.imported.nix_gabutdm import nix_gabutdm
+from sods_packages.imported.nix_gagit import nix_gagit
+from sods_packages.imported.nix_gaiasky import nix_gaiasky
+from sods_packages.imported.nix_gajim import nix_gajim
+from sods_packages.imported.nix_galah import nix_galah
+from sods_packages.imported.nix_galario import nix_galario
+from sods_packages.imported.nix_galatia_sil import nix_galatia_sil
+from sods_packages.imported.nix_galaxis import nix_galaxis
+from sods_packages.imported.nix_galculator import nix_galculator
+from sods_packages.imported.nix_gale import nix_gale
+from sods_packages.imported.nix_galen import nix_galen
+from sods_packages.imported.nix_galene import nix_galene
+from sods_packages.imported.nix_galene_file_transfer import nix_galene_file_transfer
+from sods_packages.imported.nix_galene_ldap import nix_galene_ldap
+from sods_packages.imported.nix_galene_stream import nix_galene_stream
+from sods_packages.imported.nix_galene_stt import nix_galene_stt
+from sods_packages.imported.nix_galer import nix_galer
+from sods_packages.imported.nix_galerio import nix_galerio
+from sods_packages.imported.nix_gallery_dl import nix_gallery_dl
+from sods_packages.imported.nix_galleta import nix_galleta
+from sods_packages.imported.nix_gallia import nix_gallia
 from sods_packages.imported.nix_game_music_emu import nix_game_music_emu
 from sods_packages.imported.nix_gamemode import nix_gamemode
 from sods_packages.imported.nix_gamescope import nix_gamescope
@@ -8200,6 +8222,7 @@ from sods_packages.imported.nix_gi_gtk4 import nix_gi_gtk4
 from sods_packages.imported.nix_gi_harfbuzz import nix_gi_harfbuzz
 from sods_packages.imported.nix_gi_pango import nix_gi_pango
 from sods_packages.imported.nix_giflib import nix_giflib
+from sods_packages.imported.nix_gimagereader import nix_gimagereader
 from sods_packages.imported.nix_git import nix_git
 from sods_packages.imported.nix_git_minimal import nix_git_minimal
 from sods_packages.imported.nix_gitdb import nix_gitdb
@@ -8336,7 +8359,9 @@ from sods_packages.imported.nix_gtkmm import nix_gtkmm
 from sods_packages.imported.nix_gtkmm_4_24_0 import nix_gtkmm_4_24_0
 from sods_packages.imported.nix_gtksourceview import nix_gtksourceview
 from sods_packages.imported.nix_gtksourceview_5_22_0 import nix_gtksourceview_5_22_0
+from sods_packages.imported.nix_gtksourceviewmm import nix_gtksourceviewmm
 from sods_packages.imported.nix_gtkspell import nix_gtkspell
+from sods_packages.imported.nix_gtkspellmm import nix_gtkspellmm
 from sods_packages.imported.nix_gtmathematics import nix_gtmathematics
 from sods_packages.imported.nix_gts import nix_gts
 from sods_packages.imported.nix_gtts import nix_gtts
@@ -9272,6 +9297,7 @@ from sods_packages.imported.nix_libxml import nix_libxml
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libxmlb import nix_libxmlb
+from sods_packages.imported.nix_libxmlxx5 import nix_libxmlxx5
 from sods_packages.imported.nix_libxmp import nix_libxmp
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_libxp import nix_libxp
@@ -19594,6 +19620,28 @@ PACKAGES: Map[str, Package] = Map([
   ('g3kb-switch', nix_g3kb_switch),
   ('g3proxy', nix_g3proxy),
   ('g810-led', nix_g810_led),
+  ('g933-utils', nix_g933_utils),
+  ('gabutdm', nix_gabutdm),
+  ('gagit', nix_gagit),
+  ('gaiasky', nix_gaiasky),
+  ('gajim', nix_gajim),
+  ('galah', nix_galah),
+  ('galario', nix_galario),
+  ('galatia-sil', nix_galatia_sil),
+  ('galaxis', nix_galaxis),
+  ('galculator', nix_galculator),
+  ('gale', nix_gale),
+  ('galen', nix_galen),
+  ('galene', nix_galene),
+  ('galene-file-transfer', nix_galene_file_transfer),
+  ('galene-ldap', nix_galene_ldap),
+  ('galene-stream', nix_galene_stream),
+  ('galene-stt', nix_galene_stt),
+  ('galer', nix_galer),
+  ('galerio', nix_galerio),
+  ('gallery-dl', nix_gallery_dl),
+  ('galleta', nix_galleta),
+  ('gallia', nix_gallia),
   ('game-music-emu', nix_game_music_emu),
   ('gamemode', nix_gamemode),
   ('gamescope', nix_gamescope),
@@ -19665,6 +19713,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gi-harfbuzz', nix_gi_harfbuzz),
   ('gi-pango', nix_gi_pango),
   ('giflib', nix_giflib),
+  ('gimagereader', nix_gimagereader),
   ('git', nix_git),
   ('git-minimal', nix_git_minimal),
   ('gitdb', nix_gitdb),
@@ -19801,7 +19850,9 @@ PACKAGES: Map[str, Package] = Map([
   ('gtkmm-4.24.0', nix_gtkmm_4_24_0),
   ('gtksourceview', nix_gtksourceview),
   ('gtksourceview-5.22.0', nix_gtksourceview_5_22_0),
+  ('gtksourceviewmm', nix_gtksourceviewmm),
   ('gtkspell', nix_gtkspell),
+  ('gtkspellmm', nix_gtkspellmm),
   ('gtmathematics', nix_gtmathematics),
   ('gts', nix_gts),
   ('gtts', nix_gtts),
@@ -20737,6 +20788,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxml2', nix_libxml2),
   ('libxml2-2.15.4', nix_libxml2_2_15_4),
   ('libxmlb', nix_libxmlb),
+  ('libxmlxx5', nix_libxmlxx5),
   ('libxmp', nix_libxmp),
   ('libxmu', nix_libxmu),
   ('libxp', nix_libxp),

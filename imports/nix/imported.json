@@ -49818,6 +49818,138 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_g810_led"
   },
+  "g933-utils": {
+    "attr": "g933-utils",
+    "module": "nix_g933_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_g933_utils"
+  },
+  "gabutdm": {
+    "attr": "gabutdm",
+    "module": "nix_gabutdm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gabutdm"
+  },
+  "gagit": {
+    "attr": "gagit",
+    "module": "nix_gagit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gagit"
+  },
+  "gaiasky": {
+    "attr": "gaiasky",
+    "module": "nix_gaiasky",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gaiasky"
+  },
+  "gajim": {
+    "attr": "gajim",
+    "module": "nix_gajim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gajim"
+  },
+  "galah": {
+    "attr": "galah",
+    "module": "nix_galah",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galah"
+  },
+  "galario": {
+    "attr": "galario",
+    "module": "nix_galario",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galario"
+  },
+  "galatia-sil": {
+    "attr": "galatia-sil",
+    "module": "nix_galatia_sil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galatia_sil"
+  },
+  "galaxis": {
+    "attr": "galaxis",
+    "module": "nix_galaxis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galaxis"
+  },
+  "galculator": {
+    "attr": "galculator",
+    "module": "nix_galculator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galculator"
+  },
+  "gale": {
+    "attr": "gale",
+    "module": "nix_gale",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gale"
+  },
+  "galen": {
+    "attr": "galen",
+    "module": "nix_galen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galen"
+  },
+  "galene": {
+    "attr": "galene",
+    "module": "nix_galene",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galene"
+  },
+  "galene-file-transfer": {
+    "attr": "galene-file-transfer",
+    "module": "nix_galene_file_transfer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galene_file_transfer"
+  },
+  "galene-ldap": {
+    "attr": "galene-ldap",
+    "module": "nix_galene_ldap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galene_ldap"
+  },
+  "galene-stream": {
+    "attr": "galene-stream",
+    "module": "nix_galene_stream",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galene_stream"
+  },
+  "galene-stt": {
+    "attr": "galene-stt",
+    "module": "nix_galene_stt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galene_stt"
+  },
+  "galer": {
+    "attr": "galer",
+    "module": "nix_galer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galer"
+  },
+  "galerio": {
+    "attr": "galerio",
+    "module": "nix_galerio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galerio"
+  },
+  "gallery-dl": {
+    "attr": "gallery-dl",
+    "module": "nix_gallery_dl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gallery_dl"
+  },
+  "galleta": {
+    "attr": "galleta",
+    "module": "nix_galleta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_galleta"
+  },
+  "gallia": {
+    "attr": "gallia",
+    "module": "nix_gallia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gallia"
+  },
   "game-music-emu": {
     "attr": "dependency:/nix/store/68jxhb6zrpwx4j35c9jg2cwmh6p42ml4-game-music-emu-0.6.5.drv",
     "module": "nix_game_music_emu",
@@ -50243,6 +50375,15 @@
     "module": "nix_giflib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_giflib"
+  },
+  "gimagereader": {
+    "aliases": [
+      "gImageReader-qt"
+    ],
+    "attr": "gImageReader",
+    "module": "nix_gimagereader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gimagereader"
   },
   "git": {
     "attr": "dependency:/nix/store/2mk8s494rb8sl6nsvc63m35m6qz9ybqz-git-2.56.1.drv",
@@ -51060,11 +51201,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gtksourceview_5_22_0"
   },
+  "gtksourceviewmm": {
+    "attr": "dependency:/nix/store/1xmrpldvvg590r6ira4zcanxvirlfpzy-gtksourceviewmm-3.21.3.drv",
+    "module": "nix_gtksourceviewmm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtksourceviewmm"
+  },
   "gtkspell": {
     "attr": "dependency:/nix/store/96hs2snpfdxpzsjlcvry7jvkrl7sfjv8-gtkspell-3.0.10.drv",
     "module": "nix_gtkspell",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gtkspell"
+  },
+  "gtkspellmm": {
+    "attr": "dependency:/nix/store/w9v18l9yckxsa5sy1vs5p8zhn7ymcagx-gtkspellmm-3.0.5.drv",
+    "module": "nix_gtkspellmm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gtkspellmm"
   },
   "gtmathematics": {
     "attr": "dependency:/nix/store/qh3xcqn1d80489afzkb0wmm46qd63q5d-gtmathematics-8.2.drv",
@@ -56678,6 +56831,12 @@
     "module": "nix_libxmlb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxmlb"
+  },
+  "libxmlxx5": {
+    "attr": "dependency:/nix/store/p8s3vsqv2y7w95i42hxyma72p4lhn2sa-libxmlxx5-5.6.1.drv",
+    "module": "nix_libxmlxx5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxmlxx5"
   },
   "libxmp": {
     "attr": "dependency:/nix/store/6igrbzwdj4k27vvjc1ahf9n7mlzz64mz-libxmp-4.7.4.drv",
