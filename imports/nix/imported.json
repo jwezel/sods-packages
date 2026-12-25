@@ -42552,29 +42552,128 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_f1_8"
   },
+  "f2": {
+    "attr": "f2",
+    "module": "nix_f2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_f2"
+  },
+  "f2c": {
+    "attr": "f2c",
+    "module": "nix_f2c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_f2c"
+  },
+  "f2fs-tools": {
+    "attr": "f2fs-tools",
+    "module": "nix_f2fs_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_f2fs_tools"
+  },
+  "f3": {
+    "attr": "f3",
+    "module": "nix_f3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_f3"
+  },
   "f3d": {
-    "attr": "dependency:/nix/store/w4dffyw14j7klri9vf5sylpc2dfc2sqg-f3d-4.0.1.drv",
+    "aliases": [
+      "f3d_egl"
+    ],
+    "attr": "f3d",
     "module": "nix_f3d",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_f3d"
   },
+  "f5_6": {
+    "attr": "f5_6",
+    "module": "nix_f5_6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_f5_6"
+  },
+  "fa_1": {
+    "attr": "fa_1",
+    "module": "nix_fa_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fa_1"
+  },
   "faac": {
-    "attr": "dependency:/nix/store/z057ax19vqfcdvykk4rmdjmw084ghvfc-faac-1.50.drv",
+    "attr": "faac",
     "module": "nix_faac",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_faac"
   },
   "faad2": {
-    "attr": "dependency:/nix/store/xjcy2nhv6l5kmqlwn9s5ls8m7w8ppsv8-faad2-2.11.4.drv",
+    "attr": "faad2",
     "module": "nix_faad2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_faad2"
   },
+  "faas-cli": {
+    "attr": "faas-cli",
+    "module": "nix_faas_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_faas_cli"
+  },
+  "faba-icon-theme": {
+    "attr": "faba-icon-theme",
+    "module": "nix_faba_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_faba_icon_theme"
+  },
+  "faba-mono-icons": {
+    "attr": "faba-mono-icons",
+    "module": "nix_faba_mono_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_faba_mono_icons"
+  },
   "fabric": {
-    "attr": "Fabric",
+    "attr": "fabric",
     "module": "nix_fabric",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fabric"
+  },
+  "fabric-ai": {
+    "attr": "fabric-ai",
+    "module": "nix_fabric_ai",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fabric_ai"
+  },
+  "fabric-installer": {
+    "attr": "fabric-installer",
+    "module": "nix_fabric_installer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fabric_installer"
+  },
+  "fac": {
+    "attr": "fac",
+    "module": "nix_fac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fac"
+  },
+  "fac-build": {
+    "attr": "fac-build",
+    "module": "nix_fac_build",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fac_build"
+  },
+  "facedetect": {
+    "attr": "facedetect",
+    "module": "nix_facedetect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_facedetect"
+  },
+  "facetimehd-firmware": {
+    "attr": "facetimehd-firmware",
+    "module": "nix_facetimehd_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_facetimehd_firmware"
+  },
+  "facter": {
+    "attr": "facter",
+    "module": "nix_facter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_facter"
   },
   "faiss": {
     "attr": "dependency:/nix/store/sifk8sf2aai9ha2bj291hazvpkrwq4na-faiss-1.16.1.drv",
@@ -51440,6 +51539,12 @@
     "module": "nix_modern_uri",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_modern_uri"
+  },
+  "moka-icon-theme": {
+    "attr": "dependency:/nix/store/rwbp3qp8bsa47hiqh08196r32gipwz38-moka-icon-theme-5.4.0-unstable-2019-05-30.drv",
+    "module": "nix_moka_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moka_icon_theme"
   },
   "monad-control": {
     "attr": "dependency:/nix/store/izvxgm7i9x0sj4bvn2kzj6pwpkc0iy9l-monad-control-1.0.3.1.drv",

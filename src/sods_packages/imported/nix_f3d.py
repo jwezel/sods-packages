@@ -11,11 +11,9 @@ from sods_packages.imported.nix_libxt import nix_libxt
 from sods_packages.imported.nix_onetbb import nix_onetbb
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_openusd import nix_openusd
-from sods_packages.imported.nix_pybind11 import nix_pybind11
 from sods_packages.imported.nix_assimp import nix_assimp
 from sods.pkgs import gzip
 from sods_packages.imported.nix_opencascade_occt import nix_opencascade_occt
-from sods_packages.imported.nix_python3 import nix_python3
 
 nix_f3d = package(
   name='f3d',
@@ -39,11 +37,9 @@ nix_f3d = package(
     nix_onetbb,
     nix_fontconfig,
     nix_openusd,
-    nix_pybind11,
     nix_assimp,
     gzip,
     nix_opencascade_occt,
-    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Fast and minimalist 3D viewer using VTK',

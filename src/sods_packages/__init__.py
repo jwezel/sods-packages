@@ -6971,10 +6971,26 @@ from sods_packages.imported.nix_ezra_sil import nix_ezra_sil
 from sods_packages.imported.nix_ezstream import nix_ezstream
 from sods_packages.imported.nix_eztrace import nix_eztrace
 from sods_packages.imported.nix_f1_8 import nix_f1_8
+from sods_packages.imported.nix_f2 import nix_f2
+from sods_packages.imported.nix_f2c import nix_f2c
+from sods_packages.imported.nix_f2fs_tools import nix_f2fs_tools
+from sods_packages.imported.nix_f3 import nix_f3
 from sods_packages.imported.nix_f3d import nix_f3d
+from sods_packages.imported.nix_f5_6 import nix_f5_6
+from sods_packages.imported.nix_fa_1 import nix_fa_1
 from sods_packages.imported.nix_faac import nix_faac
 from sods_packages.imported.nix_faad2 import nix_faad2
+from sods_packages.imported.nix_faas_cli import nix_faas_cli
+from sods_packages.imported.nix_faba_icon_theme import nix_faba_icon_theme
+from sods_packages.imported.nix_faba_mono_icons import nix_faba_mono_icons
 from sods_packages.imported.nix_fabric import nix_fabric
+from sods_packages.imported.nix_fabric_ai import nix_fabric_ai
+from sods_packages.imported.nix_fabric_installer import nix_fabric_installer
+from sods_packages.imported.nix_fac import nix_fac
+from sods_packages.imported.nix_fac_build import nix_fac_build
+from sods_packages.imported.nix_facedetect import nix_facedetect
+from sods_packages.imported.nix_facetimehd_firmware import nix_facetimehd_firmware
+from sods_packages.imported.nix_facter import nix_facter
 from sods_packages.imported.nix_faiss import nix_faiss
 from sods_packages.imported.nix_fake_useragent import nix_fake_useragent
 from sods_packages.imported.nix_faker import nix_faker
@@ -8452,6 +8468,7 @@ from sods_packages.imported.nix_mod import nix_mod
 from sods_packages.imported.nix_modemmanager import nix_modemmanager
 from sods_packages.imported.nix_modemmanager_1_24_2 import nix_modemmanager_1_24_2
 from sods_packages.imported.nix_modern_uri import nix_modern_uri
+from sods_packages.imported.nix_moka_icon_theme import nix_moka_icon_theme
 from sods_packages.imported.nix_monad_control import nix_monad_control
 from sods_packages.imported.nix_monad_loops import nix_monad_loops
 from sods_packages.imported.nix_monad_par import nix_monad_par
@@ -17227,10 +17244,26 @@ PACKAGES: Map[str, Package] = Map([
   ('ezstream', nix_ezstream),
   ('eztrace', nix_eztrace),
   ('f1_8', nix_f1_8),
+  ('f2', nix_f2),
+  ('f2c', nix_f2c),
+  ('f2fs-tools', nix_f2fs_tools),
+  ('f3', nix_f3),
   ('f3d', nix_f3d),
+  ('f5_6', nix_f5_6),
+  ('fa_1', nix_fa_1),
   ('faac', nix_faac),
   ('faad2', nix_faad2),
+  ('faas-cli', nix_faas_cli),
+  ('faba-icon-theme', nix_faba_icon_theme),
+  ('faba-mono-icons', nix_faba_mono_icons),
   ('fabric', nix_fabric),
+  ('fabric-ai', nix_fabric_ai),
+  ('fabric-installer', nix_fabric_installer),
+  ('fac', nix_fac),
+  ('fac-build', nix_fac_build),
+  ('facedetect', nix_facedetect),
+  ('facetimehd-firmware', nix_facetimehd_firmware),
+  ('facter', nix_facter),
   ('faiss', nix_faiss),
   ('fake-useragent', nix_fake_useragent),
   ('faker', nix_faker),
@@ -18708,6 +18741,7 @@ PACKAGES: Map[str, Package] = Map([
   ('modemmanager', nix_modemmanager),
   ('modemmanager-1.24.2', nix_modemmanager_1_24_2),
   ('modern-uri', nix_modern_uri),
+  ('moka-icon-theme', nix_moka_icon_theme),
   ('monad-control', nix_monad_control),
   ('monad-loops', nix_monad_loops),
   ('monad-par', nix_monad_par),
