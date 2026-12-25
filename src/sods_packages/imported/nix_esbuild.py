@@ -8,11 +8,11 @@ from sods_packages.imported.nix_go import nix_go
 
 nix_esbuild = package(
   name='esbuild',
-  version='0.9.0',
+  version='0.27.2',
   source=origin(
     name='source',
-    sha256='1z98gspxk1dq5j9s5cjxb2yp408x8fsw05nyjp1bqdswgwrhv2pv',
-    url='https://github.com/evanw/esbuild/archive/v0.9.0.tar.gz',
+    sha256='080ikdaz2mlwbq85wxcghgdl65g1wv17cayxwn05jhjdbpf43ci5',
+    url='https://github.com/evanw/esbuild/archive/v0.27.2.tar.gz',
     recursive=True,
     directory=True,
   ),

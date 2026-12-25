@@ -9,8 +9,6 @@ from sods_packages.imported.nix_pcaudiolib import nix_pcaudiolib
 from sods_packages.imported.nix_sonic_unstable import nix_sonic_unstable
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
-from sods_packages.imported.nix_cmake import nix_cmake
-from sods_packages.imported.nix_ninja import nix_ninja
 from sods.pkgs import which
 
 nix_espeak_ng = package(
@@ -30,8 +28,6 @@ nix_espeak_ng = package(
     nix_sonic_unstable,
     nix_autoconf,
     nix_automake,
-    nix_cmake,
-    nix_ninja,
     which,
   ),
   impure_host_toolchain=True,
