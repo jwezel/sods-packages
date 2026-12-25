@@ -9690,6 +9690,31 @@ from sods_packages.imported.nix_gopass_summon_provider import nix_gopass_summon_
 from sods_packages.imported.nix_gopatch import nix_gopatch
 from sods_packages.imported.nix_gopeed import nix_gopeed
 from sods_packages.imported.nix_goperf import nix_goperf
+from sods_packages.imported.nix_gopher import nix_gopher
+from sods_packages.imported.nix_gopher64 import nix_gopher64
+from sods_packages.imported.nix_gophernicus import nix_gophernicus
+from sods_packages.imported.nix_gophernotes import nix_gophernotes
+from sods_packages.imported.nix_gophertube import nix_gophertube
+from sods_packages.imported.nix_gophie import nix_gophie
+from sods_packages.imported.nix_gophish import nix_gophish
+from sods_packages.imported.nix_gopkgs import nix_gopkgs
+from sods_packages.imported.nix_goplantuml import nix_goplantuml
+from sods_packages.imported.nix_gopls import nix_gopls
+from sods_packages.imported.nix_gopodder import nix_gopodder
+from sods_packages.imported.nix_gopro import nix_gopro
+from sods_packages.imported.nix_gopro_tool import nix_gopro_tool
+from sods_packages.imported.nix_gops import nix_gops
+from sods_packages.imported.nix_gopsuinfo import nix_gopsuinfo
+from sods_packages.imported.nix_gorched import nix_gorched
+from sods_packages.imported.nix_gordonflashtool import nix_gordonflashtool
+from sods_packages.imported.nix_gore import nix_gore
+from sods_packages.imported.nix_goread import nix_goread
+from sods_packages.imported.nix_goredo import nix_goredo
+from sods_packages.imported.nix_goreleaser import nix_goreleaser
+from sods_packages.imported.nix_goreman import nix_goreman
+from sods_packages.imported.nix_goreplay import nix_goreplay
+from sods_packages.imported.nix_goresym import nix_goresym
+from sods_packages.imported.nix_gorilla_bin import nix_gorilla_bin
 from sods_packages.imported.nix_gotestsum import nix_gotestsum
 from sods_packages.imported.nix_gpac import nix_gpac
 from sods_packages.imported.nix_gperf import nix_gperf
@@ -22845,6 +22870,31 @@ PACKAGES: Map[str, Package] = Map([
   ('gopatch', nix_gopatch),
   ('gopeed', nix_gopeed),
   ('goperf', nix_goperf),
+  ('gopher', nix_gopher),
+  ('gopher64', nix_gopher64),
+  ('gophernicus', nix_gophernicus),
+  ('gophernotes', nix_gophernotes),
+  ('gophertube', nix_gophertube),
+  ('gophie', nix_gophie),
+  ('gophish', nix_gophish),
+  ('gopkgs', nix_gopkgs),
+  ('goplantuml', nix_goplantuml),
+  ('gopls', nix_gopls),
+  ('gopodder', nix_gopodder),
+  ('gopro', nix_gopro),
+  ('gopro-tool', nix_gopro_tool),
+  ('gops', nix_gops),
+  ('gopsuinfo', nix_gopsuinfo),
+  ('gorched', nix_gorched),
+  ('gordonflashtool', nix_gordonflashtool),
+  ('gore', nix_gore),
+  ('goread', nix_goread),
+  ('goredo', nix_goredo),
+  ('goreleaser', nix_goreleaser),
+  ('goreman', nix_goreman),
+  ('goreplay', nix_goreplay),
+  ('goresym', nix_goresym),
+  ('gorilla-bin', nix_gorilla_bin),
   ('gotestsum', nix_gotestsum),
   ('gpac', nix_gpac),
   ('gperf', nix_gperf),
