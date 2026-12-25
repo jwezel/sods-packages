@@ -54110,11 +54110,161 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_git_spice"
   },
+  "git-stack": {
+    "attr": "git-stack",
+    "module": "nix_git_stack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_stack"
+  },
+  "git-standup": {
+    "attr": "git-standup",
+    "module": "nix_git_standup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_standup"
+  },
+  "git-statuses": {
+    "attr": "git-statuses",
+    "module": "nix_git_statuses",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_statuses"
+  },
+  "git-subrepo": {
+    "attr": "git-subrepo",
+    "module": "nix_git_subrepo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_subrepo"
+  },
+  "git-subtrac": {
+    "attr": "git-subtrac",
+    "module": "nix_git_subtrac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_subtrac"
+  },
+  "git-surgeon": {
+    "attr": "git-surgeon",
+    "module": "nix_git_surgeon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_surgeon"
+  },
+  "git-sync": {
+    "attr": "git-sync",
+    "module": "nix_git_sync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_sync"
+  },
+  "git-team": {
+    "attr": "git-team",
+    "module": "nix_git_team",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_team"
+  },
+  "git-test": {
+    "attr": "git-test",
+    "module": "nix_git_test",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_test"
+  },
+  "git-together": {
+    "attr": "git-together",
+    "module": "nix_git_together",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_together"
+  },
+  "git-toolbelt": {
+    "attr": "git-toolbelt",
+    "module": "nix_git_toolbelt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_toolbelt"
+  },
+  "git-tools": {
+    "attr": "git-tools",
+    "module": "nix_git_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_tools"
+  },
+  "git-town": {
+    "attr": "git-town",
+    "module": "nix_git_town",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_town"
+  },
+  "git-trim": {
+    "attr": "git-trim",
+    "module": "nix_git_trim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_trim"
+  },
+  "git-unroll": {
+    "attr": "git-unroll",
+    "module": "nix_git_unroll",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_unroll"
+  },
+  "git-up": {
+    "attr": "git-up",
+    "module": "nix_git_up",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_up"
+  },
+  "git-upstream": {
+    "attr": "git-upstream",
+    "module": "nix_git_upstream",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_upstream"
+  },
+  "git-vanity-hash": {
+    "attr": "git-vanity-hash",
+    "module": "nix_git_vanity_hash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_vanity_hash"
+  },
+  "git-vendor": {
+    "attr": "git-vendor",
+    "module": "nix_git_vendor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_vendor"
+  },
+  "git-wait": {
+    "attr": "git-wait",
+    "module": "nix_git_wait",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_wait"
+  },
+  "git-warp-time": {
+    "attr": "git-warp-time",
+    "module": "nix_git_warp_time",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_warp_time"
+  },
+  "git-when-merged": {
+    "attr": "git-when-merged",
+    "module": "nix_git_when_merged",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_when_merged"
+  },
+  "git-who": {
+    "attr": "git-who",
+    "module": "nix_git_who",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_who"
+  },
   "git-with-svn": {
     "attr": "git-doc",
     "module": "nix_git_with_svn",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_git_with_svn"
+  },
+  "git-workspace": {
+    "attr": "git-workspace",
+    "module": "nix_git_workspace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_workspace"
+  },
+  "git-worktree-switcher": {
+    "attr": "git-worktree-switcher",
+    "module": "nix_git_worktree_switcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_worktree_switcher"
   },
   "git_fame": {
     "attr": "git-fame",
@@ -54506,6 +54656,12 @@
     "module": "nix_go_md2man",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_md2man"
+  },
+  "go-mockery_2": {
+    "attr": "dependency:/nix/store/ygrjs6j4p198pyi8z5659la0qfiklri1-go-mockery_2-2.53.8.drv",
+    "module": "nix_go_mockery_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_mockery_2"
   },
   "go-swag": {
     "attr": "dependency:/nix/store/h71svspvfgbic70bdsskbs3lscfymlg0-go-swag-1.16.6.drv",

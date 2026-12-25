@@ -8826,7 +8826,32 @@ from sods_packages.imported.nix_git_sim import nix_git_sim
 from sods_packages.imported.nix_git_sizer import nix_git_sizer
 from sods_packages.imported.nix_git_smash import nix_git_smash
 from sods_packages.imported.nix_git_spice import nix_git_spice
+from sods_packages.imported.nix_git_stack import nix_git_stack
+from sods_packages.imported.nix_git_standup import nix_git_standup
+from sods_packages.imported.nix_git_statuses import nix_git_statuses
+from sods_packages.imported.nix_git_subrepo import nix_git_subrepo
+from sods_packages.imported.nix_git_subtrac import nix_git_subtrac
+from sods_packages.imported.nix_git_surgeon import nix_git_surgeon
+from sods_packages.imported.nix_git_sync import nix_git_sync
+from sods_packages.imported.nix_git_team import nix_git_team
+from sods_packages.imported.nix_git_test import nix_git_test
+from sods_packages.imported.nix_git_together import nix_git_together
+from sods_packages.imported.nix_git_toolbelt import nix_git_toolbelt
+from sods_packages.imported.nix_git_tools import nix_git_tools
+from sods_packages.imported.nix_git_town import nix_git_town
+from sods_packages.imported.nix_git_trim import nix_git_trim
+from sods_packages.imported.nix_git_unroll import nix_git_unroll
+from sods_packages.imported.nix_git_up import nix_git_up
+from sods_packages.imported.nix_git_upstream import nix_git_upstream
+from sods_packages.imported.nix_git_vanity_hash import nix_git_vanity_hash
+from sods_packages.imported.nix_git_vendor import nix_git_vendor
+from sods_packages.imported.nix_git_wait import nix_git_wait
+from sods_packages.imported.nix_git_warp_time import nix_git_warp_time
+from sods_packages.imported.nix_git_when_merged import nix_git_when_merged
+from sods_packages.imported.nix_git_who import nix_git_who
 from sods_packages.imported.nix_git_with_svn import nix_git_with_svn
+from sods_packages.imported.nix_git_workspace import nix_git_workspace
+from sods_packages.imported.nix_git_worktree_switcher import nix_git_worktree_switcher
 from sods_packages.imported.nix_git_fame import nix_git_fame
 from sods_packages.imported.nix_gitdb import nix_gitdb
 from sods_packages.imported.nix_githash import nix_githash
@@ -8891,6 +8916,7 @@ from sods_packages.imported.nix_go_bindata_assetfs import nix_go_bindata_assetfs
 from sods_packages.imported.nix_go_containerregistry import nix_go_containerregistry
 from sods_packages.imported.nix_go_licenses import nix_go_licenses
 from sods_packages.imported.nix_go_md2man import nix_go_md2man
+from sods_packages.imported.nix_go_mockery_2 import nix_go_mockery_2
 from sods_packages.imported.nix_go_swag import nix_go_swag
 from sods_packages.imported.nix_go_toolchain_alda import nix_go_toolchain_alda
 from sods_packages.imported.nix_go_toolchain_arduino import nix_go_toolchain_arduino
@@ -21036,7 +21062,32 @@ PACKAGES: Map[str, Package] = Map([
   ('git-sizer', nix_git_sizer),
   ('git-smash', nix_git_smash),
   ('git-spice', nix_git_spice),
+  ('git-stack', nix_git_stack),
+  ('git-standup', nix_git_standup),
+  ('git-statuses', nix_git_statuses),
+  ('git-subrepo', nix_git_subrepo),
+  ('git-subtrac', nix_git_subtrac),
+  ('git-surgeon', nix_git_surgeon),
+  ('git-sync', nix_git_sync),
+  ('git-team', nix_git_team),
+  ('git-test', nix_git_test),
+  ('git-together', nix_git_together),
+  ('git-toolbelt', nix_git_toolbelt),
+  ('git-tools', nix_git_tools),
+  ('git-town', nix_git_town),
+  ('git-trim', nix_git_trim),
+  ('git-unroll', nix_git_unroll),
+  ('git-up', nix_git_up),
+  ('git-upstream', nix_git_upstream),
+  ('git-vanity-hash', nix_git_vanity_hash),
+  ('git-vendor', nix_git_vendor),
+  ('git-wait', nix_git_wait),
+  ('git-warp-time', nix_git_warp_time),
+  ('git-when-merged', nix_git_when_merged),
+  ('git-who', nix_git_who),
   ('git-with-svn', nix_git_with_svn),
+  ('git-workspace', nix_git_workspace),
+  ('git-worktree-switcher', nix_git_worktree_switcher),
   ('git_fame', nix_git_fame),
   ('gitdb', nix_gitdb),
   ('githash', nix_githash),
@@ -21101,6 +21152,7 @@ PACKAGES: Map[str, Package] = Map([
   ('go-containerregistry', nix_go_containerregistry),
   ('go-licenses', nix_go_licenses),
   ('go-md2man', nix_go_md2man),
+  ('go-mockery_2', nix_go_mockery_2),
   ('go-swag', nix_go_swag),
   ('go-toolchain-alda', nix_go_toolchain_alda),
   ('go-toolchain-arduino', nix_go_toolchain_arduino),
