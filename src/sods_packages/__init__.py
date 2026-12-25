@@ -7602,7 +7602,27 @@ from sods_packages.imported.nix_fondu import nix_fondu
 from sods_packages.imported.nix_font_adobe_100dpi import nix_font_adobe_100dpi
 from sods_packages.imported.nix_font_adobe_75dpi import nix_font_adobe_75dpi
 from sods_packages.imported.nix_font_adobe_utopia_100dpi import nix_font_adobe_utopia_100dpi
+from sods_packages.imported.nix_font_adobe_utopia_75dpi import nix_font_adobe_utopia_75dpi
+from sods_packages.imported.nix_font_adobe_utopia_type1 import nix_font_adobe_utopia_type1
+from sods_packages.imported.nix_font_alias import nix_font_alias
+from sods_packages.imported.nix_font_arabic_misc import nix_font_arabic_misc
+from sods_packages.imported.nix_font_awesome import nix_font_awesome
+from sods_packages.imported.nix_font_bh_100dpi import nix_font_bh_100dpi
+from sods_packages.imported.nix_font_bh_75dpi import nix_font_bh_75dpi
+from sods_packages.imported.nix_font_bh_lucidatypewriter_100dpi import nix_font_bh_lucidatypewriter_100dpi
+from sods_packages.imported.nix_font_bh_lucidatypewriter_75dpi import nix_font_bh_lucidatypewriter_75dpi
+from sods_packages.imported.nix_font_bh_ttf import nix_font_bh_ttf
+from sods_packages.imported.nix_font_bh_type1 import nix_font_bh_type1
+from sods_packages.imported.nix_font_bitstream_100dpi import nix_font_bitstream_100dpi
+from sods_packages.imported.nix_font_bitstream_75dpi import nix_font_bitstream_75dpi
+from sods_packages.imported.nix_font_bitstream_type1 import nix_font_bitstream_type1
+from sods_packages.imported.nix_font_config_info import nix_font_config_info
+from sods_packages.imported.nix_font_cronyx_cyrillic import nix_font_cronyx_cyrillic
+from sods_packages.imported.nix_font_cursor_misc import nix_font_cursor_misc
+from sods_packages.imported.nix_font_daewoo_misc import nix_font_daewoo_misc
+from sods_packages.imported.nix_font_dec_misc import nix_font_dec_misc
 from sods_packages.imported.nix_font_encodings import nix_font_encodings
+from sods_packages.imported.nix_font_ibm_type1 import nix_font_ibm_type1
 from sods_packages.imported.nix_font_util import nix_font_util
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_fontfeatures import nix_fontfeatures
@@ -10796,6 +10816,7 @@ from sods_packages.imported.nix_xrandr import nix_xrandr
 from sods_packages.imported.nix_xrdb import nix_xrdb
 from sods_packages.imported.nix_xsel import nix_xsel
 from sods_packages.imported.nix_xset import nix_xset
+from sods_packages.imported.nix_xsettingsd import nix_xsettingsd
 from sods_packages.imported.nix_xsimd import nix_xsimd
 from sods_packages.imported.nix_xstatic import nix_xstatic
 from sods_packages.imported.nix_xstatic_asciinema_player import nix_xstatic_asciinema_player
@@ -18489,7 +18510,27 @@ PACKAGES: Map[str, Package] = Map([
   ('font-adobe-100dpi', nix_font_adobe_100dpi),
   ('font-adobe-75dpi', nix_font_adobe_75dpi),
   ('font-adobe-utopia-100dpi', nix_font_adobe_utopia_100dpi),
+  ('font-adobe-utopia-75dpi', nix_font_adobe_utopia_75dpi),
+  ('font-adobe-utopia-type1', nix_font_adobe_utopia_type1),
+  ('font-alias', nix_font_alias),
+  ('font-arabic-misc', nix_font_arabic_misc),
+  ('font-awesome', nix_font_awesome),
+  ('font-bh-100dpi', nix_font_bh_100dpi),
+  ('font-bh-75dpi', nix_font_bh_75dpi),
+  ('font-bh-lucidatypewriter-100dpi', nix_font_bh_lucidatypewriter_100dpi),
+  ('font-bh-lucidatypewriter-75dpi', nix_font_bh_lucidatypewriter_75dpi),
+  ('font-bh-ttf', nix_font_bh_ttf),
+  ('font-bh-type1', nix_font_bh_type1),
+  ('font-bitstream-100dpi', nix_font_bitstream_100dpi),
+  ('font-bitstream-75dpi', nix_font_bitstream_75dpi),
+  ('font-bitstream-type1', nix_font_bitstream_type1),
+  ('font-config-info', nix_font_config_info),
+  ('font-cronyx-cyrillic', nix_font_cronyx_cyrillic),
+  ('font-cursor-misc', nix_font_cursor_misc),
+  ('font-daewoo-misc', nix_font_daewoo_misc),
+  ('font-dec-misc', nix_font_dec_misc),
   ('font-encodings', nix_font_encodings),
+  ('font-ibm-type1', nix_font_ibm_type1),
   ('font-util', nix_font_util),
   ('fontconfig', nix_fontconfig),
   ('fontfeatures', nix_fontfeatures),
@@ -21683,6 +21724,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xrdb', nix_xrdb),
   ('xsel', nix_xsel),
   ('xset', nix_xset),
+  ('xsettingsd', nix_xsettingsd),
   ('xsimd', nix_xsimd),
   ('xstatic', nix_xstatic),
   ('xstatic-asciinema-player', nix_xstatic_asciinema_player),

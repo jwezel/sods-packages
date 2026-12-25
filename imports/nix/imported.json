@@ -46484,11 +46484,137 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_adobe_utopia_100dpi"
   },
+  "font-adobe-utopia-75dpi": {
+    "attr": "font-adobe-utopia-75dpi",
+    "module": "nix_font_adobe_utopia_75dpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_adobe_utopia_75dpi"
+  },
+  "font-adobe-utopia-type1": {
+    "attr": "font-adobe-utopia-type1",
+    "module": "nix_font_adobe_utopia_type1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_adobe_utopia_type1"
+  },
+  "font-alias": {
+    "attr": "font-alias",
+    "module": "nix_font_alias",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_alias"
+  },
+  "font-arabic-misc": {
+    "attr": "font-arabic-misc",
+    "module": "nix_font_arabic_misc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_arabic_misc"
+  },
+  "font-awesome": {
+    "aliases": [
+      "font-awesome_4",
+      "font-awesome_5",
+      "font-awesome_6",
+      "font-awesome_7"
+    ],
+    "attr": "font-awesome",
+    "module": "nix_font_awesome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_awesome"
+  },
+  "font-bh-100dpi": {
+    "attr": "font-bh-100dpi",
+    "module": "nix_font_bh_100dpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_bh_100dpi"
+  },
+  "font-bh-75dpi": {
+    "attr": "font-bh-75dpi",
+    "module": "nix_font_bh_75dpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_bh_75dpi"
+  },
+  "font-bh-lucidatypewriter-100dpi": {
+    "attr": "font-bh-lucidatypewriter-100dpi",
+    "module": "nix_font_bh_lucidatypewriter_100dpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_bh_lucidatypewriter_100dpi"
+  },
+  "font-bh-lucidatypewriter-75dpi": {
+    "attr": "font-bh-lucidatypewriter-75dpi",
+    "module": "nix_font_bh_lucidatypewriter_75dpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_bh_lucidatypewriter_75dpi"
+  },
+  "font-bh-ttf": {
+    "attr": "font-bh-ttf",
+    "module": "nix_font_bh_ttf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_bh_ttf"
+  },
+  "font-bh-type1": {
+    "attr": "font-bh-type1",
+    "module": "nix_font_bh_type1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_bh_type1"
+  },
+  "font-bitstream-100dpi": {
+    "attr": "font-bitstream-100dpi",
+    "module": "nix_font_bitstream_100dpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_bitstream_100dpi"
+  },
+  "font-bitstream-75dpi": {
+    "attr": "font-bitstream-75dpi",
+    "module": "nix_font_bitstream_75dpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_bitstream_75dpi"
+  },
+  "font-bitstream-type1": {
+    "attr": "font-bitstream-type1",
+    "module": "nix_font_bitstream_type1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_bitstream_type1"
+  },
+  "font-config-info": {
+    "attr": "font-config-info",
+    "module": "nix_font_config_info",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_config_info"
+  },
+  "font-cronyx-cyrillic": {
+    "attr": "font-cronyx-cyrillic",
+    "module": "nix_font_cronyx_cyrillic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_cronyx_cyrillic"
+  },
+  "font-cursor-misc": {
+    "attr": "font-cursor-misc",
+    "module": "nix_font_cursor_misc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_cursor_misc"
+  },
+  "font-daewoo-misc": {
+    "attr": "font-daewoo-misc",
+    "module": "nix_font_daewoo_misc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_daewoo_misc"
+  },
+  "font-dec-misc": {
+    "attr": "font-dec-misc",
+    "module": "nix_font_dec_misc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_dec_misc"
+  },
   "font-encodings": {
-    "attr": "encodings",
+    "attr": "font-encodings",
     "module": "nix_font_encodings",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_font_encodings"
+  },
+  "font-ibm-type1": {
+    "attr": "font-ibm-type1",
+    "module": "nix_font_ibm_type1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_font_ibm_type1"
   },
   "font-util": {
     "attr": "dependency:/nix/store/zflb6w3khaqxddh7s7spr0k9y1fjlxnf-font-util-1.4.2.drv",
@@ -65662,6 +65788,12 @@
     "module": "nix_xset",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xset"
+  },
+  "xsettingsd": {
+    "attr": "dependency:/nix/store/3lasjm2ya94brhn43l83180h4xmyzmfh-xsettingsd-1.0.2.drv",
+    "module": "nix_xsettingsd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xsettingsd"
   },
   "xsimd": {
     "attr": "dependency:/nix/store/pzv475d4p0ib2gq42nxzdrii2rxmribd-xsimd-14.3.0.drv",
