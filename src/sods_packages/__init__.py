@@ -8900,6 +8900,31 @@ from sods_packages.imported.nix_gitit import nix_gitit
 from sods_packages.imported.nix_gitjacker import nix_gitjacker
 from sods_packages.imported.nix_gitkraken import nix_gitkraken
 from sods_packages.imported.nix_gitlab import nix_gitlab
+from sods_packages.imported.nix_gitlab_art import nix_gitlab_art
+from sods_packages.imported.nix_gitlab_ci_linter import nix_gitlab_ci_linter
+from sods_packages.imported.nix_gitlab_ci_local import nix_gitlab_ci_local
+from sods_packages.imported.nix_gitlab_ci_ls import nix_gitlab_ci_ls
+from sods_packages.imported.nix_gitlab_ci_validate import nix_gitlab_ci_validate
+from sods_packages.imported.nix_gitlab_ci_verify import nix_gitlab_ci_verify
+from sods_packages.imported.nix_gitlab_clippy import nix_gitlab_clippy
+from sods_packages.imported.nix_gitlab_container_registry import nix_gitlab_container_registry
+from sods_packages.imported.nix_gitlab_duo import nix_gitlab_duo
+from sods_packages.imported.nix_gitlab_ee import nix_gitlab_ee
+from sods_packages.imported.nix_gitlab_elasticsearch_indexer import nix_gitlab_elasticsearch_indexer
+from sods_packages.imported.nix_gitlab_kas import nix_gitlab_kas
+from sods_packages.imported.nix_gitlab_pages import nix_gitlab_pages
+from sods_packages.imported.nix_gitlab_release_cli import nix_gitlab_release_cli
+from sods_packages.imported.nix_gitlab_runner import nix_gitlab_runner
+from sods_packages.imported.nix_gitlab_shell import nix_gitlab_shell
+from sods_packages.imported.nix_gitlab_timelogs import nix_gitlab_timelogs
+from sods_packages.imported.nix_gitlab_triage import nix_gitlab_triage
+from sods_packages.imported.nix_gitlab_workhorse import nix_gitlab_workhorse
+from sods_packages.imported.nix_gitlabform import nix_gitlabform
+from sods_packages.imported.nix_gitleaks import nix_gitleaks
+from sods_packages.imported.nix_gitless import nix_gitless
+from sods_packages.imported.nix_gitlint import nix_gitlint
+from sods_packages.imported.nix_gitlogue import nix_gitlogue
+from sods_packages.imported.nix_gitls import nix_gitls
 from sods_packages.imported.nix_gitpython import nix_gitpython
 from sods_packages.imported.nix_gitrev import nix_gitrev
 from sods_packages.imported.nix_gitup import nix_gitup
@@ -21194,6 +21219,31 @@ PACKAGES: Map[str, Package] = Map([
   ('gitjacker', nix_gitjacker),
   ('gitkraken', nix_gitkraken),
   ('gitlab', nix_gitlab),
+  ('gitlab-art', nix_gitlab_art),
+  ('gitlab-ci-linter', nix_gitlab_ci_linter),
+  ('gitlab-ci-local', nix_gitlab_ci_local),
+  ('gitlab-ci-ls', nix_gitlab_ci_ls),
+  ('gitlab-ci-validate', nix_gitlab_ci_validate),
+  ('gitlab-ci-verify', nix_gitlab_ci_verify),
+  ('gitlab-clippy', nix_gitlab_clippy),
+  ('gitlab-container-registry', nix_gitlab_container_registry),
+  ('gitlab-duo', nix_gitlab_duo),
+  ('gitlab-ee', nix_gitlab_ee),
+  ('gitlab-elasticsearch-indexer', nix_gitlab_elasticsearch_indexer),
+  ('gitlab-kas', nix_gitlab_kas),
+  ('gitlab-pages', nix_gitlab_pages),
+  ('gitlab-release-cli', nix_gitlab_release_cli),
+  ('gitlab-runner', nix_gitlab_runner),
+  ('gitlab-shell', nix_gitlab_shell),
+  ('gitlab-timelogs', nix_gitlab_timelogs),
+  ('gitlab-triage', nix_gitlab_triage),
+  ('gitlab-workhorse', nix_gitlab_workhorse),
+  ('gitlabform', nix_gitlabform),
+  ('gitleaks', nix_gitleaks),
+  ('gitless', nix_gitless),
+  ('gitlint', nix_gitlint),
+  ('gitlogue', nix_gitlogue),
+  ('gitls', nix_gitls),
   ('gitpython', nix_gitpython),
   ('gitrev', nix_gitrev),
   ('gitup', nix_gitup),
