@@ -10046,8 +10046,30 @@ from sods_packages.imported.nix_griffe import nix_griffe
 from sods_packages.imported.nix_griffelib import nix_griffelib
 from sods_packages.imported.nix_grilo import nix_grilo
 from sods_packages.imported.nix_grilo_plugins import nix_grilo_plugins
+from sods_packages.imported.nix_grim import nix_grim
+from sods_packages.imported.nix_grimblast import nix_grimblast
+from sods_packages.imported.nix_grimmory import nix_grimmory
+from sods_packages.imported.nix_grimoire import nix_grimoire
+from sods_packages.imported.nix_grimoire_deadlock import nix_grimoire_deadlock
+from sods_packages.imported.nix_grin import nix_grin
+from sods_packages.imported.nix_grip_grab import nix_grip_grab
+from sods_packages.imported.nix_grip_search import nix_grip_search
+from sods_packages.imported.nix_grisbi import nix_grisbi
+from sods_packages.imported.nix_grist_core import nix_grist_core
+from sods_packages.imported.nix_grit import nix_grit
+from sods_packages.imported.nix_grive2 import nix_grive2
+from sods_packages.imported.nix_grizzly import nix_grizzly
+from sods_packages.imported.nix_grml_zsh_config import nix_grml_zsh_config
+from sods_packages.imported.nix_grmon import nix_grmon
+from sods_packages.imported.nix_grobi import nix_grobi
+from sods_packages.imported.nix_grocy import nix_grocy
+from sods_packages.imported.nix_groestlcoin import nix_groestlcoin
 from sods_packages.imported.nix_groestlcoin_hash import nix_groestlcoin_hash
+from sods_packages.imported.nix_groestlcoind import nix_groestlcoind
 from sods_packages.imported.nix_groff import nix_groff
+from sods_packages.imported.nix_grok_build import nix_grok_build
+from sods_packages.imported.nix_grok_cli import nix_grok_cli
+from sods_packages.imported.nix_gromacs import nix_gromacs
 from sods_packages.imported.nix_groups import nix_groups
 from sods_packages.imported.nix_grpc import nix_grpc
 from sods_packages.imported.nix_grpc_google_iam_v1 import nix_grpc_google_iam_v1
@@ -10468,6 +10490,7 @@ from sods_packages.imported.nix_kdnssd import nix_kdnssd
 from sods_packages.imported.nix_kdoctools import nix_kdoctools
 from sods_packages.imported.nix_ke import nix_ke
 from sods_packages.imported.nix_keepkey import nix_keepkey
+from sods_packages.imported.nix_kepubify import nix_kepubify
 from sods_packages.imported.nix_kexec_tools import nix_kexec_tools
 from sods_packages.imported.nix_keybinder3 import nix_keybinder3
 from sods_packages.imported.nix_keyring import nix_keyring
@@ -11734,6 +11757,7 @@ from sods_packages.imported.nix_openjdk_bin_alda import nix_openjdk_bin_alda
 from sods_packages.imported.nix_openjdk_headless import nix_openjdk_headless
 from sods_packages.imported.nix_openjdk_headless_11_0_33_1_1 import nix_openjdk_headless_11_0_33_1_1
 from sods_packages.imported.nix_openjdk_headless_17_0_21_1_2 import nix_openjdk_headless_17_0_21_1_2
+from sods_packages.imported.nix_openjdk_headless_25_0_5_1_2 import nix_openjdk_headless_25_0_5_1_2
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_openjph import nix_openjph
 from sods_packages.imported.nix_openldap import nix_openldap
@@ -13079,6 +13103,7 @@ from sods_packages.imported.nix_twisted import nix_twisted
 from sods_packages.imported.nix_twolame import nix_twolame
 from sods_packages.imported.nix_txaio import nix_txaio
 from sods_packages.imported.nix_txt2man import nix_txt2man
+from sods_packages.imported.nix_txt2tags import nix_txt2tags
 from sods_packages.imported.nix_txtorcon import nix_txtorcon
 from sods_packages.imported.nix_typed_process import nix_typed_process
 from sods_packages.imported.nix_typeguard import nix_typeguard
@@ -23568,8 +23593,30 @@ PACKAGES: Map[str, Package] = Map([
   ('griffelib', nix_griffelib),
   ('grilo', nix_grilo),
   ('grilo-plugins', nix_grilo_plugins),
+  ('grim', nix_grim),
+  ('grimblast', nix_grimblast),
+  ('grimmory', nix_grimmory),
+  ('grimoire', nix_grimoire),
+  ('grimoire-deadlock', nix_grimoire_deadlock),
+  ('grin', nix_grin),
+  ('grip-grab', nix_grip_grab),
+  ('grip-search', nix_grip_search),
+  ('grisbi', nix_grisbi),
+  ('grist-core', nix_grist_core),
+  ('grit', nix_grit),
+  ('grive2', nix_grive2),
+  ('grizzly', nix_grizzly),
+  ('grml-zsh-config', nix_grml_zsh_config),
+  ('grmon', nix_grmon),
+  ('grobi', nix_grobi),
+  ('grocy', nix_grocy),
+  ('groestlcoin', nix_groestlcoin),
   ('groestlcoin-hash', nix_groestlcoin_hash),
+  ('groestlcoind', nix_groestlcoind),
   ('groff', nix_groff),
+  ('grok-build', nix_grok_build),
+  ('grok-cli', nix_grok_cli),
+  ('gromacs', nix_gromacs),
   ('groups', nix_groups),
   ('grpc', nix_grpc),
   ('grpc-google-iam-v1', nix_grpc_google_iam_v1),
@@ -23990,6 +24037,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kdoctools', nix_kdoctools),
   ('ke', nix_ke),
   ('keepkey', nix_keepkey),
+  ('kepubify', nix_kepubify),
   ('kexec-tools', nix_kexec_tools),
   ('keybinder3', nix_keybinder3),
   ('keyring', nix_keyring),
@@ -25256,6 +25304,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openjdk-headless', nix_openjdk_headless),
   ('openjdk-headless-11.0.33.1+1', nix_openjdk_headless_11_0_33_1_1),
   ('openjdk-headless-17.0.21.1+2', nix_openjdk_headless_17_0_21_1_2),
+  ('openjdk-headless-25.0.5.1+2', nix_openjdk_headless_25_0_5_1_2),
   ('openjpeg', nix_openjpeg),
   ('openjph', nix_openjph),
   ('openldap', nix_openldap),
@@ -26601,6 +26650,7 @@ PACKAGES: Map[str, Package] = Map([
   ('twolame', nix_twolame),
   ('txaio', nix_txaio),
   ('txt2man', nix_txt2man),
+  ('txt2tags', nix_txt2tags),
   ('txtorcon', nix_txtorcon),
   ('typed-process', nix_typed_process),
   ('typeguard', nix_typeguard),
