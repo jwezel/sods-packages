@@ -5990,6 +5990,7 @@ from sods_packages.imported.nix_dns_collector import nix_dns_collector
 from sods_packages.imported.nix_dns_mirage import nix_dns_mirage
 from sods_packages.imported.nix_dns_over_https import nix_dns_over_https
 from sods_packages.imported.nix_dns_resolver import nix_dns_resolver
+from sods_packages.imported.nix_dns_root_data import nix_dns_root_data
 from sods_packages.imported.nix_dns_server import nix_dns_server
 from sods_packages.imported.nix_dns_stub import nix_dns_stub
 from sods_packages.imported.nix_dns_tsig import nix_dns_tsig
@@ -16798,6 +16799,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dns-mirage', nix_dns_mirage),
   ('dns-over-https', nix_dns_over_https),
   ('dns-resolver', nix_dns_resolver),
+  ('dns-root-data', nix_dns_root_data),
   ('dns-server', nix_dns_server),
   ('dns-stub', nix_dns_stub),
   ('dns-tsig', nix_dns_tsig),

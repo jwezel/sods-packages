@@ -36482,6 +36482,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dns_resolver"
   },
+  "dns-root-data": {
+    "attr": "dns-root-data",
+    "module": "nix_dns_root_data",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dns_root_data"
+  },
   "dns-server": {
     "attr": "dependency:/nix/store/phq26kn71p6qcx77mapi5x4rviy7rbr4-ocaml5.5.2-dns-server-10.2.7.drv",
     "module": "nix_dns_server",
