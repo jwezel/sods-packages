@@ -58102,6 +58102,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_raptor2"
   },
+  "raspberrypi-dtbs": {
+    "attr": "device-tree_rpi",
+    "module": "nix_raspberrypi_dtbs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raspberrypi_dtbs"
+  },
+  "raspberrypi-firmware": {
+    "attr": "raspberrypifw",
+    "module": "nix_raspberrypi_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raspberrypi_firmware"
+  },
   "rasqal": {
     "attr": "dependency:/nix/store/98c113d4jfah8djd2asr1g1ngszagfp4-rasqal-0.9.33.drv",
     "module": "nix_rasqal",

@@ -9550,6 +9550,8 @@ from sods_packages.imported.nix_rapidfuzz import nix_rapidfuzz
 from sods_packages.imported.nix_rapidfuzz_cpp import nix_rapidfuzz_cpp
 from sods_packages.imported.nix_rapidjson import nix_rapidjson
 from sods_packages.imported.nix_raptor2 import nix_raptor2
+from sods_packages.imported.nix_raspberrypi_dtbs import nix_raspberrypi_dtbs
+from sods_packages.imported.nix_raspberrypi_firmware import nix_raspberrypi_firmware
 from sods_packages.imported.nix_rasqal import nix_rasqal
 from sods_packages.imported.nix_rastertosag_gdi import nix_rastertosag_gdi
 from sods_packages.imported.nix_rav1e import nix_rav1e
@@ -20100,6 +20102,8 @@ PACKAGES: Map[str, Package] = Map([
   ('rapidfuzz-cpp', nix_rapidfuzz_cpp),
   ('rapidjson', nix_rapidjson),
   ('raptor2', nix_raptor2),
+  ('raspberrypi-dtbs', nix_raspberrypi_dtbs),
+  ('raspberrypi-firmware', nix_raspberrypi_firmware),
   ('rasqal', nix_rasqal),
   ('rastertosag-gdi', nix_rastertosag_gdi),
   ('rav1e', nix_rav1e),
