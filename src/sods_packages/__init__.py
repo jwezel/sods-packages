@@ -66,6 +66,7 @@ from sods_packages.imported.nix_AlphaVSS_Native_NetCore import nix_AlphaVSS_Nati
 from sods_packages.imported.nix_AngleSharp import nix_AngleSharp
 from sods_packages.imported.nix_AngleSharp_Css import nix_AngleSharp_Css
 from sods_packages.imported.nix_AntTweakBar import nix_AntTweakBar
+from sods_packages.imported.nix_Antlr4_Runtime_Standard import nix_Antlr4_Runtime_Standard
 from sods_packages.imported.nix_App_FatPacker import nix_App_FatPacker
 from sods_packages.imported.nix_Archive_Cpio import nix_Archive_Cpio
 from sods_packages.imported.nix_Archive_Zip import nix_Archive_Zip
@@ -808,6 +809,7 @@ from sods_packages.imported.nix_Microsoft_Windows_CsWin32 import nix_Microsoft_W
 from sods_packages.imported.nix_Microsoft_Windows_SDK_Win32Docs import nix_Microsoft_Windows_SDK_Win32Docs
 from sods_packages.imported.nix_Microsoft_Windows_SDK_Win32Metadata import nix_Microsoft_Windows_SDK_Win32Metadata
 from sods_packages.imported.nix_Microsoft_Windows_WDK_Win32Metadata import nix_Microsoft_Windows_WDK_Win32Metadata
+from sods_packages.imported.nix_Microsoft_Z3_x64 import nix_Microsoft_Z3_x64
 from sods_packages.imported.nix_MimeKit import nix_MimeKit
 from sods_packages.imported.nix_MimeKit_4_16_0 import nix_MimeKit_4_16_0
 from sods_packages.imported.nix_MimeKit_Core import nix_MimeKit_Core
@@ -7694,7 +7696,27 @@ from sods_packages.imported.nix_foremost import nix_foremost
 from sods_packages.imported.nix_forge_mtg import nix_forge_mtg
 from sods_packages.imported.nix_forge_sparks import nix_forge_sparks
 from sods_packages.imported.nix_forgejo import nix_forgejo
+from sods_packages.imported.nix_forgejo_cli import nix_forgejo_cli
+from sods_packages.imported.nix_forgejo_lts import nix_forgejo_lts
+from sods_packages.imported.nix_forgejo_mcp import nix_forgejo_mcp
+from sods_packages.imported.nix_forgejo_runner import nix_forgejo_runner
+from sods_packages.imported.nix_fork_cleaner import nix_fork_cleaner
+from sods_packages.imported.nix_forkstat import nix_forkstat
+from sods_packages.imported.nix_forktty import nix_forktty
+from sods_packages.imported.nix_form import nix_form
+from sods_packages.imported.nix_formatjson5 import nix_formatjson5
+from sods_packages.imported.nix_formatter import nix_formatter
 from sods_packages.imported.nix_formatting import nix_formatting
+from sods_packages.imported.nix_formiko import nix_formiko
+from sods_packages.imported.nix_formula_dotnet import nix_formula_dotnet
+from sods_packages.imported.nix_forscape import nix_forscape
+from sods_packages.imported.nix_fortanix_sgx_tools import nix_fortanix_sgx_tools
+from sods_packages.imported.nix_fortify_headers import nix_fortify_headers
+from sods_packages.imported.nix_fortitude import nix_fortitude
+from sods_packages.imported.nix_fortls import nix_fortls
+from sods_packages.imported.nix_fortran_fpm import nix_fortran_fpm
+from sods_packages.imported.nix_fortran_language_server import nix_fortran_language_server
+from sods_packages.imported.nix_fortune_kind import nix_fortune_kind
 from sods_packages.imported.nix_fortune_mod import nix_fortune_mod
 from sods_packages.imported.nix_foundation import nix_foundation
 from sods_packages.imported.nix_fox import nix_fox
@@ -7764,6 +7786,7 @@ from sods_packages.imported.nix_geoip import nix_geoip
 from sods_packages.imported.nix_geoip2 import nix_geoip2
 from sods_packages.imported.nix_geomet import nix_geomet
 from sods_packages.imported.nix_geos import nix_geos
+from sods_packages.imported.nix_gerbil import nix_gerbil
 from sods_packages.imported.nix_getopt import nix_getopt
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_gettext_1_07 import nix_gettext_1_07
@@ -9470,6 +9493,7 @@ from sods_packages.imported.nix_pandoc_server import nix_pandoc_server
 from sods_packages.imported.nix_pandoc_types import nix_pandoc_types
 from sods_packages.imported.nix_pandocfilters import nix_pandocfilters
 from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_pangolin import nix_pangolin
 from sods_packages.imported.nix_pangomm import nix_pangomm
 from sods_packages.imported.nix_pangomm_2_58_0 import nix_pangomm_2_58_0
 from sods_packages.imported.nix_papirus_folders import nix_papirus_folders
@@ -9965,6 +9989,7 @@ from sods_packages.imported.nix_re import nix_re
 from sods_packages.imported.nix_re_assert import nix_re_assert
 from sods_packages.imported.nix_re2 import nix_re2
 from sods_packages.imported.nix_re2c import nix_re2c
+from sods_packages.imported.nix_readerwriterqueue import nix_readerwriterqueue
 from sods_packages.imported.nix_readme_renderer import nix_readme_renderer
 from sods_packages.imported.nix_rebar3 import nix_rebar3
 from sods_packages.imported.nix_rebase import nix_rebase
@@ -11034,6 +11059,7 @@ PACKAGES: Map[str, Package] = Map([
   ('AngleSharp', nix_AngleSharp),
   ('AngleSharp.Css', nix_AngleSharp_Css),
   ('AntTweakBar', nix_AntTweakBar),
+  ('Antlr4.Runtime.Standard', nix_Antlr4_Runtime_Standard),
   ('App-FatPacker', nix_App_FatPacker),
   ('Archive-Cpio', nix_Archive_Cpio),
   ('Archive-Zip', nix_Archive_Zip),
@@ -11776,6 +11802,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Windows.SDK.Win32Docs', nix_Microsoft_Windows_SDK_Win32Docs),
   ('Microsoft.Windows.SDK.Win32Metadata', nix_Microsoft_Windows_SDK_Win32Metadata),
   ('Microsoft.Windows.WDK.Win32Metadata', nix_Microsoft_Windows_WDK_Win32Metadata),
+  ('Microsoft.Z3.x64', nix_Microsoft_Z3_x64),
   ('MimeKit', nix_MimeKit),
   ('MimeKit-4.16.0', nix_MimeKit_4_16_0),
   ('MimeKit.Core', nix_MimeKit_Core),
@@ -18662,7 +18689,27 @@ PACKAGES: Map[str, Package] = Map([
   ('forge-mtg', nix_forge_mtg),
   ('forge-sparks', nix_forge_sparks),
   ('forgejo', nix_forgejo),
+  ('forgejo-cli', nix_forgejo_cli),
+  ('forgejo-lts', nix_forgejo_lts),
+  ('forgejo-mcp', nix_forgejo_mcp),
+  ('forgejo-runner', nix_forgejo_runner),
+  ('fork-cleaner', nix_fork_cleaner),
+  ('forkstat', nix_forkstat),
+  ('forktty', nix_forktty),
+  ('form', nix_form),
+  ('formatjson5', nix_formatjson5),
+  ('formatter', nix_formatter),
   ('formatting', nix_formatting),
+  ('formiko', nix_formiko),
+  ('formula-dotnet', nix_formula_dotnet),
+  ('forscape', nix_forscape),
+  ('fortanix-sgx-tools', nix_fortanix_sgx_tools),
+  ('fortify-headers', nix_fortify_headers),
+  ('fortitude', nix_fortitude),
+  ('fortls', nix_fortls),
+  ('fortran-fpm', nix_fortran_fpm),
+  ('fortran-language-server', nix_fortran_language_server),
+  ('fortune-kind', nix_fortune_kind),
   ('fortune-mod', nix_fortune_mod),
   ('foundation', nix_foundation),
   ('fox', nix_fox),
@@ -18732,6 +18779,7 @@ PACKAGES: Map[str, Package] = Map([
   ('geoip2', nix_geoip2),
   ('geomet', nix_geomet),
   ('geos', nix_geos),
+  ('gerbil', nix_gerbil),
   ('getopt', nix_getopt),
   ('gettext', nix_gettext),
   ('gettext-1.07', nix_gettext_1_07),
@@ -20438,6 +20486,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pandoc-types', nix_pandoc_types),
   ('pandocfilters', nix_pandocfilters),
   ('pango', nix_pango),
+  ('pangolin', nix_pangolin),
   ('pangomm', nix_pangomm),
   ('pangomm-2.58.0', nix_pangomm_2_58_0),
   ('papirus-folders', nix_papirus_folders),
@@ -20933,6 +20982,7 @@ PACKAGES: Map[str, Package] = Map([
   ('re-assert', nix_re_assert),
   ('re2', nix_re2),
   ('re2c', nix_re2c),
+  ('readerwriterqueue', nix_readerwriterqueue),
   ('readme-renderer', nix_readme_renderer),
   ('rebar3', nix_rebar3),
   ('rebase', nix_rebase),

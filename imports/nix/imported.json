@@ -371,6 +371,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_AntTweakBar"
   },
+  "Antlr4.Runtime.Standard": {
+    "attr": "dependency:/nix/store/3jl2dxvchylqdqlgn5blql2z3z7ym349-Antlr4.Runtime.Standard-4.7.2.drv",
+    "module": "nix_Antlr4_Runtime_Standard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Antlr4_Runtime_Standard"
+  },
   "App-FatPacker": {
     "attr": "dependency:/nix/store/4xzk3smkgr7pphr1r4sr4021kwqyxvrq-perl5.42.3-App-FatPacker-0.010008.drv",
     "module": "nix_App_FatPacker",
@@ -4831,6 +4837,12 @@
     "module": "nix_Microsoft_Windows_WDK_Win32Metadata",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_Windows_WDK_Win32Metadata"
+  },
+  "Microsoft.Z3.x64": {
+    "attr": "dependency:/nix/store/d2kba72gn1bf8ljv8j8lqgrb1ij41gv3-Microsoft.Z3.x64-4.8.7.drv",
+    "module": "nix_Microsoft_Z3_x64",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_Z3_x64"
   },
   "MimeKit": {
     "attr": "dependency:/nix/store/2cwdjcf0yr4b3b07scjrsh01633wiqs3-MimeKit-4.17.0.drv",
@@ -47154,13 +47166,136 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_forgejo"
   },
+  "forgejo-cli": {
+    "attr": "forgejo-cli",
+    "module": "nix_forgejo_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_forgejo_cli"
+  },
+  "forgejo-lts": {
+    "attr": "forgejo-lts",
+    "module": "nix_forgejo_lts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_forgejo_lts"
+  },
+  "forgejo-mcp": {
+    "attr": "forgejo-mcp",
+    "module": "nix_forgejo_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_forgejo_mcp"
+  },
+  "forgejo-runner": {
+    "attr": "forgejo-runner",
+    "module": "nix_forgejo_runner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_forgejo_runner"
+  },
+  "fork-cleaner": {
+    "attr": "fork-cleaner",
+    "module": "nix_fork_cleaner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fork_cleaner"
+  },
+  "forkstat": {
+    "attr": "forkstat",
+    "module": "nix_forkstat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_forkstat"
+  },
+  "forktty": {
+    "attr": "forktty",
+    "module": "nix_forktty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_forktty"
+  },
+  "form": {
+    "attr": "form",
+    "module": "nix_form",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_form"
+  },
+  "formatjson5": {
+    "attr": "formatjson5",
+    "module": "nix_formatjson5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_formatjson5"
+  },
+  "formatter": {
+    "attr": "formatter",
+    "module": "nix_formatter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_formatter"
+  },
   "formatting": {
     "attr": "dependency:/nix/store/s82p9519gkf01a7fz4iqr80yg5ac9a30-formatting-7.2.0.drv",
     "module": "nix_formatting",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_formatting"
   },
+  "formiko": {
+    "attr": "formiko",
+    "module": "nix_formiko",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_formiko"
+  },
+  "formula-dotnet": {
+    "attr": "formula",
+    "module": "nix_formula_dotnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_formula_dotnet"
+  },
+  "forscape": {
+    "attr": "forscape",
+    "module": "nix_forscape",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_forscape"
+  },
+  "fortanix-sgx-tools": {
+    "attr": "fortanix-sgx-tools",
+    "module": "nix_fortanix_sgx_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fortanix_sgx_tools"
+  },
+  "fortify-headers": {
+    "attr": "fortify-headers",
+    "module": "nix_fortify_headers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fortify_headers"
+  },
+  "fortitude": {
+    "attr": "fortitude",
+    "module": "nix_fortitude",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fortitude"
+  },
+  "fortls": {
+    "attr": "fortls",
+    "module": "nix_fortls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fortls"
+  },
+  "fortran-fpm": {
+    "attr": "fortran-fpm",
+    "module": "nix_fortran_fpm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fortran_fpm"
+  },
+  "fortran-language-server": {
+    "attr": "fortran-language-server",
+    "module": "nix_fortran_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fortran_language_server"
+  },
+  "fortune-kind": {
+    "attr": "fortune-kind",
+    "module": "nix_fortune_kind",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fortune_kind"
+  },
   "fortune-mod": {
+    "aliases": [
+      "fortune"
+    ],
     "attr": "dependency:/nix/store/2rj6p3mapc871m1bs29v8padbm7bli7x-fortune-mod-3.26.0.drv",
     "module": "nix_fortune_mod",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -47573,6 +47708,12 @@
     "module": "nix_geos",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_geos"
+  },
+  "gerbil": {
+    "attr": "fosrl-gerbil",
+    "module": "nix_gerbil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gerbil"
   },
   "getopt": {
     "attr": "dependency:/nix/store/57hznjhn71glbg7h6qn9i78cjqpfla7f-getopt-1.1.6.drv",
@@ -56248,6 +56389,9 @@
     "variable": "nix_networkx"
   },
   "newt": {
+    "aliases": [
+      "fosrl-newt"
+    ],
     "attr": "dependency:/nix/store/hw27pjs5jdr0kbkd72sv0r6ha114y9xq-newt-0.52.24.drv",
     "module": "nix_newt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -57061,6 +57205,9 @@
     "variable": "nix_olefile"
   },
   "olm": {
+    "aliases": [
+      "fosrl-olm"
+    ],
     "attr": "dependency:/nix/store/d40wg2524zhzf45zs456yiyxmls1yl2k-olm-3.2.16.drv",
     "module": "nix_olm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -57815,6 +57962,12 @@
     "module": "nix_pango",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pango"
+  },
+  "pangolin": {
+    "attr": "fosrl-pangolin",
+    "module": "nix_pangolin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pangolin"
   },
   "pangomm": {
     "attr": "dependency:/nix/store/pb25wcjhmd4f9f2jpl7p436iy28x3isr-pangomm-2.46.5.drv",
@@ -60785,6 +60938,12 @@
     "module": "nix_re2c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_re2c"
+  },
+  "readerwriterqueue": {
+    "attr": "dependency:/nix/store/qk1cahwlykx15rwlnrnk1450rldrkh1l-readerwriterqueue-1.0.6-2024-07-09.drv",
+    "module": "nix_readerwriterqueue",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_readerwriterqueue"
   },
   "readme-renderer": {
     "attr": "dependency:/nix/store/syzgic78jivcinmwb8zbdrrl8gdx8dr7-python3.14-readme-renderer-46.0.drv",
