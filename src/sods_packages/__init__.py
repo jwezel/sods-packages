@@ -7536,8 +7536,23 @@ from sods_packages.imported.nix_fluida_lv2 import nix_fluida_lv2
 from sods_packages.imported.nix_fluidd import nix_fluidd
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
 from sods_packages.imported.nix_flutter_wrapped import nix_flutter_wrapped
+from sods_packages.imported.nix_flutter_rust_bridge_codegen import nix_flutter_rust_bridge_codegen
+from sods_packages.imported.nix_fluux_messenger import nix_fluux_messenger
+from sods_packages.imported.nix_fluvio_cli import nix_fluvio_cli
 from sods_packages.imported.nix_flux import nix_flux
+from sods_packages.imported.nix_flux_build import nix_flux_build
+from sods_packages.imported.nix_flux9s import nix_flux9s
 from sods_packages.imported.nix_fluxbox import nix_fluxbox
+from sods_packages.imported.nix_fluxboxlauncher import nix_fluxboxlauncher
+from sods_packages.imported.nix_fluxcd import nix_fluxcd
+from sods_packages.imported.nix_fluxcd_operator import nix_fluxcd_operator
+from sods_packages.imported.nix_fluxcd_operator_mcp import nix_fluxcd_operator_mcp
+from sods_packages.imported.nix_fluxer_bin import nix_fluxer_bin
+from sods_packages.imported.nix_fluxer_canary_bin import nix_fluxer_canary_bin
+from sods_packages.imported.nix_flvstreamer import nix_flvstreamer
+from sods_packages.imported.nix_flwrap import nix_flwrap
+from sods_packages.imported.nix_fly import nix_fly
+from sods_packages.imported.nix_flycast import nix_flycast
 from sods_packages.imported.nix_fmlist import nix_fmlist
 from sods_packages.imported.nix_fmt import nix_fmt
 from sods_packages.imported.nix_fmt_11_2_0 import nix_fmt_11_2_0
@@ -18360,8 +18375,23 @@ PACKAGES: Map[str, Package] = Map([
   ('fluidd', nix_fluidd),
   ('fluidsynth', nix_fluidsynth),
   ('flutter-wrapped', nix_flutter_wrapped),
+  ('flutter_rust_bridge_codegen', nix_flutter_rust_bridge_codegen),
+  ('fluux-messenger', nix_fluux_messenger),
+  ('fluvio-cli', nix_fluvio_cli),
   ('flux', nix_flux),
+  ('flux-build', nix_flux_build),
+  ('flux9s', nix_flux9s),
   ('fluxbox', nix_fluxbox),
+  ('fluxboxlauncher', nix_fluxboxlauncher),
+  ('fluxcd', nix_fluxcd),
+  ('fluxcd-operator', nix_fluxcd_operator),
+  ('fluxcd-operator-mcp', nix_fluxcd_operator_mcp),
+  ('fluxer-bin', nix_fluxer_bin),
+  ('fluxer-canary-bin', nix_fluxer_canary_bin),
+  ('flvstreamer', nix_flvstreamer),
+  ('flwrap', nix_flwrap),
+  ('fly', nix_fly),
+  ('flycast', nix_flycast),
   ('fmlist', nix_fmlist),
   ('fmt', nix_fmt),
   ('fmt-11.2.0', nix_fmt_11_2_0),

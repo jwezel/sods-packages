@@ -46064,22 +46064,122 @@
     "variable": "nix_fluidsynth"
   },
   "flutter-wrapped": {
+    "aliases": [
+      "flutter329",
+      "flutter332",
+      "flutter335",
+      "flutter338",
+      "flutter341",
+      "flutter344",
+      "flutter347",
+      "flutter350"
+    ],
     "attr": "flutter",
     "module": "nix_flutter_wrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flutter_wrapped"
   },
+  "flutter_rust_bridge_codegen": {
+    "attr": "flutter_rust_bridge_codegen",
+    "module": "nix_flutter_rust_bridge_codegen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flutter_rust_bridge_codegen"
+  },
+  "fluux-messenger": {
+    "attr": "fluux-messenger",
+    "module": "nix_fluux_messenger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluux_messenger"
+  },
+  "fluvio-cli": {
+    "attr": "fluvio",
+    "module": "nix_fluvio_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluvio_cli"
+  },
   "flux": {
-    "attr": "dependency:/nix/store/303c21kxx823lzxdgpl2r39dgms2mky5-flux-2013-09-20.drv",
+    "attr": "flux",
     "module": "nix_flux",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flux"
   },
+  "flux-build": {
+    "attr": "flux-build",
+    "module": "nix_flux_build",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flux_build"
+  },
+  "flux9s": {
+    "attr": "flux9s",
+    "module": "nix_flux9s",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flux9s"
+  },
   "fluxbox": {
-    "attr": "dependency:/nix/store/rwkkgmsk0dw8341l93cchwpdsm6b0gmc-fluxbox-1.3.7.drv",
+    "attr": "fluxbox",
     "module": "nix_fluxbox",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fluxbox"
+  },
+  "fluxboxlauncher": {
+    "attr": "fluxboxlauncher",
+    "module": "nix_fluxboxlauncher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluxboxlauncher"
+  },
+  "fluxcd": {
+    "attr": "fluxcd",
+    "module": "nix_fluxcd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluxcd"
+  },
+  "fluxcd-operator": {
+    "attr": "fluxcd-operator",
+    "module": "nix_fluxcd_operator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluxcd_operator"
+  },
+  "fluxcd-operator-mcp": {
+    "attr": "fluxcd-operator-mcp",
+    "module": "nix_fluxcd_operator_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluxcd_operator_mcp"
+  },
+  "fluxer-bin": {
+    "attr": "fluxer-bin",
+    "module": "nix_fluxer_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluxer_bin"
+  },
+  "fluxer-canary-bin": {
+    "attr": "fluxer-canary-bin",
+    "module": "nix_fluxer_canary_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fluxer_canary_bin"
+  },
+  "flvstreamer": {
+    "attr": "flvstreamer",
+    "module": "nix_flvstreamer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flvstreamer"
+  },
+  "flwrap": {
+    "attr": "flwrap",
+    "module": "nix_flwrap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flwrap"
+  },
+  "fly": {
+    "attr": "fly",
+    "module": "nix_fly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fly"
+  },
+  "flycast": {
+    "attr": "flycast",
+    "module": "nix_flycast",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flycast"
   },
   "fmlist": {
     "attr": "dependency:/nix/store/l9anac891f4i16g63a4d48n9gfv0m148-fmlist-0.9.5.drv",
