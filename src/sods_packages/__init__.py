@@ -399,6 +399,7 @@ from sods_packages.imported.nix_FluentAssertions_6_12_2 import nix_FluentAsserti
 from sods_packages.imported.nix_FluentFTP import nix_FluentFTP
 from sods_packages.imported.nix_Fmod5Sharp import nix_Fmod5Sharp
 from sods_packages.imported.nix_FosterFramework import nix_FosterFramework
+from sods_packages.imported.nix_FreshRSS import nix_FreshRSS
 from sods_packages.imported.nix_FsToolkit_ErrorHandling import nix_FsToolkit_ErrorHandling
 from sods_packages.imported.nix_Future import nix_Future
 from sods_packages.imported.nix_Future_AsyncAwait import nix_Future_AsyncAwait
@@ -7925,12 +7926,33 @@ from sods_packages.imported.nix_freeplane import nix_freeplane
 from sods_packages.imported.nix_freepv import nix_freepv
 from sods_packages.imported.nix_freeradius import nix_freeradius
 from sods_packages.imported.nix_freerdp import nix_freerdp
+from sods_packages.imported.nix_freerouting import nix_freerouting
+from sods_packages.imported.nix_freesasa import nix_freesasa
+from sods_packages.imported.nix_freescout import nix_freescout
+from sods_packages.imported.nix_freesweep import nix_freesweep
+from sods_packages.imported.nix_freeswitch import nix_freeswitch
+from sods_packages.imported.nix_freetalk import nix_freetalk
+from sods_packages.imported.nix_freetds import nix_freetds
+from sods_packages.imported.nix_freetts import nix_freetts
+from sods_packages.imported.nix_freetube import nix_freetube
 from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_freetype_demos import nix_freetype_demos
 from sods_packages.imported.nix_freetype_py import nix_freetype_py
+from sods_packages.imported.nix_freewheeling import nix_freewheeling
 from sods_packages.imported.nix_freexl import nix_freexl
+from sods_packages.imported.nix_freeze import nix_freeze
 from sods_packages.imported.nix_freeze_core import nix_freeze_core
 from sods_packages.imported.nix_freezegun import nix_freezegun
+from sods_packages.imported.nix_frei import nix_frei
 from sods_packages.imported.nix_frei0r_plugins import nix_frei0r_plugins
+from sods_packages.imported.nix_freifunk_meshviewer import nix_freifunk_meshviewer
+from sods_packages.imported.nix_french_numbers import nix_french_numbers
+from sods_packages.imported.nix_freqle import nix_freqle
+from sods_packages.imported.nix_freqtweak import nix_freqtweak
+from sods_packages.imported.nix_frequest import nix_frequest
+from sods_packages.imported.nix_frescobaldi import nix_frescobaldi
+from sods_packages.imported.nix_fresh import nix_fresh
+from sods_packages.imported.nix_freshfetch import nix_freshfetch
 from sods_packages.imported.nix_fribidi import nix_fribidi
 from sods_packages.imported.nix_frontmatter import nix_frontmatter
 from sods_packages.imported.nix_frozen_containers import nix_frozen_containers
@@ -8127,6 +8149,7 @@ from sods_packages.imported.nix_gsasl import nix_gsasl
 from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
 from sods_packages.imported.nix_gsl import nix_gsl
 from sods_packages.imported.nix_gsm import nix_gsm
+from sods_packages.imported.nix_gsmlib import nix_gsmlib
 from sods_packages.imported.nix_gsoap import nix_gsoap
 from sods_packages.imported.nix_gsound import nix_gsound
 from sods_packages.imported.nix_gspell import nix_gspell
@@ -8664,6 +8687,7 @@ from sods_packages.imported.nix_libcpr import nix_libcpr
 from sods_packages.imported.nix_libcpuid import nix_libcpuid
 from sods_packages.imported.nix_libcss import nix_libcss
 from sods_packages.imported.nix_libcst import nix_libcst
+from sods_packages.imported.nix_libctb import nix_libctb
 from sods_packages.imported.nix_libcue import nix_libcue
 from sods_packages.imported.nix_libcupsfilters import nix_libcupsfilters
 from sods_packages.imported.nix_libcwtch import nix_libcwtch
@@ -8797,6 +8821,7 @@ from sods_packages.imported.nix_libjxl import nix_libjxl
 from sods_packages.imported.nix_libkate import nix_libkate
 from sods_packages.imported.nix_libkrun import nix_libkrun
 from sods_packages.imported.nix_libkrunfw import nix_libkrunfw
+from sods_packages.imported.nix_libks import nix_libks
 from sods_packages.imported.nix_libksba import nix_libksba
 from sods_packages.imported.nix_liblapack import nix_liblapack
 from sods_packages.imported.nix_liblas import nix_liblas
@@ -9623,6 +9648,7 @@ from sods_packages.imported.nix_openimageio import nix_openimageio
 from sods_packages.imported.nix_openjdk import nix_openjdk
 from sods_packages.imported.nix_openjdk_11_0_33_1_1 import nix_openjdk_11_0_33_1_1
 from sods_packages.imported.nix_openjdk_17_0_21_1_2 import nix_openjdk_17_0_21_1_2
+from sods_packages.imported.nix_openjdk_25_0_5_1_2 import nix_openjdk_25_0_5_1_2
 from sods_packages.imported.nix_openjdk_8u514_b01 import nix_openjdk_8u514_b01
 from sods_packages.imported.nix_openjdk_bin_alda import nix_openjdk_bin_alda
 from sods_packages.imported.nix_openjdk_headless import nix_openjdk_headless
@@ -10448,6 +10474,7 @@ from sods_packages.imported.nix_shapelib import nix_shapelib
 from sods_packages.imported.nix_shapely import nix_shapely
 from sods_packages.imported.nix_shards import nix_shards
 from sods_packages.imported.nix_shared_mime_info import nix_shared_mime_info
+from sods_packages.imported.nix_sharutils import nix_sharutils
 from sods_packages.imported.nix_shell import nix_shell
 from sods_packages.imported.nix_shell_escape import nix_shell_escape
 from sods_packages.imported.nix_shellingham import nix_shellingham
@@ -10525,6 +10552,7 @@ from sods_packages.imported.nix_source_highlight import nix_source_highlight
 from sods_packages.imported.nix_sox import nix_sox
 from sods_packages.imported.nix_soxr import nix_soxr
 from sods_packages.imported.nix_spandsp import nix_spandsp
+from sods_packages.imported.nix_spandsp_3_0_0 import nix_spandsp_3_0_0
 from sods_packages.imported.nix_sparsehash import nix_sparsehash
 from sods_packages.imported.nix_spawn import nix_spawn
 from sods_packages.imported.nix_spdlog import nix_spdlog
@@ -11630,6 +11658,7 @@ PACKAGES: Map[str, Package] = Map([
   ('FluentFTP', nix_FluentFTP),
   ('Fmod5Sharp', nix_Fmod5Sharp),
   ('FosterFramework', nix_FosterFramework),
+  ('FreshRSS', nix_FreshRSS),
   ('FsToolkit.ErrorHandling', nix_FsToolkit_ErrorHandling),
   ('Future', nix_Future),
   ('Future-AsyncAwait', nix_Future_AsyncAwait),
@@ -19156,12 +19185,33 @@ PACKAGES: Map[str, Package] = Map([
   ('freepv', nix_freepv),
   ('freeradius', nix_freeradius),
   ('freerdp', nix_freerdp),
+  ('freerouting', nix_freerouting),
+  ('freesasa', nix_freesasa),
+  ('freescout', nix_freescout),
+  ('freesweep', nix_freesweep),
+  ('freeswitch', nix_freeswitch),
+  ('freetalk', nix_freetalk),
+  ('freetds', nix_freetds),
+  ('freetts', nix_freetts),
+  ('freetube', nix_freetube),
   ('freetype', nix_freetype),
+  ('freetype-demos', nix_freetype_demos),
   ('freetype-py', nix_freetype_py),
+  ('freewheeling', nix_freewheeling),
   ('freexl', nix_freexl),
+  ('freeze', nix_freeze),
   ('freeze-core', nix_freeze_core),
   ('freezegun', nix_freezegun),
+  ('frei', nix_frei),
   ('frei0r-plugins', nix_frei0r_plugins),
+  ('freifunk-meshviewer', nix_freifunk_meshviewer),
+  ('french-numbers', nix_french_numbers),
+  ('freqle', nix_freqle),
+  ('freqtweak', nix_freqtweak),
+  ('frequest', nix_frequest),
+  ('frescobaldi', nix_frescobaldi),
+  ('fresh', nix_fresh),
+  ('freshfetch', nix_freshfetch),
   ('fribidi', nix_fribidi),
   ('frontmatter', nix_frontmatter),
   ('frozen-containers', nix_frozen_containers),
@@ -19358,6 +19408,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gsettings-desktop-schemas', nix_gsettings_desktop_schemas),
   ('gsl', nix_gsl),
   ('gsm', nix_gsm),
+  ('gsmlib', nix_gsmlib),
   ('gsoap', nix_gsoap),
   ('gsound', nix_gsound),
   ('gspell', nix_gspell),
@@ -19895,6 +19946,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcpuid', nix_libcpuid),
   ('libcss', nix_libcss),
   ('libcst', nix_libcst),
+  ('libctb', nix_libctb),
   ('libcue', nix_libcue),
   ('libcupsfilters', nix_libcupsfilters),
   ('libcwtch', nix_libcwtch),
@@ -20028,6 +20080,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libkate', nix_libkate),
   ('libkrun', nix_libkrun),
   ('libkrunfw', nix_libkrunfw),
+  ('libks', nix_libks),
   ('libksba', nix_libksba),
   ('liblapack', nix_liblapack),
   ('liblas', nix_liblas),
@@ -20854,6 +20907,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openjdk', nix_openjdk),
   ('openjdk-11.0.33.1+1', nix_openjdk_11_0_33_1_1),
   ('openjdk-17.0.21.1+2', nix_openjdk_17_0_21_1_2),
+  ('openjdk-25.0.5.1+2', nix_openjdk_25_0_5_1_2),
   ('openjdk-8u514-b01', nix_openjdk_8u514_b01),
   ('openjdk-bin-alda', nix_openjdk_bin_alda),
   ('openjdk-headless', nix_openjdk_headless),
@@ -21679,6 +21733,7 @@ PACKAGES: Map[str, Package] = Map([
   ('shapely', nix_shapely),
   ('shards', nix_shards),
   ('shared-mime-info', nix_shared_mime_info),
+  ('sharutils', nix_sharutils),
   ('shell', nix_shell),
   ('shell-escape', nix_shell_escape),
   ('shellingham', nix_shellingham),
@@ -21756,6 +21811,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sox', nix_sox),
   ('soxr', nix_soxr),
   ('spandsp', nix_spandsp),
+  ('spandsp-3.0.0', nix_spandsp_3_0_0),
   ('sparsehash', nix_sparsehash),
   ('spawn', nix_spawn),
   ('spdlog', nix_spdlog),
