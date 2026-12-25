@@ -16,7 +16,7 @@ nix_freeipmi = package(
     name='freeipmi-1.6.20.tar.gz',
     sha256='1wh9wyrdkzhy8vfd52bzczk8m2sargkhklkg9nwzyag61r9l9ilw',
     url='https://ftpmirror.gnu.org/freeipmi/freeipmi-1.6.20.tar.gz',
-    urls=('https://ftp.nluug.nl/pub/gnu/freeipmi/freeipmi-1.6.20.tar.gz', 'https://mirrors.kernel.org/gnu/freeipmi/freeipmi-1.6.20.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/freeipmi/freeipmi-1.6.20.tar.gz', 'https://mirror.dogado.de/gnu/freeipmi/freeipmi-1.6.20.tar.gz', 'https://mirror.tochlab.net/pub/gnu/freeipmi/freeipmi-1.6.20.tar.gz', 'https://ftp.gnu.org/pub/gnu/freeipmi/freeipmi-1.6.20.tar.gz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/freeipmi/freeipmi-1.6.20.tar.gz', 'https://mirrors.kernel.org/gnu/freeipmi/freeipmi-1.6.20.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/freeipmi/freeipmi-1.6.20.tar.gz', 'https://mirror.dogado.de/gnu/freeipmi/freeipmi-1.6.20.tar.gz', 'https://mirror.tochlab.net/pub/gnu/freeipmi/freeipmi-1.6.20.tar.gz', 'https://ftp.gnu.org/pub/gnu/freeipmi/freeipmi-1.6.20.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/freeipmi/freeipmi-1.6.20.tar.gz'),
   ),
   build_system=gnu_build_system,
   inputs=(

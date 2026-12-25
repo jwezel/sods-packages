@@ -9,7 +9,6 @@ from sods_packages.imported.nix_libxrandr import nix_libxrandr
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_libxxf86vm import nix_libxxf86vm
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_libxi import nix_libxi
 
 nix_freeglut = package(
@@ -29,7 +28,6 @@ nix_freeglut = package(
     nix_libxext,
     nix_glu,
     nix_libxxf86vm,
-    nix_cmake,
     nix_libxi,
   ),
   impure_host_toolchain=True,
