@@ -6783,6 +6783,7 @@ from sods_packages.imported.nix_elements import nix_elements
 from sods_packages.imported.nix_elementsd import nix_elementsd
 from sods_packages.imported.nix_elephant import nix_elephant
 from sods_packages.imported.nix_elf_dissector import nix_elf_dissector
+from sods_packages.imported.nix_elf_header import nix_elf_header
 from sods_packages.imported.nix_elf_info import nix_elf_info
 from sods_packages.imported.nix_elf2nucleus import nix_elf2nucleus
 from sods_packages.imported.nix_elf2uf2_rs import nix_elf2uf2_rs
@@ -18432,6 +18433,7 @@ PACKAGES: Map[str, Package] = Map([
   ('elementsd', nix_elementsd),
   ('elephant', nix_elephant),
   ('elf-dissector', nix_elf_dissector),
+  ('elf-header', nix_elf_header),
   ('elf-info', nix_elf_info),
   ('elf2nucleus', nix_elf2nucleus),
   ('elf2uf2-rs', nix_elf2uf2_rs),

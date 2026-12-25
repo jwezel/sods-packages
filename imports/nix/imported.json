@@ -41382,6 +41382,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_elf_dissector"
   },
+  "elf-header": {
+    "attr": "elf-header-real",
+    "module": "nix_elf_header",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elf_header"
+  },
   "elf-info": {
     "attr": "elf-info",
     "module": "nix_elf_info",
