@@ -8,9 +8,8 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_libtomcrypt import nix_libtomcrypt
 from sods_packages.imported.nix_libtommath import nix_libtommath
 from sods_packages.imported.nix_unzip import nix_unzip
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_libedit import nix_libedit
-from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_icu4c_73_2 import nix_icu4c_73_2
 
 nix_firebird = package(
   name='firebird',
@@ -31,9 +30,8 @@ nix_firebird = package(
     nix_libtomcrypt,
     nix_libtommath,
     nix_unzip,
-    nix_cmake,
     nix_libedit,
-    nix_icu4c,
+    nix_icu4c_73_2,
   ),
   impure_host_toolchain=True,
   synopsis='SQL relational database management system',

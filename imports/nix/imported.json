@@ -44962,11 +44962,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_findup"
   },
+  "fingerprintx": {
+    "attr": "fingerprintx",
+    "module": "nix_fingerprintx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fingerprintx"
+  },
   "fingertree": {
     "attr": "dependency:/nix/store/yq009jc9qddd5z7vdcnk82xiyb1h4jmk-fingertree-0.1.6.3.drv",
     "module": "nix_fingertree",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fingertree"
+  },
+  "finit": {
+    "attr": "finit",
+    "module": "nix_finit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_finit"
   },
   "fints": {
     "attr": "dependency:/nix/store/ag03c5gig6glcihxm3968d7h091vi009-python3.14-fints-5.0.1.drv",
@@ -44974,17 +44986,112 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fints"
   },
+  "finufft": {
+    "attr": "finufft",
+    "module": "nix_finufft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_finufft"
+  },
+  "fio": {
+    "attr": "fio",
+    "module": "nix_fio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fio"
+  },
+  "fioctl": {
+    "attr": "fioctl",
+    "module": "nix_fioctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fioctl"
+  },
+  "fira-code": {
+    "attr": "fira-code",
+    "module": "nix_fira_code",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fira_code"
+  },
+  "fira-code-symbols": {
+    "attr": "fira-code-symbols",
+    "module": "nix_fira_code_symbols",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fira_code_symbols"
+  },
+  "fira-go": {
+    "attr": "fira-go",
+    "module": "nix_fira_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fira_go"
+  },
+  "fira-math": {
+    "attr": "fira-math",
+    "module": "nix_fira_math",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fira_math"
+  },
+  "fira-mono": {
+    "attr": "fira-mono",
+    "module": "nix_fira_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fira_mono"
+  },
+  "fira-sans": {
+    "attr": "fira-sans",
+    "module": "nix_fira_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fira_sans"
+  },
   "fire": {
-    "attr": "dependency:/nix/store/f9nagb6fcs01j7lvbxc1n8b2dwlyxsgl-python3.14-fire-0.7.1.drv",
+    "attr": "fire",
     "module": "nix_fire",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fire"
   },
+  "firebase-tools": {
+    "attr": "firebase-tools",
+    "module": "nix_firebase_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firebase_tools"
+  },
   "firebird": {
-    "attr": "dependency:/nix/store/l5j1lz3ph6vlf1x9klvg7g0ppasa6rvf-firebird-5.0.4.drv",
+    "aliases": [
+      "firebird_3",
+      "firebird_4",
+      "firebird_5"
+    ],
+    "attr": "firebird",
     "module": "nix_firebird",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_firebird"
+  },
+  "firebird-emu": {
+    "attr": "firebird-emu",
+    "module": "nix_firebird_emu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firebird_emu"
+  },
+  "firecracker": {
+    "attr": "firecracker",
+    "module": "nix_firecracker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firecracker"
+  },
+  "firecrawl-cli": {
+    "attr": "firecrawl-cli",
+    "module": "nix_firecrawl_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firecrawl_cli"
+  },
+  "firecrawl-mcp": {
+    "attr": "firecrawl-mcp",
+    "module": "nix_firecrawl_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firecrawl_mcp"
+  },
+  "firectl": {
+    "attr": "firectl",
+    "module": "nix_firectl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firectl"
   },
   "fish": {
     "attr": "dependency:/nix/store/09vcfv543fciab088p02kxw5bgpa1yg5-fish-4.9.3.drv",
@@ -47722,6 +47829,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_icu4c"
   },
+  "icu4c-73.2": {
+    "attr": "dependency:/nix/store/zqs4s92hzcy8aj3rfp1mhannciz22v8l-icu4c-73.2.drv",
+    "module": "nix_icu4c_73_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icu4c_73_2"
+  },
   "id": {
     "attr": "dependency:/nix/store/sh0s6a5z8whk0ncj9q0zw558kxc2y9qi-python3.14-id-1.6.1.drv",
     "module": "nix_id",
@@ -50358,6 +50471,12 @@
     "module": "nix_libisofs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libisofs"
+  },
+  "libite": {
+    "attr": "dependency:/nix/store/kycrvkagaqw00hrvbs7mk3m6yaskjb3m-libite-2.6.2.drv",
+    "module": "nix_libite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libite"
   },
   "libjack2": {
     "attr": "dependency:/nix/store/6bpmjqh3i9fkbjb0dva4c9k737bs9win-libjack2-1.9.22.drv",

@@ -7359,10 +7359,27 @@ from sods_packages.imported.nix_findimagedupes import nix_findimagedupes
 from sods_packages.imported.nix_findnewest import nix_findnewest
 from sods_packages.imported.nix_findomain import nix_findomain
 from sods_packages.imported.nix_findup import nix_findup
+from sods_packages.imported.nix_fingerprintx import nix_fingerprintx
 from sods_packages.imported.nix_fingertree import nix_fingertree
+from sods_packages.imported.nix_finit import nix_finit
 from sods_packages.imported.nix_fints import nix_fints
+from sods_packages.imported.nix_finufft import nix_finufft
+from sods_packages.imported.nix_fio import nix_fio
+from sods_packages.imported.nix_fioctl import nix_fioctl
+from sods_packages.imported.nix_fira_code import nix_fira_code
+from sods_packages.imported.nix_fira_code_symbols import nix_fira_code_symbols
+from sods_packages.imported.nix_fira_go import nix_fira_go
+from sods_packages.imported.nix_fira_math import nix_fira_math
+from sods_packages.imported.nix_fira_mono import nix_fira_mono
+from sods_packages.imported.nix_fira_sans import nix_fira_sans
 from sods_packages.imported.nix_fire import nix_fire
+from sods_packages.imported.nix_firebase_tools import nix_firebase_tools
 from sods_packages.imported.nix_firebird import nix_firebird
+from sods_packages.imported.nix_firebird_emu import nix_firebird_emu
+from sods_packages.imported.nix_firecracker import nix_firecracker
+from sods_packages.imported.nix_firecrawl_cli import nix_firecrawl_cli
+from sods_packages.imported.nix_firecrawl_mcp import nix_firecrawl_mcp
+from sods_packages.imported.nix_firectl import nix_firectl
 from sods_packages.imported.nix_fish import nix_fish
 from sods_packages.imported.nix_fixtures import nix_fixtures
 from sods_packages.imported.nix_fizz import nix_fizz
@@ -7819,6 +7836,7 @@ from sods_packages.imported.nix_icmake import nix_icmake
 from sods_packages.imported.nix_icoextract import nix_icoextract
 from sods_packages.imported.nix_icoutils import nix_icoutils
 from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_icu4c_73_2 import nix_icu4c_73_2
 from sods_packages.imported.nix_id import nix_id
 from sods_packages.imported.nix_id3lib import nix_id3lib
 from sods_packages.imported.nix_id3v2 import nix_id3v2
@@ -8258,6 +8276,7 @@ from sods_packages.imported.nix_libiptcdata import nix_libiptcdata
 from sods_packages.imported.nix_libipuz import nix_libipuz
 from sods_packages.imported.nix_libiscsi import nix_libiscsi
 from sods_packages.imported.nix_libisofs import nix_libisofs
+from sods_packages.imported.nix_libite import nix_libite
 from sods_packages.imported.nix_libjack2 import nix_libjack2
 from sods_packages.imported.nix_libjodycode import nix_libjodycode
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
@@ -17992,10 +18011,27 @@ PACKAGES: Map[str, Package] = Map([
   ('findnewest', nix_findnewest),
   ('findomain', nix_findomain),
   ('findup', nix_findup),
+  ('fingerprintx', nix_fingerprintx),
   ('fingertree', nix_fingertree),
+  ('finit', nix_finit),
   ('fints', nix_fints),
+  ('finufft', nix_finufft),
+  ('fio', nix_fio),
+  ('fioctl', nix_fioctl),
+  ('fira-code', nix_fira_code),
+  ('fira-code-symbols', nix_fira_code_symbols),
+  ('fira-go', nix_fira_go),
+  ('fira-math', nix_fira_math),
+  ('fira-mono', nix_fira_mono),
+  ('fira-sans', nix_fira_sans),
   ('fire', nix_fire),
+  ('firebase-tools', nix_firebase_tools),
   ('firebird', nix_firebird),
+  ('firebird-emu', nix_firebird_emu),
+  ('firecracker', nix_firecracker),
+  ('firecrawl-cli', nix_firecrawl_cli),
+  ('firecrawl-mcp', nix_firecrawl_mcp),
+  ('firectl', nix_firectl),
   ('fish', nix_fish),
   ('fixtures', nix_fixtures),
   ('fizz', nix_fizz),
@@ -18452,6 +18488,7 @@ PACKAGES: Map[str, Package] = Map([
   ('icoextract', nix_icoextract),
   ('icoutils', nix_icoutils),
   ('icu4c', nix_icu4c),
+  ('icu4c-73.2', nix_icu4c_73_2),
   ('id', nix_id),
   ('id3lib', nix_id3lib),
   ('id3v2', nix_id3v2),
@@ -18891,6 +18928,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libipuz', nix_libipuz),
   ('libiscsi', nix_libiscsi),
   ('libisofs', nix_libisofs),
+  ('libite', nix_libite),
   ('libjack2', nix_libjack2),
   ('libjodycode', nix_libjodycode),
   ('libjpeg-turbo', nix_libjpeg_turbo),
