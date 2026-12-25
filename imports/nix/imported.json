@@ -42748,6 +42748,9 @@
     "variable": "nix_faba_mono_icons"
   },
   "fabric": {
+    "aliases": [
+      "Fabric"
+    ],
     "attr": "fabric",
     "module": "nix_fabric",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
