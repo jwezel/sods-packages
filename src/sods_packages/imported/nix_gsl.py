@@ -12,7 +12,7 @@ nix_gsl = package(
     name='gsl-2.8.tar.gz',
     sha256='141i8ag2qazyqqk17bfr2l7mr1asxm1da7avi5a66b332pnyx6ba',
     url='https://ftpmirror.gnu.org/gsl/gsl-2.8.tar.gz',
-    urls=('https://ftp.nluug.nl/pub/gnu/gsl/gsl-2.8.tar.gz', 'https://mirrors.kernel.org/gnu/gsl/gsl-2.8.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/gsl/gsl-2.8.tar.gz', 'https://mirror.dogado.de/gnu/gsl/gsl-2.8.tar.gz', 'https://mirror.tochlab.net/pub/gnu/gsl/gsl-2.8.tar.gz', 'https://ftp.gnu.org/pub/gnu/gsl/gsl-2.8.tar.gz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/gsl/gsl-2.8.tar.gz', 'https://mirrors.kernel.org/gnu/gsl/gsl-2.8.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/gsl/gsl-2.8.tar.gz', 'https://mirror.dogado.de/gnu/gsl/gsl-2.8.tar.gz', 'https://mirror.tochlab.net/pub/gnu/gsl/gsl-2.8.tar.gz', 'https://ftp.gnu.org/pub/gnu/gsl/gsl-2.8.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/gsl/gsl-2.8.tar.gz'),
   ),
   build_system=gnu_build_system,
   outputs=('out', 'dev'),

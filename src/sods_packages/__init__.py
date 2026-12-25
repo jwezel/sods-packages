@@ -8592,6 +8592,7 @@ from sods_packages.imported.nix_g3kb_switch import nix_g3kb_switch
 from sods_packages.imported.nix_g3proxy import nix_g3proxy
 from sods_packages.imported.nix_g810_led import nix_g810_led
 from sods_packages.imported.nix_g933_utils import nix_g933_utils
+from sods_packages.imported.nix_gSpeech import nix_gSpeech
 from sods_packages.imported.nix_gabutdm import nix_gabutdm
 from sods_packages.imported.nix_gagit import nix_gagit
 from sods_packages.imported.nix_gaiasky import nix_gaiasky
@@ -10114,18 +10115,31 @@ from sods_packages.imported.nix_gruvbox_dark_icons_gtk import nix_gruvbox_dark_i
 from sods_packages.imported.nix_gruvbox_gtk_theme import nix_gruvbox_gtk_theme
 from sods_packages.imported.nix_gruvbox_kvantum import nix_gruvbox_kvantum
 from sods_packages.imported.nix_gruvbox_plus_icons import nix_gruvbox_plus_icons
+from sods_packages.imported.nix_grype import nix_grype
+from sods_packages.imported.nix_gs1200_exporter import nix_gs1200_exporter
+from sods_packages.imported.nix_gsan import nix_gsan
 from sods_packages.imported.nix_gsasl import nix_gsasl
+from sods_packages.imported.nix_gscreenshot import nix_gscreenshot
+from sods_packages.imported.nix_gsctl import nix_gsctl
+from sods_packages.imported.nix_gsd import nix_gsd
+from sods_packages.imported.nix_gsender import nix_gsender
 from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_gsettings_qt import nix_gsettings_qt
 from sods_packages.imported.nix_gshhg_gmt import nix_gshhg_gmt
+from sods_packages.imported.nix_gsimplecal import nix_gsimplecal
 from sods_packages.imported.nix_gsl import nix_gsl
+from sods_packages.imported.nix_gsl_lite import nix_gsl_lite
 from sods_packages.imported.nix_gsm import nix_gsm
+from sods_packages.imported.nix_gsmartcontrol import nix_gsmartcontrol
 from sods_packages.imported.nix_gsmlib import nix_gsmlib
 from sods_packages.imported.nix_gsoap import nix_gsoap
+from sods_packages.imported.nix_gsocket import nix_gsocket
 from sods_packages.imported.nix_gsound import nix_gsound
 from sods_packages.imported.nix_gspell import nix_gspell
 from sods_packages.imported.nix_gss import nix_gss
 from sods_packages.imported.nix_gssapi import nix_gssapi
 from sods_packages.imported.nix_gssdp import nix_gssdp
+from sods_packages.imported.nix_gssdp_tools import nix_gssdp_tools
 from sods_packages.imported.nix_gst_libav import nix_gst_libav
 from sods_packages.imported.nix_gst_plugins_bad import nix_gst_plugins_bad
 from sods_packages.imported.nix_gst_plugins_base import nix_gst_plugins_base
@@ -10571,6 +10585,7 @@ from sods_packages.imported.nix_ksvg import nix_ksvg
 from sods_packages.imported.nix_ktexteditor import nix_ktexteditor
 from sods_packages.imported.nix_ktextwidgets import nix_ktextwidgets
 from sods_packages.imported.nix_ktx_tools import nix_ktx_tools
+from sods_packages.imported.nix_kubectl import nix_kubectl
 from sods_packages.imported.nix_kvazaar import nix_kvazaar
 from sods_packages.imported.nix_kwallet import nix_kwallet
 from sods_packages.imported.nix_kwayland import nix_kwayland
@@ -22181,6 +22196,7 @@ PACKAGES: Map[str, Package] = Map([
   ('g3proxy', nix_g3proxy),
   ('g810-led', nix_g810_led),
   ('g933-utils', nix_g933_utils),
+  ('gSpeech', nix_gSpeech),
   ('gabutdm', nix_gabutdm),
   ('gagit', nix_gagit),
   ('gaiasky', nix_gaiasky),
@@ -23703,18 +23719,31 @@ PACKAGES: Map[str, Package] = Map([
   ('gruvbox-gtk-theme', nix_gruvbox_gtk_theme),
   ('gruvbox-kvantum', nix_gruvbox_kvantum),
   ('gruvbox-plus-icons', nix_gruvbox_plus_icons),
+  ('grype', nix_grype),
+  ('gs1200-exporter', nix_gs1200_exporter),
+  ('gsan', nix_gsan),
   ('gsasl', nix_gsasl),
+  ('gscreenshot', nix_gscreenshot),
+  ('gsctl', nix_gsctl),
+  ('gsd', nix_gsd),
+  ('gsender', nix_gsender),
   ('gsettings-desktop-schemas', nix_gsettings_desktop_schemas),
+  ('gsettings-qt', nix_gsettings_qt),
   ('gshhg-gmt', nix_gshhg_gmt),
+  ('gsimplecal', nix_gsimplecal),
   ('gsl', nix_gsl),
+  ('gsl-lite', nix_gsl_lite),
   ('gsm', nix_gsm),
+  ('gsmartcontrol', nix_gsmartcontrol),
   ('gsmlib', nix_gsmlib),
   ('gsoap', nix_gsoap),
+  ('gsocket', nix_gsocket),
   ('gsound', nix_gsound),
   ('gspell', nix_gspell),
   ('gss', nix_gss),
   ('gssapi', nix_gssapi),
   ('gssdp', nix_gssdp),
+  ('gssdp-tools', nix_gssdp_tools),
   ('gst-libav', nix_gst_libav),
   ('gst-plugins-bad', nix_gst_plugins_bad),
   ('gst-plugins-base', nix_gst_plugins_base),
@@ -24160,6 +24189,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ktexteditor', nix_ktexteditor),
   ('ktextwidgets', nix_ktextwidgets),
   ('ktx-tools', nix_ktx_tools),
+  ('kubectl', nix_kubectl),
   ('kvazaar', nix_kvazaar),
   ('kwallet', nix_kwallet),
   ('kwayland', nix_kwayland),

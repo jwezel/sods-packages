@@ -52632,6 +52632,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_g933_utils"
   },
+  "gSpeech": {
+    "attr": "gspeech",
+    "module": "nix_gSpeech",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gSpeech"
+  },
   "gabutdm": {
     "attr": "gabutdm",
     "module": "nix_gabutdm",
@@ -62030,62 +62036,134 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gruvbox_plus_icons"
   },
+  "grype": {
+    "attr": "grype",
+    "module": "nix_grype",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grype"
+  },
+  "gs1200-exporter": {
+    "attr": "gs1200-exporter",
+    "module": "nix_gs1200_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gs1200_exporter"
+  },
+  "gsan": {
+    "attr": "gsan",
+    "module": "nix_gsan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gsan"
+  },
   "gsasl": {
-    "attr": "dependency:/nix/store/xk0g5hmmjwzac6kci4j250vaghkydr0p-gsasl-2.2.3.drv",
+    "attr": "gsasl",
     "module": "nix_gsasl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gsasl"
   },
+  "gscreenshot": {
+    "attr": "gscreenshot",
+    "module": "nix_gscreenshot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gscreenshot"
+  },
+  "gsctl": {
+    "attr": "gsctl",
+    "module": "nix_gsctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gsctl"
+  },
+  "gsd": {
+    "attr": "gsd",
+    "module": "nix_gsd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gsd"
+  },
+  "gsender": {
+    "attr": "gsender",
+    "module": "nix_gsender",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gsender"
+  },
   "gsettings-desktop-schemas": {
-    "attr": "dependency:/nix/store/r7wnv3zq2dnz0p34cn03bbpp0nfxvs6w-gsettings-desktop-schemas-51.0.drv",
+    "attr": "gsettings-desktop-schemas",
     "module": "nix_gsettings_desktop_schemas",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gsettings_desktop_schemas"
   },
+  "gsettings-qt": {
+    "attr": "gsettings-qt",
+    "module": "nix_gsettings_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gsettings_qt"
+  },
   "gshhg-gmt": {
-    "attr": "dependency:/nix/store/3lk7amf9hd9p8sdzc5rj1jv1ky64n024-gshhg-gmt-2.3.7.drv",
+    "attr": "gshhg-gmt",
     "module": "nix_gshhg_gmt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gshhg_gmt"
   },
+  "gsimplecal": {
+    "attr": "gsimplecal",
+    "module": "nix_gsimplecal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gsimplecal"
+  },
   "gsl": {
-    "attr": "dependency:/nix/store/5xapk3b8mga170a4qr1gjrxd5120nj1i-gsl-2.8.drv",
+    "attr": "gsl",
     "module": "nix_gsl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gsl"
   },
+  "gsl-lite": {
+    "attr": "gsl-lite",
+    "module": "nix_gsl_lite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gsl_lite"
+  },
   "gsm": {
-    "attr": "dependency:/nix/store/j6lvdpnffp4h5rq7jyh8c4q0sv7hmxnv-gsm-1.0.24.drv",
+    "attr": "gsm",
     "module": "nix_gsm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gsm"
   },
+  "gsmartcontrol": {
+    "attr": "gsmartcontrol",
+    "module": "nix_gsmartcontrol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gsmartcontrol"
+  },
   "gsmlib": {
-    "attr": "dependency:/nix/store/if3z2inll7w0fbp5z4x6xf2mz49ndp17-gsmlib-0-unstable-2017-10-06.drv",
+    "attr": "gsmlib",
     "module": "nix_gsmlib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gsmlib"
   },
   "gsoap": {
-    "attr": "dependency:/nix/store/isv0kr3kjd3m01f9g06q81k39azqmm8k-gsoap-2.8.148.drv",
+    "attr": "gsoap",
     "module": "nix_gsoap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gsoap"
   },
+  "gsocket": {
+    "attr": "gsocket",
+    "module": "nix_gsocket",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gsocket"
+  },
   "gsound": {
-    "attr": "dependency:/nix/store/9y2fk7kgdmk02nb2212ikcqbq13dvygz-gsound-1.0.3.drv",
+    "attr": "gsound",
     "module": "nix_gsound",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gsound"
   },
   "gspell": {
-    "attr": "dependency:/nix/store/k0lsrpz0bs586zrxl7gr74l0c6rxi41g-gspell-1.14.4.drv",
+    "attr": "gspell",
     "module": "nix_gspell",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gspell"
   },
   "gss": {
-    "attr": "dependency:/nix/store/7pdphar65imy0hcwpv95y537rwl9kr0d-gss-1.0.4.drv",
+    "attr": "gss",
     "module": "nix_gss",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gss"
@@ -62101,6 +62179,12 @@
     "module": "nix_gssdp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gssdp"
+  },
+  "gssdp-tools": {
+    "attr": "gssdp-tools",
+    "module": "nix_gssdp_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gssdp_tools"
   },
   "gst-libav": {
     "attr": "dependency:/nix/store/k14fnkjkwrlzq1y672xqasyh0ahl1dl9-gst-libav-1.28.9.drv",
@@ -62193,6 +62277,9 @@
     "variable": "nix_gtk_layer_shell"
   },
   "gtk-theme-framework": {
+    "aliases": [
+      "gruvterial-theme"
+    ],
     "attr": "amarena-theme",
     "module": "nix_gtk_theme_framework",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -64771,6 +64858,12 @@
     "module": "nix_ktx_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ktx_tools"
+  },
+  "kubectl": {
+    "attr": "dependency:/nix/store/l77c2lpafnrvbphnzdjqwcw4laxzghjd-kubectl-1.37.4.drv",
+    "module": "nix_kubectl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl"
   },
   "kvazaar": {
     "attr": "dependency:/nix/store/4sdx5fp28pagn2wf3mjarpn6vs6szsz5-kvazaar-2.3.2.drv",

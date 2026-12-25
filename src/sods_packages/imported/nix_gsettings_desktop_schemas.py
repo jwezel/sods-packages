@@ -6,8 +6,6 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_glib import nix_glib
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_gsettings_desktop_schemas = package(
   name='gsettings-desktop-schemas',
@@ -21,8 +19,6 @@ nix_gsettings_desktop_schemas = package(
   inputs=(
     nix_gobject_introspection_wrapped,
     nix_glib,
-    nix_meson,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of GSettings schemas for settings shared by various components of a desktop',
