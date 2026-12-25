@@ -7311,6 +7311,7 @@ from sods_packages.imported.nix_facedetect import nix_facedetect
 from sods_packages.imported.nix_facetimehd_calibration import nix_facetimehd_calibration
 from sods_packages.imported.nix_facetimehd_firmware import nix_facetimehd_firmware
 from sods_packages.imported.nix_facter import nix_facter
+from sods_packages.imported.nix_factor_lang_env import nix_factor_lang_env
 from sods_packages.imported.nix_factorio_alpha import nix_factorio_alpha
 from sods_packages.imported.nix_factorio_demo import nix_factorio_demo
 from sods_packages.imported.nix_factorio_headless import nix_factorio_headless
@@ -19630,6 +19631,7 @@ PACKAGES: Map[str, Package] = Map([
   ('facetimehd-calibration', nix_facetimehd_calibration),
   ('facetimehd-firmware', nix_facetimehd_firmware),
   ('facter', nix_facter),
+  ('factor-lang-env', nix_factor_lang_env),
   ('factorio-alpha', nix_factorio_alpha),
   ('factorio-demo', nix_factorio_demo),
   ('factorio-headless', nix_factorio_headless),

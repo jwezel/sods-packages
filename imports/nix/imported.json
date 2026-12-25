@@ -44606,6 +44606,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_facter"
   },
+  "factor-lang-env": {
+    "attr": "factor-lang",
+    "module": "nix_factor_lang_env",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_factor_lang_env"
+  },
   "factorio-alpha": {
     "aliases": [
       "factorio-experimental"
