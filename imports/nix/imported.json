@@ -34401,6 +34401,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_delineate"
   },
+  "dell-5130cdn-color-laser": {
+    "attr": "dell-530cdn",
+    "module": "nix_dell_5130cdn_color_laser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dell_5130cdn_color_laser"
+  },
   "dell-bios-fan-control": {
     "attr": "dell-bios-fan-control",
     "module": "nix_dell_bios_fan_control",

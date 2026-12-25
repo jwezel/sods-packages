@@ -5649,6 +5649,7 @@ from sods_packages.imported.nix_dejsonlz4 import nix_dejsonlz4
 from sods_packages.imported.nix_delayarchitect import nix_delayarchitect
 from sods_packages.imported.nix_delfin import nix_delfin
 from sods_packages.imported.nix_delineate import nix_delineate
+from sods_packages.imported.nix_dell_5130cdn_color_laser import nix_dell_5130cdn_color_laser
 from sods_packages.imported.nix_dell_bios_fan_control import nix_dell_bios_fan_control
 from sods_packages.imported.nix_dell_command_configure import nix_dell_command_configure
 from sods_packages.imported.nix_delly import nix_delly
@@ -16170,6 +16171,7 @@ PACKAGES: Map[str, Package] = Map([
   ('delayarchitect', nix_delayarchitect),
   ('delfin', nix_delfin),
   ('delineate', nix_delineate),
+  ('dell-5130cdn-color-laser', nix_dell_5130cdn_color_laser),
   ('dell-bios-fan-control', nix_dell_bios_fan_control),
   ('dell-command-configure', nix_dell_command_configure),
   ('delly', nix_delly),
