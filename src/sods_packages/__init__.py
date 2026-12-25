@@ -147,6 +147,7 @@ from sods_packages.imported.nix_Azure_Bicep_Types_Az import nix_Azure_Bicep_Type
 from sods_packages.imported.nix_Azure_Bicep_Types_K8s import nix_Azure_Bicep_Types_K8s
 from sods_packages.imported.nix_Azure_Containers_ContainerRegistry import nix_Azure_Containers_ContainerRegistry
 from sods_packages.imported.nix_Azure_Core import nix_Azure_Core
+from sods_packages.imported.nix_Azure_Core_1_49_0 import nix_Azure_Core_1_49_0
 from sods_packages.imported.nix_Azure_Deployments_Core import nix_Azure_Deployments_Core
 from sods_packages.imported.nix_Azure_Deployments_DiffEngine import nix_Azure_Deployments_DiffEngine
 from sods_packages.imported.nix_Azure_Deployments_Engine import nix_Azure_Deployments_Engine
@@ -158,12 +159,15 @@ from sods_packages.imported.nix_Azure_Deployments_JsonPath import nix_Azure_Depl
 from sods_packages.imported.nix_Azure_Deployments_ResourceMetadata import nix_Azure_Deployments_ResourceMetadata
 from sods_packages.imported.nix_Azure_Deployments_Templates import nix_Azure_Deployments_Templates
 from sods_packages.imported.nix_Azure_Identity import nix_Azure_Identity
+from sods_packages.imported.nix_Azure_Identity_1_17_0 import nix_Azure_Identity_1_17_0
 from sods_packages.imported.nix_Azure_ResourceManager import nix_Azure_ResourceManager
 from sods_packages.imported.nix_Azure_ResourceManager_ResourceGraph import nix_Azure_ResourceManager_ResourceGraph
 from sods_packages.imported.nix_Azure_ResourceManager_Resources import nix_Azure_ResourceManager_Resources
 from sods_packages.imported.nix_Azure_Security_KeyVault_Secrets import nix_Azure_Security_KeyVault_Secrets
 from sods_packages.imported.nix_Azure_Storage_Blobs import nix_Azure_Storage_Blobs
+from sods_packages.imported.nix_Azure_Storage_Blobs_12_27_0 import nix_Azure_Storage_Blobs_12_27_0
 from sods_packages.imported.nix_Azure_Storage_Common import nix_Azure_Storage_Common
+from sods_packages.imported.nix_Azure_Storage_Common_12_26_0 import nix_Azure_Storage_Common_12_26_0
 from sods_packages.imported.nix_B_C import nix_B_C
 from sods_packages.imported.nix_B_COW import nix_B_COW
 from sods_packages.imported.nix_B_Flags import nix_B_Flags
@@ -604,6 +608,7 @@ from sods_packages.imported.nix_JuicyPixels import nix_JuicyPixels
 from sods_packages.imported.nix_K4os_Compression_LZ4 import nix_K4os_Compression_LZ4
 from sods_packages.imported.nix_KDSingleApplication import nix_KDSingleApplication
 from sods_packages.imported.nix_KeraLua import nix_KeraLua
+from sods_packages.imported.nix_KeraLua_1_4_9 import nix_KeraLua_1_4_9
 from sods_packages.imported.nix_LNURL import nix_LNURL
 from sods_packages.imported.nix_LPCNet import nix_LPCNet
 from sods_packages.imported.nix_LWP_MediaTypes import nix_LWP_MediaTypes
@@ -680,6 +685,7 @@ from sods_packages.imported.nix_Microsoft_Automata_SRM import nix_Microsoft_Auto
 from sods_packages.imported.nix_Microsoft_Azure_Cosmos import nix_Microsoft_Azure_Cosmos
 from sods_packages.imported.nix_Microsoft_Bcl_AsyncInterfaces import nix_Microsoft_Bcl_AsyncInterfaces
 from sods_packages.imported.nix_Microsoft_Bcl_AsyncInterfaces_10_0_10 import nix_Microsoft_Bcl_AsyncInterfaces_10_0_10
+from sods_packages.imported.nix_Microsoft_Bcl_AsyncInterfaces_8_0_0 import nix_Microsoft_Bcl_AsyncInterfaces_8_0_0
 from sods_packages.imported.nix_Microsoft_Bcl_Cryptography import nix_Microsoft_Bcl_Cryptography
 from sods_packages.imported.nix_Microsoft_Bcl_HashCode import nix_Microsoft_Bcl_HashCode
 from sods_packages.imported.nix_Microsoft_Bcl_Memory import nix_Microsoft_Bcl_Memory
@@ -733,8 +739,11 @@ from sods_packages.imported.nix_Microsoft_Extensions_ApiDescription_Server impor
 from sods_packages.imported.nix_Microsoft_Extensions_Caching_Abstractions import nix_Microsoft_Extensions_Caching_Abstractions
 from sods_packages.imported.nix_Microsoft_Extensions_Caching_Memory import nix_Microsoft_Extensions_Caching_Memory
 from sods_packages.imported.nix_Microsoft_Extensions_Configuration import nix_Microsoft_Extensions_Configuration
+from sods_packages.imported.nix_Microsoft_Extensions_Configuration_10_0_5 import nix_Microsoft_Extensions_Configuration_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Configuration_Abstractions import nix_Microsoft_Extensions_Configuration_Abstractions
+from sods_packages.imported.nix_Microsoft_Extensions_Configuration_Abstractions_10_0_5 import nix_Microsoft_Extensions_Configuration_Abstractions_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Configuration_Binder import nix_Microsoft_Extensions_Configuration_Binder
+from sods_packages.imported.nix_Microsoft_Extensions_Configuration_Binder_10_0_5 import nix_Microsoft_Extensions_Configuration_Binder_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Configuration_CommandLine import nix_Microsoft_Extensions_Configuration_CommandLine
 from sods_packages.imported.nix_Microsoft_Extensions_Configuration_EnvironmentVariables import nix_Microsoft_Extensions_Configuration_EnvironmentVariables
 from sods_packages.imported.nix_Microsoft_Extensions_Configuration_FileExtensions import nix_Microsoft_Extensions_Configuration_FileExtensions
@@ -743,8 +752,10 @@ from sods_packages.imported.nix_Microsoft_Extensions_Configuration_Json import n
 from sods_packages.imported.nix_Microsoft_Extensions_Configuration_UserSecrets import nix_Microsoft_Extensions_Configuration_UserSecrets
 from sods_packages.imported.nix_Microsoft_Extensions_DependencyInjection import nix_Microsoft_Extensions_DependencyInjection
 from sods_packages.imported.nix_Microsoft_Extensions_DependencyInjection_10_0_11 import nix_Microsoft_Extensions_DependencyInjection_10_0_11
+from sods_packages.imported.nix_Microsoft_Extensions_DependencyInjection_10_0_5 import nix_Microsoft_Extensions_DependencyInjection_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_DependencyInjection_Abstractions import nix_Microsoft_Extensions_DependencyInjection_Abstractions
 from sods_packages.imported.nix_Microsoft_Extensions_DependencyInjection_Abstractions_10_0_11 import nix_Microsoft_Extensions_DependencyInjection_Abstractions_10_0_11
+from sods_packages.imported.nix_Microsoft_Extensions_DependencyInjection_Abstractions_10_0_5 import nix_Microsoft_Extensions_DependencyInjection_Abstractions_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_DependencyModel import nix_Microsoft_Extensions_DependencyModel
 from sods_packages.imported.nix_Microsoft_Extensions_Diagnostics import nix_Microsoft_Extensions_Diagnostics
 from sods_packages.imported.nix_Microsoft_Extensions_Diagnostics_Abstractions import nix_Microsoft_Extensions_Diagnostics_Abstractions
@@ -759,36 +770,54 @@ from sods_packages.imported.nix_Microsoft_Extensions_Http import nix_Microsoft_E
 from sods_packages.imported.nix_Microsoft_Extensions_Http_Polly import nix_Microsoft_Extensions_Http_Polly
 from sods_packages.imported.nix_Microsoft_Extensions_Logging import nix_Microsoft_Extensions_Logging
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_10_0_11 import nix_Microsoft_Extensions_Logging_10_0_11
+from sods_packages.imported.nix_Microsoft_Extensions_Logging_10_0_5 import nix_Microsoft_Extensions_Logging_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_Abstractions import nix_Microsoft_Extensions_Logging_Abstractions
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_Abstractions_10_0_11 import nix_Microsoft_Extensions_Logging_Abstractions_10_0_11
+from sods_packages.imported.nix_Microsoft_Extensions_Logging_Abstractions_10_0_5 import nix_Microsoft_Extensions_Logging_Abstractions_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_Abstractions_8_0_0 import nix_Microsoft_Extensions_Logging_Abstractions_8_0_0
+from sods_packages.imported.nix_Microsoft_Extensions_Logging_Abstractions_8_0_3 import nix_Microsoft_Extensions_Logging_Abstractions_8_0_3
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_Configuration import nix_Microsoft_Extensions_Logging_Configuration
+from sods_packages.imported.nix_Microsoft_Extensions_Logging_Configuration_10_0_5 import nix_Microsoft_Extensions_Logging_Configuration_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_Console import nix_Microsoft_Extensions_Logging_Console
+from sods_packages.imported.nix_Microsoft_Extensions_Logging_Console_10_0_5 import nix_Microsoft_Extensions_Logging_Console_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_Debug import nix_Microsoft_Extensions_Logging_Debug
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_EventLog import nix_Microsoft_Extensions_Logging_EventLog
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_EventSource import nix_Microsoft_Extensions_Logging_EventSource
 from sods_packages.imported.nix_Microsoft_Extensions_ObjectPool import nix_Microsoft_Extensions_ObjectPool
 from sods_packages.imported.nix_Microsoft_Extensions_Options import nix_Microsoft_Extensions_Options
 from sods_packages.imported.nix_Microsoft_Extensions_Options_10_0_11 import nix_Microsoft_Extensions_Options_10_0_11
+from sods_packages.imported.nix_Microsoft_Extensions_Options_10_0_5 import nix_Microsoft_Extensions_Options_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Options_ConfigurationExtensions import nix_Microsoft_Extensions_Options_ConfigurationExtensions
+from sods_packages.imported.nix_Microsoft_Extensions_Options_ConfigurationExtensions_10_0_5 import nix_Microsoft_Extensions_Options_ConfigurationExtensions_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Primitives import nix_Microsoft_Extensions_Primitives
 from sods_packages.imported.nix_Microsoft_Extensions_Primitives_10_0_11 import nix_Microsoft_Extensions_Primitives_10_0_11
+from sods_packages.imported.nix_Microsoft_Extensions_Primitives_10_0_5 import nix_Microsoft_Extensions_Primitives_10_0_5
 from sods_packages.imported.nix_Microsoft_IO_RecyclableMemoryStream import nix_Microsoft_IO_RecyclableMemoryStream
 from sods_packages.imported.nix_Microsoft_Identity_Abstractions import nix_Microsoft_Identity_Abstractions
 from sods_packages.imported.nix_Microsoft_Identity_Client import nix_Microsoft_Identity_Client
+from sods_packages.imported.nix_Microsoft_Identity_Client_4_76_0 import nix_Microsoft_Identity_Client_4_76_0
 from sods_packages.imported.nix_Microsoft_Identity_Client_Broker import nix_Microsoft_Identity_Client_Broker
 from sods_packages.imported.nix_Microsoft_Identity_Client_Extensions_Msal import nix_Microsoft_Identity_Client_Extensions_Msal
+from sods_packages.imported.nix_Microsoft_Identity_Client_Extensions_Msal_4_76_0 import nix_Microsoft_Identity_Client_Extensions_Msal_4_76_0
 from sods_packages.imported.nix_Microsoft_Identity_Client_NativeInterop import nix_Microsoft_Identity_Client_NativeInterop
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions import nix_Microsoft_IdentityModel_Abstractions
+from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_6_35_0 import nix_Microsoft_IdentityModel_Abstractions_6_35_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_17_0 import nix_Microsoft_IdentityModel_Abstractions_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_22_0 import nix_Microsoft_IdentityModel_Abstractions_8_22_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens import nix_Microsoft_IdentityModel_JsonWebTokens
+from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_22_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_22_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging import nix_Microsoft_IdentityModel_Logging
+from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_17_0 import nix_Microsoft_IdentityModel_Logging_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_22_0 import nix_Microsoft_IdentityModel_Logging_8_22_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols import nix_Microsoft_IdentityModel_Protocols
+from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_8_17_0 import nix_Microsoft_IdentityModel_Protocols_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect import nix_Microsoft_IdentityModel_Protocols_OpenIdConnect
+from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_17_0 import nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens import nix_Microsoft_IdentityModel_Tokens
+from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_17_0 import nix_Microsoft_IdentityModel_Tokens_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_22_0 import nix_Microsoft_IdentityModel_Tokens_8_22_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_Validators import nix_Microsoft_IdentityModel_Validators
 from sods_packages.imported.nix_Microsoft_NET_HostModel import nix_Microsoft_NET_HostModel
 from sods_packages.imported.nix_Microsoft_NET_ILLink_Tasks import nix_Microsoft_NET_ILLink_Tasks
 from sods_packages.imported.nix_Microsoft_NET_StringTools import nix_Microsoft_NET_StringTools
@@ -845,6 +874,7 @@ from sods_packages.imported.nix_Microsoft_VisualStudio_Composition_Analyzers imp
 from sods_packages.imported.nix_Microsoft_VisualStudio_SolutionPersistence import nix_Microsoft_VisualStudio_SolutionPersistence
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading import nix_Microsoft_VisualStudio_Threading
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Analyzers import nix_Microsoft_VisualStudio_Threading_Analyzers
+from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Analyzers_17_14_15 import nix_Microsoft_VisualStudio_Threading_Analyzers_17_14_15
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Only import nix_Microsoft_VisualStudio_Threading_Only
 from sods_packages.imported.nix_Microsoft_VisualStudio_Validation import nix_Microsoft_VisualStudio_Validation
 from sods_packages.imported.nix_Microsoft_VisualStudioEng_MicroBuild_Core import nix_Microsoft_VisualStudioEng_MicroBuild_Core
@@ -1201,6 +1231,8 @@ from sods_packages.imported.nix_System_Buffers import nix_System_Buffers
 from sods_packages.imported.nix_System_Buffers_4_3_0 import nix_System_Buffers_4_3_0
 from sods_packages.imported.nix_System_Buffers_4_5_1 import nix_System_Buffers_4_5_1
 from sods_packages.imported.nix_System_ClientModel import nix_System_ClientModel
+from sods_packages.imported.nix_System_ClientModel_1_7_0 import nix_System_ClientModel_1_7_0
+from sods_packages.imported.nix_System_ClientModel_1_8_0 import nix_System_ClientModel_1_8_0
 from sods_packages.imported.nix_System_CodeDom import nix_System_CodeDom
 from sods_packages.imported.nix_System_CodeDom_7_0_0 import nix_System_CodeDom_7_0_0
 from sods_packages.imported.nix_System_Collections import nix_System_Collections
@@ -1273,11 +1305,13 @@ from sods_packages.imported.nix_System_IO_FileSystem import nix_System_IO_FileSy
 from sods_packages.imported.nix_System_IO_FileSystem_AccessControl import nix_System_IO_FileSystem_AccessControl
 from sods_packages.imported.nix_System_IO_FileSystem_Primitives import nix_System_IO_FileSystem_Primitives
 from sods_packages.imported.nix_System_IO_Hashing import nix_System_IO_Hashing
+from sods_packages.imported.nix_System_IO_Hashing_10_0_1 import nix_System_IO_Hashing_10_0_1
 from sods_packages.imported.nix_System_IO_Packaging import nix_System_IO_Packaging
 from sods_packages.imported.nix_System_IO_Pipelines import nix_System_IO_Pipelines
 from sods_packages.imported.nix_System_IO_Pipelines_10_0_10 import nix_System_IO_Pipelines_10_0_10
 from sods_packages.imported.nix_System_IO_Ports import nix_System_IO_Ports
 from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt import nix_System_IdentityModel_Tokens_Jwt
+from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_8_17_0 import nix_System_IdentityModel_Tokens_Jwt_8_17_0
 from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_8_22_0 import nix_System_IdentityModel_Tokens_Jwt_8_22_0
 from sods_packages.imported.nix_System_Linq import nix_System_Linq
 from sods_packages.imported.nix_System_Linq_4_3_0 import nix_System_Linq_4_3_0
@@ -1289,6 +1323,7 @@ from sods_packages.imported.nix_System_Management_7_0_2 import nix_System_Manage
 from sods_packages.imported.nix_System_Memory import nix_System_Memory
 from sods_packages.imported.nix_System_Memory_4_5_5 import nix_System_Memory_4_5_5
 from sods_packages.imported.nix_System_Memory_Data import nix_System_Memory_Data
+from sods_packages.imported.nix_System_Memory_Data_8_0_1 import nix_System_Memory_Data_8_0_1
 from sods_packages.imported.nix_System_Net_Http import nix_System_Net_Http
 from sods_packages.imported.nix_System_Net_Http_4_3_0 import nix_System_Net_Http_4_3_0
 from sods_packages.imported.nix_System_Net_NameResolution import nix_System_Net_NameResolution
@@ -1300,6 +1335,7 @@ from sods_packages.imported.nix_System_Net_Sockets_4_3_0 import nix_System_Net_S
 from sods_packages.imported.nix_System_Net_WebHeaderCollection import nix_System_Net_WebHeaderCollection
 from sods_packages.imported.nix_System_Net_WebSockets import nix_System_Net_WebSockets
 from sods_packages.imported.nix_System_Numerics_Tensors import nix_System_Numerics_Tensors
+from sods_packages.imported.nix_System_Numerics_Tensors_10_0_5 import nix_System_Numerics_Tensors_10_0_5
 from sods_packages.imported.nix_System_Numerics_Vectors import nix_System_Numerics_Vectors
 from sods_packages.imported.nix_System_Numerics_Vectors_4_5_0 import nix_System_Numerics_Vectors_4_5_0
 from sods_packages.imported.nix_System_ObjectModel import nix_System_ObjectModel
@@ -1367,6 +1403,7 @@ from sods_packages.imported.nix_System_Security_Cryptography_Primitives import n
 from sods_packages.imported.nix_System_Security_Cryptography_Primitives_4_3_0 import nix_System_Security_Cryptography_Primitives_4_3_0
 from sods_packages.imported.nix_System_Security_Cryptography_ProtectedData import nix_System_Security_Cryptography_ProtectedData
 from sods_packages.imported.nix_System_Security_Cryptography_ProtectedData_10_0_11 import nix_System_Security_Cryptography_ProtectedData_10_0_11
+from sods_packages.imported.nix_System_Security_Cryptography_ProtectedData_4_5_0 import nix_System_Security_Cryptography_ProtectedData_4_5_0
 from sods_packages.imported.nix_System_Security_Cryptography_X509Certificates import nix_System_Security_Cryptography_X509Certificates
 from sods_packages.imported.nix_System_Security_Cryptography_X509Certificates_4_3_0 import nix_System_Security_Cryptography_X509Certificates_4_3_0
 from sods_packages.imported.nix_System_Security_Cryptography_Xml import nix_System_Security_Cryptography_Xml
@@ -6017,6 +6054,7 @@ from sods_packages.imported.nix_discover_overlay import nix_discover_overlay
 from sods_packages.imported.nix_disfetch import nix_disfetch
 from sods_packages.imported.nix_disk_filltest import nix_disk_filltest
 from sods_packages.imported.nix_disk_indicator import nix_disk_indicator
+from sods_packages.imported.nix_diskann_garnet import nix_diskann_garnet
 from sods_packages.imported.nix_diskbloom import nix_diskbloom
 from sods_packages.imported.nix_diskcache import nix_diskcache
 from sods_packages.imported.nix_diskgraph import nix_diskgraph
@@ -8173,6 +8211,28 @@ from sods_packages.imported.nix_gammastep import nix_gammastep
 from sods_packages.imported.nix_gammu import nix_gammu
 from sods_packages.imported.nix_gams import nix_gams
 from sods_packages.imported.nix_gancio import nix_gancio
+from sods_packages.imported.nix_gandom_fonts import nix_gandom_fonts
+from sods_packages.imported.nix_ganttproject_bin import nix_ganttproject_bin
+from sods_packages.imported.nix_gap import nix_gap
+from sods_packages.imported.nix_gapcast import nix_gapcast
+from sods_packages.imported.nix_gaphor import nix_gaphor
+from sods_packages.imported.nix_gapless import nix_gapless
+from sods_packages.imported.nix_gappa import nix_gappa
+from sods_packages.imported.nix_garage import nix_garage
+from sods_packages.imported.nix_garage_webadmin import nix_garage_webadmin
+from sods_packages.imported.nix_garamond_libre import nix_garamond_libre
+from sods_packages.imported.nix_garble import nix_garble
+from sods_packages.imported.nix_garcon import nix_garcon
+from sods_packages.imported.nix_garden_of_coloured_lights import nix_garden_of_coloured_lights
+from sods_packages.imported.nix_gardendevd import nix_gardendevd
+from sods_packages.imported.nix_gargoyle import nix_gargoyle
+from sods_packages.imported.nix_garm import nix_garm
+from sods_packages.imported.nix_garm_provider_incus import nix_garm_provider_incus
+from sods_packages.imported.nix_garm_reconcile import nix_garm_reconcile
+from sods_packages.imported.nix_garmin_grafana import nix_garmin_grafana
+from sods_packages.imported.nix_garmindb import nix_garmindb
+from sods_packages.imported.nix_garnet import nix_garnet
+from sods_packages.imported.nix_gash import nix_gash
 from sods_packages.imported.nix_gast import nix_gast
 from sods_packages.imported.nix_gattlib import nix_gattlib
 from sods_packages.imported.nix_gavl import nix_gavl
@@ -9303,6 +9363,7 @@ from sods_packages.imported.nix_libxdamage import nix_libxdamage
 from sods_packages.imported.nix_libxdg_basedir import nix_libxdg_basedir
 from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
 from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libxfce4ui import nix_libxfce4ui
 from sods_packages.imported.nix_libxfce4util import nix_libxfce4util
 from sods_packages.imported.nix_libxfce4windowing import nix_libxfce4windowing
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
@@ -11663,6 +11724,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Azure.Bicep.Types.K8s', nix_Azure_Bicep_Types_K8s),
   ('Azure.Containers.ContainerRegistry', nix_Azure_Containers_ContainerRegistry),
   ('Azure.Core', nix_Azure_Core),
+  ('Azure.Core-1.49.0', nix_Azure_Core_1_49_0),
   ('Azure.Deployments.Core', nix_Azure_Deployments_Core),
   ('Azure.Deployments.DiffEngine', nix_Azure_Deployments_DiffEngine),
   ('Azure.Deployments.Engine', nix_Azure_Deployments_Engine),
@@ -11674,12 +11736,15 @@ PACKAGES: Map[str, Package] = Map([
   ('Azure.Deployments.ResourceMetadata', nix_Azure_Deployments_ResourceMetadata),
   ('Azure.Deployments.Templates', nix_Azure_Deployments_Templates),
   ('Azure.Identity', nix_Azure_Identity),
+  ('Azure.Identity-1.17.0', nix_Azure_Identity_1_17_0),
   ('Azure.ResourceManager', nix_Azure_ResourceManager),
   ('Azure.ResourceManager.ResourceGraph', nix_Azure_ResourceManager_ResourceGraph),
   ('Azure.ResourceManager.Resources', nix_Azure_ResourceManager_Resources),
   ('Azure.Security.KeyVault.Secrets', nix_Azure_Security_KeyVault_Secrets),
   ('Azure.Storage.Blobs', nix_Azure_Storage_Blobs),
+  ('Azure.Storage.Blobs-12.27.0', nix_Azure_Storage_Blobs_12_27_0),
   ('Azure.Storage.Common', nix_Azure_Storage_Common),
+  ('Azure.Storage.Common-12.26.0', nix_Azure_Storage_Common_12_26_0),
   ('B-C', nix_B_C),
   ('B-COW', nix_B_COW),
   ('B-Flags', nix_B_Flags),
@@ -12120,6 +12185,7 @@ PACKAGES: Map[str, Package] = Map([
   ('K4os.Compression.LZ4', nix_K4os_Compression_LZ4),
   ('KDSingleApplication', nix_KDSingleApplication),
   ('KeraLua', nix_KeraLua),
+  ('KeraLua-1.4.9', nix_KeraLua_1_4_9),
   ('LNURL', nix_LNURL),
   ('LPCNet', nix_LPCNet),
   ('LWP-MediaTypes', nix_LWP_MediaTypes),
@@ -12196,6 +12262,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Azure.Cosmos', nix_Microsoft_Azure_Cosmos),
   ('Microsoft.Bcl.AsyncInterfaces', nix_Microsoft_Bcl_AsyncInterfaces),
   ('Microsoft.Bcl.AsyncInterfaces-10.0.10', nix_Microsoft_Bcl_AsyncInterfaces_10_0_10),
+  ('Microsoft.Bcl.AsyncInterfaces-8.0.0', nix_Microsoft_Bcl_AsyncInterfaces_8_0_0),
   ('Microsoft.Bcl.Cryptography', nix_Microsoft_Bcl_Cryptography),
   ('Microsoft.Bcl.HashCode', nix_Microsoft_Bcl_HashCode),
   ('Microsoft.Bcl.Memory', nix_Microsoft_Bcl_Memory),
@@ -12249,8 +12316,11 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Extensions.Caching.Abstractions', nix_Microsoft_Extensions_Caching_Abstractions),
   ('Microsoft.Extensions.Caching.Memory', nix_Microsoft_Extensions_Caching_Memory),
   ('Microsoft.Extensions.Configuration', nix_Microsoft_Extensions_Configuration),
+  ('Microsoft.Extensions.Configuration-10.0.5', nix_Microsoft_Extensions_Configuration_10_0_5),
   ('Microsoft.Extensions.Configuration.Abstractions', nix_Microsoft_Extensions_Configuration_Abstractions),
+  ('Microsoft.Extensions.Configuration.Abstractions-10.0.5', nix_Microsoft_Extensions_Configuration_Abstractions_10_0_5),
   ('Microsoft.Extensions.Configuration.Binder', nix_Microsoft_Extensions_Configuration_Binder),
+  ('Microsoft.Extensions.Configuration.Binder-10.0.5', nix_Microsoft_Extensions_Configuration_Binder_10_0_5),
   ('Microsoft.Extensions.Configuration.CommandLine', nix_Microsoft_Extensions_Configuration_CommandLine),
   ('Microsoft.Extensions.Configuration.EnvironmentVariables', nix_Microsoft_Extensions_Configuration_EnvironmentVariables),
   ('Microsoft.Extensions.Configuration.FileExtensions', nix_Microsoft_Extensions_Configuration_FileExtensions),
@@ -12259,8 +12329,10 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Extensions.Configuration.UserSecrets', nix_Microsoft_Extensions_Configuration_UserSecrets),
   ('Microsoft.Extensions.DependencyInjection', nix_Microsoft_Extensions_DependencyInjection),
   ('Microsoft.Extensions.DependencyInjection-10.0.11', nix_Microsoft_Extensions_DependencyInjection_10_0_11),
+  ('Microsoft.Extensions.DependencyInjection-10.0.5', nix_Microsoft_Extensions_DependencyInjection_10_0_5),
   ('Microsoft.Extensions.DependencyInjection.Abstractions', nix_Microsoft_Extensions_DependencyInjection_Abstractions),
   ('Microsoft.Extensions.DependencyInjection.Abstractions-10.0.11', nix_Microsoft_Extensions_DependencyInjection_Abstractions_10_0_11),
+  ('Microsoft.Extensions.DependencyInjection.Abstractions-10.0.5', nix_Microsoft_Extensions_DependencyInjection_Abstractions_10_0_5),
   ('Microsoft.Extensions.DependencyModel', nix_Microsoft_Extensions_DependencyModel),
   ('Microsoft.Extensions.Diagnostics', nix_Microsoft_Extensions_Diagnostics),
   ('Microsoft.Extensions.Diagnostics.Abstractions', nix_Microsoft_Extensions_Diagnostics_Abstractions),
@@ -12275,36 +12347,54 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Extensions.Http.Polly', nix_Microsoft_Extensions_Http_Polly),
   ('Microsoft.Extensions.Logging', nix_Microsoft_Extensions_Logging),
   ('Microsoft.Extensions.Logging-10.0.11', nix_Microsoft_Extensions_Logging_10_0_11),
+  ('Microsoft.Extensions.Logging-10.0.5', nix_Microsoft_Extensions_Logging_10_0_5),
   ('Microsoft.Extensions.Logging.Abstractions', nix_Microsoft_Extensions_Logging_Abstractions),
   ('Microsoft.Extensions.Logging.Abstractions-10.0.11', nix_Microsoft_Extensions_Logging_Abstractions_10_0_11),
+  ('Microsoft.Extensions.Logging.Abstractions-10.0.5', nix_Microsoft_Extensions_Logging_Abstractions_10_0_5),
   ('Microsoft.Extensions.Logging.Abstractions-8.0.0', nix_Microsoft_Extensions_Logging_Abstractions_8_0_0),
+  ('Microsoft.Extensions.Logging.Abstractions-8.0.3', nix_Microsoft_Extensions_Logging_Abstractions_8_0_3),
   ('Microsoft.Extensions.Logging.Configuration', nix_Microsoft_Extensions_Logging_Configuration),
+  ('Microsoft.Extensions.Logging.Configuration-10.0.5', nix_Microsoft_Extensions_Logging_Configuration_10_0_5),
   ('Microsoft.Extensions.Logging.Console', nix_Microsoft_Extensions_Logging_Console),
+  ('Microsoft.Extensions.Logging.Console-10.0.5', nix_Microsoft_Extensions_Logging_Console_10_0_5),
   ('Microsoft.Extensions.Logging.Debug', nix_Microsoft_Extensions_Logging_Debug),
   ('Microsoft.Extensions.Logging.EventLog', nix_Microsoft_Extensions_Logging_EventLog),
   ('Microsoft.Extensions.Logging.EventSource', nix_Microsoft_Extensions_Logging_EventSource),
   ('Microsoft.Extensions.ObjectPool', nix_Microsoft_Extensions_ObjectPool),
   ('Microsoft.Extensions.Options', nix_Microsoft_Extensions_Options),
   ('Microsoft.Extensions.Options-10.0.11', nix_Microsoft_Extensions_Options_10_0_11),
+  ('Microsoft.Extensions.Options-10.0.5', nix_Microsoft_Extensions_Options_10_0_5),
   ('Microsoft.Extensions.Options.ConfigurationExtensions', nix_Microsoft_Extensions_Options_ConfigurationExtensions),
+  ('Microsoft.Extensions.Options.ConfigurationExtensions-10.0.5', nix_Microsoft_Extensions_Options_ConfigurationExtensions_10_0_5),
   ('Microsoft.Extensions.Primitives', nix_Microsoft_Extensions_Primitives),
   ('Microsoft.Extensions.Primitives-10.0.11', nix_Microsoft_Extensions_Primitives_10_0_11),
+  ('Microsoft.Extensions.Primitives-10.0.5', nix_Microsoft_Extensions_Primitives_10_0_5),
   ('Microsoft.IO.RecyclableMemoryStream', nix_Microsoft_IO_RecyclableMemoryStream),
   ('Microsoft.Identity.Abstractions', nix_Microsoft_Identity_Abstractions),
   ('Microsoft.Identity.Client', nix_Microsoft_Identity_Client),
+  ('Microsoft.Identity.Client-4.76.0', nix_Microsoft_Identity_Client_4_76_0),
   ('Microsoft.Identity.Client.Broker', nix_Microsoft_Identity_Client_Broker),
   ('Microsoft.Identity.Client.Extensions.Msal', nix_Microsoft_Identity_Client_Extensions_Msal),
+  ('Microsoft.Identity.Client.Extensions.Msal-4.76.0', nix_Microsoft_Identity_Client_Extensions_Msal_4_76_0),
   ('Microsoft.Identity.Client.NativeInterop', nix_Microsoft_Identity_Client_NativeInterop),
   ('Microsoft.IdentityModel.Abstractions', nix_Microsoft_IdentityModel_Abstractions),
+  ('Microsoft.IdentityModel.Abstractions-6.35.0', nix_Microsoft_IdentityModel_Abstractions_6_35_0),
+  ('Microsoft.IdentityModel.Abstractions-8.17.0', nix_Microsoft_IdentityModel_Abstractions_8_17_0),
   ('Microsoft.IdentityModel.Abstractions-8.22.0', nix_Microsoft_IdentityModel_Abstractions_8_22_0),
   ('Microsoft.IdentityModel.JsonWebTokens', nix_Microsoft_IdentityModel_JsonWebTokens),
+  ('Microsoft.IdentityModel.JsonWebTokens-8.17.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0),
   ('Microsoft.IdentityModel.JsonWebTokens-8.22.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_22_0),
   ('Microsoft.IdentityModel.Logging', nix_Microsoft_IdentityModel_Logging),
+  ('Microsoft.IdentityModel.Logging-8.17.0', nix_Microsoft_IdentityModel_Logging_8_17_0),
   ('Microsoft.IdentityModel.Logging-8.22.0', nix_Microsoft_IdentityModel_Logging_8_22_0),
   ('Microsoft.IdentityModel.Protocols', nix_Microsoft_IdentityModel_Protocols),
+  ('Microsoft.IdentityModel.Protocols-8.17.0', nix_Microsoft_IdentityModel_Protocols_8_17_0),
   ('Microsoft.IdentityModel.Protocols.OpenIdConnect', nix_Microsoft_IdentityModel_Protocols_OpenIdConnect),
+  ('Microsoft.IdentityModel.Protocols.OpenIdConnect-8.17.0', nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_17_0),
   ('Microsoft.IdentityModel.Tokens', nix_Microsoft_IdentityModel_Tokens),
+  ('Microsoft.IdentityModel.Tokens-8.17.0', nix_Microsoft_IdentityModel_Tokens_8_17_0),
   ('Microsoft.IdentityModel.Tokens-8.22.0', nix_Microsoft_IdentityModel_Tokens_8_22_0),
+  ('Microsoft.IdentityModel.Validators', nix_Microsoft_IdentityModel_Validators),
   ('Microsoft.NET.HostModel', nix_Microsoft_NET_HostModel),
   ('Microsoft.NET.ILLink.Tasks', nix_Microsoft_NET_ILLink_Tasks),
   ('Microsoft.NET.StringTools', nix_Microsoft_NET_StringTools),
@@ -12361,6 +12451,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.VisualStudio.SolutionPersistence', nix_Microsoft_VisualStudio_SolutionPersistence),
   ('Microsoft.VisualStudio.Threading', nix_Microsoft_VisualStudio_Threading),
   ('Microsoft.VisualStudio.Threading.Analyzers', nix_Microsoft_VisualStudio_Threading_Analyzers),
+  ('Microsoft.VisualStudio.Threading.Analyzers-17.14.15', nix_Microsoft_VisualStudio_Threading_Analyzers_17_14_15),
   ('Microsoft.VisualStudio.Threading.Only', nix_Microsoft_VisualStudio_Threading_Only),
   ('Microsoft.VisualStudio.Validation', nix_Microsoft_VisualStudio_Validation),
   ('Microsoft.VisualStudioEng.MicroBuild.Core', nix_Microsoft_VisualStudioEng_MicroBuild_Core),
@@ -12717,6 +12808,8 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Buffers-4.3.0', nix_System_Buffers_4_3_0),
   ('System.Buffers-4.5.1', nix_System_Buffers_4_5_1),
   ('System.ClientModel', nix_System_ClientModel),
+  ('System.ClientModel-1.7.0', nix_System_ClientModel_1_7_0),
+  ('System.ClientModel-1.8.0', nix_System_ClientModel_1_8_0),
   ('System.CodeDom', nix_System_CodeDom),
   ('System.CodeDom-7.0.0', nix_System_CodeDom_7_0_0),
   ('System.Collections', nix_System_Collections),
@@ -12789,11 +12882,13 @@ PACKAGES: Map[str, Package] = Map([
   ('System.IO.FileSystem.AccessControl', nix_System_IO_FileSystem_AccessControl),
   ('System.IO.FileSystem.Primitives', nix_System_IO_FileSystem_Primitives),
   ('System.IO.Hashing', nix_System_IO_Hashing),
+  ('System.IO.Hashing-10.0.1', nix_System_IO_Hashing_10_0_1),
   ('System.IO.Packaging', nix_System_IO_Packaging),
   ('System.IO.Pipelines', nix_System_IO_Pipelines),
   ('System.IO.Pipelines-10.0.10', nix_System_IO_Pipelines_10_0_10),
   ('System.IO.Ports', nix_System_IO_Ports),
   ('System.IdentityModel.Tokens.Jwt', nix_System_IdentityModel_Tokens_Jwt),
+  ('System.IdentityModel.Tokens.Jwt-8.17.0', nix_System_IdentityModel_Tokens_Jwt_8_17_0),
   ('System.IdentityModel.Tokens.Jwt-8.22.0', nix_System_IdentityModel_Tokens_Jwt_8_22_0),
   ('System.Linq', nix_System_Linq),
   ('System.Linq-4.3.0', nix_System_Linq_4_3_0),
@@ -12805,6 +12900,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Memory', nix_System_Memory),
   ('System.Memory-4.5.5', nix_System_Memory_4_5_5),
   ('System.Memory.Data', nix_System_Memory_Data),
+  ('System.Memory.Data-8.0.1', nix_System_Memory_Data_8_0_1),
   ('System.Net.Http', nix_System_Net_Http),
   ('System.Net.Http-4.3.0', nix_System_Net_Http_4_3_0),
   ('System.Net.NameResolution', nix_System_Net_NameResolution),
@@ -12816,6 +12912,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Net.WebHeaderCollection', nix_System_Net_WebHeaderCollection),
   ('System.Net.WebSockets', nix_System_Net_WebSockets),
   ('System.Numerics.Tensors', nix_System_Numerics_Tensors),
+  ('System.Numerics.Tensors-10.0.5', nix_System_Numerics_Tensors_10_0_5),
   ('System.Numerics.Vectors', nix_System_Numerics_Vectors),
   ('System.Numerics.Vectors-4.5.0', nix_System_Numerics_Vectors_4_5_0),
   ('System.ObjectModel', nix_System_ObjectModel),
@@ -12883,6 +12980,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Security.Cryptography.Primitives-4.3.0', nix_System_Security_Cryptography_Primitives_4_3_0),
   ('System.Security.Cryptography.ProtectedData', nix_System_Security_Cryptography_ProtectedData),
   ('System.Security.Cryptography.ProtectedData-10.0.11', nix_System_Security_Cryptography_ProtectedData_10_0_11),
+  ('System.Security.Cryptography.ProtectedData-4.5.0', nix_System_Security_Cryptography_ProtectedData_4_5_0),
   ('System.Security.Cryptography.X509Certificates', nix_System_Security_Cryptography_X509Certificates),
   ('System.Security.Cryptography.X509Certificates-4.3.0', nix_System_Security_Cryptography_X509Certificates_4_3_0),
   ('System.Security.Cryptography.Xml', nix_System_Security_Cryptography_Xml),
@@ -17533,6 +17631,7 @@ PACKAGES: Map[str, Package] = Map([
   ('disfetch', nix_disfetch),
   ('disk-filltest', nix_disk_filltest),
   ('disk-indicator', nix_disk_indicator),
+  ('diskann-garnet', nix_diskann_garnet),
   ('diskbloom', nix_diskbloom),
   ('diskcache', nix_diskcache),
   ('diskgraph', nix_diskgraph),
@@ -19689,6 +19788,28 @@ PACKAGES: Map[str, Package] = Map([
   ('gammu', nix_gammu),
   ('gams', nix_gams),
   ('gancio', nix_gancio),
+  ('gandom-fonts', nix_gandom_fonts),
+  ('ganttproject-bin', nix_ganttproject_bin),
+  ('gap', nix_gap),
+  ('gapcast', nix_gapcast),
+  ('gaphor', nix_gaphor),
+  ('gapless', nix_gapless),
+  ('gappa', nix_gappa),
+  ('garage', nix_garage),
+  ('garage-webadmin', nix_garage_webadmin),
+  ('garamond-libre', nix_garamond_libre),
+  ('garble', nix_garble),
+  ('garcon', nix_garcon),
+  ('garden-of-coloured-lights', nix_garden_of_coloured_lights),
+  ('gardendevd', nix_gardendevd),
+  ('gargoyle', nix_gargoyle),
+  ('garm', nix_garm),
+  ('garm-provider-incus', nix_garm_provider_incus),
+  ('garm-reconcile', nix_garm_reconcile),
+  ('garmin-grafana', nix_garmin_grafana),
+  ('garmindb', nix_garmindb),
+  ('garnet', nix_garnet),
+  ('gash', nix_gash),
   ('gast', nix_gast),
   ('gattlib', nix_gattlib),
   ('gavl', nix_gavl),
@@ -20819,6 +20940,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxdg-basedir', nix_libxdg_basedir),
   ('libxdmcp', nix_libxdmcp),
   ('libxext', nix_libxext),
+  ('libxfce4ui', nix_libxfce4ui),
   ('libxfce4util', nix_libxfce4util),
   ('libxfce4windowing', nix_libxfce4windowing),
   ('libxfixes', nix_libxfixes),
