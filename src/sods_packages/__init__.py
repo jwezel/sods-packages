@@ -355,6 +355,7 @@ from sods_packages.imported.nix_File_Listing import nix_File_Listing
 from sods_packages.imported.nix_File_Next import nix_File_Next
 from sods_packages.imported.nix_File_ReadBackwards import nix_File_ReadBackwards
 from sods_packages.imported.nix_File_Remove import nix_File_Remove
+from sods_packages.imported.nix_File_Rename import nix_File_Rename
 from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
 from sods_packages.imported.nix_File_ShareDir_Install import nix_File_ShareDir_Install
 from sods_packages.imported.nix_File_Slurp import nix_File_Slurp
@@ -7298,11 +7299,31 @@ from sods_packages.imported.nix_fieldslib import nix_fieldslib
 from sods_packages.imported.nix_fierce import nix_fierce
 from sods_packages.imported.nix_fig2dev import nix_fig2dev
 from sods_packages.imported.nix_figlet import nix_figlet
+from sods_packages.imported.nix_figma_agent import nix_figma_agent
+from sods_packages.imported.nix_figma_linux import nix_figma_linux
+from sods_packages.imported.nix_figtree import nix_figtree
+from sods_packages.imported.nix_figurine import nix_figurine
+from sods_packages.imported.nix_fiji import nix_fiji
+from sods_packages.imported.nix_fil_plugins import nix_fil_plugins
 from sods_packages.imported.nix_file_embed import nix_file_embed
+from sods_packages.imported.nix_file_roller import nix_file_roller
+from sods_packages.imported.nix_filebeat import nix_filebeat
+from sods_packages.imported.nix_filebench import nix_filebench
+from sods_packages.imported.nix_filebot import nix_filebot
+from sods_packages.imported.nix_filebrowser import nix_filebrowser
+from sods_packages.imported.nix_filebrowser_quantum import nix_filebrowser_quantum
 from sods_packages.imported.nix_filecheck import nix_filecheck
+from sods_packages.imported.nix_filegive import nix_filegive
+from sods_packages.imported.nix_fileinfo import nix_fileinfo
 from sods_packages.imported.nix_filelock import nix_filelock
 from sods_packages.imported.nix_filemanip import nix_filemanip
+from sods_packages.imported.nix_filen_cli import nix_filen_cli
+from sods_packages.imported.nix_filen_desktop import nix_filen_desktop
 from sods_packages.imported.nix_filepattern import nix_filepattern
+from sods_packages.imported.nix_files_cli import nix_files_cli
+from sods_packages.imported.nix_files_to_prompt import nix_files_to_prompt
+from sods_packages.imported.nix_filesender import nix_filesender
+from sods_packages.imported.nix_fileshare import nix_fileshare
 from sods_packages.imported.nix_filesystem import nix_filesystem
 from sods_packages.imported.nix_filetype import nix_filetype
 from sods_packages.imported.nix_filtrable import nix_filtrable
@@ -8228,6 +8249,7 @@ from sods_packages.imported.nix_libmaxminddb import nix_libmaxminddb
 from sods_packages.imported.nix_libmbim import nix_libmbim
 from sods_packages.imported.nix_libmcfp import nix_libmcfp
 from sods_packages.imported.nix_libmd import nix_libmd
+from sods_packages.imported.nix_libmediainfo import nix_libmediainfo
 from sods_packages.imported.nix_libmemcached import nix_libmemcached
 from sods_packages.imported.nix_libmeshb import nix_libmeshb
 from sods_packages.imported.nix_libmicrodns import nix_libmicrodns
@@ -10930,6 +10952,7 @@ PACKAGES: Map[str, Package] = Map([
   ('File-Next', nix_File_Next),
   ('File-ReadBackwards', nix_File_ReadBackwards),
   ('File-Remove', nix_File_Remove),
+  ('File-Rename', nix_File_Rename),
   ('File-ShareDir', nix_File_ShareDir),
   ('File-ShareDir-Install', nix_File_ShareDir_Install),
   ('File-Slurp', nix_File_Slurp),
@@ -17873,11 +17896,31 @@ PACKAGES: Map[str, Package] = Map([
   ('fierce', nix_fierce),
   ('fig2dev', nix_fig2dev),
   ('figlet', nix_figlet),
+  ('figma-agent', nix_figma_agent),
+  ('figma-linux', nix_figma_linux),
+  ('figtree', nix_figtree),
+  ('figurine', nix_figurine),
+  ('fiji', nix_fiji),
+  ('fil-plugins', nix_fil_plugins),
   ('file-embed', nix_file_embed),
+  ('file-roller', nix_file_roller),
+  ('filebeat', nix_filebeat),
+  ('filebench', nix_filebench),
+  ('filebot', nix_filebot),
+  ('filebrowser', nix_filebrowser),
+  ('filebrowser-quantum', nix_filebrowser_quantum),
   ('filecheck', nix_filecheck),
+  ('filegive', nix_filegive),
+  ('fileinfo', nix_fileinfo),
   ('filelock', nix_filelock),
   ('filemanip', nix_filemanip),
+  ('filen-cli', nix_filen_cli),
+  ('filen-desktop', nix_filen_desktop),
   ('filepattern', nix_filepattern),
+  ('files-cli', nix_files_cli),
+  ('files-to-prompt', nix_files_to_prompt),
+  ('filesender', nix_filesender),
+  ('fileshare', nix_fileshare),
   ('filesystem', nix_filesystem),
   ('filetype', nix_filetype),
   ('filtrable', nix_filtrable),
@@ -18803,6 +18846,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmbim', nix_libmbim),
   ('libmcfp', nix_libmcfp),
   ('libmd', nix_libmd),
+  ('libmediainfo', nix_libmediainfo),
   ('libmemcached', nix_libmemcached),
   ('libmeshb', nix_libmeshb),
   ('libmicrodns', nix_libmicrodns),

@@ -4,8 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import setuptools_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_poetry_core import nix_poetry_core
 
 nix_filecheck = package(
   name='filecheck',
@@ -19,10 +17,6 @@ nix_filecheck = package(
   ),
   build_system=setuptools_build_system,
   outputs=('out', 'dist'),
-  inputs=(
-    nix_python3,
-    nix_poetry_core,
-  ),
   impure_host_toolchain=True,
   synopsis='Python-native clone of LLVMs FileCheck tool',
   home_page='https://github.com/antonlydike/filecheck',
