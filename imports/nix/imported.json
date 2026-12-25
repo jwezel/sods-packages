@@ -54169,6 +54169,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_geoipupdate"
   },
+  "geolite-legacy": {
+    "attr": "geolite-legacy",
+    "module": "nix_geolite_legacy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_geolite_legacy"
+  },
   "geomcpp": {
     "attr": "geomcpp",
     "module": "nix_geomcpp",

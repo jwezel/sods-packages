@@ -8837,6 +8837,7 @@ from sods_packages.imported.nix_geoip_1_3_2 import nix_geoip_1_3_2
 from sods_packages.imported.nix_geoip_tools import nix_geoip_tools
 from sods_packages.imported.nix_geoip2 import nix_geoip2
 from sods_packages.imported.nix_geoipupdate import nix_geoipupdate
+from sods_packages.imported.nix_geolite_legacy import nix_geolite_legacy
 from sods_packages.imported.nix_geomcpp import nix_geomcpp
 from sods_packages.imported.nix_geomet import nix_geomet
 from sods_packages.imported.nix_geonkick import nix_geonkick
@@ -22478,6 +22479,7 @@ PACKAGES: Map[str, Package] = Map([
   ('geoip-tools', nix_geoip_tools),
   ('geoip2', nix_geoip2),
   ('geoipupdate', nix_geoipupdate),
+  ('geolite-legacy', nix_geolite_legacy),
   ('geomcpp', nix_geomcpp),
   ('geomet', nix_geomet),
   ('geonkick', nix_geonkick),
