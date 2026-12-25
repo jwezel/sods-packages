@@ -14,7 +14,6 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_libsysprof_capture import nix_libsysprof_capture
 from sods_packages.imported.nix_elfutils import nix_elfutils
-from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_docutils import nix_docutils
@@ -43,7 +42,6 @@ nix_glib = package(
     nix_gettext,
     nix_libsysprof_capture,
     nix_elfutils,
-    nix_gobject_introspection_wrapped,
     nix_bash_interactive,
     nix_gi_docgen,
     nix_docutils,

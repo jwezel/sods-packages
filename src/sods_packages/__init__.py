@@ -7421,6 +7421,7 @@ from sods_packages.imported.nix_fastjet_contrib import nix_fastjet_contrib
 from sods_packages.imported.nix_fastjsonschema import nix_fastjsonschema
 from sods_packages.imported.nix_fastlane import nix_fastlane
 from sods_packages.imported.nix_fastly import nix_fastly
+from sods_packages.imported.nix_fastmail_desktop import nix_fastmail_desktop
 from sods_packages.imported.nix_fastmod import nix_fastmod
 from sods_packages.imported.nix_fastnetmon_advanced import nix_fastnetmon_advanced
 from sods_packages.imported.nix_fastnlo_toolkit import nix_fastnlo_toolkit
@@ -19886,6 +19887,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fastjsonschema', nix_fastjsonschema),
   ('fastlane', nix_fastlane),
   ('fastly', nix_fastly),
+  ('fastmail-desktop', nix_fastmail_desktop),
   ('fastmod', nix_fastmod),
   ('fastnetmon-advanced', nix_fastnetmon_advanced),
   ('fastnlo-toolkit', nix_fastnlo_toolkit),
