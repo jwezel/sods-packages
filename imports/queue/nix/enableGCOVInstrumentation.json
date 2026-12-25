@@ -1,0 +1,49 @@
+{
+  "attr": "enableGCOVInstrumentation",
+  "error": "enable-gcov-instrumentation-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "enable-gcov-instrumentation-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/gjb6f07idz72qaq00nchb1xiy1681l4w-enable-gcov-instrumentation-hook.drv": {
+        "attr": "enable-gcov-instrumentation-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/gjb6f07idz72qaq00nchb1xiy1681l4w-enable-gcov-instrumentation-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "enable-gcov-instrumentation-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "enable-gcov-instrumentation-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/gjb6f07idz72qaq00nchb1xiy1681l4w-enable-gcov-instrumentation-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "enable-gcov-instrumentation-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "enable-gcov-instrumentation-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

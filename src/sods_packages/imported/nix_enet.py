@@ -14,6 +14,7 @@ nix_enet = package(
     url='http://enet.bespin.org/download/enet-1.3.18.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Simple and robust network communication layer on top of UDP',
   home_page='http://enet.bespin.org/',

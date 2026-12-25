@@ -6467,8 +6467,27 @@ from sods_packages.imported.nix_emscripten import nix_emscripten
 from sods_packages.imported.nix_emu2 import nix_emu2
 from sods_packages.imported.nix_emuflight_configurator import nix_emuflight_configurator
 from sods_packages.imported.nix_emulsion import nix_emulsion
+from sods_packages.imported.nix_emulsion_palette import nix_emulsion_palette
+from sods_packages.imported.nix_emv import nix_emv
+from sods_packages.imported.nix_en_croissant import nix_en_croissant
+from sods_packages.imported.nix_enblend_enfuse import nix_enblend_enfuse
+from sods_packages.imported.nix_enc import nix_enc
+from sods_packages.imported.nix_enca import nix_enca
 from sods_packages.imported.nix_enchant import nix_enchant
+from sods_packages.imported.nix_enchive import nix_enchive
+from sods_packages.imported.nix_encled import nix_encled
+from sods_packages.imported.nix_encode_sans import nix_encode_sans
+from sods_packages.imported.nix_encpipe import nix_encpipe
+from sods_packages.imported.nix_encrypted_dns_server import nix_encrypted_dns_server
+from sods_packages.imported.nix_endeavour import nix_endeavour
+from sods_packages.imported.nix_endgame_singularity import nix_endgame_singularity
+from sods_packages.imported.nix_endless_sky import nix_endless_sky
+from sods_packages.imported.nix_endlessh import nix_endlessh
+from sods_packages.imported.nix_endlessh_go import nix_endlessh_go
+from sods_packages.imported.nix_endlines import nix_endlines
 from sods_packages.imported.nix_enet import nix_enet
+from sods_packages.imported.nix_engage import nix_engage
+from sods_packages.imported.nix_engauge_digitizer import nix_engauge_digitizer
 from sods_packages.imported.nix_entropy import nix_entropy
 from sods_packages.imported.nix_env_locale import nix_env_locale
 from sods_packages.imported.nix_ephemeral_port_reserve import nix_ephemeral_port_reserve
@@ -6591,6 +6610,7 @@ from sods_packages.imported.nix_fmt_11_2_0 import nix_fmt_11_2_0
 from sods_packages.imported.nix_foldl import nix_foldl
 from sods_packages.imported.nix_folks import nix_folks
 from sods_packages.imported.nix_folly import nix_folly
+from sods_packages.imported.nix_font_encodings import nix_font_encodings
 from sods_packages.imported.nix_font_util import nix_font_util
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_fontfeatures import nix_fontfeatures
@@ -7512,6 +7532,7 @@ from sods_packages.imported.nix_libparserutils import nix_libparserutils
 from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
 from sods_packages.imported.nix_libpeas import nix_libpeas
+from sods_packages.imported.nix_libpeas_1_38_1 import nix_libpeas_1_38_1
 from sods_packages.imported.nix_libphonenumber import nix_libphonenumber
 from sods_packages.imported.nix_libpipeline import nix_libpipeline
 from sods_packages.imported.nix_libpkg_config import nix_libpkg_config
@@ -7742,6 +7763,7 @@ from sods_packages.imported.nix_lndir import nix_lndir
 from sods_packages.imported.nix_localsearch import nix_localsearch
 from sods_packages.imported.nix_locket import nix_locket
 from sods_packages.imported.nix_lockfile import nix_lockfile
+from sods_packages.imported.nix_log4cpp import nix_log4cpp
 from sods_packages.imported.nix_logbook import nix_logbook
 from sods_packages.imported.nix_logfire import nix_logfire
 from sods_packages.imported.nix_logfury import nix_logfury
@@ -9490,6 +9512,7 @@ from sods_packages.imported.nix_vermin import nix_vermin
 from sods_packages.imported.nix_versioneer import nix_versioneer
 from sods_packages.imported.nix_vharfbuzz import nix_vharfbuzz
 from sods_packages.imported.nix_vid_stab import nix_vid_stab
+from sods_packages.imported.nix_vigra import nix_vigra
 from sods_packages.imported.nix_vim_full import nix_vim_full
 from sods_packages.imported.nix_vips import nix_vips
 from sods_packages.imported.nix_virglrenderer import nix_virglrenderer
@@ -16183,8 +16206,27 @@ PACKAGES: Map[str, Package] = Map([
   ('emu2', nix_emu2),
   ('emuflight-configurator', nix_emuflight_configurator),
   ('emulsion', nix_emulsion),
+  ('emulsion-palette', nix_emulsion_palette),
+  ('emv', nix_emv),
+  ('en-croissant', nix_en_croissant),
+  ('enblend-enfuse', nix_enblend_enfuse),
+  ('enc', nix_enc),
+  ('enca', nix_enca),
   ('enchant', nix_enchant),
+  ('enchive', nix_enchive),
+  ('encled', nix_encled),
+  ('encode-sans', nix_encode_sans),
+  ('encpipe', nix_encpipe),
+  ('encrypted-dns-server', nix_encrypted_dns_server),
+  ('endeavour', nix_endeavour),
+  ('endgame-singularity', nix_endgame_singularity),
+  ('endless-sky', nix_endless_sky),
+  ('endlessh', nix_endlessh),
+  ('endlessh-go', nix_endlessh_go),
+  ('endlines', nix_endlines),
   ('enet', nix_enet),
+  ('engage', nix_engage),
+  ('engauge-digitizer', nix_engauge_digitizer),
   ('entropy', nix_entropy),
   ('env-locale', nix_env_locale),
   ('ephemeral-port-reserve', nix_ephemeral_port_reserve),
@@ -16307,6 +16349,7 @@ PACKAGES: Map[str, Package] = Map([
   ('foldl', nix_foldl),
   ('folks', nix_folks),
   ('folly', nix_folly),
+  ('font-encodings', nix_font_encodings),
   ('font-util', nix_font_util),
   ('fontconfig', nix_fontconfig),
   ('fontfeatures', nix_fontfeatures),
@@ -17228,6 +17271,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libpcap', nix_libpcap),
   ('libpciaccess', nix_libpciaccess),
   ('libpeas', nix_libpeas),
+  ('libpeas-1.38.1', nix_libpeas_1_38_1),
   ('libphonenumber', nix_libphonenumber),
   ('libpipeline', nix_libpipeline),
   ('libpkg-config', nix_libpkg_config),
@@ -17458,6 +17502,7 @@ PACKAGES: Map[str, Package] = Map([
   ('localsearch', nix_localsearch),
   ('locket', nix_locket),
   ('lockfile', nix_lockfile),
+  ('log4cpp', nix_log4cpp),
   ('logbook', nix_logbook),
   ('logfire', nix_logfire),
   ('logfury', nix_logfury),
@@ -19206,6 +19251,7 @@ PACKAGES: Map[str, Package] = Map([
   ('versioneer', nix_versioneer),
   ('vharfbuzz', nix_vharfbuzz),
   ('vid.stab', nix_vid_stab),
+  ('vigra', nix_vigra),
   ('vim-full', nix_vim_full),
   ('vips', nix_vips),
   ('virglrenderer', nix_virglrenderer),

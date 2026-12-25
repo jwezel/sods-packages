@@ -11,7 +11,7 @@ from sods_packages.imported.nix_unittest_cpp import nix_unittest_cpp
 from sods_packages.imported.nix_hunspell import nix_hunspell
 from sods_packages.imported.nix_aspell import nix_aspell
 from sods_packages.imported.nix_hspell import nix_hspell
-from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 
 nix_enchant = package(
   name='enchant',
@@ -31,7 +31,7 @@ nix_enchant = package(
     nix_hunspell,
     nix_aspell,
     nix_hspell,
-    nix_glib,
+    nix_glib_2_90_1,
   ),
   impure_host_toolchain=True,
   synopsis='Generic spell checking library',
