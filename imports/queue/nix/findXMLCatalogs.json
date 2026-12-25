@@ -1,0 +1,49 @@
+{
+  "attr": "findXMLCatalogs",
+  "error": "find-xml-catalogs-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "find-xml-catalogs-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/4zj2dfrxjjhggmmr6id7fb6igcvrzlfn-find-xml-catalogs-hook.drv": {
+        "attr": "find-xml-catalogs-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/4zj2dfrxjjhggmmr6id7fb6igcvrzlfn-find-xml-catalogs-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "find-xml-catalogs-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "find-xml-catalogs-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/4zj2dfrxjjhggmmr6id7fb6igcvrzlfn-find-xml-catalogs-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "find-xml-catalogs-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "find-xml-catalogs-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

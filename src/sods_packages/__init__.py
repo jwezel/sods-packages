@@ -352,6 +352,7 @@ from sods_packages.imported.nix_File_DirList import nix_File_DirList
 from sods_packages.imported.nix_File_Find_Rule import nix_File_Find_Rule
 from sods_packages.imported.nix_File_HomeDir import nix_File_HomeDir
 from sods_packages.imported.nix_File_Listing import nix_File_Listing
+from sods_packages.imported.nix_File_MimeInfo import nix_File_MimeInfo
 from sods_packages.imported.nix_File_Next import nix_File_Next
 from sods_packages.imported.nix_File_ReadBackwards import nix_File_ReadBackwards
 from sods_packages.imported.nix_File_Remove import nix_File_Remove
@@ -535,6 +536,8 @@ from sods_packages.imported.nix_Image_ExifTool import nix_Image_ExifTool
 from sods_packages.imported.nix_Image_Magick import nix_Image_Magick
 from sods_packages.imported.nix_Importer import nix_Importer
 from sods_packages.imported.nix_IndexRange import nix_IndexRange
+from sods_packages.imported.nix_Inline import nix_Inline
+from sods_packages.imported.nix_Inline_C import nix_Inline_C
 from sods_packages.imported.nix_Instances import nix_Instances
 from sods_packages.imported.nix_IsExternalInit import nix_IsExternalInit
 from sods_packages.imported.nix_JSON import nix_JSON
@@ -946,6 +949,7 @@ from sods_packages.imported.nix_Path_Tiny import nix_Path_Tiny
 from sods_packages.imported.nix_PdfSharpCore import nix_PdfSharpCore
 from sods_packages.imported.nix_PeNet import nix_PeNet
 from sods_packages.imported.nix_PeNet_Asn1 import nix_PeNet_Asn1
+from sods_packages.imported.nix_Pegex import nix_Pegex
 from sods_packages.imported.nix_PerlIO_utf8_strict import nix_PerlIO_utf8_strict
 from sods_packages.imported.nix_PkgConfig import nix_PkgConfig
 from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
@@ -1370,6 +1374,7 @@ from sods_packages.imported.nix_Text_WrapI18N import nix_Text_WrapI18N
 from sods_packages.imported.nix_ThisAssembly_Constants import nix_ThisAssembly_Constants
 from sods_packages.imported.nix_ThisAssembly_Project import nix_ThisAssembly_Project
 from sods_packages.imported.nix_Tie_Cycle import nix_Tie_Cycle
+from sods_packages.imported.nix_Tie_IxHash import nix_Tie_IxHash
 from sods_packages.imported.nix_Time_ParseDate import nix_Time_ParseDate
 from sods_packages.imported.nix_Time_Period import nix_Time_Period
 from sods_packages.imported.nix_Time_Piece import nix_Time_Piece
@@ -1407,8 +1412,10 @@ from sods_packages.imported.nix_XML_SAX_Base import nix_XML_SAX_Base
 from sods_packages.imported.nix_XML_Writer import nix_XML_Writer
 from sods_packages.imported.nix_XS_Parse_Keyword import nix_XS_Parse_Keyword
 from sods_packages.imported.nix_XS_Parse_Sublike import nix_XS_Parse_Sublike
+from sods_packages.imported.nix_XXX import nix_XXX
 from sods_packages.imported.nix_Xaml_Behaviors import nix_Xaml_Behaviors
 from sods_packages.imported.nix_YAML_LibYAML import nix_YAML_LibYAML
+from sods_packages.imported.nix_YAML_PP import nix_YAML_PP
 from sods_packages.imported.nix_YAML_Tiny import nix_YAML_Tiny
 from sods_packages.imported.nix_YamlDotNet import nix_YamlDotNet
 from sods_packages.imported.nix_YamlDotNet_16_1_3 import nix_YamlDotNet_16_1_3
@@ -7325,9 +7332,33 @@ from sods_packages.imported.nix_files_cli import nix_files_cli
 from sods_packages.imported.nix_files_to_prompt import nix_files_to_prompt
 from sods_packages.imported.nix_filesender import nix_filesender
 from sods_packages.imported.nix_fileshare import nix_fileshare
+from sods_packages.imported.nix_fileshelter import nix_fileshelter
 from sods_packages.imported.nix_filesystem import nix_filesystem
 from sods_packages.imported.nix_filetype import nix_filetype
+from sods_packages.imported.nix_filezilla import nix_filezilla
+from sods_packages.imported.nix_filius import nix_filius
+from sods_packages.imported.nix_filmcraft import nix_filmcraft
+from sods_packages.imported.nix_filter_audio import nix_filter_audio
+from sods_packages.imported.nix_filterpath import nix_filterpath
+from sods_packages.imported.nix_filtr import nix_filtr
 from sods_packages.imported.nix_filtrable import nix_filtrable
+from sods_packages.imported.nix_filtron import nix_filtron
+from sods_packages.imported.nix_fim import nix_fim
+from sods_packages.imported.nix_fim_rs import nix_fim_rs
+from sods_packages.imported.nix_finalcut import nix_finalcut
+from sods_packages.imported.nix_finalfrontier import nix_finalfrontier
+from sods_packages.imported.nix_finalfusion_utils import nix_finalfusion_utils
+from sods_packages.imported.nix_finalmouse_udev_rules import nix_finalmouse_udev_rules
+from sods_packages.imported.nix_finamp import nix_finamp
+from sods_packages.imported.nix_find_billy import nix_find_billy
+from sods_packages.imported.nix_find_cursor import nix_find_cursor
+from sods_packages.imported.nix_findbugs import nix_findbugs
+from sods_packages.imported.nix_findent import nix_findent
+from sods_packages.imported.nix_findex import nix_findex
+from sods_packages.imported.nix_findimagedupes import nix_findimagedupes
+from sods_packages.imported.nix_findnewest import nix_findnewest
+from sods_packages.imported.nix_findomain import nix_findomain
+from sods_packages.imported.nix_findup import nix_findup
 from sods_packages.imported.nix_fingertree import nix_fingertree
 from sods_packages.imported.nix_fints import nix_fints
 from sods_packages.imported.nix_fire import nix_fire
@@ -7413,6 +7444,7 @@ from sods_packages.imported.nix_fuse import nix_fuse
 from sods_packages.imported.nix_fuzzyfinder import nix_fuzzyfinder
 from sods_packages.imported.nix_fvs2 import nix_fvs2
 from sods_packages.imported.nix_fypp import nix_fypp
+from sods_packages.imported.nix_fzssh import nix_fzssh
 from sods_packages.imported.nix_game_music_emu import nix_game_music_emu
 from sods_packages.imported.nix_gamemode import nix_gamemode
 from sods_packages.imported.nix_gamescope import nix_gamescope
@@ -7550,6 +7582,7 @@ from sods_packages.imported.nix_go_toolchain_alda import nix_go_toolchain_alda
 from sods_packages.imported.nix_go_toolchain_arduino import nix_go_toolchain_arduino
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_godot import nix_godot
+from sods_packages.imported.nix_godot_4_7_2_stable import nix_godot_4_7_2_stable
 from sods_packages.imported.nix_gom import nix_gom
 from sods_packages.imported.nix_goocanvas import nix_goocanvas
 from sods_packages.imported.nix_google_auth import nix_google_auth
@@ -8167,6 +8200,7 @@ from sods_packages.imported.nix_libff import nix_libff
 from sods_packages.imported.nix_libffcall import nix_libffcall
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libfido2 import nix_libfido2
+from sods_packages.imported.nix_libfilezilla import nix_libfilezilla
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
 from sods_packages.imported.nix_libfreeaptx import nix_libfreeaptx
 from sods_packages.imported.nix_libftdi import nix_libftdi
@@ -10441,6 +10475,7 @@ from sods_packages.imported.nix_wrapt import nix_wrapt
 from sods_packages.imported.nix_wreq import nix_wreq
 from sods_packages.imported.nix_wslay import nix_wslay
 from sods_packages.imported.nix_wsproto import nix_wsproto
+from sods_packages.imported.nix_wt import nix_wt
 from sods_packages.imported.nix_wxpython import nix_wxpython
 from sods_packages.imported.nix_wxsvg import nix_wxsvg
 from sods_packages.imported.nix_wxwidgets import nix_wxwidgets
@@ -10950,6 +10985,7 @@ PACKAGES: Map[str, Package] = Map([
   ('File-Find-Rule', nix_File_Find_Rule),
   ('File-HomeDir', nix_File_HomeDir),
   ('File-Listing', nix_File_Listing),
+  ('File-MimeInfo', nix_File_MimeInfo),
   ('File-Next', nix_File_Next),
   ('File-ReadBackwards', nix_File_ReadBackwards),
   ('File-Remove', nix_File_Remove),
@@ -11133,6 +11169,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Image-Magick', nix_Image_Magick),
   ('Importer', nix_Importer),
   ('IndexRange', nix_IndexRange),
+  ('Inline', nix_Inline),
+  ('Inline-C', nix_Inline_C),
   ('Instances', nix_Instances),
   ('IsExternalInit', nix_IsExternalInit),
   ('JSON', nix_JSON),
@@ -11544,6 +11582,7 @@ PACKAGES: Map[str, Package] = Map([
   ('PdfSharpCore', nix_PdfSharpCore),
   ('PeNet', nix_PeNet),
   ('PeNet.Asn1', nix_PeNet_Asn1),
+  ('Pegex', nix_Pegex),
   ('PerlIO-utf8_strict', nix_PerlIO_utf8_strict),
   ('PkgConfig', nix_PkgConfig),
   ('Pod-Parser', nix_Pod_Parser),
@@ -11968,6 +12007,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ThisAssembly.Constants', nix_ThisAssembly_Constants),
   ('ThisAssembly.Project', nix_ThisAssembly_Project),
   ('Tie-Cycle', nix_Tie_Cycle),
+  ('Tie-IxHash', nix_Tie_IxHash),
   ('Time-ParseDate', nix_Time_ParseDate),
   ('Time-Period', nix_Time_Period),
   ('Time-Piece', nix_Time_Piece),
@@ -12005,8 +12045,10 @@ PACKAGES: Map[str, Package] = Map([
   ('XML-Writer', nix_XML_Writer),
   ('XS-Parse-Keyword', nix_XS_Parse_Keyword),
   ('XS-Parse-Sublike', nix_XS_Parse_Sublike),
+  ('XXX', nix_XXX),
   ('Xaml.Behaviors', nix_Xaml_Behaviors),
   ('YAML-LibYAML', nix_YAML_LibYAML),
+  ('YAML-PP', nix_YAML_PP),
   ('YAML-Tiny', nix_YAML_Tiny),
   ('YamlDotNet', nix_YamlDotNet),
   ('YamlDotNet-16.1.3', nix_YamlDotNet_16_1_3),
@@ -17923,9 +17965,33 @@ PACKAGES: Map[str, Package] = Map([
   ('files-to-prompt', nix_files_to_prompt),
   ('filesender', nix_filesender),
   ('fileshare', nix_fileshare),
+  ('fileshelter', nix_fileshelter),
   ('filesystem', nix_filesystem),
   ('filetype', nix_filetype),
+  ('filezilla', nix_filezilla),
+  ('filius', nix_filius),
+  ('filmcraft', nix_filmcraft),
+  ('filter-audio', nix_filter_audio),
+  ('filterpath', nix_filterpath),
+  ('filtr', nix_filtr),
   ('filtrable', nix_filtrable),
+  ('filtron', nix_filtron),
+  ('fim', nix_fim),
+  ('fim-rs', nix_fim_rs),
+  ('finalcut', nix_finalcut),
+  ('finalfrontier', nix_finalfrontier),
+  ('finalfusion-utils', nix_finalfusion_utils),
+  ('finalmouse-udev-rules', nix_finalmouse_udev_rules),
+  ('finamp', nix_finamp),
+  ('find-billy', nix_find_billy),
+  ('find-cursor', nix_find_cursor),
+  ('findbugs', nix_findbugs),
+  ('findent', nix_findent),
+  ('findex', nix_findex),
+  ('findimagedupes', nix_findimagedupes),
+  ('findnewest', nix_findnewest),
+  ('findomain', nix_findomain),
+  ('findup', nix_findup),
   ('fingertree', nix_fingertree),
   ('fints', nix_fints),
   ('fire', nix_fire),
@@ -18011,6 +18077,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fuzzyfinder', nix_fuzzyfinder),
   ('fvs2', nix_fvs2),
   ('fypp', nix_fypp),
+  ('fzssh', nix_fzssh),
   ('game-music-emu', nix_game_music_emu),
   ('gamemode', nix_gamemode),
   ('gamescope', nix_gamescope),
@@ -18148,6 +18215,7 @@ PACKAGES: Map[str, Package] = Map([
   ('go-toolchain-arduino', nix_go_toolchain_arduino),
   ('gobject-introspection-wrapped', nix_gobject_introspection_wrapped),
   ('godot', nix_godot),
+  ('godot-4.7.2-stable', nix_godot_4_7_2_stable),
   ('gom', nix_gom),
   ('goocanvas', nix_goocanvas),
   ('google-auth', nix_google_auth),
@@ -18765,6 +18833,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libffcall', nix_libffcall),
   ('libffi', nix_libffi),
   ('libfido2', nix_libfido2),
+  ('libfilezilla', nix_libfilezilla),
   ('libfontenc', nix_libfontenc),
   ('libfreeaptx', nix_libfreeaptx),
   ('libftdi', nix_libftdi),
@@ -21039,6 +21108,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wreq', nix_wreq),
   ('wslay', nix_wslay),
   ('wsproto', nix_wsproto),
+  ('wt', nix_wt),
   ('wxpython', nix_wxpython),
   ('wxsvg', nix_wxsvg),
   ('wxwidgets', nix_wxwidgets),
