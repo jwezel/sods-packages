@@ -48689,6 +48689,9 @@
     "variable": "nix_focus_stack"
   },
   "focustimer": {
+    "aliases": [
+      "gnome-pomodoro"
+    ],
     "attr": "focustimer",
     "module": "nix_focustimer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -51005,6 +51008,12 @@
     "module": "nix_fuzzylite",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fuzzylite"
+  },
+  "fuzzywuzzy": {
+    "attr": "dependency:/nix/store/wwxcs941waxrjwmdxnxy1csich37cbj6-python3.14-fuzzywuzzy-0.18.0.drv",
+    "module": "nix_fuzzywuzzy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fuzzywuzzy"
   },
   "fverb": {
     "attr": "fverb",
@@ -56525,23 +56534,134 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnome_panel"
   },
+  "gnome-pass-search-provider": {
+    "attr": "gnome-pass-search-provider",
+    "module": "nix_gnome_pass_search_provider",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_pass_search_provider"
+  },
+  "gnome-podcasts": {
+    "attr": "gnome-podcasts",
+    "module": "nix_gnome_podcasts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_podcasts"
+  },
+  "gnome-pomodoro-watcher": {
+    "attr": "gnome-pomodoro-watcher",
+    "module": "nix_gnome_pomodoro_watcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_pomodoro_watcher"
+  },
+  "gnome-power-manager": {
+    "attr": "gnome-power-manager",
+    "module": "nix_gnome_power_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_power_manager"
+  },
+  "gnome-randr": {
+    "attr": "gnome-randr",
+    "module": "nix_gnome_randr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_randr"
+  },
   "gnome-remote-desktop": {
-    "attr": "dependency:/nix/store/j4whpsm6mq2byn3b8f3a5rm6mw3zmfqg-gnome-remote-desktop-51.0.drv",
+    "attr": "gnome-remote-desktop",
     "module": "nix_gnome_remote_desktop",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnome_remote_desktop"
   },
+  "gnome-robots": {
+    "attr": "gnome-robots",
+    "module": "nix_gnome_robots",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_robots"
+  },
+  "gnome-secrets": {
+    "attr": "gnome-secrets",
+    "module": "nix_gnome_secrets",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_secrets"
+  },
+  "gnome-session": {
+    "attr": "gnome-session",
+    "module": "nix_gnome_session",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_session"
+  },
+  "gnome-session-ctl": {
+    "attr": "gnome-session-ctl",
+    "module": "nix_gnome_session_ctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_session_ctl"
+  },
   "gnome-settings-daemon": {
-    "attr": "dependency:/nix/store/nli1vsf1ldgwm82ncvqhr0lyqf3bkgzw-gnome-settings-daemon-51.1.drv",
+    "aliases": [
+      "gnome-settings-daemon48"
+    ],
+    "attr": "gnome-settings-daemon",
     "module": "nix_gnome_settings_daemon",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnome_settings_daemon"
   },
   "gnome-shell": {
-    "attr": "dependency:/nix/store/ykljfla408z8zhbzbny23d3kcawxqdfi-gnome-shell-51.1.drv",
+    "attr": "gnome-shell",
     "module": "nix_gnome_shell",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnome_shell"
+  },
+  "gnome-shell-extensions": {
+    "attr": "gnome-shell-extensions",
+    "module": "nix_gnome_shell_extensions",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_shell_extensions"
+  },
+  "gnome-software": {
+    "attr": "gnome-software",
+    "module": "nix_gnome_software",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_software"
+  },
+  "gnome-sound-recorder": {
+    "attr": "gnome-sound-recorder",
+    "module": "nix_gnome_sound_recorder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_sound_recorder"
+  },
+  "gnome-sudoku": {
+    "attr": "gnome-sudoku",
+    "module": "nix_gnome_sudoku",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_sudoku"
+  },
+  "gnome-system-monitor": {
+    "attr": "gnome-system-monitor",
+    "module": "nix_gnome_system_monitor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_system_monitor"
+  },
+  "gnome-taquin": {
+    "attr": "gnome-taquin",
+    "module": "nix_gnome_taquin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_taquin"
+  },
+  "gnome-terminal": {
+    "attr": "gnome-terminal",
+    "module": "nix_gnome_terminal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_terminal"
+  },
+  "gnome-tetravex": {
+    "attr": "gnome-tetravex",
+    "module": "nix_gnome_tetravex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_tetravex"
+  },
+  "gnome-text-editor": {
+    "attr": "gnome-text-editor",
+    "module": "nix_gnome_text_editor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_text_editor"
   },
   "gnome-user-share": {
     "attr": "dependency:/nix/store/i0qr6h0gzvsk0bvy7ji539pfbjlvh8q1-gnome-user-share-48.3.drv",
@@ -69248,6 +69368,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyhcl"
   },
+  "pyhibp": {
+    "attr": "dependency:/nix/store/gy4p7lnbgz4wyy12932shnwqgqdfbh98-python3.14-pyhibp-4.2.0.drv",
+    "module": "nix_pyhibp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyhibp"
+  },
   "pyicu": {
     "attr": "dependency:/nix/store/lwab94s5ll3ifb8sr5g1p0cpg5y60k4g-python3.14-pyicu-2.16.2.drv",
     "module": "nix_pyicu",
@@ -69259,6 +69385,18 @@
     "module": "nix_pyjwt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyjwt"
+  },
+  "pykcs11": {
+    "attr": "dependency:/nix/store/i8a3rdl4p92yh020ld5r5cqlmq8byh95-python3.14-pykcs11-1.5.21.drv",
+    "module": "nix_pykcs11",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pykcs11"
+  },
+  "pykeepass": {
+    "attr": "dependency:/nix/store/8qmizz3hs0zrlr34426rf17lvp5daw7p-python3.14-pykeepass-4.2.0.drv",
+    "module": "nix_pykeepass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pykeepass"
   },
   "pylama": {
     "attr": "dependency:/nix/store/r09rfl7by9b9hwb1cw0swx0r4dvlqyv9-python3.14-pylama-8.4.1.drv",
@@ -70075,6 +70213,12 @@
     "module": "nix_qqc2_desktop_style",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qqc2_desktop_style"
+  },
+  "qqwing": {
+    "attr": "dependency:/nix/store/r50amy4y09dq3dyxya1zgyz3zbyncs7v-qqwing-1.3.4.drv",
+    "module": "nix_qqwing",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qqwing"
   },
   "qrcode": {
     "attr": "dependency:/nix/store/j3rgmnan21mbf7wcmi1b6xabx1l8mrd7-python3.14-qrcode-8.2.drv",
@@ -72587,6 +72731,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_soil"
   },
+  "solanum": {
+    "attr": "gnome-solanum",
+    "module": "nix_solanum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_solanum"
+  },
   "solid": {
     "attr": "dependency:/nix/store/5s6zrf12s12mfh0kmxbb7vdvx2hszmbf-solid-6.33.0.drv",
     "module": "nix_solid",
@@ -73818,6 +73968,9 @@
     "variable": "nix_teamtype"
   },
   "tecla": {
+    "aliases": [
+      "gnome-tecla"
+    ],
     "attr": "dependency:/nix/store/0g65i3kszmyg4nh5hsqh22njbhkfk2xf-tecla-51.0.drv",
     "module": "nix_tecla",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -77326,6 +77479,12 @@
     "module": "nix_zxcvbn_c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zxcvbn_c"
+  },
+  "zxcvbn-rs-py": {
+    "attr": "dependency:/nix/store/a4za6yy3b5mv387ry96bn5nfzrb79vyd-python3.14-zxcvbn-rs-py-0.3.0.drv",
+    "module": "nix_zxcvbn_rs_py",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zxcvbn_rs_py"
   },
   "zxing-cpp": {
     "attr": "dependency:/nix/store/1m0frygkyrc8q083k0py0d5snrgiyc1n-zxing-cpp-3.1.1.drv",

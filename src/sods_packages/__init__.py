@@ -8324,6 +8324,7 @@ from sods_packages.imported.nix_fuzzdb import nix_fuzzdb
 from sods_packages.imported.nix_fuzzel import nix_fuzzel
 from sods_packages.imported.nix_fuzzyfinder import nix_fuzzyfinder
 from sods_packages.imported.nix_fuzzylite import nix_fuzzylite
+from sods_packages.imported.nix_fuzzywuzzy import nix_fuzzywuzzy
 from sods_packages.imported.nix_fverb import nix_fverb
 from sods_packages.imported.nix_fvm import nix_fvm
 from sods_packages.imported.nix_fvs2 import nix_fvs2
@@ -9218,9 +9219,27 @@ from sods_packages.imported.nix_gnome_online_accounts import nix_gnome_online_ac
 from sods_packages.imported.nix_gnome_online_accounts_gtk import nix_gnome_online_accounts_gtk
 from sods_packages.imported.nix_gnome_packagekit import nix_gnome_packagekit
 from sods_packages.imported.nix_gnome_panel import nix_gnome_panel
+from sods_packages.imported.nix_gnome_pass_search_provider import nix_gnome_pass_search_provider
+from sods_packages.imported.nix_gnome_podcasts import nix_gnome_podcasts
+from sods_packages.imported.nix_gnome_pomodoro_watcher import nix_gnome_pomodoro_watcher
+from sods_packages.imported.nix_gnome_power_manager import nix_gnome_power_manager
+from sods_packages.imported.nix_gnome_randr import nix_gnome_randr
 from sods_packages.imported.nix_gnome_remote_desktop import nix_gnome_remote_desktop
+from sods_packages.imported.nix_gnome_robots import nix_gnome_robots
+from sods_packages.imported.nix_gnome_secrets import nix_gnome_secrets
+from sods_packages.imported.nix_gnome_session import nix_gnome_session
+from sods_packages.imported.nix_gnome_session_ctl import nix_gnome_session_ctl
 from sods_packages.imported.nix_gnome_settings_daemon import nix_gnome_settings_daemon
 from sods_packages.imported.nix_gnome_shell import nix_gnome_shell
+from sods_packages.imported.nix_gnome_shell_extensions import nix_gnome_shell_extensions
+from sods_packages.imported.nix_gnome_software import nix_gnome_software
+from sods_packages.imported.nix_gnome_sound_recorder import nix_gnome_sound_recorder
+from sods_packages.imported.nix_gnome_sudoku import nix_gnome_sudoku
+from sods_packages.imported.nix_gnome_system_monitor import nix_gnome_system_monitor
+from sods_packages.imported.nix_gnome_taquin import nix_gnome_taquin
+from sods_packages.imported.nix_gnome_terminal import nix_gnome_terminal
+from sods_packages.imported.nix_gnome_tetravex import nix_gnome_tetravex
+from sods_packages.imported.nix_gnome_text_editor import nix_gnome_text_editor
 from sods_packages.imported.nix_gnome_user_share import nix_gnome_user_share
 from sods_packages.imported.nix_gnome_video_effects import nix_gnome_video_effects
 from sods_packages.imported.nix_gnu_efi import nix_gnu_efi
@@ -11336,8 +11355,11 @@ from sods_packages.imported.nix_pygments import nix_pygments
 from sods_packages.imported.nix_pygobject import nix_pygobject
 from sods_packages.imported.nix_pyhamcrest import nix_pyhamcrest
 from sods_packages.imported.nix_pyhcl import nix_pyhcl
+from sods_packages.imported.nix_pyhibp import nix_pyhibp
 from sods_packages.imported.nix_pyicu import nix_pyicu
 from sods_packages.imported.nix_pyjwt import nix_pyjwt
+from sods_packages.imported.nix_pykcs11 import nix_pykcs11
+from sods_packages.imported.nix_pykeepass import nix_pykeepass
 from sods_packages.imported.nix_pylama import nix_pylama
 from sods_packages.imported.nix_pyliblo3 import nix_pyliblo3
 from sods_packages.imported.nix_pylibmc import nix_pylibmc
@@ -11474,6 +11496,7 @@ from sods_packages.imported.nix_qmltermwidget import nix_qmltermwidget
 from sods_packages.imported.nix_qoi import nix_qoi
 from sods_packages.imported.nix_qpdf import nix_qpdf
 from sods_packages.imported.nix_qqc2_desktop_style import nix_qqc2_desktop_style
+from sods_packages.imported.nix_qqwing import nix_qqwing
 from sods_packages.imported.nix_qrcode import nix_qrcode
 from sods_packages.imported.nix_qrencode import nix_qrencode
 from sods_packages.imported.nix_qrtr import nix_qrtr
@@ -11892,6 +11915,7 @@ from sods_packages.imported.nix_socks import nix_socks
 from sods_packages.imported.nix_socksio import nix_socksio
 from sods_packages.imported.nix_sofia_sip import nix_sofia_sip
 from sods_packages.imported.nix_soil import nix_soil
+from sods_packages.imported.nix_solanum import nix_solanum
 from sods_packages.imported.nix_solid import nix_solid
 from sods_packages.imported.nix_sollya import nix_sollya
 from sods_packages.imported.nix_solo5 import nix_solo5
@@ -12681,6 +12705,7 @@ from sods_packages.imported.nix_zulu_ca_fx_jdk import nix_zulu_ca_fx_jdk
 from sods_packages.imported.nix_zulu_ca_jdk import nix_zulu_ca_jdk
 from sods_packages.imported.nix_zvbi import nix_zvbi
 from sods_packages.imported.nix_zxcvbn_c import nix_zxcvbn_c
+from sods_packages.imported.nix_zxcvbn_rs_py import nix_zxcvbn_rs_py
 from sods_packages.imported.nix_zxing_cpp import nix_zxing_cpp
 from sods_packages.imported.nix_zycore import nix_zycore
 from sods_packages.imported.nix_zydis import nix_zydis
@@ -21006,6 +21031,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fuzzel', nix_fuzzel),
   ('fuzzyfinder', nix_fuzzyfinder),
   ('fuzzylite', nix_fuzzylite),
+  ('fuzzywuzzy', nix_fuzzywuzzy),
   ('fverb', nix_fverb),
   ('fvm', nix_fvm),
   ('fvs2', nix_fvs2),
@@ -21900,9 +21926,27 @@ PACKAGES: Map[str, Package] = Map([
   ('gnome-online-accounts-gtk', nix_gnome_online_accounts_gtk),
   ('gnome-packagekit', nix_gnome_packagekit),
   ('gnome-panel', nix_gnome_panel),
+  ('gnome-pass-search-provider', nix_gnome_pass_search_provider),
+  ('gnome-podcasts', nix_gnome_podcasts),
+  ('gnome-pomodoro-watcher', nix_gnome_pomodoro_watcher),
+  ('gnome-power-manager', nix_gnome_power_manager),
+  ('gnome-randr', nix_gnome_randr),
   ('gnome-remote-desktop', nix_gnome_remote_desktop),
+  ('gnome-robots', nix_gnome_robots),
+  ('gnome-secrets', nix_gnome_secrets),
+  ('gnome-session', nix_gnome_session),
+  ('gnome-session-ctl', nix_gnome_session_ctl),
   ('gnome-settings-daemon', nix_gnome_settings_daemon),
   ('gnome-shell', nix_gnome_shell),
+  ('gnome-shell-extensions', nix_gnome_shell_extensions),
+  ('gnome-software', nix_gnome_software),
+  ('gnome-sound-recorder', nix_gnome_sound_recorder),
+  ('gnome-sudoku', nix_gnome_sudoku),
+  ('gnome-system-monitor', nix_gnome_system_monitor),
+  ('gnome-taquin', nix_gnome_taquin),
+  ('gnome-terminal', nix_gnome_terminal),
+  ('gnome-tetravex', nix_gnome_tetravex),
+  ('gnome-text-editor', nix_gnome_text_editor),
   ('gnome-user-share', nix_gnome_user_share),
   ('gnome-video-effects', nix_gnome_video_effects),
   ('gnu-efi', nix_gnu_efi),
@@ -24018,8 +24062,11 @@ PACKAGES: Map[str, Package] = Map([
   ('pygobject', nix_pygobject),
   ('pyhamcrest', nix_pyhamcrest),
   ('pyhcl', nix_pyhcl),
+  ('pyhibp', nix_pyhibp),
   ('pyicu', nix_pyicu),
   ('pyjwt', nix_pyjwt),
+  ('pykcs11', nix_pykcs11),
+  ('pykeepass', nix_pykeepass),
   ('pylama', nix_pylama),
   ('pyliblo3', nix_pyliblo3),
   ('pylibmc', nix_pylibmc),
@@ -24156,6 +24203,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qoi', nix_qoi),
   ('qpdf', nix_qpdf),
   ('qqc2-desktop-style', nix_qqc2_desktop_style),
+  ('qqwing', nix_qqwing),
   ('qrcode', nix_qrcode),
   ('qrencode', nix_qrencode),
   ('qrtr', nix_qrtr),
@@ -24574,6 +24622,7 @@ PACKAGES: Map[str, Package] = Map([
   ('socksio', nix_socksio),
   ('sofia-sip', nix_sofia_sip),
   ('soil', nix_soil),
+  ('solanum', nix_solanum),
   ('solid', nix_solid),
   ('sollya', nix_sollya),
   ('solo5', nix_solo5),
@@ -25363,6 +25412,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zulu-ca-jdk', nix_zulu_ca_jdk),
   ('zvbi', nix_zvbi),
   ('zxcvbn-c', nix_zxcvbn_c),
+  ('zxcvbn-rs-py', nix_zxcvbn_rs_py),
   ('zxing-cpp', nix_zxing_cpp),
   ('zycore', nix_zycore),
   ('zydis', nix_zydis),

@@ -6,7 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_polkit import nix_polkit
 from sods_packages.imported.nix_perl import nix_perl
-from sods_packages.imported.nix_modemmanager import nix_modemmanager
+from sods_packages.imported.nix_modemmanager_1_24_2 import nix_modemmanager_1_24_2
 from sods_packages.imported.nix_geocode_glib import nix_geocode_glib
 from sods_packages.imported.nix_networkmanager import nix_networkmanager
 from sods_packages.imported.nix_libgudev import nix_libgudev
@@ -42,7 +42,7 @@ nix_gnome_settings_daemon = package(
   inputs=(
     nix_polkit,
     nix_perl,
-    nix_modemmanager,
+    nix_modemmanager_1_24_2,
     nix_geocode_glib,
     nix_networkmanager,
     nix_libgudev,
