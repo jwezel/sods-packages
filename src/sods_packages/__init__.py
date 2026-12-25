@@ -10070,12 +10070,28 @@ from sods_packages.imported.nix_groff import nix_groff
 from sods_packages.imported.nix_grok_build import nix_grok_build
 from sods_packages.imported.nix_grok_cli import nix_grok_cli
 from sods_packages.imported.nix_gromacs import nix_gromacs
+from sods_packages.imported.nix_gromit_mpx import nix_gromit_mpx
+from sods_packages.imported.nix_gron import nix_gron
+from sods_packages.imported.nix_groonga import nix_groonga
+from sods_packages.imported.nix_groove import nix_groove
+from sods_packages.imported.nix_grooveauthor import nix_grooveauthor
+from sods_packages.imported.nix_groovy import nix_groovy
+from sods_packages.imported.nix_groovy_language_server import nix_groovy_language_server
 from sods_packages.imported.nix_groups import nix_groups
 from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_grpc_client_cli import nix_grpc_client_cli
+from sods_packages.imported.nix_grpc_gateway import nix_grpc_gateway
 from sods_packages.imported.nix_grpc_google_iam_v1 import nix_grpc_google_iam_v1
+from sods_packages.imported.nix_grpc_health_probe import nix_grpc_health_probe
+from sods_packages.imported.nix_grpc_tools import nix_grpc_tools
+from sods_packages.imported.nix_grpc_cli import nix_grpc_cli
 from sods_packages.imported.nix_grpcio import nix_grpcio
 from sods_packages.imported.nix_grpcio_status import nix_grpcio_status
 from sods_packages.imported.nix_grpcio_tools import nix_grpcio_tools
+from sods_packages.imported.nix_grpcui import nix_grpcui
+from sods_packages.imported.nix_grpcurl import nix_grpcurl
+from sods_packages.imported.nix_grsync import nix_grsync
+from sods_packages.imported.nix_grub import nix_grub
 from sods_packages.imported.nix_gsasl import nix_gsasl
 from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
 from sods_packages.imported.nix_gshhg_gmt import nix_gshhg_gmt
@@ -10683,6 +10699,7 @@ from sods_packages.imported.nix_libdatrie import nix_libdatrie
 from sods_packages.imported.nix_libdazzle import nix_libdazzle
 from sods_packages.imported.nix_libdbi import nix_libdbi
 from sods_packages.imported.nix_libdbi_drivers import nix_libdbi_drivers
+from sods_packages.imported.nix_libdbusmenu_glib import nix_libdbusmenu_glib
 from sods_packages.imported.nix_libdbusmenu_gtk3 import nix_libdbusmenu_gtk3
 from sods_packages.imported.nix_libdc1394 import nix_libdc1394
 from sods_packages.imported.nix_libdcp import nix_libdcp
@@ -11329,6 +11346,7 @@ from sods_packages.imported.nix_mdds_2_1_1 import nix_mdds_2_1_1
 from sods_packages.imported.nix_mdit_py_plugins import nix_mdit_py_plugins
 from sods_packages.imported.nix_mdurl import nix_mdurl
 from sods_packages.imported.nix_mdx import nix_mdx
+from sods_packages.imported.nix_mecab import nix_mecab
 from sods_packages.imported.nix_medfile import nix_medfile
 from sods_packages.imported.nix_media_kit import nix_media_kit
 from sods_packages.imported.nix_media_kit_libs_linux import nix_media_kit_libs_linux
@@ -23617,12 +23635,28 @@ PACKAGES: Map[str, Package] = Map([
   ('grok-build', nix_grok_build),
   ('grok-cli', nix_grok_cli),
   ('gromacs', nix_gromacs),
+  ('gromit-mpx', nix_gromit_mpx),
+  ('gron', nix_gron),
+  ('groonga', nix_groonga),
+  ('groove', nix_groove),
+  ('grooveauthor', nix_grooveauthor),
+  ('groovy', nix_groovy),
+  ('groovy-language-server', nix_groovy_language_server),
   ('groups', nix_groups),
   ('grpc', nix_grpc),
+  ('grpc-client-cli', nix_grpc_client_cli),
+  ('grpc-gateway', nix_grpc_gateway),
   ('grpc-google-iam-v1', nix_grpc_google_iam_v1),
+  ('grpc-health-probe', nix_grpc_health_probe),
+  ('grpc-tools', nix_grpc_tools),
+  ('grpc_cli', nix_grpc_cli),
   ('grpcio', nix_grpcio),
   ('grpcio-status', nix_grpcio_status),
   ('grpcio-tools', nix_grpcio_tools),
+  ('grpcui', nix_grpcui),
+  ('grpcurl', nix_grpcurl),
+  ('grsync', nix_grsync),
+  ('grub', nix_grub),
   ('gsasl', nix_gsasl),
   ('gsettings-desktop-schemas', nix_gsettings_desktop_schemas),
   ('gshhg-gmt', nix_gshhg_gmt),
@@ -24230,6 +24264,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdazzle', nix_libdazzle),
   ('libdbi', nix_libdbi),
   ('libdbi-drivers', nix_libdbi_drivers),
+  ('libdbusmenu-glib', nix_libdbusmenu_glib),
   ('libdbusmenu-gtk3', nix_libdbusmenu_gtk3),
   ('libdc1394', nix_libdc1394),
   ('libdcp', nix_libdcp),
@@ -24876,6 +24911,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mdit-py-plugins', nix_mdit_py_plugins),
   ('mdurl', nix_mdurl),
   ('mdx', nix_mdx),
+  ('mecab', nix_mecab),
   ('medfile', nix_medfile),
   ('media_kit', nix_media_kit),
   ('media_kit_libs_linux', nix_media_kit_libs_linux),

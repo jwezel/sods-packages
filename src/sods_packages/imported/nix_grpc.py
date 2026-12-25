@@ -7,7 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_c_ares import nix_c_ares
 from sods_packages.imported.nix_re2 import nix_re2
 from sods.pkgs import zlib
-from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
 from sods_packages.imported.nix_libnsl import nix_libnsl
 from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 from sods_packages.imported.nix_openssl import nix_openssl
@@ -31,7 +31,7 @@ nix_grpc = package(
     nix_c_ares,
     nix_re2,
     zlib,
-    nix_protobuf,
+    nix_protobuf_36_2,
     nix_libnsl,
     nix_abseil_cpp,
     nix_openssl,
