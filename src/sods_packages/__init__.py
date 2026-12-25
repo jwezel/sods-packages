@@ -7273,11 +7273,31 @@ from sods_packages.imported.nix_ffms import nix_ffms
 from sods_packages.imported.nix_ffpb import nix_ffpb
 from sods_packages.imported.nix_ffsend import nix_ffsend
 from sods_packages.imported.nix_ffsubsync import nix_ffsubsync
+from sods_packages.imported.nix_ffts import nix_ffts
 from sods_packages.imported.nix_fftw_double import nix_fftw_double
+from sods_packages.imported.nix_fftw_long_double import nix_fftw_long_double
+from sods_packages.imported.nix_fftw_quad_precision import nix_fftw_quad_precision
 from sods_packages.imported.nix_fftw_single import nix_fftw_single
+from sods_packages.imported.nix_ffuf import nix_ffuf
+from sods_packages.imported.nix_fg_virgil import nix_fg_virgil
+from sods_packages.imported.nix_fgallery import nix_fgallery
+from sods_packages.imported.nix_fgqcanvas import nix_fgqcanvas
+from sods_packages.imported.nix_fh import nix_fh
+from sods_packages.imported.nix_fheroes2 import nix_fheroes2
+from sods_packages.imported.nix_fiano import nix_fiano
+from sods_packages.imported.nix_fiche import nix_fiche
+from sods_packages.imported.nix_fichub_cli import nix_fichub_cli
+from sods_packages.imported.nix_ficsit_cli import nix_ficsit_cli
+from sods_packages.imported.nix_fiddler_everywhere import nix_fiddler_everywhere
+from sods_packages.imported.nix_fider import nix_fider
+from sods_packages.imported.nix_fido2_manage import nix_fido2_manage
+from sods_packages.imported.nix_fido2luks import nix_fido2luks
+from sods_packages.imported.nix_field_monitor import nix_field_monitor
 from sods_packages.imported.nix_fields import nix_fields
 from sods_packages.imported.nix_fieldslib import nix_fieldslib
+from sods_packages.imported.nix_fierce import nix_fierce
 from sods_packages.imported.nix_fig2dev import nix_fig2dev
+from sods_packages.imported.nix_figlet import nix_figlet
 from sods_packages.imported.nix_file_embed import nix_file_embed
 from sods_packages.imported.nix_filecheck import nix_filecheck
 from sods_packages.imported.nix_filelock import nix_filelock
@@ -8546,6 +8566,7 @@ from sods_packages.imported.nix_luajit import nix_luajit
 from sods_packages.imported.nix_luajit_2_1_20260824 import nix_luajit_2_1_20260824
 from sods_packages.imported.nix_luarocks_bootstrap import nix_luarocks_bootstrap
 from sods_packages.imported.nix_lucid import nix_lucid
+from sods_packages.imported.nix_luit import nix_luit
 from sods_packages.imported.nix_lukko import nix_lukko
 from sods_packages.imported.nix_luksmeta import nix_luksmeta
 from sods_packages.imported.nix_lunasvg import nix_lunasvg
@@ -9517,6 +9538,7 @@ from sods_packages.imported.nix_qtwayland_5_15_19 import nix_qtwayland_5_15_19
 from sods_packages.imported.nix_qtwebchannel import nix_qtwebchannel
 from sods_packages.imported.nix_qtwebengine import nix_qtwebengine
 from sods_packages.imported.nix_qtwebsockets import nix_qtwebsockets
+from sods_packages.imported.nix_qtwebsockets_5_15_19 import nix_qtwebsockets_5_15_19
 from sods_packages.imported.nix_qtwebview import nix_qtwebview
 from sods_packages.imported.nix_qtx11extras import nix_qtx11extras
 from sods_packages.imported.nix_qtxmlpatterns import nix_qtxmlpatterns
@@ -10472,6 +10494,7 @@ from sods_packages.imported.nix_xstatic_jquery import nix_xstatic_jquery
 from sods_packages.imported.nix_xstatic_jquery_file_upload import nix_xstatic_jquery_file_upload
 from sods_packages.imported.nix_xstatic_jquery_ui import nix_xstatic_jquery_ui
 from sods_packages.imported.nix_xstatic_pygments import nix_xstatic_pygments
+from sods_packages.imported.nix_xterm import nix_xterm
 from sods_packages.imported.nix_xtrans import nix_xtrans
 from sods_packages.imported.nix_xunit import nix_xunit
 from sods_packages.imported.nix_xunit_2_9_3 import nix_xunit_2_9_3
@@ -17825,11 +17848,31 @@ PACKAGES: Map[str, Package] = Map([
   ('ffpb', nix_ffpb),
   ('ffsend', nix_ffsend),
   ('ffsubsync', nix_ffsubsync),
+  ('ffts', nix_ffts),
   ('fftw-double', nix_fftw_double),
+  ('fftw-long-double', nix_fftw_long_double),
+  ('fftw-quad-precision', nix_fftw_quad_precision),
   ('fftw-single', nix_fftw_single),
+  ('ffuf', nix_ffuf),
+  ('fg-virgil', nix_fg_virgil),
+  ('fgallery', nix_fgallery),
+  ('fgqcanvas', nix_fgqcanvas),
+  ('fh', nix_fh),
+  ('fheroes2', nix_fheroes2),
+  ('fiano', nix_fiano),
+  ('fiche', nix_fiche),
+  ('fichub-cli', nix_fichub_cli),
+  ('ficsit-cli', nix_ficsit_cli),
+  ('fiddler-everywhere', nix_fiddler_everywhere),
+  ('fider', nix_fider),
+  ('fido2-manage', nix_fido2_manage),
+  ('fido2luks', nix_fido2luks),
+  ('field-monitor', nix_field_monitor),
   ('fields', nix_fields),
   ('fieldslib', nix_fieldslib),
+  ('fierce', nix_fierce),
   ('fig2dev', nix_fig2dev),
+  ('figlet', nix_figlet),
   ('file-embed', nix_file_embed),
   ('filecheck', nix_filecheck),
   ('filelock', nix_filelock),
@@ -19098,6 +19141,7 @@ PACKAGES: Map[str, Package] = Map([
   ('luajit-2.1-20260824', nix_luajit_2_1_20260824),
   ('luarocks_bootstrap', nix_luarocks_bootstrap),
   ('lucid', nix_lucid),
+  ('luit', nix_luit),
   ('lukko', nix_lukko),
   ('luksmeta', nix_luksmeta),
   ('lunasvg', nix_lunasvg),
@@ -20069,6 +20113,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtwebchannel', nix_qtwebchannel),
   ('qtwebengine', nix_qtwebengine),
   ('qtwebsockets', nix_qtwebsockets),
+  ('qtwebsockets-5.15.19', nix_qtwebsockets_5_15_19),
   ('qtwebview', nix_qtwebview),
   ('qtx11extras', nix_qtx11extras),
   ('qtxmlpatterns', nix_qtxmlpatterns),
@@ -21024,6 +21069,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xstatic-jquery-file-upload', nix_xstatic_jquery_file_upload),
   ('xstatic-jquery-ui', nix_xstatic_jquery_ui),
   ('xstatic-pygments', nix_xstatic_pygments),
+  ('xterm', nix_xterm),
   ('xtrans', nix_xtrans),
   ('xunit', nix_xunit),
   ('xunit-2.9.3', nix_xunit_2_9_3),
