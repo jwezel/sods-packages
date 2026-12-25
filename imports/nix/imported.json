@@ -40074,11 +40074,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_epson_201310w"
   },
+  "epsonscan2": {
+    "attr": "epsonscan2",
+    "module": "nix_epsonscan2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epsonscan2"
+  },
+  "epstool": {
+    "attr": "epstool",
+    "module": "nix_epstool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epstool"
+  },
+  "epub-thumbnailer": {
+    "attr": "epub-thumbnailer",
+    "module": "nix_epub_thumbnailer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epub_thumbnailer"
+  },
+  "epub2txt2": {
+    "attr": "epub2txt2",
+    "module": "nix_epub2txt2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epub2txt2"
+  },
+  "epubcheck": {
+    "attr": "epubcheck",
+    "module": "nix_epubcheck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epubcheck"
+  },
+  "epy": {
+    "attr": "epy",
+    "module": "nix_epy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_epy"
+  },
   "eqaf": {
     "attr": "dependency:/nix/store/wfxdvx24xvvfkk8zsc9m418i4g4g44mg-ocaml5.5.2-eqaf-0.10.drv",
     "module": "nix_eqaf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_eqaf"
+  },
+  "equalx": {
+    "attr": "equalx",
+    "module": "nix_equalx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_equalx"
+  },
+  "equibop": {
+    "attr": "equibop",
+    "module": "nix_equibop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_equibop"
+  },
+  "equicord": {
+    "attr": "equicord",
+    "module": "nix_equicord",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_equicord"
+  },
+  "equihash": {
+    "attr": "equihash",
+    "module": "nix_equihash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_equihash"
+  },
+  "er-patcher": {
+    "attr": "er-patcher",
+    "module": "nix_er_patcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_er_patcher"
+  },
+  "era": {
+    "attr": "era",
+    "module": "nix_era",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_era"
   },
   "eradicate": {
     "attr": "dependency:/nix/store/grwvrm6qvg0b4gxxg7n92lwn8prmz84z-python3.14-eradicate-3.0.1.drv",
@@ -40086,17 +40158,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_eradicate"
   },
+  "erdtree": {
+    "attr": "erdtree",
+    "module": "nix_erdtree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_erdtree"
+  },
+  "eresi": {
+    "attr": "eresi",
+    "module": "nix_eresi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eresi"
+  },
   "erf": {
     "attr": "dependency:/nix/store/14paxiy4kk8jk7xjzg0vyf9dmbsfv0nn-erf-2.0.0.0.drv",
     "module": "nix_erf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_erf"
   },
+  "erg": {
+    "attr": "erg",
+    "module": "nix_erg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_erg"
+  },
+  "ergo": {
+    "aliases": [
+      "ergochat"
+    ],
+    "attr": "ergo",
+    "module": "nix_ergo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ergo"
+  },
+  "ergogen": {
+    "attr": "ergogen",
+    "module": "nix_ergogen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ergogen"
+  },
+  "ergohaven-entropy": {
+    "attr": "ergohaven-entropy",
+    "module": "nix_ergohaven_entropy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ergohaven_entropy"
+  },
+  "ergoscf": {
+    "attr": "ergoscf",
+    "module": "nix_ergoscf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ergoscf"
+  },
+  "ericw-tools": {
+    "attr": "ericw-tools",
+    "module": "nix_ericw_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ericw_tools"
+  },
+  "erigon": {
+    "attr": "erigon",
+    "module": "nix_erigon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_erigon"
+  },
   "erlang": {
-    "attr": "dependency:/nix/store/zsq4cg25yisfaw3sx6qdsnydlmmbgxdf-erlang-28.5.0.10.drv",
+    "aliases": [
+      "erlang_27"
+    ],
+    "attr": "erlang",
     "module": "nix_erlang",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_erlang"
+  },
+  "erlang-language-platform": {
+    "attr": "erlang-language-platform",
+    "module": "nix_erlang_language_platform",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_erlang_language_platform"
   },
   "erofs-utils": {
     "attr": "dependency:/nix/store/fvpslp543hcgzbf0sh11lyy62qg3sryw-erofs-utils-1.9.4.drv",

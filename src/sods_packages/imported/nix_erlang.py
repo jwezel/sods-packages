@@ -15,7 +15,7 @@ from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_glu import nix_glu
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_openssl import nix_openssl
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_erlang = package(
   name='erlang',
@@ -41,7 +41,7 @@ nix_erlang = package(
     nix_glu,
     ncurses,
     nix_openssl,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Programming language used for massively scalable soft real-time systems',

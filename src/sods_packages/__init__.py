@@ -6563,10 +6563,32 @@ from sods_packages.imported.nix_epson_inkjet_printer_workforce_840_series import
 from sods_packages.imported.nix_epson_tm_t88vi import nix_epson_tm_t88vi
 from sods_packages.imported.nix_epson_201207w import nix_epson_201207w
 from sods_packages.imported.nix_epson_201310w import nix_epson_201310w
+from sods_packages.imported.nix_epsonscan2 import nix_epsonscan2
+from sods_packages.imported.nix_epstool import nix_epstool
+from sods_packages.imported.nix_epub_thumbnailer import nix_epub_thumbnailer
+from sods_packages.imported.nix_epub2txt2 import nix_epub2txt2
+from sods_packages.imported.nix_epubcheck import nix_epubcheck
+from sods_packages.imported.nix_epy import nix_epy
 from sods_packages.imported.nix_eqaf import nix_eqaf
+from sods_packages.imported.nix_equalx import nix_equalx
+from sods_packages.imported.nix_equibop import nix_equibop
+from sods_packages.imported.nix_equicord import nix_equicord
+from sods_packages.imported.nix_equihash import nix_equihash
+from sods_packages.imported.nix_er_patcher import nix_er_patcher
+from sods_packages.imported.nix_era import nix_era
 from sods_packages.imported.nix_eradicate import nix_eradicate
+from sods_packages.imported.nix_erdtree import nix_erdtree
+from sods_packages.imported.nix_eresi import nix_eresi
 from sods_packages.imported.nix_erf import nix_erf
+from sods_packages.imported.nix_erg import nix_erg
+from sods_packages.imported.nix_ergo import nix_ergo
+from sods_packages.imported.nix_ergogen import nix_ergogen
+from sods_packages.imported.nix_ergohaven_entropy import nix_ergohaven_entropy
+from sods_packages.imported.nix_ergoscf import nix_ergoscf
+from sods_packages.imported.nix_ericw_tools import nix_ericw_tools
+from sods_packages.imported.nix_erigon import nix_erigon
 from sods_packages.imported.nix_erlang import nix_erlang
+from sods_packages.imported.nix_erlang_language_platform import nix_erlang_language_platform
 from sods_packages.imported.nix_erofs_utils import nix_erofs_utils
 from sods_packages.imported.nix_esbuild import nix_esbuild
 from sods_packages.imported.nix_espeak_ng import nix_espeak_ng
@@ -16387,10 +16409,32 @@ PACKAGES: Map[str, Package] = Map([
   ('epson-tm-t88vi', nix_epson_tm_t88vi),
   ('epson_201207w', nix_epson_201207w),
   ('epson_201310w', nix_epson_201310w),
+  ('epsonscan2', nix_epsonscan2),
+  ('epstool', nix_epstool),
+  ('epub-thumbnailer', nix_epub_thumbnailer),
+  ('epub2txt2', nix_epub2txt2),
+  ('epubcheck', nix_epubcheck),
+  ('epy', nix_epy),
   ('eqaf', nix_eqaf),
+  ('equalx', nix_equalx),
+  ('equibop', nix_equibop),
+  ('equicord', nix_equicord),
+  ('equihash', nix_equihash),
+  ('er-patcher', nix_er_patcher),
+  ('era', nix_era),
   ('eradicate', nix_eradicate),
+  ('erdtree', nix_erdtree),
+  ('eresi', nix_eresi),
   ('erf', nix_erf),
+  ('erg', nix_erg),
+  ('ergo', nix_ergo),
+  ('ergogen', nix_ergogen),
+  ('ergohaven-entropy', nix_ergohaven_entropy),
+  ('ergoscf', nix_ergoscf),
+  ('ericw-tools', nix_ericw_tools),
+  ('erigon', nix_erigon),
   ('erlang', nix_erlang),
+  ('erlang-language-platform', nix_erlang_language_platform),
   ('erofs-utils', nix_erofs_utils),
   ('esbuild', nix_esbuild),
   ('espeak-ng', nix_espeak_ng),
