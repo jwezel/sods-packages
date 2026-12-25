@@ -7255,6 +7255,7 @@ from sods_packages.imported.nix_exportarr import nix_exportarr
 from sods_packages.imported.nix_exposor import nix_exposor
 from sods_packages.imported.nix_expr import nix_expr
 from sods_packages.imported.nix_expresslrs_configurator import nix_expresslrs_configurator
+from sods_packages.imported.nix_expressvpn import nix_expressvpn
 from sods_packages.imported.nix_exprtk import nix_exprtk
 from sods_packages.imported.nix_ext3grep import nix_ext3grep
 from sods_packages.imported.nix_ext4magic import nix_ext4magic
@@ -19415,6 +19416,7 @@ PACKAGES: Map[str, Package] = Map([
   ('exposor', nix_exposor),
   ('expr', nix_expr),
   ('expresslrs-configurator', nix_expresslrs_configurator),
+  ('expressvpn', nix_expressvpn),
   ('exprtk', nix_exprtk),
   ('ext3grep', nix_ext3grep),
   ('ext4magic', nix_ext4magic),

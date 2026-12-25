@@ -44264,6 +44264,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_expresslrs_configurator"
   },
+  "expressvpn": {
+    "attr": "expressvpn",
+    "module": "nix_expressvpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_expressvpn"
+  },
   "exprtk": {
     "attr": "exprtk",
     "module": "nix_exprtk",
