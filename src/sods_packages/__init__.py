@@ -365,6 +365,7 @@ from sods_packages.imported.nix_File_Touch import nix_File_Touch
 from sods_packages.imported.nix_File_Which import nix_File_Which
 from sods_packages.imported.nix_File_chdir import nix_File_chdir
 from sods_packages.imported.nix_File_pushd import nix_File_pushd
+from sods_packages.imported.nix_FlameGraph import nix_FlameGraph
 from sods_packages.imported.nix_FluentAssertions import nix_FluentAssertions
 from sods_packages.imported.nix_FluentAssertions_6_12_2 import nix_FluentAssertions_6_12_2
 from sods_packages.imported.nix_FluentFTP import nix_FluentFTP
@@ -7429,9 +7430,17 @@ from sods_packages.imported.nix_flake8 import nix_flake8
 from sods_packages.imported.nix_flaky import nix_flaky
 from sods_packages.imported.nix_flam3 import nix_flam3
 from sods_packages.imported.nix_flame import nix_flame
+from sods_packages.imported.nix_flamelens import nix_flamelens
 from sods_packages.imported.nix_flann import nix_flann
+from sods_packages.imported.nix_flannel import nix_flannel
+from sods_packages.imported.nix_flap_alerted import nix_flap_alerted
+from sods_packages.imported.nix_flare import nix_flare
 from sods_packages.imported.nix_flare_capa import nix_flare_capa
+from sods_packages.imported.nix_flarectl import nix_flarectl
+from sods_packages.imported.nix_flaresolverr import nix_flaresolverr
+from sods_packages.imported.nix_flarum import nix_flarum
 from sods_packages.imported.nix_flasgger import nix_flasgger
+from sods_packages.imported.nix_flashbench_unstable import nix_flashbench_unstable
 from sods_packages.imported.nix_flask import nix_flask
 from sods_packages.imported.nix_flatbuffers import nix_flatbuffers
 from sods_packages.imported.nix_flatpak import nix_flatpak
@@ -11068,6 +11077,7 @@ PACKAGES: Map[str, Package] = Map([
   ('File-Which', nix_File_Which),
   ('File-chdir', nix_File_chdir),
   ('File-pushd', nix_File_pushd),
+  ('FlameGraph', nix_FlameGraph),
   ('FluentAssertions', nix_FluentAssertions),
   ('FluentAssertions-6.12.2', nix_FluentAssertions_6_12_2),
   ('FluentFTP', nix_FluentFTP),
@@ -18132,9 +18142,17 @@ PACKAGES: Map[str, Package] = Map([
   ('flaky', nix_flaky),
   ('flam3', nix_flam3),
   ('flame', nix_flame),
+  ('flamelens', nix_flamelens),
   ('flann', nix_flann),
+  ('flannel', nix_flannel),
+  ('flap-alerted', nix_flap_alerted),
+  ('flare', nix_flare),
   ('flare-capa', nix_flare_capa),
+  ('flarectl', nix_flarectl),
+  ('flaresolverr', nix_flaresolverr),
+  ('flarum', nix_flarum),
   ('flasgger', nix_flasgger),
+  ('flashbench-unstable', nix_flashbench_unstable),
   ('flask', nix_flask),
   ('flatbuffers', nix_flatbuffers),
   ('flatpak', nix_flatpak),

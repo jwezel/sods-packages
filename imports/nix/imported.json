@@ -2171,6 +2171,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_File_pushd"
   },
+  "FlameGraph": {
+    "attr": "flamegraph",
+    "module": "nix_FlameGraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_FlameGraph"
+  },
   "FluentAssertions": {
     "attr": "dependency:/nix/store/vp98wr0ynj8l6dnf7jcjz7ym9f1m1mai-FluentAssertions-5.9.0.drv",
     "module": "nix_FluentAssertions",
@@ -45403,11 +45409,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flame"
   },
+  "flamelens": {
+    "attr": "flamelens",
+    "module": "nix_flamelens",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flamelens"
+  },
   "flann": {
-    "attr": "dependency:/nix/store/6r5lqsv8f24a38d50zzrrp1hlayjzmvf-flann-1.9.2.drv",
+    "attr": "flann",
     "module": "nix_flann",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flann"
+  },
+  "flannel": {
+    "attr": "flannel",
+    "module": "nix_flannel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flannel"
+  },
+  "flap-alerted": {
+    "attr": "flap-alerted",
+    "module": "nix_flap_alerted",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flap_alerted"
+  },
+  "flare": {
+    "attr": "flare",
+    "module": "nix_flare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flare"
   },
   "flare-capa": {
     "attr": "capa",
@@ -45415,11 +45445,39 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flare_capa"
   },
+  "flarectl": {
+    "attr": "flarectl",
+    "module": "nix_flarectl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flarectl"
+  },
+  "flaresolverr": {
+    "attr": "flaresolverr",
+    "module": "nix_flaresolverr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flaresolverr"
+  },
+  "flarum": {
+    "aliases": [
+      "flarum_1",
+      "flarum_2"
+    ],
+    "attr": "flarum",
+    "module": "nix_flarum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flarum"
+  },
   "flasgger": {
     "attr": "dependency:/nix/store/amzhmz35dkprwmlldgqadidazhr6apcp-python3.14-flasgger-0.9.7.1.drv",
     "module": "nix_flasgger",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flasgger"
+  },
+  "flashbench-unstable": {
+    "attr": "flashbench",
+    "module": "nix_flashbench_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flashbench_unstable"
   },
   "flask": {
     "attr": "dependency:/nix/store/74qblxnd7yn728xcl0jyds11s4w8rzgr-python3.14-flask-3.1.3.drv",
