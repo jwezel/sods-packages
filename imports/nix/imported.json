@@ -2003,6 +2003,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ExtUtils_PkgConfig"
   },
+  "FEBio": {
+    "attr": "febio",
+    "module": "nix_FEBio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_FEBio"
+  },
   "FFI-CheckLib": {
     "attr": "dependency:/nix/store/paf713b1j3b08j98iz3447d6cppjzi0y-perl5.42.3-FFI-CheckLib-0.31.drv",
     "module": "nix_FFI_CheckLib",
@@ -43867,23 +43873,152 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fdkaac"
   },
+  "fdm": {
+    "attr": "fdm",
+    "module": "nix_fdm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fdm"
+  },
+  "fdroidcl": {
+    "attr": "fdroidcl",
+    "module": "nix_fdroidcl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fdroidcl"
+  },
+  "fdroidserver": {
+    "attr": "fdroidserver",
+    "module": "nix_fdroidserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fdroidserver"
+  },
+  "fdt-viewer": {
+    "attr": "fdt-viewer",
+    "module": "nix_fdt_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fdt_viewer"
+  },
+  "fdtools": {
+    "attr": "fdtools",
+    "module": "nix_fdtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fdtools"
+  },
+  "fdupes": {
+    "attr": "fdupes",
+    "module": "nix_fdupes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fdupes"
+  },
+  "fead": {
+    "attr": "fead",
+    "module": "nix_fead",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fead"
+  },
+  "feather": {
+    "attr": "feather",
+    "module": "nix_feather",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_feather"
+  },
   "feather-tk": {
-    "attr": "dependency:/nix/store/fn1yysjakcn53k5raplfliqrny8ghxgw-feather-tk-0.4.0.drv",
+    "attr": "feather-tk",
     "module": "nix_feather_tk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_feather_tk"
   },
+  "featherpad": {
+    "attr": "featherpad",
+    "module": "nix_featherpad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_featherpad"
+  },
+  "febio-studio": {
+    "attr": "febio-studio",
+    "module": "nix_febio_studio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_febio_studio"
+  },
+  "fedigroups": {
+    "attr": "fedigroups",
+    "module": "nix_fedigroups",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fedigroups"
+  },
+  "fedimint": {
+    "attr": "fedimint",
+    "module": "nix_fedimint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fedimint"
+  },
+  "fedistar": {
+    "attr": "fedistar",
+    "module": "nix_fedistar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fedistar"
+  },
+  "fediwall": {
+    "aliases": [
+      "fediwall-unwrapped"
+    ],
+    "attr": "fediwall",
+    "module": "nix_fediwall",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fediwall"
+  },
+  "fedpkg": {
+    "attr": "fedpkg",
+    "module": "nix_fedpkg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fedpkg"
+  },
+  "feed2imap-go": {
+    "attr": "feed2imap-go",
+    "module": "nix_feed2imap_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_feed2imap_go"
+  },
   "feedbackd": {
-    "attr": "dependency:/nix/store/5c7i4qw3y7fx47g0ai77pjlfx4f1ml5v-feedbackd-0.8.11.drv",
+    "attr": "feedbackd",
     "module": "nix_feedbackd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_feedbackd"
+  },
+  "feedbackd-device-themes": {
+    "attr": "feedbackd-device-themes",
+    "module": "nix_feedbackd_device_themes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_feedbackd_device_themes"
   },
   "feedgen": {
     "attr": "dependency:/nix/store/75zycsm56kk5525jj27vjaxblpp6ddrw-python3.14-feedgen-1.0.0.drv",
     "module": "nix_feedgen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_feedgen"
+  },
+  "feedgnuplot": {
+    "attr": "feedgnuplot",
+    "module": "nix_feedgnuplot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_feedgnuplot"
+  },
+  "feedr": {
+    "attr": "feedr",
+    "module": "nix_feedr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_feedr"
+  },
+  "feh": {
+    "attr": "feh",
+    "module": "nix_feh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_feh"
+  },
+  "fehlstart": {
+    "attr": "fehlstart",
+    "module": "nix_fehlstart",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fehlstart"
   },
   "fenics-basix": {
     "attr": "dependency:/nix/store/l0zp8kpx9hbn71m8hy34g4vyy1cx2529-python3.14-fenics-basix-0.11.0.drv",
@@ -60639,6 +60774,12 @@
     "module": "nix_testtools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_testtools"
+  },
+  "tetgen": {
+    "attr": "dependency:/nix/store/m45sg88wgx6g3hz8mf3icwzs9kk90lgh-tetgen-1.6.0.drv",
+    "module": "nix_tetgen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tetgen"
   },
   "tevent": {
     "attr": "dependency:/nix/store/gmj6151qjrxmbk6nqqj2zvvd8hrrvb1v-tevent-0.17.2.drv",

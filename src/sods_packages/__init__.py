@@ -337,6 +337,7 @@ from sods_packages.imported.nix_ExtUtils_Helpers import nix_ExtUtils_Helpers
 from sods_packages.imported.nix_ExtUtils_InstallPaths import nix_ExtUtils_InstallPaths
 from sods_packages.imported.nix_ExtUtils_LibBuilder import nix_ExtUtils_LibBuilder
 from sods_packages.imported.nix_ExtUtils_PkgConfig import nix_ExtUtils_PkgConfig
+from sods_packages.imported.nix_FEBio import nix_FEBio
 from sods_packages.imported.nix_FFI_CheckLib import nix_FFI_CheckLib
 from sods_packages.imported.nix_FFMpegCore import nix_FFMpegCore
 from sods_packages.imported.nix_FSharp_Collections_ParallelSeq import nix_FSharp_Collections_ParallelSeq
@@ -7184,9 +7185,30 @@ from sods_packages.imported.nix_fd import nix_fd
 from sods_packages.imported.nix_fdip import nix_fdip
 from sods_packages.imported.nix_fdk_aac import nix_fdk_aac
 from sods_packages.imported.nix_fdkaac import nix_fdkaac
+from sods_packages.imported.nix_fdm import nix_fdm
+from sods_packages.imported.nix_fdroidcl import nix_fdroidcl
+from sods_packages.imported.nix_fdroidserver import nix_fdroidserver
+from sods_packages.imported.nix_fdt_viewer import nix_fdt_viewer
+from sods_packages.imported.nix_fdtools import nix_fdtools
+from sods_packages.imported.nix_fdupes import nix_fdupes
+from sods_packages.imported.nix_fead import nix_fead
+from sods_packages.imported.nix_feather import nix_feather
 from sods_packages.imported.nix_feather_tk import nix_feather_tk
+from sods_packages.imported.nix_featherpad import nix_featherpad
+from sods_packages.imported.nix_febio_studio import nix_febio_studio
+from sods_packages.imported.nix_fedigroups import nix_fedigroups
+from sods_packages.imported.nix_fedimint import nix_fedimint
+from sods_packages.imported.nix_fedistar import nix_fedistar
+from sods_packages.imported.nix_fediwall import nix_fediwall
+from sods_packages.imported.nix_fedpkg import nix_fedpkg
+from sods_packages.imported.nix_feed2imap_go import nix_feed2imap_go
 from sods_packages.imported.nix_feedbackd import nix_feedbackd
+from sods_packages.imported.nix_feedbackd_device_themes import nix_feedbackd_device_themes
 from sods_packages.imported.nix_feedgen import nix_feedgen
+from sods_packages.imported.nix_feedgnuplot import nix_feedgnuplot
+from sods_packages.imported.nix_feedr import nix_feedr
+from sods_packages.imported.nix_feh import nix_feh
+from sods_packages.imported.nix_fehlstart import nix_fehlstart
 from sods_packages.imported.nix_fenics_basix import nix_fenics_basix
 from sods_packages.imported.nix_fenics_ffcx import nix_fenics_ffcx
 from sods_packages.imported.nix_fenics_ufl import nix_fenics_ufl
@@ -9978,6 +10000,7 @@ from sods_packages.imported.nix_testdisk import nix_testdisk
 from sods_packages.imported.nix_testfixtures import nix_testfixtures
 from sods_packages.imported.nix_testpath import nix_testpath
 from sods_packages.imported.nix_testtools import nix_testtools
+from sods_packages.imported.nix_tetgen import nix_tetgen
 from sods_packages.imported.nix_tevent import nix_tevent
 from sods_packages.imported.nix_texi2html import nix_texi2html
 from sods_packages.imported.nix_texinfo import nix_texinfo
@@ -10810,6 +10833,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ExtUtils-InstallPaths', nix_ExtUtils_InstallPaths),
   ('ExtUtils-LibBuilder', nix_ExtUtils_LibBuilder),
   ('ExtUtils-PkgConfig', nix_ExtUtils_PkgConfig),
+  ('FEBio', nix_FEBio),
   ('FFI-CheckLib', nix_FFI_CheckLib),
   ('FFMpegCore', nix_FFMpegCore),
   ('FSharp.Collections.ParallelSeq', nix_FSharp_Collections_ParallelSeq),
@@ -17657,9 +17681,30 @@ PACKAGES: Map[str, Package] = Map([
   ('fdip', nix_fdip),
   ('fdk-aac', nix_fdk_aac),
   ('fdkaac', nix_fdkaac),
+  ('fdm', nix_fdm),
+  ('fdroidcl', nix_fdroidcl),
+  ('fdroidserver', nix_fdroidserver),
+  ('fdt-viewer', nix_fdt_viewer),
+  ('fdtools', nix_fdtools),
+  ('fdupes', nix_fdupes),
+  ('fead', nix_fead),
+  ('feather', nix_feather),
   ('feather-tk', nix_feather_tk),
+  ('featherpad', nix_featherpad),
+  ('febio-studio', nix_febio_studio),
+  ('fedigroups', nix_fedigroups),
+  ('fedimint', nix_fedimint),
+  ('fedistar', nix_fedistar),
+  ('fediwall', nix_fediwall),
+  ('fedpkg', nix_fedpkg),
+  ('feed2imap-go', nix_feed2imap_go),
   ('feedbackd', nix_feedbackd),
+  ('feedbackd-device-themes', nix_feedbackd_device_themes),
   ('feedgen', nix_feedgen),
+  ('feedgnuplot', nix_feedgnuplot),
+  ('feedr', nix_feedr),
+  ('feh', nix_feh),
+  ('fehlstart', nix_fehlstart),
   ('fenics-basix', nix_fenics_basix),
   ('fenics-ffcx', nix_fenics_ffcx),
   ('fenics-ufl', nix_fenics_ufl),
@@ -20451,6 +20496,7 @@ PACKAGES: Map[str, Package] = Map([
   ('testfixtures', nix_testfixtures),
   ('testpath', nix_testpath),
   ('testtools', nix_testtools),
+  ('tetgen', nix_tetgen),
   ('tevent', nix_tevent),
   ('texi2html', nix_texi2html),
   ('texinfo', nix_texinfo),

@@ -11,7 +11,7 @@ from sods_packages.imported.nix_gsound import nix_gsound
 from sods_packages.imported.nix_umockdev import nix_umockdev
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_gmobile import nix_gmobile
-from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_docutils import nix_docutils
@@ -39,7 +39,7 @@ nix_feedbackd = package(
     nix_umockdev,
     nix_dbus,
     nix_gmobile,
-    nix_glib,
+    nix_glib_2_90_1,
     nix_gi_docgen,
     nix_json_glib,
     nix_docutils,
