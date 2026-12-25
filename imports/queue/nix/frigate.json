@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "frigate",
   "error": "frigate: dependency graph has 1610 packages (limit 128)",
+  "last_triage_error": "frigate: dependency graph has 1610 packages (limit 128); cannot be expressed as a compact manual package either: Nixpkgs frigate 0.18.4 is a Python 3.13 application with ~70 runtime Python deps (tensorflow, transformers, faster-whisper, ai-edge-litert, opencv4, norfair, librosa, keras, sherpa-onnx, openvino, onnxruntime, ...), package patches, and model assets; the packages repo has no python3.13 and most of those deps are absent (e.g. tensorflow, transformers, faster-whisper, ai-edge-litert, opencv4, norfair), so it requires manual packaging.",
   "metadata": {
     "attr": "frigate",
     "availableOnHost": true,
@@ -140248,5 +140250,5 @@
     "version": "0.18.4"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
