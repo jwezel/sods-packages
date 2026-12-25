@@ -6484,6 +6484,7 @@ from sods_packages.imported.nix_dvgrab import nix_dvgrab
 from sods_packages.imported.nix_dvr_scan import nix_dvr_scan
 from sods_packages.imported.nix_dvtm import nix_dvtm
 from sods_packages.imported.nix_dvtm_unstable import nix_dvtm_unstable
+from sods_packages.imported.nix_dwarf_fortress import nix_dwarf_fortress
 from sods_packages.imported.nix_dwarf_fortress_full import nix_dwarf_fortress_full
 from sods_packages.imported.nix_dwarf_therapist import nix_dwarf_therapist
 from sods_packages.imported.nix_dwarf2json import nix_dwarf2json
@@ -17778,6 +17779,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dvr-scan', nix_dvr_scan),
   ('dvtm', nix_dvtm),
   ('dvtm-unstable', nix_dvtm_unstable),
+  ('dwarf-fortress', nix_dwarf_fortress),
   ('dwarf-fortress-full', nix_dwarf_fortress_full),
   ('dwarf-therapist', nix_dwarf_therapist),
   ('dwarf2json', nix_dwarf2json),

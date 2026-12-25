@@ -39544,6 +39544,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dvtm_unstable"
   },
+  "dwarf-fortress": {
+    "attr": "dwarf-fortress",
+    "module": "nix_dwarf_fortress",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dwarf_fortress"
+  },
   "dwarf-fortress-full": {
     "aliases": [
       "dfhack"
