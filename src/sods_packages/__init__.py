@@ -7029,10 +7029,30 @@ from sods_packages.imported.nix_fangfrisch import nix_fangfrisch
 from sods_packages.imported.nix_fantasque_sans_mono import nix_fantasque_sans_mono
 from sods_packages.imported.nix_fanwood import nix_fanwood
 from sods_packages.imported.nix_faq import nix_faq
+from sods_packages.imported.nix_far2l import nix_far2l
 from sods_packages.imported.nix_faraday import nix_faraday
+from sods_packages.imported.nix_faraday_agent_dispatcher import nix_faraday_agent_dispatcher
+from sods_packages.imported.nix_faraday_cli import nix_faraday_cli
+from sods_packages.imported.nix_farbfeld import nix_farbfeld
+from sods_packages.imported.nix_farge import nix_farge
 from sods_packages.imported.nix_farith import nix_farith
+from sods_packages.imported.nix_farmhash import nix_farmhash
+from sods_packages.imported.nix_farstream import nix_farstream
+from sods_packages.imported.nix_fasd import nix_fasd
+from sods_packages.imported.nix_fasm import nix_fasm
+from sods_packages.imported.nix_fasm_bin import nix_fasm_bin
+from sods_packages.imported.nix_fasmarm import nix_fasmarm
+from sods_packages.imported.nix_fasmg import nix_fasmg
+from sods_packages.imported.nix_fasole import nix_fasole
+from sods_packages.imported.nix_fast import nix_fast
+from sods_packages.imported.nix_fast_cli_zig import nix_fast_cli_zig
+from sods_packages.imported.nix_fast_cpp_csv_parser import nix_fast_cpp_csv_parser
+from sods_packages.imported.nix_fast_downward import nix_fast_downward
 from sods_packages.imported.nix_fast_float import nix_fast_float
 from sods_packages.imported.nix_fast_logger import nix_fast_logger
+from sods_packages.imported.nix_fast_resume import nix_fast_resume
+from sods_packages.imported.nix_fast_ssh import nix_fast_ssh
+from sods_packages.imported.nix_fastahack import nix_fastahack
 from sods_packages.imported.nix_fastapi import nix_fastapi
 from sods_packages.imported.nix_fastapi_cli import nix_fastapi_cli
 from sods_packages.imported.nix_fastapi_github_oidc import nix_fastapi_github_oidc
@@ -7059,6 +7079,7 @@ from sods_packages.imported.nix_ff7tk import nix_ff7tk
 from sods_packages.imported.nix_ffado import nix_ffado
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_ffmpeg_7_1_6 import nix_ffmpeg_7_1_6
+from sods_packages.imported.nix_ffmpeg_9_0_2 import nix_ffmpeg_9_0_2
 from sods_packages.imported.nix_ffmpeg_full import nix_ffmpeg_full
 from sods_packages.imported.nix_ffmpeg_headless import nix_ffmpeg_headless
 from sods_packages.imported.nix_ffmpeg_python import nix_ffmpeg_python
@@ -7904,6 +7925,7 @@ from sods_packages.imported.nix_libextractor import nix_libextractor
 from sods_packages.imported.nix_libexttextcat import nix_libexttextcat
 from sods_packages.imported.nix_libfabric import nix_libfabric
 from sods_packages.imported.nix_libfaketime import nix_libfaketime
+from sods_packages.imported.nix_libfastjson import nix_libfastjson
 from sods_packages.imported.nix_libff import nix_libff
 from sods_packages.imported.nix_libffcall import nix_libffcall
 from sods_packages.imported.nix_libffi import nix_libffi
@@ -10288,6 +10310,7 @@ from sods_packages.imported.nix_zeromq import nix_zeromq
 from sods_packages.imported.nix_zfp import nix_zfp
 from sods_packages.imported.nix_zfs import nix_zfs
 from sods_packages.imported.nix_zig import nix_zig
+from sods_packages.imported.nix_zig_0_16_0 import nix_zig_0_16_0
 from sods_packages.imported.nix_zig_toolchain import nix_zig_toolchain
 from sods_packages.imported.nix_zimg import nix_zimg
 from sods_packages.imported.nix_zint import nix_zint
@@ -17340,10 +17363,30 @@ PACKAGES: Map[str, Package] = Map([
   ('fantasque-sans-mono', nix_fantasque_sans_mono),
   ('fanwood', nix_fanwood),
   ('faq', nix_faq),
+  ('far2l', nix_far2l),
   ('faraday', nix_faraday),
+  ('faraday-agent-dispatcher', nix_faraday_agent_dispatcher),
+  ('faraday-cli', nix_faraday_cli),
+  ('farbfeld', nix_farbfeld),
+  ('farge', nix_farge),
   ('farith', nix_farith),
+  ('farmhash', nix_farmhash),
+  ('farstream', nix_farstream),
+  ('fasd', nix_fasd),
+  ('fasm', nix_fasm),
+  ('fasm-bin', nix_fasm_bin),
+  ('fasmarm', nix_fasmarm),
+  ('fasmg', nix_fasmg),
+  ('fasole', nix_fasole),
+  ('fast', nix_fast),
+  ('fast-cli-zig', nix_fast_cli_zig),
+  ('fast-cpp-csv-parser', nix_fast_cpp_csv_parser),
+  ('fast-downward', nix_fast_downward),
   ('fast-float', nix_fast_float),
   ('fast-logger', nix_fast_logger),
+  ('fast-resume', nix_fast_resume),
+  ('fast-ssh', nix_fast_ssh),
+  ('fastahack', nix_fastahack),
   ('fastapi', nix_fastapi),
   ('fastapi-cli', nix_fastapi_cli),
   ('fastapi-github-oidc', nix_fastapi_github_oidc),
@@ -17370,6 +17413,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ffado', nix_ffado),
   ('ffmpeg', nix_ffmpeg),
   ('ffmpeg-7.1.6', nix_ffmpeg_7_1_6),
+  ('ffmpeg-9.0.2', nix_ffmpeg_9_0_2),
   ('ffmpeg-full', nix_ffmpeg_full),
   ('ffmpeg-headless', nix_ffmpeg_headless),
   ('ffmpeg-python', nix_ffmpeg_python),
@@ -18215,6 +18259,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libexttextcat', nix_libexttextcat),
   ('libfabric', nix_libfabric),
   ('libfaketime', nix_libfaketime),
+  ('libfastjson', nix_libfastjson),
   ('libff', nix_libff),
   ('libffcall', nix_libffcall),
   ('libffi', nix_libffi),
@@ -20599,6 +20644,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zfp', nix_zfp),
   ('zfs', nix_zfs),
   ('zig', nix_zig),
+  ('zig-0.16.0', nix_zig_0_16_0),
   ('zig-toolchain', nix_zig_toolchain),
   ('zimg', nix_zimg),
   ('zint', nix_zint),

@@ -4,17 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import setuptools_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_watchfiles import nix_watchfiles
-from sods_packages.imported.nix_pyyaml import nix_pyyaml
-from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
-from sods_packages.imported.nix_httptools import nix_httptools
-from sods_packages.imported.nix_pdm_backend import nix_pdm_backend
-from sods_packages.imported.nix_uvloop import nix_uvloop
-from sods_packages.imported.nix_typer import nix_typer
-from sods_packages.imported.nix_uvicorn import nix_uvicorn
-from sods_packages.imported.nix_rich_toolkit import nix_rich_toolkit
-from sods_packages.imported.nix_websockets import nix_websockets
-from sods_packages.imported.nix_python3 import nix_python3
 
 nix_fastapi_cli = package(
   name='fastapi-cli',
@@ -28,19 +17,6 @@ nix_fastapi_cli = package(
   ),
   build_system=setuptools_build_system,
   outputs=('out', 'dist'),
-  inputs=(
-    nix_watchfiles,
-    nix_pyyaml,
-    nix_python_dotenv,
-    nix_httptools,
-    nix_pdm_backend,
-    nix_uvloop,
-    nix_typer,
-    nix_uvicorn,
-    nix_rich_toolkit,
-    nix_websockets,
-    nix_python3,
-  ),
   impure_host_toolchain=True,
   synopsis='Run and manage FastAPI apps from the command line with FastAPI CLI',
   home_page='https://github.com/fastapi/fastapi-cli',

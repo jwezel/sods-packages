@@ -4,33 +4,24 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_alcotest import nix_alcotest
-from sods_packages.imported.nix_dune import nix_dune
-from sods_packages.imported.nix_ocaml import nix_ocaml
-from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
-from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
+from sods_packages.imported.nix_go import nix_go
 
 nix_faraday = package(
   name='faraday',
-  version='0.8.2',
+  version='0.2.14-alpha',
   source=origin(
     name='source',
-    sha256='00kca7f1qhcfps3fxn3rxrsiiir1ziqpbbhv5p7dvmhihw7287n1',
-    url='https://github.com/inhabitedtype/faraday/archive/0.8.2.tar.gz',
+    sha256='1rpqm15fi1yfc3di7jyaqlsf7qddpid4v1qrfdlrq3j3pcg8vh7f',
+    url='https://github.com/lightninglabs/faraday/archive/v0.2.14-alpha.tar.gz',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
-  outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
-    nix_alcotest,
-    nix_dune,
-    nix_ocaml,
-    nix_ocaml5_5_2_findlib,
-    nix_bigstringaf,
+    nix_go,
   ),
   impure_host_toolchain=True,
-  synopsis='Serialization library built for speed and memory efficiency',
-  home_page='https://github.com/inhabitedtype/faraday',
-  license='BSD-3-Clause',
+  synopsis='LND Channel Management Tools',
+  home_page='https://github.com/lightninglabs/faraday',
+  license='MIT',
 )

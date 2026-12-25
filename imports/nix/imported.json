@@ -42918,11 +42918,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_faq"
   },
+  "far2l": {
+    "attr": "far2l",
+    "module": "nix_far2l",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_far2l"
+  },
   "faraday": {
-    "attr": "dependency:/nix/store/f1wxap3irrlk17w3ywihg057rz60k0m9-ocaml5.5.2-faraday-0.8.2.drv",
+    "attr": "faraday",
     "module": "nix_faraday",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_faraday"
+  },
+  "faraday-agent-dispatcher": {
+    "attr": "faraday-agent-dispatcher",
+    "module": "nix_faraday_agent_dispatcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_faraday_agent_dispatcher"
+  },
+  "faraday-cli": {
+    "attr": "faraday-cli",
+    "module": "nix_faraday_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_faraday_cli"
+  },
+  "farbfeld": {
+    "attr": "farbfeld",
+    "module": "nix_farbfeld",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_farbfeld"
+  },
+  "farge": {
+    "attr": "farge",
+    "module": "nix_farge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_farge"
   },
   "farith": {
     "attr": "dependency:/nix/store/7gd23fwzm0dg8rvhkhjw6cpl4xk65ynv-ocaml4.14.5-farith-0.1.drv",
@@ -42930,8 +42960,80 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_farith"
   },
+  "farmhash": {
+    "attr": "farmhash",
+    "module": "nix_farmhash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_farmhash"
+  },
+  "farstream": {
+    "attr": "farstream",
+    "module": "nix_farstream",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_farstream"
+  },
+  "fasd": {
+    "attr": "fasd",
+    "module": "nix_fasd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fasd"
+  },
+  "fasm": {
+    "attr": "fasm",
+    "module": "nix_fasm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fasm"
+  },
+  "fasm-bin": {
+    "attr": "fasm-bin",
+    "module": "nix_fasm_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fasm_bin"
+  },
+  "fasmarm": {
+    "attr": "fasmarm",
+    "module": "nix_fasmarm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fasmarm"
+  },
+  "fasmg": {
+    "attr": "fasmg",
+    "module": "nix_fasmg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fasmg"
+  },
+  "fasole": {
+    "attr": "fasole",
+    "module": "nix_fasole",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fasole"
+  },
+  "fast": {
+    "attr": "fast",
+    "module": "nix_fast",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fast"
+  },
+  "fast-cli-zig": {
+    "attr": "fast-cli-zig",
+    "module": "nix_fast_cli_zig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fast_cli_zig"
+  },
+  "fast-cpp-csv-parser": {
+    "attr": "fast-cpp-csv-parser",
+    "module": "nix_fast_cpp_csv_parser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fast_cpp_csv_parser"
+  },
+  "fast-downward": {
+    "attr": "fast-downward",
+    "module": "nix_fast_downward",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fast_downward"
+  },
   "fast-float": {
-    "attr": "dependency:/nix/store/s20ykb4iy751340bkz7dlxahzd36yv7v-fast-float-8.4.0.drv",
+    "attr": "fast-float",
     "module": "nix_fast_float",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fast_float"
@@ -42942,6 +43044,24 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fast_logger"
   },
+  "fast-resume": {
+    "attr": "fast-resume",
+    "module": "nix_fast_resume",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fast_resume"
+  },
+  "fast-ssh": {
+    "attr": "fast-ssh",
+    "module": "nix_fast_ssh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fast_ssh"
+  },
+  "fastahack": {
+    "attr": "fastahack",
+    "module": "nix_fastahack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fastahack"
+  },
   "fastapi": {
     "attr": "dependency:/nix/store/bnkhc2ywjvwfin6jnc9pyan6ahr8dg0i-python3.14-fastapi-0.141.1.drv",
     "module": "nix_fastapi",
@@ -42949,7 +43069,7 @@
     "variable": "nix_fastapi"
   },
   "fastapi-cli": {
-    "attr": "dependency:/nix/store/mmhp1y2b1sx2p8dnd8k1jaq74d1lnlvc-python3.14-fastapi-cli-0.0.32.drv",
+    "attr": "fastapi-cli",
     "module": "nix_fastapi_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fastapi_cli"
@@ -43097,6 +43217,12 @@
     "module": "nix_ffmpeg_7_1_6",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ffmpeg_7_1_6"
+  },
+  "ffmpeg-9.0.2": {
+    "attr": "dependency:/nix/store/z4h9j6h3gb126p34l347zb5ba1bw68bj-ffmpeg-9.0.2.drv",
+    "module": "nix_ffmpeg_9_0_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffmpeg_9_0_2"
   },
   "ffmpeg-full": {
     "attr": "dependency:/nix/store/y1h1brlfl9yj4g2x4p6frazznkpd7a1q-ffmpeg-full-9.0.2.drv",
@@ -48170,6 +48296,12 @@
     "module": "nix_libfaketime",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libfaketime"
+  },
+  "libfastjson": {
+    "attr": "fastJson",
+    "module": "nix_libfastjson",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libfastjson"
   },
   "libff": {
     "attr": "dependency:/nix/store/a3ayrzlhx25rmqib1fi9a8l89prdag39-libff-0.2.1.drv",
@@ -62486,6 +62618,12 @@
     "module": "nix_zig",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zig"
+  },
+  "zig-0.16.0": {
+    "attr": "dependency:/nix/store/11pzndvcwjm8li5r0q1l2vnc142xxskj-zig-0.16.0.drv",
+    "module": "nix_zig_0_16_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zig_0_16_0"
   },
   "zig-toolchain": {
     "attr": "zig_0_16",
