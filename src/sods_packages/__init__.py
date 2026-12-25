@@ -6645,9 +6645,31 @@ from sods_packages.imported.nix_ete_unwrapped import nix_ete_unwrapped
 from sods_packages.imported.nix_etebase_server import nix_etebase_server
 from sods_packages.imported.nix_eternal_terminal import nix_eternal_terminal
 from sods_packages.imported.nix_eternity_engine import nix_eternity_engine
+from sods_packages.imported.nix_etesync_dav import nix_etesync_dav
 from sods_packages.imported.nix_eth_hash import nix_eth_hash
+from sods_packages.imported.nix_ethash import nix_ethash
+from sods_packages.imported.nix_etherape import nix_etherape
+from sods_packages.imported.nix_ethercat import nix_ethercat
+from sods_packages.imported.nix_etherguard import nix_etherguard
 from sods_packages.imported.nix_ethernet import nix_ethernet
+from sods_packages.imported.nix_etherpad_lite import nix_etherpad_lite
+from sods_packages.imported.nix_ethq import nix_ethq
+from sods_packages.imported.nix_ethr import nix_ethr
+from sods_packages.imported.nix_ethtool import nix_ethtool
+from sods_packages.imported.nix_etlegacy import nix_etlegacy
+from sods_packages.imported.nix_etlegacy_assets import nix_etlegacy_assets
+from sods_packages.imported.nix_etlegacy_unwrapped import nix_etlegacy_unwrapped
+from sods_packages.imported.nix_ets import nix_ets
+from sods_packages.imported.nix_ettercap import nix_ettercap
+from sods_packages.imported.nix_etterna import nix_etterna
 from sods_packages.imported.nix_eudev import nix_eudev
+from sods_packages.imported.nix_eudic import nix_eudic
+from sods_packages.imported.nix_eukleides import nix_eukleides
+from sods_packages.imported.nix_eunomia import nix_eunomia
+from sods_packages.imported.nix_euphonica import nix_euphonica
+from sods_packages.imported.nix_eureka_editor import nix_eureka_editor
+from sods_packages.imported.nix_euro_office_desktopeditors import nix_euro_office_desktopeditors
+from sods_packages.imported.nix_eurofurence import nix_eurofurence
 from sods_packages.imported.nix_eventlet import nix_eventlet
 from sods_packages.imported.nix_evince import nix_evince
 from sods_packages.imported.nix_evolution_data_server import nix_evolution_data_server
@@ -6750,6 +6772,7 @@ from sods_packages.imported.nix_flite import nix_flite
 from sods_packages.imported.nix_flock import nix_flock
 from sods_packages.imported.nix_flocq import nix_flocq
 from sods_packages.imported.nix_fltk import nix_fltk
+from sods_packages.imported.nix_fltk_1_4_5 import nix_fltk_1_4_5
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
 from sods_packages.imported.nix_flux import nix_flux
 from sods_packages.imported.nix_fmlist import nix_fmlist
@@ -6835,6 +6858,7 @@ from sods_packages.imported.nix_gengetopt import nix_gengetopt
 from sods_packages.imported.nix_geoclue import nix_geoclue
 from sods_packages.imported.nix_geocode_glib import nix_geocode_glib
 from sods_packages.imported.nix_geogram import nix_geogram
+from sods_packages.imported.nix_geoip import nix_geoip
 from sods_packages.imported.nix_geoip2 import nix_geoip2
 from sods_packages.imported.nix_geomet import nix_geomet
 from sods_packages.imported.nix_geos import nix_geos
@@ -7893,6 +7917,7 @@ from sods_packages.imported.nix_libxsmm import nix_libxsmm
 from sods_packages.imported.nix_libxt import nix_libxt
 from sods_packages.imported.nix_libxtst import nix_libxtst
 from sods_packages.imported.nix_libxv import nix_libxv
+from sods_packages.imported.nix_libxvmc import nix_libxvmc
 from sods_packages.imported.nix_libxxf86dga import nix_libxxf86dga
 from sods_packages.imported.nix_libxxf86vm import nix_libxxf86vm
 from sods_packages.imported.nix_libyaml import nix_libyaml
@@ -7952,6 +7977,7 @@ from sods_packages.imported.nix_lttng_ust import nix_lttng_ust
 from sods_packages.imported.nix_lua import nix_lua
 from sods_packages.imported.nix_lua_5_1_5 import nix_lua_5_1_5
 from sods_packages.imported.nix_lua_5_2_4 import nix_lua_5_2_4
+from sods_packages.imported.nix_lua_5_4_9 import nix_lua_5_4_9
 from sods_packages.imported.nix_lua_arbitrary import nix_lua_arbitrary
 from sods_packages.imported.nix_lua_zlib import nix_lua_zlib
 from sods_packages.imported.nix_luajit import nix_luajit
@@ -9310,6 +9336,7 @@ from sods_packages.imported.nix_squashfuse import nix_squashfuse
 from sods_packages.imported.nix_sratom import nix_sratom
 from sods_packages.imported.nix_srt import nix_srt
 from sods_packages.imported.nix_sse_starlette import nix_sse_starlette
+from sods_packages.imported.nix_sse2neon import nix_sse2neon
 from sods_packages.imported.nix_ssl import nix_ssl
 from sods_packages.imported.nix_sssd import nix_sssd
 from sods_packages.imported.nix_stack_data import nix_stack_data
@@ -9420,6 +9447,7 @@ from sods_packages.imported.nix_tcpdump import nix_tcpdump
 from sods_packages.imported.nix_tcpip import nix_tcpip
 from sods_packages.imported.nix_tdb import nix_tdb
 from sods_packages.imported.nix_tde2e import nix_tde2e
+from sods_packages.imported.nix_teamtype import nix_teamtype
 from sods_packages.imported.nix_tecla import nix_tecla
 from sods_packages.imported.nix_template_glib import nix_template_glib
 from sods_packages.imported.nix_template_haskell_compat_v0208 import nix_template_haskell_compat_v0208
@@ -16570,9 +16598,31 @@ PACKAGES: Map[str, Package] = Map([
   ('etebase-server', nix_etebase_server),
   ('eternal-terminal', nix_eternal_terminal),
   ('eternity-engine', nix_eternity_engine),
+  ('etesync-dav', nix_etesync_dav),
   ('eth-hash', nix_eth_hash),
+  ('ethash', nix_ethash),
+  ('etherape', nix_etherape),
+  ('ethercat', nix_ethercat),
+  ('etherguard', nix_etherguard),
   ('ethernet', nix_ethernet),
+  ('etherpad-lite', nix_etherpad_lite),
+  ('ethq', nix_ethq),
+  ('ethr', nix_ethr),
+  ('ethtool', nix_ethtool),
+  ('etlegacy', nix_etlegacy),
+  ('etlegacy-assets', nix_etlegacy_assets),
+  ('etlegacy-unwrapped', nix_etlegacy_unwrapped),
+  ('ets', nix_ets),
+  ('ettercap', nix_ettercap),
+  ('etterna', nix_etterna),
   ('eudev', nix_eudev),
+  ('eudic', nix_eudic),
+  ('eukleides', nix_eukleides),
+  ('eunomia', nix_eunomia),
+  ('euphonica', nix_euphonica),
+  ('eureka-editor', nix_eureka_editor),
+  ('euro-office-desktopeditors', nix_euro_office_desktopeditors),
+  ('eurofurence', nix_eurofurence),
   ('eventlet', nix_eventlet),
   ('evince', nix_evince),
   ('evolution-data-server', nix_evolution_data_server),
@@ -16675,6 +16725,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flock', nix_flock),
   ('flocq', nix_flocq),
   ('fltk', nix_fltk),
+  ('fltk-1.4.5', nix_fltk_1_4_5),
   ('fluidsynth', nix_fluidsynth),
   ('flux', nix_flux),
   ('fmlist', nix_fmlist),
@@ -16760,6 +16811,7 @@ PACKAGES: Map[str, Package] = Map([
   ('geoclue', nix_geoclue),
   ('geocode-glib', nix_geocode_glib),
   ('geogram', nix_geogram),
+  ('geoip', nix_geoip),
   ('geoip2', nix_geoip2),
   ('geomet', nix_geomet),
   ('geos', nix_geos),
@@ -17818,6 +17870,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxt', nix_libxt),
   ('libxtst', nix_libxtst),
   ('libxv', nix_libxv),
+  ('libxvmc', nix_libxvmc),
   ('libxxf86dga', nix_libxxf86dga),
   ('libxxf86vm', nix_libxxf86vm),
   ('libyaml', nix_libyaml),
@@ -17877,6 +17930,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lua', nix_lua),
   ('lua-5.1.5', nix_lua_5_1_5),
   ('lua-5.2.4', nix_lua_5_2_4),
+  ('lua-5.4.9', nix_lua_5_4_9),
   ('lua-arbitrary', nix_lua_arbitrary),
   ('lua-zlib', nix_lua_zlib),
   ('luajit', nix_luajit),
@@ -19235,6 +19289,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sratom', nix_sratom),
   ('srt', nix_srt),
   ('sse-starlette', nix_sse_starlette),
+  ('sse2neon', nix_sse2neon),
   ('ssl', nix_ssl),
   ('sssd', nix_sssd),
   ('stack-data', nix_stack_data),
@@ -19345,6 +19400,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tcpip', nix_tcpip),
   ('tdb', nix_tdb),
   ('tde2e', nix_tde2e),
+  ('teamtype', nix_teamtype),
   ('tecla', nix_tecla),
   ('template-glib', nix_template_glib),
   ('template-haskell-compat-v0208', nix_template_haskell_compat_v0208),
