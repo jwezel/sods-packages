@@ -6033,6 +6033,7 @@ from sods_packages.imported.nix_doas_sudo_shim import nix_doas_sudo_shim
 from sods_packages.imported.nix_doc2dash import nix_doc2dash
 from sods_packages.imported.nix_doc2go import nix_doc2go
 from sods_packages.imported.nix_docbook_sgml import nix_docbook_sgml
+from sods_packages.imported.nix_docbook_sgml_4_1 import nix_docbook_sgml_4_1
 from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 from sods_packages.imported.nix_docbook_xml_4_2 import nix_docbook_xml_4_2
 from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
@@ -16872,6 +16873,7 @@ PACKAGES: Map[str, Package] = Map([
   ('doc2dash', nix_doc2dash),
   ('doc2go', nix_doc2go),
   ('docbook-sgml', nix_docbook_sgml),
+  ('docbook-sgml-4.1', nix_docbook_sgml_4_1),
   ('docbook-xml', nix_docbook_xml),
   ('docbook-xml-4.2', nix_docbook_xml_4_2),
   ('docbook-xml-4.3', nix_docbook_xml_4_3),
