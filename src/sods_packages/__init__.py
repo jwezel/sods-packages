@@ -3063,6 +3063,7 @@ from sods_packages.imported.nix_bemoji import nix_bemoji
 from sods_packages.imported.nix_bench import nix_bench
 from sods_packages.imported.nix_bencher_cli import nix_bencher_cli
 from sods_packages.imported.nix_benchexec import nix_benchexec
+from sods_packages.imported.nix_bencoder import nix_bencoder
 from sods_packages.imported.nix_bencodetools import nix_bencodetools
 from sods_packages.imported.nix_bend2 import nix_bend2
 from sods_packages.imported.nix_bender import nix_bender
@@ -8276,9 +8277,20 @@ from sods_packages.imported.nix_gawkextlib_select import nix_gawkextlib_select
 from sods_packages.imported.nix_gawkextlib_timex import nix_gawkextlib_timex
 from sods_packages.imported.nix_gawkextlib_xml import nix_gawkextlib_xml
 from sods_packages.imported.nix_gay import nix_gay
+from sods_packages.imported.nix_gazelle_origin import nix_gazelle_origin
+from sods_packages.imported.nix_gb_backup import nix_gb_backup
+from sods_packages.imported.nix_gbar import nix_gbar
 from sods_packages.imported.nix_gbenchmark import nix_gbenchmark
+from sods_packages.imported.nix_gbforth import nix_gbforth
+from sods_packages.imported.nix_gbsplay import nix_gbsplay
+from sods_packages.imported.nix_gcab import nix_gcab
+from sods_packages.imported.nix_gcal import nix_gcal
+from sods_packages.imported.nix_gcalcli import nix_gcalcli
+from sods_packages.imported.nix_gcan import nix_gcan
 from sods_packages.imported.nix_gcc import nix_gcc
 from sods_packages.imported.nix_gcc_arm_embedded import nix_gcc_arm_embedded
+from sods_packages.imported.nix_gcc_wrapper import nix_gcc_wrapper
+from sods_packages.imported.nix_gccmakedep import nix_gccmakedep
 from sods_packages.imported.nix_gcr import nix_gcr
 from sods_packages.imported.nix_gd import nix_gd
 from sods_packages.imported.nix_gdal import nix_gdal
@@ -8673,6 +8685,7 @@ from sods_packages.imported.nix_ijs import nix_ijs
 from sods_packages.imported.nix_iksemel import nix_iksemel
 from sods_packages.imported.nix_imagemagick import nix_imagemagick
 from sods_packages.imported.nix_imagesize import nix_imagesize
+from sods_packages.imported.nix_imake import nix_imake
 from sods_packages.imported.nix_imath import nix_imath
 from sods_packages.imported.nix_imgui import nix_imgui
 from sods_packages.imported.nix_imlib2 import nix_imlib2
@@ -9278,6 +9291,7 @@ from sods_packages.imported.nix_libsakura import nix_libsakura
 from sods_packages.imported.nix_libsamplerate import nix_libsamplerate
 from sods_packages.imported.nix_libsane_dsseries import nix_libsane_dsseries
 from sods_packages.imported.nix_libsass import nix_libsass
+from sods_packages.imported.nix_libsass_3_6_6 import nix_libsass_3_6_6
 from sods_packages.imported.nix_libseccomp import nix_libseccomp
 from sods_packages.imported.nix_libsecret import nix_libsecret
 from sods_packages.imported.nix_libselinux import nix_libselinux
@@ -9761,6 +9775,7 @@ from sods_packages.imported.nix_nanopb import nix_nanopb
 from sods_packages.imported.nix_nanopb_runtime import nix_nanopb_runtime
 from sods_packages.imported.nix_nanospec import nix_nanospec
 from sods_packages.imported.nix_nanosvg import nix_nanosvg
+from sods_packages.imported.nix_nas import nix_nas
 from sods_packages.imported.nix_nasm import nix_nasm
 from sods_packages.imported.nix_nativefiledialog_extended import nix_nativefiledialog_extended
 from sods_packages.imported.nix_natsort import nix_natsort
@@ -14681,6 +14696,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bench', nix_bench),
   ('bencher-cli', nix_bencher_cli),
   ('benchexec', nix_benchexec),
+  ('bencoder', nix_bencoder),
   ('bencodetools', nix_bencodetools),
   ('bend2', nix_bend2),
   ('bender', nix_bender),
@@ -19894,9 +19910,20 @@ PACKAGES: Map[str, Package] = Map([
   ('gawkextlib-timex', nix_gawkextlib_timex),
   ('gawkextlib-xml', nix_gawkextlib_xml),
   ('gay', nix_gay),
+  ('gazelle-origin', nix_gazelle_origin),
+  ('gb-backup', nix_gb_backup),
+  ('gbar', nix_gbar),
   ('gbenchmark', nix_gbenchmark),
+  ('gbforth', nix_gbforth),
+  ('gbsplay', nix_gbsplay),
+  ('gcab', nix_gcab),
+  ('gcal', nix_gcal),
+  ('gcalcli', nix_gcalcli),
+  ('gcan', nix_gcan),
   ('gcc', nix_gcc),
   ('gcc-arm-embedded', nix_gcc_arm_embedded),
+  ('gcc-wrapper', nix_gcc_wrapper),
+  ('gccmakedep', nix_gccmakedep),
   ('gcr', nix_gcr),
   ('gd', nix_gd),
   ('gdal', nix_gdal),
@@ -20291,6 +20318,7 @@ PACKAGES: Map[str, Package] = Map([
   ('iksemel', nix_iksemel),
   ('imagemagick', nix_imagemagick),
   ('imagesize', nix_imagesize),
+  ('imake', nix_imake),
   ('imath', nix_imath),
   ('imgui', nix_imgui),
   ('imlib2', nix_imlib2),
@@ -20896,6 +20924,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libsamplerate', nix_libsamplerate),
   ('libsane-dsseries', nix_libsane_dsseries),
   ('libsass', nix_libsass),
+  ('libsass-3.6.6', nix_libsass_3_6_6),
   ('libseccomp', nix_libseccomp),
   ('libsecret', nix_libsecret),
   ('libselinux', nix_libselinux),
@@ -21379,6 +21408,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nanopb-runtime', nix_nanopb_runtime),
   ('nanospec', nix_nanospec),
   ('nanosvg', nix_nanosvg),
+  ('nas', nix_nas),
   ('nasm', nix_nasm),
   ('nativefiledialog-extended', nix_nativefiledialog_extended),
   ('natsort', nix_natsort),
