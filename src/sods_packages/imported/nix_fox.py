@@ -9,22 +9,19 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_libxrandr import nix_libxrandr
 from sods_packages.imported.nix_libxft import nix_libxft
 from sods_packages.imported.nix_libxext import nix_libxext
-from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_libxcursor import nix_libxcursor
-from sods_packages.imported.nix_xinput import nix_xinput
 from sods_packages.imported.nix_libtiff import nix_libtiff
-from sods_packages.imported.nix_libxfixes import nix_libxfixes
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_fox = package(
   name='fox',
-  version='1.6.57',
+  version='1.7.81',
   source=origin(
-    name='fox-1.6.57.tar.gz',
-    sha256='08w98m6wjadraw1pi13igzagly4b2nfa57kdqdnkjfhgkvg1bvv5',
-    url='ftp://ftp.fox-toolkit.org/pub/fox-1.6.57.tar.gz',
+    name='fox-1.7.81.tar.gz',
+    sha256='0v2vj02dv74cdm45ask3vbkzn8ywvs53v7fygy0d7gv4lc98ivvf',
+    url='http://fox-toolkit.org/ftp/fox-1.7.81.tar.gz',
   ),
   build_system=gnu_build_system,
   inputs=(
@@ -33,17 +30,14 @@ nix_fox = package(
     nix_libxrandr,
     nix_libxft,
     nix_libxext,
-    nix_libglvnd,
     nix_glu,
     nix_libxcursor,
-    nix_xinput,
     nix_libtiff,
-    nix_libxfixes,
     nix_libpng_apng,
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='C++ based class library for building Graphical User Interfaces',
   home_page='http://fox-toolkit.org',
-  license='LGPL-3.0',
+  license='LGPL-3.0-or-later',
 )

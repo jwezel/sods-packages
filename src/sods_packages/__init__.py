@@ -214,6 +214,7 @@ from sods_packages.imported.nix_CT10nlo import nix_CT10nlo
 from sods_packages.imported.nix_CUnit import nix_CUnit
 from sods_packages.imported.nix_Cabal import nix_Cabal
 from sods_packages.imported.nix_Cabal_syntax import nix_Cabal_syntax
+from sods_packages.imported.nix_Cabal_syntax_3_14_2_0 import nix_Cabal_syntax_3_14_2_0
 from sods_packages.imported.nix_Cairo import nix_Cairo
 from sods_packages.imported.nix_Cairo_GObject import nix_Cairo_GObject
 from sods_packages.imported.nix_Cake_Tool import nix_Cake_Tool
@@ -602,6 +603,7 @@ from sods_packages.imported.nix_Material_Icons_Avalonia import nix_Material_Icon
 from sods_packages.imported.nix_Math_Random_ISAAC import nix_Math_Random_ISAAC
 from sods_packages.imported.nix_MediatR import nix_MediatR
 from sods_packages.imported.nix_MegaApiClient import nix_MegaApiClient
+from sods_packages.imported.nix_MemoTrie import nix_MemoTrie
 from sods_packages.imported.nix_MenhirLib import nix_MenhirLib
 from sods_packages.imported.nix_MessagePack import nix_MessagePack
 from sods_packages.imported.nix_MessagePack_Annotations import nix_MessagePack_Annotations
@@ -4239,6 +4241,7 @@ from sods_packages.imported.nix_chkcrontab import nix_chkcrontab
 from sods_packages.imported.nix_chmlib import nix_chmlib
 from sods_packages.imported.nix_chntpw import nix_chntpw
 from sods_packages.imported.nix_chocolate_doom import nix_chocolate_doom
+from sods_packages.imported.nix_choice import nix_choice
 from sods_packages.imported.nix_cholmod_extra import nix_cholmod_extra
 from sods_packages.imported.nix_chonburi import nix_chonburi
 from sods_packages.imported.nix_choose import nix_choose
@@ -7718,12 +7721,31 @@ from sods_packages.imported.nix_fortran_fpm import nix_fortran_fpm
 from sods_packages.imported.nix_fortran_language_server import nix_fortran_language_server
 from sods_packages.imported.nix_fortune_kind import nix_fortune_kind
 from sods_packages.imported.nix_fortune_mod import nix_fortune_mod
+from sods_packages.imported.nix_foss_flame import nix_foss_flame
+from sods_packages.imported.nix_fossil import nix_fossil
+from sods_packages.imported.nix_fotema import nix_fotema
+from sods_packages.imported.nix_fotowall import nix_fotowall
 from sods_packages.imported.nix_foundation import nix_foundation
+from sods_packages.imported.nix_foundationdb import nix_foundationdb
+from sods_packages.imported.nix_foundry import nix_foundry
+from sods_packages.imported.nix_four_in_a_row import nix_four_in_a_row
+from sods_packages.imported.nix_fourmolu import nix_fourmolu
 from sods_packages.imported.nix_fox import nix_fox
+from sods_packages.imported.nix_foxdot import nix_foxdot
+from sods_packages.imported.nix_foxglove_cli import nix_foxglove_cli
+from sods_packages.imported.nix_foxglove_studio import nix_foxglove_studio
+from sods_packages.imported.nix_foxmarks import nix_foxmarks
+from sods_packages.imported.nix_fp16 import nix_fp16
 from sods_packages.imported.nix_fparser import nix_fparser
+from sods_packages.imported.nix_fpart import nix_fpart
+from sods_packages.imported.nix_fpattern import nix_fpattern
 from sods_packages.imported.nix_fpc import nix_fpc
 from sods_packages.imported.nix_fpc_binary import nix_fpc_binary
+from sods_packages.imported.nix_fping import nix_fping
 from sods_packages.imported.nix_fplll import nix_fplll
+from sods_packages.imported.nix_fpm import nix_fpm
+from sods_packages.imported.nix_fpm2 import nix_fpm2
+from sods_packages.imported.nix_fpp import nix_fpp
 from sods_packages.imported.nix_frameworkintegration import nix_frameworkintegration
 from sods_packages.imported.nix_free import nix_free
 from sods_packages.imported.nix_freealut import nix_freealut
@@ -7802,6 +7824,7 @@ from sods_packages.imported.nix_gfsubsets import nix_gfsubsets
 from sods_packages.imported.nix_gftools import nix_gftools
 from sods_packages.imported.nix_gfxstream import nix_gfxstream
 from sods_packages.imported.nix_ghc_exactprint import nix_ghc_exactprint
+from sods_packages.imported.nix_ghc_lib_parser import nix_ghc_lib_parser
 from sods_packages.imported.nix_ghc_paths import nix_ghc_paths
 from sods_packages.imported.nix_ghostscript_with_X import nix_ghostscript_with_X
 from sods_packages.imported.nix_ghp_import import nix_ghp_import
@@ -9233,6 +9256,7 @@ from sods_packages.imported.nix_network_uri import nix_network_uri
 from sods_packages.imported.nix_networkmanager import nix_networkmanager
 from sods_packages.imported.nix_networkx import nix_networkx
 from sods_packages.imported.nix_newt import nix_newt
+from sods_packages.imported.nix_newtype_generics import nix_newtype_generics
 from sods_packages.imported.nix_nfs_utils import nix_nfs_utils
 from sods_packages.imported.nix_nftables import nix_nftables
 from sods_packages.imported.nix_nghttp2 import nix_nghttp2
@@ -9521,6 +9545,7 @@ from sods_packages.imported.nix_patch_ng import nix_patch_ng
 from sods_packages.imported.nix_patchelf import nix_patchelf
 from sods_packages.imported.nix_patchelf_0_19_2_unstable_2026_10_20 import nix_patchelf_0_19_2_unstable_2026_10_20
 from sods_packages.imported.nix_path import nix_path
+from sods_packages.imported.nix_path_0_9_6 import nix_path_0_9_6
 from sods_packages.imported.nix_path_io import nix_path_io
 from sods_packages.imported.nix_pathspec import nix_pathspec
 from sods_packages.imported.nix_pathvalidate import nix_pathvalidate
@@ -11207,6 +11232,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CUnit', nix_CUnit),
   ('Cabal', nix_Cabal),
   ('Cabal-syntax', nix_Cabal_syntax),
+  ('Cabal-syntax-3.14.2.0', nix_Cabal_syntax_3_14_2_0),
   ('Cairo', nix_Cairo),
   ('Cairo-GObject', nix_Cairo_GObject),
   ('Cake.Tool', nix_Cake_Tool),
@@ -11595,6 +11621,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Math-Random-ISAAC', nix_Math_Random_ISAAC),
   ('MediatR', nix_MediatR),
   ('MegaApiClient', nix_MegaApiClient),
+  ('MemoTrie', nix_MemoTrie),
   ('MenhirLib', nix_MenhirLib),
   ('MessagePack', nix_MessagePack),
   ('MessagePack.Annotations', nix_MessagePack_Annotations),
@@ -15232,6 +15259,7 @@ PACKAGES: Map[str, Package] = Map([
   ('chmlib', nix_chmlib),
   ('chntpw', nix_chntpw),
   ('chocolate-doom', nix_chocolate_doom),
+  ('choice', nix_choice),
   ('cholmod-extra', nix_cholmod_extra),
   ('chonburi', nix_chonburi),
   ('choose', nix_choose),
@@ -18711,12 +18739,31 @@ PACKAGES: Map[str, Package] = Map([
   ('fortran-language-server', nix_fortran_language_server),
   ('fortune-kind', nix_fortune_kind),
   ('fortune-mod', nix_fortune_mod),
+  ('foss-flame', nix_foss_flame),
+  ('fossil', nix_fossil),
+  ('fotema', nix_fotema),
+  ('fotowall', nix_fotowall),
   ('foundation', nix_foundation),
+  ('foundationdb', nix_foundationdb),
+  ('foundry', nix_foundry),
+  ('four-in-a-row', nix_four_in_a_row),
+  ('fourmolu', nix_fourmolu),
   ('fox', nix_fox),
+  ('foxdot', nix_foxdot),
+  ('foxglove-cli', nix_foxglove_cli),
+  ('foxglove-studio', nix_foxglove_studio),
+  ('foxmarks', nix_foxmarks),
+  ('fp16', nix_fp16),
   ('fparser', nix_fparser),
+  ('fpart', nix_fpart),
+  ('fpattern', nix_fpattern),
   ('fpc', nix_fpc),
   ('fpc-binary', nix_fpc_binary),
+  ('fping', nix_fping),
   ('fplll', nix_fplll),
+  ('fpm', nix_fpm),
+  ('fpm2', nix_fpm2),
+  ('fpp', nix_fpp),
   ('frameworkintegration', nix_frameworkintegration),
   ('free', nix_free),
   ('freealut', nix_freealut),
@@ -18795,6 +18842,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gftools', nix_gftools),
   ('gfxstream', nix_gfxstream),
   ('ghc-exactprint', nix_ghc_exactprint),
+  ('ghc-lib-parser', nix_ghc_lib_parser),
   ('ghc-paths', nix_ghc_paths),
   ('ghostscript-with-X', nix_ghostscript_with_X),
   ('ghp-import', nix_ghp_import),
@@ -20226,6 +20274,7 @@ PACKAGES: Map[str, Package] = Map([
   ('networkmanager', nix_networkmanager),
   ('networkx', nix_networkx),
   ('newt', nix_newt),
+  ('newtype-generics', nix_newtype_generics),
   ('nfs-utils', nix_nfs_utils),
   ('nftables', nix_nftables),
   ('nghttp2', nix_nghttp2),
@@ -20514,6 +20563,7 @@ PACKAGES: Map[str, Package] = Map([
   ('patchelf', nix_patchelf),
   ('patchelf-0.19.2-unstable-2026-10-20', nix_patchelf_0_19_2_unstable_2026_10_20),
   ('path', nix_path),
+  ('path-0.9.6', nix_path_0_9_6),
   ('path-io', nix_path_io),
   ('pathspec', nix_pathspec),
   ('pathvalidate', nix_pathvalidate),
