@@ -14,9 +14,9 @@ from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
 from sods_packages.imported.nix_libsysprof_capture import nix_libsysprof_capture
 from sods_packages.imported.nix_spidermonkey import nix_spidermonkey
-from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_cairo import nix_cairo
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods.pkgs import which
 
@@ -41,9 +41,9 @@ nix_gjs = package(
     nix_at_spi2_core,
     nix_libsysprof_capture,
     nix_spidermonkey,
-    nix_glib,
+    nix_glib_2_90_1,
     nix_cairo,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_gdk_pixbuf,
     which,
   ),

@@ -54984,41 +54984,155 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gittyup"
   },
+  "gitu": {
+    "attr": "gitu",
+    "module": "nix_gitu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitu"
+  },
+  "gitui": {
+    "attr": "gitui",
+    "module": "nix_gitui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitui"
+  },
   "gitup": {
     "attr": "git-repo-updater",
     "module": "nix_gitup",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gitup"
   },
+  "gitwatch": {
+    "attr": "gitwatch",
+    "module": "nix_gitwatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitwatch"
+  },
+  "gitxray": {
+    "attr": "gitxray",
+    "module": "nix_gitxray",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitxray"
+  },
   "givaro": {
-    "attr": "dependency:/nix/store/cfyprf8pjiijicm4gdd87ml9zl9zld1p-givaro-4.2.1.drv",
+    "attr": "givaro",
     "module": "nix_givaro",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_givaro"
   },
+  "gixy": {
+    "attr": "gixy",
+    "module": "nix_gixy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gixy"
+  },
+  "giza": {
+    "attr": "giza",
+    "module": "nix_giza",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_giza"
+  },
+  "gjo": {
+    "attr": "gjo",
+    "module": "nix_gjo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gjo"
+  },
   "gjs": {
-    "attr": "dependency:/nix/store/w0vxbhazr2vf8fr7qiqz4r4ljjgwymha-gjs-1.90.1.drv",
+    "attr": "gjs",
     "module": "nix_gjs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gjs"
   },
+  "gk-cli": {
+    "attr": "gk-cli",
+    "module": "nix_gk_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gk_cli"
+  },
   "gklib": {
-    "attr": "dependency:/nix/store/wl0182dh033k9mlhrdmwrbw8ara4qlyl-gklib-5.1.1-unstable-2025-07-15.drv",
+    "attr": "gklib",
     "module": "nix_gklib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gklib"
   },
+  "gl-117": {
+    "attr": "gl117",
+    "module": "nix_gl_117",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gl_117"
+  },
+  "gl-gsync-demo": {
+    "attr": "gl-gsync-demo",
+    "module": "nix_gl_gsync_demo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gl_gsync_demo"
+  },
   "gl2ps": {
-    "attr": "dependency:/nix/store/c9vf6bq3fklr7p5w1lg87n3qgmq50nwy-gl2ps-1.4.2.drv",
+    "attr": "gl2ps",
     "module": "nix_gl2ps",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gl2ps"
+  },
+  "gl3w": {
+    "attr": "gl3w",
+    "module": "nix_gl3w",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gl3w"
+  },
+  "glab": {
+    "attr": "glab",
+    "module": "nix_glab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glab"
+  },
+  "glab-tui": {
+    "attr": "glab-tui",
+    "module": "nix_glab_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glab_tui"
+  },
+  "glabels-qt": {
+    "attr": "glabels-qt",
+    "module": "nix_glabels_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glabels_qt"
   },
   "glad2": {
     "attr": "dependency:/nix/store/3yr1sbpmz8m20rb5h085wdl7b1gww9m5-python3.14-glad2-2.0.8.drv",
     "module": "nix_glad2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glad2"
+  },
+  "glade": {
+    "attr": "glade",
+    "module": "nix_glade",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glade"
+  },
+  "gladtex": {
+    "attr": "gladtex",
+    "module": "nix_gladtex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gladtex"
+  },
+  "glamoroustoolkit": {
+    "attr": "glamoroustoolkit",
+    "module": "nix_glamoroustoolkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glamoroustoolkit"
+  },
+  "glance": {
+    "attr": "glance",
+    "module": "nix_glance",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glance"
+  },
+  "glance-agent": {
+    "attr": "glance-agent",
+    "module": "nix_glance_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glance_agent"
   },
   "glaze": {
     "attr": "dependency:/nix/store/ym8gvijypf0hgpqiwh0vd8zgc9phn38w-glaze-9.0.0.drv",
@@ -68028,6 +68142,12 @@
     "module": "nix_python_dotenv",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_dotenv"
+  },
+  "python-glanceclient": {
+    "attr": "glanceclient",
+    "module": "nix_python_glanceclient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_glanceclient"
   },
   "python-ldap": {
     "attr": "dependency:/nix/store/glrcq4mgp47p9bwxch8qb6kwfzlib826-python3.14-python-ldap-3.4.8.drv",

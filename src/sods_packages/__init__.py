@@ -8967,12 +8967,31 @@ from sods_packages.imported.nix_gittuf import nix_gittuf
 from sods_packages.imported.nix_gitty import nix_gitty
 from sods_packages.imported.nix_gittype import nix_gittype
 from sods_packages.imported.nix_gittyup import nix_gittyup
+from sods_packages.imported.nix_gitu import nix_gitu
+from sods_packages.imported.nix_gitui import nix_gitui
 from sods_packages.imported.nix_gitup import nix_gitup
+from sods_packages.imported.nix_gitwatch import nix_gitwatch
+from sods_packages.imported.nix_gitxray import nix_gitxray
 from sods_packages.imported.nix_givaro import nix_givaro
+from sods_packages.imported.nix_gixy import nix_gixy
+from sods_packages.imported.nix_giza import nix_giza
+from sods_packages.imported.nix_gjo import nix_gjo
 from sods_packages.imported.nix_gjs import nix_gjs
+from sods_packages.imported.nix_gk_cli import nix_gk_cli
 from sods_packages.imported.nix_gklib import nix_gklib
+from sods_packages.imported.nix_gl_117 import nix_gl_117
+from sods_packages.imported.nix_gl_gsync_demo import nix_gl_gsync_demo
 from sods_packages.imported.nix_gl2ps import nix_gl2ps
+from sods_packages.imported.nix_gl3w import nix_gl3w
+from sods_packages.imported.nix_glab import nix_glab
+from sods_packages.imported.nix_glab_tui import nix_glab_tui
+from sods_packages.imported.nix_glabels_qt import nix_glabels_qt
 from sods_packages.imported.nix_glad2 import nix_glad2
+from sods_packages.imported.nix_glade import nix_glade
+from sods_packages.imported.nix_gladtex import nix_gladtex
+from sods_packages.imported.nix_glamoroustoolkit import nix_glamoroustoolkit
+from sods_packages.imported.nix_glance import nix_glance
+from sods_packages.imported.nix_glance_agent import nix_glance_agent
 from sods_packages.imported.nix_glaze import nix_glaze
 from sods_packages.imported.nix_glee import nix_glee
 from sods_packages.imported.nix_glew import nix_glew
@@ -11138,6 +11157,7 @@ from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
 from sods_packages.imported.nix_python_dbusmock import nix_python_dbusmock
 from sods_packages.imported.nix_python_discovery import nix_python_discovery
 from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
+from sods_packages.imported.nix_python_glanceclient import nix_python_glanceclient
 from sods_packages.imported.nix_python_ldap import nix_python_ldap
 from sods_packages.imported.nix_python_lorem import nix_python_lorem
 from sods_packages.imported.nix_python_magic import nix_python_magic
@@ -21332,12 +21352,31 @@ PACKAGES: Map[str, Package] = Map([
   ('gitty', nix_gitty),
   ('gittype', nix_gittype),
   ('gittyup', nix_gittyup),
+  ('gitu', nix_gitu),
+  ('gitui', nix_gitui),
   ('gitup', nix_gitup),
+  ('gitwatch', nix_gitwatch),
+  ('gitxray', nix_gitxray),
   ('givaro', nix_givaro),
+  ('gixy', nix_gixy),
+  ('giza', nix_giza),
+  ('gjo', nix_gjo),
   ('gjs', nix_gjs),
+  ('gk-cli', nix_gk_cli),
   ('gklib', nix_gklib),
+  ('gl-117', nix_gl_117),
+  ('gl-gsync-demo', nix_gl_gsync_demo),
   ('gl2ps', nix_gl2ps),
+  ('gl3w', nix_gl3w),
+  ('glab', nix_glab),
+  ('glab-tui', nix_glab_tui),
+  ('glabels-qt', nix_glabels_qt),
   ('glad2', nix_glad2),
+  ('glade', nix_glade),
+  ('gladtex', nix_gladtex),
+  ('glamoroustoolkit', nix_glamoroustoolkit),
+  ('glance', nix_glance),
+  ('glance-agent', nix_glance_agent),
   ('glaze', nix_glaze),
   ('glee', nix_glee),
   ('glew', nix_glew),
@@ -23503,6 +23542,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-dbusmock', nix_python_dbusmock),
   ('python-discovery', nix_python_discovery),
   ('python-dotenv', nix_python_dotenv),
+  ('python-glanceclient', nix_python_glanceclient),
   ('python-ldap', nix_python_ldap),
   ('python-lorem', nix_python_lorem),
   ('python-magic', nix_python_magic),
