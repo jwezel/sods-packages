@@ -6489,6 +6489,30 @@ from sods_packages.imported.nix_endlines import nix_endlines
 from sods_packages.imported.nix_enet import nix_enet
 from sods_packages.imported.nix_engage import nix_engage
 from sods_packages.imported.nix_engauge_digitizer import nix_engauge_digitizer
+from sods_packages.imported.nix_engelsystem import nix_engelsystem
+from sods_packages.imported.nix_engrampa import nix_engrampa
+from sods_packages.imported.nix_enhanced_ctorrent_dhn import nix_enhanced_ctorrent_dhn
+from sods_packages.imported.nix_enigma import nix_enigma
+from sods_packages.imported.nix_enjarify import nix_enjarify
+from sods_packages.imported.nix_enkei import nix_enkei
+from sods_packages.imported.nix_enochecker_core import nix_enochecker_core
+from sods_packages.imported.nix_enochecker_test import nix_enochecker_test
+from sods_packages.imported.nix_enpass import nix_enpass
+from sods_packages.imported.nix_enpass_cli import nix_enpass_cli
+from sods_packages.imported.nix_enroll import nix_enroll
+from sods_packages.imported.nix_enroot import nix_enroot
+from sods_packages.imported.nix_enry import nix_enry
+from sods_packages.imported.nix_enscript import nix_enscript
+from sods_packages.imported.nix_ensemble_chorus import nix_ensemble_chorus
+from sods_packages.imported.nix_ent import nix_ent
+from sods_packages.imported.nix_ent_go import nix_ent_go
+from sods_packages.imported.nix_entangle import nix_entangle
+from sods_packages.imported.nix_entangled import nix_entangled
+from sods_packages.imported.nix_ente_auth import nix_ente_auth
+from sods_packages.imported.nix_ente_cli import nix_ente_cli
+from sods_packages.imported.nix_ente_desktop import nix_ente_desktop
+from sods_packages.imported.nix_ente_web_photos import nix_ente_web_photos
+from sods_packages.imported.nix_enter_tex import nix_enter_tex
 from sods_packages.imported.nix_entropy import nix_entropy
 from sods_packages.imported.nix_env_locale import nix_env_locale
 from sods_packages.imported.nix_ephemeral_port_reserve import nix_ephemeral_port_reserve
@@ -6601,6 +6625,7 @@ from sods_packages.imported.nix_flint import nix_flint
 from sods_packages.imported.nix_flit_core import nix_flit_core
 from sods_packages.imported.nix_flit_scm import nix_flit_scm
 from sods_packages.imported.nix_flite import nix_flite
+from sods_packages.imported.nix_flock import nix_flock
 from sods_packages.imported.nix_flocq import nix_flocq
 from sods_packages.imported.nix_fltk import nix_fltk
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
@@ -6696,6 +6721,7 @@ from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_gettext_1_07 import nix_gettext_1_07
 from sods_packages.imported.nix_gevent import nix_gevent
 from sods_packages.imported.nix_gexiv2 import nix_gexiv2
+from sods_packages.imported.nix_gexiv2_0_14_6 import nix_gexiv2_0_14_6
 from sods_packages.imported.nix_gflags import nix_gflags
 from sods_packages.imported.nix_gflanguages import nix_gflanguages
 from sods_packages.imported.nix_gfmetadata import nix_gfmetadata
@@ -7138,6 +7164,7 @@ from sods_packages.imported.nix_jsonpatch import nix_jsonpatch
 from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
 from sods_packages.imported.nix_jsonpointer import nix_jsonpointer
 from sods_packages.imported.nix_jsonrpclib_pelix import nix_jsonrpclib_pelix
+from sods_packages.imported.nix_jsons import nix_jsons
 from sods_packages.imported.nix_jsonschema import nix_jsonschema
 from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
 from sods_packages.imported.nix_jst_config import nix_jst_config
@@ -7400,6 +7427,10 @@ from sods_packages.imported.nix_libfyaml import nix_libfyaml
 from sods_packages.imported.nix_libgccjit import nix_libgccjit
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
 from sods_packages.imported.nix_libgdiplus import nix_libgdiplus
+from sods_packages.imported.nix_libgedit_amtk import nix_libgedit_amtk
+from sods_packages.imported.nix_libgedit_gfls import nix_libgedit_gfls
+from sods_packages.imported.nix_libgedit_gtksourceview import nix_libgedit_gtksourceview
+from sods_packages.imported.nix_libgedit_tepl import nix_libgedit_tepl
 from sods_packages.imported.nix_libgee import nix_libgee
 from sods_packages.imported.nix_libgeotiff import nix_libgeotiff
 from sods_packages.imported.nix_libgepub import nix_libgepub
@@ -8236,6 +8267,7 @@ from sods_packages.imported.nix_openjdk import nix_openjdk
 from sods_packages.imported.nix_openjdk_bin_alda import nix_openjdk_bin_alda
 from sods_packages.imported.nix_openjdk_headless import nix_openjdk_headless
 from sods_packages.imported.nix_openjdk_headless_11_0_33_1_1 import nix_openjdk_headless_11_0_33_1_1
+from sods_packages.imported.nix_openjdk_headless_17_0_21_1_2 import nix_openjdk_headless_17_0_21_1_2
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_openjph import nix_openjph
 from sods_packages.imported.nix_openldap import nix_openldap
@@ -9121,6 +9153,7 @@ from sods_packages.imported.nix_spool import nix_spool
 from sods_packages.imported.nix_spooles import nix_spooles
 from sods_packages.imported.nix_spral import nix_spral
 from sods_packages.imported.nix_sqlalchemy import nix_sqlalchemy
+from sods_packages.imported.nix_sqlcipher import nix_sqlcipher
 from sods_packages.imported.nix_sqlite_connector_odbc import nix_sqlite_connector_odbc
 from sods_packages.imported.nix_sqlite_net_pcl import nix_sqlite_net_pcl
 from sods_packages.imported.nix_sqlite3 import nix_sqlite3
@@ -9397,6 +9430,7 @@ from sods_packages.imported.nix_typeshare import nix_typeshare
 from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
 from sods_packages.imported.nix_typing_inspect import nix_typing_inspect
 from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_typish import nix_typish
 from sods_packages.imported.nix_typogrify import nix_typogrify
 from sods_packages.imported.nix_typst import nix_typst
 from sods_packages.imported.nix_typst_symbols import nix_typst_symbols
@@ -16229,6 +16263,30 @@ PACKAGES: Map[str, Package] = Map([
   ('enet', nix_enet),
   ('engage', nix_engage),
   ('engauge-digitizer', nix_engauge_digitizer),
+  ('engelsystem', nix_engelsystem),
+  ('engrampa', nix_engrampa),
+  ('enhanced-ctorrent-dhn', nix_enhanced_ctorrent_dhn),
+  ('enigma', nix_enigma),
+  ('enjarify', nix_enjarify),
+  ('enkei', nix_enkei),
+  ('enochecker-core', nix_enochecker_core),
+  ('enochecker-test', nix_enochecker_test),
+  ('enpass', nix_enpass),
+  ('enpass-cli', nix_enpass_cli),
+  ('enroll', nix_enroll),
+  ('enroot', nix_enroot),
+  ('enry', nix_enry),
+  ('enscript', nix_enscript),
+  ('ensemble-chorus', nix_ensemble_chorus),
+  ('ent', nix_ent),
+  ('ent-go', nix_ent_go),
+  ('entangle', nix_entangle),
+  ('entangled', nix_entangled),
+  ('ente-auth', nix_ente_auth),
+  ('ente-cli', nix_ente_cli),
+  ('ente-desktop', nix_ente_desktop),
+  ('ente-web-photos', nix_ente_web_photos),
+  ('enter-tex', nix_enter_tex),
   ('entropy', nix_entropy),
   ('env-locale', nix_env_locale),
   ('ephemeral-port-reserve', nix_ephemeral_port_reserve),
@@ -16341,6 +16399,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flit-core', nix_flit_core),
   ('flit-scm', nix_flit_scm),
   ('flite', nix_flite),
+  ('flock', nix_flock),
   ('flocq', nix_flocq),
   ('fltk', nix_fltk),
   ('fluidsynth', nix_fluidsynth),
@@ -16436,6 +16495,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gettext-1.07', nix_gettext_1_07),
   ('gevent', nix_gevent),
   ('gexiv2', nix_gexiv2),
+  ('gexiv2-0.14.6', nix_gexiv2_0_14_6),
   ('gflags', nix_gflags),
   ('gflanguages', nix_gflanguages),
   ('gfmetadata', nix_gfmetadata),
@@ -16878,6 +16938,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jsonpath-ng', nix_jsonpath_ng),
   ('jsonpointer', nix_jsonpointer),
   ('jsonrpclib-pelix', nix_jsonrpclib_pelix),
+  ('jsons', nix_jsons),
   ('jsonschema', nix_jsonschema),
   ('jsonschema-specifications', nix_jsonschema_specifications),
   ('jst-config', nix_jst_config),
@@ -17140,6 +17201,10 @@ PACKAGES: Map[str, Package] = Map([
   ('libgccjit', nix_libgccjit),
   ('libgcrypt', nix_libgcrypt),
   ('libgdiplus', nix_libgdiplus),
+  ('libgedit-amtk', nix_libgedit_amtk),
+  ('libgedit-gfls', nix_libgedit_gfls),
+  ('libgedit-gtksourceview', nix_libgedit_gtksourceview),
+  ('libgedit-tepl', nix_libgedit_tepl),
   ('libgee', nix_libgee),
   ('libgeotiff', nix_libgeotiff),
   ('libgepub', nix_libgepub),
@@ -17976,6 +18041,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openjdk-bin-alda', nix_openjdk_bin_alda),
   ('openjdk-headless', nix_openjdk_headless),
   ('openjdk-headless-11.0.33.1+1', nix_openjdk_headless_11_0_33_1_1),
+  ('openjdk-headless-17.0.21.1+2', nix_openjdk_headless_17_0_21_1_2),
   ('openjpeg', nix_openjpeg),
   ('openjph', nix_openjph),
   ('openldap', nix_openldap),
@@ -18861,6 +18927,7 @@ PACKAGES: Map[str, Package] = Map([
   ('spooles', nix_spooles),
   ('spral', nix_spral),
   ('sqlalchemy', nix_sqlalchemy),
+  ('sqlcipher', nix_sqlcipher),
   ('sqlite-connector-odbc', nix_sqlite_connector_odbc),
   ('sqlite-net-pcl', nix_sqlite_net_pcl),
   ('sqlite3', nix_sqlite3),
@@ -19137,6 +19204,7 @@ PACKAGES: Map[str, Package] = Map([
   ('typing-extensions', nix_typing_extensions),
   ('typing-inspect', nix_typing_inspect),
   ('typing-inspection', nix_typing_inspection),
+  ('typish', nix_typish),
   ('typogrify', nix_typogrify),
   ('typst', nix_typst),
   ('typst-symbols', nix_typst_symbols),

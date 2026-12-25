@@ -1,0 +1,49 @@
+{
+  "attr": "ensureNewerSourcesForZipFilesHook",
+  "error": "ensure-newer-sources-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "ensure-newer-sources-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/v62n9dsxs4p3i4prwdrrgybf1kkw1qs3-ensure-newer-sources-hook.drv": {
+        "attr": "ensure-newer-sources-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/v62n9dsxs4p3i4prwdrrgybf1kkw1qs3-ensure-newer-sources-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "ensure-newer-sources-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "ensure-newer-sources-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/v62n9dsxs4p3i4prwdrrgybf1kkw1qs3-ensure-newer-sources-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "ensure-newer-sources-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "ensure-newer-sources-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}
