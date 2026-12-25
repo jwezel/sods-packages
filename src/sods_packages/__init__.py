@@ -9348,9 +9348,30 @@ from sods_packages.imported.nix_go_1_26_12 import nix_go_1_26_12
 from sods_packages.imported.nix_go_arch_lint import nix_go_arch_lint
 from sods_packages.imported.nix_go_audit import nix_go_audit
 from sods_packages.imported.nix_go_autoconfig import nix_go_autoconfig
+from sods_packages.imported.nix_go_avahi_cname import nix_go_avahi_cname
+from sods_packages.imported.nix_go_away import nix_go_away
+from sods_packages.imported.nix_go_bare import nix_go_bare
 from sods_packages.imported.nix_go_bindata import nix_go_bindata
 from sods_packages.imported.nix_go_bindata_assetfs import nix_go_bindata_assetfs
+from sods_packages.imported.nix_go_blueprint import nix_go_blueprint
+from sods_packages.imported.nix_go_c8y_cli import nix_go_c8y_cli
+from sods_packages.imported.nix_go_callvis import nix_go_callvis
+from sods_packages.imported.nix_go_camo import nix_go_camo
+from sods_packages.imported.nix_go_car import nix_go_car
+from sods_packages.imported.nix_go_chromecast import nix_go_chromecast
 from sods_packages.imported.nix_go_containerregistry import nix_go_containerregistry
+from sods_packages.imported.nix_go_cover_treemap import nix_go_cover_treemap
+from sods_packages.imported.nix_go_cqhttp import nix_go_cqhttp
+from sods_packages.imported.nix_go_critic import nix_go_critic
+from sods_packages.imported.nix_go_crx3 import nix_go_crx3
+from sods_packages.imported.nix_go_csp_collector import nix_go_csp_collector
+from sods_packages.imported.nix_go_cve_search import nix_go_cve_search
+from sods_packages.imported.nix_go_dnscollector import nix_go_dnscollector
+from sods_packages.imported.nix_go_dork import nix_go_dork
+from sods_packages.imported.nix_go_ecoflow_exporter import nix_go_ecoflow_exporter
+from sods_packages.imported.nix_go_enum import nix_go_enum
+from sods_packages.imported.nix_go_errorlint import nix_go_errorlint
+from sods_packages.imported.nix_go_ethereum import nix_go_ethereum
 from sods_packages.imported.nix_go_licenses import nix_go_licenses
 from sods_packages.imported.nix_go_md2man import nix_go_md2man
 from sods_packages.imported.nix_go_mockery_2 import nix_go_mockery_2
@@ -12320,6 +12341,7 @@ from sods_packages.imported.nix_tiny_proxy import nix_tiny_proxy
 from sods_packages.imported.nix_tinycmmc import nix_tinycmmc
 from sods_packages.imported.nix_tinycss2 import nix_tinycss2
 from sods_packages.imported.nix_tinygltf import nix_tinygltf
+from sods_packages.imported.nix_tinygo import nix_tinygo
 from sods_packages.imported.nix_tinysparql import nix_tinysparql
 from sods_packages.imported.nix_tinyxml import nix_tinyxml
 from sods_packages.imported.nix_tinyxml2 import nix_tinyxml2
@@ -22179,9 +22201,30 @@ PACKAGES: Map[str, Package] = Map([
   ('go-arch-lint', nix_go_arch_lint),
   ('go-audit', nix_go_audit),
   ('go-autoconfig', nix_go_autoconfig),
+  ('go-avahi-cname', nix_go_avahi_cname),
+  ('go-away', nix_go_away),
+  ('go-bare', nix_go_bare),
   ('go-bindata', nix_go_bindata),
   ('go-bindata-assetfs', nix_go_bindata_assetfs),
+  ('go-blueprint', nix_go_blueprint),
+  ('go-c8y-cli', nix_go_c8y_cli),
+  ('go-callvis', nix_go_callvis),
+  ('go-camo', nix_go_camo),
+  ('go-car', nix_go_car),
+  ('go-chromecast', nix_go_chromecast),
   ('go-containerregistry', nix_go_containerregistry),
+  ('go-cover-treemap', nix_go_cover_treemap),
+  ('go-cqhttp', nix_go_cqhttp),
+  ('go-critic', nix_go_critic),
+  ('go-crx3', nix_go_crx3),
+  ('go-csp-collector', nix_go_csp_collector),
+  ('go-cve-search', nix_go_cve_search),
+  ('go-dnscollector', nix_go_dnscollector),
+  ('go-dork', nix_go_dork),
+  ('go-ecoflow-exporter', nix_go_ecoflow_exporter),
+  ('go-enum', nix_go_enum),
+  ('go-errorlint', nix_go_errorlint),
+  ('go-ethereum', nix_go_ethereum),
   ('go-licenses', nix_go_licenses),
   ('go-md2man', nix_go_md2man),
   ('go-mockery_2', nix_go_mockery_2),
@@ -25151,6 +25194,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tinycmmc', nix_tinycmmc),
   ('tinycss2', nix_tinycss2),
   ('tinygltf', nix_tinygltf),
+  ('tinygo', nix_tinygo),
   ('tinysparql', nix_tinysparql),
   ('tinyxml', nix_tinyxml),
   ('tinyxml2', nix_tinyxml2),

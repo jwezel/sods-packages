@@ -27215,6 +27215,9 @@
     "variable": "nix_cheating_daddy"
   },
   "check": {
+    "aliases": [
+      "go-check"
+    ],
     "attr": "check",
     "module": "nix_check",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -57325,26 +57328,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_autoconfig"
   },
+  "go-avahi-cname": {
+    "attr": "go-avahi-cname",
+    "module": "nix_go_avahi_cname",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_avahi_cname"
+  },
+  "go-away": {
+    "attr": "go-away",
+    "module": "nix_go_away",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_away"
+  },
+  "go-bare": {
+    "attr": "go-bare",
+    "module": "nix_go_bare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_bare"
+  },
   "go-bindata": {
-    "attr": "dependency:/nix/store/jgfyqfx2k23bd1r1zk45q89vjnvcv06v-go-bindata-4.0.2.drv",
+    "attr": "go-bindata",
     "module": "nix_go_bindata",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_bindata"
   },
   "go-bindata-assetfs": {
-    "attr": "dependency:/nix/store/49218dlhsg85c8y6qr2ajx59mjg8wpq4-go-bindata-assetfs-1.0.1-unstable-2022-04-12.drv",
+    "attr": "go-bindata-assetfs",
     "module": "nix_go_bindata_assetfs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_bindata_assetfs"
   },
+  "go-blueprint": {
+    "attr": "go-blueprint",
+    "module": "nix_go_blueprint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_blueprint"
+  },
+  "go-c8y-cli": {
+    "attr": "go-c8y-cli",
+    "module": "nix_go_c8y_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_c8y_cli"
+  },
+  "go-callvis": {
+    "attr": "go-callvis",
+    "module": "nix_go_callvis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_callvis"
+  },
+  "go-camo": {
+    "attr": "go-camo",
+    "module": "nix_go_camo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_camo"
+  },
+  "go-car": {
+    "attr": "go-car",
+    "module": "nix_go_car",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_car"
+  },
+  "go-chromecast": {
+    "attr": "go-chromecast",
+    "module": "nix_go_chromecast",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_chromecast"
+  },
   "go-containerregistry": {
-    "aliases": [
-      "gcrane"
-    ],
-    "attr": "crane",
+    "attr": "go-containerregistry",
     "module": "nix_go_containerregistry",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_containerregistry"
+  },
+  "go-cover-treemap": {
+    "attr": "go-cover-treemap",
+    "module": "nix_go_cover_treemap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_cover_treemap"
+  },
+  "go-cqhttp": {
+    "attr": "go-cqhttp",
+    "module": "nix_go_cqhttp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_cqhttp"
+  },
+  "go-critic": {
+    "attr": "go-critic",
+    "module": "nix_go_critic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_critic"
+  },
+  "go-crx3": {
+    "attr": "go-crx3",
+    "module": "nix_go_crx3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_crx3"
+  },
+  "go-csp-collector": {
+    "attr": "go-csp-collector",
+    "module": "nix_go_csp_collector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_csp_collector"
+  },
+  "go-cve-search": {
+    "attr": "go-cve-search",
+    "module": "nix_go_cve_search",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_cve_search"
+  },
+  "go-dnscollector": {
+    "attr": "go-dnscollector",
+    "module": "nix_go_dnscollector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_dnscollector"
+  },
+  "go-dork": {
+    "attr": "go-dork",
+    "module": "nix_go_dork",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_dork"
+  },
+  "go-ecoflow-exporter": {
+    "attr": "go-ecoflow-exporter",
+    "module": "nix_go_ecoflow_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_ecoflow_exporter"
+  },
+  "go-enum": {
+    "attr": "go-enum",
+    "module": "nix_go_enum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_enum"
+  },
+  "go-errorlint": {
+    "attr": "go-errorlint",
+    "module": "nix_go_errorlint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_errorlint"
+  },
+  "go-ethereum": {
+    "attr": "go-ethereum",
+    "module": "nix_go_ethereum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_ethereum"
   },
   "go-licenses": {
     "attr": "dependency:/nix/store/vyxcl8xppz9bv1kb6k7a8bqdimadxz0w-go-licenses-2.0.1.drv",
@@ -75180,6 +75306,12 @@
     "module": "nix_tinygltf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tinygltf"
+  },
+  "tinygo": {
+    "attr": "dependency:/nix/store/0mmfkn53ipqxnw2gzg38anzabvid1lrp-tinygo-0.45.0.drv",
+    "module": "nix_tinygo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinygo"
   },
   "tinysparql": {
     "attr": "dependency:/nix/store/qp8qncv13fgrb7di3gv67xqka69dzax5-tinysparql-3.12.0.drv",
