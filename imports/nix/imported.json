@@ -51903,6 +51903,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fxlinuxprintutil"
   },
+  "fxload": {
+    "attr": "fxload",
+    "module": "nix_fxload",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fxload"
+  },
   "fyi": {
     "attr": "fyi",
     "module": "nix_fyi",

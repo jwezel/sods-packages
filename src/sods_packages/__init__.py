@@ -8472,6 +8472,7 @@ from sods_packages.imported.nix_fx_cast_bridge import nix_fx_cast_bridge
 from sods_packages.imported.nix_fx_sh import nix_fx_sh
 from sods_packages.imported.nix_fxlinuxprint import nix_fxlinuxprint
 from sods_packages.imported.nix_fxlinuxprintutil import nix_fxlinuxprintutil
+from sods_packages.imported.nix_fxload import nix_fxload
 from sods_packages.imported.nix_fyi import nix_fyi
 from sods_packages.imported.nix_fyne import nix_fyne
 from sods_packages.imported.nix_fypp import nix_fypp
@@ -21552,6 +21553,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fx-sh', nix_fx_sh),
   ('fxlinuxprint', nix_fxlinuxprint),
   ('fxlinuxprintutil', nix_fxlinuxprintutil),
+  ('fxload', nix_fxload),
   ('fyi', nix_fyi),
   ('fyne', nix_fyne),
   ('fypp', nix_fypp),
