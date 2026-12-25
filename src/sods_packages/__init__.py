@@ -8573,8 +8573,28 @@ from sods_packages.imported.nix_ghc_paths import nix_ghc_paths
 from sods_packages.imported.nix_ghcherry import nix_ghcherry
 from sods_packages.imported.nix_ghcid import nix_ghcid
 from sods_packages.imported.nix_ghciwatch import nix_ghciwatch
+from sods_packages.imported.nix_ghdl_gcc import nix_ghdl_gcc
+from sods_packages.imported.nix_ghdl_llvm import nix_ghdl_llvm
+from sods_packages.imported.nix_ghdl_llvm_jit import nix_ghdl_llvm_jit
 from sods_packages.imported.nix_ghdl_mcode import nix_ghdl_mcode
+from sods_packages.imported.nix_ghdorker import nix_ghdorker
+from sods_packages.imported.nix_ghdump import nix_ghdump
+from sods_packages.imported.nix_ghex import nix_ghex
+from sods_packages.imported.nix_ghfetch import nix_ghfetch
+from sods_packages.imported.nix_ghgrab import nix_ghgrab
+from sods_packages.imported.nix_ghi import nix_ghi
+from sods_packages.imported.nix_ghidra import nix_ghidra
+from sods_packages.imported.nix_ghmap import nix_ghmap
+from sods_packages.imported.nix_ghorg import nix_ghorg
+from sods_packages.imported.nix_ghost import nix_ghost
+from sods_packages.imported.nix_ghost_cli import nix_ghost_cli
+from sods_packages.imported.nix_ghostfolio import nix_ghostfolio
+from sods_packages.imported.nix_ghosthound import nix_ghosthound
+from sods_packages.imported.nix_ghostie import nix_ghostie
+from sods_packages.imported.nix_ghostscript import nix_ghostscript
 from sods_packages.imported.nix_ghostscript_with_X import nix_ghostscript_with_X
+from sods_packages.imported.nix_ghosttohugo import nix_ghosttohugo
+from sods_packages.imported.nix_ghostty import nix_ghostty
 from sods_packages.imported.nix_ghp_import import nix_ghp_import
 from sods_packages.imported.nix_gi_cairo import nix_gi_cairo
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
@@ -8728,6 +8748,7 @@ from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_gtk_layer_shell import nix_gtk_layer_shell
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
 from sods_packages.imported.nix_gtk4 import nix_gtk4
+from sods_packages.imported.nix_gtk4_layer_shell import nix_gtk4_layer_shell
 from sods_packages.imported.nix_gtkmm import nix_gtkmm
 from sods_packages.imported.nix_gtkmm_4_24_0 import nix_gtkmm_4_24_0
 from sods_packages.imported.nix_gtksourceview import nix_gtksourceview
@@ -9708,6 +9729,7 @@ from sods_packages.imported.nix_libzdb import nix_libzdb
 from sods_packages.imported.nix_libzen import nix_libzen
 from sods_packages.imported.nix_libzip import nix_libzip
 from sods_packages.imported.nix_libzippp import nix_libzippp
+from sods_packages.imported.nix_lief import nix_lief
 from sods_packages.imported.nix_lifted_async import nix_lifted_async
 from sods_packages.imported.nix_lifted_base import nix_lifted_base
 from sods_packages.imported.nix_lillydap import nix_lillydap
@@ -10102,6 +10124,7 @@ from sods_packages.imported.nix_nodejs import nix_nodejs
 from sods_packages.imported.nix_nodejs_22_24_0 import nix_nodejs_22_24_0
 from sods_packages.imported.nix_nodejs_22_24_0_lhJqZCIn import nix_nodejs_22_24_0_lhJqZCIn
 from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
+from sods_packages.imported.nix_nodejs_26_15_0 import nix_nodejs_26_15_0
 from sods_packages.imported.nix_nodejs_slim import nix_nodejs_slim
 from sods_packages.imported.nix_nodtool import nix_nodtool
 from sods_packages.imported.nix_noiseprotocol import nix_noiseprotocol
@@ -10544,6 +10567,7 @@ from sods_packages.imported.nix_primesieve import nix_primesieve
 from sods_packages.imported.nix_primitive import nix_primitive
 from sods_packages.imported.nix_primitive_addr import nix_primitive_addr
 from sods_packages.imported.nix_priority import nix_priority
+from sods_packages.imported.nix_prisma_7 import nix_prisma_7
 from sods_packages.imported.nix_process_cpp import nix_process_cpp
 from sods_packages.imported.nix_process_extras import nix_process_extras
 from sods_packages.imported.nix_process_tests import nix_process_tests
@@ -11357,6 +11381,7 @@ from sods_packages.imported.nix_templ_foks import nix_templ_foks
 from sods_packages.imported.nix_template_glib import nix_template_glib
 from sods_packages.imported.nix_template_haskell_compat_v0208 import nix_template_haskell_compat_v0208
 from sods_packages.imported.nix_tempora import nix_tempora
+from sods_packages.imported.nix_temporal_capi import nix_temporal_capi
 from sods_packages.imported.nix_temporary import nix_temporary
 from sods_packages.imported.nix_tenacity import nix_tenacity
 from sods_packages.imported.nix_termbench_pro import nix_termbench_pro
@@ -20477,8 +20502,28 @@ PACKAGES: Map[str, Package] = Map([
   ('ghcherry', nix_ghcherry),
   ('ghcid', nix_ghcid),
   ('ghciwatch', nix_ghciwatch),
+  ('ghdl-gcc', nix_ghdl_gcc),
+  ('ghdl-llvm', nix_ghdl_llvm),
+  ('ghdl-llvm-jit', nix_ghdl_llvm_jit),
   ('ghdl-mcode', nix_ghdl_mcode),
+  ('ghdorker', nix_ghdorker),
+  ('ghdump', nix_ghdump),
+  ('ghex', nix_ghex),
+  ('ghfetch', nix_ghfetch),
+  ('ghgrab', nix_ghgrab),
+  ('ghi', nix_ghi),
+  ('ghidra', nix_ghidra),
+  ('ghmap', nix_ghmap),
+  ('ghorg', nix_ghorg),
+  ('ghost', nix_ghost),
+  ('ghost-cli', nix_ghost_cli),
+  ('ghostfolio', nix_ghostfolio),
+  ('ghosthound', nix_ghosthound),
+  ('ghostie', nix_ghostie),
+  ('ghostscript', nix_ghostscript),
   ('ghostscript-with-X', nix_ghostscript_with_X),
+  ('ghosttohugo', nix_ghosttohugo),
+  ('ghostty', nix_ghostty),
   ('ghp-import', nix_ghp_import),
   ('gi-cairo', nix_gi_cairo),
   ('gi-docgen', nix_gi_docgen),
@@ -20632,6 +20677,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gtk-layer-shell', nix_gtk_layer_shell),
   ('gtk-theme-framework', nix_gtk_theme_framework),
   ('gtk4', nix_gtk4),
+  ('gtk4-layer-shell', nix_gtk4_layer_shell),
   ('gtkmm', nix_gtkmm),
   ('gtkmm-4.24.0', nix_gtkmm_4_24_0),
   ('gtksourceview', nix_gtksourceview),
@@ -21612,6 +21658,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libzen', nix_libzen),
   ('libzip', nix_libzip),
   ('libzippp', nix_libzippp),
+  ('lief', nix_lief),
   ('lifted-async', nix_lifted_async),
   ('lifted-base', nix_lifted_base),
   ('lillydap', nix_lillydap),
@@ -22006,6 +22053,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nodejs-22.24.0', nix_nodejs_22_24_0),
   ('nodejs-22.24.0-lhJqZCIn', nix_nodejs_22_24_0_lhJqZCIn),
   ('nodejs-24.22.3', nix_nodejs_24_22_3),
+  ('nodejs-26.15.0', nix_nodejs_26_15_0),
   ('nodejs-slim', nix_nodejs_slim),
   ('nodtool', nix_nodtool),
   ('noiseprotocol', nix_noiseprotocol),
@@ -22448,6 +22496,7 @@ PACKAGES: Map[str, Package] = Map([
   ('primitive', nix_primitive),
   ('primitive-addr', nix_primitive_addr),
   ('priority', nix_priority),
+  ('prisma_7', nix_prisma_7),
   ('process-cpp', nix_process_cpp),
   ('process-extras', nix_process_extras),
   ('process-tests', nix_process_tests),
@@ -23261,6 +23310,7 @@ PACKAGES: Map[str, Package] = Map([
   ('template-glib', nix_template_glib),
   ('template-haskell-compat-v0208', nix_template_haskell_compat_v0208),
   ('tempora', nix_tempora),
+  ('temporal_capi', nix_temporal_capi),
   ('temporary', nix_temporary),
   ('tenacity', nix_tenacity),
   ('termbench-pro', nix_termbench_pro),
