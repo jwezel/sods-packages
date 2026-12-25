@@ -1111,6 +1111,7 @@ from sods_packages.imported.nix_SDL_gfx import nix_SDL_gfx
 from sods_packages.imported.nix_SDL_image import nix_SDL_image
 from sods_packages.imported.nix_SDL_mixer import nix_SDL_mixer
 from sods_packages.imported.nix_SDL_net import nix_SDL_net
+from sods_packages.imported.nix_SDL_net_1_2_8_unstable_2026_05_27 import nix_SDL_net_1_2_8_unstable_2026_05_27
 from sods_packages.imported.nix_SDL_sixel import nix_SDL_sixel
 from sods_packages.imported.nix_SDL_sound import nix_SDL_sound
 from sods_packages.imported.nix_SDL_stretch import nix_SDL_stretch
@@ -8233,9 +8234,48 @@ from sods_packages.imported.nix_garmin_grafana import nix_garmin_grafana
 from sods_packages.imported.nix_garmindb import nix_garmindb
 from sods_packages.imported.nix_garnet import nix_garnet
 from sods_packages.imported.nix_gash import nix_gash
+from sods_packages.imported.nix_gash_utils import nix_gash_utils
 from sods_packages.imported.nix_gast import nix_gast
+from sods_packages.imported.nix_gat import nix_gat
+from sods_packages.imported.nix_gate import nix_gate
+from sods_packages.imported.nix_gate12 import nix_gate12
+from sods_packages.imported.nix_gatekeeper import nix_gatekeeper
+from sods_packages.imported.nix_gatk import nix_gatk
+from sods_packages.imported.nix_gatling import nix_gatling
+from sods_packages.imported.nix_gato import nix_gato
+from sods_packages.imported.nix_gatsby_cli import nix_gatsby_cli
 from sods_packages.imported.nix_gattlib import nix_gattlib
+from sods_packages.imported.nix_gatus import nix_gatus
+from sods_packages.imported.nix_gatus_cli import nix_gatus_cli
+from sods_packages.imported.nix_gau import nix_gau
+from sods_packages.imported.nix_gauche import nix_gauche
+from sods_packages.imported.nix_gauche_bootstrap import nix_gauche_bootstrap
+from sods_packages.imported.nix_gauge import nix_gauge
+from sods_packages.imported.nix_gauge_wrapped import nix_gauge_wrapped
+from sods_packages.imported.nix_gav import nix_gav
+from sods_packages.imported.nix_gavin_bc import nix_gavin_bc
 from sods_packages.imported.nix_gavl import nix_gavl
+from sods_packages.imported.nix_gawd import nix_gawd
+from sods_packages.imported.nix_gawk_interactive import nix_gawk_interactive
+from sods_packages.imported.nix_gawk_with_extensions import nix_gawk_with_extensions
+from sods_packages.imported.nix_gawkextlib_abort import nix_gawkextlib_abort
+from sods_packages.imported.nix_gawkextlib_aregex import nix_gawkextlib_aregex
+from sods_packages.imported.nix_gawkextlib_csv import nix_gawkextlib_csv
+from sods_packages.imported.nix_gawkextlib_errno import nix_gawkextlib_errno
+from sods_packages.imported.nix_gawkextlib_gd import nix_gawkextlib_gd
+from sods_packages.imported.nix_gawkextlib_haru import nix_gawkextlib_haru
+from sods_packages.imported.nix_gawkextlib_json import nix_gawkextlib_json
+from sods_packages.imported.nix_gawkextlib_lib import nix_gawkextlib_lib
+from sods_packages.imported.nix_gawkextlib_lmdb import nix_gawkextlib_lmdb
+from sods_packages.imported.nix_gawkextlib_mbs import nix_gawkextlib_mbs
+from sods_packages.imported.nix_gawkextlib_mpfr import nix_gawkextlib_mpfr
+from sods_packages.imported.nix_gawkextlib_nl_langinfo import nix_gawkextlib_nl_langinfo
+from sods_packages.imported.nix_gawkextlib_pgsql import nix_gawkextlib_pgsql
+from sods_packages.imported.nix_gawkextlib_redis import nix_gawkextlib_redis
+from sods_packages.imported.nix_gawkextlib_select import nix_gawkextlib_select
+from sods_packages.imported.nix_gawkextlib_timex import nix_gawkextlib_timex
+from sods_packages.imported.nix_gawkextlib_xml import nix_gawkextlib_xml
+from sods_packages.imported.nix_gay import nix_gay
 from sods_packages.imported.nix_gbenchmark import nix_gbenchmark
 from sods_packages.imported.nix_gcc import nix_gcc
 from sods_packages.imported.nix_gcc_arm_embedded import nix_gcc_arm_embedded
@@ -9172,6 +9212,7 @@ from sods_packages.imported.nix_libosinfo import nix_libosinfo
 from sods_packages.imported.nix_libossp_uuid import nix_libossp_uuid
 from sods_packages.imported.nix_libotf import nix_libotf
 from sods_packages.imported.nix_libotr import nix_libotr
+from sods_packages.imported.nix_libowfat import nix_libowfat
 from sods_packages.imported.nix_libpam_wrapper import nix_libpam_wrapper
 from sods_packages.imported.nix_libpanel import nix_libpanel
 from sods_packages.imported.nix_libpaper import nix_libpaper
@@ -12688,6 +12729,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SDL_image', nix_SDL_image),
   ('SDL_mixer', nix_SDL_mixer),
   ('SDL_net', nix_SDL_net),
+  ('SDL_net-1.2.8-unstable-2026-05-27', nix_SDL_net_1_2_8_unstable_2026_05_27),
   ('SDL_sixel', nix_SDL_sixel),
   ('SDL_sound', nix_SDL_sound),
   ('SDL_stretch', nix_SDL_stretch),
@@ -19810,9 +19852,48 @@ PACKAGES: Map[str, Package] = Map([
   ('garmindb', nix_garmindb),
   ('garnet', nix_garnet),
   ('gash', nix_gash),
+  ('gash-utils', nix_gash_utils),
   ('gast', nix_gast),
+  ('gat', nix_gat),
+  ('gate', nix_gate),
+  ('gate12', nix_gate12),
+  ('gatekeeper', nix_gatekeeper),
+  ('gatk', nix_gatk),
+  ('gatling', nix_gatling),
+  ('gato', nix_gato),
+  ('gatsby-cli', nix_gatsby_cli),
   ('gattlib', nix_gattlib),
+  ('gatus', nix_gatus),
+  ('gatus-cli', nix_gatus_cli),
+  ('gau', nix_gau),
+  ('gauche', nix_gauche),
+  ('gauche-bootstrap', nix_gauche_bootstrap),
+  ('gauge', nix_gauge),
+  ('gauge-wrapped', nix_gauge_wrapped),
+  ('gav', nix_gav),
+  ('gavin-bc', nix_gavin_bc),
   ('gavl', nix_gavl),
+  ('gawd', nix_gawd),
+  ('gawk-interactive', nix_gawk_interactive),
+  ('gawk-with-extensions', nix_gawk_with_extensions),
+  ('gawkextlib-abort', nix_gawkextlib_abort),
+  ('gawkextlib-aregex', nix_gawkextlib_aregex),
+  ('gawkextlib-csv', nix_gawkextlib_csv),
+  ('gawkextlib-errno', nix_gawkextlib_errno),
+  ('gawkextlib-gd', nix_gawkextlib_gd),
+  ('gawkextlib-haru', nix_gawkextlib_haru),
+  ('gawkextlib-json', nix_gawkextlib_json),
+  ('gawkextlib-lib', nix_gawkextlib_lib),
+  ('gawkextlib-lmdb', nix_gawkextlib_lmdb),
+  ('gawkextlib-mbs', nix_gawkextlib_mbs),
+  ('gawkextlib-mpfr', nix_gawkextlib_mpfr),
+  ('gawkextlib-nl_langinfo', nix_gawkextlib_nl_langinfo),
+  ('gawkextlib-pgsql', nix_gawkextlib_pgsql),
+  ('gawkextlib-redis', nix_gawkextlib_redis),
+  ('gawkextlib-select', nix_gawkextlib_select),
+  ('gawkextlib-timex', nix_gawkextlib_timex),
+  ('gawkextlib-xml', nix_gawkextlib_xml),
+  ('gay', nix_gay),
   ('gbenchmark', nix_gbenchmark),
   ('gcc', nix_gcc),
   ('gcc-arm-embedded', nix_gcc_arm_embedded),
@@ -20749,6 +20830,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libossp-uuid', nix_libossp_uuid),
   ('libotf', nix_libotf),
   ('libotr', nix_libotr),
+  ('libowfat', nix_libowfat),
   ('libpam-wrapper', nix_libpam_wrapper),
   ('libpanel', nix_libpanel),
   ('libpaper', nix_libpaper),
