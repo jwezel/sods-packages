@@ -44727,6 +44727,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fake_gcs_server"
   },
+  "fake-nss": {
+    "attr": "fakeNss",
+    "module": "nix_fake_nss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fake_nss"
+  },
   "fake-useragent": {
     "attr": "dependency:/nix/store/zk2cq8wqpjqks0w1rg3a0j2p67yg14p6-python3.14-fake-useragent-2.2.0.drv",
     "module": "nix_fake_useragent",

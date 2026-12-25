@@ -7328,6 +7328,7 @@ from sods_packages.imported.nix_fairymax import nix_fairymax
 from sods_packages.imported.nix_fairywren import nix_fairywren
 from sods_packages.imported.nix_faiss import nix_faiss
 from sods_packages.imported.nix_fake_gcs_server import nix_fake_gcs_server
+from sods_packages.imported.nix_fake_nss import nix_fake_nss
 from sods_packages.imported.nix_fake_useragent import nix_fake_useragent
 from sods_packages.imported.nix_fakechroot import nix_fakechroot
 from sods_packages.imported.nix_fakehttp import nix_fakehttp
@@ -19726,6 +19727,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fairywren', nix_fairywren),
   ('faiss', nix_faiss),
   ('fake-gcs-server', nix_fake_gcs_server),
+  ('fake-nss', nix_fake_nss),
   ('fake-useragent', nix_fake_useragent),
   ('fakechroot', nix_fakechroot),
   ('fakehttp', nix_fakehttp),
