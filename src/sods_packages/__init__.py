@@ -6037,6 +6037,7 @@ from sods_packages.imported.nix_docbook_sgml_4_1 import nix_docbook_sgml_4_1
 from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 from sods_packages.imported.nix_docbook_xml_4_2 import nix_docbook_xml_4_2
 from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
+from sods_packages.imported.nix_docbook_xml_ebnf import nix_docbook_xml_ebnf
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 from sods_packages.imported.nix_docbook_xsl_ns import nix_docbook_xsl_ns
 from sods_packages.imported.nix_docbook2X import nix_docbook2X
@@ -16898,6 +16899,7 @@ PACKAGES: Map[str, Package] = Map([
   ('docbook-xml', nix_docbook_xml),
   ('docbook-xml-4.2', nix_docbook_xml_4_2),
   ('docbook-xml-4.3', nix_docbook_xml_4_3),
+  ('docbook-xml-ebnf', nix_docbook_xml_ebnf),
   ('docbook-xsl-nons', nix_docbook_xsl_nons),
   ('docbook-xsl-ns', nix_docbook_xsl_ns),
   ('docbook2X', nix_docbook2X),
