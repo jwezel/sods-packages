@@ -7086,8 +7086,31 @@ from sods_packages.imported.nix_fastmod import nix_fastmod
 from sods_packages.imported.nix_fastnetmon_advanced import nix_fastnetmon_advanced
 from sods_packages.imported.nix_fastnlo_toolkit import nix_fastnlo_toolkit
 from sods_packages.imported.nix_fastnumbers import nix_fastnumbers
+from sods_packages.imported.nix_fastp import nix_fastp
+from sods_packages.imported.nix_fastpbkdf2 import nix_fastpbkdf2
+from sods_packages.imported.nix_fastqc import nix_fastqc
+from sods_packages.imported.nix_fasttext import nix_fasttext
+from sods_packages.imported.nix_fasttrackml import nix_fasttrackml
+from sods_packages.imported.nix_fatcat import nix_fatcat
+from sods_packages.imported.nix_fatou import nix_fatou
+from sods_packages.imported.nix_fatrace import nix_fatrace
+from sods_packages.imported.nix_fatresize import nix_fatresize
 from sods_packages.imported.nix_fatrop import nix_fatrop
+from sods_packages.imported.nix_fatsort import nix_fatsort
+from sods_packages.imported.nix_faudio import nix_faudio
+from sods_packages.imported.nix_faugus_launcher import nix_faugus_launcher
+from sods_packages.imported.nix_faust import nix_faust
+from sods_packages.imported.nix_faust_benchmark_tools import nix_faust_benchmark_tools
 from sods_packages.imported.nix_faust_cchardet import nix_faust_cchardet
+from sods_packages.imported.nix_faust_physicalmodeling import nix_faust_physicalmodeling
+from sods_packages.imported.nix_faust2alqt import nix_faust2alqt
+from sods_packages.imported.nix_faust2csound import nix_faust2csound
+from sods_packages.imported.nix_faust2firefox import nix_faust2firefox
+from sods_packages.imported.nix_faust2jack import nix_faust2jack
+from sods_packages.imported.nix_faust2jackrust import nix_faust2jackrust
+from sods_packages.imported.nix_faust2jaqt import nix_faust2jaqt
+from sods_packages.imported.nix_faust2ladspa import nix_faust2ladspa
+from sods_packages.imported.nix_faust2lv2 import nix_faust2lv2
 from sods_packages.imported.nix_fb303 import nix_fb303
 from sods_packages.imported.nix_fbthrift import nix_fbthrift
 from sods_packages.imported.nix_fcft import nix_fcft
@@ -7395,6 +7418,7 @@ from sods_packages.imported.nix_gst_python import nix_gst_python
 from sods_packages.imported.nix_gst_rtsp_server import nix_gst_rtsp_server
 from sods_packages.imported.nix_gstreamer import nix_gstreamer
 from sods_packages.imported.nix_gtest import nix_gtest
+from sods_packages.imported.nix_gtk import nix_gtk
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_gtk_layer_shell import nix_gtk_layer_shell
@@ -9723,6 +9747,7 @@ from sods_packages.imported.nix_splitmix import nix_splitmix
 from sods_packages.imported.nix_splittable_random import nix_splittable_random
 from sods_packages.imported.nix_spool import nix_spool
 from sods_packages.imported.nix_spooles import nix_spooles
+from sods_packages.imported.nix_spotifast import nix_spotifast
 from sods_packages.imported.nix_spral import nix_spral
 from sods_packages.imported.nix_sqlalchemy import nix_sqlalchemy
 from sods_packages.imported.nix_sqlcipher import nix_sqlcipher
@@ -10111,6 +10136,7 @@ from sods_packages.imported.nix_vcr import nix_vcr
 from sods_packages.imported.nix_vcrpy import nix_vcrpy
 from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
 from sods_packages.imported.nix_vde2 import nix_vde2
+from sods_packages.imported.nix_vdf import nix_vdf
 from sods_packages.imported.nix_vector import nix_vector
 from sods_packages.imported.nix_vector_algorithms import nix_vector_algorithms
 from sods_packages.imported.nix_vector_binary_instances import nix_vector_binary_instances
@@ -17451,8 +17477,31 @@ PACKAGES: Map[str, Package] = Map([
   ('fastnetmon-advanced', nix_fastnetmon_advanced),
   ('fastnlo-toolkit', nix_fastnlo_toolkit),
   ('fastnumbers', nix_fastnumbers),
+  ('fastp', nix_fastp),
+  ('fastpbkdf2', nix_fastpbkdf2),
+  ('fastqc', nix_fastqc),
+  ('fasttext', nix_fasttext),
+  ('fasttrackml', nix_fasttrackml),
+  ('fatcat', nix_fatcat),
+  ('fatou', nix_fatou),
+  ('fatrace', nix_fatrace),
+  ('fatresize', nix_fatresize),
   ('fatrop', nix_fatrop),
+  ('fatsort', nix_fatsort),
+  ('faudio', nix_faudio),
+  ('faugus-launcher', nix_faugus_launcher),
+  ('faust', nix_faust),
+  ('faust-benchmark-tools', nix_faust_benchmark_tools),
   ('faust-cchardet', nix_faust_cchardet),
+  ('faust-physicalmodeling', nix_faust_physicalmodeling),
+  ('faust2alqt', nix_faust2alqt),
+  ('faust2csound', nix_faust2csound),
+  ('faust2firefox', nix_faust2firefox),
+  ('faust2jack', nix_faust2jack),
+  ('faust2jackrust', nix_faust2jackrust),
+  ('faust2jaqt', nix_faust2jaqt),
+  ('faust2ladspa', nix_faust2ladspa),
+  ('faust2lv2', nix_faust2lv2),
   ('fb303', nix_fb303),
   ('fbthrift', nix_fbthrift),
   ('fcft', nix_fcft),
@@ -17760,6 +17809,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gst-rtsp-server', nix_gst_rtsp_server),
   ('gstreamer', nix_gstreamer),
   ('gtest', nix_gtest),
+  ('gtk+', nix_gtk),
   ('gtk+3', nix_gtk_3),
   ('gtk-doc', nix_gtk_doc),
   ('gtk-layer-shell', nix_gtk_layer_shell),
@@ -20088,6 +20138,7 @@ PACKAGES: Map[str, Package] = Map([
   ('splittable_random', nix_splittable_random),
   ('spool', nix_spool),
   ('spooles', nix_spooles),
+  ('spotifast', nix_spotifast),
   ('spral', nix_spral),
   ('sqlalchemy', nix_sqlalchemy),
   ('sqlcipher', nix_sqlcipher),
@@ -20476,6 +20527,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vcrpy', nix_vcrpy),
   ('vcs-versioning', nix_vcs_versioning),
   ('vde2', nix_vde2),
+  ('vdf', nix_vdf),
   ('vector', nix_vector),
   ('vector-algorithms', nix_vector_algorithms),
   ('vector-binary-instances', nix_vector_binary_instances),
