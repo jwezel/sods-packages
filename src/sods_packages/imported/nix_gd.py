@@ -25,6 +25,7 @@ nix_gd = package(
     url='https://github.com/libgd/libgd/releases/download/gd-2.3.3/libgd-2.3.3.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out'),
   inputs=(
     zlib,

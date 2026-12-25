@@ -29,7 +29,7 @@ nix_gdb = package(
     name='gdb-17.2.tar.xz',
     sha256='1312lccryan1jfkjwkbw9mpxgyfnmlr8dj4lbkxx3cz4f86nq0qw',
     url='https://ftpmirror.gnu.org/gdb/gdb-17.2.tar.xz',
-    urls=('https://ftp.nluug.nl/pub/gnu/gdb/gdb-17.2.tar.xz', 'https://mirrors.kernel.org/gnu/gdb/gdb-17.2.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/gdb/gdb-17.2.tar.xz', 'https://mirror.dogado.de/gnu/gdb/gdb-17.2.tar.xz', 'https://mirror.tochlab.net/pub/gnu/gdb/gdb-17.2.tar.xz', 'https://ftp.gnu.org/pub/gnu/gdb/gdb-17.2.tar.xz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/gdb/gdb-17.2.tar.xz', 'https://mirrors.kernel.org/gnu/gdb/gdb-17.2.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/gdb/gdb-17.2.tar.xz', 'https://mirror.dogado.de/gnu/gdb/gdb-17.2.tar.xz', 'https://mirror.tochlab.net/pub/gnu/gdb/gdb-17.2.tar.xz', 'https://ftp.gnu.org/pub/gnu/gdb/gdb-17.2.tar.xz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/gdb/gdb-17.2.tar.xz'),
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),

@@ -59,7 +59,7 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libdeflate import nix_libdeflate
 from sods_packages.imported.nix_arrow_cpp import nix_arrow_cpp
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_filelock import nix_filelock
 from sods_packages.imported.nix_libheif import nix_libheif
@@ -135,7 +135,7 @@ nix_gdal = package(
     nix_libdeflate,
     nix_arrow_cpp,
     nix_libpng_apng,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_openjpeg,
     nix_filelock,
     nix_libheif,

@@ -12,7 +12,7 @@ nix_gdbm = package(
     name='gdbm-1.26.tar.gz',
     sha256='0pjadya4f72cwmjn1wngiklgpxkdjyz3dffw0d0p8jny2i55093a',
     url='https://ftpmirror.gnu.org/gdbm/gdbm-1.26.tar.gz',
-    urls=('https://ftp.nluug.nl/pub/gnu/gdbm/gdbm-1.26.tar.gz', 'https://mirrors.kernel.org/gnu/gdbm/gdbm-1.26.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/gdbm/gdbm-1.26.tar.gz', 'https://mirror.dogado.de/gnu/gdbm/gdbm-1.26.tar.gz', 'https://mirror.tochlab.net/pub/gnu/gdbm/gdbm-1.26.tar.gz', 'https://ftp.gnu.org/pub/gnu/gdbm/gdbm-1.26.tar.gz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/gdbm/gdbm-1.26.tar.gz', 'https://mirrors.kernel.org/gnu/gdbm/gdbm-1.26.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/gdbm/gdbm-1.26.tar.gz', 'https://mirror.dogado.de/gnu/gdbm/gdbm-1.26.tar.gz', 'https://mirror.tochlab.net/pub/gnu/gdbm/gdbm-1.26.tar.gz', 'https://ftp.gnu.org/pub/gnu/gdbm/gdbm-1.26.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/gdbm/gdbm-1.26.tar.gz'),
   ),
   build_system=gnu_build_system,
   outputs=('out', 'dev', 'info', 'lib', 'man'),

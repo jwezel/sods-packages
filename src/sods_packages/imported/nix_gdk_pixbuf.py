@@ -7,13 +7,11 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_libtiff import nix_libtiff
-from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_docutils import nix_docutils
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
-from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_gdk_pixbuf = package(
@@ -30,13 +28,11 @@ nix_gdk_pixbuf = package(
     nix_gobject_introspection_wrapped,
     nix_gettext,
     nix_libtiff,
-    nix_glib,
+    nix_glib_2_90_1,
     nix_gi_docgen,
     nix_docutils,
-    nix_meson,
     nix_python3,
     nix_libpng_apng,
-    nix_ninja,
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
