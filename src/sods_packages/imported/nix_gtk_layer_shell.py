@@ -7,7 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_wayland import nix_wayland
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
@@ -29,7 +29,7 @@ nix_gtk_layer_shell = package(
     nix_wayland,
     nix_gobject_introspection_wrapped,
     nix_wayland_scanner,
-    nix_docbook_xml,
+    nix_docbook_xml_4_3,
     nix_gtk_3,
     nix_vala,
     nix_gtk_doc,

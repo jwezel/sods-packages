@@ -6569,6 +6569,7 @@ from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 from sods_packages.imported.nix_docbook_xml_4_1_2 import nix_docbook_xml_4_1_2
 from sods_packages.imported.nix_docbook_xml_4_2 import nix_docbook_xml_4_2
 from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
+from sods_packages.imported.nix_docbook_xml_4_4 import nix_docbook_xml_4_4
 from sods_packages.imported.nix_docbook_xml_ebnf import nix_docbook_xml_ebnf
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 from sods_packages.imported.nix_docbook_xsl_ns import nix_docbook_xsl_ns
@@ -10140,6 +10141,9 @@ from sods_packages.imported.nix_gss import nix_gss
 from sods_packages.imported.nix_gssapi import nix_gssapi
 from sods_packages.imported.nix_gssdp import nix_gssdp
 from sods_packages.imported.nix_gssdp_tools import nix_gssdp_tools
+from sods_packages.imported.nix_gssg import nix_gssg
+from sods_packages.imported.nix_gssproxy import nix_gssproxy
+from sods_packages.imported.nix_gst import nix_gst
 from sods_packages.imported.nix_gst_libav import nix_gst_libav
 from sods_packages.imported.nix_gst_plugins_bad import nix_gst_plugins_bad
 from sods_packages.imported.nix_gst_plugins_base import nix_gst_plugins_base
@@ -10148,13 +10152,26 @@ from sods_packages.imported.nix_gst_plugins_rs import nix_gst_plugins_rs
 from sods_packages.imported.nix_gst_plugins_ugly import nix_gst_plugins_ugly
 from sods_packages.imported.nix_gst_python import nix_gst_python
 from sods_packages.imported.nix_gst_rtsp_server import nix_gst_rtsp_server
+from sods_packages.imported.nix_gst_thumbnailers import nix_gst_thumbnailers
+from sods_packages.imported.nix_gst123 import nix_gst123
 from sods_packages.imported.nix_gstreamer import nix_gstreamer
+from sods_packages.imported.nix_gswatcher import nix_gswatcher
+from sods_packages.imported.nix_gt import nix_gt
+from sods_packages.imported.nix_gt5 import nix_gt5
 from sods_packages.imported.nix_gtest import nix_gtest
+from sods_packages.imported.nix_gtfocli import nix_gtfocli
+from sods_packages.imported.nix_gtg import nix_gtg
+from sods_packages.imported.nix_gthree import nix_gthree
+from sods_packages.imported.nix_gthumb import nix_gthumb
+from sods_packages.imported.nix_gti import nix_gti
+from sods_packages.imported.nix_gtimelog import nix_gtimelog
 from sods_packages.imported.nix_gtk import nix_gtk
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_gtk_frdp import nix_gtk_frdp
+from sods_packages.imported.nix_gtk_gnutella import nix_gtk_gnutella
 from sods_packages.imported.nix_gtk_layer_shell import nix_gtk_layer_shell
+from sods_packages.imported.nix_gtk_nocsd import nix_gtk_nocsd
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
 from sods_packages.imported.nix_gtk_vnc import nix_gtk_vnc
 from sods_packages.imported.nix_gtk4 import nix_gtk4
@@ -10887,6 +10904,7 @@ from sods_packages.imported.nix_libks import nix_libks
 from sods_packages.imported.nix_libksba import nix_libksba
 from sods_packages.imported.nix_liblangtag import nix_liblangtag
 from sods_packages.imported.nix_liblapack import nix_liblapack
+from sods_packages.imported.nix_liblarch import nix_liblarch
 from sods_packages.imported.nix_liblas import nix_liblas
 from sods_packages.imported.nix_liblc3 import nix_liblc3
 from sods_packages.imported.nix_liblcf import nix_liblcf
@@ -11117,6 +11135,7 @@ from sods_packages.imported.nix_liburing import nix_liburing
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_libusb_compat import nix_libusb_compat
 from sods_packages.imported.nix_libusb1 import nix_libusb1
+from sods_packages.imported.nix_libusbgx import nix_libusbgx
 from sods_packages.imported.nix_libusbmuxd import nix_libusbmuxd
 from sods_packages.imported.nix_libutempter import nix_libutempter
 from sods_packages.imported.nix_libuuid import nix_libuuid
@@ -20173,6 +20192,7 @@ PACKAGES: Map[str, Package] = Map([
   ('docbook-xml-4.1.2', nix_docbook_xml_4_1_2),
   ('docbook-xml-4.2', nix_docbook_xml_4_2),
   ('docbook-xml-4.3', nix_docbook_xml_4_3),
+  ('docbook-xml-4.4', nix_docbook_xml_4_4),
   ('docbook-xml-ebnf', nix_docbook_xml_ebnf),
   ('docbook-xsl-nons', nix_docbook_xsl_nons),
   ('docbook-xsl-ns', nix_docbook_xsl_ns),
@@ -23744,6 +23764,9 @@ PACKAGES: Map[str, Package] = Map([
   ('gssapi', nix_gssapi),
   ('gssdp', nix_gssdp),
   ('gssdp-tools', nix_gssdp_tools),
+  ('gssg', nix_gssg),
+  ('gssproxy', nix_gssproxy),
+  ('gst', nix_gst),
   ('gst-libav', nix_gst_libav),
   ('gst-plugins-bad', nix_gst_plugins_bad),
   ('gst-plugins-base', nix_gst_plugins_base),
@@ -23752,13 +23775,26 @@ PACKAGES: Map[str, Package] = Map([
   ('gst-plugins-ugly', nix_gst_plugins_ugly),
   ('gst-python', nix_gst_python),
   ('gst-rtsp-server', nix_gst_rtsp_server),
+  ('gst-thumbnailers', nix_gst_thumbnailers),
+  ('gst123', nix_gst123),
   ('gstreamer', nix_gstreamer),
+  ('gswatcher', nix_gswatcher),
+  ('gt', nix_gt),
+  ('gt5', nix_gt5),
   ('gtest', nix_gtest),
+  ('gtfocli', nix_gtfocli),
+  ('gtg', nix_gtg),
+  ('gthree', nix_gthree),
+  ('gthumb', nix_gthumb),
+  ('gti', nix_gti),
+  ('gtimelog', nix_gtimelog),
   ('gtk+', nix_gtk),
   ('gtk+3', nix_gtk_3),
   ('gtk-doc', nix_gtk_doc),
   ('gtk-frdp', nix_gtk_frdp),
+  ('gtk-gnutella', nix_gtk_gnutella),
   ('gtk-layer-shell', nix_gtk_layer_shell),
+  ('gtk-nocsd', nix_gtk_nocsd),
   ('gtk-theme-framework', nix_gtk_theme_framework),
   ('gtk-vnc', nix_gtk_vnc),
   ('gtk4', nix_gtk4),
@@ -24491,6 +24527,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libksba', nix_libksba),
   ('liblangtag', nix_liblangtag),
   ('liblapack', nix_liblapack),
+  ('liblarch', nix_liblarch),
   ('liblas', nix_liblas),
   ('liblc3', nix_liblc3),
   ('liblcf', nix_liblcf),
@@ -24721,6 +24758,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libusb', nix_libusb),
   ('libusb-compat', nix_libusb_compat),
   ('libusb1', nix_libusb1),
+  ('libusbgx', nix_libusbgx),
   ('libusbmuxd', nix_libusbmuxd),
   ('libutempter', nix_libutempter),
   ('libuuid', nix_libuuid),

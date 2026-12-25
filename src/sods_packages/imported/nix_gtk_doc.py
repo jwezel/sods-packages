@@ -6,13 +6,11 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libxslt import nix_libxslt
 from sods_packages.imported.nix_pygments import nix_pygments
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_lxml import nix_lxml
 from sods.pkgs import bash
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
 nix_gtk_doc = package(
@@ -29,13 +27,11 @@ nix_gtk_doc = package(
   inputs=(
     nix_libxslt,
     nix_pygments,
-    nix_docbook_xml,
+    nix_docbook_xml_4_3,
     nix_gettext,
     nix_lxml,
     bash,
-    nix_meson,
     nix_python3,
-    nix_ninja,
     nix_docbook_xsl_nons,
   ),
   impure_host_toolchain=True,
