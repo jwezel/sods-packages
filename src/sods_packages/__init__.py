@@ -2785,6 +2785,7 @@ from sods_packages.imported.nix_autobloody import nix_autobloody
 from sods_packages.imported.nix_autobrr import nix_autobrr
 from sods_packages.imported.nix_autobuild import nix_autobuild
 from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_autoconf_2_69 import nix_autoconf_2_69
 from sods_packages.imported.nix_autoconf_archive import nix_autoconf_archive
 from sods_packages.imported.nix_autocorrect import nix_autocorrect
 from sods_packages.imported.nix_autocutsel import nix_autocutsel
@@ -9421,6 +9422,28 @@ from sods_packages.imported.nix_go_toolchain_arduino import nix_go_toolchain_ard
 from sods_packages.imported.nix_go_tools import nix_go_tools
 from sods_packages.imported.nix_go_tpc import nix_go_tpc
 from sods_packages.imported.nix_go_xmlstruct import nix_go_xmlstruct
+from sods_packages.imported.nix_go2rtc import nix_go2rtc
+from sods_packages.imported.nix_go2tv import nix_go2tv
+from sods_packages.imported.nix_go2tv_lite import nix_go2tv_lite
+from sods_packages.imported.nix_go365 import nix_go365
+from sods_packages.imported.nix_go9p import nix_go9p
+from sods_packages.imported.nix_goa import nix_goa
+from sods_packages.imported.nix_goaccess import nix_goaccess
+from sods_packages.imported.nix_goarista import nix_goarista
+from sods_packages.imported.nix_goat import nix_goat
+from sods_packages.imported.nix_goat_cli import nix_goat_cli
+from sods_packages.imported.nix_goatcounter import nix_goatcounter
+from sods_packages.imported.nix_goattracker import nix_goattracker
+from sods_packages.imported.nix_goattracker_stereo import nix_goattracker_stereo
+from sods_packages.imported.nix_goaway import nix_goaway
+from sods_packages.imported.nix_goawk import nix_goawk
+from sods_packages.imported.nix_gob2 import nix_gob2
+from sods_packages.imported.nix_gobatmon import nix_gobatmon
+from sods_packages.imported.nix_gobble import nix_gobble
+from sods_packages.imported.nix_gobby import nix_gobby
+from sods_packages.imported.nix_gobetween import nix_gobetween
+from sods_packages.imported.nix_gobgp import nix_gobgp
+from sods_packages.imported.nix_gobgpd import nix_gobgpd
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_godot import nix_godot
 from sods_packages.imported.nix_godot_4_7_2_stable import nix_godot_4_7_2_stable
@@ -9492,6 +9515,7 @@ from sods_packages.imported.nix_gsmlib import nix_gsmlib
 from sods_packages.imported.nix_gsoap import nix_gsoap
 from sods_packages.imported.nix_gsound import nix_gsound
 from sods_packages.imported.nix_gspell import nix_gspell
+from sods_packages.imported.nix_gss import nix_gss
 from sods_packages.imported.nix_gssapi import nix_gssapi
 from sods_packages.imported.nix_gssdp import nix_gssdp
 from sods_packages.imported.nix_gst_libav import nix_gst_libav
@@ -10202,6 +10226,7 @@ from sods_packages.imported.nix_libime import nix_libime
 from sods_packages.imported.nix_libimobiledevice import nix_libimobiledevice
 from sods_packages.imported.nix_libimobiledevice_glue import nix_libimobiledevice_glue
 from sods_packages.imported.nix_libindicator import nix_libindicator
+from sods_packages.imported.nix_libinfinity import nix_libinfinity
 from sods_packages.imported.nix_libinput import nix_libinput
 from sods_packages.imported.nix_libipt import nix_libipt
 from sods_packages.imported.nix_libiptcdata import nix_libiptcdata
@@ -12044,6 +12069,7 @@ from sods_packages.imported.nix_sherpa_onnx import nix_sherpa_onnx
 from sods_packages.imported.nix_shiboken6 import nix_shiboken6
 from sods_packages.imported.nix_shiboken6_generator import nix_shiboken6_generator
 from sods_packages.imported.nix_shine import nix_shine
+from sods_packages.imported.nix_shishi import nix_shishi
 from sods_packages.imported.nix_should_not_typecheck import nix_should_not_typecheck
 from sods_packages.imported.nix_show_combinators import nix_show_combinators
 from sods_packages.imported.nix_shtab import nix_shtab
@@ -15682,6 +15708,7 @@ PACKAGES: Map[str, Package] = Map([
   ('autobrr', nix_autobrr),
   ('autobuild', nix_autobuild),
   ('autoconf', nix_autoconf),
+  ('autoconf-2.69', nix_autoconf_2_69),
   ('autoconf-archive', nix_autoconf_archive),
   ('autocorrect', nix_autocorrect),
   ('autocutsel', nix_autocutsel),
@@ -22318,6 +22345,28 @@ PACKAGES: Map[str, Package] = Map([
   ('go-tools', nix_go_tools),
   ('go-tpc', nix_go_tpc),
   ('go-xmlstruct', nix_go_xmlstruct),
+  ('go2rtc', nix_go2rtc),
+  ('go2tv', nix_go2tv),
+  ('go2tv-lite', nix_go2tv_lite),
+  ('go365', nix_go365),
+  ('go9p', nix_go9p),
+  ('goa', nix_goa),
+  ('goaccess', nix_goaccess),
+  ('goarista', nix_goarista),
+  ('goat', nix_goat),
+  ('goat-cli', nix_goat_cli),
+  ('goatcounter', nix_goatcounter),
+  ('goattracker', nix_goattracker),
+  ('goattracker-stereo', nix_goattracker_stereo),
+  ('goaway', nix_goaway),
+  ('goawk', nix_goawk),
+  ('gob2', nix_gob2),
+  ('gobatmon', nix_gobatmon),
+  ('gobble', nix_gobble),
+  ('gobby', nix_gobby),
+  ('gobetween', nix_gobetween),
+  ('gobgp', nix_gobgp),
+  ('gobgpd', nix_gobgpd),
   ('gobject-introspection-wrapped', nix_gobject_introspection_wrapped),
   ('godot', nix_godot),
   ('godot-4.7.2-stable', nix_godot_4_7_2_stable),
@@ -22389,6 +22438,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gsoap', nix_gsoap),
   ('gsound', nix_gsound),
   ('gspell', nix_gspell),
+  ('gss', nix_gss),
   ('gssapi', nix_gssapi),
   ('gssdp', nix_gssdp),
   ('gst-libav', nix_gst_libav),
@@ -23099,6 +23149,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libimobiledevice', nix_libimobiledevice),
   ('libimobiledevice-glue', nix_libimobiledevice_glue),
   ('libindicator', nix_libindicator),
+  ('libinfinity', nix_libinfinity),
   ('libinput', nix_libinput),
   ('libipt', nix_libipt),
   ('libiptcdata', nix_libiptcdata),
@@ -24941,6 +24992,7 @@ PACKAGES: Map[str, Package] = Map([
   ('shiboken6', nix_shiboken6),
   ('shiboken6-generator', nix_shiboken6_generator),
   ('shine', nix_shine),
+  ('shishi', nix_shishi),
   ('should-not-typecheck', nix_should_not_typecheck),
   ('show-combinators', nix_show_combinators),
   ('shtab', nix_shtab),
