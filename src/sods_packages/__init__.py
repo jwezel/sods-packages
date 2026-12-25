@@ -7700,6 +7700,7 @@ from sods_packages.imported.nix_fints import nix_fints
 from sods_packages.imported.nix_finufft import nix_finufft
 from sods_packages.imported.nix_fio import nix_fio
 from sods_packages.imported.nix_fioctl import nix_fioctl
+from sods_packages.imported.nix_fira import nix_fira
 from sods_packages.imported.nix_fira_code import nix_fira_code
 from sods_packages.imported.nix_fira_code_symbols import nix_fira_code_symbols
 from sods_packages.imported.nix_fira_go import nix_fira_go
@@ -20204,6 +20205,7 @@ PACKAGES: Map[str, Package] = Map([
   ('finufft', nix_finufft),
   ('fio', nix_fio),
   ('fioctl', nix_fioctl),
+  ('fira', nix_fira),
   ('fira-code', nix_fira_code),
   ('fira-code-symbols', nix_fira_code_symbols),
   ('fira-go', nix_fira_go),
