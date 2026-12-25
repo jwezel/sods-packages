@@ -6622,7 +6622,28 @@ from sods_packages.imported.nix_esp_generate import nix_esp_generate
 from sods_packages.imported.nix_espanso import nix_espanso
 from sods_packages.imported.nix_espeak import nix_espeak
 from sods_packages.imported.nix_espeak_ng import nix_espeak_ng
+from sods_packages.imported.nix_espeakedit import nix_espeakedit
+from sods_packages.imported.nix_espeakup import nix_espeakup
+from sods_packages.imported.nix_espflash import nix_espflash
+from sods_packages.imported.nix_esphome import nix_esphome
+from sods_packages.imported.nix_esphome_device_builder import nix_esphome_device_builder
 from sods_packages.imported.nix_espmonitor import nix_espmonitor
+from sods_packages.imported.nix_espresso import nix_espresso
+from sods_packages.imported.nix_esptool import nix_esptool
+from sods_packages.imported.nix_esptool_ck import nix_esptool_ck
+from sods_packages.imported.nix_espup import nix_espup
+from sods_packages.imported.nix_essentia_extractor import nix_essentia_extractor
+from sods_packages.imported.nix_essh import nix_essh
+from sods_packages.imported.nix_esshader import nix_esshader
+from sods_packages.imported.nix_et import nix_et
+from sods_packages.imported.nix_et_book import nix_et_book
+from sods_packages.imported.nix_eta import nix_eta
+from sods_packages.imported.nix_etcd import nix_etcd
+from sods_packages.imported.nix_ete import nix_ete
+from sods_packages.imported.nix_ete_unwrapped import nix_ete_unwrapped
+from sods_packages.imported.nix_etebase_server import nix_etebase_server
+from sods_packages.imported.nix_eternal_terminal import nix_eternal_terminal
+from sods_packages.imported.nix_eternity_engine import nix_eternity_engine
 from sods_packages.imported.nix_eth_hash import nix_eth_hash
 from sods_packages.imported.nix_ethernet import nix_ethernet
 from sods_packages.imported.nix_eudev import nix_eudev
@@ -9218,6 +9239,7 @@ from sods_packages.imported.nix_soapysdr import nix_soapysdr
 from sods_packages.imported.nix_socat import nix_socat
 from sods_packages.imported.nix_socksio import nix_socksio
 from sods_packages.imported.nix_sofia_sip import nix_sofia_sip
+from sods_packages.imported.nix_soil import nix_soil
 from sods_packages.imported.nix_solid import nix_solid
 from sods_packages.imported.nix_solo5 import nix_solo5
 from sods_packages.imported.nix_some import nix_some
@@ -16524,7 +16546,28 @@ PACKAGES: Map[str, Package] = Map([
   ('espanso', nix_espanso),
   ('espeak', nix_espeak),
   ('espeak-ng', nix_espeak_ng),
+  ('espeakedit', nix_espeakedit),
+  ('espeakup', nix_espeakup),
+  ('espflash', nix_espflash),
+  ('esphome', nix_esphome),
+  ('esphome-device-builder', nix_esphome_device_builder),
   ('espmonitor', nix_espmonitor),
+  ('espresso', nix_espresso),
+  ('esptool', nix_esptool),
+  ('esptool-ck', nix_esptool_ck),
+  ('espup', nix_espup),
+  ('essentia-extractor', nix_essentia_extractor),
+  ('essh', nix_essh),
+  ('esshader', nix_esshader),
+  ('et', nix_et),
+  ('et-book', nix_et_book),
+  ('eta', nix_eta),
+  ('etcd', nix_etcd),
+  ('ete', nix_ete),
+  ('ete-unwrapped', nix_ete_unwrapped),
+  ('etebase-server', nix_etebase_server),
+  ('eternal-terminal', nix_eternal_terminal),
+  ('eternity-engine', nix_eternity_engine),
   ('eth-hash', nix_eth_hash),
   ('ethernet', nix_ethernet),
   ('eudev', nix_eudev),
@@ -19120,6 +19163,7 @@ PACKAGES: Map[str, Package] = Map([
   ('socat', nix_socat),
   ('socksio', nix_socksio),
   ('sofia-sip', nix_sofia_sip),
+  ('soil', nix_soil),
   ('solid', nix_solid),
   ('solo5', nix_solo5),
   ('some', nix_some),

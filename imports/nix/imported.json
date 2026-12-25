@@ -40438,11 +40438,145 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_espeak_ng"
   },
+  "espeakedit": {
+    "attr": "espeakedit",
+    "module": "nix_espeakedit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_espeakedit"
+  },
+  "espeakup": {
+    "attr": "espeakup",
+    "module": "nix_espeakup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_espeakup"
+  },
+  "espflash": {
+    "attr": "espflash",
+    "module": "nix_espflash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_espflash"
+  },
+  "esphome": {
+    "attr": "esphome",
+    "module": "nix_esphome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_esphome"
+  },
+  "esphome-device-builder": {
+    "attr": "esphome-device-builder",
+    "module": "nix_esphome_device_builder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_esphome_device_builder"
+  },
   "espmonitor": {
     "attr": "cargo-espmonitor",
     "module": "nix_espmonitor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_espmonitor"
+  },
+  "espresso": {
+    "attr": "espresso",
+    "module": "nix_espresso",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_espresso"
+  },
+  "esptool": {
+    "attr": "esptool",
+    "module": "nix_esptool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_esptool"
+  },
+  "esptool-ck": {
+    "attr": "esptool-ck",
+    "module": "nix_esptool_ck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_esptool_ck"
+  },
+  "espup": {
+    "attr": "espup",
+    "module": "nix_espup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_espup"
+  },
+  "essentia-extractor": {
+    "attr": "essentia-extractor",
+    "module": "nix_essentia_extractor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_essentia_extractor"
+  },
+  "essh": {
+    "attr": "essh",
+    "module": "nix_essh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_essh"
+  },
+  "esshader": {
+    "attr": "esshader",
+    "module": "nix_esshader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_esshader"
+  },
+  "et": {
+    "attr": "et",
+    "module": "nix_et",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_et"
+  },
+  "et-book": {
+    "aliases": [
+      "etBook"
+    ],
+    "attr": "et-book",
+    "module": "nix_et_book",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_et_book"
+  },
+  "eta": {
+    "attr": "eta",
+    "module": "nix_eta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eta"
+  },
+  "etcd": {
+    "aliases": [
+      "etcd_3_5",
+      "etcd_3_6",
+      "etcd_3_7"
+    ],
+    "attr": "etcd",
+    "module": "nix_etcd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_etcd"
+  },
+  "ete": {
+    "attr": "ete",
+    "module": "nix_ete",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ete"
+  },
+  "ete-unwrapped": {
+    "attr": "ete-unwrapped",
+    "module": "nix_ete_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ete_unwrapped"
+  },
+  "etebase-server": {
+    "attr": "etebase-server",
+    "module": "nix_etebase_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_etebase_server"
+  },
+  "eternal-terminal": {
+    "attr": "eternal-terminal",
+    "module": "nix_eternal_terminal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eternal_terminal"
+  },
+  "eternity-engine": {
+    "attr": "eternity",
+    "module": "nix_eternity_engine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eternity_engine"
   },
   "eth-hash": {
     "attr": "dependency:/nix/store/gnqz09hlswivapc89c085043b1hfi9xh-python3.14-eth-hash-0.7.1.drv",
@@ -56022,6 +56156,12 @@
     "module": "nix_sofia_sip",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sofia_sip"
+  },
+  "soil": {
+    "attr": "dependency:/nix/store/wjpqxzs327zzmx1w99mmmgsvfskygsss-soil-unstable-2020-01-04.drv",
+    "module": "nix_soil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soil"
   },
   "solid": {
     "attr": "dependency:/nix/store/5s6zrf12s12mfh0kmxbb7vdvx2hszmbf-solid-6.33.0.drv",
