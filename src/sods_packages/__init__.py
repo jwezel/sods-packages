@@ -5903,6 +5903,7 @@ from sods_packages.imported.nix_displaycal import nix_displaycal
 from sods_packages.imported.nix_dissent import nix_dissent
 from sods_packages.imported.nix_distant import nix_distant
 from sods_packages.imported.nix_distcc import nix_distcc
+from sods_packages.imported.nix_distcc_links_wrapper import nix_distcc_links_wrapper
 from sods_packages.imported.nix_distgen import nix_distgen
 from sods_packages.imported.nix_distlib import nix_distlib
 from sods_packages.imported.nix_distrho_ports import nix_distrho_ports
@@ -16638,6 +16639,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dissent', nix_dissent),
   ('distant', nix_distant),
   ('distcc', nix_distcc),
+  ('distcc-links-wrapper', nix_distcc_links_wrapper),
   ('distgen', nix_distgen),
   ('distlib', nix_distlib),
   ('distrho-ports', nix_distrho_ports),

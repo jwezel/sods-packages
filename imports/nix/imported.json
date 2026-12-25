@@ -35950,6 +35950,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_distcc"
   },
+  "distcc-links-wrapper": {
+    "attr": "distccWrapper",
+    "module": "nix_distcc_links_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_distcc_links_wrapper"
+  },
   "distgen": {
     "attr": "distgen",
     "module": "nix_distgen",
