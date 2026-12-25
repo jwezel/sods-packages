@@ -2441,6 +2441,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_FuzzySharp"
   },
+  "GameNetworkingSockets": {
+    "attr": "gamenetworkingsockets",
+    "module": "nix_GameNetworkingSockets",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_GameNetworkingSockets"
+  },
   "Games-Solitaire-Verify": {
     "attr": "dependency:/nix/store/2hpswdb39fgphws46h1kmg71qdv4wxp9-perl5.42.3-Games-Solitaire-Verify-0.2403.drv",
     "module": "nix_Games_Solitaire_Verify",
@@ -9528,6 +9534,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_abseil_cpp"
   },
+  "abseil-cpp-20210324.2": {
+    "attr": "dependency:/nix/store/g9bhs858rrcf20pfkg3msdl1azq8f965-abseil-cpp-20210324.2.drv",
+    "module": "nix_abseil_cpp_20210324_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abseil_cpp_20210324_2"
+  },
   "absl-py": {
     "attr": "dependency:/nix/store/n7swslhl47fgjkmh4vj3lyyka3kyk963-python3.14-absl-py-2.5.0.drv",
     "module": "nix_absl_py",
@@ -12137,6 +12149,9 @@
     "variable": "nix_ams"
   },
   "amtterm": {
+    "aliases": [
+      "gamt"
+    ],
     "attr": "amtterm",
     "module": "nix_amtterm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -49950,23 +49965,126 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gallia"
   },
+  "gam": {
+    "attr": "gam",
+    "module": "nix_gam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gam"
+  },
+  "gama": {
+    "attr": "gama",
+    "module": "nix_gama",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gama"
+  },
+  "gama-tui": {
+    "attr": "gama-tui",
+    "module": "nix_gama_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gama_tui"
+  },
+  "gambit": {
+    "aliases": [
+      "gambit-chess",
+      "gambit-unstable"
+    ],
+    "attr": "gambit",
+    "module": "nix_gambit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gambit"
+  },
+  "gambit-project": {
+    "attr": "gambit-project",
+    "module": "nix_gambit_project",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gambit_project"
+  },
+  "game-devices-udev-rules": {
+    "attr": "game-devices-udev-rules",
+    "module": "nix_game_devices_udev_rules",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_game_devices_udev_rules"
+  },
   "game-music-emu": {
-    "attr": "dependency:/nix/store/68jxhb6zrpwx4j35c9jg2cwmh6p42ml4-game-music-emu-0.6.5.drv",
+    "attr": "game-music-emu",
     "module": "nix_game_music_emu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_game_music_emu"
   },
+  "game-rs": {
+    "attr": "game-rs",
+    "module": "nix_game_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_game_rs"
+  },
   "gamemode": {
-    "attr": "dependency:/nix/store/iim98zyk1hrfny86yjrc9788hi8lvj9z-gamemode-1.8.2.drv",
+    "attr": "gamemode",
     "module": "nix_gamemode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gamemode"
   },
+  "gamepad-mirror": {
+    "attr": "gamepad-mirror",
+    "module": "nix_gamepad_mirror",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gamepad_mirror"
+  },
+  "gamepad-tool": {
+    "attr": "gamepad-tool",
+    "module": "nix_gamepad_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gamepad_tool"
+  },
   "gamescope": {
-    "attr": "dependency:/nix/store/r388g3ql78jwbp0jy00ydr6i5pmadhk0-gamescope-3.17.1.drv",
+    "aliases": [
+      "gamescope-wsi"
+    ],
+    "attr": "gamescope",
     "module": "nix_gamescope",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gamescope"
+  },
+  "gamja": {
+    "attr": "gamja",
+    "module": "nix_gamja",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gamja"
+  },
+  "gamma-launcher": {
+    "attr": "gamma-launcher",
+    "module": "nix_gamma_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gamma_launcher"
+  },
+  "gammaray": {
+    "attr": "gammaray",
+    "module": "nix_gammaray",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gammaray"
+  },
+  "gammastep": {
+    "attr": "gammastep",
+    "module": "nix_gammastep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gammastep"
+  },
+  "gammu": {
+    "attr": "gammu",
+    "module": "nix_gammu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gammu"
+  },
+  "gams": {
+    "attr": "gams",
+    "module": "nix_gams",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gams"
+  },
+  "gancio": {
+    "attr": "gancio",
+    "module": "nix_gancio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gancio"
   },
   "gast": {
     "attr": "dependency:/nix/store/dw2zgvin4kwxc1cwdxzl7vkiqlqfhps8-python3.14-gast-0.7.0.drv",
@@ -50540,6 +50658,12 @@
     "module": "nix_glog",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_glog"
+  },
+  "glpk": {
+    "attr": "dependency:/nix/store/qzrgy9rk4ry3drxv0ywd15nscwkwbsns-glpk-5.0.drv",
+    "module": "nix_glpk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glpk"
   },
   "glpng": {
     "attr": "dependency:/nix/store/hbkzsixya8vpf7qs6iqlf8dnab6kv5yd-glpng-1.47.drv",
@@ -59892,6 +60016,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ocplib_simplex"
   },
+  "octave": {
+    "attr": "dependency:/nix/store/n305dwfv5z2ih8cclhkcibhs88hii18s-octave-11.3.0.drv",
+    "module": "nix_octave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_octave"
+  },
   "octomap": {
     "attr": "dependency:/nix/store/7kcaxvvriv816pdp1v8bcm5rcc3nzib0-octomap-1.10.1.drv",
     "module": "nix_octomap",
@@ -62037,6 +62167,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protobuf"
   },
+  "protobuf-21.12": {
+    "attr": "dependency:/nix/store/m8c4z9b9j8n52hvwdshm5i4avha6q3nv-protobuf-21.12.drv",
+    "module": "nix_protobuf_21_12",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protobuf_21_12"
+  },
   "protobuf-36.2": {
     "attr": "dependency:/nix/store/8nvmq18pgkrxgs26v5yaqvv6m62lra3m-protobuf-36.2.drv",
     "module": "nix_protobuf_36_2",
@@ -63230,6 +63366,12 @@
     "module": "nix_qrtr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qrtr"
+  },
+  "qrupdate": {
+    "attr": "dependency:/nix/store/jyadz2cc46z2v9s0mhc0r89sb9hafmvw-qrupdate-1.3.1.drv",
+    "module": "nix_qrupdate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qrupdate"
   },
   "qscintilla-qt5": {
     "attr": "dependency:/nix/store/vp4b0vzz6ihlm99cv1a9llrqnaznj9w6-qscintilla-qt5-2.14.1.drv",
@@ -66252,6 +66394,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_suitesparse"
   },
+  "sundials": {
+    "attr": "dependency:/nix/store/rqybjd28jxpd99a2irliaa33b5hqqwzh-sundials-7.6.0.drv",
+    "module": "nix_sundials",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sundials"
+  },
   "supercollider": {
     "attr": "dependency:/nix/store/w9w2wg8lsih861k0ql9f478dfm9l9m45-supercollider-3.14.1.drv",
     "module": "nix_supercollider",
@@ -69035,6 +69183,12 @@
     "module": "nix_wxwidgets",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wxwidgets"
+  },
+  "wxwidgets-3.1.7": {
+    "attr": "dependency:/nix/store/92c6kxrmr5c9v2m38dq4m0zssb1j8p2k-wxwidgets-3.1.7.drv",
+    "module": "nix_wxwidgets_3_1_7",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wxwidgets_3_1_7"
   },
   "wxwidgets-3.3.4": {
     "attr": "dependency:/nix/store/y2869z7wr6k76bvhg3k3r72bhjyz1psp-wxwidgets-3.3.4.drv",

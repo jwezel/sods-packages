@@ -410,6 +410,7 @@ from sods_packages.imported.nix_FsToolkit_ErrorHandling import nix_FsToolkit_Err
 from sods_packages.imported.nix_Future import nix_Future
 from sods_packages.imported.nix_Future_AsyncAwait import nix_Future_AsyncAwait
 from sods_packages.imported.nix_FuzzySharp import nix_FuzzySharp
+from sods_packages.imported.nix_GameNetworkingSockets import nix_GameNetworkingSockets
 from sods_packages.imported.nix_Games_Solitaire_Verify import nix_Games_Solitaire_Verify
 from sods_packages.imported.nix_GetText_NET import nix_GetText_NET
 from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
@@ -1589,6 +1590,7 @@ from sods_packages.imported.nix_above import nix_above
 from sods_packages.imported.nix_abpoa import nix_abpoa
 from sods_packages.imported.nix_abracadabra import nix_abracadabra
 from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_abseil_cpp_20210324_2 import nix_abseil_cpp_20210324_2
 from sods_packages.imported.nix_absl_py import nix_absl_py
 from sods_packages.imported.nix_absolute import nix_absolute
 from sods_packages.imported.nix_abstract_deque import nix_abstract_deque
@@ -8151,9 +8153,25 @@ from sods_packages.imported.nix_galerio import nix_galerio
 from sods_packages.imported.nix_gallery_dl import nix_gallery_dl
 from sods_packages.imported.nix_galleta import nix_galleta
 from sods_packages.imported.nix_gallia import nix_gallia
+from sods_packages.imported.nix_gam import nix_gam
+from sods_packages.imported.nix_gama import nix_gama
+from sods_packages.imported.nix_gama_tui import nix_gama_tui
+from sods_packages.imported.nix_gambit import nix_gambit
+from sods_packages.imported.nix_gambit_project import nix_gambit_project
+from sods_packages.imported.nix_game_devices_udev_rules import nix_game_devices_udev_rules
 from sods_packages.imported.nix_game_music_emu import nix_game_music_emu
+from sods_packages.imported.nix_game_rs import nix_game_rs
 from sods_packages.imported.nix_gamemode import nix_gamemode
+from sods_packages.imported.nix_gamepad_mirror import nix_gamepad_mirror
+from sods_packages.imported.nix_gamepad_tool import nix_gamepad_tool
 from sods_packages.imported.nix_gamescope import nix_gamescope
+from sods_packages.imported.nix_gamja import nix_gamja
+from sods_packages.imported.nix_gamma_launcher import nix_gamma_launcher
+from sods_packages.imported.nix_gammaray import nix_gammaray
+from sods_packages.imported.nix_gammastep import nix_gammastep
+from sods_packages.imported.nix_gammu import nix_gammu
+from sods_packages.imported.nix_gams import nix_gams
+from sods_packages.imported.nix_gancio import nix_gancio
 from sods_packages.imported.nix_gast import nix_gast
 from sods_packages.imported.nix_gattlib import nix_gattlib
 from sods_packages.imported.nix_gavl import nix_gavl
@@ -8249,6 +8267,7 @@ from sods_packages.imported.nix_glibmm_2_90_0 import nix_glibmm_2_90_0
 from sods_packages.imported.nix_glm import nix_glm
 from sods_packages.imported.nix_glm_1_0_1 import nix_glm_1_0_1
 from sods_packages.imported.nix_glog import nix_glog
+from sods_packages.imported.nix_glpk import nix_glpk
 from sods_packages.imported.nix_glpng import nix_glpng
 from sods_packages.imported.nix_glslang import nix_glslang
 from sods_packages.imported.nix_glu import nix_glu
@@ -9806,6 +9825,7 @@ from sods_packages.imported.nix_ocl_icd import nix_ocl_icd
 from sods_packages.imported.nix_ocolor import nix_ocolor
 from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
 from sods_packages.imported.nix_ocplib_simplex import nix_ocplib_simplex
+from sods_packages.imported.nix_octave import nix_octave
 from sods_packages.imported.nix_octomap import nix_octomap
 from sods_packages.imported.nix_ode import nix_ode
 from sods_packages.imported.nix_oelint_adv import nix_oelint_adv
@@ -10163,6 +10183,7 @@ from sods_packages.imported.nix_proot import nix_proot
 from sods_packages.imported.nix_propcache import nix_propcache
 from sods_packages.imported.nix_properties_cpp import nix_properties_cpp
 from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_protobuf_21_12 import nix_protobuf_21_12
 from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
 from sods_packages.imported.nix_protobuf_7_36_2 import nix_protobuf_7_36_2
 from sods_packages.imported.nix_protobuf_c import nix_protobuf_c
@@ -10362,6 +10383,7 @@ from sods_packages.imported.nix_qqc2_desktop_style import nix_qqc2_desktop_style
 from sods_packages.imported.nix_qrcode import nix_qrcode
 from sods_packages.imported.nix_qrencode import nix_qrencode
 from sods_packages.imported.nix_qrtr import nix_qrtr
+from sods_packages.imported.nix_qrupdate import nix_qrupdate
 from sods_packages.imported.nix_qscintilla_qt5 import nix_qscintilla_qt5
 from sods_packages.imported.nix_qt3d import nix_qt3d
 from sods_packages.imported.nix_qt5compat import nix_qt5compat
@@ -10865,6 +10887,7 @@ from sods_packages.imported.nix_strip_ansi_escape import nix_strip_ansi_escape
 from sods_packages.imported.nix_strip_nondeterminism import nix_strip_nondeterminism
 from sods_packages.imported.nix_suil import nix_suil
 from sods_packages.imported.nix_suitesparse import nix_suitesparse
+from sods_packages.imported.nix_sundials import nix_sundials
 from sods_packages.imported.nix_supercollider import nix_supercollider
 from sods_packages.imported.nix_superlu import nix_superlu
 from sods_packages.imported.nix_superlu_dist import nix_superlu_dist
@@ -11328,6 +11351,7 @@ from sods_packages.imported.nix_wtf8 import nix_wtf8
 from sods_packages.imported.nix_wxpython import nix_wxpython
 from sods_packages.imported.nix_wxsvg import nix_wxsvg
 from sods_packages.imported.nix_wxwidgets import nix_wxwidgets
+from sods_packages.imported.nix_wxwidgets_3_1_7 import nix_wxwidgets_3_1_7
 from sods_packages.imported.nix_wxwidgets_3_3_4 import nix_wxwidgets_3_3_4
 from sods_packages.imported.nix_x_wr_timezone import nix_x_wr_timezone
 from sods_packages.imported.nix_x264 import nix_x264
@@ -11901,6 +11925,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Future', nix_Future),
   ('Future-AsyncAwait', nix_Future_AsyncAwait),
   ('FuzzySharp', nix_FuzzySharp),
+  ('GameNetworkingSockets', nix_GameNetworkingSockets),
   ('Games-Solitaire-Verify', nix_Games_Solitaire_Verify),
   ('GetText.NET', nix_GetText_NET),
   ('Getopt-Long', nix_Getopt_Long),
@@ -13080,6 +13105,7 @@ PACKAGES: Map[str, Package] = Map([
   ('abpoa', nix_abpoa),
   ('abracadabra', nix_abracadabra),
   ('abseil-cpp', nix_abseil_cpp),
+  ('abseil-cpp-20210324.2', nix_abseil_cpp_20210324_2),
   ('absl-py', nix_absl_py),
   ('absolute', nix_absolute),
   ('abstract-deque', nix_abstract_deque),
@@ -19642,9 +19668,25 @@ PACKAGES: Map[str, Package] = Map([
   ('gallery-dl', nix_gallery_dl),
   ('galleta', nix_galleta),
   ('gallia', nix_gallia),
+  ('gam', nix_gam),
+  ('gama', nix_gama),
+  ('gama-tui', nix_gama_tui),
+  ('gambit', nix_gambit),
+  ('gambit-project', nix_gambit_project),
+  ('game-devices-udev-rules', nix_game_devices_udev_rules),
   ('game-music-emu', nix_game_music_emu),
+  ('game-rs', nix_game_rs),
   ('gamemode', nix_gamemode),
+  ('gamepad-mirror', nix_gamepad_mirror),
+  ('gamepad-tool', nix_gamepad_tool),
   ('gamescope', nix_gamescope),
+  ('gamja', nix_gamja),
+  ('gamma-launcher', nix_gamma_launcher),
+  ('gammaray', nix_gammaray),
+  ('gammastep', nix_gammastep),
+  ('gammu', nix_gammu),
+  ('gams', nix_gams),
+  ('gancio', nix_gancio),
   ('gast', nix_gast),
   ('gattlib', nix_gattlib),
   ('gavl', nix_gavl),
@@ -19740,6 +19782,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glm', nix_glm),
   ('glm-1.0.1', nix_glm_1_0_1),
   ('glog', nix_glog),
+  ('glpk', nix_glpk),
   ('glpng', nix_glpng),
   ('glslang', nix_glslang),
   ('glu', nix_glu),
@@ -21297,6 +21340,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocolor', nix_ocolor),
   ('ocplib-endian', nix_ocplib_endian),
   ('ocplib-simplex', nix_ocplib_simplex),
+  ('octave', nix_octave),
   ('octomap', nix_octomap),
   ('ode', nix_ode),
   ('oelint-adv', nix_oelint_adv),
@@ -21654,6 +21698,7 @@ PACKAGES: Map[str, Package] = Map([
   ('propcache', nix_propcache),
   ('properties-cpp', nix_properties_cpp),
   ('protobuf', nix_protobuf),
+  ('protobuf-21.12', nix_protobuf_21_12),
   ('protobuf-36.2', nix_protobuf_36_2),
   ('protobuf-7.36.2', nix_protobuf_7_36_2),
   ('protobuf-c', nix_protobuf_c),
@@ -21853,6 +21898,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qrcode', nix_qrcode),
   ('qrencode', nix_qrencode),
   ('qrtr', nix_qrtr),
+  ('qrupdate', nix_qrupdate),
   ('qscintilla-qt5', nix_qscintilla_qt5),
   ('qt3d', nix_qt3d),
   ('qt5compat', nix_qt5compat),
@@ -22356,6 +22402,7 @@ PACKAGES: Map[str, Package] = Map([
   ('strip-nondeterminism', nix_strip_nondeterminism),
   ('suil', nix_suil),
   ('suitesparse', nix_suitesparse),
+  ('sundials', nix_sundials),
   ('supercollider', nix_supercollider),
   ('superlu', nix_superlu),
   ('superlu_dist', nix_superlu_dist),
@@ -22819,6 +22866,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wxpython', nix_wxpython),
   ('wxsvg', nix_wxsvg),
   ('wxwidgets', nix_wxwidgets),
+  ('wxwidgets-3.1.7', nix_wxwidgets_3_1_7),
   ('wxwidgets-3.3.4', nix_wxwidgets_3_3_4),
   ('x-wr-timezone', nix_x_wr_timezone),
   ('x264', nix_x264),

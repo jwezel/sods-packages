@@ -37,7 +37,7 @@ from sods_packages.imported.nix_libdecor import nix_libdecor
 from sods_packages.imported.nix_luajit import nix_luajit
 from sods_packages.imported.nix_pixman import nix_pixman
 from sods_packages.imported.nix_libxi import nix_libxi
-from sods_packages.imported.nix_catch2 import nix_catch2
+from sods_packages.imported.nix_catch2_3_16_1 import nix_catch2_3_16_1
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_hwdata import nix_hwdata
@@ -90,7 +90,7 @@ nix_gamescope = package(
     nix_luajit,
     nix_pixman,
     nix_libxi,
-    nix_catch2,
+    nix_catch2_3_16_1,
     nix_python3,
     nix_wayland_protocols,
     nix_hwdata,
