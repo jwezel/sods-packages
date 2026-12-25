@@ -4,9 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_jemalloc import nix_jemalloc
-from sods_packages.imported.nix_rustc import nix_rustc
-from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_fd = package(
   name='fd',
@@ -19,11 +16,6 @@ nix_fd = package(
     directory=True,
   ),
   build_system=cargo_build_system,
-  inputs=(
-    nix_jemalloc,
-    nix_rustc,
-    nix_cargo,
-  ),
   impure_host_toolchain=True,
   synopsis='Simple, fast and user-friendly alternative to find',
   home_page='https://github.com/sharkdp/fd',

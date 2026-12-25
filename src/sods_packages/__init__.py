@@ -7146,6 +7146,7 @@ from sods_packages.imported.nix_fcitx5_array import nix_fcitx5_array
 from sods_packages.imported.nix_fcitx5_bamboo import nix_fcitx5_bamboo
 from sods_packages.imported.nix_fcitx5_black_simplicity import nix_fcitx5_black_simplicity
 from sods_packages.imported.nix_fcitx5_chewing import nix_fcitx5_chewing
+from sods_packages.imported.nix_fcitx5_chinese_addons import nix_fcitx5_chinese_addons
 from sods_packages.imported.nix_fcitx5_fluent import nix_fcitx5_fluent
 from sods_packages.imported.nix_fcitx5_gtk import nix_fcitx5_gtk
 from sods_packages.imported.nix_fcitx5_hangul import nix_fcitx5_hangul
@@ -7157,10 +7158,31 @@ from sods_packages.imported.nix_fcitx5_material_color import nix_fcitx5_material
 from sods_packages.imported.nix_fcitx5_mcbopomofo import nix_fcitx5_mcbopomofo
 from sods_packages.imported.nix_fcitx5_mellow_themes import nix_fcitx5_mellow_themes
 from sods_packages.imported.nix_fcitx5_mozc import nix_fcitx5_mozc
+from sods_packages.imported.nix_fcitx5_nord import nix_fcitx5_nord
+from sods_packages.imported.nix_fcitx5_pinyin_minecraft import nix_fcitx5_pinyin_minecraft
+from sods_packages.imported.nix_fcitx5_pinyin_moegirl import nix_fcitx5_pinyin_moegirl
+from sods_packages.imported.nix_fcitx5_pinyin_zhwiki import nix_fcitx5_pinyin_zhwiki
+from sods_packages.imported.nix_fcitx5_qt6 import nix_fcitx5_qt6
+from sods_packages.imported.nix_fcitx5_rime import nix_fcitx5_rime
+from sods_packages.imported.nix_fcitx5_rose_pine import nix_fcitx5_rose_pine
+from sods_packages.imported.nix_fcitx5_sitelen_pona import nix_fcitx5_sitelen_pona
+from sods_packages.imported.nix_fcitx5_skk import nix_fcitx5_skk
+from sods_packages.imported.nix_fcitx5_table_extra import nix_fcitx5_table_extra
+from sods_packages.imported.nix_fcitx5_table_other import nix_fcitx5_table_other
+from sods_packages.imported.nix_fcitx5_tokyonight import nix_fcitx5_tokyonight
+from sods_packages.imported.nix_fcitx5_vinput import nix_fcitx5_vinput
+from sods_packages.imported.nix_fcitx5_vinput_lite import nix_fcitx5_vinput_lite
 from sods_packages.imported.nix_fcl import nix_fcl
+from sods_packages.imported.nix_fclones import nix_fclones
+from sods_packages.imported.nix_fclones_gui import nix_fclones_gui
+from sods_packages.imported.nix_fcp import nix_fcp
+from sods_packages.imported.nix_fcppt import nix_fcppt
+from sods_packages.imported.nix_fcrackzip import nix_fcrackzip
+from sods_packages.imported.nix_fcron import nix_fcron
 from sods_packages.imported.nix_fd import nix_fd
 from sods_packages.imported.nix_fdip import nix_fdip
 from sods_packages.imported.nix_fdk_aac import nix_fdk_aac
+from sods_packages.imported.nix_fdkaac import nix_fdkaac
 from sods_packages.imported.nix_feather_tk import nix_feather_tk
 from sods_packages.imported.nix_feedbackd import nix_feedbackd
 from sods_packages.imported.nix_feedgen import nix_feedgen
@@ -8074,6 +8096,7 @@ from sods_packages.imported.nix_libieee1284 import nix_libieee1284
 from sods_packages.imported.nix_libiio import nix_libiio
 from sods_packages.imported.nix_libilbc import nix_libilbc
 from sods_packages.imported.nix_libimagequant import nix_libimagequant
+from sods_packages.imported.nix_libime import nix_libime
 from sods_packages.imported.nix_libimobiledevice import nix_libimobiledevice
 from sods_packages.imported.nix_libimobiledevice_glue import nix_libimobiledevice_glue
 from sods_packages.imported.nix_libindicator import nix_libindicator
@@ -8214,6 +8237,9 @@ from sods_packages.imported.nix_libressl import nix_libressl
 from sods_packages.imported.nix_librest import nix_librest
 from sods_packages.imported.nix_libretls import nix_libretls
 from sods_packages.imported.nix_librevenge import nix_librevenge
+from sods_packages.imported.nix_librime import nix_librime
+from sods_packages.imported.nix_librime_lua import nix_librime_lua
+from sods_packages.imported.nix_librime_octagram import nix_librime_octagram
 from sods_packages.imported.nix_librist import nix_librist
 from sods_packages.imported.nix_librsvg import nix_librsvg
 from sods_packages.imported.nix_librsync import nix_librsync
@@ -8235,6 +8261,7 @@ from sods_packages.imported.nix_libsigc import nix_libsigc
 from sods_packages.imported.nix_libsigc_3_8_1 import nix_libsigc_3_8_1
 from sods_packages.imported.nix_libsigrok import nix_libsigrok
 from sods_packages.imported.nix_libsigsegv import nix_libsigsegv
+from sods_packages.imported.nix_libskk import nix_libskk
 from sods_packages.imported.nix_libslirp import nix_libslirp
 from sods_packages.imported.nix_libsm import nix_libsm
 from sods_packages.imported.nix_libsmbios import nix_libsmbios
@@ -8872,8 +8899,10 @@ from sods_packages.imported.nix_openal_soft import nix_openal_soft
 from sods_packages.imported.nix_openapv import nix_openapv
 from sods_packages.imported.nix_openav_artyfx import nix_openav_artyfx
 from sods_packages.imported.nix_openbabel import nix_openbabel
+from sods_packages.imported.nix_openbangla_keyboard import nix_openbangla_keyboard
 from sods_packages.imported.nix_openblas import nix_openblas
 from sods_packages.imported.nix_opencascade_occt import nix_opencascade_occt
+from sods_packages.imported.nix_opencc import nix_opencc
 from sods_packages.imported.nix_opencl_clhpp import nix_opencl_clhpp
 from sods_packages.imported.nix_opencl_headers import nix_opencl_headers
 from sods_packages.imported.nix_opencl_icd_loader import nix_opencl_icd_loader
@@ -9688,6 +9717,7 @@ from sods_packages.imported.nix_shared_mime_info import nix_shared_mime_info
 from sods_packages.imported.nix_shell import nix_shell
 from sods_packages.imported.nix_shell_escape import nix_shell_escape
 from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_sherpa_onnx import nix_sherpa_onnx
 from sods_packages.imported.nix_shiboken6 import nix_shiboken6
 from sods_packages.imported.nix_shiboken6_generator import nix_shiboken6_generator
 from sods_packages.imported.nix_shine import nix_shine
@@ -9751,6 +9781,7 @@ from sods_packages.imported.nix_sorted_list import nix_sorted_list
 from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
 from sods_packages.imported.nix_sound_theme_freedesktop import nix_sound_theme_freedesktop
 from sods_packages.imported.nix_sounddevice import nix_sounddevice
+from sods_packages.imported.nix_soundfile import nix_soundfile
 from sods_packages.imported.nix_soundtouch import nix_soundtouch
 from sods_packages.imported.nix_soupsieve import nix_soupsieve
 from sods_packages.imported.nix_source_highlight import nix_source_highlight
@@ -17587,6 +17618,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fcitx5-bamboo', nix_fcitx5_bamboo),
   ('fcitx5-black-simplicity', nix_fcitx5_black_simplicity),
   ('fcitx5-chewing', nix_fcitx5_chewing),
+  ('fcitx5-chinese-addons', nix_fcitx5_chinese_addons),
   ('fcitx5-fluent', nix_fcitx5_fluent),
   ('fcitx5-gtk', nix_fcitx5_gtk),
   ('fcitx5-hangul', nix_fcitx5_hangul),
@@ -17598,10 +17630,31 @@ PACKAGES: Map[str, Package] = Map([
   ('fcitx5-mcbopomofo', nix_fcitx5_mcbopomofo),
   ('fcitx5-mellow-themes', nix_fcitx5_mellow_themes),
   ('fcitx5-mozc', nix_fcitx5_mozc),
+  ('fcitx5-nord', nix_fcitx5_nord),
+  ('fcitx5-pinyin-minecraft', nix_fcitx5_pinyin_minecraft),
+  ('fcitx5-pinyin-moegirl', nix_fcitx5_pinyin_moegirl),
+  ('fcitx5-pinyin-zhwiki', nix_fcitx5_pinyin_zhwiki),
+  ('fcitx5-qt6', nix_fcitx5_qt6),
+  ('fcitx5-rime', nix_fcitx5_rime),
+  ('fcitx5-rose-pine', nix_fcitx5_rose_pine),
+  ('fcitx5-sitelen-pona', nix_fcitx5_sitelen_pona),
+  ('fcitx5-skk', nix_fcitx5_skk),
+  ('fcitx5-table-extra', nix_fcitx5_table_extra),
+  ('fcitx5-table-other', nix_fcitx5_table_other),
+  ('fcitx5-tokyonight', nix_fcitx5_tokyonight),
+  ('fcitx5-vinput', nix_fcitx5_vinput),
+  ('fcitx5-vinput-lite', nix_fcitx5_vinput_lite),
   ('fcl', nix_fcl),
+  ('fclones', nix_fclones),
+  ('fclones-gui', nix_fclones_gui),
+  ('fcp', nix_fcp),
+  ('fcppt', nix_fcppt),
+  ('fcrackzip', nix_fcrackzip),
+  ('fcron', nix_fcron),
   ('fd', nix_fd),
   ('fdip', nix_fdip),
   ('fdk-aac', nix_fdk_aac),
+  ('fdkaac', nix_fdkaac),
   ('feather-tk', nix_feather_tk),
   ('feedbackd', nix_feedbackd),
   ('feedgen', nix_feedgen),
@@ -18515,6 +18568,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libiio', nix_libiio),
   ('libilbc', nix_libilbc),
   ('libimagequant', nix_libimagequant),
+  ('libime', nix_libime),
   ('libimobiledevice', nix_libimobiledevice),
   ('libimobiledevice-glue', nix_libimobiledevice_glue),
   ('libindicator', nix_libindicator),
@@ -18655,6 +18709,9 @@ PACKAGES: Map[str, Package] = Map([
   ('librest', nix_librest),
   ('libretls', nix_libretls),
   ('librevenge', nix_librevenge),
+  ('librime', nix_librime),
+  ('librime-lua', nix_librime_lua),
+  ('librime-octagram', nix_librime_octagram),
   ('librist', nix_librist),
   ('librsvg', nix_librsvg),
   ('librsync', nix_librsync),
@@ -18676,6 +18733,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libsigc++-3.8.1', nix_libsigc_3_8_1),
   ('libsigrok', nix_libsigrok),
   ('libsigsegv', nix_libsigsegv),
+  ('libskk', nix_libskk),
   ('libslirp', nix_libslirp),
   ('libsm', nix_libsm),
   ('libsmbios', nix_libsmbios),
@@ -19313,8 +19371,10 @@ PACKAGES: Map[str, Package] = Map([
   ('openapv', nix_openapv),
   ('openav-artyfx', nix_openav_artyfx),
   ('openbabel', nix_openbabel),
+  ('openbangla-keyboard', nix_openbangla_keyboard),
   ('openblas', nix_openblas),
   ('opencascade-occt', nix_opencascade_occt),
+  ('opencc', nix_opencc),
   ('opencl-clhpp', nix_opencl_clhpp),
   ('opencl-headers', nix_opencl_headers),
   ('opencl-icd-loader', nix_opencl_icd_loader),
@@ -20129,6 +20189,7 @@ PACKAGES: Map[str, Package] = Map([
   ('shell', nix_shell),
   ('shell-escape', nix_shell_escape),
   ('shellingham', nix_shellingham),
+  ('sherpa-onnx', nix_sherpa_onnx),
   ('shiboken6', nix_shiboken6),
   ('shiboken6-generator', nix_shiboken6_generator),
   ('shine', nix_shine),
@@ -20192,6 +20253,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sortedcontainers', nix_sortedcontainers),
   ('sound-theme-freedesktop', nix_sound_theme_freedesktop),
   ('sounddevice', nix_sounddevice),
+  ('soundfile', nix_soundfile),
   ('soundtouch', nix_soundtouch),
   ('soupsieve', nix_soupsieve),
   ('source-highlight', nix_source_highlight),
