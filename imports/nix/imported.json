@@ -17699,6 +17699,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_babelfish"
   },
+  "babelgladeextractor": {
+    "attr": "dependency:/nix/store/dml87h2rz6h30wsr5b11v08gpp46azkh-python3.14-babelgladeextractor-0.7.2.drv",
+    "module": "nix_babelgladeextractor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_babelgladeextractor"
+  },
   "babelstone-han": {
     "attr": "babelstone-han",
     "module": "nix_babelstone_han",
@@ -27291,6 +27297,12 @@
     "module": "nix_chicken_srfi_37",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_chicken_srfi_37"
+  },
+  "chimara": {
+    "attr": "dependency:/nix/store/miv5vp9s23db3i5wm72pn3x864mvhm5f-chimara-0.9.1-unstable-2021-04-06.drv",
+    "module": "nix_chimara",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chimara"
   },
   "chipass": {
     "attr": "chipass",
@@ -53942,6 +53954,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ginko"
   },
+  "gio-pyio": {
+    "attr": "dependency:/nix/store/r854fyznpg1hfy0099vas8aihxis0kd6-python3.14-gio-pyio-0.0.6.drv",
+    "module": "nix_gio_pyio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gio_pyio"
+  },
   "gip": {
     "attr": "gip",
     "module": "nix_gip",
@@ -56345,26 +56363,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnome_frog"
   },
+  "gnome-graphs": {
+    "attr": "gnome-graphs",
+    "module": "nix_gnome_graphs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_graphs"
+  },
+  "gnome-inform7": {
+    "attr": "gnome-inform7",
+    "module": "nix_gnome_inform7",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_inform7"
+  },
+  "gnome-initial-setup": {
+    "attr": "gnome-initial-setup",
+    "module": "nix_gnome_initial_setup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_initial_setup"
+  },
   "gnome-keyring": {
-    "attr": "dependency:/nix/store/lr84ds5hqnf3gfjxqz27pavjnlwjdqlm-gnome-keyring-50.0.drv",
+    "attr": "gnome-keyring",
     "module": "nix_gnome_keyring",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnome_keyring"
   },
+  "gnome-keysign": {
+    "attr": "gnome-keysign",
+    "module": "nix_gnome_keysign",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_keysign"
+  },
+  "gnome-klotski": {
+    "attr": "gnome-klotski",
+    "module": "nix_gnome_klotski",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_klotski"
+  },
+  "gnome-kra-ora-thumbnailer": {
+    "attr": "gnome-kra-ora-thumbnailer",
+    "module": "nix_gnome_kra_ora_thumbnailer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_kra_ora_thumbnailer"
+  },
+  "gnome-logs": {
+    "attr": "gnome-logs",
+    "module": "nix_gnome_logs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_logs"
+  },
+  "gnome-mahjongg": {
+    "attr": "gnome-mahjongg",
+    "module": "nix_gnome_mahjongg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_mahjongg"
+  },
+  "gnome-manuals": {
+    "attr": "gnome-manuals",
+    "module": "nix_gnome_manuals",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_manuals"
+  },
+  "gnome-maps": {
+    "attr": "gnome-maps",
+    "module": "nix_gnome_maps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_maps"
+  },
   "gnome-menus": {
-    "attr": "dependency:/nix/store/r4xg5nqaxhpznp8p1yibj2yg3zsxzcnl-gnome-menus-3.38.1.drv",
+    "attr": "gnome-menus",
     "module": "nix_gnome_menus",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnome_menus"
   },
+  "gnome-mines": {
+    "attr": "gnome-mines",
+    "module": "nix_gnome_mines",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_mines"
+  },
+  "gnome-monitor-config": {
+    "attr": "gnome-monitor-config",
+    "module": "nix_gnome_monitor_config",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_monitor_config"
+  },
+  "gnome-multi-writer": {
+    "attr": "gnome-multi-writer",
+    "module": "nix_gnome_multi_writer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_multi_writer"
+  },
+  "gnome-music": {
+    "attr": "gnome-music",
+    "module": "nix_gnome_music",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_music"
+  },
+  "gnome-network-displays": {
+    "attr": "gnome-network-displays",
+    "module": "nix_gnome_network_displays",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_network_displays"
+  },
+  "gnome-nibbles": {
+    "attr": "gnome-nibbles",
+    "module": "nix_gnome_nibbles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_nibbles"
+  },
+  "gnome-notes": {
+    "attr": "gnome-notes",
+    "module": "nix_gnome_notes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_notes"
+  },
+  "gnome-obfuscate": {
+    "attr": "gnome-obfuscate",
+    "module": "nix_gnome_obfuscate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_obfuscate"
+  },
   "gnome-online-accounts": {
-    "attr": "dependency:/nix/store/c81k49f417a93drqvpjmvk7c61l4g71c-gnome-online-accounts-3.58.1.drv",
+    "attr": "gnome-online-accounts",
     "module": "nix_gnome_online_accounts",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnome_online_accounts"
   },
+  "gnome-online-accounts-gtk": {
+    "attr": "gnome-online-accounts-gtk",
+    "module": "nix_gnome_online_accounts_gtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_online_accounts_gtk"
+  },
+  "gnome-packagekit": {
+    "attr": "gnome-packagekit",
+    "module": "nix_gnome_packagekit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_packagekit"
+  },
   "gnome-panel": {
-    "attr": "dependency:/nix/store/fh3f2hrr8xam0ridmdxls7ih8mcahq9f-gnome-panel-3.58.1.drv",
+    "attr": "gnome-panel",
     "module": "nix_gnome_panel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnome_panel"
@@ -56545,6 +56683,12 @@
     "module": "nix_goocanvas",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_goocanvas"
+  },
+  "goocanvas-2.0.4": {
+    "attr": "dependency:/nix/store/w1fd4yjlrg386k5kfdx8dl8jlza5fx29-goocanvas-2.0.4.drv",
+    "module": "nix_goocanvas_2_0_4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_goocanvas_2_0_4"
   },
   "google-api-core": {
     "attr": "dependency:/nix/store/2fjvb2b40ncsgqccmsm32qm7vq4dx1ym-python3.14-google-api-core-2.29.0.drv",
@@ -56809,6 +56953,18 @@
     "module": "nix_griffelib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_griffelib"
+  },
+  "grilo": {
+    "attr": "dependency:/nix/store/qgnbi470zqrjs51m4q07f3gwksl9z2fp-grilo-0.3.19.drv",
+    "module": "nix_grilo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grilo"
+  },
+  "grilo-plugins": {
+    "attr": "dependency:/nix/store/x188rxn8sf381cdb1c7vzxl691xhwadp-grilo-plugins-0.3.18.drv",
+    "module": "nix_grilo_plugins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grilo_plugins"
   },
   "groestlcoin-hash": {
     "attr": "dependency:/nix/store/x78p4ngics7jrp715b0v4b2aqb5caqb4-python3.14-groestlcoin-hash-1.0.3.drv",
@@ -58399,6 +58555,12 @@
     "module": "nix_inflection",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_inflection"
+  },
+  "inform7": {
+    "attr": "dependency:/nix/store/4dd1riyda2yng16lfczi4fmrwshnyfy0-inform7-6M62.drv",
+    "module": "nix_inform7",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_inform7"
   },
   "ini": {
     "attr": "dependency:/nix/store/ipaibxgar6hg26h1qva84c5prhqs9gid-ini-0.5.1.drv",
@@ -60482,6 +60644,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libdivsufsort"
   },
+  "libdmapsharing": {
+    "attr": "dependency:/nix/store/q7b2safcwbkm79gh6clgdgabkvbxzbcj-libdmapsharing-3.9.13.drv",
+    "module": "nix_libdmapsharing",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libdmapsharing"
+  },
   "libdmtx": {
     "attr": "dependency:/nix/store/da9cl42765b5a607d8hm2n767gaawg7r-libdmtx-0.7.8.drv",
     "module": "nix_libdmtx",
@@ -60754,6 +60922,12 @@
     "module": "nix_libfontenc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libfontenc"
+  },
+  "libfoundry-gtk": {
+    "attr": "dependency:/nix/store/rn7pvjdc56byhgbm327l8mm0dr70784c-libfoundry-gtk-1.2.0.drv",
+    "module": "nix_libfoundry_gtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libfoundry_gtk"
   },
   "libfprint": {
     "attr": "dependency:/nix/store/vgbfpjqj4jjpg089l4fzvxfak58i5jpa-libfprint-1.94.100.drv",
@@ -61325,6 +61499,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmd"
   },
+  "libmediaart": {
+    "attr": "dependency:/nix/store/dhbnpzz6cyyw4l677gnhiygk754mgcjk-libmediaart-1.9.7.drv",
+    "module": "nix_libmediaart",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmediaart"
+  },
   "libmediainfo": {
     "attr": "dependency:/nix/store/hhd3k4q5rdz6mrjcyn52mmgf1ijqdqvv-libmediainfo-26.10.drv",
     "module": "nix_libmediainfo",
@@ -61618,6 +61798,12 @@
     "module": "nix_libnvme",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libnvme"
+  },
+  "liboauth": {
+    "attr": "dependency:/nix/store/m3q9yjbg8zvdb0sdhhjnqxvavh2zyp1s-liboauth-1.0.3.drv",
+    "module": "nix_liboauth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liboauth"
   },
   "libodb": {
     "attr": "dependency:/nix/store/hvgzbjxl0qndmsspvycx77nh2wcq9086-libodb-2.5.0.drv",
@@ -65776,6 +65962,12 @@
     "module": "nix_numba",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_numba"
+  },
+  "numexpr": {
+    "attr": "dependency:/nix/store/lh8q5x28awj06j4bjrs4l7y619jffnpz-python3.14-numexpr-2.14.2.drv",
+    "module": "nix_numexpr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_numexpr"
   },
   "numpy": {
     "attr": "dependency:/nix/store/mpyq0y6p6nmry719a434fgrr3znxhl9g-python3.14-numpy-2.5.4.drv",
@@ -70423,6 +70615,12 @@
     "module": "nix_rastertosag_gdi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rastertosag_gdi"
+  },
+  "ratify": {
+    "attr": "dependency:/nix/store/9aq04p0q819wm7qqdm0sl8cmvwyv805h-ratify-0-unstable-2021-02-21.drv",
+    "module": "nix_ratify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratify"
   },
   "rav1e": {
     "attr": "dependency:/nix/store/a1h61jaa4k2jck2i71ka94hf4yhqxm8f-rav1e-0.8.1.drv",

@@ -2927,6 +2927,7 @@ from sods_packages.imported.nix_babel import nix_babel
 from sods_packages.imported.nix_babeld import nix_babeld
 from sods_packages.imported.nix_babeldoc import nix_babeldoc
 from sods_packages.imported.nix_babelfish import nix_babelfish
+from sods_packages.imported.nix_babelgladeextractor import nix_babelgladeextractor
 from sods_packages.imported.nix_babelstone_han import nix_babelstone_han
 from sods_packages.imported.nix_babeltrace import nix_babeltrace
 from sods_packages.imported.nix_babeltrace2 import nix_babeltrace2
@@ -4492,6 +4493,7 @@ from sods_packages.imported.nix_chicken_srfi_1 import nix_chicken_srfi_1
 from sods_packages.imported.nix_chicken_srfi_13 import nix_chicken_srfi_13
 from sods_packages.imported.nix_chicken_srfi_14 import nix_chicken_srfi_14
 from sods_packages.imported.nix_chicken_srfi_37 import nix_chicken_srfi_37
+from sods_packages.imported.nix_chimara import nix_chimara
 from sods_packages.imported.nix_chipass import nix_chipass
 from sods_packages.imported.nix_chipmunk import nix_chipmunk
 from sods_packages.imported.nix_chipsec import nix_chipsec
@@ -8795,6 +8797,7 @@ from sods_packages.imported.nix_gimx import nix_gimx
 from sods_packages.imported.nix_ginac import nix_ginac
 from sods_packages.imported.nix_ginkgo import nix_ginkgo
 from sods_packages.imported.nix_ginko import nix_ginko
+from sods_packages.imported.nix_gio_pyio import nix_gio_pyio
 from sods_packages.imported.nix_gip import nix_gip
 from sods_packages.imported.nix_giph import nix_giph
 from sods_packages.imported.nix_gir import nix_gir
@@ -9188,9 +9191,29 @@ from sods_packages.imported.nix_gnome_firmware import nix_gnome_firmware
 from sods_packages.imported.nix_gnome_flashback import nix_gnome_flashback
 from sods_packages.imported.nix_gnome_font_viewer import nix_gnome_font_viewer
 from sods_packages.imported.nix_gnome_frog import nix_gnome_frog
+from sods_packages.imported.nix_gnome_graphs import nix_gnome_graphs
+from sods_packages.imported.nix_gnome_inform7 import nix_gnome_inform7
+from sods_packages.imported.nix_gnome_initial_setup import nix_gnome_initial_setup
 from sods_packages.imported.nix_gnome_keyring import nix_gnome_keyring
+from sods_packages.imported.nix_gnome_keysign import nix_gnome_keysign
+from sods_packages.imported.nix_gnome_klotski import nix_gnome_klotski
+from sods_packages.imported.nix_gnome_kra_ora_thumbnailer import nix_gnome_kra_ora_thumbnailer
+from sods_packages.imported.nix_gnome_logs import nix_gnome_logs
+from sods_packages.imported.nix_gnome_mahjongg import nix_gnome_mahjongg
+from sods_packages.imported.nix_gnome_manuals import nix_gnome_manuals
+from sods_packages.imported.nix_gnome_maps import nix_gnome_maps
 from sods_packages.imported.nix_gnome_menus import nix_gnome_menus
+from sods_packages.imported.nix_gnome_mines import nix_gnome_mines
+from sods_packages.imported.nix_gnome_monitor_config import nix_gnome_monitor_config
+from sods_packages.imported.nix_gnome_multi_writer import nix_gnome_multi_writer
+from sods_packages.imported.nix_gnome_music import nix_gnome_music
+from sods_packages.imported.nix_gnome_network_displays import nix_gnome_network_displays
+from sods_packages.imported.nix_gnome_nibbles import nix_gnome_nibbles
+from sods_packages.imported.nix_gnome_notes import nix_gnome_notes
+from sods_packages.imported.nix_gnome_obfuscate import nix_gnome_obfuscate
 from sods_packages.imported.nix_gnome_online_accounts import nix_gnome_online_accounts
+from sods_packages.imported.nix_gnome_online_accounts_gtk import nix_gnome_online_accounts_gtk
+from sods_packages.imported.nix_gnome_packagekit import nix_gnome_packagekit
 from sods_packages.imported.nix_gnome_panel import nix_gnome_panel
 from sods_packages.imported.nix_gnome_remote_desktop import nix_gnome_remote_desktop
 from sods_packages.imported.nix_gnome_settings_daemon import nix_gnome_settings_daemon
@@ -9221,6 +9244,7 @@ from sods_packages.imported.nix_godot import nix_godot
 from sods_packages.imported.nix_godot_4_7_2_stable import nix_godot_4_7_2_stable
 from sods_packages.imported.nix_gom import nix_gom
 from sods_packages.imported.nix_goocanvas import nix_goocanvas
+from sods_packages.imported.nix_goocanvas_2_0_4 import nix_goocanvas_2_0_4
 from sods_packages.imported.nix_google_api_core import nix_google_api_core
 from sods_packages.imported.nix_google_auth import nix_google_auth
 from sods_packages.imported.nix_google_cloud_core import nix_google_cloud_core
@@ -9265,6 +9289,8 @@ from sods_packages.imported.nix_grenier import nix_grenier
 from sods_packages.imported.nix_gridtables import nix_gridtables
 from sods_packages.imported.nix_griffe import nix_griffe
 from sods_packages.imported.nix_griffelib import nix_griffelib
+from sods_packages.imported.nix_grilo import nix_grilo
+from sods_packages.imported.nix_grilo_plugins import nix_grilo_plugins
 from sods_packages.imported.nix_groestlcoin_hash import nix_groestlcoin_hash
 from sods_packages.imported.nix_groff import nix_groff
 from sods_packages.imported.nix_groups import nix_groups
@@ -9530,6 +9556,7 @@ from sods_packages.imported.nix_inetutils import nix_inetutils
 from sods_packages.imported.nix_infer_license import nix_infer_license
 from sods_packages.imported.nix_inflect import nix_inflect
 from sods_packages.imported.nix_inflection import nix_inflection
+from sods_packages.imported.nix_inform7 import nix_inform7
 from sods_packages.imported.nix_ini import nix_ini
 from sods_packages.imported.nix_iniconfig import nix_iniconfig
 from sods_packages.imported.nix_inih import nix_inih
@@ -9877,6 +9904,7 @@ from sods_packages.imported.nix_libdict import nix_libdict
 from sods_packages.imported.nix_libdiscid import nix_libdiscid
 from sods_packages.imported.nix_libdisplay_info import nix_libdisplay_info
 from sods_packages.imported.nix_libdivsufsort import nix_libdivsufsort
+from sods_packages.imported.nix_libdmapsharing import nix_libdmapsharing
 from sods_packages.imported.nix_libdmtx import nix_libdmtx
 from sods_packages.imported.nix_libdnet import nix_libdnet
 from sods_packages.imported.nix_libdnf import nix_libdnf
@@ -9922,6 +9950,7 @@ from sods_packages.imported.nix_libfido2 import nix_libfido2
 from sods_packages.imported.nix_libfilezilla import nix_libfilezilla
 from sods_packages.imported.nix_libfolia import nix_libfolia
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
+from sods_packages.imported.nix_libfoundry_gtk import nix_libfoundry_gtk
 from sods_packages.imported.nix_libfprint import nix_libfprint
 from sods_packages.imported.nix_libfprint_tod import nix_libfprint_tod
 from sods_packages.imported.nix_libfreeaptx import nix_libfreeaptx
@@ -10017,6 +10046,7 @@ from sods_packages.imported.nix_libmaxminddb import nix_libmaxminddb
 from sods_packages.imported.nix_libmbim import nix_libmbim
 from sods_packages.imported.nix_libmcfp import nix_libmcfp
 from sods_packages.imported.nix_libmd import nix_libmd
+from sods_packages.imported.nix_libmediaart import nix_libmediaart
 from sods_packages.imported.nix_libmediainfo import nix_libmediainfo
 from sods_packages.imported.nix_libmemcached import nix_libmemcached
 from sods_packages.imported.nix_libmeshb import nix_libmeshb
@@ -10066,6 +10096,7 @@ from sods_packages.imported.nix_libnotify import nix_libnotify
 from sods_packages.imported.nix_libnsgif import nix_libnsgif
 from sods_packages.imported.nix_libnsl import nix_libnsl
 from sods_packages.imported.nix_libnvme import nix_libnvme
+from sods_packages.imported.nix_liboauth import nix_liboauth
 from sods_packages.imported.nix_libodb import nix_libodb
 from sods_packages.imported.nix_libodb_sqlite import nix_libodb_sqlite
 from sods_packages.imported.nix_libogg import nix_libogg
@@ -10758,6 +10789,7 @@ from sods_packages.imported.nix_ntk import nix_ntk
 from sods_packages.imported.nix_ntl import nix_ntl
 from sods_packages.imported.nix_numactl import nix_numactl
 from sods_packages.imported.nix_numba import nix_numba
+from sods_packages.imported.nix_numexpr import nix_numexpr
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_numsa import nix_numsa
 from sods_packages.imported.nix_nuspell import nix_nuspell
@@ -11532,6 +11564,7 @@ from sods_packages.imported.nix_raspberrypi_dtbs import nix_raspberrypi_dtbs
 from sods_packages.imported.nix_raspberrypi_firmware import nix_raspberrypi_firmware
 from sods_packages.imported.nix_rasqal import nix_rasqal
 from sods_packages.imported.nix_rastertosag_gdi import nix_rastertosag_gdi
+from sods_packages.imported.nix_ratify import nix_ratify
 from sods_packages.imported.nix_rav1e import nix_rav1e
 from sods_packages.imported.nix_raw_strings_qq import nix_raw_strings_qq
 from sods_packages.imported.nix_raylib import nix_raylib
@@ -15573,6 +15606,7 @@ PACKAGES: Map[str, Package] = Map([
   ('babeld', nix_babeld),
   ('babeldoc', nix_babeldoc),
   ('babelfish', nix_babelfish),
+  ('babelgladeextractor', nix_babelgladeextractor),
   ('babelstone-han', nix_babelstone_han),
   ('babeltrace', nix_babeltrace),
   ('babeltrace2', nix_babeltrace2),
@@ -17138,6 +17172,7 @@ PACKAGES: Map[str, Package] = Map([
   ('chicken-srfi-13', nix_chicken_srfi_13),
   ('chicken-srfi-14', nix_chicken_srfi_14),
   ('chicken-srfi-37', nix_chicken_srfi_37),
+  ('chimara', nix_chimara),
   ('chipass', nix_chipass),
   ('chipmunk', nix_chipmunk),
   ('chipsec', nix_chipsec),
@@ -21441,6 +21476,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ginac', nix_ginac),
   ('ginkgo', nix_ginkgo),
   ('ginko', nix_ginko),
+  ('gio-pyio', nix_gio_pyio),
   ('gip', nix_gip),
   ('giph', nix_giph),
   ('gir', nix_gir),
@@ -21834,9 +21870,29 @@ PACKAGES: Map[str, Package] = Map([
   ('gnome-flashback', nix_gnome_flashback),
   ('gnome-font-viewer', nix_gnome_font_viewer),
   ('gnome-frog', nix_gnome_frog),
+  ('gnome-graphs', nix_gnome_graphs),
+  ('gnome-inform7', nix_gnome_inform7),
+  ('gnome-initial-setup', nix_gnome_initial_setup),
   ('gnome-keyring', nix_gnome_keyring),
+  ('gnome-keysign', nix_gnome_keysign),
+  ('gnome-klotski', nix_gnome_klotski),
+  ('gnome-kra-ora-thumbnailer', nix_gnome_kra_ora_thumbnailer),
+  ('gnome-logs', nix_gnome_logs),
+  ('gnome-mahjongg', nix_gnome_mahjongg),
+  ('gnome-manuals', nix_gnome_manuals),
+  ('gnome-maps', nix_gnome_maps),
   ('gnome-menus', nix_gnome_menus),
+  ('gnome-mines', nix_gnome_mines),
+  ('gnome-monitor-config', nix_gnome_monitor_config),
+  ('gnome-multi-writer', nix_gnome_multi_writer),
+  ('gnome-music', nix_gnome_music),
+  ('gnome-network-displays', nix_gnome_network_displays),
+  ('gnome-nibbles', nix_gnome_nibbles),
+  ('gnome-notes', nix_gnome_notes),
+  ('gnome-obfuscate', nix_gnome_obfuscate),
   ('gnome-online-accounts', nix_gnome_online_accounts),
+  ('gnome-online-accounts-gtk', nix_gnome_online_accounts_gtk),
+  ('gnome-packagekit', nix_gnome_packagekit),
   ('gnome-panel', nix_gnome_panel),
   ('gnome-remote-desktop', nix_gnome_remote_desktop),
   ('gnome-settings-daemon', nix_gnome_settings_daemon),
@@ -21867,6 +21923,7 @@ PACKAGES: Map[str, Package] = Map([
   ('godot-4.7.2-stable', nix_godot_4_7_2_stable),
   ('gom', nix_gom),
   ('goocanvas', nix_goocanvas),
+  ('goocanvas-2.0.4', nix_goocanvas_2_0_4),
   ('google-api-core', nix_google_api_core),
   ('google-auth', nix_google_auth),
   ('google-cloud-core', nix_google_cloud_core),
@@ -21911,6 +21968,8 @@ PACKAGES: Map[str, Package] = Map([
   ('gridtables', nix_gridtables),
   ('griffe', nix_griffe),
   ('griffelib', nix_griffelib),
+  ('grilo', nix_grilo),
+  ('grilo-plugins', nix_grilo_plugins),
   ('groestlcoin-hash', nix_groestlcoin_hash),
   ('groff', nix_groff),
   ('groups', nix_groups),
@@ -22176,6 +22235,7 @@ PACKAGES: Map[str, Package] = Map([
   ('infer-license', nix_infer_license),
   ('inflect', nix_inflect),
   ('inflection', nix_inflection),
+  ('inform7', nix_inform7),
   ('ini', nix_ini),
   ('iniconfig', nix_iniconfig),
   ('inih', nix_inih),
@@ -22523,6 +22583,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdiscid', nix_libdiscid),
   ('libdisplay-info', nix_libdisplay_info),
   ('libdivsufsort', nix_libdivsufsort),
+  ('libdmapsharing', nix_libdmapsharing),
   ('libdmtx', nix_libdmtx),
   ('libdnet', nix_libdnet),
   ('libdnf', nix_libdnf),
@@ -22568,6 +22629,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libfilezilla', nix_libfilezilla),
   ('libfolia', nix_libfolia),
   ('libfontenc', nix_libfontenc),
+  ('libfoundry-gtk', nix_libfoundry_gtk),
   ('libfprint', nix_libfprint),
   ('libfprint-tod', nix_libfprint_tod),
   ('libfreeaptx', nix_libfreeaptx),
@@ -22663,6 +22725,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmbim', nix_libmbim),
   ('libmcfp', nix_libmcfp),
   ('libmd', nix_libmd),
+  ('libmediaart', nix_libmediaart),
   ('libmediainfo', nix_libmediainfo),
   ('libmemcached', nix_libmemcached),
   ('libmeshb', nix_libmeshb),
@@ -22712,6 +22775,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libnsgif', nix_libnsgif),
   ('libnsl', nix_libnsl),
   ('libnvme', nix_libnvme),
+  ('liboauth', nix_liboauth),
   ('libodb', nix_libodb),
   ('libodb-sqlite', nix_libodb_sqlite),
   ('libogg', nix_libogg),
@@ -23404,6 +23468,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ntl', nix_ntl),
   ('numactl', nix_numactl),
   ('numba', nix_numba),
+  ('numexpr', nix_numexpr),
   ('numpy', nix_numpy),
   ('numsa', nix_numsa),
   ('nuspell', nix_nuspell),
@@ -24178,6 +24243,7 @@ PACKAGES: Map[str, Package] = Map([
   ('raspberrypi-firmware', nix_raspberrypi_firmware),
   ('rasqal', nix_rasqal),
   ('rastertosag-gdi', nix_rastertosag_gdi),
+  ('ratify', nix_ratify),
   ('rav1e', nix_rav1e),
   ('raw-strings-qq', nix_raw_strings_qq),
   ('raylib', nix_raylib),

@@ -21,7 +21,7 @@ from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_libsecret import nix_libsecret
 from sods_packages.imported.nix_vala import nix_vala
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_gvfs import nix_gvfs
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
@@ -53,7 +53,7 @@ nix_gnome_online_accounts = package(
     nix_json_glib,
     nix_libsecret,
     nix_vala,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_gvfs,
     nix_docbook_xsl_nons,
   ),

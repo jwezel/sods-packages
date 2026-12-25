@@ -13,7 +13,7 @@ from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_p11_kit import nix_p11_kit
 from sods_packages.imported.nix_linux_pam import nix_linux_pam
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
 nix_gnome_keyring = package(
@@ -36,7 +36,7 @@ nix_gnome_keyring = package(
     nix_p11_kit,
     nix_linux_pam,
     nix_libgcrypt,
-    nix_glib_2_90_1,
+    nix_glib,
     nix_docbook_xsl_nons,
   ),
   impure_host_toolchain=True,
