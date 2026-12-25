@@ -35662,6 +35662,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dependabot_cli"
   },
+  "dependency-groups": {
+    "attr": "dependency:/nix/store/38df004nr6h6zw78y2l956g0pq6idwgy-python3.14-dependency-groups-1.3.2.drv",
+    "module": "nix_dependency_groups",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dependency_groups"
+  },
   "dependency-track": {
     "attr": "dependency-track",
     "module": "nix_dependency_track",
@@ -50791,7 +50797,8 @@
   },
   "gcc": {
     "aliases": [
-      "gcc-unwrapped"
+      "gcc-unwrapped",
+      "gccForLibs"
     ],
     "attr": "dependency:/nix/store/gff160l93qrfqlw7qa9sgzyibkijdgda-gcc-16.2.0.drv",
     "module": "nix_gcc",
@@ -50814,7 +50821,10 @@
       "gcc13",
       "gcc14",
       "gcc15",
-      "gcc16"
+      "gcc16",
+      "gcc_debug",
+      "gcc_latest",
+      "gcc_multi"
     ],
     "attr": "gcc",
     "module": "nix_gcc_wrapper",
@@ -50822,10 +50832,70 @@
     "variable": "nix_gcc_wrapper"
   },
   "gccmakedep": {
-    "attr": "dependency:/nix/store/147krfis3ky1i9jipqjxsxvdbq8snskm-gccmakedep-1.0.5.drv",
+    "attr": "gccmakedep",
     "module": "nix_gccmakedep",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gccmakedep"
+  },
+  "gcdemu": {
+    "attr": "gcdemu",
+    "module": "nix_gcdemu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gcdemu"
+  },
+  "gcfflasher": {
+    "attr": "gcfflasher",
+    "module": "nix_gcfflasher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gcfflasher"
+  },
+  "gci": {
+    "attr": "gci",
+    "module": "nix_gci",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gci"
+  },
+  "gcl": {
+    "attr": "gcl",
+    "module": "nix_gcl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gcl"
+  },
+  "gcli": {
+    "attr": "gcli",
+    "module": "nix_gcli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gcli"
+  },
+  "gcolor3": {
+    "attr": "gcolor3",
+    "module": "nix_gcolor3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gcolor3"
+  },
+  "gcompris": {
+    "attr": "gcompris",
+    "module": "nix_gcompris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gcompris"
+  },
+  "gcov2lcov": {
+    "attr": "gcov2lcov",
+    "module": "nix_gcov2lcov",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gcov2lcov"
+  },
+  "gcovr": {
+    "attr": "gcovr",
+    "module": "nix_gcovr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gcovr"
+  },
+  "gcp-scanner": {
+    "attr": "gcp-scanner",
+    "module": "nix_gcp_scanner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gcp_scanner"
   },
   "gcr": {
     "attr": "dependency:/nix/store/irimrhh0i45zm2lnw30kl0rjyvwpmqil-gcr-4.4.1.drv",
@@ -60238,6 +60308,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_notty_community"
   },
+  "nox": {
+    "attr": "dependency:/nix/store/vf18dlkhay7cf0rh53kgkfr3rf9ppaig-python3.14-nox-2026.10.20.drv",
+    "module": "nix_nox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nox"
+  },
   "npm-lockfile-fix": {
     "attr": "dependency:/nix/store/px9wk85vgi2a20k9lw49h6i8s0pas221-npm-lockfile-fix-0.1.1.drv",
     "module": "nix_npm_lockfile_fix",
@@ -63628,6 +63704,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pytest_benchmark"
   },
+  "pytest-check": {
+    "attr": "dependency:/nix/store/nwy83jdqkczn6k2g35m7j7w0adwc83d1-python3.14-pytest-check-3.1.0.drv",
+    "module": "nix_pytest_check",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pytest_check"
+  },
   "pytest-click": {
     "attr": "dependency:/nix/store/18n7s5n4fa9lyx4iq7ab0vqfda9hgzar-python3.14-pytest-click-1.1.0.drv",
     "module": "nix_pytest_click",
@@ -64065,6 +64147,12 @@
     "module": "nix_qm_dsp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qm_dsp"
+  },
+  "qml-box2d": {
+    "attr": "dependency:/nix/store/y5azdahpw3lnyf3489b3jr3q1z7s8j5k-qml-box2d-0-unstable-2025-09-30.drv",
+    "module": "nix_qml_box2d",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qml_box2d"
   },
   "qmltermwidget": {
     "attr": "dependency:/nix/store/nwn23slzv7zx6jvaysvqw8lpzjjsj34c-qmltermwidget-0.2.0-unstable-2022-01-09.drv",
@@ -69136,6 +69224,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uutf"
   },
+  "uv": {
+    "attr": "dependency:/nix/store/zfxxa41amcq267626wz8rlgj5nppbwgf-python3.14-uv-0.13.13.drv",
+    "module": "nix_uv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uv"
+  },
   "uv-build": {
     "attr": "dependency:/nix/store/pm2rm17ik7hk7shhy9p6ig5s56l0zarq-python3.14-uv-build-0.13.4.drv",
     "module": "nix_uv_build",
@@ -70596,6 +70690,12 @@
     "module": "nix_yasm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yasm"
+  },
+  "yaxmldiff": {
+    "attr": "dependency:/nix/store/2inicp4h98jh3jsyjc1bpcc389grv24f-python3.14-yaxmldiff-0.2.0.drv",
+    "module": "nix_yaxmldiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yaxmldiff"
   },
   "yelp-tools": {
     "attr": "dependency:/nix/store/8h9s3ch4yn1vid8f5shf5h2j2dkjl91c-yelp-tools-42.1.drv",

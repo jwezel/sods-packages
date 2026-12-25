@@ -1,0 +1,55 @@
+{
+  "attr": "gccgo",
+  "error": "gccgo-wrapper: missing source metadata",
+  "metadata": {
+    "attr": "gccgo-wrapper",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/ls907c1s2cjc8m7kgh0f6ghm43kx297f-gccgo-wrapper-16.2.0.drv": {
+        "attr": "gccgo-wrapper",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "System C compiler (wrapper script)",
+        "doCheck": false,
+        "drvPath": "/nix/store/ls907c1s2cjc8m7kgh0f6ghm43kx297f-gccgo-wrapper-16.2.0.drv",
+        "homepage": "",
+        "license": "",
+        "name": "gccgo-wrapper-16.2.0",
+        "outputs": [
+          "out",
+          "man",
+          "info"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "gccgo-wrapper",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "16.2.0"
+      }
+    },
+    "description": "System C compiler (wrapper script)",
+    "doCheck": false,
+    "drvPath": "/nix/store/ls907c1s2cjc8m7kgh0f6ghm43kx297f-gccgo-wrapper-16.2.0.drv",
+    "homepage": "",
+    "license": "",
+    "name": "gccgo-wrapper-16.2.0",
+    "outputs": [
+      "out",
+      "man",
+      "info"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "gccgo-wrapper",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "16.2.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

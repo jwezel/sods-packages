@@ -5858,6 +5858,7 @@ from sods_packages.imported.nix_dep_scan import nix_dep_scan
 from sods_packages.imported.nix_dep_tree import nix_dep_tree
 from sods_packages.imported.nix_departure_mono import nix_departure_mono
 from sods_packages.imported.nix_dependabot_cli import nix_dependabot_cli
+from sods_packages.imported.nix_dependency_groups import nix_dependency_groups
 from sods_packages.imported.nix_dependency_track import nix_dependency_track
 from sods_packages.imported.nix_dependency_track_exporter import nix_dependency_track_exporter
 from sods_packages.imported.nix_deploy_rs import nix_deploy_rs
@@ -8291,6 +8292,16 @@ from sods_packages.imported.nix_gcc import nix_gcc
 from sods_packages.imported.nix_gcc_arm_embedded import nix_gcc_arm_embedded
 from sods_packages.imported.nix_gcc_wrapper import nix_gcc_wrapper
 from sods_packages.imported.nix_gccmakedep import nix_gccmakedep
+from sods_packages.imported.nix_gcdemu import nix_gcdemu
+from sods_packages.imported.nix_gcfflasher import nix_gcfflasher
+from sods_packages.imported.nix_gci import nix_gci
+from sods_packages.imported.nix_gcl import nix_gcl
+from sods_packages.imported.nix_gcli import nix_gcli
+from sods_packages.imported.nix_gcolor3 import nix_gcolor3
+from sods_packages.imported.nix_gcompris import nix_gcompris
+from sods_packages.imported.nix_gcov2lcov import nix_gcov2lcov
+from sods_packages.imported.nix_gcovr import nix_gcovr
+from sods_packages.imported.nix_gcp_scanner import nix_gcp_scanner
 from sods_packages.imported.nix_gcr import nix_gcr
 from sods_packages.imported.nix_gd import nix_gd
 from sods_packages.imported.nix_gdal import nix_gdal
@@ -9858,6 +9869,7 @@ from sods_packages.imported.nix_noto_fonts_cjk_sans import nix_noto_fonts_cjk_sa
 from sods_packages.imported.nix_nottui import nix_nottui
 from sods_packages.imported.nix_nottui_unix import nix_nottui_unix
 from sods_packages.imported.nix_notty_community import nix_notty_community
+from sods_packages.imported.nix_nox import nix_nox
 from sods_packages.imported.nix_npm_lockfile_fix import nix_npm_lockfile_fix
 from sods_packages.imported.nix_npth import nix_npth
 from sods_packages.imported.nix_nspr import nix_nspr
@@ -10422,6 +10434,7 @@ from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_pytest_asyncio_0_26_0 import nix_pytest_asyncio_0_26_0
 from sods_packages.imported.nix_pytest_bdd import nix_pytest_bdd
 from sods_packages.imported.nix_pytest_benchmark import nix_pytest_benchmark
+from sods_packages.imported.nix_pytest_check import nix_pytest_check
 from sods_packages.imported.nix_pytest_click import nix_pytest_click
 from sods_packages.imported.nix_pytest_codspeed import nix_pytest_codspeed
 from sods_packages.imported.nix_pytest_datadir import nix_pytest_datadir
@@ -10495,6 +10508,7 @@ from sods_packages.imported.nix_qemu_for_vm_tests import nix_qemu_for_vm_tests
 from sods_packages.imported.nix_qh3 import nix_qh3
 from sods_packages.imported.nix_qhull import nix_qhull
 from sods_packages.imported.nix_qm_dsp import nix_qm_dsp
+from sods_packages.imported.nix_qml_box2d import nix_qml_box2d
 from sods_packages.imported.nix_qmltermwidget import nix_qmltermwidget
 from sods_packages.imported.nix_qpdf import nix_qpdf
 from sods_packages.imported.nix_qqc2_desktop_style import nix_qqc2_desktop_style
@@ -11339,6 +11353,7 @@ from sods_packages.imported.nix_uuid6 import nix_uuid6
 from sods_packages.imported.nix_uunf import nix_uunf
 from sods_packages.imported.nix_uuseg import nix_uuseg
 from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_uv import nix_uv
 from sods_packages.imported.nix_uv_build import nix_uv_build
 from sods_packages.imported.nix_uv_dynamic_versioning import nix_uv_dynamic_versioning
 from sods_packages.imported.nix_uvicorn import nix_uvicorn
@@ -11582,6 +11597,7 @@ from sods_packages.imported.nix_yarn import nix_yarn
 from sods_packages.imported.nix_yarn_berry import nix_yarn_berry
 from sods_packages.imported.nix_yascreen import nix_yascreen
 from sods_packages.imported.nix_yasm import nix_yasm
+from sods_packages.imported.nix_yaxmldiff import nix_yaxmldiff
 from sods_packages.imported.nix_yelp_tools import nix_yelp_tools
 from sods_packages.imported.nix_yelp_xsl import nix_yelp_xsl
 from sods_packages.imported.nix_yoda import nix_yoda
@@ -17491,6 +17507,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dep-tree', nix_dep_tree),
   ('departure-mono', nix_departure_mono),
   ('dependabot-cli', nix_dependabot_cli),
+  ('dependency-groups', nix_dependency_groups),
   ('dependency-track', nix_dependency_track),
   ('dependency-track-exporter', nix_dependency_track_exporter),
   ('deploy-rs', nix_deploy_rs),
@@ -19924,6 +19941,16 @@ PACKAGES: Map[str, Package] = Map([
   ('gcc-arm-embedded', nix_gcc_arm_embedded),
   ('gcc-wrapper', nix_gcc_wrapper),
   ('gccmakedep', nix_gccmakedep),
+  ('gcdemu', nix_gcdemu),
+  ('gcfflasher', nix_gcfflasher),
+  ('gci', nix_gci),
+  ('gcl', nix_gcl),
+  ('gcli', nix_gcli),
+  ('gcolor3', nix_gcolor3),
+  ('gcompris', nix_gcompris),
+  ('gcov2lcov', nix_gcov2lcov),
+  ('gcovr', nix_gcovr),
+  ('gcp-scanner', nix_gcp_scanner),
   ('gcr', nix_gcr),
   ('gd', nix_gd),
   ('gdal', nix_gdal),
@@ -21491,6 +21518,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nottui', nix_nottui),
   ('nottui-unix', nix_nottui_unix),
   ('notty-community', nix_notty_community),
+  ('nox', nix_nox),
   ('npm-lockfile-fix', nix_npm_lockfile_fix),
   ('npth', nix_npth),
   ('nspr', nix_nspr),
@@ -22055,6 +22083,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pytest-asyncio-0.26.0', nix_pytest_asyncio_0_26_0),
   ('pytest-bdd', nix_pytest_bdd),
   ('pytest-benchmark', nix_pytest_benchmark),
+  ('pytest-check', nix_pytest_check),
   ('pytest-click', nix_pytest_click),
   ('pytest-codspeed', nix_pytest_codspeed),
   ('pytest-datadir', nix_pytest_datadir),
@@ -22128,6 +22157,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qh3', nix_qh3),
   ('qhull', nix_qhull),
   ('qm-dsp', nix_qm_dsp),
+  ('qml-box2d', nix_qml_box2d),
   ('qmltermwidget', nix_qmltermwidget),
   ('qpdf', nix_qpdf),
   ('qqc2-desktop-style', nix_qqc2_desktop_style),
@@ -22972,6 +23002,7 @@ PACKAGES: Map[str, Package] = Map([
   ('uunf', nix_uunf),
   ('uuseg', nix_uuseg),
   ('uutf', nix_uutf),
+  ('uv', nix_uv),
   ('uv-build', nix_uv_build),
   ('uv-dynamic-versioning', nix_uv_dynamic_versioning),
   ('uvicorn', nix_uvicorn),
@@ -23215,6 +23246,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yarn-berry', nix_yarn_berry),
   ('yascreen', nix_yascreen),
   ('yasm', nix_yasm),
+  ('yaxmldiff', nix_yaxmldiff),
   ('yelp-tools', nix_yelp_tools),
   ('yelp-xsl', nix_yelp_xsl),
   ('yoda', nix_yoda),

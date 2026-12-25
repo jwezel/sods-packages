@@ -1,0 +1,8 @@
+{
+  "attr": "gccgo13",
+  "canonical": "gccgo",
+  "error": "gccgo-wrapper: already queued for triage as gccgo",
+  "metadata": null,
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "already-queued"
+}
