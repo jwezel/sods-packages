@@ -7544,6 +7544,7 @@ from sods_packages.imported.nix_fishnet import nix_fishnet
 from sods_packages.imported.nix_fission import nix_fission
 from sods_packages.imported.nix_fits_cloudctl import nix_fits_cloudctl
 from sods_packages.imported.nix_fitsverify import nix_fitsverify
+from sods_packages.imported.nix_fix import nix_fix
 from sods_packages.imported.nix_fixedsys_excelsior import nix_fixedsys_excelsior
 from sods_packages.imported.nix_fixjson import nix_fixjson
 from sods_packages.imported.nix_fixtures import nix_fixtures
@@ -7982,11 +7983,34 @@ from sods_packages.imported.nix_frozen import nix_frozen
 from sods_packages.imported.nix_frozen_containers import nix_frozen_containers
 from sods_packages.imported.nix_frozenlist import nix_frozenlist
 from sods_packages.imported.nix_frp import nix_frp
+from sods_packages.imported.nix_frr import nix_frr
+from sods_packages.imported.nix_frugally_deep import nix_frugally_deep
 from sods_packages.imported.nix_fs_io import nix_fs_io
+from sods_packages.imported.nix_fs_watcher_lsp import nix_fs_watcher_lsp
+from sods_packages.imported.nix_fsarchiver import nix_fsarchiver
+from sods_packages.imported.nix_fsatrace import nix_fsatrace
+from sods_packages.imported.nix_fscan import nix_fscan
+from sods_packages.imported.nix_fscrypt import nix_fscrypt
+from sods_packages.imported.nix_fscryptctl import nix_fscryptctl
+from sods_packages.imported.nix_fsearch import nix_fsearch
+from sods_packages.imported.nix_fsel import nix_fsel
+from sods_packages.imported.nix_fselect import nix_fselect
+from sods_packages.imported.nix_fsg import nix_fsg
+from sods_packages.imported.nix_fsharp import nix_fsharp
+from sods_packages.imported.nix_fsmark import nix_fsmark
+from sods_packages.imported.nix_fsmon import nix_fsmon
+from sods_packages.imported.nix_fsnav import nix_fsnav
+from sods_packages.imported.nix_fsnotifier import nix_fsnotifier
+from sods_packages.imported.nix_fspy import nix_fspy
+from sods_packages.imported.nix_fsql import nix_fsql
+from sods_packages.imported.nix_fsrx import nix_fsrx
 from sods_packages.imported.nix_fsspec import nix_fsspec
+from sods_packages.imported.nix_fst import nix_fst
+from sods_packages.imported.nix_fstar import nix_fstar
 from sods_packages.imported.nix_fstrm import nix_fstrm
 from sods_packages.imported.nix_fsverity_utils import nix_fsverity_utils
 from sods_packages.imported.nix_ftgl import nix_ftgl
+from sods_packages.imported.nix_functionalplus import nix_functionalplus
 from sods_packages.imported.nix_furo import nix_furo
 from sods_packages.imported.nix_fuse import nix_fuse
 from sods_packages.imported.nix_fuzzyfinder import nix_fuzzyfinder
@@ -9147,6 +9171,7 @@ from sods_packages.imported.nix_libxvmc import nix_libxvmc
 from sods_packages.imported.nix_libxxf86dga import nix_libxxf86dga
 from sods_packages.imported.nix_libxxf86vm import nix_libxxf86vm
 from sods_packages.imported.nix_libyaml import nix_libyaml
+from sods_packages.imported.nix_libyang import nix_libyang
 from sods_packages.imported.nix_libytnef import nix_libytnef
 from sods_packages.imported.nix_libyuv import nix_libyuv
 from sods_packages.imported.nix_libzdb import nix_libzdb
@@ -9303,6 +9328,7 @@ from sods_packages.imported.nix_medfile import nix_medfile
 from sods_packages.imported.nix_megaparsec import nix_megaparsec
 from sods_packages.imported.nix_memcached import nix_memcached
 from sods_packages.imported.nix_memory import nix_memory
+from sods_packages.imported.nix_memtrace import nix_memtrace
 from sods_packages.imported.nix_menhir import nix_menhir
 from sods_packages.imported.nix_menhirGLR import nix_menhirGLR
 from sods_packages.imported.nix_menhirLib import nix_menhirLib
@@ -9574,6 +9600,7 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml_4_14_5 import nix_ocaml_4_14_5
 from sods_packages.imported.nix_ocaml_5_2_1 import nix_ocaml_5_2_1
 from sods_packages.imported.nix_ocaml_5_3_0 import nix_ocaml_5_3_0
+from sods_packages.imported.nix_ocaml_5_4_1 import nix_ocaml_5_4_1
 from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
 from sods_packages.imported.nix_ocaml_react import nix_ocaml_react
 from sods_packages.imported.nix_ocaml_solo5 import nix_ocaml_solo5
@@ -9594,6 +9621,13 @@ from sods_packages.imported.nix_ocaml4_14_5_zarith import nix_ocaml4_14_5_zarith
 from sods_packages.imported.nix_ocaml5_2_1_findlib import nix_ocaml5_2_1_findlib
 from sods_packages.imported.nix_ocaml5_3_0_findlib import nix_ocaml5_3_0_findlib
 from sods_packages.imported.nix_ocaml5_3_0_ocamlbuild import nix_ocaml5_3_0_ocamlbuild
+from sods_packages.imported.nix_ocaml5_4_1_findlib import nix_ocaml5_4_1_findlib
+from sods_packages.imported.nix_ocaml5_4_1_mtime import nix_ocaml5_4_1_mtime
+from sods_packages.imported.nix_ocaml5_4_1_num import nix_ocaml5_4_1_num
+from sods_packages.imported.nix_ocaml5_4_1_ocamlbuild import nix_ocaml5_4_1_ocamlbuild
+from sods_packages.imported.nix_ocaml5_4_1_process import nix_ocaml5_4_1_process
+from sods_packages.imported.nix_ocaml5_4_1_topkg import nix_ocaml5_4_1_topkg
+from sods_packages.imported.nix_ocaml5_4_1_zarith import nix_ocaml5_4_1_zarith
 from sods_packages.imported.nix_ocaml5_5_2_apron import nix_ocaml5_5_2_apron
 from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
 from sods_packages.imported.nix_ocaml5_5_2_bos import nix_ocaml5_5_2_bos
@@ -10348,6 +10382,7 @@ from sods_packages.imported.nix_rtaudio import nix_rtaudio
 from sods_packages.imported.nix_rtl_sdr_blog import nix_rtl_sdr_blog
 from sods_packages.imported.nix_rtmidi import nix_rtmidi
 from sods_packages.imported.nix_rtmpdump import nix_rtmpdump
+from sods_packages.imported.nix_rtrlib import nix_rtrlib
 from sods_packages.imported.nix_ruamel_base import nix_ruamel_base
 from sods_packages.imported.nix_ruamel_yaml import nix_ruamel_yaml
 from sods_packages.imported.nix_ruamel_yaml_clib import nix_ruamel_yaml_clib
@@ -10652,6 +10687,7 @@ from sods_packages.imported.nix_starlette import nix_starlette
 from sods_packages.imported.nix_statistics import nix_statistics
 from sods_packages.imported.nix_stb import nix_stb
 from sods_packages.imported.nix_stdcompat import nix_stdcompat
+from sods_packages.imported.nix_stdint import nix_stdint
 from sods_packages.imported.nix_stdio import nix_stdio
 from sods_packages.imported.nix_stdlib import nix_stdlib
 from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
@@ -11046,6 +11082,7 @@ from sods_packages.imported.nix_vips import nix_vips
 from sods_packages.imported.nix_virglrenderer import nix_virglrenderer
 from sods_packages.imported.nix_virtualenv import nix_virtualenv
 from sods_packages.imported.nix_visitors import nix_visitors
+from sods_packages.imported.nix_visitors_20251010 import nix_visitors_20251010
 from sods_packages.imported.nix_viskores import nix_viskores
 from sods_packages.imported.nix_vkbasalt_cli import nix_vkbasalt_cli
 from sods_packages.imported.nix_vlc import nix_vlc
@@ -11084,6 +11121,7 @@ from sods_packages.imported.nix_wallet_engine import nix_wallet_engine
 from sods_packages.imported.nix_wand import nix_wand
 from sods_packages.imported.nix_wangle import nix_wangle
 from sods_packages.imported.nix_warp import nix_warp
+from sods_packages.imported.nix_wasm import nix_wasm
 from sods_packages.imported.nix_wassima import nix_wassima
 from sods_packages.imported.nix_watchdog import nix_watchdog
 from sods_packages.imported.nix_watcher import nix_watcher
@@ -18839,6 +18877,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fission', nix_fission),
   ('fits-cloudctl', nix_fits_cloudctl),
   ('fitsverify', nix_fitsverify),
+  ('fix', nix_fix),
   ('fixedsys-excelsior', nix_fixedsys_excelsior),
   ('fixjson', nix_fixjson),
   ('fixtures', nix_fixtures),
@@ -19277,11 +19316,34 @@ PACKAGES: Map[str, Package] = Map([
   ('frozen-containers', nix_frozen_containers),
   ('frozenlist', nix_frozenlist),
   ('frp', nix_frp),
+  ('frr', nix_frr),
+  ('frugally-deep', nix_frugally_deep),
   ('fs-io', nix_fs_io),
+  ('fs-watcher-lsp', nix_fs_watcher_lsp),
+  ('fsarchiver', nix_fsarchiver),
+  ('fsatrace', nix_fsatrace),
+  ('fscan', nix_fscan),
+  ('fscrypt', nix_fscrypt),
+  ('fscryptctl', nix_fscryptctl),
+  ('fsearch', nix_fsearch),
+  ('fsel', nix_fsel),
+  ('fselect', nix_fselect),
+  ('fsg', nix_fsg),
+  ('fsharp', nix_fsharp),
+  ('fsmark', nix_fsmark),
+  ('fsmon', nix_fsmon),
+  ('fsnav', nix_fsnav),
+  ('fsnotifier', nix_fsnotifier),
+  ('fspy', nix_fspy),
+  ('fsql', nix_fsql),
+  ('fsrx', nix_fsrx),
   ('fsspec', nix_fsspec),
+  ('fst', nix_fst),
+  ('fstar', nix_fstar),
   ('fstrm', nix_fstrm),
   ('fsverity-utils', nix_fsverity_utils),
   ('ftgl', nix_ftgl),
+  ('functionalplus', nix_functionalplus),
   ('furo', nix_furo),
   ('fuse', nix_fuse),
   ('fuzzyfinder', nix_fuzzyfinder),
@@ -20442,6 +20504,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxxf86dga', nix_libxxf86dga),
   ('libxxf86vm', nix_libxxf86vm),
   ('libyaml', nix_libyaml),
+  ('libyang', nix_libyang),
   ('libytnef', nix_libytnef),
   ('libyuv', nix_libyuv),
   ('libzdb', nix_libzdb),
@@ -20598,6 +20661,7 @@ PACKAGES: Map[str, Package] = Map([
   ('megaparsec', nix_megaparsec),
   ('memcached', nix_memcached),
   ('memory', nix_memory),
+  ('memtrace', nix_memtrace),
   ('menhir', nix_menhir),
   ('menhirGLR', nix_menhirGLR),
   ('menhirLib', nix_menhirLib),
@@ -20869,6 +20933,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml-4.14.5', nix_ocaml_4_14_5),
   ('ocaml-5.2.1', nix_ocaml_5_2_1),
   ('ocaml-5.3.0', nix_ocaml_5_3_0),
+  ('ocaml-5.4.1', nix_ocaml_5_4_1),
   ('ocaml-compiler-libs', nix_ocaml_compiler_libs),
   ('ocaml-react', nix_ocaml_react),
   ('ocaml-solo5', nix_ocaml_solo5),
@@ -20889,6 +20954,13 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml5.2.1-findlib', nix_ocaml5_2_1_findlib),
   ('ocaml5.3.0-findlib', nix_ocaml5_3_0_findlib),
   ('ocaml5.3.0-ocamlbuild', nix_ocaml5_3_0_ocamlbuild),
+  ('ocaml5.4.1-findlib', nix_ocaml5_4_1_findlib),
+  ('ocaml5.4.1-mtime', nix_ocaml5_4_1_mtime),
+  ('ocaml5.4.1-num', nix_ocaml5_4_1_num),
+  ('ocaml5.4.1-ocamlbuild', nix_ocaml5_4_1_ocamlbuild),
+  ('ocaml5.4.1-process', nix_ocaml5_4_1_process),
+  ('ocaml5.4.1-topkg', nix_ocaml5_4_1_topkg),
+  ('ocaml5.4.1-zarith', nix_ocaml5_4_1_zarith),
   ('ocaml5.5.2-apron', nix_ocaml5_5_2_apron),
   ('ocaml5.5.2-astring', nix_ocaml5_5_2_astring),
   ('ocaml5.5.2-bos', nix_ocaml5_5_2_bos),
@@ -21643,6 +21715,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rtl-sdr-blog', nix_rtl_sdr_blog),
   ('rtmidi', nix_rtmidi),
   ('rtmpdump', nix_rtmpdump),
+  ('rtrlib', nix_rtrlib),
   ('ruamel-base', nix_ruamel_base),
   ('ruamel-yaml', nix_ruamel_yaml),
   ('ruamel-yaml-clib', nix_ruamel_yaml_clib),
@@ -21947,6 +22020,7 @@ PACKAGES: Map[str, Package] = Map([
   ('statistics', nix_statistics),
   ('stb', nix_stb),
   ('stdcompat', nix_stdcompat),
+  ('stdint', nix_stdint),
   ('stdio', nix_stdio),
   ('stdlib', nix_stdlib),
   ('stdlib-shims', nix_stdlib_shims),
@@ -22341,6 +22415,7 @@ PACKAGES: Map[str, Package] = Map([
   ('virglrenderer', nix_virglrenderer),
   ('virtualenv', nix_virtualenv),
   ('visitors', nix_visitors),
+  ('visitors-20251010', nix_visitors_20251010),
   ('viskores', nix_viskores),
   ('vkbasalt-cli', nix_vkbasalt_cli),
   ('vlc', nix_vlc),
@@ -22379,6 +22454,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wand', nix_wand),
   ('wangle', nix_wangle),
   ('warp', nix_warp),
+  ('wasm', nix_wasm),
   ('wassima', nix_wassima),
   ('watchdog', nix_watchdog),
   ('watcher', nix_watcher),
