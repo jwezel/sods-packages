@@ -5435,6 +5435,7 @@ from sods_packages.imported.nix_csvtool import nix_csvtool
 from sods_packages.imported.nix_csxcad import nix_csxcad
 from sods_packages.imported.nix_ctagdrc import nix_ctagdrc
 from sods_packages.imported.nix_ctags import nix_ctags
+from sods_packages.imported.nix_ctags_816 import nix_ctags_816
 from sods_packages.imported.nix_ctags_lsp import nix_ctags_lsp
 from sods_packages.imported.nix_ctags_wrapped import nix_ctags_wrapped
 from sods_packages.imported.nix_ctemplate import nix_ctemplate
@@ -5900,6 +5901,7 @@ from sods_packages.imported.nix_design import nix_design
 from sods_packages.imported.nix_deskew import nix_deskew
 from sods_packages.imported.nix_deskflow import nix_deskflow
 from sods_packages.imported.nix_deskreen import nix_deskreen
+from sods_packages.imported.nix_desktop_entry_lib import nix_desktop_entry_lib
 from sods_packages.imported.nix_desktop_file_utils import nix_desktop_file_utils
 from sods_packages.imported.nix_desmume import nix_desmume
 from sods_packages.imported.nix_desync import nix_desync
@@ -8114,6 +8116,7 @@ from sods_packages.imported.nix_fte import nix_fte
 from sods_packages.imported.nix_fteqw import nix_fteqw
 from sods_packages.imported.nix_ftgl import nix_ftgl
 from sods_packages.imported.nix_ftop import nix_ftop
+from sods_packages.imported.nix_ftputil import nix_ftputil
 from sods_packages.imported.nix_ftx_prog import nix_ftx_prog
 from sods_packages.imported.nix_ftxui import nix_ftxui
 from sods_packages.imported.nix_fuc import nix_fuc
@@ -8322,6 +8325,7 @@ from sods_packages.imported.nix_gcov2lcov import nix_gcov2lcov
 from sods_packages.imported.nix_gcovr import nix_gcovr
 from sods_packages.imported.nix_gcp_scanner import nix_gcp_scanner
 from sods_packages.imported.nix_gcr import nix_gcr
+from sods_packages.imported.nix_gcr_3_41_2 import nix_gcr_3_41_2
 from sods_packages.imported.nix_gcs import nix_gcs
 from sods_packages.imported.nix_gcsfuse import nix_gcsfuse
 from sods_packages.imported.nix_gcstar import nix_gcstar
@@ -8344,6 +8348,26 @@ from sods_packages.imported.nix_gdl import nix_gdl
 from sods_packages.imported.nix_gdlauncher_carbon import nix_gdlauncher_carbon
 from sods_packages.imported.nix_gdlv import nix_gdlv
 from sods_packages.imported.nix_gdm import nix_gdm
+from sods_packages.imported.nix_gdm_settings import nix_gdm_settings
+from sods_packages.imported.nix_gdmap import nix_gdmap
+from sods_packages.imported.nix_gdown import nix_gdown
+from sods_packages.imported.nix_gdrive import nix_gdrive
+from sods_packages.imported.nix_gdscript_formatter import nix_gdscript_formatter
+from sods_packages.imported.nix_gdtoolkit import nix_gdtoolkit
+from sods_packages.imported.nix_gdtoolkit3 import nix_gdtoolkit3
+from sods_packages.imported.nix_gdu import nix_gdu
+from sods_packages.imported.nix_geant4 import nix_geant4
+from sods_packages.imported.nix_geany import nix_geany
+from sods_packages.imported.nix_gearboy import nix_gearboy
+from sods_packages.imported.nix_gearlever import nix_gearlever
+from sods_packages.imported.nix_geary import nix_geary
+from sods_packages.imported.nix_gebaar_libinput import nix_gebaar_libinput
+from sods_packages.imported.nix_geckodriver import nix_geckodriver
+from sods_packages.imported.nix_gecode import nix_gecode
+from sods_packages.imported.nix_gede import nix_gede
+from sods_packages.imported.nix_gedit import nix_gedit
+from sods_packages.imported.nix_geek_life import nix_geek_life
+from sods_packages.imported.nix_geekbench import nix_geekbench
 from sods_packages.imported.nix_gel import nix_gel
 from sods_packages.imported.nix_gen import nix_gen
 from sods_packages.imported.nix_generic_arbitrary import nix_generic_arbitrary
@@ -10585,6 +10609,7 @@ from sods_packages.imported.nix_qtscxml import nix_qtscxml
 from sods_packages.imported.nix_qtsensors import nix_qtsensors
 from sods_packages.imported.nix_qtserialbus import nix_qtserialbus
 from sods_packages.imported.nix_qtserialport import nix_qtserialport
+from sods_packages.imported.nix_qtserialport_5_15_19 import nix_qtserialport_5_15_19
 from sods_packages.imported.nix_qtshadertools import nix_qtshadertools
 from sods_packages.imported.nix_qtspeech import nix_qtspeech
 from sods_packages.imported.nix_qtsvg import nix_qtsvg
@@ -17119,6 +17144,7 @@ PACKAGES: Map[str, Package] = Map([
   ('csxcad', nix_csxcad),
   ('ctagdrc', nix_ctagdrc),
   ('ctags', nix_ctags),
+  ('ctags-816', nix_ctags_816),
   ('ctags-lsp', nix_ctags_lsp),
   ('ctags-wrapped', nix_ctags_wrapped),
   ('ctemplate', nix_ctemplate),
@@ -17584,6 +17610,7 @@ PACKAGES: Map[str, Package] = Map([
   ('deskew', nix_deskew),
   ('deskflow', nix_deskflow),
   ('deskreen', nix_deskreen),
+  ('desktop-entry-lib', nix_desktop_entry_lib),
   ('desktop-file-utils', nix_desktop_file_utils),
   ('desmume', nix_desmume),
   ('desync', nix_desync),
@@ -19798,6 +19825,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fteqw', nix_fteqw),
   ('ftgl', nix_ftgl),
   ('ftop', nix_ftop),
+  ('ftputil', nix_ftputil),
   ('ftx-prog', nix_ftx_prog),
   ('ftxui', nix_ftxui),
   ('fuc', nix_fuc),
@@ -20006,6 +20034,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gcovr', nix_gcovr),
   ('gcp-scanner', nix_gcp_scanner),
   ('gcr', nix_gcr),
+  ('gcr-3.41.2', nix_gcr_3_41_2),
   ('gcs', nix_gcs),
   ('gcsfuse', nix_gcsfuse),
   ('gcstar', nix_gcstar),
@@ -20028,6 +20057,26 @@ PACKAGES: Map[str, Package] = Map([
   ('gdlauncher-carbon', nix_gdlauncher_carbon),
   ('gdlv', nix_gdlv),
   ('gdm', nix_gdm),
+  ('gdm-settings', nix_gdm_settings),
+  ('gdmap', nix_gdmap),
+  ('gdown', nix_gdown),
+  ('gdrive', nix_gdrive),
+  ('gdscript-formatter', nix_gdscript_formatter),
+  ('gdtoolkit', nix_gdtoolkit),
+  ('gdtoolkit3', nix_gdtoolkit3),
+  ('gdu', nix_gdu),
+  ('geant4', nix_geant4),
+  ('geany', nix_geany),
+  ('gearboy', nix_gearboy),
+  ('gearlever', nix_gearlever),
+  ('geary', nix_geary),
+  ('gebaar-libinput', nix_gebaar_libinput),
+  ('geckodriver', nix_geckodriver),
+  ('gecode', nix_gecode),
+  ('gede', nix_gede),
+  ('gedit', nix_gedit),
+  ('geek-life', nix_geek_life),
+  ('geekbench', nix_geekbench),
   ('gel', nix_gel),
   ('gen', nix_gen),
   ('generic-arbitrary', nix_generic_arbitrary),
@@ -22269,6 +22318,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtsensors', nix_qtsensors),
   ('qtserialbus', nix_qtserialbus),
   ('qtserialport', nix_qtserialport),
+  ('qtserialport-5.15.19', nix_qtserialport_5_15_19),
   ('qtshadertools', nix_qtshadertools),
   ('qtspeech', nix_qtspeech),
   ('qtsvg', nix_qtsvg),
