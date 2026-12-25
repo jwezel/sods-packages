@@ -40220,6 +40220,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dotnet_aspnetcore_runtime_wrapped"
   },
+  "dotnet-runtime": {
+    "attr": "dependency:local/dotnet-runtime-10.0.15",
+    "module": "nix_dotnet_runtime_fsautocomplete",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotnet_runtime_fsautocomplete"
+  },
   "dotnet-runtime-wrapped": {
     "aliases": [
       "dotnet-runtime_10",
@@ -51304,6 +51310,12 @@
     "module": "nix_fsatrace",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fsatrace"
+  },
+  "fsautocomplete": {
+    "attr": "fsautocomplete",
+    "module": "nix_fsautocomplete",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fsautocomplete"
   },
   "fscan": {
     "attr": "fscan",

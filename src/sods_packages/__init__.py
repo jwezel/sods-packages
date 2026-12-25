@@ -6606,6 +6606,7 @@ from sods_packages.imported.nix_dotgen import nix_dotgen
 from sods_packages.imported.nix_dotherside import nix_dotherside
 from sods_packages.imported.nix_dotmatch import nix_dotmatch
 from sods_packages.imported.nix_dotnet_aspnetcore_runtime_wrapped import nix_dotnet_aspnetcore_runtime_wrapped
+from sods_packages.imported.nix_dotnet_runtime_fsautocomplete import nix_dotnet_runtime_fsautocomplete
 from sods_packages.imported.nix_dotnet_runtime_wrapped import nix_dotnet_runtime_wrapped
 from sods_packages.imported.nix_dotnet_sdk import nix_dotnet_sdk
 from sods_packages.imported.nix_dotnet_sdk_wrapped import nix_dotnet_sdk_wrapped
@@ -8375,6 +8376,7 @@ from sods_packages.imported.nix_fs_uae_launcher import nix_fs_uae_launcher
 from sods_packages.imported.nix_fs_watcher_lsp import nix_fs_watcher_lsp
 from sods_packages.imported.nix_fsarchiver import nix_fsarchiver
 from sods_packages.imported.nix_fsatrace import nix_fsatrace
+from sods_packages.imported.nix_fsautocomplete import nix_fsautocomplete
 from sods_packages.imported.nix_fscan import nix_fscan
 from sods_packages.imported.nix_fscrypt import nix_fscrypt
 from sods_packages.imported.nix_fscryptctl import nix_fscryptctl
@@ -19660,6 +19662,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dotherside', nix_dotherside),
   ('dotmatch', nix_dotmatch),
   ('dotnet-aspnetcore-runtime-wrapped', nix_dotnet_aspnetcore_runtime_wrapped),
+  ('dotnet-runtime', nix_dotnet_runtime_fsautocomplete),
   ('dotnet-runtime-wrapped', nix_dotnet_runtime_wrapped),
   ('dotnet-sdk', nix_dotnet_sdk),
   ('dotnet-sdk-wrapped', nix_dotnet_sdk_wrapped),
@@ -21429,6 +21432,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fs-watcher-lsp', nix_fs_watcher_lsp),
   ('fsarchiver', nix_fsarchiver),
   ('fsatrace', nix_fsatrace),
+  ('fsautocomplete', nix_fsautocomplete),
   ('fscan', nix_fscan),
   ('fscrypt', nix_fscrypt),
   ('fscryptctl', nix_fscryptctl),
