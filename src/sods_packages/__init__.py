@@ -5328,6 +5328,7 @@ from sods_packages.imported.nix_cpuid import nix_cpuid
 from sods_packages.imported.nix_cpuinfo import nix_cpuinfo
 from sods_packages.imported.nix_cpulimit import nix_cpulimit
 from sods_packages.imported.nix_cpuminer import nix_cpuminer
+from sods_packages.imported.nix_cpupower import nix_cpupower
 from sods_packages.imported.nix_cpupower_gui import nix_cpupower_gui
 from sods_packages.imported.nix_cpuset import nix_cpuset
 from sods_packages.imported.nix_cpustat import nix_cpustat
@@ -9112,14 +9113,31 @@ from sods_packages.imported.nix_gmqcc import nix_gmqcc
 from sods_packages.imported.nix_gmrender_resurrect import nix_gmrender_resurrect
 from sods_packages.imported.nix_gmrun import nix_gmrun
 from sods_packages.imported.nix_gmsh import nix_gmsh
+from sods_packages.imported.nix_gmt import nix_gmt
 from sods_packages.imported.nix_gn import nix_gn
+from sods_packages.imported.nix_gnet import nix_gnet
+from sods_packages.imported.nix_gnfc import nix_gnfc
+from sods_packages.imported.nix_gnirehtet import nix_gnirehtet
+from sods_packages.imported.nix_gnmic import nix_gnmic
+from sods_packages.imported.nix_gnome_2048 import nix_gnome_2048
+from sods_packages.imported.nix_gnome_applets import nix_gnome_applets
 from sods_packages.imported.nix_gnome_autoar import nix_gnome_autoar
+from sods_packages.imported.nix_gnome_backgrounds import nix_gnome_backgrounds
+from sods_packages.imported.nix_gnome_bluetooth import nix_gnome_bluetooth
+from sods_packages.imported.nix_gnome_boxes import nix_gnome_boxes
+from sods_packages.imported.nix_gnome_browser_connector import nix_gnome_browser_connector
+from sods_packages.imported.nix_gnome_builder import nix_gnome_builder
+from sods_packages.imported.nix_gnome_calculator import nix_gnome_calculator
+from sods_packages.imported.nix_gnome_clocks import nix_gnome_clocks
 from sods_packages.imported.nix_gnome_common import nix_gnome_common
 from sods_packages.imported.nix_gnome_desktop import nix_gnome_desktop
 from sods_packages.imported.nix_gnome_doc_utils import nix_gnome_doc_utils
 from sods_packages.imported.nix_gnome_keyring import nix_gnome_keyring
+from sods_packages.imported.nix_gnome_menus import nix_gnome_menus
 from sods_packages.imported.nix_gnome_online_accounts import nix_gnome_online_accounts
+from sods_packages.imported.nix_gnome_panel import nix_gnome_panel
 from sods_packages.imported.nix_gnome_settings_daemon import nix_gnome_settings_daemon
+from sods_packages.imported.nix_gnome_shell import nix_gnome_shell
 from sods_packages.imported.nix_gnome_user_share import nix_gnome_user_share
 from sods_packages.imported.nix_gnome_video_effects import nix_gnome_video_effects
 from sods_packages.imported.nix_gnu_efi import nix_gnu_efi
@@ -9185,6 +9203,7 @@ from sods_packages.imported.nix_grpcio import nix_grpcio
 from sods_packages.imported.nix_grpcio_tools import nix_grpcio_tools
 from sods_packages.imported.nix_gsasl import nix_gsasl
 from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_gshhg_gmt import nix_gshhg_gmt
 from sods_packages.imported.nix_gsl import nix_gsl
 from sods_packages.imported.nix_gsm import nix_gsm
 from sods_packages.imported.nix_gsmlib import nix_gsmlib
@@ -9536,6 +9555,7 @@ from sods_packages.imported.nix_jsonl import nix_jsonl
 from sods_packages.imported.nix_jsonpatch import nix_jsonpatch
 from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
 from sods_packages.imported.nix_jsonpointer import nix_jsonpointer
+from sods_packages.imported.nix_jsonrpc_glib import nix_jsonrpc_glib
 from sods_packages.imported.nix_jsonrpclib_pelix import nix_jsonrpclib_pelix
 from sods_packages.imported.nix_jsons import nix_jsons
 from sods_packages.imported.nix_jsonschema import nix_jsonschema
@@ -10125,6 +10145,7 @@ from sods_packages.imported.nix_libvdwxc import nix_libvdwxc
 from sods_packages.imported.nix_libverto import nix_libverto
 from sods_packages.imported.nix_libvgm import nix_libvgm
 from sods_packages.imported.nix_libvirt import nix_libvirt
+from sods_packages.imported.nix_libvirt_glib import nix_libvirt_glib
 from sods_packages.imported.nix_libvisio import nix_libvisio
 from sods_packages.imported.nix_libvlc import nix_libvlc
 from sods_packages.imported.nix_libvmaf import nix_libvmaf
@@ -10928,6 +10949,7 @@ from sods_packages.imported.nix_persistent_test import nix_persistent_test
 from sods_packages.imported.nix_petsc import nix_petsc
 from sods_packages.imported.nix_pexpect import nix_pexpect
 from sods_packages.imported.nix_pgpy import nix_pgpy
+from sods_packages.imported.nix_phodav import nix_phodav
 from sods_packages.imported.nix_phonenumbers import nix_phonenumbers
 from sods_packages.imported.nix_php import nix_php
 from sods_packages.imported.nix_physfs import nix_physfs
@@ -11756,6 +11778,7 @@ from sods_packages.imported.nix_sphinxcontrib_serializinghtml import nix_sphinxc
 from sods_packages.imported.nix_sphinxcontrib_websupport import nix_sphinxcontrib_websupport
 from sods_packages.imported.nix_sphinxygen import nix_sphinxygen
 from sods_packages.imported.nix_spice import nix_spice
+from sods_packages.imported.nix_spice_gtk import nix_spice_gtk
 from sods_packages.imported.nix_spice_protocol import nix_spice_protocol
 from sods_packages.imported.nix_spidermonkey import nix_spidermonkey
 from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
@@ -17809,6 +17832,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cpuinfo', nix_cpuinfo),
   ('cpulimit', nix_cpulimit),
   ('cpuminer', nix_cpuminer),
+  ('cpupower', nix_cpupower),
   ('cpupower-gui', nix_cpupower_gui),
   ('cpuset', nix_cpuset),
   ('cpustat', nix_cpustat),
@@ -21593,14 +21617,31 @@ PACKAGES: Map[str, Package] = Map([
   ('gmrender-resurrect', nix_gmrender_resurrect),
   ('gmrun', nix_gmrun),
   ('gmsh', nix_gmsh),
+  ('gmt', nix_gmt),
   ('gn', nix_gn),
+  ('gnet', nix_gnet),
+  ('gnfc', nix_gnfc),
+  ('gnirehtet', nix_gnirehtet),
+  ('gnmic', nix_gnmic),
+  ('gnome-2048', nix_gnome_2048),
+  ('gnome-applets', nix_gnome_applets),
   ('gnome-autoar', nix_gnome_autoar),
+  ('gnome-backgrounds', nix_gnome_backgrounds),
+  ('gnome-bluetooth', nix_gnome_bluetooth),
+  ('gnome-boxes', nix_gnome_boxes),
+  ('gnome-browser-connector', nix_gnome_browser_connector),
+  ('gnome-builder', nix_gnome_builder),
+  ('gnome-calculator', nix_gnome_calculator),
+  ('gnome-clocks', nix_gnome_clocks),
   ('gnome-common', nix_gnome_common),
   ('gnome-desktop', nix_gnome_desktop),
   ('gnome-doc-utils', nix_gnome_doc_utils),
   ('gnome-keyring', nix_gnome_keyring),
+  ('gnome-menus', nix_gnome_menus),
   ('gnome-online-accounts', nix_gnome_online_accounts),
+  ('gnome-panel', nix_gnome_panel),
   ('gnome-settings-daemon', nix_gnome_settings_daemon),
+  ('gnome-shell', nix_gnome_shell),
   ('gnome-user-share', nix_gnome_user_share),
   ('gnome-video-effects', nix_gnome_video_effects),
   ('gnu-efi', nix_gnu_efi),
@@ -21666,6 +21707,7 @@ PACKAGES: Map[str, Package] = Map([
   ('grpcio-tools', nix_grpcio_tools),
   ('gsasl', nix_gsasl),
   ('gsettings-desktop-schemas', nix_gsettings_desktop_schemas),
+  ('gshhg-gmt', nix_gshhg_gmt),
   ('gsl', nix_gsl),
   ('gsm', nix_gsm),
   ('gsmlib', nix_gsmlib),
@@ -22017,6 +22059,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jsonpatch', nix_jsonpatch),
   ('jsonpath-ng', nix_jsonpath_ng),
   ('jsonpointer', nix_jsonpointer),
+  ('jsonrpc-glib', nix_jsonrpc_glib),
   ('jsonrpclib-pelix', nix_jsonrpclib_pelix),
   ('jsons', nix_jsons),
   ('jsonschema', nix_jsonschema),
@@ -22606,6 +22649,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libverto', nix_libverto),
   ('libvgm', nix_libvgm),
   ('libvirt', nix_libvirt),
+  ('libvirt-glib', nix_libvirt_glib),
   ('libvisio', nix_libvisio),
   ('libvlc', nix_libvlc),
   ('libvmaf', nix_libvmaf),
@@ -23409,6 +23453,7 @@ PACKAGES: Map[str, Package] = Map([
   ('petsc', nix_petsc),
   ('pexpect', nix_pexpect),
   ('pgpy', nix_pgpy),
+  ('phodav', nix_phodav),
   ('phonenumbers', nix_phonenumbers),
   ('php', nix_php),
   ('physfs', nix_physfs),
@@ -24237,6 +24282,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sphinxcontrib-websupport', nix_sphinxcontrib_websupport),
   ('sphinxygen', nix_sphinxygen),
   ('spice', nix_spice),
+  ('spice-gtk', nix_spice_gtk),
   ('spice-protocol', nix_spice_protocol),
   ('spidermonkey', nix_spidermonkey),
   ('spirv-headers', nix_spirv_headers),

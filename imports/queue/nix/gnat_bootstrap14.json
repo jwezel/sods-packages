@@ -1,0 +1,8 @@
+{
+  "attr": "gnat-bootstrap14",
+  "canonical": "gnat-bootstrap",
+  "error": "gnat-bootstrap-wrapper: already queued for triage as gnat-bootstrap",
+  "metadata": null,
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "already-queued"
+}
