@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "davinci-resolve-studio",
   "error": "davinci-resolve-studio: missing source metadata",
+  "last_triage_error": "davinci-resolve-studio has no fetchable upstream URL: Nixpkgs builds its source with runCommandLocal that POSTs a registration form to blackmagicdesign.com to obtain a dynamic download link (fixed-output hash only), and the package is a buildFHSEnv wrapper around the proprietary binary installer. Importer retry still reports missing source metadata.",
   "metadata": {
     "attr": "davinci-resolve-studio",
     "availableOnHost": true,
@@ -49,5 +51,5 @@
     "version": "21.2.1"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
