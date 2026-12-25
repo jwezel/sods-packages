@@ -16,6 +16,7 @@ nix_gtmathematics = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  source_root='GTE/Mathematics',
   impure_host_toolchain=True,
   synopsis='A collection of source code for computing in the fields of mathematics, geometry, graphics, image analysis and physics.',
   home_page='https://www.geometrictools.com',

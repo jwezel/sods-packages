@@ -10195,16 +10195,30 @@ from sods_packages.imported.nix_gtklock_userinfo_module import nix_gtklock_useri
 from sods_packages.imported.nix_gtklock_virtkb_module import nix_gtklock_virtkb_module
 from sods_packages.imported.nix_gtkmm import nix_gtkmm
 from sods_packages.imported.nix_gtkmm_4_24_0 import nix_gtkmm_4_24_0
+from sods_packages.imported.nix_gtksheet import nix_gtksheet
 from sods_packages.imported.nix_gtksourceview import nix_gtksourceview
 from sods_packages.imported.nix_gtksourceview_4_8_4 import nix_gtksourceview_4_8_4
 from sods_packages.imported.nix_gtksourceview_5_22_0 import nix_gtksourceview_5_22_0
 from sods_packages.imported.nix_gtksourceviewmm import nix_gtksourceviewmm
 from sods_packages.imported.nix_gtkspell import nix_gtkspell
 from sods_packages.imported.nix_gtkspellmm import nix_gtkspellmm
+from sods_packages.imported.nix_gtkterm import nix_gtkterm
+from sods_packages.imported.nix_gtkwave import nix_gtkwave
 from sods_packages.imported.nix_gtmathematics import nix_gtmathematics
+from sods_packages.imported.nix_gtop import nix_gtop
+from sods_packages.imported.nix_gtranslator import nix_gtranslator
+from sods_packages.imported.nix_gtrash import nix_gtrash
+from sods_packages.imported.nix_gtree import nix_gtree
 from sods_packages.imported.nix_gts import nix_gts
+from sods_packages.imported.nix_gtt import nix_gtt
 from sods_packages.imported.nix_gtts import nix_gtts
 from sods_packages.imported.nix_gtts_token import nix_gtts_token
+from sods_packages.imported.nix_gtypist import nix_gtypist
+from sods_packages.imported.nix_guacamole_client import nix_guacamole_client
+from sods_packages.imported.nix_guacamole_server import nix_guacamole_server
+from sods_packages.imported.nix_guake import nix_guake
+from sods_packages.imported.nix_gubbi_font import nix_gubbi_font
+from sods_packages.imported.nix_gucci import nix_gucci
 from sods_packages.imported.nix_gucharmap import nix_gucharmap
 from sods_packages.imported.nix_guest_agent import nix_guest_agent
 from sods_packages.imported.nix_guile import nix_guile
@@ -11120,6 +11134,7 @@ from sods_packages.imported.nix_libsystemtap import nix_libsystemtap
 from sods_packages.imported.nix_libtar import nix_libtar
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
 from sods_packages.imported.nix_libtatsu import nix_libtatsu
+from sods_packages.imported.nix_libtelnet import nix_libtelnet
 from sods_packages.imported.nix_libthai import nix_libthai
 from sods_packages.imported.nix_libtheora import nix_libtheora
 from sods_packages.imported.nix_libthreadar import nix_libthreadar
@@ -13441,6 +13456,7 @@ from sods_packages.imported.nix_wireshark_cli import nix_wireshark_cli
 from sods_packages.imported.nix_witch import nix_witch
 from sods_packages.imported.nix_with_utf8 import nix_with_utf8
 from sods_packages.imported.nix_witherable import nix_witherable
+from sods_packages.imported.nix_wl_clipboard import nix_wl_clipboard
 from sods_packages.imported.nix_wl_pprint import nix_wl_pprint
 from sods_packages.imported.nix_wl_pprint_annotated import nix_wl_pprint_annotated
 from sods_packages.imported.nix_wlr_protocols import nix_wlr_protocols
@@ -23837,16 +23853,30 @@ PACKAGES: Map[str, Package] = Map([
   ('gtklock-virtkb-module', nix_gtklock_virtkb_module),
   ('gtkmm', nix_gtkmm),
   ('gtkmm-4.24.0', nix_gtkmm_4_24_0),
+  ('gtksheet', nix_gtksheet),
   ('gtksourceview', nix_gtksourceview),
   ('gtksourceview-4.8.4', nix_gtksourceview_4_8_4),
   ('gtksourceview-5.22.0', nix_gtksourceview_5_22_0),
   ('gtksourceviewmm', nix_gtksourceviewmm),
   ('gtkspell', nix_gtkspell),
   ('gtkspellmm', nix_gtkspellmm),
+  ('gtkterm', nix_gtkterm),
+  ('gtkwave', nix_gtkwave),
   ('gtmathematics', nix_gtmathematics),
+  ('gtop', nix_gtop),
+  ('gtranslator', nix_gtranslator),
+  ('gtrash', nix_gtrash),
+  ('gtree', nix_gtree),
   ('gts', nix_gts),
+  ('gtt', nix_gtt),
   ('gtts', nix_gtts),
   ('gtts-token', nix_gtts_token),
+  ('gtypist', nix_gtypist),
+  ('guacamole-client', nix_guacamole_client),
+  ('guacamole-server', nix_guacamole_server),
+  ('guake', nix_guake),
+  ('gubbi-font', nix_gubbi_font),
+  ('gucci', nix_gucci),
   ('gucharmap', nix_gucharmap),
   ('guest-agent', nix_guest_agent),
   ('guile', nix_guile),
@@ -24762,6 +24792,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libtar', nix_libtar),
   ('libtasn1', nix_libtasn1),
   ('libtatsu', nix_libtatsu),
+  ('libtelnet', nix_libtelnet),
   ('libthai', nix_libthai),
   ('libtheora', nix_libtheora),
   ('libthreadar', nix_libthreadar),
@@ -27083,6 +27114,7 @@ PACKAGES: Map[str, Package] = Map([
   ('witch', nix_witch),
   ('with-utf8', nix_with_utf8),
   ('witherable', nix_witherable),
+  ('wl-clipboard', nix_wl_clipboard),
   ('wl-pprint', nix_wl_pprint),
   ('wl-pprint-annotated', nix_wl_pprint_annotated),
   ('wlr-protocols', nix_wlr_protocols),

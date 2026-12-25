@@ -8,7 +8,7 @@ from sods_packages.imported.nix_gtkmm import nix_gtkmm
 from sods_packages.imported.nix_gtkspell import nix_gtkspell
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_glibmm import nix_glibmm
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 
 nix_gtkspellmm = package(
   name='gtkspellmm',
@@ -26,7 +26,7 @@ nix_gtkspellmm = package(
     nix_gtkspell,
     nix_gtk_3,
     nix_glibmm,
-    nix_glib_2_90_1,
+    nix_glib,
   ),
   impure_host_toolchain=True,
   synopsis='C++ binding for the gtkspell library',
