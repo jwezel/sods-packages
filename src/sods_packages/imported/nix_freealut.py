@@ -15,6 +15,7 @@ nix_freealut = package(
     url='http://www.openal.org/openal_webstf/downloads/freealut-1.1.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_openal_soft,
   ),
