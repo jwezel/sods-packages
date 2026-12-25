@@ -533,6 +533,8 @@ from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_macOS import nix_Harf
 from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_3 import nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_3
 from sods_packages.imported.nix_Hazzik_Qif import nix_Hazzik_Qif
 from sods_packages.imported.nix_Hook_LexWrap import nix_Hook_LexWrap
+from sods_packages.imported.nix_HsOpenSSL import nix_HsOpenSSL
+from sods_packages.imported.nix_HsOpenSSL_x509_system import nix_HsOpenSSL_x509_system
 from sods_packages.imported.nix_HsYAML import nix_HsYAML
 from sods_packages.imported.nix_HsYAML_aeson import nix_HsYAML_aeson
 from sods_packages.imported.nix_HtmlSanitizer import nix_HtmlSanitizer
@@ -5048,7 +5050,9 @@ from sods_packages.imported.nix_confd import nix_confd
 from sods_packages.imported.nix_confd_calico import nix_confd_calico
 from sods_packages.imported.nix_confetty import nix_confetty
 from sods_packages.imported.nix_config_ini import nix_config_ini
+from sods_packages.imported.nix_config_schema import nix_config_schema
 from sods_packages.imported.nix_config_store import nix_config_store
+from sods_packages.imported.nix_config_value import nix_config_value
 from sods_packages.imported.nix_configobj import nix_configobj
 from sods_packages.imported.nix_configurable_http_proxy import nix_configurable_http_proxy
 from sods_packages.imported.nix_confluencepot import nix_confluencepot
@@ -5597,6 +5601,7 @@ from sods_packages.imported.nix_cursor_cli import nix_cursor_cli
 from sods_packages.imported.nix_cursor_clip import nix_cursor_clip
 from sods_packages.imported.nix_curtail import nix_curtail
 from sods_packages.imported.nix_curv import nix_curv
+from sods_packages.imported.nix_curve25519 import nix_curve25519
 from sods_packages.imported.nix_cutecapture import nix_cutecapture
 from sods_packages.imported.nix_cutechess import nix_cutechess
 from sods_packages.imported.nix_cutecom import nix_cutecom
@@ -9014,12 +9019,29 @@ from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_glib_networking import nix_glib_networking
 from sods_packages.imported.nix_glib_testing import nix_glib_testing
 from sods_packages.imported.nix_glibc import nix_glibc
+from sods_packages.imported.nix_glibc_gd import nix_glibc_gd
 from sods_packages.imported.nix_glibc_info import nix_glibc_info
 from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_glibmm import nix_glibmm
 from sods_packages.imported.nix_glibmm_2_90_0 import nix_glibmm_2_90_0
+from sods_packages.imported.nix_glibtool import nix_glibtool
+from sods_packages.imported.nix_glicol_cli import nix_glicol_cli
+from sods_packages.imported.nix_glide_media_player import nix_glide_media_player
+from sods_packages.imported.nix_glider import nix_glider
+from sods_packages.imported.nix_glirc import nix_glirc
+from sods_packages.imported.nix_glitchtip import nix_glitchtip
+from sods_packages.imported.nix_glitter import nix_glitter
+from sods_packages.imported.nix_gllvm import nix_gllvm
 from sods_packages.imported.nix_glm import nix_glm
 from sods_packages.imported.nix_glm_1_0_1 import nix_glm_1_0_1
+from sods_packages.imported.nix_glmark2 import nix_glmark2
+from sods_packages.imported.nix_glob2 import nix_glob2
+from sods_packages.imported.nix_global import nix_global
+from sods_packages.imported.nix_global_platform_pro import nix_global_platform_pro
+from sods_packages.imported.nix_globalarrays import nix_globalarrays
+from sods_packages.imported.nix_globalping_cli import nix_globalping_cli
+from sods_packages.imported.nix_globalplatform import nix_globalplatform
+from sods_packages.imported.nix_globe_cli import nix_globe_cli
 from sods_packages.imported.nix_glog import nix_glog
 from sods_packages.imported.nix_glpk import nix_glpk
 from sods_packages.imported.nix_glpng import nix_glpng
@@ -9229,6 +9251,7 @@ from sods_packages.imported.nix_hnix_store_core import nix_hnix_store_core
 from sods_packages.imported.nix_hnix_store_remote import nix_hnix_store_remote
 from sods_packages.imported.nix_hoauth2 import nix_hoauth2
 from sods_packages.imported.nix_hooks_exe import nix_hooks_exe
+from sods_packages.imported.nix_hookup import nix_hookup
 from sods_packages.imported.nix_hopenssl import nix_hopenssl
 from sods_packages.imported.nix_hostname import nix_hostname
 from sods_packages.imported.nix_hotdoc import nix_hotdoc
@@ -9391,6 +9414,7 @@ from sods_packages.imported.nix_ipykernel import nix_ipykernel
 from sods_packages.imported.nix_ipynb import nix_ipynb
 from sods_packages.imported.nix_ipython import nix_ipython
 from sods_packages.imported.nix_ipython_pygments_lexers import nix_ipython_pygments_lexers
+from sods_packages.imported.nix_irc_core import nix_irc_core
 from sods_packages.imported.nix_isa_l import nix_isa_l
 from sods_packages.imported.nix_isal import nix_isal
 from sods_packages.imported.nix_iscan import nix_iscan
@@ -12932,6 +12956,8 @@ PACKAGES: Map[str, Package] = Map([
   ('HarfBuzzSharp.NativeAssets.macOS-8.3.1.3', nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_3),
   ('Hazzik.Qif', nix_Hazzik_Qif),
   ('Hook-LexWrap', nix_Hook_LexWrap),
+  ('HsOpenSSL', nix_HsOpenSSL),
+  ('HsOpenSSL-x509-system', nix_HsOpenSSL_x509_system),
   ('HsYAML', nix_HsYAML),
   ('HsYAML-aeson', nix_HsYAML_aeson),
   ('HtmlSanitizer', nix_HtmlSanitizer),
@@ -17447,7 +17473,9 @@ PACKAGES: Map[str, Package] = Map([
   ('confd-calico', nix_confd_calico),
   ('confetty', nix_confetty),
   ('config-ini', nix_config_ini),
+  ('config-schema', nix_config_schema),
   ('config-store', nix_config_store),
+  ('config-value', nix_config_value),
   ('configobj', nix_configobj),
   ('configurable-http-proxy', nix_configurable_http_proxy),
   ('confluencepot', nix_confluencepot),
@@ -17996,6 +18024,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cursor-clip', nix_cursor_clip),
   ('curtail', nix_curtail),
   ('curv', nix_curv),
+  ('curve25519', nix_curve25519),
   ('cutecapture', nix_cutecapture),
   ('cutechess', nix_cutechess),
   ('cutecom', nix_cutecom),
@@ -21413,12 +21442,29 @@ PACKAGES: Map[str, Package] = Map([
   ('glib-networking', nix_glib_networking),
   ('glib-testing', nix_glib_testing),
   ('glibc', nix_glibc),
+  ('glibc-gd', nix_glibc_gd),
   ('glibc-info', nix_glibc_info),
   ('glibc-locales', nix_glibc_locales),
   ('glibmm', nix_glibmm),
   ('glibmm-2.90.0', nix_glibmm_2_90_0),
+  ('glibtool', nix_glibtool),
+  ('glicol-cli', nix_glicol_cli),
+  ('glide-media-player', nix_glide_media_player),
+  ('glider', nix_glider),
+  ('glirc', nix_glirc),
+  ('glitchtip', nix_glitchtip),
+  ('glitter', nix_glitter),
+  ('gllvm', nix_gllvm),
   ('glm', nix_glm),
   ('glm-1.0.1', nix_glm_1_0_1),
+  ('glmark2', nix_glmark2),
+  ('glob2', nix_glob2),
+  ('global', nix_global),
+  ('global-platform-pro', nix_global_platform_pro),
+  ('globalarrays', nix_globalarrays),
+  ('globalping-cli', nix_globalping_cli),
+  ('globalplatform', nix_globalplatform),
+  ('globe-cli', nix_globe_cli),
   ('glog', nix_glog),
   ('glpk', nix_glpk),
   ('glpng', nix_glpng),
@@ -21628,6 +21674,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hnix-store-remote', nix_hnix_store_remote),
   ('hoauth2', nix_hoauth2),
   ('hooks-exe', nix_hooks_exe),
+  ('hookup', nix_hookup),
   ('hopenssl', nix_hopenssl),
   ('hostname', nix_hostname),
   ('hotdoc', nix_hotdoc),
@@ -21790,6 +21837,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ipynb', nix_ipynb),
   ('ipython', nix_ipython),
   ('ipython-pygments-lexers', nix_ipython_pygments_lexers),
+  ('irc-core', nix_irc_core),
   ('isa-l', nix_isa_l),
   ('isal', nix_isal),
   ('iscan', nix_iscan),

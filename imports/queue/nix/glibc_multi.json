@@ -1,0 +1,57 @@
+{
+  "attr": "glibc_multi",
+  "error": "glibc-multi-2.44-79: missing source metadata",
+  "metadata": {
+    "attr": "glibc-multi-2.44-79",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/08p0w6w0dqd46xiwdy6ccfibhzxc59hl-glibc-multi-2.44-79.drv": {
+        "attr": "glibc-multi-2.44-79",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/08p0w6w0dqd46xiwdy6ccfibhzxc59hl-glibc-multi-2.44-79.drv",
+        "homepage": "",
+        "license": "",
+        "name": "glibc-multi-2.44-79",
+        "outputs": [
+          "out",
+          "bin",
+          "dev",
+          "static"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/08p0w6w0dqd46xiwdy6ccfibhzxc59hl-glibc-multi-2.44-79.drv",
+    "homepage": "",
+    "license": "",
+    "name": "glibc-multi-2.44-79",
+    "outputs": [
+      "out",
+      "bin",
+      "dev",
+      "static"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
