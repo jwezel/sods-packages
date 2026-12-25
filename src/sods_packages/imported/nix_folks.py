@@ -6,13 +6,13 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods.pkgs import readline
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_libgee import nix_libgee
 from sods.pkgs import sqlite
 from sods_packages.imported.nix_dbus_glib import nix_dbus_glib
 from sods_packages.imported.nix_evolution_data_server import nix_evolution_data_server
-from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
@@ -30,13 +30,13 @@ nix_folks = package(
   inputs=(
     nix_gobject_introspection_wrapped,
     readline,
-    nix_docbook_xml,
+    nix_docbook_xml_4_3,
     nix_gettext,
     nix_libgee,
     sqlite,
     nix_dbus_glib,
     nix_evolution_data_server,
-    nix_glib,
+    nix_glib_2_90_1,
     nix_vala,
     nix_gtk_doc,
     nix_docbook_xsl_nons,

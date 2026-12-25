@@ -7576,9 +7576,31 @@ from sods_packages.imported.nix_fn import nix_fn
 from sods_packages.imported.nix_fna3d import nix_fna3d
 from sods_packages.imported.nix_fnc import nix_fnc
 from sods_packages.imported.nix_fnlfmt import nix_fnlfmt
+from sods_packages.imported.nix_fnm import nix_fnm
+from sods_packages.imported.nix_fnotifystat import nix_fnotifystat
+from sods_packages.imported.nix_fnott import nix_fnott
+from sods_packages.imported.nix_fnox import nix_fnox
+from sods_packages.imported.nix_focus import nix_focus
+from sods_packages.imported.nix_focus_stack import nix_focus_stack
+from sods_packages.imported.nix_focustimer import nix_focustimer
+from sods_packages.imported.nix_focuswriter import nix_focuswriter
+from sods_packages.imported.nix_foks import nix_foks
+from sods_packages.imported.nix_foks_server import nix_foks_server
+from sods_packages.imported.nix_fokus import nix_fokus
+from sods_packages.imported.nix_folder_color_switcher import nix_folder_color_switcher
 from sods_packages.imported.nix_foldl import nix_foldl
+from sods_packages.imported.nix_folia_major import nix_folia_major
+from sods_packages.imported.nix_foliate import nix_foliate
+from sods_packages.imported.nix_folio import nix_folio
 from sods_packages.imported.nix_folks import nix_folks
 from sods_packages.imported.nix_folly import nix_folly
+from sods_packages.imported.nix_folo import nix_folo
+from sods_packages.imported.nix_foma import nix_foma
+from sods_packages.imported.nix_fomp import nix_fomp
+from sods_packages.imported.nix_fondu import nix_fondu
+from sods_packages.imported.nix_font_adobe_100dpi import nix_font_adobe_100dpi
+from sods_packages.imported.nix_font_adobe_75dpi import nix_font_adobe_75dpi
+from sods_packages.imported.nix_font_adobe_utopia_100dpi import nix_font_adobe_utopia_100dpi
 from sods_packages.imported.nix_font_encodings import nix_font_encodings
 from sods_packages.imported.nix_font_util import nix_font_util
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
@@ -8830,6 +8852,7 @@ from sods_packages.imported.nix_luksmeta import nix_luksmeta
 from sods_packages.imported.nix_lunasvg import nix_lunasvg
 from sods_packages.imported.nix_lutok import nix_lutok
 from sods_packages.imported.nix_lv2 import nix_lv2
+from sods_packages.imported.nix_lv2lint import nix_lv2lint
 from sods_packages.imported.nix_lvm2 import nix_lvm2
 from sods_packages.imported.nix_lvm2_with_dmeventd import nix_lvm2_with_dmeventd
 from sods_packages.imported.nix_lwd import nix_lwd
@@ -10336,6 +10359,7 @@ from sods_packages.imported.nix_tdb import nix_tdb
 from sods_packages.imported.nix_tde2e import nix_tde2e
 from sods_packages.imported.nix_teamtype import nix_teamtype
 from sods_packages.imported.nix_tecla import nix_tecla
+from sods_packages.imported.nix_templ_foks import nix_templ_foks
 from sods_packages.imported.nix_template_glib import nix_template_glib
 from sods_packages.imported.nix_template_haskell_compat_v0208 import nix_template_haskell_compat_v0208
 from sods_packages.imported.nix_tempora import nix_tempora
@@ -18438,9 +18462,31 @@ PACKAGES: Map[str, Package] = Map([
   ('fna3d', nix_fna3d),
   ('fnc', nix_fnc),
   ('fnlfmt', nix_fnlfmt),
+  ('fnm', nix_fnm),
+  ('fnotifystat', nix_fnotifystat),
+  ('fnott', nix_fnott),
+  ('fnox', nix_fnox),
+  ('focus', nix_focus),
+  ('focus-stack', nix_focus_stack),
+  ('focustimer', nix_focustimer),
+  ('focuswriter', nix_focuswriter),
+  ('foks', nix_foks),
+  ('foks-server', nix_foks_server),
+  ('fokus', nix_fokus),
+  ('folder-color-switcher', nix_folder_color_switcher),
   ('foldl', nix_foldl),
+  ('folia-major', nix_folia_major),
+  ('foliate', nix_foliate),
+  ('folio', nix_folio),
   ('folks', nix_folks),
   ('folly', nix_folly),
+  ('folo', nix_folo),
+  ('foma', nix_foma),
+  ('fomp', nix_fomp),
+  ('fondu', nix_fondu),
+  ('font-adobe-100dpi', nix_font_adobe_100dpi),
+  ('font-adobe-75dpi', nix_font_adobe_75dpi),
+  ('font-adobe-utopia-100dpi', nix_font_adobe_utopia_100dpi),
   ('font-encodings', nix_font_encodings),
   ('font-util', nix_font_util),
   ('fontconfig', nix_fontconfig),
@@ -19692,6 +19738,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lunasvg', nix_lunasvg),
   ('lutok', nix_lutok),
   ('lv2', nix_lv2),
+  ('lv2lint', nix_lv2lint),
   ('lvm2', nix_lvm2),
   ('lvm2-with-dmeventd', nix_lvm2_with_dmeventd),
   ('lwd', nix_lwd),
@@ -21198,6 +21245,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tde2e', nix_tde2e),
   ('teamtype', nix_teamtype),
   ('tecla', nix_tecla),
+  ('templ-foks', nix_templ_foks),
   ('template-glib', nix_template_glib),
   ('template-haskell-compat-v0208', nix_template_haskell_compat_v0208),
   ('tempora', nix_tempora),
