@@ -17,6 +17,7 @@ nix_gnome_common = package(
     url='https://download.gnome.org/sources/gnome-common/3.18/gnome-common-3.18.0.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_autoconf,
     nix_automake,

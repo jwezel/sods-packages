@@ -4,7 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libxslt import nix_libxslt
 from sods_packages.imported.nix_intltool import nix_intltool
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
@@ -21,7 +21,7 @@ nix_gnome_doc_utils = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_libxslt,
     nix_intltool,
     nix_bash_interactive,

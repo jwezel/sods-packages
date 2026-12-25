@@ -19,7 +19,7 @@ from sods_packages.imported.nix_bubblewrap import nix_bubblewrap
 from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
 nix_gnome_desktop = package(
@@ -48,7 +48,7 @@ nix_gnome_desktop = package(
     nix_gsettings_desktop_schemas,
     nix_glib,
     nix_gtk_doc,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_docbook_xsl_nons,
   ),
   impure_host_toolchain=True,
