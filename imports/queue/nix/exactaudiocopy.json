@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "exactaudiocopy",
   "error": "exact-audio-copy: missing source metadata",
+  "last_triage_error": "exact-audio-copy is a source-less Wine wrapper: the Nixpkgs derivation is a symlinkJoin of writeShellScriptBin and makeDesktopItem around a patched Windows EAC.exe (fetched from exactaudiocopy.de) run by Wine, so the importer reports 'missing source metadata'. The required wine runtime dependency cannot be provided as a SODS package: Nixpkgs wine 11.0 has a 730-node dependency graph (importer limit 128), requires local patches, and needs an i686-w64-mingw32 cross toolchain.",
   "metadata": {
     "attr": "exact-audio-copy",
     "availableOnHost": true,
@@ -51,5 +53,5 @@
     "version": "1.8.0"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
