@@ -3135,6 +3135,8 @@ from sods_packages.imported.nix_besu import nix_besu
 from sods_packages.imported.nix_beszel import nix_beszel
 from sods_packages.imported.nix_betaflight_configurator import nix_betaflight_configurator
 from sods_packages.imported.nix_betamax import nix_betamax
+from sods_packages.imported.nix_betamax_matchers import nix_betamax_matchers
+from sods_packages.imported.nix_betamax_serializers import nix_betamax_serializers
 from sods_packages.imported.nix_better_adb_sync import nix_better_adb_sync
 from sods_packages.imported.nix_better_commits import nix_better_commits
 from sods_packages.imported.nix_better_control import nix_better_control
@@ -8595,8 +8597,21 @@ from sods_packages.imported.nix_ghostscript import nix_ghostscript
 from sods_packages.imported.nix_ghostscript_with_X import nix_ghostscript_with_X
 from sods_packages.imported.nix_ghosttohugo import nix_ghosttohugo
 from sods_packages.imported.nix_ghostty import nix_ghostty
+from sods_packages.imported.nix_ghostunnel import nix_ghostunnel
 from sods_packages.imported.nix_ghp_import import nix_ghp_import
+from sods_packages.imported.nix_ghq import nix_ghq
+from sods_packages.imported.nix_ghqr import nix_ghqr
+from sods_packages.imported.nix_ghr import nix_ghr
+from sods_packages.imported.nix_ghr_cli import nix_ghr_cli
+from sods_packages.imported.nix_ghrepo_stats import nix_ghrepo_stats
+from sods_packages.imported.nix_ghstack import nix_ghstack
+from sods_packages.imported.nix_ghtkn import nix_ghtkn
+from sods_packages.imported.nix_ghui import nix_ghui
+from sods_packages.imported.nix_ghunt import nix_ghunt
+from sods_packages.imported.nix_ghw import nix_ghw
+from sods_packages.imported.nix_ghz import nix_ghz
 from sods_packages.imported.nix_gi_cairo import nix_gi_cairo
+from sods_packages.imported.nix_gi_crystal import nix_gi_crystal
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_gi_freetype2 import nix_gi_freetype2
 from sods_packages.imported.nix_gi_gdk import nix_gi_gdk
@@ -8612,6 +8627,15 @@ from sods_packages.imported.nix_gi_gtk import nix_gi_gtk
 from sods_packages.imported.nix_gi_gtk4 import nix_gi_gtk4
 from sods_packages.imported.nix_gi_harfbuzz import nix_gi_harfbuzz
 from sods_packages.imported.nix_gi_pango import nix_gi_pango
+from sods_packages.imported.nix_giac import nix_giac
+from sods_packages.imported.nix_giac_with_xcas import nix_giac_with_xcas
+from sods_packages.imported.nix_giada import nix_giada
+from sods_packages.imported.nix_giara import nix_giara
+from sods_packages.imported.nix_gibberish_detector import nix_gibberish_detector
+from sods_packages.imported.nix_gibo import nix_gibo
+from sods_packages.imported.nix_gickup import nix_gickup
+from sods_packages.imported.nix_gif_for_cli import nix_gif_for_cli
+from sods_packages.imported.nix_gif2apng import nix_gif2apng
 from sods_packages.imported.nix_giflib import nix_giflib
 from sods_packages.imported.nix_gimagereader import nix_gimagereader
 from sods_packages.imported.nix_git import nix_git
@@ -10056,6 +10080,7 @@ from sods_packages.imported.nix_nativefiledialog_extended import nix_nativefiled
 from sods_packages.imported.nix_natsort import nix_natsort
 from sods_packages.imported.nix_nautilus import nix_nautilus
 from sods_packages.imported.nix_nautilus_python import nix_nautilus_python
+from sods_packages.imported.nix_nauty import nix_nauty
 from sods_packages.imported.nix_nbclient import nix_nbclient
 from sods_packages.imported.nix_nbformat import nix_nbformat
 from sods_packages.imported.nix_nbmake import nix_nbmake
@@ -10553,6 +10578,8 @@ from sods_packages.imported.nix_ppx_variants_conv import nix_ppx_variants_conv
 from sods_packages.imported.nix_ppxlib import nix_ppxlib
 from sods_packages.imported.nix_ppxlib_0_34_0 import nix_ppxlib_0_34_0
 from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_praw import nix_praw
+from sods_packages.imported.nix_prawcore import nix_prawcore
 from sods_packages.imported.nix_premake import nix_premake
 from sods_packages.imported.nix_pretend import nix_pretend
 from sods_packages.imported.nix_pretty_hex import nix_pretty_hex
@@ -11596,6 +11623,7 @@ from sods_packages.imported.nix_unordered_dense import nix_unordered_dense
 from sods_packages.imported.nix_unstrctrd import nix_unstrctrd
 from sods_packages.imported.nix_unzip import nix_unzip
 from sods_packages.imported.nix_uopt import nix_uopt
+from sods_packages.imported.nix_update_checker import nix_update_checker
 from sods_packages.imported.nix_uplink_NET import nix_uplink_NET
 from sods_packages.imported.nix_uplink_NET_Linux import nix_uplink_NET_Linux
 from sods_packages.imported.nix_uplink_NET_Mac import nix_uplink_NET_Mac
@@ -15064,6 +15092,8 @@ PACKAGES: Map[str, Package] = Map([
   ('beszel', nix_beszel),
   ('betaflight-configurator', nix_betaflight_configurator),
   ('betamax', nix_betamax),
+  ('betamax-matchers', nix_betamax_matchers),
+  ('betamax-serializers', nix_betamax_serializers),
   ('better-adb-sync', nix_better_adb_sync),
   ('better-commits', nix_better_commits),
   ('better-control', nix_better_control),
@@ -20524,8 +20554,21 @@ PACKAGES: Map[str, Package] = Map([
   ('ghostscript-with-X', nix_ghostscript_with_X),
   ('ghosttohugo', nix_ghosttohugo),
   ('ghostty', nix_ghostty),
+  ('ghostunnel', nix_ghostunnel),
   ('ghp-import', nix_ghp_import),
+  ('ghq', nix_ghq),
+  ('ghqr', nix_ghqr),
+  ('ghr', nix_ghr),
+  ('ghr-cli', nix_ghr_cli),
+  ('ghrepo-stats', nix_ghrepo_stats),
+  ('ghstack', nix_ghstack),
+  ('ghtkn', nix_ghtkn),
+  ('ghui', nix_ghui),
+  ('ghunt', nix_ghunt),
+  ('ghw', nix_ghw),
+  ('ghz', nix_ghz),
   ('gi-cairo', nix_gi_cairo),
+  ('gi-crystal', nix_gi_crystal),
   ('gi-docgen', nix_gi_docgen),
   ('gi-freetype2', nix_gi_freetype2),
   ('gi-gdk', nix_gi_gdk),
@@ -20541,6 +20584,15 @@ PACKAGES: Map[str, Package] = Map([
   ('gi-gtk4', nix_gi_gtk4),
   ('gi-harfbuzz', nix_gi_harfbuzz),
   ('gi-pango', nix_gi_pango),
+  ('giac', nix_giac),
+  ('giac-with-xcas', nix_giac_with_xcas),
+  ('giada', nix_giada),
+  ('giara', nix_giara),
+  ('gibberish-detector', nix_gibberish_detector),
+  ('gibo', nix_gibo),
+  ('gickup', nix_gickup),
+  ('gif-for-cli', nix_gif_for_cli),
+  ('gif2apng', nix_gif2apng),
   ('giflib', nix_giflib),
   ('gimagereader', nix_gimagereader),
   ('git', nix_git),
@@ -21985,6 +22037,7 @@ PACKAGES: Map[str, Package] = Map([
   ('natsort', nix_natsort),
   ('nautilus', nix_nautilus),
   ('nautilus-python', nix_nautilus_python),
+  ('nauty', nix_nauty),
   ('nbclient', nix_nbclient),
   ('nbformat', nix_nbformat),
   ('nbmake', nix_nbmake),
@@ -22482,6 +22535,8 @@ PACKAGES: Map[str, Package] = Map([
   ('ppxlib', nix_ppxlib),
   ('ppxlib-0.34.0', nix_ppxlib_0_34_0),
   ('ppxlib_jane', nix_ppxlib_jane),
+  ('praw', nix_praw),
+  ('prawcore', nix_prawcore),
   ('premake', nix_premake),
   ('pretend', nix_pretend),
   ('pretty-hex', nix_pretty_hex),
@@ -23525,6 +23580,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unstrctrd', nix_unstrctrd),
   ('unzip', nix_unzip),
   ('uopt', nix_uopt),
+  ('update-checker', nix_update_checker),
   ('uplink.NET', nix_uplink_NET),
   ('uplink.NET.Linux', nix_uplink_NET_Linux),
   ('uplink.NET.Mac', nix_uplink_NET_Mac),

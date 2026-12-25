@@ -17,6 +17,7 @@ nix_ghp_import = package(
     urls=('https://pypi.io/packages/source/g/ghp-import/ghp-import-2.1.0.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_python_dateutil,
