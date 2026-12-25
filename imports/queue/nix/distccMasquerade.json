@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "distccMasquerade",
   "error": "distcc-masq-gcc-16.2.0: missing source metadata",
+  "last_triage_error": "distccMasquerade (distcc-masq-gcc-16.2.0) is a genuinely source-less Nixpkgs recipe: pkgs/development/tools/misc/distcc/masq.nix uses stdenv.mkDerivation with dontUnpack = true and an installPhase that only symlinks gccRaw (gcc.cc) and binutils binaries; it has no src, no upstream URL and no hash. There is no source to fetch and no wrapper sibling to inherit. A manual SODS package would also require building gcc-16.2.0 and binutils as inputs, which are not built here; leaving for manual packaging.",
   "metadata": {
     "attr": "distcc-masq-gcc-16.2.0",
     "availableOnHost": true,
@@ -95,5 +97,5 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
