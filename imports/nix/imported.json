@@ -77,6 +77,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_2bwm"
   },
+  "2fa": {
+    "attr": "go-2fa",
+    "module": "nix_pkg_2fa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_2fa"
+  },
   "2ship2harkinian": {
     "attr": "_2ship2harkinian",
     "module": "nix_pkg_2ship2harkinian",
@@ -57183,6 +57189,10 @@
     "variable": "nix_gnunet_messenger_cli"
   },
   "gnupg": {
+    "aliases": [
+      "gnupgMinimal",
+      "gnupg_25_experimental"
+    ],
     "attr": "gnupg",
     "module": "nix_gnupg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -57195,37 +57205,98 @@
     "variable": "nix_gnupg_pkcs11_scd"
   },
   "gnuplot": {
-    "attr": "dependency:/nix/store/58fjj6diz2ysagqmxbhqf8qmn81v5hw6-gnuplot-6.0.6.drv",
+    "aliases": [
+      "gnuplot_aquaterm",
+      "gnuplot_qt"
+    ],
+    "attr": "gnuplot",
     "module": "nix_gnuplot",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnuplot"
   },
   "gnuradio": {
+    "aliases": [
+      "gnuradioMinimal"
+    ],
     "attr": "dependency:/nix/store/0hsv8f7f6ymfmwxbl4q1zrjr7yg3z5yp-gnuradio-3.10.12.0.drv",
     "module": "nix_gnuradio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnuradio"
   },
+  "gnuradio-wrapped": {
+    "attr": "gnuradio",
+    "module": "nix_gnuradio_wrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnuradio_wrapped"
+  },
   "gnused": {
-    "attr": "dependency:/nix/store/kl3k6kkjdwmv20s74a9w7qsg3y5w9acy-gnused-4.10.drv",
+    "attr": "gnused",
     "module": "nix_gnused",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnused"
   },
+  "gnushogi": {
+    "attr": "gnushogi",
+    "module": "nix_gnushogi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnushogi"
+  },
+  "gnustep-back": {
+    "attr": "gnustep-back",
+    "module": "nix_gnustep_back",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnustep_back"
+  },
+  "gnustep-base": {
+    "attr": "gnustep-base",
+    "module": "nix_gnustep_base",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnustep_base"
+  },
+  "gnustep-gui": {
+    "attr": "gnustep-gui",
+    "module": "nix_gnustep_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnustep_gui"
+  },
+  "gnustep-libobjc": {
+    "attr": "gnustep-libobjc",
+    "module": "nix_gnustep_libobjc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnustep_libobjc"
+  },
+  "gnustep-make": {
+    "attr": "gnustep-make",
+    "module": "nix_gnustep_make",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnustep_make"
+  },
   "gnutar": {
-    "attr": "dependency:/nix/store/mmn11j2acfiqxkn50widnbr4wdvzagzf-gnutar-1.35.drv",
+    "attr": "gnutar",
     "module": "nix_gnutar",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnutar"
   },
   "gnutls": {
-    "attr": "dependency:/nix/store/m9n05yhb0ix8b1s57a16bzc692hi6f7k-gnutls-3.8.14.drv",
+    "attr": "gnutls",
     "module": "nix_gnutls",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnutls"
   },
+  "gnvim": {
+    "attr": "gnvim",
+    "module": "nix_gnvim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnvim"
+  },
+  "gnvim-unwrapped": {
+    "attr": "gnvim-unwrapped",
+    "module": "nix_gnvim_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnvim_unwrapped"
+  },
   "go": {
-    "attr": "dependency:/nix/store/6cnv784mpl2d32bmyddw9x115hnbbxsd-go-1.27.4.drv",
+    "attr": "go",
     "module": "nix_go",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go"
@@ -57235,6 +57306,24 @@
     "module": "nix_go_1_26_12",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_1_26_12"
+  },
+  "go-arch-lint": {
+    "attr": "go-arch-lint",
+    "module": "nix_go_arch_lint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_arch_lint"
+  },
+  "go-audit": {
+    "attr": "go-audit",
+    "module": "nix_go_audit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_audit"
+  },
+  "go-autoconfig": {
+    "attr": "go-autoconfig",
+    "module": "nix_go_autoconfig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_autoconfig"
   },
   "go-bindata": {
     "attr": "dependency:/nix/store/jgfyqfx2k23bd1r1zk45q89vjnvcv06v-go-bindata-4.0.2.drv",
@@ -69618,6 +69707,9 @@
     "variable": "nix_ptex"
   },
   "pth": {
+    "aliases": [
+      "gnupth"
+    ],
     "attr": "dependency:/nix/store/ax4b1915drpsr0s86w18dibq3acadnir-pth-2.0.7.drv",
     "module": "nix_pth",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -74323,6 +74415,12 @@
     "module": "nix_system_filepath",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_system_filepath"
+  },
+  "system-preferences": {
+    "attr": "gnustep-systempreferences",
+    "module": "nix_system_preferences",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_system_preferences"
   },
   "systemd": {
     "attr": "dependency:/nix/store/1l2r6mk6qzvsixq4iybydby86dhxlfrd-systemd-262.2.drv",

@@ -15,6 +15,7 @@ nix_gnused = package(
     url='https://ftpmirror.gnu.org/sed/sed-4.10.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'info'),
   inputs=(
     nix_perl,

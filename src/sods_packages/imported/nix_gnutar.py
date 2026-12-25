@@ -13,7 +13,7 @@ nix_gnutar = package(
     name='tar-1.35.tar.xz',
     sha256='05nw7q7sazkana11hnf3f77lmybw1j9j6lsk93bsxirf6hvzyqjd',
     url='https://ftpmirror.gnu.org/tar/tar-1.35.tar.xz',
-    urls=('https://ftp.nluug.nl/pub/gnu/tar/tar-1.35.tar.xz', 'https://mirrors.kernel.org/gnu/tar/tar-1.35.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/tar/tar-1.35.tar.xz', 'https://mirror.dogado.de/gnu/tar/tar-1.35.tar.xz', 'https://mirror.tochlab.net/pub/gnu/tar/tar-1.35.tar.xz', 'https://ftp.gnu.org/pub/gnu/tar/tar-1.35.tar.xz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/tar/tar-1.35.tar.xz', 'https://mirrors.kernel.org/gnu/tar/tar-1.35.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/tar/tar-1.35.tar.xz', 'https://mirror.dogado.de/gnu/tar/tar-1.35.tar.xz', 'https://mirror.tochlab.net/pub/gnu/tar/tar-1.35.tar.xz', 'https://ftp.gnu.org/pub/gnu/tar/tar-1.35.tar.xz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/tar/tar-1.35.tar.xz'),
   ),
   build_system=gnu_build_system,
   outputs=('out', 'info'),

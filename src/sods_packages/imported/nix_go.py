@@ -15,6 +15,7 @@ nix_go = package(
     url='https://go.dev/dl/go1.27.4.src.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_glibc,
   ),

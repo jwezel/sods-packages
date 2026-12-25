@@ -18,6 +18,7 @@ from sods_packages.imported.nix_pkg_1password_gui_beta import nix_pkg_1password_
 from sods_packages.imported.nix_pkg_2048_in_terminal import nix_pkg_2048_in_terminal
 from sods_packages.imported.nix_pkg_20kly import nix_pkg_20kly
 from sods_packages.imported.nix_pkg_2bwm import nix_pkg_2bwm
+from sods_packages.imported.nix_pkg_2fa import nix_pkg_2fa
 from sods_packages.imported.nix_pkg_2ship2harkinian import nix_pkg_2ship2harkinian
 from sods_packages.imported.nix_pkg_3270font import nix_pkg_3270font
 from sods_packages.imported.nix_pkg_389_ds_base import nix_pkg_389_ds_base
@@ -9330,11 +9331,23 @@ from sods_packages.imported.nix_gnupg import nix_gnupg
 from sods_packages.imported.nix_gnupg_pkcs11_scd import nix_gnupg_pkcs11_scd
 from sods_packages.imported.nix_gnuplot import nix_gnuplot
 from sods_packages.imported.nix_gnuradio import nix_gnuradio
+from sods_packages.imported.nix_gnuradio_wrapped import nix_gnuradio_wrapped
 from sods_packages.imported.nix_gnused import nix_gnused
+from sods_packages.imported.nix_gnushogi import nix_gnushogi
+from sods_packages.imported.nix_gnustep_back import nix_gnustep_back
+from sods_packages.imported.nix_gnustep_base import nix_gnustep_base
+from sods_packages.imported.nix_gnustep_gui import nix_gnustep_gui
+from sods_packages.imported.nix_gnustep_libobjc import nix_gnustep_libobjc
+from sods_packages.imported.nix_gnustep_make import nix_gnustep_make
 from sods_packages.imported.nix_gnutar import nix_gnutar
 from sods_packages.imported.nix_gnutls import nix_gnutls
+from sods_packages.imported.nix_gnvim import nix_gnvim
+from sods_packages.imported.nix_gnvim_unwrapped import nix_gnvim_unwrapped
 from sods_packages.imported.nix_go import nix_go
 from sods_packages.imported.nix_go_1_26_12 import nix_go_1_26_12
+from sods_packages.imported.nix_go_arch_lint import nix_go_arch_lint
+from sods_packages.imported.nix_go_audit import nix_go_audit
+from sods_packages.imported.nix_go_autoconfig import nix_go_autoconfig
 from sods_packages.imported.nix_go_bindata import nix_go_bindata
 from sods_packages.imported.nix_go_bindata_assetfs import nix_go_bindata_assetfs
 from sods_packages.imported.nix_go_containerregistry import nix_go_containerregistry
@@ -12180,6 +12193,7 @@ from sods_packages.imported.nix_sysfsutils import nix_sysfsutils
 from sods_packages.imported.nix_sysprof import nix_sysprof
 from sods_packages.imported.nix_system_fileio import nix_system_fileio
 from sods_packages.imported.nix_system_filepath import nix_system_filepath
+from sods_packages.imported.nix_system_preferences import nix_system_preferences
 from sods_packages.imported.nix_systemd import nix_systemd
 from sods_packages.imported.nix_systemd_minimal import nix_systemd_minimal
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
@@ -12835,6 +12849,7 @@ PACKAGES: Map[str, Package] = Map([
   ('2048-in-terminal', nix_pkg_2048_in_terminal),
   ('20kly', nix_pkg_20kly),
   ('2bwm', nix_pkg_2bwm),
+  ('2fa', nix_pkg_2fa),
   ('2ship2harkinian', nix_pkg_2ship2harkinian),
   ('3270font', nix_pkg_3270font),
   ('389-ds-base', nix_pkg_389_ds_base),
@@ -22147,11 +22162,23 @@ PACKAGES: Map[str, Package] = Map([
   ('gnupg-pkcs11-scd', nix_gnupg_pkcs11_scd),
   ('gnuplot', nix_gnuplot),
   ('gnuradio', nix_gnuradio),
+  ('gnuradio-wrapped', nix_gnuradio_wrapped),
   ('gnused', nix_gnused),
+  ('gnushogi', nix_gnushogi),
+  ('gnustep-back', nix_gnustep_back),
+  ('gnustep-base', nix_gnustep_base),
+  ('gnustep-gui', nix_gnustep_gui),
+  ('gnustep-libobjc', nix_gnustep_libobjc),
+  ('gnustep-make', nix_gnustep_make),
   ('gnutar', nix_gnutar),
   ('gnutls', nix_gnutls),
+  ('gnvim', nix_gnvim),
+  ('gnvim-unwrapped', nix_gnvim_unwrapped),
   ('go', nix_go),
   ('go-1.26.12', nix_go_1_26_12),
+  ('go-arch-lint', nix_go_arch_lint),
+  ('go-audit', nix_go_audit),
+  ('go-autoconfig', nix_go_autoconfig),
   ('go-bindata', nix_go_bindata),
   ('go-bindata-assetfs', nix_go_bindata_assetfs),
   ('go-containerregistry', nix_go_containerregistry),
@@ -24997,6 +25024,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sysprof', nix_sysprof),
   ('system-fileio', nix_system_fileio),
   ('system-filepath', nix_system_filepath),
+  ('system-preferences', nix_system_preferences),
   ('systemd', nix_systemd),
   ('systemd-minimal', nix_systemd_minimal),
   ('systemd-minimal-libs', nix_systemd_minimal_libs),
