@@ -45099,6 +45099,106 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_firectl"
   },
+  "firefly": {
+    "attr": "firefly",
+    "module": "nix_firefly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefly"
+  },
+  "firefly-desktop": {
+    "attr": "firefly-desktop",
+    "module": "nix_firefly_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefly_desktop"
+  },
+  "firefly-iii": {
+    "attr": "firefly-iii",
+    "module": "nix_firefly_iii",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefly_iii"
+  },
+  "firefox": {
+    "aliases": [
+      "firefox-beta",
+      "firefox-beta-bin",
+      "firefox-esr",
+      "firefox-esr-153",
+      "firefox-mobile"
+    ],
+    "attr": "firefox",
+    "module": "nix_firefox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefox"
+  },
+  "firefox-bin": {
+    "attr": "firefox-bin",
+    "module": "nix_firefox_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefox_bin"
+  },
+  "firefox-bin-unwrapped": {
+    "attr": "firefox-bin-unwrapped",
+    "module": "nix_firefox_bin_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefox_bin_unwrapped"
+  },
+  "firefox-devedition": {
+    "aliases": [
+      "firefox-devedition-bin"
+    ],
+    "attr": "firefox-devedition",
+    "module": "nix_firefox_devedition",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefox_devedition"
+  },
+  "firefox-devedition-unwrapped": {
+    "attr": "firefox-devedition-unwrapped",
+    "module": "nix_firefox_devedition_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefox_devedition_unwrapped"
+  },
+  "firefox-devtools-mcp": {
+    "attr": "firefox-devtools-mcp",
+    "module": "nix_firefox_devtools_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefox_devtools_mcp"
+  },
+  "firefox-gnome-theme": {
+    "attr": "firefox-gnome-theme",
+    "module": "nix_firefox_gnome_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefox_gnome_theme"
+  },
+  "firefox-sync-client": {
+    "attr": "firefox-sync-client",
+    "module": "nix_firefox_sync_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefox_sync_client"
+  },
+  "firefox-unwrapped": {
+    "attr": "firefox-unwrapped",
+    "module": "nix_firefox_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefox_unwrapped"
+  },
+  "firefox_decrypt": {
+    "attr": "firefox_decrypt",
+    "module": "nix_firefox_decrypt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefox_decrypt"
+  },
+  "firefoxpwa": {
+    "attr": "firefoxpwa",
+    "module": "nix_firefoxpwa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefoxpwa"
+  },
+  "firefoxpwa-unwrapped": {
+    "attr": "firefoxpwa-unwrapped",
+    "module": "nix_firefoxpwa_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firefoxpwa_unwrapped"
+  },
   "fish": {
     "attr": "dependency:/nix/store/09vcfv543fciab088p02kxw5bgpa1yg5-fish-4.9.3.drv",
     "module": "nix_fish",
@@ -54648,6 +54748,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nss"
   },
+  "nss-3.135": {
+    "attr": "dependency:/nix/store/1bklj593mwa09403hzn22hrm0ikpzszk-nss-3.135.drv",
+    "module": "nix_nss_3_135",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nss_3_135"
+  },
   "nss-cacert": {
     "aliases": [
       "cacert"
@@ -56024,6 +56130,12 @@
     "module": "nix_patchelf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_patchelf"
+  },
+  "patchelf-0.19.2-unstable-2026-10-20": {
+    "attr": "dependency:/nix/store/d9nhi66r009v7anr3mvib691kxrz8p01-patchelf-0.19.2-unstable-2026-10-20.drv",
+    "module": "nix_patchelf_0_19_2_unstable_2026_10_20",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_patchelf_0_19_2_unstable_2026_10_20"
   },
   "path": {
     "attr": "dependency:/nix/store/mqfx05h0yx4yl76bnvmf272a9pyf45sk-python3.14-path-17.1.1.drv",

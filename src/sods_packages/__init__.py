@@ -7381,6 +7381,21 @@ from sods_packages.imported.nix_firecracker import nix_firecracker
 from sods_packages.imported.nix_firecrawl_cli import nix_firecrawl_cli
 from sods_packages.imported.nix_firecrawl_mcp import nix_firecrawl_mcp
 from sods_packages.imported.nix_firectl import nix_firectl
+from sods_packages.imported.nix_firefly import nix_firefly
+from sods_packages.imported.nix_firefly_desktop import nix_firefly_desktop
+from sods_packages.imported.nix_firefly_iii import nix_firefly_iii
+from sods_packages.imported.nix_firefox import nix_firefox
+from sods_packages.imported.nix_firefox_bin import nix_firefox_bin
+from sods_packages.imported.nix_firefox_bin_unwrapped import nix_firefox_bin_unwrapped
+from sods_packages.imported.nix_firefox_devedition import nix_firefox_devedition
+from sods_packages.imported.nix_firefox_devedition_unwrapped import nix_firefox_devedition_unwrapped
+from sods_packages.imported.nix_firefox_devtools_mcp import nix_firefox_devtools_mcp
+from sods_packages.imported.nix_firefox_gnome_theme import nix_firefox_gnome_theme
+from sods_packages.imported.nix_firefox_sync_client import nix_firefox_sync_client
+from sods_packages.imported.nix_firefox_unwrapped import nix_firefox_unwrapped
+from sods_packages.imported.nix_firefox_decrypt import nix_firefox_decrypt
+from sods_packages.imported.nix_firefoxpwa import nix_firefoxpwa
+from sods_packages.imported.nix_firefoxpwa_unwrapped import nix_firefoxpwa_unwrapped
 from sods_packages.imported.nix_fish import nix_fish
 from sods_packages.imported.nix_fixtures import nix_fixtures
 from sods_packages.imported.nix_fizz import nix_fizz
@@ -8972,6 +8987,7 @@ from sods_packages.imported.nix_npm_lockfile_fix import nix_npm_lockfile_fix
 from sods_packages.imported.nix_npth import nix_npth
 from sods_packages.imported.nix_nspr import nix_nspr
 from sods_packages.imported.nix_nss import nix_nss
+from sods_packages.imported.nix_nss_3_135 import nix_nss_3_135
 from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
 from sods_packages.imported.nix_nss_wrapper import nix_nss_wrapper
 from sods_packages.imported.nix_ntfs3g import nix_ntfs3g
@@ -9201,6 +9217,7 @@ from sods_packages.imported.nix_parted import nix_parted
 from sods_packages.imported.nix_partio import nix_partio
 from sods_packages.imported.nix_patch_ng import nix_patch_ng
 from sods_packages.imported.nix_patchelf import nix_patchelf
+from sods_packages.imported.nix_patchelf_0_19_2_unstable_2026_10_20 import nix_patchelf_0_19_2_unstable_2026_10_20
 from sods_packages.imported.nix_path import nix_path
 from sods_packages.imported.nix_path_io import nix_path_io
 from sods_packages.imported.nix_pathspec import nix_pathspec
@@ -18034,6 +18051,21 @@ PACKAGES: Map[str, Package] = Map([
   ('firecrawl-cli', nix_firecrawl_cli),
   ('firecrawl-mcp', nix_firecrawl_mcp),
   ('firectl', nix_firectl),
+  ('firefly', nix_firefly),
+  ('firefly-desktop', nix_firefly_desktop),
+  ('firefly-iii', nix_firefly_iii),
+  ('firefox', nix_firefox),
+  ('firefox-bin', nix_firefox_bin),
+  ('firefox-bin-unwrapped', nix_firefox_bin_unwrapped),
+  ('firefox-devedition', nix_firefox_devedition),
+  ('firefox-devedition-unwrapped', nix_firefox_devedition_unwrapped),
+  ('firefox-devtools-mcp', nix_firefox_devtools_mcp),
+  ('firefox-gnome-theme', nix_firefox_gnome_theme),
+  ('firefox-sync-client', nix_firefox_sync_client),
+  ('firefox-unwrapped', nix_firefox_unwrapped),
+  ('firefox_decrypt', nix_firefox_decrypt),
+  ('firefoxpwa', nix_firefoxpwa),
+  ('firefoxpwa-unwrapped', nix_firefoxpwa_unwrapped),
   ('fish', nix_fish),
   ('fixtures', nix_fixtures),
   ('fizz', nix_fizz),
@@ -19625,6 +19657,7 @@ PACKAGES: Map[str, Package] = Map([
   ('npth', nix_npth),
   ('nspr', nix_nspr),
   ('nss', nix_nss),
+  ('nss-3.135', nix_nss_3_135),
   ('nss-cacert', nix_nss_cacert),
   ('nss_wrapper', nix_nss_wrapper),
   ('ntfs3g', nix_ntfs3g),
@@ -19854,6 +19887,7 @@ PACKAGES: Map[str, Package] = Map([
   ('partio', nix_partio),
   ('patch-ng', nix_patch_ng),
   ('patchelf', nix_patchelf),
+  ('patchelf-0.19.2-unstable-2026-10-20', nix_patchelf_0_19_2_unstable_2026_10_20),
   ('path', nix_path),
   ('path-io', nix_path_io),
   ('pathspec', nix_pathspec),
