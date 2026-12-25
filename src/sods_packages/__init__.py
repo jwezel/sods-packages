@@ -6088,6 +6088,7 @@ from sods_packages.imported.nix_doctest_parallel import nix_doctest_parallel
 from sods_packages.imported.nix_doctl import nix_doctl
 from sods_packages.imported.nix_doctoc import nix_doctoc
 from sods_packages.imported.nix_documenso import nix_documenso
+from sods_packages.imported.nix_documentation_highlighter import nix_documentation_highlighter
 from sods_packages.imported.nix_documize_community import nix_documize_community
 from sods_packages.imported.nix_docuseal import nix_docuseal
 from sods_packages.imported.nix_docutils import nix_docutils
@@ -16974,6 +16975,7 @@ PACKAGES: Map[str, Package] = Map([
   ('doctl', nix_doctl),
   ('doctoc', nix_doctoc),
   ('documenso', nix_documenso),
+  ('documentation-highlighter', nix_documentation_highlighter),
   ('documize-community', nix_documize_community),
   ('docuseal', nix_docuseal),
   ('docutils', nix_docutils),

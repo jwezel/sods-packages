@@ -37097,6 +37097,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_documenso"
   },
+  "documentation-highlighter": {
+    "attr": "documentation-highlighter",
+    "module": "nix_documentation_highlighter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_documentation_highlighter"
+  },
   "documize-community": {
     "attr": "documize-community",
     "module": "nix_documize_community",
