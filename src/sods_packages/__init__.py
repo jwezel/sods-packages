@@ -5596,6 +5596,7 @@ from sods_packages.imported.nix_debugedit import nix_debugedit
 from sods_packages.imported.nix_dec import nix_dec
 from sods_packages.imported.nix_dec_decode import nix_dec_decode
 from sods_packages.imported.nix_decasify import nix_decasify
+from sods_packages.imported.nix_decent_sampler import nix_decent_sampler
 from sods_packages.imported.nix_decibels import nix_decibels
 from sods_packages.imported.nix_deck import nix_deck
 from sods_packages.imported.nix_deckcraft import nix_deckcraft
@@ -15930,6 +15931,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dec', nix_dec),
   ('dec-decode', nix_dec_decode),
   ('decasify', nix_decasify),
+  ('decent-sampler', nix_decent_sampler),
   ('decibels', nix_decibels),
   ('deck', nix_deck),
   ('deckcraft', nix_deckcraft),
