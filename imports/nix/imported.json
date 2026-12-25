@@ -47542,6 +47542,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_feedgnuplot"
   },
+  "feedparser": {
+    "attr": "dependency:/nix/store/f1yx20yddiqniapcrhsh8q63wgczg8rd-python3.14-feedparser-6.0.14.drv",
+    "module": "nix_feedparser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_feedparser"
+  },
+  "feedparser-sgmllib": {
+    "attr": "dependency:/nix/store/hrjljsizr4kzjwpcyglm923bz5sg1ll0-python3.14-feedparser-sgmllib-2.1.0.drv",
+    "module": "nix_feedparser_sgmllib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_feedparser_sgmllib"
+  },
   "feedr": {
     "attr": "feedr",
     "module": "nix_feedr",
@@ -61404,11 +61416,53 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_greenlight"
   },
+  "greenlight-stream": {
+    "attr": "greenlight-stream",
+    "module": "nix_greenlight_stream",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_greenlight_stream"
+  },
+  "greenmask": {
+    "attr": "greenmask",
+    "module": "nix_greenmask",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_greenmask"
+  },
   "greenx": {
-    "attr": "dependency:/nix/store/42k16cmw1q38ds95364hyhp6nwqn0chp-greenx-2.2.drv",
+    "attr": "greenx",
     "module": "nix_greenx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_greenx"
+  },
+  "greetd": {
+    "attr": "greetd",
+    "module": "nix_greetd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_greetd"
+  },
+  "greetd-mini-wl-greeter": {
+    "attr": "greetd-mini-wl-greeter",
+    "module": "nix_greetd_mini_wl_greeter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_greetd_mini_wl_greeter"
+  },
+  "greg": {
+    "attr": "greg",
+    "module": "nix_greg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_greg"
+  },
+  "gremlin-console": {
+    "attr": "gremlin-console",
+    "module": "nix_gremlin_console",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gremlin_console"
+  },
+  "gremlin-server": {
+    "attr": "gremlin-server",
+    "module": "nix_gremlin_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gremlin_server"
   },
   "gremlinpython": {
     "attr": "dependency:/nix/store/kahpdwch8b8lzznxv82b52i5bxiv6ryl-python3.14-gremlinpython-3.8.2.drv",
@@ -61416,11 +61470,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gremlinpython"
   },
+  "gren": {
+    "attr": "gren",
+    "module": "nix_gren",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gren"
+  },
+  "grenedalf": {
+    "attr": "grenedalf",
+    "module": "nix_grenedalf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grenedalf"
+  },
   "grenier": {
     "attr": "dependency:/nix/store/zz7p1qq00c5brqpaajal0vx516wq91ys-ocaml5.5.2-grenier-0.17.drv",
     "module": "nix_grenier",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_grenier"
+  },
+  "grepcidr": {
+    "attr": "grepcidr",
+    "module": "nix_grepcidr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grepcidr"
+  },
+  "greptimedb": {
+    "attr": "greptimedb",
+    "module": "nix_greptimedb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_greptimedb"
+  },
+  "gretl": {
+    "attr": "gretl",
+    "module": "nix_gretl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gretl"
+  },
+  "grex": {
+    "attr": "grex",
+    "module": "nix_grex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grex"
+  },
+  "greybird": {
+    "attr": "greybird",
+    "module": "nix_greybird",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_greybird"
+  },
+  "gridcoin-research": {
+    "attr": "gridcoin-research",
+    "module": "nix_gridcoin_research",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gridcoin_research"
+  },
+  "gridcoin-researchd": {
+    "attr": "gridcoin-researchd",
+    "module": "nix_gridcoin_researchd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gridcoin_researchd"
+  },
+  "gridcraft": {
+    "attr": "gridcraft",
+    "module": "nix_gridcraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gridcraft"
+  },
+  "gridline": {
+    "attr": "gridline",
+    "module": "nix_gridline",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gridline"
+  },
+  "gridlock": {
+    "attr": "gridlock",
+    "module": "nix_gridlock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gridlock"
   },
   "gridtables": {
     "attr": "dependency:/nix/store/n6qb5vizx2dpkri39pwy38a5p5p2yv5f-gridtables-0.1.1.0.drv",
@@ -61428,8 +61554,20 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gridtables"
   },
+  "gridtracker": {
+    "attr": "gridtracker",
+    "module": "nix_gridtracker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gridtracker"
+  },
+  "gridtracker2": {
+    "attr": "gridtracker2",
+    "module": "nix_gridtracker2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gridtracker2"
+  },
   "griffe": {
-    "attr": "dependency:/nix/store/gwdkmdnvpcvy114cqp97w3riaxb3z4cd-python3.14-griffe-1.15.0.drv",
+    "attr": "griffe",
     "module": "nix_griffe",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_griffe"
@@ -61441,13 +61579,13 @@
     "variable": "nix_griffelib"
   },
   "grilo": {
-    "attr": "dependency:/nix/store/qgnbi470zqrjs51m4q07f3gwksl9z2fp-grilo-0.3.19.drv",
+    "attr": "grilo",
     "module": "nix_grilo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_grilo"
   },
   "grilo-plugins": {
-    "attr": "dependency:/nix/store/x188rxn8sf381cdb1c7vzxl691xhwadp-grilo-plugins-0.3.18.drv",
+    "attr": "grilo-plugins",
     "module": "nix_grilo_plugins",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_grilo_plugins"
@@ -62567,6 +62705,12 @@
     "module": "nix_htslib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_htslib"
+  },
+  "htslib-1.16": {
+    "attr": "dependency:/nix/store/aq11rpljchv3259kh6k6hipyvnzddbdf-htslib-nocurl-1.16.drv",
+    "module": "nix_htslib_1_16",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htslib_1_16"
   },
   "http": {
     "attr": "dependency:/nix/store/hkfk7c89l0x2gjmw8m33qpgw0ir0cz8m-ocaml5.5.2-http-6.3.0.drv",

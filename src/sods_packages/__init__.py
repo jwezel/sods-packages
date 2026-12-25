@@ -7792,6 +7792,8 @@ from sods_packages.imported.nix_feedbackd import nix_feedbackd
 from sods_packages.imported.nix_feedbackd_device_themes import nix_feedbackd_device_themes
 from sods_packages.imported.nix_feedgen import nix_feedgen
 from sods_packages.imported.nix_feedgnuplot import nix_feedgnuplot
+from sods_packages.imported.nix_feedparser import nix_feedparser
+from sods_packages.imported.nix_feedparser_sgmllib import nix_feedparser_sgmllib
 from sods_packages.imported.nix_feedr import nix_feedr
 from sods_packages.imported.nix_feh import nix_feh
 from sods_packages.imported.nix_fehlstart import nix_fehlstart
@@ -10013,10 +10015,31 @@ from sods_packages.imported.nix_greenbone_feed_sync import nix_greenbone_feed_sy
 from sods_packages.imported.nix_greenfoot import nix_greenfoot
 from sods_packages.imported.nix_greenlet import nix_greenlet
 from sods_packages.imported.nix_greenlight import nix_greenlight
+from sods_packages.imported.nix_greenlight_stream import nix_greenlight_stream
+from sods_packages.imported.nix_greenmask import nix_greenmask
 from sods_packages.imported.nix_greenx import nix_greenx
+from sods_packages.imported.nix_greetd import nix_greetd
+from sods_packages.imported.nix_greetd_mini_wl_greeter import nix_greetd_mini_wl_greeter
+from sods_packages.imported.nix_greg import nix_greg
+from sods_packages.imported.nix_gremlin_console import nix_gremlin_console
+from sods_packages.imported.nix_gremlin_server import nix_gremlin_server
 from sods_packages.imported.nix_gremlinpython import nix_gremlinpython
+from sods_packages.imported.nix_gren import nix_gren
+from sods_packages.imported.nix_grenedalf import nix_grenedalf
 from sods_packages.imported.nix_grenier import nix_grenier
+from sods_packages.imported.nix_grepcidr import nix_grepcidr
+from sods_packages.imported.nix_greptimedb import nix_greptimedb
+from sods_packages.imported.nix_gretl import nix_gretl
+from sods_packages.imported.nix_grex import nix_grex
+from sods_packages.imported.nix_greybird import nix_greybird
+from sods_packages.imported.nix_gridcoin_research import nix_gridcoin_research
+from sods_packages.imported.nix_gridcoin_researchd import nix_gridcoin_researchd
+from sods_packages.imported.nix_gridcraft import nix_gridcraft
+from sods_packages.imported.nix_gridline import nix_gridline
+from sods_packages.imported.nix_gridlock import nix_gridlock
 from sods_packages.imported.nix_gridtables import nix_gridtables
+from sods_packages.imported.nix_gridtracker import nix_gridtracker
+from sods_packages.imported.nix_gridtracker2 import nix_gridtracker2
 from sods_packages.imported.nix_griffe import nix_griffe
 from sods_packages.imported.nix_griffelib import nix_griffelib
 from sods_packages.imported.nix_grilo import nix_grilo
@@ -10207,6 +10230,7 @@ from sods_packages.imported.nix_html_tidy import nix_html_tidy
 from sods_packages.imported.nix_html2text import nix_html2text
 from sods_packages.imported.nix_html5lib import nix_html5lib
 from sods_packages.imported.nix_htslib import nix_htslib
+from sods_packages.imported.nix_htslib_1_16 import nix_htslib_1_16
 from sods_packages.imported.nix_http import nix_http
 from sods_packages.imported.nix_http_api_data import nix_http_api_data
 from sods_packages.imported.nix_http_client import nix_http_client
@@ -21288,6 +21312,8 @@ PACKAGES: Map[str, Package] = Map([
   ('feedbackd-device-themes', nix_feedbackd_device_themes),
   ('feedgen', nix_feedgen),
   ('feedgnuplot', nix_feedgnuplot),
+  ('feedparser', nix_feedparser),
+  ('feedparser-sgmllib', nix_feedparser_sgmllib),
   ('feedr', nix_feedr),
   ('feh', nix_feh),
   ('fehlstart', nix_fehlstart),
@@ -23509,10 +23535,31 @@ PACKAGES: Map[str, Package] = Map([
   ('greenfoot', nix_greenfoot),
   ('greenlet', nix_greenlet),
   ('greenlight', nix_greenlight),
+  ('greenlight-stream', nix_greenlight_stream),
+  ('greenmask', nix_greenmask),
   ('greenx', nix_greenx),
+  ('greetd', nix_greetd),
+  ('greetd-mini-wl-greeter', nix_greetd_mini_wl_greeter),
+  ('greg', nix_greg),
+  ('gremlin-console', nix_gremlin_console),
+  ('gremlin-server', nix_gremlin_server),
   ('gremlinpython', nix_gremlinpython),
+  ('gren', nix_gren),
+  ('grenedalf', nix_grenedalf),
   ('grenier', nix_grenier),
+  ('grepcidr', nix_grepcidr),
+  ('greptimedb', nix_greptimedb),
+  ('gretl', nix_gretl),
+  ('grex', nix_grex),
+  ('greybird', nix_greybird),
+  ('gridcoin-research', nix_gridcoin_research),
+  ('gridcoin-researchd', nix_gridcoin_researchd),
+  ('gridcraft', nix_gridcraft),
+  ('gridline', nix_gridline),
+  ('gridlock', nix_gridlock),
   ('gridtables', nix_gridtables),
+  ('gridtracker', nix_gridtracker),
+  ('gridtracker2', nix_gridtracker2),
   ('griffe', nix_griffe),
   ('griffelib', nix_griffelib),
   ('grilo', nix_grilo),
@@ -23703,6 +23750,7 @@ PACKAGES: Map[str, Package] = Map([
   ('html2text', nix_html2text),
   ('html5lib', nix_html5lib),
   ('htslib', nix_htslib),
+  ('htslib-1.16', nix_htslib_1_16),
   ('http', nix_http),
   ('http-api-data', nix_http_api_data),
   ('http-client', nix_http_client),
