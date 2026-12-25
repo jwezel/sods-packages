@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "geany-with-vte",
   "error": "geany-with-vte-2.1: missing source metadata",
+  "last_triage_error": "Added manual source-less geany-with-vte 2.1 package (sods-packages/src/sods_packages/imported/nix_geany_with_vte.py) wrapping nix_geany outputs (out, doc, man) with an LD_LIBRARY_PATH wrapper for nix_vte, registered it in imports/nix/imported.json and src/sods_packages/__init__.py. Fixed the transitive sphinx 9.1.0 source hash in nix_sphinx.py to the actual upstream tarball tree hash 1qw9i5wdsfwgfpj9f48ax1vknq8v2g6xby3bxkplp2yd6h6kcxmq (Nixpkgs applies a postFetch rename that SODS cannot represent; verified the rename reproduces the Nixpkgs hash 1vrbnh57sxbwbgid1j4ipi1z9x5hmyf4kcrwcsniafl7xh4s62iy). Remaining work: build the large dependency chain (geany/gtk3/glib/pango/cairo/vte and python3/libtool etc.); 60s build probe no longer hits the sphinx hash mismatch and was still compiling dependencies. Queue entry not removed yet.",
   "metadata": {
     "attr": "geany-with-vte-2.1",
     "availableOnHost": true,
