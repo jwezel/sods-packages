@@ -7714,16 +7714,22 @@ from sods_packages.imported.nix_firestarter import nix_firestarter
 from sods_packages.imported.nix_firewalk import nix_firewalk
 from sods_packages.imported.nix_firewalld import nix_firewalld
 from sods_packages.imported.nix_firezone_gateway import nix_firezone_gateway
+from sods_packages.imported.nix_firezone_gui_client import nix_firezone_gui_client
 from sods_packages.imported.nix_firezone_headless_client import nix_firezone_headless_client
 from sods_packages.imported.nix_firezone_relay import nix_firezone_relay
+from sods_packages.imported.nix_firmware_manager import nix_firmware_manager
 from sods_packages.imported.nix_firmware_updater import nix_firmware_updater
 from sods_packages.imported.nix_fish import nix_fish
+from sods_packages.imported.nix_fish_fillets_ng import nix_fish_fillets_ng
 from sods_packages.imported.nix_fish_irssi import nix_fish_irssi
 from sods_packages.imported.nix_fish_lsp import nix_fish_lsp
 from sods_packages.imported.nix_fishnet import nix_fishnet
 from sods_packages.imported.nix_fission import nix_fission
 from sods_packages.imported.nix_fits_cloudctl import nix_fits_cloudctl
 from sods_packages.imported.nix_fitsverify import nix_fitsverify
+from sods_packages.imported.nix_fittrackee import nix_fittrackee
+from sods_packages.imported.nix_fityk import nix_fityk
+from sods_packages.imported.nix_five_or_more import nix_five_or_more
 from sods_packages.imported.nix_fix import nix_fix
 from sods_packages.imported.nix_fixedsys_excelsior import nix_fixedsys_excelsior
 from sods_packages.imported.nix_fixjson import nix_fixjson
@@ -7731,9 +7737,13 @@ from sods_packages.imported.nix_fixtures import nix_fixtures
 from sods_packages.imported.nix_fizz import nix_fizz
 from sods_packages.imported.nix_fjo import nix_fjo
 from sods_packages.imported.nix_flac import nix_flac
+from sods_packages.imported.nix_flac123 import nix_flac123
+from sods_packages.imported.nix_flac2all import nix_flac2all
 from sods_packages.imported.nix_flac2mp3 import nix_flac2mp3
 from sods_packages.imported.nix_flaca import nix_flaca
 from sods_packages.imported.nix_flaci import nix_flaci
+from sods_packages.imported.nix_flacon import nix_flacon
+from sods_packages.imported.nix_fladder import nix_fladder
 from sods_packages.imported.nix_flake_checker import nix_flake_checker
 from sods_packages.imported.nix_flake_du import nix_flake_du
 from sods_packages.imported.nix_flake_edit import nix_flake_edit
@@ -7742,11 +7752,15 @@ from sods_packages.imported.nix_flaky import nix_flaky
 from sods_packages.imported.nix_flam3 import nix_flam3
 from sods_packages.imported.nix_flame import nix_flame
 from sods_packages.imported.nix_flamelens import nix_flamelens
+from sods_packages.imported.nix_flamerobin import nix_flamerobin
+from sods_packages.imported.nix_flameshot import nix_flameshot
+from sods_packages.imported.nix_flamp import nix_flamp
 from sods_packages.imported.nix_flann import nix_flann
 from sods_packages.imported.nix_flannel import nix_flannel
 from sods_packages.imported.nix_flap_alerted import nix_flap_alerted
 from sods_packages.imported.nix_flare import nix_flare
 from sods_packages.imported.nix_flare_capa import nix_flare_capa
+from sods_packages.imported.nix_flare_floss import nix_flare_floss
 from sods_packages.imported.nix_flarectl import nix_flarectl
 from sods_packages.imported.nix_flaresolverr import nix_flaresolverr
 from sods_packages.imported.nix_flarum import nix_flarum
@@ -10215,6 +10229,9 @@ from sods_packages.imported.nix_mdit_py_plugins import nix_mdit_py_plugins
 from sods_packages.imported.nix_mdurl import nix_mdurl
 from sods_packages.imported.nix_mdx import nix_mdx
 from sods_packages.imported.nix_medfile import nix_medfile
+from sods_packages.imported.nix_media_kit import nix_media_kit
+from sods_packages.imported.nix_media_kit_libs_linux import nix_media_kit_libs_linux
+from sods_packages.imported.nix_media_kit_video import nix_media_kit_video
 from sods_packages.imported.nix_megaparsec import nix_megaparsec
 from sods_packages.imported.nix_memcached import nix_memcached
 from sods_packages.imported.nix_memory import nix_memory
@@ -11140,6 +11157,7 @@ from sods_packages.imported.nix_qrencode import nix_qrencode
 from sods_packages.imported.nix_qrtr import nix_qrtr
 from sods_packages.imported.nix_qrupdate import nix_qrupdate
 from sods_packages.imported.nix_qscintilla_qt5 import nix_qscintilla_qt5
+from sods_packages.imported.nix_qt_color_widgets import nix_qt_color_widgets
 from sods_packages.imported.nix_qt3d import nix_qt3d
 from sods_packages.imported.nix_qt5compat import nix_qt5compat
 from sods_packages.imported.nix_qtbase import nix_qtbase
@@ -12249,6 +12267,7 @@ from sods_packages.imported.nix_xvidcore import nix_xvidcore
 from sods_packages.imported.nix_xwayland import nix_xwayland
 from sods_packages.imported.nix_xwininfo import nix_xwininfo
 from sods_packages.imported.nix_xxhash import nix_xxhash
+from sods_packages.imported.nix_xylib import nix_xylib
 from sods_packages.imported.nix_yajl import nix_yajl
 from sods_packages.imported.nix_yaml import nix_yaml
 from sods_packages.imported.nix_yaml_3_2_0 import nix_yaml_3_2_0
@@ -20034,16 +20053,22 @@ PACKAGES: Map[str, Package] = Map([
   ('firewalk', nix_firewalk),
   ('firewalld', nix_firewalld),
   ('firezone-gateway', nix_firezone_gateway),
+  ('firezone-gui-client', nix_firezone_gui_client),
   ('firezone-headless-client', nix_firezone_headless_client),
   ('firezone-relay', nix_firezone_relay),
+  ('firmware-manager', nix_firmware_manager),
   ('firmware-updater', nix_firmware_updater),
   ('fish', nix_fish),
+  ('fish-fillets-ng', nix_fish_fillets_ng),
   ('fish-irssi', nix_fish_irssi),
   ('fish-lsp', nix_fish_lsp),
   ('fishnet', nix_fishnet),
   ('fission', nix_fission),
   ('fits-cloudctl', nix_fits_cloudctl),
   ('fitsverify', nix_fitsverify),
+  ('fittrackee', nix_fittrackee),
+  ('fityk', nix_fityk),
+  ('five-or-more', nix_five_or_more),
   ('fix', nix_fix),
   ('fixedsys-excelsior', nix_fixedsys_excelsior),
   ('fixjson', nix_fixjson),
@@ -20051,9 +20076,13 @@ PACKAGES: Map[str, Package] = Map([
   ('fizz', nix_fizz),
   ('fjo', nix_fjo),
   ('flac', nix_flac),
+  ('flac123', nix_flac123),
+  ('flac2all', nix_flac2all),
   ('flac2mp3', nix_flac2mp3),
   ('flaca', nix_flaca),
   ('flaci', nix_flaci),
+  ('flacon', nix_flacon),
+  ('fladder', nix_fladder),
   ('flake-checker', nix_flake_checker),
   ('flake-du', nix_flake_du),
   ('flake-edit', nix_flake_edit),
@@ -20062,11 +20091,15 @@ PACKAGES: Map[str, Package] = Map([
   ('flam3', nix_flam3),
   ('flame', nix_flame),
   ('flamelens', nix_flamelens),
+  ('flamerobin', nix_flamerobin),
+  ('flameshot', nix_flameshot),
+  ('flamp', nix_flamp),
   ('flann', nix_flann),
   ('flannel', nix_flannel),
   ('flap-alerted', nix_flap_alerted),
   ('flare', nix_flare),
   ('flare-capa', nix_flare_capa),
+  ('flare-floss', nix_flare_floss),
   ('flarectl', nix_flarectl),
   ('flaresolverr', nix_flaresolverr),
   ('flarum', nix_flarum),
@@ -22535,6 +22568,9 @@ PACKAGES: Map[str, Package] = Map([
   ('mdurl', nix_mdurl),
   ('mdx', nix_mdx),
   ('medfile', nix_medfile),
+  ('media_kit', nix_media_kit),
+  ('media_kit_libs_linux', nix_media_kit_libs_linux),
+  ('media_kit_video', nix_media_kit_video),
   ('megaparsec', nix_megaparsec),
   ('memcached', nix_memcached),
   ('memory', nix_memory),
@@ -23460,6 +23496,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qrtr', nix_qrtr),
   ('qrupdate', nix_qrupdate),
   ('qscintilla-qt5', nix_qscintilla_qt5),
+  ('qt-color-widgets', nix_qt_color_widgets),
   ('qt3d', nix_qt3d),
   ('qt5compat', nix_qt5compat),
   ('qtbase', nix_qtbase),
@@ -24569,6 +24606,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xwayland', nix_xwayland),
   ('xwininfo', nix_xwininfo),
   ('xxhash', nix_xxhash),
+  ('xylib', nix_xylib),
   ('yajl', nix_yajl),
   ('yaml', nix_yaml),
   ('yaml-3.2.0', nix_yaml_3_2_0),

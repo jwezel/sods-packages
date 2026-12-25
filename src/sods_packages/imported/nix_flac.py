@@ -7,7 +7,6 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_libogg import nix_libogg
 from sods_packages.imported.nix_graphviz import nix_graphviz
-from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_flac = package(
   name='flac',
@@ -23,7 +22,6 @@ nix_flac = package(
     nix_doxygen,
     nix_libogg,
     nix_graphviz,
-    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library and tools for encoding and decoding the FLAC lossless audio file format',
