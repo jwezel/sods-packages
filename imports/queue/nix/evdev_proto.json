@@ -1,0 +1,85 @@
+{
+  "attr": "evdev-proto",
+  "error": "evdev-proto: not available on the import host platform (Nixpkgs platforms: i686-freebsd, x86_64-freebsd, aarch64-freebsd)",
+  "metadata": {
+    "attr": "evdev-proto",
+    "availableOnHost": false,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/kqcwayqlpb61j4r43aqkgy0r5i2ar3l9-evdev-proto-7.3.drv": {
+        "attr": "evdev-proto",
+        "availableOnHost": false,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Input event device header files for FreeBSD",
+        "doCheck": false,
+        "drvPath": "/nix/store/kqcwayqlpb61j4r43aqkgy0r5i2ar3l9-evdev-proto-7.3.drv",
+        "homepage": "https://cgit.freebsd.org/ports",
+        "license": "GPL-2.0-only",
+        "name": "evdev-proto-7.3",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "i686-freebsd",
+          "x86_64-freebsd",
+          "aarch64-freebsd"
+        ],
+        "pname": "evdev-proto",
+        "source": {
+          "name": "ports-dde3b2b",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://git.FreeBSD.org/ports.git"
+          ],
+          "rev": "dde3b2b456c3a4bdd217d0bf3684231cc3724a0a",
+          "sha256": "BpHqJfnGOeTE7tkFJBx0Wk8ryalmf4KNTit/Coh026E=",
+          "submodules": true,
+          "url": "https://git.FreeBSD.org/ports.git",
+          "urls": [
+            "https://git.FreeBSD.org/ports.git"
+          ]
+        },
+        "sourceReason": null,
+        "version": "7.3"
+      }
+    },
+    "description": "Input event device header files for FreeBSD",
+    "doCheck": false,
+    "drvPath": "/nix/store/kqcwayqlpb61j4r43aqkgy0r5i2ar3l9-evdev-proto-7.3.drv",
+    "homepage": "https://cgit.freebsd.org/ports",
+    "license": "GPL-2.0-only",
+    "name": "evdev-proto-7.3",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "i686-freebsd",
+      "x86_64-freebsd",
+      "aarch64-freebsd"
+    ],
+    "pname": "evdev-proto",
+    "source": {
+      "name": "ports-dde3b2b",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "recursive",
+      "resolvedUrls": [
+        "https://git.FreeBSD.org/ports.git"
+      ],
+      "rev": "dde3b2b456c3a4bdd217d0bf3684231cc3724a0a",
+      "sha256": "BpHqJfnGOeTE7tkFJBx0Wk8ryalmf4KNTit/Coh026E=",
+      "submodules": true,
+      "url": "https://git.FreeBSD.org/ports.git",
+      "urls": [
+        "https://git.FreeBSD.org/ports.git"
+      ]
+    },
+    "sourceReason": null,
+    "version": "7.3"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}
