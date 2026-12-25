@@ -7751,6 +7751,7 @@ from sods_packages.imported.nix_firecracker import nix_firecracker
 from sods_packages.imported.nix_firecrawl_cli import nix_firecrawl_cli
 from sods_packages.imported.nix_firecrawl_mcp import nix_firecrawl_mcp
 from sods_packages.imported.nix_firectl import nix_firectl
+from sods_packages.imported.nix_firrtl import nix_firrtl
 from sods_packages.imported.nix_firefly import nix_firefly
 from sods_packages.imported.nix_firefly_desktop import nix_firefly_desktop
 from sods_packages.imported.nix_firefly_iii import nix_firefly_iii
@@ -20458,6 +20459,7 @@ PACKAGES: Map[str, Package] = Map([
   ('firecrawl-cli', nix_firecrawl_cli),
   ('firecrawl-mcp', nix_firecrawl_mcp),
   ('firectl', nix_firectl),
+  ('firrtl', nix_firrtl),
   ('firefly', nix_firefly),
   ('firefly-desktop', nix_firefly_desktop),
   ('firefly-iii', nix_firefly_iii),

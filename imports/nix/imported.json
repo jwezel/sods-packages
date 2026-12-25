@@ -47523,6 +47523,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_firmware_updater"
   },
+  "firrtl": {
+    "attr": "firrtl",
+    "module": "nix_firrtl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_firrtl"
+  },
   "fish": {
     "aliases": [
       "fishMinimal"
