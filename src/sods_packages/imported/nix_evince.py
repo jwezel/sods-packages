@@ -31,11 +31,11 @@ from sods_packages.imported.nix_gspell import nix_gspell
 from sods_packages.imported.nix_gst_libav import nix_gst_libav
 from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
 from sods_packages.imported.nix_gst_plugins_bad import nix_gst_plugins_bad
-from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_libsecret import nix_libsecret
 from sods_packages.imported.nix_libgxps import nix_libgxps
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 
 nix_evince = package(
@@ -76,11 +76,11 @@ nix_evince = package(
     nix_gst_libav,
     nix_gsettings_desktop_schemas,
     nix_gst_plugins_bad,
-    nix_glib,
+    nix_glib_2_90_1,
     nix_gi_docgen,
     nix_libsecret,
     nix_libgxps,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,

@@ -1,0 +1,55 @@
+{
+  "attr": "exactaudiocopy",
+  "error": "exact-audio-copy: missing source metadata",
+  "metadata": {
+    "attr": "exact-audio-copy",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/9y13vw9hd8w4p49x3g8cj53n3lrdvach-exact-audio-copy-1.8.0.drv": {
+        "attr": "exact-audio-copy",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Precise CD audio grabber for creating perfect quality rips using CD and DVD drives",
+        "doCheck": false,
+        "drvPath": "/nix/store/9y13vw9hd8w4p49x3g8cj53n3lrdvach-exact-audio-copy-1.8.0.drv",
+        "homepage": "https://www.exactaudiocopy.de/",
+        "license": "",
+        "name": "exact-audio-copy-1.8.0",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "i686-linux",
+          "x86_64-linux"
+        ],
+        "pname": "exact-audio-copy",
+        "source": null,
+        "sourceReason": "missing",
+        "version": "1.8.0"
+      }
+    },
+    "description": "Precise CD audio grabber for creating perfect quality rips using CD and DVD drives",
+    "doCheck": false,
+    "drvPath": "/nix/store/9y13vw9hd8w4p49x3g8cj53n3lrdvach-exact-audio-copy-1.8.0.drv",
+    "homepage": "https://www.exactaudiocopy.de/",
+    "license": "",
+    "name": "exact-audio-copy-1.8.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "i686-linux",
+      "x86_64-linux"
+    ],
+    "pname": "exact-audio-copy",
+    "source": null,
+    "sourceReason": "missing",
+    "version": "1.8.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

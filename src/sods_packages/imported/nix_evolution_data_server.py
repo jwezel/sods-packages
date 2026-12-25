@@ -13,26 +13,26 @@ from sods_packages.imported.nix_nss import nix_nss
 from sods_packages.imported.nix_db import nix_db
 from sods_packages.imported.nix_gperf import nix_gperf
 from sods_packages.imported.nix_gettext import nix_gettext
-from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
+from sods_packages.imported.nix_webkitgtk import nix_webkitgtk
 from sods_packages.imported.nix_libcanberra import nix_libcanberra
 from sods_packages.imported.nix_libical import nix_libical
+from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_p11_kit import nix_p11_kit
 from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods.pkgs import sqlite
 from sods_packages.imported.nix_gnome_online_accounts import nix_gnome_online_accounts
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_libsoup import nix_libsoup
-from sods_packages.imported.nix_gtk4 import nix_gtk4
 from sods_packages.imported.nix_libgweather import nix_libgweather
 from sods_packages.imported.nix_glib_networking import nix_glib_networking
-from sods_packages.imported.nix_webkitgtk import nix_webkitgtk
 from sods_packages.imported.nix_nspr import nix_nspr
-from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_libsecret import nix_libsecret
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_evolution_data_server = package(
   name='evolution-data-server',
@@ -54,26 +54,26 @@ nix_evolution_data_server = package(
     nix_db,
     nix_gperf,
     nix_gettext,
-    nix_protobuf,
+    nix_protobuf_36_2,
+    nix_webkitgtk,
     nix_libcanberra,
     nix_libical,
+    nix_gtk_3,
     nix_p11_kit,
     nix_icu4c,
     sqlite,
     nix_gnome_online_accounts,
     nix_boost,
     nix_libsoup,
-    nix_gtk4,
     nix_libgweather,
     nix_glib_networking,
-    nix_webkitgtk,
     nix_nspr,
-    nix_glib,
+    nix_glib_2_90_1,
     nix_json_glib,
     nix_libsecret,
     nix_vala,
     nix_python3,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Unified backend for programs that work with contacts, tasks, and calendar information',

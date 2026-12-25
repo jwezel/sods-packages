@@ -2898,6 +2898,7 @@ from sods_packages.imported.nix_ber_metaocaml import nix_ber_metaocaml
 from sods_packages.imported.nix_berglas import nix_berglas
 from sods_packages.imported.nix_berk76_tetris import nix_berk76_tetris
 from sods_packages.imported.nix_berkeley_upc import nix_berkeley_upc
+from sods_packages.imported.nix_berkeleydb import nix_berkeleydb
 from sods_packages.imported.nix_berry import nix_berry
 from sods_packages.imported.nix_besley import nix_besley
 from sods_packages.imported.nix_bespokesynth import nix_bespokesynth
@@ -6771,6 +6772,7 @@ from sods_packages.imported.nix_ericw_tools import nix_ericw_tools
 from sods_packages.imported.nix_erigon import nix_erigon
 from sods_packages.imported.nix_erlang import nix_erlang
 from sods_packages.imported.nix_erlang_language_platform import nix_erlang_language_platform
+from sods_packages.imported.nix_erlang28_5_0_10_hex import nix_erlang28_5_0_10_hex
 from sods_packages.imported.nix_erlfmt import nix_erlfmt
 from sods_packages.imported.nix_erofs_utils import nix_erofs_utils
 from sods_packages.imported.nix_erosmb import nix_erosmb
@@ -6863,10 +6865,30 @@ from sods_packages.imported.nix_evil_winrm import nix_evil_winrm
 from sods_packages.imported.nix_evil_winrm_py import nix_evil_winrm_py
 from sods_packages.imported.nix_evillimiter import nix_evillimiter
 from sods_packages.imported.nix_evilpixie import nix_evilpixie
+from sods_packages.imported.nix_evilwm import nix_evilwm
 from sods_packages.imported.nix_evince import nix_evince
+from sods_packages.imported.nix_evmdis import nix_evmdis
+from sods_packages.imported.nix_evolis_card_printer import nix_evolis_card_printer
+from sods_packages.imported.nix_evolution import nix_evolution
 from sods_packages.imported.nix_evolution_data_server import nix_evolution_data_server
+from sods_packages.imported.nix_evolution_ews import nix_evolution_ews
+from sods_packages.imported.nix_evolution_with_plugins import nix_evolution_with_plugins
+from sods_packages.imported.nix_evremap import nix_evremap
+from sods_packages.imported.nix_evscript import nix_evscript
+from sods_packages.imported.nix_evsieve import nix_evsieve
+from sods_packages.imported.nix_evtest import nix_evtest
+from sods_packages.imported.nix_evtest_qt import nix_evtest_qt
+from sods_packages.imported.nix_evtx import nix_evtx
+from sods_packages.imported.nix_eweb import nix_eweb
 from sods_packages.imported.nix_ewmh import nix_ewmh
+from sods_packages.imported.nix_eww import nix_eww
+from sods_packages.imported.nix_ex_doc import nix_ex_doc
+from sods_packages.imported.nix_exa_agent_skills import nix_exa_agent_skills
+from sods_packages.imported.nix_exabgp import nix_exabgp
+from sods_packages.imported.nix_exaile import nix_exaile
+from sods_packages.imported.nix_examine import nix_examine
 from sods_packages.imported.nix_example_robot_data import nix_example_robot_data
+from sods_packages.imported.nix_exatorrent import nix_exatorrent
 from sods_packages.imported.nix_exceptiongroup import nix_exceptiongroup
 from sods_packages.imported.nix_execnet import nix_execnet
 from sods_packages.imported.nix_executing import nix_executing
@@ -7290,6 +7312,7 @@ from sods_packages.imported.nix_hfst_ospell import nix_hfst_ospell
 from sods_packages.imported.nix_hicolor_icon_theme import nix_hicolor_icon_theme
 from sods_packages.imported.nix_hidapi import nix_hidapi
 from sods_packages.imported.nix_hidapi_0_16_0 import nix_hidapi_0_16_0
+from sods_packages.imported.nix_highlight import nix_highlight
 from sods_packages.imported.nix_highs import nix_highs
 from sods_packages.imported.nix_hiredis import nix_hiredis
 from sods_packages.imported.nix_hivex import nix_hivex
@@ -7931,6 +7954,7 @@ from sods_packages.imported.nix_libpq import nix_libpq
 from sods_packages.imported.nix_libproxy import nix_libproxy
 from sods_packages.imported.nix_libpsl import nix_libpsl
 from sods_packages.imported.nix_libpsm2 import nix_libpsm2
+from sods_packages.imported.nix_libpst import nix_libpst
 from sods_packages.imported.nix_libpthread_stubs import nix_libpthread_stubs
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_libpwquality import nix_libpwquality
@@ -9232,6 +9256,7 @@ from sods_packages.imported.nix_rich_rst import nix_rich_rst
 from sods_packages.imported.nix_rich_toolkit import nix_rich_toolkit
 from sods_packages.imported.nix_riemann_c_client import nix_riemann_c_client
 from sods_packages.imported.nix_rinutils import nix_rinutils
+from sods_packages.imported.nix_ripgrep import nix_ripgrep
 from sods_packages.imported.nix_rizin import nix_rizin
 from sods_packages.imported.nix_rjsmin import nix_rjsmin
 from sods_packages.imported.nix_rnnoise import nix_rnnoise
@@ -13056,6 +13081,7 @@ PACKAGES: Map[str, Package] = Map([
   ('berglas', nix_berglas),
   ('berk76-tetris', nix_berk76_tetris),
   ('berkeley_upc', nix_berkeley_upc),
+  ('berkeleydb', nix_berkeleydb),
   ('berry', nix_berry),
   ('besley', nix_besley),
   ('bespokesynth', nix_bespokesynth),
@@ -16929,6 +16955,7 @@ PACKAGES: Map[str, Package] = Map([
   ('erigon', nix_erigon),
   ('erlang', nix_erlang),
   ('erlang-language-platform', nix_erlang_language_platform),
+  ('erlang28.5.0.10-hex', nix_erlang28_5_0_10_hex),
   ('erlfmt', nix_erlfmt),
   ('erofs-utils', nix_erofs_utils),
   ('erosmb', nix_erosmb),
@@ -17021,10 +17048,30 @@ PACKAGES: Map[str, Package] = Map([
   ('evil-winrm-py', nix_evil_winrm_py),
   ('evillimiter', nix_evillimiter),
   ('evilpixie', nix_evilpixie),
+  ('evilwm', nix_evilwm),
   ('evince', nix_evince),
+  ('evmdis', nix_evmdis),
+  ('evolis-card-printer', nix_evolis_card_printer),
+  ('evolution', nix_evolution),
   ('evolution-data-server', nix_evolution_data_server),
+  ('evolution-ews', nix_evolution_ews),
+  ('evolution-with-plugins', nix_evolution_with_plugins),
+  ('evremap', nix_evremap),
+  ('evscript', nix_evscript),
+  ('evsieve', nix_evsieve),
+  ('evtest', nix_evtest),
+  ('evtest-qt', nix_evtest_qt),
+  ('evtx', nix_evtx),
+  ('eweb', nix_eweb),
   ('ewmh', nix_ewmh),
+  ('eww', nix_eww),
+  ('ex_doc', nix_ex_doc),
+  ('exa-agent-skills', nix_exa_agent_skills),
+  ('exabgp', nix_exabgp),
+  ('exaile', nix_exaile),
+  ('examine', nix_examine),
   ('example-robot-data', nix_example_robot_data),
+  ('exatorrent', nix_exatorrent),
   ('exceptiongroup', nix_exceptiongroup),
   ('execnet', nix_execnet),
   ('executing', nix_executing),
@@ -17448,6 +17495,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hicolor-icon-theme', nix_hicolor_icon_theme),
   ('hidapi', nix_hidapi),
   ('hidapi-0.16.0', nix_hidapi_0_16_0),
+  ('highlight', nix_highlight),
   ('highs', nix_highs),
   ('hiredis', nix_hiredis),
   ('hivex', nix_hivex),
@@ -18089,6 +18137,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libproxy', nix_libproxy),
   ('libpsl', nix_libpsl),
   ('libpsm2', nix_libpsm2),
+  ('libpst', nix_libpst),
   ('libpthread-stubs', nix_libpthread_stubs),
   ('libpulseaudio', nix_libpulseaudio),
   ('libpwquality', nix_libpwquality),
@@ -19390,6 +19439,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rich-toolkit', nix_rich_toolkit),
   ('riemann-c-client', nix_riemann_c_client),
   ('rinutils', nix_rinutils),
+  ('ripgrep', nix_ripgrep),
   ('rizin', nix_rizin),
   ('rjsmin', nix_rjsmin),
   ('rnnoise', nix_rnnoise),
