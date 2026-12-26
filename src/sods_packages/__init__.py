@@ -10249,17 +10249,24 @@ from sods_packages.imported.nix_guile_irregex import nix_guile_irregex
 from sods_packages.imported.nix_guile_json import nix_guile_json
 from sods_packages.imported.nix_guile_json_rpc import nix_guile_json_rpc
 from sods_packages.imported.nix_guile_lib import nix_guile_lib
+from sods_packages.imported.nix_guile_lsp_server import nix_guile_lsp_server
 from sods_packages.imported.nix_guile_lzlib import nix_guile_lzlib
 from sods_packages.imported.nix_guile_lzma import nix_guile_lzma
+from sods_packages.imported.nix_guile_mqtt import nix_guile_mqtt
+from sods_packages.imported.nix_guile_ncurses import nix_guile_ncurses
 from sods_packages.imported.nix_guile_opengl import nix_guile_opengl
 from sods_packages.imported.nix_guile_quickcheck import nix_guile_quickcheck
+from sods_packages.imported.nix_guile_reader import nix_guile_reader
+from sods_packages.imported.nix_guile_redis import nix_guile_redis
 from sods_packages.imported.nix_guile_sdl2 import nix_guile_sdl2
 from sods_packages.imported.nix_guile_semver import nix_guile_semver
+from sods_packages.imported.nix_guile_sjson import nix_guile_sjson
 from sods_packages.imported.nix_guile_sqlite3 import nix_guile_sqlite3
 from sods_packages.imported.nix_guile_srfi_145 import nix_guile_srfi_145
 from sods_packages.imported.nix_guile_srfi_180 import nix_guile_srfi_180
 from sods_packages.imported.nix_guile_ssh import nix_guile_ssh
 from sods_packages.imported.nix_guile_websocket import nix_guile_websocket
+from sods_packages.imported.nix_guile_xcb import nix_guile_xcb
 from sods_packages.imported.nix_guile_zlib import nix_guile_zlib
 from sods_packages.imported.nix_guile_zstd import nix_guile_zstd
 from sods_packages.imported.nix_guix import nix_guix
@@ -23951,17 +23958,24 @@ PACKAGES: Map[str, Package] = Map([
   ('guile-json', nix_guile_json),
   ('guile-json-rpc', nix_guile_json_rpc),
   ('guile-lib', nix_guile_lib),
+  ('guile-lsp-server', nix_guile_lsp_server),
   ('guile-lzlib', nix_guile_lzlib),
   ('guile-lzma', nix_guile_lzma),
+  ('guile-mqtt', nix_guile_mqtt),
+  ('guile-ncurses', nix_guile_ncurses),
   ('guile-opengl', nix_guile_opengl),
   ('guile-quickcheck', nix_guile_quickcheck),
+  ('guile-reader', nix_guile_reader),
+  ('guile-redis', nix_guile_redis),
   ('guile-sdl2', nix_guile_sdl2),
   ('guile-semver', nix_guile_semver),
+  ('guile-sjson', nix_guile_sjson),
   ('guile-sqlite3', nix_guile_sqlite3),
   ('guile-srfi-145', nix_guile_srfi_145),
   ('guile-srfi-180', nix_guile_srfi_180),
   ('guile-ssh', nix_guile_ssh),
   ('guile-websocket', nix_guile_websocket),
+  ('guile-xcb', nix_guile_xcb),
   ('guile-zlib', nix_guile_zlib),
   ('guile-zstd', nix_guile_zstd),
   ('guix', nix_guix),
