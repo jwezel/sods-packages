@@ -3917,6 +3917,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Humanizer_Core_zh_Hant"
   },
+  "HybridReverb2": {
+    "attr": "hybridreverb2",
+    "module": "nix_HybridReverb2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_HybridReverb2"
+  },
   "ICSharpCode.Decompiler": {
     "attr": "dependency:/nix/store/d7ybhkx4xgshvyy92fms9c89qa88q2za-ICSharpCode.Decompiler-7.1.0.6543.drv",
     "module": "nix_ICSharpCode_Decompiler",
@@ -68193,14 +68199,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hvt"
   },
+  "hw-probe": {
+    "attr": "hw-probe",
+    "module": "nix_hw_probe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hw_probe"
+  },
+  "hwatch": {
+    "attr": "hwatch",
+    "module": "nix_hwatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hwatch"
+  },
   "hwdata": {
-    "attr": "dependency:/nix/store/zpa98gzns5sfpafliqh0p9p69vp34j52-hwdata-0.413.drv",
+    "attr": "hwdata",
     "module": "nix_hwdata",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hwdata"
   },
+  "hwi": {
+    "attr": "hwi",
+    "module": "nix_hwi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hwi"
+  },
+  "hwinfo": {
+    "attr": "hwinfo",
+    "module": "nix_hwinfo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hwinfo"
+  },
   "hwloc": {
-    "attr": "dependency:/nix/store/slifksxrdc9542s82c27l7p8raga9m4i-hwloc-2.15.0.drv",
+    "attr": "hwloc",
     "module": "nix_hwloc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hwloc"
@@ -68211,11 +68241,116 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hwloc_2_2_0"
   },
+  "hx-lsp": {
+    "attr": "hx-lsp",
+    "module": "nix_hx_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hx_lsp"
+  },
+  "hxcpp": {
+    "attr": "hxcpp",
+    "module": "nix_hxcpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hxcpp"
+  },
   "hxd": {
     "attr": "dependency:/nix/store/1hy0fandk1a0s0kg556psnfg2qxm99w6-ocaml5.5.2-hxd-0.5.0.drv",
     "module": "nix_hxd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hxd"
+  },
+  "hxtools": {
+    "attr": "hxtools",
+    "module": "nix_hxtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hxtools"
+  },
+  "hy": {
+    "attr": "hy",
+    "module": "nix_hy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hy"
+  },
+  "hydra": {
+    "attr": "hydra",
+    "module": "nix_hydra",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydra"
+  },
+  "hydra-ad-hoc": {
+    "attr": "hydra-ad-hoc",
+    "module": "nix_hydra_ad_hoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydra_ad_hoc"
+  },
+  "hydra-ant-logger": {
+    "aliases": [
+      "hydraAntLogger"
+    ],
+    "attr": "hydra-ant-logger",
+    "module": "nix_hydra_ant_logger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydra_ant_logger"
+  },
+  "hydra-builder": {
+    "attr": "hydra-builder",
+    "module": "nix_hydra_builder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydra_builder"
+  },
+  "hydra-check": {
+    "attr": "hydra-check",
+    "module": "nix_hydra_check",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydra_check"
+  },
+  "hydra-cli": {
+    "attr": "hydra-cli",
+    "module": "nix_hydra_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydra_cli"
+  },
+  "hydra-evaluator": {
+    "attr": "hydra-evaluator",
+    "module": "nix_hydra_evaluator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydra_evaluator"
+  },
+  "hydra-queue-runner": {
+    "attr": "hydra-queue-runner",
+    "module": "nix_hydra_queue_runner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydra_queue_runner"
+  },
+  "hydra-ws": {
+    "attr": "hydra-ws",
+    "module": "nix_hydra_ws",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydra_ws"
+  },
+  "hydralauncher": {
+    "attr": "hydralauncher",
+    "module": "nix_hydralauncher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydralauncher"
+  },
+  "hydrapaper": {
+    "attr": "hydrapaper",
+    "module": "nix_hydrapaper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydrapaper"
+  },
+  "hydrasect": {
+    "attr": "hydrasect",
+    "module": "nix_hydrasect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydrasect"
+  },
+  "hydrogen": {
+    "attr": "hydrogen",
+    "module": "nix_hydrogen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hydrogen"
   },
   "hyperframe": {
     "attr": "dependency:/nix/store/8wsqfzv2jw4bhna6gp58vmpp4swwz5hn-python3.14-hyperframe-6.1.0.drv",
@@ -71436,6 +71571,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libhwy"
   },
+  "libhx": {
+    "attr": "dependency:/nix/store/s5zyd62mrc6vd8p0y35d6h3515saws1v-libhx-5.8.drv",
+    "module": "nix_libhx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libhx"
+  },
   "libiberty": {
     "attr": "dependency:/nix/store/lm1daq0nl9pi0d1mcfrms4r1rds9mn21-libiberty-16.2.0.drv",
     "module": "nix_libiberty",
@@ -73331,6 +73472,12 @@
     "module": "nix_libx11",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libx11"
+  },
+  "libx86emu": {
+    "attr": "dependency:/nix/store/d2ajan0ys0xvyjifmlida0v97diarial-libx86emu-3.7.drv",
+    "module": "nix_libx86emu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libx86emu"
   },
   "libxau": {
     "attr": "dependency:local/libxau-1.0.12",

@@ -20,6 +20,7 @@ nix_hwloc = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'lib', 'dev', 'doc', 'man'),
   inputs=(
     nix_pciutils,

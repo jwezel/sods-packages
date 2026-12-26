@@ -656,6 +656,7 @@ from sods_packages.imported.nix_Humanizer_Core_vi import nix_Humanizer_Core_vi
 from sods_packages.imported.nix_Humanizer_Core_zh_CN import nix_Humanizer_Core_zh_CN
 from sods_packages.imported.nix_Humanizer_Core_zh_Hans import nix_Humanizer_Core_zh_Hans
 from sods_packages.imported.nix_Humanizer_Core_zh_Hant import nix_Humanizer_Core_zh_Hant
+from sods_packages.imported.nix_HybridReverb2 import nix_HybridReverb2
 from sods_packages.imported.nix_ICSharpCode_Decompiler import nix_ICSharpCode_Decompiler
 from sods_packages.imported.nix_ILRepack_Lib import nix_ILRepack_Lib
 from sods_packages.imported.nix_IO_All import nix_IO_All
@@ -11124,10 +11125,31 @@ from sods_packages.imported.nix_hut import nix_hut
 from sods_packages.imported.nix_hvac import nix_hvac
 from sods_packages.imported.nix_hvm import nix_hvm
 from sods_packages.imported.nix_hvt import nix_hvt
+from sods_packages.imported.nix_hw_probe import nix_hw_probe
+from sods_packages.imported.nix_hwatch import nix_hwatch
 from sods_packages.imported.nix_hwdata import nix_hwdata
+from sods_packages.imported.nix_hwi import nix_hwi
+from sods_packages.imported.nix_hwinfo import nix_hwinfo
 from sods_packages.imported.nix_hwloc import nix_hwloc
 from sods_packages.imported.nix_hwloc_2_2_0 import nix_hwloc_2_2_0
+from sods_packages.imported.nix_hx_lsp import nix_hx_lsp
+from sods_packages.imported.nix_hxcpp import nix_hxcpp
 from sods_packages.imported.nix_hxd import nix_hxd
+from sods_packages.imported.nix_hxtools import nix_hxtools
+from sods_packages.imported.nix_hy import nix_hy
+from sods_packages.imported.nix_hydra import nix_hydra
+from sods_packages.imported.nix_hydra_ad_hoc import nix_hydra_ad_hoc
+from sods_packages.imported.nix_hydra_ant_logger import nix_hydra_ant_logger
+from sods_packages.imported.nix_hydra_builder import nix_hydra_builder
+from sods_packages.imported.nix_hydra_check import nix_hydra_check
+from sods_packages.imported.nix_hydra_cli import nix_hydra_cli
+from sods_packages.imported.nix_hydra_evaluator import nix_hydra_evaluator
+from sods_packages.imported.nix_hydra_queue_runner import nix_hydra_queue_runner
+from sods_packages.imported.nix_hydra_ws import nix_hydra_ws
+from sods_packages.imported.nix_hydralauncher import nix_hydralauncher
+from sods_packages.imported.nix_hydrapaper import nix_hydrapaper
+from sods_packages.imported.nix_hydrasect import nix_hydrasect
+from sods_packages.imported.nix_hydrogen import nix_hydrogen
 from sods_packages.imported.nix_hyperframe import nix_hyperframe
 from sods_packages.imported.nix_hyperlink import nix_hyperlink
 from sods_packages.imported.nix_hyphanet import nix_hyphanet
@@ -11664,6 +11686,7 @@ from sods_packages.imported.nix_libheif import nix_libheif
 from sods_packages.imported.nix_libhighscore import nix_libhighscore
 from sods_packages.imported.nix_libhubbub import nix_libhubbub
 from sods_packages.imported.nix_libhwy import nix_libhwy
+from sods_packages.imported.nix_libhx import nix_libhx
 from sods_packages.imported.nix_libiberty import nix_libiberty
 from sods_packages.imported.nix_libical import nix_libical
 from sods_packages.imported.nix_libice import nix_libice
@@ -11980,6 +12003,7 @@ from sods_packages.imported.nix_libwpg import nix_libwpg
 from sods_packages.imported.nix_libwps import nix_libwps
 from sods_packages.imported.nix_libwww_perl import nix_libwww_perl
 from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libx86emu import nix_libx86emu
 from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_libxaw import nix_libxaw
 from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
@@ -15264,6 +15288,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Humanizer.Core.zh-CN', nix_Humanizer_Core_zh_CN),
   ('Humanizer.Core.zh-Hans', nix_Humanizer_Core_zh_Hans),
   ('Humanizer.Core.zh-Hant', nix_Humanizer_Core_zh_Hant),
+  ('HybridReverb2', nix_HybridReverb2),
   ('ICSharpCode.Decompiler', nix_ICSharpCode_Decompiler),
   ('ILRepack.Lib', nix_ILRepack_Lib),
   ('IO-All', nix_IO_All),
@@ -25732,10 +25757,31 @@ PACKAGES: Map[str, Package] = Map([
   ('hvac', nix_hvac),
   ('hvm', nix_hvm),
   ('hvt', nix_hvt),
+  ('hw-probe', nix_hw_probe),
+  ('hwatch', nix_hwatch),
   ('hwdata', nix_hwdata),
+  ('hwi', nix_hwi),
+  ('hwinfo', nix_hwinfo),
   ('hwloc', nix_hwloc),
   ('hwloc-2.2.0', nix_hwloc_2_2_0),
+  ('hx-lsp', nix_hx_lsp),
+  ('hxcpp', nix_hxcpp),
   ('hxd', nix_hxd),
+  ('hxtools', nix_hxtools),
+  ('hy', nix_hy),
+  ('hydra', nix_hydra),
+  ('hydra-ad-hoc', nix_hydra_ad_hoc),
+  ('hydra-ant-logger', nix_hydra_ant_logger),
+  ('hydra-builder', nix_hydra_builder),
+  ('hydra-check', nix_hydra_check),
+  ('hydra-cli', nix_hydra_cli),
+  ('hydra-evaluator', nix_hydra_evaluator),
+  ('hydra-queue-runner', nix_hydra_queue_runner),
+  ('hydra-ws', nix_hydra_ws),
+  ('hydralauncher', nix_hydralauncher),
+  ('hydrapaper', nix_hydrapaper),
+  ('hydrasect', nix_hydrasect),
+  ('hydrogen', nix_hydrogen),
   ('hyperframe', nix_hyperframe),
   ('hyperlink', nix_hyperlink),
   ('hyphanet', nix_hyphanet),
@@ -26272,6 +26318,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libhighscore', nix_libhighscore),
   ('libhubbub', nix_libhubbub),
   ('libhwy', nix_libhwy),
+  ('libhx', nix_libhx),
   ('libiberty', nix_libiberty),
   ('libical', nix_libical),
   ('libice', nix_libice),
@@ -26588,6 +26635,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libwps', nix_libwps),
   ('libwww-perl', nix_libwww_perl),
   ('libx11', nix_libx11),
+  ('libx86emu', nix_libx86emu),
   ('libxau', nix_libxau),
   ('libxaw', nix_libxaw),
   ('libxaw3d', nix_libxaw3d),

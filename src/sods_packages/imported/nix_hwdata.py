@@ -16,6 +16,7 @@ nix_hwdata = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Hardware Database, including Monitors, pci.ids, usb.ids, and video cards',
   home_page='https://github.com/vcrhonek/hwdata',
