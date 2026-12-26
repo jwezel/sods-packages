@@ -3457,6 +3457,7 @@ from sods_packages.imported.nix_avrdude import nix_avrdude
 from sods_packages.imported.nix_avrdudess import nix_avrdudess
 from sods_packages.imported.nix_avro import nix_avro
 from sods_packages.imported.nix_avro_c import nix_avro_c
+from sods_packages.imported.nix_avro_c import nix_avro_c
 from sods_packages.imported.nix_avro_tools import nix_avro_tools
 from sods_packages.imported.nix_avy import nix_avy
 from sods_packages.imported.nix_aw_watcher_steam import nix_aw_watcher_steam
@@ -8430,6 +8431,7 @@ from sods_packages.imported.nix_fil_plugins import nix_fil_plugins
 from sods_packages.imported.nix_file_embed import nix_file_embed
 from sods_packages.imported.nix_file_roller import nix_file_roller
 from sods_packages.imported.nix_file_picker import nix_file_picker
+from sods_packages.imported.nix_file_picker_10_3_10 import nix_file_picker_10_3_10
 from sods_packages.imported.nix_filebeat import nix_filebeat
 from sods_packages.imported.nix_filebench import nix_filebench
 from sods_packages.imported.nix_filebot import nix_filebot
@@ -8677,6 +8679,7 @@ from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
 from sods_packages.imported.nix_flutter_secure_storage_linux import nix_flutter_secure_storage_linux
 from sods_packages.imported.nix_flutter_wrapped import nix_flutter_wrapped
 from sods_packages.imported.nix_flutter_rust_bridge_codegen import nix_flutter_rust_bridge_codegen
+from sods_packages.imported.nix_flutter_volume_controller import nix_flutter_volume_controller
 from sods_packages.imported.nix_fluux_messenger import nix_fluux_messenger
 from sods_packages.imported.nix_fluvio_cli import nix_fluvio_cli
 from sods_packages.imported.nix_flux import nix_flux
@@ -12743,10 +12746,35 @@ from sods_packages.imported.nix_katriawm import nix_katriawm
 from sods_packages.imported.nix_katvan import nix_katvan
 from sods_packages.imported.nix_kaufkauflist import nix_kaufkauflist
 from sods_packages.imported.nix_kauth import nix_kauth
+from sods_packages.imported.nix_kavita import nix_kavita
+from sods_packages.imported.nix_kawa import nix_kawa
+from sods_packages.imported.nix_kawkab_mono import nix_kawkab_mono
+from sods_packages.imported.nix_kazam import nix_kazam
 from sods_packages.imported.nix_kazoo import nix_kazoo
+from sods_packages.imported.nix_kazumi import nix_kazumi
+from sods_packages.imported.nix_kazv import nix_kazv
+from sods_packages.imported.nix_kb import nix_kb
 from sods_packages.imported.nix_kbd import nix_kbd
+from sods_packages.imported.nix_kbd_ergol import nix_kbd_ergol
+from sods_packages.imported.nix_kbd_vlock import nix_kbd_vlock
+from sods_packages.imported.nix_kbdd import nix_kbdd
+from sods_packages.imported.nix_kbdlight import nix_kbdlight
+from sods_packages.imported.nix_kbfs import nix_kbfs
+from sods_packages.imported.nix_kbld import nix_kbld
 from sods_packages.imported.nix_kbookmarks import nix_kbookmarks
+from sods_packages.imported.nix_kbs2 import nix_kbs2
+from sods_packages.imported.nix_kbst import nix_kbst
+from sods_packages.imported.nix_kbt import nix_kbt
 from sods_packages.imported.nix_kcalendarcore import nix_kcalendarcore
+from sods_packages.imported.nix_kcat import nix_kcat
+from sods_packages.imported.nix_kcc import nix_kcc
+from sods_packages.imported.nix_kcgi import nix_kcgi
+from sods_packages.imported.nix_kchat import nix_kchat
+from sods_packages.imported.nix_kcl import nix_kcl
+from sods_packages.imported.nix_kcl_kafka import nix_kcl_kafka
+from sods_packages.imported.nix_kcl_language_server import nix_kcl_language_server
+from sods_packages.imported.nix_kclvm import nix_kclvm
+from sods_packages.imported.nix_kclvm_cli import nix_kclvm_cli
 from sods_packages.imported.nix_kcmutils import nix_kcmutils
 from sods_packages.imported.nix_kcodecs import nix_kcodecs
 from sods_packages.imported.nix_kcolorscheme import nix_kcolorscheme
@@ -12842,6 +12870,7 @@ from sods_packages.imported.nix_kytea import nix_kytea
 from sods_packages.imported.nix_kyua import nix_kyua
 from sods_packages.imported.nix_ladspa_header import nix_ladspa_header
 from sods_packages.imported.nix_ladspa_sdk import nix_ladspa_sdk
+from sods_packages.imported.nix_lager import nix_lager
 from sods_packages.imported.nix_lambda_term import nix_lambda_term
 from sods_packages.imported.nix_lambdasoup import nix_lambdasoup
 from sods_packages.imported.nix_lame import nix_lame
@@ -12981,6 +13010,7 @@ from sods_packages.imported.nix_libconfig import nix_libconfig
 from sods_packages.imported.nix_libconfuse import nix_libconfuse
 from sods_packages.imported.nix_libcorrect import nix_libcorrect
 from sods_packages.imported.nix_libcpr import nix_libcpr
+from sods_packages.imported.nix_libcpr_1_10_5 import nix_libcpr_1_10_5
 from sods_packages.imported.nix_libcpuid import nix_libcpuid
 from sods_packages.imported.nix_libcss import nix_libcss
 from sods_packages.imported.nix_libcst import nix_libcst
@@ -13113,6 +13143,7 @@ from sods_packages.imported.nix_libhangul import nix_libhangul
 from sods_packages.imported.nix_libharu import nix_libharu
 from sods_packages.imported.nix_libheif import nix_libheif
 from sods_packages.imported.nix_libhighscore import nix_libhighscore
+from sods_packages.imported.nix_libhttpserver import nix_libhttpserver
 from sods_packages.imported.nix_libhubbub import nix_libhubbub
 from sods_packages.imported.nix_libhwy import nix_libhwy
 from sods_packages.imported.nix_libhx import nix_libhx
@@ -13158,6 +13189,7 @@ from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libjuice import nix_libjuice
 from sods_packages.imported.nix_libjxl import nix_libjxl
 from sods_packages.imported.nix_libkate import nix_libkate
+from sods_packages.imported.nix_libkazv import nix_libkazv
 from sods_packages.imported.nix_libkexiv2 import nix_libkexiv2
 from sods_packages.imported.nix_libkrun import nix_libkrun
 from sods_packages.imported.nix_libkrunfw import nix_libkrunfw
@@ -13341,6 +13373,7 @@ from sods_packages.imported.nix_libseccomp import nix_libseccomp
 from sods_packages.imported.nix_libsecret import nix_libsecret
 from sods_packages.imported.nix_libselinux import nix_libselinux
 from sods_packages.imported.nix_libsepol import nix_libsepol
+from sods_packages.imported.nix_libserdes import nix_libserdes
 from sods_packages.imported.nix_libserialport import nix_libserialport
 from sods_packages.imported.nix_libshout import nix_libshout
 from sods_packages.imported.nix_libshumate import nix_libshumate
@@ -13706,6 +13739,7 @@ from sods_packages.imported.nix_mdx_truly_sane_lists import nix_mdx_truly_sane_l
 from sods_packages.imported.nix_mecab import nix_mecab
 from sods_packages.imported.nix_medfile import nix_medfile
 from sods_packages.imported.nix_media_kit import nix_media_kit
+from sods_packages.imported.nix_media_kit_1_1_11 import nix_media_kit_1_1_11
 from sods_packages.imported.nix_media_kit_1_2_0 import nix_media_kit_1_2_0
 from sods_packages.imported.nix_media_kit_1_2_6 import nix_media_kit_1_2_6
 from sods_packages.imported.nix_media_kit_libs_linux import nix_media_kit_libs_linux
@@ -15944,6 +15978,7 @@ from sods_packages.imported.nix_vncdotool import nix_vncdotool
 from sods_packages.imported.nix_vo_aacenc import nix_vo_aacenc
 from sods_packages.imported.nix_vo_amrwbenc import nix_vo_amrwbenc
 from sods_packages.imported.nix_vobject import nix_vobject
+from sods_packages.imported.nix_vodozemac_bindings_cpp import nix_vodozemac_bindings_cpp
 from sods_packages.imported.nix_void import nix_void
 from sods_packages.imported.nix_volk import nix_volk
 from sods_packages.imported.nix_volk_3_2_0 import nix_volk_3_2_0
@@ -16253,6 +16288,7 @@ from sods_packages.imported.nix_zopfli import nix_zopfli
 from sods_packages.imported.nix_zpaq import nix_zpaq
 from sods_packages.imported.nix_zsh import nix_zsh
 from sods_packages.imported.nix_zstandard import nix_zstandard
+from sods_packages.imported.nix_zug import nix_zug
 from sods_packages.imported.nix_zulu_ca_fx_jdk import nix_zulu_ca_fx_jdk
 from sods_packages.imported.nix_zulu_ca_jdk import nix_zulu_ca_jdk
 from sods_packages.imported.nix_zvbi import nix_zvbi
@@ -19715,6 +19751,7 @@ PACKAGES: Map[str, Package] = Map([
   ('avrdude', nix_avrdude),
   ('avrdudess', nix_avrdudess),
   ('avro', nix_avro),
+  ('avro-c', nix_avro_c),
   ('avro-c++', nix_avro_c),
   ('avro-tools', nix_avro_tools),
   ('avy', nix_avy),
@@ -24689,6 +24726,7 @@ PACKAGES: Map[str, Package] = Map([
   ('file-embed', nix_file_embed),
   ('file-roller', nix_file_roller),
   ('file_picker', nix_file_picker),
+  ('file_picker-10.3.10', nix_file_picker_10_3_10),
   ('filebeat', nix_filebeat),
   ('filebench', nix_filebench),
   ('filebot', nix_filebot),
@@ -24936,6 +24974,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flutter-secure-storage-linux', nix_flutter_secure_storage_linux),
   ('flutter-wrapped', nix_flutter_wrapped),
   ('flutter_rust_bridge_codegen', nix_flutter_rust_bridge_codegen),
+  ('flutter_volume_controller', nix_flutter_volume_controller),
   ('fluux-messenger', nix_fluux_messenger),
   ('fluvio-cli', nix_fluvio_cli),
   ('flux', nix_flux),
@@ -29002,10 +29041,35 @@ PACKAGES: Map[str, Package] = Map([
   ('katvan', nix_katvan),
   ('kaufkauflist', nix_kaufkauflist),
   ('kauth', nix_kauth),
+  ('kavita', nix_kavita),
+  ('kawa', nix_kawa),
+  ('kawkab-mono', nix_kawkab_mono),
+  ('kazam', nix_kazam),
   ('kazoo', nix_kazoo),
+  ('kazumi', nix_kazumi),
+  ('kazv', nix_kazv),
+  ('kb', nix_kb),
   ('kbd', nix_kbd),
+  ('kbd-ergol', nix_kbd_ergol),
+  ('kbd-vlock', nix_kbd_vlock),
+  ('kbdd', nix_kbdd),
+  ('kbdlight', nix_kbdlight),
+  ('kbfs', nix_kbfs),
+  ('kbld', nix_kbld),
   ('kbookmarks', nix_kbookmarks),
+  ('kbs2', nix_kbs2),
+  ('kbst', nix_kbst),
+  ('kbt', nix_kbt),
   ('kcalendarcore', nix_kcalendarcore),
+  ('kcat', nix_kcat),
+  ('kcc', nix_kcc),
+  ('kcgi', nix_kcgi),
+  ('kchat', nix_kchat),
+  ('kcl', nix_kcl),
+  ('kcl-kafka', nix_kcl_kafka),
+  ('kcl-language-server', nix_kcl_language_server),
+  ('kclvm', nix_kclvm),
+  ('kclvm_cli', nix_kclvm_cli),
   ('kcmutils', nix_kcmutils),
   ('kcodecs', nix_kcodecs),
   ('kcolorscheme', nix_kcolorscheme),
@@ -29101,6 +29165,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kyua', nix_kyua),
   ('ladspa-header', nix_ladspa_header),
   ('ladspa-sdk', nix_ladspa_sdk),
+  ('lager', nix_lager),
   ('lambda-term', nix_lambda_term),
   ('lambdasoup', nix_lambdasoup),
   ('lame', nix_lame),
@@ -29240,6 +29305,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libconfuse', nix_libconfuse),
   ('libcorrect', nix_libcorrect),
   ('libcpr', nix_libcpr),
+  ('libcpr-1.10.5', nix_libcpr_1_10_5),
   ('libcpuid', nix_libcpuid),
   ('libcss', nix_libcss),
   ('libcst', nix_libcst),
@@ -29372,6 +29438,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libharu', nix_libharu),
   ('libheif', nix_libheif),
   ('libhighscore', nix_libhighscore),
+  ('libhttpserver', nix_libhttpserver),
   ('libhubbub', nix_libhubbub),
   ('libhwy', nix_libhwy),
   ('libhx', nix_libhx),
@@ -29417,6 +29484,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libjuice', nix_libjuice),
   ('libjxl', nix_libjxl),
   ('libkate', nix_libkate),
+  ('libkazv', nix_libkazv),
   ('libkexiv2', nix_libkexiv2),
   ('libkrun', nix_libkrun),
   ('libkrunfw', nix_libkrunfw),
@@ -29600,6 +29668,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libsecret', nix_libsecret),
   ('libselinux', nix_libselinux),
   ('libsepol', nix_libsepol),
+  ('libserdes', nix_libserdes),
   ('libserialport', nix_libserialport),
   ('libshout', nix_libshout),
   ('libshumate', nix_libshumate),
@@ -29965,6 +30034,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mecab', nix_mecab),
   ('medfile', nix_medfile),
   ('media_kit', nix_media_kit),
+  ('media_kit-1.1.11', nix_media_kit_1_1_11),
   ('media_kit-1.2.0', nix_media_kit_1_2_0),
   ('media_kit-1.2.6', nix_media_kit_1_2_6),
   ('media_kit_libs_linux', nix_media_kit_libs_linux),
@@ -32203,6 +32273,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vo-aacenc', nix_vo_aacenc),
   ('vo-amrwbenc', nix_vo_amrwbenc),
   ('vobject', nix_vobject),
+  ('vodozemac-bindings-cpp', nix_vodozemac_bindings_cpp),
   ('void', nix_void),
   ('volk', nix_volk),
   ('volk-3.2.0', nix_volk_3_2_0),
@@ -32512,6 +32583,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zpaq', nix_zpaq),
   ('zsh', nix_zsh),
   ('zstandard', nix_zstandard),
+  ('zug', nix_zug),
   ('zulu-ca-fx-jdk', nix_zulu_ca_fx_jdk),
   ('zulu-ca-jdk', nix_zulu_ca_jdk),
   ('zvbi', nix_zvbi),
