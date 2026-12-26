@@ -9,11 +9,11 @@ from sods_packages.imported.nix_glfw import nix_glfw
 
 nix_imgui = package(
   name='imgui',
-  version='1.91.3',
+  version='1.93.0',
   source=origin(
     name='source',
-    sha256='19iqdfbvncds85ss0xw50xr12nm1i3rhp39sjw4yyxpjp7i37217',
-    url='https://github.com/ocornut/imgui/archive/refs/tags/v1.91.3.tar.gz',
+    sha256='0lfr533ddijm74mik78xyra3qxz9iacx1g76knvc1vv59rxxjaj9',
+    url='https://github.com/ocornut/imgui/archive/refs/tags/v1.93.0.tar.gz',
     recursive=True,
     directory=True,
   ),
