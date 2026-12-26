@@ -77689,11 +77689,89 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kaldi"
   },
+  "kaledis": {
+    "attr": "kaledis",
+    "module": "nix_kaledis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kaledis"
+  },
   "kaleido": {
     "attr": "dependency:/nix/store/2v4k8cs8mi6dsfb1yr5g47z195qnawz3-python3.14-kaleido-0.2.1.drv",
     "module": "nix_kaleido",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kaleido"
+  },
+  "kalibrate-hackrf": {
+    "attr": "kalibrate-hackrf",
+    "module": "nix_kalibrate_hackrf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kalibrate_hackrf"
+  },
+  "kalibrate-rtl": {
+    "attr": "kalibrate-rtl",
+    "module": "nix_kalibrate_rtl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kalibrate_rtl"
+  },
+  "kalign": {
+    "attr": "kalign",
+    "module": "nix_kalign",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kalign"
+  },
+  "kalker": {
+    "attr": "kalker",
+    "module": "nix_kalker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kalker"
+  },
+  "kallisto": {
+    "attr": "kallisto",
+    "module": "nix_kallisto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kallisto"
+  },
+  "kamailio": {
+    "attr": "kamailio",
+    "module": "nix_kamailio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kamailio"
+  },
+  "kamal": {
+    "attr": "kamal",
+    "module": "nix_kamal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kamal"
+  },
+  "kamal-proxy": {
+    "attr": "kamal-proxy",
+    "module": "nix_kamal_proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kamal_proxy"
+  },
+  "kamid": {
+    "attr": "kamid",
+    "module": "nix_kamid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kamid"
+  },
+  "kamilalisp": {
+    "attr": "kamilalisp",
+    "module": "nix_kamilalisp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kamilalisp"
+  },
+  "kaminpar": {
+    "attr": "kaminpar",
+    "module": "nix_kaminpar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kaminpar"
+  },
+  "kamp": {
+    "attr": "kamp",
+    "module": "nix_kamp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kamp"
   },
   "kan-extensions": {
     "attr": "dependency:/nix/store/14nfrvsy4ggcam2h9ix9h0d25kb3pj67-kan-extensions-5.2.8.drv",
@@ -77701,17 +77779,86 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kan_extensions"
   },
+  "kana": {
+    "attr": "kana",
+    "module": "nix_kana",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kana"
+  },
+  "kanagawa-icon-theme": {
+    "attr": "kanagawa-icon-theme",
+    "module": "nix_kanagawa_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kanagawa_icon_theme"
+  },
+  "kanarenshu": {
+    "attr": "kanarenshu",
+    "module": "nix_kanarenshu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kanarenshu"
+  },
+  "kanata": {
+    "aliases": [
+      "kanata-with-cmd"
+    ],
+    "attr": "kanata",
+    "module": "nix_kanata",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kanata"
+  },
   "kanata-config-aekeynox": {
-    "attr": "arsenik",
+    "attr": "kanata-config-aekeynox",
     "module": "nix_kanata_config_aekeynox",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kanata_config_aekeynox"
+  },
+  "kanban": {
+    "attr": "kanban",
+    "module": "nix_kanban",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kanban"
+  },
+  "kanboard": {
+    "attr": "kanboard",
+    "module": "nix_kanboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kanboard"
+  },
+  "kando": {
+    "attr": "kando",
+    "module": "nix_kando",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kando"
+  },
+  "kangaru": {
+    "attr": "kangaru",
+    "module": "nix_kangaru",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kangaru"
+  },
+  "kanha": {
+    "attr": "kanha",
+    "module": "nix_kanha",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kanha"
+  },
+  "kanidm-provision": {
+    "attr": "kanidm-provision",
+    "module": "nix_kanidm_provision",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kanidm_provision"
   },
   "karchive": {
     "attr": "dependency:/nix/store/dp2xzv1qzx3hdajgv453idbniqgk8sj0-karchive-6.33.0.drv",
     "module": "nix_karchive",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_karchive"
+  },
+  "kassert": {
+    "attr": "dependency:/nix/store/6nn45hhrcnrhybmkn1bqm1nqhi7i89ns-kassert-0.2.2.drv",
+    "module": "nix_kassert",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kassert"
   },
   "kauth": {
     "attr": "dependency:/nix/store/j6hhs39m8r0mw7ain6adsyxws160rl86-kauth-6.33.0.drv",

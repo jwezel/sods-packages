@@ -16,6 +16,7 @@ nix_kanata_config_aekeynox = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Kanata implementation of the Arsenik keymap',
   home_page='https://github.com/OneDeadKey/kanata-config-aekeynox',

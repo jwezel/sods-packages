@@ -12667,10 +12667,34 @@ from sods_packages.imported.nix_kakoune_unwrapped import nix_kakoune_unwrapped
 from sods_packages.imported.nix_kakoune_cr import nix_kakoune_cr
 from sods_packages.imported.nix_kalamine import nix_kalamine
 from sods_packages.imported.nix_kaldi import nix_kaldi
+from sods_packages.imported.nix_kaledis import nix_kaledis
 from sods_packages.imported.nix_kaleido import nix_kaleido
+from sods_packages.imported.nix_kalibrate_hackrf import nix_kalibrate_hackrf
+from sods_packages.imported.nix_kalibrate_rtl import nix_kalibrate_rtl
+from sods_packages.imported.nix_kalign import nix_kalign
+from sods_packages.imported.nix_kalker import nix_kalker
+from sods_packages.imported.nix_kallisto import nix_kallisto
+from sods_packages.imported.nix_kamailio import nix_kamailio
+from sods_packages.imported.nix_kamal import nix_kamal
+from sods_packages.imported.nix_kamal_proxy import nix_kamal_proxy
+from sods_packages.imported.nix_kamid import nix_kamid
+from sods_packages.imported.nix_kamilalisp import nix_kamilalisp
+from sods_packages.imported.nix_kaminpar import nix_kaminpar
+from sods_packages.imported.nix_kamp import nix_kamp
 from sods_packages.imported.nix_kan_extensions import nix_kan_extensions
+from sods_packages.imported.nix_kana import nix_kana
+from sods_packages.imported.nix_kanagawa_icon_theme import nix_kanagawa_icon_theme
+from sods_packages.imported.nix_kanarenshu import nix_kanarenshu
+from sods_packages.imported.nix_kanata import nix_kanata
 from sods_packages.imported.nix_kanata_config_aekeynox import nix_kanata_config_aekeynox
+from sods_packages.imported.nix_kanban import nix_kanban
+from sods_packages.imported.nix_kanboard import nix_kanboard
+from sods_packages.imported.nix_kando import nix_kando
+from sods_packages.imported.nix_kangaru import nix_kangaru
+from sods_packages.imported.nix_kanha import nix_kanha
+from sods_packages.imported.nix_kanidm_provision import nix_kanidm_provision
 from sods_packages.imported.nix_karchive import nix_karchive
+from sods_packages.imported.nix_kassert import nix_kassert
 from sods_packages.imported.nix_kauth import nix_kauth
 from sods_packages.imported.nix_kazoo import nix_kazoo
 from sods_packages.imported.nix_kbd import nix_kbd
@@ -28825,10 +28849,34 @@ PACKAGES: Map[str, Package] = Map([
   ('kakoune.cr', nix_kakoune_cr),
   ('kalamine', nix_kalamine),
   ('kaldi', nix_kaldi),
+  ('kaledis', nix_kaledis),
   ('kaleido', nix_kaleido),
+  ('kalibrate-hackrf', nix_kalibrate_hackrf),
+  ('kalibrate-rtl', nix_kalibrate_rtl),
+  ('kalign', nix_kalign),
+  ('kalker', nix_kalker),
+  ('kallisto', nix_kallisto),
+  ('kamailio', nix_kamailio),
+  ('kamal', nix_kamal),
+  ('kamal-proxy', nix_kamal_proxy),
+  ('kamid', nix_kamid),
+  ('kamilalisp', nix_kamilalisp),
+  ('kaminpar', nix_kaminpar),
+  ('kamp', nix_kamp),
   ('kan-extensions', nix_kan_extensions),
+  ('kana', nix_kana),
+  ('kanagawa-icon-theme', nix_kanagawa_icon_theme),
+  ('kanarenshu', nix_kanarenshu),
+  ('kanata', nix_kanata),
   ('kanata-config-aekeynox', nix_kanata_config_aekeynox),
+  ('kanban', nix_kanban),
+  ('kanboard', nix_kanboard),
+  ('kando', nix_kando),
+  ('kangaru', nix_kangaru),
+  ('kanha', nix_kanha),
+  ('kanidm-provision', nix_kanidm_provision),
   ('karchive', nix_karchive),
+  ('kassert', nix_kassert),
   ('kauth', nix_kauth),
   ('kazoo', nix_kazoo),
   ('kbd', nix_kbd),
