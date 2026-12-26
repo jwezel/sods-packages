@@ -62073,6 +62073,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_graphicsmagick"
   },
+  "graphicsmagick-imagemagick-compat": {
+    "attr": "graphicsmagick-imagemagick-compat",
+    "module": "nix_graphicsmagick_imagemagick_compat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_graphicsmagick_imagemagick_compat"
+  },
   "graphify": {
     "attr": "graphify",
     "module": "nix_graphify",

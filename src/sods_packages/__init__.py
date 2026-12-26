@@ -10124,6 +10124,7 @@ from sods_packages.imported.nix_graphest import nix_graphest
 from sods_packages.imported.nix_graphhopper import nix_graphhopper
 from sods_packages.imported.nix_graphics import nix_graphics
 from sods_packages.imported.nix_graphicsmagick import nix_graphicsmagick
+from sods_packages.imported.nix_graphicsmagick_imagemagick_compat import nix_graphicsmagick_imagemagick_compat
 from sods_packages.imported.nix_graphify import nix_graphify
 from sods_packages.imported.nix_graphinder import nix_graphinder
 from sods_packages.imported.nix_graphite import nix_graphite
@@ -24456,6 +24457,7 @@ PACKAGES: Map[str, Package] = Map([
   ('graphhopper', nix_graphhopper),
   ('graphics', nix_graphics),
   ('graphicsmagick', nix_graphicsmagick),
+  ('graphicsmagick-imagemagick-compat', nix_graphicsmagick_imagemagick_compat),
   ('graphify', nix_graphify),
   ('graphinder', nix_graphinder),
   ('graphite', nix_graphite),
