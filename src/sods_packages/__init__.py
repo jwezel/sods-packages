@@ -12941,6 +12941,7 @@ from sods_packages.imported.nix_keybinder3 import nix_keybinder3
 from sods_packages.imported.nix_keyboard_layout_editor import nix_keyboard_layout_editor
 from sods_packages.imported.nix_keycard_cli import nix_keycard_cli
 from sods_packages.imported.nix_keychain import nix_keychain
+from sods_packages.imported.nix_keychron_udev_rules import nix_keychron_udev_rules
 from sods_packages.imported.nix_keycloak import nix_keycloak
 from sods_packages.imported.nix_keycloak_config_cli import nix_keycloak_config_cli
 from sods_packages.imported.nix_keyd import nix_keyd
@@ -29798,6 +29799,7 @@ PACKAGES: Map[str, Package] = Map([
   ('keyboard-layout-editor', nix_keyboard_layout_editor),
   ('keycard-cli', nix_keycard_cli),
   ('keychain', nix_keychain),
+  ('keychron-udev-rules', nix_keychron_udev_rules),
   ('keycloak', nix_keycloak),
   ('keycloak-config-cli', nix_keycloak_config_cli),
   ('keyd', nix_keyd),
