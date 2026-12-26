@@ -1615,6 +1615,7 @@ from sods_packages.imported.nix_Prism_Events import nix_Prism_Events
 from sods_packages.imported.nix_Proc_Daemon import nix_Proc_Daemon
 from sods_packages.imported.nix_Proc_PID_File import nix_Proc_PID_File
 from sods_packages.imported.nix_Proc_ProcessTable import nix_Proc_ProcessTable
+from sods_packages.imported.nix_PyF import nix_PyF
 from sods_packages.imported.nix_QRCoder import nix_QRCoder
 from sods_packages.imported.nix_Quartz import nix_Quartz
 from sods_packages.imported.nix_Quartz_Extensions_DependencyInjection import nix_Quartz_Extensions_DependencyInjection
@@ -7652,6 +7653,7 @@ from sods_packages.imported.nix_egypt import nix_egypt
 from sods_packages.imported.nix_eiciel import nix_eiciel
 from sods_packages.imported.nix_eid_mw import nix_eid_mw
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_eigen_5_0_1 import nix_eigen_5_0_1
 from sods_packages.imported.nix_eigenlayer import nix_eigenlayer
 from sods_packages.imported.nix_eigenmath import nix_eigenmath
 from sods_packages.imported.nix_eigenrand import nix_eigenrand
@@ -13171,13 +13173,37 @@ from sods_packages.imported.nix_kphotoalbum import nix_kphotoalbum
 from sods_packages.imported.nix_kpipewire import nix_kpipewire
 from sods_packages.imported.nix_kplex import nix_kplex
 from sods_packages.imported.nix_kpmcore import nix_kpmcore
+from sods_packages.imported.nix_kpt import nix_kpt
 from sods_packages.imported.nix_kpty import nix_kpty
+from sods_packages.imported.nix_kpx import nix_kpx
 from sods_packages.imported.nix_kquickcharts import nix_kquickcharts
 from sods_packages.imported.nix_kquickimageeditor import nix_kquickimageeditor
+from sods_packages.imported.nix_kr106 import nix_kr106
+from sods_packages.imported.nix_krabby import nix_krabby
+from sods_packages.imported.nix_kraft import nix_kraft
+from sods_packages.imported.nix_krakatau2 import nix_krakatau2
+from sods_packages.imported.nix_krakenx import nix_krakenx
+from sods_packages.imported.nix_kramdown_asciidoc import nix_kramdown_asciidoc
+from sods_packages.imported.nix_krane import nix_krane
+from sods_packages.imported.nix_krank import nix_krank
+from sods_packages.imported.nix_krankerl import nix_krankerl
+from sods_packages.imported.nix_krapslog import nix_krapslog
+from sods_packages.imported.nix_kratos import nix_kratos
 from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_krbjack import nix_krbjack
+from sods_packages.imported.nix_krelay import nix_krelay
+from sods_packages.imported.nix_krename import nix_krename
+from sods_packages.imported.nix_krep import nix_krep
+from sods_packages.imported.nix_krew import nix_krew
+from sods_packages.imported.nix_kreya import nix_kreya
+from sods_packages.imported.nix_krill import nix_krill
+from sods_packages.imported.nix_krillinai import nix_krillinai
+from sods_packages.imported.nix_kristall import nix_kristall
+from sods_packages.imported.nix_krita import nix_krita
 from sods_packages.imported.nix_kronosnet import nix_kronosnet
 from sods_packages.imported.nix_krunner import nix_krunner
 from sods_packages.imported.nix_kscreenlocker import nix_kscreenlocker
+from sods_packages.imported.nix_kseexpr import nix_kseexpr
 from sods_packages.imported.nix_kservice import nix_kservice
 from sods_packages.imported.nix_ksh import nix_ksh
 from sods_packages.imported.nix_kstatusnotifieritem import nix_kstatusnotifieritem
@@ -14553,6 +14579,7 @@ from sods_packages.imported.nix_open_browser import nix_open_browser
 from sods_packages.imported.nix_open_relay_constructium import nix_open_relay_constructium
 from sods_packages.imported.nix_open_relay_fairfax import nix_open_relay_fairfax
 from sods_packages.imported.nix_open_relay_fairfax_hd import nix_open_relay_fairfax_hd
+from sods_packages.imported.nix_open_relay_kreative_square import nix_open_relay_kreative_square
 from sods_packages.imported.nix_openai import nix_openai
 from sods_packages.imported.nix_openal_soft import nix_openal_soft
 from sods_packages.imported.nix_openapi_schema_validator import nix_openapi_schema_validator
@@ -14748,6 +14775,8 @@ from sods_packages.imported.nix_pcg_random import nix_pcg_random
 from sods_packages.imported.nix_pciutils import nix_pciutils
 from sods_packages.imported.nix_pcl import nix_pcl
 from sods_packages.imported.nix_pcodec import nix_pcodec
+from sods_packages.imported.nix_pcre_heavy import nix_pcre_heavy
+from sods_packages.imported.nix_pcre_light import nix_pcre_light
 from sods_packages.imported.nix_pcre2 import nix_pcre2
 from sods_packages.imported.nix_pcre2_8_0_4 import nix_pcre2_8_0_4
 from sods_packages.imported.nix_pcsclite import nix_pcsclite
@@ -14946,6 +14975,7 @@ from sods_packages.imported.nix_pretend import nix_pretend
 from sods_packages.imported.nix_pretty_hex import nix_pretty_hex
 from sods_packages.imported.nix_pretty_show import nix_pretty_show
 from sods_packages.imported.nix_pretty_simple import nix_pretty_simple
+from sods_packages.imported.nix_pretty_terminal import nix_pretty_terminal
 from sods_packages.imported.nix_prettym import nix_prettym
 from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
 from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
@@ -15891,6 +15921,7 @@ from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
 from sods_packages.imported.nix_strict import nix_strict
 from sods_packages.imported.nix_strict_rfc3339 import nix_strict_rfc3339
 from sods_packages.imported.nix_strictyaml import nix_strictyaml
+from sods_packages.imported.nix_string_conversions import nix_string_conversions
 from sods_packages.imported.nix_string_interpolate import nix_string_interpolate
 from sods_packages.imported.nix_string_qq import nix_string_qq
 from sods_packages.imported.nix_stringbuilder import nix_stringbuilder
@@ -18298,6 +18329,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Proc-Daemon', nix_Proc_Daemon),
   ('Proc-PID-File', nix_Proc_PID_File),
   ('Proc-ProcessTable', nix_Proc_ProcessTable),
+  ('PyF', nix_PyF),
   ('QRCoder', nix_QRCoder),
   ('Quartz', nix_Quartz),
   ('Quartz.Extensions.DependencyInjection', nix_Quartz_Extensions_DependencyInjection),
@@ -24335,6 +24367,7 @@ PACKAGES: Map[str, Package] = Map([
   ('eiciel', nix_eiciel),
   ('eid-mw', nix_eid_mw),
   ('eigen', nix_eigen),
+  ('eigen-5.0.1', nix_eigen_5_0_1),
   ('eigenlayer', nix_eigenlayer),
   ('eigenmath', nix_eigenmath),
   ('eigenrand', nix_eigenrand),
@@ -29854,13 +29887,37 @@ PACKAGES: Map[str, Package] = Map([
   ('kpipewire', nix_kpipewire),
   ('kplex', nix_kplex),
   ('kpmcore', nix_kpmcore),
+  ('kpt', nix_kpt),
   ('kpty', nix_kpty),
+  ('kpx', nix_kpx),
   ('kquickcharts', nix_kquickcharts),
   ('kquickimageeditor', nix_kquickimageeditor),
+  ('kr106', nix_kr106),
+  ('krabby', nix_krabby),
+  ('kraft', nix_kraft),
+  ('krakatau2', nix_krakatau2),
+  ('krakenx', nix_krakenx),
+  ('kramdown-asciidoc', nix_kramdown_asciidoc),
+  ('krane', nix_krane),
+  ('krank', nix_krank),
+  ('krankerl', nix_krankerl),
+  ('krapslog', nix_krapslog),
+  ('kratos', nix_kratos),
   ('krb5', nix_krb5),
+  ('krbjack', nix_krbjack),
+  ('krelay', nix_krelay),
+  ('krename', nix_krename),
+  ('krep', nix_krep),
+  ('krew', nix_krew),
+  ('kreya', nix_kreya),
+  ('krill', nix_krill),
+  ('krillinai', nix_krillinai),
+  ('kristall', nix_kristall),
+  ('krita', nix_krita),
   ('kronosnet', nix_kronosnet),
   ('krunner', nix_krunner),
   ('kscreenlocker', nix_kscreenlocker),
+  ('kseexpr', nix_kseexpr),
   ('kservice', nix_kservice),
   ('ksh', nix_ksh),
   ('kstatusnotifieritem', nix_kstatusnotifieritem),
@@ -31236,6 +31293,7 @@ PACKAGES: Map[str, Package] = Map([
   ('open-relay-constructium', nix_open_relay_constructium),
   ('open-relay-fairfax', nix_open_relay_fairfax),
   ('open-relay-fairfax-hd', nix_open_relay_fairfax_hd),
+  ('open-relay-kreative-square', nix_open_relay_kreative_square),
   ('openai', nix_openai),
   ('openal-soft', nix_openal_soft),
   ('openapi-schema-validator', nix_openapi_schema_validator),
@@ -31431,6 +31489,8 @@ PACKAGES: Map[str, Package] = Map([
   ('pciutils', nix_pciutils),
   ('pcl', nix_pcl),
   ('pcodec', nix_pcodec),
+  ('pcre-heavy', nix_pcre_heavy),
+  ('pcre-light', nix_pcre_light),
   ('pcre2', nix_pcre2),
   ('pcre2-8.0.4', nix_pcre2_8_0_4),
   ('pcsclite', nix_pcsclite),
@@ -31629,6 +31689,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pretty-hex', nix_pretty_hex),
   ('pretty-show', nix_pretty_show),
   ('pretty-simple', nix_pretty_simple),
+  ('pretty-terminal', nix_pretty_terminal),
   ('prettym', nix_prettym),
   ('prettyprinter', nix_prettyprinter),
   ('prettyprinter-ansi-terminal', nix_prettyprinter_ansi_terminal),
@@ -32574,6 +32635,7 @@ PACKAGES: Map[str, Package] = Map([
   ('strict', nix_strict),
   ('strict-rfc3339', nix_strict_rfc3339),
   ('strictyaml', nix_strictyaml),
+  ('string-conversions', nix_string_conversions),
   ('string-interpolate', nix_string_interpolate),
   ('string-qq', nix_string_qq),
   ('stringbuilder', nix_stringbuilder),

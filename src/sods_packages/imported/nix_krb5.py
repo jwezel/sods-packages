@@ -22,6 +22,7 @@ nix_krb5 = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'lib', 'dev'),
+  source_root='src',
   inputs=(
     nix_perl,
     nix_keyutils,
