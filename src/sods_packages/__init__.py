@@ -3061,6 +3061,7 @@ from sods_packages.imported.nix_aqtinstall import nix_aqtinstall
 from sods_packages.imported.nix_aqua import nix_aqua
 from sods_packages.imported.nix_aquamarine import nix_aquamarine
 from sods_packages.imported.nix_aquosctl import nix_aquosctl
+from sods_packages.imported.nix_arabic_reshaper import nix_arabic_reshaper
 from sods_packages.imported.nix_arachne_pnr import nix_arachne_pnr
 from sods_packages.imported.nix_aragorn import nix_aragorn
 from sods_packages.imported.nix_arandr import nix_arandr
@@ -5704,6 +5705,7 @@ from sods_packages.imported.nix_colorls import nix_colorls
 from sods_packages.imported.nix_colormake import nix_colormake
 from sods_packages.imported.nix_colorpanes import nix_colorpanes
 from sods_packages.imported.nix_colort import nix_colort
+from sods_packages.imported.nix_colorthief import nix_colorthief
 from sods_packages.imported.nix_colorz import nix_colorz
 from sods_packages.imported.nix_colour import nix_colour
 from sods_packages.imported.nix_colour_0_1_5 import nix_colour_0_1_5
@@ -7543,6 +7545,7 @@ from sods_packages.imported.nix_easytier import nix_easytier
 from sods_packages.imported.nix_eb_garamond import nix_eb_garamond
 from sods_packages.imported.nix_ebook_tools import nix_ebook_tools
 from sods_packages.imported.nix_ebook2cw import nix_ebook2cw
+from sods_packages.imported.nix_ebooklib import nix_ebooklib
 from sods_packages.imported.nix_ebpf_usb import nix_ebpf_usb
 from sods_packages.imported.nix_ebtables import nix_ebtables
 from sods_packages.imported.nix_ebtks import nix_ebtks
@@ -8916,6 +8919,7 @@ from sods_packages.imported.nix_fpart import nix_fpart
 from sods_packages.imported.nix_fpattern import nix_fpattern
 from sods_packages.imported.nix_fpc import nix_fpc
 from sods_packages.imported.nix_fpc_binary import nix_fpc_binary
+from sods_packages.imported.nix_fpdf2 import nix_fpdf2
 from sods_packages.imported.nix_fping import nix_fping
 from sods_packages.imported.nix_fplll import nix_fplll
 from sods_packages.imported.nix_fpm import nix_fpm
@@ -10581,6 +10585,7 @@ from sods_packages.imported.nix_gramps import nix_gramps
 from sods_packages.imported.nix_grandorgue import nix_grandorgue
 from sods_packages.imported.nix_granian import nix_granian
 from sods_packages.imported.nix_granite import nix_granite
+from sods_packages.imported.nix_granite_7_8_1 import nix_granite_7_8_1
 from sods_packages.imported.nix_granted import nix_granted
 from sods_packages.imported.nix_grantlee import nix_grantlee
 from sods_packages.imported.nix_grap import nix_grap
@@ -12692,6 +12697,7 @@ from sods_packages.imported.nix_jwtcat import nix_jwtcat
 from sods_packages.imported.nix_jwtinfo import nix_jwtinfo
 from sods_packages.imported.nix_jwx import nix_jwx
 from sods_packages.imported.nix_jx import nix_jx
+from sods_packages.imported.nix_jxlpy import nix_jxlpy
 from sods_packages.imported.nix_jxplorer import nix_jxplorer
 from sods_packages.imported.nix_jxrlib import nix_jxrlib
 from sods_packages.imported.nix_jxscout import nix_jxscout
@@ -13109,7 +13115,32 @@ from sods_packages.imported.nix_kombu import nix_kombu
 from sods_packages.imported.nix_komga import nix_komga
 from sods_packages.imported.nix_komika_fonts import nix_komika_fonts
 from sods_packages.imported.nix_komikahuna import nix_komikahuna
+from sods_packages.imported.nix_komikandy import nix_komikandy
+from sods_packages.imported.nix_komikazba import nix_komikazba
+from sods_packages.imported.nix_komikaze import nix_komikaze
+from sods_packages.imported.nix_komikazoom import nix_komikazoom
+from sods_packages.imported.nix_komikku import nix_komikku
+from sods_packages.imported.nix_komodo import nix_komodo
+from sods_packages.imported.nix_komorebi import nix_komorebi
+from sods_packages.imported.nix_kompose import nix_kompose
+from sods_packages.imported.nix_kompute import nix_kompute
+from sods_packages.imported.nix_kona import nix_kona
+from sods_packages.imported.nix_konbucase import nix_konbucase
+from sods_packages.imported.nix_kondo import nix_kondo
+from sods_packages.imported.nix_konf import nix_konf
+from sods_packages.imported.nix_konsave import nix_konsave
 from sods_packages.imported.nix_konsole import nix_konsole
+from sods_packages.imported.nix_konstraint import nix_konstraint
+from sods_packages.imported.nix_kontainer import nix_kontainer
+from sods_packages.imported.nix_kontemplate import nix_kontemplate
+from sods_packages.imported.nix_kontroll import nix_kontroll
+from sods_packages.imported.nix_koodo_reader import nix_koodo_reader
+from sods_packages.imported.nix_koodousfinder import nix_koodousfinder
+from sods_packages.imported.nix_kooha import nix_kooha
+from sods_packages.imported.nix_kool import nix_kool
+from sods_packages.imported.nix_kopia import nix_kopia
+from sods_packages.imported.nix_kopia_ui import nix_kopia_ui
+from sods_packages.imported.nix_kops import nix_kops
 from sods_packages.imported.nix_kotlin_toolchain_alda import nix_kotlin_toolchain_alda
 from sods_packages.imported.nix_kpack import nix_kpack
 from sods_packages.imported.nix_kpackage import nix_kpackage
@@ -14728,6 +14759,7 @@ from sods_packages.imported.nix_physfs import nix_physfs
 from sods_packages.imported.nix_picasso import nix_picasso
 from sods_packages.imported.nix_pickleshare import nix_pickleshare
 from sods_packages.imported.nix_picosvg import nix_picosvg
+from sods_packages.imported.nix_piexif import nix_piexif
 from sods_packages.imported.nix_pika import nix_pika
 from sods_packages.imported.nix_pikepdf import nix_pikepdf
 from sods_packages.imported.nix_pillow import nix_pillow
@@ -15054,6 +15086,7 @@ from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
 from sods_packages.imported.nix_pyotp import nix_pyotp
 from sods_packages.imported.nix_pypandoc import nix_pypandoc
 from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_pypdf import nix_pypdf
 from sods_packages.imported.nix_pypdf3 import nix_pypdf3
 from sods_packages.imported.nix_pyphen import nix_pyphen
 from sods_packages.imported.nix_pypng import nix_pypng
@@ -15141,6 +15174,7 @@ from sods_packages.imported.nix_pytest_xprocess import nix_pytest_xprocess
 from sods_packages.imported.nix_pytest_xvfb import nix_pytest_xvfb
 from sods_packages.imported.nix_python_augeas import nix_python_augeas
 from sods_packages.imported.nix_python_barbicanclient import nix_python_barbicanclient
+from sods_packages.imported.nix_python_bidi import nix_python_bidi
 from sods_packages.imported.nix_python_crontab import nix_python_crontab
 from sods_packages.imported.nix_python_daemon import nix_python_daemon
 from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
@@ -15304,6 +15338,7 @@ from sods_packages.imported.nix_rapidfuzz import nix_rapidfuzz
 from sods_packages.imported.nix_rapidfuzz_cpp import nix_rapidfuzz_cpp
 from sods_packages.imported.nix_rapidjson import nix_rapidjson
 from sods_packages.imported.nix_raptor2 import nix_raptor2
+from sods_packages.imported.nix_rarfile import nix_rarfile
 from sods_packages.imported.nix_raspberrypi_dtbs import nix_raspberrypi_dtbs
 from sods_packages.imported.nix_raspberrypi_firmware import nix_raspberrypi_firmware
 from sods_packages.imported.nix_rasqal import nix_rasqal
@@ -19682,6 +19717,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aqua', nix_aqua),
   ('aquamarine', nix_aquamarine),
   ('aquosctl', nix_aquosctl),
+  ('arabic-reshaper', nix_arabic_reshaper),
   ('arachne-pnr', nix_arachne_pnr),
   ('aragorn', nix_aragorn),
   ('arandr', nix_arandr),
@@ -22325,6 +22361,7 @@ PACKAGES: Map[str, Package] = Map([
   ('colormake', nix_colormake),
   ('colorpanes', nix_colorpanes),
   ('colort', nix_colort),
+  ('colorthief', nix_colorthief),
   ('colorz', nix_colorz),
   ('colour', nix_colour),
   ('colour-0.1.5', nix_colour_0_1_5),
@@ -24164,6 +24201,7 @@ PACKAGES: Map[str, Package] = Map([
   ('eb-garamond', nix_eb_garamond),
   ('ebook-tools', nix_ebook_tools),
   ('ebook2cw', nix_ebook2cw),
+  ('ebooklib', nix_ebooklib),
   ('ebpf-usb', nix_ebpf_usb),
   ('ebtables', nix_ebtables),
   ('ebtks', nix_ebtks),
@@ -25537,6 +25575,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fpattern', nix_fpattern),
   ('fpc', nix_fpc),
   ('fpc-binary', nix_fpc_binary),
+  ('fpdf2', nix_fpdf2),
   ('fping', nix_fping),
   ('fplll', nix_fplll),
   ('fpm', nix_fpm),
@@ -27202,6 +27241,7 @@ PACKAGES: Map[str, Package] = Map([
   ('grandorgue', nix_grandorgue),
   ('granian', nix_granian),
   ('granite', nix_granite),
+  ('granite-7.8.1', nix_granite_7_8_1),
   ('granted', nix_granted),
   ('grantlee', nix_grantlee),
   ('grap', nix_grap),
@@ -29313,6 +29353,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jwtinfo', nix_jwtinfo),
   ('jwx', nix_jwx),
   ('jx', nix_jx),
+  ('jxlpy', nix_jxlpy),
   ('jxplorer', nix_jxplorer),
   ('jxrlib', nix_jxrlib),
   ('jxscout', nix_jxscout),
@@ -29730,7 +29771,32 @@ PACKAGES: Map[str, Package] = Map([
   ('komga', nix_komga),
   ('komika-fonts', nix_komika_fonts),
   ('komikahuna', nix_komikahuna),
+  ('komikandy', nix_komikandy),
+  ('komikazba', nix_komikazba),
+  ('komikaze', nix_komikaze),
+  ('komikazoom', nix_komikazoom),
+  ('komikku', nix_komikku),
+  ('komodo', nix_komodo),
+  ('komorebi', nix_komorebi),
+  ('kompose', nix_kompose),
+  ('kompute', nix_kompute),
+  ('kona', nix_kona),
+  ('konbucase', nix_konbucase),
+  ('kondo', nix_kondo),
+  ('konf', nix_konf),
+  ('konsave', nix_konsave),
   ('konsole', nix_konsole),
+  ('konstraint', nix_konstraint),
+  ('kontainer', nix_kontainer),
+  ('kontemplate', nix_kontemplate),
+  ('kontroll', nix_kontroll),
+  ('koodo-reader', nix_koodo_reader),
+  ('koodousfinder', nix_koodousfinder),
+  ('kooha', nix_kooha),
+  ('kool', nix_kool),
+  ('kopia', nix_kopia),
+  ('kopia-ui', nix_kopia_ui),
+  ('kops', nix_kops),
   ('kotlin-toolchain-alda', nix_kotlin_toolchain_alda),
   ('kpack', nix_kpack),
   ('kpackage', nix_kpackage),
@@ -31349,6 +31415,7 @@ PACKAGES: Map[str, Package] = Map([
   ('picasso', nix_picasso),
   ('pickleshare', nix_pickleshare),
   ('picosvg', nix_picosvg),
+  ('piexif', nix_piexif),
   ('pika', nix_pika),
   ('pikepdf', nix_pikepdf),
   ('pillow', nix_pillow),
@@ -31675,6 +31742,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyotp', nix_pyotp),
   ('pypandoc', nix_pypandoc),
   ('pyparsing', nix_pyparsing),
+  ('pypdf', nix_pypdf),
   ('pypdf3', nix_pypdf3),
   ('pyphen', nix_pyphen),
   ('pypng', nix_pypng),
@@ -31762,6 +31830,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pytest-xvfb', nix_pytest_xvfb),
   ('python-augeas', nix_python_augeas),
   ('python-barbicanclient', nix_python_barbicanclient),
+  ('python-bidi', nix_python_bidi),
   ('python-crontab', nix_python_crontab),
   ('python-daemon', nix_python_daemon),
   ('python-dateutil', nix_python_dateutil),
@@ -31925,6 +31994,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rapidfuzz-cpp', nix_rapidfuzz_cpp),
   ('rapidjson', nix_rapidjson),
   ('raptor2', nix_raptor2),
+  ('rarfile', nix_rarfile),
   ('raspberrypi-dtbs', nix_raspberrypi_dtbs),
   ('raspberrypi-firmware', nix_raspberrypi_firmware),
   ('rasqal', nix_rasqal),
