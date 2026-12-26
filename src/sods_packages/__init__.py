@@ -12451,6 +12451,30 @@ from sods_packages.imported.nix_joplin_desktop import nix_joplin_desktop
 from sods_packages.imported.nix_jose import nix_jose
 from sods_packages.imported.nix_jose_jwt import nix_jose_jwt
 from sods_packages.imported.nix_joserfc import nix_joserfc
+from sods_packages.imported.nix_josh import nix_josh
+from sods_packages.imported.nix_joshuto import nix_joshuto
+from sods_packages.imported.nix_jost import nix_jost
+from sods_packages.imported.nix_jot import nix_jot
+from sods_packages.imported.nix_jotdown import nix_jotdown
+from sods_packages.imported.nix_jotta_cli import nix_jotta_cli
+from sods_packages.imported.nix_joularjx import nix_joularjx
+from sods_packages.imported.nix_journaldriver import nix_journaldriver
+from sods_packages.imported.nix_journalwatch import nix_journalwatch
+from sods_packages.imported.nix_jove import nix_jove
+from sods_packages.imported.nix_joycond import nix_joycond
+from sods_packages.imported.nix_joycond_cemuhook import nix_joycond_cemuhook
+from sods_packages.imported.nix_joypixels import nix_joypixels
+from sods_packages.imported.nix_joystickwake import nix_joystickwake
+from sods_packages.imported.nix_jp import nix_jp
+from sods_packages.imported.nix_jp2a import nix_jp2a
+from sods_packages.imported.nix_jpcre2 import nix_jpcre2
+from sods_packages.imported.nix_jpeg_archive import nix_jpeg_archive
+from sods_packages.imported.nix_jpegexiforient import nix_jpegexiforient
+from sods_packages.imported.nix_jpeginfo import nix_jpeginfo
+from sods_packages.imported.nix_jpegli import nix_jpegli
+from sods_packages.imported.nix_jpegoptim import nix_jpegoptim
+from sods_packages.imported.nix_jpexs import nix_jpexs
+from sods_packages.imported.nix_jpilot import nix_jpilot
 from sods_packages.imported.nix_jpype1 import nix_jpype1
 from sods_packages.imported.nix_jq import nix_jq
 from sods_packages.imported.nix_jrl_cmakemodules import nix_jrl_cmakemodules
@@ -13594,6 +13618,7 @@ from sods_packages.imported.nix_moto import nix_moto
 from sods_packages.imported.nix_motor import nix_motor
 from sods_packages.imported.nix_mountpoints import nix_mountpoints
 from sods_packages.imported.nix_movit import nix_movit
+from sods_packages.imported.nix_mozjpeg import nix_mozjpeg
 from sods_packages.imported.nix_mpdecimal import nix_mpdecimal
 from sods_packages.imported.nix_mpegdash import nix_mpegdash
 from sods_packages.imported.nix_mpfi import nix_mpfi
@@ -28426,6 +28451,30 @@ PACKAGES: Map[str, Package] = Map([
   ('jose', nix_jose),
   ('jose-jwt', nix_jose_jwt),
   ('joserfc', nix_joserfc),
+  ('josh', nix_josh),
+  ('joshuto', nix_joshuto),
+  ('jost', nix_jost),
+  ('jot', nix_jot),
+  ('jotdown', nix_jotdown),
+  ('jotta-cli', nix_jotta_cli),
+  ('joularjx', nix_joularjx),
+  ('journaldriver', nix_journaldriver),
+  ('journalwatch', nix_journalwatch),
+  ('jove', nix_jove),
+  ('joycond', nix_joycond),
+  ('joycond-cemuhook', nix_joycond_cemuhook),
+  ('joypixels', nix_joypixels),
+  ('joystickwake', nix_joystickwake),
+  ('jp', nix_jp),
+  ('jp2a', nix_jp2a),
+  ('jpcre2', nix_jpcre2),
+  ('jpeg-archive', nix_jpeg_archive),
+  ('jpegexiforient', nix_jpegexiforient),
+  ('jpeginfo', nix_jpeginfo),
+  ('jpegli', nix_jpegli),
+  ('jpegoptim', nix_jpegoptim),
+  ('jpexs', nix_jpexs),
+  ('jpilot', nix_jpilot),
   ('jpype1', nix_jpype1),
   ('jq', nix_jq),
   ('jrl-cmakemodules', nix_jrl_cmakemodules),
@@ -29569,6 +29618,7 @@ PACKAGES: Map[str, Package] = Map([
   ('motor', nix_motor),
   ('mountpoints', nix_mountpoints),
   ('movit', nix_movit),
+  ('mozjpeg', nix_mozjpeg),
   ('mpdecimal', nix_mpdecimal),
   ('mpegdash', nix_mpegdash),
   ('mpfi', nix_mpfi),

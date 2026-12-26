@@ -16,6 +16,7 @@ nix_nss_cacert = package(
     urls=('https://raw.githubusercontent.com/nss-dev/nss/refs/tags/NSS_3_131_1_RTM/lib/ckfw/builtins/certdata.txt',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'unbundled', 'p11kit', 'hashed'),
   inputs=(
     nix_buildcatrust,

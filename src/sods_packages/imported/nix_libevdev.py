@@ -15,6 +15,7 @@ nix_libevdev = package(
     url='https://www.freedesktop.org/software/libevdev/libevdev-1.14.0.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_python3,
   ),

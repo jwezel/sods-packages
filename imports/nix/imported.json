@@ -76288,6 +76288,150 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_joserfc"
   },
+  "josh": {
+    "attr": "josh",
+    "module": "nix_josh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_josh"
+  },
+  "joshuto": {
+    "attr": "joshuto",
+    "module": "nix_joshuto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_joshuto"
+  },
+  "jost": {
+    "attr": "jost",
+    "module": "nix_jost",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jost"
+  },
+  "jot": {
+    "attr": "jot",
+    "module": "nix_jot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jot"
+  },
+  "jotdown": {
+    "attr": "jotdown",
+    "module": "nix_jotdown",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jotdown"
+  },
+  "jotta-cli": {
+    "attr": "jotta-cli",
+    "module": "nix_jotta_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jotta_cli"
+  },
+  "joularjx": {
+    "attr": "joularjx",
+    "module": "nix_joularjx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_joularjx"
+  },
+  "journaldriver": {
+    "attr": "journaldriver",
+    "module": "nix_journaldriver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_journaldriver"
+  },
+  "journalwatch": {
+    "attr": "journalwatch",
+    "module": "nix_journalwatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_journalwatch"
+  },
+  "jove": {
+    "attr": "jove",
+    "module": "nix_jove",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jove"
+  },
+  "joycond": {
+    "attr": "joycond",
+    "module": "nix_joycond",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_joycond"
+  },
+  "joycond-cemuhook": {
+    "attr": "joycond-cemuhook",
+    "module": "nix_joycond_cemuhook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_joycond_cemuhook"
+  },
+  "joypixels": {
+    "attr": "joypixels",
+    "module": "nix_joypixels",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_joypixels"
+  },
+  "joystickwake": {
+    "attr": "joystickwake",
+    "module": "nix_joystickwake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_joystickwake"
+  },
+  "jp": {
+    "attr": "jp",
+    "module": "nix_jp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jp"
+  },
+  "jp2a": {
+    "attr": "jp2a",
+    "module": "nix_jp2a",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jp2a"
+  },
+  "jpcre2": {
+    "attr": "jpcre2",
+    "module": "nix_jpcre2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpcre2"
+  },
+  "jpeg-archive": {
+    "attr": "jpeg-archive",
+    "module": "nix_jpeg_archive",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpeg_archive"
+  },
+  "jpegexiforient": {
+    "attr": "jpegexiforient",
+    "module": "nix_jpegexiforient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpegexiforient"
+  },
+  "jpeginfo": {
+    "attr": "jpeginfo",
+    "module": "nix_jpeginfo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpeginfo"
+  },
+  "jpegli": {
+    "attr": "jpegli",
+    "module": "nix_jpegli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpegli"
+  },
+  "jpegoptim": {
+    "attr": "jpegoptim",
+    "module": "nix_jpegoptim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpegoptim"
+  },
+  "jpexs": {
+    "attr": "jpexs",
+    "module": "nix_jpexs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpexs"
+  },
+  "jpilot": {
+    "attr": "jpilot",
+    "module": "nix_jpilot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpilot"
+  },
   "jpype1": {
     "attr": "dependency:/nix/store/pqczvns09dy96xx6ylyw57d6n2kg1xi1-python3.14-jpype1-1.6.0.drv",
     "module": "nix_jpype1",
@@ -83148,6 +83292,12 @@
     "module": "nix_movit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_movit"
+  },
+  "mozjpeg": {
+    "attr": "dependency:/nix/store/jw106kbslqisqhj7j2r7lp1r3invccpc-mozjpeg-4.1.5.drv",
+    "module": "nix_mozjpeg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozjpeg"
   },
   "mpdecimal": {
     "attr": "mpdecimal",
