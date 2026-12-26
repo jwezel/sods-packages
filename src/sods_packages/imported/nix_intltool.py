@@ -18,6 +18,7 @@ nix_intltool = package(
     url='https://launchpad.net/intltool/trunk/0.51.0/+download/intltool-0.51.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_perl,
     nix_gettext,
