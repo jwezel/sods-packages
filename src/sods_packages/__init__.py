@@ -12198,6 +12198,17 @@ from sods_packages.imported.nix_jbigkit import nix_jbigkit
 from sods_packages.imported.nix_jbofihe import nix_jbofihe
 from sods_packages.imported.nix_jboss_as import nix_jboss_as
 from sods_packages.imported.nix_jbrowse import nix_jbrowse
+from sods_packages.imported.nix_jc import nix_jc
+from sods_packages.imported.nix_jc303 import nix_jc303
+from sods_packages.imported.nix_jcal import nix_jcal
+from sods_packages.imported.nix_jchempaint import nix_jchempaint
+from sods_packages.imported.nix_jcli import nix_jcli
+from sods_packages.imported.nix_jconvolver import nix_jconvolver
+from sods_packages.imported.nix_jd_diff_patch import nix_jd_diff_patch
+from sods_packages.imported.nix_jdd import nix_jdd
+from sods_packages.imported.nix_jdenticon_cli import nix_jdenticon_cli
+from sods_packages.imported.nix_jdepend import nix_jdepend
+from sods_packages.imported.nix_jdiskreport import nix_jdiskreport
 from sods_packages.imported.nix_jdupes import nix_jdupes
 from sods_packages.imported.nix_jedi import nix_jedi
 from sods_packages.imported.nix_jeepney import nix_jeepney
@@ -27905,6 +27916,17 @@ PACKAGES: Map[str, Package] = Map([
   ('jbofihe', nix_jbofihe),
   ('jboss-as', nix_jboss_as),
   ('jbrowse', nix_jbrowse),
+  ('jc', nix_jc),
+  ('jc303', nix_jc303),
+  ('jcal', nix_jcal),
+  ('jchempaint', nix_jchempaint),
+  ('jcli', nix_jcli),
+  ('jconvolver', nix_jconvolver),
+  ('jd-diff-patch', nix_jd_diff_patch),
+  ('jdd', nix_jdd),
+  ('jdenticon-cli', nix_jdenticon_cli),
+  ('jdepend', nix_jdepend),
+  ('jdiskreport', nix_jdiskreport),
   ('jdupes', nix_jdupes),
   ('jedi', nix_jedi),
   ('jeepney', nix_jeepney),

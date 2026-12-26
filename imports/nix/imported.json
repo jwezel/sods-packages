@@ -74757,6 +74757,72 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jbrowse"
   },
+  "jc": {
+    "attr": "jc",
+    "module": "nix_jc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jc"
+  },
+  "jc303": {
+    "attr": "jc303",
+    "module": "nix_jc303",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jc303"
+  },
+  "jcal": {
+    "attr": "jcal",
+    "module": "nix_jcal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jcal"
+  },
+  "jchempaint": {
+    "attr": "jchempaint",
+    "module": "nix_jchempaint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jchempaint"
+  },
+  "jcli": {
+    "attr": "jcli",
+    "module": "nix_jcli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jcli"
+  },
+  "jconvolver": {
+    "attr": "jconvolver",
+    "module": "nix_jconvolver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jconvolver"
+  },
+  "jd-diff-patch": {
+    "attr": "jd-diff-patch",
+    "module": "nix_jd_diff_patch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jd_diff_patch"
+  },
+  "jdd": {
+    "attr": "jdd",
+    "module": "nix_jdd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jdd"
+  },
+  "jdenticon-cli": {
+    "attr": "jdenticon-cli",
+    "module": "nix_jdenticon_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jdenticon_cli"
+  },
+  "jdepend": {
+    "attr": "jdepend",
+    "module": "nix_jdepend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jdepend"
+  },
+  "jdiskreport": {
+    "attr": "jdiskreport",
+    "module": "nix_jdiskreport",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jdiskreport"
+  },
   "jdupes": {
     "attr": "dependency:/nix/store/xi5w2y6yg4yivqmmi0qksbfy6fz23i1i-jdupes-1.31.3.drv",
     "module": "nix_jdupes",
@@ -83644,6 +83710,15 @@
     "variable": "nix_openimageio"
   },
   "openjdk": {
+    "aliases": [
+      "jdk",
+      "jdk11",
+      "jdk17",
+      "jdk21",
+      "jdk25",
+      "jdk27",
+      "jdk8"
+    ],
     "attr": "dependency:/nix/store/08hh01dkl3wpy25vri8ls0i374w5y8dr-openjdk-21.0.13.1+2.drv",
     "module": "nix_openjdk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -83680,6 +83755,15 @@
     "variable": "nix_openjdk_bin_alda"
   },
   "openjdk-headless": {
+    "aliases": [
+      "jdk11_headless",
+      "jdk17_headless",
+      "jdk21_headless",
+      "jdk25_headless",
+      "jdk27_headless",
+      "jdk8_headless",
+      "jdk_headless"
+    ],
     "attr": "dependency:/nix/store/1bmn2zyrhhj7693fq93bx297w01cdxs1-openjdk-headless-21.0.13.1+2.drv",
     "module": "nix_openjdk_headless",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
