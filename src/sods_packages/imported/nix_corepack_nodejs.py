@@ -5,7 +5,7 @@ from sods.core.text import Text
 from sods.pkgs.buildsystems import trivial_build_system
 from sods.pkgs.package import package
 from sods.pkgs.phases import Phase, Phases, Shell
-from sods_packages.imported.nix_nodejs_22_24_0 import nix_nodejs_22_24_0
+from sods_packages.imported.nix_nodejs import nix_nodejs
 
 _INSTALL = Text('''mkdir -p "$out/bin"
 corepack enable --install-directory "$out/bin"
@@ -13,12 +13,12 @@ corepack enable --install-directory "$out/bin"
 
 nix_corepack_nodejs = package(
   name='corepack-nodejs',
-  version='22.24.0',
+  version='24.22.3',
   build_system=trivial_build_system,
   phases=Phases.of(Phase('install', (Shell(_INSTALL),))),
   needs_source_dir=False,
   inputs=(
-    nix_nodejs_22_24_0,
+    nix_nodejs,
   ),
   impure_host_toolchain=True,
   synopsis='Wrappers for npm, pnpm and Yarn via Node.js Corepack',
