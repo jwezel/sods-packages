@@ -480,6 +480,8 @@ from sods_packages.imported.nix_GirCore_Gtk_4_0 import nix_GirCore_Gtk_4_0
 from sods_packages.imported.nix_GirCore_HarfBuzz_0_0 import nix_GirCore_HarfBuzz_0_0
 from sods_packages.imported.nix_GirCore_Pango_1_0 import nix_GirCore_Pango_1_0
 from sods_packages.imported.nix_GirCore_PangoCairo_1_0 import nix_GirCore_PangoCairo_1_0
+from sods_packages.imported.nix_Git_Repository import nix_Git_Repository
+from sods_packages.imported.nix_Git_Version_Compare import nix_Git_Version_Compare
 from sods_packages.imported.nix_Glib import nix_Glib
 from sods_packages.imported.nix_Glib_Object_Introspection import nix_Glib_Object_Introspection
 from sods_packages.imported.nix_Glob import nix_Glob
@@ -1244,6 +1246,8 @@ from sods_packages.imported.nix_Perl_Tidy import nix_Perl_Tidy
 from sods_packages.imported.nix_PerlIO_utf8_strict import nix_PerlIO_utf8_strict
 from sods_packages.imported.nix_PkgConfig import nix_PkgConfig
 from sods_packages.imported.nix_Pod_Coverage import nix_Pod_Coverage
+from sods_packages.imported.nix_Pod_Coverage_TrustPod import nix_Pod_Coverage_TrustPod
+from sods_packages.imported.nix_Pod_Eventual import nix_Pod_Eventual
 from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
 from sods_packages.imported.nix_Pod_Perldoc import nix_Pod_Perldoc
 from sods_packages.imported.nix_Pod_Spell import nix_Pod_Spell
@@ -1429,6 +1433,7 @@ from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerGen import nix_Swa
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerUI import nix_Swashbuckle_AspNetCore_SwaggerUI
 from sods_packages.imported.nix_Syntax_Keyword_Try import nix_Syntax_Keyword_Try
 from sods_packages.imported.nix_Sys_CPU import nix_Sys_CPU
+from sods_packages.imported.nix_System_Command import nix_System_Command
 from sods_packages.imported.nix_System_AppContext import nix_System_AppContext
 from sods_packages.imported.nix_System_AppContext_4_3_0 import nix_System_AppContext_4_3_0
 from sods_packages.imported.nix_System_Buffers import nix_System_Buffers
@@ -1726,6 +1731,7 @@ from sods_packages.imported.nix_TermReadKey import nix_TermReadKey
 from sods_packages.imported.nix_Terminal_Gui import nix_Terminal_Gui
 from sods_packages.imported.nix_TerraFX_Interop_Windows import nix_TerraFX_Interop_Windows
 from sods_packages.imported.nix_Test_Base import nix_Test_Base
+from sods_packages.imported.nix_Test_CPAN_Meta import nix_Test_CPAN_Meta
 from sods_packages.imported.nix_Test_Class import nix_Test_Class
 from sods_packages.imported.nix_Test_Class_Most import nix_Test_Class_Most
 from sods_packages.imported.nix_Test_CleanNamespaces import nix_Test_CleanNamespaces
@@ -1756,6 +1762,7 @@ from sods_packages.imported.nix_Test_PerlTidy import nix_Test_PerlTidy
 from sods_packages.imported.nix_Test_Pod import nix_Test_Pod
 from sods_packages.imported.nix_Test_Pod_Coverage import nix_Test_Pod_Coverage
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
+from sods_packages.imported.nix_Test_Requires_Git import nix_Test_Requires_Git
 from sods_packages.imported.nix_Test_RequiresInternet import nix_Test_RequiresInternet
 from sods_packages.imported.nix_Test_Run import nix_Test_Run
 from sods_packages.imported.nix_Test_Run_CmdLine import nix_Test_Run_CmdLine
@@ -4823,6 +4830,7 @@ from sods_packages.imported.nix_clairvoyant import nix_clairvoyant
 from sods_packages.imported.nix_clamav import nix_clamav
 from sods_packages.imported.nix_clamtk import nix_clamtk
 from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_clang_21_1_8 import nix_clang_21_1_8
 from sods_packages.imported.nix_clang_analyzer import nix_clang_analyzer
 from sods_packages.imported.nix_clang_manpages import nix_clang_manpages
 from sods_packages.imported.nix_clang_tidy_sarif import nix_clang_tidy_sarif
@@ -10374,9 +10382,29 @@ from sods_packages.imported.nix_haguichi import nix_haguichi
 from sods_packages.imported.nix_hail import nix_hail
 from sods_packages.imported.nix_hailo1x_firmware import nix_hailo1x_firmware
 from sods_packages.imported.nix_hailo8_firmware import nix_hailo8_firmware
+from sods_packages.imported.nix_haiti import nix_haiti
+from sods_packages.imported.nix_hakrawler import nix_hakrawler
+from sods_packages.imported.nix_hakuneko import nix_hakuneko
+from sods_packages.imported.nix_hal_hardware_analyzer import nix_hal_hardware_analyzer
 from sods_packages.imported.nix_half import nix_half
+from sods_packages.imported.nix_halfempty import nix_halfempty
+from sods_packages.imported.nix_halftone import nix_halftone
+from sods_packages.imported.nix_halibut import nix_halibut
+from sods_packages.imported.nix_halide import nix_halide
+from sods_packages.imported.nix_halloy import nix_halloy
+from sods_packages.imported.nix_halo import nix_halo
+from sods_packages.imported.nix_halp import nix_halp
+from sods_packages.imported.nix_ham_unstable import nix_ham_unstable
 from sods_packages.imported.nix_hamlib import nix_hamlib
 from sods_packages.imported.nix_hamlib_4_7_2 import nix_hamlib_4_7_2
+from sods_packages.imported.nix_hammer import nix_hammer
+from sods_packages.imported.nix_hamr import nix_hamr
+from sods_packages.imported.nix_hamrs import nix_hamrs
+from sods_packages.imported.nix_hamrs_pro import nix_hamrs_pro
+from sods_packages.imported.nix_hamster import nix_hamster
+from sods_packages.imported.nix_hamtransfer import nix_hamtransfer
+from sods_packages.imported.nix_hanazono import nix_hanazono
+from sods_packages.imported.nix_handheld_daemon import nix_handheld_daemon
 from sods_packages.imported.nix_happstack_server import nix_happstack_server
 from sods_packages.imported.nix_happy import nix_happy
 from sods_packages.imported.nix_happy_eyeballs import nix_happy_eyeballs
@@ -10549,6 +10577,7 @@ from sods_packages.imported.nix_idna import nix_idna
 from sods_packages.imported.nix_ieee754 import nix_ieee754
 from sods_packages.imported.nix_ifaddr import nix_ifaddr
 from sods_packages.imported.nix_ifcopenshell import nix_ifcopenshell
+from sods_packages.imported.nix_igraph import nix_igraph
 from sods_packages.imported.nix_iir1 import nix_iir1
 from sods_packages.imported.nix_ijs import nix_ijs
 from sods_packages.imported.nix_iksemel import nix_iksemel
@@ -12016,6 +12045,7 @@ from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_openjph import nix_openjph
 from sods_packages.imported.nix_openldap import nix_openldap
 from sods_packages.imported.nix_openmesh import nix_openmesh
+from sods_packages.imported.nix_openmp import nix_openmp
 from sods_packages.imported.nix_openmpi import nix_openmpi
 from sods_packages.imported.nix_openpace import nix_openpace
 from sods_packages.imported.nix_openpgl import nix_openpgl
@@ -12202,6 +12232,7 @@ from sods_packages.imported.nix_plasma_activities import nix_plasma_activities
 from sods_packages.imported.nix_plasma_wayland_protocols import nix_plasma_wayland_protocols
 from sods_packages.imported.nix_platformdirs import nix_platformdirs
 from sods_packages.imported.nix_playerctl import nix_playerctl
+from sods_packages.imported.nix_plfit import nix_plfit
 from sods_packages.imported.nix_plib import nix_plib
 from sods_packages.imported.nix_plog import nix_plog
 from sods_packages.imported.nix_plotutils import nix_plotutils
@@ -13174,6 +13205,7 @@ from sods_packages.imported.nix_sysprof import nix_sysprof
 from sods_packages.imported.nix_system_fileio import nix_system_fileio
 from sods_packages.imported.nix_system_filepath import nix_system_filepath
 from sods_packages.imported.nix_system_preferences import nix_system_preferences
+from sods_packages.imported.nix_systemc import nix_systemc
 from sods_packages.imported.nix_systemd import nix_systemd
 from sods_packages.imported.nix_systemd_minimal import nix_systemd_minimal
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
@@ -13530,6 +13562,7 @@ from sods_packages.imported.nix_vector_th_unbox import nix_vector_th_unbox
 from sods_packages.imported.nix_venus_protocol import nix_venus_protocol
 from sods_packages.imported.nix_verboselogs import nix_verboselogs
 from sods_packages.imported.nix_verdict import nix_verdict
+from sods_packages.imported.nix_verilator import nix_verilator
 from sods_packages.imported.nix_vermin import nix_vermin
 from sods_packages.imported.nix_versioneer import nix_versioneer
 from sods_packages.imported.nix_versioningit import nix_versioningit
@@ -14306,6 +14339,8 @@ PACKAGES: Map[str, Package] = Map([
   ('GirCore.HarfBuzz-0.0', nix_GirCore_HarfBuzz_0_0),
   ('GirCore.Pango-1.0', nix_GirCore_Pango_1_0),
   ('GirCore.PangoCairo-1.0', nix_GirCore_PangoCairo_1_0),
+  ('Git-Repository', nix_Git_Repository),
+  ('Git-Version-Compare', nix_Git_Version_Compare),
   ('Glib', nix_Glib),
   ('Glib-Object-Introspection', nix_Glib_Object_Introspection),
   ('Glob', nix_Glob),
@@ -15070,6 +15105,8 @@ PACKAGES: Map[str, Package] = Map([
   ('PerlIO-utf8_strict', nix_PerlIO_utf8_strict),
   ('PkgConfig', nix_PkgConfig),
   ('Pod-Coverage', nix_Pod_Coverage),
+  ('Pod-Coverage-TrustPod', nix_Pod_Coverage_TrustPod),
+  ('Pod-Eventual', nix_Pod_Eventual),
   ('Pod-Parser', nix_Pod_Parser),
   ('Pod-Perldoc', nix_Pod_Perldoc),
   ('Pod-Spell', nix_Pod_Spell),
@@ -15255,6 +15292,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Swashbuckle.AspNetCore.SwaggerUI', nix_Swashbuckle_AspNetCore_SwaggerUI),
   ('Syntax-Keyword-Try', nix_Syntax_Keyword_Try),
   ('Sys-CPU', nix_Sys_CPU),
+  ('System-Command', nix_System_Command),
   ('System.AppContext', nix_System_AppContext),
   ('System.AppContext-4.3.0', nix_System_AppContext_4_3_0),
   ('System.Buffers', nix_System_Buffers),
@@ -15552,6 +15590,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Terminal.Gui', nix_Terminal_Gui),
   ('TerraFX.Interop.Windows', nix_TerraFX_Interop_Windows),
   ('Test-Base', nix_Test_Base),
+  ('Test-CPAN-Meta', nix_Test_CPAN_Meta),
   ('Test-Class', nix_Test_Class),
   ('Test-Class-Most', nix_Test_Class_Most),
   ('Test-CleanNamespaces', nix_Test_CleanNamespaces),
@@ -15582,6 +15621,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Test-Pod', nix_Test_Pod),
   ('Test-Pod-Coverage', nix_Test_Pod_Coverage),
   ('Test-Requires', nix_Test_Requires),
+  ('Test-Requires-Git', nix_Test_Requires_Git),
   ('Test-RequiresInternet', nix_Test_RequiresInternet),
   ('Test-Run', nix_Test_Run),
   ('Test-Run-CmdLine', nix_Test_Run_CmdLine),
@@ -18649,6 +18689,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clamav', nix_clamav),
   ('clamtk', nix_clamtk),
   ('clang', nix_clang),
+  ('clang-21.1.8', nix_clang_21_1_8),
   ('clang-analyzer', nix_clang_analyzer),
   ('clang-manpages', nix_clang_manpages),
   ('clang-tidy-sarif', nix_clang_tidy_sarif),
@@ -24200,9 +24241,29 @@ PACKAGES: Map[str, Package] = Map([
   ('hail', nix_hail),
   ('hailo1x-firmware', nix_hailo1x_firmware),
   ('hailo8-firmware', nix_hailo8_firmware),
+  ('haiti', nix_haiti),
+  ('hakrawler', nix_hakrawler),
+  ('hakuneko', nix_hakuneko),
+  ('hal-hardware-analyzer', nix_hal_hardware_analyzer),
   ('half', nix_half),
+  ('halfempty', nix_halfempty),
+  ('halftone', nix_halftone),
+  ('halibut', nix_halibut),
+  ('halide', nix_halide),
+  ('halloy', nix_halloy),
+  ('halo', nix_halo),
+  ('halp', nix_halp),
+  ('ham-unstable', nix_ham_unstable),
   ('hamlib', nix_hamlib),
   ('hamlib-4.7.2', nix_hamlib_4_7_2),
+  ('hammer', nix_hammer),
+  ('hamr', nix_hamr),
+  ('hamrs', nix_hamrs),
+  ('hamrs-pro', nix_hamrs_pro),
+  ('hamster', nix_hamster),
+  ('hamtransfer', nix_hamtransfer),
+  ('hanazono', nix_hanazono),
+  ('handheld-daemon', nix_handheld_daemon),
   ('happstack-server', nix_happstack_server),
   ('happy', nix_happy),
   ('happy-eyeballs', nix_happy_eyeballs),
@@ -24375,6 +24436,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ieee754', nix_ieee754),
   ('ifaddr', nix_ifaddr),
   ('ifcopenshell', nix_ifcopenshell),
+  ('igraph', nix_igraph),
   ('iir1', nix_iir1),
   ('ijs', nix_ijs),
   ('iksemel', nix_iksemel),
@@ -25842,6 +25904,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openjph', nix_openjph),
   ('openldap', nix_openldap),
   ('openmesh', nix_openmesh),
+  ('openmp', nix_openmp),
   ('openmpi', nix_openmpi),
   ('openpace', nix_openpace),
   ('openpgl', nix_openpgl),
@@ -26028,6 +26091,7 @@ PACKAGES: Map[str, Package] = Map([
   ('plasma-wayland-protocols', nix_plasma_wayland_protocols),
   ('platformdirs', nix_platformdirs),
   ('playerctl', nix_playerctl),
+  ('plfit', nix_plfit),
   ('plib', nix_plib),
   ('plog', nix_plog),
   ('plotutils', nix_plotutils),
@@ -27000,6 +27064,7 @@ PACKAGES: Map[str, Package] = Map([
   ('system-fileio', nix_system_fileio),
   ('system-filepath', nix_system_filepath),
   ('system-preferences', nix_system_preferences),
+  ('systemc', nix_systemc),
   ('systemd', nix_systemd),
   ('systemd-minimal', nix_systemd_minimal),
   ('systemd-minimal-libs', nix_systemd_minimal_libs),
@@ -27356,6 +27421,7 @@ PACKAGES: Map[str, Package] = Map([
   ('venus-protocol', nix_venus_protocol),
   ('verboselogs', nix_verboselogs),
   ('verdict', nix_verdict),
+  ('verilator', nix_verilator),
   ('vermin', nix_vermin),
   ('versioneer', nix_versioneer),
   ('versioningit', nix_versioningit),

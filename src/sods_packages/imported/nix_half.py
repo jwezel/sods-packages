@@ -4,27 +4,22 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_tasty_quickcheck import nix_tasty_quickcheck
-from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
-from sods_packages.imported.nix_tasty import nix_tasty
 
 nix_half = package(
   name='half',
-  version='0.3.3',
+  version='2.2.0',
   source=origin(
-    name='half-0.3.3.tar.gz',
-    sha256='00mb2xfz0q8sq8zxqpw3ycp1p8gjhlgc0wxh5xr7kzyn52b08xpl',
-    url='https://hackage.haskell.org/package/half-0.3.3.tar.gz',
+    name='source',
+    sha256='1rm444xmwc469cvvci47hh8kc5l0xwcm9mygpqj5i53jqq2a1lb5',
+    url='https://downloads.sourceforge.net/half/2.2.0/half-2.2.0.zip',
+    urls=('https://prdownloads.sourceforge.net/half/2.2.0/half-2.2.0.zip', 'https://netcologne.dl.sourceforge.net/sourceforge/half/2.2.0/half-2.2.0.zip', 'https://versaweb.dl.sourceforge.net/sourceforge/half/2.2.0/half-2.2.0.zip', 'https://freefr.dl.sourceforge.net/sourceforge/half/2.2.0/half-2.2.0.zip', 'https://osdn.dl.sourceforge.net/sourceforge/half/2.2.0/half-2.2.0.zip'),
+    recursive=True,
+    directory=True,
   ),
   build_system=gnu_build_system,
-  outputs=('out', 'doc'),
-  inputs=(
-    nix_tasty_quickcheck,
-    nix_QuickCheck,
-    nix_tasty,
-  ),
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
-  synopsis='Half-precision floating-point',
-  home_page='https://hackage.haskell.org/package/half',
-  license='BSD-3-Clause',
+  synopsis='C++ library for half precision floating point arithmetics',
+  home_page='',
+  license='MIT',
 )

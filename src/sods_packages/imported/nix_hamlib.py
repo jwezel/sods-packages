@@ -7,13 +7,13 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libusb_compat import nix_libusb_compat
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_libtool import nix_libtool
-from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_python3_3_11_18 import nix_python3_3_11_18
 from sods_packages.imported.nix_boost import nix_boost
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_gd import nix_gd
 from sods_packages.imported.nix_tcl import nix_tcl
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_hamlib = package(
   name='hamlib',
@@ -30,13 +30,13 @@ nix_hamlib = package(
     nix_libusb_compat,
     nix_perl,
     nix_libtool,
-    nix_python3,
+    nix_python3_3_11_18,
     nix_boost,
     ncurses,
     nix_swig,
     nix_gd,
     nix_tcl,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Runtime library to control radio transceivers and receivers',
