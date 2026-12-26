@@ -16,7 +16,7 @@ from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_libcap import nix_libcap
 from sods_packages.imported.nix_fuse import nix_fuse
 from sods_packages.imported.nix_udisks import nix_udisks
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_2 import nix_docbook_xml_4_2
 from sods_packages.imported.nix_avahi import nix_avahi
 from sods_packages.imported.nix_libcdio import nix_libcdio
 from sods_packages.imported.nix_libnfs import nix_libnfs
@@ -26,7 +26,7 @@ from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_libimobiledevice import nix_libimobiledevice
 from sods_packages.imported.nix_libcdio_paranoia import nix_libcdio_paranoia
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
 nix_gvfs = package(
@@ -52,7 +52,7 @@ nix_gvfs = package(
     nix_libcap,
     nix_fuse,
     nix_udisks,
-    nix_docbook_xml,
+    nix_docbook_xml_4_2,
     nix_avahi,
     nix_libcdio,
     nix_libnfs,
@@ -62,7 +62,7 @@ nix_gvfs = package(
     nix_libimobiledevice,
     nix_libcdio_paranoia,
     nix_python3,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_docbook_xsl_nons,
   ),
   impure_host_toolchain=True,

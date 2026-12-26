@@ -524,6 +524,8 @@ from sods_packages.imported.nix_Grpc_Net_Common import nix_Grpc_Net_Common
 from sods_packages.imported.nix_Grpc_Tools import nix_Grpc_Tools
 from sods_packages.imported.nix_Gtk3 import nix_Gtk3
 from sods_packages.imported.nix_Gtk3_SimpleList import nix_Gtk3_SimpleList
+from sods_packages.imported.nix_GxMatchEQ_lv2 import nix_GxMatchEQ_lv2
+from sods_packages.imported.nix_GxPlugins_lv2 import nix_GxPlugins_lv2
 from sods_packages.imported.nix_HStringTemplate import nix_HStringTemplate
 from sods_packages.imported.nix_HTML_Element_Extended import nix_HTML_Element_Extended
 from sods_packages.imported.nix_HTML_Form import nix_HTML_Form
@@ -10294,9 +10296,28 @@ from sods_packages.imported.nix_gut import nix_gut
 from sods_packages.imported.nix_gutenprint import nix_gutenprint
 from sods_packages.imported.nix_guvcview import nix_guvcview
 from sods_packages.imported.nix_guymager import nix_guymager
+from sods_packages.imported.nix_gv import nix_gv
 from sods_packages.imported.nix_gvfs import nix_gvfs
+from sods_packages.imported.nix_gvisor import nix_gvisor
+from sods_packages.imported.nix_gvm_libs import nix_gvm_libs
+from sods_packages.imported.nix_gvm_tools import nix_gvm_tools
+from sods_packages.imported.nix_gvpe import nix_gvpe
+from sods_packages.imported.nix_gvproxy import nix_gvproxy
+from sods_packages.imported.nix_gwe import nix_gwe
 from sods_packages.imported.nix_gweather_locations import nix_gweather_locations
+from sods_packages.imported.nix_gweled import nix_gweled
 from sods_packages.imported.nix_gwenhywfar import nix_gwenhywfar
+from sods_packages.imported.nix_gworkspace import nix_gworkspace
+from sods_packages.imported.nix_gwq import nix_gwq
+from sods_packages.imported.nix_gws import nix_gws
+from sods_packages.imported.nix_gwt_java import nix_gwt_java
+from sods_packages.imported.nix_gwyddion import nix_gwyddion
+from sods_packages.imported.nix_gx import nix_gx
+from sods_packages.imported.nix_gx_go import nix_gx_go
+from sods_packages.imported.nix_gxemul import nix_gxemul
+from sods_packages.imported.nix_gxkb import nix_gxkb
+from sods_packages.imported.nix_gxmessage import nix_gxmessage
+from sods_packages.imported.nix_gxml import nix_gxml
 from sods_packages.imported.nix_h1 import nix_h1
 from sods_packages.imported.nix_h11 import nix_h11
 from sods_packages.imported.nix_h2 import nix_h2
@@ -12012,6 +12033,7 @@ from sods_packages.imported.nix_packaging import nix_packaging
 from sods_packages.imported.nix_paf import nix_paf
 from sods_packages.imported.nix_paginate import nix_paginate
 from sods_packages.imported.nix_pagmo2 import nix_pagmo2
+from sods_packages.imported.nix_paho_mqtt_c import nix_paho_mqtt_c
 from sods_packages.imported.nix_pahole import nix_pahole
 from sods_packages.imported.nix_pandas import nix_pandas
 from sods_packages.imported.nix_pandoc import nix_pandoc
@@ -12564,6 +12586,7 @@ from sods_packages.imported.nix_quirc import nix_quirc
 from sods_packages.imported.nix_qwt import nix_qwt
 from sods_packages.imported.nix_qwt_6_3_0 import nix_qwt_6_3_0
 from sods_packages.imported.nix_rabbitmq_c import nix_rabbitmq_c
+from sods_packages.imported.nix_radcli import nix_radcli
 from sods_packages.imported.nix_radicale import nix_radicale
 from sods_packages.imported.nix_radish_bdd import nix_radish_bdd
 from sods_packages.imported.nix_raft_cowsql import nix_raft_cowsql
@@ -14253,6 +14276,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Grpc.Tools', nix_Grpc_Tools),
   ('Gtk3', nix_Gtk3),
   ('Gtk3-SimpleList', nix_Gtk3_SimpleList),
+  ('GxMatchEQ.lv2', nix_GxMatchEQ_lv2),
+  ('GxPlugins.lv2', nix_GxPlugins_lv2),
   ('HStringTemplate', nix_HStringTemplate),
   ('HTML-Element-Extended', nix_HTML_Element_Extended),
   ('HTML-Form', nix_HTML_Form),
@@ -24023,9 +24048,28 @@ PACKAGES: Map[str, Package] = Map([
   ('gutenprint', nix_gutenprint),
   ('guvcview', nix_guvcview),
   ('guymager', nix_guymager),
+  ('gv', nix_gv),
   ('gvfs', nix_gvfs),
+  ('gvisor', nix_gvisor),
+  ('gvm-libs', nix_gvm_libs),
+  ('gvm-tools', nix_gvm_tools),
+  ('gvpe', nix_gvpe),
+  ('gvproxy', nix_gvproxy),
+  ('gwe', nix_gwe),
   ('gweather-locations', nix_gweather_locations),
+  ('gweled', nix_gweled),
   ('gwenhywfar', nix_gwenhywfar),
+  ('gworkspace', nix_gworkspace),
+  ('gwq', nix_gwq),
+  ('gws', nix_gws),
+  ('gwt-java', nix_gwt_java),
+  ('gwyddion', nix_gwyddion),
+  ('gx', nix_gx),
+  ('gx-go', nix_gx_go),
+  ('gxemul', nix_gxemul),
+  ('gxkb', nix_gxkb),
+  ('gxmessage', nix_gxmessage),
+  ('gxml', nix_gxml),
   ('h1', nix_h1),
   ('h11', nix_h11),
   ('h2', nix_h2),
@@ -25741,6 +25785,7 @@ PACKAGES: Map[str, Package] = Map([
   ('paf', nix_paf),
   ('paginate', nix_paginate),
   ('pagmo2', nix_pagmo2),
+  ('paho.mqtt.c', nix_paho_mqtt_c),
   ('pahole', nix_pahole),
   ('pandas', nix_pandas),
   ('pandoc', nix_pandoc),
@@ -26293,6 +26338,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qwt', nix_qwt),
   ('qwt-6.3.0', nix_qwt_6_3_0),
   ('rabbitmq-c', nix_rabbitmq_c),
+  ('radcli', nix_radcli),
   ('radicale', nix_radicale),
   ('radish-bdd', nix_radish_bdd),
   ('raft-cowsql', nix_raft_cowsql),
