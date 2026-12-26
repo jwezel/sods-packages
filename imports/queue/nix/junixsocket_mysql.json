@@ -1,0 +1,51 @@
+{
+  "attr": "junixsocket-mysql",
+  "error": "com_kohlschutter_junixsocket_junixsocket-mysql: missing source metadata",
+  "metadata": {
+    "attr": "com_kohlschutter_junixsocket_junixsocket-mysql",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/841sn59wv5nb0wadrclz606z44g743ii-com_kohlschutter_junixsocket_junixsocket-mysql-2.11.1.drv": {
+        "attr": "com_kohlschutter_junixsocket_junixsocket-mysql",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "MySQL Connector/J socket factory for Unix domain socket connections via junixsocket",
+        "doCheck": false,
+        "drvPath": "/nix/store/841sn59wv5nb0wadrclz606z44g743ii-com_kohlschutter_junixsocket_junixsocket-mysql-2.11.1.drv",
+        "homepage": "https://kohlschutter.github.io/junixsocket/",
+        "license": "Apache-2.0",
+        "name": "com_kohlschutter_junixsocket_junixsocket-mysql-2.11.1",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "com_kohlschutter_junixsocket_junixsocket-mysql",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "2.11.1"
+      }
+    },
+    "description": "MySQL Connector/J socket factory for Unix domain socket connections via junixsocket",
+    "doCheck": false,
+    "drvPath": "/nix/store/841sn59wv5nb0wadrclz606z44g743ii-com_kohlschutter_junixsocket_junixsocket-mysql-2.11.1.drv",
+    "homepage": "https://kohlschutter.github.io/junixsocket/",
+    "license": "Apache-2.0",
+    "name": "com_kohlschutter_junixsocket_junixsocket-mysql-2.11.1",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "com_kohlschutter_junixsocket_junixsocket-mysql",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "2.11.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -1,0 +1,51 @@
+{
+  "attr": "junixsocket-common",
+  "error": "com_kohlschutter_junixsocket_junixsocket-common: missing source metadata",
+  "metadata": {
+    "attr": "com_kohlschutter_junixsocket_junixsocket-common",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/yh5a77q5ib84n18m8d7xad7c9gzbjc08-com_kohlschutter_junixsocket_junixsocket-common-2.11.1.drv": {
+        "attr": "com_kohlschutter_junixsocket_junixsocket-common",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Java/JNI library that allows the use of Unix Domain Sockets (AF_UNIX sockets) and other socket types, such as AF_TIPC and AF_VSOCK, from Java, using the standard Socket API",
+        "doCheck": false,
+        "drvPath": "/nix/store/yh5a77q5ib84n18m8d7xad7c9gzbjc08-com_kohlschutter_junixsocket_junixsocket-common-2.11.1.drv",
+        "homepage": "https://kohlschutter.github.io/junixsocket/",
+        "license": "Apache-2.0",
+        "name": "com_kohlschutter_junixsocket_junixsocket-common-2.11.1",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "com_kohlschutter_junixsocket_junixsocket-common",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "2.11.1"
+      }
+    },
+    "description": "Java/JNI library that allows the use of Unix Domain Sockets (AF_UNIX sockets) and other socket types, such as AF_TIPC and AF_VSOCK, from Java, using the standard Socket API",
+    "doCheck": false,
+    "drvPath": "/nix/store/yh5a77q5ib84n18m8d7xad7c9gzbjc08-com_kohlschutter_junixsocket_junixsocket-common-2.11.1.drv",
+    "homepage": "https://kohlschutter.github.io/junixsocket/",
+    "license": "Apache-2.0",
+    "name": "com_kohlschutter_junixsocket_junixsocket-common-2.11.1",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "com_kohlschutter_junixsocket_junixsocket-common",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "2.11.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

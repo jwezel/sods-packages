@@ -872,6 +872,7 @@ from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_5_0_1
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_6_0_36 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_6_0_36
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_7_0_20 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_7_0_20
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_34 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_34
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_5 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_5
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23
 from sods_packages.imported.nix_Microsoft_AspNetCore_Authentication_JwtBearer import nix_Microsoft_AspNetCore_Authentication_JwtBearer
 from sods_packages.imported.nix_Microsoft_AspNetCore_Authorization import nix_Microsoft_AspNetCore_Authorization
@@ -1228,6 +1229,7 @@ from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_5_0_17 i
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_6_0_36 import nix_Microsoft_NETCore_App_Runtime_linux_x64_6_0_36
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_7_0_20 import nix_Microsoft_NETCore_App_Runtime_linux_x64_7_0_20
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_34 import nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_34
+from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_5 import nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_5
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23 import nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost import nix_Microsoft_NETCore_DotNetAppHost
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost_10_0_15 import nix_Microsoft_NETCore_DotNetAppHost_10_0_15
@@ -1591,6 +1593,7 @@ from sods_packages.imported.nix_Quartz_Extensions_DependencyInjection import nix
 from sods_packages.imported.nix_Quartz_Extensions_Hosting import nix_Quartz_Extensions_Hosting
 from sods_packages.imported.nix_QuestPDF import nix_QuestPDF
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_QuikGraph import nix_QuikGraph
 from sods_packages.imported.nix_R import nix_R
 from sods_packages.imported.nix_RPC_XML import nix_RPC_XML
 from sods_packages.imported.nix_RSA import nix_RSA
@@ -1798,6 +1801,7 @@ from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerGen import nix_Swa
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerGen_10_3_1 import nix_Swashbuckle_AspNetCore_SwaggerGen_10_3_1
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerUI import nix_Swashbuckle_AspNetCore_SwaggerUI
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerUI_10_3_1 import nix_Swashbuckle_AspNetCore_SwaggerUI_10_3_1
+from sods_packages.imported.nix_Symbolism import nix_Symbolism
 from sods_packages.imported.nix_Syntax_Keyword_Try import nix_Syntax_Keyword_Try
 from sods_packages.imported.nix_Sys_CPU import nix_Sys_CPU
 from sods_packages.imported.nix_Sys_MemInfo import nix_Sys_MemInfo
@@ -12577,6 +12581,18 @@ from sods_packages.imported.nix_juledoc import nix_juledoc
 from sods_packages.imported.nix_julefmt import nix_julefmt
 from sods_packages.imported.nix_julia import nix_julia
 from sods_packages.imported.nix_julia_bin import nix_julia_bin
+from sods_packages.imported.nix_julius import nix_julius
+from sods_packages.imported.nix_julius_go import nix_julius_go
+from sods_packages.imported.nix_jumanpp import nix_jumanpp
+from sods_packages.imported.nix_jump import nix_jump
+from sods_packages.imported.nix_jumpapp import nix_jumpapp
+from sods_packages.imported.nix_jumpnbump import nix_jumpnbump
+from sods_packages.imported.nix_jumppad import nix_jumppad
+from sods_packages.imported.nix_jumpy import nix_jumpy
+from sods_packages.imported.nix_junction import nix_junction
+from sods_packages.imported.nix_junest import nix_junest
+from sods_packages.imported.nix_junicode import nix_junicode
+from sods_packages.imported.nix_juniper import nix_juniper
 from sods_packages.imported.nix_junit import nix_junit
 from sods_packages.imported.nix_junit_alcotest import nix_junit_alcotest
 from sods_packages.imported.nix_jupyter_builder import nix_jupyter_builder
@@ -15853,6 +15869,7 @@ from sods_packages.imported.nix_wl_pprint import nix_wl_pprint
 from sods_packages.imported.nix_wl_pprint_annotated import nix_wl_pprint_annotated
 from sods_packages.imported.nix_wlr_protocols import nix_wlr_protocols
 from sods_packages.imported.nix_wlroots import nix_wlroots
+from sods_packages.imported.nix_wmctrl import nix_wmctrl
 from sods_packages.imported.nix_woff2 import nix_woff2
 from sods_packages.imported.nix_word_wrap import nix_word_wrap
 from sods_packages.imported.nix_word8 import nix_word8
@@ -15938,6 +15955,7 @@ from sods_packages.imported.nix_xmltodict import nix_xmltodict
 from sods_packages.imported.nix_xorg_server import nix_xorg_server
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_xpm_pixbuf import nix_xpm_pixbuf
+from sods_packages.imported.nix_xprop import nix_xprop
 from sods_packages.imported.nix_xqilla import nix_xqilla
 from sods_packages.imported.nix_xrandr import nix_xrandr
 from sods_packages.imported.nix_xrdb import nix_xrdb
@@ -16946,6 +16964,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-6.0.36', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_6_0_36),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-7.0.20', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_7_0_20),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-8.0.34', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_34),
+  ('Microsoft.AspNetCore.App.Runtime.linux-x64-8.0.5', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_5),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-9.0.23', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23),
   ('Microsoft.AspNetCore.Authentication.JwtBearer', nix_Microsoft_AspNetCore_Authentication_JwtBearer),
   ('Microsoft.AspNetCore.Authorization', nix_Microsoft_AspNetCore_Authorization),
@@ -17302,6 +17321,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETCore.App.Runtime.linux-x64-6.0.36', nix_Microsoft_NETCore_App_Runtime_linux_x64_6_0_36),
   ('Microsoft.NETCore.App.Runtime.linux-x64-7.0.20', nix_Microsoft_NETCore_App_Runtime_linux_x64_7_0_20),
   ('Microsoft.NETCore.App.Runtime.linux-x64-8.0.34', nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_34),
+  ('Microsoft.NETCore.App.Runtime.linux-x64-8.0.5', nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_5),
   ('Microsoft.NETCore.App.Runtime.linux-x64-9.0.23', nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23),
   ('Microsoft.NETCore.DotNetAppHost', nix_Microsoft_NETCore_DotNetAppHost),
   ('Microsoft.NETCore.DotNetAppHost-10.0.15', nix_Microsoft_NETCore_DotNetAppHost_10_0_15),
@@ -17665,6 +17685,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Quartz.Extensions.Hosting', nix_Quartz_Extensions_Hosting),
   ('QuestPDF', nix_QuestPDF),
   ('QuickCheck', nix_QuickCheck),
+  ('QuikGraph', nix_QuikGraph),
   ('R', nix_R),
   ('RPC-XML', nix_RPC_XML),
   ('RSA', nix_RSA),
@@ -17872,6 +17893,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Swashbuckle.AspNetCore.SwaggerGen-10.3.1', nix_Swashbuckle_AspNetCore_SwaggerGen_10_3_1),
   ('Swashbuckle.AspNetCore.SwaggerUI', nix_Swashbuckle_AspNetCore_SwaggerUI),
   ('Swashbuckle.AspNetCore.SwaggerUI-10.3.1', nix_Swashbuckle_AspNetCore_SwaggerUI_10_3_1),
+  ('Symbolism', nix_Symbolism),
   ('Syntax-Keyword-Try', nix_Syntax_Keyword_Try),
   ('Sys-CPU', nix_Sys_CPU),
   ('Sys-MemInfo', nix_Sys_MemInfo),
@@ -28651,6 +28673,18 @@ PACKAGES: Map[str, Package] = Map([
   ('julefmt', nix_julefmt),
   ('julia', nix_julia),
   ('julia-bin', nix_julia_bin),
+  ('julius', nix_julius),
+  ('julius-go', nix_julius_go),
+  ('jumanpp', nix_jumanpp),
+  ('jump', nix_jump),
+  ('jumpapp', nix_jumpapp),
+  ('jumpnbump', nix_jumpnbump),
+  ('jumppad', nix_jumppad),
+  ('jumpy', nix_jumpy),
+  ('junction', nix_junction),
+  ('junest', nix_junest),
+  ('junicode', nix_junicode),
+  ('juniper', nix_juniper),
   ('junit', nix_junit),
   ('junit_alcotest', nix_junit_alcotest),
   ('jupyter-builder', nix_jupyter_builder),
@@ -31927,6 +31961,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wl-pprint-annotated', nix_wl_pprint_annotated),
   ('wlr-protocols', nix_wlr_protocols),
   ('wlroots', nix_wlroots),
+  ('wmctrl', nix_wmctrl),
   ('woff2', nix_woff2),
   ('word-wrap', nix_word_wrap),
   ('word8', nix_word8),
@@ -32012,6 +32047,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xorg-server', nix_xorg_server),
   ('xorgproto', nix_xorgproto),
   ('xpm-pixbuf', nix_xpm_pixbuf),
+  ('xprop', nix_xprop),
   ('xqilla', nix_xqilla),
   ('xrandr', nix_xrandr),
   ('xrdb', nix_xrdb),

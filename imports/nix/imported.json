@@ -5216,6 +5216,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_34"
   },
+  "Microsoft.AspNetCore.App.Runtime.linux-x64-8.0.5": {
+    "attr": "dependency:/nix/store/sz2f4811c69d1l0d9vs71n1ghp4kgnih-Microsoft.AspNetCore.App.Runtime.linux-x64-8.0.5.drv",
+    "module": "nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_5"
+  },
   "Microsoft.AspNetCore.App.Runtime.linux-x64-9.0.23": {
     "attr": "dependency:/nix/store/m01zgzln6nmxz56zrf7c7kq1nxhb5a3r-Microsoft.AspNetCore.App.Runtime.linux-x64-9.0.23.drv",
     "module": "nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23",
@@ -7351,6 +7357,12 @@
     "module": "nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_34",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_34"
+  },
+  "Microsoft.NETCore.App.Runtime.linux-x64-8.0.5": {
+    "attr": "dependency:/nix/store/irjw4s1acc8ivqa057kjh31xyn63s7mp-Microsoft.NETCore.App.Runtime.linux-x64-8.0.5.drv",
+    "module": "nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_5"
   },
   "Microsoft.NETCore.App.Runtime.linux-x64-9.0.23": {
     "attr": "dependency:/nix/store/jj1r0liw07qyq3mn0309lwpfhjgp7snp-Microsoft.NETCore.App.Runtime.linux-x64-9.0.23.drv",
@@ -9530,6 +9542,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_QuickCheck"
   },
+  "QuikGraph": {
+    "attr": "dependency:/nix/store/ch8qkx0qqm72s891mqmayfx5b6b1bk25-QuikGraph-2.5.0.drv",
+    "module": "nix_QuikGraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_QuikGraph"
+  },
   "R": {
     "attr": "R",
     "module": "nix_R",
@@ -10771,6 +10789,12 @@
     "module": "nix_Swashbuckle_AspNetCore_SwaggerUI_10_3_1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Swashbuckle_AspNetCore_SwaggerUI_10_3_1"
+  },
+  "Symbolism": {
+    "attr": "dependency:/nix/store/qcvhqynilr3zd54gizw7b8pv3zsf5zsj-Symbolism-1.0.4.drv",
+    "module": "nix_Symbolism",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Symbolism"
   },
   "Syntax-Keyword-Try": {
     "attr": "dependency:/nix/store/ibwn5nv6rxj1b0cfja2r7wxvra6d3fgw-perl5.42.3-Syntax-Keyword-Try-0.30.drv",
@@ -77043,7 +77067,11 @@
   },
   "julia": {
     "aliases": [
-      "julia-stable"
+      "julia-stable",
+      "julia_110",
+      "julia_111",
+      "julia_112",
+      "julia_113"
     ],
     "attr": "julia",
     "module": "nix_julia",
@@ -77054,14 +77082,96 @@
     "aliases": [
       "julia-lts",
       "julia-lts-bin",
-      "julia-stable-bin"
+      "julia-stable-bin",
+      "julia_110-bin",
+      "julia_111-bin",
+      "julia_112-bin",
+      "julia_113-bin"
     ],
     "attr": "julia-bin",
     "module": "nix_julia_bin",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_julia_bin"
   },
+  "julius": {
+    "attr": "julius",
+    "module": "nix_julius",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_julius"
+  },
+  "julius-go": {
+    "attr": "julius-go",
+    "module": "nix_julius_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_julius_go"
+  },
+  "jumanpp": {
+    "attr": "jumanpp",
+    "module": "nix_jumanpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jumanpp"
+  },
+  "jump": {
+    "attr": "jump",
+    "module": "nix_jump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jump"
+  },
+  "jumpapp": {
+    "attr": "jumpapp",
+    "module": "nix_jumpapp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jumpapp"
+  },
+  "jumpnbump": {
+    "attr": "jumpnbump",
+    "module": "nix_jumpnbump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jumpnbump"
+  },
+  "jumppad": {
+    "attr": "jumppad",
+    "module": "nix_jumppad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jumppad"
+  },
+  "jumpy": {
+    "attr": "jumpy",
+    "module": "nix_jumpy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jumpy"
+  },
+  "junction": {
+    "aliases": [
+      "junction-font"
+    ],
+    "attr": "junction",
+    "module": "nix_junction",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_junction"
+  },
+  "junest": {
+    "attr": "junest",
+    "module": "nix_junest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_junest"
+  },
+  "junicode": {
+    "attr": "junicode",
+    "module": "nix_junicode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_junicode"
+  },
+  "juniper": {
+    "attr": "juniper",
+    "module": "nix_juniper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_juniper"
+  },
   "junit": {
+    "aliases": [
+      "junit_4"
+    ],
     "attr": "dependency:/nix/store/14kpc0hga4n1vlxrwl54df0i2np1lngg-ocaml5.5.2-junit-2.3.0.drv",
     "module": "nix_junit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -96769,6 +96879,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wlroots"
   },
+  "wmctrl": {
+    "attr": "dependency:/nix/store/2axrrflyqq1bx0k6j6iw01za6rlpp9p5-wmctrl-1.07.drv",
+    "module": "nix_wmctrl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wmctrl"
+  },
   "woff2": {
     "attr": "dependency:/nix/store/sdz7vnl87c94fh07gs6k4wvfqvxvmshd-woff2-1.0.2.drv",
     "module": "nix_woff2",
@@ -97278,6 +97394,12 @@
     "module": "nix_xpm_pixbuf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xpm_pixbuf"
+  },
+  "xprop": {
+    "attr": "dependency:/nix/store/ahin6s3p5lri5f07jcm8wfc9a3xqr9dq-xprop-1.2.8.drv",
+    "module": "nix_xprop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xprop"
   },
   "xqilla": {
     "attr": "dependency:/nix/store/kngg759zshkvjqj39vh1ggmzrv97m4ly-xqilla-2.3.4.drv",

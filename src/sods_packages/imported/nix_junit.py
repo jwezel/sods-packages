@@ -19,6 +19,7 @@ nix_junit = package(
     url='https://github.com/Khady/ocaml-junit/releases/download/2.3.0/junit-2.3.0.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
     nix_ocaml5_5_2_ptime,
