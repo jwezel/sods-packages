@@ -401,6 +401,7 @@ from sods_packages.imported.nix_Downloader import nix_Downloader
 from sods_packages.imported.nix_DryIoc_dll import nix_DryIoc_dll
 from sods_packages.imported.nix_Duplicati_StreamUtil import nix_Duplicati_StreamUtil
 from sods_packages.imported.nix_EFCore_NamingConventions import nix_EFCore_NamingConventions
+from sods_packages.imported.nix_ETL import nix_ETL
 from sods_packages.imported.nix_EV import nix_EV
 from sods_packages.imported.nix_EZminc import nix_EZminc
 from sods_packages.imported.nix_Encode import nix_Encode
@@ -8652,6 +8653,7 @@ from sods_packages.imported.nix_fuse_archive import nix_fuse_archive
 from sods_packages.imported.nix_fuse_emulator import nix_fuse_emulator
 from sods_packages.imported.nix_fuse_overlayfs import nix_fuse_overlayfs
 from sods_packages.imported.nix_fuse3 import nix_fuse3
+from sods_packages.imported.nix_fused_effects import nix_fused_effects
 from sods_packages.imported.nix_fusee_interfacee_tk import nix_fusee_interfacee_tk
 from sods_packages.imported.nix_fusee_nano import nix_fusee_nano
 from sods_packages.imported.nix_fusesoc import nix_fusesoc
@@ -10668,6 +10670,7 @@ from sods_packages.imported.nix_hecate import nix_hecate
 from sods_packages.imported.nix_hedgedoc import nix_hedgedoc
 from sods_packages.imported.nix_hedgedoc_cli import nix_hedgedoc_cli
 from sods_packages.imported.nix_hedgehog import nix_hedgehog
+from sods_packages.imported.nix_hedgehog_fn import nix_hedgehog_fn
 from sods_packages.imported.nix_hedgemodmanager import nix_hedgemodmanager
 from sods_packages.imported.nix_hedgewars import nix_hedgewars
 from sods_packages.imported.nix_heh import nix_heh
@@ -10784,9 +10787,31 @@ from sods_packages.imported.nix_highscore_gearsystem import nix_highscore_gearsy
 from sods_packages.imported.nix_highscore_mednafen import nix_highscore_mednafen
 from sods_packages.imported.nix_highscore_mgba import nix_highscore_mgba
 from sods_packages.imported.nix_highscore_mupen64plus import nix_highscore_mupen64plus
+from sods_packages.imported.nix_highscore_nestopia import nix_highscore_nestopia
+from sods_packages.imported.nix_highscore_prosystem import nix_highscore_prosystem
+from sods_packages.imported.nix_highscore_sameboy import nix_highscore_sameboy
+from sods_packages.imported.nix_highscore_stella import nix_highscore_stella
 from sods_packages.imported.nix_highscore_unwrapped import nix_highscore_unwrapped
+from sods_packages.imported.nix_hii import nix_hii
+from sods_packages.imported.nix_hikounomizu import nix_hikounomizu
+from sods_packages.imported.nix_hiksink import nix_hiksink
+from sods_packages.imported.nix_hilbish import nix_hilbish
+from sods_packages.imported.nix_himalaya import nix_himalaya
+from sods_packages.imported.nix_himitsu import nix_himitsu
+from sods_packages.imported.nix_hindsight_api_slim import nix_hindsight_api_slim
+from sods_packages.imported.nix_hindsight_cli import nix_hindsight_cli
+from sods_packages.imported.nix_hinit import nix_hinit
+from sods_packages.imported.nix_hinoirisetr import nix_hinoirisetr
 from sods_packages.imported.nix_hinotify import nix_hinotify
+from sods_packages.imported.nix_hired import nix_hired
 from sods_packages.imported.nix_hiredis import nix_hiredis
+from sods_packages.imported.nix_hiredis_vip import nix_hiredis_vip
+from sods_packages.imported.nix_hisat2 import nix_hisat2
+from sods_packages.imported.nix_hishtory import nix_hishtory
+from sods_packages.imported.nix_hitch import nix_hitch
+from sods_packages.imported.nix_hitori import nix_hitori
+from sods_packages.imported.nix_hittekaart import nix_hittekaart
+from sods_packages.imported.nix_hivelytracker import nix_hivelytracker
 from sods_packages.imported.nix_hivex import nix_hivex
 from sods_packages.imported.nix_hjsmin import nix_hjsmin
 from sods_packages.imported.nix_hmap import nix_hmap
@@ -10830,6 +10855,7 @@ from sods_packages.imported.nix_hspec_core import nix_hspec_core
 from sods_packages.imported.nix_hspec_discover import nix_hspec_discover
 from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
 from sods_packages.imported.nix_hspec_golden import nix_hspec_golden
+from sods_packages.imported.nix_hspec_hedgehog import nix_hspec_hedgehog
 from sods_packages.imported.nix_hspec_megaparsec import nix_hspec_megaparsec
 from sods_packages.imported.nix_hspec_meta import nix_hspec_meta
 from sods_packages.imported.nix_hspec_wai import nix_hspec_wai
@@ -12045,6 +12071,7 @@ from sods_packages.imported.nix_mksh import nix_mksh
 from sods_packages.imported.nix_mktemp import nix_mktemp
 from sods_packages.imported.nix_ml_dtypes import nix_ml_dtypes
 from sods_packages.imported.nix_mlkem import nix_mlkem
+from sods_packages.imported.nix_mlt import nix_mlt
 from sods_packages.imported.nix_mlton import nix_mlton
 from sods_packages.imported.nix_mma import nix_mma
 from sods_packages.imported.nix_mmap import nix_mmap
@@ -12085,6 +12112,7 @@ from sods_packages.imported.nix_motion import nix_motion
 from sods_packages.imported.nix_moto import nix_moto
 from sods_packages.imported.nix_motor import nix_motor
 from sods_packages.imported.nix_mountpoints import nix_mountpoints
+from sods_packages.imported.nix_movit import nix_movit
 from sods_packages.imported.nix_mpdecimal import nix_mpdecimal
 from sods_packages.imported.nix_mpegdash import nix_mpegdash
 from sods_packages.imported.nix_mpfi import nix_mpfi
@@ -12225,6 +12253,7 @@ from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
 from sods_packages.imported.nix_nodejs_26_15_0 import nix_nodejs_26_15_0
 from sods_packages.imported.nix_nodejs_slim import nix_nodejs_slim
 from sods_packages.imported.nix_nodtool import nix_nodtool
+from sods_packages.imported.nix_nogon import nix_nogon
 from sods_packages.imported.nix_noiseprotocol import nix_noiseprotocol
 from sods_packages.imported.nix_nothunks import nix_nothunks
 from sods_packages.imported.nix_notmuch import nix_notmuch
@@ -13130,6 +13159,7 @@ from sods_packages.imported.nix_retry import nix_retry
 from sods_packages.imported.nix_rfc3339_validator import nix_rfc3339_validator
 from sods_packages.imported.nix_rfc3986 import nix_rfc3986
 from sods_packages.imported.nix_rfc3987 import nix_rfc3987
+from sods_packages.imported.nix_rgbds import nix_rgbds
 from sods_packages.imported.nix_rhash import nix_rhash
 from sods_packages.imported.nix_rhino import nix_rhino
 from sods_packages.imported.nix_rich import nix_rich
@@ -13166,6 +13196,7 @@ from sods_packages.imported.nix_rsa import nix_rsa
 from sods_packages.imported.nix_rstr import nix_rstr
 from sods_packages.imported.nix_rsync import nix_rsync
 from sods_packages.imported.nix_rtaudio import nix_rtaudio
+from sods_packages.imported.nix_rtaudio_5_2_0 import nix_rtaudio_5_2_0
 from sods_packages.imported.nix_rtg_tools import nix_rtg_tools
 from sods_packages.imported.nix_rtl_sdr_blog import nix_rtl_sdr_blog
 from sods_packages.imported.nix_rtmidi import nix_rtmidi
@@ -13446,6 +13477,7 @@ from sods_packages.imported.nix_sparsehash import nix_sparsehash
 from sods_packages.imported.nix_spawn import nix_spawn
 from sods_packages.imported.nix_spdlog import nix_spdlog
 from sods_packages.imported.nix_spdx import nix_spdx
+from sods_packages.imported.nix_spdx_license import nix_spdx_license
 from sods_packages.imported.nix_spdx_licenses import nix_spdx_licenses
 from sods_packages.imported.nix_spectra import nix_spectra
 from sods_packages.imported.nix_speech_dispatcher import nix_speech_dispatcher
@@ -13577,6 +13609,7 @@ from sods_packages.imported.nix_symfpu import nix_symfpu
 from sods_packages.imported.nix_sympy import nix_sympy
 from sods_packages.imported.nix_syndication import nix_syndication
 from sods_packages.imported.nix_syndication_domination import nix_syndication_domination
+from sods_packages.imported.nix_synfig import nix_synfig
 from sods_packages.imported.nix_syntax_highlighting import nix_syntax_highlighting
 from sods_packages.imported.nix_syrupy import nix_syrupy
 from sods_packages.imported.nix_sysfsutils import nix_sysfsutils
@@ -13741,6 +13774,7 @@ from sods_packages.imported.nix_toml_7_1_0 import nix_toml_7_1_0
 from sods_packages.imported.nix_toml_f import nix_toml_f
 from sods_packages.imported.nix_toml_parser import nix_toml_parser
 from sods_packages.imported.nix_toml11 import nix_toml11
+from sods_packages.imported.nix_tomland import nix_tomland
 from sods_packages.imported.nix_tomli import nix_tomli
 from sods_packages.imported.nix_tomli_w import nix_tomli_w
 from sods_packages.imported.nix_tomlkit import nix_tomlkit
@@ -13925,6 +13959,7 @@ from sods_packages.imported.nix_uwsgi import nix_uwsgi
 from sods_packages.imported.nix_v4l_utils import nix_v4l_utils
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_valgrind import nix_valgrind
+from sods_packages.imported.nix_validation_selective import nix_validation_selective
 from sods_packages.imported.nix_validators import nix_validators
 from sods_packages.imported.nix_valijson import nix_valijson
 from sods_packages.imported.nix_valkey import nix_valkey
@@ -14654,6 +14689,7 @@ PACKAGES: Map[str, Package] = Map([
   ('DryIoc.dll', nix_DryIoc_dll),
   ('Duplicati.StreamUtil', nix_Duplicati_StreamUtil),
   ('EFCore.NamingConventions', nix_EFCore_NamingConventions),
+  ('ETL', nix_ETL),
   ('EV', nix_EV),
   ('EZminc', nix_EZminc),
   ('Encode', nix_Encode),
@@ -22905,6 +22941,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fuse-emulator', nix_fuse_emulator),
   ('fuse-overlayfs', nix_fuse_overlayfs),
   ('fuse3', nix_fuse3),
+  ('fused-effects', nix_fused_effects),
   ('fusee-interfacee-tk', nix_fusee_interfacee_tk),
   ('fusee-nano', nix_fusee_nano),
   ('fusesoc', nix_fusesoc),
@@ -24921,6 +24958,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hedgedoc', nix_hedgedoc),
   ('hedgedoc-cli', nix_hedgedoc_cli),
   ('hedgehog', nix_hedgehog),
+  ('hedgehog-fn', nix_hedgehog_fn),
   ('hedgemodmanager', nix_hedgemodmanager),
   ('hedgewars', nix_hedgewars),
   ('heh', nix_heh),
@@ -25037,9 +25075,31 @@ PACKAGES: Map[str, Package] = Map([
   ('highscore-mednafen', nix_highscore_mednafen),
   ('highscore-mgba', nix_highscore_mgba),
   ('highscore-mupen64plus', nix_highscore_mupen64plus),
+  ('highscore-nestopia', nix_highscore_nestopia),
+  ('highscore-prosystem', nix_highscore_prosystem),
+  ('highscore-sameboy', nix_highscore_sameboy),
+  ('highscore-stella', nix_highscore_stella),
   ('highscore-unwrapped', nix_highscore_unwrapped),
+  ('hii', nix_hii),
+  ('hikounomizu', nix_hikounomizu),
+  ('hiksink', nix_hiksink),
+  ('hilbish', nix_hilbish),
+  ('himalaya', nix_himalaya),
+  ('himitsu', nix_himitsu),
+  ('hindsight-api-slim', nix_hindsight_api_slim),
+  ('hindsight-cli', nix_hindsight_cli),
+  ('hinit', nix_hinit),
+  ('hinoirisetr', nix_hinoirisetr),
   ('hinotify', nix_hinotify),
+  ('hired', nix_hired),
   ('hiredis', nix_hiredis),
+  ('hiredis-vip', nix_hiredis_vip),
+  ('hisat2', nix_hisat2),
+  ('hishtory', nix_hishtory),
+  ('hitch', nix_hitch),
+  ('hitori', nix_hitori),
+  ('hittekaart', nix_hittekaart),
+  ('hivelytracker', nix_hivelytracker),
   ('hivex', nix_hivex),
   ('hjsmin', nix_hjsmin),
   ('hmap', nix_hmap),
@@ -25083,6 +25143,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hspec-discover', nix_hspec_discover),
   ('hspec-expectations', nix_hspec_expectations),
   ('hspec-golden', nix_hspec_golden),
+  ('hspec-hedgehog', nix_hspec_hedgehog),
   ('hspec-megaparsec', nix_hspec_megaparsec),
   ('hspec-meta', nix_hspec_meta),
   ('hspec-wai', nix_hspec_wai),
@@ -26298,6 +26359,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mktemp', nix_mktemp),
   ('ml-dtypes', nix_ml_dtypes),
   ('mlkem', nix_mlkem),
+  ('mlt', nix_mlt),
   ('mlton', nix_mlton),
   ('mma', nix_mma),
   ('mmap', nix_mmap),
@@ -26338,6 +26400,7 @@ PACKAGES: Map[str, Package] = Map([
   ('moto', nix_moto),
   ('motor', nix_motor),
   ('mountpoints', nix_mountpoints),
+  ('movit', nix_movit),
   ('mpdecimal', nix_mpdecimal),
   ('mpegdash', nix_mpegdash),
   ('mpfi', nix_mpfi),
@@ -26478,6 +26541,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nodejs-26.15.0', nix_nodejs_26_15_0),
   ('nodejs-slim', nix_nodejs_slim),
   ('nodtool', nix_nodtool),
+  ('nogon', nix_nogon),
   ('noiseprotocol', nix_noiseprotocol),
   ('nothunks', nix_nothunks),
   ('notmuch', nix_notmuch),
@@ -27383,6 +27447,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rfc3339-validator', nix_rfc3339_validator),
   ('rfc3986', nix_rfc3986),
   ('rfc3987', nix_rfc3987),
+  ('rgbds', nix_rgbds),
   ('rhash', nix_rhash),
   ('rhino', nix_rhino),
   ('rich', nix_rich),
@@ -27419,6 +27484,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rstr', nix_rstr),
   ('rsync', nix_rsync),
   ('rtaudio', nix_rtaudio),
+  ('rtaudio-5.2.0', nix_rtaudio_5_2_0),
   ('rtg-tools', nix_rtg_tools),
   ('rtl-sdr-blog', nix_rtl_sdr_blog),
   ('rtmidi', nix_rtmidi),
@@ -27699,6 +27765,7 @@ PACKAGES: Map[str, Package] = Map([
   ('spawn', nix_spawn),
   ('spdlog', nix_spdlog),
   ('spdx', nix_spdx),
+  ('spdx-license', nix_spdx_license),
   ('spdx_licenses', nix_spdx_licenses),
   ('spectra', nix_spectra),
   ('speech-dispatcher', nix_speech_dispatcher),
@@ -27830,6 +27897,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sympy', nix_sympy),
   ('syndication', nix_syndication),
   ('syndication-domination', nix_syndication_domination),
+  ('synfig', nix_synfig),
   ('syntax-highlighting', nix_syntax_highlighting),
   ('syrupy', nix_syrupy),
   ('sysfsutils', nix_sysfsutils),
@@ -27994,6 +28062,7 @@ PACKAGES: Map[str, Package] = Map([
   ('toml-f', nix_toml_f),
   ('toml-parser', nix_toml_parser),
   ('toml11', nix_toml11),
+  ('tomland', nix_tomland),
   ('tomli', nix_tomli),
   ('tomli-w', nix_tomli_w),
   ('tomlkit', nix_tomlkit),
@@ -28178,6 +28247,7 @@ PACKAGES: Map[str, Package] = Map([
   ('v4l-utils', nix_v4l_utils),
   ('vala', nix_vala),
   ('valgrind', nix_valgrind),
+  ('validation-selective', nix_validation_selective),
   ('validators', nix_validators),
   ('valijson', nix_valijson),
   ('valkey', nix_valkey),
