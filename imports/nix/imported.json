@@ -81453,6 +81453,153 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kubectl_linstor"
   },
+  "kubectl-neat": {
+    "attr": "kubectl-neat",
+    "module": "nix_kubectl_neat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_neat"
+  },
+  "kubectl-node-shell": {
+    "attr": "kubectl-node-shell",
+    "module": "nix_kubectl_node_shell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_node_shell"
+  },
+  "kubectl-rabbitmq": {
+    "attr": "kubectl-rabbitmq",
+    "module": "nix_kubectl_rabbitmq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_rabbitmq"
+  },
+  "kubectl-rook-ceph": {
+    "attr": "kubectl-rook-ceph",
+    "module": "nix_kubectl_rook_ceph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_rook_ceph"
+  },
+  "kubectl-tree": {
+    "attr": "kubectl-tree",
+    "module": "nix_kubectl_tree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_tree"
+  },
+  "kubectl-validate": {
+    "attr": "kubectl-validate",
+    "module": "nix_kubectl_validate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_validate"
+  },
+  "kubectl-view-allocations": {
+    "attr": "kubectl-view-allocations",
+    "module": "nix_kubectl_view_allocations",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_view_allocations"
+  },
+  "kubectl-view-secret": {
+    "attr": "kubectl-view-secret",
+    "module": "nix_kubectl_view_secret",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_view_secret"
+  },
+  "kubectx": {
+    "attr": "kubectx",
+    "module": "nix_kubectx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectx"
+  },
+  "kubedb-cli": {
+    "attr": "kubedb-cli",
+    "module": "nix_kubedb_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubedb_cli"
+  },
+  "kubedock": {
+    "attr": "kubedock",
+    "module": "nix_kubedock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubedock"
+  },
+  "kubedog": {
+    "attr": "kubedog",
+    "module": "nix_kubedog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubedog"
+  },
+  "kubefetch": {
+    "attr": "kubefetch",
+    "module": "nix_kubefetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubefetch"
+  },
+  "kubefirst": {
+    "attr": "kubefirst",
+    "module": "nix_kubefirst",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubefirst"
+  },
+  "kubefwd": {
+    "attr": "kubefwd",
+    "module": "nix_kubefwd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubefwd"
+  },
+  "kubelogin": {
+    "aliases": [
+      "kubelogin-oidc"
+    ],
+    "attr": "kubelogin",
+    "module": "nix_kubelogin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubelogin"
+  },
+  "kubemq-community": {
+    "attr": "kubemq-community",
+    "module": "nix_kubemq_community",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubemq_community"
+  },
+  "kubemqctl": {
+    "attr": "kubemqctl",
+    "module": "nix_kubemqctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubemqctl"
+  },
+  "kubent": {
+    "attr": "kubent",
+    "module": "nix_kubent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubent"
+  },
+  "kubeone": {
+    "attr": "kubeone",
+    "module": "nix_kubeone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubeone"
+  },
+  "kubeprompt": {
+    "attr": "kubeprompt",
+    "module": "nix_kubeprompt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubeprompt"
+  },
+  "kubepug": {
+    "attr": "kubepug",
+    "module": "nix_kubepug",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubepug"
+  },
+  "kubergrunt": {
+    "attr": "kubergrunt",
+    "module": "nix_kubergrunt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubergrunt"
+  },
+  "kubernetes": {
+    "attr": "kubernetes",
+    "module": "nix_kubernetes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubernetes"
+  },
   "kubernetes-helm": {
     "attr": "dependency:/nix/store/2pkpxdcnzpfi7qx9iy91622sh8gd2wpn-kubernetes-helm-4.3.3.drv",
     "module": "nix_kubernetes_helm",

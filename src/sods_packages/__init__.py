@@ -13281,6 +13281,30 @@ from sods_packages.imported.nix_kubectl_kcl import nix_kubectl_kcl
 from sods_packages.imported.nix_kubectl_klock import nix_kubectl_klock
 from sods_packages.imported.nix_kubectl_ktop import nix_kubectl_ktop
 from sods_packages.imported.nix_kubectl_linstor import nix_kubectl_linstor
+from sods_packages.imported.nix_kubectl_neat import nix_kubectl_neat
+from sods_packages.imported.nix_kubectl_node_shell import nix_kubectl_node_shell
+from sods_packages.imported.nix_kubectl_rabbitmq import nix_kubectl_rabbitmq
+from sods_packages.imported.nix_kubectl_rook_ceph import nix_kubectl_rook_ceph
+from sods_packages.imported.nix_kubectl_tree import nix_kubectl_tree
+from sods_packages.imported.nix_kubectl_validate import nix_kubectl_validate
+from sods_packages.imported.nix_kubectl_view_allocations import nix_kubectl_view_allocations
+from sods_packages.imported.nix_kubectl_view_secret import nix_kubectl_view_secret
+from sods_packages.imported.nix_kubectx import nix_kubectx
+from sods_packages.imported.nix_kubedb_cli import nix_kubedb_cli
+from sods_packages.imported.nix_kubedock import nix_kubedock
+from sods_packages.imported.nix_kubedog import nix_kubedog
+from sods_packages.imported.nix_kubefetch import nix_kubefetch
+from sods_packages.imported.nix_kubefirst import nix_kubefirst
+from sods_packages.imported.nix_kubefwd import nix_kubefwd
+from sods_packages.imported.nix_kubelogin import nix_kubelogin
+from sods_packages.imported.nix_kubemq_community import nix_kubemq_community
+from sods_packages.imported.nix_kubemqctl import nix_kubemqctl
+from sods_packages.imported.nix_kubent import nix_kubent
+from sods_packages.imported.nix_kubeone import nix_kubeone
+from sods_packages.imported.nix_kubeprompt import nix_kubeprompt
+from sods_packages.imported.nix_kubepug import nix_kubepug
+from sods_packages.imported.nix_kubergrunt import nix_kubergrunt
+from sods_packages.imported.nix_kubernetes import nix_kubernetes
 from sods_packages.imported.nix_kubernetes_helm import nix_kubernetes_helm
 from sods_packages.imported.nix_kunitconversion import nix_kunitconversion
 from sods_packages.imported.nix_kuserfeedback import nix_kuserfeedback
@@ -30069,6 +30093,30 @@ PACKAGES: Map[str, Package] = Map([
   ('kubectl-klock', nix_kubectl_klock),
   ('kubectl-ktop', nix_kubectl_ktop),
   ('kubectl-linstor', nix_kubectl_linstor),
+  ('kubectl-neat', nix_kubectl_neat),
+  ('kubectl-node-shell', nix_kubectl_node_shell),
+  ('kubectl-rabbitmq', nix_kubectl_rabbitmq),
+  ('kubectl-rook-ceph', nix_kubectl_rook_ceph),
+  ('kubectl-tree', nix_kubectl_tree),
+  ('kubectl-validate', nix_kubectl_validate),
+  ('kubectl-view-allocations', nix_kubectl_view_allocations),
+  ('kubectl-view-secret', nix_kubectl_view_secret),
+  ('kubectx', nix_kubectx),
+  ('kubedb-cli', nix_kubedb_cli),
+  ('kubedock', nix_kubedock),
+  ('kubedog', nix_kubedog),
+  ('kubefetch', nix_kubefetch),
+  ('kubefirst', nix_kubefirst),
+  ('kubefwd', nix_kubefwd),
+  ('kubelogin', nix_kubelogin),
+  ('kubemq-community', nix_kubemq_community),
+  ('kubemqctl', nix_kubemqctl),
+  ('kubent', nix_kubent),
+  ('kubeone', nix_kubeone),
+  ('kubeprompt', nix_kubeprompt),
+  ('kubepug', nix_kubepug),
+  ('kubergrunt', nix_kubergrunt),
+  ('kubernetes', nix_kubernetes),
   ('kubernetes-helm', nix_kubernetes_helm),
   ('kunitconversion', nix_kunitconversion),
   ('kuserfeedback', nix_kuserfeedback),
