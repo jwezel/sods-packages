@@ -10222,13 +10222,47 @@ from sods_packages.imported.nix_guake import nix_guake
 from sods_packages.imported.nix_gubbi_font import nix_gubbi_font
 from sods_packages.imported.nix_gucci import nix_gucci
 from sods_packages.imported.nix_gucharmap import nix_gucharmap
+from sods_packages.imported.nix_guesswidth import nix_guesswidth
 from sods_packages.imported.nix_guest_agent import nix_guest_agent
+from sods_packages.imported.nix_guestfs_tools import nix_guestfs_tools
+from sods_packages.imported.nix_guetzli import nix_guetzli
+from sods_packages.imported.nix_guff import nix_guff
+from sods_packages.imported.nix_guglielmo import nix_guglielmo
+from sods_packages.imported.nix_gui_for_singbox import nix_gui_for_singbox
 from sods_packages.imported.nix_guile import nix_guile
+from sods_packages.imported.nix_guile_aspell import nix_guile_aspell
+from sods_packages.imported.nix_guile_avahi import nix_guile_avahi
+from sods_packages.imported.nix_guile_cairo import nix_guile_cairo
+from sods_packages.imported.nix_guile_chickadee import nix_guile_chickadee
+from sods_packages.imported.nix_guile_colorized import nix_guile_colorized
+from sods_packages.imported.nix_guile_commonmark import nix_guile_commonmark
+from sods_packages.imported.nix_guile_config import nix_guile_config
+from sods_packages.imported.nix_guile_curl import nix_guile_curl
 from sods_packages.imported.nix_guile_fibers import nix_guile_fibers
 from sods_packages.imported.nix_guile_gcrypt import nix_guile_gcrypt
+from sods_packages.imported.nix_guile_git import nix_guile_git
+from sods_packages.imported.nix_guile_gnutls import nix_guile_gnutls
+from sods_packages.imported.nix_guile_goblins import nix_guile_goblins
+from sods_packages.imported.nix_guile_hall import nix_guile_hall
+from sods_packages.imported.nix_guile_hoot import nix_guile_hoot
+from sods_packages.imported.nix_guile_irregex import nix_guile_irregex
+from sods_packages.imported.nix_guile_json import nix_guile_json
+from sods_packages.imported.nix_guile_json_rpc import nix_guile_json_rpc
 from sods_packages.imported.nix_guile_lib import nix_guile_lib
+from sods_packages.imported.nix_guile_lzlib import nix_guile_lzlib
 from sods_packages.imported.nix_guile_lzma import nix_guile_lzma
+from sods_packages.imported.nix_guile_opengl import nix_guile_opengl
 from sods_packages.imported.nix_guile_quickcheck import nix_guile_quickcheck
+from sods_packages.imported.nix_guile_sdl2 import nix_guile_sdl2
+from sods_packages.imported.nix_guile_semver import nix_guile_semver
+from sods_packages.imported.nix_guile_sqlite3 import nix_guile_sqlite3
+from sods_packages.imported.nix_guile_srfi_145 import nix_guile_srfi_145
+from sods_packages.imported.nix_guile_srfi_180 import nix_guile_srfi_180
+from sods_packages.imported.nix_guile_ssh import nix_guile_ssh
+from sods_packages.imported.nix_guile_websocket import nix_guile_websocket
+from sods_packages.imported.nix_guile_zlib import nix_guile_zlib
+from sods_packages.imported.nix_guile_zstd import nix_guile_zstd
+from sods_packages.imported.nix_guix import nix_guix
 from sods_packages.imported.nix_gumbo import nix_gumbo
 from sods_packages.imported.nix_gunicorn import nix_gunicorn
 from sods_packages.imported.nix_gupnp import nix_gupnp
@@ -10888,6 +10922,7 @@ from sods_packages.imported.nix_libgpiod_2_2_4 import nix_libgpiod_2_2_4
 from sods_packages.imported.nix_libgsf import nix_libgsf
 from sods_packages.imported.nix_libgtop import nix_libgtop
 from sods_packages.imported.nix_libgudev import nix_libgudev
+from sods_packages.imported.nix_libguestfs import nix_libguestfs
 from sods_packages.imported.nix_libgweather import nix_libgweather
 from sods_packages.imported.nix_libgxps import nix_libgxps
 from sods_packages.imported.nix_libhandy import nix_libhandy
@@ -10916,6 +10951,7 @@ from sods_packages.imported.nix_libimobiledevice_glue import nix_libimobiledevic
 from sods_packages.imported.nix_libindicator import nix_libindicator
 from sods_packages.imported.nix_libinfinity import nix_libinfinity
 from sods_packages.imported.nix_libinput import nix_libinput
+from sods_packages.imported.nix_libintl_perl import nix_libintl_perl
 from sods_packages.imported.nix_libipt import nix_libipt
 from sods_packages.imported.nix_libiptcdata import nix_libiptcdata
 from sods_packages.imported.nix_libipuz import nix_libipuz
@@ -11520,6 +11556,7 @@ from sods_packages.imported.nix_mirage_time_unix import nix_mirage_time_unix
 from sods_packages.imported.nix_mirage_unix import nix_mirage_unix
 from sods_packages.imported.nix_mirage_vnetif import nix_mirage_vnetif
 from sods_packages.imported.nix_mistune import nix_mistune
+from sods_packages.imported.nix_mit_scheme import nix_mit_scheme
 from sods_packages.imported.nix_mjpegtools import nix_mjpegtools
 from sods_packages.imported.nix_mkdocs import nix_mkdocs
 from sods_packages.imported.nix_mkdocs_autorefs import nix_mkdocs_autorefs
@@ -11743,8 +11780,10 @@ from sods_packages.imported.nix_ocaml_4_14_5 import nix_ocaml_4_14_5
 from sods_packages.imported.nix_ocaml_5_2_1 import nix_ocaml_5_2_1
 from sods_packages.imported.nix_ocaml_5_3_0 import nix_ocaml_5_3_0
 from sods_packages.imported.nix_ocaml_5_4_1 import nix_ocaml_5_4_1
+from sods_packages.imported.nix_ocaml_augeas import nix_ocaml_augeas
 from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
 from sods_packages.imported.nix_ocaml_iso8601 import nix_ocaml_iso8601
+from sods_packages.imported.nix_ocaml_libvirt import nix_ocaml_libvirt
 from sods_packages.imported.nix_ocaml_react import nix_ocaml_react
 from sods_packages.imported.nix_ocaml_solo5 import nix_ocaml_solo5
 from sods_packages.imported.nix_ocaml_syntax_shims import nix_ocaml_syntax_shims
@@ -12719,6 +12758,7 @@ from sods_packages.imported.nix_scales import nix_scales
 from sods_packages.imported.nix_scalp import nix_scalp
 from sods_packages.imported.nix_scdoc import nix_scdoc
 from sods_packages.imported.nix_schema import nix_schema
+from sods_packages.imported.nix_scheme_bytestructures import nix_scheme_bytestructures
 from sods_packages.imported.nix_schroedinger import nix_schroedinger
 from sods_packages.imported.nix_schwifty import nix_schwifty
 from sods_packages.imported.nix_scientific import nix_scientific
@@ -12833,6 +12873,7 @@ from sods_packages.imported.nix_slepc import nix_slepc
 from sods_packages.imported.nix_sleqp import nix_sleqp
 from sods_packages.imported.nix_sleuthkit import nix_sleuthkit
 from sods_packages.imported.nix_slip10 import nix_slip10
+from sods_packages.imported.nix_slirp4netns import nix_slirp4netns
 from sods_packages.imported.nix_smallcheck import nix_smallcheck
 from sods_packages.imported.nix_smartypants import nix_smartypants
 from sods_packages.imported.nix_smmap import nix_smmap
@@ -13416,6 +13457,7 @@ from sods_packages.imported.nix_wai_app_static import nix_wai_app_static
 from sods_packages.imported.nix_wai_cors import nix_wai_cors
 from sods_packages.imported.nix_wai_extra import nix_wai_extra
 from sods_packages.imported.nix_wai_logger import nix_wai_logger
+from sods_packages.imported.nix_wails import nix_wails
 from sods_packages.imported.nix_waitress import nix_waitress
 from sods_packages.imported.nix_wallet_engine import nix_wallet_engine
 from sods_packages.imported.nix_wand import nix_wand
@@ -23882,13 +23924,47 @@ PACKAGES: Map[str, Package] = Map([
   ('gubbi-font', nix_gubbi_font),
   ('gucci', nix_gucci),
   ('gucharmap', nix_gucharmap),
+  ('guesswidth', nix_guesswidth),
   ('guest-agent', nix_guest_agent),
+  ('guestfs-tools', nix_guestfs_tools),
+  ('guetzli', nix_guetzli),
+  ('guff', nix_guff),
+  ('guglielmo', nix_guglielmo),
+  ('gui-for-singbox', nix_gui_for_singbox),
   ('guile', nix_guile),
+  ('guile-aspell', nix_guile_aspell),
+  ('guile-avahi', nix_guile_avahi),
+  ('guile-cairo', nix_guile_cairo),
+  ('guile-chickadee', nix_guile_chickadee),
+  ('guile-colorized', nix_guile_colorized),
+  ('guile-commonmark', nix_guile_commonmark),
+  ('guile-config', nix_guile_config),
+  ('guile-curl', nix_guile_curl),
   ('guile-fibers', nix_guile_fibers),
   ('guile-gcrypt', nix_guile_gcrypt),
+  ('guile-git', nix_guile_git),
+  ('guile-gnutls', nix_guile_gnutls),
+  ('guile-goblins', nix_guile_goblins),
+  ('guile-hall', nix_guile_hall),
+  ('guile-hoot', nix_guile_hoot),
+  ('guile-irregex', nix_guile_irregex),
+  ('guile-json', nix_guile_json),
+  ('guile-json-rpc', nix_guile_json_rpc),
   ('guile-lib', nix_guile_lib),
+  ('guile-lzlib', nix_guile_lzlib),
   ('guile-lzma', nix_guile_lzma),
+  ('guile-opengl', nix_guile_opengl),
   ('guile-quickcheck', nix_guile_quickcheck),
+  ('guile-sdl2', nix_guile_sdl2),
+  ('guile-semver', nix_guile_semver),
+  ('guile-sqlite3', nix_guile_sqlite3),
+  ('guile-srfi-145', nix_guile_srfi_145),
+  ('guile-srfi-180', nix_guile_srfi_180),
+  ('guile-ssh', nix_guile_ssh),
+  ('guile-websocket', nix_guile_websocket),
+  ('guile-zlib', nix_guile_zlib),
+  ('guile-zstd', nix_guile_zstd),
+  ('guix', nix_guix),
   ('gumbo', nix_gumbo),
   ('gunicorn', nix_gunicorn),
   ('gupnp', nix_gupnp),
@@ -24548,6 +24624,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libgsf', nix_libgsf),
   ('libgtop', nix_libgtop),
   ('libgudev', nix_libgudev),
+  ('libguestfs', nix_libguestfs),
   ('libgweather', nix_libgweather),
   ('libgxps', nix_libgxps),
   ('libhandy', nix_libhandy),
@@ -24576,6 +24653,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libindicator', nix_libindicator),
   ('libinfinity', nix_libinfinity),
   ('libinput', nix_libinput),
+  ('libintl-perl', nix_libintl_perl),
   ('libipt', nix_libipt),
   ('libiptcdata', nix_libiptcdata),
   ('libipuz', nix_libipuz),
@@ -25180,6 +25258,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mirage-unix', nix_mirage_unix),
   ('mirage-vnetif', nix_mirage_vnetif),
   ('mistune', nix_mistune),
+  ('mit-scheme', nix_mit_scheme),
   ('mjpegtools', nix_mjpegtools),
   ('mkdocs', nix_mkdocs),
   ('mkdocs-autorefs', nix_mkdocs_autorefs),
@@ -25403,8 +25482,10 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml-5.2.1', nix_ocaml_5_2_1),
   ('ocaml-5.3.0', nix_ocaml_5_3_0),
   ('ocaml-5.4.1', nix_ocaml_5_4_1),
+  ('ocaml-augeas', nix_ocaml_augeas),
   ('ocaml-compiler-libs', nix_ocaml_compiler_libs),
   ('ocaml-iso8601', nix_ocaml_iso8601),
+  ('ocaml-libvirt', nix_ocaml_libvirt),
   ('ocaml-react', nix_ocaml_react),
   ('ocaml-solo5', nix_ocaml_solo5),
   ('ocaml-syntax-shims', nix_ocaml_syntax_shims),
@@ -26379,6 +26460,7 @@ PACKAGES: Map[str, Package] = Map([
   ('scalp', nix_scalp),
   ('scdoc', nix_scdoc),
   ('schema', nix_schema),
+  ('scheme-bytestructures', nix_scheme_bytestructures),
   ('schroedinger', nix_schroedinger),
   ('schwifty', nix_schwifty),
   ('scientific', nix_scientific),
@@ -26493,6 +26575,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sleqp', nix_sleqp),
   ('sleuthkit', nix_sleuthkit),
   ('slip10', nix_slip10),
+  ('slirp4netns', nix_slirp4netns),
   ('smallcheck', nix_smallcheck),
   ('smartypants', nix_smartypants),
   ('smmap', nix_smmap),
@@ -27076,6 +27159,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wai-cors', nix_wai_cors),
   ('wai-extra', nix_wai_extra),
   ('wai-logger', nix_wai_logger),
+  ('wails', nix_wails),
   ('waitress', nix_waitress),
   ('wallet-engine', nix_wallet_engine),
   ('wand', nix_wand),

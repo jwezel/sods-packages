@@ -19,9 +19,10 @@ nix_guile = package(
     name='guile-3.0.11.tar.xz',
     sha256='0q4laxcraxh3r9s62p6nw3g3n6xlqxy16r5kdylpyyk56v97k341',
     url='https://ftpmirror.gnu.org/guile/guile-3.0.11.tar.xz',
-    urls=('https://ftp.nluug.nl/pub/gnu/guile/guile-3.0.11.tar.xz', 'https://mirrors.kernel.org/gnu/guile/guile-3.0.11.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/guile/guile-3.0.11.tar.xz', 'https://mirror.dogado.de/gnu/guile/guile-3.0.11.tar.xz', 'https://mirror.tochlab.net/pub/gnu/guile/guile-3.0.11.tar.xz', 'https://ftp.gnu.org/pub/gnu/guile/guile-3.0.11.tar.xz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/guile/guile-3.0.11.tar.xz', 'https://mirrors.kernel.org/gnu/guile/guile-3.0.11.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/guile/guile-3.0.11.tar.xz', 'https://mirror.dogado.de/gnu/guile/guile-3.0.11.tar.xz', 'https://mirror.tochlab.net/pub/gnu/guile/guile-3.0.11.tar.xz', 'https://ftp.gnu.org/pub/gnu/guile/guile-3.0.11.tar.xz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/guile/guile-3.0.11.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'info'),
   inputs=(
     nix_libtool,
