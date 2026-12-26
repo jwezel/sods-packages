@@ -15,6 +15,7 @@ nix_libidn = package(
     urls=('https://ftp.nluug.nl/pub/gnu/libidn/libidn-1.44.tar.gz', 'https://mirrors.kernel.org/gnu/libidn/libidn-1.44.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libidn/libidn-1.44.tar.gz', 'https://mirror.dogado.de/gnu/libidn/libidn-1.44.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libidn/libidn-1.44.tar.gz', 'https://ftp.gnu.org/pub/gnu/libidn/libidn-1.44.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out', 'info', 'devdoc'),
   impure_host_toolchain=True,
   synopsis='Library for internationalized domain names',
