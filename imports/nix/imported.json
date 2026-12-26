@@ -69070,6 +69070,162 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_i3_back"
   },
+  "i3-balance-workspace": {
+    "attr": "i3-balance-workspace",
+    "module": "nix_i3_balance_workspace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3_balance_workspace"
+  },
+  "i3-cycle-focus": {
+    "attr": "i3-cycle-focus",
+    "module": "nix_i3_cycle_focus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3_cycle_focus"
+  },
+  "i3-layout-manager": {
+    "attr": "i3-layout-manager",
+    "module": "nix_i3_layout_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3_layout_manager"
+  },
+  "i3-open-next-ws": {
+    "attr": "i3-open-next-ws",
+    "module": "nix_i3_open_next_ws",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3_open_next_ws"
+  },
+  "i3-ratiosplit": {
+    "attr": "i3-ratiosplit",
+    "module": "nix_i3_ratiosplit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3_ratiosplit"
+  },
+  "i3-resurrect": {
+    "attr": "i3-resurrect",
+    "module": "nix_i3_resurrect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3_resurrect"
+  },
+  "i3-rounded": {
+    "attr": "i3-rounded",
+    "module": "nix_i3_rounded",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3_rounded"
+  },
+  "i3-swallow": {
+    "attr": "i3-swallow",
+    "module": "nix_i3_swallow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3_swallow"
+  },
+  "i3-volume": {
+    "attr": "i3-volume",
+    "module": "nix_i3_volume",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3_volume"
+  },
+  "i3-wk-switch": {
+    "attr": "i3-wk-switch",
+    "module": "nix_i3_wk_switch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3_wk_switch"
+  },
+  "i3a": {
+    "attr": "i3a",
+    "module": "nix_i3a",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3a"
+  },
+  "i3altlayout": {
+    "attr": "i3altlayout",
+    "module": "nix_i3altlayout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3altlayout"
+  },
+  "i3bar-river": {
+    "attr": "i3bar-river",
+    "module": "nix_i3bar_river",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3bar_river"
+  },
+  "i3blocks": {
+    "attr": "i3blocks",
+    "module": "nix_i3blocks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3blocks"
+  },
+  "i3blocks-gaps": {
+    "attr": "i3blocks-gaps",
+    "module": "nix_i3blocks_gaps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3blocks_gaps"
+  },
+  "i3easyfocus": {
+    "attr": "i3-easyfocus",
+    "module": "nix_i3easyfocus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3easyfocus"
+  },
+  "i3ipc": {
+    "attr": "dependency:/nix/store/hgis7r7rk90p5989brbmp9d7bgbgv2fj-python3.14-i3ipc-2.2.1.drv",
+    "module": "nix_i3ipc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3ipc"
+  },
+  "i3ipc-glib": {
+    "attr": "i3ipc-glib",
+    "module": "nix_i3ipc_glib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3ipc_glib"
+  },
+  "i3lock": {
+    "attr": "i3lock",
+    "module": "nix_i3lock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3lock"
+  },
+  "i3lock-blur": {
+    "attr": "i3lock-blur",
+    "module": "nix_i3lock_blur",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3lock_blur"
+  },
+  "i3lock-color": {
+    "attr": "i3lock-color",
+    "module": "nix_i3lock_color",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3lock_color"
+  },
+  "i3lock-fancy": {
+    "attr": "i3lock-fancy",
+    "module": "nix_i3lock_fancy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3lock_fancy"
+  },
+  "i3lock-fancy-rapid": {
+    "attr": "i3lock-fancy-rapid",
+    "module": "nix_i3lock_fancy_rapid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3lock_fancy_rapid"
+  },
+  "i3minator": {
+    "attr": "i3minator",
+    "module": "nix_i3minator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3minator"
+  },
+  "i3pystatus": {
+    "attr": "i3pystatus",
+    "module": "nix_i3pystatus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3pystatus"
+  },
+  "i3status": {
+    "attr": "i3status",
+    "module": "nix_i3status",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_i3status"
+  },
   "ibis-framework": {
     "attr": "dependency:/nix/store/a1y6izqwn7w90y01bb3ijw58jd8cb6pm-python3.14-ibis-framework-12.0.0.drv",
     "module": "nix_ibis_framework",
@@ -81780,6 +81936,12 @@
     "module": "nix_pytest_xprocess",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pytest_xprocess"
+  },
+  "pytest-xvfb": {
+    "attr": "dependency:/nix/store/kcxlgjbp3yg4np9571i7qqi00g0l1aj6-python3.14-pytest-xvfb-3.1.1.drv",
+    "module": "nix_pytest_xvfb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pytest_xvfb"
   },
   "python-augeas": {
     "attr": "dependency:/nix/store/3fcj8qyql99a2kisx8jr176mf3psyf0j-python3.14-python-augeas-1.2.0.drv",

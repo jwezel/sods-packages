@@ -11268,6 +11268,32 @@ from sods_packages.imported.nix_i2pd_tools import nix_i2pd_tools
 from sods_packages.imported.nix_i3 import nix_i3
 from sods_packages.imported.nix_i3_auto_layout import nix_i3_auto_layout
 from sods_packages.imported.nix_i3_back import nix_i3_back
+from sods_packages.imported.nix_i3_balance_workspace import nix_i3_balance_workspace
+from sods_packages.imported.nix_i3_cycle_focus import nix_i3_cycle_focus
+from sods_packages.imported.nix_i3_layout_manager import nix_i3_layout_manager
+from sods_packages.imported.nix_i3_open_next_ws import nix_i3_open_next_ws
+from sods_packages.imported.nix_i3_ratiosplit import nix_i3_ratiosplit
+from sods_packages.imported.nix_i3_resurrect import nix_i3_resurrect
+from sods_packages.imported.nix_i3_rounded import nix_i3_rounded
+from sods_packages.imported.nix_i3_swallow import nix_i3_swallow
+from sods_packages.imported.nix_i3_volume import nix_i3_volume
+from sods_packages.imported.nix_i3_wk_switch import nix_i3_wk_switch
+from sods_packages.imported.nix_i3a import nix_i3a
+from sods_packages.imported.nix_i3altlayout import nix_i3altlayout
+from sods_packages.imported.nix_i3bar_river import nix_i3bar_river
+from sods_packages.imported.nix_i3blocks import nix_i3blocks
+from sods_packages.imported.nix_i3blocks_gaps import nix_i3blocks_gaps
+from sods_packages.imported.nix_i3easyfocus import nix_i3easyfocus
+from sods_packages.imported.nix_i3ipc import nix_i3ipc
+from sods_packages.imported.nix_i3ipc_glib import nix_i3ipc_glib
+from sods_packages.imported.nix_i3lock import nix_i3lock
+from sods_packages.imported.nix_i3lock_blur import nix_i3lock_blur
+from sods_packages.imported.nix_i3lock_color import nix_i3lock_color
+from sods_packages.imported.nix_i3lock_fancy import nix_i3lock_fancy
+from sods_packages.imported.nix_i3lock_fancy_rapid import nix_i3lock_fancy_rapid
+from sods_packages.imported.nix_i3minator import nix_i3minator
+from sods_packages.imported.nix_i3pystatus import nix_i3pystatus
+from sods_packages.imported.nix_i3status import nix_i3status
 from sods_packages.imported.nix_ibis_framework import nix_ibis_framework
 from sods_packages.imported.nix_ibus import nix_ibus
 from sods_packages.imported.nix_icalendar import nix_icalendar
@@ -13384,6 +13410,7 @@ from sods_packages.imported.nix_pytest_twisted import nix_pytest_twisted
 from sods_packages.imported.nix_pytest_vcr import nix_pytest_vcr
 from sods_packages.imported.nix_pytest_xdist import nix_pytest_xdist
 from sods_packages.imported.nix_pytest_xprocess import nix_pytest_xprocess
+from sods_packages.imported.nix_pytest_xvfb import nix_pytest_xvfb
 from sods_packages.imported.nix_python_augeas import nix_python_augeas
 from sods_packages.imported.nix_python_barbicanclient import nix_python_barbicanclient
 from sods_packages.imported.nix_python_crontab import nix_python_crontab
@@ -26034,6 +26061,32 @@ PACKAGES: Map[str, Package] = Map([
   ('i3', nix_i3),
   ('i3-auto-layout', nix_i3_auto_layout),
   ('i3-back', nix_i3_back),
+  ('i3-balance-workspace', nix_i3_balance_workspace),
+  ('i3-cycle-focus', nix_i3_cycle_focus),
+  ('i3-layout-manager', nix_i3_layout_manager),
+  ('i3-open-next-ws', nix_i3_open_next_ws),
+  ('i3-ratiosplit', nix_i3_ratiosplit),
+  ('i3-resurrect', nix_i3_resurrect),
+  ('i3-rounded', nix_i3_rounded),
+  ('i3-swallow', nix_i3_swallow),
+  ('i3-volume', nix_i3_volume),
+  ('i3-wk-switch', nix_i3_wk_switch),
+  ('i3a', nix_i3a),
+  ('i3altlayout', nix_i3altlayout),
+  ('i3bar-river', nix_i3bar_river),
+  ('i3blocks', nix_i3blocks),
+  ('i3blocks-gaps', nix_i3blocks_gaps),
+  ('i3easyfocus', nix_i3easyfocus),
+  ('i3ipc', nix_i3ipc),
+  ('i3ipc-glib', nix_i3ipc_glib),
+  ('i3lock', nix_i3lock),
+  ('i3lock-blur', nix_i3lock_blur),
+  ('i3lock-color', nix_i3lock_color),
+  ('i3lock-fancy', nix_i3lock_fancy),
+  ('i3lock-fancy-rapid', nix_i3lock_fancy_rapid),
+  ('i3minator', nix_i3minator),
+  ('i3pystatus', nix_i3pystatus),
+  ('i3status', nix_i3status),
   ('ibis-framework', nix_ibis_framework),
   ('ibus', nix_ibus),
   ('icalendar', nix_icalendar),
@@ -28150,6 +28203,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pytest-vcr', nix_pytest_vcr),
   ('pytest-xdist', nix_pytest_xdist),
   ('pytest-xprocess', nix_pytest_xprocess),
+  ('pytest-xvfb', nix_pytest_xvfb),
   ('python-augeas', nix_python_augeas),
   ('python-barbicanclient', nix_python_barbicanclient),
   ('python-crontab', nix_python_crontab),
