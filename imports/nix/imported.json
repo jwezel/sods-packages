@@ -86112,6 +86112,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openjdk_headless_8u514_b01"
   },
+  "openjdk-minimal-jre": {
+    "attr": "jre11_minimal",
+    "module": "nix_openjdk_minimal_jre",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openjdk_minimal_jre"
+  },
   "openjpeg": {
     "attr": "dependency:/nix/store/xzqa02mnvhzvq1cr04ns44bq1cvgnc2x-openjpeg-2.5.4.drv",
     "module": "nix_openjpeg",

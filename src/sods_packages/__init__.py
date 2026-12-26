@@ -14077,6 +14077,7 @@ from sods_packages.imported.nix_openjdk_headless_11_0_33_1_1 import nix_openjdk_
 from sods_packages.imported.nix_openjdk_headless_17_0_21_1_2 import nix_openjdk_headless_17_0_21_1_2
 from sods_packages.imported.nix_openjdk_headless_25_0_5_1_2 import nix_openjdk_headless_25_0_5_1_2
 from sods_packages.imported.nix_openjdk_headless_8u514_b01 import nix_openjdk_headless_8u514_b01
+from sods_packages.imported.nix_openjdk_minimal_jre import nix_openjdk_minimal_jre
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_openjph import nix_openjph
 from sods_packages.imported.nix_openldap import nix_openldap
@@ -30192,6 +30193,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openjdk-headless-17.0.21.1+2', nix_openjdk_headless_17_0_21_1_2),
   ('openjdk-headless-25.0.5.1+2', nix_openjdk_headless_25_0_5_1_2),
   ('openjdk-headless-8u514-b01', nix_openjdk_headless_8u514_b01),
+  ('openjdk-minimal-jre', nix_openjdk_minimal_jre),
   ('openjpeg', nix_openjpeg),
   ('openjph', nix_openjph),
   ('openldap', nix_openldap),
