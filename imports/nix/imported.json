@@ -83442,29 +83442,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lci"
   },
+  "lcm": {
+    "attr": "lcm",
+    "module": "nix_lcm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lcm"
+  },
+  "lcms": {
+    "attr": "lcms1",
+    "module": "nix_lcms",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lcms"
+  },
   "lcms2": {
-    "attr": "dependency:/nix/store/ps6ikpibp51gv2gbl7wclh74ayzzwswy-lcms2-2.19.1.drv",
+    "attr": "lcms2",
     "module": "nix_lcms2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lcms2"
   },
   "lcov": {
-    "attr": "dependency:/nix/store/f8gbk7422iycbs57fqvid2ssm56np8fz-lcov-2.4.drv",
+    "attr": "lcov",
     "module": "nix_lcov",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lcov"
   },
   "lcrq": {
-    "attr": "dependency:/nix/store/zzajp5xv8w12v5m8w140is0sar2c3y5s-lcrq-0.4.1.drv",
+    "attr": "lcrq",
     "module": "nix_lcrq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lcrq"
   },
+  "lcsync": {
+    "attr": "lcsync",
+    "module": "nix_lcsync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lcsync"
+  },
+  "lctime": {
+    "attr": "lctime",
+    "module": "nix_lctime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lctime"
+  },
+  "ld-audit-search-mod": {
+    "attr": "ld-audit-search-mod",
+    "module": "nix_ld_audit_search_mod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ld_audit_search_mod"
+  },
   "ldacbt": {
-    "attr": "dependency:/nix/store/9qmfqgb00h8a416ara79kd02m26p952w-ldacbt-2.0.72.drv",
+    "attr": "ldacbt",
     "module": "nix_ldacbt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ldacbt"
+  },
+  "ldap-manager": {
+    "attr": "ldap-manager",
+    "module": "nix_ldap_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldap_manager"
   },
   "ldap3": {
     "attr": "dependency:/nix/store/yv9ipa485ff3iwqidjyibad4cl4xhcx3-python3.14-ldap3-2.9.1.drv",
@@ -83473,19 +83509,43 @@
     "variable": "nix_ldap3"
   },
   "ldapdomaindump": {
-    "attr": "dependency:/nix/store/avh762l8w52gsri0vjqnk83qw1l7nvsc-python3.14-ldapdomaindump-0.10.0-unstable-2025-04-06.drv",
+    "attr": "ldapdomaindump",
     "module": "nix_ldapdomaindump",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ldapdomaindump"
   },
+  "ldapin": {
+    "attr": "ldapin",
+    "module": "nix_ldapin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldapin"
+  },
+  "ldapmonitor": {
+    "attr": "ldapmonitor",
+    "module": "nix_ldapmonitor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldapmonitor"
+  },
+  "ldapnomnom": {
+    "attr": "ldapnomnom",
+    "module": "nix_ldapnomnom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldapnomnom"
+  },
+  "ldapvi": {
+    "attr": "ldapvi",
+    "module": "nix_ldapvi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldapvi"
+  },
   "ldb": {
-    "attr": "dependency:/nix/store/w3lszql4lbk1920whpk6r278i8aswplz-ldb-2.9.2.drv",
+    "attr": "ldb",
     "module": "nix_ldb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ldb"
   },
   "ldc": {
-    "attr": "dependency:/nix/store/s5hknppldc6755215k54hggmwmgn7835-ldc-1.42.0.drv",
+    "attr": "ldc",
     "module": "nix_ldc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ldc"
@@ -83495,6 +83555,36 @@
     "module": "nix_ldc_bootstrap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ldc_bootstrap"
+  },
+  "ldeep": {
+    "attr": "ldeep",
+    "module": "nix_ldeep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldeep"
+  },
+  "ldid": {
+    "attr": "ldid",
+    "module": "nix_ldid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldid"
+  },
+  "ldid-procursus": {
+    "attr": "ldid-procursus",
+    "module": "nix_ldid_procursus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldid_procursus"
+  },
+  "ldm": {
+    "attr": "ldm",
+    "module": "nix_ldm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldm"
+  },
+  "ldmtool": {
+    "attr": "ldmtool",
+    "module": "nix_ldmtool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldmtool"
   },
   "ldns": {
     "attr": "dependency:/nix/store/i7hksgprxswh7gnv4b2acrgfpy7iw8p3-ldns-1.9.2.drv",

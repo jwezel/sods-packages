@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_llvm import nix_llvm
 from sods_packages.imported.nix_gdb import nix_gdb
 from sods_packages.imported.nix_lit import nix_lit
 from sods_packages.imported.nix_ldc_bootstrap import nix_ldc_bootstrap
@@ -28,6 +29,7 @@ nix_ldc = package(
   outputs=('out', 'include'),
   inputs=(
     nix_curl,
+    nix_llvm,
     nix_gdb,
     nix_lit,
     nix_ldc_bootstrap,

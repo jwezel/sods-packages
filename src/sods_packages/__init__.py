@@ -13607,15 +13607,30 @@ from sods_packages.imported.nix_lcdf_typetools import nix_lcdf_typetools
 from sods_packages.imported.nix_lcdproc import nix_lcdproc
 from sods_packages.imported.nix_lcevcdec import nix_lcevcdec
 from sods_packages.imported.nix_lci import nix_lci
+from sods_packages.imported.nix_lcm import nix_lcm
+from sods_packages.imported.nix_lcms import nix_lcms
 from sods_packages.imported.nix_lcms2 import nix_lcms2
 from sods_packages.imported.nix_lcov import nix_lcov
 from sods_packages.imported.nix_lcrq import nix_lcrq
+from sods_packages.imported.nix_lcsync import nix_lcsync
+from sods_packages.imported.nix_lctime import nix_lctime
+from sods_packages.imported.nix_ld_audit_search_mod import nix_ld_audit_search_mod
 from sods_packages.imported.nix_ldacbt import nix_ldacbt
+from sods_packages.imported.nix_ldap_manager import nix_ldap_manager
 from sods_packages.imported.nix_ldap3 import nix_ldap3
 from sods_packages.imported.nix_ldapdomaindump import nix_ldapdomaindump
+from sods_packages.imported.nix_ldapin import nix_ldapin
+from sods_packages.imported.nix_ldapmonitor import nix_ldapmonitor
+from sods_packages.imported.nix_ldapnomnom import nix_ldapnomnom
+from sods_packages.imported.nix_ldapvi import nix_ldapvi
 from sods_packages.imported.nix_ldb import nix_ldb
 from sods_packages.imported.nix_ldc import nix_ldc
 from sods_packages.imported.nix_ldc_bootstrap import nix_ldc_bootstrap
+from sods_packages.imported.nix_ldeep import nix_ldeep
+from sods_packages.imported.nix_ldid import nix_ldid
+from sods_packages.imported.nix_ldid_procursus import nix_ldid_procursus
+from sods_packages.imported.nix_ldm import nix_ldm
+from sods_packages.imported.nix_ldmtool import nix_ldmtool
 from sods_packages.imported.nix_ldns import nix_ldns
 from sods_packages.imported.nix_leatherman import nix_leatherman
 from sods_packages.imported.nix_ledger_bitcoin import nix_ledger_bitcoin
@@ -30703,15 +30718,30 @@ PACKAGES: Map[str, Package] = Map([
   ('lcdproc', nix_lcdproc),
   ('lcevcdec', nix_lcevcdec),
   ('lci', nix_lci),
+  ('lcm', nix_lcm),
+  ('lcms', nix_lcms),
   ('lcms2', nix_lcms2),
   ('lcov', nix_lcov),
   ('lcrq', nix_lcrq),
+  ('lcsync', nix_lcsync),
+  ('lctime', nix_lctime),
+  ('ld-audit-search-mod', nix_ld_audit_search_mod),
   ('ldacbt', nix_ldacbt),
+  ('ldap-manager', nix_ldap_manager),
   ('ldap3', nix_ldap3),
   ('ldapdomaindump', nix_ldapdomaindump),
+  ('ldapin', nix_ldapin),
+  ('ldapmonitor', nix_ldapmonitor),
+  ('ldapnomnom', nix_ldapnomnom),
+  ('ldapvi', nix_ldapvi),
   ('ldb', nix_ldb),
   ('ldc', nix_ldc),
   ('ldc-bootstrap', nix_ldc_bootstrap),
+  ('ldeep', nix_ldeep),
+  ('ldid', nix_ldid),
+  ('ldid-procursus', nix_ldid_procursus),
+  ('ldm', nix_ldm),
+  ('ldmtool', nix_ldmtool),
   ('ldns', nix_ldns),
   ('leatherman', nix_leatherman),
   ('ledger-bitcoin', nix_ledger_bitcoin),

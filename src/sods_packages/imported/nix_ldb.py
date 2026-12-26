@@ -9,7 +9,7 @@ from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 from sods.pkgs import readline
 from sods_packages.imported.nix_cmocka import nix_cmocka
 from sods_packages.imported.nix_tevent import nix_tevent
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_2 import nix_docbook_xml_4_2
 from sods_packages.imported.nix_popt import nix_popt
 from sods_packages.imported.nix_tdb import nix_tdb
 from sods_packages.imported.nix_python3 import nix_python3
@@ -34,7 +34,7 @@ nix_ldb = package(
     readline,
     nix_cmocka,
     nix_tevent,
-    nix_docbook_xml,
+    nix_docbook_xml_4_2,
     nix_popt,
     nix_tdb,
     nix_python3,
