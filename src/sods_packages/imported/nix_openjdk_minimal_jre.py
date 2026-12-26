@@ -9,7 +9,7 @@ from sods.pkgs.phases import Phase, Phases, Shell
 
 # Nixpkgs builds the minimal JRE by running ``jlink`` against the JDK's jmods
 # with only the requested modules.  The JDK itself is built from source in
-# Nixpkgs, but the same upstream OpenJDK 11 release is available as the
+# Nixpkgs, but the same upstream OpenJDK 17 release is available as the
 # Eclipse Temurin binary distribution, so trim it directly instead of pulling
 # in the full JDK source build closure.
 _INSTALL = Shell(
@@ -28,19 +28,19 @@ rm -rf "$work"'''
 
 nix_openjdk_minimal_jre = package(
   name='openjdk-minimal-jre',
-  version='11.0.33.1+1',
+  version='17.0.21.1+2',
   source=origin(
-    name='OpenJDK11U-jdk_x64_linux_hotspot_11.0.33.1_1.tar.gz',
-    sha256='3119b6dd17543e8e61fd0186f9325414bf2601270bf1edf8a314b9a51c5fb89d',
+    name='OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz',
+    sha256='0b0ac5eab6db6abaec68c9913bcddb31321e5da411c45073d520d9c125e6f7b4',
     url=(
-      'https://github.com/adoptium/temurin11-binaries/releases/download/'
-      'jdk-11.0.33.1%2B1/OpenJDK11U-jdk_x64_linux_hotspot_11.0.33.1_1.tar.gz'
+      'https://github.com/adoptium/temurin17-binaries/releases/download/'
+      'jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz'
     ),
   ),
   build_system=trivial_build_system,
   phases=Phases.of(Phase('install', (_INSTALL,))),
   impure_host_toolchain=True,
-  synopsis='Minimal JRE for OpenJDK 11.0.33.1+1',
+  synopsis='Minimal JRE for OpenJDK 17.0.21.1+2',
   home_page='https://openjdk.java.net/',
   license='GPL-2.0-only',
 )
