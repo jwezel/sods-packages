@@ -1,8 +1,8 @@
 {
-  "attempts": 1,
+  "attempts": 2,
   "attr": "caja-with-extensions",
   "error": "caja-with-extensions: missing source metadata",
-  "last_triage_error": "Applied main-repo systemic fix: imports/nix/eval-package.nix siblingCandidates now strips '-with-extensions' from both attr and pname (with matching assertion in tests/importers/test_nix.py), so caja-with-extensions resolves its source from sibling caja. Re-running tools/nix_import.py now converts the attr and generates src/sods_packages/imported/nix_caja_with_extensions.py and nix_engrampa.py (plus manifest/registry updates); offline pytest suite passes. Remaining work: build the package, which requires compiling a 934-package source closure from scratch (gtk+3, mate-desktop, atril, caja-extensions, engrampa, webkitgtk, texlive-bin, gstreamer, etc.) while the triage store has only ~265 paths; sods build spent over 10 minutes planning/fetching and did not reach compilation in this session's budget. Re-apply the eval-package.nix '-with-extensions' sibling fix in the retry session, re-run the importer, then continue building with the warmed store.",
+  "last_triage_error": "caja-with-extensions is a source-less Nix wrapper (pkgs/by-name/ca/caja-with-extensions/package.nix): src = null and its install phase only lndir-combines the outputs of caja, atril, caja-extensions and engrampa; it has no upstream source URL/hash or standalone release. Its Nixpkgs dependency graph has 1091 packages (importer limit 128), and the importer's -with-extensions sibling heuristic wrongly maps it to a caja source build whose closure is 938 SODS packages (gtk+3, webkitgtk, texlive-bin, gstreamer, etc., 912 unbuilt, and building also fails on a postFetch-modified dependency source hash such as sphinx). Cannot be built in budget without manual packaging of the aggregation wrapper and a large prebuilt dependency closure.",
   "metadata": {
     "attr": "caja-with-extensions",
     "availableOnHost": true,
@@ -111846,5 +111846,5 @@
     "version": "1.28.1"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
