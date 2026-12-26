@@ -7180,6 +7180,7 @@ from sods_packages.imported.nix_dns_server import nix_dns_server
 from sods_packages.imported.nix_dns_stub import nix_dns_stub
 from sods_packages.imported.nix_dns_tsig import nix_dns_tsig
 from sods_packages.imported.nix_dns2tcp import nix_dns2tcp
+from sods_packages.imported.nix_dns_lexicon import nix_dns_lexicon
 from sods_packages.imported.nix_dnschef import nix_dnschef
 from sods_packages.imported.nix_dnscontrol import nix_dnscontrol
 from sods_packages.imported.nix_dnscrypt_proxy import nix_dnscrypt_proxy
@@ -8028,6 +8029,7 @@ from sods_packages.imported.nix_ergoscf import nix_ergoscf
 from sods_packages.imported.nix_ericw_tools import nix_ericw_tools
 from sods_packages.imported.nix_erigon import nix_erigon
 from sods_packages.imported.nix_erlang import nix_erlang
+from sods_packages.imported.nix_erlang_27_3_4_21 import nix_erlang_27_3_4_21
 from sods_packages.imported.nix_erlang_language_platform import nix_erlang_language_platform
 from sods_packages.imported.nix_erlang28_5_0_10_hex import nix_erlang28_5_0_10_hex
 from sods_packages.imported.nix_erlfmt import nix_erlfmt
@@ -13754,10 +13756,31 @@ from sods_packages.imported.nix_levant import nix_levant
 from sods_packages.imported.nix_level_zero import nix_level_zero
 from sods_packages.imported.nix_leveldb import nix_leveldb
 from sods_packages.imported.nix_levenshtein import nix_levenshtein
+from sods_packages.imported.nix_leviculum import nix_leviculum
+from sods_packages.imported.nix_levmar import nix_levmar
+from sods_packages.imported.nix_lexbor import nix_lexbor
+from sods_packages.imported.nix_lexend import nix_lexend
+from sods_packages.imported.nix_lexido import nix_lexido
+from sods_packages.imported.nix_lexmark_aex import nix_lexmark_aex
+from sods_packages.imported.nix_lexy import nix_lexy
+from sods_packages.imported.nix_lf import nix_lf
+from sods_packages.imported.nix_lfe import nix_lfe
+from sods_packages.imported.nix_lfk import nix_lfk
+from sods_packages.imported.nix_lfortran import nix_lfortran
+from sods_packages.imported.nix_lftp import nix_lftp
+from sods_packages.imported.nix_lgogdownloader import nix_lgogdownloader
+from sods_packages.imported.nix_lgpio import nix_lgpio
+from sods_packages.imported.nix_lguf_brightness import nix_lguf_brightness
+from sods_packages.imported.nix_lha import nix_lha
 from sods_packages.imported.nix_lhapdf import nix_lhapdf
 from sods_packages.imported.nix_lhasa import nix_lhasa
+from sods_packages.imported.nix_lhs2tex import nix_lhs2tex
+from sods_packages.imported.nix_li_ri import nix_li_ri
 from sods_packages.imported.nix_lialg import nix_lialg
+from sods_packages.imported.nix_liana import nix_liana
+from sods_packages.imported.nix_lianad import nix_lianad
 from sods_packages.imported.nix_lib_relative import nix_lib_relative
+from sods_packages.imported.nix_lib25519 import nix_lib25519
 from sods_packages.imported.nix_lib2geom import nix_lib2geom
 from sods_packages.imported.nix_lib45d import nix_lib45d
 from sods_packages.imported.nix_libESMTP import nix_libESMTP
@@ -13838,6 +13861,7 @@ from sods_packages.imported.nix_libconfuse import nix_libconfuse
 from sods_packages.imported.nix_libcorrect import nix_libcorrect
 from sods_packages.imported.nix_libcpr import nix_libcpr
 from sods_packages.imported.nix_libcpr_1_10_5 import nix_libcpr_1_10_5
+from sods_packages.imported.nix_libcpucycles import nix_libcpucycles
 from sods_packages.imported.nix_libcpuid import nix_libcpuid
 from sods_packages.imported.nix_libcss import nix_libcss
 from sods_packages.imported.nix_libcst import nix_libcst
@@ -14169,6 +14193,7 @@ from sods_packages.imported.nix_libqmi_1_38_0 import nix_libqmi_1_38_0
 from sods_packages.imported.nix_libqrtr_glib import nix_libqrtr_glib
 from sods_packages.imported.nix_libqrtr_glib_1_4_0 import nix_libqrtr_glib_1_4_0
 from sods_packages.imported.nix_libqtpas import nix_libqtpas
+from sods_packages.imported.nix_librandombytes import nix_librandombytes
 from sods_packages.imported.nix_libraqm import nix_libraqm
 from sods_packages.imported.nix_librashader import nix_librashader
 from sods_packages.imported.nix_libraw import nix_libraw
@@ -24396,6 +24421,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dns-stub', nix_dns_stub),
   ('dns-tsig', nix_dns_tsig),
   ('dns2tcp', nix_dns2tcp),
+  ('dns_lexicon', nix_dns_lexicon),
   ('dnschef', nix_dnschef),
   ('dnscontrol', nix_dnscontrol),
   ('dnscrypt-proxy', nix_dnscrypt_proxy),
@@ -25244,6 +25270,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ericw-tools', nix_ericw_tools),
   ('erigon', nix_erigon),
   ('erlang', nix_erlang),
+  ('erlang-27.3.4.21', nix_erlang_27_3_4_21),
   ('erlang-language-platform', nix_erlang_language_platform),
   ('erlang28.5.0.10-hex', nix_erlang28_5_0_10_hex),
   ('erlfmt', nix_erlfmt),
@@ -30970,10 +30997,31 @@ PACKAGES: Map[str, Package] = Map([
   ('level-zero', nix_level_zero),
   ('leveldb', nix_leveldb),
   ('levenshtein', nix_levenshtein),
+  ('leviculum', nix_leviculum),
+  ('levmar', nix_levmar),
+  ('lexbor', nix_lexbor),
+  ('lexend', nix_lexend),
+  ('lexido', nix_lexido),
+  ('lexmark-aex', nix_lexmark_aex),
+  ('lexy', nix_lexy),
+  ('lf', nix_lf),
+  ('lfe', nix_lfe),
+  ('lfk', nix_lfk),
+  ('lfortran', nix_lfortran),
+  ('lftp', nix_lftp),
+  ('lgogdownloader', nix_lgogdownloader),
+  ('lgpio', nix_lgpio),
+  ('lguf-brightness', nix_lguf_brightness),
+  ('lha', nix_lha),
   ('lhapdf', nix_lhapdf),
   ('lhasa', nix_lhasa),
+  ('lhs2tex', nix_lhs2tex),
+  ('li-ri', nix_li_ri),
   ('lialg', nix_lialg),
+  ('liana', nix_liana),
+  ('lianad', nix_lianad),
   ('lib-relative', nix_lib_relative),
+  ('lib25519', nix_lib25519),
   ('lib2geom', nix_lib2geom),
   ('lib45d', nix_lib45d),
   ('libESMTP', nix_libESMTP),
@@ -31054,6 +31102,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcorrect', nix_libcorrect),
   ('libcpr', nix_libcpr),
   ('libcpr-1.10.5', nix_libcpr_1_10_5),
+  ('libcpucycles', nix_libcpucycles),
   ('libcpuid', nix_libcpuid),
   ('libcss', nix_libcss),
   ('libcst', nix_libcst),
@@ -31385,6 +31434,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libqrtr-glib', nix_libqrtr_glib),
   ('libqrtr-glib-1.4.0', nix_libqrtr_glib_1_4_0),
   ('libqtpas', nix_libqtpas),
+  ('librandombytes', nix_librandombytes),
   ('libraqm', nix_libraqm),
   ('librashader', nix_librashader),
   ('libraw', nix_libraw),

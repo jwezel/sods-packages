@@ -15,6 +15,7 @@ nix_ncurses_abi5_compat = package(
     urls=('https://invisible-mirror.net/archives/ncurses/ncurses-6.6.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man'),
   impure_host_toolchain=True,
   synopsis='Free software emulation of curses in SVR4 and more',
