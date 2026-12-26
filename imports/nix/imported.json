@@ -73497,6 +73497,9 @@
     "variable": "nix_iprover"
   },
   "ipscan": {
+    "aliases": [
+      "angryipscanner"
+    ],
     "attr": "ipscan",
     "module": "nix_ipscan",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -73609,6 +73612,9 @@
     "variable": "nix_ipvsadm"
   },
   "ipw2200-firmware": {
+    "aliases": [
+      "intel2200BGFirmware"
+    ],
     "attr": "ipw2200-firmware",
     "module": "nix_ipw2200_firmware",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -74329,6 +74335,9 @@
     "variable": "nix_jack2"
   },
   "jack_autoconnect": {
+    "aliases": [
+      "jack-autoconnect"
+    ],
     "attr": "jack_autoconnect",
     "module": "nix_jack_autoconnect",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -74631,23 +74640,122 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jasterix"
   },
+  "java-cup": {
+    "aliases": [
+      "javaCup"
+    ],
+    "attr": "java-cup",
+    "module": "nix_java_cup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_java_cup"
+  },
+  "java-hamcrest": {
+    "attr": "java-hamcrest",
+    "module": "nix_java_hamcrest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_java_hamcrest"
+  },
+  "java-language-server": {
+    "attr": "java-language-server",
+    "module": "nix_java_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_java_language_server"
+  },
+  "java-service-wrapper": {
+    "attr": "java-service-wrapper",
+    "module": "nix_java_service_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_java_service_wrapper"
+  },
+  "javacc": {
+    "attr": "javacc",
+    "module": "nix_javacc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_javacc"
+  },
+  "javascript-typescript-langserver": {
+    "attr": "javascript-typescript-langserver",
+    "module": "nix_javascript_typescript_langserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_javascript_typescript_langserver"
+  },
+  "jawiki-all-titles-in-ns0": {
+    "attr": "jawiki-all-titles-in-ns0",
+    "module": "nix_jawiki_all_titles_in_ns0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jawiki_all_titles_in_ns0"
+  },
+  "jaxodraw": {
+    "attr": "jaxodraw",
+    "module": "nix_jaxodraw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jaxodraw"
+  },
+  "jay": {
+    "attr": "jay",
+    "module": "nix_jay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jay"
+  },
+  "jazz2": {
+    "attr": "jazz2",
+    "module": "nix_jazz2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jazz2"
+  },
+  "jazz2-content": {
+    "attr": "jazz2-content",
+    "module": "nix_jazz2_content",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jazz2_content"
+  },
+  "jbake": {
+    "attr": "jbake",
+    "module": "nix_jbake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jbake"
+  },
   "jbang": {
-    "attr": "dependency:/nix/store/mssp2iliwrdk1m3nxhkqzagrxa0rfklv-jbang-0.141.0.drv",
+    "attr": "jbang",
     "module": "nix_jbang",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jbang"
   },
   "jbig2dec": {
-    "attr": "dependency:/nix/store/przhhs0jkl05gfiy411kp4sfwm29q5ag-jbig2dec-0.20.drv",
+    "attr": "jbig2dec",
     "module": "nix_jbig2dec",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jbig2dec"
   },
+  "jbig2enc": {
+    "attr": "jbig2enc",
+    "module": "nix_jbig2enc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jbig2enc"
+  },
   "jbigkit": {
-    "attr": "dependency:/nix/store/2rj8qwrp9279y1g24248h8wzhrxrzx70-jbigkit-2.1.drv",
+    "attr": "jbigkit",
     "module": "nix_jbigkit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jbigkit"
+  },
+  "jbofihe": {
+    "attr": "jbofihe",
+    "module": "nix_jbofihe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jbofihe"
+  },
+  "jboss-as": {
+    "attr": "jboss",
+    "module": "nix_jboss_as",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jboss_as"
+  },
+  "jbrowse": {
+    "attr": "jbrowse",
+    "module": "nix_jbrowse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jbrowse"
   },
   "jdupes": {
     "attr": "dependency:/nix/store/xi5w2y6yg4yivqmmi0qksbfy6fz23i1i-jdupes-1.31.3.drv",

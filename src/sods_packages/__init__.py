@@ -12179,9 +12179,25 @@ from sods_packages.imported.nix_jasp_desktop import nix_jasp_desktop
 from sods_packages.imported.nix_jasper import nix_jasper
 from sods_packages.imported.nix_jaspr_cli import nix_jaspr_cli
 from sods_packages.imported.nix_jasterix import nix_jasterix
+from sods_packages.imported.nix_java_cup import nix_java_cup
+from sods_packages.imported.nix_java_hamcrest import nix_java_hamcrest
+from sods_packages.imported.nix_java_language_server import nix_java_language_server
+from sods_packages.imported.nix_java_service_wrapper import nix_java_service_wrapper
+from sods_packages.imported.nix_javacc import nix_javacc
+from sods_packages.imported.nix_javascript_typescript_langserver import nix_javascript_typescript_langserver
+from sods_packages.imported.nix_jawiki_all_titles_in_ns0 import nix_jawiki_all_titles_in_ns0
+from sods_packages.imported.nix_jaxodraw import nix_jaxodraw
+from sods_packages.imported.nix_jay import nix_jay
+from sods_packages.imported.nix_jazz2 import nix_jazz2
+from sods_packages.imported.nix_jazz2_content import nix_jazz2_content
+from sods_packages.imported.nix_jbake import nix_jbake
 from sods_packages.imported.nix_jbang import nix_jbang
 from sods_packages.imported.nix_jbig2dec import nix_jbig2dec
+from sods_packages.imported.nix_jbig2enc import nix_jbig2enc
 from sods_packages.imported.nix_jbigkit import nix_jbigkit
+from sods_packages.imported.nix_jbofihe import nix_jbofihe
+from sods_packages.imported.nix_jboss_as import nix_jboss_as
+from sods_packages.imported.nix_jbrowse import nix_jbrowse
 from sods_packages.imported.nix_jdupes import nix_jdupes
 from sods_packages.imported.nix_jedi import nix_jedi
 from sods_packages.imported.nix_jeepney import nix_jeepney
@@ -27870,9 +27886,25 @@ PACKAGES: Map[str, Package] = Map([
   ('jasper', nix_jasper),
   ('jaspr_cli', nix_jaspr_cli),
   ('jasterix', nix_jasterix),
+  ('java-cup', nix_java_cup),
+  ('java-hamcrest', nix_java_hamcrest),
+  ('java-language-server', nix_java_language_server),
+  ('java-service-wrapper', nix_java_service_wrapper),
+  ('javacc', nix_javacc),
+  ('javascript-typescript-langserver', nix_javascript_typescript_langserver),
+  ('jawiki-all-titles-in-ns0', nix_jawiki_all_titles_in_ns0),
+  ('jaxodraw', nix_jaxodraw),
+  ('jay', nix_jay),
+  ('jazz2', nix_jazz2),
+  ('jazz2-content', nix_jazz2_content),
+  ('jbake', nix_jbake),
   ('jbang', nix_jbang),
   ('jbig2dec', nix_jbig2dec),
+  ('jbig2enc', nix_jbig2enc),
   ('jbigkit', nix_jbigkit),
+  ('jbofihe', nix_jbofihe),
+  ('jboss-as', nix_jboss_as),
+  ('jbrowse', nix_jbrowse),
   ('jdupes', nix_jdupes),
   ('jedi', nix_jedi),
   ('jeepney', nix_jeepney),
