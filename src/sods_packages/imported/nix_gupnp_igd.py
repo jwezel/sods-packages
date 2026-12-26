@@ -10,7 +10,7 @@ from sods_packages.imported.nix_gupnp import nix_gupnp
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_1_2 import nix_docbook_xml_4_1_2
 
 nix_gupnp_igd = package(
   name='gupnp-igd',
@@ -29,7 +29,7 @@ nix_gupnp_igd = package(
     nix_glib,
     nix_gtk_doc,
     nix_docbook_xsl_nons,
-    nix_docbook_xml,
+    nix_docbook_xml_4_1_2,
   ),
   impure_host_toolchain=True,
   synopsis='Library to handle UPnP IGD port mapping',

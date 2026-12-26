@@ -8,9 +8,9 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_gst_plugins_base import nix_gst_plugins_base
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_1_2 import nix_docbook_xml_4_1_2
 
 nix_gupnp_dlna = package(
   name='gupnp-dlna',
@@ -27,9 +27,9 @@ nix_gupnp_dlna = package(
     nix_gst_plugins_base,
     nix_vala,
     nix_gtk_doc,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_docbook_xsl_nons,
-    nix_docbook_xml,
+    nix_docbook_xml_4_1_2,
   ),
   impure_host_toolchain=True,
   synopsis='Library to ease DLNA-related bits for applications using GUPnP',

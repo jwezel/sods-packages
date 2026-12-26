@@ -8,7 +8,7 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_vala import nix_vala
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_gupnp_av = package(
   name='gupnp-av',
@@ -25,7 +25,7 @@ nix_gupnp_av = package(
     nix_glib,
     nix_gi_docgen,
     nix_vala,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of helpers for building AV (audio/video) applications using GUPnP',

@@ -5822,6 +5822,7 @@ from sods_packages.imported.nix_cups_brother_mfcl2800dw import nix_cups_brother_
 from sods_packages.imported.nix_cups_browsed import nix_cups_browsed
 from sods_packages.imported.nix_cups_dymo import nix_cups_dymo
 from sods_packages.imported.nix_cups_filters import nix_cups_filters
+from sods_packages.imported.nix_cups_gutenprint_binary import nix_cups_gutenprint_binary
 from sods_packages.imported.nix_cups_idprt_barcode import nix_cups_idprt_barcode
 from sods_packages.imported.nix_cups_idprt_mt888 import nix_cups_idprt_mt888
 from sods_packages.imported.nix_cups_idprt_mt890 import nix_cups_idprt_mt890
@@ -10270,14 +10271,29 @@ from sods_packages.imported.nix_guile_websocket import nix_guile_websocket
 from sods_packages.imported.nix_guile_xcb import nix_guile_xcb
 from sods_packages.imported.nix_guile_zlib import nix_guile_zlib
 from sods_packages.imported.nix_guile_zstd import nix_guile_zstd
+from sods_packages.imported.nix_guilt import nix_guilt
+from sods_packages.imported.nix_guitarix import nix_guitarix
+from sods_packages.imported.nix_guitarix_vst import nix_guitarix_vst
 from sods_packages.imported.nix_guix import nix_guix
+from sods_packages.imported.nix_gum import nix_gum
 from sods_packages.imported.nix_gumbo import nix_gumbo
+from sods_packages.imported.nix_gummi import nix_gummi
+from sods_packages.imported.nix_gummy import nix_gummy
+from sods_packages.imported.nix_gungnir import nix_gungnir
 from sods_packages.imported.nix_gunicorn import nix_gunicorn
+from sods_packages.imported.nix_gup import nix_gup
 from sods_packages.imported.nix_gupnp import nix_gupnp
 from sods_packages.imported.nix_gupnp_av import nix_gupnp_av
 from sods_packages.imported.nix_gupnp_dlna import nix_gupnp_dlna
 from sods_packages.imported.nix_gupnp_igd import nix_gupnp_igd
+from sods_packages.imported.nix_gupnp_tools import nix_gupnp_tools
+from sods_packages.imported.nix_gurk_rs import nix_gurk_rs
+from sods_packages.imported.nix_gurobi import nix_gurobi
 from sods_packages.imported.nix_gusb import nix_gusb
+from sods_packages.imported.nix_gut import nix_gut
+from sods_packages.imported.nix_gutenprint import nix_gutenprint
+from sods_packages.imported.nix_guvcview import nix_guvcview
+from sods_packages.imported.nix_guymager import nix_guymager
 from sods_packages.imported.nix_gvfs import nix_gvfs
 from sods_packages.imported.nix_gweather_locations import nix_gweather_locations
 from sods_packages.imported.nix_gwenhywfar import nix_gwenhywfar
@@ -10775,6 +10791,7 @@ from sods_packages.imported.nix_libayatana_appindicator import nix_libayatana_ap
 from sods_packages.imported.nix_libayatana_indicator import nix_libayatana_indicator
 from sods_packages.imported.nix_libb2 import nix_libb2
 from sods_packages.imported.nix_libbacktrace import nix_libbacktrace
+from sods_packages.imported.nix_libbfio import nix_libbfio
 from sods_packages.imported.nix_libbladeRF import nix_libbladeRF
 from sods_packages.imported.nix_libblake3 import nix_libblake3
 from sods_packages.imported.nix_libblockdev import nix_libblockdev
@@ -10931,6 +10948,7 @@ from sods_packages.imported.nix_libgsf import nix_libgsf
 from sods_packages.imported.nix_libgtop import nix_libgtop
 from sods_packages.imported.nix_libgudev import nix_libgudev
 from sods_packages.imported.nix_libguestfs import nix_libguestfs
+from sods_packages.imported.nix_libguytools import nix_libguytools
 from sods_packages.imported.nix_libgweather import nix_libgweather
 from sods_packages.imported.nix_libgxps import nix_libgxps
 from sods_packages.imported.nix_libhandy import nix_libhandy
@@ -12781,6 +12799,7 @@ from sods_packages.imported.nix_scrypt import nix_scrypt
 from sods_packages.imported.nix_scrypt_0_9_4 import nix_scrypt_0_9_4
 from sods_packages.imported.nix_sd import nix_sd
 from sods_packages.imported.nix_sdbus_cpp import nix_sdbus_cpp
+from sods_packages.imported.nix_sdbus_cpp_1_5_0 import nix_sdbus_cpp_1_5_0
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
 from sods_packages.imported.nix_sdl2_pango import nix_sdl2_pango
@@ -19532,6 +19551,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cups-browsed', nix_cups_browsed),
   ('cups-dymo', nix_cups_dymo),
   ('cups-filters', nix_cups_filters),
+  ('cups-gutenprint-binary', nix_cups_gutenprint_binary),
   ('cups-idprt-barcode', nix_cups_idprt_barcode),
   ('cups-idprt-mt888', nix_cups_idprt_mt888),
   ('cups-idprt-mt890', nix_cups_idprt_mt890),
@@ -23980,14 +24000,29 @@ PACKAGES: Map[str, Package] = Map([
   ('guile-xcb', nix_guile_xcb),
   ('guile-zlib', nix_guile_zlib),
   ('guile-zstd', nix_guile_zstd),
+  ('guilt', nix_guilt),
+  ('guitarix', nix_guitarix),
+  ('guitarix-vst', nix_guitarix_vst),
   ('guix', nix_guix),
+  ('gum', nix_gum),
   ('gumbo', nix_gumbo),
+  ('gummi', nix_gummi),
+  ('gummy', nix_gummy),
+  ('gungnir', nix_gungnir),
   ('gunicorn', nix_gunicorn),
+  ('gup', nix_gup),
   ('gupnp', nix_gupnp),
   ('gupnp-av', nix_gupnp_av),
   ('gupnp-dlna', nix_gupnp_dlna),
   ('gupnp-igd', nix_gupnp_igd),
+  ('gupnp-tools', nix_gupnp_tools),
+  ('gurk-rs', nix_gurk_rs),
+  ('gurobi', nix_gurobi),
   ('gusb', nix_gusb),
+  ('gut', nix_gut),
+  ('gutenprint', nix_gutenprint),
+  ('guvcview', nix_guvcview),
+  ('guymager', nix_guymager),
   ('gvfs', nix_gvfs),
   ('gweather-locations', nix_gweather_locations),
   ('gwenhywfar', nix_gwenhywfar),
@@ -24485,6 +24520,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libayatana-indicator', nix_libayatana_indicator),
   ('libb2', nix_libb2),
   ('libbacktrace', nix_libbacktrace),
+  ('libbfio', nix_libbfio),
   ('libbladeRF', nix_libbladeRF),
   ('libblake3', nix_libblake3),
   ('libblockdev', nix_libblockdev),
@@ -24641,6 +24677,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libgtop', nix_libgtop),
   ('libgudev', nix_libgudev),
   ('libguestfs', nix_libguestfs),
+  ('libguytools', nix_libguytools),
   ('libgweather', nix_libgweather),
   ('libgxps', nix_libgxps),
   ('libhandy', nix_libhandy),
@@ -26491,6 +26528,7 @@ PACKAGES: Map[str, Package] = Map([
   ('scrypt-0.9.4', nix_scrypt_0_9_4),
   ('sd', nix_sd),
   ('sdbus-cpp', nix_sdbus_cpp),
+  ('sdbus-cpp-1.5.0', nix_sdbus_cpp_1_5_0),
   ('sdl12-compat', nix_sdl12_compat),
   ('sdl2-compat', nix_sdl2_compat),
   ('sdl2-pango', nix_sdl2_pango),

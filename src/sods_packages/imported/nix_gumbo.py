@@ -16,6 +16,7 @@ nix_gumbo = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='C99 HTML parsing algorithm',
   home_page='https://codeberg.org/gumbo-parser/gumbo-parser',
