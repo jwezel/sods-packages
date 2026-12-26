@@ -877,6 +877,7 @@ from sods_packages.imported.nix_Locale_Codes import nix_Locale_Codes
 from sods_packages.imported.nix_Locale_Maketext_Lexicon import nix_Locale_Maketext_Lexicon
 from sods_packages.imported.nix_Log_Any import nix_Log_Any
 from sods_packages.imported.nix_Log_Log4perl import nix_Log_Log4perl
+from sods_packages.imported.nix_Long_Jump import nix_Long_Jump
 from sods_packages.imported.nix_LrcParser import nix_LrcParser
 from sods_packages.imported.nix_LuceneNet303r2 import nix_LuceneNet303r2
 from sods_packages.imported.nix_MAB_DotIgnore import nix_MAB_DotIgnore
@@ -2407,7 +2408,10 @@ from sods_packages.imported.nix_Test_Warn import nix_Test_Warn
 from sods_packages.imported.nix_Test_Warnings import nix_Test_Warnings
 from sods_packages.imported.nix_Test_Without_Module import nix_Test_Without_Module
 from sods_packages.imported.nix_Test_YAML import nix_Test_YAML
+from sods_packages.imported.nix_Test2_Harness import nix_Test2_Harness
+from sods_packages.imported.nix_Test2_Plugin_MemUsage import nix_Test2_Plugin_MemUsage
 from sods_packages.imported.nix_Test2_Plugin_NoWarnings import nix_Test2_Plugin_NoWarnings
+from sods_packages.imported.nix_Test2_Plugin_UUID import nix_Test2_Plugin_UUID
 from sods_packages.imported.nix_Test2_Suite import nix_Test2_Suite
 from sods_packages.imported.nix_Test2_Tools_FFI import nix_Test2_Tools_FFI
 from sods_packages.imported.nix_Test2_Tools_MemoryCycle import nix_Test2_Tools_MemoryCycle
@@ -3907,6 +3911,7 @@ from sods_packages.imported.nix_base58 import nix_base58
 from sods_packages.imported.nix_base64 import nix_base64
 from sods_packages.imported.nix_base64_3_5_2 import nix_base64_3_5_2
 from sods_packages.imported.nix_base64_bytestring import nix_base64_bytestring
+from sods_packages.imported.nix_base64_bytestring_type import nix_base64_bytestring_type
 from sods_packages.imported.nix_base64pp import nix_base64pp
 from sods_packages.imported.nix_base91 import nix_base91
 from sods_packages.imported.nix_base_bigstring import nix_base_bigstring
@@ -4153,6 +4158,7 @@ from sods_packages.imported.nix_bin2c import nix_bin2c
 from sods_packages.imported.nix_bin_prot import nix_bin_prot
 from sods_packages.imported.nix_bin_prot_0_16_0 import nix_bin_prot_0_16_0
 from sods_packages.imported.nix_binary import nix_binary
+from sods_packages.imported.nix_binary_conduit import nix_binary_conduit
 from sods_packages.imported.nix_binary_instances import nix_binary_instances
 from sods_packages.imported.nix_binary_orphans import nix_binary_orphans
 from sods_packages.imported.nix_binaryen import nix_binaryen
@@ -4410,11 +4416,13 @@ from sods_packages.imported.nix_boost_1_83_0 import nix_boost_1_83_0
 from sods_packages.imported.nix_boost_1_86_0 import nix_boost_1_86_0
 from sods_packages.imported.nix_boost_1_88_0 import nix_boost_1_88_0
 from sods_packages.imported.nix_boost_1_92_0 import nix_boost_1_92_0
+from sods_packages.imported.nix_boost_1_93_0 import nix_boost_1_93_0
 from sods_packages.imported.nix_boost_build import nix_boost_build
 from sods_packages.imported.nix_boost_build_boost_1_83_0 import nix_boost_build_boost_1_83_0
 from sods_packages.imported.nix_boost_build_boost_1_86_0 import nix_boost_build_boost_1_86_0
 from sods_packages.imported.nix_boost_build_boost_1_88_0 import nix_boost_build_boost_1_88_0
 from sods_packages.imported.nix_boost_build_boost_1_92_0 import nix_boost_build_boost_1_92_0
+from sods_packages.imported.nix_boost_build_boost_1_93_0 import nix_boost_build_boost_1_93_0
 from sods_packages.imported.nix_boost_sml import nix_boost_sml
 from sods_packages.imported.nix_booster import nix_booster
 from sods_packages.imported.nix_boot import nix_boot
@@ -6003,6 +6011,7 @@ from sods_packages.imported.nix_comrak import nix_comrak
 from sods_packages.imported.nix_conan import nix_conan
 from sods_packages.imported.nix_conceal import nix_conceal
 from sods_packages.imported.nix_concessio import nix_concessio
+from sods_packages.imported.nix_concise import nix_concise
 from sods_packages.imported.nix_concord import nix_concord
 from sods_packages.imported.nix_concord_tui import nix_concord_tui
 from sods_packages.imported.nix_concurrent_extra import nix_concurrent_extra
@@ -6740,6 +6749,7 @@ from sods_packages.imported.nix_data_default import nix_data_default
 from sods_packages.imported.nix_data_default_class import nix_data_default_class
 from sods_packages.imported.nix_data_dword import nix_data_dword
 from sods_packages.imported.nix_data_fix import nix_data_fix
+from sods_packages.imported.nix_data_has import nix_data_has
 from sods_packages.imported.nix_data_inttrie import nix_data_inttrie
 from sods_packages.imported.nix_data_memocombinators import nix_data_memocombinators
 from sods_packages.imported.nix_data_ordlist import nix_data_ordlist
@@ -7891,6 +7901,7 @@ from sods_packages.imported.nix_eio_posix import nix_eio_posix
 from sods_packages.imported.nix_eiquadprog import nix_eiquadprog
 from sods_packages.imported.nix_eiskaltdcpp import nix_eiskaltdcpp
 from sods_packages.imported.nix_either import nix_either
+from sods_packages.imported.nix_either_5_0_3 import nix_either_5_0_3
 from sods_packages.imported.nix_eiwd import nix_eiwd
 from sods_packages.imported.nix_ejabberd import nix_ejabberd
 from sods_packages.imported.nix_ejs import nix_ejs
@@ -10690,6 +10701,7 @@ from sods_packages.imported.nix_gotlsaflare import nix_gotlsaflare
 from sods_packages.imported.nix_gotmplfmt import nix_gotmplfmt
 from sods_packages.imported.nix_gotmplfmt_hugo import nix_gotmplfmt_hugo
 from sods_packages.imported.nix_goto import nix_goto
+from sods_packages.imported.nix_goto_file import nix_goto_file
 from sods_packages.imported.nix_gotools import nix_gotools
 from sods_packages.imported.nix_gotop import nix_gotop
 from sods_packages.imported.nix_gotosocial import nix_gotosocial
@@ -11444,6 +11456,14 @@ from sods_packages.imported.nix_heptagon import nix_heptagon
 from sods_packages.imported.nix_herbe import nix_herbe
 from sods_packages.imported.nix_herbstluftwm import nix_herbstluftwm
 from sods_packages.imported.nix_hercules import nix_hercules
+from sods_packages.imported.nix_hercules_ci_agent import nix_hercules_ci_agent
+from sods_packages.imported.nix_hercules_ci_api import nix_hercules_ci_api
+from sods_packages.imported.nix_hercules_ci_api_agent import nix_hercules_ci_api_agent
+from sods_packages.imported.nix_hercules_ci_api_core import nix_hercules_ci_api_core
+from sods_packages.imported.nix_hercules_ci_cli import nix_hercules_ci_cli
+from sods_packages.imported.nix_hercules_ci_cnix_expr import nix_hercules_ci_cnix_expr
+from sods_packages.imported.nix_hercules_ci_cnix_store import nix_hercules_ci_cnix_store
+from sods_packages.imported.nix_hercules_ci_optparse_applicative import nix_hercules_ci_optparse_applicative
 from sods_packages.imported.nix_herdr import nix_herdr
 from sods_packages.imported.nix_herdr_core import nix_herdr_core
 from sods_packages.imported.nix_herdr_desktop import nix_herdr_desktop
@@ -12260,6 +12280,8 @@ from sods_packages.imported.nix_inko import nix_inko
 from sods_packages.imported.nix_inkscape import nix_inkscape
 from sods_packages.imported.nix_inkscape_with_extensions import nix_inkscape_with_extensions
 from sods_packages.imported.nix_inkycap import nix_inkycap
+from sods_packages.imported.nix_inline_c import nix_inline_c
+from sods_packages.imported.nix_inline_c_cpp import nix_inline_c_cpp
 from sods_packages.imported.nix_inline_snapshot import nix_inline_snapshot
 from sods_packages.imported.nix_inlyne import nix_inlyne
 from sods_packages.imported.nix_inmarsatc import nix_inmarsatc
@@ -12281,6 +12303,7 @@ from sods_packages.imported.nix_inputplug import nix_inputplug
 from sods_packages.imported.nix_inputplumber import nix_inputplumber
 from sods_packages.imported.nix_inql import nix_inql
 from sods_packages.imported.nix_inriafonts import nix_inriafonts
+from sods_packages.imported.nix_insert_ordered_containers import nix_insert_ordered_containers
 from sods_packages.imported.nix_inshellisense import nix_inshellisense
 from sods_packages.imported.nix_insomnia import nix_insomnia
 from sods_packages.imported.nix_inspec import nix_inspec
@@ -12767,6 +12790,7 @@ from sods_packages.imported.nix_joomscan import nix_joomscan
 from sods_packages.imported.nix_joplin_cli import nix_joplin_cli
 from sods_packages.imported.nix_joplin_desktop import nix_joplin_desktop
 from sods_packages.imported.nix_jose import nix_jose
+from sods_packages.imported.nix_jose_0_13 import nix_jose_0_13
 from sods_packages.imported.nix_jose_jwt import nix_jose_jwt
 from sods_packages.imported.nix_joserfc import nix_joserfc
 from sods_packages.imported.nix_josh import nix_josh
@@ -13051,6 +13075,7 @@ from sods_packages.imported.nix_katawa_shoujo_re_engineered import nix_katawa_sh
 from sods_packages.imported.nix_kate_discord_rpc import nix_kate_discord_rpc
 from sods_packages.imported.nix_katex import nix_katex
 from sods_packages.imported.nix_kati_unstable import nix_kati_unstable
+from sods_packages.imported.nix_katip import nix_katip
 from sods_packages.imported.nix_katriawm import nix_katriawm
 from sods_packages.imported.nix_katvan import nix_katvan
 from sods_packages.imported.nix_kaufkauflist import nix_kaufkauflist
@@ -13969,13 +13994,22 @@ from sods_packages.imported.nix_libb64 import nix_libb64
 from sods_packages.imported.nix_libbacktrace import nix_libbacktrace
 from sods_packages.imported.nix_libbap import nix_libbap
 from sods_packages.imported.nix_libbase58 import nix_libbase58
+from sods_packages.imported.nix_libbass import nix_libbass
+from sods_packages.imported.nix_libbass_fx import nix_libbass_fx
+from sods_packages.imported.nix_libbassmidi import nix_libbassmidi
+from sods_packages.imported.nix_libbassmix import nix_libbassmix
+from sods_packages.imported.nix_libbde import nix_libbde
+from sods_packages.imported.nix_libbdplus import nix_libbdplus
+from sods_packages.imported.nix_libbfd import nix_libbfd
 from sods_packages.imported.nix_libbfio import nix_libbfio
+from sods_packages.imported.nix_libbgcode import nix_libbgcode
 from sods_packages.imported.nix_libbladeRF import nix_libbladeRF
 from sods_packages.imported.nix_libblake3 import nix_libblake3
 from sods_packages.imported.nix_libblockdev import nix_libblockdev
 from sods_packages.imported.nix_libbluray import nix_libbluray
 from sods_packages.imported.nix_libbpf import nix_libbpf
 from sods_packages.imported.nix_libbpkg import nix_libbpkg
+from sods_packages.imported.nix_libbraiding import nix_libbraiding
 from sods_packages.imported.nix_libbs2b import nix_libbs2b
 from sods_packages.imported.nix_libbsd import nix_libbsd
 from sods_packages.imported.nix_libbtbb import nix_libbtbb
@@ -14907,6 +14941,7 @@ from sods_packages.imported.nix_monad_loops import nix_monad_loops
 from sods_packages.imported.nix_monad_par import nix_monad_par
 from sods_packages.imported.nix_monad_par_extras import nix_monad_par_extras
 from sods_packages.imported.nix_monad_parallel import nix_monad_parallel
+from sods_packages.imported.nix_monad_time import nix_monad_time
 from sods_packages.imported.nix_monadlist import nix_monadlist
 from sods_packages.imported.nix_monads_tf import nix_monads_tf
 from sods_packages.imported.nix_mongoc import nix_mongoc
@@ -15051,21 +15086,31 @@ from sods_packages.imported.nix_nifticlib import nix_nifticlib
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_niquests import nix_niquests
 from sods_packages.imported.nix_nix import nix_nix
+from sods_packages.imported.nix_nix_2_34_9 import nix_nix_2_34_9
 from sods_packages.imported.nix_nix_cmd import nix_nix_cmd
+from sods_packages.imported.nix_nix_cmd_2_34_9 import nix_nix_cmd_2_34_9
 from sods_packages.imported.nix_nix_cmd_c import nix_nix_cmd_c
 from sods_packages.imported.nix_nix_derivation import nix_nix_derivation
 from sods_packages.imported.nix_nix_expr import nix_nix_expr
+from sods_packages.imported.nix_nix_expr_2_34_9 import nix_nix_expr_2_34_9
 from sods_packages.imported.nix_nix_expr_c import nix_nix_expr_c
 from sods_packages.imported.nix_nix_fetchers import nix_nix_fetchers
+from sods_packages.imported.nix_nix_fetchers_2_34_9 import nix_nix_fetchers_2_34_9
 from sods_packages.imported.nix_nix_fetchers_c import nix_nix_fetchers_c
 from sods_packages.imported.nix_nix_flake import nix_nix_flake
+from sods_packages.imported.nix_nix_flake_2_34_9 import nix_nix_flake_2_34_9
 from sods_packages.imported.nix_nix_flake_c import nix_nix_flake_c
 from sods_packages.imported.nix_nix_functional_tests import nix_nix_functional_tests
+from sods_packages.imported.nix_nix_functional_tests_2_34_9 import nix_nix_functional_tests_2_34_9
 from sods_packages.imported.nix_nix_main import nix_nix_main
+from sods_packages.imported.nix_nix_main_2_34_9 import nix_nix_main_2_34_9
 from sods_packages.imported.nix_nix_main_c import nix_nix_main_c
+from sods_packages.imported.nix_nix_perl import nix_nix_perl
 from sods_packages.imported.nix_nix_store import nix_nix_store
+from sods_packages.imported.nix_nix_store_2_34_9 import nix_nix_store_2_34_9
 from sods_packages.imported.nix_nix_store_c import nix_nix_store_c
 from sods_packages.imported.nix_nix_util import nix_nix_util
+from sods_packages.imported.nix_nix_util_2_34_9 import nix_nix_util_2_34_9
 from sods_packages.imported.nix_nix_util_c import nix_nix_util_c
 from sods_packages.imported.nix_nkf import nix_nkf
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
@@ -15254,6 +15299,7 @@ from sods_packages.imported.nix_openai import nix_openai
 from sods_packages.imported.nix_openal_soft import nix_openal_soft
 from sods_packages.imported.nix_openapi_schema_validator import nix_openapi_schema_validator
 from sods_packages.imported.nix_openapi_spec_validator import nix_openapi_spec_validator
+from sods_packages.imported.nix_openapi3 import nix_openapi3
 from sods_packages.imported.nix_openapv import nix_openapv
 from sods_packages.imported.nix_openav_artyfx import nix_openav_artyfx
 from sods_packages.imported.nix_openbabel import nix_openbabel
@@ -16072,6 +16118,7 @@ from sods_packages.imported.nix_quazip import nix_quazip
 from sods_packages.imported.nix_quesoglc import nix_quesoglc
 from sods_packages.imported.nix_questionary import nix_questionary
 from sods_packages.imported.nix_quick_sasl import nix_quick_sasl
+from sods_packages.imported.nix_quickcheck_assertions import nix_quickcheck_assertions
 from sods_packages.imported.nix_quickcheck_classes import nix_quickcheck_classes
 from sods_packages.imported.nix_quickcheck_classes_base import nix_quickcheck_classes_base
 from sods_packages.imported.nix_quickcheck_instances import nix_quickcheck_instances
@@ -16401,9 +16448,18 @@ from sods_packages.imported.nix_serialdv import nix_serialdv
 from sods_packages.imported.nix_serialise import nix_serialise
 from sods_packages.imported.nix_serious_proton import nix_serious_proton
 from sods_packages.imported.nix_servant import nix_servant
+from sods_packages.imported.nix_servant_auth import nix_servant_auth
+from sods_packages.imported.nix_servant_auth_client import nix_servant_auth_client
+from sods_packages.imported.nix_servant_auth_server import nix_servant_auth_server
+from sods_packages.imported.nix_servant_auth_swagger import nix_servant_auth_swagger
+from sods_packages.imported.nix_servant_blaze import nix_servant_blaze
 from sods_packages.imported.nix_servant_client import nix_servant_client
 from sods_packages.imported.nix_servant_client_core import nix_servant_client_core
+from sods_packages.imported.nix_servant_conduit import nix_servant_conduit
+from sods_packages.imported.nix_servant_openapi3 import nix_servant_openapi3
 from sods_packages.imported.nix_servant_server import nix_servant_server
+from sods_packages.imported.nix_servant_swagger import nix_servant_swagger
+from sods_packages.imported.nix_servant_swagger_ui_core import nix_servant_swagger_ui_core
 from sods_packages.imported.nix_service_identity import nix_service_identity
 from sods_packages.imported.nix_sessreg import nix_sessreg
 from sods_packages.imported.nix_setenv import nix_setenv
@@ -16645,6 +16701,7 @@ from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
 from sods_packages.imported.nix_strict import nix_strict
 from sods_packages.imported.nix_strict_rfc3339 import nix_strict_rfc3339
 from sods_packages.imported.nix_strictyaml import nix_strictyaml
+from sods_packages.imported.nix_string_conv import nix_string_conv
 from sods_packages.imported.nix_string_conversions import nix_string_conversions
 from sods_packages.imported.nix_string_interpolate import nix_string_interpolate
 from sods_packages.imported.nix_string_qq import nix_string_qq
@@ -16665,6 +16722,7 @@ from sods_packages.imported.nix_superscs import nix_superscs
 from sods_packages.imported.nix_sure import nix_sure
 from sods_packages.imported.nix_svrcore import nix_svrcore
 from sods_packages.imported.nix_svt_av1 import nix_svt_av1
+from sods_packages.imported.nix_swagger2 import nix_swagger2
 from sods_packages.imported.nix_swh_plugins import nix_swh_plugins
 from sods_packages.imported.nix_swhid_core import nix_swhid_core
 from sods_packages.imported.nix_swift_argument_parser import nix_swift_argument_parser
@@ -16753,6 +16811,7 @@ from sods_packages.imported.nix_tdigest import nix_tdigest
 from sods_packages.imported.nix_teamcity_messages import nix_teamcity_messages
 from sods_packages.imported.nix_teamtype import nix_teamtype
 from sods_packages.imported.nix_tecla import nix_tecla
+from sods_packages.imported.nix_tecla_1_6_3 import nix_tecla_1_6_3
 from sods_packages.imported.nix_templ_foks import nix_templ_foks
 from sods_packages.imported.nix_template_glib import nix_template_glib
 from sods_packages.imported.nix_template_haskell_compat_v0208 import nix_template_haskell_compat_v0208
@@ -17230,6 +17289,7 @@ from sods_packages.imported.nix_wsproto import nix_wsproto
 from sods_packages.imported.nix_wt import nix_wt
 from sods_packages.imported.nix_wtf8 import nix_wtf8
 from sods_packages.imported.nix_wuffs import nix_wuffs
+from sods_packages.imported.nix_wuss import nix_wuss
 from sods_packages.imported.nix_wxpython import nix_wxpython
 from sods_packages.imported.nix_wxpython_4_2_5 import nix_wxpython_4_2_5
 from sods_packages.imported.nix_wxsqlite3 import nix_wxsqlite3
@@ -18326,6 +18386,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Locale-Maketext-Lexicon', nix_Locale_Maketext_Lexicon),
   ('Log-Any', nix_Log_Any),
   ('Log-Log4perl', nix_Log_Log4perl),
+  ('Long-Jump', nix_Long_Jump),
   ('LrcParser', nix_LrcParser),
   ('LuceneNet303r2', nix_LuceneNet303r2),
   ('MAB.DotIgnore', nix_MAB_DotIgnore),
@@ -19856,7 +19917,10 @@ PACKAGES: Map[str, Package] = Map([
   ('Test-Warnings', nix_Test_Warnings),
   ('Test-Without-Module', nix_Test_Without_Module),
   ('Test-YAML', nix_Test_YAML),
+  ('Test2-Harness', nix_Test2_Harness),
+  ('Test2-Plugin-MemUsage', nix_Test2_Plugin_MemUsage),
   ('Test2-Plugin-NoWarnings', nix_Test2_Plugin_NoWarnings),
+  ('Test2-Plugin-UUID', nix_Test2_Plugin_UUID),
   ('Test2-Suite', nix_Test2_Suite),
   ('Test2-Tools-FFI', nix_Test2_Tools_FFI),
   ('Test2-Tools-MemoryCycle', nix_Test2_Tools_MemoryCycle),
@@ -21356,6 +21420,7 @@ PACKAGES: Map[str, Package] = Map([
   ('base64', nix_base64),
   ('base64-3.5.2', nix_base64_3_5_2),
   ('base64-bytestring', nix_base64_bytestring),
+  ('base64-bytestring-type', nix_base64_bytestring_type),
   ('base64pp', nix_base64pp),
   ('base91', nix_base91),
   ('base_bigstring', nix_base_bigstring),
@@ -21602,6 +21667,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bin_prot', nix_bin_prot),
   ('bin_prot-0.16.0', nix_bin_prot_0_16_0),
   ('binary', nix_binary),
+  ('binary-conduit', nix_binary_conduit),
   ('binary-instances', nix_binary_instances),
   ('binary-orphans', nix_binary_orphans),
   ('binaryen', nix_binaryen),
@@ -21859,11 +21925,13 @@ PACKAGES: Map[str, Package] = Map([
   ('boost-1.86.0', nix_boost_1_86_0),
   ('boost-1.88.0', nix_boost_1_88_0),
   ('boost-1.92.0', nix_boost_1_92_0),
+  ('boost-1.93.0', nix_boost_1_93_0),
   ('boost-build', nix_boost_build),
   ('boost-build-boost-1.83.0', nix_boost_build_boost_1_83_0),
   ('boost-build-boost-1.86.0', nix_boost_build_boost_1_86_0),
   ('boost-build-boost-1.88.0', nix_boost_build_boost_1_88_0),
   ('boost-build-boost-1.92.0', nix_boost_build_boost_1_92_0),
+  ('boost-build-boost-1.93.0', nix_boost_build_boost_1_93_0),
   ('boost-sml', nix_boost_sml),
   ('booster', nix_booster),
   ('boot', nix_boot),
@@ -23452,6 +23520,7 @@ PACKAGES: Map[str, Package] = Map([
   ('conan', nix_conan),
   ('conceal', nix_conceal),
   ('concessio', nix_concessio),
+  ('concise', nix_concise),
   ('concord', nix_concord),
   ('concord-tui', nix_concord_tui),
   ('concurrent-extra', nix_concurrent_extra),
@@ -24189,6 +24258,7 @@ PACKAGES: Map[str, Package] = Map([
   ('data-default-class', nix_data_default_class),
   ('data-dword', nix_data_dword),
   ('data-fix', nix_data_fix),
+  ('data-has', nix_data_has),
   ('data-inttrie', nix_data_inttrie),
   ('data-memocombinators', nix_data_memocombinators),
   ('data-ordlist', nix_data_ordlist),
@@ -25340,6 +25410,7 @@ PACKAGES: Map[str, Package] = Map([
   ('eiquadprog', nix_eiquadprog),
   ('eiskaltdcpp', nix_eiskaltdcpp),
   ('either', nix_either),
+  ('either-5.0.3', nix_either_5_0_3),
   ('eiwd', nix_eiwd),
   ('ejabberd', nix_ejabberd),
   ('ejs', nix_ejs),
@@ -28139,6 +28210,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gotmplfmt', nix_gotmplfmt),
   ('gotmplfmt-hugo', nix_gotmplfmt_hugo),
   ('goto', nix_goto),
+  ('goto-file', nix_goto_file),
   ('gotools', nix_gotools),
   ('gotop', nix_gotop),
   ('gotosocial', nix_gotosocial),
@@ -28893,6 +28965,14 @@ PACKAGES: Map[str, Package] = Map([
   ('herbe', nix_herbe),
   ('herbstluftwm', nix_herbstluftwm),
   ('hercules', nix_hercules),
+  ('hercules-ci-agent', nix_hercules_ci_agent),
+  ('hercules-ci-api', nix_hercules_ci_api),
+  ('hercules-ci-api-agent', nix_hercules_ci_api_agent),
+  ('hercules-ci-api-core', nix_hercules_ci_api_core),
+  ('hercules-ci-cli', nix_hercules_ci_cli),
+  ('hercules-ci-cnix-expr', nix_hercules_ci_cnix_expr),
+  ('hercules-ci-cnix-store', nix_hercules_ci_cnix_store),
+  ('hercules-ci-optparse-applicative', nix_hercules_ci_optparse_applicative),
   ('herdr', nix_herdr),
   ('herdr-core', nix_herdr_core),
   ('herdr-desktop', nix_herdr_desktop),
@@ -29709,6 +29789,8 @@ PACKAGES: Map[str, Package] = Map([
   ('inkscape', nix_inkscape),
   ('inkscape-with-extensions', nix_inkscape_with_extensions),
   ('inkycap', nix_inkycap),
+  ('inline-c', nix_inline_c),
+  ('inline-c-cpp', nix_inline_c_cpp),
   ('inline-snapshot', nix_inline_snapshot),
   ('inlyne', nix_inlyne),
   ('inmarsatc', nix_inmarsatc),
@@ -29730,6 +29812,7 @@ PACKAGES: Map[str, Package] = Map([
   ('inputplumber', nix_inputplumber),
   ('inql', nix_inql),
   ('inriafonts', nix_inriafonts),
+  ('insert-ordered-containers', nix_insert_ordered_containers),
   ('inshellisense', nix_inshellisense),
   ('insomnia', nix_insomnia),
   ('inspec', nix_inspec),
@@ -30216,6 +30299,7 @@ PACKAGES: Map[str, Package] = Map([
   ('joplin-cli', nix_joplin_cli),
   ('joplin-desktop', nix_joplin_desktop),
   ('jose', nix_jose),
+  ('jose-0.13', nix_jose_0_13),
   ('jose-jwt', nix_jose_jwt),
   ('joserfc', nix_joserfc),
   ('josh', nix_josh),
@@ -30500,6 +30584,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kate-discord-rpc', nix_kate_discord_rpc),
   ('katex', nix_katex),
   ('kati-unstable', nix_kati_unstable),
+  ('katip', nix_katip),
   ('katriawm', nix_katriawm),
   ('katvan', nix_katvan),
   ('kaufkauflist', nix_kaufkauflist),
@@ -31418,13 +31503,22 @@ PACKAGES: Map[str, Package] = Map([
   ('libbacktrace', nix_libbacktrace),
   ('libbap', nix_libbap),
   ('libbase58', nix_libbase58),
+  ('libbass', nix_libbass),
+  ('libbass_fx', nix_libbass_fx),
+  ('libbassmidi', nix_libbassmidi),
+  ('libbassmix', nix_libbassmix),
+  ('libbde', nix_libbde),
+  ('libbdplus', nix_libbdplus),
+  ('libbfd', nix_libbfd),
   ('libbfio', nix_libbfio),
+  ('libbgcode', nix_libbgcode),
   ('libbladeRF', nix_libbladeRF),
   ('libblake3', nix_libblake3),
   ('libblockdev', nix_libblockdev),
   ('libbluray', nix_libbluray),
   ('libbpf', nix_libbpf),
   ('libbpkg', nix_libbpkg),
+  ('libbraiding', nix_libbraiding),
   ('libbs2b', nix_libbs2b),
   ('libbsd', nix_libbsd),
   ('libbtbb', nix_libbtbb),
@@ -32356,6 +32450,7 @@ PACKAGES: Map[str, Package] = Map([
   ('monad-par', nix_monad_par),
   ('monad-par-extras', nix_monad_par_extras),
   ('monad-parallel', nix_monad_parallel),
+  ('monad-time', nix_monad_time),
   ('monadlist', nix_monadlist),
   ('monads-tf', nix_monads_tf),
   ('mongoc', nix_mongoc),
@@ -32500,21 +32595,31 @@ PACKAGES: Map[str, Package] = Map([
   ('ninja', nix_ninja),
   ('niquests', nix_niquests),
   ('nix', nix_nix),
+  ('nix-2.34.9', nix_nix_2_34_9),
   ('nix-cmd', nix_nix_cmd),
+  ('nix-cmd-2.34.9', nix_nix_cmd_2_34_9),
   ('nix-cmd-c', nix_nix_cmd_c),
   ('nix-derivation', nix_nix_derivation),
   ('nix-expr', nix_nix_expr),
+  ('nix-expr-2.34.9', nix_nix_expr_2_34_9),
   ('nix-expr-c', nix_nix_expr_c),
   ('nix-fetchers', nix_nix_fetchers),
+  ('nix-fetchers-2.34.9', nix_nix_fetchers_2_34_9),
   ('nix-fetchers-c', nix_nix_fetchers_c),
   ('nix-flake', nix_nix_flake),
+  ('nix-flake-2.34.9', nix_nix_flake_2_34_9),
   ('nix-flake-c', nix_nix_flake_c),
   ('nix-functional-tests', nix_nix_functional_tests),
+  ('nix-functional-tests-2.34.9', nix_nix_functional_tests_2_34_9),
   ('nix-main', nix_nix_main),
+  ('nix-main-2.34.9', nix_nix_main_2_34_9),
   ('nix-main-c', nix_nix_main_c),
+  ('nix-perl', nix_nix_perl),
   ('nix-store', nix_nix_store),
+  ('nix-store-2.34.9', nix_nix_store_2_34_9),
   ('nix-store-c', nix_nix_store_c),
   ('nix-util', nix_nix_util),
+  ('nix-util-2.34.9', nix_nix_util_2_34_9),
   ('nix-util-c', nix_nix_util_c),
   ('nkf', nix_nkf),
   ('nlohmann_json', nix_nlohmann_json),
@@ -32703,6 +32808,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openal-soft', nix_openal_soft),
   ('openapi-schema-validator', nix_openapi_schema_validator),
   ('openapi-spec-validator', nix_openapi_spec_validator),
+  ('openapi3', nix_openapi3),
   ('openapv', nix_openapv),
   ('openav-artyfx', nix_openav_artyfx),
   ('openbabel', nix_openbabel),
@@ -33521,6 +33627,7 @@ PACKAGES: Map[str, Package] = Map([
   ('quesoglc', nix_quesoglc),
   ('questionary', nix_questionary),
   ('quick-sasl', nix_quick_sasl),
+  ('quickcheck-assertions', nix_quickcheck_assertions),
   ('quickcheck-classes', nix_quickcheck_classes),
   ('quickcheck-classes-base', nix_quickcheck_classes_base),
   ('quickcheck-instances', nix_quickcheck_instances),
@@ -33850,9 +33957,18 @@ PACKAGES: Map[str, Package] = Map([
   ('serialise', nix_serialise),
   ('serious-proton', nix_serious_proton),
   ('servant', nix_servant),
+  ('servant-auth', nix_servant_auth),
+  ('servant-auth-client', nix_servant_auth_client),
+  ('servant-auth-server', nix_servant_auth_server),
+  ('servant-auth-swagger', nix_servant_auth_swagger),
+  ('servant-blaze', nix_servant_blaze),
   ('servant-client', nix_servant_client),
   ('servant-client-core', nix_servant_client_core),
+  ('servant-conduit', nix_servant_conduit),
+  ('servant-openapi3', nix_servant_openapi3),
   ('servant-server', nix_servant_server),
+  ('servant-swagger', nix_servant_swagger),
+  ('servant-swagger-ui-core', nix_servant_swagger_ui_core),
   ('service-identity', nix_service_identity),
   ('sessreg', nix_sessreg),
   ('setenv', nix_setenv),
@@ -34094,6 +34210,7 @@ PACKAGES: Map[str, Package] = Map([
   ('strict', nix_strict),
   ('strict-rfc3339', nix_strict_rfc3339),
   ('strictyaml', nix_strictyaml),
+  ('string-conv', nix_string_conv),
   ('string-conversions', nix_string_conversions),
   ('string-interpolate', nix_string_interpolate),
   ('string-qq', nix_string_qq),
@@ -34114,6 +34231,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sure', nix_sure),
   ('svrcore', nix_svrcore),
   ('svt-av1', nix_svt_av1),
+  ('swagger2', nix_swagger2),
   ('swh-plugins', nix_swh_plugins),
   ('swhid_core', nix_swhid_core),
   ('swift-argument-parser', nix_swift_argument_parser),
@@ -34202,6 +34320,7 @@ PACKAGES: Map[str, Package] = Map([
   ('teamcity-messages', nix_teamcity_messages),
   ('teamtype', nix_teamtype),
   ('tecla', nix_tecla),
+  ('tecla-1.6.3', nix_tecla_1_6_3),
   ('templ-foks', nix_templ_foks),
   ('template-glib', nix_template_glib),
   ('template-haskell-compat-v0208', nix_template_haskell_compat_v0208),
@@ -34679,6 +34798,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wt', nix_wt),
   ('wtf8', nix_wtf8),
   ('wuffs', nix_wuffs),
+  ('wuss', nix_wuss),
   ('wxpython', nix_wxpython),
   ('wxpython-4.2.5', nix_wxpython_4_2_5),
   ('wxsqlite3', nix_wxsqlite3),

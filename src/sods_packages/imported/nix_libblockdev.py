@@ -10,7 +10,7 @@ from sods_packages.imported.nix_libxslt import nix_libxslt
 from sods_packages.imported.nix_util_linux import nix_util_linux
 from sods_packages.imported.nix_nss import nix_nss
 from sods_packages.imported.nix_libndctl import nix_libndctl
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_libnvme import nix_libnvme
 from sods_packages.imported.nix_keyutils import nix_keyutils
 from sods_packages.imported.nix_volume_key import nix_volume_key
@@ -50,7 +50,7 @@ nix_libblockdev = package(
     nix_util_linux,
     nix_nss,
     nix_libndctl,
-    nix_docbook_xml,
+    nix_docbook_xml_4_3,
     nix_libnvme,
     nix_keyutils,
     nix_volume_key,

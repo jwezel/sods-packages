@@ -6,9 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_libxml2 import nix_libxml2
-from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_libbluray = package(
   name='libbluray',
@@ -22,9 +20,7 @@ nix_libbluray = package(
   inputs=(
     nix_freetype,
     nix_fontconfig,
-    nix_meson,
-    nix_libxml2,
-    nix_ninja,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Library to access Blu-Ray disks for video playback',

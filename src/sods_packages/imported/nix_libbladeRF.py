@@ -11,7 +11,7 @@ from sods_packages.imported.nix_help2man import nix_help2man
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods.pkgs import ncurses
-from sods_packages.imported.nix_tecla import nix_tecla
+from sods_packages.imported.nix_tecla_1_6_3 import nix_tecla_1_6_3
 
 nix_libbladeRF = package(
   name='libbladeRF',
@@ -35,7 +35,7 @@ nix_libbladeRF = package(
     nix_systemd_minimal_libs,
     nix_libusb,
     ncurses,
-    nix_tecla,
+    nix_tecla_1_6_3,
   ),
   impure_host_toolchain=True,
   synopsis='Supporting library of the BladeRF SDR opensource hardware',

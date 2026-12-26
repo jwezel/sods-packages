@@ -5,7 +5,6 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_onetbb import nix_onetbb
-from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libblake3 = package(
   name='libblake3',
@@ -19,9 +18,9 @@ nix_libblake3 = package(
   ),
   build_system=cmake_build_system,
   outputs=('out', 'dev'),
+  source_root='c',
   inputs=(
     nix_onetbb,
-    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Official C implementation of BLAKE3',
