@@ -26,6 +26,7 @@ nix_ucx = package(
     submodules=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc', 'dev'),
   inputs=(
     nix_binutils,

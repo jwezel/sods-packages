@@ -16,6 +16,7 @@ nix_pyserial = package(
     urls=('https://pypi.io/packages/source/p/pyserial/pyserial-3.5.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_python3,

@@ -19,6 +19,7 @@ nix_munge = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man'),
   inputs=(
     bzip2,

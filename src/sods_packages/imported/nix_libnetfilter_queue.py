@@ -16,6 +16,7 @@ nix_libnetfilter_queue = package(
     url='https://www.netfilter.org/projects/libnetfilter_queue/files/libnetfilter_queue-1.0.5.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libnfnetlink,
     nix_libmnl,

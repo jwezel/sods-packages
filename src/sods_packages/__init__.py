@@ -12627,8 +12627,32 @@ from sods_packages.imported.nix_jxplorer import nix_jxplorer
 from sods_packages.imported.nix_jxrlib import nix_jxrlib
 from sods_packages.imported.nix_jxscout import nix_jxscout
 from sods_packages.imported.nix_jython import nix_jython
+from sods_packages.imported.nix_k0sctl import nix_k0sctl
+from sods_packages.imported.nix_k2pdfopt import nix_k2pdfopt
+from sods_packages.imported.nix_k2tf import nix_k2tf
+from sods_packages.imported.nix_k3d import nix_k3d
+from sods_packages.imported.nix_k3s import nix_k3s
+from sods_packages.imported.nix_k3s_bin import nix_k3s_bin
+from sods_packages.imported.nix_k3s_cni_plugins import nix_k3s_cni_plugins
+from sods_packages.imported.nix_k3s_containerd import nix_k3s_containerd
+from sods_packages.imported.nix_k3sup import nix_k3sup
+from sods_packages.imported.nix_k40_whisperer import nix_k40_whisperer
 from sods_packages.imported.nix_k5test import nix_k5test
+from sods_packages.imported.nix_k6 import nix_k6
+from sods_packages.imported.nix_k8s_manifest_sigstore import nix_k8s_manifest_sigstore
+from sods_packages.imported.nix_k8sgpt import nix_k8sgpt
+from sods_packages.imported.nix_k9s import nix_k9s
+from sods_packages.imported.nix_kabeljau import nix_kabeljau
+from sods_packages.imported.nix_kache import nix_kache
+from sods_packages.imported.nix_kacst import nix_kacst
+from sods_packages.imported.nix_kaf import nix_kaf
+from sods_packages.imported.nix_kafka_cmak import nix_kafka_cmak
+from sods_packages.imported.nix_kafka_delta_ingest import nix_kafka_delta_ingest
+from sods_packages.imported.nix_kafkactl import nix_kafkactl
+from sods_packages.imported.nix_kagen import nix_kagen
+from sods_packages.imported.nix_kaggle import nix_kaggle
 from sods_packages.imported.nix_kahip import nix_kahip
+from sods_packages.imported.nix_kaidan import nix_kaidan
 from sods_packages.imported.nix_kaleido import nix_kaleido
 from sods_packages.imported.nix_kan_extensions import nix_kan_extensions
 from sods_packages.imported.nix_kanata_config_aekeynox import nix_kanata_config_aekeynox
@@ -12696,6 +12720,7 @@ from sods_packages.imported.nix_kpackage import nix_kpackage
 from sods_packages.imported.nix_kparts import nix_kparts
 from sods_packages.imported.nix_kpmcore import nix_kpmcore
 from sods_packages.imported.nix_kpty import nix_kpty
+from sods_packages.imported.nix_kquickimageeditor import nix_kquickimageeditor
 from sods_packages.imported.nix_krb5 import nix_krb5
 from sods_packages.imported.nix_kronosnet import nix_kronosnet
 from sods_packages.imported.nix_krunner import nix_krunner
@@ -14434,6 +14459,7 @@ from sods_packages.imported.nix_primitive import nix_primitive
 from sods_packages.imported.nix_primitive_addr import nix_primitive_addr
 from sods_packages.imported.nix_priority import nix_priority
 from sods_packages.imported.nix_prisma_7 import nix_prisma_7
+from sods_packages.imported.nix_prison import nix_prison
 from sods_packages.imported.nix_process_cpp import nix_process_cpp
 from sods_packages.imported.nix_process_extras import nix_process_extras
 from sods_packages.imported.nix_process_tests import nix_process_tests
@@ -14807,6 +14833,7 @@ from sods_packages.imported.nix_quirc import nix_quirc
 from sods_packages.imported.nix_quote_quot import nix_quote_quot
 from sods_packages.imported.nix_qwt import nix_qwt
 from sods_packages.imported.nix_qwt_6_3_0 import nix_qwt_6_3_0
+from sods_packages.imported.nix_qxmpp import nix_qxmpp
 from sods_packages.imported.nix_rabbitmq_c import nix_rabbitmq_c
 from sods_packages.imported.nix_radare2 import nix_radare2
 from sods_packages.imported.nix_radcli import nix_radcli
@@ -14953,6 +14980,7 @@ from sods_packages.imported.nix_rubberband import nix_rubberband
 from sods_packages.imported.nix_rubicon_x import nix_rubicon_x
 from sods_packages.imported.nix_ruby import nix_ruby
 from sods_packages.imported.nix_ruff import nix_ruff
+from sods_packages.imported.nix_runc import nix_runc
 from sods_packages.imported.nix_runtime_any_System_Collections import nix_runtime_any_System_Collections
 from sods_packages.imported.nix_runtime_any_System_Diagnostics_Tools import nix_runtime_any_System_Diagnostics_Tools
 from sods_packages.imported.nix_runtime_any_System_Diagnostics_Tracing import nix_runtime_any_System_Diagnostics_Tracing
@@ -28743,8 +28771,32 @@ PACKAGES: Map[str, Package] = Map([
   ('jxrlib', nix_jxrlib),
   ('jxscout', nix_jxscout),
   ('jython', nix_jython),
+  ('k0sctl', nix_k0sctl),
+  ('k2pdfopt', nix_k2pdfopt),
+  ('k2tf', nix_k2tf),
+  ('k3d', nix_k3d),
+  ('k3s', nix_k3s),
+  ('k3s-bin', nix_k3s_bin),
+  ('k3s-cni-plugins', nix_k3s_cni_plugins),
+  ('k3s-containerd', nix_k3s_containerd),
+  ('k3sup', nix_k3sup),
+  ('k40-whisperer', nix_k40_whisperer),
   ('k5test', nix_k5test),
+  ('k6', nix_k6),
+  ('k8s-manifest-sigstore', nix_k8s_manifest_sigstore),
+  ('k8sgpt', nix_k8sgpt),
+  ('k9s', nix_k9s),
+  ('kabeljau', nix_kabeljau),
+  ('kache', nix_kache),
+  ('kacst', nix_kacst),
+  ('kaf', nix_kaf),
+  ('kafka-cmak', nix_kafka_cmak),
+  ('kafka-delta-ingest', nix_kafka_delta_ingest),
+  ('kafkactl', nix_kafkactl),
+  ('kagen', nix_kagen),
+  ('kaggle', nix_kaggle),
   ('kahip', nix_kahip),
+  ('kaidan', nix_kaidan),
   ('kaleido', nix_kaleido),
   ('kan-extensions', nix_kan_extensions),
   ('kanata-config-aekeynox', nix_kanata_config_aekeynox),
@@ -28812,6 +28864,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kparts', nix_kparts),
   ('kpmcore', nix_kpmcore),
   ('kpty', nix_kpty),
+  ('kquickimageeditor', nix_kquickimageeditor),
   ('krb5', nix_krb5),
   ('kronosnet', nix_kronosnet),
   ('krunner', nix_krunner),
@@ -30550,6 +30603,7 @@ PACKAGES: Map[str, Package] = Map([
   ('primitive-addr', nix_primitive_addr),
   ('priority', nix_priority),
   ('prisma_7', nix_prisma_7),
+  ('prison', nix_prison),
   ('process-cpp', nix_process_cpp),
   ('process-extras', nix_process_extras),
   ('process-tests', nix_process_tests),
@@ -30923,6 +30977,7 @@ PACKAGES: Map[str, Package] = Map([
   ('quote-quot', nix_quote_quot),
   ('qwt', nix_qwt),
   ('qwt-6.3.0', nix_qwt_6_3_0),
+  ('qxmpp', nix_qxmpp),
   ('rabbitmq-c', nix_rabbitmq_c),
   ('radare2', nix_radare2),
   ('radcli', nix_radcli),
@@ -31069,6 +31124,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rubicon-x', nix_rubicon_x),
   ('ruby', nix_ruby),
   ('ruff', nix_ruff),
+  ('runc', nix_runc),
   ('runtime.any.System.Collections', nix_runtime_any_System_Collections),
   ('runtime.any.System.Diagnostics.Tools', nix_runtime_any_System_Diagnostics_Tools),
   ('runtime.any.System.Diagnostics.Tracing', nix_runtime_any_System_Diagnostics_Tracing),

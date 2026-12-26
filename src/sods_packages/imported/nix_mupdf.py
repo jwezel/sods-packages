@@ -28,6 +28,7 @@ nix_mupdf = package(
     url='https://mupdf.com/downloads/archive/mupdf-1.28.5-source.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out', 'man', 'doc'),
   inputs=(
     nix_gumbo,

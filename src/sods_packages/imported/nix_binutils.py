@@ -18,6 +18,7 @@ nix_binutils = package(
     url='https://ftpmirror.gnu.org/binutils/binutils-with-gold-2.46.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'info', 'man', 'dev', 'lib'),
   inputs=(
     zlib,

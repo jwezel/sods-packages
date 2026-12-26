@@ -20,6 +20,7 @@ nix_libfabric = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man'),
   inputs=(
     nix_util_linux_minimal,

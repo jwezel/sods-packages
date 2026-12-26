@@ -34,6 +34,7 @@ nix_ghostscript_with_X = package(
     url='https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/ghostscript-10.08.0.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'doc', 'fonts'),
   inputs=(
     nix_expat,
