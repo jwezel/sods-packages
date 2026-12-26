@@ -1,0 +1,51 @@
+{
+  "attr": "hello-unfree",
+  "error": "example-unfree-package: missing source metadata",
+  "metadata": {
+    "attr": "example-unfree-package",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/9ba70rdfh13yyn43wbviw8x6w0pfvinv-example-unfree-package-1.0.drv": {
+        "attr": "example-unfree-package",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Example package with unfree license (for testing)",
+        "doCheck": false,
+        "drvPath": "/nix/store/9ba70rdfh13yyn43wbviw8x6w0pfvinv-example-unfree-package-1.0.drv",
+        "homepage": "",
+        "license": "",
+        "name": "example-unfree-package-1.0",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "example-unfree-package",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "1.0"
+      }
+    },
+    "description": "Example package with unfree license (for testing)",
+    "doCheck": false,
+    "drvPath": "/nix/store/9ba70rdfh13yyn43wbviw8x6w0pfvinv-example-unfree-package-1.0.drv",
+    "homepage": "",
+    "license": "",
+    "name": "example-unfree-package-1.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "example-unfree-package",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "1.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

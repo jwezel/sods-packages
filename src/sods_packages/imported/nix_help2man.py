@@ -4,33 +4,28 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
-from sods_packages.imported.nix_tomli import nix_tomli
-from sods_packages.imported.nix_jinja2 import nix_jinja2
-from sods_packages.imported.nix_shtab import nix_shtab
-from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_gettext_1_07 import nix_gettext_1_07
 
 nix_help2man = package(
   name='help2man',
-  version='0.0.9',
+  version='1.49.3',
   source=origin(
-    name='source',
-    sha256='04jk89ds00g6dvic4w5pwficvi9lyw922vyiab3x01iknkwfg004',
-    url='https://github.com/Freed-Wu/help2man/archive/0.0.9.tar.gz',
-    recursive=True,
-    directory=True,
+    name='help2man-1.49.3.tar.xz',
+    sha256='0kzxla1w0w4z5la255lg9q51wy3qx8f1b0i6gbhaz9pcybg4yzjd',
+    url='https://ftpmirror.gnu.org/help2man/help2man-1.49.3.tar.xz',
+    urls=('https://ftp.nluug.nl/pub/gnu/help2man/help2man-1.49.3.tar.xz', 'https://mirrors.kernel.org/gnu/help2man/help2man-1.49.3.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/help2man/help2man-1.49.3.tar.xz', 'https://mirror.dogado.de/gnu/help2man/help2man-1.49.3.tar.xz', 'https://mirror.tochlab.net/pub/gnu/help2man/help2man-1.49.3.tar.xz', 'https://ftp.gnu.org/pub/gnu/help2man/help2man-1.49.3.tar.xz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/help2man/help2man-1.49.3.tar.xz'),
   ),
   build_system=gnu_build_system,
-  outputs=('out', 'dist'),
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
-    nix_setuptools_scm,
-    nix_tomli,
-    nix_jinja2,
-    nix_shtab,
-    nix_python3,
+    nix_perl,
+    nix_gettext,
+    nix_gettext_1_07,
   ),
   impure_host_toolchain=True,
-  synopsis='Convert --help and --version to man page',
-  home_page='https://github.com/Freed-Wu/help2man',
-  license='GPL-3.0-only',
+  synopsis="Generate man pages from `--help' output",
+  home_page='https://www.gnu.org/software/help2man/',
+  license='GPL-3.0-or-later',
 )

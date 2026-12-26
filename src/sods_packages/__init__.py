@@ -4232,6 +4232,7 @@ from sods_packages.imported.nix_camingo_code import nix_camingo_code
 from sods_packages.imported.nix_camlimages import nix_camlimages
 from sods_packages.imported.nix_camlp_streams import nix_camlp_streams
 from sods_packages.imported.nix_camlp4 import nix_camlp4
+from sods_packages.imported.nix_camlp4_5_3 import nix_camlp4_5_3
 from sods_packages.imported.nix_camomile import nix_camomile
 from sods_packages.imported.nix_camset import nix_camset
 from sods_packages.imported.nix_camunda_modeler import nix_camunda_modeler
@@ -4916,6 +4917,7 @@ from sods_packages.imported.nix_clang import nix_clang
 from sods_packages.imported.nix_clang_21_1_8 import nix_clang_21_1_8
 from sods_packages.imported.nix_clang_analyzer import nix_clang_analyzer
 from sods_packages.imported.nix_clang_manpages import nix_clang_manpages
+from sods_packages.imported.nix_clang_root import nix_clang_root
 from sods_packages.imported.nix_clang_tidy_sarif import nix_clang_tidy_sarif
 from sods_packages.imported.nix_clang_tools import nix_clang_tools
 from sods_packages.imported.nix_clang_uml import nix_clang_uml
@@ -10681,9 +10683,29 @@ from sods_packages.imported.nix_helix_db import nix_helix_db
 from sods_packages.imported.nix_helix_unwrapped import nix_helix_unwrapped
 from sods_packages.imported.nix_helixnotes import nix_helixnotes
 from sods_packages.imported.nix_hellmaker import nix_hellmaker
+from sods_packages.imported.nix_hello_wayland import nix_hello_wayland
+from sods_packages.imported.nix_hellwal import nix_hellwal
+from sods_packages.imported.nix_helm import nix_helm
+from sods_packages.imported.nix_helm_dashboard import nix_helm_dashboard
+from sods_packages.imported.nix_helm_docs import nix_helm_docs
+from sods_packages.imported.nix_helm_ls import nix_helm_ls
+from sods_packages.imported.nix_helmfile import nix_helmfile
+from sods_packages.imported.nix_helmholtz import nix_helmholtz
+from sods_packages.imported.nix_helmify import nix_helmify
+from sods_packages.imported.nix_helmsman import nix_helmsman
 from sods_packages.imported.nix_help2man import nix_help2man
 from sods_packages.imported.nix_help2man_1_49_3 import nix_help2man_1_49_3
 from sods_packages.imported.nix_helpdev import nix_helpdev
+from sods_packages.imported.nix_helvetica_neue_lt_std import nix_helvetica_neue_lt_std
+from sods_packages.imported.nix_helvum import nix_helvum
+from sods_packages.imported.nix_hentai_at_home import nix_hentai_at_home
+from sods_packages.imported.nix_hepmc import nix_hepmc
+from sods_packages.imported.nix_hepmc3 import nix_hepmc3
+from sods_packages.imported.nix_heptagon import nix_heptagon
+from sods_packages.imported.nix_herbe import nix_herbe
+from sods_packages.imported.nix_herbstluftwm import nix_herbstluftwm
+from sods_packages.imported.nix_hercules import nix_hercules
+from sods_packages.imported.nix_herdr import nix_herdr
 from sods_packages.imported.nix_here import nix_here
 from sods_packages.imported.nix_hevm import nix_hevm
 from sods_packages.imported.nix_hex import nix_hex
@@ -11706,6 +11728,7 @@ from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
 from sods_packages.imported.nix_llama_cpp import nix_llama_cpp
 from sods_packages.imported.nix_llhttp import nix_llhttp
 from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_llvm_22_1_8 import nix_llvm_22_1_8
 from sods_packages.imported.nix_llvmlite import nix_llvmlite
 from sods_packages.imported.nix_lm_sensors import nix_lm_sensors
 from sods_packages.imported.nix_lmdb import nix_lmdb
@@ -12190,6 +12213,7 @@ from sods_packages.imported.nix_ocaml4_14_5_uucd import nix_ocaml4_14_5_uucd
 from sods_packages.imported.nix_ocaml4_14_5_zarith import nix_ocaml4_14_5_zarith
 from sods_packages.imported.nix_ocaml5_2_1_findlib import nix_ocaml5_2_1_findlib
 from sods_packages.imported.nix_ocaml5_3_0_findlib import nix_ocaml5_3_0_findlib
+from sods_packages.imported.nix_ocaml5_3_0_lablgtk import nix_ocaml5_3_0_lablgtk
 from sods_packages.imported.nix_ocaml5_3_0_ocamlbuild import nix_ocaml5_3_0_ocamlbuild
 from sods_packages.imported.nix_ocaml5_4_1_findlib import nix_ocaml5_4_1_findlib
 from sods_packages.imported.nix_ocaml5_4_1_mtime import nix_ocaml5_4_1_mtime
@@ -12998,6 +13022,7 @@ from sods_packages.imported.nix_regex_base import nix_regex_base
 from sods_packages.imported.nix_regex_compat import nix_regex_compat
 from sods_packages.imported.nix_regex_posix import nix_regex_posix
 from sods_packages.imported.nix_regex_tdfa import nix_regex_tdfa
+from sods_packages.imported.nix_regina_rexx import nix_regina_rexx
 from sods_packages.imported.nix_relude import nix_relude
 from sods_packages.imported.nix_remarshal import nix_remarshal
 from sods_packages.imported.nix_rename import nix_rename
@@ -13047,6 +13072,7 @@ from sods_packages.imported.nix_rocksdb_9_10_0 import nix_rocksdb_9_10_0
 from sods_packages.imported.nix_rocq import nix_rocq
 from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
 from sods_packages.imported.nix_romkatv_libgit2 import nix_romkatv_libgit2
+from sods_packages.imported.nix_root import nix_root
 from sods_packages.imported.nix_rosezipper import nix_rosezipper
 from sods_packages.imported.nix_row_types import nix_row_types
 from sods_packages.imported.nix_rpcsvc_proto import nix_rpcsvc_proto
@@ -13981,6 +14007,7 @@ from sods_packages.imported.nix_xdg_basedir import nix_xdg_basedir
 from sods_packages.imported.nix_xdg_desktop_portal import nix_xdg_desktop_portal
 from sods_packages.imported.nix_xdg_utils import nix_xdg_utils
 from sods_packages.imported.nix_xdg_utils_cxx import nix_xdg_utils_cxx
+from sods_packages.imported.nix_xdotool import nix_xdotool
 from sods_packages.imported.nix_xdpyinfo import nix_xdpyinfo
 from sods_packages.imported.nix_xen import nix_xen
 from sods_packages.imported.nix_xerces_c import nix_xerces_c
@@ -14023,6 +14050,7 @@ from sods_packages.imported.nix_xrdb import nix_xrdb
 from sods_packages.imported.nix_xrootd import nix_xrootd
 from sods_packages.imported.nix_xsel import nix_xsel
 from sods_packages.imported.nix_xset import nix_xset
+from sods_packages.imported.nix_xsetroot import nix_xsetroot
 from sods_packages.imported.nix_xsettingsd import nix_xsettingsd
 from sods_packages.imported.nix_xsimd import nix_xsimd
 from sods_packages.imported.nix_xss_sanitize import nix_xss_sanitize
@@ -18374,6 +18402,7 @@ PACKAGES: Map[str, Package] = Map([
   ('camlimages', nix_camlimages),
   ('camlp-streams', nix_camlp_streams),
   ('camlp4', nix_camlp4),
+  ('camlp4-5.3', nix_camlp4_5_3),
   ('camomile', nix_camomile),
   ('camset', nix_camset),
   ('camunda-modeler', nix_camunda_modeler),
@@ -19058,6 +19087,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clang-21.1.8', nix_clang_21_1_8),
   ('clang-analyzer', nix_clang_analyzer),
   ('clang-manpages', nix_clang_manpages),
+  ('clang-root', nix_clang_root),
   ('clang-tidy-sarif', nix_clang_tidy_sarif),
   ('clang-tools', nix_clang_tools),
   ('clang-uml', nix_clang_uml),
@@ -24823,9 +24853,29 @@ PACKAGES: Map[str, Package] = Map([
   ('helix-unwrapped', nix_helix_unwrapped),
   ('helixnotes', nix_helixnotes),
   ('hellmaker', nix_hellmaker),
+  ('hello-wayland', nix_hello_wayland),
+  ('hellwal', nix_hellwal),
+  ('helm', nix_helm),
+  ('helm-dashboard', nix_helm_dashboard),
+  ('helm-docs', nix_helm_docs),
+  ('helm-ls', nix_helm_ls),
+  ('helmfile', nix_helmfile),
+  ('helmholtz', nix_helmholtz),
+  ('helmify', nix_helmify),
+  ('helmsman', nix_helmsman),
   ('help2man', nix_help2man),
   ('help2man-1.49.3', nix_help2man_1_49_3),
   ('helpdev', nix_helpdev),
+  ('helvetica-neue-lt-std', nix_helvetica_neue_lt_std),
+  ('helvum', nix_helvum),
+  ('hentai-at-home', nix_hentai_at_home),
+  ('hepmc', nix_hepmc),
+  ('hepmc3', nix_hepmc3),
+  ('heptagon', nix_heptagon),
+  ('herbe', nix_herbe),
+  ('herbstluftwm', nix_herbstluftwm),
+  ('hercules', nix_hercules),
+  ('herdr', nix_herdr),
   ('here', nix_here),
   ('hevm', nix_hevm),
   ('hex', nix_hex),
@@ -25848,6 +25898,7 @@ PACKAGES: Map[str, Package] = Map([
   ('llama-cpp', nix_llama_cpp),
   ('llhttp', nix_llhttp),
   ('llvm', nix_llvm),
+  ('llvm-22.1.8', nix_llvm_22_1_8),
   ('llvmlite', nix_llvmlite),
   ('lm-sensors', nix_lm_sensors),
   ('lmdb', nix_lmdb),
@@ -26332,6 +26383,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml4.14.5-zarith', nix_ocaml4_14_5_zarith),
   ('ocaml5.2.1-findlib', nix_ocaml5_2_1_findlib),
   ('ocaml5.3.0-findlib', nix_ocaml5_3_0_findlib),
+  ('ocaml5.3.0-lablgtk', nix_ocaml5_3_0_lablgtk),
   ('ocaml5.3.0-ocamlbuild', nix_ocaml5_3_0_ocamlbuild),
   ('ocaml5.4.1-findlib', nix_ocaml5_4_1_findlib),
   ('ocaml5.4.1-mtime', nix_ocaml5_4_1_mtime),
@@ -27140,6 +27192,7 @@ PACKAGES: Map[str, Package] = Map([
   ('regex-compat', nix_regex_compat),
   ('regex-posix', nix_regex_posix),
   ('regex-tdfa', nix_regex_tdfa),
+  ('regina-rexx', nix_regina_rexx),
   ('relude', nix_relude),
   ('remarshal', nix_remarshal),
   ('rename', nix_rename),
@@ -27189,6 +27242,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rocq', nix_rocq),
   ('roman-numerals', nix_roman_numerals),
   ('romkatv_libgit2', nix_romkatv_libgit2),
+  ('root', nix_root),
   ('rosezipper', nix_rosezipper),
   ('row-types', nix_row_types),
   ('rpcsvc-proto', nix_rpcsvc_proto),
@@ -28123,6 +28177,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xdg-desktop-portal', nix_xdg_desktop_portal),
   ('xdg-utils', nix_xdg_utils),
   ('xdg-utils-cxx', nix_xdg_utils_cxx),
+  ('xdotool', nix_xdotool),
   ('xdpyinfo', nix_xdpyinfo),
   ('xen', nix_xen),
   ('xerces-c', nix_xerces_c),
@@ -28165,6 +28220,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xrootd', nix_xrootd),
   ('xsel', nix_xsel),
   ('xset', nix_xset),
+  ('xsetroot', nix_xsetroot),
   ('xsettingsd', nix_xsettingsd),
   ('xsimd', nix_xsimd),
   ('xss-sanitize', nix_xss_sanitize),
