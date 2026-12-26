@@ -5038,6 +5038,7 @@ from sods_packages.imported.nix_clamav import nix_clamav
 from sods_packages.imported.nix_clamtk import nix_clamtk
 from sods_packages.imported.nix_clang import nix_clang
 from sods_packages.imported.nix_clang_21_1_8 import nix_clang_21_1_8
+from sods_packages.imported.nix_clang_23_1_6 import nix_clang_23_1_6
 from sods_packages.imported.nix_clang_analyzer import nix_clang_analyzer
 from sods_packages.imported.nix_clang_manpages import nix_clang_manpages
 from sods_packages.imported.nix_clang_root import nix_clang_root
@@ -11604,10 +11605,35 @@ from sods_packages.imported.nix_imposm import nix_imposm
 from sods_packages.imported.nix_impression import nix_impression
 from sods_packages.imported.nix_improv_setup import nix_improv_setup
 from sods_packages.imported.nix_impy import nix_impy
+from sods_packages.imported.nix_imsprog import nix_imsprog
+from sods_packages.imported.nix_imtui import nix_imtui
+from sods_packages.imported.nix_imv import nix_imv
+from sods_packages.imported.nix_imwheel import nix_imwheel
+from sods_packages.imported.nix_in_formant import nix_in_formant
+from sods_packages.imported.nix_inadyn import nix_inadyn
+from sods_packages.imported.nix_inav_blackbox_tools import nix_inav_blackbox_tools
+from sods_packages.imported.nix_inav_configurator import nix_inav_configurator
+from sods_packages.imported.nix_inchi import nix_inchi
+from sods_packages.imported.nix_include_what_you_use import nix_include_what_you_use
+from sods_packages.imported.nix_inconsolata import nix_inconsolata
+from sods_packages.imported.nix_inconsolata_lgc import nix_inconsolata_lgc
 from sods_packages.imported.nix_incremental import nix_incremental
+from sods_packages.imported.nix_incron import nix_incron
+from sods_packages.imported.nix_incus import nix_incus
+from sods_packages.imported.nix_incus_compose import nix_incus_compose
+from sods_packages.imported.nix_incus_lts import nix_incus_lts
+from sods_packages.imported.nix_incus_spawn import nix_incus_spawn
+from sods_packages.imported.nix_incus_ui_canonical import nix_incus_ui_canonical
+from sods_packages.imported.nix_indent import nix_indent
 from sods_packages.imported.nix_indexed_profunctors import nix_indexed_profunctors
 from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
 from sods_packages.imported.nix_indexed_traversable_instances import nix_indexed_traversable_instances
+from sods_packages.imported.nix_indexed_bzip2 import nix_indexed_bzip2
+from sods_packages.imported.nix_indi_full_2_2_5 import nix_indi_full_2_2_5
+from sods_packages.imported.nix_indi_full_nonfree_2_2_5 import nix_indi_full_nonfree_2_2_5
+from sods_packages.imported.nix_indi_with_drivers_2_2_5 import nix_indi_with_drivers_2_2_5
+from sods_packages.imported.nix_indicator_application import nix_indicator_application
+from sods_packages.imported.nix_indicator_sound_switcher import nix_indicator_sound_switcher
 from sods_packages.imported.nix_inetutils import nix_inetutils
 from sods_packages.imported.nix_infer_license import nix_infer_license
 from sods_packages.imported.nix_inflect import nix_inflect
@@ -12218,6 +12244,7 @@ from sods_packages.imported.nix_libnl import nix_libnl
 from sods_packages.imported.nix_libnma import nix_libnma
 from sods_packages.imported.nix_libnoise import nix_libnoise
 from sods_packages.imported.nix_libnotify import nix_libnotify
+from sods_packages.imported.nix_libnsbmp import nix_libnsbmp
 from sods_packages.imported.nix_libnsgif import nix_libnsgif
 from sods_packages.imported.nix_libnsl import nix_libnsl
 from sods_packages.imported.nix_libnvme import nix_libnvme
@@ -12367,6 +12394,7 @@ from sods_packages.imported.nix_libtirpc import nix_libtirpc
 from sods_packages.imported.nix_libtomcrypt import nix_libtomcrypt
 from sods_packages.imported.nix_libtommath import nix_libtommath
 from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_libtorch import nix_libtorch
 from sods_packages.imported.nix_libtorrent_rasterbar import nix_libtorrent_rasterbar
 from sods_packages.imported.nix_libtpms import nix_libtpms
 from sods_packages.imported.nix_libtraceevent import nix_libtraceevent
@@ -12519,6 +12547,7 @@ from sods_packages.imported.nix_llhttp import nix_llhttp
 from sods_packages.imported.nix_llvm import nix_llvm
 from sods_packages.imported.nix_llvm_19_1_7 import nix_llvm_19_1_7
 from sods_packages.imported.nix_llvm_22_1_8 import nix_llvm_22_1_8
+from sods_packages.imported.nix_llvm_23_1_6 import nix_llvm_23_1_6
 from sods_packages.imported.nix_llvmlite import nix_llvmlite
 from sods_packages.imported.nix_lm_sensors import nix_lm_sensors
 from sods_packages.imported.nix_lmdb import nix_lmdb
@@ -12582,6 +12611,7 @@ from sods_packages.imported.nix_lwt_ppx import nix_lwt_ppx
 from sods_packages.imported.nix_lwt_ppx_6_1_2 import nix_lwt_ppx_6_1_2
 from sods_packages.imported.nix_lwt_react import nix_lwt_react
 from sods_packages.imported.nix_lwt_ssl import nix_lwt_ssl
+from sods_packages.imported.nix_lxc import nix_lxc
 from sods_packages.imported.nix_lxml import nix_lxml
 from sods_packages.imported.nix_lxml_html_clean import nix_lxml_html_clean
 from sods_packages.imported.nix_lycheeslicer import nix_lycheeslicer
@@ -20136,6 +20166,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clamtk', nix_clamtk),
   ('clang', nix_clang),
   ('clang-21.1.8', nix_clang_21_1_8),
+  ('clang-23.1.6', nix_clang_23_1_6),
   ('clang-analyzer', nix_clang_analyzer),
   ('clang-manpages', nix_clang_manpages),
   ('clang-root', nix_clang_root),
@@ -26702,10 +26733,35 @@ PACKAGES: Map[str, Package] = Map([
   ('impression', nix_impression),
   ('improv-setup', nix_improv_setup),
   ('impy', nix_impy),
+  ('imsprog', nix_imsprog),
+  ('imtui', nix_imtui),
+  ('imv', nix_imv),
+  ('imwheel', nix_imwheel),
+  ('in-formant', nix_in_formant),
+  ('inadyn', nix_inadyn),
+  ('inav-blackbox-tools', nix_inav_blackbox_tools),
+  ('inav-configurator', nix_inav_configurator),
+  ('inchi', nix_inchi),
+  ('include-what-you-use', nix_include_what_you_use),
+  ('inconsolata', nix_inconsolata),
+  ('inconsolata-lgc', nix_inconsolata_lgc),
   ('incremental', nix_incremental),
+  ('incron', nix_incron),
+  ('incus', nix_incus),
+  ('incus-compose', nix_incus_compose),
+  ('incus-lts', nix_incus_lts),
+  ('incus-spawn', nix_incus_spawn),
+  ('incus-ui-canonical', nix_incus_ui_canonical),
+  ('indent', nix_indent),
   ('indexed-profunctors', nix_indexed_profunctors),
   ('indexed-traversable', nix_indexed_traversable),
   ('indexed-traversable-instances', nix_indexed_traversable_instances),
+  ('indexed_bzip2', nix_indexed_bzip2),
+  ('indi-full-2.2.5', nix_indi_full_2_2_5),
+  ('indi-full-nonfree-2.2.5', nix_indi_full_nonfree_2_2_5),
+  ('indi-with-drivers-2.2.5', nix_indi_with_drivers_2_2_5),
+  ('indicator-application', nix_indicator_application),
+  ('indicator-sound-switcher', nix_indicator_sound_switcher),
   ('inetutils', nix_inetutils),
   ('infer-license', nix_infer_license),
   ('inflect', nix_inflect),
@@ -27316,6 +27372,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libnma', nix_libnma),
   ('libnoise', nix_libnoise),
   ('libnotify', nix_libnotify),
+  ('libnsbmp', nix_libnsbmp),
   ('libnsgif', nix_libnsgif),
   ('libnsl', nix_libnsl),
   ('libnvme', nix_libnvme),
@@ -27465,6 +27522,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libtomcrypt', nix_libtomcrypt),
   ('libtommath', nix_libtommath),
   ('libtool', nix_libtool),
+  ('libtorch', nix_libtorch),
   ('libtorrent-rasterbar', nix_libtorrent_rasterbar),
   ('libtpms', nix_libtpms),
   ('libtraceevent', nix_libtraceevent),
@@ -27617,6 +27675,7 @@ PACKAGES: Map[str, Package] = Map([
   ('llvm', nix_llvm),
   ('llvm-19.1.7', nix_llvm_19_1_7),
   ('llvm-22.1.8', nix_llvm_22_1_8),
+  ('llvm-23.1.6', nix_llvm_23_1_6),
   ('llvmlite', nix_llvmlite),
   ('lm-sensors', nix_lm_sensors),
   ('lmdb', nix_lmdb),
@@ -27680,6 +27739,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lwt_ppx-6.1.2', nix_lwt_ppx_6_1_2),
   ('lwt_react', nix_lwt_react),
   ('lwt_ssl', nix_lwt_ssl),
+  ('lxc', nix_lxc),
   ('lxml', nix_lxml),
   ('lxml-html-clean', nix_lxml_html_clean),
   ('lycheeslicer', nix_lycheeslicer),
