@@ -13179,6 +13179,7 @@ from sods_packages.imported.nix_kpcli import nix_kpcli
 from sods_packages.imported.nix_kphotoalbum import nix_kphotoalbum
 from sods_packages.imported.nix_kpipewire import nix_kpipewire
 from sods_packages.imported.nix_kplex import nix_kplex
+from sods_packages.imported.nix_kplotting import nix_kplotting
 from sods_packages.imported.nix_kpmcore import nix_kpmcore
 from sods_packages.imported.nix_kpt import nix_kpt
 from sods_packages.imported.nix_kpty import nix_kpty
@@ -13228,12 +13229,36 @@ from sods_packages.imported.nix_kshutdown import nix_kshutdown
 from sods_packages.imported.nix_ksmbd_tools import nix_ksmbd_tools
 from sods_packages.imported.nix_ksnip import nix_ksnip
 from sods_packages.imported.nix_kssd import nix_kssd
+from sods_packages.imported.nix_kstars import nix_kstars
+from sods_packages.imported.nix_kstart import nix_kstart
 from sods_packages.imported.nix_kstatusnotifieritem import nix_kstatusnotifieritem
+from sods_packages.imported.nix_ksuperkey import nix_ksuperkey
 from sods_packages.imported.nix_ksvg import nix_ksvg
+from sods_packages.imported.nix_kt import nix_kt
+from sods_packages.imported.nix_ktailctl import nix_ktailctl
 from sods_packages.imported.nix_ktexteditor import nix_ktexteditor
 from sods_packages.imported.nix_ktextwidgets import nix_ktextwidgets
+from sods_packages.imported.nix_ktfmt import nix_ktfmt
+from sods_packages.imported.nix_kthxbye import nix_kthxbye
+from sods_packages.imported.nix_ktimetracker import nix_ktimetracker
+from sods_packages.imported.nix_ktlint import nix_ktlint
+from sods_packages.imported.nix_ktls_utils import nix_ktls_utils
+from sods_packages.imported.nix_ktor_cli import nix_ktor_cli
+from sods_packages.imported.nix_ktunnel import nix_ktunnel
 from sods_packages.imported.nix_ktx_tools import nix_ktx_tools
+from sods_packages.imported.nix_kty import nix_kty
+from sods_packages.imported.nix_ku import nix_ku
+from sods_packages.imported.nix_kubazip import nix_kubazip
+from sods_packages.imported.nix_kube_bench import nix_kube_bench
+from sods_packages.imported.nix_kube_capacity import nix_kube_capacity
+from sods_packages.imported.nix_kube_diagrams import nix_kube_diagrams
+from sods_packages.imported.nix_kube_hunter import nix_kube_hunter
+from sods_packages.imported.nix_kube_linter import nix_kube_linter
+from sods_packages.imported.nix_kube_prompt import nix_kube_prompt
+from sods_packages.imported.nix_kube_review import nix_kube_review
+from sods_packages.imported.nix_kube_router import nix_kube_router
 from sods_packages.imported.nix_kubectl import nix_kubectl
+from sods_packages.imported.nix_kubectl_ktop import nix_kubectl_ktop
 from sods_packages.imported.nix_kubernetes_helm import nix_kubernetes_helm
 from sods_packages.imported.nix_kunitconversion import nix_kunitconversion
 from sods_packages.imported.nix_kuserfeedback import nix_kuserfeedback
@@ -15931,6 +15956,7 @@ from sods_packages.imported.nix_stdio import nix_stdio
 from sods_packages.imported.nix_stdlib import nix_stdlib
 from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
 from sods_packages.imported.nix_stdune import nix_stdune
+from sods_packages.imported.nix_stellarsolver import nix_stellarsolver
 from sods_packages.imported.nix_stem import nix_stem
 from sods_packages.imported.nix_stepcode import nix_stepcode
 from sods_packages.imported.nix_stevedore import nix_stevedore
@@ -16599,6 +16625,7 @@ from sods_packages.imported.nix_xmlto import nix_xmlto
 from sods_packages.imported.nix_xmltodict import nix_xmltodict
 from sods_packages.imported.nix_xorg_server import nix_xorg_server
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_xplanet import nix_xplanet
 from sods_packages.imported.nix_xpm_pixbuf import nix_xpm_pixbuf
 from sods_packages.imported.nix_xprop import nix_xprop
 from sods_packages.imported.nix_xqilla import nix_xqilla
@@ -29918,6 +29945,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kphotoalbum', nix_kphotoalbum),
   ('kpipewire', nix_kpipewire),
   ('kplex', nix_kplex),
+  ('kplotting', nix_kplotting),
   ('kpmcore', nix_kpmcore),
   ('kpt', nix_kpt),
   ('kpty', nix_kpty),
@@ -29967,12 +29995,36 @@ PACKAGES: Map[str, Package] = Map([
   ('ksmbd-tools', nix_ksmbd_tools),
   ('ksnip', nix_ksnip),
   ('kssd', nix_kssd),
+  ('kstars', nix_kstars),
+  ('kstart', nix_kstart),
   ('kstatusnotifieritem', nix_kstatusnotifieritem),
+  ('ksuperkey', nix_ksuperkey),
   ('ksvg', nix_ksvg),
+  ('kt', nix_kt),
+  ('ktailctl', nix_ktailctl),
   ('ktexteditor', nix_ktexteditor),
   ('ktextwidgets', nix_ktextwidgets),
+  ('ktfmt', nix_ktfmt),
+  ('kthxbye', nix_kthxbye),
+  ('ktimetracker', nix_ktimetracker),
+  ('ktlint', nix_ktlint),
+  ('ktls-utils', nix_ktls_utils),
+  ('ktor-cli', nix_ktor_cli),
+  ('ktunnel', nix_ktunnel),
   ('ktx-tools', nix_ktx_tools),
+  ('kty', nix_kty),
+  ('ku', nix_ku),
+  ('kubazip', nix_kubazip),
+  ('kube-bench', nix_kube_bench),
+  ('kube-capacity', nix_kube_capacity),
+  ('kube-diagrams', nix_kube_diagrams),
+  ('kube-hunter', nix_kube_hunter),
+  ('kube-linter', nix_kube_linter),
+  ('kube-prompt', nix_kube_prompt),
+  ('kube-review', nix_kube_review),
+  ('kube-router', nix_kube_router),
   ('kubectl', nix_kubectl),
+  ('kubectl-ktop', nix_kubectl_ktop),
   ('kubernetes-helm', nix_kubernetes_helm),
   ('kunitconversion', nix_kunitconversion),
   ('kuserfeedback', nix_kuserfeedback),
@@ -32670,6 +32722,7 @@ PACKAGES: Map[str, Package] = Map([
   ('stdlib', nix_stdlib),
   ('stdlib-shims', nix_stdlib_shims),
   ('stdune', nix_stdune),
+  ('stellarsolver', nix_stellarsolver),
   ('stem', nix_stem),
   ('stepcode', nix_stepcode),
   ('stevedore', nix_stevedore),
@@ -33338,6 +33391,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xmltodict', nix_xmltodict),
   ('xorg-server', nix_xorg_server),
   ('xorgproto', nix_xorgproto),
+  ('xplanet', nix_xplanet),
   ('xpm-pixbuf', nix_xpm_pixbuf),
   ('xprop', nix_xprop),
   ('xqilla', nix_xqilla),
