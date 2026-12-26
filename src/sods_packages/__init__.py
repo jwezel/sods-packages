@@ -11373,9 +11373,17 @@ from sods_packages.imported.nix_icu4c_63_1 import nix_icu4c_63_1
 from sods_packages.imported.nix_icu4c_73_2 import nix_icu4c_73_2
 from sods_packages.imported.nix_icu4c_77_1 import nix_icu4c_77_1
 from sods_packages.imported.nix_id import nix_id
+from sods_packages.imported.nix_id3 import nix_id3
 from sods_packages.imported.nix_id3lib import nix_id3lib
 from sods_packages.imported.nix_id3v2 import nix_id3v2
 from sods_packages.imported.nix_ida_hcli import nix_ida_hcli
+from sods_packages.imported.nix_idasen import nix_idasen
+from sods_packages.imported.nix_ideamaker import nix_ideamaker
+from sods_packages.imported.nix_identity import nix_identity
+from sods_packages.imported.nix_ideogram import nix_ideogram
+from sods_packages.imported.nix_idescriptor import nix_idescriptor
+from sods_packages.imported.nix_ideviceinstaller import nix_ideviceinstaller
+from sods_packages.imported.nix_idevicerestore import nix_idevicerestore
 from sods_packages.imported.nix_idna import nix_idna
 from sods_packages.imported.nix_ieee754 import nix_ieee754
 from sods_packages.imported.nix_ifaddr import nix_ifaddr
@@ -11919,6 +11927,7 @@ from sods_packages.imported.nix_libipt import nix_libipt
 from sods_packages.imported.nix_libiptcdata import nix_libiptcdata
 from sods_packages.imported.nix_libipuz import nix_libipuz
 from sods_packages.imported.nix_libirc import nix_libirc
+from sods_packages.imported.nix_libirecovery import nix_libirecovery
 from sods_packages.imported.nix_libiscsi import nix_libiscsi
 from sods_packages.imported.nix_libisofs import nix_libisofs
 from sods_packages.imported.nix_libite import nix_libite
@@ -14498,6 +14507,7 @@ from sods_packages.imported.nix_url import nix_url
 from sods_packages.imported.nix_urllib3 import nix_urllib3
 from sods_packages.imported.nix_urllib3_future import nix_urllib3_future
 from sods_packages.imported.nix_urwid import nix_urwid
+from sods_packages.imported.nix_usbmuxd import nix_usbmuxd
 from sods_packages.imported.nix_usbredir import nix_usbredir
 from sods_packages.imported.nix_usbutils import nix_usbutils
 from sods_packages.imported.nix_usrsctp import nix_usrsctp
@@ -26250,9 +26260,17 @@ PACKAGES: Map[str, Package] = Map([
   ('icu4c-73.2', nix_icu4c_73_2),
   ('icu4c-77.1', nix_icu4c_77_1),
   ('id', nix_id),
+  ('id3', nix_id3),
   ('id3lib', nix_id3lib),
   ('id3v2', nix_id3v2),
   ('ida-hcli', nix_ida_hcli),
+  ('idasen', nix_idasen),
+  ('ideamaker', nix_ideamaker),
+  ('identity', nix_identity),
+  ('ideogram', nix_ideogram),
+  ('idescriptor', nix_idescriptor),
+  ('ideviceinstaller', nix_ideviceinstaller),
+  ('idevicerestore', nix_idevicerestore),
   ('idna', nix_idna),
   ('ieee754', nix_ieee754),
   ('ifaddr', nix_ifaddr),
@@ -26796,6 +26814,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libiptcdata', nix_libiptcdata),
   ('libipuz', nix_libipuz),
   ('libirc', nix_libirc),
+  ('libirecovery', nix_libirecovery),
   ('libiscsi', nix_libiscsi),
   ('libisofs', nix_libisofs),
   ('libite', nix_libite),
@@ -29375,6 +29394,7 @@ PACKAGES: Map[str, Package] = Map([
   ('urllib3', nix_urllib3),
   ('urllib3-future', nix_urllib3_future),
   ('urwid', nix_urwid),
+  ('usbmuxd', nix_usbmuxd),
   ('usbredir', nix_usbredir),
   ('usbutils', nix_usbutils),
   ('usrsctp', nix_usrsctp),
