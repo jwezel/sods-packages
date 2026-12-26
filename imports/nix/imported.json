@@ -79275,13 +79275,16 @@
     "variable": "nix_jumpy"
   },
   "junction": {
-    "aliases": [
-      "junction-font"
-    ],
     "attr": "junction",
     "module": "nix_junction",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_junction"
+  },
+  "junction-font": {
+    "attr": "junction-font",
+    "module": "nix_junction_font",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_junction_font"
   },
   "junest": {
     "attr": "junest",
@@ -84721,6 +84724,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_league_mono"
   },
+  "league-of-moveable-type": {
+    "attr": "league-of-moveable-type",
+    "module": "nix_league_of_moveable_type",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_league_of_moveable_type"
+  },
   "league-script-number-one": {
     "attr": "league-script-number-one",
     "module": "nix_league_script_number_one",
@@ -89686,6 +89695,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_limesuite"
   },
+  "linden-hill": {
+    "attr": "linden-hill",
+    "module": "nix_linden_hill",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linden_hill"
+  },
   "linenoise": {
     "attr": "dependency:/nix/store/inbjnmwbqlh50i5sliipmr6ykrn4h4dv-ocaml5.5.2-linenoise-1.5.1.drv",
     "module": "nix_linenoise",
@@ -94390,6 +94405,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_oras"
   },
+  "orbitron": {
+    "attr": "orbitron",
+    "module": "nix_orbitron",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_orbitron"
+  },
   "orc": {
     "attr": "dependency:/nix/store/cdap7k5hk67mdjx70y9l18ikrfxi41hb-orc-0.4.44.drv",
     "module": "nix_orc",
@@ -94455,6 +94476,12 @@
     "module": "nix_ostree",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ostree"
+  },
+  "ostrich-sans": {
+    "attr": "ostrich-sans",
+    "module": "nix_ostrich_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ostrich_sans"
   },
   "otf2": {
     "attr": "dependency:/nix/store/7wq6y44gk8iq0dksazr4p2rr9zrznqxh-otf2-3.2.drv",
@@ -96507,6 +96534,12 @@
     "module": "nix_process_tests",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_process_tests"
+  },
+  "prociono": {
+    "attr": "prociono",
+    "module": "nix_prociono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prociono"
   },
   "procps": {
     "attr": "dependency:/nix/store/1fd1fjql0jmgx5z5hcblvix5xwyhvsdz-procps-4.0.7.drv",
@@ -98877,6 +98910,12 @@
     "module": "nix_ragel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ragel"
+  },
+  "raleway": {
+    "attr": "raleway",
+    "module": "nix_raleway",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raleway"
   },
   "ram": {
     "attr": "dependency:/nix/store/9hpnazy7y57lkkgd9ic5cas2c3zrxb4b-ram-0.22.1.drv",
@@ -101359,6 +101398,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sniffio"
   },
+  "sniglet": {
+    "attr": "sniglet",
+    "module": "nix_sniglet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sniglet"
+  },
   "snowballstemmer": {
     "attr": "dependency:/nix/store/577qs1hfmwrafr1fw40ri63vvz2lm9lb-python3.14-snowballstemmer-3.1.1.drv",
     "module": "nix_snowballstemmer",
@@ -101490,6 +101535,12 @@
     "module": "nix_sortedcontainers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sortedcontainers"
+  },
+  "sorts-mill-goudy": {
+    "attr": "sorts-mill-goudy",
+    "module": "nix_sorts_mill_goudy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sorts_mill_goudy"
   },
   "sound-theme-freedesktop": {
     "attr": "dependency:/nix/store/y02yfjk8w92bck5727h8h1yprmq8miqk-sound-theme-freedesktop-0.8.drv",
@@ -103266,6 +103317,12 @@
     "module": "nix_the_foundation",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_the_foundation"
+  },
+  "the-neue-black": {
+    "attr": "the-neue-black",
+    "module": "nix_the_neue_black",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_the_neue_black"
   },
   "thepeg": {
     "attr": "dependency:/nix/store/5ppx2mmaak9ac64ynmj4zzhhj345ix3v-thepeg-2.3.0.drv",

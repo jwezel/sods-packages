@@ -12931,6 +12931,7 @@ from sods_packages.imported.nix_jumpnbump import nix_jumpnbump
 from sods_packages.imported.nix_jumppad import nix_jumppad
 from sods_packages.imported.nix_jumpy import nix_jumpy
 from sods_packages.imported.nix_junction import nix_junction
+from sods_packages.imported.nix_junction_font import nix_junction_font
 from sods_packages.imported.nix_junest import nix_junest
 from sods_packages.imported.nix_junicode import nix_junicode
 from sods_packages.imported.nix_juniper import nix_juniper
@@ -13817,6 +13818,7 @@ from sods_packages.imported.nix_leaf_markdown_viewer import nix_leaf_markdown_vi
 from sods_packages.imported.nix_leafnode import nix_leafnode
 from sods_packages.imported.nix_league_gothic import nix_league_gothic
 from sods_packages.imported.nix_league_mono import nix_league_mono
+from sods_packages.imported.nix_league_of_moveable_type import nix_league_of_moveable_type
 from sods_packages.imported.nix_league_script_number_one import nix_league_script_number_one
 from sods_packages.imported.nix_league_spartan import nix_league_spartan
 from sods_packages.imported.nix_lean_lsp_mcp import nix_lean_lsp_mcp
@@ -14623,6 +14625,7 @@ from sods_packages.imported.nix_lillydap import nix_lillydap
 from sods_packages.imported.nix_lilv import nix_lilv
 from sods_packages.imported.nix_lilypond import nix_lilypond
 from sods_packages.imported.nix_limesuite import nix_limesuite
+from sods_packages.imported.nix_linden_hill import nix_linden_hill
 from sods_packages.imported.nix_linenoise import nix_linenoise
 from sods_packages.imported.nix_lingua import nix_lingua
 from sods_packages.imported.nix_linkify_it_py import nix_linkify_it_py
@@ -15400,6 +15403,7 @@ from sods_packages.imported.nix_optparse_simple import nix_optparse_simple
 from sods_packages.imported.nix_opusfile import nix_opusfile
 from sods_packages.imported.nix_oqo0_SwaggerThemes import nix_oqo0_SwaggerThemes
 from sods_packages.imported.nix_oras import nix_oras
+from sods_packages.imported.nix_orbitron import nix_orbitron
 from sods_packages.imported.nix_orc import nix_orc
 from sods_packages.imported.nix_ordered_containers import nix_ordered_containers
 from sods_packages.imported.nix_ordered_set import nix_ordered_set
@@ -15411,6 +15415,7 @@ from sods_packages.imported.nix_osi import nix_osi
 from sods_packages.imported.nix_osm_gps_map import nix_osm_gps_map
 from sods_packages.imported.nix_osqp import nix_osqp
 from sods_packages.imported.nix_ostree import nix_ostree
+from sods_packages.imported.nix_ostrich_sans import nix_ostrich_sans
 from sods_packages.imported.nix_otf2 import nix_otf2
 from sods_packages.imported.nix_otf2bdf import nix_otf2bdf
 from sods_packages.imported.nix_otoml import nix_otoml
@@ -15753,6 +15758,7 @@ from sods_packages.imported.nix_prison import nix_prison
 from sods_packages.imported.nix_process_cpp import nix_process_cpp
 from sods_packages.imported.nix_process_extras import nix_process_extras
 from sods_packages.imported.nix_process_tests import nix_process_tests
+from sods_packages.imported.nix_prociono import nix_prociono
 from sods_packages.imported.nix_procps import nix_procps
 from sods_packages.imported.nix_profunctors import nix_profunctors
 from sods_packages.imported.nix_progress import nix_progress
@@ -16147,6 +16153,7 @@ from sods_packages.imported.nix_radicale import nix_radicale
 from sods_packages.imported.nix_radish_bdd import nix_radish_bdd
 from sods_packages.imported.nix_raft_cowsql import nix_raft_cowsql
 from sods_packages.imported.nix_ragel import nix_ragel
+from sods_packages.imported.nix_raleway import nix_raleway
 from sods_packages.imported.nix_ram import nix_ram
 from sods_packages.imported.nix_random import nix_random
 from sods_packages.imported.nix_random_bytestring import nix_random_bytestring
@@ -16560,6 +16567,7 @@ from sods_packages.imported.nix_snapper import nix_snapper
 from sods_packages.imported.nix_snappy import nix_snappy
 from sods_packages.imported.nix_sndio import nix_sndio
 from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_sniglet import nix_sniglet
 from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
 from sods_packages.imported.nix_snowflake import nix_snowflake
 from sods_packages.imported.nix_soapysdr import nix_soapysdr
@@ -16582,6 +16590,7 @@ from sods_packages.imported.nix_soqt import nix_soqt
 from sods_packages.imported.nix_sord import nix_sord
 from sods_packages.imported.nix_sorted_list import nix_sorted_list
 from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_sorts_mill_goudy import nix_sorts_mill_goudy
 from sods_packages.imported.nix_sound_theme_freedesktop import nix_sound_theme_freedesktop
 from sods_packages.imported.nix_sounddevice import nix_sounddevice
 from sods_packages.imported.nix_soundfile import nix_soundfile
@@ -16877,6 +16886,7 @@ from sods_packages.imported.nix_th_lift_instances import nix_th_lift_instances
 from sods_packages.imported.nix_th_orphans import nix_th_orphans
 from sods_packages.imported.nix_th_reify_many import nix_th_reify_many
 from sods_packages.imported.nix_the_foundation import nix_the_foundation
+from sods_packages.imported.nix_the_neue_black import nix_the_neue_black
 from sods_packages.imported.nix_thepeg import nix_thepeg
 from sods_packages.imported.nix_these import nix_these
 from sods_packages.imported.nix_thread_table import nix_thread_table
@@ -30447,6 +30457,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jumppad', nix_jumppad),
   ('jumpy', nix_jumpy),
   ('junction', nix_junction),
+  ('junction-font', nix_junction_font),
   ('junest', nix_junest),
   ('junicode', nix_junicode),
   ('juniper', nix_juniper),
@@ -31333,6 +31344,7 @@ PACKAGES: Map[str, Package] = Map([
   ('leafnode', nix_leafnode),
   ('league-gothic', nix_league_gothic),
   ('league-mono', nix_league_mono),
+  ('league-of-moveable-type', nix_league_of_moveable_type),
   ('league-script-number-one', nix_league_script_number_one),
   ('league-spartan', nix_league_spartan),
   ('lean-lsp-mcp', nix_lean_lsp_mcp),
@@ -32139,6 +32151,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lilv', nix_lilv),
   ('lilypond', nix_lilypond),
   ('limesuite', nix_limesuite),
+  ('linden-hill', nix_linden_hill),
   ('linenoise', nix_linenoise),
   ('lingua', nix_lingua),
   ('linkify-it-py', nix_linkify_it_py),
@@ -32916,6 +32929,7 @@ PACKAGES: Map[str, Package] = Map([
   ('opusfile', nix_opusfile),
   ('oqo0.SwaggerThemes', nix_oqo0_SwaggerThemes),
   ('oras', nix_oras),
+  ('orbitron', nix_orbitron),
   ('orc', nix_orc),
   ('ordered-containers', nix_ordered_containers),
   ('ordered-set', nix_ordered_set),
@@ -32927,6 +32941,7 @@ PACKAGES: Map[str, Package] = Map([
   ('osm-gps-map', nix_osm_gps_map),
   ('osqp', nix_osqp),
   ('ostree', nix_ostree),
+  ('ostrich-sans', nix_ostrich_sans),
   ('otf2', nix_otf2),
   ('otf2bdf', nix_otf2bdf),
   ('otoml', nix_otoml),
@@ -33269,6 +33284,7 @@ PACKAGES: Map[str, Package] = Map([
   ('process-cpp', nix_process_cpp),
   ('process-extras', nix_process_extras),
   ('process-tests', nix_process_tests),
+  ('prociono', nix_prociono),
   ('procps', nix_procps),
   ('profunctors', nix_profunctors),
   ('progress', nix_progress),
@@ -33663,6 +33679,7 @@ PACKAGES: Map[str, Package] = Map([
   ('radish-bdd', nix_radish_bdd),
   ('raft-cowsql', nix_raft_cowsql),
   ('ragel', nix_ragel),
+  ('raleway', nix_raleway),
   ('ram', nix_ram),
   ('random', nix_random),
   ('random-bytestring', nix_random_bytestring),
@@ -34076,6 +34093,7 @@ PACKAGES: Map[str, Package] = Map([
   ('snappy', nix_snappy),
   ('sndio', nix_sndio),
   ('sniffio', nix_sniffio),
+  ('sniglet', nix_sniglet),
   ('snowballstemmer', nix_snowballstemmer),
   ('snowflake', nix_snowflake),
   ('soapysdr', nix_soapysdr),
@@ -34098,6 +34116,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sord', nix_sord),
   ('sorted-list', nix_sorted_list),
   ('sortedcontainers', nix_sortedcontainers),
+  ('sorts-mill-goudy', nix_sorts_mill_goudy),
   ('sound-theme-freedesktop', nix_sound_theme_freedesktop),
   ('sounddevice', nix_sounddevice),
   ('soundfile', nix_soundfile),
@@ -34393,6 +34412,7 @@ PACKAGES: Map[str, Package] = Map([
   ('th-orphans', nix_th_orphans),
   ('th-reify-many', nix_th_reify_many),
   ('the-foundation', nix_the_foundation),
+  ('the-neue-black', nix_the_neue_black),
   ('thepeg', nix_thepeg),
   ('these', nix_these),
   ('thread-table', nix_thread_table),
