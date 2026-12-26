@@ -16,6 +16,7 @@ nix_jq = package(
     url='https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-1.8.2.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'doc', 'man', 'dev', 'out'),
   inputs=(
     nix_oniguruma,

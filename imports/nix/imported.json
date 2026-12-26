@@ -75787,11 +75787,113 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jfrog_cli"
   },
+  "jfsutils": {
+    "attr": "jfsutils",
+    "module": "nix_jfsutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jfsutils"
+  },
+  "jfsw": {
+    "attr": "jfsw",
+    "module": "nix_jfsw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jfsw"
+  },
+  "jftui": {
+    "attr": "jftui",
+    "module": "nix_jftui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jftui"
+  },
+  "jgmenu": {
+    "attr": "jgmenu",
+    "module": "nix_jgmenu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jgmenu"
+  },
   "jh2": {
     "attr": "dependency:/nix/store/gwpma84f20x63gcjjs9caff1cc9dnx2k-python3.14-jh2-5.0.15.drv",
     "module": "nix_jh2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jh2"
+  },
+  "jhead": {
+    "attr": "jhead",
+    "module": "nix_jhead",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jhead"
+  },
+  "jhiccup": {
+    "attr": "jhiccup",
+    "module": "nix_jhiccup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jhiccup"
+  },
+  "jib-cli": {
+    "attr": "jib-cli",
+    "module": "nix_jib_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jib_cli"
+  },
+  "jibri": {
+    "attr": "jibri",
+    "module": "nix_jibri",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jibri"
+  },
+  "jicofo": {
+    "attr": "jicofo",
+    "module": "nix_jicofo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jicofo"
+  },
+  "jid": {
+    "attr": "jid",
+    "module": "nix_jid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jid"
+  },
+  "jigasi": {
+    "attr": "jigasi",
+    "module": "nix_jigasi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jigasi"
+  },
+  "jigdo": {
+    "attr": "jigdo",
+    "module": "nix_jigdo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jigdo"
+  },
+  "jigmo": {
+    "attr": "jigmo",
+    "module": "nix_jigmo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jigmo"
+  },
+  "jikken": {
+    "attr": "jikken",
+    "module": "nix_jikken",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jikken"
+  },
+  "jimtcl": {
+    "attr": "jimtcl",
+    "module": "nix_jimtcl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jimtcl"
+  },
+  "jing-trang": {
+    "attr": "jing-trang",
+    "module": "nix_jing_trang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jing_trang"
+  },
+  "jinja-lsp": {
+    "attr": "jinja-lsp",
+    "module": "nix_jinja_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jinja_lsp"
   },
   "jinja2": {
     "attr": "dependency:/nix/store/jf4ccy8y5ppld8hnp2j87zn7ns2qsnr7-python3.14-jinja2-3.1.6.drv",
@@ -75799,17 +75901,59 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jinja2"
   },
+  "jinja2-cli": {
+    "attr": "jinja2-cli",
+    "module": "nix_jinja2_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jinja2_cli"
+  },
+  "jiq": {
+    "attr": "jiq",
+    "module": "nix_jiq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jiq"
+  },
+  "jira-cli-go": {
+    "attr": "jira-cli-go",
+    "module": "nix_jira_cli_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jira_cli_go"
+  },
   "jira-wiki-markup": {
     "attr": "dependency:/nix/store/dkkb3virp998j2xmjqlz355srnd25dlv-jira-wiki-markup-1.5.1.drv",
     "module": "nix_jira_wiki_markup",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jira_wiki_markup"
   },
+  "jirafeau": {
+    "attr": "jirafeau",
+    "module": "nix_jirafeau",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jirafeau"
+  },
+  "jiratui": {
+    "attr": "jiratui",
+    "module": "nix_jiratui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jiratui"
+  },
   "jiter": {
     "attr": "dependency:/nix/store/r511ymiwm03zqwm0m6l3qdmrzmx21naw-python3.14-jiter-0.17.0.drv",
     "module": "nix_jiter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jiter"
+  },
+  "jitsi-excalidraw-backend": {
+    "attr": "jitsi-excalidraw",
+    "module": "nix_jitsi_excalidraw_backend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jitsi_excalidraw_backend"
+  },
+  "jitsi-meet": {
+    "attr": "jitsi-meet",
+    "module": "nix_jitsi_meet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jitsi_meet"
   },
   "jitterentropy": {
     "attr": "dependency:/nix/store/588fiyahr539gi7picd818dlfy14cpfj-jitterentropy-3.7.0.drv",
@@ -77961,6 +78105,12 @@
     "module": "nix_libfilezilla",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libfilezilla"
+  },
+  "libfm-extra": {
+    "attr": "dependency:/nix/store/6831zl1p32xlwbq8zx8j67zy0nk80ky9-libfm-extra-1.4.1.drv",
+    "module": "nix_libfm_extra",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libfm_extra"
   },
   "libfolia": {
     "attr": "dependency:/nix/store/39v6bqvbm8wwml27pijkgy023a42a546-libfolia-2.23.drv",
@@ -81862,6 +82012,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_menhirSdk"
   },
+  "menu-cache": {
+    "attr": "dependency:/nix/store/kkzzxjmn49wnaw7bq1iqf5i6h8km7bhs-menu-cache-1.1.1.drv",
+    "module": "nix_menu_cache",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_menu_cache"
+  },
   "mercantile": {
     "attr": "dependency:/nix/store/hhiszjmn38zff1m7pdrf4nrcvp8lshb0-python3.14-mercantile-1.2.1.drv",
     "module": "nix_mercantile",
@@ -84744,6 +84900,12 @@
     "module": "nix_openjdk_headless_25_0_5_1_2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openjdk_headless_25_0_5_1_2"
+  },
+  "openjdk-headless-8u514-b01": {
+    "attr": "dependency:/nix/store/6x6l4g0x92rm343lzl3vq49cgwqb3vmr-openjdk-headless-8u514-b01.drv",
+    "module": "nix_openjdk_headless_8u514_b01",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openjdk_headless_8u514_b01"
   },
   "openjpeg": {
     "attr": "dependency:/nix/store/xzqa02mnvhzvq1cr04ns44bq1cvgnc2x-openjpeg-2.5.4.drv",
@@ -90555,6 +90717,12 @@
     "module": "nix_saturn",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_saturn"
+  },
+  "saxon": {
+    "attr": "dependency:/nix/store/271an3g9ngfrv789vbfrdm95rl03gqxd-saxon-6.5.3.drv",
+    "module": "nix_saxon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_saxon"
   },
   "sbc": {
     "attr": "dependency:/nix/store/ivbaypgx5xillld3grg5j13kw4i05aix-sbc-2.2.drv",

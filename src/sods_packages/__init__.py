@@ -12368,10 +12368,34 @@ from sods_packages.imported.nix_jflap import nix_jflap
 from sods_packages.imported.nix_jflex import nix_jflex
 from sods_packages.imported.nix_jfmt import nix_jfmt
 from sods_packages.imported.nix_jfrog_cli import nix_jfrog_cli
+from sods_packages.imported.nix_jfsutils import nix_jfsutils
+from sods_packages.imported.nix_jfsw import nix_jfsw
+from sods_packages.imported.nix_jftui import nix_jftui
+from sods_packages.imported.nix_jgmenu import nix_jgmenu
 from sods_packages.imported.nix_jh2 import nix_jh2
+from sods_packages.imported.nix_jhead import nix_jhead
+from sods_packages.imported.nix_jhiccup import nix_jhiccup
+from sods_packages.imported.nix_jib_cli import nix_jib_cli
+from sods_packages.imported.nix_jibri import nix_jibri
+from sods_packages.imported.nix_jicofo import nix_jicofo
+from sods_packages.imported.nix_jid import nix_jid
+from sods_packages.imported.nix_jigasi import nix_jigasi
+from sods_packages.imported.nix_jigdo import nix_jigdo
+from sods_packages.imported.nix_jigmo import nix_jigmo
+from sods_packages.imported.nix_jikken import nix_jikken
+from sods_packages.imported.nix_jimtcl import nix_jimtcl
+from sods_packages.imported.nix_jing_trang import nix_jing_trang
+from sods_packages.imported.nix_jinja_lsp import nix_jinja_lsp
 from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_jinja2_cli import nix_jinja2_cli
+from sods_packages.imported.nix_jiq import nix_jiq
+from sods_packages.imported.nix_jira_cli_go import nix_jira_cli_go
 from sods_packages.imported.nix_jira_wiki_markup import nix_jira_wiki_markup
+from sods_packages.imported.nix_jirafeau import nix_jirafeau
+from sods_packages.imported.nix_jiratui import nix_jiratui
 from sods_packages.imported.nix_jiter import nix_jiter
+from sods_packages.imported.nix_jitsi_excalidraw_backend import nix_jitsi_excalidraw_backend
+from sods_packages.imported.nix_jitsi_meet import nix_jitsi_meet
 from sods_packages.imported.nix_jitterentropy import nix_jitterentropy
 from sods_packages.imported.nix_jkqtplotter import nix_jkqtplotter
 from sods_packages.imported.nix_jmespath import nix_jmespath
@@ -12730,6 +12754,7 @@ from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libffi_3_3 import nix_libffi_3_3
 from sods_packages.imported.nix_libfido2 import nix_libfido2
 from sods_packages.imported.nix_libfilezilla import nix_libfilezilla
+from sods_packages.imported.nix_libfm_extra import nix_libfm_extra
 from sods_packages.imported.nix_libfolia import nix_libfolia
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
 from sods_packages.imported.nix_libfoundry_gtk import nix_libfoundry_gtk
@@ -13380,6 +13405,7 @@ from sods_packages.imported.nix_menhir import nix_menhir
 from sods_packages.imported.nix_menhirGLR import nix_menhirGLR
 from sods_packages.imported.nix_menhirLib import nix_menhirLib
 from sods_packages.imported.nix_menhirSdk import nix_menhirSdk
+from sods_packages.imported.nix_menu_cache import nix_menu_cache
 from sods_packages.imported.nix_mercantile import nix_mercantile
 from sods_packages.imported.nix_mercurial import nix_mercurial
 from sods_packages.imported.nix_merge3 import nix_merge3
@@ -13856,6 +13882,7 @@ from sods_packages.imported.nix_openjdk_headless import nix_openjdk_headless
 from sods_packages.imported.nix_openjdk_headless_11_0_33_1_1 import nix_openjdk_headless_11_0_33_1_1
 from sods_packages.imported.nix_openjdk_headless_17_0_21_1_2 import nix_openjdk_headless_17_0_21_1_2
 from sods_packages.imported.nix_openjdk_headless_25_0_5_1_2 import nix_openjdk_headless_25_0_5_1_2
+from sods_packages.imported.nix_openjdk_headless_8u514_b01 import nix_openjdk_headless_8u514_b01
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_openjph import nix_openjph
 from sods_packages.imported.nix_openldap import nix_openldap
@@ -14824,6 +14851,7 @@ from sods_packages.imported.nix_sandwich import nix_sandwich
 from sods_packages.imported.nix_sane_backends import nix_sane_backends
 from sods_packages.imported.nix_sassc import nix_sassc
 from sods_packages.imported.nix_saturn import nix_saturn
+from sods_packages.imported.nix_saxon import nix_saxon
 from sods_packages.imported.nix_sbc import nix_sbc
 from sods_packages.imported.nix_sbcl import nix_sbcl
 from sods_packages.imported.nix_sbsigntool import nix_sbsigntool
@@ -28252,10 +28280,34 @@ PACKAGES: Map[str, Package] = Map([
   ('jflex', nix_jflex),
   ('jfmt', nix_jfmt),
   ('jfrog-cli', nix_jfrog_cli),
+  ('jfsutils', nix_jfsutils),
+  ('jfsw', nix_jfsw),
+  ('jftui', nix_jftui),
+  ('jgmenu', nix_jgmenu),
   ('jh2', nix_jh2),
+  ('jhead', nix_jhead),
+  ('jhiccup', nix_jhiccup),
+  ('jib-cli', nix_jib_cli),
+  ('jibri', nix_jibri),
+  ('jicofo', nix_jicofo),
+  ('jid', nix_jid),
+  ('jigasi', nix_jigasi),
+  ('jigdo', nix_jigdo),
+  ('jigmo', nix_jigmo),
+  ('jikken', nix_jikken),
+  ('jimtcl', nix_jimtcl),
+  ('jing-trang', nix_jing_trang),
+  ('jinja-lsp', nix_jinja_lsp),
   ('jinja2', nix_jinja2),
+  ('jinja2-cli', nix_jinja2_cli),
+  ('jiq', nix_jiq),
+  ('jira-cli-go', nix_jira_cli_go),
   ('jira-wiki-markup', nix_jira_wiki_markup),
+  ('jirafeau', nix_jirafeau),
+  ('jiratui', nix_jiratui),
   ('jiter', nix_jiter),
+  ('jitsi-excalidraw-backend', nix_jitsi_excalidraw_backend),
+  ('jitsi-meet', nix_jitsi_meet),
   ('jitterentropy', nix_jitterentropy),
   ('jkqtplotter', nix_jkqtplotter),
   ('jmespath', nix_jmespath),
@@ -28614,6 +28666,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libffi-3.3', nix_libffi_3_3),
   ('libfido2', nix_libfido2),
   ('libfilezilla', nix_libfilezilla),
+  ('libfm-extra', nix_libfm_extra),
   ('libfolia', nix_libfolia),
   ('libfontenc', nix_libfontenc),
   ('libfoundry-gtk', nix_libfoundry_gtk),
@@ -29264,6 +29317,7 @@ PACKAGES: Map[str, Package] = Map([
   ('menhirGLR', nix_menhirGLR),
   ('menhirLib', nix_menhirLib),
   ('menhirSdk', nix_menhirSdk),
+  ('menu-cache', nix_menu_cache),
   ('mercantile', nix_mercantile),
   ('mercurial', nix_mercurial),
   ('merge3', nix_merge3),
@@ -29740,6 +29794,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openjdk-headless-11.0.33.1+1', nix_openjdk_headless_11_0_33_1_1),
   ('openjdk-headless-17.0.21.1+2', nix_openjdk_headless_17_0_21_1_2),
   ('openjdk-headless-25.0.5.1+2', nix_openjdk_headless_25_0_5_1_2),
+  ('openjdk-headless-8u514-b01', nix_openjdk_headless_8u514_b01),
   ('openjpeg', nix_openjpeg),
   ('openjph', nix_openjph),
   ('openldap', nix_openldap),
@@ -30708,6 +30763,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sane-backends', nix_sane_backends),
   ('sassc', nix_sassc),
   ('saturn', nix_saturn),
+  ('saxon', nix_saxon),
   ('sbc', nix_sbc),
   ('sbcl', nix_sbcl),
   ('sbsigntool', nix_sbsigntool),

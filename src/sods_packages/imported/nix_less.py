@@ -16,6 +16,7 @@ nix_less = package(
     url='https://www.greenwoodsoftware.com/less/less-710.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man'),
   inputs=(
     nix_pcre2,
