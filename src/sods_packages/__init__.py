@@ -3087,6 +3087,7 @@ from sods_packages.imported.nix_argp_standalone import nix_argp_standalone
 from sods_packages.imported.nix_argparse import nix_argparse
 from sods_packages.imported.nix_argparse_manpage import nix_argparse_manpage
 from sods_packages.imported.nix_argpp import nix_argpp
+from sods_packages.imported.nix_args import nix_args
 from sods_packages.imported.nix_argtable import nix_argtable
 from sods_packages.imported.nix_arguments import nix_arguments
 from sods_packages.imported.nix_argus import nix_argus
@@ -12520,21 +12521,40 @@ from sods_packages.imported.nix_json_schema_catalog_rs import nix_json_schema_ca
 from sods_packages.imported.nix_json_schema_for_humans import nix_json_schema_for_humans
 from sods_packages.imported.nix_json_server import nix_json_server
 from sods_packages.imported.nix_json_sort import nix_json_sort
+from sods_packages.imported.nix_json_sort_cli import nix_json_sort_cli
+from sods_packages.imported.nix_json_tui import nix_json_tui
 from sods_packages.imported.nix_json_cpp import nix_json_cpp
+from sods_packages.imported.nix_json2cdn import nix_json2cdn
+from sods_packages.imported.nix_json2hcl import nix_json2hcl
+from sods_packages.imported.nix_json2ts import nix_json2ts
+from sods_packages.imported.nix_json2tsv import nix_json2tsv
+from sods_packages.imported.nix_json2yaml import nix_json2yaml
 from sods_packages.imported.nix_jsoncons import nix_jsoncons
 from sods_packages.imported.nix_jsoncpp import nix_jsoncpp
+from sods_packages.imported.nix_jsonfmt import nix_jsonfmt
+from sods_packages.imported.nix_jsongrep import nix_jsongrep
+from sods_packages.imported.nix_jsonkdl import nix_jsonkdl
 from sods_packages.imported.nix_jsonl import nix_jsonl
+from sods_packages.imported.nix_jsonld_cli import nix_jsonld_cli
+from sods_packages.imported.nix_jsonnet import nix_jsonnet
+from sods_packages.imported.nix_jsonnet_bundler import nix_jsonnet_bundler
+from sods_packages.imported.nix_jsonnet_language_server import nix_jsonnet_language_server
 from sods_packages.imported.nix_jsonpatch import nix_jsonpatch
 from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
 from sods_packages.imported.nix_jsonpickle import nix_jsonpickle
+from sods_packages.imported.nix_jsonplaceholder import nix_jsonplaceholder
 from sods_packages.imported.nix_jsonpointer import nix_jsonpointer
 from sods_packages.imported.nix_jsonrpc_glib import nix_jsonrpc_glib
 from sods_packages.imported.nix_jsonrpclib_pelix import nix_jsonrpclib_pelix
 from sods_packages.imported.nix_jsons import nix_jsons
 from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_jsonschema_cli import nix_jsonschema_cli
 from sods_packages.imported.nix_jsonschema_path import nix_jsonschema_path
 from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_jsonwatch import nix_jsonwatch
+from sods_packages.imported.nix_jspecify import nix_jspecify
 from sods_packages.imported.nix_jst_config import nix_jst_config
+from sods_packages.imported.nix_jstest_gtk import nix_jstest_gtk
 from sods_packages.imported.nix_judy import nix_judy
 from sods_packages.imported.nix_jujutsu import nix_jujutsu
 from sods_packages.imported.nix_junit import nix_junit
@@ -19121,6 +19141,7 @@ PACKAGES: Map[str, Package] = Map([
   ('argparse', nix_argparse),
   ('argparse-manpage', nix_argparse_manpage),
   ('argpp', nix_argpp),
+  ('args', nix_args),
   ('argtable', nix_argtable),
   ('arguments', nix_arguments),
   ('argus', nix_argus),
@@ -28554,21 +28575,40 @@ PACKAGES: Map[str, Package] = Map([
   ('json-schema-for-humans', nix_json_schema_for_humans),
   ('json-server', nix_json_server),
   ('json-sort', nix_json_sort),
+  ('json-sort-cli', nix_json_sort_cli),
+  ('json-tui', nix_json_tui),
   ('json.cpp', nix_json_cpp),
+  ('json2cdn', nix_json2cdn),
+  ('json2hcl', nix_json2hcl),
+  ('json2ts', nix_json2ts),
+  ('json2tsv', nix_json2tsv),
+  ('json2yaml', nix_json2yaml),
   ('jsoncons', nix_jsoncons),
   ('jsoncpp', nix_jsoncpp),
+  ('jsonfmt', nix_jsonfmt),
+  ('jsongrep', nix_jsongrep),
+  ('jsonkdl', nix_jsonkdl),
   ('jsonl', nix_jsonl),
+  ('jsonld-cli', nix_jsonld_cli),
+  ('jsonnet', nix_jsonnet),
+  ('jsonnet-bundler', nix_jsonnet_bundler),
+  ('jsonnet-language-server', nix_jsonnet_language_server),
   ('jsonpatch', nix_jsonpatch),
   ('jsonpath-ng', nix_jsonpath_ng),
   ('jsonpickle', nix_jsonpickle),
+  ('jsonplaceholder', nix_jsonplaceholder),
   ('jsonpointer', nix_jsonpointer),
   ('jsonrpc-glib', nix_jsonrpc_glib),
   ('jsonrpclib-pelix', nix_jsonrpclib_pelix),
   ('jsons', nix_jsons),
   ('jsonschema', nix_jsonschema),
+  ('jsonschema-cli', nix_jsonschema_cli),
   ('jsonschema-path', nix_jsonschema_path),
   ('jsonschema-specifications', nix_jsonschema_specifications),
+  ('jsonwatch', nix_jsonwatch),
+  ('jspecify', nix_jspecify),
   ('jst-config', nix_jst_config),
+  ('jstest-gtk', nix_jstest_gtk),
   ('judy', nix_judy),
   ('jujutsu', nix_jujutsu),
   ('junit', nix_junit),
