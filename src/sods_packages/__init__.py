@@ -12475,8 +12475,21 @@ from sods_packages.imported.nix_jpegli import nix_jpegli
 from sods_packages.imported.nix_jpegoptim import nix_jpegoptim
 from sods_packages.imported.nix_jpexs import nix_jpexs
 from sods_packages.imported.nix_jpilot import nix_jpilot
+from sods_packages.imported.nix_jpm import nix_jpm
+from sods_packages.imported.nix_jpmml_evaluator import nix_jpmml_evaluator
+from sods_packages.imported.nix_jprofiler import nix_jprofiler
+from sods_packages.imported.nix_jprq import nix_jprq
+from sods_packages.imported.nix_jpsxdec import nix_jpsxdec
+from sods_packages.imported.nix_jpylyzer import nix_jpylyzer
 from sods_packages.imported.nix_jpype1 import nix_jpype1
 from sods_packages.imported.nix_jq import nix_jq
+from sods_packages.imported.nix_jq_lsp import nix_jq_lsp
+from sods_packages.imported.nix_jq_zsh_plugin import nix_jq_zsh_plugin
+from sods_packages.imported.nix_jqfmt import nix_jqfmt
+from sods_packages.imported.nix_jql import nix_jql
+from sods_packages.imported.nix_jqp import nix_jqp
+from sods_packages.imported.nix_jquake import nix_jquake
+from sods_packages.imported.nix_jreleaser_cli import nix_jreleaser_cli
 from sods_packages.imported.nix_jrl_cmakemodules import nix_jrl_cmakemodules
 from sods_packages.imported.nix_js_chart import nix_js_chart
 from sods_packages.imported.nix_js_of_ocaml import nix_js_of_ocaml
@@ -28475,8 +28488,21 @@ PACKAGES: Map[str, Package] = Map([
   ('jpegoptim', nix_jpegoptim),
   ('jpexs', nix_jpexs),
   ('jpilot', nix_jpilot),
+  ('jpm', nix_jpm),
+  ('jpmml-evaluator', nix_jpmml_evaluator),
+  ('jprofiler', nix_jprofiler),
+  ('jprq', nix_jprq),
+  ('jpsxdec', nix_jpsxdec),
+  ('jpylyzer', nix_jpylyzer),
   ('jpype1', nix_jpype1),
   ('jq', nix_jq),
+  ('jq-lsp', nix_jq_lsp),
+  ('jq-zsh-plugin', nix_jq_zsh_plugin),
+  ('jqfmt', nix_jqfmt),
+  ('jql', nix_jql),
+  ('jqp', nix_jqp),
+  ('jquake', nix_jquake),
+  ('jreleaser-cli', nix_jreleaser_cli),
   ('jrl-cmakemodules', nix_jrl_cmakemodules),
   ('js-chart', nix_js_chart),
   ('js_of_ocaml', nix_js_of_ocaml),

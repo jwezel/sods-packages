@@ -76432,6 +76432,42 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jpilot"
   },
+  "jpm": {
+    "attr": "jpm",
+    "module": "nix_jpm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpm"
+  },
+  "jpmml-evaluator": {
+    "attr": "jpmml-evaluator",
+    "module": "nix_jpmml_evaluator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpmml_evaluator"
+  },
+  "jprofiler": {
+    "attr": "jprofiler",
+    "module": "nix_jprofiler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jprofiler"
+  },
+  "jprq": {
+    "attr": "jprq",
+    "module": "nix_jprq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jprq"
+  },
+  "jpsxdec": {
+    "attr": "jpsxdec",
+    "module": "nix_jpsxdec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpsxdec"
+  },
+  "jpylyzer": {
+    "attr": "jpylyzer",
+    "module": "nix_jpylyzer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jpylyzer"
+  },
   "jpype1": {
     "attr": "dependency:/nix/store/pqczvns09dy96xx6ylyw57d6n2kg1xi1-python3.14-jpype1-1.6.0.drv",
     "module": "nix_jpype1",
@@ -76439,10 +76475,52 @@
     "variable": "nix_jpype1"
   },
   "jq": {
-    "attr": "dependency:/nix/store/1n7kxrzp9b0spxqs8pppb3rw8i450mm5-jq-1.8.2.drv",
+    "attr": "jq",
     "module": "nix_jq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jq"
+  },
+  "jq-lsp": {
+    "attr": "jq-lsp",
+    "module": "nix_jq_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jq_lsp"
+  },
+  "jq-zsh-plugin": {
+    "attr": "jq-zsh-plugin",
+    "module": "nix_jq_zsh_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jq_zsh_plugin"
+  },
+  "jqfmt": {
+    "attr": "jqfmt",
+    "module": "nix_jqfmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jqfmt"
+  },
+  "jql": {
+    "attr": "jql",
+    "module": "nix_jql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jql"
+  },
+  "jqp": {
+    "attr": "jqp",
+    "module": "nix_jqp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jqp"
+  },
+  "jquake": {
+    "attr": "jquake",
+    "module": "nix_jquake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jquake"
+  },
+  "jreleaser-cli": {
+    "attr": "jreleaser-cli",
+    "module": "nix_jreleaser_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jreleaser_cli"
   },
   "jrl-cmakemodules": {
     "attr": "dependency:/nix/store/3d2dvcg6ixic0p3x5ii88dag12zrbb6w-jrl-cmakemodules-2.4.0.drv",
@@ -85320,7 +85398,9 @@
       "jdk21",
       "jdk25",
       "jdk27",
-      "jdk8"
+      "jdk8",
+      "jre",
+      "jre8"
     ],
     "attr": "dependency:/nix/store/08hh01dkl3wpy25vri8ls0i374w5y8dr-openjdk-21.0.13.1+2.drv",
     "module": "nix_openjdk",
@@ -85365,7 +85445,9 @@
       "jdk25_headless",
       "jdk27_headless",
       "jdk8_headless",
-      "jdk_headless"
+      "jdk_headless",
+      "jre8_headless",
+      "jre_headless"
     ],
     "attr": "dependency:/nix/store/1bmn2zyrhhj7693fq93bx297w01cdxs1-openjdk-headless-21.0.13.1+2.drv",
     "module": "nix_openjdk_headless",
