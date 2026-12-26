@@ -13555,12 +13555,33 @@ from sods_packages.imported.nix_latexrun import nix_latexrun
 from sods_packages.imported.nix_lato import nix_lato
 from sods_packages.imported.nix_latte_integrale import nix_latte_integrale
 from sods_packages.imported.nix_lattices import nix_lattices
+from sods_packages.imported.nix_laudanum import nix_laudanum
+from sods_packages.imported.nix_laurel import nix_laurel
+from sods_packages.imported.nix_lauti import nix_lauti
+from sods_packages.imported.nix_lavacli import nix_lavacli
+from sods_packages.imported.nix_lavalauncher import nix_lavalauncher
+from sods_packages.imported.nix_lavalink import nix_lavalink
+from sods_packages.imported.nix_lavat import nix_lavat
+from sods_packages.imported.nix_layan_cursors import nix_layan_cursors
 from sods_packages.imported.nix_layer_shell_qt import nix_layer_shell_qt
+from sods_packages.imported.nix_layerx import nix_layerx
 from sods_packages.imported.nix_lazarus_gtk3 import nix_lazarus_gtk3
+from sods_packages.imported.nix_lazarus_qt5 import nix_lazarus_qt5
 from sods_packages.imported.nix_lazarus_qt6 import nix_lazarus_qt6
+from sods_packages.imported.nix_laze import nix_laze
+from sods_packages.imported.nix_lazpaint import nix_lazpaint
 from sods_packages.imported.nix_lazy_csv import nix_lazy_csv
 from sods_packages.imported.nix_lazy_loader import nix_lazy_loader
 from sods_packages.imported.nix_lazy_object_proxy import nix_lazy_object_proxy
+from sods_packages.imported.nix_lazy_tmux import nix_lazy_tmux
+from sods_packages.imported.nix_lazycli import nix_lazycli
+from sods_packages.imported.nix_lazycommit import nix_lazycommit
+from sods_packages.imported.nix_lazydocker import nix_lazydocker
+from sods_packages.imported.nix_lazygit import nix_lazygit
+from sods_packages.imported.nix_lazyhetzner import nix_lazyhetzner
+from sods_packages.imported.nix_lazyjj import nix_lazyjj
+from sods_packages.imported.nix_lazyjournal import nix_lazyjournal
+from sods_packages.imported.nix_lazymc import nix_lazymc
 from sods_packages.imported.nix_lazysmallcheck import nix_lazysmallcheck
 from sods_packages.imported.nix_lcevcdec import nix_lcevcdec
 from sods_packages.imported.nix_lcms2 import nix_lcms2
@@ -30604,12 +30625,33 @@ PACKAGES: Map[str, Package] = Map([
   ('lato', nix_lato),
   ('latte-integrale', nix_latte_integrale),
   ('lattices', nix_lattices),
+  ('laudanum', nix_laudanum),
+  ('laurel', nix_laurel),
+  ('lauti', nix_lauti),
+  ('lavacli', nix_lavacli),
+  ('lavalauncher', nix_lavalauncher),
+  ('lavalink', nix_lavalink),
+  ('lavat', nix_lavat),
+  ('layan-cursors', nix_layan_cursors),
   ('layer-shell-qt', nix_layer_shell_qt),
+  ('layerx', nix_layerx),
   ('lazarus-gtk3', nix_lazarus_gtk3),
+  ('lazarus-qt5', nix_lazarus_qt5),
   ('lazarus-qt6', nix_lazarus_qt6),
+  ('laze', nix_laze),
+  ('lazpaint', nix_lazpaint),
   ('lazy-csv', nix_lazy_csv),
   ('lazy-loader', nix_lazy_loader),
   ('lazy-object-proxy', nix_lazy_object_proxy),
+  ('lazy-tmux', nix_lazy_tmux),
+  ('lazycli', nix_lazycli),
+  ('lazycommit', nix_lazycommit),
+  ('lazydocker', nix_lazydocker),
+  ('lazygit', nix_lazygit),
+  ('lazyhetzner', nix_lazyhetzner),
+  ('lazyjj', nix_lazyjj),
+  ('lazyjournal', nix_lazyjournal),
+  ('lazymc', nix_lazymc),
   ('lazysmallcheck', nix_lazysmallcheck),
   ('lcevcdec', nix_lcevcdec),
   ('lcms2', nix_lcms2),

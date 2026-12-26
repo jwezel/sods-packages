@@ -83121,23 +83121,98 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lattices"
   },
+  "laudanum": {
+    "attr": "laudanum",
+    "module": "nix_laudanum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_laudanum"
+  },
+  "laurel": {
+    "attr": "laurel",
+    "module": "nix_laurel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_laurel"
+  },
+  "lauti": {
+    "attr": "lauti",
+    "module": "nix_lauti",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lauti"
+  },
+  "lavacli": {
+    "attr": "lavacli",
+    "module": "nix_lavacli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lavacli"
+  },
+  "lavalauncher": {
+    "attr": "lavalauncher",
+    "module": "nix_lavalauncher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lavalauncher"
+  },
+  "lavalink": {
+    "attr": "lavalink",
+    "module": "nix_lavalink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lavalink"
+  },
+  "lavat": {
+    "attr": "lavat",
+    "module": "nix_lavat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lavat"
+  },
+  "layan-cursors": {
+    "attr": "layan-cursors",
+    "module": "nix_layan_cursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_layan_cursors"
+  },
   "layer-shell-qt": {
     "attr": "dependency:/nix/store/rxgc8lkm41vlv3ki8pis6nxzjfzagy5d-layer-shell-qt-6.8.4.drv",
     "module": "nix_layer_shell_qt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_layer_shell_qt"
   },
+  "layerx": {
+    "attr": "layerx",
+    "module": "nix_layerx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_layerx"
+  },
   "lazarus-gtk3": {
+    "aliases": [
+      "lazarus"
+    ],
     "attr": "dependency:/nix/store/j3l8gsdi8bpjjq9h5rp5q6srb45g7qxj-lazarus-gtk3-4.8-0.drv",
     "module": "nix_lazarus_gtk3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lazarus_gtk3"
   },
+  "lazarus-qt5": {
+    "attr": "lazarus-qt5",
+    "module": "nix_lazarus_qt5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lazarus_qt5"
+  },
   "lazarus-qt6": {
-    "attr": "dependency:/nix/store/s5h98fy3kdhmxnizlw96kjxwiyp2s5ff-lazarus-qt6-4.8-0.drv",
+    "attr": "lazarus-qt6",
     "module": "nix_lazarus_qt6",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lazarus_qt6"
+  },
+  "laze": {
+    "attr": "laze",
+    "module": "nix_laze",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_laze"
+  },
+  "lazpaint": {
+    "attr": "lazpaint",
+    "module": "nix_lazpaint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lazpaint"
   },
   "lazy-csv": {
     "attr": "dependency:/nix/store/3nx8mn8sks3xxcmq31fvhzmbnk2pwpjc-lazy-csv-0.5.1.drv",
@@ -83156,6 +83231,60 @@
     "module": "nix_lazy_object_proxy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lazy_object_proxy"
+  },
+  "lazy-tmux": {
+    "attr": "lazy-tmux",
+    "module": "nix_lazy_tmux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lazy_tmux"
+  },
+  "lazycli": {
+    "attr": "lazycli",
+    "module": "nix_lazycli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lazycli"
+  },
+  "lazycommit": {
+    "attr": "lazycommit",
+    "module": "nix_lazycommit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lazycommit"
+  },
+  "lazydocker": {
+    "attr": "lazydocker",
+    "module": "nix_lazydocker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lazydocker"
+  },
+  "lazygit": {
+    "attr": "lazygit",
+    "module": "nix_lazygit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lazygit"
+  },
+  "lazyhetzner": {
+    "attr": "lazyhetzner",
+    "module": "nix_lazyhetzner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lazyhetzner"
+  },
+  "lazyjj": {
+    "attr": "lazyjj",
+    "module": "nix_lazyjj",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lazyjj"
+  },
+  "lazyjournal": {
+    "attr": "lazyjournal",
+    "module": "nix_lazyjournal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lazyjournal"
+  },
+  "lazymc": {
+    "attr": "lazymc",
+    "module": "nix_lazymc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lazymc"
   },
   "lazysmallcheck": {
     "attr": "dependency:/nix/store/s4fpaaim5h7s495br9mmfyrw2ymi384j-lazysmallcheck-0.6.drv",
