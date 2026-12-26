@@ -46489,6 +46489,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_example_robot_data"
   },
+  "example-unfree-package": {
+    "attr": "hello-unfree",
+    "module": "nix_example_unfree_package",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_example_unfree_package"
+  },
   "exatorrent": {
     "attr": "exatorrent",
     "module": "nix_exatorrent",

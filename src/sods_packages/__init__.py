@@ -7623,6 +7623,7 @@ from sods_packages.imported.nix_exabgp import nix_exabgp
 from sods_packages.imported.nix_exaile import nix_exaile
 from sods_packages.imported.nix_examine import nix_examine
 from sods_packages.imported.nix_example_robot_data import nix_example_robot_data
+from sods_packages.imported.nix_example_unfree_package import nix_example_unfree_package
 from sods_packages.imported.nix_exatorrent import nix_exatorrent
 from sods_packages.imported.nix_excalidraw_cli import nix_excalidraw_cli
 from sods_packages.imported.nix_excalidraw_export import nix_excalidraw_export
@@ -22306,6 +22307,7 @@ PACKAGES: Map[str, Package] = Map([
   ('exaile', nix_exaile),
   ('examine', nix_examine),
   ('example-robot-data', nix_example_robot_data),
+  ('example-unfree-package', nix_example_unfree_package),
   ('exatorrent', nix_exatorrent),
   ('excalidraw-cli', nix_excalidraw_cli),
   ('excalidraw_export', nix_excalidraw_export),
