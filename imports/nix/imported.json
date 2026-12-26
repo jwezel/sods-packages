@@ -62946,6 +62946,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_grub"
   },
+  "grub2-xen": {
+    "attr": "grub2_xen",
+    "module": "nix_grub2_xen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grub2_xen"
+  },
+  "grub2_xen_image": {
+    "attr": "grub2_pvgrub_image",
+    "module": "nix_grub2_xen_image",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grub2_xen_image"
+  },
   "grummage": {
     "attr": "grummage",
     "module": "nix_grummage",

@@ -10265,6 +10265,8 @@ from sods_packages.imported.nix_grpcui import nix_grpcui
 from sods_packages.imported.nix_grpcurl import nix_grpcurl
 from sods_packages.imported.nix_grsync import nix_grsync
 from sods_packages.imported.nix_grub import nix_grub
+from sods_packages.imported.nix_grub2_xen import nix_grub2_xen
+from sods_packages.imported.nix_grub2_xen_image import nix_grub2_xen_image
 from sods_packages.imported.nix_grummage import nix_grummage
 from sods_packages.imported.nix_grunt_cli import nix_grunt_cli
 from sods_packages.imported.nix_gruppled_black_cursors import nix_gruppled_black_cursors
@@ -24800,6 +24802,8 @@ PACKAGES: Map[str, Package] = Map([
   ('grpcurl', nix_grpcurl),
   ('grsync', nix_grsync),
   ('grub', nix_grub),
+  ('grub2-xen', nix_grub2_xen),
+  ('grub2_xen_image', nix_grub2_xen_image),
   ('grummage', nix_grummage),
   ('grunt-cli', nix_grunt_cli),
   ('gruppled-black-cursors', nix_gruppled_black_cursors),
