@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "keen4",
   "error": "keen4: missing source metadata",
+  "last_triage_error": "Created manual package nix_keen4 (source-less writeShellApplication recipe with fetchzip archive; registered in manifest and packages __init__) and fixed blocking dependency packages: updated nix_sphinx sha256 for drifted GitHub v9.1.0 archive, converted nix_SDL_net from git-fetch to url-fetch for its archive URL and added the missing nix_sdl12_compat input. Remaining work: `sods build keen4` now reaches the 314-package dependency closure and fails building swig-4.5.1: autoreconf/autoconf reports undefined macros AC_COMPILE_WARNINGS, AC_DEFINE, AC_MSG_FAILURE, AC_DEFINE_DIR (swig's bundled aclocal.m4/m4 handling needs investigation or the build phase needs skipping autoreconf), then continue building the rest of the dosbox/graphicsmagick closure and keen4.",
   "metadata": {
     "attr": "keen4",
     "availableOnHost": true,
