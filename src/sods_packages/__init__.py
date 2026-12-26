@@ -12956,12 +12956,30 @@ from sods_packages.imported.nix_kingfisher import nix_kingfisher
 from sods_packages.imported.nix_kingstvis import nix_kingstvis
 from sods_packages.imported.nix_kio import nix_kio
 from sods_packages.imported.nix_kio_extras import nix_kio_extras
+from sods_packages.imported.nix_kip import nix_kip
+from sods_packages.imported.nix_kirc import nix_kirc
 from sods_packages.imported.nix_kirigami import nix_kirigami
 from sods_packages.imported.nix_kirigami_addons import nix_kirigami_addons
+from sods_packages.imported.nix_kirimoto import nix_kirimoto
+from sods_packages.imported.nix_kiro import nix_kiro
+from sods_packages.imported.nix_kiro_cli import nix_kiro_cli
+from sods_packages.imported.nix_kiro_cli_unwrapped import nix_kiro_cli_unwrapped
+from sods_packages.imported.nix_kirocrew import nix_kirocrew
+from sods_packages.imported.nix_kirsch import nix_kirsch
+from sods_packages.imported.nix_kismet import nix_kismet
 from sods_packages.imported.nix_kissat import nix_kissat
 from sods_packages.imported.nix_kissfft_double import nix_kissfft_double
+from sods_packages.imported.nix_kissfft_float import nix_kissfft_float
+from sods_packages.imported.nix_kisslicer import nix_kisslicer
 from sods_packages.imported.nix_kitemmodels import nix_kitemmodels
 from sods_packages.imported.nix_kitemviews import nix_kitemviews
+from sods_packages.imported.nix_kiterunner import nix_kiterunner
+from sods_packages.imported.nix_kitex import nix_kitex
+from sods_packages.imported.nix_kitget import nix_kitget
+from sods_packages.imported.nix_kitops import nix_kitops
+from sods_packages.imported.nix_kitsas import nix_kitsas
+from sods_packages.imported.nix_kitti3 import nix_kitti3
+from sods_packages.imported.nix_kitty import nix_kitty
 from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
 from sods_packages.imported.nix_kjobwidgets import nix_kjobwidgets
 from sods_packages.imported.nix_kmod import nix_kmod
@@ -13112,6 +13130,7 @@ from sods_packages.imported.nix_libbpf import nix_libbpf
 from sods_packages.imported.nix_libbpkg import nix_libbpkg
 from sods_packages.imported.nix_libbs2b import nix_libbs2b
 from sods_packages.imported.nix_libbsd import nix_libbsd
+from sods_packages.imported.nix_libbtbb import nix_libbtbb
 from sods_packages.imported.nix_libburn import nix_libburn
 from sods_packages.imported.nix_libbutl import nix_libbutl
 from sods_packages.imported.nix_libbytesize import nix_libbytesize
@@ -15456,6 +15475,7 @@ from sods_packages.imported.nix_sfml_3_0_2 import nix_sfml_3_0_2
 from sods_packages.imported.nix_sfsexp import nix_sfsexp
 from sods_packages.imported.nix_sh import nix_sh
 from sods_packages.imported.nix_sha import nix_sha
+from sods_packages.imported.nix_shader_slang import nix_shader_slang
 from sods_packages.imported.nix_shaderc import nix_shaderc
 from sods_packages.imported.nix_shadow import nix_shadow
 from sods_packages.imported.nix_shake import nix_shake
@@ -15575,6 +15595,9 @@ from sods_packages.imported.nix_sphinx_autobuild import nix_sphinx_autobuild
 from sods_packages.imported.nix_sphinx_autodoc_typehints import nix_sphinx_autodoc_typehints
 from sods_packages.imported.nix_sphinx_basic_ng import nix_sphinx_basic_ng
 from sods_packages.imported.nix_sphinx_better_theme import nix_sphinx_better_theme
+from sods_packages.imported.nix_sphinx_copybutton import nix_sphinx_copybutton
+from sods_packages.imported.nix_sphinx_design import nix_sphinx_design
+from sods_packages.imported.nix_sphinx_inline_tabs import nix_sphinx_inline_tabs
 from sods_packages.imported.nix_sphinx_issues import nix_sphinx_issues
 from sods_packages.imported.nix_sphinx_lv2_theme import nix_sphinx_lv2_theme
 from sods_packages.imported.nix_sphinx_pytest import nix_sphinx_pytest
@@ -15587,6 +15610,7 @@ from sods_packages.imported.nix_sphinxcontrib_jsmath import nix_sphinxcontrib_js
 from sods_packages.imported.nix_sphinxcontrib_qthelp import nix_sphinxcontrib_qthelp
 from sods_packages.imported.nix_sphinxcontrib_serializinghtml import nix_sphinxcontrib_serializinghtml
 from sods_packages.imported.nix_sphinxcontrib_websupport import nix_sphinxcontrib_websupport
+from sods_packages.imported.nix_sphinxext_opengraph import nix_sphinxext_opengraph
 from sods_packages.imported.nix_sphinxygen import nix_sphinxygen
 from sods_packages.imported.nix_spice import nix_spice
 from sods_packages.imported.nix_spice_gtk import nix_spice_gtk
@@ -15663,6 +15687,7 @@ from sods_packages.imported.nix_stringbuilder import nix_stringbuilder
 from sods_packages.imported.nix_stringext import nix_stringext
 from sods_packages.imported.nix_strip_ansi_escape import nix_strip_ansi_escape
 from sods_packages.imported.nix_strip_nondeterminism import nix_strip_nondeterminism
+from sods_packages.imported.nix_sudo import nix_sudo
 from sods_packages.imported.nix_suil import nix_suil
 from sods_packages.imported.nix_suitesparse import nix_suitesparse
 from sods_packages.imported.nix_sundials import nix_sundials
@@ -29402,12 +29427,30 @@ PACKAGES: Map[str, Package] = Map([
   ('kingstvis', nix_kingstvis),
   ('kio', nix_kio),
   ('kio-extras', nix_kio_extras),
+  ('kip', nix_kip),
+  ('kirc', nix_kirc),
   ('kirigami', nix_kirigami),
   ('kirigami-addons', nix_kirigami_addons),
+  ('kirimoto', nix_kirimoto),
+  ('kiro', nix_kiro),
+  ('kiro-cli', nix_kiro_cli),
+  ('kiro-cli-unwrapped', nix_kiro_cli_unwrapped),
+  ('kirocrew', nix_kirocrew),
+  ('kirsch', nix_kirsch),
+  ('kismet', nix_kismet),
   ('kissat', nix_kissat),
   ('kissfft-double', nix_kissfft_double),
+  ('kissfft-float', nix_kissfft_float),
+  ('kisslicer', nix_kisslicer),
   ('kitemmodels', nix_kitemmodels),
   ('kitemviews', nix_kitemviews),
+  ('kiterunner', nix_kiterunner),
+  ('kitex', nix_kitex),
+  ('kitget', nix_kitget),
+  ('kitops', nix_kitops),
+  ('kitsas', nix_kitsas),
+  ('kitti3', nix_kitti3),
+  ('kitty', nix_kitty),
   ('kiwisolver', nix_kiwisolver),
   ('kjobwidgets', nix_kjobwidgets),
   ('kmod', nix_kmod),
@@ -29558,6 +29601,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libbpkg', nix_libbpkg),
   ('libbs2b', nix_libbs2b),
   ('libbsd', nix_libbsd),
+  ('libbtbb', nix_libbtbb),
   ('libburn', nix_libburn),
   ('libbutl', nix_libbutl),
   ('libbytesize', nix_libbytesize),
@@ -31902,6 +31946,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sfsexp', nix_sfsexp),
   ('sh', nix_sh),
   ('sha', nix_sha),
+  ('shader-slang', nix_shader_slang),
   ('shaderc', nix_shaderc),
   ('shadow', nix_shadow),
   ('shake', nix_shake),
@@ -32021,6 +32066,9 @@ PACKAGES: Map[str, Package] = Map([
   ('sphinx-autodoc-typehints', nix_sphinx_autodoc_typehints),
   ('sphinx-basic-ng', nix_sphinx_basic_ng),
   ('sphinx-better-theme', nix_sphinx_better_theme),
+  ('sphinx-copybutton', nix_sphinx_copybutton),
+  ('sphinx-design', nix_sphinx_design),
+  ('sphinx-inline-tabs', nix_sphinx_inline_tabs),
   ('sphinx-issues', nix_sphinx_issues),
   ('sphinx-lv2-theme', nix_sphinx_lv2_theme),
   ('sphinx-pytest', nix_sphinx_pytest),
@@ -32033,6 +32081,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sphinxcontrib-qthelp', nix_sphinxcontrib_qthelp),
   ('sphinxcontrib-serializinghtml', nix_sphinxcontrib_serializinghtml),
   ('sphinxcontrib-websupport', nix_sphinxcontrib_websupport),
+  ('sphinxext-opengraph', nix_sphinxext_opengraph),
   ('sphinxygen', nix_sphinxygen),
   ('spice', nix_spice),
   ('spice-gtk', nix_spice_gtk),
@@ -32109,6 +32158,7 @@ PACKAGES: Map[str, Package] = Map([
   ('stringext', nix_stringext),
   ('strip-ansi-escape', nix_strip_ansi_escape),
   ('strip-nondeterminism', nix_strip_nondeterminism),
+  ('sudo', nix_sudo),
   ('suil', nix_suil),
   ('suitesparse', nix_suitesparse),
   ('sundials', nix_sundials),

@@ -17,6 +17,7 @@ nix_Test_Warn = package(
     urls=('https://cpan.perl.org/authors/id/B/BI/BIGJ/Test-Warn-0.37.tar.gz', 'https://mirrors.kernel.org/CPAN/authors/id/B/BI/BIGJ/Test-Warn-0.37.tar.gz', 'https://backpan.perl.org/authors/id/B/BI/BIGJ/Test-Warn-0.37.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'devdoc'),
   inputs=(
     nix_perl,

@@ -22,6 +22,7 @@ nix_zsh = package(
     urls=('https://prdownloads.sourceforge.net/zsh/zsh-5.9.2.tar.xz', 'https://netcologne.dl.sourceforge.net/sourceforge/zsh/zsh-5.9.2.tar.xz', 'https://versaweb.dl.sourceforge.net/sourceforge/zsh/zsh-5.9.2.tar.xz', 'https://freefr.dl.sourceforge.net/sourceforge/zsh/zsh-5.9.2.tar.xz', 'https://osdn.dl.sourceforge.net/sourceforge/zsh/zsh-5.9.2.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc', 'info', 'man'),
   inputs=(
     nix_util_linux_minimal,

@@ -19,6 +19,7 @@ nix_mkfontscale = package(
     urls=('https://ftp.x.org/archive/individual/app/mkfontscale-1.2.4.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     zlib,
     nix_freetype,

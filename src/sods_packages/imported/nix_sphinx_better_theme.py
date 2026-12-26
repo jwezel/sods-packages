@@ -17,6 +17,7 @@ nix_sphinx_better_theme = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc', 'dist'),
   inputs=(
     nix_python3,

@@ -46570,7 +46570,9 @@
       "electron_41",
       "electron_41-bin",
       "electron_43-bin",
+      "electron_44",
       "electron_44-bin",
+      "electron_45",
       "electron_45-bin"
     ],
     "attr": "electron-bin",
@@ -79216,6 +79218,9 @@
     "variable": "nix_khronos"
   },
   "ki-ng": {
+    "aliases": [
+      "ki"
+    ],
     "attr": "ki-ng",
     "module": "nix_ki_ng",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -79463,6 +79468,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kio_extras"
   },
+  "kip": {
+    "attr": "kip",
+    "module": "nix_kip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kip"
+  },
+  "kirc": {
+    "attr": "kirc",
+    "module": "nix_kirc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kirc"
+  },
   "kirigami": {
     "attr": "dependency:/nix/store/18pgxsl6yyq8rzag34dxmv3pai1ilnhh-kirigami-6.33.0.drv",
     "module": "nix_kirigami",
@@ -79475,17 +79492,77 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kirigami_addons"
   },
+  "kirimoto": {
+    "attr": "kirimoto",
+    "module": "nix_kirimoto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kirimoto"
+  },
+  "kiro": {
+    "aliases": [
+      "kiro-fhs"
+    ],
+    "attr": "kiro",
+    "module": "nix_kiro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kiro"
+  },
+  "kiro-cli": {
+    "attr": "kiro-cli",
+    "module": "nix_kiro_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kiro_cli"
+  },
+  "kiro-cli-unwrapped": {
+    "attr": "kiro-cli-unwrapped",
+    "module": "nix_kiro_cli_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kiro_cli_unwrapped"
+  },
+  "kirocrew": {
+    "attr": "kirocrew",
+    "module": "nix_kirocrew",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kirocrew"
+  },
+  "kirsch": {
+    "attr": "kirsch",
+    "module": "nix_kirsch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kirsch"
+  },
+  "kismet": {
+    "attr": "kismet",
+    "module": "nix_kismet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kismet"
+  },
   "kissat": {
-    "attr": "dependency:/nix/store/5cl8qs81d6iaq545vkbpqsgars1yknf5-kissat-4.0.5.drv",
+    "attr": "kissat",
     "module": "nix_kissat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kissat"
   },
   "kissfft-double": {
+    "aliases": [
+      "kissfft"
+    ],
     "attr": "dependency:/nix/store/l7i3d101qjyk670kclh9zv0gn2scjkic-kissfft-double-131.2.0.drv",
     "module": "nix_kissfft_double",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kissfft_double"
+  },
+  "kissfft-float": {
+    "attr": "kissfftFloat",
+    "module": "nix_kissfft_float",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kissfft_float"
+  },
+  "kisslicer": {
+    "attr": "kisslicer",
+    "module": "nix_kisslicer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kisslicer"
   },
   "kitemmodels": {
     "attr": "dependency:/nix/store/9b7kabmkajafsp3m5gjdh7y0ji9adpb4-kitemmodels-6.33.0.drv",
@@ -79498,6 +79575,48 @@
     "module": "nix_kitemviews",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kitemviews"
+  },
+  "kiterunner": {
+    "attr": "kiterunner",
+    "module": "nix_kiterunner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kiterunner"
+  },
+  "kitex": {
+    "attr": "kitex",
+    "module": "nix_kitex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kitex"
+  },
+  "kitget": {
+    "attr": "kitget",
+    "module": "nix_kitget",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kitget"
+  },
+  "kitops": {
+    "attr": "kitops",
+    "module": "nix_kitops",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kitops"
+  },
+  "kitsas": {
+    "attr": "kitsas",
+    "module": "nix_kitsas",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kitsas"
+  },
+  "kitti3": {
+    "attr": "kitti3",
+    "module": "nix_kitti3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kitti3"
+  },
+  "kitty": {
+    "attr": "kitty",
+    "module": "nix_kitty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kitty"
   },
   "kiwisolver": {
     "attr": "dependency:/nix/store/0g8rgpsg2vvnf89hj6c20qqnmj7jg4ga-python3.14-kiwisolver-1.5.0.drv",
@@ -80398,6 +80517,12 @@
     "module": "nix_libbsd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libbsd"
+  },
+  "libbtbb": {
+    "attr": "dependency:/nix/store/39kp5nbf5vxgxbyminkn8df53w16qyil-libbtbb-2020-12-R1.drv",
+    "module": "nix_libbtbb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libbtbb"
   },
   "libburn": {
     "attr": "dependency:/nix/store/g96l7kh1qlsplicrq044f81lghm9zabg-libburn-1.5.8.drv",
@@ -94509,6 +94634,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sha"
   },
+  "shader-slang": {
+    "attr": "dependency:/nix/store/lg8fhhfspcn276z7mp6j95bz23bgl2ab-shader-slang-2026.21.drv",
+    "module": "nix_shader_slang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shader_slang"
+  },
   "shaderc": {
     "attr": "dependency:/nix/store/q5g0i3k8i341gpc8l6in8wxrbbbxnzsq-shaderc-2026.1.drv",
     "module": "nix_shaderc",
@@ -95223,6 +95354,24 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sphinx_better_theme"
   },
+  "sphinx-copybutton": {
+    "attr": "dependency:/nix/store/lng0xwffpsh7sba1vzkxxhxx114f32jv-python3.14-sphinx-copybutton-0.5.2.drv",
+    "module": "nix_sphinx_copybutton",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sphinx_copybutton"
+  },
+  "sphinx-design": {
+    "attr": "dependency:/nix/store/yiiww3a47jwjhyi2byqqamfwl6is2d3h-python3.14-sphinx-design-0.7.0.drv",
+    "module": "nix_sphinx_design",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sphinx_design"
+  },
+  "sphinx-inline-tabs": {
+    "attr": "dependency:/nix/store/cwzscqhywlwrwzqfqggvf55l3ji5kkvs-python3.14-sphinx-inline-tabs-2025.12.21.14.drv",
+    "module": "nix_sphinx_inline_tabs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sphinx_inline_tabs"
+  },
   "sphinx-issues": {
     "attr": "dependency:/nix/store/bcapkx91sd6f0sx2hmpzmxdyp6p22hff-python3.14-sphinx-issues-6.0.0.drv",
     "module": "nix_sphinx_issues",
@@ -95294,6 +95443,12 @@
     "module": "nix_sphinxcontrib_websupport",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sphinxcontrib_websupport"
+  },
+  "sphinxext-opengraph": {
+    "attr": "dependency:/nix/store/b23c1l3b2k53qjxg4zjzafk8pr2wzkwg-python3.14-sphinxext-opengraph-0.13.0.drv",
+    "module": "nix_sphinxext_opengraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sphinxext_opengraph"
   },
   "sphinxygen": {
     "attr": "dependency:/nix/store/i01m6i1x23y4iba50q2slc12m2p1i9v2-sphinxygen-1.0.12.drv",
@@ -95750,6 +95905,12 @@
     "module": "nix_strip_nondeterminism",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_strip_nondeterminism"
+  },
+  "sudo": {
+    "attr": "dependency:/nix/store/281h0qhx7ly7nrmvzx1sm8i4li60knh8-sudo-1.9.17p2.drv",
+    "module": "nix_sudo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sudo"
   },
   "suil": {
     "attr": "dependency:/nix/store/v03vsxj7fcl7k028hcv4rgmqdm7rhaqw-suil-0.10.20.drv",
