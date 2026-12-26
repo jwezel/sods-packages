@@ -11901,14 +11901,36 @@ from sods_packages.imported.nix_ipsw import nix_ipsw
 from sods_packages.imported.nix_iptables import nix_iptables
 from sods_packages.imported.nix_iptraf_ng import nix_iptraf_ng
 from sods_packages.imported.nix_iptsd import nix_iptsd
+from sods_packages.imported.nix_iptstate import nix_iptstate
+from sods_packages.imported.nix_iptvnator import nix_iptvnator
+from sods_packages.imported.nix_ipu6_camera_bins import nix_ipu6_camera_bins
+from sods_packages.imported.nix_ipu6_camera_hal import nix_ipu6_camera_hal
+from sods_packages.imported.nix_ipu6ep_camera_hal import nix_ipu6ep_camera_hal
+from sods_packages.imported.nix_ipu6epmtl_camera_hal import nix_ipu6epmtl_camera_hal
+from sods_packages.imported.nix_ipu7_camera_bins import nix_ipu7_camera_bins
+from sods_packages.imported.nix_ipu75xa_camera_hal import nix_ipu75xa_camera_hal
+from sods_packages.imported.nix_ipu7x_camera_hal import nix_ipu7x_camera_hal
 from sods_packages.imported.nix_iputils import nix_iputils
+from sods_packages.imported.nix_ipv6calc import nix_ipv6calc
+from sods_packages.imported.nix_ipvsadm import nix_ipvsadm
 from sods_packages.imported.nix_ipw2200_firmware import nix_ipw2200_firmware
+from sods_packages.imported.nix_ipxe import nix_ipxe
 from sods_packages.imported.nix_ipykernel import nix_ipykernel
 from sods_packages.imported.nix_ipynb import nix_ipynb
 from sods_packages.imported.nix_ipython import nix_ipython
 from sods_packages.imported.nix_ipython_pygments_lexers import nix_ipython_pygments_lexers
 from sods_packages.imported.nix_ipywidgets import nix_ipywidgets
+from sods_packages.imported.nix_iqtree import nix_iqtree
+from sods_packages.imported.nix_ir_standard_fonts import nix_ir_standard_fonts
+from sods_packages.imported.nix_ir_lv2 import nix_ir_lv2
 from sods_packages.imported.nix_irc_core import nix_irc_core
+from sods_packages.imported.nix_irccat import nix_irccat
+from sods_packages.imported.nix_irccloud import nix_irccloud
+from sods_packages.imported.nix_ircd_hybrid import nix_ircd_hybrid
+from sods_packages.imported.nix_ircdog import nix_ircdog
+from sods_packages.imported.nix_iredis import nix_iredis
+from sods_packages.imported.nix_irker import nix_irker
+from sods_packages.imported.nix_iro import nix_iro
 from sods_packages.imported.nix_isa_l import nix_isa_l
 from sods_packages.imported.nix_isal import nix_isal
 from sods_packages.imported.nix_iscan import nix_iscan
@@ -12388,6 +12410,7 @@ from sods_packages.imported.nix_libipuz import nix_libipuz
 from sods_packages.imported.nix_libirc import nix_libirc
 from sods_packages.imported.nix_libirecovery import nix_libirecovery
 from sods_packages.imported.nix_libiscsi import nix_libiscsi
+from sods_packages.imported.nix_libisoburn import nix_libisoburn
 from sods_packages.imported.nix_libisofs import nix_libisofs
 from sods_packages.imported.nix_libite import nix_libite
 from sods_packages.imported.nix_libixion import nix_libixion
@@ -14694,6 +14717,7 @@ from sods_packages.imported.nix_synfig import nix_synfig
 from sods_packages.imported.nix_syntax_highlighting import nix_syntax_highlighting
 from sods_packages.imported.nix_syrupy import nix_syrupy
 from sods_packages.imported.nix_sysfsutils import nix_sysfsutils
+from sods_packages.imported.nix_syslinux import nix_syslinux
 from sods_packages.imported.nix_sysprof import nix_sysprof
 from sods_packages.imported.nix_system_fileio import nix_system_fileio
 from sods_packages.imported.nix_system_filepath import nix_system_filepath
@@ -27309,14 +27333,36 @@ PACKAGES: Map[str, Package] = Map([
   ('iptables', nix_iptables),
   ('iptraf-ng', nix_iptraf_ng),
   ('iptsd', nix_iptsd),
+  ('iptstate', nix_iptstate),
+  ('iptvnator', nix_iptvnator),
+  ('ipu6-camera-bins', nix_ipu6_camera_bins),
+  ('ipu6-camera-hal', nix_ipu6_camera_hal),
+  ('ipu6ep-camera-hal', nix_ipu6ep_camera_hal),
+  ('ipu6epmtl-camera-hal', nix_ipu6epmtl_camera_hal),
+  ('ipu7-camera-bins', nix_ipu7_camera_bins),
+  ('ipu75xa-camera-hal', nix_ipu75xa_camera_hal),
+  ('ipu7x-camera-hal', nix_ipu7x_camera_hal),
   ('iputils', nix_iputils),
+  ('ipv6calc', nix_ipv6calc),
+  ('ipvsadm', nix_ipvsadm),
   ('ipw2200-firmware', nix_ipw2200_firmware),
+  ('ipxe', nix_ipxe),
   ('ipykernel', nix_ipykernel),
   ('ipynb', nix_ipynb),
   ('ipython', nix_ipython),
   ('ipython-pygments-lexers', nix_ipython_pygments_lexers),
   ('ipywidgets', nix_ipywidgets),
+  ('iqtree', nix_iqtree),
+  ('ir-standard-fonts', nix_ir_standard_fonts),
+  ('ir.lv2', nix_ir_lv2),
   ('irc-core', nix_irc_core),
+  ('irccat', nix_irccat),
+  ('irccloud', nix_irccloud),
+  ('ircd-hybrid', nix_ircd_hybrid),
+  ('ircdog', nix_ircdog),
+  ('iredis', nix_iredis),
+  ('irker', nix_irker),
+  ('iro', nix_iro),
   ('isa-l', nix_isa_l),
   ('isal', nix_isal),
   ('iscan', nix_iscan),
@@ -27796,6 +27842,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libirc', nix_libirc),
   ('libirecovery', nix_libirecovery),
   ('libiscsi', nix_libiscsi),
+  ('libisoburn', nix_libisoburn),
   ('libisofs', nix_libisofs),
   ('libite', nix_libite),
   ('libixion', nix_libixion),
@@ -30102,6 +30149,7 @@ PACKAGES: Map[str, Package] = Map([
   ('syntax-highlighting', nix_syntax_highlighting),
   ('syrupy', nix_syrupy),
   ('sysfsutils', nix_sysfsutils),
+  ('syslinux', nix_syslinux),
   ('sysprof', nix_sysprof),
   ('system-fileio', nix_system_fileio),
   ('system-filepath', nix_system_filepath),

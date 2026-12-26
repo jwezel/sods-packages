@@ -72930,17 +72930,89 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_iptsd"
   },
+  "iptstate": {
+    "attr": "iptstate",
+    "module": "nix_iptstate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iptstate"
+  },
+  "iptvnator": {
+    "attr": "iptvnator",
+    "module": "nix_iptvnator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iptvnator"
+  },
+  "ipu6-camera-bins": {
+    "attr": "ipu6-camera-bins",
+    "module": "nix_ipu6_camera_bins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipu6_camera_bins"
+  },
+  "ipu6-camera-hal": {
+    "attr": "ipu6-camera-hal",
+    "module": "nix_ipu6_camera_hal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipu6_camera_hal"
+  },
+  "ipu6ep-camera-hal": {
+    "attr": "ipu6ep-camera-hal",
+    "module": "nix_ipu6ep_camera_hal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipu6ep_camera_hal"
+  },
+  "ipu6epmtl-camera-hal": {
+    "attr": "ipu6epmtl-camera-hal",
+    "module": "nix_ipu6epmtl_camera_hal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipu6epmtl_camera_hal"
+  },
+  "ipu7-camera-bins": {
+    "attr": "ipu7-camera-bins",
+    "module": "nix_ipu7_camera_bins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipu7_camera_bins"
+  },
+  "ipu75xa-camera-hal": {
+    "attr": "ipu75xa-camera-hal",
+    "module": "nix_ipu75xa_camera_hal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipu75xa_camera_hal"
+  },
+  "ipu7x-camera-hal": {
+    "attr": "ipu7x-camera-hal",
+    "module": "nix_ipu7x_camera_hal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipu7x_camera_hal"
+  },
   "iputils": {
-    "attr": "dependency:/nix/store/1wxcvns1d3ym9s0hw372m2h8dsr08b46-iputils-20250605.drv",
+    "attr": "iputils",
     "module": "nix_iputils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_iputils"
   },
+  "ipv6calc": {
+    "attr": "ipv6calc",
+    "module": "nix_ipv6calc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipv6calc"
+  },
+  "ipvsadm": {
+    "attr": "ipvsadm",
+    "module": "nix_ipvsadm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipvsadm"
+  },
   "ipw2200-firmware": {
-    "attr": "intel2200BGFirmware",
+    "attr": "ipw2200-firmware",
     "module": "nix_ipw2200_firmware",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ipw2200_firmware"
+  },
+  "ipxe": {
+    "attr": "ipxe",
+    "module": "nix_ipxe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipxe"
   },
   "ipykernel": {
     "attr": "dependency:/nix/store/mkkb43zkd4sd19yf3n1jz4xn5a32lgdj-python3.14-ipykernel-7.3.0.drv",
@@ -72972,11 +73044,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ipywidgets"
   },
+  "iqtree": {
+    "attr": "iqtree",
+    "module": "nix_iqtree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iqtree"
+  },
+  "ir-standard-fonts": {
+    "attr": "ir-standard-fonts",
+    "module": "nix_ir_standard_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ir_standard_fonts"
+  },
+  "ir.lv2": {
+    "attr": "ir-lv2",
+    "module": "nix_ir_lv2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ir_lv2"
+  },
   "irc-core": {
     "attr": "dependency:/nix/store/5m115060df4zy8wj5lh6vm8dgj5bzvrh-irc-core-2.13.drv",
     "module": "nix_irc_core",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_irc_core"
+  },
+  "irccat": {
+    "attr": "irccat",
+    "module": "nix_irccat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_irccat"
+  },
+  "irccloud": {
+    "attr": "irccloud",
+    "module": "nix_irccloud",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_irccloud"
+  },
+  "ircd-hybrid": {
+    "aliases": [
+      "ircdHybrid"
+    ],
+    "attr": "ircd-hybrid",
+    "module": "nix_ircd_hybrid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ircd_hybrid"
+  },
+  "ircdog": {
+    "attr": "ircdog",
+    "module": "nix_ircdog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ircdog"
+  },
+  "iredis": {
+    "attr": "iredis",
+    "module": "nix_iredis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iredis"
+  },
+  "irker": {
+    "attr": "irker",
+    "module": "nix_irker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_irker"
+  },
+  "iro": {
+    "attr": "iro",
+    "module": "nix_iro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iro"
   },
   "isa-l": {
     "attr": "dependency:/nix/store/s3b6dl1dhazmyayiykn1nbn490p803md-isa-l-2.32.1.drv",
@@ -75854,6 +75989,12 @@
     "module": "nix_libiscsi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libiscsi"
+  },
+  "libisoburn": {
+    "attr": "dependency:/nix/store/0cg282ysqqsz4fp2x1cdkp57csr7w8zb-libisoburn-1.5.8.pl02.drv",
+    "module": "nix_libisoburn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libisoburn"
   },
   "libisofs": {
     "attr": "dependency:/nix/store/0ba0jzirnk7a0vjmwnk2qr94ziy20dnv-libisofs-1.5.8.pl02.drv",
@@ -89705,6 +89846,12 @@
     "module": "nix_sysfsutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sysfsutils"
+  },
+  "syslinux": {
+    "attr": "dependency:/nix/store/x8k04v6xiyh22yxyn2xh5p9x479ybrjs-syslinux-6.04-pre2-unstable-2019-02-07.drv",
+    "module": "nix_syslinux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syslinux"
   },
   "sysprof": {
     "attr": "dependency:/nix/store/ahmxwzwblpp8cmhsyxd4hf5jxba3q15d-sysprof-51.0.drv",
