@@ -5570,6 +5570,7 @@ from sods_packages.imported.nix_cocoon import nix_cocoon
 from sods_packages.imported.nix_cod import nix_cod
 from sods_packages.imported.nix_codd import nix_codd
 from sods_packages.imported.nix_code import nix_code
+from sods_packages.imported.nix_code_cursor_fhs import nix_code_cursor_fhs
 from sods_packages.imported.nix_code_maat import nix_code_maat
 from sods_packages.imported.nix_code_minimap import nix_code_minimap
 from sods_packages.imported.nix_code_nautilus import nix_code_nautilus
@@ -21806,6 +21807,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cod', nix_cod),
   ('codd', nix_codd),
   ('code', nix_code),
+  ('code-cursor-fhs', nix_code_cursor_fhs),
   ('code-maat', nix_code_maat),
   ('code-minimap', nix_code_minimap),
   ('code-nautilus', nix_code_nautilus),
