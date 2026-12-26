@@ -12197,6 +12197,7 @@ from sods_packages.imported.nix_jbig2enc import nix_jbig2enc
 from sods_packages.imported.nix_jbigkit import nix_jbigkit
 from sods_packages.imported.nix_jbofihe import nix_jbofihe
 from sods_packages.imported.nix_jboss_as import nix_jboss_as
+from sods_packages.imported.nix_jboss_mysql_jdbc import nix_jboss_mysql_jdbc
 from sods_packages.imported.nix_jbrowse import nix_jbrowse
 from sods_packages.imported.nix_jc import nix_jc
 from sods_packages.imported.nix_jc303 import nix_jc303
@@ -27915,6 +27916,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jbigkit', nix_jbigkit),
   ('jbofihe', nix_jbofihe),
   ('jboss-as', nix_jboss_as),
+  ('jboss-mysql-jdbc', nix_jboss_mysql_jdbc),
   ('jbrowse', nix_jbrowse),
   ('jc', nix_jc),
   ('jc303', nix_jc303),

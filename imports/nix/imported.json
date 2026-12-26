@@ -74751,6 +74751,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jboss_as"
   },
+  "jboss-mysql-jdbc": {
+    "attr": "jboss_mysql_jdbc",
+    "module": "nix_jboss_mysql_jdbc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jboss_mysql_jdbc"
+  },
   "jbrowse": {
     "attr": "jbrowse",
     "module": "nix_jbrowse",
