@@ -81306,17 +81306,152 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kube_router"
   },
+  "kube-score": {
+    "attr": "kube-score",
+    "module": "nix_kube_score",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kube_score"
+  },
+  "kube-state-metrics": {
+    "attr": "kube-state-metrics",
+    "module": "nix_kube_state_metrics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kube_state_metrics"
+  },
+  "kubeaudit": {
+    "attr": "kubeaudit",
+    "module": "nix_kubeaudit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubeaudit"
+  },
+  "kubebuilder": {
+    "attr": "kubebuilder",
+    "module": "nix_kubebuilder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubebuilder"
+  },
+  "kubecfg": {
+    "attr": "kubecfg",
+    "module": "nix_kubecfg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubecfg"
+  },
+  "kubeclarity": {
+    "attr": "kubeclarity",
+    "module": "nix_kubeclarity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubeclarity"
+  },
+  "kubecm": {
+    "attr": "kubecm",
+    "module": "nix_kubecm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubecm"
+  },
+  "kubecolor": {
+    "attr": "kubecolor",
+    "module": "nix_kubecolor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubecolor"
+  },
+  "kubeconform": {
+    "attr": "kubeconform",
+    "module": "nix_kubeconform",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubeconform"
+  },
   "kubectl": {
-    "attr": "dependency:/nix/store/l77c2lpafnrvbphnzdjqwcw4laxzghjd-kubectl-1.37.4.drv",
+    "aliases": [
+      "kubectl-convert"
+    ],
+    "attr": "kubectl",
     "module": "nix_kubectl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kubectl"
   },
+  "kubectl-ai": {
+    "attr": "kubectl-ai",
+    "module": "nix_kubectl_ai",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_ai"
+  },
+  "kubectl-cnpg": {
+    "attr": "kubectl-cnpg",
+    "module": "nix_kubectl_cnpg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_cnpg"
+  },
+  "kubectl-df-pv": {
+    "attr": "kubectl-df-pv",
+    "module": "nix_kubectl_df_pv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_df_pv"
+  },
+  "kubectl-doctor": {
+    "attr": "kubectl-doctor",
+    "module": "nix_kubectl_doctor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_doctor"
+  },
+  "kubectl-evict-pod": {
+    "attr": "kubectl-evict-pod",
+    "module": "nix_kubectl_evict_pod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_evict_pod"
+  },
+  "kubectl-example": {
+    "attr": "kubectl-example",
+    "module": "nix_kubectl_example",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_example"
+  },
+  "kubectl-explore": {
+    "attr": "kubectl-explore",
+    "module": "nix_kubectl_explore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_explore"
+  },
+  "kubectl-gadget": {
+    "attr": "kubectl-gadget",
+    "module": "nix_kubectl_gadget",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_gadget"
+  },
+  "kubectl-graph": {
+    "attr": "kubectl-graph",
+    "module": "nix_kubectl_graph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_graph"
+  },
+  "kubectl-images": {
+    "attr": "kubectl-images",
+    "module": "nix_kubectl_images",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_images"
+  },
+  "kubectl-kcl": {
+    "attr": "kubectl-kcl",
+    "module": "nix_kubectl_kcl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_kcl"
+  },
+  "kubectl-klock": {
+    "attr": "kubectl-klock",
+    "module": "nix_kubectl_klock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_klock"
+  },
   "kubectl-ktop": {
-    "attr": "ktop",
+    "attr": "kubectl-ktop",
     "module": "nix_kubectl_ktop",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kubectl_ktop"
+  },
+  "kubectl-linstor": {
+    "attr": "kubectl-linstor",
+    "module": "nix_kubectl_linstor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubectl_linstor"
   },
   "kubernetes-helm": {
     "attr": "dependency:/nix/store/2pkpxdcnzpfi7qx9iy91622sh8gd2wpn-kubernetes-helm-4.3.3.drv",

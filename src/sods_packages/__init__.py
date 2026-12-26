@@ -13257,8 +13257,30 @@ from sods_packages.imported.nix_kube_linter import nix_kube_linter
 from sods_packages.imported.nix_kube_prompt import nix_kube_prompt
 from sods_packages.imported.nix_kube_review import nix_kube_review
 from sods_packages.imported.nix_kube_router import nix_kube_router
+from sods_packages.imported.nix_kube_score import nix_kube_score
+from sods_packages.imported.nix_kube_state_metrics import nix_kube_state_metrics
+from sods_packages.imported.nix_kubeaudit import nix_kubeaudit
+from sods_packages.imported.nix_kubebuilder import nix_kubebuilder
+from sods_packages.imported.nix_kubecfg import nix_kubecfg
+from sods_packages.imported.nix_kubeclarity import nix_kubeclarity
+from sods_packages.imported.nix_kubecm import nix_kubecm
+from sods_packages.imported.nix_kubecolor import nix_kubecolor
+from sods_packages.imported.nix_kubeconform import nix_kubeconform
 from sods_packages.imported.nix_kubectl import nix_kubectl
+from sods_packages.imported.nix_kubectl_ai import nix_kubectl_ai
+from sods_packages.imported.nix_kubectl_cnpg import nix_kubectl_cnpg
+from sods_packages.imported.nix_kubectl_df_pv import nix_kubectl_df_pv
+from sods_packages.imported.nix_kubectl_doctor import nix_kubectl_doctor
+from sods_packages.imported.nix_kubectl_evict_pod import nix_kubectl_evict_pod
+from sods_packages.imported.nix_kubectl_example import nix_kubectl_example
+from sods_packages.imported.nix_kubectl_explore import nix_kubectl_explore
+from sods_packages.imported.nix_kubectl_gadget import nix_kubectl_gadget
+from sods_packages.imported.nix_kubectl_graph import nix_kubectl_graph
+from sods_packages.imported.nix_kubectl_images import nix_kubectl_images
+from sods_packages.imported.nix_kubectl_kcl import nix_kubectl_kcl
+from sods_packages.imported.nix_kubectl_klock import nix_kubectl_klock
 from sods_packages.imported.nix_kubectl_ktop import nix_kubectl_ktop
+from sods_packages.imported.nix_kubectl_linstor import nix_kubectl_linstor
 from sods_packages.imported.nix_kubernetes_helm import nix_kubernetes_helm
 from sods_packages.imported.nix_kunitconversion import nix_kunitconversion
 from sods_packages.imported.nix_kuserfeedback import nix_kuserfeedback
@@ -30023,8 +30045,30 @@ PACKAGES: Map[str, Package] = Map([
   ('kube-prompt', nix_kube_prompt),
   ('kube-review', nix_kube_review),
   ('kube-router', nix_kube_router),
+  ('kube-score', nix_kube_score),
+  ('kube-state-metrics', nix_kube_state_metrics),
+  ('kubeaudit', nix_kubeaudit),
+  ('kubebuilder', nix_kubebuilder),
+  ('kubecfg', nix_kubecfg),
+  ('kubeclarity', nix_kubeclarity),
+  ('kubecm', nix_kubecm),
+  ('kubecolor', nix_kubecolor),
+  ('kubeconform', nix_kubeconform),
   ('kubectl', nix_kubectl),
+  ('kubectl-ai', nix_kubectl_ai),
+  ('kubectl-cnpg', nix_kubectl_cnpg),
+  ('kubectl-df-pv', nix_kubectl_df_pv),
+  ('kubectl-doctor', nix_kubectl_doctor),
+  ('kubectl-evict-pod', nix_kubectl_evict_pod),
+  ('kubectl-example', nix_kubectl_example),
+  ('kubectl-explore', nix_kubectl_explore),
+  ('kubectl-gadget', nix_kubectl_gadget),
+  ('kubectl-graph', nix_kubectl_graph),
+  ('kubectl-images', nix_kubectl_images),
+  ('kubectl-kcl', nix_kubectl_kcl),
+  ('kubectl-klock', nix_kubectl_klock),
   ('kubectl-ktop', nix_kubectl_ktop),
+  ('kubectl-linstor', nix_kubectl_linstor),
   ('kubernetes-helm', nix_kubernetes_helm),
   ('kunitconversion', nix_kunitconversion),
   ('kuserfeedback', nix_kuserfeedback),
