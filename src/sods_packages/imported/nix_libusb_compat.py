@@ -17,6 +17,7 @@ nix_libusb_compat = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_libusb,

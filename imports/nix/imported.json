@@ -76259,6 +76259,9 @@
     "variable": "nix_joomscan"
   },
   "joplin-cli": {
+    "aliases": [
+      "joplin"
+    ],
     "attr": "joplin-cli",
     "module": "nix_joplin_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -76523,16 +76526,52 @@
     "variable": "nix_jreleaser_cli"
   },
   "jrl-cmakemodules": {
-    "attr": "dependency:/nix/store/3d2dvcg6ixic0p3x5ii88dag12zrbb6w-jrl-cmakemodules-2.4.0.drv",
+    "attr": "jrl-cmakemodules",
     "module": "nix_jrl_cmakemodules",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jrl_cmakemodules"
+  },
+  "jrl-cmakemodules-scripts": {
+    "attr": "jrl-cmakemodules-scripts",
+    "module": "nix_jrl_cmakemodules_scripts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jrl_cmakemodules_scripts"
+  },
+  "jrnl": {
+    "attr": "jrnl",
+    "module": "nix_jrnl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jrnl"
+  },
+  "jrsonnet": {
+    "attr": "jrsonnet",
+    "module": "nix_jrsonnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jrsonnet"
+  },
+  "jruby": {
+    "attr": "jruby",
+    "module": "nix_jruby",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jruby"
+  },
+  "js-beautify": {
+    "attr": "js-beautify",
+    "module": "nix_js_beautify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_js_beautify"
   },
   "js-chart": {
     "attr": "dependency:/nix/store/kwxm7m85wgjqirifg49ak08agn6ipcka-js-chart-2.9.4.1.drv",
     "module": "nix_js_chart",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_js_chart"
+  },
+  "js8call": {
+    "attr": "js8call",
+    "module": "nix_js8call",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_js8call"
   },
   "js_of_ocaml": {
     "attr": "dependency:/nix/store/5bxas3sis4p3n6p1gpdzi1zg1yksb2hx-ocaml5.5.2-js_of_ocaml-6.5.0.drv",
@@ -76553,10 +76592,46 @@
     "variable": "nix_js_of_ocaml_ppx"
   },
   "jsbeautifier": {
-    "attr": "dependency:/nix/store/761q35ibvadgdjl95jfs5r2fxfm364v9-python3.14-jsbeautifier-1.15.4.drv",
+    "attr": "jsbeautifier",
     "module": "nix_jsbeautifier",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jsbeautifier"
+  },
+  "jsdoc": {
+    "attr": "jsdoc",
+    "module": "nix_jsdoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jsdoc"
+  },
+  "jshint": {
+    "attr": "jshint",
+    "module": "nix_jshint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jshint"
+  },
+  "jshon": {
+    "attr": "jshon",
+    "module": "nix_jshon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jshon"
+  },
+  "jsign": {
+    "attr": "jsign",
+    "module": "nix_jsign",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jsign"
+  },
+  "jsluice": {
+    "attr": "jsluice",
+    "module": "nix_jsluice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jsluice"
+  },
+  "jsmn": {
+    "attr": "jsmn",
+    "module": "nix_jsmn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jsmn"
   },
   "json": {
     "attr": "dependency:/nix/store/8fv9cxnnjxxkay37dlxjlc0l1vdqdpqk-json-0.11.drv",
@@ -76570,11 +76645,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_json_c"
   },
+  "json-diff": {
+    "attr": "json-diff",
+    "module": "nix_json_diff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_json_diff"
+  },
+  "json-fortran": {
+    "attr": "json-fortran",
+    "module": "nix_json_fortran",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_json_fortran"
+  },
   "json-glib": {
-    "attr": "dependency:/nix/store/v2vdn56dh8s0f29pbg1rfwvgv8p8v66y-json-glib-1.10.8.drv",
+    "attr": "json-glib",
     "module": "nix_json_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_json_glib"
+  },
+  "json-patch": {
+    "attr": "json-patch",
+    "module": "nix_json_patch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_json_patch"
+  },
+  "json-plot": {
+    "attr": "json-plot",
+    "module": "nix_json_plot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_json_plot"
+  },
+  "json-repair": {
+    "attr": "json-repair",
+    "module": "nix_json_repair",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_json_repair"
+  },
+  "json-schema-catalog-rs": {
+    "attr": "json-schema-catalog-rs",
+    "module": "nix_json_schema_catalog_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_json_schema_catalog_rs"
+  },
+  "json-schema-for-humans": {
+    "attr": "json-schema-for-humans",
+    "module": "nix_json_schema_for_humans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_json_schema_for_humans"
+  },
+  "json-server": {
+    "attr": "json-server",
+    "module": "nix_json_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_json_server"
+  },
+  "json-sort": {
+    "attr": "json-sort",
+    "module": "nix_json_sort",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_json_sort"
   },
   "json.cpp": {
     "attr": "jart-jsoncpp",

@@ -13,9 +13,8 @@ from sods.pkgs import bash
 from sods_packages.imported.nix_cppad import nix_cppad
 from sods_packages.imported.nix_matio import nix_matio
 from sods_packages.imported.nix_numpy import nix_numpy
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_nanobind import nix_nanobind
-from sods_packages.imported.nix_catch2 import nix_catch2
+from sods_packages.imported.nix_catch2_3_16_1 import nix_catch2_3_16_1
 from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_jrl_cmakemodules = package(
@@ -39,9 +38,8 @@ nix_jrl_cmakemodules = package(
     nix_cppad,
     nix_matio,
     nix_numpy,
-    nix_cmake,
     nix_nanobind,
-    nix_catch2,
+    nix_catch2_3_16_1,
     nix_pytest,
   ),
   impure_host_toolchain=True,

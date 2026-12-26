@@ -12491,14 +12491,35 @@ from sods_packages.imported.nix_jqp import nix_jqp
 from sods_packages.imported.nix_jquake import nix_jquake
 from sods_packages.imported.nix_jreleaser_cli import nix_jreleaser_cli
 from sods_packages.imported.nix_jrl_cmakemodules import nix_jrl_cmakemodules
+from sods_packages.imported.nix_jrl_cmakemodules_scripts import nix_jrl_cmakemodules_scripts
+from sods_packages.imported.nix_jrnl import nix_jrnl
+from sods_packages.imported.nix_jrsonnet import nix_jrsonnet
+from sods_packages.imported.nix_jruby import nix_jruby
+from sods_packages.imported.nix_js_beautify import nix_js_beautify
 from sods_packages.imported.nix_js_chart import nix_js_chart
+from sods_packages.imported.nix_js8call import nix_js8call
 from sods_packages.imported.nix_js_of_ocaml import nix_js_of_ocaml
 from sods_packages.imported.nix_js_of_ocaml_compiler import nix_js_of_ocaml_compiler
 from sods_packages.imported.nix_js_of_ocaml_ppx import nix_js_of_ocaml_ppx
 from sods_packages.imported.nix_jsbeautifier import nix_jsbeautifier
+from sods_packages.imported.nix_jsdoc import nix_jsdoc
+from sods_packages.imported.nix_jshint import nix_jshint
+from sods_packages.imported.nix_jshon import nix_jshon
+from sods_packages.imported.nix_jsign import nix_jsign
+from sods_packages.imported.nix_jsluice import nix_jsluice
+from sods_packages.imported.nix_jsmn import nix_jsmn
 from sods_packages.imported.nix_json import nix_json
 from sods_packages.imported.nix_json_c import nix_json_c
+from sods_packages.imported.nix_json_diff import nix_json_diff
+from sods_packages.imported.nix_json_fortran import nix_json_fortran
 from sods_packages.imported.nix_json_glib import nix_json_glib
+from sods_packages.imported.nix_json_patch import nix_json_patch
+from sods_packages.imported.nix_json_plot import nix_json_plot
+from sods_packages.imported.nix_json_repair import nix_json_repair
+from sods_packages.imported.nix_json_schema_catalog_rs import nix_json_schema_catalog_rs
+from sods_packages.imported.nix_json_schema_for_humans import nix_json_schema_for_humans
+from sods_packages.imported.nix_json_server import nix_json_server
+from sods_packages.imported.nix_json_sort import nix_json_sort
 from sods_packages.imported.nix_json_cpp import nix_json_cpp
 from sods_packages.imported.nix_jsoncons import nix_jsoncons
 from sods_packages.imported.nix_jsoncpp import nix_jsoncpp
@@ -28504,14 +28525,35 @@ PACKAGES: Map[str, Package] = Map([
   ('jquake', nix_jquake),
   ('jreleaser-cli', nix_jreleaser_cli),
   ('jrl-cmakemodules', nix_jrl_cmakemodules),
+  ('jrl-cmakemodules-scripts', nix_jrl_cmakemodules_scripts),
+  ('jrnl', nix_jrnl),
+  ('jrsonnet', nix_jrsonnet),
+  ('jruby', nix_jruby),
+  ('js-beautify', nix_js_beautify),
   ('js-chart', nix_js_chart),
+  ('js8call', nix_js8call),
   ('js_of_ocaml', nix_js_of_ocaml),
   ('js_of_ocaml-compiler', nix_js_of_ocaml_compiler),
   ('js_of_ocaml-ppx', nix_js_of_ocaml_ppx),
   ('jsbeautifier', nix_jsbeautifier),
+  ('jsdoc', nix_jsdoc),
+  ('jshint', nix_jshint),
+  ('jshon', nix_jshon),
+  ('jsign', nix_jsign),
+  ('jsluice', nix_jsluice),
+  ('jsmn', nix_jsmn),
   ('json', nix_json),
   ('json-c', nix_json_c),
+  ('json-diff', nix_json_diff),
+  ('json-fortran', nix_json_fortran),
   ('json-glib', nix_json_glib),
+  ('json-patch', nix_json_patch),
+  ('json-plot', nix_json_plot),
+  ('json-repair', nix_json_repair),
+  ('json-schema-catalog-rs', nix_json_schema_catalog_rs),
+  ('json-schema-for-humans', nix_json_schema_for_humans),
+  ('json-server', nix_json_server),
+  ('json-sort', nix_json_sort),
   ('json.cpp', nix_json_cpp),
   ('jsoncons', nix_jsoncons),
   ('jsoncpp', nix_jsoncpp),

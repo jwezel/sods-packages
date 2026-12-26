@@ -10,8 +10,6 @@ from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_docutils import nix_docutils
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_json_glib = package(
   name='json-glib',
@@ -30,8 +28,6 @@ nix_json_glib = package(
     nix_glib,
     nix_gi_docgen,
     nix_docutils,
-    nix_meson,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Library providing (de)serialization support for the JavaScript Object Notation (JSON) format',
