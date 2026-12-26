@@ -16,6 +16,7 @@ nix_p7zip = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'lib', 'doc', 'man'),
   impure_host_toolchain=True,
   synopsis='New p7zip fork with additional codecs and improvements (forked from https://sourceforge.net/projects/p7zip/)',

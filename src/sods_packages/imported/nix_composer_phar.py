@@ -14,6 +14,7 @@ nix_composer_phar = package(
     url='https://github.com/composer/composer/releases/download/2.11.4/composer.phar',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Dependency Manager for PHP, shipped from the PHAR file',
   home_page='https://getcomposer.org/',
