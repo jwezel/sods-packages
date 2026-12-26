@@ -10128,6 +10128,7 @@ from sods_packages.imported.nix_graphicsmagick_imagemagick_compat import nix_gra
 from sods_packages.imported.nix_graphify import nix_graphify
 from sods_packages.imported.nix_graphinder import nix_graphinder
 from sods_packages.imported.nix_graphite import nix_graphite
+from sods_packages.imported.nix_graphite_cli import nix_graphite_cli
 from sods_packages.imported.nix_graphite_cursors import nix_graphite_cursors
 from sods_packages.imported.nix_graphite_gtk_theme import nix_graphite_gtk_theme
 from sods_packages.imported.nix_graphite2 import nix_graphite2
@@ -24491,6 +24492,7 @@ PACKAGES: Map[str, Package] = Map([
   ('graphify', nix_graphify),
   ('graphinder', nix_graphinder),
   ('graphite', nix_graphite),
+  ('graphite-cli', nix_graphite_cli),
   ('graphite-cursors', nix_graphite_cursors),
   ('graphite-gtk-theme', nix_graphite_gtk_theme),
   ('graphite2', nix_graphite2),

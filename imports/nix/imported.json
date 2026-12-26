@@ -62097,6 +62097,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_graphite"
   },
+  "graphite-cli": {
+    "attr": "graphite-cli",
+    "module": "nix_graphite_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_graphite_cli"
+  },
   "graphite-cursors": {
     "attr": "graphite-cursors",
     "module": "nix_graphite_cursors",
