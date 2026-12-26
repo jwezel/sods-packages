@@ -67833,8 +67833,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_httpdirfs"
   },
+  "httpdump": {
+    "attr": "httpdump",
+    "module": "nix_httpdump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httpdump"
+  },
+  "httpie": {
+    "attr": "httpie",
+    "module": "nix_httpie",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httpie"
+  },
+  "httpie-desktop": {
+    "attr": "httpie-desktop",
+    "module": "nix_httpie_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httpie_desktop"
+  },
+  "httping": {
+    "attr": "httping",
+    "module": "nix_httping",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httping"
+  },
+  "httplab": {
+    "attr": "httplab",
+    "module": "nix_httplab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httplab"
+  },
   "httplib": {
-    "attr": "dependency:/nix/store/6plq6f7xfy3j8q1kzjpdmd4ad2gvvs3l-httplib-0.66.0.drv",
+    "attr": "httplib",
     "module": "nix_httplib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_httplib"
@@ -67851,11 +67881,53 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_httplib2"
   },
+  "httpref": {
+    "attr": "httpref",
+    "module": "nix_httpref",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httpref"
+  },
   "httpretty": {
     "attr": "dependency:/nix/store/y8h58i6mw8g329bn8byzkdk6q909jg2v-python3.14-httpretty-1.1.4.drv",
     "module": "nix_httpretty",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_httpretty"
+  },
+  "httprobe": {
+    "attr": "httprobe",
+    "module": "nix_httprobe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httprobe"
+  },
+  "https-dns-proxy": {
+    "attr": "https-dns-proxy",
+    "module": "nix_https_dns_proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_https_dns_proxy"
+  },
+  "httpstat": {
+    "attr": "httpstat",
+    "module": "nix_httpstat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httpstat"
+  },
+  "httptap": {
+    "attr": "httptap",
+    "module": "nix_httptap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httptap"
+  },
+  "httptoolkit": {
+    "attr": "httptoolkit",
+    "module": "nix_httptoolkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httptoolkit"
+  },
+  "httptoolkit-server": {
+    "attr": "httptoolkit-server",
+    "module": "nix_httptoolkit_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httptoolkit_server"
   },
   "httptools": {
     "attr": "dependency:/nix/store/hj9rv9a8p0jlniq563a29x9x77q1j2q1-python3.14-httptools-0.8.0.drv",
@@ -67863,14 +67935,26 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_httptools"
   },
+  "httptunnel": {
+    "attr": "httptunnel",
+    "module": "nix_httptunnel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httptunnel"
+  },
   "httpun-types": {
     "attr": "dependency:/nix/store/y99xhfqahks9zh3glmc4kk8n2wjp34cg-ocaml5.5.2-httpun-types-0.2.0.drv",
     "module": "nix_httpun_types",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_httpun_types"
   },
+  "httpunit": {
+    "attr": "httpunit",
+    "module": "nix_httpunit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httpunit"
+  },
   "httpx": {
-    "attr": "dependency:/nix/store/i069hzpajsmjrg24nd7zcr8xgz78r0vp-python3.14-httpx-0.28.1.drv",
+    "attr": "httpx",
     "module": "nix_httpx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_httpx"
@@ -67892,6 +67976,60 @@
     "module": "nix_httpx2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_httpx2"
+  },
+  "httpy-cli": {
+    "attr": "httpy-cli",
+    "module": "nix_httpy_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httpy_cli"
+  },
+  "httpyac": {
+    "attr": "httpyac",
+    "module": "nix_httpyac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httpyac"
+  },
+  "httrack": {
+    "attr": "httrack",
+    "module": "nix_httrack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httrack"
+  },
+  "httraqt": {
+    "attr": "httraqt",
+    "module": "nix_httraqt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httraqt"
+  },
+  "hub": {
+    "attr": "hub",
+    "module": "nix_hub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hub"
+  },
+  "hubble": {
+    "attr": "hubble",
+    "module": "nix_hubble",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hubble"
+  },
+  "hubot-sans": {
+    "attr": "hubot-sans",
+    "module": "nix_hubot_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hubot_sans"
+  },
+  "hubstaff": {
+    "attr": "hubstaff",
+    "module": "nix_hubstaff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hubstaff"
+  },
+  "hue-cli": {
+    "attr": "hue-cli",
+    "module": "nix_hue_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hue_cli"
   },
   "humanfriendly": {
     "attr": "dependency:/nix/store/9jwgg3zvm6axas2fkqpa45f5hc89dbdh-python3.14-humanfriendly-10.0.drv",

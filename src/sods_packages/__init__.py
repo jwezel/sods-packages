@@ -11064,16 +11064,39 @@ from sods_packages.imported.nix_httpbin import nix_httpbin
 from sods_packages.imported.nix_httpcore import nix_httpcore
 from sods_packages.imported.nix_httpcore2 import nix_httpcore2
 from sods_packages.imported.nix_httpdirfs import nix_httpdirfs
+from sods_packages.imported.nix_httpdump import nix_httpdump
+from sods_packages.imported.nix_httpie import nix_httpie
+from sods_packages.imported.nix_httpie_desktop import nix_httpie_desktop
+from sods_packages.imported.nix_httping import nix_httping
+from sods_packages.imported.nix_httplab import nix_httplab
 from sods_packages.imported.nix_httplib import nix_httplib
 from sods_packages.imported.nix_httplib_0_30_2 import nix_httplib_0_30_2
 from sods_packages.imported.nix_httplib2 import nix_httplib2
+from sods_packages.imported.nix_httpref import nix_httpref
 from sods_packages.imported.nix_httpretty import nix_httpretty
+from sods_packages.imported.nix_httprobe import nix_httprobe
+from sods_packages.imported.nix_https_dns_proxy import nix_https_dns_proxy
+from sods_packages.imported.nix_httpstat import nix_httpstat
+from sods_packages.imported.nix_httptap import nix_httptap
+from sods_packages.imported.nix_httptoolkit import nix_httptoolkit
+from sods_packages.imported.nix_httptoolkit_server import nix_httptoolkit_server
 from sods_packages.imported.nix_httptools import nix_httptools
+from sods_packages.imported.nix_httptunnel import nix_httptunnel
 from sods_packages.imported.nix_httpun_types import nix_httpun_types
+from sods_packages.imported.nix_httpunit import nix_httpunit
 from sods_packages.imported.nix_httpx import nix_httpx
 from sods_packages.imported.nix_httpx_aiohttp import nix_httpx_aiohttp
 from sods_packages.imported.nix_httpx_sse import nix_httpx_sse
 from sods_packages.imported.nix_httpx2 import nix_httpx2
+from sods_packages.imported.nix_httpy_cli import nix_httpy_cli
+from sods_packages.imported.nix_httpyac import nix_httpyac
+from sods_packages.imported.nix_httrack import nix_httrack
+from sods_packages.imported.nix_httraqt import nix_httraqt
+from sods_packages.imported.nix_hub import nix_hub
+from sods_packages.imported.nix_hubble import nix_hubble
+from sods_packages.imported.nix_hubot_sans import nix_hubot_sans
+from sods_packages.imported.nix_hubstaff import nix_hubstaff
+from sods_packages.imported.nix_hue_cli import nix_hue_cli
 from sods_packages.imported.nix_humanfriendly import nix_humanfriendly
 from sods_packages.imported.nix_humanity_icon_theme import nix_humanity_icon_theme
 from sods_packages.imported.nix_humanize import nix_humanize
@@ -25625,16 +25648,39 @@ PACKAGES: Map[str, Package] = Map([
   ('httpcore', nix_httpcore),
   ('httpcore2', nix_httpcore2),
   ('httpdirfs', nix_httpdirfs),
+  ('httpdump', nix_httpdump),
+  ('httpie', nix_httpie),
+  ('httpie-desktop', nix_httpie_desktop),
+  ('httping', nix_httping),
+  ('httplab', nix_httplab),
   ('httplib', nix_httplib),
   ('httplib-0.30.2', nix_httplib_0_30_2),
   ('httplib2', nix_httplib2),
+  ('httpref', nix_httpref),
   ('httpretty', nix_httpretty),
+  ('httprobe', nix_httprobe),
+  ('https-dns-proxy', nix_https_dns_proxy),
+  ('httpstat', nix_httpstat),
+  ('httptap', nix_httptap),
+  ('httptoolkit', nix_httptoolkit),
+  ('httptoolkit-server', nix_httptoolkit_server),
   ('httptools', nix_httptools),
+  ('httptunnel', nix_httptunnel),
   ('httpun-types', nix_httpun_types),
+  ('httpunit', nix_httpunit),
   ('httpx', nix_httpx),
   ('httpx-aiohttp', nix_httpx_aiohttp),
   ('httpx-sse', nix_httpx_sse),
   ('httpx2', nix_httpx2),
+  ('httpy-cli', nix_httpy_cli),
+  ('httpyac', nix_httpyac),
+  ('httrack', nix_httrack),
+  ('httraqt', nix_httraqt),
+  ('hub', nix_hub),
+  ('hubble', nix_hubble),
+  ('hubot-sans', nix_hubot_sans),
+  ('hubstaff', nix_hubstaff),
+  ('hue-cli', nix_hue_cli),
   ('humanfriendly', nix_humanfriendly),
   ('humanity-icon-theme', nix_humanity_icon_theme),
   ('humanize', nix_humanize),
