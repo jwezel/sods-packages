@@ -781,6 +781,7 @@ from sods_packages.imported.nix_KDDockWidgets import nix_KDDockWidgets
 from sods_packages.imported.nix_KDSingleApplication import nix_KDSingleApplication
 from sods_packages.imported.nix_KeraLua import nix_KeraLua
 from sods_packages.imported.nix_KeraLua_1_4_9 import nix_KeraLua_1_4_9
+from sods_packages.imported.nix_KlipperScreen import nix_KlipperScreen
 from sods_packages.imported.nix_LNURL import nix_LNURL
 from sods_packages.imported.nix_LPCNet import nix_LPCNet
 from sods_packages.imported.nix_LWP_MediaTypes import nix_LWP_MediaTypes
@@ -11472,6 +11473,7 @@ from sods_packages.imported.nix_http_types import nix_http_types
 from sods_packages.imported.nix_http2 import nix_http2
 from sods_packages.imported.nix_http2tcp import nix_http2tcp
 from sods_packages.imported.nix_http3_ytproxy import nix_http3_ytproxy
+from sods_packages.imported.nix_httpauth import nix_httpauth
 from sods_packages.imported.nix_httpbin import nix_httpbin
 from sods_packages.imported.nix_httpcore import nix_httpcore
 from sods_packages.imported.nix_httpcore2 import nix_httpcore2
@@ -12980,8 +12982,28 @@ from sods_packages.imported.nix_kitops import nix_kitops
 from sods_packages.imported.nix_kitsas import nix_kitsas
 from sods_packages.imported.nix_kitti3 import nix_kitti3
 from sods_packages.imported.nix_kitty import nix_kitty
+from sods_packages.imported.nix_kitty_img import nix_kitty_img
+from sods_packages.imported.nix_kitty_themes import nix_kitty_themes
+from sods_packages.imported.nix_kittycad_kcl_lsp import nix_kittycad_kcl_lsp
+from sods_packages.imported.nix_kittysay import nix_kittysay
 from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
+from sods_packages.imported.nix_kiwix import nix_kiwix
+from sods_packages.imported.nix_kiwix_tools import nix_kiwix_tools
 from sods_packages.imported.nix_kjobwidgets import nix_kjobwidgets
+from sods_packages.imported.nix_kjv import nix_kjv
+from sods_packages.imported.nix_klassy import nix_klassy
+from sods_packages.imported.nix_klaus import nix_klaus
+from sods_packages.imported.nix_klavaro import nix_klavaro
+from sods_packages.imported.nix_klayout import nix_klayout
+from sods_packages.imported.nix_klee import nix_klee
+from sods_packages.imported.nix_klibc import nix_klibc
+from sods_packages.imported.nix_klick import nix_klick
+from sods_packages.imported.nix_klipper import nix_klipper
+from sods_packages.imported.nix_klipper_estimator import nix_klipper_estimator
+from sods_packages.imported.nix_klipper_firmware_mcu import nix_klipper_firmware_mcu
+from sods_packages.imported.nix_kloak import nix_kloak
+from sods_packages.imported.nix_klog import nix_klog
+from sods_packages.imported.nix_klog_rs import nix_klog_rs
 from sods_packages.imported.nix_kmod import nix_kmod
 from sods_packages.imported.nix_knewstuff import nix_knewstuff
 from sods_packages.imported.nix_knighttime import nix_knighttime
@@ -13347,6 +13369,7 @@ from sods_packages.imported.nix_libkate import nix_libkate
 from sods_packages.imported.nix_libkazv import nix_libkazv
 from sods_packages.imported.nix_libkexiv2 import nix_libkexiv2
 from sods_packages.imported.nix_libkeyfinder import nix_libkeyfinder
+from sods_packages.imported.nix_libkiwix import nix_libkiwix
 from sods_packages.imported.nix_libkrun import nix_libkrun
 from sods_packages.imported.nix_libkrunfw import nix_libkrunfw
 from sods_packages.imported.nix_libks import nix_libks
@@ -13956,6 +13979,7 @@ from sods_packages.imported.nix_miniaudio import nix_miniaudio
 from sods_packages.imported.nix_minica import nix_minica
 from sods_packages.imported.nix_minio import nix_minio
 from sods_packages.imported.nix_minisat import nix_minisat
+from sods_packages.imported.nix_minisat_2_2_1 import nix_minisat_2_2_1
 from sods_packages.imported.nix_ministream import nix_ministream
 from sods_packages.imported.nix_miniupnpc import nix_miniupnpc
 from sods_packages.imported.nix_miniz import nix_miniz
@@ -14095,6 +14119,7 @@ from sods_packages.imported.nix_mupdf import nix_mupdf
 from sods_packages.imported.nix_mupen64plus import nix_mupen64plus
 from sods_packages.imported.nix_musl import nix_musl
 from sods_packages.imported.nix_mustache import nix_mustache
+from sods_packages.imported.nix_mustache_4_1 import nix_mustache_4_1
 from sods_packages.imported.nix_mutagen import nix_mutagen
 from sods_packages.imported.nix_mutatormath import nix_mutatormath
 from sods_packages.imported.nix_mutest import nix_mutest
@@ -14480,6 +14505,7 @@ from sods_packages.imported.nix_otr import nix_otr
 from sods_packages.imported.nix_ots_python import nix_ots_python
 from sods_packages.imported.nix_ounit2 import nix_ounit2
 from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_outputcheck import nix_outputcheck
 from sods_packages.imported.nix_oxygen_icons import nix_oxygen_icons
 from sods_packages.imported.nix_p11_kit import nix_p11_kit
 from sods_packages.imported.nix_p7zip import nix_p7zip
@@ -15078,6 +15104,7 @@ from sods_packages.imported.nix_qt5compat import nix_qt5compat
 from sods_packages.imported.nix_qtbase import nix_qtbase
 from sods_packages.imported.nix_qtbase_6_12_1 import nix_qtbase_6_12_1
 from sods_packages.imported.nix_qtcharts import nix_qtcharts
+from sods_packages.imported.nix_qtcharts_5_15_19 import nix_qtcharts_5_15_19
 from sods_packages.imported.nix_qtconnectivity import nix_qtconnectivity
 from sods_packages.imported.nix_qtdatavis3d import nix_qtdatavis3d
 from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
@@ -15415,8 +15442,10 @@ from sods_packages.imported.nix_screen import nix_screen
 from sods_packages.imported.nix_scrypt import nix_scrypt
 from sods_packages.imported.nix_scrypt_0_9_4 import nix_scrypt_0_9_4
 from sods_packages.imported.nix_sd import nix_sd
+from sods_packages.imported.nix_sdbus import nix_sdbus
 from sods_packages.imported.nix_sdbus_cpp import nix_sdbus_cpp
 from sods_packages.imported.nix_sdbus_cpp_1_5_0 import nix_sdbus_cpp_1_5_0
+from sods_packages.imported.nix_sdbus_networkmanager import nix_sdbus_networkmanager
 from sods_packages.imported.nix_sdf_parse import nix_sdf_parse
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
@@ -15672,9 +15701,11 @@ from sods_packages.imported.nix_stem import nix_stem
 from sods_packages.imported.nix_stepcode import nix_stepcode
 from sods_packages.imported.nix_stevedore import nix_stevedore
 from sods_packages.imported.nix_stm_chans import nix_stm_chans
+from sods_packages.imported.nix_stm32flash import nix_stm32flash
 from sods_packages.imported.nix_stoken import nix_stoken
 from sods_packages.imported.nix_stops import nix_stops
 from sods_packages.imported.nix_stormlib import nix_stormlib
+from sods_packages.imported.nix_stp import nix_stp
 from sods_packages.imported.nix_strace import nix_strace
 from sods_packages.imported.nix_streaming import nix_streaming
 from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
@@ -17252,6 +17283,7 @@ PACKAGES: Map[str, Package] = Map([
   ('KDSingleApplication', nix_KDSingleApplication),
   ('KeraLua', nix_KeraLua),
   ('KeraLua-1.4.9', nix_KeraLua_1_4_9),
+  ('KlipperScreen', nix_KlipperScreen),
   ('LNURL', nix_LNURL),
   ('LPCNet', nix_LPCNet),
   ('LWP-MediaTypes', nix_LWP_MediaTypes),
@@ -27943,6 +27975,7 @@ PACKAGES: Map[str, Package] = Map([
   ('http2', nix_http2),
   ('http2tcp', nix_http2tcp),
   ('http3-ytproxy', nix_http3_ytproxy),
+  ('httpauth', nix_httpauth),
   ('httpbin', nix_httpbin),
   ('httpcore', nix_httpcore),
   ('httpcore2', nix_httpcore2),
@@ -29451,8 +29484,28 @@ PACKAGES: Map[str, Package] = Map([
   ('kitsas', nix_kitsas),
   ('kitti3', nix_kitti3),
   ('kitty', nix_kitty),
+  ('kitty-img', nix_kitty_img),
+  ('kitty-themes', nix_kitty_themes),
+  ('kittycad-kcl-lsp', nix_kittycad_kcl_lsp),
+  ('kittysay', nix_kittysay),
   ('kiwisolver', nix_kiwisolver),
+  ('kiwix', nix_kiwix),
+  ('kiwix-tools', nix_kiwix_tools),
   ('kjobwidgets', nix_kjobwidgets),
+  ('kjv', nix_kjv),
+  ('klassy', nix_klassy),
+  ('klaus', nix_klaus),
+  ('klavaro', nix_klavaro),
+  ('klayout', nix_klayout),
+  ('klee', nix_klee),
+  ('klibc', nix_klibc),
+  ('klick', nix_klick),
+  ('klipper', nix_klipper),
+  ('klipper-estimator', nix_klipper_estimator),
+  ('klipper-firmware-mcu', nix_klipper_firmware_mcu),
+  ('kloak', nix_kloak),
+  ('klog', nix_klog),
+  ('klog-rs', nix_klog_rs),
   ('kmod', nix_kmod),
   ('knewstuff', nix_knewstuff),
   ('knighttime', nix_knighttime),
@@ -29818,6 +29871,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libkazv', nix_libkazv),
   ('libkexiv2', nix_libkexiv2),
   ('libkeyfinder', nix_libkeyfinder),
+  ('libkiwix', nix_libkiwix),
   ('libkrun', nix_libkrun),
   ('libkrunfw', nix_libkrunfw),
   ('libks', nix_libks),
@@ -30427,6 +30481,7 @@ PACKAGES: Map[str, Package] = Map([
   ('minica', nix_minica),
   ('minio', nix_minio),
   ('minisat', nix_minisat),
+  ('minisat-2.2.1', nix_minisat_2_2_1),
   ('ministream', nix_ministream),
   ('miniupnpc', nix_miniupnpc),
   ('miniz', nix_miniz),
@@ -30566,6 +30621,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mupen64plus', nix_mupen64plus),
   ('musl', nix_musl),
   ('mustache', nix_mustache),
+  ('mustache-4.1', nix_mustache_4_1),
   ('mutagen', nix_mutagen),
   ('mutatormath', nix_mutatormath),
   ('mutest', nix_mutest),
@@ -30951,6 +31007,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ots-python', nix_ots_python),
   ('ounit2', nix_ounit2),
   ('outcome', nix_outcome),
+  ('outputcheck', nix_outputcheck),
   ('oxygen-icons', nix_oxygen_icons),
   ('p11-kit', nix_p11_kit),
   ('p7zip', nix_p7zip),
@@ -31549,6 +31606,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtbase', nix_qtbase),
   ('qtbase-6.12.1', nix_qtbase_6_12_1),
   ('qtcharts', nix_qtcharts),
+  ('qtcharts-5.15.19', nix_qtcharts_5_15_19),
   ('qtconnectivity', nix_qtconnectivity),
   ('qtdatavis3d', nix_qtdatavis3d),
   ('qtdeclarative', nix_qtdeclarative),
@@ -31886,8 +31944,10 @@ PACKAGES: Map[str, Package] = Map([
   ('scrypt', nix_scrypt),
   ('scrypt-0.9.4', nix_scrypt_0_9_4),
   ('sd', nix_sd),
+  ('sdbus', nix_sdbus),
   ('sdbus-cpp', nix_sdbus_cpp),
   ('sdbus-cpp-1.5.0', nix_sdbus_cpp_1_5_0),
+  ('sdbus-networkmanager', nix_sdbus_networkmanager),
   ('sdf_parse', nix_sdf_parse),
   ('sdl12-compat', nix_sdl12_compat),
   ('sdl2-compat', nix_sdl2_compat),
@@ -32143,9 +32203,11 @@ PACKAGES: Map[str, Package] = Map([
   ('stepcode', nix_stepcode),
   ('stevedore', nix_stevedore),
   ('stm-chans', nix_stm_chans),
+  ('stm32flash', nix_stm32flash),
   ('stoken', nix_stoken),
   ('stops', nix_stops),
   ('stormlib', nix_stormlib),
+  ('stp', nix_stp),
   ('strace', nix_strace),
   ('streaming', nix_streaming),
   ('streaming-commons', nix_streaming_commons),
