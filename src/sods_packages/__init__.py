@@ -11852,10 +11852,32 @@ from sods_packages.imported.nix_ios_safari_remote_debug import nix_ios_safari_re
 from sods_packages.imported.nix_ios_webkit_debug_proxy import nix_ios_webkit_debug_proxy
 from sods_packages.imported.nix_iotas import nix_iotas
 from sods_packages.imported.nix_iotools import nix_iotools
+from sods_packages.imported.nix_iotop import nix_iotop
+from sods_packages.imported.nix_iotop_c import nix_iotop_c
+from sods_packages.imported.nix_iottack import nix_iottack
+from sods_packages.imported.nix_iozone import nix_iozone
+from sods_packages.imported.nix_ioztat import nix_ioztat
+from sods_packages.imported.nix_ip2asn import nix_ip2asn
+from sods_packages.imported.nix_ip2location import nix_ip2location
+from sods_packages.imported.nix_ip2location_c import nix_ip2location_c
+from sods_packages.imported.nix_ip2unix import nix_ip2unix
+from sods_packages.imported.nix_ipad_charge import nix_ipad_charge
 from sods_packages.imported.nix_ipaddr import nix_ipaddr
 from sods_packages.imported.nix_ipaddr_cstruct import nix_ipaddr_cstruct
 from sods_packages.imported.nix_ipaddr_sexp import nix_ipaddr_sexp
+from sods_packages.imported.nix_ipaexfont import nix_ipaexfont
+from sods_packages.imported.nix_ipafont import nix_ipafont
+from sods_packages.imported.nix_ipam import nix_ipam
+from sods_packages.imported.nix_ipamjfont import nix_ipamjfont
+from sods_packages.imported.nix_ipatool import nix_ipatool
+from sods_packages.imported.nix_ipbt import nix_ipbt
+from sods_packages.imported.nix_ipbus_uhal import nix_ipbus_uhal
+from sods_packages.imported.nix_ipcalc import nix_ipcalc
+from sods_packages.imported.nix_ipe import nix_ipe
 from sods_packages.imported.nix_iperf import nix_iperf
+from sods_packages.imported.nix_iperf3d import nix_iperf3d
+from sods_packages.imported.nix_ipfetch import nix_ipfetch
+from sods_packages.imported.nix_ipfs_cluster import nix_ipfs_cluster
 from sods_packages.imported.nix_ipi import nix_ipi
 from sods_packages.imported.nix_ipmitool import nix_ipmitool
 from sods_packages.imported.nix_ipopt import nix_ipopt
@@ -27224,10 +27246,32 @@ PACKAGES: Map[str, Package] = Map([
   ('ios-webkit-debug-proxy', nix_ios_webkit_debug_proxy),
   ('iotas', nix_iotas),
   ('iotools', nix_iotools),
+  ('iotop', nix_iotop),
+  ('iotop-c', nix_iotop_c),
+  ('iottack', nix_iottack),
+  ('iozone', nix_iozone),
+  ('ioztat', nix_ioztat),
+  ('ip2asn', nix_ip2asn),
+  ('ip2location', nix_ip2location),
+  ('ip2location-c', nix_ip2location_c),
+  ('ip2unix', nix_ip2unix),
+  ('ipad_charge', nix_ipad_charge),
   ('ipaddr', nix_ipaddr),
   ('ipaddr-cstruct', nix_ipaddr_cstruct),
   ('ipaddr-sexp', nix_ipaddr_sexp),
+  ('ipaexfont', nix_ipaexfont),
+  ('ipafont', nix_ipafont),
+  ('ipam', nix_ipam),
+  ('ipamjfont', nix_ipamjfont),
+  ('ipatool', nix_ipatool),
+  ('ipbt', nix_ipbt),
+  ('ipbus-uhal', nix_ipbus_uhal),
+  ('ipcalc', nix_ipcalc),
+  ('ipe', nix_ipe),
   ('iperf', nix_iperf),
+  ('iperf3d', nix_iperf3d),
+  ('ipfetch', nix_ipfetch),
+  ('ipfs-cluster', nix_ipfs_cluster),
   ('ipi', nix_ipi),
   ('ipmitool', nix_ipmitool),
   ('ipopt', nix_ipopt),
