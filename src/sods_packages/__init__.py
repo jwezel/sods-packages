@@ -11484,6 +11484,7 @@ from sods_packages.imported.nix_illum import nix_illum
 from sods_packages.imported.nix_illuminanced import nix_illuminanced
 from sods_packages.imported.nix_ilo import nix_ilo
 from sods_packages.imported.nix_iloader import nix_iloader
+from sods_packages.imported.nix_ilspycmd import nix_ilspycmd
 from sods_packages.imported.nix_ima_evm_utils import nix_ima_evm_utils
 from sods_packages.imported.nix_image_analyzer import nix_image_analyzer
 from sods_packages.imported.nix_image_roll import nix_image_roll
@@ -26507,6 +26508,7 @@ PACKAGES: Map[str, Package] = Map([
   ('illuminanced', nix_illuminanced),
   ('ilo', nix_ilo),
   ('iloader', nix_iloader),
+  ('ilspycmd', nix_ilspycmd),
   ('ima-evm-utils', nix_ima_evm_utils),
   ('image-analyzer', nix_image_analyzer),
   ('image-roll', nix_image_roll),
