@@ -9,7 +9,7 @@ from sods_packages.imported.nix_IO_Stringy import nix_IO_Stringy
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_hivex = package(
   name='hivex',
@@ -27,7 +27,7 @@ nix_hivex = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_bash_interactive,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Windows registry hive extraction library',
