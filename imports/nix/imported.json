@@ -34739,6 +34739,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_com_kohlschutter_junixsocket_junixsocket_mysql"
   },
+  "com_kohlschutter_junixsocket_junixsocket-native-common": {
+    "attr": "junixsocket-native-common",
+    "module": "nix_com_kohlschutter_junixsocket_junixsocket_native_common",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_com_kohlschutter_junixsocket_junixsocket_native_common"
+  },
   "comaps": {
     "attr": "comaps",
     "module": "nix_comaps",
