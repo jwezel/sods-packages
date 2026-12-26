@@ -10733,7 +10733,30 @@ from sods_packages.imported.nix_hexdiff import nix_hexdiff
 from sods_packages.imported.nix_hexdino import nix_hexdino
 from sods_packages.imported.nix_hexdump import nix_hexdump
 from sods_packages.imported.nix_hexedit import nix_hexedit
+from sods_packages.imported.nix_hexgui import nix_hexgui
+from sods_packages.imported.nix_hexio import nix_hexio
+from sods_packages.imported.nix_hexo_cli import nix_hexo_cli
+from sods_packages.imported.nix_hexora import nix_hexora
+from sods_packages.imported.nix_hexpatch import nix_hexpatch
+from sods_packages.imported.nix_hextazy import nix_hextazy
+from sods_packages.imported.nix_hexxy import nix_hexxy
+from sods_packages.imported.nix_hexyl import nix_hexyl
+from sods_packages.imported.nix_hey import nix_hey
+from sods_packages.imported.nix_hey_mail import nix_hey_mail
+from sods_packages.imported.nix_heygpt import nix_heygpt
+from sods_packages.imported.nix_heynote import nix_heynote
+from sods_packages.imported.nix_hfinger import nix_hfinger
+from sods_packages.imported.nix_hfsprogs import nix_hfsprogs
+from sods_packages.imported.nix_hfst import nix_hfst
 from sods_packages.imported.nix_hfst_ospell import nix_hfst_ospell
+from sods_packages.imported.nix_hfsutils import nix_hfsutils
+from sods_packages.imported.nix_hgrep import nix_hgrep
+from sods_packages.imported.nix_hh_suite import nix_hh_suite
+from sods_packages.imported.nix_hhc import nix_hhc
+from sods_packages.imported.nix_hheretic import nix_hheretic
+from sods_packages.imported.nix_hhexen import nix_hhexen
+from sods_packages.imported.nix_hhpc import nix_hhpc
+from sods_packages.imported.nix_hickory_dns import nix_hickory_dns
 from sods_packages.imported.nix_hicolor_icon_theme import nix_hicolor_icon_theme
 from sods_packages.imported.nix_hidapi import nix_hidapi
 from sods_packages.imported.nix_hidapi_0_16_0 import nix_hidapi_0_16_0
@@ -10808,6 +10831,7 @@ from sods_packages.imported.nix_http_conduit import nix_http_conduit
 from sods_packages.imported.nix_http_date import nix_http_date
 from sods_packages.imported.nix_http_media import nix_http_media
 from sods_packages.imported.nix_http_mirage_client import nix_http_mirage_client
+from sods_packages.imported.nix_http_parser import nix_http_parser
 from sods_packages.imported.nix_http_semantics import nix_http_semantics
 from sods_packages.imported.nix_http_snapshot import nix_http_snapshot
 from sods_packages.imported.nix_http_types import nix_http_types
@@ -12331,6 +12355,7 @@ from sods_packages.imported.nix_opencv import nix_opencv
 from sods_packages.imported.nix_opendmarc import nix_opendmarc
 from sods_packages.imported.nix_openexr import nix_openexr
 from sods_packages.imported.nix_openfec import nix_openfec
+from sods_packages.imported.nix_openfst import nix_openfst
 from sods_packages.imported.nix_openh264 import nix_openh264
 from sods_packages.imported.nix_openimagedenoise import nix_openimagedenoise
 from sods_packages.imported.nix_openimageio import nix_openimageio
@@ -24929,7 +24954,30 @@ PACKAGES: Map[str, Package] = Map([
   ('hexdino', nix_hexdino),
   ('hexdump', nix_hexdump),
   ('hexedit', nix_hexedit),
+  ('hexgui', nix_hexgui),
+  ('hexio', nix_hexio),
+  ('hexo-cli', nix_hexo_cli),
+  ('hexora', nix_hexora),
+  ('hexpatch', nix_hexpatch),
+  ('hextazy', nix_hextazy),
+  ('hexxy', nix_hexxy),
+  ('hexyl', nix_hexyl),
+  ('hey', nix_hey),
+  ('hey-mail', nix_hey_mail),
+  ('heygpt', nix_heygpt),
+  ('heynote', nix_heynote),
+  ('hfinger', nix_hfinger),
+  ('hfsprogs', nix_hfsprogs),
+  ('hfst', nix_hfst),
   ('hfst-ospell', nix_hfst_ospell),
+  ('hfsutils', nix_hfsutils),
+  ('hgrep', nix_hgrep),
+  ('hh-suite', nix_hh_suite),
+  ('hhc', nix_hhc),
+  ('hheretic', nix_hheretic),
+  ('hhexen', nix_hhexen),
+  ('hhpc', nix_hhpc),
+  ('hickory-dns', nix_hickory_dns),
   ('hicolor-icon-theme', nix_hicolor_icon_theme),
   ('hidapi', nix_hidapi),
   ('hidapi-0.16.0', nix_hidapi_0_16_0),
@@ -25004,6 +25052,7 @@ PACKAGES: Map[str, Package] = Map([
   ('http-date', nix_http_date),
   ('http-media', nix_http_media),
   ('http-mirage-client', nix_http_mirage_client),
+  ('http-parser', nix_http_parser),
   ('http-semantics', nix_http_semantics),
   ('http-snapshot', nix_http_snapshot),
   ('http-types', nix_http_types),
@@ -26527,6 +26576,7 @@ PACKAGES: Map[str, Package] = Map([
   ('opendmarc', nix_opendmarc),
   ('openexr', nix_openexr),
   ('openfec', nix_openfec),
+  ('openfst', nix_openfst),
   ('openh264', nix_openh264),
   ('openimagedenoise', nix_openimagedenoise),
   ('openimageio', nix_openimageio),
