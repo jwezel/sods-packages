@@ -11767,6 +11767,7 @@ from sods_packages.imported.nix_instaloader import nix_instaloader
 from sods_packages.imported.nix_instawow import nix_instawow
 from sods_packages.imported.nix_instead import nix_instead
 from sods_packages.imported.nix_insulator2 import nix_insulator2
+from sods_packages.imported.nix_insync import nix_insync
 from sods_packages.imported.nix_insync_nautilus import nix_insync_nautilus
 from sods_packages.imported.nix_int_repr import nix_int_repr
 from sods_packages.imported.nix_integer_conversion import nix_integer_conversion
@@ -27250,6 +27251,7 @@ PACKAGES: Map[str, Package] = Map([
   ('instawow', nix_instawow),
   ('instead', nix_instead),
   ('insulator2', nix_insulator2),
+  ('insync', nix_insync),
   ('insync-nautilus', nix_insync_nautilus),
   ('int_repr', nix_int_repr),
   ('integer-conversion', nix_integer_conversion),

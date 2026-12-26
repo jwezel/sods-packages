@@ -72118,6 +72118,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_insulator2"
   },
+  "insync": {
+    "attr": "insync",
+    "module": "nix_insync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_insync"
+  },
   "insync-nautilus": {
     "attr": "insync-nautilus",
     "module": "nix_insync_nautilus",
