@@ -13783,7 +13783,11 @@ from sods_packages.imported.nix_lianad import nix_lianad
 from sods_packages.imported.nix_lib_relative import nix_lib_relative
 from sods_packages.imported.nix_lib25519 import nix_lib25519
 from sods_packages.imported.nix_lib2geom import nix_lib2geom
+from sods_packages.imported.nix_lib3270 import nix_lib3270
+from sods_packages.imported.nix_lib3ds import nix_lib3ds
+from sods_packages.imported.nix_lib3mf import nix_lib3mf
 from sods_packages.imported.nix_lib45d import nix_lib45d
+from sods_packages.imported.nix_lib60870 import nix_lib60870
 from sods_packages.imported.nix_libESMTP import nix_libESMTP
 from sods_packages.imported.nix_libXNVCtrl import nix_libXNVCtrl
 from sods_packages.imported.nix_libaacs import nix_libaacs
@@ -13951,6 +13955,7 @@ from sods_packages.imported.nix_libfprint import nix_libfprint
 from sods_packages.imported.nix_libfprint_tod import nix_libfprint_tod
 from sods_packages.imported.nix_libfreeaptx import nix_libfreeaptx
 from sods_packages.imported.nix_libfreehand import nix_libfreehand
+from sods_packages.imported.nix_libfs import nix_libfs
 from sods_packages.imported.nix_libftdi import nix_libftdi
 from sods_packages.imported.nix_libftdi_0_20 import nix_libftdi_0_20
 from sods_packages.imported.nix_libfyaml import nix_libfyaml
@@ -13959,6 +13964,7 @@ from sods_packages.imported.nix_libg15render import nix_libg15render
 from sods_packages.imported.nix_libgccjit import nix_libgccjit
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
 from sods_packages.imported.nix_libgdiplus import nix_libgdiplus
+from sods_packages.imported.nix_libgdsii import nix_libgdsii
 from sods_packages.imported.nix_libgedit_amtk import nix_libgedit_amtk
 from sods_packages.imported.nix_libgedit_gfls import nix_libgedit_gfls
 from sods_packages.imported.nix_libgedit_gtksourceview import nix_libgedit_gtksourceview
@@ -14343,6 +14349,7 @@ from sods_packages.imported.nix_libweaver import nix_libweaver
 from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libwebsockets import nix_libwebsockets
 from sods_packages.imported.nix_libwignernj import nix_libwignernj
+from sods_packages.imported.nix_libwindowswm import nix_libwindowswm
 from sods_packages.imported.nix_libwmf import nix_libwmf
 from sods_packages.imported.nix_libwnck import nix_libwnck
 from sods_packages.imported.nix_libwpd import nix_libwpd
@@ -31025,7 +31032,11 @@ PACKAGES: Map[str, Package] = Map([
   ('lib-relative', nix_lib_relative),
   ('lib25519', nix_lib25519),
   ('lib2geom', nix_lib2geom),
+  ('lib3270', nix_lib3270),
+  ('lib3ds', nix_lib3ds),
+  ('lib3mf', nix_lib3mf),
   ('lib45d', nix_lib45d),
+  ('lib60870', nix_lib60870),
   ('libESMTP', nix_libESMTP),
   ('libXNVCtrl', nix_libXNVCtrl),
   ('libaacs', nix_libaacs),
@@ -31193,6 +31204,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libfprint-tod', nix_libfprint_tod),
   ('libfreeaptx', nix_libfreeaptx),
   ('libfreehand', nix_libfreehand),
+  ('libfs', nix_libfs),
   ('libftdi', nix_libftdi),
   ('libftdi-0.20', nix_libftdi_0_20),
   ('libfyaml', nix_libfyaml),
@@ -31201,6 +31213,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libgccjit', nix_libgccjit),
   ('libgcrypt', nix_libgcrypt),
   ('libgdiplus', nix_libgdiplus),
+  ('libgdsii', nix_libgdsii),
   ('libgedit-amtk', nix_libgedit_amtk),
   ('libgedit-gfls', nix_libgedit_gfls),
   ('libgedit-gtksourceview', nix_libgedit_gtksourceview),
@@ -31585,6 +31598,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libwebp', nix_libwebp),
   ('libwebsockets', nix_libwebsockets),
   ('libwignernj', nix_libwignernj),
+  ('libwindowswm', nix_libwindowswm),
   ('libwmf', nix_libwmf),
   ('libwnck', nix_libwnck),
   ('libwpd', nix_libwpd),
