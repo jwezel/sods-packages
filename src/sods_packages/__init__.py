@@ -4018,6 +4018,7 @@ from sods_packages.imported.nix_blahtexml import nix_blahtexml
 from sods_packages.imported.nix_blake3 import nix_blake3
 from sods_packages.imported.nix_blanket import nix_blanket
 from sods_packages.imported.nix_blas import nix_blas
+from sods_packages.imported.nix_blas_ilp64 import nix_blas_ilp64
 from sods_packages.imported.nix_blasfeo import nix_blasfeo
 from sods_packages.imported.nix_blast import nix_blast
 from sods_packages.imported.nix_blast_bin import nix_blast_bin
@@ -20175,6 +20176,7 @@ PACKAGES: Map[str, Package] = Map([
   ('blake3', nix_blake3),
   ('blanket', nix_blanket),
   ('blas', nix_blas),
+  ('blas-ilp64', nix_blas_ilp64),
   ('blasfeo', nix_blasfeo),
   ('blast', nix_blast),
   ('blast-bin', nix_blast_bin),
