@@ -18,6 +18,7 @@ nix_ocaml5_5_2_astring = package(
     url='https://erratique.ch/software/astring/releases/astring-0.8.5.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_ocaml5_5_2_ocamlbuild,
     nix_ocaml,

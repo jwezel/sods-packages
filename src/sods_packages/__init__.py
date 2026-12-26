@@ -1029,6 +1029,7 @@ from sods_packages.imported.nix_Microsoft_CodeAnalysis_Workspaces_MSBuild import
 from sods_packages.imported.nix_Microsoft_CodeCoverage import nix_Microsoft_CodeCoverage
 from sods_packages.imported.nix_Microsoft_CodeCoverage_17_14_1 import nix_Microsoft_CodeCoverage_17_14_1
 from sods_packages.imported.nix_Microsoft_CodeCoverage_17_3_2 import nix_Microsoft_CodeCoverage_17_3_2
+from sods_packages.imported.nix_Microsoft_CodeCoverage_17_8_0 import nix_Microsoft_CodeCoverage_17_8_0
 from sods_packages.imported.nix_Microsoft_CodeCoverage_18_0_0 import nix_Microsoft_CodeCoverage_18_0_0
 from sods_packages.imported.nix_Microsoft_CodeCoverage_18_8_1 import nix_Microsoft_CodeCoverage_18_8_1
 from sods_packages.imported.nix_Microsoft_Data_Sqlite import nix_Microsoft_Data_Sqlite
@@ -1075,6 +1076,7 @@ from sods_packages.imported.nix_Microsoft_EntityFrameworkCore_Tools import nix_M
 from sods_packages.imported.nix_Microsoft_Extensions_AI_Abstractions import nix_Microsoft_Extensions_AI_Abstractions
 from sods_packages.imported.nix_Microsoft_Extensions_ApiDescription_Client import nix_Microsoft_Extensions_ApiDescription_Client
 from sods_packages.imported.nix_Microsoft_Extensions_ApiDescription_Server import nix_Microsoft_Extensions_ApiDescription_Server
+from sods_packages.imported.nix_Microsoft_Extensions_ApiDescription_Server_6_0_5 import nix_Microsoft_Extensions_ApiDescription_Server_6_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Caching_Abstractions import nix_Microsoft_Extensions_Caching_Abstractions
 from sods_packages.imported.nix_Microsoft_Extensions_Caching_Abstractions_10_0_14 import nix_Microsoft_Extensions_Caching_Abstractions_10_0_14
 from sods_packages.imported.nix_Microsoft_Extensions_Caching_Abstractions_10_0_15 import nix_Microsoft_Extensions_Caching_Abstractions_10_0_15
@@ -1255,6 +1257,7 @@ from sods_packages.imported.nix_Microsoft_NET_StringTools import nix_Microsoft_N
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk import nix_Microsoft_NET_Test_Sdk
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_17_14_1 import nix_Microsoft_NET_Test_Sdk_17_14_1
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_17_3_2 import nix_Microsoft_NET_Test_Sdk_17_3_2
+from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_17_8_0 import nix_Microsoft_NET_Test_Sdk_17_8_0
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_18_0_0 import nix_Microsoft_NET_Test_Sdk_18_0_0
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_18_8_1 import nix_Microsoft_NET_Test_Sdk_18_8_1
 from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64 import nix_Microsoft_NETCore_App_Crossgen2_linux_x64
@@ -1308,6 +1311,7 @@ from sods_packages.imported.nix_Microsoft_Net_Compilers_Toolset import nix_Micro
 from sods_packages.imported.nix_Microsoft_Net_Http_Headers import nix_Microsoft_Net_Http_Headers
 from sods_packages.imported.nix_Microsoft_Net_Http_Headers_2_3_14 import nix_Microsoft_Net_Http_Headers_2_3_14
 from sods_packages.imported.nix_Microsoft_OpenApi import nix_Microsoft_OpenApi
+from sods_packages.imported.nix_Microsoft_OpenApi_1_6_14 import nix_Microsoft_OpenApi_1_6_14
 from sods_packages.imported.nix_Microsoft_PowerPlatform_ResourceStack import nix_Microsoft_PowerPlatform_ResourceStack
 from sods_packages.imported.nix_Microsoft_SourceLink_Common import nix_Microsoft_SourceLink_Common
 from sods_packages.imported.nix_Microsoft_SourceLink_Common_8_0_0 import nix_Microsoft_SourceLink_Common_8_0_0
@@ -1319,11 +1323,13 @@ from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel import nix_Mi
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_17_13_0 import nix_Microsoft_TestPlatform_ObjectModel_17_13_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_17_14_1 import nix_Microsoft_TestPlatform_ObjectModel_17_14_1
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_17_3_2 import nix_Microsoft_TestPlatform_ObjectModel_17_3_2
+from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_17_8_0 import nix_Microsoft_TestPlatform_ObjectModel_17_8_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_18_0_0 import nix_Microsoft_TestPlatform_ObjectModel_18_0_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_18_8_1 import nix_Microsoft_TestPlatform_ObjectModel_18_8_1
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost import nix_Microsoft_TestPlatform_TestHost
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_17_14_1 import nix_Microsoft_TestPlatform_TestHost_17_14_1
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_17_3_2 import nix_Microsoft_TestPlatform_TestHost_17_3_2
+from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_17_8_0 import nix_Microsoft_TestPlatform_TestHost_17_8_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_18_0_0 import nix_Microsoft_TestPlatform_TestHost_18_0_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_18_8_1 import nix_Microsoft_TestPlatform_TestHost_18_8_1
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_CodeCoverage import nix_Microsoft_Testing_Extensions_CodeCoverage
@@ -1422,6 +1428,7 @@ from sods_packages.imported.nix_MooseX_Getopt import nix_MooseX_Getopt
 from sods_packages.imported.nix_MooseX_Role_Parameterized import nix_MooseX_Role_Parameterized
 from sods_packages.imported.nix_MooseX_StrictConstructor import nix_MooseX_StrictConstructor
 from sods_packages.imported.nix_Moq import nix_Moq
+from sods_packages.imported.nix_Moq_4_20_70 import nix_Moq_4_20_70
 from sods_packages.imported.nix_Morestachio import nix_Morestachio
 from sods_packages.imported.nix_Mouse import nix_Mouse
 from sods_packages.imported.nix_MouseX_NativeTraits import nix_MouseX_NativeTraits
@@ -1743,6 +1750,7 @@ from sods_packages.imported.nix_SabreTools_IO import nix_SabreTools_IO
 from sods_packages.imported.nix_SabreTools_Matching import nix_SabreTools_Matching
 from sods_packages.imported.nix_SabreTools_Models import nix_SabreTools_Models
 from sods_packages.imported.nix_SabreTools_Serialization import nix_SabreTools_Serialization
+from sods_packages.imported.nix_Safe_Hole import nix_Safe_Hole
 from sods_packages.imported.nix_SafeSemaphore import nix_SafeSemaphore
 from sods_packages.imported.nix_Sarif_Sdk import nix_Sarif_Sdk
 from sods_packages.imported.nix_Scalar_String import nix_Scalar_String
@@ -1798,6 +1806,7 @@ from sods_packages.imported.nix_SixLabors_ImageSharp_3_1_11 import nix_SixLabors
 from sods_packages.imported.nix_SixLabors_ImageSharp_Drawing import nix_SixLabors_ImageSharp_Drawing
 from sods_packages.imported.nix_SixLabors_ImageSharp_Drawing_1_0_0_beta13 import nix_SixLabors_ImageSharp_Drawing_1_0_0_beta13
 from sods_packages.imported.nix_SkiaSharp import nix_SkiaSharp
+from sods_packages.imported.nix_SkiaSharp_2_88_8 import nix_SkiaSharp_2_88_8
 from sods_packages.imported.nix_SkiaSharp_2_88_9 import nix_SkiaSharp_2_88_9
 from sods_packages.imported.nix_SkiaSharp_3_116_1 import nix_SkiaSharp_3_116_1
 from sods_packages.imported.nix_SkiaSharp_3_119_2 import nix_SkiaSharp_3_119_2
@@ -1805,6 +1814,7 @@ from sods_packages.imported.nix_SkiaSharp_3_119_4 import nix_SkiaSharp_3_119_4
 from sods_packages.imported.nix_SkiaSharp_HarfBuzz import nix_SkiaSharp_HarfBuzz
 from sods_packages.imported.nix_SkiaSharp_HarfBuzz_3_119_4 import nix_SkiaSharp_HarfBuzz_3_119_4
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_Linux import nix_SkiaSharp_NativeAssets_Linux
+from sods_packages.imported.nix_SkiaSharp_NativeAssets_Linux_2_88_8 import nix_SkiaSharp_NativeAssets_Linux_2_88_8
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_Linux_2_88_9 import nix_SkiaSharp_NativeAssets_Linux_2_88_9
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_Linux_3_119_4 import nix_SkiaSharp_NativeAssets_Linux_3_119_4
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_Linux_NoDependencies import nix_SkiaSharp_NativeAssets_Linux_NoDependencies
@@ -1813,10 +1823,12 @@ from sods_packages.imported.nix_SkiaSharp_NativeAssets_WebAssembly import nix_Sk
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_WebAssembly_2_88_9 import nix_SkiaSharp_NativeAssets_WebAssembly_2_88_9
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_WebAssembly_3_119_4 import nix_SkiaSharp_NativeAssets_WebAssembly_3_119_4
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_Win32 import nix_SkiaSharp_NativeAssets_Win32
+from sods_packages.imported.nix_SkiaSharp_NativeAssets_Win32_2_88_8 import nix_SkiaSharp_NativeAssets_Win32_2_88_8
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_Win32_2_88_9 import nix_SkiaSharp_NativeAssets_Win32_2_88_9
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_Win32_3_119_2 import nix_SkiaSharp_NativeAssets_Win32_3_119_2
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_Win32_3_119_4 import nix_SkiaSharp_NativeAssets_Win32_3_119_4
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_macOS import nix_SkiaSharp_NativeAssets_macOS
+from sods_packages.imported.nix_SkiaSharp_NativeAssets_macOS_2_88_8 import nix_SkiaSharp_NativeAssets_macOS_2_88_8
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_macOS_2_88_9 import nix_SkiaSharp_NativeAssets_macOS_2_88_9
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_macOS_3_119_2 import nix_SkiaSharp_NativeAssets_macOS_3_119_2
 from sods_packages.imported.nix_SkiaSharp_NativeAssets_macOS_3_119_4 import nix_SkiaSharp_NativeAssets_macOS_3_119_4
@@ -1857,6 +1869,7 @@ from sods_packages.imported.nix_Stream import nix_Stream
 from sods_packages.imported.nix_StreamJsonRpc import nix_StreamJsonRpc
 from sods_packages.imported.nix_String_Escape import nix_String_Escape
 from sods_packages.imported.nix_String_Format import nix_String_Format
+from sods_packages.imported.nix_String_Interpolate import nix_String_Interpolate
 from sods_packages.imported.nix_String_Random import nix_String_Random
 from sods_packages.imported.nix_String_RewritePrefix import nix_String_RewritePrefix
 from sods_packages.imported.nix_String_ShellQuote import nix_String_ShellQuote
@@ -1881,13 +1894,17 @@ from sods_packages.imported.nix_Svg_Model import nix_Svg_Model
 from sods_packages.imported.nix_Svg_Skia import nix_Svg_Skia
 from sods_packages.imported.nix_Swashbuckle_AspNetCore import nix_Swashbuckle_AspNetCore
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_10_3_1 import nix_Swashbuckle_AspNetCore_10_3_1
+from sods_packages.imported.nix_Swashbuckle_AspNetCore_6_9_0 import nix_Swashbuckle_AspNetCore_6_9_0
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_ReDoc import nix_Swashbuckle_AspNetCore_ReDoc
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_Swagger import nix_Swashbuckle_AspNetCore_Swagger
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_Swagger_10_3_1 import nix_Swashbuckle_AspNetCore_Swagger_10_3_1
+from sods_packages.imported.nix_Swashbuckle_AspNetCore_Swagger_6_9_0 import nix_Swashbuckle_AspNetCore_Swagger_6_9_0
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerGen import nix_Swashbuckle_AspNetCore_SwaggerGen
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerGen_10_3_1 import nix_Swashbuckle_AspNetCore_SwaggerGen_10_3_1
+from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerGen_6_9_0 import nix_Swashbuckle_AspNetCore_SwaggerGen_6_9_0
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerUI import nix_Swashbuckle_AspNetCore_SwaggerUI
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerUI_10_3_1 import nix_Swashbuckle_AspNetCore_SwaggerUI_10_3_1
+from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerUI_6_9_0 import nix_Swashbuckle_AspNetCore_SwaggerUI_6_9_0
 from sods_packages.imported.nix_Symbolism import nix_Symbolism
 from sods_packages.imported.nix_Syntax_Keyword_Try import nix_Syntax_Keyword_Try
 from sods_packages.imported.nix_Sys_CPU import nix_Sys_CPU
@@ -6098,6 +6115,7 @@ from sods_packages.imported.nix_coverage import nix_coverage
 from sods_packages.imported.nix_coverage_reporter import nix_coverage_reporter
 from sods_packages.imported.nix_coverlet_collector import nix_coverlet_collector
 from sods_packages.imported.nix_coverlet_collector_3_1_2 import nix_coverlet_collector_3_1_2
+from sods_packages.imported.nix_coverlet_collector_6_0_0 import nix_coverlet_collector_6_0_0
 from sods_packages.imported.nix_coverlet_collector_6_0_4 import nix_coverlet_collector_6_0_4
 from sods_packages.imported.nix_coverlet_msbuild import nix_coverlet_msbuild
 from sods_packages.imported.nix_cow import nix_cow
@@ -7939,6 +7957,7 @@ from sods_packages.imported.nix_entropy_0_4_1_11 import nix_entropy_0_4_1_11
 from sods_packages.imported.nix_entrypoint2 import nix_entrypoint2
 from sods_packages.imported.nix_entt import nix_entt
 from sods_packages.imported.nix_entwine import nix_entwine
+from sods_packages.imported.nix_enum import nix_enum
 from sods_packages.imported.nix_enum4linux import nix_enum4linux
 from sods_packages.imported.nix_enum4linux_ng import nix_enum4linux_ng
 from sods_packages.imported.nix_enumer import nix_enumer
@@ -13654,9 +13673,32 @@ from sods_packages.imported.nix_leddy import nix_leddy
 from sods_packages.imported.nix_ledfx import nix_ledfx
 from sods_packages.imported.nix_ledger import nix_ledger
 from sods_packages.imported.nix_ledger_bitcoin import nix_ledger_bitcoin
+from sods_packages.imported.nix_ledger_live_desktop import nix_ledger_live_desktop
+from sods_packages.imported.nix_ledger_udev_rules import nix_ledger_udev_rules
+from sods_packages.imported.nix_ledger2beancount import nix_ledger2beancount
+from sods_packages.imported.nix_ledger_web import nix_ledger_web
 from sods_packages.imported.nix_ledgercomm import nix_ledgercomm
 from sods_packages.imported.nix_ledit import nix_ledit
+from sods_packages.imported.nix_ledmon import nix_ledmon
+from sods_packages.imported.nix_leela import nix_leela
+from sods_packages.imported.nix_leela_zero import nix_leela_zero
+from sods_packages.imported.nix_leet_helix import nix_leet_helix
+from sods_packages.imported.nix_leetcode_cli import nix_leetcode_cli
+from sods_packages.imported.nix_leetgo import nix_leetgo
+from sods_packages.imported.nix_leetgpu import nix_leetgpu
+from sods_packages.imported.nix_leetsolv import nix_leetsolv
+from sods_packages.imported.nix_lefthook import nix_lefthook
+from sods_packages.imported.nix_leftwm import nix_leftwm
+from sods_packages.imported.nix_leftwm_config import nix_leftwm_config
+from sods_packages.imported.nix_leftwm_theme import nix_leftwm_theme
 from sods_packages.imported.nix_legacy_cgi import nix_legacy_cgi
+from sods_packages.imported.nix_legba import nix_legba
+from sods_packages.imported.nix_legcord import nix_legcord
+from sods_packages.imported.nix_legendary_gl import nix_legendary_gl
+from sods_packages.imported.nix_legends_of_equestria import nix_legends_of_equestria
+from sods_packages.imported.nix_legendsbrowser2 import nix_legendsbrowser2
+from sods_packages.imported.nix_legendsviewer_next import nix_legendsviewer_next
+from sods_packages.imported.nix_legit import nix_legit
 from sods_packages.imported.nix_lemon_graph import nix_lemon_graph
 from sods_packages.imported.nix_lens import nix_lens
 from sods_packages.imported.nix_lens_aeson import nix_lens_aeson
@@ -16114,6 +16156,7 @@ from sods_packages.imported.nix_sexplib0_0_16_0 import nix_sexplib0_0_16_0
 from sods_packages.imported.nix_sfml import nix_sfml
 from sods_packages.imported.nix_sfml_3_0_2 import nix_sfml_3_0_2
 from sods_packages.imported.nix_sfsexp import nix_sfsexp
+from sods_packages.imported.nix_sg3_utils import nix_sg3_utils
 from sods_packages.imported.nix_sh import nix_sh
 from sods_packages.imported.nix_sha import nix_sha
 from sods_packages.imported.nix_shader_slang import nix_shader_slang
@@ -18160,6 +18203,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CodeCoverage', nix_Microsoft_CodeCoverage),
   ('Microsoft.CodeCoverage-17.14.1', nix_Microsoft_CodeCoverage_17_14_1),
   ('Microsoft.CodeCoverage-17.3.2', nix_Microsoft_CodeCoverage_17_3_2),
+  ('Microsoft.CodeCoverage-17.8.0', nix_Microsoft_CodeCoverage_17_8_0),
   ('Microsoft.CodeCoverage-18.0.0', nix_Microsoft_CodeCoverage_18_0_0),
   ('Microsoft.CodeCoverage-18.8.1', nix_Microsoft_CodeCoverage_18_8_1),
   ('Microsoft.Data.Sqlite', nix_Microsoft_Data_Sqlite),
@@ -18206,6 +18250,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Extensions.AI.Abstractions', nix_Microsoft_Extensions_AI_Abstractions),
   ('Microsoft.Extensions.ApiDescription.Client', nix_Microsoft_Extensions_ApiDescription_Client),
   ('Microsoft.Extensions.ApiDescription.Server', nix_Microsoft_Extensions_ApiDescription_Server),
+  ('Microsoft.Extensions.ApiDescription.Server-6.0.5', nix_Microsoft_Extensions_ApiDescription_Server_6_0_5),
   ('Microsoft.Extensions.Caching.Abstractions', nix_Microsoft_Extensions_Caching_Abstractions),
   ('Microsoft.Extensions.Caching.Abstractions-10.0.14', nix_Microsoft_Extensions_Caching_Abstractions_10_0_14),
   ('Microsoft.Extensions.Caching.Abstractions-10.0.15', nix_Microsoft_Extensions_Caching_Abstractions_10_0_15),
@@ -18386,6 +18431,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NET.Test.Sdk', nix_Microsoft_NET_Test_Sdk),
   ('Microsoft.NET.Test.Sdk-17.14.1', nix_Microsoft_NET_Test_Sdk_17_14_1),
   ('Microsoft.NET.Test.Sdk-17.3.2', nix_Microsoft_NET_Test_Sdk_17_3_2),
+  ('Microsoft.NET.Test.Sdk-17.8.0', nix_Microsoft_NET_Test_Sdk_17_8_0),
   ('Microsoft.NET.Test.Sdk-18.0.0', nix_Microsoft_NET_Test_Sdk_18_0_0),
   ('Microsoft.NET.Test.Sdk-18.8.1', nix_Microsoft_NET_Test_Sdk_18_8_1),
   ('Microsoft.NETCore.App.Crossgen2.linux-x64', nix_Microsoft_NETCore_App_Crossgen2_linux_x64),
@@ -18439,6 +18485,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Net.Http.Headers', nix_Microsoft_Net_Http_Headers),
   ('Microsoft.Net.Http.Headers-2.3.14', nix_Microsoft_Net_Http_Headers_2_3_14),
   ('Microsoft.OpenApi', nix_Microsoft_OpenApi),
+  ('Microsoft.OpenApi-1.6.14', nix_Microsoft_OpenApi_1_6_14),
   ('Microsoft.PowerPlatform.ResourceStack', nix_Microsoft_PowerPlatform_ResourceStack),
   ('Microsoft.SourceLink.Common', nix_Microsoft_SourceLink_Common),
   ('Microsoft.SourceLink.Common-8.0.0', nix_Microsoft_SourceLink_Common_8_0_0),
@@ -18450,11 +18497,13 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.TestPlatform.ObjectModel-17.13.0', nix_Microsoft_TestPlatform_ObjectModel_17_13_0),
   ('Microsoft.TestPlatform.ObjectModel-17.14.1', nix_Microsoft_TestPlatform_ObjectModel_17_14_1),
   ('Microsoft.TestPlatform.ObjectModel-17.3.2', nix_Microsoft_TestPlatform_ObjectModel_17_3_2),
+  ('Microsoft.TestPlatform.ObjectModel-17.8.0', nix_Microsoft_TestPlatform_ObjectModel_17_8_0),
   ('Microsoft.TestPlatform.ObjectModel-18.0.0', nix_Microsoft_TestPlatform_ObjectModel_18_0_0),
   ('Microsoft.TestPlatform.ObjectModel-18.8.1', nix_Microsoft_TestPlatform_ObjectModel_18_8_1),
   ('Microsoft.TestPlatform.TestHost', nix_Microsoft_TestPlatform_TestHost),
   ('Microsoft.TestPlatform.TestHost-17.14.1', nix_Microsoft_TestPlatform_TestHost_17_14_1),
   ('Microsoft.TestPlatform.TestHost-17.3.2', nix_Microsoft_TestPlatform_TestHost_17_3_2),
+  ('Microsoft.TestPlatform.TestHost-17.8.0', nix_Microsoft_TestPlatform_TestHost_17_8_0),
   ('Microsoft.TestPlatform.TestHost-18.0.0', nix_Microsoft_TestPlatform_TestHost_18_0_0),
   ('Microsoft.TestPlatform.TestHost-18.8.1', nix_Microsoft_TestPlatform_TestHost_18_8_1),
   ('Microsoft.Testing.Extensions.CodeCoverage', nix_Microsoft_Testing_Extensions_CodeCoverage),
@@ -18553,6 +18602,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MooseX-Role-Parameterized', nix_MooseX_Role_Parameterized),
   ('MooseX-StrictConstructor', nix_MooseX_StrictConstructor),
   ('Moq', nix_Moq),
+  ('Moq-4.20.70', nix_Moq_4_20_70),
   ('Morestachio', nix_Morestachio),
   ('Mouse', nix_Mouse),
   ('MouseX-NativeTraits', nix_MouseX_NativeTraits),
@@ -18874,6 +18924,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SabreTools.Matching', nix_SabreTools_Matching),
   ('SabreTools.Models', nix_SabreTools_Models),
   ('SabreTools.Serialization', nix_SabreTools_Serialization),
+  ('Safe-Hole', nix_Safe_Hole),
   ('SafeSemaphore', nix_SafeSemaphore),
   ('Sarif.Sdk', nix_Sarif_Sdk),
   ('Scalar-String', nix_Scalar_String),
@@ -18929,6 +18980,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SixLabors.ImageSharp.Drawing', nix_SixLabors_ImageSharp_Drawing),
   ('SixLabors.ImageSharp.Drawing-1.0.0-beta13', nix_SixLabors_ImageSharp_Drawing_1_0_0_beta13),
   ('SkiaSharp', nix_SkiaSharp),
+  ('SkiaSharp-2.88.8', nix_SkiaSharp_2_88_8),
   ('SkiaSharp-2.88.9', nix_SkiaSharp_2_88_9),
   ('SkiaSharp-3.116.1', nix_SkiaSharp_3_116_1),
   ('SkiaSharp-3.119.2', nix_SkiaSharp_3_119_2),
@@ -18936,6 +18988,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SkiaSharp.HarfBuzz', nix_SkiaSharp_HarfBuzz),
   ('SkiaSharp.HarfBuzz-3.119.4', nix_SkiaSharp_HarfBuzz_3_119_4),
   ('SkiaSharp.NativeAssets.Linux', nix_SkiaSharp_NativeAssets_Linux),
+  ('SkiaSharp.NativeAssets.Linux-2.88.8', nix_SkiaSharp_NativeAssets_Linux_2_88_8),
   ('SkiaSharp.NativeAssets.Linux-2.88.9', nix_SkiaSharp_NativeAssets_Linux_2_88_9),
   ('SkiaSharp.NativeAssets.Linux-3.119.4', nix_SkiaSharp_NativeAssets_Linux_3_119_4),
   ('SkiaSharp.NativeAssets.Linux.NoDependencies', nix_SkiaSharp_NativeAssets_Linux_NoDependencies),
@@ -18944,10 +18997,12 @@ PACKAGES: Map[str, Package] = Map([
   ('SkiaSharp.NativeAssets.WebAssembly-2.88.9', nix_SkiaSharp_NativeAssets_WebAssembly_2_88_9),
   ('SkiaSharp.NativeAssets.WebAssembly-3.119.4', nix_SkiaSharp_NativeAssets_WebAssembly_3_119_4),
   ('SkiaSharp.NativeAssets.Win32', nix_SkiaSharp_NativeAssets_Win32),
+  ('SkiaSharp.NativeAssets.Win32-2.88.8', nix_SkiaSharp_NativeAssets_Win32_2_88_8),
   ('SkiaSharp.NativeAssets.Win32-2.88.9', nix_SkiaSharp_NativeAssets_Win32_2_88_9),
   ('SkiaSharp.NativeAssets.Win32-3.119.2', nix_SkiaSharp_NativeAssets_Win32_3_119_2),
   ('SkiaSharp.NativeAssets.Win32-3.119.4', nix_SkiaSharp_NativeAssets_Win32_3_119_4),
   ('SkiaSharp.NativeAssets.macOS', nix_SkiaSharp_NativeAssets_macOS),
+  ('SkiaSharp.NativeAssets.macOS-2.88.8', nix_SkiaSharp_NativeAssets_macOS_2_88_8),
   ('SkiaSharp.NativeAssets.macOS-2.88.9', nix_SkiaSharp_NativeAssets_macOS_2_88_9),
   ('SkiaSharp.NativeAssets.macOS-3.119.2', nix_SkiaSharp_NativeAssets_macOS_3_119_2),
   ('SkiaSharp.NativeAssets.macOS-3.119.4', nix_SkiaSharp_NativeAssets_macOS_3_119_4),
@@ -18988,6 +19043,7 @@ PACKAGES: Map[str, Package] = Map([
   ('StreamJsonRpc', nix_StreamJsonRpc),
   ('String-Escape', nix_String_Escape),
   ('String-Format', nix_String_Format),
+  ('String-Interpolate', nix_String_Interpolate),
   ('String-Random', nix_String_Random),
   ('String-RewritePrefix', nix_String_RewritePrefix),
   ('String-ShellQuote', nix_String_ShellQuote),
@@ -19012,13 +19068,17 @@ PACKAGES: Map[str, Package] = Map([
   ('Svg.Skia', nix_Svg_Skia),
   ('Swashbuckle.AspNetCore', nix_Swashbuckle_AspNetCore),
   ('Swashbuckle.AspNetCore-10.3.1', nix_Swashbuckle_AspNetCore_10_3_1),
+  ('Swashbuckle.AspNetCore-6.9.0', nix_Swashbuckle_AspNetCore_6_9_0),
   ('Swashbuckle.AspNetCore.ReDoc', nix_Swashbuckle_AspNetCore_ReDoc),
   ('Swashbuckle.AspNetCore.Swagger', nix_Swashbuckle_AspNetCore_Swagger),
   ('Swashbuckle.AspNetCore.Swagger-10.3.1', nix_Swashbuckle_AspNetCore_Swagger_10_3_1),
+  ('Swashbuckle.AspNetCore.Swagger-6.9.0', nix_Swashbuckle_AspNetCore_Swagger_6_9_0),
   ('Swashbuckle.AspNetCore.SwaggerGen', nix_Swashbuckle_AspNetCore_SwaggerGen),
   ('Swashbuckle.AspNetCore.SwaggerGen-10.3.1', nix_Swashbuckle_AspNetCore_SwaggerGen_10_3_1),
+  ('Swashbuckle.AspNetCore.SwaggerGen-6.9.0', nix_Swashbuckle_AspNetCore_SwaggerGen_6_9_0),
   ('Swashbuckle.AspNetCore.SwaggerUI', nix_Swashbuckle_AspNetCore_SwaggerUI),
   ('Swashbuckle.AspNetCore.SwaggerUI-10.3.1', nix_Swashbuckle_AspNetCore_SwaggerUI_10_3_1),
+  ('Swashbuckle.AspNetCore.SwaggerUI-6.9.0', nix_Swashbuckle_AspNetCore_SwaggerUI_6_9_0),
   ('Symbolism', nix_Symbolism),
   ('Syntax-Keyword-Try', nix_Syntax_Keyword_Try),
   ('Sys-CPU', nix_Sys_CPU),
@@ -23229,6 +23289,7 @@ PACKAGES: Map[str, Package] = Map([
   ('coverage-reporter', nix_coverage_reporter),
   ('coverlet.collector', nix_coverlet_collector),
   ('coverlet.collector-3.1.2', nix_coverlet_collector_3_1_2),
+  ('coverlet.collector-6.0.0', nix_coverlet_collector_6_0_0),
   ('coverlet.collector-6.0.4', nix_coverlet_collector_6_0_4),
   ('coverlet.msbuild', nix_coverlet_msbuild),
   ('cow', nix_cow),
@@ -25070,6 +25131,7 @@ PACKAGES: Map[str, Package] = Map([
   ('entrypoint2', nix_entrypoint2),
   ('entt', nix_entt),
   ('entwine', nix_entwine),
+  ('enum', nix_enum),
   ('enum4linux', nix_enum4linux),
   ('enum4linux-ng', nix_enum4linux_ng),
   ('enumer', nix_enumer),
@@ -30785,9 +30847,32 @@ PACKAGES: Map[str, Package] = Map([
   ('ledfx', nix_ledfx),
   ('ledger', nix_ledger),
   ('ledger-bitcoin', nix_ledger_bitcoin),
+  ('ledger-live-desktop', nix_ledger_live_desktop),
+  ('ledger-udev-rules', nix_ledger_udev_rules),
+  ('ledger2beancount', nix_ledger2beancount),
+  ('ledger_web', nix_ledger_web),
   ('ledgercomm', nix_ledgercomm),
   ('ledit', nix_ledit),
+  ('ledmon', nix_ledmon),
+  ('leela', nix_leela),
+  ('leela-zero', nix_leela_zero),
+  ('leet-helix', nix_leet_helix),
+  ('leetcode-cli', nix_leetcode_cli),
+  ('leetgo', nix_leetgo),
+  ('leetgpu', nix_leetgpu),
+  ('leetsolv', nix_leetsolv),
+  ('lefthook', nix_lefthook),
+  ('leftwm', nix_leftwm),
+  ('leftwm-config', nix_leftwm_config),
+  ('leftwm-theme', nix_leftwm_theme),
   ('legacy-cgi', nix_legacy_cgi),
+  ('legba', nix_legba),
+  ('legcord', nix_legcord),
+  ('legendary-gl', nix_legendary_gl),
+  ('legends-of-equestria', nix_legends_of_equestria),
+  ('legendsbrowser2', nix_legendsbrowser2),
+  ('legendsviewer-next', nix_legendsviewer_next),
+  ('legit', nix_legit),
   ('lemon-graph', nix_lemon_graph),
   ('lens', nix_lens),
   ('lens-aeson', nix_lens_aeson),
@@ -33245,6 +33330,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sfml', nix_sfml),
   ('sfml-3.0.2', nix_sfml_3_0_2),
   ('sfsexp', nix_sfsexp),
+  ('sg3_utils', nix_sg3_utils),
   ('sh', nix_sh),
   ('sha', nix_sha),
   ('shader-slang', nix_shader_slang),

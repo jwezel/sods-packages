@@ -20,6 +20,7 @@ nix_uutf = package(
     url='https://erratique.ch/software/uutf/releases/uutf-1.0.4.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_ocaml5_5_2_uchar,
     nix_cmdliner,

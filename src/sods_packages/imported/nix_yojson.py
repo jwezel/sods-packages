@@ -17,6 +17,7 @@ nix_yojson = package(
     url='https://github.com/ocaml-community/yojson/releases/download/2.2.2/yojson-2.2.2.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
     nix_dune,

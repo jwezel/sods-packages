@@ -15,6 +15,7 @@ nix_cmdliner = package(
     url='https://erratique.ch/software/cmdliner/releases/cmdliner-2.1.2.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_ocaml,
   ),

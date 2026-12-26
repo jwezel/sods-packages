@@ -17,6 +17,7 @@ nix_ocaml5_5_2_uchar = package(
     url='https://github.com/ocaml/uchar/releases/download/v0.0.2/uchar-0.0.2.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_ocaml5_5_2_ocamlbuild,
     nix_ocaml,

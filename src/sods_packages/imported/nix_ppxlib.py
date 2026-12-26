@@ -21,6 +21,7 @@ nix_ppxlib = package(
     url='https://github.com/ocaml-ppx/ppxlib/releases/download/0.38.0/ppxlib-0.38.0.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
     nix_ocaml_compiler_libs,

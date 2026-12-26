@@ -1,0 +1,51 @@
+{
+  "attr": "left4gore-bin",
+  "error": "left4gore: missing source metadata",
+  "metadata": {
+    "attr": "left4gore",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/6h2qqmw03prhj7a1k81rdbivrkk13n7z-left4gore-2.3.drv": {
+        "attr": "left4gore",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Memory patcher which adds the gore back into Left 4 Dead 2",
+        "doCheck": false,
+        "drvPath": "/nix/store/6h2qqmw03prhj7a1k81rdbivrkk13n7z-left4gore-2.3.drv",
+        "homepage": "http://www.left4gore.com",
+        "license": "",
+        "name": "left4gore-2.3",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "left4gore",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "2.3"
+      }
+    },
+    "description": "Memory patcher which adds the gore back into Left 4 Dead 2",
+    "doCheck": false,
+    "drvPath": "/nix/store/6h2qqmw03prhj7a1k81rdbivrkk13n7z-left4gore-2.3.drv",
+    "homepage": "http://www.left4gore.com",
+    "license": "",
+    "name": "left4gore-2.3",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "left4gore",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "2.3"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -19,6 +19,7 @@ nix_ocaml5_5_2_fmt = package(
     url='https://erratique.ch/software/fmt/releases/fmt-0.11.0.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_cmdliner,
     nix_ocaml5_5_2_ocamlbuild,

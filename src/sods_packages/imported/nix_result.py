@@ -17,6 +17,7 @@ nix_result = package(
     url='https://github.com/janestreet/result/releases/download/1.5/result-1.5.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
     nix_dune,

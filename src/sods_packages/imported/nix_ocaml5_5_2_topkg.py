@@ -17,6 +17,7 @@ nix_ocaml5_5_2_topkg = package(
     url='https://erratique.ch/software/topkg/releases/topkg-1.1.0.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_ocaml5_5_2_ocamlbuild,
     nix_ocaml,

@@ -22,6 +22,7 @@ nix_logs = package(
     url='https://erratique.ch/software/logs/releases/logs-0.10.0.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_js_of_ocaml_compiler,
     nix_cmdliner,
