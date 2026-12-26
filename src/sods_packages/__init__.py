@@ -11676,13 +11676,34 @@ from sods_packages.imported.nix_influxdb3 import nix_influxdb3
 from sods_packages.imported.nix_infnoise import nix_infnoise
 from sods_packages.imported.nix_inform6 import nix_inform6
 from sods_packages.imported.nix_inform7 import nix_inform7
+from sods_packages.imported.nix_infra import nix_infra
+from sods_packages.imported.nix_infra_arcana import nix_infra_arcana
+from sods_packages.imported.nix_infracost import nix_infracost
+from sods_packages.imported.nix_inframap import nix_inframap
+from sods_packages.imported.nix_infrastructure_agent import nix_infrastructure_agent
+from sods_packages.imported.nix_ingen import nix_ingen
+from sods_packages.imported.nix_ingress2gateway import nix_ingress2gateway
+from sods_packages.imported.nix_inherd_quake import nix_inherd_quake
+from sods_packages.imported.nix_inhibridge import nix_inhibridge
 from sods_packages.imported.nix_ini import nix_ini
 from sods_packages.imported.nix_ini_parser_net8 import nix_ini_parser_net8
 from sods_packages.imported.nix_iniconfig import nix_iniconfig
 from sods_packages.imported.nix_inih import nix_inih
 from sods_packages.imported.nix_iniparser import nix_iniparser
+from sods_packages.imported.nix_initool import nix_initool
+from sods_packages.imported.nix_inja import nix_inja
+from sods_packages.imported.nix_ink import nix_ink
+from sods_packages.imported.nix_inkcut import nix_inkcut
+from sods_packages.imported.nix_inklecate import nix_inklecate
+from sods_packages.imported.nix_inklingreader import nix_inklingreader
+from sods_packages.imported.nix_inko import nix_inko
 from sods_packages.imported.nix_inkscape import nix_inkscape
+from sods_packages.imported.nix_inkscape_with_extensions import nix_inkscape_with_extensions
+from sods_packages.imported.nix_inkycap import nix_inkycap
 from sods_packages.imported.nix_inline_snapshot import nix_inline_snapshot
+from sods_packages.imported.nix_inlyne import nix_inlyne
+from sods_packages.imported.nix_inmarsatc import nix_inmarsatc
+from sods_packages.imported.nix_innernet import nix_innernet
 from sods_packages.imported.nix_inotify import nix_inotify
 from sods_packages.imported.nix_inotify_tools import nix_inotify_tools
 from sods_packages.imported.nix_inspection_testing import nix_inspection_testing
@@ -12186,6 +12207,7 @@ from sods_packages.imported.nix_libimobiledevice import nix_libimobiledevice
 from sods_packages.imported.nix_libimobiledevice_glue import nix_libimobiledevice_glue
 from sods_packages.imported.nix_libindicator import nix_libindicator
 from sods_packages.imported.nix_libinfinity import nix_libinfinity
+from sods_packages.imported.nix_libinklevel import nix_libinklevel
 from sods_packages.imported.nix_libinput import nix_libinput
 from sods_packages.imported.nix_libintl_perl import nix_libintl_perl
 from sods_packages.imported.nix_libipt import nix_libipt
@@ -13953,6 +13975,7 @@ from sods_packages.imported.nix_rasqal import nix_rasqal
 from sods_packages.imported.nix_rastertosag_gdi import nix_rastertosag_gdi
 from sods_packages.imported.nix_ratelimit import nix_ratelimit
 from sods_packages.imported.nix_ratify import nix_ratify
+from sods_packages.imported.nix_raul import nix_raul
 from sods_packages.imported.nix_rav1e import nix_rav1e
 from sods_packages.imported.nix_raven_haskell import nix_raven_haskell
 from sods_packages.imported.nix_raw_strings_qq import nix_raw_strings_qq
@@ -26878,13 +26901,34 @@ PACKAGES: Map[str, Package] = Map([
   ('infnoise', nix_infnoise),
   ('inform6', nix_inform6),
   ('inform7', nix_inform7),
+  ('infra', nix_infra),
+  ('infra-arcana', nix_infra_arcana),
+  ('infracost', nix_infracost),
+  ('inframap', nix_inframap),
+  ('infrastructure-agent', nix_infrastructure_agent),
+  ('ingen', nix_ingen),
+  ('ingress2gateway', nix_ingress2gateway),
+  ('inherd-quake', nix_inherd_quake),
+  ('inhibridge', nix_inhibridge),
   ('ini', nix_ini),
   ('ini-parser-net8', nix_ini_parser_net8),
   ('iniconfig', nix_iniconfig),
   ('inih', nix_inih),
   ('iniparser', nix_iniparser),
+  ('initool', nix_initool),
+  ('inja', nix_inja),
+  ('ink', nix_ink),
+  ('inkcut', nix_inkcut),
+  ('inklecate', nix_inklecate),
+  ('inklingreader', nix_inklingreader),
+  ('inko', nix_inko),
   ('inkscape', nix_inkscape),
+  ('inkscape-with-extensions', nix_inkscape_with_extensions),
+  ('inkycap', nix_inkycap),
   ('inline-snapshot', nix_inline_snapshot),
+  ('inlyne', nix_inlyne),
+  ('inmarsatc', nix_inmarsatc),
+  ('innernet', nix_innernet),
   ('inotify', nix_inotify),
   ('inotify-tools', nix_inotify_tools),
   ('inspection-testing', nix_inspection_testing),
@@ -27388,6 +27432,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libimobiledevice-glue', nix_libimobiledevice_glue),
   ('libindicator', nix_libindicator),
   ('libinfinity', nix_libinfinity),
+  ('libinklevel', nix_libinklevel),
   ('libinput', nix_libinput),
   ('libintl-perl', nix_libintl_perl),
   ('libipt', nix_libipt),
@@ -29155,6 +29200,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rastertosag-gdi', nix_rastertosag_gdi),
   ('ratelimit', nix_ratelimit),
   ('ratify', nix_ratify),
+  ('raul', nix_raul),
   ('rav1e', nix_rav1e),
   ('raven-haskell', nix_raven_haskell),
   ('raw-strings-qq', nix_raw_strings_qq),

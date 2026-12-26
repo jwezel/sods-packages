@@ -4,8 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_inih = package(
   name='inih',
@@ -19,10 +17,6 @@ nix_inih = package(
   ),
   build_system=meson_build_system,
   outputs=('out', 'dev'),
-  inputs=(
-    nix_meson,
-    nix_ninja,
-  ),
   impure_host_toolchain=True,
   synopsis='Simple .INI file parser in C, good for embedded systems',
   home_page='https://github.com/benhoyt/inih',

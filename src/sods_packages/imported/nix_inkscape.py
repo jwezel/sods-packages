@@ -14,7 +14,7 @@ from sods.pkgs import readline
 from sods.pkgs import zlib
 from sods_packages.imported.nix_potrace import nix_potrace
 from sods_packages.imported.nix_librsvg import nix_librsvg
-from sods_packages.imported.nix_gtksourceview import nix_gtksourceview
+from sods_packages.imported.nix_gtksourceview_4_8_4 import nix_gtksourceview_4_8_4
 from sods_packages.imported.nix_gsl import nix_gsl
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_gtkmm import nix_gtkmm
@@ -35,7 +35,7 @@ from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
 from sods_packages.imported.nix_lcms2 import nix_lcms2
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 
 nix_inkscape = package(
@@ -59,7 +59,7 @@ nix_inkscape = package(
     zlib,
     nix_potrace,
     nix_librsvg,
-    nix_gtksourceview,
+    nix_gtksourceview_4_8_4,
     nix_gsl,
     nix_gettext,
     nix_gtkmm,
@@ -80,7 +80,7 @@ nix_inkscape = package(
     nix_lcms2,
     nix_glib,
     nix_libpng_apng,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,
