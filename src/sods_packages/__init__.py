@@ -12595,15 +12595,38 @@ from sods_packages.imported.nix_junicode import nix_junicode
 from sods_packages.imported.nix_juniper import nix_juniper
 from sods_packages.imported.nix_junit import nix_junit
 from sods_packages.imported.nix_junit_alcotest import nix_junit_alcotest
+from sods_packages.imported.nix_junkie import nix_junkie
+from sods_packages.imported.nix_juno import nix_juno
+from sods_packages.imported.nix_jupp import nix_jupp
+from sods_packages.imported.nix_jupyter import nix_jupyter
 from sods_packages.imported.nix_jupyter_builder import nix_jupyter_builder
 from sods_packages.imported.nix_jupyter_client import nix_jupyter_client
 from sods_packages.imported.nix_jupyter_core import nix_jupyter_core
 from sods_packages.imported.nix_jupyter_packaging import nix_jupyter_packaging
 from sods_packages.imported.nix_jupyterlab_widgets import nix_jupyterlab_widgets
+from sods_packages.imported.nix_jupyterlite_core import nix_jupyterlite_core
 from sods_packages.imported.nix_just import nix_just
+from sods_packages.imported.nix_just_formatter import nix_just_formatter
+from sods_packages.imported.nix_just_lsp import nix_just_lsp
+from sods_packages.imported.nix_justbuild import nix_justbuild
+from sods_packages.imported.nix_justify import nix_justify
+from sods_packages.imported.nix_jwasm import nix_jwasm
 from sods_packages.imported.nix_jwcrypto import nix_jwcrypto
+from sods_packages.imported.nix_jwhois import nix_jwhois
+from sods_packages.imported.nix_jwm import nix_jwm
 from sods_packages.imported.nix_jwt import nix_jwt
 from sods_packages.imported.nix_jwt_0_11_0 import nix_jwt_0_11_0
+from sods_packages.imported.nix_jwt_cli import nix_jwt_cli
+from sods_packages.imported.nix_jwt_cpp import nix_jwt_cpp
+from sods_packages.imported.nix_jwt_hack import nix_jwt_hack
+from sods_packages.imported.nix_jwtcat import nix_jwtcat
+from sods_packages.imported.nix_jwtinfo import nix_jwtinfo
+from sods_packages.imported.nix_jwx import nix_jwx
+from sods_packages.imported.nix_jx import nix_jx
+from sods_packages.imported.nix_jxplorer import nix_jxplorer
+from sods_packages.imported.nix_jxrlib import nix_jxrlib
+from sods_packages.imported.nix_jxscout import nix_jxscout
+from sods_packages.imported.nix_jython import nix_jython
 from sods_packages.imported.nix_k5test import nix_k5test
 from sods_packages.imported.nix_kahip import nix_kahip
 from sods_packages.imported.nix_kaleido import nix_kaleido
@@ -28687,15 +28710,38 @@ PACKAGES: Map[str, Package] = Map([
   ('juniper', nix_juniper),
   ('junit', nix_junit),
   ('junit_alcotest', nix_junit_alcotest),
+  ('junkie', nix_junkie),
+  ('juno', nix_juno),
+  ('jupp', nix_jupp),
+  ('jupyter', nix_jupyter),
   ('jupyter-builder', nix_jupyter_builder),
   ('jupyter-client', nix_jupyter_client),
   ('jupyter-core', nix_jupyter_core),
   ('jupyter-packaging', nix_jupyter_packaging),
   ('jupyterlab-widgets', nix_jupyterlab_widgets),
+  ('jupyterlite-core', nix_jupyterlite_core),
   ('just', nix_just),
+  ('just-formatter', nix_just_formatter),
+  ('just-lsp', nix_just_lsp),
+  ('justbuild', nix_justbuild),
+  ('justify', nix_justify),
+  ('jwasm', nix_jwasm),
   ('jwcrypto', nix_jwcrypto),
+  ('jwhois', nix_jwhois),
+  ('jwm', nix_jwm),
   ('jwt', nix_jwt),
   ('jwt-0.11.0', nix_jwt_0_11_0),
+  ('jwt-cli', nix_jwt_cli),
+  ('jwt-cpp', nix_jwt_cpp),
+  ('jwt-hack', nix_jwt_hack),
+  ('jwtcat', nix_jwtcat),
+  ('jwtinfo', nix_jwtinfo),
+  ('jwx', nix_jwx),
+  ('jx', nix_jx),
+  ('jxplorer', nix_jxplorer),
+  ('jxrlib', nix_jxrlib),
+  ('jxscout', nix_jxscout),
+  ('jython', nix_jython),
   ('k5test', nix_k5test),
   ('kahip', nix_kahip),
   ('kaleido', nix_kaleido),
