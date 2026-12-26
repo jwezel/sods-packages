@@ -4292,6 +4292,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Instances"
   },
+  "Iosevka": {
+    "attr": "iosevka",
+    "module": "nix_Iosevka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Iosevka"
+  },
+  "Iosevka-bin": {
+    "attr": "iosevka-bin",
+    "module": "nix_Iosevka_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Iosevka_bin"
+  },
   "IsExternalInit": {
     "attr": "dependency:/nix/store/ad7d223p2wnjg6pmbs1y0lvmpfcv6gpr-IsExternalInit-1.0.3.drv",
     "module": "nix_IsExternalInit",
@@ -72472,11 +72484,137 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_inxi"
   },
+  "io": {
+    "attr": "io",
+    "module": "nix_io",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_io"
+  },
+  "ioc-scan": {
+    "attr": "ioc-scan",
+    "module": "nix_ioc_scan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ioc_scan"
+  },
+  "iocaine": {
+    "attr": "iocaine",
+    "module": "nix_iocaine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iocaine"
+  },
+  "iocextract": {
+    "attr": "iocextract",
+    "module": "nix_iocextract",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iocextract"
+  },
+  "iocsearcher": {
+    "attr": "iocsearcher",
+    "module": "nix_iocsearcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iocsearcher"
+  },
+  "iodash": {
+    "attr": "iodash",
+    "module": "nix_iodash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iodash"
+  },
+  "iodine": {
+    "attr": "iodine",
+    "module": "nix_iodine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iodine"
+  },
+  "iomelt": {
+    "attr": "iomelt",
+    "module": "nix_iomelt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iomelt"
+  },
   "iomux": {
     "attr": "dependency:/nix/store/7a2z7rw4vmlm37iyn4gxp9b9n1fr1zsr-ocaml5.5.2-iomux-0.4.drv",
     "module": "nix_iomux",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_iomux"
+  },
+  "ion": {
+    "attr": "ion",
+    "module": "nix_ion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ion"
+  },
+  "ionic-cli": {
+    "attr": "ionic-cli",
+    "module": "nix_ionic_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ionic_cli"
+  },
+  "ioping": {
+    "attr": "ioping",
+    "module": "nix_ioping",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ioping"
+  },
+  "ioport": {
+    "attr": "ioport",
+    "module": "nix_ioport",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ioport"
+  },
+  "ioq3-scion": {
+    "attr": "ioq3-scion",
+    "module": "nix_ioq3_scion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ioq3_scion"
+  },
+  "ioquake3": {
+    "attr": "ioquake3",
+    "module": "nix_ioquake3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ioquake3"
+  },
+  "ior": {
+    "attr": "ior",
+    "module": "nix_ior",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ior"
+  },
+  "iortcw": {
+    "attr": "iortcw",
+    "module": "nix_iortcw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iortcw"
+  },
+  "iortcw-sp": {
+    "attr": "iortcw_sp",
+    "module": "nix_iortcw_sp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iortcw_sp"
+  },
+  "ios-safari-remote-debug": {
+    "attr": "ios-safari-remote-debug",
+    "module": "nix_ios_safari_remote_debug",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ios_safari_remote_debug"
+  },
+  "ios-webkit-debug-proxy": {
+    "attr": "ios-webkit-debug-proxy",
+    "module": "nix_ios_webkit_debug_proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ios_webkit_debug_proxy"
+  },
+  "iotas": {
+    "attr": "iotas",
+    "module": "nix_iotas",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iotas"
+  },
+  "iotools": {
+    "attr": "iotools",
+    "module": "nix_iotools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iotools"
   },
   "ipaddr": {
     "attr": "dependency:/nix/store/9i0zndap5vyrlmqavhc9yfwrjhwzslkm-ocaml5.5.2-ipaddr-5.6.2.drv",
@@ -82162,6 +82300,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pahole"
   },
+  "pan-bindings": {
+    "attr": "dependency:/nix/store/6yyi4yblybjrnp55q54n38ps9ky9vvii-pan-bindings-unstable-2025-06-15.drv",
+    "module": "nix_pan_bindings",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pan_bindings"
+  },
   "pandas": {
     "attr": "dependency:/nix/store/1qi7izfmpiwcq3fnljd04k4pqm36qkah-python3.14-pandas-3.0.4.drv",
     "module": "nix_pandas",
@@ -84337,6 +84481,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyelftools"
   },
+  "pyenchant": {
+    "attr": "dependency:/nix/store/qrir192qmpb659alg0vjzfmqk5jjmiqh-python3.14-pyenchant-3.3.0.drv",
+    "module": "nix_pyenchant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyenchant"
+  },
   "pyerfa": {
     "attr": "dependency:/nix/store/0zadbfizjlfpxcls9jj16xq9h2b4868y-python3.14-pyerfa-2.0.1.5.drv",
     "module": "nix_pyerfa",
@@ -84420,6 +84570,12 @@
     "module": "nix_pygobject",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pygobject"
+  },
+  "pygtkspellcheck": {
+    "attr": "dependency:/nix/store/skyhxxx0v8bzr3iihg44z3wdkxls48a3-python3.14-pygtkspellcheck-5.0.4.drv",
+    "module": "nix_pygtkspellcheck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pygtkspellcheck"
   },
   "pyhamcrest": {
     "attr": "dependency:/nix/store/7jdnlj581pj3w8hh2vls52jnsfigdnbq-python3.14-pyhamcrest-2.1.0.drv",

@@ -718,6 +718,8 @@ from sods_packages.imported.nix_IndexRange import nix_IndexRange
 from sods_packages.imported.nix_Inline import nix_Inline
 from sods_packages.imported.nix_Inline_C import nix_Inline_C
 from sods_packages.imported.nix_Instances import nix_Instances
+from sods_packages.imported.nix_Iosevka import nix_Iosevka
+from sods_packages.imported.nix_Iosevka_bin import nix_Iosevka_bin
 from sods_packages.imported.nix_IsExternalInit import nix_IsExternalInit
 from sods_packages.imported.nix_JSON import nix_JSON
 from sods_packages.imported.nix_JSON_Parse import nix_JSON_Parse
@@ -11827,7 +11829,28 @@ from sods_packages.imported.nix_invoice2data import nix_invoice2data
 from sods_packages.imported.nix_invoiceplane import nix_invoiceplane
 from sods_packages.imported.nix_invoke import nix_invoke
 from sods_packages.imported.nix_inxi import nix_inxi
+from sods_packages.imported.nix_io import nix_io
+from sods_packages.imported.nix_ioc_scan import nix_ioc_scan
+from sods_packages.imported.nix_iocaine import nix_iocaine
+from sods_packages.imported.nix_iocextract import nix_iocextract
+from sods_packages.imported.nix_iocsearcher import nix_iocsearcher
+from sods_packages.imported.nix_iodash import nix_iodash
+from sods_packages.imported.nix_iodine import nix_iodine
+from sods_packages.imported.nix_iomelt import nix_iomelt
 from sods_packages.imported.nix_iomux import nix_iomux
+from sods_packages.imported.nix_ion import nix_ion
+from sods_packages.imported.nix_ionic_cli import nix_ionic_cli
+from sods_packages.imported.nix_ioping import nix_ioping
+from sods_packages.imported.nix_ioport import nix_ioport
+from sods_packages.imported.nix_ioq3_scion import nix_ioq3_scion
+from sods_packages.imported.nix_ioquake3 import nix_ioquake3
+from sods_packages.imported.nix_ior import nix_ior
+from sods_packages.imported.nix_iortcw import nix_iortcw
+from sods_packages.imported.nix_iortcw_sp import nix_iortcw_sp
+from sods_packages.imported.nix_ios_safari_remote_debug import nix_ios_safari_remote_debug
+from sods_packages.imported.nix_ios_webkit_debug_proxy import nix_ios_webkit_debug_proxy
+from sods_packages.imported.nix_iotas import nix_iotas
+from sods_packages.imported.nix_iotools import nix_iotools
 from sods_packages.imported.nix_ipaddr import nix_ipaddr
 from sods_packages.imported.nix_ipaddr_cstruct import nix_ipaddr_cstruct
 from sods_packages.imported.nix_ipaddr_sexp import nix_ipaddr_sexp
@@ -13440,6 +13463,7 @@ from sods_packages.imported.nix_paginate import nix_paginate
 from sods_packages.imported.nix_pagmo2 import nix_pagmo2
 from sods_packages.imported.nix_paho_mqtt_c import nix_paho_mqtt_c
 from sods_packages.imported.nix_pahole import nix_pahole
+from sods_packages.imported.nix_pan_bindings import nix_pan_bindings
 from sods_packages.imported.nix_pandas import nix_pandas
 from sods_packages.imported.nix_pandoc import nix_pandoc
 from sods_packages.imported.nix_pandoc_cli import nix_pandoc_cli
@@ -13802,6 +13826,7 @@ from sods_packages.imported.nix_pydicom import nix_pydicom
 from sods_packages.imported.nix_pydocstyle import nix_pydocstyle
 from sods_packages.imported.nix_pydocumentdb import nix_pydocumentdb
 from sods_packages.imported.nix_pyelftools import nix_pyelftools
+from sods_packages.imported.nix_pyenchant import nix_pyenchant
 from sods_packages.imported.nix_pyerfa import nix_pyerfa
 from sods_packages.imported.nix_pyexiv2 import nix_pyexiv2
 from sods_packages.imported.nix_pyfakefs import nix_pyfakefs
@@ -13816,6 +13841,7 @@ from sods_packages.imported.nix_pygithub import nix_pygithub
 from sods_packages.imported.nix_pygls import nix_pygls
 from sods_packages.imported.nix_pygments import nix_pygments
 from sods_packages.imported.nix_pygobject import nix_pygobject
+from sods_packages.imported.nix_pygtkspellcheck import nix_pygtkspellcheck
 from sods_packages.imported.nix_pyhamcrest import nix_pyhamcrest
 from sods_packages.imported.nix_pyhcl import nix_pyhcl
 from sods_packages.imported.nix_pyhibp import nix_pyhibp
@@ -16063,6 +16089,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Inline', nix_Inline),
   ('Inline-C', nix_Inline_C),
   ('Instances', nix_Instances),
+  ('Iosevka', nix_Iosevka),
+  ('Iosevka-bin', nix_Iosevka_bin),
   ('IsExternalInit', nix_IsExternalInit),
   ('JSON', nix_JSON),
   ('JSON-Parse', nix_JSON_Parse),
@@ -27172,7 +27200,28 @@ PACKAGES: Map[str, Package] = Map([
   ('invoiceplane', nix_invoiceplane),
   ('invoke', nix_invoke),
   ('inxi', nix_inxi),
+  ('io', nix_io),
+  ('ioc-scan', nix_ioc_scan),
+  ('iocaine', nix_iocaine),
+  ('iocextract', nix_iocextract),
+  ('iocsearcher', nix_iocsearcher),
+  ('iodash', nix_iodash),
+  ('iodine', nix_iodine),
+  ('iomelt', nix_iomelt),
   ('iomux', nix_iomux),
+  ('ion', nix_ion),
+  ('ionic-cli', nix_ionic_cli),
+  ('ioping', nix_ioping),
+  ('ioport', nix_ioport),
+  ('ioq3-scion', nix_ioq3_scion),
+  ('ioquake3', nix_ioquake3),
+  ('ior', nix_ior),
+  ('iortcw', nix_iortcw),
+  ('iortcw-sp', nix_iortcw_sp),
+  ('ios-safari-remote-debug', nix_ios_safari_remote_debug),
+  ('ios-webkit-debug-proxy', nix_ios_webkit_debug_proxy),
+  ('iotas', nix_iotas),
+  ('iotools', nix_iotools),
   ('ipaddr', nix_ipaddr),
   ('ipaddr-cstruct', nix_ipaddr_cstruct),
   ('ipaddr-sexp', nix_ipaddr_sexp),
@@ -28785,6 +28834,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pagmo2', nix_pagmo2),
   ('paho.mqtt.c', nix_paho_mqtt_c),
   ('pahole', nix_pahole),
+  ('pan-bindings', nix_pan_bindings),
   ('pandas', nix_pandas),
   ('pandoc', nix_pandoc),
   ('pandoc-cli', nix_pandoc_cli),
@@ -29147,6 +29197,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pydocstyle', nix_pydocstyle),
   ('pydocumentdb', nix_pydocumentdb),
   ('pyelftools', nix_pyelftools),
+  ('pyenchant', nix_pyenchant),
   ('pyerfa', nix_pyerfa),
   ('pyexiv2', nix_pyexiv2),
   ('pyfakefs', nix_pyfakefs),
@@ -29161,6 +29212,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pygls', nix_pygls),
   ('pygments', nix_pygments),
   ('pygobject', nix_pygobject),
+  ('pygtkspellcheck', nix_pygtkspellcheck),
   ('pyhamcrest', nix_pyhamcrest),
   ('pyhcl', nix_pyhcl),
   ('pyhibp', nix_pyhibp),
