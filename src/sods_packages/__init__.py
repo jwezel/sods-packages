@@ -12496,6 +12496,7 @@ from sods_packages.imported.nix_jqfmt import nix_jqfmt
 from sods_packages.imported.nix_jql import nix_jql
 from sods_packages.imported.nix_jqp import nix_jqp
 from sods_packages.imported.nix_jquake import nix_jquake
+from sods_packages.imported.nix_jre_generate_cacerts import nix_jre_generate_cacerts
 from sods_packages.imported.nix_jreleaser_cli import nix_jreleaser_cli
 from sods_packages.imported.nix_jrl_cmakemodules import nix_jrl_cmakemodules
 from sods_packages.imported.nix_jrl_cmakemodules_scripts import nix_jrl_cmakemodules_scripts
@@ -28640,6 +28641,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jql', nix_jql),
   ('jqp', nix_jqp),
   ('jquake', nix_jquake),
+  ('jre-generate-cacerts', nix_jre_generate_cacerts),
   ('jreleaser-cli', nix_jreleaser_cli),
   ('jrl-cmakemodules', nix_jrl_cmakemodules),
   ('jrl-cmakemodules-scripts', nix_jrl_cmakemodules_scripts),

@@ -76592,6 +76592,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jquake"
   },
+  "jre-generate-cacerts": {
+    "attr": "jre-generate-cacerts",
+    "module": "nix_jre_generate_cacerts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jre_generate_cacerts"
+  },
   "jreleaser-cli": {
     "attr": "jreleaser-cli",
     "module": "nix_jreleaser_cli",
