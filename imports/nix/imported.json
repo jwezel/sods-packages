@@ -65104,6 +65104,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_haskell_gi_overloading"
   },
+  "haskell-language-server": {
+    "attr": "haskell-language-server",
+    "module": "nix_haskell_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_haskell_language_server"
+  },
   "haskell-lexer": {
     "attr": "dependency:/nix/store/lqbq090kxrdw6hngac2cfg4cgh567jr6-haskell-lexer-1.2.1.drv",
     "module": "nix_haskell_lexer",

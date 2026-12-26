@@ -10615,6 +10615,7 @@ from sods_packages.imported.nix_haskell_gettext import nix_haskell_gettext
 from sods_packages.imported.nix_haskell_gi import nix_haskell_gi
 from sods_packages.imported.nix_haskell_gi_base import nix_haskell_gi_base
 from sods_packages.imported.nix_haskell_gi_overloading import nix_haskell_gi_overloading
+from sods_packages.imported.nix_haskell_language_server import nix_haskell_language_server
 from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
 from sods_packages.imported.nix_haskell_src_exts import nix_haskell_src_exts
 from sods_packages.imported.nix_haskell_src_meta import nix_haskell_src_meta
@@ -25247,6 +25248,7 @@ PACKAGES: Map[str, Package] = Map([
   ('haskell-gi', nix_haskell_gi),
   ('haskell-gi-base', nix_haskell_gi_base),
   ('haskell-gi-overloading', nix_haskell_gi_overloading),
+  ('haskell-language-server', nix_haskell_language_server),
   ('haskell-lexer', nix_haskell_lexer),
   ('haskell-src-exts', nix_haskell_src_exts),
   ('haskell-src-meta', nix_haskell_src_meta),
