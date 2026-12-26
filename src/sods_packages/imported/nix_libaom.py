@@ -6,7 +6,6 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_libvmaf import nix_libvmaf
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_yasm import nix_yasm
 
@@ -25,7 +24,6 @@ nix_libaom = package(
   inputs=(
     nix_perl,
     nix_libvmaf,
-    nix_cmake,
     nix_python3,
     nix_yasm,
   ),

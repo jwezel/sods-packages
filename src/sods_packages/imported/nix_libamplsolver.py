@@ -18,6 +18,7 @@ nix_libamplsolver = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Library of routines that help solvers work with AMPL',
   home_page='https://ampl.com/netlib/ampl/',

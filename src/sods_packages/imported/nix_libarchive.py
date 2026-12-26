@@ -11,7 +11,7 @@ from sods_packages.imported.nix_lzo import nix_lzo
 from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods.pkgs import zstd
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_acl import nix_acl
 from sods.pkgs import xz
 
@@ -35,7 +35,7 @@ nix_libarchive = package(
     nix_glibc_locales,
     nix_openssl,
     zstd,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_acl,
     xz,
   ),

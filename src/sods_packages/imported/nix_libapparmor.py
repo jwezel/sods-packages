@@ -27,6 +27,7 @@ nix_libapparmor = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  source_root='libraries/libapparmor',
   inputs=(
     nix_perl,
     nix_libxcrypt,

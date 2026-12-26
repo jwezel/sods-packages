@@ -13796,19 +13796,27 @@ from sods_packages.imported.nix_libabigail import nix_libabigail
 from sods_packages.imported.nix_libabsolute import nix_libabsolute
 from sods_packages.imported.nix_libabw import nix_libabw
 from sods_packages.imported.nix_libacars import nix_libacars
+from sods_packages.imported.nix_libaccounts_glib import nix_libaccounts_glib
+from sods_packages.imported.nix_libacr38u import nix_libacr38u
 from sods_packages.imported.nix_libad9361 import nix_libad9361
 from sods_packages.imported.nix_libadwaita import nix_libadwaita
 from sods_packages.imported.nix_libaec import nix_libaec
+from sods_packages.imported.nix_libagar import nix_libagar
+from sods_packages.imported.nix_libagar_test import nix_libagar_test
 from sods_packages.imported.nix_libaio import nix_libaio
 from sods_packages.imported.nix_libajantv2 import nix_libajantv2
 from sods_packages.imported.nix_libamplsolver import nix_libamplsolver
+from sods_packages.imported.nix_libamqpcpp import nix_libamqpcpp
+from sods_packages.imported.nix_libansilove import nix_libansilove
 from sods_packages.imported.nix_libantlr3c import nix_libantlr3c
 from sods_packages.imported.nix_libao import nix_libao
 from sods_packages.imported.nix_libaom import nix_libaom
+from sods_packages.imported.nix_libaosd import nix_libaosd
 from sods_packages.imported.nix_libapparmor import nix_libapparmor
 from sods_packages.imported.nix_libappimage import nix_libappimage
 from sods_packages.imported.nix_libappindicator_gtk3 import nix_libappindicator_gtk3
 from sods_packages.imported.nix_libarchive import nix_libarchive
+from sods_packages.imported.nix_libarchive_qt import nix_libarchive_qt
 from sods_packages.imported.nix_libargon2 import nix_libargon2
 from sods_packages.imported.nix_libaribcaption import nix_libaribcaption
 from sods_packages.imported.nix_libass import nix_libass
@@ -31048,19 +31056,27 @@ PACKAGES: Map[str, Package] = Map([
   ('libabsolute', nix_libabsolute),
   ('libabw', nix_libabw),
   ('libacars', nix_libacars),
+  ('libaccounts-glib', nix_libaccounts_glib),
+  ('libacr38u', nix_libacr38u),
   ('libad9361', nix_libad9361),
   ('libadwaita', nix_libadwaita),
   ('libaec', nix_libaec),
+  ('libagar', nix_libagar),
+  ('libagar-test', nix_libagar_test),
   ('libaio', nix_libaio),
   ('libajantv2', nix_libajantv2),
   ('libamplsolver', nix_libamplsolver),
+  ('libamqpcpp', nix_libamqpcpp),
+  ('libansilove', nix_libansilove),
   ('libantlr3c', nix_libantlr3c),
   ('libao', nix_libao),
   ('libaom', nix_libaom),
+  ('libaosd', nix_libaosd),
   ('libapparmor', nix_libapparmor),
   ('libappimage', nix_libappimage),
   ('libappindicator-gtk3', nix_libappindicator_gtk3),
   ('libarchive', nix_libarchive),
+  ('libarchive-qt', nix_libarchive_qt),
   ('libargon2', nix_libargon2),
   ('libaribcaption', nix_libaribcaption),
   ('libass', nix_libass),
