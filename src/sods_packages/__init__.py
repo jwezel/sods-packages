@@ -8367,6 +8367,7 @@ from sods_packages.imported.nix_flashprint import nix_flashprint
 from sods_packages.imported.nix_flashprog import nix_flashprog
 from sods_packages.imported.nix_flashrom import nix_flashrom
 from sods_packages.imported.nix_flask import nix_flask
+from sods_packages.imported.nix_flask_caching import nix_flask_caching
 from sods_packages.imported.nix_flask_cors import nix_flask_cors
 from sods_packages.imported.nix_flask_sqlalchemy import nix_flask_sqlalchemy
 from sods_packages.imported.nix_flask_unsign import nix_flask_unsign
@@ -11958,13 +11959,29 @@ from sods_packages.imported.nix_isabelle import nix_isabelle
 from sods_packages.imported.nix_isal import nix_isal
 from sods_packages.imported.nix_iscan import nix_iscan
 from sods_packages.imported.nix_iscc import nix_iscc
+from sods_packages.imported.nix_isd import nix_isd
+from sods_packages.imported.nix_ised import nix_ised
 from sods_packages.imported.nix_isl import nix_isl
+from sods_packages.imported.nix_isle_portable_wrapped import nix_isle_portable_wrapped
 from sods_packages.imported.nix_iso_codes import nix_iso_codes
+from sods_packages.imported.nix_iso_flags import nix_iso_flags
 from sods_packages.imported.nix_iso3166 import nix_iso3166
 from sods_packages.imported.nix_isocline import nix_isocline
 from sods_packages.imported.nix_isodate import nix_isodate
+from sods_packages.imported.nix_isolate import nix_isolate
+from sods_packages.imported.nix_isolyzer import nix_isolyzer
+from sods_packages.imported.nix_isomd5sum import nix_isomd5sum
 from sods_packages.imported.nix_isort import nix_isort
 from sods_packages.imported.nix_ispc import nix_ispc
+from sods_packages.imported.nix_ispell import nix_ispell
+from sods_packages.imported.nix_ispike import nix_ispike
+from sods_packages.imported.nix_isponsorblocktv import nix_isponsorblocktv
+from sods_packages.imported.nix_isrcsubmit import nix_isrcsubmit
+from sods_packages.imported.nix_isso import nix_isso
+from sods_packages.imported.nix_issue2md import nix_issue2md
+from sods_packages.imported.nix_istioctl import nix_istioctl
+from sods_packages.imported.nix_isync import nix_isync
+from sods_packages.imported.nix_it_tools import nix_it_tools
 from sods_packages.imported.nix_iter import nix_iter
 from sods_packages.imported.nix_iterable_io import nix_iterable_io
 from sods_packages.imported.nix_itk import nix_itk
@@ -12723,6 +12740,7 @@ from sods_packages.imported.nix_libvpl import nix_libvpl
 from sods_packages.imported.nix_libvpx import nix_libvpx
 from sods_packages.imported.nix_libwacom import nix_libwacom
 from sods_packages.imported.nix_libwapcaplet import nix_libwapcaplet
+from sods_packages.imported.nix_libweaver import nix_libweaver
 from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libwebsockets import nix_libwebsockets
 from sods_packages.imported.nix_libwignernj import nix_libwignernj
@@ -23832,6 +23850,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flashprog', nix_flashprog),
   ('flashrom', nix_flashrom),
   ('flask', nix_flask),
+  ('flask-caching', nix_flask_caching),
   ('flask-cors', nix_flask_cors),
   ('flask-sqlalchemy', nix_flask_sqlalchemy),
   ('flask-unsign', nix_flask_unsign),
@@ -27423,13 +27442,29 @@ PACKAGES: Map[str, Package] = Map([
   ('isal', nix_isal),
   ('iscan', nix_iscan),
   ('iscc', nix_iscc),
+  ('isd', nix_isd),
+  ('ised', nix_ised),
   ('isl', nix_isl),
+  ('isle-portable-wrapped', nix_isle_portable_wrapped),
   ('iso-codes', nix_iso_codes),
+  ('iso-flags', nix_iso_flags),
   ('iso3166', nix_iso3166),
   ('isocline', nix_isocline),
   ('isodate', nix_isodate),
+  ('isolate', nix_isolate),
+  ('isolyzer', nix_isolyzer),
+  ('isomd5sum', nix_isomd5sum),
   ('isort', nix_isort),
   ('ispc', nix_ispc),
+  ('ispell', nix_ispell),
+  ('ispike', nix_ispike),
+  ('isponsorblocktv', nix_isponsorblocktv),
+  ('isrcsubmit', nix_isrcsubmit),
+  ('isso', nix_isso),
+  ('issue2md', nix_issue2md),
+  ('istioctl', nix_istioctl),
+  ('isync', nix_isync),
+  ('it-tools', nix_it_tools),
   ('iter', nix_iter),
   ('iterable-io', nix_iterable_io),
   ('itk', nix_itk),
@@ -28188,6 +28223,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libvpx', nix_libvpx),
   ('libwacom', nix_libwacom),
   ('libwapcaplet', nix_libwapcaplet),
+  ('libweaver', nix_libweaver),
   ('libwebp', nix_libwebp),
   ('libwebsockets', nix_libwebsockets),
   ('libwignernj', nix_libwignernj),

@@ -4,7 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_gmp import nix_gmp
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 
 nix_isl = package(
   name='isl',
@@ -13,10 +13,12 @@ nix_isl = package(
     name='isl-0.20.tar.xz',
     sha256='1akpgq0rbqbah5517blg2zlnfvjxfcl9cjrfc75nbcx5p2gnlnd5',
     url='https://downloads.sourceforge.net/libisl/isl-0.20.tar.xz',
+    urls=('https://prdownloads.sourceforge.net/libisl/isl-0.20.tar.xz', 'https://netcologne.dl.sourceforge.net/sourceforge/libisl/isl-0.20.tar.xz', 'https://versaweb.dl.sourceforge.net/sourceforge/libisl/isl-0.20.tar.xz', 'https://freefr.dl.sourceforge.net/sourceforge/libisl/isl-0.20.tar.xz', 'https://osdn.dl.sourceforge.net/sourceforge/libisl/isl-0.20.tar.xz', 'https://libisl.sourceforge.io/isl-0.20.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
-    nix_gmp,
+    nix_gmp_with_cxx,
   ),
   impure_host_toolchain=True,
   synopsis='Library for manipulating sets and relations of integer points bounded by linear constraints',

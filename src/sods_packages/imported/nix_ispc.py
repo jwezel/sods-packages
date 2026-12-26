@@ -5,11 +5,13 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_clang_21_1_8 import nix_clang_21_1_8
+from sods_packages.imported.nix_openmp import nix_openmp
 from sods_packages.imported.nix_onetbb import nix_onetbb
 from sods.pkgs import ncurses
 from sods.pkgs import flex
 from sods.pkgs import bison
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_python3 import nix_python3
 from sods.pkgs import which
 
@@ -26,11 +28,13 @@ nix_ispc = package(
   build_system=cmake_build_system,
   inputs=(
     nix_gnum4,
+    nix_llvm,
+    nix_clang_21_1_8,
+    nix_openmp,
     nix_onetbb,
     ncurses,
     flex,
     bison,
-    nix_cmake,
     nix_python3,
     which,
   ),
