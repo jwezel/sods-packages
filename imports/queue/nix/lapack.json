@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "lapack",
   "error": "lapack: missing source metadata",
+  "last_triage_error": "Fixes applied: mainrepo gnu-build-system install phase now passes SODS_MAKE_FLAGS (plus test in tests/lang/test_buildsystems.py); sods-packages nix_keyutils.py install phase sets ETCDIR/BINDIR/SBINDIR/SHAREDIR/MANDIR/INCLUDEDIR/LIBDIR/USRLIBDIR so its multi-output install no longer writes to /; sods-packages nix_docbook_xml.py now installs the zip contents into $out/xml/dtd/docbook instead of running make. Remaining: build the long openblas/cmake dependency chain (still compiling at session end), then add a compact manual nix_lapack.py wrapper package (lapack is a source-less Nixpkgs wrapper around openblas plus lapack-reference headers), register it in imports/nix/imported.json and src/sods_packages/__init__.py, verify `sods build lapack`, remove imports/queue/nix/lapack.json, and run the offline pytest suite.",
   "metadata": {
     "attr": "lapack",
     "availableOnHost": true,
