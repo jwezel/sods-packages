@@ -7,11 +7,11 @@ from sods.pkgs.package import package
 
 nix_laszip = package(
   name='laszip',
-  version='2.2.0',
+  version='3.5.0',
   source=origin(
     name='source',
-    sha256='183sbw63my1bfbckvrygz9ds0pw9nnylfhvc8zwxb30bi9xyqz2d',
-    url='https://github.com/LASzip/LASzip/archive/v2.2.0.tar.gz',
+    sha256='17jr6iy331pn3h8zw3cvjfm1dcl1kgwfp0nzjhxxw6mbg8b0i7y5',
+    url='https://github.com/LASzip/LASzip/archive/refs/tags/3.5.0.tar.gz',
     recursive=True,
     directory=True,
   ),
@@ -19,5 +19,5 @@ nix_laszip = package(
   impure_host_toolchain=True,
   synopsis='Turn quickly bulky LAS files into compact LAZ files without information loss',
   home_page='https://laszip.org',
-  license='LGPL-2.0',
+  license='Apache-2.0',
 )

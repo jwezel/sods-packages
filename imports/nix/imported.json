@@ -82968,35 +82968,152 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lapce"
   },
+  "laravel": {
+    "attr": "laravel",
+    "module": "nix_laravel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_laravel"
+  },
   "lark": {
     "attr": "dependency:/nix/store/xcf20f603c98f2la3hcqmap85pg786md-python3.14-lark-1.3.1.drv",
     "module": "nix_lark",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lark"
   },
+  "lark-cli": {
+    "attr": "lark-cli",
+    "module": "nix_lark_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lark_cli"
+  },
   "lasem": {
-    "attr": "dependency:/nix/store/ha43qjjzr1lpj8dywifywmmbmc10y8mz-lasem-0.4.4.drv",
+    "attr": "lasem",
     "module": "nix_lasem",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lasem"
   },
+  "lasso": {
+    "attr": "lasso",
+    "module": "nix_lasso",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lasso"
+  },
+  "last": {
+    "attr": "last",
+    "module": "nix_last",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_last"
+  },
+  "last-resort": {
+    "attr": "last-resort",
+    "module": "nix_last_resort",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_last_resort"
+  },
   "lastools": {
-    "attr": "LAStools",
+    "attr": "lastools",
     "module": "nix_lastools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lastools"
   },
+  "lastpass-cli": {
+    "attr": "lastpass-cli",
+    "module": "nix_lastpass_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lastpass_cli"
+  },
+  "lastversion": {
+    "attr": "lastversion",
+    "module": "nix_lastversion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lastversion"
+  },
+  "lasuite-docs": {
+    "attr": "lasuite-docs",
+    "module": "nix_lasuite_docs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lasuite_docs"
+  },
+  "lasuite-docs-collaboration-server": {
+    "attr": "lasuite-docs-collaboration-server",
+    "module": "nix_lasuite_docs_collaboration_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lasuite_docs_collaboration_server"
+  },
+  "lasuite-docs-frontend": {
+    "attr": "lasuite-docs-frontend",
+    "module": "nix_lasuite_docs_frontend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lasuite_docs_frontend"
+  },
+  "lasuite-docs-yhub-server": {
+    "attr": "lasuite-docs-yhub-server",
+    "module": "nix_lasuite_docs_yhub_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lasuite_docs_yhub_server"
+  },
+  "lasuite-drive": {
+    "attr": "lasuite-drive",
+    "module": "nix_lasuite_drive",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lasuite_drive"
+  },
+  "lasuite-meet": {
+    "attr": "lasuite-meet",
+    "module": "nix_lasuite_meet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lasuite_meet"
+  },
   "laszip": {
-    "attr": "dependency:/nix/store/ckhx9p681fa3as0ljw5737aw96365pzp-laszip-2.2.0.drv",
+    "aliases": [
+      "laszip_2"
+    ],
+    "attr": "laszip",
     "module": "nix_laszip",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_laszip"
   },
+  "latex2html": {
+    "attr": "latex2html",
+    "module": "nix_latex2html",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_latex2html"
+  },
+  "latex2mathml": {
+    "attr": "latex2mathml",
+    "module": "nix_latex2mathml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_latex2mathml"
+  },
+  "latexminted": {
+    "attr": "latexminted",
+    "module": "nix_latexminted",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_latexminted"
+  },
+  "latexml-oxide": {
+    "attr": "latexml-oxide",
+    "module": "nix_latexml_oxide",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_latexml_oxide"
+  },
+  "latexrun": {
+    "attr": "latexrun",
+    "module": "nix_latexrun",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_latexrun"
+  },
   "lato": {
-    "attr": "dependency:/nix/store/fv4qcyd21by1rh7pm1y6ij09ggqa7ps1-lato-2.0.drv",
+    "attr": "lato",
     "module": "nix_lato",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lato"
+  },
+  "latte-integrale": {
+    "attr": "latte-integrale",
+    "module": "nix_latte_integrale",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_latte_integrale"
   },
   "lattices": {
     "attr": "dependency:/nix/store/06drjzy8w6khkinfqsj8xfm794z5iqna-lattices-2.2.1.1.drv",

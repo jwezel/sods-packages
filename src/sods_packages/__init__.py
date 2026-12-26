@@ -13530,11 +13530,30 @@ from sods_packages.imported.nix_languagetool_rust import nix_languagetool_rust
 from sods_packages.imported.nix_lanraragi import nix_lanraragi
 from sods_packages.imported.nix_lao import nix_lao
 from sods_packages.imported.nix_lapce import nix_lapce
+from sods_packages.imported.nix_laravel import nix_laravel
 from sods_packages.imported.nix_lark import nix_lark
+from sods_packages.imported.nix_lark_cli import nix_lark_cli
 from sods_packages.imported.nix_lasem import nix_lasem
+from sods_packages.imported.nix_lasso import nix_lasso
+from sods_packages.imported.nix_last import nix_last
+from sods_packages.imported.nix_last_resort import nix_last_resort
 from sods_packages.imported.nix_lastools import nix_lastools
+from sods_packages.imported.nix_lastpass_cli import nix_lastpass_cli
+from sods_packages.imported.nix_lastversion import nix_lastversion
+from sods_packages.imported.nix_lasuite_docs import nix_lasuite_docs
+from sods_packages.imported.nix_lasuite_docs_collaboration_server import nix_lasuite_docs_collaboration_server
+from sods_packages.imported.nix_lasuite_docs_frontend import nix_lasuite_docs_frontend
+from sods_packages.imported.nix_lasuite_docs_yhub_server import nix_lasuite_docs_yhub_server
+from sods_packages.imported.nix_lasuite_drive import nix_lasuite_drive
+from sods_packages.imported.nix_lasuite_meet import nix_lasuite_meet
 from sods_packages.imported.nix_laszip import nix_laszip
+from sods_packages.imported.nix_latex2html import nix_latex2html
+from sods_packages.imported.nix_latex2mathml import nix_latex2mathml
+from sods_packages.imported.nix_latexminted import nix_latexminted
+from sods_packages.imported.nix_latexml_oxide import nix_latexml_oxide
+from sods_packages.imported.nix_latexrun import nix_latexrun
 from sods_packages.imported.nix_lato import nix_lato
+from sods_packages.imported.nix_latte_integrale import nix_latte_integrale
 from sods_packages.imported.nix_lattices import nix_lattices
 from sods_packages.imported.nix_layer_shell_qt import nix_layer_shell_qt
 from sods_packages.imported.nix_lazarus_gtk3 import nix_lazarus_gtk3
@@ -30560,11 +30579,30 @@ PACKAGES: Map[str, Package] = Map([
   ('lanraragi', nix_lanraragi),
   ('lao', nix_lao),
   ('lapce', nix_lapce),
+  ('laravel', nix_laravel),
   ('lark', nix_lark),
+  ('lark-cli', nix_lark_cli),
   ('lasem', nix_lasem),
+  ('lasso', nix_lasso),
+  ('last', nix_last),
+  ('last-resort', nix_last_resort),
   ('lastools', nix_lastools),
+  ('lastpass-cli', nix_lastpass_cli),
+  ('lastversion', nix_lastversion),
+  ('lasuite-docs', nix_lasuite_docs),
+  ('lasuite-docs-collaboration-server', nix_lasuite_docs_collaboration_server),
+  ('lasuite-docs-frontend', nix_lasuite_docs_frontend),
+  ('lasuite-docs-yhub-server', nix_lasuite_docs_yhub_server),
+  ('lasuite-drive', nix_lasuite_drive),
+  ('lasuite-meet', nix_lasuite_meet),
   ('laszip', nix_laszip),
+  ('latex2html', nix_latex2html),
+  ('latex2mathml', nix_latex2mathml),
+  ('latexminted', nix_latexminted),
+  ('latexml-oxide', nix_latexml_oxide),
+  ('latexrun', nix_latexrun),
   ('lato', nix_lato),
+  ('latte-integrale', nix_latte_integrale),
   ('lattices', nix_lattices),
   ('layer-shell-qt', nix_layer_shell_qt),
   ('lazarus-gtk3', nix_lazarus_gtk3),

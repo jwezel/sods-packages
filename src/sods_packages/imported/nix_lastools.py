@@ -12,8 +12,6 @@ nix_lastools = package(
     name='source',
     sha256='104amaxc6ndmg5y65l0p8cdg9hfrkxzkj0cysilhqshar33nnw3r',
     url='https://github.com/LAStools/LAStools/archive/refs/tags/v2.0.5.tar.gz',
-    method='git-fetch',
-    commit='refs/tags/v2.0.5',
     recursive=True,
     directory=True,
   ),
