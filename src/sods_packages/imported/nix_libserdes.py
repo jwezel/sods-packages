@@ -7,7 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_rdkafka import nix_rdkafka
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_curl import nix_curl
-from sods_packages.imported.nix_avro_c import nix_avro_c
+from sods_packages.imported.nix_avro_c_3336041f import nix_avro_c_3336041f
 from sods_packages.imported.nix_jansson import nix_jansson
 from sods.pkgs import which
 
@@ -28,7 +28,7 @@ nix_libserdes = package(
     nix_rdkafka,
     nix_perl,
     nix_curl,
-    nix_avro_c,
+    nix_avro_c_3336041f,
     nix_jansson,
     which,
   ),

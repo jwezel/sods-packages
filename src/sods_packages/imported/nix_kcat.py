@@ -7,7 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_rdkafka import nix_rdkafka
 from sods.pkgs import zlib
 from sods_packages.imported.nix_yajl import nix_yajl
-from sods_packages.imported.nix_avro_c import nix_avro_c
+from sods_packages.imported.nix_avro_c_3336041f import nix_avro_c_3336041f
 from sods_packages.imported.nix_libserdes import nix_libserdes
 from sods.pkgs import which
 
@@ -27,7 +27,7 @@ nix_kcat = package(
     nix_rdkafka,
     zlib,
     nix_yajl,
-    nix_avro_c,
+    nix_avro_c_3336041f,
     nix_libserdes,
     which,
   ),

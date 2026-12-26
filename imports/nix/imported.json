@@ -20890,15 +20890,12 @@
     "variable": "nix_avro"
   },
   "avro-c": {
-    "attr": "dependency:/nix/store/75nkqry0wl8dwwiggid20sm3i17h9qp0-avro-c-1.12.2.drv",
-    "module": "nix_avro_c",
+    "attr": "avro-c",
+    "module": "nix_avro_c_3336041f",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "variable": "nix_avro_c"
+    "variable": "nix_avro_c_3336041f"
   },
   "avro-c++": {
-    "aliases": [
-      "avro-c"
-    ],
     "attr": "avro-cpp",
     "module": "nix_avro_c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",

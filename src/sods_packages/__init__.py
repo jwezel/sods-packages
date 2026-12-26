@@ -3456,7 +3456,7 @@ from sods_packages.imported.nix_avra import nix_avra
 from sods_packages.imported.nix_avrdude import nix_avrdude
 from sods_packages.imported.nix_avrdudess import nix_avrdudess
 from sods_packages.imported.nix_avro import nix_avro
-from sods_packages.imported.nix_avro_c import nix_avro_c
+from sods_packages.imported.nix_avro_c_3336041f import nix_avro_c_3336041f
 from sods_packages.imported.nix_avro_c import nix_avro_c
 from sods_packages.imported.nix_avro_tools import nix_avro_tools
 from sods_packages.imported.nix_avy import nix_avy
@@ -19866,7 +19866,7 @@ PACKAGES: Map[str, Package] = Map([
   ('avrdude', nix_avrdude),
   ('avrdudess', nix_avrdudess),
   ('avro', nix_avro),
-  ('avro-c', nix_avro_c),
+  ('avro-c', nix_avro_c_3336041f),
   ('avro-c++', nix_avro_c),
   ('avro-tools', nix_avro_tools),
   ('avy', nix_avy),
