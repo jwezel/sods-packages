@@ -1,8 +1,8 @@
 {
-  "attempts": 1,
+  "attempts": 2,
   "attr": "drawio-headless",
   "error": "drawio-headless-32.6.10: missing source metadata",
-  "last_triage_error": "hermes failed (exit 1) or build validation failed",
+  "last_triage_error": "Restored changes reviewed and kept: manual nix_drawio_headless package (writeTextFile-style wrapper around drawio + xvfb-run, needs_source_dir=False), manual nix_drawio deb release package, manual nix_xvfb_run script wrapper, and xvfb meson extra configure flags; manifest and registry updated and queue entry still present. Build of drawio-headless runs but the session budget expired while the dependency chain was still compiling (currently libtool-2.6.2 running its slow check suite, followed by xvfb/xorg and drawio/xvfb-run). Remaining work: let the sods build of drawio-headless finish and fix any subsequent dependency/build errors. Note: a killed sods build leaves empty unregistered output dirs (e.g. *-libtool-2.6.2*) in the store that must be rmdir'd before retrying; also consider whether check phases should be skipped for packages whose Nix recipe has doCheck=false.",
   "metadata": {
     "attr": "drawio-headless-32.6.10",
     "availableOnHost": true,
