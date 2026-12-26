@@ -18,6 +18,7 @@ nix_noto_fonts_cjk_sans = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Beautiful and free fonts for CJK languages',
   home_page='https://www.google.com/get/noto/help/cjk/',

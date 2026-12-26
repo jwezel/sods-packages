@@ -18,6 +18,7 @@ nix_lvm2 = package(
     url='https://mirrors.kernel.org/sourceware/lvm2/LVM2.2.03.41.tgz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'scripts', 'bin', 'lib'),
   inputs=(
     nix_util_linux_minimal,

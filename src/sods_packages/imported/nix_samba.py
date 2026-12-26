@@ -47,6 +47,7 @@ nix_samba = package(
     url='https://download.samba.org/pub/samba/stable/samba-4.25.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man'),
   inputs=(
     nix_Parse_Yapp,

@@ -18430,6 +18430,9 @@
     "variable": "nix_ardugotools"
   },
   "arduino": {
+    "aliases": [
+      "arduino-core"
+    ],
     "attr": "arduino",
     "module": "nix_arduino",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -19159,6 +19162,9 @@
     "variable": "nix_asciidoc_full_with_plugins"
   },
   "asciidoctor": {
+    "aliases": [
+      "asciidoctor-with-extensions"
+    ],
     "attr": "asciidoctor",
     "module": "nix_asciidoctor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -20157,6 +20163,10 @@
     "variable": "nix_audacious_plugins"
   },
   "audacity": {
+    "aliases": [
+      "audacity_3",
+      "audacity_4"
+    ],
     "attr": "audacity",
     "module": "nix_audacity",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -23179,6 +23189,9 @@
     "variable": "nix_besley"
   },
   "bespokesynth": {
+    "aliases": [
+      "bespokesynth-with-vst2"
+    ],
     "attr": "bespokesynth",
     "module": "nix_bespokesynth",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -23764,6 +23777,12 @@
     "variable": "nix_binutils"
   },
   "binutils-wrapper": {
+    "aliases": [
+      "bintoolsNoLibc",
+      "binutils",
+      "binutilsNoLibc",
+      "binutils_nogold"
+    ],
     "attr": "bintools",
     "module": "nix_binutils_wrapper",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -25006,6 +25025,11 @@
     "variable": "nix_bolliedelayxt_lv2"
   },
   "bolt": {
+    "aliases": [
+      "bolt_20",
+      "bolt_21",
+      "bolt_22"
+    ],
     "attr": "bolt",
     "module": "nix_bolt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -32070,6 +32094,13 @@
     "variable": "nix_clamtk"
   },
   "clang": {
+    "aliases": [
+      "clang_19",
+      "clang_20",
+      "clang_21",
+      "clang_22",
+      "clang_multi"
+    ],
     "attr": "clang",
     "module": "nix_clang",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",

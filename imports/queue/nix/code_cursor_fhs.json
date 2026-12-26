@@ -1,8 +1,59 @@
 {
   "attr": "code-cursor-fhs",
-  "canonical": "code-cursor",
-  "error": "cursor: already queued for triage as code-cursor",
-  "metadata": null,
+  "error": "cursor: missing source metadata",
+  "metadata": {
+    "attr": "cursor",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/f2rdbjpsnm9zs9ihn3y06wjp96ll6hyb-cursor-3.27.22.drv": {
+        "attr": "cursor",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Wrapped variant of cursor which launches in a FHS compatible environment, should allow for easy usage of extensions without nix-specific modifications",
+        "doCheck": false,
+        "drvPath": "/nix/store/f2rdbjpsnm9zs9ihn3y06wjp96ll6hyb-cursor-3.27.22.drv",
+        "homepage": "https://cursor.com",
+        "license": "",
+        "name": "cursor-3.27.22",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "aarch64-linux",
+          "x86_64-linux",
+          "aarch64-darwin"
+        ],
+        "pname": "cursor",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "3.27.22"
+      }
+    },
+    "description": "Wrapped variant of cursor which launches in a FHS compatible environment, should allow for easy usage of extensions without nix-specific modifications",
+    "doCheck": false,
+    "drvPath": "/nix/store/f2rdbjpsnm9zs9ihn3y06wjp96ll6hyb-cursor-3.27.22.drv",
+    "homepage": "https://cursor.com",
+    "license": "",
+    "name": "cursor-3.27.22",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "aarch64-linux",
+      "x86_64-linux",
+      "aarch64-darwin"
+    ],
+    "pname": "cursor",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "3.27.22"
+  },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "already-queued"
+  "status": "needs-triage"
 }

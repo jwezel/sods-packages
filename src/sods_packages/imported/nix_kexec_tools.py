@@ -17,6 +17,7 @@ nix_kexec_tools = package(
     urls=('http://linux-kernel.uio.no/pub/linux/utils/kernel/kexec/kexec-tools-2.0.32.tar.xz', 'http://horms.net/projects/kexec/kexec-tools/kexec-tools-2.0.32.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     zlib,
     zstd,

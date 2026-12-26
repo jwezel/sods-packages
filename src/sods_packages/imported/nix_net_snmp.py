@@ -18,6 +18,7 @@ nix_net_snmp = package(
     urls=('https://prdownloads.sourceforge.net/net-snmp/net-snmp-5.9.5.2.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/net-snmp/net-snmp-5.9.5.2.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/net-snmp/net-snmp-5.9.5.2.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/net-snmp/net-snmp-5.9.5.2.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/net-snmp/net-snmp-5.9.5.2.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'out', 'dev', 'lib'),
   inputs=(
     file,

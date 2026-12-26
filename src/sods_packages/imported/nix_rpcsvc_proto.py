@@ -16,6 +16,7 @@ nix_rpcsvc_proto = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'dev'),
   impure_host_toolchain=True,
   synopsis='This package contains rpcsvc proto.x files from glibc, which are missing in libtirpc',

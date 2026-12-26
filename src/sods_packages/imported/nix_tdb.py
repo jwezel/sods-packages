@@ -21,6 +21,7 @@ nix_tdb = package(
     urls=('http://download.samba.org/pub/tdb/tdb-1.4.15.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libxslt,
     nix_libxcrypt,

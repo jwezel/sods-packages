@@ -1,8 +1,0 @@
-{
-  "attr": "arduino-core",
-  "canonical": "arduino",
-  "error": "arduino: already queued for triage as arduino",
-  "metadata": null,
-  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "already-queued"
-}

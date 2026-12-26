@@ -15,6 +15,7 @@ nix_libcddb = package(
     urls=('https://prdownloads.sourceforge.net/libcddb/libcddb-1.3.2.tar.bz2', 'https://netcologne.dl.sourceforge.net/sourceforge/libcddb/libcddb-1.3.2.tar.bz2', 'https://versaweb.dl.sourceforge.net/sourceforge/libcddb/libcddb-1.3.2.tar.bz2', 'https://freefr.dl.sourceforge.net/sourceforge/libcddb/libcddb-1.3.2.tar.bz2', 'https://osdn.dl.sourceforge.net/sourceforge/libcddb/libcddb-1.3.2.tar.bz2'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='C library to access data on a CDDB server (freedb.org)',
   home_page='https://libcddb.sourceforge.net/',

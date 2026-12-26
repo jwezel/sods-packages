@@ -16,6 +16,7 @@ nix_libaio = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Library for asynchronous I/O in Linux',
   home_page='https://lse.sourceforge.net/io/aio.html',

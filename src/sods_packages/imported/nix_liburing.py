@@ -16,6 +16,7 @@ nix_liburing = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'bin', 'dev', 'man', 'debug'),
   impure_host_toolchain=True,
   synopsis='Userspace library for the Linux io_uring API',

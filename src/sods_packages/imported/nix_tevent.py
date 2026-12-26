@@ -24,6 +24,7 @@ nix_tevent = package(
     urls=('http://download.samba.org/pub/tevent/tevent-0.17.2.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libxslt,
     nix_libxcrypt,

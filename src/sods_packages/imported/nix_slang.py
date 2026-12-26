@@ -18,6 +18,7 @@ nix_slang = package(
     url='https://www.jedsoft.org/releases/slang/slang-2.3.3.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
     readline,

@@ -1,8 +1,0 @@
-{
-  "attr": "bolt_22",
-  "canonical": "bolt_19",
-  "error": "bolt: already queued for triage as bolt_19",
-  "metadata": null,
-  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "already-queued"
-}

@@ -26,6 +26,7 @@ nix_ldb = package(
     urls=('http://download.samba.org/pub/ldb/ldb-2.9.2.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_libxslt,

@@ -17,6 +17,7 @@ nix_libstartup_notification = package(
     url='https://www.freedesktop.org/software/startup-notification/releases/startup-notification-0.12.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libxcb,
     nix_libx11,

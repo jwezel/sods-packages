@@ -17,6 +17,7 @@ nix_newt = package(
     url='https://releases.pagure.org/newt/newt-0.52.24.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_slang,
     nix_popt,

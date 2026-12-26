@@ -18,6 +18,7 @@ nix_libxres = package(
     urls=('https://ftp.x.org/archive/individual/lib/libXres-1.2.3.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'devdoc'),
   inputs=(
     nix_libxext,

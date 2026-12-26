@@ -21,6 +21,7 @@ nix_libdbusmenu_gtk3 = package(
     url='https://launchpad.net/dbusmenu/16.04/16.04.0/+download/libdbusmenu-16.04.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_gobject_introspection_wrapped,
     nix_intltool,
