@@ -5611,6 +5611,7 @@ from sods_packages.imported.nix_cod import nix_cod
 from sods_packages.imported.nix_codd import nix_codd
 from sods_packages.imported.nix_code import nix_code
 from sods_packages.imported.nix_code_cursor_fhs import nix_code_cursor_fhs
+from sods_packages.imported.nix_code_generator import nix_code_generator
 from sods_packages.imported.nix_code_maat import nix_code_maat
 from sods_packages.imported.nix_code_minimap import nix_code_minimap
 from sods_packages.imported.nix_code_nautilus import nix_code_nautilus
@@ -5878,6 +5879,7 @@ from sods_packages.imported.nix_contrast import nix_contrast
 from sods_packages.imported.nix_contravariant import nix_contravariant
 from sods_packages.imported.nix_controku import nix_controku
 from sods_packages.imported.nix_control_monad_free import nix_control_monad_free
+from sods_packages.imported.nix_controller_tools import nix_controller_tools
 from sods_packages.imported.nix_convbin import nix_convbin
 from sods_packages.imported.nix_convchain import nix_convchain
 from sods_packages.imported.nix_convco import nix_convco
@@ -11197,6 +11199,7 @@ from sods_packages.imported.nix_hellmaker import nix_hellmaker
 from sods_packages.imported.nix_hello_wayland import nix_hello_wayland
 from sods_packages.imported.nix_hellwal import nix_hellwal
 from sods_packages.imported.nix_helm import nix_helm
+from sods_packages.imported.nix_helm_4_3_3 import nix_helm_4_3_3
 from sods_packages.imported.nix_helm_dashboard import nix_helm_dashboard
 from sods_packages.imported.nix_helm_docs import nix_helm_docs
 from sods_packages.imported.nix_helm_ls import nix_helm_ls
@@ -13306,6 +13309,27 @@ from sods_packages.imported.nix_kubepug import nix_kubepug
 from sods_packages.imported.nix_kubergrunt import nix_kubergrunt
 from sods_packages.imported.nix_kubernetes import nix_kubernetes
 from sods_packages.imported.nix_kubernetes_helm import nix_kubernetes_helm
+from sods_packages.imported.nix_kubernetes_kcp import nix_kubernetes_kcp
+from sods_packages.imported.nix_kubernetes_metrics_server import nix_kubernetes_metrics_server
+from sods_packages.imported.nix_kubernetes_polaris import nix_kubernetes_polaris
+from sods_packages.imported.nix_kubernetes_validate import nix_kubernetes_validate
+from sods_packages.imported.nix_kubernix import nix_kubernix
+from sods_packages.imported.nix_kubescape import nix_kubescape
+from sods_packages.imported.nix_kubeseal import nix_kubeseal
+from sods_packages.imported.nix_kubesec import nix_kubesec
+from sods_packages.imported.nix_kubeshark import nix_kubeshark
+from sods_packages.imported.nix_kubespy import nix_kubespy
+from sods_packages.imported.nix_kubestroyer import nix_kubestroyer
+from sods_packages.imported.nix_kubeswitch import nix_kubeswitch
+from sods_packages.imported.nix_kubetail import nix_kubetail
+from sods_packages.imported.nix_kubetrim import nix_kubetrim
+from sods_packages.imported.nix_kubetui import nix_kubetui
+from sods_packages.imported.nix_kubeval import nix_kubeval
+from sods_packages.imported.nix_kubeval_schema import nix_kubeval_schema
+from sods_packages.imported.nix_kubevela import nix_kubevela
+from sods_packages.imported.nix_kubevirt import nix_kubevirt
+from sods_packages.imported.nix_kubevpn import nix_kubevpn
+from sods_packages.imported.nix_kubexhunt import nix_kubexhunt
 from sods_packages.imported.nix_kunitconversion import nix_kunitconversion
 from sods_packages.imported.nix_kuserfeedback import nix_kuserfeedback
 from sods_packages.imported.nix_kustomize import nix_kustomize
@@ -22423,6 +22447,7 @@ PACKAGES: Map[str, Package] = Map([
   ('codd', nix_codd),
   ('code', nix_code),
   ('code-cursor-fhs', nix_code_cursor_fhs),
+  ('code-generator', nix_code_generator),
   ('code-maat', nix_code_maat),
   ('code-minimap', nix_code_minimap),
   ('code-nautilus', nix_code_nautilus),
@@ -22690,6 +22715,7 @@ PACKAGES: Map[str, Package] = Map([
   ('contravariant', nix_contravariant),
   ('controku', nix_controku),
   ('control-monad-free', nix_control_monad_free),
+  ('controller-tools', nix_controller_tools),
   ('convbin', nix_convbin),
   ('convchain', nix_convchain),
   ('convco', nix_convco),
@@ -28009,6 +28035,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hello-wayland', nix_hello_wayland),
   ('hellwal', nix_hellwal),
   ('helm', nix_helm),
+  ('helm-4.3.3', nix_helm_4_3_3),
   ('helm-dashboard', nix_helm_dashboard),
   ('helm-docs', nix_helm_docs),
   ('helm-ls', nix_helm_ls),
@@ -30118,6 +30145,27 @@ PACKAGES: Map[str, Package] = Map([
   ('kubergrunt', nix_kubergrunt),
   ('kubernetes', nix_kubernetes),
   ('kubernetes-helm', nix_kubernetes_helm),
+  ('kubernetes-kcp', nix_kubernetes_kcp),
+  ('kubernetes-metrics-server', nix_kubernetes_metrics_server),
+  ('kubernetes-polaris', nix_kubernetes_polaris),
+  ('kubernetes-validate', nix_kubernetes_validate),
+  ('kubernix', nix_kubernix),
+  ('kubescape', nix_kubescape),
+  ('kubeseal', nix_kubeseal),
+  ('kubesec', nix_kubesec),
+  ('kubeshark', nix_kubeshark),
+  ('kubespy', nix_kubespy),
+  ('kubestroyer', nix_kubestroyer),
+  ('kubeswitch', nix_kubeswitch),
+  ('kubetail', nix_kubetail),
+  ('kubetrim', nix_kubetrim),
+  ('kubetui', nix_kubetui),
+  ('kubeval', nix_kubeval),
+  ('kubeval-schema', nix_kubeval_schema),
+  ('kubevela', nix_kubevela),
+  ('kubevirt', nix_kubevirt),
+  ('kubevpn', nix_kubevpn),
+  ('kubexhunt', nix_kubexhunt),
   ('kunitconversion', nix_kunitconversion),
   ('kuserfeedback', nix_kuserfeedback),
   ('kustomize', nix_kustomize),

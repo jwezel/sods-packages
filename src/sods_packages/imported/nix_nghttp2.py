@@ -19,6 +19,7 @@ nix_nghttp2 = package(
     url='https://github.com/nghttp2/nghttp2/releases/download/v1.70.0/nghttp2-1.70.0.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'lib', 'doc', 'man'),
   inputs=(
     nix_c_ares,

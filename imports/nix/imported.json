@@ -34079,6 +34079,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_code_cursor_fhs"
   },
+  "code-generator": {
+    "attr": "kubernetes-code-generator",
+    "module": "nix_code_generator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_code_generator"
+  },
   "code-maat": {
     "attr": "code-maat",
     "module": "nix_code_maat",
@@ -35729,6 +35735,12 @@
     "module": "nix_control_monad_free",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_control_monad_free"
+  },
+  "controller-tools": {
+    "attr": "kubernetes-controller-tools",
+    "module": "nix_controller_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_controller_tools"
   },
   "convbin": {
     "attr": "convbin",
@@ -68704,6 +68716,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_helm"
   },
+  "helm-4.3.3": {
+    "attr": "kubernetes-helm-wrapped",
+    "module": "nix_helm_4_3_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_helm_4_3_3"
+  },
   "helm-dashboard": {
     "attr": "helm-dashboard",
     "module": "nix_helm_dashboard",
@@ -81601,10 +81619,136 @@
     "variable": "nix_kubernetes"
   },
   "kubernetes-helm": {
-    "attr": "dependency:/nix/store/2pkpxdcnzpfi7qx9iy91622sh8gd2wpn-kubernetes-helm-4.3.3.drv",
+    "attr": "kubernetes-helm",
     "module": "nix_kubernetes_helm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kubernetes_helm"
+  },
+  "kubernetes-kcp": {
+    "attr": "kubernetes-kcp",
+    "module": "nix_kubernetes_kcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubernetes_kcp"
+  },
+  "kubernetes-metrics-server": {
+    "attr": "kubernetes-metrics-server",
+    "module": "nix_kubernetes_metrics_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubernetes_metrics_server"
+  },
+  "kubernetes-polaris": {
+    "attr": "kubernetes-polaris",
+    "module": "nix_kubernetes_polaris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubernetes_polaris"
+  },
+  "kubernetes-validate": {
+    "attr": "kubernetes-validate",
+    "module": "nix_kubernetes_validate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubernetes_validate"
+  },
+  "kubernix": {
+    "attr": "kubernix",
+    "module": "nix_kubernix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubernix"
+  },
+  "kubescape": {
+    "attr": "kubescape",
+    "module": "nix_kubescape",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubescape"
+  },
+  "kubeseal": {
+    "attr": "kubeseal",
+    "module": "nix_kubeseal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubeseal"
+  },
+  "kubesec": {
+    "attr": "kubesec",
+    "module": "nix_kubesec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubesec"
+  },
+  "kubeshark": {
+    "attr": "kubeshark",
+    "module": "nix_kubeshark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubeshark"
+  },
+  "kubespy": {
+    "attr": "kubespy",
+    "module": "nix_kubespy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubespy"
+  },
+  "kubestroyer": {
+    "attr": "kubestroyer",
+    "module": "nix_kubestroyer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubestroyer"
+  },
+  "kubeswitch": {
+    "attr": "kubeswitch",
+    "module": "nix_kubeswitch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubeswitch"
+  },
+  "kubetail": {
+    "attr": "kubetail",
+    "module": "nix_kubetail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubetail"
+  },
+  "kubetrim": {
+    "attr": "kubetrim",
+    "module": "nix_kubetrim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubetrim"
+  },
+  "kubetui": {
+    "attr": "kubetui",
+    "module": "nix_kubetui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubetui"
+  },
+  "kubeval": {
+    "attr": "kubeval",
+    "module": "nix_kubeval",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubeval"
+  },
+  "kubeval-schema": {
+    "attr": "kubeval-schema",
+    "module": "nix_kubeval_schema",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubeval_schema"
+  },
+  "kubevela": {
+    "attr": "kubevela",
+    "module": "nix_kubevela",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubevela"
+  },
+  "kubevirt": {
+    "attr": "kubevirt",
+    "module": "nix_kubevirt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubevirt"
+  },
+  "kubevpn": {
+    "attr": "kubevpn",
+    "module": "nix_kubevpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubevpn"
+  },
+  "kubexhunt": {
+    "attr": "kubexhunt",
+    "module": "nix_kubexhunt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubexhunt"
   },
   "kunitconversion": {
     "attr": "dependency:/nix/store/3y5xhl8ydrbvjp0xj2invc5zaj2ii3cr-kunitconversion-6.33.0.drv",
