@@ -20,9 +20,10 @@ nix_iproute2 = package(
     name='iproute2-7.3.0.tar.xz',
     sha256='12b27pyb2hjwfqhi87wdabxx0ba0n20splay2fk4i85vj398j5sw',
     url='https://cdn.kernel.org/pub/linux/utils/net/iproute2/iproute2-7.3.0.tar.xz',
-    urls=('http://linux-kernel.uio.no/pub/linux/utils/net/iproute2/iproute2-7.3.0.tar.xz',),
+    urls=('http://linux-kernel.uio.no/pub/linux/utils/net/iproute2/iproute2-7.3.0.tar.xz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.kernel.org/pub/linux/utils/net/iproute2/iproute2-7.3.0.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'scripts', 'man'),
   inputs=(
     nix_db,

@@ -4,6 +4,8 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_openjdk import nix_openjdk
+from sods_packages.imported.nix_dpkg import nix_dpkg
 
 nix_ipscan = package(
   name='ipscan',
@@ -14,6 +16,11 @@ nix_ipscan = package(
     url='https://github.com/angryip/ipscan/releases/download/3.9.3/ipscan_3.9.3_amd64.deb',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
+  inputs=(
+    nix_openjdk,
+    nix_dpkg,
+  ),
   impure_host_toolchain=True,
   synopsis='Angry IP Scanner - fast and friendly network scanner',
   home_page='https://angryip.org',

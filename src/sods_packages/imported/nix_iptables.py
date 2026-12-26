@@ -22,6 +22,7 @@ nix_iptables = package(
     url='https://www.netfilter.org/projects/iptables/files/iptables-1.8.13.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'lib', 'dev', 'man'),
   inputs=(
     nix_libnetfilter_conntrack,

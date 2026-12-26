@@ -4211,6 +4211,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_IPC_System_Simple"
   },
+  "IPMIView": {
+    "attr": "ipmiview",
+    "module": "nix_IPMIView",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_IPMIView"
+  },
   "IPNetwork2": {
     "attr": "dependency:/nix/store/3zdd9nr4cvljpsdi06n0wc0bdb5mh5z7-IPNetwork2-2.6.598.drv",
     "module": "nix_IPNetwork2",
@@ -71170,6 +71176,9 @@
     "variable": "nix_imgbrd_grabber"
   },
   "imgcat": {
+    "aliases": [
+      "img-cat"
+    ],
     "attr": "imgcat",
     "module": "nix_imgcat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -71606,6 +71615,9 @@
     "variable": "nix_inetutils"
   },
   "infamousplugins": {
+    "aliases": [
+      "infamousPlugins"
+    ],
     "attr": "infamousplugins",
     "module": "nix_infamousplugins",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -72782,26 +72794,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ipfs_cluster"
   },
+  "ipfs-upload-client": {
+    "attr": "ipfs-upload-client",
+    "module": "nix_ipfs_upload_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipfs_upload_client"
+  },
+  "ipgrep": {
+    "attr": "ipgrep",
+    "module": "nix_ipgrep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipgrep"
+  },
   "ipi": {
     "attr": "i-pi",
     "module": "nix_ipi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ipi"
   },
+  "ipinfo": {
+    "attr": "ipinfo",
+    "module": "nix_ipinfo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipinfo"
+  },
+  "iplan": {
+    "attr": "iplan",
+    "module": "nix_iplan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iplan"
+  },
+  "iplookup-gtk": {
+    "attr": "iplookup-gtk",
+    "module": "nix_iplookup_gtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iplookup_gtk"
+  },
+  "ipmicfg": {
+    "attr": "ipmicfg",
+    "module": "nix_ipmicfg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipmicfg"
+  },
   "ipmitool": {
-    "attr": "dependency:/nix/store/11j86q3sy7pcycmxyd3qxgk8mcql8mag-ipmitool-1.8.19-unstable-2025-02-18.drv",
+    "attr": "ipmitool",
     "module": "nix_ipmitool",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ipmitool"
   },
+  "ipmiutil": {
+    "attr": "ipmiutil",
+    "module": "nix_ipmiutil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipmiutil"
+  },
   "ipopt": {
-    "attr": "dependency:/nix/store/brwrf7f4p9zvcb366n9n4a5jgiy2rbq1-ipopt-3.14.20.drv",
+    "attr": "ipopt",
     "module": "nix_ipopt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ipopt"
   },
+  "ipp-usb": {
+    "attr": "ipp-usb",
+    "module": "nix_ipp_usb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipp_usb"
+  },
   "iprange": {
-    "attr": "dependency:/nix/store/ajy056ig7k9kh3jv8s1vp93w136dpgax-iprange-2.1.1.drv",
+    "attr": "iprange",
     "module": "nix_iprange",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_iprange"
@@ -72813,28 +72873,56 @@
     "variable": "nix_iproute"
   },
   "iproute2": {
-    "attr": "dependency:/nix/store/hjq8id4rh1rarp72jq8ja5f20yl46ym8-iproute2-7.3.0.drv",
+    "attr": "iproute2",
     "module": "nix_iproute2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_iproute2"
   },
+  "iprover": {
+    "attr": "iprover",
+    "module": "nix_iprover",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iprover"
+  },
   "ipscan": {
-    "attr": "angryipscanner",
+    "attr": "ipscan",
     "module": "nix_ipscan",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ipscan"
   },
   "ipset": {
-    "attr": "dependency:/nix/store/vxh2ipqw3pdy92819baygbnr5x56xlcg-ipset-7.24.drv",
+    "attr": "ipset",
     "module": "nix_ipset",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ipset"
   },
+  "ipsw": {
+    "attr": "ipsw",
+    "module": "nix_ipsw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipsw"
+  },
   "iptables": {
-    "attr": "dependency:/nix/store/lws8ry79a91z28a4bdflag1017f6whdx-iptables-1.8.13.drv",
+    "aliases": [
+      "iptables-legacy",
+      "iptables-nftables-compat"
+    ],
+    "attr": "iptables",
     "module": "nix_iptables",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_iptables"
+  },
+  "iptraf-ng": {
+    "attr": "iptraf-ng",
+    "module": "nix_iptraf_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iptraf_ng"
+  },
+  "iptsd": {
+    "attr": "iptsd",
+    "module": "nix_iptsd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iptsd"
   },
   "iputils": {
     "attr": "dependency:/nix/store/1wxcvns1d3ym9s0hw372m2h8dsr08b46-iputils-20250605.drv",

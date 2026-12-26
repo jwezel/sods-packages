@@ -705,6 +705,7 @@ from sods_packages.imported.nix_IO_Tty import nix_IO_Tty
 from sods_packages.imported.nix_IPC_Run import nix_IPC_Run
 from sods_packages.imported.nix_IPC_Run3 import nix_IPC_Run3
 from sods_packages.imported.nix_IPC_System_Simple import nix_IPC_System_Simple
+from sods_packages.imported.nix_IPMIView import nix_IPMIView
 from sods_packages.imported.nix_IPNetwork2 import nix_IPNetwork2
 from sods_packages.imported.nix_IRC_Utils import nix_IRC_Utils
 from sods_packages.imported.nix_Ical_Net import nix_Ical_Net
@@ -11878,15 +11879,27 @@ from sods_packages.imported.nix_iperf import nix_iperf
 from sods_packages.imported.nix_iperf3d import nix_iperf3d
 from sods_packages.imported.nix_ipfetch import nix_ipfetch
 from sods_packages.imported.nix_ipfs_cluster import nix_ipfs_cluster
+from sods_packages.imported.nix_ipfs_upload_client import nix_ipfs_upload_client
+from sods_packages.imported.nix_ipgrep import nix_ipgrep
 from sods_packages.imported.nix_ipi import nix_ipi
+from sods_packages.imported.nix_ipinfo import nix_ipinfo
+from sods_packages.imported.nix_iplan import nix_iplan
+from sods_packages.imported.nix_iplookup_gtk import nix_iplookup_gtk
+from sods_packages.imported.nix_ipmicfg import nix_ipmicfg
 from sods_packages.imported.nix_ipmitool import nix_ipmitool
+from sods_packages.imported.nix_ipmiutil import nix_ipmiutil
 from sods_packages.imported.nix_ipopt import nix_ipopt
+from sods_packages.imported.nix_ipp_usb import nix_ipp_usb
 from sods_packages.imported.nix_iprange import nix_iprange
 from sods_packages.imported.nix_iproute import nix_iproute
 from sods_packages.imported.nix_iproute2 import nix_iproute2
+from sods_packages.imported.nix_iprover import nix_iprover
 from sods_packages.imported.nix_ipscan import nix_ipscan
 from sods_packages.imported.nix_ipset import nix_ipset
+from sods_packages.imported.nix_ipsw import nix_ipsw
 from sods_packages.imported.nix_iptables import nix_iptables
+from sods_packages.imported.nix_iptraf_ng import nix_iptraf_ng
+from sods_packages.imported.nix_iptsd import nix_iptsd
 from sods_packages.imported.nix_iputils import nix_iputils
 from sods_packages.imported.nix_ipw2200_firmware import nix_ipw2200_firmware
 from sods_packages.imported.nix_ipykernel import nix_ipykernel
@@ -16099,6 +16112,7 @@ PACKAGES: Map[str, Package] = Map([
   ('IPC-Run', nix_IPC_Run),
   ('IPC-Run3', nix_IPC_Run3),
   ('IPC-System-Simple', nix_IPC_System_Simple),
+  ('IPMIView', nix_IPMIView),
   ('IPNetwork2', nix_IPNetwork2),
   ('IRC-Utils', nix_IRC_Utils),
   ('Ical.Net', nix_Ical_Net),
@@ -27272,15 +27286,27 @@ PACKAGES: Map[str, Package] = Map([
   ('iperf3d', nix_iperf3d),
   ('ipfetch', nix_ipfetch),
   ('ipfs-cluster', nix_ipfs_cluster),
+  ('ipfs-upload-client', nix_ipfs_upload_client),
+  ('ipgrep', nix_ipgrep),
   ('ipi', nix_ipi),
+  ('ipinfo', nix_ipinfo),
+  ('iplan', nix_iplan),
+  ('iplookup-gtk', nix_iplookup_gtk),
+  ('ipmicfg', nix_ipmicfg),
   ('ipmitool', nix_ipmitool),
+  ('ipmiutil', nix_ipmiutil),
   ('ipopt', nix_ipopt),
+  ('ipp-usb', nix_ipp_usb),
   ('iprange', nix_iprange),
   ('iproute', nix_iproute),
   ('iproute2', nix_iproute2),
+  ('iprover', nix_iprover),
   ('ipscan', nix_ipscan),
   ('ipset', nix_ipset),
+  ('ipsw', nix_ipsw),
   ('iptables', nix_iptables),
+  ('iptraf-ng', nix_iptraf_ng),
+  ('iptsd', nix_iptsd),
   ('iputils', nix_iputils),
   ('ipw2200-firmware', nix_ipw2200_firmware),
   ('ipykernel', nix_ipykernel),
