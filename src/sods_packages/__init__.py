@@ -13728,11 +13728,29 @@ from sods_packages.imported.nix_lenspect import nix_lenspect
 from sods_packages.imported.nix_leo_editor import nix_leo_editor
 from sods_packages.imported.nix_leo_lang import nix_leo_lang
 from sods_packages.imported.nix_leo2 import nix_leo2
+from sods_packages.imported.nix_leo3 import nix_leo3
+from sods_packages.imported.nix_leocad import nix_leocad
+from sods_packages.imported.nix_lepton_eda import nix_lepton_eda
+from sods_packages.imported.nix_lepton_jpeg_util import nix_lepton_jpeg_util
 from sods_packages.imported.nix_leptonica import nix_leptonica
+from sods_packages.imported.nix_leptosfmt import nix_leptosfmt
 from sods_packages.imported.nix_leqm_nrt import nix_leqm_nrt
 from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_lerna import nix_lerna
+from sods_packages.imported.nix_lerpn import nix_lerpn
+from sods_packages.imported.nix_lesbar import nix_lesbar
+from sods_packages.imported.nix_leshade import nix_leshade
 from sods_packages.imported.nix_less import nix_less
+from sods_packages.imported.nix_lessc import nix_lessc
 from sods_packages.imported.nix_lesscpy import nix_lesscpy
+from sods_packages.imported.nix_lesspass_cli import nix_lesspass_cli
+from sods_packages.imported.nix_lesspipe import nix_lesspipe
+from sods_packages.imported.nix_lethe import nix_lethe
+from sods_packages.imported.nix_letos import nix_letos
+from sods_packages.imported.nix_letos_plugins import nix_letos_plugins
+from sods_packages.imported.nix_letsdns import nix_letsdns
+from sods_packages.imported.nix_letterpress import nix_letterpress
+from sods_packages.imported.nix_levant import nix_levant
 from sods_packages.imported.nix_level_zero import nix_level_zero
 from sods_packages.imported.nix_leveldb import nix_leveldb
 from sods_packages.imported.nix_levenshtein import nix_levenshtein
@@ -14226,6 +14244,7 @@ from sods_packages.imported.nix_libssh import nix_libssh
 from sods_packages.imported.nix_libssh2 import nix_libssh2
 from sods_packages.imported.nix_libstartup_notification import nix_libstartup_notification
 from sods_packages.imported.nix_libstemmer import nix_libstemmer
+from sods_packages.imported.nix_libstroke import nix_libstroke
 from sods_packages.imported.nix_libsub import nix_libsub
 from sods_packages.imported.nix_libsvm import nix_libsvm
 from sods_packages.imported.nix_libsysprof_capture import nix_libsysprof_capture
@@ -30925,11 +30944,29 @@ PACKAGES: Map[str, Package] = Map([
   ('leo-editor', nix_leo_editor),
   ('leo-lang', nix_leo_lang),
   ('leo2', nix_leo2),
+  ('leo3', nix_leo3),
+  ('leocad', nix_leocad),
+  ('lepton-eda', nix_lepton_eda),
+  ('lepton-jpeg-util', nix_lepton_jpeg_util),
   ('leptonica', nix_leptonica),
+  ('leptosfmt', nix_leptosfmt),
   ('leqm-nrt', nix_leqm_nrt),
   ('lerc', nix_lerc),
+  ('lerna', nix_lerna),
+  ('lerpn', nix_lerpn),
+  ('lesbar', nix_lesbar),
+  ('leshade', nix_leshade),
   ('less', nix_less),
+  ('lessc', nix_lessc),
   ('lesscpy', nix_lesscpy),
+  ('lesspass-cli', nix_lesspass_cli),
+  ('lesspipe', nix_lesspipe),
+  ('lethe', nix_lethe),
+  ('letos', nix_letos),
+  ('letos-plugins', nix_letos_plugins),
+  ('letsdns', nix_letsdns),
+  ('letterpress', nix_letterpress),
+  ('levant', nix_levant),
   ('level-zero', nix_level_zero),
   ('leveldb', nix_leveldb),
   ('levenshtein', nix_levenshtein),
@@ -31423,6 +31460,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libssh2', nix_libssh2),
   ('libstartup-notification', nix_libstartup_notification),
   ('libstemmer', nix_libstemmer),
+  ('libstroke', nix_libstroke),
   ('libsub', nix_libsub),
   ('libsvm', nix_libsvm),
   ('libsysprof-capture', nix_libsysprof_capture),

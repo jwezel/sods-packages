@@ -4,10 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_six import nix_six
-from sods_packages.imported.nix_setuptools import nix_setuptools
-from sods_packages.imported.nix_ply import nix_ply
-from sods_packages.imported.nix_python3 import nix_python3
 
 nix_lesscpy = package(
   name='lesscpy',
@@ -20,12 +16,6 @@ nix_lesscpy = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
-  inputs=(
-    nix_six,
-    nix_setuptools,
-    nix_ply,
-    nix_python3,
-  ),
   impure_host_toolchain=True,
   synopsis='Python LESS Compiler',
   home_page='https://github.com/lesscpy/lesscpy',
