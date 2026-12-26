@@ -11983,14 +11983,31 @@ from sods_packages.imported.nix_issue2md import nix_issue2md
 from sods_packages.imported.nix_istioctl import nix_istioctl
 from sods_packages.imported.nix_isync import nix_isync
 from sods_packages.imported.nix_it_tools import nix_it_tools
+from sods_packages.imported.nix_itamae import nix_itamae
+from sods_packages.imported.nix_itch import nix_itch
+from sods_packages.imported.nix_itch_dl import nix_itch_dl
+from sods_packages.imported.nix_itchiodl import nix_itchiodl
+from sods_packages.imported.nix_itd import nix_itd
+from sods_packages.imported.nix_ite_backlight import nix_ite_backlight
 from sods_packages.imported.nix_iter import nix_iter
 from sods_packages.imported.nix_iterable_io import nix_iterable_io
+from sods_packages.imported.nix_itgmania import nix_itgmania
 from sods_packages.imported.nix_itk import nix_itk
 from sods_packages.imported.nix_itk_5_2_1 import nix_itk_5_2_1
+from sods_packages.imported.nix_itools import nix_itools
 from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
 from sods_packages.imported.nix_itstool import nix_itstool
+from sods_packages.imported.nix_itsx import nix_itsx
 from sods_packages.imported.nix_itypes import nix_itypes
+from sods_packages.imported.nix_iucode_tool import nix_iucode_tool
+from sods_packages.imported.nix_ivan import nix_ivan
 from sods_packages.imported.nix_iverilog import nix_iverilog
+from sods_packages.imported.nix_ivm import nix_ivm
+from sods_packages.imported.nix_ivpn import nix_ivpn
+from sods_packages.imported.nix_ivpn_service import nix_ivpn_service
+from sods_packages.imported.nix_ivpn_ui import nix_ivpn_ui
+from sods_packages.imported.nix_ivsc_firmware import nix_ivsc_firmware
+from sods_packages.imported.nix_ivy import nix_ivy
 from sods_packages.imported.nix_jack2 import nix_jack2
 from sods_packages.imported.nix_jam import nix_jam
 from sods_packages.imported.nix_jane_street_headers import nix_jane_street_headers
@@ -12455,6 +12472,7 @@ from sods_packages.imported.nix_libiscsi import nix_libiscsi
 from sods_packages.imported.nix_libisoburn import nix_libisoburn
 from sods_packages.imported.nix_libisofs import nix_libisofs
 from sods_packages.imported.nix_libite import nix_libite
+from sods_packages.imported.nix_libitl import nix_libitl
 from sods_packages.imported.nix_libixion import nix_libixion
 from sods_packages.imported.nix_libjack2 import nix_libjack2
 from sods_packages.imported.nix_libjaylink import nix_libjaylink
@@ -12556,6 +12574,7 @@ from sods_packages.imported.nix_libomemo_c import nix_libomemo_c
 from sods_packages.imported.nix_libopenmpt import nix_libopenmpt
 from sods_packages.imported.nix_liboping import nix_liboping
 from sods_packages.imported.nix_libopus import nix_libopus
+from sods_packages.imported.nix_liboqs import nix_liboqs
 from sods_packages.imported.nix_liborcus import nix_liborcus
 from sods_packages.imported.nix_libosinfo import nix_libosinfo
 from sods_packages.imported.nix_libossp_uuid import nix_libossp_uuid
@@ -27467,14 +27486,31 @@ PACKAGES: Map[str, Package] = Map([
   ('istioctl', nix_istioctl),
   ('isync', nix_isync),
   ('it-tools', nix_it_tools),
+  ('itamae', nix_itamae),
+  ('itch', nix_itch),
+  ('itch-dl', nix_itch_dl),
+  ('itchiodl', nix_itchiodl),
+  ('itd', nix_itd),
+  ('ite-backlight', nix_ite_backlight),
   ('iter', nix_iter),
   ('iterable-io', nix_iterable_io),
+  ('itgmania', nix_itgmania),
   ('itk', nix_itk),
   ('itk-5.2.1', nix_itk_5_2_1),
+  ('itools', nix_itools),
   ('itsdangerous', nix_itsdangerous),
   ('itstool', nix_itstool),
+  ('itsx', nix_itsx),
   ('itypes', nix_itypes),
+  ('iucode-tool', nix_iucode_tool),
+  ('ivan', nix_ivan),
   ('iverilog', nix_iverilog),
+  ('ivm', nix_ivm),
+  ('ivpn', nix_ivpn),
+  ('ivpn-service', nix_ivpn_service),
+  ('ivpn-ui', nix_ivpn_ui),
+  ('ivsc-firmware', nix_ivsc_firmware),
+  ('ivy', nix_ivy),
   ('jack2', nix_jack2),
   ('jam', nix_jam),
   ('jane-street-headers', nix_jane_street_headers),
@@ -27939,6 +27975,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libisoburn', nix_libisoburn),
   ('libisofs', nix_libisofs),
   ('libite', nix_libite),
+  ('libitl', nix_libitl),
   ('libixion', nix_libixion),
   ('libjack2', nix_libjack2),
   ('libjaylink', nix_libjaylink),
@@ -28040,6 +28077,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libopenmpt', nix_libopenmpt),
   ('liboping', nix_liboping),
   ('libopus', nix_libopus),
+  ('liboqs', nix_liboqs),
   ('liborcus', nix_liborcus),
   ('libosinfo', nix_libosinfo),
   ('libossp-uuid', nix_libossp_uuid),

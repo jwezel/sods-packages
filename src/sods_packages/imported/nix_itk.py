@@ -24,7 +24,7 @@ from sods_packages.imported.nix_vtk import nix_vtk
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_cli11 import nix_cli11
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
-from sods_packages.imported.nix_adios2 import nix_adios2
+from sods_packages.imported.nix_adios2_2_12_1 import nix_adios2_2_12_1
 from sods_packages.imported.nix_libogg import nix_libogg
 from sods_packages.imported.nix_lz4 import nix_lz4
 from sods_packages.imported.nix_onetbb import nix_onetbb
@@ -40,7 +40,7 @@ from sods_packages.imported.nix_utf8cpp import nix_utf8cpp
 from sods_packages.imported.nix_jsoncpp import nix_jsoncpp
 from sods_packages.imported.nix_double_conversion import nix_double_conversion
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
 
@@ -76,7 +76,7 @@ nix_itk = package(
     nix_boost,
     nix_cli11,
     nix_nlohmann_json,
-    nix_adios2,
+    nix_adios2_2_12_1,
     nix_libogg,
     nix_lz4,
     nix_onetbb,
@@ -92,7 +92,7 @@ nix_itk = package(
     nix_jsoncpp,
     nix_double_conversion,
     nix_libpng_apng,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_libjpeg_turbo,
     xz,
   ),

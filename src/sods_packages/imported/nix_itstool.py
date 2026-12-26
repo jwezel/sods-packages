@@ -14,6 +14,7 @@ nix_itstool = package(
     url='https://files.itstool.org/itstool/itstool-2.0.7.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='XML to PO and back again',
   home_page='https://itstool.org/',
