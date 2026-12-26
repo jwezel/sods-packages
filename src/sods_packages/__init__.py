@@ -13440,6 +13440,7 @@ from sods_packages.imported.nix_kubexit import nix_kubexit
 from sods_packages.imported.nix_kubexporter import nix_kubexporter
 from sods_packages.imported.nix_kubie import nix_kubie
 from sods_packages.imported.nix_kubo import nix_kubo
+from sods_packages.imported.nix_kubo_fs_repo_migrations import nix_kubo_fs_repo_migrations
 from sods_packages.imported.nix_kubo_migrator import nix_kubo_migrator
 from sods_packages.imported.nix_kulala_core import nix_kulala_core
 from sods_packages.imported.nix_kulala_fmt import nix_kulala_fmt
@@ -30681,6 +30682,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kubexporter', nix_kubexporter),
   ('kubie', nix_kubie),
   ('kubo', nix_kubo),
+  ('kubo-fs-repo-migrations', nix_kubo_fs_repo_migrations),
   ('kubo-migrator', nix_kubo_migrator),
   ('kulala-core', nix_kulala_core),
   ('kulala-fmt', nix_kulala_fmt),

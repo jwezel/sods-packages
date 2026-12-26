@@ -82413,6 +82413,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kubo"
   },
+  "kubo-fs-repo-migrations": {
+    "attr": "kubo-fs-repo-migrations",
+    "module": "nix_kubo_fs_repo_migrations",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubo_fs_repo_migrations"
+  },
   "kubo-migrator": {
     "aliases": [
       "kubo-migrator-unwrapped"
