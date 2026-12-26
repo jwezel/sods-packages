@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "gnupg1",
   "error": "gnupg1compat: missing source metadata",
+  "last_triage_error": "Session budget exhausted while building the slow dependency chain for gnupg1compat. Applied fixes: (1) sods-packages: added manual package src/sods_packages/imported/nix_gnupg1compat.py (trivial build system, wraps nix_gnupg outputs and creates gpg/gpgv compatibility symlinks) plus manifest entry and registry entry; (2) sods-packages: fixed nix_docbook5.py origin URL to working https://archive.docbook.org/xml/5.0.1/docbook-5.0.1.zip (hash 1iz3hq1lqgnshvlz4j9gvh4jy1ml74qf90vqf2ikbq0h4i2xzybs); (3) sods main repo: fixed readline package shlib link patch in src/sods/pkgs/packages/readline.py so -lncurses is placed in SHLIB_LIBS after objects (fixes undefined UP symbol under --as-needed toolchains) and added assertion in tests/conversion/test_packages.py (targeted pytest passes). Current blocker: the next build failure is nix_openssl (openssl-3.5.9): its GNU build system runs configure only when ./configure exists, but OpenSSL 3 uses ./Configure (capital C) and perl, so make fails with 'No targets specified and no makefile found'. Fix nix_openssl.py (or add an OpenSSL build system) to run ./Configure with the nix_perl input before make; then continue building the remaining graph (gnutls and gnupg etc.). Already built in store: gettext, sqlite, libgcrypt, libksba, libgpg-error, readline. Remaining work: fix openssl configure, finish gnupg1compat build dependencies, verify sods build gnupg1compat, remove imports/queue/nix/gnupg1.json, run full offline pytest suite.",
   "metadata": {
     "attr": "gnupg1compat",
     "availableOnHost": true,
