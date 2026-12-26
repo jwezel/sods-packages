@@ -4,7 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_ghc import nix_ghc
 from sods_packages.imported.nix_happy_lib import nix_happy_lib
 from sods.pkgs import which
 
@@ -18,7 +17,6 @@ nix_happy = package(
   ),
   build_system=gnu_build_system,
   inputs=(
-    nix_ghc,
     nix_happy_lib,
     which,
   ),

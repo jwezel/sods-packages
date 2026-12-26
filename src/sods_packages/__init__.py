@@ -4837,6 +4837,7 @@ from sods_packages.imported.nix_clang_21_1_8 import nix_clang_21_1_8
 from sods_packages.imported.nix_clang_analyzer import nix_clang_analyzer
 from sods_packages.imported.nix_clang_manpages import nix_clang_manpages
 from sods_packages.imported.nix_clang_tidy_sarif import nix_clang_tidy_sarif
+from sods_packages.imported.nix_clang_tools import nix_clang_tools
 from sods_packages.imported.nix_clang_uml import nix_clang_uml
 from sods_packages.imported.nix_clangbuildanalyzer import nix_clangbuildanalyzer
 from sods_packages.imported.nix_clanlib import nix_clanlib
@@ -18829,6 +18830,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clang-analyzer', nix_clang_analyzer),
   ('clang-manpages', nix_clang_manpages),
   ('clang-tidy-sarif', nix_clang_tidy_sarif),
+  ('clang-tools', nix_clang_tools),
   ('clang-uml', nix_clang_uml),
   ('clangbuildanalyzer', nix_clangbuildanalyzer),
   ('clanlib', nix_clanlib),

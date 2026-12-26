@@ -29374,6 +29374,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_clang_tidy_sarif"
   },
+  "clang-tools": {
+    "attr": "clang-tools",
+    "module": "nix_clang_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clang_tools"
+  },
   "clang-uml": {
     "attr": "clang-uml",
     "module": "nix_clang_uml",
