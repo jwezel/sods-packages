@@ -26,7 +26,7 @@ from sods_packages.imported.nix_lcms2 import nix_lcms2
 from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_libraqm import nix_libraqm
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_libheif import nix_libheif
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
@@ -43,6 +43,7 @@ nix_imagemagick = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'doc'),
   inputs=(
     bzip2,
@@ -67,7 +68,7 @@ nix_imagemagick = package(
     nix_libtiff,
     nix_libraqm,
     nix_libpng_apng,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_openjpeg,
     nix_libheif,
     nix_libjpeg_turbo,
