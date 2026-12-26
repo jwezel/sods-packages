@@ -69968,6 +69968,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_idnkit"
   },
+  "idris": {
+    "attr": "idris",
+    "module": "nix_idris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_idris"
+  },
   "idris2-wrapped": {
     "attr": "idris2",
     "module": "nix_idris2_wrapped",

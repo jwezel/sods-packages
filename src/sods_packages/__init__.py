@@ -11414,6 +11414,7 @@ from sods_packages.imported.nix_idle3_tools import nix_idle3_tools
 from sods_packages.imported.nix_idmail import nix_idmail
 from sods_packages.imported.nix_idna import nix_idna
 from sods_packages.imported.nix_idnkit import nix_idnkit
+from sods_packages.imported.nix_idris import nix_idris
 from sods_packages.imported.nix_idris2_wrapped import nix_idris2_wrapped
 from sods_packages.imported.nix_idsk import nix_idsk
 from sods_packages.imported.nix_idutils import nix_idutils
@@ -26397,6 +26398,7 @@ PACKAGES: Map[str, Package] = Map([
   ('idmail', nix_idmail),
   ('idna', nix_idna),
   ('idnkit', nix_idnkit),
+  ('idris', nix_idris),
   ('idris2-wrapped', nix_idris2_wrapped),
   ('idsk', nix_idsk),
   ('idutils', nix_idutils),
