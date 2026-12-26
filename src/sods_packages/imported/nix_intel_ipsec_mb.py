@@ -18,6 +18,7 @@ nix_intel_ipsec_mb = package(
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
+  source_root='lib',
   inputs=(
     nix_nasm,
   ),

@@ -71875,6 +71875,36 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_install_nothing"
   },
+  "instaloader": {
+    "attr": "instaloader",
+    "module": "nix_instaloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_instaloader"
+  },
+  "instawow": {
+    "attr": "instawow",
+    "module": "nix_instawow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_instawow"
+  },
+  "instead": {
+    "attr": "instead",
+    "module": "nix_instead",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_instead"
+  },
+  "insulator2": {
+    "attr": "insulator2",
+    "module": "nix_insulator2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_insulator2"
+  },
+  "insync-nautilus": {
+    "attr": "insync-nautilus",
+    "module": "nix_insync_nautilus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_insync_nautilus"
+  },
   "int_repr": {
     "attr": "dependency:/nix/store/i0lcqg25kxm6m7m2qg1kn0xk88qnkibc-ocaml5.5.2-int_repr-0.17.0.drv",
     "module": "nix_int_repr",
@@ -71899,11 +71929,92 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_integers"
   },
+  "integratorxx": {
+    "attr": "integratorxx",
+    "module": "nix_integratorxx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_integratorxx"
+  },
+  "integresql": {
+    "attr": "integresql",
+    "module": "nix_integresql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_integresql"
+  },
+  "integrity-scrub": {
+    "attr": "integrity-scrub",
+    "module": "nix_integrity_scrub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_integrity_scrub"
+  },
+  "intel-cmt-cat": {
+    "attr": "intel-cmt-cat",
+    "module": "nix_intel_cmt_cat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_cmt_cat"
+  },
+  "intel-compute-runtime": {
+    "attr": "intel-compute-runtime",
+    "module": "nix_intel_compute_runtime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_compute_runtime"
+  },
+  "intel-compute-runtime-legacy1": {
+    "attr": "intel-compute-runtime-legacy1",
+    "module": "nix_intel_compute_runtime_legacy1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_compute_runtime_legacy1"
+  },
+  "intel-gmmlib": {
+    "attr": "intel-gmmlib",
+    "module": "nix_intel_gmmlib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_gmmlib"
+  },
+  "intel-gpu-tools": {
+    "attr": "intel-gpu-tools",
+    "module": "nix_intel_gpu_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_gpu_tools"
+  },
+  "intel-graphics-compiler": {
+    "attr": "intel-graphics-compiler",
+    "module": "nix_intel_graphics_compiler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_graphics_compiler"
+  },
   "intel-ipsec-mb": {
-    "attr": "dependency:/nix/store/hxpi544smx38r1cx6rigbbbnk92zpr6r-intel-ipsec-mb-2.0.1.drv",
+    "attr": "intel-ipsec-mb",
     "module": "nix_intel_ipsec_mb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_intel_ipsec_mb"
+  },
+  "intel-llvm": {
+    "attr": "intel-llvm",
+    "module": "nix_intel_llvm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_llvm"
+  },
+  "intel-lpmd": {
+    "attr": "intel-lpmd",
+    "module": "nix_intel_lpmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_lpmd"
+  },
+  "intel-media-driver": {
+    "aliases": [
+      "intel-media-driver-free"
+    ],
+    "attr": "intel-media-driver",
+    "module": "nix_intel_media_driver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_media_driver"
+  },
+  "intel-media-sdk": {
+    "attr": "intel-media-sdk",
+    "module": "nix_intel_media_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_media_sdk"
   },
   "interpolate": {
     "attr": "dependency:/nix/store/2ycjvc34209hymh0ks2d767il4qx0275-interpolate-0.2.1.drv",
@@ -82045,6 +82156,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pefile"
   },
+  "peg": {
+    "attr": "dependency:/nix/store/8x4m3qz1ll3q26wvnzcngsm38wsk9j0s-peg-0.1.20.drv",
+    "module": "nix_peg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_peg"
+  },
   "pem": {
     "attr": "dependency:/nix/store/6ig9fk519bvsfpgnpbzhz4zh063khp6r-pem-0.2.4.drv",
     "module": "nix_pem",
@@ -90465,6 +90582,12 @@
     "module": "nix_unifdef",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unifdef"
+  },
+  "unified-memory-framework": {
+    "attr": "dependency:/nix/store/bsx4q36p68mhr39x91hvhq3i7fx1dawz-unified-memory-framework-1.3.1.drv",
+    "module": "nix_unified_memory_framework",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unified_memory_framework"
   },
   "unifont": {
     "attr": "dependency:/nix/store/n3w6cqqcz6cxkz6j40aldwxa08cb2zwy-unifont-18.0.02.drv",

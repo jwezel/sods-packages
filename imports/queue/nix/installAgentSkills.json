@@ -1,0 +1,51 @@
+{
+  "attr": "installAgentSkills",
+  "error": "install-agent-skills: missing source metadata",
+  "metadata": {
+    "attr": "install-agent-skills",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/mdc1bszi01g4h8fp8jdn7kb7105dksv2-install-agent-skills.drv": {
+        "attr": "install-agent-skills",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Tools to install Agent skills into the correct directories",
+        "doCheck": false,
+        "drvPath": "/nix/store/mdc1bszi01g4h8fp8jdn7kb7105dksv2-install-agent-skills.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "install-agent-skills",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "install-agent-skills",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Tools to install Agent skills into the correct directories",
+    "doCheck": false,
+    "drvPath": "/nix/store/mdc1bszi01g4h8fp8jdn7kb7105dksv2-install-agent-skills.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "install-agent-skills",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "install-agent-skills",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

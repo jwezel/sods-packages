@@ -11728,11 +11728,29 @@ from sods_packages.imported.nix_inspector import nix_inspector
 from sods_packages.imported.nix_inspectrum import nix_inspectrum
 from sods_packages.imported.nix_inspircd import nix_inspircd
 from sods_packages.imported.nix_install_nothing import nix_install_nothing
+from sods_packages.imported.nix_instaloader import nix_instaloader
+from sods_packages.imported.nix_instawow import nix_instawow
+from sods_packages.imported.nix_instead import nix_instead
+from sods_packages.imported.nix_insulator2 import nix_insulator2
+from sods_packages.imported.nix_insync_nautilus import nix_insync_nautilus
 from sods_packages.imported.nix_int_repr import nix_int_repr
 from sods_packages.imported.nix_integer_conversion import nix_integer_conversion
 from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
 from sods_packages.imported.nix_integers import nix_integers
+from sods_packages.imported.nix_integratorxx import nix_integratorxx
+from sods_packages.imported.nix_integresql import nix_integresql
+from sods_packages.imported.nix_integrity_scrub import nix_integrity_scrub
+from sods_packages.imported.nix_intel_cmt_cat import nix_intel_cmt_cat
+from sods_packages.imported.nix_intel_compute_runtime import nix_intel_compute_runtime
+from sods_packages.imported.nix_intel_compute_runtime_legacy1 import nix_intel_compute_runtime_legacy1
+from sods_packages.imported.nix_intel_gmmlib import nix_intel_gmmlib
+from sods_packages.imported.nix_intel_gpu_tools import nix_intel_gpu_tools
+from sods_packages.imported.nix_intel_graphics_compiler import nix_intel_graphics_compiler
 from sods_packages.imported.nix_intel_ipsec_mb import nix_intel_ipsec_mb
+from sods_packages.imported.nix_intel_llvm import nix_intel_llvm
+from sods_packages.imported.nix_intel_lpmd import nix_intel_lpmd
+from sods_packages.imported.nix_intel_media_driver import nix_intel_media_driver
+from sods_packages.imported.nix_intel_media_sdk import nix_intel_media_sdk
 from sods_packages.imported.nix_interpolate import nix_interpolate
 from sods_packages.imported.nix_intltool import nix_intltool
 from sods_packages.imported.nix_invariant import nix_invariant
@@ -13421,6 +13439,7 @@ from sods_packages.imported.nix_pebble import nix_pebble
 from sods_packages.imported.nix_pecu import nix_pecu
 from sods_packages.imported.nix_peewee import nix_peewee
 from sods_packages.imported.nix_pefile import nix_pefile
+from sods_packages.imported.nix_peg import nix_peg
 from sods_packages.imported.nix_pem import nix_pem
 from sods_packages.imported.nix_pendulum import nix_pendulum
 from sods_packages.imported.nix_pep440 import nix_pep440
@@ -14823,6 +14842,7 @@ from sods_packages.imported.nix_unicodedata2 import nix_unicodedata2
 from sods_packages.imported.nix_unidata_blocks import nix_unidata_blocks
 from sods_packages.imported.nix_unidecode import nix_unidecode
 from sods_packages.imported.nix_unifdef import nix_unifdef
+from sods_packages.imported.nix_unified_memory_framework import nix_unified_memory_framework
 from sods_packages.imported.nix_unifont import nix_unifont
 from sods_packages.imported.nix_unionFind import nix_unionFind
 from sods_packages.imported.nix_uniplate import nix_uniplate
@@ -26974,11 +26994,29 @@ PACKAGES: Map[str, Package] = Map([
   ('inspectrum', nix_inspectrum),
   ('inspircd', nix_inspircd),
   ('install-nothing', nix_install_nothing),
+  ('instaloader', nix_instaloader),
+  ('instawow', nix_instawow),
+  ('instead', nix_instead),
+  ('insulator2', nix_insulator2),
+  ('insync-nautilus', nix_insync_nautilus),
   ('int_repr', nix_int_repr),
   ('integer-conversion', nix_integer_conversion),
   ('integer-logarithms', nix_integer_logarithms),
   ('integers', nix_integers),
+  ('integratorxx', nix_integratorxx),
+  ('integresql', nix_integresql),
+  ('integrity-scrub', nix_integrity_scrub),
+  ('intel-cmt-cat', nix_intel_cmt_cat),
+  ('intel-compute-runtime', nix_intel_compute_runtime),
+  ('intel-compute-runtime-legacy1', nix_intel_compute_runtime_legacy1),
+  ('intel-gmmlib', nix_intel_gmmlib),
+  ('intel-gpu-tools', nix_intel_gpu_tools),
+  ('intel-graphics-compiler', nix_intel_graphics_compiler),
   ('intel-ipsec-mb', nix_intel_ipsec_mb),
+  ('intel-llvm', nix_intel_llvm),
+  ('intel-lpmd', nix_intel_lpmd),
+  ('intel-media-driver', nix_intel_media_driver),
+  ('intel-media-sdk', nix_intel_media_sdk),
   ('interpolate', nix_interpolate),
   ('intltool', nix_intltool),
   ('invariant', nix_invariant),
@@ -28667,6 +28705,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pecu', nix_pecu),
   ('peewee', nix_peewee),
   ('pefile', nix_pefile),
+  ('peg', nix_peg),
   ('pem', nix_pem),
   ('pendulum', nix_pendulum),
   ('pep440', nix_pep440),
@@ -30069,6 +30108,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unidata-blocks', nix_unidata_blocks),
   ('unidecode', nix_unidecode),
   ('unifdef', nix_unifdef),
+  ('unified-memory-framework', nix_unified_memory_framework),
   ('unifont', nix_unifont),
   ('unionFind', nix_unionFind),
   ('uniplate', nix_uniplate),

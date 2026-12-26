@@ -1,0 +1,51 @@
+{
+  "attr": "installFonts",
+  "error": "install-fonts-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "install-fonts-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/64gwwq1p4c6wj1hi5x2z2bkslkqj7h5p-install-fonts-hook.drv": {
+        "attr": "install-fonts-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Copies standard font extension into their respective installation path",
+        "doCheck": false,
+        "drvPath": "/nix/store/64gwwq1p4c6wj1hi5x2z2bkslkqj7h5p-install-fonts-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "install-fonts-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "install-fonts-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Copies standard font extension into their respective installation path",
+    "doCheck": false,
+    "drvPath": "/nix/store/64gwwq1p4c6wj1hi5x2z2bkslkqj7h5p-install-fonts-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "install-fonts-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "install-fonts-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

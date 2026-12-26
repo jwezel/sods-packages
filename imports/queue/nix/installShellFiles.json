@@ -1,0 +1,51 @@
+{
+  "attr": "installShellFiles",
+  "error": "install-shell-files: missing source metadata",
+  "metadata": {
+    "attr": "install-shell-files",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/q12ssbsf7b3k80dnrp3ybq42cw5pchrp-install-shell-files.drv": {
+        "attr": "install-shell-files",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/q12ssbsf7b3k80dnrp3ybq42cw5pchrp-install-shell-files.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "install-shell-files",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "install-shell-files",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/q12ssbsf7b3k80dnrp3ybq42cw5pchrp-install-shell-files.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "install-shell-files",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "install-shell-files",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
