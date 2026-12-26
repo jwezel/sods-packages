@@ -259,6 +259,8 @@ from sods_packages.imported.nix_CPAN_DistnameInfo import nix_CPAN_DistnameInfo
 from sods_packages.imported.nix_CPAN_Meta_Check import nix_CPAN_Meta_Check
 from sods_packages.imported.nix_CSharpier_MsBuild import nix_CSharpier_MsBuild
 from sods_packages.imported.nix_CT10nlo import nix_CT10nlo
+from sods_packages.imported.nix_CT14lo import nix_CT14lo
+from sods_packages.imported.nix_CT14nlo import nix_CT14nlo
 from sods_packages.imported.nix_CUnit import nix_CUnit
 from sods_packages.imported.nix_Cabal import nix_Cabal
 from sods_packages.imported.nix_Cabal_syntax import nix_Cabal_syntax
@@ -10706,14 +10708,36 @@ from sods_packages.imported.nix_herbe import nix_herbe
 from sods_packages.imported.nix_herbstluftwm import nix_herbstluftwm
 from sods_packages.imported.nix_hercules import nix_hercules
 from sods_packages.imported.nix_herdr import nix_herdr
+from sods_packages.imported.nix_herdr_core import nix_herdr_core
+from sods_packages.imported.nix_herdr_desktop import nix_herdr_desktop
 from sods_packages.imported.nix_here import nix_here
+from sods_packages.imported.nix_heretic_llm import nix_heretic_llm
+from sods_packages.imported.nix_hermit import nix_hermit
+from sods_packages.imported.nix_heroic import nix_heroic
+from sods_packages.imported.nix_heroic_unwrapped import nix_heroic_unwrapped
+from sods_packages.imported.nix_heroku import nix_heroku
+from sods_packages.imported.nix_herqq import nix_herqq
+from sods_packages.imported.nix_herwig import nix_herwig
+from sods_packages.imported.nix_hetzner_kube import nix_hetzner_kube
+from sods_packages.imported.nix_hevea import nix_hevea
+from sods_packages.imported.nix_hevi import nix_hevi
 from sods_packages.imported.nix_hevm import nix_hevm
 from sods_packages.imported.nix_hex import nix_hex
+from sods_packages.imported.nix_hex_a_hop import nix_hex_a_hop
+from sods_packages.imported.nix_hexagonrpc import nix_hexagonrpc
+from sods_packages.imported.nix_hexapdf import nix_hexapdf
+from sods_packages.imported.nix_hexbinhex import nix_hexbinhex
+from sods_packages.imported.nix_hexcurse import nix_hexcurse
+from sods_packages.imported.nix_hexd import nix_hexd
+from sods_packages.imported.nix_hexdiff import nix_hexdiff
+from sods_packages.imported.nix_hexdino import nix_hexdino
 from sods_packages.imported.nix_hexdump import nix_hexdump
+from sods_packages.imported.nix_hexedit import nix_hexedit
 from sods_packages.imported.nix_hfst_ospell import nix_hfst_ospell
 from sods_packages.imported.nix_hicolor_icon_theme import nix_hicolor_icon_theme
 from sods_packages.imported.nix_hidapi import nix_hidapi
 from sods_packages.imported.nix_hidapi_0_16_0 import nix_hidapi_0_16_0
+from sods_packages.imported.nix_highfive import nix_highfive
 from sods_packages.imported.nix_highlight import nix_highlight
 from sods_packages.imported.nix_highs import nix_highs
 from sods_packages.imported.nix_hinotify import nix_hinotify
@@ -13060,6 +13084,7 @@ from sods_packages.imported.nix_riemann_c_client import nix_riemann_c_client
 from sods_packages.imported.nix_rinutils import nix_rinutils
 from sods_packages.imported.nix_rio import nix_rio
 from sods_packages.imported.nix_ripgrep import nix_ripgrep
+from sods_packages.imported.nix_rivet import nix_rivet
 from sods_packages.imported.nix_rizin import nix_rizin
 from sods_packages.imported.nix_rjsmin import nix_rjsmin
 from sods_packages.imported.nix_rlwrap import nix_rlwrap
@@ -13601,6 +13626,7 @@ from sods_packages.imported.nix_th_lift import nix_th_lift
 from sods_packages.imported.nix_th_lift_instances import nix_th_lift_instances
 from sods_packages.imported.nix_th_orphans import nix_th_orphans
 from sods_packages.imported.nix_th_reify_many import nix_th_reify_many
+from sods_packages.imported.nix_thepeg import nix_thepeg
 from sods_packages.imported.nix_these import nix_these
 from sods_packages.imported.nix_thread_table import nix_thread_table
 from sods_packages.imported.nix_threadpoolctl import nix_threadpoolctl
@@ -14429,6 +14455,8 @@ PACKAGES: Map[str, Package] = Map([
   ('CPAN-Meta-Check', nix_CPAN_Meta_Check),
   ('CSharpier.MsBuild', nix_CSharpier_MsBuild),
   ('CT10nlo', nix_CT10nlo),
+  ('CT14lo', nix_CT14lo),
+  ('CT14nlo', nix_CT14nlo),
   ('CUnit', nix_CUnit),
   ('Cabal', nix_Cabal),
   ('Cabal-syntax', nix_Cabal_syntax),
@@ -24876,14 +24904,36 @@ PACKAGES: Map[str, Package] = Map([
   ('herbstluftwm', nix_herbstluftwm),
   ('hercules', nix_hercules),
   ('herdr', nix_herdr),
+  ('herdr-core', nix_herdr_core),
+  ('herdr-desktop', nix_herdr_desktop),
   ('here', nix_here),
+  ('heretic-llm', nix_heretic_llm),
+  ('hermit', nix_hermit),
+  ('heroic', nix_heroic),
+  ('heroic-unwrapped', nix_heroic_unwrapped),
+  ('heroku', nix_heroku),
+  ('herqq', nix_herqq),
+  ('herwig', nix_herwig),
+  ('hetzner-kube', nix_hetzner_kube),
+  ('hevea', nix_hevea),
+  ('hevi', nix_hevi),
   ('hevm', nix_hevm),
   ('hex', nix_hex),
+  ('hex-a-hop', nix_hex_a_hop),
+  ('hexagonrpc', nix_hexagonrpc),
+  ('hexapdf', nix_hexapdf),
+  ('hexbinhex', nix_hexbinhex),
+  ('hexcurse', nix_hexcurse),
+  ('hexd', nix_hexd),
+  ('hexdiff', nix_hexdiff),
+  ('hexdino', nix_hexdino),
   ('hexdump', nix_hexdump),
+  ('hexedit', nix_hexedit),
   ('hfst-ospell', nix_hfst_ospell),
   ('hicolor-icon-theme', nix_hicolor_icon_theme),
   ('hidapi', nix_hidapi),
   ('hidapi-0.16.0', nix_hidapi_0_16_0),
+  ('highfive', nix_highfive),
   ('highlight', nix_highlight),
   ('highs', nix_highs),
   ('hinotify', nix_hinotify),
@@ -27230,6 +27280,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rinutils', nix_rinutils),
   ('rio', nix_rio),
   ('ripgrep', nix_ripgrep),
+  ('rivet', nix_rivet),
   ('rizin', nix_rizin),
   ('rjsmin', nix_rjsmin),
   ('rlwrap', nix_rlwrap),
@@ -27771,6 +27822,7 @@ PACKAGES: Map[str, Package] = Map([
   ('th-lift-instances', nix_th_lift_instances),
   ('th-orphans', nix_th_orphans),
   ('th-reify-many', nix_th_reify_many),
+  ('thepeg', nix_thepeg),
   ('these', nix_these),
   ('thread-table', nix_thread_table),
   ('threadpoolctl', nix_threadpoolctl),
