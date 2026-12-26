@@ -9232,6 +9232,7 @@ from sods_packages.imported.nix_gcc import nix_gcc
 from sods_packages.imported.nix_gcc_14_4_0 import nix_gcc_14_4_0
 from sods_packages.imported.nix_gcc_arm_embedded import nix_gcc_arm_embedded
 from sods_packages.imported.nix_gcc_wrapper import nix_gcc_wrapper
+from sods_packages.imported.nix_gccgo import nix_gccgo
 from sods_packages.imported.nix_gccmakedep import nix_gccmakedep
 from sods_packages.imported.nix_gcdemu import nix_gcdemu
 from sods_packages.imported.nix_gcfflasher import nix_gcfflasher
@@ -25144,6 +25145,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gcc-14.4.0', nix_gcc_14_4_0),
   ('gcc-arm-embedded', nix_gcc_arm_embedded),
   ('gcc-wrapper', nix_gcc_wrapper),
+  ('gccgo', nix_gccgo),
   ('gccmakedep', nix_gccmakedep),
   ('gcdemu', nix_gcdemu),
   ('gcfflasher', nix_gcfflasher),
