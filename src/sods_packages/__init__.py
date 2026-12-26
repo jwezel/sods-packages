@@ -12111,6 +12111,7 @@ from sods_packages.imported.nix_iwd import nix_iwd
 from sods_packages.imported.nix_iwe import nix_iwe
 from sods_packages.imported.nix_iwgtk import nix_iwgtk
 from sods_packages.imported.nix_iwmenu import nix_iwmenu
+from sods_packages.imported.nix_iwona import nix_iwona
 from sods_packages.imported.nix_iwqr import nix_iwqr
 from sods_packages.imported.nix_ixwebsocket import nix_ixwebsocket
 from sods_packages.imported.nix_izrss import nix_izrss
@@ -27801,6 +27802,7 @@ PACKAGES: Map[str, Package] = Map([
   ('iwe', nix_iwe),
   ('iwgtk', nix_iwgtk),
   ('iwmenu', nix_iwmenu),
+  ('iwona', nix_iwona),
   ('iwqr', nix_iwqr),
   ('ixwebsocket', nix_ixwebsocket),
   ('izrss', nix_izrss),
