@@ -12777,27 +12777,46 @@ from sods_packages.imported.nix_kclvm import nix_kclvm
 from sods_packages.imported.nix_kclvm_cli import nix_kclvm_cli
 from sods_packages.imported.nix_kcmutils import nix_kcmutils
 from sods_packages.imported.nix_kcodecs import nix_kcodecs
+from sods_packages.imported.nix_kcollectd import nix_kcollectd
 from sods_packages.imported.nix_kcolorscheme import nix_kcolorscheme
 from sods_packages.imported.nix_kcompletion import nix_kcompletion
+from sods_packages.imported.nix_kconf import nix_kconf
 from sods_packages.imported.nix_kconfig import nix_kconfig
+from sods_packages.imported.nix_kconfig_frontends import nix_kconfig_frontends
+from sods_packages.imported.nix_kconfig_lsp import nix_kconfig_lsp
 from sods_packages.imported.nix_kconfigwidgets import nix_kconfigwidgets
 from sods_packages.imported.nix_kcoreaddons import nix_kcoreaddons
+from sods_packages.imported.nix_kcov import nix_kcov
 from sods_packages.imported.nix_kcp import nix_kcp
 from sods_packages.imported.nix_kcrash import nix_kcrash
+from sods_packages.imported.nix_kdbg import nix_kdbg
 from sods_packages.imported.nix_kdbusaddons import nix_kdbusaddons
 from sods_packages.imported.nix_kde import nix_kde
+from sods_packages.imported.nix_kde_gruvbox import nix_kde_gruvbox
+from sods_packages.imported.nix_kde_material_you_colors import nix_kde_material_you_colors
+from sods_packages.imported.nix_kde_modernclock import nix_kde_modernclock
+from sods_packages.imported.nix_kde_rounded_corners import nix_kde_rounded_corners
 from sods_packages.imported.nix_kdeclarative import nix_kdeclarative
 from sods_packages.imported.nix_kdecoration import nix_kdecoration
 from sods_packages.imported.nix_kded import nix_kded
 from sods_packages.imported.nix_kdegraphics_mobipocket import nix_kdegraphics_mobipocket
 from sods_packages.imported.nix_kdf import nix_kdf
 from sods_packages.imported.nix_kdiagram import nix_kdiagram
+from sods_packages.imported.nix_kdiff3 import nix_kdiff3
+from sods_packages.imported.nix_kdigger import nix_kdigger
+from sods_packages.imported.nix_kdiskmark import nix_kdiskmark
 from sods_packages.imported.nix_kdl_hs import nix_kdl_hs
+from sods_packages.imported.nix_kdlfmt import nix_kdlfmt
 from sods_packages.imported.nix_kdnssd import nix_kdnssd
+from sods_packages.imported.nix_kdocker import nix_kdocker
 from sods_packages.imported.nix_kdoctools import nix_kdoctools
+from sods_packages.imported.nix_kdotool import nix_kdotool
 from sods_packages.imported.nix_kdsoap import nix_kdsoap
 from sods_packages.imported.nix_kdsoap_ws_discovery_client import nix_kdsoap_ws_discovery_client
 from sods_packages.imported.nix_ke import nix_ke
+from sods_packages.imported.nix_kea import nix_kea
+from sods_packages.imported.nix_keama import nix_keama
+from sods_packages.imported.nix_keedump import nix_keedump
 from sods_packages.imported.nix_keepkey import nix_keepkey
 from sods_packages.imported.nix_kepubify import nix_kepubify
 from sods_packages.imported.nix_kexec_tools import nix_kexec_tools
@@ -13592,6 +13611,7 @@ from sods_packages.imported.nix_lndir import nix_lndir
 from sods_packages.imported.nix_localsearch import nix_localsearch
 from sods_packages.imported.nix_locket import nix_locket
 from sods_packages.imported.nix_lockfile import nix_lockfile
+from sods_packages.imported.nix_log4cplus import nix_log4cplus
 from sods_packages.imported.nix_log4cpp import nix_log4cpp
 from sods_packages.imported.nix_logbook import nix_logbook
 from sods_packages.imported.nix_logfire import nix_logfire
@@ -29072,27 +29092,46 @@ PACKAGES: Map[str, Package] = Map([
   ('kclvm_cli', nix_kclvm_cli),
   ('kcmutils', nix_kcmutils),
   ('kcodecs', nix_kcodecs),
+  ('kcollectd', nix_kcollectd),
   ('kcolorscheme', nix_kcolorscheme),
   ('kcompletion', nix_kcompletion),
+  ('kconf', nix_kconf),
   ('kconfig', nix_kconfig),
+  ('kconfig-frontends', nix_kconfig_frontends),
+  ('kconfig-lsp', nix_kconfig_lsp),
   ('kconfigwidgets', nix_kconfigwidgets),
   ('kcoreaddons', nix_kcoreaddons),
+  ('kcov', nix_kcov),
   ('kcp', nix_kcp),
   ('kcrash', nix_kcrash),
+  ('kdbg', nix_kdbg),
   ('kdbusaddons', nix_kdbusaddons),
   ('kde', nix_kde),
+  ('kde-gruvbox', nix_kde_gruvbox),
+  ('kde-material-you-colors', nix_kde_material_you_colors),
+  ('kde-modernclock', nix_kde_modernclock),
+  ('kde-rounded-corners', nix_kde_rounded_corners),
   ('kdeclarative', nix_kdeclarative),
   ('kdecoration', nix_kdecoration),
   ('kded', nix_kded),
   ('kdegraphics-mobipocket', nix_kdegraphics_mobipocket),
   ('kdf', nix_kdf),
   ('kdiagram', nix_kdiagram),
+  ('kdiff3', nix_kdiff3),
+  ('kdigger', nix_kdigger),
+  ('kdiskmark', nix_kdiskmark),
   ('kdl-hs', nix_kdl_hs),
+  ('kdlfmt', nix_kdlfmt),
   ('kdnssd', nix_kdnssd),
+  ('kdocker', nix_kdocker),
   ('kdoctools', nix_kdoctools),
+  ('kdotool', nix_kdotool),
   ('kdsoap', nix_kdsoap),
   ('kdsoap-ws-discovery-client', nix_kdsoap_ws_discovery_client),
   ('ke', nix_ke),
+  ('kea', nix_kea),
+  ('keama', nix_keama),
+  ('keedump', nix_keedump),
   ('keepkey', nix_keepkey),
   ('kepubify', nix_kepubify),
   ('kexec-tools', nix_kexec_tools),
@@ -29887,6 +29926,7 @@ PACKAGES: Map[str, Package] = Map([
   ('localsearch', nix_localsearch),
   ('locket', nix_locket),
   ('lockfile', nix_lockfile),
+  ('log4cplus', nix_log4cplus),
   ('log4cpp', nix_log4cpp),
   ('logbook', nix_logbook),
   ('logfire', nix_logfire),
