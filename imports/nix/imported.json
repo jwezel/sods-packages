@@ -4634,6 +4634,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_JuicyPixels"
   },
+  "JuliaMono-ttf": {
+    "attr": "julia-mono",
+    "module": "nix_JuliaMono_ttf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_JuliaMono_ttf"
+  },
   "K4os.Compression.LZ4": {
     "attr": "dependency:/nix/store/ps2fla56kf9al3pbw6gx1lq3klqwrxcm-K4os.Compression.LZ4-1.3.8.drv",
     "module": "nix_K4os_Compression_LZ4",
@@ -76921,17 +76927,133 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jstest_gtk"
   },
+  "jsubfinder": {
+    "attr": "jsubfinder",
+    "module": "nix_jsubfinder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jsubfinder"
+  },
+  "jsvc": {
+    "attr": "jsvc",
+    "module": "nix_jsvc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jsvc"
+  },
+  "jtag-remote-server": {
+    "attr": "jtag-remote-server",
+    "module": "nix_jtag_remote_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jtag_remote_server"
+  },
+  "jtbl": {
+    "attr": "jtbl",
+    "module": "nix_jtbl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jtbl"
+  },
+  "jtc": {
+    "attr": "jtc",
+    "module": "nix_jtc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jtc"
+  },
+  "jtds": {
+    "attr": "jtds_jdbc",
+    "module": "nix_jtds",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jtds"
+  },
+  "jtdx": {
+    "attr": "jtdx",
+    "module": "nix_jtdx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jtdx"
+  },
+  "juce": {
+    "attr": "juce",
+    "module": "nix_juce",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_juce"
+  },
   "judy": {
-    "attr": "dependency:/nix/store/d17vjvbnfvm5zf45640g3j5jxpw7h083-judy-1.0.5.drv",
+    "attr": "judy",
     "module": "nix_judy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_judy"
   },
+  "jugglinglab": {
+    "attr": "jugglinglab",
+    "module": "nix_jugglinglab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jugglinglab"
+  },
+  "juicefs": {
+    "attr": "juicefs",
+    "module": "nix_juicefs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_juicefs"
+  },
+  "juicity": {
+    "attr": "juicity",
+    "module": "nix_juicity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_juicity"
+  },
+  "juju": {
+    "attr": "juju",
+    "module": "nix_juju",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_juju"
+  },
   "jujutsu": {
-    "attr": "dependency:/nix/store/8c4ljx9mz3nbb8c3xxrfv51x2zg1dx7y-jujutsu-0.48.0.drv",
+    "attr": "jujutsu",
     "module": "nix_jujutsu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jujutsu"
+  },
+  "jujuutils": {
+    "attr": "jujuutils",
+    "module": "nix_jujuutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jujuutils"
+  },
+  "julec": {
+    "attr": "julec",
+    "module": "nix_julec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_julec"
+  },
+  "juledoc": {
+    "attr": "juledoc",
+    "module": "nix_juledoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_juledoc"
+  },
+  "julefmt": {
+    "attr": "julefmt",
+    "module": "nix_julefmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_julefmt"
+  },
+  "julia": {
+    "aliases": [
+      "julia-stable"
+    ],
+    "attr": "julia",
+    "module": "nix_julia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_julia"
+  },
+  "julia-bin": {
+    "aliases": [
+      "julia-lts",
+      "julia-lts-bin",
+      "julia-stable-bin"
+    ],
+    "attr": "julia-bin",
+    "module": "nix_julia_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_julia_bin"
   },
   "junit": {
     "attr": "dependency:/nix/store/14kpc0hga4n1vlxrwl54df0i2np1lngg-ocaml5.5.2-junit-2.3.0.drv",

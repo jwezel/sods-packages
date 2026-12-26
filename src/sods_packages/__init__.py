@@ -775,6 +775,7 @@ from sods_packages.imported.nix_JsonPointer_Net import nix_JsonPointer_Net
 from sods_packages.imported.nix_JsonSchema_Net import nix_JsonSchema_Net
 from sods_packages.imported.nix_JsonSignature import nix_JsonSignature
 from sods_packages.imported.nix_JuicyPixels import nix_JuicyPixels
+from sods_packages.imported.nix_JuliaMono_ttf import nix_JuliaMono_ttf
 from sods_packages.imported.nix_K4os_Compression_LZ4 import nix_K4os_Compression_LZ4
 from sods_packages.imported.nix_KDDockWidgets import nix_KDDockWidgets
 from sods_packages.imported.nix_KDSingleApplication import nix_KDSingleApplication
@@ -12555,8 +12556,26 @@ from sods_packages.imported.nix_jsonwatch import nix_jsonwatch
 from sods_packages.imported.nix_jspecify import nix_jspecify
 from sods_packages.imported.nix_jst_config import nix_jst_config
 from sods_packages.imported.nix_jstest_gtk import nix_jstest_gtk
+from sods_packages.imported.nix_jsubfinder import nix_jsubfinder
+from sods_packages.imported.nix_jsvc import nix_jsvc
+from sods_packages.imported.nix_jtag_remote_server import nix_jtag_remote_server
+from sods_packages.imported.nix_jtbl import nix_jtbl
+from sods_packages.imported.nix_jtc import nix_jtc
+from sods_packages.imported.nix_jtds import nix_jtds
+from sods_packages.imported.nix_jtdx import nix_jtdx
+from sods_packages.imported.nix_juce import nix_juce
 from sods_packages.imported.nix_judy import nix_judy
+from sods_packages.imported.nix_jugglinglab import nix_jugglinglab
+from sods_packages.imported.nix_juicefs import nix_juicefs
+from sods_packages.imported.nix_juicity import nix_juicity
+from sods_packages.imported.nix_juju import nix_juju
 from sods_packages.imported.nix_jujutsu import nix_jujutsu
+from sods_packages.imported.nix_jujuutils import nix_jujuutils
+from sods_packages.imported.nix_julec import nix_julec
+from sods_packages.imported.nix_juledoc import nix_juledoc
+from sods_packages.imported.nix_julefmt import nix_julefmt
+from sods_packages.imported.nix_julia import nix_julia
+from sods_packages.imported.nix_julia_bin import nix_julia_bin
 from sods_packages.imported.nix_junit import nix_junit
 from sods_packages.imported.nix_junit_alcotest import nix_junit_alcotest
 from sods_packages.imported.nix_jupyter_builder import nix_jupyter_builder
@@ -16829,6 +16848,7 @@ PACKAGES: Map[str, Package] = Map([
   ('JsonSchema.Net', nix_JsonSchema_Net),
   ('JsonSignature', nix_JsonSignature),
   ('JuicyPixels', nix_JuicyPixels),
+  ('JuliaMono-ttf', nix_JuliaMono_ttf),
   ('K4os.Compression.LZ4', nix_K4os_Compression_LZ4),
   ('KDDockWidgets', nix_KDDockWidgets),
   ('KDSingleApplication', nix_KDSingleApplication),
@@ -28609,8 +28629,26 @@ PACKAGES: Map[str, Package] = Map([
   ('jspecify', nix_jspecify),
   ('jst-config', nix_jst_config),
   ('jstest-gtk', nix_jstest_gtk),
+  ('jsubfinder', nix_jsubfinder),
+  ('jsvc', nix_jsvc),
+  ('jtag-remote-server', nix_jtag_remote_server),
+  ('jtbl', nix_jtbl),
+  ('jtc', nix_jtc),
+  ('jtds', nix_jtds),
+  ('jtdx', nix_jtdx),
+  ('juce', nix_juce),
   ('judy', nix_judy),
+  ('jugglinglab', nix_jugglinglab),
+  ('juicefs', nix_juicefs),
+  ('juicity', nix_juicity),
+  ('juju', nix_juju),
   ('jujutsu', nix_jujutsu),
+  ('jujuutils', nix_jujuutils),
+  ('julec', nix_julec),
+  ('juledoc', nix_juledoc),
+  ('julefmt', nix_julefmt),
+  ('julia', nix_julia),
+  ('julia-bin', nix_julia_bin),
   ('junit', nix_junit),
   ('junit_alcotest', nix_junit_alcotest),
   ('jupyter-builder', nix_jupyter_builder),

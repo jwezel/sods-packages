@@ -4,19 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_mkdocs_table_reader_plugin import nix_mkdocs_table_reader_plugin
-from sods_packages.imported.nix_mdx_breakless_lists import nix_mdx_breakless_lists
-from sods_packages.imported.nix_git_minimal import nix_git_minimal
-from sods_packages.imported.nix_mkdocs_include_markdown_plugin import nix_mkdocs_include_markdown_plugin
-from sods_packages.imported.nix_gnupg import nix_gnupg
-from sods_packages.imported.nix_openssh import nix_openssh
-from sods_packages.imported.nix_mkdocs_redirects import nix_mkdocs_redirects
-from sods_packages.imported.nix_rustc import nix_rustc
-from sods_packages.imported.nix_mkdocs import nix_mkdocs
-from sods_packages.imported.nix_mkdocs_material import nix_mkdocs_material
-from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
-from sods_packages.imported.nix_mike import nix_mike
-from sods_packages.imported.nix_mdx_truly_sane_lists import nix_mdx_truly_sane_lists
 
 nix_jujutsu = package(
   name='jujutsu',
@@ -30,21 +17,6 @@ nix_jujutsu = package(
   ),
   build_system=cargo_build_system,
   outputs=('out', 'doc'),
-  inputs=(
-    nix_mkdocs_table_reader_plugin,
-    nix_mdx_breakless_lists,
-    nix_git_minimal,
-    nix_mkdocs_include_markdown_plugin,
-    nix_gnupg,
-    nix_openssh,
-    nix_mkdocs_redirects,
-    nix_rustc,
-    nix_mkdocs,
-    nix_mkdocs_material,
-    nix_cargo_1_99_1,
-    nix_mike,
-    nix_mdx_truly_sane_lists,
-  ),
   impure_host_toolchain=True,
   synopsis='Git-compatible DVCS that is both simple and powerful',
   home_page='https://jj-vcs.dev/',

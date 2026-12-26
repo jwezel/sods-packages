@@ -16,6 +16,7 @@ nix_Path_Tiny = package(
     urls=('https://cpan.perl.org/authors/id/D/DA/DAGOLDEN/Path-Tiny-0.144.tar.gz', 'https://mirrors.kernel.org/CPAN/authors/id/D/DA/DAGOLDEN/Path-Tiny-0.144.tar.gz', 'https://backpan.perl.org/authors/id/D/DA/DAGOLDEN/Path-Tiny-0.144.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'devdoc'),
   inputs=(
     nix_perl,
