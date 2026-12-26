@@ -15,6 +15,7 @@ nix_ladspa_sdk = package(
     url='https://www.ladspa.org/download/ladspa_sdk_1.17.tgz',
   ),
   build_system=gnu_build_system,
+  source_root='src',
   inputs=(
     nix_libsndfile,
   ),

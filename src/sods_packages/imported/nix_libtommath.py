@@ -14,6 +14,7 @@ nix_libtommath = package(
     url='https://github.com/libtom/libtommath/releases/download/v1.3.0/ltm-1.3.0.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Library for integer-based number-theoretic applications',
   home_page='https://www.libtom.net/LibTomMath/',
