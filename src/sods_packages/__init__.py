@@ -5633,6 +5633,8 @@ from sods_packages.imported.nix_copyparty_most import nix_copyparty_most
 from sods_packages.imported.nix_copyright_update import nix_copyright_update
 from sods_packages.imported.nix_copywrite import nix_copywrite
 from sods_packages.imported.nix_coq import nix_coq
+from sods_packages.imported.nix_coq_jupyter import nix_coq_jupyter
+from sods_packages.imported.nix_coq_jupyter_deps import nix_coq_jupyter_deps
 from sods_packages.imported.nix_coq2html import nix_coq2html
 from sods_packages.imported.nix_cordova import nix_cordova
 from sods_packages.imported.nix_core import nix_core
@@ -20833,6 +20835,8 @@ PACKAGES: Map[str, Package] = Map([
   ('copyright-update', nix_copyright_update),
   ('copywrite', nix_copywrite),
   ('coq', nix_coq),
+  ('coq-jupyter', nix_coq_jupyter),
+  ('coq-jupyter-deps', nix_coq_jupyter_deps),
   ('coq2html', nix_coq2html),
   ('cordova', nix_cordova),
   ('core', nix_core),

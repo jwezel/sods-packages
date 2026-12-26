@@ -34249,6 +34249,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_coq"
   },
+  "coq-jupyter": {
+    "attr": "coq-kernel",
+    "module": "nix_coq_jupyter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coq_jupyter"
+  },
+  "coq-jupyter-deps": {
+    "attr": "coq-kernel",
+    "module": "nix_coq_jupyter_deps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coq_jupyter_deps"
+  },
   "coq2html": {
     "attr": "coq2html",
     "module": "nix_coq2html",
