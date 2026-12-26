@@ -79062,8 +79062,14 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_keystone_engine"
   },
+  "keystore-explorer": {
+    "attr": "keystore-explorer",
+    "module": "nix_keystore_explorer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keystore_explorer"
+  },
   "keyutils": {
-    "attr": "dependency:/nix/store/amx020271h6zfwmgq3wd2rg2wfs77s1l-keyutils-1.6.3.drv",
+    "attr": "keyutils",
     "module": "nix_keyutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_keyutils"
@@ -79073,6 +79079,24 @@
     "module": "nix_kfilemetadata",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kfilemetadata"
+  },
+  "kfilt": {
+    "attr": "kfilt",
+    "module": "nix_kfilt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kfilt"
+  },
+  "kftray": {
+    "attr": "kftray",
+    "module": "nix_kftray",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kftray"
+  },
+  "kgeotag": {
+    "attr": "kgeotag",
+    "module": "nix_kgeotag",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kgeotag"
   },
   "kglobalaccel": {
     "attr": "dependency:/nix/store/hkzc8d4bcmapwdd8if4i3a0yn6n9ybfq-kglobalaccel-6.33.0.drv",
@@ -79092,11 +79116,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kgraphviewer"
   },
+  "kgt": {
+    "attr": "kgt",
+    "module": "nix_kgt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kgt"
+  },
   "kguiaddons": {
     "attr": "dependency:/nix/store/lydqlr1ys1iq712mpvgpgaajrz3jr0m2-kguiaddons-6.33.0.drv",
     "module": "nix_kguiaddons",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kguiaddons"
+  },
+  "khal": {
+    "attr": "khal",
+    "module": "nix_khal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_khal"
+  },
+  "khard": {
+    "attr": "khard",
+    "module": "nix_khard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_khard"
+  },
+  "khmeros": {
+    "attr": "khmeros",
+    "module": "nix_khmeros",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_khmeros"
   },
   "kholidays": {
     "attr": "dependency:/nix/store/f2d5a3n4i4kypd22b2ngxd3nwpqqrl14-kholidays-6.33.0.drv",
@@ -79104,11 +79152,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kholidays"
   },
+  "khronos": {
+    "attr": "khronos",
+    "module": "nix_khronos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_khronos"
+  },
+  "ki-ng": {
+    "attr": "ki-ng",
+    "module": "nix_ki_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ki_ng"
+  },
   "ki18n": {
     "attr": "dependency:/nix/store/zfy7a68ky2jlqsl5qcwwr5qhnxfrgvn9-ki18n-6.33.0.drv",
     "module": "nix_ki18n",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ki18n"
+  },
+  "kibi": {
+    "attr": "kibi",
+    "module": "nix_kibi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kibi"
+  },
+  "kibot": {
+    "attr": "kibot",
+    "module": "nix_kibot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kibot"
+  },
+  "kicad": {
+    "attr": "kicad",
+    "module": "nix_kicad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kicad"
   },
   "kicad-base": {
     "attr": "dependency:/nix/store/bc5mcr3j8ckrdlpymwhrd60q203mcmx9-kicad-base-10.0.9.drv",
@@ -79116,17 +79194,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kicad_base"
   },
+  "kicad-small": {
+    "attr": "kicad-small",
+    "module": "nix_kicad_small",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kicad_small"
+  },
+  "kicad-testing": {
+    "attr": "kicad-testing",
+    "module": "nix_kicad_testing",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kicad_testing"
+  },
+  "kicad-testing-small": {
+    "attr": "kicad-testing-small",
+    "module": "nix_kicad_testing_small",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kicad_testing_small"
+  },
+  "kicad-unstable": {
+    "attr": "kicad-unstable",
+    "module": "nix_kicad_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kicad_unstable"
+  },
+  "kicad-unstable-small": {
+    "attr": "kicad-unstable-small",
+    "module": "nix_kicad_unstable_small",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kicad_unstable_small"
+  },
   "kicadcliwrapper": {
     "attr": "dependency:/nix/store/mcqasgw099m66qwh18r0wi869g7rz7xb-python3.14-kicadcliwrapper-1.1.1.drv",
     "module": "nix_kicadcliwrapper",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kicadcliwrapper"
   },
+  "kickoff": {
+    "attr": "kickoff",
+    "module": "nix_kickoff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kickoff"
+  },
+  "kickstart": {
+    "attr": "kickstart",
+    "module": "nix_kickstart",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kickstart"
+  },
+  "kicli": {
+    "attr": "kicli",
+    "module": "nix_kicli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kicli"
+  },
   "kiconthemes": {
     "attr": "dependency:/nix/store/x0japyp3qnswxf4rxdqywsph3nwzs5rx-kiconthemes-6.33.0.drv",
     "module": "nix_kiconthemes",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kiconthemes"
+  },
+  "kics": {
+    "attr": "kics",
+    "module": "nix_kics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kics"
   },
   "kidletime": {
     "attr": "dependency:/nix/store/c4j49id4g6smcd7c69j46g6lgq72g88b-kidletime-6.33.0.drv",
@@ -84375,6 +84507,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_marathon_red"
   },
+  "marble": {
+    "attr": "dependency:/nix/store/1q9vc9dhqcncdk9wyn8andgfffyhcs4m-marble-26.12.0.drv",
+    "module": "nix_marble",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marble"
+  },
   "mariadb-connector-c": {
     "attr": "dependency:/nix/store/vkp0dl5hfdk0gh3xsx0iy1yrlf9k6rq9-mariadb-connector-c-3.3.5.drv",
     "module": "nix_mariadb_connector_c",
@@ -87559,6 +87697,9 @@
     "variable": "nix_opencl_headers"
   },
   "opencl-icd-loader": {
+    "aliases": [
+      "khronos-ocl-icd-loader"
+    ],
     "attr": "dependency:/nix/store/rsc3x7qz4818aj6hp8xikp29ql0kzax6-opencl-icd-loader-2026.05.29.drv",
     "module": "nix_opencl_icd_loader",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -88827,6 +88968,12 @@
     "module": "nix_phonenumbers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_phonenumbers"
+  },
+  "phonon": {
+    "attr": "dependency:/nix/store/jjlqhqbzc9m0jrvfrfnppvp4lbny8xdw-phonon-4.12.0.drv",
+    "module": "nix_phonon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phonon"
   },
   "php": {
     "attr": "dependency:/nix/store/r933zzvx3isak7ppfnm7f4bqjdfv2ayc-php-8.5.13.drv",

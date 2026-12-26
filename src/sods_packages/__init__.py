@@ -12890,17 +12890,39 @@ from sods_packages.imported.nix_keysmith import nix_keysmith
 from sods_packages.imported.nix_keyspersecond import nix_keyspersecond
 from sods_packages.imported.nix_keystone import nix_keystone
 from sods_packages.imported.nix_keystone_engine import nix_keystone_engine
+from sods_packages.imported.nix_keystore_explorer import nix_keystore_explorer
 from sods_packages.imported.nix_keyutils import nix_keyutils
 from sods_packages.imported.nix_kfilemetadata import nix_kfilemetadata
+from sods_packages.imported.nix_kfilt import nix_kfilt
+from sods_packages.imported.nix_kftray import nix_kftray
+from sods_packages.imported.nix_kgeotag import nix_kgeotag
 from sods_packages.imported.nix_kglobalaccel import nix_kglobalaccel
 from sods_packages.imported.nix_kglobalacceld import nix_kglobalacceld
 from sods_packages.imported.nix_kgraphviewer import nix_kgraphviewer
+from sods_packages.imported.nix_kgt import nix_kgt
 from sods_packages.imported.nix_kguiaddons import nix_kguiaddons
+from sods_packages.imported.nix_khal import nix_khal
+from sods_packages.imported.nix_khard import nix_khard
+from sods_packages.imported.nix_khmeros import nix_khmeros
 from sods_packages.imported.nix_kholidays import nix_kholidays
+from sods_packages.imported.nix_khronos import nix_khronos
+from sods_packages.imported.nix_ki_ng import nix_ki_ng
 from sods_packages.imported.nix_ki18n import nix_ki18n
+from sods_packages.imported.nix_kibi import nix_kibi
+from sods_packages.imported.nix_kibot import nix_kibot
+from sods_packages.imported.nix_kicad import nix_kicad
 from sods_packages.imported.nix_kicad_base import nix_kicad_base
+from sods_packages.imported.nix_kicad_small import nix_kicad_small
+from sods_packages.imported.nix_kicad_testing import nix_kicad_testing
+from sods_packages.imported.nix_kicad_testing_small import nix_kicad_testing_small
+from sods_packages.imported.nix_kicad_unstable import nix_kicad_unstable
+from sods_packages.imported.nix_kicad_unstable_small import nix_kicad_unstable_small
 from sods_packages.imported.nix_kicadcliwrapper import nix_kicadcliwrapper
+from sods_packages.imported.nix_kickoff import nix_kickoff
+from sods_packages.imported.nix_kickstart import nix_kickstart
+from sods_packages.imported.nix_kicli import nix_kicli
 from sods_packages.imported.nix_kiconthemes import nix_kiconthemes
+from sods_packages.imported.nix_kics import nix_kics
 from sods_packages.imported.nix_kidletime import nix_kidletime
 from sods_packages.imported.nix_kio import nix_kio
 from sods_packages.imported.nix_kio_extras import nix_kio_extras
@@ -13775,6 +13797,7 @@ from sods_packages.imported.nix_marathon_evil import nix_marathon_evil
 from sods_packages.imported.nix_marathon_infinity import nix_marathon_infinity
 from sods_packages.imported.nix_marathon_pheonix import nix_marathon_pheonix
 from sods_packages.imported.nix_marathon_red import nix_marathon_red
+from sods_packages.imported.nix_marble import nix_marble
 from sods_packages.imported.nix_mariadb_connector_c import nix_mariadb_connector_c
 from sods_packages.imported.nix_mariadb_connector_odbc import nix_mariadb_connector_odbc
 from sods_packages.imported.nix_mariadb_server import nix_mariadb_server
@@ -14512,6 +14535,7 @@ from sods_packages.imported.nix_pg8000 import nix_pg8000
 from sods_packages.imported.nix_pgpy import nix_pgpy
 from sods_packages.imported.nix_phodav import nix_phodav
 from sods_packages.imported.nix_phonenumbers import nix_phonenumbers
+from sods_packages.imported.nix_phonon import nix_phonon
 from sods_packages.imported.nix_php import nix_php
 from sods_packages.imported.nix_physfs import nix_physfs
 from sods_packages.imported.nix_picasso import nix_picasso
@@ -29276,17 +29300,39 @@ PACKAGES: Map[str, Package] = Map([
   ('keyspersecond', nix_keyspersecond),
   ('keystone', nix_keystone),
   ('keystone-engine', nix_keystone_engine),
+  ('keystore-explorer', nix_keystore_explorer),
   ('keyutils', nix_keyutils),
   ('kfilemetadata', nix_kfilemetadata),
+  ('kfilt', nix_kfilt),
+  ('kftray', nix_kftray),
+  ('kgeotag', nix_kgeotag),
   ('kglobalaccel', nix_kglobalaccel),
   ('kglobalacceld', nix_kglobalacceld),
   ('kgraphviewer', nix_kgraphviewer),
+  ('kgt', nix_kgt),
   ('kguiaddons', nix_kguiaddons),
+  ('khal', nix_khal),
+  ('khard', nix_khard),
+  ('khmeros', nix_khmeros),
   ('kholidays', nix_kholidays),
+  ('khronos', nix_khronos),
+  ('ki-ng', nix_ki_ng),
   ('ki18n', nix_ki18n),
+  ('kibi', nix_kibi),
+  ('kibot', nix_kibot),
+  ('kicad', nix_kicad),
   ('kicad-base', nix_kicad_base),
+  ('kicad-small', nix_kicad_small),
+  ('kicad-testing', nix_kicad_testing),
+  ('kicad-testing-small', nix_kicad_testing_small),
+  ('kicad-unstable', nix_kicad_unstable),
+  ('kicad-unstable-small', nix_kicad_unstable_small),
   ('kicadcliwrapper', nix_kicadcliwrapper),
+  ('kickoff', nix_kickoff),
+  ('kickstart', nix_kickstart),
+  ('kicli', nix_kicli),
   ('kiconthemes', nix_kiconthemes),
+  ('kics', nix_kics),
   ('kidletime', nix_kidletime),
   ('kio', nix_kio),
   ('kio-extras', nix_kio_extras),
@@ -30161,6 +30207,7 @@ PACKAGES: Map[str, Package] = Map([
   ('marathon-infinity', nix_marathon_infinity),
   ('marathon-pheonix', nix_marathon_pheonix),
   ('marathon-red', nix_marathon_red),
+  ('marble', nix_marble),
   ('mariadb-connector-c', nix_mariadb_connector_c),
   ('mariadb-connector-odbc', nix_mariadb_connector_odbc),
   ('mariadb-server', nix_mariadb_server),
@@ -30898,6 +30945,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pgpy', nix_pgpy),
   ('phodav', nix_phodav),
   ('phonenumbers', nix_phonenumbers),
+  ('phonon', nix_phonon),
   ('php', nix_php),
   ('physfs', nix_physfs),
   ('picasso', nix_picasso),
