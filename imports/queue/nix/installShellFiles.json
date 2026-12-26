@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "installShellFiles",
   "error": "install-shell-files: missing source metadata",
+  "last_triage_error": "install-shell-files: Nix build hook (not a standalone package)",
   "metadata": {
     "attr": "install-shell-files",
     "availableOnHost": true,
