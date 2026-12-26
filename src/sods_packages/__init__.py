@@ -6674,6 +6674,7 @@ from sods_packages.imported.nix_dhewm3 import nix_dhewm3
 from sods_packages.imported.nix_dhex import nix_dhex
 from sods_packages.imported.nix_dht import nix_dht
 from sods_packages.imported.nix_dhtbsign import nix_dhtbsign
+from sods_packages.imported.nix_dhtnet import nix_dhtnet
 from sods_packages.imported.nix_di import nix_di
 from sods_packages.imported.nix_di_tui import nix_di_tui
 from sods_packages.imported.nix_dia import nix_dia
@@ -11857,6 +11858,7 @@ from sods_packages.imported.nix_inspectrum import nix_inspectrum
 from sods_packages.imported.nix_inspircd import nix_inspircd
 from sods_packages.imported.nix_install_agent_skills import nix_install_agent_skills
 from sods_packages.imported.nix_install_nothing import nix_install_nothing
+from sods_packages.imported.nix_installer import nix_installer
 from sods_packages.imported.nix_instaloader import nix_instaloader
 from sods_packages.imported.nix_instawow import nix_instawow
 from sods_packages.imported.nix_instead import nix_instead
@@ -12148,8 +12150,19 @@ from sods_packages.imported.nix_jailer import nix_jailer
 from sods_packages.imported.nix_jake import nix_jake
 from sods_packages.imported.nix_jalv import nix_jalv
 from sods_packages.imported.nix_jam import nix_jam
+from sods_packages.imported.nix_jama import nix_jama
+from sods_packages.imported.nix_jameica import nix_jameica
+from sods_packages.imported.nix_jamesdsp import nix_jamesdsp
+from sods_packages.imported.nix_jami import nix_jami
+from sods_packages.imported.nix_jamin import nix_jamin
+from sods_packages.imported.nix_jamulus import nix_jamulus
 from sods_packages.imported.nix_jane_street_headers import nix_jane_street_headers
+from sods_packages.imported.nix_janet import nix_janet
 from sods_packages.imported.nix_jansson import nix_jansson
+from sods_packages.imported.nix_janus_gateway import nix_janus_gateway
+from sods_packages.imported.nix_janusgraph import nix_janusgraph
+from sods_packages.imported.nix_japa import nix_japa
+from sods_packages.imported.nix_jaq import nix_jaq
 from sods_packages.imported.nix_jaraco_classes import nix_jaraco_classes
 from sods_packages.imported.nix_jaraco_collections import nix_jaraco_collections
 from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
@@ -12158,7 +12171,13 @@ from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
 from sods_packages.imported.nix_jaraco_path import nix_jaraco_path
 from sods_packages.imported.nix_jaraco_test import nix_jaraco_test
 from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
+from sods_packages.imported.nix_jarl import nix_jarl
+from sods_packages.imported.nix_jasmin import nix_jasmin
+from sods_packages.imported.nix_jasmin_compiler import nix_jasmin_compiler
+from sods_packages.imported.nix_jasp_desktop import nix_jasp_desktop
 from sods_packages.imported.nix_jasper import nix_jasper
+from sods_packages.imported.nix_jaspr_cli import nix_jaspr_cli
+from sods_packages.imported.nix_jasterix import nix_jasterix
 from sods_packages.imported.nix_jbang import nix_jbang
 from sods_packages.imported.nix_jbig2dec import nix_jbig2dec
 from sods_packages.imported.nix_jbigkit import nix_jbigkit
@@ -12192,6 +12211,7 @@ from sods_packages.imported.nix_jsbeautifier import nix_jsbeautifier
 from sods_packages.imported.nix_json import nix_json
 from sods_packages.imported.nix_json_c import nix_json_c
 from sods_packages.imported.nix_json_glib import nix_json_glib
+from sods_packages.imported.nix_json_cpp import nix_json_cpp
 from sods_packages.imported.nix_jsoncons import nix_jsoncons
 from sods_packages.imported.nix_jsoncpp import nix_jsoncpp
 from sods_packages.imported.nix_jsonl import nix_jsonl
@@ -12681,6 +12701,7 @@ from sods_packages.imported.nix_libmwaw import nix_libmwaw
 from sods_packages.imported.nix_libmypaint import nix_libmypaint
 from sods_packages.imported.nix_libmysofa import nix_libmysofa
 from sods_packages.imported.nix_libnacl import nix_libnacl
+from sods_packages.imported.nix_libnatpmp import nix_libnatpmp
 from sods_packages.imported.nix_libnbd import nix_libnbd
 from sods_packages.imported.nix_libndctl import nix_libndctl
 from sods_packages.imported.nix_libndp import nix_libndp
@@ -12771,6 +12792,7 @@ from sods_packages.imported.nix_libraqm import nix_libraqm
 from sods_packages.imported.nix_librashader import nix_librashader
 from sods_packages.imported.nix_libraw import nix_libraw
 from sods_packages.imported.nix_libraw1394 import nix_libraw1394
+from sods_packages.imported.nix_librdata import nix_librdata
 from sods_packages.imported.nix_libre import nix_libre
 from sods_packages.imported.nix_librem import nix_librem
 from sods_packages.imported.nix_libreoffice import nix_libreoffice
@@ -13630,6 +13652,7 @@ from sods_packages.imported.nix_opencolorio import nix_opencolorio
 from sods_packages.imported.nix_openconnect import nix_openconnect
 from sods_packages.imported.nix_opencore_amr import nix_opencore_amr
 from sods_packages.imported.nix_opencv import nix_opencv
+from sods_packages.imported.nix_opendht import nix_opendht
 from sods_packages.imported.nix_opendmarc import nix_opendmarc
 from sods_packages.imported.nix_openexr import nix_openexr
 from sods_packages.imported.nix_openfec import nix_openfec
@@ -13848,6 +13871,7 @@ from sods_packages.imported.nix_pivy import nix_pivy
 from sods_packages.imported.nix_pixel_font_builder import nix_pixel_font_builder
 from sods_packages.imported.nix_pixel_font_knife import nix_pixel_font_knife
 from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_pjsip import nix_pjsip
 from sods_packages.imported.nix_pkcs11_helper import nix_pkcs11_helper
 from sods_packages.imported.nix_pkgconfig import nix_pkgconfig
 from sods_packages.imported.nix_pkginfo import nix_pkginfo
@@ -14411,6 +14435,7 @@ from sods_packages.imported.nix_reactivex import nix_reactivex
 from sods_packages.imported.nix_readability_lxml import nix_readability_lxml
 from sods_packages.imported.nix_readerwriterqueue import nix_readerwriterqueue
 from sods_packages.imported.nix_readme_renderer import nix_readme_renderer
+from sods_packages.imported.nix_readstat import nix_readstat
 from sods_packages.imported.nix_rebar3 import nix_rebar3
 from sods_packages.imported.nix_rebase import nix_rebase
 from sods_packages.imported.nix_recaptcha import nix_recaptcha
@@ -14455,6 +14480,7 @@ from sods_packages.imported.nix_resource_pool import nix_resource_pool
 from sods_packages.imported.nix_resourcet import nix_resourcet
 from sods_packages.imported.nix_responses import nix_responses
 from sods_packages.imported.nix_respx import nix_respx
+from sods_packages.imported.nix_restinio import nix_restinio
 from sods_packages.imported.nix_restructuredtext_lint import nix_restructuredtext_lint
 from sods_packages.imported.nix_result import nix_result
 from sods_packages.imported.nix_resvg import nix_resvg
@@ -15105,6 +15131,7 @@ from sods_packages.imported.nix_tls_mirage import nix_tls_mirage
 from sods_packages.imported.nix_tls_session_manager import nix_tls_session_manager
 from sods_packages.imported.nix_tmux import nix_tmux
 from sods_packages.imported.nix_tmx2lua import nix_tmx2lua
+from sods_packages.imported.nix_tnt import nix_tnt
 from sods_packages.imported.nix_tokenize_rt import nix_tokenize_rt
 from sods_packages.imported.nix_tokyocabinet import nix_tokyocabinet
 from sods_packages.imported.nix_toluapp import nix_toluapp
@@ -15412,6 +15439,7 @@ from sods_packages.imported.nix_webencodings import nix_webencodings
 from sods_packages.imported.nix_webkitgtk import nix_webkitgtk
 from sods_packages.imported.nix_webob import nix_webob
 from sods_packages.imported.nix_webrtc_audio_processing import nix_webrtc_audio_processing
+from sods_packages.imported.nix_webrtc_audio_processing_0_3_1 import nix_webrtc_audio_processing_0_3_1
 from sods_packages.imported.nix_webrtcvad import nix_webrtcvad
 from sods_packages.imported.nix_websocket import nix_websocket
 from sods_packages.imported.nix_websocket_client import nix_websocket_client
@@ -15598,6 +15626,7 @@ from sods_packages.imported.nix_yesod_form import nix_yesod_form
 from sods_packages.imported.nix_yesod_persistent import nix_yesod_persistent
 from sods_packages.imported.nix_yesod_static import nix_yesod_static
 from sods_packages.imported.nix_yesod_test import nix_yesod_test
+from sods_packages.imported.nix_yffi import nix_yffi
 from sods_packages.imported.nix_yoda import nix_yoda
 from sods_packages.imported.nix_yodl import nix_yodl
 from sods_packages.imported.nix_yojson import nix_yojson
@@ -22335,6 +22364,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dhex', nix_dhex),
   ('dht', nix_dht),
   ('dhtbsign', nix_dhtbsign),
+  ('dhtnet', nix_dhtnet),
   ('di', nix_di),
   ('di-tui', nix_di_tui),
   ('dia', nix_dia),
@@ -27518,6 +27548,7 @@ PACKAGES: Map[str, Package] = Map([
   ('inspircd', nix_inspircd),
   ('install-agent-skills', nix_install_agent_skills),
   ('install-nothing', nix_install_nothing),
+  ('installer', nix_installer),
   ('instaloader', nix_instaloader),
   ('instawow', nix_instawow),
   ('instead', nix_instead),
@@ -27809,8 +27840,19 @@ PACKAGES: Map[str, Package] = Map([
   ('jake', nix_jake),
   ('jalv', nix_jalv),
   ('jam', nix_jam),
+  ('jama', nix_jama),
+  ('jameica', nix_jameica),
+  ('jamesdsp', nix_jamesdsp),
+  ('jami', nix_jami),
+  ('jamin', nix_jamin),
+  ('jamulus', nix_jamulus),
   ('jane-street-headers', nix_jane_street_headers),
+  ('janet', nix_janet),
   ('jansson', nix_jansson),
+  ('janus-gateway', nix_janus_gateway),
+  ('janusgraph', nix_janusgraph),
+  ('japa', nix_japa),
+  ('jaq', nix_jaq),
   ('jaraco-classes', nix_jaraco_classes),
   ('jaraco-collections', nix_jaraco_collections),
   ('jaraco-context', nix_jaraco_context),
@@ -27819,7 +27861,13 @@ PACKAGES: Map[str, Package] = Map([
   ('jaraco-path', nix_jaraco_path),
   ('jaraco-test', nix_jaraco_test),
   ('jaraco-text', nix_jaraco_text),
+  ('jarl', nix_jarl),
+  ('jasmin', nix_jasmin),
+  ('jasmin-compiler', nix_jasmin_compiler),
+  ('jasp-desktop', nix_jasp_desktop),
   ('jasper', nix_jasper),
+  ('jaspr_cli', nix_jaspr_cli),
+  ('jasterix', nix_jasterix),
   ('jbang', nix_jbang),
   ('jbig2dec', nix_jbig2dec),
   ('jbigkit', nix_jbigkit),
@@ -27853,6 +27901,7 @@ PACKAGES: Map[str, Package] = Map([
   ('json', nix_json),
   ('json-c', nix_json_c),
   ('json-glib', nix_json_glib),
+  ('json.cpp', nix_json_cpp),
   ('jsoncons', nix_jsoncons),
   ('jsoncpp', nix_jsoncpp),
   ('jsonl', nix_jsonl),
@@ -28342,6 +28391,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmypaint', nix_libmypaint),
   ('libmysofa', nix_libmysofa),
   ('libnacl', nix_libnacl),
+  ('libnatpmp', nix_libnatpmp),
   ('libnbd', nix_libnbd),
   ('libndctl', nix_libndctl),
   ('libndp', nix_libndp),
@@ -28432,6 +28482,7 @@ PACKAGES: Map[str, Package] = Map([
   ('librashader', nix_librashader),
   ('libraw', nix_libraw),
   ('libraw1394', nix_libraw1394),
+  ('librdata', nix_librdata),
   ('libre', nix_libre),
   ('librem', nix_librem),
   ('libreoffice', nix_libreoffice),
@@ -29291,6 +29342,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openconnect', nix_openconnect),
   ('opencore-amr', nix_opencore_amr),
   ('opencv', nix_opencv),
+  ('opendht', nix_opendht),
   ('opendmarc', nix_opendmarc),
   ('openexr', nix_openexr),
   ('openfec', nix_openfec),
@@ -29509,6 +29561,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pixel-font-builder', nix_pixel_font_builder),
   ('pixel-font-knife', nix_pixel_font_knife),
   ('pixman', nix_pixman),
+  ('pjsip', nix_pjsip),
   ('pkcs11-helper', nix_pkcs11_helper),
   ('pkgconfig', nix_pkgconfig),
   ('pkginfo', nix_pkginfo),
@@ -30072,6 +30125,7 @@ PACKAGES: Map[str, Package] = Map([
   ('readability-lxml', nix_readability_lxml),
   ('readerwriterqueue', nix_readerwriterqueue),
   ('readme-renderer', nix_readme_renderer),
+  ('readstat', nix_readstat),
   ('rebar3', nix_rebar3),
   ('rebase', nix_rebase),
   ('recaptcha', nix_recaptcha),
@@ -30116,6 +30170,7 @@ PACKAGES: Map[str, Package] = Map([
   ('resourcet', nix_resourcet),
   ('responses', nix_responses),
   ('respx', nix_respx),
+  ('restinio', nix_restinio),
   ('restructuredtext-lint', nix_restructuredtext_lint),
   ('result', nix_result),
   ('resvg', nix_resvg),
@@ -30766,6 +30821,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tls-session-manager', nix_tls_session_manager),
   ('tmux', nix_tmux),
   ('tmx2lua', nix_tmx2lua),
+  ('tnt', nix_tnt),
   ('tokenize-rt', nix_tokenize_rt),
   ('tokyocabinet', nix_tokyocabinet),
   ('toluapp', nix_toluapp),
@@ -31073,6 +31129,7 @@ PACKAGES: Map[str, Package] = Map([
   ('webkitgtk', nix_webkitgtk),
   ('webob', nix_webob),
   ('webrtc-audio-processing', nix_webrtc_audio_processing),
+  ('webrtc-audio-processing-0.3.1', nix_webrtc_audio_processing_0_3_1),
   ('webrtcvad', nix_webrtcvad),
   ('websocket++', nix_websocket),
   ('websocket-client', nix_websocket_client),
@@ -31259,6 +31316,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yesod-persistent', nix_yesod_persistent),
   ('yesod-static', nix_yesod_static),
   ('yesod-test', nix_yesod_test),
+  ('yffi', nix_yffi),
   ('yoda', nix_yoda),
   ('yodl', nix_yodl),
   ('yojson', nix_yojson),

@@ -15,6 +15,7 @@ nix_jam = package(
     url='https://swarm.workshop.perforce.com/downloads/guest/perforce_software/jam/jam-2.6.1.tar',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     bison,
