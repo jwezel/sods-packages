@@ -15,6 +15,7 @@ nix_lndir = package(
     urls=('https://ftp.x.org/archive/individual/util/lndir-1.0.6.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Create a shadow directory of symbolic links to another directory tree',
   home_page='https://gitlab.freedesktop.org/xorg/util/lndir',

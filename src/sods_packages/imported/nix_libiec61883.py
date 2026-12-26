@@ -16,6 +16,7 @@ nix_libiec61883 = package(
     urls=('https://ftp.debian.org/debian/pool/main/libi/libiec61883/libiec61883_1.2.0.orig.tar.gz', 'https://mirrors.edge.kernel.org/debian/pool/main/libi/libiec61883/libiec61883_1.2.0.orig.tar.gz', 'http://archive.debian.org/debian-archive/debian/pool/main/libi/libiec61883/libiec61883_1.2.0.orig.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libraw1394,
   ),

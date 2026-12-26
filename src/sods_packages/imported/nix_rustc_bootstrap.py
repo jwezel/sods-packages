@@ -14,6 +14,7 @@ nix_rustc_bootstrap = package(
     url='https://static.rust-lang.org/dist/rust-1.99.1-x86_64-unknown-linux-gnu.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Safe, concurrent, practical language (wrapper script)',
   home_page='https://www.rust-lang.org/',

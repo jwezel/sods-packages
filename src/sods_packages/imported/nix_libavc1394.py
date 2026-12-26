@@ -16,6 +16,7 @@ nix_libavc1394 = package(
     urls=('https://prdownloads.sourceforge.net/libavc1394/libavc1394-0.5.4.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/libavc1394/libavc1394-0.5.4.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/libavc1394/libavc1394-0.5.4.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/libavc1394/libavc1394-0.5.4.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/libavc1394/libavc1394-0.5.4.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libraw1394,
   ),

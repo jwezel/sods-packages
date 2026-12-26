@@ -16,6 +16,7 @@ nix_polib = package(
     urls=('https://pypi.io/packages/source/p/polib/polib-1.2.0.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_python3,

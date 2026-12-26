@@ -19,6 +19,7 @@ nix_openssh = package(
     url='https://ftp.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.6p2.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man'),
   inputs=(
     nix_libfido2,

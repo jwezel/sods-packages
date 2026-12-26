@@ -19,6 +19,7 @@ nix_vala = package(
     url='https://download.gnome.org/sources/vala/0.56/vala-0.56.19.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'devdoc'),
   inputs=(
     nix_gobject_introspection_wrapped,

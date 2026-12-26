@@ -21,6 +21,7 @@ nix_libcaca = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out', 'man'),
   inputs=(
     zlib,

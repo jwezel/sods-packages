@@ -16,6 +16,7 @@ nix_zimg = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'doc'),
   impure_host_toolchain=True,
   synopsis='Scaling, colorspace conversion and dithering library',

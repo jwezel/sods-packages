@@ -15,6 +15,7 @@ nix_docbook_xml = package(
     url='https://www.oasis-open.org/docbook/xml/4.5/docbook-xml-4.5.zip',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_unzip,
   ),

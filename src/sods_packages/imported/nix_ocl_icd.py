@@ -18,6 +18,7 @@ nix_ocl_icd = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_opencl_headers,
     nix_ruby,

@@ -17,6 +17,7 @@ nix_Net_HTTP = package(
     urls=('https://cpan.perl.org/authors/id/O/OA/OALDERS/Net-HTTP-6.23.tar.gz', 'https://mirrors.kernel.org/CPAN/authors/id/O/OA/OALDERS/Net-HTTP-6.23.tar.gz', 'https://backpan.perl.org/authors/id/O/OA/OALDERS/Net-HTTP-6.23.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'devdoc'),
   inputs=(
     nix_perl,

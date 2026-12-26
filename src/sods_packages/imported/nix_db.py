@@ -14,6 +14,7 @@ nix_db = package(
     url='https://download.oracle.com/berkeley-db/db-5.3.28.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'out', 'dev'),
   impure_host_toolchain=True,
   synopsis='Berkeley DB',

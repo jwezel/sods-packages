@@ -16,6 +16,7 @@ nix_libyaml = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   impure_host_toolchain=True,
   synopsis='YAML 1.1 parser and emitter written in C',

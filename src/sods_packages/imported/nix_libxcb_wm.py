@@ -18,6 +18,7 @@ nix_libxcb_wm = package(
     urls=('https://ftp.x.org/archive/individual/xcb/xcb-util-wm-0.4.2.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_gnum4,

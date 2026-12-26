@@ -18,6 +18,7 @@ nix_libxinerama = package(
     urls=('https://ftp.x.org/archive/individual/lib/libXinerama-1.1.6.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_libxext,

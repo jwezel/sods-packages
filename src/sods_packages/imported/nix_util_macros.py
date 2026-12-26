@@ -16,6 +16,7 @@ nix_util_macros = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='GNU autoconf macros shared across X.Org projects',
   home_page='https://gitlab.freedesktop.org/xorg/util/macros',

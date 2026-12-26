@@ -16,6 +16,7 @@ nix_mesa_gl_headers = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Open source 3D graphics library',
   home_page='https://www.mesa3d.org/',

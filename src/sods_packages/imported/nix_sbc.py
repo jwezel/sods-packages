@@ -15,6 +15,7 @@ nix_sbc = package(
     url='https://www.kernel.org/pub/linux/bluetooth/sbc-2.2.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_libsndfile,

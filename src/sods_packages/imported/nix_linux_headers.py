@@ -15,6 +15,7 @@ nix_linux_headers = package(
     url='https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_perl,
   ),

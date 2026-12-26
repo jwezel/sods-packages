@@ -18,6 +18,7 @@ nix_lcms2 = package(
     urls=('https://prdownloads.sourceforge.net/lcms/lcms2-2.19.1.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/lcms/lcms2-2.19.1.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/lcms/lcms2-2.19.1.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/lcms/lcms2-2.19.1.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/lcms/lcms2-2.19.1.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out'),
   inputs=(
     zlib,

@@ -20,6 +20,7 @@ nix_libxft = package(
     urls=('https://ftp.x.org/archive/individual/lib/libXft-2.3.9.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_freetype,

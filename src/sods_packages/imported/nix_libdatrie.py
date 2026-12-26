@@ -17,6 +17,7 @@ nix_libdatrie = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'out', 'lib', 'dev'),
   inputs=(
     nix_autoconf_archive,

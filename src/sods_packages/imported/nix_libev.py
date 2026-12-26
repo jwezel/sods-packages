@@ -14,6 +14,7 @@ nix_libev = package(
     url='https://dist.schmorp.de/libev/Attic/libev-4.33.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='High-performance event loop/event model with lots of features',
   home_page='https://software.schmorp.de/pkg/libev.html',

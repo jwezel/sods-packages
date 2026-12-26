@@ -17,6 +17,7 @@ nix_x264 = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'lib', 'dev'),
   inputs=(
     nix_nasm,

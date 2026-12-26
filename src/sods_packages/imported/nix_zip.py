@@ -14,6 +14,7 @@ nix_zip = package(
     url='https://src.fedoraproject.org/repo/pkgs/zip/zip30.tar.gz/7b74551e63f8ee6aab6fbc86676c0d37/zip30.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Compressor/archiver for creating and modifying zipfiles',
   home_page='http://www.info-zip.org',

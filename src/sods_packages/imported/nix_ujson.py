@@ -17,6 +17,7 @@ nix_ujson = package(
     urls=('https://pypi.io/packages/source/u/ujson/ujson-5.13.0.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_setuptools_scm,

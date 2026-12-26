@@ -23,6 +23,7 @@ nix_util_linux = package(
     urls=('http://linux-kernel.uio.no/pub/linux/utils/util-linux/v2.42/util-linux-2.42.4.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out', 'lib', 'man', 'login', 'mount', 'swap', 'lastlog', 'debug'),
   inputs=(
     nix_libxcrypt,

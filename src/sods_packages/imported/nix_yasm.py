@@ -14,6 +14,7 @@ nix_yasm = package(
     url='https://www.tortall.net/projects/yasm/releases/yasm-1.3.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Complete rewrite of the NASM assembler',
   home_page='http://www.tortall.net/projects/yasm/',

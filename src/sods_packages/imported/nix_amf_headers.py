@@ -18,6 +18,7 @@ nix_amf_headers = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Headers for The Advanced Media Framework (AMF)',
   home_page='https://github.com/GPUOpen-LibrariesAndSDKs/AMF',

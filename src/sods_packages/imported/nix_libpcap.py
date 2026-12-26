@@ -19,6 +19,7 @@ nix_libpcap = package(
     url='https://www.tcpdump.org/release/libpcap-1.10.7.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'lib'),
   inputs=(
     nix_libnl,

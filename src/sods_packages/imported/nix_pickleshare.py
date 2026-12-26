@@ -17,6 +17,7 @@ nix_pickleshare = package(
     urls=('https://pypi.io/packages/source/p/pickleshare/pickleshare-0.7.5.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_path,

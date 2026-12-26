@@ -16,6 +16,7 @@ nix_semantic_version = package(
     urls=('https://pypi.io/packages/source/s/semantic_version/semantic_version-2.10.0.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_python3,

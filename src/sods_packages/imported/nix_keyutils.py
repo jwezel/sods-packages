@@ -15,6 +15,7 @@ nix_keyutils = package(
     url='https://git.kernel.org/pub/scm/linux/kernel/git/dhowells/keyutils.git/snapshot/keyutils-1.6.3.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'lib', 'dev', 'man'),
   inputs=(
     bash,

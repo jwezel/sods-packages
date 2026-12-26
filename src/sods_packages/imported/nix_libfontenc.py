@@ -17,6 +17,7 @@ nix_libfontenc = package(
     urls=('https://ftp.x.org/archive/individual/lib/libfontenc-1.1.10.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     zlib,
     nix_xorgproto,

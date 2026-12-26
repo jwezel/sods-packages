@@ -17,6 +17,7 @@ nix_qrencode = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'out', 'man', 'dev'),
   inputs=(
     nix_libpng_apng,

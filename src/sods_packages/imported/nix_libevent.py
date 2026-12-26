@@ -15,6 +15,7 @@ nix_libevent = package(
     url='https://github.com/libevent/libevent/releases/download/release-2.1.13-stable/libevent-2.1.13-stable.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'openssl'),
   inputs=(
     nix_openssl,

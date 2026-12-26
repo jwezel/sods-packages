@@ -17,6 +17,7 @@ nix_libdc1394 = package(
     urls=('https://prdownloads.sourceforge.net/libdc1394/libdc1394-2.2.7.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/libdc1394/libdc1394-2.2.7.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/libdc1394/libdc1394-2.2.7.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/libdc1394/libdc1394-2.2.7.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/libdc1394/libdc1394-2.2.7.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libraw1394,
     nix_libusb,

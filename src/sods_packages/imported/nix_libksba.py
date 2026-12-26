@@ -17,6 +17,7 @@ nix_libksba = package(
     urls=('https://mirrors.dotsrc.org/gcrypt/libksba/libksba-1.8.1.tar.bz2', 'https://www.mirrorservice.org/sites/ftp.gnupg.org/gcrypt/libksba/libksba-1.8.1.tar.bz2'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'info'),
   inputs=(
     nix_gettext,

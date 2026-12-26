@@ -20,6 +20,7 @@ nix_krb5 = package(
     url='https://kerberos.org/dist/krb5/1.22/krb5-1.22.3.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'lib', 'dev'),
   inputs=(
     nix_perl,

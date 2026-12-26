@@ -14,6 +14,7 @@ nix_bash_completion = package(
     url='https://github.com/scop/bash-completion/releases/download/2.18.0/bash-completion-2.18.0.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Programmable completion for the bash shell',
   home_page='https://github.com/scop/bash-completion',

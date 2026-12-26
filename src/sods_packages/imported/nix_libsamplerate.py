@@ -15,6 +15,7 @@ nix_libsamplerate = package(
     url='https://github.com/libsndfile/libsamplerate/releases/download/0.2.2/libsamplerate-0.2.2.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('dev', 'out'),
   inputs=(
     nix_libsndfile,

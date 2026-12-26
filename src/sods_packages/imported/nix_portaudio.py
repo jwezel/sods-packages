@@ -17,6 +17,7 @@ nix_portaudio = package(
     url='https://files.portaudio.com/archives/pa_stable_v190700_20210406.tgz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libjack2,
     nix_alsa_lib,

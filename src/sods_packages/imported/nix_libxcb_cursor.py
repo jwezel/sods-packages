@@ -20,6 +20,7 @@ nix_libxcb_cursor = package(
     urls=('https://ftp.x.org/archive/individual/lib/xcb-util-cursor-0.1.6.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_gnum4,

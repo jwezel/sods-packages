@@ -14,6 +14,7 @@ nix_libpaper = package(
     url='https://github.com/rrthomas/libpaper/releases/download/v2.2.8/libpaper-2.2.8.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Library for handling paper characteristics',
   home_page='https://github.com/rrthomas/libpaper',

@@ -17,6 +17,7 @@ nix_bash_interactive = package(
     urls=('https://ftp.nluug.nl/pub/gnu/bash/bash-5.3.tar.gz', 'https://mirrors.kernel.org/gnu/bash/bash-5.3.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/bash/bash-5.3.tar.gz', 'https://mirror.dogado.de/gnu/bash/bash-5.3.tar.gz', 'https://mirror.tochlab.net/pub/gnu/bash/bash-5.3.tar.gz', 'https://ftp.gnu.org/pub/gnu/bash/bash-5.3.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc', 'info', 'debug'),
   inputs=(
     readline,

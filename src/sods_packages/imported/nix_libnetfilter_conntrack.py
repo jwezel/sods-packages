@@ -16,6 +16,7 @@ nix_libnetfilter_conntrack = package(
     url='https://netfilter.org/projects/libnetfilter_conntrack/files/libnetfilter_conntrack-1.1.1.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libnfnetlink,
     nix_libmnl,

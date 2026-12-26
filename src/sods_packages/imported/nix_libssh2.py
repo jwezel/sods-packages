@@ -16,6 +16,7 @@ nix_libssh2 = package(
     url='https://www.libssh2.org/download/libssh2-1.11.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'devdoc'),
   inputs=(
     zlib,

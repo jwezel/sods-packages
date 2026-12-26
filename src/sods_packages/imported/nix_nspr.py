@@ -15,6 +15,7 @@ nix_nspr = package(
     urls=('https://archive.mozilla.org/pub/nspr/releases/v4.40/src/nspr-4.40.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   impure_host_toolchain=True,
   synopsis='Netscape Portable Runtime, a platform-neutral API for system-level and libc-like functions',

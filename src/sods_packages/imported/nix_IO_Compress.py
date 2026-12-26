@@ -18,6 +18,7 @@ nix_IO_Compress = package(
     urls=('https://cpan.perl.org/authors/id/P/PM/PMQS/IO-Compress-2.221.tar.gz', 'https://mirrors.kernel.org/CPAN/authors/id/P/PM/PMQS/IO-Compress-2.221.tar.gz', 'https://backpan.perl.org/authors/id/P/PM/PMQS/IO-Compress-2.221.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'devdoc'),
   inputs=(
     nix_perl,

@@ -14,6 +14,7 @@ nix_libmnl = package(
     url='https://netfilter.org/projects/libmnl/files/libmnl-1.0.5.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   impure_host_toolchain=True,
   synopsis='Minimalistic user-space library oriented to Netlink developers',

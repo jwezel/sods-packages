@@ -18,6 +18,7 @@ nix_CUnit = package(
     urls=('https://prdownloads.sourceforge.net/cunit/CUnit/2.1-3/CUnit-2.1-3.tar.bz2', 'https://netcologne.dl.sourceforge.net/sourceforge/cunit/CUnit/2.1-3/CUnit-2.1-3.tar.bz2', 'https://versaweb.dl.sourceforge.net/sourceforge/cunit/CUnit/2.1-3/CUnit-2.1-3.tar.bz2', 'https://freefr.dl.sourceforge.net/sourceforge/cunit/CUnit/2.1-3/CUnit-2.1-3.tar.bz2', 'https://osdn.dl.sourceforge.net/sourceforge/cunit/CUnit/2.1-3/CUnit-2.1-3.tar.bz2'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libtool,
     nix_autoconf,

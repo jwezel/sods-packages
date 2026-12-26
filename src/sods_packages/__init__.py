@@ -9181,6 +9181,7 @@ from sods_packages.imported.nix_gat import nix_gat
 from sods_packages.imported.nix_gate import nix_gate
 from sods_packages.imported.nix_gate12 import nix_gate12
 from sods_packages.imported.nix_gatekeeper import nix_gatekeeper
+from sods_packages.imported.nix_gateway import nix_gateway
 from sods_packages.imported.nix_gatk import nix_gatk
 from sods_packages.imported.nix_gatling import nix_gatling
 from sods_packages.imported.nix_gato import nix_gato
@@ -12347,7 +12348,26 @@ from sods_packages.imported.nix_jellystat import nix_jellystat
 from sods_packages.imported.nix_jellytui import nix_jellytui
 from sods_packages.imported.nix_jemalloc import nix_jemalloc
 from sods_packages.imported.nix_jen import nix_jen
+from sods_packages.imported.nix_jenkins import nix_jenkins
+from sods_packages.imported.nix_jenkins_job_builder import nix_jenkins_job_builder
+from sods_packages.imported.nix_jerryscript import nix_jerryscript
+from sods_packages.imported.nix_jet import nix_jet
+from sods_packages.imported.nix_jet_pilot import nix_jet_pilot
+from sods_packages.imported.nix_jetbrains_libdbm import nix_jetbrains_libdbm
+from sods_packages.imported.nix_jetbrains_mono import nix_jetbrains_mono
+from sods_packages.imported.nix_jetbrains_runner import nix_jetbrains_runner
+from sods_packages.imported.nix_jetbrains_toolbox import nix_jetbrains_toolbox
 from sods_packages.imported.nix_jetring import nix_jetring
+from sods_packages.imported.nix_jetty import nix_jetty
+from sods_packages.imported.nix_jetuml import nix_jetuml
+from sods_packages.imported.nix_jextract import nix_jextract
+from sods_packages.imported.nix_jf import nix_jf
+from sods_packages.imported.nix_jfbview import nix_jfbview
+from sods_packages.imported.nix_jffi import nix_jffi
+from sods_packages.imported.nix_jflap import nix_jflap
+from sods_packages.imported.nix_jflex import nix_jflex
+from sods_packages.imported.nix_jfmt import nix_jfmt
+from sods_packages.imported.nix_jfrog_cli import nix_jfrog_cli
 from sods_packages.imported.nix_jh2 import nix_jh2
 from sods_packages.imported.nix_jinja2 import nix_jinja2
 from sods_packages.imported.nix_jira_wiki_markup import nix_jira_wiki_markup
@@ -12646,6 +12666,7 @@ from sods_packages.imported.nix_libdazzle import nix_libdazzle
 from sods_packages.imported.nix_libdbi import nix_libdbi
 from sods_packages.imported.nix_libdbi_drivers import nix_libdbi_drivers
 from sods_packages.imported.nix_libdbusmenu_glib import nix_libdbusmenu_glib
+from sods_packages.imported.nix_libdbusmenu_glib_16_04_0_jetbrains_fork_2022_05_18 import nix_libdbusmenu_glib_16_04_0_jetbrains_fork_2022_05_18
 from sods_packages.imported.nix_libdbusmenu_gtk3 import nix_libdbusmenu_gtk3
 from sods_packages.imported.nix_libdc1394 import nix_libdc1394
 from sods_packages.imported.nix_libdcp import nix_libdcp
@@ -13499,6 +13520,7 @@ from sods_packages.imported.nix_mpg123 import nix_mpg123
 from sods_packages.imported.nix_mpich import nix_mpich
 from sods_packages.imported.nix_mpir import nix_mpir
 from sods_packages.imported.nix_mpmath import nix_mpmath
+from sods_packages.imported.nix_mps import nix_mps
 from sods_packages.imported.nix_mpv import nix_mpv
 from sods_packages.imported.nix_mpv_1_0_8 import nix_mpv_1_0_8
 from sods_packages.imported.nix_mpvqt import nix_mpvqt
@@ -25043,6 +25065,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gate', nix_gate),
   ('gate12', nix_gate12),
   ('gatekeeper', nix_gatekeeper),
+  ('gateway', nix_gateway),
   ('gatk', nix_gatk),
   ('gatling', nix_gatling),
   ('gato', nix_gato),
@@ -28209,7 +28232,26 @@ PACKAGES: Map[str, Package] = Map([
   ('jellytui', nix_jellytui),
   ('jemalloc', nix_jemalloc),
   ('jen', nix_jen),
+  ('jenkins', nix_jenkins),
+  ('jenkins-job-builder', nix_jenkins_job_builder),
+  ('jerryscript', nix_jerryscript),
+  ('jet', nix_jet),
+  ('jet-pilot', nix_jet_pilot),
+  ('jetbrains-libdbm', nix_jetbrains_libdbm),
+  ('jetbrains-mono', nix_jetbrains_mono),
+  ('jetbrains-runner', nix_jetbrains_runner),
+  ('jetbrains-toolbox', nix_jetbrains_toolbox),
   ('jetring', nix_jetring),
+  ('jetty', nix_jetty),
+  ('jetuml', nix_jetuml),
+  ('jextract', nix_jextract),
+  ('jf', nix_jf),
+  ('jfbview', nix_jfbview),
+  ('jffi', nix_jffi),
+  ('jflap', nix_jflap),
+  ('jflex', nix_jflex),
+  ('jfmt', nix_jfmt),
+  ('jfrog-cli', nix_jfrog_cli),
   ('jh2', nix_jh2),
   ('jinja2', nix_jinja2),
   ('jira-wiki-markup', nix_jira_wiki_markup),
@@ -28508,6 +28550,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdbi', nix_libdbi),
   ('libdbi-drivers', nix_libdbi_drivers),
   ('libdbusmenu-glib', nix_libdbusmenu_glib),
+  ('libdbusmenu-glib-16.04.0-jetbrains-fork-2022-05-18', nix_libdbusmenu_glib_16_04_0_jetbrains_fork_2022_05_18),
   ('libdbusmenu-gtk3', nix_libdbusmenu_gtk3),
   ('libdc1394', nix_libdc1394),
   ('libdcp', nix_libdcp),
@@ -29361,6 +29404,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mpich', nix_mpich),
   ('mpir', nix_mpir),
   ('mpmath', nix_mpmath),
+  ('mps', nix_mps),
   ('mpv', nix_mpv),
   ('mpv-1.0.8', nix_mpv_1_0_8),
   ('mpvqt', nix_mpvqt),

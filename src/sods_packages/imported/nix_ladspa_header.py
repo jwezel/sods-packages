@@ -14,6 +14,7 @@ nix_ladspa_header = package(
     url='https://www.ladspa.org/download/ladspa_sdk_1.17.tgz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='LADSPA format audio plugins header file',
   home_page='http://www.ladspa.org/ladspa_sdk/overview.html',

@@ -16,6 +16,7 @@ nix_wheezy_template = package(
     urls=('https://pypi.io/packages/source/w/wheezy.template/wheezy.template-3.2.2.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_python3,

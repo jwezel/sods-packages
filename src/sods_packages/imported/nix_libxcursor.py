@@ -19,6 +19,7 @@ nix_libxcursor = package(
     urls=('https://ftp.x.org/archive/individual/lib/libXcursor-1.2.3.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_libx11,

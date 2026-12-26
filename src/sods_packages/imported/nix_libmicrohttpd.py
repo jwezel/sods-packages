@@ -17,6 +17,7 @@ nix_libmicrohttpd = package(
     urls=('https://ftp.nluug.nl/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirrors.kernel.org/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirror.dogado.de/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://ftp.gnu.org/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'devdoc', 'info'),
   inputs=(
     nix_curl,

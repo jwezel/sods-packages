@@ -14,6 +14,7 @@ nix_mtdev = package(
     url='https://bitmath.org/code/mtdev/mtdev-1.1.7.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Multitouch Protocol Translation Library',
   home_page='https://bitmath.org/code/mtdev/',

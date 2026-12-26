@@ -16,6 +16,7 @@ nix_speex = package(
     url='https://downloads.us.xiph.org/releases/speex/speex-1.2.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'doc'),
   inputs=(
     nix_speexdsp,

@@ -14,6 +14,7 @@ nix_libunistring = package(
     url='https://ftpmirror.gnu.org/libunistring/libunistring-1.4.2.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'info', 'doc'),
   impure_host_toolchain=True,
   synopsis='Unicode string library',

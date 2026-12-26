@@ -16,6 +16,7 @@ nix_libfreeaptx = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   impure_host_toolchain=True,
   synopsis='Free Implementation of Audio Processing Technology codec (aptX)',

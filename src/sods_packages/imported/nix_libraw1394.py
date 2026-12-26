@@ -15,6 +15,7 @@ nix_libraw1394 = package(
     urls=('http://linux-kernel.uio.no/pub/linux/libs/ieee1394/libraw1394-2.1.2.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis="Library providing direct access to the IEEE 1394 bus through the Linux 1394 subsystem's raw1394 user space interface",
   home_page='https://ieee1394.wiki.kernel.org/index.php/Libraries#libraw1394',

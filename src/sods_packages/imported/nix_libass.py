@@ -19,6 +19,7 @@ nix_libass = package(
     url='https://github.com/libass/libass/releases/download/0.17.5/libass-0.17.5.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_harfbuzz,

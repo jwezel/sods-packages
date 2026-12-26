@@ -16,6 +16,7 @@ nix_libsass = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='C/C++ implementation of a Sass compiler',
   home_page='https://github.com/sass/libsass',

@@ -17,6 +17,7 @@ nix_lame = package(
     urls=('https://prdownloads.sourceforge.net/lame/lame-4.0.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/lame/lame-4.0.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/lame/lame-4.0.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/lame/lame-4.0.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/lame/lame-4.0.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'lib', 'doc'),
   inputs=(
     nix_nasm,

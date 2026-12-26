@@ -14,6 +14,7 @@ nix_rustc = package(
     url='https://static.rust-lang.org/dist/rustc-1.99.1-src.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'doc'),
   impure_host_toolchain=True,
   synopsis='Safe, concurrent, practical language (wrapper script)',

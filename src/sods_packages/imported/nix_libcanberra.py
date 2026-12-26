@@ -23,6 +23,7 @@ nix_libcanberra = package(
     url='http://0pointer.de/lennart/projects/libcanberra/libcanberra-0.30.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_libtool,

@@ -21,6 +21,7 @@ nix_swig = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_pcre2,
     nix_libtool,

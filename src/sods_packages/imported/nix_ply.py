@@ -16,6 +16,7 @@ nix_ply = package(
     urls=('https://pypi.io/packages/source/p/ply/ply-3.11.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_python3,

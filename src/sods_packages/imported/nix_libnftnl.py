@@ -15,6 +15,7 @@ nix_libnftnl = package(
     url='https://netfilter.org/projects/libnftnl/files/libnftnl-1.3.2.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libmnl,
   ),

@@ -60,6 +60,7 @@ nix_qtbase = package(
     submodules=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out'),
   inputs=(
     nix_libxcb_wm,

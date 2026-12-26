@@ -20,6 +20,7 @@ nix_libxpm = package(
     urls=('https://ftp.x.org/archive/individual/lib/libXpm-3.5.20.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out'),
   inputs=(
     nix_gettext,

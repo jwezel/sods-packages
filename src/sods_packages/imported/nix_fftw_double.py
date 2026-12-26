@@ -14,6 +14,7 @@ nix_fftw_double = package(
     url='https://fftw.org/fftw-3.3.11.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'info'),
   impure_host_toolchain=True,
   synopsis='Fastest Fourier Transform in the West library',

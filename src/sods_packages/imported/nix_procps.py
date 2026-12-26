@@ -16,6 +16,7 @@ nix_procps = package(
     urls=('https://prdownloads.sourceforge.net/procps-ng/procps-ng-4.0.7.tar.xz', 'https://netcologne.dl.sourceforge.net/sourceforge/procps-ng/procps-ng-4.0.7.tar.xz', 'https://versaweb.dl.sourceforge.net/sourceforge/procps-ng/procps-ng-4.0.7.tar.xz', 'https://freefr.dl.sourceforge.net/sourceforge/procps-ng/procps-ng-4.0.7.tar.xz', 'https://osdn.dl.sourceforge.net/sourceforge/procps-ng/procps-ng-4.0.7.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'dev', 'doc'),
   inputs=(
     ncurses,

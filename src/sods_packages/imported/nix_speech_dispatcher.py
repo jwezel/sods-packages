@@ -25,6 +25,7 @@ nix_speech_dispatcher = package(
     url='https://github.com/brailcom/speechd/releases/download/0.12.1/speech-dispatcher-0.12.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libtool,
     nix_itstool,

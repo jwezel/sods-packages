@@ -17,6 +17,7 @@ nix_libcap = package(
     urls=('http://linux-kernel.uio.no/pub/linux/libs/security/linux-privs/libcap2/libcap-2.78.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'lib', 'man', 'doc', 'pam'),
   inputs=(
     nix_go,

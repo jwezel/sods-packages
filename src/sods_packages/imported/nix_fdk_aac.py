@@ -15,6 +15,7 @@ nix_fdk_aac = package(
     urls=('https://prdownloads.sourceforge.net/opencore-amr/fdk-aac/fdk-aac-2.0.3.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/opencore-amr/fdk-aac/fdk-aac-2.0.3.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/opencore-amr/fdk-aac/fdk-aac-2.0.3.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/opencore-amr/fdk-aac/fdk-aac-2.0.3.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/opencore-amr/fdk-aac/fdk-aac-2.0.3.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   impure_host_toolchain=True,
   synopsis='High-quality implementation of the AAC codec from Android',

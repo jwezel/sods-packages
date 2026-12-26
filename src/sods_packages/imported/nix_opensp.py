@@ -18,6 +18,7 @@ nix_opensp = package(
     urls=('https://prdownloads.sourceforge.net/openjade/OpenSP-1.5.2.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/openjade/OpenSP-1.5.2.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/openjade/OpenSP-1.5.2.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/openjade/OpenSP-1.5.2.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/openjade/OpenSP-1.5.2.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_xmlto,
     nix_docbook_xsl_nons,

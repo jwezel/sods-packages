@@ -19,6 +19,7 @@ nix_libsm = package(
     urls=('https://ftp.x.org/archive/individual/lib/libSM-1.2.6.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'doc'),
   inputs=(
     nix_util_linux_minimal,

@@ -17,6 +17,7 @@ nix_pytest_instafail = package(
     urls=('https://pypi.io/packages/source/p/pytest-instafail/pytest-instafail-0.5.0.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_python3,

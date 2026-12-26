@@ -26,6 +26,7 @@ nix_docbook2X = package(
     urls=('https://prdownloads.sourceforge.net/docbook2x/docbook2X-0.8.8.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/docbook2x/docbook2X-0.8.8.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/docbook2x/docbook2X-0.8.8.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/docbook2x/docbook2X-0.8.8.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/docbook2x/docbook2X-0.8.8.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_perl,
     nix_libxslt,

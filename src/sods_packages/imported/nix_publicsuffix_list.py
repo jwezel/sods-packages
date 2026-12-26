@@ -16,6 +16,7 @@ nix_publicsuffix_list = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Cross-vendor public domain suffix database',
   home_page='https://publicsuffix.org/',

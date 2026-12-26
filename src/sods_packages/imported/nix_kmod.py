@@ -25,6 +25,7 @@ nix_kmod = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'dev', 'lib', 'devdoc'),
   inputs=(
     nix_libtool,

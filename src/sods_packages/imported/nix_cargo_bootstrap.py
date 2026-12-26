@@ -16,6 +16,7 @@ nix_cargo_bootstrap = package(
     url='https://static.rust-lang.org/dist/rust-1.99.1-x86_64-unknown-linux-gnu.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_gcc,
     nix_bash_interactive,

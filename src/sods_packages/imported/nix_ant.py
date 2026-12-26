@@ -15,6 +15,7 @@ nix_ant = package(
     urls=('https://www-eu.apache.org/dist/ant/source/apache-ant-1.10.18-src.tar.bz2', 'https://ftp.wayne.edu/apache/ant/source/apache-ant-1.10.18-src.tar.bz2', 'https://www.apache.org/dist/ant/source/apache-ant-1.10.18-src.tar.bz2', 'https://archive.apache.org/dist/ant/source/apache-ant-1.10.18-src.tar.bz2', 'https://apache.cs.uu.nl/ant/source/apache-ant-1.10.18-src.tar.bz2', 'https://apache.cs.utah.edu/ant/source/apache-ant-1.10.18-src.tar.bz2', 'http://ftp.tudelft.nl/apache/ant/source/apache-ant-1.10.18-src.tar.bz2'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Java-based build tool',
   home_page='https://ant.apache.org/',

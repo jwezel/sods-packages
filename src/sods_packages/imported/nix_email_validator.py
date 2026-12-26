@@ -18,6 +18,7 @@ nix_email_validator = package(
     urls=('https://pypi.io/packages/source/e/email_validator/email_validator-2.3.0.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_idna,

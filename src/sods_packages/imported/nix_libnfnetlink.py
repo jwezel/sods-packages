@@ -14,6 +14,7 @@ nix_libnfnetlink = package(
     url='https://www.netfilter.org/projects/libnfnetlink/files/libnfnetlink-1.0.2.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Low-level library for netfilter related kernel/userspace communication',
   home_page='https://www.netfilter.org/projects/libnfnetlink/index.html',

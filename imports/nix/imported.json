@@ -56193,6 +56193,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gatekeeper"
   },
+  "gateway": {
+    "attr": "jetbrains-gateway",
+    "module": "nix_gateway",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gateway"
+  },
   "gatk": {
     "attr": "gatk",
     "module": "nix_gatk",
@@ -75654,11 +75660,132 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jen"
   },
+  "jenkins": {
+    "attr": "jenkins",
+    "module": "nix_jenkins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jenkins"
+  },
+  "jenkins-job-builder": {
+    "attr": "jenkins-job-builder",
+    "module": "nix_jenkins_job_builder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jenkins_job_builder"
+  },
+  "jerryscript": {
+    "attr": "jerryscript",
+    "module": "nix_jerryscript",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jerryscript"
+  },
+  "jet": {
+    "attr": "jet",
+    "module": "nix_jet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jet"
+  },
+  "jet-pilot": {
+    "attr": "jet-pilot",
+    "module": "nix_jet_pilot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jet_pilot"
+  },
+  "jetbrains-libdbm": {
+    "attr": "jetbrains-libdbm",
+    "module": "nix_jetbrains_libdbm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jetbrains_libdbm"
+  },
+  "jetbrains-mono": {
+    "attr": "jetbrains-mono",
+    "module": "nix_jetbrains_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jetbrains_mono"
+  },
+  "jetbrains-runner": {
+    "attr": "jetbrains-runner",
+    "module": "nix_jetbrains_runner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jetbrains_runner"
+  },
+  "jetbrains-toolbox": {
+    "attr": "jetbrains-toolbox",
+    "module": "nix_jetbrains_toolbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jetbrains_toolbox"
+  },
   "jetring": {
-    "attr": "dependency:/nix/store/zz5sh874hw6257wkgrgd72khbz7s0hlr-jetring-0.32.drv",
+    "attr": "jetring",
     "module": "nix_jetring",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jetring"
+  },
+  "jetty": {
+    "aliases": [
+      "jetty_12"
+    ],
+    "attr": "jetty",
+    "module": "nix_jetty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jetty"
+  },
+  "jetuml": {
+    "attr": "jetuml",
+    "module": "nix_jetuml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jetuml"
+  },
+  "jextract": {
+    "attr": "jextract",
+    "module": "nix_jextract",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jextract"
+  },
+  "jf": {
+    "attr": "jf",
+    "module": "nix_jf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jf"
+  },
+  "jfbview": {
+    "attr": "jfbview",
+    "module": "nix_jfbview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jfbview"
+  },
+  "jffi": {
+    "attr": "jffi",
+    "module": "nix_jffi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jffi"
+  },
+  "jflap": {
+    "attr": "jflap",
+    "module": "nix_jflap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jflap"
+  },
+  "jflex": {
+    "attr": "jflex",
+    "module": "nix_jflex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jflex"
+  },
+  "jfmt": {
+    "aliases": [
+      "jfmt-java",
+      "jfmt-rs"
+    ],
+    "attr": "jfmt",
+    "module": "nix_jfmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jfmt"
+  },
+  "jfrog-cli": {
+    "attr": "jfrog-cli",
+    "module": "nix_jfrog_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jfrog_cli"
   },
   "jh2": {
     "attr": "dependency:/nix/store/gwpma84f20x63gcjjs9caff1cc9dnx2k-python3.14-jh2-5.0.15.drv",
@@ -77447,6 +77574,12 @@
     "module": "nix_libdbusmenu_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libdbusmenu_glib"
+  },
+  "libdbusmenu-glib-16.04.0-jetbrains-fork-2022-05-18": {
+    "attr": "dependency:/nix/store/h221xb4azrlq50nrp78h14mxyy1a1jw9-libdbusmenu-glib-16.04.0-jetbrains-fork-2022-05-18.drv",
+    "module": "nix_libdbusmenu_glib_16_04_0_jetbrains_fork_2022_05_18",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libdbusmenu_glib_16_04_0_jetbrains_fork_2022_05_18"
   },
   "libdbusmenu-gtk3": {
     "attr": "dependency:/nix/store/aphgnxdpzdk9dz8hd1yxr7blhyw5jxfz-libdbusmenu-gtk3-16.04.0.drv",
@@ -82568,6 +82701,12 @@
     "module": "nix_mpmath",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mpmath"
+  },
+  "mps": {
+    "attr": "jetbrains-mps",
+    "module": "nix_mps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mps"
   },
   "mpv": {
     "attr": "dependency:/nix/store/i2zkwvbdp07rgfmm4yypa2vl8r5sh74v-mpv-0.42.0.drv",

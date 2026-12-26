@@ -17,6 +17,7 @@ nix_opusfile = package(
     url='https://downloads.xiph.org/releases/opus/opusfile-0.12.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_libopus,

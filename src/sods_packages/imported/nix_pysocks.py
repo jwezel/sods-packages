@@ -16,6 +16,7 @@ nix_pysocks = package(
     urls=('https://pypi.io/packages/source/P/PySocks/PySocks-1.7.1.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_python3,

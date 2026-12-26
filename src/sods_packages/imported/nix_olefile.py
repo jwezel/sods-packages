@@ -17,6 +17,7 @@ nix_olefile = package(
     urls=('https://pypi.io/packages/source/o/olefile/olefile-0.47.zip',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_unzip,

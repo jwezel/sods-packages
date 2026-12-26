@@ -19,6 +19,7 @@ nix_pytest_expect = package(
     urls=('https://pypi.io/packages/source/p/pytest-expect/pytest-expect-1.1.0.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_six,

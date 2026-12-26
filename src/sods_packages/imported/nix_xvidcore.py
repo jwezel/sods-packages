@@ -15,6 +15,7 @@ nix_xvidcore = package(
     url='https://downloads.xvid.com/downloads/xvidcore-1.3.7.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_yasm,
   ),

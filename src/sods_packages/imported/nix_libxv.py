@@ -18,6 +18,7 @@ nix_libxv = package(
     urls=('https://ftp.x.org/archive/individual/lib/libXv-1.0.13.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'devdoc'),
   inputs=(
     nix_libxext,

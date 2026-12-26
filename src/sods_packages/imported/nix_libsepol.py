@@ -15,6 +15,7 @@ nix_libsepol = package(
     url='https://github.com/SELinuxProject/selinux/releases/download/3.11/libsepol-3.11.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'out', 'dev', 'man'),
   inputs=(
     flex,

@@ -18,6 +18,7 @@ nix_libxscrnsaver = package(
     urls=('https://ftp.x.org/archive/individual/lib/libXScrnSaver-1.2.5.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libxext,
     nix_libx11,

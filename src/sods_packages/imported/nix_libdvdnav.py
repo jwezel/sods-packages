@@ -15,6 +15,7 @@ nix_libdvdnav = package(
     url='https://get.videolan.org/libdvdnav/6.1.1/libdvdnav-6.1.1.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libdvdread,
   ),

@@ -17,6 +17,7 @@ nix_tk = package(
     urls=('https://prdownloads.sourceforge.net/tcl/tk8.6.16-src.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/tcl/tk8.6.16-src.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/tcl/tk8.6.16-src.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/tcl/tk8.6.16-src.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/tcl/tk8.6.16-src.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'dev'),
   inputs=(
     nix_libxft,

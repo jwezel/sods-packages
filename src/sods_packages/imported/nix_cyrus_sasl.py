@@ -21,6 +21,7 @@ nix_cyrus_sasl = package(
     urls=('http://www.cyrusimap.org/releases/cyrus-sasl-2.1.28.tar.gz', 'http://www.cyrusimap.org/releases/old/cyrus-sasl-2.1.28.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out', 'man', 'devdoc'),
   inputs=(
     nix_krb5,

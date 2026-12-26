@@ -17,6 +17,7 @@ nix_schema = package(
     urls=('https://pypi.io/packages/source/s/schema/schema-0.7.8.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_mock,

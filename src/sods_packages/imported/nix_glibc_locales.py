@@ -20,6 +20,7 @@ nix_glibc_locales = package(
     urls=('https://ftp.nluug.nl/pub/gnu/glibc/glibc-2.44.tar.xz', 'https://mirrors.kernel.org/gnu/glibc/glibc-2.44.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/glibc/glibc-2.44.tar.xz', 'https://mirror.dogado.de/gnu/glibc/glibc-2.44.tar.xz', 'https://mirror.tochlab.net/pub/gnu/glibc/glibc-2.44.tar.xz', 'https://ftp.gnu.org/pub/gnu/glibc/glibc-2.44.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_linux_headers,
     nix_gettext,

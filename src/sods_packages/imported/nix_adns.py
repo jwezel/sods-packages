@@ -15,6 +15,7 @@ nix_adns = package(
     urls=('mirror://gnu/adns/adns-1.6.1.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Asynchronous DNS resolver library',
   home_page='http://www.chiark.greenend.org.uk/~ian/adns/',

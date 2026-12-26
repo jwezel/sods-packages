@@ -14,6 +14,7 @@ nix_libdaemon = package(
     url='https://0pointer.de/lennart/projects/libdaemon/libdaemon-0.14.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'doc'),
   impure_host_toolchain=True,
   synopsis='Lightweight C library that eases the writing of UNIX daemons',

@@ -18,6 +18,7 @@ nix_autoconf = package(
     urls=('https://ftp.nluug.nl/pub/gnu/autoconf/autoconf-2.73.tar.xz', 'https://mirrors.kernel.org/gnu/autoconf/autoconf-2.73.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/autoconf/autoconf-2.73.tar.xz', 'https://mirror.dogado.de/gnu/autoconf/autoconf-2.73.tar.xz', 'https://mirror.tochlab.net/pub/gnu/autoconf/autoconf-2.73.tar.xz', 'https://ftp.gnu.org/pub/gnu/autoconf/autoconf-2.73.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_perl,

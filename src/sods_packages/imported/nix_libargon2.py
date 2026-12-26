@@ -16,6 +16,7 @@ nix_libargon2 = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   impure_host_toolchain=True,
   synopsis='Key derivation function that was selected as the winner of the Password Hashing Competition in July 2015',

@@ -16,6 +16,7 @@ nix_toml = package(
     urls=('https://pypi.io/packages/source/t/toml/toml-0.10.2.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_python3,

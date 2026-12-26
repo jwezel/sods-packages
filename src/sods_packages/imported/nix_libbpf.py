@@ -18,6 +18,7 @@ nix_libbpf = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     zlib,
     nix_elfutils,

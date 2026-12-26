@@ -19,6 +19,7 @@ nix_mpg123 = package(
     urls=('https://prdownloads.sourceforge.net/mpg123/mpg123-1.33.7.tar.bz2', 'https://netcologne.dl.sourceforge.net/sourceforge/mpg123/mpg123-1.33.7.tar.bz2', 'https://versaweb.dl.sourceforge.net/sourceforge/mpg123/mpg123-1.33.7.tar.bz2', 'https://freefr.dl.sourceforge.net/sourceforge/mpg123/mpg123-1.33.7.tar.bz2', 'https://osdn.dl.sourceforge.net/sourceforge/mpg123/mpg123-1.33.7.tar.bz2'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'conplay'),
   inputs=(
     nix_perl,

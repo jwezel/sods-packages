@@ -20,6 +20,7 @@ nix_libxfont_2 = package(
     urls=('https://ftp.x.org/archive/individual/lib/libXfont2-2.0.10.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     zlib,

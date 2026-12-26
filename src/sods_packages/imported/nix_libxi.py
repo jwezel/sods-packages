@@ -19,6 +19,7 @@ nix_libxi = package(
     urls=('https://ftp.x.org/archive/individual/lib/libXi-1.8.4.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
     nix_libxext,

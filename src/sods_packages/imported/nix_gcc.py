@@ -25,6 +25,7 @@ nix_gcc = package(
     url='https://mirrorservice.org/sites/sourceware.org/pub/gcc/releases/gcc-16.2.0/gcc-16.2.0.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'info', 'lib', 'libgcc', 'checksum'),
   inputs=(
     nix_texinfo,

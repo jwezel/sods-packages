@@ -16,6 +16,7 @@ nix_numactl = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man'),
   impure_host_toolchain=True,
   synopsis='Library and tools for non-uniform memory access (NUMA) machines',

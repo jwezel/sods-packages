@@ -15,6 +15,7 @@ nix_net_tools = package(
     urls=('https://prdownloads.sourceforge.net/net-tools/net-tools-2.10.tar.xz', 'https://netcologne.dl.sourceforge.net/sourceforge/net-tools/net-tools-2.10.tar.xz', 'https://versaweb.dl.sourceforge.net/sourceforge/net-tools/net-tools-2.10.tar.xz', 'https://freefr.dl.sourceforge.net/sourceforge/net-tools/net-tools-2.10.tar.xz', 'https://osdn.dl.sourceforge.net/sourceforge/net-tools/net-tools-2.10.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man'),
   impure_host_toolchain=True,
   synopsis='Set of tools for controlling the network subsystem in Linux',

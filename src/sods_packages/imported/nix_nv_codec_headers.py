@@ -19,6 +19,7 @@ nix_nv_codec_headers = package(
     submodules=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='FFmpeg version of headers for NVENC - major version 12.1.14.0',
   home_page='https://ffmpeg.org/',

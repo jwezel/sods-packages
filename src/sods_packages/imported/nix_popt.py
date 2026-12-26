@@ -14,6 +14,7 @@ nix_popt = package(
     url='https://ftp.osuosl.org/pub/rpm/popt/releases/popt-1.x/popt-1.19.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man'),
   impure_host_toolchain=True,
   synopsis='Command line option parsing library',

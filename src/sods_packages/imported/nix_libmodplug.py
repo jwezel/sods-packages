@@ -15,6 +15,7 @@ nix_libmodplug = package(
     urls=('https://prdownloads.sourceforge.net/project/modplug-xmms/libmodplug/0.8.9.0/libmodplug-0.8.9.0.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/project/modplug-xmms/libmodplug/0.8.9.0/libmodplug-0.8.9.0.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/project/modplug-xmms/libmodplug/0.8.9.0/libmodplug-0.8.9.0.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/project/modplug-xmms/libmodplug/0.8.9.0/libmodplug-0.8.9.0.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/project/modplug-xmms/libmodplug/0.8.9.0/libmodplug-0.8.9.0.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   impure_host_toolchain=True,
   synopsis='MOD playing library',

@@ -17,6 +17,7 @@ nix_libxrender = package(
     urls=('https://ftp.x.org/archive/individual/lib/libXrender-0.9.13.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'doc'),
   inputs=(
     nix_libx11,

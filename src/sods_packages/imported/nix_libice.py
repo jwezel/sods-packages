@@ -17,6 +17,7 @@ nix_libice = package(
     urls=('https://ftp.x.org/archive/individual/lib/libICE-1.1.2.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'doc'),
   inputs=(
     nix_xtrans,

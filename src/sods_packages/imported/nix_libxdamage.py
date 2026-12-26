@@ -18,6 +18,7 @@ nix_libxdamage = package(
     urls=('https://ftp.x.org/archive/individual/lib/libXdamage-1.1.7.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_libx11,

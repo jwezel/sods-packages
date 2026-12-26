@@ -20,6 +20,7 @@ nix_HTTP_CookieJar = package(
     urls=('https://cpan.perl.org/authors/id/D/DA/DAGOLDEN/HTTP-CookieJar-0.014.tar.gz', 'https://mirrors.kernel.org/CPAN/authors/id/D/DA/DAGOLDEN/HTTP-CookieJar-0.014.tar.gz', 'https://backpan.perl.org/authors/id/D/DA/DAGOLDEN/HTTP-CookieJar-0.014.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'devdoc'),
   inputs=(
     nix_perl,

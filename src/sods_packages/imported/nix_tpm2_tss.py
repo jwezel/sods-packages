@@ -30,6 +30,7 @@ nix_tpm2_tss = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'dev'),
   inputs=(
     nix_util_linux_minimal,

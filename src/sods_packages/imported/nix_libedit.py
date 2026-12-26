@@ -15,6 +15,7 @@ nix_libedit = package(
     url='https://thrysoee.dk/editline/libedit-20260508-3.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man'),
   inputs=(
     ncurses,

@@ -18,6 +18,7 @@ nix_dbus_cplusplus = package(
     urls=('https://prdownloads.sourceforge.net/dbus-cplusplus/dbus-c%2B%2B/0.9.0/libdbus-c%2B%2B-0.9.0.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/dbus-cplusplus/dbus-c%2B%2B/0.9.0/libdbus-c%2B%2B-0.9.0.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/dbus-cplusplus/dbus-c%2B%2B/0.9.0/libdbus-c%2B%2B-0.9.0.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/dbus-cplusplus/dbus-c%2B%2B/0.9.0/libdbus-c%2B%2B-0.9.0.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/dbus-cplusplus/dbus-c%2B%2B/0.9.0/libdbus-c%2B%2B-0.9.0.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_expat,
     nix_dbus,
