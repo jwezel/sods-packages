@@ -59978,6 +59978,9 @@
     "variable": "nix_godot_mcp"
   },
   "godot-mono-wrapper": {
+    "aliases": [
+      "godot-mono"
+    ],
     "attr": "godot_4_8-mono",
     "module": "nix_godot_mono_wrapper",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
