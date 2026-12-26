@@ -11097,11 +11097,33 @@ from sods_packages.imported.nix_hubble import nix_hubble
 from sods_packages.imported.nix_hubot_sans import nix_hubot_sans
 from sods_packages.imported.nix_hubstaff import nix_hubstaff
 from sods_packages.imported.nix_hue_cli import nix_hue_cli
+from sods_packages.imported.nix_hue_plus import nix_hue_plus
+from sods_packages.imported.nix_hueadm import nix_hueadm
+from sods_packages.imported.nix_huggingface_hub import nix_huggingface_hub
+from sods_packages.imported.nix_huggle import nix_huggle
+from sods_packages.imported.nix_hugin import nix_hugin
+from sods_packages.imported.nix_hugo import nix_hugo
+from sods_packages.imported.nix_hugs98 import nix_hugs98
+from sods_packages.imported.nix_huion_switcher import nix_huion_switcher
+from sods_packages.imported.nix_hujsonfmt import nix_hujsonfmt
+from sods_packages.imported.nix_hullcaster import nix_hullcaster
+from sods_packages.imported.nix_humanbound import nix_humanbound
 from sods_packages.imported.nix_humanfriendly import nix_humanfriendly
 from sods_packages.imported.nix_humanity_icon_theme import nix_humanity_icon_theme
 from sods_packages.imported.nix_humanize import nix_humanize
+from sods_packages.imported.nix_humblebundle_downloader import nix_humblebundle_downloader
+from sods_packages.imported.nix_humioctl import nix_humioctl
+from sods_packages.imported.nix_huniq import nix_huniq
+from sods_packages.imported.nix_hunk import nix_hunk
 from sods_packages.imported.nix_hunspell import nix_hunspell
+from sods_packages.imported.nix_hunt import nix_hunt
+from sods_packages.imported.nix_hurl import nix_hurl
+from sods_packages.imported.nix_hushboard import nix_hushboard
+from sods_packages.imported.nix_husky import nix_husky
+from sods_packages.imported.nix_hut import nix_hut
 from sods_packages.imported.nix_hvac import nix_hvac
+from sods_packages.imported.nix_hvm import nix_hvm
+from sods_packages.imported.nix_hvt import nix_hvt
 from sods_packages.imported.nix_hwdata import nix_hwdata
 from sods_packages.imported.nix_hwloc import nix_hwloc
 from sods_packages.imported.nix_hwloc_2_2_0 import nix_hwloc_2_2_0
@@ -11666,6 +11688,7 @@ from sods_packages.imported.nix_libintl_perl import nix_libintl_perl
 from sods_packages.imported.nix_libipt import nix_libipt
 from sods_packages.imported.nix_libiptcdata import nix_libiptcdata
 from sods_packages.imported.nix_libipuz import nix_libipuz
+from sods_packages.imported.nix_libirc import nix_libirc
 from sods_packages.imported.nix_libiscsi import nix_libiscsi
 from sods_packages.imported.nix_libisofs import nix_libisofs
 from sods_packages.imported.nix_libite import nix_libite
@@ -11774,6 +11797,7 @@ from sods_packages.imported.nix_libotr import nix_libotr
 from sods_packages.imported.nix_libowfat import nix_libowfat
 from sods_packages.imported.nix_libpam_wrapper import nix_libpam_wrapper
 from sods_packages.imported.nix_libpanel import nix_libpanel
+from sods_packages.imported.nix_libpano13 import nix_libpano13
 from sods_packages.imported.nix_libpaper import nix_libpaper
 from sods_packages.imported.nix_libparserutils import nix_libparserutils
 from sods_packages.imported.nix_libpcap import nix_libpcap
@@ -25681,11 +25705,33 @@ PACKAGES: Map[str, Package] = Map([
   ('hubot-sans', nix_hubot_sans),
   ('hubstaff', nix_hubstaff),
   ('hue-cli', nix_hue_cli),
+  ('hue-plus', nix_hue_plus),
+  ('hueadm', nix_hueadm),
+  ('huggingface-hub', nix_huggingface_hub),
+  ('huggle', nix_huggle),
+  ('hugin', nix_hugin),
+  ('hugo', nix_hugo),
+  ('hugs98', nix_hugs98),
+  ('huion-switcher', nix_huion_switcher),
+  ('hujsonfmt', nix_hujsonfmt),
+  ('hullcaster', nix_hullcaster),
+  ('humanbound', nix_humanbound),
   ('humanfriendly', nix_humanfriendly),
   ('humanity-icon-theme', nix_humanity_icon_theme),
   ('humanize', nix_humanize),
+  ('humblebundle-downloader', nix_humblebundle_downloader),
+  ('humioctl', nix_humioctl),
+  ('huniq', nix_huniq),
+  ('hunk', nix_hunk),
   ('hunspell', nix_hunspell),
+  ('hunt', nix_hunt),
+  ('hurl', nix_hurl),
+  ('hushboard', nix_hushboard),
+  ('husky', nix_husky),
+  ('hut', nix_hut),
   ('hvac', nix_hvac),
+  ('hvm', nix_hvm),
+  ('hvt', nix_hvt),
   ('hwdata', nix_hwdata),
   ('hwloc', nix_hwloc),
   ('hwloc-2.2.0', nix_hwloc_2_2_0),
@@ -26250,6 +26296,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libipt', nix_libipt),
   ('libiptcdata', nix_libiptcdata),
   ('libipuz', nix_libipuz),
+  ('libirc', nix_libirc),
   ('libiscsi', nix_libiscsi),
   ('libisofs', nix_libisofs),
   ('libite', nix_libite),
@@ -26358,6 +26405,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libowfat', nix_libowfat),
   ('libpam-wrapper', nix_libpam_wrapper),
   ('libpanel', nix_libpanel),
+  ('libpano13', nix_libpano13),
   ('libpaper', nix_libpaper),
   ('libparserutils', nix_libparserutils),
   ('libpcap', nix_libpcap),
