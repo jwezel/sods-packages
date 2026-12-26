@@ -12839,9 +12839,29 @@ from sods_packages.imported.nix_keepwn import nix_keepwn
 from sods_packages.imported.nix_keifu import nix_keifu
 from sods_packages.imported.nix_kelivo import nix_kelivo
 from sods_packages.imported.nix_kemai import nix_kemai
+from sods_packages.imported.nix_kener import nix_kener
+from sods_packages.imported.nix_kent import nix_kent
+from sods_packages.imported.nix_kepler import nix_kepler
 from sods_packages.imported.nix_kepubify import nix_kepubify
+from sods_packages.imported.nix_kerbrute import nix_kerbrute
+from sods_packages.imported.nix_kerbwolf import nix_kerbwolf
+from sods_packages.imported.nix_kerf import nix_kerf
+from sods_packages.imported.nix_kermit import nix_kermit
+from sods_packages.imported.nix_kernel_hardening_checker import nix_kernel_hardening_checker
+from sods_packages.imported.nix_kernelshark import nix_kernelshark
+from sods_packages.imported.nix_kestrel import nix_kestrel
+from sods_packages.imported.nix_ketch import nix_ketch
+from sods_packages.imported.nix_ketesa import nix_ketesa
+from sods_packages.imported.nix_keto import nix_keto
+from sods_packages.imported.nix_kew import nix_kew
 from sods_packages.imported.nix_kexec_tools import nix_kexec_tools
+from sods_packages.imported.nix_key import nix_key
+from sods_packages.imported.nix_key_rack import nix_key_rack
+from sods_packages.imported.nix_keybase import nix_keybase
+from sods_packages.imported.nix_keybase_gui import nix_keybase_gui
+from sods_packages.imported.nix_keybinder import nix_keybinder
 from sods_packages.imported.nix_keybinder3 import nix_keybinder3
+from sods_packages.imported.nix_keyboard_layout_editor import nix_keyboard_layout_editor
 from sods_packages.imported.nix_keyring import nix_keyring
 from sods_packages.imported.nix_keys import nix_keys
 from sods_packages.imported.nix_keysmith import nix_keysmith
@@ -15794,6 +15814,7 @@ from sods_packages.imported.nix_tpm2_tools import nix_tpm2_tools
 from sods_packages.imported.nix_tpm2_tss import nix_tpm2_tss
 from sods_packages.imported.nix_tqdm import nix_tqdm
 from sods_packages.imported.nix_trace import nix_trace
+from sods_packages.imported.nix_trace_cmd import nix_trace_cmd
 from sods_packages.imported.nix_trace_tef import nix_trace_tef
 from sods_packages.imported.nix_tracel_cli import nix_tracel_cli
 from sods_packages.imported.nix_traceroute import nix_traceroute
@@ -29178,9 +29199,29 @@ PACKAGES: Map[str, Package] = Map([
   ('keifu', nix_keifu),
   ('kelivo', nix_kelivo),
   ('kemai', nix_kemai),
+  ('kener', nix_kener),
+  ('kent', nix_kent),
+  ('kepler', nix_kepler),
   ('kepubify', nix_kepubify),
+  ('kerbrute', nix_kerbrute),
+  ('kerbwolf', nix_kerbwolf),
+  ('kerf', nix_kerf),
+  ('kermit', nix_kermit),
+  ('kernel-hardening-checker', nix_kernel_hardening_checker),
+  ('kernelshark', nix_kernelshark),
+  ('kestrel', nix_kestrel),
+  ('ketch', nix_ketch),
+  ('ketesa', nix_ketesa),
+  ('keto', nix_keto),
+  ('kew', nix_kew),
   ('kexec-tools', nix_kexec_tools),
+  ('key', nix_key),
+  ('key-rack', nix_key_rack),
+  ('keybase', nix_keybase),
+  ('keybase-gui', nix_keybase_gui),
+  ('keybinder', nix_keybinder),
   ('keybinder3', nix_keybinder3),
+  ('keyboard-layout-editor', nix_keyboard_layout_editor),
   ('keyring', nix_keyring),
   ('keys', nix_keys),
   ('keysmith', nix_keysmith),
@@ -32133,6 +32174,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tpm2-tss', nix_tpm2_tss),
   ('tqdm', nix_tqdm),
   ('trace', nix_trace),
+  ('trace-cmd', nix_trace_cmd),
   ('trace-tef', nix_trace_tef),
   ('tracel-cli', nix_tracel_cli),
   ('traceroute', nix_traceroute),

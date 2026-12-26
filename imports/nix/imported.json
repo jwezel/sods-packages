@@ -78750,23 +78750,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kemai"
   },
+  "kener": {
+    "attr": "kener",
+    "module": "nix_kener",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kener"
+  },
+  "kent": {
+    "attr": "kent",
+    "module": "nix_kent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kent"
+  },
+  "kepler": {
+    "attr": "kepler",
+    "module": "nix_kepler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kepler"
+  },
   "kepubify": {
-    "attr": "dependency:/nix/store/h9da3xs9fw0fx6n4pa40rdblwan5wzf3-kepubify-5.1.0.drv",
+    "attr": "kepubify",
     "module": "nix_kepubify",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kepubify"
   },
+  "kerbrute": {
+    "attr": "kerbrute",
+    "module": "nix_kerbrute",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kerbrute"
+  },
+  "kerbwolf": {
+    "attr": "kerbwolf",
+    "module": "nix_kerbwolf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kerbwolf"
+  },
+  "kerf": {
+    "aliases": [
+      "kerf_1"
+    ],
+    "attr": "kerf",
+    "module": "nix_kerf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kerf"
+  },
+  "kermit": {
+    "aliases": [
+      "kermit-terminal"
+    ],
+    "attr": "kermit",
+    "module": "nix_kermit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kermit"
+  },
+  "kernel-hardening-checker": {
+    "attr": "kernel-hardening-checker",
+    "module": "nix_kernel_hardening_checker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kernel_hardening_checker"
+  },
+  "kernelshark": {
+    "attr": "kernelshark",
+    "module": "nix_kernelshark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kernelshark"
+  },
+  "kestrel": {
+    "attr": "kestrel",
+    "module": "nix_kestrel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kestrel"
+  },
+  "ketch": {
+    "attr": "ketch",
+    "module": "nix_ketch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ketch"
+  },
+  "ketesa": {
+    "attr": "ketesa",
+    "module": "nix_ketesa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ketesa"
+  },
+  "keto": {
+    "attr": "keto",
+    "module": "nix_keto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keto"
+  },
+  "kew": {
+    "attr": "kew",
+    "module": "nix_kew",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kew"
+  },
   "kexec-tools": {
-    "attr": "dependency:/nix/store/l3rsiv6l6sry7z49krx3anqznb24npxv-kexec-tools-2.0.32.drv",
+    "attr": "kexec-tools",
     "module": "nix_kexec_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kexec_tools"
   },
+  "key": {
+    "attr": "key",
+    "module": "nix_key",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_key"
+  },
+  "key-rack": {
+    "attr": "key-rack",
+    "module": "nix_key_rack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_key_rack"
+  },
+  "keybase": {
+    "attr": "keybase",
+    "module": "nix_keybase",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keybase"
+  },
+  "keybase-gui": {
+    "attr": "keybase-gui",
+    "module": "nix_keybase_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keybase_gui"
+  },
+  "keybinder": {
+    "attr": "keybinder",
+    "module": "nix_keybinder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keybinder"
+  },
   "keybinder3": {
-    "attr": "dependency:/nix/store/aas60d693y06fv3s9273a7kkyd086wnj-keybinder3-0.3.2.drv",
+    "attr": "keybinder3",
     "module": "nix_keybinder3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_keybinder3"
+  },
+  "keyboard-layout-editor": {
+    "attr": "keyboard-layout-editor",
+    "module": "nix_keyboard_layout_editor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keyboard_layout_editor"
   },
   "keyring": {
     "attr": "dependency:/nix/store/kv3f8nqip1c7rra05fwk4dbz0890zf68-python3.14-keyring-25.7.0.drv",
@@ -96522,6 +96648,12 @@
     "module": "nix_trace",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_trace"
+  },
+  "trace-cmd": {
+    "attr": "dependency:/nix/store/3j0q7zrnrcddkpy89p18hkrccrncm7j2-trace-cmd-3.4.drv",
+    "module": "nix_trace_cmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trace_cmd"
   },
   "trace-tef": {
     "attr": "dependency:/nix/store/dzcx59ivbl1nfxnln061irqxp4rmbjm4-ocaml4.14.5-trace-tef-0.12.drv",

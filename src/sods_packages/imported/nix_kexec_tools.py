@@ -14,7 +14,7 @@ nix_kexec_tools = package(
     name='kexec-tools-2.0.32.tar.xz',
     sha256='0p8af7bgws7bnlglbx62687ysramacg526q0rgv2qdnjbwm450cg',
     url='https://cdn.kernel.org/pub/linux/utils/kernel/kexec/kexec-tools-2.0.32.tar.xz',
-    urls=('http://linux-kernel.uio.no/pub/linux/utils/kernel/kexec/kexec-tools-2.0.32.tar.xz', 'http://horms.net/projects/kexec/kexec-tools/kexec-tools-2.0.32.tar.xz'),
+    urls=('http://linux-kernel.uio.no/pub/linux/utils/kernel/kexec/kexec-tools-2.0.32.tar.xz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.kernel.org/pub/linux/utils/kernel/kexec/kexec-tools-2.0.32.tar.xz', 'http://horms.net/projects/kexec/kexec-tools/kexec-tools-2.0.32.tar.xz'),
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
