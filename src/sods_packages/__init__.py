@@ -7641,6 +7641,7 @@ from sods_packages.imported.nix_elasticsearch_curator import nix_elasticsearch_c
 from sods_packages.imported.nix_elastix import nix_elastix
 from sods_packages.imported.nix_electricsheep import nix_electricsheep
 from sods_packages.imported.nix_electron import nix_electron
+from sods_packages.imported.nix_electron_43 import nix_electron_43
 from sods_packages.imported.nix_electron_cash import nix_electron_cash
 from sods_packages.imported.nix_electron_chromedriver import nix_electron_chromedriver
 from sods_packages.imported.nix_electron_fiddle import nix_electron_fiddle
@@ -23956,6 +23957,7 @@ PACKAGES: Map[str, Package] = Map([
   ('elastix', nix_elastix),
   ('electricsheep', nix_electricsheep),
   ('electron', nix_electron),
+  ('electron-43', nix_electron_43),
   ('electron-cash', nix_electron_cash),
   ('electron-chromedriver', nix_electron_chromedriver),
   ('electron-fiddle', nix_electron_fiddle),
