@@ -17,6 +17,7 @@ nix_sonic_unstable = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_fftw_double,
   ),

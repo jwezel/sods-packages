@@ -327,6 +327,7 @@ from sods_packages.imported.nix_Config_AutoConf import nix_Config_AutoConf
 from sods_packages.imported.nix_Config_INI import nix_Config_INI
 from sods_packages.imported.nix_Config_Tiny import nix_Config_Tiny
 from sods_packages.imported.nix_ConfigFile import nix_ConfigFile
+from sods_packages.imported.nix_Convert_ASN1 import nix_Convert_ASN1
 from sods_packages.imported.nix_CopyQ import nix_CopyQ
 from sods_packages.imported.nix_Cpanel_JSON_XS import nix_Cpanel_JSON_XS
 from sods_packages.imported.nix_CroMagRally import nix_CroMagRally
@@ -2196,6 +2197,7 @@ from sods_packages.imported.nix_Text_Markdown_Hoedown import nix_Text_Markdown_H
 from sods_packages.imported.nix_Text_NSP import nix_Text_NSP
 from sods_packages.imported.nix_Text_ParseWords import nix_Text_ParseWords
 from sods_packages.imported.nix_Text_Roman import nix_Text_Roman
+from sods_packages.imported.nix_Text_Soundex import nix_Text_Soundex
 from sods_packages.imported.nix_Text_Sprintf_Named import nix_Text_Sprintf_Named
 from sods_packages.imported.nix_Text_Template import nix_Text_Template
 from sods_packages.imported.nix_Text_WrapI18N import nix_Text_WrapI18N
@@ -12423,9 +12425,29 @@ from sods_packages.imported.nix_jnetmap import nix_jnetmap
 from sods_packages.imported.nix_jnettop import nix_jnettop
 from sods_packages.imported.nix_jnitrace import nix_jnitrace
 from sods_packages.imported.nix_jnr_posix import nix_jnr_posix
+from sods_packages.imported.nix_jnv import nix_jnv
+from sods_packages.imported.nix_jo import nix_jo
+from sods_packages.imported.nix_job_security import nix_job_security
+from sods_packages.imported.nix_jobber import nix_jobber
 from sods_packages.imported.nix_joblib import nix_joblib
+from sods_packages.imported.nix_jocalsend import nix_jocalsend
+from sods_packages.imported.nix_joe import nix_joe
+from sods_packages.imported.nix_jogger import nix_jogger
+from sods_packages.imported.nix_jogl import nix_jogl
+from sods_packages.imported.nix_john import nix_john
+from sods_packages.imported.nix_johnny import nix_johnny
+from sods_packages.imported.nix_johnny_reborn import nix_johnny_reborn
+from sods_packages.imported.nix_johnny_reborn_engine import nix_johnny_reborn_engine
+from sods_packages.imported.nix_joincap import nix_joincap
+from sods_packages.imported.nix_joker import nix_joker
+from sods_packages.imported.nix_jol import nix_jol
 from sods_packages.imported.nix_jolt_physics import nix_jolt_physics
+from sods_packages.imported.nix_jolt_tui import nix_jolt_tui
 from sods_packages.imported.nix_jonquil import nix_jonquil
+from sods_packages.imported.nix_jool_cli import nix_jool_cli
+from sods_packages.imported.nix_joomscan import nix_joomscan
+from sods_packages.imported.nix_joplin_cli import nix_joplin_cli
+from sods_packages.imported.nix_joplin_desktop import nix_joplin_desktop
 from sods_packages.imported.nix_jose import nix_jose
 from sods_packages.imported.nix_jose_jwt import nix_jose_jwt
 from sods_packages.imported.nix_joserfc import nix_joserfc
@@ -14088,6 +14110,7 @@ from sods_packages.imported.nix_pendulum import nix_pendulum
 from sods_packages.imported.nix_pep440 import nix_pep440
 from sods_packages.imported.nix_pep517 import nix_pep517
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_perl_ldap import nix_perl_ldap
 from sods_packages.imported.nix_persistent import nix_persistent
 from sods_packages.imported.nix_persistent_sqlite import nix_persistent_sqlite
 from sods_packages.imported.nix_persistent_template import nix_persistent_template
@@ -14893,6 +14916,7 @@ from sods_packages.imported.nix_sbsigntool import nix_sbsigntool
 from sods_packages.imported.nix_scalapack import nix_scalapack
 from sods_packages.imported.nix_scales import nix_scales
 from sods_packages.imported.nix_scalp import nix_scalp
+from sods_packages.imported.nix_scapy import nix_scapy
 from sods_packages.imported.nix_scdoc import nix_scdoc
 from sods_packages.imported.nix_schema import nix_schema
 from sods_packages.imported.nix_scheme_bytestructures import nix_scheme_bytestructures
@@ -15872,6 +15896,7 @@ from sods_packages.imported.nix_yara_python import nix_yara_python
 from sods_packages.imported.nix_yarl import nix_yarl
 from sods_packages.imported.nix_yarn import nix_yarn
 from sods_packages.imported.nix_yarn_berry import nix_yarn_berry
+from sods_packages.imported.nix_yarn_berry_offline import nix_yarn_berry_offline
 from sods_packages.imported.nix_yascreen import nix_yascreen
 from sods_packages.imported.nix_yash import nix_yash
 from sods_packages.imported.nix_yasm import nix_yasm
@@ -16277,6 +16302,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Config-INI', nix_Config_INI),
   ('Config-Tiny', nix_Config_Tiny),
   ('ConfigFile', nix_ConfigFile),
+  ('Convert-ASN1', nix_Convert_ASN1),
   ('CopyQ', nix_CopyQ),
   ('Cpanel-JSON-XS', nix_Cpanel_JSON_XS),
   ('CroMagRally', nix_CroMagRally),
@@ -18146,6 +18172,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Text-NSP', nix_Text_NSP),
   ('Text-ParseWords', nix_Text_ParseWords),
   ('Text-Roman', nix_Text_Roman),
+  ('Text-Soundex', nix_Text_Soundex),
   ('Text-Sprintf-Named', nix_Text_Sprintf_Named),
   ('Text-Template', nix_Text_Template),
   ('Text-WrapI18N', nix_Text_WrapI18N),
@@ -28373,9 +28400,29 @@ PACKAGES: Map[str, Package] = Map([
   ('jnettop', nix_jnettop),
   ('jnitrace', nix_jnitrace),
   ('jnr-posix', nix_jnr_posix),
+  ('jnv', nix_jnv),
+  ('jo', nix_jo),
+  ('job-security', nix_job_security),
+  ('jobber', nix_jobber),
   ('joblib', nix_joblib),
+  ('jocalsend', nix_jocalsend),
+  ('joe', nix_joe),
+  ('jogger', nix_jogger),
+  ('jogl', nix_jogl),
+  ('john', nix_john),
+  ('johnny', nix_johnny),
+  ('johnny-reborn', nix_johnny_reborn),
+  ('johnny-reborn-engine', nix_johnny_reborn_engine),
+  ('joincap', nix_joincap),
+  ('joker', nix_joker),
+  ('jol', nix_jol),
   ('jolt-physics', nix_jolt_physics),
+  ('jolt-tui', nix_jolt_tui),
   ('jonquil', nix_jonquil),
+  ('jool-cli', nix_jool_cli),
+  ('joomscan', nix_joomscan),
+  ('joplin-cli', nix_joplin_cli),
+  ('joplin-desktop', nix_joplin_desktop),
   ('jose', nix_jose),
   ('jose-jwt', nix_jose_jwt),
   ('joserfc', nix_joserfc),
@@ -30038,6 +30085,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pep440', nix_pep440),
   ('pep517', nix_pep517),
   ('perl', nix_perl),
+  ('perl-ldap', nix_perl_ldap),
   ('persistent', nix_persistent),
   ('persistent-sqlite', nix_persistent_sqlite),
   ('persistent-template', nix_persistent_template),
@@ -30843,6 +30891,7 @@ PACKAGES: Map[str, Package] = Map([
   ('scalapack', nix_scalapack),
   ('scales', nix_scales),
   ('scalp', nix_scalp),
+  ('scapy', nix_scapy),
   ('scdoc', nix_scdoc),
   ('schema', nix_schema),
   ('scheme-bytestructures', nix_scheme_bytestructures),
@@ -31822,6 +31871,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yarl', nix_yarl),
   ('yarn', nix_yarn),
   ('yarn-berry', nix_yarn_berry),
+  ('yarn-berry-offline', nix_yarn_berry_offline),
   ('yascreen', nix_yascreen),
   ('yash', nix_yash),
   ('yasm', nix_yasm),
