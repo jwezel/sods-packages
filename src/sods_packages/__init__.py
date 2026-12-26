@@ -9768,6 +9768,7 @@ from sods_packages.imported.nix_go_task import nix_go_task
 from sods_packages.imported.nix_go_toml import nix_go_toml
 from sods_packages.imported.nix_go_toolchain_alda import nix_go_toolchain_alda
 from sods_packages.imported.nix_go_toolchain_arduino import nix_go_toolchain_arduino
+from sods_packages.imported.nix_go_toolchain_hover import nix_go_toolchain_hover
 from sods_packages.imported.nix_go_tools import nix_go_tools
 from sods_packages.imported.nix_go_tpc import nix_go_tpc
 from sods_packages.imported.nix_go_xmlstruct import nix_go_xmlstruct
@@ -10963,6 +10964,8 @@ from sods_packages.imported.nix_hottext import nix_hottext
 from sods_packages.imported.nix_hound import nix_hound
 from sods_packages.imported.nix_hourglass import nix_hourglass
 from sods_packages.imported.nix_hours import nix_hours
+from sods_packages.imported.nix_hover import nix_hover
+from sods_packages.imported.nix_hover_go_modules import nix_hover_go_modules
 from sods_packages.imported.nix_hovercraft import nix_hovercraft
 from sods_packages.imported.nix_howard_hinnant_date import nix_howard_hinnant_date
 from sods_packages.imported.nix_howdy import nix_howdy
@@ -24501,6 +24504,7 @@ PACKAGES: Map[str, Package] = Map([
   ('go-toml', nix_go_toml),
   ('go-toolchain-alda', nix_go_toolchain_alda),
   ('go-toolchain-arduino', nix_go_toolchain_arduino),
+  ('go-toolchain-hover', nix_go_toolchain_hover),
   ('go-tools', nix_go_tools),
   ('go-tpc', nix_go_tpc),
   ('go-xmlstruct', nix_go_xmlstruct),
@@ -25696,6 +25700,8 @@ PACKAGES: Map[str, Package] = Map([
   ('hound', nix_hound),
   ('hourglass', nix_hourglass),
   ('hours', nix_hours),
+  ('hover', nix_hover),
+  ('hover-go-modules', nix_hover_go_modules),
   ('hovercraft', nix_hovercraft),
   ('howard-hinnant-date', nix_howard_hinnant_date),
   ('howdy', nix_howdy),

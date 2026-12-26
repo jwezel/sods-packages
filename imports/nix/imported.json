@@ -59873,6 +59873,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_toolchain_arduino"
   },
+  "go-toolchain-hover": {
+    "attr": "go-toolchain-hover",
+    "module": "nix_go_toolchain_hover",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_toolchain_hover"
+  },
   "go-tools": {
     "attr": "go-tools",
     "module": "nix_go_tools",
@@ -67227,6 +67233,18 @@
     "module": "nix_hours",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hours"
+  },
+  "hover": {
+    "attr": "hover",
+    "module": "nix_hover",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hover"
+  },
+  "hover-go-modules": {
+    "attr": "hover-go-modules",
+    "module": "nix_hover_go_modules",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hover_go_modules"
   },
   "hovercraft": {
     "attr": "hovercraft",
