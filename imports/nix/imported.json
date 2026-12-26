@@ -81073,6 +81073,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kodi_cli"
   },
+  "kodi-retroarch-advanced-launchers": {
+    "attr": "kodi-retroarch-advanced-launchers",
+    "module": "nix_kodi_retroarch_advanced_launchers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kodi_retroarch_advanced_launchers"
+  },
   "koffan": {
     "attr": "koffan",
     "module": "nix_koffan",

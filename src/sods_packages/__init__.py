@@ -13219,6 +13219,7 @@ from sods_packages.imported.nix_kode_mono import nix_kode_mono
 from sods_packages.imported.nix_kodelife import nix_kodelife
 from sods_packages.imported.nix_kodi import nix_kodi
 from sods_packages.imported.nix_kodi_cli import nix_kodi_cli
+from sods_packages.imported.nix_kodi_retroarch_advanced_launchers import nix_kodi_retroarch_advanced_launchers
 from sods_packages.imported.nix_koffan import nix_koffan
 from sods_packages.imported.nix_kohighlights import nix_kohighlights
 from sods_packages.imported.nix_koito import nix_koito
@@ -30415,6 +30416,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kodelife', nix_kodelife),
   ('kodi', nix_kodi),
   ('kodi-cli', nix_kodi_cli),
+  ('kodi-retroarch-advanced-launchers', nix_kodi_retroarch_advanced_launchers),
   ('koffan', nix_koffan),
   ('kohighlights', nix_kohighlights),
   ('koito', nix_koito),
