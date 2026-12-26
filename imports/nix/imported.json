@@ -66551,6 +66551,156 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hoauth2"
   },
+  "hobbits": {
+    "attr": "hobbits",
+    "module": "nix_hobbits",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hobbits"
+  },
+  "hockeypuck": {
+    "attr": "hockeypuck",
+    "module": "nix_hockeypuck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hockeypuck"
+  },
+  "hockeypuck-web": {
+    "attr": "hockeypuck-web",
+    "module": "nix_hockeypuck_web",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hockeypuck_web"
+  },
+  "hocr-tools": {
+    "attr": "hocr-tools",
+    "module": "nix_hocr_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hocr_tools"
+  },
+  "hof": {
+    "attr": "hof",
+    "module": "nix_hof",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hof"
+  },
+  "hokum": {
+    "attr": "hokum",
+    "module": "nix_hokum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hokum"
+  },
+  "hol": {
+    "attr": "hol",
+    "module": "nix_hol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hol"
+  },
+  "hol_light": {
+    "attr": "hol_light",
+    "module": "nix_hol_light",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hol_light"
+  },
+  "holehe": {
+    "attr": "holehe",
+    "module": "nix_holehe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_holehe"
+  },
+  "hollywood": {
+    "attr": "hollywood",
+    "module": "nix_hollywood",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hollywood"
+  },
+  "holo-build": {
+    "attr": "holo-build",
+    "module": "nix_holo_build",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_holo_build"
+  },
+  "holo-cli": {
+    "attr": "holo-cli",
+    "module": "nix_holo_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_holo_cli"
+  },
+  "holo-daemon": {
+    "attr": "holo-daemon",
+    "module": "nix_holo_daemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_holo_daemon"
+  },
+  "holochain-launcher": {
+    "attr": "holochain-launcher",
+    "module": "nix_holochain_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_holochain_launcher"
+  },
+  "hologram": {
+    "attr": "hologram",
+    "module": "nix_hologram",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hologram"
+  },
+  "holos": {
+    "attr": "holos",
+    "module": "nix_holos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_holos"
+  },
+  "home-assistant-matter-hub": {
+    "attr": "home-assistant-matter-hub",
+    "module": "nix_home_assistant_matter_hub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_home_assistant_matter_hub"
+  },
+  "home-manager": {
+    "attr": "home-manager",
+    "module": "nix_home_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_home_manager"
+  },
+  "homeassistant": {
+    "attr": "home-assistant",
+    "module": "nix_homeassistant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_homeassistant"
+  },
+  "homeassistant-cli": {
+    "attr": "home-assistant-cli",
+    "module": "nix_homeassistant_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_homeassistant_cli"
+  },
+  "homebank": {
+    "attr": "homebank",
+    "module": "nix_homebank",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_homebank"
+  },
+  "homebox": {
+    "attr": "homebox",
+    "module": "nix_homebox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_homebox"
+  },
+  "homebridge": {
+    "attr": "homebridge",
+    "module": "nix_homebridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_homebridge"
+  },
+  "homebridge-config-ui-x": {
+    "attr": "homebridge-config-ui-x",
+    "module": "nix_homebridge_config_ui_x",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_homebridge_config_ui_x"
+  },
+  "homepage-dashboard": {
+    "attr": "homepage-dashboard",
+    "module": "nix_homepage_dashboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_homepage_dashboard"
+  },
   "hooks-exe": {
     "attr": "dependency:/nix/store/zv6b7xqwmci3m31yskmh61mqq8ymf8yj-hooks-exe-3.18.drv",
     "module": "nix_hooks_exe",
@@ -68561,6 +68711,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kubectl"
   },
+  "kubernetes-helm": {
+    "attr": "dependency:/nix/store/2pkpxdcnzpfi7qx9iy91622sh8gd2wpn-kubernetes-helm-4.3.3.drv",
+    "module": "nix_kubernetes_helm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubernetes_helm"
+  },
+  "kustomize": {
+    "attr": "dependency:/nix/store/9phwnaa16y77hcb6pp820ka8zjha71zs-kustomize-5.8.3.drv",
+    "module": "nix_kustomize",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kustomize"
+  },
   "kvazaar": {
     "attr": "dependency:/nix/store/4sdx5fp28pagn2wf3mjarpn6vs6szsz5-kvazaar-2.3.2.drv",
     "module": "nix_kvazaar",
@@ -68830,6 +68992,12 @@
     "module": "nix_ledgercomm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ledgercomm"
+  },
+  "ledit": {
+    "attr": "dependency:/nix/store/cwlig19qax84pqli3pqv33x2x9vld1la-ledit-2.08.drv",
+    "module": "nix_ledit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ledit"
   },
   "legacy-cgi": {
     "attr": "dependency:/nix/store/0168ch10v98885ivisx195rqrxnvbjvd-python3.14-legacy-cgi-2.6.4.drv",
@@ -74084,6 +74252,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mlton"
   },
+  "mlton-20241230": {
+    "attr": "dependency:/nix/store/0grm929p2ia9v0cxmmmaza5zv5d7rhjc-mlton-20241230.drv",
+    "module": "nix_mlton_20241230",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mlton_20241230"
+  },
   "mma": {
     "attr": "MMA",
     "module": "nix_mma",
@@ -77542,6 +77716,12 @@
     "module": "nix_polyfactory",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_polyfactory"
+  },
+  "polyml": {
+    "attr": "dependency:/nix/store/yhihkpvrk0fjgd6ipkg9hrfi4qp8yjj3-polyml-5.9.2.drv",
+    "module": "nix_polyml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polyml"
   },
   "polyparse": {
     "attr": "dependency:/nix/store/pdisq0vnvpzh0963lh2nfb66ypblbisn-polyparse-1.13.1.drv",

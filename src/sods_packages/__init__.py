@@ -10851,6 +10851,31 @@ from sods_packages.imported.nix_hns import nix_hns
 from sods_packages.imported.nix_hnswlib import nix_hnswlib
 from sods_packages.imported.nix_hoard import nix_hoard
 from sods_packages.imported.nix_hoauth2 import nix_hoauth2
+from sods_packages.imported.nix_hobbits import nix_hobbits
+from sods_packages.imported.nix_hockeypuck import nix_hockeypuck
+from sods_packages.imported.nix_hockeypuck_web import nix_hockeypuck_web
+from sods_packages.imported.nix_hocr_tools import nix_hocr_tools
+from sods_packages.imported.nix_hof import nix_hof
+from sods_packages.imported.nix_hokum import nix_hokum
+from sods_packages.imported.nix_hol import nix_hol
+from sods_packages.imported.nix_hol_light import nix_hol_light
+from sods_packages.imported.nix_holehe import nix_holehe
+from sods_packages.imported.nix_hollywood import nix_hollywood
+from sods_packages.imported.nix_holo_build import nix_holo_build
+from sods_packages.imported.nix_holo_cli import nix_holo_cli
+from sods_packages.imported.nix_holo_daemon import nix_holo_daemon
+from sods_packages.imported.nix_holochain_launcher import nix_holochain_launcher
+from sods_packages.imported.nix_hologram import nix_hologram
+from sods_packages.imported.nix_holos import nix_holos
+from sods_packages.imported.nix_home_assistant_matter_hub import nix_home_assistant_matter_hub
+from sods_packages.imported.nix_home_manager import nix_home_manager
+from sods_packages.imported.nix_homeassistant import nix_homeassistant
+from sods_packages.imported.nix_homeassistant_cli import nix_homeassistant_cli
+from sods_packages.imported.nix_homebank import nix_homebank
+from sods_packages.imported.nix_homebox import nix_homebox
+from sods_packages.imported.nix_homebridge import nix_homebridge
+from sods_packages.imported.nix_homebridge_config_ui_x import nix_homebridge_config_ui_x
+from sods_packages.imported.nix_homepage_dashboard import nix_homepage_dashboard
 from sods_packages.imported.nix_hooks_exe import nix_hooks_exe
 from sods_packages.imported.nix_hookup import nix_hookup
 from sods_packages.imported.nix_hopenssl import nix_hopenssl
@@ -11186,6 +11211,8 @@ from sods_packages.imported.nix_ktexteditor import nix_ktexteditor
 from sods_packages.imported.nix_ktextwidgets import nix_ktextwidgets
 from sods_packages.imported.nix_ktx_tools import nix_ktx_tools
 from sods_packages.imported.nix_kubectl import nix_kubectl
+from sods_packages.imported.nix_kubernetes_helm import nix_kubernetes_helm
+from sods_packages.imported.nix_kustomize import nix_kustomize
 from sods_packages.imported.nix_kvazaar import nix_kvazaar
 from sods_packages.imported.nix_kwallet import nix_kwallet
 from sods_packages.imported.nix_kwayland import nix_kwayland
@@ -11231,6 +11258,7 @@ from sods_packages.imported.nix_ldns import nix_ldns
 from sods_packages.imported.nix_leatherman import nix_leatherman
 from sods_packages.imported.nix_ledger_bitcoin import nix_ledger_bitcoin
 from sods_packages.imported.nix_ledgercomm import nix_ledgercomm
+from sods_packages.imported.nix_ledit import nix_ledit
 from sods_packages.imported.nix_legacy_cgi import nix_legacy_cgi
 from sods_packages.imported.nix_lemon_graph import nix_lemon_graph
 from sods_packages.imported.nix_lens import nix_lens
@@ -12106,6 +12134,7 @@ from sods_packages.imported.nix_ml_dtypes import nix_ml_dtypes
 from sods_packages.imported.nix_mlkem import nix_mlkem
 from sods_packages.imported.nix_mlt import nix_mlt
 from sods_packages.imported.nix_mlton import nix_mlton
+from sods_packages.imported.nix_mlton_20241230 import nix_mlton_20241230
 from sods_packages.imported.nix_mma import nix_mma
 from sods_packages.imported.nix_mmap import nix_mmap
 from sods_packages.imported.nix_mmark import nix_mmark
@@ -12681,6 +12710,7 @@ from sods_packages.imported.nix_polkit import nix_polkit
 from sods_packages.imported.nix_polkit_qt_1 import nix_polkit_qt_1
 from sods_packages.imported.nix_poly2tri_c import nix_poly2tri_c
 from sods_packages.imported.nix_polyfactory import nix_polyfactory
+from sods_packages.imported.nix_polyml import nix_polyml
 from sods_packages.imported.nix_polyparse import nix_polyparse
 from sods_packages.imported.nix_pooch import nix_pooch
 from sods_packages.imported.nix_pook import nix_pook
@@ -25184,6 +25214,31 @@ PACKAGES: Map[str, Package] = Map([
   ('hnswlib', nix_hnswlib),
   ('hoard', nix_hoard),
   ('hoauth2', nix_hoauth2),
+  ('hobbits', nix_hobbits),
+  ('hockeypuck', nix_hockeypuck),
+  ('hockeypuck-web', nix_hockeypuck_web),
+  ('hocr-tools', nix_hocr_tools),
+  ('hof', nix_hof),
+  ('hokum', nix_hokum),
+  ('hol', nix_hol),
+  ('hol_light', nix_hol_light),
+  ('holehe', nix_holehe),
+  ('hollywood', nix_hollywood),
+  ('holo-build', nix_holo_build),
+  ('holo-cli', nix_holo_cli),
+  ('holo-daemon', nix_holo_daemon),
+  ('holochain-launcher', nix_holochain_launcher),
+  ('hologram', nix_hologram),
+  ('holos', nix_holos),
+  ('home-assistant-matter-hub', nix_home_assistant_matter_hub),
+  ('home-manager', nix_home_manager),
+  ('homeassistant', nix_homeassistant),
+  ('homeassistant-cli', nix_homeassistant_cli),
+  ('homebank', nix_homebank),
+  ('homebox', nix_homebox),
+  ('homebridge', nix_homebridge),
+  ('homebridge-config-ui-x', nix_homebridge_config_ui_x),
+  ('homepage-dashboard', nix_homepage_dashboard),
   ('hooks-exe', nix_hooks_exe),
   ('hookup', nix_hookup),
   ('hopenssl', nix_hopenssl),
@@ -25519,6 +25574,8 @@ PACKAGES: Map[str, Package] = Map([
   ('ktextwidgets', nix_ktextwidgets),
   ('ktx-tools', nix_ktx_tools),
   ('kubectl', nix_kubectl),
+  ('kubernetes-helm', nix_kubernetes_helm),
+  ('kustomize', nix_kustomize),
   ('kvazaar', nix_kvazaar),
   ('kwallet', nix_kwallet),
   ('kwayland', nix_kwayland),
@@ -25564,6 +25621,7 @@ PACKAGES: Map[str, Package] = Map([
   ('leatherman', nix_leatherman),
   ('ledger-bitcoin', nix_ledger_bitcoin),
   ('ledgercomm', nix_ledgercomm),
+  ('ledit', nix_ledit),
   ('legacy-cgi', nix_legacy_cgi),
   ('lemon-graph', nix_lemon_graph),
   ('lens', nix_lens),
@@ -26439,6 +26497,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mlkem', nix_mlkem),
   ('mlt', nix_mlt),
   ('mlton', nix_mlton),
+  ('mlton-20241230', nix_mlton_20241230),
   ('mma', nix_mma),
   ('mmap', nix_mmap),
   ('mmark', nix_mmark),
@@ -27014,6 +27073,7 @@ PACKAGES: Map[str, Package] = Map([
   ('polkit-qt-1', nix_polkit_qt_1),
   ('poly2tri-c', nix_poly2tri_c),
   ('polyfactory', nix_polyfactory),
+  ('polyml', nix_polyml),
   ('polyparse', nix_polyparse),
   ('pooch', nix_pooch),
   ('pook', nix_pook),
