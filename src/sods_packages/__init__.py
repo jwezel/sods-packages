@@ -5713,6 +5713,7 @@ from sods_packages.imported.nix_colourista import nix_colourista
 from sods_packages.imported.nix_coloursum import nix_coloursum
 from sods_packages.imported.nix_colstr import nix_colstr
 from sods_packages.imported.nix_coltrane import nix_coltrane
+from sods_packages.imported.nix_com_kohlschutter_junixsocket_junixsocket_common import nix_com_kohlschutter_junixsocket_junixsocket_common
 from sods_packages.imported.nix_comaps import nix_comaps
 from sods_packages.imported.nix_combinatorial_designs import nix_combinatorial_designs
 from sods_packages.imported.nix_comby import nix_comby
@@ -22395,6 +22396,7 @@ PACKAGES: Map[str, Package] = Map([
   ('coloursum', nix_coloursum),
   ('colstr', nix_colstr),
   ('coltrane', nix_coltrane),
+  ('com_kohlschutter_junixsocket_junixsocket-common', nix_com_kohlschutter_junixsocket_junixsocket_common),
   ('comaps', nix_comaps),
   ('combinatorial_designs', nix_combinatorial_designs),
   ('comby', nix_comby),
