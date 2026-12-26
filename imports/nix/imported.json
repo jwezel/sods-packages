@@ -63837,6 +63837,60 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_handheld_daemon"
   },
+  "handheld-daemon-ui": {
+    "attr": "handheld-daemon-ui",
+    "module": "nix_handheld_daemon_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_handheld_daemon_ui"
+  },
+  "handlr": {
+    "attr": "handlr",
+    "module": "nix_handlr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_handlr"
+  },
+  "handlr-regex": {
+    "attr": "handlr-regex",
+    "module": "nix_handlr_regex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_handlr_regex"
+  },
+  "handy": {
+    "attr": "handy",
+    "module": "nix_handy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_handy"
+  },
+  "hanken-grotesk": {
+    "attr": "hanken-grotesk",
+    "module": "nix_hanken_grotesk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hanken_grotesk"
+  },
+  "hanko": {
+    "attr": "hanko",
+    "module": "nix_hanko",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hanko"
+  },
+  "hannom": {
+    "attr": "hannom",
+    "module": "nix_hannom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hannom"
+  },
+  "hans": {
+    "attr": "hans",
+    "module": "nix_hans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hans"
+  },
+  "hap.py": {
+    "attr": "hap-py",
+    "module": "nix_hap_py",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hap_py"
+  },
   "happstack-server": {
     "attr": "dependency:/nix/store/plsvc1k88z2rgbl5f6wji6g72kdc1r97-happstack-server-7.9.3.drv",
     "module": "nix_happstack_server",
@@ -63844,10 +63898,16 @@
     "variable": "nix_happstack_server"
   },
   "happy": {
-    "attr": "dependency:/nix/store/jxyr60nipl8aiqlwm3b5v6vnim835ia1-happy-2.1.7.drv",
+    "attr": "happy",
     "module": "nix_happy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_happy"
+  },
+  "happy-coder": {
+    "attr": "happy-coder",
+    "module": "nix_happy_coder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_happy_coder"
   },
   "happy-eyeballs": {
     "attr": "dependency:/nix/store/map2x58crrk0gczpclr21p2islsr8agz-ocaml5.5.2-happy-eyeballs-2.1.0.drv",
@@ -63867,6 +63927,36 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_happy_lib"
   },
+  "haproxy": {
+    "attr": "haproxy",
+    "module": "nix_haproxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_haproxy"
+  },
+  "har-to-k6": {
+    "attr": "har-to-k6",
+    "module": "nix_har_to_k6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_har_to_k6"
+  },
+  "harbor-cli": {
+    "attr": "harbor-cli",
+    "module": "nix_harbor_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_harbor_cli"
+  },
+  "hardinfo2": {
+    "attr": "hardinfo2",
+    "module": "nix_hardinfo2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hardinfo2"
+  },
+  "hare": {
+    "attr": "hare",
+    "module": "nix_hare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hare"
+  },
   "hare-ev": {
     "attr": "dependency:/nix/store/y10c74zdka5n4k5dvv5sf40lpa6dpjp4-hare-ev-0.26.0.0.drv",
     "module": "nix_hare_ev",
@@ -63879,17 +63969,56 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hare_json"
   },
+  "hare-lsp": {
+    "attr": "hare-lsp",
+    "module": "nix_hare_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hare_lsp"
+  },
+  "hare-update": {
+    "attr": "hare-update",
+    "module": "nix_hare_update",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hare_update"
+  },
+  "harec": {
+    "attr": "harec",
+    "module": "nix_harec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_harec"
+  },
+  "haredo": {
+    "attr": "haredo",
+    "module": "nix_haredo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_haredo"
+  },
+  "haredoc": {
+    "attr": "haredoc",
+    "module": "nix_haredoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_haredoc"
+  },
   "harfbuzz": {
-    "attr": "dependency:/nix/store/9ch7a4fs1nz5n6r4ynk6n3zdagbnr40y-harfbuzz-14.5.1.drv",
+    "attr": "harfbuzz",
     "module": "nix_harfbuzz",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_harfbuzz"
   },
   "harfbuzz-icu": {
+    "aliases": [
+      "harfbuzzFull"
+    ],
     "attr": "dependency:/nix/store/vas2mcmv86zi0yp18c9abxhma50q3vs1-harfbuzz-icu-14.5.1.drv",
     "module": "nix_harfbuzz_icu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_harfbuzz_icu"
+  },
+  "harlequin": {
+    "attr": "harlequin",
+    "module": "nix_harlequin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_harlequin"
   },
   "harvid": {
     "attr": "dependency:/nix/store/lbq1sclrgpkv784hdv2shllwd2pfdy8n-harvid-0.9.1.drv",
@@ -76938,6 +77067,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyzmq"
   },
+  "qbe": {
+    "attr": "dependency:/nix/store/dcymra7ym9zbwb495gdia97asck5la60-qbe-1.3.drv",
+    "module": "nix_qbe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qbe"
+  },
   "qca": {
     "attr": "dependency:/nix/store/qbwapx0nkykd6ma9a0vdz8za8x8d8bl7-qca-2.3.12.drv",
     "module": "nix_qca",
@@ -78191,6 +78326,12 @@
     "module": "nix_rtaudio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rtaudio"
+  },
+  "rtg-tools": {
+    "attr": "dependency:/nix/store/zyr75npn7l10xzhrs61frsdkbwjqcgr8-rtg-tools-3.13.drv",
+    "module": "nix_rtg_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtg_tools"
   },
   "rtl-sdr-blog": {
     "attr": "dependency:/nix/store/4xdw8kp7p1mdg27v9rky7p6ly741nk19-rtl-sdr-blog-1.3.5.drv",

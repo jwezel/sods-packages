@@ -10405,15 +10405,36 @@ from sods_packages.imported.nix_hamster import nix_hamster
 from sods_packages.imported.nix_hamtransfer import nix_hamtransfer
 from sods_packages.imported.nix_hanazono import nix_hanazono
 from sods_packages.imported.nix_handheld_daemon import nix_handheld_daemon
+from sods_packages.imported.nix_handheld_daemon_ui import nix_handheld_daemon_ui
+from sods_packages.imported.nix_handlr import nix_handlr
+from sods_packages.imported.nix_handlr_regex import nix_handlr_regex
+from sods_packages.imported.nix_handy import nix_handy
+from sods_packages.imported.nix_hanken_grotesk import nix_hanken_grotesk
+from sods_packages.imported.nix_hanko import nix_hanko
+from sods_packages.imported.nix_hannom import nix_hannom
+from sods_packages.imported.nix_hans import nix_hans
+from sods_packages.imported.nix_hap_py import nix_hap_py
 from sods_packages.imported.nix_happstack_server import nix_happstack_server
 from sods_packages.imported.nix_happy import nix_happy
+from sods_packages.imported.nix_happy_coder import nix_happy_coder
 from sods_packages.imported.nix_happy_eyeballs import nix_happy_eyeballs
 from sods_packages.imported.nix_happy_eyeballs_mirage import nix_happy_eyeballs_mirage
 from sods_packages.imported.nix_happy_lib import nix_happy_lib
+from sods_packages.imported.nix_haproxy import nix_haproxy
+from sods_packages.imported.nix_har_to_k6 import nix_har_to_k6
+from sods_packages.imported.nix_harbor_cli import nix_harbor_cli
+from sods_packages.imported.nix_hardinfo2 import nix_hardinfo2
+from sods_packages.imported.nix_hare import nix_hare
 from sods_packages.imported.nix_hare_ev import nix_hare_ev
 from sods_packages.imported.nix_hare_json import nix_hare_json
+from sods_packages.imported.nix_hare_lsp import nix_hare_lsp
+from sods_packages.imported.nix_hare_update import nix_hare_update
+from sods_packages.imported.nix_harec import nix_harec
+from sods_packages.imported.nix_haredo import nix_haredo
+from sods_packages.imported.nix_haredoc import nix_haredoc
 from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
 from sods_packages.imported.nix_harfbuzz_icu import nix_harfbuzz_icu
+from sods_packages.imported.nix_harlequin import nix_harlequin
 from sods_packages.imported.nix_harvid import nix_harvid
 from sods_packages.imported.nix_hashable import nix_hashable
 from sods_packages.imported.nix_hashing import nix_hashing
@@ -12586,6 +12607,7 @@ from sods_packages.imported.nix_pyyaml import nix_pyyaml
 from sods_packages.imported.nix_pyyaml_env_tag import nix_pyyaml_env_tag
 from sods_packages.imported.nix_pyzbar import nix_pyzbar
 from sods_packages.imported.nix_pyzmq import nix_pyzmq
+from sods_packages.imported.nix_qbe import nix_qbe
 from sods_packages.imported.nix_qca import nix_qca
 from sods_packages.imported.nix_qcheck import nix_qcheck
 from sods_packages.imported.nix_qcheck_alcotest import nix_qcheck_alcotest
@@ -12795,6 +12817,7 @@ from sods_packages.imported.nix_rsa import nix_rsa
 from sods_packages.imported.nix_rstr import nix_rstr
 from sods_packages.imported.nix_rsync import nix_rsync
 from sods_packages.imported.nix_rtaudio import nix_rtaudio
+from sods_packages.imported.nix_rtg_tools import nix_rtg_tools
 from sods_packages.imported.nix_rtl_sdr_blog import nix_rtl_sdr_blog
 from sods_packages.imported.nix_rtmidi import nix_rtmidi
 from sods_packages.imported.nix_rtmpdump import nix_rtmpdump
@@ -24264,15 +24287,36 @@ PACKAGES: Map[str, Package] = Map([
   ('hamtransfer', nix_hamtransfer),
   ('hanazono', nix_hanazono),
   ('handheld-daemon', nix_handheld_daemon),
+  ('handheld-daemon-ui', nix_handheld_daemon_ui),
+  ('handlr', nix_handlr),
+  ('handlr-regex', nix_handlr_regex),
+  ('handy', nix_handy),
+  ('hanken-grotesk', nix_hanken_grotesk),
+  ('hanko', nix_hanko),
+  ('hannom', nix_hannom),
+  ('hans', nix_hans),
+  ('hap.py', nix_hap_py),
   ('happstack-server', nix_happstack_server),
   ('happy', nix_happy),
+  ('happy-coder', nix_happy_coder),
   ('happy-eyeballs', nix_happy_eyeballs),
   ('happy-eyeballs-mirage', nix_happy_eyeballs_mirage),
   ('happy-lib', nix_happy_lib),
+  ('haproxy', nix_haproxy),
+  ('har-to-k6', nix_har_to_k6),
+  ('harbor-cli', nix_harbor_cli),
+  ('hardinfo2', nix_hardinfo2),
+  ('hare', nix_hare),
   ('hare-ev', nix_hare_ev),
   ('hare-json', nix_hare_json),
+  ('hare-lsp', nix_hare_lsp),
+  ('hare-update', nix_hare_update),
+  ('harec', nix_harec),
+  ('haredo', nix_haredo),
+  ('haredoc', nix_haredoc),
   ('harfbuzz', nix_harfbuzz),
   ('harfbuzz-icu', nix_harfbuzz_icu),
+  ('harlequin', nix_harlequin),
   ('harvid', nix_harvid),
   ('hashable', nix_hashable),
   ('hashing', nix_hashing),
@@ -26445,6 +26489,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyyaml-env-tag', nix_pyyaml_env_tag),
   ('pyzbar', nix_pyzbar),
   ('pyzmq', nix_pyzmq),
+  ('qbe', nix_qbe),
   ('qca', nix_qca),
   ('qcheck', nix_qcheck),
   ('qcheck-alcotest', nix_qcheck_alcotest),
@@ -26654,6 +26699,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rstr', nix_rstr),
   ('rsync', nix_rsync),
   ('rtaudio', nix_rtaudio),
+  ('rtg-tools', nix_rtg_tools),
   ('rtl-sdr-blog', nix_rtl_sdr_blog),
   ('rtmidi', nix_rtmidi),
   ('rtmpdump', nix_rtmpdump),
