@@ -17,6 +17,7 @@ nix_bigarray_compat = package(
     url='https://github.com/mirage/bigarray-compat/releases/download/v1.1.0/bigarray-compat-1.1.0.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
     nix_dune,

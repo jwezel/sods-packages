@@ -15,6 +15,7 @@ nix_System_IO_Hashing = package(
     url='https://www.nuget.org/api/v2/package/System.IO.Hashing/8.0.0',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_unzip,
   ),

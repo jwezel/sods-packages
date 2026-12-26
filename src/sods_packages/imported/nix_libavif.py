@@ -9,10 +9,9 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_libyuv import nix_libyuv
 from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_gtest import nix_gtest
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_libaom import nix_libaom
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
@@ -34,10 +33,9 @@ nix_libavif = package(
     nix_libyuv,
     nix_libwebp,
     nix_gtest,
-    nix_cmake,
     nix_libaom,
     nix_libpng_apng,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_gdk_pixbuf,
     nix_libjpeg_turbo,
   ),

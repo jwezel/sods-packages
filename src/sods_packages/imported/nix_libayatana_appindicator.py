@@ -8,7 +8,6 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_libayatana_indicator import nix_libayatana_indicator
 from sods_packages.imported.nix_libdbusmenu_gtk3 import nix_libdbusmenu_gtk3
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 
@@ -29,7 +28,6 @@ nix_libayatana_appindicator = package(
     nix_libayatana_indicator,
     nix_libdbusmenu_gtk3,
     nix_gtk_3,
-    nix_cmake,
     nix_vala,
     nix_gtk_doc,
   ),

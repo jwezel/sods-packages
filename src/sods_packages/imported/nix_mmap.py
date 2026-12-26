@@ -14,6 +14,7 @@ nix_mmap = package(
     url='https://hackage.haskell.org/package/mmap-0.5.9.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   impure_host_toolchain=True,
   synopsis='Memory mapped files for POSIX and Windows',
