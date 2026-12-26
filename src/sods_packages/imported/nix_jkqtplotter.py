@@ -4,7 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_qttools import nix_qttools
+from sods_packages.imported.nix_qttools_6_12_1 import nix_qttools_6_12_1
 
 nix_jkqtplotter = package(
   name='jkqtplotter',
@@ -18,7 +18,7 @@ nix_jkqtplotter = package(
   ),
   build_system=cmake_build_system,
   inputs=(
-    nix_qttools,
+    nix_qttools_6_12_1,
   ),
   impure_host_toolchain=True,
   synopsis='Qt plotting framework',

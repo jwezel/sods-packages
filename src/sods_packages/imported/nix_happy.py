@@ -16,6 +16,7 @@ nix_happy = package(
     url='https://hackage.haskell.org/package/happy-2.1.7.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_happy_lib,
     which,

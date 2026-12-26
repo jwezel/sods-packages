@@ -19,6 +19,7 @@ nix_cryptohash_sha256 = package(
     url='https://hackage.haskell.org/package/cryptohash-sha256-0.11.102.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_SHA,

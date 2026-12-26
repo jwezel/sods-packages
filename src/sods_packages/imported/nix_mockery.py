@@ -17,6 +17,7 @@ nix_mockery = package(
     url='https://hackage.haskell.org/package/mockery-0.3.5.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_base_compat,

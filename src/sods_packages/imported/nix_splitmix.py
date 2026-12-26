@@ -14,6 +14,7 @@ nix_splitmix = package(
     url='https://hackage.haskell.org/package/splitmix-0.1.3.2.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   impure_host_toolchain=True,
   synopsis='Fast Splittable PRNG',

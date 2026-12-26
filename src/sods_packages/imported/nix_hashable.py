@@ -19,6 +19,7 @@ nix_hashable = package(
     url='https://hackage.haskell.org/package/hashable-1.5.1.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_primitive,

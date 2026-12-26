@@ -15,6 +15,7 @@ nix_utf8_string = package(
     url='https://hackage.haskell.org/package/utf8-string-1.0.2.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_HUnit,

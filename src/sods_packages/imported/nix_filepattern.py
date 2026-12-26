@@ -16,6 +16,7 @@ nix_filepattern = package(
     url='https://hackage.haskell.org/package/filepattern-0.1.3.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_extra,

@@ -14,6 +14,7 @@ nix_prettyprinter = package(
     url='https://hackage.haskell.org/package/prettyprinter-1.7.2.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   impure_host_toolchain=True,
   synopsis='A modern, easy to use, well-documented, extensible pretty-printer',

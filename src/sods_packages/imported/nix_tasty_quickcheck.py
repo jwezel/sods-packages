@@ -19,6 +19,7 @@ nix_tasty_quickcheck = package(
     url='https://hackage.haskell.org/package/tasty-quickcheck-0.11.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_tagged,

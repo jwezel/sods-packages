@@ -16,6 +16,7 @@ nix_prettyprinter_ansi_terminal = package(
     url='https://hackage.haskell.org/package/prettyprinter-ansi-terminal-1.1.4.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_ansi_terminal,

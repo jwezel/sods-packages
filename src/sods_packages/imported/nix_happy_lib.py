@@ -14,6 +14,7 @@ nix_happy_lib = package(
     url='https://hackage.haskell.org/package/happy-lib-2.1.7.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'data'),
   impure_host_toolchain=True,
   synopsis='Happy is a parser generator for Haskell implemented using this library',

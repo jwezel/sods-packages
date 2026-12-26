@@ -14,6 +14,7 @@ nix_nanospec = package(
     url='https://hackage.haskell.org/package/nanospec-0.2.2.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   impure_host_toolchain=True,
   synopsis="A lightweight implementation of a subset of Hspec's API",

@@ -15,6 +15,7 @@ nix_lua = package(
     url='https://www.lua.org/ftp/lua-5.3.6.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     readline,

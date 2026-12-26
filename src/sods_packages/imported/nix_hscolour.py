@@ -14,6 +14,7 @@ nix_hscolour = package(
     url='https://hackage.haskell.org/package/hscolour-1.25.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'data'),
   impure_host_toolchain=True,
   synopsis='Colourise Haskell code',

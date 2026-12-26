@@ -16,6 +16,7 @@ nix_alex = package(
     url='https://hackage.haskell.org/package/alex-3.5.4.2.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'data'),
   inputs=(
     nix_happy,

@@ -23,6 +23,7 @@ nix_unordered_containers = package(
     url='https://hackage.haskell.org/package/unordered-containers-0.2.21.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_hashable,

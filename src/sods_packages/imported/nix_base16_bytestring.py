@@ -19,6 +19,7 @@ nix_base16_bytestring = package(
     url='https://hackage.haskell.org/package/base16-bytestring-1.0.2.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_test_framework,

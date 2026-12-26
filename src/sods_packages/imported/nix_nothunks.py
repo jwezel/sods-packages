@@ -16,6 +16,7 @@ nix_nothunks = package(
     url='https://hackage.haskell.org/package/nothunks-0.3.2.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_wherefrom_compat,

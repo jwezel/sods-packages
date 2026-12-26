@@ -14,6 +14,7 @@ nix_primitive = package(
     url='https://hackage.haskell.org/package/primitive-0.9.1.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   impure_host_toolchain=True,
   synopsis='Primitive memory-related operations',

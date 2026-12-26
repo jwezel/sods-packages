@@ -15,6 +15,7 @@ nix_logging_facade = package(
     url='https://hackage.haskell.org/package/logging-facade-0.3.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_call_stack,

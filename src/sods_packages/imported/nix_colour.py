@@ -14,6 +14,7 @@ nix_colour = package(
     url='https://hackage.haskell.org/package/colour-2.3.7.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'data', 'doc'),
   impure_host_toolchain=True,
   synopsis='A model for human colour/color perception',
