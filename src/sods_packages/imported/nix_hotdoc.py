@@ -15,14 +15,13 @@ from sods_packages.imported.nix_lxml import nix_lxml
 from sods_packages.imported.nix_pyyaml import nix_pyyaml
 from sods_packages.imported.nix_pkgconfig import nix_pkgconfig
 from sods.pkgs import flex
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_schema import nix_schema
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_backports_entry_points_selectable import nix_backports_entry_points_selectable
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_appdirs import nix_appdirs
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_hotdoc = package(
   name='hotdoc',
@@ -47,14 +46,13 @@ nix_hotdoc = package(
     nix_pyyaml,
     nix_pkgconfig,
     flex,
-    nix_cmake,
     nix_schema,
     nix_glib,
     nix_json_glib,
     nix_backports_entry_points_selectable,
     nix_python3,
     nix_appdirs,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Tastiest API documentation system',

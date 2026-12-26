@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_http_types import nix_http_types
 from sods_packages.imported.nix_interpolate import nix_interpolate
 from sods_packages.imported.nix_vcr import nix_vcr
+from sods_packages.imported.nix_ghc import nix_ghc
 from sods_packages.imported.nix_Glob import nix_Glob
 from sods_packages.imported.nix_http_client import nix_http_client
 from sods_packages.imported.nix_http_client_tls import nix_http_client_tls
@@ -34,11 +35,11 @@ nix_hpack = package(
     url='https://hackage.haskell.org/package/hpack-0.39.6.tar.gz',
   ),
   build_system=gnu_build_system,
-  outputs=('out', 'doc'),
   inputs=(
     nix_http_types,
     nix_interpolate,
     nix_vcr,
+    nix_ghc,
     nix_Glob,
     nix_http_client,
     nix_http_client_tls,
