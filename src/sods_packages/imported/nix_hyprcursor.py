@@ -8,7 +8,6 @@ from sods_packages.imported.nix_librsvg import nix_librsvg
 from sods_packages.imported.nix_tomlplusplus import nix_tomlplusplus
 from sods_packages.imported.nix_libzip import nix_libzip
 from sods_packages.imported.nix_xcur2png import nix_xcur2png
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_hyprlang import nix_hyprlang
 from sods_packages.imported.nix_cairo import nix_cairo
 
@@ -29,7 +28,6 @@ nix_hyprcursor = package(
     nix_tomlplusplus,
     nix_libzip,
     nix_xcur2png,
-    nix_cmake,
     nix_hyprlang,
     nix_cairo,
   ),

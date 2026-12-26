@@ -11186,14 +11186,36 @@ from sods_packages.imported.nix_hyperpotamus import nix_hyperpotamus
 from sods_packages.imported.nix_hyperrogue import nix_hyperrogue
 from sods_packages.imported.nix_hyperscrypt import nix_hyperscrypt
 from sods_packages.imported.nix_hypershell import nix_hypershell
+from sods_packages.imported.nix_hyperspeedcube import nix_hyperspeedcube
+from sods_packages.imported.nix_hyperssh import nix_hyperssh
 from sods_packages.imported.nix_hyphanet import nix_hyphanet
 from sods_packages.imported.nix_hyphen import nix_hyphen
+from sods_packages.imported.nix_hypnotix import nix_hypnotix
 from sods_packages.imported.nix_hypothesis import nix_hypothesis
+from sods_packages.imported.nix_hypr import nix_hypr
 from sods_packages.imported.nix_hyprcursor import nix_hyprcursor
+from sods_packages.imported.nix_hyprdim import nix_hyprdim
+from sods_packages.imported.nix_hyprdynamicmonitors import nix_hyprdynamicmonitors
 from sods_packages.imported.nix_hypre import nix_hypre
+from sods_packages.imported.nix_hyprgraphics import nix_hyprgraphics
+from sods_packages.imported.nix_hypridle import nix_hypridle
+from sods_packages.imported.nix_hypriv import nix_hypriv
+from sods_packages.imported.nix_hyprkeys import nix_hyprkeys
+from sods_packages.imported.nix_hyprland import nix_hyprland
+from sods_packages.imported.nix_hyprland_activewindow import nix_hyprland_activewindow
+from sods_packages.imported.nix_hyprland_autoname_workspaces import nix_hyprland_autoname_workspaces
+from sods_packages.imported.nix_hyprland_guiutils import nix_hyprland_guiutils
+from sods_packages.imported.nix_hyprland_monitor_attached import nix_hyprland_monitor_attached
+from sods_packages.imported.nix_hyprland_per_window_layout import nix_hyprland_per_window_layout
+from sods_packages.imported.nix_hyprland_preview_share_picker import nix_hyprland_preview_share_picker
+from sods_packages.imported.nix_hyprland_protocols import nix_hyprland_protocols
+from sods_packages.imported.nix_hyprland_qt_support import nix_hyprland_qt_support
+from sods_packages.imported.nix_hyprland_workspaces import nix_hyprland_workspaces
 from sods_packages.imported.nix_hyprlang import nix_hyprlang
+from sods_packages.imported.nix_hyprtoolkit import nix_hyprtoolkit
 from sods_packages.imported.nix_hyprutils import nix_hyprutils
 from sods_packages.imported.nix_hyprwayland_scanner import nix_hyprwayland_scanner
+from sods_packages.imported.nix_hyprwire import nix_hyprwire
 from sods_packages.imported.nix_ibis_framework import nix_ibis_framework
 from sods_packages.imported.nix_ibus import nix_ibus
 from sods_packages.imported.nix_icalendar import nix_icalendar
@@ -12456,6 +12478,7 @@ from sods_packages.imported.nix_multipart import nix_multipart
 from sods_packages.imported.nix_multipart_form import nix_multipart_form
 from sods_packages.imported.nix_mumps import nix_mumps
 from sods_packages.imported.nix_munge import nix_munge
+from sods_packages.imported.nix_muparser import nix_muparser
 from sods_packages.imported.nix_mupdf import nix_mupdf
 from sods_packages.imported.nix_mupen64plus import nix_mupen64plus
 from sods_packages.imported.nix_musl import nix_musl
@@ -14245,6 +14268,7 @@ from sods_packages.imported.nix_ucommon import nix_ucommon
 from sods_packages.imported.nix_ucto import nix_ucto
 from sods_packages.imported.nix_uctodata import nix_uctodata
 from sods_packages.imported.nix_ucx import nix_ucx
+from sods_packages.imported.nix_udis86 import nix_udis86
 from sods_packages.imported.nix_udisks import nix_udisks
 from sods_packages.imported.nix_udns import nix_udns
 from sods_packages.imported.nix_udunits import nix_udunits
@@ -14405,10 +14429,12 @@ from sods_packages.imported.nix_vttlib import nix_vttlib
 from sods_packages.imported.nix_vty import nix_vty
 from sods_packages.imported.nix_vty_crossplatform import nix_vty_crossplatform
 from sods_packages.imported.nix_vty_unix import nix_vty_unix
+from sods_packages.imported.nix_vulkan_extension_layer import nix_vulkan_extension_layer
 from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
 from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
 from sods_packages.imported.nix_vulkan_memory_allocator import nix_vulkan_memory_allocator
 from sods_packages.imported.nix_vulkan_tools import nix_vulkan_tools
+from sods_packages.imported.nix_vulkan_tools_lunarg import nix_vulkan_tools_lunarg
 from sods_packages.imported.nix_vulkan_utility_libraries import nix_vulkan_utility_libraries
 from sods_packages.imported.nix_vulkan_validation_layers import nix_vulkan_validation_layers
 from sods_packages.imported.nix_vulnx import nix_vulnx
@@ -14470,6 +14496,7 @@ from sods_packages.imported.nix_with_utf8 import nix_with_utf8
 from sods_packages.imported.nix_witherable import nix_witherable
 from sods_packages.imported.nix_wizards import nix_wizards
 from sods_packages.imported.nix_wl_clipboard import nix_wl_clipboard
+from sods_packages.imported.nix_wl_freeze import nix_wl_freeze
 from sods_packages.imported.nix_wl_pprint import nix_wl_pprint
 from sods_packages.imported.nix_wl_pprint_annotated import nix_wl_pprint_annotated
 from sods_packages.imported.nix_wlr_protocols import nix_wlr_protocols
@@ -25870,14 +25897,36 @@ PACKAGES: Map[str, Package] = Map([
   ('hyperrogue', nix_hyperrogue),
   ('hyperscrypt', nix_hyperscrypt),
   ('hypershell', nix_hypershell),
+  ('hyperspeedcube', nix_hyperspeedcube),
+  ('hyperssh', nix_hyperssh),
   ('hyphanet', nix_hyphanet),
   ('hyphen', nix_hyphen),
+  ('hypnotix', nix_hypnotix),
   ('hypothesis', nix_hypothesis),
+  ('hypr', nix_hypr),
   ('hyprcursor', nix_hyprcursor),
+  ('hyprdim', nix_hyprdim),
+  ('hyprdynamicmonitors', nix_hyprdynamicmonitors),
   ('hypre', nix_hypre),
+  ('hyprgraphics', nix_hyprgraphics),
+  ('hypridle', nix_hypridle),
+  ('hypriv', nix_hypriv),
+  ('hyprkeys', nix_hyprkeys),
+  ('hyprland', nix_hyprland),
+  ('hyprland-activewindow', nix_hyprland_activewindow),
+  ('hyprland-autoname-workspaces', nix_hyprland_autoname_workspaces),
+  ('hyprland-guiutils', nix_hyprland_guiutils),
+  ('hyprland-monitor-attached', nix_hyprland_monitor_attached),
+  ('hyprland-per-window-layout', nix_hyprland_per_window_layout),
+  ('hyprland-preview-share-picker', nix_hyprland_preview_share_picker),
+  ('hyprland-protocols', nix_hyprland_protocols),
+  ('hyprland-qt-support', nix_hyprland_qt_support),
+  ('hyprland-workspaces', nix_hyprland_workspaces),
   ('hyprlang', nix_hyprlang),
+  ('hyprtoolkit', nix_hyprtoolkit),
   ('hyprutils', nix_hyprutils),
   ('hyprwayland-scanner', nix_hyprwayland_scanner),
+  ('hyprwire', nix_hyprwire),
   ('ibis-framework', nix_ibis_framework),
   ('ibus', nix_ibus),
   ('icalendar', nix_icalendar),
@@ -27140,6 +27189,7 @@ PACKAGES: Map[str, Package] = Map([
   ('multipart_form', nix_multipart_form),
   ('mumps', nix_mumps),
   ('munge', nix_munge),
+  ('muparser', nix_muparser),
   ('mupdf', nix_mupdf),
   ('mupen64plus', nix_mupen64plus),
   ('musl', nix_musl),
@@ -28929,6 +28979,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ucto', nix_ucto),
   ('uctodata', nix_uctodata),
   ('ucx', nix_ucx),
+  ('udis86', nix_udis86),
   ('udisks', nix_udisks),
   ('udns', nix_udns),
   ('udunits', nix_udunits),
@@ -29089,10 +29140,12 @@ PACKAGES: Map[str, Package] = Map([
   ('vty', nix_vty),
   ('vty-crossplatform', nix_vty_crossplatform),
   ('vty-unix', nix_vty_unix),
+  ('vulkan-extension-layer', nix_vulkan_extension_layer),
   ('vulkan-headers', nix_vulkan_headers),
   ('vulkan-loader', nix_vulkan_loader),
   ('vulkan-memory-allocator', nix_vulkan_memory_allocator),
   ('vulkan-tools', nix_vulkan_tools),
+  ('vulkan-tools-lunarg', nix_vulkan_tools_lunarg),
   ('vulkan-utility-libraries', nix_vulkan_utility_libraries),
   ('vulkan-validation-layers', nix_vulkan_validation_layers),
   ('vulnx', nix_vulnx),
@@ -29154,6 +29207,7 @@ PACKAGES: Map[str, Package] = Map([
   ('witherable', nix_witherable),
   ('wizards', nix_wizards),
   ('wl-clipboard', nix_wl_clipboard),
+  ('wl-freeze', nix_wl_freeze),
   ('wl-pprint', nix_wl_pprint),
   ('wl-pprint-annotated', nix_wl_pprint_annotated),
   ('wlr-protocols', nix_wlr_protocols),
