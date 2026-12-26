@@ -15,7 +15,7 @@ from sods_packages.imported.nix_lz4 import nix_lz4
 from sods_packages.imported.nix_libqb import nix_libqb
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods.pkgs import zstd
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods.pkgs import xz
 
 nix_kronosnet = package(
@@ -42,7 +42,7 @@ nix_kronosnet = package(
     nix_libqb,
     nix_openssl,
     zstd,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     xz,
   ),
   impure_host_toolchain=True,

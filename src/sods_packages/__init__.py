@@ -546,6 +546,7 @@ from sods_packages.imported.nix_GDTextUtil import nix_GDTextUtil
 from sods_packages.imported.nix_GameNetworkingSockets import nix_GameNetworkingSockets
 from sods_packages.imported.nix_Games_Solitaire_Verify import nix_Games_Solitaire_Verify
 from sods_packages.imported.nix_GeoIPJava import nix_GeoIPJava
+from sods_packages.imported.nix_Geralt import nix_Geralt
 from sods_packages.imported.nix_GetText_NET import nix_GetText_NET
 from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
 from sods_packages.imported.nix_Getopt_Long_Descriptive import nix_Getopt_Long_Descriptive
@@ -858,6 +859,7 @@ from sods_packages.imported.nix_Material_Icons_2_2_0 import nix_Material_Icons_2
 from sods_packages.imported.nix_Material_Icons_Avalonia import nix_Material_Icons_Avalonia
 from sods_packages.imported.nix_Material_Icons_Avalonia_2_2_0 import nix_Material_Icons_Avalonia_2_2_0
 from sods_packages.imported.nix_Math_Random_ISAAC import nix_Math_Random_ISAAC
+from sods_packages.imported.nix_McMaster_Extensions_CommandLineUtils import nix_McMaster_Extensions_CommandLineUtils
 from sods_packages.imported.nix_MediatR import nix_MediatR
 from sods_packages.imported.nix_MegaApiClient import nix_MegaApiClient
 from sods_packages.imported.nix_MemoTrie import nix_MemoTrie
@@ -1376,6 +1378,7 @@ from sods_packages.imported.nix_MonoMod_ILHelpers import nix_MonoMod_ILHelpers
 from sods_packages.imported.nix_MonoMod_RuntimeDetour import nix_MonoMod_RuntimeDetour
 from sods_packages.imported.nix_MonoMod_RuntimeDetour_HookGen import nix_MonoMod_RuntimeDetour_HookGen
 from sods_packages.imported.nix_MonoMod_Utils import nix_MonoMod_Utils
+from sods_packages.imported.nix_Monocypher import nix_Monocypher
 from sods_packages.imported.nix_Moo import nix_Moo
 from sods_packages.imported.nix_MooX import nix_MooX
 from sods_packages.imported.nix_MooX_late import nix_MooX_late
@@ -12849,6 +12852,7 @@ from sods_packages.imported.nix_kclvm_cli import nix_kclvm_cli
 from sods_packages.imported.nix_kcmutils import nix_kcmutils
 from sods_packages.imported.nix_kcodecs import nix_kcodecs
 from sods_packages.imported.nix_kcollectd import nix_kcollectd
+from sods_packages.imported.nix_kcolorpicker import nix_kcolorpicker
 from sods_packages.imported.nix_kcolorscheme import nix_kcolorscheme
 from sods_packages.imported.nix_kcompletion import nix_kcompletion
 from sods_packages.imported.nix_kconf import nix_kconf
@@ -13003,6 +13007,7 @@ from sods_packages.imported.nix_killerbee import nix_killerbee
 from sods_packages.imported.nix_killport import nix_killport
 from sods_packages.imported.nix_kiln import nix_kiln
 from sods_packages.imported.nix_kilo import nix_kilo
+from sods_packages.imported.nix_kimageannotator import nix_kimageannotator
 from sods_packages.imported.nix_kimai import nix_kimai
 from sods_packages.imported.nix_kime import nix_kime
 from sods_packages.imported.nix_kimg import nix_kimg
@@ -13201,12 +13206,27 @@ from sods_packages.imported.nix_krill import nix_krill
 from sods_packages.imported.nix_krillinai import nix_krillinai
 from sods_packages.imported.nix_kristall import nix_kristall
 from sods_packages.imported.nix_krita import nix_krita
+from sods_packages.imported.nix_krita_plugin_gmic import nix_krita_plugin_gmic
+from sods_packages.imported.nix_krita_unwrapped import nix_krita_unwrapped
+from sods_packages.imported.nix_kronometer import nix_kronometer
 from sods_packages.imported.nix_kronosnet import nix_kronosnet
+from sods_packages.imported.nix_krop import nix_krop
+from sods_packages.imported.nix_krr import nix_krr
 from sods_packages.imported.nix_krunner import nix_krunner
+from sods_packages.imported.nix_krunner_vscodeprojects import nix_krunner_vscodeprojects
+from sods_packages.imported.nix_krunvm import nix_krunvm
+from sods_packages.imported.nix_krusader import nix_krusader
+from sods_packages.imported.nix_kryoflux import nix_kryoflux
+from sods_packages.imported.nix_kryoptic import nix_kryoptic
+from sods_packages.imported.nix_kryptor import nix_kryptor
 from sods_packages.imported.nix_kscreenlocker import nix_kscreenlocker
 from sods_packages.imported.nix_kseexpr import nix_kseexpr
 from sods_packages.imported.nix_kservice import nix_kservice
 from sods_packages.imported.nix_ksh import nix_ksh
+from sods_packages.imported.nix_kshutdown import nix_kshutdown
+from sods_packages.imported.nix_ksmbd_tools import nix_ksmbd_tools
+from sods_packages.imported.nix_ksnip import nix_ksnip
+from sods_packages.imported.nix_kssd import nix_kssd
 from sods_packages.imported.nix_kstatusnotifieritem import nix_kstatusnotifieritem
 from sods_packages.imported.nix_ksvg import nix_ksvg
 from sods_packages.imported.nix_ktexteditor import nix_ktexteditor
@@ -13753,6 +13773,7 @@ from sods_packages.imported.nix_libsmi import nix_libsmi
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_libsodium import nix_libsodium
 from sods_packages.imported.nix_libsodium_1_0_20 import nix_libsodium_1_0_20
+from sods_packages.imported.nix_libsodium_1_0_20_1 import nix_libsodium_1_0_20_1
 from sods_packages.imported.nix_libsolv import nix_libsolv
 from sods_packages.imported.nix_libsoundio import nix_libsoundio
 from sods_packages.imported.nix_libsoup import nix_libsoup
@@ -15143,6 +15164,7 @@ from sods_packages.imported.nix_pyotp import nix_pyotp
 from sods_packages.imported.nix_pypandoc import nix_pypandoc
 from sods_packages.imported.nix_pyparsing import nix_pyparsing
 from sods_packages.imported.nix_pypdf import nix_pypdf
+from sods_packages.imported.nix_pypdf2 import nix_pypdf2
 from sods_packages.imported.nix_pypdf3 import nix_pypdf3
 from sods_packages.imported.nix_pyphen import nix_pyphen
 from sods_packages.imported.nix_pypng import nix_pypng
@@ -15249,6 +15271,7 @@ from sods_packages.imported.nix_python_mpd2 import nix_python_mpd2
 from sods_packages.imported.nix_python_multipart import nix_python_multipart
 from sods_packages.imported.nix_python_pam import nix_python_pam
 from sods_packages.imported.nix_python_pkcs11 import nix_python_pkcs11
+from sods_packages.imported.nix_python_poppler_qt5 import nix_python_poppler_qt5
 from sods_packages.imported.nix_python_socks import nix_python_socks
 from sods_packages.imported.nix_python_ulid import nix_python_ulid
 from sods_packages.imported.nix_python_xlib import nix_python_xlib
@@ -17261,6 +17284,7 @@ PACKAGES: Map[str, Package] = Map([
   ('GameNetworkingSockets', nix_GameNetworkingSockets),
   ('Games-Solitaire-Verify', nix_Games_Solitaire_Verify),
   ('GeoIPJava', nix_GeoIPJava),
+  ('Geralt', nix_Geralt),
   ('GetText.NET', nix_GetText_NET),
   ('Getopt-Long', nix_Getopt_Long),
   ('Getopt-Long-Descriptive', nix_Getopt_Long_Descriptive),
@@ -17573,6 +17597,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Material.Icons.Avalonia', nix_Material_Icons_Avalonia),
   ('Material.Icons.Avalonia-2.2.0', nix_Material_Icons_Avalonia_2_2_0),
   ('Math-Random-ISAAC', nix_Math_Random_ISAAC),
+  ('McMaster.Extensions.CommandLineUtils', nix_McMaster_Extensions_CommandLineUtils),
   ('MediatR', nix_MediatR),
   ('MegaApiClient', nix_MegaApiClient),
   ('MemoTrie', nix_MemoTrie),
@@ -18091,6 +18116,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MonoMod.RuntimeDetour', nix_MonoMod_RuntimeDetour),
   ('MonoMod.RuntimeDetour.HookGen', nix_MonoMod_RuntimeDetour_HookGen),
   ('MonoMod.Utils', nix_MonoMod_Utils),
+  ('Monocypher', nix_Monocypher),
   ('Moo', nix_Moo),
   ('MooX', nix_MooX),
   ('MooX-late', nix_MooX_late),
@@ -29564,6 +29590,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kcmutils', nix_kcmutils),
   ('kcodecs', nix_kcodecs),
   ('kcollectd', nix_kcollectd),
+  ('kcolorpicker', nix_kcolorpicker),
   ('kcolorscheme', nix_kcolorscheme),
   ('kcompletion', nix_kcompletion),
   ('kconf', nix_kconf),
@@ -29718,6 +29745,7 @@ PACKAGES: Map[str, Package] = Map([
   ('killport', nix_killport),
   ('kiln', nix_kiln),
   ('kilo', nix_kilo),
+  ('kimageannotator', nix_kimageannotator),
   ('kimai', nix_kimai),
   ('kime', nix_kime),
   ('kimg', nix_kimg),
@@ -29916,12 +29944,27 @@ PACKAGES: Map[str, Package] = Map([
   ('krillinai', nix_krillinai),
   ('kristall', nix_kristall),
   ('krita', nix_krita),
+  ('krita-plugin-gmic', nix_krita_plugin_gmic),
+  ('krita-unwrapped', nix_krita_unwrapped),
+  ('kronometer', nix_kronometer),
   ('kronosnet', nix_kronosnet),
+  ('krop', nix_krop),
+  ('krr', nix_krr),
   ('krunner', nix_krunner),
+  ('krunner-vscodeprojects', nix_krunner_vscodeprojects),
+  ('krunvm', nix_krunvm),
+  ('krusader', nix_krusader),
+  ('kryoflux', nix_kryoflux),
+  ('kryoptic', nix_kryoptic),
+  ('kryptor', nix_kryptor),
   ('kscreenlocker', nix_kscreenlocker),
   ('kseexpr', nix_kseexpr),
   ('kservice', nix_kservice),
   ('ksh', nix_ksh),
+  ('kshutdown', nix_kshutdown),
+  ('ksmbd-tools', nix_ksmbd_tools),
+  ('ksnip', nix_ksnip),
+  ('kssd', nix_kssd),
   ('kstatusnotifieritem', nix_kstatusnotifieritem),
   ('ksvg', nix_ksvg),
   ('ktexteditor', nix_ktexteditor),
@@ -30468,6 +30511,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libsndfile', nix_libsndfile),
   ('libsodium', nix_libsodium),
   ('libsodium-1.0.20', nix_libsodium_1_0_20),
+  ('libsodium-1.0.20.1', nix_libsodium_1_0_20_1),
   ('libsolv', nix_libsolv),
   ('libsoundio', nix_libsoundio),
   ('libsoup', nix_libsoup),
@@ -31858,6 +31902,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pypandoc', nix_pypandoc),
   ('pyparsing', nix_pyparsing),
   ('pypdf', nix_pypdf),
+  ('pypdf2', nix_pypdf2),
   ('pypdf3', nix_pypdf3),
   ('pyphen', nix_pyphen),
   ('pypng', nix_pypng),
@@ -31964,6 +32009,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-multipart', nix_python_multipart),
   ('python-pam', nix_python_pam),
   ('python-pkcs11', nix_python_pkcs11),
+  ('python-poppler-qt5', nix_python_poppler_qt5),
   ('python-socks', nix_python_socks),
   ('python-ulid', nix_python_ulid),
   ('python-xlib', nix_python_xlib),
