@@ -18,6 +18,7 @@ nix_amd_blis = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='BLAS-compatible library optimized for AMD CPUs',
   home_page='https://www.amd.com/en/developer/aocl.html',

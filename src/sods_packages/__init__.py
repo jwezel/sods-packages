@@ -526,6 +526,7 @@ from sods_packages.imported.nix_Fizzler import nix_Fizzler
 from sods_packages.imported.nix_Fizzler_Systems_HtmlAgilityPack import nix_Fizzler_Systems_HtmlAgilityPack
 from sods_packages.imported.nix_FlameGraph import nix_FlameGraph
 from sods_packages.imported.nix_FlareSolverrSharp import nix_FlareSolverrSharp
+from sods_packages.imported.nix_FloatingHex import nix_FloatingHex
 from sods_packages.imported.nix_Flootty import nix_Flootty
 from sods_packages.imported.nix_Fluent_icon_theme import nix_Fluent_icon_theme
 from sods_packages.imported.nix_FluentAssertions import nix_FluentAssertions
@@ -6167,6 +6168,7 @@ from sods_packages.imported.nix_crossfire_jxclient import nix_crossfire_jxclient
 from sods_packages.imported.nix_crossfire_maps import nix_crossfire_maps
 from sods_packages.imported.nix_crossfire_server import nix_crossfire_server
 from sods_packages.imported.nix_crossguid import nix_crossguid
+from sods_packages.imported.nix_crossguid_2016_02_21 import nix_crossguid_2016_02_21
 from sods_packages.imported.nix_crossmacro import nix_crossmacro
 from sods_packages.imported.nix_crossmacro_daemon import nix_crossmacro_daemon
 from sods_packages.imported.nix_crosspatch import nix_crosspatch
@@ -9123,6 +9125,7 @@ from sods_packages.imported.nix_futhark_data import nix_futhark_data
 from sods_packages.imported.nix_futhark_manifest import nix_futhark_manifest
 from sods_packages.imported.nix_futhark_server import nix_futhark_server
 from sods_packages.imported.nix_futility import nix_futility
+from sods_packages.imported.nix_future import nix_future
 from sods_packages.imported.nix_fuzzdb import nix_fuzzdb
 from sods_packages.imported.nix_fuzzel import nix_fuzzel
 from sods_packages.imported.nix_fuzzyfinder import nix_fuzzyfinder
@@ -13086,7 +13089,26 @@ from sods_packages.imported.nix_knxd import nix_knxd
 from sods_packages.imported.nix_ko import nix_ko
 from sods_packages.imported.nix_kobodeluxe import nix_kobodeluxe
 from sods_packages.imported.nix_koboldcpp import nix_koboldcpp
+from sods_packages.imported.nix_koboredux import nix_koboredux
+from sods_packages.imported.nix_kochi_substitute import nix_kochi_substitute
+from sods_packages.imported.nix_kochi_substitute_naga10 import nix_kochi_substitute_naga10
+from sods_packages.imported.nix_kode_mono import nix_kode_mono
+from sods_packages.imported.nix_kodelife import nix_kodelife
+from sods_packages.imported.nix_kodi import nix_kodi
+from sods_packages.imported.nix_kodi_cli import nix_kodi_cli
+from sods_packages.imported.nix_koffan import nix_koffan
+from sods_packages.imported.nix_kohighlights import nix_kohighlights
+from sods_packages.imported.nix_koito import nix_koito
+from sods_packages.imported.nix_koji import nix_koji
+from sods_packages.imported.nix_koka import nix_koka
+from sods_packages.imported.nix_kokkos import nix_kokkos
+from sods_packages.imported.nix_kolla import nix_kolla
+from sods_packages.imported.nix_komac import nix_komac
+from sods_packages.imported.nix_komari_agent import nix_komari_agent
 from sods_packages.imported.nix_kombu import nix_kombu
+from sods_packages.imported.nix_komga import nix_komga
+from sods_packages.imported.nix_komika_fonts import nix_komika_fonts
+from sods_packages.imported.nix_komikahuna import nix_komikahuna
 from sods_packages.imported.nix_konsole import nix_konsole
 from sods_packages.imported.nix_kotlin_toolchain_alda import nix_kotlin_toolchain_alda
 from sods_packages.imported.nix_kpack import nix_kpack
@@ -13694,6 +13716,7 @@ from sods_packages.imported.nix_libtsm import nix_libtsm
 from sods_packages.imported.nix_libttf import nix_libttf
 from sods_packages.imported.nix_libudev_zero import nix_libudev_zero
 from sods_packages.imported.nix_libudev0_shim import nix_libudev0_shim
+from sods_packages.imported.nix_libudfread import nix_libudfread
 from sods_packages.imported.nix_libuecc import nix_libuecc
 from sods_packages.imported.nix_libuev import nix_libuev
 from sods_packages.imported.nix_libultrahdr import nix_libultrahdr
@@ -14266,6 +14289,7 @@ from sods_packages.imported.nix_network_byte_order import nix_network_byte_order
 from sods_packages.imported.nix_network_control import nix_network_control
 from sods_packages.imported.nix_network_info import nix_network_info
 from sods_packages.imported.nix_network_run import nix_network_run
+from sods_packages.imported.nix_network_simple import nix_network_simple
 from sods_packages.imported.nix_network_uri import nix_network_uri
 from sods_packages.imported.nix_networkmanager import nix_networkmanager
 from sods_packages.imported.nix_networkmanager_qt import nix_networkmanager_qt
@@ -15049,6 +15073,7 @@ from sods_packages.imported.nix_pyquery import nix_pyquery
 from sods_packages.imported.nix_pyrsistent import nix_pyrsistent
 from sods_packages.imported.nix_pyscard import nix_pyscard
 from sods_packages.imported.nix_pyserial import nix_pyserial
+from sods_packages.imported.nix_pyside2 import nix_pyside2
 from sods_packages.imported.nix_pyside6 import nix_pyside6
 from sods_packages.imported.nix_pysocks import nix_pysocks
 from sods_packages.imported.nix_pysol_cards import nix_pysol_cards
@@ -15186,6 +15211,7 @@ from sods_packages.imported.nix_qrupdate import nix_qrupdate
 from sods_packages.imported.nix_qscintilla_qt5 import nix_qscintilla_qt5
 from sods_packages.imported.nix_qt_color_widgets import nix_qt_color_widgets
 from sods_packages.imported.nix_qt3d import nix_qt3d
+from sods_packages.imported.nix_qt3d_5_15_19 import nix_qt3d_5_15_19
 from sods_packages.imported.nix_qt5compat import nix_qt5compat
 from sods_packages.imported.nix_qtbase import nix_qtbase
 from sods_packages.imported.nix_qtbase_6_12_1 import nix_qtbase_6_12_1
@@ -15204,6 +15230,7 @@ from sods_packages.imported.nix_qtimageformats import nix_qtimageformats
 from sods_packages.imported.nix_qtkeychain import nix_qtkeychain
 from sods_packages.imported.nix_qtlanguageserver import nix_qtlanguageserver
 from sods_packages.imported.nix_qtlocation import nix_qtlocation
+from sods_packages.imported.nix_qtlocation_5_15_19 import nix_qtlocation_5_15_19
 from sods_packages.imported.nix_qtmultimedia import nix_qtmultimedia
 from sods_packages.imported.nix_qtmultimedia_5_15_19 import nix_qtmultimedia_5_15_19
 from sods_packages.imported.nix_qtnetworkauth import nix_qtnetworkauth
@@ -15217,6 +15244,7 @@ from sods_packages.imported.nix_qtremoteobjects import nix_qtremoteobjects
 from sods_packages.imported.nix_qtscript import nix_qtscript
 from sods_packages.imported.nix_qtscxml import nix_qtscxml
 from sods_packages.imported.nix_qtsensors import nix_qtsensors
+from sods_packages.imported.nix_qtsensors_5_15_19 import nix_qtsensors_5_15_19
 from sods_packages.imported.nix_qtserialbus import nix_qtserialbus
 from sods_packages.imported.nix_qtserialport import nix_qtserialport
 from sods_packages.imported.nix_qtserialport_5_15_19 import nix_qtserialport_5_15_19
@@ -15607,6 +15635,7 @@ from sods_packages.imported.nix_shell_escape import nix_shell_escape
 from sods_packages.imported.nix_shellingham import nix_shellingham
 from sods_packages.imported.nix_shellspec import nix_shellspec
 from sods_packages.imported.nix_sherpa_onnx import nix_sherpa_onnx
+from sods_packages.imported.nix_shiboken2 import nix_shiboken2
 from sods_packages.imported.nix_shiboken6 import nix_shiboken6
 from sods_packages.imported.nix_shiboken6_generator import nix_shiboken6_generator
 from sods_packages.imported.nix_shine import nix_shine
@@ -17118,6 +17147,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Fizzler.Systems.HtmlAgilityPack', nix_Fizzler_Systems_HtmlAgilityPack),
   ('FlameGraph', nix_FlameGraph),
   ('FlareSolverrSharp', nix_FlareSolverrSharp),
+  ('FloatingHex', nix_FloatingHex),
   ('Flootty', nix_Flootty),
   ('Fluent-icon-theme', nix_Fluent_icon_theme),
   ('FluentAssertions', nix_FluentAssertions),
@@ -22759,6 +22789,7 @@ PACKAGES: Map[str, Package] = Map([
   ('crossfire-maps', nix_crossfire_maps),
   ('crossfire-server', nix_crossfire_server),
   ('crossguid', nix_crossguid),
+  ('crossguid-2016-02-21', nix_crossguid_2016_02_21),
   ('crossmacro', nix_crossmacro),
   ('crossmacro-daemon', nix_crossmacro_daemon),
   ('crosspatch', nix_crosspatch),
@@ -25715,6 +25746,7 @@ PACKAGES: Map[str, Package] = Map([
   ('futhark-manifest', nix_futhark_manifest),
   ('futhark-server', nix_futhark_server),
   ('futility', nix_futility),
+  ('future', nix_future),
   ('fuzzdb', nix_fuzzdb),
   ('fuzzel', nix_fuzzel),
   ('fuzzyfinder', nix_fuzzyfinder),
@@ -29678,7 +29710,26 @@ PACKAGES: Map[str, Package] = Map([
   ('ko', nix_ko),
   ('kobodeluxe', nix_kobodeluxe),
   ('koboldcpp', nix_koboldcpp),
+  ('koboredux', nix_koboredux),
+  ('kochi-substitute', nix_kochi_substitute),
+  ('kochi-substitute-naga10', nix_kochi_substitute_naga10),
+  ('kode-mono', nix_kode_mono),
+  ('kodelife', nix_kodelife),
+  ('kodi', nix_kodi),
+  ('kodi-cli', nix_kodi_cli),
+  ('koffan', nix_koffan),
+  ('kohighlights', nix_kohighlights),
+  ('koito', nix_koito),
+  ('koji', nix_koji),
+  ('koka', nix_koka),
+  ('kokkos', nix_kokkos),
+  ('kolla', nix_kolla),
+  ('komac', nix_komac),
+  ('komari-agent', nix_komari_agent),
   ('kombu', nix_kombu),
+  ('komga', nix_komga),
+  ('komika-fonts', nix_komika_fonts),
+  ('komikahuna', nix_komikahuna),
   ('konsole', nix_konsole),
   ('kotlin-toolchain-alda', nix_kotlin_toolchain_alda),
   ('kpack', nix_kpack),
@@ -30286,6 +30337,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libttf', nix_libttf),
   ('libudev-zero', nix_libudev_zero),
   ('libudev0-shim', nix_libudev0_shim),
+  ('libudfread', nix_libudfread),
   ('libuecc', nix_libuecc),
   ('libuev', nix_libuev),
   ('libultrahdr', nix_libultrahdr),
@@ -30858,6 +30910,7 @@ PACKAGES: Map[str, Package] = Map([
   ('network-control', nix_network_control),
   ('network-info', nix_network_info),
   ('network-run', nix_network_run),
+  ('network-simple', nix_network_simple),
   ('network-uri', nix_network_uri),
   ('networkmanager', nix_networkmanager),
   ('networkmanager-qt', nix_networkmanager_qt),
@@ -31641,6 +31694,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyrsistent', nix_pyrsistent),
   ('pyscard', nix_pyscard),
   ('pyserial', nix_pyserial),
+  ('pyside2', nix_pyside2),
   ('pyside6', nix_pyside6),
   ('pysocks', nix_pysocks),
   ('pysol-cards', nix_pysol_cards),
@@ -31778,6 +31832,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qscintilla-qt5', nix_qscintilla_qt5),
   ('qt-color-widgets', nix_qt_color_widgets),
   ('qt3d', nix_qt3d),
+  ('qt3d-5.15.19', nix_qt3d_5_15_19),
   ('qt5compat', nix_qt5compat),
   ('qtbase', nix_qtbase),
   ('qtbase-6.12.1', nix_qtbase_6_12_1),
@@ -31796,6 +31851,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtkeychain', nix_qtkeychain),
   ('qtlanguageserver', nix_qtlanguageserver),
   ('qtlocation', nix_qtlocation),
+  ('qtlocation-5.15.19', nix_qtlocation_5_15_19),
   ('qtmultimedia', nix_qtmultimedia),
   ('qtmultimedia-5.15.19', nix_qtmultimedia_5_15_19),
   ('qtnetworkauth', nix_qtnetworkauth),
@@ -31809,6 +31865,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtscript', nix_qtscript),
   ('qtscxml', nix_qtscxml),
   ('qtsensors', nix_qtsensors),
+  ('qtsensors-5.15.19', nix_qtsensors_5_15_19),
   ('qtserialbus', nix_qtserialbus),
   ('qtserialport', nix_qtserialport),
   ('qtserialport-5.15.19', nix_qtserialport_5_15_19),
@@ -32199,6 +32256,7 @@ PACKAGES: Map[str, Package] = Map([
   ('shellingham', nix_shellingham),
   ('shellspec', nix_shellspec),
   ('sherpa-onnx', nix_sherpa_onnx),
+  ('shiboken2', nix_shiboken2),
   ('shiboken6', nix_shiboken6),
   ('shiboken6-generator', nix_shiboken6_generator),
   ('shine', nix_shine),
