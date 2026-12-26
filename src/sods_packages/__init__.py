@@ -4153,6 +4153,7 @@ from sods_packages.imported.nix_camingo_code import nix_camingo_code
 from sods_packages.imported.nix_camlimages import nix_camlimages
 from sods_packages.imported.nix_camlp_streams import nix_camlp_streams
 from sods_packages.imported.nix_camlp4 import nix_camlp4
+from sods_packages.imported.nix_camomile import nix_camomile
 from sods_packages.imported.nix_camset import nix_camset
 from sods_packages.imported.nix_camunda_modeler import nix_camunda_modeler
 from sods_packages.imported.nix_can_utils import nix_can_utils
@@ -5654,6 +5655,7 @@ from sods_packages.imported.nix_croncpp import nix_croncpp
 from sods_packages.imported.nix_cronet_go import nix_cronet_go
 from sods_packages.imported.nix_cronie import nix_cronie
 from sods_packages.imported.nix_croniter import nix_croniter
+from sods_packages.imported.nix_cronsim import nix_cronsim
 from sods_packages.imported.nix_cronutils import nix_cronutils
 from sods_packages.imported.nix_cropgui import nix_cropgui
 from sods_packages.imported.nix_cross_seed import nix_cross_seed
@@ -5750,6 +5752,7 @@ from sods_packages.imported.nix_css_html_js_minify import nix_css_html_js_minify
 from sods_packages.imported.nix_css_text import nix_css_text
 from sods_packages.imported.nix_css_variables_language_server import nix_css_variables_language_server
 from sods_packages.imported.nix_cssbeautifier import nix_cssbeautifier
+from sods_packages.imported.nix_csscompressor import nix_csscompressor
 from sods_packages.imported.nix_csso_cli import nix_csso_cli
 from sods_packages.imported.nix_cssselect import nix_cssselect
 from sods_packages.imported.nix_cssselect2 import nix_cssselect2
@@ -6476,9 +6479,15 @@ from sods_packages.imported.nix_dix import nix_dix
 from sods_packages.imported.nix_diylc import nix_diylc
 from sods_packages.imported.nix_dj_database_url import nix_dj_database_url
 from sods_packages.imported.nix_django import nix_django
+from sods_packages.imported.nix_django_6_1_4 import nix_django_6_1_4
+from sods_packages.imported.nix_django_appconf import nix_django_appconf
+from sods_packages.imported.nix_django_classy_tags import nix_django_classy_tags
+from sods_packages.imported.nix_django_compressor import nix_django_compressor
 from sods_packages.imported.nix_django_configurations import nix_django_configurations
 from sods_packages.imported.nix_django_environ import nix_django_environ
 from sods_packages.imported.nix_django_guardian import nix_django_guardian
+from sods_packages.imported.nix_django_sekizai import nix_django_sekizai
+from sods_packages.imported.nix_django_stubs_ext import nix_django_stubs_ext
 from sods_packages.imported.nix_django_upgrade import nix_django_upgrade
 from sods_packages.imported.nix_djangorestframework import nix_djangorestframework
 from sods_packages.imported.nix_djbdns import nix_djbdns
@@ -7908,6 +7917,7 @@ from sods_packages.imported.nix_ficsit_cli import nix_ficsit_cli
 from sods_packages.imported.nix_fiddler_everywhere import nix_fiddler_everywhere
 from sods_packages.imported.nix_fider import nix_fider
 from sods_packages.imported.nix_fido2 import nix_fido2
+from sods_packages.imported.nix_fido2_2_2_1 import nix_fido2_2_2_1
 from sods_packages.imported.nix_fido2_manage import nix_fido2_manage
 from sods_packages.imported.nix_fido2luks import nix_fido2luks
 from sods_packages.imported.nix_field_monitor import nix_field_monitor
@@ -10546,6 +10556,29 @@ from sods_packages.imported.nix_hdr10plus_tool import nix_hdr10plus_tool
 from sods_packages.imported.nix_hdrhistogram_c import nix_hdrhistogram_c
 from sods_packages.imported.nix_hdrmerge import nix_hdrmerge
 from sods_packages.imported.nix_hdrop import nix_hdrop
+from sods_packages.imported.nix_hdt import nix_hdt
+from sods_packages.imported.nix_headache import nix_headache
+from sods_packages.imported.nix_headlamp import nix_headlamp
+from sods_packages.imported.nix_headlamp_frontend import nix_headlamp_frontend
+from sods_packages.imported.nix_headlamp_server import nix_headlamp_server
+from sods_packages.imported.nix_headlines import nix_headlines
+from sods_packages.imported.nix_headphones import nix_headphones
+from sods_packages.imported.nix_headphones_toolbox import nix_headphones_toolbox
+from sods_packages.imported.nix_headplane import nix_headplane
+from sods_packages.imported.nix_headplane_agent import nix_headplane_agent
+from sods_packages.imported.nix_headroom import nix_headroom
+from sods_packages.imported.nix_headscale import nix_headscale
+from sods_packages.imported.nix_headset import nix_headset
+from sods_packages.imported.nix_headset_charge_indicator import nix_headset_charge_indicator
+from sods_packages.imported.nix_headsetcontrol import nix_headsetcontrol
+from sods_packages.imported.nix_health import nix_health
+from sods_packages.imported.nix_health_check import nix_health_check
+from sods_packages.imported.nix_healthchecks import nix_healthchecks
+from sods_packages.imported.nix_heaptrack import nix_heaptrack
+from sods_packages.imported.nix_heartbeat import nix_heartbeat
+from sods_packages.imported.nix_heatseeker import nix_heatseeker
+from sods_packages.imported.nix_heatshrink import nix_heatshrink
+from sods_packages.imported.nix_hebbot import nix_hebbot
 from sods_packages.imported.nix_hedgehog import nix_hedgehog
 from sods_packages.imported.nix_help2man import nix_help2man
 from sods_packages.imported.nix_help2man_1_49_3 import nix_help2man_1_49_3
@@ -11766,6 +11799,7 @@ from sods_packages.imported.nix_mimic_happy_eyeballs import nix_mimic_happy_eyeb
 from sods_packages.imported.nix_minc_tools import nix_minc_tools
 from sods_packages.imported.nix_miniaudio import nix_miniaudio
 from sods_packages.imported.nix_minica import nix_minica
+from sods_packages.imported.nix_minio import nix_minio
 from sods_packages.imported.nix_minisat import nix_minisat
 from sods_packages.imported.nix_ministream import nix_ministream
 from sods_packages.imported.nix_miniupnpc import nix_miniupnpc
@@ -12108,6 +12142,7 @@ from sods_packages.imported.nix_oldest_supported_numpy import nix_oldest_support
 from sods_packages.imported.nix_olefile import nix_olefile
 from sods_packages.imported.nix_olm import nix_olm
 from sods_packages.imported.nix_omd import nix_omd
+from sods_packages.imported.nix_oncalendar import nix_oncalendar
 from sods_packages.imported.nix_onenote_parser import nix_onenote_parser
 from sods_packages.imported.nix_onetbb import nix_onetbb
 from sods_packages.imported.nix_onetimepad import nix_onetimepad
@@ -12621,6 +12656,7 @@ from sods_packages.imported.nix_pyqt6_sip import nix_pyqt6_sip
 from sods_packages.imported.nix_pyqtgraph import nix_pyqtgraph
 from sods_packages.imported.nix_pyquery import nix_pyquery
 from sods_packages.imported.nix_pyrsistent import nix_pyrsistent
+from sods_packages.imported.nix_pyscard import nix_pyscard
 from sods_packages.imported.nix_pyserial import nix_pyserial
 from sods_packages.imported.nix_pyside6 import nix_pyside6
 from sods_packages.imported.nix_pysocks import nix_pysocks
@@ -12686,6 +12722,7 @@ from sods_packages.imported.nix_python_discovery import nix_python_discovery
 from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
 from sods_packages.imported.nix_python_glanceclient import nix_python_glanceclient
 from sods_packages.imported.nix_python_gnupg import nix_python_gnupg
+from sods_packages.imported.nix_python_heatclient import nix_python_heatclient
 from sods_packages.imported.nix_python_ldap import nix_python_ldap
 from sods_packages.imported.nix_python_lorem import nix_python_lorem
 from sods_packages.imported.nix_python_magic import nix_python_magic
@@ -13004,6 +13041,7 @@ from sods_packages.imported.nix_rust_bindgen_unwrapped import nix_rust_bindgen_u
 from sods_packages.imported.nix_rust_cbindgen import nix_rust_cbindgen
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
+from sods_packages.imported.nix_rustc_demangle import nix_rustc_demangle
 from sods_packages.imported.nix_rustfmt import nix_rustfmt
 from sods_packages.imported.nix_rutabaga_gfx import nix_rutabaga_gfx
 from sods_packages.imported.nix_s2n_tls import nix_s2n_tls
@@ -13055,6 +13093,7 @@ from sods_packages.imported.nix_seatd import nix_seatd
 from sods_packages.imported.nix_secp256k1 import nix_secp256k1
 from sods_packages.imported.nix_secretstorage import nix_secretstorage
 from sods_packages.imported.nix_sedlex import nix_sedlex
+from sods_packages.imported.nix_segno import nix_segno
 from sods_packages.imported.nix_selective import nix_selective
 from sods_packages.imported.nix_selenium import nix_selenium
 from sods_packages.imported.nix_semantic_version import nix_semantic_version
@@ -13262,6 +13301,7 @@ from sods_packages.imported.nix_standard_sunau import nix_standard_sunau
 from sods_packages.imported.nix_starlark import nix_starlark
 from sods_packages.imported.nix_starlette import nix_starlette
 from sods_packages.imported.nix_statistics import nix_statistics
+from sods_packages.imported.nix_statsd import nix_statsd
 from sods_packages.imported.nix_stb import nix_stb
 from sods_packages.imported.nix_stdcompat import nix_stdcompat
 from sods_packages.imported.nix_stdint import nix_stdint
@@ -13767,6 +13807,7 @@ from sods_packages.imported.nix_webkitgtk import nix_webkitgtk
 from sods_packages.imported.nix_webob import nix_webob
 from sods_packages.imported.nix_webrtc_audio_processing import nix_webrtc_audio_processing
 from sods_packages.imported.nix_webrtcvad import nix_webrtcvad
+from sods_packages.imported.nix_websocket import nix_websocket
 from sods_packages.imported.nix_websocket_client import nix_websocket_client
 from sods_packages.imported.nix_websockets import nix_websockets
 from sods_packages.imported.nix_webtest import nix_webtest
@@ -13776,6 +13817,7 @@ from sods_packages.imported.nix_wheel import nix_wheel
 from sods_packages.imported.nix_wheezy_template import nix_wheezy_template
 from sods_packages.imported.nix_wherefrom_compat import nix_wherefrom_compat
 from sods_packages.imported.nix_whisper_cpp import nix_whisper_cpp
+from sods_packages.imported.nix_whitenoise import nix_whitenoise
 from sods_packages.imported.nix_whois import nix_whois
 from sods_packages.imported.nix_why3 import nix_why3
 from sods_packages.imported.nix_wildmidi import nix_wildmidi
@@ -18146,6 +18188,7 @@ PACKAGES: Map[str, Package] = Map([
   ('camlimages', nix_camlimages),
   ('camlp-streams', nix_camlp_streams),
   ('camlp4', nix_camlp4),
+  ('camomile', nix_camomile),
   ('camset', nix_camset),
   ('camunda-modeler', nix_camunda_modeler),
   ('can-utils', nix_can_utils),
@@ -19647,6 +19690,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cronet-go', nix_cronet_go),
   ('cronie', nix_cronie),
   ('croniter', nix_croniter),
+  ('cronsim', nix_cronsim),
   ('cronutils', nix_cronutils),
   ('cropgui', nix_cropgui),
   ('cross-seed', nix_cross_seed),
@@ -19743,6 +19787,7 @@ PACKAGES: Map[str, Package] = Map([
   ('css-text', nix_css_text),
   ('css-variables-language-server', nix_css_variables_language_server),
   ('cssbeautifier', nix_cssbeautifier),
+  ('csscompressor', nix_csscompressor),
   ('csso-cli', nix_csso_cli),
   ('cssselect', nix_cssselect),
   ('cssselect2', nix_cssselect2),
@@ -20469,9 +20514,15 @@ PACKAGES: Map[str, Package] = Map([
   ('diylc', nix_diylc),
   ('dj-database-url', nix_dj_database_url),
   ('django', nix_django),
+  ('django-6.1.4', nix_django_6_1_4),
+  ('django-appconf', nix_django_appconf),
+  ('django-classy-tags', nix_django_classy_tags),
+  ('django-compressor', nix_django_compressor),
   ('django-configurations', nix_django_configurations),
   ('django-environ', nix_django_environ),
   ('django-guardian', nix_django_guardian),
+  ('django-sekizai', nix_django_sekizai),
+  ('django-stubs-ext', nix_django_stubs_ext),
   ('django-upgrade', nix_django_upgrade),
   ('djangorestframework', nix_djangorestframework),
   ('djbdns', nix_djbdns),
@@ -21901,6 +21952,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fiddler-everywhere', nix_fiddler_everywhere),
   ('fider', nix_fider),
   ('fido2', nix_fido2),
+  ('fido2-2.2.1', nix_fido2_2_2_1),
   ('fido2-manage', nix_fido2_manage),
   ('fido2luks', nix_fido2luks),
   ('field-monitor', nix_field_monitor),
@@ -24539,6 +24591,29 @@ PACKAGES: Map[str, Package] = Map([
   ('hdrhistogram_c', nix_hdrhistogram_c),
   ('hdrmerge', nix_hdrmerge),
   ('hdrop', nix_hdrop),
+  ('hdt', nix_hdt),
+  ('headache', nix_headache),
+  ('headlamp', nix_headlamp),
+  ('headlamp-frontend', nix_headlamp_frontend),
+  ('headlamp-server', nix_headlamp_server),
+  ('headlines', nix_headlines),
+  ('headphones', nix_headphones),
+  ('headphones-toolbox', nix_headphones_toolbox),
+  ('headplane', nix_headplane),
+  ('headplane-agent', nix_headplane_agent),
+  ('headroom', nix_headroom),
+  ('headscale', nix_headscale),
+  ('headset', nix_headset),
+  ('headset-charge-indicator', nix_headset_charge_indicator),
+  ('headsetcontrol', nix_headsetcontrol),
+  ('health', nix_health),
+  ('health-check', nix_health_check),
+  ('healthchecks', nix_healthchecks),
+  ('heaptrack', nix_heaptrack),
+  ('heartbeat', nix_heartbeat),
+  ('heatseeker', nix_heatseeker),
+  ('heatshrink', nix_heatshrink),
+  ('hebbot', nix_hebbot),
   ('hedgehog', nix_hedgehog),
   ('help2man', nix_help2man),
   ('help2man-1.49.3', nix_help2man_1_49_3),
@@ -25759,6 +25834,7 @@ PACKAGES: Map[str, Package] = Map([
   ('minc-tools', nix_minc_tools),
   ('miniaudio', nix_miniaudio),
   ('minica', nix_minica),
+  ('minio', nix_minio),
   ('minisat', nix_minisat),
   ('ministream', nix_ministream),
   ('miniupnpc', nix_miniupnpc),
@@ -26101,6 +26177,7 @@ PACKAGES: Map[str, Package] = Map([
   ('olefile', nix_olefile),
   ('olm', nix_olm),
   ('omd', nix_omd),
+  ('oncalendar', nix_oncalendar),
   ('onenote_parser', nix_onenote_parser),
   ('onetbb', nix_onetbb),
   ('onetimepad', nix_onetimepad),
@@ -26614,6 +26691,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyqtgraph', nix_pyqtgraph),
   ('pyquery', nix_pyquery),
   ('pyrsistent', nix_pyrsistent),
+  ('pyscard', nix_pyscard),
   ('pyserial', nix_pyserial),
   ('pyside6', nix_pyside6),
   ('pysocks', nix_pysocks),
@@ -26679,6 +26757,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-dotenv', nix_python_dotenv),
   ('python-glanceclient', nix_python_glanceclient),
   ('python-gnupg', nix_python_gnupg),
+  ('python-heatclient', nix_python_heatclient),
   ('python-ldap', nix_python_ldap),
   ('python-lorem', nix_python_lorem),
   ('python-magic', nix_python_magic),
@@ -26997,6 +27076,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rust-cbindgen', nix_rust_cbindgen),
   ('rustc', nix_rustc),
   ('rustc-bootstrap', nix_rustc_bootstrap),
+  ('rustc-demangle', nix_rustc_demangle),
   ('rustfmt', nix_rustfmt),
   ('rutabaga_gfx', nix_rutabaga_gfx),
   ('s2n-tls', nix_s2n_tls),
@@ -27048,6 +27128,7 @@ PACKAGES: Map[str, Package] = Map([
   ('secp256k1', nix_secp256k1),
   ('secretstorage', nix_secretstorage),
   ('sedlex', nix_sedlex),
+  ('segno', nix_segno),
   ('selective', nix_selective),
   ('selenium', nix_selenium),
   ('semantic-version', nix_semantic_version),
@@ -27255,6 +27336,7 @@ PACKAGES: Map[str, Package] = Map([
   ('starlark', nix_starlark),
   ('starlette', nix_starlette),
   ('statistics', nix_statistics),
+  ('statsd', nix_statsd),
   ('stb', nix_stb),
   ('stdcompat', nix_stdcompat),
   ('stdint', nix_stdint),
@@ -27760,6 +27842,7 @@ PACKAGES: Map[str, Package] = Map([
   ('webob', nix_webob),
   ('webrtc-audio-processing', nix_webrtc_audio_processing),
   ('webrtcvad', nix_webrtcvad),
+  ('websocket++', nix_websocket),
   ('websocket-client', nix_websocket_client),
   ('websockets', nix_websockets),
   ('webtest', nix_webtest),
@@ -27769,6 +27852,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wheezy.template', nix_wheezy_template),
   ('wherefrom-compat', nix_wherefrom_compat),
   ('whisper-cpp', nix_whisper_cpp),
+  ('whitenoise', nix_whitenoise),
   ('whois', nix_whois),
   ('why3', nix_why3),
   ('wildmidi', nix_wildmidi),
