@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "foomatic-db-ppds-withNonfreeDb",
   "error": "foomatic-db-ppds: missing source metadata",
+  "last_triage_error": "hermes failed (exit 0) or build validation failed",
   "metadata": {
     "attr": "foomatic-db-ppds",
     "availableOnHost": true,
