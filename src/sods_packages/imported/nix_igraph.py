@@ -6,8 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libxslt import nix_libxslt
 from sods_packages.imported.nix_xmlto import nix_xmlto
+from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_plfit import nix_plfit
-from sods_packages.imported.nix_fop import nix_fop
 from sods_packages.imported.nix_source_highlight import nix_source_highlight
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_arpack import nix_arpack
@@ -16,14 +16,15 @@ from sods.pkgs import bison
 from sods_packages.imported.nix_glpk import nix_glpk
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
 nix_igraph = package(
   name='igraph',
-  version='0.10.17',
+  version='1.0.1',
   source=origin(
     name='source',
-    sha256='0vhr22mm6sk7hklhg9cmzh8knijkaagbwdgny420qcp9cpcffcip',
-    url='https://github.com/igraph/igraph/archive/refs/tags/0.10.17.tar.gz',
+    sha256='01mynhbl2ph0gkc0zr5klwqvczwcimfs2kdn6didwg4k8gsrcxlr',
+    url='https://github.com/igraph/igraph/archive/refs/tags/1.0.1.tar.gz',
     recursive=True,
     directory=True,
   ),
@@ -32,8 +33,8 @@ nix_igraph = package(
   inputs=(
     nix_libxslt,
     nix_xmlto,
+    nix_docbook_xml_4_3,
     nix_plfit,
-    nix_fop,
     nix_source_highlight,
     nix_gmp_with_cxx,
     nix_arpack,
@@ -42,6 +43,7 @@ nix_igraph = package(
     nix_glpk,
     nix_python3,
     nix_libxml2_2_15_4,
+    nix_docbook_xsl_nons,
   ),
   impure_host_toolchain=True,
   synopsis='C library for complex network analysis and graph theory',

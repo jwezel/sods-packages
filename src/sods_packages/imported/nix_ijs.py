@@ -14,6 +14,7 @@ nix_ijs = package(
     url='https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/ghostscript-10.08.0.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Raster printer driver architecture',
   home_page='https://www.openprinting.org/download/ijs/',

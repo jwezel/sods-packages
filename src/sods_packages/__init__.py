@@ -11411,10 +11411,30 @@ from sods_packages.imported.nix_ifstate import nix_ifstate
 from sods_packages.imported.nix_iftop import nix_iftop
 from sods_packages.imported.nix_ifupdown_ng import nix_ifupdown_ng
 from sods_packages.imported.nix_ifuse import nix_ifuse
+from sods_packages.imported.nix_ifwifi import nix_ifwifi
+from sods_packages.imported.nix_igir import nix_igir
+from sods_packages.imported.nix_igmpproxy import nix_igmpproxy
+from sods_packages.imported.nix_ignite_cli import nix_ignite_cli
+from sods_packages.imported.nix_ignition import nix_ignition
+from sods_packages.imported.nix_igprof import nix_igprof
 from sods_packages.imported.nix_igraph import nix_igraph
+from sods_packages.imported.nix_igrep import nix_igrep
+from sods_packages.imported.nix_igsc import nix_igsc
+from sods_packages.imported.nix_igv import nix_igv
+from sods_packages.imported.nix_ihaskell_with_packages import nix_ihaskell_with_packages
+from sods_packages.imported.nix_ihp_new import nix_ihp_new
+from sods_packages.imported.nix_ii import nix_ii
+from sods_packages.imported.nix_iio_hyprland import nix_iio_hyprland
+from sods_packages.imported.nix_iio_niri import nix_iio_niri
+from sods_packages.imported.nix_iio_oscilloscope import nix_iio_oscilloscope
+from sods_packages.imported.nix_iio_sensor_proxy import nix_iio_sensor_proxy
 from sods_packages.imported.nix_iir_rust import nix_iir_rust
 from sods_packages.imported.nix_iir1 import nix_iir1
+from sods_packages.imported.nix_ijhttp import nix_ijhttp
+from sods_packages.imported.nix_ijq import nix_ijq
 from sods_packages.imported.nix_ijs import nix_ijs
+from sods_packages.imported.nix_ike_scan import nix_ike_scan
+from sods_packages.imported.nix_ikebuster import nix_ikebuster
 from sods_packages.imported.nix_iksemel import nix_iksemel
 from sods_packages.imported.nix_imageio import nix_imageio
 from sods_packages.imported.nix_imageio_ffmpeg import nix_imageio_ffmpeg
@@ -12167,6 +12187,7 @@ from sods_packages.imported.nix_libspnav import nix_libspnav
 from sods_packages.imported.nix_libspng import nix_libspng
 from sods_packages.imported.nix_libsrs2 import nix_libsrs2
 from sods_packages.imported.nix_libsrtp import nix_libsrtp
+from sods_packages.imported.nix_libssc import nix_libssc
 from sods_packages.imported.nix_libssh import nix_libssh
 from sods_packages.imported.nix_libssh2 import nix_libssh2
 from sods_packages.imported.nix_libstartup_notification import nix_libstartup_notification
@@ -12518,6 +12539,7 @@ from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_meson_python import nix_meson_python
 from sods_packages.imported.nix_messagepack import nix_messagepack
 from sods_packages.imported.nix_metalang99 import nix_metalang99
+from sods_packages.imported.nix_metee import nix_metee
 from sods_packages.imported.nix_metis import nix_metis
 from sods_packages.imported.nix_metrics import nix_metrics
 from sods_packages.imported.nix_metrics_lwt import nix_metrics_lwt
@@ -26330,10 +26352,30 @@ PACKAGES: Map[str, Package] = Map([
   ('iftop', nix_iftop),
   ('ifupdown-ng', nix_ifupdown_ng),
   ('ifuse', nix_ifuse),
+  ('ifwifi', nix_ifwifi),
+  ('igir', nix_igir),
+  ('igmpproxy', nix_igmpproxy),
+  ('ignite-cli', nix_ignite_cli),
+  ('ignition', nix_ignition),
+  ('igprof', nix_igprof),
   ('igraph', nix_igraph),
+  ('igrep', nix_igrep),
+  ('igsc', nix_igsc),
+  ('igv', nix_igv),
+  ('ihaskell-with-packages', nix_ihaskell_with_packages),
+  ('ihp-new', nix_ihp_new),
+  ('ii', nix_ii),
+  ('iio-hyprland', nix_iio_hyprland),
+  ('iio-niri', nix_iio_niri),
+  ('iio-oscilloscope', nix_iio_oscilloscope),
+  ('iio-sensor-proxy', nix_iio_sensor_proxy),
   ('iir-rust', nix_iir_rust),
   ('iir1', nix_iir1),
+  ('ijhttp', nix_ijhttp),
+  ('ijq', nix_ijq),
   ('ijs', nix_ijs),
+  ('ike-scan', nix_ike_scan),
+  ('ikebuster', nix_ikebuster),
   ('iksemel', nix_iksemel),
   ('imageio', nix_imageio),
   ('imageio-ffmpeg', nix_imageio_ffmpeg),
@@ -27086,6 +27128,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libspng', nix_libspng),
   ('libsrs2', nix_libsrs2),
   ('libsrtp', nix_libsrtp),
+  ('libssc', nix_libssc),
   ('libssh', nix_libssh),
   ('libssh2', nix_libssh2),
   ('libstartup-notification', nix_libstartup_notification),
@@ -27437,6 +27480,7 @@ PACKAGES: Map[str, Package] = Map([
   ('meson-python', nix_meson_python),
   ('messagepack', nix_messagepack),
   ('metalang99', nix_metalang99),
+  ('metee', nix_metee),
   ('metis', nix_metis),
   ('metrics', nix_metrics),
   ('metrics-lwt', nix_metrics_lwt),

@@ -69953,11 +69953,110 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ifuse"
   },
+  "ifwifi": {
+    "attr": "ifwifi",
+    "module": "nix_ifwifi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ifwifi"
+  },
+  "igir": {
+    "attr": "igir",
+    "module": "nix_igir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_igir"
+  },
+  "igmpproxy": {
+    "attr": "igmpproxy",
+    "module": "nix_igmpproxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_igmpproxy"
+  },
+  "ignite-cli": {
+    "attr": "ignite-cli",
+    "module": "nix_ignite_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ignite_cli"
+  },
+  "ignition": {
+    "attr": "ignition",
+    "module": "nix_ignition",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ignition"
+  },
+  "igprof": {
+    "attr": "igprof",
+    "module": "nix_igprof",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_igprof"
+  },
   "igraph": {
-    "attr": "dependency:/nix/store/fdzs411xgwdvgix6apmhkzim2m22r4q9-igraph-0.10.17.drv",
+    "aliases": [
+      "igraph_0"
+    ],
+    "attr": "igraph",
     "module": "nix_igraph",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_igraph"
+  },
+  "igrep": {
+    "attr": "igrep",
+    "module": "nix_igrep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_igrep"
+  },
+  "igsc": {
+    "attr": "igsc",
+    "module": "nix_igsc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_igsc"
+  },
+  "igv": {
+    "attr": "igv",
+    "module": "nix_igv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_igv"
+  },
+  "ihaskell-with-packages": {
+    "attr": "ihaskell",
+    "module": "nix_ihaskell_with_packages",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ihaskell_with_packages"
+  },
+  "ihp-new": {
+    "attr": "ihp-new",
+    "module": "nix_ihp_new",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ihp_new"
+  },
+  "ii": {
+    "attr": "ii",
+    "module": "nix_ii",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ii"
+  },
+  "iio-hyprland": {
+    "attr": "iio-hyprland",
+    "module": "nix_iio_hyprland",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iio_hyprland"
+  },
+  "iio-niri": {
+    "attr": "iio-niri",
+    "module": "nix_iio_niri",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iio_niri"
+  },
+  "iio-oscilloscope": {
+    "attr": "iio-oscilloscope",
+    "module": "nix_iio_oscilloscope",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iio_oscilloscope"
+  },
+  "iio-sensor-proxy": {
+    "attr": "iio-sensor-proxy",
+    "module": "nix_iio_sensor_proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iio_sensor_proxy"
   },
   "iir-rust": {
     "attr": "dependency:/nix/store/x1ja14dnhpcwbgv8ziwxi7sflsh6j5mg-iir-rust-0.1.3.drv",
@@ -69966,16 +70065,40 @@
     "variable": "nix_iir_rust"
   },
   "iir1": {
-    "attr": "dependency:/nix/store/61cmf3wr354qhmva2m1j03hpy8b1i2fl-iir1-1.10.0.drv",
+    "attr": "iir1",
     "module": "nix_iir1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_iir1"
   },
+  "ijhttp": {
+    "attr": "ijhttp",
+    "module": "nix_ijhttp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ijhttp"
+  },
+  "ijq": {
+    "attr": "ijq",
+    "module": "nix_ijq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ijq"
+  },
   "ijs": {
-    "attr": "dependency:/nix/store/7mlbdnssgnx3ikqnqn84vza7wv4ngr61-ijs-10.08.0.drv",
+    "attr": "ijs",
     "module": "nix_ijs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ijs"
+  },
+  "ike-scan": {
+    "attr": "ike-scan",
+    "module": "nix_ike_scan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ike_scan"
+  },
+  "ikebuster": {
+    "attr": "ikebuster",
+    "module": "nix_ikebuster",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ikebuster"
   },
   "iksemel": {
     "attr": "dependency:/nix/store/6majhv3dd81i4i23mangx4ja01p3h63x-iksemel-1.4.2.drv",
@@ -74492,6 +74615,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsrtp"
   },
+  "libssc": {
+    "attr": "dependency:/nix/store/703icv8g1ii0w7f0h7w8bqlcyhjj88yb-libssc-0.4.4.drv",
+    "module": "nix_libssc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libssc"
+  },
   "libssh": {
     "attr": "dependency:/nix/store/dnq9rg6hg0vz4ycdmk64whrrxb7yybrm-libssh-0.12.2.drv",
     "module": "nix_libssh",
@@ -76597,6 +76726,12 @@
     "module": "nix_metalang99",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_metalang99"
+  },
+  "metee": {
+    "attr": "dependency:/nix/store/9axmaxr2gnmr03iw5rkg3amxbyzkxggn-metee-6.2.5.drv",
+    "module": "nix_metee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metee"
   },
   "metis": {
     "attr": "dependency:/nix/store/asmjps3l8nv2aznbja4jyb6grcqqnwdm-metis-5.2.1.drv",
