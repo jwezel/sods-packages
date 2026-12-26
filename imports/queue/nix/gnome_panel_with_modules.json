@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "gnome-panel-with-modules",
   "error": "gnome-panel-with-modules: missing source metadata",
+  "last_triage_error": "gnome-panel-with-modules is a source-less Nix wrapper (pkgs/by-name/gn/gnome-panel/wrapper.nix) that only lndir-combines the gnome-panel and gnome-flashback outputs; it has no upstream source URL/hash or standalone release, and its dependency graph has 1299 packages (importer limit 128), so the importer still rejects it as missing source metadata.",
   "metadata": {
     "attr": "gnome-panel-with-modules",
     "availableOnHost": true,
@@ -121449,5 +121451,5 @@
     "version": "3.58.1"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
