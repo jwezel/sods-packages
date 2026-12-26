@@ -13330,9 +13330,30 @@ from sods_packages.imported.nix_kubevela import nix_kubevela
 from sods_packages.imported.nix_kubevirt import nix_kubevirt
 from sods_packages.imported.nix_kubevpn import nix_kubevpn
 from sods_packages.imported.nix_kubexhunt import nix_kubexhunt
+from sods_packages.imported.nix_kubexit import nix_kubexit
+from sods_packages.imported.nix_kubexporter import nix_kubexporter
+from sods_packages.imported.nix_kubie import nix_kubie
+from sods_packages.imported.nix_kubo import nix_kubo
+from sods_packages.imported.nix_kubo_migrator import nix_kubo_migrator
+from sods_packages.imported.nix_kulala_core import nix_kulala_core
+from sods_packages.imported.nix_kulala_fmt import nix_kulala_fmt
+from sods_packages.imported.nix_kuma import nix_kuma
+from sods_packages.imported.nix_kuma_dp import nix_kuma_dp
+from sods_packages.imported.nix_kuma_experimental import nix_kuma_experimental
+from sods_packages.imported.nix_kumactl import nix_kumactl
+from sods_packages.imported.nix_kuna import nix_kuna
 from sods_packages.imported.nix_kunitconversion import nix_kunitconversion
+from sods_packages.imported.nix_kupfer import nix_kupfer
+from sods_packages.imported.nix_kuro import nix_kuro
+from sods_packages.imported.nix_kurve import nix_kurve
 from sods_packages.imported.nix_kuserfeedback import nix_kuserfeedback
 from sods_packages.imported.nix_kustomize import nix_kustomize
+from sods_packages.imported.nix_kustomize_lint import nix_kustomize_lint
+from sods_packages.imported.nix_kustomize_sops import nix_kustomize_sops
+from sods_packages.imported.nix_kustomize_3 import nix_kustomize_3
+from sods_packages.imported.nix_kustomize_4 import nix_kustomize_4
+from sods_packages.imported.nix_kuttl import nix_kuttl
+from sods_packages.imported.nix_kuyen_icons import nix_kuyen_icons
 from sods_packages.imported.nix_kvazaar import nix_kvazaar
 from sods_packages.imported.nix_kwallet import nix_kwallet
 from sods_packages.imported.nix_kwayland import nix_kwayland
@@ -30166,9 +30187,30 @@ PACKAGES: Map[str, Package] = Map([
   ('kubevirt', nix_kubevirt),
   ('kubevpn', nix_kubevpn),
   ('kubexhunt', nix_kubexhunt),
+  ('kubexit', nix_kubexit),
+  ('kubexporter', nix_kubexporter),
+  ('kubie', nix_kubie),
+  ('kubo', nix_kubo),
+  ('kubo-migrator', nix_kubo_migrator),
+  ('kulala-core', nix_kulala_core),
+  ('kulala-fmt', nix_kulala_fmt),
+  ('kuma', nix_kuma),
+  ('kuma-dp', nix_kuma_dp),
+  ('kuma-experimental', nix_kuma_experimental),
+  ('kumactl', nix_kumactl),
+  ('kuna', nix_kuna),
   ('kunitconversion', nix_kunitconversion),
+  ('kupfer', nix_kupfer),
+  ('kuro', nix_kuro),
+  ('kurve', nix_kurve),
   ('kuserfeedback', nix_kuserfeedback),
   ('kustomize', nix_kustomize),
+  ('kustomize-lint', nix_kustomize_lint),
+  ('kustomize-sops', nix_kustomize_sops),
+  ('kustomize_3', nix_kustomize_3),
+  ('kustomize_4', nix_kustomize_4),
+  ('kuttl', nix_kuttl),
+  ('kuyen-icons', nix_kuyen_icons),
   ('kvazaar', nix_kvazaar),
   ('kwallet', nix_kwallet),
   ('kwayland', nix_kwayland),

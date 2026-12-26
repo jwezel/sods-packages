@@ -81750,11 +81750,104 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kubexhunt"
   },
+  "kubexit": {
+    "attr": "kubexit",
+    "module": "nix_kubexit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubexit"
+  },
+  "kubexporter": {
+    "attr": "kubexporter",
+    "module": "nix_kubexporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubexporter"
+  },
+  "kubie": {
+    "attr": "kubie",
+    "module": "nix_kubie",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubie"
+  },
+  "kubo": {
+    "attr": "kubo",
+    "module": "nix_kubo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubo"
+  },
+  "kubo-migrator": {
+    "aliases": [
+      "kubo-migrator-unwrapped"
+    ],
+    "attr": "kubo-migrator",
+    "module": "nix_kubo_migrator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kubo_migrator"
+  },
+  "kulala-core": {
+    "attr": "kulala-core",
+    "module": "nix_kulala_core",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kulala_core"
+  },
+  "kulala-fmt": {
+    "attr": "kulala-fmt",
+    "module": "nix_kulala_fmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kulala_fmt"
+  },
+  "kuma": {
+    "attr": "kuma",
+    "module": "nix_kuma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kuma"
+  },
+  "kuma-dp": {
+    "attr": "kuma-dp",
+    "module": "nix_kuma_dp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kuma_dp"
+  },
+  "kuma-experimental": {
+    "attr": "kuma-experimental",
+    "module": "nix_kuma_experimental",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kuma_experimental"
+  },
+  "kumactl": {
+    "attr": "kumactl",
+    "module": "nix_kumactl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kumactl"
+  },
+  "kuna": {
+    "attr": "kuna",
+    "module": "nix_kuna",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kuna"
+  },
   "kunitconversion": {
     "attr": "dependency:/nix/store/3y5xhl8ydrbvjp0xj2invc5zaj2ii3cr-kunitconversion-6.33.0.drv",
     "module": "nix_kunitconversion",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kunitconversion"
+  },
+  "kupfer": {
+    "attr": "kupfer",
+    "module": "nix_kupfer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kupfer"
+  },
+  "kuro": {
+    "attr": "kuro",
+    "module": "nix_kuro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kuro"
+  },
+  "kurve": {
+    "attr": "kurve",
+    "module": "nix_kurve",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kurve"
   },
   "kuserfeedback": {
     "attr": "dependency:/nix/store/k4lxg1zh97yx5dw71jp584jai0w8hj9h-kuserfeedback-6.33.0.drv",
@@ -81763,10 +81856,46 @@
     "variable": "nix_kuserfeedback"
   },
   "kustomize": {
-    "attr": "dependency:/nix/store/9phwnaa16y77hcb6pp820ka8zjha71zs-kustomize-5.8.3.drv",
+    "attr": "kustomize",
     "module": "nix_kustomize",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kustomize"
+  },
+  "kustomize-lint": {
+    "attr": "kustomize-lint",
+    "module": "nix_kustomize_lint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kustomize_lint"
+  },
+  "kustomize-sops": {
+    "attr": "kustomize-sops",
+    "module": "nix_kustomize_sops",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kustomize_sops"
+  },
+  "kustomize_3": {
+    "attr": "kustomize_3",
+    "module": "nix_kustomize_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kustomize_3"
+  },
+  "kustomize_4": {
+    "attr": "kustomize_4",
+    "module": "nix_kustomize_4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kustomize_4"
+  },
+  "kuttl": {
+    "attr": "kuttl",
+    "module": "nix_kuttl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kuttl"
+  },
+  "kuyen-icons": {
+    "attr": "kuyen-icons",
+    "module": "nix_kuyen_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kuyen_icons"
   },
   "kvazaar": {
     "attr": "dependency:/nix/store/4sdx5fp28pagn2wf3mjarpn6vs6szsz5-kvazaar-2.3.2.drv",
