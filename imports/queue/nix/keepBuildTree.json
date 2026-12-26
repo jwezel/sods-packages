@@ -1,0 +1,51 @@
+{
+  "attr": "keepBuildTree",
+  "error": "keep-build-tree-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "keep-build-tree-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/jw80m73svx2k3y4x1nvi1yr73b91zqg3-keep-build-tree-hook.drv": {
+        "attr": "keep-build-tree-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/jw80m73svx2k3y4x1nvi1yr73b91zqg3-keep-build-tree-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "keep-build-tree-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "keep-build-tree-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/jw80m73svx2k3y4x1nvi1yr73b91zqg3-keep-build-tree-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "keep-build-tree-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "keep-build-tree-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

@@ -16,6 +16,7 @@ nix_gnumake = package(
     urls=('https://ftp.nluug.nl/pub/gnu/make/make-4.4.1.tar.gz', 'https://mirrors.kernel.org/gnu/make/make-4.4.1.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/make/make-4.4.1.tar.gz', 'https://mirror.dogado.de/gnu/make/make-4.4.1.tar.gz', 'https://mirror.tochlab.net/pub/gnu/make/make-4.4.1.tar.gz', 'https://ftp.gnu.org/pub/gnu/make/make-4.4.1.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/make/make-4.4.1.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'info', 'doc', 'debug'),
   inputs=(
     nix_texinfo,

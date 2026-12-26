@@ -11347,6 +11347,7 @@ from sods_packages.imported.nix_hosts_bl import nix_hosts_bl
 from sods_packages.imported.nix_hostsblock import nix_hostsblock
 from sods_packages.imported.nix_hot_resize import nix_hot_resize
 from sods_packages.imported.nix_hotdoc import nix_hotdoc
+from sods_packages.imported.nix_hotkey_manager_linux import nix_hotkey_manager_linux
 from sods_packages.imported.nix_hotpatch import nix_hotpatch
 from sods_packages.imported.nix_hotspot import nix_hotspot
 from sods_packages.imported.nix_hottext import nix_hottext
@@ -12817,8 +12818,27 @@ from sods_packages.imported.nix_kdsoap_ws_discovery_client import nix_kdsoap_ws_
 from sods_packages.imported.nix_ke import nix_ke
 from sods_packages.imported.nix_kea import nix_kea
 from sods_packages.imported.nix_keama import nix_keama
+from sods_packages.imported.nix_keeagent import nix_keeagent
 from sods_packages.imported.nix_keedump import nix_keedump
+from sods_packages.imported.nix_keep_sorted import nix_keep_sorted
+from sods_packages.imported.nix_keepalived import nix_keepalived
+from sods_packages.imported.nix_keepass import nix_keepass
+from sods_packages.imported.nix_keepass_charactercopy import nix_keepass_charactercopy
+from sods_packages.imported.nix_keepass_diff import nix_keepass_diff
+from sods_packages.imported.nix_keepass_keetraytotp import nix_keepass_keetraytotp
+from sods_packages.imported.nix_keepass_qrcodeview import nix_keepass_qrcodeview
+from sods_packages.imported.nix_keepasshttp import nix_keepasshttp
+from sods_packages.imported.nix_keepassrpc import nix_keepassrpc
+from sods_packages.imported.nix_keepassxc import nix_keepassxc
+from sods_packages.imported.nix_keepassxc_go import nix_keepassxc_go
+from sods_packages.imported.nix_keeper_commander import nix_keeper_commander
+from sods_packages.imported.nix_keeperrl import nix_keeperrl
 from sods_packages.imported.nix_keepkey import nix_keepkey
+from sods_packages.imported.nix_keepmenu import nix_keepmenu
+from sods_packages.imported.nix_keepwn import nix_keepwn
+from sods_packages.imported.nix_keifu import nix_keifu
+from sods_packages.imported.nix_kelivo import nix_kelivo
+from sods_packages.imported.nix_kemai import nix_kemai
 from sods_packages.imported.nix_kepubify import nix_kepubify
 from sods_packages.imported.nix_kexec_tools import nix_kexec_tools
 from sods_packages.imported.nix_keybinder3 import nix_keybinder3
@@ -14334,6 +14354,7 @@ from sods_packages.imported.nix_ostree import nix_ostree
 from sods_packages.imported.nix_otf2 import nix_otf2
 from sods_packages.imported.nix_otf2bdf import nix_otf2bdf
 from sods_packages.imported.nix_otoml import nix_otoml
+from sods_packages.imported.nix_otpkeyprov import nix_otpkeyprov
 from sods_packages.imported.nix_otr import nix_otr
 from sods_packages.imported.nix_ots_python import nix_ots_python
 from sods_packages.imported.nix_ounit2 import nix_ounit2
@@ -15484,6 +15505,7 @@ from sods_packages.imported.nix_sqlite_connector_odbc import nix_sqlite_connecto
 from sods_packages.imported.nix_sqlite_net_pcl import nix_sqlite_net_pcl
 from sods_packages.imported.nix_sqlite_simple import nix_sqlite_simple
 from sods_packages.imported.nix_sqlite3 import nix_sqlite3
+from sods_packages.imported.nix_sqlite3_3_5_2 import nix_sqlite3_3_5_2
 from sods_packages.imported.nix_sqlite3_3_9_2 import nix_sqlite3_3_9_2
 from sods_packages.imported.nix_sqlite3_flutter_libs import nix_sqlite3_flutter_libs
 from sods_packages.imported.nix_sqlite_orm import nix_sqlite_orm
@@ -15539,6 +15561,7 @@ from sods_packages.imported.nix_suil import nix_suil
 from sods_packages.imported.nix_suitesparse import nix_suitesparse
 from sods_packages.imported.nix_sundials import nix_sundials
 from sods_packages.imported.nix_super_collections import nix_super_collections
+from sods_packages.imported.nix_super_native_extensions import nix_super_native_extensions
 from sods_packages.imported.nix_supercollider import nix_supercollider
 from sods_packages.imported.nix_superlu import nix_superlu
 from sods_packages.imported.nix_superlu_dist import nix_superlu_dist
@@ -27663,6 +27686,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hostsblock', nix_hostsblock),
   ('hot-resize', nix_hot_resize),
   ('hotdoc', nix_hotdoc),
+  ('hotkey_manager_linux', nix_hotkey_manager_linux),
   ('hotpatch', nix_hotpatch),
   ('hotspot', nix_hotspot),
   ('hottext', nix_hottext),
@@ -29133,8 +29157,27 @@ PACKAGES: Map[str, Package] = Map([
   ('ke', nix_ke),
   ('kea', nix_kea),
   ('keama', nix_keama),
+  ('keeagent', nix_keeagent),
   ('keedump', nix_keedump),
+  ('keep-sorted', nix_keep_sorted),
+  ('keepalived', nix_keepalived),
+  ('keepass', nix_keepass),
+  ('keepass-charactercopy', nix_keepass_charactercopy),
+  ('keepass-diff', nix_keepass_diff),
+  ('keepass-keetraytotp', nix_keepass_keetraytotp),
+  ('keepass-qrcodeview', nix_keepass_qrcodeview),
+  ('keepasshttp', nix_keepasshttp),
+  ('keepassrpc', nix_keepassrpc),
+  ('keepassxc', nix_keepassxc),
+  ('keepassxc-go', nix_keepassxc_go),
+  ('keeper-commander', nix_keeper_commander),
+  ('keeperrl', nix_keeperrl),
   ('keepkey', nix_keepkey),
+  ('keepmenu', nix_keepmenu),
+  ('keepwn', nix_keepwn),
+  ('keifu', nix_keifu),
+  ('kelivo', nix_kelivo),
+  ('kemai', nix_kemai),
   ('kepubify', nix_kepubify),
   ('kexec-tools', nix_kexec_tools),
   ('keybinder3', nix_keybinder3),
@@ -30650,6 +30693,7 @@ PACKAGES: Map[str, Package] = Map([
   ('otf2', nix_otf2),
   ('otf2bdf', nix_otf2bdf),
   ('otoml', nix_otoml),
+  ('otpkeyprov', nix_otpkeyprov),
   ('otr', nix_otr),
   ('ots-python', nix_ots_python),
   ('ounit2', nix_ounit2),
@@ -31800,6 +31844,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sqlite-net-pcl', nix_sqlite_net_pcl),
   ('sqlite-simple', nix_sqlite_simple),
   ('sqlite3', nix_sqlite3),
+  ('sqlite3-3.5.2', nix_sqlite3_3_5_2),
   ('sqlite3-3.9.2', nix_sqlite3_3_9_2),
   ('sqlite3_flutter_libs', nix_sqlite3_flutter_libs),
   ('sqlite_orm', nix_sqlite_orm),
@@ -31855,6 +31900,7 @@ PACKAGES: Map[str, Package] = Map([
   ('suitesparse', nix_suitesparse),
   ('sundials', nix_sundials),
   ('super-collections', nix_super_collections),
+  ('super_native_extensions', nix_super_native_extensions),
   ('supercollider', nix_supercollider),
   ('superlu', nix_superlu),
   ('superlu_dist', nix_superlu_dist),

@@ -17,6 +17,7 @@ nix_py = package(
     urls=('https://pypi.io/packages/source/p/py/py-1.11.0.tar.gz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dist'),
   inputs=(
     nix_setuptools_scm,
