@@ -13631,8 +13631,28 @@ from sods_packages.imported.nix_ldid import nix_ldid
 from sods_packages.imported.nix_ldid_procursus import nix_ldid_procursus
 from sods_packages.imported.nix_ldm import nix_ldm
 from sods_packages.imported.nix_ldmtool import nix_ldmtool
+from sods_packages.imported.nix_ldmud import nix_ldmud
 from sods_packages.imported.nix_ldns import nix_ldns
+from sods_packages.imported.nix_ldproxy import nix_ldproxy
+from sods_packages.imported.nix_ldtk import nix_ldtk
+from sods_packages.imported.nix_leaf_markdown_viewer import nix_leaf_markdown_viewer
+from sods_packages.imported.nix_leafnode import nix_leafnode
+from sods_packages.imported.nix_league_gothic import nix_league_gothic
+from sods_packages.imported.nix_league_mono import nix_league_mono
+from sods_packages.imported.nix_league_script_number_one import nix_league_script_number_one
+from sods_packages.imported.nix_league_spartan import nix_league_spartan
+from sods_packages.imported.nix_lean_lsp_mcp import nix_lean_lsp_mcp
+from sods_packages.imported.nix_lean4 import nix_lean4
+from sods_packages.imported.nix_leanblueprint import nix_leanblueprint
+from sods_packages.imported.nix_leangz import nix_leangz
+from sods_packages.imported.nix_leanify import nix_leanify
+from sods_packages.imported.nix_leaps import nix_leaps
+from sods_packages.imported.nix_learn6502 import nix_learn6502
 from sods_packages.imported.nix_leatherman import nix_leatherman
+from sods_packages.imported.nix_leaves import nix_leaves
+from sods_packages.imported.nix_leddy import nix_leddy
+from sods_packages.imported.nix_ledfx import nix_ledfx
+from sods_packages.imported.nix_ledger import nix_ledger
 from sods_packages.imported.nix_ledger_bitcoin import nix_ledger_bitcoin
 from sods_packages.imported.nix_ledgercomm import nix_ledgercomm
 from sods_packages.imported.nix_ledit import nix_ledit
@@ -30742,8 +30762,28 @@ PACKAGES: Map[str, Package] = Map([
   ('ldid-procursus', nix_ldid_procursus),
   ('ldm', nix_ldm),
   ('ldmtool', nix_ldmtool),
+  ('ldmud', nix_ldmud),
   ('ldns', nix_ldns),
+  ('ldproxy', nix_ldproxy),
+  ('ldtk', nix_ldtk),
+  ('leaf-markdown-viewer', nix_leaf_markdown_viewer),
+  ('leafnode', nix_leafnode),
+  ('league-gothic', nix_league_gothic),
+  ('league-mono', nix_league_mono),
+  ('league-script-number-one', nix_league_script_number_one),
+  ('league-spartan', nix_league_spartan),
+  ('lean-lsp-mcp', nix_lean_lsp_mcp),
+  ('lean4', nix_lean4),
+  ('leanblueprint', nix_leanblueprint),
+  ('leangz', nix_leangz),
+  ('leanify', nix_leanify),
+  ('leaps', nix_leaps),
+  ('learn6502', nix_learn6502),
   ('leatherman', nix_leatherman),
+  ('leaves', nix_leaves),
+  ('leddy', nix_leddy),
+  ('ledfx', nix_ledfx),
+  ('ledger', nix_ledger),
   ('ledger-bitcoin', nix_ledger_bitcoin),
   ('ledgercomm', nix_ledgercomm),
   ('ledit', nix_ledit),

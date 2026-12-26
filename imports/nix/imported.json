@@ -83586,17 +83586,140 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ldmtool"
   },
+  "ldmud": {
+    "aliases": [
+      "ldmud-full"
+    ],
+    "attr": "ldmud",
+    "module": "nix_ldmud",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldmud"
+  },
   "ldns": {
-    "attr": "dependency:/nix/store/i7hksgprxswh7gnv4b2acrgfpy7iw8p3-ldns-1.9.2.drv",
+    "attr": "ldns",
     "module": "nix_ldns",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ldns"
   },
+  "ldproxy": {
+    "attr": "ldproxy",
+    "module": "nix_ldproxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldproxy"
+  },
+  "ldtk": {
+    "attr": "ldtk",
+    "module": "nix_ldtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ldtk"
+  },
+  "leaf-markdown-viewer": {
+    "attr": "leaf-markdown-viewer",
+    "module": "nix_leaf_markdown_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leaf_markdown_viewer"
+  },
+  "leafnode": {
+    "attr": "leafnode1",
+    "module": "nix_leafnode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leafnode"
+  },
+  "league-gothic": {
+    "attr": "league-gothic",
+    "module": "nix_league_gothic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_league_gothic"
+  },
+  "league-mono": {
+    "attr": "league-mono",
+    "module": "nix_league_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_league_mono"
+  },
+  "league-script-number-one": {
+    "attr": "league-script-number-one",
+    "module": "nix_league_script_number_one",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_league_script_number_one"
+  },
+  "league-spartan": {
+    "attr": "league-spartan",
+    "module": "nix_league_spartan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_league_spartan"
+  },
+  "lean-lsp-mcp": {
+    "attr": "lean-lsp-mcp",
+    "module": "nix_lean_lsp_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lean_lsp_mcp"
+  },
+  "lean4": {
+    "attr": "lean4",
+    "module": "nix_lean4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lean4"
+  },
+  "leanblueprint": {
+    "attr": "leanblueprint",
+    "module": "nix_leanblueprint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leanblueprint"
+  },
+  "leangz": {
+    "attr": "leangz",
+    "module": "nix_leangz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leangz"
+  },
+  "leanify": {
+    "attr": "leanify",
+    "module": "nix_leanify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leanify"
+  },
+  "leaps": {
+    "attr": "leaps",
+    "module": "nix_leaps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leaps"
+  },
+  "learn6502": {
+    "attr": "learn6502",
+    "module": "nix_learn6502",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_learn6502"
+  },
   "leatherman": {
-    "attr": "dependency:/nix/store/dqql74lc03jwn93ywvj53kbxjk6c8gl4-leatherman-1.12.13.drv",
+    "attr": "leatherman",
     "module": "nix_leatherman",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_leatherman"
+  },
+  "leaves": {
+    "attr": "leaves",
+    "module": "nix_leaves",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leaves"
+  },
+  "leddy": {
+    "attr": "leddy",
+    "module": "nix_leddy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leddy"
+  },
+  "ledfx": {
+    "attr": "ledfx",
+    "module": "nix_ledfx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ledfx"
+  },
+  "ledger": {
+    "attr": "ledger",
+    "module": "nix_ledger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ledger"
   },
   "ledger-bitcoin": {
     "attr": "dependency:/nix/store/samf6k77lkvhz0ifwd6p8c4l2jp3l1yl-python3.14-ledger-bitcoin-0.4.1.drv",
