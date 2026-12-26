@@ -72016,6 +72016,132 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_intel_media_sdk"
   },
+  "intel-npu-driver": {
+    "attr": "intel-npu-driver",
+    "module": "nix_intel_npu_driver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_npu_driver"
+  },
+  "intel-ocl": {
+    "attr": "intel-ocl",
+    "module": "nix_intel_ocl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_ocl"
+  },
+  "intel-one-mono": {
+    "attr": "intel-one-mono",
+    "module": "nix_intel_one_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_one_mono"
+  },
+  "intel-oneapi-toolkit": {
+    "attr": "intel-oneapi-toolkit",
+    "module": "nix_intel_oneapi_toolkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_oneapi_toolkit"
+  },
+  "intel-undervolt": {
+    "attr": "intel-undervolt",
+    "module": "nix_intel_undervolt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_undervolt"
+  },
+  "intel-vaapi-driver": {
+    "attr": "intel-vaapi-driver",
+    "module": "nix_intel_vaapi_driver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intel_vaapi_driver"
+  },
+  "intelephense": {
+    "attr": "intelephense",
+    "module": "nix_intelephense",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intelephense"
+  },
+  "intelli-shell": {
+    "attr": "intelli-shell",
+    "module": "nix_intelli_shell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intelli_shell"
+  },
+  "intellij-idea": {
+    "attr": "intellij-idea",
+    "module": "nix_intellij_idea",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intellij_idea"
+  },
+  "intellij-idea-oss": {
+    "attr": "intellij-idea-oss",
+    "module": "nix_intellij_idea_oss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intellij_idea_oss"
+  },
+  "intelmetool": {
+    "attr": "intelmetool",
+    "module": "nix_intelmetool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intelmetool"
+  },
+  "intelp2m": {
+    "attr": "intelp2m",
+    "module": "nix_intelp2m",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intelp2m"
+  },
+  "inteltool": {
+    "attr": "inteltool",
+    "module": "nix_inteltool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_inteltool"
+  },
+  "intensity-normalization": {
+    "attr": "intensity-normalization",
+    "module": "nix_intensity_normalization",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intensity_normalization"
+  },
+  "intentrace": {
+    "attr": "intentrace",
+    "module": "nix_intentrace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intentrace"
+  },
+  "inter": {
+    "attr": "inter",
+    "module": "nix_inter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_inter"
+  },
+  "inter-alia": {
+    "attr": "inter-alia",
+    "module": "nix_inter_alia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_inter_alia"
+  },
+  "interactive-html-bom": {
+    "attr": "interactive-html-bom",
+    "module": "nix_interactive_html_bom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_interactive_html_bom"
+  },
+  "interactive-html-bom-inti-cmnb": {
+    "attr": "interactive-html-bom-inti-cmnb",
+    "module": "nix_interactive_html_bom_inti_cmnb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_interactive_html_bom_inti_cmnb"
+  },
+  "interactsh": {
+    "attr": "interactsh",
+    "module": "nix_interactsh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_interactsh"
+  },
+  "intercal": {
+    "attr": "intercal",
+    "module": "nix_intercal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_intercal"
+  },
   "interpolate": {
     "attr": "dependency:/nix/store/2ycjvc34209hymh0ks2d767il4qx0275-interpolate-0.2.1.drv",
     "module": "nix_interpolate",
@@ -72129,6 +72255,12 @@
     "module": "nix_iputils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_iputils"
+  },
+  "ipw2200-firmware": {
+    "attr": "intel2200BGFirmware",
+    "module": "nix_ipw2200_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipw2200_firmware"
   },
   "ipykernel": {
     "attr": "dependency:/nix/store/mkkb43zkd4sd19yf3n1jz4xn5a32lgdj-python3.14-ipykernel-7.3.0.drv",
@@ -77370,6 +77502,12 @@
     "module": "nix_llama_cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_llama_cpp"
+  },
+  "lldb": {
+    "attr": "dependency:/nix/store/x9nnn5j5mkplnc20b2h4p9rlc1vrx5zr-lldb-21.1.8.drv",
+    "module": "nix_lldb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lldb"
   },
   "llhttp": {
     "attr": "dependency:/nix/store/b81icg0b2vsq68w4q14661b185qbj5a9-llhttp-9.4.4.drv",

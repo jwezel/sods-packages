@@ -11751,6 +11751,27 @@ from sods_packages.imported.nix_intel_llvm import nix_intel_llvm
 from sods_packages.imported.nix_intel_lpmd import nix_intel_lpmd
 from sods_packages.imported.nix_intel_media_driver import nix_intel_media_driver
 from sods_packages.imported.nix_intel_media_sdk import nix_intel_media_sdk
+from sods_packages.imported.nix_intel_npu_driver import nix_intel_npu_driver
+from sods_packages.imported.nix_intel_ocl import nix_intel_ocl
+from sods_packages.imported.nix_intel_one_mono import nix_intel_one_mono
+from sods_packages.imported.nix_intel_oneapi_toolkit import nix_intel_oneapi_toolkit
+from sods_packages.imported.nix_intel_undervolt import nix_intel_undervolt
+from sods_packages.imported.nix_intel_vaapi_driver import nix_intel_vaapi_driver
+from sods_packages.imported.nix_intelephense import nix_intelephense
+from sods_packages.imported.nix_intelli_shell import nix_intelli_shell
+from sods_packages.imported.nix_intellij_idea import nix_intellij_idea
+from sods_packages.imported.nix_intellij_idea_oss import nix_intellij_idea_oss
+from sods_packages.imported.nix_intelmetool import nix_intelmetool
+from sods_packages.imported.nix_intelp2m import nix_intelp2m
+from sods_packages.imported.nix_inteltool import nix_inteltool
+from sods_packages.imported.nix_intensity_normalization import nix_intensity_normalization
+from sods_packages.imported.nix_intentrace import nix_intentrace
+from sods_packages.imported.nix_inter import nix_inter
+from sods_packages.imported.nix_inter_alia import nix_inter_alia
+from sods_packages.imported.nix_interactive_html_bom import nix_interactive_html_bom
+from sods_packages.imported.nix_interactive_html_bom_inti_cmnb import nix_interactive_html_bom_inti_cmnb
+from sods_packages.imported.nix_interactsh import nix_interactsh
+from sods_packages.imported.nix_intercal import nix_intercal
 from sods_packages.imported.nix_interpolate import nix_interpolate
 from sods_packages.imported.nix_intltool import nix_intltool
 from sods_packages.imported.nix_invariant import nix_invariant
@@ -11770,6 +11791,7 @@ from sods_packages.imported.nix_ipscan import nix_ipscan
 from sods_packages.imported.nix_ipset import nix_ipset
 from sods_packages.imported.nix_iptables import nix_iptables
 from sods_packages.imported.nix_iputils import nix_iputils
+from sods_packages.imported.nix_ipw2200_firmware import nix_ipw2200_firmware
 from sods_packages.imported.nix_ipykernel import nix_ipykernel
 from sods_packages.imported.nix_ipynb import nix_ipynb
 from sods_packages.imported.nix_ipython import nix_ipython
@@ -12643,6 +12665,7 @@ from sods_packages.imported.nix_littleutils import nix_littleutils
 from sods_packages.imported.nix_live555 import nix_live555
 from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
 from sods_packages.imported.nix_llama_cpp import nix_llama_cpp
+from sods_packages.imported.nix_lldb import nix_lldb
 from sods_packages.imported.nix_llhttp import nix_llhttp
 from sods_packages.imported.nix_llvm import nix_llvm
 from sods_packages.imported.nix_llvm_19_1_7 import nix_llvm_19_1_7
@@ -27017,6 +27040,27 @@ PACKAGES: Map[str, Package] = Map([
   ('intel-lpmd', nix_intel_lpmd),
   ('intel-media-driver', nix_intel_media_driver),
   ('intel-media-sdk', nix_intel_media_sdk),
+  ('intel-npu-driver', nix_intel_npu_driver),
+  ('intel-ocl', nix_intel_ocl),
+  ('intel-one-mono', nix_intel_one_mono),
+  ('intel-oneapi-toolkit', nix_intel_oneapi_toolkit),
+  ('intel-undervolt', nix_intel_undervolt),
+  ('intel-vaapi-driver', nix_intel_vaapi_driver),
+  ('intelephense', nix_intelephense),
+  ('intelli-shell', nix_intelli_shell),
+  ('intellij-idea', nix_intellij_idea),
+  ('intellij-idea-oss', nix_intellij_idea_oss),
+  ('intelmetool', nix_intelmetool),
+  ('intelp2m', nix_intelp2m),
+  ('inteltool', nix_inteltool),
+  ('intensity-normalization', nix_intensity_normalization),
+  ('intentrace', nix_intentrace),
+  ('inter', nix_inter),
+  ('inter-alia', nix_inter_alia),
+  ('interactive-html-bom', nix_interactive_html_bom),
+  ('interactive-html-bom-inti-cmnb', nix_interactive_html_bom_inti_cmnb),
+  ('interactsh', nix_interactsh),
+  ('intercal', nix_intercal),
   ('interpolate', nix_interpolate),
   ('intltool', nix_intltool),
   ('invariant', nix_invariant),
@@ -27036,6 +27080,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ipset', nix_ipset),
   ('iptables', nix_iptables),
   ('iputils', nix_iputils),
+  ('ipw2200-firmware', nix_ipw2200_firmware),
   ('ipykernel', nix_ipykernel),
   ('ipynb', nix_ipynb),
   ('ipython', nix_ipython),
@@ -27909,6 +27954,7 @@ PACKAGES: Map[str, Package] = Map([
   ('live555', nix_live555),
   ('lksctp-tools', nix_lksctp_tools),
   ('llama-cpp', nix_llama_cpp),
+  ('lldb', nix_lldb),
   ('llhttp', nix_llhttp),
   ('llvm', nix_llvm),
   ('llvm-19.1.7', nix_llvm_19_1_7),
