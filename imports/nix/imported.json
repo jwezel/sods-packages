@@ -35514,6 +35514,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_crystal"
   },
+  "crystal-1.20.3": {
+    "attr": "dependency:/nix/store/sm70xz7811l2kjzyk8bz155lzjwsfysk-crystal-1.20.3.drv",
+    "module": "nix_crystal_1_20_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_crystal_1_20_3"
+  },
   "crystal-binary": {
     "attr": "dependency:/nix/store/3bln4fwvphplz33v3q1hfgp49h08lhni-crystal-binary-1.10.1.drv",
     "module": "nix_crystal_binary",
@@ -58143,7 +58149,8 @@
   "glibc": {
     "aliases": [
       "getconf",
-      "getent"
+      "getent",
+      "iconv"
     ],
     "attr": "glibc",
     "module": "nix_glibc",
@@ -69547,25 +69554,127 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_icingaweb2_ipl"
   },
+  "icingaweb2-thirdparty": {
+    "attr": "icingaweb2-thirdparty",
+    "module": "nix_icingaweb2_thirdparty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icingaweb2_thirdparty"
+  },
+  "icloudpd": {
+    "attr": "icloudpd",
+    "module": "nix_icloudpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icloudpd"
+  },
+  "icm": {
+    "attr": "icm",
+    "module": "nix_icm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icm"
+  },
   "icmake": {
-    "attr": "dependency:/nix/store/h1avln0l07b6czf3jnkh7mhww9yr3p4f-icmake-9.03.01.drv",
+    "attr": "icmake",
     "module": "nix_icmake",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_icmake"
   },
+  "icnsify": {
+    "attr": "icnsify",
+    "module": "nix_icnsify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icnsify"
+  },
+  "ico": {
+    "attr": "ico",
+    "module": "nix_ico",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ico"
+  },
   "icoextract": {
-    "attr": "dependency:/nix/store/hinzklj48q7r8dlx4n4rnrhza81bn4zk-icoextract-0.3.1.drv",
+    "attr": "icoextract",
     "module": "nix_icoextract",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_icoextract"
   },
+  "icomoon-feather": {
+    "attr": "icomoon-feather",
+    "module": "nix_icomoon_feather",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icomoon_feather"
+  },
+  "icon-lang": {
+    "attr": "icon-lang",
+    "module": "nix_icon_lang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icon_lang"
+  },
+  "icon-library": {
+    "attr": "icon-library",
+    "module": "nix_icon_library",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icon_library"
+  },
+  "icon-naming-utils": {
+    "attr": "iconnamingutils",
+    "module": "nix_icon_naming_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icon_naming_utils"
+  },
+  "icon-slicer": {
+    "attr": "icon-slicer",
+    "module": "nix_icon_slicer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icon_slicer"
+  },
+  "iconic": {
+    "attr": "iconic",
+    "module": "nix_iconic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iconic"
+  },
+  "iconpack-jade": {
+    "attr": "iconpack-jade",
+    "module": "nix_iconpack_jade",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iconpack_jade"
+  },
+  "iconpack-obsidian": {
+    "attr": "iconpack-obsidian",
+    "module": "nix_iconpack_obsidian",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_iconpack_obsidian"
+  },
   "icoutils": {
-    "attr": "dependency:/nix/store/fy3mh51zapviybkfxl25b2wxvnl625vx-icoutils-0.32.3.drv",
+    "attr": "icoutils",
     "module": "nix_icoutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_icoutils"
   },
+  "icr": {
+    "attr": "icr",
+    "module": "nix_icr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icr"
+  },
+  "ics-query": {
+    "attr": "ics-query",
+    "module": "nix_ics_query",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ics_query"
+  },
+  "ictree": {
+    "attr": "ictree",
+    "module": "nix_ictree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ictree"
+  },
   "icu4c": {
+    "aliases": [
+      "icu",
+      "icu60",
+      "icu63",
+      "icu64"
+    ],
     "attr": "dependency:/nix/store/bkybxsbl7z2a0wjdzcp4dp4n629dp7rs-icu4c-78.3.drv",
     "module": "nix_icu4c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",

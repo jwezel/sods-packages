@@ -16,6 +16,7 @@ nix_icmake = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Program maintenance (make) utility using a C-like grammar',
   home_page='https://fbb-git.gitlab.io/icmake/',

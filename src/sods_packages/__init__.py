@@ -5841,6 +5841,7 @@ from sods_packages.imported.nix_cryptoverif import nix_cryptoverif
 from sods_packages.imported.nix_cryptpad import nix_cryptpad
 from sods_packages.imported.nix_cryptsetup import nix_cryptsetup
 from sods_packages.imported.nix_crystal import nix_crystal
+from sods_packages.imported.nix_crystal_1_20_3 import nix_crystal_1_20_3
 from sods_packages.imported.nix_crystal_binary import nix_crystal_binary
 from sods_packages.imported.nix_crystal_dock import nix_crystal_dock
 from sods_packages.imported.nix_crystal2nix import nix_crystal2nix
@@ -11347,9 +11348,25 @@ from sods_packages.imported.nix_icinga2 import nix_icinga2
 from sods_packages.imported.nix_icinga2_agent import nix_icinga2_agent
 from sods_packages.imported.nix_icingaweb2 import nix_icingaweb2
 from sods_packages.imported.nix_icingaweb2_ipl import nix_icingaweb2_ipl
+from sods_packages.imported.nix_icingaweb2_thirdparty import nix_icingaweb2_thirdparty
+from sods_packages.imported.nix_icloudpd import nix_icloudpd
+from sods_packages.imported.nix_icm import nix_icm
 from sods_packages.imported.nix_icmake import nix_icmake
+from sods_packages.imported.nix_icnsify import nix_icnsify
+from sods_packages.imported.nix_ico import nix_ico
 from sods_packages.imported.nix_icoextract import nix_icoextract
+from sods_packages.imported.nix_icomoon_feather import nix_icomoon_feather
+from sods_packages.imported.nix_icon_lang import nix_icon_lang
+from sods_packages.imported.nix_icon_library import nix_icon_library
+from sods_packages.imported.nix_icon_naming_utils import nix_icon_naming_utils
+from sods_packages.imported.nix_icon_slicer import nix_icon_slicer
+from sods_packages.imported.nix_iconic import nix_iconic
+from sods_packages.imported.nix_iconpack_jade import nix_iconpack_jade
+from sods_packages.imported.nix_iconpack_obsidian import nix_iconpack_obsidian
 from sods_packages.imported.nix_icoutils import nix_icoutils
+from sods_packages.imported.nix_icr import nix_icr
+from sods_packages.imported.nix_ics_query import nix_ics_query
+from sods_packages.imported.nix_ictree import nix_ictree
 from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_icu4c_63_1 import nix_icu4c_63_1
 from sods_packages.imported.nix_icu4c_73_2 import nix_icu4c_73_2
@@ -20700,6 +20717,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cryptpad', nix_cryptpad),
   ('cryptsetup', nix_cryptsetup),
   ('crystal', nix_crystal),
+  ('crystal-1.20.3', nix_crystal_1_20_3),
   ('crystal-binary', nix_crystal_binary),
   ('crystal-dock', nix_crystal_dock),
   ('crystal2nix', nix_crystal2nix),
@@ -26206,9 +26224,25 @@ PACKAGES: Map[str, Package] = Map([
   ('icinga2-agent', nix_icinga2_agent),
   ('icingaweb2', nix_icingaweb2),
   ('icingaweb2-ipl', nix_icingaweb2_ipl),
+  ('icingaweb2-thirdparty', nix_icingaweb2_thirdparty),
+  ('icloudpd', nix_icloudpd),
+  ('icm', nix_icm),
   ('icmake', nix_icmake),
+  ('icnsify', nix_icnsify),
+  ('ico', nix_ico),
   ('icoextract', nix_icoextract),
+  ('icomoon-feather', nix_icomoon_feather),
+  ('icon-lang', nix_icon_lang),
+  ('icon-library', nix_icon_library),
+  ('icon-naming-utils', nix_icon_naming_utils),
+  ('icon-slicer', nix_icon_slicer),
+  ('iconic', nix_iconic),
+  ('iconpack-jade', nix_iconpack_jade),
+  ('iconpack-obsidian', nix_iconpack_obsidian),
   ('icoutils', nix_icoutils),
+  ('icr', nix_icr),
+  ('ics-query', nix_ics_query),
+  ('ictree', nix_ictree),
   ('icu4c', nix_icu4c),
   ('icu4c-63.1', nix_icu4c_63_1),
   ('icu4c-73.2', nix_icu4c_73_2),
