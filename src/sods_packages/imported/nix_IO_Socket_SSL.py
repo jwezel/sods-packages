@@ -18,6 +18,7 @@ nix_IO_Socket_SSL = package(
     urls=('https://cpan.perl.org/authors/id/S/SU/SULLR/IO-Socket-SSL-2.083.tar.gz', 'https://mirrors.kernel.org/CPAN/authors/id/S/SU/SULLR/IO-Socket-SSL-2.083.tar.gz', 'https://backpan.perl.org/authors/id/S/SU/SULLR/IO-Socket-SSL-2.083.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'devdoc'),
   inputs=(
     nix_perl,

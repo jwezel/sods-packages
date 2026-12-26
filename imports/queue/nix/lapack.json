@@ -1,0 +1,81 @@
+{
+  "attr": "lapack",
+  "error": "lapack: missing source metadata",
+  "metadata": {
+    "attr": "lapack",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/m6dxw0g57vbr4rl0iclx2vcj8d2920hb-lapack-3.drv": {
+        "attr": "lapack",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "openblas with just the LAPACK C and FORTRAN ABI",
+        "doCheck": false,
+        "drvPath": "/nix/store/m6dxw0g57vbr4rl0iclx2vcj8d2920hb-lapack-3.drv",
+        "homepage": "https://github.com/OpenMathLib/OpenBLAS",
+        "license": "BSD-3-Clause",
+        "name": "lapack-3",
+        "outputs": [
+          "out",
+          "dev"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "aarch64-darwin",
+          "aarch64-linux",
+          "armv6l-linux",
+          "armv7l-linux",
+          "i686-linux",
+          "loongarch64-linux",
+          "powerpc64-linux",
+          "powerpc64le-linux",
+          "riscv64-linux",
+          "s390x-linux",
+          "x86_64-freebsd",
+          "x86_64-linux",
+          "x86_64-windows"
+        ],
+        "pname": "lapack",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "3"
+      }
+    },
+    "description": "openblas with just the LAPACK C and FORTRAN ABI",
+    "doCheck": false,
+    "drvPath": "/nix/store/m6dxw0g57vbr4rl0iclx2vcj8d2920hb-lapack-3.drv",
+    "homepage": "https://github.com/OpenMathLib/OpenBLAS",
+    "license": "BSD-3-Clause",
+    "name": "lapack-3",
+    "outputs": [
+      "out",
+      "dev"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "aarch64-darwin",
+      "aarch64-linux",
+      "armv6l-linux",
+      "armv7l-linux",
+      "i686-linux",
+      "loongarch64-linux",
+      "powerpc64-linux",
+      "powerpc64le-linux",
+      "riscv64-linux",
+      "s390x-linux",
+      "x86_64-freebsd",
+      "x86_64-linux",
+      "x86_64-windows"
+    ],
+    "pname": "lapack",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "3"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
