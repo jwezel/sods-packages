@@ -62211,7 +62211,8 @@
     "aliases": [
       "getconf",
       "getent",
-      "iconv"
+      "iconv",
+      "libc"
     ],
     "attr": "glibc",
     "module": "nix_glibc",
@@ -85919,79 +85920,131 @@
     "variable": "nix_libburn"
   },
   "libbutl": {
-    "attr": "dependency:/nix/store/xw6s7js4r3q9hd77pdsvmlwgr8p4qwfn-libbutl-0.18.1.drv",
+    "attr": "libbutl",
     "module": "nix_libbutl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libbutl"
   },
   "libbytesize": {
-    "attr": "dependency:/nix/store/0zydij9xh7sv7dpdcgnl8jr8rd68fvx1-libbytesize-2.12.drv",
+    "attr": "libbytesize",
     "module": "nix_libbytesize",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libbytesize"
   },
+  "libc7zip": {
+    "attr": "libc7zip",
+    "module": "nix_libc7zip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libc7zip"
+  },
   "libcaca": {
-    "attr": "dependency:/nix/store/khdl9r35z1y82nxqpz7hxaw5yzchw3z7-libcaca-0.99.beta20.drv",
+    "attr": "libcaca",
     "module": "nix_libcaca",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcaca"
   },
   "libcacard": {
-    "attr": "dependency:/nix/store/fjic8jp242y1xv1asngv0k0lh8hgr9nh-libcacard-2.8.2.drv",
+    "attr": "libcacard",
     "module": "nix_libcacard",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcacard"
   },
   "libcamera": {
-    "attr": "dependency:/nix/store/772y1d96lx2ww8fby77d0mzgqacsdhz6-libcamera-0.8.0.drv",
+    "aliases": [
+      "libcamera-qcam"
+    ],
+    "attr": "libcamera",
     "module": "nix_libcamera",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcamera"
   },
   "libcanberra": {
-    "attr": "dependency:/nix/store/92alijmpcpfgq7wk2k3zxznisqwkg94v-libcanberra-0.30.drv",
+    "aliases": [
+      "libcanberra-gtk3",
+      "libcanberra_kde"
+    ],
+    "attr": "libcanberra",
     "module": "nix_libcanberra",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcanberra"
   },
+  "libcangjie": {
+    "attr": "libcangjie",
+    "module": "nix_libcangjie",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcangjie"
+  },
   "libcap": {
-    "attr": "dependency:/nix/store/fjr69ismmxndgjmh7r6f40vvpdaf3zyq-libcap-2.78.drv",
+    "attr": "libcap",
     "module": "nix_libcap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcap"
   },
   "libcap-ng": {
+    "aliases": [
+      "libcap_ng"
+    ],
     "attr": "dependency:/nix/store/5ia4whxcjh55qiij9br08a7fn3n84kcp-libcap-ng-0.9.6.drv",
     "module": "nix_libcap_ng",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcap_ng"
   },
+  "libcaption": {
+    "attr": "libcaption",
+    "module": "nix_libcaption",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcaption"
+  },
+  "libcardiacarrest": {
+    "attr": "libcardiacarrest",
+    "module": "nix_libcardiacarrest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcardiacarrest"
+  },
+  "libcava": {
+    "attr": "libcava",
+    "module": "nix_libcava",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcava"
+  },
   "libcbor": {
-    "attr": "dependency:/nix/store/dsjdaw1nhqvn6rmsyvwkdscnivvjjdjs-libcbor-0.14.1.drv",
+    "attr": "libcbor",
     "module": "nix_libcbor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcbor"
   },
   "libccd": {
-    "attr": "dependency:/nix/store/l5jdaf6q6n1i8rqf3km7wpb4gmml8kh4-libccd-2.1.drv",
+    "attr": "libccd",
     "module": "nix_libccd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libccd"
   },
   "libccp4": {
-    "attr": "dependency:/nix/store/clcf8kvcb1r4lr0im2yiy7xmz68awa09-libccp4-8.0.0.drv",
+    "attr": "libccp4",
     "module": "nix_libccp4",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libccp4"
   },
+  "libcdada": {
+    "attr": "libcdada",
+    "module": "nix_libcdada",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcdada"
+  },
+  "libcdaudio": {
+    "attr": "libcdaudio",
+    "module": "nix_libcdaudio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcdaudio"
+  },
   "libcddb": {
-    "attr": "dependency:/nix/store/k8206fjxxy52difvlwwdizasd92s3f6b-libcddb-1.3.2.drv",
+    "attr": "libcddb",
     "module": "nix_libcddb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcddb"
   },
   "libcdio": {
-    "attr": "dependency:/nix/store/ls0ky6x8h0464yih370v6q1n3kv4dmxm-libcdio-2.4.0.drv",
+    "attr": "libcdio",
     "module": "nix_libcdio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcdio"

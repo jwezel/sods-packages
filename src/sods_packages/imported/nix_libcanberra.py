@@ -8,7 +8,6 @@ from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_libvorbis import nix_libvorbis
 from sods_packages.imported.nix_gst_plugins_base import nix_gst_plugins_base
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
-from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_gstreamer import nix_gstreamer
 from sods_packages.imported.nix_libcap import nix_libcap
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
@@ -30,7 +29,6 @@ nix_libcanberra = package(
     nix_libvorbis,
     nix_gst_plugins_base,
     nix_libpulseaudio,
-    nix_gtk_3,
     nix_gstreamer,
     nix_libcap,
     nix_systemd_minimal_libs,

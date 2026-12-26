@@ -14,7 +14,7 @@ nix_libcap = package(
     name='libcap-2.78.tar.xz',
     sha256='04dvjv4jhcl14zgl2xc2gcyni2j6iq0znq4nggvcqcnr5xb1wqhd',
     url='https://cdn.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.78.tar.xz',
-    urls=('http://linux-kernel.uio.no/pub/linux/libs/security/linux-privs/libcap2/libcap-2.78.tar.xz',),
+    urls=('http://linux-kernel.uio.no/pub/linux/libs/security/linux-privs/libcap2/libcap-2.78.tar.xz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.78.tar.xz'),
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),

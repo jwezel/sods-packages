@@ -18,10 +18,8 @@ from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_libyaml import nix_libyaml
 from sods_packages.imported.nix_pybind11 import nix_pybind11
 from sods_packages.imported.nix_openssl import nix_openssl
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_ply import nix_ply
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libcamera = package(
   name='libcamera',
@@ -50,10 +48,8 @@ nix_libcamera = package(
     nix_libyaml,
     nix_pybind11,
     nix_openssl,
-    nix_meson,
     nix_ply,
     nix_python3,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Open source camera stack and framework for Linux, Android, and ChromeOS',

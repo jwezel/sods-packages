@@ -14016,15 +14016,22 @@ from sods_packages.imported.nix_libbtbb import nix_libbtbb
 from sods_packages.imported.nix_libburn import nix_libburn
 from sods_packages.imported.nix_libbutl import nix_libbutl
 from sods_packages.imported.nix_libbytesize import nix_libbytesize
+from sods_packages.imported.nix_libc7zip import nix_libc7zip
 from sods_packages.imported.nix_libcaca import nix_libcaca
 from sods_packages.imported.nix_libcacard import nix_libcacard
 from sods_packages.imported.nix_libcamera import nix_libcamera
 from sods_packages.imported.nix_libcanberra import nix_libcanberra
+from sods_packages.imported.nix_libcangjie import nix_libcangjie
 from sods_packages.imported.nix_libcap import nix_libcap
 from sods_packages.imported.nix_libcap_ng import nix_libcap_ng
+from sods_packages.imported.nix_libcaption import nix_libcaption
+from sods_packages.imported.nix_libcardiacarrest import nix_libcardiacarrest
+from sods_packages.imported.nix_libcava import nix_libcava
 from sods_packages.imported.nix_libcbor import nix_libcbor
 from sods_packages.imported.nix_libccd import nix_libccd
 from sods_packages.imported.nix_libccp4 import nix_libccp4
+from sods_packages.imported.nix_libcdada import nix_libcdada
+from sods_packages.imported.nix_libcdaudio import nix_libcdaudio
 from sods_packages.imported.nix_libcddb import nix_libcddb
 from sods_packages.imported.nix_libcdio import nix_libcdio
 from sods_packages.imported.nix_libcdio_paranoia import nix_libcdio_paranoia
@@ -31525,15 +31532,22 @@ PACKAGES: Map[str, Package] = Map([
   ('libburn', nix_libburn),
   ('libbutl', nix_libbutl),
   ('libbytesize', nix_libbytesize),
+  ('libc7zip', nix_libc7zip),
   ('libcaca', nix_libcaca),
   ('libcacard', nix_libcacard),
   ('libcamera', nix_libcamera),
   ('libcanberra', nix_libcanberra),
+  ('libcangjie', nix_libcangjie),
   ('libcap', nix_libcap),
   ('libcap-ng', nix_libcap_ng),
+  ('libcaption', nix_libcaption),
+  ('libcardiacarrest', nix_libcardiacarrest),
+  ('libcava', nix_libcava),
   ('libcbor', nix_libcbor),
   ('libccd', nix_libccd),
   ('libccp4', nix_libccp4),
+  ('libcdada', nix_libcdada),
+  ('libcdaudio', nix_libcdaudio),
   ('libcddb', nix_libcddb),
   ('libcdio', nix_libcdio),
   ('libcdio-paranoia', nix_libcdio_paranoia),

@@ -6,7 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_pcre2 import nix_pcre2
 from sods_packages.imported.nix_libxslt import nix_libxslt
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
@@ -30,7 +30,7 @@ nix_libbytesize = package(
   inputs=(
     nix_pcre2,
     nix_libxslt,
-    nix_docbook_xml,
+    nix_docbook_xml_4_3,
     nix_gettext,
     nix_mpfr,
     nix_gmp_with_cxx,
