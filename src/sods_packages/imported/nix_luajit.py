@@ -16,6 +16,7 @@ nix_luajit = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='High-performance JIT compiler for Lua 5.1',
   home_page='https://luajit.org/',

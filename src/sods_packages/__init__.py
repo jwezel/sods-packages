@@ -12376,6 +12376,7 @@ from sods_packages.imported.nix_jenkins_job_builder import nix_jenkins_job_build
 from sods_packages.imported.nix_jerryscript import nix_jerryscript
 from sods_packages.imported.nix_jet import nix_jet
 from sods_packages.imported.nix_jet_pilot import nix_jet_pilot
+from sods_packages.imported.nix_jetbrains_jdk import nix_jetbrains_jdk
 from sods_packages.imported.nix_jetbrains_libdbm import nix_jetbrains_libdbm
 from sods_packages.imported.nix_jetbrains_mono import nix_jetbrains_mono
 from sods_packages.imported.nix_jetbrains_runner import nix_jetbrains_runner
@@ -12862,9 +12863,32 @@ from sods_packages.imported.nix_keybase_gui import nix_keybase_gui
 from sods_packages.imported.nix_keybinder import nix_keybinder
 from sods_packages.imported.nix_keybinder3 import nix_keybinder3
 from sods_packages.imported.nix_keyboard_layout_editor import nix_keyboard_layout_editor
+from sods_packages.imported.nix_keycard_cli import nix_keycard_cli
+from sods_packages.imported.nix_keychain import nix_keychain
+from sods_packages.imported.nix_keycloak import nix_keycloak
+from sods_packages.imported.nix_keycloak_config_cli import nix_keycloak_config_cli
+from sods_packages.imported.nix_keyd import nix_keyd
+from sods_packages.imported.nix_keyfinder_cli import nix_keyfinder_cli
+from sods_packages.imported.nix_keyfuzz import nix_keyfuzz
+from sods_packages.imported.nix_keyguard import nix_keyguard
+from sods_packages.imported.nix_keyleds import nix_keyleds
+from sods_packages.imported.nix_keylight_cli import nix_keylight_cli
+from sods_packages.imported.nix_keylight_controller_mschneider82 import nix_keylight_controller_mschneider82
+from sods_packages.imported.nix_keylights import nix_keylights
+from sods_packages.imported.nix_keym import nix_keym
+from sods_packages.imported.nix_keymap_drawer import nix_keymap_drawer
+from sods_packages.imported.nix_keymapp import nix_keymapp
+from sods_packages.imported.nix_keymapper import nix_keymapper
+from sods_packages.imported.nix_keymapviz import nix_keymapviz
+from sods_packages.imported.nix_keynav import nix_keynav
+from sods_packages.imported.nix_keyoxide_cli import nix_keyoxide_cli
+from sods_packages.imported.nix_keypunch import nix_keypunch
 from sods_packages.imported.nix_keyring import nix_keyring
 from sods_packages.imported.nix_keys import nix_keys
+from sods_packages.imported.nix_keyscope import nix_keyscope
 from sods_packages.imported.nix_keysmith import nix_keysmith
+from sods_packages.imported.nix_keyspersecond import nix_keyspersecond
+from sods_packages.imported.nix_keystone import nix_keystone
 from sods_packages.imported.nix_keystone_engine import nix_keystone_engine
 from sods_packages.imported.nix_keyutils import nix_keyutils
 from sods_packages.imported.nix_kfilemetadata import nix_kfilemetadata
@@ -13251,6 +13275,7 @@ from sods_packages.imported.nix_libjxl import nix_libjxl
 from sods_packages.imported.nix_libkate import nix_libkate
 from sods_packages.imported.nix_libkazv import nix_libkazv
 from sods_packages.imported.nix_libkexiv2 import nix_libkexiv2
+from sods_packages.imported.nix_libkeyfinder import nix_libkeyfinder
 from sods_packages.imported.nix_libkrun import nix_libkrun
 from sods_packages.imported.nix_libkrunfw import nix_libkrunfw
 from sods_packages.imported.nix_libks import nix_libks
@@ -14122,6 +14147,7 @@ from sods_packages.imported.nix_nspr import nix_nspr
 from sods_packages.imported.nix_nss import nix_nss
 from sods_packages.imported.nix_nss_3_135 import nix_nss_3_135
 from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_nss_mdns import nix_nss_mdns
 from sods_packages.imported.nix_nss_wrapper import nix_nss_wrapper
 from sods_packages.imported.nix_ntfs3g import nix_ntfs3g
 from sods_packages.imported.nix_ntk import nix_ntk
@@ -28736,6 +28762,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jerryscript', nix_jerryscript),
   ('jet', nix_jet),
   ('jet-pilot', nix_jet_pilot),
+  ('jetbrains-jdk', nix_jetbrains_jdk),
   ('jetbrains-libdbm', nix_jetbrains_libdbm),
   ('jetbrains-mono', nix_jetbrains_mono),
   ('jetbrains-runner', nix_jetbrains_runner),
@@ -29222,9 +29249,32 @@ PACKAGES: Map[str, Package] = Map([
   ('keybinder', nix_keybinder),
   ('keybinder3', nix_keybinder3),
   ('keyboard-layout-editor', nix_keyboard_layout_editor),
+  ('keycard-cli', nix_keycard_cli),
+  ('keychain', nix_keychain),
+  ('keycloak', nix_keycloak),
+  ('keycloak-config-cli', nix_keycloak_config_cli),
+  ('keyd', nix_keyd),
+  ('keyfinder-cli', nix_keyfinder_cli),
+  ('keyfuzz', nix_keyfuzz),
+  ('keyguard', nix_keyguard),
+  ('keyleds', nix_keyleds),
+  ('keylight-cli', nix_keylight_cli),
+  ('keylight-controller-mschneider82', nix_keylight_controller_mschneider82),
+  ('keylights', nix_keylights),
+  ('keym', nix_keym),
+  ('keymap-drawer', nix_keymap_drawer),
+  ('keymapp', nix_keymapp),
+  ('keymapper', nix_keymapper),
+  ('keymapviz', nix_keymapviz),
+  ('keynav', nix_keynav),
+  ('keyoxide-cli', nix_keyoxide_cli),
+  ('keypunch', nix_keypunch),
   ('keyring', nix_keyring),
   ('keys', nix_keys),
+  ('keyscope', nix_keyscope),
   ('keysmith', nix_keysmith),
+  ('keyspersecond', nix_keyspersecond),
+  ('keystone', nix_keystone),
   ('keystone-engine', nix_keystone_engine),
   ('keyutils', nix_keyutils),
   ('kfilemetadata', nix_kfilemetadata),
@@ -29611,6 +29661,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libkate', nix_libkate),
   ('libkazv', nix_libkazv),
   ('libkexiv2', nix_libkexiv2),
+  ('libkeyfinder', nix_libkeyfinder),
   ('libkrun', nix_libkrun),
   ('libkrunfw', nix_libkrunfw),
   ('libks', nix_libks),
@@ -30482,6 +30533,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nss', nix_nss),
   ('nss-3.135', nix_nss_3_135),
   ('nss-cacert', nix_nss_cacert),
+  ('nss-mdns', nix_nss_mdns),
   ('nss_wrapper', nix_nss_wrapper),
   ('ntfs3g', nix_ntfs3g),
   ('ntk', nix_ntk),

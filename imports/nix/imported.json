@@ -75903,6 +75903,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jet_pilot"
   },
+  "jetbrains-jdk": {
+    "attr": "dependency:/nix/store/si5jka0i0mg4wsqf8pryfi1wsl6yvb8m-jetbrains-jdk-21.0.10-b1163.110.drv",
+    "module": "nix_jetbrains_jdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jetbrains_jdk"
+  },
   "jetbrains-libdbm": {
     "attr": "jetbrains-libdbm",
     "module": "nix_jetbrains_libdbm",
@@ -78894,6 +78900,126 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_keyboard_layout_editor"
   },
+  "keycard-cli": {
+    "attr": "keycard-cli",
+    "module": "nix_keycard_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keycard_cli"
+  },
+  "keychain": {
+    "attr": "keychain",
+    "module": "nix_keychain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keychain"
+  },
+  "keycloak": {
+    "attr": "keycloak",
+    "module": "nix_keycloak",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keycloak"
+  },
+  "keycloak-config-cli": {
+    "attr": "keycloak-config-cli",
+    "module": "nix_keycloak_config_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keycloak_config_cli"
+  },
+  "keyd": {
+    "attr": "keyd",
+    "module": "nix_keyd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keyd"
+  },
+  "keyfinder-cli": {
+    "attr": "keyfinder-cli",
+    "module": "nix_keyfinder_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keyfinder_cli"
+  },
+  "keyfuzz": {
+    "attr": "keyfuzz",
+    "module": "nix_keyfuzz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keyfuzz"
+  },
+  "keyguard": {
+    "attr": "keyguard",
+    "module": "nix_keyguard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keyguard"
+  },
+  "keyleds": {
+    "attr": "keyleds",
+    "module": "nix_keyleds",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keyleds"
+  },
+  "keylight-cli": {
+    "attr": "keylight-cli",
+    "module": "nix_keylight_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keylight_cli"
+  },
+  "keylight-controller-mschneider82": {
+    "attr": "keylight-controller-mschneider82",
+    "module": "nix_keylight_controller_mschneider82",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keylight_controller_mschneider82"
+  },
+  "keylights": {
+    "attr": "keylights",
+    "module": "nix_keylights",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keylights"
+  },
+  "keym": {
+    "attr": "keym",
+    "module": "nix_keym",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keym"
+  },
+  "keymap-drawer": {
+    "attr": "keymap-drawer",
+    "module": "nix_keymap_drawer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keymap_drawer"
+  },
+  "keymapp": {
+    "attr": "keymapp",
+    "module": "nix_keymapp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keymapp"
+  },
+  "keymapper": {
+    "attr": "keymapper",
+    "module": "nix_keymapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keymapper"
+  },
+  "keymapviz": {
+    "attr": "keymapviz",
+    "module": "nix_keymapviz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keymapviz"
+  },
+  "keynav": {
+    "attr": "keynav",
+    "module": "nix_keynav",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keynav"
+  },
+  "keyoxide-cli": {
+    "attr": "keyoxide-cli",
+    "module": "nix_keyoxide_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keyoxide_cli"
+  },
+  "keypunch": {
+    "attr": "keypunch",
+    "module": "nix_keypunch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keypunch"
+  },
   "keyring": {
     "attr": "dependency:/nix/store/kv3f8nqip1c7rra05fwk4dbz0890zf68-python3.14-keyring-25.7.0.drv",
     "module": "nix_keyring",
@@ -78906,11 +79032,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_keys"
   },
+  "keyscope": {
+    "attr": "keyscope",
+    "module": "nix_keyscope",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keyscope"
+  },
   "keysmith": {
     "attr": "ic-keysmith",
     "module": "nix_keysmith",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_keysmith"
+  },
+  "keyspersecond": {
+    "attr": "keyspersecond",
+    "module": "nix_keyspersecond",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keyspersecond"
+  },
+  "keystone": {
+    "attr": "keystone",
+    "module": "nix_keystone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keystone"
   },
   "keystone-engine": {
     "attr": "dependency:/nix/store/fsiz08linzln7hx30kvddfdx8ywhnwc2-python3.14-keystone-engine-0.9.2.drv",
@@ -81230,6 +81374,12 @@
     "module": "nix_libkexiv2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libkexiv2"
+  },
+  "libkeyfinder": {
+    "attr": "dependency:/nix/store/nvjvdlqxnazvx5snkxpcpi9hhk0wmwnf-libkeyfinder-2.2.8.drv",
+    "module": "nix_libkeyfinder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libkeyfinder"
   },
   "libkrun": {
     "attr": "dependency:/nix/store/byk1jdzjhsm44hbzk95b8yjdw5bznjcg-libkrun-1.19.8.drv",
@@ -86462,6 +86612,12 @@
     "module": "nix_nss_cacert",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nss_cacert"
+  },
+  "nss-mdns": {
+    "attr": "dependency:/nix/store/4cs6lx9fv0amm7h47h1hk3zjcsraws2q-nss-mdns-0.15.1.drv",
+    "module": "nix_nss_mdns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nss_mdns"
   },
   "nss_wrapper": {
     "attr": "dependency:/nix/store/3j45gj23dl0fiq6r0vxwhajp6npzp5fb-nss_wrapper-1.1.16.drv",
