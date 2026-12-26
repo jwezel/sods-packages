@@ -5,7 +5,6 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_hyprutils import nix_hyprutils
-from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_hyprlang = package(
   name='hyprlang',
@@ -21,7 +20,6 @@ nix_hyprlang = package(
   outputs=('out', 'dev', 'debug'),
   inputs=(
     nix_hyprutils,
-    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Official implementation library for the hypr config language',

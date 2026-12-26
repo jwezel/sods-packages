@@ -11211,7 +11211,28 @@ from sods_packages.imported.nix_hyprland_preview_share_picker import nix_hyprlan
 from sods_packages.imported.nix_hyprland_protocols import nix_hyprland_protocols
 from sods_packages.imported.nix_hyprland_qt_support import nix_hyprland_qt_support
 from sods_packages.imported.nix_hyprland_workspaces import nix_hyprland_workspaces
+from sods_packages.imported.nix_hyprland_workspaces_tui import nix_hyprland_workspaces_tui
 from sods_packages.imported.nix_hyprlang import nix_hyprlang
+from sods_packages.imported.nix_hyprlauncher import nix_hyprlauncher
+from sods_packages.imported.nix_hyprlax import nix_hyprlax
+from sods_packages.imported.nix_hyprlock import nix_hyprlock
+from sods_packages.imported.nix_hyprls import nix_hyprls
+from sods_packages.imported.nix_hyprmag import nix_hyprmag
+from sods_packages.imported.nix_hyprmod import nix_hyprmod
+from sods_packages.imported.nix_hyprmon import nix_hyprmon
+from sods_packages.imported.nix_hyprmoncfg import nix_hyprmoncfg
+from sods_packages.imported.nix_hyprnome import nix_hyprnome
+from sods_packages.imported.nix_hyprnotify import nix_hyprnotify
+from sods_packages.imported.nix_hyprpaper import nix_hyprpaper
+from sods_packages.imported.nix_hyprpicker import nix_hyprpicker
+from sods_packages.imported.nix_hyprpolkitagent import nix_hyprpolkitagent
+from sods_packages.imported.nix_hyprprop import nix_hyprprop
+from sods_packages.imported.nix_hyprproxlock import nix_hyprproxlock
+from sods_packages.imported.nix_hyprpwcenter import nix_hyprpwcenter
+from sods_packages.imported.nix_hyprquickframe import nix_hyprquickframe
+from sods_packages.imported.nix_hyprscratch import nix_hyprscratch
+from sods_packages.imported.nix_hyprshade import nix_hyprshade
+from sods_packages.imported.nix_hyprshell import nix_hyprshell
 from sods_packages.imported.nix_hyprtoolkit import nix_hyprtoolkit
 from sods_packages.imported.nix_hyprutils import nix_hyprutils
 from sods_packages.imported.nix_hyprwayland_scanner import nix_hyprwayland_scanner
@@ -11912,6 +11933,7 @@ from sods_packages.imported.nix_libpthread_stubs import nix_libpthread_stubs
 from sods_packages.imported.nix_libptytty import nix_libptytty
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_libpwquality import nix_libpwquality
+from sods_packages.imported.nix_libqalculate import nix_libqalculate
 from sods_packages.imported.nix_libqb import nix_libqb
 from sods_packages.imported.nix_libqglviewer import nix_libqglviewer
 from sods_packages.imported.nix_libqmi import nix_libqmi
@@ -25922,7 +25944,28 @@ PACKAGES: Map[str, Package] = Map([
   ('hyprland-protocols', nix_hyprland_protocols),
   ('hyprland-qt-support', nix_hyprland_qt_support),
   ('hyprland-workspaces', nix_hyprland_workspaces),
+  ('hyprland-workspaces-tui', nix_hyprland_workspaces_tui),
   ('hyprlang', nix_hyprlang),
+  ('hyprlauncher', nix_hyprlauncher),
+  ('hyprlax', nix_hyprlax),
+  ('hyprlock', nix_hyprlock),
+  ('hyprls', nix_hyprls),
+  ('hyprmag', nix_hyprmag),
+  ('hyprmod', nix_hyprmod),
+  ('hyprmon', nix_hyprmon),
+  ('hyprmoncfg', nix_hyprmoncfg),
+  ('hyprnome', nix_hyprnome),
+  ('hyprnotify', nix_hyprnotify),
+  ('hyprpaper', nix_hyprpaper),
+  ('hyprpicker', nix_hyprpicker),
+  ('hyprpolkitagent', nix_hyprpolkitagent),
+  ('hyprprop', nix_hyprprop),
+  ('hyprproxlock', nix_hyprproxlock),
+  ('hyprpwcenter', nix_hyprpwcenter),
+  ('hyprquickframe', nix_hyprquickframe),
+  ('hyprscratch', nix_hyprscratch),
+  ('hyprshade', nix_hyprshade),
+  ('hyprshell', nix_hyprshell),
   ('hyprtoolkit', nix_hyprtoolkit),
   ('hyprutils', nix_hyprutils),
   ('hyprwayland-scanner', nix_hyprwayland_scanner),
@@ -26623,6 +26666,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libptytty', nix_libptytty),
   ('libpulseaudio', nix_libpulseaudio),
   ('libpwquality', nix_libpwquality),
+  ('libqalculate', nix_libqalculate),
   ('libqb', nix_libqb),
   ('libqglviewer', nix_libqglviewer),
   ('libqmi', nix_libqmi),
