@@ -1,0 +1,57 @@
+{
+  "attr": "jai",
+  "error": "jai: missing source metadata",
+  "metadata": {
+    "attr": "jai",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/24kf58maw87p8ygvmayld091xf6arv6k-jai-0.2.029.drv": {
+        "attr": "jai",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Powerful language to write efficient reliable software in simple ways",
+        "doCheck": false,
+        "drvPath": "/nix/store/24kf58maw87p8ygvmayld091xf6arv6k-jai-0.2.029.drv",
+        "homepage": "",
+        "license": "",
+        "name": "jai-0.2.029",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux",
+          "aarch64-darwin"
+        ],
+        "pname": "jai",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "0.2.029"
+      }
+    },
+    "description": "Powerful language to write efficient reliable software in simple ways",
+    "doCheck": false,
+    "drvPath": "/nix/store/24kf58maw87p8ygvmayld091xf6arv6k-jai-0.2.029.drv",
+    "homepage": "",
+    "license": "",
+    "name": "jai-0.2.029",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux",
+      "aarch64-darwin"
+    ],
+    "pname": "jai",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "0.2.029"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
