@@ -56487,6 +56487,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_github_release"
   },
+  "github-runner": {
+    "attr": "github-runner",
+    "module": "nix_github_runner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_github_runner"
+  },
   "github-to-sops": {
     "attr": "github-to-sops",
     "module": "nix_github_to_sops",

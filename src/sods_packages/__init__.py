@@ -9215,6 +9215,7 @@ from sods_packages.imported.nix_github_linguist import nix_github_linguist
 from sods_packages.imported.nix_github_markdown_toc_go import nix_github_markdown_toc_go
 from sods_packages.imported.nix_github_mcp_server import nix_github_mcp_server
 from sods_packages.imported.nix_github_release import nix_github_release
+from sods_packages.imported.nix_github_runner import nix_github_runner
 from sods_packages.imported.nix_github_to_sops import nix_github_to_sops
 from sods_packages.imported.nix_github_to_sqlite import nix_github_to_sqlite
 from sods_packages.imported.nix_github_changelog_generator import nix_github_changelog_generator
@@ -22924,6 +22925,7 @@ PACKAGES: Map[str, Package] = Map([
   ('github-markdown-toc-go', nix_github_markdown_toc_go),
   ('github-mcp-server', nix_github_mcp_server),
   ('github-release', nix_github_release),
+  ('github-runner', nix_github_runner),
   ('github-to-sops', nix_github_to_sops),
   ('github-to-sqlite', nix_github_to_sqlite),
   ('github_changelog_generator', nix_github_changelog_generator),
