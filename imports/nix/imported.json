@@ -33540,6 +33540,9 @@
     "variable": "nix_cjson"
   },
   "ck": {
+    "aliases": [
+      "libck"
+    ],
     "attr": "dependency:/nix/store/zih25297dsad0qhjkd51144r4bx59hv4-ck-0.7.2.drv",
     "module": "nix_ck",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -33641,7 +33644,8 @@
       "clang_20",
       "clang_21",
       "clang_22",
-      "clang_multi"
+      "clang_multi",
+      "libclang"
     ],
     "attr": "clang",
     "module": "nix_clang",
@@ -86059,85 +86063,130 @@
     "variable": "nix_libcdio"
   },
   "libcdio-paranoia": {
-    "attr": "dependency:/nix/store/sdzdp3gnh972xnb16i1n42vf6x5kinsy-libcdio-paranoia-10.2+2.0.2.drv",
+    "attr": "libcdio-paranoia",
     "module": "nix_libcdio_paranoia",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcdio_paranoia"
   },
   "libcdr": {
-    "attr": "dependency:/nix/store/1j4l5malga1zhsqqj1psbqrv29c6bgrf-libcdr-0.1.9.drv",
+    "attr": "libcdr",
     "module": "nix_libcdr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcdr"
   },
   "libcec": {
-    "attr": "dependency:/nix/store/lx6sm0qwjja23vdc1bnjzm13h0wng71c-libcec-8.1.7.drv",
+    "attr": "libcec",
     "module": "nix_libcec",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcec"
   },
+  "libcello": {
+    "attr": "libcello",
+    "module": "nix_libcello",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcello"
+  },
   "libcerf": {
-    "attr": "dependency:/nix/store/jsx87ld7s8b6m6xbbspgqyc292kymh1m-libcerf-3.9.drv",
+    "attr": "libcerf",
     "module": "nix_libcerf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcerf"
   },
+  "libcgroup": {
+    "attr": "libcgroup",
+    "module": "nix_libcgroup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcgroup"
+  },
   "libchamplain": {
+    "aliases": [
+      "libchamplain_libsoup3"
+    ],
     "attr": "dependency:/nix/store/27bgn76n4g4fxnn8ix2gff7548ibzc2n-libchamplain-0.12.21.drv",
     "module": "nix_libchamplain",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libchamplain"
   },
   "libchardet": {
-    "attr": "dependency:/nix/store/4vq1yjh6jk9k50awf1hyx8lv4s1jrlly-libchardet-1.0.6.drv",
+    "attr": "libchardet",
     "module": "nix_libchardet",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libchardet"
   },
   "libchdr": {
-    "attr": "dependency:/nix/store/kvm2ra0qdp9xq3zgr9rwivyrvq5d4r2p-libchdr-0-unstable-2025-12-27.drv",
+    "attr": "libchdr",
     "module": "nix_libchdr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libchdr"
   },
   "libchewing": {
-    "attr": "dependency:/nix/store/xsqmkzi28v959k8092jc5dkk123ajp61-libchewing-0.13.1.drv",
+    "attr": "libchewing",
     "module": "nix_libchewing",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libchewing"
   },
+  "libchipcard": {
+    "attr": "libchipcard",
+    "module": "nix_libchipcard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libchipcard"
+  },
   "libcifpp": {
-    "attr": "dependency:/nix/store/3v9f842wj3d4npzsv1mi4z4skyhv26js-libcifpp-8.0.1.drv",
+    "attr": "libcifpp",
     "module": "nix_libcifpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcifpp"
   },
+  "libcint": {
+    "attr": "libcint",
+    "module": "nix_libcint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcint"
+  },
+  "libcircle": {
+    "attr": "libcircle",
+    "module": "nix_libcircle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcircle"
+  },
+  "libcli": {
+    "attr": "libcli",
+    "module": "nix_libcli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcli"
+  },
+  "libclipboard": {
+    "attr": "libclipboard",
+    "module": "nix_libclipboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libclipboard"
+  },
   "libcloudproviders": {
-    "attr": "dependency:/nix/store/2j3ivvrcy53q63pb9c1mywlb247kj2lh-libcloudproviders-0.4.2.drv",
+    "attr": "libcloudproviders",
     "module": "nix_libcloudproviders",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcloudproviders"
   },
   "libclthreads": {
-    "attr": "dependency:/nix/store/bizwniihwi8nj20608b3cmdap0qmqxq1-libclthreads-2.4.2.drv",
+    "attr": "libclthreads",
     "module": "nix_libclthreads",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libclthreads"
   },
   "libclxclient": {
-    "attr": "dependency:/nix/store/pvi338qyy57xn46jpxgkh19ym1agklxg-libclxclient-3.9.2.drv",
+    "attr": "libclxclient",
     "module": "nix_libclxclient",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libclxclient"
   },
   "libcmatrix": {
-    "attr": "dependency:/nix/store/wira5airraa57rzb14mk0z5hi9gpfiw9-libcmatrix-0.0.4.drv",
+    "attr": "libcmatrix",
     "module": "nix_libcmatrix",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcmatrix"
   },
   "libcmis": {
-    "attr": "dependency:/nix/store/qlamn8bvikk9b2084dfm15mgc5mnmf7p-libcmis-0.6.3.drv",
+    "attr": "libcmis",
     "module": "nix_libcmis",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcmis"
@@ -94556,6 +94605,9 @@
     "variable": "nix_p7zip"
   },
   "p8-platform": {
+    "aliases": [
+      "libcec_platform"
+    ],
     "attr": "dependency:/nix/store/iv32a40rg7417l82syivps7i1kfn1l5j-p8-platform-2.1.0.1.drv",
     "module": "nix_p8_platform",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",

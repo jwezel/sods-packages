@@ -7,7 +7,7 @@ from sods.pkgs.package import package
 from sods.pkgs import sqlite
 from sods_packages.imported.nix_corrosion import nix_corrosion
 from sods_packages.imported.nix_rustc import nix_rustc
-from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
 
 nix_libchewing = package(
   name='libchewing',
@@ -27,7 +27,7 @@ nix_libchewing = package(
     sqlite,
     nix_corrosion,
     nix_rustc,
-    nix_cargo,
+    nix_cargo_1_99_1,
   ),
   impure_host_toolchain=True,
   synopsis='Intelligent Chinese phonetic input method',

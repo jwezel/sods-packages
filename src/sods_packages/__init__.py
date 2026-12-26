@@ -14039,12 +14039,19 @@ from sods_packages.imported.nix_libcdio import nix_libcdio
 from sods_packages.imported.nix_libcdio_paranoia import nix_libcdio_paranoia
 from sods_packages.imported.nix_libcdr import nix_libcdr
 from sods_packages.imported.nix_libcec import nix_libcec
+from sods_packages.imported.nix_libcello import nix_libcello
 from sods_packages.imported.nix_libcerf import nix_libcerf
+from sods_packages.imported.nix_libcgroup import nix_libcgroup
 from sods_packages.imported.nix_libchamplain import nix_libchamplain
 from sods_packages.imported.nix_libchardet import nix_libchardet
 from sods_packages.imported.nix_libchdr import nix_libchdr
 from sods_packages.imported.nix_libchewing import nix_libchewing
+from sods_packages.imported.nix_libchipcard import nix_libchipcard
 from sods_packages.imported.nix_libcifpp import nix_libcifpp
+from sods_packages.imported.nix_libcint import nix_libcint
+from sods_packages.imported.nix_libcircle import nix_libcircle
+from sods_packages.imported.nix_libcli import nix_libcli
+from sods_packages.imported.nix_libclipboard import nix_libclipboard
 from sods_packages.imported.nix_libcloudproviders import nix_libcloudproviders
 from sods_packages.imported.nix_libclthreads import nix_libclthreads
 from sods_packages.imported.nix_libclxclient import nix_libclxclient
@@ -31565,12 +31572,19 @@ PACKAGES: Map[str, Package] = Map([
   ('libcdio-paranoia', nix_libcdio_paranoia),
   ('libcdr', nix_libcdr),
   ('libcec', nix_libcec),
+  ('libcello', nix_libcello),
   ('libcerf', nix_libcerf),
+  ('libcgroup', nix_libcgroup),
   ('libchamplain', nix_libchamplain),
   ('libchardet', nix_libchardet),
   ('libchdr', nix_libchdr),
   ('libchewing', nix_libchewing),
+  ('libchipcard', nix_libchipcard),
   ('libcifpp', nix_libcifpp),
+  ('libcint', nix_libcint),
+  ('libcircle', nix_libcircle),
+  ('libcli', nix_libcli),
+  ('libclipboard', nix_libclipboard),
   ('libcloudproviders', nix_libcloudproviders),
   ('libclthreads', nix_libclthreads),
   ('libclxclient', nix_libclxclient),
