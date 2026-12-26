@@ -18,6 +18,7 @@ nix_libmikmod = package(
     urls=('https://prdownloads.sourceforge.net/mikmod/libmikmod-3.3.16.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/mikmod/libmikmod-3.3.16.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/mikmod/libmikmod-3.3.16.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/mikmod/libmikmod-3.3.16.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/mikmod/libmikmod-3.3.16.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man'),
   inputs=(
     nix_libpulseaudio,

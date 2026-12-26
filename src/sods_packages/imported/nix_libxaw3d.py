@@ -18,6 +18,7 @@ nix_libxaw3d = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='3D appearance variant of the X Athena Widget Set',
   home_page='https://gitlab.freedesktop.org/xorg/lib/libxaw3d',

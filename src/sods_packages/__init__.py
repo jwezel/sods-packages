@@ -10059,6 +10059,7 @@ from sods_packages.imported.nix_gmic import nix_gmic
 from sods_packages.imported.nix_gmic_qt import nix_gmic_qt
 from sods_packages.imported.nix_gmid import nix_gmid
 from sods_packages.imported.nix_gmime import nix_gmime
+from sods_packages.imported.nix_gmime_3_2_15 import nix_gmime_3_2_15
 from sods_packages.imported.nix_gmm import nix_gmm
 from sods_packages.imported.nix_gmnitohtml import nix_gmnitohtml
 from sods_packages.imported.nix_gmobile import nix_gmobile
@@ -13582,10 +13583,33 @@ from sods_packages.imported.nix_lazyhetzner import nix_lazyhetzner
 from sods_packages.imported.nix_lazyjj import nix_lazyjj
 from sods_packages.imported.nix_lazyjournal import nix_lazyjournal
 from sods_packages.imported.nix_lazymc import nix_lazymc
+from sods_packages.imported.nix_lazynmap import nix_lazynmap
+from sods_packages.imported.nix_lazynpm import nix_lazynpm
+from sods_packages.imported.nix_lazyrsync import nix_lazyrsync
 from sods_packages.imported.nix_lazysmallcheck import nix_lazysmallcheck
+from sods_packages.imported.nix_lazyspotify import nix_lazyspotify
+from sods_packages.imported.nix_lazysql import nix_lazysql
+from sods_packages.imported.nix_lazyssh import nix_lazyssh
+from sods_packages.imported.nix_lazytrivy import nix_lazytrivy
+from sods_packages.imported.nix_lazyworktree import nix_lazyworktree
+from sods_packages.imported.nix_lbd import nix_lbd
+from sods_packages.imported.nix_lbdb import nix_lbdb
+from sods_packages.imported.nix_lbreakout2 import nix_lbreakout2
+from sods_packages.imported.nix_lbreakouthd import nix_lbreakouthd
+from sods_packages.imported.nix_lbry_desktop import nix_lbry_desktop
+from sods_packages.imported.nix_lbzip2 import nix_lbzip2
+from sods_packages.imported.nix_lc0 import nix_lc0
+from sods_packages.imported.nix_lc3tools import nix_lc3tools
+from sods_packages.imported.nix_lcab import nix_lcab
+from sods_packages.imported.nix_lcagent import nix_lcagent
+from sods_packages.imported.nix_lcalc import nix_lcalc
+from sods_packages.imported.nix_lcdf_typetools import nix_lcdf_typetools
+from sods_packages.imported.nix_lcdproc import nix_lcdproc
 from sods_packages.imported.nix_lcevcdec import nix_lcevcdec
+from sods_packages.imported.nix_lci import nix_lci
 from sods_packages.imported.nix_lcms2 import nix_lcms2
 from sods_packages.imported.nix_lcov import nix_lcov
+from sods_packages.imported.nix_lcrq import nix_lcrq
 from sods_packages.imported.nix_ldacbt import nix_ldacbt
 from sods_packages.imported.nix_ldap3 import nix_ldap3
 from sods_packages.imported.nix_ldapdomaindump import nix_ldapdomaindump
@@ -14034,6 +14058,7 @@ from sods_packages.imported.nix_libraw import nix_libraw
 from sods_packages.imported.nix_libraw1394 import nix_libraw1394
 from sods_packages.imported.nix_librdata import nix_librdata
 from sods_packages.imported.nix_libre import nix_libre
+from sods_packages.imported.nix_librecast import nix_librecast
 from sods_packages.imported.nix_librem import nix_librem
 from sods_packages.imported.nix_libreoffice import nix_libreoffice
 from sods_packages.imported.nix_librepo import nix_librepo
@@ -14624,6 +14649,7 @@ from sods_packages.imported.nix_mt_940 import nix_mt_940
 from sods_packages.imported.nix_mtdev import nix_mtdev
 from sods_packages.imported.nix_mtl_compat import nix_mtl_compat
 from sods_packages.imported.nix_mtools import nix_mtools
+from sods_packages.imported.nix_mu import nix_mu
 from sods_packages.imported.nix_mueval import nix_mueval
 from sods_packages.imported.nix_mujs import nix_mujs
 from sods_packages.imported.nix_mujson import nix_mujson
@@ -27129,6 +27155,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gmic-qt', nix_gmic_qt),
   ('gmid', nix_gmid),
   ('gmime', nix_gmime),
+  ('gmime-3.2.15', nix_gmime_3_2_15),
   ('gmm', nix_gmm),
   ('gmnitohtml', nix_gmnitohtml),
   ('gmobile', nix_gmobile),
@@ -30652,10 +30679,33 @@ PACKAGES: Map[str, Package] = Map([
   ('lazyjj', nix_lazyjj),
   ('lazyjournal', nix_lazyjournal),
   ('lazymc', nix_lazymc),
+  ('lazynmap', nix_lazynmap),
+  ('lazynpm', nix_lazynpm),
+  ('lazyrsync', nix_lazyrsync),
   ('lazysmallcheck', nix_lazysmallcheck),
+  ('lazyspotify', nix_lazyspotify),
+  ('lazysql', nix_lazysql),
+  ('lazyssh', nix_lazyssh),
+  ('lazytrivy', nix_lazytrivy),
+  ('lazyworktree', nix_lazyworktree),
+  ('lbd', nix_lbd),
+  ('lbdb', nix_lbdb),
+  ('lbreakout2', nix_lbreakout2),
+  ('lbreakouthd', nix_lbreakouthd),
+  ('lbry-desktop', nix_lbry_desktop),
+  ('lbzip2', nix_lbzip2),
+  ('lc0', nix_lc0),
+  ('lc3tools', nix_lc3tools),
+  ('lcab', nix_lcab),
+  ('lcagent', nix_lcagent),
+  ('lcalc', nix_lcalc),
+  ('lcdf-typetools', nix_lcdf_typetools),
+  ('lcdproc', nix_lcdproc),
   ('lcevcdec', nix_lcevcdec),
+  ('lci', nix_lci),
   ('lcms2', nix_lcms2),
   ('lcov', nix_lcov),
+  ('lcrq', nix_lcrq),
   ('ldacbt', nix_ldacbt),
   ('ldap3', nix_ldap3),
   ('ldapdomaindump', nix_ldapdomaindump),
@@ -31104,6 +31154,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libraw1394', nix_libraw1394),
   ('librdata', nix_librdata),
   ('libre', nix_libre),
+  ('librecast', nix_librecast),
   ('librem', nix_librem),
   ('libreoffice', nix_libreoffice),
   ('librepo', nix_librepo),
@@ -31694,6 +31745,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mtdev', nix_mtdev),
   ('mtl-compat', nix_mtl_compat),
   ('mtools', nix_mtools),
+  ('mu', nix_mu),
   ('mueval', nix_mueval),
   ('mujs', nix_mujs),
   ('mujson', nix_mujson),

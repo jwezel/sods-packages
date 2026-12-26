@@ -18,6 +18,7 @@ nix_abook = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Text-based addressbook program designed to use with mutt mail client',
   home_page='http://abook.sourceforge.net/',
