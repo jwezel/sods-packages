@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "factor-lang-0_100",
   "error": "factor-lang-env: missing source metadata",
+  "last_triage_error": "Build of factor-lang-env (manual package nix_factor_lang_env already present, Factor 0.102 source) was still progressing after 600s: C++ VM compiled and Factor was loading/compiling vocabularies when the foreground timeout killed it. A second background attempt failed with 'output path already exists' for the empty incomplete store path bp04icinayg4a9f0vgkhwhvdb4n5fmvb-factor-lang-env-0.102; that empty stale directory has been removed (no DB rows), so the next step is simply to rerun the background sods build with a long timeout and verify it completes. Other changes made: repaired the pre-existing invalid manifest/registry duplicate entry avro-c++ sharing module nix_avro_c by merging it as alias avro-cpp on avro-c; importer run aliased factor-lang-0_100 -> factor-lang-env (queue file was restored for the retry). Offline pytest suite passes.",
   "metadata": {
     "attr": "factor-lang-env",
     "availableOnHost": true,
