@@ -10504,6 +10504,23 @@ from sods_packages.imported.nix_hax11 import nix_hax11
 from sods_packages.imported.nix_haxe import nix_haxe
 from sods_packages.imported.nix_haxl import nix_haxl
 from sods_packages.imported.nix_hayabusa import nix_hayabusa
+from sods_packages.imported.nix_hayabusa_sec import nix_hayabusa_sec
+from sods_packages.imported.nix_hayagriva import nix_hayagriva
+from sods_packages.imported.nix_haylxon import nix_haylxon
+from sods_packages.imported.nix_hb_honeypot import nix_hb_honeypot
+from sods_packages.imported.nix_hbase import nix_hbase
+from sods_packages.imported.nix_hblock import nix_hblock
+from sods_packages.imported.nix_hcdiag import nix_hcdiag
+from sods_packages.imported.nix_hck import nix_hck
+from sods_packages.imported.nix_hcl2json import nix_hcl2json
+from sods_packages.imported.nix_hcledit import nix_hcledit
+from sods_packages.imported.nix_hclfmt import nix_hclfmt
+from sods_packages.imported.nix_hcloud import nix_hcloud
+from sods_packages.imported.nix_hcloud_upload_image import nix_hcloud_upload_image
+from sods_packages.imported.nix_hcom import nix_hcom
+from sods_packages.imported.nix_hcp import nix_hcp
+from sods_packages.imported.nix_hcxdumptool import nix_hcxdumptool
+from sods_packages.imported.nix_hcxtools import nix_hcxtools
 from sods_packages.imported.nix_hdaemonize import nix_hdaemonize
 from sods_packages.imported.nix_hdf import nix_hdf
 from sods_packages.imported.nix_hdf5_cpp import nix_hdf5_cpp
@@ -10645,6 +10662,7 @@ from sods_packages.imported.nix_icu4c_77_1 import nix_icu4c_77_1
 from sods_packages.imported.nix_id import nix_id
 from sods_packages.imported.nix_id3lib import nix_id3lib
 from sods_packages.imported.nix_id3v2 import nix_id3v2
+from sods_packages.imported.nix_ida_hcli import nix_ida_hcli
 from sods_packages.imported.nix_idna import nix_idna
 from sods_packages.imported.nix_ieee754 import nix_ieee754
 from sods_packages.imported.nix_ifaddr import nix_ifaddr
@@ -24463,6 +24481,23 @@ PACKAGES: Map[str, Package] = Map([
   ('haxe', nix_haxe),
   ('haxl', nix_haxl),
   ('hayabusa', nix_hayabusa),
+  ('hayabusa-sec', nix_hayabusa_sec),
+  ('hayagriva', nix_hayagriva),
+  ('haylxon', nix_haylxon),
+  ('hb-honeypot', nix_hb_honeypot),
+  ('hbase', nix_hbase),
+  ('hblock', nix_hblock),
+  ('hcdiag', nix_hcdiag),
+  ('hck', nix_hck),
+  ('hcl2json', nix_hcl2json),
+  ('hcledit', nix_hcledit),
+  ('hclfmt', nix_hclfmt),
+  ('hcloud', nix_hcloud),
+  ('hcloud-upload-image', nix_hcloud_upload_image),
+  ('hcom', nix_hcom),
+  ('hcp', nix_hcp),
+  ('hcxdumptool', nix_hcxdumptool),
+  ('hcxtools', nix_hcxtools),
   ('hdaemonize', nix_hdaemonize),
   ('hdf', nix_hdf),
   ('hdf5-cpp', nix_hdf5_cpp),
@@ -24604,6 +24639,7 @@ PACKAGES: Map[str, Package] = Map([
   ('id', nix_id),
   ('id3lib', nix_id3lib),
   ('id3v2', nix_id3v2),
+  ('ida-hcli', nix_ida_hcli),
   ('idna', nix_idna),
   ('ieee754', nix_ieee754),
   ('ifaddr', nix_ifaddr),

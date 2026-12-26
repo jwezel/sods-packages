@@ -64437,6 +64437,116 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hayabusa"
   },
+  "hayabusa-sec": {
+    "attr": "hayabusa-sec",
+    "module": "nix_hayabusa_sec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hayabusa_sec"
+  },
+  "hayagriva": {
+    "attr": "hayagriva",
+    "module": "nix_hayagriva",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hayagriva"
+  },
+  "haylxon": {
+    "attr": "haylxon",
+    "module": "nix_haylxon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_haylxon"
+  },
+  "hb-honeypot": {
+    "attr": "hb-honeypot",
+    "module": "nix_hb_honeypot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hb_honeypot"
+  },
+  "hbase": {
+    "aliases": [
+      "hbase2",
+      "hbase3",
+      "hbase_2_4",
+      "hbase_2_5",
+      "hbase_2_6",
+      "hbase_3_0"
+    ],
+    "attr": "hbase",
+    "module": "nix_hbase",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hbase"
+  },
+  "hblock": {
+    "attr": "hblock",
+    "module": "nix_hblock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hblock"
+  },
+  "hcdiag": {
+    "attr": "hcdiag",
+    "module": "nix_hcdiag",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hcdiag"
+  },
+  "hck": {
+    "attr": "hck",
+    "module": "nix_hck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hck"
+  },
+  "hcl2json": {
+    "attr": "hcl2json",
+    "module": "nix_hcl2json",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hcl2json"
+  },
+  "hcledit": {
+    "attr": "hcledit",
+    "module": "nix_hcledit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hcledit"
+  },
+  "hclfmt": {
+    "attr": "hclfmt",
+    "module": "nix_hclfmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hclfmt"
+  },
+  "hcloud": {
+    "attr": "hcloud",
+    "module": "nix_hcloud",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hcloud"
+  },
+  "hcloud-upload-image": {
+    "attr": "hcloud-upload-image",
+    "module": "nix_hcloud_upload_image",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hcloud_upload_image"
+  },
+  "hcom": {
+    "attr": "hcom",
+    "module": "nix_hcom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hcom"
+  },
+  "hcp": {
+    "attr": "hcp",
+    "module": "nix_hcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hcp"
+  },
+  "hcxdumptool": {
+    "attr": "hcxdumptool",
+    "module": "nix_hcxdumptool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hcxdumptool"
+  },
+  "hcxtools": {
+    "attr": "hcxtools",
+    "module": "nix_hcxtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hcxtools"
+  },
   "hdaemonize": {
     "attr": "dependency:/nix/store/qsb95qwkjk6sq949ny6wmmxm88jkiza2-hdaemonize-0.5.7.drv",
     "module": "nix_hdaemonize",
@@ -65282,6 +65392,12 @@
     "module": "nix_id3v2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_id3v2"
+  },
+  "ida-hcli": {
+    "attr": "hcli",
+    "module": "nix_ida_hcli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ida_hcli"
   },
   "idna": {
     "attr": "dependency:/nix/store/2zill9984n2ishhkyq1729mb4k443mnw-python3.14-idna-3.20.drv",
