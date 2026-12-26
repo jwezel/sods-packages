@@ -12654,6 +12654,18 @@ from sods_packages.imported.nix_kagen import nix_kagen
 from sods_packages.imported.nix_kaggle import nix_kaggle
 from sods_packages.imported.nix_kahip import nix_kahip
 from sods_packages.imported.nix_kaidan import nix_kaidan
+from sods_packages.imported.nix_kail import nix_kail
+from sods_packages.imported.nix_kaitai_struct_compiler import nix_kaitai_struct_compiler
+from sods_packages.imported.nix_kaitai_struct_cpp_stl_runtime import nix_kaitai_struct_cpp_stl_runtime
+from sods_packages.imported.nix_kak_tree_sitter import nix_kak_tree_sitter
+from sods_packages.imported.nix_kak_tree_sitter_unwrapped import nix_kak_tree_sitter_unwrapped
+from sods_packages.imported.nix_kakasi import nix_kakasi
+from sods_packages.imported.nix_kakoune_2026_05_21 import nix_kakoune_2026_05_21
+from sods_packages.imported.nix_kakoune_lsp import nix_kakoune_lsp
+from sods_packages.imported.nix_kakoune_unwrapped import nix_kakoune_unwrapped
+from sods_packages.imported.nix_kakoune_cr import nix_kakoune_cr
+from sods_packages.imported.nix_kalamine import nix_kalamine
+from sods_packages.imported.nix_kaldi import nix_kaldi
 from sods_packages.imported.nix_kaleido import nix_kaleido
 from sods_packages.imported.nix_kan_extensions import nix_kan_extensions
 from sods_packages.imported.nix_kanata_config_aekeynox import nix_kanata_config_aekeynox
@@ -28799,6 +28811,18 @@ PACKAGES: Map[str, Package] = Map([
   ('kaggle', nix_kaggle),
   ('kahip', nix_kahip),
   ('kaidan', nix_kaidan),
+  ('kail', nix_kail),
+  ('kaitai-struct-compiler', nix_kaitai_struct_compiler),
+  ('kaitai-struct-cpp-stl-runtime', nix_kaitai_struct_cpp_stl_runtime),
+  ('kak-tree-sitter', nix_kak_tree_sitter),
+  ('kak-tree-sitter-unwrapped', nix_kak_tree_sitter_unwrapped),
+  ('kakasi', nix_kakasi),
+  ('kakoune-2026.05.21', nix_kakoune_2026_05_21),
+  ('kakoune-lsp', nix_kakoune_lsp),
+  ('kakoune-unwrapped', nix_kakoune_unwrapped),
+  ('kakoune.cr', nix_kakoune_cr),
+  ('kalamine', nix_kalamine),
+  ('kaldi', nix_kaldi),
   ('kaleido', nix_kaleido),
   ('kan-extensions', nix_kan_extensions),
   ('kanata-config-aekeynox', nix_kanata_config_aekeynox),

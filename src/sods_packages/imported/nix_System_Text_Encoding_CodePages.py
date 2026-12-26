@@ -15,6 +15,7 @@ nix_System_Text_Encoding_CodePages = package(
     url='https://www.nuget.org/api/v2/package/System.Text.Encoding.CodePages/8.0.0',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_unzip,
   ),

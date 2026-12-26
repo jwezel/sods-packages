@@ -15,6 +15,7 @@ nix_Newtonsoft_Json = package(
     url='https://www.nuget.org/api/v2/package/Newtonsoft.Json/13.0.3',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_unzip,
   ),

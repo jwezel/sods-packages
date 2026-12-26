@@ -60847,7 +60847,9 @@
   "gnat": {
     "aliases": [
       "gnat13",
-      "gnat14"
+      "gnat14",
+      "gnat15",
+      "gnat16"
     ],
     "attr": "gnat",
     "module": "nix_gnat",
@@ -62547,7 +62549,13 @@
   },
   "godot-mono-wrapper": {
     "aliases": [
-      "godot-mono"
+      "godot-mono",
+      "godot_4-mono",
+      "godot_4_3-mono",
+      "godot_4_4-mono",
+      "godot_4_5-mono",
+      "godot_4_6-mono",
+      "godot_4_7-mono"
     ],
     "attr": "godot_4_8-mono",
     "module": "nix_godot_mono_wrapper",
@@ -77602,6 +77610,78 @@
     "module": "nix_kaidan",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kaidan"
+  },
+  "kail": {
+    "attr": "kail",
+    "module": "nix_kail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kail"
+  },
+  "kaitai-struct-compiler": {
+    "attr": "kaitai-struct-compiler",
+    "module": "nix_kaitai_struct_compiler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kaitai_struct_compiler"
+  },
+  "kaitai-struct-cpp-stl-runtime": {
+    "attr": "kaitai-struct-cpp-stl-runtime",
+    "module": "nix_kaitai_struct_cpp_stl_runtime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kaitai_struct_cpp_stl_runtime"
+  },
+  "kak-tree-sitter": {
+    "attr": "kak-tree-sitter",
+    "module": "nix_kak_tree_sitter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kak_tree_sitter"
+  },
+  "kak-tree-sitter-unwrapped": {
+    "attr": "kak-tree-sitter-unwrapped",
+    "module": "nix_kak_tree_sitter_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kak_tree_sitter_unwrapped"
+  },
+  "kakasi": {
+    "attr": "kakasi",
+    "module": "nix_kakasi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kakasi"
+  },
+  "kakoune-2026.05.21": {
+    "attr": "kakoune",
+    "module": "nix_kakoune_2026_05_21",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kakoune_2026_05_21"
+  },
+  "kakoune-lsp": {
+    "attr": "kakoune-lsp",
+    "module": "nix_kakoune_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kakoune_lsp"
+  },
+  "kakoune-unwrapped": {
+    "attr": "kakoune-unwrapped",
+    "module": "nix_kakoune_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kakoune_unwrapped"
+  },
+  "kakoune.cr": {
+    "attr": "kakoune-cr",
+    "module": "nix_kakoune_cr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kakoune_cr"
+  },
+  "kalamine": {
+    "attr": "kalamine",
+    "module": "nix_kalamine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kalamine"
+  },
+  "kaldi": {
+    "attr": "kaldi",
+    "module": "nix_kaldi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kaldi"
   },
   "kaleido": {
     "attr": "dependency:/nix/store/2v4k8cs8mi6dsfb1yr5g47z195qnawz3-python3.14-kaleido-0.2.1.drv",

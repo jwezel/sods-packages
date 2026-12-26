@@ -1,7 +1,7 @@
 {
   "attr": "jre21_minimal",
-  "canonical": "jre11_minimal",
-  "error": "openjdk-minimal-jre: already queued for triage as jre11_minimal",
+  "canonical": "jre17_minimal",
+  "error": "openjdk-minimal-jre: already queued for triage as jre17_minimal",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
   "status": "already-queued"
