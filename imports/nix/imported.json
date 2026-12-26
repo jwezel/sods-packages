@@ -76315,6 +76315,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_joshuto"
   },
+  "josm": {
+    "attr": "josm",
+    "module": "nix_josm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_josm"
+  },
   "jost": {
     "attr": "jost",
     "module": "nix_jost",

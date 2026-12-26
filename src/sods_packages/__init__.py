@@ -12455,6 +12455,7 @@ from sods_packages.imported.nix_jose_jwt import nix_jose_jwt
 from sods_packages.imported.nix_joserfc import nix_joserfc
 from sods_packages.imported.nix_josh import nix_josh
 from sods_packages.imported.nix_joshuto import nix_joshuto
+from sods_packages.imported.nix_josm import nix_josm
 from sods_packages.imported.nix_jost import nix_jost
 from sods_packages.imported.nix_jot import nix_jot
 from sods_packages.imported.nix_jotdown import nix_jotdown
@@ -28528,6 +28529,7 @@ PACKAGES: Map[str, Package] = Map([
   ('joserfc', nix_joserfc),
   ('josh', nix_josh),
   ('joshuto', nix_joshuto),
+  ('josm', nix_josm),
   ('jost', nix_jost),
   ('jot', nix_jot),
   ('jotdown', nix_jotdown),
