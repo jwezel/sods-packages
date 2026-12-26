@@ -80632,6 +80632,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_klipper_firmware_mcu"
   },
+  "klipper-flash-mcu": {
+    "attr": "klipper-flash",
+    "module": "nix_klipper_flash_mcu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_klipper_flash_mcu"
+  },
   "kloak": {
     "attr": "kloak",
     "module": "nix_kloak",
