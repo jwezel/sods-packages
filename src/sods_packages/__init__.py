@@ -11758,6 +11758,7 @@ from sods_packages.imported.nix_inspection_testing import nix_inspection_testing
 from sods_packages.imported.nix_inspector import nix_inspector
 from sods_packages.imported.nix_inspectrum import nix_inspectrum
 from sods_packages.imported.nix_inspircd import nix_inspircd
+from sods_packages.imported.nix_install_agent_skills import nix_install_agent_skills
 from sods_packages.imported.nix_install_nothing import nix_install_nothing
 from sods_packages.imported.nix_instaloader import nix_instaloader
 from sods_packages.imported.nix_instawow import nix_instawow
@@ -27165,6 +27166,7 @@ PACKAGES: Map[str, Package] = Map([
   ('inspector', nix_inspector),
   ('inspectrum', nix_inspectrum),
   ('inspircd', nix_inspircd),
+  ('install-agent-skills', nix_install_agent_skills),
   ('install-nothing', nix_install_nothing),
   ('instaloader', nix_instaloader),
   ('instawow', nix_instawow),

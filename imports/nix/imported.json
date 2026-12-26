@@ -72061,6 +72061,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_inspircd"
   },
+  "install-agent-skills": {
+    "attr": "installAgentSkills",
+    "module": "nix_install_agent_skills",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_install_agent_skills"
+  },
   "install-nothing": {
     "attr": "install-nothing",
     "module": "nix_install_nothing",
