@@ -17274,6 +17274,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_asio"
   },
+  "asio-1.32.0": {
+    "attr": "dependency:/nix/store/mx5vgqralqg61ps817f2g9dldm5656bl-asio-1.32.0.drv",
+    "module": "nix_asio_1_32_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_asio_1_32_0"
+  },
   "askalono": {
     "attr": "askalono",
     "module": "nix_askalono",
@@ -65993,8 +65999,20 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hicolor_icon_theme"
   },
+  "hid-listen": {
+    "attr": "hid-listen",
+    "module": "nix_hid_listen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hid_listen"
+  },
+  "hid-tools": {
+    "attr": "hid-tools",
+    "module": "nix_hid_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hid_tools"
+  },
   "hidapi": {
-    "attr": "dependency:/nix/store/zmhc5clmnian3wix6zqfwkkj8q88pg8q-hidapi-0.15.0.drv",
+    "attr": "hidapi",
     "module": "nix_hidapi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hidapi"
@@ -66005,23 +66023,137 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hidapi_0_16_0"
   },
+  "hidapitester": {
+    "attr": "hidapitester",
+    "module": "nix_hidapitester",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hidapitester"
+  },
+  "hidrd": {
+    "attr": "hidrd",
+    "module": "nix_hidrd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hidrd"
+  },
+  "hidviz": {
+    "attr": "hidviz",
+    "module": "nix_hidviz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hidviz"
+  },
+  "hiera-eyaml": {
+    "attr": "hiera-eyaml",
+    "module": "nix_hiera_eyaml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hiera_eyaml"
+  },
+  "hieroglyphic": {
+    "attr": "hieroglyphic",
+    "module": "nix_hieroglyphic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hieroglyphic"
+  },
+  "hifile": {
+    "attr": "hifile",
+    "module": "nix_hifile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hifile"
+  },
+  "higan": {
+    "attr": "higan",
+    "module": "nix_higan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_higan"
+  },
+  "high-tide": {
+    "attr": "high-tide",
+    "module": "nix_high_tide",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_high_tide"
+  },
   "highfive": {
-    "attr": "dependency:/nix/store/483nwsp53fqz8b5zfdd2hpmfg1d133ny-highfive-3.3.0.drv",
+    "attr": "highfive",
     "module": "nix_highfive",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_highfive"
   },
+  "highfive-mpi": {
+    "attr": "highfive-mpi",
+    "module": "nix_highfive_mpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highfive_mpi"
+  },
   "highlight": {
-    "attr": "dependency:/nix/store/5hr0vjpqcrcmw0yskjcdp6y0sjlxlrr1-highlight-4.21.drv",
+    "attr": "highlight",
     "module": "nix_highlight",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_highlight"
   },
+  "highlight-pointer": {
+    "attr": "highlight-pointer",
+    "module": "nix_highlight_pointer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highlight_pointer"
+  },
   "highs": {
-    "attr": "dependency:/nix/store/hlhrgg8p7bnshxrhmd6afvzx3nlqklm5-highs-1.16.1.drv",
+    "attr": "highs",
     "module": "nix_highs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_highs"
+  },
+  "highscore": {
+    "attr": "highscore",
+    "module": "nix_highscore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highscore"
+  },
+  "highscore-blastem": {
+    "attr": "highscore-blastem",
+    "module": "nix_highscore_blastem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highscore_blastem"
+  },
+  "highscore-bsnes": {
+    "attr": "highscore-bsnes",
+    "module": "nix_highscore_bsnes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highscore_bsnes"
+  },
+  "highscore-desmume": {
+    "attr": "highscore-desmume",
+    "module": "nix_highscore_desmume",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highscore_desmume"
+  },
+  "highscore-gearsystem": {
+    "attr": "highscore-gearsystem",
+    "module": "nix_highscore_gearsystem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highscore_gearsystem"
+  },
+  "highscore-mednafen": {
+    "attr": "highscore-mednafen",
+    "module": "nix_highscore_mednafen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highscore_mednafen"
+  },
+  "highscore-mgba": {
+    "attr": "highscore-mgba",
+    "module": "nix_highscore_mgba",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highscore_mgba"
+  },
+  "highscore-mupen64plus": {
+    "attr": "highscore-mupen64plus",
+    "module": "nix_highscore_mupen64plus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highscore_mupen64plus"
+  },
+  "highscore-unwrapped": {
+    "attr": "dependency:/nix/store/ciz138792mbfh5922hi8j1yc5ckkz3y3-highscore-unwrapped-0-unstable-2026-02-01.drv",
+    "module": "nix_highscore_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highscore_unwrapped"
   },
   "hinotify": {
     "attr": "dependency:/nix/store/pxhkykfgafjs7jj61alrql0zhbfbyp38-hinotify-0.4.2.drv",
@@ -68849,6 +68981,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libchardet"
   },
+  "libchdr": {
+    "attr": "dependency:/nix/store/kvm2ra0qdp9xq3zgr9rwivyrvq5d4r2p-libchdr-0-unstable-2025-12-27.drv",
+    "module": "nix_libchdr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libchdr"
+  },
   "libchewing": {
     "attr": "dependency:/nix/store/xsqmkzi28v959k8092jc5dkk123ajp61-libchewing-0.13.1.drv",
     "module": "nix_libchewing",
@@ -69674,6 +69812,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libheif"
   },
+  "libhighscore": {
+    "attr": "dependency:/nix/store/m05af2n191hqd3b44mim5zqr01s0xla7-libhighscore-0-unstable-2026-04-01.drv",
+    "module": "nix_libhighscore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libhighscore"
+  },
   "libhubbub": {
     "attr": "dependency:/nix/store/3vvhikrpb1iyaglyb2h01qnnjq6yl4sf-libhubbub-0.3.8.drv",
     "module": "nix_libhubbub",
@@ -70003,6 +70147,12 @@
     "module": "nix_libmanette",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmanette"
+  },
+  "libmanette-0.2.13-unstable-2025-10-10": {
+    "attr": "dependency:/nix/store/1260b9ccsxc8kkgv3j195f2c6w6sn4gw-libmanette-0.2.13-unstable-2025-10-10.drv",
+    "module": "nix_libmanette_0_2_13_unstable_2025_10_10",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmanette_0_2_13_unstable_2025_10_10"
   },
   "libmateweather": {
     "attr": "dependency:/nix/store/xf6xc71b0ma6mq7zm1d74174g8gi9ich-libmateweather-1.28.2.drv",
@@ -73814,6 +73964,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mpdecimal"
   },
+  "mpegdash": {
+    "attr": "dependency:/nix/store/xwkzg3qvbwj53psrixhws4z8gac2k0x8-python3.13-mpegdash-0.4.1.drv",
+    "module": "nix_mpegdash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mpegdash"
+  },
   "mpfi": {
     "attr": "dependency:/nix/store/217ab918dwyfriarl72yzz0gr86r9vwn-mpfi-1.5.4.drv",
     "module": "nix_mpfi",
@@ -73987,6 +74143,12 @@
     "module": "nix_mupdf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mupdf"
+  },
+  "mupen64plus": {
+    "attr": "dependency:/nix/store/5f4kjvcfbrapywrdq6n06izmnchigig9-mupen64plus-2.6.0.drv",
+    "module": "nix_mupen64plus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mupen64plus"
   },
   "musl": {
     "attr": "dependency:/nix/store/sqjdhgjbiwd534lxr88i7ffxhza1v0h4-musl-1.2.6.drv",
@@ -78374,6 +78536,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pypng"
   },
+  "pypresence": {
+    "attr": "dependency:/nix/store/cypbpdb6izqfiqxmgs1y0ixabgbsjrix-python3.13-pypresence-4.6.1.drv",
+    "module": "nix_pypresence",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pypresence"
+  },
   "pyproject-api": {
     "attr": "dependency:/nix/store/h80zpiz3ads5p9zcj48j0q4gcbzlayxp-python3.14-pyproject-api-1.10.0.drv",
     "module": "nix_pyproject_api",
@@ -78872,6 +79040,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_memcached"
   },
+  "python-mpd2": {
+    "attr": "dependency:/nix/store/bw7s5gw3ib8i8869ybb11hbkvf86n9qx-python3.13-python-mpd2-3.1.2.drv",
+    "module": "nix_python_mpd2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_mpd2"
+  },
   "python-multipart": {
     "attr": "dependency:/nix/store/m67hnkpizpjngshnhpb8584z8wnnykxi-python3.14-python-multipart-0.0.34.drv",
     "module": "nix_python_multipart",
@@ -78919,6 +79093,12 @@
     "module": "nix_python3_3_11_18",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python3_3_11_18"
+  },
+  "python3-3.13.18": {
+    "attr": "dependency:/nix/store/ysf93jjdwzws92v05kqd3vi5d197iil9-python3-3.13.18.drv",
+    "module": "nix_python3_3_13_18",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python3_3_13_18"
   },
   "python3-minimal": {
     "attr": "dependency:/nix/store/ibzw9rj5vin11ix7mvj9pjb3fg6rzhyd-python3-minimal-3.14.10.drv",
@@ -79669,6 +79849,12 @@
     "module": "nix_rastertosag_gdi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rastertosag_gdi"
+  },
+  "ratelimit": {
+    "attr": "dependency:/nix/store/871yfidh0whd3k5s3d0znqc759rl0hby-python3.13-ratelimit-2.2.1.drv",
+    "module": "nix_ratelimit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratelimit"
   },
   "ratify": {
     "attr": "dependency:/nix/store/9aq04p0q819wm7qqdm0sl8cmvwyv805h-ratify-0-unstable-2021-02-21.drv",
@@ -83431,6 +83617,12 @@
     "module": "nix_ticcutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ticcutils"
+  },
+  "tidalapi": {
+    "attr": "dependency:/nix/store/h29633y2cikkxg83fg471d6k9b44scmb-python3.13-tidalapi-0.8.11.drv",
+    "module": "nix_tidalapi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tidalapi"
   },
   "tie": {
     "attr": "dependency:/nix/store/a231qiq75h3855bwfffnl42yf7p6mb50-tie-2.4.drv",

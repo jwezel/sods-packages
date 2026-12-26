@@ -2862,6 +2862,7 @@ from sods_packages.imported.nix_ashell import nix_ashell
 from sods_packages.imported.nix_ashpd_demo import nix_ashpd_demo
 from sods_packages.imported.nix_ashuffle import nix_ashuffle
 from sods_packages.imported.nix_asio import nix_asio
+from sods_packages.imported.nix_asio_1_32_0 import nix_asio_1_32_0
 from sods_packages.imported.nix_askalono import nix_askalono
 from sods_packages.imported.nix_asl import nix_asl
 from sods_packages.imported.nix_asleap import nix_asleap
@@ -10758,11 +10759,32 @@ from sods_packages.imported.nix_hhexen import nix_hhexen
 from sods_packages.imported.nix_hhpc import nix_hhpc
 from sods_packages.imported.nix_hickory_dns import nix_hickory_dns
 from sods_packages.imported.nix_hicolor_icon_theme import nix_hicolor_icon_theme
+from sods_packages.imported.nix_hid_listen import nix_hid_listen
+from sods_packages.imported.nix_hid_tools import nix_hid_tools
 from sods_packages.imported.nix_hidapi import nix_hidapi
 from sods_packages.imported.nix_hidapi_0_16_0 import nix_hidapi_0_16_0
+from sods_packages.imported.nix_hidapitester import nix_hidapitester
+from sods_packages.imported.nix_hidrd import nix_hidrd
+from sods_packages.imported.nix_hidviz import nix_hidviz
+from sods_packages.imported.nix_hiera_eyaml import nix_hiera_eyaml
+from sods_packages.imported.nix_hieroglyphic import nix_hieroglyphic
+from sods_packages.imported.nix_hifile import nix_hifile
+from sods_packages.imported.nix_higan import nix_higan
+from sods_packages.imported.nix_high_tide import nix_high_tide
 from sods_packages.imported.nix_highfive import nix_highfive
+from sods_packages.imported.nix_highfive_mpi import nix_highfive_mpi
 from sods_packages.imported.nix_highlight import nix_highlight
+from sods_packages.imported.nix_highlight_pointer import nix_highlight_pointer
 from sods_packages.imported.nix_highs import nix_highs
+from sods_packages.imported.nix_highscore import nix_highscore
+from sods_packages.imported.nix_highscore_blastem import nix_highscore_blastem
+from sods_packages.imported.nix_highscore_bsnes import nix_highscore_bsnes
+from sods_packages.imported.nix_highscore_desmume import nix_highscore_desmume
+from sods_packages.imported.nix_highscore_gearsystem import nix_highscore_gearsystem
+from sods_packages.imported.nix_highscore_mednafen import nix_highscore_mednafen
+from sods_packages.imported.nix_highscore_mgba import nix_highscore_mgba
+from sods_packages.imported.nix_highscore_mupen64plus import nix_highscore_mupen64plus
+from sods_packages.imported.nix_highscore_unwrapped import nix_highscore_unwrapped
 from sods_packages.imported.nix_hinotify import nix_hinotify
 from sods_packages.imported.nix_hiredis import nix_hiredis
 from sods_packages.imported.nix_hivex import nix_hivex
@@ -11234,6 +11256,7 @@ from sods_packages.imported.nix_libcdr import nix_libcdr
 from sods_packages.imported.nix_libcerf import nix_libcerf
 from sods_packages.imported.nix_libchamplain import nix_libchamplain
 from sods_packages.imported.nix_libchardet import nix_libchardet
+from sods_packages.imported.nix_libchdr import nix_libchdr
 from sods_packages.imported.nix_libchewing import nix_libchewing
 from sods_packages.imported.nix_libcifpp import nix_libcifpp
 from sods_packages.imported.nix_libcloudproviders import nix_libcloudproviders
@@ -11371,6 +11394,7 @@ from sods_packages.imported.nix_libhandy import nix_libhandy
 from sods_packages.imported.nix_libhangul import nix_libhangul
 from sods_packages.imported.nix_libharu import nix_libharu
 from sods_packages.imported.nix_libheif import nix_libheif
+from sods_packages.imported.nix_libhighscore import nix_libhighscore
 from sods_packages.imported.nix_libhubbub import nix_libhubbub
 from sods_packages.imported.nix_libhwy import nix_libhwy
 from sods_packages.imported.nix_libiberty import nix_libiberty
@@ -11426,6 +11450,7 @@ from sods_packages.imported.nix_libltc import nix_libltc
 from sods_packages.imported.nix_libmaa import nix_libmaa
 from sods_packages.imported.nix_libmad import nix_libmad
 from sods_packages.imported.nix_libmanette import nix_libmanette
+from sods_packages.imported.nix_libmanette_0_2_13_unstable_2025_10_10 import nix_libmanette_0_2_13_unstable_2025_10_10
 from sods_packages.imported.nix_libmateweather import nix_libmateweather
 from sods_packages.imported.nix_libmatheval import nix_libmatheval
 from sods_packages.imported.nix_libmatroska import nix_libmatroska
@@ -12061,6 +12086,7 @@ from sods_packages.imported.nix_moto import nix_moto
 from sods_packages.imported.nix_motor import nix_motor
 from sods_packages.imported.nix_mountpoints import nix_mountpoints
 from sods_packages.imported.nix_mpdecimal import nix_mpdecimal
+from sods_packages.imported.nix_mpegdash import nix_mpegdash
 from sods_packages.imported.nix_mpfi import nix_mpfi
 from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods_packages.imported.nix_mpg123 import nix_mpg123
@@ -12090,6 +12116,7 @@ from sods_packages.imported.nix_multipart_form import nix_multipart_form
 from sods_packages.imported.nix_mumps import nix_mumps
 from sods_packages.imported.nix_munge import nix_munge
 from sods_packages.imported.nix_mupdf import nix_mupdf
+from sods_packages.imported.nix_mupen64plus import nix_mupen64plus
 from sods_packages.imported.nix_musl import nix_musl
 from sods_packages.imported.nix_mustache import nix_mustache
 from sods_packages.imported.nix_mutagen import nix_mutagen
@@ -12819,6 +12846,7 @@ from sods_packages.imported.nix_pyparsing import nix_pyparsing
 from sods_packages.imported.nix_pypdf3 import nix_pypdf3
 from sods_packages.imported.nix_pyphen import nix_pyphen
 from sods_packages.imported.nix_pypng import nix_pypng
+from sods_packages.imported.nix_pypresence import nix_pypresence
 from sods_packages.imported.nix_pyproject_api import nix_pyproject_api
 from sods_packages.imported.nix_pyproject_hooks import nix_pyproject_hooks
 from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
@@ -12902,6 +12930,7 @@ from sods_packages.imported.nix_python_ldap import nix_python_ldap
 from sods_packages.imported.nix_python_lorem import nix_python_lorem
 from sods_packages.imported.nix_python_magic import nix_python_magic
 from sods_packages.imported.nix_python_memcached import nix_python_memcached
+from sods_packages.imported.nix_python_mpd2 import nix_python_mpd2
 from sods_packages.imported.nix_python_multipart import nix_python_multipart
 from sods_packages.imported.nix_python_pam import nix_python_pam
 from sods_packages.imported.nix_python_socks import nix_python_socks
@@ -12910,6 +12939,7 @@ from sods_packages.imported.nix_python_xlib import nix_python_xlib
 from sods_packages.imported.nix_python_yubico import nix_python_yubico
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_python3_3_11_18 import nix_python3_3_11_18
+from sods_packages.imported.nix_python3_3_13_18 import nix_python3_3_13_18
 from sods_packages.imported.nix_python3_minimal import nix_python3_minimal
 from sods_packages.imported.nix_pythran import nix_pythran
 from sods_packages.imported.nix_pytz import nix_pytz
@@ -13035,6 +13065,7 @@ from sods_packages.imported.nix_raspberrypi_dtbs import nix_raspberrypi_dtbs
 from sods_packages.imported.nix_raspberrypi_firmware import nix_raspberrypi_firmware
 from sods_packages.imported.nix_rasqal import nix_rasqal
 from sods_packages.imported.nix_rastertosag_gdi import nix_rastertosag_gdi
+from sods_packages.imported.nix_ratelimit import nix_ratelimit
 from sods_packages.imported.nix_ratify import nix_ratify
 from sods_packages.imported.nix_rav1e import nix_rav1e
 from sods_packages.imported.nix_raw_strings_qq import nix_raw_strings_qq
@@ -13661,6 +13692,7 @@ from sods_packages.imported.nix_thrift import nix_thrift
 from sods_packages.imported.nix_thrift_0_24_0 import nix_thrift_0_24_0
 from sods_packages.imported.nix_tibs import nix_tibs
 from sods_packages.imported.nix_ticcutils import nix_ticcutils
+from sods_packages.imported.nix_tidalapi import nix_tidalapi
 from sods_packages.imported.nix_tie import nix_tie
 from sods_packages.imported.nix_tiledb import nix_tiledb
 from sods_packages.imported.nix_timbl import nix_timbl
@@ -17083,6 +17115,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ashpd-demo', nix_ashpd_demo),
   ('ashuffle', nix_ashuffle),
   ('asio', nix_asio),
+  ('asio-1.32.0', nix_asio_1_32_0),
   ('askalono', nix_askalono),
   ('asl', nix_asl),
   ('asleap', nix_asleap),
@@ -24979,11 +25012,32 @@ PACKAGES: Map[str, Package] = Map([
   ('hhpc', nix_hhpc),
   ('hickory-dns', nix_hickory_dns),
   ('hicolor-icon-theme', nix_hicolor_icon_theme),
+  ('hid-listen', nix_hid_listen),
+  ('hid-tools', nix_hid_tools),
   ('hidapi', nix_hidapi),
   ('hidapi-0.16.0', nix_hidapi_0_16_0),
+  ('hidapitester', nix_hidapitester),
+  ('hidrd', nix_hidrd),
+  ('hidviz', nix_hidviz),
+  ('hiera-eyaml', nix_hiera_eyaml),
+  ('hieroglyphic', nix_hieroglyphic),
+  ('hifile', nix_hifile),
+  ('higan', nix_higan),
+  ('high-tide', nix_high_tide),
   ('highfive', nix_highfive),
+  ('highfive-mpi', nix_highfive_mpi),
   ('highlight', nix_highlight),
+  ('highlight-pointer', nix_highlight_pointer),
   ('highs', nix_highs),
+  ('highscore', nix_highscore),
+  ('highscore-blastem', nix_highscore_blastem),
+  ('highscore-bsnes', nix_highscore_bsnes),
+  ('highscore-desmume', nix_highscore_desmume),
+  ('highscore-gearsystem', nix_highscore_gearsystem),
+  ('highscore-mednafen', nix_highscore_mednafen),
+  ('highscore-mgba', nix_highscore_mgba),
+  ('highscore-mupen64plus', nix_highscore_mupen64plus),
+  ('highscore-unwrapped', nix_highscore_unwrapped),
   ('hinotify', nix_hinotify),
   ('hiredis', nix_hiredis),
   ('hivex', nix_hivex),
@@ -25455,6 +25509,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libcerf', nix_libcerf),
   ('libchamplain', nix_libchamplain),
   ('libchardet', nix_libchardet),
+  ('libchdr', nix_libchdr),
   ('libchewing', nix_libchewing),
   ('libcifpp', nix_libcifpp),
   ('libcloudproviders', nix_libcloudproviders),
@@ -25592,6 +25647,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libhangul', nix_libhangul),
   ('libharu', nix_libharu),
   ('libheif', nix_libheif),
+  ('libhighscore', nix_libhighscore),
   ('libhubbub', nix_libhubbub),
   ('libhwy', nix_libhwy),
   ('libiberty', nix_libiberty),
@@ -25647,6 +25703,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmaa', nix_libmaa),
   ('libmad', nix_libmad),
   ('libmanette', nix_libmanette),
+  ('libmanette-0.2.13-unstable-2025-10-10', nix_libmanette_0_2_13_unstable_2025_10_10),
   ('libmateweather', nix_libmateweather),
   ('libmatheval', nix_libmatheval),
   ('libmatroska', nix_libmatroska),
@@ -26282,6 +26339,7 @@ PACKAGES: Map[str, Package] = Map([
   ('motor', nix_motor),
   ('mountpoints', nix_mountpoints),
   ('mpdecimal', nix_mpdecimal),
+  ('mpegdash', nix_mpegdash),
   ('mpfi', nix_mpfi),
   ('mpfr', nix_mpfr),
   ('mpg123', nix_mpg123),
@@ -26311,6 +26369,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mumps', nix_mumps),
   ('munge', nix_munge),
   ('mupdf', nix_mupdf),
+  ('mupen64plus', nix_mupen64plus),
   ('musl', nix_musl),
   ('mustache', nix_mustache),
   ('mutagen', nix_mutagen),
@@ -27040,6 +27099,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pypdf3', nix_pypdf3),
   ('pyphen', nix_pyphen),
   ('pypng', nix_pypng),
+  ('pypresence', nix_pypresence),
   ('pyproject-api', nix_pyproject_api),
   ('pyproject-hooks', nix_pyproject_hooks),
   ('pyproject-metadata', nix_pyproject_metadata),
@@ -27123,6 +27183,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-lorem', nix_python_lorem),
   ('python-magic', nix_python_magic),
   ('python-memcached', nix_python_memcached),
+  ('python-mpd2', nix_python_mpd2),
   ('python-multipart', nix_python_multipart),
   ('python-pam', nix_python_pam),
   ('python-socks', nix_python_socks),
@@ -27131,6 +27192,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-yubico', nix_python_yubico),
   ('python3', nix_python3),
   ('python3-3.11.18', nix_python3_3_11_18),
+  ('python3-3.13.18', nix_python3_3_13_18),
   ('python3-minimal', nix_python3_minimal),
   ('pythran', nix_pythran),
   ('pytz', nix_pytz),
@@ -27256,6 +27318,7 @@ PACKAGES: Map[str, Package] = Map([
   ('raspberrypi-firmware', nix_raspberrypi_firmware),
   ('rasqal', nix_rasqal),
   ('rastertosag-gdi', nix_rastertosag_gdi),
+  ('ratelimit', nix_ratelimit),
   ('ratify', nix_ratify),
   ('rav1e', nix_rav1e),
   ('raw-strings-qq', nix_raw_strings_qq),
@@ -27882,6 +27945,7 @@ PACKAGES: Map[str, Package] = Map([
   ('thrift-0.24.0', nix_thrift_0_24_0),
   ('tibs', nix_tibs),
   ('ticcutils', nix_ticcutils),
+  ('tidalapi', nix_tidalapi),
   ('tie', nix_tie),
   ('tiledb', nix_tiledb),
   ('timbl', nix_timbl),
