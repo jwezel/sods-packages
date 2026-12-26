@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "jai",
   "error": "jai: missing source metadata",
+  "last_triage_error": "jai 0.2.029 is distributed only as a closed-beta zip via Nixpkgs requireFile (jai-beta-2-029.zip, sha256-LH49sPgtn4TccDQa1080cnCnH/zlyZa1Jc4Y1DScJOc=) with no fetchable upstream URL; the recipe is a buildFHSEnv wrapper and its source is user-supplied, so no URL/hash can be imported.",
   "metadata": {
     "attr": "jai",
     "availableOnHost": true,
@@ -53,5 +55,5 @@
     "version": "0.2.029"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
