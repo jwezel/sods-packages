@@ -56367,6 +56367,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gitea_mcp_server"
   },
+  "giter8": {
+    "attr": "giter8",
+    "module": "nix_giter8",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_giter8"
+  },
+  "giter8-java-deps": {
+    "attr": "giter8-java-deps",
+    "module": "nix_giter8_java_deps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_giter8_java_deps"
+  },
   "gitfetch": {
     "attr": "gitfetch",
     "module": "nix_gitfetch",

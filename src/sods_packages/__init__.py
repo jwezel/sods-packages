@@ -9195,6 +9195,8 @@ from sods_packages.imported.nix_gitea import nix_gitea
 from sods_packages.imported.nix_gitea_actions_runner import nix_gitea_actions_runner
 from sods_packages.imported.nix_gitea_cli import nix_gitea_cli
 from sods_packages.imported.nix_gitea_mcp_server import nix_gitea_mcp_server
+from sods_packages.imported.nix_giter8 import nix_giter8
+from sods_packages.imported.nix_giter8_java_deps import nix_giter8_java_deps
 from sods_packages.imported.nix_gitfetch import nix_gitfetch
 from sods_packages.imported.nix_gitflow import nix_gitflow
 from sods_packages.imported.nix_gitfourchette import nix_gitfourchette
@@ -22853,6 +22855,8 @@ PACKAGES: Map[str, Package] = Map([
   ('gitea-actions-runner', nix_gitea_actions_runner),
   ('gitea-cli', nix_gitea_cli),
   ('gitea-mcp-server', nix_gitea_mcp_server),
+  ('giter8', nix_giter8),
+  ('giter8-java-deps', nix_giter8_java_deps),
   ('gitfetch', nix_gitfetch),
   ('gitflow', nix_gitflow),
   ('gitfourchette', nix_gitfourchette),
