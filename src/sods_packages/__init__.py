@@ -9516,6 +9516,7 @@ from sods_packages.imported.nix_gnss_sdr import nix_gnss_sdr
 from sods_packages.imported.nix_gnss_share import nix_gnss_share
 from sods_packages.imported.nix_gnu_apl import nix_gnu_apl
 from sods_packages.imported.nix_gnu_cim import nix_gnu_cim
+from sods_packages.imported.nix_gnu_config import nix_gnu_config
 from sods_packages.imported.nix_gnu_efi import nix_gnu_efi
 from sods_packages.imported.nix_gnu_pw_mgr import nix_gnu_pw_mgr
 from sods_packages.imported.nix_gnu_shepherd import nix_gnu_shepherd
@@ -23438,6 +23439,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gnss-share', nix_gnss_share),
   ('gnu-apl', nix_gnu_apl),
   ('gnu-cim', nix_gnu_cim),
+  ('gnu-config', nix_gnu_config),
   ('gnu-efi', nix_gnu_efi),
   ('gnu-pw-mgr', nix_gnu_pw_mgr),
   ('gnu-shepherd', nix_gnu_shepherd),
