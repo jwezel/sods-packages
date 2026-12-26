@@ -16,7 +16,7 @@ nix_inetutils = package(
     name='inetutils-2.7.tar.gz',
     sha256='11n01vsd51r7qraaaylhhx04hq4s6vcq0896zkz0yp1wvqfbwmm1',
     url='https://ftpmirror.gnu.org/inetutils/inetutils-2.7.tar.gz',
-    urls=('https://ftp.nluug.nl/pub/gnu/inetutils/inetutils-2.7.tar.gz', 'https://mirrors.kernel.org/gnu/inetutils/inetutils-2.7.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/inetutils/inetutils-2.7.tar.gz', 'https://mirror.dogado.de/gnu/inetutils/inetutils-2.7.tar.gz', 'https://mirror.tochlab.net/pub/gnu/inetutils/inetutils-2.7.tar.gz', 'https://ftp.gnu.org/pub/gnu/inetutils/inetutils-2.7.tar.gz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/inetutils/inetutils-2.7.tar.gz', 'https://mirrors.kernel.org/gnu/inetutils/inetutils-2.7.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/inetutils/inetutils-2.7.tar.gz', 'https://mirror.dogado.de/gnu/inetutils/inetutils-2.7.tar.gz', 'https://mirror.tochlab.net/pub/gnu/inetutils/inetutils-2.7.tar.gz', 'https://ftp.gnu.org/pub/gnu/inetutils/inetutils-2.7.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/inetutils/inetutils-2.7.tar.gz'),
   ),
   build_system=gnu_build_system,
   outputs=('out', 'apparmor', 'info', 'man'),
