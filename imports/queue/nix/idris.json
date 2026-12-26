@@ -1,0 +1,51 @@
+{
+  "attr": "idris",
+  "error": "idris: missing source metadata",
+  "metadata": {
+    "attr": "idris",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/iq15xyb2vbg1j9mw2hp7lhmsx0n0a6d7-idris-1.3.4.drv": {
+        "attr": "idris",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/iq15xyb2vbg1j9mw2hp7lhmsx0n0a6d7-idris-1.3.4.drv",
+        "homepage": "",
+        "license": "",
+        "name": "idris-with-packages-1.3.4",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "idris",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "1.3.4"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/iq15xyb2vbg1j9mw2hp7lhmsx0n0a6d7-idris-1.3.4.drv",
+    "homepage": "",
+    "license": "",
+    "name": "idris-with-packages-1.3.4",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "idris",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "1.3.4"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
