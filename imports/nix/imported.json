@@ -52263,6 +52263,11 @@
     "variable": "nix_flamp"
   },
   "flang": {
+    "aliases": [
+      "flang_20",
+      "flang_21",
+      "flang_22"
+    ],
     "attr": "flang",
     "module": "nix_flang",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -56615,6 +56620,12 @@
     "variable": "nix_gcc_wrapper"
   },
   "gccgo": {
+    "aliases": [
+      "gccgo13",
+      "gccgo14",
+      "gccgo15",
+      "gccgo16"
+    ],
     "attr": "gccgo",
     "module": "nix_gccgo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -57761,6 +57772,12 @@
     "variable": "nix_gforth_boot"
   },
   "gfortran": {
+    "aliases": [
+      "gfortran13",
+      "gfortran14",
+      "gfortran15",
+      "gfortran16"
+    ],
     "attr": "gfortran",
     "module": "nix_gfortran",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -60828,12 +60845,22 @@
     "variable": "nix_gn"
   },
   "gnat": {
+    "aliases": [
+      "gnat13",
+      "gnat14"
+    ],
     "attr": "gnat",
     "module": "nix_gnat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnat"
   },
   "gnat-bootstrap": {
+    "aliases": [
+      "gnat-bootstrap13",
+      "gnat-bootstrap14",
+      "gnat-bootstrap15",
+      "gnat-bootstrap16"
+    ],
     "attr": "gnat-bootstrap",
     "module": "nix_gnat_bootstrap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
