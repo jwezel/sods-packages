@@ -9280,6 +9280,7 @@ from sods_packages.imported.nix_gitu import nix_gitu
 from sods_packages.imported.nix_gitui import nix_gitui
 from sods_packages.imported.nix_gitup import nix_gitup
 from sods_packages.imported.nix_gitwatch import nix_gitwatch
+from sods_packages.imported.nix_gitweb import nix_gitweb
 from sods_packages.imported.nix_gitxray import nix_gitxray
 from sods_packages.imported.nix_givaro import nix_givaro
 from sods_packages.imported.nix_gixy import nix_gixy
@@ -23032,6 +23033,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gitui', nix_gitui),
   ('gitup', nix_gitup),
   ('gitwatch', nix_gitwatch),
+  ('gitweb', nix_gitweb),
   ('gitxray', nix_gitxray),
   ('givaro', nix_givaro),
   ('gixy', nix_gixy),

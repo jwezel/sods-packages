@@ -56883,6 +56883,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gitwatch"
   },
+  "gitweb": {
+    "attr": "gitweb",
+    "module": "nix_gitweb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitweb"
+  },
   "gitxray": {
     "attr": "gitxray",
     "module": "nix_gitxray",
