@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "glibc_multi",
   "error": "glibc-multi-2.44-79: missing source metadata",
+  "last_triage_error": "glibc_multi is a source-less runCommand aggregator (pkgs/development/libraries/glibc/multi.nix) that only symlinks outputs of glibc (x86_64) and glibc32 (pkgsi686Linux.buildPackages.glibc, an i686 glibc). It has no upstream source of its own, and its required i686 glibc dependency cannot be provided as a SODS package: SODS builds only x86_64-linux with a --disable-multilib toolchain and the host lacks 32-bit libc/libgcc, so glibc32 cannot be built without a full i686/cross toolchain.",
   "metadata": {
     "attr": "glibc-multi-2.44-79",
     "availableOnHost": true,
@@ -53,5 +55,5 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
