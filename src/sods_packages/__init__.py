@@ -10521,15 +10521,30 @@ from sods_packages.imported.nix_hcom import nix_hcom
 from sods_packages.imported.nix_hcp import nix_hcp
 from sods_packages.imported.nix_hcxdumptool import nix_hcxdumptool
 from sods_packages.imported.nix_hcxtools import nix_hcxtools
+from sods_packages.imported.nix_hd_idle import nix_hd_idle
 from sods_packages.imported.nix_hdaemonize import nix_hdaemonize
+from sods_packages.imported.nix_hdaps_gl import nix_hdaps_gl
+from sods_packages.imported.nix_hdapsd import nix_hdapsd
+from sods_packages.imported.nix_hdate import nix_hdate
+from sods_packages.imported.nix_hddfancontrol import nix_hddfancontrol
+from sods_packages.imported.nix_hddtemp import nix_hddtemp
 from sods_packages.imported.nix_hdf import nix_hdf
+from sods_packages.imported.nix_hdf5_blosc import nix_hdf5_blosc
 from sods_packages.imported.nix_hdf5_cpp import nix_hdf5_cpp
 from sods_packages.imported.nix_hdf5_cpp_fortran import nix_hdf5_cpp_fortran
 from sods_packages.imported.nix_hdf5_external_filter_plugins import nix_hdf5_external_filter_plugins
 from sods_packages.imported.nix_hdf5_fortran_mpi import nix_hdf5_fortran_mpi
 from sods_packages.imported.nix_hdf5_mpi import nix_hdf5_mpi
 from sods_packages.imported.nix_hdf5_threadsafe import nix_hdf5_threadsafe
+from sods_packages.imported.nix_hdfview import nix_hdfview
+from sods_packages.imported.nix_hdl_dump import nix_hdl_dump
+from sods_packages.imported.nix_hdos import nix_hdos
+from sods_packages.imported.nix_hdparm import nix_hdparm
+from sods_packages.imported.nix_hdr10plus import nix_hdr10plus
+from sods_packages.imported.nix_hdr10plus_tool import nix_hdr10plus_tool
 from sods_packages.imported.nix_hdrhistogram_c import nix_hdrhistogram_c
+from sods_packages.imported.nix_hdrmerge import nix_hdrmerge
+from sods_packages.imported.nix_hdrop import nix_hdrop
 from sods_packages.imported.nix_hedgehog import nix_hedgehog
 from sods_packages.imported.nix_help2man import nix_help2man
 from sods_packages.imported.nix_help2man_1_49_3 import nix_help2man_1_49_3
@@ -24498,15 +24513,30 @@ PACKAGES: Map[str, Package] = Map([
   ('hcp', nix_hcp),
   ('hcxdumptool', nix_hcxdumptool),
   ('hcxtools', nix_hcxtools),
+  ('hd-idle', nix_hd_idle),
   ('hdaemonize', nix_hdaemonize),
+  ('hdaps-gl', nix_hdaps_gl),
+  ('hdapsd', nix_hdapsd),
+  ('hdate', nix_hdate),
+  ('hddfancontrol', nix_hddfancontrol),
+  ('hddtemp', nix_hddtemp),
   ('hdf', nix_hdf),
+  ('hdf5-blosc', nix_hdf5_blosc),
   ('hdf5-cpp', nix_hdf5_cpp),
   ('hdf5-cpp-fortran', nix_hdf5_cpp_fortran),
   ('hdf5-external-filter-plugins', nix_hdf5_external_filter_plugins),
   ('hdf5-fortran-mpi', nix_hdf5_fortran_mpi),
   ('hdf5-mpi', nix_hdf5_mpi),
   ('hdf5-threadsafe', nix_hdf5_threadsafe),
+  ('hdfview', nix_hdfview),
+  ('hdl-dump', nix_hdl_dump),
+  ('hdos', nix_hdos),
+  ('hdparm', nix_hdparm),
+  ('hdr10plus', nix_hdr10plus),
+  ('hdr10plus_tool', nix_hdr10plus_tool),
   ('hdrhistogram_c', nix_hdrhistogram_c),
+  ('hdrmerge', nix_hdrmerge),
+  ('hdrop', nix_hdrop),
   ('hedgehog', nix_hedgehog),
   ('help2man', nix_help2man),
   ('help2man-1.49.3', nix_help2man_1_49_3),

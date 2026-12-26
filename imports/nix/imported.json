@@ -64547,59 +64547,158 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hcxtools"
   },
+  "hd-idle": {
+    "attr": "hd-idle",
+    "module": "nix_hd_idle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hd_idle"
+  },
   "hdaemonize": {
     "attr": "dependency:/nix/store/qsb95qwkjk6sq949ny6wmmxm88jkiza2-hdaemonize-0.5.7.drv",
     "module": "nix_hdaemonize",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hdaemonize"
   },
+  "hdaps-gl": {
+    "attr": "hdaps-gl",
+    "module": "nix_hdaps_gl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdaps_gl"
+  },
+  "hdapsd": {
+    "attr": "hdapsd",
+    "module": "nix_hdapsd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdapsd"
+  },
+  "hdate": {
+    "attr": "hdate",
+    "module": "nix_hdate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdate"
+  },
+  "hddfancontrol": {
+    "attr": "hddfancontrol",
+    "module": "nix_hddfancontrol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hddfancontrol"
+  },
+  "hddtemp": {
+    "attr": "hddtemp",
+    "module": "nix_hddtemp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hddtemp"
+  },
   "hdf": {
+    "aliases": [
+      "hdf4"
+    ],
     "attr": "dependency:/nix/store/19ggq3ch7skbjdm7hykcsfbgq43s0kml-hdf-4.3.0.drv",
     "module": "nix_hdf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hdf"
   },
+  "hdf5-blosc": {
+    "attr": "hdf5-blosc",
+    "module": "nix_hdf5_blosc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdf5_blosc"
+  },
   "hdf5-cpp": {
-    "attr": "dependency:/nix/store/lpzg3rcv6kcbnqczdvklszxv7dk0rvgs-hdf5-cpp-1.14.6.drv",
+    "aliases": [
+      "hdf5_2"
+    ],
+    "attr": "hdf5-cpp",
     "module": "nix_hdf5_cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hdf5_cpp"
   },
   "hdf5-cpp-fortran": {
+    "aliases": [
+      "hdf5-fortran"
+    ],
     "attr": "dependency:/nix/store/cwpd84m720kqbw3fmynrm3kfzyx0gypk-hdf5-cpp-fortran-1.14.6.drv",
     "module": "nix_hdf5_cpp_fortran",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hdf5_cpp_fortran"
   },
   "hdf5-external-filter-plugins": {
-    "attr": "dependency:/nix/store/9jc190km66painabaixp6sc1l6px278w-hdf5-external-filter-plugins-0.1.0-unstable-2022-11-11.drv",
+    "attr": "hdf5-external-filter-plugins",
     "module": "nix_hdf5_external_filter_plugins",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hdf5_external_filter_plugins"
   },
   "hdf5-fortran-mpi": {
-    "attr": "dependency:/nix/store/3yjzv4g86anc9y3khw1a9hc2w03c99hd-hdf5-fortran-mpi-1.14.6.drv",
+    "attr": "hdf5-fortran-mpi",
     "module": "nix_hdf5_fortran_mpi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hdf5_fortran_mpi"
   },
   "hdf5-mpi": {
-    "attr": "dependency:/nix/store/ms8pv40fvjrwg37zqvrrycyxxvd1jhx5-hdf5-mpi-1.14.6.drv",
+    "attr": "hdf5-mpi",
     "module": "nix_hdf5_mpi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hdf5_mpi"
   },
   "hdf5-threadsafe": {
-    "attr": "dependency:/nix/store/gq68mmv3z9y21pfcb9d88j82cfwrr085-hdf5-threadsafe-1.14.6.drv",
+    "attr": "hdf5-threadsafe",
     "module": "nix_hdf5_threadsafe",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hdf5_threadsafe"
   },
+  "hdfview": {
+    "attr": "hdfview",
+    "module": "nix_hdfview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdfview"
+  },
+  "hdl-dump": {
+    "attr": "hdl-dump",
+    "module": "nix_hdl_dump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdl_dump"
+  },
+  "hdos": {
+    "attr": "hdos",
+    "module": "nix_hdos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdos"
+  },
+  "hdparm": {
+    "attr": "hdparm",
+    "module": "nix_hdparm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdparm"
+  },
+  "hdr10plus": {
+    "attr": "hdr10plus",
+    "module": "nix_hdr10plus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdr10plus"
+  },
+  "hdr10plus_tool": {
+    "attr": "hdr10plus_tool",
+    "module": "nix_hdr10plus_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdr10plus_tool"
+  },
   "hdrhistogram_c": {
-    "attr": "dependency:/nix/store/b6s7kqs08rzr1zh3yr3cbv2psm3faxf0-hdrhistogram_c-0.12.1.drv",
+    "attr": "hdrhistogram_c",
     "module": "nix_hdrhistogram_c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hdrhistogram_c"
+  },
+  "hdrmerge": {
+    "attr": "hdrmerge",
+    "module": "nix_hdrmerge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdrmerge"
+  },
+  "hdrop": {
+    "attr": "hdrop",
+    "module": "nix_hdrop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hdrop"
   },
   "hedgehog": {
     "attr": "dependency:/nix/store/1x7irda8x04wbv21ci0zccfyn4znb7n4-hedgehog-1.7.drv",

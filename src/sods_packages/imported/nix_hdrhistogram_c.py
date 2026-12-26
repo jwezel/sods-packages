@@ -5,7 +5,6 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
-from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_hdrhistogram_c = package(
   name='hdrhistogram_c',
@@ -20,7 +19,6 @@ nix_hdrhistogram_c = package(
   build_system=cmake_build_system,
   inputs=(
     zlib,
-    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C port or High Dynamic Range (HDR) Histogram',

@@ -5,7 +5,8 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
-from sods_packages.imported.nix_mpich import nix_mpich
+from sods_packages.imported.nix_libaec import nix_libaec
+from sods_packages.imported.nix_openmpi import nix_openmpi
 
 nix_hdf5_mpi = package(
   name='hdf5-mpi',
@@ -21,7 +22,8 @@ nix_hdf5_mpi = package(
   outputs=('out', 'dev', 'bin'),
   inputs=(
     zlib,
-    nix_mpich,
+    nix_libaec,
+    nix_openmpi,
   ),
   impure_host_toolchain=True,
   synopsis='Data model, library, and file format for storing and managing data',
