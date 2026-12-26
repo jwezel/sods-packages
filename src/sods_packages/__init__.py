@@ -13029,6 +13029,7 @@ from sods_packages.imported.nix_kip import nix_kip
 from sods_packages.imported.nix_kirc import nix_kirc
 from sods_packages.imported.nix_kirigami import nix_kirigami
 from sods_packages.imported.nix_kirigami_addons import nix_kirigami_addons
+from sods_packages.imported.nix_kirigami_app_components import nix_kirigami_app_components
 from sods_packages.imported.nix_kirimoto import nix_kirimoto
 from sods_packages.imported.nix_kiro import nix_kiro
 from sods_packages.imported.nix_kiro_cli import nix_kiro_cli
@@ -13356,14 +13357,36 @@ from sods_packages.imported.nix_kustomize_4 import nix_kustomize_4
 from sods_packages.imported.nix_kuttl import nix_kuttl
 from sods_packages.imported.nix_kuyen_icons import nix_kuyen_icons
 from sods_packages.imported.nix_kvazaar import nix_kvazaar
+from sods_packages.imported.nix_kvirc import nix_kvirc
+from sods_packages.imported.nix_kvmarwaita import nix_kvmarwaita
+from sods_packages.imported.nix_kvmtool import nix_kvmtool
+from sods_packages.imported.nix_kvrocks import nix_kvrocks
+from sods_packages.imported.nix_kwakd import nix_kwakd
 from sods_packages.imported.nix_kwallet import nix_kwallet
 from sods_packages.imported.nix_kwayland import nix_kwayland
+from sods_packages.imported.nix_kwi import nix_kwi
 from sods_packages.imported.nix_kwidgetsaddons import nix_kwidgetsaddons
 from sods_packages.imported.nix_kwin import nix_kwin
+from sods_packages.imported.nix_kwin_effect_geometry_change import nix_kwin_effect_geometry_change
 from sods_packages.imported.nix_kwindowsystem import nix_kwindowsystem
+from sods_packages.imported.nix_kwok import nix_kwok
+from sods_packages.imported.nix_kwybars import nix_kwybars
+from sods_packages.imported.nix_kx_aspe_cli import nix_kx_aspe_cli
 from sods_packages.imported.nix_kxmlgui import nix_kxmlgui
+from sods_packages.imported.nix_kxstitch import nix_kxstitch
+from sods_packages.imported.nix_kyotocabinet import nix_kyotocabinet
 from sods_packages.imported.nix_kytea import nix_kytea
+from sods_packages.imported.nix_kythe import nix_kythe
 from sods_packages.imported.nix_kyua import nix_kyua
+from sods_packages.imported.nix_kyverno import nix_kyverno
+from sods_packages.imported.nix_kyverno_chainsaw import nix_kyverno_chainsaw
+from sods_packages.imported.nix_kzipmix import nix_kzipmix
+from sods_packages.imported.nix_l_smash import nix_l_smash
+from sods_packages.imported.nix_l2md import nix_l2md
+from sods_packages.imported.nix_l8w8jwt import nix_l8w8jwt
+from sods_packages.imported.nix_la_capitaine_icon_theme import nix_la_capitaine_icon_theme
+from sods_packages.imported.nix_lab import nix_lab
+from sods_packages.imported.nix_labctl import nix_labctl
 from sods_packages.imported.nix_ladspa_header import nix_ladspa_header
 from sods_packages.imported.nix_ladspa_sdk import nix_ladspa_sdk
 from sods_packages.imported.nix_lager import nix_lager
@@ -13613,6 +13636,7 @@ from sods_packages.imported.nix_libgeneral import nix_libgeneral
 from sods_packages.imported.nix_libgeotiff import nix_libgeotiff
 from sods_packages.imported.nix_libgepub import nix_libgepub
 from sods_packages.imported.nix_libghostty_vt import nix_libghostty_vt
+from sods_packages.imported.nix_libghostty_vt_1_0_2 import nix_libghostty_vt_1_0_2
 from sods_packages.imported.nix_libgig import nix_libgig
 from sods_packages.imported.nix_libgit2 import nix_libgit2
 from sods_packages.imported.nix_libgit2_glib import nix_libgit2_glib
@@ -14931,6 +14955,7 @@ from sods_packages.imported.nix_pecu import nix_pecu
 from sods_packages.imported.nix_peewee import nix_peewee
 from sods_packages.imported.nix_pefile import nix_pefile
 from sods_packages.imported.nix_peg import nix_peg
+from sods_packages.imported.nix_pegtl import nix_pegtl
 from sods_packages.imported.nix_pem import nix_pem
 from sods_packages.imported.nix_pendulum import nix_pendulum
 from sods_packages.imported.nix_pep440 import nix_pep440
@@ -15952,6 +15977,7 @@ from sods_packages.imported.nix_source_highlight import nix_source_highlight
 from sods_packages.imported.nix_sox import nix_sox
 from sods_packages.imported.nix_soxr import nix_soxr
 from sods_packages.imported.nix_spake2 import nix_spake2
+from sods_packages.imported.nix_span_lite import nix_span_lite
 from sods_packages.imported.nix_spandsp import nix_spandsp
 from sods_packages.imported.nix_spandsp_3_0_0 import nix_spandsp_3_0_0
 from sods_packages.imported.nix_sparrow3d import nix_sparrow3d
@@ -29887,6 +29913,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kirc', nix_kirc),
   ('kirigami', nix_kirigami),
   ('kirigami-addons', nix_kirigami_addons),
+  ('kirigami-app-components', nix_kirigami_app_components),
   ('kirimoto', nix_kirimoto),
   ('kiro', nix_kiro),
   ('kiro-cli', nix_kiro_cli),
@@ -30214,14 +30241,36 @@ PACKAGES: Map[str, Package] = Map([
   ('kuttl', nix_kuttl),
   ('kuyen-icons', nix_kuyen_icons),
   ('kvazaar', nix_kvazaar),
+  ('kvirc', nix_kvirc),
+  ('kvmarwaita', nix_kvmarwaita),
+  ('kvmtool', nix_kvmtool),
+  ('kvrocks', nix_kvrocks),
+  ('kwakd', nix_kwakd),
   ('kwallet', nix_kwallet),
   ('kwayland', nix_kwayland),
+  ('kwi', nix_kwi),
   ('kwidgetsaddons', nix_kwidgetsaddons),
   ('kwin', nix_kwin),
+  ('kwin-effect-geometry-change', nix_kwin_effect_geometry_change),
   ('kwindowsystem', nix_kwindowsystem),
+  ('kwok', nix_kwok),
+  ('kwybars', nix_kwybars),
+  ('kx-aspe-cli', nix_kx_aspe_cli),
   ('kxmlgui', nix_kxmlgui),
+  ('kxstitch', nix_kxstitch),
+  ('kyotocabinet', nix_kyotocabinet),
   ('kytea', nix_kytea),
+  ('kythe', nix_kythe),
   ('kyua', nix_kyua),
+  ('kyverno', nix_kyverno),
+  ('kyverno-chainsaw', nix_kyverno_chainsaw),
+  ('kzipmix', nix_kzipmix),
+  ('l-smash', nix_l_smash),
+  ('l2md', nix_l2md),
+  ('l8w8jwt', nix_l8w8jwt),
+  ('la-capitaine-icon-theme', nix_la_capitaine_icon_theme),
+  ('lab', nix_lab),
+  ('labctl', nix_labctl),
   ('ladspa-header', nix_ladspa_header),
   ('ladspa-sdk', nix_ladspa_sdk),
   ('lager', nix_lager),
@@ -30471,6 +30520,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libgeotiff', nix_libgeotiff),
   ('libgepub', nix_libgepub),
   ('libghostty-vt', nix_libghostty_vt),
+  ('libghostty-vt-1.0.2', nix_libghostty_vt_1_0_2),
   ('libgig', nix_libgig),
   ('libgit2', nix_libgit2),
   ('libgit2-glib', nix_libgit2_glib),
@@ -31789,6 +31839,7 @@ PACKAGES: Map[str, Package] = Map([
   ('peewee', nix_peewee),
   ('pefile', nix_pefile),
   ('peg', nix_peg),
+  ('pegtl', nix_pegtl),
   ('pem', nix_pem),
   ('pendulum', nix_pendulum),
   ('pep440', nix_pep440),
@@ -32810,6 +32861,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sox', nix_sox),
   ('soxr', nix_soxr),
   ('spake2', nix_spake2),
+  ('span-lite', nix_span_lite),
   ('spandsp', nix_spandsp),
   ('spandsp-3.0.0', nix_spandsp_3_0_0),
   ('sparrow3d', nix_sparrow3d),

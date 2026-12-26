@@ -5,8 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_atf import nix_atf
-from sods.pkgs import sqlite
 from sods_packages.imported.nix_lutok import nix_lutok
+from sods.pkgs import sqlite
 
 nix_kyua = package(
   name='kyua',
@@ -22,8 +22,8 @@ nix_kyua = package(
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_atf,
-    sqlite,
     nix_lutok,
+    sqlite,
   ),
   impure_host_toolchain=True,
   synopsis='Testing framework for infrastructure software',
