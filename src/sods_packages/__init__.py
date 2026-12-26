@@ -11742,6 +11742,7 @@ from sods_packages.imported.nix_inormalize import nix_inormalize
 from sods_packages.imported.nix_inotify import nix_inotify
 from sods_packages.imported.nix_inotify_info import nix_inotify_info
 from sods_packages.imported.nix_inotify_tools import nix_inotify_tools
+from sods_packages.imported.nix_input_fonts import nix_input_fonts
 from sods_packages.imported.nix_input_leap import nix_input_leap
 from sods_packages.imported.nix_input_remapper import nix_input_remapper
 from sods_packages.imported.nix_inputmodule_control import nix_inputmodule_control
@@ -27113,6 +27114,7 @@ PACKAGES: Map[str, Package] = Map([
   ('inotify', nix_inotify),
   ('inotify-info', nix_inotify_info),
   ('inotify-tools', nix_inotify_tools),
+  ('input-fonts', nix_input_fonts),
   ('input-leap', nix_input_leap),
   ('input-remapper', nix_input_remapper),
   ('inputmodule-control', nix_inputmodule_control),

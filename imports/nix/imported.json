@@ -71956,6 +71956,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_inotify_tools"
   },
+  "input-fonts": {
+    "attr": "input-fonts",
+    "module": "nix_input_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_input_fonts"
+  },
   "input-leap": {
     "attr": "input-leap",
     "module": "nix_input_leap",
