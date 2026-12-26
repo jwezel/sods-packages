@@ -6591,6 +6591,7 @@ from sods_packages.imported.nix_dbus_broker import nix_dbus_broker
 from sods_packages.imported.nix_dbus_cplusplus import nix_dbus_cplusplus
 from sods_packages.imported.nix_dbus_cpp import nix_dbus_cpp
 from sods_packages.imported.nix_dbus_deviation import nix_dbus_deviation
+from sods_packages.imported.nix_dbus_fast import nix_dbus_fast
 from sods_packages.imported.nix_dbus_glib import nix_dbus_glib
 from sods_packages.imported.nix_dbus_java import nix_dbus_java
 from sods_packages.imported.nix_dbus_python import nix_dbus_python
@@ -13141,11 +13142,33 @@ from sods_packages.imported.nix_kool import nix_kool
 from sods_packages.imported.nix_kopia import nix_kopia
 from sods_packages.imported.nix_kopia_ui import nix_kopia_ui
 from sods_packages.imported.nix_kops import nix_kops
+from sods_packages.imported.nix_kopuz import nix_kopuz
+from sods_packages.imported.nix_kor import nix_kor
+from sods_packages.imported.nix_kora_icon_theme import nix_kora_icon_theme
+from sods_packages.imported.nix_kord import nix_kord
+from sods_packages.imported.nix_kore import nix_kore
+from sods_packages.imported.nix_koreader import nix_koreader
+from sods_packages.imported.nix_korrect import nix_korrect
+from sods_packages.imported.nix_koruri import nix_koruri
+from sods_packages.imported.nix_kotatogram_desktop import nix_kotatogram_desktop
+from sods_packages.imported.nix_kotlin import nix_kotlin
+from sods_packages.imported.nix_kotlin_cli import nix_kotlin_cli
+from sods_packages.imported.nix_kotlin_interactive_shell import nix_kotlin_interactive_shell
+from sods_packages.imported.nix_kotlin_language_server import nix_kotlin_language_server
+from sods_packages.imported.nix_kotlin_native import nix_kotlin_native
 from sods_packages.imported.nix_kotlin_toolchain_alda import nix_kotlin_toolchain_alda
+from sods_packages.imported.nix_koto import nix_koto
+from sods_packages.imported.nix_koto_ls import nix_koto_ls
+from sods_packages.imported.nix_kotofetch import nix_kotofetch
+from sods_packages.imported.nix_kotonoha import nix_kotonoha
+from sods_packages.imported.nix_koules import nix_koules
 from sods_packages.imported.nix_kpack import nix_kpack
 from sods_packages.imported.nix_kpackage import nix_kpackage
 from sods_packages.imported.nix_kparts import nix_kparts
+from sods_packages.imported.nix_kpcli import nix_kpcli
+from sods_packages.imported.nix_kphotoalbum import nix_kphotoalbum
 from sods_packages.imported.nix_kpipewire import nix_kpipewire
+from sods_packages.imported.nix_kplex import nix_kplex
 from sods_packages.imported.nix_kpmcore import nix_kpmcore
 from sods_packages.imported.nix_kpty import nix_kpty
 from sods_packages.imported.nix_kquickcharts import nix_kquickcharts
@@ -13498,6 +13521,7 @@ from sods_packages.imported.nix_libjuice import nix_libjuice
 from sods_packages.imported.nix_libjxl import nix_libjxl
 from sods_packages.imported.nix_libkate import nix_libkate
 from sods_packages.imported.nix_libkazv import nix_libkazv
+from sods_packages.imported.nix_libkdcraw import nix_libkdcraw
 from sods_packages.imported.nix_libkexiv2 import nix_libkexiv2
 from sods_packages.imported.nix_libkeyfinder import nix_libkeyfinder
 from sods_packages.imported.nix_libkiwix import nix_libkiwix
@@ -15214,6 +15238,7 @@ from sods_packages.imported.nix_pyyaml_env_tag import nix_pyyaml_env_tag
 from sods_packages.imported.nix_pyzbar import nix_pyzbar
 from sods_packages.imported.nix_pyzmq import nix_pyzmq
 from sods_packages.imported.nix_pyzstd import nix_pyzstd
+from sods_packages.imported.nix_qasync import nix_qasync
 from sods_packages.imported.nix_qbe import nix_qbe
 from sods_packages.imported.nix_qca import nix_qca
 from sods_packages.imported.nix_qcheck import nix_qcheck
@@ -15596,6 +15621,7 @@ from sods_packages.imported.nix_sdbus import nix_sdbus
 from sods_packages.imported.nix_sdbus_cpp import nix_sdbus_cpp
 from sods_packages.imported.nix_sdbus_cpp_1_5_0 import nix_sdbus_cpp_1_5_0
 from sods_packages.imported.nix_sdbus_networkmanager import nix_sdbus_networkmanager
+from sods_packages.imported.nix_sdcv import nix_sdcv
 from sods_packages.imported.nix_sdf_parse import nix_sdf_parse
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
@@ -23247,6 +23273,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dbus-cplusplus', nix_dbus_cplusplus),
   ('dbus-cpp', nix_dbus_cpp),
   ('dbus-deviation', nix_dbus_deviation),
+  ('dbus-fast', nix_dbus_fast),
   ('dbus-glib', nix_dbus_glib),
   ('dbus-java', nix_dbus_java),
   ('dbus-python', nix_dbus_python),
@@ -29797,11 +29824,33 @@ PACKAGES: Map[str, Package] = Map([
   ('kopia', nix_kopia),
   ('kopia-ui', nix_kopia_ui),
   ('kops', nix_kops),
+  ('kopuz', nix_kopuz),
+  ('kor', nix_kor),
+  ('kora-icon-theme', nix_kora_icon_theme),
+  ('kord', nix_kord),
+  ('kore', nix_kore),
+  ('koreader', nix_koreader),
+  ('korrect', nix_korrect),
+  ('koruri', nix_koruri),
+  ('kotatogram-desktop', nix_kotatogram_desktop),
+  ('kotlin', nix_kotlin),
+  ('kotlin-cli', nix_kotlin_cli),
+  ('kotlin-interactive-shell', nix_kotlin_interactive_shell),
+  ('kotlin-language-server', nix_kotlin_language_server),
+  ('kotlin-native', nix_kotlin_native),
   ('kotlin-toolchain-alda', nix_kotlin_toolchain_alda),
+  ('koto', nix_koto),
+  ('koto-ls', nix_koto_ls),
+  ('kotofetch', nix_kotofetch),
+  ('kotonoha', nix_kotonoha),
+  ('koules', nix_koules),
   ('kpack', nix_kpack),
   ('kpackage', nix_kpackage),
   ('kparts', nix_kparts),
+  ('kpcli', nix_kpcli),
+  ('kphotoalbum', nix_kphotoalbum),
   ('kpipewire', nix_kpipewire),
+  ('kplex', nix_kplex),
   ('kpmcore', nix_kpmcore),
   ('kpty', nix_kpty),
   ('kquickcharts', nix_kquickcharts),
@@ -30154,6 +30203,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libjxl', nix_libjxl),
   ('libkate', nix_libkate),
   ('libkazv', nix_libkazv),
+  ('libkdcraw', nix_libkdcraw),
   ('libkexiv2', nix_libkexiv2),
   ('libkeyfinder', nix_libkeyfinder),
   ('libkiwix', nix_libkiwix),
@@ -31870,6 +31920,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyzbar', nix_pyzbar),
   ('pyzmq', nix_pyzmq),
   ('pyzstd', nix_pyzstd),
+  ('qasync', nix_qasync),
   ('qbe', nix_qbe),
   ('qca', nix_qca),
   ('qcheck', nix_qcheck),
@@ -32252,6 +32303,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sdbus-cpp', nix_sdbus_cpp),
   ('sdbus-cpp-1.5.0', nix_sdbus_cpp_1_5_0),
   ('sdbus-networkmanager', nix_sdbus_networkmanager),
+  ('sdcv', nix_sdcv),
   ('sdf_parse', nix_sdf_parse),
   ('sdl12-compat', nix_sdl12_compat),
   ('sdl2-compat', nix_sdl2_compat),

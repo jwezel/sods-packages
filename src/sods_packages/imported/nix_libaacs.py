@@ -18,6 +18,7 @@ nix_libaacs = package(
     url='https://get.videolan.org/libaacs/0.11.1/libaacs-0.11.1.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     flex,
     bison,

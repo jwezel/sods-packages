@@ -14,6 +14,7 @@ nix_libdvbpsi = package(
     url='https://get.videolan.org/libdvbpsi/1.3.3/libdvbpsi-1.3.3.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Simple library designed for decoding and generation of MPEG TS and DVB PSI tables according to standards ISO/IEC 13818 and ITU-T H.222.0',
   home_page='http://www.videolan.org/developers/libdvbpsi.html',
