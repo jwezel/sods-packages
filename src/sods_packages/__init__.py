@@ -11320,6 +11320,7 @@ from sods_packages.imported.nix_ianny import nix_ianny
 from sods_packages.imported.nix_iat import nix_iat
 from sods_packages.imported.nix_iay import nix_iay
 from sods_packages.imported.nix_ibis_framework import nix_ibis_framework
+from sods_packages.imported.nix_ibm_plex import nix_ibm_plex
 from sods_packages.imported.nix_ibmcloud_cli import nix_ibmcloud_cli
 from sods_packages.imported.nix_ibtool import nix_ibtool
 from sods_packages.imported.nix_ibus import nix_ibus
@@ -26196,6 +26197,7 @@ PACKAGES: Map[str, Package] = Map([
   ('iat', nix_iat),
   ('iay', nix_iay),
   ('ibis-framework', nix_ibis_framework),
+  ('ibm-plex', nix_ibm_plex),
   ('ibmcloud-cli', nix_ibmcloud_cli),
   ('ibtool', nix_ibtool),
   ('ibus', nix_ibus),
