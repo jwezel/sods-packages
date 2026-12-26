@@ -4291,6 +4291,7 @@ from sods_packages.imported.nix_c_utf8 import nix_c_utf8
 from sods_packages.imported.nix_c2000_cgt import nix_c2000_cgt
 from sods_packages.imported.nix_c2FmZQ import nix_c2FmZQ
 from sods_packages.imported.nix_c2ffi_llvm_21_1_0 import nix_c2ffi_llvm_21_1_0
+from sods_packages.imported.nix_c2hs import nix_c2hs
 from sods_packages.imported.nix_c2nim import nix_c2nim
 from sods_packages.imported.nix_c2patool import nix_c2patool
 from sods_packages.imported.nix_c3_lsp import nix_c3_lsp
@@ -8489,6 +8490,7 @@ from sods_packages.imported.nix_fmlist import nix_fmlist
 from sods_packages.imported.nix_fmod import nix_fmod
 from sods_packages.imported.nix_fmt import nix_fmt
 from sods_packages.imported.nix_fmt_11_2_0 import nix_fmt_11_2_0
+from sods_packages.imported.nix_fmt_9_1_0 import nix_fmt_9_1_0
 from sods_packages.imported.nix_fmtoy import nix_fmtoy
 from sods_packages.imported.nix_fn import nix_fn
 from sods_packages.imported.nix_fna3d import nix_fna3d
@@ -12008,7 +12010,31 @@ from sods_packages.imported.nix_ivpn_service import nix_ivpn_service
 from sods_packages.imported.nix_ivpn_ui import nix_ivpn_ui
 from sods_packages.imported.nix_ivsc_firmware import nix_ivsc_firmware
 from sods_packages.imported.nix_ivy import nix_ivy
+from sods_packages.imported.nix_ivyterm import nix_ivyterm
+from sods_packages.imported.nix_iw import nix_iw
+from sods_packages.imported.nix_iw4x_launcher import nix_iw4x_launcher
+from sods_packages.imported.nix_iwd import nix_iwd
+from sods_packages.imported.nix_iwe import nix_iwe
+from sods_packages.imported.nix_iwgtk import nix_iwgtk
+from sods_packages.imported.nix_iwmenu import nix_iwmenu
+from sods_packages.imported.nix_iwqr import nix_iwqr
+from sods_packages.imported.nix_ixwebsocket import nix_ixwebsocket
+from sods_packages.imported.nix_izrss import nix_izrss
+from sods_packages.imported.nix_j import nix_j
+from sods_packages.imported.nix_j2lint import nix_j2lint
+from sods_packages.imported.nix_j4_dmenu_desktop import nix_j4_dmenu_desktop
+from sods_packages.imported.nix_ja2_stracciatella import nix_ja2_stracciatella
+from sods_packages.imported.nix_jaaa import nix_jaaa
+from sods_packages.imported.nix_jabcode_library import nix_jabcode_library
+from sods_packages.imported.nix_jabcode_reader import nix_jabcode_reader
+from sods_packages.imported.nix_jabcode_writer import nix_jabcode_writer
+from sods_packages.imported.nix_jabref import nix_jabref
+from sods_packages.imported.nix_jacinda import nix_jacinda
+from sods_packages.imported.nix_jack_example_tools import nix_jack_example_tools
+from sods_packages.imported.nix_jack_link import nix_jack_link
+from sods_packages.imported.nix_jack_passthrough import nix_jack_passthrough
 from sods_packages.imported.nix_jack2 import nix_jack2
+from sods_packages.imported.nix_jack_autoconnect import nix_jack_autoconnect
 from sods_packages.imported.nix_jam import nix_jam
 from sods_packages.imported.nix_jane_street_headers import nix_jane_street_headers
 from sods_packages.imported.nix_jansson import nix_jansson
@@ -12021,6 +12047,7 @@ from sods_packages.imported.nix_jaraco_path import nix_jaraco_path
 from sods_packages.imported.nix_jaraco_test import nix_jaraco_test
 from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
 from sods_packages.imported.nix_jasper import nix_jasper
+from sods_packages.imported.nix_jbang import nix_jbang
 from sods_packages.imported.nix_jbig2dec import nix_jbig2dec
 from sods_packages.imported.nix_jbigkit import nix_jbigkit
 from sods_packages.imported.nix_jdupes import nix_jdupes
@@ -12179,6 +12206,7 @@ from sods_packages.imported.nix_langchain_protocol import nix_langchain_protocol
 from sods_packages.imported.nix_langcodes import nix_langcodes
 from sods_packages.imported.nix_langdetect import nix_langdetect
 from sods_packages.imported.nix_langsmith import nix_langsmith
+from sods_packages.imported.nix_language_c import nix_language_c
 from sods_packages.imported.nix_language_c_quote import nix_language_c_quote
 from sods_packages.imported.nix_language_data import nix_language_data
 from sods_packages.imported.nix_language_docker import nix_language_docker
@@ -12194,6 +12222,7 @@ from sods_packages.imported.nix_lattices import nix_lattices
 from sods_packages.imported.nix_layer_shell_qt import nix_layer_shell_qt
 from sods_packages.imported.nix_lazarus_gtk3 import nix_lazarus_gtk3
 from sods_packages.imported.nix_lazarus_qt6 import nix_lazarus_qt6
+from sods_packages.imported.nix_lazy_csv import nix_lazy_csv
 from sods_packages.imported.nix_lazy_loader import nix_lazy_loader
 from sods_packages.imported.nix_lazy_object_proxy import nix_lazy_object_proxy
 from sods_packages.imported.nix_lcevcdec import nix_lcevcdec
@@ -14281,6 +14310,7 @@ from sods_packages.imported.nix_regex_applicative import nix_regex_applicative
 from sods_packages.imported.nix_regex_base import nix_regex_base
 from sods_packages.imported.nix_regex_compat import nix_regex_compat
 from sods_packages.imported.nix_regex_posix import nix_regex_posix
+from sods_packages.imported.nix_regex_rure import nix_regex_rure
 from sods_packages.imported.nix_regex_tdfa import nix_regex_tdfa
 from sods_packages.imported.nix_regina_rexx import nix_regina_rexx
 from sods_packages.imported.nix_relude import nix_relude
@@ -14433,6 +14463,7 @@ from sods_packages.imported.nix_runtime_unix_System_Runtime_Extensions import ni
 from sods_packages.imported.nix_runtime_win_arm64_runtime_native_System_Data_SqlClient_sni import nix_runtime_win_arm64_runtime_native_System_Data_SqlClient_sni
 from sods_packages.imported.nix_runtime_win_x64_runtime_native_System_Data_SqlClient_sni import nix_runtime_win_x64_runtime_native_System_Data_SqlClient_sni
 from sods_packages.imported.nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni import nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni
+from sods_packages.imported.nix_rure import nix_rure
 from sods_packages.imported.nix_rust_bindgen_unwrapped import nix_rust_bindgen_unwrapped
 from sods_packages.imported.nix_rust_cbindgen import nix_rust_cbindgen
 from sods_packages.imported.nix_rustc import nix_rustc
@@ -14611,6 +14642,7 @@ from sods_packages.imported.nix_socks import nix_socks
 from sods_packages.imported.nix_socksio import nix_socksio
 from sods_packages.imported.nix_sofia_sip import nix_sofia_sip
 from sods_packages.imported.nix_soil import nix_soil
+from sods_packages.imported.nix_sol2 import nix_sol2
 from sods_packages.imported.nix_solanum import nix_solanum
 from sods_packages.imported.nix_solid import nix_solid
 from sods_packages.imported.nix_sollya import nix_sollya
@@ -15482,6 +15514,7 @@ from sods_packages.imported.nix_zip import nix_zip
 from sods_packages.imported.nix_zip_archive import nix_zip_archive
 from sods_packages.imported.nix_zipp import nix_zipp
 from sods_packages.imported.nix_zipstream_ng import nix_zipstream_ng
+from sods_packages.imported.nix_zita_alsa_pcmi import nix_zita_alsa_pcmi
 from sods_packages.imported.nix_zita_convolver import nix_zita_convolver
 from sods_packages.imported.nix_zita_resampler import nix_zita_resampler
 from sods_packages.imported.nix_zix import nix_zix
@@ -19794,6 +19827,7 @@ PACKAGES: Map[str, Package] = Map([
   ('c2000-cgt', nix_c2000_cgt),
   ('c2FmZQ', nix_c2FmZQ),
   ('c2ffi-llvm-21.1.0', nix_c2ffi_llvm_21_1_0),
+  ('c2hs', nix_c2hs),
   ('c2nim', nix_c2nim),
   ('c2patool', nix_c2patool),
   ('c3-lsp', nix_c3_lsp),
@@ -23992,6 +24026,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fmod', nix_fmod),
   ('fmt', nix_fmt),
   ('fmt-11.2.0', nix_fmt_11_2_0),
+  ('fmt-9.1.0', nix_fmt_9_1_0),
   ('fmtoy', nix_fmtoy),
   ('fn', nix_fn),
   ('fna3d', nix_fna3d),
@@ -27511,7 +27546,31 @@ PACKAGES: Map[str, Package] = Map([
   ('ivpn-ui', nix_ivpn_ui),
   ('ivsc-firmware', nix_ivsc_firmware),
   ('ivy', nix_ivy),
+  ('ivyterm', nix_ivyterm),
+  ('iw', nix_iw),
+  ('iw4x-launcher', nix_iw4x_launcher),
+  ('iwd', nix_iwd),
+  ('iwe', nix_iwe),
+  ('iwgtk', nix_iwgtk),
+  ('iwmenu', nix_iwmenu),
+  ('iwqr', nix_iwqr),
+  ('ixwebsocket', nix_ixwebsocket),
+  ('izrss', nix_izrss),
+  ('j', nix_j),
+  ('j2lint', nix_j2lint),
+  ('j4-dmenu-desktop', nix_j4_dmenu_desktop),
+  ('ja2-stracciatella', nix_ja2_stracciatella),
+  ('jaaa', nix_jaaa),
+  ('jabcode-library', nix_jabcode_library),
+  ('jabcode-reader', nix_jabcode_reader),
+  ('jabcode-writer', nix_jabcode_writer),
+  ('jabref', nix_jabref),
+  ('jacinda', nix_jacinda),
+  ('jack-example-tools', nix_jack_example_tools),
+  ('jack-link', nix_jack_link),
+  ('jack-passthrough', nix_jack_passthrough),
   ('jack2', nix_jack2),
+  ('jack_autoconnect', nix_jack_autoconnect),
   ('jam', nix_jam),
   ('jane-street-headers', nix_jane_street_headers),
   ('jansson', nix_jansson),
@@ -27524,6 +27583,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jaraco-test', nix_jaraco_test),
   ('jaraco-text', nix_jaraco_text),
   ('jasper', nix_jasper),
+  ('jbang', nix_jbang),
   ('jbig2dec', nix_jbig2dec),
   ('jbigkit', nix_jbigkit),
   ('jdupes', nix_jdupes),
@@ -27682,6 +27742,7 @@ PACKAGES: Map[str, Package] = Map([
   ('langcodes', nix_langcodes),
   ('langdetect', nix_langdetect),
   ('langsmith', nix_langsmith),
+  ('language-c', nix_language_c),
   ('language-c-quote', nix_language_c_quote),
   ('language-data', nix_language_data),
   ('language-docker', nix_language_docker),
@@ -27697,6 +27758,7 @@ PACKAGES: Map[str, Package] = Map([
   ('layer-shell-qt', nix_layer_shell_qt),
   ('lazarus-gtk3', nix_lazarus_gtk3),
   ('lazarus-qt6', nix_lazarus_qt6),
+  ('lazy-csv', nix_lazy_csv),
   ('lazy-loader', nix_lazy_loader),
   ('lazy-object-proxy', nix_lazy_object_proxy),
   ('lcevcdec', nix_lcevcdec),
@@ -29784,6 +29846,7 @@ PACKAGES: Map[str, Package] = Map([
   ('regex-base', nix_regex_base),
   ('regex-compat', nix_regex_compat),
   ('regex-posix', nix_regex_posix),
+  ('regex-rure', nix_regex_rure),
   ('regex-tdfa', nix_regex_tdfa),
   ('regina-rexx', nix_regina_rexx),
   ('relude', nix_relude),
@@ -29936,6 +29999,7 @@ PACKAGES: Map[str, Package] = Map([
   ('runtime.win-arm64.runtime.native.System.Data.SqlClient.sni', nix_runtime_win_arm64_runtime_native_System_Data_SqlClient_sni),
   ('runtime.win-x64.runtime.native.System.Data.SqlClient.sni', nix_runtime_win_x64_runtime_native_System_Data_SqlClient_sni),
   ('runtime.win-x86.runtime.native.System.Data.SqlClient.sni', nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni),
+  ('rure', nix_rure),
   ('rust-bindgen-unwrapped', nix_rust_bindgen_unwrapped),
   ('rust-cbindgen', nix_rust_cbindgen),
   ('rustc', nix_rustc),
@@ -30114,6 +30178,7 @@ PACKAGES: Map[str, Package] = Map([
   ('socksio', nix_socksio),
   ('sofia-sip', nix_sofia_sip),
   ('soil', nix_soil),
+  ('sol2', nix_sol2),
   ('solanum', nix_solanum),
   ('solid', nix_solid),
   ('sollya', nix_sollya),
@@ -30985,6 +31050,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zip-archive', nix_zip_archive),
   ('zipp', nix_zipp),
   ('zipstream-ng', nix_zipstream_ng),
+  ('zita-alsa-pcmi', nix_zita_alsa_pcmi),
   ('zita-convolver', nix_zita_convolver),
   ('zita-resampler', nix_zita_resampler),
   ('zix', nix_zix),
