@@ -25,6 +25,7 @@ nix_imlib2 = package(
     urls=('https://prdownloads.sourceforge.net/enlightenment/imlib2-1.12.7.tar.xz', 'https://netcologne.dl.sourceforge.net/sourceforge/enlightenment/imlib2-1.12.7.tar.xz', 'https://versaweb.dl.sourceforge.net/sourceforge/enlightenment/imlib2-1.12.7.tar.xz', 'https://freefr.dl.sourceforge.net/sourceforge/enlightenment/imlib2-1.12.7.tar.xz', 'https://osdn.dl.sourceforge.net/sourceforge/enlightenment/imlib2-1.12.7.tar.xz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'out', 'dev'),
   inputs=(
     nix_libid3tag,
