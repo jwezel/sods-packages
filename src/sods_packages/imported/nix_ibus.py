@@ -4,16 +4,27 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_wayland import nix_wayland
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
+from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
 from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_libdbusmenu_gtk3 import nix_libdbusmenu_gtk3
+from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_libnotify import nix_libnotify
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_iso_codes import nix_iso_codes
+from sods_packages.imported.nix_gtk4 import nix_gtk4
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_pygobject import nix_pygobject
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_dconf import nix_dconf
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
+from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 
 nix_ibus = package(
   name='ibus',
@@ -26,18 +37,30 @@ nix_ibus = package(
     directory=True,
   ),
   build_system=gnu_build_system,
-  outputs=('out', 'dev'),
+  phases=gnu_build_system.phases.skip('check'),
+  outputs=('out', 'dev', 'installedTests'),
   inputs=(
+    nix_wayland,
     nix_gobject_introspection_wrapped,
+    nix_wayland_scanner,
     nix_gettext,
+    nix_libxkbcommon,
+    nix_libdbusmenu_gtk3,
+    nix_gtk_3,
     nix_libx11,
     nix_dbus,
+    nix_libnotify,
+    nix_systemd_minimal_libs,
     nix_iso_codes,
+    nix_gtk4,
     nix_glib,
+    nix_pygobject,
     nix_json_glib,
     nix_dconf,
     nix_vala,
     nix_gtk_doc,
+    nix_wayland_protocols,
+    nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,
   synopsis='Intelligent Input Bus, input method framework',

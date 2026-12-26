@@ -1,0 +1,75 @@
+{
+  "attr": "iaca_2_1",
+  "error": "iaca: source has no fetchable URL",
+  "metadata": {
+    "attr": "iaca",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/5gmkbs356qp7dk3l6pw67r6izs2564g6-iaca-2.1.drv": {
+        "attr": "iaca",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Intel Architecture Code Analyzer",
+        "doCheck": false,
+        "drvPath": "/nix/store/5gmkbs356qp7dk3l6pw67r6izs2564g6-iaca-2.1.drv",
+        "homepage": "https://software.intel.com/en-us/articles/intel-architecture-code-analyzer/",
+        "license": "",
+        "name": "iaca-2.1",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "iaca",
+        "source": {
+          "name": "iaca-version-2.1-lin64.zip",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "resolvedUrls": [],
+          "rev": "",
+          "sha256": "11s1134ijf66wrc77ksky9mnb0lq6ml6fzmr86a6p6r5xclzay2m",
+          "submodules": false,
+          "url": null,
+          "urls": []
+        },
+        "sourceReason": null,
+        "sourceRoot": "",
+        "version": "2.1"
+      }
+    },
+    "description": "Intel Architecture Code Analyzer",
+    "doCheck": false,
+    "drvPath": "/nix/store/5gmkbs356qp7dk3l6pw67r6izs2564g6-iaca-2.1.drv",
+    "homepage": "https://software.intel.com/en-us/articles/intel-architecture-code-analyzer/",
+    "license": "",
+    "name": "iaca-2.1",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "iaca",
+    "source": {
+      "name": "iaca-version-2.1-lin64.zip",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "resolvedUrls": [],
+      "rev": "",
+      "sha256": "11s1134ijf66wrc77ksky9mnb0lq6ml6fzmr86a6p6r5xclzay2m",
+      "submodules": false,
+      "url": null,
+      "urls": []
+    },
+    "sourceReason": null,
+    "sourceRoot": "",
+    "version": "2.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "source-unavailable"
+}

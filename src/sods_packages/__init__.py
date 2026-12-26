@@ -11294,8 +11294,28 @@ from sods_packages.imported.nix_i3lock_fancy_rapid import nix_i3lock_fancy_rapid
 from sods_packages.imported.nix_i3minator import nix_i3minator
 from sods_packages.imported.nix_i3pystatus import nix_i3pystatus
 from sods_packages.imported.nix_i3status import nix_i3status
+from sods_packages.imported.nix_i3status_rust import nix_i3status_rust
+from sods_packages.imported.nix_i3wsr import nix_i3wsr
+from sods_packages.imported.nix_i7z import nix_i7z
+from sods_packages.imported.nix_i810switch import nix_i810switch
+from sods_packages.imported.nix_ia_writer_duospace import nix_ia_writer_duospace
+from sods_packages.imported.nix_ia_writer_mono import nix_ia_writer_mono
+from sods_packages.imported.nix_ia_writer_quattro import nix_ia_writer_quattro
+from sods_packages.imported.nix_iagno import nix_iagno
+from sods_packages.imported.nix_iaito import nix_iaito
+from sods_packages.imported.nix_iam_policy_json_to_terraform import nix_iam_policy_json_to_terraform
+from sods_packages.imported.nix_iamb import nix_iamb
+from sods_packages.imported.nix_iamy import nix_iamy
+from sods_packages.imported.nix_iana_etc import nix_iana_etc
+from sods_packages.imported.nix_iannix import nix_iannix
+from sods_packages.imported.nix_ianny import nix_ianny
+from sods_packages.imported.nix_iat import nix_iat
+from sods_packages.imported.nix_iay import nix_iay
 from sods_packages.imported.nix_ibis_framework import nix_ibis_framework
+from sods_packages.imported.nix_ibmcloud_cli import nix_ibmcloud_cli
+from sods_packages.imported.nix_ibtool import nix_ibtool
 from sods_packages.imported.nix_ibus import nix_ibus
+from sods_packages.imported.nix_ibus_mozc import nix_ibus_mozc
 from sods_packages.imported.nix_icalendar import nix_icalendar
 from sods_packages.imported.nix_icalendar_searcher import nix_icalendar_searcher
 from sods_packages.imported.nix_icecream import nix_icecream
@@ -13547,6 +13567,7 @@ from sods_packages.imported.nix_quote_quot import nix_quote_quot
 from sods_packages.imported.nix_qwt import nix_qwt
 from sods_packages.imported.nix_qwt_6_3_0 import nix_qwt_6_3_0
 from sods_packages.imported.nix_rabbitmq_c import nix_rabbitmq_c
+from sods_packages.imported.nix_radare2 import nix_radare2
 from sods_packages.imported.nix_radcli import nix_radcli
 from sods_packages.imported.nix_radicale import nix_radicale
 from sods_packages.imported.nix_radish_bdd import nix_radish_bdd
@@ -26087,8 +26108,28 @@ PACKAGES: Map[str, Package] = Map([
   ('i3minator', nix_i3minator),
   ('i3pystatus', nix_i3pystatus),
   ('i3status', nix_i3status),
+  ('i3status-rust', nix_i3status_rust),
+  ('i3wsr', nix_i3wsr),
+  ('i7z', nix_i7z),
+  ('i810switch', nix_i810switch),
+  ('ia-writer-duospace', nix_ia_writer_duospace),
+  ('ia-writer-mono', nix_ia_writer_mono),
+  ('ia-writer-quattro', nix_ia_writer_quattro),
+  ('iagno', nix_iagno),
+  ('iaito', nix_iaito),
+  ('iam-policy-json-to-terraform', nix_iam_policy_json_to_terraform),
+  ('iamb', nix_iamb),
+  ('iamy', nix_iamy),
+  ('iana-etc', nix_iana_etc),
+  ('iannix', nix_iannix),
+  ('ianny', nix_ianny),
+  ('iat', nix_iat),
+  ('iay', nix_iay),
   ('ibis-framework', nix_ibis_framework),
+  ('ibmcloud-cli', nix_ibmcloud_cli),
+  ('ibtool', nix_ibtool),
   ('ibus', nix_ibus),
+  ('ibus-mozc', nix_ibus_mozc),
   ('icalendar', nix_icalendar),
   ('icalendar-searcher', nix_icalendar_searcher),
   ('icecream', nix_icecream),
@@ -28340,6 +28381,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qwt', nix_qwt),
   ('qwt-6.3.0', nix_qwt_6_3_0),
   ('rabbitmq-c', nix_rabbitmq_c),
+  ('radare2', nix_radare2),
   ('radcli', nix_radcli),
   ('radicale', nix_radicale),
   ('radish-bdd', nix_radish_bdd),
