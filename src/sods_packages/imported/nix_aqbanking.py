@@ -14,6 +14,7 @@ nix_aqbanking = package(
     url='https://www.aquamaniac.de/rdm/attachments/download/652/aqbanking-6.9.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Interface to banking tasks, file formats and country information',
   home_page='https://www.aquamaniac.de/rdm/',

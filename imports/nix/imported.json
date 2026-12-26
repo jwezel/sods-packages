@@ -44459,6 +44459,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_drumkv1"
   },
+  "drumstick": {
+    "attr": "dependency:/nix/store/042q7mxjdmh87zf5qdiy3r9sqhgfl4mf-drumstick-2.11.2.drv",
+    "module": "nix_drumstick",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_drumstick"
+  },
   "drupal": {
     "attr": "drupal",
     "module": "nix_drupal",
@@ -57311,6 +57317,12 @@
     "module": "nix_genimage",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_genimage"
+  },
+  "genkfs": {
+    "attr": "knightos-genkfs",
+    "module": "nix_genkfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_genkfs"
   },
   "genmap": {
     "attr": "genmap",
@@ -77739,6 +77751,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kafka_delta_ingest"
   },
+  "kafka-minion": {
+    "attr": "kminion",
+    "module": "nix_kafka_minion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kafka_minion"
+  },
   "kafkactl": {
     "attr": "kafkactl",
     "module": "nix_kafkactl",
@@ -78408,6 +78426,9 @@
     "variable": "nix_kcat"
   },
   "kcc": {
+    "aliases": [
+      "knightos-kcc"
+    ],
     "attr": "kcc",
     "module": "nix_kcc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -79426,6 +79447,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kime"
   },
+  "kimg": {
+    "attr": "knightos-kimg",
+    "module": "nix_kimg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kimg"
+  },
   "kin-openapi": {
     "attr": "kin-openapi",
     "module": "nix_kin_openapi",
@@ -79765,11 +79792,119 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_klog_rs"
   },
+  "klog-time-tracker": {
+    "attr": "klog-time-tracker",
+    "module": "nix_klog_time_tracker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_klog_time_tracker"
+  },
+  "klong": {
+    "attr": "klong",
+    "module": "nix_klong",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_klong"
+  },
+  "kluctl": {
+    "attr": "kluctl",
+    "module": "nix_kluctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kluctl"
+  },
+  "klystrack": {
+    "attr": "klystrack",
+    "module": "nix_klystrack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_klystrack"
+  },
+  "kmeet": {
+    "attr": "kmeet",
+    "module": "nix_kmeet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmeet"
+  },
+  "kmetronome": {
+    "attr": "kmetronome",
+    "module": "nix_kmetronome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmetronome"
+  },
+  "kmidimon": {
+    "attr": "kmidimon",
+    "module": "nix_kmidimon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmidimon"
+  },
   "kmod": {
-    "attr": "dependency:/nix/store/kac219kqxdjjzvaanni80k4mphv4ad9z-kmod-31.drv",
+    "attr": "kmod",
     "module": "nix_kmod",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kmod"
+  },
+  "kmod-blacklist": {
+    "attr": "kmod-blacklist-ubuntu",
+    "module": "nix_kmod_blacklist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmod_blacklist"
+  },
+  "kmod-debian-aliases.conf": {
+    "attr": "kmod-debian-aliases",
+    "module": "nix_kmod_debian_aliases_conf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmod_debian_aliases_conf"
+  },
+  "kmodigest": {
+    "attr": "kmodigest",
+    "module": "nix_kmodigest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmodigest"
+  },
+  "kmon": {
+    "attr": "kmon",
+    "module": "nix_kmon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmon"
+  },
+  "kmonad": {
+    "attr": "kmonad",
+    "module": "nix_kmonad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmonad"
+  },
+  "kmscon": {
+    "attr": "kmscon",
+    "module": "nix_kmscon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmscon"
+  },
+  "kmscube": {
+    "attr": "kmscube",
+    "module": "nix_kmscube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmscube"
+  },
+  "kmsvnc": {
+    "attr": "kmsvnc",
+    "module": "nix_kmsvnc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmsvnc"
+  },
+  "kmsxx": {
+    "attr": "kmsxx",
+    "module": "nix_kmsxx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kmsxx"
+  },
+  "kn": {
+    "attr": "kn",
+    "module": "nix_kn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kn"
+  },
+  "knewave": {
+    "attr": "knewave",
+    "module": "nix_knewave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_knewave"
   },
   "knewstuff": {
     "attr": "dependency:/nix/store/2ww4b3hgysk43kf7zhdnl60cmn60r2si-knewstuff-6.33.0.drv",
@@ -79812,6 +79947,12 @@
     "module": "nix_kotlin_toolchain_alda",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kotlin_toolchain_alda"
+  },
+  "kpack": {
+    "attr": "knightos-kpack",
+    "module": "nix_kpack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kpack"
   },
   "kpackage": {
     "attr": "dependency:/nix/store/jf108sjqfxayyw4l4bpf9g81s4k7pbl3-kpackage-6.33.0.drv",
@@ -95302,6 +95443,12 @@
     "module": "nix_sonic_unstable",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sonic_unstable"
+  },
+  "sonivox": {
+    "attr": "dependency:/nix/store/7rw0cxmhd6pyamvkvh4qvf011xrfgr2l-sonivox-4.0.2.drv",
+    "module": "nix_sonivox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonivox"
   },
   "sonnet": {
     "attr": "dependency:/nix/store/86dai82xh9xc7q64s21inqw0v5qncp8a-sonnet-6.33.0.drv",

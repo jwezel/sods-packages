@@ -6,8 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_libxslt import nix_libxslt
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_docbook_xml_4_2 import nix_docbook_xml_4_2
 from sods_packages.imported.nix_automake import nix_automake
 from sods.pkgs import zstd
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
@@ -30,8 +31,9 @@ nix_kmod = package(
   inputs=(
     nix_libtool,
     nix_libxslt,
-    nix_docbook_xml,
+    nix_docbook_xml_4_3,
     nix_autoconf,
+    nix_docbook_xml_4_2,
     nix_automake,
     zstd,
     nix_gtk_doc,

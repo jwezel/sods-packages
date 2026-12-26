@@ -7297,6 +7297,7 @@ from sods_packages.imported.nix_dropwatch import nix_dropwatch
 from sods_packages.imported.nix_drum_machine import nix_drum_machine
 from sods_packages.imported.nix_drumgizmo import nix_drumgizmo
 from sods_packages.imported.nix_drumkv1 import nix_drumkv1
+from sods_packages.imported.nix_drumstick import nix_drumstick
 from sods_packages.imported.nix_drupal import nix_drupal
 from sods_packages.imported.nix_dry import nix_dry
 from sods_packages.imported.nix_ds4u import nix_ds4u
@@ -9352,6 +9353,7 @@ from sods_packages.imported.nix_genesys import nix_genesys
 from sods_packages.imported.nix_genext2fs import nix_genext2fs
 from sods_packages.imported.nix_gengetopt import nix_gengetopt
 from sods_packages.imported.nix_genimage import nix_genimage
+from sods_packages.imported.nix_genkfs import nix_genkfs
 from sods_packages.imported.nix_genmap import nix_genmap
 from sods_packages.imported.nix_genpass import nix_genpass
 from sods_packages.imported.nix_genromfs import nix_genromfs
@@ -12674,6 +12676,7 @@ from sods_packages.imported.nix_kactivitymanagerd import nix_kactivitymanagerd
 from sods_packages.imported.nix_kaf import nix_kaf
 from sods_packages.imported.nix_kafka_cmak import nix_kafka_cmak
 from sods_packages.imported.nix_kafka_delta_ingest import nix_kafka_delta_ingest
+from sods_packages.imported.nix_kafka_minion import nix_kafka_minion
 from sods_packages.imported.nix_kafkactl import nix_kafkactl
 from sods_packages.imported.nix_kagen import nix_kagen
 from sods_packages.imported.nix_kaggle import nix_kaggle
@@ -12949,6 +12952,7 @@ from sods_packages.imported.nix_kiln import nix_kiln
 from sods_packages.imported.nix_kilo import nix_kilo
 from sods_packages.imported.nix_kimai import nix_kimai
 from sods_packages.imported.nix_kime import nix_kime
+from sods_packages.imported.nix_kimg import nix_kimg
 from sods_packages.imported.nix_kin_openapi import nix_kin_openapi
 from sods_packages.imported.nix_kind import nix_kind
 from sods_packages.imported.nix_kind_lang import nix_kind_lang
@@ -13004,7 +13008,25 @@ from sods_packages.imported.nix_klipper_firmware_mcu import nix_klipper_firmware
 from sods_packages.imported.nix_kloak import nix_kloak
 from sods_packages.imported.nix_klog import nix_klog
 from sods_packages.imported.nix_klog_rs import nix_klog_rs
+from sods_packages.imported.nix_klog_time_tracker import nix_klog_time_tracker
+from sods_packages.imported.nix_klong import nix_klong
+from sods_packages.imported.nix_kluctl import nix_kluctl
+from sods_packages.imported.nix_klystrack import nix_klystrack
+from sods_packages.imported.nix_kmeet import nix_kmeet
+from sods_packages.imported.nix_kmetronome import nix_kmetronome
+from sods_packages.imported.nix_kmidimon import nix_kmidimon
 from sods_packages.imported.nix_kmod import nix_kmod
+from sods_packages.imported.nix_kmod_blacklist import nix_kmod_blacklist
+from sods_packages.imported.nix_kmod_debian_aliases_conf import nix_kmod_debian_aliases_conf
+from sods_packages.imported.nix_kmodigest import nix_kmodigest
+from sods_packages.imported.nix_kmon import nix_kmon
+from sods_packages.imported.nix_kmonad import nix_kmonad
+from sods_packages.imported.nix_kmscon import nix_kmscon
+from sods_packages.imported.nix_kmscube import nix_kmscube
+from sods_packages.imported.nix_kmsvnc import nix_kmsvnc
+from sods_packages.imported.nix_kmsxx import nix_kmsxx
+from sods_packages.imported.nix_kn import nix_kn
+from sods_packages.imported.nix_knewave import nix_knewave
 from sods_packages.imported.nix_knewstuff import nix_knewstuff
 from sods_packages.imported.nix_knighttime import nix_knighttime
 from sods_packages.imported.nix_knotifications import nix_knotifications
@@ -13012,6 +13034,7 @@ from sods_packages.imported.nix_knotifyconfig import nix_knotifyconfig
 from sods_packages.imported.nix_kombu import nix_kombu
 from sods_packages.imported.nix_konsole import nix_konsole
 from sods_packages.imported.nix_kotlin_toolchain_alda import nix_kotlin_toolchain_alda
+from sods_packages.imported.nix_kpack import nix_kpack
 from sods_packages.imported.nix_kpackage import nix_kpackage
 from sods_packages.imported.nix_kparts import nix_kparts
 from sods_packages.imported.nix_kpipewire import nix_kpipewire
@@ -15586,6 +15609,7 @@ from sods_packages.imported.nix_sollya import nix_sollya
 from sods_packages.imported.nix_solo5 import nix_solo5
 from sods_packages.imported.nix_some import nix_some
 from sods_packages.imported.nix_sonic_unstable import nix_sonic_unstable
+from sods_packages.imported.nix_sonivox import nix_sonivox
 from sods_packages.imported.nix_sonnet import nix_sonnet
 from sods_packages.imported.nix_sop_core import nix_sop_core
 from sods_packages.imported.nix_soqt import nix_soqt
@@ -23799,6 +23823,7 @@ PACKAGES: Map[str, Package] = Map([
   ('drum-machine', nix_drum_machine),
   ('drumgizmo', nix_drumgizmo),
   ('drumkv1', nix_drumkv1),
+  ('drumstick', nix_drumstick),
   ('drupal', nix_drupal),
   ('dry', nix_dry),
   ('ds4u', nix_ds4u),
@@ -25854,6 +25879,7 @@ PACKAGES: Map[str, Package] = Map([
   ('genext2fs', nix_genext2fs),
   ('gengetopt', nix_gengetopt),
   ('genimage', nix_genimage),
+  ('genkfs', nix_genkfs),
   ('genmap', nix_genmap),
   ('genpass', nix_genpass),
   ('genromfs', nix_genromfs),
@@ -29176,6 +29202,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kaf', nix_kaf),
   ('kafka-cmak', nix_kafka_cmak),
   ('kafka-delta-ingest', nix_kafka_delta_ingest),
+  ('kafka-minion', nix_kafka_minion),
   ('kafkactl', nix_kafkactl),
   ('kagen', nix_kagen),
   ('kaggle', nix_kaggle),
@@ -29451,6 +29478,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kilo', nix_kilo),
   ('kimai', nix_kimai),
   ('kime', nix_kime),
+  ('kimg', nix_kimg),
   ('kin-openapi', nix_kin_openapi),
   ('kind', nix_kind),
   ('kind-lang', nix_kind_lang),
@@ -29506,7 +29534,25 @@ PACKAGES: Map[str, Package] = Map([
   ('kloak', nix_kloak),
   ('klog', nix_klog),
   ('klog-rs', nix_klog_rs),
+  ('klog-time-tracker', nix_klog_time_tracker),
+  ('klong', nix_klong),
+  ('kluctl', nix_kluctl),
+  ('klystrack', nix_klystrack),
+  ('kmeet', nix_kmeet),
+  ('kmetronome', nix_kmetronome),
+  ('kmidimon', nix_kmidimon),
   ('kmod', nix_kmod),
+  ('kmod-blacklist', nix_kmod_blacklist),
+  ('kmod-debian-aliases.conf', nix_kmod_debian_aliases_conf),
+  ('kmodigest', nix_kmodigest),
+  ('kmon', nix_kmon),
+  ('kmonad', nix_kmonad),
+  ('kmscon', nix_kmscon),
+  ('kmscube', nix_kmscube),
+  ('kmsvnc', nix_kmsvnc),
+  ('kmsxx', nix_kmsxx),
+  ('kn', nix_kn),
+  ('knewave', nix_knewave),
   ('knewstuff', nix_knewstuff),
   ('knighttime', nix_knighttime),
   ('knotifications', nix_knotifications),
@@ -29514,6 +29560,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kombu', nix_kombu),
   ('konsole', nix_konsole),
   ('kotlin-toolchain-alda', nix_kotlin_toolchain_alda),
+  ('kpack', nix_kpack),
   ('kpackage', nix_kpackage),
   ('kparts', nix_kparts),
   ('kpipewire', nix_kpipewire),
@@ -32088,6 +32135,7 @@ PACKAGES: Map[str, Package] = Map([
   ('solo5', nix_solo5),
   ('some', nix_some),
   ('sonic-unstable', nix_sonic_unstable),
+  ('sonivox', nix_sonivox),
   ('sonnet', nix_sonnet),
   ('sop-core', nix_sop_core),
   ('soqt', nix_soqt),
