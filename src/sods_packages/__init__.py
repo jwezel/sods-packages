@@ -13791,6 +13791,8 @@ from sods_packages.imported.nix_lib60870 import nix_lib60870
 from sods_packages.imported.nix_libESMTP import nix_libESMTP
 from sods_packages.imported.nix_libXNVCtrl import nix_libXNVCtrl
 from sods_packages.imported.nix_libaacs import nix_libaacs
+from sods_packages.imported.nix_libaal import nix_libaal
+from sods_packages.imported.nix_libabigail import nix_libabigail
 from sods_packages.imported.nix_libabsolute import nix_libabsolute
 from sods_packages.imported.nix_libabw import nix_libabw
 from sods_packages.imported.nix_libacars import nix_libacars
@@ -14414,6 +14416,7 @@ from sods_packages.imported.nix_libxtst import nix_libxtst
 from sods_packages.imported.nix_libxv import nix_libxv
 from sods_packages.imported.nix_libxvmc import nix_libxvmc
 from sods_packages.imported.nix_libxxf86dga import nix_libxxf86dga
+from sods_packages.imported.nix_libxxf86misc import nix_libxxf86misc
 from sods_packages.imported.nix_libxxf86vm import nix_libxxf86vm
 from sods_packages.imported.nix_libyaml import nix_libyaml
 from sods_packages.imported.nix_libyang import nix_libyang
@@ -31040,6 +31043,8 @@ PACKAGES: Map[str, Package] = Map([
   ('libESMTP', nix_libESMTP),
   ('libXNVCtrl', nix_libXNVCtrl),
   ('libaacs', nix_libaacs),
+  ('libaal', nix_libaal),
+  ('libabigail', nix_libabigail),
   ('libabsolute', nix_libabsolute),
   ('libabw', nix_libabw),
   ('libacars', nix_libacars),
@@ -31663,6 +31668,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxv', nix_libxv),
   ('libxvmc', nix_libxvmc),
   ('libxxf86dga', nix_libxxf86dga),
+  ('libxxf86misc', nix_libxxf86misc),
   ('libxxf86vm', nix_libxxf86vm),
   ('libyaml', nix_libyaml),
   ('libyang', nix_libyang),
