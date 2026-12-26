@@ -71,6 +71,9 @@ from sods_packages.imported.nix_AngleSharp import nix_AngleSharp
 from sods_packages.imported.nix_AngleSharp_Css import nix_AngleSharp_Css
 from sods_packages.imported.nix_AntTweakBar import nix_AntTweakBar
 from sods_packages.imported.nix_Antlr4_Runtime_Standard import nix_Antlr4_Runtime_Standard
+from sods_packages.imported.nix_Any_Moose import nix_Any_Moose
+from sods_packages.imported.nix_AnyEvent import nix_AnyEvent
+from sods_packages.imported.nix_AnyEvent_I3 import nix_AnyEvent_I3
 from sods_packages.imported.nix_App_FatPacker import nix_App_FatPacker
 from sods_packages.imported.nix_App_Git_Autofixup import nix_App_Git_Autofixup
 from sods_packages.imported.nix_AppConfig import nix_AppConfig
@@ -1147,6 +1150,7 @@ from sods_packages.imported.nix_MooseX_Role_Parameterized import nix_MooseX_Role
 from sods_packages.imported.nix_MooseX_StrictConstructor import nix_MooseX_StrictConstructor
 from sods_packages.imported.nix_Moq import nix_Moq
 from sods_packages.imported.nix_Mouse import nix_Mouse
+from sods_packages.imported.nix_MouseX_NativeTraits import nix_MouseX_NativeTraits
 from sods_packages.imported.nix_Mozilla_CA import nix_Mozilla_CA
 from sods_packages.imported.nix_Msagl import nix_Msagl
 from sods_packages.imported.nix_NAudio_Core import nix_NAudio_Core
@@ -1927,6 +1931,8 @@ from sods_packages.imported.nix_Web_Scraper import nix_Web_Scraper
 from sods_packages.imported.nix_WebMarkupMin_Core import nix_WebMarkupMin_Core
 from sods_packages.imported.nix_Websocket_Client import nix_Websocket_Client
 from sods_packages.imported.nix_WiseUnpacker import nix_WiseUnpacker
+from sods_packages.imported.nix_X11_XCB import nix_X11_XCB
+from sods_packages.imported.nix_XML_Descent import nix_XML_Descent
 from sods_packages.imported.nix_XML_LibXML import nix_XML_LibXML
 from sods_packages.imported.nix_XML_LibXML_Simple import nix_XML_LibXML_Simple
 from sods_packages.imported.nix_XML_LibXSLT import nix_XML_LibXSLT
@@ -1937,9 +1943,11 @@ from sods_packages.imported.nix_XML_SAX import nix_XML_SAX
 from sods_packages.imported.nix_XML_SAX_Base import nix_XML_SAX_Base
 from sods_packages.imported.nix_XML_SAX_Expat import nix_XML_SAX_Expat
 from sods_packages.imported.nix_XML_Simple import nix_XML_Simple
+from sods_packages.imported.nix_XML_TokeParser import nix_XML_TokeParser
 from sods_packages.imported.nix_XML_TreePP import nix_XML_TreePP
 from sods_packages.imported.nix_XML_Writer import nix_XML_Writer
 from sods_packages.imported.nix_XML_XPathEngine import nix_XML_XPathEngine
+from sods_packages.imported.nix_XS_Object_Magic import nix_XS_Object_Magic
 from sods_packages.imported.nix_XS_Parse_Keyword import nix_XS_Parse_Keyword
 from sods_packages.imported.nix_XS_Parse_Sublike import nix_XS_Parse_Sublike
 from sods_packages.imported.nix_XXX import nix_XXX
@@ -11236,10 +11244,30 @@ from sods_packages.imported.nix_hyprquickframe import nix_hyprquickframe
 from sods_packages.imported.nix_hyprscratch import nix_hyprscratch
 from sods_packages.imported.nix_hyprshade import nix_hyprshade
 from sods_packages.imported.nix_hyprshell import nix_hyprshell
+from sods_packages.imported.nix_hyprshot import nix_hyprshot
+from sods_packages.imported.nix_hyprshutdown import nix_hyprshutdown
+from sods_packages.imported.nix_hyprsome import nix_hyprsome
+from sods_packages.imported.nix_hyprspace import nix_hyprspace
+from sods_packages.imported.nix_hyprsunset import nix_hyprsunset
+from sods_packages.imported.nix_hyprsysteminfo import nix_hyprsysteminfo
 from sods_packages.imported.nix_hyprtoolkit import nix_hyprtoolkit
 from sods_packages.imported.nix_hyprutils import nix_hyprutils
+from sods_packages.imported.nix_hyprviz import nix_hyprviz
 from sods_packages.imported.nix_hyprwayland_scanner import nix_hyprwayland_scanner
+from sods_packages.imported.nix_hyprwhspr_rs import nix_hyprwhspr_rs
 from sods_packages.imported.nix_hyprwire import nix_hyprwire
+from sods_packages.imported.nix_hypseus_singe import nix_hypseus_singe
+from sods_packages.imported.nix_hysteria import nix_hysteria
+from sods_packages.imported.nix_hyx import nix_hyx
+from sods_packages.imported.nix_i_ming import nix_i_ming
+from sods_packages.imported.nix_i18next_cli import nix_i18next_cli
+from sods_packages.imported.nix_i2c_tools import nix_i2c_tools
+from sods_packages.imported.nix_i2p import nix_i2p
+from sods_packages.imported.nix_i2pd import nix_i2pd
+from sods_packages.imported.nix_i2pd_tools import nix_i2pd_tools
+from sods_packages.imported.nix_i3 import nix_i3
+from sods_packages.imported.nix_i3_auto_layout import nix_i3_auto_layout
+from sods_packages.imported.nix_i3_back import nix_i3_back
 from sods_packages.imported.nix_ibis_framework import nix_ibis_framework
 from sods_packages.imported.nix_ibus import nix_ibus
 from sods_packages.imported.nix_icalendar import nix_icalendar
@@ -11310,6 +11338,7 @@ from sods_packages.imported.nix_ipaddr import nix_ipaddr
 from sods_packages.imported.nix_ipaddr_cstruct import nix_ipaddr_cstruct
 from sods_packages.imported.nix_ipaddr_sexp import nix_ipaddr_sexp
 from sods_packages.imported.nix_iperf import nix_iperf
+from sods_packages.imported.nix_ipi import nix_ipi
 from sods_packages.imported.nix_ipmitool import nix_ipmitool
 from sods_packages.imported.nix_ipopt import nix_ipopt
 from sods_packages.imported.nix_iprange import nix_iprange
@@ -13751,6 +13780,7 @@ from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
 from sods_packages.imported.nix_sdl2_pango import nix_sdl2_pango
 from sods_packages.imported.nix_sdl3 import nix_sdl3
 from sods_packages.imported.nix_sdl3_image import nix_sdl3_image
+from sods_packages.imported.nix_sdl3_mixer import nix_sdl3_mixer
 from sods_packages.imported.nix_sdl3_ttf import nix_sdl3_ttf
 from sods_packages.imported.nix_seatd import nix_seatd
 from sods_packages.imported.nix_secp256k1 import nix_secp256k1
@@ -14807,6 +14837,9 @@ PACKAGES: Map[str, Package] = Map([
   ('AngleSharp.Css', nix_AngleSharp_Css),
   ('AntTweakBar', nix_AntTweakBar),
   ('Antlr4.Runtime.Standard', nix_Antlr4_Runtime_Standard),
+  ('Any-Moose', nix_Any_Moose),
+  ('AnyEvent', nix_AnyEvent),
+  ('AnyEvent-I3', nix_AnyEvent_I3),
   ('App-FatPacker', nix_App_FatPacker),
   ('App-Git-Autofixup', nix_App_Git_Autofixup),
   ('AppConfig', nix_AppConfig),
@@ -15883,6 +15916,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MooseX-StrictConstructor', nix_MooseX_StrictConstructor),
   ('Moq', nix_Moq),
   ('Mouse', nix_Mouse),
+  ('MouseX-NativeTraits', nix_MouseX_NativeTraits),
   ('Mozilla-CA', nix_Mozilla_CA),
   ('Msagl', nix_Msagl),
   ('NAudio.Core', nix_NAudio_Core),
@@ -16663,6 +16697,8 @@ PACKAGES: Map[str, Package] = Map([
   ('WebMarkupMin.Core', nix_WebMarkupMin_Core),
   ('Websocket.Client', nix_Websocket_Client),
   ('WiseUnpacker', nix_WiseUnpacker),
+  ('X11-XCB', nix_X11_XCB),
+  ('XML-Descent', nix_XML_Descent),
   ('XML-LibXML', nix_XML_LibXML),
   ('XML-LibXML-Simple', nix_XML_LibXML_Simple),
   ('XML-LibXSLT', nix_XML_LibXSLT),
@@ -16673,9 +16709,11 @@ PACKAGES: Map[str, Package] = Map([
   ('XML-SAX-Base', nix_XML_SAX_Base),
   ('XML-SAX-Expat', nix_XML_SAX_Expat),
   ('XML-Simple', nix_XML_Simple),
+  ('XML-TokeParser', nix_XML_TokeParser),
   ('XML-TreePP', nix_XML_TreePP),
   ('XML-Writer', nix_XML_Writer),
   ('XML-XPathEngine', nix_XML_XPathEngine),
+  ('XS-Object-Magic', nix_XS_Object_Magic),
   ('XS-Parse-Keyword', nix_XS_Parse_Keyword),
   ('XS-Parse-Sublike', nix_XS_Parse_Sublike),
   ('XXX', nix_XXX),
@@ -25972,10 +26010,30 @@ PACKAGES: Map[str, Package] = Map([
   ('hyprscratch', nix_hyprscratch),
   ('hyprshade', nix_hyprshade),
   ('hyprshell', nix_hyprshell),
+  ('hyprshot', nix_hyprshot),
+  ('hyprshutdown', nix_hyprshutdown),
+  ('hyprsome', nix_hyprsome),
+  ('hyprspace', nix_hyprspace),
+  ('hyprsunset', nix_hyprsunset),
+  ('hyprsysteminfo', nix_hyprsysteminfo),
   ('hyprtoolkit', nix_hyprtoolkit),
   ('hyprutils', nix_hyprutils),
+  ('hyprviz', nix_hyprviz),
   ('hyprwayland-scanner', nix_hyprwayland_scanner),
+  ('hyprwhspr-rs', nix_hyprwhspr_rs),
   ('hyprwire', nix_hyprwire),
+  ('hypseus-singe', nix_hypseus_singe),
+  ('hysteria', nix_hysteria),
+  ('hyx', nix_hyx),
+  ('i.ming', nix_i_ming),
+  ('i18next-cli', nix_i18next_cli),
+  ('i2c-tools', nix_i2c_tools),
+  ('i2p', nix_i2p),
+  ('i2pd', nix_i2pd),
+  ('i2pd-tools', nix_i2pd_tools),
+  ('i3', nix_i3),
+  ('i3-auto-layout', nix_i3_auto_layout),
+  ('i3-back', nix_i3_back),
   ('ibis-framework', nix_ibis_framework),
   ('ibus', nix_ibus),
   ('icalendar', nix_icalendar),
@@ -26046,6 +26104,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ipaddr-cstruct', nix_ipaddr_cstruct),
   ('ipaddr-sexp', nix_ipaddr_sexp),
   ('iperf', nix_iperf),
+  ('ipi', nix_ipi),
   ('ipmitool', nix_ipmitool),
   ('ipopt', nix_ipopt),
   ('iprange', nix_iprange),
@@ -28487,6 +28546,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sdl2-pango', nix_sdl2_pango),
   ('sdl3', nix_sdl3),
   ('sdl3-image', nix_sdl3_image),
+  ('sdl3-mixer', nix_sdl3_mixer),
   ('sdl3-ttf', nix_sdl3_ttf),
   ('seatd', nix_seatd),
   ('secp256k1', nix_secp256k1),
