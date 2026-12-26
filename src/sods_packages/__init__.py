@@ -11704,9 +11704,30 @@ from sods_packages.imported.nix_inline_snapshot import nix_inline_snapshot
 from sods_packages.imported.nix_inlyne import nix_inlyne
 from sods_packages.imported.nix_inmarsatc import nix_inmarsatc
 from sods_packages.imported.nix_innernet import nix_innernet
+from sods_packages.imported.nix_inngest import nix_inngest
+from sods_packages.imported.nix_innoextract import nix_innoextract
+from sods_packages.imported.nix_inochi_creator import nix_inochi_creator
+from sods_packages.imported.nix_inochi_session import nix_inochi_session
+from sods_packages.imported.nix_inori import nix_inori
+from sods_packages.imported.nix_inormalize import nix_inormalize
 from sods_packages.imported.nix_inotify import nix_inotify
+from sods_packages.imported.nix_inotify_info import nix_inotify_info
 from sods_packages.imported.nix_inotify_tools import nix_inotify_tools
+from sods_packages.imported.nix_input_leap import nix_input_leap
+from sods_packages.imported.nix_input_remapper import nix_input_remapper
+from sods_packages.imported.nix_inputmodule_control import nix_inputmodule_control
+from sods_packages.imported.nix_inputplug import nix_inputplug
+from sods_packages.imported.nix_inputplumber import nix_inputplumber
+from sods_packages.imported.nix_inql import nix_inql
+from sods_packages.imported.nix_inriafonts import nix_inriafonts
+from sods_packages.imported.nix_inshellisense import nix_inshellisense
+from sods_packages.imported.nix_insomnia import nix_insomnia
+from sods_packages.imported.nix_inspec import nix_inspec
 from sods_packages.imported.nix_inspection_testing import nix_inspection_testing
+from sods_packages.imported.nix_inspector import nix_inspector
+from sods_packages.imported.nix_inspectrum import nix_inspectrum
+from sods_packages.imported.nix_inspircd import nix_inspircd
+from sods_packages.imported.nix_install_nothing import nix_install_nothing
 from sods_packages.imported.nix_int_repr import nix_int_repr
 from sods_packages.imported.nix_integer_conversion import nix_integer_conversion
 from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
@@ -26929,9 +26950,30 @@ PACKAGES: Map[str, Package] = Map([
   ('inlyne', nix_inlyne),
   ('inmarsatc', nix_inmarsatc),
   ('innernet', nix_innernet),
+  ('inngest', nix_inngest),
+  ('innoextract', nix_innoextract),
+  ('inochi-creator', nix_inochi_creator),
+  ('inochi-session', nix_inochi_session),
+  ('inori', nix_inori),
+  ('inormalize', nix_inormalize),
   ('inotify', nix_inotify),
+  ('inotify-info', nix_inotify_info),
   ('inotify-tools', nix_inotify_tools),
+  ('input-leap', nix_input_leap),
+  ('input-remapper', nix_input_remapper),
+  ('inputmodule-control', nix_inputmodule_control),
+  ('inputplug', nix_inputplug),
+  ('inputplumber', nix_inputplumber),
+  ('inql', nix_inql),
+  ('inriafonts', nix_inriafonts),
+  ('inshellisense', nix_inshellisense),
+  ('insomnia', nix_insomnia),
+  ('inspec', nix_inspec),
   ('inspection-testing', nix_inspection_testing),
+  ('inspector', nix_inspector),
+  ('inspectrum', nix_inspectrum),
+  ('inspircd', nix_inspircd),
+  ('install-nothing', nix_install_nothing),
   ('int_repr', nix_int_repr),
   ('integer-conversion', nix_integer_conversion),
   ('integer-logarithms', nix_integer_logarithms),
