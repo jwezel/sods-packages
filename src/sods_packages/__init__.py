@@ -3710,6 +3710,7 @@ from sods_packages.imported.nix_blockbuster import nix_blockbuster
 from sods_packages.imported.nix_blockdiag import nix_blockdiag
 from sods_packages.imported.nix_blockhash import nix_blockhash
 from sods_packages.imported.nix_blocksat_cli import nix_blocksat_cli
+from sods_packages.imported.nix_blocksruntime import nix_blocksruntime
 from sods_packages.imported.nix_blockstream_electrs import nix_blockstream_electrs
 from sods_packages.imported.nix_blocky import nix_blocky
 from sods_packages.imported.nix_blogc import nix_blogc
@@ -10877,9 +10878,32 @@ from sods_packages.imported.nix_homebox import nix_homebox
 from sods_packages.imported.nix_homebridge import nix_homebridge
 from sods_packages.imported.nix_homebridge_config_ui_x import nix_homebridge_config_ui_x
 from sods_packages.imported.nix_homepage_dashboard import nix_homepage_dashboard
+from sods_packages.imported.nix_homer import nix_homer
+from sods_packages.imported.nix_homesick import nix_homesick
+from sods_packages.imported.nix_honcho import nix_honcho
+from sods_packages.imported.nix_honey_home import nix_honey_home
+from sods_packages.imported.nix_honeycomb_refinery import nix_honeycomb_refinery
+from sods_packages.imported.nix_honeyfetch import nix_honeyfetch
+from sods_packages.imported.nix_honeymarker import nix_honeymarker
+from sods_packages.imported.nix_honeytail import nix_honeytail
+from sods_packages.imported.nix_honeytrap import nix_honeytrap
+from sods_packages.imported.nix_honeyvent import nix_honeyvent
+from sods_packages.imported.nix_hongdown import nix_hongdown
+from sods_packages.imported.nix_honggfuzz import nix_honggfuzz
 from sods_packages.imported.nix_hooks_exe import nix_hooks_exe
 from sods_packages.imported.nix_hookup import nix_hookup
+from sods_packages.imported.nix_hooky import nix_hooky
 from sods_packages.imported.nix_hopenssl import nix_hopenssl
+from sods_packages.imported.nix_hopper import nix_hopper
+from sods_packages.imported.nix_hoppet import nix_hoppet
+from sods_packages.imported.nix_hoppscotch import nix_hoppscotch
+from sods_packages.imported.nix_horcrux import nix_horcrux
+from sods_packages.imported.nix_horizon_eda import nix_horizon_eda
+from sods_packages.imported.nix_horst import nix_horst
+from sods_packages.imported.nix_host_spawn import nix_host_spawn
+from sods_packages.imported.nix_hostapd import nix_hostapd
+from sods_packages.imported.nix_hostapd_mana import nix_hostapd_mana
+from sods_packages.imported.nix_hostctl import nix_hostctl
 from sods_packages.imported.nix_hostname import nix_hostname
 from sods_packages.imported.nix_hotdoc import nix_hotdoc
 from sods_packages.imported.nix_hourglass import nix_hourglass
@@ -11164,6 +11188,7 @@ from sods_packages.imported.nix_kdecoration import nix_kdecoration
 from sods_packages.imported.nix_kdegraphics_mobipocket import nix_kdegraphics_mobipocket
 from sods_packages.imported.nix_kdf import nix_kdf
 from sods_packages.imported.nix_kdiagram import nix_kdiagram
+from sods_packages.imported.nix_kdl_hs import nix_kdl_hs
 from sods_packages.imported.nix_kdnssd import nix_kdnssd
 from sods_packages.imported.nix_kdoctools import nix_kdoctools
 from sods_packages.imported.nix_ke import nix_ke
@@ -11430,6 +11455,7 @@ from sods_packages.imported.nix_libfastjson import nix_libfastjson
 from sods_packages.imported.nix_libff import nix_libff
 from sods_packages.imported.nix_libffcall import nix_libffcall
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libffi_3_3 import nix_libffi_3_3
 from sods_packages.imported.nix_libfido2 import nix_libfido2
 from sods_packages.imported.nix_libfilezilla import nix_libfilezilla
 from sods_packages.imported.nix_libfolia import nix_libfolia
@@ -12463,6 +12489,7 @@ from sods_packages.imported.nix_openbangla_keyboard import nix_openbangla_keyboa
 from sods_packages.imported.nix_openblas import nix_openblas
 from sods_packages.imported.nix_opencamlib import nix_opencamlib
 from sods_packages.imported.nix_opencascade_occt import nix_opencascade_occt
+from sods_packages.imported.nix_opencascade_occt_7_6_2 import nix_opencascade_occt_7_6_2
 from sods_packages.imported.nix_opencc import nix_opencc
 from sods_packages.imported.nix_opencl_clhpp import nix_opencl_clhpp
 from sods_packages.imported.nix_opencl_headers import nix_opencl_headers
@@ -12703,6 +12730,7 @@ from sods_packages.imported.nix_pnpm_11_27_0 import nix_pnpm_11_27_0
 from sods_packages.imported.nix_po4a import nix_po4a
 from sods_packages.imported.nix_poco import nix_poco
 from sods_packages.imported.nix_podofo import nix_podofo
+from sods_packages.imported.nix_podofo_0_10_6 import nix_podofo_0_10_6
 from sods_packages.imported.nix_poetry_core import nix_poetry_core
 from sods_packages.imported.nix_poetry_dynamic_versioning import nix_poetry_dynamic_versioning
 from sods_packages.imported.nix_pointed import nix_pointed
@@ -18074,6 +18102,7 @@ PACKAGES: Map[str, Package] = Map([
   ('blockdiag', nix_blockdiag),
   ('blockhash', nix_blockhash),
   ('blocksat-cli', nix_blocksat_cli),
+  ('blocksruntime', nix_blocksruntime),
   ('blockstream-electrs', nix_blockstream_electrs),
   ('blocky', nix_blocky),
   ('blogc', nix_blogc),
@@ -25241,9 +25270,32 @@ PACKAGES: Map[str, Package] = Map([
   ('homebridge', nix_homebridge),
   ('homebridge-config-ui-x', nix_homebridge_config_ui_x),
   ('homepage-dashboard', nix_homepage_dashboard),
+  ('homer', nix_homer),
+  ('homesick', nix_homesick),
+  ('honcho', nix_honcho),
+  ('honey-home', nix_honey_home),
+  ('honeycomb-refinery', nix_honeycomb_refinery),
+  ('honeyfetch', nix_honeyfetch),
+  ('honeymarker', nix_honeymarker),
+  ('honeytail', nix_honeytail),
+  ('honeytrap', nix_honeytrap),
+  ('honeyvent', nix_honeyvent),
+  ('hongdown', nix_hongdown),
+  ('honggfuzz', nix_honggfuzz),
   ('hooks-exe', nix_hooks_exe),
   ('hookup', nix_hookup),
+  ('hooky', nix_hooky),
   ('hopenssl', nix_hopenssl),
+  ('hopper', nix_hopper),
+  ('hoppet', nix_hoppet),
+  ('hoppscotch', nix_hoppscotch),
+  ('horcrux', nix_horcrux),
+  ('horizon-eda', nix_horizon_eda),
+  ('horst', nix_horst),
+  ('host-spawn', nix_host_spawn),
+  ('hostapd', nix_hostapd),
+  ('hostapd-mana', nix_hostapd_mana),
+  ('hostctl', nix_hostctl),
   ('hostname', nix_hostname),
   ('hotdoc', nix_hotdoc),
   ('hourglass', nix_hourglass),
@@ -25528,6 +25580,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kdegraphics-mobipocket', nix_kdegraphics_mobipocket),
   ('kdf', nix_kdf),
   ('kdiagram', nix_kdiagram),
+  ('kdl-hs', nix_kdl_hs),
   ('kdnssd', nix_kdnssd),
   ('kdoctools', nix_kdoctools),
   ('ke', nix_ke),
@@ -25794,6 +25847,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libff', nix_libff),
   ('libffcall', nix_libffcall),
   ('libffi', nix_libffi),
+  ('libffi-3.3', nix_libffi_3_3),
   ('libfido2', nix_libfido2),
   ('libfilezilla', nix_libfilezilla),
   ('libfolia', nix_libfolia),
@@ -26827,6 +26881,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openblas', nix_openblas),
   ('opencamlib', nix_opencamlib),
   ('opencascade-occt', nix_opencascade_occt),
+  ('opencascade-occt-7.6.2', nix_opencascade_occt_7_6_2),
   ('opencc', nix_opencc),
   ('opencl-clhpp', nix_opencl_clhpp),
   ('opencl-headers', nix_opencl_headers),
@@ -27067,6 +27122,7 @@ PACKAGES: Map[str, Package] = Map([
   ('po4a', nix_po4a),
   ('poco', nix_poco),
   ('podofo', nix_podofo),
+  ('podofo-0.10.6', nix_podofo_0_10_6),
   ('poetry-core', nix_poetry_core),
   ('poetry-dynamic-versioning', nix_poetry_dynamic_versioning),
   ('pointed', nix_pointed),
