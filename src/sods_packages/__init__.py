@@ -13699,13 +13699,34 @@ from sods_packages.imported.nix_legends_of_equestria import nix_legends_of_eques
 from sods_packages.imported.nix_legendsbrowser2 import nix_legendsbrowser2
 from sods_packages.imported.nix_legendsviewer_next import nix_legendsviewer_next
 from sods_packages.imported.nix_legit import nix_legit
+from sods_packages.imported.nix_legitify import nix_legitify
+from sods_packages.imported.nix_lego import nix_lego
+from sods_packages.imported.nix_leiningen import nix_leiningen
+from sods_packages.imported.nix_lektor import nix_lektor
+from sods_packages.imported.nix_lely_core import nix_lely_core
+from sods_packages.imported.nix_lemmeknow import nix_lemmeknow
+from sods_packages.imported.nix_lemminx import nix_lemminx
+from sods_packages.imported.nix_lemmy_help import nix_lemmy_help
+from sods_packages.imported.nix_lemmy_server import nix_lemmy_server
+from sods_packages.imported.nix_lemmy_ui import nix_lemmy_ui
 from sods_packages.imported.nix_lemon_graph import nix_lemon_graph
+from sods_packages.imported.nix_lemonbar import nix_lemonbar
+from sods_packages.imported.nix_lemonbar_xft import nix_lemonbar_xft
+from sods_packages.imported.nix_lemurs import nix_lemurs
+from sods_packages.imported.nix_lenmus import nix_lenmus
+from sods_packages.imported.nix_lenovo_legion_app import nix_lenovo_legion_app
+from sods_packages.imported.nix_lenpaste import nix_lenpaste
 from sods_packages.imported.nix_lens import nix_lens
 from sods_packages.imported.nix_lens_aeson import nix_lens_aeson
+from sods_packages.imported.nix_lens_desktop import nix_lens_desktop
 from sods_packages.imported.nix_lens_family import nix_lens_family
 from sods_packages.imported.nix_lens_family_core import nix_lens_family_core
 from sods_packages.imported.nix_lens_family_th import nix_lens_family_th
 from sods_packages.imported.nix_lensfun import nix_lensfun
+from sods_packages.imported.nix_lenspect import nix_lenspect
+from sods_packages.imported.nix_leo_editor import nix_leo_editor
+from sods_packages.imported.nix_leo_lang import nix_leo_lang
+from sods_packages.imported.nix_leo2 import nix_leo2
 from sods_packages.imported.nix_leptonica import nix_leptonica
 from sods_packages.imported.nix_leqm_nrt import nix_leqm_nrt
 from sods_packages.imported.nix_lerc import nix_lerc
@@ -16958,6 +16979,7 @@ from sods_packages.imported.nix_wtf8 import nix_wtf8
 from sods_packages.imported.nix_wuffs import nix_wuffs
 from sods_packages.imported.nix_wxpython import nix_wxpython
 from sods_packages.imported.nix_wxpython_4_2_5 import nix_wxpython_4_2_5
+from sods_packages.imported.nix_wxsqlite3 import nix_wxsqlite3
 from sods_packages.imported.nix_wxsvg import nix_wxsvg
 from sods_packages.imported.nix_wxwidgets import nix_wxwidgets
 from sods_packages.imported.nix_wxwidgets_3_1_7 import nix_wxwidgets_3_1_7
@@ -30873,13 +30895,34 @@ PACKAGES: Map[str, Package] = Map([
   ('legendsbrowser2', nix_legendsbrowser2),
   ('legendsviewer-next', nix_legendsviewer_next),
   ('legit', nix_legit),
+  ('legitify', nix_legitify),
+  ('lego', nix_lego),
+  ('leiningen', nix_leiningen),
+  ('lektor', nix_lektor),
+  ('lely-core', nix_lely_core),
+  ('lemmeknow', nix_lemmeknow),
+  ('lemminx', nix_lemminx),
+  ('lemmy-help', nix_lemmy_help),
+  ('lemmy-server', nix_lemmy_server),
+  ('lemmy-ui', nix_lemmy_ui),
   ('lemon-graph', nix_lemon_graph),
+  ('lemonbar', nix_lemonbar),
+  ('lemonbar-xft', nix_lemonbar_xft),
+  ('lemurs', nix_lemurs),
+  ('lenmus', nix_lenmus),
+  ('lenovo-legion-app', nix_lenovo_legion_app),
+  ('lenpaste', nix_lenpaste),
   ('lens', nix_lens),
   ('lens-aeson', nix_lens_aeson),
+  ('lens-desktop', nix_lens_desktop),
   ('lens-family', nix_lens_family),
   ('lens-family-core', nix_lens_family_core),
   ('lens-family-th', nix_lens_family_th),
   ('lensfun', nix_lensfun),
+  ('lenspect', nix_lenspect),
+  ('leo-editor', nix_leo_editor),
+  ('leo-lang', nix_leo_lang),
+  ('leo2', nix_leo2),
   ('leptonica', nix_leptonica),
   ('leqm-nrt', nix_leqm_nrt),
   ('lerc', nix_lerc),
@@ -34132,6 +34175,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wuffs', nix_wuffs),
   ('wxpython', nix_wxpython),
   ('wxpython-4.2.5', nix_wxpython_4_2_5),
+  ('wxsqlite3', nix_wxsqlite3),
   ('wxsvg', nix_wxsvg),
   ('wxwidgets', nix_wxwidgets),
   ('wxwidgets-3.1.7', nix_wxwidgets_3_1_7),

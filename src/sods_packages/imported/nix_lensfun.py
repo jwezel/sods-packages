@@ -5,7 +5,6 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
@@ -22,7 +21,6 @@ nix_lensfun = package(
   build_system=cmake_build_system,
   inputs=(
     zlib,
-    nix_cmake,
     nix_glib,
     nix_libpng_apng,
   ),

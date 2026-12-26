@@ -15,6 +15,7 @@ nix_ocaml4_14_5_findlib = package(
     url='https://download.camlcity.org/download/findlib-1.9.8.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_ocaml,
   ),

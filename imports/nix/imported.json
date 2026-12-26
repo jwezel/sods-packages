@@ -83992,16 +83992,115 @@
     "variable": "nix_legendsviewer_next"
   },
   "legit": {
+    "aliases": [
+      "legit-web"
+    ],
     "attr": "legit",
     "module": "nix_legit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_legit"
   },
+  "legitify": {
+    "attr": "legitify",
+    "module": "nix_legitify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_legitify"
+  },
+  "lego": {
+    "attr": "lego",
+    "module": "nix_lego",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lego"
+  },
+  "leiningen": {
+    "attr": "leiningen",
+    "module": "nix_leiningen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leiningen"
+  },
+  "lektor": {
+    "attr": "lektor",
+    "module": "nix_lektor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lektor"
+  },
+  "lely-core": {
+    "attr": "lely-core",
+    "module": "nix_lely_core",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lely_core"
+  },
+  "lemmeknow": {
+    "attr": "lemmeknow",
+    "module": "nix_lemmeknow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lemmeknow"
+  },
+  "lemminx": {
+    "attr": "lemminx",
+    "module": "nix_lemminx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lemminx"
+  },
+  "lemmy-help": {
+    "attr": "lemmy-help",
+    "module": "nix_lemmy_help",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lemmy_help"
+  },
+  "lemmy-server": {
+    "attr": "lemmy-server",
+    "module": "nix_lemmy_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lemmy_server"
+  },
+  "lemmy-ui": {
+    "attr": "lemmy-ui",
+    "module": "nix_lemmy_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lemmy_ui"
+  },
   "lemon-graph": {
-    "attr": "dependency:/nix/store/8ip1rvmz5yyg703arsrgg72sgrvpbl1a-lemon-graph-1.3.1.drv",
+    "attr": "lemon-graph",
     "module": "nix_lemon_graph",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lemon_graph"
+  },
+  "lemonbar": {
+    "attr": "lemonbar",
+    "module": "nix_lemonbar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lemonbar"
+  },
+  "lemonbar-xft": {
+    "attr": "lemonbar-xft",
+    "module": "nix_lemonbar_xft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lemonbar_xft"
+  },
+  "lemurs": {
+    "attr": "lemurs",
+    "module": "nix_lemurs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lemurs"
+  },
+  "lenmus": {
+    "attr": "lenmus",
+    "module": "nix_lenmus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lenmus"
+  },
+  "lenovo-legion-app": {
+    "attr": "lenovo-legion",
+    "module": "nix_lenovo_legion_app",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lenovo_legion_app"
+  },
+  "lenpaste": {
+    "attr": "lenpaste",
+    "module": "nix_lenpaste",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lenpaste"
   },
   "lens": {
     "attr": "dependency:/nix/store/4xjb20czdwr82i3rs5pz2d5s8ah57hdk-lens-5.3.6.drv",
@@ -84014,6 +84113,12 @@
     "module": "nix_lens_aeson",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lens_aeson"
+  },
+  "lens-desktop": {
+    "attr": "lens",
+    "module": "nix_lens_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lens_desktop"
   },
   "lens-family": {
     "attr": "dependency:/nix/store/rnifcxzp7d6gypkbk7cjrcdhl1sfw92m-lens-family-2.1.3.drv",
@@ -84034,10 +84139,34 @@
     "variable": "nix_lens_family_th"
   },
   "lensfun": {
-    "attr": "dependency:/nix/store/gyqir63klz7vr38vzqls37n4lvfdl3vz-lensfun-0.3.4.drv",
+    "attr": "lensfun",
     "module": "nix_lensfun",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lensfun"
+  },
+  "lenspect": {
+    "attr": "lenspect",
+    "module": "nix_lenspect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lenspect"
+  },
+  "leo-editor": {
+    "attr": "leo-editor",
+    "module": "nix_leo_editor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leo_editor"
+  },
+  "leo-lang": {
+    "attr": "leo-lang",
+    "module": "nix_leo_lang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leo_lang"
+  },
+  "leo2": {
+    "attr": "leo2",
+    "module": "nix_leo2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_leo2"
   },
   "leptonica": {
     "attr": "dependency:/nix/store/c2mjpihalzvw3j5qlqghv131rl94lqzn-leptonica-1.87.0.drv",
@@ -103622,6 +103751,12 @@
     "module": "nix_wxpython_4_2_5",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wxpython_4_2_5"
+  },
+  "wxsqlite3": {
+    "attr": "dependency:/nix/store/k70vlq5w80lsrrhc1qrpq8rdinrzb1hd-wxsqlite3-4.12.8.drv",
+    "module": "nix_wxsqlite3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wxsqlite3"
   },
   "wxsvg": {
     "attr": "dependency:/nix/store/km6md7pd9xas7mgmn7izk005jpbakqsb-wxsvg-1.5.25.drv",
