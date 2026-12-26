@@ -62952,11 +62952,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_grub2_xen"
   },
+  "grub2-xen-pvh": {
+    "attr": "grub2_xen_pvh",
+    "module": "nix_grub2_xen_pvh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grub2_xen_pvh"
+  },
   "grub2_xen_image": {
     "attr": "grub2_pvgrub_image",
     "module": "nix_grub2_xen_image",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_grub2_xen_image"
+  },
+  "grub2_xen_pvh_image": {
+    "attr": "grub2_pvhgrub_image",
+    "module": "nix_grub2_xen_pvh_image",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_grub2_xen_pvh_image"
   },
   "grummage": {
     "attr": "grummage",
