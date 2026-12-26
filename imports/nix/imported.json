@@ -67563,8 +67563,20 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_html_tidy"
   },
+  "html-xml-utils": {
+    "attr": "html-xml-utils",
+    "module": "nix_html_xml_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_html_xml_utils"
+  },
+  "html2pdf": {
+    "attr": "html2pdf",
+    "module": "nix_html2pdf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_html2pdf"
+  },
   "html2text": {
-    "attr": "dependency:/nix/store/17v5chhx9c1wd551w48d54jadzlxm1qx-html2text-2.4.0.drv",
+    "attr": "html2text",
     "module": "nix_html2text",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_html2text"
@@ -67575,8 +67587,80 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_html5lib"
   },
+  "html5validator": {
+    "attr": "html5validator",
+    "module": "nix_html5validator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_html5validator"
+  },
+  "htmlcxx": {
+    "attr": "htmlcxx",
+    "module": "nix_htmlcxx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htmlcxx"
+  },
+  "htmldoc": {
+    "attr": "htmldoc",
+    "module": "nix_htmldoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htmldoc"
+  },
+  "htmlhint": {
+    "attr": "htmlhint",
+    "module": "nix_htmlhint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htmlhint"
+  },
+  "htmlq": {
+    "attr": "htmlq",
+    "module": "nix_htmlq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htmlq"
+  },
+  "htmltest": {
+    "attr": "htmltest",
+    "module": "nix_htmltest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htmltest"
+  },
+  "htmlunit-driver-standalone": {
+    "attr": "htmlunit-driver",
+    "module": "nix_htmlunit_driver_standalone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htmlunit_driver_standalone"
+  },
+  "htmx-lsp": {
+    "attr": "htmx-lsp",
+    "module": "nix_htmx_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htmx_lsp"
+  },
+  "htmx-lsp2": {
+    "attr": "htmx-lsp2",
+    "module": "nix_htmx_lsp2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htmx_lsp2"
+  },
+  "htop": {
+    "attr": "htop",
+    "module": "nix_htop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htop"
+  },
+  "htop-vim": {
+    "attr": "htop-vim",
+    "module": "nix_htop_vim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htop_vim"
+  },
+  "htpdate": {
+    "attr": "htpdate",
+    "module": "nix_htpdate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_htpdate"
+  },
   "htslib": {
-    "attr": "dependency:/nix/store/bdy3q0zdc1fzp84l7kw050r2srp3rhb5-htslib-1.24.drv",
+    "attr": "htslib",
     "module": "nix_htslib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_htslib"
@@ -67586,6 +67670,12 @@
     "module": "nix_htslib_1_16",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_htslib_1_16"
+  },
+  "httm": {
+    "attr": "httm",
+    "module": "nix_httm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httm"
   },
   "http": {
     "attr": "dependency:/nix/store/hkfk7c89l0x2gjmw8m33qpgw0ir0cz8m-ocaml5.5.2-http-6.3.0.drv",
@@ -67629,6 +67719,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_http_date"
   },
+  "http-getter": {
+    "attr": "http-getter",
+    "module": "nix_http_getter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_http_getter"
+  },
   "http-media": {
     "attr": "dependency:/nix/store/pzqw8ml4cpfkmz6cg828zsn1vwd1qqps-http-media-0.8.1.1.drv",
     "module": "nix_http_media",
@@ -67641,17 +67737,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_http_mirage_client"
   },
+  "http-nu": {
+    "attr": "http-nu",
+    "module": "nix_http_nu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_http_nu"
+  },
   "http-parser": {
-    "attr": "dependency:/nix/store/qi6450pz2hz8bffsz83ayvhf3ny2grkj-http-parser-2.9.4.drv",
+    "attr": "http-parser",
     "module": "nix_http_parser",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_http_parser"
+  },
+  "http-scanner": {
+    "attr": "http-scanner",
+    "module": "nix_http_scanner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_http_scanner"
   },
   "http-semantics": {
     "attr": "dependency:/nix/store/sa87g0hxh8rsb1cvjp6b3garpzawx4v8-http-semantics-0.4.1.drv",
     "module": "nix_http_semantics",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_http_semantics"
+  },
+  "http-server": {
+    "attr": "http-server",
+    "module": "nix_http_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_http_server"
   },
   "http-snapshot": {
     "attr": "dependency:/nix/store/d5gsyrwakicjkb8f898vwbigqpghqhbw-python3.14-http-snapshot-0.1.9.drv",
@@ -67671,6 +67785,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_http2"
   },
+  "http2tcp": {
+    "attr": "http2tcp",
+    "module": "nix_http2tcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_http2tcp"
+  },
+  "http3-ytproxy": {
+    "attr": "http3-ytproxy",
+    "module": "nix_http3_ytproxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_http3_ytproxy"
+  },
   "httpbin": {
     "attr": "dependency:/nix/store/cxwaki99ssrwlrpav4r0ksjxv995hq3l-python3.14-httpbin-0.10.4.drv",
     "module": "nix_httpbin",
@@ -67688,6 +67814,12 @@
     "module": "nix_httpcore2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_httpcore2"
+  },
+  "httpdirfs": {
+    "attr": "httpdirfs",
+    "module": "nix_httpdirfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_httpdirfs"
   },
   "httplib": {
     "attr": "dependency:/nix/store/6plq6f7xfy3j8q1kzjpdmd4ad2gvvs3l-httplib-0.66.0.drv",

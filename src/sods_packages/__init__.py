@@ -11019,10 +11019,25 @@ from sods_packages.imported.nix_html_entity_map import nix_html_entity_map
 from sods_packages.imported.nix_html_minifier import nix_html_minifier
 from sods_packages.imported.nix_html_proofer import nix_html_proofer
 from sods_packages.imported.nix_html_tidy import nix_html_tidy
+from sods_packages.imported.nix_html_xml_utils import nix_html_xml_utils
+from sods_packages.imported.nix_html2pdf import nix_html2pdf
 from sods_packages.imported.nix_html2text import nix_html2text
 from sods_packages.imported.nix_html5lib import nix_html5lib
+from sods_packages.imported.nix_html5validator import nix_html5validator
+from sods_packages.imported.nix_htmlcxx import nix_htmlcxx
+from sods_packages.imported.nix_htmldoc import nix_htmldoc
+from sods_packages.imported.nix_htmlhint import nix_htmlhint
+from sods_packages.imported.nix_htmlq import nix_htmlq
+from sods_packages.imported.nix_htmltest import nix_htmltest
+from sods_packages.imported.nix_htmlunit_driver_standalone import nix_htmlunit_driver_standalone
+from sods_packages.imported.nix_htmx_lsp import nix_htmx_lsp
+from sods_packages.imported.nix_htmx_lsp2 import nix_htmx_lsp2
+from sods_packages.imported.nix_htop import nix_htop
+from sods_packages.imported.nix_htop_vim import nix_htop_vim
+from sods_packages.imported.nix_htpdate import nix_htpdate
 from sods_packages.imported.nix_htslib import nix_htslib
 from sods_packages.imported.nix_htslib_1_16 import nix_htslib_1_16
+from sods_packages.imported.nix_httm import nix_httm
 from sods_packages.imported.nix_http import nix_http
 from sods_packages.imported.nix_http_api_data import nix_http_api_data
 from sods_packages.imported.nix_http_client import nix_http_client
@@ -11030,16 +11045,23 @@ from sods_packages.imported.nix_http_client_restricted import nix_http_client_re
 from sods_packages.imported.nix_http_client_tls import nix_http_client_tls
 from sods_packages.imported.nix_http_conduit import nix_http_conduit
 from sods_packages.imported.nix_http_date import nix_http_date
+from sods_packages.imported.nix_http_getter import nix_http_getter
 from sods_packages.imported.nix_http_media import nix_http_media
 from sods_packages.imported.nix_http_mirage_client import nix_http_mirage_client
+from sods_packages.imported.nix_http_nu import nix_http_nu
 from sods_packages.imported.nix_http_parser import nix_http_parser
+from sods_packages.imported.nix_http_scanner import nix_http_scanner
 from sods_packages.imported.nix_http_semantics import nix_http_semantics
+from sods_packages.imported.nix_http_server import nix_http_server
 from sods_packages.imported.nix_http_snapshot import nix_http_snapshot
 from sods_packages.imported.nix_http_types import nix_http_types
 from sods_packages.imported.nix_http2 import nix_http2
+from sods_packages.imported.nix_http2tcp import nix_http2tcp
+from sods_packages.imported.nix_http3_ytproxy import nix_http3_ytproxy
 from sods_packages.imported.nix_httpbin import nix_httpbin
 from sods_packages.imported.nix_httpcore import nix_httpcore
 from sods_packages.imported.nix_httpcore2 import nix_httpcore2
+from sods_packages.imported.nix_httpdirfs import nix_httpdirfs
 from sods_packages.imported.nix_httplib import nix_httplib
 from sods_packages.imported.nix_httplib_0_30_2 import nix_httplib_0_30_2
 from sods_packages.imported.nix_httplib2 import nix_httplib2
@@ -25556,10 +25578,25 @@ PACKAGES: Map[str, Package] = Map([
   ('html-minifier', nix_html_minifier),
   ('html-proofer', nix_html_proofer),
   ('html-tidy', nix_html_tidy),
+  ('html-xml-utils', nix_html_xml_utils),
+  ('html2pdf', nix_html2pdf),
   ('html2text', nix_html2text),
   ('html5lib', nix_html5lib),
+  ('html5validator', nix_html5validator),
+  ('htmlcxx', nix_htmlcxx),
+  ('htmldoc', nix_htmldoc),
+  ('htmlhint', nix_htmlhint),
+  ('htmlq', nix_htmlq),
+  ('htmltest', nix_htmltest),
+  ('htmlunit-driver-standalone', nix_htmlunit_driver_standalone),
+  ('htmx-lsp', nix_htmx_lsp),
+  ('htmx-lsp2', nix_htmx_lsp2),
+  ('htop', nix_htop),
+  ('htop-vim', nix_htop_vim),
+  ('htpdate', nix_htpdate),
   ('htslib', nix_htslib),
   ('htslib-1.16', nix_htslib_1_16),
+  ('httm', nix_httm),
   ('http', nix_http),
   ('http-api-data', nix_http_api_data),
   ('http-client', nix_http_client),
@@ -25567,16 +25604,23 @@ PACKAGES: Map[str, Package] = Map([
   ('http-client-tls', nix_http_client_tls),
   ('http-conduit', nix_http_conduit),
   ('http-date', nix_http_date),
+  ('http-getter', nix_http_getter),
   ('http-media', nix_http_media),
   ('http-mirage-client', nix_http_mirage_client),
+  ('http-nu', nix_http_nu),
   ('http-parser', nix_http_parser),
+  ('http-scanner', nix_http_scanner),
   ('http-semantics', nix_http_semantics),
+  ('http-server', nix_http_server),
   ('http-snapshot', nix_http_snapshot),
   ('http-types', nix_http_types),
   ('http2', nix_http2),
+  ('http2tcp', nix_http2tcp),
+  ('http3-ytproxy', nix_http3_ytproxy),
   ('httpbin', nix_httpbin),
   ('httpcore', nix_httpcore),
   ('httpcore2', nix_httpcore2),
+  ('httpdirfs', nix_httpdirfs),
   ('httplib', nix_httplib),
   ('httplib-0.30.2', nix_httplib_0_30_2),
   ('httplib2', nix_httplib2),
