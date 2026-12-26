@@ -8382,6 +8382,7 @@ from sods_packages.imported.nix_ffmpeg_8_1_3 import nix_ffmpeg_8_1_3
 from sods_packages.imported.nix_ffmpeg_9_0_2 import nix_ffmpeg_9_0_2
 from sods_packages.imported.nix_ffmpeg_full import nix_ffmpeg_full
 from sods_packages.imported.nix_ffmpeg_headless import nix_ffmpeg_headless
+from sods_packages.imported.nix_ffmpeg_headless_7_1_6 import nix_ffmpeg_headless_7_1_6
 from sods_packages.imported.nix_ffmpeg_livepeer import nix_ffmpeg_livepeer
 from sods_packages.imported.nix_ffmpeg_normalize import nix_ffmpeg_normalize
 from sods_packages.imported.nix_ffmpeg_python import nix_ffmpeg_python
@@ -12720,7 +12721,27 @@ from sods_packages.imported.nix_karate import nix_karate
 from sods_packages.imported.nix_karchive import nix_karchive
 from sods_packages.imported.nix_kardolus_chatgpt_cli import nix_kardolus_chatgpt_cli
 from sods_packages.imported.nix_karere import nix_karere
+from sods_packages.imported.nix_kargo import nix_kargo
+from sods_packages.imported.nix_karla import nix_karla
+from sods_packages.imported.nix_karlender import nix_karlender
+from sods_packages.imported.nix_karlyriceditor import nix_karlyriceditor
+from sods_packages.imported.nix_karma import nix_karma
+from sods_packages.imported.nix_karmor import nix_karmor
+from sods_packages.imported.nix_karp import nix_karp
+from sods_packages.imported.nix_kas import nix_kas
+from sods_packages.imported.nix_kasasa import nix_kasasa
+from sods_packages.imported.nix_kasmweb import nix_kasmweb
 from sods_packages.imported.nix_kassert import nix_kassert
+from sods_packages.imported.nix_kata_runtime import nix_kata_runtime
+from sods_packages.imported.nix_katago import nix_katago
+from sods_packages.imported.nix_katana import nix_katana
+from sods_packages.imported.nix_katawa_shoujo_re_engineered import nix_katawa_shoujo_re_engineered
+from sods_packages.imported.nix_kate_discord_rpc import nix_kate_discord_rpc
+from sods_packages.imported.nix_katex import nix_katex
+from sods_packages.imported.nix_kati_unstable import nix_kati_unstable
+from sods_packages.imported.nix_katriawm import nix_katriawm
+from sods_packages.imported.nix_katvan import nix_katvan
+from sods_packages.imported.nix_kaufkauflist import nix_kaufkauflist
 from sods_packages.imported.nix_kauth import nix_kauth
 from sods_packages.imported.nix_kazoo import nix_kazoo
 from sods_packages.imported.nix_kbd import nix_kbd
@@ -14994,6 +15015,7 @@ from sods_packages.imported.nix_relude import nix_relude
 from sods_packages.imported.nix_remarshal import nix_remarshal
 from sods_packages.imported.nix_rename import nix_rename
 from sods_packages.imported.nix_rencode import nix_rencode
+from sods_packages.imported.nix_renpy import nix_renpy
 from sods_packages.imported.nix_replace_megaparsec import nix_replace_megaparsec
 from sods_packages.imported.nix_repline import nix_repline
 from sods_packages.imported.nix_reporter import nix_reporter
@@ -24619,6 +24641,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ffmpeg-9.0.2', nix_ffmpeg_9_0_2),
   ('ffmpeg-full', nix_ffmpeg_full),
   ('ffmpeg-headless', nix_ffmpeg_headless),
+  ('ffmpeg-headless-7.1.6', nix_ffmpeg_headless_7_1_6),
   ('ffmpeg-livepeer', nix_ffmpeg_livepeer),
   ('ffmpeg-normalize', nix_ffmpeg_normalize),
   ('ffmpeg-python', nix_ffmpeg_python),
@@ -28957,7 +28980,27 @@ PACKAGES: Map[str, Package] = Map([
   ('karchive', nix_karchive),
   ('kardolus-chatgpt-cli', nix_kardolus_chatgpt_cli),
   ('karere', nix_karere),
+  ('kargo', nix_kargo),
+  ('karla', nix_karla),
+  ('karlender', nix_karlender),
+  ('karlyriceditor', nix_karlyriceditor),
+  ('karma', nix_karma),
+  ('karmor', nix_karmor),
+  ('karp', nix_karp),
+  ('kas', nix_kas),
+  ('kasasa', nix_kasasa),
+  ('kasmweb', nix_kasmweb),
   ('kassert', nix_kassert),
+  ('kata-runtime', nix_kata_runtime),
+  ('katago', nix_katago),
+  ('katana', nix_katana),
+  ('katawa-shoujo-re-engineered', nix_katawa_shoujo_re_engineered),
+  ('kate-discord-rpc', nix_kate_discord_rpc),
+  ('katex', nix_katex),
+  ('kati-unstable', nix_kati_unstable),
+  ('katriawm', nix_katriawm),
+  ('katvan', nix_katvan),
+  ('kaufkauflist', nix_kaufkauflist),
   ('kauth', nix_kauth),
   ('kazoo', nix_kazoo),
   ('kbd', nix_kbd),
@@ -31231,6 +31274,7 @@ PACKAGES: Map[str, Package] = Map([
   ('remarshal', nix_remarshal),
   ('rename', nix_rename),
   ('rencode', nix_rencode),
+  ('renpy', nix_renpy),
   ('replace-megaparsec', nix_replace_megaparsec),
   ('repline', nix_repline),
   ('reporter', nix_reporter),

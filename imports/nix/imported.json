@@ -51153,6 +51153,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ffmpeg_headless"
   },
+  "ffmpeg-headless-7.1.6": {
+    "attr": "dependency:/nix/store/c6nw6q3cwq7z87swlwzr9g248nfbb37c-ffmpeg-headless-7.1.6.drv",
+    "module": "nix_ffmpeg_headless_7_1_6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffmpeg_headless_7_1_6"
+  },
   "ffmpeg-livepeer": {
     "attr": "ffmpeg-livepeer",
     "module": "nix_ffmpeg_livepeer",
@@ -78016,11 +78022,139 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_karere"
   },
+  "kargo": {
+    "attr": "kargo",
+    "module": "nix_kargo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kargo"
+  },
+  "karla": {
+    "attr": "karla",
+    "module": "nix_karla",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_karla"
+  },
+  "karlender": {
+    "attr": "karlender",
+    "module": "nix_karlender",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_karlender"
+  },
+  "karlyriceditor": {
+    "attr": "karlyriceditor",
+    "module": "nix_karlyriceditor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_karlyriceditor"
+  },
+  "karma": {
+    "aliases": [
+      "karma-runner"
+    ],
+    "attr": "karma",
+    "module": "nix_karma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_karma"
+  },
+  "karmor": {
+    "attr": "karmor",
+    "module": "nix_karmor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_karmor"
+  },
+  "karp": {
+    "attr": "karp",
+    "module": "nix_karp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_karp"
+  },
+  "kas": {
+    "attr": "kas",
+    "module": "nix_kas",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kas"
+  },
+  "kasasa": {
+    "attr": "kasasa",
+    "module": "nix_kasasa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kasasa"
+  },
+  "kasmweb": {
+    "attr": "kasmweb",
+    "module": "nix_kasmweb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kasmweb"
+  },
   "kassert": {
-    "attr": "dependency:/nix/store/6nn45hhrcnrhybmkn1bqm1nqhi7i89ns-kassert-0.2.2.drv",
+    "attr": "kassert",
     "module": "nix_kassert",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kassert"
+  },
+  "kata-runtime": {
+    "attr": "kata-runtime",
+    "module": "nix_kata_runtime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kata_runtime"
+  },
+  "katago": {
+    "aliases": [
+      "katagoCPU",
+      "katagoTensorRT",
+      "katagoWithCuda"
+    ],
+    "attr": "katago",
+    "module": "nix_katago",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_katago"
+  },
+  "katana": {
+    "attr": "katana",
+    "module": "nix_katana",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_katana"
+  },
+  "katawa-shoujo-re-engineered": {
+    "attr": "katawa-shoujo-re-engineered",
+    "module": "nix_katawa_shoujo_re_engineered",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_katawa_shoujo_re_engineered"
+  },
+  "kate-discord-rpc": {
+    "attr": "kate-discord-rpc",
+    "module": "nix_kate_discord_rpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kate_discord_rpc"
+  },
+  "katex": {
+    "attr": "katex",
+    "module": "nix_katex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_katex"
+  },
+  "kati-unstable": {
+    "attr": "kati",
+    "module": "nix_kati_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kati_unstable"
+  },
+  "katriawm": {
+    "attr": "katriawm",
+    "module": "nix_katriawm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_katriawm"
+  },
+  "katvan": {
+    "attr": "katvan",
+    "module": "nix_katvan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_katvan"
+  },
+  "kaufkauflist": {
+    "attr": "kaufkauflist",
+    "module": "nix_kaufkauflist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kaufkauflist"
   },
   "kauth": {
     "attr": "dependency:/nix/store/j6hhs39m8r0mw7ain6adsyxws160rl86-kauth-6.33.0.drv",
@@ -91696,6 +91830,12 @@
     "module": "nix_rencode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rencode"
+  },
+  "renpy": {
+    "attr": "dependency:/nix/store/06dk7qplikck0j5c62iy448l69i35bya-renpy-8.6.2.26112614.drv",
+    "module": "nix_renpy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_renpy"
   },
   "replace-megaparsec": {
     "attr": "dependency:/nix/store/66g6w4gpjxfy2ahp6sql82h1j1bzhr4v-replace-megaparsec-1.5.0.1.drv",
