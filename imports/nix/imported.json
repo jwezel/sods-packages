@@ -101018,6 +101018,9 @@
     "variable": "nix_melody"
   },
   "melonds": {
+    "aliases": [
+      "melonDS"
+    ],
     "attr": "melonds",
     "module": "nix_melonds",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -101077,23 +101080,119 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_meme_suite"
   },
+  "memento": {
+    "attr": "memento",
+    "module": "nix_memento",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memento"
+  },
+  "memgraph": {
+    "attr": "memgraph",
+    "module": "nix_memgraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memgraph"
+  },
+  "memogram": {
+    "attr": "memogram",
+    "module": "nix_memogram",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memogram"
+  },
+  "memorado": {
+    "attr": "memorado",
+    "module": "nix_memorado",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memorado"
+  },
   "memory": {
     "attr": "dependency:/nix/store/jfk4s6nmn842270rdk4x0ivddx4wj6n6-memory-0.18.0.drv",
     "module": "nix_memory",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_memory"
   },
+  "memos": {
+    "attr": "memos",
+    "module": "nix_memos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memos"
+  },
+  "memray": {
+    "attr": "memray",
+    "module": "nix_memray",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memray"
+  },
   "memtailor": {
-    "attr": "dependency:/nix/store/lgvc0r0bmvgndvaikgrhnaxbjnh2shc1-memtailor-1.5.drv",
+    "attr": "memtailor",
     "module": "nix_memtailor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_memtailor"
+  },
+  "memtest86+": {
+    "attr": "memtest86plus",
+    "module": "nix_memtest86",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memtest86"
+  },
+  "memtest86-efi": {
+    "attr": "memtest86-efi",
+    "module": "nix_memtest86_efi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memtest86_efi"
+  },
+  "memtest_vulkan": {
+    "attr": "memtest_vulkan",
+    "module": "nix_memtest_vulkan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memtest_vulkan"
+  },
+  "memtester": {
+    "attr": "memtester",
+    "module": "nix_memtester",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memtester"
+  },
+  "memtier-benchmark": {
+    "attr": "memtier-benchmark",
+    "module": "nix_memtier_benchmark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memtier_benchmark"
   },
   "memtrace": {
     "attr": "dependency:/nix/store/0xr0wl2mzy6l3kb0igdrnjlsajhs357b-ocaml5.4.1-memtrace-0.2.3.drv",
     "module": "nix_memtrace",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_memtrace"
+  },
+  "memtree": {
+    "attr": "memtree",
+    "module": "nix_memtree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_memtree"
+  },
+  "mencal": {
+    "attr": "mencal",
+    "module": "nix_mencal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mencal"
+  },
+  "mendeley": {
+    "attr": "mendeley",
+    "module": "nix_mendeley",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mendeley"
+  },
+  "mender-artifact": {
+    "attr": "mender-artifact",
+    "module": "nix_mender_artifact",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mender_artifact"
+  },
+  "mendingwall": {
+    "attr": "mendingwall",
+    "module": "nix_mendingwall",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mendingwall"
   },
   "menhir": {
     "attr": "dependency:/nix/store/n7pqj94blw30gqp09c03a95yq3hs0z9w-ocaml5.5.2-menhir-20260203.drv",
@@ -101120,10 +101219,46 @@
     "variable": "nix_menhirSdk"
   },
   "menu-cache": {
-    "attr": "dependency:/nix/store/kkzzxjmn49wnaw7bq1iqf5i6h8km7bhs-menu-cache-1.1.1.drv",
+    "attr": "menu-cache",
     "module": "nix_menu_cache",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_menu_cache"
+  },
+  "menulibre": {
+    "attr": "menulibre",
+    "module": "nix_menulibre",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_menulibre"
+  },
+  "menumaker": {
+    "attr": "menumaker",
+    "module": "nix_menumaker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_menumaker"
+  },
+  "menyoki": {
+    "attr": "menyoki",
+    "module": "nix_menyoki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_menyoki"
+  },
+  "meow": {
+    "attr": "meow",
+    "module": "nix_meow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meow"
+  },
+  "meowfetch": {
+    "attr": "meowfetch",
+    "module": "nix_meowfetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meowfetch"
+  },
+  "meowlnir": {
+    "attr": "meowlnir",
+    "module": "nix_meowlnir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meowlnir"
   },
   "mercantile": {
     "attr": "dependency:/nix/store/hhiszjmn38zff1m7pdrf4nrcvp8lshb0-python3.14-mercantile-1.2.1.drv",

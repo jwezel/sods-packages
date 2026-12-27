@@ -16440,14 +16440,36 @@ from sods_packages.imported.nix_memcached_exporter import nix_memcached_exporter
 from sods_packages.imported.nix_meme_bingo_web import nix_meme_bingo_web
 from sods_packages.imported.nix_meme_image_generator import nix_meme_image_generator
 from sods_packages.imported.nix_meme_suite import nix_meme_suite
+from sods_packages.imported.nix_memento import nix_memento
+from sods_packages.imported.nix_memgraph import nix_memgraph
+from sods_packages.imported.nix_memogram import nix_memogram
+from sods_packages.imported.nix_memorado import nix_memorado
 from sods_packages.imported.nix_memory import nix_memory
+from sods_packages.imported.nix_memos import nix_memos
+from sods_packages.imported.nix_memray import nix_memray
 from sods_packages.imported.nix_memtailor import nix_memtailor
+from sods_packages.imported.nix_memtest86 import nix_memtest86
+from sods_packages.imported.nix_memtest86_efi import nix_memtest86_efi
+from sods_packages.imported.nix_memtest_vulkan import nix_memtest_vulkan
+from sods_packages.imported.nix_memtester import nix_memtester
+from sods_packages.imported.nix_memtier_benchmark import nix_memtier_benchmark
 from sods_packages.imported.nix_memtrace import nix_memtrace
+from sods_packages.imported.nix_memtree import nix_memtree
+from sods_packages.imported.nix_mencal import nix_mencal
+from sods_packages.imported.nix_mendeley import nix_mendeley
+from sods_packages.imported.nix_mender_artifact import nix_mender_artifact
+from sods_packages.imported.nix_mendingwall import nix_mendingwall
 from sods_packages.imported.nix_menhir import nix_menhir
 from sods_packages.imported.nix_menhirGLR import nix_menhirGLR
 from sods_packages.imported.nix_menhirLib import nix_menhirLib
 from sods_packages.imported.nix_menhirSdk import nix_menhirSdk
 from sods_packages.imported.nix_menu_cache import nix_menu_cache
+from sods_packages.imported.nix_menulibre import nix_menulibre
+from sods_packages.imported.nix_menumaker import nix_menumaker
+from sods_packages.imported.nix_menyoki import nix_menyoki
+from sods_packages.imported.nix_meow import nix_meow
+from sods_packages.imported.nix_meowfetch import nix_meowfetch
+from sods_packages.imported.nix_meowlnir import nix_meowlnir
 from sods_packages.imported.nix_mercantile import nix_mercantile
 from sods_packages.imported.nix_mercurial import nix_mercurial
 from sods_packages.imported.nix_merge3 import nix_merge3
@@ -35755,14 +35777,36 @@ PACKAGES: Map[str, Package] = Map([
   ('meme-bingo-web', nix_meme_bingo_web),
   ('meme-image-generator', nix_meme_image_generator),
   ('meme-suite', nix_meme_suite),
+  ('memento', nix_memento),
+  ('memgraph', nix_memgraph),
+  ('memogram', nix_memogram),
+  ('memorado', nix_memorado),
   ('memory', nix_memory),
+  ('memos', nix_memos),
+  ('memray', nix_memray),
   ('memtailor', nix_memtailor),
+  ('memtest86+', nix_memtest86),
+  ('memtest86-efi', nix_memtest86_efi),
+  ('memtest_vulkan', nix_memtest_vulkan),
+  ('memtester', nix_memtester),
+  ('memtier-benchmark', nix_memtier_benchmark),
   ('memtrace', nix_memtrace),
+  ('memtree', nix_memtree),
+  ('mencal', nix_mencal),
+  ('mendeley', nix_mendeley),
+  ('mender-artifact', nix_mender_artifact),
+  ('mendingwall', nix_mendingwall),
   ('menhir', nix_menhir),
   ('menhirGLR', nix_menhirGLR),
   ('menhirLib', nix_menhirLib),
   ('menhirSdk', nix_menhirSdk),
   ('menu-cache', nix_menu_cache),
+  ('menulibre', nix_menulibre),
+  ('menumaker', nix_menumaker),
+  ('menyoki', nix_menyoki),
+  ('meow', nix_meow),
+  ('meowfetch', nix_meowfetch),
+  ('meowlnir', nix_meowlnir),
   ('mercantile', nix_mercantile),
   ('mercurial', nix_mercurial),
   ('merge3', nix_merge3),
