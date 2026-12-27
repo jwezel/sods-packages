@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "meletrix-udev-rules",
   "error": "meletrix-udev-rules: missing source metadata",
+  "last_triage_at": "2026-12-27T19:15:16Z",
+  "last_triage_error": "meletrix-udev-rules: Nixpkgs source is a local file in the nixpkgs tree (src = [ ./meletrix.rules ]); fixed eval-package.nix to classify lists of local paths as local so the importer reports source-unavailable",
   "metadata": {
     "attr": "meletrix-udev-rules",
     "availableOnHost": true,
@@ -97,5 +100,5 @@
     "version": "0-unstable-2023-10-20"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "source-unavailable"
 }
