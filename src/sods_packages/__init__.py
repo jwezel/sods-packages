@@ -16566,10 +16566,28 @@ from sods_packages.imported.nix_messer_slim import nix_messer_slim
 from sods_packages.imported.nix_metabase import nix_metabase
 from sods_packages.imported.nix_metabigor import nix_metabigor
 from sods_packages.imported.nix_metacity import nix_metacity
+from sods_packages.imported.nix_metacubexd import nix_metacubexd
 from sods_packages.imported.nix_metadata import nix_metadata
+from sods_packages.imported.nix_metadata_cleaner import nix_metadata_cleaner
 from sods_packages.imported.nix_metalang99 import nix_metalang99
+from sods_packages.imported.nix_metamath import nix_metamath
+from sods_packages.imported.nix_metamorphose2 import nix_metamorphose2
+from sods_packages.imported.nix_metapac import nix_metapac
+from sods_packages.imported.nix_metaphlan import nix_metaphlan
+from sods_packages.imported.nix_metapixel import nix_metapixel
+from sods_packages.imported.nix_metar import nix_metar
+from sods_packages.imported.nix_metasploit_framework import nix_metasploit_framework
+from sods_packages.imported.nix_metastore import nix_metastore
 from sods_packages.imported.nix_metee import nix_metee
+from sods_packages.imported.nix_meteo_qt import nix_meteo_qt
+from sods_packages.imported.nix_meteor import nix_meteor
+from sods_packages.imported.nix_meteor_git import nix_meteor_git
+from sods_packages.imported.nix_meterbridge import nix_meterbridge
+from sods_packages.imported.nix_meters_lv2 import nix_meters_lv2
+from sods_packages.imported.nix_methane import nix_methane
 from sods_packages.imported.nix_metis import nix_metis
+from sods_packages.imported.nix_metis_prover import nix_metis_prover
+from sods_packages.imported.nix_metricbeat import nix_metricbeat
 from sods_packages.imported.nix_metrics import nix_metrics
 from sods_packages.imported.nix_metrics_lwt import nix_metrics_lwt
 from sods_packages.imported.nix_mew import nix_mew
@@ -35993,10 +36011,28 @@ PACKAGES: Map[str, Package] = Map([
   ('metabase', nix_metabase),
   ('metabigor', nix_metabigor),
   ('metacity', nix_metacity),
+  ('metacubexd', nix_metacubexd),
   ('metadata', nix_metadata),
+  ('metadata-cleaner', nix_metadata_cleaner),
   ('metalang99', nix_metalang99),
+  ('metamath', nix_metamath),
+  ('metamorphose2', nix_metamorphose2),
+  ('metapac', nix_metapac),
+  ('metaphlan', nix_metaphlan),
+  ('metapixel', nix_metapixel),
+  ('metar', nix_metar),
+  ('metasploit-framework', nix_metasploit_framework),
+  ('metastore', nix_metastore),
   ('metee', nix_metee),
+  ('meteo-qt', nix_meteo_qt),
+  ('meteor', nix_meteor),
+  ('meteor-git', nix_meteor_git),
+  ('meterbridge', nix_meterbridge),
+  ('meters-lv2', nix_meters_lv2),
+  ('methane', nix_methane),
   ('metis', nix_metis),
+  ('metis-prover', nix_metis_prover),
+  ('metricbeat', nix_metricbeat),
   ('metrics', nix_metrics),
   ('metrics-lwt', nix_metrics_lwt),
   ('mew', nix_mew),

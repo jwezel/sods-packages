@@ -101843,29 +101843,143 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_metacity"
   },
+  "metacubexd": {
+    "attr": "metacubexd",
+    "module": "nix_metacubexd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metacubexd"
+  },
   "metadata": {
-    "attr": "dependency:/nix/store/x2ararb8q5fpk6i9a6g212maz8ncwaix-ocaml4.14.5-metadata-0.3.2.drv",
+    "attr": "metadata",
     "module": "nix_metadata",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_metadata"
   },
+  "metadata-cleaner": {
+    "attr": "metadata-cleaner",
+    "module": "nix_metadata_cleaner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metadata_cleaner"
+  },
   "metalang99": {
-    "attr": "dependency:/nix/store/0pkng4afwl9kzk7rcx2b4wx8g5lld01s-metalang99-1.13.5.drv",
+    "attr": "metalang99",
     "module": "nix_metalang99",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_metalang99"
   },
+  "metamath": {
+    "attr": "metamath",
+    "module": "nix_metamath",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metamath"
+  },
+  "metamorphose2": {
+    "attr": "metamorphose2",
+    "module": "nix_metamorphose2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metamorphose2"
+  },
+  "metapac": {
+    "attr": "metapac",
+    "module": "nix_metapac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metapac"
+  },
+  "metaphlan": {
+    "attr": "metaphlan",
+    "module": "nix_metaphlan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metaphlan"
+  },
+  "metapixel": {
+    "attr": "metapixel",
+    "module": "nix_metapixel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metapixel"
+  },
+  "metar": {
+    "attr": "metar",
+    "module": "nix_metar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metar"
+  },
+  "metasploit-framework": {
+    "attr": "metasploit",
+    "module": "nix_metasploit_framework",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metasploit_framework"
+  },
+  "metastore": {
+    "attr": "metastore",
+    "module": "nix_metastore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metastore"
+  },
   "metee": {
-    "attr": "dependency:/nix/store/9axmaxr2gnmr03iw5rkg3amxbyzkxggn-metee-6.2.5.drv",
+    "attr": "metee",
     "module": "nix_metee",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_metee"
   },
+  "meteo-qt": {
+    "attr": "meteo-qt",
+    "module": "nix_meteo_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meteo_qt"
+  },
+  "meteor": {
+    "attr": "meteor",
+    "module": "nix_meteor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meteor"
+  },
+  "meteor-git": {
+    "attr": "meteor-git",
+    "module": "nix_meteor_git",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meteor_git"
+  },
+  "meterbridge": {
+    "attr": "meterbridge",
+    "module": "nix_meterbridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meterbridge"
+  },
+  "meters-lv2": {
+    "aliases": [
+      "metersLv2"
+    ],
+    "attr": "meters-lv2",
+    "module": "nix_meters_lv2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meters_lv2"
+  },
+  "methane": {
+    "attr": "methane",
+    "module": "nix_methane",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_methane"
+  },
   "metis": {
-    "attr": "dependency:/nix/store/asmjps3l8nv2aznbja4jyb6grcqqnwdm-metis-5.2.1.drv",
+    "attr": "metis",
     "module": "nix_metis",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_metis"
+  },
+  "metis-prover": {
+    "attr": "metis-prover",
+    "module": "nix_metis_prover",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metis_prover"
+  },
+  "metricbeat": {
+    "aliases": [
+      "metricbeat7"
+    ],
+    "attr": "metricbeat",
+    "module": "nix_metricbeat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metricbeat"
   },
   "metrics": {
     "attr": "dependency:/nix/store/0dvyi679nxaivzvlzhk9q3rk5sfadggg-ocaml5.5.2-metrics-0.5.0.drv",
