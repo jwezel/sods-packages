@@ -93535,6 +93535,16 @@
     "variable": "nix_lintspec"
   },
   "linux": {
+    "aliases": [
+      "linuxPackages_custom_tinyconfig_kernel",
+      "linux_6_1",
+      "linux_6_12",
+      "linux_6_18",
+      "linux_6_6",
+      "linux_7_3",
+      "linux_latest",
+      "linux_testing"
+    ],
     "attr": "linux",
     "module": "nix_linux",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -93565,6 +93575,9 @@
     "variable": "nix_linux_gpib_user"
   },
   "linux-headers": {
+    "aliases": [
+      "linuxHeaders"
+    ],
     "attr": "dependency:/nix/store/1k92c1x6bihns7m9v55nrr5p5fqqhxgd-linux-headers-7.3.drv",
     "module": "nix_linux_headers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -93601,10 +93614,95 @@
     "variable": "nix_linux_pam"
   },
   "linux-router": {
+    "aliases": [
+      "linux-router-without-wifi"
+    ],
     "attr": "linux-router",
     "module": "nix_linux_router",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_linux_router"
+  },
+  "linux-scripts": {
+    "attr": "linux-scripts",
+    "module": "nix_linux_scripts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linux_scripts"
+  },
+  "linux-wallpaperengine": {
+    "attr": "linux-wallpaperengine",
+    "module": "nix_linux_wallpaperengine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linux_wallpaperengine"
+  },
+  "linux-wifi-hotspot": {
+    "attr": "linux-wifi-hotspot",
+    "module": "nix_linux_wifi_hotspot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linux_wifi_hotspot"
+  },
+  "linux-xanmod": {
+    "aliases": [
+      "linux_xanmod_latest",
+      "linux_xanmod_stable"
+    ],
+    "attr": "linux_xanmod",
+    "module": "nix_linux_xanmod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linux_xanmod"
+  },
+  "linux-zen": {
+    "attr": "linux_zen",
+    "module": "nix_linux_zen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linux_zen"
+  },
+  "linux_logo": {
+    "attr": "linux_logo",
+    "module": "nix_linux_logo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linux_logo"
+  },
+  "linuxconsoletools": {
+    "attr": "linuxConsoleTools",
+    "module": "nix_linuxconsoletools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linuxconsoletools"
+  },
+  "linuxdeploy": {
+    "attr": "linuxdeploy",
+    "module": "nix_linuxdeploy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linuxdeploy"
+  },
+  "linuxdeploy-plugin-qt": {
+    "attr": "linuxdeploy-plugin-qt",
+    "module": "nix_linuxdeploy_plugin_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linuxdeploy_plugin_qt"
+  },
+  "linuxdoc-tools": {
+    "attr": "linuxdoc-tools",
+    "module": "nix_linuxdoc_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linuxdoc_tools"
+  },
+  "linuxhw-edid-fetcher": {
+    "attr": "linuxhw-edid-fetcher",
+    "module": "nix_linuxhw_edid_fetcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linuxhw_edid_fetcher"
+  },
+  "linuxkit": {
+    "attr": "linuxkit",
+    "module": "nix_linuxkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linuxkit"
+  },
+  "linuxptp": {
+    "attr": "linuxptp",
+    "module": "nix_linuxptp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linuxptp"
   },
   "linuxsampler": {
     "attr": "dependency:/nix/store/ninqb7vhm24ap57qpkah8ykg33jjvk3q-linuxsampler-2.3.1.drv",

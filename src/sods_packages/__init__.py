@@ -15229,6 +15229,19 @@ from sods_packages.imported.nix_linux_libertine_g import nix_linux_libertine_g
 from sods_packages.imported.nix_linux_manual import nix_linux_manual
 from sods_packages.imported.nix_linux_pam import nix_linux_pam
 from sods_packages.imported.nix_linux_router import nix_linux_router
+from sods_packages.imported.nix_linux_scripts import nix_linux_scripts
+from sods_packages.imported.nix_linux_wallpaperengine import nix_linux_wallpaperengine
+from sods_packages.imported.nix_linux_wifi_hotspot import nix_linux_wifi_hotspot
+from sods_packages.imported.nix_linux_xanmod import nix_linux_xanmod
+from sods_packages.imported.nix_linux_zen import nix_linux_zen
+from sods_packages.imported.nix_linux_logo import nix_linux_logo
+from sods_packages.imported.nix_linuxconsoletools import nix_linuxconsoletools
+from sods_packages.imported.nix_linuxdeploy import nix_linuxdeploy
+from sods_packages.imported.nix_linuxdeploy_plugin_qt import nix_linuxdeploy_plugin_qt
+from sods_packages.imported.nix_linuxdoc_tools import nix_linuxdoc_tools
+from sods_packages.imported.nix_linuxhw_edid_fetcher import nix_linuxhw_edid_fetcher
+from sods_packages.imported.nix_linuxkit import nix_linuxkit
+from sods_packages.imported.nix_linuxptp import nix_linuxptp
 from sods_packages.imported.nix_linuxsampler import nix_linuxsampler
 from sods_packages.imported.nix_liquid_dsp import nix_liquid_dsp
 from sods_packages.imported.nix_lirc import nix_lirc
@@ -33383,6 +33396,19 @@ PACKAGES: Map[str, Package] = Map([
   ('linux-manual', nix_linux_manual),
   ('linux-pam', nix_linux_pam),
   ('linux-router', nix_linux_router),
+  ('linux-scripts', nix_linux_scripts),
+  ('linux-wallpaperengine', nix_linux_wallpaperengine),
+  ('linux-wifi-hotspot', nix_linux_wifi_hotspot),
+  ('linux-xanmod', nix_linux_xanmod),
+  ('linux-zen', nix_linux_zen),
+  ('linux_logo', nix_linux_logo),
+  ('linuxconsoletools', nix_linuxconsoletools),
+  ('linuxdeploy', nix_linuxdeploy),
+  ('linuxdeploy-plugin-qt', nix_linuxdeploy_plugin_qt),
+  ('linuxdoc-tools', nix_linuxdoc_tools),
+  ('linuxhw-edid-fetcher', nix_linuxhw_edid_fetcher),
+  ('linuxkit', nix_linuxkit),
+  ('linuxptp', nix_linuxptp),
   ('linuxsampler', nix_linuxsampler),
   ('liquid-dsp', nix_liquid_dsp),
   ('lirc', nix_lirc),
