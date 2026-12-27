@@ -153,6 +153,7 @@ from sods_packages.imported.nix_Avalonia_BuildServices_0_0_31 import nix_Avaloni
 from sods_packages.imported.nix_Avalonia_BuildServices_12_0_0 import nix_Avalonia_BuildServices_12_0_0
 from sods_packages.imported.nix_Avalonia_Controls_ColorPicker import nix_Avalonia_Controls_ColorPicker
 from sods_packages.imported.nix_Avalonia_Controls_ColorPicker_11_3_15 import nix_Avalonia_Controls_ColorPicker_11_3_15
+from sods_packages.imported.nix_Avalonia_Controls_ColorPicker_11_3_22 import nix_Avalonia_Controls_ColorPicker_11_3_22
 from sods_packages.imported.nix_Avalonia_Controls_ColorPicker_11_3_3 import nix_Avalonia_Controls_ColorPicker_11_3_3
 from sods_packages.imported.nix_Avalonia_Controls_ColorPicker_12_2_1 import nix_Avalonia_Controls_ColorPicker_12_2_1
 from sods_packages.imported.nix_Avalonia_Controls_DataGrid import nix_Avalonia_Controls_DataGrid
@@ -170,9 +171,11 @@ from sods_packages.imported.nix_Avalonia_Desktop_12_1_4 import nix_Avalonia_Desk
 from sods_packages.imported.nix_Avalonia_Desktop_12_2_1 import nix_Avalonia_Desktop_12_2_1
 from sods_packages.imported.nix_Avalonia_Diagnostics import nix_Avalonia_Diagnostics
 from sods_packages.imported.nix_Avalonia_Diagnostics_11_3_15 import nix_Avalonia_Diagnostics_11_3_15
+from sods_packages.imported.nix_Avalonia_Diagnostics_11_3_22 import nix_Avalonia_Diagnostics_11_3_22
 from sods_packages.imported.nix_Avalonia_Diagnostics_11_3_3 import nix_Avalonia_Diagnostics_11_3_3
 from sods_packages.imported.nix_Avalonia_Fonts_Inter import nix_Avalonia_Fonts_Inter
 from sods_packages.imported.nix_Avalonia_Fonts_Inter_11_3_3 import nix_Avalonia_Fonts_Inter_11_3_3
+from sods_packages.imported.nix_Avalonia_Fonts_Inter_12_1_2 import nix_Avalonia_Fonts_Inter_12_1_2
 from sods_packages.imported.nix_Avalonia_FreeDesktop import nix_Avalonia_FreeDesktop
 from sods_packages.imported.nix_Avalonia_FreeDesktop_11_3_15 import nix_Avalonia_FreeDesktop_11_3_15
 from sods_packages.imported.nix_Avalonia_FreeDesktop_11_3_3 import nix_Avalonia_FreeDesktop_11_3_3
@@ -203,6 +206,7 @@ from sods_packages.imported.nix_Avalonia_Native_12_1_4 import nix_Avalonia_Nativ
 from sods_packages.imported.nix_Avalonia_Native_12_2_1 import nix_Avalonia_Native_12_2_1
 from sods_packages.imported.nix_Avalonia_Remote_Protocol import nix_Avalonia_Remote_Protocol
 from sods_packages.imported.nix_Avalonia_Remote_Protocol_11_3_15 import nix_Avalonia_Remote_Protocol_11_3_15
+from sods_packages.imported.nix_Avalonia_Remote_Protocol_11_3_22 import nix_Avalonia_Remote_Protocol_11_3_22
 from sods_packages.imported.nix_Avalonia_Remote_Protocol_11_3_3 import nix_Avalonia_Remote_Protocol_11_3_3
 from sods_packages.imported.nix_Avalonia_Remote_Protocol_12_1_1 import nix_Avalonia_Remote_Protocol_12_1_1
 from sods_packages.imported.nix_Avalonia_Remote_Protocol_12_1_2 import nix_Avalonia_Remote_Protocol_12_1_2
@@ -224,8 +228,10 @@ from sods_packages.imported.nix_Avalonia_Themes_Fluent_12_1_4 import nix_Avaloni
 from sods_packages.imported.nix_Avalonia_Themes_Fluent_12_2_1 import nix_Avalonia_Themes_Fluent_12_2_1
 from sods_packages.imported.nix_Avalonia_Themes_Simple import nix_Avalonia_Themes_Simple
 from sods_packages.imported.nix_Avalonia_Themes_Simple_11_3_15 import nix_Avalonia_Themes_Simple_11_3_15
+from sods_packages.imported.nix_Avalonia_Themes_Simple_11_3_22 import nix_Avalonia_Themes_Simple_11_3_22
 from sods_packages.imported.nix_Avalonia_Themes_Simple_11_3_3 import nix_Avalonia_Themes_Simple_11_3_3
 from sods_packages.imported.nix_Avalonia_Wayland import nix_Avalonia_Wayland
+from sods_packages.imported.nix_Avalonia_Wayland_12_1_2 import nix_Avalonia_Wayland_12_1_2
 from sods_packages.imported.nix_Avalonia_Win32 import nix_Avalonia_Win32
 from sods_packages.imported.nix_Avalonia_Win32_11_3_15 import nix_Avalonia_Win32_11_3_15
 from sods_packages.imported.nix_Avalonia_Win32_11_3_3 import nix_Avalonia_Win32_11_3_3
@@ -523,6 +529,7 @@ from sods_packages.imported.nix_DryIoc_dll import nix_DryIoc_dll
 from sods_packages.imported.nix_Duplicati_StreamUtil import nix_Duplicati_StreamUtil
 from sods_packages.imported.nix_Dynamitey import nix_Dynamitey
 from sods_packages.imported.nix_EFCore_NamingConventions import nix_EFCore_NamingConventions
+from sods_packages.imported.nix_ELFSharp import nix_ELFSharp
 from sods_packages.imported.nix_ETL import nix_ETL
 from sods_packages.imported.nix_EV import nix_EV
 from sods_packages.imported.nix_EZminc import nix_EZminc
@@ -632,6 +639,7 @@ from sods_packages.imported.nix_GD import nix_GD
 from sods_packages.imported.nix_GDGraph import nix_GDGraph
 from sods_packages.imported.nix_GDTextUtil import nix_GDTextUtil
 from sods_packages.imported.nix_GameNetworkingSockets import nix_GameNetworkingSockets
+from sods_packages.imported.nix_Gameloop_Vdf import nix_Gameloop_Vdf
 from sods_packages.imported.nix_Games_Solitaire_Verify import nix_Games_Solitaire_Verify
 from sods_packages.imported.nix_GeoIPJava import nix_GeoIPJava
 from sods_packages.imported.nix_Geralt import nix_Geralt
@@ -989,6 +997,7 @@ from sods_packages.imported.nix_McMaster_Extensions_CommandLineUtils import nix_
 from sods_packages.imported.nix_MediatR import nix_MediatR
 from sods_packages.imported.nix_MeerK40t import nix_MeerK40t
 from sods_packages.imported.nix_MegaApiClient import nix_MegaApiClient
+from sods_packages.imported.nix_MelMatchEQ_lv2 import nix_MelMatchEQ_lv2
 from sods_packages.imported.nix_MemoTrie import nix_MemoTrie
 from sods_packages.imported.nix_MenhirLib import nix_MenhirLib
 from sods_packages.imported.nix_MessageBox_Avalonia import nix_MessageBox_Avalonia
@@ -1382,6 +1391,7 @@ from sods_packages.imported.nix_Microsoft_Extensions_Primitives_10_0_16 import n
 from sods_packages.imported.nix_Microsoft_Extensions_Primitives_10_0_5 import nix_Microsoft_Extensions_Primitives_10_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Primitives_11_0_0 import nix_Microsoft_Extensions_Primitives_11_0_0
 from sods_packages.imported.nix_Microsoft_Extensions_Primitives_2_0_0 import nix_Microsoft_Extensions_Primitives_2_0_0
+from sods_packages.imported.nix_Microsoft_Extensions_Primitives_5_0_1 import nix_Microsoft_Extensions_Primitives_5_0_1
 from sods_packages.imported.nix_Microsoft_Extensions_Primitives_6_0_0 import nix_Microsoft_Extensions_Primitives_6_0_0
 from sods_packages.imported.nix_Microsoft_Extensions_Primitives_7_0_0 import nix_Microsoft_Extensions_Primitives_7_0_0
 from sods_packages.imported.nix_Microsoft_Extensions_Primitives_8_0_0 import nix_Microsoft_Extensions_Primitives_8_0_0
@@ -1491,6 +1501,7 @@ from sods_packages.imported.nix_Microsoft_NETCore_Platforms_3_1_0 import nix_Mic
 from sods_packages.imported.nix_Microsoft_NETCore_Platforms_3_1_1 import nix_Microsoft_NETCore_Platforms_3_1_1
 from sods_packages.imported.nix_Microsoft_NETCore_Platforms_5_0_0 import nix_Microsoft_NETCore_Platforms_5_0_0
 from sods_packages.imported.nix_Microsoft_NETCore_Targets import nix_Microsoft_NETCore_Targets
+from sods_packages.imported.nix_Microsoft_NETCore_Targets_1_1_3 import nix_Microsoft_NETCore_Targets_1_1_3
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies import nix_Microsoft_NETFramework_ReferenceAssemblies
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_1_0_0 import nix_Microsoft_NETFramework_ReferenceAssemblies_1_0_0
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net35 import nix_Microsoft_NETFramework_ReferenceAssemblies_net35
@@ -1569,6 +1580,7 @@ from sods_packages.imported.nix_Microsoft_Win32_Registry import nix_Microsoft_Wi
 from sods_packages.imported.nix_Microsoft_Win32_Registry_5_0_0 import nix_Microsoft_Win32_Registry_5_0_0
 from sods_packages.imported.nix_Microsoft_Win32_Registry_AccessControl import nix_Microsoft_Win32_Registry_AccessControl
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents import nix_Microsoft_Win32_SystemEvents
+from sods_packages.imported.nix_Microsoft_Win32_SystemEvents_10_0_5 import nix_Microsoft_Win32_SystemEvents_10_0_5
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents_6_0_0 import nix_Microsoft_Win32_SystemEvents_6_0_0
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents_8_0_0 import nix_Microsoft_Win32_SystemEvents_8_0_0
 from sods_packages.imported.nix_Microsoft_Win32_SystemEvents_9_0_2 import nix_Microsoft_Win32_SystemEvents_9_0_2
@@ -2010,6 +2022,7 @@ from sods_packages.imported.nix_SabreTools_Models import nix_SabreTools_Models
 from sods_packages.imported.nix_SabreTools_Serialization import nix_SabreTools_Serialization
 from sods_packages.imported.nix_Safe_Hole import nix_Safe_Hole
 from sods_packages.imported.nix_SafeSemaphore import nix_SafeSemaphore
+from sods_packages.imported.nix_Samboy063_Tomlet import nix_Samboy063_Tomlet
 from sods_packages.imported.nix_Sarif_Sdk import nix_Sarif_Sdk
 from sods_packages.imported.nix_Scalar_String import nix_Scalar_String
 from sods_packages.imported.nix_Scalar_AspNetCore import nix_Scalar_AspNetCore
@@ -2298,6 +2311,7 @@ from sods_packages.imported.nix_System_DirectoryServices import nix_System_Direc
 from sods_packages.imported.nix_System_DirectoryServices_AccountManagement import nix_System_DirectoryServices_AccountManagement
 from sods_packages.imported.nix_System_DirectoryServices_Protocols import nix_System_DirectoryServices_Protocols
 from sods_packages.imported.nix_System_Drawing_Common import nix_System_Drawing_Common
+from sods_packages.imported.nix_System_Drawing_Common_10_0_5 import nix_System_Drawing_Common_10_0_5
 from sods_packages.imported.nix_System_Drawing_Common_6_0_0 import nix_System_Drawing_Common_6_0_0
 from sods_packages.imported.nix_System_Drawing_Common_8_0_0 import nix_System_Drawing_Common_8_0_0
 from sods_packages.imported.nix_System_Drawing_Common_8_0_27 import nix_System_Drawing_Common_8_0_27
@@ -2380,6 +2394,7 @@ from sods_packages.imported.nix_System_Private_DataContractSerialization import 
 from sods_packages.imported.nix_System_Private_ServiceModel import nix_System_Private_ServiceModel
 from sods_packages.imported.nix_System_Private_Uri import nix_System_Private_Uri
 from sods_packages.imported.nix_System_Private_Uri_4_3_0 import nix_System_Private_Uri_4_3_0
+from sods_packages.imported.nix_System_Private_Uri_4_3_2 import nix_System_Private_Uri_4_3_2
 from sods_packages.imported.nix_System_Reactive import nix_System_Reactive
 from sods_packages.imported.nix_System_Reactive_7_0_0 import nix_System_Reactive_7_0_0
 from sods_packages.imported.nix_System_Reflection import nix_System_Reflection
@@ -2413,6 +2428,7 @@ from sods_packages.imported.nix_System_Resources_ResourceManager import nix_Syst
 from sods_packages.imported.nix_System_Resources_ResourceManager_4_0_1 import nix_System_Resources_ResourceManager_4_0_1
 from sods_packages.imported.nix_System_Runtime import nix_System_Runtime
 from sods_packages.imported.nix_System_Runtime_4_3_0 import nix_System_Runtime_4_3_0
+from sods_packages.imported.nix_System_Runtime_4_3_1 import nix_System_Runtime_4_3_1
 from sods_packages.imported.nix_System_Runtime_Caching import nix_System_Runtime_Caching
 from sods_packages.imported.nix_System_Runtime_CompilerServices_Unsafe import nix_System_Runtime_CompilerServices_Unsafe
 from sods_packages.imported.nix_System_Runtime_CompilerServices_Unsafe_4_5_2 import nix_System_Runtime_CompilerServices_Unsafe_4_5_2
@@ -16399,12 +16415,31 @@ from sods_packages.imported.nix_megam import nix_megam
 from sods_packages.imported.nix_megaparsec import nix_megaparsec
 from sods_packages.imported.nix_megapixels import nix_megapixels
 from sods_packages.imported.nix_megasync import nix_megasync
+from sods_packages.imported.nix_megatools import nix_megatools
+from sods_packages.imported.nix_meh import nix_meh
+from sods_packages.imported.nix_meilisearch import nix_meilisearch
+from sods_packages.imported.nix_mekuteriya import nix_mekuteriya
+from sods_packages.imported.nix_mela import nix_mela
 from sods_packages.imported.nix_melange import nix_melange
 from sods_packages.imported.nix_melange_edn_melange import nix_melange_edn_melange
 from sods_packages.imported.nix_melange_fetch import nix_melange_fetch
 from sods_packages.imported.nix_melange_transit_melange import nix_melange_transit_melange
+from sods_packages.imported.nix_meld import nix_meld
+from sods_packages.imported.nix_meles import nix_meles
+from sods_packages.imported.nix_melete import nix_melete
+from sods_packages.imported.nix_meli import nix_meli
+from sods_packages.imported.nix_melodeon import nix_melodeon
+from sods_packages.imported.nix_melody import nix_melody
+from sods_packages.imported.nix_melonds import nix_melonds
+from sods_packages.imported.nix_melonloader_installer import nix_melonloader_installer
+from sods_packages.imported.nix_melos import nix_melos
+from sods_packages.imported.nix_melt import nix_melt
 from sods_packages.imported.nix_mem_usage import nix_mem_usage
 from sods_packages.imported.nix_memcached import nix_memcached
+from sods_packages.imported.nix_memcached_exporter import nix_memcached_exporter
+from sods_packages.imported.nix_meme_bingo_web import nix_meme_bingo_web
+from sods_packages.imported.nix_meme_image_generator import nix_meme_image_generator
+from sods_packages.imported.nix_meme_suite import nix_meme_suite
 from sods_packages.imported.nix_memory import nix_memory
 from sods_packages.imported.nix_memtailor import nix_memtailor
 from sods_packages.imported.nix_memtrace import nix_memtrace
@@ -17987,8 +18022,11 @@ from sods_packages.imported.nix_runtime_any_System_Text_Encoding_Extensions impo
 from sods_packages.imported.nix_runtime_any_System_Threading_Tasks import nix_runtime_any_System_Threading_Tasks
 from sods_packages.imported.nix_runtime_any_System_Threading_Timer import nix_runtime_any_System_Threading_Timer
 from sods_packages.imported.nix_runtime_debian_8_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_debian_8_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_debian_8_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_debian_8_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_fedora_23_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_fedora_23_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_fedora_23_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_fedora_23_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_fedora_24_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_fedora_24_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_fedora_24_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_fedora_24_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_linux_arm_runtime_native_System_IO_Ports import nix_runtime_linux_arm_runtime_native_System_IO_Ports
 from sods_packages.imported.nix_runtime_linux_arm64_Microsoft_DotNet_ILCompiler import nix_runtime_linux_arm64_Microsoft_DotNet_ILCompiler
 from sods_packages.imported.nix_runtime_linux_arm64_Microsoft_DotNet_ILCompiler_8_0_33 import nix_runtime_linux_arm64_Microsoft_DotNet_ILCompiler_8_0_33
@@ -18021,18 +18059,26 @@ from sods_packages.imported.nix_runtime_native_System_Security_Cryptography_Appl
 from sods_packages.imported.nix_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_native_System_Security_Cryptography_OpenSsl
 from sods_packages.imported.nix_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_opensuse_13_2_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_opensuse_13_2_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_opensuse_13_2_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_opensuse_13_2_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_osx_arm64_Microsoft_DotNet_ILCompiler import nix_runtime_osx_arm64_Microsoft_DotNet_ILCompiler
 from sods_packages.imported.nix_runtime_osx_arm64_runtime_native_System_IO_Ports import nix_runtime_osx_arm64_runtime_native_System_IO_Ports
 from sods_packages.imported.nix_runtime_osx_x64_runtime_native_System_IO_Ports import nix_runtime_osx_x64_runtime_native_System_IO_Ports
 from sods_packages.imported.nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_Apple import nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_Apple
 from sods_packages.imported.nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_rhel_7_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_rhel_7_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_rhel_7_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_rhel_7_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_ubuntu_14_04_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_ubuntu_14_04_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_ubuntu_14_04_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_ubuntu_14_04_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_ubuntu_16_04_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_ubuntu_16_04_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_ubuntu_16_04_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_ubuntu_16_04_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_ubuntu_16_10_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_ubuntu_16_10_x64_runtime_native_System_Security_Cryptography_OpenSsl
+from sods_packages.imported.nix_runtime_ubuntu_16_10_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_ubuntu_16_10_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_unix_Microsoft_Win32_Primitives import nix_runtime_unix_Microsoft_Win32_Primitives
 from sods_packages.imported.nix_runtime_unix_System_Console import nix_runtime_unix_System_Console
+from sods_packages.imported.nix_runtime_unix_System_Console_4_3_1 import nix_runtime_unix_System_Console_4_3_1
 from sods_packages.imported.nix_runtime_unix_System_Diagnostics_Debug import nix_runtime_unix_System_Diagnostics_Debug
 from sods_packages.imported.nix_runtime_unix_System_IO_FileSystem import nix_runtime_unix_System_IO_FileSystem
 from sods_packages.imported.nix_runtime_unix_System_Net_Primitives import nix_runtime_unix_System_Net_Primitives
@@ -19422,6 +19468,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia.BuildServices-12.0.0', nix_Avalonia_BuildServices_12_0_0),
   ('Avalonia.Controls.ColorPicker', nix_Avalonia_Controls_ColorPicker),
   ('Avalonia.Controls.ColorPicker-11.3.15', nix_Avalonia_Controls_ColorPicker_11_3_15),
+  ('Avalonia.Controls.ColorPicker-11.3.22', nix_Avalonia_Controls_ColorPicker_11_3_22),
   ('Avalonia.Controls.ColorPicker-11.3.3', nix_Avalonia_Controls_ColorPicker_11_3_3),
   ('Avalonia.Controls.ColorPicker-12.2.1', nix_Avalonia_Controls_ColorPicker_12_2_1),
   ('Avalonia.Controls.DataGrid', nix_Avalonia_Controls_DataGrid),
@@ -19439,9 +19486,11 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia.Desktop-12.2.1', nix_Avalonia_Desktop_12_2_1),
   ('Avalonia.Diagnostics', nix_Avalonia_Diagnostics),
   ('Avalonia.Diagnostics-11.3.15', nix_Avalonia_Diagnostics_11_3_15),
+  ('Avalonia.Diagnostics-11.3.22', nix_Avalonia_Diagnostics_11_3_22),
   ('Avalonia.Diagnostics-11.3.3', nix_Avalonia_Diagnostics_11_3_3),
   ('Avalonia.Fonts.Inter', nix_Avalonia_Fonts_Inter),
   ('Avalonia.Fonts.Inter-11.3.3', nix_Avalonia_Fonts_Inter_11_3_3),
+  ('Avalonia.Fonts.Inter-12.1.2', nix_Avalonia_Fonts_Inter_12_1_2),
   ('Avalonia.FreeDesktop', nix_Avalonia_FreeDesktop),
   ('Avalonia.FreeDesktop-11.3.15', nix_Avalonia_FreeDesktop_11_3_15),
   ('Avalonia.FreeDesktop-11.3.3', nix_Avalonia_FreeDesktop_11_3_3),
@@ -19472,6 +19521,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia.Native-12.2.1', nix_Avalonia_Native_12_2_1),
   ('Avalonia.Remote.Protocol', nix_Avalonia_Remote_Protocol),
   ('Avalonia.Remote.Protocol-11.3.15', nix_Avalonia_Remote_Protocol_11_3_15),
+  ('Avalonia.Remote.Protocol-11.3.22', nix_Avalonia_Remote_Protocol_11_3_22),
   ('Avalonia.Remote.Protocol-11.3.3', nix_Avalonia_Remote_Protocol_11_3_3),
   ('Avalonia.Remote.Protocol-12.1.1', nix_Avalonia_Remote_Protocol_12_1_1),
   ('Avalonia.Remote.Protocol-12.1.2', nix_Avalonia_Remote_Protocol_12_1_2),
@@ -19493,8 +19543,10 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia.Themes.Fluent-12.2.1', nix_Avalonia_Themes_Fluent_12_2_1),
   ('Avalonia.Themes.Simple', nix_Avalonia_Themes_Simple),
   ('Avalonia.Themes.Simple-11.3.15', nix_Avalonia_Themes_Simple_11_3_15),
+  ('Avalonia.Themes.Simple-11.3.22', nix_Avalonia_Themes_Simple_11_3_22),
   ('Avalonia.Themes.Simple-11.3.3', nix_Avalonia_Themes_Simple_11_3_3),
   ('Avalonia.Wayland', nix_Avalonia_Wayland),
+  ('Avalonia.Wayland-12.1.2', nix_Avalonia_Wayland_12_1_2),
   ('Avalonia.Win32', nix_Avalonia_Win32),
   ('Avalonia.Win32-11.3.15', nix_Avalonia_Win32_11_3_15),
   ('Avalonia.Win32-11.3.3', nix_Avalonia_Win32_11_3_3),
@@ -19792,6 +19844,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Duplicati.StreamUtil', nix_Duplicati_StreamUtil),
   ('Dynamitey', nix_Dynamitey),
   ('EFCore.NamingConventions', nix_EFCore_NamingConventions),
+  ('ELFSharp', nix_ELFSharp),
   ('ETL', nix_ETL),
   ('EV', nix_EV),
   ('EZminc', nix_EZminc),
@@ -19901,6 +19954,7 @@ PACKAGES: Map[str, Package] = Map([
   ('GDGraph', nix_GDGraph),
   ('GDTextUtil', nix_GDTextUtil),
   ('GameNetworkingSockets', nix_GameNetworkingSockets),
+  ('Gameloop.Vdf', nix_Gameloop_Vdf),
   ('Games-Solitaire-Verify', nix_Games_Solitaire_Verify),
   ('GeoIPJava', nix_GeoIPJava),
   ('Geralt', nix_Geralt),
@@ -20258,6 +20312,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MediatR', nix_MediatR),
   ('MeerK40t', nix_MeerK40t),
   ('MegaApiClient', nix_MegaApiClient),
+  ('MelMatchEQ.lv2', nix_MelMatchEQ_lv2),
   ('MemoTrie', nix_MemoTrie),
   ('MenhirLib', nix_MenhirLib),
   ('MessageBox.Avalonia', nix_MessageBox_Avalonia),
@@ -20651,6 +20706,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Extensions.Primitives-10.0.5', nix_Microsoft_Extensions_Primitives_10_0_5),
   ('Microsoft.Extensions.Primitives-11.0.0', nix_Microsoft_Extensions_Primitives_11_0_0),
   ('Microsoft.Extensions.Primitives-2.0.0', nix_Microsoft_Extensions_Primitives_2_0_0),
+  ('Microsoft.Extensions.Primitives-5.0.1', nix_Microsoft_Extensions_Primitives_5_0_1),
   ('Microsoft.Extensions.Primitives-6.0.0', nix_Microsoft_Extensions_Primitives_6_0_0),
   ('Microsoft.Extensions.Primitives-7.0.0', nix_Microsoft_Extensions_Primitives_7_0_0),
   ('Microsoft.Extensions.Primitives-8.0.0', nix_Microsoft_Extensions_Primitives_8_0_0),
@@ -20760,6 +20816,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETCore.Platforms-3.1.1', nix_Microsoft_NETCore_Platforms_3_1_1),
   ('Microsoft.NETCore.Platforms-5.0.0', nix_Microsoft_NETCore_Platforms_5_0_0),
   ('Microsoft.NETCore.Targets', nix_Microsoft_NETCore_Targets),
+  ('Microsoft.NETCore.Targets-1.1.3', nix_Microsoft_NETCore_Targets_1_1_3),
   ('Microsoft.NETFramework.ReferenceAssemblies', nix_Microsoft_NETFramework_ReferenceAssemblies),
   ('Microsoft.NETFramework.ReferenceAssemblies-1.0.0', nix_Microsoft_NETFramework_ReferenceAssemblies_1_0_0),
   ('Microsoft.NETFramework.ReferenceAssemblies.net35', nix_Microsoft_NETFramework_ReferenceAssemblies_net35),
@@ -20838,6 +20895,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Win32.Registry-5.0.0', nix_Microsoft_Win32_Registry_5_0_0),
   ('Microsoft.Win32.Registry.AccessControl', nix_Microsoft_Win32_Registry_AccessControl),
   ('Microsoft.Win32.SystemEvents', nix_Microsoft_Win32_SystemEvents),
+  ('Microsoft.Win32.SystemEvents-10.0.5', nix_Microsoft_Win32_SystemEvents_10_0_5),
   ('Microsoft.Win32.SystemEvents-6.0.0', nix_Microsoft_Win32_SystemEvents_6_0_0),
   ('Microsoft.Win32.SystemEvents-8.0.0', nix_Microsoft_Win32_SystemEvents_8_0_0),
   ('Microsoft.Win32.SystemEvents-9.0.2', nix_Microsoft_Win32_SystemEvents_9_0_2),
@@ -21279,6 +21337,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SabreTools.Serialization', nix_SabreTools_Serialization),
   ('Safe-Hole', nix_Safe_Hole),
   ('SafeSemaphore', nix_SafeSemaphore),
+  ('Samboy063.Tomlet', nix_Samboy063_Tomlet),
   ('Sarif.Sdk', nix_Sarif_Sdk),
   ('Scalar-String', nix_Scalar_String),
   ('Scalar.AspNetCore', nix_Scalar_AspNetCore),
@@ -21567,6 +21626,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.DirectoryServices.AccountManagement', nix_System_DirectoryServices_AccountManagement),
   ('System.DirectoryServices.Protocols', nix_System_DirectoryServices_Protocols),
   ('System.Drawing.Common', nix_System_Drawing_Common),
+  ('System.Drawing.Common-10.0.5', nix_System_Drawing_Common_10_0_5),
   ('System.Drawing.Common-6.0.0', nix_System_Drawing_Common_6_0_0),
   ('System.Drawing.Common-8.0.0', nix_System_Drawing_Common_8_0_0),
   ('System.Drawing.Common-8.0.27', nix_System_Drawing_Common_8_0_27),
@@ -21649,6 +21709,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Private.ServiceModel', nix_System_Private_ServiceModel),
   ('System.Private.Uri', nix_System_Private_Uri),
   ('System.Private.Uri-4.3.0', nix_System_Private_Uri_4_3_0),
+  ('System.Private.Uri-4.3.2', nix_System_Private_Uri_4_3_2),
   ('System.Reactive', nix_System_Reactive),
   ('System.Reactive-7.0.0', nix_System_Reactive_7_0_0),
   ('System.Reflection', nix_System_Reflection),
@@ -21682,6 +21743,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Resources.ResourceManager-4.0.1', nix_System_Resources_ResourceManager_4_0_1),
   ('System.Runtime', nix_System_Runtime),
   ('System.Runtime-4.3.0', nix_System_Runtime_4_3_0),
+  ('System.Runtime-4.3.1', nix_System_Runtime_4_3_1),
   ('System.Runtime.Caching', nix_System_Runtime_Caching),
   ('System.Runtime.CompilerServices.Unsafe', nix_System_Runtime_CompilerServices_Unsafe),
   ('System.Runtime.CompilerServices.Unsafe-4.5.2', nix_System_Runtime_CompilerServices_Unsafe_4_5_2),
@@ -35668,12 +35730,31 @@ PACKAGES: Map[str, Package] = Map([
   ('megaparsec', nix_megaparsec),
   ('megapixels', nix_megapixels),
   ('megasync', nix_megasync),
+  ('megatools', nix_megatools),
+  ('meh', nix_meh),
+  ('meilisearch', nix_meilisearch),
+  ('mekuteriya', nix_mekuteriya),
+  ('mela', nix_mela),
   ('melange', nix_melange),
   ('melange-edn-melange', nix_melange_edn_melange),
   ('melange-fetch', nix_melange_fetch),
   ('melange-transit-melange', nix_melange_transit_melange),
+  ('meld', nix_meld),
+  ('meles', nix_meles),
+  ('melete', nix_melete),
+  ('meli', nix_meli),
+  ('melodeon', nix_melodeon),
+  ('melody', nix_melody),
+  ('melonds', nix_melonds),
+  ('melonloader-installer', nix_melonloader_installer),
+  ('melos', nix_melos),
+  ('melt', nix_melt),
   ('mem_usage', nix_mem_usage),
   ('memcached', nix_memcached),
+  ('memcached-exporter', nix_memcached_exporter),
+  ('meme-bingo-web', nix_meme_bingo_web),
+  ('meme-image-generator', nix_meme_image_generator),
+  ('meme-suite', nix_meme_suite),
   ('memory', nix_memory),
   ('memtailor', nix_memtailor),
   ('memtrace', nix_memtrace),
@@ -37256,8 +37337,11 @@ PACKAGES: Map[str, Package] = Map([
   ('runtime.any.System.Threading.Tasks', nix_runtime_any_System_Threading_Tasks),
   ('runtime.any.System.Threading.Timer', nix_runtime_any_System_Threading_Timer),
   ('runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_debian_8_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_debian_8_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_fedora_23_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_fedora_23_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_fedora_24_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_fedora_24_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.linux-arm.runtime.native.System.IO.Ports', nix_runtime_linux_arm_runtime_native_System_IO_Ports),
   ('runtime.linux-arm64.Microsoft.DotNet.ILCompiler', nix_runtime_linux_arm64_Microsoft_DotNet_ILCompiler),
   ('runtime.linux-arm64.Microsoft.DotNet.ILCompiler-8.0.33', nix_runtime_linux_arm64_Microsoft_DotNet_ILCompiler_8_0_33),
@@ -37290,18 +37374,26 @@ PACKAGES: Map[str, Package] = Map([
   ('runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_native_System_Security_Cryptography_OpenSsl),
   ('runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_opensuse_13_2_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_opensuse_13_2_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.osx-arm64.Microsoft.DotNet.ILCompiler', nix_runtime_osx_arm64_Microsoft_DotNet_ILCompiler),
   ('runtime.osx-arm64.runtime.native.System.IO.Ports', nix_runtime_osx_arm64_runtime_native_System_IO_Ports),
   ('runtime.osx-x64.runtime.native.System.IO.Ports', nix_runtime_osx_x64_runtime_native_System_IO_Ports),
   ('runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple', nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_Apple),
   ('runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_rhel_7_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_rhel_7_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_ubuntu_14_04_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_ubuntu_14_04_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_ubuntu_16_04_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_ubuntu_16_04_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_ubuntu_16_10_x64_runtime_native_System_Security_Cryptography_OpenSsl),
+  ('runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_ubuntu_16_10_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.unix.Microsoft.Win32.Primitives', nix_runtime_unix_Microsoft_Win32_Primitives),
   ('runtime.unix.System.Console', nix_runtime_unix_System_Console),
+  ('runtime.unix.System.Console-4.3.1', nix_runtime_unix_System_Console_4_3_1),
   ('runtime.unix.System.Diagnostics.Debug', nix_runtime_unix_System_Diagnostics_Debug),
   ('runtime.unix.System.IO.FileSystem', nix_runtime_unix_System_IO_FileSystem),
   ('runtime.unix.System.Net.Primitives', nix_runtime_unix_System_Net_Primitives),

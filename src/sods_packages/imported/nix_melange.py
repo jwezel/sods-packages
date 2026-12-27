@@ -4,37 +4,26 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_dune import nix_dune
-from sods_packages.imported.nix_cmdliner import nix_cmdliner
-from sods_packages.imported.nix_ppxlib import nix_ppxlib
-from sods_packages.imported.nix_dune_build_info import nix_dune_build_info
-from sods_packages.imported.nix_ocaml import nix_ocaml
-from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
-from sods_packages.imported.nix_menhirLib import nix_menhirLib
-from sods_packages.imported.nix_cppo import nix_cppo
+from sods_packages.imported.nix_go import nix_go
 
 nix_melange = package(
   name='melange',
-  version='7.0.1-55',
+  version='0.59.2',
   source=origin(
-    name='melange-7.0.1-55.tbz',
-    sha256='1yvs183qgywcpm5x8sq36pg066hc4wzi780nvvmjh9d81n3c0xw3',
-    url='https://github.com/melange-re/melange/releases/download/7.0.1-55/melange-7.0.1-55.tbz',
+    name='source',
+    sha256='1cwrz05fdrxh5nmmkkdxcp91sa3z58j7q9sbgygi5y6kql0ka1kp',
+    url='https://github.com/chainguard-dev/melange.git',
+    method='git-fetch',
+    commit='v0.59.2',
+    recursive=True,
+    directory=True,
   ),
   build_system=gnu_build_system,
-  phases=gnu_build_system.phases.skip('check'),
   inputs=(
-    nix_dune,
-    nix_cmdliner,
-    nix_ppxlib,
-    nix_dune_build_info,
-    nix_ocaml,
-    nix_ocaml5_5_2_findlib,
-    nix_menhirLib,
-    nix_cppo,
+    nix_go,
   ),
   impure_host_toolchain=True,
-  synopsis='Toolchain to produce JS from Reason/OCaml',
-  home_page='https://melange.re/',
-  license='LGPL-3.0',
+  synopsis='Build APKs from source code',
+  home_page='https://github.com/chainguard-dev/melange',
+  license='Apache-2.0',
 )
