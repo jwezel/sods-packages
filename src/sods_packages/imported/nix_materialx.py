@@ -9,7 +9,6 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxt import nix_libxt
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_openimageio import nix_openimageio
-from sods_packages.imported.nix_python3 import nix_python3
 
 nix_materialx = package(
   name='materialx',
@@ -28,7 +27,6 @@ nix_materialx = package(
     nix_libxt,
     nix_libglvnd,
     nix_openimageio,
-    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Open standard for representing rich material and look-development content in computer graphics',

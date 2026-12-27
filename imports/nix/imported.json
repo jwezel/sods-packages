@@ -45442,6 +45442,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_distutils"
   },
+  "distutils-extra": {
+    "attr": "dependency:/nix/store/9la5bwji4m3gamkidxbrlwlgma92yl2b-python3.14-distutils-extra-2.50.drv",
+    "module": "nix_distutils_extra",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_distutils_extra"
+  },
   "diswall": {
     "attr": "diswall",
     "module": "nix_diswall",
@@ -98996,20 +99002,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mate_sensors_applet"
   },
+  "mate-session-manager": {
+    "attr": "mate-session-manager",
+    "module": "nix_mate_session_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_session_manager"
+  },
   "mate-settings-daemon": {
-    "attr": "dependency:/nix/store/1nhvmgsf771j5xrwbhkvjzrh3hrf9cd1-mate-settings-daemon-1.28.0.drv",
+    "attr": "mate-settings-daemon",
     "module": "nix_mate_settings_daemon",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mate_settings_daemon"
   },
+  "mate-settings-daemon-wrapped": {
+    "attr": "mate-settings-daemon-wrapped",
+    "module": "nix_mate_settings_daemon_wrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_settings_daemon_wrapped"
+  },
+  "mate-system-monitor": {
+    "attr": "mate-system-monitor",
+    "module": "nix_mate_system_monitor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_system_monitor"
+  },
+  "mate-terminal": {
+    "attr": "mate-terminal",
+    "module": "nix_mate_terminal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_terminal"
+  },
+  "mate-themes": {
+    "attr": "mate-themes",
+    "module": "nix_mate_themes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_themes"
+  },
+  "mate-tweak": {
+    "attr": "mate-tweak",
+    "module": "nix_mate_tweak",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_tweak"
+  },
+  "mate-user-guide": {
+    "attr": "mate-user-guide",
+    "module": "nix_mate_user_guide",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_user_guide"
+  },
+  "mate-user-share": {
+    "attr": "mate-user-share",
+    "module": "nix_mate_user_share",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_user_share"
+  },
   "mate-utils": {
-    "attr": "dependency:/nix/store/p9lvjdxn581v6xzyxljvqjjnjk14maay-mate-utils-1.28.3.drv",
+    "attr": "mate-utils",
     "module": "nix_mate_utils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mate_utils"
   },
+  "mate-wayland-session": {
+    "attr": "mate-wayland-session",
+    "module": "nix_mate_wayland_session",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_wayland_session"
+  },
+  "materia-everforest-kvantum": {
+    "attr": "materia-everforest-kvantum",
+    "module": "nix_materia_everforest_kvantum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_materia_everforest_kvantum"
+  },
+  "materia-kde-theme": {
+    "attr": "materia-kde-theme",
+    "module": "nix_materia_kde_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_materia_kde_theme"
+  },
+  "materia-theme": {
+    "attr": "materia-theme",
+    "module": "nix_materia_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_materia_theme"
+  },
+  "materia-theme-transparent": {
+    "attr": "materia-theme-transparent",
+    "module": "nix_materia_theme_transparent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_materia_theme_transparent"
+  },
+  "material-black-colors": {
+    "attr": "material-black-colors",
+    "module": "nix_material_black_colors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_material_black_colors"
+  },
+  "material-cursors": {
+    "attr": "material-cursors",
+    "module": "nix_material_cursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_material_cursors"
+  },
+  "material-design-icons": {
+    "attr": "material-design-icons",
+    "module": "nix_material_design_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_material_design_icons"
+  },
+  "material-icons": {
+    "attr": "material-icons",
+    "module": "nix_material_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_material_icons"
+  },
+  "material-maker": {
+    "attr": "material-maker",
+    "module": "nix_material_maker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_material_maker"
+  },
+  "material-symbols": {
+    "attr": "material-symbols",
+    "module": "nix_material_symbols",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_material_symbols"
+  },
+  "materialgram": {
+    "attr": "materialgram",
+    "module": "nix_materialgram",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_materialgram"
+  },
+  "materialize": {
+    "attr": "materialize",
+    "module": "nix_materialize",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_materialize"
+  },
   "materialx": {
-    "attr": "dependency:/nix/store/dv2imdsqjac8cf9k9yk5x0w2di4s9c1m-materialx-1.39.5.drv",
+    "attr": "materialx",
     "module": "nix_materialx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_materialx"
@@ -99019,6 +99151,12 @@
     "module": "nix_math_functions",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_math_functions"
+  },
+  "math-preview": {
+    "attr": "math-preview",
+    "module": "nix_math_preview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_math_preview"
   },
   "mathic": {
     "attr": "dependency:/nix/store/540d46g1x4jj78yyy33l4vs50nsrhph1-mathic-1.7.drv",
@@ -116089,6 +116227,12 @@
     "module": "nix_yaxmldiff",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yaxmldiff"
+  },
+  "yelp": {
+    "attr": "dependency:/nix/store/w3szb8g3k4a9av351i4k6jdhrkj8rvcx-yelp-49.2.drv",
+    "module": "nix_yelp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yelp"
   },
   "yelp-tools": {
     "attr": "dependency:/nix/store/8h9s3ch4yn1vid8f5shf5h2j2dkjl91c-yelp-tools-42.1.drv",

@@ -7471,6 +7471,7 @@ from sods_packages.imported.nix_distrobox_tui import nix_distrobox_tui
 from sods_packages.imported.nix_distrobuilder import nix_distrobuilder
 from sods_packages.imported.nix_distroshelf import nix_distroshelf
 from sods_packages.imported.nix_distutils import nix_distutils
+from sods_packages.imported.nix_distutils_extra import nix_distutils_extra
 from sods_packages.imported.nix_diswall import nix_diswall
 from sods_packages.imported.nix_dit import nix_dit
 from sods_packages.imported.nix_dita_ot import nix_dita_ot
@@ -16098,10 +16099,32 @@ from sods_packages.imported.nix_mate_polkit import nix_mate_polkit
 from sods_packages.imported.nix_mate_power_manager import nix_mate_power_manager
 from sods_packages.imported.nix_mate_screensaver import nix_mate_screensaver
 from sods_packages.imported.nix_mate_sensors_applet import nix_mate_sensors_applet
+from sods_packages.imported.nix_mate_session_manager import nix_mate_session_manager
 from sods_packages.imported.nix_mate_settings_daemon import nix_mate_settings_daemon
+from sods_packages.imported.nix_mate_settings_daemon_wrapped import nix_mate_settings_daemon_wrapped
+from sods_packages.imported.nix_mate_system_monitor import nix_mate_system_monitor
+from sods_packages.imported.nix_mate_terminal import nix_mate_terminal
+from sods_packages.imported.nix_mate_themes import nix_mate_themes
+from sods_packages.imported.nix_mate_tweak import nix_mate_tweak
+from sods_packages.imported.nix_mate_user_guide import nix_mate_user_guide
+from sods_packages.imported.nix_mate_user_share import nix_mate_user_share
 from sods_packages.imported.nix_mate_utils import nix_mate_utils
+from sods_packages.imported.nix_mate_wayland_session import nix_mate_wayland_session
+from sods_packages.imported.nix_materia_everforest_kvantum import nix_materia_everforest_kvantum
+from sods_packages.imported.nix_materia_kde_theme import nix_materia_kde_theme
+from sods_packages.imported.nix_materia_theme import nix_materia_theme
+from sods_packages.imported.nix_materia_theme_transparent import nix_materia_theme_transparent
+from sods_packages.imported.nix_material_black_colors import nix_material_black_colors
+from sods_packages.imported.nix_material_cursors import nix_material_cursors
+from sods_packages.imported.nix_material_design_icons import nix_material_design_icons
+from sods_packages.imported.nix_material_icons import nix_material_icons
+from sods_packages.imported.nix_material_maker import nix_material_maker
+from sods_packages.imported.nix_material_symbols import nix_material_symbols
+from sods_packages.imported.nix_materialgram import nix_materialgram
+from sods_packages.imported.nix_materialize import nix_materialize
 from sods_packages.imported.nix_materialx import nix_materialx
 from sods_packages.imported.nix_math_functions import nix_math_functions
+from sods_packages.imported.nix_math_preview import nix_math_preview
 from sods_packages.imported.nix_mathic import nix_mathic
 from sods_packages.imported.nix_mathicgb import nix_mathicgb
 from sods_packages.imported.nix_matio import nix_matio
@@ -18931,6 +18954,7 @@ from sods_packages.imported.nix_yascreen import nix_yascreen
 from sods_packages.imported.nix_yash import nix_yash
 from sods_packages.imported.nix_yasm import nix_yasm
 from sods_packages.imported.nix_yaxmldiff import nix_yaxmldiff
+from sods_packages.imported.nix_yelp import nix_yelp
 from sods_packages.imported.nix_yelp_tools import nix_yelp_tools
 from sods_packages.imported.nix_yelp_xsl import nix_yelp_xsl
 from sods_packages.imported.nix_yesod import nix_yesod
@@ -26480,6 +26504,7 @@ PACKAGES: Map[str, Package] = Map([
   ('distrobuilder', nix_distrobuilder),
   ('distroshelf', nix_distroshelf),
   ('distutils', nix_distutils),
+  ('distutils-extra', nix_distutils_extra),
   ('diswall', nix_diswall),
   ('dit', nix_dit),
   ('dita-ot', nix_dita_ot),
@@ -35107,10 +35132,32 @@ PACKAGES: Map[str, Package] = Map([
   ('mate-power-manager', nix_mate_power_manager),
   ('mate-screensaver', nix_mate_screensaver),
   ('mate-sensors-applet', nix_mate_sensors_applet),
+  ('mate-session-manager', nix_mate_session_manager),
   ('mate-settings-daemon', nix_mate_settings_daemon),
+  ('mate-settings-daemon-wrapped', nix_mate_settings_daemon_wrapped),
+  ('mate-system-monitor', nix_mate_system_monitor),
+  ('mate-terminal', nix_mate_terminal),
+  ('mate-themes', nix_mate_themes),
+  ('mate-tweak', nix_mate_tweak),
+  ('mate-user-guide', nix_mate_user_guide),
+  ('mate-user-share', nix_mate_user_share),
   ('mate-utils', nix_mate_utils),
+  ('mate-wayland-session', nix_mate_wayland_session),
+  ('materia-everforest-kvantum', nix_materia_everforest_kvantum),
+  ('materia-kde-theme', nix_materia_kde_theme),
+  ('materia-theme', nix_materia_theme),
+  ('materia-theme-transparent', nix_materia_theme_transparent),
+  ('material-black-colors', nix_material_black_colors),
+  ('material-cursors', nix_material_cursors),
+  ('material-design-icons', nix_material_design_icons),
+  ('material-icons', nix_material_icons),
+  ('material-maker', nix_material_maker),
+  ('material-symbols', nix_material_symbols),
+  ('materialgram', nix_materialgram),
+  ('materialize', nix_materialize),
   ('materialx', nix_materialx),
   ('math-functions', nix_math_functions),
+  ('math-preview', nix_math_preview),
   ('mathic', nix_mathic),
   ('mathicgb', nix_mathicgb),
   ('matio', nix_matio),
@@ -37940,6 +37987,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yash', nix_yash),
   ('yasm', nix_yasm),
   ('yaxmldiff', nix_yaxmldiff),
+  ('yelp', nix_yelp),
   ('yelp-tools', nix_yelp_tools),
   ('yelp-xsl', nix_yelp_xsl),
   ('yesod', nix_yesod),
