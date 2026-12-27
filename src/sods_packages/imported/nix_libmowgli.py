@@ -16,6 +16,7 @@ nix_libmowgli = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Development framework for C providing high performance and highly flexible algorithms',
   home_page='https://github.com/atheme/libmowgli-2',

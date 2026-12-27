@@ -14446,15 +14446,23 @@ from sods_packages.imported.nix_libmng import nix_libmng
 from sods_packages.imported.nix_libmnl import nix_libmnl
 from sods_packages.imported.nix_libmodbus import nix_libmodbus
 from sods_packages.imported.nix_libmodplug import nix_libmodplug
+from sods_packages.imported.nix_libmodsecurity import nix_libmodsecurity
 from sods_packages.imported.nix_libmodule import nix_libmodule
 from sods_packages.imported.nix_libmodulemd import nix_libmodulemd
+from sods_packages.imported.nix_libmongocrypt import nix_libmongocrypt
 from sods_packages.imported.nix_libmowgli import nix_libmowgli
+from sods_packages.imported.nix_libmpack import nix_libmpack
 from sods_packages.imported.nix_libmpc import nix_libmpc
 from sods_packages.imported.nix_libmpcdec import nix_libmpcdec
+from sods_packages.imported.nix_libmpd import nix_libmpd
 from sods_packages.imported.nix_libmpdclient import nix_libmpdclient
 from sods_packages.imported.nix_libmpeg2 import nix_libmpeg2
 from sods_packages.imported.nix_libmpg123 import nix_libmpg123
+from sods_packages.imported.nix_libmrss import nix_libmrss
+from sods_packages.imported.nix_libmsgraph import nix_libmsgraph
 from sods_packages.imported.nix_libmspack import nix_libmspack
+from sods_packages.imported.nix_libmspub import nix_libmspub
+from sods_packages.imported.nix_libmsquic import nix_libmsquic
 from sods_packages.imported.nix_libmsym import nix_libmsym
 from sods_packages.imported.nix_libmt32emu import nix_libmt32emu
 from sods_packages.imported.nix_libmtp import nix_libmtp
@@ -14489,6 +14497,7 @@ from sods_packages.imported.nix_libnsbmp import nix_libnsbmp
 from sods_packages.imported.nix_libnsgif import nix_libnsgif
 from sods_packages.imported.nix_libnsl import nix_libnsl
 from sods_packages.imported.nix_libnvme import nix_libnvme
+from sods_packages.imported.nix_libnxml import nix_libnxml
 from sods_packages.imported.nix_liboauth import nix_liboauth
 from sods_packages.imported.nix_libodb import nix_libodb
 from sods_packages.imported.nix_libodb_sqlite import nix_libodb_sqlite
@@ -14848,6 +14857,7 @@ from sods_packages.imported.nix_lsp_test import nix_lsp_test
 from sods_packages.imported.nix_lsp_tree_sitter import nix_lsp_tree_sitter
 from sods_packages.imported.nix_lsp_types import nix_lsp_types
 from sods_packages.imported.nix_lsprotocol import nix_lsprotocol
+from sods_packages.imported.nix_lttng_tools import nix_lttng_tools
 from sods_packages.imported.nix_lttng_ust import nix_lttng_ust
 from sods_packages.imported.nix_lua import nix_lua
 from sods_packages.imported.nix_lua_5_1_5 import nix_lua_5_1_5
@@ -16844,6 +16854,7 @@ from sods_packages.imported.nix_squashfuse import nix_squashfuse
 from sods_packages.imported.nix_sratom import nix_sratom
 from sods_packages.imported.nix_srcloc import nix_srcloc
 from sods_packages.imported.nix_srt import nix_srt
+from sods_packages.imported.nix_ssdeep import nix_ssdeep
 from sods_packages.imported.nix_sse_starlette import nix_sse_starlette
 from sods_packages.imported.nix_sse2neon import nix_sse2neon
 from sods_packages.imported.nix_ssl import nix_ssl
@@ -17222,6 +17233,7 @@ from sods_packages.imported.nix_ufoprocessor import nix_ufoprocessor
 from sods_packages.imported.nix_uglymemo import nix_uglymemo
 from sods_packages.imported.nix_uharfbuzz import nix_uharfbuzz
 from sods_packages.imported.nix_uhd import nix_uhd
+from sods_packages.imported.nix_uhttpmock import nix_uhttpmock
 from sods_packages.imported.nix_uid_wrapper import nix_uid_wrapper
 from sods_packages.imported.nix_ujson import nix_ujson
 from sods_packages.imported.nix_ukpostcodeparser import nix_ukpostcodeparser
@@ -32143,15 +32155,23 @@ PACKAGES: Map[str, Package] = Map([
   ('libmnl', nix_libmnl),
   ('libmodbus', nix_libmodbus),
   ('libmodplug', nix_libmodplug),
+  ('libmodsecurity', nix_libmodsecurity),
   ('libmodule', nix_libmodule),
   ('libmodulemd', nix_libmodulemd),
+  ('libmongocrypt', nix_libmongocrypt),
   ('libmowgli', nix_libmowgli),
+  ('libmpack', nix_libmpack),
   ('libmpc', nix_libmpc),
   ('libmpcdec', nix_libmpcdec),
+  ('libmpd', nix_libmpd),
   ('libmpdclient', nix_libmpdclient),
   ('libmpeg2', nix_libmpeg2),
   ('libmpg123', nix_libmpg123),
+  ('libmrss', nix_libmrss),
+  ('libmsgraph', nix_libmsgraph),
   ('libmspack', nix_libmspack),
+  ('libmspub', nix_libmspub),
+  ('libmsquic', nix_libmsquic),
   ('libmsym', nix_libmsym),
   ('libmt32emu', nix_libmt32emu),
   ('libmtp', nix_libmtp),
@@ -32186,6 +32206,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libnsgif', nix_libnsgif),
   ('libnsl', nix_libnsl),
   ('libnvme', nix_libnvme),
+  ('libnxml', nix_libnxml),
   ('liboauth', nix_liboauth),
   ('libodb', nix_libodb),
   ('libodb-sqlite', nix_libodb_sqlite),
@@ -32545,6 +32566,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lsp-tree-sitter', nix_lsp_tree_sitter),
   ('lsp-types', nix_lsp_types),
   ('lsprotocol', nix_lsprotocol),
+  ('lttng-tools', nix_lttng_tools),
   ('lttng-ust', nix_lttng_ust),
   ('lua', nix_lua),
   ('lua-5.1.5', nix_lua_5_1_5),
@@ -34541,6 +34563,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sratom', nix_sratom),
   ('srcloc', nix_srcloc),
   ('srt', nix_srt),
+  ('ssdeep', nix_ssdeep),
   ('sse-starlette', nix_sse_starlette),
   ('sse2neon', nix_sse2neon),
   ('ssl', nix_ssl),
@@ -34919,6 +34942,7 @@ PACKAGES: Map[str, Package] = Map([
   ('uglymemo', nix_uglymemo),
   ('uharfbuzz', nix_uharfbuzz),
   ('uhd', nix_uhd),
+  ('uhttpmock', nix_uhttpmock),
   ('uid_wrapper', nix_uid_wrapper),
   ('ujson', nix_ujson),
   ('ukpostcodeparser', nix_ukpostcodeparser),

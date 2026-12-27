@@ -11,7 +11,7 @@ from sods_packages.imported.nix_libyaml import nix_libyaml
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_1_2 import nix_docbook_xml_4_1_2
 
 nix_libmodulemd = package(
   name='libmodulemd',
@@ -33,7 +33,7 @@ nix_libmodulemd = package(
     nix_glib,
     nix_gtk_doc,
     nix_docbook_xsl_nons,
-    nix_docbook_xml,
+    nix_docbook_xml_4_1_2,
   ),
   impure_host_toolchain=True,
   synopsis='C Library for manipulating module metadata files',

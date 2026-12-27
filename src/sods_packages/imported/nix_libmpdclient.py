@@ -5,8 +5,6 @@ from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_check import nix_check
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libmpdclient = package(
   name='libmpdclient',
@@ -21,8 +19,6 @@ nix_libmpdclient = package(
   build_system=meson_build_system,
   inputs=(
     nix_check,
-    nix_meson,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Client library for MPD (music player daemon)',

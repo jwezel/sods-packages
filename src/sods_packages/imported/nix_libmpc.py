@@ -5,7 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_mpfr import nix_mpfr
-from sods_packages.imported.nix_gmp import nix_gmp
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 
 nix_libmpc = package(
   name='libmpc',
@@ -14,11 +14,12 @@ nix_libmpc = package(
     name='mpc-1.4.1.tar.xz',
     sha256='0cg9ff6vzl42d65zfc5bmld526b5rsladm4jr6vx6jqn5z9lq84i',
     url='https://ftpmirror.gnu.org/mpc/mpc-1.4.1.tar.xz',
+    urls=('https://ftp.nluug.nl/pub/gnu/mpc/mpc-1.4.1.tar.xz', 'https://mirrors.kernel.org/gnu/mpc/mpc-1.4.1.tar.xz', 'https://mirror.ibcp.fr/pub/gnu/mpc/mpc-1.4.1.tar.xz', 'https://mirror.dogado.de/gnu/mpc/mpc-1.4.1.tar.xz', 'https://mirror.tochlab.net/pub/gnu/mpc/mpc-1.4.1.tar.xz', 'https://ftp.gnu.org/pub/gnu/mpc/mpc-1.4.1.tar.xz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/mpc/mpc-1.4.1.tar.xz'),
   ),
   build_system=gnu_build_system,
   inputs=(
     nix_mpfr,
-    nix_gmp,
+    nix_gmp_with_cxx,
   ),
   impure_host_toolchain=True,
   synopsis='Library for multiprecision complex arithmetic with exact rounding',
