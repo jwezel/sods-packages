@@ -4,12 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_libcap_ng import nix_libcap_ng
-from sods_packages.imported.nix_libkrunfw import nix_libkrunfw
-from sods_packages.imported.nix_glibc import nix_glibc
-from sods_packages.imported.nix_rustc import nix_rustc
-from sods.pkgs import zstd
-from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_libkrun = package(
   name='libkrun',
@@ -23,14 +17,6 @@ nix_libkrun = package(
   ),
   build_system=cargo_build_system,
   outputs=('out', 'dev'),
-  inputs=(
-    nix_libcap_ng,
-    nix_libkrunfw,
-    nix_glibc,
-    nix_rustc,
-    zstd,
-    nix_cargo,
-  ),
   impure_host_toolchain=True,
   synopsis='Dynamic library providing Virtualization-based process isolation capabilities',
   home_page='https://github.com/libkrun/libkrun',

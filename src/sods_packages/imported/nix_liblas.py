@@ -6,7 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_boost import nix_boost
-from sods_packages.imported.nix_laszip import nix_laszip
+from sods_packages.imported.nix_laszip_2_2_0 import nix_laszip_2_2_0
 from sods_packages.imported.nix_libgeotiff import nix_libgeotiff
 from sods_packages.imported.nix_libtiff import nix_libtiff
 
@@ -24,7 +24,7 @@ nix_liblas = package(
   inputs=(
     zlib,
     nix_boost,
-    nix_laszip,
+    nix_laszip_2_2_0,
     nix_libgeotiff,
     nix_libtiff,
   ),

@@ -13732,6 +13732,7 @@ from sods_packages.imported.nix_lasuite_docs_yhub_server import nix_lasuite_docs
 from sods_packages.imported.nix_lasuite_drive import nix_lasuite_drive
 from sods_packages.imported.nix_lasuite_meet import nix_lasuite_meet
 from sods_packages.imported.nix_laszip import nix_laszip
+from sods_packages.imported.nix_laszip_2_2_0 import nix_laszip_2_2_0
 from sods_packages.imported.nix_latex2html import nix_latex2html
 from sods_packages.imported.nix_latex2mathml import nix_latex2mathml
 from sods_packages.imported.nix_latexminted import nix_latexminted
@@ -14369,18 +14370,28 @@ from sods_packages.imported.nix_libkdcraw import nix_libkdcraw
 from sods_packages.imported.nix_libkexiv2 import nix_libkexiv2
 from sods_packages.imported.nix_libkeyfinder import nix_libkeyfinder
 from sods_packages.imported.nix_libkiwix import nix_libkiwix
+from sods_packages.imported.nix_libkqueue import nix_libkqueue
 from sods_packages.imported.nix_libkrun import nix_libkrun
+from sods_packages.imported.nix_libkrun_sev import nix_libkrun_sev
+from sods_packages.imported.nix_libkrun_tdx import nix_libkrun_tdx
 from sods_packages.imported.nix_libkrunfw import nix_libkrunfw
 from sods_packages.imported.nix_libks import nix_libks
 from sods_packages.imported.nix_libksba import nix_libksba
 from sods_packages.imported.nix_libkscreen import nix_libkscreen
+from sods_packages.imported.nix_libksi import nix_libksi
 from sods_packages.imported.nix_libksysguard import nix_libksysguard
+from sods_packages.imported.nix_libkvmi import nix_libkvmi
 from sods_packages.imported.nix_liblangtag import nix_liblangtag
 from sods_packages.imported.nix_liblapack import nix_liblapack
+from sods_packages.imported.nix_liblapin import nix_liblapin
 from sods_packages.imported.nix_liblarch import nix_liblarch
 from sods_packages.imported.nix_liblas import nix_liblas
+from sods_packages.imported.nix_liblastfm_vambrose import nix_liblastfm_vambrose
+from sods_packages.imported.nix_liblaxjson import nix_liblaxjson
+from sods_packages.imported.nix_liblbfgs import nix_liblbfgs
 from sods_packages.imported.nix_liblc3 import nix_liblc3
 from sods_packages.imported.nix_liblcf import nix_liblcf
+from sods_packages.imported.nix_libleidenalg import nix_libleidenalg
 from sods_packages.imported.nix_libliftoff import nix_libliftoff
 from sods_packages.imported.nix_liblo import nix_liblo
 from sods_packages.imported.nix_liblqr_1 import nix_liblqr_1
@@ -31394,6 +31405,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lasuite-drive', nix_lasuite_drive),
   ('lasuite-meet', nix_lasuite_meet),
   ('laszip', nix_laszip),
+  ('laszip-2.2.0', nix_laszip_2_2_0),
   ('latex2html', nix_latex2html),
   ('latex2mathml', nix_latex2mathml),
   ('latexminted', nix_latexminted),
@@ -32031,18 +32043,28 @@ PACKAGES: Map[str, Package] = Map([
   ('libkexiv2', nix_libkexiv2),
   ('libkeyfinder', nix_libkeyfinder),
   ('libkiwix', nix_libkiwix),
+  ('libkqueue', nix_libkqueue),
   ('libkrun', nix_libkrun),
+  ('libkrun-sev', nix_libkrun_sev),
+  ('libkrun-tdx', nix_libkrun_tdx),
   ('libkrunfw', nix_libkrunfw),
   ('libks', nix_libks),
   ('libksba', nix_libksba),
   ('libkscreen', nix_libkscreen),
+  ('libksi', nix_libksi),
   ('libksysguard', nix_libksysguard),
+  ('libkvmi', nix_libkvmi),
   ('liblangtag', nix_liblangtag),
   ('liblapack', nix_liblapack),
+  ('liblapin', nix_liblapin),
   ('liblarch', nix_liblarch),
   ('liblas', nix_liblas),
+  ('liblastfm-vambrose', nix_liblastfm_vambrose),
+  ('liblaxjson', nix_liblaxjson),
+  ('liblbfgs', nix_liblbfgs),
   ('liblc3', nix_liblc3),
   ('liblcf', nix_liblcf),
+  ('libleidenalg', nix_libleidenalg),
   ('libliftoff', nix_libliftoff),
   ('liblo', nix_liblo),
   ('liblqr-1', nix_liblqr_1),
