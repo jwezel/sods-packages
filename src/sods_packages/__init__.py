@@ -14655,6 +14655,7 @@ from sods_packages.imported.nix_librearp_lv2 import nix_librearp_lv2
 from sods_packages.imported.nix_librecad import nix_librecad
 from sods_packages.imported.nix_librecast import nix_librecast
 from sods_packages.imported.nix_librechat import nix_librechat
+from sods_packages.imported.nix_libredirect import nix_libredirect
 from sods_packages.imported.nix_libredwg import nix_libredwg
 from sods_packages.imported.nix_libreelec_dvb_firmware import nix_libreelec_dvb_firmware
 from sods_packages.imported.nix_librelane import nix_librelane
@@ -32497,6 +32498,7 @@ PACKAGES: Map[str, Package] = Map([
   ('librecad', nix_librecad),
   ('librecast', nix_librecast),
   ('librechat', nix_librechat),
+  ('libredirect', nix_libredirect),
   ('libredwg', nix_libredwg),
   ('libreelec-dvb-firmware', nix_libreelec_dvb_firmware),
   ('librelane', nix_librelane),
