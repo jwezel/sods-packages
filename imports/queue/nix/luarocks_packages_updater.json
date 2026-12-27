@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "luarocks-packages-updater",
   "error": "luarocks-packages-updater: missing source metadata",
+  "last_triage_at": "2026-12-27T13:43:30Z",
+  "last_triage_error": "luarocks-packages-updater: source is a local Nixpkgs path (lib.cleanSource ./.), not a fetchable URL",
   "metadata": {
     "attr": "luarocks-packages-updater",
     "availableOnHost": true,
@@ -4299,5 +4302,5 @@
     "version": "0.0.1"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "source-unavailable"
 }
