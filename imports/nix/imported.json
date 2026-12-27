@@ -103069,17 +103069,152 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mini_calc"
   },
+  "mini-httpd": {
+    "aliases": [
+      "miniHttpd"
+    ],
+    "attr": "mini-httpd",
+    "module": "nix_mini_httpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mini_httpd"
+  },
+  "mini-pqc": {
+    "attr": "mini-pqc",
+    "module": "nix_mini_pqc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mini_pqc"
+  },
+  "mini-redis": {
+    "attr": "mini-redis",
+    "module": "nix_mini_redis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mini_redis"
+  },
+  "minia": {
+    "attr": "minia",
+    "module": "nix_minia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minia"
+  },
+  "miniaudicle": {
+    "attr": "miniaudicle",
+    "module": "nix_miniaudicle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miniaudicle"
+  },
   "miniaudio": {
-    "attr": "dependency:/nix/store/i45kz9d4yr6hdi6dnzf8as3lm833bsx5-miniaudio-0.11.26.drv",
+    "attr": "miniaudio",
     "module": "nix_miniaudio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_miniaudio"
   },
+  "miniball": {
+    "attr": "miniball",
+    "module": "nix_miniball",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miniball"
+  },
   "minica": {
-    "attr": "dependency:/nix/store/58chyrl22in4ckywcfh3dmqy4lg9ckif-minica-1.1.0.drv",
+    "attr": "minica",
     "module": "nix_minica",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_minica"
+  },
+  "minicom": {
+    "attr": "minicom",
+    "module": "nix_minicom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minicom"
+  },
+  "minidjvu": {
+    "attr": "minidjvu",
+    "module": "nix_minidjvu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minidjvu"
+  },
+  "minidlna": {
+    "attr": "minidlna",
+    "module": "nix_minidlna",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minidlna"
+  },
+  "minidsp": {
+    "attr": "minidsp",
+    "module": "nix_minidsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minidsp"
+  },
+  "miniflux": {
+    "attr": "miniflux",
+    "module": "nix_miniflux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miniflux"
+  },
+  "minify": {
+    "attr": "minify",
+    "module": "nix_minify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minify"
+  },
+  "minigalaxy": {
+    "attr": "minigalaxy",
+    "module": "nix_minigalaxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minigalaxy"
+  },
+  "minijail": {
+    "attr": "minijail",
+    "module": "nix_minijail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minijail"
+  },
+  "minijail-tools": {
+    "attr": "minijail-tools",
+    "module": "nix_minijail_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minijail_tools"
+  },
+  "minijinja": {
+    "attr": "minijinja",
+    "module": "nix_minijinja",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minijinja"
+  },
+  "minikube": {
+    "attr": "minikube",
+    "module": "nix_minikube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minikube"
+  },
+  "minilibx": {
+    "attr": "minilibx",
+    "module": "nix_minilibx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minilibx"
+  },
+  "minimacy": {
+    "attr": "minimacy",
+    "module": "nix_minimacy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minimacy"
+  },
+  "minimal-grub-theme": {
+    "attr": "minimal-grub-theme",
+    "module": "nix_minimal_grub_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minimal_grub_theme"
+  },
+  "minimap2": {
+    "attr": "minimap2",
+    "module": "nix_minimap2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minimap2"
+  },
+  "minimax-coding-plan-mcp": {
+    "attr": "minimax-coding-plan-mcp",
+    "module": "nix_minimax_coding_plan_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minimax_coding_plan_mcp"
   },
   "minio": {
     "attr": "dependency:/nix/store/vn1gzfzsd3vm3xai2l8h72wl1akx38vp-python3.14-minio-7.2.20.drv",
@@ -110694,6 +110829,12 @@
     "module": "nix_qscintilla_qt5",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qscintilla_qt5"
+  },
+  "qscintilla-qt6": {
+    "attr": "dependency:/nix/store/nxxn8zgq76hxfhazflc4lsqkykpw8iyl-qscintilla-qt6-2.14.1.drv",
+    "module": "nix_qscintilla_qt6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qscintilla_qt6"
   },
   "qt-color-widgets": {
     "attr": "dependency:/nix/store/b4fs7fcmq6h54b5w3gv1h0xi3jwx0nss-qt-color-widgets-2.2.0-unstable-2025-05-26.drv",

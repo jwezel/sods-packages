@@ -16767,8 +16767,30 @@ from sods_packages.imported.nix_mingetty import nix_mingetty
 from sods_packages.imported.nix_mingtest import nix_mingtest
 from sods_packages.imported.nix_minhtml import nix_minhtml
 from sods_packages.imported.nix_mini_calc import nix_mini_calc
+from sods_packages.imported.nix_mini_httpd import nix_mini_httpd
+from sods_packages.imported.nix_mini_pqc import nix_mini_pqc
+from sods_packages.imported.nix_mini_redis import nix_mini_redis
+from sods_packages.imported.nix_minia import nix_minia
+from sods_packages.imported.nix_miniaudicle import nix_miniaudicle
 from sods_packages.imported.nix_miniaudio import nix_miniaudio
+from sods_packages.imported.nix_miniball import nix_miniball
 from sods_packages.imported.nix_minica import nix_minica
+from sods_packages.imported.nix_minicom import nix_minicom
+from sods_packages.imported.nix_minidjvu import nix_minidjvu
+from sods_packages.imported.nix_minidlna import nix_minidlna
+from sods_packages.imported.nix_minidsp import nix_minidsp
+from sods_packages.imported.nix_miniflux import nix_miniflux
+from sods_packages.imported.nix_minify import nix_minify
+from sods_packages.imported.nix_minigalaxy import nix_minigalaxy
+from sods_packages.imported.nix_minijail import nix_minijail
+from sods_packages.imported.nix_minijail_tools import nix_minijail_tools
+from sods_packages.imported.nix_minijinja import nix_minijinja
+from sods_packages.imported.nix_minikube import nix_minikube
+from sods_packages.imported.nix_minilibx import nix_minilibx
+from sods_packages.imported.nix_minimacy import nix_minimacy
+from sods_packages.imported.nix_minimal_grub_theme import nix_minimal_grub_theme
+from sods_packages.imported.nix_minimap2 import nix_minimap2
+from sods_packages.imported.nix_minimax_coding_plan_mcp import nix_minimax_coding_plan_mcp
 from sods_packages.imported.nix_minio import nix_minio
 from sods_packages.imported.nix_minisat import nix_minisat
 from sods_packages.imported.nix_minisat_2_2_1 import nix_minisat_2_2_1
@@ -18029,6 +18051,7 @@ from sods_packages.imported.nix_qrencode import nix_qrencode
 from sods_packages.imported.nix_qrtr import nix_qrtr
 from sods_packages.imported.nix_qrupdate import nix_qrupdate
 from sods_packages.imported.nix_qscintilla_qt5 import nix_qscintilla_qt5
+from sods_packages.imported.nix_qscintilla_qt6 import nix_qscintilla_qt6
 from sods_packages.imported.nix_qt_color_widgets import nix_qt_color_widgets
 from sods_packages.imported.nix_qt3d import nix_qt3d
 from sods_packages.imported.nix_qt3d_5_15_19 import nix_qt3d_5_15_19
@@ -36370,8 +36393,30 @@ PACKAGES: Map[str, Package] = Map([
   ('mingtest', nix_mingtest),
   ('minhtml', nix_minhtml),
   ('mini-calc', nix_mini_calc),
+  ('mini-httpd', nix_mini_httpd),
+  ('mini-pqc', nix_mini_pqc),
+  ('mini-redis', nix_mini_redis),
+  ('minia', nix_minia),
+  ('miniaudicle', nix_miniaudicle),
   ('miniaudio', nix_miniaudio),
+  ('miniball', nix_miniball),
   ('minica', nix_minica),
+  ('minicom', nix_minicom),
+  ('minidjvu', nix_minidjvu),
+  ('minidlna', nix_minidlna),
+  ('minidsp', nix_minidsp),
+  ('miniflux', nix_miniflux),
+  ('minify', nix_minify),
+  ('minigalaxy', nix_minigalaxy),
+  ('minijail', nix_minijail),
+  ('minijail-tools', nix_minijail_tools),
+  ('minijinja', nix_minijinja),
+  ('minikube', nix_minikube),
+  ('minilibx', nix_minilibx),
+  ('minimacy', nix_minimacy),
+  ('minimal-grub-theme', nix_minimal_grub_theme),
+  ('minimap2', nix_minimap2),
+  ('minimax-coding-plan-mcp', nix_minimax_coding_plan_mcp),
   ('minio', nix_minio),
   ('minisat', nix_minisat),
   ('minisat-2.2.1', nix_minisat_2_2_1),
@@ -37632,6 +37677,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qrtr', nix_qrtr),
   ('qrupdate', nix_qrupdate),
   ('qscintilla-qt5', nix_qscintilla_qt5),
+  ('qscintilla-qt6', nix_qscintilla_qt6),
   ('qt-color-widgets', nix_qt_color_widgets),
   ('qt3d', nix_qt3d),
   ('qt3d-5.15.19', nix_qt3d_5_15_19),
