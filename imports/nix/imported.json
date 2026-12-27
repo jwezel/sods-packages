@@ -87312,6 +87312,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libftdi_0_20"
   },
+  "libftdi-1.5-unstable-2023-12-21": {
+    "attr": "dependency:/nix/store/gdxrq4h4i24i9zv4fal15dwjbk3l9d6j-libftdi-1.5-unstable-2023-12-21.drv",
+    "module": "nix_libftdi_1_5_unstable_2023_12_21",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libftdi_1_5_unstable_2023_12_21"
+  },
   "libfyaml": {
     "attr": "libfyaml",
     "module": "nix_libfyaml",
@@ -90394,55 +90400,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsecretspec_resolver"
   },
+  "libsegfault": {
+    "attr": "libsegfault",
+    "module": "nix_libsegfault",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsegfault"
+  },
   "libselinux": {
-    "attr": "dependency:/nix/store/0hw2bld6v20y3zgbpsfj7jqs4yh4a1xg-libselinux-3.11.drv",
+    "attr": "libselinux",
     "module": "nix_libselinux",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libselinux"
   },
+  "libsemanage": {
+    "attr": "libsemanage",
+    "module": "nix_libsemanage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsemanage"
+  },
   "libsepol": {
-    "attr": "dependency:/nix/store/js1h62hqkzvnx3y7mxxmh062zddb2z65-libsepol-3.11.drv",
+    "attr": "libsepol",
     "module": "nix_libsepol",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsepol"
   },
   "libserdes": {
-    "attr": "dependency:/nix/store/ncz2jyvfgwibyz9wrp1fk580ddvwpd70-libserdes-8.3.0.drv",
+    "attr": "libserdes",
     "module": "nix_libserdes",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libserdes"
   },
+  "libserial": {
+    "attr": "libserial",
+    "module": "nix_libserial",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libserial"
+  },
   "libserialport": {
-    "attr": "dependency:/nix/store/pvjc4cfd7azxhg8p40fn8pa51bkh6lyd-libserialport-0.1.2.drv",
+    "attr": "libserialport",
     "module": "nix_libserialport",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libserialport"
   },
   "libsfdo": {
-    "attr": "dependency:/nix/store/m0kd2xfnqw76aiwsy34csvi0hs2a8jyd-libsfdo-0.1.4.drv",
+    "attr": "libsfdo",
     "module": "nix_libsfdo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsfdo"
   },
   "libshout": {
-    "attr": "dependency:/nix/store/zs0b0da5d6yk6nm1fn157cr8fcpgjn8w-libshout-2.4.6.drv",
+    "attr": "libshout",
     "module": "nix_libshout",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libshout"
   },
   "libshumate": {
-    "attr": "dependency:/nix/store/8nzd319zgh54mi0vncsgmawldn5qr15s-libshumate-1.7.0.drv",
+    "attr": "libshumate",
     "module": "nix_libshumate",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libshumate"
   },
   "libsidplayfp": {
-    "attr": "dependency:/nix/store/9qrj7z5dzzvnfhmbqf2rawgsgnk31adj-libsidplayfp-3.1.2.drv",
+    "attr": "libsidplayfp",
     "module": "nix_libsidplayfp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsidplayfp"
   },
+  "libsieve": {
+    "attr": "libsieve",
+    "module": "nix_libsieve",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsieve"
+  },
   "libsigc++": {
+    "aliases": [
+      "libsigcxx_2_0",
+      "libsigcxx_3_0"
+    ],
     "attr": "dependency:/nix/store/d2c9dszqvbg8zavdinq7vx2plymch7v1-libsigc++-2.12.1.drv",
     "module": "nix_libsigc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -90454,35 +90488,68 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsigc_3_8_1"
   },
+  "libsignal-ffi": {
+    "attr": "libsignal-ffi",
+    "module": "nix_libsignal_ffi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsignal_ffi"
+  },
+  "libsignal-protocol-c": {
+    "attr": "libsignal-protocol-c",
+    "module": "nix_libsignal_protocol_c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsignal_protocol_c"
+  },
+  "libsignon-glib": {
+    "attr": "libsignon-glib",
+    "module": "nix_libsignon_glib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsignon_glib"
+  },
   "libsigrok": {
-    "attr": "dependency:/nix/store/crc0sxfmdr8nbnxflnqmwaq89iqwh50m-libsigrok-0.6.0-unstable-2025-11-20.drv",
+    "attr": "libsigrok",
     "module": "nix_libsigrok",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsigrok"
   },
+  "libsigrok-sipeed": {
+    "attr": "libsigrok-sipeed",
+    "module": "nix_libsigrok_sipeed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsigrok_sipeed"
+  },
+  "libsigrokdecode": {
+    "attr": "libsigrokdecode",
+    "module": "nix_libsigrokdecode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsigrokdecode"
+  },
   "libsigsegv": {
-    "attr": "dependency:/nix/store/2q37nr9y5scy88sk4c6xbgyv2kidx5pp-libsigsegv-2.15.drv",
+    "attr": "libsigsegv",
     "module": "nix_libsigsegv",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsigsegv"
   },
+  "libsixel": {
+    "attr": "libsixel",
+    "module": "nix_libsixel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsixel"
+  },
   "libskk": {
-    "attr": "dependency:/nix/store/ggp1r3p245f8756hi8y4vzx97iph6zcz-libskk-1.1.0.drv",
+    "attr": "libskk",
     "module": "nix_libskk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libskk"
   },
   "libslirp": {
-    "attr": "dependency:local/libslirp-4.9.8",
+    "attr": "libslirp",
     "module": "nix_libslirp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libslirp"
   },
   "libsm": {
-    "aliases": [
-      "libSM"
-    ],
-    "attr": "dependency:/nix/store/4w98z675p29bhg4rcdfavz8p5z3af7yx-libsm-1.2.6.drv",
+    "attr": "libsm",
     "module": "nix_libsm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsm"

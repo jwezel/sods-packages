@@ -12,7 +12,7 @@ from sods.pkgs import sqlite
 from sods_packages.imported.nix_libsoup import nix_libsoup
 from sods_packages.imported.nix_libsysprof_capture import nix_libsysprof_capture
 from sods_packages.imported.nix_gtk4 import nix_gtk4
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_cairo import nix_cairo
@@ -37,7 +37,7 @@ nix_libshumate = package(
     nix_libsoup,
     nix_libsysprof_capture,
     nix_gtk4,
-    nix_glib_2_90_1,
+    nix_glib,
     nix_gi_docgen,
     nix_json_glib,
     nix_cairo,

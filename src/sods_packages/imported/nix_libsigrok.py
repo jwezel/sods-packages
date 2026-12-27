@@ -6,7 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libzip import nix_libzip
 from sods_packages.imported.nix_doxygen import nix_doxygen
-from sods_packages.imported.nix_libftdi import nix_libftdi
+from sods_packages.imported.nix_libftdi_1_5_unstable_2023_12_21 import nix_libftdi_1_5_unstable_2023_12_21
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_glibmm import nix_glibmm
 from sods_packages.imported.nix_libserialport import nix_libserialport
@@ -35,7 +35,7 @@ nix_libsigrok = package(
   inputs=(
     nix_libzip,
     nix_doxygen,
-    nix_libftdi,
+    nix_libftdi_1_5_unstable_2023_12_21,
     nix_libusb,
     nix_glibmm,
     nix_libserialport,

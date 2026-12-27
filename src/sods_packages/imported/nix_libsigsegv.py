@@ -12,7 +12,7 @@ nix_libsigsegv = package(
     name='libsigsegv-2.15.tar.gz',
     sha256='1n992y64ni16bv9lijxsa5h87rscfvk01z4hl4bkijr509k5as03',
     url='https://ftpmirror.gnu.org/libsigsegv/libsigsegv-2.15.tar.gz',
-    urls=('https://ftp.nluug.nl/pub/gnu/libsigsegv/libsigsegv-2.15.tar.gz', 'https://mirrors.kernel.org/gnu/libsigsegv/libsigsegv-2.15.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libsigsegv/libsigsegv-2.15.tar.gz', 'https://mirror.dogado.de/gnu/libsigsegv/libsigsegv-2.15.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libsigsegv/libsigsegv-2.15.tar.gz', 'https://ftp.gnu.org/pub/gnu/libsigsegv/libsigsegv-2.15.tar.gz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/libsigsegv/libsigsegv-2.15.tar.gz', 'https://mirrors.kernel.org/gnu/libsigsegv/libsigsegv-2.15.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libsigsegv/libsigsegv-2.15.tar.gz', 'https://mirror.dogado.de/gnu/libsigsegv/libsigsegv-2.15.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libsigsegv/libsigsegv-2.15.tar.gz', 'https://ftp.gnu.org/pub/gnu/libsigsegv/libsigsegv-2.15.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/libsigsegv/libsigsegv-2.15.tar.gz'),
   ),
   build_system=gnu_build_system,
   impure_host_toolchain=True,

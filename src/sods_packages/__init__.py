@@ -14231,6 +14231,7 @@ from sods_packages.imported.nix_libfs import nix_libfs
 from sods_packages.imported.nix_libfsm import nix_libfsm
 from sods_packages.imported.nix_libftdi import nix_libftdi
 from sods_packages.imported.nix_libftdi_0_20 import nix_libftdi_0_20
+from sods_packages.imported.nix_libftdi_1_5_unstable_2023_12_21 import nix_libftdi_1_5_unstable_2023_12_21
 from sods_packages.imported.nix_libfyaml import nix_libfyaml
 from sods_packages.imported.nix_libg15 import nix_libg15
 from sods_packages.imported.nix_libg15render import nix_libg15render
@@ -14724,18 +14725,28 @@ from sods_packages.imported.nix_libseccomp import nix_libseccomp
 from sods_packages.imported.nix_libsecret import nix_libsecret
 from sods_packages.imported.nix_libsecretspec import nix_libsecretspec
 from sods_packages.imported.nix_libsecretspec_resolver import nix_libsecretspec_resolver
+from sods_packages.imported.nix_libsegfault import nix_libsegfault
 from sods_packages.imported.nix_libselinux import nix_libselinux
+from sods_packages.imported.nix_libsemanage import nix_libsemanage
 from sods_packages.imported.nix_libsepol import nix_libsepol
 from sods_packages.imported.nix_libserdes import nix_libserdes
+from sods_packages.imported.nix_libserial import nix_libserial
 from sods_packages.imported.nix_libserialport import nix_libserialport
 from sods_packages.imported.nix_libsfdo import nix_libsfdo
 from sods_packages.imported.nix_libshout import nix_libshout
 from sods_packages.imported.nix_libshumate import nix_libshumate
 from sods_packages.imported.nix_libsidplayfp import nix_libsidplayfp
+from sods_packages.imported.nix_libsieve import nix_libsieve
 from sods_packages.imported.nix_libsigc import nix_libsigc
 from sods_packages.imported.nix_libsigc_3_8_1 import nix_libsigc_3_8_1
+from sods_packages.imported.nix_libsignal_ffi import nix_libsignal_ffi
+from sods_packages.imported.nix_libsignal_protocol_c import nix_libsignal_protocol_c
+from sods_packages.imported.nix_libsignon_glib import nix_libsignon_glib
 from sods_packages.imported.nix_libsigrok import nix_libsigrok
+from sods_packages.imported.nix_libsigrok_sipeed import nix_libsigrok_sipeed
+from sods_packages.imported.nix_libsigrokdecode import nix_libsigrokdecode
 from sods_packages.imported.nix_libsigsegv import nix_libsigsegv
+from sods_packages.imported.nix_libsixel import nix_libsixel
 from sods_packages.imported.nix_libskk import nix_libskk
 from sods_packages.imported.nix_libslirp import nix_libslirp
 from sods_packages.imported.nix_libsm import nix_libsm
@@ -32074,6 +32085,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libfsm', nix_libfsm),
   ('libftdi', nix_libftdi),
   ('libftdi-0.20', nix_libftdi_0_20),
+  ('libftdi-1.5-unstable-2023-12-21', nix_libftdi_1_5_unstable_2023_12_21),
   ('libfyaml', nix_libfyaml),
   ('libg15', nix_libg15),
   ('libg15render', nix_libg15render),
@@ -32567,18 +32579,28 @@ PACKAGES: Map[str, Package] = Map([
   ('libsecret', nix_libsecret),
   ('libsecretspec', nix_libsecretspec),
   ('libsecretspec-resolver', nix_libsecretspec_resolver),
+  ('libsegfault', nix_libsegfault),
   ('libselinux', nix_libselinux),
+  ('libsemanage', nix_libsemanage),
   ('libsepol', nix_libsepol),
   ('libserdes', nix_libserdes),
+  ('libserial', nix_libserial),
   ('libserialport', nix_libserialport),
   ('libsfdo', nix_libsfdo),
   ('libshout', nix_libshout),
   ('libshumate', nix_libshumate),
   ('libsidplayfp', nix_libsidplayfp),
+  ('libsieve', nix_libsieve),
   ('libsigc++', nix_libsigc),
   ('libsigc++-3.8.1', nix_libsigc_3_8_1),
+  ('libsignal-ffi', nix_libsignal_ffi),
+  ('libsignal-protocol-c', nix_libsignal_protocol_c),
+  ('libsignon-glib', nix_libsignon_glib),
   ('libsigrok', nix_libsigrok),
+  ('libsigrok-sipeed', nix_libsigrok_sipeed),
+  ('libsigrokdecode', nix_libsigrokdecode),
   ('libsigsegv', nix_libsigsegv),
+  ('libsixel', nix_libsixel),
   ('libskk', nix_libskk),
   ('libslirp', nix_libslirp),
   ('libsm', nix_libsm),
