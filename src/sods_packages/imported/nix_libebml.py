@@ -4,7 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_utf8cpp import nix_utf8cpp
 
 nix_libebml = package(
@@ -19,7 +18,6 @@ nix_libebml = package(
   ),
   build_system=cmake_build_system,
   inputs=(
-    nix_cmake,
     nix_utf8cpp,
   ),
   impure_host_toolchain=True,

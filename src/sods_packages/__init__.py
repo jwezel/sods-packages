@@ -8885,6 +8885,7 @@ from sods_packages.imported.nix_flat_remix_gnome import nix_flat_remix_gnome
 from sods_packages.imported.nix_flat_remix_gtk import nix_flat_remix_gtk
 from sods_packages.imported.nix_flat_remix_icon_theme import nix_flat_remix_icon_theme
 from sods_packages.imported.nix_flatbuffers import nix_flatbuffers
+from sods_packages.imported.nix_flatbuffers_23_5_26 import nix_flatbuffers_23_5_26
 from sods_packages.imported.nix_flatcc import nix_flatcc
 from sods_packages.imported.nix_flatdict import nix_flatdict
 from sods_packages.imported.nix_flatito import nix_flatito
@@ -14131,7 +14132,9 @@ from sods_packages.imported.nix_libdng import nix_libdng
 from sods_packages.imported.nix_libdom import nix_libdom
 from sods_packages.imported.nix_libdovi import nix_libdovi
 from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libdsk import nix_libdsk
 from sods_packages.imported.nix_libdv import nix_libdv
+from sods_packages.imported.nix_libdvbcsa import nix_libdvbcsa
 from sods_packages.imported.nix_libdvbpsi import nix_libdvbpsi
 from sods_packages.imported.nix_libdvdcss import nix_libdvdcss
 from sods_packages.imported.nix_libdvdnav import nix_libdvdnav
@@ -14144,14 +14147,19 @@ from sods_packages.imported.nix_libeb import nix_libeb
 from sods_packages.imported.nix_libebml import nix_libebml
 from sods_packages.imported.nix_libebur128 import nix_libebur128
 from sods_packages.imported.nix_libeconf import nix_libeconf
+from sods_packages.imported.nix_libedgetpu import nix_libedgetpu
 from sods_packages.imported.nix_libedit import nix_libedit
+from sods_packages.imported.nix_libeduvpn_common import nix_libeduvpn_common
+from sods_packages.imported.nix_libee import nix_libee
 from sods_packages.imported.nix_libei import nix_libei
 from sods_packages.imported.nix_libelf import nix_libelf
 from sods_packages.imported.nix_libelfin import nix_libelfin
+from sods_packages.imported.nix_libemf2svg import nix_libemf2svg
 from sods_packages.imported.nix_libepoxy import nix_libepoxy
 from sods_packages.imported.nix_libepubgen import nix_libepubgen
 from sods_packages.imported.nix_liberation_fonts import nix_liberation_fonts
 from sods_packages.imported.nix_liberty_parser import nix_liberty_parser
+from sods_packages.imported.nix_libestr import nix_libestr
 from sods_packages.imported.nix_libetonyek import nix_libetonyek
 from sods_packages.imported.nix_libetpan import nix_libetpan
 from sods_packages.imported.nix_libev import nix_libev
@@ -26448,6 +26456,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flat-remix-gtk', nix_flat_remix_gtk),
   ('flat-remix-icon-theme', nix_flat_remix_icon_theme),
   ('flatbuffers', nix_flatbuffers),
+  ('flatbuffers-23.5.26', nix_flatbuffers_23_5_26),
   ('flatcc', nix_flatcc),
   ('flatdict', nix_flatdict),
   ('flatito', nix_flatito),
@@ -31694,7 +31703,9 @@ PACKAGES: Map[str, Package] = Map([
   ('libdom', nix_libdom),
   ('libdovi', nix_libdovi),
   ('libdrm', nix_libdrm),
+  ('libdsk', nix_libdsk),
   ('libdv', nix_libdv),
+  ('libdvbcsa', nix_libdvbcsa),
   ('libdvbpsi', nix_libdvbpsi),
   ('libdvdcss', nix_libdvdcss),
   ('libdvdnav', nix_libdvdnav),
@@ -31707,14 +31718,19 @@ PACKAGES: Map[str, Package] = Map([
   ('libebml', nix_libebml),
   ('libebur128', nix_libebur128),
   ('libeconf', nix_libeconf),
+  ('libedgetpu', nix_libedgetpu),
   ('libedit', nix_libedit),
+  ('libeduvpn-common', nix_libeduvpn_common),
+  ('libee', nix_libee),
   ('libei', nix_libei),
   ('libelf', nix_libelf),
   ('libelfin', nix_libelfin),
+  ('libemf2svg', nix_libemf2svg),
   ('libepoxy', nix_libepoxy),
   ('libepubgen', nix_libepubgen),
   ('liberation-fonts', nix_liberation_fonts),
   ('liberty-parser', nix_liberty_parser),
+  ('libestr', nix_libestr),
   ('libetonyek', nix_libetonyek),
   ('libetpan', nix_libetpan),
   ('libev', nix_libev),

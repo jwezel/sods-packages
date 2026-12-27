@@ -5,7 +5,7 @@ from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_protobuf_c import nix_protobuf_c
-from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
 from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_libevdev import nix_libevdev
@@ -23,7 +23,7 @@ nix_libei = package(
   build_system=meson_build_system,
   inputs=(
     nix_protobuf_c,
-    nix_protobuf,
+    nix_protobuf_36_2,
     nix_libxkbcommon,
     nix_systemd_minimal_libs,
     nix_libevdev,

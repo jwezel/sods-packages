@@ -7,9 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_util_macros import nix_util_macros
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libepoxy = package(
   name='libepoxy',
@@ -27,9 +25,7 @@ nix_libepoxy = package(
     nix_libx11,
     nix_libglvnd,
     nix_util_macros,
-    nix_meson,
     nix_python3,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Library for handling OpenGL function pointer management',
