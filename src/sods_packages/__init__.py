@@ -10241,6 +10241,7 @@ from sods_packages.imported.nix_git_up import nix_git_up
 from sods_packages.imported.nix_git_upstream import nix_git_upstream
 from sods_packages.imported.nix_git_vanity_hash import nix_git_vanity_hash
 from sods_packages.imported.nix_git_vendor import nix_git_vendor
+from sods_packages.imported.nix_git_version_bump import nix_git_version_bump
 from sods_packages.imported.nix_git_wait import nix_git_wait
 from sods_packages.imported.nix_git_warp_time import nix_git_warp_time
 from sods_packages.imported.nix_git_when_merged import nix_git_when_merged
@@ -15744,6 +15745,7 @@ from sods_packages.imported.nix_lv_font_conv import nix_lv_font_conv
 from sods_packages.imported.nix_lvm2 import nix_lvm2
 from sods_packages.imported.nix_lvm2_with_dmeventd import nix_lvm2_with_dmeventd
 from sods_packages.imported.nix_lvm2_with_dmeventd_with_vdo import nix_lvm2_with_dmeventd_with_vdo
+from sods_packages.imported.nix_lvmsync import nix_lvmsync
 from sods_packages.imported.nix_lvtk import nix_lvtk
 from sods_packages.imported.nix_lwan import nix_lwan
 from sods_packages.imported.nix_lwc import nix_lwc
@@ -16791,6 +16793,7 @@ from sods_packages.imported.nix_polkit import nix_polkit
 from sods_packages.imported.nix_polkit_qt_1 import nix_polkit_qt_1
 from sods_packages.imported.nix_poly2tri_c import nix_poly2tri_c
 from sods_packages.imported.nix_polyfactory import nix_polyfactory
+from sods_packages.imported.nix_polyglot import nix_polyglot
 from sods_packages.imported.nix_polyml import nix_polyml
 from sods_packages.imported.nix_polyml_for_isabelle import nix_polyml_for_isabelle
 from sods_packages.imported.nix_polyparse import nix_polyparse
@@ -18247,6 +18250,7 @@ from sods_packages.imported.nix_tre import nix_tre
 from sods_packages.imported.nix_tree_sitter import nix_tree_sitter
 from sods_packages.imported.nix_tree_sitter_make import nix_tree_sitter_make
 from sods_packages.imported.nix_tree_view import nix_tree_view
+from sods_packages.imported.nix_treetop import nix_treetop
 from sods_packages.imported.nix_treq import nix_treq
 from sods_packages.imported.nix_trexio import nix_trexio
 from sods_packages.imported.nix_trezor import nix_trezor
@@ -29054,6 +29058,7 @@ PACKAGES: Map[str, Package] = Map([
   ('git-upstream', nix_git_upstream),
   ('git-vanity-hash', nix_git_vanity_hash),
   ('git-vendor', nix_git_vendor),
+  ('git-version-bump', nix_git_version_bump),
   ('git-wait', nix_git_wait),
   ('git-warp-time', nix_git_warp_time),
   ('git-when-merged', nix_git_when_merged),
@@ -34557,6 +34562,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lvm2', nix_lvm2),
   ('lvm2-with-dmeventd', nix_lvm2_with_dmeventd),
   ('lvm2-with-dmeventd-with-vdo', nix_lvm2_with_dmeventd_with_vdo),
+  ('lvmsync', nix_lvmsync),
   ('lvtk', nix_lvtk),
   ('lwan', nix_lwan),
   ('lwc', nix_lwc),
@@ -35604,6 +35610,7 @@ PACKAGES: Map[str, Package] = Map([
   ('polkit-qt-1', nix_polkit_qt_1),
   ('poly2tri-c', nix_poly2tri_c),
   ('polyfactory', nix_polyfactory),
+  ('polyglot', nix_polyglot),
   ('polyml', nix_polyml),
   ('polyml-for-isabelle', nix_polyml_for_isabelle),
   ('polyparse', nix_polyparse),
@@ -37060,6 +37067,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tree-sitter', nix_tree_sitter),
   ('tree-sitter-make', nix_tree_sitter_make),
   ('tree-view', nix_tree_view),
+  ('treetop', nix_treetop),
   ('treq', nix_treq),
   ('trexio', nix_trexio),
   ('trezor', nix_trezor),

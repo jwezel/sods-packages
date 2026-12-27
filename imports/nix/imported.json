@@ -62750,6 +62750,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_git_vendor"
   },
+  "git-version-bump": {
+    "attr": "git-version-bump",
+    "module": "nix_git_version_bump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_git_version_bump"
+  },
   "git-wait": {
     "attr": "git-wait",
     "module": "nix_git_wait",
@@ -96824,6 +96830,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lvm2_with_dmeventd_with_vdo"
   },
+  "lvmsync": {
+    "attr": "lvmsync",
+    "module": "nix_lvmsync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lvmsync"
+  },
   "lvtk": {
     "attr": "lvtk",
     "module": "nix_lvtk",
@@ -103182,6 +103194,12 @@
     "module": "nix_polyfactory",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_polyfactory"
+  },
+  "polyglot": {
+    "attr": "polyglot",
+    "module": "nix_polyglot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polyglot"
   },
   "polyml": {
     "attr": "dependency:/nix/store/yhihkpvrk0fjgd6ipkg9hrfi4qp8yjj3-polyml-5.9.2.drv",
@@ -111942,6 +111960,12 @@
     "module": "nix_tree_view",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tree_view"
+  },
+  "treetop": {
+    "attr": "treetop",
+    "module": "nix_treetop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_treetop"
   },
   "treq": {
     "attr": "dependency:/nix/store/4al1cvamjjq413av5fcy3a7sfmjxjrxk-python3.14-treq-25.5.0.drv",
