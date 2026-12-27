@@ -1,8 +1,0 @@
-{
-  "attr": "gnupg1compat",
-  "canonical": "gnupg1",
-  "error": "gnupg1compat: already queued for triage as gnupg1",
-  "metadata": null,
-  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "already-queued"
-}
