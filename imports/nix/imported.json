@@ -93920,6 +93920,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_liquibase"
   },
+  "liquibase-redshift-extension": {
+    "attr": "liquibase_redshift_extension",
+    "module": "nix_liquibase_redshift_extension",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liquibase_redshift_extension"
+  },
   "liquid-dsp": {
     "attr": "liquid-dsp",
     "module": "nix_liquid_dsp",

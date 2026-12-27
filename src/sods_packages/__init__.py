@@ -15278,6 +15278,7 @@ from sods_packages.imported.nix_lipl import nix_lipl
 from sods_packages.imported.nix_lipo_go import nix_lipo_go
 from sods_packages.imported.nix_lips import nix_lips
 from sods_packages.imported.nix_liquibase import nix_liquibase
+from sods_packages.imported.nix_liquibase_redshift_extension import nix_liquibase_redshift_extension
 from sods_packages.imported.nix_liquid_dsp import nix_liquid_dsp
 from sods_packages.imported.nix_liquidctl import nix_liquidctl
 from sods_packages.imported.nix_liquidprompt import nix_liquidprompt
@@ -33560,6 +33561,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lipo-go', nix_lipo_go),
   ('lips', nix_lips),
   ('liquibase', nix_liquibase),
+  ('liquibase-redshift-extension', nix_liquibase_redshift_extension),
   ('liquid-dsp', nix_liquid_dsp),
   ('liquidctl', nix_liquidctl),
   ('liquidprompt', nix_liquidprompt),
