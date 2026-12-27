@@ -14312,6 +14312,7 @@ from sods_packages.imported.nix_libiconv import nix_libiconv
 from sods_packages.imported.nix_libid3tag import nix_libid3tag
 from sods_packages.imported.nix_libideviceactivation import nix_libideviceactivation
 from sods_packages.imported.nix_libidn import nix_libidn
+from sods_packages.imported.nix_libidn2 import nix_libidn2
 from sods_packages.imported.nix_libiec61850 import nix_libiec61850
 from sods_packages.imported.nix_libiec61883 import nix_libiec61883
 from sods_packages.imported.nix_libieee1284 import nix_libieee1284
@@ -32021,6 +32022,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libid3tag', nix_libid3tag),
   ('libideviceactivation', nix_libideviceactivation),
   ('libidn', nix_libidn),
+  ('libidn2', nix_libidn2),
   ('libiec61850', nix_libiec61850),
   ('libiec61883', nix_libiec61883),
   ('libieee1284', nix_libieee1284),
