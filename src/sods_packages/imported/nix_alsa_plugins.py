@@ -21,6 +21,7 @@ nix_alsa_plugins = package(
     urls=('http://alsa.cybermirror.org/plugins/alsa-plugins-1.2.12.tar.bz2', 'http://www.mirrorservice.org/sites/ftp.alsa-project.org/pub/plugins/alsa-plugins-1.2.12.tar.bz2'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libjack2,
     nix_libpulseaudio,
