@@ -11253,6 +11253,7 @@ from sods_packages.imported.nix_graphqlmap import nix_graphqlmap
 from sods_packages.imported.nix_graphqurl import nix_graphqurl
 from sods_packages.imported.nix_graphs import nix_graphs
 from sods_packages.imported.nix_graphviz import nix_graphviz
+from sods_packages.imported.nix_graphviz_0_21 import nix_graphviz_0_21
 from sods_packages.imported.nix_graphw00f import nix_graphw00f
 from sods_packages.imported.nix_graphwar import nix_graphwar
 from sods_packages.imported.nix_graplang import nix_graplang
@@ -13510,6 +13511,7 @@ from sods_packages.imported.nix_kbs2 import nix_kbs2
 from sods_packages.imported.nix_kbst import nix_kbst
 from sods_packages.imported.nix_kbt import nix_kbt
 from sods_packages.imported.nix_kcalendarcore import nix_kcalendarcore
+from sods_packages.imported.nix_kcalendarcore_5_116_0 import nix_kcalendarcore_5_116_0
 from sods_packages.imported.nix_kcat import nix_kcat
 from sods_packages.imported.nix_kcc import nix_kcc
 from sods_packages.imported.nix_kcgi import nix_kcgi
@@ -14747,6 +14749,7 @@ from sods_packages.imported.nix_libinput_gestures import nix_libinput_gestures
 from sods_packages.imported.nix_libinsane import nix_libinsane
 from sods_packages.imported.nix_libinstpatch import nix_libinstpatch
 from sods_packages.imported.nix_libintl_perl import nix_libintl_perl
+from sods_packages.imported.nix_libiodata import nix_libiodata
 from sods_packages.imported.nix_libiodbc import nix_libiodbc
 from sods_packages.imported.nix_libipfix import nix_libipfix
 from sods_packages.imported.nix_libipt import nix_libipt
@@ -16590,6 +16593,7 @@ from sods_packages.imported.nix_mermaid_filter import nix_mermaid_filter
 from sods_packages.imported.nix_mermerd import nix_mermerd
 from sods_packages.imported.nix_merriweather import nix_merriweather
 from sods_packages.imported.nix_merriweather_sans import nix_merriweather_sans
+from sods_packages.imported.nix_mersenne_random_pure64 import nix_mersenne_random_pure64
 from sods_packages.imported.nix_merve import nix_merve
 from sods_packages.imported.nix_mesa import nix_mesa
 from sods_packages.imported.nix_mesa_demos import nix_mesa_demos
@@ -16922,6 +16926,12 @@ from sods_packages.imported.nix_mjpg_streamer import nix_mjpg_streamer
 from sods_packages.imported.nix_mkbootimage import nix_mkbootimage
 from sods_packages.imported.nix_mkbootimg_osm0sis import nix_mkbootimg_osm0sis
 from sods_packages.imported.nix_mkbrr import nix_mkbrr
+from sods_packages.imported.nix_mkcal import nix_mkcal
+from sods_packages.imported.nix_mkcert import nix_mkcert
+from sods_packages.imported.nix_mkchromecast_unstable import nix_mkchromecast_unstable
+from sods_packages.imported.nix_mkcl import nix_mkcl
+from sods_packages.imported.nix_mkclean import nix_mkclean
+from sods_packages.imported.nix_mkcue import nix_mkcue
 from sods_packages.imported.nix_mkdocs import nix_mkdocs
 from sods_packages.imported.nix_mkdocs_autorefs import nix_mkdocs_autorefs
 from sods_packages.imported.nix_mkdocs_get_deps import nix_mkdocs_get_deps
@@ -16935,8 +16945,19 @@ from sods_packages.imported.nix_mkdocs_table_reader_plugin import nix_mkdocs_tab
 from sods_packages.imported.nix_mkdocs_test import nix_mkdocs_test
 from sods_packages.imported.nix_mkdocstrings import nix_mkdocstrings
 from sods_packages.imported.nix_mkfontscale import nix_mkfontscale
+from sods_packages.imported.nix_mkgmap import nix_mkgmap
+from sods_packages.imported.nix_mkinitcpio_nfs_utils import nix_mkinitcpio_nfs_utils
+from sods_packages.imported.nix_mkjson import nix_mkjson
+from sods_packages.imported.nix_mklittlefs import nix_mklittlefs
+from sods_packages.imported.nix_mkmtkhdr import nix_mkmtkhdr
+from sods_packages.imported.nix_mkosi import nix_mkosi
+from sods_packages.imported.nix_mkp224o import nix_mkp224o
+from sods_packages.imported.nix_mkpasswd import nix_mkpasswd
+from sods_packages.imported.nix_mkrand import nix_mkrand
 from sods_packages.imported.nix_mkrom import nix_mkrom
+from sods_packages.imported.nix_mkroot_utils import nix_mkroot_utils
 from sods_packages.imported.nix_mksh import nix_mksh
+from sods_packages.imported.nix_mkslides import nix_mkslides
 from sods_packages.imported.nix_mktemp import nix_mktemp
 from sods_packages.imported.nix_mktiupgrade import nix_mktiupgrade
 from sods_packages.imported.nix_ml_dtypes import nix_ml_dtypes
@@ -18172,6 +18193,7 @@ from sods_packages.imported.nix_qtlocation_5_15_19 import nix_qtlocation_5_15_19
 from sods_packages.imported.nix_qtmultimedia import nix_qtmultimedia
 from sods_packages.imported.nix_qtmultimedia_5_15_19 import nix_qtmultimedia_5_15_19
 from sods_packages.imported.nix_qtnetworkauth import nix_qtnetworkauth
+from sods_packages.imported.nix_qtpim import nix_qtpim
 from sods_packages.imported.nix_qtpositioning import nix_qtpositioning
 from sods_packages.imported.nix_qtpy import nix_qtpy
 from sods_packages.imported.nix_qtquick3d import nix_qtquick3d
@@ -18507,6 +18529,7 @@ from sods_packages.imported.nix_safe_exceptions import nix_safe_exceptions
 from sods_packages.imported.nix_safe_pysha3 import nix_safe_pysha3
 from sods_packages.imported.nix_safehouse import nix_safehouse
 from sods_packages.imported.nix_safestringlib import nix_safestringlib
+from sods_packages.imported.nix_sailfish_access_control import nix_sailfish_access_control
 from sods_packages.imported.nix_saldo import nix_saldo
 from sods_packages.imported.nix_saltine import nix_saltine
 from sods_packages.imported.nix_samba import nix_samba
@@ -18703,6 +18726,7 @@ from sods_packages.imported.nix_soapysdr import nix_soapysdr
 from sods_packages.imported.nix_socat import nix_socat
 from sods_packages.imported.nix_socks import nix_socks
 from sods_packages.imported.nix_socksio import nix_socksio
+from sods_packages.imported.nix_soco import nix_soco
 from sods_packages.imported.nix_sofia_sip import nix_sofia_sip
 from sods_packages.imported.nix_soil import nix_soil
 from sods_packages.imported.nix_sol2 import nix_sol2
@@ -18787,6 +18811,7 @@ from sods_packages.imported.nix_split import nix_split
 from sods_packages.imported.nix_splitmix import nix_splitmix
 from sods_packages.imported.nix_splittable_random import nix_splittable_random
 from sods_packages.imported.nix_splittable_random_0_16_0 import nix_splittable_random_0_16_0
+from sods_packages.imported.nix_splitter import nix_splitter
 from sods_packages.imported.nix_spool import nix_spool
 from sods_packages.imported.nix_spooles import nix_spooles
 from sods_packages.imported.nix_spotifast import nix_spotifast
@@ -19065,6 +19090,7 @@ from sods_packages.imported.nix_time_machine import nix_time_machine
 from sods_packages.imported.nix_time_manager import nix_time_manager
 from sods_packages.imported.nix_time_now import nix_time_now
 from sods_packages.imported.nix_time_now_0_16_0 import nix_time_now_0_16_0
+from sods_packages.imported.nix_timed import nix_timed
 from sods_packages.imported.nix_timedesc import nix_timedesc
 from sods_packages.imported.nix_timedesc_tzdb import nix_timedesc_tzdb
 from sods_packages.imported.nix_timedesc_tzlocal import nix_timedesc_tzlocal
@@ -30977,6 +31003,7 @@ PACKAGES: Map[str, Package] = Map([
   ('graphqurl', nix_graphqurl),
   ('graphs', nix_graphs),
   ('graphviz', nix_graphviz),
+  ('graphviz-0.21', nix_graphviz_0_21),
   ('graphw00f', nix_graphw00f),
   ('graphwar', nix_graphwar),
   ('graplang', nix_graplang),
@@ -33234,6 +33261,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kbst', nix_kbst),
   ('kbt', nix_kbt),
   ('kcalendarcore', nix_kcalendarcore),
+  ('kcalendarcore-5.116.0', nix_kcalendarcore_5_116_0),
   ('kcat', nix_kcat),
   ('kcc', nix_kcc),
   ('kcgi', nix_kcgi),
@@ -34471,6 +34499,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libinsane', nix_libinsane),
   ('libinstpatch', nix_libinstpatch),
   ('libintl-perl', nix_libintl_perl),
+  ('libiodata', nix_libiodata),
   ('libiodbc', nix_libiodbc),
   ('libipfix', nix_libipfix),
   ('libipt', nix_libipt),
@@ -36314,6 +36343,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mermerd', nix_mermerd),
   ('merriweather', nix_merriweather),
   ('merriweather-sans', nix_merriweather_sans),
+  ('mersenne-random-pure64', nix_mersenne_random_pure64),
   ('merve', nix_merve),
   ('mesa', nix_mesa),
   ('mesa-demos', nix_mesa_demos),
@@ -36646,6 +36676,12 @@ PACKAGES: Map[str, Package] = Map([
   ('mkbootimage', nix_mkbootimage),
   ('mkbootimg-osm0sis', nix_mkbootimg_osm0sis),
   ('mkbrr', nix_mkbrr),
+  ('mkcal', nix_mkcal),
+  ('mkcert', nix_mkcert),
+  ('mkchromecast-unstable', nix_mkchromecast_unstable),
+  ('mkcl', nix_mkcl),
+  ('mkclean', nix_mkclean),
+  ('mkcue', nix_mkcue),
   ('mkdocs', nix_mkdocs),
   ('mkdocs-autorefs', nix_mkdocs_autorefs),
   ('mkdocs-get-deps', nix_mkdocs_get_deps),
@@ -36659,8 +36695,19 @@ PACKAGES: Map[str, Package] = Map([
   ('mkdocs-test', nix_mkdocs_test),
   ('mkdocstrings', nix_mkdocstrings),
   ('mkfontscale', nix_mkfontscale),
+  ('mkgmap', nix_mkgmap),
+  ('mkinitcpio-nfs-utils', nix_mkinitcpio_nfs_utils),
+  ('mkjson', nix_mkjson),
+  ('mklittlefs', nix_mklittlefs),
+  ('mkmtkhdr', nix_mkmtkhdr),
+  ('mkosi', nix_mkosi),
+  ('mkp224o', nix_mkp224o),
+  ('mkpasswd', nix_mkpasswd),
+  ('mkrand', nix_mkrand),
   ('mkrom', nix_mkrom),
+  ('mkroot-utils', nix_mkroot_utils),
   ('mksh', nix_mksh),
+  ('mkslides', nix_mkslides),
   ('mktemp', nix_mktemp),
   ('mktiupgrade', nix_mktiupgrade),
   ('ml-dtypes', nix_ml_dtypes),
@@ -37896,6 +37943,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtmultimedia', nix_qtmultimedia),
   ('qtmultimedia-5.15.19', nix_qtmultimedia_5_15_19),
   ('qtnetworkauth', nix_qtnetworkauth),
+  ('qtpim', nix_qtpim),
   ('qtpositioning', nix_qtpositioning),
   ('qtpy', nix_qtpy),
   ('qtquick3d', nix_qtquick3d),
@@ -38231,6 +38279,7 @@ PACKAGES: Map[str, Package] = Map([
   ('safe-pysha3', nix_safe_pysha3),
   ('safehouse', nix_safehouse),
   ('safestringlib', nix_safestringlib),
+  ('sailfish-access-control', nix_sailfish_access_control),
   ('saldo', nix_saldo),
   ('saltine', nix_saltine),
   ('samba', nix_samba),
@@ -38427,6 +38476,7 @@ PACKAGES: Map[str, Package] = Map([
   ('socat', nix_socat),
   ('socks', nix_socks),
   ('socksio', nix_socksio),
+  ('soco', nix_soco),
   ('sofia-sip', nix_sofia_sip),
   ('soil', nix_soil),
   ('sol2', nix_sol2),
@@ -38511,6 +38561,7 @@ PACKAGES: Map[str, Package] = Map([
   ('splitmix', nix_splitmix),
   ('splittable_random', nix_splittable_random),
   ('splittable_random-0.16.0', nix_splittable_random_0_16_0),
+  ('splitter', nix_splitter),
   ('spool', nix_spool),
   ('spooles', nix_spooles),
   ('spotifast', nix_spotifast),
@@ -38789,6 +38840,7 @@ PACKAGES: Map[str, Package] = Map([
   ('time-manager', nix_time_manager),
   ('time_now', nix_time_now),
   ('time_now-0.16.0', nix_time_now_0_16_0),
+  ('timed', nix_timed),
   ('timedesc', nix_timedesc),
   ('timedesc-tzdb', nix_timedesc_tzdb),
   ('timedesc-tzlocal', nix_timedesc_tzlocal),
