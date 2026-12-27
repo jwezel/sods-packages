@@ -65099,6 +65099,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnu_efi"
   },
+  "gnu-mdk": {
+    "attr": "mdk",
+    "module": "nix_gnu_mdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnu_mdk"
+  },
   "gnu-pw-mgr": {
     "attr": "gnu-pw-mgr",
     "module": "nix_gnu_pw_mgr",
@@ -100305,8 +100311,44 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mdbook_rss_feed"
   },
+  "mdbook-toc": {
+    "attr": "mdbook-toc",
+    "module": "nix_mdbook_toc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_toc"
+  },
+  "mdbook-variables": {
+    "attr": "mdbook-variables",
+    "module": "nix_mdbook_variables",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_variables"
+  },
+  "mdbook-yml-header": {
+    "attr": "mdbook-yml-header",
+    "module": "nix_mdbook_yml_header",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_yml_header"
+  },
+  "mdbtools": {
+    "attr": "mdbtools",
+    "module": "nix_mdbtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbtools"
+  },
+  "mdcat": {
+    "attr": "mdcat",
+    "module": "nix_mdcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdcat"
+  },
+  "mdctags": {
+    "attr": "mdctags",
+    "module": "nix_mdctags",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdctags"
+  },
   "mdds": {
-    "attr": "dependency:/nix/store/zfhhv6ldx0bsaf8vhwvch98g8c9saigc-mdds-3.1.0.drv",
+    "attr": "mdds",
     "module": "nix_mdds",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mdds"
@@ -100317,17 +100359,113 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mdds_2_1_1"
   },
+  "mdevctl": {
+    "attr": "mdevctl",
+    "module": "nix_mdevctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdevctl"
+  },
+  "mdevd": {
+    "attr": "mdevd",
+    "module": "nix_mdevd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdevd"
+  },
+  "mdf2iso": {
+    "attr": "mdf2iso",
+    "module": "nix_mdf2iso",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdf2iso"
+  },
+  "mdformat": {
+    "attr": "mdformat",
+    "module": "nix_mdformat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdformat"
+  },
+  "mdfried": {
+    "attr": "mdfried",
+    "module": "nix_mdfried",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdfried"
+  },
+  "mdhtml": {
+    "attr": "mdhtml",
+    "module": "nix_mdhtml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdhtml"
+  },
+  "mdio-tools": {
+    "attr": "mdio-tools",
+    "module": "nix_mdio_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdio_tools"
+  },
   "mdit-py-plugins": {
     "attr": "dependency:/nix/store/vbw854ac3j1p00qc90g4z7i5a9pr435w-python3.14-mdit-py-plugins-0.6.1.drv",
     "module": "nix_mdit_py_plugins",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mdit_py_plugins"
   },
+  "mdk-sdk": {
+    "attr": "mdk-sdk",
+    "module": "nix_mdk_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdk_sdk"
+  },
+  "mdk3-master": {
+    "attr": "mdk3-master",
+    "module": "nix_mdk3_master",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdk3_master"
+  },
+  "mdk4": {
+    "attr": "mdk4",
+    "module": "nix_mdk4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdk4"
+  },
+  "mdl": {
+    "attr": "mdl",
+    "module": "nix_mdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdl"
+  },
   "mdns": {
-    "attr": "dependency:/nix/store/bv747pignjyl04hgbppg3dj2jkg4vlhx-mdns-1.4.3.drv",
+    "attr": "mdns",
     "module": "nix_mdns",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mdns"
+  },
+  "mdns-scanner": {
+    "attr": "mdns-scanner",
+    "module": "nix_mdns_scanner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdns_scanner"
+  },
+  "mdp": {
+    "attr": "mdp",
+    "module": "nix_mdp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdp"
+  },
+  "mdq": {
+    "attr": "mdq",
+    "module": "nix_mdq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdq"
+  },
+  "mdr": {
+    "attr": "mdr",
+    "module": "nix_mdr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdr"
+  },
+  "mdschema": {
+    "attr": "mdschema",
+    "module": "nix_mdschema",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdschema"
   },
   "mdurl": {
     "attr": "dependency:/nix/store/f42cfcgfpd954q27fcmaadhh9ys4h566-python3.14-mdurl-0.1.2.drv",

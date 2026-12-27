@@ -10622,6 +10622,7 @@ from sods_packages.imported.nix_gnu_apl import nix_gnu_apl
 from sods_packages.imported.nix_gnu_cim import nix_gnu_cim
 from sods_packages.imported.nix_gnu_config import nix_gnu_config
 from sods_packages.imported.nix_gnu_efi import nix_gnu_efi
+from sods_packages.imported.nix_gnu_mdk import nix_gnu_mdk
 from sods_packages.imported.nix_gnu_pw_mgr import nix_gnu_pw_mgr
 from sods_packages.imported.nix_gnu_shepherd import nix_gnu_shepherd
 from sods_packages.imported.nix_gnu_smalltalk import nix_gnu_smalltalk
@@ -16312,10 +16313,32 @@ from sods_packages.imported.nix_mdbook_pdf_outline import nix_mdbook_pdf_outline
 from sods_packages.imported.nix_mdbook_plantuml import nix_mdbook_plantuml
 from sods_packages.imported.nix_mdbook_plugins import nix_mdbook_plugins
 from sods_packages.imported.nix_mdbook_rss_feed import nix_mdbook_rss_feed
+from sods_packages.imported.nix_mdbook_toc import nix_mdbook_toc
+from sods_packages.imported.nix_mdbook_variables import nix_mdbook_variables
+from sods_packages.imported.nix_mdbook_yml_header import nix_mdbook_yml_header
+from sods_packages.imported.nix_mdbtools import nix_mdbtools
+from sods_packages.imported.nix_mdcat import nix_mdcat
+from sods_packages.imported.nix_mdctags import nix_mdctags
 from sods_packages.imported.nix_mdds import nix_mdds
 from sods_packages.imported.nix_mdds_2_1_1 import nix_mdds_2_1_1
+from sods_packages.imported.nix_mdevctl import nix_mdevctl
+from sods_packages.imported.nix_mdevd import nix_mdevd
+from sods_packages.imported.nix_mdf2iso import nix_mdf2iso
+from sods_packages.imported.nix_mdformat import nix_mdformat
+from sods_packages.imported.nix_mdfried import nix_mdfried
+from sods_packages.imported.nix_mdhtml import nix_mdhtml
+from sods_packages.imported.nix_mdio_tools import nix_mdio_tools
 from sods_packages.imported.nix_mdit_py_plugins import nix_mdit_py_plugins
+from sods_packages.imported.nix_mdk_sdk import nix_mdk_sdk
+from sods_packages.imported.nix_mdk3_master import nix_mdk3_master
+from sods_packages.imported.nix_mdk4 import nix_mdk4
+from sods_packages.imported.nix_mdl import nix_mdl
 from sods_packages.imported.nix_mdns import nix_mdns
+from sods_packages.imported.nix_mdns_scanner import nix_mdns_scanner
+from sods_packages.imported.nix_mdp import nix_mdp
+from sods_packages.imported.nix_mdq import nix_mdq
+from sods_packages.imported.nix_mdr import nix_mdr
+from sods_packages.imported.nix_mdschema import nix_mdschema
 from sods_packages.imported.nix_mdurl import nix_mdurl
 from sods_packages.imported.nix_mdx import nix_mdx
 from sods_packages.imported.nix_mdx_breakless_lists import nix_mdx_breakless_lists
@@ -29825,6 +29848,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gnu-cim', nix_gnu_cim),
   ('gnu-config', nix_gnu_config),
   ('gnu-efi', nix_gnu_efi),
+  ('gnu-mdk', nix_gnu_mdk),
   ('gnu-pw-mgr', nix_gnu_pw_mgr),
   ('gnu-shepherd', nix_gnu_shepherd),
   ('gnu-smalltalk', nix_gnu_smalltalk),
@@ -35515,10 +35539,32 @@ PACKAGES: Map[str, Package] = Map([
   ('mdbook-plantuml', nix_mdbook_plantuml),
   ('mdbook-plugins', nix_mdbook_plugins),
   ('mdbook-rss-feed', nix_mdbook_rss_feed),
+  ('mdbook-toc', nix_mdbook_toc),
+  ('mdbook-variables', nix_mdbook_variables),
+  ('mdbook-yml-header', nix_mdbook_yml_header),
+  ('mdbtools', nix_mdbtools),
+  ('mdcat', nix_mdcat),
+  ('mdctags', nix_mdctags),
   ('mdds', nix_mdds),
   ('mdds-2.1.1', nix_mdds_2_1_1),
+  ('mdevctl', nix_mdevctl),
+  ('mdevd', nix_mdevd),
+  ('mdf2iso', nix_mdf2iso),
+  ('mdformat', nix_mdformat),
+  ('mdfried', nix_mdfried),
+  ('mdhtml', nix_mdhtml),
+  ('mdio-tools', nix_mdio_tools),
   ('mdit-py-plugins', nix_mdit_py_plugins),
+  ('mdk-sdk', nix_mdk_sdk),
+  ('mdk3-master', nix_mdk3_master),
+  ('mdk4', nix_mdk4),
+  ('mdl', nix_mdl),
   ('mdns', nix_mdns),
+  ('mdns-scanner', nix_mdns_scanner),
+  ('mdp', nix_mdp),
+  ('mdq', nix_mdq),
+  ('mdr', nix_mdr),
+  ('mdschema', nix_mdschema),
   ('mdurl', nix_mdurl),
   ('mdx', nix_mdx),
   ('mdx-breakless-lists', nix_mdx_breakless_lists),
