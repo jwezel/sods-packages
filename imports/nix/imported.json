@@ -91479,91 +91479,151 @@
     "variable": "nix_libvlcpp"
   },
   "libvmaf": {
-    "attr": "dependency:/nix/store/jlkvqcb88xkwqgf32m4v5qyvkcb7mjnc-libvmaf-3.0.0.drv",
+    "attr": "libvmaf",
     "module": "nix_libvmaf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvmaf"
   },
+  "libvmi": {
+    "attr": "libvmi",
+    "module": "nix_libvmi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libvmi"
+  },
   "libvncserver": {
-    "attr": "dependency:/nix/store/cn8xymz8qjf9wdk07ym2brr9ld79byb2-libvncserver-0.9.15.drv",
+    "attr": "libvncserver",
     "module": "nix_libvncserver",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvncserver"
   },
   "libvoikko": {
-    "attr": "dependency:/nix/store/0wanf9q4ngwi57maky85gznz3k5b3mdd-libvoikko-4.3.3.drv",
+    "attr": "libvoikko",
     "module": "nix_libvoikko",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvoikko"
   },
+  "libvolume_id": {
+    "attr": "libvolume_id",
+    "module": "nix_libvolume_id",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libvolume_id"
+  },
   "libvorbis": {
-    "attr": "dependency:/nix/store/71cqyf78iw97237g7pi14m6g168wd07a-libvorbis-1.3.7.drv",
+    "attr": "libvorbis",
     "module": "nix_libvorbis",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvorbis"
   },
   "libvori": {
-    "attr": "dependency:/nix/store/xsrw6lq0z9cf7nia06493b3f6y00rhz3-libvori-220621.drv",
+    "attr": "libvori",
     "module": "nix_libvori",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvori"
   },
   "libvpl": {
-    "attr": "dependency:/nix/store/6xy7v8wqbgkfg3c2dk6h0rblajk48857-libvpl-2.16.0.drv",
+    "attr": "libvpl",
     "module": "nix_libvpl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvpl"
   },
   "libvpx": {
-    "attr": "dependency:/nix/store/hap37mwk02yz0wfgw3w0yqwjrh24b3rm-libvpx-1.17.0.drv",
+    "attr": "libvpx",
     "module": "nix_libvpx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvpx"
   },
+  "libvterm": {
+    "attr": "libvterm",
+    "module": "nix_libvterm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libvterm"
+  },
+  "libvterm-neovim": {
+    "attr": "libvterm-neovim",
+    "module": "nix_libvterm_neovim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libvterm_neovim"
+  },
   "libwacom": {
-    "attr": "dependency:/nix/store/8kyzl420ckxjcz2a07hs8g1g41i1gkzx-libwacom-2.20.1.drv",
+    "attr": "libwacom",
     "module": "nix_libwacom",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwacom"
   },
+  "libwacom-surface": {
+    "attr": "libwacom-surface",
+    "module": "nix_libwacom_surface",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libwacom_surface"
+  },
   "libwapcaplet": {
-    "attr": "dependency:/nix/store/a0qsp1b6fb6jckzd2c5rdqsmqvskax3v-libwapcaplet-0.4.3.drv",
+    "attr": "libwapcaplet",
     "module": "nix_libwapcaplet",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwapcaplet"
   },
+  "libwbxml": {
+    "attr": "libwbxml",
+    "module": "nix_libwbxml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libwbxml"
+  },
   "libweaver": {
-    "attr": "dependency:/nix/store/38p8i70mvqkld8l2lc9mxwr6ascffwwn-libweaver-0-unstable-2026-07-25.drv",
+    "attr": "libweaver",
     "module": "nix_libweaver",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libweaver"
   },
+  "libwebcam": {
+    "attr": "libwebcam",
+    "module": "nix_libwebcam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libwebcam"
+  },
+  "libwebm": {
+    "attr": "libwebm",
+    "module": "nix_libwebm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libwebm"
+  },
   "libwebp": {
-    "attr": "dependency:/nix/store/ymbhsk49dkj3yax2hrizgncffrk4ws56-libwebp-1.6.0.drv",
+    "attr": "libwebp",
     "module": "nix_libwebp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwebp"
   },
   "libwebsockets": {
-    "attr": "dependency:/nix/store/xxmwi1j3ip18lf2ppzd9j0msbwxpmqjw-libwebsockets-4.5.8.drv",
+    "attr": "libwebsockets",
     "module": "nix_libwebsockets",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwebsockets"
   },
+  "libwhereami": {
+    "attr": "libwhereami",
+    "module": "nix_libwhereami",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libwhereami"
+  },
+  "libwhich": {
+    "attr": "libwhich",
+    "module": "nix_libwhich",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libwhich"
+  },
   "libwignernj": {
-    "attr": "dependency:/nix/store/f7qgldq94d5qm7fy9pf5ahzlggzlaqs5-libwignernj-0.8.0.drv",
+    "attr": "libwignernj",
     "module": "nix_libwignernj",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwignernj"
   },
   "libwindowswm": {
-    "attr": "libWindowsWM",
+    "attr": "libwindowswm",
     "module": "nix_libwindowswm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwindowswm"
   },
   "libwmf": {
-    "attr": "dependency:/nix/store/zl57zkdx2xf6frcxhs9sk0pbajkl905a-libwmf-0.2.16.drv",
+    "attr": "libwmf",
     "module": "nix_libwmf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwmf"

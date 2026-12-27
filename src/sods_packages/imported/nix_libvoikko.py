@@ -19,6 +19,7 @@ nix_libvoikko = package(
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
+  source_root='libvoikko',
   inputs=(
     nix_hfst_ospell,
     nix_python3,

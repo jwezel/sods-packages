@@ -7,7 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_expat import nix_expat
 from sods.pkgs import zlib
 from sods_packages.imported.nix_freetype import nix_freetype
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
@@ -30,7 +30,7 @@ nix_libwmf = package(
     nix_expat,
     zlib,
     nix_freetype,
-    nix_glib_2_90_1,
+    nix_glib,
     nix_libpng_apng,
     nix_libxml2_2_15_4,
     nix_libjpeg_turbo,

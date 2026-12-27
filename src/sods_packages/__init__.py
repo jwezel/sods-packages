@@ -14899,17 +14899,27 @@ from sods_packages.imported.nix_libvisio2svg import nix_libvisio2svg
 from sods_packages.imported.nix_libvlc import nix_libvlc
 from sods_packages.imported.nix_libvlcpp import nix_libvlcpp
 from sods_packages.imported.nix_libvmaf import nix_libvmaf
+from sods_packages.imported.nix_libvmi import nix_libvmi
 from sods_packages.imported.nix_libvncserver import nix_libvncserver
 from sods_packages.imported.nix_libvoikko import nix_libvoikko
+from sods_packages.imported.nix_libvolume_id import nix_libvolume_id
 from sods_packages.imported.nix_libvorbis import nix_libvorbis
 from sods_packages.imported.nix_libvori import nix_libvori
 from sods_packages.imported.nix_libvpl import nix_libvpl
 from sods_packages.imported.nix_libvpx import nix_libvpx
+from sods_packages.imported.nix_libvterm import nix_libvterm
+from sods_packages.imported.nix_libvterm_neovim import nix_libvterm_neovim
 from sods_packages.imported.nix_libwacom import nix_libwacom
+from sods_packages.imported.nix_libwacom_surface import nix_libwacom_surface
 from sods_packages.imported.nix_libwapcaplet import nix_libwapcaplet
+from sods_packages.imported.nix_libwbxml import nix_libwbxml
 from sods_packages.imported.nix_libweaver import nix_libweaver
+from sods_packages.imported.nix_libwebcam import nix_libwebcam
+from sods_packages.imported.nix_libwebm import nix_libwebm
 from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libwebsockets import nix_libwebsockets
+from sods_packages.imported.nix_libwhereami import nix_libwhereami
+from sods_packages.imported.nix_libwhich import nix_libwhich
 from sods_packages.imported.nix_libwignernj import nix_libwignernj
 from sods_packages.imported.nix_libwindowswm import nix_libwindowswm
 from sods_packages.imported.nix_libwmf import nix_libwmf
@@ -32819,17 +32829,27 @@ PACKAGES: Map[str, Package] = Map([
   ('libvlc', nix_libvlc),
   ('libvlcpp', nix_libvlcpp),
   ('libvmaf', nix_libvmaf),
+  ('libvmi', nix_libvmi),
   ('libvncserver', nix_libvncserver),
   ('libvoikko', nix_libvoikko),
+  ('libvolume_id', nix_libvolume_id),
   ('libvorbis', nix_libvorbis),
   ('libvori', nix_libvori),
   ('libvpl', nix_libvpl),
   ('libvpx', nix_libvpx),
+  ('libvterm', nix_libvterm),
+  ('libvterm-neovim', nix_libvterm_neovim),
   ('libwacom', nix_libwacom),
+  ('libwacom-surface', nix_libwacom_surface),
   ('libwapcaplet', nix_libwapcaplet),
+  ('libwbxml', nix_libwbxml),
   ('libweaver', nix_libweaver),
+  ('libwebcam', nix_libwebcam),
+  ('libwebm', nix_libwebm),
   ('libwebp', nix_libwebp),
   ('libwebsockets', nix_libwebsockets),
+  ('libwhereami', nix_libwhereami),
+  ('libwhich', nix_libwhich),
   ('libwignernj', nix_libwignernj),
   ('libwindowswm', nix_libwindowswm),
   ('libwmf', nix_libwmf),
