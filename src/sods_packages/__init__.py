@@ -6347,6 +6347,7 @@ from sods_packages.imported.nix_crc import nix_crc
 from sods_packages.imported.nix_crc32c import nix_crc32c
 from sods_packages.imported.nix_crc32c_2_8 import nix_crc32c_2_8
 from sods_packages.imported.nix_crc64fast_nvme import nix_crc64fast_nvme
+from sods_packages.imported.nix_crcmod import nix_crcmod
 from sods_packages.imported.nix_crcpp import nix_crcpp
 from sods_packages.imported.nix_crd2pulumi import nix_crd2pulumi
 from sods_packages.imported.nix_cre2 import nix_cre2
@@ -9399,6 +9400,7 @@ from sods_packages.imported.nix_fwupd_efi import nix_fwupd_efi
 from sods_packages.imported.nix_fx import nix_fx
 from sods_packages.imported.nix_fx_cast_bridge import nix_fx_cast_bridge
 from sods_packages.imported.nix_fx_sh import nix_fx_sh
+from sods_packages.imported.nix_fx2 import nix_fx2
 from sods_packages.imported.nix_fxlinuxprint import nix_fxlinuxprint
 from sods_packages.imported.nix_fxlinuxprintutil import nix_fxlinuxprintutil
 from sods_packages.imported.nix_fxload import nix_fxload
@@ -14201,15 +14203,28 @@ from sods_packages.imported.nix_libfido2 import nix_libfido2
 from sods_packages.imported.nix_libfilezilla import nix_libfilezilla
 from sods_packages.imported.nix_libfishsound import nix_libfishsound
 from sods_packages.imported.nix_libfive import nix_libfive
+from sods_packages.imported.nix_libfixposix import nix_libfixposix
+from sods_packages.imported.nix_libflowmanager import nix_libflowmanager
+from sods_packages.imported.nix_libfm import nix_libfm
 from sods_packages.imported.nix_libfm_extra import nix_libfm_extra
+from sods_packages.imported.nix_libfmvoice import nix_libfmvoice
 from sods_packages.imported.nix_libfolia import nix_libfolia
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
 from sods_packages.imported.nix_libfoundry_gtk import nix_libfoundry_gtk
 from sods_packages.imported.nix_libfprint import nix_libfprint
+from sods_packages.imported.nix_libfprint_2_tod1_broadcom import nix_libfprint_2_tod1_broadcom
+from sods_packages.imported.nix_libfprint_2_tod1_broadcom_cv3plus import nix_libfprint_2_tod1_broadcom_cv3plus
+from sods_packages.imported.nix_libfprint_2_tod1_elan import nix_libfprint_2_tod1_elan
+from sods_packages.imported.nix_libfprint_2_tod1_goodix import nix_libfprint_2_tod1_goodix
+from sods_packages.imported.nix_libfprint_2_tod1_goodix_550a import nix_libfprint_2_tod1_goodix_550a
+from sods_packages.imported.nix_libfprint_2_tod1_vfs0090 import nix_libfprint_2_tod1_vfs0090
 from sods_packages.imported.nix_libfprint_tod import nix_libfprint_tod
 from sods_packages.imported.nix_libfreeaptx import nix_libfreeaptx
+from sods_packages.imported.nix_libfreefare import nix_libfreefare
 from sods_packages.imported.nix_libfreehand import nix_libfreehand
+from sods_packages.imported.nix_libfrida_core import nix_libfrida_core
 from sods_packages.imported.nix_libfs import nix_libfs
+from sods_packages.imported.nix_libfsm import nix_libfsm
 from sods_packages.imported.nix_libftdi import nix_libftdi
 from sods_packages.imported.nix_libftdi_0_20 import nix_libftdi_0_20
 from sods_packages.imported.nix_libfyaml import nix_libfyaml
@@ -14553,6 +14568,7 @@ from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_libtorch import nix_libtorch
 from sods_packages.imported.nix_libtorrent_rasterbar import nix_libtorrent_rasterbar
 from sods_packages.imported.nix_libtpms import nix_libtpms
+from sods_packages.imported.nix_libtrace import nix_libtrace
 from sods_packages.imported.nix_libtraceevent import nix_libtraceevent
 from sods_packages.imported.nix_libtracefs import nix_libtracefs
 from sods_packages.imported.nix_libtsm import nix_libtsm
@@ -16495,6 +16511,7 @@ from sods_packages.imported.nix_sdbus import nix_sdbus
 from sods_packages.imported.nix_sdbus_cpp import nix_sdbus_cpp
 from sods_packages.imported.nix_sdbus_cpp_1_5_0 import nix_sdbus_cpp_1_5_0
 from sods_packages.imported.nix_sdbus_networkmanager import nix_sdbus_networkmanager
+from sods_packages.imported.nix_sdcc import nix_sdcc
 from sods_packages.imported.nix_sdcv import nix_sdcv
 from sods_packages.imported.nix_sdf_parse import nix_sdf_parse
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
@@ -17309,6 +17326,7 @@ from sods_packages.imported.nix_wails import nix_wails
 from sods_packages.imported.nix_waitress import nix_waitress
 from sods_packages.imported.nix_wallet_engine import nix_wallet_engine
 from sods_packages.imported.nix_wand import nix_wand
+from sods_packages.imported.nix_wandio import nix_wandio
 from sods_packages.imported.nix_wangle import nix_wangle
 from sods_packages.imported.nix_warp import nix_warp
 from sods_packages.imported.nix_warp_tls import nix_warp_tls
@@ -23940,6 +23958,7 @@ PACKAGES: Map[str, Package] = Map([
   ('crc32c', nix_crc32c),
   ('crc32c-2.8', nix_crc32c_2_8),
   ('crc64fast-nvme', nix_crc64fast_nvme),
+  ('crcmod', nix_crcmod),
   ('crcpp', nix_crcpp),
   ('crd2pulumi', nix_crd2pulumi),
   ('cre2', nix_cre2),
@@ -26992,6 +27011,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fx', nix_fx),
   ('fx-cast-bridge', nix_fx_cast_bridge),
   ('fx-sh', nix_fx_sh),
+  ('fx2', nix_fx2),
   ('fxlinuxprint', nix_fxlinuxprint),
   ('fxlinuxprintutil', nix_fxlinuxprintutil),
   ('fxload', nix_fxload),
@@ -31794,15 +31814,28 @@ PACKAGES: Map[str, Package] = Map([
   ('libfilezilla', nix_libfilezilla),
   ('libfishsound', nix_libfishsound),
   ('libfive', nix_libfive),
+  ('libfixposix', nix_libfixposix),
+  ('libflowmanager', nix_libflowmanager),
+  ('libfm', nix_libfm),
   ('libfm-extra', nix_libfm_extra),
+  ('libfmvoice', nix_libfmvoice),
   ('libfolia', nix_libfolia),
   ('libfontenc', nix_libfontenc),
   ('libfoundry-gtk', nix_libfoundry_gtk),
   ('libfprint', nix_libfprint),
+  ('libfprint-2-tod1-broadcom', nix_libfprint_2_tod1_broadcom),
+  ('libfprint-2-tod1-broadcom-cv3plus', nix_libfprint_2_tod1_broadcom_cv3plus),
+  ('libfprint-2-tod1-elan', nix_libfprint_2_tod1_elan),
+  ('libfprint-2-tod1-goodix', nix_libfprint_2_tod1_goodix),
+  ('libfprint-2-tod1-goodix-550a', nix_libfprint_2_tod1_goodix_550a),
+  ('libfprint-2-tod1-vfs0090', nix_libfprint_2_tod1_vfs0090),
   ('libfprint-tod', nix_libfprint_tod),
   ('libfreeaptx', nix_libfreeaptx),
+  ('libfreefare', nix_libfreefare),
   ('libfreehand', nix_libfreehand),
+  ('libfrida-core', nix_libfrida_core),
   ('libfs', nix_libfs),
+  ('libfsm', nix_libfsm),
   ('libftdi', nix_libftdi),
   ('libftdi-0.20', nix_libftdi_0_20),
   ('libfyaml', nix_libfyaml),
@@ -32146,6 +32179,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libtorch', nix_libtorch),
   ('libtorrent-rasterbar', nix_libtorrent_rasterbar),
   ('libtpms', nix_libtpms),
+  ('libtrace', nix_libtrace),
   ('libtraceevent', nix_libtraceevent),
   ('libtracefs', nix_libtracefs),
   ('libtsm', nix_libtsm),
@@ -34088,6 +34122,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sdbus-cpp', nix_sdbus_cpp),
   ('sdbus-cpp-1.5.0', nix_sdbus_cpp_1_5_0),
   ('sdbus-networkmanager', nix_sdbus_networkmanager),
+  ('sdcc', nix_sdcc),
   ('sdcv', nix_sdcv),
   ('sdf_parse', nix_sdf_parse),
   ('sdl12-compat', nix_sdl12_compat),
@@ -34902,6 +34937,7 @@ PACKAGES: Map[str, Package] = Map([
   ('waitress', nix_waitress),
   ('wallet-engine', nix_wallet_engine),
   ('wand', nix_wand),
+  ('wandio', nix_wandio),
   ('wangle', nix_wangle),
   ('warp', nix_warp),
   ('warp-tls', nix_warp_tls),

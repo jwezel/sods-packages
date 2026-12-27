@@ -9,7 +9,7 @@ from sods_packages.imported.nix_libgudev import nix_libgudev
 from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_gusb import nix_gusb
 from sods_packages.imported.nix_openssl import nix_openssl
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_pixman import nix_pixman
 from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
@@ -33,7 +33,7 @@ nix_libfprint = package(
     nix_docbook_xml_4_3,
     nix_gusb,
     nix_openssl,
-    nix_glib_2_90_1,
+    nix_glib,
     nix_pixman,
     nix_cairo,
     nix_gtk_doc,
