@@ -14822,12 +14822,22 @@ from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_libtorch import nix_libtorch
 from sods_packages.imported.nix_libtorrent_rakshasa import nix_libtorrent_rakshasa
 from sods_packages.imported.nix_libtorrent_rasterbar import nix_libtorrent_rasterbar
+from sods_packages.imported.nix_libtoxcore import nix_libtoxcore
 from sods_packages.imported.nix_libtpms import nix_libtpms
 from sods_packages.imported.nix_libtrace import nix_libtrace
 from sods_packages.imported.nix_libtraceevent import nix_libtraceevent
 from sods_packages.imported.nix_libtracefs import nix_libtracefs
+from sods_packages.imported.nix_libtree import nix_libtree
 from sods_packages.imported.nix_libtsm import nix_libtsm
 from sods_packages.imported.nix_libttf import nix_libttf
+from sods_packages.imported.nix_libtypec import nix_libtypec
+from sods_packages.imported.nix_libu2f_emu import nix_libu2f_emu
+from sods_packages.imported.nix_libu2f_host import nix_libu2f_host
+from sods_packages.imported.nix_libu2f_server import nix_libu2f_server
+from sods_packages.imported.nix_libubox import nix_libubox
+from sods_packages.imported.nix_libucl import nix_libucl
+from sods_packages.imported.nix_libucontext import nix_libucontext
+from sods_packages.imported.nix_libudev_garden import nix_libudev_garden
 from sods_packages.imported.nix_libudev_zero import nix_libudev_zero
 from sods_packages.imported.nix_libudev0_shim import nix_libudev0_shim
 from sods_packages.imported.nix_libudfread import nix_libudfread
@@ -14848,6 +14858,7 @@ from sods_packages.imported.nix_libusb1 import nix_libusb1
 from sods_packages.imported.nix_libusbgx import nix_libusbgx
 from sods_packages.imported.nix_libusbmuxd import nix_libusbmuxd
 from sods_packages.imported.nix_libutempter import nix_libutempter
+from sods_packages.imported.nix_libutp import nix_libutp
 from sods_packages.imported.nix_libuuid import nix_libuuid
 from sods_packages.imported.nix_libuv import nix_libuv
 from sods_packages.imported.nix_libuvc import nix_libuvc
@@ -16904,6 +16915,7 @@ from sods_packages.imported.nix_sleqp import nix_sleqp
 from sods_packages.imported.nix_sleuthkit import nix_sleuthkit
 from sods_packages.imported.nix_slip10 import nix_slip10
 from sods_packages.imported.nix_slirp4netns import nix_slirp4netns
+from sods_packages.imported.nix_small import nix_small
 from sods_packages.imported.nix_smallcheck import nix_smallcheck
 from sods_packages.imported.nix_smartypants import nix_smartypants
 from sods_packages.imported.nix_smmap import nix_smmap
@@ -17326,6 +17338,7 @@ from sods_packages.imported.nix_tractor import nix_tractor
 from sods_packages.imported.nix_traitlets import nix_traitlets
 from sods_packages.imported.nix_transformers_base import nix_transformers_base
 from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_transmission import nix_transmission
 from sods_packages.imported.nix_tre import nix_tre
 from sods_packages.imported.nix_tree_sitter import nix_tree_sitter
 from sods_packages.imported.nix_tree_sitter_make import nix_tree_sitter_make
@@ -17471,6 +17484,7 @@ from sods_packages.imported.nix_usbmuxd import nix_usbmuxd
 from sods_packages.imported.nix_usbredir import nix_usbredir
 from sods_packages.imported.nix_usbutils import nix_usbutils
 from sods_packages.imported.nix_usrsctp import nix_usrsctp
+from sods_packages.imported.nix_ustream_ssl import nix_ustream_ssl
 from sods_packages.imported.nix_utcp import nix_utcp
 from sods_packages.imported.nix_utf8_light import nix_utf8_light
 from sods_packages.imported.nix_utf8_string import nix_utf8_string
@@ -32702,12 +32716,22 @@ PACKAGES: Map[str, Package] = Map([
   ('libtorch', nix_libtorch),
   ('libtorrent-rakshasa', nix_libtorrent_rakshasa),
   ('libtorrent-rasterbar', nix_libtorrent_rasterbar),
+  ('libtoxcore', nix_libtoxcore),
   ('libtpms', nix_libtpms),
   ('libtrace', nix_libtrace),
   ('libtraceevent', nix_libtraceevent),
   ('libtracefs', nix_libtracefs),
+  ('libtree', nix_libtree),
   ('libtsm', nix_libtsm),
   ('libttf', nix_libttf),
+  ('libtypec', nix_libtypec),
+  ('libu2f-emu', nix_libu2f_emu),
+  ('libu2f-host', nix_libu2f_host),
+  ('libu2f-server', nix_libu2f_server),
+  ('libubox', nix_libubox),
+  ('libucl', nix_libucl),
+  ('libucontext', nix_libucontext),
+  ('libudev-garden', nix_libudev_garden),
   ('libudev-zero', nix_libudev_zero),
   ('libudev0-shim', nix_libudev0_shim),
   ('libudfread', nix_libudfread),
@@ -32728,6 +32752,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libusbgx', nix_libusbgx),
   ('libusbmuxd', nix_libusbmuxd),
   ('libutempter', nix_libutempter),
+  ('libutp', nix_libutp),
   ('libuuid', nix_libuuid),
   ('libuv', nix_libuv),
   ('libuvc', nix_libuvc),
@@ -34784,6 +34809,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sleuthkit', nix_sleuthkit),
   ('slip10', nix_slip10),
   ('slirp4netns', nix_slirp4netns),
+  ('small', nix_small),
   ('smallcheck', nix_smallcheck),
   ('smartypants', nix_smartypants),
   ('smmap', nix_smmap),
@@ -35206,6 +35232,7 @@ PACKAGES: Map[str, Package] = Map([
   ('traitlets', nix_traitlets),
   ('transformers-base', nix_transformers_base),
   ('transformers-compat', nix_transformers_compat),
+  ('transmission', nix_transmission),
   ('tre', nix_tre),
   ('tree-sitter', nix_tree_sitter),
   ('tree-sitter-make', nix_tree_sitter_make),
@@ -35351,6 +35378,7 @@ PACKAGES: Map[str, Package] = Map([
   ('usbredir', nix_usbredir),
   ('usbutils', nix_usbutils),
   ('usrsctp', nix_usrsctp),
+  ('ustream-ssl', nix_ustream_ssl),
   ('utcp', nix_utcp),
   ('utf8-light', nix_utf8_light),
   ('utf8-string', nix_utf8_string),

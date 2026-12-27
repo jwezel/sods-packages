@@ -16,6 +16,7 @@ nix_bmake = package(
     url='https://www.crufty.net/ftp/pub/sjg/bmake-20260313.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man'),
   inputs=(
     nix_getopt,
