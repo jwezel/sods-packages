@@ -1,0 +1,7 @@
+{
+  "attr": "mesonEmulatorHook",
+  "error": "nix eval failed for mesonEmulatorHook: unpacking 'github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6' into the Git cache...\nerror:\n       \u2026 while evaluating attribute 'buildSystem'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:612:7:\n          611|       license = license;\n          612|       buildSystem = buildSystem;\n             |       ^\n          613|       packageKind = packageKind;\n\n       \u2026 while evaluating a branch condition\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:575:9:\n          574|       buildSystem =\n          575|         if baseBuildSystem == \"gnu\" && separateBuildDirectory\n             |         ^\n          576|         then \"gnu-out-of-tree\"\n\n       (stack trace truncated; use '--show-trace' to show the full, detailed trace)\n\n       error: mesonEmulatorHook may only be added to nativeBuildInputs when the target binaries can't be executed; however you are attempting to use it in a situation where x86_64-unknown-linux-gnu can execute x86_64-unknown-linux-gnu. Consider only adding mesonEmulatorHook according to a conditional based canExecute in your package expression.",
+  "metadata": null,
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
