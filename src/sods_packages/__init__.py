@@ -15500,13 +15500,32 @@ from sods_packages.imported.nix_lout import nix_lout
 from sods_packages.imported.nix_louvain_community import nix_louvain_community
 from sods_packages.imported.nix_louvre import nix_louvre
 from sods_packages.imported.nix_love import nix_love
+from sods_packages.imported.nix_lovely_injector import nix_lovely_injector
+from sods_packages.imported.nix_lovr import nix_lovr
 from sods_packages.imported.nix_lowdown import nix_lowdown
+from sods_packages.imported.nix_lowfi import nix_lowfi
+from sods_packages.imported.nix_loxodo import nix_loxodo
 from sods_packages.imported.nix_lp_solve import nix_lp_solve
+from sods_packages.imported.nix_lpac import nix_lpac
+from sods_packages.imported.nix_lpairs2 import nix_lpairs2
+from sods_packages.imported.nix_lparchive2epub import nix_lparchive2epub
+from sods_packages.imported.nix_lpd8editor import nix_lpd8editor
 from sods_packages.imported.nix_lpeg import nix_lpeg
 from sods_packages.imported.nix_lpeg_1_1_0_2 import nix_lpeg_1_1_0_2
 from sods_packages.imported.nix_lpeg_patterns import nix_lpeg_patterns
+from sods_packages.imported.nix_lprint import nix_lprint
+from sods_packages.imported.nix_lprobe import nix_lprobe
+from sods_packages.imported.nix_lr import nix_lr
+from sods_packages.imported.nix_lrcalc import nix_lrcalc
+from sods_packages.imported.nix_lrcget import nix_lrcget
+from sods_packages.imported.nix_lrcsnc import nix_lrcsnc
 from sods_packages.imported.nix_lrdf import nix_lrdf
+from sods_packages.imported.nix_lrs import nix_lrs
 from sods_packages.imported.nix_lru import nix_lru
+from sods_packages.imported.nix_lrzip import nix_lrzip
+from sods_packages.imported.nix_lrzsz import nix_lrzsz
+from sods_packages.imported.nix_ls_lint import nix_ls_lint
+from sods_packages.imported.nix_lscolors import nix_lscolors
 from sods_packages.imported.nix_lsof import nix_lsof
 from sods_packages.imported.nix_lsp import nix_lsp
 from sods_packages.imported.nix_lsp_test import nix_lsp_test
@@ -16305,6 +16324,7 @@ from sods_packages.imported.nix_pangomm import nix_pangomm
 from sods_packages.imported.nix_pangomm_2_58_0 import nix_pangomm_2_58_0
 from sods_packages.imported.nix_papirus_folders import nix_papirus_folders
 from sods_packages.imported.nix_papirus_icon_theme import nix_papirus_icon_theme
+from sods_packages.imported.nix_pappl import nix_pappl
 from sods_packages.imported.nix_par2cmdline import nix_par2cmdline
 from sods_packages.imported.nix_parallel import nix_parallel
 from sods_packages.imported.nix_parallel_hashmap import nix_parallel_hashmap
@@ -33957,13 +33977,32 @@ PACKAGES: Map[str, Package] = Map([
   ('louvain-community', nix_louvain_community),
   ('louvre', nix_louvre),
   ('love', nix_love),
+  ('lovely-injector', nix_lovely_injector),
+  ('lovr', nix_lovr),
   ('lowdown', nix_lowdown),
+  ('lowfi', nix_lowfi),
+  ('loxodo', nix_loxodo),
   ('lp_solve', nix_lp_solve),
+  ('lpac', nix_lpac),
+  ('lpairs2', nix_lpairs2),
+  ('lparchive2epub', nix_lparchive2epub),
+  ('lpd8editor', nix_lpd8editor),
   ('lpeg', nix_lpeg),
   ('lpeg-1.1.0-2', nix_lpeg_1_1_0_2),
   ('lpeg_patterns', nix_lpeg_patterns),
+  ('lprint', nix_lprint),
+  ('lprobe', nix_lprobe),
+  ('lr', nix_lr),
+  ('lrcalc', nix_lrcalc),
+  ('lrcget', nix_lrcget),
+  ('lrcsnc', nix_lrcsnc),
   ('lrdf', nix_lrdf),
+  ('lrs', nix_lrs),
   ('lru', nix_lru),
+  ('lrzip', nix_lrzip),
+  ('lrzsz', nix_lrzsz),
+  ('ls-lint', nix_ls_lint),
+  ('lscolors', nix_lscolors),
   ('lsof', nix_lsof),
   ('lsp', nix_lsp),
   ('lsp-test', nix_lsp_test),
@@ -34762,6 +34801,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pangomm-2.58.0', nix_pangomm_2_58_0),
   ('papirus-folders', nix_papirus_folders),
   ('papirus-icon-theme', nix_papirus_icon_theme),
+  ('pappl', nix_pappl),
   ('par2cmdline', nix_par2cmdline),
   ('parallel', nix_parallel),
   ('parallel-hashmap', nix_parallel_hashmap),
