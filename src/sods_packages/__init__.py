@@ -5971,6 +5971,7 @@ from sods_packages.imported.nix_clight import nix_clight
 from sods_packages.imported.nix_clight_gui import nix_clight_gui
 from sods_packages.imported.nix_clightd import nix_clightd
 from sods_packages.imported.nix_clightning import nix_clightning
+from sods_packages.imported.nix_clikit import nix_clikit
 from sods_packages.imported.nix_cline import nix_cline
 from sods_packages.imported.nix_clinfo import nix_clinfo
 from sods_packages.imported.nix_cling import nix_cling
@@ -6692,6 +6693,7 @@ from sods_packages.imported.nix_cram import nix_cram
 from sods_packages.imported.nix_cramfsprogs import nix_cramfsprogs
 from sods_packages.imported.nix_cramfsswap import nix_cramfsswap
 from sods_packages.imported.nix_cramjam import nix_cramjam
+from sods_packages.imported.nix_crashtest import nix_crashtest
 from sods_packages.imported.nix_crate2nix import nix_crate2nix
 from sods_packages.imported.nix_cratedb import nix_cratedb
 from sods_packages.imported.nix_crates_lsp import nix_crates_lsp
@@ -8312,6 +8314,7 @@ from sods_packages.imported.nix_element_call import nix_element_call
 from sods_packages.imported.nix_element_desktop import nix_element_desktop
 from sods_packages.imported.nix_element_web import nix_element_web
 from sods_packages.imported.nix_elementary_icon_theme import nix_elementary_icon_theme
+from sods_packages.imported.nix_elementary_monitor import nix_elementary_monitor
 from sods_packages.imported.nix_elementary_xfce_icon_theme import nix_elementary_xfce_icon_theme
 from sods_packages.imported.nix_elementpath import nix_elementpath
 from sods_packages.imported.nix_elements import nix_elements
@@ -9825,6 +9828,7 @@ from sods_packages.imported.nix_gabutdm import nix_gabutdm
 from sods_packages.imported.nix_gagit import nix_gagit
 from sods_packages.imported.nix_gaiasky import nix_gaiasky
 from sods_packages.imported.nix_gajim import nix_gajim
+from sods_packages.imported.nix_gala import nix_gala
 from sods_packages.imported.nix_galah import nix_galah
 from sods_packages.imported.nix_galario import nix_galario
 from sods_packages.imported.nix_galatia_sil import nix_galatia_sil
@@ -10708,6 +10712,7 @@ from sods_packages.imported.nix_gnome_secrets import nix_gnome_secrets
 from sods_packages.imported.nix_gnome_session import nix_gnome_session
 from sods_packages.imported.nix_gnome_session_ctl import nix_gnome_session_ctl
 from sods_packages.imported.nix_gnome_settings_daemon import nix_gnome_settings_daemon
+from sods_packages.imported.nix_gnome_settings_daemon_48_1 import nix_gnome_settings_daemon_48_1
 from sods_packages.imported.nix_gnome_shell import nix_gnome_shell
 from sods_packages.imported.nix_gnome_shell_extensions import nix_gnome_shell_extensions
 from sods_packages.imported.nix_gnome_software import nix_gnome_software
@@ -15649,6 +15654,7 @@ from sods_packages.imported.nix_litterbox import nix_litterbox
 from sods_packages.imported.nix_little_boxes import nix_little_boxes
 from sods_packages.imported.nix_littlegptracker import nix_littlegptracker
 from sods_packages.imported.nix_littleutils import nix_littleutils
+from sods_packages.imported.nix_live_chart import nix_live_chart
 from sods_packages.imported.nix_live_server import nix_live_server
 from sods_packages.imported.nix_live555 import nix_live555
 from sods_packages.imported.nix_livebook import nix_livebook
@@ -17154,10 +17160,25 @@ from sods_packages.imported.nix_mongodb_compass import nix_mongodb_compass
 from sods_packages.imported.nix_mongoengine import nix_mongoengine
 from sods_packages.imported.nix_mongomock import nix_mongomock
 from sods_packages.imported.nix_mongoose import nix_mongoose
+from sods_packages.imported.nix_mongosh import nix_mongosh
+from sods_packages.imported.nix_monica import nix_monica
+from sods_packages.imported.nix_monit import nix_monit
+from sods_packages.imported.nix_monitorets import nix_monitorets
 from sods_packages.imported.nix_monitoring_plugins import nix_monitoring_plugins
+from sods_packages.imported.nix_monkeys_audio import nix_monkeys_audio
+from sods_packages.imported.nix_monkeysphere import nix_monkeysphere
 from sods_packages.imported.nix_mono import nix_mono
 from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
+from sods_packages.imported.nix_mono_repo import nix_mono_repo
+from sods_packages.imported.nix_monocle import nix_monocle
+from sods_packages.imported.nix_monocraft import nix_monocraft
+from sods_packages.imported.nix_monocypher import nix_monocypher
+from sods_packages.imported.nix_monoid import nix_monoid
 from sods_packages.imported.nix_monoid_subclasses import nix_monoid_subclasses
+from sods_packages.imported.nix_monolith import nix_monolith
+from sods_packages.imported.nix_mononoki import nix_mononoki
+from sods_packages.imported.nix_monophony import nix_monophony
+from sods_packages.imported.nix_monosat import nix_monosat
 from sods_packages.imported.nix_moor import nix_moor
 from sods_packages.imported.nix_more_itertools import nix_more_itertools
 from sods_packages.imported.nix_moreutils import nix_moreutils
@@ -17223,6 +17244,7 @@ from sods_packages.imported.nix_mutagen import nix_mutagen
 from sods_packages.imported.nix_mutatormath import nix_mutatormath
 from sods_packages.imported.nix_mutest import nix_mutest
 from sods_packages.imported.nix_mutter import nix_mutter
+from sods_packages.imported.nix_mutter_48_7 import nix_mutter_48_7
 from sods_packages.imported.nix_mvfst import nix_mvfst
 from sods_packages.imported.nix_mwc_random import nix_mwc_random
 from sods_packages.imported.nix_mxml import nix_mxml
@@ -17709,6 +17731,7 @@ from sods_packages.imported.nix_parted import nix_parted
 from sods_packages.imported.nix_partio import nix_partio
 from sods_packages.imported.nix_passt import nix_passt
 from sods_packages.imported.nix_paste import nix_paste
+from sods_packages.imported.nix_pastel import nix_pastel
 from sods_packages.imported.nix_patch_ng import nix_patch_ng
 from sods_packages.imported.nix_patchelf import nix_patchelf
 from sods_packages.imported.nix_patchelf_0_19_2_unstable_2026_10_20 import nix_patchelf_0_19_2_unstable_2026_10_20
@@ -18141,6 +18164,7 @@ from sods_packages.imported.nix_pykcs11 import nix_pykcs11
 from sods_packages.imported.nix_pykeepass import nix_pykeepass
 from sods_packages.imported.nix_pylama import nix_pylama
 from sods_packages.imported.nix_pylast import nix_pylast
+from sods_packages.imported.nix_pylev import nix_pylev
 from sods_packages.imported.nix_pyliblo3 import nix_pyliblo3
 from sods_packages.imported.nix_pylibmc import nix_pylibmc
 from sods_packages.imported.nix_pylint import nix_pylint
@@ -19693,6 +19717,7 @@ from sods_packages.imported.nix_widgetsnbextension import nix_widgetsnbextension
 from sods_packages.imported.nix_wildmidi import nix_wildmidi
 from sods_packages.imported.nix_wimlib import nix_wimlib
 from sods_packages.imported.nix_wine_wow64 import nix_wine_wow64
+from sods_packages.imported.nix_wingpanel import nix_wingpanel
 from sods_packages.imported.nix_wire import nix_wire
 from sods_packages.imported.nix_wireless_tools import nix_wireless_tools
 from sods_packages.imported.nix_wireshark_cli import nix_wireshark_cli
@@ -19755,6 +19780,7 @@ from sods_packages.imported.nix_xcur2png import nix_xcur2png
 from sods_packages.imported.nix_xcursorgen import nix_xcursorgen
 from sods_packages.imported.nix_xdelta import nix_xdelta
 from sods_packages.imported.nix_xdg import nix_xdg
+from sods_packages.imported.nix_xdg_6_0_0 import nix_xdg_6_0_0
 from sods_packages.imported.nix_xdg_basedir import nix_xdg_basedir
 from sods_packages.imported.nix_xdg_desktop_portal import nix_xdg_desktop_portal
 from sods_packages.imported.nix_xdg_utils import nix_xdg_utils
@@ -25919,6 +25945,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clight-gui', nix_clight_gui),
   ('clightd', nix_clightd),
   ('clightning', nix_clightning),
+  ('clikit', nix_clikit),
   ('cline', nix_cline),
   ('clinfo', nix_clinfo),
   ('cling', nix_cling),
@@ -26640,6 +26667,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cramfsprogs', nix_cramfsprogs),
   ('cramfsswap', nix_cramfsswap),
   ('cramjam', nix_cramjam),
+  ('crashtest', nix_crashtest),
   ('crate2nix', nix_crate2nix),
   ('cratedb', nix_cratedb),
   ('crates-lsp', nix_crates_lsp),
@@ -28260,6 +28288,7 @@ PACKAGES: Map[str, Package] = Map([
   ('element-desktop', nix_element_desktop),
   ('element-web', nix_element_web),
   ('elementary-icon-theme', nix_elementary_icon_theme),
+  ('elementary-monitor', nix_elementary_monitor),
   ('elementary-xfce-icon-theme', nix_elementary_xfce_icon_theme),
   ('elementpath', nix_elementpath),
   ('elements', nix_elements),
@@ -29773,6 +29802,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gagit', nix_gagit),
   ('gaiasky', nix_gaiasky),
   ('gajim', nix_gajim),
+  ('gala', nix_gala),
   ('galah', nix_galah),
   ('galario', nix_galario),
   ('galatia-sil', nix_galatia_sil),
@@ -30656,6 +30686,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gnome-session', nix_gnome_session),
   ('gnome-session-ctl', nix_gnome_session_ctl),
   ('gnome-settings-daemon', nix_gnome_settings_daemon),
+  ('gnome-settings-daemon-48.1', nix_gnome_settings_daemon_48_1),
   ('gnome-shell', nix_gnome_shell),
   ('gnome-shell-extensions', nix_gnome_shell_extensions),
   ('gnome-software', nix_gnome_software),
@@ -35597,6 +35628,7 @@ PACKAGES: Map[str, Package] = Map([
   ('little_boxes', nix_little_boxes),
   ('littlegptracker', nix_littlegptracker),
   ('littleutils', nix_littleutils),
+  ('live-chart', nix_live_chart),
   ('live-server', nix_live_server),
   ('live555', nix_live555),
   ('livebook', nix_livebook),
@@ -37102,10 +37134,25 @@ PACKAGES: Map[str, Package] = Map([
   ('mongoengine', nix_mongoengine),
   ('mongomock', nix_mongomock),
   ('mongoose', nix_mongoose),
+  ('mongosh', nix_mongosh),
+  ('monica', nix_monica),
+  ('monit', nix_monit),
+  ('monitorets', nix_monitorets),
   ('monitoring-plugins', nix_monitoring_plugins),
+  ('monkeys-audio', nix_monkeys_audio),
+  ('monkeysphere', nix_monkeysphere),
   ('mono', nix_mono),
   ('mono-traversable', nix_mono_traversable),
+  ('mono_repo', nix_mono_repo),
+  ('monocle', nix_monocle),
+  ('monocraft', nix_monocraft),
+  ('monocypher', nix_monocypher),
+  ('monoid', nix_monoid),
   ('monoid-subclasses', nix_monoid_subclasses),
+  ('monolith', nix_monolith),
+  ('mononoki', nix_mononoki),
+  ('monophony', nix_monophony),
+  ('monosat', nix_monosat),
   ('moor', nix_moor),
   ('more-itertools', nix_more_itertools),
   ('moreutils', nix_moreutils),
@@ -37171,6 +37218,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mutatormath', nix_mutatormath),
   ('mutest', nix_mutest),
   ('mutter', nix_mutter),
+  ('mutter-48.7', nix_mutter_48_7),
   ('mvfst', nix_mvfst),
   ('mwc-random', nix_mwc_random),
   ('mxml', nix_mxml),
@@ -37657,6 +37705,7 @@ PACKAGES: Map[str, Package] = Map([
   ('partio', nix_partio),
   ('passt', nix_passt),
   ('paste', nix_paste),
+  ('pastel', nix_pastel),
   ('patch-ng', nix_patch_ng),
   ('patchelf', nix_patchelf),
   ('patchelf-0.19.2-unstable-2026-10-20', nix_patchelf_0_19_2_unstable_2026_10_20),
@@ -38089,6 +38138,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pykeepass', nix_pykeepass),
   ('pylama', nix_pylama),
   ('pylast', nix_pylast),
+  ('pylev', nix_pylev),
   ('pyliblo3', nix_pyliblo3),
   ('pylibmc', nix_pylibmc),
   ('pylint', nix_pylint),
@@ -39641,6 +39691,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wildmidi', nix_wildmidi),
   ('wimlib', nix_wimlib),
   ('wine-wow64', nix_wine_wow64),
+  ('wingpanel', nix_wingpanel),
   ('wire', nix_wire),
   ('wireless-tools', nix_wireless_tools),
   ('wireshark-cli', nix_wireshark_cli),
@@ -39703,6 +39754,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xcursorgen', nix_xcursorgen),
   ('xdelta', nix_xdelta),
   ('xdg', nix_xdg),
+  ('xdg-6.0.0', nix_xdg_6_0_0),
   ('xdg-basedir', nix_xdg_basedir),
   ('xdg-desktop-portal', nix_xdg_desktop_portal),
   ('xdg-utils', nix_xdg_utils),

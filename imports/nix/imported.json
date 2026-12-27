@@ -36247,6 +36247,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_clightning"
   },
+  "clikit": {
+    "attr": "dependency:/nix/store/q6p36npnmnvhw8i7zih3h2kzds5pf8bh-python3.14-clikit-0.6.2.drv",
+    "module": "nix_clikit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clikit"
+  },
   "cline": {
     "attr": "cline",
     "module": "nix_cline",
@@ -40661,6 +40667,12 @@
     "module": "nix_cramjam",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cramjam"
+  },
+  "crashtest": {
+    "attr": "dependency:/nix/store/759wnb6345a018s0sd5fs8zk4rdhi29r-python3.14-crashtest-0.4.1.drv",
+    "module": "nix_crashtest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_crashtest"
   },
   "crate2nix": {
     "attr": "crate2nix",
@@ -50646,6 +50658,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_elementary_icon_theme"
   },
+  "elementary-monitor": {
+    "attr": "monitor",
+    "module": "nix_elementary_monitor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_elementary_monitor"
+  },
   "elementary-xfce-icon-theme": {
     "attr": "elementary-xfce-icon-theme",
     "module": "nix_elementary_xfce_icon_theme",
@@ -60134,6 +60152,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gajim"
   },
+  "gala": {
+    "attr": "dependency:/nix/store/9nzdb6ayz9xjy2ky2wdj363pr1gms2z2-gala-8.6.2.drv",
+    "module": "nix_gala",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gala"
+  },
   "galah": {
     "attr": "galah",
     "module": "nix_galah",
@@ -65618,6 +65642,12 @@
     "module": "nix_gnome_settings_daemon",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gnome_settings_daemon"
+  },
+  "gnome-settings-daemon-48.1": {
+    "attr": "dependency:/nix/store/v695kjkf336wn8q3x39xj2p8wv52sxdi-gnome-settings-daemon-48.1.drv",
+    "module": "nix_gnome_settings_daemon_48_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gnome_settings_daemon_48_1"
   },
   "gnome-shell": {
     "attr": "gnome-shell",
@@ -96163,6 +96193,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_littleutils"
   },
+  "live-chart": {
+    "attr": "dependency:/nix/store/yzs7jr1lcjl82hy8y172ia3hqlqjacnq-live-chart-2.0.0.drv",
+    "module": "nix_live_chart",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_live_chart"
+  },
   "live-server": {
     "attr": "live-server",
     "module": "nix_live_server",
@@ -105444,14 +105480,58 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mongoose"
   },
+  "mongosh": {
+    "attr": "mongosh",
+    "module": "nix_mongosh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mongosh"
+  },
+  "monica": {
+    "attr": "monica",
+    "module": "nix_monica",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monica"
+  },
+  "monit": {
+    "attr": "monit",
+    "module": "nix_monit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monit"
+  },
+  "monitorets": {
+    "attr": "monitorets",
+    "module": "nix_monitorets",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monitorets"
+  },
   "monitoring-plugins": {
-    "attr": "dependency:/nix/store/f8a93khv13fj7r4vrdvwlbq92nw765z3-monitoring-plugins-2.4.0.drv",
+    "attr": "monitoring-plugins",
     "module": "nix_monitoring_plugins",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_monitoring_plugins"
   },
+  "monkeys-audio": {
+    "aliases": [
+      "monkeysAudio"
+    ],
+    "attr": "monkeys-audio",
+    "module": "nix_monkeys_audio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monkeys_audio"
+  },
+  "monkeysphere": {
+    "attr": "monkeysphere",
+    "module": "nix_monkeysphere",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monkeysphere"
+  },
   "mono": {
-    "attr": "dependency:/nix/store/2w5j7x024mw7lz0590g9py8158svfa7m-mono-6.14.1.drv",
+    "aliases": [
+      "mono4",
+      "mono5",
+      "mono6"
+    ],
+    "attr": "mono",
     "module": "nix_mono",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mono"
@@ -105462,11 +105542,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mono_traversable"
   },
+  "mono_repo": {
+    "attr": "mono_repo",
+    "module": "nix_mono_repo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mono_repo"
+  },
+  "monocle": {
+    "attr": "monocle",
+    "module": "nix_monocle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monocle"
+  },
+  "monocraft": {
+    "attr": "monocraft",
+    "module": "nix_monocraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monocraft"
+  },
+  "monocypher": {
+    "attr": "monocypher",
+    "module": "nix_monocypher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monocypher"
+  },
+  "monoid": {
+    "attr": "monoid",
+    "module": "nix_monoid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monoid"
+  },
   "monoid-subclasses": {
     "attr": "dependency:/nix/store/6s90zv2h73xj16s5k54h5gawd6dndn57-monoid-subclasses-1.2.6.1.drv",
     "module": "nix_monoid_subclasses",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_monoid_subclasses"
+  },
+  "monolith": {
+    "attr": "monolith",
+    "module": "nix_monolith",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monolith"
+  },
+  "mononoki": {
+    "attr": "mononoki",
+    "module": "nix_mononoki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mononoki"
+  },
+  "monophony": {
+    "attr": "monophony",
+    "module": "nix_monophony",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monophony"
+  },
+  "monosat": {
+    "attr": "monosat",
+    "module": "nix_monosat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monosat"
   },
   "moor": {
     "attr": "moar",
@@ -105857,6 +105991,12 @@
     "module": "nix_mutter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mutter"
+  },
+  "mutter-48.7": {
+    "attr": "dependency:/nix/store/3qdmzlglv6qpnz3nhnigxq86ri5gbmsq-mutter-48.7.drv",
+    "module": "nix_mutter_48_7",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mutter_48_7"
   },
   "mvfst": {
     "attr": "dependency:/nix/store/l0v67i71ijkdsszcsmbnbzp5v20yl821-mvfst-2026.07.27.00.drv",
@@ -108825,6 +108965,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_paste"
   },
+  "pastel": {
+    "attr": "dependency:/nix/store/ha881z7mhk9bql5bqq3j91qjq0z3qs06-python3.14-pastel-0.2.1.drv",
+    "module": "nix_pastel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pastel"
+  },
   "patch-ng": {
     "attr": "dependency:/nix/store/y8j25fvfgb1vcv5cdlj5dv8n8r61cyd0-python3.14-patch-ng-1.19.1.drv",
     "module": "nix_patch_ng",
@@ -111422,6 +111568,12 @@
     "module": "nix_pylast",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pylast"
+  },
+  "pylev": {
+    "attr": "dependency:/nix/store/q7w3hygjk4rdwk3bzwrj8ghqlywgmc76-python3.14-pylev-1.4.0.drv",
+    "module": "nix_pylev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pylev"
   },
   "pyliblo3": {
     "attr": "dependency:/nix/store/64zkvrqg2gl182cqmjp6pb9i3lx1lsn0-python3.14-pyliblo3-0.16.3.drv",
@@ -120768,6 +120920,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wine_wow64"
   },
+  "wingpanel": {
+    "attr": "dependency:/nix/store/rdhdabn532ars55jd9x7xapx7ksmm7ly-wingpanel-8.0.4.drv",
+    "module": "nix_wingpanel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wingpanel"
+  },
   "wire": {
     "attr": "dependency:/nix/store/yi1r6l46c6psk2w7xsyycd3kmlhzkfq4-wire-0.7.0.drv",
     "module": "nix_wire",
@@ -121139,6 +121297,12 @@
     "module": "nix_xdg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xdg"
+  },
+  "xdg-6.0.0": {
+    "attr": "dependency:/nix/store/cqfkg5bjf1hxvv4dw7yym2w48j1w5wn8-python3.14-xdg-6.0.0.drv",
+    "module": "nix_xdg_6_0_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xdg_6_0_0"
   },
   "xdg-basedir": {
     "attr": "dependency:/nix/store/3wpvmcvfrdw165zmxhmbxvs51azldkwq-xdg-basedir-0.2.2.drv",
