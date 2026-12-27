@@ -30,5 +30,5 @@ nix_libvgm = package(
   impure_host_toolchain=True,
   synopsis='More modular rewrite of most components from VGMPlay',
   home_page='https://github.com/ValleyBell/libvgm',
-  license='GPL-2.0-only',
+  license='',
 )

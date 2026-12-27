@@ -14590,6 +14590,7 @@ from sods_packages.imported.nix_libpisp import nix_libpisp
 from sods_packages.imported.nix_libpkg_config import nix_libpkg_config
 from sods_packages.imported.nix_libpkgmanifest import nix_libpkgmanifest
 from sods_packages.imported.nix_libplacebo import nix_libplacebo
+from sods_packages.imported.nix_libplacebo_5_264_1 import nix_libplacebo_5_264_1
 from sods_packages.imported.nix_libplacebo_7_387_0 import nix_libplacebo_7_387_0
 from sods_packages.imported.nix_libplasma import nix_libplasma
 from sods_packages.imported.nix_libplctag import nix_libplctag
@@ -14871,17 +14872,28 @@ from sods_packages.imported.nix_libutp import nix_libutp
 from sods_packages.imported.nix_libuuid import nix_libuuid
 from sods_packages.imported.nix_libuv import nix_libuv
 from sods_packages.imported.nix_libuvc import nix_libuvc
+from sods_packages.imported.nix_libv3270 import nix_libv3270
 from sods_packages.imported.nix_libva import nix_libva
 from sods_packages.imported.nix_libva_minimal import nix_libva_minimal
+from sods_packages.imported.nix_libva_utils import nix_libva_utils
+from sods_packages.imported.nix_libva_vdpau_driver import nix_libva_vdpau_driver
 from sods_packages.imported.nix_libvalkey import nix_libvalkey
+from sods_packages.imported.nix_libvarlink import nix_libvarlink
 from sods_packages.imported.nix_libvdpau import nix_libvdpau
+from sods_packages.imported.nix_libvdpau_va_gl import nix_libvdpau_va_gl
 from sods_packages.imported.nix_libvdwxc import nix_libvdwxc
+from sods_packages.imported.nix_libversion import nix_libversion
 from sods_packages.imported.nix_libverto import nix_libverto
+from sods_packages.imported.nix_libvfn import nix_libvfn
 from sods_packages.imported.nix_libvgm import nix_libvgm
+from sods_packages.imported.nix_libvibrant import nix_libvibrant
 from sods_packages.imported.nix_libvirt import nix_libvirt
+from sods_packages.imported.nix_libvirt_dbus import nix_libvirt_dbus
 from sods_packages.imported.nix_libvirt_glib import nix_libvirt_glib
 from sods_packages.imported.nix_libvisio import nix_libvisio
+from sods_packages.imported.nix_libvisio2svg import nix_libvisio2svg
 from sods_packages.imported.nix_libvlc import nix_libvlc
+from sods_packages.imported.nix_libvlcpp import nix_libvlcpp
 from sods_packages.imported.nix_libvmaf import nix_libvmaf
 from sods_packages.imported.nix_libvncserver import nix_libvncserver
 from sods_packages.imported.nix_libvoikko import nix_libvoikko
@@ -32493,6 +32505,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libpkg-config', nix_libpkg_config),
   ('libpkgmanifest', nix_libpkgmanifest),
   ('libplacebo', nix_libplacebo),
+  ('libplacebo-5.264.1', nix_libplacebo_5_264_1),
   ('libplacebo-7.387.0', nix_libplacebo_7_387_0),
   ('libplasma', nix_libplasma),
   ('libplctag', nix_libplctag),
@@ -32774,17 +32787,28 @@ PACKAGES: Map[str, Package] = Map([
   ('libuuid', nix_libuuid),
   ('libuv', nix_libuv),
   ('libuvc', nix_libuvc),
+  ('libv3270', nix_libv3270),
   ('libva', nix_libva),
   ('libva-minimal', nix_libva_minimal),
+  ('libva-utils', nix_libva_utils),
+  ('libva-vdpau-driver', nix_libva_vdpau_driver),
   ('libvalkey', nix_libvalkey),
+  ('libvarlink', nix_libvarlink),
   ('libvdpau', nix_libvdpau),
+  ('libvdpau-va-gl', nix_libvdpau_va_gl),
   ('libvdwxc', nix_libvdwxc),
+  ('libversion', nix_libversion),
   ('libverto', nix_libverto),
+  ('libvfn', nix_libvfn),
   ('libvgm', nix_libvgm),
+  ('libvibrant', nix_libvibrant),
   ('libvirt', nix_libvirt),
+  ('libvirt-dbus', nix_libvirt_dbus),
   ('libvirt-glib', nix_libvirt_glib),
   ('libvisio', nix_libvisio),
+  ('libvisio2svg', nix_libvisio2svg),
   ('libvlc', nix_libvlc),
+  ('libvlcpp', nix_libvlcpp),
   ('libvmaf', nix_libvmaf),
   ('libvncserver', nix_libvncserver),
   ('libvoikko', nix_libvoikko),

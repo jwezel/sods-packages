@@ -11,9 +11,7 @@ from sods_packages.imported.nix_libxcb import nix_libxcb
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
-from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libva = package(
@@ -36,9 +34,7 @@ nix_libva = package(
     nix_libxext,
     nix_libx11,
     nix_libglvnd,
-    nix_meson,
     nix_libxfixes,
-    nix_ninja,
     nix_libffi,
   ),
   impure_host_toolchain=True,

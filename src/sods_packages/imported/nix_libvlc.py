@@ -21,9 +21,9 @@ from sods_packages.imported.nix_libass import nix_libass
 from sods_packages.imported.nix_libarchive import nix_libarchive
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
 from sods_packages.imported.nix_libvorbis import nix_libvorbis
-from sods_packages.imported.nix_libplacebo import nix_libplacebo
+from sods_packages.imported.nix_libplacebo_5_264_1 import nix_libplacebo_5_264_1
 from sods_packages.imported.nix_libopus import nix_libopus
-from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
 from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
 from sods_packages.imported.nix_libsamplerate import nix_libsamplerate
 from sods_packages.imported.nix_srt import nix_srt
@@ -38,7 +38,7 @@ from sods_packages.imported.nix_libaacs import nix_libaacs
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_libssh2 import nix_libssh2
 from sods_packages.imported.nix_libdvdread import nix_libdvdread
-from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
+from sods_packages.imported.nix_ffmpeg_8_1_3 import nix_ffmpeg_8_1_3
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_libogg import nix_libogg
 from sods_packages.imported.nix_libbluray import nix_libbluray
@@ -60,7 +60,7 @@ from sods.pkgs import flex
 from sods_packages.imported.nix_libtiger import nix_libtiger
 from sods_packages.imported.nix_libdvbpsi import nix_libdvbpsi
 from sods.pkgs import bison
-from sods_packages.imported.nix_lua import nix_lua
+from sods_packages.imported.nix_lua_5_2_4 import nix_lua_5_2_4
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_libva import nix_libva
@@ -69,7 +69,7 @@ from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_faad2 import nix_faad2
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libmad import nix_libmad
 from sods_packages.imported.nix_libmatroska import nix_libmatroska
@@ -106,9 +106,9 @@ nix_libvlc = package(
     nix_libarchive,
     nix_wayland_scanner,
     nix_libvorbis,
-    nix_libplacebo,
+    nix_libplacebo_5_264_1,
     nix_libopus,
-    nix_protobuf,
+    nix_protobuf_36_2,
     nix_harfbuzz,
     nix_libsamplerate,
     nix_srt,
@@ -123,7 +123,7 @@ nix_libvlc = package(
     nix_dbus,
     nix_libssh2,
     nix_libdvdread,
-    nix_ffmpeg,
+    nix_ffmpeg_8_1_3,
     nix_systemd_minimal_libs,
     nix_libogg,
     nix_libbluray,
@@ -145,7 +145,7 @@ nix_libvlc = package(
     nix_libtiger,
     nix_libdvbpsi,
     bison,
-    nix_lua,
+    nix_lua_5_2_4,
     nix_libgcrypt,
     nix_alsa_lib,
     nix_libva,
@@ -154,7 +154,7 @@ nix_libvlc = package(
     nix_faad2,
     nix_wayland_protocols,
     nix_libpng_apng,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_libjpeg_turbo,
     nix_libmad,
     nix_libmatroska,

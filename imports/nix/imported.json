@@ -89543,6 +89543,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libplacebo"
   },
+  "libplacebo-5.264.1": {
+    "attr": "dependency:/nix/store/7x679li5j85hzv5gp3z46fypzad947jm-libplacebo-5.264.1.drv",
+    "module": "nix_libplacebo_5_264_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libplacebo_5_264_1"
+  },
   "libplacebo-7.387.0": {
     "attr": "dependency:/nix/store/pv7wfn8vwjds1d5d3ahkjr87g3yz41ii-libplacebo-7.387.0.drv",
     "module": "nix_libplacebo_7_387_0",
@@ -91290,6 +91296,9 @@
     "variable": "nix_libutf8proc"
   },
   "libutp": {
+    "aliases": [
+      "libutp_3_4"
+    ],
     "attr": "libutp",
     "module": "nix_libutp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -91302,28 +91311,46 @@
     "variable": "nix_libuuid"
   },
   "libuv": {
-    "attr": "dependency:/nix/store/46nwz7nxc3ivvcgh47zfbpgajj7hgvil-libuv-1.53.0.drv",
+    "attr": "libuv",
     "module": "nix_libuv",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libuv"
   },
   "libuvc": {
-    "attr": "dependency:/nix/store/dl3xfxq8qa8km6nh2mawdgxycjmm4mxa-libuvc-0.0.7-unstable-2024-03-05.drv",
+    "attr": "libuvc",
     "module": "nix_libuvc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libuvc"
   },
+  "libv3270": {
+    "attr": "libv3270",
+    "module": "nix_libv3270",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libv3270"
+  },
   "libva": {
-    "attr": "dependency:/nix/store/vmhj5jx0gbycihpgw2c6dl51bl844agq-libva-2.24.1.drv",
+    "attr": "libva",
     "module": "nix_libva",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libva"
   },
   "libva-minimal": {
-    "attr": "dependency:/nix/store/svmwjzzvx3vz66jc9aw7y7nilc0f8mlp-libva-minimal-2.24.1.drv",
+    "attr": "libva-minimal",
     "module": "nix_libva_minimal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libva_minimal"
+  },
+  "libva-utils": {
+    "attr": "libva-utils",
+    "module": "nix_libva_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libva_utils"
+  },
+  "libva-vdpau-driver": {
+    "attr": "libva-vdpau-driver",
+    "module": "nix_libva_vdpau_driver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libva_vdpau_driver"
   },
   "libvalkey": {
     "attr": "dependency:/nix/store/s9fx0l9j30j8z5lyg8p1hh7k0gyd7c0q-python3.14-libvalkey-4.1.0.drv",
@@ -91331,53 +91358,101 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvalkey"
   },
+  "libvarlink": {
+    "attr": "libvarlink",
+    "module": "nix_libvarlink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libvarlink"
+  },
   "libvdpau": {
-    "attr": "dependency:/nix/store/rfz7l37fn92bsxyw0aaxv68xmzspxczz-libvdpau-1.5.drv",
+    "attr": "libvdpau",
     "module": "nix_libvdpau",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvdpau"
   },
+  "libvdpau-va-gl": {
+    "attr": "libvdpau-va-gl",
+    "module": "nix_libvdpau_va_gl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libvdpau_va_gl"
+  },
   "libvdwxc": {
-    "attr": "dependency:/nix/store/kkgkk98kmmsa7a3j28vfsxbsgflxpv43-libvdwxc-0.5.0.drv",
+    "attr": "libvdwxc",
     "module": "nix_libvdwxc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvdwxc"
   },
+  "libversion": {
+    "attr": "libversion",
+    "module": "nix_libversion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libversion"
+  },
   "libverto": {
-    "attr": "dependency:/nix/store/kflrq2ngsc9drxhxa6yh1pqxbl4545p6-libverto-0.3.2.drv",
+    "attr": "libverto",
     "module": "nix_libverto",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libverto"
   },
+  "libvfn": {
+    "attr": "libvfn",
+    "module": "nix_libvfn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libvfn"
+  },
   "libvgm": {
-    "attr": "dependency:/nix/store/4qrvhljk4nxbsi0hj0qf1z5n9j953k6w-libvgm-0-unstable-2026-11-28.drv",
+    "attr": "libvgm",
     "module": "nix_libvgm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvgm"
   },
+  "libvibrant": {
+    "attr": "libvibrant",
+    "module": "nix_libvibrant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libvibrant"
+  },
   "libvirt": {
-    "attr": "dependency:/nix/store/52a3pg9pdmc599p0538zcb9jcfh8rpal-libvirt-12.8.0.drv",
+    "attr": "libvirt",
     "module": "nix_libvirt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvirt"
   },
+  "libvirt-dbus": {
+    "attr": "libvirt-dbus",
+    "module": "nix_libvirt_dbus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libvirt_dbus"
+  },
   "libvirt-glib": {
-    "attr": "dependency:/nix/store/aclgkr7qfcl6id8wxn73cf49agx99fwd-libvirt-glib-5.0.0.drv",
+    "attr": "libvirt-glib",
     "module": "nix_libvirt_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvirt_glib"
   },
   "libvisio": {
-    "attr": "dependency:/nix/store/lhksgcpmc1sgf659s0h8i6spsvjhadzk-libvisio-0.1.11.drv",
+    "attr": "libvisio",
     "module": "nix_libvisio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvisio"
   },
+  "libvisio2svg": {
+    "attr": "libvisio2svg",
+    "module": "nix_libvisio2svg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libvisio2svg"
+  },
   "libvlc": {
-    "attr": "dependency:/nix/store/8j1r759wxyxlgpsk8dr9245phaz82rqr-libvlc-3.0.24.drv",
+    "attr": "libvlc",
     "module": "nix_libvlc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libvlc"
+  },
+  "libvlcpp": {
+    "attr": "libvlcpp",
+    "module": "nix_libvlcpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libvlcpp"
   },
   "libvmaf": {
     "attr": "dependency:/nix/store/jlkvqcb88xkwqgf32m4v5qyvkcb7mjnc-libvmaf-3.0.0.drv",
@@ -107393,7 +107468,8 @@
   },
   "v4l-utils": {
     "aliases": [
-      "edid-decode"
+      "edid-decode",
+      "libv4l"
     ],
     "attr": "dependency:/nix/store/d0in3xiayj84fiv672da3vzs9xh1i8js-v4l-utils-1.32.0.drv",
     "module": "nix_v4l_utils",

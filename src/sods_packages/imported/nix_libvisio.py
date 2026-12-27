@@ -14,7 +14,7 @@ from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_libwpg import nix_libwpg
 from sods_packages.imported.nix_cppunit import nix_cppunit
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_libvisio = package(
   name='libvisio',
@@ -37,7 +37,7 @@ nix_libvisio = package(
     nix_boost,
     nix_libwpg,
     nix_cppunit,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Library providing ability to interpret and import visio diagrams into various applications',

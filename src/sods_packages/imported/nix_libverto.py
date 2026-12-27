@@ -6,7 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libevent import nix_libevent
 from sods_packages.imported.nix_libev import nix_libev
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 
 nix_libverto = package(
   name='libverto',
@@ -23,7 +23,7 @@ nix_libverto = package(
   inputs=(
     nix_libevent,
     nix_libev,
-    nix_glib_2_90_1,
+    nix_glib,
   ),
   impure_host_toolchain=True,
   synopsis='Asynchronous event loop abstraction library',

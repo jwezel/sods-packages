@@ -34,7 +34,7 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_bash_completion import nix_bash_completion
 from sods_packages.imported.nix_zfs import nix_zfs
 from sods_packages.imported.nix_lvm2 import nix_lvm2
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_acl import nix_acl
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
 
@@ -83,7 +83,7 @@ nix_libvirt = package(
     nix_bash_completion,
     nix_zfs,
     nix_lvm2,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_acl,
     nix_libtasn1,
   ),
