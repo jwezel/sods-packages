@@ -1,0 +1,51 @@
+{
+  "attr": "me3",
+  "error": "me3: missing source metadata",
+  "metadata": {
+    "attr": "me3",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/f7lykz0h1861idkgl5lsd78vyr1zizrz-me3-0.13.0.drv": {
+        "attr": "me3",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Framework for modding and instrumenting games.",
+        "doCheck": false,
+        "drvPath": "/nix/store/f7lykz0h1861idkgl5lsd78vyr1zizrz-me3-0.13.0.drv",
+        "homepage": "https://github.com/garyttierney/me3",
+        "license": "MIT",
+        "name": "me3-0.13.0",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "me3",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "0.13.0"
+      }
+    },
+    "description": "Framework for modding and instrumenting games.",
+    "doCheck": false,
+    "drvPath": "/nix/store/f7lykz0h1861idkgl5lsd78vyr1zizrz-me3-0.13.0.drv",
+    "homepage": "https://github.com/garyttierney/me3",
+    "license": "MIT",
+    "name": "me3-0.13.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "me3",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "0.13.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

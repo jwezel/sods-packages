@@ -16339,12 +16339,27 @@ from sods_packages.imported.nix_mdp import nix_mdp
 from sods_packages.imported.nix_mdq import nix_mdq
 from sods_packages.imported.nix_mdr import nix_mdr
 from sods_packages.imported.nix_mdschema import nix_mdschema
+from sods_packages.imported.nix_mdserve import nix_mdserve
+from sods_packages.imported.nix_mdsf import nix_mdsf
+from sods_packages.imported.nix_mdsh import nix_mdsh
+from sods_packages.imported.nix_mdslides import nix_mdslides
+from sods_packages.imported.nix_mdterm import nix_mdterm
+from sods_packages.imported.nix_mdtsql import nix_mdtsql
 from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_mdwatch import nix_mdwatch
 from sods_packages.imported.nix_mdx import nix_mdx
 from sods_packages.imported.nix_mdx_breakless_lists import nix_mdx_breakless_lists
+from sods_packages.imported.nix_mdx_language_server import nix_mdx_language_server
 from sods_packages.imported.nix_mdx_truly_sane_lists import nix_mdx_truly_sane_lists
+from sods_packages.imported.nix_mdzk import nix_mdzk
+from sods_packages.imported.nix_me_cleaner import nix_me_cleaner
+from sods_packages.imported.nix_mealie import nix_mealie
+from sods_packages.imported.nix_measureme import nix_measureme
 from sods_packages.imported.nix_mecab import nix_mecab
+from sods_packages.imported.nix_med import nix_med
 from sods_packages.imported.nix_medfile import nix_medfile
+from sods_packages.imported.nix_media_downloader import nix_media_downloader
+from sods_packages.imported.nix_media_player_info import nix_media_player_info
 from sods_packages.imported.nix_media_kit import nix_media_kit
 from sods_packages.imported.nix_media_kit_1_1_11 import nix_media_kit_1_1_11
 from sods_packages.imported.nix_media_kit_1_2_0 import nix_media_kit_1_2_0
@@ -16354,6 +16369,11 @@ from sods_packages.imported.nix_media_kit_libs_linux import nix_media_kit_libs_l
 from sods_packages.imported.nix_media_kit_libs_linux_1_2_1 import nix_media_kit_libs_linux_1_2_1
 from sods_packages.imported.nix_media_kit_libs_linux_1_2_1_LdNrSRgM import nix_media_kit_libs_linux_1_2_1_LdNrSRgM
 from sods_packages.imported.nix_media_kit_video import nix_media_kit_video
+from sods_packages.imported.nix_mediaelch import nix_mediaelch
+from sods_packages.imported.nix_mediafire_rs import nix_mediafire_rs
+from sods_packages.imported.nix_mediagoblin import nix_mediagoblin
+from sods_packages.imported.nix_mediaharbor import nix_mediaharbor
+from sods_packages.imported.nix_mediainfo import nix_mediainfo
 from sods_packages.imported.nix_mediastreamer2 import nix_mediastreamer2
 from sods_packages.imported.nix_megaparsec import nix_megaparsec
 from sods_packages.imported.nix_melange import nix_melange
@@ -35565,12 +35585,27 @@ PACKAGES: Map[str, Package] = Map([
   ('mdq', nix_mdq),
   ('mdr', nix_mdr),
   ('mdschema', nix_mdschema),
+  ('mdserve', nix_mdserve),
+  ('mdsf', nix_mdsf),
+  ('mdsh', nix_mdsh),
+  ('mdslides', nix_mdslides),
+  ('mdterm', nix_mdterm),
+  ('mdtsql', nix_mdtsql),
   ('mdurl', nix_mdurl),
+  ('mdwatch', nix_mdwatch),
   ('mdx', nix_mdx),
   ('mdx-breakless-lists', nix_mdx_breakless_lists),
+  ('mdx-language-server', nix_mdx_language_server),
   ('mdx-truly-sane-lists', nix_mdx_truly_sane_lists),
+  ('mdzk', nix_mdzk),
+  ('me_cleaner', nix_me_cleaner),
+  ('mealie', nix_mealie),
+  ('measureme', nix_measureme),
   ('mecab', nix_mecab),
+  ('med', nix_med),
   ('medfile', nix_medfile),
+  ('media-downloader', nix_media_downloader),
+  ('media-player-info', nix_media_player_info),
   ('media_kit', nix_media_kit),
   ('media_kit-1.1.11', nix_media_kit_1_1_11),
   ('media_kit-1.2.0', nix_media_kit_1_2_0),
@@ -35580,6 +35615,11 @@ PACKAGES: Map[str, Package] = Map([
   ('media_kit_libs_linux-1.2.1', nix_media_kit_libs_linux_1_2_1),
   ('media_kit_libs_linux-1.2.1-LdNrSRgM', nix_media_kit_libs_linux_1_2_1_LdNrSRgM),
   ('media_kit_video', nix_media_kit_video),
+  ('mediaelch', nix_mediaelch),
+  ('mediafire_rs', nix_mediafire_rs),
+  ('mediagoblin', nix_mediagoblin),
+  ('mediaharbor', nix_mediaharbor),
+  ('mediainfo', nix_mediainfo),
   ('mediastreamer2', nix_mediastreamer2),
   ('megaparsec', nix_megaparsec),
   ('melange', nix_melange),
