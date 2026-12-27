@@ -14628,13 +14628,26 @@ from sods_packages.imported.nix_libqmi_1_38_0 import nix_libqmi_1_38_0
 from sods_packages.imported.nix_libqrtr_glib import nix_libqrtr_glib
 from sods_packages.imported.nix_libqrtr_glib_1_4_0 import nix_libqrtr_glib_1_4_0
 from sods_packages.imported.nix_libqtpas import nix_libqtpas
+from sods_packages.imported.nix_libqxp import nix_libqxp
+from sods_packages.imported.nix_libr3 import nix_libr3
 from sods_packages.imported.nix_librandombytes import nix_librandombytes
 from sods_packages.imported.nix_libraqm import nix_libraqm
 from sods_packages.imported.nix_librashader import nix_librashader
+from sods_packages.imported.nix_libraspberrypi import nix_libraspberrypi
+from sods_packages.imported.nix_librasterlite2 import nix_librasterlite2
+from sods_packages.imported.nix_libratbag import nix_libratbag
 from sods_packages.imported.nix_libraw import nix_libraw
 from sods_packages.imported.nix_libraw1394 import nix_libraw1394
+from sods_packages.imported.nix_librclone import nix_librclone
+from sods_packages.imported.nix_librda import nix_librda
 from sods_packages.imported.nix_librdata import nix_librdata
 from sods_packages.imported.nix_libre import nix_libre
+from sods_packages.imported.nix_libre_baskerville import nix_libre_baskerville
+from sods_packages.imported.nix_libre_bodoni import nix_libre_bodoni
+from sods_packages.imported.nix_libre_caslon import nix_libre_caslon
+from sods_packages.imported.nix_libre_franklin import nix_libre_franklin
+from sods_packages.imported.nix_libre_graph_api_cpp_qt_client import nix_libre_graph_api_cpp_qt_client
+from sods_packages.imported.nix_librealsense import nix_librealsense
 from sods_packages.imported.nix_librecast import nix_librecast
 from sods_packages.imported.nix_librem import nix_librem
 from sods_packages.imported.nix_libreoffice import nix_libreoffice
@@ -32407,13 +32420,26 @@ PACKAGES: Map[str, Package] = Map([
   ('libqrtr-glib', nix_libqrtr_glib),
   ('libqrtr-glib-1.4.0', nix_libqrtr_glib_1_4_0),
   ('libqtpas', nix_libqtpas),
+  ('libqxp', nix_libqxp),
+  ('libr3', nix_libr3),
   ('librandombytes', nix_librandombytes),
   ('libraqm', nix_libraqm),
   ('librashader', nix_librashader),
+  ('libraspberrypi', nix_libraspberrypi),
+  ('librasterlite2', nix_librasterlite2),
+  ('libratbag', nix_libratbag),
   ('libraw', nix_libraw),
   ('libraw1394', nix_libraw1394),
+  ('librclone', nix_librclone),
+  ('librda', nix_librda),
   ('librdata', nix_librdata),
   ('libre', nix_libre),
+  ('libre-baskerville', nix_libre_baskerville),
+  ('libre-bodoni', nix_libre_bodoni),
+  ('libre-caslon', nix_libre_caslon),
+  ('libre-franklin', nix_libre_franklin),
+  ('libre-graph-api-cpp-qt-client', nix_libre_graph_api_cpp_qt_client),
+  ('librealsense', nix_librealsense),
   ('librecast', nix_librecast),
   ('librem', nix_librem),
   ('libreoffice', nix_libreoffice),

@@ -12,7 +12,7 @@ nix_libraw1394 = package(
     name='libraw1394-2.1.2.tar.gz',
     sha256='0z5md84941ky5l7afayx2z6j0sk0mildxbjajq6niznd44ky7i6x',
     url='https://cdn.kernel.org/pub/linux/libs/ieee1394/libraw1394-2.1.2.tar.gz',
-    urls=('http://linux-kernel.uio.no/pub/linux/libs/ieee1394/libraw1394-2.1.2.tar.gz',),
+    urls=('http://linux-kernel.uio.no/pub/linux/libs/ieee1394/libraw1394-2.1.2.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.kernel.org/pub/linux/libs/ieee1394/libraw1394-2.1.2.tar.gz'),
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),

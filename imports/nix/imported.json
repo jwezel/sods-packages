@@ -89780,47 +89780,125 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libqtpas"
   },
+  "libqxp": {
+    "attr": "libqxp",
+    "module": "nix_libqxp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libqxp"
+  },
+  "libr3": {
+    "attr": "libr3",
+    "module": "nix_libr3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libr3"
+  },
   "librandombytes": {
-    "attr": "dependency:/nix/store/vwgnxwhwz7rsimg1i4li6zyn3gq68zzx-librandombytes-20240318.drv",
+    "attr": "librandombytes",
     "module": "nix_librandombytes",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librandombytes"
   },
   "libraqm": {
-    "attr": "dependency:/nix/store/r41jv7isbla1x97578xjxr7lyylmxjlg-libraqm-0.11.0.drv",
+    "attr": "libraqm",
     "module": "nix_libraqm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libraqm"
   },
   "librashader": {
-    "attr": "dependency:/nix/store/ka26s6skmldy2rb873pwjv8dzihc3il5-librashader-0.12.1.drv",
+    "attr": "librashader",
     "module": "nix_librashader",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librashader"
   },
+  "libraspberrypi": {
+    "attr": "libraspberrypi",
+    "module": "nix_libraspberrypi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libraspberrypi"
+  },
+  "librasterlite2": {
+    "attr": "librasterlite2",
+    "module": "nix_librasterlite2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librasterlite2"
+  },
+  "libratbag": {
+    "attr": "libratbag",
+    "module": "nix_libratbag",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libratbag"
+  },
   "libraw": {
-    "attr": "dependency:/nix/store/zy2aa4g0z8g37c2fvhf7xnxiybmyzmlq-libraw-0.22.3.drv",
+    "attr": "libraw",
     "module": "nix_libraw",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libraw"
   },
   "libraw1394": {
-    "attr": "dependency:/nix/store/21yhxa663z1mvcklhvnx0yip0mf3wb2n-libraw1394-2.1.2.drv",
+    "attr": "libraw1394",
     "module": "nix_libraw1394",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libraw1394"
   },
+  "librclone": {
+    "attr": "librclone",
+    "module": "nix_librclone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librclone"
+  },
+  "librda": {
+    "attr": "librda",
+    "module": "nix_librda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librda"
+  },
   "librdata": {
-    "attr": "dependency:/nix/store/c0qw4xhp3kpryvkd2y3l2z8yk9nsbi8w-librdata-0-unstable-2023-10-03.drv",
+    "attr": "librdata",
     "module": "nix_librdata",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librdata"
   },
   "libre": {
-    "attr": "dependency:/nix/store/mdpzfyda9mpx9q8kswswfzsamcjqgmm5-libre-4.11.0.drv",
+    "attr": "libre",
     "module": "nix_libre",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libre"
+  },
+  "libre-baskerville": {
+    "attr": "libre-baskerville",
+    "module": "nix_libre_baskerville",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libre_baskerville"
+  },
+  "libre-bodoni": {
+    "attr": "libre-bodoni",
+    "module": "nix_libre_bodoni",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libre_bodoni"
+  },
+  "libre-caslon": {
+    "attr": "libre-caslon",
+    "module": "nix_libre_caslon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libre_caslon"
+  },
+  "libre-franklin": {
+    "attr": "libre-franklin",
+    "module": "nix_libre_franklin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libre_franklin"
+  },
+  "libre-graph-api-cpp-qt-client": {
+    "attr": "libre-graph-api-cpp-qt-client",
+    "module": "nix_libre_graph_api_cpp_qt_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libre_graph_api_cpp_qt_client"
+  },
+  "librealsense": {
+    "attr": "librealsense",
+    "module": "nix_librealsense",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librealsense"
   },
   "librecast": {
     "attr": "dependency:/nix/store/68mqhfc544ab1kf4qhyp7l2k7pbx4p5b-librecast-0.11.2.drv",
@@ -100638,6 +100716,9 @@
     "variable": "nix_rapidjson"
   },
   "raptor2": {
+    "aliases": [
+      "librdf_raptor2"
+    ],
     "attr": "dependency:/nix/store/1y3lwg5gc8jyi5hvr5lwr1ak42dhlgc2-raptor2-2.0.16.drv",
     "module": "nix_raptor2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -100662,6 +100743,9 @@
     "variable": "nix_raspberrypi_firmware"
   },
   "rasqal": {
+    "aliases": [
+      "librdf_rasqal"
+    ],
     "attr": "dependency:/nix/store/98c113d4jfah8djd2asr1g1ngszagfp4-rasqal-0.9.33.drv",
     "module": "nix_rasqal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -100848,6 +100932,9 @@
     "variable": "nix_redis"
   },
   "redland": {
+    "aliases": [
+      "librdf_redland"
+    ],
     "attr": "dependency:/nix/store/8ph2668bxiy99g13d2d8mg8z46qi15fy-redland-1.0.17.drv",
     "module": "nix_redland",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
