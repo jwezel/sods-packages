@@ -54606,6 +54606,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_file_picker_11_0_3"
   },
+  "file_picker-12.3.0": {
+    "attr": "dependency:/nix/store/a5k41ljhv0h56m1wlxj6fbk12gb0gvhk-file_picker-12.3.0.drv",
+    "module": "nix_file_picker_12_3_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_file_picker_12_3_0"
+  },
   "filebeat": {
     "aliases": [
       "filebeat7",
@@ -56159,6 +56165,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flutter_secure_storage_linux_1_2_1"
   },
+  "flutter-secure-storage-linux-3.0.3": {
+    "attr": "dependency:/nix/store/i6yi0fxr6dazwhlx621daf0b1imv5i8x-flutter-secure-storage-linux-3.0.3.drv",
+    "module": "nix_flutter_secure_storage_linux_3_0_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flutter_secure_storage_linux_3_0_3"
+  },
   "flutter-wrapped": {
     "aliases": [
       "flutter329",
@@ -56174,6 +56186,12 @@
     "module": "nix_flutter_wrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flutter_wrapped"
+  },
+  "flutter_discord_rpc_fork": {
+    "attr": "dependency:/nix/store/jai4q3a7xp5d5gcmrzaiahfvqk912lhd-flutter_discord_rpc_fork-1.0.5.drv",
+    "module": "nix_flutter_discord_rpc_fork",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flutter_discord_rpc_fork"
   },
   "flutter_rust_bridge_codegen": {
     "attr": "flutter_rust_bridge_codegen",
@@ -97786,6 +97804,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mako"
   },
+  "mako-1.4.1": {
+    "attr": "dependency:/nix/store/i7xlapab1yyar0ynysy92yms8hbl4bxn-python3.14-mako-1.4.1.drv",
+    "module": "nix_mako_1_4_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mako_1_4_1"
+  },
   "makoureactor": {
     "attr": "makoureactor",
     "module": "nix_makoureactor",
@@ -97828,11 +97852,62 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_malt"
   },
+  "maltego": {
+    "attr": "maltego",
+    "module": "nix_maltego",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maltego"
+  },
+  "malwoverview": {
+    "attr": "malwoverview",
+    "module": "nix_malwoverview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_malwoverview"
+  },
+  "mamba": {
+    "attr": "mamba",
+    "module": "nix_mamba",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mamba"
+  },
+  "mamba-cpp": {
+    "attr": "mamba-cpp",
+    "module": "nix_mamba_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mamba_cpp"
+  },
+  "mame": {
+    "aliases": [
+      "mame-tools"
+    ],
+    "attr": "mame",
+    "module": "nix_mame",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mame"
+  },
   "man-db": {
-    "attr": "dependency:/nix/store/mjy47is7y3blm9nigaczcx8dnbrvcb10-man-db-2.13.1.drv",
+    "attr": "man-db",
     "module": "nix_man_db",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_man_db"
+  },
+  "man-pages": {
+    "attr": "man-pages",
+    "module": "nix_man_pages",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_man_pages"
+  },
+  "man-pages-posix": {
+    "attr": "man-pages-posix",
+    "module": "nix_man_pages_posix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_man_pages_posix"
+  },
+  "managarr": {
+    "attr": "managarr",
+    "module": "nix_managarr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_managarr"
   },
   "managed": {
     "attr": "dependency:/nix/store/a3s7lrbkpsd8mhm3bp2j2xqkjkf8yrvs-managed-1.0.11.drv",
@@ -97840,23 +97915,86 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_managed"
   },
+  "mandelbrot-cli": {
+    "attr": "mandelbrot-cli",
+    "module": "nix_mandelbrot_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mandelbrot_cli"
+  },
+  "mandelbulber": {
+    "attr": "mandelbulber",
+    "module": "nix_mandelbulber",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mandelbulber"
+  },
   "mandoc": {
-    "attr": "dependency:/nix/store/xg3ig94yazr5lqi8kny5kgcxda7ybv9d-mandoc-1.14.6.drv",
+    "attr": "mandoc",
     "module": "nix_mandoc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mandoc"
   },
   "mandown": {
-    "attr": "comic-mandown",
+    "attr": "mandown",
     "module": "nix_mandown",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mandown"
   },
+  "manga-cli": {
+    "attr": "manga-cli",
+    "module": "nix_manga_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_manga_cli"
+  },
+  "manga-tui": {
+    "attr": "manga-tui",
+    "module": "nix_manga_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_manga_tui"
+  },
+  "mangal": {
+    "attr": "mangal",
+    "module": "nix_mangal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mangal"
+  },
+  "mangareader": {
+    "attr": "mangareader",
+    "module": "nix_mangareader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mangareader"
+  },
+  "mangayomi": {
+    "attr": "mangayomi",
+    "module": "nix_mangayomi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mangayomi"
+  },
+  "mangl": {
+    "attr": "mangl",
+    "module": "nix_mangl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mangl"
+  },
+  "mango": {
+    "aliases": [
+      "mangowc"
+    ],
+    "attr": "mango",
+    "module": "nix_mango",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mango"
+  },
   "mangohud": {
-    "attr": "dependency:/nix/store/slim0kfl4cmv0bd8458wb5i6q9lk9wcx-mangohud-0.8.4.drv",
+    "attr": "mangohud",
     "module": "nix_mangohud",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mangohud"
+  },
+  "mangojuice": {
+    "attr": "mangojuice",
+    "module": "nix_mangojuice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mangojuice"
   },
   "manifold": {
     "attr": "dependency:/nix/store/4vs48z81x92gy6c96g7rrng6187vcd7x-manifold-3.5.5.drv",
@@ -98242,6 +98380,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_media_kit_1_2_0"
   },
+  "media_kit-1.2.2": {
+    "attr": "dependency:/nix/store/f926d1qcl3z74k6zvhk5d9xi3mw5rqdy-media_kit-1.2.2.drv",
+    "module": "nix_media_kit_1_2_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_media_kit_1_2_2"
+  },
   "media_kit-1.2.6": {
     "attr": "dependency:/nix/store/050yangsj0grrmg2n3vw3zlvvj5aq35p-media_kit-1.2.6.drv",
     "module": "nix_media_kit_1_2_6",
@@ -98259,6 +98403,12 @@
     "module": "nix_media_kit_libs_linux_1_2_1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_media_kit_libs_linux_1_2_1"
+  },
+  "media_kit_libs_linux-1.2.1-LdNrSRgM": {
+    "attr": "dependency:/nix/store/w467bik1wwzshprya9h6iva82wvbv459-media_kit_libs_linux-1.2.1.drv",
+    "module": "nix_media_kit_libs_linux_1_2_1_LdNrSRgM",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_media_kit_libs_linux_1_2_1_LdNrSRgM"
   },
   "media_kit_video": {
     "attr": "dependency:/nix/store/z6vaxpyzpqy1xq2jk7bwz933fcfw82g6-media_kit_video-2.0.1.drv",
@@ -108193,6 +108343,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rust_lib_localsend_app"
   },
+  "rust_lib_mangayomi": {
+    "attr": "dependency:/nix/store/61v2ga6n11cc6l1qkgmz5glmy42f2mgb-rust_lib_mangayomi-0.0.1.drv",
+    "module": "nix_rust_lib_mangayomi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_lib_mangayomi"
+  },
   "rustc": {
     "attr": "dependency:/nix/store/iiq2wh0s6sx0ls83ynxii5kavdpclkha-rustc-wrapper-1.99.1.drv",
     "module": "nix_rustc",
@@ -108396,6 +108552,12 @@
     "module": "nix_scdoc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scdoc"
+  },
+  "scenefx": {
+    "attr": "dependency:/nix/store/hdrndksiz2vcgnmk7h2l5nf6j3zdds9a-scenefx-0.5.drv",
+    "module": "nix_scenefx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scenefx"
   },
   "schema": {
     "attr": "dependency:/nix/store/rk8xgsfn1c3cln5ncbn78sq0z1dpr6ky-python3.14-schema-0.7.8.drv",
@@ -113526,6 +113688,12 @@
     "module": "nix_volume_controller",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_volume_controller"
+  },
+  "volume_controller-3.7.1": {
+    "attr": "dependency:/nix/store/w81rbk2c8a862y1v67ny1jvg76s018sh-volume_controller-3.7.1.drv",
+    "module": "nix_volume_controller_3_7_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_volume_controller_3_7_1"
   },
   "volume_key": {
     "attr": "dependency:/nix/store/dbhbjbj8n4jmlg60kaxffa8scjfv3mkv-volume_key-0.3.11.drv",

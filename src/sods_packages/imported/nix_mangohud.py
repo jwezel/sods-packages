@@ -13,7 +13,7 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_glfw import nix_glfw
 from sods_packages.imported.nix_glslang import nix_glslang
-from sods_packages.imported.nix_mako import nix_mako
+from sods_packages.imported.nix_mako_1_4_1 import nix_mako_1_4_1
 from sods_packages.imported.nix_unzip import nix_unzip
 from sods_packages.imported.nix_spdlog import nix_spdlog
 
@@ -42,7 +42,7 @@ nix_mangohud = package(
     nix_dbus,
     nix_glfw,
     nix_glslang,
-    nix_mako,
+    nix_mako_1_4_1,
     nix_unzip,
     nix_spdlog,
   ),

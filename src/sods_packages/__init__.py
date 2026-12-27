@@ -8949,6 +8949,7 @@ from sods_packages.imported.nix_file_roller import nix_file_roller
 from sods_packages.imported.nix_file_picker import nix_file_picker
 from sods_packages.imported.nix_file_picker_10_3_10 import nix_file_picker_10_3_10
 from sods_packages.imported.nix_file_picker_11_0_3 import nix_file_picker_11_0_3
+from sods_packages.imported.nix_file_picker_12_3_0 import nix_file_picker_12_3_0
 from sods_packages.imported.nix_filebeat import nix_filebeat
 from sods_packages.imported.nix_filebench import nix_filebench
 from sods_packages.imported.nix_filebot import nix_filebot
@@ -9197,7 +9198,9 @@ from sods_packages.imported.nix_fluidd import nix_fluidd
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
 from sods_packages.imported.nix_flutter_secure_storage_linux import nix_flutter_secure_storage_linux
 from sods_packages.imported.nix_flutter_secure_storage_linux_1_2_1 import nix_flutter_secure_storage_linux_1_2_1
+from sods_packages.imported.nix_flutter_secure_storage_linux_3_0_3 import nix_flutter_secure_storage_linux_3_0_3
 from sods_packages.imported.nix_flutter_wrapped import nix_flutter_wrapped
+from sods_packages.imported.nix_flutter_discord_rpc_fork import nix_flutter_discord_rpc_fork
 from sods_packages.imported.nix_flutter_rust_bridge_codegen import nix_flutter_rust_bridge_codegen
 from sods_packages.imported.nix_flutter_volume_controller import nix_flutter_volume_controller
 from sods_packages.imported.nix_fluux_messenger import nix_fluux_messenger
@@ -15901,6 +15904,7 @@ from sods_packages.imported.nix_makerpm import nix_makerpm
 from sods_packages.imported.nix_makeself import nix_makeself
 from sods_packages.imported.nix_makima import nix_makima
 from sods_packages.imported.nix_mako import nix_mako
+from sods_packages.imported.nix_mako_1_4_1 import nix_mako_1_4_1
 from sods_packages.imported.nix_makoureactor import nix_makoureactor
 from sods_packages.imported.nix_malcontent import nix_malcontent
 from sods_packages.imported.nix_malcontent_ui import nix_malcontent_ui
@@ -15908,11 +15912,29 @@ from sods_packages.imported.nix_maliit_framework import nix_maliit_framework
 from sods_packages.imported.nix_maliit_keyboard import nix_maliit_keyboard
 from sods_packages.imported.nix_maloader import nix_maloader
 from sods_packages.imported.nix_malt import nix_malt
+from sods_packages.imported.nix_maltego import nix_maltego
+from sods_packages.imported.nix_malwoverview import nix_malwoverview
+from sods_packages.imported.nix_mamba import nix_mamba
+from sods_packages.imported.nix_mamba_cpp import nix_mamba_cpp
+from sods_packages.imported.nix_mame import nix_mame
 from sods_packages.imported.nix_man_db import nix_man_db
+from sods_packages.imported.nix_man_pages import nix_man_pages
+from sods_packages.imported.nix_man_pages_posix import nix_man_pages_posix
+from sods_packages.imported.nix_managarr import nix_managarr
 from sods_packages.imported.nix_managed import nix_managed
+from sods_packages.imported.nix_mandelbrot_cli import nix_mandelbrot_cli
+from sods_packages.imported.nix_mandelbulber import nix_mandelbulber
 from sods_packages.imported.nix_mandoc import nix_mandoc
 from sods_packages.imported.nix_mandown import nix_mandown
+from sods_packages.imported.nix_manga_cli import nix_manga_cli
+from sods_packages.imported.nix_manga_tui import nix_manga_tui
+from sods_packages.imported.nix_mangal import nix_mangal
+from sods_packages.imported.nix_mangareader import nix_mangareader
+from sods_packages.imported.nix_mangayomi import nix_mangayomi
+from sods_packages.imported.nix_mangl import nix_mangl
+from sods_packages.imported.nix_mango import nix_mango
 from sods_packages.imported.nix_mangohud import nix_mangohud
+from sods_packages.imported.nix_mangojuice import nix_mangojuice
 from sods_packages.imported.nix_manifold import nix_manifold
 from sods_packages.imported.nix_manuel import nix_manuel
 from sods_packages.imported.nix_marathon import nix_marathon
@@ -15976,9 +15998,11 @@ from sods_packages.imported.nix_medfile import nix_medfile
 from sods_packages.imported.nix_media_kit import nix_media_kit
 from sods_packages.imported.nix_media_kit_1_1_11 import nix_media_kit_1_1_11
 from sods_packages.imported.nix_media_kit_1_2_0 import nix_media_kit_1_2_0
+from sods_packages.imported.nix_media_kit_1_2_2 import nix_media_kit_1_2_2
 from sods_packages.imported.nix_media_kit_1_2_6 import nix_media_kit_1_2_6
 from sods_packages.imported.nix_media_kit_libs_linux import nix_media_kit_libs_linux
 from sods_packages.imported.nix_media_kit_libs_linux_1_2_1 import nix_media_kit_libs_linux_1_2_1
+from sods_packages.imported.nix_media_kit_libs_linux_1_2_1_LdNrSRgM import nix_media_kit_libs_linux_1_2_1_LdNrSRgM
 from sods_packages.imported.nix_media_kit_video import nix_media_kit_video
 from sods_packages.imported.nix_mediastreamer2 import nix_mediastreamer2
 from sods_packages.imported.nix_megaparsec import nix_megaparsec
@@ -17623,6 +17647,7 @@ from sods_packages.imported.nix_rure import nix_rure
 from sods_packages.imported.nix_rust_bindgen_unwrapped import nix_rust_bindgen_unwrapped
 from sods_packages.imported.nix_rust_cbindgen import nix_rust_cbindgen
 from sods_packages.imported.nix_rust_lib_localsend_app import nix_rust_lib_localsend_app
+from sods_packages.imported.nix_rust_lib_mangayomi import nix_rust_lib_mangayomi
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
 from sods_packages.imported.nix_rustc_demangle import nix_rustc_demangle
@@ -17657,6 +17682,7 @@ from sods_packages.imported.nix_scalp import nix_scalp
 from sods_packages.imported.nix_scapy import nix_scapy
 from sods_packages.imported.nix_scas import nix_scas
 from sods_packages.imported.nix_scdoc import nix_scdoc
+from sods_packages.imported.nix_scenefx import nix_scenefx
 from sods_packages.imported.nix_schema import nix_schema
 from sods_packages.imported.nix_scheme_bytestructures import nix_scheme_bytestructures
 from sods_packages.imported.nix_schroedinger import nix_schroedinger
@@ -18508,6 +18534,7 @@ from sods_packages.imported.nix_void import nix_void
 from sods_packages.imported.nix_volk import nix_volk
 from sods_packages.imported.nix_volk_3_2_0 import nix_volk_3_2_0
 from sods_packages.imported.nix_volume_controller import nix_volume_controller
+from sods_packages.imported.nix_volume_controller_3_7_1 import nix_volume_controller_3_7_1
 from sods_packages.imported.nix_volume_key import nix_volume_key
 from sods_packages.imported.nix_voluptuous import nix_voluptuous
 from sods_packages.imported.nix_voms import nix_voms
@@ -27782,6 +27809,7 @@ PACKAGES: Map[str, Package] = Map([
   ('file_picker', nix_file_picker),
   ('file_picker-10.3.10', nix_file_picker_10_3_10),
   ('file_picker-11.0.3', nix_file_picker_11_0_3),
+  ('file_picker-12.3.0', nix_file_picker_12_3_0),
   ('filebeat', nix_filebeat),
   ('filebench', nix_filebench),
   ('filebot', nix_filebot),
@@ -28030,7 +28058,9 @@ PACKAGES: Map[str, Package] = Map([
   ('fluidsynth', nix_fluidsynth),
   ('flutter-secure-storage-linux', nix_flutter_secure_storage_linux),
   ('flutter-secure-storage-linux-1.2.1', nix_flutter_secure_storage_linux_1_2_1),
+  ('flutter-secure-storage-linux-3.0.3', nix_flutter_secure_storage_linux_3_0_3),
   ('flutter-wrapped', nix_flutter_wrapped),
+  ('flutter_discord_rpc_fork', nix_flutter_discord_rpc_fork),
   ('flutter_rust_bridge_codegen', nix_flutter_rust_bridge_codegen),
   ('flutter_volume_controller', nix_flutter_volume_controller),
   ('fluux-messenger', nix_fluux_messenger),
@@ -34734,6 +34764,7 @@ PACKAGES: Map[str, Package] = Map([
   ('makeself', nix_makeself),
   ('makima', nix_makima),
   ('mako', nix_mako),
+  ('mako-1.4.1', nix_mako_1_4_1),
   ('makoureactor', nix_makoureactor),
   ('malcontent', nix_malcontent),
   ('malcontent-ui', nix_malcontent_ui),
@@ -34741,11 +34772,29 @@ PACKAGES: Map[str, Package] = Map([
   ('maliit-keyboard', nix_maliit_keyboard),
   ('maloader', nix_maloader),
   ('malt', nix_malt),
+  ('maltego', nix_maltego),
+  ('malwoverview', nix_malwoverview),
+  ('mamba', nix_mamba),
+  ('mamba-cpp', nix_mamba_cpp),
+  ('mame', nix_mame),
   ('man-db', nix_man_db),
+  ('man-pages', nix_man_pages),
+  ('man-pages-posix', nix_man_pages_posix),
+  ('managarr', nix_managarr),
   ('managed', nix_managed),
+  ('mandelbrot-cli', nix_mandelbrot_cli),
+  ('mandelbulber', nix_mandelbulber),
   ('mandoc', nix_mandoc),
   ('mandown', nix_mandown),
+  ('manga-cli', nix_manga_cli),
+  ('manga-tui', nix_manga_tui),
+  ('mangal', nix_mangal),
+  ('mangareader', nix_mangareader),
+  ('mangayomi', nix_mangayomi),
+  ('mangl', nix_mangl),
+  ('mango', nix_mango),
   ('mangohud', nix_mangohud),
+  ('mangojuice', nix_mangojuice),
   ('manifold', nix_manifold),
   ('manuel', nix_manuel),
   ('marathon', nix_marathon),
@@ -34809,9 +34858,11 @@ PACKAGES: Map[str, Package] = Map([
   ('media_kit', nix_media_kit),
   ('media_kit-1.1.11', nix_media_kit_1_1_11),
   ('media_kit-1.2.0', nix_media_kit_1_2_0),
+  ('media_kit-1.2.2', nix_media_kit_1_2_2),
   ('media_kit-1.2.6', nix_media_kit_1_2_6),
   ('media_kit_libs_linux', nix_media_kit_libs_linux),
   ('media_kit_libs_linux-1.2.1', nix_media_kit_libs_linux_1_2_1),
+  ('media_kit_libs_linux-1.2.1-LdNrSRgM', nix_media_kit_libs_linux_1_2_1_LdNrSRgM),
   ('media_kit_video', nix_media_kit_video),
   ('mediastreamer2', nix_mediastreamer2),
   ('megaparsec', nix_megaparsec),
@@ -36456,6 +36507,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rust-bindgen-unwrapped', nix_rust_bindgen_unwrapped),
   ('rust-cbindgen', nix_rust_cbindgen),
   ('rust_lib_localsend_app', nix_rust_lib_localsend_app),
+  ('rust_lib_mangayomi', nix_rust_lib_mangayomi),
   ('rustc', nix_rustc),
   ('rustc-bootstrap', nix_rustc_bootstrap),
   ('rustc-demangle', nix_rustc_demangle),
@@ -36490,6 +36542,7 @@ PACKAGES: Map[str, Package] = Map([
   ('scapy', nix_scapy),
   ('scas', nix_scas),
   ('scdoc', nix_scdoc),
+  ('scenefx', nix_scenefx),
   ('schema', nix_schema),
   ('scheme-bytestructures', nix_scheme_bytestructures),
   ('schroedinger', nix_schroedinger),
@@ -37341,6 +37394,7 @@ PACKAGES: Map[str, Package] = Map([
   ('volk', nix_volk),
   ('volk-3.2.0', nix_volk_3_2_0),
   ('volume_controller', nix_volume_controller),
+  ('volume_controller-3.7.1', nix_volume_controller_3_7_1),
   ('volume_key', nix_volume_key),
   ('voluptuous', nix_voluptuous),
   ('voms', nix_voms),
