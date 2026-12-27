@@ -5717,6 +5717,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Mail_IMAPClient"
   },
+  "MailHog": {
+    "attr": "mailhog",
+    "module": "nix_MailHog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_MailHog"
+  },
   "MailKit": {
     "attr": "dependency:/nix/store/aq4zhji578jx0fqksyjs6b2rvlpj9pdb-MailKit-5.1.0.drv",
     "module": "nix_MailKit",
@@ -75442,6 +75448,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_icu4c_73_2"
   },
+  "icu4c-74.2": {
+    "attr": "dependency:/nix/store/73rmjidmkl742qp4px4b948kayhphh7a-icu4c-74.2.drv",
+    "module": "nix_icu4c_74_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_icu4c_74_2"
+  },
   "icu4c-77.1": {
     "attr": "dependency:/nix/store/waacmqyzlkrcks6iwkln5hyhdj05qcg2-icu4c-77.1.drv",
     "module": "nix_icu4c_77_1",
@@ -97555,11 +97567,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_maiko"
   },
+  "mail-tlsa-check-exporter": {
+    "attr": "mail-tlsa-check-exporter",
+    "module": "nix_mail_tlsa_check_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mail_tlsa_check_exporter"
+  },
+  "mailcap": {
+    "attr": "mailcap",
+    "module": "nix_mailcap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailcap"
+  },
+  "mailcatcher": {
+    "attr": "mailcatcher",
+    "module": "nix_mailcatcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailcatcher"
+  },
+  "mailcheck": {
+    "attr": "mailcheck",
+    "module": "nix_mailcheck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailcheck"
+  },
+  "mailcraft": {
+    "attr": "mailcraft",
+    "module": "nix_mailcraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailcraft"
+  },
+  "maildir-rank-addr": {
+    "attr": "maildir-rank-addr",
+    "module": "nix_maildir_rank_addr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maildir_rank_addr"
+  },
+  "maildrop": {
+    "attr": "maildrop",
+    "module": "nix_maildrop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maildrop"
+  },
+  "mailman": {
+    "attr": "mailman",
+    "module": "nix_mailman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailman"
+  },
+  "mailman-hyperkitty": {
+    "attr": "mailman-hyperkitty",
+    "module": "nix_mailman_hyperkitty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailman_hyperkitty"
+  },
+  "mailman_web": {
+    "attr": "mailman-web",
+    "module": "nix_mailman_web",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailman_web"
+  },
+  "mailmerge": {
+    "attr": "mailmerge",
+    "module": "nix_mailmerge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailmerge"
+  },
+  "mailpit": {
+    "attr": "mailpit",
+    "module": "nix_mailpit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailpit"
+  },
+  "mailsend": {
+    "attr": "mailsend",
+    "module": "nix_mailsend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailsend"
+  },
+  "mailspring": {
+    "attr": "mailspring",
+    "module": "nix_mailspring",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailspring"
+  },
+  "mailsy": {
+    "attr": "mailsy",
+    "module": "nix_mailsy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailsy"
+  },
+  "mailutils": {
+    "attr": "mailutils",
+    "module": "nix_mailutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailutils"
+  },
+  "maim": {
+    "attr": "maim",
+    "module": "nix_maim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maim"
+  },
   "mainland-pretty": {
     "attr": "dependency:/nix/store/9d0gafkqn31y01ngw49m1f7krgyl5cjz-mainland-pretty-0.7.1.1.drv",
     "module": "nix_mainland_pretty",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mainland_pretty"
+  },
+  "mainsail": {
+    "attr": "mainsail",
+    "module": "nix_mainsail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mainsail"
+  },
+  "maintainerr": {
+    "attr": "maintainerr",
+    "module": "nix_maintainerr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maintainerr"
+  },
+  "mairix": {
+    "attr": "mairix",
+    "module": "nix_mairix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mairix"
+  },
+  "maizzle": {
+    "attr": "maizzle",
+    "module": "nix_maizzle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maizzle"
+  },
+  "majima": {
+    "attr": "majima",
+    "module": "nix_majima",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_majima"
+  },
+  "major-mono-display": {
+    "attr": "major-mono-display",
+    "module": "nix_major_mono_display",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_major_mono_display"
   },
   "mako": {
     "attr": "dependency:/nix/store/i7xlapab1yyar0ynysy92yms8hbl4bxn-python3.14-mako-1.4.1.drv",
@@ -109063,6 +109213,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_slirp4netns"
   },
+  "slop": {
+    "attr": "dependency:/nix/store/ha146a6ii0p62slhh72srn2nsxnzkbv3-slop-7.7.drv",
+    "module": "nix_slop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_slop"
+  },
   "small": {
     "attr": "dependency:/nix/store/bc7zzy388labqmnnpcc1yw7q6l31kwy6-small-0.2.2.drv",
     "module": "nix_small",
@@ -109866,6 +110022,12 @@
     "module": "nix_stack_data",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_stack_data"
+  },
+  "stage0-posix-1.9.1-source": {
+    "attr": "make-minimal-bootstrap-sources",
+    "module": "nix_stage0_posix_1_9_1_source",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stage0_posix_1_9_1_source"
   },
   "stanc": {
     "attr": "dependency:/nix/store/yca1h35pw0dkn8ndmk8p1xm4jvr9qj94-ocaml5.5.2-stanc-2.40.0.drv",

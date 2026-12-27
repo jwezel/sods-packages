@@ -954,6 +954,7 @@ from sods_packages.imported.nix_MacBundle import nix_MacBundle
 from sods_packages.imported.nix_Mail_AuthenticationResults import nix_Mail_AuthenticationResults
 from sods_packages.imported.nix_Mail_DKIM import nix_Mail_DKIM
 from sods_packages.imported.nix_Mail_IMAPClient import nix_Mail_IMAPClient
+from sods_packages.imported.nix_MailHog import nix_MailHog
 from sods_packages.imported.nix_MailKit import nix_MailKit
 from sods_packages.imported.nix_MailKit_4_16_0 import nix_MailKit_4_16_0
 from sods_packages.imported.nix_MailKit_5_0_0 import nix_MailKit_5_0_0
@@ -12304,6 +12305,7 @@ from sods_packages.imported.nix_ictree import nix_ictree
 from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_icu4c_63_1 import nix_icu4c_63_1
 from sods_packages.imported.nix_icu4c_73_2 import nix_icu4c_73_2
+from sods_packages.imported.nix_icu4c_74_2 import nix_icu4c_74_2
 from sods_packages.imported.nix_icu4c_77_1 import nix_icu4c_77_1
 from sods_packages.imported.nix_id import nix_id
 from sods_packages.imported.nix_id3 import nix_id3
@@ -15863,7 +15865,30 @@ from sods_packages.imported.nix_maia3 import nix_maia3
 from sods_packages.imported.nix_maid import nix_maid
 from sods_packages.imported.nix_maigret import nix_maigret
 from sods_packages.imported.nix_maiko import nix_maiko
+from sods_packages.imported.nix_mail_tlsa_check_exporter import nix_mail_tlsa_check_exporter
+from sods_packages.imported.nix_mailcap import nix_mailcap
+from sods_packages.imported.nix_mailcatcher import nix_mailcatcher
+from sods_packages.imported.nix_mailcheck import nix_mailcheck
+from sods_packages.imported.nix_mailcraft import nix_mailcraft
+from sods_packages.imported.nix_maildir_rank_addr import nix_maildir_rank_addr
+from sods_packages.imported.nix_maildrop import nix_maildrop
+from sods_packages.imported.nix_mailman import nix_mailman
+from sods_packages.imported.nix_mailman_hyperkitty import nix_mailman_hyperkitty
+from sods_packages.imported.nix_mailman_web import nix_mailman_web
+from sods_packages.imported.nix_mailmerge import nix_mailmerge
+from sods_packages.imported.nix_mailpit import nix_mailpit
+from sods_packages.imported.nix_mailsend import nix_mailsend
+from sods_packages.imported.nix_mailspring import nix_mailspring
+from sods_packages.imported.nix_mailsy import nix_mailsy
+from sods_packages.imported.nix_mailutils import nix_mailutils
+from sods_packages.imported.nix_maim import nix_maim
 from sods_packages.imported.nix_mainland_pretty import nix_mainland_pretty
+from sods_packages.imported.nix_mainsail import nix_mainsail
+from sods_packages.imported.nix_maintainerr import nix_maintainerr
+from sods_packages.imported.nix_mairix import nix_mairix
+from sods_packages.imported.nix_maizzle import nix_maizzle
+from sods_packages.imported.nix_majima import nix_majima
+from sods_packages.imported.nix_major_mono_display import nix_major_mono_display
 from sods_packages.imported.nix_mako import nix_mako
 from sods_packages.imported.nix_malcontent import nix_malcontent
 from sods_packages.imported.nix_man_db import nix_man_db
@@ -17768,6 +17793,7 @@ from sods_packages.imported.nix_sleqp import nix_sleqp
 from sods_packages.imported.nix_sleuthkit import nix_sleuthkit
 from sods_packages.imported.nix_slip10 import nix_slip10
 from sods_packages.imported.nix_slirp4netns import nix_slirp4netns
+from sods_packages.imported.nix_slop import nix_slop
 from sods_packages.imported.nix_small import nix_small
 from sods_packages.imported.nix_smallcheck import nix_smallcheck
 from sods_packages.imported.nix_smartypants import nix_smartypants
@@ -17902,6 +17928,7 @@ from sods_packages.imported.nix_sse2neon import nix_sse2neon
 from sods_packages.imported.nix_ssl import nix_ssl
 from sods_packages.imported.nix_sssd import nix_sssd
 from sods_packages.imported.nix_stack_data import nix_stack_data
+from sods_packages.imported.nix_stage0_posix_1_9_1_source import nix_stage0_posix_1_9_1_source
 from sods_packages.imported.nix_stanc import nix_stanc
 from sods_packages.imported.nix_standard_aifc import nix_standard_aifc
 from sods_packages.imported.nix_standard_cgi import nix_standard_cgi
@@ -19740,6 +19767,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Mail-AuthenticationResults', nix_Mail_AuthenticationResults),
   ('Mail-DKIM', nix_Mail_DKIM),
   ('Mail-IMAPClient', nix_Mail_IMAPClient),
+  ('MailHog', nix_MailHog),
   ('MailKit', nix_MailKit),
   ('MailKit-4.16.0', nix_MailKit_4_16_0),
   ('MailKit-5.0.0', nix_MailKit_5_0_0),
@@ -31090,6 +31118,7 @@ PACKAGES: Map[str, Package] = Map([
   ('icu4c', nix_icu4c),
   ('icu4c-63.1', nix_icu4c_63_1),
   ('icu4c-73.2', nix_icu4c_73_2),
+  ('icu4c-74.2', nix_icu4c_74_2),
   ('icu4c-77.1', nix_icu4c_77_1),
   ('id', nix_id),
   ('id3', nix_id3),
@@ -34649,7 +34678,30 @@ PACKAGES: Map[str, Package] = Map([
   ('maid', nix_maid),
   ('maigret', nix_maigret),
   ('maiko', nix_maiko),
+  ('mail-tlsa-check-exporter', nix_mail_tlsa_check_exporter),
+  ('mailcap', nix_mailcap),
+  ('mailcatcher', nix_mailcatcher),
+  ('mailcheck', nix_mailcheck),
+  ('mailcraft', nix_mailcraft),
+  ('maildir-rank-addr', nix_maildir_rank_addr),
+  ('maildrop', nix_maildrop),
+  ('mailman', nix_mailman),
+  ('mailman-hyperkitty', nix_mailman_hyperkitty),
+  ('mailman_web', nix_mailman_web),
+  ('mailmerge', nix_mailmerge),
+  ('mailpit', nix_mailpit),
+  ('mailsend', nix_mailsend),
+  ('mailspring', nix_mailspring),
+  ('mailsy', nix_mailsy),
+  ('mailutils', nix_mailutils),
+  ('maim', nix_maim),
   ('mainland-pretty', nix_mainland_pretty),
+  ('mainsail', nix_mainsail),
+  ('maintainerr', nix_maintainerr),
+  ('mairix', nix_mairix),
+  ('maizzle', nix_maizzle),
+  ('majima', nix_majima),
+  ('major-mono-display', nix_major_mono_display),
   ('mako', nix_mako),
   ('malcontent', nix_malcontent),
   ('man-db', nix_man_db),
@@ -36554,6 +36606,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sleuthkit', nix_sleuthkit),
   ('slip10', nix_slip10),
   ('slirp4netns', nix_slirp4netns),
+  ('slop', nix_slop),
   ('small', nix_small),
   ('smallcheck', nix_smallcheck),
   ('smartypants', nix_smartypants),
@@ -36688,6 +36741,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ssl', nix_ssl),
   ('sssd', nix_sssd),
   ('stack-data', nix_stack_data),
+  ('stage0-posix-1.9.1-source', nix_stage0_posix_1_9_1_source),
   ('stanc', nix_stanc),
   ('standard-aifc', nix_standard_aifc),
   ('standard-cgi', nix_standard_cgi),
