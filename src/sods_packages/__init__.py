@@ -6149,6 +6149,7 @@ from sods_packages.imported.nix_coloredlogs import nix_coloredlogs
 from sods_packages.imported.nix_colorful import nix_colorful
 from sods_packages.imported.nix_colorfuldarkglobal6_kde import nix_colorfuldarkglobal6_kde
 from sods_packages.imported.nix_colorgrind import nix_colorgrind
+from sods_packages.imported.nix_colorize import nix_colorize
 from sods_packages.imported.nix_colorized_logs import nix_colorized_logs
 from sods_packages.imported.nix_colorless import nix_colorless
 from sods_packages.imported.nix_colorlog import nix_colorlog
@@ -11938,6 +11939,7 @@ from sods_packages.imported.nix_hostess import nix_hostess
 from sods_packages.imported.nix_hostmux import nix_hostmux
 from sods_packages.imported.nix_hostname import nix_hostname
 from sods_packages.imported.nix_hostname_debian import nix_hostname_debian
+from sods_packages.imported.nix_hosts import nix_hosts
 from sods_packages.imported.nix_hosts_bl import nix_hosts_bl
 from sods_packages.imported.nix_hostsblock import nix_hostsblock
 from sods_packages.imported.nix_hot_resize import nix_hot_resize
@@ -15383,6 +15385,7 @@ from sods_packages.imported.nix_lincity_ng import nix_lincity_ng
 from sods_packages.imported.nix_linden_hill import nix_linden_hill
 from sods_packages.imported.nix_line_awesome import nix_line_awesome
 from sods_packages.imported.nix_linearicons_free import nix_linearicons_free
+from sods_packages.imported.nix_linebreak import nix_linebreak
 from sods_packages.imported.nix_linecast import nix_linecast
 from sods_packages.imported.nix_linenoise import nix_linenoise
 from sods_packages.imported.nix_lineselect import nix_lineselect
@@ -15989,6 +15992,7 @@ from sods_packages.imported.nix_manuskript import nix_manuskript
 from sods_packages.imported.nix_map import nix_map
 from sods_packages.imported.nix_mapcache import nix_mapcache
 from sods_packages.imported.nix_mapcidr import nix_mapcidr
+from sods_packages.imported.nix_maphosts import nix_maphosts
 from sods_packages.imported.nix_mapillary_desktop_uploader import nix_mapillary_desktop_uploader
 from sods_packages.imported.nix_mapillary_tools import nix_mapillary_tools
 from sods_packages.imported.nix_maplestory_cursor import nix_maplestory_cursor
@@ -25200,6 +25204,7 @@ PACKAGES: Map[str, Package] = Map([
   ('colorful', nix_colorful),
   ('colorfuldarkglobal6-kde', nix_colorfuldarkglobal6_kde),
   ('colorgrind', nix_colorgrind),
+  ('colorize', nix_colorize),
   ('colorized-logs', nix_colorized_logs),
   ('colorless', nix_colorless),
   ('colorlog', nix_colorlog),
@@ -30989,6 +30994,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hostmux', nix_hostmux),
   ('hostname', nix_hostname),
   ('hostname-debian', nix_hostname_debian),
+  ('hosts', nix_hosts),
   ('hosts-bl', nix_hosts_bl),
   ('hostsblock', nix_hostsblock),
   ('hot-resize', nix_hot_resize),
@@ -34434,6 +34440,7 @@ PACKAGES: Map[str, Package] = Map([
   ('linden-hill', nix_linden_hill),
   ('line-awesome', nix_line_awesome),
   ('linearicons-free', nix_linearicons_free),
+  ('linebreak', nix_linebreak),
   ('linecast', nix_linecast),
   ('linenoise', nix_linenoise),
   ('lineselect', nix_lineselect),
@@ -35040,6 +35047,7 @@ PACKAGES: Map[str, Package] = Map([
   ('map', nix_map),
   ('mapcache', nix_mapcache),
   ('mapcidr', nix_mapcidr),
+  ('maphosts', nix_maphosts),
   ('mapillary-desktop-uploader', nix_mapillary_desktop_uploader),
   ('mapillary-tools', nix_mapillary_tools),
   ('maplestory-cursor', nix_maplestory_cursor),

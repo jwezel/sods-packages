@@ -37335,6 +37335,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_colorgrind"
   },
+  "colorize": {
+    "attr": "colorize",
+    "module": "nix_colorize",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_colorize"
+  },
   "colorized-logs": {
     "attr": "colorized-logs",
     "module": "nix_colorized_logs",
@@ -73213,6 +73219,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hostname_debian"
   },
+  "hosts": {
+    "attr": "hosts",
+    "module": "nix_hosts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hosts"
+  },
   "hosts-bl": {
     "attr": "hosts-bl",
     "module": "nix_hosts_bl",
@@ -94534,6 +94546,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_linearicons_free"
   },
+  "linebreak": {
+    "attr": "linebreak",
+    "module": "nix_linebreak",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linebreak"
+  },
   "linecast": {
     "attr": "linecast",
     "module": "nix_linecast",
@@ -98325,6 +98343,12 @@
     "module": "nix_mapcidr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mapcidr"
+  },
+  "maphosts": {
+    "attr": "maphosts",
+    "module": "nix_maphosts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maphosts"
   },
   "mapillary-desktop-uploader": {
     "attr": "mapillary-desktop-uploader",
