@@ -4,7 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_lz4 = package(
   name='lz4',
@@ -18,9 +17,6 @@ nix_lz4 = package(
   ),
   build_system=cmake_build_system,
   outputs=('dev', 'lib', 'man', 'out'),
-  inputs=(
-    nix_cmake,
-  ),
   impure_host_toolchain=True,
   synopsis='Extremely fast compression algorithm',
   home_page='https://lz4.github.io/lz4/',

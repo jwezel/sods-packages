@@ -14,6 +14,7 @@ nix_lycheeslicer = package(
     url='https://mango-lychee.nyc3.cdn.digitaloceanspaces.com/LycheeSlicer-7.6.6.AppImage',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='All-in-one 3D slicer for resin and FDM printers',
   home_page='https://lychee.mango3d.io/',

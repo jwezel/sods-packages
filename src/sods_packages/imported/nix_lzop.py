@@ -15,6 +15,7 @@ nix_lzop = package(
     url='https://www.lzop.org/download/lzop-1.04.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_lzo,
   ),

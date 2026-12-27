@@ -15760,14 +15760,29 @@ from sods_packages.imported.nix_lxqt_panel_profiles import nix_lxqt_panel_profil
 from sods_packages.imported.nix_lxrandr import nix_lxrandr
 from sods_packages.imported.nix_lxsession import nix_lxsession
 from sods_packages.imported.nix_lxtask import nix_lxtask
+from sods_packages.imported.nix_lxterminal import nix_lxterminal
+from sods_packages.imported.nix_ly import nix_ly
+from sods_packages.imported.nix_lychee import nix_lychee
 from sods_packages.imported.nix_lycheeslicer import nix_lycheeslicer
+from sods_packages.imported.nix_lynis import nix_lynis
 from sods_packages.imported.nix_lynx import nix_lynx
+from sods_packages.imported.nix_lyra import nix_lyra
+from sods_packages.imported.nix_lyra_cursors import nix_lyra_cursors
+from sods_packages.imported.nix_lyrebird import nix_lyrebird
+from sods_packages.imported.nix_lyricspot import nix_lyricspot
+from sods_packages.imported.nix_lyto import nix_lyto
+from sods_packages.imported.nix_lyx import nix_lyx
 from sods_packages.imported.nix_lz4 import nix_lz4
 from sods_packages.imported.nix_lz4_4_4_5 import nix_lz4_4_4_5
+from sods_packages.imported.nix_lzbench import nix_lzbench
 from sods_packages.imported.nix_lzfse import nix_lzfse
+from sods_packages.imported.nix_lzham import nix_lzham
+from sods_packages.imported.nix_lziprecover import nix_lziprecover
 from sods_packages.imported.nix_lzlib import nix_lzlib
 from sods_packages.imported.nix_lzo import nix_lzo
 from sods_packages.imported.nix_lzop import nix_lzop
+from sods_packages.imported.nix_lzsa import nix_lzsa
+from sods_packages.imported.nix_m17_cxx_demod import nix_m17_cxx_demod
 from sods_packages.imported.nix_m17n_db import nix_m17n_db
 from sods_packages.imported.nix_m17n_lib import nix_m17n_lib
 from sods_packages.imported.nix_m2crypto import nix_m2crypto
@@ -34435,14 +34450,29 @@ PACKAGES: Map[str, Package] = Map([
   ('lxrandr', nix_lxrandr),
   ('lxsession', nix_lxsession),
   ('lxtask', nix_lxtask),
+  ('lxterminal', nix_lxterminal),
+  ('ly', nix_ly),
+  ('lychee', nix_lychee),
   ('lycheeslicer', nix_lycheeslicer),
+  ('lynis', nix_lynis),
   ('lynx', nix_lynx),
+  ('lyra', nix_lyra),
+  ('lyra-cursors', nix_lyra_cursors),
+  ('lyrebird', nix_lyrebird),
+  ('lyricspot', nix_lyricspot),
+  ('lyto', nix_lyto),
+  ('lyx', nix_lyx),
   ('lz4', nix_lz4),
   ('lz4-4.4.5', nix_lz4_4_4_5),
+  ('lzbench', nix_lzbench),
   ('lzfse', nix_lzfse),
+  ('lzham', nix_lzham),
+  ('lziprecover', nix_lziprecover),
   ('lzlib', nix_lzlib),
   ('lzo', nix_lzo),
   ('lzop', nix_lzop),
+  ('lzsa', nix_lzsa),
+  ('m17-cxx-demod', nix_m17_cxx_demod),
   ('m17n-db', nix_m17n_db),
   ('m17n-lib', nix_m17n_lib),
   ('m2crypto', nix_m2crypto),
