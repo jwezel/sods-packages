@@ -89606,68 +89606,122 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libportal_qt5"
   },
+  "libportal-qt6": {
+    "attr": "libportal-qt6",
+    "module": "nix_libportal_qt6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libportal_qt6"
+  },
+  "libpostal": {
+    "aliases": [
+      "libpostalWithData"
+    ],
+    "attr": "libpostal",
+    "module": "nix_libpostal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpostal"
+  },
   "libppd": {
-    "attr": "dependency:/nix/store/4ybx5g0ijpk0rci4d75m81365p3qcrnf-libppd-2.1.1.drv",
+    "attr": "libppd",
     "module": "nix_libppd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libppd"
   },
   "libpq": {
-    "attr": "dependency:/nix/store/1i6l9yq55wh6mwxv3n6c9g1l45wiwgdg-libpq-18.7.drv",
+    "attr": "libpq",
     "module": "nix_libpq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpq"
   },
+  "libpqxx": {
+    "attr": "libpqxx",
+    "module": "nix_libpqxx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpqxx"
+  },
+  "libpressureaudio": {
+    "attr": "libpressureaudio",
+    "module": "nix_libpressureaudio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpressureaudio"
+  },
   "libprojectm": {
-    "attr": "dependency:/nix/store/9jr560sf72wvdxbsz2y9pq4kqhppyp16-libprojectm-4.1.8.drv",
+    "attr": "libprojectm",
     "module": "nix_libprojectm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libprojectm"
   },
+  "libprom": {
+    "attr": "libprom",
+    "module": "nix_libprom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libprom"
+  },
+  "libprotoident": {
+    "attr": "libprotoident",
+    "module": "nix_libprotoident",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libprotoident"
+  },
   "libproxy": {
-    "attr": "dependency:/nix/store/gl34li4g0mfkhk7d67s4ha7l9nk9s93r-libproxy-0.5.12.drv",
+    "attr": "libproxy",
     "module": "nix_libproxy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libproxy"
   },
   "libpsl": {
-    "attr": "dependency:/nix/store/f0bfni3v05kcvc1wc90c2ylss0ifm51g-libpsl-0.23.3.drv",
+    "attr": "libpsl",
     "module": "nix_libpsl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpsl"
   },
+  "libpsl-with-scripts": {
+    "attr": "libpsl-with-scripts",
+    "module": "nix_libpsl_with_scripts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpsl_with_scripts"
+  },
   "libpsm2": {
-    "attr": "dependency:/nix/store/cmzsqpiv92f14rw1p6iba3sdd1x0xikj-libpsm2-12.0.1.drv",
+    "attr": "libpsm2",
     "module": "nix_libpsm2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpsm2"
   },
   "libpst": {
-    "attr": "dependency:/nix/store/59qz75sapqg4pxs291svqcjkmj6id2bp-libpst-0.6.76.drv",
+    "attr": "libpst",
     "module": "nix_libpst",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpst"
   },
   "libpthread-stubs": {
-    "attr": "dependency:local/libpthread-stubs-0.5",
+    "aliases": [
+      "libpthreadstubs"
+    ],
+    "attr": "libpthread-stubs",
     "module": "nix_libpthread_stubs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpthread_stubs"
   },
   "libptytty": {
-    "attr": "dependency:/nix/store/h0y294g3580644d469lxs4zypa3sk5fl-libptytty-2.0.drv",
+    "attr": "libptytty",
     "module": "nix_libptytty",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libptytty"
   },
+  "libpulsar": {
+    "attr": "libpulsar",
+    "module": "nix_libpulsar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpulsar"
+  },
   "libpulseaudio": {
-    "attr": "dependency:/nix/store/a8i3ncds59bvijcdlpcbj66y3chphwha-libpulseaudio-17.0.drv",
+    "attr": "libpulseaudio",
     "module": "nix_libpulseaudio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpulseaudio"
   },
   "libpwquality": {
-    "attr": "dependency:/nix/store/vyw09axg5w3n4d79snsln12nmpg3p87f-libpwquality-1.4.5.drv",
+    "attr": "libpwquality",
     "module": "nix_libpwquality",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpwquality"
@@ -89679,13 +89733,13 @@
     "variable": "nix_libqaccessibilityclient"
   },
   "libqalculate": {
-    "attr": "dependency:/nix/store/csmy7w8vjq9wvflcmsqcz23cwf60p3sh-libqalculate-5.13.2.drv",
+    "attr": "libqalculate",
     "module": "nix_libqalculate",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libqalculate"
   },
   "libqb": {
-    "attr": "dependency:/nix/store/nswdygp8pj2xlwnfs2am21ch9c5s0z8w-libqb-2.0.10.drv",
+    "attr": "libqb",
     "module": "nix_libqb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libqb"
@@ -89697,7 +89751,7 @@
     "variable": "nix_libqglviewer"
   },
   "libqmi": {
-    "attr": "dependency:local/libqmi-1.38.0",
+    "attr": "libqmi",
     "module": "nix_libqmi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libqmi"
@@ -89709,7 +89763,7 @@
     "variable": "nix_libqmi_1_38_0"
   },
   "libqrtr-glib": {
-    "attr": "dependency:local/libqrtr-glib-1.4.0",
+    "attr": "libqrtr-glib",
     "module": "nix_libqrtr_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libqrtr_glib"

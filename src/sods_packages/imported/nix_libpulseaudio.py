@@ -15,9 +15,7 @@ from sods_packages.imported.nix_fftw_single import nix_fftw_single
 from sods_packages.imported.nix_XML_Parser import nix_XML_Parser
 from sods_packages.imported.nix_check import nix_check
 from sods_packages.imported.nix_glib import nix_glib
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_soxr import nix_soxr
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libpulseaudio = package(
   name='libpulseaudio',
@@ -41,9 +39,7 @@ nix_libpulseaudio = package(
     nix_XML_Parser,
     nix_check,
     nix_glib,
-    nix_meson,
     nix_soxr,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Sound server for POSIX and Win32 systems',

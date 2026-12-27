@@ -14600,15 +14600,23 @@ from sods_packages.imported.nix_libportal import nix_libportal
 from sods_packages.imported.nix_libportal_gtk3 import nix_libportal_gtk3
 from sods_packages.imported.nix_libportal_gtk4 import nix_libportal_gtk4
 from sods_packages.imported.nix_libportal_qt5 import nix_libportal_qt5
+from sods_packages.imported.nix_libportal_qt6 import nix_libportal_qt6
+from sods_packages.imported.nix_libpostal import nix_libpostal
 from sods_packages.imported.nix_libppd import nix_libppd
 from sods_packages.imported.nix_libpq import nix_libpq
+from sods_packages.imported.nix_libpqxx import nix_libpqxx
+from sods_packages.imported.nix_libpressureaudio import nix_libpressureaudio
 from sods_packages.imported.nix_libprojectm import nix_libprojectm
+from sods_packages.imported.nix_libprom import nix_libprom
+from sods_packages.imported.nix_libprotoident import nix_libprotoident
 from sods_packages.imported.nix_libproxy import nix_libproxy
 from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_libpsl_with_scripts import nix_libpsl_with_scripts
 from sods_packages.imported.nix_libpsm2 import nix_libpsm2
 from sods_packages.imported.nix_libpst import nix_libpst
 from sods_packages.imported.nix_libpthread_stubs import nix_libpthread_stubs
 from sods_packages.imported.nix_libptytty import nix_libptytty
+from sods_packages.imported.nix_libpulsar import nix_libpulsar
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_libpwquality import nix_libpwquality
 from sods_packages.imported.nix_libqaccessibilityclient import nix_libqaccessibilityclient
@@ -32371,15 +32379,23 @@ PACKAGES: Map[str, Package] = Map([
   ('libportal-gtk3', nix_libportal_gtk3),
   ('libportal-gtk4', nix_libportal_gtk4),
   ('libportal-qt5', nix_libportal_qt5),
+  ('libportal-qt6', nix_libportal_qt6),
+  ('libpostal', nix_libpostal),
   ('libppd', nix_libppd),
   ('libpq', nix_libpq),
+  ('libpqxx', nix_libpqxx),
+  ('libpressureaudio', nix_libpressureaudio),
   ('libprojectm', nix_libprojectm),
+  ('libprom', nix_libprom),
+  ('libprotoident', nix_libprotoident),
   ('libproxy', nix_libproxy),
   ('libpsl', nix_libpsl),
+  ('libpsl-with-scripts', nix_libpsl_with_scripts),
   ('libpsm2', nix_libpsm2),
   ('libpst', nix_libpst),
   ('libpthread-stubs', nix_libpthread_stubs),
   ('libptytty', nix_libptytty),
+  ('libpulsar', nix_libpulsar),
   ('libpulseaudio', nix_libpulseaudio),
   ('libpwquality', nix_libpwquality),
   ('libqaccessibilityclient', nix_libqaccessibilityclient),
