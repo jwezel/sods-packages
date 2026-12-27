@@ -17065,16 +17065,35 @@ from sods_packages.imported.nix_mo_viewer import nix_mo_viewer
 from sods_packages.imported.nix_moarvm import nix_moarvm
 from sods_packages.imported.nix_mob import nix_mob
 from sods_packages.imported.nix_mobile_broadband_provider_info import nix_mobile_broadband_provider_info
+from sods_packages.imported.nix_mobilecoin_wallet import nix_mobilecoin_wallet
+from sods_packages.imported.nix_mobroute import nix_mobroute
+from sods_packages.imported.nix_mobsf import nix_mobsf
+from sods_packages.imported.nix_mobsql import nix_mobsql
+from sods_packages.imported.nix_mocha import nix_mocha
+from sods_packages.imported.nix_mochi import nix_mochi
 from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_mockery import nix_mockery
 from sods_packages.imported.nix_mocket import nix_mocket
+from sods_packages.imported.nix_mockgen import nix_mockgen
+from sods_packages.imported.nix_mockobjects import nix_mockobjects
+from sods_packages.imported.nix_mockoon import nix_mockoon
 from sods_packages.imported.nix_mod import nix_mod
+from sods_packages.imported.nix_mod_arpeggiator_lv2 import nix_mod_arpeggiator_lv2
+from sods_packages.imported.nix_mod_distortion import nix_mod_distortion
+from sods_packages.imported.nix_modal import nix_modal
+from sods_packages.imported.nix_modctl import nix_modctl
+from sods_packages.imported.nix_modd import nix_modd
 from sods_packages.imported.nix_moddb import nix_moddb
 from sods_packages.imported.nix_model_bakery import nix_model_bakery
+from sods_packages.imported.nix_modelio import nix_modelio
 from sods_packages.imported.nix_models_dev import nix_models_dev
+from sods_packages.imported.nix_modelscan import nix_modelscan
+from sods_packages.imported.nix_modem_manager_gui import nix_modem_manager_gui
 from sods_packages.imported.nix_modemmanager import nix_modemmanager
 from sods_packages.imported.nix_modemmanager_1_24_2 import nix_modemmanager_1_24_2
+from sods_packages.imported.nix_modern_cpp_kafka import nix_modern_cpp_kafka
 from sods_packages.imported.nix_modern_uri import nix_modern_uri
+from sods_packages.imported.nix_modprobed_db import nix_modprobed_db
 from sods_packages.imported.nix_moka_icon_theme import nix_moka_icon_theme
 from sods_packages.imported.nix_monad_control import nix_monad_control
 from sods_packages.imported.nix_monad_logger import nix_monad_logger
@@ -17427,6 +17446,7 @@ from sods_packages.imported.nix_oeis import nix_oeis
 from sods_packages.imported.nix_oelint_adv import nix_oelint_adv
 from sods_packages.imported.nix_oelint_data import nix_oelint_data
 from sods_packages.imported.nix_oelint_parser import nix_oelint_parser
+from sods_packages.imported.nix_ofono import nix_ofono
 from sods_packages.imported.nix_ogg import nix_ogg
 from sods_packages.imported.nix_ogre import nix_ogre
 from sods_packages.imported.nix_ohex import nix_ohex
@@ -36945,16 +36965,35 @@ PACKAGES: Map[str, Package] = Map([
   ('moarvm', nix_moarvm),
   ('mob', nix_mob),
   ('mobile-broadband-provider-info', nix_mobile_broadband_provider_info),
+  ('mobilecoin-wallet', nix_mobilecoin_wallet),
+  ('mobroute', nix_mobroute),
+  ('mobsf', nix_mobsf),
+  ('mobsql', nix_mobsql),
+  ('mocha', nix_mocha),
+  ('mochi', nix_mochi),
   ('mock', nix_mock),
   ('mockery', nix_mockery),
   ('mocket', nix_mocket),
+  ('mockgen', nix_mockgen),
+  ('mockobjects', nix_mockobjects),
+  ('mockoon', nix_mockoon),
   ('mod', nix_mod),
+  ('mod-arpeggiator-lv2', nix_mod_arpeggiator_lv2),
+  ('mod-distortion', nix_mod_distortion),
+  ('modal', nix_modal),
+  ('modctl', nix_modctl),
+  ('modd', nix_modd),
   ('moddb', nix_moddb),
   ('model-bakery', nix_model_bakery),
+  ('modelio', nix_modelio),
   ('models-dev', nix_models_dev),
+  ('modelscan', nix_modelscan),
+  ('modem-manager-gui', nix_modem_manager_gui),
   ('modemmanager', nix_modemmanager),
   ('modemmanager-1.24.2', nix_modemmanager_1_24_2),
+  ('modern-cpp-kafka', nix_modern_cpp_kafka),
   ('modern-uri', nix_modern_uri),
+  ('modprobed-db', nix_modprobed_db),
   ('moka-icon-theme', nix_moka_icon_theme),
   ('monad-control', nix_monad_control),
   ('monad-logger', nix_monad_logger),
@@ -37307,6 +37346,7 @@ PACKAGES: Map[str, Package] = Map([
   ('oelint-adv', nix_oelint_adv),
   ('oelint-data', nix_oelint_data),
   ('oelint-parser', nix_oelint_parser),
+  ('ofono', nix_ofono),
   ('ogg', nix_ogg),
   ('ogre', nix_ogre),
   ('ohex', nix_ohex),

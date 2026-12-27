@@ -104896,10 +104896,46 @@
     "variable": "nix_mob"
   },
   "mobile-broadband-provider-info": {
-    "attr": "dependency:/nix/store/5srms36fgp36k8pbgy1879n1ll1bhknv-mobile-broadband-provider-info-20240407.drv",
+    "attr": "mobile-broadband-provider-info",
     "module": "nix_mobile_broadband_provider_info",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mobile_broadband_provider_info"
+  },
+  "mobilecoin-wallet": {
+    "attr": "mobilecoin-wallet",
+    "module": "nix_mobilecoin_wallet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mobilecoin_wallet"
+  },
+  "mobroute": {
+    "attr": "mobroute",
+    "module": "nix_mobroute",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mobroute"
+  },
+  "mobsf": {
+    "attr": "mobsf",
+    "module": "nix_mobsf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mobsf"
+  },
+  "mobsql": {
+    "attr": "mobsql",
+    "module": "nix_mobsql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mobsql"
+  },
+  "mocha": {
+    "attr": "mocha",
+    "module": "nix_mocha",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mocha"
+  },
+  "mochi": {
+    "attr": "mochi",
+    "module": "nix_mochi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mochi"
   },
   "mock": {
     "attr": "dependency:/nix/store/q97rvz1x9dm7m3rpi91g9cnmbr2k34f3-python3.14-mock-5.2.0.drv",
@@ -104919,11 +104955,59 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mocket"
   },
+  "mockgen": {
+    "attr": "mockgen",
+    "module": "nix_mockgen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mockgen"
+  },
+  "mockobjects": {
+    "attr": "mockobjects",
+    "module": "nix_mockobjects",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mockobjects"
+  },
+  "mockoon": {
+    "attr": "mockoon",
+    "module": "nix_mockoon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mockoon"
+  },
   "mod": {
-    "attr": "dependency:/nix/store/zrzspipj1vsnnlc62xjnpm7kjis1fgr9-mod-0.2.2.0.drv",
+    "attr": "mod",
     "module": "nix_mod",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mod"
+  },
+  "mod-arpeggiator-lv2": {
+    "attr": "mod-arpeggiator-lv2",
+    "module": "nix_mod_arpeggiator_lv2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mod_arpeggiator_lv2"
+  },
+  "mod-distortion": {
+    "attr": "mod-distortion",
+    "module": "nix_mod_distortion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mod_distortion"
+  },
+  "modal": {
+    "attr": "modal",
+    "module": "nix_modal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modal"
+  },
+  "modctl": {
+    "attr": "modctl",
+    "module": "nix_modctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modctl"
+  },
+  "modd": {
+    "attr": "modd",
+    "module": "nix_modd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modd"
   },
   "moddb": {
     "attr": "dependency:/nix/store/65aak20s664cfqprldxzn0pwxlgfcd00-python3.14-moddb-0.12.0.drv",
@@ -104937,14 +105021,32 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_model_bakery"
   },
+  "modelio": {
+    "attr": "modelio",
+    "module": "nix_modelio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modelio"
+  },
   "models-dev": {
-    "attr": "dependency:/nix/store/vfnhpq23g1gs8m9n8y57b60ac4xamb4j-models-dev-sdk-v0.0.5-unstable-2026-11-29.drv",
+    "attr": "models-dev",
     "module": "nix_models_dev",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_models_dev"
   },
+  "modelscan": {
+    "attr": "modelscan",
+    "module": "nix_modelscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modelscan"
+  },
+  "modem-manager-gui": {
+    "attr": "modem-manager-gui",
+    "module": "nix_modem_manager_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modem_manager_gui"
+  },
   "modemmanager": {
-    "attr": "dependency:local/modemmanager-1.24.2",
+    "attr": "modemmanager",
     "module": "nix_modemmanager",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_modemmanager"
@@ -104955,11 +105057,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_modemmanager_1_24_2"
   },
+  "modern-cpp-kafka": {
+    "attr": "modern-cpp-kafka",
+    "module": "nix_modern_cpp_kafka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modern_cpp_kafka"
+  },
   "modern-uri": {
     "attr": "dependency:/nix/store/w9967immd8cz9hql6dwl339drllc20jl-modern-uri-0.3.6.1.drv",
     "module": "nix_modern_uri",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_modern_uri"
+  },
+  "modprobed-db": {
+    "attr": "modprobed-db",
+    "module": "nix_modprobed_db",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modprobed_db"
   },
   "moka-icon-theme": {
     "attr": "dependency:/nix/store/rwbp3qp8bsa47hiqh08196r32gipwz38-moka-icon-theme-5.4.0-unstable-2019-05-30.drv",
@@ -107084,6 +107198,12 @@
     "module": "nix_oelint_parser",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_oelint_parser"
+  },
+  "ofono": {
+    "attr": "dependency:/nix/store/i4hhh93mfr4876glgi5avqh1g387fk6h-ofono-2.19.drv",
+    "module": "nix_ofono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ofono"
   },
   "ogg": {
     "attr": "dependency:/nix/store/pxz0gppapwb8w6yylcgmpkfmh92ha6kb-ocaml4.14.5-ogg-1.0.0.drv",
