@@ -5761,6 +5761,7 @@ from sods_packages.imported.nix_civicrm_core import nix_civicrm_core
 from sods_packages.imported.nix_civo import nix_civo
 from sods_packages.imported.nix_cjdns import nix_cjdns
 from sods_packages.imported.nix_cjdns_tools import nix_cjdns_tools
+from sods_packages.imported.nix_cjkwrap import nix_cjkwrap
 from sods_packages.imported.nix_cjose import nix_cjose
 from sods_packages.imported.nix_cjs import nix_cjs
 from sods_packages.imported.nix_cjson import nix_cjson
@@ -16262,9 +16263,31 @@ from sods_packages.imported.nix_mcp_server_fetch import nix_mcp_server_fetch
 from sods_packages.imported.nix_mcp_server_filesystem import nix_mcp_server_filesystem
 from sods_packages.imported.nix_mcp_server_git import nix_mcp_server_git
 from sods_packages.imported.nix_mcp_server_memory import nix_mcp_server_memory
+from sods_packages.imported.nix_mcp_server_sequential_thinking import nix_mcp_server_sequential_thinking
+from sods_packages.imported.nix_mcp_server_time import nix_mcp_server_time
 from sods_packages.imported.nix_mcp_types import nix_mcp_types
+from sods_packages.imported.nix_mcpc import nix_mcpc
+from sods_packages.imported.nix_mcpelauncher_client import nix_mcpelauncher_client
+from sods_packages.imported.nix_mcpelauncher_ui_qt import nix_mcpelauncher_ui_qt
+from sods_packages.imported.nix_mcporter import nix_mcporter
+from sods_packages.imported.nix_mcpp import nix_mcpp
+from sods_packages.imported.nix_mcrcon import nix_mcrcon
+from sods_packages.imported.nix_mcrl2 import nix_mcrl2
+from sods_packages.imported.nix_mcron import nix_mcron
+from sods_packages.imported.nix_mcrypt import nix_mcrypt
+from sods_packages.imported.nix_mcstatus import nix_mcstatus
 from sods_packages.imported.nix_mctc_lib import nix_mctc_lib
+from sods_packages.imported.nix_mcuboot_imgtool import nix_mcuboot_imgtool
+from sods_packages.imported.nix_mcumgr_client import nix_mcumgr_client
+from sods_packages.imported.nix_mcy import nix_mcy
+from sods_packages.imported.nix_md_lsp import nix_md_lsp
+from sods_packages.imported.nix_md_tangle import nix_md_tangle
+from sods_packages.imported.nix_md_tui import nix_md_tui
+from sods_packages.imported.nix_md2gemini import nix_md2gemini
+from sods_packages.imported.nix_md2pdf import nix_md2pdf
 from sods_packages.imported.nix_md4c import nix_md4c
+from sods_packages.imported.nix_mda_lv2 import nix_mda_lv2
+from sods_packages.imported.nix_mdadm import nix_mdadm
 from sods_packages.imported.nix_mdbook import nix_mdbook
 from sods_packages.imported.nix_mdds import nix_mdds
 from sods_packages.imported.nix_mdds_2_1_1 import nix_mdds_2_1_1
@@ -24918,6 +24941,7 @@ PACKAGES: Map[str, Package] = Map([
   ('civo', nix_civo),
   ('cjdns', nix_cjdns),
   ('cjdns-tools', nix_cjdns_tools),
+  ('cjkwrap', nix_cjkwrap),
   ('cjose', nix_cjose),
   ('cjs', nix_cjs),
   ('cjson', nix_cjson),
@@ -35419,9 +35443,31 @@ PACKAGES: Map[str, Package] = Map([
   ('mcp-server-filesystem', nix_mcp_server_filesystem),
   ('mcp-server-git', nix_mcp_server_git),
   ('mcp-server-memory', nix_mcp_server_memory),
+  ('mcp-server-sequential-thinking', nix_mcp_server_sequential_thinking),
+  ('mcp-server-time', nix_mcp_server_time),
   ('mcp-types', nix_mcp_types),
+  ('mcpc', nix_mcpc),
+  ('mcpelauncher-client', nix_mcpelauncher_client),
+  ('mcpelauncher-ui-qt', nix_mcpelauncher_ui_qt),
+  ('mcporter', nix_mcporter),
+  ('mcpp', nix_mcpp),
+  ('mcrcon', nix_mcrcon),
+  ('mcrl2', nix_mcrl2),
+  ('mcron', nix_mcron),
+  ('mcrypt', nix_mcrypt),
+  ('mcstatus', nix_mcstatus),
   ('mctc-lib', nix_mctc_lib),
+  ('mcuboot-imgtool', nix_mcuboot_imgtool),
+  ('mcumgr-client', nix_mcumgr_client),
+  ('mcy', nix_mcy),
+  ('md-lsp', nix_md_lsp),
+  ('md-tangle', nix_md_tangle),
+  ('md-tui', nix_md_tui),
+  ('md2gemini', nix_md2gemini),
+  ('md2pdf', nix_md2pdf),
   ('md4c', nix_md4c),
+  ('mda-lv2', nix_mda_lv2),
+  ('mdadm', nix_mdadm),
   ('mdbook', nix_mdbook),
   ('mdds', nix_mdds),
   ('mdds-2.1.1', nix_mdds_2_1_1),
