@@ -976,6 +976,7 @@ from sods_packages.imported.nix_MAVProxy import nix_MAVProxy
 from sods_packages.imported.nix_MCE import nix_MCE
 from sods_packages.imported.nix_MCE_Shared import nix_MCE_Shared
 from sods_packages.imported.nix_MCFM import nix_MCFM
+from sods_packages.imported.nix_MHonArc import nix_MHonArc
 from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
 from sods_packages.imported.nix_MIME_Charset import nix_MIME_Charset
 from sods_packages.imported.nix_MIME_tools import nix_MIME_tools
@@ -9301,6 +9302,7 @@ from sods_packages.imported.nix_fluidd import nix_fluidd
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
 from sods_packages.imported.nix_flutter_secure_storage_linux import nix_flutter_secure_storage_linux
 from sods_packages.imported.nix_flutter_secure_storage_linux_1_2_1 import nix_flutter_secure_storage_linux_1_2_1
+from sods_packages.imported.nix_flutter_secure_storage_linux_3_0_1 import nix_flutter_secure_storage_linux_3_0_1
 from sods_packages.imported.nix_flutter_secure_storage_linux_3_0_3 import nix_flutter_secure_storage_linux_3_0_3
 from sods_packages.imported.nix_flutter_wrapped import nix_flutter_wrapped
 from sods_packages.imported.nix_flutter_discord_rpc_fork import nix_flutter_discord_rpc_fork
@@ -16615,8 +16617,29 @@ from sods_packages.imported.nix_mfcl2720dwlpr import nix_mfcl2720dwlpr
 from sods_packages.imported.nix_mfcl2740dwcupswrapper import nix_mfcl2740dwcupswrapper
 from sods_packages.imported.nix_mfcl2740dwlpr import nix_mfcl2740dwlpr
 from sods_packages.imported.nix_mfcl3770cdwcupswrapper import nix_mfcl3770cdwcupswrapper
+from sods_packages.imported.nix_mfcl3770cdwdrv import nix_mfcl3770cdwdrv
+from sods_packages.imported.nix_mfcl5750dw import nix_mfcl5750dw
+from sods_packages.imported.nix_mfcl8690cdwcupswrapper import nix_mfcl8690cdwcupswrapper
+from sods_packages.imported.nix_mfcl8690cdwlpr import nix_mfcl8690cdwlpr
+from sods_packages.imported.nix_mfcuk import nix_mfcuk
+from sods_packages.imported.nix_mfoc import nix_mfoc
+from sods_packages.imported.nix_mfoc_hardnested import nix_mfoc_hardnested
+from sods_packages.imported.nix_mftrace import nix_mftrace
+from sods_packages.imported.nix_mg import nix_mg
+from sods_packages.imported.nix_mgba import nix_mgba
+from sods_packages.imported.nix_mgitstatus import nix_mgitstatus
+from sods_packages.imported.nix_mgmt import nix_mgmt
+from sods_packages.imported.nix_mgrep import nix_mgrep
+from sods_packages.imported.nix_mhabit import nix_mhabit
 from sods_packages.imported.nix_mhash import nix_mhash
+from sods_packages.imported.nix_mhost import nix_mhost
+from sods_packages.imported.nix_mi2ly import nix_mi2ly
+from sods_packages.imported.nix_miasma import nix_miasma
+from sods_packages.imported.nix_michabo import nix_michabo
+from sods_packages.imported.nix_micro import nix_micro
+from sods_packages.imported.nix_micro_httpd import nix_micro_httpd
 from sods_packages.imported.nix_microaeson import nix_microaeson
+from sods_packages.imported.nix_microbin import nix_microbin
 from sods_packages.imported.nix_microlens import nix_microlens
 from sods_packages.imported.nix_microlens_aeson import nix_microlens_aeson
 from sods_packages.imported.nix_microlens_ghc import nix_microlens_ghc
@@ -16865,6 +16888,7 @@ from sods_packages.imported.nix_networkmanager_qt import nix_networkmanager_qt
 from sods_packages.imported.nix_networkx import nix_networkx
 from sods_packages.imported.nix_newt import nix_newt
 from sods_packages.imported.nix_newtype_generics import nix_newtype_generics
+from sods_packages.imported.nix_nex import nix_nex
 from sods_packages.imported.nix_nexus import nix_nexus
 from sods_packages.imported.nix_nfdump import nix_nfdump
 from sods_packages.imported.nix_nfs_utils import nix_nfs_utils
@@ -18549,6 +18573,7 @@ from sods_packages.imported.nix_sqlite_net_pcl import nix_sqlite_net_pcl
 from sods_packages.imported.nix_sqlite_simple import nix_sqlite_simple
 from sods_packages.imported.nix_sqlite3 import nix_sqlite3
 from sods_packages.imported.nix_sqlite3_2_5_0 import nix_sqlite3_2_5_0
+from sods_packages.imported.nix_sqlite3_3_5_0 import nix_sqlite3_3_5_0
 from sods_packages.imported.nix_sqlite3_3_5_2 import nix_sqlite3_3_5_2
 from sods_packages.imported.nix_sqlite3_3_9_2 import nix_sqlite3_3_9_2
 from sods_packages.imported.nix_sqlite3_flutter_libs import nix_sqlite3_flutter_libs
@@ -20444,6 +20469,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MCE', nix_MCE),
   ('MCE-Shared', nix_MCE_Shared),
   ('MCFM', nix_MCFM),
+  ('MHonArc', nix_MHonArc),
   ('MIME-Base32', nix_MIME_Base32),
   ('MIME-Charset', nix_MIME_Charset),
   ('MIME-tools', nix_MIME_tools),
@@ -28769,6 +28795,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fluidsynth', nix_fluidsynth),
   ('flutter-secure-storage-linux', nix_flutter_secure_storage_linux),
   ('flutter-secure-storage-linux-1.2.1', nix_flutter_secure_storage_linux_1_2_1),
+  ('flutter-secure-storage-linux-3.0.1', nix_flutter_secure_storage_linux_3_0_1),
   ('flutter-secure-storage-linux-3.0.3', nix_flutter_secure_storage_linux_3_0_3),
   ('flutter-wrapped', nix_flutter_wrapped),
   ('flutter_discord_rpc_fork', nix_flutter_discord_rpc_fork),
@@ -36083,8 +36110,29 @@ PACKAGES: Map[str, Package] = Map([
   ('mfcl2740dwcupswrapper', nix_mfcl2740dwcupswrapper),
   ('mfcl2740dwlpr', nix_mfcl2740dwlpr),
   ('mfcl3770cdwcupswrapper', nix_mfcl3770cdwcupswrapper),
+  ('mfcl3770cdwdrv', nix_mfcl3770cdwdrv),
+  ('mfcl5750dw', nix_mfcl5750dw),
+  ('mfcl8690cdwcupswrapper', nix_mfcl8690cdwcupswrapper),
+  ('mfcl8690cdwlpr', nix_mfcl8690cdwlpr),
+  ('mfcuk', nix_mfcuk),
+  ('mfoc', nix_mfoc),
+  ('mfoc-hardnested', nix_mfoc_hardnested),
+  ('mftrace', nix_mftrace),
+  ('mg', nix_mg),
+  ('mgba', nix_mgba),
+  ('mgitstatus', nix_mgitstatus),
+  ('mgmt', nix_mgmt),
+  ('mgrep', nix_mgrep),
+  ('mhabit', nix_mhabit),
   ('mhash', nix_mhash),
+  ('mhost', nix_mhost),
+  ('mi2ly', nix_mi2ly),
+  ('miasma', nix_miasma),
+  ('michabo', nix_michabo),
+  ('micro', nix_micro),
+  ('micro-httpd', nix_micro_httpd),
   ('microaeson', nix_microaeson),
+  ('microbin', nix_microbin),
   ('microlens', nix_microlens),
   ('microlens-aeson', nix_microlens_aeson),
   ('microlens-ghc', nix_microlens_ghc),
@@ -36333,6 +36381,7 @@ PACKAGES: Map[str, Package] = Map([
   ('networkx', nix_networkx),
   ('newt', nix_newt),
   ('newtype-generics', nix_newtype_generics),
+  ('nex', nix_nex),
   ('nexus', nix_nexus),
   ('nfdump', nix_nfdump),
   ('nfs-utils', nix_nfs_utils),
@@ -38017,6 +38066,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sqlite-simple', nix_sqlite_simple),
   ('sqlite3', nix_sqlite3),
   ('sqlite3-2.5.0', nix_sqlite3_2_5_0),
+  ('sqlite3-3.5.0', nix_sqlite3_3_5_0),
   ('sqlite3-3.5.2', nix_sqlite3_3_5_2),
   ('sqlite3-3.9.2', nix_sqlite3_3_9_2),
   ('sqlite3_flutter_libs', nix_sqlite3_flutter_libs),
