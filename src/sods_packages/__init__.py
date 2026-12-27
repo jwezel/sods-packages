@@ -14499,14 +14499,26 @@ from sods_packages.imported.nix_libnghttp2_asio import nix_libnghttp2_asio
 from sods_packages.imported.nix_libngspice import nix_libngspice
 from sods_packages.imported.nix_libnice import nix_libnice
 from sods_packages.imported.nix_libnick import nix_libnick
+from sods_packages.imported.nix_libnitrokey import nix_libnitrokey
+from sods_packages.imported.nix_libnixxml import nix_libnixxml
 from sods_packages.imported.nix_libnl import nix_libnl
+from sods_packages.imported.nix_libnl_tiny import nix_libnl_tiny
 from sods_packages.imported.nix_libnma import nix_libnma
 from sods_packages.imported.nix_libnoise import nix_libnoise
+from sods_packages.imported.nix_libnop import nix_libnop
 from sods_packages.imported.nix_libnotify import nix_libnotify
 from sods_packages.imported.nix_libnova import nix_libnova
 from sods_packages.imported.nix_libnsbmp import nix_libnsbmp
+from sods_packages.imported.nix_libnsfb import nix_libnsfb
 from sods_packages.imported.nix_libnsgif import nix_libnsgif
 from sods_packages.imported.nix_libnsl import nix_libnsl
+from sods_packages.imported.nix_libnslog import nix_libnslog
+from sods_packages.imported.nix_libnspsl import nix_libnspsl
+from sods_packages.imported.nix_libnss_mysql import nix_libnss_mysql
+from sods_packages.imported.nix_libnss_nis import nix_libnss_nis
+from sods_packages.imported.nix_libnsutils import nix_libnsutils
+from sods_packages.imported.nix_libnut import nix_libnut
+from sods_packages.imported.nix_libnvidia_container import nix_libnvidia_container
 from sods_packages.imported.nix_libnvme import nix_libnvme
 from sods_packages.imported.nix_libnxml import nix_libnxml
 from sods_packages.imported.nix_liboauth import nix_liboauth
@@ -32220,14 +32232,26 @@ PACKAGES: Map[str, Package] = Map([
   ('libngspice', nix_libngspice),
   ('libnice', nix_libnice),
   ('libnick', nix_libnick),
+  ('libnitrokey', nix_libnitrokey),
+  ('libnixxml', nix_libnixxml),
   ('libnl', nix_libnl),
+  ('libnl-tiny', nix_libnl_tiny),
   ('libnma', nix_libnma),
   ('libnoise', nix_libnoise),
+  ('libnop', nix_libnop),
   ('libnotify', nix_libnotify),
   ('libnova', nix_libnova),
   ('libnsbmp', nix_libnsbmp),
+  ('libnsfb', nix_libnsfb),
   ('libnsgif', nix_libnsgif),
   ('libnsl', nix_libnsl),
+  ('libnslog', nix_libnslog),
+  ('libnspsl', nix_libnspsl),
+  ('libnss-mysql', nix_libnss_mysql),
+  ('libnss_nis', nix_libnss_nis),
+  ('libnsutils', nix_libnsutils),
+  ('libnut', nix_libnut),
+  ('libnvidia-container', nix_libnvidia_container),
   ('libnvme', nix_libnvme),
   ('libnxml', nix_libnxml),
   ('liboauth', nix_liboauth),

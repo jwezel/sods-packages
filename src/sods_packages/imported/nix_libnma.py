@@ -7,14 +7,14 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_networkmanager import nix_networkmanager
 from sods_packages.imported.nix_mobile_broadband_provider_info import nix_mobile_broadband_provider_info
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_gcr import nix_gcr
 from sods_packages.imported.nix_iso_codes import nix_iso_codes
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
 nix_libnma = package(
@@ -31,14 +31,14 @@ nix_libnma = package(
     nix_gobject_introspection_wrapped,
     nix_networkmanager,
     nix_mobile_broadband_provider_info,
-    nix_docbook_xml,
+    nix_docbook_xml_4_3,
     nix_gettext,
     nix_gtk_3,
     nix_gcr,
     nix_iso_codes,
     nix_vala,
     nix_gtk_doc,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_docbook_xsl_nons,
   ),
   impure_host_toolchain=True,
