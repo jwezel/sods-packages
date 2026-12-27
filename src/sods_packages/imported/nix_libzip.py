@@ -8,7 +8,6 @@ from sods.pkgs import bzip2
 from sods_packages.imported.nix_perl import nix_perl
 from sods.pkgs import zlib
 from sods_packages.imported.nix_groff import nix_groff
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods.pkgs import zstd
 from sods.pkgs import xz
 
@@ -27,7 +26,6 @@ nix_libzip = package(
     nix_perl,
     zlib,
     nix_groff,
-    nix_cmake,
     zstd,
     xz,
   ),

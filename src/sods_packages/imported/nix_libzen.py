@@ -15,6 +15,7 @@ nix_libzen = package(
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
+  source_root='ZenLib/Project/GNU/Library',
   impure_host_toolchain=True,
   synopsis='Shared library for libmediainfo and mediainfo',
   home_page='https://mediaarea.net/',

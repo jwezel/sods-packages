@@ -15000,13 +15000,21 @@ from sods_packages.imported.nix_libxvmc import nix_libxvmc
 from sods_packages.imported.nix_libxxf86dga import nix_libxxf86dga
 from sods_packages.imported.nix_libxxf86misc import nix_libxxf86misc
 from sods_packages.imported.nix_libxxf86vm import nix_libxxf86vm
+from sods_packages.imported.nix_libyafaray import nix_libyafaray
 from sods_packages.imported.nix_libyaml import nix_libyaml
 from sods_packages.imported.nix_libyang import nix_libyang
+from sods_packages.imported.nix_libykclient import nix_libykclient
+from sods_packages.imported.nix_libykneomgr import nix_libykneomgr
 from sods_packages.imported.nix_libytnef import nix_libytnef
+from sods_packages.imported.nix_libyubikey import nix_libyubikey
 from sods_packages.imported.nix_libyuv import nix_libyuv
+from sods_packages.imported.nix_libzakalwe import nix_libzakalwe
+from sods_packages.imported.nix_libzbc import nix_libzbc
+from sods_packages.imported.nix_libzbd import nix_libzbd
 from sods_packages.imported.nix_libzdb import nix_libzdb
 from sods_packages.imported.nix_libzen import nix_libzen
 from sods_packages.imported.nix_libzim import nix_libzim
+from sods_packages.imported.nix_libzim_glib import nix_libzim_glib
 from sods_packages.imported.nix_libzip import nix_libzip
 from sods_packages.imported.nix_libzippp import nix_libzippp
 from sods_packages.imported.nix_libzmf import nix_libzmf
@@ -32942,13 +32950,21 @@ PACKAGES: Map[str, Package] = Map([
   ('libxxf86dga', nix_libxxf86dga),
   ('libxxf86misc', nix_libxxf86misc),
   ('libxxf86vm', nix_libxxf86vm),
+  ('libyafaray', nix_libyafaray),
   ('libyaml', nix_libyaml),
   ('libyang', nix_libyang),
+  ('libykclient', nix_libykclient),
+  ('libykneomgr', nix_libykneomgr),
   ('libytnef', nix_libytnef),
+  ('libyubikey', nix_libyubikey),
   ('libyuv', nix_libyuv),
+  ('libzakalwe', nix_libzakalwe),
+  ('libzbc', nix_libzbc),
+  ('libzbd', nix_libzbd),
   ('libzdb', nix_libzdb),
   ('libzen', nix_libzen),
   ('libzim', nix_libzim),
+  ('libzim-glib', nix_libzim_glib),
   ('libzip', nix_libzip),
   ('libzippp', nix_libzippp),
   ('libzmf', nix_libzmf),
