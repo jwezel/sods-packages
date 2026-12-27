@@ -17017,11 +17017,23 @@ from sods_packages.imported.nix_mlt import nix_mlt
 from sods_packages.imported.nix_mlterm import nix_mlterm
 from sods_packages.imported.nix_mlton import nix_mlton
 from sods_packages.imported.nix_mlton_20241230 import nix_mlton_20241230
+from sods_packages.imported.nix_mlucas import nix_mlucas
+from sods_packages.imported.nix_mlv_app import nix_mlv_app
+from sods_packages.imported.nix_mlvwm import nix_mlvwm
+from sods_packages.imported.nix_mlx42 import nix_mlx42
 from sods_packages.imported.nix_mm import nix_mm
+from sods_packages.imported.nix_mm_common import nix_mm_common
 from sods_packages.imported.nix_mma import nix_mma
+from sods_packages.imported.nix_mmake import nix_mmake
 from sods_packages.imported.nix_mmap import nix_mmap
 from sods_packages.imported.nix_mmap_1_2_0 import nix_mmap_1_2_0
 from sods_packages.imported.nix_mmark import nix_mmark
+from sods_packages.imported.nix_mmc_utils import nix_mmc_utils
+from sods_packages.imported.nix_mmctl import nix_mmctl
+from sods_packages.imported.nix_mmdbctl import nix_mmdbctl
+from sods_packages.imported.nix_mmdbinspect import nix_mmdbinspect
+from sods_packages.imported.nix_mmdoc import nix_mmdoc
+from sods_packages.imported.nix_mmg import nix_mmg
 from sods_packages.imported.nix_mmorph import nix_mmorph
 from sods_packages.imported.nix_mmtf_cpp import nix_mmtf_cpp
 from sods_packages.imported.nix_mnemonic import nix_mnemonic
@@ -17046,6 +17058,7 @@ from sods_packages.imported.nix_monad_parallel import nix_monad_parallel
 from sods_packages.imported.nix_monad_time import nix_monad_time
 from sods_packages.imported.nix_monadlist import nix_monadlist
 from sods_packages.imported.nix_monads_tf import nix_monads_tf
+from sods_packages.imported.nix_money_manager_ex import nix_money_manager_ex
 from sods_packages.imported.nix_mongoc import nix_mongoc
 from sods_packages.imported.nix_mongoengine import nix_mongoengine
 from sods_packages.imported.nix_mongomock import nix_mongomock
@@ -18831,6 +18844,7 @@ from sods_packages.imported.nix_spandsp import nix_spandsp
 from sods_packages.imported.nix_spandsp_3_0_0 import nix_spandsp_3_0_0
 from sods_packages.imported.nix_sparrow3d import nix_sparrow3d
 from sods_packages.imported.nix_sparse import nix_sparse
+from sods_packages.imported.nix_sparse_0_6_5_rc1_unstable_2025_12_18 import nix_sparse_0_6_5_rc1_unstable_2025_12_18
 from sods_packages.imported.nix_sparsehash import nix_sparsehash
 from sods_packages.imported.nix_spawn import nix_spawn
 from sods_packages.imported.nix_spdlog import nix_spdlog
@@ -36849,11 +36863,23 @@ PACKAGES: Map[str, Package] = Map([
   ('mlterm', nix_mlterm),
   ('mlton', nix_mlton),
   ('mlton-20241230', nix_mlton_20241230),
+  ('mlucas', nix_mlucas),
+  ('mlv-app', nix_mlv_app),
+  ('mlvwm', nix_mlvwm),
+  ('mlx42', nix_mlx42),
   ('mm', nix_mm),
+  ('mm-common', nix_mm_common),
   ('mma', nix_mma),
+  ('mmake', nix_mmake),
   ('mmap', nix_mmap),
   ('mmap-1.2.0', nix_mmap_1_2_0),
   ('mmark', nix_mmark),
+  ('mmc-utils', nix_mmc_utils),
+  ('mmctl', nix_mmctl),
+  ('mmdbctl', nix_mmdbctl),
+  ('mmdbinspect', nix_mmdbinspect),
+  ('mmdoc', nix_mmdoc),
+  ('mmg', nix_mmg),
   ('mmorph', nix_mmorph),
   ('mmtf-cpp', nix_mmtf_cpp),
   ('mnemonic', nix_mnemonic),
@@ -36878,6 +36904,7 @@ PACKAGES: Map[str, Package] = Map([
   ('monad-time', nix_monad_time),
   ('monadlist', nix_monadlist),
   ('monads-tf', nix_monads_tf),
+  ('money-manager-ex', nix_money_manager_ex),
   ('mongoc', nix_mongoc),
   ('mongoengine', nix_mongoengine),
   ('mongomock', nix_mongomock),
@@ -38663,6 +38690,7 @@ PACKAGES: Map[str, Package] = Map([
   ('spandsp-3.0.0', nix_spandsp_3_0_0),
   ('sparrow3d', nix_sparrow3d),
   ('sparse', nix_sparse),
+  ('sparse-0.6.5-rc1-unstable-2025-12-18', nix_sparse_0_6_5_rc1_unstable_2025_12_18),
   ('sparsehash', nix_sparsehash),
   ('spawn', nix_spawn),
   ('spdlog', nix_spdlog),

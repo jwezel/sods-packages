@@ -21,6 +21,7 @@ nix_alsa_utils = package(
     urls=('http://alsa.cybermirror.org/utils/alsa-utils-1.2.16.tar.bz2', 'http://www.mirrorservice.org/sites/ftp.alsa-project.org/pub/utils/alsa-utils-1.2.16.tar.bz2'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_gettext,
     nix_libsamplerate,

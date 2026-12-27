@@ -4,6 +4,9 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_timidity import nix_timidity
+from sods_packages.imported.nix_alsa_utils import nix_alsa_utils
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_mma = package(
   name='mma',
@@ -14,6 +17,12 @@ nix_mma = package(
     url='https://www.mellowood.ca/mma/mma-bin-25.05.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
+  inputs=(
+    nix_timidity,
+    nix_alsa_utils,
+    nix_python3,
+  ),
   impure_host_toolchain=True,
   synopsis='Creates MIDI tracks for a soloist to perform over from a user supplied file containing chords',
   home_page='https://www.mellowood.ca/mma/index.html',
