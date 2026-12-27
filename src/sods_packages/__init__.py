@@ -15479,8 +15479,26 @@ from sods_packages.imported.nix_lon import nix_lon
 from sods_packages.imported.nix_long_shebang import nix_long_shebang
 from sods_packages.imported.nix_longcat import nix_longcat
 from sods_packages.imported.nix_longview import nix_longview
+from sods_packages.imported.nix_lookapp import nix_lookapp
+from sods_packages.imported.nix_looking_glass_client import nix_looking_glass_client
+from sods_packages.imported.nix_lookout import nix_lookout
+from sods_packages.imported.nix_lookup_license import nix_lookup_license
+from sods_packages.imported.nix_loops_server import nix_loops_server
+from sods_packages.imported.nix_lora import nix_lora
+from sods_packages.imported.nix_loramon import nix_loramon
+from sods_packages.imported.nix_lorem import nix_lorem
+from sods_packages.imported.nix_lorien import nix_lorien
+from sods_packages.imported.nix_lorri import nix_lorri
+from sods_packages.imported.nix_losange import nix_losange
+from sods_packages.imported.nix_losslessaudiochecker import nix_losslessaudiochecker
+from sods_packages.imported.nix_losslesscut import nix_losslesscut
+from sods_packages.imported.nix_lottieconverter import nix_lottieconverter
+from sods_packages.imported.nix_loudgain import nix_loudgain
 from sods_packages.imported.nix_loudmouth import nix_loudmouth
+from sods_packages.imported.nix_loupe import nix_loupe
+from sods_packages.imported.nix_lout import nix_lout
 from sods_packages.imported.nix_louvain_community import nix_louvain_community
+from sods_packages.imported.nix_louvre import nix_louvre
 from sods_packages.imported.nix_love import nix_love
 from sods_packages.imported.nix_lowdown import nix_lowdown
 from sods_packages.imported.nix_lp_solve import nix_lp_solve
@@ -17123,6 +17141,7 @@ from sods_packages.imported.nix_ripgrep import nix_ripgrep
 from sods_packages.imported.nix_rivet import nix_rivet
 from sods_packages.imported.nix_rizin import nix_rizin
 from sods_packages.imported.nix_rjsmin import nix_rjsmin
+from sods_packages.imported.nix_rlottie import nix_rlottie
 from sods_packages.imported.nix_rlwrap import nix_rlwrap
 from sods_packages.imported.nix_rnnoise import nix_rnnoise
 from sods_packages.imported.nix_robin_hood_hashing import nix_robin_hood_hashing
@@ -17551,6 +17570,7 @@ from sods_packages.imported.nix_squashfs_tools import nix_squashfs_tools
 from sods_packages.imported.nix_squashfuse import nix_squashfuse
 from sods_packages.imported.nix_sratom import nix_sratom
 from sods_packages.imported.nix_srcloc import nix_srcloc
+from sods_packages.imported.nix_srm_cuarzo import nix_srm_cuarzo
 from sods_packages.imported.nix_srt import nix_srt
 from sods_packages.imported.nix_srt_0_3_4 import nix_srt_0_3_4
 from sods_packages.imported.nix_ssdeep import nix_ssdeep
@@ -33916,8 +33936,26 @@ PACKAGES: Map[str, Package] = Map([
   ('long-shebang', nix_long_shebang),
   ('longcat', nix_longcat),
   ('longview', nix_longview),
+  ('lookapp', nix_lookapp),
+  ('looking-glass-client', nix_looking_glass_client),
+  ('lookout', nix_lookout),
+  ('lookup-license', nix_lookup_license),
+  ('loops-server', nix_loops_server),
+  ('lora', nix_lora),
+  ('loramon', nix_loramon),
+  ('lorem', nix_lorem),
+  ('lorien', nix_lorien),
+  ('lorri', nix_lorri),
+  ('losange', nix_losange),
+  ('losslessaudiochecker', nix_losslessaudiochecker),
+  ('losslesscut', nix_losslesscut),
+  ('lottieconverter', nix_lottieconverter),
+  ('loudgain', nix_loudgain),
   ('loudmouth', nix_loudmouth),
+  ('loupe', nix_loupe),
+  ('lout', nix_lout),
   ('louvain-community', nix_louvain_community),
+  ('louvre', nix_louvre),
   ('love', nix_love),
   ('lowdown', nix_lowdown),
   ('lp_solve', nix_lp_solve),
@@ -35560,6 +35598,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rivet', nix_rivet),
   ('rizin', nix_rizin),
   ('rjsmin', nix_rjsmin),
+  ('rlottie', nix_rlottie),
   ('rlwrap', nix_rlwrap),
   ('rnnoise', nix_rnnoise),
   ('robin-hood-hashing', nix_robin_hood_hashing),
@@ -35988,6 +36027,7 @@ PACKAGES: Map[str, Package] = Map([
   ('squashfuse', nix_squashfuse),
   ('sratom', nix_sratom),
   ('srcloc', nix_srcloc),
+  ('srm-cuarzo', nix_srm_cuarzo),
   ('srt', nix_srt),
   ('srt-0.3.4', nix_srt_0_3_4),
   ('ssdeep', nix_ssdeep),
