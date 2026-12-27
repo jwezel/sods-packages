@@ -5272,6 +5272,7 @@ from sods_packages.imported.nix_ccache_links_wrapper import nix_ccache_links_wra
 from sods_packages.imported.nix_ccase import nix_ccase
 from sods_packages.imported.nix_ccat import nix_ccat
 from sods_packages.imported.nix_cccc import nix_cccc
+from sods_packages.imported.nix_cccl import nix_cccl
 from sods_packages.imported.nix_ccd2iso import nix_ccd2iso
 from sods_packages.imported.nix_ccemux import nix_ccemux
 from sods_packages.imported.nix_ccextractor import nix_ccextractor
@@ -6649,6 +6650,10 @@ from sods_packages.imported.nix_cubiomes_viewer import nix_cubiomes_viewer
 from sods_packages.imported.nix_cubyz import nix_cubyz
 from sods_packages.imported.nix_cucumber import nix_cucumber
 from sods_packages.imported.nix_cuda_oxide import nix_cuda_oxide
+from sods_packages.imported.nix_cuda_compat import nix_cuda_compat
+from sods_packages.imported.nix_cuda_crt import nix_cuda_crt
+from sods_packages.imported.nix_cuda_cudart import nix_cuda_cudart
+from sods_packages.imported.nix_cuda_nvcc import nix_cuda_nvcc
 from sods_packages.imported.nix_cudatext import nix_cudatext
 from sods_packages.imported.nix_cudd import nix_cudd
 from sods_packages.imported.nix_cue import nix_cue
@@ -14219,6 +14224,7 @@ from sods_packages.imported.nix_libctb import nix_libctb
 from sods_packages.imported.nix_libctl import nix_libctl
 from sods_packages.imported.nix_libcue import nix_libcue
 from sods_packages.imported.nix_libcue_lang import nix_libcue_lang
+from sods_packages.imported.nix_libcufft import nix_libcufft
 from sods_packages.imported.nix_libcupsfilters import nix_libcupsfilters
 from sods_packages.imported.nix_libcutl import nix_libcutl
 from sods_packages.imported.nix_libcwtch import nix_libcwtch
@@ -15336,9 +15342,20 @@ from sods_packages.imported.nix_lkproof import nix_lkproof
 from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
 from sods_packages.imported.nix_lla import nix_lla
 from sods_packages.imported.nix_llama_cpp import nix_llama_cpp
+from sods_packages.imported.nix_llama_swap import nix_llama_swap
 from sods_packages.imported.nix_lld import nix_lld
+from sods_packages.imported.nix_lldap import nix_lldap
+from sods_packages.imported.nix_lldap_cli import nix_lldap_cli
 from sods_packages.imported.nix_lldb import nix_lldb
+from sods_packages.imported.nix_lldpd import nix_lldpd
 from sods_packages.imported.nix_llhttp import nix_llhttp
+from sods_packages.imported.nix_llm_ls import nix_llm_ls
+from sods_packages.imported.nix_llmfit import nix_llmfit
+from sods_packages.imported.nix_llmserve import nix_llmserve
+from sods_packages.imported.nix_llpp import nix_llpp
+from sods_packages.imported.nix_llr import nix_llr
+from sods_packages.imported.nix_llrCUDA import nix_llrCUDA
+from sods_packages.imported.nix_lls import nix_lls
 from sods_packages.imported.nix_llvm import nix_llvm
 from sods_packages.imported.nix_llvm_19_1_7 import nix_llvm_19_1_7
 from sods_packages.imported.nix_llvm_22_1_8 import nix_llvm_22_1_8
@@ -16751,6 +16768,7 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_python3_3_11_18 import nix_python3_3_11_18
 from sods_packages.imported.nix_python3_3_12_16 import nix_python3_3_12_16
 from sods_packages.imported.nix_python3_3_13_18 import nix_python3_3_13_18
+from sods_packages.imported.nix_python3_3_14_10_llm_0_38 import nix_python3_3_14_10_llm_0_38
 from sods_packages.imported.nix_python3_minimal import nix_python3_minimal
 from sods_packages.imported.nix_pythran import nix_pythran
 from sods_packages.imported.nix_pytz import nix_pytz
@@ -23555,6 +23573,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ccase', nix_ccase),
   ('ccat', nix_ccat),
   ('cccc', nix_cccc),
+  ('cccl', nix_cccl),
   ('ccd2iso', nix_ccd2iso),
   ('ccemux', nix_ccemux),
   ('ccextractor', nix_ccextractor),
@@ -24932,6 +24951,10 @@ PACKAGES: Map[str, Package] = Map([
   ('cubyz', nix_cubyz),
   ('cucumber', nix_cucumber),
   ('cuda-oxide', nix_cuda_oxide),
+  ('cuda_compat', nix_cuda_compat),
+  ('cuda_crt', nix_cuda_crt),
+  ('cuda_cudart', nix_cuda_cudart),
+  ('cuda_nvcc', nix_cuda_nvcc),
   ('cudatext', nix_cudatext),
   ('cudd', nix_cudd),
   ('cue', nix_cue),
@@ -32502,6 +32525,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libctl', nix_libctl),
   ('libcue', nix_libcue),
   ('libcue-lang', nix_libcue_lang),
+  ('libcufft', nix_libcufft),
   ('libcupsfilters', nix_libcupsfilters),
   ('libcutl', nix_libcutl),
   ('libcwtch', nix_libcwtch),
@@ -33619,9 +33643,20 @@ PACKAGES: Map[str, Package] = Map([
   ('lksctp-tools', nix_lksctp_tools),
   ('lla', nix_lla),
   ('llama-cpp', nix_llama_cpp),
+  ('llama-swap', nix_llama_swap),
   ('lld', nix_lld),
+  ('lldap', nix_lldap),
+  ('lldap-cli', nix_lldap_cli),
   ('lldb', nix_lldb),
+  ('lldpd', nix_lldpd),
   ('llhttp', nix_llhttp),
+  ('llm-ls', nix_llm_ls),
+  ('llmfit', nix_llmfit),
+  ('llmserve', nix_llmserve),
+  ('llpp', nix_llpp),
+  ('llr', nix_llr),
+  ('llrCUDA', nix_llrCUDA),
+  ('lls', nix_lls),
   ('llvm', nix_llvm),
   ('llvm-19.1.7', nix_llvm_19_1_7),
   ('llvm-22.1.8', nix_llvm_22_1_8),
@@ -35034,6 +35069,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python3-3.11.18', nix_python3_3_11_18),
   ('python3-3.12.16', nix_python3_3_12_16),
   ('python3-3.13.18', nix_python3_3_13_18),
+  ('python3-3.14.10-llm-0.38', nix_python3_3_14_10_llm_0_38),
   ('python3-minimal', nix_python3_minimal),
   ('pythran', nix_pythran),
   ('pytz', nix_pytz),

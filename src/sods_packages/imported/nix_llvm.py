@@ -8,7 +8,7 @@ from sods.pkgs import zlib
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_libpfm import nix_libpfm
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods.pkgs import which
 from sods_packages.imported.nix_libffi import nix_libffi
 
@@ -30,7 +30,7 @@ nix_llvm = package(
     ncurses,
     nix_libpfm,
     nix_python3,
-    nix_libxml2_2_15_4,
+    nix_libxml2,
     which,
     nix_libffi,
   ),

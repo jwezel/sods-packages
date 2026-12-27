@@ -31987,6 +31987,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cccc"
   },
+  "cccl": {
+    "attr": "dependency:/nix/store/n4jh5g3r93bf01fc3jsnzn8frdg87d1q-cuda13.5-cccl-13.3.5.0.6.drv",
+    "module": "nix_cccl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cccl"
+  },
   "ccd2iso": {
     "attr": "ccd2iso",
     "module": "nix_ccd2iso",
@@ -40432,6 +40438,30 @@
     "module": "nix_cuda_oxide",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cuda_oxide"
+  },
+  "cuda_compat": {
+    "attr": "dependency:/nix/store/6h3rqyqsdp2ji4y292fvs8wpb1kimp9a-cuda13.5-cuda_compat-620.70.06.drv",
+    "module": "nix_cuda_compat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cuda_compat"
+  },
+  "cuda_crt": {
+    "attr": "dependency:/nix/store/m9m2c6r8bwdvmg1b0kz6v62wq3d8nxa5-cuda13.5-cuda_crt-13.5.79.drv",
+    "module": "nix_cuda_crt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cuda_crt"
+  },
+  "cuda_cudart": {
+    "attr": "dependency:/nix/store/k2hdkkbdkn80yvs03wcbzicia9n8d52h-cuda13.5-cuda_cudart-13.5.76.drv",
+    "module": "nix_cuda_cudart",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cuda_cudart"
+  },
+  "cuda_nvcc": {
+    "attr": "dependency:/nix/store/y6g85rhmiv23d1zrkc0127gbiwhgy5ij-cuda13.5-cuda_nvcc-13.5.79.drv",
+    "module": "nix_cuda_nvcc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cuda_nvcc"
   },
   "cudatext": {
     "aliases": [
@@ -87209,6 +87239,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libcue_lang"
   },
+  "libcufft": {
+    "attr": "dependency:/nix/store/xxws3sq5hq9ahlqkvb0h52gn88iyyggm-cuda13.5-libcufft-12.5.0.65.drv",
+    "module": "nix_libcufft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libcufft"
+  },
   "libcupsfilters": {
     "attr": "libcupsfilters",
     "module": "nix_libcupsfilters",
@@ -94280,29 +94316,107 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_llama_cpp"
   },
+  "llama-swap": {
+    "aliases": [
+      "llama-swap-minimal"
+    ],
+    "attr": "llama-swap",
+    "module": "nix_llama_swap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_llama_swap"
+  },
   "lld": {
-    "attr": "dependency:/nix/store/a18vjs1gqh2772ajinp7csch128sl4nn-lld-21.1.8.drv",
+    "aliases": [
+      "lld_19",
+      "lld_20",
+      "lld_21",
+      "lld_22"
+    ],
+    "attr": "lld",
     "module": "nix_lld",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lld"
   },
+  "lldap": {
+    "attr": "lldap",
+    "module": "nix_lldap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lldap"
+  },
+  "lldap-cli": {
+    "attr": "lldap-cli",
+    "module": "nix_lldap_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lldap_cli"
+  },
   "lldb": {
-    "attr": "dependency:/nix/store/x9nnn5j5mkplnc20b2h4p9rlc1vrx5zr-lldb-21.1.8.drv",
+    "aliases": [
+      "lldb_19",
+      "lldb_20",
+      "lldb_21",
+      "lldb_22"
+    ],
+    "attr": "lldb",
     "module": "nix_lldb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lldb"
   },
+  "lldpd": {
+    "attr": "lldpd",
+    "module": "nix_lldpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lldpd"
+  },
   "llhttp": {
-    "attr": "dependency:/nix/store/b81icg0b2vsq68w4q14661b185qbj5a9-llhttp-9.4.4.drv",
+    "attr": "llhttp",
     "module": "nix_llhttp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_llhttp"
   },
+  "llm-ls": {
+    "attr": "llm-ls",
+    "module": "nix_llm_ls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_llm_ls"
+  },
+  "llmfit": {
+    "attr": "llmfit",
+    "module": "nix_llmfit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_llmfit"
+  },
+  "llmserve": {
+    "attr": "llmserve",
+    "module": "nix_llmserve",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_llmserve"
+  },
+  "llpp": {
+    "attr": "llpp",
+    "module": "nix_llpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_llpp"
+  },
+  "llr": {
+    "attr": "llr",
+    "module": "nix_llr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_llr"
+  },
+  "llrCUDA": {
+    "attr": "llrCUDA",
+    "module": "nix_llrCUDA",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_llrCUDA"
+  },
+  "lls": {
+    "attr": "lls",
+    "module": "nix_lls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lls"
+  },
   "llvm": {
-    "aliases": [
-      "libllvm"
-    ],
-    "attr": "dependency:/nix/store/4l8rwgs2f1v5l1x0fr82q881bprsxkw3-llvm-21.1.8.drv",
+    "attr": "llvm",
     "module": "nix_llvm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_llvm"
@@ -102838,6 +102952,12 @@
     "module": "nix_python3_3_13_18",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python3_3_13_18"
+  },
+  "python3-3.14.10-llm-0.38": {
+    "attr": "llm",
+    "module": "nix_python3_3_14_10_llm_0_38",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python3_3_14_10_llm_0_38"
   },
   "python3-minimal": {
     "attr": "dependency:/nix/store/ibzw9rj5vin11ix7mvj9pjb3fg6rzhyd-python3-minimal-3.14.10.drv",

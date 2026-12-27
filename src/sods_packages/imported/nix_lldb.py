@@ -13,7 +13,7 @@ from sods.pkgs import ncurses
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_libedit import nix_libedit
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods.pkgs import which
 
 nix_lldb = package(
@@ -39,7 +39,7 @@ nix_lldb = package(
     nix_swig,
     nix_libedit,
     nix_python3,
-    nix_libxml2_2_15_4,
+    nix_libxml2,
     which,
   ),
   impure_host_toolchain=True,
