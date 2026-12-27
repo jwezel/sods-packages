@@ -12,7 +12,7 @@ nix_libidn = package(
     name='libidn-1.44.tar.gz',
     sha256='0n9rn4pf0lpcv6n1kqq82kvy7syym09qr22jxah50mm6nfx0i5j9',
     url='https://ftpmirror.gnu.org/libidn/libidn-1.44.tar.gz',
-    urls=('https://ftp.nluug.nl/pub/gnu/libidn/libidn-1.44.tar.gz', 'https://mirrors.kernel.org/gnu/libidn/libidn-1.44.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libidn/libidn-1.44.tar.gz', 'https://mirror.dogado.de/gnu/libidn/libidn-1.44.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libidn/libidn-1.44.tar.gz', 'https://ftp.gnu.org/pub/gnu/libidn/libidn-1.44.tar.gz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/libidn/libidn-1.44.tar.gz', 'https://mirrors.kernel.org/gnu/libidn/libidn-1.44.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libidn/libidn-1.44.tar.gz', 'https://mirror.dogado.de/gnu/libidn/libidn-1.44.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libidn/libidn-1.44.tar.gz', 'https://ftp.gnu.org/pub/gnu/libidn/libidn-1.44.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/libidn/libidn-1.44.tar.gz'),
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),

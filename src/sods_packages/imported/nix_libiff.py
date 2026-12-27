@@ -4,7 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_help2man_1_49_3 import nix_help2man_1_49_3
+from sods_packages.imported.nix_help2man import nix_help2man
 
 nix_libiff = package(
   name='libiff',
@@ -19,7 +19,7 @@ nix_libiff = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
-    nix_help2man_1_49_3,
+    nix_help2man,
   ),
   impure_host_toolchain=True,
   synopsis='Parser for the Interchange File Format (IFF)',

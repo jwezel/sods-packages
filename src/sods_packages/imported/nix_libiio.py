@@ -11,7 +11,7 @@ from sods_packages.imported.nix_avahi import nix_avahi
 from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_libiio = package(
   name='libiio',
@@ -33,7 +33,7 @@ nix_libiio = package(
     flex,
     bison,
     nix_python3,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='API for interfacing with the Linux Industrial I/O Subsystem',

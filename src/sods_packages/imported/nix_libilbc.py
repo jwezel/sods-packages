@@ -4,7 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_abseil_cpp_20210324_2 import nix_abseil_cpp_20210324_2
 
 nix_libilbc = package(
   name='libilbc',
@@ -19,7 +19,7 @@ nix_libilbc = package(
   build_system=cmake_build_system,
   outputs=('out', 'bin', 'dev', 'doc'),
   inputs=(
-    nix_abseil_cpp,
+    nix_abseil_cpp_20210324_2,
   ),
   impure_host_toolchain=True,
   synopsis='Packaged version of iLBC codec from the WebRTC project',

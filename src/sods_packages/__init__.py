@@ -14299,16 +14299,22 @@ from sods_packages.imported.nix_libhugetlbfs import nix_libhugetlbfs
 from sods_packages.imported.nix_libhv import nix_libhv
 from sods_packages.imported.nix_libhwy import nix_libhwy
 from sods_packages.imported.nix_libhx import nix_libhx
+from sods_packages.imported.nix_libhydrogen import nix_libhydrogen
 from sods_packages.imported.nix_libiberty import nix_libiberty
+from sods_packages.imported.nix_libibmad import nix_libibmad
+from sods_packages.imported.nix_libibumad import nix_libibumad
 from sods_packages.imported.nix_libical import nix_libical
 from sods_packages.imported.nix_libice import nix_libice
 from sods_packages.imported.nix_libicns import nix_libicns
 from sods_packages.imported.nix_libiconv import nix_libiconv
 from sods_packages.imported.nix_libid3tag import nix_libid3tag
+from sods_packages.imported.nix_libideviceactivation import nix_libideviceactivation
 from sods_packages.imported.nix_libidn import nix_libidn
+from sods_packages.imported.nix_libiec61850 import nix_libiec61850
 from sods_packages.imported.nix_libiec61883 import nix_libiec61883
 from sods_packages.imported.nix_libieee1284 import nix_libieee1284
 from sods_packages.imported.nix_libiff import nix_libiff
+from sods_packages.imported.nix_libigl import nix_libigl
 from sods_packages.imported.nix_libigloo import nix_libigloo
 from sods_packages.imported.nix_libiio import nix_libiio
 from sods_packages.imported.nix_libilbc import nix_libilbc
@@ -31938,16 +31944,22 @@ PACKAGES: Map[str, Package] = Map([
   ('libhv', nix_libhv),
   ('libhwy', nix_libhwy),
   ('libhx', nix_libhx),
+  ('libhydrogen', nix_libhydrogen),
   ('libiberty', nix_libiberty),
+  ('libibmad', nix_libibmad),
+  ('libibumad', nix_libibumad),
   ('libical', nix_libical),
   ('libice', nix_libice),
   ('libicns', nix_libicns),
   ('libiconv', nix_libiconv),
   ('libid3tag', nix_libid3tag),
+  ('libideviceactivation', nix_libideviceactivation),
   ('libidn', nix_libidn),
+  ('libiec61850', nix_libiec61850),
   ('libiec61883', nix_libiec61883),
   ('libieee1284', nix_libieee1284),
   ('libiff', nix_libiff),
+  ('libigl', nix_libigl),
   ('libigloo', nix_libigloo),
   ('libiio', nix_libiio),
   ('libilbc', nix_libilbc),

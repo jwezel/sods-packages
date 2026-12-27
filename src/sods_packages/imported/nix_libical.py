@@ -7,11 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_icu4c import nix_icu4c
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_vala import nix_vala
-from sods_packages.imported.nix_libxml2 import nix_libxml2
-from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_libical = package(
   name='libical',
@@ -29,11 +27,9 @@ nix_libical = package(
     nix_perl,
     nix_gobject_introspection_wrapped,
     nix_icu4c,
-    nix_cmake,
     nix_glib,
     nix_vala,
-    nix_libxml2,
-    nix_ninja,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Open Source implementation of the iCalendar protocols',
