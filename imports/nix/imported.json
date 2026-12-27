@@ -103874,16 +103874,148 @@
     "variable": "nix_mistune"
   },
   "mit-scheme": {
+    "aliases": [
+      "mitscheme"
+    ],
     "attr": "dependency:/nix/store/r5vv27vb2qnavxl9d16ypv3nvb88n590-mit-scheme-12.1.drv",
     "module": "nix_mit_scheme",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mit_scheme"
   },
+  "mit-scheme-x11": {
+    "attr": "mitschemeX11",
+    "module": "nix_mit_scheme_x11",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mit_scheme_x11"
+  },
+  "mitama-cpp-result": {
+    "attr": "mitama-cpp-result",
+    "module": "nix_mitama_cpp_result",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mitama_cpp_result"
+  },
+  "mitex": {
+    "attr": "mitex",
+    "module": "nix_mitex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mitex"
+  },
+  "mithril": {
+    "attr": "mithril",
+    "module": "nix_mithril",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mithril"
+  },
+  "mitimasu": {
+    "attr": "mitimasu",
+    "module": "nix_mitimasu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mitimasu"
+  },
+  "mitm-cache": {
+    "attr": "mitm-cache",
+    "module": "nix_mitm_cache",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mitm_cache"
+  },
+  "mitm6": {
+    "attr": "mitm6",
+    "module": "nix_mitm6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mitm6"
+  },
+  "mitmproxy": {
+    "attr": "mitmproxy",
+    "module": "nix_mitmproxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mitmproxy"
+  },
+  "mitmproxy2swagger": {
+    "attr": "mitmproxy2swagger",
+    "module": "nix_mitmproxy2swagger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mitmproxy2swagger"
+  },
+  "mitra": {
+    "attr": "mitra",
+    "module": "nix_mitra",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mitra"
+  },
+  "mix2nix": {
+    "attr": "mix2nix",
+    "module": "nix_mix2nix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mix2nix"
+  },
+  "mixing-station": {
+    "attr": "mixing-station",
+    "module": "nix_mixing_station",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mixing_station"
+  },
+  "mixtool": {
+    "attr": "mixtool",
+    "module": "nix_mixtool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mixtool"
+  },
+  "mixxc": {
+    "attr": "mixxc",
+    "module": "nix_mixxc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mixxc"
+  },
+  "mixxx": {
+    "attr": "mixxx",
+    "module": "nix_mixxx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mixxx"
+  },
+  "mjmap": {
+    "attr": "mjmap",
+    "module": "nix_mjmap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mjmap"
+  },
+  "mjolnir": {
+    "attr": "mjolnir",
+    "module": "nix_mjolnir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mjolnir"
+  },
   "mjpegtools": {
-    "attr": "dependency:/nix/store/6qnryylcrh39vb0vgsi6kqdzhcfg4x7z-mjpegtools-2.2.1.drv",
+    "aliases": [
+      "mjpegtoolsFull"
+    ],
+    "attr": "mjpegtools",
     "module": "nix_mjpegtools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mjpegtools"
+  },
+  "mjpg-streamer": {
+    "attr": "mjpg-streamer",
+    "module": "nix_mjpg_streamer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mjpg_streamer"
+  },
+  "mkbootimage": {
+    "attr": "mkbootimage",
+    "module": "nix_mkbootimage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mkbootimage"
+  },
+  "mkbootimg-osm0sis": {
+    "attr": "mkbootimg-osm0sis",
+    "module": "nix_mkbootimg_osm0sis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mkbootimg_osm0sis"
+  },
+  "mkbrr": {
+    "attr": "mkbrr",
+    "module": "nix_mkbrr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mkbrr"
   },
   "mkdocs": {
     "attr": "dependency:/nix/store/8qx08j6lpqip75n292p5y173c07qy8sh-python3.14-mkdocs-1.6.1.drv",
@@ -112800,6 +112932,12 @@
     "module": "nix_rubberband",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rubberband"
+  },
+  "rubberband-4.0.0": {
+    "attr": "dependency:/nix/store/90l8977dpbwvjgz2y9xg9nxrn0mnmkka-rubberband-4.0.0.drv",
+    "module": "nix_rubberband_4_0_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rubberband_4_0_0"
   },
   "rubicon-x": {
     "attr": "alephone-rubicon-x",

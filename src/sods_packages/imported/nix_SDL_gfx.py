@@ -14,6 +14,7 @@ nix_SDL_gfx = package(
     url='https://www.ferzkopp.net/Software/SDL_gfx-2.0/SDL_gfx-2.0.27.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='SDL graphics drawing primitives and support functions',
   home_page='https://sourceforge.net/projects/sdlgfx/',

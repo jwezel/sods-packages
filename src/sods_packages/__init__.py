@@ -16900,7 +16900,28 @@ from sods_packages.imported.nix_mistral_rs import nix_mistral_rs
 from sods_packages.imported.nix_mistral_vibe import nix_mistral_vibe
 from sods_packages.imported.nix_mistune import nix_mistune
 from sods_packages.imported.nix_mit_scheme import nix_mit_scheme
+from sods_packages.imported.nix_mit_scheme_x11 import nix_mit_scheme_x11
+from sods_packages.imported.nix_mitama_cpp_result import nix_mitama_cpp_result
+from sods_packages.imported.nix_mitex import nix_mitex
+from sods_packages.imported.nix_mithril import nix_mithril
+from sods_packages.imported.nix_mitimasu import nix_mitimasu
+from sods_packages.imported.nix_mitm_cache import nix_mitm_cache
+from sods_packages.imported.nix_mitm6 import nix_mitm6
+from sods_packages.imported.nix_mitmproxy import nix_mitmproxy
+from sods_packages.imported.nix_mitmproxy2swagger import nix_mitmproxy2swagger
+from sods_packages.imported.nix_mitra import nix_mitra
+from sods_packages.imported.nix_mix2nix import nix_mix2nix
+from sods_packages.imported.nix_mixing_station import nix_mixing_station
+from sods_packages.imported.nix_mixtool import nix_mixtool
+from sods_packages.imported.nix_mixxc import nix_mixxc
+from sods_packages.imported.nix_mixxx import nix_mixxx
+from sods_packages.imported.nix_mjmap import nix_mjmap
+from sods_packages.imported.nix_mjolnir import nix_mjolnir
 from sods_packages.imported.nix_mjpegtools import nix_mjpegtools
+from sods_packages.imported.nix_mjpg_streamer import nix_mjpg_streamer
+from sods_packages.imported.nix_mkbootimage import nix_mkbootimage
+from sods_packages.imported.nix_mkbootimg_osm0sis import nix_mkbootimg_osm0sis
+from sods_packages.imported.nix_mkbrr import nix_mkbrr
 from sods_packages.imported.nix_mkdocs import nix_mkdocs
 from sods_packages.imported.nix_mkdocs_autorefs import nix_mkdocs_autorefs
 from sods_packages.imported.nix_mkdocs_get_deps import nix_mkdocs_get_deps
@@ -18376,6 +18397,7 @@ from sods_packages.imported.nix_ruamel_base import nix_ruamel_base
 from sods_packages.imported.nix_ruamel_yaml import nix_ruamel_yaml
 from sods_packages.imported.nix_ruamel_yaml_clib import nix_ruamel_yaml_clib
 from sods_packages.imported.nix_rubberband import nix_rubberband
+from sods_packages.imported.nix_rubberband_4_0_0 import nix_rubberband_4_0_0
 from sods_packages.imported.nix_rubicon_x import nix_rubicon_x
 from sods_packages.imported.nix_ruby import nix_ruby
 from sods_packages.imported.nix_ruff import nix_ruff
@@ -36602,7 +36624,28 @@ PACKAGES: Map[str, Package] = Map([
   ('mistral-vibe', nix_mistral_vibe),
   ('mistune', nix_mistune),
   ('mit-scheme', nix_mit_scheme),
+  ('mit-scheme-x11', nix_mit_scheme_x11),
+  ('mitama-cpp-result', nix_mitama_cpp_result),
+  ('mitex', nix_mitex),
+  ('mithril', nix_mithril),
+  ('mitimasu', nix_mitimasu),
+  ('mitm-cache', nix_mitm_cache),
+  ('mitm6', nix_mitm6),
+  ('mitmproxy', nix_mitmproxy),
+  ('mitmproxy2swagger', nix_mitmproxy2swagger),
+  ('mitra', nix_mitra),
+  ('mix2nix', nix_mix2nix),
+  ('mixing-station', nix_mixing_station),
+  ('mixtool', nix_mixtool),
+  ('mixxc', nix_mixxc),
+  ('mixxx', nix_mixxx),
+  ('mjmap', nix_mjmap),
+  ('mjolnir', nix_mjolnir),
   ('mjpegtools', nix_mjpegtools),
+  ('mjpg-streamer', nix_mjpg_streamer),
+  ('mkbootimage', nix_mkbootimage),
+  ('mkbootimg-osm0sis', nix_mkbootimg_osm0sis),
+  ('mkbrr', nix_mkbrr),
   ('mkdocs', nix_mkdocs),
   ('mkdocs-autorefs', nix_mkdocs_autorefs),
   ('mkdocs-get-deps', nix_mkdocs_get_deps),
@@ -38078,6 +38121,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ruamel-yaml', nix_ruamel_yaml),
   ('ruamel-yaml-clib', nix_ruamel_yaml_clib),
   ('rubberband', nix_rubberband),
+  ('rubberband-4.0.0', nix_rubberband_4_0_0),
   ('rubicon-x', nix_rubicon_x),
   ('ruby', nix_ruby),
   ('ruff', nix_ruff),
