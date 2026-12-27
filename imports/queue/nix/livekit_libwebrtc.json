@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "livekit-libwebrtc",
   "error": "livekit-libwebrtc: missing source metadata",
+  "last_triage_at": "2026-12-27T10:58:36Z",
+  "last_triage_error": "livekit-libwebrtc has no single fetchable source: Nixpkgs builds it via gclient2nix.importGclientDeps from sources.json (46 repo fetches, mostly fetchFromGitiles) and a GN/ninja build with local patches; SODS has no GN build system or gclient multi-repo source support. Its dependency graph also has 668 nodes, exceeding the importer limit of 128.",
   "metadata": {
     "attr": "livekit-libwebrtc",
     "availableOnHost": true,
@@ -64149,5 +64152,5 @@
     "version": "137-unstable-2026-03-12"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
