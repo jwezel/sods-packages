@@ -15725,8 +15725,12 @@ from sods_packages.imported.nix_lv_font_conv import nix_lv_font_conv
 from sods_packages.imported.nix_lvm2 import nix_lvm2
 from sods_packages.imported.nix_lvm2_with_dmeventd import nix_lvm2_with_dmeventd
 from sods_packages.imported.nix_lvm2_with_dmeventd_with_vdo import nix_lvm2_with_dmeventd_with_vdo
+from sods_packages.imported.nix_lvtk import nix_lvtk
+from sods_packages.imported.nix_lwan import nix_lwan
+from sods_packages.imported.nix_lwc import nix_lwc
 from sods_packages.imported.nix_lwd import nix_lwd
 from sods_packages.imported.nix_lwgrp import nix_lwgrp
+from sods_packages.imported.nix_lwm import nix_lwm
 from sods_packages.imported.nix_lwt import nix_lwt
 from sods_packages.imported.nix_lwt_5_9_1 import nix_lwt_5_9_1
 from sods_packages.imported.nix_lwt_dllist import nix_lwt_dllist
@@ -15735,9 +15739,27 @@ from sods_packages.imported.nix_lwt_ppx import nix_lwt_ppx
 from sods_packages.imported.nix_lwt_ppx_6_1_2 import nix_lwt_ppx_6_1_2
 from sods_packages.imported.nix_lwt_react import nix_lwt_react
 from sods_packages.imported.nix_lwt_ssl import nix_lwt_ssl
+from sods_packages.imported.nix_lx_music_desktop import nix_lx_music_desktop
+from sods_packages.imported.nix_lxappearance import nix_lxappearance
 from sods_packages.imported.nix_lxc import nix_lxc
+from sods_packages.imported.nix_lxcfs import nix_lxcfs
+from sods_packages.imported.nix_lxd_image_server import nix_lxd_image_server
+from sods_packages.imported.nix_lxgw_fusionkai import nix_lxgw_fusionkai
+from sods_packages.imported.nix_lxgw_neoxihei import nix_lxgw_neoxihei
+from sods_packages.imported.nix_lxgw_wenkai import nix_lxgw_wenkai
+from sods_packages.imported.nix_lxgw_wenkai_screen import nix_lxgw_wenkai_screen
+from sods_packages.imported.nix_lxgw_wenkai_tc import nix_lxgw_wenkai_tc
+from sods_packages.imported.nix_lxi_tools import nix_lxi_tools
+from sods_packages.imported.nix_lxmenu_data import nix_lxmenu_data
+from sods_packages.imported.nix_lxmf import nix_lxmf
+from sods_packages.imported.nix_lxmf_rs import nix_lxmf_rs
 from sods_packages.imported.nix_lxml import nix_lxml
 from sods_packages.imported.nix_lxml_html_clean import nix_lxml_html_clean
+from sods_packages.imported.nix_lxpanel import nix_lxpanel
+from sods_packages.imported.nix_lxqt_panel_profiles import nix_lxqt_panel_profiles
+from sods_packages.imported.nix_lxrandr import nix_lxrandr
+from sods_packages.imported.nix_lxsession import nix_lxsession
+from sods_packages.imported.nix_lxtask import nix_lxtask
 from sods_packages.imported.nix_lycheeslicer import nix_lycheeslicer
 from sods_packages.imported.nix_lynx import nix_lynx
 from sods_packages.imported.nix_lz4 import nix_lz4
@@ -16868,6 +16890,7 @@ from sods_packages.imported.nix_ptmap import nix_ptmap
 from sods_packages.imported.nix_ptyprocess import nix_ptyprocess
 from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
 from sods_packages.imported.nix_pugixml import nix_pugixml
+from sods_packages.imported.nix_pugl import nix_pugl
 from sods_packages.imported.nix_pulseaudio import nix_pulseaudio
 from sods_packages.imported.nix_pulseaudio_0_1_5 import nix_pulseaudio_0_1_5
 from sods_packages.imported.nix_pulsectl import nix_pulsectl
@@ -34377,8 +34400,12 @@ PACKAGES: Map[str, Package] = Map([
   ('lvm2', nix_lvm2),
   ('lvm2-with-dmeventd', nix_lvm2_with_dmeventd),
   ('lvm2-with-dmeventd-with-vdo', nix_lvm2_with_dmeventd_with_vdo),
+  ('lvtk', nix_lvtk),
+  ('lwan', nix_lwan),
+  ('lwc', nix_lwc),
   ('lwd', nix_lwd),
   ('lwgrp', nix_lwgrp),
+  ('lwm', nix_lwm),
   ('lwt', nix_lwt),
   ('lwt-5.9.1', nix_lwt_5_9_1),
   ('lwt-dllist', nix_lwt_dllist),
@@ -34387,9 +34414,27 @@ PACKAGES: Map[str, Package] = Map([
   ('lwt_ppx-6.1.2', nix_lwt_ppx_6_1_2),
   ('lwt_react', nix_lwt_react),
   ('lwt_ssl', nix_lwt_ssl),
+  ('lx-music-desktop', nix_lx_music_desktop),
+  ('lxappearance', nix_lxappearance),
   ('lxc', nix_lxc),
+  ('lxcfs', nix_lxcfs),
+  ('lxd-image-server', nix_lxd_image_server),
+  ('lxgw-fusionkai', nix_lxgw_fusionkai),
+  ('lxgw-neoxihei', nix_lxgw_neoxihei),
+  ('lxgw-wenkai', nix_lxgw_wenkai),
+  ('lxgw-wenkai-screen', nix_lxgw_wenkai_screen),
+  ('lxgw-wenkai-tc', nix_lxgw_wenkai_tc),
+  ('lxi-tools', nix_lxi_tools),
+  ('lxmenu-data', nix_lxmenu_data),
+  ('lxmf', nix_lxmf),
+  ('lxmf-rs', nix_lxmf_rs),
   ('lxml', nix_lxml),
   ('lxml-html-clean', nix_lxml_html_clean),
+  ('lxpanel', nix_lxpanel),
+  ('lxqt-panel-profiles', nix_lxqt_panel_profiles),
+  ('lxrandr', nix_lxrandr),
+  ('lxsession', nix_lxsession),
+  ('lxtask', nix_lxtask),
   ('lycheeslicer', nix_lycheeslicer),
   ('lynx', nix_lynx),
   ('lz4', nix_lz4),
@@ -35520,6 +35565,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ptyprocess', nix_ptyprocess),
   ('publicsuffix-list', nix_publicsuffix_list),
   ('pugixml', nix_pugixml),
+  ('pugl', nix_pugl),
   ('pulseaudio', nix_pulseaudio),
   ('pulseaudio-0.1.5', nix_pulseaudio_0_1_5),
   ('pulsectl', nix_pulsectl),
