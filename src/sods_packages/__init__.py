@@ -14347,16 +14347,24 @@ from sods_packages.imported.nix_libisocodes import nix_libisocodes
 from sods_packages.imported.nix_libisofs import nix_libisofs
 from sods_packages.imported.nix_libite import nix_libite
 from sods_packages.imported.nix_libitl import nix_libitl
+from sods_packages.imported.nix_libivykis import nix_libivykis
 from sods_packages.imported.nix_libixion import nix_libixion
+from sods_packages.imported.nix_libixp import nix_libixp
 from sods_packages.imported.nix_libjack2 import nix_libjack2
 from sods_packages.imported.nix_libjaylink import nix_libjaylink
 from sods_packages.imported.nix_libjcat import nix_libjcat
 from sods_packages.imported.nix_libjodycode import nix_libjodycode
+from sods_packages.imported.nix_libjpeg import nix_libjpeg
+from sods_packages.imported.nix_libjpeg_tools import nix_libjpeg_tools
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libjson import nix_libjson
+from sods_packages.imported.nix_libjson_rpc_cpp import nix_libjson_rpc_cpp
 from sods_packages.imported.nix_libjuice import nix_libjuice
+from sods_packages.imported.nix_libjwt import nix_libjwt
 from sods_packages.imported.nix_libjxl import nix_libjxl
 from sods_packages.imported.nix_libkate import nix_libkate
 from sods_packages.imported.nix_libkazv import nix_libkazv
+from sods_packages.imported.nix_libkcapi import nix_libkcapi
 from sods_packages.imported.nix_libkdcraw import nix_libkdcraw
 from sods_packages.imported.nix_libkexiv2 import nix_libkexiv2
 from sods_packages.imported.nix_libkeyfinder import nix_libkeyfinder
@@ -32001,16 +32009,24 @@ PACKAGES: Map[str, Package] = Map([
   ('libisofs', nix_libisofs),
   ('libite', nix_libite),
   ('libitl', nix_libitl),
+  ('libivykis', nix_libivykis),
   ('libixion', nix_libixion),
+  ('libixp', nix_libixp),
   ('libjack2', nix_libjack2),
   ('libjaylink', nix_libjaylink),
   ('libjcat', nix_libjcat),
   ('libjodycode', nix_libjodycode),
+  ('libjpeg', nix_libjpeg),
+  ('libjpeg-tools', nix_libjpeg_tools),
   ('libjpeg-turbo', nix_libjpeg_turbo),
+  ('libjson', nix_libjson),
+  ('libjson-rpc-cpp', nix_libjson_rpc_cpp),
   ('libjuice', nix_libjuice),
+  ('libjwt', nix_libjwt),
   ('libjxl', nix_libjxl),
   ('libkate', nix_libkate),
   ('libkazv', nix_libkazv),
+  ('libkcapi', nix_libkcapi),
   ('libkdcraw', nix_libkdcraw),
   ('libkexiv2', nix_libkexiv2),
   ('libkeyfinder', nix_libkeyfinder),

@@ -87993,82 +87993,135 @@
     "variable": "nix_libisocodes"
   },
   "libisofs": {
-    "attr": "dependency:/nix/store/0ba0jzirnk7a0vjmwnk2qr94ziy20dnv-libisofs-1.5.8.pl02.drv",
+    "attr": "libisofs",
     "module": "nix_libisofs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libisofs"
   },
   "libite": {
-    "attr": "dependency:/nix/store/kycrvkagaqw00hrvbs7mk3m6yaskjb3m-libite-2.6.2.drv",
+    "attr": "libite",
     "module": "nix_libite",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libite"
   },
   "libitl": {
-    "attr": "dependency:/nix/store/z2ck372vmwp98klgl5vm1b7j8phz4kra-libitl-0.1.8-unstable-2024-05-26.drv",
+    "attr": "libitl",
     "module": "nix_libitl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libitl"
   },
+  "libivykis": {
+    "attr": "libivykis",
+    "module": "nix_libivykis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libivykis"
+  },
   "libixion": {
-    "attr": "dependency:/nix/store/kh1sb1v197rb2vpjdsjznyp32whmd8ix-libixion-0.20.0.drv",
+    "attr": "libixion",
     "module": "nix_libixion",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libixion"
   },
+  "libixp": {
+    "attr": "libixp",
+    "module": "nix_libixp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libixp"
+  },
   "libjack2": {
-    "attr": "dependency:/nix/store/6bpmjqh3i9fkbjb0dva4c9k737bs9win-libjack2-1.9.22.drv",
+    "attr": "libjack2",
     "module": "nix_libjack2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libjack2"
   },
   "libjaylink": {
-    "attr": "dependency:/nix/store/x8y3yrgahmdlh9jijnx8hsvd4agg1jyn-libjaylink-0.5.0.drv",
+    "attr": "libjaylink",
     "module": "nix_libjaylink",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libjaylink"
   },
   "libjcat": {
-    "attr": "dependency:/nix/store/8imxgznjy39gn5dcxsvh0w1mrqmi241l-libjcat-0.2.6.drv",
+    "attr": "libjcat",
     "module": "nix_libjcat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libjcat"
   },
   "libjodycode": {
-    "attr": "dependency:/nix/store/sy2q6h66h1zxl8hragf1fb54rfrfrrxy-libjodycode-4.3.1.drv",
+    "attr": "libjodycode",
     "module": "nix_libjodycode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libjodycode"
   },
+  "libjpeg": {
+    "attr": "libjpeg_original",
+    "module": "nix_libjpeg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libjpeg"
+  },
+  "libjpeg-tools": {
+    "attr": "libjpeg-tools",
+    "module": "nix_libjpeg_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libjpeg_tools"
+  },
   "libjpeg-turbo": {
+    "aliases": [
+      "libjpeg",
+      "libjpeg8",
+      "libjpeg_turbo"
+    ],
     "attr": "dependency:/nix/store/yygj927712777lm4650028n43h6h3kqg-libjpeg-turbo-3.2.1.drv",
     "module": "nix_libjpeg_turbo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libjpeg_turbo"
   },
+  "libjson": {
+    "attr": "libjson",
+    "module": "nix_libjson",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libjson"
+  },
+  "libjson-rpc-cpp": {
+    "attr": "libjson-rpc-cpp",
+    "module": "nix_libjson_rpc_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libjson_rpc_cpp"
+  },
   "libjuice": {
-    "attr": "dependency:/nix/store/hbvy7kzs021bp8isg1xaiaxy38j56qm5-libjuice-1.7.4.drv",
+    "attr": "libjuice",
     "module": "nix_libjuice",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libjuice"
   },
+  "libjwt": {
+    "attr": "libjwt",
+    "module": "nix_libjwt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libjwt"
+  },
   "libjxl": {
-    "attr": "dependency:/nix/store/j66snr4981bdb7k3bcrflafxgmq237g6-libjxl-0.13.0.drv",
+    "attr": "libjxl",
     "module": "nix_libjxl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libjxl"
   },
   "libkate": {
-    "attr": "dependency:/nix/store/2bpidigjkmlw8cvjnx6z0ris12pcs3rz-libkate-0.4.3.drv",
+    "attr": "libkate",
     "module": "nix_libkate",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libkate"
   },
   "libkazv": {
-    "attr": "dependency:/nix/store/xlcilarwzvx7bavwkk4ykny9lhrjywwh-libkazv-0.8.0.drv",
+    "attr": "libkazv",
     "module": "nix_libkazv",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libkazv"
+  },
+  "libkcapi": {
+    "attr": "libkcapi",
+    "module": "nix_libkcapi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libkcapi"
   },
   "libkdcraw": {
     "attr": "dependency:/nix/store/0ri67m5n5151i61g6mdpq74nvrq9qb87-libkdcraw-26.12.0.drv",
@@ -88083,13 +88136,13 @@
     "variable": "nix_libkexiv2"
   },
   "libkeyfinder": {
-    "attr": "dependency:/nix/store/nvjvdlqxnazvx5snkxpcpi9hhk0wmwnf-libkeyfinder-2.2.8.drv",
+    "attr": "libkeyfinder",
     "module": "nix_libkeyfinder",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libkeyfinder"
   },
   "libkiwix": {
-    "attr": "dependency:/nix/store/lacpsbc5426rz1r4zvpv4r7p3pr2gknf-libkiwix-14.2.1.drv",
+    "attr": "libkiwix",
     "module": "nix_libkiwix",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libkiwix"

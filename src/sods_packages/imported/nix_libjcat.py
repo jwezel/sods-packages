@@ -8,7 +8,7 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_gpgme import nix_gpgme
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
@@ -32,7 +32,7 @@ nix_libjcat = package(
     nix_docbook_xml_4_3,
     nix_gnutls,
     nix_gpgme,
-    nix_glib_2_90_1,
+    nix_glib,
     nix_json_glib,
     nix_vala,
     nix_gtk_doc,

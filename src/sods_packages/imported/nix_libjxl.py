@@ -15,7 +15,6 @@ from sods_packages.imported.nix_giflib import nix_giflib
 from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_lcms2 import nix_lcms2
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
@@ -48,7 +47,6 @@ nix_libjxl = package(
     nix_libwebp,
     nix_gtest,
     nix_lcms2,
-    nix_cmake,
     nix_python3,
     nix_libpng_apng,
     nix_gdk_pixbuf,
