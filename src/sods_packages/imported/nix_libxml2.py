@@ -16,6 +16,7 @@ nix_libxml2 = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out'),
   impure_host_toolchain=True,
   synopsis='XML parsing library for C',

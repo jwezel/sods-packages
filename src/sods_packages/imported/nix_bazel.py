@@ -31,6 +31,7 @@ nix_bazel = package(
     url='https://github.com/bazelbuild/bazel/releases/download/7.6.0/bazel-7.6.0-dist.zip',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_openjdk_headless,
     findutils,

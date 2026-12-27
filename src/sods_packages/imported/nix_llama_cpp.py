@@ -4,7 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_nodejs import nix_nodejs
+from sods_packages.imported.nix_nodejs_26_15_0 import nix_nodejs_26_15_0
 from sods_packages.imported.nix_openssl import nix_openssl
 
 nix_llama_cpp = package(
@@ -20,7 +20,7 @@ nix_llama_cpp = package(
   build_system=cmake_build_system,
   outputs=('out', 'dev'),
   inputs=(
-    nix_nodejs,
+    nix_nodejs_26_15_0,
     nix_openssl,
   ),
   impure_host_toolchain=True,

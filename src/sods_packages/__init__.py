@@ -15317,7 +15317,23 @@ from sods_packages.imported.nix_littleutils import nix_littleutils
 from sods_packages.imported.nix_live_server import nix_live_server
 from sods_packages.imported.nix_live555 import nix_live555
 from sods_packages.imported.nix_livebook import nix_livebook
+from sods_packages.imported.nix_livecaptions import nix_livecaptions
+from sods_packages.imported.nix_livedl import nix_livedl
+from sods_packages.imported.nix_livegrep import nix_livegrep
+from sods_packages.imported.nix_livekit import nix_livekit
+from sods_packages.imported.nix_livekit_cli import nix_livekit_cli
+from sods_packages.imported.nix_livekit_ingress import nix_livekit_ingress
+from sods_packages.imported.nix_livepeer import nix_livepeer
+from sods_packages.imported.nix_livi import nix_livi
+from sods_packages.imported.nix_lix import nix_lix
+from sods_packages.imported.nix_lix_diff import nix_lix_diff
+from sods_packages.imported.nix_lizzieyzy import nix_lizzieyzy
+from sods_packages.imported.nix_lk_jwt_service import nix_lk_jwt_service
+from sods_packages.imported.nix_lkl import nix_lkl
+from sods_packages.imported.nix_lklug_sinhala import nix_lklug_sinhala
+from sods_packages.imported.nix_lkproof import nix_lkproof
 from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
+from sods_packages.imported.nix_lla import nix_lla
 from sods_packages.imported.nix_llama_cpp import nix_llama_cpp
 from sods_packages.imported.nix_lld import nix_lld
 from sods_packages.imported.nix_lldb import nix_lldb
@@ -16171,6 +16187,7 @@ from sods_packages.imported.nix_parsy import nix_parsy
 from sods_packages.imported.nix_partd import nix_partd
 from sods_packages.imported.nix_parted import nix_parted
 from sods_packages.imported.nix_partio import nix_partio
+from sods_packages.imported.nix_passt import nix_passt
 from sods_packages.imported.nix_paste import nix_paste
 from sods_packages.imported.nix_patch_ng import nix_patch_ng
 from sods_packages.imported.nix_patchelf import nix_patchelf
@@ -16872,6 +16889,7 @@ from sods_packages.imported.nix_random_shuffle import nix_random_shuffle
 from sods_packages.imported.nix_random2 import nix_random2
 from sods_packages.imported.nix_randomconv import nix_randomconv
 from sods_packages.imported.nix_range_v3 import nix_range_v3
+from sods_packages.imported.nix_rapidcheck import nix_rapidcheck
 from sods_packages.imported.nix_rapidfuzz import nix_rapidfuzz
 from sods_packages.imported.nix_rapidfuzz_cpp import nix_rapidfuzz_cpp
 from sods_packages.imported.nix_rapidjson import nix_rapidjson
@@ -33581,7 +33599,23 @@ PACKAGES: Map[str, Package] = Map([
   ('live-server', nix_live_server),
   ('live555', nix_live555),
   ('livebook', nix_livebook),
+  ('livecaptions', nix_livecaptions),
+  ('livedl', nix_livedl),
+  ('livegrep', nix_livegrep),
+  ('livekit', nix_livekit),
+  ('livekit-cli', nix_livekit_cli),
+  ('livekit-ingress', nix_livekit_ingress),
+  ('livepeer', nix_livepeer),
+  ('livi', nix_livi),
+  ('lix', nix_lix),
+  ('lix-diff', nix_lix_diff),
+  ('lizzieyzy', nix_lizzieyzy),
+  ('lk-jwt-service', nix_lk_jwt_service),
+  ('lkl', nix_lkl),
+  ('lklug-sinhala', nix_lklug_sinhala),
+  ('lkproof', nix_lkproof),
   ('lksctp-tools', nix_lksctp_tools),
+  ('lla', nix_lla),
   ('llama-cpp', nix_llama_cpp),
   ('lld', nix_lld),
   ('lldb', nix_lldb),
@@ -34435,6 +34469,7 @@ PACKAGES: Map[str, Package] = Map([
   ('partd', nix_partd),
   ('parted', nix_parted),
   ('partio', nix_partio),
+  ('passt', nix_passt),
   ('paste', nix_paste),
   ('patch-ng', nix_patch_ng),
   ('patchelf', nix_patchelf),
@@ -35136,6 +35171,7 @@ PACKAGES: Map[str, Package] = Map([
   ('random2', nix_random2),
   ('randomconv', nix_randomconv),
   ('range-v3', nix_range_v3),
+  ('rapidcheck', nix_rapidcheck),
   ('rapidfuzz', nix_rapidfuzz),
   ('rapidfuzz-cpp', nix_rapidfuzz_cpp),
   ('rapidjson', nix_rapidjson),
