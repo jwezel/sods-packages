@@ -16765,6 +16765,7 @@ from sods_packages.imported.nix_minari import nix_minari
 from sods_packages.imported.nix_minc_tools import nix_minc_tools
 from sods_packages.imported.nix_minc_widgets import nix_minc_widgets
 from sods_packages.imported.nix_minder import nix_minder
+from sods_packages.imported.nix_mindustry import nix_mindustry
 from sods_packages.imported.nix_minecraft_server import nix_minecraft_server
 from sods_packages.imported.nix_minecraft_server_hibernation import nix_minecraft_server_hibernation
 from sods_packages.imported.nix_minecraftia import nix_minecraftia
@@ -36466,6 +36467,7 @@ PACKAGES: Map[str, Package] = Map([
   ('minc-tools', nix_minc_tools),
   ('minc-widgets', nix_minc_widgets),
   ('minder', nix_minder),
+  ('mindustry', nix_mindustry),
   ('minecraft-server', nix_minecraft_server),
   ('minecraft-server-hibernation', nix_minecraft_server_hibernation),
   ('minecraftia', nix_minecraftia),
