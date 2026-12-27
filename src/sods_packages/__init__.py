@@ -14663,8 +14663,17 @@ from sods_packages.imported.nix_libremidi import nix_libremidi
 from sods_packages.imported.nix_libremines import nix_libremines
 from sods_packages.imported.nix_librenms import nix_librenms
 from sods_packages.imported.nix_libreoffice import nix_libreoffice
+from sods_packages.imported.nix_librep import nix_librep
+from sods_packages.imported.nix_librepcb import nix_librepcb
 from sods_packages.imported.nix_librepo import nix_librepo
+from sods_packages.imported.nix_librepods import nix_librepods
+from sods_packages.imported.nix_libreqos import nix_libreqos
+from sods_packages.imported.nix_libresample import nix_libresample
 from sods_packages.imported.nix_libresidfp import nix_libresidfp
+from sods_packages.imported.nix_librespeed_cli import nix_librespeed_cli
+from sods_packages.imported.nix_librespeed_rust import nix_librespeed_rust
+from sods_packages.imported.nix_libresplit import nix_libresplit
+from sods_packages.imported.nix_librespot import nix_librespot
 from sods_packages.imported.nix_libressl import nix_libressl
 from sods_packages.imported.nix_librest import nix_librest
 from sods_packages.imported.nix_libreswan import nix_libreswan
@@ -32469,8 +32478,17 @@ PACKAGES: Map[str, Package] = Map([
   ('libremines', nix_libremines),
   ('librenms', nix_librenms),
   ('libreoffice', nix_libreoffice),
+  ('librep', nix_librep),
+  ('librepcb', nix_librepcb),
   ('librepo', nix_librepo),
+  ('librepods', nix_librepods),
+  ('libreqos', nix_libreqos),
+  ('libresample', nix_libresample),
   ('libresidfp', nix_libresidfp),
+  ('librespeed-cli', nix_librespeed_cli),
+  ('librespeed-rust', nix_librespeed_rust),
+  ('libresplit', nix_libresplit),
+  ('librespot', nix_librespot),
   ('libressl', nix_libressl),
   ('librest', nix_librest),
   ('libreswan', nix_libreswan),

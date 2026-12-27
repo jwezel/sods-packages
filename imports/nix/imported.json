@@ -89996,24 +89996,92 @@
       "libreoffice-qt",
       "libreoffice-qt-fresh",
       "libreoffice-qt-fresh-unwrapped",
-      "libreoffice-qt-stable"
+      "libreoffice-qt-stable",
+      "libreoffice-qt-stable-unwrapped",
+      "libreoffice-qt-still",
+      "libreoffice-qt-still-unwrapped",
+      "libreoffice-qt-unwrapped",
+      "libreoffice-qt6",
+      "libreoffice-qt6-fresh",
+      "libreoffice-qt6-fresh-unwrapped",
+      "libreoffice-qt6-still",
+      "libreoffice-qt6-still-unwrapped",
+      "libreoffice-qt6-unwrapped",
+      "libreoffice-stable",
+      "libreoffice-stable-unwrapped",
+      "libreoffice-still",
+      "libreoffice-unwrapped"
     ],
     "attr": "libreoffice",
     "module": "nix_libreoffice",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libreoffice"
   },
+  "librep": {
+    "attr": "librep",
+    "module": "nix_librep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librep"
+  },
+  "librepcb": {
+    "attr": "librepcb",
+    "module": "nix_librepcb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librepcb"
+  },
   "librepo": {
-    "attr": "dependency:/nix/store/bnlhsxna8mc66xfcvi50iq9lax5dnvsd-librepo-1.20.0.drv",
+    "attr": "librepo",
     "module": "nix_librepo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librepo"
   },
+  "librepods": {
+    "attr": "librepods",
+    "module": "nix_librepods",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librepods"
+  },
+  "libreqos": {
+    "attr": "libreqos",
+    "module": "nix_libreqos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libreqos"
+  },
+  "libresample": {
+    "attr": "libresample",
+    "module": "nix_libresample",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libresample"
+  },
   "libresidfp": {
-    "attr": "dependency:/nix/store/yprzg4awpplahwqrr9q1vixvi8nqfqfv-libresidfp-1.3.0.drv",
+    "attr": "libresidfp",
     "module": "nix_libresidfp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libresidfp"
+  },
+  "librespeed-cli": {
+    "attr": "librespeed-cli",
+    "module": "nix_librespeed_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librespeed_cli"
+  },
+  "librespeed-rust": {
+    "attr": "librespeed-rust",
+    "module": "nix_librespeed_rust",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librespeed_rust"
+  },
+  "libresplit": {
+    "attr": "libresplit",
+    "module": "nix_libresplit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libresplit"
+  },
+  "librespot": {
+    "attr": "librespot",
+    "module": "nix_librespot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librespot"
   },
   "libressl": {
     "attr": "dependency:/nix/store/i1ds0dqvl5d8dp3i5yxmfbzj112gn2k5-libressl-4.4.1.drv",
