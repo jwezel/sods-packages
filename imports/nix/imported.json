@@ -101777,6 +101777,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_meshtasticd"
   },
+  "meslo-lg": {
+    "attr": "meslo-lg",
+    "module": "nix_meslo_lg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meslo_lg"
+  },
   "meslo-lgs-nf": {
     "attr": "meslo-lgs-nf",
     "module": "nix_meslo_lgs_nf",

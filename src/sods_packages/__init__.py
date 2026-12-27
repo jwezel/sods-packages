@@ -16555,6 +16555,7 @@ from sods_packages.imported.nix_meshstack_cli import nix_meshstack_cli
 from sods_packages.imported.nix_meshtastic import nix_meshtastic
 from sods_packages.imported.nix_meshtastic_web import nix_meshtastic_web
 from sods_packages.imported.nix_meshtasticd import nix_meshtasticd
+from sods_packages.imported.nix_meslo_lg import nix_meslo_lg
 from sods_packages.imported.nix_meslo_lgs_nf import nix_meslo_lgs_nf
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_meson_python import nix_meson_python
@@ -36022,6 +36023,7 @@ PACKAGES: Map[str, Package] = Map([
   ('meshtastic', nix_meshtastic),
   ('meshtastic-web', nix_meshtastic_web),
   ('meshtasticd', nix_meshtasticd),
+  ('meslo-lg', nix_meslo_lg),
   ('meslo-lgs-nf', nix_meslo_lgs_nf),
   ('meson', nix_meson),
   ('meson-python', nix_meson_python),
