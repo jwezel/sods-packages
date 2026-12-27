@@ -4513,12 +4513,14 @@ from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_boost_1_83_0 import nix_boost_1_83_0
 from sods_packages.imported.nix_boost_1_86_0 import nix_boost_1_86_0
 from sods_packages.imported.nix_boost_1_88_0 import nix_boost_1_88_0
+from sods_packages.imported.nix_boost_1_90_0 import nix_boost_1_90_0
 from sods_packages.imported.nix_boost_1_92_0 import nix_boost_1_92_0
 from sods_packages.imported.nix_boost_1_93_0 import nix_boost_1_93_0
 from sods_packages.imported.nix_boost_build import nix_boost_build
 from sods_packages.imported.nix_boost_build_boost_1_83_0 import nix_boost_build_boost_1_83_0
 from sods_packages.imported.nix_boost_build_boost_1_86_0 import nix_boost_build_boost_1_86_0
 from sods_packages.imported.nix_boost_build_boost_1_88_0 import nix_boost_build_boost_1_88_0
+from sods_packages.imported.nix_boost_build_boost_1_90_0 import nix_boost_build_boost_1_90_0
 from sods_packages.imported.nix_boost_build_boost_1_92_0 import nix_boost_build_boost_1_92_0
 from sods_packages.imported.nix_boost_build_boost_1_93_0 import nix_boost_build_boost_1_93_0
 from sods_packages.imported.nix_boost_sml import nix_boost_sml
@@ -15360,9 +15362,25 @@ from sods_packages.imported.nix_llvm import nix_llvm
 from sods_packages.imported.nix_llvm_19_1_7 import nix_llvm_19_1_7
 from sods_packages.imported.nix_llvm_22_1_8 import nix_llvm_22_1_8
 from sods_packages.imported.nix_llvm_23_1_6 import nix_llvm_23_1_6
+from sods_packages.imported.nix_llvm_manpages import nix_llvm_manpages
 from sods_packages.imported.nix_llvmlite import nix_llvmlite
 from sods_packages.imported.nix_lm_sensors import nix_lm_sensors
+from sods_packages.imported.nix_lm4flash import nix_lm4flash
+from sods_packages.imported.nix_lmath import nix_lmath
 from sods_packages.imported.nix_lmdb import nix_lmdb
+from sods_packages.imported.nix_lmdbxx import nix_lmdbxx
+from sods_packages.imported.nix_lmmath import nix_lmmath
+from sods_packages.imported.nix_lmms import nix_lmms
+from sods_packages.imported.nix_lmodern import nix_lmodern
+from sods_packages.imported.nix_lmp import nix_lmp
+from sods_packages.imported.nix_lms import nix_lms
+from sods_packages.imported.nix_lmstudio import nix_lmstudio
+from sods_packages.imported.nix_lmstudio_bionic import nix_lmstudio_bionic
+from sods_packages.imported.nix_lnav import nix_lnav
+from sods_packages.imported.nix_lnch import nix_lnch
+from sods_packages.imported.nix_lnd import nix_lnd
+from sods_packages.imported.nix_lndconnect import nix_lndconnect
+from sods_packages.imported.nix_lndhub_go import nix_lndhub_go
 from sods_packages.imported.nix_lndir import nix_lndir
 from sods_packages.imported.nix_lo import nix_lo
 from sods_packages.imported.nix_local_lib import nix_local_lib
@@ -22814,12 +22832,14 @@ PACKAGES: Map[str, Package] = Map([
   ('boost-1.83.0', nix_boost_1_83_0),
   ('boost-1.86.0', nix_boost_1_86_0),
   ('boost-1.88.0', nix_boost_1_88_0),
+  ('boost-1.90.0', nix_boost_1_90_0),
   ('boost-1.92.0', nix_boost_1_92_0),
   ('boost-1.93.0', nix_boost_1_93_0),
   ('boost-build', nix_boost_build),
   ('boost-build-boost-1.83.0', nix_boost_build_boost_1_83_0),
   ('boost-build-boost-1.86.0', nix_boost_build_boost_1_86_0),
   ('boost-build-boost-1.88.0', nix_boost_build_boost_1_88_0),
+  ('boost-build-boost-1.90.0', nix_boost_build_boost_1_90_0),
   ('boost-build-boost-1.92.0', nix_boost_build_boost_1_92_0),
   ('boost-build-boost-1.93.0', nix_boost_build_boost_1_93_0),
   ('boost-sml', nix_boost_sml),
@@ -33661,9 +33681,25 @@ PACKAGES: Map[str, Package] = Map([
   ('llvm-19.1.7', nix_llvm_19_1_7),
   ('llvm-22.1.8', nix_llvm_22_1_8),
   ('llvm-23.1.6', nix_llvm_23_1_6),
+  ('llvm-manpages', nix_llvm_manpages),
   ('llvmlite', nix_llvmlite),
   ('lm-sensors', nix_lm_sensors),
+  ('lm4flash', nix_lm4flash),
+  ('lmath', nix_lmath),
   ('lmdb', nix_lmdb),
+  ('lmdbxx', nix_lmdbxx),
+  ('lmmath', nix_lmmath),
+  ('lmms', nix_lmms),
+  ('lmodern', nix_lmodern),
+  ('lmp', nix_lmp),
+  ('lms', nix_lms),
+  ('lmstudio', nix_lmstudio),
+  ('lmstudio-bionic', nix_lmstudio_bionic),
+  ('lnav', nix_lnav),
+  ('lnch', nix_lnch),
+  ('lnd', nix_lnd),
+  ('lndconnect', nix_lndconnect),
+  ('lndhub-go', nix_lndhub_go),
   ('lndir', nix_lndir),
   ('lo', nix_lo),
   ('local-lib', nix_local_lib),
