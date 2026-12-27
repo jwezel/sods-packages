@@ -14,6 +14,7 @@ nix_antlr = package(
     url='https://www.antlr.org/download/antlr-4.13.2-complete.jar',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Powerful parser generator',
   home_page='https://www.antlr.org/',

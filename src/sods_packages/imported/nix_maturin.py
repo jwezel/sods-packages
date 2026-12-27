@@ -4,9 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_rustc import nix_rustc
-from sods.pkgs import zstd
-from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
 
 nix_maturin = package(
   name='maturin',
@@ -19,11 +16,6 @@ nix_maturin = package(
     directory=True,
   ),
   build_system=cargo_build_system,
-  inputs=(
-    nix_rustc,
-    zstd,
-    nix_cargo_1_99_1,
-  ),
   impure_host_toolchain=True,
   synopsis='Build and publish Rust crates Python packages',
   home_page='https://github.com/PyO3/maturin',
