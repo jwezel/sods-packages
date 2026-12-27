@@ -10091,6 +10091,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Mojolicious_Plugin_TemplateToolkit"
   },
+  "MolBar": {
+    "attr": "molbar",
+    "module": "nix_MolBar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_MolBar"
+  },
   "MonadPrompt": {
     "attr": "dependency:/nix/store/vlypp43kyhpy157g1jirfwyxxhgm3805-MonadPrompt-1.0.0.5.drv",
     "module": "nix_MonadPrompt",
@@ -22573,6 +22579,12 @@
     "module": "nix_asdf_vm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_asdf_vm"
+  },
+  "ase": {
+    "attr": "dependency:/nix/store/9s7i49i8l8m2m4r7h1vj50ddnln726nk-python3.14-ase-3.29.0.drv",
+    "module": "nix_ase",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ase"
   },
   "aseprite": {
     "attr": "aseprite",
@@ -48369,6 +48381,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dscheck"
   },
+  "dscribe": {
+    "attr": "dependency:/nix/store/w58ix5wr2mjslvs2w7zwijdf8wavdyp7-python3.14-dscribe-2.1.1.drv",
+    "module": "nix_dscribe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dscribe"
+  },
   "dsda-doom": {
     "attr": "dsda-doom",
     "module": "nix_dsda_doom",
@@ -50035,6 +50053,9 @@
     "variable": "nix_eduke32"
   },
   "eduli": {
+    "aliases": [
+      "moeli"
+    ],
     "attr": "eduli",
     "module": "nix_eduli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -105075,11 +105096,134 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_modprobed_db"
   },
+  "modrinth-app": {
+    "attr": "modrinth-app",
+    "module": "nix_modrinth_app",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modrinth_app"
+  },
+  "modrinth-app-unwrapped": {
+    "attr": "modrinth-app-unwrapped",
+    "module": "nix_modrinth_app_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modrinth_app_unwrapped"
+  },
+  "mods": {
+    "attr": "mods",
+    "module": "nix_mods",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mods"
+  },
+  "modsecurity": {
+    "attr": "modsecurity_standalone",
+    "module": "nix_modsecurity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modsecurity"
+  },
+  "modsecurity-crs": {
+    "attr": "modsecurity-crs",
+    "module": "nix_modsecurity_crs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modsecurity_crs"
+  },
+  "moe": {
+    "attr": "moe",
+    "module": "nix_moe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moe"
+  },
+  "moji": {
+    "attr": "moji",
+    "module": "nix_moji",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moji"
+  },
+  "mojo-bin": {
+    "attr": "mojo-bin",
+    "module": "nix_mojo_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mojo_bin"
+  },
+  "mojoshader": {
+    "attr": "mojoshader",
+    "module": "nix_mojoshader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mojoshader"
+  },
   "moka-icon-theme": {
-    "attr": "dependency:/nix/store/rwbp3qp8bsa47hiqh08196r32gipwz38-moka-icon-theme-5.4.0-unstable-2019-05-30.drv",
+    "attr": "moka-icon-theme",
     "module": "nix_moka_icon_theme",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_moka_icon_theme"
+  },
+  "mokuro": {
+    "attr": "mokuro",
+    "module": "nix_mokuro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mokuro"
+  },
+  "mokutil": {
+    "attr": "mokutil",
+    "module": "nix_mokutil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mokutil"
+  },
+  "mold-unwrapped": {
+    "attr": "mold-unwrapped",
+    "module": "nix_mold_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mold_unwrapped"
+  },
+  "mold-unwrapped-wrapper": {
+    "aliases": [
+      "mold-wrapped"
+    ],
+    "attr": "mold",
+    "module": "nix_mold_unwrapped_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mold_unwrapped_wrapper"
+  },
+  "molden": {
+    "attr": "molden",
+    "module": "nix_molden",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_molden"
+  },
+  "mole": {
+    "attr": "mole",
+    "module": "nix_mole",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mole"
+  },
+  "molecule": {
+    "attr": "molecule",
+    "module": "nix_molecule",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_molecule"
+  },
+  "molequeue": {
+    "attr": "molequeue",
+    "module": "nix_molequeue",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_molequeue"
+  },
+  "molly-brown": {
+    "attr": "molly-brown",
+    "module": "nix_molly_brown",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_molly_brown"
+  },
+  "molly-guard": {
+    "attr": "molly-guard",
+    "module": "nix_molly_guard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_molly_guard"
+  },
+  "mollysocket": {
+    "attr": "mollysocket",
+    "module": "nix_mollysocket",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mollysocket"
   },
   "monad-control": {
     "attr": "dependency:/nix/store/izvxgm7i9x0sj4bvn2kzj6pwpkc0iy9l-monad-control-1.0.3.1.drv",

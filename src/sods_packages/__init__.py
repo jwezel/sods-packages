@@ -1683,6 +1683,7 @@ from sods_packages.imported.nix_Mojolicious_Plugin_RenderFile import nix_Mojolic
 from sods_packages.imported.nix_Mojolicious_Plugin_Status import nix_Mojolicious_Plugin_Status
 from sods_packages.imported.nix_Mojolicious_Plugin_Syslog import nix_Mojolicious_Plugin_Syslog
 from sods_packages.imported.nix_Mojolicious_Plugin_TemplateToolkit import nix_Mojolicious_Plugin_TemplateToolkit
+from sods_packages.imported.nix_MolBar import nix_MolBar
 from sods_packages.imported.nix_MonadPrompt import nix_MonadPrompt
 from sods_packages.imported.nix_MonadRandom import nix_MonadRandom
 from sods_packages.imported.nix_Mono_Cecil import nix_Mono_Cecil
@@ -3743,6 +3744,7 @@ from sods_packages.imported.nix_asdbctl import nix_asdbctl
 from sods_packages.imported.nix_asdcplib import nix_asdcplib
 from sods_packages.imported.nix_asdf import nix_asdf
 from sods_packages.imported.nix_asdf_vm import nix_asdf_vm
+from sods_packages.imported.nix_ase import nix_ase
 from sods_packages.imported.nix_aseprite import nix_aseprite
 from sods_packages.imported.nix_aseq2json import nix_aseq2json
 from sods_packages.imported.nix_asfa import nix_asfa
@@ -7944,6 +7946,7 @@ from sods_packages.imported.nix_dry import nix_dry
 from sods_packages.imported.nix_ds4u import nix_ds4u
 from sods_packages.imported.nix_dscanner import nix_dscanner
 from sods_packages.imported.nix_dscheck import nix_dscheck
+from sods_packages.imported.nix_dscribe import nix_dscribe
 from sods_packages.imported.nix_dsda_doom import nix_dsda_doom
 from sods_packages.imported.nix_dsda_launcher import nix_dsda_launcher
 from sods_packages.imported.nix_dsdcc import nix_dsdcc
@@ -17094,7 +17097,27 @@ from sods_packages.imported.nix_modemmanager_1_24_2 import nix_modemmanager_1_24
 from sods_packages.imported.nix_modern_cpp_kafka import nix_modern_cpp_kafka
 from sods_packages.imported.nix_modern_uri import nix_modern_uri
 from sods_packages.imported.nix_modprobed_db import nix_modprobed_db
+from sods_packages.imported.nix_modrinth_app import nix_modrinth_app
+from sods_packages.imported.nix_modrinth_app_unwrapped import nix_modrinth_app_unwrapped
+from sods_packages.imported.nix_mods import nix_mods
+from sods_packages.imported.nix_modsecurity import nix_modsecurity
+from sods_packages.imported.nix_modsecurity_crs import nix_modsecurity_crs
+from sods_packages.imported.nix_moe import nix_moe
+from sods_packages.imported.nix_moji import nix_moji
+from sods_packages.imported.nix_mojo_bin import nix_mojo_bin
+from sods_packages.imported.nix_mojoshader import nix_mojoshader
 from sods_packages.imported.nix_moka_icon_theme import nix_moka_icon_theme
+from sods_packages.imported.nix_mokuro import nix_mokuro
+from sods_packages.imported.nix_mokutil import nix_mokutil
+from sods_packages.imported.nix_mold_unwrapped import nix_mold_unwrapped
+from sods_packages.imported.nix_mold_unwrapped_wrapper import nix_mold_unwrapped_wrapper
+from sods_packages.imported.nix_molden import nix_molden
+from sods_packages.imported.nix_mole import nix_mole
+from sods_packages.imported.nix_molecule import nix_molecule
+from sods_packages.imported.nix_molequeue import nix_molequeue
+from sods_packages.imported.nix_molly_brown import nix_molly_brown
+from sods_packages.imported.nix_molly_guard import nix_molly_guard
+from sods_packages.imported.nix_mollysocket import nix_mollysocket
 from sods_packages.imported.nix_monad_control import nix_monad_control
 from sods_packages.imported.nix_monad_logger import nix_monad_logger
 from sods_packages.imported.nix_monad_loops import nix_monad_loops
@@ -21583,6 +21606,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Mojolicious-Plugin-Status', nix_Mojolicious_Plugin_Status),
   ('Mojolicious-Plugin-Syslog', nix_Mojolicious_Plugin_Syslog),
   ('Mojolicious-Plugin-TemplateToolkit', nix_Mojolicious_Plugin_TemplateToolkit),
+  ('MolBar', nix_MolBar),
   ('MonadPrompt', nix_MonadPrompt),
   ('MonadRandom', nix_MonadRandom),
   ('Mono.Cecil', nix_Mono_Cecil),
@@ -23643,6 +23667,7 @@ PACKAGES: Map[str, Package] = Map([
   ('asdcplib', nix_asdcplib),
   ('asdf', nix_asdf),
   ('asdf-vm', nix_asdf_vm),
+  ('ase', nix_ase),
   ('aseprite', nix_aseprite),
   ('aseq2json', nix_aseq2json),
   ('asfa', nix_asfa),
@@ -27844,6 +27869,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ds4u', nix_ds4u),
   ('dscanner', nix_dscanner),
   ('dscheck', nix_dscheck),
+  ('dscribe', nix_dscribe),
   ('dsda-doom', nix_dsda_doom),
   ('dsda-launcher', nix_dsda_launcher),
   ('dsdcc', nix_dsdcc),
@@ -36994,7 +37020,27 @@ PACKAGES: Map[str, Package] = Map([
   ('modern-cpp-kafka', nix_modern_cpp_kafka),
   ('modern-uri', nix_modern_uri),
   ('modprobed-db', nix_modprobed_db),
+  ('modrinth-app', nix_modrinth_app),
+  ('modrinth-app-unwrapped', nix_modrinth_app_unwrapped),
+  ('mods', nix_mods),
+  ('modsecurity', nix_modsecurity),
+  ('modsecurity-crs', nix_modsecurity_crs),
+  ('moe', nix_moe),
+  ('moji', nix_moji),
+  ('mojo-bin', nix_mojo_bin),
+  ('mojoshader', nix_mojoshader),
   ('moka-icon-theme', nix_moka_icon_theme),
+  ('mokuro', nix_mokuro),
+  ('mokutil', nix_mokutil),
+  ('mold-unwrapped', nix_mold_unwrapped),
+  ('mold-unwrapped-wrapper', nix_mold_unwrapped_wrapper),
+  ('molden', nix_molden),
+  ('mole', nix_mole),
+  ('molecule', nix_molecule),
+  ('molequeue', nix_molequeue),
+  ('molly-brown', nix_molly_brown),
+  ('molly-guard', nix_molly_guard),
+  ('mollysocket', nix_mollysocket),
   ('monad-control', nix_monad_control),
   ('monad-logger', nix_monad_logger),
   ('monad-loops', nix_monad_loops),
