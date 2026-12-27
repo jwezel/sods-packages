@@ -54565,6 +54565,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ffmpeg_livepeer"
   },
+  "ffmpeg-min": {
+    "attr": "dependency:makemkv/ffmpeg-min",
+    "module": "nix_ffmpeg_min",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ffmpeg_min"
+  },
   "ffmpeg-normalize": {
     "attr": "ffmpeg-normalize",
     "module": "nix_ffmpeg_normalize",
@@ -98076,6 +98082,12 @@
     "module": "nix_makejinja",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_makejinja"
+  },
+  "makemkv": {
+    "attr": "makemkv",
+    "module": "nix_makemkv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_makemkv"
   },
   "maker-panel": {
     "attr": "maker-panel",

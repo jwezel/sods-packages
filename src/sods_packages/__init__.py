@@ -8943,6 +8943,7 @@ from sods_packages.imported.nix_ffmpeg_full import nix_ffmpeg_full
 from sods_packages.imported.nix_ffmpeg_headless import nix_ffmpeg_headless
 from sods_packages.imported.nix_ffmpeg_headless_7_1_6 import nix_ffmpeg_headless_7_1_6
 from sods_packages.imported.nix_ffmpeg_livepeer import nix_ffmpeg_livepeer
+from sods_packages.imported.nix_ffmpeg_min import nix_ffmpeg_min
 from sods_packages.imported.nix_ffmpeg_normalize import nix_ffmpeg_normalize
 from sods_packages.imported.nix_ffmpeg_python import nix_ffmpeg_python
 from sods_packages.imported.nix_ffmpeg_swresample import nix_ffmpeg_swresample
@@ -15949,6 +15950,7 @@ from sods_packages.imported.nix_makedepend import nix_makedepend
 from sods_packages.imported.nix_makefile2graph import nix_makefile2graph
 from sods_packages.imported.nix_makehuman import nix_makehuman
 from sods_packages.imported.nix_makejinja import nix_makejinja
+from sods_packages.imported.nix_makemkv import nix_makemkv
 from sods_packages.imported.nix_maker_panel import nix_maker_panel
 from sods_packages.imported.nix_makerpm import nix_makerpm
 from sods_packages.imported.nix_makeself import nix_makeself
@@ -28098,6 +28100,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ffmpeg-headless', nix_ffmpeg_headless),
   ('ffmpeg-headless-7.1.6', nix_ffmpeg_headless_7_1_6),
   ('ffmpeg-livepeer', nix_ffmpeg_livepeer),
+  ('ffmpeg-min', nix_ffmpeg_min),
   ('ffmpeg-normalize', nix_ffmpeg_normalize),
   ('ffmpeg-python', nix_ffmpeg_python),
   ('ffmpeg-swresample', nix_ffmpeg_swresample),
@@ -35104,6 +35107,7 @@ PACKAGES: Map[str, Package] = Map([
   ('makefile2graph', nix_makefile2graph),
   ('makehuman', nix_makehuman),
   ('makejinja', nix_makejinja),
+  ('makemkv', nix_makemkv),
   ('maker-panel', nix_maker_panel),
   ('makerpm', nix_makerpm),
   ('makeself', nix_makeself),
