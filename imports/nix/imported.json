@@ -98206,23 +98206,76 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_marathon_red"
   },
+  "marathonctl": {
+    "attr": "marathonctl",
+    "module": "nix_marathonctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marathonctl"
+  },
   "marble": {
     "attr": "dependency:/nix/store/1q9vc9dhqcncdk9wyn8andgfffyhcs4m-marble-26.12.0.drv",
     "module": "nix_marble",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_marble"
   },
+  "marble-marcher-ce": {
+    "attr": "marble-marcher-ce",
+    "module": "nix_marble_marcher_ce",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marble_marcher_ce"
+  },
+  "marble-shell-theme": {
+    "attr": "marble-shell-theme",
+    "module": "nix_marble_shell_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marble_shell_theme"
+  },
+  "marcel": {
+    "attr": "marcel",
+    "module": "nix_marcel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marcel"
+  },
+  "marco": {
+    "attr": "marco",
+    "module": "nix_marco",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marco"
+  },
+  "marelle": {
+    "attr": "marelle",
+    "module": "nix_marelle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marelle"
+  },
+  "marge-bot": {
+    "attr": "marge-bot",
+    "module": "nix_marge_bot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marge_bot"
+  },
+  "mari0": {
+    "attr": "mari0",
+    "module": "nix_mari0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mari0"
+  },
   "mariadb-connector-c": {
     "aliases": [
-      "libmysqlclient",
-      "libmysqlclient_3_1",
-      "libmysqlclient_3_2",
-      "libmysqlclient_3_3"
+      "mariadb-connector-c_3_1",
+      "mariadb-connector-c_3_2",
+      "mariadb-connector-c_3_3"
     ],
-    "attr": "dependency:/nix/store/vkp0dl5hfdk0gh3xsx0iy1yrlf9k6rq9-mariadb-connector-c-3.3.5.drv",
+    "attr": "mariadb-connector-c",
     "module": "nix_mariadb_connector_c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mariadb_connector_c"
+  },
+  "mariadb-connector-java": {
+    "attr": "mariadb-connector-java",
+    "module": "nix_mariadb_connector_java",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mariadb_connector_java"
   },
   "mariadb-connector-odbc": {
     "attr": "dependency:/nix/store/d5vdcfgfr023lnyxblrl1fnv5391ywfp-mariadb-connector-odbc-3.2.6.drv",
@@ -98230,14 +98283,39 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mariadb_connector_odbc"
   },
+  "mariadb-galera": {
+    "attr": "mariadb-galera",
+    "module": "nix_mariadb_galera",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mariadb_galera"
+  },
   "mariadb-server": {
+    "aliases": [
+      "mariadb",
+      "mariadb-embedded",
+      "mariadb_1011",
+      "mariadb_114",
+      "mariadb_118"
+    ],
     "attr": "dependency:/nix/store/235ns7cdn59ylm9dmkirh99pk8g6jjd3-mariadb-server-11.4.14.drv",
     "module": "nix_mariadb_server",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mariadb_server"
   },
+  "marimo": {
+    "attr": "marimo",
+    "module": "nix_marimo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_marimo"
+  },
+  "mariokart64recomp": {
+    "attr": "mariokart64recomp",
+    "module": "nix_mariokart64recomp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mariokart64recomp"
+  },
   "marisa": {
-    "attr": "dependency:/nix/store/ff0gbi6zaiyb4qxah8azh2h6d5ncxgv3-marisa-0.3.1.drv",
+    "attr": "marisa",
     "module": "nix_marisa",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_marisa"
@@ -98248,11 +98326,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_marisa_trie"
   },
+  "mark": {
+    "attr": "mark",
+    "module": "nix_mark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mark"
+  },
   "markdown": {
     "attr": "dependency:/nix/store/21hwna7gqpnpbv0rc8myjx605r62amrh-python3.14-markdown-3.11.3.drv",
     "module": "nix_markdown",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_markdown"
+  },
+  "markdown-anki-decks": {
+    "attr": "markdown-anki-decks",
+    "module": "nix_markdown_anki_decks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_markdown_anki_decks"
+  },
+  "markdown-code-runner": {
+    "attr": "markdown-code-runner",
+    "module": "nix_markdown_code_runner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_markdown_code_runner"
   },
   "markdown-it-py": {
     "attr": "dependency:/nix/store/gc22ny45f0glr9a5bcsw8nf6m1azp68i-python3.14-markdown-it-py-4.2.0.drv",
@@ -98313,6 +98409,12 @@
     "module": "nix_mate_panel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mate_panel"
+  },
+  "mate-settings-daemon": {
+    "attr": "dependency:/nix/store/1nhvmgsf771j5xrwbhkvjzrh3hrf9cd1-mate-settings-daemon-1.28.0.drv",
+    "module": "nix_mate_settings_daemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_settings_daemon"
   },
   "materialx": {
     "attr": "dependency:/nix/store/dv2imdsqjac8cf9k9yk5x0w2di4s9c1m-materialx-1.39.5.drv",

@@ -19,6 +19,7 @@ nix_AntTweakBar = package(
     urls=('https://prdownloads.sourceforge.net/project/anttweakbar/AntTweakBar_116.zip', 'https://netcologne.dl.sourceforge.net/sourceforge/project/anttweakbar/AntTweakBar_116.zip', 'https://versaweb.dl.sourceforge.net/sourceforge/project/anttweakbar/AntTweakBar_116.zip', 'https://freefr.dl.sourceforge.net/sourceforge/project/anttweakbar/AntTweakBar_116.zip', 'https://osdn.dl.sourceforge.net/sourceforge/project/anttweakbar/AntTweakBar_116.zip'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libx11,
     nix_libglvnd,

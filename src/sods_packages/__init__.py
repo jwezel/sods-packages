@@ -15970,13 +15970,28 @@ from sods_packages.imported.nix_marathon_evil import nix_marathon_evil
 from sods_packages.imported.nix_marathon_infinity import nix_marathon_infinity
 from sods_packages.imported.nix_marathon_pheonix import nix_marathon_pheonix
 from sods_packages.imported.nix_marathon_red import nix_marathon_red
+from sods_packages.imported.nix_marathonctl import nix_marathonctl
 from sods_packages.imported.nix_marble import nix_marble
+from sods_packages.imported.nix_marble_marcher_ce import nix_marble_marcher_ce
+from sods_packages.imported.nix_marble_shell_theme import nix_marble_shell_theme
+from sods_packages.imported.nix_marcel import nix_marcel
+from sods_packages.imported.nix_marco import nix_marco
+from sods_packages.imported.nix_marelle import nix_marelle
+from sods_packages.imported.nix_marge_bot import nix_marge_bot
+from sods_packages.imported.nix_mari0 import nix_mari0
 from sods_packages.imported.nix_mariadb_connector_c import nix_mariadb_connector_c
+from sods_packages.imported.nix_mariadb_connector_java import nix_mariadb_connector_java
 from sods_packages.imported.nix_mariadb_connector_odbc import nix_mariadb_connector_odbc
+from sods_packages.imported.nix_mariadb_galera import nix_mariadb_galera
 from sods_packages.imported.nix_mariadb_server import nix_mariadb_server
+from sods_packages.imported.nix_marimo import nix_marimo
+from sods_packages.imported.nix_mariokart64recomp import nix_mariokart64recomp
 from sods_packages.imported.nix_marisa import nix_marisa
 from sods_packages.imported.nix_marisa_trie import nix_marisa_trie
+from sods_packages.imported.nix_mark import nix_mark
 from sods_packages.imported.nix_markdown import nix_markdown
+from sods_packages.imported.nix_markdown_anki_decks import nix_markdown_anki_decks
+from sods_packages.imported.nix_markdown_code_runner import nix_markdown_code_runner
 from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
 from sods_packages.imported.nix_markdown_unlit import nix_markdown_unlit
 from sods_packages.imported.nix_markdown2 import nix_markdown2
@@ -15987,6 +16002,7 @@ from sods_packages.imported.nix_mate_common import nix_mate_common
 from sods_packages.imported.nix_mate_desktop import nix_mate_desktop
 from sods_packages.imported.nix_mate_menus import nix_mate_menus
 from sods_packages.imported.nix_mate_panel import nix_mate_panel
+from sods_packages.imported.nix_mate_settings_daemon import nix_mate_settings_daemon
 from sods_packages.imported.nix_materialx import nix_materialx
 from sods_packages.imported.nix_math_functions import nix_math_functions
 from sods_packages.imported.nix_mathic import nix_mathic
@@ -34862,13 +34878,28 @@ PACKAGES: Map[str, Package] = Map([
   ('marathon-infinity', nix_marathon_infinity),
   ('marathon-pheonix', nix_marathon_pheonix),
   ('marathon-red', nix_marathon_red),
+  ('marathonctl', nix_marathonctl),
   ('marble', nix_marble),
+  ('marble-marcher-ce', nix_marble_marcher_ce),
+  ('marble-shell-theme', nix_marble_shell_theme),
+  ('marcel', nix_marcel),
+  ('marco', nix_marco),
+  ('marelle', nix_marelle),
+  ('marge-bot', nix_marge_bot),
+  ('mari0', nix_mari0),
   ('mariadb-connector-c', nix_mariadb_connector_c),
+  ('mariadb-connector-java', nix_mariadb_connector_java),
   ('mariadb-connector-odbc', nix_mariadb_connector_odbc),
+  ('mariadb-galera', nix_mariadb_galera),
   ('mariadb-server', nix_mariadb_server),
+  ('marimo', nix_marimo),
+  ('mariokart64recomp', nix_mariokart64recomp),
   ('marisa', nix_marisa),
   ('marisa-trie', nix_marisa_trie),
+  ('mark', nix_mark),
   ('markdown', nix_markdown),
+  ('markdown-anki-decks', nix_markdown_anki_decks),
+  ('markdown-code-runner', nix_markdown_code_runner),
   ('markdown-it-py', nix_markdown_it_py),
   ('markdown-unlit', nix_markdown_unlit),
   ('markdown2', nix_markdown2),
@@ -34879,6 +34910,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mate-desktop', nix_mate_desktop),
   ('mate-menus', nix_mate_menus),
   ('mate-panel', nix_mate_panel),
+  ('mate-settings-daemon', nix_mate_settings_daemon),
   ('materialx', nix_materialx),
   ('math-functions', nix_math_functions),
   ('mathic', nix_mathic),
