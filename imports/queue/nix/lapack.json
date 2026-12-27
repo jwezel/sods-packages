@@ -2,8 +2,8 @@
   "attempts": 2,
   "attr": "lapack",
   "error": "lapack: missing source metadata",
-  "last_triage_at": "2026-12-27T11:41:32Z",
-  "last_triage_error": "requeued: the previous attempt ended when the triage session exited without writing an outcome, so the entry was retired as needs-human without a verdict. The preserved lapack fixes are restored on the next attempt.",
+  "last_triage_at": "2026-12-27T18:30:51Z",
+  "last_triage_error": "lapack still buildable; session budget exhausted while the dependency chain was compiling. Applied: reverted the preserved main-repo INSTALL_SCRIPT change in sods/src/sods/pkgs/buildsystems.py (it invalidated all cached GNU build-system packages, ~12 extra rebuilds, and no package in the chain sets make_flags); kept the manual sods-packages fixes (nix_gfortran, nix_gettext/nix_keyutils/nix_docbook_xml/nix_docbook_xsl_nons/nix_publicsuffix_list/nix_CUnit/nix_libuv); rewrote nix_openblas to build with OpenBLAS's own Makefile instead of CMake (cuts the cmake/curl/libarchive/python3/gtk-doc subtree, reducing the lapack closure from 97 to 22 packages); changed nix_lapack to take lapack.h/lapacke headers from openblas and dropped the liblapack input. Built this session: gmp-6.3.0, mpfr-4.2.2 (flex-2.6.4 was compiling). Remaining: finish flex, gmp-with-cxx, isl, libmpc, which, autoconf-2.69, gettext, then build gfortran-16.2.0, openblas-0.3.33 and lapack-3 with 'sods build lapack'.",
   "metadata": {
     "attr": "lapack",
     "availableOnHost": true,
