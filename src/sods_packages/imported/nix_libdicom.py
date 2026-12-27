@@ -6,8 +6,6 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_uthash import nix_uthash
 from sods_packages.imported.nix_check import nix_check
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libdicom = package(
   name='libdicom',
@@ -23,8 +21,6 @@ nix_libdicom = package(
   inputs=(
     nix_uthash,
     nix_check,
-    nix_meson,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='C library for reading DICOM files',

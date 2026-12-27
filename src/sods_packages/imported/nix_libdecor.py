@@ -9,10 +9,8 @@ from sods_packages.imported.nix_pango import nix_pango
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_dbus import nix_dbus
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libdecor = package(
   name='libdecor',
@@ -32,10 +30,8 @@ nix_libdecor = package(
     nix_wayland_scanner,
     nix_gtk_3,
     nix_dbus,
-    nix_meson,
     nix_cairo,
     nix_wayland_protocols,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Client-side decorations library for Wayland clients',

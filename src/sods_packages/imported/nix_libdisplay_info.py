@@ -5,9 +5,7 @@ from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_v4l_utils import nix_v4l_utils
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_hwdata import nix_hwdata
 
 nix_libdisplay_info = package(
@@ -23,9 +21,7 @@ nix_libdisplay_info = package(
   build_system=meson_build_system,
   inputs=(
     nix_v4l_utils,
-    nix_meson,
     nix_python3,
-    nix_ninja,
     nix_hwdata,
   ),
   impure_host_toolchain=True,

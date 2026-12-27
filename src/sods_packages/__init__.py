@@ -14109,17 +14109,25 @@ from sods_packages.imported.nix_libddwaf import nix_libddwaf
 from sods_packages.imported.nix_libde265 import nix_libde265
 from sods_packages.imported.nix_libdecor import nix_libdecor
 from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libdeltachat import nix_libdeltachat
 from sods_packages.imported.nix_libdex import nix_libdex
 from sods_packages.imported.nix_libdht import nix_libdht
 from sods_packages.imported.nix_libdicom import nix_libdicom
 from sods_packages.imported.nix_libdict import nix_libdict
+from sods_packages.imported.nix_libdigidocpp import nix_libdigidocpp
 from sods_packages.imported.nix_libdiscid import nix_libdiscid
+from sods_packages.imported.nix_libdislocator import nix_libdislocator
 from sods_packages.imported.nix_libdisplay_info import nix_libdisplay_info
+from sods_packages.imported.nix_libdivecomputer import nix_libdivecomputer
 from sods_packages.imported.nix_libdivsufsort import nix_libdivsufsort
+from sods_packages.imported.nix_libdjinterop import nix_libdjinterop
+from sods_packages.imported.nix_libdlcr import nix_libdlcr
 from sods_packages.imported.nix_libdmapsharing import nix_libdmapsharing
 from sods_packages.imported.nix_libdmtx import nix_libdmtx
+from sods_packages.imported.nix_libdmx import nix_libdmx
 from sods_packages.imported.nix_libdnet import nix_libdnet
 from sods_packages.imported.nix_libdnf import nix_libdnf
+from sods_packages.imported.nix_libdng import nix_libdng
 from sods_packages.imported.nix_libdom import nix_libdom
 from sods_packages.imported.nix_libdovi import nix_libdovi
 from sods_packages.imported.nix_libdrm import nix_libdrm
@@ -15384,6 +15392,7 @@ from sods_packages.imported.nix_openmpi import nix_openmpi
 from sods_packages.imported.nix_openpace import nix_openpace
 from sods_packages.imported.nix_openpgl import nix_openpgl
 from sods_packages.imported.nix_openpyxl import nix_openpyxl
+from sods_packages.imported.nix_opensc import nix_opensc
 from sods_packages.imported.nix_openscenegraph import nix_openscenegraph
 from sods_packages.imported.nix_openscenegraph_2024_build import nix_openscenegraph_2024_build
 from sods_packages.imported.nix_openshadinglanguage import nix_openshadinglanguage
@@ -31663,17 +31672,25 @@ PACKAGES: Map[str, Package] = Map([
   ('libde265', nix_libde265),
   ('libdecor', nix_libdecor),
   ('libdeflate', nix_libdeflate),
+  ('libdeltachat', nix_libdeltachat),
   ('libdex', nix_libdex),
   ('libdht', nix_libdht),
   ('libdicom', nix_libdicom),
   ('libdict', nix_libdict),
+  ('libdigidocpp', nix_libdigidocpp),
   ('libdiscid', nix_libdiscid),
+  ('libdislocator', nix_libdislocator),
   ('libdisplay-info', nix_libdisplay_info),
+  ('libdivecomputer', nix_libdivecomputer),
   ('libdivsufsort', nix_libdivsufsort),
+  ('libdjinterop', nix_libdjinterop),
+  ('libdlcr', nix_libdlcr),
   ('libdmapsharing', nix_libdmapsharing),
   ('libdmtx', nix_libdmtx),
+  ('libdmx', nix_libdmx),
   ('libdnet', nix_libdnet),
   ('libdnf', nix_libdnf),
+  ('libdng', nix_libdng),
   ('libdom', nix_libdom),
   ('libdovi', nix_libdovi),
   ('libdrm', nix_libdrm),
@@ -32938,6 +32955,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openpace', nix_openpace),
   ('openpgl', nix_openpgl),
   ('openpyxl', nix_openpyxl),
+  ('opensc', nix_opensc),
   ('openscenegraph', nix_openscenegraph),
   ('openscenegraph-2024-build', nix_openscenegraph_2024_build),
   ('openshadinglanguage', nix_openshadinglanguage),
