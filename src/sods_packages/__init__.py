@@ -932,6 +932,7 @@ from sods_packages.imported.nix_LrcParser import nix_LrcParser
 from sods_packages.imported.nix_LuceneNet303r2 import nix_LuceneNet303r2
 from sods_packages.imported.nix_M33_Linux import nix_M33_Linux
 from sods_packages.imported.nix_MAB_DotIgnore import nix_MAB_DotIgnore
+from sods_packages.imported.nix_MAR1D import nix_MAR1D
 from sods_packages.imported.nix_MCE import nix_MCE
 from sods_packages.imported.nix_MCE_Shared import nix_MCE_Shared
 from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
@@ -8713,6 +8714,7 @@ from sods_packages.imported.nix_fastnlo_toolkit import nix_fastnlo_toolkit
 from sods_packages.imported.nix_fastnumbers import nix_fastnumbers
 from sods_packages.imported.nix_fastp import nix_fastp
 from sods_packages.imported.nix_fastpbkdf2 import nix_fastpbkdf2
+from sods_packages.imported.nix_fastpfor import nix_fastpfor
 from sods_packages.imported.nix_fastqc import nix_fastqc
 from sods_packages.imported.nix_fasttext import nix_fasttext
 from sods_packages.imported.nix_fasttrackml import nix_fasttrackml
@@ -11843,6 +11845,7 @@ from sods_packages.imported.nix_hnix_store_core import nix_hnix_store_core
 from sods_packages.imported.nix_hnix_store_remote import nix_hnix_store_remote
 from sods_packages.imported.nix_hns import nix_hns
 from sods_packages.imported.nix_hnswlib import nix_hnswlib
+from sods_packages.imported.nix_hnswlib_d7bb3bbd59220f62203012b2f649aa537cc97cdc import nix_hnswlib_d7bb3bbd59220f62203012b2f649aa537cc97cdc
 from sods_packages.imported.nix_hoard import nix_hoard
 from sods_packages.imported.nix_hoauth2 import nix_hoauth2
 from sods_packages.imported.nix_hobbits import nix_hobbits
@@ -15935,8 +15938,32 @@ from sods_packages.imported.nix_mangl import nix_mangl
 from sods_packages.imported.nix_mango import nix_mango
 from sods_packages.imported.nix_mangohud import nix_mangohud
 from sods_packages.imported.nix_mangojuice import nix_mangojuice
+from sods_packages.imported.nix_mani import nix_mani
+from sods_packages.imported.nix_manifest_tool import nix_manifest_tool
 from sods_packages.imported.nix_manifold import nix_manifold
+from sods_packages.imported.nix_manim import nix_manim
+from sods_packages.imported.nix_manim_slides import nix_manim_slides
+from sods_packages.imported.nix_manix import nix_manix
+from sods_packages.imported.nix_manticore_cctz import nix_manticore_cctz
+from sods_packages.imported.nix_manticore_columnar import nix_manticore_columnar
+from sods_packages.imported.nix_manticore_xxhash import nix_manticore_xxhash
+from sods_packages.imported.nix_manticoresearch import nix_manticoresearch
+from sods_packages.imported.nix_mantra import nix_mantra
 from sods_packages.imported.nix_manuel import nix_manuel
+from sods_packages.imported.nix_manuskript import nix_manuskript
+from sods_packages.imported.nix_map import nix_map
+from sods_packages.imported.nix_mapcache import nix_mapcache
+from sods_packages.imported.nix_mapcidr import nix_mapcidr
+from sods_packages.imported.nix_mapillary_desktop_uploader import nix_mapillary_desktop_uploader
+from sods_packages.imported.nix_mapillary_tools import nix_mapillary_tools
+from sods_packages.imported.nix_maplestory_cursor import nix_maplestory_cursor
+from sods_packages.imported.nix_maplibre_native import nix_maplibre_native
+from sods_packages.imported.nix_mapnik import nix_mapnik
+from sods_packages.imported.nix_mapproxy import nix_mapproxy
+from sods_packages.imported.nix_mapscii import nix_mapscii
+from sods_packages.imported.nix_mapserver import nix_mapserver
+from sods_packages.imported.nix_maptool import nix_maptool
+from sods_packages.imported.nix_marathi_cursive import nix_marathi_cursive
 from sods_packages.imported.nix_marathon import nix_marathon
 from sods_packages.imported.nix_marathon_eternal import nix_marathon_eternal
 from sods_packages.imported.nix_marathon_evil import nix_marathon_evil
@@ -16378,6 +16405,7 @@ from sods_packages.imported.nix_numexpr import nix_numexpr
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_numpydoc import nix_numpydoc
 from sods_packages.imported.nix_numsa import nix_numsa
+from sods_packages.imported.nix_nunicode import nix_nunicode
 from sods_packages.imported.nix_nurl import nix_nurl
 from sods_packages.imported.nix_nuspell import nix_nuspell
 from sods_packages.imported.nix_nv_codec_headers import nix_nv_codec_headers
@@ -16755,6 +16783,7 @@ from sods_packages.imported.nix_persistent_test import nix_persistent_test
 from sods_packages.imported.nix_petsc import nix_petsc
 from sods_packages.imported.nix_pexpect import nix_pexpect
 from sods_packages.imported.nix_pg8000 import nix_pg8000
+from sods_packages.imported.nix_pgm_index import nix_pgm_index
 from sods_packages.imported.nix_pgpy import nix_pgpy
 from sods_packages.imported.nix_phodav import nix_phodav
 from sods_packages.imported.nix_phonenumbers import nix_phonenumbers
@@ -17256,6 +17285,7 @@ from sods_packages.imported.nix_python_ldap import nix_python_ldap
 from sods_packages.imported.nix_python_lorem import nix_python_lorem
 from sods_packages.imported.nix_python_magic import nix_python_magic
 from sods_packages.imported.nix_python_magnumclient import nix_python_magnumclient
+from sods_packages.imported.nix_python_manilaclient import nix_python_manilaclient
 from sods_packages.imported.nix_python_memcached import nix_python_memcached
 from sods_packages.imported.nix_python_mpd2 import nix_python_mpd2
 from sods_packages.imported.nix_python_multipart import nix_python_multipart
@@ -18008,6 +18038,7 @@ from sods_packages.imported.nix_stp import nix_stp
 from sods_packages.imported.nix_strace import nix_strace
 from sods_packages.imported.nix_streaming import nix_streaming
 from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
+from sods_packages.imported.nix_streamvbyte import nix_streamvbyte
 from sods_packages.imported.nix_strict import nix_strict
 from sods_packages.imported.nix_strict_rfc3339 import nix_strict_rfc3339
 from sods_packages.imported.nix_strictyaml import nix_strictyaml
@@ -18387,6 +18418,7 @@ from sods_packages.imported.nix_uncertainties import nix_uncertainties
 from sods_packages.imported.nix_uncompresspy import nix_uncompresspy
 from sods_packages.imported.nix_uncrustify import nix_uncrustify
 from sods_packages.imported.nix_undmg import nix_undmg
+from sods_packages.imported.nix_uni_algo import nix_uni_algo
 from sods_packages.imported.nix_unibilium import nix_unibilium
 from sods_packages.imported.nix_unicode_collation import nix_unicode_collation
 from sods_packages.imported.nix_unicode_data import nix_unicode_data
@@ -19792,6 +19824,7 @@ PACKAGES: Map[str, Package] = Map([
   ('LuceneNet303r2', nix_LuceneNet303r2),
   ('M33-Linux', nix_M33_Linux),
   ('MAB.DotIgnore', nix_MAB_DotIgnore),
+  ('MAR1D', nix_MAR1D),
   ('MCE', nix_MCE),
   ('MCE-Shared', nix_MCE_Shared),
   ('MIME-Base32', nix_MIME_Base32),
@@ -27573,6 +27606,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fastnumbers', nix_fastnumbers),
   ('fastp', nix_fastp),
   ('fastpbkdf2', nix_fastpbkdf2),
+  ('fastpfor', nix_fastpfor),
   ('fastqc', nix_fastqc),
   ('fasttext', nix_fasttext),
   ('fasttrackml', nix_fasttrackml),
@@ -30703,6 +30737,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hnix-store-remote', nix_hnix_store_remote),
   ('hns', nix_hns),
   ('hnswlib', nix_hnswlib),
+  ('hnswlib-d7bb3bbd59220f62203012b2f649aa537cc97cdc', nix_hnswlib_d7bb3bbd59220f62203012b2f649aa537cc97cdc),
   ('hoard', nix_hoard),
   ('hoauth2', nix_hoauth2),
   ('hobbits', nix_hobbits),
@@ -34795,8 +34830,32 @@ PACKAGES: Map[str, Package] = Map([
   ('mango', nix_mango),
   ('mangohud', nix_mangohud),
   ('mangojuice', nix_mangojuice),
+  ('mani', nix_mani),
+  ('manifest-tool', nix_manifest_tool),
   ('manifold', nix_manifold),
+  ('manim', nix_manim),
+  ('manim-slides', nix_manim_slides),
+  ('manix', nix_manix),
+  ('manticore-cctz', nix_manticore_cctz),
+  ('manticore-columnar', nix_manticore_columnar),
+  ('manticore-xxhash', nix_manticore_xxhash),
+  ('manticoresearch', nix_manticoresearch),
+  ('mantra', nix_mantra),
   ('manuel', nix_manuel),
+  ('manuskript', nix_manuskript),
+  ('map', nix_map),
+  ('mapcache', nix_mapcache),
+  ('mapcidr', nix_mapcidr),
+  ('mapillary-desktop-uploader', nix_mapillary_desktop_uploader),
+  ('mapillary-tools', nix_mapillary_tools),
+  ('maplestory-cursor', nix_maplestory_cursor),
+  ('maplibre-native', nix_maplibre_native),
+  ('mapnik', nix_mapnik),
+  ('mapproxy', nix_mapproxy),
+  ('mapscii', nix_mapscii),
+  ('mapserver', nix_mapserver),
+  ('maptool', nix_maptool),
+  ('marathi-cursive', nix_marathi_cursive),
   ('marathon', nix_marathon),
   ('marathon-eternal', nix_marathon_eternal),
   ('marathon-evil', nix_marathon_evil),
@@ -35238,6 +35297,7 @@ PACKAGES: Map[str, Package] = Map([
   ('numpy', nix_numpy),
   ('numpydoc', nix_numpydoc),
   ('numsa', nix_numsa),
+  ('nunicode', nix_nunicode),
   ('nurl', nix_nurl),
   ('nuspell', nix_nuspell),
   ('nv-codec-headers', nix_nv_codec_headers),
@@ -35615,6 +35675,7 @@ PACKAGES: Map[str, Package] = Map([
   ('petsc', nix_petsc),
   ('pexpect', nix_pexpect),
   ('pg8000', nix_pg8000),
+  ('pgm-index', nix_pgm_index),
   ('pgpy', nix_pgpy),
   ('phodav', nix_phodav),
   ('phonenumbers', nix_phonenumbers),
@@ -36116,6 +36177,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-lorem', nix_python_lorem),
   ('python-magic', nix_python_magic),
   ('python-magnumclient', nix_python_magnumclient),
+  ('python-manilaclient', nix_python_manilaclient),
   ('python-memcached', nix_python_memcached),
   ('python-mpd2', nix_python_mpd2),
   ('python-multipart', nix_python_multipart),
@@ -36868,6 +36930,7 @@ PACKAGES: Map[str, Package] = Map([
   ('strace', nix_strace),
   ('streaming', nix_streaming),
   ('streaming-commons', nix_streaming_commons),
+  ('streamvbyte', nix_streamvbyte),
   ('strict', nix_strict),
   ('strict-rfc3339', nix_strict_rfc3339),
   ('strictyaml', nix_strictyaml),
@@ -37247,6 +37310,7 @@ PACKAGES: Map[str, Package] = Map([
   ('uncompresspy', nix_uncompresspy),
   ('uncrustify', nix_uncrustify),
   ('undmg', nix_undmg),
+  ('uni-algo', nix_uni_algo),
   ('unibilium', nix_unibilium),
   ('unicode-collation', nix_unicode_collation),
   ('unicode-data', nix_unicode_data),

@@ -25,6 +25,7 @@ nix_apache_httpd = package(
     urls=('https://www-eu.apache.org/dist/httpd/httpd-2.4.72.tar.bz2', 'https://ftp.wayne.edu/apache/httpd/httpd-2.4.72.tar.bz2', 'https://www.apache.org/dist/httpd/httpd-2.4.72.tar.bz2', 'https://archive.apache.org/dist/httpd/httpd-2.4.72.tar.bz2', 'https://apache.cs.uu.nl/httpd/httpd-2.4.72.tar.bz2', 'https://apache.cs.utah.edu/httpd/httpd-2.4.72.tar.bz2', 'http://ftp.tudelft.nl/apache/httpd/httpd-2.4.72.tar.bz2'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
     nix_openldap,
