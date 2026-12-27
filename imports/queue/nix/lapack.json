@@ -1,9 +1,9 @@
 {
-  "attempts": 3,
+  "attempts": 2,
   "attr": "lapack",
   "error": "lapack: missing source metadata",
   "last_triage_at": "2026-12-27T11:41:32Z",
-  "last_triage_error": "hermes failed (exit 1) or build validation failed",
+  "last_triage_error": "requeued: the previous attempt ended when the triage session exited without writing an outcome, so the entry was retired as needs-human without a verdict. The preserved lapack fixes are restored on the next attempt.",
   "metadata": {
     "attr": "lapack",
     "availableOnHost": true,
@@ -80,5 +80,5 @@
     "version": "3"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-human"
+  "status": "needs-triage"
 }
