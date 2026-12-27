@@ -11,19 +11,18 @@ from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_xxhash import nix_xxhash
 from sods_packages.imported.nix_lcms2 import nix_lcms2
 from sods_packages.imported.nix_shaderc import nix_shaderc
 from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libplacebo = package(
   name='libplacebo',
-  version='5.264.1',
+  version='7.387.0',
   source=origin(
     name='source',
-    sha256='1bx62afv8r8sj08c9cnydi87bwh34jml0c0bzywihlf98yw9yiv0',
-    url='https://code.videolan.org/api/v4/projects/videolan%2Flibplacebo/repository/archive.tar.gz?sha=v5.264.1',
+    sha256='133q2rnv8km743kip99x4kv03i1z35zalrvzdqn9a0gf5vbvd21x',
+    url='https://code.videolan.org/api/v4/projects/videolan%2Flibplacebo/repository/archive.tar.gz?sha=refs%2Ftags%2Fv7.387.0',
     recursive=True,
     directory=True,
   ),
@@ -36,11 +35,10 @@ nix_libplacebo = package(
     nix_libx11,
     nix_libglvnd,
     nix_jinja2,
+    nix_xxhash,
     nix_lcms2,
     nix_shaderc,
     nix_vulkan_loader,
-    nix_meson,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Reusable library for GPU-accelerated video/image rendering primitives',

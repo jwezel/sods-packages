@@ -14574,22 +14574,32 @@ from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
 from sods_packages.imported.nix_libpeas import nix_libpeas
 from sods_packages.imported.nix_libpeas_1_38_1 import nix_libpeas_1_38_1
+from sods_packages.imported.nix_libpff import nix_libpff
 from sods_packages.imported.nix_libpfm import nix_libpfm
+from sods_packages.imported.nix_libpg_query import nix_libpg_query
+from sods_packages.imported.nix_libpgf import nix_libpgf
+from sods_packages.imported.nix_libphidget22 import nix_libphidget22
+from sods_packages.imported.nix_libphidget22extra import nix_libphidget22extra
 from sods_packages.imported.nix_libphonenumber import nix_libphonenumber
+from sods_packages.imported.nix_libpinyin import nix_libpinyin
 from sods_packages.imported.nix_libpipeline import nix_libpipeline
+from sods_packages.imported.nix_libpisp import nix_libpisp
 from sods_packages.imported.nix_libpkg_config import nix_libpkg_config
 from sods_packages.imported.nix_libpkgmanifest import nix_libpkgmanifest
 from sods_packages.imported.nix_libplacebo import nix_libplacebo
 from sods_packages.imported.nix_libplacebo_7_387_0 import nix_libplacebo_7_387_0
 from sods_packages.imported.nix_libplasma import nix_libplasma
+from sods_packages.imported.nix_libplctag import nix_libplctag
 from sods_packages.imported.nix_libplist import nix_libplist
 from sods_packages.imported.nix_libpng import nix_libpng
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libpointmatcher import nix_libpointmatcher
 from sods_packages.imported.nix_libpoly import nix_libpoly
 from sods_packages.imported.nix_libpoly_0_2_0 import nix_libpoly_0_2_0
 from sods_packages.imported.nix_libportal import nix_libportal
 from sods_packages.imported.nix_libportal_gtk3 import nix_libportal_gtk3
 from sods_packages.imported.nix_libportal_gtk4 import nix_libportal_gtk4
+from sods_packages.imported.nix_libportal_qt5 import nix_libportal_qt5
 from sods_packages.imported.nix_libppd import nix_libppd
 from sods_packages.imported.nix_libpq import nix_libpq
 from sods_packages.imported.nix_libprojectm import nix_libprojectm
@@ -15789,6 +15799,7 @@ from sods_packages.imported.nix_pixel_font_knife import nix_pixel_font_knife
 from sods_packages.imported.nix_pixman import nix_pixman
 from sods_packages.imported.nix_pjsip import nix_pjsip
 from sods_packages.imported.nix_pkcs11_helper import nix_pkcs11_helper
+from sods_packages.imported.nix_pkgconf import nix_pkgconf
 from sods_packages.imported.nix_pkgconfig import nix_pkgconfig
 from sods_packages.imported.nix_pkginfo import nix_pkginfo
 from sods_packages.imported.nix_plasma_activities import nix_plasma_activities
@@ -32334,22 +32345,32 @@ PACKAGES: Map[str, Package] = Map([
   ('libpciaccess', nix_libpciaccess),
   ('libpeas', nix_libpeas),
   ('libpeas-1.38.1', nix_libpeas_1_38_1),
+  ('libpff', nix_libpff),
   ('libpfm', nix_libpfm),
+  ('libpg_query', nix_libpg_query),
+  ('libpgf', nix_libpgf),
+  ('libphidget22', nix_libphidget22),
+  ('libphidget22extra', nix_libphidget22extra),
   ('libphonenumber', nix_libphonenumber),
+  ('libpinyin', nix_libpinyin),
   ('libpipeline', nix_libpipeline),
+  ('libpisp', nix_libpisp),
   ('libpkg-config', nix_libpkg_config),
   ('libpkgmanifest', nix_libpkgmanifest),
   ('libplacebo', nix_libplacebo),
   ('libplacebo-7.387.0', nix_libplacebo_7_387_0),
   ('libplasma', nix_libplasma),
+  ('libplctag', nix_libplctag),
   ('libplist', nix_libplist),
   ('libpng', nix_libpng),
   ('libpng-apng', nix_libpng_apng),
+  ('libpointmatcher', nix_libpointmatcher),
   ('libpoly', nix_libpoly),
   ('libpoly-0.2.0', nix_libpoly_0_2_0),
   ('libportal', nix_libportal),
   ('libportal-gtk3', nix_libportal_gtk3),
   ('libportal-gtk4', nix_libportal_gtk4),
+  ('libportal-qt5', nix_libportal_qt5),
   ('libppd', nix_libppd),
   ('libpq', nix_libpq),
   ('libprojectm', nix_libprojectm),
@@ -33549,6 +33570,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pixman', nix_pixman),
   ('pjsip', nix_pjsip),
   ('pkcs11-helper', nix_pkcs11_helper),
+  ('pkgconf', nix_pkgconf),
   ('pkgconfig', nix_pkgconfig),
   ('pkginfo', nix_pkginfo),
   ('plasma-activities', nix_plasma_activities),

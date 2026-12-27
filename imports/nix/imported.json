@@ -89430,6 +89430,9 @@
     "variable": "nix_libpciaccess"
   },
   "libpeas": {
+    "aliases": [
+      "libpeas2"
+    ],
     "attr": "libpeas",
     "module": "nix_libpeas",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -89441,38 +89444,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpeas_1_38_1"
   },
+  "libpff": {
+    "attr": "libpff",
+    "module": "nix_libpff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpff"
+  },
   "libpfm": {
-    "attr": "dependency:/nix/store/rwjz0iwbqm2jvapjva91830p8p4i6xbr-libpfm-4.14.1.drv",
+    "attr": "libpfm",
     "module": "nix_libpfm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpfm"
   },
+  "libpg_query": {
+    "attr": "libpg_query",
+    "module": "nix_libpg_query",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpg_query"
+  },
+  "libpgf": {
+    "attr": "libpgf",
+    "module": "nix_libpgf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpgf"
+  },
+  "libphidget22": {
+    "attr": "libphidget22",
+    "module": "nix_libphidget22",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libphidget22"
+  },
+  "libphidget22extra": {
+    "attr": "libphidget22extra",
+    "module": "nix_libphidget22extra",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libphidget22extra"
+  },
   "libphonenumber": {
-    "attr": "dependency:/nix/store/1fjbqz1g2cl8xwp77dinl2sfw8sppza3-libphonenumber-9.0.45.drv",
+    "attr": "libphonenumber",
     "module": "nix_libphonenumber",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libphonenumber"
   },
+  "libpinyin": {
+    "attr": "libpinyin",
+    "module": "nix_libpinyin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpinyin"
+  },
   "libpipeline": {
-    "attr": "dependency:/nix/store/ymn0qxmgggkvii1h9racfr0h29mjkig7-libpipeline-1.5.8.drv",
+    "attr": "libpipeline",
     "module": "nix_libpipeline",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpipeline"
   },
+  "libpisp": {
+    "attr": "libpisp",
+    "module": "nix_libpisp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpisp"
+  },
   "libpkg-config": {
-    "attr": "dependency:/nix/store/ksv1fqchsbmphkim8cgnkp0qdw39b09l-libpkg-config-0.1.4.drv",
+    "attr": "libpkg-config",
     "module": "nix_libpkg_config",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpkg_config"
   },
   "libpkgmanifest": {
-    "attr": "dependency:/nix/store/3lphninv17s04s0306cnzq6h8mgms3lw-libpkgmanifest-0.5.9.drv",
+    "attr": "libpkgmanifest",
     "module": "nix_libpkgmanifest",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpkgmanifest"
   },
   "libplacebo": {
-    "attr": "dependency:/nix/store/7x679li5j85hzv5gp3z46fypzad947jm-libplacebo-5.264.1.drv",
+    "aliases": [
+      "libplacebo_5"
+    ],
+    "attr": "libplacebo",
     "module": "nix_libplacebo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libplacebo"
@@ -89489,8 +89537,14 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libplasma"
   },
+  "libplctag": {
+    "attr": "libplctag",
+    "module": "nix_libplctag",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libplctag"
+  },
   "libplist": {
-    "attr": "dependency:/nix/store/r00197cbb858nl9cm2macy1paj5qaj1y-libplist-2.7.0.drv",
+    "attr": "libplist",
     "module": "nix_libplist",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libplist"
@@ -89502,13 +89556,22 @@
     "variable": "nix_libpng"
   },
   "libpng-apng": {
+    "aliases": [
+      "libpng"
+    ],
     "attr": "dependency:/nix/store/xwy7qsgq02wrwn0q83vqldjmxx1rkwz4-libpng-apng-1.6.59.drv",
     "module": "nix_libpng_apng",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpng_apng"
   },
+  "libpointmatcher": {
+    "attr": "libpointmatcher",
+    "module": "nix_libpointmatcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libpointmatcher"
+  },
   "libpoly": {
-    "attr": "dependency:/nix/store/cy2mpryix0mz6mqrgr1l8mfvbj72b8k7-libpoly-0.2.1.drv",
+    "attr": "libpoly",
     "module": "nix_libpoly",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libpoly"
@@ -89520,22 +89583,28 @@
     "variable": "nix_libpoly_0_2_0"
   },
   "libportal": {
-    "attr": "dependency:/nix/store/3qlq083iykjls7zdr12p3gn2ll1i487s-libportal-0.9.1.drv",
+    "attr": "libportal",
     "module": "nix_libportal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libportal"
   },
   "libportal-gtk3": {
-    "attr": "dependency:/nix/store/36dz4yqivpcxahcw650wag53gfns3hrh-libportal-gtk3-0.9.1.drv",
+    "attr": "libportal-gtk3",
     "module": "nix_libportal_gtk3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libportal_gtk3"
   },
   "libportal-gtk4": {
-    "attr": "dependency:/nix/store/ywimmv8zgdqczgx3qx6j1gwsahyldhjw-libportal-gtk4-0.9.1.drv",
+    "attr": "libportal-gtk4",
     "module": "nix_libportal_gtk4",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libportal_gtk4"
+  },
+  "libportal-qt5": {
+    "attr": "libportal-qt5",
+    "module": "nix_libportal_qt5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libportal_qt5"
   },
   "libppd": {
     "attr": "dependency:/nix/store/4ybx5g0ijpk0rci4d75m81365p3qcrnf-libppd-2.1.1.drv",
@@ -96877,6 +96946,12 @@
     "module": "nix_pkcs11_helper",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkcs11_helper"
+  },
+  "pkgconf": {
+    "attr": "libpkgconf",
+    "module": "nix_pkgconf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkgconf"
   },
   "pkgconfig": {
     "attr": "dependency:/nix/store/k9q6925b3yhvqvxacv0jccn0llsz404n-python3.14-pkgconfig-1.6.0.drv",

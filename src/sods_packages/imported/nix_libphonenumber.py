@@ -5,7 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_openjdk import nix_openjdk
-from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
 from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_gtest import nix_gtest
@@ -24,7 +24,7 @@ nix_libphonenumber = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_openjdk,
-    nix_protobuf,
+    nix_protobuf_36_2,
     nix_icu4c,
     nix_boost,
     nix_gtest,
