@@ -5915,6 +5915,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_MediatR"
   },
+  "MeerK40t": {
+    "attr": "meerk40t",
+    "module": "nix_MeerK40t",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_MeerK40t"
+  },
   "MegaApiClient": {
     "attr": "dependency:/nix/store/ag5jybc17siashlxqvkccy8bq5dmd3wk-MegaApiClient-1.10.4.drv",
     "module": "nix_MegaApiClient",
@@ -100681,17 +100687,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mediainfo"
   },
+  "mediainfo-gui": {
+    "attr": "mediainfo-gui",
+    "module": "nix_mediainfo_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mediainfo_gui"
+  },
+  "mediamtx": {
+    "attr": "mediamtx",
+    "module": "nix_mediamtx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mediamtx"
+  },
   "mediastreamer2": {
     "attr": "dependency:/nix/store/qs0a3lh530ayx9bic69yrqwmim7kq158-mediastreamer2-5.5.36.drv",
     "module": "nix_mediastreamer2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mediastreamer2"
   },
+  "mediasynclite": {
+    "attr": "mediasynclite",
+    "module": "nix_mediasynclite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mediasynclite"
+  },
+  "mediathekview": {
+    "attr": "mediathekview",
+    "module": "nix_mediathekview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mediathekview"
+  },
+  "mediawiki": {
+    "attr": "mediawiki",
+    "module": "nix_mediawiki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mediawiki"
+  },
+  "mediawriter": {
+    "attr": "mediawriter",
+    "module": "nix_mediawriter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mediawriter"
+  },
+  "medio": {
+    "attr": "medio",
+    "module": "nix_medio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_medio"
+  },
+  "mednafen": {
+    "attr": "mednafen",
+    "module": "nix_mednafen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mednafen"
+  },
+  "mednafen-server": {
+    "attr": "mednafen-server",
+    "module": "nix_mednafen_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mednafen_server"
+  },
+  "mednaffe": {
+    "attr": "mednaffe",
+    "module": "nix_mednaffe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mednaffe"
+  },
+  "medusa": {
+    "attr": "medusa",
+    "module": "nix_medusa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_medusa"
+  },
+  "meek": {
+    "attr": "meek",
+    "module": "nix_meek",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meek"
+  },
+  "meerk40t-camera": {
+    "attr": "meerk40t-camera",
+    "module": "nix_meerk40t_camera",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meerk40t_camera"
+  },
+  "meg": {
+    "attr": "meg",
+    "module": "nix_meg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meg"
+  },
+  "megabasterd": {
+    "attr": "megabasterd",
+    "module": "nix_megabasterd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_megabasterd"
+  },
+  "megacli": {
+    "attr": "megacli",
+    "module": "nix_megacli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_megacli"
+  },
+  "megacmd": {
+    "attr": "megacmd",
+    "module": "nix_megacmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_megacmd"
+  },
+  "megaglest": {
+    "attr": "megaglest",
+    "module": "nix_megaglest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_megaglest"
+  },
+  "megahit": {
+    "attr": "megahit",
+    "module": "nix_megahit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_megahit"
+  },
+  "megam": {
+    "attr": "megam",
+    "module": "nix_megam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_megam"
+  },
   "megaparsec": {
     "attr": "dependency:/nix/store/3cw9fhx3b9dmbpyxfpi6nhr57pm96mvq-megaparsec-9.7.0.drv",
     "module": "nix_megaparsec",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_megaparsec"
+  },
+  "megapixels": {
+    "attr": "megapixels",
+    "module": "nix_megapixels",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_megapixels"
+  },
+  "megasync": {
+    "attr": "megasync",
+    "module": "nix_megasync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_megasync"
   },
   "melange": {
     "attr": "dependency:/nix/store/vhashy4n7nrgjdzjq2pzmv1ma5wazkmx-ocaml5.5.2-melange-7.0.1-55.drv",

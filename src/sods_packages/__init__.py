@@ -987,6 +987,7 @@ from sods_packages.imported.nix_Math_Random_ISAAC import nix_Math_Random_ISAAC
 from sods_packages.imported.nix_MatrixZulipBridge import nix_MatrixZulipBridge
 from sods_packages.imported.nix_McMaster_Extensions_CommandLineUtils import nix_McMaster_Extensions_CommandLineUtils
 from sods_packages.imported.nix_MediatR import nix_MediatR
+from sods_packages.imported.nix_MeerK40t import nix_MeerK40t
 from sods_packages.imported.nix_MegaApiClient import nix_MegaApiClient
 from sods_packages.imported.nix_MemoTrie import nix_MemoTrie
 from sods_packages.imported.nix_MenhirLib import nix_MenhirLib
@@ -16374,8 +16375,30 @@ from sods_packages.imported.nix_mediafire_rs import nix_mediafire_rs
 from sods_packages.imported.nix_mediagoblin import nix_mediagoblin
 from sods_packages.imported.nix_mediaharbor import nix_mediaharbor
 from sods_packages.imported.nix_mediainfo import nix_mediainfo
+from sods_packages.imported.nix_mediainfo_gui import nix_mediainfo_gui
+from sods_packages.imported.nix_mediamtx import nix_mediamtx
 from sods_packages.imported.nix_mediastreamer2 import nix_mediastreamer2
+from sods_packages.imported.nix_mediasynclite import nix_mediasynclite
+from sods_packages.imported.nix_mediathekview import nix_mediathekview
+from sods_packages.imported.nix_mediawiki import nix_mediawiki
+from sods_packages.imported.nix_mediawriter import nix_mediawriter
+from sods_packages.imported.nix_medio import nix_medio
+from sods_packages.imported.nix_mednafen import nix_mednafen
+from sods_packages.imported.nix_mednafen_server import nix_mednafen_server
+from sods_packages.imported.nix_mednaffe import nix_mednaffe
+from sods_packages.imported.nix_medusa import nix_medusa
+from sods_packages.imported.nix_meek import nix_meek
+from sods_packages.imported.nix_meerk40t_camera import nix_meerk40t_camera
+from sods_packages.imported.nix_meg import nix_meg
+from sods_packages.imported.nix_megabasterd import nix_megabasterd
+from sods_packages.imported.nix_megacli import nix_megacli
+from sods_packages.imported.nix_megacmd import nix_megacmd
+from sods_packages.imported.nix_megaglest import nix_megaglest
+from sods_packages.imported.nix_megahit import nix_megahit
+from sods_packages.imported.nix_megam import nix_megam
 from sods_packages.imported.nix_megaparsec import nix_megaparsec
+from sods_packages.imported.nix_megapixels import nix_megapixels
+from sods_packages.imported.nix_megasync import nix_megasync
 from sods_packages.imported.nix_melange import nix_melange
 from sods_packages.imported.nix_melange_edn_melange import nix_melange_edn_melange
 from sods_packages.imported.nix_melange_fetch import nix_melange_fetch
@@ -20233,6 +20256,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MatrixZulipBridge', nix_MatrixZulipBridge),
   ('McMaster.Extensions.CommandLineUtils', nix_McMaster_Extensions_CommandLineUtils),
   ('MediatR', nix_MediatR),
+  ('MeerK40t', nix_MeerK40t),
   ('MegaApiClient', nix_MegaApiClient),
   ('MemoTrie', nix_MemoTrie),
   ('MenhirLib', nix_MenhirLib),
@@ -35620,8 +35644,30 @@ PACKAGES: Map[str, Package] = Map([
   ('mediagoblin', nix_mediagoblin),
   ('mediaharbor', nix_mediaharbor),
   ('mediainfo', nix_mediainfo),
+  ('mediainfo-gui', nix_mediainfo_gui),
+  ('mediamtx', nix_mediamtx),
   ('mediastreamer2', nix_mediastreamer2),
+  ('mediasynclite', nix_mediasynclite),
+  ('mediathekview', nix_mediathekview),
+  ('mediawiki', nix_mediawiki),
+  ('mediawriter', nix_mediawriter),
+  ('medio', nix_medio),
+  ('mednafen', nix_mednafen),
+  ('mednafen-server', nix_mednafen_server),
+  ('mednaffe', nix_mednaffe),
+  ('medusa', nix_medusa),
+  ('meek', nix_meek),
+  ('meerk40t-camera', nix_meerk40t_camera),
+  ('meg', nix_meg),
+  ('megabasterd', nix_megabasterd),
+  ('megacli', nix_megacli),
+  ('megacmd', nix_megacmd),
+  ('megaglest', nix_megaglest),
+  ('megahit', nix_megahit),
+  ('megam', nix_megam),
   ('megaparsec', nix_megaparsec),
+  ('megapixels', nix_megapixels),
+  ('megasync', nix_megasync),
   ('melange', nix_melange),
   ('melange-edn-melange', nix_melange_edn_melange),
   ('melange-fetch', nix_melange_fetch),
