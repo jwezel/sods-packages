@@ -91916,14 +91916,45 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxklavier"
   },
+  "libxl": {
+    "attr": "libxl",
+    "module": "nix_libxl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxl"
+  },
+  "libxls": {
+    "attr": "libxls",
+    "module": "nix_libxls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxls"
+  },
+  "libxlsxwriter": {
+    "attr": "libxlsxwriter",
+    "module": "nix_libxlsxwriter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxlsxwriter"
+  },
+  "libxmi": {
+    "attr": "libxmi",
+    "module": "nix_libxmi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxmi"
+  },
   "libxml++": {
+    "aliases": [
+      "libxmlxx",
+      "libxmlxx3"
+    ],
     "attr": "dependency:/nix/store/qyy22k3mhb7n9bcvzy4bkskg5f2ggssl-libxml++-2.40.1.drv",
     "module": "nix_libxml",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxml"
   },
   "libxml2": {
-    "attr": "dependency:local/libxml2",
+    "aliases": [
+      "libxml2_13"
+    ],
+    "attr": "libxml2",
     "module": "nix_libxml2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxml2"
@@ -91941,115 +91972,103 @@
     "variable": "nix_libxml2_2_15_4"
   },
   "libxmlb": {
-    "attr": "dependency:/nix/store/l4lx7kjmw1jngfxdnq7nqs07g1a3b4q8-libxmlb-0.3.27.drv",
+    "attr": "libxmlb",
     "module": "nix_libxmlb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxmlb"
   },
   "libxmlxx5": {
-    "attr": "dependency:/nix/store/p8s3vsqv2y7w95i42hxyma72p4lhn2sa-libxmlxx5-5.6.1.drv",
+    "attr": "libxmlxx5",
     "module": "nix_libxmlxx5",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxmlxx5"
   },
   "libxmp": {
-    "attr": "dependency:/nix/store/6igrbzwdj4k27vvjc1ahf9n7mlzz64mz-libxmp-4.7.4.drv",
+    "attr": "libxmp",
     "module": "nix_libxmp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxmp"
   },
   "libxmu": {
-    "aliases": [
-      "libXmu"
-    ],
-    "attr": "dependency:/nix/store/s01mzzz263dzxi1n1b72pdihpkdqpq8c-libxmu-1.3.1.drv",
+    "attr": "libxmu",
     "module": "nix_libxmu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxmu"
   },
   "libxnd": {
-    "attr": "dependency:/nix/store/1y33igygn5pwzg8rg14nrvpmzlyajchw-libxnd-0.2.0-unstable-2023-11-17.drv",
+    "attr": "libxnd",
     "module": "nix_libxnd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxnd"
   },
+  "libxo": {
+    "attr": "libxo",
+    "module": "nix_libxo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxo"
+  },
   "libxp": {
-    "aliases": [
-      "libXp"
-    ],
-    "attr": "dependency:/nix/store/69a3x3bxffd0xpcsdvlw2xv2dv0rfy0w-libxp-1.0.4.drv",
+    "attr": "libxp",
     "module": "nix_libxp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxp"
   },
+  "libxpdf": {
+    "attr": "libxpdf",
+    "module": "nix_libxpdf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxpdf"
+  },
   "libxpm": {
-    "aliases": [
-      "libXpm"
-    ],
-    "attr": "dependency:/nix/store/i7g5pymv1aiybws61jq4dk59zk1cb7id-libxpm-3.5.20.drv",
+    "attr": "libxpm",
     "module": "nix_libxpm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxpm"
   },
   "libxpresent": {
-    "aliases": [
-      "libXpresent"
-    ],
-    "attr": "dependency:/nix/store/dn43pgans8im3y69f686l1afyr16356z-libxpresent-1.0.2.drv",
+    "attr": "libxpresent",
     "module": "nix_libxpresent",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxpresent"
   },
   "libxrandr": {
-    "aliases": [
-      "libXrandr"
-    ],
-    "attr": "dependency:/nix/store/7x5ri4qpzg5r4bjq014h8i222dg5if8x-libxrandr-1.5.5.drv",
+    "attr": "libxrandr",
     "module": "nix_libxrandr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxrandr"
   },
   "libxrender": {
-    "aliases": [
-      "libXrender"
-    ],
-    "attr": "dependency:/nix/store/mzy71pfcmxm5n3lbpdha5llrkz111bp4-libxrender-0.9.13.drv",
+    "attr": "libxrender",
     "module": "nix_libxrender",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxrender"
   },
   "libxres": {
-    "aliases": [
-      "libXres"
-    ],
-    "attr": "dependency:/nix/store/p5qanlciwj3cldrk6bxjqrapp92cvdf3-libxres-1.2.3.drv",
+    "attr": "libxres",
     "module": "nix_libxres",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxres"
   },
   "libxscrnsaver": {
-    "aliases": [
-      "libXScrnSaver"
-    ],
-    "attr": "dependency:/nix/store/sdywpx58jpv4zryb5h3fw008njnj01x0-libxscrnsaver-1.2.5.drv",
+    "attr": "libxscrnsaver",
     "module": "nix_libxscrnsaver",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxscrnsaver"
   },
   "libxshmfence": {
-    "attr": "dependency:/nix/store/6pblf3y7hibdfmdqnd5x5980yabfa0rz-libxshmfence-1.3.3.drv",
+    "attr": "libxshmfence",
     "module": "nix_libxshmfence",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxshmfence"
   },
   "libxslt": {
-    "attr": "dependency:local/libxslt",
+    "attr": "libxslt",
     "module": "nix_libxslt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxslt"
   },
   "libxsmm": {
-    "attr": "dependency:/nix/store/0k5v9azyr5jdrsv01md9j5gxzfllcjhc-libxsmm-1.17.drv",
+    "attr": "libxsmm",
     "module": "nix_libxsmm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxsmm"

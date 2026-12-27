@@ -5,7 +5,7 @@ from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_glibmm import nix_glibmm
-from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_libxmlxx5 = package(
   name='libxmlxx5',
@@ -20,7 +20,7 @@ nix_libxmlxx5 = package(
   build_system=meson_build_system,
   inputs=(
     nix_glibmm,
-    nix_libxml2_2_15_4,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='C++ wrapper for the libxml2 XML parser library',

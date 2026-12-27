@@ -14968,6 +14968,10 @@ from sods_packages.imported.nix_libxisf import nix_libxisf
 from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
 from sods_packages.imported.nix_libxkbfile import nix_libxkbfile
 from sods_packages.imported.nix_libxklavier import nix_libxklavier
+from sods_packages.imported.nix_libxl import nix_libxl
+from sods_packages.imported.nix_libxls import nix_libxls
+from sods_packages.imported.nix_libxlsxwriter import nix_libxlsxwriter
+from sods_packages.imported.nix_libxmi import nix_libxmi
 from sods_packages.imported.nix_libxml import nix_libxml
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libxml2_2_13_9 import nix_libxml2_2_13_9
@@ -14977,7 +14981,9 @@ from sods_packages.imported.nix_libxmlxx5 import nix_libxmlxx5
 from sods_packages.imported.nix_libxmp import nix_libxmp
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_libxnd import nix_libxnd
+from sods_packages.imported.nix_libxo import nix_libxo
 from sods_packages.imported.nix_libxp import nix_libxp
+from sods_packages.imported.nix_libxpdf import nix_libxpdf
 from sods_packages.imported.nix_libxpm import nix_libxpm
 from sods_packages.imported.nix_libxpresent import nix_libxpresent
 from sods_packages.imported.nix_libxrandr import nix_libxrandr
@@ -32904,6 +32910,10 @@ PACKAGES: Map[str, Package] = Map([
   ('libxkbcommon', nix_libxkbcommon),
   ('libxkbfile', nix_libxkbfile),
   ('libxklavier', nix_libxklavier),
+  ('libxl', nix_libxl),
+  ('libxls', nix_libxls),
+  ('libxlsxwriter', nix_libxlsxwriter),
+  ('libxmi', nix_libxmi),
   ('libxml++', nix_libxml),
   ('libxml2', nix_libxml2),
   ('libxml2-2.13.9', nix_libxml2_2_13_9),
@@ -32913,7 +32923,9 @@ PACKAGES: Map[str, Package] = Map([
   ('libxmp', nix_libxmp),
   ('libxmu', nix_libxmu),
   ('libxnd', nix_libxnd),
+  ('libxo', nix_libxo),
   ('libxp', nix_libxp),
+  ('libxpdf', nix_libxpdf),
   ('libxpm', nix_libxpm),
   ('libxpresent', nix_libxpresent),
   ('libxrandr', nix_libxrandr),
