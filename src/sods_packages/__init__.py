@@ -135,8 +135,10 @@ from sods_packages.imported.nix_Avalonia import nix_Avalonia
 from sods_packages.imported.nix_Avalonia_11_3_15 import nix_Avalonia_11_3_15
 from sods_packages.imported.nix_Avalonia_11_3_3 import nix_Avalonia_11_3_3
 from sods_packages.imported.nix_Avalonia_12_0_0 import nix_Avalonia_12_0_0
+from sods_packages.imported.nix_Avalonia_12_0_1 import nix_Avalonia_12_0_1
 from sods_packages.imported.nix_Avalonia_12_1_0 import nix_Avalonia_12_1_0
 from sods_packages.imported.nix_Avalonia_12_1_1 import nix_Avalonia_12_1_1
+from sods_packages.imported.nix_Avalonia_12_1_2 import nix_Avalonia_12_1_2
 from sods_packages.imported.nix_Avalonia_12_1_4 import nix_Avalonia_12_1_4
 from sods_packages.imported.nix_Avalonia_12_1_6 import nix_Avalonia_12_1_6
 from sods_packages.imported.nix_Avalonia_12_2_1 import nix_Avalonia_12_2_1
@@ -144,6 +146,7 @@ from sods_packages.imported.nix_Avalonia_Angle_Windows_Natives import nix_Avalon
 from sods_packages.imported.nix_Avalonia_Angle_Windows_Natives_2_1_25547_20250602 import nix_Avalonia_Angle_Windows_Natives_2_1_25547_20250602
 from sods_packages.imported.nix_Avalonia_Angle_Windows_Natives_2_1_27548_20260419 import nix_Avalonia_Angle_Windows_Natives_2_1_27548_20260419
 from sods_packages.imported.nix_Avalonia_AvaloniaEdit import nix_Avalonia_AvaloniaEdit
+from sods_packages.imported.nix_Avalonia_AvaloniaEdit_12_0_0 import nix_Avalonia_AvaloniaEdit_12_0_0
 from sods_packages.imported.nix_Avalonia_BuildServices import nix_Avalonia_BuildServices
 from sods_packages.imported.nix_Avalonia_BuildServices_0_0_31 import nix_Avalonia_BuildServices_0_0_31
 from sods_packages.imported.nix_Avalonia_BuildServices_12_0_0 import nix_Avalonia_BuildServices_12_0_0
@@ -154,11 +157,14 @@ from sods_packages.imported.nix_Avalonia_Controls_ColorPicker_12_2_1 import nix_
 from sods_packages.imported.nix_Avalonia_Controls_DataGrid import nix_Avalonia_Controls_DataGrid
 from sods_packages.imported.nix_Avalonia_Controls_DataGrid_11_3_9 import nix_Avalonia_Controls_DataGrid_11_3_9
 from sods_packages.imported.nix_Avalonia_Controls_DataGrid_12_1_2 import nix_Avalonia_Controls_DataGrid_12_1_2
+from sods_packages.imported.nix_Avalonia_Controls_ItemsRepeater import nix_Avalonia_Controls_ItemsRepeater
 from sods_packages.imported.nix_Avalonia_Controls_WebView import nix_Avalonia_Controls_WebView
 from sods_packages.imported.nix_Avalonia_Desktop import nix_Avalonia_Desktop
 from sods_packages.imported.nix_Avalonia_Desktop_11_3_15 import nix_Avalonia_Desktop_11_3_15
 from sods_packages.imported.nix_Avalonia_Desktop_11_3_3 import nix_Avalonia_Desktop_11_3_3
+from sods_packages.imported.nix_Avalonia_Desktop_12_0_0 import nix_Avalonia_Desktop_12_0_0
 from sods_packages.imported.nix_Avalonia_Desktop_12_1_1 import nix_Avalonia_Desktop_12_1_1
+from sods_packages.imported.nix_Avalonia_Desktop_12_1_2 import nix_Avalonia_Desktop_12_1_2
 from sods_packages.imported.nix_Avalonia_Desktop_12_1_4 import nix_Avalonia_Desktop_12_1_4
 from sods_packages.imported.nix_Avalonia_Desktop_12_2_1 import nix_Avalonia_Desktop_12_2_1
 from sods_packages.imported.nix_Avalonia_Diagnostics import nix_Avalonia_Diagnostics
@@ -170,41 +176,49 @@ from sods_packages.imported.nix_Avalonia_FreeDesktop import nix_Avalonia_FreeDes
 from sods_packages.imported.nix_Avalonia_FreeDesktop_11_3_15 import nix_Avalonia_FreeDesktop_11_3_15
 from sods_packages.imported.nix_Avalonia_FreeDesktop_11_3_3 import nix_Avalonia_FreeDesktop_11_3_3
 from sods_packages.imported.nix_Avalonia_FreeDesktop_12_1_1 import nix_Avalonia_FreeDesktop_12_1_1
+from sods_packages.imported.nix_Avalonia_FreeDesktop_12_1_2 import nix_Avalonia_FreeDesktop_12_1_2
 from sods_packages.imported.nix_Avalonia_FreeDesktop_12_1_4 import nix_Avalonia_FreeDesktop_12_1_4
 from sods_packages.imported.nix_Avalonia_FreeDesktop_12_2_1 import nix_Avalonia_FreeDesktop_12_2_1
 from sods_packages.imported.nix_Avalonia_FreeDesktop_AtSpi import nix_Avalonia_FreeDesktop_AtSpi
 from sods_packages.imported.nix_Avalonia_FreeDesktop_AtSpi_12_1_1 import nix_Avalonia_FreeDesktop_AtSpi_12_1_1
+from sods_packages.imported.nix_Avalonia_FreeDesktop_AtSpi_12_1_2 import nix_Avalonia_FreeDesktop_AtSpi_12_1_2
 from sods_packages.imported.nix_Avalonia_FreeDesktop_AtSpi_12_1_4 import nix_Avalonia_FreeDesktop_AtSpi_12_1_4
 from sods_packages.imported.nix_Avalonia_FreeDesktop_AtSpi_12_2_1 import nix_Avalonia_FreeDesktop_AtSpi_12_2_1
 from sods_packages.imported.nix_Avalonia_HarfBuzz import nix_Avalonia_HarfBuzz
 from sods_packages.imported.nix_Avalonia_HarfBuzz_12_1_1 import nix_Avalonia_HarfBuzz_12_1_1
+from sods_packages.imported.nix_Avalonia_HarfBuzz_12_1_2 import nix_Avalonia_HarfBuzz_12_1_2
 from sods_packages.imported.nix_Avalonia_HarfBuzz_12_1_4 import nix_Avalonia_HarfBuzz_12_1_4
 from sods_packages.imported.nix_Avalonia_HarfBuzz_12_2_1 import nix_Avalonia_HarfBuzz_12_2_1
 from sods_packages.imported.nix_Avalonia_HtmlRenderer import nix_Avalonia_HtmlRenderer
+from sods_packages.imported.nix_Avalonia_HtmlRenderer_12_0_0 import nix_Avalonia_HtmlRenderer_12_0_0
 from sods_packages.imported.nix_Avalonia_Markup_Xaml_Loader import nix_Avalonia_Markup_Xaml_Loader
 from sods_packages.imported.nix_Avalonia_Markup_Xaml_Loader_11_3_15 import nix_Avalonia_Markup_Xaml_Loader_11_3_15
 from sods_packages.imported.nix_Avalonia_Native import nix_Avalonia_Native
 from sods_packages.imported.nix_Avalonia_Native_11_3_15 import nix_Avalonia_Native_11_3_15
 from sods_packages.imported.nix_Avalonia_Native_11_3_3 import nix_Avalonia_Native_11_3_3
 from sods_packages.imported.nix_Avalonia_Native_12_1_1 import nix_Avalonia_Native_12_1_1
+from sods_packages.imported.nix_Avalonia_Native_12_1_2 import nix_Avalonia_Native_12_1_2
 from sods_packages.imported.nix_Avalonia_Native_12_1_4 import nix_Avalonia_Native_12_1_4
 from sods_packages.imported.nix_Avalonia_Native_12_2_1 import nix_Avalonia_Native_12_2_1
 from sods_packages.imported.nix_Avalonia_Remote_Protocol import nix_Avalonia_Remote_Protocol
 from sods_packages.imported.nix_Avalonia_Remote_Protocol_11_3_15 import nix_Avalonia_Remote_Protocol_11_3_15
 from sods_packages.imported.nix_Avalonia_Remote_Protocol_11_3_3 import nix_Avalonia_Remote_Protocol_11_3_3
 from sods_packages.imported.nix_Avalonia_Remote_Protocol_12_1_1 import nix_Avalonia_Remote_Protocol_12_1_1
+from sods_packages.imported.nix_Avalonia_Remote_Protocol_12_1_2 import nix_Avalonia_Remote_Protocol_12_1_2
 from sods_packages.imported.nix_Avalonia_Remote_Protocol_12_1_4 import nix_Avalonia_Remote_Protocol_12_1_4
 from sods_packages.imported.nix_Avalonia_Remote_Protocol_12_2_1 import nix_Avalonia_Remote_Protocol_12_2_1
 from sods_packages.imported.nix_Avalonia_Skia import nix_Avalonia_Skia
 from sods_packages.imported.nix_Avalonia_Skia_11_3_15 import nix_Avalonia_Skia_11_3_15
 from sods_packages.imported.nix_Avalonia_Skia_11_3_3 import nix_Avalonia_Skia_11_3_3
 from sods_packages.imported.nix_Avalonia_Skia_12_1_1 import nix_Avalonia_Skia_12_1_1
+from sods_packages.imported.nix_Avalonia_Skia_12_1_2 import nix_Avalonia_Skia_12_1_2
 from sods_packages.imported.nix_Avalonia_Skia_12_1_4 import nix_Avalonia_Skia_12_1_4
 from sods_packages.imported.nix_Avalonia_Skia_12_2_1 import nix_Avalonia_Skia_12_2_1
 from sods_packages.imported.nix_Avalonia_Themes_Fluent import nix_Avalonia_Themes_Fluent
 from sods_packages.imported.nix_Avalonia_Themes_Fluent_11_3_15 import nix_Avalonia_Themes_Fluent_11_3_15
 from sods_packages.imported.nix_Avalonia_Themes_Fluent_11_3_3 import nix_Avalonia_Themes_Fluent_11_3_3
 from sods_packages.imported.nix_Avalonia_Themes_Fluent_12_1_1 import nix_Avalonia_Themes_Fluent_12_1_1
+from sods_packages.imported.nix_Avalonia_Themes_Fluent_12_1_2 import nix_Avalonia_Themes_Fluent_12_1_2
 from sods_packages.imported.nix_Avalonia_Themes_Fluent_12_1_4 import nix_Avalonia_Themes_Fluent_12_1_4
 from sods_packages.imported.nix_Avalonia_Themes_Fluent_12_2_1 import nix_Avalonia_Themes_Fluent_12_2_1
 from sods_packages.imported.nix_Avalonia_Themes_Simple import nix_Avalonia_Themes_Simple
@@ -215,12 +229,14 @@ from sods_packages.imported.nix_Avalonia_Win32 import nix_Avalonia_Win32
 from sods_packages.imported.nix_Avalonia_Win32_11_3_15 import nix_Avalonia_Win32_11_3_15
 from sods_packages.imported.nix_Avalonia_Win32_11_3_3 import nix_Avalonia_Win32_11_3_3
 from sods_packages.imported.nix_Avalonia_Win32_12_1_1 import nix_Avalonia_Win32_12_1_1
+from sods_packages.imported.nix_Avalonia_Win32_12_1_2 import nix_Avalonia_Win32_12_1_2
 from sods_packages.imported.nix_Avalonia_Win32_12_1_4 import nix_Avalonia_Win32_12_1_4
 from sods_packages.imported.nix_Avalonia_Win32_12_2_1 import nix_Avalonia_Win32_12_2_1
 from sods_packages.imported.nix_Avalonia_X11 import nix_Avalonia_X11
 from sods_packages.imported.nix_Avalonia_X11_11_3_15 import nix_Avalonia_X11_11_3_15
 from sods_packages.imported.nix_Avalonia_X11_11_3_3 import nix_Avalonia_X11_11_3_3
 from sods_packages.imported.nix_Avalonia_X11_12_1_1 import nix_Avalonia_X11_12_1_1
+from sods_packages.imported.nix_Avalonia_X11_12_1_2 import nix_Avalonia_X11_12_1_2
 from sods_packages.imported.nix_Avalonia_X11_12_1_4 import nix_Avalonia_X11_12_1_4
 from sods_packages.imported.nix_Avalonia_X11_12_2_1 import nix_Avalonia_X11_12_2_1
 from sods_packages.imported.nix_AvaloniaUI_DiagnosticsSupport import nix_AvaloniaUI_DiagnosticsSupport
@@ -362,8 +378,11 @@ from sods_packages.imported.nix_CoderPatros_AntPathMatching import nix_CoderPatr
 from sods_packages.imported.nix_Cogwheel import nix_Cogwheel
 from sods_packages.imported.nix_ColPack import nix_ColPack
 from sods_packages.imported.nix_Collision import nix_Collision
+from sods_packages.imported.nix_ColorDocument_Avalonia import nix_ColorDocument_Avalonia
+from sods_packages.imported.nix_ColorTextBlock_Avalonia import nix_ColorTextBlock_Avalonia
 from sods_packages.imported.nix_CommandLineParser import nix_CommandLineParser
 from sods_packages.imported.nix_CommunityToolkit_HighPerformance import nix_CommunityToolkit_HighPerformance
+from sods_packages.imported.nix_CommunityToolkit_HighPerformance_8_4_2 import nix_CommunityToolkit_HighPerformance_8_4_2
 from sods_packages.imported.nix_CommunityToolkit_Mvvm import nix_CommunityToolkit_Mvvm
 from sods_packages.imported.nix_CommunityToolkit_Mvvm_8_4_0 import nix_CommunityToolkit_Mvvm_8_4_0
 from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
@@ -444,6 +463,7 @@ from sods_packages.imported.nix_DateTime_Format_ISO8601 import nix_DateTime_Form
 from sods_packages.imported.nix_DateTime_Format_Strptime import nix_DateTime_Format_Strptime
 from sods_packages.imported.nix_DateTime_Locale import nix_DateTime_Locale
 from sods_packages.imported.nix_DateTime_TimeZone import nix_DateTime_TimeZone
+from sods_packages.imported.nix_Deadpikle_AvaloniaProgressRing import nix_Deadpikle_AvaloniaProgressRing
 from sods_packages.imported.nix_Decimal import nix_Decimal
 from sods_packages.imported.nix_Deorcify import nix_Deorcify
 from sods_packages.imported.nix_DesktopNotifications import nix_DesktopNotifications
@@ -462,6 +482,7 @@ from sods_packages.imported.nix_Devlooped_CredentialManager import nix_Devlooped
 from sods_packages.imported.nix_Diacritical_Net import nix_Diacritical_Net
 from sods_packages.imported.nix_Diacritics import nix_Diacritics
 from sods_packages.imported.nix_DialogHost_Avalonia import nix_DialogHost_Avalonia
+from sods_packages.imported.nix_DialogHost_Avalonia_0_12_1_nightly_0_1 import nix_DialogHost_Avalonia_0_12_1_nightly_0_1
 from sods_packages.imported.nix_Diff import nix_Diff
 from sods_packages.imported.nix_DiffPlex import nix_DiffPlex
 from sods_packages.imported.nix_DiffPlex_1_7_2 import nix_DiffPlex_1_7_2
@@ -678,6 +699,7 @@ from sods_packages.imported.nix_Gtk3 import nix_Gtk3
 from sods_packages.imported.nix_Gtk3_SimpleList import nix_Gtk3_SimpleList
 from sods_packages.imported.nix_GxMatchEQ_lv2 import nix_GxMatchEQ_lv2
 from sods_packages.imported.nix_GxPlugins_lv2 import nix_GxPlugins_lv2
+from sods_packages.imported.nix_HPackage_Net import nix_HPackage_Net
 from sods_packages.imported.nix_HStringTemplate import nix_HStringTemplate
 from sods_packages.imported.nix_HTML_Element_Extended import nix_HTML_Element_Extended
 from sods_packages.imported.nix_HTML_Form import nix_HTML_Form
@@ -736,6 +758,7 @@ from sods_packages.imported.nix_HsOpenSSL_x509_system import nix_HsOpenSSL_x509_
 from sods_packages.imported.nix_HsYAML import nix_HsYAML
 from sods_packages.imported.nix_HsYAML_aeson import nix_HsYAML_aeson
 from sods_packages.imported.nix_HtmlAgilityPack import nix_HtmlAgilityPack
+from sods_packages.imported.nix_HtmlAgilityPack_1_11_42 import nix_HtmlAgilityPack_1_11_42
 from sods_packages.imported.nix_HtmlAgilityPack_1_11_58 import nix_HtmlAgilityPack_1_11_58
 from sods_packages.imported.nix_HtmlSanitizer import nix_HtmlSanitizer
 from sods_packages.imported.nix_Humanizer import nix_Humanizer
@@ -852,6 +875,7 @@ from sods_packages.imported.nix_Jdenticon_net import nix_Jdenticon_net
 from sods_packages.imported.nix_Jellyfin_XmlTv import nix_Jellyfin_XmlTv
 from sods_packages.imported.nix_JetBrains_Annotations import nix_JetBrains_Annotations
 from sods_packages.imported.nix_JetBrains_Annotations_2019_1_3 import nix_JetBrains_Annotations_2019_1_3
+from sods_packages.imported.nix_JetBrains_Annotations_2026_2_0 import nix_JetBrains_Annotations_2026_2_0
 from sods_packages.imported.nix_JetBrains_Annotations_Sources import nix_JetBrains_Annotations_Sources
 from sods_packages.imported.nix_JetBrains_Lifetimes import nix_JetBrains_Lifetimes
 from sods_packages.imported.nix_JetBrains_RdFramework import nix_JetBrains_RdFramework
@@ -937,6 +961,11 @@ from sods_packages.imported.nix_ManagedBass_Fx import nix_ManagedBass_Fx
 from sods_packages.imported.nix_Markdig import nix_Markdig
 from sods_packages.imported.nix_Markdig_0_41_3 import nix_Markdig_0_41_3
 from sods_packages.imported.nix_Markdig_Signed import nix_Markdig_Signed
+from sods_packages.imported.nix_Markdown_Avalonia import nix_Markdown_Avalonia
+from sods_packages.imported.nix_Markdown_Avalonia_Html import nix_Markdown_Avalonia_Html
+from sods_packages.imported.nix_Markdown_Avalonia_Svg import nix_Markdown_Avalonia_Svg
+from sods_packages.imported.nix_Markdown_Avalonia_SyntaxHigh import nix_Markdown_Avalonia_SyntaxHigh
+from sods_packages.imported.nix_Markdown_Avalonia_Tight import nix_Markdown_Avalonia_Tight
 from sods_packages.imported.nix_Material_Avalonia import nix_Material_Avalonia
 from sods_packages.imported.nix_Material_Icons import nix_Material_Icons
 from sods_packages.imported.nix_Material_Icons_2_2_0 import nix_Material_Icons_2_2_0
@@ -948,6 +977,7 @@ from sods_packages.imported.nix_MediatR import nix_MediatR
 from sods_packages.imported.nix_MegaApiClient import nix_MegaApiClient
 from sods_packages.imported.nix_MemoTrie import nix_MemoTrie
 from sods_packages.imported.nix_MenhirLib import nix_MenhirLib
+from sods_packages.imported.nix_MessageBox_Avalonia import nix_MessageBox_Avalonia
 from sods_packages.imported.nix_MessagePack import nix_MessagePack
 from sods_packages.imported.nix_MessagePack_Annotations import nix_MessagePack_Annotations
 from sods_packages.imported.nix_MessagePackAnalyzer import nix_MessagePackAnalyzer
@@ -1097,6 +1127,7 @@ from sods_packages.imported.nix_Microsoft_CodeCoverage_17_3_2 import nix_Microso
 from sods_packages.imported.nix_Microsoft_CodeCoverage_17_8_0 import nix_Microsoft_CodeCoverage_17_8_0
 from sods_packages.imported.nix_Microsoft_CodeCoverage_18_0_0 import nix_Microsoft_CodeCoverage_18_0_0
 from sods_packages.imported.nix_Microsoft_CodeCoverage_18_8_1 import nix_Microsoft_CodeCoverage_18_8_1
+from sods_packages.imported.nix_Microsoft_CodeCoverage_18_9_0 import nix_Microsoft_CodeCoverage_18_9_0
 from sods_packages.imported.nix_Microsoft_Data_Sqlite import nix_Microsoft_Data_Sqlite
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_10_0_14 import nix_Microsoft_Data_Sqlite_10_0_14
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_8_0_0 import nix_Microsoft_Data_Sqlite_8_0_0
@@ -1204,6 +1235,7 @@ from sods_packages.imported.nix_Microsoft_Extensions_Configuration_Json_8_0_1 im
 from sods_packages.imported.nix_Microsoft_Extensions_Configuration_UserSecrets import nix_Microsoft_Extensions_Configuration_UserSecrets
 from sods_packages.imported.nix_Microsoft_Extensions_Configuration_UserSecrets_8_0_1 import nix_Microsoft_Extensions_Configuration_UserSecrets_8_0_1
 from sods_packages.imported.nix_Microsoft_Extensions_DependencyInjection import nix_Microsoft_Extensions_DependencyInjection
+from sods_packages.imported.nix_Microsoft_Extensions_DependencyInjection_10_0_10 import nix_Microsoft_Extensions_DependencyInjection_10_0_10
 from sods_packages.imported.nix_Microsoft_Extensions_DependencyInjection_10_0_11 import nix_Microsoft_Extensions_DependencyInjection_10_0_11
 from sods_packages.imported.nix_Microsoft_Extensions_DependencyInjection_10_0_14 import nix_Microsoft_Extensions_DependencyInjection_10_0_14
 from sods_packages.imported.nix_Microsoft_Extensions_DependencyInjection_10_0_15 import nix_Microsoft_Extensions_DependencyInjection_10_0_15
@@ -1382,6 +1414,7 @@ from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_17_3_2 import nix_Microso
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_17_8_0 import nix_Microsoft_NET_Test_Sdk_17_8_0
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_18_0_0 import nix_Microsoft_NET_Test_Sdk_18_0_0
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_18_8_1 import nix_Microsoft_NET_Test_Sdk_18_8_1
+from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_18_9_0 import nix_Microsoft_NET_Test_Sdk_18_9_0
 from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64 import nix_Microsoft_NETCore_App_Crossgen2_linux_x64
 from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_10_0_15 import nix_Microsoft_NETCore_App_Crossgen2_linux_x64_10_0_15
 from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_10_0_15_4_Ts5jpA import nix_Microsoft_NETCore_App_Crossgen2_linux_x64_10_0_15_4_Ts5jpA
@@ -1460,6 +1493,7 @@ from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_17_8_0 import
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_18_0_0 import nix_Microsoft_TestPlatform_ObjectModel_18_0_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_18_4_0 import nix_Microsoft_TestPlatform_ObjectModel_18_4_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_18_8_1 import nix_Microsoft_TestPlatform_ObjectModel_18_8_1
+from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_18_9_0 import nix_Microsoft_TestPlatform_ObjectModel_18_9_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost import nix_Microsoft_TestPlatform_TestHost
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_17_10_0 import nix_Microsoft_TestPlatform_TestHost_17_10_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_17_14_1 import nix_Microsoft_TestPlatform_TestHost_17_14_1
@@ -1467,6 +1501,7 @@ from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_17_3_2 import ni
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_17_8_0 import nix_Microsoft_TestPlatform_TestHost_17_8_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_18_0_0 import nix_Microsoft_TestPlatform_TestHost_18_0_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_18_8_1 import nix_Microsoft_TestPlatform_TestHost_18_8_1
+from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_18_9_0 import nix_Microsoft_TestPlatform_TestHost_18_9_0
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_CodeCoverage import nix_Microsoft_Testing_Extensions_CodeCoverage
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_Telemetry import nix_Microsoft_Testing_Extensions_Telemetry
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_Telemetry_1_8_4 import nix_Microsoft_Testing_Extensions_Telemetry_1_8_4
@@ -1649,6 +1684,9 @@ from sods_packages.imported.nix_Net_Whois_IP import nix_Net_Whois_IP
 from sods_packages.imported.nix_Net_Codecrete_QrCodeGenerator import nix_Net_Codecrete_QrCodeGenerator
 from sods_packages.imported.nix_NetAddr_IP import nix_NetAddr_IP
 from sods_packages.imported.nix_NetCoreServer import nix_NetCoreServer
+from sods_packages.imported.nix_NetSparkleUpdater_Chaos_NaCl import nix_NetSparkleUpdater_Chaos_NaCl
+from sods_packages.imported.nix_NetSparkleUpdater_SparkleUpdater import nix_NetSparkleUpdater_SparkleUpdater
+from sods_packages.imported.nix_NetSparkleUpdater_UI_Avalonia import nix_NetSparkleUpdater_UI_Avalonia
 from sods_packages.imported.nix_Newtonsoft_Json import nix_Newtonsoft_Json
 from sods_packages.imported.nix_Newtonsoft_Json_10_0_3 import nix_Newtonsoft_Json_10_0_3
 from sods_packages.imported.nix_Newtonsoft_Json_12_0_1 import nix_Newtonsoft_Json_12_0_1
@@ -1657,6 +1695,7 @@ from sods_packages.imported.nix_Newtonsoft_Json_13_0_4 import nix_Newtonsoft_Jso
 from sods_packages.imported.nix_Newtonsoft_Json_9_0_1 import nix_Newtonsoft_Json_9_0_1
 from sods_packages.imported.nix_Newtonsoft_Json_Bson import nix_Newtonsoft_Json_Bson
 from sods_packages.imported.nix_Newtonsoft_Json_Schema import nix_Newtonsoft_Json_Schema
+from sods_packages.imported.nix_Newtonsoft_Json_Schema_3_0_15 import nix_Newtonsoft_Json_Schema_3_0_15
 from sods_packages.imported.nix_Nickvision_Aura import nix_Nickvision_Aura
 from sods_packages.imported.nix_NicolasDorier_CommandLine import nix_NicolasDorier_CommandLine
 from sods_packages.imported.nix_NicolasDorier_CommandLine_Configuration import nix_NicolasDorier_CommandLine_Configuration
@@ -1829,6 +1868,7 @@ from sods_packages.imported.nix_Proc_Daemon import nix_Proc_Daemon
 from sods_packages.imported.nix_Proc_PID_File import nix_Proc_PID_File
 from sods_packages.imported.nix_Proc_ProcessTable import nix_Proc_ProcessTable
 from sods_packages.imported.nix_Proc_Simple import nix_Proc_Simple
+from sods_packages.imported.nix_PropertyChanged_SourceGenerator import nix_PropertyChanged_SourceGenerator
 from sods_packages.imported.nix_Protocol_Redis import nix_Protocol_Redis
 from sods_packages.imported.nix_Protocol_Redis_Faster import nix_Protocol_Redis_Faster
 from sods_packages.imported.nix_PyF import nix_PyF
@@ -1847,15 +1887,23 @@ from sods_packages.imported.nix_RSA import nix_RSA
 from sods_packages.imported.nix_RangeTree import nix_RangeTree
 from sods_packages.imported.nix_RazorBlade import nix_RazorBlade
 from sods_packages.imported.nix_ReactiveUI import nix_ReactiveUI
+from sods_packages.imported.nix_ReactiveUI_24_1_0 import nix_ReactiveUI_24_1_0
 from sods_packages.imported.nix_ReactiveUI_Avalonia import nix_ReactiveUI_Avalonia
+from sods_packages.imported.nix_ReactiveUI_Avalonia_12_1_1 import nix_ReactiveUI_Avalonia_12_1_1
 from sods_packages.imported.nix_ReactiveUI_Binding import nix_ReactiveUI_Binding
 from sods_packages.imported.nix_ReactiveUI_Binding_Avalonia import nix_ReactiveUI_Binding_Avalonia
 from sods_packages.imported.nix_ReactiveUI_Core import nix_ReactiveUI_Core
+from sods_packages.imported.nix_ReactiveUI_Core_24_1_0 import nix_ReactiveUI_Core_24_1_0
 from sods_packages.imported.nix_ReactiveUI_Disposables import nix_ReactiveUI_Disposables
 from sods_packages.imported.nix_ReactiveUI_Disposables_10_2_3 import nix_ReactiveUI_Disposables_10_2_3
+from sods_packages.imported.nix_ReactiveUI_Disposables_7_0_0 import nix_ReactiveUI_Disposables_7_0_0
+from sods_packages.imported.nix_ReactiveUI_Disposables_7_1_0 import nix_ReactiveUI_Disposables_7_1_0
 from sods_packages.imported.nix_ReactiveUI_Primitives import nix_ReactiveUI_Primitives
+from sods_packages.imported.nix_ReactiveUI_Primitives_7_1_0 import nix_ReactiveUI_Primitives_7_1_0
 from sods_packages.imported.nix_ReactiveUI_Primitives_Avalonia import nix_ReactiveUI_Primitives_Avalonia
+from sods_packages.imported.nix_ReactiveUI_Primitives_Avalonia_7_1_0 import nix_ReactiveUI_Primitives_Avalonia_7_1_0
 from sods_packages.imported.nix_ReactiveUI_Primitives_Core import nix_ReactiveUI_Primitives_Core
+from sods_packages.imported.nix_ReactiveUI_Primitives_Core_7_1_0 import nix_ReactiveUI_Primitives_Core_7_1_0
 from sods_packages.imported.nix_ReactiveUI_SourceGenerators import nix_ReactiveUI_SourceGenerators
 from sods_packages.imported.nix_ReadSharp_Ports_SgmlReader_Core import nix_ReadSharp_Ports_SgmlReader_Core
 from sods_packages.imported.nix_Readonly import nix_Readonly
@@ -1978,6 +2026,7 @@ from sods_packages.imported.nix_SharpZipLib_1_4_2 import nix_SharpZipLib_1_4_2
 from sods_packages.imported.nix_ShellCheck import nix_ShellCheck
 from sods_packages.imported.nix_ShellCheck_0_10_0 import nix_ShellCheck_0_10_0
 from sods_packages.imported.nix_ShimSkiaSharp import nix_ShimSkiaSharp
+from sods_packages.imported.nix_ShimSkiaSharp_4_1_0 import nix_ShimSkiaSharp_4_1_0
 from sods_packages.imported.nix_Shoko_Plugin_Abstractions import nix_Shoko_Plugin_Abstractions
 from sods_packages.imported.nix_SixLabors_Fonts import nix_SixLabors_Fonts
 from sods_packages.imported.nix_SixLabors_Fonts_1_0_0 import nix_SixLabors_Fonts_1_0_0
@@ -2043,9 +2092,15 @@ from sods_packages.imported.nix_Spectre_Console_Ansi_0_57_2 import nix_Spectre_C
 from sods_packages.imported.nix_Spectre_Console_Testing import nix_Spectre_Console_Testing
 from sods_packages.imported.nix_Spiffy import nix_Spiffy
 from sods_packages.imported.nix_Splat import nix_Splat
+from sods_packages.imported.nix_Splat_20_2_0 import nix_Splat_20_2_0
 from sods_packages.imported.nix_Splat_Builder import nix_Splat_Builder
+from sods_packages.imported.nix_Splat_Builder_20_2_0 import nix_Splat_Builder_20_2_0
 from sods_packages.imported.nix_Splat_Core import nix_Splat_Core
+from sods_packages.imported.nix_Splat_Core_20_2_0 import nix_Splat_Core_20_2_0
+from sods_packages.imported.nix_Splat_Core_21_0_0 import nix_Splat_Core_21_0_0
 from sods_packages.imported.nix_Splat_Logging import nix_Splat_Logging
+from sods_packages.imported.nix_Splat_Logging_20_2_0 import nix_Splat_Logging_20_2_0
+from sods_packages.imported.nix_Splat_Microsoft_Extensions_DependencyInjection import nix_Splat_Microsoft_Extensions_DependencyInjection
 from sods_packages.imported.nix_SpotifyAPI_Web import nix_SpotifyAPI_Web
 from sods_packages.imported.nix_Sprache_StrongNamed import nix_Sprache_StrongNamed
 from sods_packages.imported.nix_Spreadsheet_ParseExcel import nix_Spreadsheet_ParseExcel
@@ -2080,8 +2135,12 @@ from sods_packages.imported.nix_Sub_Override import nix_Sub_Override
 from sods_packages.imported.nix_Sub_Quote import nix_Sub_Quote
 from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
 from sods_packages.imported.nix_Superpower import nix_Superpower
+from sods_packages.imported.nix_Svg_Controls_Avalonia import nix_Svg_Controls_Avalonia
 from sods_packages.imported.nix_Svg_Custom import nix_Svg_Custom
+from sods_packages.imported.nix_Svg_Custom_4_1_0 import nix_Svg_Custom_4_1_0
 from sods_packages.imported.nix_Svg_Model import nix_Svg_Model
+from sods_packages.imported.nix_Svg_Model_4_1_0 import nix_Svg_Model_4_1_0
+from sods_packages.imported.nix_Svg_SceneGraph import nix_Svg_SceneGraph
 from sods_packages.imported.nix_Svg_Skia import nix_Svg_Skia
 from sods_packages.imported.nix_Swashbuckle_AspNetCore import nix_Swashbuckle_AspNetCore
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_10_3_1 import nix_Swashbuckle_AspNetCore_10_3_1
@@ -2220,7 +2279,9 @@ from sods_packages.imported.nix_System_IO import nix_System_IO
 from sods_packages.imported.nix_System_IO_4_1_0 import nix_System_IO_4_1_0
 from sods_packages.imported.nix_System_IO_Abstractions import nix_System_IO_Abstractions
 from sods_packages.imported.nix_System_IO_Abstractions_17_0_24 import nix_System_IO_Abstractions_17_0_24
+from sods_packages.imported.nix_System_IO_Abstractions_22_2_0 import nix_System_IO_Abstractions_22_2_0
 from sods_packages.imported.nix_System_IO_Abstractions_TestingHelpers import nix_System_IO_Abstractions_TestingHelpers
+from sods_packages.imported.nix_System_IO_Abstractions_TestingHelpers_22_2_0 import nix_System_IO_Abstractions_TestingHelpers_22_2_0
 from sods_packages.imported.nix_System_IO_Compression import nix_System_IO_Compression
 from sods_packages.imported.nix_System_IO_Compression_4_3_0 import nix_System_IO_Compression_4_3_0
 from sods_packages.imported.nix_System_IO_Compression_ZipFile import nix_System_IO_Compression_ZipFile
@@ -2281,6 +2342,7 @@ from sods_packages.imported.nix_System_Private_ServiceModel import nix_System_Pr
 from sods_packages.imported.nix_System_Private_Uri import nix_System_Private_Uri
 from sods_packages.imported.nix_System_Private_Uri_4_3_0 import nix_System_Private_Uri_4_3_0
 from sods_packages.imported.nix_System_Reactive import nix_System_Reactive
+from sods_packages.imported.nix_System_Reactive_7_0_0 import nix_System_Reactive_7_0_0
 from sods_packages.imported.nix_System_Reflection import nix_System_Reflection
 from sods_packages.imported.nix_System_Reflection_4_3_0 import nix_System_Reflection_4_3_0
 from sods_packages.imported.nix_System_Reflection_Context import nix_System_Reflection_Context
@@ -2521,9 +2583,13 @@ from sods_packages.imported.nix_Test2_Tools_FFI import nix_Test2_Tools_FFI
 from sods_packages.imported.nix_Test2_Tools_MemoryCycle import nix_Test2_Tools_MemoryCycle
 from sods_packages.imported.nix_TestContainers_Container_Abstractions import nix_TestContainers_Container_Abstractions
 from sods_packages.imported.nix_TestableIO_System_IO_Abstractions import nix_TestableIO_System_IO_Abstractions
+from sods_packages.imported.nix_TestableIO_System_IO_Abstractions_22_2_0 import nix_TestableIO_System_IO_Abstractions_22_2_0
 from sods_packages.imported.nix_TestableIO_System_IO_Abstractions_TestingHelpers import nix_TestableIO_System_IO_Abstractions_TestingHelpers
+from sods_packages.imported.nix_TestableIO_System_IO_Abstractions_TestingHelpers_22_2_0 import nix_TestableIO_System_IO_Abstractions_TestingHelpers_22_2_0
 from sods_packages.imported.nix_TestableIO_System_IO_Abstractions_Wrappers import nix_TestableIO_System_IO_Abstractions_Wrappers
+from sods_packages.imported.nix_TestableIO_System_IO_Abstractions_Wrappers_22_2_0 import nix_TestableIO_System_IO_Abstractions_Wrappers_22_2_0
 from sods_packages.imported.nix_Testably_Abstractions_FileSystem_Interface import nix_Testably_Abstractions_FileSystem_Interface
+from sods_packages.imported.nix_Testably_Abstractions_FileSystem_Interface_10_3_0 import nix_Testably_Abstractions_FileSystem_Interface_10_3_0
 from sods_packages.imported.nix_Testcontainers import nix_Testcontainers
 from sods_packages.imported.nix_Text_BibTeX import nix_Text_BibTeX
 from sods_packages.imported.nix_Text_CSV import nix_Text_CSV
@@ -6374,6 +6440,7 @@ from sods_packages.imported.nix_cov_build import nix_cov_build
 from sods_packages.imported.nix_coverage import nix_coverage
 from sods_packages.imported.nix_coverage_reporter import nix_coverage_reporter
 from sods_packages.imported.nix_coverlet_collector import nix_coverlet_collector
+from sods_packages.imported.nix_coverlet_collector_10_0_1 import nix_coverlet_collector_10_0_1
 from sods_packages.imported.nix_coverlet_collector_3_1_2 import nix_coverlet_collector_3_1_2
 from sods_packages.imported.nix_coverlet_collector_6_0_0 import nix_coverlet_collector_6_0_0
 from sods_packages.imported.nix_coverlet_collector_6_0_4 import nix_coverlet_collector_6_0_4
@@ -15581,6 +15648,7 @@ from sods_packages.imported.nix_ltunify import nix_ltunify
 from sods_packages.imported.nix_lua import nix_lua
 from sods_packages.imported.nix_lua_5_1_5 import nix_lua_5_1_5
 from sods_packages.imported.nix_lua_5_2_4 import nix_lua_5_2_4
+from sods_packages.imported.nix_lua_5_3_6 import nix_lua_5_3_6
 from sods_packages.imported.nix_lua_5_4_9 import nix_lua_5_4_9
 from sods_packages.imported.nix_lua_5_5_1 import nix_lua_5_5_1
 from sods_packages.imported.nix_lua_arbitrary import nix_lua_arbitrary
@@ -15609,9 +15677,29 @@ from sods_packages.imported.nix_lucida_downloader import nix_lucida_downloader
 from sods_packages.imported.nix_lucide import nix_lucide
 from sods_packages.imported.nix_luciole import nix_luciole
 from sods_packages.imported.nix_lucky_cli import nix_lucky_cli
+from sods_packages.imported.nix_lucky_commit import nix_lucky_commit
+from sods_packages.imported.nix_luckybackup import nix_luckybackup
+from sods_packages.imported.nix_luculent import nix_luculent
+from sods_packages.imported.nix_luddite import nix_luddite
+from sods_packages.imported.nix_ludtwig import nix_ludtwig
+from sods_packages.imported.nix_ludusavi import nix_ludusavi
+from sods_packages.imported.nix_lue import nix_lue
+from sods_packages.imported.nix_lufus import nix_lufus
+from sods_packages.imported.nix_lug_helper import nix_lug_helper
+from sods_packages.imported.nix_lugaru import nix_lugaru
+from sods_packages.imported.nix_luigi import nix_luigi
 from sods_packages.imported.nix_luit import nix_luit
+from sods_packages.imported.nix_lukesmithxyz_bible_kjv import nix_lukesmithxyz_bible_kjv
 from sods_packages.imported.nix_lukko import nix_lukko
 from sods_packages.imported.nix_luksmeta import nix_luksmeta
+from sods_packages.imported.nix_lumafly import nix_lumafly
+from sods_packages.imported.nix_lumen import nix_lumen
+from sods_packages.imported.nix_luminance import nix_luminance
+from sods_packages.imported.nix_luminaut import nix_luminaut
+from sods_packages.imported.nix_luminous_ttv import nix_luminous_ttv
+from sods_packages.imported.nix_lunacy import nix_lunacy
+from sods_packages.imported.nix_lunarclient import nix_lunarclient
+from sods_packages.imported.nix_lunarml import nix_lunarml
 from sods_packages.imported.nix_lunasvg import nix_lunasvg
 from sods_packages.imported.nix_lutok import nix_lutok
 from sods_packages.imported.nix_luv import nix_luv
@@ -18440,6 +18528,7 @@ from sods_packages.imported.nix_xunit_extensibility_execution_2_9_3 import nix_x
 from sods_packages.imported.nix_xunit_runner_visualstudio import nix_xunit_runner_visualstudio
 from sods_packages.imported.nix_xunit_runner_visualstudio_2_8_2 import nix_xunit_runner_visualstudio_2_8_2
 from sods_packages.imported.nix_xunit_runner_visualstudio_3_1_5 import nix_xunit_runner_visualstudio_3_1_5
+from sods_packages.imported.nix_xunit_runner_visualstudio_4_0_0 import nix_xunit_runner_visualstudio_4_0_0
 from sods_packages.imported.nix_xvfb import nix_xvfb
 from sods_packages.imported.nix_xvfb_run import nix_xvfb_run
 from sods_packages.imported.nix_xvidcore import nix_xvidcore
@@ -18677,8 +18766,10 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia-11.3.15', nix_Avalonia_11_3_15),
   ('Avalonia-11.3.3', nix_Avalonia_11_3_3),
   ('Avalonia-12.0.0', nix_Avalonia_12_0_0),
+  ('Avalonia-12.0.1', nix_Avalonia_12_0_1),
   ('Avalonia-12.1.0', nix_Avalonia_12_1_0),
   ('Avalonia-12.1.1', nix_Avalonia_12_1_1),
+  ('Avalonia-12.1.2', nix_Avalonia_12_1_2),
   ('Avalonia-12.1.4', nix_Avalonia_12_1_4),
   ('Avalonia-12.1.6', nix_Avalonia_12_1_6),
   ('Avalonia-12.2.1', nix_Avalonia_12_2_1),
@@ -18686,6 +18777,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia.Angle.Windows.Natives-2.1.25547.20250602', nix_Avalonia_Angle_Windows_Natives_2_1_25547_20250602),
   ('Avalonia.Angle.Windows.Natives-2.1.27548.20260419', nix_Avalonia_Angle_Windows_Natives_2_1_27548_20260419),
   ('Avalonia.AvaloniaEdit', nix_Avalonia_AvaloniaEdit),
+  ('Avalonia.AvaloniaEdit-12.0.0', nix_Avalonia_AvaloniaEdit_12_0_0),
   ('Avalonia.BuildServices', nix_Avalonia_BuildServices),
   ('Avalonia.BuildServices-0.0.31', nix_Avalonia_BuildServices_0_0_31),
   ('Avalonia.BuildServices-12.0.0', nix_Avalonia_BuildServices_12_0_0),
@@ -18696,11 +18788,14 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia.Controls.DataGrid', nix_Avalonia_Controls_DataGrid),
   ('Avalonia.Controls.DataGrid-11.3.9', nix_Avalonia_Controls_DataGrid_11_3_9),
   ('Avalonia.Controls.DataGrid-12.1.2', nix_Avalonia_Controls_DataGrid_12_1_2),
+  ('Avalonia.Controls.ItemsRepeater', nix_Avalonia_Controls_ItemsRepeater),
   ('Avalonia.Controls.WebView', nix_Avalonia_Controls_WebView),
   ('Avalonia.Desktop', nix_Avalonia_Desktop),
   ('Avalonia.Desktop-11.3.15', nix_Avalonia_Desktop_11_3_15),
   ('Avalonia.Desktop-11.3.3', nix_Avalonia_Desktop_11_3_3),
+  ('Avalonia.Desktop-12.0.0', nix_Avalonia_Desktop_12_0_0),
   ('Avalonia.Desktop-12.1.1', nix_Avalonia_Desktop_12_1_1),
+  ('Avalonia.Desktop-12.1.2', nix_Avalonia_Desktop_12_1_2),
   ('Avalonia.Desktop-12.1.4', nix_Avalonia_Desktop_12_1_4),
   ('Avalonia.Desktop-12.2.1', nix_Avalonia_Desktop_12_2_1),
   ('Avalonia.Diagnostics', nix_Avalonia_Diagnostics),
@@ -18712,41 +18807,49 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia.FreeDesktop-11.3.15', nix_Avalonia_FreeDesktop_11_3_15),
   ('Avalonia.FreeDesktop-11.3.3', nix_Avalonia_FreeDesktop_11_3_3),
   ('Avalonia.FreeDesktop-12.1.1', nix_Avalonia_FreeDesktop_12_1_1),
+  ('Avalonia.FreeDesktop-12.1.2', nix_Avalonia_FreeDesktop_12_1_2),
   ('Avalonia.FreeDesktop-12.1.4', nix_Avalonia_FreeDesktop_12_1_4),
   ('Avalonia.FreeDesktop-12.2.1', nix_Avalonia_FreeDesktop_12_2_1),
   ('Avalonia.FreeDesktop.AtSpi', nix_Avalonia_FreeDesktop_AtSpi),
   ('Avalonia.FreeDesktop.AtSpi-12.1.1', nix_Avalonia_FreeDesktop_AtSpi_12_1_1),
+  ('Avalonia.FreeDesktop.AtSpi-12.1.2', nix_Avalonia_FreeDesktop_AtSpi_12_1_2),
   ('Avalonia.FreeDesktop.AtSpi-12.1.4', nix_Avalonia_FreeDesktop_AtSpi_12_1_4),
   ('Avalonia.FreeDesktop.AtSpi-12.2.1', nix_Avalonia_FreeDesktop_AtSpi_12_2_1),
   ('Avalonia.HarfBuzz', nix_Avalonia_HarfBuzz),
   ('Avalonia.HarfBuzz-12.1.1', nix_Avalonia_HarfBuzz_12_1_1),
+  ('Avalonia.HarfBuzz-12.1.2', nix_Avalonia_HarfBuzz_12_1_2),
   ('Avalonia.HarfBuzz-12.1.4', nix_Avalonia_HarfBuzz_12_1_4),
   ('Avalonia.HarfBuzz-12.2.1', nix_Avalonia_HarfBuzz_12_2_1),
   ('Avalonia.HtmlRenderer', nix_Avalonia_HtmlRenderer),
+  ('Avalonia.HtmlRenderer-12.0.0', nix_Avalonia_HtmlRenderer_12_0_0),
   ('Avalonia.Markup.Xaml.Loader', nix_Avalonia_Markup_Xaml_Loader),
   ('Avalonia.Markup.Xaml.Loader-11.3.15', nix_Avalonia_Markup_Xaml_Loader_11_3_15),
   ('Avalonia.Native', nix_Avalonia_Native),
   ('Avalonia.Native-11.3.15', nix_Avalonia_Native_11_3_15),
   ('Avalonia.Native-11.3.3', nix_Avalonia_Native_11_3_3),
   ('Avalonia.Native-12.1.1', nix_Avalonia_Native_12_1_1),
+  ('Avalonia.Native-12.1.2', nix_Avalonia_Native_12_1_2),
   ('Avalonia.Native-12.1.4', nix_Avalonia_Native_12_1_4),
   ('Avalonia.Native-12.2.1', nix_Avalonia_Native_12_2_1),
   ('Avalonia.Remote.Protocol', nix_Avalonia_Remote_Protocol),
   ('Avalonia.Remote.Protocol-11.3.15', nix_Avalonia_Remote_Protocol_11_3_15),
   ('Avalonia.Remote.Protocol-11.3.3', nix_Avalonia_Remote_Protocol_11_3_3),
   ('Avalonia.Remote.Protocol-12.1.1', nix_Avalonia_Remote_Protocol_12_1_1),
+  ('Avalonia.Remote.Protocol-12.1.2', nix_Avalonia_Remote_Protocol_12_1_2),
   ('Avalonia.Remote.Protocol-12.1.4', nix_Avalonia_Remote_Protocol_12_1_4),
   ('Avalonia.Remote.Protocol-12.2.1', nix_Avalonia_Remote_Protocol_12_2_1),
   ('Avalonia.Skia', nix_Avalonia_Skia),
   ('Avalonia.Skia-11.3.15', nix_Avalonia_Skia_11_3_15),
   ('Avalonia.Skia-11.3.3', nix_Avalonia_Skia_11_3_3),
   ('Avalonia.Skia-12.1.1', nix_Avalonia_Skia_12_1_1),
+  ('Avalonia.Skia-12.1.2', nix_Avalonia_Skia_12_1_2),
   ('Avalonia.Skia-12.1.4', nix_Avalonia_Skia_12_1_4),
   ('Avalonia.Skia-12.2.1', nix_Avalonia_Skia_12_2_1),
   ('Avalonia.Themes.Fluent', nix_Avalonia_Themes_Fluent),
   ('Avalonia.Themes.Fluent-11.3.15', nix_Avalonia_Themes_Fluent_11_3_15),
   ('Avalonia.Themes.Fluent-11.3.3', nix_Avalonia_Themes_Fluent_11_3_3),
   ('Avalonia.Themes.Fluent-12.1.1', nix_Avalonia_Themes_Fluent_12_1_1),
+  ('Avalonia.Themes.Fluent-12.1.2', nix_Avalonia_Themes_Fluent_12_1_2),
   ('Avalonia.Themes.Fluent-12.1.4', nix_Avalonia_Themes_Fluent_12_1_4),
   ('Avalonia.Themes.Fluent-12.2.1', nix_Avalonia_Themes_Fluent_12_2_1),
   ('Avalonia.Themes.Simple', nix_Avalonia_Themes_Simple),
@@ -18757,12 +18860,14 @@ PACKAGES: Map[str, Package] = Map([
   ('Avalonia.Win32-11.3.15', nix_Avalonia_Win32_11_3_15),
   ('Avalonia.Win32-11.3.3', nix_Avalonia_Win32_11_3_3),
   ('Avalonia.Win32-12.1.1', nix_Avalonia_Win32_12_1_1),
+  ('Avalonia.Win32-12.1.2', nix_Avalonia_Win32_12_1_2),
   ('Avalonia.Win32-12.1.4', nix_Avalonia_Win32_12_1_4),
   ('Avalonia.Win32-12.2.1', nix_Avalonia_Win32_12_2_1),
   ('Avalonia.X11', nix_Avalonia_X11),
   ('Avalonia.X11-11.3.15', nix_Avalonia_X11_11_3_15),
   ('Avalonia.X11-11.3.3', nix_Avalonia_X11_11_3_3),
   ('Avalonia.X11-12.1.1', nix_Avalonia_X11_12_1_1),
+  ('Avalonia.X11-12.1.2', nix_Avalonia_X11_12_1_2),
   ('Avalonia.X11-12.1.4', nix_Avalonia_X11_12_1_4),
   ('Avalonia.X11-12.2.1', nix_Avalonia_X11_12_2_1),
   ('AvaloniaUI.DiagnosticsSupport', nix_AvaloniaUI_DiagnosticsSupport),
@@ -18904,8 +19009,11 @@ PACKAGES: Map[str, Package] = Map([
   ('Cogwheel', nix_Cogwheel),
   ('ColPack', nix_ColPack),
   ('Collision', nix_Collision),
+  ('ColorDocument.Avalonia', nix_ColorDocument_Avalonia),
+  ('ColorTextBlock.Avalonia', nix_ColorTextBlock_Avalonia),
   ('CommandLineParser', nix_CommandLineParser),
   ('CommunityToolkit.HighPerformance', nix_CommunityToolkit_HighPerformance),
+  ('CommunityToolkit.HighPerformance-8.4.2', nix_CommunityToolkit_HighPerformance_8_4_2),
   ('CommunityToolkit.Mvvm', nix_CommunityToolkit_Mvvm),
   ('CommunityToolkit.Mvvm-8.4.0', nix_CommunityToolkit_Mvvm_8_4_0),
   ('Compress-Raw-Bzip2', nix_Compress_Raw_Bzip2),
@@ -18986,6 +19094,7 @@ PACKAGES: Map[str, Package] = Map([
   ('DateTime-Format-Strptime', nix_DateTime_Format_Strptime),
   ('DateTime-Locale', nix_DateTime_Locale),
   ('DateTime-TimeZone', nix_DateTime_TimeZone),
+  ('Deadpikle.AvaloniaProgressRing', nix_Deadpikle_AvaloniaProgressRing),
   ('Decimal', nix_Decimal),
   ('Deorcify', nix_Deorcify),
   ('DesktopNotifications', nix_DesktopNotifications),
@@ -19004,6 +19113,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Diacritical.Net', nix_Diacritical_Net),
   ('Diacritics', nix_Diacritics),
   ('DialogHost.Avalonia', nix_DialogHost_Avalonia),
+  ('DialogHost.Avalonia-0.12.1-nightly.0.1', nix_DialogHost_Avalonia_0_12_1_nightly_0_1),
   ('Diff', nix_Diff),
   ('DiffPlex', nix_DiffPlex),
   ('DiffPlex-1.7.2', nix_DiffPlex_1_7_2),
@@ -19220,6 +19330,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Gtk3-SimpleList', nix_Gtk3_SimpleList),
   ('GxMatchEQ.lv2', nix_GxMatchEQ_lv2),
   ('GxPlugins.lv2', nix_GxPlugins_lv2),
+  ('HPackage.Net', nix_HPackage_Net),
   ('HStringTemplate', nix_HStringTemplate),
   ('HTML-Element-Extended', nix_HTML_Element_Extended),
   ('HTML-Form', nix_HTML_Form),
@@ -19278,6 +19389,7 @@ PACKAGES: Map[str, Package] = Map([
   ('HsYAML', nix_HsYAML),
   ('HsYAML-aeson', nix_HsYAML_aeson),
   ('HtmlAgilityPack', nix_HtmlAgilityPack),
+  ('HtmlAgilityPack-1.11.42', nix_HtmlAgilityPack_1_11_42),
   ('HtmlAgilityPack-1.11.58', nix_HtmlAgilityPack_1_11_58),
   ('HtmlSanitizer', nix_HtmlSanitizer),
   ('Humanizer', nix_Humanizer),
@@ -19394,6 +19506,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Jellyfin.XmlTv', nix_Jellyfin_XmlTv),
   ('JetBrains.Annotations', nix_JetBrains_Annotations),
   ('JetBrains.Annotations-2019.1.3', nix_JetBrains_Annotations_2019_1_3),
+  ('JetBrains.Annotations-2026.2.0', nix_JetBrains_Annotations_2026_2_0),
   ('JetBrains.Annotations.Sources', nix_JetBrains_Annotations_Sources),
   ('JetBrains.Lifetimes', nix_JetBrains_Lifetimes),
   ('JetBrains.RdFramework', nix_JetBrains_RdFramework),
@@ -19479,6 +19592,11 @@ PACKAGES: Map[str, Package] = Map([
   ('Markdig', nix_Markdig),
   ('Markdig-0.41.3', nix_Markdig_0_41_3),
   ('Markdig.Signed', nix_Markdig_Signed),
+  ('Markdown.Avalonia', nix_Markdown_Avalonia),
+  ('Markdown.Avalonia.Html', nix_Markdown_Avalonia_Html),
+  ('Markdown.Avalonia.Svg', nix_Markdown_Avalonia_Svg),
+  ('Markdown.Avalonia.SyntaxHigh', nix_Markdown_Avalonia_SyntaxHigh),
+  ('Markdown.Avalonia.Tight', nix_Markdown_Avalonia_Tight),
   ('Material.Avalonia', nix_Material_Avalonia),
   ('Material.Icons', nix_Material_Icons),
   ('Material.Icons-2.2.0', nix_Material_Icons_2_2_0),
@@ -19490,6 +19608,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MegaApiClient', nix_MegaApiClient),
   ('MemoTrie', nix_MemoTrie),
   ('MenhirLib', nix_MenhirLib),
+  ('MessageBox.Avalonia', nix_MessageBox_Avalonia),
   ('MessagePack', nix_MessagePack),
   ('MessagePack.Annotations', nix_MessagePack_Annotations),
   ('MessagePackAnalyzer', nix_MessagePackAnalyzer),
@@ -19639,6 +19758,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CodeCoverage-17.8.0', nix_Microsoft_CodeCoverage_17_8_0),
   ('Microsoft.CodeCoverage-18.0.0', nix_Microsoft_CodeCoverage_18_0_0),
   ('Microsoft.CodeCoverage-18.8.1', nix_Microsoft_CodeCoverage_18_8_1),
+  ('Microsoft.CodeCoverage-18.9.0', nix_Microsoft_CodeCoverage_18_9_0),
   ('Microsoft.Data.Sqlite', nix_Microsoft_Data_Sqlite),
   ('Microsoft.Data.Sqlite-10.0.14', nix_Microsoft_Data_Sqlite_10_0_14),
   ('Microsoft.Data.Sqlite-8.0.0', nix_Microsoft_Data_Sqlite_8_0_0),
@@ -19746,6 +19866,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Extensions.Configuration.UserSecrets', nix_Microsoft_Extensions_Configuration_UserSecrets),
   ('Microsoft.Extensions.Configuration.UserSecrets-8.0.1', nix_Microsoft_Extensions_Configuration_UserSecrets_8_0_1),
   ('Microsoft.Extensions.DependencyInjection', nix_Microsoft_Extensions_DependencyInjection),
+  ('Microsoft.Extensions.DependencyInjection-10.0.10', nix_Microsoft_Extensions_DependencyInjection_10_0_10),
   ('Microsoft.Extensions.DependencyInjection-10.0.11', nix_Microsoft_Extensions_DependencyInjection_10_0_11),
   ('Microsoft.Extensions.DependencyInjection-10.0.14', nix_Microsoft_Extensions_DependencyInjection_10_0_14),
   ('Microsoft.Extensions.DependencyInjection-10.0.15', nix_Microsoft_Extensions_DependencyInjection_10_0_15),
@@ -19924,6 +20045,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NET.Test.Sdk-17.8.0', nix_Microsoft_NET_Test_Sdk_17_8_0),
   ('Microsoft.NET.Test.Sdk-18.0.0', nix_Microsoft_NET_Test_Sdk_18_0_0),
   ('Microsoft.NET.Test.Sdk-18.8.1', nix_Microsoft_NET_Test_Sdk_18_8_1),
+  ('Microsoft.NET.Test.Sdk-18.9.0', nix_Microsoft_NET_Test_Sdk_18_9_0),
   ('Microsoft.NETCore.App.Crossgen2.linux-x64', nix_Microsoft_NETCore_App_Crossgen2_linux_x64),
   ('Microsoft.NETCore.App.Crossgen2.linux-x64-10.0.15', nix_Microsoft_NETCore_App_Crossgen2_linux_x64_10_0_15),
   ('Microsoft.NETCore.App.Crossgen2.linux-x64-10.0.15-4+Ts5jpA', nix_Microsoft_NETCore_App_Crossgen2_linux_x64_10_0_15_4_Ts5jpA),
@@ -20002,6 +20124,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.TestPlatform.ObjectModel-18.0.0', nix_Microsoft_TestPlatform_ObjectModel_18_0_0),
   ('Microsoft.TestPlatform.ObjectModel-18.4.0', nix_Microsoft_TestPlatform_ObjectModel_18_4_0),
   ('Microsoft.TestPlatform.ObjectModel-18.8.1', nix_Microsoft_TestPlatform_ObjectModel_18_8_1),
+  ('Microsoft.TestPlatform.ObjectModel-18.9.0', nix_Microsoft_TestPlatform_ObjectModel_18_9_0),
   ('Microsoft.TestPlatform.TestHost', nix_Microsoft_TestPlatform_TestHost),
   ('Microsoft.TestPlatform.TestHost-17.10.0', nix_Microsoft_TestPlatform_TestHost_17_10_0),
   ('Microsoft.TestPlatform.TestHost-17.14.1', nix_Microsoft_TestPlatform_TestHost_17_14_1),
@@ -20009,6 +20132,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.TestPlatform.TestHost-17.8.0', nix_Microsoft_TestPlatform_TestHost_17_8_0),
   ('Microsoft.TestPlatform.TestHost-18.0.0', nix_Microsoft_TestPlatform_TestHost_18_0_0),
   ('Microsoft.TestPlatform.TestHost-18.8.1', nix_Microsoft_TestPlatform_TestHost_18_8_1),
+  ('Microsoft.TestPlatform.TestHost-18.9.0', nix_Microsoft_TestPlatform_TestHost_18_9_0),
   ('Microsoft.Testing.Extensions.CodeCoverage', nix_Microsoft_Testing_Extensions_CodeCoverage),
   ('Microsoft.Testing.Extensions.Telemetry', nix_Microsoft_Testing_Extensions_Telemetry),
   ('Microsoft.Testing.Extensions.Telemetry-1.8.4', nix_Microsoft_Testing_Extensions_Telemetry_1_8_4),
@@ -20191,6 +20315,9 @@ PACKAGES: Map[str, Package] = Map([
   ('Net.Codecrete.QrCodeGenerator', nix_Net_Codecrete_QrCodeGenerator),
   ('NetAddr-IP', nix_NetAddr_IP),
   ('NetCoreServer', nix_NetCoreServer),
+  ('NetSparkleUpdater.Chaos.NaCl', nix_NetSparkleUpdater_Chaos_NaCl),
+  ('NetSparkleUpdater.SparkleUpdater', nix_NetSparkleUpdater_SparkleUpdater),
+  ('NetSparkleUpdater.UI.Avalonia', nix_NetSparkleUpdater_UI_Avalonia),
   ('Newtonsoft.Json', nix_Newtonsoft_Json),
   ('Newtonsoft.Json-10.0.3', nix_Newtonsoft_Json_10_0_3),
   ('Newtonsoft.Json-12.0.1', nix_Newtonsoft_Json_12_0_1),
@@ -20199,6 +20326,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Newtonsoft.Json-9.0.1', nix_Newtonsoft_Json_9_0_1),
   ('Newtonsoft.Json.Bson', nix_Newtonsoft_Json_Bson),
   ('Newtonsoft.Json.Schema', nix_Newtonsoft_Json_Schema),
+  ('Newtonsoft.Json.Schema-3.0.15', nix_Newtonsoft_Json_Schema_3_0_15),
   ('Nickvision.Aura', nix_Nickvision_Aura),
   ('NicolasDorier.CommandLine', nix_NicolasDorier_CommandLine),
   ('NicolasDorier.CommandLine.Configuration', nix_NicolasDorier_CommandLine_Configuration),
@@ -20371,6 +20499,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Proc-PID-File', nix_Proc_PID_File),
   ('Proc-ProcessTable', nix_Proc_ProcessTable),
   ('Proc-Simple', nix_Proc_Simple),
+  ('PropertyChanged.SourceGenerator', nix_PropertyChanged_SourceGenerator),
   ('Protocol-Redis', nix_Protocol_Redis),
   ('Protocol-Redis-Faster', nix_Protocol_Redis_Faster),
   ('PyF', nix_PyF),
@@ -20389,15 +20518,23 @@ PACKAGES: Map[str, Package] = Map([
   ('RangeTree', nix_RangeTree),
   ('RazorBlade', nix_RazorBlade),
   ('ReactiveUI', nix_ReactiveUI),
+  ('ReactiveUI-24.1.0', nix_ReactiveUI_24_1_0),
   ('ReactiveUI.Avalonia', nix_ReactiveUI_Avalonia),
+  ('ReactiveUI.Avalonia-12.1.1', nix_ReactiveUI_Avalonia_12_1_1),
   ('ReactiveUI.Binding', nix_ReactiveUI_Binding),
   ('ReactiveUI.Binding.Avalonia', nix_ReactiveUI_Binding_Avalonia),
   ('ReactiveUI.Core', nix_ReactiveUI_Core),
+  ('ReactiveUI.Core-24.1.0', nix_ReactiveUI_Core_24_1_0),
   ('ReactiveUI.Disposables', nix_ReactiveUI_Disposables),
   ('ReactiveUI.Disposables-10.2.3', nix_ReactiveUI_Disposables_10_2_3),
+  ('ReactiveUI.Disposables-7.0.0', nix_ReactiveUI_Disposables_7_0_0),
+  ('ReactiveUI.Disposables-7.1.0', nix_ReactiveUI_Disposables_7_1_0),
   ('ReactiveUI.Primitives', nix_ReactiveUI_Primitives),
+  ('ReactiveUI.Primitives-7.1.0', nix_ReactiveUI_Primitives_7_1_0),
   ('ReactiveUI.Primitives.Avalonia', nix_ReactiveUI_Primitives_Avalonia),
+  ('ReactiveUI.Primitives.Avalonia-7.1.0', nix_ReactiveUI_Primitives_Avalonia_7_1_0),
   ('ReactiveUI.Primitives.Core', nix_ReactiveUI_Primitives_Core),
+  ('ReactiveUI.Primitives.Core-7.1.0', nix_ReactiveUI_Primitives_Core_7_1_0),
   ('ReactiveUI.SourceGenerators', nix_ReactiveUI_SourceGenerators),
   ('ReadSharp.Ports.SgmlReader.Core', nix_ReadSharp_Ports_SgmlReader_Core),
   ('Readonly', nix_Readonly),
@@ -20520,6 +20657,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ShellCheck', nix_ShellCheck),
   ('ShellCheck-0.10.0', nix_ShellCheck_0_10_0),
   ('ShimSkiaSharp', nix_ShimSkiaSharp),
+  ('ShimSkiaSharp-4.1.0', nix_ShimSkiaSharp_4_1_0),
   ('Shoko.Plugin.Abstractions', nix_Shoko_Plugin_Abstractions),
   ('SixLabors.Fonts', nix_SixLabors_Fonts),
   ('SixLabors.Fonts-1.0.0', nix_SixLabors_Fonts_1_0_0),
@@ -20585,9 +20723,15 @@ PACKAGES: Map[str, Package] = Map([
   ('Spectre.Console.Testing', nix_Spectre_Console_Testing),
   ('Spiffy', nix_Spiffy),
   ('Splat', nix_Splat),
+  ('Splat-20.2.0', nix_Splat_20_2_0),
   ('Splat.Builder', nix_Splat_Builder),
+  ('Splat.Builder-20.2.0', nix_Splat_Builder_20_2_0),
   ('Splat.Core', nix_Splat_Core),
+  ('Splat.Core-20.2.0', nix_Splat_Core_20_2_0),
+  ('Splat.Core-21.0.0', nix_Splat_Core_21_0_0),
   ('Splat.Logging', nix_Splat_Logging),
+  ('Splat.Logging-20.2.0', nix_Splat_Logging_20_2_0),
+  ('Splat.Microsoft.Extensions.DependencyInjection', nix_Splat_Microsoft_Extensions_DependencyInjection),
   ('SpotifyAPI.Web', nix_SpotifyAPI_Web),
   ('Sprache.StrongNamed', nix_Sprache_StrongNamed),
   ('Spreadsheet-ParseExcel', nix_Spreadsheet_ParseExcel),
@@ -20622,8 +20766,12 @@ PACKAGES: Map[str, Package] = Map([
   ('Sub-Quote', nix_Sub_Quote),
   ('Sub-Uplevel', nix_Sub_Uplevel),
   ('Superpower', nix_Superpower),
+  ('Svg.Controls.Avalonia', nix_Svg_Controls_Avalonia),
   ('Svg.Custom', nix_Svg_Custom),
+  ('Svg.Custom-4.1.0', nix_Svg_Custom_4_1_0),
   ('Svg.Model', nix_Svg_Model),
+  ('Svg.Model-4.1.0', nix_Svg_Model_4_1_0),
+  ('Svg.SceneGraph', nix_Svg_SceneGraph),
   ('Svg.Skia', nix_Svg_Skia),
   ('Swashbuckle.AspNetCore', nix_Swashbuckle_AspNetCore),
   ('Swashbuckle.AspNetCore-10.3.1', nix_Swashbuckle_AspNetCore_10_3_1),
@@ -20762,7 +20910,9 @@ PACKAGES: Map[str, Package] = Map([
   ('System.IO-4.1.0', nix_System_IO_4_1_0),
   ('System.IO.Abstractions', nix_System_IO_Abstractions),
   ('System.IO.Abstractions-17.0.24', nix_System_IO_Abstractions_17_0_24),
+  ('System.IO.Abstractions-22.2.0', nix_System_IO_Abstractions_22_2_0),
   ('System.IO.Abstractions.TestingHelpers', nix_System_IO_Abstractions_TestingHelpers),
+  ('System.IO.Abstractions.TestingHelpers-22.2.0', nix_System_IO_Abstractions_TestingHelpers_22_2_0),
   ('System.IO.Compression', nix_System_IO_Compression),
   ('System.IO.Compression-4.3.0', nix_System_IO_Compression_4_3_0),
   ('System.IO.Compression.ZipFile', nix_System_IO_Compression_ZipFile),
@@ -20823,6 +20973,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Private.Uri', nix_System_Private_Uri),
   ('System.Private.Uri-4.3.0', nix_System_Private_Uri_4_3_0),
   ('System.Reactive', nix_System_Reactive),
+  ('System.Reactive-7.0.0', nix_System_Reactive_7_0_0),
   ('System.Reflection', nix_System_Reflection),
   ('System.Reflection-4.3.0', nix_System_Reflection_4_3_0),
   ('System.Reflection.Context', nix_System_Reflection_Context),
@@ -21063,9 +21214,13 @@ PACKAGES: Map[str, Package] = Map([
   ('Test2-Tools-MemoryCycle', nix_Test2_Tools_MemoryCycle),
   ('TestContainers.Container.Abstractions', nix_TestContainers_Container_Abstractions),
   ('TestableIO.System.IO.Abstractions', nix_TestableIO_System_IO_Abstractions),
+  ('TestableIO.System.IO.Abstractions-22.2.0', nix_TestableIO_System_IO_Abstractions_22_2_0),
   ('TestableIO.System.IO.Abstractions.TestingHelpers', nix_TestableIO_System_IO_Abstractions_TestingHelpers),
+  ('TestableIO.System.IO.Abstractions.TestingHelpers-22.2.0', nix_TestableIO_System_IO_Abstractions_TestingHelpers_22_2_0),
   ('TestableIO.System.IO.Abstractions.Wrappers', nix_TestableIO_System_IO_Abstractions_Wrappers),
+  ('TestableIO.System.IO.Abstractions.Wrappers-22.2.0', nix_TestableIO_System_IO_Abstractions_Wrappers_22_2_0),
   ('Testably.Abstractions.FileSystem.Interface', nix_Testably_Abstractions_FileSystem_Interface),
+  ('Testably.Abstractions.FileSystem.Interface-10.3.0', nix_Testably_Abstractions_FileSystem_Interface_10_3_0),
   ('Testcontainers', nix_Testcontainers),
   ('Text-BibTeX', nix_Text_BibTeX),
   ('Text-CSV', nix_Text_CSV),
@@ -24916,6 +25071,7 @@ PACKAGES: Map[str, Package] = Map([
   ('coverage', nix_coverage),
   ('coverage-reporter', nix_coverage_reporter),
   ('coverlet.collector', nix_coverlet_collector),
+  ('coverlet.collector-10.0.1', nix_coverlet_collector_10_0_1),
   ('coverlet.collector-3.1.2', nix_coverlet_collector_3_1_2),
   ('coverlet.collector-6.0.0', nix_coverlet_collector_6_0_0),
   ('coverlet.collector-6.0.4', nix_coverlet_collector_6_0_4),
@@ -34123,6 +34279,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lua', nix_lua),
   ('lua-5.1.5', nix_lua_5_1_5),
   ('lua-5.2.4', nix_lua_5_2_4),
+  ('lua-5.3.6', nix_lua_5_3_6),
   ('lua-5.4.9', nix_lua_5_4_9),
   ('lua-5.5.1', nix_lua_5_5_1),
   ('lua-arbitrary', nix_lua_arbitrary),
@@ -34151,9 +34308,29 @@ PACKAGES: Map[str, Package] = Map([
   ('lucide', nix_lucide),
   ('luciole', nix_luciole),
   ('lucky-cli', nix_lucky_cli),
+  ('lucky-commit', nix_lucky_commit),
+  ('luckybackup', nix_luckybackup),
+  ('luculent', nix_luculent),
+  ('luddite', nix_luddite),
+  ('ludtwig', nix_ludtwig),
+  ('ludusavi', nix_ludusavi),
+  ('lue', nix_lue),
+  ('lufus', nix_lufus),
+  ('lug-helper', nix_lug_helper),
+  ('lugaru', nix_lugaru),
+  ('luigi', nix_luigi),
   ('luit', nix_luit),
+  ('lukesmithxyz-bible-kjv', nix_lukesmithxyz_bible_kjv),
   ('lukko', nix_lukko),
   ('luksmeta', nix_luksmeta),
+  ('lumafly', nix_lumafly),
+  ('lumen', nix_lumen),
+  ('luminance', nix_luminance),
+  ('luminaut', nix_luminaut),
+  ('luminous-ttv', nix_luminous_ttv),
+  ('lunacy', nix_lunacy),
+  ('lunarclient', nix_lunarclient),
+  ('lunarml', nix_lunarml),
   ('lunasvg', nix_lunasvg),
   ('lutok', nix_lutok),
   ('luv', nix_luv),
@@ -36982,6 +37159,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xunit.runner.visualstudio', nix_xunit_runner_visualstudio),
   ('xunit.runner.visualstudio-2.8.2', nix_xunit_runner_visualstudio_2_8_2),
   ('xunit.runner.visualstudio-3.1.5', nix_xunit_runner_visualstudio_3_1_5),
+  ('xunit.runner.visualstudio-4.0.0', nix_xunit_runner_visualstudio_4_0_0),
   ('xvfb', nix_xvfb),
   ('xvfb-run', nix_xvfb_run),
   ('xvidcore', nix_xvidcore),
