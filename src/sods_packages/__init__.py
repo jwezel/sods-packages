@@ -15526,12 +15526,34 @@ from sods_packages.imported.nix_lrzip import nix_lrzip
 from sods_packages.imported.nix_lrzsz import nix_lrzsz
 from sods_packages.imported.nix_ls_lint import nix_ls_lint
 from sods_packages.imported.nix_lscolors import nix_lscolors
+from sods_packages.imported.nix_lsd import nix_lsd
+from sods_packages.imported.nix_lsd2dsl import nix_lsd2dsl
+from sods_packages.imported.nix_lsdvd import nix_lsdvd
+from sods_packages.imported.nix_lse import nix_lse
+from sods_packages.imported.nix_lsfg_vk import nix_lsfg_vk
+from sods_packages.imported.nix_lsfg_vk_ui import nix_lsfg_vk_ui
+from sods_packages.imported.nix_lsh import nix_lsh
+from sods_packages.imported.nix_lshw import nix_lshw
+from sods_packages.imported.nix_lsirec import nix_lsirec
+from sods_packages.imported.nix_lsiutil import nix_lsiutil
+from sods_packages.imported.nix_lsix import nix_lsix
 from sods_packages.imported.nix_lsof import nix_lsof
+from sods_packages.imported.nix_lsoff import nix_lsoff
 from sods_packages.imported.nix_lsp import nix_lsp
+from sods_packages.imported.nix_lsp_ai import nix_lsp_ai
+from sods_packages.imported.nix_lsp_plugins import nix_lsp_plugins
 from sods_packages.imported.nix_lsp_test import nix_lsp_test
 from sods_packages.imported.nix_lsp_tree_sitter import nix_lsp_tree_sitter
 from sods_packages.imported.nix_lsp_types import nix_lsp_types
+from sods_packages.imported.nix_lsplug import nix_lsplug
+from sods_packages.imported.nix_lspmux import nix_lspmux
 from sods_packages.imported.nix_lsprotocol import nix_lsprotocol
+from sods_packages.imported.nix_lsr import nix_lsr
+from sods_packages.imported.nix_lsscsi import nix_lsscsi
+from sods_packages.imported.nix_lssecret import nix_lssecret
+from sods_packages.imported.nix_lstk import nix_lstk
+from sods_packages.imported.nix_lstr import nix_lstr
+from sods_packages.imported.nix_lsv import nix_lsv
 from sods_packages.imported.nix_lttng_tools import nix_lttng_tools
 from sods_packages.imported.nix_lttng_ust import nix_lttng_ust
 from sods_packages.imported.nix_lua import nix_lua
@@ -34003,12 +34025,34 @@ PACKAGES: Map[str, Package] = Map([
   ('lrzsz', nix_lrzsz),
   ('ls-lint', nix_ls_lint),
   ('lscolors', nix_lscolors),
+  ('lsd', nix_lsd),
+  ('lsd2dsl', nix_lsd2dsl),
+  ('lsdvd', nix_lsdvd),
+  ('lse', nix_lse),
+  ('lsfg-vk', nix_lsfg_vk),
+  ('lsfg-vk-ui', nix_lsfg_vk_ui),
+  ('lsh', nix_lsh),
+  ('lshw', nix_lshw),
+  ('lsirec', nix_lsirec),
+  ('lsiutil', nix_lsiutil),
+  ('lsix', nix_lsix),
   ('lsof', nix_lsof),
+  ('lsoff', nix_lsoff),
   ('lsp', nix_lsp),
+  ('lsp-ai', nix_lsp_ai),
+  ('lsp-plugins', nix_lsp_plugins),
   ('lsp-test', nix_lsp_test),
   ('lsp-tree-sitter', nix_lsp_tree_sitter),
   ('lsp-types', nix_lsp_types),
+  ('lsplug', nix_lsplug),
+  ('lspmux', nix_lspmux),
   ('lsprotocol', nix_lsprotocol),
+  ('lsr', nix_lsr),
+  ('lsscsi', nix_lsscsi),
+  ('lssecret', nix_lssecret),
+  ('lstk', nix_lstk),
+  ('lstr', nix_lstr),
+  ('lsv', nix_lsv),
   ('lttng-tools', nix_lttng_tools),
   ('lttng-ust', nix_lttng_ust),
   ('lua', nix_lua),
