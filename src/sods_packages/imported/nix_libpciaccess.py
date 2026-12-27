@@ -5,8 +5,6 @@ from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libpciaccess = package(
   name='libpciaccess',
@@ -20,8 +18,6 @@ nix_libpciaccess = package(
   build_system=meson_build_system,
   inputs=(
     zlib,
-    nix_meson,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Generic PCI access library',

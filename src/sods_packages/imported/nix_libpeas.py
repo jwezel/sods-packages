@@ -5,32 +5,32 @@ from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
-from sods_packages.imported.nix_spidermonkey import nix_spidermonkey
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_gtk_3 import nix_gtk_3
+from sods.pkgs import ncurses
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_pygobject import nix_pygobject
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
-from sods_packages.imported.nix_gjs import nix_gjs
-from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_python3 import nix_python3
 
 nix_libpeas = package(
   name='libpeas',
-  version='2.2.1',
+  version='1.38.1',
   source=origin(
-    name='libpeas-2.2.1.tar.xz',
-    sha256='1214is15w2fnp8nj0pgs9jla4h676zq8sism6zgnw01pnj4wm7jq',
-    url='https://download.gnome.org/sources/libpeas/2.2/libpeas-2.2.1.tar.xz',
+    name='libpeas-1.38.1.tar.xz',
+    sha256='1s8sc4m50wha91glxg58b0r2pkxsrggnn4v49fisphfamlld6bz8',
+    url='https://download.gnome.org/sources/libpeas/1.38/libpeas-1.38.1.tar.xz',
   ),
   build_system=meson_build_system,
   outputs=('out', 'dev', 'devdoc'),
   inputs=(
     nix_gobject_introspection_wrapped,
-    nix_spidermonkey,
+    nix_gettext,
+    nix_gtk_3,
+    ncurses,
     nix_glib,
     nix_pygobject,
     nix_gi_docgen,
-    nix_gjs,
-    nix_vala,
     nix_python3,
   ),
   impure_host_toolchain=True,

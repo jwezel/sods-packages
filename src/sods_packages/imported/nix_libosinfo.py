@@ -14,7 +14,7 @@ from sods_packages.imported.nix_check import nix_check
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
 nix_libosinfo = package(
@@ -38,7 +38,7 @@ nix_libosinfo = package(
     nix_glib,
     nix_vala,
     nix_gtk_doc,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_docbook_xsl_nons,
   ),
   impure_host_toolchain=True,

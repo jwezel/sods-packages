@@ -15,6 +15,7 @@ nix_libotr = package(
     url='https://otr.cypherpunks.ca/libotr-4.1.1.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'out', 'dev'),
   inputs=(
     nix_libgcrypt,

@@ -14547,16 +14547,28 @@ from sods_packages.imported.nix_libopusenc import nix_libopusenc
 from sods_packages.imported.nix_liboqs import nix_liboqs
 from sods_packages.imported.nix_liborbispkg_pkgtool import nix_liborbispkg_pkgtool
 from sods_packages.imported.nix_liborcus import nix_liborcus
+from sods_packages.imported.nix_liborigin import nix_liborigin
 from sods_packages.imported.nix_libosinfo import nix_libosinfo
 from sods_packages.imported.nix_libosip2 import nix_libosip2
+from sods_packages.imported.nix_libosmium import nix_libosmium
+from sods_packages.imported.nix_libosmo_netif import nix_libosmo_netif
+from sods_packages.imported.nix_libosmo_sigtran import nix_libosmo_sigtran
+from sods_packages.imported.nix_libosmoabis import nix_libosmoabis
+from sods_packages.imported.nix_libosmocore import nix_libosmocore
+from sods_packages.imported.nix_libosmscout import nix_libosmscout
 from sods_packages.imported.nix_libossp_uuid import nix_libossp_uuid
 from sods_packages.imported.nix_libotf import nix_libotf
 from sods_packages.imported.nix_libotr import nix_libotr
+from sods_packages.imported.nix_libow import nix_libow
 from sods_packages.imported.nix_libowfat import nix_libowfat
+from sods_packages.imported.nix_libowlevelzs import nix_libowlevelzs
+from sods_packages.imported.nix_libp11 import nix_libp11
+from sods_packages.imported.nix_libpagemaker import nix_libpagemaker
 from sods_packages.imported.nix_libpam_wrapper import nix_libpam_wrapper
 from sods_packages.imported.nix_libpanel import nix_libpanel
 from sods_packages.imported.nix_libpano13 import nix_libpano13
 from sods_packages.imported.nix_libpaper import nix_libpaper
+from sods_packages.imported.nix_libpar2 import nix_libpar2
 from sods_packages.imported.nix_libparserutils import nix_libparserutils
 from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
@@ -16002,6 +16014,7 @@ from sods_packages.imported.nix_protoc_gen_go import nix_protoc_gen_go
 from sods_packages.imported.nix_protoc_gen_go_grpc import nix_protoc_gen_go_grpc
 from sods_packages.imported.nix_protoletariat import nix_protoletariat
 from sods_packages.imported.nix_protolude import nix_protolude
+from sods_packages.imported.nix_protozero import nix_protozero
 from sods_packages.imported.nix_proxsuite import nix_proxsuite
 from sods_packages.imported.nix_proxy_py import nix_proxy_py
 from sods_packages.imported.nix_prrte import nix_prrte
@@ -32294,16 +32307,28 @@ PACKAGES: Map[str, Package] = Map([
   ('liboqs', nix_liboqs),
   ('liborbispkg-pkgtool', nix_liborbispkg_pkgtool),
   ('liborcus', nix_liborcus),
+  ('liborigin', nix_liborigin),
   ('libosinfo', nix_libosinfo),
   ('libosip2', nix_libosip2),
+  ('libosmium', nix_libosmium),
+  ('libosmo-netif', nix_libosmo_netif),
+  ('libosmo-sigtran', nix_libosmo_sigtran),
+  ('libosmoabis', nix_libosmoabis),
+  ('libosmocore', nix_libosmocore),
+  ('libosmscout', nix_libosmscout),
   ('libossp-uuid', nix_libossp_uuid),
   ('libotf', nix_libotf),
   ('libotr', nix_libotr),
+  ('libow', nix_libow),
   ('libowfat', nix_libowfat),
+  ('libowlevelzs', nix_libowlevelzs),
+  ('libp11', nix_libp11),
+  ('libpagemaker', nix_libpagemaker),
   ('libpam-wrapper', nix_libpam_wrapper),
   ('libpanel', nix_libpanel),
   ('libpano13', nix_libpano13),
   ('libpaper', nix_libpaper),
+  ('libpar2', nix_libpar2),
   ('libparserutils', nix_libparserutils),
   ('libpcap', nix_libpcap),
   ('libpciaccess', nix_libpciaccess),
@@ -33749,6 +33774,7 @@ PACKAGES: Map[str, Package] = Map([
   ('protoc-gen-go-grpc', nix_protoc_gen_go_grpc),
   ('protoletariat', nix_protoletariat),
   ('protolude', nix_protolude),
+  ('protozero', nix_protozero),
   ('proxsuite', nix_proxsuite),
   ('proxy-py', nix_proxy_py),
   ('prrte', nix_prrte),
