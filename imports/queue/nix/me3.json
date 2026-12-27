@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "me3",
   "error": "me3: missing source metadata",
+  "last_triage_at": "2026-12-27T19:00:48Z",
+  "last_triage_error": "Applied: converted nix_rustc_bootstrap into a manual prebuilt Rust 1.99.1 rustc+rust-std package (builds), built existing nix_cargo 1.99.1 (builds), and added manual nix_me3 package (manifest/registry updated) that vendors the 147 locked crates and steamlocate git dep needed by me3-cli. Remaining: Cargo still resolves the whole workspace lock and fails offline for the other workspace git deps (libmimalloc-sys from Dasaav-dsv/mimalloc_rust tag v0.1.49-mimalloc-v3.4.1, retour from Hpmason/retour-rs rev 94be4740ec0c624f61a074f439e6351fefc0e697) and likely the remaining workspace registry crates; add all 224 registry packages and 3 git packages from Cargo.lock as extra sources/vendor entries, then rebuild me3 and run the offline test suite.",
   "metadata": {
     "attr": "me3",
     "availableOnHost": true,
