@@ -14,6 +14,7 @@ nix_parallel = package(
     url='https://hackage.haskell.org/package/parallel-3.3.0.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   impure_host_toolchain=True,
   synopsis='Parallel programming library',

@@ -16057,6 +16057,29 @@ from sods_packages.imported.nix_marshmallow import nix_marshmallow
 from sods_packages.imported.nix_marst import nix_marst
 from sods_packages.imported.nix_martian_mono import nix_martian_mono
 from sods_packages.imported.nix_martin import nix_martin
+from sods_packages.imported.nix_marvin import nix_marvin
+from sods_packages.imported.nix_marwaita_icons import nix_marwaita_icons
+from sods_packages.imported.nix_marytts import nix_marytts
+from sods_packages.imported.nix_mask import nix_mask
+from sods_packages.imported.nix_masklint import nix_masklint
+from sods_packages.imported.nix_maskprocessor import nix_maskprocessor
+from sods_packages.imported.nix_maskromtool import nix_maskromtool
+from sods_packages.imported.nix_masscan import nix_masscan
+from sods_packages.imported.nix_massdns import nix_massdns
+from sods_packages.imported.nix_massren import nix_massren
+from sods_packages.imported.nix_master_me import nix_master_me
+from sods_packages.imported.nix_mastermind import nix_mastermind
+from sods_packages.imported.nix_masterpdfeditor import nix_masterpdfeditor
+from sods_packages.imported.nix_masterpdfeditor4 import nix_masterpdfeditor4
+from sods_packages.imported.nix_mastodon_archive import nix_mastodon_archive
+from sods_packages.imported.nix_mastotool import nix_mastotool
+from sods_packages.imported.nix_mat2 import nix_mat2
+from sods_packages.imported.nix_matcha import nix_matcha
+from sods_packages.imported.nix_matcha_gtk_theme import nix_matcha_gtk_theme
+from sods_packages.imported.nix_matcha_rss_digest import nix_matcha_rss_digest
+from sods_packages.imported.nix_matchbox import nix_matchbox
+from sods_packages.imported.nix_matchbox_server import nix_matchbox_server
+from sods_packages.imported.nix_mate_applets import nix_mate_applets
 from sods_packages.imported.nix_mate_common import nix_mate_common
 from sods_packages.imported.nix_mate_desktop import nix_mate_desktop
 from sods_packages.imported.nix_mate_menus import nix_mate_menus
@@ -17583,6 +17606,7 @@ from sods_packages.imported.nix_rencode import nix_rencode
 from sods_packages.imported.nix_renpy import nix_renpy
 from sods_packages.imported.nix_replace_megaparsec import nix_replace_megaparsec
 from sods_packages.imported.nix_repline import nix_repline
+from sods_packages.imported.nix_replxx import nix_replxx
 from sods_packages.imported.nix_reporter import nix_reporter
 from sods_packages.imported.nix_reportlab import nix_reportlab
 from sods_packages.imported.nix_reproc import nix_reproc
@@ -18883,6 +18907,7 @@ from sods_packages.imported.nix_yaml_cpp import nix_yaml_cpp
 from sods_packages.imported.nix_yamlx import nix_yamlx
 from sods_packages.imported.nix_yara import nix_yara
 from sods_packages.imported.nix_yara_python import nix_yara_python
+from sods_packages.imported.nix_yara_x import nix_yara_x
 from sods_packages.imported.nix_yarl import nix_yarl
 from sods_packages.imported.nix_yarn import nix_yarn
 from sods_packages.imported.nix_yarn_berry import nix_yarn_berry
@@ -35026,6 +35051,29 @@ PACKAGES: Map[str, Package] = Map([
   ('marst', nix_marst),
   ('martian-mono', nix_martian_mono),
   ('martin', nix_martin),
+  ('marvin', nix_marvin),
+  ('marwaita-icons', nix_marwaita_icons),
+  ('marytts', nix_marytts),
+  ('mask', nix_mask),
+  ('masklint', nix_masklint),
+  ('maskprocessor', nix_maskprocessor),
+  ('maskromtool', nix_maskromtool),
+  ('masscan', nix_masscan),
+  ('massdns', nix_massdns),
+  ('massren', nix_massren),
+  ('master_me', nix_master_me),
+  ('mastermind', nix_mastermind),
+  ('masterpdfeditor', nix_masterpdfeditor),
+  ('masterpdfeditor4', nix_masterpdfeditor4),
+  ('mastodon-archive', nix_mastodon_archive),
+  ('mastotool', nix_mastotool),
+  ('mat2', nix_mat2),
+  ('matcha', nix_matcha),
+  ('matcha-gtk-theme', nix_matcha_gtk_theme),
+  ('matcha-rss-digest', nix_matcha_rss_digest),
+  ('matchbox', nix_matchbox),
+  ('matchbox-server', nix_matchbox_server),
+  ('mate-applets', nix_mate_applets),
   ('mate-common', nix_mate_common),
   ('mate-desktop', nix_mate_desktop),
   ('mate-menus', nix_mate_menus),
@@ -36552,6 +36600,7 @@ PACKAGES: Map[str, Package] = Map([
   ('renpy', nix_renpy),
   ('replace-megaparsec', nix_replace_megaparsec),
   ('repline', nix_repline),
+  ('replxx', nix_replxx),
   ('reporter', nix_reporter),
   ('reportlab', nix_reportlab),
   ('reproc', nix_reproc),
@@ -37852,6 +37901,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yamlx', nix_yamlx),
   ('yara', nix_yara),
   ('yara-python', nix_yara_python),
+  ('yara-x', nix_yara_x),
   ('yarl', nix_yarl),
   ('yarn', nix_yarn),
   ('yarn-berry', nix_yarn_berry),

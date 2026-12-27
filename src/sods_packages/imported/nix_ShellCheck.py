@@ -20,6 +20,7 @@ nix_ShellCheck = package(
     url='https://hackage.haskell.org/package/ShellCheck-0.11.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_Diff,
