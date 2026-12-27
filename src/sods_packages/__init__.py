@@ -16590,8 +16590,30 @@ from sods_packages.imported.nix_metis_prover import nix_metis_prover
 from sods_packages.imported.nix_metricbeat import nix_metricbeat
 from sods_packages.imported.nix_metrics import nix_metrics
 from sods_packages.imported.nix_metrics_lwt import nix_metrics_lwt
+from sods_packages.imported.nix_metronome import nix_metronome
+from sods_packages.imported.nix_mev_boost import nix_mev_boost
 from sods_packages.imported.nix_mew import nix_mew
 from sods_packages.imported.nix_mew_vi import nix_mew_vi
+from sods_packages.imported.nix_mfaktc import nix_mfaktc
+from sods_packages.imported.nix_mfakto import nix_mfakto
+from sods_packages.imported.nix_mfaomp import nix_mfaomp
+from sods_packages.imported.nix_mfc465cncupswrapper import nix_mfc465cncupswrapper
+from sods_packages.imported.nix_mfc465cnlpr import nix_mfc465cnlpr
+from sods_packages.imported.nix_mfc5890cncupswrapper import nix_mfc5890cncupswrapper
+from sods_packages.imported.nix_mfc5890cnlpr import nix_mfc5890cnlpr
+from sods_packages.imported.nix_mfc9140cdncupswrapper import nix_mfc9140cdncupswrapper
+from sods_packages.imported.nix_mfc9140cdnlpr import nix_mfc9140cdnlpr
+from sods_packages.imported.nix_mfcj470dw_cupswrapper import nix_mfcj470dw_cupswrapper
+from sods_packages.imported.nix_mfcj6510dw_cupswrapper import nix_mfcj6510dw_cupswrapper
+from sods_packages.imported.nix_mfcj6510dwlpr import nix_mfcj6510dwlpr
+from sods_packages.imported.nix_mfcj880dw_cupswrapper import nix_mfcj880dw_cupswrapper
+from sods_packages.imported.nix_mfcj880dwlpr import nix_mfcj880dwlpr
+from sods_packages.imported.nix_mfcl2700dncupswrapper import nix_mfcl2700dncupswrapper
+from sods_packages.imported.nix_mfcl2720dwcupswrapper import nix_mfcl2720dwcupswrapper
+from sods_packages.imported.nix_mfcl2720dwlpr import nix_mfcl2720dwlpr
+from sods_packages.imported.nix_mfcl2740dwcupswrapper import nix_mfcl2740dwcupswrapper
+from sods_packages.imported.nix_mfcl2740dwlpr import nix_mfcl2740dwlpr
+from sods_packages.imported.nix_mfcl3770cdwcupswrapper import nix_mfcl3770cdwcupswrapper
 from sods_packages.imported.nix_mhash import nix_mhash
 from sods_packages.imported.nix_microaeson import nix_microaeson
 from sods_packages.imported.nix_microlens import nix_microlens
@@ -36035,8 +36057,30 @@ PACKAGES: Map[str, Package] = Map([
   ('metricbeat', nix_metricbeat),
   ('metrics', nix_metrics),
   ('metrics-lwt', nix_metrics_lwt),
+  ('metronome', nix_metronome),
+  ('mev-boost', nix_mev_boost),
   ('mew', nix_mew),
   ('mew_vi', nix_mew_vi),
+  ('mfaktc', nix_mfaktc),
+  ('mfakto', nix_mfakto),
+  ('mfaomp', nix_mfaomp),
+  ('mfc465cncupswrapper', nix_mfc465cncupswrapper),
+  ('mfc465cnlpr', nix_mfc465cnlpr),
+  ('mfc5890cncupswrapper', nix_mfc5890cncupswrapper),
+  ('mfc5890cnlpr', nix_mfc5890cnlpr),
+  ('mfc9140cdncupswrapper', nix_mfc9140cdncupswrapper),
+  ('mfc9140cdnlpr', nix_mfc9140cdnlpr),
+  ('mfcj470dw-cupswrapper', nix_mfcj470dw_cupswrapper),
+  ('mfcj6510dw-cupswrapper', nix_mfcj6510dw_cupswrapper),
+  ('mfcj6510dwlpr', nix_mfcj6510dwlpr),
+  ('mfcj880dw-cupswrapper', nix_mfcj880dw_cupswrapper),
+  ('mfcj880dwlpr', nix_mfcj880dwlpr),
+  ('mfcl2700dncupswrapper', nix_mfcl2700dncupswrapper),
+  ('mfcl2720dwcupswrapper', nix_mfcl2720dwcupswrapper),
+  ('mfcl2720dwlpr', nix_mfcl2720dwlpr),
+  ('mfcl2740dwcupswrapper', nix_mfcl2740dwcupswrapper),
+  ('mfcl2740dwlpr', nix_mfcl2740dwlpr),
+  ('mfcl3770cdwcupswrapper', nix_mfcl3770cdwcupswrapper),
   ('mhash', nix_mhash),
   ('microaeson', nix_microaeson),
   ('microlens', nix_microlens),

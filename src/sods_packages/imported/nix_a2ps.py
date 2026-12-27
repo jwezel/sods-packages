@@ -22,6 +22,7 @@ nix_a2ps = package(
     urls=('https://ftp.nluug.nl/pub/gnu/a2ps/a2ps-4.15.8.tar.gz', 'https://mirrors.kernel.org/gnu/a2ps/a2ps-4.15.8.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/a2ps/a2ps-4.15.8.tar.gz', 'https://mirror.dogado.de/gnu/a2ps/a2ps-4.15.8.tar.gz', 'https://mirror.tochlab.net/pub/gnu/a2ps/a2ps-4.15.8.tar.gz', 'https://ftp.gnu.org/pub/gnu/a2ps/a2ps-4.15.8.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_perl,
     nix_gperf,

@@ -101993,8 +101993,20 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_metrics_lwt"
   },
+  "metronome": {
+    "attr": "metronome",
+    "module": "nix_metronome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metronome"
+  },
+  "mev-boost": {
+    "attr": "mev-boost",
+    "module": "nix_mev_boost",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mev_boost"
+  },
   "mew": {
-    "attr": "dependency:/nix/store/p4sn3kr0la05vg3azvz5fvxwjl9adpfd-ocaml4.14.5-mew-0.1.0.drv",
+    "attr": "mew",
     "module": "nix_mew",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mew"
@@ -102004,6 +102016,129 @@
     "module": "nix_mew_vi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mew_vi"
+  },
+  "mfaktc": {
+    "attr": "mfaktc",
+    "module": "nix_mfaktc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfaktc"
+  },
+  "mfakto": {
+    "attr": "mfakto",
+    "module": "nix_mfakto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfakto"
+  },
+  "mfaomp": {
+    "attr": "mfaomp",
+    "module": "nix_mfaomp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfaomp"
+  },
+  "mfc465cncupswrapper": {
+    "attr": "mfc465cncupswrapper",
+    "module": "nix_mfc465cncupswrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfc465cncupswrapper"
+  },
+  "mfc465cnlpr": {
+    "attr": "mfc465cnlpr",
+    "module": "nix_mfc465cnlpr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfc465cnlpr"
+  },
+  "mfc5890cncupswrapper": {
+    "attr": "mfc5890cncupswrapper",
+    "module": "nix_mfc5890cncupswrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfc5890cncupswrapper"
+  },
+  "mfc5890cnlpr": {
+    "attr": "mfc5890cnlpr",
+    "module": "nix_mfc5890cnlpr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfc5890cnlpr"
+  },
+  "mfc9140cdncupswrapper": {
+    "attr": "mfc9140cdncupswrapper",
+    "module": "nix_mfc9140cdncupswrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfc9140cdncupswrapper"
+  },
+  "mfc9140cdnlpr": {
+    "attr": "mfc9140cdnlpr",
+    "module": "nix_mfc9140cdnlpr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfc9140cdnlpr"
+  },
+  "mfcj470dw-cupswrapper": {
+    "aliases": [
+      "mfcj470dwlpr"
+    ],
+    "attr": "mfcj470dw-cupswrapper",
+    "module": "nix_mfcj470dw_cupswrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfcj470dw_cupswrapper"
+  },
+  "mfcj6510dw-cupswrapper": {
+    "attr": "mfcj6510dw-cupswrapper",
+    "module": "nix_mfcj6510dw_cupswrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfcj6510dw_cupswrapper"
+  },
+  "mfcj6510dwlpr": {
+    "attr": "mfcj6510dwlpr",
+    "module": "nix_mfcj6510dwlpr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfcj6510dwlpr"
+  },
+  "mfcj880dw-cupswrapper": {
+    "attr": "mfcj880dwcupswrapper",
+    "module": "nix_mfcj880dw_cupswrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfcj880dw_cupswrapper"
+  },
+  "mfcj880dwlpr": {
+    "attr": "mfcj880dwlpr",
+    "module": "nix_mfcj880dwlpr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfcj880dwlpr"
+  },
+  "mfcl2700dncupswrapper": {
+    "attr": "mfcl2700dncupswrapper",
+    "module": "nix_mfcl2700dncupswrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfcl2700dncupswrapper"
+  },
+  "mfcl2720dwcupswrapper": {
+    "attr": "mfcl2720dwcupswrapper",
+    "module": "nix_mfcl2720dwcupswrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfcl2720dwcupswrapper"
+  },
+  "mfcl2720dwlpr": {
+    "attr": "mfcl2720dwlpr",
+    "module": "nix_mfcl2720dwlpr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfcl2720dwlpr"
+  },
+  "mfcl2740dwcupswrapper": {
+    "attr": "mfcl2740dwcupswrapper",
+    "module": "nix_mfcl2740dwcupswrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfcl2740dwcupswrapper"
+  },
+  "mfcl2740dwlpr": {
+    "attr": "mfcl2740dwlpr",
+    "module": "nix_mfcl2740dwlpr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfcl2740dwlpr"
+  },
+  "mfcl3770cdwcupswrapper": {
+    "attr": "mfcl3770cdwcupswrapper",
+    "module": "nix_mfcl3770cdwcupswrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mfcl3770cdwcupswrapper"
   },
   "mhash": {
     "aliases": [
