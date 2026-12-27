@@ -103723,11 +103723,143 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mirakurun"
   },
+  "miranda": {
+    "attr": "miranda",
+    "module": "nix_miranda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miranda"
+  },
+  "miredo": {
+    "attr": "miredo",
+    "module": "nix_miredo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miredo"
+  },
+  "miri": {
+    "attr": "miri",
+    "module": "nix_miri",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miri"
+  },
+  "miriway": {
+    "attr": "miriway",
+    "module": "nix_miriway",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miriway"
+  },
+  "miro": {
+    "attr": "miro",
+    "module": "nix_miro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miro"
+  },
+  "mirrorbits": {
+    "attr": "mirrorbits",
+    "module": "nix_mirrorbits",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mirrorbits"
+  },
+  "mirrord": {
+    "attr": "mirrord",
+    "module": "nix_mirrord",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mirrord"
+  },
+  "mirth": {
+    "attr": "mirth",
+    "module": "nix_mirth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mirth"
+  },
+  "mirtk": {
+    "attr": "mirtk",
+    "module": "nix_mirtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mirtk"
+  },
+  "miru": {
+    "attr": "miru",
+    "module": "nix_miru",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miru"
+  },
+  "misc-gitology": {
+    "attr": "misc-gitology",
+    "module": "nix_misc_gitology",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_misc_gitology"
+  },
+  "miscfiles": {
+    "attr": "miscfiles",
+    "module": "nix_miscfiles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miscfiles"
+  },
+  "misconfig-mapper": {
+    "attr": "misconfig-mapper",
+    "module": "nix_misconfig_mapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_misconfig_mapper"
+  },
+  "mise": {
+    "attr": "mise",
+    "module": "nix_mise",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mise"
+  },
   "misfortune": {
     "attr": "dependency:/nix/store/snqzvg19sdgvjiw6hh34sj5rhd73rza5-misfortune-0.1.2.1.drv",
     "module": "nix_misfortune",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_misfortune"
+  },
+  "missidentify": {
+    "attr": "missidentify",
+    "module": "nix_missidentify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_missidentify"
+  },
+  "mission-center": {
+    "attr": "mission-center",
+    "module": "nix_mission_center",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mission_center"
+  },
+  "mission-planner": {
+    "attr": "mission-planner",
+    "module": "nix_mission_planner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mission_planner"
+  },
+  "misskey": {
+    "attr": "misskey",
+    "module": "nix_misskey",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_misskey"
+  },
+  "mister-companion": {
+    "attr": "mister-companion",
+    "module": "nix_mister_companion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mister_companion"
+  },
+  "mistral-inference": {
+    "attr": "mistral-inference",
+    "module": "nix_mistral_inference",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mistral_inference"
+  },
+  "mistral-rs": {
+    "attr": "mistral-rs",
+    "module": "nix_mistral_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mistral_rs"
+  },
+  "mistral-vibe": {
+    "attr": "mistral-vibe",
+    "module": "nix_mistral_vibe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mistral_vibe"
   },
   "mistune": {
     "attr": "dependency:/nix/store/sn9pjlknw2k4cic75lwinpkg1y5i5gqw-python3.14-mistune-3.4.0.drv",
@@ -109696,6 +109828,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pycares"
   },
+  "pycdlib": {
+    "attr": "dependency:/nix/store/nppymplhjsiljdj100cln8hn707idkij-python3.14-pycdlib-1.22.0.drv",
+    "module": "nix_pycdlib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pycdlib"
+  },
   "pychromecast": {
     "attr": "dependency:/nix/store/206r6s9b3wlzh69723lgp2zq4fyxs3xf-python3.14-pychromecast-14.1.1.drv",
     "module": "nix_pychromecast",
@@ -110763,6 +110901,12 @@
     "module": "nix_python_memcached",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_memcached"
+  },
+  "python-mistralclient": {
+    "attr": "mistralclient",
+    "module": "nix_python_mistralclient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_mistralclient"
   },
   "python-mpd2": {
     "attr": "dependency:/nix/store/bw7s5gw3ib8i8869ybb11hbkvf86n9qx-python3.13-python-mpd2-3.1.2.drv",

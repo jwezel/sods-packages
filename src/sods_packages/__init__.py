@@ -16874,7 +16874,29 @@ from sods_packages.imported.nix_mirage_unix import nix_mirage_unix
 from sods_packages.imported.nix_mirage_vnetif import nix_mirage_vnetif
 from sods_packages.imported.nix_mirakuru import nix_mirakuru
 from sods_packages.imported.nix_mirakurun import nix_mirakurun
+from sods_packages.imported.nix_miranda import nix_miranda
+from sods_packages.imported.nix_miredo import nix_miredo
+from sods_packages.imported.nix_miri import nix_miri
+from sods_packages.imported.nix_miriway import nix_miriway
+from sods_packages.imported.nix_miro import nix_miro
+from sods_packages.imported.nix_mirrorbits import nix_mirrorbits
+from sods_packages.imported.nix_mirrord import nix_mirrord
+from sods_packages.imported.nix_mirth import nix_mirth
+from sods_packages.imported.nix_mirtk import nix_mirtk
+from sods_packages.imported.nix_miru import nix_miru
+from sods_packages.imported.nix_misc_gitology import nix_misc_gitology
+from sods_packages.imported.nix_miscfiles import nix_miscfiles
+from sods_packages.imported.nix_misconfig_mapper import nix_misconfig_mapper
+from sods_packages.imported.nix_mise import nix_mise
 from sods_packages.imported.nix_misfortune import nix_misfortune
+from sods_packages.imported.nix_missidentify import nix_missidentify
+from sods_packages.imported.nix_mission_center import nix_mission_center
+from sods_packages.imported.nix_mission_planner import nix_mission_planner
+from sods_packages.imported.nix_misskey import nix_misskey
+from sods_packages.imported.nix_mister_companion import nix_mister_companion
+from sods_packages.imported.nix_mistral_inference import nix_mistral_inference
+from sods_packages.imported.nix_mistral_rs import nix_mistral_rs
+from sods_packages.imported.nix_mistral_vibe import nix_mistral_vibe
 from sods_packages.imported.nix_mistune import nix_mistune
 from sods_packages.imported.nix_mit_scheme import nix_mit_scheme
 from sods_packages.imported.nix_mjpegtools import nix_mjpegtools
@@ -17860,6 +17882,7 @@ from sods_packages.imported.nix_pybreaker import nix_pybreaker
 from sods_packages.imported.nix_pycairo import nix_pycairo
 from sods_packages.imported.nix_pycaption import nix_pycaption
 from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_pycdlib import nix_pycdlib
 from sods_packages.imported.nix_pychromecast import nix_pychromecast
 from sods_packages.imported.nix_pyclipper import nix_pyclipper
 from sods_packages.imported.nix_pycodestyle import nix_pycodestyle
@@ -18038,6 +18061,7 @@ from sods_packages.imported.nix_python_magic import nix_python_magic
 from sods_packages.imported.nix_python_magnumclient import nix_python_magnumclient
 from sods_packages.imported.nix_python_manilaclient import nix_python_manilaclient
 from sods_packages.imported.nix_python_memcached import nix_python_memcached
+from sods_packages.imported.nix_python_mistralclient import nix_python_mistralclient
 from sods_packages.imported.nix_python_mpd2 import nix_python_mpd2
 from sods_packages.imported.nix_python_multipart import nix_python_multipart
 from sods_packages.imported.nix_python_olm import nix_python_olm
@@ -36551,7 +36575,29 @@ PACKAGES: Map[str, Package] = Map([
   ('mirage-vnetif', nix_mirage_vnetif),
   ('mirakuru', nix_mirakuru),
   ('mirakurun', nix_mirakurun),
+  ('miranda', nix_miranda),
+  ('miredo', nix_miredo),
+  ('miri', nix_miri),
+  ('miriway', nix_miriway),
+  ('miro', nix_miro),
+  ('mirrorbits', nix_mirrorbits),
+  ('mirrord', nix_mirrord),
+  ('mirth', nix_mirth),
+  ('mirtk', nix_mirtk),
+  ('miru', nix_miru),
+  ('misc-gitology', nix_misc_gitology),
+  ('miscfiles', nix_miscfiles),
+  ('misconfig-mapper', nix_misconfig_mapper),
+  ('mise', nix_mise),
   ('misfortune', nix_misfortune),
+  ('missidentify', nix_missidentify),
+  ('mission-center', nix_mission_center),
+  ('mission-planner', nix_mission_planner),
+  ('misskey', nix_misskey),
+  ('mister-companion', nix_mister_companion),
+  ('mistral-inference', nix_mistral_inference),
+  ('mistral-rs', nix_mistral_rs),
+  ('mistral-vibe', nix_mistral_vibe),
   ('mistune', nix_mistune),
   ('mit-scheme', nix_mit_scheme),
   ('mjpegtools', nix_mjpegtools),
@@ -37537,6 +37583,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pycairo', nix_pycairo),
   ('pycaption', nix_pycaption),
   ('pycares', nix_pycares),
+  ('pycdlib', nix_pycdlib),
   ('pychromecast', nix_pychromecast),
   ('pyclipper', nix_pyclipper),
   ('pycodestyle', nix_pycodestyle),
@@ -37715,6 +37762,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-magnumclient', nix_python_magnumclient),
   ('python-manilaclient', nix_python_manilaclient),
   ('python-memcached', nix_python_memcached),
+  ('python-mistralclient', nix_python_mistralclient),
   ('python-mpd2', nix_python_mpd2),
   ('python-multipart', nix_python_multipart),
   ('python-olm', nix_python_olm),
