@@ -3234,6 +3234,7 @@ from sods_packages.imported.nix_amd_blis import nix_amd_blis
 from sods_packages.imported.nix_amd_blis_5_1 import nix_amd_blis_5_1
 from sods_packages.imported.nix_amd_debug_tools import nix_amd_debug_tools
 from sods_packages.imported.nix_amd_libflame import nix_amd_libflame
+from sods_packages.imported.nix_amd_ucode import nix_amd_ucode
 from sods_packages.imported.nix_amd_ucodegen import nix_amd_ucodegen
 from sods_packages.imported.nix_amdctl import nix_amdctl
 from sods_packages.imported.nix_amdenc import nix_amdenc
@@ -16640,14 +16641,37 @@ from sods_packages.imported.nix_micro import nix_micro
 from sods_packages.imported.nix_micro_httpd import nix_micro_httpd
 from sods_packages.imported.nix_microaeson import nix_microaeson
 from sods_packages.imported.nix_microbin import nix_microbin
+from sods_packages.imported.nix_microcabal_stage1 import nix_microcabal_stage1
+from sods_packages.imported.nix_microcad import nix_microcad
+from sods_packages.imported.nix_microcode_intel import nix_microcode_intel
+from sods_packages.imported.nix_microcom import nix_microcom
+from sods_packages.imported.nix_microdnf import nix_microdnf
+from sods_packages.imported.nix_microfetch import nix_microfetch
+from sods_packages.imported.nix_microhs import nix_microhs
+from sods_packages.imported.nix_microhs_stage1 import nix_microhs_stage1
 from sods_packages.imported.nix_microlens import nix_microlens
 from sods_packages.imported.nix_microlens_aeson import nix_microlens_aeson
 from sods_packages.imported.nix_microlens_ghc import nix_microlens_ghc
 from sods_packages.imported.nix_microlens_mtl import nix_microlens_mtl
 from sods_packages.imported.nix_microlens_platform import nix_microlens_platform
 from sods_packages.imported.nix_microlens_th import nix_microlens_th
+from sods_packages.imported.nix_micromdm import nix_micromdm
+from sods_packages.imported.nix_micronaut import nix_micronaut
+from sods_packages.imported.nix_micronucleus import nix_micronucleus
+from sods_packages.imported.nix_microplane import nix_microplane
+from sods_packages.imported.nix_micropython import nix_micropython
+from sods_packages.imported.nix_microscheme import nix_microscheme
+from sods_packages.imported.nix_microserver import nix_microserver
+from sods_packages.imported.nix_microsocks import nix_microsocks
+from sods_packages.imported.nix_microsoft_edge import nix_microsoft_edge
 from sods_packages.imported.nix_microsoft_gsl import nix_microsoft_gsl
+from sods_packages.imported.nix_microsoft_identity_broker import nix_microsoft_identity_broker
+from sods_packages.imported.nix_microsoft_rush import nix_microsoft_rush
 from sods_packages.imported.nix_microstache import nix_microstache
+from sods_packages.imported.nix_mictray import nix_mictray
+from sods_packages.imported.nix_mid2key import nix_mid2key
+from sods_packages.imported.nix_midi_trigger import nix_midi_trigger
+from sods_packages.imported.nix_midicomp import nix_midicomp
 from sods_packages.imported.nix_mido import nix_mido
 from sods_packages.imported.nix_mike import nix_mike
 from sods_packages.imported.nix_milou import nix_milou
@@ -22727,6 +22751,7 @@ PACKAGES: Map[str, Package] = Map([
   ('amd-blis-5.1', nix_amd_blis_5_1),
   ('amd-debug-tools', nix_amd_debug_tools),
   ('amd-libflame', nix_amd_libflame),
+  ('amd-ucode', nix_amd_ucode),
   ('amd-ucodegen', nix_amd_ucodegen),
   ('amdctl', nix_amdctl),
   ('amdenc', nix_amdenc),
@@ -36133,14 +36158,37 @@ PACKAGES: Map[str, Package] = Map([
   ('micro-httpd', nix_micro_httpd),
   ('microaeson', nix_microaeson),
   ('microbin', nix_microbin),
+  ('microcabal-stage1', nix_microcabal_stage1),
+  ('microcad', nix_microcad),
+  ('microcode-intel', nix_microcode_intel),
+  ('microcom', nix_microcom),
+  ('microdnf', nix_microdnf),
+  ('microfetch', nix_microfetch),
+  ('microhs', nix_microhs),
+  ('microhs-stage1', nix_microhs_stage1),
   ('microlens', nix_microlens),
   ('microlens-aeson', nix_microlens_aeson),
   ('microlens-ghc', nix_microlens_ghc),
   ('microlens-mtl', nix_microlens_mtl),
   ('microlens-platform', nix_microlens_platform),
   ('microlens-th', nix_microlens_th),
+  ('micromdm', nix_micromdm),
+  ('micronaut', nix_micronaut),
+  ('micronucleus', nix_micronucleus),
+  ('microplane', nix_microplane),
+  ('micropython', nix_micropython),
+  ('microscheme', nix_microscheme),
+  ('microserver', nix_microserver),
+  ('microsocks', nix_microsocks),
+  ('microsoft-edge', nix_microsoft_edge),
   ('microsoft-gsl', nix_microsoft_gsl),
+  ('microsoft-identity-broker', nix_microsoft_identity_broker),
+  ('microsoft-rush', nix_microsoft_rush),
   ('microstache', nix_microstache),
+  ('mictray', nix_mictray),
+  ('mid2key', nix_mid2key),
+  ('midi-trigger', nix_midi_trigger),
+  ('midicomp', nix_midicomp),
   ('mido', nix_mido),
   ('mike', nix_mike),
   ('milou', nix_milou),
