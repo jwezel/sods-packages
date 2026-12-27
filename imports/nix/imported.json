@@ -90720,34 +90720,70 @@
     "variable": "nix_libssc"
   },
   "libssh": {
+    "aliases": [
+      "libsshWithGssapi"
+    ],
     "attr": "libssh",
     "module": "nix_libssh",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libssh"
   },
   "libssh2": {
-    "attr": "dependency:/nix/store/dfm1xl16x9wjcp05bpi5np2adzrqx8gx-libssh2-1.11.1.drv",
+    "attr": "libssh2",
     "module": "nix_libssh2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libssh2"
   },
+  "libstaden-read": {
+    "attr": "libstaden-read",
+    "module": "nix_libstaden_read",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libstaden_read"
+  },
   "libstartup-notification": {
+    "aliases": [
+      "libstartup_notification"
+    ],
     "attr": "dependency:/nix/store/b1pndvfd9hc08i71wi7g03f810hbvzmd-libstartup-notification-0.12.drv",
     "module": "nix_libstartup_notification",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libstartup_notification"
   },
+  "libstatgrab": {
+    "attr": "libstatgrab",
+    "module": "nix_libstatgrab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libstatgrab"
+  },
   "libstemmer": {
-    "attr": "dependency:/nix/store/v8fmixvmbxxp9qfw2by38mgb6562k8ql-libstemmer-3.1.1.drv",
+    "attr": "libstemmer",
     "module": "nix_libstemmer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libstemmer"
   },
+  "libstrangle": {
+    "attr": "libstrangle",
+    "module": "nix_libstrangle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libstrangle"
+  },
   "libstroke": {
-    "attr": "dependency:/nix/store/gzn43iaka5lj74i95zzq91wc2vfpf151-libstroke-0.5.1.drv",
+    "attr": "libstroke",
     "module": "nix_libstroke",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libstroke"
+  },
+  "libstrophe": {
+    "attr": "libstrophe",
+    "module": "nix_libstrophe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libstrophe"
+  },
+  "libstudxml": {
+    "attr": "libstudxml",
+    "module": "nix_libstudxml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libstudxml"
   },
   "libsub": {
     "attr": "dependency:/nix/store/ai0k13cx90z3ivzya0zia80jkck5r98z-libsub-1.6.65.drv",
@@ -90755,47 +90791,89 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsub"
   },
+  "libsupermesh": {
+    "attr": "libsupermesh",
+    "module": "nix_libsupermesh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsupermesh"
+  },
+  "libsurvive": {
+    "attr": "libsurvive",
+    "module": "nix_libsurvive",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsurvive"
+  },
+  "libsv": {
+    "attr": "libsv",
+    "module": "nix_libsv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsv"
+  },
+  "libsvgtiny": {
+    "attr": "libsvgtiny",
+    "module": "nix_libsvgtiny",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsvgtiny"
+  },
   "libsvm": {
-    "attr": "dependency:/nix/store/7mxcf5as223ysjlj5y87yc52nhqwcchb-libsvm-333.drv",
+    "attr": "libsvm",
     "module": "nix_libsvm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsvm"
   },
   "libsysprof-capture": {
-    "attr": "dependency:/nix/store/i724jvmy9y9xjkqq36hf8ranv0cq7iyy-libsysprof-capture-51.0.drv",
+    "attr": "libsysprof-capture",
     "module": "nix_libsysprof_capture",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsysprof_capture"
   },
   "libsystemtap": {
-    "attr": "dependency:/nix/store/w3j58l2kignsg3p32xa7wknwp12zr09r-libsystemtap-5.5.drv",
+    "attr": "libsystemtap",
     "module": "nix_libsystemtap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsystemtap"
   },
+  "libtapi": {
+    "attr": "libtapi",
+    "module": "nix_libtapi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libtapi"
+  },
   "libtar": {
-    "attr": "dependency:/nix/store/1g9ghg8lvd8m01qda1jwgrhabyyvrcgz-libtar-1.2.20.drv",
+    "attr": "libtar",
     "module": "nix_libtar",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libtar"
   },
+  "libtas": {
+    "attr": "libtas",
+    "module": "nix_libtas",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libtas"
+  },
   "libtasn1": {
-    "attr": "dependency:/nix/store/ymdkqifr2dkwjjh73fk7cn4b1pr97r2v-libtasn1-4.21.0.drv",
+    "attr": "libtasn1",
     "module": "nix_libtasn1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libtasn1"
   },
   "libtatsu": {
-    "attr": "dependency:/nix/store/1vw9ih5bj1s9aahka6ij4xwzq8xsdp59-libtatsu-1.1.1.drv",
+    "attr": "libtatsu",
     "module": "nix_libtatsu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libtatsu"
   },
   "libtelnet": {
-    "attr": "dependency:/nix/store/gn0zrwchli72pi0zvw0cryggsnaa22k0-libtelnet-0.21+45f2d5c.drv",
+    "attr": "libtelnet",
     "module": "nix_libtelnet",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libtelnet"
+  },
+  "libtermkey": {
+    "attr": "libtermkey",
+    "module": "nix_libtermkey",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libtermkey"
   },
   "libthai": {
     "attr": "dependency:/nix/store/gmsdsii28h4wp2nfl4k9zzqzgpdc2mcx-libthai-0.1.30.drv",
@@ -106594,6 +106672,12 @@
     "module": "nix_undmg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_undmg"
+  },
+  "unibilium": {
+    "attr": "dependency:/nix/store/35y2avryg1rk94ahcpi73r3yn8bf00la-unibilium-2.1.2.drv",
+    "module": "nix_unibilium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unibilium"
   },
   "unicode-collation": {
     "attr": "dependency:/nix/store/3a9w0r3la99ai2yi967k5rf0gpisj2y3-unicode-collation-0.1.3.7.drv",

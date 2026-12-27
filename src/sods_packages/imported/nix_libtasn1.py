@@ -14,7 +14,7 @@ nix_libtasn1 = package(
     name='libtasn1-4.21.0.tar.gz',
     sha256='11ywcy8n115c8b3vmf7hmgkdhlfy4phlcwvp8114di9w495492hx',
     url='https://ftpmirror.gnu.org/libtasn1/libtasn1-4.21.0.tar.gz',
-    urls=('https://ftp.nluug.nl/pub/gnu/libtasn1/libtasn1-4.21.0.tar.gz', 'https://mirrors.kernel.org/gnu/libtasn1/libtasn1-4.21.0.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libtasn1/libtasn1-4.21.0.tar.gz', 'https://mirror.dogado.de/gnu/libtasn1/libtasn1-4.21.0.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libtasn1/libtasn1-4.21.0.tar.gz', 'https://ftp.gnu.org/pub/gnu/libtasn1/libtasn1-4.21.0.tar.gz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/libtasn1/libtasn1-4.21.0.tar.gz', 'https://mirrors.kernel.org/gnu/libtasn1/libtasn1-4.21.0.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libtasn1/libtasn1-4.21.0.tar.gz', 'https://mirror.dogado.de/gnu/libtasn1/libtasn1-4.21.0.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libtasn1/libtasn1-4.21.0.tar.gz', 'https://ftp.gnu.org/pub/gnu/libtasn1/libtasn1-4.21.0.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/libtasn1/libtasn1-4.21.0.tar.gz'),
   ),
   build_system=gnu_build_system,
   outputs=('out', 'dev', 'devdoc'),

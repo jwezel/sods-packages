@@ -14779,17 +14779,29 @@ from sods_packages.imported.nix_libsrtp import nix_libsrtp
 from sods_packages.imported.nix_libssc import nix_libssc
 from sods_packages.imported.nix_libssh import nix_libssh
 from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libstaden_read import nix_libstaden_read
 from sods_packages.imported.nix_libstartup_notification import nix_libstartup_notification
+from sods_packages.imported.nix_libstatgrab import nix_libstatgrab
 from sods_packages.imported.nix_libstemmer import nix_libstemmer
+from sods_packages.imported.nix_libstrangle import nix_libstrangle
 from sods_packages.imported.nix_libstroke import nix_libstroke
+from sods_packages.imported.nix_libstrophe import nix_libstrophe
+from sods_packages.imported.nix_libstudxml import nix_libstudxml
 from sods_packages.imported.nix_libsub import nix_libsub
+from sods_packages.imported.nix_libsupermesh import nix_libsupermesh
+from sods_packages.imported.nix_libsurvive import nix_libsurvive
+from sods_packages.imported.nix_libsv import nix_libsv
+from sods_packages.imported.nix_libsvgtiny import nix_libsvgtiny
 from sods_packages.imported.nix_libsvm import nix_libsvm
 from sods_packages.imported.nix_libsysprof_capture import nix_libsysprof_capture
 from sods_packages.imported.nix_libsystemtap import nix_libsystemtap
+from sods_packages.imported.nix_libtapi import nix_libtapi
 from sods_packages.imported.nix_libtar import nix_libtar
+from sods_packages.imported.nix_libtas import nix_libtas
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
 from sods_packages.imported.nix_libtatsu import nix_libtatsu
 from sods_packages.imported.nix_libtelnet import nix_libtelnet
+from sods_packages.imported.nix_libtermkey import nix_libtermkey
 from sods_packages.imported.nix_libthai import nix_libthai
 from sods_packages.imported.nix_libtheora import nix_libtheora
 from sods_packages.imported.nix_libthreadar import nix_libthreadar
@@ -17395,6 +17407,7 @@ from sods_packages.imported.nix_unbounded_delays import nix_unbounded_delays
 from sods_packages.imported.nix_uncertainties import nix_uncertainties
 from sods_packages.imported.nix_uncompresspy import nix_uncompresspy
 from sods_packages.imported.nix_undmg import nix_undmg
+from sods_packages.imported.nix_unibilium import nix_unibilium
 from sods_packages.imported.nix_unicode_collation import nix_unicode_collation
 from sods_packages.imported.nix_unicode_data import nix_unicode_data
 from sods_packages.imported.nix_unicode_transforms import nix_unicode_transforms
@@ -32638,17 +32651,29 @@ PACKAGES: Map[str, Package] = Map([
   ('libssc', nix_libssc),
   ('libssh', nix_libssh),
   ('libssh2', nix_libssh2),
+  ('libstaden-read', nix_libstaden_read),
   ('libstartup-notification', nix_libstartup_notification),
+  ('libstatgrab', nix_libstatgrab),
   ('libstemmer', nix_libstemmer),
+  ('libstrangle', nix_libstrangle),
   ('libstroke', nix_libstroke),
+  ('libstrophe', nix_libstrophe),
+  ('libstudxml', nix_libstudxml),
   ('libsub', nix_libsub),
+  ('libsupermesh', nix_libsupermesh),
+  ('libsurvive', nix_libsurvive),
+  ('libsv', nix_libsv),
+  ('libsvgtiny', nix_libsvgtiny),
   ('libsvm', nix_libsvm),
   ('libsysprof-capture', nix_libsysprof_capture),
   ('libsystemtap', nix_libsystemtap),
+  ('libtapi', nix_libtapi),
   ('libtar', nix_libtar),
+  ('libtas', nix_libtas),
   ('libtasn1', nix_libtasn1),
   ('libtatsu', nix_libtatsu),
   ('libtelnet', nix_libtelnet),
+  ('libtermkey', nix_libtermkey),
   ('libthai', nix_libthai),
   ('libtheora', nix_libtheora),
   ('libthreadar', nix_libthreadar),
@@ -35254,6 +35279,7 @@ PACKAGES: Map[str, Package] = Map([
   ('uncertainties', nix_uncertainties),
   ('uncompresspy', nix_uncompresspy),
   ('undmg', nix_undmg),
+  ('unibilium', nix_unibilium),
   ('unicode-collation', nix_unicode_collation),
   ('unicode-data', nix_unicode_data),
   ('unicode-transforms', nix_unicode_transforms),

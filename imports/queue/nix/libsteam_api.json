@@ -1,0 +1,85 @@
+{
+  "attr": "libsteam_api",
+  "error": "libsteam_api: source has no fetchable URL",
+  "metadata": {
+    "attr": "libsteam_api",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/4yi7xdfigyw9yp55ycpr7l7bam0fm47w-libsteam_api-1.65.drv": {
+        "attr": "libsteam_api",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Library for interfacing with the Steamworks API",
+        "doCheck": false,
+        "drvPath": "/nix/store/4yi7xdfigyw9yp55ycpr7l7bam0fm47w-libsteam_api-1.65.drv",
+        "homepage": "https://partner.steamgames.com/doc/sdk",
+        "license": "",
+        "name": "libsteam_api-1.65",
+        "outputs": [
+          "out",
+          "dev"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "aarch64-darwin",
+          "aarch64-linux",
+          "i686-linux",
+          "x86_64-darwin",
+          "x86_64-linux"
+        ],
+        "pname": "libsteam_api",
+        "source": {
+          "name": "steamworks_sdk_165.zip",
+          "outputHashAlgo": "",
+          "outputHashMode": "recursive",
+          "resolvedUrls": [],
+          "rev": "",
+          "sha256": "sha256-crtTpsNg6cWTS5PoRAZh3VguZxEYtv4GhSKWs7Lrh2I=",
+          "submodules": false,
+          "url": null,
+          "urls": []
+        },
+        "sourceReason": null,
+        "sourceRoot": "",
+        "version": "1.65"
+      }
+    },
+    "description": "Library for interfacing with the Steamworks API",
+    "doCheck": false,
+    "drvPath": "/nix/store/4yi7xdfigyw9yp55ycpr7l7bam0fm47w-libsteam_api-1.65.drv",
+    "homepage": "https://partner.steamgames.com/doc/sdk",
+    "license": "",
+    "name": "libsteam_api-1.65",
+    "outputs": [
+      "out",
+      "dev"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "aarch64-darwin",
+      "aarch64-linux",
+      "i686-linux",
+      "x86_64-darwin",
+      "x86_64-linux"
+    ],
+    "pname": "libsteam_api",
+    "source": {
+      "name": "steamworks_sdk_165.zip",
+      "outputHashAlgo": "",
+      "outputHashMode": "recursive",
+      "resolvedUrls": [],
+      "rev": "",
+      "sha256": "sha256-crtTpsNg6cWTS5PoRAZh3VguZxEYtv4GhSKWs7Lrh2I=",
+      "submodules": false,
+      "url": null,
+      "urls": []
+    },
+    "sourceReason": null,
+    "sourceRoot": "",
+    "version": "1.65"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "source-unavailable"
+}
