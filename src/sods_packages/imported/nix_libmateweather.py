@@ -12,7 +12,7 @@ from sods_packages.imported.nix_glib_networking import nix_glib_networking
 from sods_packages.imported.nix_autoconf_archive import nix_autoconf_archive
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_libmateweather = package(
   name='libmateweather',
@@ -35,7 +35,7 @@ nix_libmateweather = package(
     nix_autoconf_archive,
     nix_glib,
     nix_gtk_doc,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Library to access weather information from online services for MATE',

@@ -13954,6 +13954,7 @@ from sods_packages.imported.nix_lib3mf import nix_lib3mf
 from sods_packages.imported.nix_lib45d import nix_lib45d
 from sods_packages.imported.nix_lib60870 import nix_lib60870
 from sods_packages.imported.nix_libESMTP import nix_libESMTP
+from sods_packages.imported.nix_libMBD import nix_libMBD
 from sods_packages.imported.nix_libXNVCtrl import nix_libXNVCtrl
 from sods_packages.imported.nix_libaacs import nix_libaacs
 from sods_packages.imported.nix_libaal import nix_libaal
@@ -14422,6 +14423,7 @@ from sods_packages.imported.nix_libmatemixer import nix_libmatemixer
 from sods_packages.imported.nix_libmateweather import nix_libmateweather
 from sods_packages.imported.nix_libmatheval import nix_libmatheval
 from sods_packages.imported.nix_libmatroska import nix_libmatroska
+from sods_packages.imported.nix_libmatthew_java import nix_libmatthew_java
 from sods_packages.imported.nix_libmaxminddb import nix_libmaxminddb
 from sods_packages.imported.nix_libmbim import nix_libmbim
 from sods_packages.imported.nix_libmcfp import nix_libmcfp
@@ -14429,6 +14431,7 @@ from sods_packages.imported.nix_libmcrypt import nix_libmcrypt
 from sods_packages.imported.nix_libmd import nix_libmd
 from sods_packages.imported.nix_libmediaart import nix_libmediaart
 from sods_packages.imported.nix_libmediainfo import nix_libmediainfo
+from sods_packages.imported.nix_libmegapixels import nix_libmegapixels
 from sods_packages.imported.nix_libmemcached import nix_libmemcached
 from sods_packages.imported.nix_libmeshb import nix_libmeshb
 from sods_packages.imported.nix_libmicrodns import nix_libmicrodns
@@ -14437,6 +14440,7 @@ from sods_packages.imported.nix_libmikmod import nix_libmikmod
 from sods_packages.imported.nix_libmilter import nix_libmilter
 from sods_packages.imported.nix_libminc import nix_libminc
 from sods_packages.imported.nix_libmirage import nix_libmirage
+from sods_packages.imported.nix_libmixed import nix_libmixed
 from sods_packages.imported.nix_libmms import nix_libmms
 from sods_packages.imported.nix_libmng import nix_libmng
 from sods_packages.imported.nix_libmnl import nix_libmnl
@@ -31647,6 +31651,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lib45d', nix_lib45d),
   ('lib60870', nix_lib60870),
   ('libESMTP', nix_libESMTP),
+  ('libMBD', nix_libMBD),
   ('libXNVCtrl', nix_libXNVCtrl),
   ('libaacs', nix_libaacs),
   ('libaal', nix_libaal),
@@ -32115,6 +32120,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmateweather', nix_libmateweather),
   ('libmatheval', nix_libmatheval),
   ('libmatroska', nix_libmatroska),
+  ('libmatthew-java', nix_libmatthew_java),
   ('libmaxminddb', nix_libmaxminddb),
   ('libmbim', nix_libmbim),
   ('libmcfp', nix_libmcfp),
@@ -32122,6 +32128,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmd', nix_libmd),
   ('libmediaart', nix_libmediaart),
   ('libmediainfo', nix_libmediainfo),
+  ('libmegapixels', nix_libmegapixels),
   ('libmemcached', nix_libmemcached),
   ('libmeshb', nix_libmeshb),
   ('libmicrodns', nix_libmicrodns),
@@ -32130,6 +32137,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmilter', nix_libmilter),
   ('libminc', nix_libminc),
   ('libmirage', nix_libmirage),
+  ('libmixed', nix_libmixed),
   ('libmms', nix_libmms),
   ('libmng', nix_libmng),
   ('libmnl', nix_libmnl),

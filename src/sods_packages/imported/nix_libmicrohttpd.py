@@ -14,7 +14,7 @@ nix_libmicrohttpd = package(
     name='libmicrohttpd-1.0.10.tar.gz',
     sha256='11bnaw6h70fhsli9i8vlcb2svv2wfscpaxny6fd64zfvfppyigq4',
     url='https://ftpmirror.gnu.org/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz',
-    urls=('https://ftp.nluug.nl/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirrors.kernel.org/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirror.dogado.de/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://ftp.gnu.org/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirrors.kernel.org/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirror.dogado.de/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'https://ftp.gnu.org/pub/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/libmicrohttpd/libmicrohttpd-1.0.10.tar.gz'),
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),

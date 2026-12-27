@@ -5,9 +5,9 @@ from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
-from sods_packages.imported.nix_help2man_1_49_3 import nix_help2man_1_49_3
+from sods_packages.imported.nix_help2man import nix_help2man
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_bash_completion import nix_bash_completion
 
@@ -25,9 +25,9 @@ nix_libmbim = package(
   outputs=('out', 'dev', 'man'),
   inputs=(
     nix_gobject_introspection_wrapped,
-    nix_help2man_1_49_3,
+    nix_help2man,
     nix_bash_interactive,
-    nix_glib_2_90_1,
+    nix_glib,
     nix_python3,
     nix_bash_completion,
   ),

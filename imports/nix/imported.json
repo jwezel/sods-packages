@@ -85586,6 +85586,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libESMTP"
   },
+  "libMBD": {
+    "attr": "libmbd",
+    "module": "nix_libMBD",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libMBD"
+  },
   "libXNVCtrl": {
     "attr": "dependency:/nix/store/4k7yvsfy9387wwf0q8lc9x7jla5mxd20-libXNVCtrl-620.85.02.drv",
     "module": "nix_libXNVCtrl",
@@ -88462,115 +88468,136 @@
     "variable": "nix_libmatemixer"
   },
   "libmateweather": {
-    "attr": "dependency:/nix/store/xf6xc71b0ma6mq7zm1d74174g8gi9ich-libmateweather-1.28.2.drv",
+    "attr": "libmateweather",
     "module": "nix_libmateweather",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmateweather"
   },
   "libmatheval": {
-    "attr": "dependency:/nix/store/by30rwhj43kbl0gxqar2g5zm5w3f9qfy-libmatheval-1.1.11.drv",
+    "attr": "libmatheval",
     "module": "nix_libmatheval",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmatheval"
   },
   "libmatroska": {
-    "attr": "dependency:/nix/store/zd0gakg4gizq413wxhhwg2n7s10gsawg-libmatroska-1.7.2.drv",
+    "attr": "libmatroska",
     "module": "nix_libmatroska",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmatroska"
   },
+  "libmatthew-java": {
+    "attr": "libmatthew_java",
+    "module": "nix_libmatthew_java",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmatthew_java"
+  },
   "libmaxminddb": {
-    "attr": "dependency:/nix/store/29bxl6krffa84ad9dhp75ly0sa5mxifk-libmaxminddb-1.13.3.drv",
+    "attr": "libmaxminddb",
     "module": "nix_libmaxminddb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmaxminddb"
   },
   "libmbim": {
-    "attr": "dependency:/nix/store/ar4gzkm8ykd59v728lfmfqdqlbm2wqda-libmbim-1.34.0.drv",
+    "attr": "libmbim",
     "module": "nix_libmbim",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmbim"
   },
   "libmcfp": {
-    "attr": "dependency:/nix/store/wa2bsyn7f0nwhghba6d1lygar0193akw-libmcfp-1.4.2.drv",
+    "attr": "libmcfp",
     "module": "nix_libmcfp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmcfp"
   },
   "libmcrypt": {
-    "attr": "dependency:/nix/store/gbscx1nhm9w22yjqgg8bw3qzs6xm6hsk-libmcrypt-2.5.8.drv",
+    "attr": "libmcrypt",
     "module": "nix_libmcrypt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmcrypt"
   },
   "libmd": {
-    "attr": "dependency:/nix/store/ydqlc31i6dwh696n7j49jb72g6jzgdyh-libmd-1.3.0.drv",
+    "attr": "libmd",
     "module": "nix_libmd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmd"
   },
   "libmediaart": {
-    "attr": "dependency:/nix/store/dhbnpzz6cyyw4l677gnhiygk754mgcjk-libmediaart-1.9.7.drv",
+    "attr": "libmediaart",
     "module": "nix_libmediaart",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmediaart"
   },
   "libmediainfo": {
-    "attr": "dependency:/nix/store/hhd3k4q5rdz6mrjcyn52mmgf1ijqdqvv-libmediainfo-26.10.drv",
+    "attr": "libmediainfo",
     "module": "nix_libmediainfo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmediainfo"
   },
+  "libmegapixels": {
+    "attr": "libmegapixels",
+    "module": "nix_libmegapixels",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmegapixels"
+  },
   "libmemcached": {
-    "attr": "dependency:/nix/store/f0a1r1pvn7r1f8fhjmx868314vwcj8ca-libmemcached-1.1.4.drv",
+    "attr": "libmemcached",
     "module": "nix_libmemcached",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmemcached"
   },
   "libmeshb": {
-    "attr": "dependency:/nix/store/pxrgvyn95n2i1cdgl53bilslkx27hpym-libmeshb-7.80.drv",
+    "attr": "libmeshb",
     "module": "nix_libmeshb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmeshb"
   },
   "libmicrodns": {
-    "attr": "dependency:/nix/store/3i433l2scgy3v02gyr9rck3qmkbl1bx1-libmicrodns-0.2.0.drv",
+    "attr": "libmicrodns",
     "module": "nix_libmicrodns",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmicrodns"
   },
   "libmicrohttpd": {
-    "attr": "dependency:/nix/store/az24270g74zgk3qimhf1xn6qf4flvsgf-libmicrohttpd-1.0.10.drv",
+    "aliases": [
+      "libmicrohttpd_1_0"
+    ],
+    "attr": "libmicrohttpd",
     "module": "nix_libmicrohttpd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmicrohttpd"
   },
   "libmikmod": {
-    "attr": "dependency:/nix/store/npknc300sya98xs736zl62jwgj3182g8-libmikmod-3.3.16.drv",
+    "attr": "libmikmod",
     "module": "nix_libmikmod",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmikmod"
   },
   "libmilter": {
-    "attr": "dependency:/nix/store/y2j0qvw4rfhvfgkslmpm5ssrlfnrxyfq-libmilter-8.18.2.drv",
+    "attr": "libmilter",
     "module": "nix_libmilter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmilter"
   },
   "libminc": {
-    "attr": "dependency:/nix/store/5q061049flp7vpb5pxdbr9vwr7i1lg3z-libminc-2.5.0.drv",
+    "attr": "libminc",
     "module": "nix_libminc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libminc"
   },
   "libmirage": {
-    "attr": "dependency:/nix/store/kswqrh18j8nzdy3cdysyg9d2zr9n5xz0-libmirage-3.3.3.drv",
+    "attr": "libmirage",
     "module": "nix_libmirage",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmirage"
   },
+  "libmixed": {
+    "attr": "libmixed",
+    "module": "nix_libmixed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmixed"
+  },
   "libmms": {
-    "attr": "dependency:/nix/store/gn0psqp00bb49kjar8p8d8jlal6783rc-libmms-0.6.4.drv",
+    "attr": "libmms",
     "module": "nix_libmms",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmms"
@@ -92074,6 +92101,9 @@
     "variable": "nix_mew_vi"
   },
   "mhash": {
+    "aliases": [
+      "libmhash"
+    ],
     "attr": "dependency:/nix/store/fxrwrxgx2ka704wjw70w4h6sg66lg66b-mhash-0.9.9.9.drv",
     "module": "nix_mhash",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",

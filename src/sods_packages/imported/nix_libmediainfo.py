@@ -18,6 +18,7 @@ nix_libmediainfo = package(
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
+  source_root='MediaInfoLib/Project/GNU/Library',
   inputs=(
     nix_curl,
     zlib,
