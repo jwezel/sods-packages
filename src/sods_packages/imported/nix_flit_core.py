@@ -18,6 +18,7 @@ nix_flit_core = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  source_root='flit_core',
   inputs=(
     nix_python3,
   ),

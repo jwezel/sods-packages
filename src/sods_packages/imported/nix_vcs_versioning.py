@@ -20,6 +20,7 @@ nix_vcs_versioning = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  source_root='vcs-versioning',
   inputs=(
     nix_packaging,
     nix_setuptools,
