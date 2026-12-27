@@ -16080,11 +16080,26 @@ from sods_packages.imported.nix_matcha_rss_digest import nix_matcha_rss_digest
 from sods_packages.imported.nix_matchbox import nix_matchbox
 from sods_packages.imported.nix_matchbox_server import nix_matchbox_server
 from sods_packages.imported.nix_mate_applets import nix_mate_applets
+from sods_packages.imported.nix_mate_backgrounds import nix_mate_backgrounds
+from sods_packages.imported.nix_mate_calc import nix_mate_calc
 from sods_packages.imported.nix_mate_common import nix_mate_common
+from sods_packages.imported.nix_mate_control_center import nix_mate_control_center
 from sods_packages.imported.nix_mate_desktop import nix_mate_desktop
+from sods_packages.imported.nix_mate_icon_theme import nix_mate_icon_theme
+from sods_packages.imported.nix_mate_icon_theme_faenza import nix_mate_icon_theme_faenza
+from sods_packages.imported.nix_mate_indicator_applet import nix_mate_indicator_applet
+from sods_packages.imported.nix_mate_media import nix_mate_media
 from sods_packages.imported.nix_mate_menus import nix_mate_menus
+from sods_packages.imported.nix_mate_netbook import nix_mate_netbook
+from sods_packages.imported.nix_mate_notification_daemon import nix_mate_notification_daemon
 from sods_packages.imported.nix_mate_panel import nix_mate_panel
+from sods_packages.imported.nix_mate_panel_with_applets import nix_mate_panel_with_applets
+from sods_packages.imported.nix_mate_polkit import nix_mate_polkit
+from sods_packages.imported.nix_mate_power_manager import nix_mate_power_manager
+from sods_packages.imported.nix_mate_screensaver import nix_mate_screensaver
+from sods_packages.imported.nix_mate_sensors_applet import nix_mate_sensors_applet
 from sods_packages.imported.nix_mate_settings_daemon import nix_mate_settings_daemon
+from sods_packages.imported.nix_mate_utils import nix_mate_utils
 from sods_packages.imported.nix_materialx import nix_materialx
 from sods_packages.imported.nix_math_functions import nix_math_functions
 from sods_packages.imported.nix_mathic import nix_mathic
@@ -35074,11 +35089,26 @@ PACKAGES: Map[str, Package] = Map([
   ('matchbox', nix_matchbox),
   ('matchbox-server', nix_matchbox_server),
   ('mate-applets', nix_mate_applets),
+  ('mate-backgrounds', nix_mate_backgrounds),
+  ('mate-calc', nix_mate_calc),
   ('mate-common', nix_mate_common),
+  ('mate-control-center', nix_mate_control_center),
   ('mate-desktop', nix_mate_desktop),
+  ('mate-icon-theme', nix_mate_icon_theme),
+  ('mate-icon-theme-faenza', nix_mate_icon_theme_faenza),
+  ('mate-indicator-applet', nix_mate_indicator_applet),
+  ('mate-media', nix_mate_media),
   ('mate-menus', nix_mate_menus),
+  ('mate-netbook', nix_mate_netbook),
+  ('mate-notification-daemon', nix_mate_notification_daemon),
   ('mate-panel', nix_mate_panel),
+  ('mate-panel-with-applets', nix_mate_panel_with_applets),
+  ('mate-polkit', nix_mate_polkit),
+  ('mate-power-manager', nix_mate_power_manager),
+  ('mate-screensaver', nix_mate_screensaver),
+  ('mate-sensors-applet', nix_mate_sensors_applet),
   ('mate-settings-daemon', nix_mate_settings_daemon),
+  ('mate-utils', nix_mate_utils),
   ('materialx', nix_materialx),
   ('math-functions', nix_math_functions),
   ('mathic', nix_mathic),

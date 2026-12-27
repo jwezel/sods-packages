@@ -98108,6 +98108,9 @@
     "variable": "nix_mame"
   },
   "man-db": {
+    "aliases": [
+      "man"
+    ],
     "attr": "man-db",
     "module": "nix_man_db",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -98156,6 +98159,9 @@
     "variable": "nix_mandoc"
   },
   "mandown": {
+    "aliases": [
+      "comic-mandown"
+    ],
     "attr": "mandown",
     "module": "nix_mandown",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -98466,6 +98472,10 @@
   },
   "mariadb-connector-c": {
     "aliases": [
+      "libmysqlclient",
+      "libmysqlclient_3_1",
+      "libmysqlclient_3_2",
+      "libmysqlclient_3_3",
       "mariadb-connector-c_3_1",
       "mariadb-connector-c_3_2",
       "mariadb-connector-c_3_3"
@@ -98878,35 +98888,125 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mate_applets"
   },
+  "mate-backgrounds": {
+    "attr": "mate-backgrounds",
+    "module": "nix_mate_backgrounds",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_backgrounds"
+  },
+  "mate-calc": {
+    "attr": "mate-calc",
+    "module": "nix_mate_calc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_calc"
+  },
   "mate-common": {
-    "attr": "dependency:/nix/store/l15dw1y4vkjih2cgrdrqiv7ih6n61by0-mate-common-1.28.0.drv",
+    "attr": "mate-common",
     "module": "nix_mate_common",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mate_common"
   },
+  "mate-control-center": {
+    "attr": "mate-control-center",
+    "module": "nix_mate_control_center",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_control_center"
+  },
   "mate-desktop": {
-    "attr": "dependency:/nix/store/07hci3mf54zky9ra9q6j1rbp7623wrd8-mate-desktop-1.28.2.drv",
+    "attr": "mate-desktop",
     "module": "nix_mate_desktop",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mate_desktop"
   },
+  "mate-icon-theme": {
+    "attr": "mate-icon-theme",
+    "module": "nix_mate_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_icon_theme"
+  },
+  "mate-icon-theme-faenza": {
+    "attr": "mate-icon-theme-faenza",
+    "module": "nix_mate_icon_theme_faenza",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_icon_theme_faenza"
+  },
+  "mate-indicator-applet": {
+    "attr": "mate-indicator-applet",
+    "module": "nix_mate_indicator_applet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_indicator_applet"
+  },
+  "mate-media": {
+    "attr": "mate-media",
+    "module": "nix_mate_media",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_media"
+  },
   "mate-menus": {
-    "attr": "dependency:/nix/store/gk7iw2vlx6afcz08068hghnm38w34vmn-mate-menus-1.28.1.drv",
+    "attr": "mate-menus",
     "module": "nix_mate_menus",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mate_menus"
   },
+  "mate-netbook": {
+    "attr": "mate-netbook",
+    "module": "nix_mate_netbook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_netbook"
+  },
+  "mate-notification-daemon": {
+    "attr": "mate-notification-daemon",
+    "module": "nix_mate_notification_daemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_notification_daemon"
+  },
   "mate-panel": {
-    "attr": "dependency:/nix/store/4rhlp9ivvhwnlmafdj5iq5a7zk59q180-mate-panel-1.28.7.drv",
+    "attr": "mate-panel",
     "module": "nix_mate_panel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mate_panel"
+  },
+  "mate-panel-with-applets": {
+    "attr": "mate-panel-with-applets",
+    "module": "nix_mate_panel_with_applets",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_panel_with_applets"
+  },
+  "mate-polkit": {
+    "attr": "mate-polkit",
+    "module": "nix_mate_polkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_polkit"
+  },
+  "mate-power-manager": {
+    "attr": "mate-power-manager",
+    "module": "nix_mate_power_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_power_manager"
+  },
+  "mate-screensaver": {
+    "attr": "mate-screensaver",
+    "module": "nix_mate_screensaver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_screensaver"
+  },
+  "mate-sensors-applet": {
+    "attr": "mate-sensors-applet",
+    "module": "nix_mate_sensors_applet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_sensors_applet"
   },
   "mate-settings-daemon": {
     "attr": "dependency:/nix/store/1nhvmgsf771j5xrwbhkvjzrh3hrf9cd1-mate-settings-daemon-1.28.0.drv",
     "module": "nix_mate_settings_daemon",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mate_settings_daemon"
+  },
+  "mate-utils": {
+    "attr": "dependency:/nix/store/p9lvjdxn581v6xzyxljvqjjnjk14maay-mate-utils-1.28.3.drv",
+    "module": "nix_mate_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_utils"
   },
   "materialx": {
     "attr": "dependency:/nix/store/dv2imdsqjac8cf9k9yk5x0w2di4s9c1m-materialx-1.39.5.drv",
