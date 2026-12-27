@@ -93220,6 +93220,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lightway"
   },
+  "lightworks": {
+    "attr": "lightworks",
+    "module": "nix_lightworks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightworks"
+  },
   "ligolo-ng": {
     "attr": "ligolo-ng",
     "module": "nix_ligolo_ng",

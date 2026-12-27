@@ -15168,6 +15168,7 @@ from sods_packages.imported.nix_lighttpd import nix_lighttpd
 from sods_packages.imported.nix_lightum import nix_lightum
 from sods_packages.imported.nix_lightwalletd import nix_lightwalletd
 from sods_packages.imported.nix_lightway import nix_lightway
+from sods_packages.imported.nix_lightworks import nix_lightworks
 from sods_packages.imported.nix_ligolo_ng import nix_ligolo_ng
 from sods_packages.imported.nix_likwid import nix_likwid
 from sods_packages.imported.nix_lil_pwny import nix_lil_pwny
@@ -33321,6 +33322,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lightum', nix_lightum),
   ('lightwalletd', nix_lightwalletd),
   ('lightway', nix_lightway),
+  ('lightworks', nix_lightworks),
   ('ligolo-ng', nix_ligolo_ng),
   ('likwid', nix_likwid),
   ('lil-pwny', nix_lil_pwny),
