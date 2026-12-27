@@ -16125,12 +16125,30 @@ from sods_packages.imported.nix_materialize import nix_materialize
 from sods_packages.imported.nix_materialx import nix_materialx
 from sods_packages.imported.nix_math_functions import nix_math_functions
 from sods_packages.imported.nix_math_preview import nix_math_preview
+from sods_packages.imported.nix_mathemagix import nix_mathemagix
+from sods_packages.imported.nix_mathgl import nix_mathgl
 from sods_packages.imported.nix_mathic import nix_mathic
 from sods_packages.imported.nix_mathicgb import nix_mathicgb
+from sods_packages.imported.nix_mathjax import nix_mathjax
+from sods_packages.imported.nix_mathjax_node_cli import nix_mathjax_node_cli
+from sods_packages.imported.nix_mathmod import nix_mathmod
+from sods_packages.imported.nix_mathpix_snipping_tool import nix_mathpix_snipping_tool
 from sods_packages.imported.nix_matio import nix_matio
+from sods_packages.imported.nix_matlab_language_server import nix_matlab_language_server
+from sods_packages.imported.nix_matomo import nix_matomo
 from sods_packages.imported.nix_matplotlib import nix_matplotlib
 from sods_packages.imported.nix_matplotlib_inline import nix_matplotlib_inline
 from sods_packages.imported.nix_matrix import nix_matrix
+from sods_packages.imported.nix_matrix_alertmanager import nix_matrix_alertmanager
+from sods_packages.imported.nix_matrix_alertmanager_receiver import nix_matrix_alertmanager_receiver
+from sods_packages.imported.nix_matrix_appservice_irc import nix_matrix_appservice_irc
+from sods_packages.imported.nix_matrix_authentication_service import nix_matrix_authentication_service
+from sods_packages.imported.nix_matrix_brandy import nix_matrix_brandy
+from sods_packages.imported.nix_matrix_commander import nix_matrix_commander
+from sods_packages.imported.nix_matrix_commander_rs import nix_matrix_commander_rs
+from sods_packages.imported.nix_matrix_conduit import nix_matrix_conduit
+from sods_packages.imported.nix_matrix_continuwuity import nix_matrix_continuwuity
+from sods_packages.imported.nix_matrix_corporal import nix_matrix_corporal
 from sods_packages.imported.nix_matrix_dendrite import nix_matrix_dendrite
 from sods_packages.imported.nix_maturin import nix_maturin
 from sods_packages.imported.nix_maven import nix_maven
@@ -35158,12 +35176,30 @@ PACKAGES: Map[str, Package] = Map([
   ('materialx', nix_materialx),
   ('math-functions', nix_math_functions),
   ('math-preview', nix_math_preview),
+  ('mathemagix', nix_mathemagix),
+  ('mathgl', nix_mathgl),
   ('mathic', nix_mathic),
   ('mathicgb', nix_mathicgb),
+  ('mathjax', nix_mathjax),
+  ('mathjax-node-cli', nix_mathjax_node_cli),
+  ('mathmod', nix_mathmod),
+  ('mathpix-snipping-tool', nix_mathpix_snipping_tool),
   ('matio', nix_matio),
+  ('matlab-language-server', nix_matlab_language_server),
+  ('matomo', nix_matomo),
   ('matplotlib', nix_matplotlib),
   ('matplotlib-inline', nix_matplotlib_inline),
   ('matrix', nix_matrix),
+  ('matrix-alertmanager', nix_matrix_alertmanager),
+  ('matrix-alertmanager-receiver', nix_matrix_alertmanager_receiver),
+  ('matrix-appservice-irc', nix_matrix_appservice_irc),
+  ('matrix-authentication-service', nix_matrix_authentication_service),
+  ('matrix-brandy', nix_matrix_brandy),
+  ('matrix-commander', nix_matrix_commander),
+  ('matrix-commander-rs', nix_matrix_commander_rs),
+  ('matrix-conduit', nix_matrix_conduit),
+  ('matrix-continuwuity', nix_matrix_continuwuity),
+  ('matrix-corporal', nix_matrix_corporal),
   ('matrix-dendrite', nix_matrix_dendrite),
   ('maturin', nix_maturin),
   ('maven', nix_maven),

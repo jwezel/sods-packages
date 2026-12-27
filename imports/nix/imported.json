@@ -99158,23 +99158,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_math_preview"
   },
+  "mathemagix": {
+    "attr": "mathemagix",
+    "module": "nix_mathemagix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mathemagix"
+  },
+  "mathgl": {
+    "attr": "mathgl",
+    "module": "nix_mathgl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mathgl"
+  },
   "mathic": {
-    "attr": "dependency:/nix/store/540d46g1x4jj78yyy33l4vs50nsrhph1-mathic-1.7.drv",
+    "attr": "mathic",
     "module": "nix_mathic",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mathic"
   },
   "mathicgb": {
-    "attr": "dependency:/nix/store/kavvj628qmlaap0mimjq7dmdlgydk53q-mathicgb-1.6.drv",
+    "attr": "mathicgb",
     "module": "nix_mathicgb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mathicgb"
   },
+  "mathjax": {
+    "attr": "mathjax",
+    "module": "nix_mathjax",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mathjax"
+  },
+  "mathjax-node-cli": {
+    "attr": "mathjax-node-cli",
+    "module": "nix_mathjax_node_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mathjax_node_cli"
+  },
+  "mathmod": {
+    "attr": "mathmod",
+    "module": "nix_mathmod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mathmod"
+  },
+  "mathpix-snipping-tool": {
+    "attr": "mathpix-snipping-tool",
+    "module": "nix_mathpix_snipping_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mathpix_snipping_tool"
+  },
   "matio": {
-    "attr": "dependency:/nix/store/ly6syph238k6g748n57wnscgiv1nql3j-matio-1.6.0.drv",
+    "attr": "matio",
     "module": "nix_matio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_matio"
+  },
+  "matlab-language-server": {
+    "attr": "matlab-language-server",
+    "module": "nix_matlab_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matlab_language_server"
+  },
+  "matomo": {
+    "attr": "matomo",
+    "module": "nix_matomo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matomo"
   },
   "matplotlib": {
     "attr": "dependency:/nix/store/3q7jpqq92xjnd43xx6f1lc9v9xr3i3lh-python3.14-matplotlib-3.11.2.drv",
@@ -99193,6 +99241,66 @@
     "module": "nix_matrix",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_matrix"
+  },
+  "matrix-alertmanager": {
+    "attr": "matrix-alertmanager",
+    "module": "nix_matrix_alertmanager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matrix_alertmanager"
+  },
+  "matrix-alertmanager-receiver": {
+    "attr": "matrix-alertmanager-receiver",
+    "module": "nix_matrix_alertmanager_receiver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matrix_alertmanager_receiver"
+  },
+  "matrix-appservice-irc": {
+    "attr": "matrix-appservice-irc",
+    "module": "nix_matrix_appservice_irc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matrix_appservice_irc"
+  },
+  "matrix-authentication-service": {
+    "attr": "matrix-authentication-service",
+    "module": "nix_matrix_authentication_service",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matrix_authentication_service"
+  },
+  "matrix-brandy": {
+    "attr": "matrix-brandy",
+    "module": "nix_matrix_brandy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matrix_brandy"
+  },
+  "matrix-commander": {
+    "attr": "matrix-commander",
+    "module": "nix_matrix_commander",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matrix_commander"
+  },
+  "matrix-commander-rs": {
+    "attr": "matrix-commander-rs",
+    "module": "nix_matrix_commander_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matrix_commander_rs"
+  },
+  "matrix-conduit": {
+    "attr": "matrix-conduit",
+    "module": "nix_matrix_conduit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matrix_conduit"
+  },
+  "matrix-continuwuity": {
+    "attr": "matrix-continuwuity",
+    "module": "nix_matrix_continuwuity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matrix_continuwuity"
+  },
+  "matrix-corporal": {
+    "attr": "matrix-corporal",
+    "module": "nix_matrix_corporal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_matrix_corporal"
   },
   "matrix-dendrite": {
     "attr": "dendrite",
