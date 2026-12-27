@@ -5240,6 +5240,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_LZMA_SDK"
   },
+  "Lighthouse": {
+    "attr": "lighthouse-steamvr",
+    "module": "nix_Lighthouse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Lighthouse"
+  },
   "Lingua-EN-Inflect": {
     "attr": "dependency:/nix/store/flnsk580x7agk7ahx7rmvbr6ff5ypj9q-perl5.42.3-Lingua-EN-Inflect-1.905.drv",
     "module": "nix_Lingua_EN_Inflect",
@@ -92900,6 +92906,147 @@
     "module": "nix_lifted_base",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lifted_base"
+  },
+  "light-locker": {
+    "attr": "lightlocker",
+    "module": "nix_light_locker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_light_locker"
+  },
+  "lightburn": {
+    "attr": "lightburn",
+    "module": "nix_lightburn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightburn"
+  },
+  "lightcraft": {
+    "attr": "lightcraft",
+    "module": "nix_lightcraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightcraft"
+  },
+  "lightdm": {
+    "aliases": [
+      "lightdm_qt"
+    ],
+    "attr": "lightdm",
+    "module": "nix_lightdm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightdm"
+  },
+  "lightdm-gtk-greeter": {
+    "attr": "lightdm-gtk-greeter",
+    "module": "nix_lightdm_gtk_greeter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightdm_gtk_greeter"
+  },
+  "lightdm-mini-greeter": {
+    "attr": "lightdm-mini-greeter",
+    "module": "nix_lightdm_mini_greeter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightdm_mini_greeter"
+  },
+  "lightdm-mobile-greeter": {
+    "attr": "lightdm-mobile-greeter",
+    "module": "nix_lightdm_mobile_greeter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightdm_mobile_greeter"
+  },
+  "lightdm-slick-greeter": {
+    "attr": "lightdm-slick-greeter",
+    "module": "nix_lightdm_slick_greeter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightdm_slick_greeter"
+  },
+  "lightdm-tiny-greeter": {
+    "attr": "lightdm-tiny-greeter",
+    "module": "nix_lightdm_tiny_greeter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightdm_tiny_greeter"
+  },
+  "lightgbm": {
+    "attr": "lightgbm",
+    "module": "nix_lightgbm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightgbm"
+  },
+  "lighthouse": {
+    "attr": "lighthouse",
+    "module": "nix_lighthouse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lighthouse"
+  },
+  "lighthouse-bk64": {
+    "attr": "lighthouse-bk64",
+    "module": "nix_lighthouse_bk64",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lighthouse_bk64"
+  },
+  "lightning": {
+    "attr": "lightning",
+    "module": "nix_lightning",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightning"
+  },
+  "lightning-loop": {
+    "attr": "lightning-loop",
+    "module": "nix_lightning_loop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightning_loop"
+  },
+  "lightning-pool": {
+    "attr": "lightning-pool",
+    "module": "nix_lightning_pool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightning_pool"
+  },
+  "lightning-terminal": {
+    "attr": "lightning-terminal",
+    "module": "nix_lightning_terminal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightning_terminal"
+  },
+  "lightningcss": {
+    "attr": "lightningcss",
+    "module": "nix_lightningcss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightningcss"
+  },
+  "lightningstream": {
+    "attr": "lightningstream",
+    "module": "nix_lightningstream",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightningstream"
+  },
+  "lightsoff": {
+    "attr": "lightsoff",
+    "module": "nix_lightsoff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightsoff"
+  },
+  "lightspark": {
+    "attr": "lightspark",
+    "module": "nix_lightspark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightspark"
+  },
+  "lighttpd": {
+    "attr": "lighttpd",
+    "module": "nix_lighttpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lighttpd"
+  },
+  "lightum": {
+    "attr": "lightum",
+    "module": "nix_lightum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightum"
+  },
+  "lightwalletd": {
+    "attr": "lightwalletd",
+    "module": "nix_lightwalletd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lightwalletd"
   },
   "lillydap": {
     "attr": "dependency:/nix/store/5g4s7syasb2fx7infx2w96zgqh2qnpaw-lillydap-1.0.1.drv",

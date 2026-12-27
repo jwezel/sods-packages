@@ -875,6 +875,7 @@ from sods_packages.imported.nix_LWP_MediaTypes import nix_LWP_MediaTypes
 from sods_packages.imported.nix_LWP_Protocol_https import nix_LWP_Protocol_https
 from sods_packages.imported.nix_LWPx_ParanoidAgent import nix_LWPx_ParanoidAgent
 from sods_packages.imported.nix_LZMA_SDK import nix_LZMA_SDK
+from sods_packages.imported.nix_Lighthouse import nix_Lighthouse
 from sods_packages.imported.nix_Lingua_EN_Inflect import nix_Lingua_EN_Inflect
 from sods_packages.imported.nix_Lingua_Translit import nix_Lingua_Translit
 from sods_packages.imported.nix_LinkEmbedder import nix_LinkEmbedder
@@ -15131,6 +15132,29 @@ from sods_packages.imported.nix_liferea import nix_liferea
 from sods_packages.imported.nix_lift_type import nix_lift_type
 from sods_packages.imported.nix_lifted_async import nix_lifted_async
 from sods_packages.imported.nix_lifted_base import nix_lifted_base
+from sods_packages.imported.nix_light_locker import nix_light_locker
+from sods_packages.imported.nix_lightburn import nix_lightburn
+from sods_packages.imported.nix_lightcraft import nix_lightcraft
+from sods_packages.imported.nix_lightdm import nix_lightdm
+from sods_packages.imported.nix_lightdm_gtk_greeter import nix_lightdm_gtk_greeter
+from sods_packages.imported.nix_lightdm_mini_greeter import nix_lightdm_mini_greeter
+from sods_packages.imported.nix_lightdm_mobile_greeter import nix_lightdm_mobile_greeter
+from sods_packages.imported.nix_lightdm_slick_greeter import nix_lightdm_slick_greeter
+from sods_packages.imported.nix_lightdm_tiny_greeter import nix_lightdm_tiny_greeter
+from sods_packages.imported.nix_lightgbm import nix_lightgbm
+from sods_packages.imported.nix_lighthouse import nix_lighthouse
+from sods_packages.imported.nix_lighthouse_bk64 import nix_lighthouse_bk64
+from sods_packages.imported.nix_lightning import nix_lightning
+from sods_packages.imported.nix_lightning_loop import nix_lightning_loop
+from sods_packages.imported.nix_lightning_pool import nix_lightning_pool
+from sods_packages.imported.nix_lightning_terminal import nix_lightning_terminal
+from sods_packages.imported.nix_lightningcss import nix_lightningcss
+from sods_packages.imported.nix_lightningstream import nix_lightningstream
+from sods_packages.imported.nix_lightsoff import nix_lightsoff
+from sods_packages.imported.nix_lightspark import nix_lightspark
+from sods_packages.imported.nix_lighttpd import nix_lighttpd
+from sods_packages.imported.nix_lightum import nix_lightum
+from sods_packages.imported.nix_lightwalletd import nix_lightwalletd
 from sods_packages.imported.nix_lillydap import nix_lillydap
 from sods_packages.imported.nix_lilv import nix_lilv
 from sods_packages.imported.nix_lilypond import nix_lilypond
@@ -18934,6 +18958,7 @@ PACKAGES: Map[str, Package] = Map([
   ('LWP-Protocol-https', nix_LWP_Protocol_https),
   ('LWPx-ParanoidAgent', nix_LWPx_ParanoidAgent),
   ('LZMA-SDK', nix_LZMA_SDK),
+  ('Lighthouse', nix_Lighthouse),
   ('Lingua-EN-Inflect', nix_Lingua_EN_Inflect),
   ('Lingua-Translit', nix_Lingua_Translit),
   ('LinkEmbedder', nix_LinkEmbedder),
@@ -33190,6 +33215,29 @@ PACKAGES: Map[str, Package] = Map([
   ('lift-type', nix_lift_type),
   ('lifted-async', nix_lifted_async),
   ('lifted-base', nix_lifted_base),
+  ('light-locker', nix_light_locker),
+  ('lightburn', nix_lightburn),
+  ('lightcraft', nix_lightcraft),
+  ('lightdm', nix_lightdm),
+  ('lightdm-gtk-greeter', nix_lightdm_gtk_greeter),
+  ('lightdm-mini-greeter', nix_lightdm_mini_greeter),
+  ('lightdm-mobile-greeter', nix_lightdm_mobile_greeter),
+  ('lightdm-slick-greeter', nix_lightdm_slick_greeter),
+  ('lightdm-tiny-greeter', nix_lightdm_tiny_greeter),
+  ('lightgbm', nix_lightgbm),
+  ('lighthouse', nix_lighthouse),
+  ('lighthouse-bk64', nix_lighthouse_bk64),
+  ('lightning', nix_lightning),
+  ('lightning-loop', nix_lightning_loop),
+  ('lightning-pool', nix_lightning_pool),
+  ('lightning-terminal', nix_lightning_terminal),
+  ('lightningcss', nix_lightningcss),
+  ('lightningstream', nix_lightningstream),
+  ('lightsoff', nix_lightsoff),
+  ('lightspark', nix_lightspark),
+  ('lighttpd', nix_lighttpd),
+  ('lightum', nix_lightum),
+  ('lightwalletd', nix_lightwalletd),
   ('lillydap', nix_lillydap),
   ('lilv', nix_lilv),
   ('lilypond', nix_lilypond),
