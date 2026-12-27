@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "lvmsync",
   "error": "lvmsync: missing source metadata",
+  "last_triage_at": "2026-12-27T14:13:33Z",
+  "last_triage_error": "lvmsync is a source-less Nixpkgs Ruby bundlerEnv wrapper (dontUnpack with Gemfile/gemset.nix only); no src URL in the recipe. Real upstream sources are fetchable from rubygems.org: lvmsync-3.3.2.gem and gem deps git-version-bump 0.15.1, treetop 1.6.9, polyglot 0.3.5 (hashes in nixpkgs gemset.nix). Applied fix: broke the pre-existing circular generated-module import between nix_kyua and nix_lutok in sods-packages/src/sods_packages/imported/nix_lutok.py (removed nix_kyua input/import and restored phases=skip('check')), which was preventing sods from importing PACKAGES at all. Remaining work: add a Ruby gem build system (or compact manual lvmsync package) in the main repository, add gem packages for lvmsync + treetop + polyglot + git-version-bump, and build the ruby dependency. Note nix_ruby is currently misclassified as cargo_build_system despite being an autotools Ruby build; its build was started but timed out after 600s during this session. Also wrap lvmsync with ruby/lvm2 runtime PATH as needed.",
   "metadata": {
     "attr": "lvmsync",
     "availableOnHost": true,
