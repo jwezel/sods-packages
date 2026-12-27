@@ -103216,14 +103216,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_minimax_coding_plan_mcp"
   },
+  "minimax-mcp": {
+    "attr": "minimax-mcp",
+    "module": "nix_minimax_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minimax_mcp"
+  },
+  "minimodem": {
+    "attr": "minimodem",
+    "module": "nix_minimodem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minimodem"
+  },
+  "minimp3": {
+    "attr": "minimp3",
+    "module": "nix_minimp3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minimp3"
+  },
+  "mininet": {
+    "attr": "mininet",
+    "module": "nix_mininet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mininet"
+  },
   "minio": {
     "attr": "dependency:/nix/store/vn1gzfzsd3vm3xai2l8h72wl1akx38vp-python3.14-minio-7.2.20.drv",
     "module": "nix_minio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_minio"
   },
+  "minio-certgen": {
+    "attr": "minio-certgen",
+    "module": "nix_minio_certgen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minio_certgen"
+  },
+  "minio-cpp": {
+    "attr": "minio-cpp",
+    "module": "nix_minio_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minio_cpp"
+  },
+  "minio-warp": {
+    "attr": "minio-warp",
+    "module": "nix_minio_warp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minio_warp"
+  },
+  "minion": {
+    "attr": "minion",
+    "module": "nix_minion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minion"
+  },
+  "miniplayer": {
+    "attr": "miniplayer",
+    "module": "nix_miniplayer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miniplayer"
+  },
+  "minipro": {
+    "attr": "minipro",
+    "module": "nix_minipro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minipro"
+  },
   "minisat": {
-    "attr": "dependency:/nix/store/dcjirs20bwzc25kq2vzrh0srlpplxgyi-minisat-0.1.4.drv",
+    "attr": "minisat",
     "module": "nix_minisat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_minisat"
@@ -103234,23 +103294,80 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_minisat_2_2_1"
   },
+  "miniscript": {
+    "attr": "miniscript",
+    "module": "nix_miniscript",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miniscript"
+  },
+  "miniserve": {
+    "attr": "miniserve",
+    "module": "nix_miniserve",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miniserve"
+  },
+  "minisign": {
+    "attr": "minisign",
+    "module": "nix_minisign",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minisign"
+  },
+  "minissdpd": {
+    "attr": "minissdpd",
+    "module": "nix_minissdpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minissdpd"
+  },
+  "ministat": {
+    "attr": "ministat",
+    "module": "nix_ministat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ministat"
+  },
   "ministream": {
-    "attr": "dependency:/nix/store/924gkb7cildm034wan2svjvl2hwzaj0s-ministream-0.99.1.drv",
+    "attr": "ministream",
     "module": "nix_ministream",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ministream"
   },
+  "minitube": {
+    "attr": "minitube",
+    "module": "nix_minitube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minitube"
+  },
   "miniupnpc": {
-    "attr": "dependency:/nix/store/4zksbbyksdb7bbyvsmjzd26sym8q6iby-miniupnpc-2.3.3.drv",
+    "attr": "miniupnpc",
     "module": "nix_miniupnpc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_miniupnpc"
   },
+  "miniupnpd": {
+    "aliases": [
+      "miniupnpd-nftables"
+    ],
+    "attr": "miniupnpd",
+    "module": "nix_miniupnpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miniupnpd"
+  },
+  "minivmac-erichelgeson": {
+    "attr": "minivmac",
+    "module": "nix_minivmac_erichelgeson",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minivmac_erichelgeson"
+  },
   "miniz": {
-    "attr": "dependency:/nix/store/wjg4wxgw4ang2ww48hdnpsglnsgaypss-miniz-3.1.2.drv",
+    "attr": "miniz",
     "module": "nix_miniz",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_miniz"
+  },
+  "minizign": {
+    "attr": "minizign",
+    "module": "nix_minizign",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_minizign"
   },
   "minizip": {
     "attr": "dependency:/nix/store/ryblkkcmg3v3bw6phqms26vc399nbx21-minizip-1.4.drv",
@@ -104201,6 +104318,9 @@
     "variable": "nix_mwc_random"
   },
   "mxml": {
+    "aliases": [
+      "minixml"
+    ],
     "attr": "dependency:/nix/store/83h6jgk0wq5nkp9hw9891hl4l52k1w31-mxml-3.3.1.drv",
     "module": "nix_mxml",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",

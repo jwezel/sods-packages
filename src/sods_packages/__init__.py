@@ -16791,12 +16791,31 @@ from sods_packages.imported.nix_minimacy import nix_minimacy
 from sods_packages.imported.nix_minimal_grub_theme import nix_minimal_grub_theme
 from sods_packages.imported.nix_minimap2 import nix_minimap2
 from sods_packages.imported.nix_minimax_coding_plan_mcp import nix_minimax_coding_plan_mcp
+from sods_packages.imported.nix_minimax_mcp import nix_minimax_mcp
+from sods_packages.imported.nix_minimodem import nix_minimodem
+from sods_packages.imported.nix_minimp3 import nix_minimp3
+from sods_packages.imported.nix_mininet import nix_mininet
 from sods_packages.imported.nix_minio import nix_minio
+from sods_packages.imported.nix_minio_certgen import nix_minio_certgen
+from sods_packages.imported.nix_minio_cpp import nix_minio_cpp
+from sods_packages.imported.nix_minio_warp import nix_minio_warp
+from sods_packages.imported.nix_minion import nix_minion
+from sods_packages.imported.nix_miniplayer import nix_miniplayer
+from sods_packages.imported.nix_minipro import nix_minipro
 from sods_packages.imported.nix_minisat import nix_minisat
 from sods_packages.imported.nix_minisat_2_2_1 import nix_minisat_2_2_1
+from sods_packages.imported.nix_miniscript import nix_miniscript
+from sods_packages.imported.nix_miniserve import nix_miniserve
+from sods_packages.imported.nix_minisign import nix_minisign
+from sods_packages.imported.nix_minissdpd import nix_minissdpd
+from sods_packages.imported.nix_ministat import nix_ministat
 from sods_packages.imported.nix_ministream import nix_ministream
+from sods_packages.imported.nix_minitube import nix_minitube
 from sods_packages.imported.nix_miniupnpc import nix_miniupnpc
+from sods_packages.imported.nix_miniupnpd import nix_miniupnpd
+from sods_packages.imported.nix_minivmac_erichelgeson import nix_minivmac_erichelgeson
 from sods_packages.imported.nix_miniz import nix_miniz
+from sods_packages.imported.nix_minizign import nix_minizign
 from sods_packages.imported.nix_minizip import nix_minizip
 from sods_packages.imported.nix_minizip_ng import nix_minizip_ng
 from sods_packages.imported.nix_minizip_ng_compat import nix_minizip_ng_compat
@@ -36417,12 +36436,31 @@ PACKAGES: Map[str, Package] = Map([
   ('minimal-grub-theme', nix_minimal_grub_theme),
   ('minimap2', nix_minimap2),
   ('minimax-coding-plan-mcp', nix_minimax_coding_plan_mcp),
+  ('minimax-mcp', nix_minimax_mcp),
+  ('minimodem', nix_minimodem),
+  ('minimp3', nix_minimp3),
+  ('mininet', nix_mininet),
   ('minio', nix_minio),
+  ('minio-certgen', nix_minio_certgen),
+  ('minio-cpp', nix_minio_cpp),
+  ('minio-warp', nix_minio_warp),
+  ('minion', nix_minion),
+  ('miniplayer', nix_miniplayer),
+  ('minipro', nix_minipro),
   ('minisat', nix_minisat),
   ('minisat-2.2.1', nix_minisat_2_2_1),
+  ('miniscript', nix_miniscript),
+  ('miniserve', nix_miniserve),
+  ('minisign', nix_minisign),
+  ('minissdpd', nix_minissdpd),
+  ('ministat', nix_ministat),
   ('ministream', nix_ministream),
+  ('minitube', nix_minitube),
   ('miniupnpc', nix_miniupnpc),
+  ('miniupnpd', nix_miniupnpd),
+  ('minivmac-erichelgeson', nix_minivmac_erichelgeson),
   ('miniz', nix_miniz),
+  ('minizign', nix_minizign),
   ('minizip', nix_minizip),
   ('minizip-ng', nix_minizip_ng),
   ('minizip-ng-compat', nix_minizip_ng_compat),
