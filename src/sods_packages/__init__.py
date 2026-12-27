@@ -14057,18 +14057,29 @@ from sods_packages.imported.nix_libclthreads import nix_libclthreads
 from sods_packages.imported.nix_libclxclient import nix_libclxclient
 from sods_packages.imported.nix_libcmatrix import nix_libcmatrix
 from sods_packages.imported.nix_libcmis import nix_libcmis
+from sods_packages.imported.nix_libcoap import nix_libcoap
+from sods_packages.imported.nix_libcollectdclient import nix_libcollectdclient
 from sods_packages.imported.nix_libcommuni import nix_libcommuni
 from sods_packages.imported.nix_libcomps import nix_libcomps
 from sods_packages.imported.nix_libconfig import nix_libconfig
 from sods_packages.imported.nix_libconfuse import nix_libconfuse
+from sods_packages.imported.nix_libcork import nix_libcork
 from sods_packages.imported.nix_libcorrect import nix_libcorrect
+from sods_packages.imported.nix_libcotp import nix_libcotp
+from sods_packages.imported.nix_libcouchbase import nix_libcouchbase
 from sods_packages.imported.nix_libcpr import nix_libcpr
 from sods_packages.imported.nix_libcpr_1_10_5 import nix_libcpr_1_10_5
 from sods_packages.imported.nix_libcpucycles import nix_libcpucycles
 from sods_packages.imported.nix_libcpuid import nix_libcpuid
+from sods_packages.imported.nix_libcrafter import nix_libcrafter
+from sods_packages.imported.nix_libcredis import nix_libcredis
+from sods_packages.imported.nix_libcryptui import nix_libcryptui
+from sods_packages.imported.nix_libcs50 import nix_libcs50
+from sods_packages.imported.nix_libcsptr import nix_libcsptr
 from sods_packages.imported.nix_libcss import nix_libcss
 from sods_packages.imported.nix_libcst import nix_libcst
 from sods_packages.imported.nix_libctb import nix_libctb
+from sods_packages.imported.nix_libctl import nix_libctl
 from sods_packages.imported.nix_libcue import nix_libcue
 from sods_packages.imported.nix_libcupsfilters import nix_libcupsfilters
 from sods_packages.imported.nix_libcwtch import nix_libcwtch
@@ -31590,18 +31601,29 @@ PACKAGES: Map[str, Package] = Map([
   ('libclxclient', nix_libclxclient),
   ('libcmatrix', nix_libcmatrix),
   ('libcmis', nix_libcmis),
+  ('libcoap', nix_libcoap),
+  ('libcollectdclient', nix_libcollectdclient),
   ('libcommuni', nix_libcommuni),
   ('libcomps', nix_libcomps),
   ('libconfig', nix_libconfig),
   ('libconfuse', nix_libconfuse),
+  ('libcork', nix_libcork),
   ('libcorrect', nix_libcorrect),
+  ('libcotp', nix_libcotp),
+  ('libcouchbase', nix_libcouchbase),
   ('libcpr', nix_libcpr),
   ('libcpr-1.10.5', nix_libcpr_1_10_5),
   ('libcpucycles', nix_libcpucycles),
   ('libcpuid', nix_libcpuid),
+  ('libcrafter', nix_libcrafter),
+  ('libcredis', nix_libcredis),
+  ('libcryptui', nix_libcryptui),
+  ('libcs50', nix_libcs50),
+  ('libcsptr', nix_libcsptr),
   ('libcss', nix_libcss),
   ('libcst', nix_libcst),
   ('libctb', nix_libctb),
+  ('libctl', nix_libctl),
   ('libcue', nix_libcue),
   ('libcupsfilters', nix_libcupsfilters),
   ('libcwtch', nix_libcwtch),

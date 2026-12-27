@@ -1,0 +1,51 @@
+{
+  "attr": "libcosmicAppHook",
+  "error": "libcosmic-app-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "libcosmic-app-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/jxdpypgz6jxxy2gg23bzrmhczp4m2x1x-libcosmic-app-hook.drv": {
+        "attr": "libcosmic-app-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Setup hook for configuring and wrapping applications based on libcosmic",
+        "doCheck": false,
+        "drvPath": "/nix/store/jxdpypgz6jxxy2gg23bzrmhczp4m2x1x-libcosmic-app-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "libcosmic-app-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "libcosmic-app-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Setup hook for configuring and wrapping applications based on libcosmic",
+    "doCheck": false,
+    "drvPath": "/nix/store/jxdpypgz6jxxy2gg23bzrmhczp4m2x1x-libcosmic-app-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "libcosmic-app-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "libcosmic-app-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}
