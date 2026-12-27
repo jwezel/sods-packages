@@ -4,8 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libxcvt = package(
   name='libxcvt',
@@ -17,10 +15,6 @@ nix_libxcvt = package(
     urls=('https://ftp.x.org/archive/individual/lib/libxcvt-0.1.3.tar.xz',),
   ),
   build_system=meson_build_system,
-  inputs=(
-    nix_meson,
-    nix_ninja,
-  ),
   impure_host_toolchain=True,
   synopsis='VESA CVT standard timing modeline generation library & utility',
   home_page='https://gitlab.freedesktop.org/xorg/lib/libxcvt',

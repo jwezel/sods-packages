@@ -6,8 +6,6 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libxkbfile = package(
   name='libxkbfile',
@@ -23,8 +21,6 @@ nix_libxkbfile = package(
   inputs=(
     nix_libx11,
     nix_xorgproto,
-    nix_meson,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='XKB file handling routines',

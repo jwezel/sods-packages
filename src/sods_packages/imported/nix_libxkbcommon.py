@@ -13,11 +13,9 @@ from sods_packages.imported.nix_xvfb import nix_xvfb
 from sods_packages.imported.nix_xkeyboard_config import nix_xkeyboard_config
 from sods_packages.imported.nix_setxkbmap import nix_setxkbmap
 from sods.pkgs import bison
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
-from sods_packages.imported.nix_libxml2 import nix_libxml2
-from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_libxkbcommon = package(
   name='libxkbcommon',
@@ -41,11 +39,9 @@ nix_libxkbcommon = package(
     nix_xkeyboard_config,
     nix_setxkbmap,
     bison,
-    nix_meson,
     nix_python3,
     nix_wayland_protocols,
-    nix_libxml2,
-    nix_ninja,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Library to handle keyboard descriptions',

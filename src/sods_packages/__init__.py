@@ -14946,6 +14946,7 @@ from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
 from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
 from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
 from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_libxcomp import nix_libxcomp
 from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
 from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 from sods_packages.imported.nix_libxcursor import nix_libxcursor
@@ -14953,6 +14954,7 @@ from sods_packages.imported.nix_libxcvt import nix_libxcvt
 from sods_packages.imported.nix_libxdamage import nix_libxdamage
 from sods_packages.imported.nix_libxdg_basedir import nix_libxdg_basedir
 from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
+from sods_packages.imported.nix_libxeddsa import nix_libxeddsa
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libxfce4ui import nix_libxfce4ui
 from sods_packages.imported.nix_libxfce4util import nix_libxfce4util
@@ -32880,6 +32882,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxcb-render-util', nix_libxcb_render_util),
   ('libxcb-util', nix_libxcb_util),
   ('libxcb-wm', nix_libxcb_wm),
+  ('libxcomp', nix_libxcomp),
   ('libxcomposite', nix_libxcomposite),
   ('libxcrypt', nix_libxcrypt),
   ('libxcursor', nix_libxcursor),
@@ -32887,6 +32890,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxdamage', nix_libxdamage),
   ('libxdg-basedir', nix_libxdg_basedir),
   ('libxdmcp', nix_libxdmcp),
+  ('libxeddsa', nix_libxeddsa),
   ('libxext', nix_libxext),
   ('libxfce4ui', nix_libxfce4ui),
   ('libxfce4util', nix_libxfce4util),
