@@ -16984,6 +16984,7 @@ from sods_packages.imported.nix_mkfontscale import nix_mkfontscale
 from sods_packages.imported.nix_mkgmap import nix_mkgmap
 from sods_packages.imported.nix_mkinitcpio_nfs_utils import nix_mkinitcpio_nfs_utils
 from sods_packages.imported.nix_mkjson import nix_mkjson
+from sods_packages.imported.nix_mkl import nix_mkl
 from sods_packages.imported.nix_mklittlefs import nix_mklittlefs
 from sods_packages.imported.nix_mkmtkhdr import nix_mkmtkhdr
 from sods_packages.imported.nix_mkosi import nix_mkosi
@@ -36863,6 +36864,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mkgmap', nix_mkgmap),
   ('mkinitcpio-nfs-utils', nix_mkinitcpio_nfs_utils),
   ('mkjson', nix_mkjson),
+  ('mkl', nix_mkl),
   ('mklittlefs', nix_mklittlefs),
   ('mkmtkhdr', nix_mkmtkhdr),
   ('mkosi', nix_mkosi),

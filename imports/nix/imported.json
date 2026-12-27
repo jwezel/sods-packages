@@ -104396,6 +104396,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mkjson"
   },
+  "mkl": {
+    "attr": "mkl",
+    "module": "nix_mkl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mkl"
+  },
   "mklittlefs": {
     "attr": "mklittlefs",
     "module": "nix_mklittlefs",
