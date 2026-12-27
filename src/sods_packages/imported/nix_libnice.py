@@ -14,7 +14,7 @@ from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_1_2 import nix_docbook_xml_4_1_2
 
 nix_libnice = package(
   name='libnice',
@@ -39,7 +39,7 @@ nix_libnice = package(
     nix_gtk_doc,
     nix_python3,
     nix_docbook_xsl_nons,
-    nix_docbook_xml,
+    nix_docbook_xml_4_1_2,
   ),
   impure_host_toolchain=True,
   synopsis='GLib ICE implementation',

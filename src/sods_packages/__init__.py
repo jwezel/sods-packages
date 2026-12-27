@@ -14494,8 +14494,10 @@ from sods_packages.imported.nix_libnfc_nci import nix_libnfc_nci
 from sods_packages.imported.nix_libnfnetlink import nix_libnfnetlink
 from sods_packages.imported.nix_libnfs import nix_libnfs
 from sods_packages.imported.nix_libnftnl import nix_libnftnl
+from sods_packages.imported.nix_libnghttp2_asio import nix_libnghttp2_asio
 from sods_packages.imported.nix_libngspice import nix_libngspice
 from sods_packages.imported.nix_libnice import nix_libnice
+from sods_packages.imported.nix_libnick import nix_libnick
 from sods_packages.imported.nix_libnl import nix_libnl
 from sods_packages.imported.nix_libnma import nix_libnma
 from sods_packages.imported.nix_libnoise import nix_libnoise
@@ -32212,8 +32214,10 @@ PACKAGES: Map[str, Package] = Map([
   ('libnfnetlink', nix_libnfnetlink),
   ('libnfs', nix_libnfs),
   ('libnftnl', nix_libnftnl),
+  ('libnghttp2_asio', nix_libnghttp2_asio),
   ('libngspice', nix_libngspice),
   ('libnice', nix_libnice),
+  ('libnick', nix_libnick),
   ('libnl', nix_libnl),
   ('libnma', nix_libnma),
   ('libnoise', nix_libnoise),
