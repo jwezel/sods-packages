@@ -13848,6 +13848,7 @@ from sods_packages.imported.nix_leetcode_cli import nix_leetcode_cli
 from sods_packages.imported.nix_leetgo import nix_leetgo
 from sods_packages.imported.nix_leetgpu import nix_leetgpu
 from sods_packages.imported.nix_leetsolv import nix_leetsolv
+from sods_packages.imported.nix_left4gore import nix_left4gore
 from sods_packages.imported.nix_lefthook import nix_lefthook
 from sods_packages.imported.nix_leftwm import nix_leftwm
 from sods_packages.imported.nix_leftwm_config import nix_leftwm_config
@@ -31392,6 +31393,7 @@ PACKAGES: Map[str, Package] = Map([
   ('leetgo', nix_leetgo),
   ('leetgpu', nix_leetgpu),
   ('leetsolv', nix_leetsolv),
+  ('left4gore', nix_left4gore),
   ('lefthook', nix_lefthook),
   ('leftwm', nix_leftwm),
   ('leftwm-config', nix_leftwm_config),

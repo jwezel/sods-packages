@@ -84920,6 +84920,15 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_leetsolv"
   },
+  "left4gore": {
+    "aliases": [
+      "left4gore-bin"
+    ],
+    "attr": "left4gore",
+    "module": "nix_left4gore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_left4gore"
+  },
   "lefthook": {
     "attr": "lefthook",
     "module": "nix_lefthook",
