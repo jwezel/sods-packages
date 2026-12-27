@@ -18,6 +18,7 @@ nix_mumps = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_metis,
     nix_scotch,
