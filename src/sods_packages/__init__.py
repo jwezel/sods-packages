@@ -16411,6 +16411,7 @@ from sods_packages.imported.nix_mdx_breakless_lists import nix_mdx_breakless_lis
 from sods_packages.imported.nix_mdx_language_server import nix_mdx_language_server
 from sods_packages.imported.nix_mdx_truly_sane_lists import nix_mdx_truly_sane_lists
 from sods_packages.imported.nix_mdzk import nix_mdzk
+from sods_packages.imported.nix_me3 import nix_me3
 from sods_packages.imported.nix_me_cleaner import nix_me_cleaner
 from sods_packages.imported.nix_mealie import nix_mealie
 from sods_packages.imported.nix_measureme import nix_measureme
@@ -35837,6 +35838,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mdx-language-server', nix_mdx_language_server),
   ('mdx-truly-sane-lists', nix_mdx_truly_sane_lists),
   ('mdzk', nix_mdzk),
+  ('me3', nix_me3),
   ('me_cleaner', nix_me_cleaner),
   ('mealie', nix_mealie),
   ('measureme', nix_measureme),

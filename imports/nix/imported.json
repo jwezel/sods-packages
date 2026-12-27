@@ -100900,6 +100900,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mdzk"
   },
+  "me3": {
+    "attr": "me3",
+    "module": "nix_me3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_me3"
+  },
   "me_cleaner": {
     "attr": "me_cleaner",
     "module": "nix_me_cleaner",
