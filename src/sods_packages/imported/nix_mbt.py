@@ -11,7 +11,7 @@ from sods_packages.imported.nix_timbl import nix_timbl
 from sods_packages.imported.nix_ticcutils import nix_ticcutils
 from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_autoconf_archive import nix_autoconf_archive
-from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_mbt = package(
   name='mbt',
@@ -33,7 +33,7 @@ nix_mbt = package(
     nix_ticcutils,
     nix_icu4c,
     nix_autoconf_archive,
-    nix_libxml2_2_15_4,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='Memory Based Tagger',

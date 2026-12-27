@@ -16207,7 +16207,30 @@ from sods_packages.imported.nix_mbake import nix_mbake
 from sods_packages.imported.nix_mbed_cli import nix_mbed_cli
 from sods_packages.imported.nix_mbedtls import nix_mbedtls
 from sods_packages.imported.nix_mbelib import nix_mbelib
+from sods_packages.imported.nix_mbidled import nix_mbidled
+from sods_packages.imported.nix_mblaze import nix_mblaze
+from sods_packages.imported.nix_mblock_mlink import nix_mblock_mlink
+from sods_packages.imported.nix_mbmd import nix_mbmd
+from sods_packages.imported.nix_mboot import nix_mboot
+from sods_packages.imported.nix_mboxshell import nix_mboxshell
+from sods_packages.imported.nix_mbpfan import nix_mbpfan
+from sods_packages.imported.nix_mbpoll import nix_mbpoll
+from sods_packages.imported.nix_mbrola import nix_mbrola
+from sods_packages.imported.nix_mbrola_voices import nix_mbrola_voices
 from sods_packages.imported.nix_mbt import nix_mbt
+from sods_packages.imported.nix_mbtileserver import nix_mbtileserver
+from sods_packages.imported.nix_mbuffer import nix_mbuffer
+from sods_packages.imported.nix_mbuild import nix_mbuild
+from sods_packages.imported.nix_mbusd import nix_mbusd
+from sods_packages.imported.nix_mbutil import nix_mbutil
+from sods_packages.imported.nix_mc import nix_mc
+from sods_packages.imported.nix_mc_monitor import nix_mc_monitor
+from sods_packages.imported.nix_mcabber import nix_mcabber
+from sods_packages.imported.nix_mcaimi_st import nix_mcaimi_st
+from sods_packages.imported.nix_mcap_cli import nix_mcap_cli
+from sods_packages.imported.nix_mcaselector import nix_mcaselector
+from sods_packages.imported.nix_mcat import nix_mcat
+from sods_packages.imported.nix_mcat_unwrapped import nix_mcat_unwrapped
 from sods_packages.imported.nix_mccabe import nix_mccabe
 from sods_packages.imported.nix_mcl_cpp_utility_lib import nix_mcl_cpp_utility_lib
 from sods_packages.imported.nix_mcp import nix_mcp
@@ -35315,7 +35338,30 @@ PACKAGES: Map[str, Package] = Map([
   ('mbed-cli', nix_mbed_cli),
   ('mbedtls', nix_mbedtls),
   ('mbelib', nix_mbelib),
+  ('mbidled', nix_mbidled),
+  ('mblaze', nix_mblaze),
+  ('mblock-mlink', nix_mblock_mlink),
+  ('mbmd', nix_mbmd),
+  ('mboot', nix_mboot),
+  ('mboxshell', nix_mboxshell),
+  ('mbpfan', nix_mbpfan),
+  ('mbpoll', nix_mbpoll),
+  ('mbrola', nix_mbrola),
+  ('mbrola-voices', nix_mbrola_voices),
   ('mbt', nix_mbt),
+  ('mbtileserver', nix_mbtileserver),
+  ('mbuffer', nix_mbuffer),
+  ('mbuild', nix_mbuild),
+  ('mbusd', nix_mbusd),
+  ('mbutil', nix_mbutil),
+  ('mc', nix_mc),
+  ('mc-monitor', nix_mc_monitor),
+  ('mcabber', nix_mcabber),
+  ('mcaimi-st', nix_mcaimi_st),
+  ('mcap-cli', nix_mcap_cli),
+  ('mcaselector', nix_mcaselector),
+  ('mcat', nix_mcat),
+  ('mcat-unwrapped', nix_mcat_unwrapped),
   ('mccabe', nix_mccabe),
   ('mcl-cpp-utility-lib', nix_mcl_cpp_utility_lib),
   ('mcp', nix_mcp),

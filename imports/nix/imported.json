@@ -28614,6 +28614,9 @@
     "variable": "nix_bppsuite"
   },
   "bqn": {
+    "aliases": [
+      "mbqn"
+    ],
     "attr": "bqn",
     "module": "nix_bqn",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -99666,11 +99669,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mbelib"
   },
+  "mbidled": {
+    "attr": "mbidled",
+    "module": "nix_mbidled",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbidled"
+  },
+  "mblaze": {
+    "attr": "mblaze",
+    "module": "nix_mblaze",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mblaze"
+  },
+  "mblock-mlink": {
+    "attr": "mblock-mlink",
+    "module": "nix_mblock_mlink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mblock_mlink"
+  },
+  "mbmd": {
+    "attr": "mbmd",
+    "module": "nix_mbmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbmd"
+  },
+  "mboot": {
+    "attr": "mboot",
+    "module": "nix_mboot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mboot"
+  },
+  "mboxshell": {
+    "attr": "mboxshell",
+    "module": "nix_mboxshell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mboxshell"
+  },
+  "mbpfan": {
+    "attr": "mbpfan",
+    "module": "nix_mbpfan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbpfan"
+  },
+  "mbpoll": {
+    "attr": "mbpoll",
+    "module": "nix_mbpoll",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbpoll"
+  },
+  "mbrola": {
+    "attr": "mbrola",
+    "module": "nix_mbrola",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbrola"
+  },
+  "mbrola-voices": {
+    "attr": "mbrola-voices",
+    "module": "nix_mbrola_voices",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbrola_voices"
+  },
   "mbt": {
-    "attr": "dependency:/nix/store/x7l5wrjcm01bhk3wrq4kc3fix2asbgmz-mbt-3.12.drv",
+    "attr": "mbt",
     "module": "nix_mbt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mbt"
+  },
+  "mbtileserver": {
+    "attr": "mbtileserver",
+    "module": "nix_mbtileserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbtileserver"
+  },
+  "mbuffer": {
+    "attr": "mbuffer",
+    "module": "nix_mbuffer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbuffer"
+  },
+  "mbuild": {
+    "attr": "mbuild",
+    "module": "nix_mbuild",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbuild"
+  },
+  "mbusd": {
+    "attr": "mbusd",
+    "module": "nix_mbusd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbusd"
+  },
+  "mbutil": {
+    "attr": "mbutil",
+    "module": "nix_mbutil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbutil"
+  },
+  "mc": {
+    "attr": "mc",
+    "module": "nix_mc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mc"
+  },
+  "mc-monitor": {
+    "attr": "mc-monitor",
+    "module": "nix_mc_monitor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mc_monitor"
+  },
+  "mcabber": {
+    "attr": "mcabber",
+    "module": "nix_mcabber",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mcabber"
+  },
+  "mcaimi-st": {
+    "attr": "mcaimi-st",
+    "module": "nix_mcaimi_st",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mcaimi_st"
+  },
+  "mcap-cli": {
+    "attr": "mcap-cli",
+    "module": "nix_mcap_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mcap_cli"
+  },
+  "mcaselector": {
+    "attr": "mcaselector",
+    "module": "nix_mcaselector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mcaselector"
+  },
+  "mcat": {
+    "attr": "mcat",
+    "module": "nix_mcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mcat"
+  },
+  "mcat-unwrapped": {
+    "attr": "mcat-unwrapped",
+    "module": "nix_mcat_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mcat_unwrapped"
   },
   "mccabe": {
     "attr": "dependency:/nix/store/l0hw95pk56iq1ij36q9n78nzq1ksnjpw-python3.14-mccabe-0.7.0.drv",
