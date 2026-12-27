@@ -5,9 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_mbedtls = package(
   name='mbedtls',
@@ -25,9 +23,7 @@ nix_mbedtls = package(
   build_system=cmake_build_system,
   inputs=(
     nix_perl,
-    nix_cmake,
     nix_python3,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Portable cryptographic and TLS library, formerly known as PolarSSL',

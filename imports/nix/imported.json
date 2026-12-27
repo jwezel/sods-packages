@@ -5621,6 +5621,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_MAR1D"
   },
+  "MAVProxy": {
+    "attr": "mavproxy",
+    "module": "nix_MAVProxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_MAVProxy"
+  },
   "MCE": {
     "attr": "dependency:/nix/store/0h0bh2hggr3hpn4sp6fqzqxwq5x4733g-perl5.42.3-MCE-1.901.drv",
     "module": "nix_MCE",
@@ -99524,17 +99530,90 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mautrix_meta"
   },
+  "mautrix-signal": {
+    "attr": "mautrix-signal",
+    "module": "nix_mautrix_signal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mautrix_signal"
+  },
+  "mautrix-slack": {
+    "attr": "mautrix-slack",
+    "module": "nix_mautrix_slack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mautrix_slack"
+  },
+  "mautrix-telegram": {
+    "attr": "mautrix-telegram",
+    "module": "nix_mautrix_telegram",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mautrix_telegram"
+  },
+  "mautrix-whatsapp": {
+    "attr": "mautrix-whatsapp",
+    "module": "nix_mautrix_whatsapp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mautrix_whatsapp"
+  },
   "maven": {
-    "attr": "dependency:/nix/store/rx8yhxglmqxn1xm2rw8xwpf9fz7g8gmz-maven-3.10.2.drv",
+    "aliases": [
+      "maven3",
+      "maven_4"
+    ],
+    "attr": "maven",
     "module": "nix_maven",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_maven"
   },
+  "mavlink-server": {
+    "attr": "mavlink-server",
+    "module": "nix_mavlink_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mavlink_server"
+  },
+  "mavlink2rest": {
+    "attr": "mavlink2rest",
+    "module": "nix_mavlink2rest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mavlink2rest"
+  },
+  "mawk": {
+    "attr": "mawk",
+    "module": "nix_mawk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mawk"
+  },
+  "maxcso": {
+    "attr": "maxcso",
+    "module": "nix_maxcso",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maxcso"
+  },
+  "maxfetch": {
+    "attr": "maxfetch",
+    "module": "nix_maxfetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maxfetch"
+  },
   "maxflow": {
-    "attr": "dependency:/nix/store/hv7hsfw96sh92i7d5psbd5c2riirnqsf-maxflow-3.0.5.drv",
+    "attr": "maxflow",
     "module": "nix_maxflow",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_maxflow"
+  },
+  "maxima": {
+    "aliases": [
+      "maxima-ecl"
+    ],
+    "attr": "maxima",
+    "module": "nix_maxima",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maxima"
+  },
+  "maxlib": {
+    "attr": "maxlib",
+    "module": "nix_maxlib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maxlib"
   },
   "maxminddb": {
     "attr": "dependency:/nix/store/j82i5xfa6mn2sipwjnl8ynbqngp3jb4b-python3.14-maxminddb-3.1.1.drv",
@@ -99542,14 +99621,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_maxminddb"
   },
+  "maya": {
+    "attr": "maya",
+    "module": "nix_maya",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maya"
+  },
+  "mayo": {
+    "attr": "mayo",
+    "module": "nix_mayo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mayo"
+  },
+  "mb2md": {
+    "attr": "mb2md",
+    "module": "nix_mb2md",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mb2md"
+  },
+  "mbake": {
+    "attr": "mbake",
+    "module": "nix_mbake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbake"
+  },
+  "mbed-cli": {
+    "attr": "mbed-cli",
+    "module": "nix_mbed_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mbed_cli"
+  },
   "mbedtls": {
-    "attr": "dependency:/nix/store/b63gac4jxr2a6l02kxs9w8n67h9vxdhh-mbedtls-3.6.7.drv",
+    "aliases": [
+      "mbedtls_4"
+    ],
+    "attr": "mbedtls",
     "module": "nix_mbedtls",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mbedtls"
   },
   "mbelib": {
-    "attr": "dependency:/nix/store/4p37x0zp76xpzjbi41j2cqs9vp5vag45-mbelib-1.3.0.drv",
+    "attr": "mbelib",
     "module": "nix_mbelib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mbelib"

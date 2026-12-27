@@ -938,6 +938,7 @@ from sods_packages.imported.nix_LuceneNet303r2 import nix_LuceneNet303r2
 from sods_packages.imported.nix_M33_Linux import nix_M33_Linux
 from sods_packages.imported.nix_MAB_DotIgnore import nix_MAB_DotIgnore
 from sods_packages.imported.nix_MAR1D import nix_MAR1D
+from sods_packages.imported.nix_MAVProxy import nix_MAVProxy
 from sods_packages.imported.nix_MCE import nix_MCE
 from sods_packages.imported.nix_MCE_Shared import nix_MCE_Shared
 from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
@@ -16185,9 +16186,25 @@ from sods_packages.imported.nix_mautrix_discord import nix_mautrix_discord
 from sods_packages.imported.nix_mautrix_gmessages import nix_mautrix_gmessages
 from sods_packages.imported.nix_mautrix_googlechat import nix_mautrix_googlechat
 from sods_packages.imported.nix_mautrix_meta import nix_mautrix_meta
+from sods_packages.imported.nix_mautrix_signal import nix_mautrix_signal
+from sods_packages.imported.nix_mautrix_slack import nix_mautrix_slack
+from sods_packages.imported.nix_mautrix_telegram import nix_mautrix_telegram
+from sods_packages.imported.nix_mautrix_whatsapp import nix_mautrix_whatsapp
 from sods_packages.imported.nix_maven import nix_maven
+from sods_packages.imported.nix_mavlink_server import nix_mavlink_server
+from sods_packages.imported.nix_mavlink2rest import nix_mavlink2rest
+from sods_packages.imported.nix_mawk import nix_mawk
+from sods_packages.imported.nix_maxcso import nix_maxcso
+from sods_packages.imported.nix_maxfetch import nix_maxfetch
 from sods_packages.imported.nix_maxflow import nix_maxflow
+from sods_packages.imported.nix_maxima import nix_maxima
+from sods_packages.imported.nix_maxlib import nix_maxlib
 from sods_packages.imported.nix_maxminddb import nix_maxminddb
+from sods_packages.imported.nix_maya import nix_maya
+from sods_packages.imported.nix_mayo import nix_mayo
+from sods_packages.imported.nix_mb2md import nix_mb2md
+from sods_packages.imported.nix_mbake import nix_mbake
+from sods_packages.imported.nix_mbed_cli import nix_mbed_cli
 from sods_packages.imported.nix_mbedtls import nix_mbedtls
 from sods_packages.imported.nix_mbelib import nix_mbelib
 from sods_packages.imported.nix_mbt import nix_mbt
@@ -20029,6 +20046,7 @@ PACKAGES: Map[str, Package] = Map([
   ('M33-Linux', nix_M33_Linux),
   ('MAB.DotIgnore', nix_MAB_DotIgnore),
   ('MAR1D', nix_MAR1D),
+  ('MAVProxy', nix_MAVProxy),
   ('MCE', nix_MCE),
   ('MCE-Shared', nix_MCE_Shared),
   ('MIME-Base32', nix_MIME_Base32),
@@ -35276,9 +35294,25 @@ PACKAGES: Map[str, Package] = Map([
   ('mautrix-gmessages', nix_mautrix_gmessages),
   ('mautrix-googlechat', nix_mautrix_googlechat),
   ('mautrix-meta', nix_mautrix_meta),
+  ('mautrix-signal', nix_mautrix_signal),
+  ('mautrix-slack', nix_mautrix_slack),
+  ('mautrix-telegram', nix_mautrix_telegram),
+  ('mautrix-whatsapp', nix_mautrix_whatsapp),
   ('maven', nix_maven),
+  ('mavlink-server', nix_mavlink_server),
+  ('mavlink2rest', nix_mavlink2rest),
+  ('mawk', nix_mawk),
+  ('maxcso', nix_maxcso),
+  ('maxfetch', nix_maxfetch),
   ('maxflow', nix_maxflow),
+  ('maxima', nix_maxima),
+  ('maxlib', nix_maxlib),
   ('maxminddb', nix_maxminddb),
+  ('maya', nix_maya),
+  ('mayo', nix_mayo),
+  ('mb2md', nix_mb2md),
+  ('mbake', nix_mbake),
+  ('mbed-cli', nix_mbed_cli),
   ('mbedtls', nix_mbedtls),
   ('mbelib', nix_mbelib),
   ('mbt', nix_mbt),

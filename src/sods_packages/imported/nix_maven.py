@@ -12,7 +12,7 @@ nix_maven = package(
     name='apache-maven-3.10.2-bin.tar.gz',
     sha256='0jdj8wlm1zanjl96g8bm4rhcwjg6dagl6l6avc2fchs2g4hk38cb',
     url='https://dlcdn.apache.org/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz',
-    urls=('https://www-eu.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'https://ftp.wayne.edu/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'https://www.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'https://apache.cs.uu.nl/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'https://apache.cs.utah.edu/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'http://ftp.tudelft.nl/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz'),
+    urls=('https://www-eu.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'https://ftp.wayne.edu/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'https://www.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'https://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'https://apache.cs.uu.nl/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'https://apache.cs.utah.edu/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'http://ftp.tudelft.nl/apache/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/apache.org/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz'),
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
