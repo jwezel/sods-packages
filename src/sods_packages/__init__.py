@@ -5788,6 +5788,7 @@ from sods_packages.imported.nix_clevis import nix_clevis
 from sods_packages.imported.nix_clex import nix_clex
 from sods_packages.imported.nix_clfft import nix_clfft
 from sods_packages.imported.nix_clhep import nix_clhep
+from sods_packages.imported.nix_cli_setup import nix_cli_setup
 from sods_packages.imported.nix_cli_tips import nix_cli_tips
 from sods_packages.imported.nix_cli11 import nix_cli11
 from sods_packages.imported.nix_cli50 import nix_cli50
@@ -6199,6 +6200,7 @@ from sods_packages.imported.nix_composefs import nix_composefs
 from sods_packages.imported.nix_composer import nix_composer
 from sods_packages.imported.nix_composer_phar import nix_composer_phar
 from sods_packages.imported.nix_composer_require_checker import nix_composer_require_checker
+from sods_packages.imported.nix_composition_prelude import nix_composition_prelude
 from sods_packages.imported.nix_compreffor import nix_compreffor
 from sods_packages.imported.nix_compress_pptx import nix_compress_pptx
 from sods_packages.imported.nix_compsize import nix_compsize
@@ -15809,8 +15811,21 @@ from sods_packages.imported.nix_macchanger import nix_macchanger
 from sods_packages.imported.nix_macchina import nix_macchina
 from sods_packages.imported.nix_macdylibbundler import nix_macdylibbundler
 from sods_packages.imported.nix_machines import nix_machines
+from sods_packages.imported.nix_mackerel_agent import nix_mackerel_agent
+from sods_packages.imported.nix_mackup import nix_mackup
+from sods_packages.imported.nix_macopix import nix_macopix
+from sods_packages.imported.nix_macs2 import nix_macs2
+from sods_packages.imported.nix_macse import nix_macse
 from sods_packages.imported.nix_mad import nix_mad
+from sods_packages.imported.nix_maddy import nix_maddy
+from sods_packages.imported.nix_madlang import nix_madlang
+from sods_packages.imported.nix_mado import nix_mado
+from sods_packages.imported.nix_madonctl import nix_madonctl
+from sods_packages.imported.nix_maelstrom import nix_maelstrom
 from sods_packages.imported.nix_maeparser import nix_maeparser
+from sods_packages.imported.nix_maestral import nix_maestral
+from sods_packages.imported.nix_maestral_qt import nix_maestral_qt
+from sods_packages.imported.nix_maestro import nix_maestro
 from sods_packages.imported.nix_magic import nix_magic
 from sods_packages.imported.nix_magic_enum import nix_magic_enum
 from sods_packages.imported.nix_magic_mime import nix_magic_mime
@@ -17335,6 +17350,7 @@ from sods_packages.imported.nix_recastai import nix_recastai
 from sods_packages.imported.nix_recode import nix_recode
 from sods_packages.imported.nix_recommonmark import nix_recommonmark
 from sods_packages.imported.nix_recurring_ical_events import nix_recurring_ical_events
+from sods_packages.imported.nix_recursion import nix_recursion
 from sods_packages.imported.nix_recv import nix_recv
 from sods_packages.imported.nix_redis import nix_redis
 from sods_packages.imported.nix_redland import nix_redland
@@ -17582,6 +17598,7 @@ from sods_packages.imported.nix_sdl2_pango import nix_sdl2_pango
 from sods_packages.imported.nix_sdl3 import nix_sdl3
 from sods_packages.imported.nix_sdl3_image import nix_sdl3_image
 from sods_packages.imported.nix_sdl3_mixer import nix_sdl3_mixer
+from sods_packages.imported.nix_sdl3_net import nix_sdl3_net
 from sods_packages.imported.nix_sdl3_ttf import nix_sdl3_ttf
 from sods_packages.imported.nix_seatd import nix_seatd
 from sods_packages.imported.nix_secp256k1 import nix_secp256k1
@@ -18095,6 +18112,7 @@ from sods_packages.imported.nix_tinysparql import nix_tinysparql
 from sods_packages.imported.nix_tinyxml import nix_tinyxml
 from sods_packages.imported.nix_tinyxml2 import nix_tinyxml2
 from sods_packages.imported.nix_tinyxxd import nix_tinyxxd
+from sods_packages.imported.nix_titlecase import nix_titlecase
 from sods_packages.imported.nix_tk import nix_tk
 from sods_packages.imported.nix_tkinter import nix_tkinter
 from sods_packages.imported.nix_tl_expected import nix_tl_expected
@@ -24507,6 +24525,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clex', nix_clex),
   ('clfft', nix_clfft),
   ('clhep', nix_clhep),
+  ('cli-setup', nix_cli_setup),
   ('cli-tips', nix_cli_tips),
   ('cli11', nix_cli11),
   ('cli50', nix_cli50),
@@ -24918,6 +24937,7 @@ PACKAGES: Map[str, Package] = Map([
   ('composer', nix_composer),
   ('composer-phar', nix_composer_phar),
   ('composer-require-checker', nix_composer_require_checker),
+  ('composition-prelude', nix_composition_prelude),
   ('compreffor', nix_compreffor),
   ('compress-pptx', nix_compress_pptx),
   ('compsize', nix_compsize),
@@ -34528,8 +34548,21 @@ PACKAGES: Map[str, Package] = Map([
   ('macchina', nix_macchina),
   ('macdylibbundler', nix_macdylibbundler),
   ('machines', nix_machines),
+  ('mackerel-agent', nix_mackerel_agent),
+  ('mackup', nix_mackup),
+  ('macopix', nix_macopix),
+  ('macs2', nix_macs2),
+  ('macse', nix_macse),
   ('mad', nix_mad),
+  ('maddy', nix_maddy),
+  ('madlang', nix_madlang),
+  ('mado', nix_mado),
+  ('madonctl', nix_madonctl),
+  ('maelstrom', nix_maelstrom),
   ('maeparser', nix_maeparser),
+  ('maestral', nix_maestral),
+  ('maestral-qt', nix_maestral_qt),
+  ('maestro', nix_maestro),
   ('magic', nix_magic),
   ('magic-enum', nix_magic_enum),
   ('magic-mime', nix_magic_mime),
@@ -36054,6 +36087,7 @@ PACKAGES: Map[str, Package] = Map([
   ('recode', nix_recode),
   ('recommonmark', nix_recommonmark),
   ('recurring-ical-events', nix_recurring_ical_events),
+  ('recursion', nix_recursion),
   ('recv', nix_recv),
   ('redis', nix_redis),
   ('redland', nix_redland),
@@ -36301,6 +36335,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sdl3', nix_sdl3),
   ('sdl3-image', nix_sdl3_image),
   ('sdl3-mixer', nix_sdl3_mixer),
+  ('sdl3-net', nix_sdl3_net),
   ('sdl3-ttf', nix_sdl3_ttf),
   ('seatd', nix_seatd),
   ('secp256k1', nix_secp256k1),
@@ -36814,6 +36849,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tinyxml', nix_tinyxml),
   ('tinyxml2', nix_tinyxml2),
   ('tinyxxd', nix_tinyxxd),
+  ('titlecase', nix_titlecase),
   ('tk', nix_tk),
   ('tkinter', nix_tkinter),
   ('tl-expected', nix_tl_expected),
