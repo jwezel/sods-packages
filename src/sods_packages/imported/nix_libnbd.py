@@ -8,7 +8,7 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_fuse import nix_fuse
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_bash_completion import nix_bash_completion
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_libnbd = package(
   name='libnbd',
@@ -25,7 +25,7 @@ nix_libnbd = package(
     nix_fuse,
     nix_gnutls,
     nix_bash_completion,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Network Block Device client library in userspace',

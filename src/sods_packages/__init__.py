@@ -14471,16 +14471,23 @@ from sods_packages.imported.nix_libmusicbrainz import nix_libmusicbrainz
 from sods_packages.imported.nix_libmwaw import nix_libmwaw
 from sods_packages.imported.nix_libmypaint import nix_libmypaint
 from sods_packages.imported.nix_libmysofa import nix_libmysofa
+from sods_packages.imported.nix_libmysqlconnectorcpp import nix_libmysqlconnectorcpp
+from sods_packages.imported.nix_libnabo import nix_libnabo
 from sods_packages.imported.nix_libnacl import nix_libnacl
 from sods_packages.imported.nix_libnatpmp import nix_libnatpmp
+from sods_packages.imported.nix_libnats import nix_libnats
+from sods_packages.imported.nix_libnatspec import nix_libnatspec
 from sods_packages.imported.nix_libnbd import nix_libnbd
 from sods_packages.imported.nix_libndctl import nix_libndctl
 from sods_packages.imported.nix_libndp import nix_libndp
 from sods_packages.imported.nix_libndtypes import nix_libndtypes
+from sods_packages.imported.nix_libnest2d import nix_libnest2d
 from sods_packages.imported.nix_libnet import nix_libnet
+from sods_packages.imported.nix_libnetfilter_acct import nix_libnetfilter_acct
 from sods_packages.imported.nix_libnetfilter_conntrack import nix_libnetfilter_conntrack
 from sods_packages.imported.nix_libnetfilter_cthelper import nix_libnetfilter_cthelper
 from sods_packages.imported.nix_libnetfilter_cttimeout import nix_libnetfilter_cttimeout
+from sods_packages.imported.nix_libnetfilter_log import nix_libnetfilter_log
 from sods_packages.imported.nix_libnetfilter_queue import nix_libnetfilter_queue
 from sods_packages.imported.nix_libnfc import nix_libnfc
 from sods_packages.imported.nix_libnfc_nci import nix_libnfc_nci
@@ -15203,6 +15210,7 @@ from sods_packages.imported.nix_mypaint_brushes import nix_mypaint_brushes
 from sods_packages.imported.nix_mypy import nix_mypy
 from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
 from sods_packages.imported.nix_mypy_protobuf import nix_mypy_protobuf
+from sods_packages.imported.nix_mysql_client import nix_mysql_client
 from sods_packages.imported.nix_myst_parser import nix_myst_parser
 from sods_packages.imported.nix_mythes import nix_mythes
 from sods_packages.imported.nix_name_that_hash import nix_name_that_hash
@@ -32181,16 +32189,23 @@ PACKAGES: Map[str, Package] = Map([
   ('libmwaw', nix_libmwaw),
   ('libmypaint', nix_libmypaint),
   ('libmysofa', nix_libmysofa),
+  ('libmysqlconnectorcpp', nix_libmysqlconnectorcpp),
+  ('libnabo', nix_libnabo),
   ('libnacl', nix_libnacl),
   ('libnatpmp', nix_libnatpmp),
+  ('libnats', nix_libnats),
+  ('libnatspec', nix_libnatspec),
   ('libnbd', nix_libnbd),
   ('libndctl', nix_libndctl),
   ('libndp', nix_libndp),
   ('libndtypes', nix_libndtypes),
+  ('libnest2d', nix_libnest2d),
   ('libnet', nix_libnet),
+  ('libnetfilter_acct', nix_libnetfilter_acct),
   ('libnetfilter_conntrack', nix_libnetfilter_conntrack),
   ('libnetfilter_cthelper', nix_libnetfilter_cthelper),
   ('libnetfilter_cttimeout', nix_libnetfilter_cttimeout),
+  ('libnetfilter_log', nix_libnetfilter_log),
   ('libnetfilter_queue', nix_libnetfilter_queue),
   ('libnfc', nix_libnfc),
   ('libnfc-nci', nix_libnfc_nci),
@@ -32913,6 +32928,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mypy', nix_mypy),
   ('mypy-extensions', nix_mypy_extensions),
   ('mypy-protobuf', nix_mypy_protobuf),
+  ('mysql-client', nix_mysql_client),
   ('myst-parser', nix_myst_parser),
   ('mythes', nix_mythes),
   ('name-that-hash', nix_name_that_hash),

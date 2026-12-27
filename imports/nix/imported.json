@@ -88753,28 +88753,43 @@
     "variable": "nix_libmtp"
   },
   "libmusicbrainz": {
+    "aliases": [
+      "libmusicbrainz5"
+    ],
     "attr": "libmusicbrainz",
     "module": "nix_libmusicbrainz",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmusicbrainz"
   },
   "libmwaw": {
-    "attr": "dependency:/nix/store/hzlwznpxpnin6qcaxq0948rb137jd2ii-libmwaw-0.3.23.drv",
+    "attr": "libmwaw",
     "module": "nix_libmwaw",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmwaw"
   },
   "libmypaint": {
-    "attr": "dependency:/nix/store/103nf7qmb5qqzdfwzqj0jy9dkk32nlkf-libmypaint-1.6.1.drv",
+    "attr": "libmypaint",
     "module": "nix_libmypaint",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmypaint"
   },
   "libmysofa": {
-    "attr": "dependency:/nix/store/p182xl8ms9lxk57fhzhlgy0ydixg40dc-libmysofa-1.3.5.drv",
+    "attr": "libmysofa",
     "module": "nix_libmysofa",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmysofa"
+  },
+  "libmysqlconnectorcpp": {
+    "attr": "libmysqlconnectorcpp",
+    "module": "nix_libmysqlconnectorcpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmysqlconnectorcpp"
+  },
+  "libnabo": {
+    "attr": "libnabo",
+    "module": "nix_libnabo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libnabo"
   },
   "libnacl": {
     "attr": "dependency:/nix/store/298kb3yfbyrvvqwwpb69h07jcmjywqb9-python3.14-libnacl-2.1.0.drv",
@@ -88783,61 +88798,91 @@
     "variable": "nix_libnacl"
   },
   "libnatpmp": {
-    "attr": "dependency:/nix/store/xp5yww8axdblijd67ixdp3drqyaib0hm-libnatpmp-20230423.drv",
+    "attr": "libnatpmp",
     "module": "nix_libnatpmp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libnatpmp"
   },
+  "libnats": {
+    "attr": "libnats-c",
+    "module": "nix_libnats",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libnats"
+  },
+  "libnatspec": {
+    "attr": "libnatspec",
+    "module": "nix_libnatspec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libnatspec"
+  },
   "libnbd": {
-    "attr": "dependency:/nix/store/z56fb0a434r2h7yg5fzvcnw01i8cxvxh-libnbd-1.22.5.drv",
+    "attr": "libnbd",
     "module": "nix_libnbd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libnbd"
   },
   "libndctl": {
-    "attr": "dependency:/nix/store/3i0fdfgzwn5ah2vw9bw17z3d0sz8l05l-libndctl-83.drv",
+    "attr": "libndctl",
     "module": "nix_libndctl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libndctl"
   },
   "libndp": {
-    "attr": "dependency:/nix/store/fbfswq5k0jlcnhwbcnz96kichgng6a4a-libndp-1.9.drv",
+    "attr": "libndp",
     "module": "nix_libndp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libndp"
   },
   "libndtypes": {
-    "attr": "dependency:/nix/store/4qzvacybihj2zswkfkhkfaff8s4nnndi-libndtypes-0.2.0dev3-unstable-2019-07-30.drv",
+    "attr": "libndtypes",
     "module": "nix_libndtypes",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libndtypes"
   },
+  "libnest2d": {
+    "attr": "libnest2d",
+    "module": "nix_libnest2d",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libnest2d"
+  },
   "libnet": {
-    "attr": "dependency:/nix/store/gd3wikn7zrk758r1xjy7c1dmvyi85a81-libnet-1.3.drv",
+    "attr": "libnet",
     "module": "nix_libnet",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libnet"
   },
+  "libnetfilter_acct": {
+    "attr": "libnetfilter_acct",
+    "module": "nix_libnetfilter_acct",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libnetfilter_acct"
+  },
   "libnetfilter_conntrack": {
-    "attr": "dependency:/nix/store/5cv2jmipjbbqarsm8jhv166qhhcrzwqy-libnetfilter_conntrack-1.1.1.drv",
+    "attr": "libnetfilter_conntrack",
     "module": "nix_libnetfilter_conntrack",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libnetfilter_conntrack"
   },
   "libnetfilter_cthelper": {
-    "attr": "dependency:/nix/store/iviagmhwm8gzliwmii1q5yhmhf8w4s7c-libnetfilter_cthelper-1.0.1.drv",
+    "attr": "libnetfilter_cthelper",
     "module": "nix_libnetfilter_cthelper",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libnetfilter_cthelper"
   },
   "libnetfilter_cttimeout": {
-    "attr": "dependency:/nix/store/g2kzppxn3l5hv4f2a9wf0942y22xkyrc-libnetfilter_cttimeout-1.0.1.drv",
+    "attr": "libnetfilter_cttimeout",
     "module": "nix_libnetfilter_cttimeout",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libnetfilter_cttimeout"
   },
+  "libnetfilter_log": {
+    "attr": "libnetfilter_log",
+    "module": "nix_libnetfilter_log",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libnetfilter_log"
+  },
   "libnetfilter_queue": {
-    "attr": "dependency:/nix/store/8dcywhz2dmqwsdm4civ3xl1v623n8ln2-libnetfilter_queue-1.0.5.drv",
+    "attr": "libnetfilter_queue",
     "module": "nix_libnetfilter_queue",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libnetfilter_queue"
@@ -91642,6 +91687,12 @@
     "variable": "nix_marble"
   },
   "mariadb-connector-c": {
+    "aliases": [
+      "libmysqlclient",
+      "libmysqlclient_3_1",
+      "libmysqlclient_3_2",
+      "libmysqlclient_3_3"
+    ],
     "attr": "dependency:/nix/store/vkp0dl5hfdk0gh3xsx0iy1yrlf9k6rq9-mariadb-connector-c-3.3.5.drv",
     "module": "nix_mariadb_connector_c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -93260,6 +93311,12 @@
     "module": "nix_mypy_protobuf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mypy_protobuf"
+  },
+  "mysql-client": {
+    "attr": "dependency:/nix/store/sag6vaaqbys18bzb13dvlhqrfmdfvik3-mysql-client-8.4.11.drv",
+    "module": "nix_mysql_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mysql_client"
   },
   "myst-parser": {
     "attr": "dependency:/nix/store/5iy9yrqp90j4y8s5zdvshbm9nn88r921-python3.14-myst-parser-5.1.0-unstable-2026-07-12.drv",

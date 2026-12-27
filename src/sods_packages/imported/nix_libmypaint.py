@@ -8,7 +8,7 @@ from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_json_c import nix_json_c
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_intltool import nix_intltool
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_python3 import nix_python3
 
 nix_libmypaint = package(
@@ -28,7 +28,7 @@ nix_libmypaint = package(
     nix_json_c,
     nix_gettext,
     nix_intltool,
-    nix_glib_2_90_1,
+    nix_glib,
     nix_python3,
   ),
   impure_host_toolchain=True,
