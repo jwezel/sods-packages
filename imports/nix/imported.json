@@ -28723,6 +28723,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_boost"
   },
+  "boost-1.79.0": {
+    "attr": "dependency:/nix/store/yq3a8wnnxcymcga02v7baf5q3767min6-boost-1.79.0.drv",
+    "module": "nix_boost_1_79_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_boost_1_79_0"
+  },
   "boost-1.83.0": {
     "attr": "dependency:/nix/store/g80ck0124jzsspnnl5lkw9xzp4092np0-boost-1.83.0.drv",
     "module": "nix_boost_1_83_0",
@@ -28764,6 +28770,12 @@
     "module": "nix_boost_build",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_boost_build"
+  },
+  "boost-build-boost-1.79.0": {
+    "attr": "dependency:/nix/store/5klbksrj6s9w4330xqlbsi0vf0li0kwz-boost-build-boost-1.79.0.drv",
+    "module": "nix_boost_build_boost_1_79_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_boost_build_boost_1_79_0"
   },
   "boost-build-boost-1.83.0": {
     "attr": "dependency:/nix/store/s34cf531yi97n16s9hpzmrimd29ngd79-boost-build-boost-1.83.0.drv",
@@ -105225,6 +105237,42 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mollysocket"
   },
+  "molot-lite": {
+    "attr": "molot-lite",
+    "module": "nix_molot_lite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_molot_lite"
+  },
+  "molotov": {
+    "attr": "molotov",
+    "module": "nix_molotov",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_molotov"
+  },
+  "molsketch": {
+    "attr": "molsketch",
+    "module": "nix_molsketch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_molsketch"
+  },
+  "moltengamepad": {
+    "attr": "moltengamepad",
+    "module": "nix_moltengamepad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moltengamepad"
+  },
+  "mommy": {
+    "attr": "mommy",
+    "module": "nix_mommy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mommy"
+  },
+  "mona-sans": {
+    "attr": "mona-sans",
+    "module": "nix_mona_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mona_sans"
+  },
   "monad-control": {
     "attr": "dependency:/nix/store/izvxgm7i9x0sj4bvn2kzj6pwpkc0iy9l-monad-control-1.0.3.1.drv",
     "module": "nix_monad_control",
@@ -105273,11 +105321,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_monadlist"
   },
+  "monado": {
+    "attr": "monado",
+    "module": "nix_monado",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monado"
+  },
+  "monado-vulkan-layers": {
+    "attr": "monado-vulkan-layers",
+    "module": "nix_monado_vulkan_layers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monado_vulkan_layers"
+  },
   "monads-tf": {
     "attr": "dependency:/nix/store/bm617hj7g2mkbvryznw359p0yz0jnmcw-monads-tf-0.3.0.1.drv",
     "module": "nix_monads_tf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_monads_tf"
+  },
+  "monero-cli": {
+    "attr": "monero-cli",
+    "module": "nix_monero_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monero_cli"
+  },
+  "monero-gui": {
+    "attr": "monero-gui",
+    "module": "nix_monero_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monero_gui"
+  },
+  "monetdb": {
+    "attr": "monetdb",
+    "module": "nix_monetdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monetdb"
   },
   "money-manager-ex": {
     "attr": "mmex",
@@ -105285,11 +105363,68 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_money_manager_ex"
   },
+  "moneydance": {
+    "attr": "moneydance",
+    "module": "nix_moneydance",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moneydance"
+  },
+  "mongo-tools": {
+    "attr": "mongodb-tools",
+    "module": "nix_mongo_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mongo_tools"
+  },
+  "mongoaudit": {
+    "attr": "mongoaudit",
+    "module": "nix_mongoaudit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mongoaudit"
+  },
   "mongoc": {
-    "attr": "dependency:/nix/store/24fdsa459w7qcfiklynlclzd83xk624a-mongoc-1.30.9.drv",
+    "attr": "mongoc",
     "module": "nix_mongoc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mongoc"
+  },
+  "mongocxx": {
+    "attr": "mongocxx",
+    "module": "nix_mongocxx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mongocxx"
+  },
+  "mongodb": {
+    "aliases": [
+      "mongodb-7_0"
+    ],
+    "attr": "mongodb",
+    "module": "nix_mongodb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mongodb"
+  },
+  "mongodb-atlas-cli": {
+    "attr": "mongodb-atlas-cli",
+    "module": "nix_mongodb_atlas_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mongodb_atlas_cli"
+  },
+  "mongodb-ce": {
+    "attr": "mongodb-ce",
+    "module": "nix_mongodb_ce",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mongodb_ce"
+  },
+  "mongodb-cli": {
+    "attr": "mongodb-cli",
+    "module": "nix_mongodb_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mongodb_cli"
+  },
+  "mongodb-compass": {
+    "attr": "mongodb-compass",
+    "module": "nix_mongodb_compass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mongodb_compass"
   },
   "mongoengine": {
     "attr": "dependency:/nix/store/kvw2zwjiyc6418ibbbbjjh27qb7mlbga-python3.14-mongoengine-0.29.1.drv",
@@ -105302,6 +105437,12 @@
     "module": "nix_mongomock",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mongomock"
+  },
+  "mongoose": {
+    "attr": "mongoose",
+    "module": "nix_mongoose",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mongoose"
   },
   "monitoring-plugins": {
     "attr": "dependency:/nix/store/f8a93khv13fj7r4vrdvwlbq92nw765z3-monitoring-plugins-2.4.0.drv",
@@ -108080,6 +108221,12 @@
     "module": "nix_openvino",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openvino"
+  },
+  "openvr": {
+    "attr": "dependency:/nix/store/xg2bh15x7bav6gasv7sd9lsqif89h004-openvr-2.18.4.drv",
+    "module": "nix_openvr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvr"
   },
   "openxr-loader": {
     "attr": "dependency:/nix/store/nfycni1472yxnly2axh6irgfq8i93j7s-openxr-loader-1.1.65.drv",
@@ -113087,6 +113234,12 @@
     "module": "nix_random2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_random2"
+  },
+  "randomX": {
+    "attr": "dependency:/nix/store/405rj087iza3l6x0amrnsj3nrbqh9s1r-randomX-1.2.3.drv",
+    "module": "nix_randomX",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_randomX"
   },
   "randomconv": {
     "attr": "dependency:/nix/store/qmdhvdwvsgr32281b9j8gxnrmb7z7vhm-ocaml5.5.2-randomconv-0.2.0.drv",

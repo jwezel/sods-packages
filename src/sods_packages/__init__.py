@@ -4743,6 +4743,7 @@ from sods_packages.imported.nix_boolstuff import nix_boolstuff
 from sods_packages.imported.nix_boomerang import nix_boomerang
 from sods_packages.imported.nix_boops import nix_boops
 from sods_packages.imported.nix_boost import nix_boost
+from sods_packages.imported.nix_boost_1_79_0 import nix_boost_1_79_0
 from sods_packages.imported.nix_boost_1_83_0 import nix_boost_1_83_0
 from sods_packages.imported.nix_boost_1_86_0 import nix_boost_1_86_0
 from sods_packages.imported.nix_boost_1_88_0 import nix_boost_1_88_0
@@ -4750,6 +4751,7 @@ from sods_packages.imported.nix_boost_1_90_0 import nix_boost_1_90_0
 from sods_packages.imported.nix_boost_1_92_0 import nix_boost_1_92_0
 from sods_packages.imported.nix_boost_1_93_0 import nix_boost_1_93_0
 from sods_packages.imported.nix_boost_build import nix_boost_build
+from sods_packages.imported.nix_boost_build_boost_1_79_0 import nix_boost_build_boost_1_79_0
 from sods_packages.imported.nix_boost_build_boost_1_83_0 import nix_boost_build_boost_1_83_0
 from sods_packages.imported.nix_boost_build_boost_1_86_0 import nix_boost_build_boost_1_86_0
 from sods_packages.imported.nix_boost_build_boost_1_88_0 import nix_boost_build_boost_1_88_0
@@ -17118,6 +17120,12 @@ from sods_packages.imported.nix_molequeue import nix_molequeue
 from sods_packages.imported.nix_molly_brown import nix_molly_brown
 from sods_packages.imported.nix_molly_guard import nix_molly_guard
 from sods_packages.imported.nix_mollysocket import nix_mollysocket
+from sods_packages.imported.nix_molot_lite import nix_molot_lite
+from sods_packages.imported.nix_molotov import nix_molotov
+from sods_packages.imported.nix_molsketch import nix_molsketch
+from sods_packages.imported.nix_moltengamepad import nix_moltengamepad
+from sods_packages.imported.nix_mommy import nix_mommy
+from sods_packages.imported.nix_mona_sans import nix_mona_sans
 from sods_packages.imported.nix_monad_control import nix_monad_control
 from sods_packages.imported.nix_monad_logger import nix_monad_logger
 from sods_packages.imported.nix_monad_loops import nix_monad_loops
@@ -17126,11 +17134,26 @@ from sods_packages.imported.nix_monad_par_extras import nix_monad_par_extras
 from sods_packages.imported.nix_monad_parallel import nix_monad_parallel
 from sods_packages.imported.nix_monad_time import nix_monad_time
 from sods_packages.imported.nix_monadlist import nix_monadlist
+from sods_packages.imported.nix_monado import nix_monado
+from sods_packages.imported.nix_monado_vulkan_layers import nix_monado_vulkan_layers
 from sods_packages.imported.nix_monads_tf import nix_monads_tf
+from sods_packages.imported.nix_monero_cli import nix_monero_cli
+from sods_packages.imported.nix_monero_gui import nix_monero_gui
+from sods_packages.imported.nix_monetdb import nix_monetdb
 from sods_packages.imported.nix_money_manager_ex import nix_money_manager_ex
+from sods_packages.imported.nix_moneydance import nix_moneydance
+from sods_packages.imported.nix_mongo_tools import nix_mongo_tools
+from sods_packages.imported.nix_mongoaudit import nix_mongoaudit
 from sods_packages.imported.nix_mongoc import nix_mongoc
+from sods_packages.imported.nix_mongocxx import nix_mongocxx
+from sods_packages.imported.nix_mongodb import nix_mongodb
+from sods_packages.imported.nix_mongodb_atlas_cli import nix_mongodb_atlas_cli
+from sods_packages.imported.nix_mongodb_ce import nix_mongodb_ce
+from sods_packages.imported.nix_mongodb_cli import nix_mongodb_cli
+from sods_packages.imported.nix_mongodb_compass import nix_mongodb_compass
 from sods_packages.imported.nix_mongoengine import nix_mongoengine
 from sods_packages.imported.nix_mongomock import nix_mongomock
+from sods_packages.imported.nix_mongoose import nix_mongoose
 from sods_packages.imported.nix_monitoring_plugins import nix_monitoring_plugins
 from sods_packages.imported.nix_mono import nix_mono
 from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
@@ -17586,6 +17609,7 @@ from sods_packages.imported.nix_opentype_sanitizer import nix_opentype_sanitizer
 from sods_packages.imported.nix_openusd import nix_openusd
 from sods_packages.imported.nix_openvdb import nix_openvdb
 from sods_packages.imported.nix_openvino import nix_openvino
+from sods_packages.imported.nix_openvr import nix_openvr
 from sods_packages.imported.nix_openxr_loader import nix_openxr_loader
 from sods_packages.imported.nix_operational import nix_operational
 from sods_packages.imported.nix_opt_einsum import nix_opt_einsum
@@ -18419,6 +18443,7 @@ from sods_packages.imported.nix_random_bytestring import nix_random_bytestring
 from sods_packages.imported.nix_random_fu import nix_random_fu
 from sods_packages.imported.nix_random_shuffle import nix_random_shuffle
 from sods_packages.imported.nix_random2 import nix_random2
+from sods_packages.imported.nix_randomX import nix_randomX
 from sods_packages.imported.nix_randomconv import nix_randomconv
 from sods_packages.imported.nix_range_v3 import nix_range_v3
 from sods_packages.imported.nix_rapidcheck import nix_rapidcheck
@@ -24666,6 +24691,7 @@ PACKAGES: Map[str, Package] = Map([
   ('boomerang', nix_boomerang),
   ('boops', nix_boops),
   ('boost', nix_boost),
+  ('boost-1.79.0', nix_boost_1_79_0),
   ('boost-1.83.0', nix_boost_1_83_0),
   ('boost-1.86.0', nix_boost_1_86_0),
   ('boost-1.88.0', nix_boost_1_88_0),
@@ -24673,6 +24699,7 @@ PACKAGES: Map[str, Package] = Map([
   ('boost-1.92.0', nix_boost_1_92_0),
   ('boost-1.93.0', nix_boost_1_93_0),
   ('boost-build', nix_boost_build),
+  ('boost-build-boost-1.79.0', nix_boost_build_boost_1_79_0),
   ('boost-build-boost-1.83.0', nix_boost_build_boost_1_83_0),
   ('boost-build-boost-1.86.0', nix_boost_build_boost_1_86_0),
   ('boost-build-boost-1.88.0', nix_boost_build_boost_1_88_0),
@@ -37041,6 +37068,12 @@ PACKAGES: Map[str, Package] = Map([
   ('molly-brown', nix_molly_brown),
   ('molly-guard', nix_molly_guard),
   ('mollysocket', nix_mollysocket),
+  ('molot-lite', nix_molot_lite),
+  ('molotov', nix_molotov),
+  ('molsketch', nix_molsketch),
+  ('moltengamepad', nix_moltengamepad),
+  ('mommy', nix_mommy),
+  ('mona-sans', nix_mona_sans),
   ('monad-control', nix_monad_control),
   ('monad-logger', nix_monad_logger),
   ('monad-loops', nix_monad_loops),
@@ -37049,11 +37082,26 @@ PACKAGES: Map[str, Package] = Map([
   ('monad-parallel', nix_monad_parallel),
   ('monad-time', nix_monad_time),
   ('monadlist', nix_monadlist),
+  ('monado', nix_monado),
+  ('monado-vulkan-layers', nix_monado_vulkan_layers),
   ('monads-tf', nix_monads_tf),
+  ('monero-cli', nix_monero_cli),
+  ('monero-gui', nix_monero_gui),
+  ('monetdb', nix_monetdb),
   ('money-manager-ex', nix_money_manager_ex),
+  ('moneydance', nix_moneydance),
+  ('mongo-tools', nix_mongo_tools),
+  ('mongoaudit', nix_mongoaudit),
   ('mongoc', nix_mongoc),
+  ('mongocxx', nix_mongocxx),
+  ('mongodb', nix_mongodb),
+  ('mongodb-atlas-cli', nix_mongodb_atlas_cli),
+  ('mongodb-ce', nix_mongodb_ce),
+  ('mongodb-cli', nix_mongodb_cli),
+  ('mongodb-compass', nix_mongodb_compass),
   ('mongoengine', nix_mongoengine),
   ('mongomock', nix_mongomock),
+  ('mongoose', nix_mongoose),
   ('monitoring-plugins', nix_monitoring_plugins),
   ('mono', nix_mono),
   ('mono-traversable', nix_mono_traversable),
@@ -37509,6 +37557,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openusd', nix_openusd),
   ('openvdb', nix_openvdb),
   ('openvino', nix_openvino),
+  ('openvr', nix_openvr),
   ('openxr-loader', nix_openxr_loader),
   ('operational', nix_operational),
   ('opt-einsum', nix_opt_einsum),
@@ -38342,6 +38391,7 @@ PACKAGES: Map[str, Package] = Map([
   ('random-fu', nix_random_fu),
   ('random-shuffle', nix_random_shuffle),
   ('random2', nix_random2),
+  ('randomX', nix_randomX),
   ('randomconv', nix_randomconv),
   ('range-v3', nix_range_v3),
   ('rapidcheck', nix_rapidcheck),
