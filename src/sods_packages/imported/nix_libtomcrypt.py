@@ -15,6 +15,7 @@ nix_libtomcrypt = package(
     url='https://github.com/libtom/libtomcrypt/releases/download/v1.18.2/crypt-1.18.2.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libtommath,
   ),

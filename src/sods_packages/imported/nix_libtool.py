@@ -14,7 +14,7 @@ nix_libtool = package(
     name='libtool-2.6.2.tar.gz',
     sha256='1gxhz18pfc6dginayi8h524yn59jsxbsyi53mc7wfdg0kamb7b94',
     url='https://ftpmirror.gnu.org/libtool/libtool-2.6.2.tar.gz',
-    urls=('https://ftp.nluug.nl/pub/gnu/libtool/libtool-2.6.2.tar.gz', 'https://mirrors.kernel.org/gnu/libtool/libtool-2.6.2.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libtool/libtool-2.6.2.tar.gz', 'https://mirror.dogado.de/gnu/libtool/libtool-2.6.2.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libtool/libtool-2.6.2.tar.gz', 'https://ftp.gnu.org/pub/gnu/libtool/libtool-2.6.2.tar.gz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/libtool/libtool-2.6.2.tar.gz', 'https://mirrors.kernel.org/gnu/libtool/libtool-2.6.2.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libtool/libtool-2.6.2.tar.gz', 'https://mirror.dogado.de/gnu/libtool/libtool-2.6.2.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libtool/libtool-2.6.2.tar.gz', 'https://ftp.gnu.org/pub/gnu/libtool/libtool-2.6.2.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/libtool/libtool-2.6.2.tar.gz'),
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),

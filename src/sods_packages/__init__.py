@@ -14802,17 +14802,25 @@ from sods_packages.imported.nix_libtasn1 import nix_libtasn1
 from sods_packages.imported.nix_libtatsu import nix_libtatsu
 from sods_packages.imported.nix_libtelnet import nix_libtelnet
 from sods_packages.imported.nix_libtermkey import nix_libtermkey
+from sods_packages.imported.nix_libtexprintf import nix_libtexprintf
 from sods_packages.imported.nix_libthai import nix_libthai
 from sods_packages.imported.nix_libtheora import nix_libtheora
 from sods_packages.imported.nix_libthreadar import nix_libthreadar
+from sods_packages.imported.nix_libticables2 import nix_libticables2
+from sods_packages.imported.nix_libticalcs2 import nix_libticalcs2
+from sods_packages.imported.nix_libtickit import nix_libtickit
+from sods_packages.imported.nix_libticonv import nix_libticonv
 from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_libtifiles2 import nix_libtifiles2
 from sods_packages.imported.nix_libtiger import nix_libtiger
 from sods_packages.imported.nix_libtins import nix_libtins
 from sods_packages.imported.nix_libtirpc import nix_libtirpc
+from sods_packages.imported.nix_libtlsrpt import nix_libtlsrpt
 from sods_packages.imported.nix_libtomcrypt import nix_libtomcrypt
 from sods_packages.imported.nix_libtommath import nix_libtommath
 from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_libtorch import nix_libtorch
+from sods_packages.imported.nix_libtorrent_rakshasa import nix_libtorrent_rakshasa
 from sods_packages.imported.nix_libtorrent_rasterbar import nix_libtorrent_rasterbar
 from sods_packages.imported.nix_libtpms import nix_libtpms
 from sods_packages.imported.nix_libtrace import nix_libtrace
@@ -32674,17 +32682,25 @@ PACKAGES: Map[str, Package] = Map([
   ('libtatsu', nix_libtatsu),
   ('libtelnet', nix_libtelnet),
   ('libtermkey', nix_libtermkey),
+  ('libtexprintf', nix_libtexprintf),
   ('libthai', nix_libthai),
   ('libtheora', nix_libtheora),
   ('libthreadar', nix_libthreadar),
+  ('libticables2', nix_libticables2),
+  ('libticalcs2', nix_libticalcs2),
+  ('libtickit', nix_libtickit),
+  ('libticonv', nix_libticonv),
   ('libtiff', nix_libtiff),
+  ('libtifiles2', nix_libtifiles2),
   ('libtiger', nix_libtiger),
   ('libtins', nix_libtins),
   ('libtirpc', nix_libtirpc),
+  ('libtlsrpt', nix_libtlsrpt),
   ('libtomcrypt', nix_libtomcrypt),
   ('libtommath', nix_libtommath),
   ('libtool', nix_libtool),
   ('libtorch', nix_libtorch),
+  ('libtorrent-rakshasa', nix_libtorrent_rakshasa),
   ('libtorrent-rasterbar', nix_libtorrent_rasterbar),
   ('libtpms', nix_libtpms),
   ('libtrace', nix_libtrace),
