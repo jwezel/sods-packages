@@ -14275,19 +14275,28 @@ from sods_packages.imported.nix_libgrapheme import nix_libgrapheme
 from sods_packages.imported.nix_libgringotts import nix_libgringotts
 from sods_packages.imported.nix_libgsf import nix_libgsf
 from sods_packages.imported.nix_libgssglue import nix_libgssglue
+from sods_packages.imported.nix_libgtkflow3 import nix_libgtkflow3
+from sods_packages.imported.nix_libgtkflow4 import nix_libgtkflow4
 from sods_packages.imported.nix_libgtop import nix_libgtop
 from sods_packages.imported.nix_libgudev import nix_libgudev
 from sods_packages.imported.nix_libguestfs import nix_libguestfs
+from sods_packages.imported.nix_libguestfs_appliance import nix_libguestfs_appliance
+from sods_packages.imported.nix_libgumath import nix_libgumath
 from sods_packages.imported.nix_libguytools import nix_libguytools
 from sods_packages.imported.nix_libgweather import nix_libgweather
 from sods_packages.imported.nix_libgxps import nix_libgxps
 from sods_packages.imported.nix_libhandy import nix_libhandy
 from sods_packages.imported.nix_libhangul import nix_libhangul
 from sods_packages.imported.nix_libharu import nix_libharu
+from sods_packages.imported.nix_libhdhomerun import nix_libhdhomerun
 from sods_packages.imported.nix_libheif import nix_libheif
 from sods_packages.imported.nix_libhighscore import nix_libhighscore
+from sods_packages.imported.nix_libhomfly import nix_libhomfly
+from sods_packages.imported.nix_libhsts import nix_libhsts
 from sods_packages.imported.nix_libhttpserver import nix_libhttpserver
 from sods_packages.imported.nix_libhubbub import nix_libhubbub
+from sods_packages.imported.nix_libhugetlbfs import nix_libhugetlbfs
+from sods_packages.imported.nix_libhv import nix_libhv
 from sods_packages.imported.nix_libhwy import nix_libhwy
 from sods_packages.imported.nix_libhx import nix_libhx
 from sods_packages.imported.nix_libiberty import nix_libiberty
@@ -14401,6 +14410,7 @@ from sods_packages.imported.nix_libnatpmp import nix_libnatpmp
 from sods_packages.imported.nix_libnbd import nix_libnbd
 from sods_packages.imported.nix_libndctl import nix_libndctl
 from sods_packages.imported.nix_libndp import nix_libndp
+from sods_packages.imported.nix_libndtypes import nix_libndtypes
 from sods_packages.imported.nix_libnet import nix_libnet
 from sods_packages.imported.nix_libnetfilter_conntrack import nix_libnetfilter_conntrack
 from sods_packages.imported.nix_libnetfilter_cthelper import nix_libnetfilter_cthelper
@@ -14686,6 +14696,7 @@ from sods_packages.imported.nix_libxmlb import nix_libxmlb
 from sods_packages.imported.nix_libxmlxx5 import nix_libxmlxx5
 from sods_packages.imported.nix_libxmp import nix_libxmp
 from sods_packages.imported.nix_libxmu import nix_libxmu
+from sods_packages.imported.nix_libxnd import nix_libxnd
 from sods_packages.imported.nix_libxp import nix_libxp
 from sods_packages.imported.nix_libxpm import nix_libxpm
 from sods_packages.imported.nix_libxpresent import nix_libxpresent
@@ -31903,19 +31914,28 @@ PACKAGES: Map[str, Package] = Map([
   ('libgringotts', nix_libgringotts),
   ('libgsf', nix_libgsf),
   ('libgssglue', nix_libgssglue),
+  ('libgtkflow3', nix_libgtkflow3),
+  ('libgtkflow4', nix_libgtkflow4),
   ('libgtop', nix_libgtop),
   ('libgudev', nix_libgudev),
   ('libguestfs', nix_libguestfs),
+  ('libguestfs-appliance', nix_libguestfs_appliance),
+  ('libgumath', nix_libgumath),
   ('libguytools', nix_libguytools),
   ('libgweather', nix_libgweather),
   ('libgxps', nix_libgxps),
   ('libhandy', nix_libhandy),
   ('libhangul', nix_libhangul),
   ('libharu', nix_libharu),
+  ('libhdhomerun', nix_libhdhomerun),
   ('libheif', nix_libheif),
   ('libhighscore', nix_libhighscore),
+  ('libhomfly', nix_libhomfly),
+  ('libhsts', nix_libhsts),
   ('libhttpserver', nix_libhttpserver),
   ('libhubbub', nix_libhubbub),
+  ('libhugetlbfs', nix_libhugetlbfs),
+  ('libhv', nix_libhv),
   ('libhwy', nix_libhwy),
   ('libhx', nix_libhx),
   ('libiberty', nix_libiberty),
@@ -32029,6 +32049,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libnbd', nix_libnbd),
   ('libndctl', nix_libndctl),
   ('libndp', nix_libndp),
+  ('libndtypes', nix_libndtypes),
   ('libnet', nix_libnet),
   ('libnetfilter_conntrack', nix_libnetfilter_conntrack),
   ('libnetfilter_cthelper', nix_libnetfilter_cthelper),
@@ -32314,6 +32335,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libxmlxx5', nix_libxmlxx5),
   ('libxmp', nix_libxmp),
   ('libxmu', nix_libxmu),
+  ('libxnd', nix_libxnd),
   ('libxp', nix_libxp),
   ('libxpm', nix_libxpm),
   ('libxpresent', nix_libxpresent),

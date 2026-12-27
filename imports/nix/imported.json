@@ -87566,86 +87566,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgssglue"
   },
+  "libgtkflow3": {
+    "attr": "libgtkflow3",
+    "module": "nix_libgtkflow3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgtkflow3"
+  },
+  "libgtkflow4": {
+    "attr": "libgtkflow4",
+    "module": "nix_libgtkflow4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgtkflow4"
+  },
   "libgtop": {
-    "attr": "dependency:/nix/store/r28wjyxdfn32mkyrbr2hm1p06w539dsg-libgtop-2.41.3.drv",
+    "attr": "libgtop",
     "module": "nix_libgtop",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgtop"
   },
   "libgudev": {
-    "attr": "dependency:/nix/store/6ivmlzys7smk9ddx8d21yhrm2a8wchsw-libgudev-238.drv",
+    "attr": "libgudev",
     "module": "nix_libgudev",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgudev"
   },
   "libguestfs": {
-    "attr": "dependency:/nix/store/nlrmwmljl1d2gc3j7lb72x83vih7pfvs-libguestfs-1.56.2.drv",
+    "aliases": [
+      "libguestfs-with-appliance"
+    ],
+    "attr": "libguestfs",
     "module": "nix_libguestfs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libguestfs"
   },
+  "libguestfs-appliance": {
+    "attr": "libguestfs-appliance",
+    "module": "nix_libguestfs_appliance",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libguestfs_appliance"
+  },
+  "libgumath": {
+    "attr": "libgumath",
+    "module": "nix_libgumath",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgumath"
+  },
   "libguytools": {
-    "attr": "dependency:/nix/store/8m1id1fqs8229za45c549dfqci4fxcb1-libguytools-2.1.0.drv",
+    "attr": "libguytools",
     "module": "nix_libguytools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libguytools"
   },
   "libgweather": {
-    "attr": "dependency:/nix/store/nmgln8bx5w85c7kkljxikrpf19q523vx-libgweather-4.6.0.drv",
+    "attr": "libgweather",
     "module": "nix_libgweather",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgweather"
   },
   "libgxps": {
-    "attr": "dependency:/nix/store/x1xb1fgnh61w8vhwkn5w9ll2zzlcb4xp-libgxps-0.3.2.drv",
+    "attr": "libgxps",
     "module": "nix_libgxps",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgxps"
   },
   "libhandy": {
-    "attr": "dependency:/nix/store/gjg0zsmh3ny9g1fas963pfmhabvyfc38-libhandy-1.8.3.drv",
+    "aliases": [
+      "libhandy_0"
+    ],
+    "attr": "libhandy",
     "module": "nix_libhandy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libhandy"
   },
   "libhangul": {
-    "attr": "dependency:/nix/store/xrp9l6hlzw3xs957si0vzfij1wry1nll-libhangul-0.2.0.drv",
+    "attr": "libhangul",
     "module": "nix_libhangul",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libhangul"
   },
   "libharu": {
-    "attr": "dependency:/nix/store/q2z9f7iyyqpbnn4rzslfqgsss74pcr64-libharu-2.4.6.drv",
+    "attr": "libharu",
     "module": "nix_libharu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libharu"
   },
+  "libhdhomerun": {
+    "attr": "libhdhomerun",
+    "module": "nix_libhdhomerun",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libhdhomerun"
+  },
   "libheif": {
-    "attr": "dependency:/nix/store/ydrlk2fi4n265vq9wvak8yiq7gd9cqqp-libheif-1.23.7.drv",
+    "attr": "libheif",
     "module": "nix_libheif",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libheif"
   },
   "libhighscore": {
-    "attr": "dependency:/nix/store/m05af2n191hqd3b44mim5zqr01s0xla7-libhighscore-0-unstable-2026-04-01.drv",
+    "attr": "libhighscore",
     "module": "nix_libhighscore",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libhighscore"
   },
+  "libhomfly": {
+    "attr": "libhomfly",
+    "module": "nix_libhomfly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libhomfly"
+  },
+  "libhsts": {
+    "attr": "libhsts",
+    "module": "nix_libhsts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libhsts"
+  },
   "libhttpserver": {
-    "attr": "dependency:/nix/store/bwvk55yqhhkr7lj24gp638jbd4h4qjl0-libhttpserver-2.0.1.drv",
+    "attr": "libhttpserver",
     "module": "nix_libhttpserver",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libhttpserver"
   },
   "libhubbub": {
-    "attr": "dependency:/nix/store/3vvhikrpb1iyaglyb2h01qnnjq6yl4sf-libhubbub-0.3.8.drv",
+    "attr": "libhubbub",
     "module": "nix_libhubbub",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libhubbub"
   },
+  "libhugetlbfs": {
+    "attr": "libhugetlbfs",
+    "module": "nix_libhugetlbfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libhugetlbfs"
+  },
+  "libhv": {
+    "attr": "libhv",
+    "module": "nix_libhv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libhv"
+  },
   "libhwy": {
-    "attr": "dependency:/nix/store/7xxfj2h2d0j4axly2radmf92a8ap44ai-libhwy-1.4.0.drv",
+    "attr": "libhwy",
     "module": "nix_libhwy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libhwy"
@@ -88333,6 +88393,12 @@
     "module": "nix_libndp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libndp"
+  },
+  "libndtypes": {
+    "attr": "dependency:/nix/store/4qzvacybihj2zswkfkhkfaff8s4nnndi-libndtypes-0.2.0dev3-unstable-2019-07-30.drv",
+    "module": "nix_libndtypes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libndtypes"
   },
   "libnet": {
     "attr": "dependency:/nix/store/gd3wikn7zrk758r1xjy7c1dmvyi85a81-libnet-1.3.drv",
@@ -90088,6 +90154,12 @@
     "module": "nix_libxmu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxmu"
+  },
+  "libxnd": {
+    "attr": "dependency:/nix/store/1y33igygn5pwzg8rg14nrvpmzlyajchw-libxnd-0.2.0-unstable-2023-11-17.drv",
+    "module": "nix_libxnd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libxnd"
   },
   "libxp": {
     "aliases": [

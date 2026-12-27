@@ -9,9 +9,7 @@ from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_umockdev import nix_umockdev
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_glib import nix_glib
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_vala import nix_vala
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libgudev = package(
   name='libgudev',
@@ -29,9 +27,7 @@ nix_libgudev = package(
     nix_umockdev,
     nix_systemd_minimal_libs,
     nix_glib,
-    nix_meson,
     nix_vala,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Library that provides GObject bindings for libudev',

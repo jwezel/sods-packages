@@ -8,7 +8,6 @@ from sods_packages.imported.nix_dav1d import nix_dav1d
 from sods_packages.imported.nix_rav1e import nix_rav1e
 from sods_packages.imported.nix_libde265 import nix_libde265
 from sods_packages.imported.nix_x265 import nix_x265
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_libaom import nix_libaom
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
@@ -31,7 +30,6 @@ nix_libheif = package(
     nix_rav1e,
     nix_libde265,
     nix_x265,
-    nix_cmake,
     nix_libaom,
     nix_libpng_apng,
     nix_gdk_pixbuf,
