@@ -16,6 +16,7 @@ nix_libiptcdata = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='Library for reading and writing the IPTC metadata in images and other files',
   home_page='https://github.com/ianw/libiptcdata',

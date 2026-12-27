@@ -7,10 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libwacom import nix_libwacom
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_mtdev import nix_mtdev
-from sods_packages.imported.nix_lua import nix_lua
-from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_lua_5_4_9 import nix_lua_5_4_9
 from sods_packages.imported.nix_libevdev import nix_libevdev
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libinput = package(
   name='libinput',
@@ -28,10 +26,8 @@ nix_libinput = package(
     nix_libwacom,
     nix_systemd_minimal_libs,
     nix_mtdev,
-    nix_lua,
-    nix_meson,
+    nix_lua_5_4_9,
     nix_libevdev,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Handles input devices in Wayland compositors and provides a generic X.Org input driver',

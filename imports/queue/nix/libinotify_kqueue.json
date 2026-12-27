@@ -1,0 +1,117 @@
+{
+  "attr": "libinotify-kqueue",
+  "error": "libinotify-kqueue: not available on the import host platform (Nixpkgs platforms: aarch64-darwin, i686-freebsd, x86_64-freebsd, aarch64-freebsd, aarch64-netbsd, armv6l-netbsd, armv7a-netbsd, armv7l-netbsd, i686-netbsd, m68k-netbsd, mipsel-netbsd, powerpc-netbsd, riscv32-netbsd, riscv64-netbsd, x86_64-netbsd, i686-openbsd, x86_64-openbsd)",
+  "metadata": {
+    "attr": "libinotify-kqueue",
+    "availableOnHost": false,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/hx62bm5z498jcr0qdbicqz867n5xrwh5-libinotify-kqueue-20240724.drv": {
+        "attr": "libinotify-kqueue",
+        "availableOnHost": false,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Inotify shim for macOS and BSD",
+        "doCheck": false,
+        "drvPath": "/nix/store/hx62bm5z498jcr0qdbicqz867n5xrwh5-libinotify-kqueue-20240724.drv",
+        "homepage": "https://github.com/libinotify-kqueue/libinotify-kqueue",
+        "license": "MIT",
+        "name": "libinotify-kqueue-20240724",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "aarch64-darwin",
+          "i686-freebsd",
+          "x86_64-freebsd",
+          "aarch64-freebsd",
+          "aarch64-netbsd",
+          "armv6l-netbsd",
+          "armv7a-netbsd",
+          "armv7l-netbsd",
+          "i686-netbsd",
+          "m68k-netbsd",
+          "mipsel-netbsd",
+          "powerpc-netbsd",
+          "riscv32-netbsd",
+          "riscv64-netbsd",
+          "x86_64-netbsd",
+          "i686-openbsd",
+          "x86_64-openbsd"
+        ],
+        "pname": "libinotify-kqueue",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://github.com/libinotify-kqueue/libinotify-kqueue/archive/20240724.tar.gz",
+            "https://github.com/libinotify-kqueue/libinotify-kqueue/archive/20240724.tar.gz"
+          ],
+          "rev": "20240724",
+          "sha256": "sha256-m59GWrx5C+JXDbhVdKx+SNSn8wwIKyW+KlXabNi17A0=",
+          "submodules": false,
+          "url": "https://github.com/libinotify-kqueue/libinotify-kqueue/archive/20240724.tar.gz",
+          "urls": [
+            "https://github.com/libinotify-kqueue/libinotify-kqueue/archive/20240724.tar.gz"
+          ]
+        },
+        "sourceReason": null,
+        "sourceRoot": "",
+        "version": "20240724"
+      }
+    },
+    "description": "Inotify shim for macOS and BSD",
+    "doCheck": false,
+    "drvPath": "/nix/store/hx62bm5z498jcr0qdbicqz867n5xrwh5-libinotify-kqueue-20240724.drv",
+    "homepage": "https://github.com/libinotify-kqueue/libinotify-kqueue",
+    "license": "MIT",
+    "name": "libinotify-kqueue-20240724",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "aarch64-darwin",
+      "i686-freebsd",
+      "x86_64-freebsd",
+      "aarch64-freebsd",
+      "aarch64-netbsd",
+      "armv6l-netbsd",
+      "armv7a-netbsd",
+      "armv7l-netbsd",
+      "i686-netbsd",
+      "m68k-netbsd",
+      "mipsel-netbsd",
+      "powerpc-netbsd",
+      "riscv32-netbsd",
+      "riscv64-netbsd",
+      "x86_64-netbsd",
+      "i686-openbsd",
+      "x86_64-openbsd"
+    ],
+    "pname": "libinotify-kqueue",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "resolvedUrls": [
+        "https://github.com/libinotify-kqueue/libinotify-kqueue/archive/20240724.tar.gz",
+        "https://github.com/libinotify-kqueue/libinotify-kqueue/archive/20240724.tar.gz"
+      ],
+      "rev": "20240724",
+      "sha256": "sha256-m59GWrx5C+JXDbhVdKx+SNSn8wwIKyW+KlXabNi17A0=",
+      "submodules": false,
+      "url": "https://github.com/libinotify-kqueue/libinotify-kqueue/archive/20240724.tar.gz",
+      "urls": [
+        "https://github.com/libinotify-kqueue/libinotify-kqueue/archive/20240724.tar.gz"
+      ]
+    },
+    "sourceReason": null,
+    "sourceRoot": "",
+    "version": "20240724"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}

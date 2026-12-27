@@ -4,10 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
-from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
-from sods_packages.imported.nix_json_glib import nix_json_glib
-from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_libipuz = package(
   name='libipuz',
@@ -20,12 +16,6 @@ nix_libipuz = package(
     directory=True,
   ),
   build_system=cargo_build_system,
-  inputs=(
-    nix_gobject_introspection_wrapped,
-    nix_gi_docgen,
-    nix_json_glib,
-    nix_cargo,
-  ),
   impure_host_toolchain=True,
   synopsis='Library for parsing .ipuz puzzle files',
   home_page='https://gitlab.gnome.org/jrb/libipuz',

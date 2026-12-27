@@ -7,7 +7,6 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_libdaemon import nix_libdaemon
 from sods_packages.imported.nix_gss import nix_gss
-from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_libidn import nix_libidn
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_glib import nix_glib
@@ -32,7 +31,6 @@ nix_libinfinity = package(
     nix_gobject_introspection_wrapped,
     nix_libdaemon,
     nix_gss,
-    nix_gtk_3,
     nix_libidn,
     nix_gnutls,
     nix_glib,

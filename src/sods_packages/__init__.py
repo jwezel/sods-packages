@@ -14325,16 +14325,25 @@ from sods_packages.imported.nix_libimobiledevice import nix_libimobiledevice
 from sods_packages.imported.nix_libimobiledevice_glue import nix_libimobiledevice_glue
 from sods_packages.imported.nix_libindicator import nix_libindicator
 from sods_packages.imported.nix_libinfinity import nix_libinfinity
+from sods_packages.imported.nix_libinjection import nix_libinjection
 from sods_packages.imported.nix_libinklevel import nix_libinklevel
 from sods_packages.imported.nix_libinput import nix_libinput
+from sods_packages.imported.nix_libinput_gestures import nix_libinput_gestures
+from sods_packages.imported.nix_libinsane import nix_libinsane
+from sods_packages.imported.nix_libinstpatch import nix_libinstpatch
 from sods_packages.imported.nix_libintl_perl import nix_libintl_perl
+from sods_packages.imported.nix_libiodbc import nix_libiodbc
+from sods_packages.imported.nix_libipfix import nix_libipfix
 from sods_packages.imported.nix_libipt import nix_libipt
 from sods_packages.imported.nix_libiptcdata import nix_libiptcdata
 from sods_packages.imported.nix_libipuz import nix_libipuz
 from sods_packages.imported.nix_libirc import nix_libirc
+from sods_packages.imported.nix_libircclient import nix_libircclient
 from sods_packages.imported.nix_libirecovery import nix_libirecovery
 from sods_packages.imported.nix_libiscsi import nix_libiscsi
+from sods_packages.imported.nix_libisds import nix_libisds
 from sods_packages.imported.nix_libisoburn import nix_libisoburn
+from sods_packages.imported.nix_libisocodes import nix_libisocodes
 from sods_packages.imported.nix_libisofs import nix_libisofs
 from sods_packages.imported.nix_libite import nix_libite
 from sods_packages.imported.nix_libitl import nix_libitl
@@ -31970,16 +31979,25 @@ PACKAGES: Map[str, Package] = Map([
   ('libimobiledevice-glue', nix_libimobiledevice_glue),
   ('libindicator', nix_libindicator),
   ('libinfinity', nix_libinfinity),
+  ('libinjection', nix_libinjection),
   ('libinklevel', nix_libinklevel),
   ('libinput', nix_libinput),
+  ('libinput-gestures', nix_libinput_gestures),
+  ('libinsane', nix_libinsane),
+  ('libinstpatch', nix_libinstpatch),
   ('libintl-perl', nix_libintl_perl),
+  ('libiodbc', nix_libiodbc),
+  ('libipfix', nix_libipfix),
   ('libipt', nix_libipt),
   ('libiptcdata', nix_libiptcdata),
   ('libipuz', nix_libipuz),
   ('libirc', nix_libirc),
+  ('libircclient', nix_libircclient),
   ('libirecovery', nix_libirecovery),
   ('libiscsi', nix_libiscsi),
+  ('libisds', nix_libisds),
   ('libisoburn', nix_libisoburn),
+  ('libisocodes', nix_libisocodes),
   ('libisofs', nix_libisofs),
   ('libite', nix_libite),
   ('libitl', nix_libitl),
