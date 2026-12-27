@@ -4,7 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_protobuf_25_9 import nix_protobuf_25_9
 from sods_packages.imported.nix_protobuf_c import nix_protobuf_c
 from sods_packages.imported.nix_openssl import nix_openssl
 
@@ -20,7 +20,7 @@ nix_libomemo_c = package(
   ),
   build_system=meson_build_system,
   inputs=(
-    nix_protobuf,
+    nix_protobuf_25_9,
     nix_protobuf_c,
     nix_openssl,
   ),

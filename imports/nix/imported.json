@@ -89130,67 +89130,145 @@
     "variable": "nix_libodb"
   },
   "libodb-sqlite": {
-    "attr": "dependency:/nix/store/iyc0w51r1bkxn5005vwrzr7avz21448c-libodb-sqlite-2.5.0.drv",
+    "attr": "libodb-sqlite",
     "module": "nix_libodb_sqlite",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libodb_sqlite"
   },
   "libodfgen": {
-    "attr": "dependency:/nix/store/diynfx4wzmz2hvfvnh5jkwk6axgmksk6-libodfgen-0.1.8.drv",
+    "attr": "libodfgen",
     "module": "nix_libodfgen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libodfgen"
   },
+  "libofa": {
+    "attr": "libofa",
+    "module": "nix_libofa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libofa"
+  },
   "libofx": {
-    "attr": "dependency:/nix/store/wfnkv1k5dbmn3lm8ar11mxraimpb6cps-libofx-0.10.9.drv",
+    "attr": "libofx",
     "module": "nix_libofx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libofx"
   },
   "libogg": {
-    "attr": "dependency:/nix/store/iq3x20x3zav1kli90lm9vcagh73k76p0-libogg-1.3.6.drv",
+    "attr": "libogg",
     "module": "nix_libogg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libogg"
   },
+  "liboggz": {
+    "attr": "liboggz",
+    "module": "nix_liboggz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liboggz"
+  },
   "liboil": {
-    "attr": "dependency:/nix/store/acd8761jnz9fs83c428f4zpzn9hlms54-liboil-0.3.17.drv",
+    "attr": "liboil",
     "module": "nix_liboil",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_liboil"
   },
   "libomemo-c": {
-    "attr": "dependency:/nix/store/v5d0vaqylqqnv74ncsh65z7qnfr9a4q0-libomemo-c-0.5.1.drv",
+    "attr": "libomemo-c",
     "module": "nix_libomemo_c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libomemo_c"
   },
+  "libopaque": {
+    "attr": "libopaque",
+    "module": "nix_libopaque",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libopaque"
+  },
+  "libopenaptx": {
+    "attr": "libopenaptx",
+    "module": "nix_libopenaptx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libopenaptx"
+  },
+  "libopenglrecorder": {
+    "attr": "libopenglrecorder",
+    "module": "nix_libopenglrecorder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libopenglrecorder"
+  },
   "libopenmpt": {
-    "attr": "dependency:/nix/store/9bgcgl4ljhi1h3q78c3ly74iz1389hs4-libopenmpt-0.8.10.drv",
+    "attr": "libopenmpt",
     "module": "nix_libopenmpt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libopenmpt"
   },
+  "libopenmpt-modplug": {
+    "attr": "libopenmpt-modplug",
+    "module": "nix_libopenmpt_modplug",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libopenmpt_modplug"
+  },
+  "libopenraw": {
+    "attr": "libopenraw",
+    "module": "nix_libopenraw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libopenraw"
+  },
+  "libopenshot": {
+    "attr": "libopenshot",
+    "module": "nix_libopenshot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libopenshot"
+  },
+  "libopenshot-audio": {
+    "attr": "libopenshot-audio",
+    "module": "nix_libopenshot_audio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libopenshot_audio"
+  },
+  "libopensmtpd": {
+    "attr": "libopensmtpd",
+    "module": "nix_libopensmtpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libopensmtpd"
+  },
   "liboping": {
-    "attr": "dependency:/nix/store/gc6qzgxdxh97jc3l1nndlmb02kqj866a-liboping-1.10.0.drv",
+    "attr": "liboping",
     "module": "nix_liboping",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_liboping"
   },
+  "liboprf": {
+    "attr": "liboprf",
+    "module": "nix_liboprf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liboprf"
+  },
   "libopus": {
-    "attr": "dependency:/nix/store/8gib281rb2z7mgs3yavksbm0ysrh5i50-libopus-1.6.1.drv",
+    "attr": "libopus",
     "module": "nix_libopus",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libopus"
   },
+  "libopusenc": {
+    "attr": "libopusenc",
+    "module": "nix_libopusenc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libopusenc"
+  },
   "liboqs": {
-    "attr": "dependency:/nix/store/0gp6g4yv1w7y9mh0shf6imw3w206d0aw-liboqs-0.16.0.drv",
+    "attr": "liboqs",
     "module": "nix_liboqs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_liboqs"
   },
+  "liborbispkg-pkgtool": {
+    "attr": "liborbispkg-pkgtool",
+    "module": "nix_liborbispkg_pkgtool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liborbispkg_pkgtool"
+  },
   "liborcus": {
-    "attr": "dependency:/nix/store/a3chg0vw9qa2cyqghmksfhlr24g4x8yd-liborcus-0.21.0.drv",
+    "attr": "liborcus",
     "module": "nix_liborcus",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_liborcus"
@@ -98005,6 +98083,12 @@
     "module": "nix_protobuf_21_12",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protobuf_21_12"
+  },
+  "protobuf-25.9": {
+    "attr": "dependency:/nix/store/7nndhc8vdcw29rzdnivrfb923z37p0hk-protobuf-25.9.drv",
+    "module": "nix_protobuf_25_9",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protobuf_25_9"
   },
   "protobuf-36.2": {
     "attr": "dependency:/nix/store/8nvmq18pgkrxgs26v5yaqvv6m62lra3m-protobuf-36.2.drv",

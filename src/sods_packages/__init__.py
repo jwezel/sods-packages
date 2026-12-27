@@ -14525,14 +14525,27 @@ from sods_packages.imported.nix_liboauth import nix_liboauth
 from sods_packages.imported.nix_libodb import nix_libodb
 from sods_packages.imported.nix_libodb_sqlite import nix_libodb_sqlite
 from sods_packages.imported.nix_libodfgen import nix_libodfgen
+from sods_packages.imported.nix_libofa import nix_libofa
 from sods_packages.imported.nix_libofx import nix_libofx
 from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_liboggz import nix_liboggz
 from sods_packages.imported.nix_liboil import nix_liboil
 from sods_packages.imported.nix_libomemo_c import nix_libomemo_c
+from sods_packages.imported.nix_libopaque import nix_libopaque
+from sods_packages.imported.nix_libopenaptx import nix_libopenaptx
+from sods_packages.imported.nix_libopenglrecorder import nix_libopenglrecorder
 from sods_packages.imported.nix_libopenmpt import nix_libopenmpt
+from sods_packages.imported.nix_libopenmpt_modplug import nix_libopenmpt_modplug
+from sods_packages.imported.nix_libopenraw import nix_libopenraw
+from sods_packages.imported.nix_libopenshot import nix_libopenshot
+from sods_packages.imported.nix_libopenshot_audio import nix_libopenshot_audio
+from sods_packages.imported.nix_libopensmtpd import nix_libopensmtpd
 from sods_packages.imported.nix_liboping import nix_liboping
+from sods_packages.imported.nix_liboprf import nix_liboprf
 from sods_packages.imported.nix_libopus import nix_libopus
+from sods_packages.imported.nix_libopusenc import nix_libopusenc
 from sods_packages.imported.nix_liboqs import nix_liboqs
+from sods_packages.imported.nix_liborbispkg_pkgtool import nix_liborbispkg_pkgtool
 from sods_packages.imported.nix_liborcus import nix_liborcus
 from sods_packages.imported.nix_libosinfo import nix_libosinfo
 from sods_packages.imported.nix_libosip2 import nix_libosip2
@@ -15978,6 +15991,7 @@ from sods_packages.imported.nix_properties_cpp import nix_properties_cpp
 from sods_packages.imported.nix_proto_plus import nix_proto_plus
 from sods_packages.imported.nix_protobuf import nix_protobuf
 from sods_packages.imported.nix_protobuf_21_12 import nix_protobuf_21_12
+from sods_packages.imported.nix_protobuf_25_9 import nix_protobuf_25_9
 from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
 from sods_packages.imported.nix_protobuf_7_36_2 import nix_protobuf_7_36_2
 from sods_packages.imported.nix_protobuf_c import nix_protobuf_c
@@ -32258,14 +32272,27 @@ PACKAGES: Map[str, Package] = Map([
   ('libodb', nix_libodb),
   ('libodb-sqlite', nix_libodb_sqlite),
   ('libodfgen', nix_libodfgen),
+  ('libofa', nix_libofa),
   ('libofx', nix_libofx),
   ('libogg', nix_libogg),
+  ('liboggz', nix_liboggz),
   ('liboil', nix_liboil),
   ('libomemo-c', nix_libomemo_c),
+  ('libopaque', nix_libopaque),
+  ('libopenaptx', nix_libopenaptx),
+  ('libopenglrecorder', nix_libopenglrecorder),
   ('libopenmpt', nix_libopenmpt),
+  ('libopenmpt-modplug', nix_libopenmpt_modplug),
+  ('libopenraw', nix_libopenraw),
+  ('libopenshot', nix_libopenshot),
+  ('libopenshot-audio', nix_libopenshot_audio),
+  ('libopensmtpd', nix_libopensmtpd),
   ('liboping', nix_liboping),
+  ('liboprf', nix_liboprf),
   ('libopus', nix_libopus),
+  ('libopusenc', nix_libopusenc),
   ('liboqs', nix_liboqs),
+  ('liborbispkg-pkgtool', nix_liborbispkg_pkgtool),
   ('liborcus', nix_liborcus),
   ('libosinfo', nix_libosinfo),
   ('libosip2', nix_libosip2),
@@ -33711,6 +33738,7 @@ PACKAGES: Map[str, Package] = Map([
   ('proto-plus', nix_proto_plus),
   ('protobuf', nix_protobuf),
   ('protobuf-21.12', nix_protobuf_21_12),
+  ('protobuf-25.9', nix_protobuf_25_9),
   ('protobuf-36.2', nix_protobuf_36_2),
   ('protobuf-7.36.2', nix_protobuf_7_36_2),
   ('protobuf-c', nix_protobuf_c),
