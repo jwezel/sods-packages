@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "makeDBusConf",
   "error": "dbus-1: missing source metadata",
+  "last_triage_at": "2026-12-27T15:26:04Z",
+  "last_triage_error": "makeDBusConf (pkgs/by-name/ma/makeDBusConf/package.nix) is a source-less runCommand derivation named dbus-1: it has no src, no wrapper/sibling source, and no upstream URL or hash of its own. It only runs xsltproc over the dbus package's share/dbus-1/system.conf and session.conf using Nixpkgs-local make-system-conf.xsl and make-session-conf.xsl templates to generate config files, so the importer still reports 'missing source metadata' and there is no fetchable upstream source to package.",
   "metadata": {
     "attr": "dbus-1",
     "availableOnHost": true,
@@ -15061,5 +15064,5 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
