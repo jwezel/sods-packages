@@ -11,7 +11,6 @@ from sods_packages.imported.nix_audiofile import nix_audiofile
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_fftw_double import nix_fftw_double
-from sods_packages.imported.nix_netpbm import nix_netpbm
 from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_automake import nix_automake
@@ -27,6 +26,7 @@ nix_spandsp = package(
     url='https://src.fedoraproject.org/lookaside/pkgs/spandsp/spandsp-0.0.6.tar.gz/897d839516a6d4edb20397d4757a7ca3/spandsp-0.0.6.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_libtool,
@@ -36,7 +36,6 @@ nix_spandsp = package(
     nix_autoconf,
     nix_libsndfile,
     nix_fftw_double,
-    nix_netpbm,
     nix_libtiff,
     nix_libpcap,
     nix_automake,

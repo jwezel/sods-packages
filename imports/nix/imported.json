@@ -29053,6 +29053,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_caelestia_cli"
   },
+  "caelestia-extras": {
+    "attr": "dependency:/nix/store/pdy7p30wm942h1m7661awf81b35yqraz-caelestia-extras.drv",
+    "module": "nix_caelestia_extras",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_caelestia_extras"
+  },
+  "caelestia-m3shapes": {
+    "attr": "dependency:/nix/store/j7yyvgmd21pyxj0v8rdv1qzcbb1scajc-caelestia-m3shapes.drv",
+    "module": "nix_caelestia_m3shapes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_caelestia_m3shapes"
+  },
+  "caelestia-qml-plugin": {
+    "attr": "dependency:/nix/store/y6md1s9162q5fm1fxkbcp4bwj74wipn6-caelestia-qml-plugin.drv",
+    "module": "nix_caelestia_qml_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_caelestia_qml_plugin"
+  },
+  "caelestia-shell": {
+    "attr": "caelestia-shell",
+    "module": "nix_caelestia_shell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_caelestia_shell"
+  },
   "caeml": {
     "attr": "caeml",
     "module": "nix_caeml",
@@ -101347,6 +101371,12 @@
     "module": "nix_quickmem",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_quickmem"
+  },
+  "quickshell": {
+    "attr": "dependency:/nix/store/qn2sxckfzm533dfp0zwbj7nr3fywjdas-quickshell-0.3.2.drv",
+    "module": "nix_quickshell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quickshell"
   },
   "quilt": {
     "attr": "dependency:/nix/store/306fwdjby1vyz0if8p2q8q440ws52qih-quilt-0.69.drv",

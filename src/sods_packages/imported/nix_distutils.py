@@ -4,18 +4,11 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_pyfakefs import nix_pyfakefs
 from sods_packages.imported.nix_packaging import nix_packaging
 from sods_packages.imported.nix_jaraco_collections import nix_jaraco_collections
-from sods.pkgs import zlib
-from sods_packages.imported.nix_jaraco_envs import nix_jaraco_envs
-from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
-from sods_packages.imported.nix_jaraco_path import nix_jaraco_path
 from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_more_itertools import nix_more_itertools
-from sods_packages.imported.nix_path import nix_path
-from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_python3 import nix_python3
 
 nix_distutils = package(
@@ -31,18 +24,11 @@ nix_distutils = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   inputs=(
-    nix_pyfakefs,
     nix_packaging,
     nix_jaraco_collections,
-    zlib,
-    nix_jaraco_envs,
-    nix_jaraco_text,
-    nix_jaraco_path,
     nix_jaraco_functools,
     nix_setuptools_scm,
     nix_more_itertools,
-    nix_path,
-    nix_docutils,
     nix_python3,
   ),
   impure_host_toolchain=True,

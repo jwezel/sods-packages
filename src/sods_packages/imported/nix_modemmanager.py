@@ -38,15 +38,13 @@ nix_modemmanager = package(
   version='1.24.2',
   source=origin(
     name='modemmanager-1.24.2.tar.gz',
-    sha256='0ab7bg70k2f2fc3a0fqvym5lih49k70kzglm5zlx8n74mqka06k9',
+    sha256='0aa2fgi4msgp0v5i2gjypfq1fcdc7s688vzwxd0n0qvvkjmcw4mc',
     url=(
-      'https://gitlab.freedesktop.org/api/v4/projects/'
-      'mobile-broadband%2FModemManager/repository/archive.tar.gz?sha=1.24.2'
+      'https://gitlab.freedesktop.org/mobile-broadband/ModemManager/'
+      '-/archive/1.24.2/ModemManager-1.24.2.tar.gz'
     ),
-    urls=(
-      'https://gitlab.freedesktop.org/api/v4/projects/'
-      'mobile-broadband%2FModemManager/repository/archive.tar.gz?sha=1.24.2',
-    ),
+    recursive=True,
+    directory=True,
   ),
   build_system=meson_build_system,
   configure_flags=_MODEM_MANAGER_FLAGS,

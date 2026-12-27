@@ -4,9 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_CUnit import nix_CUnit
 from sods.pkgs import zlib
-from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
 
 nix_libmysofa = package(
   name='libmysofa',
@@ -21,9 +19,7 @@ nix_libmysofa = package(
   build_system=cmake_build_system,
   outputs=('out', 'dev'),
   inputs=(
-    nix_CUnit,
     zlib,
-    nix_nodejs_24_22_3,
   ),
   impure_host_toolchain=True,
   synopsis='Reader for AES SOFA files to get better HRTFs',

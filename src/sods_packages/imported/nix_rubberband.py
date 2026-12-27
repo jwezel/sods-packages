@@ -4,7 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_openjdk_headless import nix_openjdk_headless
 from sods_packages.imported.nix_libsamplerate import nix_libsamplerate
 from sods_packages.imported.nix_ladspa_header import nix_ladspa_header
 from sods_packages.imported.nix_boost import nix_boost
@@ -20,14 +19,13 @@ nix_rubberband = package(
   version='4.0.0',
   source=origin(
     name='source',
-    sha256='0k7j235k1zqs61h94av7mqdk8qv0y8kgzp1xak7rrlgrkqxbwdaf',
+    sha256='18badnms202cv3c2i9r5wgfv06m1sqmx5mnqdsck8djfmhs3skwr',
     url='https://hg.sr.ht/~breakfastquay/rubberband/archive/v4.0.0.tar.gz',
     recursive=True,
     directory=True,
   ),
   build_system=meson_build_system,
   inputs=(
-    nix_openjdk_headless,
     nix_libsamplerate,
     nix_ladspa_header,
     nix_boost,

@@ -4791,6 +4791,10 @@ from sods_packages.imported.nix_cadre import nix_cadre
 from sods_packages.imported.nix_cadvisor import nix_cadvisor
 from sods_packages.imported.nix_cadzinho import nix_cadzinho
 from sods_packages.imported.nix_caelestia_cli import nix_caelestia_cli
+from sods_packages.imported.nix_caelestia_extras import nix_caelestia_extras
+from sods_packages.imported.nix_caelestia_m3shapes import nix_caelestia_m3shapes
+from sods_packages.imported.nix_caelestia_qml_plugin import nix_caelestia_qml_plugin
+from sods_packages.imported.nix_caelestia_shell import nix_caelestia_shell
 from sods_packages.imported.nix_caeml import nix_caeml
 from sods_packages.imported.nix_caerbannog import nix_caerbannog
 from sods_packages.imported.nix_caesura import nix_caesura
@@ -16518,6 +16522,7 @@ from sods_packages.imported.nix_quickcheck_text import nix_quickcheck_text
 from sods_packages.imported.nix_quickcheck_unicode import nix_quickcheck_unicode
 from sods_packages.imported.nix_quickder import nix_quickder
 from sods_packages.imported.nix_quickmem import nix_quickmem
+from sods_packages.imported.nix_quickshell import nix_quickshell
 from sods_packages.imported.nix_quilt import nix_quilt
 from sods_packages.imported.nix_quirc import nix_quirc
 from sods_packages.imported.nix_quote_quot import nix_quote_quot
@@ -22706,6 +22711,10 @@ PACKAGES: Map[str, Package] = Map([
   ('cadvisor', nix_cadvisor),
   ('cadzinho', nix_cadzinho),
   ('caelestia-cli', nix_caelestia_cli),
+  ('caelestia-extras', nix_caelestia_extras),
+  ('caelestia-m3shapes', nix_caelestia_m3shapes),
+  ('caelestia-qml-plugin', nix_caelestia_qml_plugin),
+  ('caelestia-shell', nix_caelestia_shell),
   ('caeml', nix_caeml),
   ('caerbannog', nix_caerbannog),
   ('caesura', nix_caesura),
@@ -34433,6 +34442,7 @@ PACKAGES: Map[str, Package] = Map([
   ('quickcheck-unicode', nix_quickcheck_unicode),
   ('quickder', nix_quickder),
   ('quickmem', nix_quickmem),
+  ('quickshell', nix_quickshell),
   ('quilt', nix_quilt),
   ('quirc', nix_quirc),
   ('quote-quot', nix_quote_quot),
