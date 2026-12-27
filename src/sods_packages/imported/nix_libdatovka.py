@@ -10,7 +10,7 @@ from sods_packages.imported.nix_curl import nix_curl
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_gpgme import nix_gpgme
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
 nix_libdatovka = package(
@@ -30,7 +30,7 @@ nix_libdatovka = package(
     nix_gnutls,
     nix_gpgme,
     nix_libgcrypt,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_docbook_xsl_nons,
   ),
   impure_host_toolchain=True,

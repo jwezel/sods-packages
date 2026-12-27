@@ -9,7 +9,7 @@ from sods_packages.imported.nix_xvfb_run import nix_xvfb_run
 from sods_packages.imported.nix_docbook_xml_4_3 import nix_docbook_xml_4_3
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_dbus import nix_dbus
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
@@ -31,7 +31,7 @@ nix_libdazzle = package(
     nix_docbook_xml_4_3,
     nix_gtk_3,
     nix_dbus,
-    nix_glib_2_90_1,
+    nix_glib,
     nix_vala,
     nix_gtk_doc,
     nix_libxml2_2_15_4,

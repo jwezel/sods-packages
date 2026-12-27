@@ -14082,11 +14082,17 @@ from sods_packages.imported.nix_libcst import nix_libcst
 from sods_packages.imported.nix_libctb import nix_libctb
 from sods_packages.imported.nix_libctl import nix_libctl
 from sods_packages.imported.nix_libcue import nix_libcue
+from sods_packages.imported.nix_libcue_lang import nix_libcue_lang
 from sods_packages.imported.nix_libcupsfilters import nix_libcupsfilters
+from sods_packages.imported.nix_libcutl import nix_libcutl
 from sods_packages.imported.nix_libcwtch import nix_libcwtch
 from sods_packages.imported.nix_libcxml import nix_libcxml
 from sods_packages.imported.nix_libcxx import nix_libcxx
+from sods_packages.imported.nix_libcxxrt import nix_libcxxrt
+from sods_packages.imported.nix_libcyaml import nix_libcyaml
 from sods_packages.imported.nix_libdaemon import nix_libdaemon
+from sods_packages.imported.nix_libdaq import nix_libdaq
+from sods_packages.imported.nix_libdatachannel import nix_libdatachannel
 from sods_packages.imported.nix_libdatovka import nix_libdatovka
 from sods_packages.imported.nix_libdatrie import nix_libdatrie
 from sods_packages.imported.nix_libdazzle import nix_libdazzle
@@ -14095,8 +14101,10 @@ from sods_packages.imported.nix_libdbi_drivers import nix_libdbi_drivers
 from sods_packages.imported.nix_libdbusmenu_glib import nix_libdbusmenu_glib
 from sods_packages.imported.nix_libdbusmenu_glib_16_04_0_jetbrains_fork_2022_05_18 import nix_libdbusmenu_glib_16_04_0_jetbrains_fork_2022_05_18
 from sods_packages.imported.nix_libdbusmenu_gtk3 import nix_libdbusmenu_gtk3
+from sods_packages.imported.nix_libdbusmenu_qt5 import nix_libdbusmenu_qt5
 from sods_packages.imported.nix_libdc1394 import nix_libdc1394
 from sods_packages.imported.nix_libdcp import nix_libdcp
+from sods_packages.imported.nix_libddwaf import nix_libddwaf
 from sods_packages.imported.nix_libde265 import nix_libde265
 from sods_packages.imported.nix_libdecor import nix_libdecor
 from sods_packages.imported.nix_libdeflate import nix_libdeflate
@@ -31627,11 +31635,17 @@ PACKAGES: Map[str, Package] = Map([
   ('libctb', nix_libctb),
   ('libctl', nix_libctl),
   ('libcue', nix_libcue),
+  ('libcue-lang', nix_libcue_lang),
   ('libcupsfilters', nix_libcupsfilters),
+  ('libcutl', nix_libcutl),
   ('libcwtch', nix_libcwtch),
   ('libcxml', nix_libcxml),
   ('libcxx', nix_libcxx),
+  ('libcxxrt', nix_libcxxrt),
+  ('libcyaml', nix_libcyaml),
   ('libdaemon', nix_libdaemon),
+  ('libdaq', nix_libdaq),
+  ('libdatachannel', nix_libdatachannel),
   ('libdatovka', nix_libdatovka),
   ('libdatrie', nix_libdatrie),
   ('libdazzle', nix_libdazzle),
@@ -31640,8 +31654,10 @@ PACKAGES: Map[str, Package] = Map([
   ('libdbusmenu-glib', nix_libdbusmenu_glib),
   ('libdbusmenu-glib-16.04.0-jetbrains-fork-2022-05-18', nix_libdbusmenu_glib_16_04_0_jetbrains_fork_2022_05_18),
   ('libdbusmenu-gtk3', nix_libdbusmenu_gtk3),
+  ('libdbusmenu-qt5', nix_libdbusmenu_qt5),
   ('libdc1394', nix_libdc1394),
   ('libdcp', nix_libdcp),
+  ('libddwaf', nix_libddwaf),
   ('libde265', nix_libde265),
   ('libdecor', nix_libdecor),
   ('libdeflate', nix_libdeflate),
