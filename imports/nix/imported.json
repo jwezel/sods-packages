@@ -101891,6 +101891,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_metalang99"
   },
+  "metals": {
+    "attr": "metals",
+    "module": "nix_metals",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metals"
+  },
+  "metals-java-deps": {
+    "attr": "metals-java-deps",
+    "module": "nix_metals_java_deps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_metals_java_deps"
+  },
   "metamath": {
     "attr": "metamath",
     "module": "nix_metamath",

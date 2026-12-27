@@ -16574,6 +16574,8 @@ from sods_packages.imported.nix_metacubexd import nix_metacubexd
 from sods_packages.imported.nix_metadata import nix_metadata
 from sods_packages.imported.nix_metadata_cleaner import nix_metadata_cleaner
 from sods_packages.imported.nix_metalang99 import nix_metalang99
+from sods_packages.imported.nix_metals import nix_metals
+from sods_packages.imported.nix_metals_java_deps import nix_metals_java_deps
 from sods_packages.imported.nix_metamath import nix_metamath
 from sods_packages.imported.nix_metamorphose2 import nix_metamorphose2
 from sods_packages.imported.nix_metapac import nix_metapac
@@ -36114,6 +36116,8 @@ PACKAGES: Map[str, Package] = Map([
   ('metadata', nix_metadata),
   ('metadata-cleaner', nix_metadata_cleaner),
   ('metalang99', nix_metalang99),
+  ('metals', nix_metals),
+  ('metals-java-deps', nix_metals_java_deps),
   ('metamath', nix_metamath),
   ('metamorphose2', nix_metamorphose2),
   ('metapac', nix_metapac),
