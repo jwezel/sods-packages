@@ -98990,6 +98990,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mate_desktop"
   },
+  "mate-gsettings-overrides": {
+    "attr": "mate-gsettings-overrides",
+    "module": "nix_mate_gsettings_overrides",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mate_gsettings_overrides"
+  },
   "mate-icon-theme": {
     "attr": "mate-icon-theme",
     "module": "nix_mate_icon_theme",

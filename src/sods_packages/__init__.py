@@ -16097,6 +16097,7 @@ from sods_packages.imported.nix_mate_calc import nix_mate_calc
 from sods_packages.imported.nix_mate_common import nix_mate_common
 from sods_packages.imported.nix_mate_control_center import nix_mate_control_center
 from sods_packages.imported.nix_mate_desktop import nix_mate_desktop
+from sods_packages.imported.nix_mate_gsettings_overrides import nix_mate_gsettings_overrides
 from sods_packages.imported.nix_mate_icon_theme import nix_mate_icon_theme
 from sods_packages.imported.nix_mate_icon_theme_faenza import nix_mate_icon_theme_faenza
 from sods_packages.imported.nix_mate_indicator_applet import nix_mate_indicator_applet
@@ -35187,6 +35188,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mate-common', nix_mate_common),
   ('mate-control-center', nix_mate_control_center),
   ('mate-desktop', nix_mate_desktop),
+  ('mate-gsettings-overrides', nix_mate_gsettings_overrides),
   ('mate-icon-theme', nix_mate_icon_theme),
   ('mate-icon-theme-faenza', nix_mate_icon_theme_faenza),
   ('mate-indicator-applet', nix_mate_indicator_applet),
