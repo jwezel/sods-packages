@@ -2393,6 +2393,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_CsvHelper"
   },
+  "CsvHelper-33.1.0": {
+    "attr": "dependency:/nix/store/dwfnkbjc62yrm58s9i24a69q5q6395qv-CsvHelper-33.1.0.drv",
+    "module": "nix_CsvHelper_33_1_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_CsvHelper_33_1_0"
+  },
   "Curses": {
     "attr": "dependency:/nix/store/nsm21jl97rg6zmx26d9sx6n2xvnv1fa9-perl5.42.3-Curses-1.44.drv",
     "module": "nix_Curses",
@@ -5204,6 +5210,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_KeraLua"
   },
+  "KeraLua-1.4.5": {
+    "attr": "dependency:/nix/store/g5jvz5jam5z5s5883vn8a6431j0mw5s5-KeraLua-1.4.5.drv",
+    "module": "nix_KeraLua_1_4_5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_KeraLua_1_4_5"
+  },
   "KeraLua-1.4.9": {
     "attr": "dependency:/nix/store/6gg3yxygmpyn8cfb1z83nmhgalcjz3qx-KeraLua-1.4.9.drv",
     "module": "nix_KeraLua_1_4_9",
@@ -5344,6 +5356,12 @@
     "module": "nix_ListLike",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ListLike"
+  },
+  "LiteDB": {
+    "attr": "dependency:/nix/store/c8laxw9a3qn7bd8171mbjpl9rz111d3y-LiteDB-5.0.17.drv",
+    "module": "nix_LiteDB",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_LiteDB"
   },
   "LiveChartsCore": {
     "attr": "dependency:/nix/store/dryj765daaarwl24l3kkjf9cridc218z-LiveChartsCore-2.0.0-rc2.drv",
@@ -5554,6 +5572,12 @@
     "module": "nix_MailKit_4_16_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_MailKit_4_16_0"
+  },
+  "MailKit-5.0.0": {
+    "attr": "dependency:/nix/store/pyx7wgwgpnjz42yxsrdq62x1nrqr57i7-MailKit-5.0.0.drv",
+    "module": "nix_MailKit_5_0_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_MailKit_5_0_0"
   },
   "MailTools": {
     "attr": "dependency:/nix/store/lgzyhyinmb3n3y0r7m0sv29spnvpgvyi-perl5.42.3-MailTools-2.21.drv",
@@ -8069,6 +8093,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_IdentityModel_Abstractions_8_22_0"
   },
+  "Microsoft.IdentityModel.Abstractions-8.23.0": {
+    "attr": "dependency:/nix/store/kcwmbw67pqc6044d7ygj8z5v8rna8aa4-Microsoft.IdentityModel.Abstractions-8.23.0.drv",
+    "module": "nix_Microsoft_IdentityModel_Abstractions_8_23_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_IdentityModel_Abstractions_8_23_0"
+  },
   "Microsoft.IdentityModel.JsonWebTokens": {
     "attr": "dependency:/nix/store/hzhy1cs6rryzw9wjdncxpnrpl3fkbllm-Microsoft.IdentityModel.JsonWebTokens-8.2.0.drv",
     "module": "nix_Microsoft_IdentityModel_JsonWebTokens",
@@ -8087,6 +8117,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_IdentityModel_JsonWebTokens_8_22_0"
   },
+  "Microsoft.IdentityModel.JsonWebTokens-8.23.0": {
+    "attr": "dependency:/nix/store/bnlg50kr6aqlmx44nvlwk5p1vlxxs3vi-Microsoft.IdentityModel.JsonWebTokens-8.23.0.drv",
+    "module": "nix_Microsoft_IdentityModel_JsonWebTokens_8_23_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_IdentityModel_JsonWebTokens_8_23_0"
+  },
   "Microsoft.IdentityModel.Logging": {
     "attr": "dependency:/nix/store/nnzgr2qb6s6m7myir8rcv0qdmr62k12n-Microsoft.IdentityModel.Logging-8.13.1.drv",
     "module": "nix_Microsoft_IdentityModel_Logging",
@@ -8104,6 +8140,12 @@
     "module": "nix_Microsoft_IdentityModel_Logging_8_22_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_IdentityModel_Logging_8_22_0"
+  },
+  "Microsoft.IdentityModel.Logging-8.23.0": {
+    "attr": "dependency:/nix/store/49q9vg3r1brsjw9wbsn2f38kn98vrfqw-Microsoft.IdentityModel.Logging-8.23.0.drv",
+    "module": "nix_Microsoft_IdentityModel_Logging_8_23_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_IdentityModel_Logging_8_23_0"
   },
   "Microsoft.IdentityModel.Protocols": {
     "attr": "dependency:/nix/store/08ivqnwzss9w33rwl9hjip2hzkgk9ycj-Microsoft.IdentityModel.Protocols-8.0.1.drv",
@@ -8146,6 +8188,12 @@
     "module": "nix_Microsoft_IdentityModel_Tokens_8_22_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_IdentityModel_Tokens_8_22_0"
+  },
+  "Microsoft.IdentityModel.Tokens-8.23.0": {
+    "attr": "dependency:/nix/store/36fpsipr6kf3bsjdbqapk8wszmvk092a-Microsoft.IdentityModel.Tokens-8.23.0.drv",
+    "module": "nix_Microsoft_IdentityModel_Tokens_8_23_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_IdentityModel_Tokens_8_23_0"
   },
   "Microsoft.IdentityModel.Validators": {
     "attr": "dependency:/nix/store/k36py95qm0qly7pf8p7acjj4dfr7n1vl-Microsoft.IdentityModel.Validators-8.17.0.drv",
@@ -9029,6 +9077,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_MimeKit_Core"
   },
+  "MimeKit.Core-5.0.0": {
+    "attr": "dependency:/nix/store/wbpzd5lbrwfcswvd0qgqlna37m483si6-MimeKit.Core-5.0.0.drv",
+    "module": "nix_MimeKit_Core_5_0_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_MimeKit_Core_5_0_0"
+  },
   "MimeMapping": {
     "attr": "dependency:/nix/store/kladcs9w54br45ynlj99k08vxmybp87s-MimeMapping-1.0.1.50.drv",
     "module": "nix_MimeMapping",
@@ -9574,6 +9628,12 @@
     "module": "nix_NLog_Web_AspNetCore_5_5_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_NLog_Web_AspNetCore_5_5_0"
+  },
+  "NLua": {
+    "attr": "dependency:/nix/store/1560i7aq0qrp51pwmbaxnclmw0zr7if4-NLua-1.7.5.drv",
+    "module": "nix_NLua",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NLua"
   },
   "NSec.Cryptography": {
     "attr": "dependency:/nix/store/axak4vkfn5xpk0m3hjwjz1l91bmhqmb8-NSec.Cryptography-25.4.0.drv",
@@ -11800,6 +11860,12 @@
     "module": "nix_ShimSkiaSharp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ShimSkiaSharp"
+  },
+  "Shoko.Plugin.Abstractions": {
+    "attr": "dependency:/nix/store/wxazd8lgi72y4kvyrcrm2z2icxjmxnpg-Shoko.Plugin.Abstractions-5.2.0.drv",
+    "module": "nix_Shoko_Plugin_Abstractions",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Shoko_Plugin_Abstractions"
   },
   "SixLabors.Fonts": {
     "attr": "dependency:/nix/store/iip8x7cwxvjbpwm6mfffscskkj5ggrj2-SixLabors.Fonts-1.0.0-beta17.drv",
@@ -19287,6 +19353,12 @@
     "module": "nix_antlr_runtime_cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_antlr_runtime_cpp"
+  },
+  "antlr-runtime-cpp-4.9.3": {
+    "attr": "dependency:/nix/store/yw4hkrwvl73qibdy33k07mchqifk79kj-antlr-runtime-cpp-4.9.3.drv",
+    "module": "nix_antlr_runtime_cpp_4_9_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_antlr_runtime_cpp_4_9_3"
   },
   "antlr4-python3-runtime": {
     "attr": "dependency:/nix/store/l13vgxgsin77lybg8ccwasvsghkhjvr6-python3.14-antlr4-python3-runtime-4.13.2.drv",
@@ -95783,8 +95855,40 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lua_zlib"
   },
+  "luabind": {
+    "aliases": [
+      "luabind_luajit"
+    ],
+    "attr": "luabind",
+    "module": "nix_luabind",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luabind"
+  },
+  "luabridge": {
+    "attr": "luabridge",
+    "module": "nix_luabridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luabridge"
+  },
+  "luafilesystem": {
+    "attr": "dependency:/nix/store/jfvwwyib6z4fr0wcr4phz6k39alyv1sw-luajit2.1-luafilesystem-1.9.0-1.drv",
+    "module": "nix_luafilesystem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luafilesystem"
+  },
+  "luaformatter": {
+    "attr": "luaformatter",
+    "module": "nix_luaformatter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luaformatter"
+  },
   "luajit": {
-    "attr": "dependency:/nix/store/v9bghycs5dw67bzli5cbzh40jbm7a1pq-luajit-2.1.1791890110.drv",
+    "aliases": [
+      "luajit_2_0",
+      "luajit_2_1",
+      "luajit_openresty"
+    ],
+    "attr": "luajit",
     "module": "nix_luajit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_luajit"
@@ -95795,11 +95899,45 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_luajit_2_1_20260824"
   },
+  "luakit": {
+    "attr": "luakit",
+    "module": "nix_luakit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luakit"
+  },
+  "luanti": {
+    "aliases": [
+      "luanti-client",
+      "luanti-server"
+    ],
+    "attr": "luanti",
+    "module": "nix_luanti",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luanti"
+  },
   "luaossl": {
     "attr": "dependency:/nix/store/m5yjz9kyc60q8cml8l7v1i6w6xbxw35s-luajit2.1-luaossl-20260910-0.drv",
     "module": "nix_luaossl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_luaossl"
+  },
+  "luarenamer": {
+    "attr": "luarenamer",
+    "module": "nix_luarenamer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luarenamer"
+  },
+  "luarocks": {
+    "attr": "luarocks",
+    "module": "nix_luarocks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luarocks"
+  },
+  "luarocks-nix": {
+    "attr": "luarocks-nix",
+    "module": "nix_luarocks_nix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luarocks_nix"
   },
   "luarocks_bootstrap": {
     "attr": "dependency:/nix/store/3sa8qd9ki1rfkbjfshd31b2xw60akz2v-luarocks_bootstrap-3.13.0.drv",
@@ -95807,11 +95945,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_luarocks_bootstrap"
   },
+  "luastatus": {
+    "attr": "luastatus",
+    "module": "nix_luastatus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luastatus"
+  },
+  "luau": {
+    "attr": "luau",
+    "module": "nix_luau",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luau"
+  },
+  "luau-lsp": {
+    "attr": "luau-lsp",
+    "module": "nix_luau_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luau_lsp"
+  },
+  "lubelogger": {
+    "attr": "lubelogger",
+    "module": "nix_lubelogger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lubelogger"
+  },
+  "lucene++": {
+    "attr": "lucenepp",
+    "module": "nix_lucene",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lucene"
+  },
   "lucid": {
     "attr": "dependency:/nix/store/fcap2gl8fh2scfcb8fn4pjm0g5lbcjip-lucid-2.11.20260427.drv",
     "module": "nix_lucid",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lucid"
+  },
+  "lucida-downloader": {
+    "attr": "lucida-downloader",
+    "module": "nix_lucida_downloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lucida_downloader"
+  },
+  "lucide": {
+    "attr": "lucide",
+    "module": "nix_lucide",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lucide"
+  },
+  "luciole": {
+    "attr": "luciole",
+    "module": "nix_luciole",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_luciole"
+  },
+  "lucky-cli": {
+    "attr": "lucky-cli",
+    "module": "nix_lucky_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lucky_cli"
   },
   "luit": {
     "attr": "dependency:/nix/store/fckqqjfwxidrrl6ln8zadr8x4lal8hci-luit-20250912.drv",
@@ -102496,6 +102688,12 @@
     "module": "nix_prometheus_client_1_1_2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prometheus_client_1_1_2"
+  },
+  "prometheus-cpp": {
+    "attr": "dependency:/nix/store/066vb2md06mv09k0k99b2r3v0kv91fm5-prometheus-cpp-1.3.0.drv",
+    "module": "nix_prometheus_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_cpp"
   },
   "prometheus-metrics-ghc": {
     "attr": "dependency:/nix/store/a5rx5w6faxgynm3qn44myjw1kspnncfd-prometheus-metrics-ghc-1.0.1.2.drv",

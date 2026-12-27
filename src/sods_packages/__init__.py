@@ -402,6 +402,7 @@ from sods_packages.imported.nix_Crypt_UnixCrypt_XS import nix_Crypt_UnixCrypt_XS
 from sods_packages.imported.nix_CryptSharpStandard import nix_CryptSharpStandard
 from sods_packages.imported.nix_CryptX import nix_CryptX
 from sods_packages.imported.nix_CsvHelper import nix_CsvHelper
+from sods_packages.imported.nix_CsvHelper_33_1_0 import nix_CsvHelper_33_1_0
 from sods_packages.imported.nix_Curses import nix_Curses
 from sods_packages.imported.nix_Curses_UI import nix_Curses_UI
 from sods_packages.imported.nix_Cwd_Guard import nix_Cwd_Guard
@@ -869,6 +870,7 @@ from sods_packages.imported.nix_K4os_Compression_LZ4 import nix_K4os_Compression
 from sods_packages.imported.nix_KDDockWidgets import nix_KDDockWidgets
 from sods_packages.imported.nix_KDSingleApplication import nix_KDSingleApplication
 from sods_packages.imported.nix_KeraLua import nix_KeraLua
+from sods_packages.imported.nix_KeraLua_1_4_5 import nix_KeraLua_1_4_5
 from sods_packages.imported.nix_KeraLua_1_4_9 import nix_KeraLua_1_4_9
 from sods_packages.imported.nix_KlipperScreen import nix_KlipperScreen
 from sods_packages.imported.nix_KnobKraft_orm import nix_KnobKraft_orm
@@ -892,6 +894,7 @@ from sods_packages.imported.nix_List_MoreUtils_XS import nix_List_MoreUtils_XS
 from sods_packages.imported.nix_List_SomeUtils import nix_List_SomeUtils
 from sods_packages.imported.nix_List_UtilsBy import nix_List_UtilsBy
 from sods_packages.imported.nix_ListLike import nix_ListLike
+from sods_packages.imported.nix_LiteDB import nix_LiteDB
 from sods_packages.imported.nix_LiveChartsCore import nix_LiveChartsCore
 from sods_packages.imported.nix_LiveChartsCore_SkiaSharpView import nix_LiveChartsCore_SkiaSharpView
 from sods_packages.imported.nix_Locale_Codes import nix_Locale_Codes
@@ -927,6 +930,7 @@ from sods_packages.imported.nix_Mail_DKIM import nix_Mail_DKIM
 from sods_packages.imported.nix_Mail_IMAPClient import nix_Mail_IMAPClient
 from sods_packages.imported.nix_MailKit import nix_MailKit
 from sods_packages.imported.nix_MailKit_4_16_0 import nix_MailKit_4_16_0
+from sods_packages.imported.nix_MailKit_5_0_0 import nix_MailKit_5_0_0
 from sods_packages.imported.nix_MailTools import nix_MailTools
 from sods_packages.imported.nix_ManagedBass import nix_ManagedBass
 from sods_packages.imported.nix_ManagedBass_Fx import nix_ManagedBass_Fx
@@ -1346,12 +1350,15 @@ from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions import nix_
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_6_35_0 import nix_Microsoft_IdentityModel_Abstractions_6_35_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_17_0 import nix_Microsoft_IdentityModel_Abstractions_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_22_0 import nix_Microsoft_IdentityModel_Abstractions_8_22_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_23_0 import nix_Microsoft_IdentityModel_Abstractions_8_23_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens import nix_Microsoft_IdentityModel_JsonWebTokens
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_22_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_22_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_23_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_23_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging import nix_Microsoft_IdentityModel_Logging
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_17_0 import nix_Microsoft_IdentityModel_Logging_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_22_0 import nix_Microsoft_IdentityModel_Logging_8_22_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_23_0 import nix_Microsoft_IdentityModel_Logging_8_23_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols import nix_Microsoft_IdentityModel_Protocols
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_8_17_0 import nix_Microsoft_IdentityModel_Protocols_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect import nix_Microsoft_IdentityModel_Protocols_OpenIdConnect
@@ -1359,6 +1366,7 @@ from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens import nix_Microsoft_IdentityModel_Tokens
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_17_0 import nix_Microsoft_IdentityModel_Tokens_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_22_0 import nix_Microsoft_IdentityModel_Tokens_8_22_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_23_0 import nix_Microsoft_IdentityModel_Tokens_8_23_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Validators import nix_Microsoft_IdentityModel_Validators
 from sods_packages.imported.nix_Microsoft_NET_HostModel import nix_Microsoft_NET_HostModel
 from sods_packages.imported.nix_Microsoft_NET_ILLink_Tasks import nix_Microsoft_NET_ILLink_Tasks
@@ -1506,6 +1514,7 @@ from sods_packages.imported.nix_Microsoft_Z3_x64 import nix_Microsoft_Z3_x64
 from sods_packages.imported.nix_MimeKit import nix_MimeKit
 from sods_packages.imported.nix_MimeKit_4_16_0 import nix_MimeKit_4_16_0
 from sods_packages.imported.nix_MimeKit_Core import nix_MimeKit_Core
+from sods_packages.imported.nix_MimeKit_Core_5_0_0 import nix_MimeKit_Core_5_0_0
 from sods_packages.imported.nix_MimeMapping import nix_MimeMapping
 from sods_packages.imported.nix_MimeTypes import nix_MimeTypes
 from sods_packages.imported.nix_Minio import nix_Minio
@@ -1597,6 +1606,7 @@ from sods_packages.imported.nix_NLog_Layouts_ClefJsonLayout import nix_NLog_Layo
 from sods_packages.imported.nix_NLog_Targets_Syslog import nix_NLog_Targets_Syslog
 from sods_packages.imported.nix_NLog_Web_AspNetCore import nix_NLog_Web_AspNetCore
 from sods_packages.imported.nix_NLog_Web_AspNetCore_5_5_0 import nix_NLog_Web_AspNetCore_5_5_0
+from sods_packages.imported.nix_NLua import nix_NLua
 from sods_packages.imported.nix_NSec_Cryptography import nix_NSec_Cryptography
 from sods_packages.imported.nix_NStack_Core import nix_NStack_Core
 from sods_packages.imported.nix_NSubstitute import nix_NSubstitute
@@ -1968,6 +1978,7 @@ from sods_packages.imported.nix_SharpZipLib_1_4_2 import nix_SharpZipLib_1_4_2
 from sods_packages.imported.nix_ShellCheck import nix_ShellCheck
 from sods_packages.imported.nix_ShellCheck_0_10_0 import nix_ShellCheck_0_10_0
 from sods_packages.imported.nix_ShimSkiaSharp import nix_ShimSkiaSharp
+from sods_packages.imported.nix_Shoko_Plugin_Abstractions import nix_Shoko_Plugin_Abstractions
 from sods_packages.imported.nix_SixLabors_Fonts import nix_SixLabors_Fonts
 from sods_packages.imported.nix_SixLabors_Fonts_1_0_0 import nix_SixLabors_Fonts_1_0_0
 from sods_packages.imported.nix_SixLabors_Fonts_1_0_0_beta15 import nix_SixLabors_Fonts_1_0_0_beta15
@@ -3204,6 +3215,7 @@ from sods_packages.imported.nix_antiprism import nix_antiprism
 from sods_packages.imported.nix_antiword import nix_antiword
 from sods_packages.imported.nix_antlr import nix_antlr
 from sods_packages.imported.nix_antlr_runtime_cpp import nix_antlr_runtime_cpp
+from sods_packages.imported.nix_antlr_runtime_cpp_4_9_3 import nix_antlr_runtime_cpp_4_9_3
 from sods_packages.imported.nix_antlr4_python3_runtime import nix_antlr4_python3_runtime
 from sods_packages.imported.nix_antonio import nix_antonio
 from sods_packages.imported.nix_antora import nix_antora
@@ -15574,11 +15586,29 @@ from sods_packages.imported.nix_lua_5_5_1 import nix_lua_5_5_1
 from sods_packages.imported.nix_lua_arbitrary import nix_lua_arbitrary
 from sods_packages.imported.nix_lua_language_server import nix_lua_language_server
 from sods_packages.imported.nix_lua_zlib import nix_lua_zlib
+from sods_packages.imported.nix_luabind import nix_luabind
+from sods_packages.imported.nix_luabridge import nix_luabridge
+from sods_packages.imported.nix_luafilesystem import nix_luafilesystem
+from sods_packages.imported.nix_luaformatter import nix_luaformatter
 from sods_packages.imported.nix_luajit import nix_luajit
 from sods_packages.imported.nix_luajit_2_1_20260824 import nix_luajit_2_1_20260824
+from sods_packages.imported.nix_luakit import nix_luakit
+from sods_packages.imported.nix_luanti import nix_luanti
 from sods_packages.imported.nix_luaossl import nix_luaossl
+from sods_packages.imported.nix_luarenamer import nix_luarenamer
+from sods_packages.imported.nix_luarocks import nix_luarocks
+from sods_packages.imported.nix_luarocks_nix import nix_luarocks_nix
 from sods_packages.imported.nix_luarocks_bootstrap import nix_luarocks_bootstrap
+from sods_packages.imported.nix_luastatus import nix_luastatus
+from sods_packages.imported.nix_luau import nix_luau
+from sods_packages.imported.nix_luau_lsp import nix_luau_lsp
+from sods_packages.imported.nix_lubelogger import nix_lubelogger
+from sods_packages.imported.nix_lucene import nix_lucene
 from sods_packages.imported.nix_lucid import nix_lucid
+from sods_packages.imported.nix_lucida_downloader import nix_lucida_downloader
+from sods_packages.imported.nix_lucide import nix_lucide
+from sods_packages.imported.nix_luciole import nix_luciole
+from sods_packages.imported.nix_lucky_cli import nix_lucky_cli
 from sods_packages.imported.nix_luit import nix_luit
 from sods_packages.imported.nix_lukko import nix_lukko
 from sods_packages.imported.nix_luksmeta import nix_luksmeta
@@ -16683,6 +16713,7 @@ from sods_packages.imported.nix_progress import nix_progress
 from sods_packages.imported.nix_proj import nix_proj
 from sods_packages.imported.nix_prometheus_client import nix_prometheus_client
 from sods_packages.imported.nix_prometheus_client_1_1_2 import nix_prometheus_client_1_1_2
+from sods_packages.imported.nix_prometheus_cpp import nix_prometheus_cpp
 from sods_packages.imported.nix_prometheus_metrics_ghc import nix_prometheus_metrics_ghc
 from sods_packages.imported.nix_prometheus_net import nix_prometheus_net
 from sods_packages.imported.nix_prometheus_net_3_1_2 import nix_prometheus_net_3_1_2
@@ -18913,6 +18944,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CryptSharpStandard', nix_CryptSharpStandard),
   ('CryptX', nix_CryptX),
   ('CsvHelper', nix_CsvHelper),
+  ('CsvHelper-33.1.0', nix_CsvHelper_33_1_0),
   ('Curses', nix_Curses),
   ('Curses-UI', nix_Curses_UI),
   ('Cwd-Guard', nix_Cwd_Guard),
@@ -19380,6 +19412,7 @@ PACKAGES: Map[str, Package] = Map([
   ('KDDockWidgets', nix_KDDockWidgets),
   ('KDSingleApplication', nix_KDSingleApplication),
   ('KeraLua', nix_KeraLua),
+  ('KeraLua-1.4.5', nix_KeraLua_1_4_5),
   ('KeraLua-1.4.9', nix_KeraLua_1_4_9),
   ('KlipperScreen', nix_KlipperScreen),
   ('KnobKraft-orm', nix_KnobKraft_orm),
@@ -19403,6 +19436,7 @@ PACKAGES: Map[str, Package] = Map([
   ('List-SomeUtils', nix_List_SomeUtils),
   ('List-UtilsBy', nix_List_UtilsBy),
   ('ListLike', nix_ListLike),
+  ('LiteDB', nix_LiteDB),
   ('LiveChartsCore', nix_LiveChartsCore),
   ('LiveChartsCore.SkiaSharpView', nix_LiveChartsCore_SkiaSharpView),
   ('Locale-Codes', nix_Locale_Codes),
@@ -19438,6 +19472,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Mail-IMAPClient', nix_Mail_IMAPClient),
   ('MailKit', nix_MailKit),
   ('MailKit-4.16.0', nix_MailKit_4_16_0),
+  ('MailKit-5.0.0', nix_MailKit_5_0_0),
   ('MailTools', nix_MailTools),
   ('ManagedBass', nix_ManagedBass),
   ('ManagedBass.Fx', nix_ManagedBass_Fx),
@@ -19857,12 +19892,15 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.IdentityModel.Abstractions-6.35.0', nix_Microsoft_IdentityModel_Abstractions_6_35_0),
   ('Microsoft.IdentityModel.Abstractions-8.17.0', nix_Microsoft_IdentityModel_Abstractions_8_17_0),
   ('Microsoft.IdentityModel.Abstractions-8.22.0', nix_Microsoft_IdentityModel_Abstractions_8_22_0),
+  ('Microsoft.IdentityModel.Abstractions-8.23.0', nix_Microsoft_IdentityModel_Abstractions_8_23_0),
   ('Microsoft.IdentityModel.JsonWebTokens', nix_Microsoft_IdentityModel_JsonWebTokens),
   ('Microsoft.IdentityModel.JsonWebTokens-8.17.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0),
   ('Microsoft.IdentityModel.JsonWebTokens-8.22.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_22_0),
+  ('Microsoft.IdentityModel.JsonWebTokens-8.23.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_23_0),
   ('Microsoft.IdentityModel.Logging', nix_Microsoft_IdentityModel_Logging),
   ('Microsoft.IdentityModel.Logging-8.17.0', nix_Microsoft_IdentityModel_Logging_8_17_0),
   ('Microsoft.IdentityModel.Logging-8.22.0', nix_Microsoft_IdentityModel_Logging_8_22_0),
+  ('Microsoft.IdentityModel.Logging-8.23.0', nix_Microsoft_IdentityModel_Logging_8_23_0),
   ('Microsoft.IdentityModel.Protocols', nix_Microsoft_IdentityModel_Protocols),
   ('Microsoft.IdentityModel.Protocols-8.17.0', nix_Microsoft_IdentityModel_Protocols_8_17_0),
   ('Microsoft.IdentityModel.Protocols.OpenIdConnect', nix_Microsoft_IdentityModel_Protocols_OpenIdConnect),
@@ -19870,6 +19908,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.IdentityModel.Tokens', nix_Microsoft_IdentityModel_Tokens),
   ('Microsoft.IdentityModel.Tokens-8.17.0', nix_Microsoft_IdentityModel_Tokens_8_17_0),
   ('Microsoft.IdentityModel.Tokens-8.22.0', nix_Microsoft_IdentityModel_Tokens_8_22_0),
+  ('Microsoft.IdentityModel.Tokens-8.23.0', nix_Microsoft_IdentityModel_Tokens_8_23_0),
   ('Microsoft.IdentityModel.Validators', nix_Microsoft_IdentityModel_Validators),
   ('Microsoft.NET.HostModel', nix_Microsoft_NET_HostModel),
   ('Microsoft.NET.ILLink.Tasks', nix_Microsoft_NET_ILLink_Tasks),
@@ -20017,6 +20056,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MimeKit', nix_MimeKit),
   ('MimeKit-4.16.0', nix_MimeKit_4_16_0),
   ('MimeKit.Core', nix_MimeKit_Core),
+  ('MimeKit.Core-5.0.0', nix_MimeKit_Core_5_0_0),
   ('MimeMapping', nix_MimeMapping),
   ('MimeTypes', nix_MimeTypes),
   ('Minio', nix_Minio),
@@ -20108,6 +20148,7 @@ PACKAGES: Map[str, Package] = Map([
   ('NLog.Targets.Syslog', nix_NLog_Targets_Syslog),
   ('NLog.Web.AspNetCore', nix_NLog_Web_AspNetCore),
   ('NLog.Web.AspNetCore-5.5.0', nix_NLog_Web_AspNetCore_5_5_0),
+  ('NLua', nix_NLua),
   ('NSec.Cryptography', nix_NSec_Cryptography),
   ('NStack.Core', nix_NStack_Core),
   ('NSubstitute', nix_NSubstitute),
@@ -20479,6 +20520,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ShellCheck', nix_ShellCheck),
   ('ShellCheck-0.10.0', nix_ShellCheck_0_10_0),
   ('ShimSkiaSharp', nix_ShimSkiaSharp),
+  ('Shoko.Plugin.Abstractions', nix_Shoko_Plugin_Abstractions),
   ('SixLabors.Fonts', nix_SixLabors_Fonts),
   ('SixLabors.Fonts-1.0.0', nix_SixLabors_Fonts_1_0_0),
   ('SixLabors.Fonts-1.0.0-beta15', nix_SixLabors_Fonts_1_0_0_beta15),
@@ -21715,6 +21757,7 @@ PACKAGES: Map[str, Package] = Map([
   ('antiword', nix_antiword),
   ('antlr', nix_antlr),
   ('antlr-runtime-cpp', nix_antlr_runtime_cpp),
+  ('antlr-runtime-cpp-4.9.3', nix_antlr_runtime_cpp_4_9_3),
   ('antlr4-python3-runtime', nix_antlr4_python3_runtime),
   ('antonio', nix_antonio),
   ('antora', nix_antora),
@@ -34085,11 +34128,29 @@ PACKAGES: Map[str, Package] = Map([
   ('lua-arbitrary', nix_lua_arbitrary),
   ('lua-language-server', nix_lua_language_server),
   ('lua-zlib', nix_lua_zlib),
+  ('luabind', nix_luabind),
+  ('luabridge', nix_luabridge),
+  ('luafilesystem', nix_luafilesystem),
+  ('luaformatter', nix_luaformatter),
   ('luajit', nix_luajit),
   ('luajit-2.1-20260824', nix_luajit_2_1_20260824),
+  ('luakit', nix_luakit),
+  ('luanti', nix_luanti),
   ('luaossl', nix_luaossl),
+  ('luarenamer', nix_luarenamer),
+  ('luarocks', nix_luarocks),
+  ('luarocks-nix', nix_luarocks_nix),
   ('luarocks_bootstrap', nix_luarocks_bootstrap),
+  ('luastatus', nix_luastatus),
+  ('luau', nix_luau),
+  ('luau-lsp', nix_luau_lsp),
+  ('lubelogger', nix_lubelogger),
+  ('lucene++', nix_lucene),
   ('lucid', nix_lucid),
+  ('lucida-downloader', nix_lucida_downloader),
+  ('lucide', nix_lucide),
+  ('luciole', nix_luciole),
+  ('lucky-cli', nix_lucky_cli),
   ('luit', nix_luit),
   ('lukko', nix_lukko),
   ('luksmeta', nix_luksmeta),
@@ -35194,6 +35255,7 @@ PACKAGES: Map[str, Package] = Map([
   ('proj', nix_proj),
   ('prometheus-client', nix_prometheus_client),
   ('prometheus-client-1.1.2', nix_prometheus_client_1_1_2),
+  ('prometheus-cpp', nix_prometheus_cpp),
   ('prometheus-metrics-ghc', nix_prometheus_metrics_ghc),
   ('prometheus-net', nix_prometheus_net),
   ('prometheus-net-3.1.2', nix_prometheus_net_3_1_2),
