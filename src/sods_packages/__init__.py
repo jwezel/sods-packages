@@ -8969,6 +8969,7 @@ from sods_packages.imported.nix_fluida_lv2 import nix_fluida_lv2
 from sods_packages.imported.nix_fluidd import nix_fluidd
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
 from sods_packages.imported.nix_flutter_secure_storage_linux import nix_flutter_secure_storage_linux
+from sods_packages.imported.nix_flutter_secure_storage_linux_1_2_1 import nix_flutter_secure_storage_linux_1_2_1
 from sods_packages.imported.nix_flutter_wrapped import nix_flutter_wrapped
 from sods_packages.imported.nix_flutter_rust_bridge_codegen import nix_flutter_rust_bridge_codegen
 from sods_packages.imported.nix_flutter_volume_controller import nix_flutter_volume_controller
@@ -14674,11 +14675,23 @@ from sods_packages.imported.nix_librespeed_cli import nix_librespeed_cli
 from sods_packages.imported.nix_librespeed_rust import nix_librespeed_rust
 from sods_packages.imported.nix_libresplit import nix_libresplit
 from sods_packages.imported.nix_librespot import nix_librespot
+from sods_packages.imported.nix_librespot_ma import nix_librespot_ma
+from sods_packages.imported.nix_libresprite import nix_libresprite
 from sods_packages.imported.nix_libressl import nix_libressl
 from sods_packages.imported.nix_librest import nix_librest
 from sods_packages.imported.nix_libreswan import nix_libreswan
 from sods_packages.imported.nix_libretls import nix_libretls
+from sods_packages.imported.nix_libretrack import nix_libretrack
+from sods_packages.imported.nix_libretranslate import nix_libretranslate
+from sods_packages.imported.nix_libretro_core_info import nix_libretro_core_info
+from sods_packages.imported.nix_libretro_shaders_slang import nix_libretro_shaders_slang
 from sods_packages.imported.nix_librevenge import nix_librevenge
+from sods_packages.imported.nix_librevna import nix_librevna
+from sods_packages.imported.nix_librewolf import nix_librewolf
+from sods_packages.imported.nix_librewolf_bin import nix_librewolf_bin
+from sods_packages.imported.nix_librewolf_bin_unwrapped import nix_librewolf_bin_unwrapped
+from sods_packages.imported.nix_librewolf_unwrapped import nix_librewolf_unwrapped
+from sods_packages.imported.nix_librice import nix_librice
 from sods_packages.imported.nix_librime import nix_librime
 from sods_packages.imported.nix_librime_lua import nix_librime_lua
 from sods_packages.imported.nix_librime_octagram import nix_librime_octagram
@@ -16950,6 +16963,7 @@ from sods_packages.imported.nix_sqlite_connector_odbc import nix_sqlite_connecto
 from sods_packages.imported.nix_sqlite_net_pcl import nix_sqlite_net_pcl
 from sods_packages.imported.nix_sqlite_simple import nix_sqlite_simple
 from sods_packages.imported.nix_sqlite3 import nix_sqlite3
+from sods_packages.imported.nix_sqlite3_2_5_0 import nix_sqlite3_2_5_0
 from sods_packages.imported.nix_sqlite3_3_5_2 import nix_sqlite3_3_5_2
 from sods_packages.imported.nix_sqlite3_3_9_2 import nix_sqlite3_3_9_2
 from sods_packages.imported.nix_sqlite3_flutter_libs import nix_sqlite3_flutter_libs
@@ -26784,6 +26798,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fluidd', nix_fluidd),
   ('fluidsynth', nix_fluidsynth),
   ('flutter-secure-storage-linux', nix_flutter_secure_storage_linux),
+  ('flutter-secure-storage-linux-1.2.1', nix_flutter_secure_storage_linux_1_2_1),
   ('flutter-wrapped', nix_flutter_wrapped),
   ('flutter_rust_bridge_codegen', nix_flutter_rust_bridge_codegen),
   ('flutter_volume_controller', nix_flutter_volume_controller),
@@ -32489,11 +32504,23 @@ PACKAGES: Map[str, Package] = Map([
   ('librespeed-rust', nix_librespeed_rust),
   ('libresplit', nix_libresplit),
   ('librespot', nix_librespot),
+  ('librespot-ma', nix_librespot_ma),
+  ('libresprite', nix_libresprite),
   ('libressl', nix_libressl),
   ('librest', nix_librest),
   ('libreswan', nix_libreswan),
   ('libretls', nix_libretls),
+  ('libretrack', nix_libretrack),
+  ('libretranslate', nix_libretranslate),
+  ('libretro-core-info', nix_libretro_core_info),
+  ('libretro-shaders-slang', nix_libretro_shaders_slang),
   ('librevenge', nix_librevenge),
+  ('librevna', nix_librevna),
+  ('librewolf', nix_librewolf),
+  ('librewolf-bin', nix_librewolf_bin),
+  ('librewolf-bin-unwrapped', nix_librewolf_bin_unwrapped),
+  ('librewolf-unwrapped', nix_librewolf_unwrapped),
+  ('librice', nix_librice),
   ('librime', nix_librime),
   ('librime-lua', nix_librime_lua),
   ('librime-octagram', nix_librime_octagram),
@@ -34765,6 +34792,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sqlite-net-pcl', nix_sqlite_net_pcl),
   ('sqlite-simple', nix_sqlite_simple),
   ('sqlite3', nix_sqlite3),
+  ('sqlite3-2.5.0', nix_sqlite3_2_5_0),
   ('sqlite3-3.5.2', nix_sqlite3_3_5_2),
   ('sqlite3-3.9.2', nix_sqlite3_3_9_2),
   ('sqlite3_flutter_libs', nix_sqlite3_flutter_libs),

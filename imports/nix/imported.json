@@ -54788,6 +54788,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flutter_secure_storage_linux"
   },
+  "flutter-secure-storage-linux-1.2.1": {
+    "attr": "dependency:/nix/store/611ma529br3yqyk0x5m9ym8z2wb5zvmr-flutter-secure-storage-linux-1.2.1.drv",
+    "module": "nix_flutter_secure_storage_linux_1_2_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flutter_secure_storage_linux_1_2_1"
+  },
   "flutter-wrapped": {
     "aliases": [
       "flutter329",
@@ -90083,56 +90089,135 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librespot"
   },
+  "librespot-ma": {
+    "attr": "librespot-ma",
+    "module": "nix_librespot_ma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librespot_ma"
+  },
+  "libresprite": {
+    "attr": "libresprite",
+    "module": "nix_libresprite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libresprite"
+  },
   "libressl": {
-    "attr": "dependency:/nix/store/i1ds0dqvl5d8dp3i5yxmfbzj112gn2k5-libressl-4.4.1.drv",
+    "aliases": [
+      "libressl_4_3",
+      "libressl_4_4"
+    ],
+    "attr": "libressl",
     "module": "nix_libressl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libressl"
   },
   "librest": {
-    "attr": "dependency:/nix/store/qimy6yvcg6jwld879cgs7ygd09jzb60p-librest-0.10.2.drv",
+    "aliases": [
+      "librest_1_0"
+    ],
+    "attr": "librest",
     "module": "nix_librest",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librest"
   },
   "libreswan": {
-    "attr": "dependency:/nix/store/5nd0jkcm05rxid61kqc793pmk4rp31p5-libreswan-5.4.2.drv",
+    "attr": "libreswan",
     "module": "nix_libreswan",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libreswan"
   },
   "libretls": {
-    "attr": "dependency:/nix/store/phb56knnf88fs4lpvxsf1avwjppqhi95-libretls-3.8.1.drv",
+    "attr": "libretls",
     "module": "nix_libretls",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libretls"
   },
+  "libretrack": {
+    "attr": "libretrack",
+    "module": "nix_libretrack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libretrack"
+  },
+  "libretranslate": {
+    "attr": "libretranslate",
+    "module": "nix_libretranslate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libretranslate"
+  },
+  "libretro-core-info": {
+    "attr": "libretro-core-info",
+    "module": "nix_libretro_core_info",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libretro_core_info"
+  },
+  "libretro-shaders-slang": {
+    "attr": "libretro-shaders-slang",
+    "module": "nix_libretro_shaders_slang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libretro_shaders_slang"
+  },
   "librevenge": {
-    "attr": "dependency:/nix/store/36af2zkhagqw9xj8dxww6341nrymd8nc-librevenge-0.0.6.drv",
+    "attr": "librevenge",
     "module": "nix_librevenge",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librevenge"
   },
+  "librevna": {
+    "attr": "librevna",
+    "module": "nix_librevna",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librevna"
+  },
+  "librewolf": {
+    "attr": "librewolf",
+    "module": "nix_librewolf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librewolf"
+  },
+  "librewolf-bin": {
+    "attr": "librewolf-bin",
+    "module": "nix_librewolf_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librewolf_bin"
+  },
+  "librewolf-bin-unwrapped": {
+    "attr": "librewolf-bin-unwrapped",
+    "module": "nix_librewolf_bin_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librewolf_bin_unwrapped"
+  },
+  "librewolf-unwrapped": {
+    "attr": "librewolf-unwrapped",
+    "module": "nix_librewolf_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librewolf_unwrapped"
+  },
+  "librice": {
+    "attr": "librice",
+    "module": "nix_librice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librice"
+  },
   "librime": {
-    "attr": "dependency:/nix/store/y0qm9kcgs4h6rq0azm214q2mw3vr79fm-librime-1.18.0.drv",
+    "attr": "librime",
     "module": "nix_librime",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librime"
   },
   "librime-lua": {
-    "attr": "dependency:/nix/store/bgfjjd11bb4zbblx4in095cwks5r7g4g-librime-lua-0-unstable-2026-11-29.drv",
+    "attr": "librime-lua",
     "module": "nix_librime_lua",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librime_lua"
   },
   "librime-octagram": {
-    "attr": "dependency:/nix/store/brzrmwqkwfgriqixqswg8mbxphpq3dfa-librime-octagram-0-unstable-2026-08-31.drv",
+    "attr": "librime-octagram",
     "module": "nix_librime_octagram",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librime_octagram"
   },
   "librist": {
-    "attr": "dependency:/nix/store/v4xpdfqimmrriwv24zfsalpjdk7xw38x-librist-0.2.11.drv",
+    "attr": "librist",
     "module": "nix_librist",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librist"
@@ -103903,6 +103988,12 @@
     "module": "nix_sqlite3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlite3"
+  },
+  "sqlite3-2.5.0": {
+    "attr": "dependency:/nix/store/ps91mwk3cg1ffnhfwg40ibisjxzlcq0h-sqlite3-2.5.0.drv",
+    "module": "nix_sqlite3_2_5_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlite3_2_5_0"
   },
   "sqlite3-3.5.2": {
     "attr": "dependency:/nix/store/scp6fi97nd2g8r9h14wxk45svikz6w9h-sqlite3-3.5.2.drv",

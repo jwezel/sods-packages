@@ -17,7 +17,7 @@ nix_libressl = package(
   build_system=cmake_build_system,
   outputs=('bin', 'dev', 'out', 'man', 'nc'),
   impure_host_toolchain=True,
-  synopsis='Utility which reads and writes data across network connections — LibreSSL implementation',
+  synopsis='Free TLS/SSL implementation',
   home_page='https://www.libressl.org',
   license=' OR BSD-4-Clause OR 0BSD OR BSD-3-Clause OR GPL-3.0 OR ISC OR OpenSSL',
 )
