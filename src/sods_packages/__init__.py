@@ -15290,11 +15290,33 @@ from sods_packages.imported.nix_lisette import nix_lisette
 from sods_packages.imported.nix_lisgd import nix_lisgd
 from sods_packages.imported.nix_listadmin import nix_listadmin
 from sods_packages.imported.nix_listen1 import nix_listen1
+from sods_packages.imported.nix_listenbrainz_mpd import nix_listenbrainz_mpd
+from sods_packages.imported.nix_listmonk import nix_listmonk
+from sods_packages.imported.nix_listres import nix_listres
 from sods_packages.imported.nix_lit import nix_lit
+from sods_packages.imported.nix_lite import nix_lite
+from sods_packages.imported.nix_lite_xl import nix_lite_xl
+from sods_packages.imported.nix_litebrowser import nix_litebrowser
+from sods_packages.imported.nix_litecli import nix_litecli
+from sods_packages.imported.nix_litefs import nix_litefs
+from sods_packages.imported.nix_litehtml import nix_litehtml
+from sods_packages.imported.nix_litellm import nix_litellm
+from sods_packages.imported.nix_litemdview import nix_litemdview
+from sods_packages.imported.nix_liteparse import nix_liteparse
+from sods_packages.imported.nix_literata import nix_literata
+from sods_packages.imported.nix_literate import nix_literate
 from sods_packages.imported.nix_litestar import nix_litestar
 from sods_packages.imported.nix_litestar_htmx import nix_litestar_htmx
+from sods_packages.imported.nix_litestream import nix_litestream
+from sods_packages.imported.nix_litmus import nix_litmus
+from sods_packages.imported.nix_litmusctl import nix_litmusctl
+from sods_packages.imported.nix_litterbox import nix_litterbox
+from sods_packages.imported.nix_little_boxes import nix_little_boxes
+from sods_packages.imported.nix_littlegptracker import nix_littlegptracker
 from sods_packages.imported.nix_littleutils import nix_littleutils
+from sods_packages.imported.nix_live_server import nix_live_server
 from sods_packages.imported.nix_live555 import nix_live555
+from sods_packages.imported.nix_livebook import nix_livebook
 from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
 from sods_packages.imported.nix_llama_cpp import nix_llama_cpp
 from sods_packages.imported.nix_lld import nix_lld
@@ -16019,6 +16041,7 @@ from sods_packages.imported.nix_openjdk_minimal_jre import nix_openjdk_minimal_j
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_openjph import nix_openjph
 from sods_packages.imported.nix_openldap import nix_openldap
+from sods_packages.imported.nix_openlibm import nix_openlibm
 from sods_packages.imported.nix_openmesh import nix_openmesh
 from sods_packages.imported.nix_openmp import nix_openmp
 from sods_packages.imported.nix_openmp_19_1_7 import nix_openmp_19_1_7
@@ -17423,6 +17446,7 @@ from sods_packages.imported.nix_stringbuilder import nix_stringbuilder
 from sods_packages.imported.nix_stringext import nix_stringext
 from sods_packages.imported.nix_strip_ansi_escape import nix_strip_ansi_escape
 from sods_packages.imported.nix_strip_nondeterminism import nix_strip_nondeterminism
+from sods_packages.imported.nix_stuffbin import nix_stuffbin
 from sods_packages.imported.nix_sudo import nix_sudo
 from sods_packages.imported.nix_suil import nix_suil
 from sods_packages.imported.nix_suitesparse import nix_suitesparse
@@ -33530,11 +33554,33 @@ PACKAGES: Map[str, Package] = Map([
   ('lisgd', nix_lisgd),
   ('listadmin', nix_listadmin),
   ('listen1', nix_listen1),
+  ('listenbrainz-mpd', nix_listenbrainz_mpd),
+  ('listmonk', nix_listmonk),
+  ('listres', nix_listres),
   ('lit', nix_lit),
+  ('lite', nix_lite),
+  ('lite-xl', nix_lite_xl),
+  ('litebrowser', nix_litebrowser),
+  ('litecli', nix_litecli),
+  ('litefs', nix_litefs),
+  ('litehtml', nix_litehtml),
+  ('litellm', nix_litellm),
+  ('litemdview', nix_litemdview),
+  ('liteparse', nix_liteparse),
+  ('literata', nix_literata),
+  ('literate', nix_literate),
   ('litestar', nix_litestar),
   ('litestar-htmx', nix_litestar_htmx),
+  ('litestream', nix_litestream),
+  ('litmus', nix_litmus),
+  ('litmusctl', nix_litmusctl),
+  ('litterbox', nix_litterbox),
+  ('little_boxes', nix_little_boxes),
+  ('littlegptracker', nix_littlegptracker),
   ('littleutils', nix_littleutils),
+  ('live-server', nix_live_server),
   ('live555', nix_live555),
+  ('livebook', nix_livebook),
   ('lksctp-tools', nix_lksctp_tools),
   ('llama-cpp', nix_llama_cpp),
   ('lld', nix_lld),
@@ -34259,6 +34305,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openjpeg', nix_openjpeg),
   ('openjph', nix_openjph),
   ('openldap', nix_openldap),
+  ('openlibm', nix_openlibm),
   ('openmesh', nix_openmesh),
   ('openmp', nix_openmp),
   ('openmp-19.1.7', nix_openmp_19_1_7),
@@ -35663,6 +35710,7 @@ PACKAGES: Map[str, Package] = Map([
   ('stringext', nix_stringext),
   ('strip-ansi-escape', nix_strip_ansi_escape),
   ('strip-nondeterminism', nix_strip_nondeterminism),
+  ('stuffbin', nix_stuffbin),
   ('sudo', nix_sudo),
   ('suil', nix_suil),
   ('suitesparse', nix_suitesparse),

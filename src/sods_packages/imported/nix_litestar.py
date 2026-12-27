@@ -4,30 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_pytest_mock import nix_pytest_mock
-from sods_packages.imported.nix_msgspec import nix_msgspec
-from sods_packages.imported.nix_rich import nix_rich
-from sods_packages.imported.nix_anyio import nix_anyio
-from sods_packages.imported.nix_pytest_rerunfailures import nix_pytest_rerunfailures
-from sods_packages.imported.nix_httpx_sse import nix_httpx_sse
-from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
-from sods_packages.imported.nix_pytest_xdist import nix_pytest_xdist
-from sods_packages.imported.nix_multidict import nix_multidict
-from sods_packages.imported.nix_trio import nix_trio
-from sods_packages.imported.nix_pytest_timeout import nix_pytest_timeout
-from sods_packages.imported.nix_time_machine import nix_time_machine
-from sods_packages.imported.nix_click_8_5_1 import nix_click_8_5_1
-from sods_packages.imported.nix_pyyaml import nix_pyyaml
-from sods_packages.imported.nix_httpx import nix_httpx
-from sods_packages.imported.nix_multipart import nix_multipart
-from sods_packages.imported.nix_sniffio import nix_sniffio
-from sods_packages.imported.nix_pytest_lazy_fixtures import nix_pytest_lazy_fixtures
-from sods_packages.imported.nix_litestar_htmx import nix_litestar_htmx
-from sods_packages.imported.nix_rich_click import nix_rich_click
-from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
-from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_polyfactory import nix_polyfactory
-from sods_packages.imported.nix_hatchling import nix_hatchling
 
 nix_litestar = package(
   name='litestar',
@@ -41,32 +17,6 @@ nix_litestar = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
-  inputs=(
-    nix_pytest_mock,
-    nix_msgspec,
-    nix_rich,
-    nix_anyio,
-    nix_pytest_rerunfailures,
-    nix_httpx_sse,
-    nix_typing_extensions,
-    nix_pytest_xdist,
-    nix_multidict,
-    nix_trio,
-    nix_pytest_timeout,
-    nix_time_machine,
-    nix_click_8_5_1,
-    nix_pyyaml,
-    nix_httpx,
-    nix_multipart,
-    nix_sniffio,
-    nix_pytest_lazy_fixtures,
-    nix_litestar_htmx,
-    nix_rich_click,
-    nix_pytest_asyncio,
-    nix_python3,
-    nix_polyfactory,
-    nix_hatchling,
-  ),
   impure_host_toolchain=True,
   synopsis='Production-ready, Light, Flexible and Extensible ASGI API framework',
   home_page='https://litestar.dev/',

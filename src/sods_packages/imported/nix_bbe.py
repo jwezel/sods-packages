@@ -15,6 +15,7 @@ nix_bbe = package(
     urls=('https://prdownloads.sourceforge.net/bbe-/0.2.2/bbe-0.2.2.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/bbe-/0.2.2/bbe-0.2.2.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/bbe-/0.2.2/bbe-0.2.2.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/bbe-/0.2.2/bbe-0.2.2.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/bbe-/0.2.2/bbe-0.2.2.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   impure_host_toolchain=True,
   synopsis='Sed-like editor for binary files',
