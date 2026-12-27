@@ -8,6 +8,7 @@ from sods_packages.imported.nix_wayland import nix_wayland
 from sods_packages.imported.nix_packaging import nix_packaging
 from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
 from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_llvm import nix_llvm
 from sods_packages.imported.nix_libunwind import nix_libunwind
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
 from sods_packages.imported.nix_libxshmfence import nix_libxshmfence
@@ -20,11 +21,12 @@ from sods_packages.imported.nix_directx_headers import nix_directx_headers
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_venus_protocol import nix_venus_protocol
 from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_clang_21_1_8 import nix_clang_21_1_8
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods.pkgs import file
 from sods_packages.imported.nix_pyyaml import nix_pyyaml
 from sods_packages.imported.nix_glslang import nix_glslang
-from sods_packages.imported.nix_mako import nix_mako
+from sods_packages.imported.nix_mako_1_4_1 import nix_mako_1_4_1
 from sods_packages.imported.nix_SPIRV_LLVM_Translator import nix_SPIRV_LLVM_Translator
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_libdisplay_info import nix_libdisplay_info
@@ -40,14 +42,12 @@ from sods.pkgs import zstd
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libva_minimal import nix_libva_minimal
 from sods_packages.imported.nix_valgrind import nix_valgrind
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
 from sods_packages.imported.nix_ply import nix_ply
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_lm_sensors import nix_lm_sensors
-from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_pycparser import nix_pycparser
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
 
@@ -68,6 +68,7 @@ nix_mesa = package(
     nix_packaging,
     nix_libxcb_keysyms,
     nix_expat,
+    nix_llvm,
     nix_libunwind,
     nix_wayland_scanner,
     nix_libxshmfence,
@@ -80,11 +81,12 @@ nix_mesa = package(
     nix_libxext,
     nix_venus_protocol,
     nix_libx11,
+    nix_clang_21_1_8,
     nix_libglvnd,
     file,
     nix_pyyaml,
     nix_glslang,
-    nix_mako,
+    nix_mako_1_4_1,
     nix_SPIRV_LLVM_Translator,
     nix_rustc,
     nix_libdisplay_info,
@@ -100,14 +102,12 @@ nix_mesa = package(
     nix_xorgproto,
     nix_libva_minimal,
     nix_valgrind,
-    nix_meson,
     nix_libxfixes,
     nix_ply,
     nix_python3,
     nix_wayland_protocols,
     nix_libpng_apng,
     nix_lm_sensors,
-    nix_ninja,
     nix_pycparser,
     nix_mesa_libgbm,
   ),

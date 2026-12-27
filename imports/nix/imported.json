@@ -11951,6 +11951,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SPIRV_LLVM_Translator"
   },
+  "SPIRV-LLVM-Translator-22.1.7": {
+    "attr": "dependency:/nix/store/km5daxzpvdnh4brrwc5w5mkzyzwpq6b5-SPIRV-LLVM-Translator-22.1.7.drv",
+    "module": "nix_SPIRV_LLVM_Translator_22_1_7",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SPIRV_LLVM_Translator_22_1_7"
+  },
   "SQLite": {
     "attr": "dependency:/nix/store/3p61rzssh2jwlr4gw7p3pmvz9agy6mk6-SQLite-3.53.4.drv",
     "module": "nix_SQLite",
@@ -101260,17 +101266,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_meowlnir"
   },
+  "meowpdf": {
+    "attr": "meowpdf",
+    "module": "nix_meowpdf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meowpdf"
+  },
+  "mepo": {
+    "attr": "mepo",
+    "module": "nix_mepo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mepo"
+  },
+  "meraki-cli": {
+    "attr": "meraki-cli",
+    "module": "nix_meraki_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meraki_cli"
+  },
   "mercantile": {
     "attr": "dependency:/nix/store/hhiszjmn38zff1m7pdrf4nrcvp8lshb0-python3.14-mercantile-1.2.1.drv",
     "module": "nix_mercantile",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mercantile"
   },
+  "mercure": {
+    "attr": "mercure",
+    "module": "nix_mercure",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mercure"
+  },
   "mercurial": {
-    "attr": "dependency:/nix/store/2hbvvc7kkjy3ppa08arhksii0agnf1dr-mercurial-7.2.2.drv",
+    "attr": "mercurial",
     "module": "nix_mercurial",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mercurial"
+  },
+  "mercurial-full": {
+    "attr": "mercurialFull",
+    "module": "nix_mercurial_full",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mercurial_full"
+  },
+  "mercury": {
+    "attr": "mercury",
+    "module": "nix_mercury",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mercury"
+  },
+  "merecat": {
+    "attr": "merecat",
+    "module": "nix_merecat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_merecat"
+  },
+  "merge-fmt": {
+    "attr": "merge-fmt",
+    "module": "nix_merge_fmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_merge_fmt"
+  },
+  "merge-ut-dictionaries": {
+    "attr": "merge-ut-dictionaries",
+    "module": "nix_merge_ut_dictionaries",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_merge_ut_dictionaries"
   },
   "merge3": {
     "attr": "dependency:/nix/store/nvpmz57mk6jlzhywsyhyz991r7sqb68a-python3.14-merge3-0.0.16.drv",
@@ -101284,38 +101344,98 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mergedeep"
   },
+  "mergerfs": {
+    "attr": "mergerfs",
+    "module": "nix_mergerfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mergerfs"
+  },
+  "mergerfs-tools": {
+    "attr": "mergerfs-tools",
+    "module": "nix_mergerfs_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mergerfs_tools"
+  },
+  "mergiraf": {
+    "attr": "mergiraf",
+    "module": "nix_mergiraf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mergiraf"
+  },
+  "meritous": {
+    "attr": "meritous",
+    "module": "nix_meritous",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_meritous"
+  },
+  "merkaartor": {
+    "attr": "merkaartor",
+    "module": "nix_merkaartor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_merkaartor"
+  },
   "merlin-lib": {
     "attr": "dependency:/nix/store/vjy90df5fvp2d5zxcc660yk27cqgqiyl-ocaml5.5.2-merlin-lib-5.9.1-505.drv",
     "module": "nix_merlin_lib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_merlin_lib"
   },
+  "mermaid-cli": {
+    "attr": "mermaid-cli",
+    "module": "nix_mermaid_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mermaid_cli"
+  },
+  "mermaid-filter": {
+    "attr": "mermaid-filter",
+    "module": "nix_mermaid_filter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mermaid_filter"
+  },
+  "mermerd": {
+    "attr": "mermerd",
+    "module": "nix_mermerd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mermerd"
+  },
+  "merriweather": {
+    "attr": "merriweather",
+    "module": "nix_merriweather",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_merriweather"
+  },
+  "merriweather-sans": {
+    "attr": "merriweather-sans",
+    "module": "nix_merriweather_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_merriweather_sans"
+  },
   "merve": {
-    "attr": "dependency:/nix/store/wfzrkayy9gk51xmqkfqlgxrh2hpi7n4m-merve-1.2.2.drv",
+    "attr": "merve",
     "module": "nix_merve",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_merve"
   },
   "mesa": {
-    "attr": "dependency:/nix/store/6pliypim7rnrkqb84p48sf2flpdh1ikj-mesa-26.3.2.drv",
+    "attr": "mesa",
     "module": "nix_mesa",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mesa"
   },
   "mesa-demos": {
-    "attr": "dependency:/nix/store/vbh0041wm44aqcqaqwiark98n8i855fp-mesa-demos-9.0.0.drv",
+    "attr": "mesa-demos",
     "module": "nix_mesa_demos",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mesa_demos"
   },
   "mesa-gl-headers": {
-    "attr": "dependency:/nix/store/jwvz8g5r75d833g9624avsw8qmh95x0i-mesa-gl-headers-25.1.0.drv",
+    "attr": "mesa-gl-headers",
     "module": "nix_mesa_gl_headers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mesa_gl_headers"
   },
   "mesa-libclc": {
-    "attr": "dependency:/nix/store/n62wjz4n5i17b06kgn4s0jh8n8qc1501-mesa-libclc-22.1.8.3.drv",
+    "attr": "mesa-libclc",
     "module": "nix_mesa_libclc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mesa_libclc"

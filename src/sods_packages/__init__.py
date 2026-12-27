@@ -1993,6 +1993,7 @@ from sods_packages.imported.nix_SMBLibrary import nix_SMBLibrary
 from sods_packages.imported.nix_SMBLibrary_Win32 import nix_SMBLibrary_Win32
 from sods_packages.imported.nix_SOAP_Lite import nix_SOAP_Lite
 from sods_packages.imported.nix_SPIRV_LLVM_Translator import nix_SPIRV_LLVM_Translator
+from sods_packages.imported.nix_SPIRV_LLVM_Translator_22_1_7 import nix_SPIRV_LLVM_Translator_22_1_7
 from sods_packages.imported.nix_SQLite import nix_SQLite
 from sods_packages.imported.nix_SQLitePCLRaw_bundle_e_sqlcipher import nix_SQLitePCLRaw_bundle_e_sqlcipher
 from sods_packages.imported.nix_SQLitePCLRaw_bundle_e_sqlite3 import nix_SQLitePCLRaw_bundle_e_sqlite3
@@ -16470,11 +16471,30 @@ from sods_packages.imported.nix_menyoki import nix_menyoki
 from sods_packages.imported.nix_meow import nix_meow
 from sods_packages.imported.nix_meowfetch import nix_meowfetch
 from sods_packages.imported.nix_meowlnir import nix_meowlnir
+from sods_packages.imported.nix_meowpdf import nix_meowpdf
+from sods_packages.imported.nix_mepo import nix_mepo
+from sods_packages.imported.nix_meraki_cli import nix_meraki_cli
 from sods_packages.imported.nix_mercantile import nix_mercantile
+from sods_packages.imported.nix_mercure import nix_mercure
 from sods_packages.imported.nix_mercurial import nix_mercurial
+from sods_packages.imported.nix_mercurial_full import nix_mercurial_full
+from sods_packages.imported.nix_mercury import nix_mercury
+from sods_packages.imported.nix_merecat import nix_merecat
+from sods_packages.imported.nix_merge_fmt import nix_merge_fmt
+from sods_packages.imported.nix_merge_ut_dictionaries import nix_merge_ut_dictionaries
 from sods_packages.imported.nix_merge3 import nix_merge3
 from sods_packages.imported.nix_mergedeep import nix_mergedeep
+from sods_packages.imported.nix_mergerfs import nix_mergerfs
+from sods_packages.imported.nix_mergerfs_tools import nix_mergerfs_tools
+from sods_packages.imported.nix_mergiraf import nix_mergiraf
+from sods_packages.imported.nix_meritous import nix_meritous
+from sods_packages.imported.nix_merkaartor import nix_merkaartor
 from sods_packages.imported.nix_merlin_lib import nix_merlin_lib
+from sods_packages.imported.nix_mermaid_cli import nix_mermaid_cli
+from sods_packages.imported.nix_mermaid_filter import nix_mermaid_filter
+from sods_packages.imported.nix_mermerd import nix_mermerd
+from sods_packages.imported.nix_merriweather import nix_merriweather
+from sods_packages.imported.nix_merriweather_sans import nix_merriweather_sans
 from sods_packages.imported.nix_merve import nix_merve
 from sods_packages.imported.nix_mesa import nix_mesa
 from sods_packages.imported.nix_mesa_demos import nix_mesa_demos
@@ -21330,6 +21350,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SMBLibrary.Win32', nix_SMBLibrary_Win32),
   ('SOAP-Lite', nix_SOAP_Lite),
   ('SPIRV-LLVM-Translator', nix_SPIRV_LLVM_Translator),
+  ('SPIRV-LLVM-Translator-22.1.7', nix_SPIRV_LLVM_Translator_22_1_7),
   ('SQLite', nix_SQLite),
   ('SQLitePCLRaw.bundle_e_sqlcipher', nix_SQLitePCLRaw_bundle_e_sqlcipher),
   ('SQLitePCLRaw.bundle_e_sqlite3', nix_SQLitePCLRaw_bundle_e_sqlite3),
@@ -35807,11 +35828,30 @@ PACKAGES: Map[str, Package] = Map([
   ('meow', nix_meow),
   ('meowfetch', nix_meowfetch),
   ('meowlnir', nix_meowlnir),
+  ('meowpdf', nix_meowpdf),
+  ('mepo', nix_mepo),
+  ('meraki-cli', nix_meraki_cli),
   ('mercantile', nix_mercantile),
+  ('mercure', nix_mercure),
   ('mercurial', nix_mercurial),
+  ('mercurial-full', nix_mercurial_full),
+  ('mercury', nix_mercury),
+  ('merecat', nix_merecat),
+  ('merge-fmt', nix_merge_fmt),
+  ('merge-ut-dictionaries', nix_merge_ut_dictionaries),
   ('merge3', nix_merge3),
   ('mergedeep', nix_mergedeep),
+  ('mergerfs', nix_mergerfs),
+  ('mergerfs-tools', nix_mergerfs_tools),
+  ('mergiraf', nix_mergiraf),
+  ('meritous', nix_meritous),
+  ('merkaartor', nix_merkaartor),
   ('merlin-lib', nix_merlin_lib),
+  ('mermaid-cli', nix_mermaid_cli),
+  ('mermaid-filter', nix_mermaid_filter),
+  ('mermerd', nix_mermerd),
+  ('merriweather', nix_merriweather),
+  ('merriweather-sans', nix_merriweather_sans),
   ('merve', nix_merve),
   ('mesa', nix_mesa),
   ('mesa-demos', nix_mesa_demos),

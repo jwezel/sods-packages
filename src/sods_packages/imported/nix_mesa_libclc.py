@@ -4,8 +4,8 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_SPIRV_LLVM_Translator import nix_SPIRV_LLVM_Translator
-from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_llvm_22_1_8 import nix_llvm_22_1_8
+from sods_packages.imported.nix_SPIRV_LLVM_Translator_22_1_7 import nix_SPIRV_LLVM_Translator_22_1_7
 
 nix_mesa_libclc = package(
   name='mesa-libclc',
@@ -19,8 +19,8 @@ nix_mesa_libclc = package(
   ),
   build_system=cmake_build_system,
   inputs=(
-    nix_SPIRV_LLVM_Translator,
-    nix_cmake,
+    nix_llvm_22_1_8,
+    nix_SPIRV_LLVM_Translator_22_1_7,
   ),
   impure_host_toolchain=True,
   synopsis='Mesa fork of libclc, for use with Rusticl',
