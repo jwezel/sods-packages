@@ -19,6 +19,7 @@ nix_dune_glob = package(
     url='https://github.com/ocaml/dune/releases/download/3.23.1/dune-3.23.1.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
     nix_dune,

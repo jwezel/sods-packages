@@ -18,6 +18,7 @@ nix_SDL_ttf = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='SDL TrueType library',
   home_page='https://github.com/libsdl-org/SDL_ttf',

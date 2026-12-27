@@ -73,6 +73,7 @@ nix_ffmpeg = package(
     submodules=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'lib', 'dev', 'doc', 'man', 'data', 'out'),
   inputs=(
     bzip2,

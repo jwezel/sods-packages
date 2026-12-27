@@ -10,7 +10,7 @@ from sods_packages.imported.nix_libice import nix_libice
 from sods_packages.imported.nix_libsm import nix_libsm
 from sods_packages.imported.nix_help2man import nix_help2man
 from sods_packages.imported.nix_libx11 import nix_libx11
-from sods_packages.imported.nix_libftdi import nix_libftdi
+from sods_packages.imported.nix_libftdi_1_5_unstable_2023_12_21 import nix_libftdi_1_5_unstable_2023_12_21
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 
@@ -33,7 +33,7 @@ nix_lirc = package(
     nix_libsm,
     nix_help2man,
     nix_libx11,
-    nix_libftdi,
+    nix_libftdi_1_5_unstable_2023_12_21,
     nix_systemd_minimal_libs,
     nix_alsa_lib,
   ),
