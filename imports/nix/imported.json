@@ -56516,6 +56516,9 @@
     "variable": "nix_freefont_ttf"
   },
   "freeglut": {
+    "aliases": [
+      "libglut"
+    ],
     "attr": "freeglut",
     "module": "nix_freeglut",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -87420,83 +87423,109 @@
     "variable": "nix_libgit2"
   },
   "libgit2-glib": {
-    "attr": "dependency:/nix/store/a77fkj57hz246gwmrk92ja9ijvyl0mm2-libgit2-glib-1.2.1.drv",
+    "attr": "libgit2-glib",
     "module": "nix_libgit2_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgit2_glib"
   },
   "libglibutil": {
-    "attr": "dependency:/nix/store/darlj45q13iyp1d87ifm3pf53387yfh1-libglibutil-1.0.83.drv",
+    "attr": "libglibutil",
     "module": "nix_libglibutil",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libglibutil"
   },
   "libglvnd": {
-    "aliases": [
-      "libGL",
-      "libGLX"
-    ],
-    "attr": "dependency:/nix/store/d617gkmk7mr3r4zi3sbln7439q4addyb-libglvnd-1.7.0.drv",
+    "attr": "libglvnd",
     "module": "nix_libglvnd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libglvnd"
   },
   "libglycin": {
-    "attr": "dependency:/nix/store/7d9gyamdswz304ayypibv1wx216vvmn4-libglycin-2.2.3.drv",
+    "attr": "libglycin",
     "module": "nix_libglycin",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libglycin"
   },
   "libglycin-gtk4": {
-    "attr": "dependency:/nix/store/pxax32mlqh21x9syz7safdpxifpzqcrx-libglycin-gtk4-2.2.3.drv",
+    "attr": "libglycin-gtk4",
     "module": "nix_libglycin_gtk4",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libglycin_gtk4"
   },
   "libgmpris": {
-    "attr": "dependency:/nix/store/wawy4v65zzf6xanvczjvfp5sxws22x2z-libgmpris-2.2.1-8.drv",
+    "attr": "libgmpris",
     "module": "nix_libgmpris",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgmpris"
   },
   "libgnome-games-support": {
-    "attr": "dependency:/nix/store/nkvryhsl1lx53k07j5p8574rkx6wahcs-libgnome-games-support-1.8.2.drv",
+    "attr": "libgnome-games-support",
     "module": "nix_libgnome_games_support",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgnome_games_support"
   },
+  "libgnome-keyring": {
+    "attr": "libgnome-keyring",
+    "module": "nix_libgnome_keyring",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgnome_keyring"
+  },
   "libgnomekbd": {
-    "attr": "dependency:/nix/store/mq0hxv6a2mv73q4qc0f86rwzq0v0y62a-libgnomekbd-3.28.1.drv",
+    "attr": "libgnomekbd",
     "module": "nix_libgnomekbd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgnomekbd"
   },
+  "libgnt": {
+    "attr": "libgnt",
+    "module": "nix_libgnt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgnt"
+  },
   "libgnunetchat": {
-    "attr": "dependency:/nix/store/ag6igr750s6rbpvl3mx57mgfjghgkssb-libgnunetchat-0.6.1.drv",
+    "attr": "libgnunetchat",
     "module": "nix_libgnunetchat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgnunetchat"
   },
   "libgnurl": {
-    "attr": "dependency:/nix/store/7nqpyb3r72afdm7c1xbihphqmd8qdcw5-libgnurl-7.72.0.drv",
+    "attr": "libgnurl",
     "module": "nix_libgnurl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgnurl"
   },
+  "libgourou": {
+    "attr": "libgourou",
+    "module": "nix_libgourou",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgourou"
+  },
+  "libgovirt": {
+    "attr": "libgovirt",
+    "module": "nix_libgovirt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgovirt"
+  },
   "libgpg-error": {
-    "attr": "dependency:/nix/store/wd14wi9fq1d6c2crhn3r2l6pzwbmzxm6-libgpg-error-1.61.drv",
+    "aliases": [
+      "libgpg-error-gen-posix-lock-obj"
+    ],
+    "attr": "libgpg-error",
     "module": "nix_libgpg_error",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgpg_error"
   },
   "libgphoto2": {
-    "attr": "dependency:/nix/store/bp3lgh4j6px8b90zaj19lxkqckhb68wn-libgphoto2-2.5.34.drv",
+    "attr": "libgphoto2",
     "module": "nix_libgphoto2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgphoto2"
   },
   "libgpiod": {
-    "attr": "dependency:/nix/store/wlwvcfa60nfl66h2s6h0i8mksn46kbc8-libgpiod-1.6.4.drv",
+    "aliases": [
+      "libgpiod_1"
+    ],
+    "attr": "libgpiod",
     "module": "nix_libgpiod",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgpiod"
@@ -87507,11 +87536,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgpiod_2_2_4"
   },
+  "libgpod": {
+    "attr": "libgpod",
+    "module": "nix_libgpod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgpod"
+  },
+  "libgrapheme": {
+    "attr": "libgrapheme",
+    "module": "nix_libgrapheme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgrapheme"
+  },
+  "libgringotts": {
+    "attr": "libgringotts",
+    "module": "nix_libgringotts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgringotts"
+  },
   "libgsf": {
-    "attr": "dependency:/nix/store/dh6v9njnw9pzsaa3w2v6ky8xvi4j1grz-libgsf-1.14.60.drv",
+    "attr": "libgsf",
     "module": "nix_libgsf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgsf"
+  },
+  "libgssglue": {
+    "attr": "libgssglue",
+    "module": "nix_libgssglue",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgssglue"
   },
   "libgtop": {
     "attr": "dependency:/nix/store/r28wjyxdfn32mkyrbr2hm1p06w539dsg-libgtop-2.41.3.drv",
@@ -88052,6 +88105,12 @@
     "module": "nix_libmcfp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmcfp"
+  },
+  "libmcrypt": {
+    "attr": "dependency:/nix/store/gbscx1nhm9w22yjqgg8bw3qzs6xm6hsk-libmcrypt-2.5.8.drv",
+    "module": "nix_libmcrypt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmcrypt"
   },
   "libmd": {
     "attr": "dependency:/nix/store/ydqlc31i6dwh696n7j49jb72g6jzgdyh-libmd-1.3.0.drv",
@@ -105179,6 +105238,12 @@
     "module": "nix_update_checker",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_update_checker"
+  },
+  "updfparser": {
+    "attr": "dependency:/nix/store/m34gm3waismyjh72qk8jamspmv4kcl4l-updfparser-0-unstable-2024-03-24.drv",
+    "module": "nix_updfparser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_updfparser"
   },
   "uplink.NET": {
     "attr": "dependency:/nix/store/1x4q2aa97cf0pccqh5019qhc3971js5y-uplink.NET-2.14.3623.drv",

@@ -11,7 +11,7 @@ from sods_packages.imported.nix_libexif import nix_libexif
 from sods.pkgs import bash
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_gd import nix_gd
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_libgphoto2 = package(
@@ -34,7 +34,7 @@ nix_libgphoto2 = package(
     bash,
     nix_libusb,
     nix_gd,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
     nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,

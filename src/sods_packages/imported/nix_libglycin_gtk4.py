@@ -4,17 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_libseccomp import nix_libseccomp
-from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
-from sods_packages.imported.nix_libglycin import nix_libglycin
-from sods_packages.imported.nix_rustc import nix_rustc
-from sods_packages.imported.nix_gtk4 import nix_gtk4
-from sods_packages.imported.nix_fontconfig import nix_fontconfig
-from sods_packages.imported.nix_glib import nix_glib
-from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
-from sods_packages.imported.nix_vala import nix_vala
-from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_libglycin_gtk4 = package(
   name='libglycin-gtk4',
@@ -26,19 +15,6 @@ nix_libglycin_gtk4 = package(
   ),
   build_system=cargo_build_system,
   outputs=('out', 'dev', 'devdoc'),
-  inputs=(
-    nix_libseccomp,
-    nix_gobject_introspection_wrapped,
-    nix_libglycin,
-    nix_rustc,
-    nix_gtk4,
-    nix_fontconfig,
-    nix_glib,
-    nix_gi_docgen,
-    nix_vala,
-    nix_python3,
-    nix_cargo,
-  ),
   impure_host_toolchain=True,
   synopsis='C-Bindings to convert glycin frames to GDK Textures',
   home_page='https://gitlab.gnome.org/GNOME/glycin',

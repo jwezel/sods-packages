@@ -4,25 +4,28 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_kmod import nix_kmod
 from sods_packages.imported.nix_autoconf_archive import nix_autoconf_archive
 
 nix_libgpiod = package(
   name='libgpiod',
-  version='1.6.4',
+  version='2.2.4',
   source=origin(
-    name='libgpiod-1.6.4.tar.gz',
-    sha256='02myjz8zms4rpqqacs1arcvag6kf8xzzqz6n14v8a1yzd314m7c2',
-    url='https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/snapshot/libgpiod-1.6.4.tar.gz',
+    name='libgpiod',
+    sha256='03cz1zr36zn2122iwx27h1isanbiz0dhkqhqxnwa9bvsv9khkn9y',
+    url='https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git',
+    method='git-fetch',
+    commit='refs/tags/v2.2.4',
+    recursive=True,
+    directory=True,
+    submodules=True,
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
-    nix_kmod,
     nix_autoconf_archive,
   ),
   impure_host_toolchain=True,
   synopsis='C library and tools for interacting with the linux GPIO character device',
   home_page='https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/about/',
-  license='LGPL-2.0',
+  license='LGPL-2.1-or-later OR LGPL-3.0-or-later OR GPL-2.0-or-later',
 )

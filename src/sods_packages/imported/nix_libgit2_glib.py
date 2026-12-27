@@ -6,7 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_libssh2 import nix_libssh2
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_pygobject import nix_pygobject
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_vala import nix_vala
@@ -26,7 +26,7 @@ nix_libgit2_glib = package(
   inputs=(
     nix_gobject_introspection_wrapped,
     nix_libssh2,
-    nix_glib_2_90_1,
+    nix_glib,
     nix_pygobject,
     nix_gi_docgen,
     nix_vala,

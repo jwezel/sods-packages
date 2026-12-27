@@ -14259,14 +14259,22 @@ from sods_packages.imported.nix_libglycin import nix_libglycin
 from sods_packages.imported.nix_libglycin_gtk4 import nix_libglycin_gtk4
 from sods_packages.imported.nix_libgmpris import nix_libgmpris
 from sods_packages.imported.nix_libgnome_games_support import nix_libgnome_games_support
+from sods_packages.imported.nix_libgnome_keyring import nix_libgnome_keyring
 from sods_packages.imported.nix_libgnomekbd import nix_libgnomekbd
+from sods_packages.imported.nix_libgnt import nix_libgnt
 from sods_packages.imported.nix_libgnunetchat import nix_libgnunetchat
 from sods_packages.imported.nix_libgnurl import nix_libgnurl
+from sods_packages.imported.nix_libgourou import nix_libgourou
+from sods_packages.imported.nix_libgovirt import nix_libgovirt
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
 from sods_packages.imported.nix_libgphoto2 import nix_libgphoto2
 from sods_packages.imported.nix_libgpiod import nix_libgpiod
 from sods_packages.imported.nix_libgpiod_2_2_4 import nix_libgpiod_2_2_4
+from sods_packages.imported.nix_libgpod import nix_libgpod
+from sods_packages.imported.nix_libgrapheme import nix_libgrapheme
+from sods_packages.imported.nix_libgringotts import nix_libgringotts
 from sods_packages.imported.nix_libgsf import nix_libgsf
+from sods_packages.imported.nix_libgssglue import nix_libgssglue
 from sods_packages.imported.nix_libgtop import nix_libgtop
 from sods_packages.imported.nix_libgudev import nix_libgudev
 from sods_packages.imported.nix_libguestfs import nix_libguestfs
@@ -14355,6 +14363,7 @@ from sods_packages.imported.nix_libmatroska import nix_libmatroska
 from sods_packages.imported.nix_libmaxminddb import nix_libmaxminddb
 from sods_packages.imported.nix_libmbim import nix_libmbim
 from sods_packages.imported.nix_libmcfp import nix_libmcfp
+from sods_packages.imported.nix_libmcrypt import nix_libmcrypt
 from sods_packages.imported.nix_libmd import nix_libmd
 from sods_packages.imported.nix_libmediaart import nix_libmediaart
 from sods_packages.imported.nix_libmediainfo import nix_libmediainfo
@@ -17185,6 +17194,7 @@ from sods_packages.imported.nix_untangle import nix_untangle
 from sods_packages.imported.nix_unzip import nix_unzip
 from sods_packages.imported.nix_uopt import nix_uopt
 from sods_packages.imported.nix_update_checker import nix_update_checker
+from sods_packages.imported.nix_updfparser import nix_updfparser
 from sods_packages.imported.nix_uplink_NET import nix_uplink_NET
 from sods_packages.imported.nix_uplink_NET_Linux import nix_uplink_NET_Linux
 from sods_packages.imported.nix_uplink_NET_Mac import nix_uplink_NET_Mac
@@ -31877,14 +31887,22 @@ PACKAGES: Map[str, Package] = Map([
   ('libglycin-gtk4', nix_libglycin_gtk4),
   ('libgmpris', nix_libgmpris),
   ('libgnome-games-support', nix_libgnome_games_support),
+  ('libgnome-keyring', nix_libgnome_keyring),
   ('libgnomekbd', nix_libgnomekbd),
+  ('libgnt', nix_libgnt),
   ('libgnunetchat', nix_libgnunetchat),
   ('libgnurl', nix_libgnurl),
+  ('libgourou', nix_libgourou),
+  ('libgovirt', nix_libgovirt),
   ('libgpg-error', nix_libgpg_error),
   ('libgphoto2', nix_libgphoto2),
   ('libgpiod', nix_libgpiod),
   ('libgpiod-2.2.4', nix_libgpiod_2_2_4),
+  ('libgpod', nix_libgpod),
+  ('libgrapheme', nix_libgrapheme),
+  ('libgringotts', nix_libgringotts),
   ('libgsf', nix_libgsf),
+  ('libgssglue', nix_libgssglue),
   ('libgtop', nix_libgtop),
   ('libgudev', nix_libgudev),
   ('libguestfs', nix_libguestfs),
@@ -31973,6 +31991,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libmaxminddb', nix_libmaxminddb),
   ('libmbim', nix_libmbim),
   ('libmcfp', nix_libmcfp),
+  ('libmcrypt', nix_libmcrypt),
   ('libmd', nix_libmd),
   ('libmediaart', nix_libmediaart),
   ('libmediainfo', nix_libmediainfo),
@@ -34803,6 +34822,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unzip', nix_unzip),
   ('uopt', nix_uopt),
   ('update-checker', nix_update_checker),
+  ('updfparser', nix_updfparser),
   ('uplink.NET', nix_uplink_NET),
   ('uplink.NET.Linux', nix_uplink_NET_Linux),
   ('uplink.NET.Mac', nix_uplink_NET_Mac),
