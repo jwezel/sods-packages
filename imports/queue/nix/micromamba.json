@@ -1,9 +1,9 @@
 {
-  "attempts": 1,
+  "attempts": 2,
   "attr": "micromamba",
   "error": "micromamba: missing source metadata",
-  "last_triage_at": "2026-12-27T21:31:05Z",
-  "last_triage_error": "Session budget ran out while mamba-cpp dependency chain was still compiling (gettext). Applied fixes: (1) sods-packages/src/sods_packages/imported/nix_libuv.py now skips the check phase because libuv's chown/spawn tests fail as root in the build sandbox; (2) added manual package sods-packages/src/sods_packages/imported/nix_micromamba.py (Nixpkgs micromamba is a source-less wrapper that copies mamba-cpp's bin/mamba to bin/micromamba), registered it in imports/nix/imported.json and src/sods_packages/__init__.py. Remaining work: let `sods build mamba-cpp` finish (it was still building gettext at timeout), then run `sods build micromamba`, remove sods-packages/imports/queue/nix/micromamba.json, and run the offline pytest suite.",
+  "last_triage_at": "2026-12-27T22:50:39Z",
+  "last_triage_error": "Session budget ran out before mamba-cpp could be built. Kept fixes: sods-packages/src/sods_packages/imported/nix_libuv.py skips the check phase (libuv chown/spawn tests fail as root in the sandbox); sods-packages/src/sods_packages/imported/nix_micromamba.py is a manual wrapper copying mamba-cpp's bin/mamba to bin/micromamba, registered in imports/nix/imported.json and src/sods_packages/__init__.py. Remaining work: (1) glibc-locales-2.44 (dependency of libarchive -> libmamba -> mamba-cpp) fails with '/bin/sh: symbol lookup error: ...glibc-2.44/lib/libc.so.6: undefined symbol: __pointer_chk_guard' because GNU/CMake/Meson environment scripts add an input glibc lib dir to LD_LIBRARY_PATH, and its generic gnu-build-system tries to rebuild full glibc. Fix glibc-locales (e.g. manual phases using nix_glibc's bin/localedef to generate locale-archive, or skip the libc dir in LD_LIBRARY_PATH); verified experimentally that nix_glibc's localedef can build locale-archive from the glibc source tree's localedata/SUPPORTED. (2) go-1.27.4 also has nix_glibc as a direct input and uses generic gnu-build-system, so it will hit the same LD_LIBRARY_PATH crash and needs Go-specific build phases or glibc input handling. (3) 139 packages in the mamba-cpp dependency closure are still unbuilt, including heavy ones (go, icu4c, boost, rustc, systemd, glib). After those, run `sods build mamba-cpp`, `sods build micromamba`, remove sods-packages/imports/queue/nix/micromamba.json, and run the offline pytest suite.",
   "metadata": {
     "attr": "micromamba",
     "availableOnHost": true,
