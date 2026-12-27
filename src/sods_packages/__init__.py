@@ -14393,13 +14393,32 @@ from sods_packages.imported.nix_liblc3 import nix_liblc3
 from sods_packages.imported.nix_liblcf import nix_liblcf
 from sods_packages.imported.nix_libleidenalg import nix_libleidenalg
 from sods_packages.imported.nix_libliftoff import nix_libliftoff
+from sods_packages.imported.nix_liblinear import nix_liblinear
+from sods_packages.imported.nix_liblk import nix_liblk
 from sods_packages.imported.nix_liblo import nix_liblo
+from sods_packages.imported.nix_liblockfile import nix_liblockfile
+from sods_packages.imported.nix_liblogging import nix_liblogging
+from sods_packages.imported.nix_liblognorm import nix_liblognorm
+from sods_packages.imported.nix_libloot import nix_libloot
+from sods_packages.imported.nix_libloragw_2g4 import nix_libloragw_2g4
+from sods_packages.imported.nix_libloragw_sx1301 import nix_libloragw_sx1301
+from sods_packages.imported.nix_libloragw_sx1302 import nix_libloragw_sx1302
+from sods_packages.imported.nix_liblouis import nix_liblouis
 from sods_packages.imported.nix_liblqr_1 import nix_liblqr_1
+from sods_packages.imported.nix_liblscp import nix_liblscp
+from sods_packages.imported.nix_liblsl import nix_liblsl
 from sods_packages.imported.nix_libltc import nix_libltc
+from sods_packages.imported.nix_liblxi import nix_liblxi
+from sods_packages.imported.nix_liblzf import nix_liblzf
 from sods_packages.imported.nix_libmaa import nix_libmaa
 from sods_packages.imported.nix_libmad import nix_libmad
+from sods_packages.imported.nix_libmaddy_markdown import nix_libmaddy_markdown
+from sods_packages.imported.nix_libmamba import nix_libmamba
 from sods_packages.imported.nix_libmanette import nix_libmanette
 from sods_packages.imported.nix_libmanette_0_2_13_unstable_2025_10_10 import nix_libmanette_0_2_13_unstable_2025_10_10
+from sods_packages.imported.nix_libmatchbox import nix_libmatchbox
+from sods_packages.imported.nix_libmatekbd import nix_libmatekbd
+from sods_packages.imported.nix_libmatemixer import nix_libmatemixer
 from sods_packages.imported.nix_libmateweather import nix_libmateweather
 from sods_packages.imported.nix_libmatheval import nix_libmatheval
 from sods_packages.imported.nix_libmatroska import nix_libmatroska
@@ -16369,6 +16388,7 @@ from sods_packages.imported.nix_replace_megaparsec import nix_replace_megaparsec
 from sods_packages.imported.nix_repline import nix_repline
 from sods_packages.imported.nix_reporter import nix_reporter
 from sods_packages.imported.nix_reportlab import nix_reportlab
+from sods_packages.imported.nix_reproc import nix_reproc
 from sods_packages.imported.nix_req import nix_req
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_requests_file import nix_requests_file
@@ -32066,13 +32086,32 @@ PACKAGES: Map[str, Package] = Map([
   ('liblcf', nix_liblcf),
   ('libleidenalg', nix_libleidenalg),
   ('libliftoff', nix_libliftoff),
+  ('liblinear', nix_liblinear),
+  ('liblk', nix_liblk),
   ('liblo', nix_liblo),
+  ('liblockfile', nix_liblockfile),
+  ('liblogging', nix_liblogging),
+  ('liblognorm', nix_liblognorm),
+  ('libloot', nix_libloot),
+  ('libloragw-2g4', nix_libloragw_2g4),
+  ('libloragw-sx1301', nix_libloragw_sx1301),
+  ('libloragw-sx1302', nix_libloragw_sx1302),
+  ('liblouis', nix_liblouis),
   ('liblqr-1', nix_liblqr_1),
+  ('liblscp', nix_liblscp),
+  ('liblsl', nix_liblsl),
   ('libltc', nix_libltc),
+  ('liblxi', nix_liblxi),
+  ('liblzf', nix_liblzf),
   ('libmaa', nix_libmaa),
   ('libmad', nix_libmad),
+  ('libmaddy-markdown', nix_libmaddy_markdown),
+  ('libmamba', nix_libmamba),
   ('libmanette', nix_libmanette),
   ('libmanette-0.2.13-unstable-2025-10-10', nix_libmanette_0_2_13_unstable_2025_10_10),
+  ('libmatchbox', nix_libmatchbox),
+  ('libmatekbd', nix_libmatekbd),
+  ('libmatemixer', nix_libmatemixer),
   ('libmateweather', nix_libmateweather),
   ('libmatheval', nix_libmatheval),
   ('libmatroska', nix_libmatroska),
@@ -34042,6 +34081,7 @@ PACKAGES: Map[str, Package] = Map([
   ('repline', nix_repline),
   ('reporter', nix_reporter),
   ('reportlab', nix_reportlab),
+  ('reproc', nix_reproc),
   ('req', nix_req),
   ('requests', nix_requests),
   ('requests-file', nix_requests_file),

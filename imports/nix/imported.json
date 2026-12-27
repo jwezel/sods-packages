@@ -88302,23 +88302,110 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libliftoff"
   },
+  "liblinear": {
+    "attr": "liblinear",
+    "module": "nix_liblinear",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liblinear"
+  },
+  "liblk": {
+    "attr": "liblk",
+    "module": "nix_liblk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liblk"
+  },
   "liblo": {
-    "attr": "dependency:/nix/store/jfhck29fp6ajc9l1j629hig6jairmc09-liblo-0.35.drv",
+    "attr": "liblo",
     "module": "nix_liblo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_liblo"
   },
+  "liblockfile": {
+    "attr": "liblockfile",
+    "module": "nix_liblockfile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liblockfile"
+  },
+  "liblogging": {
+    "attr": "liblogging",
+    "module": "nix_liblogging",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liblogging"
+  },
+  "liblognorm": {
+    "attr": "liblognorm",
+    "module": "nix_liblognorm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liblognorm"
+  },
+  "libloot": {
+    "attr": "libloot",
+    "module": "nix_libloot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libloot"
+  },
+  "libloragw-2g4": {
+    "attr": "libloragw-2g4",
+    "module": "nix_libloragw_2g4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libloragw_2g4"
+  },
+  "libloragw-sx1301": {
+    "attr": "libloragw-sx1301",
+    "module": "nix_libloragw_sx1301",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libloragw_sx1301"
+  },
+  "libloragw-sx1302": {
+    "attr": "libloragw-sx1302",
+    "module": "nix_libloragw_sx1302",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libloragw_sx1302"
+  },
+  "liblouis": {
+    "attr": "liblouis",
+    "module": "nix_liblouis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liblouis"
+  },
   "liblqr-1": {
+    "aliases": [
+      "liblqr1"
+    ],
     "attr": "dependency:/nix/store/b480pl17i7h4qjc1v014c3hvw7vvv0zc-liblqr-1-0.4.3.drv",
     "module": "nix_liblqr_1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_liblqr_1"
   },
+  "liblscp": {
+    "attr": "liblscp",
+    "module": "nix_liblscp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liblscp"
+  },
+  "liblsl": {
+    "attr": "liblsl",
+    "module": "nix_liblsl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liblsl"
+  },
   "libltc": {
-    "attr": "dependency:/nix/store/dg3w9hnwd46kyaagapjbkk40zahvba4y-libltc-1.3.2.drv",
+    "attr": "libltc",
     "module": "nix_libltc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libltc"
+  },
+  "liblxi": {
+    "attr": "liblxi",
+    "module": "nix_liblxi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liblxi"
+  },
+  "liblzf": {
+    "attr": "liblzf",
+    "module": "nix_liblzf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liblzf"
   },
   "libmaa": {
     "attr": "dependency:/nix/store/10pwnx5g8rp4n340lxbrxm12jaiqd6k6-libmaa-1.3.2.drv",
@@ -88327,13 +88414,25 @@
     "variable": "nix_libmaa"
   },
   "libmad": {
-    "attr": "dependency:/nix/store/z2969nb30rrymh3x77626divfbwx9zjc-libmad-0.16.5.drv",
+    "attr": "libmad",
     "module": "nix_libmad",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmad"
   },
+  "libmaddy-markdown": {
+    "attr": "libmaddy-markdown",
+    "module": "nix_libmaddy_markdown",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmaddy_markdown"
+  },
+  "libmamba": {
+    "attr": "libmamba",
+    "module": "nix_libmamba",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmamba"
+  },
   "libmanette": {
-    "attr": "dependency:/nix/store/f05hqklmzcp26nll8f2xp6hs024gpd00-libmanette-0.2.13.drv",
+    "attr": "libmanette",
     "module": "nix_libmanette",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmanette"
@@ -88343,6 +88442,24 @@
     "module": "nix_libmanette_0_2_13_unstable_2025_10_10",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libmanette_0_2_13_unstable_2025_10_10"
+  },
+  "libmatchbox": {
+    "attr": "libmatchbox",
+    "module": "nix_libmatchbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmatchbox"
+  },
+  "libmatekbd": {
+    "attr": "libmatekbd",
+    "module": "nix_libmatekbd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmatekbd"
+  },
+  "libmatemixer": {
+    "attr": "libmatemixer",
+    "module": "nix_libmatemixer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libmatemixer"
   },
   "libmateweather": {
     "attr": "dependency:/nix/store/xf6xc71b0ma6mq7zm1d74174g8gi9ich-libmateweather-1.28.2.drv",
@@ -90745,6 +90862,9 @@
     "variable": "nix_llhttp"
   },
   "llvm": {
+    "aliases": [
+      "libllvm"
+    ],
     "attr": "dependency:/nix/store/4l8rwgs2f1v5l1x0fr82q881bprsxkw3-llvm-21.1.8.drv",
     "module": "nix_llvm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -100295,6 +100415,12 @@
     "module": "nix_reportlab",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_reportlab"
+  },
+  "reproc": {
+    "attr": "dependency:/nix/store/32c6m6kifkxlq66fb5dmjg774mnx43kf-reproc-14.2.4.drv",
+    "module": "nix_reproc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reproc"
   },
   "req": {
     "attr": "dependency:/nix/store/yam6rvxsfk3b49rzk5crqmj1zqnpjx42-req-3.13.4.drv",
