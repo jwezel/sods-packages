@@ -14687,6 +14687,7 @@ from sods_packages.imported.nix_libretrack import nix_libretrack
 from sods_packages.imported.nix_libretranslate import nix_libretranslate
 from sods_packages.imported.nix_libretro_core_info import nix_libretro_core_info
 from sods_packages.imported.nix_libretro_shaders_slang import nix_libretro_shaders_slang
+from sods_packages.imported.nix_libretroPackages import nix_libretroPackages
 from sods_packages.imported.nix_librevenge import nix_librevenge
 from sods_packages.imported.nix_librevna import nix_librevna
 from sods_packages.imported.nix_librewolf import nix_librewolf
@@ -32545,6 +32546,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libretranslate', nix_libretranslate),
   ('libretro-core-info', nix_libretro_core_info),
   ('libretro-shaders-slang', nix_libretro_shaders_slang),
+  ('libretroPackages', nix_libretroPackages),
   ('librevenge', nix_librevenge),
   ('librevna', nix_librevna),
   ('librewolf', nix_librewolf),
