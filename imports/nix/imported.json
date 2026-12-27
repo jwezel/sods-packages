@@ -86010,6 +86010,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lf"
   },
+  "lfc": {
+    "attr": "lingua-franca",
+    "module": "nix_lfc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lfc"
+  },
   "lfe": {
     "attr": "lfe",
     "module": "nix_lfe",
@@ -86083,6 +86089,9 @@
     "variable": "nix_li_ri"
   },
   "lialg": {
+    "aliases": [
+      "linalg"
+    ],
     "attr": "dependency:/nix/store/ifh3hn23j7v093cirm4amnl6zyj7rsn8-lialg-2.2.drv",
     "module": "nix_lialg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -92696,30 +92705,45 @@
     "variable": "nix_libxtst"
   },
   "libxv": {
+    "aliases": [
+      "libXv"
+    ],
     "attr": "libxv",
     "module": "nix_libxv",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxv"
   },
   "libxvmc": {
+    "aliases": [
+      "libXvMC"
+    ],
     "attr": "libxvmc",
     "module": "nix_libxvmc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxvmc"
   },
   "libxxf86dga": {
+    "aliases": [
+      "libXxf86dga"
+    ],
     "attr": "libxxf86dga",
     "module": "nix_libxxf86dga",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxxf86dga"
   },
   "libxxf86misc": {
+    "aliases": [
+      "libXxf86misc"
+    ],
     "attr": "libxxf86misc",
     "module": "nix_libxxf86misc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxxf86misc"
   },
   "libxxf86vm": {
+    "aliases": [
+      "libXxf86vm"
+    ],
     "attr": "libxxf86vm",
     "module": "nix_libxxf86vm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -93246,23 +93270,104 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_limine"
   },
+  "limitcpu": {
+    "attr": "limitcpu",
+    "module": "nix_limitcpu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_limitcpu"
+  },
+  "limo": {
+    "attr": "limo",
+    "module": "nix_limo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_limo"
+  },
+  "linbox": {
+    "attr": "linbox",
+    "module": "nix_linbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linbox"
+  },
+  "lincity": {
+    "attr": "lincity",
+    "module": "nix_lincity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lincity"
+  },
+  "lincity-ng": {
+    "aliases": [
+      "lincity_ng"
+    ],
+    "attr": "lincity-ng",
+    "module": "nix_lincity_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lincity_ng"
+  },
   "linden-hill": {
     "attr": "linden-hill",
     "module": "nix_linden_hill",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_linden_hill"
   },
+  "line-awesome": {
+    "attr": "line-awesome",
+    "module": "nix_line_awesome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_line_awesome"
+  },
+  "linearicons-free": {
+    "attr": "linearicons-free",
+    "module": "nix_linearicons_free",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linearicons_free"
+  },
+  "linecast": {
+    "attr": "linecast",
+    "module": "nix_linecast",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linecast"
+  },
   "linenoise": {
-    "attr": "dependency:/nix/store/inbjnmwbqlh50i5sliipmr6ykrn4h4dv-ocaml5.5.2-linenoise-1.5.1.drv",
+    "attr": "linenoise",
     "module": "nix_linenoise",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_linenoise"
+  },
+  "lineselect": {
+    "attr": "lineselect",
+    "module": "nix_lineselect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lineselect"
+  },
+  "lingeling": {
+    "attr": "lingeling",
+    "module": "nix_lingeling",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lingeling"
+  },
+  "lingot": {
+    "attr": "lingot",
+    "module": "nix_lingot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lingot"
   },
   "lingua": {
     "attr": "dependency:/nix/store/n98g1s4cj4982j11884q3mrlyyz7xjzd-python3.14-lingua-4.16.2.drv",
     "module": "nix_lingua",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lingua"
+  },
+  "linien-gui": {
+    "attr": "linien-gui",
+    "module": "nix_linien_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linien_gui"
+  },
+  "linja-pi-pu-lukin": {
+    "attr": "linja-pi-pu-lukin",
+    "module": "nix_linja_pi_pu_lukin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linja_pi_pu_lukin"
   },
   "linkify-it-py": {
     "attr": "dependency:/nix/store/mdk8db8g3gk38j4q7irnbacs1c3lrdgs-python3.14-linkify-it-py-2.2.0.drv",

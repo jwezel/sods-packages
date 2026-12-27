@@ -14024,6 +14024,7 @@ from sods_packages.imported.nix_lexido import nix_lexido
 from sods_packages.imported.nix_lexmark_aex import nix_lexmark_aex
 from sods_packages.imported.nix_lexy import nix_lexy
 from sods_packages.imported.nix_lf import nix_lf
+from sods_packages.imported.nix_lfc import nix_lfc
 from sods_packages.imported.nix_lfe import nix_lfe
 from sods_packages.imported.nix_lfk import nix_lfk
 from sods_packages.imported.nix_lfortran import nix_lfortran
@@ -15173,9 +15174,22 @@ from sods_packages.imported.nix_lime_juice import nix_lime_juice
 from sods_packages.imported.nix_limesuite import nix_limesuite
 from sods_packages.imported.nix_limesurvey import nix_limesurvey
 from sods_packages.imported.nix_limine import nix_limine
+from sods_packages.imported.nix_limitcpu import nix_limitcpu
+from sods_packages.imported.nix_limo import nix_limo
+from sods_packages.imported.nix_linbox import nix_linbox
+from sods_packages.imported.nix_lincity import nix_lincity
+from sods_packages.imported.nix_lincity_ng import nix_lincity_ng
 from sods_packages.imported.nix_linden_hill import nix_linden_hill
+from sods_packages.imported.nix_line_awesome import nix_line_awesome
+from sods_packages.imported.nix_linearicons_free import nix_linearicons_free
+from sods_packages.imported.nix_linecast import nix_linecast
 from sods_packages.imported.nix_linenoise import nix_linenoise
+from sods_packages.imported.nix_lineselect import nix_lineselect
+from sods_packages.imported.nix_lingeling import nix_lingeling
+from sods_packages.imported.nix_lingot import nix_lingot
 from sods_packages.imported.nix_lingua import nix_lingua
+from sods_packages.imported.nix_linien_gui import nix_linien_gui
+from sods_packages.imported.nix_linja_pi_pu_lukin import nix_linja_pi_pu_lukin
 from sods_packages.imported.nix_linkify_it_py import nix_linkify_it_py
 from sods_packages.imported.nix_linux_headers import nix_linux_headers
 from sods_packages.imported.nix_linux_libertine import nix_linux_libertine
@@ -32123,6 +32137,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lexmark-aex', nix_lexmark_aex),
   ('lexy', nix_lexy),
   ('lf', nix_lf),
+  ('lfc', nix_lfc),
   ('lfe', nix_lfe),
   ('lfk', nix_lfk),
   ('lfortran', nix_lfortran),
@@ -33272,9 +33287,22 @@ PACKAGES: Map[str, Package] = Map([
   ('limesuite', nix_limesuite),
   ('limesurvey', nix_limesurvey),
   ('limine', nix_limine),
+  ('limitcpu', nix_limitcpu),
+  ('limo', nix_limo),
+  ('linbox', nix_linbox),
+  ('lincity', nix_lincity),
+  ('lincity-ng', nix_lincity_ng),
   ('linden-hill', nix_linden_hill),
+  ('line-awesome', nix_line_awesome),
+  ('linearicons-free', nix_linearicons_free),
+  ('linecast', nix_linecast),
   ('linenoise', nix_linenoise),
+  ('lineselect', nix_lineselect),
+  ('lingeling', nix_lingeling),
+  ('lingot', nix_lingot),
   ('lingua', nix_lingua),
+  ('linien-gui', nix_linien_gui),
+  ('linja-pi-pu-lukin', nix_linja_pi_pu_lukin),
   ('linkify-it-py', nix_linkify_it_py),
   ('linux-headers', nix_linux_headers),
   ('linux-libertine', nix_linux_libertine),

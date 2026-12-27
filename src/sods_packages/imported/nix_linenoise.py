@@ -4,32 +4,21 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_dune import nix_dune
-from sods_packages.imported.nix_result import nix_result
-from sods_packages.imported.nix_ocaml import nix_ocaml
-from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 
 nix_linenoise = package(
   name='linenoise',
-  version='1.5.1',
+  version='2.0',
   source=origin(
     name='source',
-    sha256='0c0h6bh19idivm34q8xii44la5kirr26lj482zd7asimp4qmcq69',
-    url='https://github.com/fxfactorial/ocaml-linenoise/archive/refs/tags/v1.5.1.tar.gz',
+    sha256='1l3cc99y29z4mrb2x9w7jcsip49g8yy1dmam1lr88hrvriwpz8ln',
+    url='https://github.com/antirez/linenoise/archive/refs/tags/2.0.tar.gz',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
-  outputs=('out', 'dev', 'man', 'doc'),
-  inputs=(
-    nix_dune,
-    nix_result,
-    nix_ocaml,
-    nix_ocaml5_5_2_findlib,
-  ),
   impure_host_toolchain=True,
-  synopsis='OCaml bindings to linenoise',
-  home_page='https://github.com/fxfactorial/ocaml-linenoise',
-  license='BSD-3-Clause',
+  synopsis='Minimal, zero-config, BSD licensed, readline replacement',
+  home_page='https://github.com/antirez/linenoise',
+  license='BSD-2-Clause',
 )
