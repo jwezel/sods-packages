@@ -9,9 +9,7 @@ from sods_packages.imported.nix_serd import nix_serd
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_sord import nix_sord
 from sods_packages.imported.nix_lv2 import nix_lv2
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_lilv = package(
   name='lilv',
@@ -29,9 +27,7 @@ nix_lilv = package(
     nix_libsndfile,
     nix_sord,
     nix_lv2,
-    nix_meson,
     nix_python3,
-    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='C library to make the use of LV2 plugins',

@@ -15156,10 +15156,23 @@ from sods_packages.imported.nix_lightspark import nix_lightspark
 from sods_packages.imported.nix_lighttpd import nix_lighttpd
 from sods_packages.imported.nix_lightum import nix_lightum
 from sods_packages.imported.nix_lightwalletd import nix_lightwalletd
+from sods_packages.imported.nix_lightway import nix_lightway
+from sods_packages.imported.nix_ligolo_ng import nix_ligolo_ng
+from sods_packages.imported.nix_likwid import nix_likwid
+from sods_packages.imported.nix_lil_pwny import nix_lil_pwny
+from sods_packages.imported.nix_lilex import nix_lilex
+from sods_packages.imported.nix_lilipod import nix_lilipod
 from sods_packages.imported.nix_lillydap import nix_lillydap
+from sods_packages.imported.nix_lilo import nix_lilo
 from sods_packages.imported.nix_lilv import nix_lilv
 from sods_packages.imported.nix_lilypond import nix_lilypond
+from sods_packages.imported.nix_lima import nix_lima
+from sods_packages.imported.nix_lima_additional_guestagents import nix_lima_additional_guestagents
+from sods_packages.imported.nix_lima_full import nix_lima_full
+from sods_packages.imported.nix_lime_juice import nix_lime_juice
 from sods_packages.imported.nix_limesuite import nix_limesuite
+from sods_packages.imported.nix_limesurvey import nix_limesurvey
+from sods_packages.imported.nix_limine import nix_limine
 from sods_packages.imported.nix_linden_hill import nix_linden_hill
 from sods_packages.imported.nix_linenoise import nix_linenoise
 from sods_packages.imported.nix_lingua import nix_lingua
@@ -15178,6 +15191,7 @@ from sods_packages.imported.nix_littleutils import nix_littleutils
 from sods_packages.imported.nix_live555 import nix_live555
 from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
 from sods_packages.imported.nix_llama_cpp import nix_llama_cpp
+from sods_packages.imported.nix_lld import nix_lld
 from sods_packages.imported.nix_lldb import nix_lldb
 from sods_packages.imported.nix_llhttp import nix_llhttp
 from sods_packages.imported.nix_llvm import nix_llvm
@@ -17550,6 +17564,7 @@ from sods_packages.imported.nix_ttfautohint import nix_ttfautohint
 from sods_packages.imported.nix_ttfautohint_py import nix_ttfautohint_py
 from sods_packages.imported.nix_ttyd import nix_ttyd
 from sods_packages.imported.nix_tuple import nix_tuple
+from sods_packages.imported.nix_turso import nix_turso
 from sods_packages.imported.nix_turtle import nix_turtle
 from sods_packages.imported.nix_twine import nix_twine
 from sods_packages.imported.nix_twisted import nix_twisted
@@ -33240,10 +33255,23 @@ PACKAGES: Map[str, Package] = Map([
   ('lighttpd', nix_lighttpd),
   ('lightum', nix_lightum),
   ('lightwalletd', nix_lightwalletd),
+  ('lightway', nix_lightway),
+  ('ligolo-ng', nix_ligolo_ng),
+  ('likwid', nix_likwid),
+  ('lil-pwny', nix_lil_pwny),
+  ('lilex', nix_lilex),
+  ('lilipod', nix_lilipod),
   ('lillydap', nix_lillydap),
+  ('lilo', nix_lilo),
   ('lilv', nix_lilv),
   ('lilypond', nix_lilypond),
+  ('lima', nix_lima),
+  ('lima-additional-guestagents', nix_lima_additional_guestagents),
+  ('lima-full', nix_lima_full),
+  ('lime-juice', nix_lime_juice),
   ('limesuite', nix_limesuite),
+  ('limesurvey', nix_limesurvey),
+  ('limine', nix_limine),
   ('linden-hill', nix_linden_hill),
   ('linenoise', nix_linenoise),
   ('lingua', nix_lingua),
@@ -33262,6 +33290,7 @@ PACKAGES: Map[str, Package] = Map([
   ('live555', nix_live555),
   ('lksctp-tools', nix_lksctp_tools),
   ('llama-cpp', nix_llama_cpp),
+  ('lld', nix_lld),
   ('lldb', nix_lldb),
   ('llhttp', nix_llhttp),
   ('llvm', nix_llvm),
@@ -35634,6 +35663,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ttfautohint-py', nix_ttfautohint_py),
   ('ttyd', nix_ttyd),
   ('tuple', nix_tuple),
+  ('turso', nix_turso),
   ('turtle', nix_turtle),
   ('twine', nix_twine),
   ('twisted', nix_twisted),

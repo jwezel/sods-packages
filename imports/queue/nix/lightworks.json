@@ -1,0 +1,55 @@
+{
+  "attr": "lightworks",
+  "error": "lightworks: missing source metadata",
+  "metadata": {
+    "attr": "lightworks",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/y473iv3adz61c4gn8bs59msqv4sbpz6p-lightworks-2025.2.drv": {
+        "attr": "lightworks",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Professional Non-Linear Video Editor",
+        "doCheck": false,
+        "drvPath": "/nix/store/y473iv3adz61c4gn8bs59msqv4sbpz6p-lightworks-2025.2.drv",
+        "homepage": "https://www.lwks.com/",
+        "license": "",
+        "name": "lightworks-2025.2",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "lightworks",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "2025.2"
+      }
+    },
+    "description": "Professional Non-Linear Video Editor",
+    "doCheck": false,
+    "drvPath": "/nix/store/y473iv3adz61c4gn8bs59msqv4sbpz6p-lightworks-2025.2.drv",
+    "homepage": "https://www.lwks.com/",
+    "license": "",
+    "name": "lightworks-2025.2",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "lightworks",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "2025.2"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
