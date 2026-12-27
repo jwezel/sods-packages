@@ -89901,25 +89901,104 @@
     "variable": "nix_libre_graph_api_cpp_qt_client"
   },
   "librealsense": {
+    "aliases": [
+      "librealsense-gui",
+      "librealsenseWithCuda",
+      "librealsenseWithoutCuda"
+    ],
     "attr": "librealsense",
     "module": "nix_librealsense",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librealsense"
   },
+  "librearp": {
+    "attr": "librearp",
+    "module": "nix_librearp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librearp"
+  },
+  "librearp-lv2": {
+    "attr": "librearp-lv2",
+    "module": "nix_librearp_lv2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librearp_lv2"
+  },
+  "librecad": {
+    "attr": "librecad",
+    "module": "nix_librecad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librecad"
+  },
   "librecast": {
-    "attr": "dependency:/nix/store/68mqhfc544ab1kf4qhyp7l2k7pbx4p5b-librecast-0.11.2.drv",
+    "attr": "librecast",
     "module": "nix_librecast",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librecast"
   },
+  "librechat": {
+    "attr": "librechat",
+    "module": "nix_librechat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librechat"
+  },
+  "libredwg": {
+    "attr": "libredwg",
+    "module": "nix_libredwg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libredwg"
+  },
+  "libreelec-dvb-firmware": {
+    "attr": "libreelec-dvb-firmware",
+    "module": "nix_libreelec_dvb_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libreelec_dvb_firmware"
+  },
+  "librelane": {
+    "attr": "librelane",
+    "module": "nix_librelane",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librelane"
+  },
+  "librelp": {
+    "attr": "librelp",
+    "module": "nix_librelp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librelp"
+  },
   "librem": {
-    "attr": "dependency:/nix/store/vdbm50k3gbglh2anpgllx5a1rgavamar-librem-2.12.0.drv",
+    "attr": "librem",
     "module": "nix_librem",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librem"
   },
+  "libremidi": {
+    "attr": "libremidi",
+    "module": "nix_libremidi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libremidi"
+  },
+  "libremines": {
+    "attr": "libremines",
+    "module": "nix_libremines",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libremines"
+  },
+  "librenms": {
+    "attr": "librenms",
+    "module": "nix_librenms",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librenms"
+  },
   "libreoffice": {
-    "attr": "dependency:/nix/store/c9nnda7fvrlxwaixlhq2pkm2s8466r78-libreoffice-26.8.3.1.drv",
+    "aliases": [
+      "libreoffice-collabora",
+      "libreoffice-fresh",
+      "libreoffice-qt",
+      "libreoffice-qt-fresh",
+      "libreoffice-qt-fresh-unwrapped",
+      "libreoffice-qt-stable"
+    ],
+    "attr": "libreoffice",
     "module": "nix_libreoffice",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libreoffice"
@@ -93389,6 +93468,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mongomock"
   },
+  "monitoring-plugins": {
+    "attr": "dependency:/nix/store/f8a93khv13fj7r4vrdvwlbq92nw765z3-monitoring-plugins-2.4.0.drv",
+    "module": "nix_monitoring_plugins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monitoring_plugins"
+  },
   "mono": {
     "attr": "dependency:/nix/store/2w5j7x024mw7lz0590g9py8158svfa7m-mono-6.14.1.drv",
     "module": "nix_mono",
@@ -94165,6 +94250,12 @@
     "module": "nix_newtype_generics",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_newtype_generics"
+  },
+  "nfdump": {
+    "attr": "dependency:/nix/store/f3lqyskkc9574k1cq2l9nq8aw3dlzfpj-nfdump-1.7.8.drv",
+    "module": "nix_nfdump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nfdump"
   },
   "nfs-utils": {
     "attr": "dependency:/nix/store/53bb827kx1qzja9j78zvwz3adiy4pcq4-nfs-utils-3.2.1.drv",

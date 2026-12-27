@@ -14649,8 +14649,19 @@ from sods_packages.imported.nix_libre_caslon import nix_libre_caslon
 from sods_packages.imported.nix_libre_franklin import nix_libre_franklin
 from sods_packages.imported.nix_libre_graph_api_cpp_qt_client import nix_libre_graph_api_cpp_qt_client
 from sods_packages.imported.nix_librealsense import nix_librealsense
+from sods_packages.imported.nix_librearp import nix_librearp
+from sods_packages.imported.nix_librearp_lv2 import nix_librearp_lv2
+from sods_packages.imported.nix_librecad import nix_librecad
 from sods_packages.imported.nix_librecast import nix_librecast
+from sods_packages.imported.nix_librechat import nix_librechat
+from sods_packages.imported.nix_libredwg import nix_libredwg
+from sods_packages.imported.nix_libreelec_dvb_firmware import nix_libreelec_dvb_firmware
+from sods_packages.imported.nix_librelane import nix_librelane
+from sods_packages.imported.nix_librelp import nix_librelp
 from sods_packages.imported.nix_librem import nix_librem
+from sods_packages.imported.nix_libremidi import nix_libremidi
+from sods_packages.imported.nix_libremines import nix_libremines
+from sods_packages.imported.nix_librenms import nix_librenms
 from sods_packages.imported.nix_libreoffice import nix_libreoffice
 from sods_packages.imported.nix_librepo import nix_librepo
 from sods_packages.imported.nix_libresidfp import nix_libresidfp
@@ -15213,6 +15224,7 @@ from sods_packages.imported.nix_monads_tf import nix_monads_tf
 from sods_packages.imported.nix_mongoc import nix_mongoc
 from sods_packages.imported.nix_mongoengine import nix_mongoengine
 from sods_packages.imported.nix_mongomock import nix_mongomock
+from sods_packages.imported.nix_monitoring_plugins import nix_monitoring_plugins
 from sods_packages.imported.nix_mono import nix_mono
 from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
 from sods_packages.imported.nix_monoid_subclasses import nix_monoid_subclasses
@@ -15342,6 +15354,7 @@ from sods_packages.imported.nix_networkmanager_qt import nix_networkmanager_qt
 from sods_packages.imported.nix_networkx import nix_networkx
 from sods_packages.imported.nix_newt import nix_newt
 from sods_packages.imported.nix_newtype_generics import nix_newtype_generics
+from sods_packages.imported.nix_nfdump import nix_nfdump
 from sods_packages.imported.nix_nfs_utils import nix_nfs_utils
 from sods_packages.imported.nix_nftables import nix_nftables
 from sods_packages.imported.nix_nghttp2 import nix_nghttp2
@@ -32442,8 +32455,19 @@ PACKAGES: Map[str, Package] = Map([
   ('libre-franklin', nix_libre_franklin),
   ('libre-graph-api-cpp-qt-client', nix_libre_graph_api_cpp_qt_client),
   ('librealsense', nix_librealsense),
+  ('librearp', nix_librearp),
+  ('librearp-lv2', nix_librearp_lv2),
+  ('librecad', nix_librecad),
   ('librecast', nix_librecast),
+  ('librechat', nix_librechat),
+  ('libredwg', nix_libredwg),
+  ('libreelec-dvb-firmware', nix_libreelec_dvb_firmware),
+  ('librelane', nix_librelane),
+  ('librelp', nix_librelp),
   ('librem', nix_librem),
+  ('libremidi', nix_libremidi),
+  ('libremines', nix_libremines),
+  ('librenms', nix_librenms),
   ('libreoffice', nix_libreoffice),
   ('librepo', nix_librepo),
   ('libresidfp', nix_libresidfp),
@@ -33006,6 +33030,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mongoc', nix_mongoc),
   ('mongoengine', nix_mongoengine),
   ('mongomock', nix_mongomock),
+  ('monitoring-plugins', nix_monitoring_plugins),
   ('mono', nix_mono),
   ('mono-traversable', nix_mono_traversable),
   ('monoid-subclasses', nix_monoid_subclasses),
@@ -33135,6 +33160,7 @@ PACKAGES: Map[str, Package] = Map([
   ('networkx', nix_networkx),
   ('newt', nix_newt),
   ('newtype-generics', nix_newtype_generics),
+  ('nfdump', nix_nfdump),
   ('nfs-utils', nix_nfs_utils),
   ('nftables', nix_nftables),
   ('nghttp2', nix_nghttp2),
