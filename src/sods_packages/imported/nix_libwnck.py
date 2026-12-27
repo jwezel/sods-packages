@@ -12,13 +12,11 @@ from sods_packages.imported.nix_libstartup_notification import nix_libstartup_no
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxres import nix_libxres
 from sods_packages.imported.nix_glib import nix_glib
-from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_libxi import nix_libxi
 from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
-from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_1_2 import nix_docbook_xml_4_1_2
 
 nix_libwnck = package(
   name='libwnck',
@@ -39,13 +37,11 @@ nix_libwnck = package(
     nix_libx11,
     nix_libxres,
     nix_glib,
-    nix_meson,
     nix_libxi,
     nix_cairo,
     nix_gtk_doc,
-    nix_ninja,
     nix_docbook_xsl_nons,
-    nix_docbook_xml,
+    nix_docbook_xml_4_1_2,
   ),
   impure_host_toolchain=True,
   synopsis='Library to manage X windows and workspaces (via pagers, tasklists, etc.)',

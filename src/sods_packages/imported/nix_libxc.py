@@ -8,11 +8,11 @@ from sods_packages.imported.nix_perl import nix_perl
 
 nix_libxc = package(
   name='libxc',
-  version='7.1.2',
+  version='6.2.2',
   source=origin(
     name='source',
-    sha256='16lrciwmqq0ym2w6klpcymg8l5nxbg5476bqj0jvzb4f8dys4f3b',
-    url='https://gitlab.com/api/v4/projects/libxc%2Flibxc/repository/archive.tar.gz?sha=7.1.2',
+    sha256='055srh83grkqql3d0cbsz3ka7rzzzyqppj6jg4sb88vrdz4nx215',
+    url='https://gitlab.com/api/v4/projects/libxc%2Flibxc/repository/archive.tar.gz?sha=6.2.2',
     recursive=True,
     directory=True,
   ),

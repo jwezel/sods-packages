@@ -91617,6 +91617,9 @@
     "variable": "nix_libwignernj"
   },
   "libwindowswm": {
+    "aliases": [
+      "libWindowsWM"
+    ],
     "attr": "libwindowswm",
     "module": "nix_libwindowswm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -91629,28 +91632,43 @@
     "variable": "nix_libwmf"
   },
   "libwnck": {
-    "attr": "dependency:/nix/store/q6h6lnp6p4jh7dwgdf9xvp1nfri5g75q-libwnck-43.3.drv",
+    "attr": "libwnck",
     "module": "nix_libwnck",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwnck"
   },
   "libwpd": {
-    "attr": "dependency:/nix/store/3qv1rn6jmpsc33x2q6rajwl40qp5i7rk-libwpd-0.10.3.drv",
+    "aliases": [
+      "libwpd_08"
+    ],
+    "attr": "libwpd",
     "module": "nix_libwpd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwpd"
   },
+  "libwpe": {
+    "attr": "libwpe",
+    "module": "nix_libwpe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libwpe"
+  },
   "libwpg": {
-    "attr": "dependency:/nix/store/d04jwl27ifzx6yq8cqdjs8qifby1278i-libwpg-0.3.4.drv",
+    "attr": "libwpg",
     "module": "nix_libwpg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwpg"
   },
   "libwps": {
-    "attr": "dependency:/nix/store/ddq8wszzmnd9d53fvf1nz06z8888y0x6-libwps-0.4.14.drv",
+    "attr": "libwps",
     "module": "nix_libwps",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libwps"
+  },
+  "libwtk-sdl2": {
+    "attr": "libwtk-sdl2",
+    "module": "nix_libwtk_sdl2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libwtk_sdl2"
   },
   "libwww-perl": {
     "attr": "dependency:/nix/store/g42y8v2kl712rdfqi6f9sanmr0vch9zg-perl5.42.3-libwww-perl-6.83.drv",
@@ -91659,40 +91677,37 @@
     "variable": "nix_libwww_perl"
   },
   "libx11": {
-    "aliases": [
-      "libX11"
-    ],
-    "attr": "dependency:local/libx11-1.8.14",
+    "attr": "libx11",
     "module": "nix_libx11",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libx11"
   },
+  "libx86": {
+    "attr": "libx86",
+    "module": "nix_libx86",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libx86"
+  },
   "libx86emu": {
-    "attr": "dependency:/nix/store/d2ajan0ys0xvyjifmlida0v97diarial-libx86emu-3.7.drv",
+    "attr": "libx86emu",
     "module": "nix_libx86emu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libx86emu"
   },
   "libxau": {
-    "aliases": [
-      "libXau"
-    ],
-    "attr": "dependency:local/libxau-1.0.12",
+    "attr": "libxau",
     "module": "nix_libxau",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxau"
   },
   "libxaw": {
-    "aliases": [
-      "libXaw"
-    ],
-    "attr": "dependency:/nix/store/59nd439srxag7kj9yqqkk5y7xkx9z449-libxaw-1.0.16.drv",
+    "attr": "libxaw",
     "module": "nix_libxaw",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxaw"
   },
   "libxaw3d": {
-    "attr": "Xaw3d",
+    "attr": "libxaw3d",
     "module": "nix_libxaw3d",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxaw3d"
@@ -91704,55 +91719,58 @@
     "variable": "nix_libxaw3d_1_6_6"
   },
   "libxc": {
-    "attr": "dependency:/nix/store/llkg6cf39jvvfaf9p1i10pwn77s59yaq-libxc-7.1.2.drv",
+    "aliases": [
+      "libxc_7"
+    ],
+    "attr": "libxc",
     "module": "nix_libxc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxc"
   },
   "libxcb": {
-    "attr": "dependency:local/libxcb-1.17.0",
+    "attr": "libxcb",
     "module": "nix_libxcb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxcb"
   },
   "libxcb-cursor": {
-    "attr": "dependency:/nix/store/inq8qg5v9v5hjlp1jp793cszw7x7xfjr-libxcb-cursor-0.1.6.drv",
+    "attr": "libxcb-cursor",
     "module": "nix_libxcb_cursor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxcb_cursor"
   },
   "libxcb-errors": {
-    "attr": "dependency:/nix/store/z223fr036jzqd4m9ckigbhfnaxaqyjf4-libxcb-errors-1.0.1.drv",
+    "attr": "libxcb-errors",
     "module": "nix_libxcb_errors",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxcb_errors"
   },
   "libxcb-image": {
-    "attr": "dependency:/nix/store/4l3g9s8kg8ag3qxm9rjrspjr6ww93cpz-libxcb-image-0.4.1.drv",
+    "attr": "libxcb-image",
     "module": "nix_libxcb_image",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxcb_image"
   },
   "libxcb-keysyms": {
-    "attr": "dependency:/nix/store/2891p4lha17f4z10zma4rj0bc94h3iaj-libxcb-keysyms-0.4.1.drv",
+    "attr": "libxcb-keysyms",
     "module": "nix_libxcb_keysyms",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxcb_keysyms"
   },
   "libxcb-render-util": {
-    "attr": "dependency:/nix/store/4fpay1i5ldh0cccdjiyhfsgpqcrpmk41-libxcb-render-util-0.3.10.drv",
+    "attr": "libxcb-render-util",
     "module": "nix_libxcb_render_util",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxcb_render_util"
   },
   "libxcb-util": {
-    "attr": "dependency:/nix/store/y5sr2bappyyw6xk84mzbbimc5z0681n5-libxcb-util-0.4.1.drv",
+    "attr": "libxcb-util",
     "module": "nix_libxcb_util",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxcb_util"
   },
   "libxcb-wm": {
-    "attr": "dependency:/nix/store/01m9fry30rm25b74bavdkjdkyh5dppvp-libxcb-wm-0.4.2.drv",
+    "attr": "libxcb-wm",
     "module": "nix_libxcb_wm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libxcb_wm"
@@ -108489,6 +108507,12 @@
     "module": "nix_word8",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_word8"
+  },
+  "wpebackend-fdo": {
+    "attr": "libwpe-fdo",
+    "module": "nix_wpebackend_fdo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wpebackend_fdo"
   },
   "wrapt": {
     "attr": "dependency:/nix/store/3mf4xlr79n62cipjzrw2kd2sixihj072-python3.14-wrapt-2.2.2.drv",

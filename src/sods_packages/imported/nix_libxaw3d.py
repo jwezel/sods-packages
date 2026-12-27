@@ -4,6 +4,14 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libxpm import nix_libxpm
+from sods_packages.imported.nix_util_macros import nix_util_macros
+from sods.pkgs import flex
+from sods.pkgs import bison
+from sods_packages.imported.nix_libxmu import nix_libxmu
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_libxaw3d = package(
   name='libxaw3d',
@@ -12,13 +20,21 @@ nix_libxaw3d = package(
     name='source',
     sha256='11i43p6jfzlcgc4yszcd7j2l15y8qymkw3xl3zfxgkjvzjg4a3pg',
     url='https://gitlab.freedesktop.org/api/v4/projects/xorg%2Flib%2Flibxaw3d/repository/archive.tar.gz?sha=refs%2Ftags%2FlibXaw3d-1.6.6',
-    method='git-fetch',
-    commit='refs/tags/libXaw3d-1.6.6',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
+  inputs=(
+    nix_libxext,
+    nix_libxt,
+    nix_libxpm,
+    nix_util_macros,
+    flex,
+    bison,
+    nix_libxmu,
+    nix_xorgproto,
+  ),
   impure_host_toolchain=True,
   synopsis='3D appearance variant of the X Athena Widget Set',
   home_page='https://gitlab.freedesktop.org/xorg/lib/libxaw3d',

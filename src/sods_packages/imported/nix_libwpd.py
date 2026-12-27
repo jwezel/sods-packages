@@ -9,7 +9,7 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_libgsf import nix_libgsf
 from sods_packages.imported.nix_glib import nix_glib
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_libwpd = package(
   name='libwpd',
@@ -28,7 +28,7 @@ nix_libwpd = package(
     nix_boost,
     nix_libgsf,
     nix_glib,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Library for importing and exporting WordPerfect documents',

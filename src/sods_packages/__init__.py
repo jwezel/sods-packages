@@ -14925,10 +14925,13 @@ from sods_packages.imported.nix_libwindowswm import nix_libwindowswm
 from sods_packages.imported.nix_libwmf import nix_libwmf
 from sods_packages.imported.nix_libwnck import nix_libwnck
 from sods_packages.imported.nix_libwpd import nix_libwpd
+from sods_packages.imported.nix_libwpe import nix_libwpe
 from sods_packages.imported.nix_libwpg import nix_libwpg
 from sods_packages.imported.nix_libwps import nix_libwps
+from sods_packages.imported.nix_libwtk_sdl2 import nix_libwtk_sdl2
 from sods_packages.imported.nix_libwww_perl import nix_libwww_perl
 from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libx86 import nix_libx86
 from sods_packages.imported.nix_libx86emu import nix_libx86emu
 from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_libxaw import nix_libxaw
@@ -17703,6 +17706,7 @@ from sods_packages.imported.nix_wmctrl import nix_wmctrl
 from sods_packages.imported.nix_woff2 import nix_woff2
 from sods_packages.imported.nix_word_wrap import nix_word_wrap
 from sods_packages.imported.nix_word8 import nix_word8
+from sods_packages.imported.nix_wpebackend_fdo import nix_wpebackend_fdo
 from sods_packages.imported.nix_wrapt import nix_wrapt
 from sods_packages.imported.nix_wreq import nix_wreq
 from sods_packages.imported.nix_wslay import nix_wslay
@@ -32855,10 +32859,13 @@ PACKAGES: Map[str, Package] = Map([
   ('libwmf', nix_libwmf),
   ('libwnck', nix_libwnck),
   ('libwpd', nix_libwpd),
+  ('libwpe', nix_libwpe),
   ('libwpg', nix_libwpg),
   ('libwps', nix_libwps),
+  ('libwtk-sdl2', nix_libwtk_sdl2),
   ('libwww-perl', nix_libwww_perl),
   ('libx11', nix_libx11),
+  ('libx86', nix_libx86),
   ('libx86emu', nix_libx86emu),
   ('libxau', nix_libxau),
   ('libxaw', nix_libxaw),
@@ -35633,6 +35640,7 @@ PACKAGES: Map[str, Package] = Map([
   ('woff2', nix_woff2),
   ('word-wrap', nix_word_wrap),
   ('word8', nix_word8),
+  ('wpebackend-fdo', nix_wpebackend_fdo),
   ('wrapt', nix_wrapt),
   ('wreq', nix_wreq),
   ('wslay', nix_wslay),
