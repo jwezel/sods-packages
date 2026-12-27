@@ -21,6 +21,7 @@ nix_lttng_ust = package(
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'out', 'dev', 'devdoc'),
   inputs=(
     nix_xmlto,

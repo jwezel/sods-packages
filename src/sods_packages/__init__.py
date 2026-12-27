@@ -15554,14 +15554,25 @@ from sods_packages.imported.nix_lssecret import nix_lssecret
 from sods_packages.imported.nix_lstk import nix_lstk
 from sods_packages.imported.nix_lstr import nix_lstr
 from sods_packages.imported.nix_lsv import nix_lsv
+from sods_packages.imported.nix_lswt import nix_lswt
+from sods_packages.imported.nix_lsyncd import nix_lsyncd
+from sods_packages.imported.nix_ltc_tools import nix_ltc_tools
+from sods_packages.imported.nix_ltex_ls_plus import nix_ltex_ls_plus
+from sods_packages.imported.nix_ltl2ba import nix_ltl2ba
+from sods_packages.imported.nix_ltrace import nix_ltrace
+from sods_packages.imported.nix_ltris import nix_ltris
+from sods_packages.imported.nix_ltspice import nix_ltspice
 from sods_packages.imported.nix_lttng_tools import nix_lttng_tools
 from sods_packages.imported.nix_lttng_ust import nix_lttng_ust
+from sods_packages.imported.nix_lttoolbox import nix_lttoolbox
+from sods_packages.imported.nix_ltunify import nix_ltunify
 from sods_packages.imported.nix_lua import nix_lua
 from sods_packages.imported.nix_lua_5_1_5 import nix_lua_5_1_5
 from sods_packages.imported.nix_lua_5_2_4 import nix_lua_5_2_4
 from sods_packages.imported.nix_lua_5_4_9 import nix_lua_5_4_9
 from sods_packages.imported.nix_lua_5_5_1 import nix_lua_5_5_1
 from sods_packages.imported.nix_lua_arbitrary import nix_lua_arbitrary
+from sods_packages.imported.nix_lua_language_server import nix_lua_language_server
 from sods_packages.imported.nix_lua_zlib import nix_lua_zlib
 from sods_packages.imported.nix_luajit import nix_luajit
 from sods_packages.imported.nix_luajit_2_1_20260824 import nix_luajit_2_1_20260824
@@ -15873,6 +15884,7 @@ from sods_packages.imported.nix_msgpack import nix_msgpack
 from sods_packages.imported.nix_msgpack_c import nix_msgpack_c
 from sods_packages.imported.nix_msgpack_cxx import nix_msgpack_cxx
 from sods_packages.imported.nix_msgspec import nix_msgspec
+from sods_packages.imported.nix_msitools import nix_msitools
 from sods_packages.imported.nix_msopenh264 import nix_msopenh264
 from sods_packages.imported.nix_mstore import nix_mstore
 from sods_packages.imported.nix_mt_940 import nix_mt_940
@@ -34053,14 +34065,25 @@ PACKAGES: Map[str, Package] = Map([
   ('lstk', nix_lstk),
   ('lstr', nix_lstr),
   ('lsv', nix_lsv),
+  ('lswt', nix_lswt),
+  ('lsyncd', nix_lsyncd),
+  ('ltc-tools', nix_ltc_tools),
+  ('ltex-ls-plus', nix_ltex_ls_plus),
+  ('ltl2ba', nix_ltl2ba),
+  ('ltrace', nix_ltrace),
+  ('ltris', nix_ltris),
+  ('ltspice', nix_ltspice),
   ('lttng-tools', nix_lttng_tools),
   ('lttng-ust', nix_lttng_ust),
+  ('lttoolbox', nix_lttoolbox),
+  ('ltunify', nix_ltunify),
   ('lua', nix_lua),
   ('lua-5.1.5', nix_lua_5_1_5),
   ('lua-5.2.4', nix_lua_5_2_4),
   ('lua-5.4.9', nix_lua_5_4_9),
   ('lua-5.5.1', nix_lua_5_5_1),
   ('lua-arbitrary', nix_lua_arbitrary),
+  ('lua-language-server', nix_lua_language_server),
   ('lua-zlib', nix_lua_zlib),
   ('luajit', nix_luajit),
   ('luajit-2.1-20260824', nix_luajit_2_1_20260824),
@@ -34372,6 +34395,7 @@ PACKAGES: Map[str, Package] = Map([
   ('msgpack-c', nix_msgpack_c),
   ('msgpack-cxx', nix_msgpack_cxx),
   ('msgspec', nix_msgspec),
+  ('msitools', nix_msitools),
   ('msopenh264', nix_msopenh264),
   ('mstore', nix_mstore),
   ('mt-940', nix_mt_940),

@@ -11,7 +11,7 @@ from sods_packages.imported.nix_kmod import nix_kmod
 from sods_packages.imported.nix_liburcu import nix_liburcu
 from sods_packages.imported.nix_popt import nix_popt
 from sods_packages.imported.nix_python3 import nix_python3
-from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_lttng_tools = package(
   name='lttng-tools',
@@ -31,7 +31,7 @@ nix_lttng_tools = package(
     nix_liburcu,
     nix_popt,
     nix_python3,
-    nix_libxml2_2_15_4,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='Tracing tools (kernel + user space) for Linux',

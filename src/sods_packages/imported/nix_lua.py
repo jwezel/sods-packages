@@ -8,11 +8,11 @@ from sods.pkgs import readline
 
 nix_lua = package(
   name='lua',
-  version='5.3.6',
+  version='5.5.1',
   source=origin(
-    name='lua-5.3.6.tar.gz',
-    sha256='0q3d8qhd7p0b7a4mh9g7fxqksqfs6mr1nav74vq26qvkp2dxcpzw',
-    url='https://www.lua.org/ftp/lua-5.3.6.tar.gz',
+    name='lua-5.5.1.tar.gz',
+    sha256='1kix6zs19xha6bv9167ahwafmb3p5r1bblhs4fig4qbhsrl40jqw',
+    url='https://www.lua.org/ftp/lua-5.5.1.tar.gz',
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),

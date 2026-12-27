@@ -95648,20 +95648,95 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lsv"
   },
+  "lswt": {
+    "attr": "lswt",
+    "module": "nix_lswt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lswt"
+  },
+  "lsyncd": {
+    "attr": "lsyncd",
+    "module": "nix_lsyncd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lsyncd"
+  },
+  "ltc-tools": {
+    "attr": "ltc-tools",
+    "module": "nix_ltc_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ltc_tools"
+  },
+  "ltex-ls-plus": {
+    "attr": "ltex-ls-plus",
+    "module": "nix_ltex_ls_plus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ltex_ls_plus"
+  },
+  "ltl2ba": {
+    "attr": "ltl2ba",
+    "module": "nix_ltl2ba",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ltl2ba"
+  },
+  "ltrace": {
+    "attr": "ltrace",
+    "module": "nix_ltrace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ltrace"
+  },
+  "ltris": {
+    "attr": "ltris",
+    "module": "nix_ltris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ltris"
+  },
+  "ltspice": {
+    "attr": "ltspice",
+    "module": "nix_ltspice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ltspice"
+  },
   "lttng-tools": {
-    "attr": "dependency:/nix/store/1y8x8ws8nq18f8jxv4xfc37a48qr726c-lttng-tools-2.15.1.drv",
+    "attr": "lttng-tools",
     "module": "nix_lttng_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lttng_tools"
   },
   "lttng-ust": {
-    "attr": "dependency:/nix/store/6mbndc06vn30r8krc8lm3qqxh8gqd4mw-lttng-ust-2.15.1.drv",
+    "aliases": [
+      "lttng-ust_2_12"
+    ],
+    "attr": "lttng-ust",
     "module": "nix_lttng_ust",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lttng_ust"
   },
+  "lttoolbox": {
+    "attr": "lttoolbox",
+    "module": "nix_lttoolbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lttoolbox"
+  },
+  "ltunify": {
+    "attr": "ltunify",
+    "module": "nix_ltunify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ltunify"
+  },
   "lua": {
-    "attr": "dependency:/nix/store/k8jjm2yjjs4359zf2j3sf2s9mq5zsjwl-lua-5.3.6.drv",
+    "aliases": [
+      "lua5",
+      "lua5_1",
+      "lua5_2",
+      "lua5_2_compat",
+      "lua5_3",
+      "lua5_3_compat",
+      "lua5_4",
+      "lua5_4_compat",
+      "lua5_5",
+      "lua5_5_compat"
+    ],
+    "attr": "lua",
     "module": "nix_lua",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lua"
@@ -95695,6 +95770,12 @@
     "module": "nix_lua_arbitrary",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lua_arbitrary"
+  },
+  "lua-language-server": {
+    "attr": "lua-language-server",
+    "module": "nix_lua_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lua_language_server"
   },
   "lua-zlib": {
     "attr": "dependency:/nix/store/7jmq87dik68cbgqdwgg0hisil2dhwm1m-lua5.3-lua-zlib-1.4-0.drv",
@@ -97573,6 +97654,12 @@
     "module": "nix_msgspec",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_msgspec"
+  },
+  "msitools": {
+    "attr": "dependency:/nix/store/scyj2p5ixdm5177zl34bmsvvaicyv4kd-msitools-0.106.drv",
+    "module": "nix_msitools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_msitools"
   },
   "msopenh264": {
     "attr": "dependency:/nix/store/z5abhjq3azk17wwfk5cd7s2yj03ayc2d-msopenh264-5.5.36.drv",
