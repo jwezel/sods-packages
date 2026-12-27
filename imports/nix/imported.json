@@ -87769,6 +87769,7 @@
   },
   "libiconv": {
     "aliases": [
+      "libiconv",
       "libiconvReal"
     ],
     "attr": "dependency:/nix/store/wlqs5hnjjic6ww1zaivjwq46i0smcrbn-libiconv-1.19.drv",
