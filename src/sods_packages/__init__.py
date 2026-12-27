@@ -13871,6 +13871,7 @@ from sods_packages.imported.nix_lemminx import nix_lemminx
 from sods_packages.imported.nix_lemmy_help import nix_lemmy_help
 from sods_packages.imported.nix_lemmy_server import nix_lemmy_server
 from sods_packages.imported.nix_lemmy_ui import nix_lemmy_ui
+from sods_packages.imported.nix_lemon import nix_lemon
 from sods_packages.imported.nix_lemon_graph import nix_lemon_graph
 from sods_packages.imported.nix_lemonbar import nix_lemonbar
 from sods_packages.imported.nix_lemonbar_xft import nix_lemonbar_xft
@@ -31424,6 +31425,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lemmy-help', nix_lemmy_help),
   ('lemmy-server', nix_lemmy_server),
   ('lemmy-ui', nix_lemmy_ui),
+  ('lemon', nix_lemon),
   ('lemon-graph', nix_lemon_graph),
   ('lemonbar', nix_lemonbar),
   ('lemonbar-xft', nix_lemonbar_xft),

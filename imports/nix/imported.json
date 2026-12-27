@@ -85064,6 +85064,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lemmy_ui"
   },
+  "lemon": {
+    "attr": "lemon",
+    "module": "nix_lemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lemon"
+  },
   "lemon-graph": {
     "attr": "lemon-graph",
     "module": "nix_lemon_graph",
