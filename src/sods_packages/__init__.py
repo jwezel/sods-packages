@@ -10458,6 +10458,7 @@ from sods_packages.imported.nix_gnunet_gtk import nix_gnunet_gtk
 from sods_packages.imported.nix_gnunet_messenger_cli import nix_gnunet_messenger_cli
 from sods_packages.imported.nix_gnupg import nix_gnupg
 from sods_packages.imported.nix_gnupg_pkcs11_scd import nix_gnupg_pkcs11_scd
+from sods_packages.imported.nix_gnupg1compat import nix_gnupg1compat
 from sods_packages.imported.nix_gnuplot import nix_gnuplot
 from sods_packages.imported.nix_gnuradio import nix_gnuradio
 from sods_packages.imported.nix_gnuradio_wrapped import nix_gnuradio_wrapped
@@ -28541,6 +28542,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gnunet-messenger-cli', nix_gnunet_messenger_cli),
   ('gnupg', nix_gnupg),
   ('gnupg-pkcs11-scd', nix_gnupg_pkcs11_scd),
+  ('gnupg1compat', nix_gnupg1compat),
   ('gnuplot', nix_gnuplot),
   ('gnuradio', nix_gnuradio),
   ('gnuradio-wrapped', nix_gnuradio_wrapped),

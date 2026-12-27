@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
 from sods_packages.imported.nix_npth import nix_npth
 
 nix_libassuan = package(
@@ -20,6 +21,7 @@ nix_libassuan = package(
   outputs=('out', 'dev', 'info'),
   inputs=(
     nix_gettext,
+    nix_libgpg_error,
     nix_npth,
   ),
   impure_host_toolchain=True,

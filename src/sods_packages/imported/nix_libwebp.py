@@ -5,7 +5,6 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_giflib import nix_giflib
-from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
@@ -22,7 +21,6 @@ nix_libwebp = package(
   build_system=cmake_build_system,
   inputs=(
     nix_giflib,
-    nix_libtiff,
     nix_libpng_apng,
     nix_libjpeg_turbo,
   ),
