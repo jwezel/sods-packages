@@ -24,7 +24,7 @@ from sods_packages.imported.nix_upower import nix_upower
 from sods_packages.imported.nix_giflib import nix_giflib
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_libwebp import nix_libwebp
-from sods_packages.imported.nix_taglib import nix_taglib
+from sods_packages.imported.nix_taglib_2_2_1 import nix_taglib_2_2_1
 from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 from sods_packages.imported.nix_exempi import nix_exempi
 from sods_packages.imported.nix_libtiff import nix_libtiff
@@ -70,7 +70,7 @@ nix_localsearch = package(
     nix_giflib,
     nix_systemd_minimal_libs,
     nix_libwebp,
-    nix_taglib,
+    nix_taglib_2_2_1,
     nix_docbook_xml,
     nix_exempi,
     nix_libtiff,
