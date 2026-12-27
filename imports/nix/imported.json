@@ -48077,6 +48077,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_eigen"
   },
+  "eigen-3.4.0": {
+    "attr": "dependency:/nix/store/q1bm1liqril4qky7fa56ays1l90x9qr4-eigen-3.4.0.drv",
+    "module": "nix_eigen_3_4_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_eigen_3_4_0"
+  },
   "eigen-5.0.1": {
     "attr": "dependency:/nix/store/zy483761hgscilhr35gjiqpm2bddck35-eigen-5.0.1.drv",
     "module": "nix_eigen_5_0_1",
@@ -52799,7 +52805,8 @@
   },
   "ffado": {
     "aliases": [
-      "ffado-mixer"
+      "ffado-mixer",
+      "libffado"
     ],
     "attr": "ffado",
     "module": "nix_ffado",
@@ -86958,79 +86965,107 @@
     "variable": "nix_libewf"
   },
   "libewf-legacy": {
-    "attr": "dependency:/nix/store/icy73gzcxfzygn9apqdb6fdy0jlckybl-libewf-legacy-20140816.drv",
+    "attr": "libewf-legacy",
     "module": "nix_libewf_legacy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libewf_legacy"
   },
   "libexecinfo": {
-    "attr": "dependency:/nix/store/0k4pmznbar7l7cjsrb2md6k7l44cpq1c-libexecinfo-1.1.drv",
+    "attr": "libexecinfo",
     "module": "nix_libexecinfo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libexecinfo"
   },
   "libexif": {
-    "attr": "dependency:/nix/store/97a3grhbqp6jdva2g2v2k3w3qqzg047y-libexif-0.6.26.drv",
+    "attr": "libexif",
     "module": "nix_libexif",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libexif"
   },
+  "libexosip2": {
+    "attr": "libexosip",
+    "module": "nix_libexosip2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libexosip2"
+  },
   "libexsid": {
-    "attr": "dependency:/nix/store/54ydds07qplkk50pda4z3vnzxizlfc1h-libexsid-2.1.drv",
+    "attr": "libexsid",
     "module": "nix_libexsid",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libexsid"
   },
   "libextractor": {
-    "attr": "dependency:/nix/store/3gxkq104bjkl577xj63ahp7w5k415pld-libextractor-1.20.drv",
+    "attr": "libextractor",
     "module": "nix_libextractor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libextractor"
   },
   "libexttextcat": {
-    "attr": "dependency:/nix/store/cl029s3ay57ixd10z24w9rlns812mbgj-libexttextcat-3.4.8.drv",
+    "attr": "libexttextcat",
     "module": "nix_libexttextcat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libexttextcat"
   },
   "libf2c": {
-    "attr": "dependency:/nix/store/mkxxzhjflihsimyhzfdxlm0jm0xanm5v-libf2c-20160102.drv",
+    "attr": "libf2c",
     "module": "nix_libf2c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libf2c"
   },
   "libfabric": {
-    "attr": "dependency:/nix/store/r4jlyvsi62w1gspw86crb4b90qm4l0j6-libfabric-2.7.0.drv",
+    "attr": "libfabric",
     "module": "nix_libfabric",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libfabric"
   },
+  "libfakekey": {
+    "attr": "libfakekey",
+    "module": "nix_libfakekey",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libfakekey"
+  },
   "libfaketime": {
-    "attr": "dependency:/nix/store/z4qd73lapb6wm16hllm2mblchrzlc4jv-libfaketime-0.9.11.drv",
+    "attr": "libfaketime",
     "module": "nix_libfaketime",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libfaketime"
   },
+  "libfakexinerama": {
+    "attr": "libfakexinerama",
+    "module": "nix_libfakexinerama",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libfakexinerama"
+  },
+  "libfann": {
+    "attr": "libfann",
+    "module": "nix_libfann",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libfann"
+  },
   "libfastjson": {
-    "attr": "fastJson",
+    "attr": "libfastjson",
     "module": "nix_libfastjson",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libfastjson"
   },
   "libff": {
-    "attr": "dependency:/nix/store/a3ayrzlhx25rmqib1fi9a8l89prdag39-libff-0.2.1.drv",
+    "attr": "libff",
     "module": "nix_libff",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libff"
   },
   "libffcall": {
-    "attr": "dependency:/nix/store/a07iv27al3j9621x9y558rk5csakwp7s-libffcall-2.5.drv",
+    "attr": "libffcall",
     "module": "nix_libffcall",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libffcall"
   },
   "libffi": {
-    "attr": "dependency:local/libffi-3.8.1",
+    "aliases": [
+      "libffiReal",
+      "libffi_3_3"
+    ],
+    "attr": "libffi",
     "module": "nix_libffi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libffi"
@@ -87042,16 +87077,28 @@
     "variable": "nix_libffi_3_3"
   },
   "libfido2": {
-    "attr": "dependency:/nix/store/353r3vml7arch0a30zss22jlhbdylydn-libfido2-1.17.0.drv",
+    "attr": "libfido2",
     "module": "nix_libfido2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libfido2"
   },
   "libfilezilla": {
-    "attr": "dependency:/nix/store/riliwxzksj3z13mg9095rnhp8q0rirbh-libfilezilla-0.60.0.drv",
+    "attr": "libfilezilla",
     "module": "nix_libfilezilla",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libfilezilla"
+  },
+  "libfishsound": {
+    "attr": "libfishsound",
+    "module": "nix_libfishsound",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libfishsound"
+  },
+  "libfive": {
+    "attr": "libfive",
+    "module": "nix_libfive",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libfive"
   },
   "libfm-extra": {
     "attr": "dependency:/nix/store/6831zl1p32xlwbq8zx8j67zy0nk80ky9-libfm-extra-1.4.1.drv",
@@ -88292,6 +88339,12 @@
     "module": "nix_libosinfo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libosinfo"
+  },
+  "libosip2": {
+    "attr": "dependency:/nix/store/kq0k1d9w5fsn7qljml8a4jhxwhlhv5bq-libosip2-5.3.2.drv",
+    "module": "nix_libosip2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libosip2"
   },
   "libossp-uuid": {
     "attr": "dependency:/nix/store/lb5b88vhdyyr1qvcy2mk9v2mcqnqha1b-libossp-uuid-1.6.2.drv",

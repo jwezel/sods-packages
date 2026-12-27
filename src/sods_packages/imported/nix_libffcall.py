@@ -12,7 +12,7 @@ nix_libffcall = package(
     name='libffcall-2.5.tar.gz',
     sha256='0yb8hk3ksih98249s90lc3nngfs1y4jmi5ckj0wb3604njb20hkz',
     url='https://ftpmirror.gnu.org/libffcall/libffcall-2.5.tar.gz',
-    urls=('https://ftp.nluug.nl/pub/gnu/libffcall/libffcall-2.5.tar.gz', 'https://mirrors.kernel.org/gnu/libffcall/libffcall-2.5.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libffcall/libffcall-2.5.tar.gz', 'https://mirror.dogado.de/gnu/libffcall/libffcall-2.5.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libffcall/libffcall-2.5.tar.gz', 'https://ftp.gnu.org/pub/gnu/libffcall/libffcall-2.5.tar.gz'),
+    urls=('https://ftp.nluug.nl/pub/gnu/libffcall/libffcall-2.5.tar.gz', 'https://mirrors.kernel.org/gnu/libffcall/libffcall-2.5.tar.gz', 'https://mirror.ibcp.fr/pub/gnu/libffcall/libffcall-2.5.tar.gz', 'https://mirror.dogado.de/gnu/libffcall/libffcall-2.5.tar.gz', 'https://mirror.tochlab.net/pub/gnu/libffcall/libffcall-2.5.tar.gz', 'https://ftp.gnu.org/pub/gnu/libffcall/libffcall-2.5.tar.gz', 'ftp://ftp.funet.fi/pub/mirrors/ftp.gnu.org/gnu/libffcall/libffcall-2.5.tar.gz'),
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),

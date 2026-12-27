@@ -7889,6 +7889,7 @@ from sods_packages.imported.nix_egypt import nix_egypt
 from sods_packages.imported.nix_eiciel import nix_eiciel
 from sods_packages.imported.nix_eid_mw import nix_eid_mw
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_eigen_3_4_0 import nix_eigen_3_4_0
 from sods_packages.imported.nix_eigen_5_0_1 import nix_eigen_5_0_1
 from sods_packages.imported.nix_eigenlayer import nix_eigenlayer
 from sods_packages.imported.nix_eigenmath import nix_eigenmath
@@ -14181,12 +14182,16 @@ from sods_packages.imported.nix_libewf import nix_libewf
 from sods_packages.imported.nix_libewf_legacy import nix_libewf_legacy
 from sods_packages.imported.nix_libexecinfo import nix_libexecinfo
 from sods_packages.imported.nix_libexif import nix_libexif
+from sods_packages.imported.nix_libexosip2 import nix_libexosip2
 from sods_packages.imported.nix_libexsid import nix_libexsid
 from sods_packages.imported.nix_libextractor import nix_libextractor
 from sods_packages.imported.nix_libexttextcat import nix_libexttextcat
 from sods_packages.imported.nix_libf2c import nix_libf2c
 from sods_packages.imported.nix_libfabric import nix_libfabric
+from sods_packages.imported.nix_libfakekey import nix_libfakekey
 from sods_packages.imported.nix_libfaketime import nix_libfaketime
+from sods_packages.imported.nix_libfakexinerama import nix_libfakexinerama
+from sods_packages.imported.nix_libfann import nix_libfann
 from sods_packages.imported.nix_libfastjson import nix_libfastjson
 from sods_packages.imported.nix_libff import nix_libff
 from sods_packages.imported.nix_libffcall import nix_libffcall
@@ -14194,6 +14199,8 @@ from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libffi_3_3 import nix_libffi_3_3
 from sods_packages.imported.nix_libfido2 import nix_libfido2
 from sods_packages.imported.nix_libfilezilla import nix_libfilezilla
+from sods_packages.imported.nix_libfishsound import nix_libfishsound
+from sods_packages.imported.nix_libfive import nix_libfive
 from sods_packages.imported.nix_libfm_extra import nix_libfm_extra
 from sods_packages.imported.nix_libfolia import nix_libfolia
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
@@ -14398,6 +14405,7 @@ from sods_packages.imported.nix_libopus import nix_libopus
 from sods_packages.imported.nix_liboqs import nix_liboqs
 from sods_packages.imported.nix_liborcus import nix_liborcus
 from sods_packages.imported.nix_libosinfo import nix_libosinfo
+from sods_packages.imported.nix_libosip2 import nix_libosip2
 from sods_packages.imported.nix_libossp_uuid import nix_libossp_uuid
 from sods_packages.imported.nix_libotf import nix_libotf
 from sods_packages.imported.nix_libotr import nix_libotr
@@ -25474,6 +25482,7 @@ PACKAGES: Map[str, Package] = Map([
   ('eiciel', nix_eiciel),
   ('eid-mw', nix_eid_mw),
   ('eigen', nix_eigen),
+  ('eigen-3.4.0', nix_eigen_3_4_0),
   ('eigen-5.0.1', nix_eigen_5_0_1),
   ('eigenlayer', nix_eigenlayer),
   ('eigenmath', nix_eigenmath),
@@ -31766,12 +31775,16 @@ PACKAGES: Map[str, Package] = Map([
   ('libewf-legacy', nix_libewf_legacy),
   ('libexecinfo', nix_libexecinfo),
   ('libexif', nix_libexif),
+  ('libexosip2', nix_libexosip2),
   ('libexsid', nix_libexsid),
   ('libextractor', nix_libextractor),
   ('libexttextcat', nix_libexttextcat),
   ('libf2c', nix_libf2c),
   ('libfabric', nix_libfabric),
+  ('libfakekey', nix_libfakekey),
   ('libfaketime', nix_libfaketime),
+  ('libfakexinerama', nix_libfakexinerama),
+  ('libfann', nix_libfann),
   ('libfastjson', nix_libfastjson),
   ('libff', nix_libff),
   ('libffcall', nix_libffcall),
@@ -31779,6 +31792,8 @@ PACKAGES: Map[str, Package] = Map([
   ('libffi-3.3', nix_libffi_3_3),
   ('libfido2', nix_libfido2),
   ('libfilezilla', nix_libfilezilla),
+  ('libfishsound', nix_libfishsound),
+  ('libfive', nix_libfive),
   ('libfm-extra', nix_libfm_extra),
   ('libfolia', nix_libfolia),
   ('libfontenc', nix_libfontenc),
@@ -31983,6 +31998,7 @@ PACKAGES: Map[str, Package] = Map([
   ('liboqs', nix_liboqs),
   ('liborcus', nix_liborcus),
   ('libosinfo', nix_libosinfo),
+  ('libosip2', nix_libosip2),
   ('libossp-uuid', nix_libossp_uuid),
   ('libotf', nix_libotf),
   ('libotr', nix_libotr),
