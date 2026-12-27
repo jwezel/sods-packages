@@ -5,7 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_atf import nix_atf
-from sods_packages.imported.nix_lua import nix_lua
+from sods_packages.imported.nix_kyua import nix_kyua
+from sods_packages.imported.nix_lua_5_2_4 import nix_lua_5_2_4
 
 nix_lutok = package(
   name='lutok',
@@ -18,11 +19,11 @@ nix_lutok = package(
     directory=True,
   ),
   build_system=gnu_build_system,
-  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_atf,
-    nix_lua,
+    nix_kyua,
+    nix_lua_5_2_4,
   ),
   impure_host_toolchain=True,
   synopsis='Lightweight C++ API for Lua',

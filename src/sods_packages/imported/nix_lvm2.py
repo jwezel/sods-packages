@@ -16,6 +16,7 @@ nix_lvm2 = package(
     name='LVM2.2.03.41.tgz',
     sha256='0dv6gnnq2mnzmj3x7myjih1kvjyl75nfl4ya2qwc33nz8nw1306m',
     url='https://mirrors.kernel.org/sourceware/lvm2/LVM2.2.03.41.tgz',
+    urls=('ftp://sourceware.org/pub/lvm2/LVM2.2.03.41.tgz',),
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),

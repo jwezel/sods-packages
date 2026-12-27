@@ -15701,12 +15701,30 @@ from sods_packages.imported.nix_lunacy import nix_lunacy
 from sods_packages.imported.nix_lunarclient import nix_lunarclient
 from sods_packages.imported.nix_lunarml import nix_lunarml
 from sods_packages.imported.nix_lunasvg import nix_lunasvg
+from sods_packages.imported.nix_lunatask import nix_lunatask
+from sods_packages.imported.nix_lune import nix_lune
+from sods_packages.imported.nix_luneta import nix_luneta
+from sods_packages.imported.nix_luppp import nix_luppp
+from sods_packages.imported.nix_lure_of_the_temptress import nix_lure_of_the_temptress
+from sods_packages.imported.nix_lurk import nix_lurk
+from sods_packages.imported.nix_lutgen import nix_lutgen
+from sods_packages.imported.nix_lutgen_studio import nix_lutgen_studio
 from sods_packages.imported.nix_lutok import nix_lutok
+from sods_packages.imported.nix_lutris import nix_lutris
+from sods_packages.imported.nix_lutris_unwrapped import nix_lutris_unwrapped
 from sods_packages.imported.nix_luv import nix_luv
+from sods_packages.imported.nix_luwen import nix_luwen
+from sods_packages.imported.nix_lux import nix_lux
+from sods_packages.imported.nix_lux_cli import nix_lux_cli
+from sods_packages.imported.nix_luxtorpeda_bin import nix_luxtorpeda_bin
+from sods_packages.imported.nix_lv import nix_lv
 from sods_packages.imported.nix_lv2 import nix_lv2
+from sods_packages.imported.nix_lv2bm import nix_lv2bm
 from sods_packages.imported.nix_lv2lint import nix_lv2lint
+from sods_packages.imported.nix_lv_font_conv import nix_lv_font_conv
 from sods_packages.imported.nix_lvm2 import nix_lvm2
 from sods_packages.imported.nix_lvm2_with_dmeventd import nix_lvm2_with_dmeventd
+from sods_packages.imported.nix_lvm2_with_dmeventd_with_vdo import nix_lvm2_with_dmeventd_with_vdo
 from sods_packages.imported.nix_lwd import nix_lwd
 from sods_packages.imported.nix_lwgrp import nix_lwgrp
 from sods_packages.imported.nix_lwt import nix_lwt
@@ -15950,6 +15968,7 @@ from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_mockery import nix_mockery
 from sods_packages.imported.nix_mocket import nix_mocket
 from sods_packages.imported.nix_mod import nix_mod
+from sods_packages.imported.nix_moddb import nix_moddb
 from sods_packages.imported.nix_model_bakery import nix_model_bakery
 from sods_packages.imported.nix_models_dev import nix_models_dev
 from sods_packages.imported.nix_modemmanager import nix_modemmanager
@@ -16968,6 +16987,7 @@ from sods_packages.imported.nix_pyqt6_charts import nix_pyqt6_charts
 from sods_packages.imported.nix_pyqt6_sip import nix_pyqt6_sip
 from sods_packages.imported.nix_pyqtgraph import nix_pyqtgraph
 from sods_packages.imported.nix_pyquery import nix_pyquery
+from sods_packages.imported.nix_pyrate_limiter import nix_pyrate_limiter
 from sods_packages.imported.nix_pyrsistent import nix_pyrsistent
 from sods_packages.imported.nix_pyscard import nix_pyscard
 from sods_packages.imported.nix_pyserial import nix_pyserial
@@ -18264,6 +18284,7 @@ from sods_packages.imported.nix_vcrpy import nix_vcrpy
 from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
 from sods_packages.imported.nix_vde2 import nix_vde2
 from sods_packages.imported.nix_vdf import nix_vdf
+from sods_packages.imported.nix_vdo import nix_vdo
 from sods_packages.imported.nix_vector import nix_vector
 from sods_packages.imported.nix_vector_algorithms import nix_vector_algorithms
 from sods_packages.imported.nix_vector_binary_instances import nix_vector_binary_instances
@@ -34332,12 +34353,30 @@ PACKAGES: Map[str, Package] = Map([
   ('lunarclient', nix_lunarclient),
   ('lunarml', nix_lunarml),
   ('lunasvg', nix_lunasvg),
+  ('lunatask', nix_lunatask),
+  ('lune', nix_lune),
+  ('luneta', nix_luneta),
+  ('luppp', nix_luppp),
+  ('lure-of-the-temptress', nix_lure_of_the_temptress),
+  ('lurk', nix_lurk),
+  ('lutgen', nix_lutgen),
+  ('lutgen-studio', nix_lutgen_studio),
   ('lutok', nix_lutok),
+  ('lutris', nix_lutris),
+  ('lutris-unwrapped', nix_lutris_unwrapped),
   ('luv', nix_luv),
+  ('luwen', nix_luwen),
+  ('lux', nix_lux),
+  ('lux-cli', nix_lux_cli),
+  ('luxtorpeda-bin', nix_luxtorpeda_bin),
+  ('lv', nix_lv),
   ('lv2', nix_lv2),
+  ('lv2bm', nix_lv2bm),
   ('lv2lint', nix_lv2lint),
+  ('lv_font_conv', nix_lv_font_conv),
   ('lvm2', nix_lvm2),
   ('lvm2-with-dmeventd', nix_lvm2_with_dmeventd),
+  ('lvm2-with-dmeventd-with-vdo', nix_lvm2_with_dmeventd_with_vdo),
   ('lwd', nix_lwd),
   ('lwgrp', nix_lwgrp),
   ('lwt', nix_lwt),
@@ -34581,6 +34620,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mockery', nix_mockery),
   ('mocket', nix_mocket),
   ('mod', nix_mod),
+  ('moddb', nix_moddb),
   ('model-bakery', nix_model_bakery),
   ('models-dev', nix_models_dev),
   ('modemmanager', nix_modemmanager),
@@ -35599,6 +35639,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyqt6-sip', nix_pyqt6_sip),
   ('pyqtgraph', nix_pyqtgraph),
   ('pyquery', nix_pyquery),
+  ('pyrate-limiter', nix_pyrate_limiter),
   ('pyrsistent', nix_pyrsistent),
   ('pyscard', nix_pyscard),
   ('pyserial', nix_pyserial),
@@ -36895,6 +36936,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vcs-versioning', nix_vcs_versioning),
   ('vde2', nix_vde2),
   ('vdf', nix_vdf),
+  ('vdo', nix_vdo),
   ('vector', nix_vector),
   ('vector-algorithms', nix_vector_algorithms),
   ('vector-binary-instances', nix_vector_binary_instances),
