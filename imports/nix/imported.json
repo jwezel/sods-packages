@@ -97068,6 +97068,9 @@
     "variable": "nix_lychee"
   },
   "lycheeslicer": {
+    "aliases": [
+      "LycheeSlicer"
+    ],
     "attr": "lycheeslicer",
     "module": "nix_lycheeslicer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -97723,17 +97726,107 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_major_mono_display"
   },
+  "makebootfat": {
+    "attr": "makebootfat",
+    "module": "nix_makebootfat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_makebootfat"
+  },
+  "makedepend": {
+    "attr": "makedepend",
+    "module": "nix_makedepend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_makedepend"
+  },
+  "makefile2graph": {
+    "attr": "makefile2graph",
+    "module": "nix_makefile2graph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_makefile2graph"
+  },
+  "makehuman": {
+    "attr": "makehuman",
+    "module": "nix_makehuman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_makehuman"
+  },
+  "makejinja": {
+    "attr": "makejinja",
+    "module": "nix_makejinja",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_makejinja"
+  },
+  "maker-panel": {
+    "attr": "maker-panel",
+    "module": "nix_maker_panel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maker_panel"
+  },
+  "makerpm": {
+    "attr": "makerpm",
+    "module": "nix_makerpm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_makerpm"
+  },
+  "makeself": {
+    "attr": "makeself",
+    "module": "nix_makeself",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_makeself"
+  },
+  "makima": {
+    "attr": "makima",
+    "module": "nix_makima",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_makima"
+  },
   "mako": {
-    "attr": "dependency:/nix/store/i7xlapab1yyar0ynysy92yms8hbl4bxn-python3.14-mako-1.4.1.drv",
+    "attr": "mako",
     "module": "nix_mako",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mako"
   },
+  "makoureactor": {
+    "attr": "makoureactor",
+    "module": "nix_makoureactor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_makoureactor"
+  },
   "malcontent": {
-    "attr": "dependency:/nix/store/b6vj3lg0fhiy55vy8h5md102gxzqcfqs-malcontent-0.13.1.drv",
+    "attr": "malcontent",
     "module": "nix_malcontent",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_malcontent"
+  },
+  "malcontent-ui": {
+    "attr": "malcontent-ui",
+    "module": "nix_malcontent_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_malcontent_ui"
+  },
+  "maliit-framework": {
+    "attr": "maliit-framework",
+    "module": "nix_maliit_framework",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maliit_framework"
+  },
+  "maliit-keyboard": {
+    "attr": "maliit-keyboard",
+    "module": "nix_maliit_keyboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maliit_keyboard"
+  },
+  "maloader": {
+    "attr": "maloader",
+    "module": "nix_maloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_maloader"
+  },
+  "malt": {
+    "attr": "malt",
+    "module": "nix_malt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_malt"
   },
   "man-db": {
     "attr": "dependency:/nix/store/mjy47is7y3blm9nigaczcx8dnbrvcb10-man-db-2.13.1.drv",
@@ -106188,6 +106281,12 @@
     "module": "nix_qtest",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qtest"
+  },
+  "qtfeedback": {
+    "attr": "dependency:/nix/store/fzy18dcdlmrk8r3knq2z14w12cs5gkk7-qtfeedback-5.0.0-beta1-unstable-2018-03-29.drv",
+    "module": "nix_qtfeedback",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qtfeedback"
   },
   "qtgraphicaleffects": {
     "attr": "dependency:/nix/store/cwl1jp213mrka5yapavn85pn8x33idh6-qtgraphicaleffects-5.15.19.drv",

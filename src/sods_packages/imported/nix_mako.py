@@ -4,37 +4,38 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_chameleon import nix_chameleon
-from sods_packages.imported.nix_setuptools import nix_setuptools
-from sods_packages.imported.nix_markupsafe import nix_markupsafe
-from sods_packages.imported.nix_lingua import nix_lingua
-from sods_packages.imported.nix_mock import nix_mock
-from sods_packages.imported.nix_babel import nix_babel
-from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_scdoc import nix_scdoc
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 
 nix_mako = package(
   name='mako',
-  version='1.4.1',
+  version='1.11.0',
   source=origin(
     name='source',
-    sha256='098iln7i6ybv8lhg43j68lckp9fmv8d1jxbai52gki8sangw4n5x',
-    url='https://github.com/sqlalchemy/mako/archive/refs/tags/rel_1_4_1.tar.gz',
+    sha256='0p8pfgmgvgbld5nldljb6z804yvxhlc39f286k86r9v1hn8q1452',
+    url='https://github.com/emersion/mako/archive/refs/tags/v1.11.0.tar.gz',
     recursive=True,
     directory=True,
   ),
   build_system=pyproject_build_system,
-  outputs=('out', 'dist'),
   inputs=(
-    nix_chameleon,
-    nix_setuptools,
-    nix_markupsafe,
-    nix_lingua,
-    nix_mock,
-    nix_babel,
-    nix_python3,
+    nix_wayland,
+    nix_pango,
+    nix_wayland_scanner,
+    nix_systemd_minimal_libs,
+    nix_scdoc,
+    nix_cairo,
+    nix_wayland_protocols,
+    nix_gdk_pixbuf,
   ),
   impure_host_toolchain=True,
-  synopsis='Super-fast templating language',
-  home_page='https://www.makotemplates.org/',
+  synopsis='Lightweight Wayland notification daemon',
+  home_page='https://github.com/emersion/mako',
   license='MIT',
 )

@@ -1,0 +1,51 @@
+{
+  "attr": "makeWrapper",
+  "error": "make-shell-wrapper-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "make-shell-wrapper-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/jb9rd2mmmd5wykphbw51qh7bbnnm82d0-make-shell-wrapper-hook.drv": {
+        "attr": "make-shell-wrapper-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/jb9rd2mmmd5wykphbw51qh7bbnnm82d0-make-shell-wrapper-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "make-shell-wrapper-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "make-shell-wrapper-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/jb9rd2mmmd5wykphbw51qh7bbnnm82d0-make-shell-wrapper-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "make-shell-wrapper-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "make-shell-wrapper-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

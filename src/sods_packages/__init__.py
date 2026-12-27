@@ -15891,8 +15891,23 @@ from sods_packages.imported.nix_mairix import nix_mairix
 from sods_packages.imported.nix_maizzle import nix_maizzle
 from sods_packages.imported.nix_majima import nix_majima
 from sods_packages.imported.nix_major_mono_display import nix_major_mono_display
+from sods_packages.imported.nix_makebootfat import nix_makebootfat
+from sods_packages.imported.nix_makedepend import nix_makedepend
+from sods_packages.imported.nix_makefile2graph import nix_makefile2graph
+from sods_packages.imported.nix_makehuman import nix_makehuman
+from sods_packages.imported.nix_makejinja import nix_makejinja
+from sods_packages.imported.nix_maker_panel import nix_maker_panel
+from sods_packages.imported.nix_makerpm import nix_makerpm
+from sods_packages.imported.nix_makeself import nix_makeself
+from sods_packages.imported.nix_makima import nix_makima
 from sods_packages.imported.nix_mako import nix_mako
+from sods_packages.imported.nix_makoureactor import nix_makoureactor
 from sods_packages.imported.nix_malcontent import nix_malcontent
+from sods_packages.imported.nix_malcontent_ui import nix_malcontent_ui
+from sods_packages.imported.nix_maliit_framework import nix_maliit_framework
+from sods_packages.imported.nix_maliit_keyboard import nix_maliit_keyboard
+from sods_packages.imported.nix_maloader import nix_maloader
+from sods_packages.imported.nix_malt import nix_malt
 from sods_packages.imported.nix_man_db import nix_man_db
 from sods_packages.imported.nix_managed import nix_managed
 from sods_packages.imported.nix_mandoc import nix_mandoc
@@ -17291,6 +17306,7 @@ from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
 from sods_packages.imported.nix_qtdeclarative_6_12_1 import nix_qtdeclarative_6_12_1
 from sods_packages.imported.nix_qtdoc import nix_qtdoc
 from sods_packages.imported.nix_qtest import nix_qtest
+from sods_packages.imported.nix_qtfeedback import nix_qtfeedback
 from sods_packages.imported.nix_qtgraphicaleffects import nix_qtgraphicaleffects
 from sods_packages.imported.nix_qtgraphs import nix_qtgraphs
 from sods_packages.imported.nix_qthttpserver import nix_qthttpserver
@@ -34708,8 +34724,23 @@ PACKAGES: Map[str, Package] = Map([
   ('maizzle', nix_maizzle),
   ('majima', nix_majima),
   ('major-mono-display', nix_major_mono_display),
+  ('makebootfat', nix_makebootfat),
+  ('makedepend', nix_makedepend),
+  ('makefile2graph', nix_makefile2graph),
+  ('makehuman', nix_makehuman),
+  ('makejinja', nix_makejinja),
+  ('maker-panel', nix_maker_panel),
+  ('makerpm', nix_makerpm),
+  ('makeself', nix_makeself),
+  ('makima', nix_makima),
   ('mako', nix_mako),
+  ('makoureactor', nix_makoureactor),
   ('malcontent', nix_malcontent),
+  ('malcontent-ui', nix_malcontent_ui),
+  ('maliit-framework', nix_maliit_framework),
+  ('maliit-keyboard', nix_maliit_keyboard),
+  ('maloader', nix_maloader),
+  ('malt', nix_malt),
   ('man-db', nix_man_db),
   ('managed', nix_managed),
   ('mandoc', nix_mandoc),
@@ -36108,6 +36139,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtdeclarative-6.12.1', nix_qtdeclarative_6_12_1),
   ('qtdoc', nix_qtdoc),
   ('qtest', nix_qtest),
+  ('qtfeedback', nix_qtfeedback),
   ('qtgraphicaleffects', nix_qtgraphicaleffects),
   ('qtgraphs', nix_qtgraphs),
   ('qthttpserver', nix_qthttpserver),
