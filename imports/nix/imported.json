@@ -100159,10 +100159,151 @@
     "variable": "nix_mdadm"
   },
   "mdbook": {
-    "attr": "dependency:/nix/store/m3vzkw54hpkzrzyv6n8dgxjs0nc244a1-mdbook-0.5.4.drv",
+    "attr": "mdbook",
     "module": "nix_mdbook",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mdbook"
+  },
+  "mdbook-admonish": {
+    "attr": "mdbook-admonish",
+    "module": "nix_mdbook_admonish",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_admonish"
+  },
+  "mdbook-bib": {
+    "attr": "mdbook-bib",
+    "module": "nix_mdbook_bib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_bib"
+  },
+  "mdbook-cmdrun": {
+    "attr": "mdbook-cmdrun",
+    "module": "nix_mdbook_cmdrun",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_cmdrun"
+  },
+  "mdbook-d2": {
+    "attr": "mdbook-d2",
+    "module": "nix_mdbook_d2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_d2"
+  },
+  "mdbook-emojicodes": {
+    "attr": "mdbook-emojicodes",
+    "module": "nix_mdbook_emojicodes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_emojicodes"
+  },
+  "mdbook-epub": {
+    "attr": "mdbook-epub",
+    "module": "nix_mdbook_epub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_epub"
+  },
+  "mdbook-footnote": {
+    "attr": "mdbook-footnote",
+    "module": "nix_mdbook_footnote",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_footnote"
+  },
+  "mdbook-graphviz": {
+    "attr": "mdbook-graphviz",
+    "module": "nix_mdbook_graphviz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_graphviz"
+  },
+  "mdbook-i18n-helpers": {
+    "attr": "mdbook-i18n-helpers",
+    "module": "nix_mdbook_i18n_helpers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_i18n_helpers"
+  },
+  "mdbook-katex": {
+    "attr": "mdbook-katex",
+    "module": "nix_mdbook_katex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_katex"
+  },
+  "mdbook-kroki-preprocessor": {
+    "attr": "mdbook-kroki-preprocessor",
+    "module": "nix_mdbook_kroki_preprocessor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_kroki_preprocessor"
+  },
+  "mdbook-linkcheck2": {
+    "attr": "mdbook-linkcheck2",
+    "module": "nix_mdbook_linkcheck2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_linkcheck2"
+  },
+  "mdbook-man": {
+    "attr": "mdbook-man",
+    "module": "nix_mdbook_man",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_man"
+  },
+  "mdbook-mermaid": {
+    "attr": "mdbook-mermaid",
+    "module": "nix_mdbook_mermaid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_mermaid"
+  },
+  "mdbook-open-on-gh": {
+    "attr": "mdbook-open-on-gh",
+    "module": "nix_mdbook_open_on_gh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_open_on_gh"
+  },
+  "mdbook-pagecrypt": {
+    "attr": "mdbook-pagecrypt",
+    "module": "nix_mdbook_pagecrypt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_pagecrypt"
+  },
+  "mdbook-pagetoc": {
+    "attr": "mdbook-pagetoc",
+    "module": "nix_mdbook_pagetoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_pagetoc"
+  },
+  "mdbook-pandoc": {
+    "attr": "mdbook-pandoc",
+    "module": "nix_mdbook_pandoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_pandoc"
+  },
+  "mdbook-pdf": {
+    "attr": "mdbook-pdf",
+    "module": "nix_mdbook_pdf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_pdf"
+  },
+  "mdbook-pdf-outline": {
+    "attr": "mdbook-pdf-outline",
+    "module": "nix_mdbook_pdf_outline",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_pdf_outline"
+  },
+  "mdbook-plantuml": {
+    "attr": "mdbook-plantuml",
+    "module": "nix_mdbook_plantuml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_plantuml"
+  },
+  "mdbook-plugins": {
+    "attr": "mdbook-plugins",
+    "module": "nix_mdbook_plugins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_plugins"
+  },
+  "mdbook-rss-feed": {
+    "aliases": [
+      "mdbook-rss-feed-full"
+    ],
+    "attr": "mdbook-rss-feed",
+    "module": "nix_mdbook_rss_feed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mdbook_rss_feed"
   },
   "mdds": {
     "attr": "dependency:/nix/store/zfhhv6ldx0bsaf8vhwvch98g8c9saigc-mdds-3.1.0.drv",

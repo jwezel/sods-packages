@@ -16289,6 +16289,29 @@ from sods_packages.imported.nix_md4c import nix_md4c
 from sods_packages.imported.nix_mda_lv2 import nix_mda_lv2
 from sods_packages.imported.nix_mdadm import nix_mdadm
 from sods_packages.imported.nix_mdbook import nix_mdbook
+from sods_packages.imported.nix_mdbook_admonish import nix_mdbook_admonish
+from sods_packages.imported.nix_mdbook_bib import nix_mdbook_bib
+from sods_packages.imported.nix_mdbook_cmdrun import nix_mdbook_cmdrun
+from sods_packages.imported.nix_mdbook_d2 import nix_mdbook_d2
+from sods_packages.imported.nix_mdbook_emojicodes import nix_mdbook_emojicodes
+from sods_packages.imported.nix_mdbook_epub import nix_mdbook_epub
+from sods_packages.imported.nix_mdbook_footnote import nix_mdbook_footnote
+from sods_packages.imported.nix_mdbook_graphviz import nix_mdbook_graphviz
+from sods_packages.imported.nix_mdbook_i18n_helpers import nix_mdbook_i18n_helpers
+from sods_packages.imported.nix_mdbook_katex import nix_mdbook_katex
+from sods_packages.imported.nix_mdbook_kroki_preprocessor import nix_mdbook_kroki_preprocessor
+from sods_packages.imported.nix_mdbook_linkcheck2 import nix_mdbook_linkcheck2
+from sods_packages.imported.nix_mdbook_man import nix_mdbook_man
+from sods_packages.imported.nix_mdbook_mermaid import nix_mdbook_mermaid
+from sods_packages.imported.nix_mdbook_open_on_gh import nix_mdbook_open_on_gh
+from sods_packages.imported.nix_mdbook_pagecrypt import nix_mdbook_pagecrypt
+from sods_packages.imported.nix_mdbook_pagetoc import nix_mdbook_pagetoc
+from sods_packages.imported.nix_mdbook_pandoc import nix_mdbook_pandoc
+from sods_packages.imported.nix_mdbook_pdf import nix_mdbook_pdf
+from sods_packages.imported.nix_mdbook_pdf_outline import nix_mdbook_pdf_outline
+from sods_packages.imported.nix_mdbook_plantuml import nix_mdbook_plantuml
+from sods_packages.imported.nix_mdbook_plugins import nix_mdbook_plugins
+from sods_packages.imported.nix_mdbook_rss_feed import nix_mdbook_rss_feed
 from sods_packages.imported.nix_mdds import nix_mdds
 from sods_packages.imported.nix_mdds_2_1_1 import nix_mdds_2_1_1
 from sods_packages.imported.nix_mdit_py_plugins import nix_mdit_py_plugins
@@ -35469,6 +35492,29 @@ PACKAGES: Map[str, Package] = Map([
   ('mda-lv2', nix_mda_lv2),
   ('mdadm', nix_mdadm),
   ('mdbook', nix_mdbook),
+  ('mdbook-admonish', nix_mdbook_admonish),
+  ('mdbook-bib', nix_mdbook_bib),
+  ('mdbook-cmdrun', nix_mdbook_cmdrun),
+  ('mdbook-d2', nix_mdbook_d2),
+  ('mdbook-emojicodes', nix_mdbook_emojicodes),
+  ('mdbook-epub', nix_mdbook_epub),
+  ('mdbook-footnote', nix_mdbook_footnote),
+  ('mdbook-graphviz', nix_mdbook_graphviz),
+  ('mdbook-i18n-helpers', nix_mdbook_i18n_helpers),
+  ('mdbook-katex', nix_mdbook_katex),
+  ('mdbook-kroki-preprocessor', nix_mdbook_kroki_preprocessor),
+  ('mdbook-linkcheck2', nix_mdbook_linkcheck2),
+  ('mdbook-man', nix_mdbook_man),
+  ('mdbook-mermaid', nix_mdbook_mermaid),
+  ('mdbook-open-on-gh', nix_mdbook_open_on_gh),
+  ('mdbook-pagecrypt', nix_mdbook_pagecrypt),
+  ('mdbook-pagetoc', nix_mdbook_pagetoc),
+  ('mdbook-pandoc', nix_mdbook_pandoc),
+  ('mdbook-pdf', nix_mdbook_pdf),
+  ('mdbook-pdf-outline', nix_mdbook_pdf_outline),
+  ('mdbook-plantuml', nix_mdbook_plantuml),
+  ('mdbook-plugins', nix_mdbook_plugins),
+  ('mdbook-rss-feed', nix_mdbook_rss_feed),
   ('mdds', nix_mdds),
   ('mdds-2.1.1', nix_mdds_2_1_1),
   ('mdit-py-plugins', nix_mdit_py_plugins),
