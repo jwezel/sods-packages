@@ -17414,6 +17414,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_allegro"
   },
+  "allegro-5.2.11.3": {
+    "attr": "dependency:/nix/store/incmk94jp7sjnk7j9q1p9a23a03vajwj-allegro-5.2.11.3.drv",
+    "module": "nix_allegro_5_2_11_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_allegro_5_2_11_3"
+  },
   "alliance": {
     "attr": "alliance",
     "module": "nix_alliance",
@@ -49725,6 +49731,9 @@
     "variable": "nix_erf"
   },
   "erfa": {
+    "aliases": [
+      "liberfa"
+    ],
     "attr": "dependency:/nix/store/g18pcadqf152vh15yp49qbmsfhm6p2qn-erfa-2.0.1.drv",
     "module": "nix_erfa",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -85531,6 +85540,9 @@
     "variable": "nix_lib60870"
   },
   "libESMTP": {
+    "aliases": [
+      "libesmtp"
+    ],
     "attr": "dependency:/nix/store/q95p108mslb05j006brk8n75rw5x6lbq-libESMTP-1.1.0.drv",
     "module": "nix_libESMTP",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -86817,11 +86829,64 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libepubgen"
   },
+  "liberaforms": {
+    "attr": "liberaforms",
+    "module": "nix_liberaforms",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liberaforms"
+  },
+  "liberal-crime-squad": {
+    "attr": "liberal-crime-squad",
+    "module": "nix_liberal_crime_squad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liberal_crime_squad"
+  },
+  "liberastika": {
+    "attr": "liberastika",
+    "module": "nix_liberastika",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liberastika"
+  },
+  "liberasurecode": {
+    "attr": "liberasurecode",
+    "module": "nix_liberasurecode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liberasurecode"
+  },
+  "liberation-circuit": {
+    "attr": "liberation-circuit",
+    "module": "nix_liberation_circuit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liberation_circuit"
+  },
   "liberation-fonts": {
+    "aliases": [
+      "liberation_ttf",
+      "liberation_ttf_v1",
+      "liberation_ttf_v2"
+    ],
     "attr": "dependency:/nix/store/8m1n23sza4kypy6qgvc5bz134jng980s-liberation-fonts-2.1.5.drv",
     "module": "nix_liberation_fonts",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_liberation_fonts"
+  },
+  "liberation-sans-narrow": {
+    "attr": "liberation-sans-narrow",
+    "module": "nix_liberation_sans_narrow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liberation_sans_narrow"
+  },
+  "liberio": {
+    "attr": "liberio",
+    "module": "nix_liberio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_liberio"
+  },
+  "libertinus": {
+    "attr": "libertinus",
+    "module": "nix_libertinus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libertinus"
   },
   "liberty-parser": {
     "attr": "dependency:/nix/store/1mni0lap8j8n7j8n4ybjqpzhvlmw50q7-liberty-parser-0.1.0.drv",
@@ -86830,43 +86895,61 @@
     "variable": "nix_liberty_parser"
   },
   "libestr": {
-    "attr": "dependency:/nix/store/fakc146hkidf7iykhw7ba19q6647brs3-libestr-0.1.11.drv",
+    "attr": "libestr",
     "module": "nix_libestr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libestr"
   },
+  "libetebase": {
+    "attr": "libetebase",
+    "module": "nix_libetebase",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libetebase"
+  },
   "libetonyek": {
-    "attr": "dependency:/nix/store/z9ycb36d8fjx658q0pb58b7w2l0j2y98-libetonyek-0.1.13.drv",
+    "attr": "libetonyek",
     "module": "nix_libetonyek",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libetonyek"
   },
   "libetpan": {
-    "attr": "dependency:/nix/store/g8nsj89iiciwh6phffg6idf264y3cfk8-libetpan-1.10.1.drv",
+    "attr": "libetpan",
     "module": "nix_libetpan",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libetpan"
   },
+  "libeufin": {
+    "attr": "libeufin",
+    "module": "nix_libeufin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libeufin"
+  },
   "libev": {
-    "attr": "dependency:/nix/store/mya3pmj2b6i59mmaani7y45993949dl2-libev-4.33.drv",
+    "attr": "libev",
     "module": "nix_libev",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libev"
   },
   "libevdev": {
-    "attr": "dependency:/nix/store/wa3j3gwl0v2iiibgwzddkvgb4hv74fy1-libevdev-1.14.0.drv",
+    "attr": "libevdev",
     "module": "nix_libevdev",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libevdev"
   },
+  "libevdevc": {
+    "attr": "libevdevc",
+    "module": "nix_libevdevc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libevdevc"
+  },
   "libevent": {
-    "attr": "dependency:/nix/store/gmha8mhihpy9arsva2hb8svn95w20kwi-libevent-2.1.13.drv",
+    "attr": "libevent",
     "module": "nix_libevent",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libevent"
   },
   "libewf": {
-    "attr": "dependency:/nix/store/0vds42bb2a3v3yldv2vb90mq9lwsjbpi-libewf-20260924.drv",
+    "attr": "libewf",
     "module": "nix_libewf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libewf"
@@ -90018,6 +90101,18 @@
     "module": "nix_linux_headers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_linux_headers"
+  },
+  "linux-libertine": {
+    "attr": "libertine",
+    "module": "nix_linux_libertine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linux_libertine"
+  },
+  "linux-libertine-g": {
+    "attr": "libertine-g",
+    "module": "nix_linux_libertine_g",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_linux_libertine_g"
   },
   "linux-pam": {
     "attr": "dependency:/nix/store/lvc688q0sx4zgbm8cyirqn5zd4k041wg-linux-pam-1.7.3.drv",

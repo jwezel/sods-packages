@@ -2899,6 +2899,7 @@ from sods_packages.imported.nix_alkimia import nix_alkimia
 from sods_packages.imported.nix_all_cabal_hashes import nix_all_cabal_hashes
 from sods_packages.imported.nix_all_the_package_names import nix_all_the_package_names
 from sods_packages.imported.nix_allegro import nix_allegro
+from sods_packages.imported.nix_allegro_5_2_11_3 import nix_allegro_5_2_11_3
 from sods_packages.imported.nix_alliance import nix_alliance
 from sods_packages.imported.nix_allmark import nix_allmark
 from sods_packages.imported.nix_allmytoes import nix_allmytoes
@@ -14157,13 +14158,24 @@ from sods_packages.imported.nix_libelfin import nix_libelfin
 from sods_packages.imported.nix_libemf2svg import nix_libemf2svg
 from sods_packages.imported.nix_libepoxy import nix_libepoxy
 from sods_packages.imported.nix_libepubgen import nix_libepubgen
+from sods_packages.imported.nix_liberaforms import nix_liberaforms
+from sods_packages.imported.nix_liberal_crime_squad import nix_liberal_crime_squad
+from sods_packages.imported.nix_liberastika import nix_liberastika
+from sods_packages.imported.nix_liberasurecode import nix_liberasurecode
+from sods_packages.imported.nix_liberation_circuit import nix_liberation_circuit
 from sods_packages.imported.nix_liberation_fonts import nix_liberation_fonts
+from sods_packages.imported.nix_liberation_sans_narrow import nix_liberation_sans_narrow
+from sods_packages.imported.nix_liberio import nix_liberio
+from sods_packages.imported.nix_libertinus import nix_libertinus
 from sods_packages.imported.nix_liberty_parser import nix_liberty_parser
 from sods_packages.imported.nix_libestr import nix_libestr
+from sods_packages.imported.nix_libetebase import nix_libetebase
 from sods_packages.imported.nix_libetonyek import nix_libetonyek
 from sods_packages.imported.nix_libetpan import nix_libetpan
+from sods_packages.imported.nix_libeufin import nix_libeufin
 from sods_packages.imported.nix_libev import nix_libev
 from sods_packages.imported.nix_libevdev import nix_libevdev
+from sods_packages.imported.nix_libevdevc import nix_libevdevc
 from sods_packages.imported.nix_libevent import nix_libevent
 from sods_packages.imported.nix_libewf import nix_libewf
 from sods_packages.imported.nix_libewf_legacy import nix_libewf_legacy
@@ -14674,6 +14686,8 @@ from sods_packages.imported.nix_linenoise import nix_linenoise
 from sods_packages.imported.nix_lingua import nix_lingua
 from sods_packages.imported.nix_linkify_it_py import nix_linkify_it_py
 from sods_packages.imported.nix_linux_headers import nix_linux_headers
+from sods_packages.imported.nix_linux_libertine import nix_linux_libertine
+from sods_packages.imported.nix_linux_libertine_g import nix_linux_libertine_g
 from sods_packages.imported.nix_linux_pam import nix_linux_pam
 from sods_packages.imported.nix_linuxsampler import nix_linuxsampler
 from sods_packages.imported.nix_liquid_dsp import nix_liquid_dsp
@@ -20470,6 +20484,7 @@ PACKAGES: Map[str, Package] = Map([
   ('all-cabal-hashes', nix_all_cabal_hashes),
   ('all-the-package-names', nix_all_the_package_names),
   ('allegro', nix_allegro),
+  ('allegro-5.2.11.3', nix_allegro_5_2_11_3),
   ('alliance', nix_alliance),
   ('allmark', nix_allmark),
   ('allmytoes', nix_allmytoes),
@@ -31728,13 +31743,24 @@ PACKAGES: Map[str, Package] = Map([
   ('libemf2svg', nix_libemf2svg),
   ('libepoxy', nix_libepoxy),
   ('libepubgen', nix_libepubgen),
+  ('liberaforms', nix_liberaforms),
+  ('liberal-crime-squad', nix_liberal_crime_squad),
+  ('liberastika', nix_liberastika),
+  ('liberasurecode', nix_liberasurecode),
+  ('liberation-circuit', nix_liberation_circuit),
   ('liberation-fonts', nix_liberation_fonts),
+  ('liberation-sans-narrow', nix_liberation_sans_narrow),
+  ('liberio', nix_liberio),
+  ('libertinus', nix_libertinus),
   ('liberty-parser', nix_liberty_parser),
   ('libestr', nix_libestr),
+  ('libetebase', nix_libetebase),
   ('libetonyek', nix_libetonyek),
   ('libetpan', nix_libetpan),
+  ('libeufin', nix_libeufin),
   ('libev', nix_libev),
   ('libevdev', nix_libevdev),
+  ('libevdevc', nix_libevdevc),
   ('libevent', nix_libevent),
   ('libewf', nix_libewf),
   ('libewf-legacy', nix_libewf_legacy),
@@ -32245,6 +32271,8 @@ PACKAGES: Map[str, Package] = Map([
   ('lingua', nix_lingua),
   ('linkify-it-py', nix_linkify_it_py),
   ('linux-headers', nix_linux_headers),
+  ('linux-libertine', nix_linux_libertine),
+  ('linux-libertine-g', nix_linux_libertine_g),
   ('linux-pam', nix_linux_pam),
   ('linuxsampler', nix_linuxsampler),
   ('liquid-dsp', nix_liquid_dsp),
