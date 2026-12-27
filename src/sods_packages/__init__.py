@@ -410,6 +410,7 @@ from sods_packages.imported.nix_CycloneDX_Spdx import nix_CycloneDX_Spdx
 from sods_packages.imported.nix_CycloneDX_Spdx_Interop import nix_CycloneDX_Spdx_Interop
 from sods_packages.imported.nix_CycloneDX_Utils import nix_CycloneDX_Utils
 from sods_packages.imported.nix_DAV import nix_DAV
+from sods_packages.imported.nix_DBD_mysql import nix_DBD_mysql
 from sods_packages.imported.nix_DBI import nix_DBI
 from sods_packages.imported.nix_DB_File import nix_DB_File
 from sods_packages.imported.nix_DL_POLY_Classic import nix_DL_POLY_Classic
@@ -801,6 +802,7 @@ from sods_packages.imported.nix_IO_Capture import nix_IO_Capture
 from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
 from sods_packages.imported.nix_IO_Compress_Brotli import nix_IO_Compress_Brotli
 from sods_packages.imported.nix_IO_HTML import nix_IO_HTML
+from sods_packages.imported.nix_IO_LockedFile import nix_IO_LockedFile
 from sods_packages.imported.nix_IO_SessionData import nix_IO_SessionData
 from sods_packages.imported.nix_IO_Socket_INET6 import nix_IO_Socket_INET6
 from sods_packages.imported.nix_IO_Socket_SSL import nix_IO_Socket_SSL
@@ -840,6 +842,7 @@ from sods_packages.imported.nix_JAGS import nix_JAGS
 from sods_packages.imported.nix_JMusicBot import nix_JMusicBot
 from sods_packages.imported.nix_JSON import nix_JSON
 from sods_packages.imported.nix_JSON_MaybeXS import nix_JSON_MaybeXS
+from sods_packages.imported.nix_JSON_PP import nix_JSON_PP
 from sods_packages.imported.nix_JSON_Parse import nix_JSON_Parse
 from sods_packages.imported.nix_JSON_Validator import nix_JSON_Validator
 from sods_packages.imported.nix_JSON_WebToken import nix_JSON_WebToken
@@ -880,6 +883,7 @@ from sods_packages.imported.nix_Lingua_EN_Inflect import nix_Lingua_EN_Inflect
 from sods_packages.imported.nix_Lingua_Translit import nix_Lingua_Translit
 from sods_packages.imported.nix_LinkEmbedder import nix_LinkEmbedder
 from sods_packages.imported.nix_Linux_DesktopFiles import nix_Linux_DesktopFiles
+from sods_packages.imported.nix_Linux_Distribution import nix_Linux_Distribution
 from sods_packages.imported.nix_Linux_Inotify2 import nix_Linux_Inotify2
 from sods_packages.imported.nix_List_AllUtils import nix_List_AllUtils
 from sods_packages.imported.nix_List_Compare import nix_List_Compare
@@ -894,6 +898,7 @@ from sods_packages.imported.nix_Locale_Codes import nix_Locale_Codes
 from sods_packages.imported.nix_Locale_Maketext_Lexicon import nix_Locale_Maketext_Lexicon
 from sods_packages.imported.nix_Log_Any import nix_Log_Any
 from sods_packages.imported.nix_Log_Log4perl import nix_Log_Log4perl
+from sods_packages.imported.nix_Log_LogLite import nix_Log_LogLite
 from sods_packages.imported.nix_Long_Jump import nix_Long_Jump
 from sods_packages.imported.nix_LrcParser import nix_LrcParser
 from sods_packages.imported.nix_LuceneNet303r2 import nix_LuceneNet303r2
@@ -1519,6 +1524,7 @@ from sods_packages.imported.nix_Module_CPANfile import nix_Module_CPANfile
 from sods_packages.imported.nix_Module_Find import nix_Module_Find
 from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
 from sods_packages.imported.nix_Module_Install import nix_Module_Install
+from sods_packages.imported.nix_Module_Manifest import nix_Module_Manifest
 from sods_packages.imported.nix_Module_Pluggable import nix_Module_Pluggable
 from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
 from sods_packages.imported.nix_Module_Runtime_Conflicts import nix_Module_Runtime_Conflicts
@@ -2448,6 +2454,7 @@ from sods_packages.imported.nix_Test_Compile import nix_Test_Compile
 from sods_packages.imported.nix_Test_Data_Split import nix_Test_Data_Split
 from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
 from sods_packages.imported.nix_Test_Differences import nix_Test_Differences
+from sods_packages.imported.nix_Test_DistManifest import nix_Test_DistManifest
 from sods_packages.imported.nix_Test_Exception import nix_Test_Exception
 from sods_packages.imported.nix_Test_FailWarnings import nix_Test_FailWarnings
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
@@ -11972,6 +11979,7 @@ from sods_packages.imported.nix_humanbound import nix_humanbound
 from sods_packages.imported.nix_humanfriendly import nix_humanfriendly
 from sods_packages.imported.nix_humanity_icon_theme import nix_humanity_icon_theme
 from sods_packages.imported.nix_humanize import nix_humanize
+from sods_packages.imported.nix_humanize_0_unstable_2026_06_06 import nix_humanize_0_unstable_2026_06_06
 from sods_packages.imported.nix_humblebundle_downloader import nix_humblebundle_downloader
 from sods_packages.imported.nix_humioctl import nix_humioctl
 from sods_packages.imported.nix_huniq import nix_huniq
@@ -15446,9 +15454,31 @@ from sods_packages.imported.nix_logisim_evolution import nix_logisim_evolution
 from sods_packages.imported.nix_logkeys import nix_logkeys
 from sods_packages.imported.nix_logmap import nix_logmap
 from sods_packages.imported.nix_logmein_hamachi import nix_logmein_hamachi
+from sods_packages.imported.nix_logmich import nix_logmich
+from sods_packages.imported.nix_logrotate import nix_logrotate
 from sods_packages.imported.nix_logs import nix_logs
+from sods_packages.imported.nix_logseq import nix_logseq
+from sods_packages.imported.nix_logseq_og import nix_logseq_og
+from sods_packages.imported.nix_logstalgia import nix_logstalgia
+from sods_packages.imported.nix_logstash import nix_logstash
+from sods_packages.imported.nix_logstash_contrib import nix_logstash_contrib
+from sods_packages.imported.nix_logstash_oss import nix_logstash_oss
+from sods_packages.imported.nix_logtop import nix_logtop
 from sods_packages.imported.nix_loguru import nix_loguru
 from sods_packages.imported.nix_lok import nix_lok
+from sods_packages.imported.nix_lokalise2_cli import nix_lokalise2_cli
+from sods_packages.imported.nix_loki import nix_loki
+from sods_packages.imported.nix_loki_tool import nix_loki_tool
+from sods_packages.imported.nix_lokinet import nix_lokinet
+from sods_packages.imported.nix_loksh import nix_loksh
+from sods_packages.imported.nix_lolcat import nix_lolcat
+from sods_packages.imported.nix_lolcode import nix_lolcode
+from sods_packages.imported.nix_lollypop import nix_lollypop
+from sods_packages.imported.nix_lombok import nix_lombok
+from sods_packages.imported.nix_lon import nix_lon
+from sods_packages.imported.nix_long_shebang import nix_long_shebang
+from sods_packages.imported.nix_longcat import nix_longcat
+from sods_packages.imported.nix_longview import nix_longview
 from sods_packages.imported.nix_loudmouth import nix_loudmouth
 from sods_packages.imported.nix_louvain_community import nix_louvain_community
 from sods_packages.imported.nix_love import nix_love
@@ -15600,6 +15630,10 @@ from sods_packages.imported.nix_media_kit_libs_linux_1_2_1 import nix_media_kit_
 from sods_packages.imported.nix_media_kit_video import nix_media_kit_video
 from sods_packages.imported.nix_mediastreamer2 import nix_mediastreamer2
 from sods_packages.imported.nix_megaparsec import nix_megaparsec
+from sods_packages.imported.nix_melange import nix_melange
+from sods_packages.imported.nix_melange_edn_melange import nix_melange_edn_melange
+from sods_packages.imported.nix_melange_fetch import nix_melange_fetch
+from sods_packages.imported.nix_melange_transit_melange import nix_melange_transit_melange
 from sods_packages.imported.nix_mem_usage import nix_mem_usage
 from sods_packages.imported.nix_memcached import nix_memcached
 from sods_packages.imported.nix_memory import nix_memory
@@ -16701,6 +16735,7 @@ from sods_packages.imported.nix_pyjwt import nix_pyjwt
 from sods_packages.imported.nix_pykcs11 import nix_pykcs11
 from sods_packages.imported.nix_pykeepass import nix_pykeepass
 from sods_packages.imported.nix_pylama import nix_pylama
+from sods_packages.imported.nix_pylast import nix_pylast
 from sods_packages.imported.nix_pyliblo3 import nix_pyliblo3
 from sods_packages.imported.nix_pylibmc import nix_pylibmc
 from sods_packages.imported.nix_pylint import nix_pylint
@@ -17106,6 +17141,7 @@ from sods_packages.imported.nix_rpds_py import nix_rpds_py
 from sods_packages.imported.nix_rply import nix_rply
 from sods_packages.imported.nix_rpm import nix_rpm
 from sods_packages.imported.nix_rpm_sequoia import nix_rpm_sequoia
+from sods_packages.imported.nix_rrbvec import nix_rrbvec
 from sods_packages.imported.nix_rrdtool import nix_rrdtool
 from sods_packages.imported.nix_rsa import nix_rsa
 from sods_packages.imported.nix_rstr import nix_rstr
@@ -18811,6 +18847,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CycloneDX.Spdx.Interop', nix_CycloneDX_Spdx_Interop),
   ('CycloneDX.Utils', nix_CycloneDX_Utils),
   ('DAV', nix_DAV),
+  ('DBD-mysql', nix_DBD_mysql),
   ('DBI', nix_DBI),
   ('DB_File', nix_DB_File),
   ('DL_POLY_Classic', nix_DL_POLY_Classic),
@@ -19202,6 +19239,7 @@ PACKAGES: Map[str, Package] = Map([
   ('IO-Compress', nix_IO_Compress),
   ('IO-Compress-Brotli', nix_IO_Compress_Brotli),
   ('IO-HTML', nix_IO_HTML),
+  ('IO-LockedFile', nix_IO_LockedFile),
   ('IO-SessionData', nix_IO_SessionData),
   ('IO-Socket-INET6', nix_IO_Socket_INET6),
   ('IO-Socket-SSL', nix_IO_Socket_SSL),
@@ -19241,6 +19279,7 @@ PACKAGES: Map[str, Package] = Map([
   ('JMusicBot', nix_JMusicBot),
   ('JSON', nix_JSON),
   ('JSON-MaybeXS', nix_JSON_MaybeXS),
+  ('JSON-PP', nix_JSON_PP),
   ('JSON-Parse', nix_JSON_Parse),
   ('JSON-Validator', nix_JSON_Validator),
   ('JSON-WebToken', nix_JSON_WebToken),
@@ -19281,6 +19320,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Lingua-Translit', nix_Lingua_Translit),
   ('LinkEmbedder', nix_LinkEmbedder),
   ('Linux-DesktopFiles', nix_Linux_DesktopFiles),
+  ('Linux-Distribution', nix_Linux_Distribution),
   ('Linux-Inotify2', nix_Linux_Inotify2),
   ('List-AllUtils', nix_List_AllUtils),
   ('List-Compare', nix_List_Compare),
@@ -19295,6 +19335,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Locale-Maketext-Lexicon', nix_Locale_Maketext_Lexicon),
   ('Log-Any', nix_Log_Any),
   ('Log-Log4perl', nix_Log_Log4perl),
+  ('Log-LogLite', nix_Log_LogLite),
   ('Long-Jump', nix_Long_Jump),
   ('LrcParser', nix_LrcParser),
   ('LuceneNet303r2', nix_LuceneNet303r2),
@@ -19920,6 +19961,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Module-Find', nix_Module_Find),
   ('Module-Implementation', nix_Module_Implementation),
   ('Module-Install', nix_Module_Install),
+  ('Module-Manifest', nix_Module_Manifest),
   ('Module-Pluggable', nix_Module_Pluggable),
   ('Module-Runtime', nix_Module_Runtime),
   ('Module-Runtime-Conflicts', nix_Module_Runtime_Conflicts),
@@ -20849,6 +20891,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Test-Data-Split', nix_Test_Data_Split),
   ('Test-Deep', nix_Test_Deep),
   ('Test-Differences', nix_Test_Differences),
+  ('Test-DistManifest', nix_Test_DistManifest),
   ('Test-Exception', nix_Test_Exception),
   ('Test-FailWarnings', nix_Test_FailWarnings),
   ('Test-Fatal', nix_Test_Fatal),
@@ -30373,6 +30416,7 @@ PACKAGES: Map[str, Package] = Map([
   ('humanfriendly', nix_humanfriendly),
   ('humanity-icon-theme', nix_humanity_icon_theme),
   ('humanize', nix_humanize),
+  ('humanize-0-unstable-2026-06-06', nix_humanize_0_unstable_2026_06_06),
   ('humblebundle-downloader', nix_humblebundle_downloader),
   ('humioctl', nix_humioctl),
   ('huniq', nix_huniq),
@@ -33847,9 +33891,31 @@ PACKAGES: Map[str, Package] = Map([
   ('logkeys', nix_logkeys),
   ('logmap', nix_logmap),
   ('logmein-hamachi', nix_logmein_hamachi),
+  ('logmich', nix_logmich),
+  ('logrotate', nix_logrotate),
   ('logs', nix_logs),
+  ('logseq', nix_logseq),
+  ('logseq-og', nix_logseq_og),
+  ('logstalgia', nix_logstalgia),
+  ('logstash', nix_logstash),
+  ('logstash-contrib', nix_logstash_contrib),
+  ('logstash-oss', nix_logstash_oss),
+  ('logtop', nix_logtop),
   ('loguru', nix_loguru),
   ('lok', nix_lok),
+  ('lokalise2-cli', nix_lokalise2_cli),
+  ('loki', nix_loki),
+  ('loki-tool', nix_loki_tool),
+  ('lokinet', nix_lokinet),
+  ('loksh', nix_loksh),
+  ('lolcat', nix_lolcat),
+  ('lolcode', nix_lolcode),
+  ('lollypop', nix_lollypop),
+  ('lombok', nix_lombok),
+  ('lon', nix_lon),
+  ('long-shebang', nix_long_shebang),
+  ('longcat', nix_longcat),
+  ('longview', nix_longview),
   ('loudmouth', nix_loudmouth),
   ('louvain-community', nix_louvain_community),
   ('love', nix_love),
@@ -34001,6 +34067,10 @@ PACKAGES: Map[str, Package] = Map([
   ('media_kit_video', nix_media_kit_video),
   ('mediastreamer2', nix_mediastreamer2),
   ('megaparsec', nix_megaparsec),
+  ('melange', nix_melange),
+  ('melange-edn-melange', nix_melange_edn_melange),
+  ('melange-fetch', nix_melange_fetch),
+  ('melange-transit-melange', nix_melange_transit_melange),
   ('mem_usage', nix_mem_usage),
   ('memcached', nix_memcached),
   ('memory', nix_memory),
@@ -35102,6 +35172,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pykcs11', nix_pykcs11),
   ('pykeepass', nix_pykeepass),
   ('pylama', nix_pylama),
+  ('pylast', nix_pylast),
   ('pyliblo3', nix_pyliblo3),
   ('pylibmc', nix_pylibmc),
   ('pylint', nix_pylint),
@@ -35507,6 +35578,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rply', nix_rply),
   ('rpm', nix_rpm),
   ('rpm-sequoia', nix_rpm_sequoia),
+  ('rrbvec', nix_rrbvec),
   ('rrdtool', nix_rrdtool),
   ('rsa', nix_rsa),
   ('rstr', nix_rstr),
