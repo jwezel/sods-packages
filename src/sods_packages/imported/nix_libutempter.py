@@ -18,6 +18,7 @@ nix_libutempter = package(
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
+  source_root='libutempter',
   inputs=(
     nix_glib,
   ),

@@ -5,7 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_fmt import nix_fmt
-from sods_packages.imported.nix_catch2 import nix_catch2
+from sods_packages.imported.nix_catch2_3_16_1 import nix_catch2_3_16_1
 from sods_packages.imported.nix_python3 import nix_python3
 
 nix_libunicode = package(
@@ -21,7 +21,7 @@ nix_libunicode = package(
   build_system=cmake_build_system,
   inputs=(
     nix_fmt,
-    nix_catch2,
+    nix_catch2_3_16_1,
     nix_python3,
   ),
   impure_host_toolchain=True,

@@ -7,11 +7,11 @@ from sods.pkgs.package import package
 
 nix_libutp = package(
   name='libutp',
-  version='0-unstable-2024-11-16',
+  version='0-unstable-2017-01-02',
   source=origin(
     name='source',
-    sha256='127d1gs41rjqaw34jgmmm0xs2yjyv1hllqavlv4gmcvngyphxd82',
-    url='https://github.com/transmission/libutp/archive/490874c44a2ecf914404b0a20e043c9755fff47b.tar.gz',
+    sha256='0z94v27c4aki4giq7551g1gnycxvi2inm2rfjmzqkc34w0n9kyqa',
+    url='https://github.com/transmission/libutp/archive/fda9f4b3db97ccb243fcbed2ce280eb4135d705b.tar.gz',
     recursive=True,
     directory=True,
   ),

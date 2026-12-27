@@ -91134,72 +91134,114 @@
     "variable": "nix_libuecc"
   },
   "libuev": {
-    "attr": "dependency:/nix/store/hyyzdwipigl4piy1rbzcqfccz07a05x6-libuev-2.4.1.drv",
+    "attr": "libuev",
     "module": "nix_libuev",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libuev"
   },
+  "libui": {
+    "attr": "libui",
+    "module": "nix_libui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libui"
+  },
+  "libui-ng": {
+    "attr": "libui-ng",
+    "module": "nix_libui_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libui_ng"
+  },
+  "libuiohook": {
+    "attr": "libuiohook",
+    "module": "nix_libuiohook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libuiohook"
+  },
+  "libuldaq": {
+    "attr": "libuldaq",
+    "module": "nix_libuldaq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libuldaq"
+  },
   "libultrahdr": {
-    "attr": "dependency:/nix/store/hmdjay4d5m621hfkb9ssrxprc8kzcrym-libultrahdr-1.4.0.drv",
+    "attr": "libultrahdr",
     "module": "nix_libultrahdr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libultrahdr"
   },
   "libunarr": {
-    "attr": "dependency:/nix/store/943r1j4k9djwg4vrp636vkr7c012xa64-libunarr-1.2.1.drv",
+    "attr": "libunarr",
     "module": "nix_libunarr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libunarr"
   },
   "libunibreak": {
-    "attr": "dependency:/nix/store/4289h5k45zs6rbrsqc07l8p94ij1rb5w-libunibreak-7.0.drv",
+    "attr": "libunibreak",
     "module": "nix_libunibreak",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libunibreak"
   },
   "libunicode": {
-    "attr": "dependency:/nix/store/c5vnbk5q3y7xnz4ji1h4qrcdxfc59h95-libunicode-0.9.4.drv",
+    "attr": "libunicode",
     "module": "nix_libunicode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libunicode"
   },
+  "libuninameslist": {
+    "attr": "libuninameslist",
+    "module": "nix_libuninameslist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libuninameslist"
+  },
+  "libunique3": {
+    "attr": "libunique3",
+    "module": "nix_libunique3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libunique3"
+  },
   "libunistring": {
-    "attr": "dependency:/nix/store/a18cm4nc4dpn8jm1xbaj4z0wabffyxra-libunistring-1.4.2.drv",
+    "attr": "libunistring",
     "module": "nix_libunistring",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libunistring"
   },
   "libunwind": {
-    "attr": "dependency:/nix/store/6hhslx6iflmrsig406709mvnrq846jh0-libunwind-1.8.3.drv",
+    "attr": "libunwind",
     "module": "nix_libunwind",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libunwind"
   },
   "libupnp": {
-    "attr": "dependency:/nix/store/liw9gkhfvlnc383703zp2xglypv7k0bb-libupnp-1.14.25.drv",
+    "attr": "libupnp",
     "module": "nix_libupnp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libupnp"
   },
   "liburcu": {
-    "attr": "dependency:/nix/store/lq7n4jrcps4l7z98ha2zvghq6i9s930z-liburcu-0.15.7.drv",
+    "attr": "liburcu",
     "module": "nix_liburcu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_liburcu"
   },
   "liburing": {
-    "attr": "dependency:/nix/store/xib685j38rqw9d9vvsz4gka9xwgxvlk4-liburing-2.14.drv",
+    "attr": "liburing",
     "module": "nix_liburing",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_liburing"
   },
   "libusb": {
+    "aliases": [
+      "libusb1"
+    ],
     "attr": "dependency:/nix/store/jn47i66waqzzv4s3jiq5vb0r7yibv5g8-libusb-1.0.30.drv",
     "module": "nix_libusb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libusb"
   },
   "libusb-compat": {
+    "aliases": [
+      "libusb-compat-0_1"
+    ],
     "attr": "dependency:/nix/store/0j9c3gfcxc2rppq6l7sbgxl2cps9yyf3-libusb-compat-0.1.8.drv",
     "module": "nix_libusb_compat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -91212,25 +91254,43 @@
     "variable": "nix_libusb1"
   },
   "libusbgx": {
-    "attr": "dependency:/nix/store/bdn5wrfzl1bghzq4zak6ps4nq4i0rvkm-libusbgx-0-unstable-2021-10-31.drv",
+    "attr": "libusbgx",
     "module": "nix_libusbgx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libusbgx"
   },
   "libusbmuxd": {
-    "attr": "dependency:/nix/store/grq7s4jw8ykm4kwgjdrjird0wyljkhfp-libusbmuxd-2.1.1.drv",
+    "attr": "libusbmuxd",
     "module": "nix_libusbmuxd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libusbmuxd"
   },
+  "libusbp": {
+    "attr": "libusbp",
+    "module": "nix_libusbp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libusbp"
+  },
+  "libusbsio": {
+    "attr": "libusbsio",
+    "module": "nix_libusbsio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libusbsio"
+  },
   "libutempter": {
-    "attr": "dependency:/nix/store/gcdnl98lwya3ccpfviazhv1ynxkn4fia-libutempter-1.2.3.drv",
+    "attr": "libutempter",
     "module": "nix_libutempter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libutempter"
   },
+  "libutf8proc": {
+    "attr": "libutf8proc",
+    "module": "nix_libutf8proc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libutf8proc"
+  },
   "libutp": {
-    "attr": "dependency:/nix/store/3ppcyf8k53ckk1lx1d9z8m7cqilwcnkv-libutp-0-unstable-2024-11-16.drv",
+    "attr": "libutp",
     "module": "nix_libutp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libutp"

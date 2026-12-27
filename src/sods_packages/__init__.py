@@ -14843,10 +14843,16 @@ from sods_packages.imported.nix_libudev0_shim import nix_libudev0_shim
 from sods_packages.imported.nix_libudfread import nix_libudfread
 from sods_packages.imported.nix_libuecc import nix_libuecc
 from sods_packages.imported.nix_libuev import nix_libuev
+from sods_packages.imported.nix_libui import nix_libui
+from sods_packages.imported.nix_libui_ng import nix_libui_ng
+from sods_packages.imported.nix_libuiohook import nix_libuiohook
+from sods_packages.imported.nix_libuldaq import nix_libuldaq
 from sods_packages.imported.nix_libultrahdr import nix_libultrahdr
 from sods_packages.imported.nix_libunarr import nix_libunarr
 from sods_packages.imported.nix_libunibreak import nix_libunibreak
 from sods_packages.imported.nix_libunicode import nix_libunicode
+from sods_packages.imported.nix_libuninameslist import nix_libuninameslist
+from sods_packages.imported.nix_libunique3 import nix_libunique3
 from sods_packages.imported.nix_libunistring import nix_libunistring
 from sods_packages.imported.nix_libunwind import nix_libunwind
 from sods_packages.imported.nix_libupnp import nix_libupnp
@@ -14857,7 +14863,10 @@ from sods_packages.imported.nix_libusb_compat import nix_libusb_compat
 from sods_packages.imported.nix_libusb1 import nix_libusb1
 from sods_packages.imported.nix_libusbgx import nix_libusbgx
 from sods_packages.imported.nix_libusbmuxd import nix_libusbmuxd
+from sods_packages.imported.nix_libusbp import nix_libusbp
+from sods_packages.imported.nix_libusbsio import nix_libusbsio
 from sods_packages.imported.nix_libutempter import nix_libutempter
+from sods_packages.imported.nix_libutf8proc import nix_libutf8proc
 from sods_packages.imported.nix_libutp import nix_libutp
 from sods_packages.imported.nix_libuuid import nix_libuuid
 from sods_packages.imported.nix_libuv import nix_libuv
@@ -32737,10 +32746,16 @@ PACKAGES: Map[str, Package] = Map([
   ('libudfread', nix_libudfread),
   ('libuecc', nix_libuecc),
   ('libuev', nix_libuev),
+  ('libui', nix_libui),
+  ('libui-ng', nix_libui_ng),
+  ('libuiohook', nix_libuiohook),
+  ('libuldaq', nix_libuldaq),
   ('libultrahdr', nix_libultrahdr),
   ('libunarr', nix_libunarr),
   ('libunibreak', nix_libunibreak),
   ('libunicode', nix_libunicode),
+  ('libuninameslist', nix_libuninameslist),
+  ('libunique3', nix_libunique3),
   ('libunistring', nix_libunistring),
   ('libunwind', nix_libunwind),
   ('libupnp', nix_libupnp),
@@ -32751,7 +32766,10 @@ PACKAGES: Map[str, Package] = Map([
   ('libusb1', nix_libusb1),
   ('libusbgx', nix_libusbgx),
   ('libusbmuxd', nix_libusbmuxd),
+  ('libusbp', nix_libusbp),
+  ('libusbsio', nix_libusbsio),
   ('libutempter', nix_libutempter),
+  ('libutf8proc', nix_libutf8proc),
   ('libutp', nix_libutp),
   ('libuuid', nix_libuuid),
   ('libuv', nix_libuv),
