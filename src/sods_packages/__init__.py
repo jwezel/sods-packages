@@ -16672,9 +16672,32 @@ from sods_packages.imported.nix_mictray import nix_mictray
 from sods_packages.imported.nix_mid2key import nix_mid2key
 from sods_packages.imported.nix_midi_trigger import nix_midi_trigger
 from sods_packages.imported.nix_midicomp import nix_midicomp
+from sods_packages.imported.nix_midicsv import nix_midicsv
+from sods_packages.imported.nix_midimonster import nix_midimonster
+from sods_packages.imported.nix_midivisualizer import nix_midivisualizer
 from sods_packages.imported.nix_mido import nix_mido
+from sods_packages.imported.nix_mieru import nix_mieru
+from sods_packages.imported.nix_mighty_mike import nix_mighty_mike
+from sods_packages.imported.nix_migmix import nix_migmix
+from sods_packages.imported.nix_migrate import nix_migrate
+from sods_packages.imported.nix_migrate_to_uv import nix_migrate_to_uv
+from sods_packages.imported.nix_migu import nix_migu
+from sods_packages.imported.nix_mihomo import nix_mihomo
+from sods_packages.imported.nix_mihomo_tui import nix_mihomo_tui
 from sods_packages.imported.nix_mike import nix_mike
+from sods_packages.imported.nix_mikmod import nix_mikmod
+from sods_packages.imported.nix_miktex import nix_miktex
+from sods_packages.imported.nix_milkytracker import nix_milkytracker
+from sods_packages.imported.nix_mill import nix_mill
+from sods_packages.imported.nix_millennium import nix_millennium
+from sods_packages.imported.nix_millepede_ii import nix_millepede_ii
+from sods_packages.imported.nix_miller import nix_miller
+from sods_packages.imported.nix_millet import nix_millet
+from sods_packages.imported.nix_millipixels import nix_millipixels
+from sods_packages.imported.nix_millisecond import nix_millisecond
 from sods_packages.imported.nix_milou import nix_milou
+from sods_packages.imported.nix_milu_nightly import nix_milu_nightly
+from sods_packages.imported.nix_mim_solvers import nix_mim_solvers
 from sods_packages.imported.nix_mimalloc import nix_mimalloc
 from sods_packages.imported.nix_mimalloc_2_2_7 import nix_mimalloc_2_2_7
 from sods_packages.imported.nix_mime_types import nix_mime_types
@@ -36189,9 +36212,32 @@ PACKAGES: Map[str, Package] = Map([
   ('mid2key', nix_mid2key),
   ('midi-trigger', nix_midi_trigger),
   ('midicomp', nix_midicomp),
+  ('midicsv', nix_midicsv),
+  ('midimonster', nix_midimonster),
+  ('midivisualizer', nix_midivisualizer),
   ('mido', nix_mido),
+  ('mieru', nix_mieru),
+  ('mighty-mike', nix_mighty_mike),
+  ('migmix', nix_migmix),
+  ('migrate', nix_migrate),
+  ('migrate-to-uv', nix_migrate_to_uv),
+  ('migu', nix_migu),
+  ('mihomo', nix_mihomo),
+  ('mihomo-tui', nix_mihomo_tui),
   ('mike', nix_mike),
+  ('mikmod', nix_mikmod),
+  ('miktex', nix_miktex),
+  ('milkytracker', nix_milkytracker),
+  ('mill', nix_mill),
+  ('millennium', nix_millennium),
+  ('millepede-ii', nix_millepede_ii),
+  ('miller', nix_miller),
+  ('millet', nix_millet),
+  ('millipixels', nix_millipixels),
+  ('millisecond', nix_millisecond),
   ('milou', nix_milou),
+  ('milu-nightly', nix_milu_nightly),
+  ('mim-solvers', nix_mim_solvers),
   ('mimalloc', nix_mimalloc),
   ('mimalloc-2.2.7', nix_mimalloc_2_2_7),
   ('mime-types', nix_mime_types),
