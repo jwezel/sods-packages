@@ -16,7 +16,6 @@ nix_libsodium = package(
     directory=True,
   ),
   build_system=gnu_build_system,
-  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'debug'),
   impure_host_toolchain=True,
   synopsis='Modern and easy-to-use crypto library',

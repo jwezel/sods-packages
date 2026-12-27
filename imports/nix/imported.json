@@ -90555,31 +90555,37 @@
     "variable": "nix_libsm"
   },
   "libsmbios": {
-    "attr": "dependency:/nix/store/rzaigzkjxj9n0329jwqd6469v0l9sl27-libsmbios-2.4.3.drv",
+    "attr": "libsmbios",
     "module": "nix_libsmbios",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsmbios"
   },
   "libsmf": {
-    "attr": "dependency:/nix/store/84vs2bvpdh7gn7rwpxzv809b24hykrqs-libsmf-1.3.drv",
+    "attr": "libsmf",
     "module": "nix_libsmf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsmf"
   },
   "libsmi": {
-    "attr": "dependency:/nix/store/wbkdrcx06d6x6z84hrv3a1lcpd0pwbky-libsmi-0.5.0.drv",
+    "attr": "libsmi",
     "module": "nix_libsmi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsmi"
   },
+  "libsnark": {
+    "attr": "libsnark",
+    "module": "nix_libsnark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsnark"
+  },
   "libsndfile": {
-    "attr": "dependency:local/libsndfile-1.2.2",
+    "attr": "libsndfile",
     "module": "nix_libsndfile",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsndfile"
   },
   "libsodium": {
-    "attr": "dependency:/nix/store/d7n0psc1ll8x7m4hqbbbhfikpbgshz37-libsodium-1.0.22-unstable-2026-11-07.drv",
+    "attr": "libsodium",
     "module": "nix_libsodium",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsodium"
@@ -90597,79 +90603,100 @@
     "variable": "nix_libsodium_1_0_20_1"
   },
   "libsolv": {
-    "attr": "dependency:/nix/store/1idg8pnwzx833lmg24784ci857ppxlgb-libsolv-0.7.39.drv",
+    "attr": "libsolv",
     "module": "nix_libsolv",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsolv"
   },
   "libsoundio": {
-    "attr": "dependency:/nix/store/9lkfd4ljngwbn53c8sgj1gghpz1r244v-libsoundio-2.0.0.drv",
+    "attr": "libsoundio",
     "module": "nix_libsoundio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsoundio"
   },
   "libsoup": {
+    "aliases": [
+      "libsoup_3"
+    ],
     "attr": "dependency:/nix/store/d5kdgaq6a48jaymm9vrb3j9dmqc81fvl-libsoup-3.8.1.drv",
     "module": "nix_libsoup",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsoup"
   },
   "libspatialaudio": {
-    "attr": "dependency:/nix/store/jhyc776iz3qld3pxx6v6vs5vzld70l49-libspatialaudio-0.3.0.drv",
+    "attr": "libspatialaudio",
     "module": "nix_libspatialaudio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libspatialaudio"
   },
+  "libspatialindex": {
+    "attr": "libspatialindex",
+    "module": "nix_libspatialindex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libspatialindex"
+  },
   "libspatialite": {
-    "attr": "dependency:/nix/store/mgy0xqkmjkv0xbp2sk88xkmrk0in2n82-libspatialite-5.1.0.drv",
+    "attr": "libspatialite",
     "module": "nix_libspatialite",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libspatialite"
   },
+  "libspecbleach": {
+    "attr": "libspecbleach",
+    "module": "nix_libspecbleach",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libspecbleach"
+  },
   "libspectre": {
-    "attr": "dependency:/nix/store/j3apfcarnfvaaxgiv8yr8bb9sq12g0yx-libspectre-0.2.12.drv",
+    "attr": "libspectre",
     "module": "nix_libspectre",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libspectre"
   },
   "libspectrum": {
-    "attr": "dependency:/nix/store/dkg258hqirqrc0czz9m6nhqh6xv4marn-libspectrum-1.9.0.drv",
+    "attr": "libspectrum",
     "module": "nix_libspectrum",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libspectrum"
   },
   "libspelling": {
-    "attr": "dependency:/nix/store/q5wbgwf6n9zjrd2vipc29qhl2gs4rhrl-libspelling-0.4.10.drv",
+    "attr": "libspelling",
     "module": "nix_libspelling",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libspelling"
   },
   "libspf2": {
-    "attr": "dependency:/nix/store/cr48x10p1na6fx6yjmic42wfq06h0rlq-libspf2-2.2.13.drv",
+    "attr": "libspf2",
     "module": "nix_libspf2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libspf2"
   },
   "libspiro": {
-    "attr": "dependency:/nix/store/blka33rzsy6lgsnrkj5gnxsy2f8bim87-libspiro-20261208.drv",
+    "attr": "libspiro",
     "module": "nix_libspiro",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libspiro"
   },
   "libspnav": {
-    "attr": "dependency:/nix/store/njvzqhpa40id4qpgjs0yv1ni4xz442wz-libspnav-1.2.drv",
+    "attr": "libspnav",
     "module": "nix_libspnav",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libspnav"
   },
   "libspng": {
-    "attr": "dependency:/nix/store/95ci37apaxgx2cad0k0p0zyg9h1vf499-libspng-0.7.4.drv",
+    "attr": "libspng",
     "module": "nix_libspng",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libspng"
   },
+  "libsquish": {
+    "attr": "libsquish",
+    "module": "nix_libsquish",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsquish"
+  },
   "libsrs2": {
-    "attr": "dependency:/nix/store/xy1vspiq41vfi4435swddwcn9ml5yjar-libsrs2-1.0.18.drv",
+    "attr": "libsrs2",
     "module": "nix_libsrs2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsrs2"
@@ -90681,13 +90708,13 @@
     "variable": "nix_libsrtp"
   },
   "libssc": {
-    "attr": "dependency:/nix/store/703icv8g1ii0w7f0h7w8bqlcyhjj88yb-libssc-0.4.4.drv",
+    "attr": "libssc",
     "module": "nix_libssc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libssc"
   },
   "libssh": {
-    "attr": "dependency:/nix/store/dnq9rg6hg0vz4ycdmk64whrrxb7yybrm-libssh-0.12.2.drv",
+    "attr": "libssh",
     "module": "nix_libssh",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libssh"
@@ -106930,7 +106957,8 @@
   },
   "util-linux": {
     "aliases": [
-      "eject"
+      "eject",
+      "libsmartcols"
     ],
     "attr": "dependency:/nix/store/3bsm2pviamil9addvhgsd4f7dfpk5007-util-linux-2.42.4.drv",
     "module": "nix_util_linux",

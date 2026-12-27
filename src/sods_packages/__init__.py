@@ -14753,6 +14753,7 @@ from sods_packages.imported.nix_libsm import nix_libsm
 from sods_packages.imported.nix_libsmbios import nix_libsmbios
 from sods_packages.imported.nix_libsmf import nix_libsmf
 from sods_packages.imported.nix_libsmi import nix_libsmi
+from sods_packages.imported.nix_libsnark import nix_libsnark
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_libsodium import nix_libsodium
 from sods_packages.imported.nix_libsodium_1_0_20 import nix_libsodium_1_0_20
@@ -14761,7 +14762,9 @@ from sods_packages.imported.nix_libsolv import nix_libsolv
 from sods_packages.imported.nix_libsoundio import nix_libsoundio
 from sods_packages.imported.nix_libsoup import nix_libsoup
 from sods_packages.imported.nix_libspatialaudio import nix_libspatialaudio
+from sods_packages.imported.nix_libspatialindex import nix_libspatialindex
 from sods_packages.imported.nix_libspatialite import nix_libspatialite
+from sods_packages.imported.nix_libspecbleach import nix_libspecbleach
 from sods_packages.imported.nix_libspectre import nix_libspectre
 from sods_packages.imported.nix_libspectrum import nix_libspectrum
 from sods_packages.imported.nix_libspelling import nix_libspelling
@@ -14769,6 +14772,7 @@ from sods_packages.imported.nix_libspf2 import nix_libspf2
 from sods_packages.imported.nix_libspiro import nix_libspiro
 from sods_packages.imported.nix_libspnav import nix_libspnav
 from sods_packages.imported.nix_libspng import nix_libspng
+from sods_packages.imported.nix_libsquish import nix_libsquish
 from sods_packages.imported.nix_libsrs2 import nix_libsrs2
 from sods_packages.imported.nix_libsrtp import nix_libsrtp
 from sods_packages.imported.nix_libssc import nix_libssc
@@ -32607,6 +32611,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libsmbios', nix_libsmbios),
   ('libsmf', nix_libsmf),
   ('libsmi', nix_libsmi),
+  ('libsnark', nix_libsnark),
   ('libsndfile', nix_libsndfile),
   ('libsodium', nix_libsodium),
   ('libsodium-1.0.20', nix_libsodium_1_0_20),
@@ -32615,7 +32620,9 @@ PACKAGES: Map[str, Package] = Map([
   ('libsoundio', nix_libsoundio),
   ('libsoup', nix_libsoup),
   ('libspatialaudio', nix_libspatialaudio),
+  ('libspatialindex', nix_libspatialindex),
   ('libspatialite', nix_libspatialite),
+  ('libspecbleach', nix_libspecbleach),
   ('libspectre', nix_libspectre),
   ('libspectrum', nix_libspectrum),
   ('libspelling', nix_libspelling),
@@ -32623,6 +32630,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libspiro', nix_libspiro),
   ('libspnav', nix_libspnav),
   ('libspng', nix_libspng),
+  ('libsquish', nix_libsquish),
   ('libsrs2', nix_libsrs2),
   ('libsrtp', nix_libsrtp),
   ('libssc', nix_libssc),

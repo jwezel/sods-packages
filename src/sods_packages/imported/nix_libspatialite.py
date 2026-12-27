@@ -11,7 +11,7 @@ from sods_packages.imported.nix_proj import nix_proj
 from sods_packages.imported.nix_freexl import nix_freexl
 from sods_packages.imported.nix_minizip import nix_minizip
 from sods_packages.imported.nix_librttopo import nix_librttopo
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_libspatialite = package(
   name='libspatialite',
@@ -32,7 +32,7 @@ nix_libspatialite = package(
     nix_freexl,
     nix_minizip,
     nix_librttopo,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Extensible spatial index library in C++',

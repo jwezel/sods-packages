@@ -6,7 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_protobuf_c import nix_protobuf_c
 from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
-from sods_packages.imported.nix_libqmi_1_38_0 import nix_libqmi_1_38_0
+from sods_packages.imported.nix_libqmi import nix_libqmi
 from sods_packages.imported.nix_glib import nix_glib
 
 nix_libssc = package(
@@ -23,7 +23,7 @@ nix_libssc = package(
   inputs=(
     nix_protobuf_c,
     nix_protobuf_36_2,
-    nix_libqmi_1_38_0,
+    nix_libqmi,
     nix_glib,
   ),
   impure_host_toolchain=True,

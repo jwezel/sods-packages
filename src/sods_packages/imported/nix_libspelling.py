@@ -5,7 +5,7 @@ from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
-from sods_packages.imported.nix_gtksourceview import nix_gtksourceview
+from sods_packages.imported.nix_gtksourceview_5_22_0 import nix_gtksourceview_5_22_0
 from sods_packages.imported.nix_enchant import nix_enchant
 from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_libsysprof_capture import nix_libsysprof_capture
@@ -26,7 +26,7 @@ nix_libspelling = package(
   outputs=('out', 'dev', 'devdoc'),
   inputs=(
     nix_gobject_introspection_wrapped,
-    nix_gtksourceview,
+    nix_gtksourceview_5_22_0,
     nix_enchant,
     nix_icu4c,
     nix_libsysprof_capture,

@@ -8,7 +8,7 @@ from sods.pkgs import bzip2
 from sods_packages.imported.nix_perl import nix_perl
 from sods.pkgs import zlib
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 
 nix_libspectrum = package(
   name='libspectrum',
@@ -25,7 +25,7 @@ nix_libspectrum = package(
     nix_perl,
     zlib,
     nix_libgcrypt,
-    nix_glib_2_90_1,
+    nix_glib,
   ),
   impure_host_toolchain=True,
   synopsis='ZX Spectrum input and output support library',
