@@ -14532,6 +14532,7 @@ from sods_packages.imported.nix_liboggz import nix_liboggz
 from sods_packages.imported.nix_liboil import nix_liboil
 from sods_packages.imported.nix_libomemo_c import nix_libomemo_c
 from sods_packages.imported.nix_libopaque import nix_libopaque
+from sods_packages.imported.nix_libopcodes import nix_libopcodes
 from sods_packages.imported.nix_libopenaptx import nix_libopenaptx
 from sods_packages.imported.nix_libopenglrecorder import nix_libopenglrecorder
 from sods_packages.imported.nix_libopenmpt import nix_libopenmpt
@@ -32324,6 +32325,7 @@ PACKAGES: Map[str, Package] = Map([
   ('liboil', nix_liboil),
   ('libomemo-c', nix_libomemo_c),
   ('libopaque', nix_libopaque),
+  ('libopcodes', nix_libopcodes),
   ('libopenaptx', nix_libopenaptx),
   ('libopenglrecorder', nix_libopenglrecorder),
   ('libopenmpt', nix_libopenmpt),

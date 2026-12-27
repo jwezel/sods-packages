@@ -89183,6 +89183,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libopaque"
   },
+  "libopcodes": {
+    "attr": "libopcodes",
+    "module": "nix_libopcodes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libopcodes"
+  },
   "libopenaptx": {
     "attr": "libopenaptx",
     "module": "nix_libopenaptx",
