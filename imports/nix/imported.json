@@ -71512,6 +71512,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hid_listen"
   },
+  "hid-parser": {
+    "attr": "dependency:/nix/store/nvabkmfg5nd5gfxbwyi7vml21ldg256z-python3.14-hid-parser-0.1.0.drv",
+    "module": "nix_hid_parser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hid_parser"
+  },
   "hid-tools": {
     "attr": "hid-tools",
     "module": "nix_hid_tools",
@@ -94792,6 +94798,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lock"
   },
+  "lockbook": {
+    "attr": "lockbook",
+    "module": "nix_lockbook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lockbook"
+  },
+  "lockbook-desktop": {
+    "attr": "lockbook-desktop",
+    "module": "nix_lockbook_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lockbook_desktop"
+  },
+  "lockdep": {
+    "attr": "lockdep",
+    "module": "nix_lockdep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lockdep"
+  },
+  "locker": {
+    "attr": "locker",
+    "module": "nix_locker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_locker"
+  },
   "locket": {
     "attr": "dependency:/nix/store/xhbfpj09c1jzw69z7rsa4f628hb500ph-python3.14-locket-1.0.0.drv",
     "module": "nix_locket",
@@ -94804,23 +94834,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lockfile"
   },
+  "lockfile-progs": {
+    "aliases": [
+      "lockfileProgs"
+    ],
+    "attr": "lockfile-progs",
+    "module": "nix_lockfile_progs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lockfile_progs"
+  },
+  "loco": {
+    "attr": "loco",
+    "module": "nix_loco",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_loco"
+  },
+  "log4brains": {
+    "attr": "log4brains",
+    "module": "nix_log4brains",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_log4brains"
+  },
   "log4cplus": {
-    "attr": "dependency:/nix/store/svnsqa68v213pa7vz5mj8mlxxb7jjsa7-log4cplus-2.2.0.1.drv",
+    "attr": "log4cplus",
     "module": "nix_log4cplus",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_log4cplus"
   },
   "log4cpp": {
-    "attr": "dependency:/nix/store/1jzamj68yga3gl35wnjbpvrnqdpravmm-log4cpp-1.1.4.drv",
+    "attr": "log4cpp",
     "module": "nix_log4cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_log4cpp"
+  },
+  "log4cxx": {
+    "attr": "log4cxx",
+    "module": "nix_log4cxx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_log4cxx"
+  },
+  "log4shib": {
+    "attr": "log4shib",
+    "module": "nix_log4shib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_log4shib"
+  },
+  "loganalyzer": {
+    "attr": "loganalyzer",
+    "module": "nix_loganalyzer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_loganalyzer"
   },
   "logbook": {
     "attr": "dependency:/nix/store/bhkaj0vpm9pipgkfsk0w2jzcc5gk3592-python3.14-logbook-1.9.2.drv",
     "module": "nix_logbook",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_logbook"
+  },
+  "logcheck": {
+    "attr": "logcheck",
+    "module": "nix_logcheck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_logcheck"
+  },
+  "logdy": {
+    "attr": "logdy",
+    "module": "nix_logdy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_logdy"
   },
   "logfire": {
     "attr": "dependency:/nix/store/h4ykic5v0a3a0qndfmv22m6i11p83pp9-python3.14-logfire-4.41.0.drv",
@@ -94846,11 +94927,56 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_logging_journald"
   },
+  "logica": {
+    "attr": "logica",
+    "module": "nix_logica",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_logica"
+  },
   "logict": {
     "attr": "dependency:/nix/store/bi9w0lxv13sqbxdibqg1qyrja9ydgmrr-logict-0.8.2.0.drv",
     "module": "nix_logict",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_logict"
+  },
+  "logiops": {
+    "aliases": [
+      "logiops_0_2_3"
+    ],
+    "attr": "logiops",
+    "module": "nix_logiops",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_logiops"
+  },
+  "logisim": {
+    "attr": "logisim",
+    "module": "nix_logisim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_logisim"
+  },
+  "logisim-evolution": {
+    "attr": "logisim-evolution",
+    "module": "nix_logisim_evolution",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_logisim_evolution"
+  },
+  "logkeys": {
+    "attr": "logkeys",
+    "module": "nix_logkeys",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_logkeys"
+  },
+  "logmap": {
+    "attr": "logmap",
+    "module": "nix_logmap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_logmap"
+  },
+  "logmein-hamachi": {
+    "attr": "logmein-hamachi",
+    "module": "nix_logmein_hamachi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_logmein_hamachi"
   },
   "logs": {
     "attr": "dependency:/nix/store/n2y9ki5xq55hgnap48q7c5cn5xdxh0k4-ocaml5.5.2-logs-0.10.0.drv",
@@ -103342,6 +103468,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyu2f"
   },
+  "pyudev": {
+    "attr": "dependency:/nix/store/a1prfrvn5b7fsr4mgijz9l1m6r8jffbc-python3.14-pyudev-0.24.4.drv",
+    "module": "nix_pyudev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyudev"
+  },
   "pyunbound": {
     "attr": "dependency:/nix/store/db75a2hjxayimll88l8w937caw0brc17-python3.14-pyunbound-1.26.2.drv",
     "module": "nix_pyunbound",
@@ -106719,6 +106851,12 @@
     "module": "nix_sol2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sol2"
+  },
+  "solaar": {
+    "attr": "logitech-udev-rules",
+    "module": "nix_solaar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_solaar"
   },
   "solanum": {
     "attr": "gnome-solanum",
@@ -110218,7 +110356,8 @@
   "util-linux": {
     "aliases": [
       "eject",
-      "libsmartcols"
+      "libsmartcols",
+      "logger"
     ],
     "attr": "dependency:/nix/store/3bsm2pviamil9addvhgsd4f7dfpk5007-util-linux-2.42.4.drv",
     "module": "nix_util_linux",

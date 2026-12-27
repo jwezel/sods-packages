@@ -11656,6 +11656,7 @@ from sods_packages.imported.nix_hhpc import nix_hhpc
 from sods_packages.imported.nix_hickory_dns import nix_hickory_dns
 from sods_packages.imported.nix_hicolor_icon_theme import nix_hicolor_icon_theme
 from sods_packages.imported.nix_hid_listen import nix_hid_listen
+from sods_packages.imported.nix_hid_parser import nix_hid_parser
 from sods_packages.imported.nix_hid_tools import nix_hid_tools
 from sods_packages.imported.nix_hidapi import nix_hidapi
 from sods_packages.imported.nix_hidapi_0_16_0 import nix_hidapi_0_16_0
@@ -15416,16 +15417,35 @@ from sods_packages.imported.nix_localtunnel import nix_localtunnel
 from sods_packages.imported.nix_locate_dominating_file import nix_locate_dominating_file
 from sods_packages.imported.nix_loccount import nix_loccount
 from sods_packages.imported.nix_lock import nix_lock
+from sods_packages.imported.nix_lockbook import nix_lockbook
+from sods_packages.imported.nix_lockbook_desktop import nix_lockbook_desktop
+from sods_packages.imported.nix_lockdep import nix_lockdep
+from sods_packages.imported.nix_locker import nix_locker
 from sods_packages.imported.nix_locket import nix_locket
 from sods_packages.imported.nix_lockfile import nix_lockfile
+from sods_packages.imported.nix_lockfile_progs import nix_lockfile_progs
+from sods_packages.imported.nix_loco import nix_loco
+from sods_packages.imported.nix_log4brains import nix_log4brains
 from sods_packages.imported.nix_log4cplus import nix_log4cplus
 from sods_packages.imported.nix_log4cpp import nix_log4cpp
+from sods_packages.imported.nix_log4cxx import nix_log4cxx
+from sods_packages.imported.nix_log4shib import nix_log4shib
+from sods_packages.imported.nix_loganalyzer import nix_loganalyzer
 from sods_packages.imported.nix_logbook import nix_logbook
+from sods_packages.imported.nix_logcheck import nix_logcheck
+from sods_packages.imported.nix_logdy import nix_logdy
 from sods_packages.imported.nix_logfire import nix_logfire
 from sods_packages.imported.nix_logfury import nix_logfury
 from sods_packages.imported.nix_logging_facade import nix_logging_facade
 from sods_packages.imported.nix_logging_journald import nix_logging_journald
+from sods_packages.imported.nix_logica import nix_logica
 from sods_packages.imported.nix_logict import nix_logict
+from sods_packages.imported.nix_logiops import nix_logiops
+from sods_packages.imported.nix_logisim import nix_logisim
+from sods_packages.imported.nix_logisim_evolution import nix_logisim_evolution
+from sods_packages.imported.nix_logkeys import nix_logkeys
+from sods_packages.imported.nix_logmap import nix_logmap
+from sods_packages.imported.nix_logmein_hamachi import nix_logmein_hamachi
 from sods_packages.imported.nix_logs import nix_logs
 from sods_packages.imported.nix_loguru import nix_loguru
 from sods_packages.imported.nix_lok import nix_lok
@@ -16830,6 +16850,7 @@ from sods_packages.imported.nix_pythran import nix_pythran
 from sods_packages.imported.nix_pytorch_lightning import nix_pytorch_lightning
 from sods_packages.imported.nix_pytz import nix_pytz
 from sods_packages.imported.nix_pyu2f import nix_pyu2f
+from sods_packages.imported.nix_pyudev import nix_pyudev
 from sods_packages.imported.nix_pyunbound import nix_pyunbound
 from sods_packages.imported.nix_pyusb import nix_pyusb
 from sods_packages.imported.nix_pyvirtualdisplay import nix_pyvirtualdisplay
@@ -17391,6 +17412,7 @@ from sods_packages.imported.nix_socksio import nix_socksio
 from sods_packages.imported.nix_sofia_sip import nix_sofia_sip
 from sods_packages.imported.nix_soil import nix_soil
 from sods_packages.imported.nix_sol2 import nix_sol2
+from sods_packages.imported.nix_solaar import nix_solaar
 from sods_packages.imported.nix_solanum import nix_solanum
 from sods_packages.imported.nix_solid import nix_solid
 from sods_packages.imported.nix_sollya import nix_sollya
@@ -30035,6 +30057,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hickory-dns', nix_hickory_dns),
   ('hicolor-icon-theme', nix_hicolor_icon_theme),
   ('hid-listen', nix_hid_listen),
+  ('hid-parser', nix_hid_parser),
   ('hid-tools', nix_hid_tools),
   ('hidapi', nix_hidapi),
   ('hidapi-0.16.0', nix_hidapi_0_16_0),
@@ -33795,16 +33818,35 @@ PACKAGES: Map[str, Package] = Map([
   ('locate-dominating-file', nix_locate_dominating_file),
   ('loccount', nix_loccount),
   ('lock', nix_lock),
+  ('lockbook', nix_lockbook),
+  ('lockbook-desktop', nix_lockbook_desktop),
+  ('lockdep', nix_lockdep),
+  ('locker', nix_locker),
   ('locket', nix_locket),
   ('lockfile', nix_lockfile),
+  ('lockfile-progs', nix_lockfile_progs),
+  ('loco', nix_loco),
+  ('log4brains', nix_log4brains),
   ('log4cplus', nix_log4cplus),
   ('log4cpp', nix_log4cpp),
+  ('log4cxx', nix_log4cxx),
+  ('log4shib', nix_log4shib),
+  ('loganalyzer', nix_loganalyzer),
   ('logbook', nix_logbook),
+  ('logcheck', nix_logcheck),
+  ('logdy', nix_logdy),
   ('logfire', nix_logfire),
   ('logfury', nix_logfury),
   ('logging-facade', nix_logging_facade),
   ('logging-journald', nix_logging_journald),
+  ('logica', nix_logica),
   ('logict', nix_logict),
+  ('logiops', nix_logiops),
+  ('logisim', nix_logisim),
+  ('logisim-evolution', nix_logisim_evolution),
+  ('logkeys', nix_logkeys),
+  ('logmap', nix_logmap),
+  ('logmein-hamachi', nix_logmein_hamachi),
   ('logs', nix_logs),
   ('loguru', nix_loguru),
   ('lok', nix_lok),
@@ -35209,6 +35251,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pytorch-lightning', nix_pytorch_lightning),
   ('pytz', nix_pytz),
   ('pyu2f', nix_pyu2f),
+  ('pyudev', nix_pyudev),
   ('pyunbound', nix_pyunbound),
   ('pyusb', nix_pyusb),
   ('pyvirtualdisplay', nix_pyvirtualdisplay),
@@ -35770,6 +35813,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sofia-sip', nix_sofia_sip),
   ('soil', nix_soil),
   ('sol2', nix_sol2),
+  ('solaar', nix_solaar),
   ('solanum', nix_solanum),
   ('solid', nix_solid),
   ('sollya', nix_sollya),

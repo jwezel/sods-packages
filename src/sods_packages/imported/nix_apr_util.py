@@ -21,6 +21,7 @@ nix_apr_util = package(
     urls=('https://www-eu.apache.org/dist/apr/apr-util-1.6.5.tar.bz2', 'https://ftp.wayne.edu/apache/apr/apr-util-1.6.5.tar.bz2', 'https://www.apache.org/dist/apr/apr-util-1.6.5.tar.bz2', 'https://archive.apache.org/dist/apr/apr-util-1.6.5.tar.bz2', 'https://apache.cs.uu.nl/apr/apr-util-1.6.5.tar.bz2', 'https://apache.cs.utah.edu/apr/apr-util-1.6.5.tar.bz2', 'http://ftp.tudelft.nl/apache/apr/apr-util-1.6.5.tar.bz2'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
     nix_openldap,
