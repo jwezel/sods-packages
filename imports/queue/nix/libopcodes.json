@@ -1,6 +1,8 @@
 {
+  "attempts": 1,
   "attr": "libopcodes",
   "error": "libopcodes: missing source metadata",
+  "last_triage_error": "libopcodes is a source-less Nixpkgs shim re-exporting binutils' lib/dev outputs; added manual package sods-packages/src/sods_packages/imported/nix_libopcodes.py (trivial-build-system, input nix_binutils, install phase copies binutils include/ and lib/), registered it in imports/nix/imported.json and src/sods_packages/__init__.py. Remaining: binutils (and its gettext dependency) was still compiling when the session budget ran out; finish `sods build libopcodes`, confirm the build succeeds, then delete imports/queue/nix/libopcodes.json and write the built outcome.",
   "metadata": {
     "attr": "libopcodes",
     "availableOnHost": true,
