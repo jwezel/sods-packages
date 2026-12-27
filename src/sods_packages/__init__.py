@@ -13332,6 +13332,7 @@ from sods_packages.imported.nix_klipper import nix_klipper
 from sods_packages.imported.nix_klipper_estimator import nix_klipper_estimator
 from sods_packages.imported.nix_klipper_firmware_mcu import nix_klipper_firmware_mcu
 from sods_packages.imported.nix_klipper_flash_mcu import nix_klipper_flash_mcu
+from sods_packages.imported.nix_klipper_genconf import nix_klipper_genconf
 from sods_packages.imported.nix_kloak import nix_kloak
 from sods_packages.imported.nix_klog import nix_klog
 from sods_packages.imported.nix_klog_rs import nix_klog_rs
@@ -31052,6 +31053,7 @@ PACKAGES: Map[str, Package] = Map([
   ('klipper-estimator', nix_klipper_estimator),
   ('klipper-firmware-mcu', nix_klipper_firmware_mcu),
   ('klipper-flash-mcu', nix_klipper_flash_mcu),
+  ('klipper-genconf', nix_klipper_genconf),
   ('kloak', nix_kloak),
   ('klog', nix_klog),
   ('klog-rs', nix_klog_rs),

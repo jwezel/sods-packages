@@ -81776,6 +81776,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_klipper_flash_mcu"
   },
+  "klipper-genconf": {
+    "attr": "klipper-genconf",
+    "module": "nix_klipper_genconf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_klipper_genconf"
+  },
   "kloak": {
     "attr": "kloak",
     "module": "nix_kloak",
