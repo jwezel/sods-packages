@@ -941,6 +941,7 @@ from sods_packages.imported.nix_MAR1D import nix_MAR1D
 from sods_packages.imported.nix_MAVProxy import nix_MAVProxy
 from sods_packages.imported.nix_MCE import nix_MCE
 from sods_packages.imported.nix_MCE_Shared import nix_MCE_Shared
+from sods_packages.imported.nix_MCFM import nix_MCFM
 from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
 from sods_packages.imported.nix_MIME_Charset import nix_MIME_Charset
 from sods_packages.imported.nix_MIME_tools import nix_MIME_tools
@@ -16232,10 +16233,33 @@ from sods_packages.imported.nix_mcaselector import nix_mcaselector
 from sods_packages.imported.nix_mcat import nix_mcat
 from sods_packages.imported.nix_mcat_unwrapped import nix_mcat_unwrapped
 from sods_packages.imported.nix_mccabe import nix_mccabe
+from sods_packages.imported.nix_mcdreforged import nix_mcdreforged
+from sods_packages.imported.nix_mceinject import nix_mceinject
+from sods_packages.imported.nix_mcelog import nix_mcelog
+from sods_packages.imported.nix_mcfly import nix_mcfly
+from sods_packages.imported.nix_mcfly_fzf import nix_mcfly_fzf
+from sods_packages.imported.nix_mchprs import nix_mchprs
 from sods_packages.imported.nix_mcl_cpp_utility_lib import nix_mcl_cpp_utility_lib
+from sods_packages.imported.nix_mcomix import nix_mcomix
+from sods_packages.imported.nix_mcontrolcenter import nix_mcontrolcenter
 from sods_packages.imported.nix_mcp import nix_mcp
 from sods_packages.imported.nix_mcp_1_29_0 import nix_mcp_1_29_0
+from sods_packages.imported.nix_mcp_clickhouse import nix_mcp_clickhouse
+from sods_packages.imported.nix_mcp_discovery import nix_mcp_discovery
+from sods_packages.imported.nix_mcp_gateway import nix_mcp_gateway
+from sods_packages.imported.nix_mcp_grafana import nix_mcp_grafana
+from sods_packages.imported.nix_mcp_hub import nix_mcp_hub
+from sods_packages.imported.nix_mcp_k8s_go import nix_mcp_k8s_go
+from sods_packages.imported.nix_mcp_language_server import nix_mcp_language_server
+from sods_packages.imported.nix_mcp_nixos import nix_mcp_nixos
+from sods_packages.imported.nix_mcp_proxy import nix_mcp_proxy
+from sods_packages.imported.nix_mcp_reva import nix_mcp_reva
+from sods_packages.imported.nix_mcp_searxng import nix_mcp_searxng
 from sods_packages.imported.nix_mcp_server import nix_mcp_server
+from sods_packages.imported.nix_mcp_server_fetch import nix_mcp_server_fetch
+from sods_packages.imported.nix_mcp_server_filesystem import nix_mcp_server_filesystem
+from sods_packages.imported.nix_mcp_server_git import nix_mcp_server_git
+from sods_packages.imported.nix_mcp_server_memory import nix_mcp_server_memory
 from sods_packages.imported.nix_mcp_types import nix_mcp_types
 from sods_packages.imported.nix_mctc_lib import nix_mctc_lib
 from sods_packages.imported.nix_md4c import nix_md4c
@@ -20072,6 +20096,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MAVProxy', nix_MAVProxy),
   ('MCE', nix_MCE),
   ('MCE-Shared', nix_MCE_Shared),
+  ('MCFM', nix_MCFM),
   ('MIME-Base32', nix_MIME_Base32),
   ('MIME-Charset', nix_MIME_Charset),
   ('MIME-tools', nix_MIME_tools),
@@ -35363,10 +35388,33 @@ PACKAGES: Map[str, Package] = Map([
   ('mcat', nix_mcat),
   ('mcat-unwrapped', nix_mcat_unwrapped),
   ('mccabe', nix_mccabe),
+  ('mcdreforged', nix_mcdreforged),
+  ('mceinject', nix_mceinject),
+  ('mcelog', nix_mcelog),
+  ('mcfly', nix_mcfly),
+  ('mcfly-fzf', nix_mcfly_fzf),
+  ('mchprs', nix_mchprs),
   ('mcl-cpp-utility-lib', nix_mcl_cpp_utility_lib),
+  ('mcomix', nix_mcomix),
+  ('mcontrolcenter', nix_mcontrolcenter),
   ('mcp', nix_mcp),
   ('mcp-1.29.0', nix_mcp_1_29_0),
+  ('mcp-clickhouse', nix_mcp_clickhouse),
+  ('mcp-discovery', nix_mcp_discovery),
+  ('mcp-gateway', nix_mcp_gateway),
+  ('mcp-grafana', nix_mcp_grafana),
+  ('mcp-hub', nix_mcp_hub),
+  ('mcp-k8s-go', nix_mcp_k8s_go),
+  ('mcp-language-server', nix_mcp_language_server),
+  ('mcp-nixos', nix_mcp_nixos),
+  ('mcp-proxy', nix_mcp_proxy),
+  ('mcp-reva', nix_mcp_reva),
+  ('mcp-searxng', nix_mcp_searxng),
   ('mcp-server', nix_mcp_server),
+  ('mcp-server-fetch', nix_mcp_server_fetch),
+  ('mcp-server-filesystem', nix_mcp_server_filesystem),
+  ('mcp-server-git', nix_mcp_server_git),
+  ('mcp-server-memory', nix_mcp_server_memory),
   ('mcp-types', nix_mcp_types),
   ('mctc-lib', nix_mctc_lib),
   ('md4c', nix_md4c),

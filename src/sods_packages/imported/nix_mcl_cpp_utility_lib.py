@@ -5,7 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_fmt import nix_fmt
-from sods_packages.imported.nix_catch2 import nix_catch2
+from sods_packages.imported.nix_catch2_3_16_1 import nix_catch2_3_16_1
 
 nix_mcl_cpp_utility_lib = package(
   name='mcl-cpp-utility-lib',
@@ -20,7 +20,7 @@ nix_mcl_cpp_utility_lib = package(
   build_system=cmake_build_system,
   inputs=(
     nix_fmt,
-    nix_catch2,
+    nix_catch2_3_16_1,
   ),
   impure_host_toolchain=True,
   synopsis="Collection of C++20 utilities which is common to a number of merry's projects",
