@@ -565,7 +565,10 @@ from sods_packages.imported.nix_FFMpegCore import nix_FFMpegCore
 from sods_packages.imported.nix_FParsec import nix_FParsec
 from sods_packages.imported.nix_FSharp_Collections_ParallelSeq import nix_FSharp_Collections_ParallelSeq
 from sods_packages.imported.nix_FSharp_Core import nix_FSharp_Core
+from sods_packages.imported.nix_FSharp_Core_6_0_6 import nix_FSharp_Core_6_0_6
 from sods_packages.imported.nix_FSharp_Core_9_0_201 import nix_FSharp_Core_9_0_201
+from sods_packages.imported.nix_FSharp_SystemCommandLine import nix_FSharp_SystemCommandLine
+from sods_packages.imported.nix_FSharpPlus import nix_FSharpPlus
 from sods_packages.imported.nix_Fare import nix_Fare
 from sods_packages.imported.nix_Fido2 import nix_Fido2
 from sods_packages.imported.nix_Fido2_AspNet import nix_Fido2_AspNet
@@ -656,6 +659,7 @@ from sods_packages.imported.nix_Glib import nix_Glib
 from sods_packages.imported.nix_Glib_Object_Introspection import nix_Glib_Object_Introspection
 from sods_packages.imported.nix_GlmSharp_netstandard import nix_GlmSharp_netstandard
 from sods_packages.imported.nix_Glob import nix_Glob
+from sods_packages.imported.nix_Glob_1_1_9 import nix_Glob_1_1_9
 from sods_packages.imported.nix_Google_Api_CommonProtos import nix_Google_Api_CommonProtos
 from sods_packages.imported.nix_Google_Api_Gax import nix_Google_Api_Gax
 from sods_packages.imported.nix_Google_Api_Gax_Grpc import nix_Google_Api_Gax_Grpc
@@ -964,6 +968,7 @@ from sods_packages.imported.nix_ManagedBass import nix_ManagedBass
 from sods_packages.imported.nix_ManagedBass_Fx import nix_ManagedBass_Fx
 from sods_packages.imported.nix_Markdig import nix_Markdig
 from sods_packages.imported.nix_Markdig_0_41_3 import nix_Markdig_0_41_3
+from sods_packages.imported.nix_Markdig_0_43_0 import nix_Markdig_0_43_0
 from sods_packages.imported.nix_Markdig_Signed import nix_Markdig_Signed
 from sods_packages.imported.nix_Markdown_Avalonia import nix_Markdown_Avalonia
 from sods_packages.imported.nix_Markdown_Avalonia_Html import nix_Markdown_Avalonia_Html
@@ -983,7 +988,9 @@ from sods_packages.imported.nix_MemoTrie import nix_MemoTrie
 from sods_packages.imported.nix_MenhirLib import nix_MenhirLib
 from sods_packages.imported.nix_MessageBox_Avalonia import nix_MessageBox_Avalonia
 from sods_packages.imported.nix_MessagePack import nix_MessagePack
+from sods_packages.imported.nix_MessagePack_2_5_192 import nix_MessagePack_2_5_192
 from sods_packages.imported.nix_MessagePack_Annotations import nix_MessagePack_Annotations
+from sods_packages.imported.nix_MessagePack_Annotations_2_5_192 import nix_MessagePack_Annotations_2_5_192
 from sods_packages.imported.nix_MessagePackAnalyzer import nix_MessagePackAnalyzer
 from sods_packages.imported.nix_MetaBrainz_Common import nix_MetaBrainz_Common
 from sods_packages.imported.nix_MetaBrainz_Common_Json import nix_MetaBrainz_Common_Json
@@ -1006,6 +1013,7 @@ from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_6_0_36 import nix_M
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_7_0_20 import nix_Microsoft_AspNetCore_App_Ref_7_0_20
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_8_0_34 import nix_Microsoft_AspNetCore_App_Ref_8_0_34
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_9_0_23 import nix_Microsoft_AspNetCore_App_Ref_9_0_23
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_9_0_23_tTUJLRiv import nix_Microsoft_AspNetCore_App_Ref_9_0_23_tTUJLRiv
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15_4_Ts5jpA import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15_4_Ts5jpA
@@ -1015,6 +1023,7 @@ from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_7_0_2
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_34 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_34
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_5 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_5
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23_bizRsMfO import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23_bizRsMfO
 from sods_packages.imported.nix_Microsoft_AspNetCore_Authentication_JwtBearer import nix_Microsoft_AspNetCore_Authentication_JwtBearer
 from sods_packages.imported.nix_Microsoft_AspNetCore_Authorization import nix_Microsoft_AspNetCore_Authorization
 from sods_packages.imported.nix_Microsoft_AspNetCore_Cryptography_Internal import nix_Microsoft_AspNetCore_Cryptography_Internal
@@ -1130,6 +1139,7 @@ from sods_packages.imported.nix_Microsoft_CodeCoverage_17_14_1 import nix_Micros
 from sods_packages.imported.nix_Microsoft_CodeCoverage_17_3_2 import nix_Microsoft_CodeCoverage_17_3_2
 from sods_packages.imported.nix_Microsoft_CodeCoverage_17_8_0 import nix_Microsoft_CodeCoverage_17_8_0
 from sods_packages.imported.nix_Microsoft_CodeCoverage_18_0_0 import nix_Microsoft_CodeCoverage_18_0_0
+from sods_packages.imported.nix_Microsoft_CodeCoverage_18_0_1 import nix_Microsoft_CodeCoverage_18_0_1
 from sods_packages.imported.nix_Microsoft_CodeCoverage_18_8_1 import nix_Microsoft_CodeCoverage_18_8_1
 from sods_packages.imported.nix_Microsoft_CodeCoverage_18_9_0 import nix_Microsoft_CodeCoverage_18_9_0
 from sods_packages.imported.nix_Microsoft_Data_Sqlite import nix_Microsoft_Data_Sqlite
@@ -1152,6 +1162,7 @@ from sods_packages.imported.nix_Microsoft_DotNet_ILCompiler_10_0_15 import nix_M
 from sods_packages.imported.nix_Microsoft_DotNet_ILCompiler_10_0_15_4_Ts5jpA import nix_Microsoft_DotNet_ILCompiler_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_Microsoft_DotNet_ILCompiler_8_0_34 import nix_Microsoft_DotNet_ILCompiler_8_0_34
 from sods_packages.imported.nix_Microsoft_DotNet_ILCompiler_9_0_23 import nix_Microsoft_DotNet_ILCompiler_9_0_23
+from sods_packages.imported.nix_Microsoft_DotNet_ILCompiler_9_0_23_whVcze11 import nix_Microsoft_DotNet_ILCompiler_9_0_23_whVcze11
 from sods_packages.imported.nix_Microsoft_DotNet_InternalAbstractions import nix_Microsoft_DotNet_InternalAbstractions
 from sods_packages.imported.nix_Microsoft_DotNet_PlatformAbstractions import nix_Microsoft_DotNet_PlatformAbstractions
 from sods_packages.imported.nix_Microsoft_EntityFrameworkCore import nix_Microsoft_EntityFrameworkCore
@@ -1410,13 +1421,16 @@ from sods_packages.imported.nix_Microsoft_NET_ILLink_Tasks_10_0_15 import nix_Mi
 from sods_packages.imported.nix_Microsoft_NET_ILLink_Tasks_10_0_15_4_Ts5jpA import nix_Microsoft_NET_ILLink_Tasks_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_Microsoft_NET_ILLink_Tasks_8_0_34 import nix_Microsoft_NET_ILLink_Tasks_8_0_34
 from sods_packages.imported.nix_Microsoft_NET_ILLink_Tasks_9_0_23 import nix_Microsoft_NET_ILLink_Tasks_9_0_23
+from sods_packages.imported.nix_Microsoft_NET_ILLink_Tasks_9_0_23_qcTPCARQ import nix_Microsoft_NET_ILLink_Tasks_9_0_23_qcTPCARQ
 from sods_packages.imported.nix_Microsoft_NET_StringTools import nix_Microsoft_NET_StringTools
+from sods_packages.imported.nix_Microsoft_NET_StringTools_17_6_3 import nix_Microsoft_NET_StringTools_17_6_3
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk import nix_Microsoft_NET_Test_Sdk
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_17_10_0 import nix_Microsoft_NET_Test_Sdk_17_10_0
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_17_14_1 import nix_Microsoft_NET_Test_Sdk_17_14_1
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_17_3_2 import nix_Microsoft_NET_Test_Sdk_17_3_2
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_17_8_0 import nix_Microsoft_NET_Test_Sdk_17_8_0
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_18_0_0 import nix_Microsoft_NET_Test_Sdk_18_0_0
+from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_18_0_1 import nix_Microsoft_NET_Test_Sdk_18_0_1
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_18_8_1 import nix_Microsoft_NET_Test_Sdk_18_8_1
 from sods_packages.imported.nix_Microsoft_NET_Test_Sdk_18_9_0 import nix_Microsoft_NET_Test_Sdk_18_9_0
 from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64 import nix_Microsoft_NETCore_App_Crossgen2_linux_x64
@@ -1424,6 +1438,7 @@ from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_10_0_1
 from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_10_0_15_4_Ts5jpA import nix_Microsoft_NETCore_App_Crossgen2_linux_x64_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_8_0_34 import nix_Microsoft_NETCore_App_Crossgen2_linux_x64_8_0_34
 from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23 import nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23
+from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23_NnoIwr4V import nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23_NnoIwr4V
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64 import nix_Microsoft_NETCore_App_Host_linux_x64
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15 import nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15_4_Ts5jpA import nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15_4_Ts5jpA
@@ -1432,6 +1447,7 @@ from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_6_0_36 impo
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_7_0_20 import nix_Microsoft_NETCore_App_Host_linux_x64_7_0_20
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_8_0_34 import nix_Microsoft_NETCore_App_Host_linux_x64_8_0_34
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23 import nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23
+from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23_5401zjNq import nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23_5401zjNq
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref import nix_Microsoft_NETCore_App_Ref
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_10_0_15 import nix_Microsoft_NETCore_App_Ref_10_0_15
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_10_0_15_4_Ts5jpA import nix_Microsoft_NETCore_App_Ref_10_0_15_4_Ts5jpA
@@ -1440,6 +1456,7 @@ from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_6_0_36 import nix_Micr
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_7_0_20 import nix_Microsoft_NETCore_App_Ref_7_0_20
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_8_0_34 import nix_Microsoft_NETCore_App_Ref_8_0_34
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_9_0_23 import nix_Microsoft_NETCore_App_Ref_9_0_23
+from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_9_0_23_Ry23_Cw import nix_Microsoft_NETCore_App_Ref_9_0_23_Ry23_Cw
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_Mono_linux_x64 import nix_Microsoft_NETCore_App_Runtime_Mono_linux_x64
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64 import nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_10_0_15 import nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_10_0_15
@@ -1453,11 +1470,13 @@ from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_7_0_20 i
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_34 import nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_34
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_5 import nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_5
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23 import nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23
+from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23_vXCR5xzr import nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23_vXCR5xzr
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost import nix_Microsoft_NETCore_DotNetAppHost
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost_10_0_15 import nix_Microsoft_NETCore_DotNetAppHost_10_0_15
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost_10_0_15_4_Ts5jpA import nix_Microsoft_NETCore_DotNetAppHost_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost_8_0_34 import nix_Microsoft_NETCore_DotNetAppHost_8_0_34
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost_9_0_23 import nix_Microsoft_NETCore_DotNetAppHost_9_0_23
+from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost_9_0_23_LSkSujSX import nix_Microsoft_NETCore_DotNetAppHost_9_0_23_LSkSujSX
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetHost import nix_Microsoft_NETCore_DotNetHost
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetHostPolicy import nix_Microsoft_NETCore_DotNetHostPolicy
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetHostResolver import nix_Microsoft_NETCore_DotNetHostResolver
@@ -1495,6 +1514,7 @@ from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_17_14_1 impor
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_17_3_2 import nix_Microsoft_TestPlatform_ObjectModel_17_3_2
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_17_8_0 import nix_Microsoft_TestPlatform_ObjectModel_17_8_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_18_0_0 import nix_Microsoft_TestPlatform_ObjectModel_18_0_0
+from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_18_0_1 import nix_Microsoft_TestPlatform_ObjectModel_18_0_1
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_18_4_0 import nix_Microsoft_TestPlatform_ObjectModel_18_4_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_18_8_1 import nix_Microsoft_TestPlatform_ObjectModel_18_8_1
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_18_9_0 import nix_Microsoft_TestPlatform_ObjectModel_18_9_0
@@ -1504,6 +1524,7 @@ from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_17_14_1 import n
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_17_3_2 import nix_Microsoft_TestPlatform_TestHost_17_3_2
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_17_8_0 import nix_Microsoft_TestPlatform_TestHost_17_8_0
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_18_0_0 import nix_Microsoft_TestPlatform_TestHost_18_0_0
+from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_18_0_1 import nix_Microsoft_TestPlatform_TestHost_18_0_1
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_18_8_1 import nix_Microsoft_TestPlatform_TestHost_18_8_1
 from sods_packages.imported.nix_Microsoft_TestPlatform_TestHost_18_9_0 import nix_Microsoft_TestPlatform_TestHost_18_9_0
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_CodeCoverage import nix_Microsoft_Testing_Extensions_CodeCoverage
@@ -1533,8 +1554,10 @@ from sods_packages.imported.nix_Microsoft_VisualStudio_Threading import nix_Micr
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Analyzers import nix_Microsoft_VisualStudio_Threading_Analyzers
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Analyzers_17_14_15 import nix_Microsoft_VisualStudio_Threading_Analyzers_17_14_15
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Only import nix_Microsoft_VisualStudio_Threading_Only
+from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Only_17_13_61 import nix_Microsoft_VisualStudio_Threading_Only_17_13_61
 from sods_packages.imported.nix_Microsoft_VisualStudio_Validation import nix_Microsoft_VisualStudio_Validation
 from sods_packages.imported.nix_Microsoft_VisualStudio_Validation_15_0_82 import nix_Microsoft_VisualStudio_Validation_15_0_82
+from sods_packages.imported.nix_Microsoft_VisualStudio_Validation_17_8_8 import nix_Microsoft_VisualStudio_Validation_17_8_8
 from sods_packages.imported.nix_Microsoft_VisualStudioEng_MicroBuild_Core import nix_Microsoft_VisualStudioEng_MicroBuild_Core
 from sods_packages.imported.nix_Microsoft_Win32_Primitives import nix_Microsoft_Win32_Primitives
 from sods_packages.imported.nix_Microsoft_Win32_Registry import nix_Microsoft_Win32_Registry
@@ -1669,6 +1692,7 @@ from sods_packages.imported.nix_Nerdbank_GitVersioning_3_6_133 import nix_Nerdba
 from sods_packages.imported.nix_Nerdbank_GitVersioning_3_8_38_alpha import nix_Nerdbank_GitVersioning_3_8_38_alpha
 from sods_packages.imported.nix_Nerdbank_MessagePack import nix_Nerdbank_MessagePack
 from sods_packages.imported.nix_Nerdbank_Streams import nix_Nerdbank_Streams
+from sods_packages.imported.nix_Nerdbank_Streams_2_12_87 import nix_Nerdbank_Streams_2_12_87
 from sods_packages.imported.nix_Net_DNS import nix_Net_DNS
 from sods_packages.imported.nix_Net_DNS_Native import nix_Net_DNS_Native
 from sods_packages.imported.nix_Net_DNS_Resolver_Mock import nix_Net_DNS_Resolver_Mock
@@ -1992,6 +2016,8 @@ from sods_packages.imported.nix_Sereal import nix_Sereal
 from sods_packages.imported.nix_Sereal_Decoder import nix_Sereal_Decoder
 from sods_packages.imported.nix_Sereal_Encoder import nix_Sereal_Encoder
 from sods_packages.imported.nix_Serilog import nix_Serilog
+from sods_packages.imported.nix_Serilog_2_10_0 import nix_Serilog_2_10_0
+from sods_packages.imported.nix_Serilog_2_12_0 import nix_Serilog_2_12_0
 from sods_packages.imported.nix_Serilog_4_0_0 import nix_Serilog_4_0_0
 from sods_packages.imported.nix_Serilog_4_1_0 import nix_Serilog_4_1_0
 from sods_packages.imported.nix_Serilog_4_2_0 import nix_Serilog_4_2_0
@@ -2009,6 +2035,7 @@ from sods_packages.imported.nix_Serilog_Settings_Configuration import nix_Serilo
 from sods_packages.imported.nix_Serilog_Settings_Configuration_10_0_1 import nix_Serilog_Settings_Configuration_10_0_1
 from sods_packages.imported.nix_Serilog_Sinks_Async import nix_Serilog_Sinks_Async
 from sods_packages.imported.nix_Serilog_Sinks_Console import nix_Serilog_Sinks_Console
+from sods_packages.imported.nix_Serilog_Sinks_Console_4_1_0 import nix_Serilog_Sinks_Console_4_1_0
 from sods_packages.imported.nix_Serilog_Sinks_Console_6_1_2 import nix_Serilog_Sinks_Console_6_1_2
 from sods_packages.imported.nix_Serilog_Sinks_Debug import nix_Serilog_Sinks_Debug
 from sods_packages.imported.nix_Serilog_Sinks_Debug_3_0_0 import nix_Serilog_Sinks_Debug_3_0_0
@@ -2073,6 +2100,7 @@ from sods_packages.imported.nix_SkiaSharp_NativeAssets_macOS_3_119_4 import nix_
 from sods_packages.imported.nix_Sledge_Formats import nix_Sledge_Formats
 from sods_packages.imported.nix_Sledge_Formats_Map import nix_Sledge_Formats_Map
 from sods_packages.imported.nix_SmartAnalyzers_MultithreadingAnalyzer import nix_SmartAnalyzers_MultithreadingAnalyzer
+from sods_packages.imported.nix_Snapper import nix_Snapper
 from sods_packages.imported.nix_Snapshooter import nix_Snapshooter
 from sods_packages.imported.nix_Snapshooter_Xunit import nix_Snapshooter_Xunit
 from sods_packages.imported.nix_Socket6 import nix_Socket6
@@ -2117,6 +2145,7 @@ from sods_packages.imported.nix_StbImageWriteSharp import nix_StbImageWriteSharp
 from sods_packages.imported.nix_SteamKit2 import nix_SteamKit2
 from sods_packages.imported.nix_Stream import nix_Stream
 from sods_packages.imported.nix_StreamJsonRpc import nix_StreamJsonRpc
+from sods_packages.imported.nix_StreamJsonRpc_2_22_23 import nix_StreamJsonRpc_2_22_23
 from sods_packages.imported.nix_String_Escape import nix_String_Escape
 from sods_packages.imported.nix_String_Format import nix_String_Format
 from sods_packages.imported.nix_String_Interpolate import nix_String_Interpolate
@@ -2304,6 +2333,7 @@ from sods_packages.imported.nix_System_IO_Pipelines_10_0_16 import nix_System_IO
 from sods_packages.imported.nix_System_IO_Pipelines_11_0_0 import nix_System_IO_Pipelines_11_0_0
 from sods_packages.imported.nix_System_IO_Pipelines_4_6_0 import nix_System_IO_Pipelines_4_6_0
 from sods_packages.imported.nix_System_IO_Pipelines_5_0_1 import nix_System_IO_Pipelines_5_0_1
+from sods_packages.imported.nix_System_IO_Pipelines_8_0_0 import nix_System_IO_Pipelines_8_0_0
 from sods_packages.imported.nix_System_IO_Pipelines_9_0_0 import nix_System_IO_Pipelines_9_0_0
 from sods_packages.imported.nix_System_IO_Ports import nix_System_IO_Ports
 from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt import nix_System_IdentityModel_Tokens_Jwt
@@ -2629,6 +2659,7 @@ from sods_packages.imported.nix_Tmds_DBus_Protocol_0_21_2 import nix_Tmds_DBus_P
 from sods_packages.imported.nix_Tmds_DBus_Protocol_0_21_3 import nix_Tmds_DBus_Protocol_0_21_3
 from sods_packages.imported.nix_Tmds_DBus_Protocol_0_94_1 import nix_Tmds_DBus_Protocol_0_94_1
 from sods_packages.imported.nix_Tomlyn import nix_Tomlyn
+from sods_packages.imported.nix_Tomlyn_0_19_0 import nix_Tomlyn_0_19_0
 from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 from sods_packages.imported.nix_Type_Tiny import nix_Type_Tiny
 from sods_packages.imported.nix_Types_Serialiser import nix_Types_Serialiser
@@ -7709,6 +7740,7 @@ from sods_packages.imported.nix_dotnet_runtime_wrapped import nix_dotnet_runtime
 from sods_packages.imported.nix_dotnet_sdk import nix_dotnet_sdk
 from sods_packages.imported.nix_dotnet_sdk_wrapped import nix_dotnet_sdk_wrapped
 from sods_packages.imported.nix_dotnet_sdk_wrapped_10_0_115 import nix_dotnet_sdk_wrapped_10_0_115
+from sods_packages.imported.nix_dotnet_sdk_wrapped_9_0_124 import nix_dotnet_sdk_wrapped_9_0_124
 from sods_packages.imported.nix_dotnetbuildhelpers import nix_dotnetbuildhelpers
 from sods_packages.imported.nix_dotool import nix_dotool
 from sods_packages.imported.nix_dotslash import nix_dotslash
@@ -8653,6 +8685,7 @@ from sods_packages.imported.nix_fanficfare import nix_fanficfare
 from sods_packages.imported.nix_fangfrisch import nix_fangfrisch
 from sods_packages.imported.nix_fantasque_sans_mono import nix_fantasque_sans_mono
 from sods_packages.imported.nix_fantomas import nix_fantomas
+from sods_packages.imported.nix_fantomas_6_3_16 import nix_fantomas_6_3_16
 from sods_packages.imported.nix_fanwood import nix_fanwood
 from sods_packages.imported.nix_faq import nix_faq
 from sods_packages.imported.nix_far2l import nix_far2l
@@ -15669,6 +15702,7 @@ from sods_packages.imported.nix_ltris import nix_ltris
 from sods_packages.imported.nix_ltspice import nix_ltspice
 from sods_packages.imported.nix_lttng_tools import nix_lttng_tools
 from sods_packages.imported.nix_lttng_ust import nix_lttng_ust
+from sods_packages.imported.nix_lttng_ust_2_12_2 import nix_lttng_ust_2_12_2
 from sods_packages.imported.nix_lttoolbox import nix_lttoolbox
 from sods_packages.imported.nix_ltunify import nix_ltunify
 from sods_packages.imported.nix_lua import nix_lua
@@ -15993,11 +16027,36 @@ from sods_packages.imported.nix_markdown import nix_markdown
 from sods_packages.imported.nix_markdown_anki_decks import nix_markdown_anki_decks
 from sods_packages.imported.nix_markdown_code_runner import nix_markdown_code_runner
 from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_markdown_link_check import nix_markdown_link_check
+from sods_packages.imported.nix_markdown_oxide import nix_markdown_oxide
+from sods_packages.imported.nix_markdown_toc import nix_markdown_toc
 from sods_packages.imported.nix_markdown_unlit import nix_markdown_unlit
 from sods_packages.imported.nix_markdown2 import nix_markdown2
+from sods_packages.imported.nix_markdown2html_converter import nix_markdown2html_converter
+from sods_packages.imported.nix_markdownfmt import nix_markdownfmt
+from sods_packages.imported.nix_markdownlint_cli import nix_markdownlint_cli
+from sods_packages.imported.nix_markdownlint_cli2 import nix_markdownlint_cli2
+from sods_packages.imported.nix_marked_man import nix_marked_man
+from sods_packages.imported.nix_marker import nix_marker
+from sods_packages.imported.nix_markitdown import nix_markitdown
+from sods_packages.imported.nix_markitdown_mcp import nix_markitdown_mcp
+from sods_packages.imported.nix_markless import nix_markless
+from sods_packages.imported.nix_markscribe import nix_markscribe
+from sods_packages.imported.nix_marksman import nix_marksman
+from sods_packages.imported.nix_marktext import nix_marktext
 from sods_packages.imported.nix_markup import nix_markup
+from sods_packages.imported.nix_markuplinkchecker import nix_markuplinkchecker
 from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_marl import nix_marl
+from sods_packages.imported.nix_marlin_calc import nix_marlin_calc
+from sods_packages.imported.nix_marmite import nix_marmite
+from sods_packages.imported.nix_marp_cli import nix_marp_cli
+from sods_packages.imported.nix_mars import nix_mars
+from sods_packages.imported.nix_mars_mips import nix_mars_mips
 from sods_packages.imported.nix_marshmallow import nix_marshmallow
+from sods_packages.imported.nix_marst import nix_marst
+from sods_packages.imported.nix_martian_mono import nix_martian_mono
+from sods_packages.imported.nix_martin import nix_martin
 from sods_packages.imported.nix_mate_common import nix_mate_common
 from sods_packages.imported.nix_mate_desktop import nix_mate_desktop
 from sods_packages.imported.nix_mate_menus import nix_mate_menus
@@ -17645,11 +17704,13 @@ from sods_packages.imported.nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler im
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_10_0_15 import nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_10_0_15
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_10_0_15_4_Ts5jpA import nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_9_0_23 import nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_9_0_23
+from sods_packages.imported.nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_9_0_23_bSIj_Ho import nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_9_0_23_bSIj_Ho
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost import nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_10_0_15 import nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_10_0_15
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_10_0_15_4_Ts5jpA import nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_8_0_34 import nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_8_0_34
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_9_0_23 import nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_9_0_23
+from sods_packages.imported.nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_9_0_23_So54fzVU import nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_9_0_23_So54fzVU
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_NETCore_DotNetHost import nix_runtime_linux_x64_Microsoft_NETCore_DotNetHost
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_NETCore_DotNetHostPolicy import nix_runtime_linux_x64_Microsoft_NETCore_DotNetHostPolicy
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_NETCore_DotNetHostResolver import nix_runtime_linux_x64_Microsoft_NETCore_DotNetHostResolver
@@ -19473,7 +19534,10 @@ PACKAGES: Map[str, Package] = Map([
   ('FParsec', nix_FParsec),
   ('FSharp.Collections.ParallelSeq', nix_FSharp_Collections_ParallelSeq),
   ('FSharp.Core', nix_FSharp_Core),
+  ('FSharp.Core-6.0.6', nix_FSharp_Core_6_0_6),
   ('FSharp.Core-9.0.201', nix_FSharp_Core_9_0_201),
+  ('FSharp.SystemCommandLine', nix_FSharp_SystemCommandLine),
+  ('FSharpPlus', nix_FSharpPlus),
   ('Fare', nix_Fare),
   ('Fido2', nix_Fido2),
   ('Fido2.AspNet', nix_Fido2_AspNet),
@@ -19564,6 +19628,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Glib-Object-Introspection', nix_Glib_Object_Introspection),
   ('GlmSharp-netstandard', nix_GlmSharp_netstandard),
   ('Glob', nix_Glob),
+  ('Glob-1.1.9', nix_Glob_1_1_9),
   ('Google.Api.CommonProtos', nix_Google_Api_CommonProtos),
   ('Google.Api.Gax', nix_Google_Api_Gax),
   ('Google.Api.Gax.Grpc', nix_Google_Api_Gax_Grpc),
@@ -19872,6 +19937,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ManagedBass.Fx', nix_ManagedBass_Fx),
   ('Markdig', nix_Markdig),
   ('Markdig-0.41.3', nix_Markdig_0_41_3),
+  ('Markdig-0.43.0', nix_Markdig_0_43_0),
   ('Markdig.Signed', nix_Markdig_Signed),
   ('Markdown.Avalonia', nix_Markdown_Avalonia),
   ('Markdown.Avalonia.Html', nix_Markdown_Avalonia_Html),
@@ -19891,7 +19957,9 @@ PACKAGES: Map[str, Package] = Map([
   ('MenhirLib', nix_MenhirLib),
   ('MessageBox.Avalonia', nix_MessageBox_Avalonia),
   ('MessagePack', nix_MessagePack),
+  ('MessagePack-2.5.192', nix_MessagePack_2_5_192),
   ('MessagePack.Annotations', nix_MessagePack_Annotations),
+  ('MessagePack.Annotations-2.5.192', nix_MessagePack_Annotations_2_5_192),
   ('MessagePackAnalyzer', nix_MessagePackAnalyzer),
   ('MetaBrainz.Common', nix_MetaBrainz_Common),
   ('MetaBrainz.Common.Json', nix_MetaBrainz_Common_Json),
@@ -19914,6 +19982,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.AspNetCore.App.Ref-7.0.20', nix_Microsoft_AspNetCore_App_Ref_7_0_20),
   ('Microsoft.AspNetCore.App.Ref-8.0.34', nix_Microsoft_AspNetCore_App_Ref_8_0_34),
   ('Microsoft.AspNetCore.App.Ref-9.0.23', nix_Microsoft_AspNetCore_App_Ref_9_0_23),
+  ('Microsoft.AspNetCore.App.Ref-9.0.23-tTUJLRiv', nix_Microsoft_AspNetCore_App_Ref_9_0_23_tTUJLRiv),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64', nix_Microsoft_AspNetCore_App_Runtime_linux_x64),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-10.0.15', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-10.0.15-4+Ts5jpA', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15_4_Ts5jpA),
@@ -19923,6 +19992,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-8.0.34', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_34),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-8.0.5', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_5),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-9.0.23', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23),
+  ('Microsoft.AspNetCore.App.Runtime.linux-x64-9.0.23-bizRsMfO', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23_bizRsMfO),
   ('Microsoft.AspNetCore.Authentication.JwtBearer', nix_Microsoft_AspNetCore_Authentication_JwtBearer),
   ('Microsoft.AspNetCore.Authorization', nix_Microsoft_AspNetCore_Authorization),
   ('Microsoft.AspNetCore.Cryptography.Internal', nix_Microsoft_AspNetCore_Cryptography_Internal),
@@ -20038,6 +20108,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CodeCoverage-17.3.2', nix_Microsoft_CodeCoverage_17_3_2),
   ('Microsoft.CodeCoverage-17.8.0', nix_Microsoft_CodeCoverage_17_8_0),
   ('Microsoft.CodeCoverage-18.0.0', nix_Microsoft_CodeCoverage_18_0_0),
+  ('Microsoft.CodeCoverage-18.0.1', nix_Microsoft_CodeCoverage_18_0_1),
   ('Microsoft.CodeCoverage-18.8.1', nix_Microsoft_CodeCoverage_18_8_1),
   ('Microsoft.CodeCoverage-18.9.0', nix_Microsoft_CodeCoverage_18_9_0),
   ('Microsoft.Data.Sqlite', nix_Microsoft_Data_Sqlite),
@@ -20060,6 +20131,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.DotNet.ILCompiler-10.0.15-4+Ts5jpA', nix_Microsoft_DotNet_ILCompiler_10_0_15_4_Ts5jpA),
   ('Microsoft.DotNet.ILCompiler-8.0.34', nix_Microsoft_DotNet_ILCompiler_8_0_34),
   ('Microsoft.DotNet.ILCompiler-9.0.23', nix_Microsoft_DotNet_ILCompiler_9_0_23),
+  ('Microsoft.DotNet.ILCompiler-9.0.23-whVcze11', nix_Microsoft_DotNet_ILCompiler_9_0_23_whVcze11),
   ('Microsoft.DotNet.InternalAbstractions', nix_Microsoft_DotNet_InternalAbstractions),
   ('Microsoft.DotNet.PlatformAbstractions', nix_Microsoft_DotNet_PlatformAbstractions),
   ('Microsoft.EntityFrameworkCore', nix_Microsoft_EntityFrameworkCore),
@@ -20318,13 +20390,16 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NET.ILLink.Tasks-10.0.15-4+Ts5jpA', nix_Microsoft_NET_ILLink_Tasks_10_0_15_4_Ts5jpA),
   ('Microsoft.NET.ILLink.Tasks-8.0.34', nix_Microsoft_NET_ILLink_Tasks_8_0_34),
   ('Microsoft.NET.ILLink.Tasks-9.0.23', nix_Microsoft_NET_ILLink_Tasks_9_0_23),
+  ('Microsoft.NET.ILLink.Tasks-9.0.23-qcTPCARQ', nix_Microsoft_NET_ILLink_Tasks_9_0_23_qcTPCARQ),
   ('Microsoft.NET.StringTools', nix_Microsoft_NET_StringTools),
+  ('Microsoft.NET.StringTools-17.6.3', nix_Microsoft_NET_StringTools_17_6_3),
   ('Microsoft.NET.Test.Sdk', nix_Microsoft_NET_Test_Sdk),
   ('Microsoft.NET.Test.Sdk-17.10.0', nix_Microsoft_NET_Test_Sdk_17_10_0),
   ('Microsoft.NET.Test.Sdk-17.14.1', nix_Microsoft_NET_Test_Sdk_17_14_1),
   ('Microsoft.NET.Test.Sdk-17.3.2', nix_Microsoft_NET_Test_Sdk_17_3_2),
   ('Microsoft.NET.Test.Sdk-17.8.0', nix_Microsoft_NET_Test_Sdk_17_8_0),
   ('Microsoft.NET.Test.Sdk-18.0.0', nix_Microsoft_NET_Test_Sdk_18_0_0),
+  ('Microsoft.NET.Test.Sdk-18.0.1', nix_Microsoft_NET_Test_Sdk_18_0_1),
   ('Microsoft.NET.Test.Sdk-18.8.1', nix_Microsoft_NET_Test_Sdk_18_8_1),
   ('Microsoft.NET.Test.Sdk-18.9.0', nix_Microsoft_NET_Test_Sdk_18_9_0),
   ('Microsoft.NETCore.App.Crossgen2.linux-x64', nix_Microsoft_NETCore_App_Crossgen2_linux_x64),
@@ -20332,6 +20407,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETCore.App.Crossgen2.linux-x64-10.0.15-4+Ts5jpA', nix_Microsoft_NETCore_App_Crossgen2_linux_x64_10_0_15_4_Ts5jpA),
   ('Microsoft.NETCore.App.Crossgen2.linux-x64-8.0.34', nix_Microsoft_NETCore_App_Crossgen2_linux_x64_8_0_34),
   ('Microsoft.NETCore.App.Crossgen2.linux-x64-9.0.23', nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23),
+  ('Microsoft.NETCore.App.Crossgen2.linux-x64-9.0.23-NnoIwr4V', nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23_NnoIwr4V),
   ('Microsoft.NETCore.App.Host.linux-x64', nix_Microsoft_NETCore_App_Host_linux_x64),
   ('Microsoft.NETCore.App.Host.linux-x64-10.0.15', nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15),
   ('Microsoft.NETCore.App.Host.linux-x64-10.0.15-4+Ts5jpA', nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15_4_Ts5jpA),
@@ -20340,6 +20416,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETCore.App.Host.linux-x64-7.0.20', nix_Microsoft_NETCore_App_Host_linux_x64_7_0_20),
   ('Microsoft.NETCore.App.Host.linux-x64-8.0.34', nix_Microsoft_NETCore_App_Host_linux_x64_8_0_34),
   ('Microsoft.NETCore.App.Host.linux-x64-9.0.23', nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23),
+  ('Microsoft.NETCore.App.Host.linux-x64-9.0.23-5401zjNq', nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23_5401zjNq),
   ('Microsoft.NETCore.App.Ref', nix_Microsoft_NETCore_App_Ref),
   ('Microsoft.NETCore.App.Ref-10.0.15', nix_Microsoft_NETCore_App_Ref_10_0_15),
   ('Microsoft.NETCore.App.Ref-10.0.15-4+Ts5jpA', nix_Microsoft_NETCore_App_Ref_10_0_15_4_Ts5jpA),
@@ -20348,6 +20425,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETCore.App.Ref-7.0.20', nix_Microsoft_NETCore_App_Ref_7_0_20),
   ('Microsoft.NETCore.App.Ref-8.0.34', nix_Microsoft_NETCore_App_Ref_8_0_34),
   ('Microsoft.NETCore.App.Ref-9.0.23', nix_Microsoft_NETCore_App_Ref_9_0_23),
+  ('Microsoft.NETCore.App.Ref-9.0.23-+Ry23+Cw', nix_Microsoft_NETCore_App_Ref_9_0_23_Ry23_Cw),
   ('Microsoft.NETCore.App.Runtime.Mono.linux-x64', nix_Microsoft_NETCore_App_Runtime_Mono_linux_x64),
   ('Microsoft.NETCore.App.Runtime.NativeAOT.linux-x64', nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64),
   ('Microsoft.NETCore.App.Runtime.NativeAOT.linux-x64-10.0.15', nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_10_0_15),
@@ -20361,11 +20439,13 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETCore.App.Runtime.linux-x64-8.0.34', nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_34),
   ('Microsoft.NETCore.App.Runtime.linux-x64-8.0.5', nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_5),
   ('Microsoft.NETCore.App.Runtime.linux-x64-9.0.23', nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23),
+  ('Microsoft.NETCore.App.Runtime.linux-x64-9.0.23-vXCR5xzr', nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23_vXCR5xzr),
   ('Microsoft.NETCore.DotNetAppHost', nix_Microsoft_NETCore_DotNetAppHost),
   ('Microsoft.NETCore.DotNetAppHost-10.0.15', nix_Microsoft_NETCore_DotNetAppHost_10_0_15),
   ('Microsoft.NETCore.DotNetAppHost-10.0.15-4+Ts5jpA', nix_Microsoft_NETCore_DotNetAppHost_10_0_15_4_Ts5jpA),
   ('Microsoft.NETCore.DotNetAppHost-8.0.34', nix_Microsoft_NETCore_DotNetAppHost_8_0_34),
   ('Microsoft.NETCore.DotNetAppHost-9.0.23', nix_Microsoft_NETCore_DotNetAppHost_9_0_23),
+  ('Microsoft.NETCore.DotNetAppHost-9.0.23-LSkSujSX', nix_Microsoft_NETCore_DotNetAppHost_9_0_23_LSkSujSX),
   ('Microsoft.NETCore.DotNetHost', nix_Microsoft_NETCore_DotNetHost),
   ('Microsoft.NETCore.DotNetHostPolicy', nix_Microsoft_NETCore_DotNetHostPolicy),
   ('Microsoft.NETCore.DotNetHostResolver', nix_Microsoft_NETCore_DotNetHostResolver),
@@ -20403,6 +20483,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.TestPlatform.ObjectModel-17.3.2', nix_Microsoft_TestPlatform_ObjectModel_17_3_2),
   ('Microsoft.TestPlatform.ObjectModel-17.8.0', nix_Microsoft_TestPlatform_ObjectModel_17_8_0),
   ('Microsoft.TestPlatform.ObjectModel-18.0.0', nix_Microsoft_TestPlatform_ObjectModel_18_0_0),
+  ('Microsoft.TestPlatform.ObjectModel-18.0.1', nix_Microsoft_TestPlatform_ObjectModel_18_0_1),
   ('Microsoft.TestPlatform.ObjectModel-18.4.0', nix_Microsoft_TestPlatform_ObjectModel_18_4_0),
   ('Microsoft.TestPlatform.ObjectModel-18.8.1', nix_Microsoft_TestPlatform_ObjectModel_18_8_1),
   ('Microsoft.TestPlatform.ObjectModel-18.9.0', nix_Microsoft_TestPlatform_ObjectModel_18_9_0),
@@ -20412,6 +20493,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.TestPlatform.TestHost-17.3.2', nix_Microsoft_TestPlatform_TestHost_17_3_2),
   ('Microsoft.TestPlatform.TestHost-17.8.0', nix_Microsoft_TestPlatform_TestHost_17_8_0),
   ('Microsoft.TestPlatform.TestHost-18.0.0', nix_Microsoft_TestPlatform_TestHost_18_0_0),
+  ('Microsoft.TestPlatform.TestHost-18.0.1', nix_Microsoft_TestPlatform_TestHost_18_0_1),
   ('Microsoft.TestPlatform.TestHost-18.8.1', nix_Microsoft_TestPlatform_TestHost_18_8_1),
   ('Microsoft.TestPlatform.TestHost-18.9.0', nix_Microsoft_TestPlatform_TestHost_18_9_0),
   ('Microsoft.Testing.Extensions.CodeCoverage', nix_Microsoft_Testing_Extensions_CodeCoverage),
@@ -20441,8 +20523,10 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.VisualStudio.Threading.Analyzers', nix_Microsoft_VisualStudio_Threading_Analyzers),
   ('Microsoft.VisualStudio.Threading.Analyzers-17.14.15', nix_Microsoft_VisualStudio_Threading_Analyzers_17_14_15),
   ('Microsoft.VisualStudio.Threading.Only', nix_Microsoft_VisualStudio_Threading_Only),
+  ('Microsoft.VisualStudio.Threading.Only-17.13.61', nix_Microsoft_VisualStudio_Threading_Only_17_13_61),
   ('Microsoft.VisualStudio.Validation', nix_Microsoft_VisualStudio_Validation),
   ('Microsoft.VisualStudio.Validation-15.0.82', nix_Microsoft_VisualStudio_Validation_15_0_82),
+  ('Microsoft.VisualStudio.Validation-17.8.8', nix_Microsoft_VisualStudio_Validation_17_8_8),
   ('Microsoft.VisualStudioEng.MicroBuild.Core', nix_Microsoft_VisualStudioEng_MicroBuild_Core),
   ('Microsoft.Win32.Primitives', nix_Microsoft_Win32_Primitives),
   ('Microsoft.Win32.Registry', nix_Microsoft_Win32_Registry),
@@ -20577,6 +20661,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Nerdbank.GitVersioning-3.8.38-alpha', nix_Nerdbank_GitVersioning_3_8_38_alpha),
   ('Nerdbank.MessagePack', nix_Nerdbank_MessagePack),
   ('Nerdbank.Streams', nix_Nerdbank_Streams),
+  ('Nerdbank.Streams-2.12.87', nix_Nerdbank_Streams_2_12_87),
   ('Net-DNS', nix_Net_DNS),
   ('Net-DNS-Native', nix_Net_DNS_Native),
   ('Net-DNS-Resolver-Mock', nix_Net_DNS_Resolver_Mock),
@@ -20900,6 +20985,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Sereal-Decoder', nix_Sereal_Decoder),
   ('Sereal-Encoder', nix_Sereal_Encoder),
   ('Serilog', nix_Serilog),
+  ('Serilog-2.10.0', nix_Serilog_2_10_0),
+  ('Serilog-2.12.0', nix_Serilog_2_12_0),
   ('Serilog-4.0.0', nix_Serilog_4_0_0),
   ('Serilog-4.1.0', nix_Serilog_4_1_0),
   ('Serilog-4.2.0', nix_Serilog_4_2_0),
@@ -20917,6 +21004,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Serilog.Settings.Configuration-10.0.1', nix_Serilog_Settings_Configuration_10_0_1),
   ('Serilog.Sinks.Async', nix_Serilog_Sinks_Async),
   ('Serilog.Sinks.Console', nix_Serilog_Sinks_Console),
+  ('Serilog.Sinks.Console-4.1.0', nix_Serilog_Sinks_Console_4_1_0),
   ('Serilog.Sinks.Console-6.1.2', nix_Serilog_Sinks_Console_6_1_2),
   ('Serilog.Sinks.Debug', nix_Serilog_Sinks_Debug),
   ('Serilog.Sinks.Debug-3.0.0', nix_Serilog_Sinks_Debug_3_0_0),
@@ -20981,6 +21069,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Sledge.Formats', nix_Sledge_Formats),
   ('Sledge.Formats.Map', nix_Sledge_Formats_Map),
   ('SmartAnalyzers.MultithreadingAnalyzer', nix_SmartAnalyzers_MultithreadingAnalyzer),
+  ('Snapper', nix_Snapper),
   ('Snapshooter', nix_Snapshooter),
   ('Snapshooter.Xunit', nix_Snapshooter_Xunit),
   ('Socket6', nix_Socket6),
@@ -21025,6 +21114,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SteamKit2', nix_SteamKit2),
   ('Stream', nix_Stream),
   ('StreamJsonRpc', nix_StreamJsonRpc),
+  ('StreamJsonRpc-2.22.23', nix_StreamJsonRpc_2_22_23),
   ('String-Escape', nix_String_Escape),
   ('String-Format', nix_String_Format),
   ('String-Interpolate', nix_String_Interpolate),
@@ -21212,6 +21302,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.IO.Pipelines-11.0.0', nix_System_IO_Pipelines_11_0_0),
   ('System.IO.Pipelines-4.6.0', nix_System_IO_Pipelines_4_6_0),
   ('System.IO.Pipelines-5.0.1', nix_System_IO_Pipelines_5_0_1),
+  ('System.IO.Pipelines-8.0.0', nix_System_IO_Pipelines_8_0_0),
   ('System.IO.Pipelines-9.0.0', nix_System_IO_Pipelines_9_0_0),
   ('System.IO.Ports', nix_System_IO_Ports),
   ('System.IdentityModel.Tokens.Jwt', nix_System_IdentityModel_Tokens_Jwt),
@@ -21537,6 +21628,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Tmds.DBus.Protocol-0.21.3', nix_Tmds_DBus_Protocol_0_21_3),
   ('Tmds.DBus.Protocol-0.94.1', nix_Tmds_DBus_Protocol_0_94_1),
   ('Tomlyn', nix_Tomlyn),
+  ('Tomlyn-0.19.0', nix_Tomlyn_0_19_0),
   ('Try-Tiny', nix_Try_Tiny),
   ('Type-Tiny', nix_Type_Tiny),
   ('Types-Serialiser', nix_Types_Serialiser),
@@ -26617,6 +26709,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dotnet-sdk', nix_dotnet_sdk),
   ('dotnet-sdk-wrapped', nix_dotnet_sdk_wrapped),
   ('dotnet-sdk-wrapped-10.0.115', nix_dotnet_sdk_wrapped_10_0_115),
+  ('dotnet-sdk-wrapped-9.0.124', nix_dotnet_sdk_wrapped_9_0_124),
   ('dotnetbuildhelpers', nix_dotnetbuildhelpers),
   ('dotool', nix_dotool),
   ('dotslash', nix_dotslash),
@@ -27561,6 +27654,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fangfrisch', nix_fangfrisch),
   ('fantasque-sans-mono', nix_fantasque_sans_mono),
   ('fantomas', nix_fantomas),
+  ('fantomas-6.3.16', nix_fantomas_6_3_16),
   ('fanwood', nix_fanwood),
   ('faq', nix_faq),
   ('far2l', nix_far2l),
@@ -34577,6 +34671,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ltspice', nix_ltspice),
   ('lttng-tools', nix_lttng_tools),
   ('lttng-ust', nix_lttng_ust),
+  ('lttng-ust-2.12.2', nix_lttng_ust_2_12_2),
   ('lttoolbox', nix_lttoolbox),
   ('ltunify', nix_ltunify),
   ('lua', nix_lua),
@@ -34901,11 +34996,36 @@ PACKAGES: Map[str, Package] = Map([
   ('markdown-anki-decks', nix_markdown_anki_decks),
   ('markdown-code-runner', nix_markdown_code_runner),
   ('markdown-it-py', nix_markdown_it_py),
+  ('markdown-link-check', nix_markdown_link_check),
+  ('markdown-oxide', nix_markdown_oxide),
+  ('markdown-toc', nix_markdown_toc),
   ('markdown-unlit', nix_markdown_unlit),
   ('markdown2', nix_markdown2),
+  ('markdown2html-converter', nix_markdown2html_converter),
+  ('markdownfmt', nix_markdownfmt),
+  ('markdownlint-cli', nix_markdownlint_cli),
+  ('markdownlint-cli2', nix_markdownlint_cli2),
+  ('marked-man', nix_marked_man),
+  ('marker', nix_marker),
+  ('markitdown', nix_markitdown),
+  ('markitdown-mcp', nix_markitdown_mcp),
+  ('markless', nix_markless),
+  ('markscribe', nix_markscribe),
+  ('marksman', nix_marksman),
+  ('marktext', nix_marktext),
   ('markup', nix_markup),
+  ('markuplinkchecker', nix_markuplinkchecker),
   ('markupsafe', nix_markupsafe),
+  ('marl', nix_marl),
+  ('marlin-calc', nix_marlin_calc),
+  ('marmite', nix_marmite),
+  ('marp-cli', nix_marp_cli),
+  ('mars', nix_mars),
+  ('mars-mips', nix_mars_mips),
   ('marshmallow', nix_marshmallow),
+  ('marst', nix_marst),
+  ('martian-mono', nix_martian_mono),
+  ('martin', nix_martin),
   ('mate-common', nix_mate_common),
   ('mate-desktop', nix_mate_desktop),
   ('mate-menus', nix_mate_menus),
@@ -36553,11 +36673,13 @@ PACKAGES: Map[str, Package] = Map([
   ('runtime.linux-x64.Microsoft.DotNet.ILCompiler-10.0.15', nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_10_0_15),
   ('runtime.linux-x64.Microsoft.DotNet.ILCompiler-10.0.15-4+Ts5jpA', nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_10_0_15_4_Ts5jpA),
   ('runtime.linux-x64.Microsoft.DotNet.ILCompiler-9.0.23', nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_9_0_23),
+  ('runtime.linux-x64.Microsoft.DotNet.ILCompiler-9.0.23-bSIj++Ho', nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_9_0_23_bSIj_Ho),
   ('runtime.linux-x64.Microsoft.NETCore.DotNetAppHost', nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost),
   ('runtime.linux-x64.Microsoft.NETCore.DotNetAppHost-10.0.15', nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_10_0_15),
   ('runtime.linux-x64.Microsoft.NETCore.DotNetAppHost-10.0.15-4+Ts5jpA', nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_10_0_15_4_Ts5jpA),
   ('runtime.linux-x64.Microsoft.NETCore.DotNetAppHost-8.0.34', nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_8_0_34),
   ('runtime.linux-x64.Microsoft.NETCore.DotNetAppHost-9.0.23', nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_9_0_23),
+  ('runtime.linux-x64.Microsoft.NETCore.DotNetAppHost-9.0.23-So54fzVU', nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost_9_0_23_So54fzVU),
   ('runtime.linux-x64.Microsoft.NETCore.DotNetHost', nix_runtime_linux_x64_Microsoft_NETCore_DotNetHost),
   ('runtime.linux-x64.Microsoft.NETCore.DotNetHostPolicy', nix_runtime_linux_x64_Microsoft_NETCore_DotNetHostPolicy),
   ('runtime.linux-x64.Microsoft.NETCore.DotNetHostResolver', nix_runtime_linux_x64_Microsoft_NETCore_DotNetHostResolver),

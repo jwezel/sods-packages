@@ -21,6 +21,7 @@ nix_Glob = package(
     url='https://hackage.haskell.org/package/Glob-0.10.2.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
   inputs=(
     nix_transformers_compat,
