@@ -90222,14 +90222,32 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librist"
   },
+  "libroxml": {
+    "attr": "libroxml",
+    "module": "nix_libroxml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libroxml"
+  },
+  "librsb": {
+    "attr": "librsb",
+    "module": "nix_librsb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librsb"
+  },
+  "librseq": {
+    "attr": "librseq",
+    "module": "nix_librseq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librseq"
+  },
   "librsvg": {
-    "attr": "dependency:/nix/store/5vawm7hyab5bcxwd2cy6am3h6ayny8nw-librsvg-2.63.4.drv",
+    "attr": "librsvg",
     "module": "nix_librsvg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librsvg"
   },
   "librsync": {
-    "attr": "dependency:/nix/store/nxryf9s8w4llsqgikh4xm9vpv2b36cmi-librsync-2.3.4.drv",
+    "attr": "librsync",
     "module": "nix_librsync",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librsync"
@@ -90240,26 +90258,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librt"
   },
+  "librtprocess": {
+    "attr": "librtprocess",
+    "module": "nix_librtprocess",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librtprocess"
+  },
   "librttopo": {
-    "attr": "dependency:/nix/store/x5srd0vrs3sz1lh0rspwhz2cp8qpya0d-librttopo-1.1.0.drv",
+    "attr": "librttopo",
     "module": "nix_librttopo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_librttopo"
   },
+  "librum": {
+    "attr": "librum",
+    "module": "nix_librum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_librum"
+  },
   "libs3": {
-    "attr": "dependency:/nix/store/2kbc82cqgxgyx2wwrj5b8aydhdyayjqa-libs3-0-unstable-2019-04-10.drv",
+    "attr": "libs3",
     "module": "nix_libs3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libs3"
   },
   "libsakura": {
-    "attr": "dependency:/nix/store/c8cbqfhnfpcc99bvqgafmf21zi1bnf4j-libsakura-5.3.2.drv",
+    "attr": "libsakura",
     "module": "nix_libsakura",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsakura"
   },
   "libsamplerate": {
-    "attr": "dependency:/nix/store/9l0jwsg3rm649krxga8sv8q8hv8h8m6x-libsamplerate-0.2.2.drv",
+    "attr": "libsamplerate",
     "module": "nix_libsamplerate",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsamplerate"
@@ -90271,7 +90301,7 @@
     "variable": "nix_libsane_dsseries"
   },
   "libsass": {
-    "attr": "dependency:/nix/store/0sr2n4psgac3shdrbqg5csmvp693s69p-libsass-3.6.6.drv",
+    "attr": "libsass",
     "module": "nix_libsass",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsass"
@@ -90282,11 +90312,45 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsass_3_6_6"
   },
+  "libsbml": {
+    "attr": "libsbml",
+    "module": "nix_libsbml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsbml"
+  },
+  "libsbsms": {
+    "aliases": [
+      "libsbsms_2_0_2",
+      "libsbsms_2_3_0"
+    ],
+    "attr": "libsbsms",
+    "module": "nix_libsbsms",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsbsms"
+  },
   "libscfg": {
-    "attr": "dependency:/nix/store/cinrr9vfbb5wvx8kgqh3qj62chqp5fbc-libscfg-0.1.1.drv",
+    "attr": "libscfg",
     "module": "nix_libscfg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libscfg"
+  },
+  "libschrift": {
+    "attr": "libschrift",
+    "module": "nix_libschrift",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libschrift"
+  },
+  "libsciter": {
+    "attr": "libsciter",
+    "module": "nix_libsciter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsciter"
+  },
+  "libscrypt": {
+    "attr": "libscrypt",
+    "module": "nix_libscrypt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libscrypt"
   },
   "libse": {
     "attr": "dependency:/nix/store/sck389jkp3l1cz5qdzb67wy07lkk62hb-libse-4.0.12.drv",
@@ -90294,17 +90358,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libse"
   },
+  "libsearpc": {
+    "attr": "libsearpc",
+    "module": "nix_libsearpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsearpc"
+  },
   "libseccomp": {
-    "attr": "dependency:/nix/store/0zmn93rsc14cylssy2lxkcsyrbashr4k-libseccomp-2.6.2.drv",
+    "attr": "libseccomp",
     "module": "nix_libseccomp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libseccomp"
   },
   "libsecret": {
-    "attr": "dependency:/nix/store/vqch5pzrlccikbm8qdc1csfrmgzjl238-libsecret-0.21.8.2.drv",
+    "attr": "libsecret",
     "module": "nix_libsecret",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libsecret"
+  },
+  "libsecretspec": {
+    "attr": "libsecretspec",
+    "module": "nix_libsecretspec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsecretspec"
+  },
+  "libsecretspec-resolver": {
+    "attr": "libsecretspec-resolver",
+    "module": "nix_libsecretspec_resolver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libsecretspec_resolver"
   },
   "libselinux": {
     "attr": "dependency:/nix/store/0hw2bld6v20y3zgbpsfj7jqs4yh4a1xg-libselinux-3.11.drv",

@@ -8,7 +8,7 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_libxslt import nix_libxslt
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_dbus import nix_dbus
-from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_docbook_xml_4_2 import nix_docbook_xml_4_2
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_dbus_python import nix_dbus_python
 from sods_packages.imported.nix_glib import nix_glib
@@ -34,7 +34,7 @@ nix_libsecret = package(
     nix_libxslt,
     nix_gettext,
     nix_dbus,
-    nix_docbook_xml,
+    nix_docbook_xml_4_2,
     nix_gnutls,
     nix_dbus_python,
     nix_glib,

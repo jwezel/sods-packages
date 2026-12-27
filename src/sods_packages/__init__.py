@@ -14696,20 +14696,33 @@ from sods_packages.imported.nix_librime import nix_librime
 from sods_packages.imported.nix_librime_lua import nix_librime_lua
 from sods_packages.imported.nix_librime_octagram import nix_librime_octagram
 from sods_packages.imported.nix_librist import nix_librist
+from sods_packages.imported.nix_libroxml import nix_libroxml
+from sods_packages.imported.nix_librsb import nix_librsb
+from sods_packages.imported.nix_librseq import nix_librseq
 from sods_packages.imported.nix_librsvg import nix_librsvg
 from sods_packages.imported.nix_librsync import nix_librsync
 from sods_packages.imported.nix_librt import nix_librt
+from sods_packages.imported.nix_librtprocess import nix_librtprocess
 from sods_packages.imported.nix_librttopo import nix_librttopo
+from sods_packages.imported.nix_librum import nix_librum
 from sods_packages.imported.nix_libs3 import nix_libs3
 from sods_packages.imported.nix_libsakura import nix_libsakura
 from sods_packages.imported.nix_libsamplerate import nix_libsamplerate
 from sods_packages.imported.nix_libsane_dsseries import nix_libsane_dsseries
 from sods_packages.imported.nix_libsass import nix_libsass
 from sods_packages.imported.nix_libsass_3_6_6 import nix_libsass_3_6_6
+from sods_packages.imported.nix_libsbml import nix_libsbml
+from sods_packages.imported.nix_libsbsms import nix_libsbsms
 from sods_packages.imported.nix_libscfg import nix_libscfg
+from sods_packages.imported.nix_libschrift import nix_libschrift
+from sods_packages.imported.nix_libsciter import nix_libsciter
+from sods_packages.imported.nix_libscrypt import nix_libscrypt
 from sods_packages.imported.nix_libse import nix_libse
+from sods_packages.imported.nix_libsearpc import nix_libsearpc
 from sods_packages.imported.nix_libseccomp import nix_libseccomp
 from sods_packages.imported.nix_libsecret import nix_libsecret
+from sods_packages.imported.nix_libsecretspec import nix_libsecretspec
+from sods_packages.imported.nix_libsecretspec_resolver import nix_libsecretspec_resolver
 from sods_packages.imported.nix_libselinux import nix_libselinux
 from sods_packages.imported.nix_libsepol import nix_libsepol
 from sods_packages.imported.nix_libserdes import nix_libserdes
@@ -32525,20 +32538,33 @@ PACKAGES: Map[str, Package] = Map([
   ('librime-lua', nix_librime_lua),
   ('librime-octagram', nix_librime_octagram),
   ('librist', nix_librist),
+  ('libroxml', nix_libroxml),
+  ('librsb', nix_librsb),
+  ('librseq', nix_librseq),
   ('librsvg', nix_librsvg),
   ('librsync', nix_librsync),
   ('librt', nix_librt),
+  ('librtprocess', nix_librtprocess),
   ('librttopo', nix_librttopo),
+  ('librum', nix_librum),
   ('libs3', nix_libs3),
   ('libsakura', nix_libsakura),
   ('libsamplerate', nix_libsamplerate),
   ('libsane-dsseries', nix_libsane_dsseries),
   ('libsass', nix_libsass),
   ('libsass-3.6.6', nix_libsass_3_6_6),
+  ('libsbml', nix_libsbml),
+  ('libsbsms', nix_libsbsms),
   ('libscfg', nix_libscfg),
+  ('libschrift', nix_libschrift),
+  ('libsciter', nix_libsciter),
+  ('libscrypt', nix_libscrypt),
   ('libse', nix_libse),
+  ('libsearpc', nix_libsearpc),
   ('libseccomp', nix_libseccomp),
   ('libsecret', nix_libsecret),
+  ('libsecretspec', nix_libsecretspec),
+  ('libsecretspec-resolver', nix_libsecretspec_resolver),
   ('libselinux', nix_libselinux),
   ('libsepol', nix_libsepol),
   ('libserdes', nix_libserdes),

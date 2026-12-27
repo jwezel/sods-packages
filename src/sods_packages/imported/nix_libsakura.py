@@ -18,6 +18,7 @@ nix_libsakura = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  source_root='libsakura',
   inputs=(
     nix_fftw_double,
     nix_eigen,

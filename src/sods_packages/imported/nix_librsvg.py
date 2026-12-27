@@ -4,22 +4,6 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_cargo_c import nix_cargo_c
-from sods.pkgs import bzip2
-from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
-from sods_packages.imported.nix_dav1d import nix_dav1d
-from sods_packages.imported.nix_pango import nix_pango
-from sods_packages.imported.nix_freetype import nix_freetype
-from sods_packages.imported.nix_rustc import nix_rustc
-from sods_packages.imported.nix_glib import nix_glib
-from sods_packages.imported.nix_docutils import nix_docutils
-from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
-from sods_packages.imported.nix_meson import nix_meson
-from sods_packages.imported.nix_cairo import nix_cairo
-from sods_packages.imported.nix_vala import nix_vala
-from sods_packages.imported.nix_libxml2 import nix_libxml2
-from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
-from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_librsvg = package(
   name='librsvg',
@@ -31,24 +15,6 @@ nix_librsvg = package(
   ),
   build_system=cargo_build_system,
   outputs=('out', 'dev', 'devdoc'),
-  inputs=(
-    nix_cargo_c,
-    bzip2,
-    nix_gobject_introspection_wrapped,
-    nix_dav1d,
-    nix_pango,
-    nix_freetype,
-    nix_rustc,
-    nix_glib,
-    nix_docutils,
-    nix_gi_docgen,
-    nix_meson,
-    nix_cairo,
-    nix_vala,
-    nix_libxml2,
-    nix_gdk_pixbuf,
-    nix_ninja,
-  ),
   impure_host_toolchain=True,
   synopsis='Small library to render SVG images to Cairo surfaces',
   home_page='https://gitlab.gnome.org/GNOME/librsvg',

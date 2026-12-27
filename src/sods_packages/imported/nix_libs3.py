@@ -5,7 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_curl import nix_curl
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_libs3 = package(
   name='libs3',
@@ -21,7 +21,7 @@ nix_libs3 = package(
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_curl,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='Library for interfacing with amazon s3',
