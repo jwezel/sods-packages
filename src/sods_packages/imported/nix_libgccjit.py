@@ -13,7 +13,7 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods.pkgs import which
 from sods_packages.imported.nix_gmp import nix_gmp
-from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_autoconf_2_69 import nix_autoconf_2_69
 from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_libgccjit = package(
@@ -37,7 +37,7 @@ nix_libgccjit = package(
     nix_mpfr,
     which,
     nix_gmp,
-    nix_autoconf,
+    nix_autoconf_2_69,
     nix_libxcrypt,
   ),
   impure_host_toolchain=True,

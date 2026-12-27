@@ -9,7 +9,6 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_llhttp import nix_llhttp
 from sods_packages.imported.nix_libssh2 import nix_libssh2
 from sods_packages.imported.nix_openssl import nix_openssl
-from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_python3 import nix_python3
 
 nix_libgit2 = package(
@@ -30,7 +29,6 @@ nix_libgit2 = package(
     nix_llhttp,
     nix_libssh2,
     nix_openssl,
-    nix_cmake,
     nix_python3,
   ),
   impure_host_toolchain=True,

@@ -4,17 +4,17 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_zig import nix_zig
+from sods_packages.imported.nix_zig_0_17_1 import nix_zig_0_17_1
 from sods_packages.imported.nix_git_minimal import nix_git_minimal
 from sods.pkgs import ncurses
 
 nix_libghostty_vt = package(
   name='libghostty-vt',
-  version='0.1.0-unstable-2026-08-06',
+  version='1.0.2',
   source=origin(
     name='source',
-    sha256='1afa362vc33f8p0f2grjq4vwjivs0ri56iyl2mkhvpz21x7606xm',
-    url='https://github.com/ghostty-org/ghostty/archive/22d13172cde98a0a4dda05d3d6a3fcb0dd8ed018.tar.gz',
+    sha256='02j06q7ck7p2hq7sr0rbzwfdsd97r5mzr9finszfsbcjw40sjppy',
+    url='https://github.com/ghostty-org/ghostty/archive/refs/tags/vt-1.0.2.tar.gz',
     recursive=True,
     directory=True,
   ),
@@ -22,7 +22,7 @@ nix_libghostty_vt = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
-    nix_zig,
+    nix_zig_0_17_1,
     nix_git_minimal,
     ncurses,
   ),

@@ -9,7 +9,7 @@ from sods_packages.imported.nix_libarchive import nix_libarchive
 from sods_packages.imported.nix_webkitgtk import nix_webkitgtk
 from sods_packages.imported.nix_libsoup import nix_libsoup
 from sods_packages.imported.nix_glib import nix_glib
-from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 
 nix_libgepub = package(
   name='libgepub',
@@ -26,7 +26,7 @@ nix_libgepub = package(
     nix_webkitgtk,
     nix_libsoup,
     nix_glib,
-    nix_libxml2,
+    nix_libxml2_2_15_4,
   ),
   impure_host_toolchain=True,
   synopsis='GObject based library for handling and rendering epub documents',

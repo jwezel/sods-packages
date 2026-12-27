@@ -14230,23 +14230,30 @@ from sods_packages.imported.nix_libftdi_0_20 import nix_libftdi_0_20
 from sods_packages.imported.nix_libfyaml import nix_libfyaml
 from sods_packages.imported.nix_libg15 import nix_libg15
 from sods_packages.imported.nix_libg15render import nix_libg15render
+from sods_packages.imported.nix_libgaminggear import nix_libgaminggear
+from sods_packages.imported.nix_libgbinder import nix_libgbinder
 from sods_packages.imported.nix_libgccjit import nix_libgccjit
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
 from sods_packages.imported.nix_libgdiplus import nix_libgdiplus
 from sods_packages.imported.nix_libgdsii import nix_libgdsii
+from sods_packages.imported.nix_libgdstk import nix_libgdstk
 from sods_packages.imported.nix_libgedit_amtk import nix_libgedit_amtk
 from sods_packages.imported.nix_libgedit_gfls import nix_libgedit_gfls
 from sods_packages.imported.nix_libgedit_gtksourceview import nix_libgedit_gtksourceview
 from sods_packages.imported.nix_libgedit_tepl import nix_libgedit_tepl
 from sods_packages.imported.nix_libgee import nix_libgee
+from sods_packages.imported.nix_libgen_cli import nix_libgen_cli
 from sods_packages.imported.nix_libgeneral import nix_libgeneral
 from sods_packages.imported.nix_libgeotiff import nix_libgeotiff
 from sods_packages.imported.nix_libgepub import nix_libgepub
+from sods_packages.imported.nix_libgff import nix_libgff
+from sods_packages.imported.nix_libgflow import nix_libgflow
 from sods_packages.imported.nix_libghostty_vt import nix_libghostty_vt
 from sods_packages.imported.nix_libghostty_vt_1_0_2 import nix_libghostty_vt_1_0_2
 from sods_packages.imported.nix_libgig import nix_libgig
 from sods_packages.imported.nix_libgit2 import nix_libgit2
 from sods_packages.imported.nix_libgit2_glib import nix_libgit2_glib
+from sods_packages.imported.nix_libglibutil import nix_libglibutil
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_libglycin import nix_libglycin
 from sods_packages.imported.nix_libglycin_gtk4 import nix_libglycin_gtk4
@@ -31841,23 +31848,30 @@ PACKAGES: Map[str, Package] = Map([
   ('libfyaml', nix_libfyaml),
   ('libg15', nix_libg15),
   ('libg15render', nix_libg15render),
+  ('libgaminggear', nix_libgaminggear),
+  ('libgbinder', nix_libgbinder),
   ('libgccjit', nix_libgccjit),
   ('libgcrypt', nix_libgcrypt),
   ('libgdiplus', nix_libgdiplus),
   ('libgdsii', nix_libgdsii),
+  ('libgdstk', nix_libgdstk),
   ('libgedit-amtk', nix_libgedit_amtk),
   ('libgedit-gfls', nix_libgedit_gfls),
   ('libgedit-gtksourceview', nix_libgedit_gtksourceview),
   ('libgedit-tepl', nix_libgedit_tepl),
   ('libgee', nix_libgee),
+  ('libgen-cli', nix_libgen_cli),
   ('libgeneral', nix_libgeneral),
   ('libgeotiff', nix_libgeotiff),
   ('libgepub', nix_libgepub),
+  ('libgff', nix_libgff),
+  ('libgflow', nix_libgflow),
   ('libghostty-vt', nix_libghostty_vt),
   ('libghostty-vt-1.0.2', nix_libghostty_vt_1_0_2),
   ('libgig', nix_libgig),
   ('libgit2', nix_libgit2),
   ('libgit2-glib', nix_libgit2_glib),
+  ('libglibutil', nix_libglibutil),
   ('libglvnd', nix_libglvnd),
   ('libglycin', nix_libglycin),
   ('libglycin-gtk4', nix_libglycin_gtk4),

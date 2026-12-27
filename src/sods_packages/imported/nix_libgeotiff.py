@@ -21,6 +21,7 @@ nix_libgeotiff = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
+  source_root='libgeotiff',
   inputs=(
     zlib,
     nix_proj,

@@ -7,7 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_dbus import nix_dbus
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 
@@ -29,7 +29,7 @@ nix_libgedit_amtk = package(
     nix_gobject_introspection_wrapped,
     nix_gtk_3,
     nix_dbus,
-    nix_glib_2_90_1,
+    nix_glib,
     nix_gtk_doc,
     nix_docbook_xsl_nons,
   ),

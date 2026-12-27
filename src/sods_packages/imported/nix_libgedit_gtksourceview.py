@@ -7,7 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
 from sods_packages.imported.nix_shared_mime_info import nix_shared_mime_info
-from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_libgedit_gfls import nix_libgedit_gfls
 from sods_packages.imported.nix_libgedit_amtk import nix_libgedit_amtk
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
@@ -32,7 +32,7 @@ nix_libgedit_gtksourceview = package(
     nix_gobject_introspection_wrapped,
     nix_gtk_3,
     nix_shared_mime_info,
-    nix_glib_2_90_1,
+    nix_glib,
     nix_libgedit_gfls,
     nix_libgedit_amtk,
     nix_gtk_doc,

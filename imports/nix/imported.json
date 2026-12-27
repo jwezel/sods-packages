@@ -58444,7 +58444,8 @@
   "gcc": {
     "aliases": [
       "gcc-unwrapped",
-      "gccForLibs"
+      "gccForLibs",
+      "libgcc"
     ],
     "attr": "dependency:/nix/store/gff160l93qrfqlw7qa9sgzyibkijdgda-gcc-16.2.0.drv",
     "module": "nix_gcc",
@@ -87266,7 +87267,7 @@
     "variable": "nix_libftdi_0_20"
   },
   "libfyaml": {
-    "attr": "dependency:/nix/store/wfymlcg57dnf5wh98ix50nm2phfv2w7r-libfyaml-0.9.6.drv",
+    "attr": "libfyaml",
     "module": "nix_libfyaml",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libfyaml"
@@ -87283,80 +87284,119 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libg15render"
   },
+  "libgaminggear": {
+    "attr": "libgaminggear",
+    "module": "nix_libgaminggear",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgaminggear"
+  },
+  "libgbinder": {
+    "attr": "libgbinder",
+    "module": "nix_libgbinder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgbinder"
+  },
   "libgccjit": {
-    "attr": "dependency:/nix/store/b2yvq03y4kfm3p3ssnbf3g5y0wsmifdq-libgccjit-16.2.0.drv",
+    "attr": "libgccjit",
     "module": "nix_libgccjit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgccjit"
   },
   "libgcrypt": {
-    "attr": "dependency:/nix/store/rphjmgrmrmz2l1h9yywrmzrf8rvch1ja-libgcrypt-1.12.4.drv",
+    "attr": "libgcrypt",
     "module": "nix_libgcrypt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgcrypt"
   },
   "libgdiplus": {
-    "attr": "dependency:/nix/store/nqgf9k0mn520h0kjjrp7bwz4xwwl847c-libgdiplus-6.2.drv",
+    "attr": "libgdiplus",
     "module": "nix_libgdiplus",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgdiplus"
   },
   "libgdsii": {
-    "attr": "libGDSII",
+    "attr": "libgdsii",
     "module": "nix_libgdsii",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgdsii"
   },
+  "libgdstk": {
+    "attr": "libgdstk",
+    "module": "nix_libgdstk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgdstk"
+  },
   "libgedit-amtk": {
-    "attr": "dependency:/nix/store/w843vvygsq00j0ksfymhf0kci2lnznv3-libgedit-amtk-5.11.0.drv",
+    "attr": "libgedit-amtk",
     "module": "nix_libgedit_amtk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgedit_amtk"
   },
   "libgedit-gfls": {
-    "attr": "dependency:/nix/store/v14imi48mqfgqg7jf0wmkcspxdcgg33w-libgedit-gfls-0.5.1.drv",
+    "attr": "libgedit-gfls",
     "module": "nix_libgedit_gfls",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgedit_gfls"
   },
   "libgedit-gtksourceview": {
-    "attr": "dependency:/nix/store/891m53fy8kn188sp5q0psw4wdv61g2ip-libgedit-gtksourceview-299.8.0.drv",
+    "attr": "libgedit-gtksourceview",
     "module": "nix_libgedit_gtksourceview",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgedit_gtksourceview"
   },
   "libgedit-tepl": {
-    "attr": "dependency:/nix/store/za9nbrrkyy3r1r11lf4n0rxw3w8g5lxy-libgedit-tepl-6.15.0.drv",
+    "attr": "libgedit-tepl",
     "module": "nix_libgedit_tepl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgedit_tepl"
   },
   "libgee": {
-    "attr": "dependency:/nix/store/abv5nlwdk8icbilwk5chbf4rr3873ax6-libgee-0.20.8.drv",
+    "attr": "libgee",
     "module": "nix_libgee",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgee"
   },
+  "libgen-cli": {
+    "attr": "libgen-cli",
+    "module": "nix_libgen_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgen_cli"
+  },
   "libgeneral": {
-    "attr": "dependency:/nix/store/91a4ni4ph8fzprwblfbi882br7b2xz95-libgeneral-93.drv",
+    "attr": "libgeneral",
     "module": "nix_libgeneral",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgeneral"
   },
   "libgeotiff": {
-    "attr": "dependency:/nix/store/gm3xpcps2nxbjqjqxi7gdin5jj5c7sxs-libgeotiff-1.7.4.drv",
+    "attr": "libgeotiff",
     "module": "nix_libgeotiff",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgeotiff"
   },
   "libgepub": {
-    "attr": "dependency:/nix/store/25pr19j0sbxki8sv102vmli6lv48p6qc-libgepub-0.7.3.drv",
+    "attr": "libgepub",
     "module": "nix_libgepub",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgepub"
   },
+  "libgff": {
+    "attr": "libgff",
+    "module": "nix_libgff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgff"
+  },
+  "libgflow": {
+    "attr": "libgflow",
+    "module": "nix_libgflow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libgflow"
+  },
   "libghostty-vt": {
-    "attr": "dependency:/nix/store/8wiph2w691k67x8dllxf0w1510w43aw1-libghostty-vt-0.1.0-unstable-2026-08-06.drv",
+    "aliases": [
+      "libghostty-vt-0_1"
+    ],
+    "attr": "libghostty-vt",
     "module": "nix_libghostty_vt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libghostty_vt"
@@ -87368,13 +87408,13 @@
     "variable": "nix_libghostty_vt_1_0_2"
   },
   "libgig": {
-    "attr": "dependency:/nix/store/r9a641av131a53xwl5hg1dg1brs29lwg-libgig-4.6.0.drv",
+    "attr": "libgig",
     "module": "nix_libgig",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgig"
   },
   "libgit2": {
-    "attr": "dependency:/nix/store/y71wdzqi5hi38f81g369q5vbmhcpyr6n-libgit2-1.9.7.drv",
+    "attr": "libgit2",
     "module": "nix_libgit2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgit2"
@@ -87384,6 +87424,12 @@
     "module": "nix_libgit2_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libgit2_glib"
+  },
+  "libglibutil": {
+    "attr": "dependency:/nix/store/darlj45q13iyp1d87ifm3pf53387yfh1-libglibutil-1.0.83.drv",
+    "module": "nix_libglibutil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libglibutil"
   },
   "libglvnd": {
     "aliases": [
@@ -91488,6 +91534,9 @@
     "variable": "nix_mesa_libclc"
   },
   "mesa-libgbm": {
+    "aliases": [
+      "libgbm"
+    ],
     "attr": "dependency:/nix/store/zynbmggbwzp3ikk5mpyv1nhwsipcsjq3-mesa-libgbm-26.1.3.drv",
     "module": "nix_mesa_libgbm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
