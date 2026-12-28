@@ -1756,6 +1756,7 @@ from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net45
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net461 import nix_Microsoft_NETFramework_ReferenceAssemblies_net461
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net461_1_0_0 import nix_Microsoft_NETFramework_ReferenceAssemblies_net461_1_0_0
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net472 import nix_Microsoft_NETFramework_ReferenceAssemblies_net472
+from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net48 import nix_Microsoft_NETFramework_ReferenceAssemblies_net48
 from sods_packages.imported.nix_Microsoft_Net_Compilers_Toolset import nix_Microsoft_Net_Compilers_Toolset
 from sods_packages.imported.nix_Microsoft_Net_Compilers_Toolset_3_9_0_5_21112_8 import nix_Microsoft_Net_Compilers_Toolset_3_9_0_5_21112_8
 from sods_packages.imported.nix_Microsoft_Net_Http_Headers import nix_Microsoft_Net_Http_Headers
@@ -2014,6 +2015,14 @@ from sods_packages.imported.nix_NetCoreServer import nix_NetCoreServer
 from sods_packages.imported.nix_NetSparkleUpdater_Chaos_NaCl import nix_NetSparkleUpdater_Chaos_NaCl
 from sods_packages.imported.nix_NetSparkleUpdater_SparkleUpdater import nix_NetSparkleUpdater_SparkleUpdater
 from sods_packages.imported.nix_NetSparkleUpdater_UI_Avalonia import nix_NetSparkleUpdater_UI_Avalonia
+from sods_packages.imported.nix_NetworkManager_iodine_gnome import nix_NetworkManager_iodine_gnome
+from sods_packages.imported.nix_NetworkManager_l2tp import nix_NetworkManager_l2tp
+from sods_packages.imported.nix_NetworkManager_libreswan import nix_NetworkManager_libreswan
+from sods_packages.imported.nix_NetworkManager_openconnect import nix_NetworkManager_openconnect
+from sods_packages.imported.nix_NetworkManager_openvpn import nix_NetworkManager_openvpn
+from sods_packages.imported.nix_NetworkManager_ssh import nix_NetworkManager_ssh
+from sods_packages.imported.nix_NetworkManager_sstp import nix_NetworkManager_sstp
+from sods_packages.imported.nix_NetworkManager_strongswan import nix_NetworkManager_strongswan
 from sods_packages.imported.nix_Newtonsoft_Json import nix_Newtonsoft_Json
 from sods_packages.imported.nix_Newtonsoft_Json_10_0_3 import nix_Newtonsoft_Json_10_0_3
 from sods_packages.imported.nix_Newtonsoft_Json_11_0_1 import nix_Newtonsoft_Json_11_0_1
@@ -18298,17 +18307,28 @@ from sods_packages.imported.nix_netsurf import nix_netsurf
 from sods_packages.imported.nix_netsurf_buildsystem import nix_netsurf_buildsystem
 from sods_packages.imported.nix_nettee import nix_nettee
 from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_netwatch_tui import nix_netwatch_tui
 from sods_packages.imported.nix_network import nix_network
 from sods_packages.imported.nix_network_bsd import nix_network_bsd
 from sods_packages.imported.nix_network_byte_order import nix_network_byte_order
 from sods_packages.imported.nix_network_control import nix_network_control
 from sods_packages.imported.nix_network_info import nix_network_info
+from sods_packages.imported.nix_network_manager_applet import nix_network_manager_applet
 from sods_packages.imported.nix_network_run import nix_network_run
 from sods_packages.imported.nix_network_simple import nix_network_simple
 from sods_packages.imported.nix_network_uri import nix_network_uri
+from sods_packages.imported.nix_networkaudiod import nix_networkaudiod
+from sods_packages.imported.nix_networkd_dispatcher import nix_networkd_dispatcher
+from sods_packages.imported.nix_networkd_notify import nix_networkd_notify
+from sods_packages.imported.nix_networking_ts_cxx import nix_networking_ts_cxx
 from sods_packages.imported.nix_networkmanager import nix_networkmanager
 from sods_packages.imported.nix_networkmanager_qt import nix_networkmanager_qt
+from sods_packages.imported.nix_networkmanager_dmenu import nix_networkmanager_dmenu
+from sods_packages.imported.nix_networkminer import nix_networkminer
 from sods_packages.imported.nix_networkx import nix_networkx
+from sods_packages.imported.nix_neural_amp_modeler_lv2 import nix_neural_amp_modeler_lv2
+from sods_packages.imported.nix_neuralrack import nix_neuralrack
+from sods_packages.imported.nix_neuron import nix_neuron
 from sods_packages.imported.nix_newt import nix_newt
 from sods_packages.imported.nix_newtype_generics import nix_newtype_generics
 from sods_packages.imported.nix_nex import nix_nex
@@ -20096,6 +20116,7 @@ from sods_packages.imported.nix_sse_starlette import nix_sse_starlette
 from sods_packages.imported.nix_sse2neon import nix_sse2neon
 from sods_packages.imported.nix_ssl import nix_ssl
 from sods_packages.imported.nix_sssd import nix_sssd
+from sods_packages.imported.nix_sstp_client import nix_sstp_client
 from sods_packages.imported.nix_stack_data import nix_stack_data
 from sods_packages.imported.nix_stage0_posix_1_9_1_source import nix_stage0_posix_1_9_1_source
 from sods_packages.imported.nix_stanc import nix_stanc
@@ -20149,6 +20170,7 @@ from sods_packages.imported.nix_stringbuilder import nix_stringbuilder
 from sods_packages.imported.nix_stringext import nix_stringext
 from sods_packages.imported.nix_strip_ansi_escape import nix_strip_ansi_escape
 from sods_packages.imported.nix_strip_nondeterminism import nix_strip_nondeterminism
+from sods_packages.imported.nix_strongswan import nix_strongswan
 from sods_packages.imported.nix_structuresynth import nix_structuresynth
 from sods_packages.imported.nix_stuffbin import nix_stuffbin
 from sods_packages.imported.nix_subunit import nix_subunit
@@ -22806,6 +22828,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETFramework.ReferenceAssemblies.net461', nix_Microsoft_NETFramework_ReferenceAssemblies_net461),
   ('Microsoft.NETFramework.ReferenceAssemblies.net461-1.0.0', nix_Microsoft_NETFramework_ReferenceAssemblies_net461_1_0_0),
   ('Microsoft.NETFramework.ReferenceAssemblies.net472', nix_Microsoft_NETFramework_ReferenceAssemblies_net472),
+  ('Microsoft.NETFramework.ReferenceAssemblies.net48', nix_Microsoft_NETFramework_ReferenceAssemblies_net48),
   ('Microsoft.Net.Compilers.Toolset', nix_Microsoft_Net_Compilers_Toolset),
   ('Microsoft.Net.Compilers.Toolset-3.9.0-5.21112.8', nix_Microsoft_Net_Compilers_Toolset_3_9_0_5_21112_8),
   ('Microsoft.Net.Http.Headers', nix_Microsoft_Net_Http_Headers),
@@ -23064,6 +23087,14 @@ PACKAGES: Map[str, Package] = Map([
   ('NetSparkleUpdater.Chaos.NaCl', nix_NetSparkleUpdater_Chaos_NaCl),
   ('NetSparkleUpdater.SparkleUpdater', nix_NetSparkleUpdater_SparkleUpdater),
   ('NetSparkleUpdater.UI.Avalonia', nix_NetSparkleUpdater_UI_Avalonia),
+  ('NetworkManager-iodine-gnome', nix_NetworkManager_iodine_gnome),
+  ('NetworkManager-l2tp', nix_NetworkManager_l2tp),
+  ('NetworkManager-libreswan', nix_NetworkManager_libreswan),
+  ('NetworkManager-openconnect', nix_NetworkManager_openconnect),
+  ('NetworkManager-openvpn', nix_NetworkManager_openvpn),
+  ('NetworkManager-ssh', nix_NetworkManager_ssh),
+  ('NetworkManager-sstp', nix_NetworkManager_sstp),
+  ('NetworkManager-strongswan', nix_NetworkManager_strongswan),
   ('Newtonsoft.Json', nix_Newtonsoft_Json),
   ('Newtonsoft.Json-10.0.3', nix_Newtonsoft_Json_10_0_3),
   ('Newtonsoft.Json-11.0.1', nix_Newtonsoft_Json_11_0_1),
@@ -39348,17 +39379,28 @@ PACKAGES: Map[str, Package] = Map([
   ('netsurf-buildsystem', nix_netsurf_buildsystem),
   ('nettee', nix_nettee),
   ('nettle', nix_nettle),
+  ('netwatch-tui', nix_netwatch_tui),
   ('network', nix_network),
   ('network-bsd', nix_network_bsd),
   ('network-byte-order', nix_network_byte_order),
   ('network-control', nix_network_control),
   ('network-info', nix_network_info),
+  ('network-manager-applet', nix_network_manager_applet),
   ('network-run', nix_network_run),
   ('network-simple', nix_network_simple),
   ('network-uri', nix_network_uri),
+  ('networkaudiod', nix_networkaudiod),
+  ('networkd-dispatcher', nix_networkd_dispatcher),
+  ('networkd-notify', nix_networkd_notify),
+  ('networking-ts-cxx', nix_networking_ts_cxx),
   ('networkmanager', nix_networkmanager),
   ('networkmanager-qt', nix_networkmanager_qt),
+  ('networkmanager_dmenu', nix_networkmanager_dmenu),
+  ('networkminer', nix_networkminer),
   ('networkx', nix_networkx),
+  ('neural-amp-modeler-lv2', nix_neural_amp_modeler_lv2),
+  ('neuralrack', nix_neuralrack),
+  ('neuron', nix_neuron),
   ('newt', nix_newt),
   ('newtype-generics', nix_newtype_generics),
   ('nex', nix_nex),
@@ -41146,6 +41188,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sse2neon', nix_sse2neon),
   ('ssl', nix_ssl),
   ('sssd', nix_sssd),
+  ('sstp-client', nix_sstp_client),
   ('stack-data', nix_stack_data),
   ('stage0-posix-1.9.1-source', nix_stage0_posix_1_9_1_source),
   ('stanc', nix_stanc),
@@ -41199,6 +41242,7 @@ PACKAGES: Map[str, Package] = Map([
   ('stringext', nix_stringext),
   ('strip-ansi-escape', nix_strip_ansi_escape),
   ('strip-nondeterminism', nix_strip_nondeterminism),
+  ('strongswan', nix_strongswan),
   ('structuresynth', nix_structuresynth),
   ('stuffbin', nix_stuffbin),
   ('subunit', nix_subunit),

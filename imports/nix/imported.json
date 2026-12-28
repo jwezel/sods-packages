@@ -10529,6 +10529,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_NETFramework_ReferenceAssemblies_net472"
   },
+  "Microsoft.NETFramework.ReferenceAssemblies.net48": {
+    "attr": "dependency:/nix/store/65i6lzx5j9snx2abhcy8nv8ak13hpwb2-Microsoft.NETFramework.ReferenceAssemblies.net48-1.0.3.drv",
+    "module": "nix_Microsoft_NETFramework_ReferenceAssemblies_net48",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_NETFramework_ReferenceAssemblies_net48"
+  },
   "Microsoft.Net.Compilers.Toolset": {
     "attr": "dependency:/nix/store/91dxca05apvwilymf7vxzjqd3a8cx2mk-Microsoft.Net.Compilers.Toolset-4.12.0.drv",
     "module": "nix_Microsoft_Net_Compilers_Toolset",
@@ -12076,6 +12082,57 @@
     "module": "nix_NetSparkleUpdater_UI_Avalonia",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_NetSparkleUpdater_UI_Avalonia"
+  },
+  "NetworkManager-iodine-gnome": {
+    "attr": "networkmanager-iodine",
+    "module": "nix_NetworkManager_iodine_gnome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NetworkManager_iodine_gnome"
+  },
+  "NetworkManager-l2tp": {
+    "attr": "networkmanager-l2tp",
+    "module": "nix_NetworkManager_l2tp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NetworkManager_l2tp"
+  },
+  "NetworkManager-libreswan": {
+    "attr": "networkmanager-libreswan",
+    "module": "nix_NetworkManager_libreswan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NetworkManager_libreswan"
+  },
+  "NetworkManager-openconnect": {
+    "attr": "networkmanager-openconnect",
+    "module": "nix_NetworkManager_openconnect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NetworkManager_openconnect"
+  },
+  "NetworkManager-openvpn": {
+    "attr": "networkmanager-openvpn",
+    "module": "nix_NetworkManager_openvpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NetworkManager_openvpn"
+  },
+  "NetworkManager-ssh": {
+    "attr": "networkmanager-ssh",
+    "module": "nix_NetworkManager_ssh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NetworkManager_ssh"
+  },
+  "NetworkManager-sstp": {
+    "attr": "networkmanager-sstp",
+    "module": "nix_NetworkManager_sstp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NetworkManager_sstp"
+  },
+  "NetworkManager-strongswan": {
+    "aliases": [
+      "networkmanager_strongswan"
+    ],
+    "attr": "networkmanager-strongswan",
+    "module": "nix_NetworkManager_strongswan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NetworkManager_strongswan"
   },
   "Newtonsoft.Json": {
     "attr": "dependency:/nix/store/5y1m8av47p23rpqa4n53m9m69v3r53mz-Newtonsoft.Json-13.0.3.drv",
@@ -111954,6 +112011,9 @@
     "variable": "nix_net_snmp"
   },
   "net-tools": {
+    "aliases": [
+      "nettools"
+    ],
     "attr": "net-tools",
     "module": "nix_net_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -112392,10 +112452,19 @@
     "variable": "nix_nettee"
   },
   "nettle": {
-    "attr": "dependency:/nix/store/ipa604lifp0cgl7gl4wj4mzxhw9k93br-nettle-3.10.2.drv",
+    "aliases": [
+      "nettle_4"
+    ],
+    "attr": "nettle",
     "module": "nix_nettle",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nettle"
+  },
+  "netwatch-tui": {
+    "attr": "netwatch",
+    "module": "nix_netwatch_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_netwatch_tui"
   },
   "network": {
     "attr": "dependency:/nix/store/p1b5z4hh02dp68as9v1njbqr4i9n6la8-network-3.2.9.0.drv",
@@ -112427,6 +112496,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_network_info"
   },
+  "network-manager-applet": {
+    "attr": "networkmanagerapplet",
+    "module": "nix_network_manager_applet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_network_manager_applet"
+  },
   "network-run": {
     "attr": "dependency:/nix/store/n5xs94rmrv46b125pn3j2ffcmg1n25xd-network-run-0.5.0.drv",
     "module": "nix_network_run",
@@ -112445,8 +112520,32 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_network_uri"
   },
+  "networkaudiod": {
+    "attr": "networkaudiod",
+    "module": "nix_networkaudiod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_networkaudiod"
+  },
+  "networkd-dispatcher": {
+    "attr": "networkd-dispatcher",
+    "module": "nix_networkd_dispatcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_networkd_dispatcher"
+  },
+  "networkd-notify": {
+    "attr": "networkd-notify",
+    "module": "nix_networkd_notify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_networkd_notify"
+  },
+  "networking-ts-cxx": {
+    "attr": "networking-ts-cxx",
+    "module": "nix_networking_ts_cxx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_networking_ts_cxx"
+  },
   "networkmanager": {
-    "attr": "dependency:/nix/store/5ng1w3w9hga00v67qk2j86d1lp251avy-networkmanager-1.58.1.drv",
+    "attr": "networkmanager",
     "module": "nix_networkmanager",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_networkmanager"
@@ -112457,11 +112556,44 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_networkmanager_qt"
   },
+  "networkmanager_dmenu": {
+    "attr": "networkmanager_dmenu",
+    "module": "nix_networkmanager_dmenu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_networkmanager_dmenu"
+  },
+  "networkminer": {
+    "attr": "networkminer",
+    "module": "nix_networkminer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_networkminer"
+  },
   "networkx": {
     "attr": "dependency:/nix/store/6az85ihpj9v0cml8l3nckjz7r613ghlz-python3.14-networkx-3.6.1.drv",
     "module": "nix_networkx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_networkx"
+  },
+  "neural-amp-modeler-lv2": {
+    "attr": "neural-amp-modeler-lv2",
+    "module": "nix_neural_amp_modeler_lv2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_neural_amp_modeler_lv2"
+  },
+  "neuralrack": {
+    "attr": "neuralrack",
+    "module": "nix_neuralrack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_neuralrack"
+  },
+  "neuron": {
+    "aliases": [
+      "neuron-full"
+    ],
+    "attr": "neuron",
+    "module": "nix_neuron",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_neuron"
   },
   "newt": {
     "aliases": [
@@ -123254,6 +123386,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sssd"
   },
+  "sstp-client": {
+    "attr": "dependency:/nix/store/xzp4x667lxvqn9cmmwnjj99by0ldslb8-sstp-client-1.0.21.drv",
+    "module": "nix_sstp_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sstp_client"
+  },
   "stack-data": {
     "attr": "dependency:/nix/store/3bsiy6g4ai2dywl6q908yddzm8wxxrlk-python3.14-stack-data-0.6.3.drv",
     "module": "nix_stack_data",
@@ -123571,6 +123709,12 @@
     "module": "nix_strip_nondeterminism",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_strip_nondeterminism"
+  },
+  "strongswan": {
+    "attr": "dependency:/nix/store/23vz385w8l1f9ahipxvp3d4inmwq0jcb-strongswan-6.2.0.drv",
+    "module": "nix_strongswan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_strongswan"
   },
   "structuresynth": {
     "attr": "dependency:/nix/store/abgn68406ax6ds6y3mijr3dj5y4d5ybg-structuresynth-1.5.1.drv",
