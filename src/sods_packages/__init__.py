@@ -7370,6 +7370,7 @@ from sods_packages.imported.nix_coroot import nix_coroot
 from sods_packages.imported.nix_coroot_node_agent import nix_coroot_node_agent
 from sods_packages.imported.nix_corosync import nix_corosync
 from sods_packages.imported.nix_corosync_qdevice import nix_corosync_qdevice
+from sods_packages.imported.nix_corral import nix_corral
 from sods_packages.imported.nix_corretto11 import nix_corretto11
 from sods_packages.imported.nix_corretto17 import nix_corretto17
 from sods_packages.imported.nix_corretto21 import nix_corretto21
@@ -21552,15 +21553,33 @@ from sods_packages.imported.nix_pomo import nix_pomo
 from sods_packages.imported.nix_pomodoro import nix_pomodoro
 from sods_packages.imported.nix_pomsky import nix_pomsky
 from sods_packages.imported.nix_pond import nix_pond
+from sods_packages.imported.nix_ponyc import nix_ponyc
+from sods_packages.imported.nix_ponymix import nix_ponymix
+from sods_packages.imported.nix_ponysay import nix_ponysay
 from sods_packages.imported.nix_pooch import nix_pooch
 from sods_packages.imported.nix_pook import nix_pook
+from sods_packages.imported.nix_poop import nix_poop
+from sods_packages.imported.nix_pop import nix_pop
+from sods_packages.imported.nix_pop_gtk_theme import nix_pop_gtk_theme
+from sods_packages.imported.nix_pop_hp_wallpapers import nix_pop_hp_wallpapers
 from sods_packages.imported.nix_pop_icon_theme import nix_pop_icon_theme
+from sods_packages.imported.nix_pop_launcher import nix_pop_launcher
+from sods_packages.imported.nix_pop_wallpapers import nix_pop_wallpapers
+from sods_packages.imported.nix_popa3d import nix_popa3d
+from sods_packages.imported.nix_popcorn_cli import nix_popcorn_cli
+from sods_packages.imported.nix_popeye import nix_popeye
+from sods_packages.imported.nix_popfile import nix_popfile
+from sods_packages.imported.nix_popl import nix_popl
+from sods_packages.imported.nix_poppins import nix_poppins
 from sods_packages.imported.nix_poppler_data import nix_poppler_data
 from sods_packages.imported.nix_poppler_glib import nix_poppler_glib
+from sods_packages.imported.nix_poppler_min import nix_poppler_min
 from sods_packages.imported.nix_poppler_qt5 import nix_poppler_qt5
 from sods_packages.imported.nix_poppler_qt6 import nix_poppler_qt6
 from sods_packages.imported.nix_poppler_utils import nix_poppler_utils
+from sods_packages.imported.nix_popsicle import nix_popsicle
 from sods_packages.imported.nix_popt import nix_popt
+from sods_packages.imported.nix_poptop import nix_poptop
 from sods_packages.imported.nix_port_for import nix_port_for
 from sods_packages.imported.nix_portalocker import nix_portalocker
 from sods_packages.imported.nix_portaudio import nix_portaudio
@@ -31291,6 +31310,7 @@ PACKAGES: Map[str, Package] = Map([
   ('coroot-node-agent', nix_coroot_node_agent),
   ('corosync', nix_corosync),
   ('corosync-qdevice', nix_corosync_qdevice),
+  ('corral', nix_corral),
   ('corretto11', nix_corretto11),
   ('corretto17', nix_corretto17),
   ('corretto21', nix_corretto21),
@@ -45473,15 +45493,33 @@ PACKAGES: Map[str, Package] = Map([
   ('pomodoro', nix_pomodoro),
   ('pomsky', nix_pomsky),
   ('pond', nix_pond),
+  ('ponyc', nix_ponyc),
+  ('ponymix', nix_ponymix),
+  ('ponysay', nix_ponysay),
   ('pooch', nix_pooch),
   ('pook', nix_pook),
+  ('poop', nix_poop),
+  ('pop', nix_pop),
+  ('pop-gtk-theme', nix_pop_gtk_theme),
+  ('pop-hp-wallpapers', nix_pop_hp_wallpapers),
   ('pop-icon-theme', nix_pop_icon_theme),
+  ('pop-launcher', nix_pop_launcher),
+  ('pop-wallpapers', nix_pop_wallpapers),
+  ('popa3d', nix_popa3d),
+  ('popcorn-cli', nix_popcorn_cli),
+  ('popeye', nix_popeye),
+  ('popfile', nix_popfile),
+  ('popl', nix_popl),
+  ('poppins', nix_poppins),
   ('poppler-data', nix_poppler_data),
   ('poppler-glib', nix_poppler_glib),
+  ('poppler-min', nix_poppler_min),
   ('poppler-qt5', nix_poppler_qt5),
   ('poppler-qt6', nix_poppler_qt6),
   ('poppler-utils', nix_poppler_utils),
+  ('popsicle', nix_popsicle),
   ('popt', nix_popt),
+  ('poptop', nix_poptop),
   ('port-for', nix_port_for),
   ('portalocker', nix_portalocker),
   ('portaudio', nix_portaudio),
