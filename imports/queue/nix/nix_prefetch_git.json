@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "nix-prefetch-git",
   "error": "nix-prefetch-git: missing source metadata",
+  "last_triage_at": "2026-12-28T09:32:12Z",
+  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
   "metadata": {
     "attr": "nix-prefetch-git",
     "availableOnHost": true,
