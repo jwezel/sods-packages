@@ -14498,6 +14498,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Pfim"
   },
+  "PicoLisp": {
+    "attr": "picolisp",
+    "module": "nix_PicoLisp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_PicoLisp"
+  },
   "PkgConfig": {
     "attr": "dependency:/nix/store/x49295cmy6191fd6427jvsh4z46b78bh-perl5.42.3-PkgConfig-0.25026.drv",
     "module": "nix_PkgConfig",
@@ -128775,11 +128781,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_picard"
   },
+  "picard-tools": {
+    "attr": "picard-tools",
+    "module": "nix_picard_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picard_tools"
+  },
   "picasso": {
     "attr": "dependency:/nix/store/7zxixzx9scv2wp28q97zi9q3hjrqyh0x-ocaml5.5.2-picasso-0.4.drv",
     "module": "nix_picasso",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_picasso"
+  },
+  "picat": {
+    "attr": "picat",
+    "module": "nix_picat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picat"
+  },
+  "picgo": {
+    "attr": "picgo",
+    "module": "nix_picgo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picgo"
+  },
+  "pick": {
+    "attr": "pick",
+    "module": "nix_pick",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pick"
+  },
+  "pick-colour-picker": {
+    "attr": "pick-colour-picker",
+    "module": "nix_pick_colour_picker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pick_colour_picker"
   },
   "pickleshare": {
     "attr": "dependency:/nix/store/ai7pqb9fwla56ggfrnmyk43jz25pphnc-python3.14-pickleshare-0.7.5.drv",
@@ -128787,17 +128823,125 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pickleshare"
   },
+  "pico-sdk": {
+    "attr": "pico-sdk",
+    "module": "nix_pico_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pico_sdk"
+  },
+  "picoc": {
+    "attr": "picoc",
+    "module": "nix_picoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picoc"
+  },
   "picocom": {
-    "attr": "dependency:/nix/store/ahj5chcgm83xg9wd3d9g98r1hhy34fbn-picocom-2024-07.drv",
+    "attr": "picocom",
     "module": "nix_picocom",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_picocom"
+  },
+  "picocrypt": {
+    "attr": "picocrypt",
+    "module": "nix_picocrypt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picocrypt"
+  },
+  "picocrypt-cli": {
+    "attr": "picocrypt-cli",
+    "module": "nix_picocrypt_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picocrypt_cli"
+  },
+  "picocrypt-ng": {
+    "attr": "picocrypt-ng",
+    "module": "nix_picocrypt_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picocrypt_ng"
+  },
+  "picoleaf": {
+    "attr": "picoleaf",
+    "module": "nix_picoleaf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picoleaf"
+  },
+  "picolibc": {
+    "attr": "picolibc",
+    "module": "nix_picolibc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picolibc"
+  },
+  "picoloop": {
+    "attr": "picoloop",
+    "module": "nix_picoloop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picoloop"
+  },
+  "picom": {
+    "attr": "picom",
+    "module": "nix_picom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picom"
+  },
+  "picom-pijulius": {
+    "attr": "picom-pijulius",
+    "module": "nix_picom_pijulius",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picom_pijulius"
+  },
+  "picoprobe-udev-rules": {
+    "attr": "picoprobe-udev-rules",
+    "module": "nix_picoprobe_udev_rules",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picoprobe_udev_rules"
+  },
+  "picosat": {
+    "attr": "picosat",
+    "module": "nix_picosat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picosat"
+  },
+  "picoscope": {
+    "attr": "picoscope",
+    "module": "nix_picoscope",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picoscope"
+  },
+  "picoshare": {
+    "attr": "picoshare",
+    "module": "nix_picoshare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picoshare"
+  },
+  "picosnitch": {
+    "attr": "picosnitch",
+    "module": "nix_picosnitch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picosnitch"
   },
   "picosvg": {
     "attr": "dependency:/nix/store/985a33vv7vv7k0phmkffyizm5k10vm3k-python3.14-picosvg-0.22.3.drv",
     "module": "nix_picosvg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_picosvg"
+  },
+  "picotool": {
+    "attr": "picotool",
+    "module": "nix_picotool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picotool"
+  },
+  "picotts": {
+    "attr": "picotts",
+    "module": "nix_picotts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picotts"
+  },
+  "pict-rs": {
+    "attr": "pict-rs",
+    "module": "nix_pict_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pict_rs"
   },
   "piexif": {
     "attr": "dependency:/nix/store/yzvd4r7kl3ahan9kwnmn0zpf24pq9d9j-python3.14-piexif-1.1.3.drv",

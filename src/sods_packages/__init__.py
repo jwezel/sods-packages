@@ -2416,6 +2416,7 @@ from sods_packages.imported.nix_PerlIO_Layers import nix_PerlIO_Layers
 from sods_packages.imported.nix_PerlIO_utf8_strict import nix_PerlIO_utf8_strict
 from sods_packages.imported.nix_PerlIO_via_Timeout import nix_PerlIO_via_Timeout
 from sods_packages.imported.nix_Pfim import nix_Pfim
+from sods_packages.imported.nix_PicoLisp import nix_PicoLisp
 from sods_packages.imported.nix_PkgConfig import nix_PkgConfig
 from sods_packages.imported.nix_PlaylistsNET import nix_PlaylistsNET
 from sods_packages.imported.nix_Pod_Coverage import nix_Pod_Coverage
@@ -20952,10 +20953,33 @@ from sods_packages.imported.nix_piano_rs import nix_piano_rs
 from sods_packages.imported.nix_pianobar import nix_pianobar
 from sods_packages.imported.nix_pianobooster import nix_pianobooster
 from sods_packages.imported.nix_picard import nix_picard
+from sods_packages.imported.nix_picard_tools import nix_picard_tools
 from sods_packages.imported.nix_picasso import nix_picasso
+from sods_packages.imported.nix_picat import nix_picat
+from sods_packages.imported.nix_picgo import nix_picgo
+from sods_packages.imported.nix_pick import nix_pick
+from sods_packages.imported.nix_pick_colour_picker import nix_pick_colour_picker
 from sods_packages.imported.nix_pickleshare import nix_pickleshare
+from sods_packages.imported.nix_pico_sdk import nix_pico_sdk
+from sods_packages.imported.nix_picoc import nix_picoc
 from sods_packages.imported.nix_picocom import nix_picocom
+from sods_packages.imported.nix_picocrypt import nix_picocrypt
+from sods_packages.imported.nix_picocrypt_cli import nix_picocrypt_cli
+from sods_packages.imported.nix_picocrypt_ng import nix_picocrypt_ng
+from sods_packages.imported.nix_picoleaf import nix_picoleaf
+from sods_packages.imported.nix_picolibc import nix_picolibc
+from sods_packages.imported.nix_picoloop import nix_picoloop
+from sods_packages.imported.nix_picom import nix_picom
+from sods_packages.imported.nix_picom_pijulius import nix_picom_pijulius
+from sods_packages.imported.nix_picoprobe_udev_rules import nix_picoprobe_udev_rules
+from sods_packages.imported.nix_picosat import nix_picosat
+from sods_packages.imported.nix_picoscope import nix_picoscope
+from sods_packages.imported.nix_picoshare import nix_picoshare
+from sods_packages.imported.nix_picosnitch import nix_picosnitch
 from sods_packages.imported.nix_picosvg import nix_picosvg
+from sods_packages.imported.nix_picotool import nix_picotool
+from sods_packages.imported.nix_picotts import nix_picotts
+from sods_packages.imported.nix_pict_rs import nix_pict_rs
 from sods_packages.imported.nix_piexif import nix_piexif
 from sods_packages.imported.nix_pigeon import nix_pigeon
 from sods_packages.imported.nix_pika import nix_pika
@@ -25788,6 +25812,7 @@ PACKAGES: Map[str, Package] = Map([
   ('PerlIO-utf8_strict', nix_PerlIO_utf8_strict),
   ('PerlIO-via-Timeout', nix_PerlIO_via_Timeout),
   ('Pfim', nix_Pfim),
+  ('PicoLisp', nix_PicoLisp),
   ('PkgConfig', nix_PkgConfig),
   ('PlaylistsNET', nix_PlaylistsNET),
   ('Pod-Coverage', nix_Pod_Coverage),
@@ -44324,10 +44349,33 @@ PACKAGES: Map[str, Package] = Map([
   ('pianobar', nix_pianobar),
   ('pianobooster', nix_pianobooster),
   ('picard', nix_picard),
+  ('picard-tools', nix_picard_tools),
   ('picasso', nix_picasso),
+  ('picat', nix_picat),
+  ('picgo', nix_picgo),
+  ('pick', nix_pick),
+  ('pick-colour-picker', nix_pick_colour_picker),
   ('pickleshare', nix_pickleshare),
+  ('pico-sdk', nix_pico_sdk),
+  ('picoc', nix_picoc),
   ('picocom', nix_picocom),
+  ('picocrypt', nix_picocrypt),
+  ('picocrypt-cli', nix_picocrypt_cli),
+  ('picocrypt-ng', nix_picocrypt_ng),
+  ('picoleaf', nix_picoleaf),
+  ('picolibc', nix_picolibc),
+  ('picoloop', nix_picoloop),
+  ('picom', nix_picom),
+  ('picom-pijulius', nix_picom_pijulius),
+  ('picoprobe-udev-rules', nix_picoprobe_udev_rules),
+  ('picosat', nix_picosat),
+  ('picoscope', nix_picoscope),
+  ('picoshare', nix_picoshare),
+  ('picosnitch', nix_picosnitch),
   ('picosvg', nix_picosvg),
+  ('picotool', nix_picotool),
+  ('picotts', nix_picotts),
+  ('pict-rs', nix_pict_rs),
   ('piexif', nix_piexif),
   ('pigeon', nix_pigeon),
   ('pika', nix_pika),
