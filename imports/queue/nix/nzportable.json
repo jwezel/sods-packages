@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "nzportable",
   "error": "nzportable: missing source metadata",
+  "last_triage_at": "2026-12-28T18:05:55Z",
+  "last_triage_error": "nzportable is a source-less writeShellApplication wrapper in Nixpkgs (pkgs/by-name/nz/nzportable/package.nix): its source exists only inside runScript and there is no upstream nzportable source URL/hash. The importer retry still reports 'missing source metadata'. The recipe composes three internal nzp-team components that are not top-level Nixpkgs attributes and have no SODS packages: nzp-assets, nzp-quakec and nzp-fteqw. Recreating them as manual packages requires building nzp-quakec (python deps colorama, pandas and fastcrc; fastcrc is a Rust/maturin extension with no working SODS rust toolchain package) and nzp-fteqw (large unbuilt graphics/network chain including wayland, vulkan-headers, dbus, gnutls, bullet), so a compact manual package is not feasible.",
   "metadata": {
     "attr": "nzportable",
     "availableOnHost": true,
@@ -61,5 +64,5 @@
     "version": "2.0.0-indev+20251126"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
