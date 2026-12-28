@@ -3985,6 +3985,7 @@ from sods_packages.imported.nix_aleo_fonts import nix_aleo_fonts
 from sods_packages.imported.nix_alephone import nix_alephone
 from sods_packages.imported.nix_alerta import nix_alerta
 from sods_packages.imported.nix_alerta_server import nix_alerta_server
+from sods_packages.imported.nix_alertmanager import nix_alertmanager
 from sods_packages.imported.nix_alertmanager_gotify_bridge import nix_alertmanager_gotify_bridge
 from sods_packages.imported.nix_alertmanager_irc_relay import nix_alertmanager_irc_relay
 from sods_packages.imported.nix_alertmanager_ntfy import nix_alertmanager_ntfy
@@ -4295,6 +4296,7 @@ from sods_packages.imported.nix_apbs import nix_apbs
 from sods_packages.imported.nix_apc_temp_fetch import nix_apc_temp_fetch
 from sods_packages.imported.nix_apcpp import nix_apcpp
 from sods_packages.imported.nix_apcupsd import nix_apcupsd
+from sods_packages.imported.nix_apcupsd_exporter import nix_apcupsd_exporter
 from sods_packages.imported.nix_ape import nix_ape
 from sods_packages.imported.nix_ape_clex import nix_ape_clex
 from sods_packages.imported.nix_aperture import nix_aperture
@@ -4529,6 +4531,7 @@ from sods_packages.imported.nix_art_standalone import nix_art_standalone
 from sods_packages.imported.nix_artalk import nix_artalk
 from sods_packages.imported.nix_artem import nix_artem
 from sods_packages.imported.nix_arti import nix_arti
+from sods_packages.imported.nix_artifactory_exporter import nix_artifactory_exporter
 from sods_packages.imported.nix_artim_dark import nix_artim_dark
 from sods_packages.imported.nix_artisan import nix_artisan
 from sods_packages.imported.nix_artix_games_launcher import nix_artix_games_launcher
@@ -4682,6 +4685,7 @@ from sods_packages.imported.nix_atkinson_monolegible import nix_atkinson_monoleg
 from sods_packages.imported.nix_atkmm import nix_atkmm
 from sods_packages.imported.nix_atlantis import nix_atlantis
 from sods_packages.imported.nix_atlas import nix_atlas
+from sods_packages.imported.nix_atlas_exporter import nix_atlas_exporter
 from sods_packages.imported.nix_atlas_file_manager import nix_atlas_file_manager
 from sods_packages.imported.nix_atlassian_plugin_sdk import nix_atlassian_plugin_sdk
 from sods_packages.imported.nix_atlauncher import nix_atlauncher
@@ -4878,6 +4882,7 @@ from sods_packages.imported.nix_aws_mfa import nix_aws_mfa
 from sods_packages.imported.nix_aws_nuke import nix_aws_nuke
 from sods_packages.imported.nix_aws_ofi_nccl import nix_aws_ofi_nccl
 from sods_packages.imported.nix_aws_rotate_key import nix_aws_rotate_key
+from sods_packages.imported.nix_aws_s3_exporter import nix_aws_s3_exporter
 from sods_packages.imported.nix_aws_sam_cli import nix_aws_sam_cli
 from sods_packages.imported.nix_aws_sdk_cpp import nix_aws_sdk_cpp
 from sods_packages.imported.nix_aws_signing_helper import nix_aws_signing_helper
@@ -5334,6 +5339,7 @@ from sods_packages.imported.nix_binaryninja_free import nix_binaryninja_free
 from sods_packages.imported.nix_binaryornot import nix_binaryornot
 from sods_packages.imported.nix_binbloom import nix_binbloom
 from sods_packages.imported.nix_bind import nix_bind
+from sods_packages.imported.nix_bind_exporter import nix_bind_exporter
 from sods_packages.imported.nix_bindfs import nix_bindfs
 from sods_packages.imported.nix_bingo import nix_bingo
 from sods_packages.imported.nix_bingrep import nix_bingrep
@@ -5358,6 +5364,7 @@ from sods_packages.imported.nix_bip import nix_bip
 from sods_packages.imported.nix_bip32 import nix_bip32
 from sods_packages.imported.nix_biplanes_revival import nix_biplanes_revival
 from sods_packages.imported.nix_bird import nix_bird
+from sods_packages.imported.nix_bird_exporter import nix_bird_exporter
 from sods_packages.imported.nix_bird_lg import nix_bird_lg
 from sods_packages.imported.nix_birdfont import nix_birdfont
 from sods_packages.imported.nix_birdtray import nix_birdtray
@@ -5377,6 +5384,7 @@ from sods_packages.imported.nix_bitbox02 import nix_bitbox02
 from sods_packages.imported.nix_bitbucket_cli import nix_bitbucket_cli
 from sods_packages.imported.nix_bitcoin import nix_bitcoin
 from sods_packages.imported.nix_bitcoin_knots import nix_bitcoin_knots
+from sods_packages.imported.nix_bitcoin_prometheus_exporter import nix_bitcoin_prometheus_exporter
 from sods_packages.imported.nix_bitcoind import nix_bitcoind
 from sods_packages.imported.nix_bitcoind_knots import nix_bitcoind_knots
 from sods_packages.imported.nix_bitcomet import nix_bitcomet
@@ -5423,6 +5431,7 @@ from sods_packages.imported.nix_black import nix_black
 from sods_packages.imported.nix_black_hole_solver import nix_black_hole_solver
 from sods_packages.imported.nix_black_macchiato import nix_black_macchiato
 from sods_packages.imported.nix_blackbox_terminal import nix_blackbox_terminal
+from sods_packages.imported.nix_blackbox_exporter import nix_blackbox_exporter
 from sods_packages.imported.nix_blackchocobo import nix_blackchocobo
 from sods_packages.imported.nix_blacken_docs import nix_blacken_docs
 from sods_packages.imported.nix_blackfire import nix_blackfire
@@ -6888,6 +6897,7 @@ from sods_packages.imported.nix_cloudflare_cli import nix_cloudflare_cli
 from sods_packages.imported.nix_cloudflare_ddns import nix_cloudflare_ddns
 from sods_packages.imported.nix_cloudflare_dynamic_dns import nix_cloudflare_dynamic_dns
 from sods_packages.imported.nix_cloudflare_dyndns import nix_cloudflare_dyndns
+from sods_packages.imported.nix_cloudflare_exporter import nix_cloudflare_exporter
 from sods_packages.imported.nix_cloudflare_speed_cli import nix_cloudflare_speed_cli
 from sods_packages.imported.nix_cloudflare_utils import nix_cloudflare_utils
 from sods_packages.imported.nix_cloudflare_warp import nix_cloudflare_warp
@@ -7102,6 +7112,7 @@ from sods_packages.imported.nix_collada_dom import nix_collada_dom
 from sods_packages.imported.nix_collapseos_cvm import nix_collapseos_cvm
 from sods_packages.imported.nix_collectd import nix_collectd
 from sods_packages.imported.nix_collectd_data import nix_collectd_data
+from sods_packages.imported.nix_collectd_exporter import nix_collectd_exporter
 from sods_packages.imported.nix_collectl import nix_collectl
 from sods_packages.imported.nix_collector import nix_collector
 from sods_packages.imported.nix_colloid_cursors import nix_colloid_cursors
@@ -7291,6 +7302,7 @@ from sods_packages.imported.nix_construo import nix_construo
 from sods_packages.imported.nix_consul import nix_consul
 from sods_packages.imported.nix_consul_alerts import nix_consul_alerts
 from sods_packages.imported.nix_consul_template import nix_consul_template
+from sods_packages.imported.nix_consul_exporter import nix_consul_exporter
 from sods_packages.imported.nix_contact import nix_contact
 from sods_packages.imported.nix_container_structure_test import nix_container_structure_test
 from sods_packages.imported.nix_container2wasm import nix_container2wasm
@@ -8072,6 +8084,7 @@ from sods_packages.imported.nix_dcadec import nix_dcadec
 from sods_packages.imported.nix_dcap import nix_dcap
 from sods_packages.imported.nix_dcfldd import nix_dcfldd
 from sods_packages.imported.nix_dcgm import nix_dcgm
+from sods_packages.imported.nix_dcgm_exporter import nix_dcgm_exporter
 from sods_packages.imported.nix_dclock import nix_dclock
 from sods_packages.imported.nix_dclxvi import nix_dclxvi
 from sods_packages.imported.nix_dcm2niix import nix_dcm2niix
@@ -8206,6 +8219,7 @@ from sods_packages.imported.nix_deltachat_desktop import nix_deltachat_desktop
 from sods_packages.imported.nix_deltachat_repl import nix_deltachat_repl
 from sods_packages.imported.nix_deltachat_rpc_server import nix_deltachat_rpc_server
 from sods_packages.imported.nix_deltachat_tauri import nix_deltachat_tauri
+from sods_packages.imported.nix_deluge_exporter import nix_deluge_exporter
 from sods_packages.imported.nix_deluge_gtk import nix_deluge_gtk
 from sods_packages.imported.nix_deluged import nix_deluged
 from sods_packages.imported.nix_delve import nix_delve
@@ -8607,6 +8621,7 @@ from sods_packages.imported.nix_dnslib import nix_dnslib
 from sods_packages.imported.nix_dnslookup import nix_dnslookup
 from sods_packages.imported.nix_dnsmap import nix_dnsmap
 from sods_packages.imported.nix_dnsmasq import nix_dnsmasq
+from sods_packages.imported.nix_dnsmasq_exporter import nix_dnsmasq_exporter
 from sods_packages.imported.nix_dnsmonster import nix_dnsmonster
 from sods_packages.imported.nix_dnspeep import nix_dnspeep
 from sods_packages.imported.nix_dnsperf import nix_dnsperf
@@ -8719,6 +8734,7 @@ from sods_packages.imported.nix_dolphin_emu import nix_dolphin_emu
 from sods_packages.imported.nix_dolphin_emu_primehack import nix_dolphin_emu_primehack
 from sods_packages.imported.nix_dolt import nix_dolt
 from sods_packages.imported.nix_domain_check import nix_domain_check
+from sods_packages.imported.nix_domain_exporter import nix_domain_exporter
 from sods_packages.imported.nix_domain_local_await import nix_domain_local_await
 from sods_packages.imported.nix_domain_name import nix_domain_name
 from sods_packages.imported.nix_domain_shims import nix_domain_shims
@@ -9220,6 +9236,7 @@ from sods_packages.imported.nix_elasticmq_server import nix_elasticmq_server
 from sods_packages.imported.nix_elasticsearch import nix_elasticsearch
 from sods_packages.imported.nix_elasticsearch_8_19_3 import nix_elasticsearch_8_19_3
 from sods_packages.imported.nix_elasticsearch_curator import nix_elasticsearch_curator
+from sods_packages.imported.nix_elasticsearch_exporter import nix_elasticsearch_exporter
 from sods_packages.imported.nix_elastix import nix_elastix
 from sods_packages.imported.nix_electricsheep import nix_electricsheep
 from sods_packages.imported.nix_electron import nix_electron
@@ -21968,10 +21985,16 @@ from sods_packages.imported.nix_projectm import nix_projectm
 from sods_packages.imported.nix_projectm_sdl_cpp import nix_projectm_sdl_cpp
 from sods_packages.imported.nix_proksi import nix_proksi
 from sods_packages.imported.nix_prom2json import nix_prom2json
+from sods_packages.imported.nix_prometheus import nix_prometheus
+from sods_packages.imported.nix_prometheus_aruba_exporter import nix_prometheus_aruba_exporter
+from sods_packages.imported.nix_prometheus_borgmatic_exporter import nix_prometheus_borgmatic_exporter
+from sods_packages.imported.nix_prometheus_chrony_exporter import nix_prometheus_chrony_exporter
 from sods_packages.imported.nix_prometheus_client import nix_prometheus_client
 from sods_packages.imported.nix_prometheus_client_1_1_2 import nix_prometheus_client_1_1_2
 from sods_packages.imported.nix_prometheus_cpp import nix_prometheus_cpp
 from sods_packages.imported.nix_prometheus_cpp_lite import nix_prometheus_cpp_lite
+from sods_packages.imported.nix_prometheus_dnssec_exporter import nix_prometheus_dnssec_exporter
+from sods_packages.imported.nix_prometheus_ebpf_exporter import nix_prometheus_ebpf_exporter
 from sods_packages.imported.nix_prometheus_metrics_ghc import nix_prometheus_metrics_ghc
 from sods_packages.imported.nix_prometheus_net import nix_prometheus_net
 from sods_packages.imported.nix_prometheus_net_3_1_2 import nix_prometheus_net_3_1_2
@@ -22270,6 +22293,7 @@ from sods_packages.imported.nix_python import nix_python
 from sods_packages.imported.nix_python_augeas import nix_python_augeas
 from sods_packages.imported.nix_python_barbicanclient import nix_python_barbicanclient
 from sods_packages.imported.nix_python_bidi import nix_python_bidi
+from sods_packages.imported.nix_python_bitcoinlib import nix_python_bitcoinlib
 from sods_packages.imported.nix_python_crontab import nix_python_crontab
 from sods_packages.imported.nix_python_daemon import nix_python_daemon
 from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
@@ -22580,6 +22604,7 @@ from sods_packages.imported.nix_riemann_c_client import nix_riemann_c_client
 from sods_packages.imported.nix_rinutils import nix_rinutils
 from sods_packages.imported.nix_rio import nix_rio
 from sods_packages.imported.nix_ripgrep import nix_ripgrep
+from sods_packages.imported.nix_riprova import nix_riprova
 from sods_packages.imported.nix_rivet import nix_rivet
 from sods_packages.imported.nix_rix0rrr_BeaconLib import nix_rix0rrr_BeaconLib
 from sods_packages.imported.nix_rizin import nix_rizin
@@ -28147,6 +28172,7 @@ PACKAGES: Map[str, Package] = Map([
   ('alephone', nix_alephone),
   ('alerta', nix_alerta),
   ('alerta-server', nix_alerta_server),
+  ('alertmanager', nix_alertmanager),
   ('alertmanager-gotify-bridge', nix_alertmanager_gotify_bridge),
   ('alertmanager-irc-relay', nix_alertmanager_irc_relay),
   ('alertmanager-ntfy', nix_alertmanager_ntfy),
@@ -28457,6 +28483,7 @@ PACKAGES: Map[str, Package] = Map([
   ('apc-temp-fetch', nix_apc_temp_fetch),
   ('apcpp', nix_apcpp),
   ('apcupsd', nix_apcupsd),
+  ('apcupsd-exporter', nix_apcupsd_exporter),
   ('ape', nix_ape),
   ('ape-clex', nix_ape_clex),
   ('aperture', nix_aperture),
@@ -28691,6 +28718,7 @@ PACKAGES: Map[str, Package] = Map([
   ('artalk', nix_artalk),
   ('artem', nix_artem),
   ('arti', nix_arti),
+  ('artifactory_exporter', nix_artifactory_exporter),
   ('artim-dark', nix_artim_dark),
   ('artisan', nix_artisan),
   ('artix-games-launcher', nix_artix_games_launcher),
@@ -28844,6 +28872,7 @@ PACKAGES: Map[str, Package] = Map([
   ('atkmm', nix_atkmm),
   ('atlantis', nix_atlantis),
   ('atlas', nix_atlas),
+  ('atlas-exporter', nix_atlas_exporter),
   ('atlas-file-manager', nix_atlas_file_manager),
   ('atlassian-plugin-sdk', nix_atlassian_plugin_sdk),
   ('atlauncher', nix_atlauncher),
@@ -29040,6 +29069,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aws-nuke', nix_aws_nuke),
   ('aws-ofi-nccl', nix_aws_ofi_nccl),
   ('aws-rotate-key', nix_aws_rotate_key),
+  ('aws-s3-exporter', nix_aws_s3_exporter),
   ('aws-sam-cli', nix_aws_sam_cli),
   ('aws-sdk-cpp', nix_aws_sdk_cpp),
   ('aws-signing-helper', nix_aws_signing_helper),
@@ -29496,6 +29526,7 @@ PACKAGES: Map[str, Package] = Map([
   ('binaryornot', nix_binaryornot),
   ('binbloom', nix_binbloom),
   ('bind', nix_bind),
+  ('bind_exporter', nix_bind_exporter),
   ('bindfs', nix_bindfs),
   ('bingo', nix_bingo),
   ('bingrep', nix_bingrep),
@@ -29520,6 +29551,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bip32', nix_bip32),
   ('biplanes-revival', nix_biplanes_revival),
   ('bird', nix_bird),
+  ('bird-exporter', nix_bird_exporter),
   ('bird-lg', nix_bird_lg),
   ('birdfont', nix_birdfont),
   ('birdtray', nix_birdtray),
@@ -29539,6 +29571,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bitbucket-cli', nix_bitbucket_cli),
   ('bitcoin', nix_bitcoin),
   ('bitcoin-knots', nix_bitcoin_knots),
+  ('bitcoin-prometheus-exporter', nix_bitcoin_prometheus_exporter),
   ('bitcoind', nix_bitcoind),
   ('bitcoind-knots', nix_bitcoind_knots),
   ('bitcomet', nix_bitcomet),
@@ -29585,6 +29618,7 @@ PACKAGES: Map[str, Package] = Map([
   ('black-hole-solver', nix_black_hole_solver),
   ('black-macchiato', nix_black_macchiato),
   ('blackbox-terminal', nix_blackbox_terminal),
+  ('blackbox_exporter', nix_blackbox_exporter),
   ('blackchocobo', nix_blackchocobo),
   ('blacken-docs', nix_blacken_docs),
   ('blackfire', nix_blackfire),
@@ -31050,6 +31084,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cloudflare-ddns', nix_cloudflare_ddns),
   ('cloudflare-dynamic-dns', nix_cloudflare_dynamic_dns),
   ('cloudflare-dyndns', nix_cloudflare_dyndns),
+  ('cloudflare-exporter', nix_cloudflare_exporter),
   ('cloudflare-speed-cli', nix_cloudflare_speed_cli),
   ('cloudflare-utils', nix_cloudflare_utils),
   ('cloudflare-warp', nix_cloudflare_warp),
@@ -31264,6 +31299,7 @@ PACKAGES: Map[str, Package] = Map([
   ('collapseos-cvm', nix_collapseos_cvm),
   ('collectd', nix_collectd),
   ('collectd-data', nix_collectd_data),
+  ('collectd-exporter', nix_collectd_exporter),
   ('collectl', nix_collectl),
   ('collector', nix_collector),
   ('colloid-cursors', nix_colloid_cursors),
@@ -31453,6 +31489,7 @@ PACKAGES: Map[str, Package] = Map([
   ('consul', nix_consul),
   ('consul-alerts', nix_consul_alerts),
   ('consul-template', nix_consul_template),
+  ('consul_exporter', nix_consul_exporter),
   ('contact', nix_contact),
   ('container-structure-test', nix_container_structure_test),
   ('container2wasm', nix_container2wasm),
@@ -32234,6 +32271,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dcap', nix_dcap),
   ('dcfldd', nix_dcfldd),
   ('dcgm', nix_dcgm),
+  ('dcgm-exporter', nix_dcgm_exporter),
   ('dclock', nix_dclock),
   ('dclxvi', nix_dclxvi),
   ('dcm2niix', nix_dcm2niix),
@@ -32368,6 +32406,7 @@ PACKAGES: Map[str, Package] = Map([
   ('deltachat-repl', nix_deltachat_repl),
   ('deltachat-rpc-server', nix_deltachat_rpc_server),
   ('deltachat-tauri', nix_deltachat_tauri),
+  ('deluge-exporter', nix_deluge_exporter),
   ('deluge-gtk', nix_deluge_gtk),
   ('deluged', nix_deluged),
   ('delve', nix_delve),
@@ -32769,6 +32808,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dnslookup', nix_dnslookup),
   ('dnsmap', nix_dnsmap),
   ('dnsmasq', nix_dnsmasq),
+  ('dnsmasq_exporter', nix_dnsmasq_exporter),
   ('dnsmonster', nix_dnsmonster),
   ('dnspeep', nix_dnspeep),
   ('dnsperf', nix_dnsperf),
@@ -32881,6 +32921,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dolphin-emu-primehack', nix_dolphin_emu_primehack),
   ('dolt', nix_dolt),
   ('domain-check', nix_domain_check),
+  ('domain-exporter', nix_domain_exporter),
   ('domain-local-await', nix_domain_local_await),
   ('domain-name', nix_domain_name),
   ('domain_shims', nix_domain_shims),
@@ -33382,6 +33423,7 @@ PACKAGES: Map[str, Package] = Map([
   ('elasticsearch', nix_elasticsearch),
   ('elasticsearch-8.19.3', nix_elasticsearch_8_19_3),
   ('elasticsearch-curator', nix_elasticsearch_curator),
+  ('elasticsearch_exporter', nix_elasticsearch_exporter),
   ('elastix', nix_elastix),
   ('electricsheep', nix_electricsheep),
   ('electron', nix_electron),
@@ -46130,10 +46172,16 @@ PACKAGES: Map[str, Package] = Map([
   ('projectm-sdl-cpp', nix_projectm_sdl_cpp),
   ('proksi', nix_proksi),
   ('prom2json', nix_prom2json),
+  ('prometheus', nix_prometheus),
+  ('prometheus-aruba-exporter', nix_prometheus_aruba_exporter),
+  ('prometheus-borgmatic-exporter', nix_prometheus_borgmatic_exporter),
+  ('prometheus-chrony-exporter', nix_prometheus_chrony_exporter),
   ('prometheus-client', nix_prometheus_client),
   ('prometheus-client-1.1.2', nix_prometheus_client_1_1_2),
   ('prometheus-cpp', nix_prometheus_cpp),
   ('prometheus-cpp-lite', nix_prometheus_cpp_lite),
+  ('prometheus-dnssec-exporter', nix_prometheus_dnssec_exporter),
+  ('prometheus-ebpf-exporter', nix_prometheus_ebpf_exporter),
   ('prometheus-metrics-ghc', nix_prometheus_metrics_ghc),
   ('prometheus-net', nix_prometheus_net),
   ('prometheus-net-3.1.2', nix_prometheus_net_3_1_2),
@@ -46432,6 +46480,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-augeas', nix_python_augeas),
   ('python-barbicanclient', nix_python_barbicanclient),
   ('python-bidi', nix_python_bidi),
+  ('python-bitcoinlib', nix_python_bitcoinlib),
   ('python-crontab', nix_python_crontab),
   ('python-daemon', nix_python_daemon),
   ('python-dateutil', nix_python_dateutil),
@@ -46742,6 +46791,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rinutils', nix_rinutils),
   ('rio', nix_rio),
   ('ripgrep', nix_ripgrep),
+  ('riprova', nix_riprova),
   ('rivet', nix_rivet),
   ('rix0rrr.BeaconLib', nix_rix0rrr_BeaconLib),
   ('rizin', nix_rizin),
