@@ -20434,10 +20434,30 @@ from sods_packages.imported.nix_paper_icon_theme import nix_paper_icon_theme
 from sods_packages.imported.nix_paper_mono import nix_paper_mono
 from sods_packages.imported.nix_paperjam import nix_paperjam
 from sods_packages.imported.nix_paperkey import nix_paperkey
+from sods_packages.imported.nix_paperless_asn_qr_codes import nix_paperless_asn_qr_codes
+from sods_packages.imported.nix_paperless_ngx import nix_paperless_ngx
+from sods_packages.imported.nix_paperlib import nix_paperlib
+from sods_packages.imported.nix_paperlike_go import nix_paperlike_go
+from sods_packages.imported.nix_papermc import nix_papermc
+from sods_packages.imported.nix_papers import nix_papers
+from sods_packages.imported.nix_paperview import nix_paperview
+from sods_packages.imported.nix_paperwork import nix_paperwork
+from sods_packages.imported.nix_papi import nix_papi
+from sods_packages.imported.nix_papilo import nix_papilo
 from sods_packages.imported.nix_papirus_folders import nix_papirus_folders
 from sods_packages.imported.nix_papirus_icon_theme import nix_papirus_icon_theme
+from sods_packages.imported.nix_papirus_maia_icon_theme import nix_papirus_maia_icon_theme
+from sods_packages.imported.nix_papirus_nord import nix_papirus_nord
+from sods_packages.imported.nix_papis import nix_papis
 from sods_packages.imported.nix_pappl import nix_pappl
+from sods_packages.imported.nix_papra import nix_papra
+from sods_packages.imported.nix_paprefs import nix_paprefs
+from sods_packages.imported.nix_paps import nix_paps
+from sods_packages.imported.nix_paq import nix_paq
+from sods_packages.imported.nix_par import nix_par
+from sods_packages.imported.nix_par_lang import nix_par_lang
 from sods_packages.imported.nix_par2cmdline import nix_par2cmdline
+from sods_packages.imported.nix_par2cmdline_turbo import nix_par2cmdline_turbo
 from sods_packages.imported.nix_parallel import nix_parallel
 from sods_packages.imported.nix_parallel_20261022 import nix_parallel_20261022
 from sods_packages.imported.nix_parallel_hashmap import nix_parallel_hashmap
@@ -43364,10 +43384,30 @@ PACKAGES: Map[str, Package] = Map([
   ('paper-mono', nix_paper_mono),
   ('paperjam', nix_paperjam),
   ('paperkey', nix_paperkey),
+  ('paperless-asn-qr-codes', nix_paperless_asn_qr_codes),
+  ('paperless-ngx', nix_paperless_ngx),
+  ('paperlib', nix_paperlib),
+  ('paperlike-go', nix_paperlike_go),
+  ('papermc', nix_papermc),
+  ('papers', nix_papers),
+  ('paperview', nix_paperview),
+  ('paperwork', nix_paperwork),
+  ('papi', nix_papi),
+  ('papilo', nix_papilo),
   ('papirus-folders', nix_papirus_folders),
   ('papirus-icon-theme', nix_papirus_icon_theme),
+  ('papirus-maia-icon-theme', nix_papirus_maia_icon_theme),
+  ('papirus-nord', nix_papirus_nord),
+  ('papis', nix_papis),
   ('pappl', nix_pappl),
+  ('papra', nix_papra),
+  ('paprefs', nix_paprefs),
+  ('paps', nix_paps),
+  ('paq', nix_paq),
+  ('par', nix_par),
+  ('par-lang', nix_par_lang),
   ('par2cmdline', nix_par2cmdline),
+  ('par2cmdline-turbo', nix_par2cmdline_turbo),
   ('parallel', nix_parallel),
   ('parallel-20261022', nix_parallel_20261022),
   ('parallel-hashmap', nix_parallel_hashmap),
