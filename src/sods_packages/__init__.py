@@ -20652,10 +20652,30 @@ from sods_packages.imported.nix_pcre_heavy import nix_pcre_heavy
 from sods_packages.imported.nix_pcre_light import nix_pcre_light
 from sods_packages.imported.nix_pcre2 import nix_pcre2
 from sods_packages.imported.nix_pcre2_8_0_4 import nix_pcre2_8_0_4
+from sods_packages.imported.nix_pcsc_cyberjack import nix_pcsc_cyberjack
+from sods_packages.imported.nix_pcsc_safenet import nix_pcsc_safenet
+from sods_packages.imported.nix_pcsc_scm_scl import nix_pcsc_scm_scl
+from sods_packages.imported.nix_pcsc_tools import nix_pcsc_tools
 from sods_packages.imported.nix_pcsclite import nix_pcsclite
+from sods_packages.imported.nix_pcsclite_with_polkit import nix_pcsclite_with_polkit
+from sods_packages.imported.nix_pcstat import nix_pcstat
+from sods_packages.imported.nix_pcsx2 import nix_pcsx2
+from sods_packages.imported.nix_pd_else import nix_pd_else
 from sods_packages.imported.nix_pdal import nix_pdal
+from sods_packages.imported.nix_pdb2pqr import nix_pdb2pqr
+from sods_packages.imported.nix_pdd import nix_pdd
+from sods_packages.imported.nix_pdepend import nix_pdepend
 from sods_packages.imported.nix_pdf_cli import nix_pdf_cli
+from sods_packages.imported.nix_pdf_mcp import nix_pdf_mcp
+from sods_packages.imported.nix_pdf_oxide import nix_pdf_oxide
+from sods_packages.imported.nix_pdf_parser import nix_pdf_parser
+from sods_packages.imported.nix_pdf_sign import nix_pdf_sign
+from sods_packages.imported.nix_pdf2odt_unresholved import nix_pdf2odt_unresholved
 from sods_packages.imported.nix_pdf2svg import nix_pdf2svg
+from sods_packages.imported.nix_pdf4qt import nix_pdf4qt
+from sods_packages.imported.nix_pdfalyzer import nix_pdfalyzer
+from sods_packages.imported.nix_pdfannots import nix_pdfannots
+from sods_packages.imported.nix_pdfannots2json import nix_pdfannots2json
 from sods_packages.imported.nix_pdfrw import nix_pdfrw
 from sods_packages.imported.nix_pdm_backend import nix_pdm_backend
 from sods_packages.imported.nix_pds import nix_pds
@@ -21445,6 +21465,7 @@ from sods_packages.imported.nix_rapidcheck import nix_rapidcheck
 from sods_packages.imported.nix_rapidfuzz import nix_rapidfuzz
 from sods_packages.imported.nix_rapidfuzz_cpp import nix_rapidfuzz_cpp
 from sods_packages.imported.nix_rapidjson import nix_rapidjson
+from sods_packages.imported.nix_rapidyaml import nix_rapidyaml
 from sods_packages.imported.nix_raptor2 import nix_raptor2
 from sods_packages.imported.nix_rarfile import nix_rarfile
 from sods_packages.imported.nix_raspberrypi_dtbs import nix_raspberrypi_dtbs
@@ -43740,10 +43761,30 @@ PACKAGES: Map[str, Package] = Map([
   ('pcre-light', nix_pcre_light),
   ('pcre2', nix_pcre2),
   ('pcre2-8.0.4', nix_pcre2_8_0_4),
+  ('pcsc-cyberjack', nix_pcsc_cyberjack),
+  ('pcsc-safenet', nix_pcsc_safenet),
+  ('pcsc-scm-scl', nix_pcsc_scm_scl),
+  ('pcsc-tools', nix_pcsc_tools),
   ('pcsclite', nix_pcsclite),
+  ('pcsclite-with-polkit', nix_pcsclite_with_polkit),
+  ('pcstat', nix_pcstat),
+  ('pcsx2', nix_pcsx2),
+  ('pd-else', nix_pd_else),
   ('pdal', nix_pdal),
+  ('pdb2pqr', nix_pdb2pqr),
+  ('pdd', nix_pdd),
+  ('pdepend', nix_pdepend),
   ('pdf-cli', nix_pdf_cli),
+  ('pdf-mcp', nix_pdf_mcp),
+  ('pdf-oxide', nix_pdf_oxide),
+  ('pdf-parser', nix_pdf_parser),
+  ('pdf-sign', nix_pdf_sign),
+  ('pdf2odt-unresholved', nix_pdf2odt_unresholved),
   ('pdf2svg', nix_pdf2svg),
+  ('pdf4qt', nix_pdf4qt),
+  ('pdfalyzer', nix_pdfalyzer),
+  ('pdfannots', nix_pdfannots),
+  ('pdfannots2json', nix_pdfannots2json),
   ('pdfrw', nix_pdfrw),
   ('pdm-backend', nix_pdm_backend),
   ('pds', nix_pds),
@@ -44533,6 +44574,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rapidfuzz', nix_rapidfuzz),
   ('rapidfuzz-cpp', nix_rapidfuzz_cpp),
   ('rapidjson', nix_rapidjson),
+  ('rapidyaml', nix_rapidyaml),
   ('raptor2', nix_raptor2),
   ('rarfile', nix_rarfile),
   ('raspberrypi-dtbs', nix_raspberrypi_dtbs),
