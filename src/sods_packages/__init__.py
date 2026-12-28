@@ -7015,6 +7015,7 @@ from sods_packages.imported.nix_crimson import nix_crimson
 from sods_packages.imported.nix_crimson_pro import nix_crimson_pro
 from sods_packages.imported.nix_crip import nix_crip
 from sods_packages.imported.nix_crispy_doom import nix_crispy_doom
+from sods_packages.imported.nix_critcl import nix_critcl
 from sods_packages.imported.nix_critcmp import nix_critcmp
 from sods_packages.imported.nix_criterion import nix_criterion
 from sods_packages.imported.nix_criterion_1_6_5_0 import nix_criterion_1_6_5_0
@@ -17904,10 +17905,34 @@ from sods_packages.imported.nix_n8n_nodes_carbonejs import nix_n8n_nodes_carbone
 from sods_packages.imported.nix_n8n_nodes_evolution_api import nix_n8n_nodes_evolution_api
 from sods_packages.imported.nix_n8n_task_runner_launcher import nix_n8n_task_runner_launcher
 from sods_packages.imported.nix_n98_magerun2 import nix_n98_magerun2
+from sods_packages.imported.nix_naabu import nix_naabu
+from sods_packages.imported.nix_nab import nix_nab
+from sods_packages.imported.nix_nabi import nix_nabi
+from sods_packages.imported.nix_nacelle import nix_nacelle
+from sods_packages.imported.nix_naev import nix_naev
+from sods_packages.imported.nix_nafees import nix_nafees
+from sods_packages.imported.nix_nagelfar import nix_nagelfar
+from sods_packages.imported.nix_nagios import nix_nagios
+from sods_packages.imported.nix_nagstamon import nix_nagstamon
+from sods_packages.imported.nix_nahid_fonts import nix_nahid_fonts
+from sods_packages.imported.nix_nail_parquet import nix_nail_parquet
+from sods_packages.imported.nix_naja import nix_naja
+from sods_packages.imported.nix_nak import nix_nak
+from sods_packages.imported.nix_nakama import nix_nakama
+from sods_packages.imported.nix_nali import nix_nali
+from sods_packages.imported.nix_nam_shub_of_enki import nix_nam_shub_of_enki
+from sods_packages.imported.nix_namaka import nix_namaka
 from sods_packages.imported.nix_name_that_hash import nix_name_that_hash
+from sods_packages.imported.nix_namecoind import nix_namecoind
 from sods_packages.imported.nix_namespace_autoclean import nix_namespace_autoclean
 from sods_packages.imported.nix_namespace_clean import nix_namespace_clean
+from sods_packages.imported.nix_namespace_cli import nix_namespace_cli
+from sods_packages.imported.nix_namespaced_openvpn import nix_namespaced_openvpn
+from sods_packages.imported.nix_nano import nix_nano
+from sods_packages.imported.nix_nano_syntax_highlighting import nix_nano_syntax_highlighting
+from sods_packages.imported.nix_nano_wallet import nix_nano_wallet
 from sods_packages.imported.nix_nanoarrow import nix_nanoarrow
+from sods_packages.imported.nix_nanobench import nix_nanobench
 from sods_packages.imported.nix_nanobind import nix_nanobind
 from sods_packages.imported.nix_nanodbc import nix_nanodbc
 from sods_packages.imported.nix_nanoemoji import nix_nanoemoji
@@ -18279,6 +18304,7 @@ from sods_packages.imported.nix_opentype_sanitizer import nix_opentype_sanitizer
 from sods_packages.imported.nix_openusd import nix_openusd
 from sods_packages.imported.nix_openvdb import nix_openvdb
 from sods_packages.imported.nix_openvino import nix_openvino
+from sods_packages.imported.nix_openvpn import nix_openvpn
 from sods_packages.imported.nix_openvr import nix_openvr
 from sods_packages.imported.nix_openxr_loader import nix_openxr_loader
 from sods_packages.imported.nix_operational import nix_operational
@@ -18439,6 +18465,7 @@ from sods_packages.imported.nix_petsc import nix_petsc
 from sods_packages.imported.nix_pexpect import nix_pexpect
 from sods_packages.imported.nix_pg8000 import nix_pg8000
 from sods_packages.imported.nix_pgm_index import nix_pgm_index
+from sods_packages.imported.nix_pgpgpg import nix_pgpgpg
 from sods_packages.imported.nix_pgpy import nix_pgpy
 from sods_packages.imported.nix_phodav import nix_phodav
 from sods_packages.imported.nix_phonenumbers import nix_phonenumbers
@@ -19856,6 +19883,7 @@ from sods_packages.imported.nix_tblite import nix_tblite
 from sods_packages.imported.nix_tcb import nix_tcb
 from sods_packages.imported.nix_tcl import nix_tcl
 from sods_packages.imported.nix_tclap import nix_tclap
+from sods_packages.imported.nix_tcllib import nix_tcllib
 from sods_packages.imported.nix_tclx import nix_tclx
 from sods_packages.imported.nix_tcp_wrappers import nix_tcp_wrappers
 from sods_packages.imported.nix_tcpdump import nix_tcpdump
@@ -27654,6 +27682,7 @@ PACKAGES: Map[str, Package] = Map([
   ('crimson-pro', nix_crimson_pro),
   ('crip', nix_crip),
   ('crispy-doom', nix_crispy_doom),
+  ('critcl', nix_critcl),
   ('critcmp', nix_critcmp),
   ('criterion', nix_criterion),
   ('criterion-1.6.5.0', nix_criterion_1_6_5_0),
@@ -38543,10 +38572,34 @@ PACKAGES: Map[str, Package] = Map([
   ('n8n-nodes-evolution-api', nix_n8n_nodes_evolution_api),
   ('n8n-task-runner-launcher', nix_n8n_task_runner_launcher),
   ('n98-magerun2', nix_n98_magerun2),
+  ('naabu', nix_naabu),
+  ('nab', nix_nab),
+  ('nabi', nix_nabi),
+  ('nacelle', nix_nacelle),
+  ('naev', nix_naev),
+  ('nafees', nix_nafees),
+  ('nagelfar', nix_nagelfar),
+  ('nagios', nix_nagios),
+  ('nagstamon', nix_nagstamon),
+  ('nahid-fonts', nix_nahid_fonts),
+  ('nail-parquet', nix_nail_parquet),
+  ('naja', nix_naja),
+  ('nak', nix_nak),
+  ('nakama', nix_nakama),
+  ('nali', nix_nali),
+  ('nam-shub-of-enki', nix_nam_shub_of_enki),
+  ('namaka', nix_namaka),
   ('name-that-hash', nix_name_that_hash),
+  ('namecoind', nix_namecoind),
   ('namespace-autoclean', nix_namespace_autoclean),
   ('namespace-clean', nix_namespace_clean),
+  ('namespace-cli', nix_namespace_cli),
+  ('namespaced-openvpn', nix_namespaced_openvpn),
+  ('nano', nix_nano),
+  ('nano-syntax-highlighting', nix_nano_syntax_highlighting),
+  ('nano-wallet', nix_nano_wallet),
   ('nanoarrow', nix_nanoarrow),
+  ('nanobench', nix_nanobench),
   ('nanobind', nix_nanobind),
   ('nanodbc', nix_nanodbc),
   ('nanoemoji', nix_nanoemoji),
@@ -38918,6 +38971,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openusd', nix_openusd),
   ('openvdb', nix_openvdb),
   ('openvino', nix_openvino),
+  ('openvpn', nix_openvpn),
   ('openvr', nix_openvr),
   ('openxr-loader', nix_openxr_loader),
   ('operational', nix_operational),
@@ -39078,6 +39132,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pexpect', nix_pexpect),
   ('pg8000', nix_pg8000),
   ('pgm-index', nix_pgm_index),
+  ('pgpgpg', nix_pgpgpg),
   ('pgpy', nix_pgpy),
   ('phodav', nix_phodav),
   ('phonenumbers', nix_phonenumbers),
@@ -40495,6 +40550,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tcb', nix_tcb),
   ('tcl', nix_tcl),
   ('tclap', nix_tclap),
+  ('tcllib', nix_tcllib),
   ('tclx', nix_tclx),
   ('tcp-wrappers', nix_tcp_wrappers),
   ('tcpdump', nix_tcpdump),
