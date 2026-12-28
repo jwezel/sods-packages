@@ -18822,7 +18822,26 @@ from sods_packages.imported.nix_npm_check_updates import nix_npm_check_updates
 from sods_packages.imported.nix_npm_groovy_lint import nix_npm_groovy_lint
 from sods_packages.imported.nix_npm_lockfile_fix import nix_npm_lockfile_fix
 from sods_packages.imported.nix_npq import nix_npq
+from sods_packages.imported.nix_nps import nix_nps
 from sods_packages.imported.nix_npth import nix_npth
+from sods_packages.imported.nix_npush import nix_npush
+from sods_packages.imported.nix_nq import nix_nq
+from sods_packages.imported.nix_nqc import nix_nqc
+from sods_packages.imported.nix_nqp import nix_nqp
+from sods_packages.imported.nix_nqptp import nix_nqptp
+from sods_packages.imported.nix_nray import nix_nray
+from sods_packages.imported.nix_nrf_udev import nix_nrf_udev
+from sods_packages.imported.nix_nrf5_sdk import nix_nrf5_sdk
+from sods_packages.imported.nix_nrg2iso import nix_nrg2iso
+from sods_packages.imported.nix_nrm import nix_nrm
+from sods_packages.imported.nix_nrr import nix_nrr
+from sods_packages.imported.nix_nrsc5 import nix_nrsc5
+from sods_packages.imported.nix_ns_3 import nix_ns_3
+from sods_packages.imported.nix_ns_usbloader import nix_ns_usbloader
+from sods_packages.imported.nix_nsc import nix_nsc
+from sods_packages.imported.nix_nsd import nix_nsd
+from sods_packages.imported.nix_nsdiff import nix_nsdiff
+from sods_packages.imported.nix_nsf_ordlista import nix_nsf_ordlista
 from sods_packages.imported.nix_nsgenbind import nix_nsgenbind
 from sods_packages.imported.nix_nspr import nix_nspr
 from sods_packages.imported.nix_nss import nix_nss
@@ -40355,7 +40374,26 @@ PACKAGES: Map[str, Package] = Map([
   ('npm-groovy-lint', nix_npm_groovy_lint),
   ('npm-lockfile-fix', nix_npm_lockfile_fix),
   ('npq', nix_npq),
+  ('nps', nix_nps),
   ('npth', nix_npth),
+  ('npush', nix_npush),
+  ('nq', nix_nq),
+  ('nqc', nix_nqc),
+  ('nqp', nix_nqp),
+  ('nqptp', nix_nqptp),
+  ('nray', nix_nray),
+  ('nrf-udev', nix_nrf_udev),
+  ('nrf5-sdk', nix_nrf5_sdk),
+  ('nrg2iso', nix_nrg2iso),
+  ('nrm', nix_nrm),
+  ('nrr', nix_nrr),
+  ('nrsc5', nix_nrsc5),
+  ('ns-3', nix_ns_3),
+  ('ns-usbloader', nix_ns_usbloader),
+  ('nsc', nix_nsc),
+  ('nsd', nix_nsd),
+  ('nsdiff', nix_nsdiff),
+  ('nsf-ordlista', nix_nsf_ordlista),
   ('nsgenbind', nix_nsgenbind),
   ('nspr', nix_nspr),
   ('nss', nix_nss),
