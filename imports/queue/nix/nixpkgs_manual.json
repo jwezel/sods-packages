@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "nixpkgs-manual",
   "error": "nixpkgs-manual: missing source metadata",
+  "last_triage_at": "2026-12-28T13:43:53Z",
+  "last_triage_error": "nixpkgs-manual builds the Nixpkgs manual from a filtered in-tree local doc tree (lib.cleanSourceWith with src = ../.), not a fetchable source; the importer now classifies lib.cleanSourceWith local sources as source-unavailable",
   "metadata": {
     "attr": "nixpkgs-manual",
     "availableOnHost": true,
@@ -47,5 +50,5 @@
     "version": "27.05"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "source-unavailable"
 }
