@@ -1526,6 +1526,7 @@ from sods_packages.imported.nix_Microsoft_Extensions_Logging_8_0_0 import nix_Mi
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_8_0_1 import nix_Microsoft_Extensions_Logging_8_0_1
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_9_0_0 import nix_Microsoft_Extensions_Logging_9_0_0
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_Abstractions import nix_Microsoft_Extensions_Logging_Abstractions
+from sods_packages.imported.nix_Microsoft_Extensions_Logging_Abstractions_1_0_0 import nix_Microsoft_Extensions_Logging_Abstractions_1_0_0
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_Abstractions_10_0_0 import nix_Microsoft_Extensions_Logging_Abstractions_10_0_0
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_Abstractions_10_0_10 import nix_Microsoft_Extensions_Logging_Abstractions_10_0_10
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_Abstractions_10_0_11 import nix_Microsoft_Extensions_Logging_Abstractions_10_0_11
@@ -3749,6 +3750,7 @@ from sods_packages.imported.nix_antimony import nix_antimony
 from sods_packages.imported.nix_antiprism import nix_antiprism
 from sods_packages.imported.nix_antiword import nix_antiword
 from sods_packages.imported.nix_antlr import nix_antlr
+from sods_packages.imported.nix_antlr_2_7_7 import nix_antlr_2_7_7
 from sods_packages.imported.nix_antlr_runtime_cpp import nix_antlr_runtime_cpp
 from sods_packages.imported.nix_antlr_runtime_cpp_4_10_1 import nix_antlr_runtime_cpp_4_10_1
 from sods_packages.imported.nix_antlr_runtime_cpp_4_9_3 import nix_antlr_runtime_cpp_4_9_3
@@ -5077,6 +5079,7 @@ from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_boost_1_79_0 import nix_boost_1_79_0
 from sods_packages.imported.nix_boost_1_83_0 import nix_boost_1_83_0
 from sods_packages.imported.nix_boost_1_86_0 import nix_boost_1_86_0
+from sods_packages.imported.nix_boost_1_87_0 import nix_boost_1_87_0
 from sods_packages.imported.nix_boost_1_88_0 import nix_boost_1_88_0
 from sods_packages.imported.nix_boost_1_90_0 import nix_boost_1_90_0
 from sods_packages.imported.nix_boost_1_92_0 import nix_boost_1_92_0
@@ -5085,6 +5088,7 @@ from sods_packages.imported.nix_boost_build import nix_boost_build
 from sods_packages.imported.nix_boost_build_boost_1_79_0 import nix_boost_build_boost_1_79_0
 from sods_packages.imported.nix_boost_build_boost_1_83_0 import nix_boost_build_boost_1_83_0
 from sods_packages.imported.nix_boost_build_boost_1_86_0 import nix_boost_build_boost_1_86_0
+from sods_packages.imported.nix_boost_build_boost_1_87_0 import nix_boost_build_boost_1_87_0
 from sods_packages.imported.nix_boost_build_boost_1_88_0 import nix_boost_build_boost_1_88_0
 from sods_packages.imported.nix_boost_build_boost_1_90_0 import nix_boost_build_boost_1_90_0
 from sods_packages.imported.nix_boost_build_boost_1_92_0 import nix_boost_build_boost_1_92_0
@@ -18063,9 +18067,28 @@ from sods_packages.imported.nix_nbted import nix_nbted
 from sods_packages.imported.nix_nbtscan import nix_nbtscan
 from sods_packages.imported.nix_nbtscanner import nix_nbtscanner
 from sods_packages.imported.nix_nbutools import nix_nbutools
+from sods_packages.imported.nix_nbxplorer import nix_nbxplorer
 from sods_packages.imported.nix_nbytes import nix_nbytes
+from sods_packages.imported.nix_nc4nix import nix_nc4nix
+from sods_packages.imported.nix_ncbi_vdb import nix_ncbi_vdb
+from sods_packages.imported.nix_ncdc import nix_ncdc
+from sods_packages.imported.nix_ncdns import nix_ncdns
+from sods_packages.imported.nix_ncdu import nix_ncdu
+from sods_packages.imported.nix_ncftp import nix_ncftp
+from sods_packages.imported.nix_ncgopher import nix_ncgopher
+from sods_packages.imported.nix_nchat import nix_nchat
+from sods_packages.imported.nix_nchat_wmchat_libcgowm import nix_nchat_wmchat_libcgowm
+from sods_packages.imported.nix_ncmpc import nix_ncmpc
+from sods_packages.imported.nix_ncmpcpp import nix_ncmpcpp
+from sods_packages.imported.nix_ncnn import nix_ncnn
+from sods_packages.imported.nix_nco import nix_nco
 from sods_packages.imported.nix_ncompress import nix_ncompress
+from sods_packages.imported.nix_ncpamixer import nix_ncpamixer
+from sods_packages.imported.nix_ncps import nix_ncps
+from sods_packages.imported.nix_ncrack import nix_ncrack
+from sods_packages.imported.nix_ncspot import nix_ncspot
 from sods_packages.imported.nix_ncurses_abi5_compat import nix_ncurses_abi5_compat
+from sods_packages.imported.nix_ncview import nix_ncview
 from sods_packages.imported.nix_neat_interpolation import nix_neat_interpolation
 from sods_packages.imported.nix_neko import nix_neko
 from sods_packages.imported.nix_neon import nix_neon
@@ -18075,6 +18098,7 @@ from sods_packages.imported.nix_net_snmp import nix_net_snmp
 from sods_packages.imported.nix_net_tools import nix_net_tools
 from sods_packages.imported.nix_netaddr import nix_netaddr
 from sods_packages.imported.nix_netcdf import nix_netcdf
+from sods_packages.imported.nix_netcdf_cxx4 import nix_netcdf_cxx4
 from sods_packages.imported.nix_netcdf_mpi import nix_netcdf_mpi
 from sods_packages.imported.nix_netcdf4 import nix_netcdf4
 from sods_packages.imported.nix_netifaces import nix_netifaces
@@ -22309,6 +22333,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Extensions.Logging-8.0.1', nix_Microsoft_Extensions_Logging_8_0_1),
   ('Microsoft.Extensions.Logging-9.0.0', nix_Microsoft_Extensions_Logging_9_0_0),
   ('Microsoft.Extensions.Logging.Abstractions', nix_Microsoft_Extensions_Logging_Abstractions),
+  ('Microsoft.Extensions.Logging.Abstractions-1.0.0', nix_Microsoft_Extensions_Logging_Abstractions_1_0_0),
   ('Microsoft.Extensions.Logging.Abstractions-10.0.0', nix_Microsoft_Extensions_Logging_Abstractions_10_0_0),
   ('Microsoft.Extensions.Logging.Abstractions-10.0.10', nix_Microsoft_Extensions_Logging_Abstractions_10_0_10),
   ('Microsoft.Extensions.Logging.Abstractions-10.0.11', nix_Microsoft_Extensions_Logging_Abstractions_10_0_11),
@@ -24532,6 +24557,7 @@ PACKAGES: Map[str, Package] = Map([
   ('antiprism', nix_antiprism),
   ('antiword', nix_antiword),
   ('antlr', nix_antlr),
+  ('antlr-2.7.7', nix_antlr_2_7_7),
   ('antlr-runtime-cpp', nix_antlr_runtime_cpp),
   ('antlr-runtime-cpp-4.10.1', nix_antlr_runtime_cpp_4_10_1),
   ('antlr-runtime-cpp-4.9.3', nix_antlr_runtime_cpp_4_9_3),
@@ -25860,6 +25886,7 @@ PACKAGES: Map[str, Package] = Map([
   ('boost-1.79.0', nix_boost_1_79_0),
   ('boost-1.83.0', nix_boost_1_83_0),
   ('boost-1.86.0', nix_boost_1_86_0),
+  ('boost-1.87.0', nix_boost_1_87_0),
   ('boost-1.88.0', nix_boost_1_88_0),
   ('boost-1.90.0', nix_boost_1_90_0),
   ('boost-1.92.0', nix_boost_1_92_0),
@@ -25868,6 +25895,7 @@ PACKAGES: Map[str, Package] = Map([
   ('boost-build-boost-1.79.0', nix_boost_build_boost_1_79_0),
   ('boost-build-boost-1.83.0', nix_boost_build_boost_1_83_0),
   ('boost-build-boost-1.86.0', nix_boost_build_boost_1_86_0),
+  ('boost-build-boost-1.87.0', nix_boost_build_boost_1_87_0),
   ('boost-build-boost-1.88.0', nix_boost_build_boost_1_88_0),
   ('boost-build-boost-1.90.0', nix_boost_build_boost_1_90_0),
   ('boost-build-boost-1.92.0', nix_boost_build_boost_1_92_0),
@@ -38846,9 +38874,28 @@ PACKAGES: Map[str, Package] = Map([
   ('nbtscan', nix_nbtscan),
   ('nbtscanner', nix_nbtscanner),
   ('nbutools', nix_nbutools),
+  ('nbxplorer', nix_nbxplorer),
   ('nbytes', nix_nbytes),
+  ('nc4nix', nix_nc4nix),
+  ('ncbi-vdb', nix_ncbi_vdb),
+  ('ncdc', nix_ncdc),
+  ('ncdns', nix_ncdns),
+  ('ncdu', nix_ncdu),
+  ('ncftp', nix_ncftp),
+  ('ncgopher', nix_ncgopher),
+  ('nchat', nix_nchat),
+  ('nchat-wmchat-libcgowm', nix_nchat_wmchat_libcgowm),
+  ('ncmpc', nix_ncmpc),
+  ('ncmpcpp', nix_ncmpcpp),
+  ('ncnn', nix_ncnn),
+  ('nco', nix_nco),
   ('ncompress', nix_ncompress),
+  ('ncpamixer', nix_ncpamixer),
+  ('ncps', nix_ncps),
+  ('ncrack', nix_ncrack),
+  ('ncspot', nix_ncspot),
   ('ncurses-abi5-compat', nix_ncurses_abi5_compat),
+  ('ncview', nix_ncview),
   ('neat-interpolation', nix_neat_interpolation),
   ('neko', nix_neko),
   ('neon', nix_neon),
@@ -38858,6 +38905,7 @@ PACKAGES: Map[str, Package] = Map([
   ('net-tools', nix_net_tools),
   ('netaddr', nix_netaddr),
   ('netcdf', nix_netcdf),
+  ('netcdf-cxx4', nix_netcdf_cxx4),
   ('netcdf-mpi', nix_netcdf_mpi),
   ('netcdf4', nix_netcdf4),
   ('netifaces', nix_netifaces),
