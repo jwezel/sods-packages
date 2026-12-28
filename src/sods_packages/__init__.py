@@ -9052,8 +9052,10 @@ from sods_packages.imported.nix_element import nix_element
 from sods_packages.imported.nix_element_call import nix_element_call
 from sods_packages.imported.nix_element_desktop import nix_element_desktop
 from sods_packages.imported.nix_element_web import nix_element_web
+from sods_packages.imported.nix_elementary_files import nix_elementary_files
 from sods_packages.imported.nix_elementary_icon_theme import nix_elementary_icon_theme
 from sods_packages.imported.nix_elementary_monitor import nix_elementary_monitor
+from sods_packages.imported.nix_elementary_terminal import nix_elementary_terminal
 from sods_packages.imported.nix_elementary_xfce_icon_theme import nix_elementary_xfce_icon_theme
 from sods_packages.imported.nix_elementpath import nix_elementpath
 from sods_packages.imported.nix_elements import nix_elements
@@ -20408,13 +20410,30 @@ from sods_packages.imported.nix_pandoc_mustache import nix_pandoc_mustache
 from sods_packages.imported.nix_pandoc_plantuml_filter import nix_pandoc_plantuml_filter
 from sods_packages.imported.nix_pandoc_secnos import nix_pandoc_secnos
 from sods_packages.imported.nix_pandoc_server import nix_pandoc_server
+from sods_packages.imported.nix_pandoc_tablenos import nix_pandoc_tablenos
 from sods_packages.imported.nix_pandoc_types import nix_pandoc_types
 from sods_packages.imported.nix_pandocfilters import nix_pandocfilters
+from sods_packages.imported.nix_pandora_launcher import nix_pandora_launcher
+from sods_packages.imported.nix_pandora_launcher_unwrapped import nix_pandora_launcher_unwrapped
 from sods_packages.imported.nix_panflute import nix_panflute
 from sods_packages.imported.nix_pango import nix_pango
 from sods_packages.imported.nix_pangolin import nix_pangolin
+from sods_packages.imported.nix_pangolin_cli import nix_pangolin_cli
 from sods_packages.imported.nix_pangomm import nix_pangomm
 from sods_packages.imported.nix_pangomm_2_58_0 import nix_pangomm_2_58_0
+from sods_packages.imported.nix_panicparse import nix_panicparse
+from sods_packages.imported.nix_panoply import nix_panoply
+from sods_packages.imported.nix_pantalaimon import nix_pantalaimon
+from sods_packages.imported.nix_pantheon_tweaks import nix_pantheon_tweaks
+from sods_packages.imported.nix_pantum_driver import nix_pantum_driver
+from sods_packages.imported.nix_panvimdoc import nix_panvimdoc
+from sods_packages.imported.nix_papeer import nix_papeer
+from sods_packages.imported.nix_paper_age import nix_paper_age
+from sods_packages.imported.nix_paper_clip import nix_paper_clip
+from sods_packages.imported.nix_paper_icon_theme import nix_paper_icon_theme
+from sods_packages.imported.nix_paper_mono import nix_paper_mono
+from sods_packages.imported.nix_paperjam import nix_paperjam
+from sods_packages.imported.nix_paperkey import nix_paperkey
 from sods_packages.imported.nix_papirus_folders import nix_papirus_folders
 from sods_packages.imported.nix_papirus_icon_theme import nix_papirus_icon_theme
 from sods_packages.imported.nix_pappl import nix_pappl
@@ -21999,6 +22018,7 @@ from sods_packages.imported.nix_swiftpm import nix_swiftpm
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_swig_3_0_9_forth import nix_swig_3_0_9_forth
 from sods_packages.imported.nix_swig_4_2_1 import nix_swig_4_2_1
+from sods_packages.imported.nix_switchboard import nix_switchboard
 from sods_packages.imported.nix_sword import nix_sword
 from sods_packages.imported.nix_swt import nix_swt
 from sods_packages.imported.nix_swtpm import nix_swtpm
@@ -22618,6 +22638,7 @@ from sods_packages.imported.nix_wildmidi import nix_wildmidi
 from sods_packages.imported.nix_wimlib import nix_wimlib
 from sods_packages.imported.nix_wine_wow64 import nix_wine_wow64
 from sods_packages.imported.nix_wingpanel import nix_wingpanel
+from sods_packages.imported.nix_wingpanel_indicator_sound import nix_wingpanel_indicator_sound
 from sods_packages.imported.nix_wire import nix_wire
 from sods_packages.imported.nix_wireless_tools import nix_wireless_tools
 from sods_packages.imported.nix_wireplumber import nix_wireplumber
@@ -31961,8 +31982,10 @@ PACKAGES: Map[str, Package] = Map([
   ('element-call', nix_element_call),
   ('element-desktop', nix_element_desktop),
   ('element-web', nix_element_web),
+  ('elementary-files', nix_elementary_files),
   ('elementary-icon-theme', nix_elementary_icon_theme),
   ('elementary-monitor', nix_elementary_monitor),
+  ('elementary-terminal', nix_elementary_terminal),
   ('elementary-xfce-icon-theme', nix_elementary_xfce_icon_theme),
   ('elementpath', nix_elementpath),
   ('elements', nix_elements),
@@ -43317,13 +43340,30 @@ PACKAGES: Map[str, Package] = Map([
   ('pandoc-plantuml-filter', nix_pandoc_plantuml_filter),
   ('pandoc-secnos', nix_pandoc_secnos),
   ('pandoc-server', nix_pandoc_server),
+  ('pandoc-tablenos', nix_pandoc_tablenos),
   ('pandoc-types', nix_pandoc_types),
   ('pandocfilters', nix_pandocfilters),
+  ('pandora-launcher', nix_pandora_launcher),
+  ('pandora-launcher-unwrapped', nix_pandora_launcher_unwrapped),
   ('panflute', nix_panflute),
   ('pango', nix_pango),
   ('pangolin', nix_pangolin),
+  ('pangolin-cli', nix_pangolin_cli),
   ('pangomm', nix_pangomm),
   ('pangomm-2.58.0', nix_pangomm_2_58_0),
+  ('panicparse', nix_panicparse),
+  ('panoply', nix_panoply),
+  ('pantalaimon', nix_pantalaimon),
+  ('pantheon-tweaks', nix_pantheon_tweaks),
+  ('pantum-driver', nix_pantum_driver),
+  ('panvimdoc', nix_panvimdoc),
+  ('papeer', nix_papeer),
+  ('paper-age', nix_paper_age),
+  ('paper-clip', nix_paper_clip),
+  ('paper-icon-theme', nix_paper_icon_theme),
+  ('paper-mono', nix_paper_mono),
+  ('paperjam', nix_paperjam),
+  ('paperkey', nix_paperkey),
   ('papirus-folders', nix_papirus_folders),
   ('papirus-icon-theme', nix_papirus_icon_theme),
   ('pappl', nix_pappl),
@@ -44908,6 +44948,7 @@ PACKAGES: Map[str, Package] = Map([
   ('swig', nix_swig),
   ('swig-3.0.9-forth', nix_swig_3_0_9_forth),
   ('swig-4.2.1', nix_swig_4_2_1),
+  ('switchboard', nix_switchboard),
   ('sword', nix_sword),
   ('swt', nix_swt),
   ('swtpm', nix_swtpm),
@@ -45527,6 +45568,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wimlib', nix_wimlib),
   ('wine-wow64', nix_wine_wow64),
   ('wingpanel', nix_wingpanel),
+  ('wingpanel-indicator-sound', nix_wingpanel_indicator_sound),
   ('wire', nix_wire),
   ('wireless-tools', nix_wireless_tools),
   ('wireplumber', nix_wireplumber),
