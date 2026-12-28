@@ -21396,13 +21396,30 @@ from sods_packages.imported.nix_plikd import nix_plikd
 from sods_packages.imported.nix_plink_ng import nix_plink_ng
 from sods_packages.imported.nix_plink2 import nix_plink2
 from sods_packages.imported.nix_plistcpp import nix_plistcpp
+from sods_packages.imported.nix_plm import nix_plm
+from sods_packages.imported.nix_plocate import nix_plocate
 from sods_packages.imported.nix_plog import nix_plog
+from sods_packages.imported.nix_ploticus import nix_ploticus
+from sods_packages.imported.nix_plotinus import nix_plotinus
 from sods_packages.imported.nix_plotly import nix_plotly
 from sods_packages.imported.nix_plotutils import nix_plotutils
+from sods_packages.imported.nix_plover import nix_plover
+from sods_packages.imported.nix_plow import nix_plow
+from sods_packages.imported.nix_plowshare import nix_plowshare
 from sods_packages.imported.nix_plplot import nix_plplot
+from sods_packages.imported.nix_pls import nix_pls
+from sods_packages.imported.nix_plugdata import nix_plugdata
 from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_plugin_torture import nix_plugin_torture
 from sods_packages.imported.nix_pluginbase import nix_pluginbase
+from sods_packages.imported.nix_pluginval import nix_pluginval
+from sods_packages.imported.nix_plujain_ramp import nix_plujain_ramp
+from sods_packages.imported.nix_pluma import nix_pluma
+from sods_packages.imported.nix_plumber import nix_plumber
 from sods_packages.imported.nix_plumed import nix_plumed
+from sods_packages.imported.nix_plus_jakarta_sans import nix_plus_jakarta_sans
+from sods_packages.imported.nix_plus42 import nix_plus42
+from sods_packages.imported.nix_pluto import nix_pluto
 from sods_packages.imported.nix_plutosvg import nix_plutosvg
 from sods_packages.imported.nix_plutovg import nix_plutovg
 from sods_packages.imported.nix_ply import nix_ply
@@ -45194,13 +45211,30 @@ PACKAGES: Map[str, Package] = Map([
   ('plink-ng', nix_plink_ng),
   ('plink2', nix_plink2),
   ('plistcpp', nix_plistcpp),
+  ('plm', nix_plm),
+  ('plocate', nix_plocate),
   ('plog', nix_plog),
+  ('ploticus', nix_ploticus),
+  ('plotinus', nix_plotinus),
   ('plotly', nix_plotly),
   ('plotutils', nix_plotutils),
+  ('plover', nix_plover),
+  ('plow', nix_plow),
+  ('plowshare', nix_plowshare),
   ('plplot', nix_plplot),
+  ('pls', nix_pls),
+  ('plugdata', nix_plugdata),
   ('pluggy', nix_pluggy),
+  ('plugin-torture', nix_plugin_torture),
   ('pluginbase', nix_pluginbase),
+  ('pluginval', nix_pluginval),
+  ('plujain-ramp', nix_plujain_ramp),
+  ('pluma', nix_pluma),
+  ('plumber', nix_plumber),
   ('plumed', nix_plumed),
+  ('plus-jakarta-sans', nix_plus_jakarta_sans),
+  ('plus42', nix_plus42),
+  ('pluto', nix_pluto),
   ('plutosvg', nix_plutosvg),
   ('plutovg', nix_plutovg),
   ('ply', nix_ply),

@@ -131458,11 +131458,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plistcpp"
   },
+  "plm": {
+    "attr": "plm",
+    "module": "nix_plm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plm"
+  },
+  "plocate": {
+    "attr": "plocate",
+    "module": "nix_plocate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plocate"
+  },
   "plog": {
-    "attr": "dependency:/nix/store/xyv3bskgvd2qrm97dgab39j20wp5p44y-plog-1.1.11.drv",
+    "attr": "plog",
     "module": "nix_plog",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plog"
+  },
+  "ploticus": {
+    "attr": "ploticus",
+    "module": "nix_ploticus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ploticus"
+  },
+  "plotinus": {
+    "attr": "plotinus",
+    "module": "nix_plotinus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plotinus"
   },
   "plotly": {
     "attr": "dependency:/nix/store/0l6pv6nd63jh0bp64hx0nnnwck3c2sbi-python3.14-plotly-6.8.0.drv",
@@ -131471,16 +131495,50 @@
     "variable": "nix_plotly"
   },
   "plotutils": {
-    "attr": "dependency:/nix/store/s3zz3ymif484h7l4aryj2a1g8074hqs6-plotutils-2.6.drv",
+    "attr": "plotutils",
     "module": "nix_plotutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plotutils"
   },
+  "plover": {
+    "aliases": [
+      "plover_4",
+      "plover_5"
+    ],
+    "attr": "plover",
+    "module": "nix_plover",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plover"
+  },
+  "plow": {
+    "attr": "plow",
+    "module": "nix_plow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plow"
+  },
+  "plowshare": {
+    "attr": "plowshare",
+    "module": "nix_plowshare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plowshare"
+  },
   "plplot": {
-    "attr": "dependency:/nix/store/7wppx3fb8d70ib4mx5s80a082p61zrnc-plplot-5.15.0.drv",
+    "attr": "plplot",
     "module": "nix_plplot",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plplot"
+  },
+  "pls": {
+    "attr": "pls",
+    "module": "nix_pls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pls"
+  },
+  "plugdata": {
+    "attr": "plugdata",
+    "module": "nix_plugdata",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plugdata"
   },
   "pluggy": {
     "attr": "dependency:/nix/store/6acgs8fmw4ych5aqksbwnanm9dprmddc-python3.14-pluggy-1.7.0.drv",
@@ -131488,26 +131546,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pluggy"
   },
+  "plugin-torture": {
+    "attr": "plugin-torture",
+    "module": "nix_plugin_torture",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plugin_torture"
+  },
   "pluginbase": {
     "attr": "dependency:/nix/store/c4la6714i5s03ggg0c4f2ginl7kfkm3c-python3.14-pluginbase-1.0.1.drv",
     "module": "nix_pluginbase",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pluginbase"
   },
+  "pluginval": {
+    "attr": "pluginval",
+    "module": "nix_pluginval",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pluginval"
+  },
+  "plujain-ramp": {
+    "attr": "plujain-ramp",
+    "module": "nix_plujain_ramp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plujain_ramp"
+  },
+  "pluma": {
+    "attr": "pluma",
+    "module": "nix_pluma",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pluma"
+  },
+  "plumber": {
+    "attr": "plumber",
+    "module": "nix_plumber",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plumber"
+  },
   "plumed": {
-    "attr": "dependency:/nix/store/xjv4r4cxfy2ng4bimcx6qrzkrp91a3d1-plumed-2.10.2.drv",
+    "attr": "plumed",
     "module": "nix_plumed",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plumed"
   },
+  "plus-jakarta-sans": {
+    "attr": "plus-jakarta-sans",
+    "module": "nix_plus_jakarta_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plus_jakarta_sans"
+  },
+  "plus42": {
+    "attr": "plus42",
+    "module": "nix_plus42",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plus42"
+  },
+  "pluto": {
+    "attr": "pluto",
+    "module": "nix_pluto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pluto"
+  },
   "plutosvg": {
-    "attr": "dependency:/nix/store/qfrfri4fg47qsiszbl8v3lac5i62aa01-plutosvg-0.0.8.drv",
+    "attr": "plutosvg",
     "module": "nix_plutosvg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plutosvg"
   },
   "plutovg": {
-    "attr": "dependency:/nix/store/6gvglwgi6lbrbhfh01p49kb1ggkm9hwi-plutovg-1.3.3.drv",
+    "attr": "plutovg",
     "module": "nix_plutovg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plutovg"
