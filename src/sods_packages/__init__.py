@@ -19549,15 +19549,30 @@ from sods_packages.imported.nix_openbgpd import nix_openbgpd
 from sods_packages.imported.nix_openblas import nix_openblas
 from sods_packages.imported.nix_openboard import nix_openboard
 from sods_packages.imported.nix_openboardview import nix_openboardview
+from sods_packages.imported.nix_openbooks import nix_openbooks
 from sods_packages.imported.nix_openbox import nix_openbox
+from sods_packages.imported.nix_openbrf import nix_openbrf
+from sods_packages.imported.nix_openbsm import nix_openbsm
 from sods_packages.imported.nix_opencamlib import nix_opencamlib
 from sods_packages.imported.nix_opencascade_occt import nix_opencascade_occt
 from sods_packages.imported.nix_opencascade_occt_7_6_2 import nix_opencascade_occt_7_6_2
 from sods_packages.imported.nix_opencbm import nix_opencbm
 from sods_packages.imported.nix_opencc import nix_opencc
+from sods_packages.imported.nix_opence_unwrapped import nix_opence_unwrapped
+from sods_packages.imported.nix_opencflite import nix_opencflite
+from sods_packages.imported.nix_opencl_caps_viewer import nix_opencl_caps_viewer
 from sods_packages.imported.nix_opencl_clhpp import nix_opencl_clhpp
+from sods_packages.imported.nix_opencl_cts import nix_opencl_cts
 from sods_packages.imported.nix_opencl_headers import nix_opencl_headers
 from sods_packages.imported.nix_opencl_icd_loader import nix_opencl_icd_loader
+from sods_packages.imported.nix_openclaw import nix_openclaw
+from sods_packages.imported.nix_openclonk import nix_openclonk
+from sods_packages.imported.nix_opencloud import nix_opencloud
+from sods_packages.imported.nix_opencloud_desktop import nix_opencloud_desktop
+from sods_packages.imported.nix_opencloud_desktop_shell_integration_dolphin import nix_opencloud_desktop_shell_integration_dolphin
+from sods_packages.imported.nix_opencloud_desktop_shell_integration_resources import nix_opencloud_desktop_shell_integration_resources
+from sods_packages.imported.nix_opencloud_production import nix_opencloud_production
+from sods_packages.imported.nix_opencode import nix_opencode
 from sods_packages.imported.nix_opencolorio import nix_opencolorio
 from sods_packages.imported.nix_openconnect import nix_openconnect
 from sods_packages.imported.nix_opencore_amr import nix_opencore_amr
@@ -19805,6 +19820,7 @@ from sods_packages.imported.nix_pickleshare import nix_pickleshare
 from sods_packages.imported.nix_picocom import nix_picocom
 from sods_packages.imported.nix_picosvg import nix_picosvg
 from sods_packages.imported.nix_piexif import nix_piexif
+from sods_packages.imported.nix_pigeon import nix_pigeon
 from sods_packages.imported.nix_pika import nix_pika
 from sods_packages.imported.nix_pikepdf import nix_pikepdf
 from sods_packages.imported.nix_pillow import nix_pillow
@@ -20069,6 +20085,7 @@ from sods_packages.imported.nix_protobuf_net_Core import nix_protobuf_net_Core
 from sods_packages.imported.nix_protoc_gen_dart import nix_protoc_gen_dart
 from sods_packages.imported.nix_protoc_gen_go import nix_protoc_gen_go
 from sods_packages.imported.nix_protoc_gen_go_grpc import nix_protoc_gen_go_grpc
+from sods_packages.imported.nix_protoc_go_inject_tag import nix_protoc_go_inject_tag
 from sods_packages.imported.nix_protoletariat import nix_protoletariat
 from sods_packages.imported.nix_protolude import nix_protolude
 from sods_packages.imported.nix_protozero import nix_protozero
@@ -20640,6 +20657,7 @@ from sods_packages.imported.nix_rocq import nix_rocq
 from sods_packages.imported.nix_rocsolver import nix_rocsolver
 from sods_packages.imported.nix_rocsparse import nix_rocsparse
 from sods_packages.imported.nix_roctracer import nix_roctracer
+from sods_packages.imported.nix_rolldown import nix_rolldown
 from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
 from sods_packages.imported.nix_romkatv_libgit2 import nix_romkatv_libgit2
 from sods_packages.imported.nix_root import nix_root
@@ -41653,15 +41671,30 @@ PACKAGES: Map[str, Package] = Map([
   ('openblas', nix_openblas),
   ('openboard', nix_openboard),
   ('openboardview', nix_openboardview),
+  ('openbooks', nix_openbooks),
   ('openbox', nix_openbox),
+  ('openbrf', nix_openbrf),
+  ('openbsm', nix_openbsm),
   ('opencamlib', nix_opencamlib),
   ('opencascade-occt', nix_opencascade_occt),
   ('opencascade-occt-7.6.2', nix_opencascade_occt_7_6_2),
   ('opencbm', nix_opencbm),
   ('opencc', nix_opencc),
+  ('opence-unwrapped', nix_opence_unwrapped),
+  ('opencflite', nix_opencflite),
+  ('opencl-caps-viewer', nix_opencl_caps_viewer),
   ('opencl-clhpp', nix_opencl_clhpp),
+  ('opencl-cts', nix_opencl_cts),
   ('opencl-headers', nix_opencl_headers),
   ('opencl-icd-loader', nix_opencl_icd_loader),
+  ('openclaw', nix_openclaw),
+  ('openclonk', nix_openclonk),
+  ('opencloud', nix_opencloud),
+  ('opencloud-desktop', nix_opencloud_desktop),
+  ('opencloud-desktop-shell-integration-dolphin', nix_opencloud_desktop_shell_integration_dolphin),
+  ('opencloud-desktop-shell-integration-resources', nix_opencloud_desktop_shell_integration_resources),
+  ('opencloud-production', nix_opencloud_production),
+  ('opencode', nix_opencode),
   ('opencolorio', nix_opencolorio),
   ('openconnect', nix_openconnect),
   ('opencore-amr', nix_opencore_amr),
@@ -41909,6 +41942,7 @@ PACKAGES: Map[str, Package] = Map([
   ('picocom', nix_picocom),
   ('picosvg', nix_picosvg),
   ('piexif', nix_piexif),
+  ('pigeon', nix_pigeon),
   ('pika', nix_pika),
   ('pikepdf', nix_pikepdf),
   ('pillow', nix_pillow),
@@ -42173,6 +42207,7 @@ PACKAGES: Map[str, Package] = Map([
   ('protoc-gen-dart', nix_protoc_gen_dart),
   ('protoc-gen-go', nix_protoc_gen_go),
   ('protoc-gen-go-grpc', nix_protoc_gen_go_grpc),
+  ('protoc-go-inject-tag', nix_protoc_go_inject_tag),
   ('protoletariat', nix_protoletariat),
   ('protolude', nix_protolude),
   ('protozero', nix_protozero),
@@ -42744,6 +42779,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rocsolver', nix_rocsolver),
   ('rocsparse', nix_rocsparse),
   ('roctracer', nix_roctracer),
+  ('rolldown', nix_rolldown),
   ('roman-numerals', nix_roman_numerals),
   ('romkatv_libgit2', nix_romkatv_libgit2),
   ('root', nix_root),

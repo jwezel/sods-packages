@@ -1,0 +1,7 @@
+{
+  "attr": "opence",
+  "error": "nix eval failed for opence: unpacking 'github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6' into the Git cache...\nerror:\n       \u2026 while evaluating attribute 'buildSystem'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:618:7:\n          617|       license = license;\n          618|       buildSystem = buildSystem;\n             |       ^\n          619|       packageKind = packageKind;\n\n       \u2026 while evaluating a branch condition\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:581:9:\n          580|       buildSystem =\n          581|         if baseBuildSystem == \"gnu\" && separateBuildDirectory\n             |         ^\n          582|         then \"gnu-out-of-tree\"\n\n       (stack trace truncated; use '--show-trace' to show the full, detailed trace)\n\n       error: OpenCE requires an Xbox disc image of Halo: Combat Evolved.\n       Supply your own image with opence.override { image = /path/to/halo.iso; }.\n       The free engine is available separately as opence-unwrapped.",
+  "metadata": null,
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

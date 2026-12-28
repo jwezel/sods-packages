@@ -26,6 +26,7 @@ nix_bluez = package(
     urls=('http://linux-kernel.uio.no/pub/linux/bluetooth/bluez-5.87.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'test'),
   inputs=(
     nix_ell,
