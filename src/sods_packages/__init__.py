@@ -19268,14 +19268,37 @@ from sods_packages.imported.nix_oh_my_fish import nix_oh_my_fish
 from sods_packages.imported.nix_oh_my_git import nix_oh_my_git
 from sods_packages.imported.nix_oh_my_posh import nix_oh_my_posh
 from sods_packages.imported.nix_oh_my_rime import nix_oh_my_rime
+from sods_packages.imported.nix_oh_my_zsh import nix_oh_my_zsh
+from sods_packages.imported.nix_oha import nix_oha
 from sods_packages.imported.nix_ohex import nix_ohex
+from sods_packages.imported.nix_oidc_agent import nix_oidc_agent
+from sods_packages.imported.nix_oidcwarden import nix_oidcwarden
+from sods_packages.imported.nix_oidentd import nix_oidentd
+from sods_packages.imported.nix_oil_buku import nix_oil_buku
+from sods_packages.imported.nix_oils_for_unix import nix_oils_for_unix
+from sods_packages.imported.nix_oink import nix_oink
 from sods_packages.imported.nix_ois import nix_ois
+from sods_packages.imported.nix_okapi import nix_okapi
+from sods_packages.imported.nix_okapi_ed import nix_okapi_ed
+from sods_packages.imported.nix_oklch_color_picker import nix_oklch_color_picker
+from sods_packages.imported.nix_okms_cli import nix_okms_cli
+from sods_packages.imported.nix_okolors import nix_okolors
+from sods_packages.imported.nix_oksh import nix_oksh
 from sods_packages.imported.nix_okta import nix_okta
+from sods_packages.imported.nix_okta_aws_cli import nix_okta_aws_cli
+from sods_packages.imported.nix_okteta import nix_okteta
+from sods_packages.imported.nix_okteto import nix_okteto
+from sods_packages.imported.nix_oku import nix_oku
 from sods_packages.imported.nix_okular import nix_okular
+from sods_packages.imported.nix_ola import nix_ola
 from sods_packages.imported.nix_old_locale import nix_old_locale
 from sods_packages.imported.nix_old_time import nix_old_time
 from sods_packages.imported.nix_oldest_supported_numpy import nix_oldest_supported_numpy
+from sods_packages.imported.nix_oldsindhi import nix_oldsindhi
+from sods_packages.imported.nix_oldstandard import nix_oldstandard
 from sods_packages.imported.nix_olefile import nix_olefile
+from sods_packages.imported.nix_oletools import nix_oletools
+from sods_packages.imported.nix_olivetin import nix_olivetin
 from sods_packages.imported.nix_ollama import nix_ollama
 from sods_packages.imported.nix_olm import nix_olm
 from sods_packages.imported.nix_omd import nix_omd
@@ -19821,6 +19844,7 @@ from sods_packages.imported.nix_protobuf import nix_protobuf
 from sods_packages.imported.nix_protobuf_21_12 import nix_protobuf_21_12
 from sods_packages.imported.nix_protobuf_25_9 import nix_protobuf_25_9
 from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
+from sods_packages.imported.nix_protobuf_4_21_12 import nix_protobuf_4_21_12
 from sods_packages.imported.nix_protobuf_7_36_2 import nix_protobuf_7_36_2
 from sods_packages.imported.nix_protobuf_c import nix_protobuf_c
 from sods_packages.imported.nix_protobuf_net import nix_protobuf_net
@@ -41129,14 +41153,37 @@ PACKAGES: Map[str, Package] = Map([
   ('oh-my-git', nix_oh_my_git),
   ('oh-my-posh', nix_oh_my_posh),
   ('oh-my-rime', nix_oh_my_rime),
+  ('oh-my-zsh', nix_oh_my_zsh),
+  ('oha', nix_oha),
   ('ohex', nix_ohex),
+  ('oidc-agent', nix_oidc_agent),
+  ('oidcwarden', nix_oidcwarden),
+  ('oidentd', nix_oidentd),
+  ('oil-buku', nix_oil_buku),
+  ('oils-for-unix', nix_oils_for_unix),
+  ('oink', nix_oink),
   ('ois', nix_ois),
+  ('okapi', nix_okapi),
+  ('okapi-ed', nix_okapi_ed),
+  ('oklch-color-picker', nix_oklch_color_picker),
+  ('okms-cli', nix_okms_cli),
+  ('okolors', nix_okolors),
+  ('oksh', nix_oksh),
   ('okta', nix_okta),
+  ('okta-aws-cli', nix_okta_aws_cli),
+  ('okteta', nix_okteta),
+  ('okteto', nix_okteto),
+  ('oku', nix_oku),
   ('okular', nix_okular),
+  ('ola', nix_ola),
   ('old-locale', nix_old_locale),
   ('old-time', nix_old_time),
   ('oldest-supported-numpy', nix_oldest_supported_numpy),
+  ('oldsindhi', nix_oldsindhi),
+  ('oldstandard', nix_oldstandard),
   ('olefile', nix_olefile),
+  ('oletools', nix_oletools),
+  ('olivetin', nix_olivetin),
   ('ollama', nix_ollama),
   ('olm', nix_olm),
   ('omd', nix_omd),
@@ -41682,6 +41729,7 @@ PACKAGES: Map[str, Package] = Map([
   ('protobuf-21.12', nix_protobuf_21_12),
   ('protobuf-25.9', nix_protobuf_25_9),
   ('protobuf-36.2', nix_protobuf_36_2),
+  ('protobuf-4.21.12', nix_protobuf_4_21_12),
   ('protobuf-7.36.2', nix_protobuf_7_36_2),
   ('protobuf-c', nix_protobuf_c),
   ('protobuf-net', nix_protobuf_net),

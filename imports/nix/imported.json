@@ -118391,17 +118391,101 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_oh_my_rime"
   },
+  "oh-my-zsh": {
+    "attr": "oh-my-zsh",
+    "module": "nix_oh_my_zsh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oh_my_zsh"
+  },
+  "oha": {
+    "attr": "oha",
+    "module": "nix_oha",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oha"
+  },
   "ohex": {
     "attr": "dependency:/nix/store/phrd516j2m9vs55yp9v8i3ngxz22lxg0-ocaml5.5.2-ohex-0.2.0.drv",
     "module": "nix_ohex",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ohex"
   },
+  "oidc-agent": {
+    "attr": "oidc-agent",
+    "module": "nix_oidc_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oidc_agent"
+  },
+  "oidcwarden": {
+    "attr": "oidcwarden",
+    "module": "nix_oidcwarden",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oidcwarden"
+  },
+  "oidentd": {
+    "attr": "oidentd",
+    "module": "nix_oidentd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oidentd"
+  },
+  "oil-buku": {
+    "attr": "oil-buku",
+    "module": "nix_oil_buku",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oil_buku"
+  },
+  "oils-for-unix": {
+    "attr": "oils-for-unix",
+    "module": "nix_oils_for_unix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oils_for_unix"
+  },
+  "oink": {
+    "attr": "oink",
+    "module": "nix_oink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oink"
+  },
   "ois": {
-    "attr": "dependency:/nix/store/59wzy4va9a1wfpyfc2j9idywqslr4drs-ois-1.5.1.drv",
+    "attr": "ois",
     "module": "nix_ois",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ois"
+  },
+  "okapi": {
+    "attr": "okapi",
+    "module": "nix_okapi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_okapi"
+  },
+  "okapi-ed": {
+    "attr": "okapi-ed",
+    "module": "nix_okapi_ed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_okapi_ed"
+  },
+  "oklch-color-picker": {
+    "attr": "oklch-color-picker",
+    "module": "nix_oklch_color_picker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oklch_color_picker"
+  },
+  "okms-cli": {
+    "attr": "okms-cli",
+    "module": "nix_okms_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_okms_cli"
+  },
+  "okolors": {
+    "attr": "okolors",
+    "module": "nix_okolors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_okolors"
+  },
+  "oksh": {
+    "attr": "oksh",
+    "module": "nix_oksh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oksh"
   },
   "okta": {
     "attr": "dependency:/nix/store/aq8qvvxf6y4ff8l9bz633szmh9n0qfnl-python3.14-okta-3.4.4.drv",
@@ -118409,11 +118493,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_okta"
   },
+  "okta-aws-cli": {
+    "attr": "okta-aws-cli",
+    "module": "nix_okta_aws_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_okta_aws_cli"
+  },
+  "okteta": {
+    "attr": "okteta",
+    "module": "nix_okteta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_okteta"
+  },
+  "okteto": {
+    "attr": "okteto",
+    "module": "nix_okteto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_okteto"
+  },
+  "oku": {
+    "attr": "oku",
+    "module": "nix_oku",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oku"
+  },
   "okular": {
     "attr": "dependency:/nix/store/db4r79xw5y5bdsazlqdjaw3182ns32hp-okular-26.12.0.drv",
     "module": "nix_okular",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_okular"
+  },
+  "ola": {
+    "attr": "ola",
+    "module": "nix_ola",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ola"
   },
   "old-locale": {
     "attr": "dependency:/nix/store/safxkabl6dya57rm88w4k0j93z5n1kf8-old-locale-1.0.0.7.drv",
@@ -118433,11 +118547,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_oldest_supported_numpy"
   },
+  "oldsindhi": {
+    "attr": "oldsindhi",
+    "module": "nix_oldsindhi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oldsindhi"
+  },
+  "oldstandard": {
+    "attr": "oldstandard",
+    "module": "nix_oldstandard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oldstandard"
+  },
   "olefile": {
     "attr": "dependency:/nix/store/dcvj2wv9wirmfr6vgn95aal3ywkvzjm0-python3.14-olefile-0.47.drv",
     "module": "nix_olefile",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_olefile"
+  },
+  "oletools": {
+    "attr": "oletools",
+    "module": "nix_oletools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oletools"
+  },
+  "olivetin": {
+    "attr": "olivetin-3k",
+    "module": "nix_olivetin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_olivetin"
   },
   "ollama": {
     "attr": "dependency:/nix/store/jgkgngimrmkgsq5m9fdwld3gck87drzb-python3.14-ollama-0.6.3.drv",
@@ -121750,6 +121888,12 @@
     "module": "nix_protobuf_36_2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protobuf_36_2"
+  },
+  "protobuf-4.21.12": {
+    "attr": "dependency:/nix/store/rqks0va4229pxnb37kyzby2gb33w7m2r-python3.14-protobuf-4.21.12.drv",
+    "module": "nix_protobuf_4_21_12",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protobuf_4_21_12"
   },
   "protobuf-7.36.2": {
     "attr": "dependency:/nix/store/l46hnh7w54592q3zxq5psi8jd2s6km91-python3.14-protobuf-7.36.2.drv",
