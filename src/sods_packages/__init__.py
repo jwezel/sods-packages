@@ -2539,6 +2539,7 @@ from sods_packages.imported.nix_PolyType import nix_PolyType
 from sods_packages.imported.nix_Polyfill import nix_Polyfill
 from sods_packages.imported.nix_Portable_BouncyCastle import nix_Portable_BouncyCastle
 from sods_packages.imported.nix_PortfolioPerformance import nix_PortfolioPerformance
+from sods_packages.imported.nix_PotreeConverter import nix_PotreeConverter
 from sods_packages.imported.nix_PowerArgs import nix_PowerArgs
 from sods_packages.imported.nix_PowerKit import nix_PowerKit
 from sods_packages.imported.nix_Pragmastat import nix_Pragmastat
@@ -21664,9 +21665,30 @@ from sods_packages.imported.nix_postman import nix_postman
 from sods_packages.imported.nix_postmoogle import nix_postmoogle
 from sods_packages.imported.nix_postprocessd import nix_postprocessd
 from sods_packages.imported.nix_postscript_lexmark import nix_postscript_lexmark
+from sods_packages.imported.nix_postsrsd import nix_postsrsd
+from sods_packages.imported.nix_posy_cursors import nix_posy_cursors
 from sods_packages.imported.nix_potrace import nix_potrace
+from sods_packages.imported.nix_pouf import nix_pouf
+from sods_packages.imported.nix_pounce import nix_pounce
+from sods_packages.imported.nix_poutine import nix_poutine
 from sods_packages.imported.nix_povray import nix_povray
+from sods_packages.imported.nix_power_calibrate import nix_power_calibrate
+from sods_packages.imported.nix_power_profiles_daemon import nix_power_profiles_daemon
+from sods_packages.imported.nix_poweralertd import nix_poweralertd
+from sods_packages.imported.nix_powercap import nix_powercap
+from sods_packages.imported.nix_powerdns_admin import nix_powerdns_admin
+from sods_packages.imported.nix_powerhub import nix_powerhub
+from sods_packages.imported.nix_powerjoular import nix_powerjoular
+from sods_packages.imported.nix_powerline import nix_powerline
+from sods_packages.imported.nix_powerline_fonts import nix_powerline_fonts
+from sods_packages.imported.nix_powerline_go import nix_powerline_go
+from sods_packages.imported.nix_powerline_symbols_2_8_4 import nix_powerline_symbols_2_8_4
+from sods_packages.imported.nix_powermanga import nix_powermanga
+from sods_packages.imported.nix_powermode_indicator import nix_powermode_indicator
+from sods_packages.imported.nix_powerpipe import nix_powerpipe
 from sods_packages.imported.nix_powershell import nix_powershell
+from sods_packages.imported.nix_powershell_editor_services import nix_powershell_editor_services
+from sods_packages.imported.nix_powersploit import nix_powersploit
 from sods_packages.imported.nix_pp import nix_pp
 from sods_packages.imported.nix_pp_loc import nix_pp_loc
 from sods_packages.imported.nix_ppl import nix_ppl
@@ -22139,6 +22161,7 @@ from sods_packages.imported.nix_python_engineio import nix_python_engineio
 from sods_packages.imported.nix_python_glanceclient import nix_python_glanceclient
 from sods_packages.imported.nix_python_gnupg import nix_python_gnupg
 from sods_packages.imported.nix_python_heatclient import nix_python_heatclient
+from sods_packages.imported.nix_python_hglib import nix_python_hglib
 from sods_packages.imported.nix_python_ironicclient import nix_python_ironicclient
 from sods_packages.imported.nix_python_json_logger import nix_python_json_logger
 from sods_packages.imported.nix_python_ldap import nix_python_ldap
@@ -22182,6 +22205,7 @@ from sods_packages.imported.nix_pyu2f import nix_pyu2f
 from sods_packages.imported.nix_pyudev import nix_pyudev
 from sods_packages.imported.nix_pyunbound import nix_pyunbound
 from sods_packages.imported.nix_pyusb import nix_pyusb
+from sods_packages.imported.nix_pyuv import nix_pyuv
 from sods_packages.imported.nix_pyvirtualdisplay import nix_pyvirtualdisplay
 from sods_packages.imported.nix_pyxdg import nix_pyxdg
 from sods_packages.imported.nix_pyyaml import nix_pyyaml
@@ -26558,6 +26582,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Polyfill', nix_Polyfill),
   ('Portable.BouncyCastle', nix_Portable_BouncyCastle),
   ('PortfolioPerformance', nix_PortfolioPerformance),
+  ('PotreeConverter', nix_PotreeConverter),
   ('PowerArgs', nix_PowerArgs),
   ('PowerKit', nix_PowerKit),
   ('Pragmastat', nix_Pragmastat),
@@ -45683,9 +45708,30 @@ PACKAGES: Map[str, Package] = Map([
   ('postmoogle', nix_postmoogle),
   ('postprocessd', nix_postprocessd),
   ('postscript-lexmark', nix_postscript_lexmark),
+  ('postsrsd', nix_postsrsd),
+  ('posy-cursors', nix_posy_cursors),
   ('potrace', nix_potrace),
+  ('pouf', nix_pouf),
+  ('pounce', nix_pounce),
+  ('poutine', nix_poutine),
   ('povray', nix_povray),
+  ('power-calibrate', nix_power_calibrate),
+  ('power-profiles-daemon', nix_power_profiles_daemon),
+  ('poweralertd', nix_poweralertd),
+  ('powercap', nix_powercap),
+  ('powerdns-admin', nix_powerdns_admin),
+  ('powerhub', nix_powerhub),
+  ('powerjoular', nix_powerjoular),
+  ('powerline', nix_powerline),
+  ('powerline-fonts', nix_powerline_fonts),
+  ('powerline-go', nix_powerline_go),
+  ('powerline-symbols-2.8.4', nix_powerline_symbols_2_8_4),
+  ('powermanga', nix_powermanga),
+  ('powermode-indicator', nix_powermode_indicator),
+  ('powerpipe', nix_powerpipe),
   ('powershell', nix_powershell),
+  ('powershell-editor-services', nix_powershell_editor_services),
+  ('powersploit', nix_powersploit),
   ('pp', nix_pp),
   ('pp_loc', nix_pp_loc),
   ('ppl', nix_ppl),
@@ -46158,6 +46204,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-glanceclient', nix_python_glanceclient),
   ('python-gnupg', nix_python_gnupg),
   ('python-heatclient', nix_python_heatclient),
+  ('python-hglib', nix_python_hglib),
   ('python-ironicclient', nix_python_ironicclient),
   ('python-json-logger', nix_python_json_logger),
   ('python-ldap', nix_python_ldap),
@@ -46201,6 +46248,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyudev', nix_pyudev),
   ('pyunbound', nix_pyunbound),
   ('pyusb', nix_pyusb),
+  ('pyuv', nix_pyuv),
   ('pyvirtualdisplay', nix_pyvirtualdisplay),
   ('pyxdg', nix_pyxdg),
   ('pyyaml', nix_pyyaml),

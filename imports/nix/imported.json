@@ -15236,6 +15236,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_PortfolioPerformance"
   },
+  "PotreeConverter": {
+    "attr": "potreeconverter",
+    "module": "nix_PotreeConverter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_PotreeConverter"
+  },
   "PowerArgs": {
     "attr": "dependency:/nix/store/qhdw444jiikzvgrxgb3w2pbdgf7faxkl-PowerArgs-3.6.0.drv",
     "module": "nix_PowerArgs",
@@ -133114,23 +133120,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_postscript_lexmark"
   },
+  "postsrsd": {
+    "attr": "postsrsd",
+    "module": "nix_postsrsd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_postsrsd"
+  },
+  "posy-cursors": {
+    "attr": "posy-cursors",
+    "module": "nix_posy_cursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_posy_cursors"
+  },
   "potrace": {
-    "attr": "dependency:/nix/store/5nd5j5qy5gyn73lyadac7dli6xpzsmaq-potrace-1.16.drv",
+    "attr": "potrace",
     "module": "nix_potrace",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_potrace"
   },
+  "pouf": {
+    "attr": "pouf",
+    "module": "nix_pouf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pouf"
+  },
+  "pounce": {
+    "attr": "pounce",
+    "module": "nix_pounce",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pounce"
+  },
+  "poutine": {
+    "attr": "poutine",
+    "module": "nix_poutine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_poutine"
+  },
   "povray": {
-    "attr": "dependency:/nix/store/jc9hhhh1aqxfqcqd5pawpjp782f08vnx-povray-3.8.0-beta.2.drv",
+    "attr": "povray",
     "module": "nix_povray",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_povray"
   },
+  "power-calibrate": {
+    "attr": "power-calibrate",
+    "module": "nix_power_calibrate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_power_calibrate"
+  },
+  "power-profiles-daemon": {
+    "attr": "power-profiles-daemon",
+    "module": "nix_power_profiles_daemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_power_profiles_daemon"
+  },
+  "poweralertd": {
+    "attr": "poweralertd",
+    "module": "nix_poweralertd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_poweralertd"
+  },
+  "powercap": {
+    "attr": "powercap",
+    "module": "nix_powercap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powercap"
+  },
+  "powerdns-admin": {
+    "attr": "powerdns-admin",
+    "module": "nix_powerdns_admin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerdns_admin"
+  },
+  "powerhub": {
+    "attr": "powerhub",
+    "module": "nix_powerhub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerhub"
+  },
+  "powerjoular": {
+    "attr": "powerjoular",
+    "module": "nix_powerjoular",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerjoular"
+  },
+  "powerline": {
+    "attr": "powerline",
+    "module": "nix_powerline",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerline"
+  },
+  "powerline-fonts": {
+    "attr": "powerline-fonts",
+    "module": "nix_powerline_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerline_fonts"
+  },
+  "powerline-go": {
+    "attr": "powerline-go",
+    "module": "nix_powerline_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerline_go"
+  },
+  "powerline-symbols-2.8.4": {
+    "attr": "powerline-symbols",
+    "module": "nix_powerline_symbols_2_8_4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerline_symbols_2_8_4"
+  },
+  "powermanga": {
+    "attr": "powermanga",
+    "module": "nix_powermanga",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powermanga"
+  },
+  "powermode-indicator": {
+    "attr": "powermode-indicator",
+    "module": "nix_powermode_indicator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powermode_indicator"
+  },
+  "powerpipe": {
+    "attr": "powerpipe",
+    "module": "nix_powerpipe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerpipe"
+  },
   "powershell": {
-    "attr": "dependency:/nix/store/qkzbz6riqz3fvs35c3zivmc8ar6w9a1q-powershell-7.7.1.drv",
+    "attr": "powershell",
     "module": "nix_powershell",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_powershell"
+  },
+  "powershell-editor-services": {
+    "attr": "powershell-editor-services",
+    "module": "nix_powershell_editor_services",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powershell_editor_services"
+  },
+  "powersploit": {
+    "attr": "powersploit",
+    "module": "nix_powersploit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powersploit"
   },
   "pp": {
     "attr": "dependency:/nix/store/ram179bfqijphjz2gry3rvqgl34sww7y-ocaml5.5.2-pp-2.0.0.drv",
@@ -135970,6 +136102,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_heatclient"
   },
+  "python-hglib": {
+    "attr": "dependency:/nix/store/2553yws5wbac4qm0qqx6l0krkxrzzxcr-python3.14-python-hglib-2.6.2.drv",
+    "module": "nix_python_hglib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_hglib"
+  },
   "python-ironicclient": {
     "attr": "ironicclient",
     "module": "nix_python_ironicclient",
@@ -136230,6 +136368,12 @@
     "module": "nix_pyusb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyusb"
+  },
+  "pyuv": {
+    "attr": "dependency:/nix/store/06gpbnb86wcd2f2jf11ldzkqkljj00h8-python3.14-pyuv-1.4.0.drv",
+    "module": "nix_pyuv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyuv"
   },
   "pyvirtualdisplay": {
     "attr": "dependency:/nix/store/8x2acxjlq11pqf4xm2j1fp7ysxj7ycyh-python3.14-pyvirtualdisplay-3.0.drv",
