@@ -115456,6 +115456,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nixmate"
   },
+  "nixops": {
+    "attr": "nixops_unstable_full",
+    "module": "nix_nixops",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixops"
+  },
   "nixos-anywhere": {
     "attr": "nixos-anywhere",
     "module": "nix_nixos_anywhere",

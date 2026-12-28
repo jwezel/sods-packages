@@ -18793,6 +18793,7 @@ from sods_packages.imported.nix_nixfmt_rs import nix_nixfmt_rs
 from sods_packages.imported.nix_nixfmt_tree import nix_nixfmt_tree
 from sods_packages.imported.nix_nixl import nix_nixl
 from sods_packages.imported.nix_nixmate import nix_nixmate
+from sods_packages.imported.nix_nixops import nix_nixops
 from sods_packages.imported.nix_nixos_anywhere import nix_nixos_anywhere
 from sods_packages.imported.nix_nixos_bgrt_plymouth import nix_nixos_bgrt_plymouth
 from sods_packages.imported.nix_nixos_channelstatus import nix_nixos_channelstatus
@@ -41089,6 +41090,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nixfmt-tree', nix_nixfmt_tree),
   ('nixl', nix_nixl),
   ('nixmate', nix_nixmate),
+  ('nixops', nix_nixops),
   ('nixos-anywhere', nix_nixos_anywhere),
   ('nixos-bgrt-plymouth', nix_nixos_bgrt_plymouth),
   ('nixos-channelstatus', nix_nixos_channelstatus),
