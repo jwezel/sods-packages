@@ -7960,6 +7960,7 @@ from sods_packages.imported.nix_deckcraft import nix_deckcraft
 from sods_packages.imported.nix_decker import nix_decker
 from sods_packages.imported.nix_deckmaster import nix_deckmaster
 from sods_packages.imported.nix_decktape import nix_decktape
+from sods_packages.imported.nix_declinate import nix_declinate
 from sods_packages.imported.nix_decode_spam_headers import nix_decode_spam_headers
 from sods_packages.imported.nix_decoder import nix_decoder
 from sods_packages.imported.nix_decompress import nix_decompress
@@ -14951,6 +14952,7 @@ from sods_packages.imported.nix_laravel import nix_laravel
 from sods_packages.imported.nix_lark import nix_lark
 from sods_packages.imported.nix_lark_cli import nix_lark_cli
 from sods_packages.imported.nix_lasem import nix_lasem
+from sods_packages.imported.nix_laspy import nix_laspy
 from sods_packages.imported.nix_lasso import nix_lasso
 from sods_packages.imported.nix_last import nix_last
 from sods_packages.imported.nix_last_resort import nix_last_resort
@@ -14965,6 +14967,7 @@ from sods_packages.imported.nix_lasuite_docs_yhub_server import nix_lasuite_docs
 from sods_packages.imported.nix_lasuite_drive import nix_lasuite_drive
 from sods_packages.imported.nix_lasuite_meet import nix_lasuite_meet
 from sods_packages.imported.nix_laszip import nix_laszip
+from sods_packages.imported.nix_laszip_0_3_0 import nix_laszip_0_3_0
 from sods_packages.imported.nix_laszip_2_2_0 import nix_laszip_2_2_0
 from sods_packages.imported.nix_latex2html import nix_latex2html
 from sods_packages.imported.nix_latex2mathml import nix_latex2mathml
@@ -14989,6 +14992,7 @@ from sods_packages.imported.nix_lazarus_qt5 import nix_lazarus_qt5
 from sods_packages.imported.nix_lazarus_qt6 import nix_lazarus_qt6
 from sods_packages.imported.nix_laze import nix_laze
 from sods_packages.imported.nix_lazpaint import nix_lazpaint
+from sods_packages.imported.nix_lazrs import nix_lazrs
 from sods_packages.imported.nix_lazy_csv import nix_lazy_csv
 from sods_packages.imported.nix_lazy_loader import nix_lazy_loader
 from sods_packages.imported.nix_lazy_object_proxy import nix_lazy_object_proxy
@@ -20205,10 +20209,31 @@ from sods_packages.imported.nix_ots_python import nix_ots_python
 from sods_packages.imported.nix_ott import nix_ott
 from sods_packages.imported.nix_otus_lisp import nix_otus_lisp
 from sods_packages.imported.nix_ouch import nix_ouch
+from sods_packages.imported.nix_oui import nix_oui
 from sods_packages.imported.nix_ounit2 import nix_ounit2
+from sods_packages.imported.nix_ouster_sdk import nix_ouster_sdk
+from sods_packages.imported.nix_out_of_tree import nix_out_of_tree
 from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_outfieldr import nix_outfieldr
+from sods_packages.imported.nix_outfly import nix_outfly
+from sods_packages.imported.nix_outfox import nix_outfox
+from sods_packages.imported.nix_outguess import nix_outguess
+from sods_packages.imported.nix_outils import nix_outils
+from sods_packages.imported.nix_outline import nix_outline
 from sods_packages.imported.nix_outputcheck import nix_outputcheck
+from sods_packages.imported.nix_ov import nix_ov
+from sods_packages.imported.nix_oven_media_engine import nix_oven_media_engine
+from sods_packages.imported.nix_overcommit import nix_overcommit
+from sods_packages.imported.nix_overlayed import nix_overlayed
+from sods_packages.imported.nix_overmind import nix_overmind
+from sods_packages.imported.nix_overpass import nix_overpass
+from sods_packages.imported.nix_overpush import nix_overpush
 from sods_packages.imported.nix_overrides import nix_overrides
+from sods_packages.imported.nix_overskride import nix_overskride
+from sods_packages.imported.nix_oversteer import nix_oversteer
+from sods_packages.imported.nix_overturemaps import nix_overturemaps
+from sods_packages.imported.nix_overused_grotesk import nix_overused_grotesk
+from sods_packages.imported.nix_ovh_ttyrec import nix_ovh_ttyrec
 from sods_packages.imported.nix_owrx_connector import nix_owrx_connector
 from sods_packages.imported.nix_oxygen_icons import nix_oxygen_icons
 from sods_packages.imported.nix_p11_kit import nix_p11_kit
@@ -21222,6 +21247,7 @@ from sods_packages.imported.nix_rolldown import nix_rolldown
 from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
 from sods_packages.imported.nix_romkatv_libgit2 import nix_romkatv_libgit2
 from sods_packages.imported.nix_root import nix_root
+from sods_packages.imported.nix_rosbags import nix_rosbags
 from sods_packages.imported.nix_rosezipper import nix_rosezipper
 from sods_packages.imported.nix_row_types import nix_row_types
 from sods_packages.imported.nix_rpcsvc_proto import nix_rpcsvc_proto
@@ -21366,6 +21392,7 @@ from sods_packages.imported.nix_safe import nix_safe
 from sods_packages.imported.nix_safe_exceptions import nix_safe_exceptions
 from sods_packages.imported.nix_safe_pysha3 import nix_safe_pysha3
 from sods_packages.imported.nix_safehouse import nix_safehouse
+from sods_packages.imported.nix_safelz4 import nix_safelz4
 from sods_packages.imported.nix_safestringlib import nix_safestringlib
 from sods_packages.imported.nix_sailfish_access_control import nix_sailfish_access_control
 from sods_packages.imported.nix_saldo import nix_saldo
@@ -22113,6 +22140,7 @@ from sods_packages.imported.nix_txaio import nix_txaio
 from sods_packages.imported.nix_txt2man import nix_txt2man
 from sods_packages.imported.nix_txt2tags import nix_txt2tags
 from sods_packages.imported.nix_txtorcon import nix_txtorcon
+from sods_packages.imported.nix_ty import nix_ty
 from sods_packages.imported.nix_typed_process import nix_typed_process
 from sods_packages.imported.nix_typeguard import nix_typeguard
 from sods_packages.imported.nix_typer import nix_typer
@@ -30679,6 +30707,7 @@ PACKAGES: Map[str, Package] = Map([
   ('decker', nix_decker),
   ('deckmaster', nix_deckmaster),
   ('decktape', nix_decktape),
+  ('declinate', nix_declinate),
   ('decode-spam-headers', nix_decode_spam_headers),
   ('decoder', nix_decoder),
   ('decompress', nix_decompress),
@@ -37670,6 +37699,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lark', nix_lark),
   ('lark-cli', nix_lark_cli),
   ('lasem', nix_lasem),
+  ('laspy', nix_laspy),
   ('lasso', nix_lasso),
   ('last', nix_last),
   ('last-resort', nix_last_resort),
@@ -37684,6 +37714,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lasuite-drive', nix_lasuite_drive),
   ('lasuite-meet', nix_lasuite_meet),
   ('laszip', nix_laszip),
+  ('laszip-0.3.0', nix_laszip_0_3_0),
   ('laszip-2.2.0', nix_laszip_2_2_0),
   ('latex2html', nix_latex2html),
   ('latex2mathml', nix_latex2mathml),
@@ -37708,6 +37739,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lazarus-qt6', nix_lazarus_qt6),
   ('laze', nix_laze),
   ('lazpaint', nix_lazpaint),
+  ('lazrs', nix_lazrs),
   ('lazy-csv', nix_lazy_csv),
   ('lazy-loader', nix_lazy_loader),
   ('lazy-object-proxy', nix_lazy_object_proxy),
@@ -42924,10 +42956,31 @@ PACKAGES: Map[str, Package] = Map([
   ('ott', nix_ott),
   ('otus-lisp', nix_otus_lisp),
   ('ouch', nix_ouch),
+  ('oui', nix_oui),
   ('ounit2', nix_ounit2),
+  ('ouster-sdk', nix_ouster_sdk),
+  ('out-of-tree', nix_out_of_tree),
   ('outcome', nix_outcome),
+  ('outfieldr', nix_outfieldr),
+  ('outfly', nix_outfly),
+  ('outfox', nix_outfox),
+  ('outguess', nix_outguess),
+  ('outils', nix_outils),
+  ('outline', nix_outline),
   ('outputcheck', nix_outputcheck),
+  ('ov', nix_ov),
+  ('oven-media-engine', nix_oven_media_engine),
+  ('overcommit', nix_overcommit),
+  ('overlayed', nix_overlayed),
+  ('overmind', nix_overmind),
+  ('overpass', nix_overpass),
+  ('overpush', nix_overpush),
   ('overrides', nix_overrides),
+  ('overskride', nix_overskride),
+  ('oversteer', nix_oversteer),
+  ('overturemaps', nix_overturemaps),
+  ('overused-grotesk', nix_overused_grotesk),
+  ('ovh-ttyrec', nix_ovh_ttyrec),
   ('owrx_connector', nix_owrx_connector),
   ('oxygen-icons', nix_oxygen_icons),
   ('p11-kit', nix_p11_kit),
@@ -43941,6 +43994,7 @@ PACKAGES: Map[str, Package] = Map([
   ('roman-numerals', nix_roman_numerals),
   ('romkatv_libgit2', nix_romkatv_libgit2),
   ('root', nix_root),
+  ('rosbags', nix_rosbags),
   ('rosezipper', nix_rosezipper),
   ('row-types', nix_row_types),
   ('rpcsvc-proto', nix_rpcsvc_proto),
@@ -44085,6 +44139,7 @@ PACKAGES: Map[str, Package] = Map([
   ('safe-exceptions', nix_safe_exceptions),
   ('safe-pysha3', nix_safe_pysha3),
   ('safehouse', nix_safehouse),
+  ('safelz4', nix_safelz4),
   ('safestringlib', nix_safestringlib),
   ('sailfish-access-control', nix_sailfish_access_control),
   ('saldo', nix_saldo),
@@ -44832,6 +44887,7 @@ PACKAGES: Map[str, Package] = Map([
   ('txt2man', nix_txt2man),
   ('txt2tags', nix_txt2tags),
   ('txtorcon', nix_txtorcon),
+  ('ty', nix_ty),
   ('typed-process', nix_typed_process),
   ('typeguard', nix_typeguard),
   ('typer', nix_typer),
