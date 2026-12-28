@@ -17169,6 +17169,7 @@ from sods_packages.imported.nix_maildrop import nix_maildrop
 from sods_packages.imported.nix_mailexporter import nix_mailexporter
 from sods_packages.imported.nix_mailman import nix_mailman
 from sods_packages.imported.nix_mailman_hyperkitty import nix_mailman_hyperkitty
+from sods_packages.imported.nix_mailman3_exporter import nix_mailman3_exporter
 from sods_packages.imported.nix_mailman_web import nix_mailman_web
 from sods_packages.imported.nix_mailmerge import nix_mailmerge
 from sods_packages.imported.nix_mailpit import nix_mailpit
@@ -17882,6 +17883,7 @@ from sods_packages.imported.nix_mihomo import nix_mihomo
 from sods_packages.imported.nix_mihomo_tui import nix_mihomo_tui
 from sods_packages.imported.nix_mike import nix_mike
 from sods_packages.imported.nix_mikmod import nix_mikmod
+from sods_packages.imported.nix_mikrotik_exporter_unstable import nix_mikrotik_exporter_unstable
 from sods_packages.imported.nix_miktex import nix_miktex
 from sods_packages.imported.nix_milkytracker import nix_milkytracker
 from sods_packages.imported.nix_mill import nix_mill
@@ -18198,6 +18200,7 @@ from sods_packages.imported.nix_modelscan import nix_modelscan
 from sods_packages.imported.nix_modem_manager_gui import nix_modem_manager_gui
 from sods_packages.imported.nix_modemmanager import nix_modemmanager
 from sods_packages.imported.nix_modemmanager_1_24_2 import nix_modemmanager_1_24_2
+from sods_packages.imported.nix_modemmanager_exporter import nix_modemmanager_exporter
 from sods_packages.imported.nix_modern_cpp_kafka import nix_modern_cpp_kafka
 from sods_packages.imported.nix_modern_uri import nix_modern_uri
 from sods_packages.imported.nix_modprobed_db import nix_modprobed_db
@@ -18254,6 +18257,7 @@ from sods_packages.imported.nix_mongodb_atlas_cli import nix_mongodb_atlas_cli
 from sods_packages.imported.nix_mongodb_ce import nix_mongodb_ce
 from sods_packages.imported.nix_mongodb_cli import nix_mongodb_cli
 from sods_packages.imported.nix_mongodb_compass import nix_mongodb_compass
+from sods_packages.imported.nix_mongodb_exporter import nix_mongodb_exporter
 from sods_packages.imported.nix_mongoengine import nix_mongoengine
 from sods_packages.imported.nix_mongomock import nix_mongomock
 from sods_packages.imported.nix_mongoose import nix_mongoose
@@ -18689,6 +18693,7 @@ from sods_packages.imported.nix_mysql_connector_java import nix_mysql_connector_
 from sods_packages.imported.nix_mysql_shell import nix_mysql_shell
 from sods_packages.imported.nix_mysql_workbench import nix_mysql_workbench
 from sods_packages.imported.nix_mysqlclient import nix_mysqlclient
+from sods_packages.imported.nix_mysqld_exporter import nix_mysqld_exporter
 from sods_packages.imported.nix_mysqltuner import nix_mysqltuner
 from sods_packages.imported.nix_myst_parser import nix_myst_parser
 from sods_packages.imported.nix_mystem import nix_mystem
@@ -19072,6 +19077,8 @@ from sods_packages.imported.nix_nginx_config_formatter import nix_nginx_config_f
 from sods_packages.imported.nix_nginx_doc_unstable import nix_nginx_doc_unstable
 from sods_packages.imported.nix_nginx_language_server import nix_nginx_language_server
 from sods_packages.imported.nix_nginx_sso import nix_nginx_sso
+from sods_packages.imported.nix_nginx_exporter import nix_nginx_exporter
+from sods_packages.imported.nix_nginxlog_exporter import nix_nginxlog_exporter
 from sods_packages.imported.nix_ngircd import nix_ngircd
 from sods_packages.imported.nix_ngrep import nix_ngrep
 from sods_packages.imported.nix_ngrok import nix_ngrok
@@ -19322,6 +19329,7 @@ from sods_packages.imported.nix_noaa_apt import nix_noaa_apt
 from sods_packages.imported.nix_noctalia import nix_noctalia
 from sods_packages.imported.nix_noctalia_greeter import nix_noctalia_greeter
 from sods_packages.imported.nix_nocturne import nix_nocturne
+from sods_packages.imported.nix_node_cert_exporter import nix_node_cert_exporter
 from sods_packages.imported.nix_node_client import nix_node_client
 from sods_packages.imported.nix_node_core_utils import nix_node_core_utils
 from sods_packages.imported.nix_node_gyp import nix_node_gyp
@@ -19330,6 +19338,7 @@ from sods_packages.imported.nix_node_hp_scan_to import nix_node_hp_scan_to
 from sods_packages.imported.nix_node_pre_gyp import nix_node_pre_gyp
 from sods_packages.imported.nix_node_problem_detector import nix_node_problem_detector
 from sods_packages.imported.nix_node_red import nix_node_red
+from sods_packages.imported.nix_node_exporter import nix_node_exporter
 from sods_packages.imported.nix_nodeenv import nix_nodeenv
 from sods_packages.imported.nix_nodehun import nix_nodehun
 from sods_packages.imported.nix_nodeinfo import nix_nodeinfo
@@ -19578,6 +19587,7 @@ from sods_packages.imported.nix_nurl import nix_nurl
 from sods_packages.imported.nix_nushell import nix_nushell
 from sods_packages.imported.nix_nuspell import nix_nuspell
 from sods_packages.imported.nix_nut import nix_nut
+from sods_packages.imported.nix_nut_exporter import nix_nut_exporter
 from sods_packages.imported.nix_nuttcp import nix_nuttcp
 from sods_packages.imported.nix_nuv import nix_nuv
 from sods_packages.imported.nix_nuweb import nix_nuweb
@@ -21094,6 +21104,7 @@ from sods_packages.imported.nix_pgagroal import nix_pgagroal
 from sods_packages.imported.nix_pgbackrest import nix_pgbackrest
 from sods_packages.imported.nix_pgbadger import nix_pgbadger
 from sods_packages.imported.nix_pgbouncer import nix_pgbouncer
+from sods_packages.imported.nix_pgbouncer_exporter import nix_pgbouncer_exporter
 from sods_packages.imported.nix_pgcenter import nix_pgcenter
 from sods_packages.imported.nix_pgcli import nix_pgcli
 from sods_packages.imported.nix_pgcopydb import nix_pgcopydb
@@ -21167,6 +21178,7 @@ from sods_packages.imported.nix_photoqt import nix_photoqt
 from sods_packages.imported.nix_phototonic import nix_phototonic
 from sods_packages.imported.nix_photoview import nix_photoview
 from sods_packages.imported.nix_php import nix_php
+from sods_packages.imported.nix_php_fpm_exporter import nix_php_fpm_exporter
 from sods_packages.imported.nix_phpactor import nix_phpactor
 from sods_packages.imported.nix_phpantom_lsp import nix_phpantom_lsp
 from sods_packages.imported.nix_phpdocumentor import nix_phpdocumentor
@@ -21233,6 +21245,7 @@ from sods_packages.imported.nix_pigment import nix_pigment
 from sods_packages.imported.nix_pigpio import nix_pigpio
 from sods_packages.imported.nix_pigz import nix_pigz
 from sods_packages.imported.nix_pihole import nix_pihole
+from sods_packages.imported.nix_pihole_exporter import nix_pihole_exporter
 from sods_packages.imported.nix_pihole_ftl import nix_pihole_ftl
 from sods_packages.imported.nix_pihole_web import nix_pihole_web
 from sods_packages.imported.nix_pijuice import nix_pijuice
@@ -21277,6 +21290,7 @@ from sods_packages.imported.nix_pinentry_qt import nix_pinentry_qt
 from sods_packages.imported.nix_pinentry_rofi import nix_pinentry_rofi
 from sods_packages.imported.nix_pinentry_tty import nix_pinentry_tty
 from sods_packages.imported.nix_pinfo import nix_pinfo
+from sods_packages.imported.nix_ping_exporter import nix_ping_exporter
 from sods_packages.imported.nix_ping3 import nix_ping3
 from sods_packages.imported.nix_pingme import nix_pingme
 from sods_packages.imported.nix_pingr import nix_pingr
@@ -21682,9 +21696,11 @@ from sods_packages.imported.nix_postcss import nix_postcss
 from sods_packages.imported.nix_posteid_seed_extractor import nix_posteid_seed_extractor
 from sods_packages.imported.nix_postfix import nix_postfix
 from sods_packages.imported.nix_postfix_tlspol import nix_postfix_tlspol
+from sods_packages.imported.nix_postfix_exporter import nix_postfix_exporter
 from sods_packages.imported.nix_postfixadmin import nix_postfixadmin
 from sods_packages.imported.nix_postgres_language_server import nix_postgres_language_server
 from sods_packages.imported.nix_postgres_websockets import nix_postgres_websockets
+from sods_packages.imported.nix_postgres_exporter import nix_postgres_exporter
 from sods_packages.imported.nix_postgresql import nix_postgresql
 from sods_packages.imported.nix_postgresql_and_plugins import nix_postgresql_and_plugins
 from sods_packages.imported.nix_postgresql_binary import nix_postgresql_binary
@@ -21966,6 +21982,7 @@ from sods_packages.imported.nix_proc_cli import nix_proc_cli
 from sods_packages.imported.nix_procdump import nix_procdump
 from sods_packages.imported.nix_process_compose import nix_process_compose
 from sods_packages.imported.nix_process_cpp import nix_process_cpp
+from sods_packages.imported.nix_process_exporter import nix_process_exporter
 from sods_packages.imported.nix_process_extras import nix_process_extras
 from sods_packages.imported.nix_process_tests import nix_process_tests
 from sods_packages.imported.nix_process_viewer import nix_process_viewer
@@ -22021,11 +22038,19 @@ from sods_packages.imported.nix_prometheus_klipper_exporter import nix_prometheu
 from sods_packages.imported.nix_prometheus_kvrocks_exporter import nix_prometheus_kvrocks_exporter
 from sods_packages.imported.nix_prometheus_libvirt_exporter import nix_prometheus_libvirt_exporter
 from sods_packages.imported.nix_prometheus_metrics_ghc import nix_prometheus_metrics_ghc
+from sods_packages.imported.nix_prometheus_modbus_exporter import nix_prometheus_modbus_exporter
+from sods_packages.imported.nix_prometheus_nats_exporter import nix_prometheus_nats_exporter
 from sods_packages.imported.nix_prometheus_net import nix_prometheus_net
 from sods_packages.imported.nix_prometheus_net_3_1_2 import nix_prometheus_net_3_1_2
 from sods_packages.imported.nix_prometheus_net_AspNetCore import nix_prometheus_net_AspNetCore
 from sods_packages.imported.nix_prometheus_net_DotNetRuntime import nix_prometheus_net_DotNetRuntime
+from sods_packages.imported.nix_prometheus_nextcloud_exporter import nix_prometheus_nextcloud_exporter
+from sods_packages.imported.nix_prometheus_nftables_exporter import nix_prometheus_nftables_exporter
+from sods_packages.imported.nix_prometheus_nvidia_gpu_exporter import nix_prometheus_nvidia_gpu_exporter
+from sods_packages.imported.nix_prometheus_opnsense_exporter import nix_prometheus_opnsense_exporter
 from sods_packages.imported.nix_prometheus_packet_sd import nix_prometheus_packet_sd
+from sods_packages.imported.nix_prometheus_paperless_exporter import nix_prometheus_paperless_exporter
+from sods_packages.imported.nix_prometheus_podman_exporter import nix_prometheus_podman_exporter
 from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
 from sods_packages.imported.nix_proot import nix_proot
 from sods_packages.imported.nix_propcache import nix_propcache
@@ -41381,6 +41406,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mailexporter', nix_mailexporter),
   ('mailman', nix_mailman),
   ('mailman-hyperkitty', nix_mailman_hyperkitty),
+  ('mailman3-exporter', nix_mailman3_exporter),
   ('mailman_web', nix_mailman_web),
   ('mailmerge', nix_mailmerge),
   ('mailpit', nix_mailpit),
@@ -42094,6 +42120,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mihomo-tui', nix_mihomo_tui),
   ('mike', nix_mike),
   ('mikmod', nix_mikmod),
+  ('mikrotik-exporter-unstable', nix_mikrotik_exporter_unstable),
   ('miktex', nix_miktex),
   ('milkytracker', nix_milkytracker),
   ('mill', nix_mill),
@@ -42410,6 +42437,7 @@ PACKAGES: Map[str, Package] = Map([
   ('modem-manager-gui', nix_modem_manager_gui),
   ('modemmanager', nix_modemmanager),
   ('modemmanager-1.24.2', nix_modemmanager_1_24_2),
+  ('modemmanager-exporter', nix_modemmanager_exporter),
   ('modern-cpp-kafka', nix_modern_cpp_kafka),
   ('modern-uri', nix_modern_uri),
   ('modprobed-db', nix_modprobed_db),
@@ -42466,6 +42494,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mongodb-ce', nix_mongodb_ce),
   ('mongodb-cli', nix_mongodb_cli),
   ('mongodb-compass', nix_mongodb_compass),
+  ('mongodb_exporter', nix_mongodb_exporter),
   ('mongoengine', nix_mongoengine),
   ('mongomock', nix_mongomock),
   ('mongoose', nix_mongoose),
@@ -42901,6 +42930,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mysql-shell', nix_mysql_shell),
   ('mysql-workbench', nix_mysql_workbench),
   ('mysqlclient', nix_mysqlclient),
+  ('mysqld_exporter', nix_mysqld_exporter),
   ('mysqltuner', nix_mysqltuner),
   ('myst-parser', nix_myst_parser),
   ('mystem', nix_mystem),
@@ -43284,6 +43314,8 @@ PACKAGES: Map[str, Package] = Map([
   ('nginx-doc-unstable', nix_nginx_doc_unstable),
   ('nginx-language-server', nix_nginx_language_server),
   ('nginx-sso', nix_nginx_sso),
+  ('nginx_exporter', nix_nginx_exporter),
+  ('nginxlog_exporter', nix_nginxlog_exporter),
   ('ngircd', nix_ngircd),
   ('ngrep', nix_ngrep),
   ('ngrok', nix_ngrok),
@@ -43534,6 +43566,7 @@ PACKAGES: Map[str, Package] = Map([
   ('noctalia', nix_noctalia),
   ('noctalia-greeter', nix_noctalia_greeter),
   ('nocturne', nix_nocturne),
+  ('node-cert-exporter', nix_node_cert_exporter),
   ('node-client', nix_node_client),
   ('node-core-utils', nix_node_core_utils),
   ('node-gyp', nix_node_gyp),
@@ -43542,6 +43575,7 @@ PACKAGES: Map[str, Package] = Map([
   ('node-pre-gyp', nix_node_pre_gyp),
   ('node-problem-detector', nix_node_problem_detector),
   ('node-red', nix_node_red),
+  ('node_exporter', nix_node_exporter),
   ('nodeenv', nix_nodeenv),
   ('nodehun', nix_nodehun),
   ('nodeinfo', nix_nodeinfo),
@@ -43790,6 +43824,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nushell', nix_nushell),
   ('nuspell', nix_nuspell),
   ('nut', nix_nut),
+  ('nut-exporter', nix_nut_exporter),
   ('nuttcp', nix_nuttcp),
   ('nuv', nix_nuv),
   ('nuweb', nix_nuweb),
@@ -45306,6 +45341,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pgbackrest', nix_pgbackrest),
   ('pgbadger', nix_pgbadger),
   ('pgbouncer', nix_pgbouncer),
+  ('pgbouncer-exporter', nix_pgbouncer_exporter),
   ('pgcenter', nix_pgcenter),
   ('pgcli', nix_pgcli),
   ('pgcopydb', nix_pgcopydb),
@@ -45379,6 +45415,7 @@ PACKAGES: Map[str, Package] = Map([
   ('phototonic', nix_phototonic),
   ('photoview', nix_photoview),
   ('php', nix_php),
+  ('php-fpm_exporter', nix_php_fpm_exporter),
   ('phpactor', nix_phpactor),
   ('phpantom-lsp', nix_phpantom_lsp),
   ('phpdocumentor', nix_phpdocumentor),
@@ -45445,6 +45482,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pigpio', nix_pigpio),
   ('pigz', nix_pigz),
   ('pihole', nix_pihole),
+  ('pihole-exporter', nix_pihole_exporter),
   ('pihole-ftl', nix_pihole_ftl),
   ('pihole-web', nix_pihole_web),
   ('pijuice', nix_pijuice),
@@ -45489,6 +45527,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pinentry-rofi', nix_pinentry_rofi),
   ('pinentry-tty', nix_pinentry_tty),
   ('pinfo', nix_pinfo),
+  ('ping-exporter', nix_ping_exporter),
   ('ping3', nix_ping3),
   ('pingme', nix_pingme),
   ('pingr', nix_pingr),
@@ -45894,9 +45933,11 @@ PACKAGES: Map[str, Package] = Map([
   ('posteid-seed-extractor', nix_posteid_seed_extractor),
   ('postfix', nix_postfix),
   ('postfix-tlspol', nix_postfix_tlspol),
+  ('postfix_exporter', nix_postfix_exporter),
   ('postfixadmin', nix_postfixadmin),
   ('postgres-language-server', nix_postgres_language_server),
   ('postgres-websockets', nix_postgres_websockets),
+  ('postgres_exporter', nix_postgres_exporter),
   ('postgresql', nix_postgresql),
   ('postgresql-and-plugins', nix_postgresql_and_plugins),
   ('postgresql-binary', nix_postgresql_binary),
@@ -46178,6 +46219,7 @@ PACKAGES: Map[str, Package] = Map([
   ('procdump', nix_procdump),
   ('process-compose', nix_process_compose),
   ('process-cpp', nix_process_cpp),
+  ('process-exporter', nix_process_exporter),
   ('process-extras', nix_process_extras),
   ('process-tests', nix_process_tests),
   ('process-viewer', nix_process_viewer),
@@ -46233,11 +46275,19 @@ PACKAGES: Map[str, Package] = Map([
   ('prometheus-kvrocks-exporter', nix_prometheus_kvrocks_exporter),
   ('prometheus-libvirt-exporter', nix_prometheus_libvirt_exporter),
   ('prometheus-metrics-ghc', nix_prometheus_metrics_ghc),
+  ('prometheus-modbus-exporter', nix_prometheus_modbus_exporter),
+  ('prometheus-nats-exporter', nix_prometheus_nats_exporter),
   ('prometheus-net', nix_prometheus_net),
   ('prometheus-net-3.1.2', nix_prometheus_net_3_1_2),
   ('prometheus-net.AspNetCore', nix_prometheus_net_AspNetCore),
   ('prometheus-net.DotNetRuntime', nix_prometheus_net_DotNetRuntime),
+  ('prometheus-nextcloud-exporter', nix_prometheus_nextcloud_exporter),
+  ('prometheus-nftables-exporter', nix_prometheus_nftables_exporter),
+  ('prometheus-nvidia-gpu-exporter', nix_prometheus_nvidia_gpu_exporter),
+  ('prometheus-opnsense-exporter', nix_prometheus_opnsense_exporter),
   ('prometheus-packet-sd', nix_prometheus_packet_sd),
+  ('prometheus-paperless-exporter', nix_prometheus_paperless_exporter),
+  ('prometheus-podman-exporter', nix_prometheus_podman_exporter),
   ('prompt-toolkit', nix_prompt_toolkit),
   ('proot', nix_proot),
   ('propcache', nix_propcache),

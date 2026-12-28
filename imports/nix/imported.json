@@ -105440,6 +105440,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mailman_hyperkitty"
   },
+  "mailman3-exporter": {
+    "attr": "prometheus-mailman3-exporter",
+    "module": "nix_mailman3_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailman3_exporter"
+  },
   "mailman_web": {
     "attr": "mailman-web",
     "module": "nix_mailman_web",
@@ -109798,6 +109804,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mikmod"
   },
+  "mikrotik-exporter-unstable": {
+    "attr": "prometheus-mikrotik-exporter",
+    "module": "nix_mikrotik_exporter_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mikrotik_exporter_unstable"
+  },
   "miktex": {
     "attr": "miktex",
     "module": "nix_miktex",
@@ -111747,6 +111759,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_modemmanager_1_24_2"
   },
+  "modemmanager-exporter": {
+    "attr": "prometheus-modemmanager-exporter",
+    "module": "nix_modemmanager_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_modemmanager_exporter"
+  },
   "modern-cpp-kafka": {
     "attr": "modern-cpp-kafka",
     "module": "nix_modern_cpp_kafka",
@@ -112088,6 +112106,12 @@
     "module": "nix_mongodb_compass",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mongodb_compass"
+  },
+  "mongodb_exporter": {
+    "attr": "prometheus-mongodb-exporter",
+    "module": "nix_mongodb_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mongodb_exporter"
   },
   "mongoengine": {
     "attr": "dependency:/nix/store/kvw2zwjiyc6418ibbbbjjh27qb7mlbga-python3.14-mongoengine-0.29.1.drv",
@@ -114760,6 +114784,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mysqlclient"
   },
+  "mysqld_exporter": {
+    "attr": "prometheus-mysqld-exporter",
+    "module": "nix_mysqld_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mysqld_exporter"
+  },
   "mysqltuner": {
     "attr": "mysqltuner",
     "module": "nix_mysqltuner",
@@ -117131,6 +117161,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nginx_sso"
   },
+  "nginx_exporter": {
+    "attr": "prometheus-nginx-exporter",
+    "module": "nix_nginx_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nginx_exporter"
+  },
+  "nginxlog_exporter": {
+    "attr": "prometheus-nginxlog-exporter",
+    "module": "nix_nginxlog_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nginxlog_exporter"
+  },
   "ngircd": {
     "attr": "ngircd",
     "module": "nix_ngircd",
@@ -118655,6 +118697,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nocturne"
   },
+  "node-cert-exporter": {
+    "attr": "prometheus-node-cert-exporter",
+    "module": "nix_node_cert_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_node_cert_exporter"
+  },
   "node-client": {
     "attr": "neovim-node-client",
     "module": "nix_node_client",
@@ -118702,6 +118750,12 @@
     "module": "nix_node_red",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_node_red"
+  },
+  "node_exporter": {
+    "attr": "prometheus-node-exporter",
+    "module": "nix_node_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_node_exporter"
   },
   "nodeenv": {
     "attr": "nodeenv",
@@ -120237,6 +120291,12 @@
     "module": "nix_nut",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nut"
+  },
+  "nut-exporter": {
+    "attr": "prometheus-nut-exporter",
+    "module": "nix_nut_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nut_exporter"
   },
   "nuttcp": {
     "attr": "nuttcp",
@@ -129605,6 +129665,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pgbouncer"
   },
+  "pgbouncer-exporter": {
+    "attr": "prometheus-pgbouncer-exporter",
+    "module": "nix_pgbouncer_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgbouncer_exporter"
+  },
   "pgcenter": {
     "attr": "pgcenter",
     "module": "nix_pgcenter",
@@ -130062,6 +130128,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_php"
   },
+  "php-fpm_exporter": {
+    "attr": "prometheus-php-fpm-exporter",
+    "module": "nix_php_fpm_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_php_fpm_exporter"
+  },
   "phpactor": {
     "attr": "phpactor",
     "module": "nix_phpactor",
@@ -130461,6 +130533,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pihole"
   },
+  "pihole-exporter": {
+    "attr": "prometheus-pihole-exporter",
+    "module": "nix_pihole_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pihole_exporter"
+  },
   "pihole-ftl": {
     "attr": "pihole-ftl",
     "module": "nix_pihole_ftl",
@@ -130727,6 +130805,12 @@
     "module": "nix_pinfo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pinfo"
+  },
+  "ping-exporter": {
+    "attr": "prometheus-ping-exporter",
+    "module": "nix_ping_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ping_exporter"
   },
   "ping3": {
     "attr": "dependency:/nix/store/2andcwrg5b7gv5yjcyyyag0p271cgzr6-python3.14-ping3-5.1.6.drv",
@@ -133205,6 +133289,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_postfix_tlspol"
   },
+  "postfix_exporter": {
+    "attr": "prometheus-postfix-exporter",
+    "module": "nix_postfix_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_postfix_exporter"
+  },
   "postfixadmin": {
     "attr": "postfixadmin",
     "module": "nix_postfixadmin",
@@ -133225,6 +133315,12 @@
     "module": "nix_postgres_websockets",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_postgres_websockets"
+  },
+  "postgres_exporter": {
+    "attr": "prometheus-postgres-exporter",
+    "module": "nix_postgres_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_postgres_exporter"
   },
   "postgresql": {
     "aliases": [
@@ -134943,6 +135039,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_process_cpp"
   },
+  "process-exporter": {
+    "attr": "prometheus-process-exporter",
+    "module": "nix_process_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_process_exporter"
+  },
   "process-extras": {
     "attr": "dependency:/nix/store/crndmcb2g0ix5fah9m5z9rb2zcdpl0yz-process-extras-0.7.4.drv",
     "module": "nix_process_extras",
@@ -135276,6 +135378,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prometheus_metrics_ghc"
   },
+  "prometheus-modbus-exporter": {
+    "attr": "prometheus-modbus-exporter",
+    "module": "nix_prometheus_modbus_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_modbus_exporter"
+  },
+  "prometheus-nats-exporter": {
+    "attr": "prometheus-nats-exporter",
+    "module": "nix_prometheus_nats_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_nats_exporter"
+  },
   "prometheus-net": {
     "attr": "dependency:/nix/store/c7vw359p1kklf4v0yvdbr0rd385prif8-prometheus-net-8.2.1.drv",
     "module": "nix_prometheus_net",
@@ -135300,11 +135414,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prometheus_net_DotNetRuntime"
   },
+  "prometheus-nextcloud-exporter": {
+    "attr": "prometheus-nextcloud-exporter",
+    "module": "nix_prometheus_nextcloud_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_nextcloud_exporter"
+  },
+  "prometheus-nftables-exporter": {
+    "attr": "prometheus-nftables-exporter",
+    "module": "nix_prometheus_nftables_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_nftables_exporter"
+  },
+  "prometheus-nvidia-gpu-exporter": {
+    "attr": "prometheus-nvidia-gpu-exporter",
+    "module": "nix_prometheus_nvidia_gpu_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_nvidia_gpu_exporter"
+  },
+  "prometheus-opnsense-exporter": {
+    "attr": "prometheus-opnsense-exporter",
+    "module": "nix_prometheus_opnsense_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_opnsense_exporter"
+  },
   "prometheus-packet-sd": {
     "attr": "packet-sd",
     "module": "nix_prometheus_packet_sd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prometheus_packet_sd"
+  },
+  "prometheus-paperless-exporter": {
+    "attr": "prometheus-paperless-exporter",
+    "module": "nix_prometheus_paperless_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_paperless_exporter"
+  },
+  "prometheus-podman-exporter": {
+    "attr": "prometheus-podman-exporter",
+    "module": "nix_prometheus_podman_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_podman_exporter"
   },
   "prompt-toolkit": {
     "attr": "dependency:/nix/store/l0g3ix3dkvwnvib7v1hsn9fag72jg2ff-python3.14-prompt-toolkit-3.0.53.drv",
