@@ -17230,9 +17230,30 @@ from sods_packages.imported.nix_mopidy_youtube import nix_mopidy_youtube
 from sods_packages.imported.nix_mopidy_ytmusic import nix_mopidy_ytmusic
 from sods_packages.imported.nix_moproxy import nix_moproxy
 from sods_packages.imported.nix_mopsa import nix_mopsa
+from sods_packages.imported.nix_moq import nix_moq
+from sods_packages.imported.nix_moralerspace import nix_moralerspace
+from sods_packages.imported.nix_moralerspace_hw import nix_moralerspace_hw
+from sods_packages.imported.nix_moralerspace_hwjpdoc import nix_moralerspace_hwjpdoc
+from sods_packages.imported.nix_moralerspace_jpdoc import nix_moralerspace_jpdoc
 from sods_packages.imported.nix_more_itertools import nix_more_itertools
 from sods_packages.imported.nix_moreutils import nix_moreutils
+from sods_packages.imported.nix_morewaita_icon_theme import nix_morewaita_icon_theme
+from sods_packages.imported.nix_morf import nix_morf
+from sods_packages.imported.nix_morgen import nix_morgen
+from sods_packages.imported.nix_moria import nix_moria
+from sods_packages.imported.nix_moribito import nix_moribito
+from sods_packages.imported.nix_morph import nix_morph
+from sods_packages.imported.nix_morphe_desktop import nix_morphe_desktop
+from sods_packages.imported.nix_morphosis import nix_morphosis
+from sods_packages.imported.nix_morse import nix_morse
+from sods_packages.imported.nix_morse_cli import nix_morse_cli
+from sods_packages.imported.nix_morsel import nix_morsel
+from sods_packages.imported.nix_mosdepth import nix_mosdepth
+from sods_packages.imported.nix_mosdns import nix_mosdns
+from sods_packages.imported.nix_moserial import nix_moserial
 from sods_packages.imported.nix_mosflm import nix_mosflm
+from sods_packages.imported.nix_mosh import nix_mosh
+from sods_packages.imported.nix_moshi import nix_moshi
 from sods_packages.imported.nix_mosquitto import nix_mosquitto
 from sods_packages.imported.nix_motif import nix_motif
 from sods_packages.imported.nix_motion import nix_motion
@@ -37255,9 +37276,30 @@ PACKAGES: Map[str, Package] = Map([
   ('mopidy-ytmusic', nix_mopidy_ytmusic),
   ('moproxy', nix_moproxy),
   ('mopsa', nix_mopsa),
+  ('moq', nix_moq),
+  ('moralerspace', nix_moralerspace),
+  ('moralerspace-hw', nix_moralerspace_hw),
+  ('moralerspace-hwjpdoc', nix_moralerspace_hwjpdoc),
+  ('moralerspace-jpdoc', nix_moralerspace_jpdoc),
   ('more-itertools', nix_more_itertools),
   ('moreutils', nix_moreutils),
+  ('morewaita-icon-theme', nix_morewaita_icon_theme),
+  ('morf', nix_morf),
+  ('morgen', nix_morgen),
+  ('moria', nix_moria),
+  ('moribito', nix_moribito),
+  ('morph', nix_morph),
+  ('morphe-desktop', nix_morphe_desktop),
+  ('morphosis', nix_morphosis),
+  ('morse', nix_morse),
+  ('morse-cli', nix_morse_cli),
+  ('morsel', nix_morsel),
+  ('mosdepth', nix_mosdepth),
+  ('mosdns', nix_mosdns),
+  ('moserial', nix_moserial),
   ('mosflm', nix_mosflm),
+  ('mosh', nix_mosh),
+  ('moshi', nix_moshi),
   ('mosquitto', nix_mosquitto),
   ('motif', nix_motif),
   ('motion', nix_motion),
