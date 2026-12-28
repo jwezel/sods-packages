@@ -21108,13 +21108,34 @@ from sods_packages.imported.nix_pinokio import nix_pinokio
 from sods_packages.imported.nix_pinpoint import nix_pinpoint
 from sods_packages.imported.nix_pinsel import nix_pinsel
 from sods_packages.imported.nix_pint import nix_pint
+from sods_packages.imported.nix_pinyin_tool import nix_pinyin_tool
+from sods_packages.imported.nix_pioasm import nix_pioasm
+from sods_packages.imported.nix_pioneer import nix_pioneer
+from sods_packages.imported.nix_pioneers import nix_pioneers
 from sods_packages.imported.nix_pip import nix_pip
+from sods_packages.imported.nix_pip_audit import nix_pip_audit
 from sods_packages.imported.nix_pip_install_test import nix_pip_install_test
 from sods_packages.imported.nix_pipcl import nix_pipcl
+from sods_packages.imported.nix_pipe_rename import nix_pipe_rename
 from sods_packages.imported.nix_pipe_viewer import nix_pipe_viewer
+from sods_packages.imported.nix_pipectl import nix_pipectl
+from sods_packages.imported.nix_piped import nix_piped
+from sods_packages.imported.nix_pipeform import nix_pipeform
+from sods_packages.imported.nix_pipekit import nix_pipekit
+from sods_packages.imported.nix_pipelight import nix_pipelight
+from sods_packages.imported.nix_pipeline import nix_pipeline
+from sods_packages.imported.nix_pipenv import nix_pipenv
+from sods_packages.imported.nix_pipenv_poetry_migrate import nix_pipenv_poetry_migrate
+from sods_packages.imported.nix_piper import nix_piper
 from sods_packages.imported.nix_piper_phonemize import nix_piper_phonemize
 from sods_packages.imported.nix_piper_tts import nix_piper_tts
+from sods_packages.imported.nix_pipes import nix_pipes
+from sods_packages.imported.nix_pipes_rs import nix_pipes_rs
+from sods_packages.imported.nix_pipet import nix_pipet
+from sods_packages.imported.nix_pipeweaver import nix_pipeweaver
 from sods_packages.imported.nix_pipewire import nix_pipewire
+from sods_packages.imported.nix_pipewire_control_center import nix_pipewire_control_center
+from sods_packages.imported.nix_pipeworld import nix_pipeworld
 from sods_packages.imported.nix_piqi import nix_piqi
 from sods_packages.imported.nix_piqi_ocaml import nix_piqi_ocaml
 from sods_packages.imported.nix_pivy import nix_pivy
@@ -23229,6 +23250,7 @@ from sods_packages.imported.nix_why3 import nix_why3
 from sods_packages.imported.nix_widgetsnbextension import nix_widgetsnbextension
 from sods_packages.imported.nix_wildmidi import nix_wildmidi
 from sods_packages.imported.nix_wimlib import nix_wimlib
+from sods_packages.imported.nix_wine_staging import nix_wine_staging
 from sods_packages.imported.nix_wine_wow64 import nix_wine_wow64
 from sods_packages.imported.nix_wingpanel import nix_wingpanel
 from sods_packages.imported.nix_wingpanel_indicator_sound import nix_wingpanel_indicator_sound
@@ -44637,13 +44659,34 @@ PACKAGES: Map[str, Package] = Map([
   ('pinpoint', nix_pinpoint),
   ('pinsel', nix_pinsel),
   ('pint', nix_pint),
+  ('pinyin-tool', nix_pinyin_tool),
+  ('pioasm', nix_pioasm),
+  ('pioneer', nix_pioneer),
+  ('pioneers', nix_pioneers),
   ('pip', nix_pip),
+  ('pip-audit', nix_pip_audit),
   ('pip-install-test', nix_pip_install_test),
   ('pipcl', nix_pipcl),
+  ('pipe-rename', nix_pipe_rename),
   ('pipe-viewer', nix_pipe_viewer),
+  ('pipectl', nix_pipectl),
+  ('piped', nix_piped),
+  ('pipeform', nix_pipeform),
+  ('pipekit', nix_pipekit),
+  ('pipelight', nix_pipelight),
+  ('pipeline', nix_pipeline),
+  ('pipenv', nix_pipenv),
+  ('pipenv-poetry-migrate', nix_pipenv_poetry_migrate),
+  ('piper', nix_piper),
   ('piper-phonemize', nix_piper_phonemize),
   ('piper-tts', nix_piper_tts),
+  ('pipes', nix_pipes),
+  ('pipes-rs', nix_pipes_rs),
+  ('pipet', nix_pipet),
+  ('pipeweaver', nix_pipeweaver),
   ('pipewire', nix_pipewire),
+  ('pipewire-control-center', nix_pipewire_control_center),
+  ('pipeworld', nix_pipeworld),
   ('piqi', nix_piqi),
   ('piqi-ocaml', nix_piqi_ocaml),
   ('pivy', nix_pivy),
@@ -46758,6 +46801,7 @@ PACKAGES: Map[str, Package] = Map([
   ('widgetsnbextension', nix_widgetsnbextension),
   ('wildmidi', nix_wildmidi),
   ('wimlib', nix_wimlib),
+  ('wine-staging', nix_wine_staging),
   ('wine-wow64', nix_wine_wow64),
   ('wingpanel', nix_wingpanel),
   ('wingpanel-indicator-sound', nix_wingpanel_indicator_sound),
