@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "nix-prefetch-hg",
   "error": "nix-prefetch-hg: missing source metadata",
+  "last_triage_at": "2026-12-28T10:02:09Z",
+  "last_triage_error": "Applied fixes: added compact manual package nix-prefetch-hg (nix_nix_prefetch_hg.py, manifest, registry) wrapping the pinned Nixpkgs script with bash/coreutils/mercurial; skip check for libuv (root test failures); setuptools (nix_setuptools.py) now installs via setup.py with packaging input because pip cannot generate metadata before setuptools is installed; CUnit runs autoreconf -fi in bootstrap (stale tarball files); pip inputs trimmed (sphinx docs chain); re2 test-only inputs gtest/gbenchmark removed; libarchive glibc-locales test-only input removed. Remaining: rebuild libarchive/cmake/re2/google-re2/mercurial dependency chain (libarchive glibc-locales removal not yet verified), then finish and verify `sods build nix-prefetch-hg`; glibc-locales package itself is broken under the generic gnu build system (LD_LIBRARY_PATH leak with glibc input) if it is reached again.",
   "metadata": {
     "attr": "nix-prefetch-hg",
     "availableOnHost": true,
