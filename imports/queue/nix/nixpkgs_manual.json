@@ -1,0 +1,51 @@
+{
+  "attr": "nixpkgs-manual",
+  "error": "nixpkgs-manual: missing source metadata",
+  "metadata": {
+    "attr": "nixpkgs-manual",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/yhxacx9mk41m4dm6jdprqfz7cr7xz4g9-nixpkgs-manual-27.05.drv": {
+        "attr": "nixpkgs-manual",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/yhxacx9mk41m4dm6jdprqfz7cr7xz4g9-nixpkgs-manual-27.05.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "nixpkgs-manual-27.05",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "nixpkgs-manual",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "27.05"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/yhxacx9mk41m4dm6jdprqfz7cr7xz4g9-nixpkgs-manual-27.05.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "nixpkgs-manual-27.05",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "nixpkgs-manual",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "27.05"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

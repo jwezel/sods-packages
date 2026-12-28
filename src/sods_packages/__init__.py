@@ -18615,10 +18615,24 @@ from sods_packages.imported.nix_nixos_icons import nix_nixos_icons
 from sods_packages.imported.nix_nixos_shell import nix_nixos_shell
 from sods_packages.imported.nix_nixoscope import nix_nixoscope
 from sods_packages.imported.nix_nixpacks import nix_nixpacks
+from sods_packages.imported.nix_nixpkgs_fmt import nix_nixpkgs_fmt
+from sods_packages.imported.nix_nixpkgs_hammering import nix_nixpkgs_hammering
+from sods_packages.imported.nix_nixpkgs_lint import nix_nixpkgs_lint
+from sods_packages.imported.nix_nixpkgs_pytools import nix_nixpkgs_pytools
+from sods_packages.imported.nix_nixpkgs_review import nix_nixpkgs_review
+from sods_packages.imported.nix_nixpkgs_track import nix_nixpkgs_track
+from sods_packages.imported.nix_nixpkgs_vet import nix_nixpkgs_vet
+from sods_packages.imported.nix_nixseparatedebuginfod2 import nix_nixseparatedebuginfod2
 from sods_packages.imported.nix_nixt import nix_nixt
+from sods_packages.imported.nix_nixtract import nix_nixtract
+from sods_packages.imported.nix_njam import nix_njam
+from sods_packages.imported.nix_njq import nix_njq
+from sods_packages.imported.nix_nkeys import nix_nkeys
 from sods_packages.imported.nix_nkf import nix_nkf
+from sods_packages.imported.nix_nload import nix_nload
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
 from sods_packages.imported.nix_nlohmann_json_schema_validator import nix_nlohmann_json_schema_validator
+from sods_packages.imported.nix_nlojet import nix_nlojet
 from sods_packages.imported.nix_nlopt import nix_nlopt
 from sods_packages.imported.nix_nltk import nix_nltk
 from sods_packages.imported.nix_nmap import nix_nmap
@@ -39966,10 +39980,24 @@ PACKAGES: Map[str, Package] = Map([
   ('nixos-shell', nix_nixos_shell),
   ('nixoscope', nix_nixoscope),
   ('nixpacks', nix_nixpacks),
+  ('nixpkgs-fmt', nix_nixpkgs_fmt),
+  ('nixpkgs-hammering', nix_nixpkgs_hammering),
+  ('nixpkgs-lint', nix_nixpkgs_lint),
+  ('nixpkgs-pytools', nix_nixpkgs_pytools),
+  ('nixpkgs-review', nix_nixpkgs_review),
+  ('nixpkgs-track', nix_nixpkgs_track),
+  ('nixpkgs-vet', nix_nixpkgs_vet),
+  ('nixseparatedebuginfod2', nix_nixseparatedebuginfod2),
   ('nixt', nix_nixt),
+  ('nixtract', nix_nixtract),
+  ('njam', nix_njam),
+  ('njq', nix_njq),
+  ('nkeys', nix_nkeys),
   ('nkf', nix_nkf),
+  ('nload', nix_nload),
   ('nlohmann_json', nix_nlohmann_json),
   ('nlohmann_json_schema_validator', nix_nlohmann_json_schema_validator),
+  ('nlojet++', nix_nlojet),
   ('nlopt', nix_nlopt),
   ('nltk', nix_nltk),
   ('nmap', nix_nmap),

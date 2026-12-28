@@ -114375,32 +114375,119 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nixpacks"
   },
+  "nixpkgs-fmt": {
+    "attr": "nixpkgs-fmt",
+    "module": "nix_nixpkgs_fmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixpkgs_fmt"
+  },
+  "nixpkgs-hammering": {
+    "attr": "nixpkgs-hammering",
+    "module": "nix_nixpkgs_hammering",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixpkgs_hammering"
+  },
+  "nixpkgs-lint": {
+    "attr": "nixpkgs-lint-community",
+    "module": "nix_nixpkgs_lint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixpkgs_lint"
+  },
+  "nixpkgs-pytools": {
+    "attr": "nixpkgs-pytools",
+    "module": "nix_nixpkgs_pytools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixpkgs_pytools"
+  },
+  "nixpkgs-review": {
+    "aliases": [
+      "nixpkgs-reviewFull"
+    ],
+    "attr": "nixpkgs-review",
+    "module": "nix_nixpkgs_review",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixpkgs_review"
+  },
+  "nixpkgs-track": {
+    "attr": "nixpkgs-track",
+    "module": "nix_nixpkgs_track",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixpkgs_track"
+  },
+  "nixpkgs-vet": {
+    "attr": "nixpkgs-vet",
+    "module": "nix_nixpkgs_vet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixpkgs_vet"
+  },
+  "nixseparatedebuginfod2": {
+    "attr": "nixseparatedebuginfod2",
+    "module": "nix_nixseparatedebuginfod2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixseparatedebuginfod2"
+  },
   "nixt": {
-    "attr": "dependency:/nix/store/9rkrgsli3m2l3a2xkn18yfpam3ichrih-nixt-2.9.4.drv",
+    "attr": "nixt",
     "module": "nix_nixt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nixt"
   },
+  "nixtract": {
+    "attr": "nixtract",
+    "module": "nix_nixtract",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixtract"
+  },
+  "njam": {
+    "attr": "njam",
+    "module": "nix_njam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_njam"
+  },
+  "njq": {
+    "attr": "njq",
+    "module": "nix_njq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_njq"
+  },
+  "nkeys": {
+    "attr": "nkeys",
+    "module": "nix_nkeys",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nkeys"
+  },
   "nkf": {
-    "attr": "dependency:/nix/store/gcwndbhzr4yb5qdsi78rbwq8s2zr40qk-nkf-2.1.5.drv",
+    "attr": "nkf",
     "module": "nix_nkf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nkf"
   },
+  "nload": {
+    "attr": "nload",
+    "module": "nix_nload",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nload"
+  },
   "nlohmann_json": {
-    "attr": "dependency:/nix/store/fzj5xh6jc4a7vn9a5192q53aw004l208-nlohmann_json-3.12.0.drv",
+    "attr": "nlohmann_json",
     "module": "nix_nlohmann_json",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nlohmann_json"
   },
   "nlohmann_json_schema_validator": {
-    "attr": "dependency:/nix/store/mr134xqcip9wkcm6yp782wayfha2pbx9-nlohmann_json_schema_validator-2.4.0.drv",
+    "attr": "nlohmann_json_schema_validator",
     "module": "nix_nlohmann_json_schema_validator",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nlohmann_json_schema_validator"
   },
+  "nlojet++": {
+    "attr": "nlojet",
+    "module": "nix_nlojet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nlojet"
+  },
   "nlopt": {
-    "attr": "dependency:/nix/store/5ihirbh5fr40sbyl6zf6l2wqfc8kxw0h-nlopt-2.11.0.drv",
+    "attr": "nlopt",
     "module": "nix_nlopt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nlopt"
