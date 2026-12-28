@@ -1896,6 +1896,7 @@ from sods_packages.imported.nix_MozWire import nix_MozWire
 from sods_packages.imported.nix_Mozilla_CA import nix_Mozilla_CA
 from sods_packages.imported.nix_Msagl import nix_Msagl
 from sods_packages.imported.nix_MultiVNC import nix_MultiVNC
+from sods_packages.imported.nix_MyCrypto import nix_MyCrypto
 from sods_packages.imported.nix_NAudio_Core import nix_NAudio_Core
 from sods_packages.imported.nix_NAudio_Core_2_2_1 import nix_NAudio_Core_2_2_1
 from sods_packages.imported.nix_NAudio_Vorbis import nix_NAudio_Vorbis
@@ -3690,6 +3691,7 @@ from sods_packages.imported.nix_antiprism import nix_antiprism
 from sods_packages.imported.nix_antiword import nix_antiword
 from sods_packages.imported.nix_antlr import nix_antlr
 from sods_packages.imported.nix_antlr_runtime_cpp import nix_antlr_runtime_cpp
+from sods_packages.imported.nix_antlr_runtime_cpp_4_10_1 import nix_antlr_runtime_cpp_4_10_1
 from sods_packages.imported.nix_antlr_runtime_cpp_4_9_3 import nix_antlr_runtime_cpp_4_9_3
 from sods_packages.imported.nix_antlr4_python3_runtime import nix_antlr4_python3_runtime
 from sods_packages.imported.nix_antonio import nix_antonio
@@ -17843,11 +17845,29 @@ from sods_packages.imported.nix_myanon import nix_myanon
 from sods_packages.imported.nix_mycelium import nix_mycelium
 from sods_packages.imported.nix_mycli import nix_mycli
 from sods_packages.imported.nix_mycorrhiza import nix_mycorrhiza
+from sods_packages.imported.nix_mydumper import nix_mydumper
+from sods_packages.imported.nix_myfitnesspal import nix_myfitnesspal
+from sods_packages.imported.nix_mygpoclient import nix_mygpoclient
+from sods_packages.imported.nix_mygui import nix_mygui
+from sods_packages.imported.nix_myjwt import nix_myjwt
+from sods_packages.imported.nix_myks import nix_myks
+from sods_packages.imported.nix_mylvmbackup import nix_mylvmbackup
+from sods_packages.imported.nix_mymake import nix_mymake
+from sods_packages.imported.nix_myman import nix_myman
+from sods_packages.imported.nix_mymcplus import nix_mymcplus
+from sods_packages.imported.nix_mympd import nix_mympd
+from sods_packages.imported.nix_mynewt_newt import nix_mynewt_newt
+from sods_packages.imported.nix_mynewt_newtmgr import nix_mynewt_newtmgr
+from sods_packages.imported.nix_mypaint import nix_mypaint
 from sods_packages.imported.nix_mypaint_brushes import nix_mypaint_brushes
 from sods_packages.imported.nix_mypy import nix_mypy
 from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
 from sods_packages.imported.nix_mypy_protobuf import nix_mypy_protobuf
+from sods_packages.imported.nix_myrddin import nix_myrddin
+from sods_packages.imported.nix_myrescue import nix_myrescue
+from sods_packages.imported.nix_myrica import nix_myrica
 from sods_packages.imported.nix_mysql_client import nix_mysql_client
+from sods_packages.imported.nix_mysql_shell import nix_mysql_shell
 from sods_packages.imported.nix_mysqlclient import nix_mysqlclient
 from sods_packages.imported.nix_myst_parser import nix_myst_parser
 from sods_packages.imported.nix_mythes import nix_mythes
@@ -22480,6 +22500,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Mozilla-CA', nix_Mozilla_CA),
   ('Msagl', nix_Msagl),
   ('MultiVNC', nix_MultiVNC),
+  ('MyCrypto', nix_MyCrypto),
   ('NAudio.Core', nix_NAudio_Core),
   ('NAudio.Core-2.2.1', nix_NAudio_Core_2_2_1),
   ('NAudio.Vorbis', nix_NAudio_Vorbis),
@@ -24274,6 +24295,7 @@ PACKAGES: Map[str, Package] = Map([
   ('antiword', nix_antiword),
   ('antlr', nix_antlr),
   ('antlr-runtime-cpp', nix_antlr_runtime_cpp),
+  ('antlr-runtime-cpp-4.10.1', nix_antlr_runtime_cpp_4_10_1),
   ('antlr-runtime-cpp-4.9.3', nix_antlr_runtime_cpp_4_9_3),
   ('antlr4-python3-runtime', nix_antlr4_python3_runtime),
   ('antonio', nix_antonio),
@@ -38427,11 +38449,29 @@ PACKAGES: Map[str, Package] = Map([
   ('mycelium', nix_mycelium),
   ('mycli', nix_mycli),
   ('mycorrhiza', nix_mycorrhiza),
+  ('mydumper', nix_mydumper),
+  ('myfitnesspal', nix_myfitnesspal),
+  ('mygpoclient', nix_mygpoclient),
+  ('mygui', nix_mygui),
+  ('myjwt', nix_myjwt),
+  ('myks', nix_myks),
+  ('mylvmbackup', nix_mylvmbackup),
+  ('mymake', nix_mymake),
+  ('myman', nix_myman),
+  ('mymcplus', nix_mymcplus),
+  ('mympd', nix_mympd),
+  ('mynewt-newt', nix_mynewt_newt),
+  ('mynewt-newtmgr', nix_mynewt_newtmgr),
+  ('mypaint', nix_mypaint),
   ('mypaint-brushes', nix_mypaint_brushes),
   ('mypy', nix_mypy),
   ('mypy-extensions', nix_mypy_extensions),
   ('mypy-protobuf', nix_mypy_protobuf),
+  ('myrddin', nix_myrddin),
+  ('myrescue', nix_myrescue),
+  ('myrica', nix_myrica),
   ('mysql-client', nix_mysql_client),
+  ('mysql-shell', nix_mysql_shell),
   ('mysqlclient', nix_mysqlclient),
   ('myst-parser', nix_myst_parser),
   ('mythes', nix_mythes),
