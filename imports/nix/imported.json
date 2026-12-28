@@ -127071,11 +127071,155 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pdfannots2json"
   },
+  "pdfarranger": {
+    "attr": "pdfarranger",
+    "module": "nix_pdfarranger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfarranger"
+  },
+  "pdfchain": {
+    "attr": "pdfchain",
+    "module": "nix_pdfchain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfchain"
+  },
+  "pdfcpu": {
+    "attr": "pdfcpu",
+    "module": "nix_pdfcpu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfcpu"
+  },
+  "pdfcrack": {
+    "attr": "pdfcrack",
+    "module": "nix_pdfcrack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfcrack"
+  },
+  "pdfcraft": {
+    "attr": "pdfcraft",
+    "module": "nix_pdfcraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfcraft"
+  },
+  "pdfdiff": {
+    "attr": "pdfdiff",
+    "module": "nix_pdfdiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfdiff"
+  },
+  "pdfding": {
+    "attr": "pdfding",
+    "module": "nix_pdfding",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfding"
+  },
+  "pdfgrep": {
+    "attr": "pdfgrep",
+    "module": "nix_pdfgrep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfgrep"
+  },
+  "pdfhummus": {
+    "attr": "pdfhummus",
+    "module": "nix_pdfhummus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfhummus"
+  },
+  "pdfid": {
+    "attr": "pdfid",
+    "module": "nix_pdfid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfid"
+  },
+  "pdfjs": {
+    "attr": "pdfjs",
+    "module": "nix_pdfjs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfjs"
+  },
+  "pdfminer-six": {
+    "attr": "pdfminer",
+    "module": "nix_pdfminer_six",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfminer_six"
+  },
+  "pdfmixtool": {
+    "attr": "pdfmixtool",
+    "module": "nix_pdfmixtool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfmixtool"
+  },
+  "pdfmm-unresholved": {
+    "attr": "pdfmm",
+    "module": "nix_pdfmm_unresholved",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfmm_unresholved"
+  },
+  "pdfpc": {
+    "attr": "pdfpc",
+    "module": "nix_pdfpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfpc"
+  },
+  "pdfposter": {
+    "attr": "pdfposter",
+    "module": "nix_pdfposter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfposter"
+  },
+  "pdfrip": {
+    "attr": "pdfrip",
+    "module": "nix_pdfrip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfrip"
+  },
   "pdfrw": {
     "attr": "dependency:/nix/store/kia6w7l788iyaji7hjnzz8pjch88nf69-python3.14-pdfrw-0.4.drv",
     "module": "nix_pdfrw",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pdfrw"
+  },
+  "pdfsam-basic": {
+    "attr": "pdfsam-basic",
+    "module": "nix_pdfsam_basic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfsam_basic"
+  },
+  "pdfsandwich": {
+    "attr": "pdfsandwich",
+    "module": "nix_pdfsandwich",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfsandwich"
+  },
+  "pdfstudio2021": {
+    "attr": "pdfstudio2021",
+    "module": "nix_pdfstudio2021",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfstudio2021"
+  },
+  "pdfstudio2022": {
+    "attr": "pdfstudio2022",
+    "module": "nix_pdfstudio2022",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfstudio2022"
+  },
+  "pdfstudio2023": {
+    "attr": "pdfstudio2023",
+    "module": "nix_pdfstudio2023",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfstudio2023"
+  },
+  "pdfstudio2024": {
+    "attr": "pdfstudio2024",
+    "module": "nix_pdfstudio2024",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfstudio2024"
+  },
+  "pdftk": {
+    "attr": "dependency:/nix/store/z8ir2wn0sg8228y0n5wdiy4mhal8rd2g-pdftk-3.3.3.drv",
+    "module": "nix_pdftk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdftk"
   },
   "pdm-backend": {
     "attr": "dependency:/nix/store/hl82f97s1pwmydjid5qh1lwgl0nwm90l-python3.14-pdm-backend-2.4.9.drv",

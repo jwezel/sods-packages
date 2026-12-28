@@ -20677,7 +20677,31 @@ from sods_packages.imported.nix_pdf4qt import nix_pdf4qt
 from sods_packages.imported.nix_pdfalyzer import nix_pdfalyzer
 from sods_packages.imported.nix_pdfannots import nix_pdfannots
 from sods_packages.imported.nix_pdfannots2json import nix_pdfannots2json
+from sods_packages.imported.nix_pdfarranger import nix_pdfarranger
+from sods_packages.imported.nix_pdfchain import nix_pdfchain
+from sods_packages.imported.nix_pdfcpu import nix_pdfcpu
+from sods_packages.imported.nix_pdfcrack import nix_pdfcrack
+from sods_packages.imported.nix_pdfcraft import nix_pdfcraft
+from sods_packages.imported.nix_pdfdiff import nix_pdfdiff
+from sods_packages.imported.nix_pdfding import nix_pdfding
+from sods_packages.imported.nix_pdfgrep import nix_pdfgrep
+from sods_packages.imported.nix_pdfhummus import nix_pdfhummus
+from sods_packages.imported.nix_pdfid import nix_pdfid
+from sods_packages.imported.nix_pdfjs import nix_pdfjs
+from sods_packages.imported.nix_pdfminer_six import nix_pdfminer_six
+from sods_packages.imported.nix_pdfmixtool import nix_pdfmixtool
+from sods_packages.imported.nix_pdfmm_unresholved import nix_pdfmm_unresholved
+from sods_packages.imported.nix_pdfpc import nix_pdfpc
+from sods_packages.imported.nix_pdfposter import nix_pdfposter
+from sods_packages.imported.nix_pdfrip import nix_pdfrip
 from sods_packages.imported.nix_pdfrw import nix_pdfrw
+from sods_packages.imported.nix_pdfsam_basic import nix_pdfsam_basic
+from sods_packages.imported.nix_pdfsandwich import nix_pdfsandwich
+from sods_packages.imported.nix_pdfstudio2021 import nix_pdfstudio2021
+from sods_packages.imported.nix_pdfstudio2022 import nix_pdfstudio2022
+from sods_packages.imported.nix_pdfstudio2023 import nix_pdfstudio2023
+from sods_packages.imported.nix_pdfstudio2024 import nix_pdfstudio2024
+from sods_packages.imported.nix_pdftk import nix_pdftk
 from sods_packages.imported.nix_pdm_backend import nix_pdm_backend
 from sods_packages.imported.nix_pds import nix_pds
 from sods_packages.imported.nix_pdsadmin import nix_pdsadmin
@@ -43787,7 +43811,31 @@ PACKAGES: Map[str, Package] = Map([
   ('pdfalyzer', nix_pdfalyzer),
   ('pdfannots', nix_pdfannots),
   ('pdfannots2json', nix_pdfannots2json),
+  ('pdfarranger', nix_pdfarranger),
+  ('pdfchain', nix_pdfchain),
+  ('pdfcpu', nix_pdfcpu),
+  ('pdfcrack', nix_pdfcrack),
+  ('pdfcraft', nix_pdfcraft),
+  ('pdfdiff', nix_pdfdiff),
+  ('pdfding', nix_pdfding),
+  ('pdfgrep', nix_pdfgrep),
+  ('pdfhummus', nix_pdfhummus),
+  ('pdfid', nix_pdfid),
+  ('pdfjs', nix_pdfjs),
+  ('pdfminer-six', nix_pdfminer_six),
+  ('pdfmixtool', nix_pdfmixtool),
+  ('pdfmm-unresholved', nix_pdfmm_unresholved),
+  ('pdfpc', nix_pdfpc),
+  ('pdfposter', nix_pdfposter),
+  ('pdfrip', nix_pdfrip),
   ('pdfrw', nix_pdfrw),
+  ('pdfsam-basic', nix_pdfsam_basic),
+  ('pdfsandwich', nix_pdfsandwich),
+  ('pdfstudio2021', nix_pdfstudio2021),
+  ('pdfstudio2022', nix_pdfstudio2022),
+  ('pdfstudio2023', nix_pdfstudio2023),
+  ('pdfstudio2024', nix_pdfstudio2024),
+  ('pdftk', nix_pdftk),
   ('pdm-backend', nix_pdm_backend),
   ('pds', nix_pds),
   ('pdsadmin', nix_pdsadmin),
