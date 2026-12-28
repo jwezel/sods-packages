@@ -2098,6 +2098,7 @@ from sods_packages.imported.nix_NuGet_Versioning_5_9_1_rc_8 import nix_NuGet_Ver
 from sods_packages.imported.nix_NuGet_Versioning_6_3_4 import nix_NuGet_Versioning_6_3_4
 from sods_packages.imported.nix_NuGet_Versioning_8_0_0 import nix_NuGet_Versioning_8_0_0
 from sods_packages.imported.nix_NuGetizer import nix_NuGetizer
+from sods_packages.imported.nix_Nuget import nix_Nuget
 from sods_packages.imported.nix_Nullable import nix_Nullable
 from sods_packages.imported.nix_NumInstances import nix_NumInstances
 from sods_packages.imported.nix_Number_Compare import nix_Number_Compare
@@ -18896,12 +18897,32 @@ from sods_packages.imported.nix_nu_scripts import nix_nu_scripts
 from sods_packages.imported.nix_nuclear import nix_nuclear
 from sods_packages.imported.nix_nuclei import nix_nuclei
 from sods_packages.imported.nix_nuclei_templates import nix_nuclei_templates
+from sods_packages.imported.nix_nucleiparser import nix_nucleiparser
+from sods_packages.imported.nix_nucleus import nix_nucleus
+from sods_packages.imported.nix_nudoku import nix_nudoku
+from sods_packages.imported.nix_nufmt import nix_nufmt
+from sods_packages.imported.nix_nugget_doom import nix_nugget_doom
+from sods_packages.imported.nix_nuked_md import nix_nuked_md
+from sods_packages.imported.nix_nullidentdmod import nix_nullidentdmod
+from sods_packages.imported.nix_nullmailer import nix_nullmailer
+from sods_packages.imported.nix_nulloy import nix_nulloy
+from sods_packages.imported.nix_num_utils import nix_num_utils
 from sods_packages.imported.nix_numactl import nix_numactl
+from sods_packages.imported.nix_numad import nix_numad
+from sods_packages.imported.nix_numatop import nix_numatop
 from sods_packages.imported.nix_numba import nix_numba
 from sods_packages.imported.nix_numbagg import nix_numbagg
+from sods_packages.imported.nix_numbat import nix_numbat
 from sods_packages.imported.nix_numbers import nix_numbers
+from sods_packages.imported.nix_numberstation import nix_numberstation
 from sods_packages.imported.nix_numcodecs import nix_numcodecs
+from sods_packages.imported.nix_numcpp import nix_numcpp
+from sods_packages.imported.nix_numdiff import nix_numdiff
+from sods_packages.imported.nix_numen import nix_numen
 from sods_packages.imported.nix_numexpr import nix_numexpr
+from sods_packages.imported.nix_numix_cursor_theme import nix_numix_cursor_theme
+from sods_packages.imported.nix_numix_gtk_theme import nix_numix_gtk_theme
+from sods_packages.imported.nix_numix_icon_theme import nix_numix_icon_theme
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_numpydoc import nix_numpydoc
 from sods_packages.imported.nix_numsa import nix_numsa
@@ -23695,6 +23716,7 @@ PACKAGES: Map[str, Package] = Map([
   ('NuGet.Versioning-6.3.4', nix_NuGet_Versioning_6_3_4),
   ('NuGet.Versioning-8.0.0', nix_NuGet_Versioning_8_0_0),
   ('NuGetizer', nix_NuGetizer),
+  ('Nuget', nix_Nuget),
   ('Nullable', nix_Nullable),
   ('NumInstances', nix_NumInstances),
   ('Number-Compare', nix_Number_Compare),
@@ -40493,12 +40515,32 @@ PACKAGES: Map[str, Package] = Map([
   ('nuclear', nix_nuclear),
   ('nuclei', nix_nuclei),
   ('nuclei-templates', nix_nuclei_templates),
+  ('nucleiparser', nix_nucleiparser),
+  ('nucleus', nix_nucleus),
+  ('nudoku', nix_nudoku),
+  ('nufmt', nix_nufmt),
+  ('nugget-doom', nix_nugget_doom),
+  ('nuked-md', nix_nuked_md),
+  ('nullidentdmod', nix_nullidentdmod),
+  ('nullmailer', nix_nullmailer),
+  ('nulloy', nix_nulloy),
+  ('num-utils', nix_num_utils),
   ('numactl', nix_numactl),
+  ('numad', nix_numad),
+  ('numatop', nix_numatop),
   ('numba', nix_numba),
   ('numbagg', nix_numbagg),
+  ('numbat', nix_numbat),
   ('numbers', nix_numbers),
+  ('numberstation', nix_numberstation),
   ('numcodecs', nix_numcodecs),
+  ('numcpp', nix_numcpp),
+  ('numdiff', nix_numdiff),
+  ('numen', nix_numen),
   ('numexpr', nix_numexpr),
+  ('numix-cursor-theme', nix_numix_cursor_theme),
+  ('numix-gtk-theme', nix_numix_gtk_theme),
+  ('numix-icon-theme', nix_numix_icon_theme),
   ('numpy', nix_numpy),
   ('numpydoc', nix_numpydoc),
   ('numsa', nix_numsa),

@@ -1,0 +1,51 @@
+{
+  "attr": "nuget-to-json",
+  "error": "nuget-to-json: source is a local path, not a fetchable URL",
+  "metadata": {
+    "attr": "nuget-to-json",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/pc1lrbdcidjzgpk9rwbmc17xr4i1qvwm-nuget-to-json.drv": {
+        "attr": "nuget-to-json",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Convert a nuget packages directory to a lockfile for buildDotnetModule",
+        "doCheck": true,
+        "drvPath": "/nix/store/pc1lrbdcidjzgpk9rwbmc17xr4i1qvwm-nuget-to-json.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "nuget-to-json",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "local",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "Convert a nuget packages directory to a lockfile for buildDotnetModule",
+    "doCheck": true,
+    "drvPath": "/nix/store/pc1lrbdcidjzgpk9rwbmc17xr4i1qvwm-nuget-to-json.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "nuget-to-json",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "local",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "source-unavailable"
+}

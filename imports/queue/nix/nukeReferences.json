@@ -1,0 +1,51 @@
+{
+  "attr": "nukeReferences",
+  "error": "nuke-refs: source is a local path, not a fetchable URL",
+  "metadata": {
+    "attr": "nuke-refs",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/7sfcqpkpmr8l3vzkz1vwammjx73zqgbm-nuke-refs.drv": {
+        "attr": "nuke-refs",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": true,
+        "drvPath": "/nix/store/7sfcqpkpmr8l3vzkz1vwammjx73zqgbm-nuke-refs.drv",
+        "homepage": "",
+        "license": "",
+        "name": "nuke-refs",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "local",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": true,
+    "drvPath": "/nix/store/7sfcqpkpmr8l3vzkz1vwammjx73zqgbm-nuke-refs.drv",
+    "homepage": "",
+    "license": "",
+    "name": "nuke-refs",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "local",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "source-unavailable"
+}
