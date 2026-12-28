@@ -73181,6 +73181,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_handy"
   },
+  "handy-window": {
+    "attr": "dependency:/nix/store/mn8rg2xwkxc3593xj80ff0k04a4swba5-handy-window-0.4.2.drv",
+    "module": "nix_handy_window",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_handy_window"
+  },
   "hanken-grotesk": {
     "attr": "hanken-grotesk",
     "module": "nix_hanken_grotesk",
@@ -103258,6 +103264,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_media_kit_1_1_11"
   },
+  "media_kit-1.1.11-TCiQmgJf": {
+    "attr": "dependency:/nix/store/72533a3hg170c3d9gc62pg1ba7h2r6sk-media_kit-1.1.11.drv",
+    "module": "nix_media_kit_1_1_11_TCiQmgJf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_media_kit_1_1_11_TCiQmgJf"
+  },
   "media_kit-1.2.0": {
     "attr": "dependency:/nix/store/mmwychhaf6kwgbmspd4l4r74m30j3b2q-media_kit-1.2.0.drv",
     "module": "nix_media_kit_1_2_0",
@@ -103282,6 +103294,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_media_kit_libs_linux"
   },
+  "media_kit_libs_linux-1.1.3": {
+    "attr": "dependency:/nix/store/124wgjiazr6kg1j005yzk83lgdlfk1yx-media_kit_libs_linux-1.1.3.drv",
+    "module": "nix_media_kit_libs_linux_1_1_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_media_kit_libs_linux_1_1_3"
+  },
   "media_kit_libs_linux-1.2.1": {
     "attr": "dependency:/nix/store/ykxrcadqn8f5hh3vyrisisv5q2i915m2-media_kit_libs_linux-1.2.1.drv",
     "module": "nix_media_kit_libs_linux_1_2_1",
@@ -103299,6 +103317,12 @@
     "module": "nix_media_kit_video",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_media_kit_video"
+  },
+  "media_kit_video-1.2.5": {
+    "attr": "dependency:/nix/store/171w99jpxad55yxzcb9hq80xma0f1wmj-media_kit_video-1.2.5.drv",
+    "module": "nix_media_kit_video_1_2_5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_media_kit_video_1_2_5"
   },
   "mediaelch": {
     "aliases": [
@@ -109265,13 +109289,124 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_muse_sequencer"
   },
+  "muse-sounds-manager": {
+    "attr": "muse-sounds-manager",
+    "module": "nix_muse_sounds_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_muse_sounds_manager"
+  },
+  "museeks": {
+    "attr": "museeks",
+    "module": "nix_museeks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_museeks"
+  },
+  "musescore": {
+    "attr": "musescore",
+    "module": "nix_musescore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musescore"
+  },
+  "musescore-evolution": {
+    "attr": "musescore-evolution",
+    "module": "nix_musescore_evolution",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musescore_evolution"
+  },
+  "museum": {
+    "attr": "museum",
+    "module": "nix_museum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_museum"
+  },
+  "musializer": {
+    "attr": "musializer",
+    "module": "nix_musializer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musializer"
+  },
+  "music-assistant": {
+    "attr": "music-assistant",
+    "module": "nix_music_assistant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_music_assistant"
+  },
+  "music-assistant-desktop": {
+    "attr": "music-assistant-desktop",
+    "module": "nix_music_assistant_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_music_assistant_desktop"
+  },
+  "music-discord-rpc": {
+    "attr": "music-discord-rpc",
+    "module": "nix_music_discord_rpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_music_discord_rpc"
+  },
+  "musicfree-desktop": {
+    "attr": "musicfree-desktop",
+    "module": "nix_musicfree_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musicfree_desktop"
+  },
+  "musicpod": {
+    "attr": "musicpod",
+    "module": "nix_musicpod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musicpod"
+  },
+  "musicpresence": {
+    "attr": "musicpresence",
+    "module": "nix_musicpresence",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musicpresence"
+  },
+  "musicus": {
+    "attr": "musicus",
+    "module": "nix_musicus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musicus"
+  },
+  "musikcube": {
+    "attr": "musikcube",
+    "module": "nix_musikcube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musikcube"
+  },
   "musl": {
-    "attr": "dependency:/nix/store/sqjdhgjbiwd534lxr88i7ffxhza1v0h4-musl-1.2.6.drv",
+    "attr": "musl",
     "module": "nix_musl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_musl"
   },
+  "musl-fts": {
+    "attr": "musl-fts",
+    "module": "nix_musl_fts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musl_fts"
+  },
+  "musl-obstack": {
+    "attr": "musl-obstack",
+    "module": "nix_musl_obstack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musl_obstack"
+  },
+  "musly": {
+    "attr": "musly",
+    "module": "nix_musly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_musly"
+  },
+  "muso": {
+    "attr": "muso",
+    "module": "nix_muso",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_muso"
+  },
   "mustache": {
+    "aliases": [
+      "mustache-hpp"
+    ],
     "attr": "dependency:/nix/store/0yswcsyvxq127ywbn6gs7n2ccf8b78az-mustache-2.4.3.1.drv",
     "module": "nix_mustache",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -109283,11 +109418,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mustache_4_1"
   },
+  "mustache-go": {
+    "attr": "mustache-go",
+    "module": "nix_mustache_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mustache_go"
+  },
+  "mustache-spec": {
+    "attr": "mustache-spec",
+    "module": "nix_mustache_spec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mustache_spec"
+  },
+  "mustang-cli": {
+    "attr": "mustang-cli",
+    "module": "nix_mustang_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mustang_cli"
+  },
   "mutagen": {
-    "attr": "dependency:/nix/store/5y306lkrxwbfwz997fxsp2jc7sjwk5bi-python3.14-mutagen-1.48.1.drv",
+    "attr": "mutagen",
     "module": "nix_mutagen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mutagen"
+  },
+  "mutagen-compose": {
+    "attr": "mutagen-compose",
+    "module": "nix_mutagen_compose",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mutagen_compose"
   },
   "mutatormath": {
     "attr": "dependency:/nix/store/kl53s6xjnilhspc63h0lbpwmy3by6cmz-python3.14-mutatormath-3.0.1.drv",

@@ -11938,6 +11938,7 @@ from sods_packages.imported.nix_handheld_daemon_ui import nix_handheld_daemon_ui
 from sods_packages.imported.nix_handlr import nix_handlr
 from sods_packages.imported.nix_handlr_regex import nix_handlr_regex
 from sods_packages.imported.nix_handy import nix_handy
+from sods_packages.imported.nix_handy_window import nix_handy_window
 from sods_packages.imported.nix_hanken_grotesk import nix_hanken_grotesk
 from sods_packages.imported.nix_hanko import nix_hanko
 from sods_packages.imported.nix_hannom import nix_hannom
@@ -16803,13 +16804,16 @@ from sods_packages.imported.nix_media_downloader import nix_media_downloader
 from sods_packages.imported.nix_media_player_info import nix_media_player_info
 from sods_packages.imported.nix_media_kit import nix_media_kit
 from sods_packages.imported.nix_media_kit_1_1_11 import nix_media_kit_1_1_11
+from sods_packages.imported.nix_media_kit_1_1_11_TCiQmgJf import nix_media_kit_1_1_11_TCiQmgJf
 from sods_packages.imported.nix_media_kit_1_2_0 import nix_media_kit_1_2_0
 from sods_packages.imported.nix_media_kit_1_2_2 import nix_media_kit_1_2_2
 from sods_packages.imported.nix_media_kit_1_2_6 import nix_media_kit_1_2_6
 from sods_packages.imported.nix_media_kit_libs_linux import nix_media_kit_libs_linux
+from sods_packages.imported.nix_media_kit_libs_linux_1_1_3 import nix_media_kit_libs_linux_1_1_3
 from sods_packages.imported.nix_media_kit_libs_linux_1_2_1 import nix_media_kit_libs_linux_1_2_1
 from sods_packages.imported.nix_media_kit_libs_linux_1_2_1_LdNrSRgM import nix_media_kit_libs_linux_1_2_1_LdNrSRgM
 from sods_packages.imported.nix_media_kit_video import nix_media_kit_video
+from sods_packages.imported.nix_media_kit_video_1_2_5 import nix_media_kit_video_1_2_5
 from sods_packages.imported.nix_mediaelch import nix_mediaelch
 from sods_packages.imported.nix_mediafire_rs import nix_mediafire_rs
 from sods_packages.imported.nix_mediagoblin import nix_mediagoblin
@@ -17785,10 +17789,32 @@ from sods_packages.imported.nix_mus import nix_mus
 from sods_packages.imported.nix_muscle import nix_muscle
 from sods_packages.imported.nix_muse_code import nix_muse_code
 from sods_packages.imported.nix_muse_sequencer import nix_muse_sequencer
+from sods_packages.imported.nix_muse_sounds_manager import nix_muse_sounds_manager
+from sods_packages.imported.nix_museeks import nix_museeks
+from sods_packages.imported.nix_musescore import nix_musescore
+from sods_packages.imported.nix_musescore_evolution import nix_musescore_evolution
+from sods_packages.imported.nix_museum import nix_museum
+from sods_packages.imported.nix_musializer import nix_musializer
+from sods_packages.imported.nix_music_assistant import nix_music_assistant
+from sods_packages.imported.nix_music_assistant_desktop import nix_music_assistant_desktop
+from sods_packages.imported.nix_music_discord_rpc import nix_music_discord_rpc
+from sods_packages.imported.nix_musicfree_desktop import nix_musicfree_desktop
+from sods_packages.imported.nix_musicpod import nix_musicpod
+from sods_packages.imported.nix_musicpresence import nix_musicpresence
+from sods_packages.imported.nix_musicus import nix_musicus
+from sods_packages.imported.nix_musikcube import nix_musikcube
 from sods_packages.imported.nix_musl import nix_musl
+from sods_packages.imported.nix_musl_fts import nix_musl_fts
+from sods_packages.imported.nix_musl_obstack import nix_musl_obstack
+from sods_packages.imported.nix_musly import nix_musly
+from sods_packages.imported.nix_muso import nix_muso
 from sods_packages.imported.nix_mustache import nix_mustache
 from sods_packages.imported.nix_mustache_4_1 import nix_mustache_4_1
+from sods_packages.imported.nix_mustache_go import nix_mustache_go
+from sods_packages.imported.nix_mustache_spec import nix_mustache_spec
+from sods_packages.imported.nix_mustang_cli import nix_mustang_cli
 from sods_packages.imported.nix_mutagen import nix_mutagen
+from sods_packages.imported.nix_mutagen_compose import nix_mutagen_compose
 from sods_packages.imported.nix_mutatormath import nix_mutatormath
 from sods_packages.imported.nix_mutest import nix_mutest
 from sods_packages.imported.nix_mutter import nix_mutter
@@ -32475,6 +32501,7 @@ PACKAGES: Map[str, Package] = Map([
   ('handlr', nix_handlr),
   ('handlr-regex', nix_handlr_regex),
   ('handy', nix_handy),
+  ('handy-window', nix_handy_window),
   ('hanken-grotesk', nix_hanken_grotesk),
   ('hanko', nix_hanko),
   ('hannom', nix_hannom),
@@ -37340,13 +37367,16 @@ PACKAGES: Map[str, Package] = Map([
   ('media-player-info', nix_media_player_info),
   ('media_kit', nix_media_kit),
   ('media_kit-1.1.11', nix_media_kit_1_1_11),
+  ('media_kit-1.1.11-TCiQmgJf', nix_media_kit_1_1_11_TCiQmgJf),
   ('media_kit-1.2.0', nix_media_kit_1_2_0),
   ('media_kit-1.2.2', nix_media_kit_1_2_2),
   ('media_kit-1.2.6', nix_media_kit_1_2_6),
   ('media_kit_libs_linux', nix_media_kit_libs_linux),
+  ('media_kit_libs_linux-1.1.3', nix_media_kit_libs_linux_1_1_3),
   ('media_kit_libs_linux-1.2.1', nix_media_kit_libs_linux_1_2_1),
   ('media_kit_libs_linux-1.2.1-LdNrSRgM', nix_media_kit_libs_linux_1_2_1_LdNrSRgM),
   ('media_kit_video', nix_media_kit_video),
+  ('media_kit_video-1.2.5', nix_media_kit_video_1_2_5),
   ('mediaelch', nix_mediaelch),
   ('mediafire_rs', nix_mediafire_rs),
   ('mediagoblin', nix_mediagoblin),
@@ -38322,10 +38352,32 @@ PACKAGES: Map[str, Package] = Map([
   ('muscle', nix_muscle),
   ('muse-code', nix_muse_code),
   ('muse-sequencer', nix_muse_sequencer),
+  ('muse-sounds-manager', nix_muse_sounds_manager),
+  ('museeks', nix_museeks),
+  ('musescore', nix_musescore),
+  ('musescore-evolution', nix_musescore_evolution),
+  ('museum', nix_museum),
+  ('musializer', nix_musializer),
+  ('music-assistant', nix_music_assistant),
+  ('music-assistant-desktop', nix_music_assistant_desktop),
+  ('music-discord-rpc', nix_music_discord_rpc),
+  ('musicfree-desktop', nix_musicfree_desktop),
+  ('musicpod', nix_musicpod),
+  ('musicpresence', nix_musicpresence),
+  ('musicus', nix_musicus),
+  ('musikcube', nix_musikcube),
   ('musl', nix_musl),
+  ('musl-fts', nix_musl_fts),
+  ('musl-obstack', nix_musl_obstack),
+  ('musly', nix_musly),
+  ('muso', nix_muso),
   ('mustache', nix_mustache),
   ('mustache-4.1', nix_mustache_4_1),
+  ('mustache-go', nix_mustache_go),
+  ('mustache-spec', nix_mustache_spec),
+  ('mustang-cli', nix_mustang_cli),
   ('mutagen', nix_mutagen),
+  ('mutagen-compose', nix_mutagen_compose),
   ('mutatormath', nix_mutatormath),
   ('mutest', nix_mutest),
   ('mutter', nix_mutter),
