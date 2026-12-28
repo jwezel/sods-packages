@@ -17179,7 +17179,30 @@ from sods_packages.imported.nix_monolith import nix_monolith
 from sods_packages.imported.nix_mononoki import nix_mononoki
 from sods_packages.imported.nix_monophony import nix_monophony
 from sods_packages.imported.nix_monosat import nix_monosat
+from sods_packages.imported.nix_monotone import nix_monotone
+from sods_packages.imported.nix_mons import nix_mons
+from sods_packages.imported.nix_monsoon import nix_monsoon
+from sods_packages.imported.nix_montserrat import nix_montserrat
+from sods_packages.imported.nix_moodle import nix_moodle
+from sods_packages.imported.nix_moodle_dl import nix_moodle_dl
+from sods_packages.imported.nix_moolticute import nix_moolticute
+from sods_packages.imported.nix_moon import nix_moon
+from sods_packages.imported.nix_moon_buggy import nix_moon_buggy
+from sods_packages.imported.nix_moon_child_fe import nix_moon_child_fe
+from sods_packages.imported.nix_moon_phases import nix_moon_phases
+from sods_packages.imported.nix_moonfire_nvr import nix_moonfire_nvr
+from sods_packages.imported.nix_moonlight import nix_moonlight
+from sods_packages.imported.nix_moonlight_embedded import nix_moonlight_embedded
+from sods_packages.imported.nix_moonlight_qt import nix_moonlight_qt
+from sods_packages.imported.nix_moonpalace import nix_moonpalace
+from sods_packages.imported.nix_moonraker import nix_moonraker
+from sods_packages.imported.nix_moonshine import nix_moonshine
 from sods_packages.imported.nix_moor import nix_moor
+from sods_packages.imported.nix_moosefs import nix_moosefs
+from sods_packages.imported.nix_moospace import nix_moospace
+from sods_packages.imported.nix_mop import nix_mop
+from sods_packages.imported.nix_mopac import nix_mopac
+from sods_packages.imported.nix_mopidy import nix_mopidy
 from sods_packages.imported.nix_more_itertools import nix_more_itertools
 from sods_packages.imported.nix_moreutils import nix_moreutils
 from sods_packages.imported.nix_mosflm import nix_mosflm
@@ -18792,6 +18815,7 @@ from sods_packages.imported.nix_sdl3_image import nix_sdl3_image
 from sods_packages.imported.nix_sdl3_mixer import nix_sdl3_mixer
 from sods_packages.imported.nix_sdl3_net import nix_sdl3_net
 from sods_packages.imported.nix_sdl3_ttf import nix_sdl3_ttf
+from sods_packages.imported.nix_sdl_gamecontrollerdb import nix_sdl_gamecontrollerdb
 from sods_packages.imported.nix_seatd import nix_seatd
 from sods_packages.imported.nix_secp256k1 import nix_secp256k1
 from sods_packages.imported.nix_secretstorage import nix_secretstorage
@@ -37153,7 +37177,30 @@ PACKAGES: Map[str, Package] = Map([
   ('mononoki', nix_mononoki),
   ('monophony', nix_monophony),
   ('monosat', nix_monosat),
+  ('monotone', nix_monotone),
+  ('mons', nix_mons),
+  ('monsoon', nix_monsoon),
+  ('montserrat', nix_montserrat),
+  ('moodle', nix_moodle),
+  ('moodle-dl', nix_moodle_dl),
+  ('moolticute', nix_moolticute),
+  ('moon', nix_moon),
+  ('moon-buggy', nix_moon_buggy),
+  ('moon-child-fe', nix_moon_child_fe),
+  ('moon-phases', nix_moon_phases),
+  ('moonfire-nvr', nix_moonfire_nvr),
+  ('moonlight', nix_moonlight),
+  ('moonlight-embedded', nix_moonlight_embedded),
+  ('moonlight-qt', nix_moonlight_qt),
+  ('moonpalace', nix_moonpalace),
+  ('moonraker', nix_moonraker),
+  ('moonshine', nix_moonshine),
   ('moor', nix_moor),
+  ('moosefs', nix_moosefs),
+  ('moospace', nix_moospace),
+  ('mop', nix_mop),
+  ('mopac', nix_mopac),
+  ('mopidy', nix_mopidy),
   ('more-itertools', nix_more_itertools),
   ('moreutils', nix_moreutils),
   ('mosflm', nix_mosflm),
@@ -38766,6 +38813,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sdl3-mixer', nix_sdl3_mixer),
   ('sdl3-net', nix_sdl3_net),
   ('sdl3-ttf', nix_sdl3_ttf),
+  ('sdl_gamecontrollerdb', nix_sdl_gamecontrollerdb),
   ('seatd', nix_seatd),
   ('secp256k1', nix_secp256k1),
   ('secretstorage', nix_secretstorage),

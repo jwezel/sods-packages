@@ -105602,11 +105602,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_monosat"
   },
+  "monotone": {
+    "attr": "monotone",
+    "module": "nix_monotone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monotone"
+  },
+  "mons": {
+    "attr": "mons",
+    "module": "nix_mons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mons"
+  },
+  "monsoon": {
+    "attr": "monsoon",
+    "module": "nix_monsoon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monsoon"
+  },
+  "montserrat": {
+    "attr": "montserrat",
+    "module": "nix_montserrat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_montserrat"
+  },
+  "moodle": {
+    "attr": "moodle",
+    "module": "nix_moodle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moodle"
+  },
+  "moodle-dl": {
+    "attr": "moodle-dl",
+    "module": "nix_moodle_dl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moodle_dl"
+  },
+  "moolticute": {
+    "attr": "moolticute",
+    "module": "nix_moolticute",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moolticute"
+  },
+  "moon": {
+    "attr": "moon",
+    "module": "nix_moon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moon"
+  },
+  "moon-buggy": {
+    "attr": "moon-buggy",
+    "module": "nix_moon_buggy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moon_buggy"
+  },
+  "moon-child-fe": {
+    "attr": "moon-child-fe",
+    "module": "nix_moon_child_fe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moon_child_fe"
+  },
+  "moon-phases": {
+    "attr": "moon-phases",
+    "module": "nix_moon_phases",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moon_phases"
+  },
+  "moonfire-nvr": {
+    "attr": "moonfire-nvr",
+    "module": "nix_moonfire_nvr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moonfire_nvr"
+  },
+  "moonlight": {
+    "attr": "moonlight",
+    "module": "nix_moonlight",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moonlight"
+  },
+  "moonlight-embedded": {
+    "attr": "moonlight-embedded",
+    "module": "nix_moonlight_embedded",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moonlight_embedded"
+  },
+  "moonlight-qt": {
+    "attr": "moonlight-qt",
+    "module": "nix_moonlight_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moonlight_qt"
+  },
+  "moonpalace": {
+    "attr": "moonpalace",
+    "module": "nix_moonpalace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moonpalace"
+  },
+  "moonraker": {
+    "attr": "moonraker",
+    "module": "nix_moonraker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moonraker"
+  },
+  "moonshine": {
+    "attr": "moonshine",
+    "module": "nix_moonshine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moonshine"
+  },
   "moor": {
-    "attr": "moar",
+    "attr": "moor",
     "module": "nix_moor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_moor"
+  },
+  "moosefs": {
+    "attr": "moosefs",
+    "module": "nix_moosefs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moosefs"
+  },
+  "moospace": {
+    "attr": "moospace",
+    "module": "nix_moospace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moospace"
+  },
+  "mop": {
+    "attr": "mop",
+    "module": "nix_mop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mop"
+  },
+  "mopac": {
+    "attr": "mopac",
+    "module": "nix_mopac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopac"
+  },
+  "mopidy": {
+    "attr": "mopidy",
+    "module": "nix_mopidy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy"
   },
   "more-itertools": {
     "attr": "dependency:/nix/store/lrpnybr7gylax8r93vxpvjgy11sz9jn3-python3.14-more-itertools-11.1.0.drv",
@@ -115348,6 +115486,12 @@
     "module": "nix_sdl3_ttf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl3_ttf"
+  },
+  "sdl_gamecontrollerdb": {
+    "attr": "dependency:/nix/store/gdwwa0pid4mfmksxp660r6dwahkgv2wj-sdl_gamecontrollerdb-0-unstable-2026-12-03.drv",
+    "module": "nix_sdl_gamecontrollerdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdl_gamecontrollerdb"
   },
   "seatd": {
     "attr": "dependency:/nix/store/f6vhjnw2xjndpzjf6p1ngz2nm6q0g7aj-seatd-0.9.3.drv",
