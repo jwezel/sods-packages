@@ -9078,6 +9078,7 @@ from sods_packages.imported.nix_eli import nix_eli
 from sods_packages.imported.nix_elinks import nix_elinks
 from sods_packages.imported.nix_eliot_tree import nix_eliot_tree
 from sods_packages.imported.nix_elixir import nix_elixir
+from sods_packages.imported.nix_elixir_1_20_5 import nix_elixir_1_20_5
 from sods_packages.imported.nix_elixir_ls import nix_elixir_ls
 from sods_packages.imported.nix_eliza import nix_eliza
 from sods_packages.imported.nix_elk import nix_elk
@@ -9283,8 +9284,10 @@ from sods_packages.imported.nix_ericw_tools import nix_ericw_tools
 from sods_packages.imported.nix_erigon import nix_erigon
 from sods_packages.imported.nix_erlang import nix_erlang
 from sods_packages.imported.nix_erlang_27_3_4_21 import nix_erlang_27_3_4_21
+from sods_packages.imported.nix_erlang_29_2 import nix_erlang_29_2
 from sods_packages.imported.nix_erlang_language_platform import nix_erlang_language_platform
 from sods_packages.imported.nix_erlang28_5_0_10_hex import nix_erlang28_5_0_10_hex
+from sods_packages.imported.nix_erlang29_2_hex import nix_erlang29_2_hex
 from sods_packages.imported.nix_erlfmt import nix_erlfmt
 from sods_packages.imported.nix_erofs_utils import nix_erofs_utils
 from sods_packages.imported.nix_erosmb import nix_erosmb
@@ -20523,7 +20526,29 @@ from sods_packages.imported.nix_particle_cli import nix_particle_cli
 from sods_packages.imported.nix_partimage import nix_partimage
 from sods_packages.imported.nix_partio import nix_partio
 from sods_packages.imported.nix_paru import nix_paru
+from sods_packages.imported.nix_parula import nix_parula
+from sods_packages.imported.nix_pasco import nix_pasco
+from sods_packages.imported.nix_paseo import nix_paseo
+from sods_packages.imported.nix_paseo_desktop import nix_paseo_desktop
+from sods_packages.imported.nix_paseo_hub import nix_paseo_hub
+from sods_packages.imported.nix_paseo_relay import nix_paseo_relay
+from sods_packages.imported.nix_pasfmt import nix_pasfmt
+from sods_packages.imported.nix_pass_git_helper import nix_pass_git_helper
+from sods_packages.imported.nix_pass_secret_service import nix_pass_secret_service
+from sods_packages.imported.nix_pass2csv import nix_pass2csv
+from sods_packages.imported.nix_passage import nix_passage
+from sods_packages.imported.nix_passdetective import nix_passdetective
+from sods_packages.imported.nix_passepartui import nix_passepartui
+from sods_packages.imported.nix_passerine import nix_passerine
+from sods_packages.imported.nix_passes import nix_passes
+from sods_packages.imported.nix_passff_host import nix_passff_host
+from sods_packages.imported.nix_passh import nix_passh
+from sods_packages.imported.nix_passless import nix_passless
+from sods_packages.imported.nix_passmark_performancetest import nix_passmark_performancetest
+from sods_packages.imported.nix_passphrase2pgp import nix_passphrase2pgp
 from sods_packages.imported.nix_passt import nix_passt
+from sods_packages.imported.nix_passwdqc import nix_passwdqc
+from sods_packages.imported.nix_password_store import nix_password_store
 from sods_packages.imported.nix_paste import nix_paste
 from sods_packages.imported.nix_pastel import nix_pastel
 from sods_packages.imported.nix_patch_ng import nix_patch_ng
@@ -32070,6 +32095,7 @@ PACKAGES: Map[str, Package] = Map([
   ('elinks', nix_elinks),
   ('eliot-tree', nix_eliot_tree),
   ('elixir', nix_elixir),
+  ('elixir-1.20.5', nix_elixir_1_20_5),
   ('elixir-ls', nix_elixir_ls),
   ('eliza', nix_eliza),
   ('elk', nix_elk),
@@ -32275,8 +32301,10 @@ PACKAGES: Map[str, Package] = Map([
   ('erigon', nix_erigon),
   ('erlang', nix_erlang),
   ('erlang-27.3.4.21', nix_erlang_27_3_4_21),
+  ('erlang-29.2', nix_erlang_29_2),
   ('erlang-language-platform', nix_erlang_language_platform),
   ('erlang28.5.0.10-hex', nix_erlang28_5_0_10_hex),
+  ('erlang29.2-hex', nix_erlang29_2_hex),
   ('erlfmt', nix_erlfmt),
   ('erofs-utils', nix_erofs_utils),
   ('erosmb', nix_erosmb),
@@ -43515,7 +43543,29 @@ PACKAGES: Map[str, Package] = Map([
   ('partimage', nix_partimage),
   ('partio', nix_partio),
   ('paru', nix_paru),
+  ('parula', nix_parula),
+  ('pasco', nix_pasco),
+  ('paseo', nix_paseo),
+  ('paseo-desktop', nix_paseo_desktop),
+  ('paseo-hub', nix_paseo_hub),
+  ('paseo-relay', nix_paseo_relay),
+  ('pasfmt', nix_pasfmt),
+  ('pass-git-helper', nix_pass_git_helper),
+  ('pass-secret-service', nix_pass_secret_service),
+  ('pass2csv', nix_pass2csv),
+  ('passage', nix_passage),
+  ('passdetective', nix_passdetective),
+  ('passepartui', nix_passepartui),
+  ('passerine', nix_passerine),
+  ('passes', nix_passes),
+  ('passff-host', nix_passff_host),
+  ('passh', nix_passh),
+  ('passless', nix_passless),
+  ('passmark-performancetest', nix_passmark_performancetest),
+  ('passphrase2pgp', nix_passphrase2pgp),
   ('passt', nix_passt),
+  ('passwdqc', nix_passwdqc),
+  ('password-store', nix_password_store),
   ('paste', nix_paste),
   ('pastel', nix_pastel),
   ('patch-ng', nix_patch_ng),
