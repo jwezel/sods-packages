@@ -10981,12 +10981,14 @@ from sods_packages.imported.nix_gitfourchette import nix_gitfourchette
 from sods_packages.imported.nix_gitg import nix_gitg
 from sods_packages.imported.nix_githash import nix_githash
 from sods_packages.imported.nix_githooks import nix_githooks
+from sods_packages.imported.nix_github import nix_github
 from sods_packages.imported.nix_github_act_runner import nix_github_act_runner
 from sods_packages.imported.nix_github_backup import nix_github_backup
 from sods_packages.imported.nix_github_commenter import nix_github_commenter
 from sods_packages.imported.nix_github_copilot_app import nix_github_copilot_app
 from sods_packages.imported.nix_github_copilot_cli import nix_github_copilot_cli
 from sods_packages.imported.nix_github_copilot_intellij_agent import nix_github_copilot_intellij_agent
+from sods_packages.imported.nix_github_data import nix_github_data
 from sods_packages.imported.nix_github_desktop import nix_github_desktop
 from sods_packages.imported.nix_github_distributed_owners import nix_github_distributed_owners
 from sods_packages.imported.nix_github_linguist import nix_github_linguist
@@ -10996,6 +10998,7 @@ from sods_packages.imported.nix_github_release import nix_github_release
 from sods_packages.imported.nix_github_runner import nix_github_runner
 from sods_packages.imported.nix_github_to_sops import nix_github_to_sops
 from sods_packages.imported.nix_github_to_sqlite import nix_github_to_sqlite
+from sods_packages.imported.nix_github_unix import nix_github_unix
 from sods_packages.imported.nix_github_changelog_generator import nix_github_changelog_generator
 from sods_packages.imported.nix_gitify import nix_gitify
 from sods_packages.imported.nix_gitingest import nix_gitingest
@@ -19462,13 +19465,37 @@ from sods_packages.imported.nix_onnxruntime import nix_onnxruntime
 from sods_packages.imported.nix_onscripter import nix_onscripter
 from sods_packages.imported.nix_onyx import nix_onyx
 from sods_packages.imported.nix_oo7 import nix_oo7
+from sods_packages.imported.nix_oo7_pam import nix_oo7_pam
+from sods_packages.imported.nix_oo7_portal import nix_oo7_portal
+from sods_packages.imported.nix_oo7_server import nix_oo7_server
+from sods_packages.imported.nix_ookla_speedtest import nix_ookla_speedtest
+from sods_packages.imported.nix_ooklaserver import nix_ooklaserver
+from sods_packages.imported.nix_oonf_olsrd2 import nix_oonf_olsrd2
+from sods_packages.imported.nix_ooniprobe_cli import nix_ooniprobe_cli
+from sods_packages.imported.nix_op_geth import nix_op_geth
+from sods_packages.imported.nix_opa_envoy_plugin import nix_opa_envoy_plugin
+from sods_packages.imported.nix_opaline import nix_opaline
 from sods_packages.imported.nix_opam import nix_opam
 from sods_packages.imported.nix_opam_core import nix_opam_core
 from sods_packages.imported.nix_opam_file_format import nix_opam_file_format
 from sods_packages.imported.nix_opam_format import nix_opam_format
+from sods_packages.imported.nix_opam_installer import nix_opam_installer
+from sods_packages.imported.nix_opam_publish import nix_opam_publish
 from sods_packages.imported.nix_opam_repository import nix_opam_repository
 from sods_packages.imported.nix_opam_state import nix_opam_state
+from sods_packages.imported.nix_opam2json import nix_opam2json
+from sods_packages.imported.nix_opcr_policy import nix_opcr_policy
+from sods_packages.imported.nix_opcua_client_gui import nix_opcua_client_gui
+from sods_packages.imported.nix_opcua_commander import nix_opcua_commander
+from sods_packages.imported.nix_open_adventure import nix_open_adventure
+from sods_packages.imported.nix_open_apple_macros import nix_open_apple_macros
 from sods_packages.imported.nix_open_browser import nix_open_browser
+from sods_packages.imported.nix_open_dyslexic import nix_open_dyslexic
+from sods_packages.imported.nix_open_ecard import nix_open_ecard
+from sods_packages.imported.nix_open_english_wordnet import nix_open_english_wordnet
+from sods_packages.imported.nix_open_fonts import nix_open_fonts
+from sods_packages.imported.nix_open_fprintd import nix_open_fprintd
+from sods_packages.imported.nix_open_in_mpv import nix_open_in_mpv
 from sods_packages.imported.nix_open_relay_constructium import nix_open_relay_constructium
 from sods_packages.imported.nix_open_relay_fairfax import nix_open_relay_fairfax
 from sods_packages.imported.nix_open_relay_fairfax_hd import nix_open_relay_fairfax_hd
@@ -33020,12 +33047,14 @@ PACKAGES: Map[str, Package] = Map([
   ('gitg', nix_gitg),
   ('githash', nix_githash),
   ('githooks', nix_githooks),
+  ('github', nix_github),
   ('github-act-runner', nix_github_act_runner),
   ('github-backup', nix_github_backup),
   ('github-commenter', nix_github_commenter),
   ('github-copilot-app', nix_github_copilot_app),
   ('github-copilot-cli', nix_github_copilot_cli),
   ('github-copilot-intellij-agent', nix_github_copilot_intellij_agent),
+  ('github-data', nix_github_data),
   ('github-desktop', nix_github_desktop),
   ('github-distributed-owners', nix_github_distributed_owners),
   ('github-linguist', nix_github_linguist),
@@ -33035,6 +33064,7 @@ PACKAGES: Map[str, Package] = Map([
   ('github-runner', nix_github_runner),
   ('github-to-sops', nix_github_to_sops),
   ('github-to-sqlite', nix_github_to_sqlite),
+  ('github-unix', nix_github_unix),
   ('github_changelog_generator', nix_github_changelog_generator),
   ('gitify', nix_gitify),
   ('gitingest', nix_gitingest),
@@ -41501,13 +41531,37 @@ PACKAGES: Map[str, Package] = Map([
   ('onscripter', nix_onscripter),
   ('onyx', nix_onyx),
   ('oo7', nix_oo7),
+  ('oo7-pam', nix_oo7_pam),
+  ('oo7-portal', nix_oo7_portal),
+  ('oo7-server', nix_oo7_server),
+  ('ookla-speedtest', nix_ookla_speedtest),
+  ('ooklaserver', nix_ooklaserver),
+  ('oonf-olsrd2', nix_oonf_olsrd2),
+  ('ooniprobe-cli', nix_ooniprobe_cli),
+  ('op-geth', nix_op_geth),
+  ('opa-envoy-plugin', nix_opa_envoy_plugin),
+  ('opaline', nix_opaline),
   ('opam', nix_opam),
   ('opam-core', nix_opam_core),
   ('opam-file-format', nix_opam_file_format),
   ('opam-format', nix_opam_format),
+  ('opam-installer', nix_opam_installer),
+  ('opam-publish', nix_opam_publish),
   ('opam-repository', nix_opam_repository),
   ('opam-state', nix_opam_state),
+  ('opam2json', nix_opam2json),
+  ('opcr-policy', nix_opcr_policy),
+  ('opcua-client-gui', nix_opcua_client_gui),
+  ('opcua-commander', nix_opcua_commander),
+  ('open-adventure', nix_open_adventure),
+  ('open-apple-macros', nix_open_apple_macros),
   ('open-browser', nix_open_browser),
+  ('open-dyslexic', nix_open_dyslexic),
+  ('open-ecard', nix_open_ecard),
+  ('open-english-wordnet', nix_open_english_wordnet),
+  ('open-fonts', nix_open_fonts),
+  ('open-fprintd', nix_open_fprintd),
+  ('open-in-mpv', nix_open_in_mpv),
   ('open-relay-constructium', nix_open_relay_constructium),
   ('open-relay-fairfax', nix_open_relay_fairfax),
   ('open-relay-fairfax-hd', nix_open_relay_fairfax_hd),

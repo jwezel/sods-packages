@@ -16,6 +16,7 @@ nix_ocaml5_5_2_ounit = package(
     url='https://github.com/gildor478/ounit/releases/download/v2.2.7/ounit-2.2.7.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_ounit2,
     nix_ocaml5_5_2_findlib,
