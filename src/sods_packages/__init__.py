@@ -497,6 +497,7 @@ from sods_packages.imported.nix_CycloneDX_Spdx import nix_CycloneDX_Spdx
 from sods_packages.imported.nix_CycloneDX_Spdx_Interop import nix_CycloneDX_Spdx_Interop
 from sods_packages.imported.nix_CycloneDX_Utils import nix_CycloneDX_Utils
 from sods_packages.imported.nix_DAV import nix_DAV
+from sods_packages.imported.nix_DBD_Pg import nix_DBD_Pg
 from sods_packages.imported.nix_DBD_mysql import nix_DBD_mysql
 from sods_packages.imported.nix_DBI import nix_DBI
 from sods_packages.imported.nix_DB_File import nix_DB_File
@@ -635,6 +636,8 @@ from sods_packages.imported.nix_ExtUtils_InstallPaths import nix_ExtUtils_Instal
 from sods_packages.imported.nix_ExtUtils_LibBuilder import nix_ExtUtils_LibBuilder
 from sods_packages.imported.nix_ExtUtils_MakeMaker_CPANfile import nix_ExtUtils_MakeMaker_CPANfile
 from sods_packages.imported.nix_ExtUtils_PkgConfig import nix_ExtUtils_PkgConfig
+from sods_packages.imported.nix_FCGI import nix_FCGI
+from sods_packages.imported.nix_FCGI_Client import nix_FCGI_Client
 from sods_packages.imported.nix_FCastSenderSDKDotnet import nix_FCastSenderSDKDotnet
 from sods_packages.imported.nix_FEBio import nix_FEBio
 from sods_packages.imported.nix_FFI_C import nix_FFI_C
@@ -1892,6 +1895,7 @@ from sods_packages.imported.nix_MouseX_NativeTraits import nix_MouseX_NativeTrai
 from sods_packages.imported.nix_MozWire import nix_MozWire
 from sods_packages.imported.nix_Mozilla_CA import nix_Mozilla_CA
 from sods_packages.imported.nix_Msagl import nix_Msagl
+from sods_packages.imported.nix_MultiVNC import nix_MultiVNC
 from sods_packages.imported.nix_NAudio_Core import nix_NAudio_Core
 from sods_packages.imported.nix_NAudio_Core_2_2_1 import nix_NAudio_Core_2_2_1
 from sods_packages.imported.nix_NAudio_Vorbis import nix_NAudio_Vorbis
@@ -1944,6 +1948,7 @@ from sods_packages.imported.nix_Nerdbank_GitVersioning_3_8_38_alpha import nix_N
 from sods_packages.imported.nix_Nerdbank_MessagePack import nix_Nerdbank_MessagePack
 from sods_packages.imported.nix_Nerdbank_Streams import nix_Nerdbank_Streams
 from sods_packages.imported.nix_Nerdbank_Streams_2_12_87 import nix_Nerdbank_Streams_2_12_87
+from sods_packages.imported.nix_Net_CIDR import nix_Net_CIDR
 from sods_packages.imported.nix_Net_DNS import nix_Net_DNS
 from sods_packages.imported.nix_Net_DNS_Native import nix_Net_DNS_Native
 from sods_packages.imported.nix_Net_DNS_Resolver_Mock import nix_Net_DNS_Resolver_Mock
@@ -15629,6 +15634,7 @@ from sods_packages.imported.nix_libvlcpp import nix_libvlcpp
 from sods_packages.imported.nix_libvmaf import nix_libvmaf
 from sods_packages.imported.nix_libvmi import nix_libvmi
 from sods_packages.imported.nix_libvncserver import nix_libvncserver
+from sods_packages.imported.nix_libvncserver_0_9_15 import nix_libvncserver_0_9_15
 from sods_packages.imported.nix_libvoikko import nix_libvoikko
 from sods_packages.imported.nix_libvolume_id import nix_libvolume_id
 from sods_packages.imported.nix_libvorbis import nix_libvorbis
@@ -16705,6 +16711,7 @@ from sods_packages.imported.nix_mcpelauncher_client import nix_mcpelauncher_clie
 from sods_packages.imported.nix_mcpelauncher_ui_qt import nix_mcpelauncher_ui_qt
 from sods_packages.imported.nix_mcporter import nix_mcporter
 from sods_packages.imported.nix_mcpp import nix_mcpp
+from sods_packages.imported.nix_mcpp_zeroc_ice import nix_mcpp_zeroc_ice
 from sods_packages.imported.nix_mcrcon import nix_mcrcon
 from sods_packages.imported.nix_mcrl2 import nix_mcrl2
 from sods_packages.imported.nix_mcron import nix_mcron
@@ -17757,11 +17764,27 @@ from sods_packages.imported.nix_multirun import nix_multirun
 from sods_packages.imported.nix_multitail import nix_multitail
 from sods_packages.imported.nix_multitime import nix_multitime
 from sods_packages.imported.nix_multiviewer_for_f1 import nix_multiviewer_for_f1
+from sods_packages.imported.nix_multus_cni import nix_multus_cni
+from sods_packages.imported.nix_mum import nix_mum
+from sods_packages.imported.nix_mumble import nix_mumble
+from sods_packages.imported.nix_mumble_overlay import nix_mumble_overlay
 from sods_packages.imported.nix_mumps import nix_mumps
 from sods_packages.imported.nix_munge import nix_munge
+from sods_packages.imported.nix_munin import nix_munin
+from sods_packages.imported.nix_muon import nix_muon
+from sods_packages.imported.nix_muon_embedded_samurai import nix_muon_embedded_samurai
+from sods_packages.imported.nix_mup import nix_mup
 from sods_packages.imported.nix_muparser import nix_muparser
+from sods_packages.imported.nix_muparserx import nix_muparserx
 from sods_packages.imported.nix_mupdf import nix_mupdf
 from sods_packages.imported.nix_mupen64plus import nix_mupen64plus
+from sods_packages.imported.nix_murex import nix_murex
+from sods_packages.imported.nix_murmur import nix_murmur
+from sods_packages.imported.nix_murmure import nix_murmure
+from sods_packages.imported.nix_mus import nix_mus
+from sods_packages.imported.nix_muscle import nix_muscle
+from sods_packages.imported.nix_muse_code import nix_muse_code
+from sods_packages.imported.nix_muse_sequencer import nix_muse_sequencer
 from sods_packages.imported.nix_musl import nix_musl
 from sods_packages.imported.nix_mustache import nix_mustache
 from sods_packages.imported.nix_mustache_4_1 import nix_mustache_4_1
@@ -19268,6 +19291,7 @@ from sods_packages.imported.nix_saltine import nix_saltine
 from sods_packages.imported.nix_samba import nix_samba
 from sods_packages.imported.nix_samplerate import nix_samplerate
 from sods_packages.imported.nix_samplerate_0_2_4 import nix_samplerate_0_2_4
+from sods_packages.imported.nix_samurai import nix_samurai
 from sods_packages.imported.nix_sandi import nix_sandi
 from sods_packages.imported.nix_sandwich import nix_sandwich
 from sods_packages.imported.nix_sane_backends import nix_sane_backends
@@ -20468,6 +20492,7 @@ from sods_packages.imported.nix_zeitgeist import nix_zeitgeist
 from sods_packages.imported.nix_zenity import nix_zenity
 from sods_packages.imported.nix_zensical import nix_zensical
 from sods_packages.imported.nix_zensical_ui import nix_zensical_ui
+from sods_packages.imported.nix_zeroc_ice import nix_zeroc_ice
 from sods_packages.imported.nix_zeroconf import nix_zeroconf
 from sods_packages.imported.nix_zeromq import nix_zeromq
 from sods_packages.imported.nix_zfp import nix_zfp
@@ -21009,6 +21034,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CycloneDX.Spdx.Interop', nix_CycloneDX_Spdx_Interop),
   ('CycloneDX.Utils', nix_CycloneDX_Utils),
   ('DAV', nix_DAV),
+  ('DBD-Pg', nix_DBD_Pg),
   ('DBD-mysql', nix_DBD_mysql),
   ('DBI', nix_DBI),
   ('DB_File', nix_DB_File),
@@ -21147,6 +21173,8 @@ PACKAGES: Map[str, Package] = Map([
   ('ExtUtils-LibBuilder', nix_ExtUtils_LibBuilder),
   ('ExtUtils-MakeMaker-CPANfile', nix_ExtUtils_MakeMaker_CPANfile),
   ('ExtUtils-PkgConfig', nix_ExtUtils_PkgConfig),
+  ('FCGI', nix_FCGI),
+  ('FCGI-Client', nix_FCGI_Client),
   ('FCastSenderSDKDotnet', nix_FCastSenderSDKDotnet),
   ('FEBio', nix_FEBio),
   ('FFI-C', nix_FFI_C),
@@ -22404,6 +22432,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MozWire', nix_MozWire),
   ('Mozilla-CA', nix_Mozilla_CA),
   ('Msagl', nix_Msagl),
+  ('MultiVNC', nix_MultiVNC),
   ('NAudio.Core', nix_NAudio_Core),
   ('NAudio.Core-2.2.1', nix_NAudio_Core_2_2_1),
   ('NAudio.Vorbis', nix_NAudio_Vorbis),
@@ -22456,6 +22485,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Nerdbank.MessagePack', nix_Nerdbank_MessagePack),
   ('Nerdbank.Streams', nix_Nerdbank_Streams),
   ('Nerdbank.Streams-2.12.87', nix_Nerdbank_Streams_2_12_87),
+  ('Net-CIDR', nix_Net_CIDR),
   ('Net-DNS', nix_Net_DNS),
   ('Net-DNS-Native', nix_Net_DNS_Native),
   ('Net-DNS-Resolver-Mock', nix_Net_DNS_Resolver_Mock),
@@ -36141,6 +36171,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libvmaf', nix_libvmaf),
   ('libvmi', nix_libvmi),
   ('libvncserver', nix_libvncserver),
+  ('libvncserver-0.9.15', nix_libvncserver_0_9_15),
   ('libvoikko', nix_libvoikko),
   ('libvolume_id', nix_libvolume_id),
   ('libvorbis', nix_libvorbis),
@@ -37217,6 +37248,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mcpelauncher-ui-qt', nix_mcpelauncher_ui_qt),
   ('mcporter', nix_mcporter),
   ('mcpp', nix_mcpp),
+  ('mcpp-zeroc-ice', nix_mcpp_zeroc_ice),
   ('mcrcon', nix_mcrcon),
   ('mcrl2', nix_mcrl2),
   ('mcron', nix_mcron),
@@ -38269,11 +38301,27 @@ PACKAGES: Map[str, Package] = Map([
   ('multitail', nix_multitail),
   ('multitime', nix_multitime),
   ('multiviewer-for-f1', nix_multiviewer_for_f1),
+  ('multus-cni', nix_multus_cni),
+  ('mum', nix_mum),
+  ('mumble', nix_mumble),
+  ('mumble-overlay', nix_mumble_overlay),
   ('mumps', nix_mumps),
   ('munge', nix_munge),
+  ('munin', nix_munin),
+  ('muon', nix_muon),
+  ('muon-embedded-samurai', nix_muon_embedded_samurai),
+  ('mup', nix_mup),
   ('muparser', nix_muparser),
+  ('muparserx', nix_muparserx),
   ('mupdf', nix_mupdf),
   ('mupen64plus', nix_mupen64plus),
+  ('murex', nix_murex),
+  ('murmur', nix_murmur),
+  ('murmure', nix_murmure),
+  ('mus', nix_mus),
+  ('muscle', nix_muscle),
+  ('muse-code', nix_muse_code),
+  ('muse-sequencer', nix_muse_sequencer),
   ('musl', nix_musl),
   ('mustache', nix_mustache),
   ('mustache-4.1', nix_mustache_4_1),
@@ -39780,6 +39828,7 @@ PACKAGES: Map[str, Package] = Map([
   ('samba', nix_samba),
   ('samplerate', nix_samplerate),
   ('samplerate-0.2.4', nix_samplerate_0_2_4),
+  ('samurai', nix_samurai),
   ('sandi', nix_sandi),
   ('sandwich', nix_sandwich),
   ('sane-backends', nix_sane_backends),
@@ -40980,6 +41029,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zenity', nix_zenity),
   ('zensical', nix_zensical),
   ('zensical-ui', nix_zensical_ui),
+  ('zeroc-ice', nix_zeroc_ice),
   ('zeroconf', nix_zeroconf),
   ('zeromq', nix_zeromq),
   ('zfp', nix_zfp),
