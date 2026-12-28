@@ -22139,6 +22139,29 @@ from sods_packages.imported.nix_protolock import nix_protolock
 from sods_packages.imported.nix_protols import nix_protols
 from sods_packages.imported.nix_protolude import nix_protolude
 from sods_packages.imported.nix_proton_authenticator import nix_proton_authenticator
+from sods_packages.imported.nix_proton_cachyos_bin import nix_proton_cachyos_bin
+from sods_packages.imported.nix_proton_cli import nix_proton_cli
+from sods_packages.imported.nix_proton_drive_cli import nix_proton_drive_cli
+from sods_packages.imported.nix_proton_ge_bin import nix_proton_ge_bin
+from sods_packages.imported.nix_proton_pass import nix_proton_pass
+from sods_packages.imported.nix_proton_pass_cli import nix_proton_pass_cli
+from sods_packages.imported.nix_proton_rtsp_bin import nix_proton_rtsp_bin
+from sods_packages.imported.nix_proton_vpn import nix_proton_vpn
+from sods_packages.imported.nix_proton_vpn_cli import nix_proton_vpn_cli
+from sods_packages.imported.nix_proton_wineland_bin import nix_proton_wineland_bin
+from sods_packages.imported.nix_proton_wineland_v3_bin import nix_proton_wineland_v3_bin
+from sods_packages.imported.nix_proton_wineland_wow64_bin import nix_proton_wineland_wow64_bin
+from sods_packages.imported.nix_protonmail_bridge import nix_protonmail_bridge
+from sods_packages.imported.nix_protonmail_bridge_gui import nix_protonmail_bridge_gui
+from sods_packages.imported.nix_protonmail_desktop import nix_protonmail_desktop
+from sods_packages.imported.nix_protonmail_export import nix_protonmail_export
+from sods_packages.imported.nix_protonplus import nix_protonplus
+from sods_packages.imported.nix_protontricks import nix_protontricks
+from sods_packages.imported.nix_protonup_ng import nix_protonup_ng
+from sods_packages.imported.nix_protonup_qt import nix_protonup_qt
+from sods_packages.imported.nix_protonup_rs import nix_protonup_rs
+from sods_packages.imported.nix_protorpc import nix_protorpc
+from sods_packages.imported.nix_protoscan import nix_protoscan
 from sods_packages.imported.nix_protozero import nix_protozero
 from sods_packages.imported.nix_proxmoxer import nix_proxmoxer
 from sods_packages.imported.nix_proxsuite import nix_proxsuite
@@ -22996,6 +23019,7 @@ from sods_packages.imported.nix_semver_0_4_0_1 import nix_semver_0_4_0_1
 from sods_packages.imported.nix_send2trash import nix_send2trash
 from sods_packages.imported.nix_sendfile import nix_sendfile
 from sods_packages.imported.nix_sentinels import nix_sentinels
+from sods_packages.imported.nix_sentry_native import nix_sentry_native
 from sods_packages.imported.nix_sentry_sdk import nix_sentry_sdk
 from sods_packages.imported.nix_sentry_flutter import nix_sentry_flutter
 from sods_packages.imported.nix_sepaxml import nix_sepaxml
@@ -46460,6 +46484,29 @@ PACKAGES: Map[str, Package] = Map([
   ('protols', nix_protols),
   ('protolude', nix_protolude),
   ('proton-authenticator', nix_proton_authenticator),
+  ('proton-cachyos-bin', nix_proton_cachyos_bin),
+  ('proton-cli', nix_proton_cli),
+  ('proton-drive-cli', nix_proton_drive_cli),
+  ('proton-ge-bin', nix_proton_ge_bin),
+  ('proton-pass', nix_proton_pass),
+  ('proton-pass-cli', nix_proton_pass_cli),
+  ('proton-rtsp-bin', nix_proton_rtsp_bin),
+  ('proton-vpn', nix_proton_vpn),
+  ('proton-vpn-cli', nix_proton_vpn_cli),
+  ('proton-wineland-bin', nix_proton_wineland_bin),
+  ('proton-wineland-v3-bin', nix_proton_wineland_v3_bin),
+  ('proton-wineland-wow64-bin', nix_proton_wineland_wow64_bin),
+  ('protonmail-bridge', nix_protonmail_bridge),
+  ('protonmail-bridge-gui', nix_protonmail_bridge_gui),
+  ('protonmail-desktop', nix_protonmail_desktop),
+  ('protonmail-export', nix_protonmail_export),
+  ('protonplus', nix_protonplus),
+  ('protontricks', nix_protontricks),
+  ('protonup-ng', nix_protonup_ng),
+  ('protonup-qt', nix_protonup_qt),
+  ('protonup-rs', nix_protonup_rs),
+  ('protorpc', nix_protorpc),
+  ('protoscan', nix_protoscan),
   ('protozero', nix_protozero),
   ('proxmoxer', nix_proxmoxer),
   ('proxsuite', nix_proxsuite),
@@ -47317,6 +47364,7 @@ PACKAGES: Map[str, Package] = Map([
   ('send2trash', nix_send2trash),
   ('sendfile', nix_sendfile),
   ('sentinels', nix_sentinels),
+  ('sentry-native', nix_sentry_native),
   ('sentry-sdk', nix_sentry_sdk),
   ('sentry_flutter', nix_sentry_flutter),
   ('sepaxml', nix_sepaxml),

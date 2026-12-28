@@ -135996,10 +135996,154 @@
     "variable": "nix_protolude"
   },
   "proton-authenticator": {
+    "aliases": [
+      "proton-authenticator-bin"
+    ],
     "attr": "proton-authenticator",
     "module": "nix_proton_authenticator",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_proton_authenticator"
+  },
+  "proton-cachyos-bin": {
+    "attr": "proton-cachyos-bin",
+    "module": "nix_proton_cachyos_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_cachyos_bin"
+  },
+  "proton-cli": {
+    "attr": "proton-cli",
+    "module": "nix_proton_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_cli"
+  },
+  "proton-drive-cli": {
+    "attr": "proton-drive-cli",
+    "module": "nix_proton_drive_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_drive_cli"
+  },
+  "proton-ge-bin": {
+    "attr": "proton-ge-bin",
+    "module": "nix_proton_ge_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_ge_bin"
+  },
+  "proton-pass": {
+    "attr": "proton-pass",
+    "module": "nix_proton_pass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_pass"
+  },
+  "proton-pass-cli": {
+    "attr": "proton-pass-cli",
+    "module": "nix_proton_pass_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_pass_cli"
+  },
+  "proton-rtsp-bin": {
+    "attr": "proton-rtsp-bin",
+    "module": "nix_proton_rtsp_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_rtsp_bin"
+  },
+  "proton-vpn": {
+    "aliases": [
+      "protonvpn-gui"
+    ],
+    "attr": "proton-vpn",
+    "module": "nix_proton_vpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_vpn"
+  },
+  "proton-vpn-cli": {
+    "attr": "proton-vpn-cli",
+    "module": "nix_proton_vpn_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_vpn_cli"
+  },
+  "proton-wineland-bin": {
+    "attr": "proton-wineland-bin",
+    "module": "nix_proton_wineland_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_wineland_bin"
+  },
+  "proton-wineland-v3-bin": {
+    "attr": "proton-wineland-v3-bin",
+    "module": "nix_proton_wineland_v3_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_wineland_v3_bin"
+  },
+  "proton-wineland-wow64-bin": {
+    "attr": "proton-wineland-wow64-bin",
+    "module": "nix_proton_wineland_wow64_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_wineland_wow64_bin"
+  },
+  "protonmail-bridge": {
+    "attr": "protonmail-bridge",
+    "module": "nix_protonmail_bridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protonmail_bridge"
+  },
+  "protonmail-bridge-gui": {
+    "attr": "protonmail-bridge-gui",
+    "module": "nix_protonmail_bridge_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protonmail_bridge_gui"
+  },
+  "protonmail-desktop": {
+    "attr": "protonmail-desktop",
+    "module": "nix_protonmail_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protonmail_desktop"
+  },
+  "protonmail-export": {
+    "attr": "protonmail-export",
+    "module": "nix_protonmail_export",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protonmail_export"
+  },
+  "protonplus": {
+    "attr": "protonplus",
+    "module": "nix_protonplus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protonplus"
+  },
+  "protontricks": {
+    "attr": "protontricks",
+    "module": "nix_protontricks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protontricks"
+  },
+  "protonup-ng": {
+    "attr": "protonup-ng",
+    "module": "nix_protonup_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protonup_ng"
+  },
+  "protonup-qt": {
+    "attr": "protonup-qt",
+    "module": "nix_protonup_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protonup_qt"
+  },
+  "protonup-rs": {
+    "attr": "protonup-rs",
+    "module": "nix_protonup_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protonup_rs"
+  },
+  "protorpc": {
+    "attr": "protorpc",
+    "module": "nix_protorpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protorpc"
+  },
+  "protoscan": {
+    "attr": "protoscan",
+    "module": "nix_protoscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoscan"
   },
   "protozero": {
     "attr": "dependency:/nix/store/y4lk2cw89912j3sxyn3mbfh04xcp47g9-protozero-1.8.2.drv",
@@ -141163,6 +141307,12 @@
     "module": "nix_sentinels",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sentinels"
+  },
+  "sentry-native": {
+    "attr": "dependency:/nix/store/m58p8448fyr3nqqkdjycbf6z9jz4pc6q-sentry-native-0.17.8.drv",
+    "module": "nix_sentry_native",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sentry_native"
   },
   "sentry-sdk": {
     "attr": "dependency:/nix/store/7wmkiqich862402q3nkmydkdidaps5ki-python3.14-sentry-sdk-2.70.0.drv",
