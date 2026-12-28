@@ -1,0 +1,85 @@
+{
+  "attr": "msp430GccSupport",
+  "error": "msp430-gcc-support-files: not available on the import host platform (Nixpkgs platforms: msp430-none)",
+  "metadata": {
+    "attr": "msp430-gcc-support-files",
+    "availableOnHost": false,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/vldaa7jb4rqg0f4ckgv94cy2kclw74dd-msp430-gcc-support-files-1.207.drv": {
+        "attr": "msp430-gcc-support-files",
+        "availableOnHost": false,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Development headers and linker scripts for TI MSP430 microcontrollers\n",
+        "doCheck": false,
+        "drvPath": "/nix/store/vldaa7jb4rqg0f4ckgv94cy2kclw74dd-msp430-gcc-support-files-1.207.drv",
+        "homepage": "https://www.ti.com/tool/msp430-gcc-opensource",
+        "license": "BSD-3-Clause",
+        "name": "msp430-gcc-support-files-1.207",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "msp430-none"
+        ],
+        "pname": "msp430-gcc-support-files",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/MSPGCC/6_1_1_0/exports/msp430-gcc-support-files-1.207.zip",
+            "http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/MSPGCC/6_1_1_0/exports/msp430-gcc-support-files-1.207.zip"
+          ],
+          "rev": "",
+          "sha256": "1gyi9zc5vh9c1lxd22dwvk6b17dcd17hah2rayr062p4l51kzam1",
+          "submodules": false,
+          "url": "http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/MSPGCC/6_1_1_0/exports/msp430-gcc-support-files-1.207.zip",
+          "urls": [
+            "http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/MSPGCC/6_1_1_0/exports/msp430-gcc-support-files-1.207.zip"
+          ]
+        },
+        "sourceReason": null,
+        "sourceRoot": "",
+        "version": "1.207"
+      }
+    },
+    "description": "Development headers and linker scripts for TI MSP430 microcontrollers\n",
+    "doCheck": false,
+    "drvPath": "/nix/store/vldaa7jb4rqg0f4ckgv94cy2kclw74dd-msp430-gcc-support-files-1.207.drv",
+    "homepage": "https://www.ti.com/tool/msp430-gcc-opensource",
+    "license": "BSD-3-Clause",
+    "name": "msp430-gcc-support-files-1.207",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "msp430-none"
+    ],
+    "pname": "msp430-gcc-support-files",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "recursive",
+      "resolvedUrls": [
+        "http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/MSPGCC/6_1_1_0/exports/msp430-gcc-support-files-1.207.zip",
+        "http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/MSPGCC/6_1_1_0/exports/msp430-gcc-support-files-1.207.zip"
+      ],
+      "rev": "",
+      "sha256": "1gyi9zc5vh9c1lxd22dwvk6b17dcd17hah2rayr062p4l51kzam1",
+      "submodules": false,
+      "url": "http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/MSPGCC/6_1_1_0/exports/msp430-gcc-support-files-1.207.zip",
+      "urls": [
+        "http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/MSPGCC/6_1_1_0/exports/msp430-gcc-support-files-1.207.zip"
+      ]
+    },
+    "sourceReason": null,
+    "sourceRoot": "",
+    "version": "1.207"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}

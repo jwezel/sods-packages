@@ -108587,8 +108587,50 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_msitools"
   },
+  "msldapdump": {
+    "attr": "msldapdump",
+    "module": "nix_msldapdump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_msldapdump"
+  },
+  "mslicer": {
+    "attr": "mslicer",
+    "module": "nix_mslicer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mslicer"
+  },
+  "mslink": {
+    "attr": "mslink",
+    "module": "nix_mslink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mslink"
+  },
+  "msm-modem": {
+    "attr": "msm-modem",
+    "module": "nix_msm_modem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_msm_modem"
+  },
+  "msmtp": {
+    "attr": "msmtp",
+    "module": "nix_msmtp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_msmtp"
+  },
+  "msnake": {
+    "attr": "msnake",
+    "module": "nix_msnake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_msnake"
+  },
+  "msoffcrypto-tool": {
+    "attr": "msoffcrypto-tool",
+    "module": "nix_msoffcrypto_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_msoffcrypto_tool"
+  },
   "msolve": {
-    "attr": "dependency:/nix/store/card3bj6y45zk7n6nrb754klrvlyxv20-msolve-0.11.0.drv",
+    "attr": "msolve",
     "module": "nix_msolve",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_msolve"
@@ -108599,17 +108641,101 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_msopenh264"
   },
+  "msp-debug-stack-bin": {
+    "attr": "mspds-bin",
+    "module": "nix_msp_debug_stack_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_msp_debug_stack_bin"
+  },
+  "mspdebug": {
+    "attr": "mspdebug",
+    "module": "nix_mspdebug",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mspdebug"
+  },
+  "msr": {
+    "attr": "msr",
+    "module": "nix_msr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_msr"
+  },
+  "msr-tools": {
+    "attr": "msr-tools",
+    "module": "nix_msr_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_msr_tools"
+  },
+  "msrtool": {
+    "attr": "msrtool",
+    "module": "nix_msrtool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_msrtool"
+  },
+  "mssql-jdbc": {
+    "attr": "mssql_jdbc",
+    "module": "nix_mssql_jdbc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mssql_jdbc"
+  },
+  "mssqlhound": {
+    "attr": "mssqlhound",
+    "module": "nix_mssqlhound",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mssqlhound"
+  },
+  "mstflint": {
+    "attr": "mstflint",
+    "module": "nix_mstflint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mstflint"
+  },
   "mstore": {
-    "attr": "dependency:/nix/store/3p8hkx7259wjv67npnbm0wch1igdvfqj-mstore-0.4.0.drv",
+    "attr": "mstore",
     "module": "nix_mstore",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mstore"
+  },
+  "mstpd": {
+    "attr": "mstpd",
+    "module": "nix_mstpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mstpd"
+  },
+  "mswatch": {
+    "attr": "mswatch",
+    "module": "nix_mswatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mswatch"
   },
   "mt-940": {
     "attr": "dependency:/nix/store/k5gayjpag69055yjh2f8yfi4x4azrk9i-python3.14-mt-940-4.30.0.drv",
     "module": "nix_mt_940",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mt_940"
+  },
+  "mt-st": {
+    "attr": "mt-st",
+    "module": "nix_mt_st",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mt_st"
+  },
+  "mt32emu-qt": {
+    "attr": "mt32emu-qt",
+    "module": "nix_mt32emu_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mt32emu_qt"
+  },
+  "mt32emu-smf2wav": {
+    "attr": "mt32emu-smf2wav",
+    "module": "nix_mt32emu_smf2wav",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mt32emu_smf2wav"
+  },
+  "mtail": {
+    "attr": "mtail",
+    "module": "nix_mtail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mtail"
   },
   "mtdev": {
     "attr": "dependency:/nix/store/j7n0wnxsnar9z00fj6xjiqylj108cg9n-mtdev-1.1.7.drv",

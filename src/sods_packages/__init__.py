@@ -17674,10 +17674,31 @@ from sods_packages.imported.nix_msgviewer import nix_msgviewer
 from sods_packages.imported.nix_msieve import nix_msieve
 from sods_packages.imported.nix_msilbc import nix_msilbc
 from sods_packages.imported.nix_msitools import nix_msitools
+from sods_packages.imported.nix_msldapdump import nix_msldapdump
+from sods_packages.imported.nix_mslicer import nix_mslicer
+from sods_packages.imported.nix_mslink import nix_mslink
+from sods_packages.imported.nix_msm_modem import nix_msm_modem
+from sods_packages.imported.nix_msmtp import nix_msmtp
+from sods_packages.imported.nix_msnake import nix_msnake
+from sods_packages.imported.nix_msoffcrypto_tool import nix_msoffcrypto_tool
 from sods_packages.imported.nix_msolve import nix_msolve
 from sods_packages.imported.nix_msopenh264 import nix_msopenh264
+from sods_packages.imported.nix_msp_debug_stack_bin import nix_msp_debug_stack_bin
+from sods_packages.imported.nix_mspdebug import nix_mspdebug
+from sods_packages.imported.nix_msr import nix_msr
+from sods_packages.imported.nix_msr_tools import nix_msr_tools
+from sods_packages.imported.nix_msrtool import nix_msrtool
+from sods_packages.imported.nix_mssql_jdbc import nix_mssql_jdbc
+from sods_packages.imported.nix_mssqlhound import nix_mssqlhound
+from sods_packages.imported.nix_mstflint import nix_mstflint
 from sods_packages.imported.nix_mstore import nix_mstore
+from sods_packages.imported.nix_mstpd import nix_mstpd
+from sods_packages.imported.nix_mswatch import nix_mswatch
 from sods_packages.imported.nix_mt_940 import nix_mt_940
+from sods_packages.imported.nix_mt_st import nix_mt_st
+from sods_packages.imported.nix_mt32emu_qt import nix_mt32emu_qt
+from sods_packages.imported.nix_mt32emu_smf2wav import nix_mt32emu_smf2wav
+from sods_packages.imported.nix_mtail import nix_mtail
 from sods_packages.imported.nix_mtdev import nix_mtdev
 from sods_packages.imported.nix_mtl_compat import nix_mtl_compat
 from sods_packages.imported.nix_mtools import nix_mtools
@@ -38123,10 +38144,31 @@ PACKAGES: Map[str, Package] = Map([
   ('msieve', nix_msieve),
   ('msilbc', nix_msilbc),
   ('msitools', nix_msitools),
+  ('msldapdump', nix_msldapdump),
+  ('mslicer', nix_mslicer),
+  ('mslink', nix_mslink),
+  ('msm-modem', nix_msm_modem),
+  ('msmtp', nix_msmtp),
+  ('msnake', nix_msnake),
+  ('msoffcrypto-tool', nix_msoffcrypto_tool),
   ('msolve', nix_msolve),
   ('msopenh264', nix_msopenh264),
+  ('msp-debug-stack-bin', nix_msp_debug_stack_bin),
+  ('mspdebug', nix_mspdebug),
+  ('msr', nix_msr),
+  ('msr-tools', nix_msr_tools),
+  ('msrtool', nix_msrtool),
+  ('mssql-jdbc', nix_mssql_jdbc),
+  ('mssqlhound', nix_mssqlhound),
+  ('mstflint', nix_mstflint),
   ('mstore', nix_mstore),
+  ('mstpd', nix_mstpd),
+  ('mswatch', nix_mswatch),
   ('mt-940', nix_mt_940),
+  ('mt-st', nix_mt_st),
+  ('mt32emu-qt', nix_mt32emu_qt),
+  ('mt32emu-smf2wav', nix_mt32emu_smf2wav),
+  ('mtail', nix_mtail),
   ('mtdev', nix_mtdev),
   ('mtl-compat', nix_mtl_compat),
   ('mtools', nix_mtools),
