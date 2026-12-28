@@ -23595,6 +23595,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_apx_gui"
   },
+  "apycula": {
+    "attr": "dependency:/nix/store/xxnk5n35lgrww7g9vkjvyh7m5j8lyiyy-python3.14-apycula-0.35.drv",
+    "module": "nix_apycula",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_apycula"
+  },
   "aqbanking": {
     "attr": "aqbanking",
     "module": "nix_aqbanking",
@@ -56341,6 +56347,12 @@
     "module": "nix_fastcov",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fastcov"
+  },
+  "fastcrc": {
+    "attr": "dependency:/nix/store/16kawl7pjk27xns6r37r76znbp2nacw3-python3.14-fastcrc-0.3.6.drv",
+    "module": "nix_fastcrc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fastcrc"
   },
   "fastcrw": {
     "attr": "fastcrw",
@@ -112831,11 +112843,138 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nex"
   },
+  "nexa": {
+    "attr": "nexa",
+    "module": "nix_nexa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nexa"
+  },
+  "nextcloud": {
+    "aliases": [
+      "nextcloud34",
+      "nextcloud35"
+    ],
+    "attr": "nextcloud33",
+    "module": "nix_nextcloud",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextcloud"
+  },
+  "nextcloud-client": {
+    "attr": "nextcloud-client",
+    "module": "nix_nextcloud_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextcloud_client"
+  },
+  "nextcloud-spreed-signaling": {
+    "attr": "nextcloud-spreed-signaling",
+    "module": "nix_nextcloud_spreed_signaling",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextcloud_spreed_signaling"
+  },
+  "nextcloud-talk-desktop": {
+    "attr": "nextcloud-talk-desktop",
+    "module": "nix_nextcloud_talk_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextcloud_talk_desktop"
+  },
+  "nextcloud-whiteboard-server": {
+    "attr": "nextcloud-whiteboard-server",
+    "module": "nix_nextcloud_whiteboard_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextcloud_whiteboard_server"
+  },
+  "nextdns": {
+    "attr": "nextdns",
+    "module": "nix_nextdns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextdns"
+  },
+  "nextflow": {
+    "attr": "nextflow",
+    "module": "nix_nextflow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextflow"
+  },
+  "nextinspace": {
+    "attr": "nextinspace",
+    "module": "nix_nextinspace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextinspace"
+  },
+  "nextjs-ollama-llm-ui": {
+    "attr": "nextjs-ollama-llm-ui",
+    "module": "nix_nextjs_ollama_llm_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextjs_ollama_llm_ui"
+  },
+  "nextpnr": {
+    "aliases": [
+      "nextpnrWithGui"
+    ],
+    "attr": "nextpnr",
+    "module": "nix_nextpnr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextpnr"
+  },
+  "nextpnr-xilinx": {
+    "attr": "nextpnr-xilinx",
+    "module": "nix_nextpnr_xilinx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextpnr_xilinx"
+  },
+  "nexttrace": {
+    "attr": "nexttrace",
+    "module": "nix_nexttrace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nexttrace"
+  },
+  "nextvi": {
+    "attr": "nextvi",
+    "module": "nix_nextvi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nextvi"
+  },
+  "nexuiz": {
+    "attr": "nexuiz",
+    "module": "nix_nexuiz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nexuiz"
+  },
   "nexus": {
-    "attr": "dependency:/nix/store/jf6bk4xw0r4l4h9yb934jz4p7pwxiv28-nexus-2025.05.drv",
+    "attr": "nexus",
     "module": "nix_nexus",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nexus"
+  },
+  "nexusd": {
+    "attr": "nexusd",
+    "module": "nix_nexusd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nexusd"
+  },
+  "nezha": {
+    "attr": "nezha",
+    "module": "nix_nezha",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nezha"
+  },
+  "nezha-agent": {
+    "attr": "nezha-agent",
+    "module": "nix_nezha_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nezha_agent"
+  },
+  "nezha-theme-admin": {
+    "attr": "nezha-theme-admin",
+    "module": "nix_nezha_theme_admin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nezha_theme_admin"
+  },
+  "nezha-theme-nazhua": {
+    "attr": "nezha-theme-nazhua",
+    "module": "nix_nezha_theme_nazhua",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nezha_theme_nazhua"
   },
   "nfdump": {
     "attr": "dependency:/nix/store/f3lqyskkc9574k1cq2l9nq8aw3dlzfpj-nfdump-1.7.8.drv",
@@ -113217,6 +113356,12 @@
     "module": "nix_nothunks",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nothunks"
+  },
+  "notify_push": {
+    "attr": "nextcloud-notify_push",
+    "module": "nix_notify_push",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_notify_push"
   },
   "notmuch": {
     "attr": "dependency:/nix/store/48c0mxhla8bb99jd2qq3y4l468l40mv8-notmuch-0.40.drv",
@@ -114795,6 +114940,12 @@
     "module": "nix_openvdb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openvdb"
+  },
+  "openvfs": {
+    "attr": "dependency:/nix/store/vp2sfnwpgh6mwrfvca14vvqm137hkm52-openvfs-0-unstable-2026-11-09.drv",
+    "module": "nix_openvfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvfs"
   },
   "openvino": {
     "attr": "dependency:/nix/store/nppm3fl7fg7m41fb0gf465xihmacmah2-openvino-2026.4.0.drv",

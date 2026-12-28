@@ -3917,6 +3917,7 @@ from sods_packages.imported.nix_apulse import nix_apulse
 from sods_packages.imported.nix_apvlv import nix_apvlv
 from sods_packages.imported.nix_apx import nix_apx
 from sods_packages.imported.nix_apx_gui import nix_apx_gui
+from sods_packages.imported.nix_apycula import nix_apycula
 from sods_packages.imported.nix_aqbanking import nix_aqbanking
 from sods_packages.imported.nix_aqtinstall import nix_aqtinstall
 from sods_packages.imported.nix_aqua import nix_aqua
@@ -9247,6 +9248,7 @@ from sods_packages.imported.nix_fastcdr import nix_fastcdr
 from sods_packages.imported.nix_fastchess import nix_fastchess
 from sods_packages.imported.nix_fastcompmgr import nix_fastcompmgr
 from sods_packages.imported.nix_fastcov import nix_fastcov
+from sods_packages.imported.nix_fastcrc import nix_fastcrc
 from sods_packages.imported.nix_fastcrw import nix_fastcrw
 from sods_packages.imported.nix_fastd import nix_fastd
 from sods_packages.imported.nix_fastd_exporter import nix_fastd_exporter
@@ -18367,7 +18369,27 @@ from sods_packages.imported.nix_newt import nix_newt
 from sods_packages.imported.nix_newtonwars import nix_newtonwars
 from sods_packages.imported.nix_newtype_generics import nix_newtype_generics
 from sods_packages.imported.nix_nex import nix_nex
+from sods_packages.imported.nix_nexa import nix_nexa
+from sods_packages.imported.nix_nextcloud import nix_nextcloud
+from sods_packages.imported.nix_nextcloud_client import nix_nextcloud_client
+from sods_packages.imported.nix_nextcloud_spreed_signaling import nix_nextcloud_spreed_signaling
+from sods_packages.imported.nix_nextcloud_talk_desktop import nix_nextcloud_talk_desktop
+from sods_packages.imported.nix_nextcloud_whiteboard_server import nix_nextcloud_whiteboard_server
+from sods_packages.imported.nix_nextdns import nix_nextdns
+from sods_packages.imported.nix_nextflow import nix_nextflow
+from sods_packages.imported.nix_nextinspace import nix_nextinspace
+from sods_packages.imported.nix_nextjs_ollama_llm_ui import nix_nextjs_ollama_llm_ui
+from sods_packages.imported.nix_nextpnr import nix_nextpnr
+from sods_packages.imported.nix_nextpnr_xilinx import nix_nextpnr_xilinx
+from sods_packages.imported.nix_nexttrace import nix_nexttrace
+from sods_packages.imported.nix_nextvi import nix_nextvi
+from sods_packages.imported.nix_nexuiz import nix_nexuiz
 from sods_packages.imported.nix_nexus import nix_nexus
+from sods_packages.imported.nix_nexusd import nix_nexusd
+from sods_packages.imported.nix_nezha import nix_nezha
+from sods_packages.imported.nix_nezha_agent import nix_nezha_agent
+from sods_packages.imported.nix_nezha_theme_admin import nix_nezha_theme_admin
+from sods_packages.imported.nix_nezha_theme_nazhua import nix_nezha_theme_nazhua
 from sods_packages.imported.nix_nfdump import nix_nfdump
 from sods_packages.imported.nix_nfs_utils import nix_nfs_utils
 from sods_packages.imported.nix_nftables import nix_nftables
@@ -18431,6 +18453,7 @@ from sods_packages.imported.nix_normaliz import nix_normaliz
 from sods_packages.imported.nix_notebook import nix_notebook
 from sods_packages.imported.nix_notebook_shim import nix_notebook_shim
 from sods_packages.imported.nix_nothunks import nix_nothunks
+from sods_packages.imported.nix_notify_push import nix_notify_push
 from sods_packages.imported.nix_notmuch import nix_notmuch
 from sods_packages.imported.nix_noto_fonts_cjk_sans import nix_noto_fonts_cjk_sans
 from sods_packages.imported.nix_nottui import nix_nottui
@@ -18687,6 +18710,7 @@ from sods_packages.imported.nix_openturns import nix_openturns
 from sods_packages.imported.nix_opentype_sanitizer import nix_opentype_sanitizer
 from sods_packages.imported.nix_openusd import nix_openusd
 from sods_packages.imported.nix_openvdb import nix_openvdb
+from sods_packages.imported.nix_openvfs import nix_openvfs
 from sods_packages.imported.nix_openvino import nix_openvino
 from sods_packages.imported.nix_openvpn import nix_openvpn
 from sods_packages.imported.nix_openvr import nix_openvr
@@ -25044,6 +25068,7 @@ PACKAGES: Map[str, Package] = Map([
   ('apvlv', nix_apvlv),
   ('apx', nix_apx),
   ('apx-gui', nix_apx_gui),
+  ('apycula', nix_apycula),
   ('aqbanking', nix_aqbanking),
   ('aqtinstall', nix_aqtinstall),
   ('aqua', nix_aqua),
@@ -30374,6 +30399,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fastchess', nix_fastchess),
   ('fastcompmgr', nix_fastcompmgr),
   ('fastcov', nix_fastcov),
+  ('fastcrc', nix_fastcrc),
   ('fastcrw', nix_fastcrw),
   ('fastd', nix_fastd),
   ('fastd-exporter', nix_fastd_exporter),
@@ -39494,7 +39520,27 @@ PACKAGES: Map[str, Package] = Map([
   ('newtonwars', nix_newtonwars),
   ('newtype-generics', nix_newtype_generics),
   ('nex', nix_nex),
+  ('nexa', nix_nexa),
+  ('nextcloud', nix_nextcloud),
+  ('nextcloud-client', nix_nextcloud_client),
+  ('nextcloud-spreed-signaling', nix_nextcloud_spreed_signaling),
+  ('nextcloud-talk-desktop', nix_nextcloud_talk_desktop),
+  ('nextcloud-whiteboard-server', nix_nextcloud_whiteboard_server),
+  ('nextdns', nix_nextdns),
+  ('nextflow', nix_nextflow),
+  ('nextinspace', nix_nextinspace),
+  ('nextjs-ollama-llm-ui', nix_nextjs_ollama_llm_ui),
+  ('nextpnr', nix_nextpnr),
+  ('nextpnr-xilinx', nix_nextpnr_xilinx),
+  ('nexttrace', nix_nexttrace),
+  ('nextvi', nix_nextvi),
+  ('nexuiz', nix_nexuiz),
   ('nexus', nix_nexus),
+  ('nexusd', nix_nexusd),
+  ('nezha', nix_nezha),
+  ('nezha-agent', nix_nezha_agent),
+  ('nezha-theme-admin', nix_nezha_theme_admin),
+  ('nezha-theme-nazhua', nix_nezha_theme_nazhua),
   ('nfdump', nix_nfdump),
   ('nfs-utils', nix_nfs_utils),
   ('nftables', nix_nftables),
@@ -39558,6 +39604,7 @@ PACKAGES: Map[str, Package] = Map([
   ('notebook', nix_notebook),
   ('notebook-shim', nix_notebook_shim),
   ('nothunks', nix_nothunks),
+  ('notify_push', nix_notify_push),
   ('notmuch', nix_notmuch),
   ('noto-fonts-cjk-sans', nix_noto_fonts_cjk_sans),
   ('nottui', nix_nottui),
@@ -39814,6 +39861,7 @@ PACKAGES: Map[str, Package] = Map([
   ('opentype-sanitizer', nix_opentype_sanitizer),
   ('openusd', nix_openusd),
   ('openvdb', nix_openvdb),
+  ('openvfs', nix_openvfs),
   ('openvino', nix_openvino),
   ('openvpn', nix_openvpn),
   ('openvr', nix_openvr),
