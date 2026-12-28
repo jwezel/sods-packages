@@ -1718,6 +1718,7 @@ from sods_packages.imported.nix_Moq_4_20_70 import nix_Moq_4_20_70
 from sods_packages.imported.nix_Morestachio import nix_Morestachio
 from sods_packages.imported.nix_Mouse import nix_Mouse
 from sods_packages.imported.nix_MouseX_NativeTraits import nix_MouseX_NativeTraits
+from sods_packages.imported.nix_MozWire import nix_MozWire
 from sods_packages.imported.nix_Mozilla_CA import nix_Mozilla_CA
 from sods_packages.imported.nix_Msagl import nix_Msagl
 from sods_packages.imported.nix_NAudio_Core import nix_NAudio_Core
@@ -10556,6 +10557,7 @@ from sods_packages.imported.nix_glbinding import nix_glbinding
 from sods_packages.imported.nix_glci import nix_glci
 from sods_packages.imported.nix_gle import nix_gle
 from sods_packages.imported.nix_gleam import nix_gleam
+from sods_packages.imported.nix_glean_parser import nix_glean_parser
 from sods_packages.imported.nix_glee import nix_glee
 from sods_packages.imported.nix_glew import nix_glew
 from sods_packages.imported.nix_glfw import nix_glfw
@@ -17279,8 +17281,29 @@ from sods_packages.imported.nix_mouser import nix_mouser
 from sods_packages.imported.nix_mousetweaks import nix_mousetweaks
 from sods_packages.imported.nix_mov_cli import nix_mov_cli
 from sods_packages.imported.nix_movim import nix_movim
+from sods_packages.imported.nix_movine import nix_movine
 from sods_packages.imported.nix_movit import nix_movit
+from sods_packages.imported.nix_mox import nix_mox
+from sods_packages.imported.nix_moxide import nix_moxide
+from sods_packages.imported.nix_moxnotify import nix_moxnotify
+from sods_packages.imported.nix_mozart2 import nix_mozart2
+from sods_packages.imported.nix_mozc_server import nix_mozc_server
+from sods_packages.imported.nix_mozcdic_ut_alt_cannadic import nix_mozcdic_ut_alt_cannadic
+from sods_packages.imported.nix_mozcdic_ut_edict2 import nix_mozcdic_ut_edict2
+from sods_packages.imported.nix_mozcdic_ut_jawiki import nix_mozcdic_ut_jawiki
+from sods_packages.imported.nix_mozcdic_ut_neologd import nix_mozcdic_ut_neologd
+from sods_packages.imported.nix_mozcdic_ut_personal_names import nix_mozcdic_ut_personal_names
+from sods_packages.imported.nix_mozcdic_ut_place_names import nix_mozcdic_ut_place_names
+from sods_packages.imported.nix_mozcdic_ut_skk_jisyo import nix_mozcdic_ut_skk_jisyo
+from sods_packages.imported.nix_mozcdic_ut_sudachidict import nix_mozcdic_ut_sudachidict
+from sods_packages.imported.nix_mozhi import nix_mozhi
+from sods_packages.imported.nix_mozillavpn import nix_mozillavpn
 from sods_packages.imported.nix_mozjpeg import nix_mozjpeg
+from sods_packages.imported.nix_mozlz4a import nix_mozlz4a
+from sods_packages.imported.nix_mozo import nix_mozo
+from sods_packages.imported.nix_mozphab import nix_mozphab
+from sods_packages.imported.nix_mp3blaster import nix_mp3blaster
+from sods_packages.imported.nix_mp3cat import nix_mp3cat
 from sods_packages.imported.nix_mp4v2 import nix_mp4v2
 from sods_packages.imported.nix_mpdecimal import nix_mpdecimal
 from sods_packages.imported.nix_mpegdash import nix_mpegdash
@@ -21783,6 +21806,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Morestachio', nix_Morestachio),
   ('Mouse', nix_Mouse),
   ('MouseX-NativeTraits', nix_MouseX_NativeTraits),
+  ('MozWire', nix_MozWire),
   ('Mozilla-CA', nix_Mozilla_CA),
   ('Msagl', nix_Msagl),
   ('NAudio.Core', nix_NAudio_Core),
@@ -30621,6 +30645,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glci', nix_glci),
   ('gle', nix_gle),
   ('gleam', nix_gleam),
+  ('glean-parser', nix_glean_parser),
   ('glee', nix_glee),
   ('glew', nix_glew),
   ('glfw', nix_glfw),
@@ -37344,8 +37369,29 @@ PACKAGES: Map[str, Package] = Map([
   ('mousetweaks', nix_mousetweaks),
   ('mov-cli', nix_mov_cli),
   ('movim', nix_movim),
+  ('movine', nix_movine),
   ('movit', nix_movit),
+  ('mox', nix_mox),
+  ('moxide', nix_moxide),
+  ('moxnotify', nix_moxnotify),
+  ('mozart2', nix_mozart2),
+  ('mozc-server', nix_mozc_server),
+  ('mozcdic-ut-alt-cannadic', nix_mozcdic_ut_alt_cannadic),
+  ('mozcdic-ut-edict2', nix_mozcdic_ut_edict2),
+  ('mozcdic-ut-jawiki', nix_mozcdic_ut_jawiki),
+  ('mozcdic-ut-neologd', nix_mozcdic_ut_neologd),
+  ('mozcdic-ut-personal-names', nix_mozcdic_ut_personal_names),
+  ('mozcdic-ut-place-names', nix_mozcdic_ut_place_names),
+  ('mozcdic-ut-skk-jisyo', nix_mozcdic_ut_skk_jisyo),
+  ('mozcdic-ut-sudachidict', nix_mozcdic_ut_sudachidict),
+  ('mozhi', nix_mozhi),
+  ('mozillavpn', nix_mozillavpn),
   ('mozjpeg', nix_mozjpeg),
+  ('mozlz4a', nix_mozlz4a),
+  ('mozo', nix_mozo),
+  ('mozphab', nix_mozphab),
+  ('mp3blaster', nix_mp3blaster),
+  ('mp3cat', nix_mp3cat),
   ('mp4v2', nix_mp4v2),
   ('mpdecimal', nix_mpdecimal),
   ('mpegdash', nix_mpegdash),

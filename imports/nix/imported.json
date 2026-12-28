@@ -10301,6 +10301,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_MouseX_NativeTraits"
   },
+  "MozWire": {
+    "attr": "mozwire",
+    "module": "nix_MozWire",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_MozWire"
+  },
   "Mozilla-CA": {
     "attr": "dependency:/nix/store/4bdrh7wkxlf59c6p7knsycirdy966iz5-perl5.42.3-Mozilla-CA-20230821.drv",
     "module": "nix_Mozilla_CA",
@@ -64650,6 +64656,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gleam"
   },
+  "glean-parser": {
+    "attr": "dependency:/nix/store/lr6n2bmhcvzhm4djhil6c2rih7pkfsxk-python3.14-glean-parser-20.2.0.drv",
+    "module": "nix_glean_parser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_glean_parser"
+  },
   "glee": {
     "attr": "glee",
     "module": "nix_glee",
@@ -106202,17 +106214,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_movim"
   },
+  "movine": {
+    "attr": "movine",
+    "module": "nix_movine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_movine"
+  },
   "movit": {
-    "attr": "dependency:/nix/store/1ilrx1mv34bnakn19hcjl90943dz9bbv-movit-1.7.2.drv",
+    "attr": "movit",
     "module": "nix_movit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_movit"
   },
+  "mox": {
+    "attr": "mox",
+    "module": "nix_mox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mox"
+  },
+  "moxide": {
+    "attr": "moxide",
+    "module": "nix_moxide",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moxide"
+  },
+  "moxnotify": {
+    "attr": "moxnotify",
+    "module": "nix_moxnotify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moxnotify"
+  },
+  "mozart2": {
+    "attr": "mozart2",
+    "module": "nix_mozart2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozart2"
+  },
+  "mozc-server": {
+    "aliases": [
+      "mozc-ut"
+    ],
+    "attr": "mozc",
+    "module": "nix_mozc_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozc_server"
+  },
+  "mozcdic-ut-alt-cannadic": {
+    "attr": "mozcdic-ut-alt-cannadic",
+    "module": "nix_mozcdic_ut_alt_cannadic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozcdic_ut_alt_cannadic"
+  },
+  "mozcdic-ut-edict2": {
+    "attr": "mozcdic-ut-edict2",
+    "module": "nix_mozcdic_ut_edict2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozcdic_ut_edict2"
+  },
+  "mozcdic-ut-jawiki": {
+    "attr": "mozcdic-ut-jawiki",
+    "module": "nix_mozcdic_ut_jawiki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozcdic_ut_jawiki"
+  },
+  "mozcdic-ut-neologd": {
+    "attr": "mozcdic-ut-neologd",
+    "module": "nix_mozcdic_ut_neologd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozcdic_ut_neologd"
+  },
+  "mozcdic-ut-personal-names": {
+    "attr": "mozcdic-ut-personal-names",
+    "module": "nix_mozcdic_ut_personal_names",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozcdic_ut_personal_names"
+  },
+  "mozcdic-ut-place-names": {
+    "attr": "mozcdic-ut-place-names",
+    "module": "nix_mozcdic_ut_place_names",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozcdic_ut_place_names"
+  },
+  "mozcdic-ut-skk-jisyo": {
+    "attr": "mozcdic-ut-skk-jisyo",
+    "module": "nix_mozcdic_ut_skk_jisyo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozcdic_ut_skk_jisyo"
+  },
+  "mozcdic-ut-sudachidict": {
+    "attr": "mozcdic-ut-sudachidict",
+    "module": "nix_mozcdic_ut_sudachidict",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozcdic_ut_sudachidict"
+  },
+  "mozhi": {
+    "attr": "mozhi",
+    "module": "nix_mozhi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozhi"
+  },
+  "mozillavpn": {
+    "attr": "mozillavpn",
+    "module": "nix_mozillavpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozillavpn"
+  },
   "mozjpeg": {
-    "attr": "dependency:/nix/store/jw106kbslqisqhj7j2r7lp1r3invccpc-mozjpeg-4.1.5.drv",
+    "attr": "mozjpeg",
     "module": "nix_mozjpeg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mozjpeg"
+  },
+  "mozlz4a": {
+    "attr": "mozlz4a",
+    "module": "nix_mozlz4a",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozlz4a"
+  },
+  "mozo": {
+    "attr": "mozo",
+    "module": "nix_mozo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozo"
+  },
+  "mozphab": {
+    "attr": "mozphab",
+    "module": "nix_mozphab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mozphab"
+  },
+  "mp3blaster": {
+    "attr": "mp3blaster",
+    "module": "nix_mp3blaster",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mp3blaster"
+  },
+  "mp3cat": {
+    "attr": "mp3cat",
+    "module": "nix_mp3cat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mp3cat"
   },
   "mp4v2": {
     "attr": "dependency:/nix/store/crdcyv0izd3argxhfb3izvpfvc1qgn0a-mp4v2-2.1.3.drv",
