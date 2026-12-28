@@ -121321,17 +121321,155 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openscenegraph_2024_build"
   },
+  "openscreen": {
+    "attr": "openscreen",
+    "module": "nix_openscreen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openscreen"
+  },
+  "openseachest": {
+    "attr": "openseachest",
+    "module": "nix_openseachest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openseachest"
+  },
+  "opensearch": {
+    "attr": "opensearch",
+    "module": "nix_opensearch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensearch"
+  },
+  "opensearch-cli": {
+    "attr": "opensearch-cli",
+    "module": "nix_opensearch_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensearch_cli"
+  },
+  "opensearch-dashboards": {
+    "attr": "opensearch-dashboards",
+    "module": "nix_opensearch_dashboards",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensearch_dashboards"
+  },
+  "openseeface": {
+    "attr": "openseeface",
+    "module": "nix_openseeface",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openseeface"
+  },
   "openshadinglanguage": {
-    "attr": "dependency:/nix/store/v49s46c69mmma2bqglv2j912fn9qhmz3-openshadinglanguage-1.15.8.0.drv",
+    "attr": "openshadinglanguage",
     "module": "nix_openshadinglanguage",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openshadinglanguage"
   },
+  "openshell": {
+    "attr": "openshell",
+    "module": "nix_openshell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openshell"
+  },
+  "openshift": {
+    "attr": "openshift",
+    "module": "nix_openshift",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openshift"
+  },
+  "openshot-qt": {
+    "attr": "openshot-qt",
+    "module": "nix_openshot_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openshot_qt"
+  },
   "openslide": {
-    "attr": "dependency:/nix/store/plfmhxm1lf2w4lwcygf3jdlafnbjbv3m-openslide-4.0.1.drv",
+    "attr": "openslide",
     "module": "nix_openslide",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openslide"
+  },
+  "opensm": {
+    "attr": "opensm",
+    "module": "nix_opensm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensm"
+  },
+  "opensmt": {
+    "attr": "opensmt",
+    "module": "nix_opensmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensmt"
+  },
+  "opensmtpd": {
+    "attr": "opensmtpd",
+    "module": "nix_opensmtpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensmtpd"
+  },
+  "opensmtpd-filter-dkimsign": {
+    "attr": "opensmtpd-filter-dkimsign",
+    "module": "nix_opensmtpd_filter_dkimsign",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensmtpd_filter_dkimsign"
+  },
+  "opensmtpd-filter-rspamd": {
+    "attr": "opensmtpd-filter-rspamd",
+    "module": "nix_opensmtpd_filter_rspamd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensmtpd_filter_rspamd"
+  },
+  "opensmtpd-table-ldap": {
+    "attr": "opensmtpd-table-ldap",
+    "module": "nix_opensmtpd_table_ldap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensmtpd_table_ldap"
+  },
+  "opensmtpd-table-mysql": {
+    "attr": "opensmtpd-table-mysql",
+    "module": "nix_opensmtpd_table_mysql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensmtpd_table_mysql"
+  },
+  "opensmtpd-table-passwd": {
+    "attr": "opensmtpd-table-passwd",
+    "module": "nix_opensmtpd_table_passwd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensmtpd_table_passwd"
+  },
+  "opensmtpd-table-postgres": {
+    "attr": "opensmtpd-table-postgres",
+    "module": "nix_opensmtpd_table_postgres",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensmtpd_table_postgres"
+  },
+  "opensmtpd-table-redis": {
+    "attr": "opensmtpd-table-redis",
+    "module": "nix_opensmtpd_table_redis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensmtpd_table_redis"
+  },
+  "opensmtpd-table-socketmap": {
+    "attr": "opensmtpd-table-socketmap",
+    "module": "nix_opensmtpd_table_socketmap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensmtpd_table_socketmap"
+  },
+  "opensmtpd-table-sqlite": {
+    "attr": "opensmtpd-table-sqlite",
+    "module": "nix_opensmtpd_table_sqlite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensmtpd_table_sqlite"
+  },
+  "opensnitch": {
+    "attr": "opensnitch",
+    "module": "nix_opensnitch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensnitch"
+  },
+  "opensnitch-ui": {
+    "attr": "opensnitch-ui",
+    "module": "nix_opensnitch_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensnitch_ui"
   },
   "opensp": {
     "attr": "dependency:/nix/store/sr2rww7071mjbd9hqr6y32hhlrhfasgp-opensp-1.5.2.drv",
@@ -124176,6 +124314,12 @@
     "module": "nix_protoc_gen_go_grpc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protoc_gen_go_grpc"
+  },
+  "protoc-gen-go-grpc-1.3.0": {
+    "attr": "dependency:/nix/store/mlb7bz6cyaf5m8jas0axr7masdbqkwy1-protoc-gen-go-grpc-1.3.0.drv",
+    "module": "nix_protoc_gen_go_grpc_1_3_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_go_grpc_1_3_0"
   },
   "protoc-go-inject-tag": {
     "attr": "dependency:/nix/store/malijvdkbqva8bibdlg03m8hidmyn11m-protoc-go-inject-tag-1.4.0.drv",

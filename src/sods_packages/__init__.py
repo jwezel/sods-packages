@@ -19739,8 +19739,31 @@ from sods_packages.imported.nix_openscad_unstable import nix_openscad_unstable
 from sods_packages.imported.nix_openscap import nix_openscap
 from sods_packages.imported.nix_openscenegraph import nix_openscenegraph
 from sods_packages.imported.nix_openscenegraph_2024_build import nix_openscenegraph_2024_build
+from sods_packages.imported.nix_openscreen import nix_openscreen
+from sods_packages.imported.nix_openseachest import nix_openseachest
+from sods_packages.imported.nix_opensearch import nix_opensearch
+from sods_packages.imported.nix_opensearch_cli import nix_opensearch_cli
+from sods_packages.imported.nix_opensearch_dashboards import nix_opensearch_dashboards
+from sods_packages.imported.nix_openseeface import nix_openseeface
 from sods_packages.imported.nix_openshadinglanguage import nix_openshadinglanguage
+from sods_packages.imported.nix_openshell import nix_openshell
+from sods_packages.imported.nix_openshift import nix_openshift
+from sods_packages.imported.nix_openshot_qt import nix_openshot_qt
 from sods_packages.imported.nix_openslide import nix_openslide
+from sods_packages.imported.nix_opensm import nix_opensm
+from sods_packages.imported.nix_opensmt import nix_opensmt
+from sods_packages.imported.nix_opensmtpd import nix_opensmtpd
+from sods_packages.imported.nix_opensmtpd_filter_dkimsign import nix_opensmtpd_filter_dkimsign
+from sods_packages.imported.nix_opensmtpd_filter_rspamd import nix_opensmtpd_filter_rspamd
+from sods_packages.imported.nix_opensmtpd_table_ldap import nix_opensmtpd_table_ldap
+from sods_packages.imported.nix_opensmtpd_table_mysql import nix_opensmtpd_table_mysql
+from sods_packages.imported.nix_opensmtpd_table_passwd import nix_opensmtpd_table_passwd
+from sods_packages.imported.nix_opensmtpd_table_postgres import nix_opensmtpd_table_postgres
+from sods_packages.imported.nix_opensmtpd_table_redis import nix_opensmtpd_table_redis
+from sods_packages.imported.nix_opensmtpd_table_socketmap import nix_opensmtpd_table_socketmap
+from sods_packages.imported.nix_opensmtpd_table_sqlite import nix_opensmtpd_table_sqlite
+from sods_packages.imported.nix_opensnitch import nix_opensnitch
+from sods_packages.imported.nix_opensnitch_ui import nix_opensnitch_ui
 from sods_packages.imported.nix_opensp import nix_opensp
 from sods_packages.imported.nix_openssh import nix_openssh
 from sods_packages.imported.nix_openssl import nix_openssl
@@ -20214,6 +20237,7 @@ from sods_packages.imported.nix_protobuf_net_Core import nix_protobuf_net_Core
 from sods_packages.imported.nix_protoc_gen_dart import nix_protoc_gen_dart
 from sods_packages.imported.nix_protoc_gen_go import nix_protoc_gen_go
 from sods_packages.imported.nix_protoc_gen_go_grpc import nix_protoc_gen_go_grpc
+from sods_packages.imported.nix_protoc_gen_go_grpc_1_3_0 import nix_protoc_gen_go_grpc_1_3_0
 from sods_packages.imported.nix_protoc_go_inject_tag import nix_protoc_go_inject_tag
 from sods_packages.imported.nix_protoletariat import nix_protoletariat
 from sods_packages.imported.nix_protolude import nix_protolude
@@ -42011,8 +42035,31 @@ PACKAGES: Map[str, Package] = Map([
   ('openscap', nix_openscap),
   ('openscenegraph', nix_openscenegraph),
   ('openscenegraph-2024-build', nix_openscenegraph_2024_build),
+  ('openscreen', nix_openscreen),
+  ('openseachest', nix_openseachest),
+  ('opensearch', nix_opensearch),
+  ('opensearch-cli', nix_opensearch_cli),
+  ('opensearch-dashboards', nix_opensearch_dashboards),
+  ('openseeface', nix_openseeface),
   ('openshadinglanguage', nix_openshadinglanguage),
+  ('openshell', nix_openshell),
+  ('openshift', nix_openshift),
+  ('openshot-qt', nix_openshot_qt),
   ('openslide', nix_openslide),
+  ('opensm', nix_opensm),
+  ('opensmt', nix_opensmt),
+  ('opensmtpd', nix_opensmtpd),
+  ('opensmtpd-filter-dkimsign', nix_opensmtpd_filter_dkimsign),
+  ('opensmtpd-filter-rspamd', nix_opensmtpd_filter_rspamd),
+  ('opensmtpd-table-ldap', nix_opensmtpd_table_ldap),
+  ('opensmtpd-table-mysql', nix_opensmtpd_table_mysql),
+  ('opensmtpd-table-passwd', nix_opensmtpd_table_passwd),
+  ('opensmtpd-table-postgres', nix_opensmtpd_table_postgres),
+  ('opensmtpd-table-redis', nix_opensmtpd_table_redis),
+  ('opensmtpd-table-socketmap', nix_opensmtpd_table_socketmap),
+  ('opensmtpd-table-sqlite', nix_opensmtpd_table_sqlite),
+  ('opensnitch', nix_opensnitch),
+  ('opensnitch-ui', nix_opensnitch_ui),
   ('opensp', nix_opensp),
   ('openssh', nix_openssh),
   ('openssl', nix_openssl),
@@ -42486,6 +42533,7 @@ PACKAGES: Map[str, Package] = Map([
   ('protoc-gen-dart', nix_protoc_gen_dart),
   ('protoc-gen-go', nix_protoc_gen_go),
   ('protoc-gen-go-grpc', nix_protoc_gen_go_grpc),
+  ('protoc-gen-go-grpc-1.3.0', nix_protoc_gen_go_grpc_1_3_0),
   ('protoc-go-inject-tag', nix_protoc_go_inject_tag),
   ('protoletariat', nix_protoletariat),
   ('protolude', nix_protolude),
