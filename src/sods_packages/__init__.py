@@ -2537,6 +2537,7 @@ from sods_packages.imported.nix_PolySharp_1_14_1 import nix_PolySharp_1_14_1
 from sods_packages.imported.nix_PolyType import nix_PolyType
 from sods_packages.imported.nix_Polyfill import nix_Polyfill
 from sods_packages.imported.nix_Portable_BouncyCastle import nix_Portable_BouncyCastle
+from sods_packages.imported.nix_PortfolioPerformance import nix_PortfolioPerformance
 from sods_packages.imported.nix_PowerArgs import nix_PowerArgs
 from sods_packages.imported.nix_PowerKit import nix_PowerKit
 from sods_packages.imported.nix_Pragmastat import nix_Pragmastat
@@ -21580,18 +21581,39 @@ from sods_packages.imported.nix_poppler_utils import nix_poppler_utils
 from sods_packages.imported.nix_popsicle import nix_popsicle
 from sods_packages.imported.nix_popt import nix_popt
 from sods_packages.imported.nix_poptop import nix_poptop
+from sods_packages.imported.nix_poptracker import nix_poptracker
+from sods_packages.imported.nix_porn_vault import nix_porn_vault
+from sods_packages.imported.nix_porsmo import nix_porsmo
 from sods_packages.imported.nix_port_for import nix_port_for
+from sods_packages.imported.nix_portablemc import nix_portablemc
+from sods_packages.imported.nix_portal import nix_portal
 from sods_packages.imported.nix_portalocker import nix_portalocker
 from sods_packages.imported.nix_portaudio import nix_portaudio
 from sods_packages.imported.nix_portaudio_0_2_3 import nix_portaudio_0_2_3
 from sods_packages.imported.nix_portend import nix_portend
+from sods_packages.imported.nix_portfolio import nix_portfolio
+from sods_packages.imported.nix_portfolio_rs import nix_portfolio_rs
+from sods_packages.imported.nix_porting_advisor_for_graviton import nix_porting_advisor_for_graviton
+from sods_packages.imported.nix_portmaster import nix_portmaster
 from sods_packages.imported.nix_portmidi import nix_portmidi
+from sods_packages.imported.nix_portmod import nix_portmod
+from sods_packages.imported.nix_portprotonqt import nix_portprotonqt
+from sods_packages.imported.nix_portunus import nix_portunus
+from sods_packages.imported.nix_portwave import nix_portwave
+from sods_packages.imported.nix_porxie import nix_porxie
 from sods_packages.imported.nix_poselib import nix_poselib
+from sods_packages.imported.nix_positron_bin import nix_positron_bin
 from sods_packages.imported.nix_posix_base import nix_posix_base
 from sods_packages.imported.nix_posix_errno import nix_posix_errno
 from sods_packages.imported.nix_posix_socket import nix_posix_socket
 from sods_packages.imported.nix_posix_time2 import nix_posix_time2
 from sods_packages.imported.nix_posix_types import nix_posix_types
+from sods_packages.imported.nix_postcss import nix_postcss
+from sods_packages.imported.nix_posteid_seed_extractor import nix_posteid_seed_extractor
+from sods_packages.imported.nix_postfix import nix_postfix
+from sods_packages.imported.nix_postfix_tlspol import nix_postfix_tlspol
+from sods_packages.imported.nix_postfixadmin import nix_postfixadmin
+from sods_packages.imported.nix_postgres_language_server import nix_postgres_language_server
 from sods_packages.imported.nix_postgresql import nix_postgresql
 from sods_packages.imported.nix_postgresql_libpq import nix_postgresql_libpq
 from sods_packages.imported.nix_postgresql_libpq_pkgconfig import nix_postgresql_libpq_pkgconfig
@@ -21756,6 +21778,7 @@ from sods_packages.imported.nix_prociono import nix_prociono
 from sods_packages.imported.nix_procps import nix_procps
 from sods_packages.imported.nix_profunctors import nix_profunctors
 from sods_packages.imported.nix_progress import nix_progress
+from sods_packages.imported.nix_progressbar33 import nix_progressbar33
 from sods_packages.imported.nix_proj import nix_proj
 from sods_packages.imported.nix_prometheus_client import nix_prometheus_client
 from sods_packages.imported.nix_prometheus_client_1_1_2 import nix_prometheus_client_1_1_2
@@ -23739,6 +23762,7 @@ from sods_packages.imported.nix_xkbcomp import nix_xkbcomp
 from sods_packages.imported.nix_xkbutils import nix_xkbutils
 from sods_packages.imported.nix_xkeyboard_config import nix_xkeyboard_config
 from sods_packages.imported.nix_xlrd import nix_xlrd
+from sods_packages.imported.nix_xlsxwriter import nix_xlsxwriter
 from sods_packages.imported.nix_xlwt import nix_xlwt
 from sods_packages.imported.nix_xmessage import nix_xmessage
 from sods_packages.imported.nix_xml import nix_xml
@@ -26477,6 +26501,7 @@ PACKAGES: Map[str, Package] = Map([
   ('PolyType', nix_PolyType),
   ('Polyfill', nix_Polyfill),
   ('Portable.BouncyCastle', nix_Portable_BouncyCastle),
+  ('PortfolioPerformance', nix_PortfolioPerformance),
   ('PowerArgs', nix_PowerArgs),
   ('PowerKit', nix_PowerKit),
   ('Pragmastat', nix_Pragmastat),
@@ -45520,18 +45545,39 @@ PACKAGES: Map[str, Package] = Map([
   ('popsicle', nix_popsicle),
   ('popt', nix_popt),
   ('poptop', nix_poptop),
+  ('poptracker', nix_poptracker),
+  ('porn-vault', nix_porn_vault),
+  ('porsmo', nix_porsmo),
   ('port-for', nix_port_for),
+  ('portablemc', nix_portablemc),
+  ('portal', nix_portal),
   ('portalocker', nix_portalocker),
   ('portaudio', nix_portaudio),
   ('portaudio-0.2.3', nix_portaudio_0_2_3),
   ('portend', nix_portend),
+  ('portfolio', nix_portfolio),
+  ('portfolio_rs', nix_portfolio_rs),
+  ('porting-advisor-for-graviton', nix_porting_advisor_for_graviton),
+  ('portmaster', nix_portmaster),
   ('portmidi', nix_portmidi),
+  ('portmod', nix_portmod),
+  ('portprotonqt', nix_portprotonqt),
+  ('portunus', nix_portunus),
+  ('portwave', nix_portwave),
+  ('porxie', nix_porxie),
   ('poselib', nix_poselib),
+  ('positron-bin', nix_positron_bin),
   ('posix-base', nix_posix_base),
   ('posix-errno', nix_posix_errno),
   ('posix-socket', nix_posix_socket),
   ('posix-time2', nix_posix_time2),
   ('posix-types', nix_posix_types),
+  ('postcss', nix_postcss),
+  ('posteid-seed-extractor', nix_posteid_seed_extractor),
+  ('postfix', nix_postfix),
+  ('postfix-tlspol', nix_postfix_tlspol),
+  ('postfixadmin', nix_postfixadmin),
+  ('postgres-language-server', nix_postgres_language_server),
   ('postgresql', nix_postgresql),
   ('postgresql-libpq', nix_postgresql_libpq),
   ('postgresql-libpq-pkgconfig', nix_postgresql_libpq_pkgconfig),
@@ -45696,6 +45742,7 @@ PACKAGES: Map[str, Package] = Map([
   ('procps', nix_procps),
   ('profunctors', nix_profunctors),
   ('progress', nix_progress),
+  ('progressbar33', nix_progressbar33),
   ('proj', nix_proj),
   ('prometheus-client', nix_prometheus_client),
   ('prometheus-client-1.1.2', nix_prometheus_client_1_1_2),
@@ -47679,6 +47726,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xkbutils', nix_xkbutils),
   ('xkeyboard-config', nix_xkeyboard_config),
   ('xlrd', nix_xlrd),
+  ('xlsxwriter', nix_xlsxwriter),
   ('xlwt', nix_xlwt),
   ('xmessage', nix_xmessage),
   ('xml', nix_xml),
