@@ -59807,6 +59807,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fastly"
   },
+  "fastly-exporter": {
+    "attr": "prometheus-fastly-exporter",
+    "module": "nix_fastly_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fastly_exporter"
+  },
   "fastmail-desktop": {
     "attr": "fastmail-desktop",
     "module": "nix_fastmail_desktop",
@@ -62859,6 +62865,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_flow_control"
   },
+  "flow-exporter": {
+    "attr": "prometheus-flow-exporter",
+    "module": "nix_flow_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_flow_exporter"
+  },
   "flow_state": {
     "attr": "flow-state",
     "module": "nix_flow_state",
@@ -65079,6 +65091,12 @@
     "module": "nix_fritz_exporter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fritz_exporter"
+  },
+  "fritzbox-exporter": {
+    "attr": "prometheus-fritzbox-exporter",
+    "module": "nix_fritzbox_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fritzbox_exporter"
   },
   "fritzing": {
     "attr": "fritzing",
@@ -70035,6 +70053,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gitlab_ci_ls"
   },
+  "gitlab-ci-pipelines-exporter": {
+    "attr": "prometheus-gitlab-ci-pipelines-exporter",
+    "module": "nix_gitlab_ci_pipelines_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gitlab_ci_pipelines_exporter"
+  },
   "gitlab-ci-validate": {
     "attr": "gitlab-ci-validate",
     "module": "nix_gitlab_ci_validate",
@@ -74975,6 +74999,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_graphite_cursors"
   },
+  "graphite-exporter": {
+    "attr": "prometheus-graphite-exporter",
+    "module": "nix_graphite_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_graphite_exporter"
+  },
   "graphite-gtk-theme": {
     "attr": "graphite-gtk-theme",
     "module": "nix_graphite_gtk_theme",
@@ -77574,6 +77604,12 @@
     "module": "nix_haproxy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_haproxy"
+  },
+  "haproxy_exporter": {
+    "attr": "prometheus-haproxy-exporter",
+    "module": "nix_haproxy_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_haproxy_exporter"
   },
   "har-to-k6": {
     "attr": "har-to-k6",
@@ -82762,6 +82798,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_idnkit"
   },
+  "idrac_exporter": {
+    "attr": "prometheus-idrac-exporter",
+    "module": "nix_idrac_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_idrac_exporter"
+  },
   "idris": {
     "attr": "idris",
     "module": "nix_idris",
@@ -83206,6 +83248,12 @@
     "module": "nix_imake",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_imake"
+  },
+  "imap-mailstat-exporter": {
+    "attr": "prometheus-imap-mailstat-exporter",
+    "module": "nix_imap_mailstat_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_imap_mailstat_exporter"
   },
   "imapdedup": {
     "attr": "imapdedup",
@@ -83837,6 +83885,12 @@
     "module": "nix_influxdb3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_influxdb3"
+  },
+  "influxdb_exporter": {
+    "attr": "prometheus-influxdb-exporter",
+    "module": "nix_influxdb_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_influxdb_exporter"
   },
   "infnoise": {
     "attr": "infnoise",
@@ -85023,6 +85077,12 @@
     "module": "nix_iplookup_gtk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_iplookup_gtk"
+  },
+  "ipmi_exporter": {
+    "attr": "prometheus-ipmi-exporter",
+    "module": "nix_ipmi_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ipmi_exporter"
   },
   "ipmicfg": {
     "attr": "ipmicfg",
@@ -86940,6 +87000,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jitsi_videobridge2"
   },
+  "jitsiexporter": {
+    "attr": "prometheus-jitsi-exporter",
+    "module": "nix_jitsiexporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jitsiexporter"
+  },
   "jitterentropy": {
     "attr": "jitterentropy",
     "module": "nix_jitterentropy",
@@ -87035,6 +87101,18 @@
     "module": "nix_jmol",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_jmol"
+  },
+  "jmx-prometheus-httpserver": {
+    "attr": "prometheus-jmx-httpserver",
+    "module": "nix_jmx_prometheus_httpserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jmx_prometheus_httpserver"
+  },
+  "jmx-prometheus-javaagent": {
+    "attr": "prometheus-jmx-javaagent",
+    "module": "nix_jmx_prometheus_javaagent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_jmx_prometheus_javaagent"
   },
   "jna": {
     "attr": "jna",
@@ -88191,6 +88269,12 @@
     "module": "nix_juno",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_juno"
+  },
+  "junos-czerwonk-exporter": {
+    "attr": "prometheus-junos-czerwonk-exporter",
+    "module": "nix_junos_czerwonk_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_junos_czerwonk_exporter"
   },
   "jupp": {
     "attr": "jupp",
@@ -89555,6 +89639,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kea"
   },
+  "kea-exporter": {
+    "attr": "prometheus-kea-exporter",
+    "module": "nix_kea_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kea_exporter"
+  },
   "keama": {
     "attr": "keama",
     "module": "nix_keama",
@@ -89902,6 +89992,12 @@
     "module": "nix_keylight_controller_mschneider82",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_keylight_controller_mschneider82"
+  },
+  "keylight-exporter": {
+    "attr": "prometheus-keylight-exporter",
+    "module": "nix_keylight_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_keylight_exporter"
   },
   "keylights": {
     "attr": "keylights",
@@ -90852,6 +90948,12 @@
     "module": "nix_knot_dns",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_knot_dns"
+  },
+  "knot-exporter": {
+    "attr": "prometheus-knot-exporter",
+    "module": "nix_knot_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_knot_exporter"
   },
   "knot-resolver": {
     "attr": "knot-resolver-manager_6",
@@ -102938,6 +103040,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_lndmanage"
   },
+  "lndmon": {
+    "attr": "prometheus-lnd-exporter",
+    "module": "nix_lndmon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_lndmon"
+  },
   "lngen": {
     "attr": "lngen",
     "module": "nix_lngen",
@@ -105313,6 +105421,12 @@
     "module": "nix_maildrop",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_maildrop"
+  },
+  "mailexporter": {
+    "attr": "prometheus-mail-exporter",
+    "module": "nix_mailexporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mailexporter"
   },
   "mailman": {
     "attr": "mailman",
@@ -135119,6 +135233,42 @@
     "module": "nix_prometheus_ebpf_exporter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prometheus_ebpf_exporter"
+  },
+  "prometheus-fail2ban-exporter": {
+    "attr": "prometheus-fail2ban-exporter",
+    "module": "nix_prometheus_fail2ban_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_fail2ban_exporter"
+  },
+  "prometheus-frr-exporter": {
+    "attr": "prometheus-frr-exporter",
+    "module": "nix_prometheus_frr_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_frr_exporter"
+  },
+  "prometheus-json-exporter": {
+    "attr": "prometheus-json-exporter",
+    "module": "nix_prometheus_json_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_json_exporter"
+  },
+  "prometheus-klipper-exporter": {
+    "attr": "prometheus-klipper-exporter",
+    "module": "nix_prometheus_klipper_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_klipper_exporter"
+  },
+  "prometheus-kvrocks-exporter": {
+    "attr": "prometheus-kvrocks-exporter",
+    "module": "nix_prometheus_kvrocks_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_kvrocks_exporter"
+  },
+  "prometheus-libvirt-exporter": {
+    "attr": "prometheus-libvirt-exporter",
+    "module": "nix_prometheus_libvirt_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_libvirt_exporter"
   },
   "prometheus-metrics-ghc": {
     "attr": "dependency:/nix/store/a5rx5w6faxgynm3qn44myjw1kspnncfd-prometheus-metrics-ghc-1.0.1.2.drv",

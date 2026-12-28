@@ -9821,6 +9821,7 @@ from sods_packages.imported.nix_fastjet_contrib import nix_fastjet_contrib
 from sods_packages.imported.nix_fastjsonschema import nix_fastjsonschema
 from sods_packages.imported.nix_fastlane import nix_fastlane
 from sods_packages.imported.nix_fastly import nix_fastly
+from sods_packages.imported.nix_fastly_exporter import nix_fastly_exporter
 from sods_packages.imported.nix_fastmail_desktop import nix_fastmail_desktop
 from sods_packages.imported.nix_fastmod import nix_fastmod
 from sods_packages.imported.nix_fastnetmon_advanced import nix_fastnetmon_advanced
@@ -10311,6 +10312,7 @@ from sods_packages.imported.nix_florist import nix_florist
 from sods_packages.imported.nix_flottbot import nix_flottbot
 from sods_packages.imported.nix_flow import nix_flow
 from sods_packages.imported.nix_flow_control import nix_flow_control
+from sods_packages.imported.nix_flow_exporter import nix_flow_exporter
 from sods_packages.imported.nix_flow_state import nix_flow_state
 from sods_packages.imported.nix_flowblade import nix_flowblade
 from sods_packages.imported.nix_flowgger import nix_flowgger
@@ -10649,6 +10651,7 @@ from sods_packages.imported.nix_frida_tools import nix_frida_tools
 from sods_packages.imported.nix_frink import nix_frink
 from sods_packages.imported.nix_friture import nix_friture
 from sods_packages.imported.nix_fritz_exporter import nix_fritz_exporter
+from sods_packages.imported.nix_fritzbox_exporter import nix_fritzbox_exporter
 from sods_packages.imported.nix_fritzing import nix_fritzing
 from sods_packages.imported.nix_frobby import nix_frobby
 from sods_packages.imported.nix_frodo4 import nix_frodo4
@@ -11450,6 +11453,7 @@ from sods_packages.imported.nix_gitlab_art import nix_gitlab_art
 from sods_packages.imported.nix_gitlab_ci_linter import nix_gitlab_ci_linter
 from sods_packages.imported.nix_gitlab_ci_local import nix_gitlab_ci_local
 from sods_packages.imported.nix_gitlab_ci_ls import nix_gitlab_ci_ls
+from sods_packages.imported.nix_gitlab_ci_pipelines_exporter import nix_gitlab_ci_pipelines_exporter
 from sods_packages.imported.nix_gitlab_ci_validate import nix_gitlab_ci_validate
 from sods_packages.imported.nix_gitlab_ci_verify import nix_gitlab_ci_verify
 from sods_packages.imported.nix_gitlab_clippy import nix_gitlab_clippy
@@ -12247,6 +12251,7 @@ from sods_packages.imported.nix_graphinder import nix_graphinder
 from sods_packages.imported.nix_graphite import nix_graphite
 from sods_packages.imported.nix_graphite_cli import nix_graphite_cli
 from sods_packages.imported.nix_graphite_cursors import nix_graphite_cursors
+from sods_packages.imported.nix_graphite_exporter import nix_graphite_exporter
 from sods_packages.imported.nix_graphite_gtk_theme import nix_graphite_gtk_theme
 from sods_packages.imported.nix_graphite2 import nix_graphite2
 from sods_packages.imported.nix_graphlan import nix_graphlan
@@ -12666,6 +12671,7 @@ from sods_packages.imported.nix_happy_eyeballs_lwt import nix_happy_eyeballs_lwt
 from sods_packages.imported.nix_happy_eyeballs_mirage import nix_happy_eyeballs_mirage
 from sods_packages.imported.nix_happy_lib import nix_happy_lib
 from sods_packages.imported.nix_haproxy import nix_haproxy
+from sods_packages.imported.nix_haproxy_exporter import nix_haproxy_exporter
 from sods_packages.imported.nix_har_to_k6 import nix_har_to_k6
 from sods_packages.imported.nix_harbor_cli import nix_harbor_cli
 from sods_packages.imported.nix_hardinfo2 import nix_hardinfo2
@@ -13518,6 +13524,7 @@ from sods_packages.imported.nix_idle3_tools import nix_idle3_tools
 from sods_packages.imported.nix_idmail import nix_idmail
 from sods_packages.imported.nix_idna import nix_idna
 from sods_packages.imported.nix_idnkit import nix_idnkit
+from sods_packages.imported.nix_idrac_exporter import nix_idrac_exporter
 from sods_packages.imported.nix_idris import nix_idris
 from sods_packages.imported.nix_idris2_wrapped import nix_idris2_wrapped
 from sods_packages.imported.nix_idsk import nix_idsk
@@ -13590,6 +13597,7 @@ from sods_packages.imported.nix_imaginary import nix_imaginary
 from sods_packages.imported.nix_imagination import nix_imagination
 from sods_packages.imported.nix_imagineer import nix_imagineer
 from sods_packages.imported.nix_imake import nix_imake
+from sods_packages.imported.nix_imap_mailstat_exporter import nix_imap_mailstat_exporter
 from sods_packages.imported.nix_imapdedup import nix_imapdedup
 from sods_packages.imported.nix_imapfilter import nix_imapfilter
 from sods_packages.imported.nix_imapgoose import nix_imapgoose
@@ -13693,6 +13701,7 @@ from sods_packages.imported.nix_influxdb2 import nix_influxdb2
 from sods_packages.imported.nix_influxdb2_provision import nix_influxdb2_provision
 from sods_packages.imported.nix_influxdb2_token_manipulator import nix_influxdb2_token_manipulator
 from sods_packages.imported.nix_influxdb3 import nix_influxdb3
+from sods_packages.imported.nix_influxdb_exporter import nix_influxdb_exporter
 from sods_packages.imported.nix_infnoise import nix_infnoise
 from sods_packages.imported.nix_inform6 import nix_inform6
 from sods_packages.imported.nix_inform7 import nix_inform7
@@ -13889,6 +13898,7 @@ from sods_packages.imported.nix_ipi import nix_ipi
 from sods_packages.imported.nix_ipinfo import nix_ipinfo
 from sods_packages.imported.nix_iplan import nix_iplan
 from sods_packages.imported.nix_iplookup_gtk import nix_iplookup_gtk
+from sods_packages.imported.nix_ipmi_exporter import nix_ipmi_exporter
 from sods_packages.imported.nix_ipmicfg import nix_ipmicfg
 from sods_packages.imported.nix_ipmitool import nix_ipmitool
 from sods_packages.imported.nix_ipmiutil import nix_ipmiutil
@@ -14199,6 +14209,7 @@ from sods_packages.imported.nix_jitsi_meet import nix_jitsi_meet
 from sods_packages.imported.nix_jitsi_meet_electron import nix_jitsi_meet_electron
 from sods_packages.imported.nix_jitsi_meet_prosody import nix_jitsi_meet_prosody
 from sods_packages.imported.nix_jitsi_videobridge2 import nix_jitsi_videobridge2
+from sods_packages.imported.nix_jitsiexporter import nix_jitsiexporter
 from sods_packages.imported.nix_jitterentropy import nix_jitterentropy
 from sods_packages.imported.nix_jitterentropy_rngd import nix_jitterentropy_rngd
 from sods_packages.imported.nix_jive import nix_jive
@@ -14215,6 +14226,8 @@ from sods_packages.imported.nix_jmespath import nix_jmespath
 from sods_packages.imported.nix_jmespath_1_1_0 import nix_jmespath_1_1_0
 from sods_packages.imported.nix_jmeter import nix_jmeter
 from sods_packages.imported.nix_jmol import nix_jmol
+from sods_packages.imported.nix_jmx_prometheus_httpserver import nix_jmx_prometheus_httpserver
+from sods_packages.imported.nix_jmx_prometheus_javaagent import nix_jmx_prometheus_javaagent
 from sods_packages.imported.nix_jna import nix_jna
 from sods_packages.imported.nix_jnetmap import nix_jnetmap
 from sods_packages.imported.nix_jnettop import nix_jnettop
@@ -14403,6 +14416,7 @@ from sods_packages.imported.nix_junit import nix_junit
 from sods_packages.imported.nix_junit_alcotest import nix_junit_alcotest
 from sods_packages.imported.nix_junkie import nix_junkie
 from sods_packages.imported.nix_juno import nix_juno
+from sods_packages.imported.nix_junos_czerwonk_exporter import nix_junos_czerwonk_exporter
 from sods_packages.imported.nix_jupp import nix_jupp
 from sods_packages.imported.nix_jupyter import nix_jupyter
 from sods_packages.imported.nix_jupyter_1_1_1 import nix_jupyter_1_1_1
@@ -14625,6 +14639,7 @@ from sods_packages.imported.nix_kdsoap import nix_kdsoap
 from sods_packages.imported.nix_kdsoap_ws_discovery_client import nix_kdsoap_ws_discovery_client
 from sods_packages.imported.nix_ke import nix_ke
 from sods_packages.imported.nix_kea import nix_kea
+from sods_packages.imported.nix_kea_exporter import nix_kea_exporter
 from sods_packages.imported.nix_keama import nix_keama
 from sods_packages.imported.nix_keeagent import nix_keeagent
 from sods_packages.imported.nix_keedump import nix_keedump
@@ -14682,6 +14697,7 @@ from sods_packages.imported.nix_keyguard import nix_keyguard
 from sods_packages.imported.nix_keyleds import nix_keyleds
 from sods_packages.imported.nix_keylight_cli import nix_keylight_cli
 from sods_packages.imported.nix_keylight_controller_mschneider82 import nix_keylight_controller_mschneider82
+from sods_packages.imported.nix_keylight_exporter import nix_keylight_exporter
 from sods_packages.imported.nix_keylights import nix_keylights
 from sods_packages.imported.nix_keym import nix_keym
 from sods_packages.imported.nix_keymap_drawer import nix_keymap_drawer
@@ -14837,6 +14853,7 @@ from sods_packages.imported.nix_knockpy import nix_knockpy
 from sods_packages.imported.nix_knope import nix_knope
 from sods_packages.imported.nix_knossosnet import nix_knossosnet
 from sods_packages.imported.nix_knot_dns import nix_knot_dns
+from sods_packages.imported.nix_knot_exporter import nix_knot_exporter
 from sods_packages.imported.nix_knot_resolver import nix_knot_resolver
 from sods_packages.imported.nix_knot_resolver_5 import nix_knot_resolver_5
 from sods_packages.imported.nix_knot_resolver_6 import nix_knot_resolver_6
@@ -16765,6 +16782,7 @@ from sods_packages.imported.nix_lndhub_go import nix_lndhub_go
 from sods_packages.imported.nix_lndinit import nix_lndinit
 from sods_packages.imported.nix_lndir import nix_lndir
 from sods_packages.imported.nix_lndmanage import nix_lndmanage
+from sods_packages.imported.nix_lndmon import nix_lndmon
 from sods_packages.imported.nix_lngen import nix_lngen
 from sods_packages.imported.nix_lnkparse3 import nix_lnkparse3
 from sods_packages.imported.nix_lnx import nix_lnx
@@ -17148,6 +17166,7 @@ from sods_packages.imported.nix_mailcheck import nix_mailcheck
 from sods_packages.imported.nix_mailcraft import nix_mailcraft
 from sods_packages.imported.nix_maildir_rank_addr import nix_maildir_rank_addr
 from sods_packages.imported.nix_maildrop import nix_maildrop
+from sods_packages.imported.nix_mailexporter import nix_mailexporter
 from sods_packages.imported.nix_mailman import nix_mailman
 from sods_packages.imported.nix_mailman_hyperkitty import nix_mailman_hyperkitty
 from sods_packages.imported.nix_mailman_web import nix_mailman_web
@@ -21995,6 +22014,12 @@ from sods_packages.imported.nix_prometheus_cpp import nix_prometheus_cpp
 from sods_packages.imported.nix_prometheus_cpp_lite import nix_prometheus_cpp_lite
 from sods_packages.imported.nix_prometheus_dnssec_exporter import nix_prometheus_dnssec_exporter
 from sods_packages.imported.nix_prometheus_ebpf_exporter import nix_prometheus_ebpf_exporter
+from sods_packages.imported.nix_prometheus_fail2ban_exporter import nix_prometheus_fail2ban_exporter
+from sods_packages.imported.nix_prometheus_frr_exporter import nix_prometheus_frr_exporter
+from sods_packages.imported.nix_prometheus_json_exporter import nix_prometheus_json_exporter
+from sods_packages.imported.nix_prometheus_klipper_exporter import nix_prometheus_klipper_exporter
+from sods_packages.imported.nix_prometheus_kvrocks_exporter import nix_prometheus_kvrocks_exporter
+from sods_packages.imported.nix_prometheus_libvirt_exporter import nix_prometheus_libvirt_exporter
 from sods_packages.imported.nix_prometheus_metrics_ghc import nix_prometheus_metrics_ghc
 from sods_packages.imported.nix_prometheus_net import nix_prometheus_net
 from sods_packages.imported.nix_prometheus_net_3_1_2 import nix_prometheus_net_3_1_2
@@ -34008,6 +34033,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fastjsonschema', nix_fastjsonschema),
   ('fastlane', nix_fastlane),
   ('fastly', nix_fastly),
+  ('fastly-exporter', nix_fastly_exporter),
   ('fastmail-desktop', nix_fastmail_desktop),
   ('fastmod', nix_fastmod),
   ('fastnetmon-advanced', nix_fastnetmon_advanced),
@@ -34498,6 +34524,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flottbot', nix_flottbot),
   ('flow', nix_flow),
   ('flow-control', nix_flow_control),
+  ('flow-exporter', nix_flow_exporter),
   ('flow_state', nix_flow_state),
   ('flowblade', nix_flowblade),
   ('flowgger', nix_flowgger),
@@ -34836,6 +34863,7 @@ PACKAGES: Map[str, Package] = Map([
   ('frink', nix_frink),
   ('friture', nix_friture),
   ('fritz-exporter', nix_fritz_exporter),
+  ('fritzbox-exporter', nix_fritzbox_exporter),
   ('fritzing', nix_fritzing),
   ('frobby', nix_frobby),
   ('frodo4', nix_frodo4),
@@ -35637,6 +35665,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gitlab-ci-linter', nix_gitlab_ci_linter),
   ('gitlab-ci-local', nix_gitlab_ci_local),
   ('gitlab-ci-ls', nix_gitlab_ci_ls),
+  ('gitlab-ci-pipelines-exporter', nix_gitlab_ci_pipelines_exporter),
   ('gitlab-ci-validate', nix_gitlab_ci_validate),
   ('gitlab-ci-verify', nix_gitlab_ci_verify),
   ('gitlab-clippy', nix_gitlab_clippy),
@@ -36434,6 +36463,7 @@ PACKAGES: Map[str, Package] = Map([
   ('graphite', nix_graphite),
   ('graphite-cli', nix_graphite_cli),
   ('graphite-cursors', nix_graphite_cursors),
+  ('graphite-exporter', nix_graphite_exporter),
   ('graphite-gtk-theme', nix_graphite_gtk_theme),
   ('graphite2', nix_graphite2),
   ('graphlan', nix_graphlan),
@@ -36853,6 +36883,7 @@ PACKAGES: Map[str, Package] = Map([
   ('happy-eyeballs-mirage', nix_happy_eyeballs_mirage),
   ('happy-lib', nix_happy_lib),
   ('haproxy', nix_haproxy),
+  ('haproxy_exporter', nix_haproxy_exporter),
   ('har-to-k6', nix_har_to_k6),
   ('harbor-cli', nix_harbor_cli),
   ('hardinfo2', nix_hardinfo2),
@@ -37705,6 +37736,7 @@ PACKAGES: Map[str, Package] = Map([
   ('idmail', nix_idmail),
   ('idna', nix_idna),
   ('idnkit', nix_idnkit),
+  ('idrac_exporter', nix_idrac_exporter),
   ('idris', nix_idris),
   ('idris2-wrapped', nix_idris2_wrapped),
   ('idsk', nix_idsk),
@@ -37777,6 +37809,7 @@ PACKAGES: Map[str, Package] = Map([
   ('imagination', nix_imagination),
   ('imagineer', nix_imagineer),
   ('imake', nix_imake),
+  ('imap-mailstat-exporter', nix_imap_mailstat_exporter),
   ('imapdedup', nix_imapdedup),
   ('imapfilter', nix_imapfilter),
   ('imapgoose', nix_imapgoose),
@@ -37880,6 +37913,7 @@ PACKAGES: Map[str, Package] = Map([
   ('influxdb2-provision', nix_influxdb2_provision),
   ('influxdb2-token-manipulator', nix_influxdb2_token_manipulator),
   ('influxdb3', nix_influxdb3),
+  ('influxdb_exporter', nix_influxdb_exporter),
   ('infnoise', nix_infnoise),
   ('inform6', nix_inform6),
   ('inform7', nix_inform7),
@@ -38076,6 +38110,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ipinfo', nix_ipinfo),
   ('iplan', nix_iplan),
   ('iplookup-gtk', nix_iplookup_gtk),
+  ('ipmi_exporter', nix_ipmi_exporter),
   ('ipmicfg', nix_ipmicfg),
   ('ipmitool', nix_ipmitool),
   ('ipmiutil', nix_ipmiutil),
@@ -38386,6 +38421,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jitsi-meet-electron', nix_jitsi_meet_electron),
   ('jitsi-meet-prosody', nix_jitsi_meet_prosody),
   ('jitsi-videobridge2', nix_jitsi_videobridge2),
+  ('jitsiexporter', nix_jitsiexporter),
   ('jitterentropy', nix_jitterentropy),
   ('jitterentropy-rngd', nix_jitterentropy_rngd),
   ('jive', nix_jive),
@@ -38402,6 +38438,8 @@ PACKAGES: Map[str, Package] = Map([
   ('jmespath-1.1.0', nix_jmespath_1_1_0),
   ('jmeter', nix_jmeter),
   ('jmol', nix_jmol),
+  ('jmx-prometheus-httpserver', nix_jmx_prometheus_httpserver),
+  ('jmx-prometheus-javaagent', nix_jmx_prometheus_javaagent),
   ('jna', nix_jna),
   ('jnetmap', nix_jnetmap),
   ('jnettop', nix_jnettop),
@@ -38590,6 +38628,7 @@ PACKAGES: Map[str, Package] = Map([
   ('junit_alcotest', nix_junit_alcotest),
   ('junkie', nix_junkie),
   ('juno', nix_juno),
+  ('junos-czerwonk-exporter', nix_junos_czerwonk_exporter),
   ('jupp', nix_jupp),
   ('jupyter', nix_jupyter),
   ('jupyter-1.1.1', nix_jupyter_1_1_1),
@@ -38812,6 +38851,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kdsoap-ws-discovery-client', nix_kdsoap_ws_discovery_client),
   ('ke', nix_ke),
   ('kea', nix_kea),
+  ('kea-exporter', nix_kea_exporter),
   ('keama', nix_keama),
   ('keeagent', nix_keeagent),
   ('keedump', nix_keedump),
@@ -38869,6 +38909,7 @@ PACKAGES: Map[str, Package] = Map([
   ('keyleds', nix_keyleds),
   ('keylight-cli', nix_keylight_cli),
   ('keylight-controller-mschneider82', nix_keylight_controller_mschneider82),
+  ('keylight-exporter', nix_keylight_exporter),
   ('keylights', nix_keylights),
   ('keym', nix_keym),
   ('keymap-drawer', nix_keymap_drawer),
@@ -39024,6 +39065,7 @@ PACKAGES: Map[str, Package] = Map([
   ('knope', nix_knope),
   ('knossosnet', nix_knossosnet),
   ('knot-dns', nix_knot_dns),
+  ('knot-exporter', nix_knot_exporter),
   ('knot-resolver', nix_knot_resolver),
   ('knot-resolver_5', nix_knot_resolver_5),
   ('knot-resolver_6', nix_knot_resolver_6),
@@ -40952,6 +40994,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lndinit', nix_lndinit),
   ('lndir', nix_lndir),
   ('lndmanage', nix_lndmanage),
+  ('lndmon', nix_lndmon),
   ('lngen', nix_lngen),
   ('lnkparse3', nix_lnkparse3),
   ('lnx', nix_lnx),
@@ -41335,6 +41378,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mailcraft', nix_mailcraft),
   ('maildir-rank-addr', nix_maildir_rank_addr),
   ('maildrop', nix_maildrop),
+  ('mailexporter', nix_mailexporter),
   ('mailman', nix_mailman),
   ('mailman-hyperkitty', nix_mailman_hyperkitty),
   ('mailman_web', nix_mailman_web),
@@ -46182,6 +46226,12 @@ PACKAGES: Map[str, Package] = Map([
   ('prometheus-cpp-lite', nix_prometheus_cpp_lite),
   ('prometheus-dnssec-exporter', nix_prometheus_dnssec_exporter),
   ('prometheus-ebpf-exporter', nix_prometheus_ebpf_exporter),
+  ('prometheus-fail2ban-exporter', nix_prometheus_fail2ban_exporter),
+  ('prometheus-frr-exporter', nix_prometheus_frr_exporter),
+  ('prometheus-json-exporter', nix_prometheus_json_exporter),
+  ('prometheus-klipper-exporter', nix_prometheus_klipper_exporter),
+  ('prometheus-kvrocks-exporter', nix_prometheus_kvrocks_exporter),
+  ('prometheus-libvirt-exporter', nix_prometheus_libvirt_exporter),
   ('prometheus-metrics-ghc', nix_prometheus_metrics_ghc),
   ('prometheus-net', nix_prometheus_net),
   ('prometheus-net-3.1.2', nix_prometheus_net_3_1_2),
