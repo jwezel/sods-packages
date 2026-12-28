@@ -19208,6 +19208,7 @@ from sods_packages.imported.nix_nqptp import nix_nqptp
 from sods_packages.imported.nix_nray import nix_nray
 from sods_packages.imported.nix_nrf_udev import nix_nrf_udev
 from sods_packages.imported.nix_nrf5_sdk import nix_nrf5_sdk
+from sods_packages.imported.nix_nrfconnect import nix_nrfconnect
 from sods_packages.imported.nix_nrg2iso import nix_nrg2iso
 from sods_packages.imported.nix_nrm import nix_nrm
 from sods_packages.imported.nix_nrr import nix_nrr
@@ -42225,6 +42226,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nray', nix_nray),
   ('nrf-udev', nix_nrf_udev),
   ('nrf5-sdk', nix_nrf5_sdk),
+  ('nrfconnect', nix_nrfconnect),
   ('nrg2iso', nix_nrg2iso),
   ('nrm', nix_nrm),
   ('nrr', nix_nrr),
