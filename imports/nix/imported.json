@@ -116894,6 +116894,24 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nmapautomator"
   },
+  "nmcli": {
+    "attr": "python3Packages.nmcli",
+    "module": "nix_nmcli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nmcli"
+  },
+  "nmgui": {
+    "attr": "nmgui",
+    "module": "nix_nmgui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nmgui"
+  },
+  "nmgui-deps": {
+    "attr": "nmgui",
+    "module": "nix_nmgui_deps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nmgui_deps"
+  },
   "nmh": {
     "attr": "nmh",
     "module": "nix_nmh",

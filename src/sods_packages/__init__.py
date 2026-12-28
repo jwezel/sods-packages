@@ -19030,6 +19030,9 @@ from sods_packages.imported.nix_nmap import nix_nmap
 from sods_packages.imported.nix_nmap_formatter import nix_nmap_formatter
 from sods_packages.imported.nix_nmap_parse import nix_nmap_parse
 from sods_packages.imported.nix_nmapautomator import nix_nmapautomator
+from sods_packages.imported.nix_nmcli import nix_nmcli
+from sods_packages.imported.nix_nmgui import nix_nmgui
+from sods_packages.imported.nix_nmgui_deps import nix_nmgui_deps
 from sods_packages.imported.nix_nmh import nix_nmh
 from sods_packages.imported.nix_nmon import nix_nmon
 from sods_packages.imported.nix_nmrpflash import nix_nmrpflash
@@ -41912,6 +41915,9 @@ PACKAGES: Map[str, Package] = Map([
   ('nmap-formatter', nix_nmap_formatter),
   ('nmap-parse', nix_nmap_parse),
   ('nmapautomator', nix_nmapautomator),
+  ('nmcli', nix_nmcli),
+  ('nmgui', nix_nmgui),
+  ('nmgui-deps', nix_nmgui_deps),
   ('nmh', nix_nmh),
   ('nmon', nix_nmon),
   ('nmrpflash', nix_nmrpflash),
