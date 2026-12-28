@@ -20378,15 +20378,39 @@ from sods_packages.imported.nix_pam_rundir import nix_pam_rundir
 from sods_packages.imported.nix_pam_ssh_agent_auth import nix_pam_ssh_agent_auth
 from sods_packages.imported.nix_pam_tmpdir import nix_pam_tmpdir
 from sods_packages.imported.nix_pam_u2f import nix_pam_u2f
+from sods_packages.imported.nix_pam_ussh import nix_pam_ussh
+from sods_packages.imported.nix_pam_xdg import nix_pam_xdg
+from sods_packages.imported.nix_pamix import nix_pamix
+from sods_packages.imported.nix_pamixer import nix_pamixer
+from sods_packages.imported.nix_paml import nix_paml
+from sods_packages.imported.nix_pamtester import nix_pamtester
+from sods_packages.imported.nix_pan import nix_pan
 from sods_packages.imported.nix_pan_bindings import nix_pan_bindings
+from sods_packages.imported.nix_pana import nix_pana
+from sods_packages.imported.nix_panache import nix_panache
+from sods_packages.imported.nix_panamax import nix_panamax
 from sods_packages.imported.nix_pandas import nix_pandas
+from sods_packages.imported.nix_pandera import nix_pandera
 from sods_packages.imported.nix_pandoc import nix_pandoc
+from sods_packages.imported.nix_pandoc_acro import nix_pandoc_acro
 from sods_packages.imported.nix_pandoc_cli import nix_pandoc_cli
+from sods_packages.imported.nix_pandoc_drawio_filter import nix_pandoc_drawio_filter
+from sods_packages.imported.nix_pandoc_eqnos import nix_pandoc_eqnos
+from sods_packages.imported.nix_pandoc_ext_diagram import nix_pandoc_ext_diagram
+from sods_packages.imported.nix_pandoc_fignos import nix_pandoc_fignos
+from sods_packages.imported.nix_pandoc_imagine import nix_pandoc_imagine
+from sods_packages.imported.nix_pandoc_include import nix_pandoc_include
+from sods_packages.imported.nix_pandoc_katex import nix_pandoc_katex
 from sods_packages.imported.nix_pandoc_lua_engine import nix_pandoc_lua_engine
+from sods_packages.imported.nix_pandoc_lua_filters import nix_pandoc_lua_filters
 from sods_packages.imported.nix_pandoc_lua_marshal import nix_pandoc_lua_marshal
+from sods_packages.imported.nix_pandoc_mustache import nix_pandoc_mustache
+from sods_packages.imported.nix_pandoc_plantuml_filter import nix_pandoc_plantuml_filter
+from sods_packages.imported.nix_pandoc_secnos import nix_pandoc_secnos
 from sods_packages.imported.nix_pandoc_server import nix_pandoc_server
 from sods_packages.imported.nix_pandoc_types import nix_pandoc_types
 from sods_packages.imported.nix_pandocfilters import nix_pandocfilters
+from sods_packages.imported.nix_panflute import nix_panflute
 from sods_packages.imported.nix_pango import nix_pango
 from sods_packages.imported.nix_pangolin import nix_pangolin
 from sods_packages.imported.nix_pangomm import nix_pangomm
@@ -43263,15 +43287,39 @@ PACKAGES: Map[str, Package] = Map([
   ('pam_ssh_agent_auth', nix_pam_ssh_agent_auth),
   ('pam_tmpdir', nix_pam_tmpdir),
   ('pam_u2f', nix_pam_u2f),
+  ('pam_ussh', nix_pam_ussh),
+  ('pam_xdg', nix_pam_xdg),
+  ('pamix', nix_pamix),
+  ('pamixer', nix_pamixer),
+  ('paml', nix_paml),
+  ('pamtester', nix_pamtester),
+  ('pan', nix_pan),
   ('pan-bindings', nix_pan_bindings),
+  ('pana', nix_pana),
+  ('panache', nix_panache),
+  ('panamax', nix_panamax),
   ('pandas', nix_pandas),
+  ('pandera', nix_pandera),
   ('pandoc', nix_pandoc),
+  ('pandoc-acro', nix_pandoc_acro),
   ('pandoc-cli', nix_pandoc_cli),
+  ('pandoc-drawio-filter', nix_pandoc_drawio_filter),
+  ('pandoc-eqnos', nix_pandoc_eqnos),
+  ('pandoc-ext-diagram', nix_pandoc_ext_diagram),
+  ('pandoc-fignos', nix_pandoc_fignos),
+  ('pandoc-imagine', nix_pandoc_imagine),
+  ('pandoc-include', nix_pandoc_include),
+  ('pandoc-katex', nix_pandoc_katex),
   ('pandoc-lua-engine', nix_pandoc_lua_engine),
+  ('pandoc-lua-filters', nix_pandoc_lua_filters),
   ('pandoc-lua-marshal', nix_pandoc_lua_marshal),
+  ('pandoc-mustache', nix_pandoc_mustache),
+  ('pandoc-plantuml-filter', nix_pandoc_plantuml_filter),
+  ('pandoc-secnos', nix_pandoc_secnos),
   ('pandoc-server', nix_pandoc_server),
   ('pandoc-types', nix_pandoc_types),
   ('pandocfilters', nix_pandocfilters),
+  ('panflute', nix_panflute),
   ('pango', nix_pango),
   ('pangolin', nix_pangolin),
   ('pangomm', nix_pangomm),

@@ -125241,11 +125241,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pam_u2f"
   },
+  "pam_ussh": {
+    "attr": "pam_ussh",
+    "module": "nix_pam_ussh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_ussh"
+  },
+  "pam_xdg": {
+    "attr": "pam_xdg",
+    "module": "nix_pam_xdg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_xdg"
+  },
+  "pamix": {
+    "attr": "pamix",
+    "module": "nix_pamix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pamix"
+  },
+  "pamixer": {
+    "attr": "pamixer",
+    "module": "nix_pamixer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pamixer"
+  },
+  "paml": {
+    "attr": "paml",
+    "module": "nix_paml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paml"
+  },
+  "pamtester": {
+    "attr": "pamtester",
+    "module": "nix_pamtester",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pamtester"
+  },
+  "pan": {
+    "attr": "pan",
+    "module": "nix_pan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pan"
+  },
   "pan-bindings": {
-    "attr": "dependency:/nix/store/6yyi4yblybjrnp55q54n38ps9ky9vvii-pan-bindings-unstable-2025-06-15.drv",
+    "attr": "pan-bindings",
     "module": "nix_pan_bindings",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pan_bindings"
+  },
+  "pana": {
+    "attr": "pana",
+    "module": "nix_pana",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pana"
+  },
+  "panache": {
+    "attr": "panache",
+    "module": "nix_panache",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_panache"
+  },
+  "panamax": {
+    "attr": "panamax",
+    "module": "nix_panamax",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_panamax"
   },
   "pandas": {
     "attr": "dependency:/nix/store/1qi7izfmpiwcq3fnljd04k4pqm36qkah-python3.14-pandas-3.0.4.drv",
@@ -125253,17 +125313,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pandas"
   },
+  "pandera": {
+    "attr": "pandera",
+    "module": "nix_pandera",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandera"
+  },
   "pandoc": {
     "attr": "dependency:/nix/store/wvrxkvkwq6c615skmrafr2qdrirf9cvf-pandoc-3.11.drv",
     "module": "nix_pandoc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pandoc"
   },
+  "pandoc-acro": {
+    "attr": "pandoc-acro",
+    "module": "nix_pandoc_acro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_acro"
+  },
   "pandoc-cli": {
+    "aliases": [
+      "pandoc"
+    ],
     "attr": "dependency:/nix/store/2wj7pbjm9rj6rqlq6ylzshd59m0ypk03-pandoc-cli-3.11.drv",
     "module": "nix_pandoc_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pandoc_cli"
+  },
+  "pandoc-drawio-filter": {
+    "attr": "pandoc-drawio-filter",
+    "module": "nix_pandoc_drawio_filter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_drawio_filter"
+  },
+  "pandoc-eqnos": {
+    "attr": "pandoc-eqnos",
+    "module": "nix_pandoc_eqnos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_eqnos"
+  },
+  "pandoc-ext-diagram": {
+    "attr": "pandoc-ext-diagram",
+    "module": "nix_pandoc_ext_diagram",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_ext_diagram"
+  },
+  "pandoc-fignos": {
+    "attr": "pandoc-fignos",
+    "module": "nix_pandoc_fignos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_fignos"
+  },
+  "pandoc-imagine": {
+    "attr": "pandoc-imagine",
+    "module": "nix_pandoc_imagine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_imagine"
+  },
+  "pandoc-include": {
+    "attr": "pandoc-include",
+    "module": "nix_pandoc_include",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_include"
+  },
+  "pandoc-katex": {
+    "attr": "pandoc-katex",
+    "module": "nix_pandoc_katex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_katex"
   },
   "pandoc-lua-engine": {
     "attr": "dependency:/nix/store/25743gqzfw6wf3c4kjgwfz3n5yfaysr2-pandoc-lua-engine-0.5.4.drv",
@@ -125271,11 +125388,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pandoc_lua_engine"
   },
+  "pandoc-lua-filters": {
+    "attr": "pandoc-lua-filters",
+    "module": "nix_pandoc_lua_filters",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_lua_filters"
+  },
   "pandoc-lua-marshal": {
     "attr": "dependency:/nix/store/840liv3yhfhaa94pmybvjqm9wz50gmhb-pandoc-lua-marshal-0.3.2.1.drv",
     "module": "nix_pandoc_lua_marshal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pandoc_lua_marshal"
+  },
+  "pandoc-mustache": {
+    "attr": "pandoc-mustache",
+    "module": "nix_pandoc_mustache",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_mustache"
+  },
+  "pandoc-plantuml-filter": {
+    "attr": "pandoc-plantuml-filter",
+    "module": "nix_pandoc_plantuml_filter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_plantuml_filter"
+  },
+  "pandoc-secnos": {
+    "attr": "pandoc-secnos",
+    "module": "nix_pandoc_secnos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pandoc_secnos"
   },
   "pandoc-server": {
     "attr": "dependency:/nix/store/jxmjla2886p3fjhhsxb7nnsby9a3gy3k-pandoc-server-0.1.4.drv",
@@ -125294,6 +125435,12 @@
     "module": "nix_pandocfilters",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pandocfilters"
+  },
+  "panflute": {
+    "attr": "dependency:/nix/store/adg74114cjxxjj7dg5sh4y7f0k4ppvhs-python3.14-panflute-2.3.1.drv",
+    "module": "nix_panflute",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_panflute"
   },
   "pango": {
     "attr": "dependency:/nix/store/5s3afyrh24fkbhn560mfwb6rzl8nklr8-pango-1.58.2.drv",
