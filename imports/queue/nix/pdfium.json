@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "pdfium",
   "error": "pdfium: missing source metadata",
+  "last_triage_at": "2026-12-28T23:11:18Z",
+  "last_triage_error": "pdfium has no single source: the Nixpkgs recipe is source-less and assembles its tree via gclient2nix's gclientUnpackHook from multiple gitiles repositories (pdfium, chromium/src/build, dragonbox, test_fonts) plus separate fetchzip/fetchurl downloads, with 12 patches and Chromium's GN/ninja build system (SODS has no GN build system support). Importer retry still reports 'missing source metadata', and the stored dependency graph has 215 packages (limit 128), so a compact manual package is not feasible.",
   "metadata": {
     "attr": "pdfium",
     "availableOnHost": true,
@@ -20298,5 +20301,5 @@
     "version": "8110"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
