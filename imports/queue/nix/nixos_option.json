@@ -1,0 +1,51 @@
+{
+  "attr": "nixos-option",
+  "error": "nixos-option: source is a local path, not a fetchable URL",
+  "metadata": {
+    "attr": "nixos-option",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/pdb9wd8wqljhcp1l6j8z2hy1v1mdpdln-nixos-option-27.05.drv": {
+        "attr": "nixos-option",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Evaluate NixOS configuration and return the properties of given option",
+        "doCheck": false,
+        "drvPath": "/nix/store/pdb9wd8wqljhcp1l6j8z2hy1v1mdpdln-nixos-option-27.05.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "nixos-option-27.05",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "nixos-option",
+        "source": null,
+        "sourceReason": "local",
+        "sourceRoot": "",
+        "version": "27.05"
+      }
+    },
+    "description": "Evaluate NixOS configuration and return the properties of given option",
+    "doCheck": false,
+    "drvPath": "/nix/store/pdb9wd8wqljhcp1l6j8z2hy1v1mdpdln-nixos-option-27.05.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "nixos-option-27.05",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "nixos-option",
+    "source": null,
+    "sourceReason": "local",
+    "sourceRoot": "",
+    "version": "27.05"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "source-unavailable"
+}

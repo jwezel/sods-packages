@@ -77786,6 +77786,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_hwinfo"
   },
+  "hwinfo-26.0": {
+    "attr": "dependency:/nix/store/maxyywl0a50pagj97wn44xwrkzk26c54-hwinfo-26.0.drv",
+    "module": "nix_hwinfo_26_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_hwinfo_26_0"
+  },
   "hwloc": {
     "attr": "hwloc",
     "module": "nix_hwloc",
@@ -114315,6 +114321,60 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nixmate"
   },
+  "nixos-anywhere": {
+    "attr": "nixos-anywhere",
+    "module": "nix_nixos_anywhere",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixos_anywhere"
+  },
+  "nixos-bgrt-plymouth": {
+    "attr": "nixos-bgrt-plymouth",
+    "module": "nix_nixos_bgrt_plymouth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixos_bgrt_plymouth"
+  },
+  "nixos-channelstatus": {
+    "attr": "nixos-channelstatus",
+    "module": "nix_nixos_channelstatus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixos_channelstatus"
+  },
+  "nixos-facter": {
+    "attr": "nixos-facter",
+    "module": "nix_nixos_facter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixos_facter"
+  },
+  "nixos-generators": {
+    "attr": "nixos-generators",
+    "module": "nix_nixos_generators",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixos_generators"
+  },
+  "nixos-icons": {
+    "attr": "nixos-icons",
+    "module": "nix_nixos_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixos_icons"
+  },
+  "nixos-shell": {
+    "attr": "nixos-shell",
+    "module": "nix_nixos_shell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixos_shell"
+  },
+  "nixoscope": {
+    "attr": "nixoscope",
+    "module": "nix_nixoscope",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixoscope"
+  },
+  "nixpacks": {
+    "attr": "nixpacks",
+    "module": "nix_nixpacks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixpacks"
+  },
   "nixt": {
     "attr": "dependency:/nix/store/9rkrgsli3m2l3a2xkn18yfpam3ichrih-nixt-2.9.4.drv",
     "module": "nix_nixt",
@@ -124391,6 +124451,12 @@
     "module": "nix_soupsieve",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_soupsieve"
+  },
+  "source": {
+    "attr": "nixos-grub2-theme",
+    "module": "nix_source",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_source"
   },
   "source-highlight": {
     "attr": "dependency:/nix/store/akg96mwikq41y93sf40bbjd6d72hj7w3-source-highlight-3.1.9.drv",

@@ -1,0 +1,51 @@
+{
+  "attr": "nixos-install",
+  "error": "nixos-install: source is a local path, not a fetchable URL",
+  "metadata": {
+    "attr": "nixos-install",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/598shgk0pxllfcqjy17asz2l27mkxb17-nixos-install.drv": {
+        "attr": "nixos-install",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Install bootloader and NixOS",
+        "doCheck": true,
+        "drvPath": "/nix/store/598shgk0pxllfcqjy17asz2l27mkxb17-nixos-install.drv",
+        "homepage": "https://github.com/NixOS/nixpkgs/tree/master/pkgs/by-name/ni/nixos-install",
+        "license": "MIT",
+        "name": "nixos-install",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "local",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "Install bootloader and NixOS",
+    "doCheck": true,
+    "drvPath": "/nix/store/598shgk0pxllfcqjy17asz2l27mkxb17-nixos-install.drv",
+    "homepage": "https://github.com/NixOS/nixpkgs/tree/master/pkgs/by-name/ni/nixos-install",
+    "license": "MIT",
+    "name": "nixos-install",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "local",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "source-unavailable"
+}

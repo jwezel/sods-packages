@@ -12697,6 +12697,7 @@ from sods_packages.imported.nix_hwatch import nix_hwatch
 from sods_packages.imported.nix_hwdata import nix_hwdata
 from sods_packages.imported.nix_hwi import nix_hwi
 from sods_packages.imported.nix_hwinfo import nix_hwinfo
+from sods_packages.imported.nix_hwinfo_26_0 import nix_hwinfo_26_0
 from sods_packages.imported.nix_hwloc import nix_hwloc
 from sods_packages.imported.nix_hwloc_2_2_0 import nix_hwloc_2_2_0
 from sods_packages.imported.nix_hx_lsp import nix_hx_lsp
@@ -18605,6 +18606,15 @@ from sods_packages.imported.nix_nixfmt import nix_nixfmt
 from sods_packages.imported.nix_nixfmt_rs import nix_nixfmt_rs
 from sods_packages.imported.nix_nixl import nix_nixl
 from sods_packages.imported.nix_nixmate import nix_nixmate
+from sods_packages.imported.nix_nixos_anywhere import nix_nixos_anywhere
+from sods_packages.imported.nix_nixos_bgrt_plymouth import nix_nixos_bgrt_plymouth
+from sods_packages.imported.nix_nixos_channelstatus import nix_nixos_channelstatus
+from sods_packages.imported.nix_nixos_facter import nix_nixos_facter
+from sods_packages.imported.nix_nixos_generators import nix_nixos_generators
+from sods_packages.imported.nix_nixos_icons import nix_nixos_icons
+from sods_packages.imported.nix_nixos_shell import nix_nixos_shell
+from sods_packages.imported.nix_nixoscope import nix_nixoscope
+from sods_packages.imported.nix_nixpacks import nix_nixpacks
 from sods_packages.imported.nix_nixt import nix_nixt
 from sods_packages.imported.nix_nkf import nix_nkf
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
@@ -20274,6 +20284,7 @@ from sods_packages.imported.nix_soundfile import nix_soundfile
 from sods_packages.imported.nix_soundtouch import nix_soundtouch
 from sods_packages.imported.nix_soundtouch_0_1_9 import nix_soundtouch_0_1_9
 from sods_packages.imported.nix_soupsieve import nix_soupsieve
+from sods_packages.imported.nix_source import nix_source
 from sods_packages.imported.nix_source_highlight import nix_source_highlight
 from sods_packages.imported.nix_sox import nix_sox
 from sods_packages.imported.nix_soxr import nix_soxr
@@ -34037,6 +34048,7 @@ PACKAGES: Map[str, Package] = Map([
   ('hwdata', nix_hwdata),
   ('hwi', nix_hwi),
   ('hwinfo', nix_hwinfo),
+  ('hwinfo-26.0', nix_hwinfo_26_0),
   ('hwloc', nix_hwloc),
   ('hwloc-2.2.0', nix_hwloc_2_2_0),
   ('hx-lsp', nix_hx_lsp),
@@ -39945,6 +39957,15 @@ PACKAGES: Map[str, Package] = Map([
   ('nixfmt-rs', nix_nixfmt_rs),
   ('nixl', nix_nixl),
   ('nixmate', nix_nixmate),
+  ('nixos-anywhere', nix_nixos_anywhere),
+  ('nixos-bgrt-plymouth', nix_nixos_bgrt_plymouth),
+  ('nixos-channelstatus', nix_nixos_channelstatus),
+  ('nixos-facter', nix_nixos_facter),
+  ('nixos-generators', nix_nixos_generators),
+  ('nixos-icons', nix_nixos_icons),
+  ('nixos-shell', nix_nixos_shell),
+  ('nixoscope', nix_nixoscope),
+  ('nixpacks', nix_nixpacks),
   ('nixt', nix_nixt),
   ('nkf', nix_nkf),
   ('nlohmann_json', nix_nlohmann_json),
@@ -41614,6 +41635,7 @@ PACKAGES: Map[str, Package] = Map([
   ('soundtouch', nix_soundtouch),
   ('soundtouch-0.1.9', nix_soundtouch_0_1_9),
   ('soupsieve', nix_soupsieve),
+  ('source', nix_source),
   ('source-highlight', nix_source_highlight),
   ('sox', nix_sox),
   ('soxr', nix_soxr),

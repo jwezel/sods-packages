@@ -1,0 +1,51 @@
+{
+  "attr": "nixos-container",
+  "error": "nixos-container: source is a local path, not a fetchable URL",
+  "metadata": {
+    "attr": "nixos-container",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/6dg27jl64c5d3bcmqg6bmz9f44c8z1d3-nixos-container.drv": {
+        "attr": "nixos-container",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": true,
+        "drvPath": "/nix/store/6dg27jl64c5d3bcmqg6bmz9f44c8z1d3-nixos-container.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "nixos-container",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "local",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": true,
+    "drvPath": "/nix/store/6dg27jl64c5d3bcmqg6bmz9f44c8z1d3-nixos-container.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "nixos-container",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "local",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "source-unavailable"
+}

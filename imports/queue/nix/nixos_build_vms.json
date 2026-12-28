@@ -1,0 +1,51 @@
+{
+  "attr": "nixos-build-vms",
+  "error": "nixos-build-vms: source is a local path, not a fetchable URL",
+  "metadata": {
+    "attr": "nixos-build-vms",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/bm61da9jyvx0pv8xqf65w5qyrvwhbw20-nixos-build-vms.drv": {
+        "attr": "nixos-build-vms",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": true,
+        "drvPath": "/nix/store/bm61da9jyvx0pv8xqf65w5qyrvwhbw20-nixos-build-vms.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "nixos-build-vms",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "local",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": true,
+    "drvPath": "/nix/store/bm61da9jyvx0pv8xqf65w5qyrvwhbw20-nixos-build-vms.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "nixos-build-vms",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "local",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "source-unavailable"
+}
