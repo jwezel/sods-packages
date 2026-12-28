@@ -127048,6 +127048,9 @@
     "variable": "nix_pcmanfm_qt"
   },
   "pcmciautils": {
+    "aliases": [
+      "pcmciaUtils"
+    ],
     "attr": "pcmciautils",
     "module": "nix_pcmciautils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -127168,6 +127171,9 @@
     "variable": "nix_pdepend"
   },
   "pdf-cli": {
+    "aliases": [
+      "lnreader"
+    ],
     "attr": "pdf-cli",
     "module": "nix_pdf_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -128183,11 +128189,114 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pgcopydb"
   },
+  "pgdog": {
+    "attr": "pgdog",
+    "module": "nix_pgdog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgdog"
+  },
+  "pget": {
+    "attr": "pget",
+    "module": "nix_pget",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pget"
+  },
+  "pgf": {
+    "aliases": [
+      "pgf2",
+      "pgf3"
+    ],
+    "attr": "pgf",
+    "module": "nix_pgf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgf"
+  },
+  "pgf-pie": {
+    "attr": "pgf-pie",
+    "module": "nix_pgf_pie",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgf_pie"
+  },
+  "pgf-umlcd": {
+    "aliases": [
+      "pgf-umlsd"
+    ],
+    "attr": "pgf-umlcd",
+    "module": "nix_pgf_umlcd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgf_umlcd"
+  },
+  "pgfmt": {
+    "attr": "pgfmt",
+    "module": "nix_pgfmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgfmt"
+  },
+  "pgformatter": {
+    "attr": "pgformatter",
+    "module": "nix_pgformatter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgformatter"
+  },
+  "pgfplots": {
+    "attr": "pgfplots",
+    "module": "nix_pgfplots",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgfplots"
+  },
+  "pgit": {
+    "attr": "pgit",
+    "module": "nix_pgit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgit"
+  },
+  "pgloader": {
+    "attr": "pgloader",
+    "module": "nix_pgloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgloader"
+  },
   "pgm-index": {
     "attr": "dependency:/nix/store/qfx78npyr76pdjrkk0hzqqwc76dg2bb3-pgm-index-pgm_2022_08_02.drv",
     "module": "nix_pgm_index",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pgm_index"
+  },
+  "pgmanage": {
+    "attr": "pgmanage",
+    "module": "nix_pgmanage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgmanage"
+  },
+  "pgmetrics": {
+    "attr": "pgmetrics",
+    "module": "nix_pgmetrics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgmetrics"
+  },
+  "pgmodeler": {
+    "attr": "pgmodeler",
+    "module": "nix_pgmodeler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgmodeler"
+  },
+  "pgmoneta": {
+    "attr": "pgmoneta",
+    "module": "nix_pgmoneta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgmoneta"
+  },
+  "pgo-client": {
+    "attr": "pgo-client",
+    "module": "nix_pgo_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgo_client"
+  },
+  "pgpdump": {
+    "attr": "pgpdump",
+    "module": "nix_pgpdump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgpdump"
   },
   "pgpgpg": {
     "attr": "dependency:/nix/store/h359jfn41709ix1zx4wzlp8mbq3p0jy9-pgpgpg-0-unstable-2026-12-10.drv",
@@ -128195,11 +128304,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pgpgpg"
   },
+  "pgpkeyserver-lite": {
+    "attr": "pgpkeyserver-lite",
+    "module": "nix_pgpkeyserver_lite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgpkeyserver_lite"
+  },
+  "pgpool": {
+    "attr": "pgpool",
+    "module": "nix_pgpool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgpool"
+  },
   "pgpy": {
     "attr": "dependency:/nix/store/r61ikmw0ybrk0xq02xxdpwirq61wqajj-python3.14-pgpy-0.6.0.drv",
     "module": "nix_pgpy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pgpy"
+  },
+  "pgraphs": {
+    "attr": "pgraphs",
+    "module": "nix_pgraphs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgraphs"
+  },
+  "pgread": {
+    "attr": "pgread",
+    "module": "nix_pgread",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pgread"
   },
   "phodav": {
     "attr": "dependency:/nix/store/03y64l4x1viaiz3gbasg4mbya5qcfr8a-phodav-3.0.drv",

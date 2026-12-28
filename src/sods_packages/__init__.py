@@ -20858,9 +20858,29 @@ from sods_packages.imported.nix_pgbouncer import nix_pgbouncer
 from sods_packages.imported.nix_pgcenter import nix_pgcenter
 from sods_packages.imported.nix_pgcli import nix_pgcli
 from sods_packages.imported.nix_pgcopydb import nix_pgcopydb
+from sods_packages.imported.nix_pgdog import nix_pgdog
+from sods_packages.imported.nix_pget import nix_pget
+from sods_packages.imported.nix_pgf import nix_pgf
+from sods_packages.imported.nix_pgf_pie import nix_pgf_pie
+from sods_packages.imported.nix_pgf_umlcd import nix_pgf_umlcd
+from sods_packages.imported.nix_pgfmt import nix_pgfmt
+from sods_packages.imported.nix_pgformatter import nix_pgformatter
+from sods_packages.imported.nix_pgfplots import nix_pgfplots
+from sods_packages.imported.nix_pgit import nix_pgit
+from sods_packages.imported.nix_pgloader import nix_pgloader
 from sods_packages.imported.nix_pgm_index import nix_pgm_index
+from sods_packages.imported.nix_pgmanage import nix_pgmanage
+from sods_packages.imported.nix_pgmetrics import nix_pgmetrics
+from sods_packages.imported.nix_pgmodeler import nix_pgmodeler
+from sods_packages.imported.nix_pgmoneta import nix_pgmoneta
+from sods_packages.imported.nix_pgo_client import nix_pgo_client
+from sods_packages.imported.nix_pgpdump import nix_pgpdump
 from sods_packages.imported.nix_pgpgpg import nix_pgpgpg
+from sods_packages.imported.nix_pgpkeyserver_lite import nix_pgpkeyserver_lite
+from sods_packages.imported.nix_pgpool import nix_pgpool
 from sods_packages.imported.nix_pgpy import nix_pgpy
+from sods_packages.imported.nix_pgraphs import nix_pgraphs
+from sods_packages.imported.nix_pgread import nix_pgread
 from sods_packages.imported.nix_phodav import nix_phodav
 from sods_packages.imported.nix_phonenumbers import nix_phonenumbers
 from sods_packages.imported.nix_phonon import nix_phonon
@@ -44142,9 +44162,29 @@ PACKAGES: Map[str, Package] = Map([
   ('pgcenter', nix_pgcenter),
   ('pgcli', nix_pgcli),
   ('pgcopydb', nix_pgcopydb),
+  ('pgdog', nix_pgdog),
+  ('pget', nix_pget),
+  ('pgf', nix_pgf),
+  ('pgf-pie', nix_pgf_pie),
+  ('pgf-umlcd', nix_pgf_umlcd),
+  ('pgfmt', nix_pgfmt),
+  ('pgformatter', nix_pgformatter),
+  ('pgfplots', nix_pgfplots),
+  ('pgit', nix_pgit),
+  ('pgloader', nix_pgloader),
   ('pgm-index', nix_pgm_index),
+  ('pgmanage', nix_pgmanage),
+  ('pgmetrics', nix_pgmetrics),
+  ('pgmodeler', nix_pgmodeler),
+  ('pgmoneta', nix_pgmoneta),
+  ('pgo-client', nix_pgo_client),
+  ('pgpdump', nix_pgpdump),
   ('pgpgpg', nix_pgpgpg),
+  ('pgpkeyserver-lite', nix_pgpkeyserver_lite),
+  ('pgpool', nix_pgpool),
   ('pgpy', nix_pgpy),
+  ('pgraphs', nix_pgraphs),
+  ('pgread', nix_pgread),
   ('phodav', nix_phodav),
   ('phonenumbers', nix_phonenumbers),
   ('phonon', nix_phonon),
