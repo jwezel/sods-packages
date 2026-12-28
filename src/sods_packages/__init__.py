@@ -18589,6 +18589,7 @@ from sods_packages.imported.nix_nix_prefetch import nix_nix_prefetch
 from sods_packages.imported.nix_nix_prefetch_bzr import nix_nix_prefetch_bzr
 from sods_packages.imported.nix_nix_prefetch_cvs import nix_nix_prefetch_cvs
 from sods_packages.imported.nix_nix_prefetch_darcs import nix_nix_prefetch_darcs
+from sods_packages.imported.nix_nix_prefetch_docker import nix_nix_prefetch_docker
 from sods_packages.imported.nix_nix_prefetch_github import nix_nix_prefetch_github
 from sods_packages.imported.nix_nix_query_tree_viewer import nix_nix_query_tree_viewer
 from sods_packages.imported.nix_nix_run import nix_nix_run
@@ -40185,6 +40186,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nix-prefetch-bzr', nix_nix_prefetch_bzr),
   ('nix-prefetch-cvs', nix_nix_prefetch_cvs),
   ('nix-prefetch-darcs', nix_nix_prefetch_darcs),
+  ('nix-prefetch-docker', nix_nix_prefetch_docker),
   ('nix-prefetch-github', nix_nix_prefetch_github),
   ('nix-query-tree-viewer', nix_nix_query_tree_viewer),
   ('nix-run', nix_nix_run),
