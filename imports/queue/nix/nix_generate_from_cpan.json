@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "nix-generate-from-cpan",
   "error": "nix-generate-from-cpan-3: missing source metadata",
+  "last_triage_at": "2026-12-28T06:39:14Z",
+  "last_triage_error": "hermes failed or timed out without an outcome (exit 1)",
   "metadata": {
     "attr": "nix-generate-from-cpan-3",
     "availableOnHost": true,
