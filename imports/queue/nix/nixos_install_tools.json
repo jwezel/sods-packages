@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "nixos-install-tools",
   "error": "nixos-install-tools: missing source metadata",
+  "last_triage_at": "2026-12-28T12:45:21Z",
+  "last_triage_error": "nixos-install-tools is a source-less buildEnv aggregator over NixOS config.system.build outputs (nixos-install, nixos-enter, nixos-generate-config, configuration reference manpage). Its constituent recipes read local nixpkgs paths and NixOS module-evaluation data (options.json/manpage templates), with no standalone fetchable upstream URL or hash; building it would require reconstructing NixOS module evaluation. Cannot be packaged from Nix source metadata.",
   "metadata": {
     "attr": "nixos-install-tools",
     "availableOnHost": true,
@@ -97,5 +100,5 @@
     "version": "27.05pre-git"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
