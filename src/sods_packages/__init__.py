@@ -20573,6 +20573,8 @@ from sods_packages.imported.nix_packetbeat import nix_packetbeat
 from sods_packages.imported.nix_packetdrill import nix_packetdrill
 from sods_packages.imported.nix_packetry import nix_packetry
 from sods_packages.imported.nix_packj import nix_packj
+from sods_packages.imported.nix_packr import nix_packr
+from sods_packages.imported.nix_packr_go_modules import nix_packr_go_modules
 from sods_packages.imported.nix_packsquash import nix_packsquash
 from sods_packages.imported.nix_packwiz import nix_packwiz
 from sods_packages.imported.nix_pacman import nix_pacman
@@ -44733,6 +44735,8 @@ PACKAGES: Map[str, Package] = Map([
   ('packetdrill', nix_packetdrill),
   ('packetry', nix_packetry),
   ('packj', nix_packj),
+  ('packr', nix_packr),
+  ('packr-go-modules', nix_packr_go_modules),
   ('packsquash', nix_packsquash),
   ('packwiz', nix_packwiz),
   ('pacman', nix_pacman),

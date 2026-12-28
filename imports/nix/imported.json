@@ -126423,6 +126423,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_packj"
   },
+  "packr": {
+    "attr": "packr",
+    "module": "nix_packr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_packr"
+  },
+  "packr-go-modules": {
+    "attr": "packr-go-modules",
+    "module": "nix_packr_go_modules",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_packr_go_modules"
+  },
   "packsquash": {
     "attr": "packsquash",
     "module": "nix_packsquash",
