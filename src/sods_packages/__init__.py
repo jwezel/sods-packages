@@ -1968,6 +1968,8 @@ from sods_packages.imported.nix_NLog_Targets_Syslog import nix_NLog_Targets_Sysl
 from sods_packages.imported.nix_NLog_Web_AspNetCore import nix_NLog_Web_AspNetCore
 from sods_packages.imported.nix_NLog_Web_AspNetCore_5_5_0 import nix_NLog_Web_AspNetCore_5_5_0
 from sods_packages.imported.nix_NLua import nix_NLua
+from sods_packages.imported.nix_NNPDF23_nlo_as_0118 import nix_NNPDF23_nlo_as_0118
+from sods_packages.imported.nix_NNPDF31_nnlo_as_0118 import nix_NNPDF31_nnlo_as_0118
 from sods_packages.imported.nix_NSec_Cryptography import nix_NSec_Cryptography
 from sods_packages.imported.nix_NStack_Core import nix_NStack_Core
 from sods_packages.imported.nix_NSubstitute import nix_NSubstitute
@@ -3822,6 +3824,7 @@ from sods_packages.imported.nix_ape_clex import nix_ape_clex
 from sods_packages.imported.nix_aperture import nix_aperture
 from sods_packages.imported.nix_apery import nix_apery
 from sods_packages.imported.nix_apfel import nix_apfel
+from sods_packages.imported.nix_apfel_3_1_1 import nix_apfel_3_1_1
 from sods_packages.imported.nix_apfelgrid import nix_apfelgrid
 from sods_packages.imported.nix_apfs_fuse import nix_apfs_fuse
 from sods_packages.imported.nix_apfsprogs import nix_apfsprogs
@@ -6437,6 +6440,7 @@ from sods_packages.imported.nix_cmc import nix_cmc
 from sods_packages.imported.nix_cmctl import nix_cmctl
 from sods_packages.imported.nix_cmd_polkit import nix_cmd_polkit
 from sods_packages.imported.nix_cmd_wrapped import nix_cmd_wrapped
+from sods_packages.imported.nix_cmd2 import nix_cmd2
 from sods_packages.imported.nix_cmdargs import nix_cmdargs
 from sods_packages.imported.nix_cmdliner import nix_cmdliner
 from sods_packages.imported.nix_cmdliner_1_3_0 import nix_cmdliner_1_3_0
@@ -10990,6 +10994,7 @@ from sods_packages.imported.nix_gllvm import nix_gllvm
 from sods_packages.imported.nix_glm import nix_glm
 from sods_packages.imported.nix_glm_1_0_1 import nix_glm_1_0_1
 from sods_packages.imported.nix_glmark2 import nix_glmark2
+from sods_packages.imported.nix_glob import nix_glob
 from sods_packages.imported.nix_glob2 import nix_glob2
 from sods_packages.imported.nix_global import nix_global
 from sods_packages.imported.nix_global_platform_pro import nix_global_platform_pro
@@ -13327,6 +13332,7 @@ from sods_packages.imported.nix_ipv6calc import nix_ipv6calc
 from sods_packages.imported.nix_ipvsadm import nix_ipvsadm
 from sods_packages.imported.nix_ipw2200_firmware import nix_ipw2200_firmware
 from sods_packages.imported.nix_ipxe import nix_ipxe
+from sods_packages.imported.nix_ipy import nix_ipy
 from sods_packages.imported.nix_ipykernel import nix_ipykernel
 from sods_packages.imported.nix_ipynb import nix_ipynb
 from sods_packages.imported.nix_ipython import nix_ipython
@@ -18635,9 +18641,30 @@ from sods_packages.imported.nix_nlohmann_json_schema_validator import nix_nlohma
 from sods_packages.imported.nix_nlojet import nix_nlojet
 from sods_packages.imported.nix_nlopt import nix_nlopt
 from sods_packages.imported.nix_nltk import nix_nltk
+from sods_packages.imported.nix_nm_file_secret_agent import nix_nm_file_secret_agent
 from sods_packages.imported.nix_nmap import nix_nmap
+from sods_packages.imported.nix_nmap_formatter import nix_nmap_formatter
+from sods_packages.imported.nix_nmap_parse import nix_nmap_parse
+from sods_packages.imported.nix_nmapautomator import nix_nmapautomator
+from sods_packages.imported.nix_nmh import nix_nmh
+from sods_packages.imported.nix_nmon import nix_nmon
+from sods_packages.imported.nix_nmrpflash import nix_nmrpflash
+from sods_packages.imported.nix_nms import nix_nms
+from sods_packages.imported.nix_nmstate import nix_nmstate
+from sods_packages.imported.nix_nmtrust import nix_nmtrust
+from sods_packages.imported.nix_nn import nix_nn
+from sods_packages.imported.nix_nncp import nix_nncp
+from sods_packages.imported.nix_nnd import nix_nnd
 from sods_packages.imported.nix_nng import nix_nng
+from sods_packages.imported.nix_nnn import nix_nnn
+from sods_packages.imported.nix_nnpdf import nix_nnpdf
+from sods_packages.imported.nix_nntp_proxy import nix_nntp_proxy
+from sods_packages.imported.nix_noaa_apt import nix_noaa_apt
+from sods_packages.imported.nix_noctalia import nix_noctalia
+from sods_packages.imported.nix_noctalia_greeter import nix_noctalia_greeter
+from sods_packages.imported.nix_nocturne import nix_nocturne
 from sods_packages.imported.nix_node_client import nix_node_client
+from sods_packages.imported.nix_node_core_utils import nix_node_core_utils
 from sods_packages.imported.nix_node_gyp import nix_node_gyp
 from sods_packages.imported.nix_node_gyp_build import nix_node_gyp_build
 from sods_packages.imported.nix_node_pre_gyp import nix_node_pre_gyp
@@ -19494,6 +19521,7 @@ from sods_packages.imported.nix_pyparsing import nix_pyparsing
 from sods_packages.imported.nix_pypdf import nix_pypdf
 from sods_packages.imported.nix_pypdf2 import nix_pypdf2
 from sods_packages.imported.nix_pypdf3 import nix_pypdf3
+from sods_packages.imported.nix_pyperclip import nix_pyperclip
 from sods_packages.imported.nix_pyperf import nix_pyperf
 from sods_packages.imported.nix_pyphen import nix_pyphen
 from sods_packages.imported.nix_pypng import nix_pypng
@@ -19884,6 +19912,7 @@ from sods_packages.imported.nix_rgbds import nix_rgbds
 from sods_packages.imported.nix_rhash import nix_rhash
 from sods_packages.imported.nix_rhino import nix_rhino
 from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_rich_argparse import nix_rich_argparse
 from sods_packages.imported.nix_rich_click import nix_rich_click
 from sods_packages.imported.nix_rich_rst import nix_rich_rst
 from sods_packages.imported.nix_rich_toolkit import nix_rich_toolkit
@@ -21096,6 +21125,7 @@ from sods_packages.imported.nix_wine_wow64 import nix_wine_wow64
 from sods_packages.imported.nix_wingpanel import nix_wingpanel
 from sods_packages.imported.nix_wire import nix_wire
 from sods_packages.imported.nix_wireless_tools import nix_wireless_tools
+from sods_packages.imported.nix_wireplumber import nix_wireplumber
 from sods_packages.imported.nix_wireshark_cli import nix_wireshark_cli
 from sods_packages.imported.nix_witch import nix_witch
 from sods_packages.imported.nix_with_utf8 import nix_with_utf8
@@ -23333,6 +23363,8 @@ PACKAGES: Map[str, Package] = Map([
   ('NLog.Web.AspNetCore', nix_NLog_Web_AspNetCore),
   ('NLog.Web.AspNetCore-5.5.0', nix_NLog_Web_AspNetCore_5_5_0),
   ('NLua', nix_NLua),
+  ('NNPDF23_nlo_as_0118', nix_NNPDF23_nlo_as_0118),
+  ('NNPDF31_nnlo_as_0118', nix_NNPDF31_nnlo_as_0118),
   ('NSec.Cryptography', nix_NSec_Cryptography),
   ('NStack.Core', nix_NStack_Core),
   ('NSubstitute', nix_NSubstitute),
@@ -25187,6 +25219,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aperture', nix_aperture),
   ('apery', nix_apery),
   ('apfel', nix_apfel),
+  ('apfel-3.1.1', nix_apfel_3_1_1),
   ('apfelgrid', nix_apfelgrid),
   ('apfs-fuse', nix_apfs_fuse),
   ('apfsprogs', nix_apfsprogs),
@@ -27802,6 +27835,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cmctl', nix_cmctl),
   ('cmd-polkit', nix_cmd_polkit),
   ('cmd-wrapped', nix_cmd_wrapped),
+  ('cmd2', nix_cmd2),
   ('cmdargs', nix_cmdargs),
   ('cmdliner', nix_cmdliner),
   ('cmdliner-1.3.0', nix_cmdliner_1_3_0),
@@ -32355,6 +32389,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glm', nix_glm),
   ('glm-1.0.1', nix_glm_1_0_1),
   ('glmark2', nix_glmark2),
+  ('glob', nix_glob),
   ('glob2', nix_glob2),
   ('global', nix_global),
   ('global-platform-pro', nix_global_platform_pro),
@@ -34692,6 +34727,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ipvsadm', nix_ipvsadm),
   ('ipw2200-firmware', nix_ipw2200_firmware),
   ('ipxe', nix_ipxe),
+  ('ipy', nix_ipy),
   ('ipykernel', nix_ipykernel),
   ('ipynb', nix_ipynb),
   ('ipython', nix_ipython),
@@ -40000,9 +40036,30 @@ PACKAGES: Map[str, Package] = Map([
   ('nlojet++', nix_nlojet),
   ('nlopt', nix_nlopt),
   ('nltk', nix_nltk),
+  ('nm-file-secret-agent', nix_nm_file_secret_agent),
   ('nmap', nix_nmap),
+  ('nmap-formatter', nix_nmap_formatter),
+  ('nmap-parse', nix_nmap_parse),
+  ('nmapautomator', nix_nmapautomator),
+  ('nmh', nix_nmh),
+  ('nmon', nix_nmon),
+  ('nmrpflash', nix_nmrpflash),
+  ('nms', nix_nms),
+  ('nmstate', nix_nmstate),
+  ('nmtrust', nix_nmtrust),
+  ('nn', nix_nn),
+  ('nncp', nix_nncp),
+  ('nnd', nix_nnd),
   ('nng', nix_nng),
+  ('nnn', nix_nnn),
+  ('nnpdf', nix_nnpdf),
+  ('nntp-proxy', nix_nntp_proxy),
+  ('noaa-apt', nix_noaa_apt),
+  ('noctalia', nix_noctalia),
+  ('noctalia-greeter', nix_noctalia_greeter),
+  ('nocturne', nix_nocturne),
   ('node-client', nix_node_client),
+  ('node-core-utils', nix_node_core_utils),
   ('node-gyp', nix_node_gyp),
   ('node-gyp-build', nix_node_gyp_build),
   ('node-pre-gyp', nix_node_pre_gyp),
@@ -40859,6 +40916,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pypdf', nix_pypdf),
   ('pypdf2', nix_pypdf2),
   ('pypdf3', nix_pypdf3),
+  ('pyperclip', nix_pyperclip),
   ('pyperf', nix_pyperf),
   ('pyphen', nix_pyphen),
   ('pypng', nix_pypng),
@@ -41249,6 +41307,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rhash', nix_rhash),
   ('rhino', nix_rhino),
   ('rich', nix_rich),
+  ('rich-argparse', nix_rich_argparse),
   ('rich-click', nix_rich_click),
   ('rich-rst', nix_rich_rst),
   ('rich-toolkit', nix_rich_toolkit),
@@ -42461,6 +42520,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wingpanel', nix_wingpanel),
   ('wire', nix_wire),
   ('wireless-tools', nix_wireless_tools),
+  ('wireplumber', nix_wireplumber),
   ('wireshark-cli', nix_wireshark_cli),
   ('witch', nix_witch),
   ('with-utf8', nix_with_utf8),
