@@ -21883,8 +21883,11 @@ from sods_packages.imported.nix_prevo import nix_prevo
 from sods_packages.imported.nix_prevo_data import nix_prevo_data
 from sods_packages.imported.nix_prevo_tools import nix_prevo_tools
 from sods_packages.imported.nix_pricehist import nix_pricehist
+from sods_packages.imported.nix_pridecat import nix_pridecat
+from sods_packages.imported.nix_pridefetch import nix_pridefetch
 from sods_packages.imported.nix_prim_uniq import nix_prim_uniq
 from sods_packages.imported.nix_prime_server import nix_prime_server
+from sods_packages.imported.nix_primecount import nix_primecount
 from sods_packages.imported.nix_primes import nix_primes
 from sods_packages.imported.nix_primesieve import nix_primesieve
 from sods_packages.imported.nix_primitive import nix_primitive
@@ -21892,10 +21895,22 @@ from sods_packages.imported.nix_primitive_addr import nix_primitive_addr
 from sods_packages.imported.nix_primitive_extras import nix_primitive_extras
 from sods_packages.imported.nix_primitive_unlifted import nix_primitive_unlifted
 from sods_packages.imported.nix_primp import nix_primp
+from sods_packages.imported.nix_primus_lib import nix_primus_lib
+from sods_packages.imported.nix_principia import nix_principia
+from sods_packages.imported.nix_printrun import nix_printrun
+from sods_packages.imported.nix_prio import nix_prio
+from sods_packages.imported.nix_prio_wrapped import nix_prio_wrapped
 from sods_packages.imported.nix_priocpp import nix_priocpp
 from sods_packages.imported.nix_priority import nix_priority
+from sods_packages.imported.nix_prism import nix_prism
+from sods_packages.imported.nix_prism_model_checker import nix_prism_model_checker
+from sods_packages.imported.nix_prisma_engines_6 import nix_prisma_engines_6
+from sods_packages.imported.nix_prisma_engines_7 import nix_prisma_engines_7
+from sods_packages.imported.nix_prisma_language_server import nix_prisma_language_server
 from sods_packages.imported.nix_prisma_6 import nix_prisma_6
 from sods_packages.imported.nix_prisma_7 import nix_prisma_7
+from sods_packages.imported.nix_prismlauncher import nix_prismlauncher
+from sods_packages.imported.nix_prismlauncher_unwrapped import nix_prismlauncher_unwrapped
 from sods_packages.imported.nix_prison import nix_prison
 from sods_packages.imported.nix_process_cpp import nix_process_cpp
 from sods_packages.imported.nix_process_extras import nix_process_extras
@@ -45984,8 +45999,11 @@ PACKAGES: Map[str, Package] = Map([
   ('prevo-data', nix_prevo_data),
   ('prevo-tools', nix_prevo_tools),
   ('pricehist', nix_pricehist),
+  ('pridecat', nix_pridecat),
+  ('pridefetch', nix_pridefetch),
   ('prim-uniq', nix_prim_uniq),
   ('prime-server', nix_prime_server),
+  ('primecount', nix_primecount),
   ('primes', nix_primes),
   ('primesieve', nix_primesieve),
   ('primitive', nix_primitive),
@@ -45993,10 +46011,22 @@ PACKAGES: Map[str, Package] = Map([
   ('primitive-extras', nix_primitive_extras),
   ('primitive-unlifted', nix_primitive_unlifted),
   ('primp', nix_primp),
+  ('primus-lib', nix_primus_lib),
+  ('principia', nix_principia),
+  ('printrun', nix_printrun),
+  ('prio', nix_prio),
+  ('prio-wrapped', nix_prio_wrapped),
   ('priocpp', nix_priocpp),
   ('priority', nix_priority),
+  ('prism', nix_prism),
+  ('prism-model-checker', nix_prism_model_checker),
+  ('prisma-engines_6', nix_prisma_engines_6),
+  ('prisma-engines_7', nix_prisma_engines_7),
+  ('prisma-language-server', nix_prisma_language_server),
   ('prisma_6', nix_prisma_6),
   ('prisma_7', nix_prisma_7),
+  ('prismlauncher', nix_prismlauncher),
+  ('prismlauncher-unwrapped', nix_prismlauncher_unwrapped),
   ('prison', nix_prison),
   ('process-cpp', nix_process_cpp),
   ('process-extras', nix_process_extras),

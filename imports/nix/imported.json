@@ -134439,6 +134439,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pricehist"
   },
+  "pridecat": {
+    "attr": "pridecat",
+    "module": "nix_pridecat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pridecat"
+  },
+  "pridefetch": {
+    "attr": "pridefetch",
+    "module": "nix_pridefetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pridefetch"
+  },
   "prim-uniq": {
     "attr": "dependency:/nix/store/nnl8dy1lkzkdqy22j9r8xwalkvr22lql-prim-uniq-0.2.drv",
     "module": "nix_prim_uniq",
@@ -134446,10 +134458,16 @@
     "variable": "nix_prim_uniq"
   },
   "prime-server": {
-    "attr": "dependency:/nix/store/l0q9bim13ig9r8i9vqg7n33q4kq8y0qy-prime-server-0.13.2.drv",
+    "attr": "prime-server",
     "module": "nix_prime_server",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prime_server"
+  },
+  "primecount": {
+    "attr": "primecount",
+    "module": "nix_primecount",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_primecount"
   },
   "primes": {
     "attr": "dependency:/nix/store/41zbynpnld4syradg7b4qdwfqdjrlp53-primes-0.2.1.0.drv",
@@ -134458,13 +134476,13 @@
     "variable": "nix_primes"
   },
   "primesieve": {
-    "attr": "dependency:/nix/store/94jxwg3wzsar5p85zxgp2289h1s2dvgr-primesieve-12.14.drv",
+    "attr": "primesieve",
     "module": "nix_primesieve",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_primesieve"
   },
   "primitive": {
-    "attr": "dependency:/nix/store/2vvj6zwi9awandpmw3jray7f180sfbx3-primitive-0.9.1.0.drv",
+    "attr": "primitive",
     "module": "nix_primitive",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_primitive"
@@ -134493,8 +134511,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_primp"
   },
+  "primus-lib": {
+    "aliases": [
+      "primusLib"
+    ],
+    "attr": "primus-lib",
+    "module": "nix_primus_lib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_primus_lib"
+  },
+  "principia": {
+    "attr": "principia",
+    "module": "nix_principia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_principia"
+  },
+  "printrun": {
+    "attr": "printrun",
+    "module": "nix_printrun",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_printrun"
+  },
+  "prio": {
+    "attr": "prio",
+    "module": "nix_prio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prio"
+  },
+  "prio-wrapped": {
+    "attr": "prio-wrapped",
+    "module": "nix_prio_wrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prio_wrapped"
+  },
   "priocpp": {
-    "attr": "dependency:/nix/store/d5ln7phav4f3mg1hiffvw0rdz07vhp00-priocpp-0.0.0-unstable-2025-07-21.drv",
+    "attr": "priocpp",
     "module": "nix_priocpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_priocpp"
@@ -134505,17 +134556,62 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_priority"
   },
+  "prism": {
+    "attr": "prism",
+    "module": "nix_prism",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prism"
+  },
+  "prism-model-checker": {
+    "attr": "prism-model-checker",
+    "module": "nix_prism_model_checker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prism_model_checker"
+  },
+  "prisma-engines_6": {
+    "attr": "prisma-engines_6",
+    "module": "nix_prisma_engines_6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prisma_engines_6"
+  },
+  "prisma-engines_7": {
+    "attr": "prisma-engines_7",
+    "module": "nix_prisma_engines_7",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prisma_engines_7"
+  },
+  "prisma-language-server": {
+    "attr": "prisma-language-server",
+    "module": "nix_prisma_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prisma_language_server"
+  },
   "prisma_6": {
-    "attr": "dependency:/nix/store/dsy4jy79v0kvcvx2hf9z2qblkjwb0ll3-prisma_6-6.19.3.drv",
+    "attr": "prisma_6",
     "module": "nix_prisma_6",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prisma_6"
   },
   "prisma_7": {
-    "attr": "dependency:/nix/store/mij6im5z82b7kz09nfz2sdwyg4hfhf50-prisma_7-7.10.1.drv",
+    "aliases": [
+      "prisma"
+    ],
+    "attr": "prisma_7",
     "module": "nix_prisma_7",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prisma_7"
+  },
+  "prismlauncher": {
+    "attr": "prismlauncher",
+    "module": "nix_prismlauncher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prismlauncher"
+  },
+  "prismlauncher-unwrapped": {
+    "attr": "prismlauncher-unwrapped",
+    "module": "nix_prismlauncher_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prismlauncher_unwrapped"
   },
   "prison": {
     "attr": "dependency:/nix/store/imidh7y93mxzbi8ykwklqyvg7nd32rjw-prison-6.33.0.drv",
