@@ -18438,6 +18438,21 @@ from sods_packages.imported.nix_niftyseg import nix_niftyseg
 from sods_packages.imported.nix_nightdiamond_cursors import nix_nightdiamond_cursors
 from sods_packages.imported.nix_nih_plug import nix_nih_plug
 from sods_packages.imported.nix_nihstro import nix_nihstro
+from sods_packages.imported.nix_niimath import nix_niimath
+from sods_packages.imported.nix_niimblue import nix_niimblue
+from sods_packages.imported.nix_nika_fonts import nix_nika_fonts
+from sods_packages.imported.nix_niks3 import nix_niks3
+from sods_packages.imported.nix_nikto import nix_nikto
+from sods_packages.imported.nix_nil import nix_nil
+from sods_packages.imported.nix_nilaway import nix_nilaway
+from sods_packages.imported.nix_nile import nix_nile
+from sods_packages.imported.nix_nilfs_utils import nix_nilfs_utils
+from sods_packages.imported.nix_nim_unwrapped import nix_nim_unwrapped
+from sods_packages.imported.nix_nim_lk import nix_nim_lk
+from sods_packages.imported.nix_nimble import nix_nimble
+from sods_packages.imported.nix_nimdow import nix_nimdow
+from sods_packages.imported.nix_nimlangserver import nix_nimlangserver
+from sods_packages.imported.nix_nimlsp import nix_nimlsp
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_niquests import nix_niquests
 from sods_packages.imported.nix_nix import nix_nix
@@ -20967,6 +20982,7 @@ from sods_packages.imported.nix_x509 import nix_x509
 from sods_packages.imported.nix_x509_1_7_7 import nix_x509_1_7_7
 from sods_packages.imported.nix_x509_store import nix_x509_store
 from sods_packages.imported.nix_x509_validation import nix_x509_validation
+from sods_packages.imported.nix_x86_64_unknown_linux_gnu_nim_wrapper import nix_x86_64_unknown_linux_gnu_nim_wrapper
 from sods_packages.imported.nix_xBRZNet import nix_xBRZNet
 from sods_packages.imported.nix_xa import nix_xa
 from sods_packages.imported.nix_xalan_c import nix_xalan_c
@@ -39633,6 +39649,21 @@ PACKAGES: Map[str, Package] = Map([
   ('nightdiamond-cursors', nix_nightdiamond_cursors),
   ('nih-plug', nix_nih_plug),
   ('nihstro', nix_nihstro),
+  ('niimath', nix_niimath),
+  ('niimblue', nix_niimblue),
+  ('nika-fonts', nix_nika_fonts),
+  ('niks3', nix_niks3),
+  ('nikto', nix_nikto),
+  ('nil', nix_nil),
+  ('nilaway', nix_nilaway),
+  ('nile', nix_nile),
+  ('nilfs-utils', nix_nilfs_utils),
+  ('nim-unwrapped', nix_nim_unwrapped),
+  ('nim_lk', nix_nim_lk),
+  ('nimble', nix_nimble),
+  ('nimdow', nix_nimdow),
+  ('nimlangserver', nix_nimlangserver),
+  ('nimlsp', nix_nimlsp),
   ('ninja', nix_ninja),
   ('niquests', nix_niquests),
   ('nix', nix_nix),
@@ -42162,6 +42193,7 @@ PACKAGES: Map[str, Package] = Map([
   ('x509-1.7.7', nix_x509_1_7_7),
   ('x509-store', nix_x509_store),
   ('x509-validation', nix_x509_validation),
+  ('x86_64-unknown-linux-gnu-nim-wrapper', nix_x86_64_unknown_linux_gnu_nim_wrapper),
   ('xBRZNet', nix_xBRZNet),
   ('xa', nix_xa),
   ('xalan-c', nix_xalan_c),

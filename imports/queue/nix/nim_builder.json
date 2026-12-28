@@ -1,0 +1,51 @@
+{
+  "attr": "nim_builder",
+  "error": "nim_builder: missing source metadata",
+  "metadata": {
+    "attr": "nim_builder",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/4vp7njvd4hsf1bvl9lqga28qdaw4r451-nim_builder-2.2.12.drv": {
+        "attr": "nim_builder",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Internal Nixpkgs utility for buildNimPackage",
+        "doCheck": false,
+        "drvPath": "/nix/store/4vp7njvd4hsf1bvl9lqga28qdaw4r451-nim_builder-2.2.12.drv",
+        "homepage": "",
+        "license": "",
+        "name": "nim_builder-2.2.12",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "nim_builder",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "2.2.12"
+      }
+    },
+    "description": "Internal Nixpkgs utility for buildNimPackage",
+    "doCheck": false,
+    "drvPath": "/nix/store/4vp7njvd4hsf1bvl9lqga28qdaw4r451-nim_builder-2.2.12.drv",
+    "homepage": "",
+    "license": "",
+    "name": "nim_builder-2.2.12",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "nim_builder",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "2.2.12"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
