@@ -18273,9 +18273,30 @@ from sods_packages.imported.nix_nethogs import nix_nethogs
 from sods_packages.imported.nix_nethoscope import nix_nethoscope
 from sods_packages.imported.nix_netifaces import nix_netifaces
 from sods_packages.imported.nix_netifd import nix_netifd
+from sods_packages.imported.nix_netkit_tftp import nix_netkit_tftp
+from sods_packages.imported.nix_netlify_cli import nix_netlify_cli
+from sods_packages.imported.nix_netlistsvg import nix_netlistsvg
+from sods_packages.imported.nix_netlogo import nix_netlogo
+from sods_packages.imported.nix_netmaker import nix_netmaker
+from sods_packages.imported.nix_netmask import nix_netmask
+from sods_packages.imported.nix_netns_proxy import nix_netns_proxy
+from sods_packages.imported.nix_netop import nix_netop
 from sods_packages.imported.nix_netpbm import nix_netpbm
+from sods_packages.imported.nix_netpeek import nix_netpeek
 from sods_packages.imported.nix_netperf import nix_netperf
+from sods_packages.imported.nix_netplan import nix_netplan
+from sods_packages.imported.nix_netproc import nix_netproc
+from sods_packages.imported.nix_netproxrc import nix_netproxrc
+from sods_packages.imported.nix_netris import nix_netris
+from sods_packages.imported.nix_netron import nix_netron
+from sods_packages.imported.nix_netrw import nix_netrw
+from sods_packages.imported.nix_netscan import nix_netscan
+from sods_packages.imported.nix_netscanner import nix_netscanner
+from sods_packages.imported.nix_netselect import nix_netselect
+from sods_packages.imported.nix_netsniff_ng import nix_netsniff_ng
+from sods_packages.imported.nix_netsurf import nix_netsurf
 from sods_packages.imported.nix_netsurf_buildsystem import nix_netsurf_buildsystem
+from sods_packages.imported.nix_nettee import nix_nettee
 from sods_packages.imported.nix_nettle import nix_nettle
 from sods_packages.imported.nix_network import nix_network
 from sods_packages.imported.nix_network_bsd import nix_network_bsd
@@ -18335,6 +18356,7 @@ from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
 from sods_packages.imported.nix_nlohmann_json_schema_validator import nix_nlohmann_json_schema_validator
 from sods_packages.imported.nix_nlopt import nix_nlopt
 from sods_packages.imported.nix_nltk import nix_nltk
+from sods_packages.imported.nix_nmap import nix_nmap
 from sods_packages.imported.nix_nng import nix_nng
 from sods_packages.imported.nix_node_client import nix_node_client
 from sods_packages.imported.nix_node_gyp import nix_node_gyp
@@ -18362,6 +18384,7 @@ from sods_packages.imported.nix_notty_community import nix_notty_community
 from sods_packages.imported.nix_nox import nix_nox
 from sods_packages.imported.nix_npm_lockfile_fix import nix_npm_lockfile_fix
 from sods_packages.imported.nix_npth import nix_npth
+from sods_packages.imported.nix_nsgenbind import nix_nsgenbind
 from sods_packages.imported.nix_nspr import nix_nspr
 from sods_packages.imported.nix_nss import nix_nss
 from sods_packages.imported.nix_nss_3_135 import nix_nss_3_135
@@ -18787,6 +18810,7 @@ from sods_packages.imported.nix_pikepdf import nix_pikepdf
 from sods_packages.imported.nix_pillow import nix_pillow
 from sods_packages.imported.nix_pillow_heif import nix_pillow_heif
 from sods_packages.imported.nix_pillow_jxl_plugin import nix_pillow_jxl_plugin
+from sods_packages.imported.nix_ping3 import nix_ping3
 from sods_packages.imported.nix_pinkindexer import nix_pinkindexer
 from sods_packages.imported.nix_pinocchio import nix_pinocchio
 from sods_packages.imported.nix_pint import nix_pint
@@ -19300,6 +19324,7 @@ from sods_packages.imported.nix_python_mistralclient import nix_python_mistralcl
 from sods_packages.imported.nix_python_mpd2 import nix_python_mpd2
 from sods_packages.imported.nix_python_multipart import nix_python_multipart
 from sods_packages.imported.nix_python_musicpd import nix_python_musicpd
+from sods_packages.imported.nix_python_nmap import nix_python_nmap
 from sods_packages.imported.nix_python_olm import nix_python_olm
 from sods_packages.imported.nix_python_pam import nix_python_pam
 from sods_packages.imported.nix_python_pkcs11 import nix_python_pkcs11
@@ -39298,9 +39323,30 @@ PACKAGES: Map[str, Package] = Map([
   ('nethoscope', nix_nethoscope),
   ('netifaces', nix_netifaces),
   ('netifd', nix_netifd),
+  ('netkit-tftp', nix_netkit_tftp),
+  ('netlify-cli', nix_netlify_cli),
+  ('netlistsvg', nix_netlistsvg),
+  ('netlogo', nix_netlogo),
+  ('netmaker', nix_netmaker),
+  ('netmask', nix_netmask),
+  ('netns-proxy', nix_netns_proxy),
+  ('netop', nix_netop),
   ('netpbm', nix_netpbm),
+  ('netpeek', nix_netpeek),
   ('netperf', nix_netperf),
+  ('netplan', nix_netplan),
+  ('netproc', nix_netproc),
+  ('netproxrc', nix_netproxrc),
+  ('netris', nix_netris),
+  ('netron', nix_netron),
+  ('netrw', nix_netrw),
+  ('netscan', nix_netscan),
+  ('netscanner', nix_netscanner),
+  ('netselect', nix_netselect),
+  ('netsniff-ng', nix_netsniff_ng),
+  ('netsurf', nix_netsurf),
   ('netsurf-buildsystem', nix_netsurf_buildsystem),
+  ('nettee', nix_nettee),
   ('nettle', nix_nettle),
   ('network', nix_network),
   ('network-bsd', nix_network_bsd),
@@ -39360,6 +39406,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nlohmann_json_schema_validator', nix_nlohmann_json_schema_validator),
   ('nlopt', nix_nlopt),
   ('nltk', nix_nltk),
+  ('nmap', nix_nmap),
   ('nng', nix_nng),
   ('node-client', nix_node_client),
   ('node-gyp', nix_node_gyp),
@@ -39387,6 +39434,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nox', nix_nox),
   ('npm-lockfile-fix', nix_npm_lockfile_fix),
   ('npth', nix_npth),
+  ('nsgenbind', nix_nsgenbind),
   ('nspr', nix_nspr),
   ('nss', nix_nss),
   ('nss-3.135', nix_nss_3_135),
@@ -39812,6 +39860,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pillow', nix_pillow),
   ('pillow-heif', nix_pillow_heif),
   ('pillow-jxl-plugin', nix_pillow_jxl_plugin),
+  ('ping3', nix_ping3),
   ('pinkindexer', nix_pinkindexer),
   ('pinocchio', nix_pinocchio),
   ('pint', nix_pint),
@@ -40325,6 +40374,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-mpd2', nix_python_mpd2),
   ('python-multipart', nix_python_multipart),
   ('python-musicpd', nix_python_musicpd),
+  ('python-nmap', nix_python_nmap),
   ('python-olm', nix_python_olm),
   ('python-pam', nix_python_pam),
   ('python-pkcs11', nix_python_pkcs11),
