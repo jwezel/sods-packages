@@ -1,0 +1,51 @@
+{
+  "attr": "packr",
+  "error": "packr: missing source metadata",
+  "metadata": {
+    "attr": "packr",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/s49ym178kcqxawm8lfxhyx5b9ydli459-packr.drv": {
+        "attr": "packr",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/s49ym178kcqxawm8lfxhyx5b9ydli459-packr.drv",
+        "homepage": "",
+        "license": "",
+        "name": "packr",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/s49ym178kcqxawm8lfxhyx5b9ydli459-packr.drv",
+    "homepage": "",
+    "license": "",
+    "name": "packr",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

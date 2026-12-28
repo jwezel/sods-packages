@@ -663,8 +663,10 @@ from sods_packages.imported.nix_Error import nix_Error
 from sods_packages.imported.nix_Eto_Forms import nix_Eto_Forms
 from sods_packages.imported.nix_Eto_Forms_2_5_10 import nix_Eto_Forms_2_5_10
 from sods_packages.imported.nix_Eto_Forms_2_5_11 import nix_Eto_Forms_2_5_11
+from sods_packages.imported.nix_Eto_Forms_2_9_0 import nix_Eto_Forms_2_9_0
 from sods_packages.imported.nix_Eto_Platform_Gtk import nix_Eto_Platform_Gtk
 from sods_packages.imported.nix_Eto_Platform_Gtk_2_5_11 import nix_Eto_Platform_Gtk_2_5_11
+from sods_packages.imported.nix_Eto_Platform_Gtk_2_9_0 import nix_Eto_Platform_Gtk_2_9_0
 from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
 from sods_packages.imported.nix_EventStore import nix_EventStore
 from sods_packages.imported.nix_ExCSS import nix_ExCSS
@@ -1103,6 +1105,7 @@ from sods_packages.imported.nix_LWPx_ParanoidAgent import nix_LWPx_ParanoidAgent
 from sods_packages.imported.nix_LZMA_SDK import nix_LZMA_SDK
 from sods_packages.imported.nix_LargeAddressAware import nix_LargeAddressAware
 from sods_packages.imported.nix_LibIRD import nix_LibIRD
+from sods_packages.imported.nix_Lidgren_Network import nix_Lidgren_Network
 from sods_packages.imported.nix_Lighthouse import nix_Lighthouse
 from sods_packages.imported.nix_Lingua_EN_Inflect import nix_Lingua_EN_Inflect
 from sods_packages.imported.nix_Lingua_Translit import nix_Lingua_Translit
@@ -2639,6 +2642,7 @@ from sods_packages.imported.nix_Serilog_Sinks_Graylog import nix_Serilog_Sinks_G
 from sods_packages.imported.nix_SerilogAnalyzer import nix_SerilogAnalyzer
 from sods_packages.imported.nix_SharpAESCrypt import nix_SharpAESCrypt
 from sods_packages.imported.nix_SharpCompress import nix_SharpCompress
+from sods_packages.imported.nix_SharpCompress_0_32_2 import nix_SharpCompress_0_32_2
 from sods_packages.imported.nix_SharpCompress_0_39_0 import nix_SharpCompress_0_39_0
 from sods_packages.imported.nix_SharpCompress_0_48_0 import nix_SharpCompress_0_48_0
 from sods_packages.imported.nix_SharpCompress_0_48_1 import nix_SharpCompress_0_48_1
@@ -3188,6 +3192,7 @@ from sods_packages.imported.nix_System_Text_Encoding_CodePages_4_5_1 import nix_
 from sods_packages.imported.nix_System_Text_Encoding_CodePages_4_7_1 import nix_System_Text_Encoding_CodePages_4_7_1
 from sods_packages.imported.nix_System_Text_Encoding_CodePages_6_0_0 import nix_System_Text_Encoding_CodePages_6_0_0
 from sods_packages.imported.nix_System_Text_Encoding_CodePages_7_0_0 import nix_System_Text_Encoding_CodePages_7_0_0
+from sods_packages.imported.nix_System_Text_Encoding_CodePages_9_0_0 import nix_System_Text_Encoding_CodePages_9_0_0
 from sods_packages.imported.nix_System_Text_Encoding_Extensions import nix_System_Text_Encoding_Extensions
 from sods_packages.imported.nix_System_Text_Encoding_Extensions_4_0_11 import nix_System_Text_Encoding_Extensions_4_0_11
 from sods_packages.imported.nix_System_Text_Encodings_Web import nix_System_Text_Encodings_Web
@@ -4935,6 +4940,7 @@ from sods_packages.imported.nix_batik import nix_batik
 from sods_packages.imported.nix_batmon import nix_batmon
 from sods_packages.imported.nix_bato import nix_bato
 from sods_packages.imported.nix_bats import nix_bats
+from sods_packages.imported.nix_bats_unresholved import nix_bats_unresholved
 from sods_packages.imported.nix_batsignal import nix_batsignal
 from sods_packages.imported.nix_batteries import nix_batteries
 from sods_packages.imported.nix_batticonplus import nix_batticonplus
@@ -8581,6 +8587,7 @@ from sods_packages.imported.nix_dotherside import nix_dotherside
 from sods_packages.imported.nix_dotmatch import nix_dotmatch
 from sods_packages.imported.nix_dotnet_aspnetcore_runtime_wrapped import nix_dotnet_aspnetcore_runtime_wrapped
 from sods_packages.imported.nix_dotnet_ef import nix_dotnet_ef
+from sods_packages.imported.nix_dotnet_outdated_tool import nix_dotnet_outdated_tool
 from sods_packages.imported.nix_dotnet_runtime_fsautocomplete import nix_dotnet_runtime_fsautocomplete
 from sods_packages.imported.nix_dotnet_runtime_wrapped import nix_dotnet_runtime_wrapped
 from sods_packages.imported.nix_dotnet_sdk import nix_dotnet_sdk
@@ -20295,11 +20302,30 @@ from sods_packages.imported.nix_p4est import nix_p4est
 from sods_packages.imported.nix_p4est_sc import nix_p4est_sc
 from sods_packages.imported.nix_p7zip import nix_p7zip
 from sods_packages.imported.nix_p8_platform import nix_p8_platform
+from sods_packages.imported.nix_p910nd import nix_p910nd
+from sods_packages.imported.nix_pa_dlna import nix_pa_dlna
+from sods_packages.imported.nix_pa_notify import nix_pa_notify
+from sods_packages.imported.nix_pablodraw import nix_pablodraw
+from sods_packages.imported.nix_pace import nix_pace
+from sods_packages.imported.nix_pacemaker import nix_pacemaker
+from sods_packages.imported.nix_pachyderm import nix_pachyderm
 from sods_packages.imported.nix_pack import nix_pack
+from sods_packages.imported.nix_package_project_cmake import nix_package_project_cmake
+from sods_packages.imported.nix_package_version_server import nix_package_version_server
 from sods_packages.imported.nix_packagekit import nix_packagekit
 from sods_packages.imported.nix_packagekit_qt import nix_packagekit_qt
 from sods_packages.imported.nix_packageurl_python import nix_packageurl_python
 from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_packcc import nix_packcc
+from sods_packages.imported.nix_packer import nix_packer
+from sods_packages.imported.nix_packet import nix_packet
+from sods_packages.imported.nix_packetbeat import nix_packetbeat
+from sods_packages.imported.nix_packetdrill import nix_packetdrill
+from sods_packages.imported.nix_packetry import nix_packetry
+from sods_packages.imported.nix_packj import nix_packj
+from sods_packages.imported.nix_packsquash import nix_packsquash
+from sods_packages.imported.nix_packwiz import nix_packwiz
+from sods_packages.imported.nix_pacman import nix_pacman
 from sods_packages.imported.nix_paf import nix_paf
 from sods_packages.imported.nix_paginate import nix_paginate
 from sods_packages.imported.nix_pagmo2 import nix_pagmo2
@@ -20693,6 +20719,7 @@ from sods_packages.imported.nix_prometheus_net import nix_prometheus_net
 from sods_packages.imported.nix_prometheus_net_3_1_2 import nix_prometheus_net_3_1_2
 from sods_packages.imported.nix_prometheus_net_AspNetCore import nix_prometheus_net_AspNetCore
 from sods_packages.imported.nix_prometheus_net_DotNetRuntime import nix_prometheus_net_DotNetRuntime
+from sods_packages.imported.nix_prometheus_packet_sd import nix_prometheus_packet_sd
 from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
 from sods_packages.imported.nix_proot import nix_proot
 from sods_packages.imported.nix_propcache import nix_propcache
@@ -23473,8 +23500,10 @@ PACKAGES: Map[str, Package] = Map([
   ('Eto.Forms', nix_Eto_Forms),
   ('Eto.Forms-2.5.10', nix_Eto_Forms_2_5_10),
   ('Eto.Forms-2.5.11', nix_Eto_Forms_2_5_11),
+  ('Eto.Forms-2.9.0', nix_Eto_Forms_2_9_0),
   ('Eto.Platform.Gtk', nix_Eto_Platform_Gtk),
   ('Eto.Platform.Gtk-2.5.11', nix_Eto_Platform_Gtk_2_5_11),
+  ('Eto.Platform.Gtk-2.9.0', nix_Eto_Platform_Gtk_2_9_0),
   ('Eval-Closure', nix_Eval_Closure),
   ('EventStore', nix_EventStore),
   ('ExCSS', nix_ExCSS),
@@ -23913,6 +23942,7 @@ PACKAGES: Map[str, Package] = Map([
   ('LZMA-SDK', nix_LZMA_SDK),
   ('LargeAddressAware', nix_LargeAddressAware),
   ('LibIRD', nix_LibIRD),
+  ('Lidgren.Network', nix_Lidgren_Network),
   ('Lighthouse', nix_Lighthouse),
   ('Lingua-EN-Inflect', nix_Lingua_EN_Inflect),
   ('Lingua-Translit', nix_Lingua_Translit),
@@ -25449,6 +25479,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SerilogAnalyzer', nix_SerilogAnalyzer),
   ('SharpAESCrypt', nix_SharpAESCrypt),
   ('SharpCompress', nix_SharpCompress),
+  ('SharpCompress-0.32.2', nix_SharpCompress_0_32_2),
   ('SharpCompress-0.39.0', nix_SharpCompress_0_39_0),
   ('SharpCompress-0.48.0', nix_SharpCompress_0_48_0),
   ('SharpCompress-0.48.1', nix_SharpCompress_0_48_1),
@@ -25998,6 +26029,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Text.Encoding.CodePages-4.7.1', nix_System_Text_Encoding_CodePages_4_7_1),
   ('System.Text.Encoding.CodePages-6.0.0', nix_System_Text_Encoding_CodePages_6_0_0),
   ('System.Text.Encoding.CodePages-7.0.0', nix_System_Text_Encoding_CodePages_7_0_0),
+  ('System.Text.Encoding.CodePages-9.0.0', nix_System_Text_Encoding_CodePages_9_0_0),
   ('System.Text.Encoding.Extensions', nix_System_Text_Encoding_Extensions),
   ('System.Text.Encoding.Extensions-4.0.11', nix_System_Text_Encoding_Extensions_4_0_11),
   ('System.Text.Encodings.Web', nix_System_Text_Encodings_Web),
@@ -27745,6 +27777,7 @@ PACKAGES: Map[str, Package] = Map([
   ('batmon', nix_batmon),
   ('bato', nix_bato),
   ('bats', nix_bats),
+  ('bats-unresholved', nix_bats_unresholved),
   ('batsignal', nix_batsignal),
   ('batteries', nix_batteries),
   ('batticonplus', nix_batticonplus),
@@ -31391,6 +31424,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dotmatch', nix_dotmatch),
   ('dotnet-aspnetcore-runtime-wrapped', nix_dotnet_aspnetcore_runtime_wrapped),
   ('dotnet-ef', nix_dotnet_ef),
+  ('dotnet-outdated-tool', nix_dotnet_outdated_tool),
   ('dotnet-runtime', nix_dotnet_runtime_fsautocomplete),
   ('dotnet-runtime-wrapped', nix_dotnet_runtime_wrapped),
   ('dotnet-sdk', nix_dotnet_sdk),
@@ -43105,11 +43139,30 @@ PACKAGES: Map[str, Package] = Map([
   ('p4est-sc', nix_p4est_sc),
   ('p7zip', nix_p7zip),
   ('p8-platform', nix_p8_platform),
+  ('p910nd', nix_p910nd),
+  ('pa-dlna', nix_pa_dlna),
+  ('pa-notify', nix_pa_notify),
+  ('pablodraw', nix_pablodraw),
+  ('pace', nix_pace),
+  ('pacemaker', nix_pacemaker),
+  ('pachyderm', nix_pachyderm),
   ('pack', nix_pack),
+  ('package-project-cmake', nix_package_project_cmake),
+  ('package-version-server', nix_package_version_server),
   ('packagekit', nix_packagekit),
   ('packagekit-qt', nix_packagekit_qt),
   ('packageurl-python', nix_packageurl_python),
   ('packaging', nix_packaging),
+  ('packcc', nix_packcc),
+  ('packer', nix_packer),
+  ('packet', nix_packet),
+  ('packetbeat', nix_packetbeat),
+  ('packetdrill', nix_packetdrill),
+  ('packetry', nix_packetry),
+  ('packj', nix_packj),
+  ('packsquash', nix_packsquash),
+  ('packwiz', nix_packwiz),
+  ('pacman', nix_pacman),
   ('paf', nix_paf),
   ('paginate', nix_paginate),
   ('pagmo2', nix_pagmo2),
@@ -43503,6 +43556,7 @@ PACKAGES: Map[str, Package] = Map([
   ('prometheus-net-3.1.2', nix_prometheus_net_3_1_2),
   ('prometheus-net.AspNetCore', nix_prometheus_net_AspNetCore),
   ('prometheus-net.DotNetRuntime', nix_prometheus_net_DotNetRuntime),
+  ('prometheus-packet-sd', nix_prometheus_packet_sd),
   ('prompt-toolkit', nix_prompt_toolkit),
   ('proot', nix_proot),
   ('propcache', nix_propcache),

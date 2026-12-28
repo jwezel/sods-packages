@@ -8,11 +8,11 @@ from sods_packages.imported.nix_go import nix_go
 
 nix_pack = package(
   name='pack',
-  version='0.40.11',
+  version='0.40.10',
   source=origin(
     name='source',
-    sha256='1jsyxp1g0ff6dw4c0z8g8g9ljlxhgsm53gyd1kkmywslpybkzy3k',
-    url='https://github.com/buildpacks/pack/archive/refs/tags/v0.40.11.tar.gz',
+    sha256='1q3isc2lp5cwmfbz9pfri023wl6z0wjlcs6fssbixxa89wbns4r1',
+    url='https://github.com/buildpacks/pack/archive/refs/tags/v0.40.10.tar.gz',
     recursive=True,
     directory=True,
   ),
@@ -22,6 +22,6 @@ nix_pack = package(
   ),
   impure_host_toolchain=True,
   synopsis='CLI for building apps using Cloud Native Buildpacks',
-  home_page='https://buildpacks.io/',
+  home_page='https://github.com/buildpacks/pack/',
   license='Apache-2.0',
 )
