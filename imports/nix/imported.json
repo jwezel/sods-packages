@@ -61119,6 +61119,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_file_picker_10_3_2"
   },
+  "file_picker-11.0.2": {
+    "attr": "dependency:/nix/store/apyq5dp8wgc2i94pfvanziqml5320wfk-file_picker-11.0.2.drv",
+    "module": "nix_file_picker_11_0_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_file_picker_11_0_2"
+  },
   "file_picker-11.0.3": {
     "attr": "dependency:/nix/store/26cxhxj5wllsxxa4qz9s9g8rijllvzfv-file_picker-11.0.3.drv",
     "module": "nix_file_picker_11_0_3",
@@ -131326,17 +131332,131 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_playwright_core"
   },
+  "playwright-mcp": {
+    "attr": "playwright-mcp",
+    "module": "nix_playwright_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_playwright_mcp"
+  },
+  "playwright-test": {
+    "attr": "playwright-test",
+    "module": "nix_playwright_test",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_playwright_test"
+  },
+  "please": {
+    "attr": "please",
+    "module": "nix_please",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_please"
+  },
+  "please-cli": {
+    "attr": "please-cli",
+    "module": "nix_please_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_please_cli"
+  },
+  "plecost": {
+    "attr": "plecost",
+    "module": "nix_plecost",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plecost"
+  },
+  "plemoljp": {
+    "attr": "plemoljp",
+    "module": "nix_plemoljp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plemoljp"
+  },
+  "plemoljp-hs": {
+    "attr": "plemoljp-hs",
+    "module": "nix_plemoljp_hs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plemoljp_hs"
+  },
+  "plemoljp-nf": {
+    "attr": "plemoljp-nf",
+    "module": "nix_plemoljp_nf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plemoljp_nf"
+  },
+  "pleroma-bot": {
+    "attr": "pleroma-bot",
+    "module": "nix_pleroma_bot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pleroma_bot"
+  },
+  "plex-desktop": {
+    "attr": "plex-desktop",
+    "module": "nix_plex_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plex_desktop"
+  },
+  "plex-htpc": {
+    "attr": "plex-htpc",
+    "module": "nix_plex_htpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plex_htpc"
+  },
+  "plex-mpv-shim": {
+    "attr": "plex-mpv-shim",
+    "module": "nix_plex_mpv_shim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plex_mpv_shim"
+  },
+  "plexmediaserver": {
+    "attr": "plexRaw",
+    "module": "nix_plexmediaserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plexmediaserver"
+  },
+  "plezy": {
+    "attr": "plezy",
+    "module": "nix_plezy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plezy"
+  },
   "plfit": {
-    "attr": "dependency:/nix/store/7376z0cxqfsiphgc0070xdyqsws1py37-plfit-1.0.1.drv",
+    "attr": "plfit",
     "module": "nix_plfit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plfit"
   },
   "plib": {
-    "attr": "dependency:/nix/store/4km853l5bxb46ayxrg2c2n1nxnyahjrj-plib-1.8.5.drv",
+    "attr": "plib",
     "module": "nix_plib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plib"
+  },
+  "plik": {
+    "attr": "plik",
+    "module": "nix_plik",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plik"
+  },
+  "plikd": {
+    "attr": "plikd",
+    "module": "nix_plikd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plikd"
+  },
+  "plink-ng": {
+    "attr": "plink-ng",
+    "module": "nix_plink_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plink_ng"
+  },
+  "plink2": {
+    "attr": "plink2",
+    "module": "nix_plink2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plink2"
+  },
+  "plistcpp": {
+    "attr": "plistcpp",
+    "module": "nix_plistcpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plistcpp"
   },
   "plog": {
     "attr": "dependency:/nix/store/xyv3bskgvd2qrm97dgab39j20wp5p44y-plog-1.1.11.drv",
@@ -134020,6 +134140,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pystemmer"
   },
+  "pystray": {
+    "attr": "dependency:/nix/store/zl043lw4fhhw6nfgw8gsplxfvlslal06-python3.14-pystray-0.19.5.drv",
+    "module": "nix_pystray",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pystray"
+  },
   "pystring": {
     "attr": "dependency:/nix/store/pwssf9js2z1r8ysjc0k601p33pj35nhf-pystring-1.1.4-unstable-2025-10-07.drv",
     "module": "nix_pystring",
@@ -134595,6 +134721,12 @@
     "module": "nix_python_mpd2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_mpd2"
+  },
+  "python-mpv-jsonipc": {
+    "attr": "dependency:/nix/store/c47kir9qa3l7iqngv7kh936hbyiz6s9f-python3.14-python-mpv-jsonipc-1.5.0.drv",
+    "module": "nix_python_mpv_jsonipc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_mpv_jsonipc"
   },
   "python-multipart": {
     "attr": "dependency:/nix/store/m67hnkpizpjngshnhpb8584z8wnnykxi-python3.14-python-multipart-0.0.34.drv",
@@ -137958,6 +138090,12 @@
     "module": "nix_sentry_sdk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sentry_sdk"
+  },
+  "sentry_flutter": {
+    "attr": "dependency:/nix/store/kh2ny81ldamylf87b2q1c3kp9sc9c3jq-sentry_flutter-9.30.0.drv",
+    "module": "nix_sentry_flutter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sentry_flutter"
   },
   "sepaxml": {
     "attr": "dependency:/nix/store/1gw516ccz008vcndhax7hfld51cv3j2h-python3.14-sepaxml-2.7.0.drv",

@@ -10030,6 +10030,7 @@ from sods_packages.imported.nix_file_roller import nix_file_roller
 from sods_packages.imported.nix_file_picker import nix_file_picker
 from sods_packages.imported.nix_file_picker_10_3_10 import nix_file_picker_10_3_10
 from sods_packages.imported.nix_file_picker_10_3_2 import nix_file_picker_10_3_2
+from sods_packages.imported.nix_file_picker_11_0_2 import nix_file_picker_11_0_2
 from sods_packages.imported.nix_file_picker_11_0_3 import nix_file_picker_11_0_3
 from sods_packages.imported.nix_file_picker_12_3_0 import nix_file_picker_12_3_0
 from sods_packages.imported.nix_file_picker_13_3_3 import nix_file_picker_13_3_3
@@ -21374,8 +21375,27 @@ from sods_packages.imported.nix_playit import nix_playit
 from sods_packages.imported.nix_playonlinux import nix_playonlinux
 from sods_packages.imported.nix_playwright import nix_playwright
 from sods_packages.imported.nix_playwright_core import nix_playwright_core
+from sods_packages.imported.nix_playwright_mcp import nix_playwright_mcp
+from sods_packages.imported.nix_playwright_test import nix_playwright_test
+from sods_packages.imported.nix_please import nix_please
+from sods_packages.imported.nix_please_cli import nix_please_cli
+from sods_packages.imported.nix_plecost import nix_plecost
+from sods_packages.imported.nix_plemoljp import nix_plemoljp
+from sods_packages.imported.nix_plemoljp_hs import nix_plemoljp_hs
+from sods_packages.imported.nix_plemoljp_nf import nix_plemoljp_nf
+from sods_packages.imported.nix_pleroma_bot import nix_pleroma_bot
+from sods_packages.imported.nix_plex_desktop import nix_plex_desktop
+from sods_packages.imported.nix_plex_htpc import nix_plex_htpc
+from sods_packages.imported.nix_plex_mpv_shim import nix_plex_mpv_shim
+from sods_packages.imported.nix_plexmediaserver import nix_plexmediaserver
+from sods_packages.imported.nix_plezy import nix_plezy
 from sods_packages.imported.nix_plfit import nix_plfit
 from sods_packages.imported.nix_plib import nix_plib
+from sods_packages.imported.nix_plik import nix_plik
+from sods_packages.imported.nix_plikd import nix_plikd
+from sods_packages.imported.nix_plink_ng import nix_plink_ng
+from sods_packages.imported.nix_plink2 import nix_plink2
+from sods_packages.imported.nix_plistcpp import nix_plistcpp
 from sods_packages.imported.nix_plog import nix_plog
 from sods_packages.imported.nix_plotly import nix_plotly
 from sods_packages.imported.nix_plotutils import nix_plotutils
@@ -21822,6 +21842,7 @@ from sods_packages.imported.nix_pysol_cards import nix_pysol_cards
 from sods_packages.imported.nix_pyspark import nix_pyspark
 from sods_packages.imported.nix_pystache import nix_pystache
 from sods_packages.imported.nix_pystemmer import nix_pystemmer
+from sods_packages.imported.nix_pystray import nix_pystray
 from sods_packages.imported.nix_pystring import nix_pystring
 from sods_packages.imported.nix_pytaglib import nix_pytaglib
 from sods_packages.imported.nix_pytesseract import nix_pytesseract
@@ -21918,6 +21939,7 @@ from sods_packages.imported.nix_python_manilaclient import nix_python_manilaclie
 from sods_packages.imported.nix_python_memcached import nix_python_memcached
 from sods_packages.imported.nix_python_mistralclient import nix_python_mistralclient
 from sods_packages.imported.nix_python_mpd2 import nix_python_mpd2
+from sods_packages.imported.nix_python_mpv_jsonipc import nix_python_mpv_jsonipc
 from sods_packages.imported.nix_python_multipart import nix_python_multipart
 from sods_packages.imported.nix_python_musicpd import nix_python_musicpd
 from sods_packages.imported.nix_python_neutronclient import nix_python_neutronclient
@@ -22476,6 +22498,7 @@ from sods_packages.imported.nix_send2trash import nix_send2trash
 from sods_packages.imported.nix_sendfile import nix_sendfile
 from sods_packages.imported.nix_sentinels import nix_sentinels
 from sods_packages.imported.nix_sentry_sdk import nix_sentry_sdk
+from sods_packages.imported.nix_sentry_flutter import nix_sentry_flutter
 from sods_packages.imported.nix_sepaxml import nix_sepaxml
 from sods_packages.imported.nix_serd import nix_serd
 from sods_packages.imported.nix_serialdv import nix_serialdv
@@ -33805,6 +33828,7 @@ PACKAGES: Map[str, Package] = Map([
   ('file_picker', nix_file_picker),
   ('file_picker-10.3.10', nix_file_picker_10_3_10),
   ('file_picker-10.3.2', nix_file_picker_10_3_2),
+  ('file_picker-11.0.2', nix_file_picker_11_0_2),
   ('file_picker-11.0.3', nix_file_picker_11_0_3),
   ('file_picker-12.3.0', nix_file_picker_12_3_0),
   ('file_picker-13.3.3', nix_file_picker_13_3_3),
@@ -45149,8 +45173,27 @@ PACKAGES: Map[str, Package] = Map([
   ('playonlinux', nix_playonlinux),
   ('playwright', nix_playwright),
   ('playwright-core', nix_playwright_core),
+  ('playwright-mcp', nix_playwright_mcp),
+  ('playwright-test', nix_playwright_test),
+  ('please', nix_please),
+  ('please-cli', nix_please_cli),
+  ('plecost', nix_plecost),
+  ('plemoljp', nix_plemoljp),
+  ('plemoljp-hs', nix_plemoljp_hs),
+  ('plemoljp-nf', nix_plemoljp_nf),
+  ('pleroma-bot', nix_pleroma_bot),
+  ('plex-desktop', nix_plex_desktop),
+  ('plex-htpc', nix_plex_htpc),
+  ('plex-mpv-shim', nix_plex_mpv_shim),
+  ('plexmediaserver', nix_plexmediaserver),
+  ('plezy', nix_plezy),
   ('plfit', nix_plfit),
   ('plib', nix_plib),
+  ('plik', nix_plik),
+  ('plikd', nix_plikd),
+  ('plink-ng', nix_plink_ng),
+  ('plink2', nix_plink2),
+  ('plistcpp', nix_plistcpp),
   ('plog', nix_plog),
   ('plotly', nix_plotly),
   ('plotutils', nix_plotutils),
@@ -45597,6 +45640,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyspark', nix_pyspark),
   ('pystache', nix_pystache),
   ('pystemmer', nix_pystemmer),
+  ('pystray', nix_pystray),
   ('pystring', nix_pystring),
   ('pytaglib', nix_pytaglib),
   ('pytesseract', nix_pytesseract),
@@ -45693,6 +45737,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-memcached', nix_python_memcached),
   ('python-mistralclient', nix_python_mistralclient),
   ('python-mpd2', nix_python_mpd2),
+  ('python-mpv-jsonipc', nix_python_mpv_jsonipc),
   ('python-multipart', nix_python_multipart),
   ('python-musicpd', nix_python_musicpd),
   ('python-neutronclient', nix_python_neutronclient),
@@ -46251,6 +46296,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sendfile', nix_sendfile),
   ('sentinels', nix_sentinels),
   ('sentry-sdk', nix_sentry_sdk),
+  ('sentry_flutter', nix_sentry_flutter),
   ('sepaxml', nix_sepaxml),
   ('serd', nix_serd),
   ('serialdv', nix_serialdv),
