@@ -38002,6 +38002,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_clang_22_0_0_rocm"
   },
+  "clang-22.1.8": {
+    "attr": "dependency:/nix/store/vyzl9wv9rzq8ww1znb87svnjxx7cyafc-clang-22.1.8.drv",
+    "module": "nix_clang_22_1_8",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clang_22_1_8"
+  },
   "clang-23.1.6": {
     "attr": "dependency:/nix/store/diib9phk6m1dyk83g8jhlnndza9c002y-clang-23.1.6.drv",
     "module": "nix_clang_23_1_6",
@@ -72875,7 +72881,8 @@
   },
   "gtk-theme-framework": {
     "aliases": [
-      "gruvterial-theme"
+      "gruvterial-theme",
+      "oceanic-theme"
     ],
     "attr": "amarena-theme",
     "module": "nix_gtk_theme_framework",
@@ -117691,7 +117698,19 @@
     "aliases": [
       "ocamlformat_0_19_0",
       "ocamlformat_0_20_0",
-      "ocamlformat_0_20_1"
+      "ocamlformat_0_20_1",
+      "ocamlformat_0_21_0",
+      "ocamlformat_0_22_4",
+      "ocamlformat_0_23_0",
+      "ocamlformat_0_24_1",
+      "ocamlformat_0_25_1",
+      "ocamlformat_0_26_0",
+      "ocamlformat_0_26_1",
+      "ocamlformat_0_26_2",
+      "ocamlformat_0_27_0",
+      "ocamlformat_0_28_1",
+      "ocamlformat_0_29_0",
+      "ocamlformat_0_30_0"
     ],
     "attr": "ocamlformat",
     "module": "nix_ocamlformat",
@@ -117722,11 +117741,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ocamlmod"
   },
+  "ocelot": {
+    "attr": "ocelot",
+    "module": "nix_ocelot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ocelot"
+  },
+  "ocelot-desktop": {
+    "attr": "ocelot-desktop",
+    "module": "nix_ocelot_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ocelot_desktop"
+  },
+  "ocenaudio": {
+    "attr": "ocenaudio",
+    "module": "nix_ocenaudio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ocenaudio"
+  },
+  "oci-cli": {
+    "attr": "oci-cli",
+    "module": "nix_oci_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oci_cli"
+  },
+  "oci2git": {
+    "attr": "oci2git",
+    "module": "nix_oci2git",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oci2git"
+  },
+  "ocinferno": {
+    "attr": "ocinferno",
+    "module": "nix_ocinferno",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ocinferno"
+  },
+  "ocis_5-bin": {
+    "attr": "ocis_5-bin",
+    "module": "nix_ocis_5_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ocis_5_bin"
+  },
+  "ockam": {
+    "attr": "ockam",
+    "module": "nix_ockam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ockam"
+  },
   "ocl-icd": {
-    "attr": "dependency:/nix/store/djzjppp7i5v09jc58fwad4ni36jynlsm-ocl-icd-2.3.5.drv",
+    "attr": "ocl-icd",
     "module": "nix_ocl_icd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ocl_icd"
+  },
+  "oclgrind": {
+    "attr": "oclgrind",
+    "module": "nix_oclgrind",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oclgrind"
   },
   "ocolor": {
     "attr": "dependency:/nix/store/9sjpl7hqj11j2fwn9m9999vlw1zcqbvv-ocaml5.5.2-ocolor-1.3.1.drv",

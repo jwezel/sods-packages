@@ -6265,6 +6265,7 @@ from sods_packages.imported.nix_clang import nix_clang
 from sods_packages.imported.nix_clang_19_1_7 import nix_clang_19_1_7
 from sods_packages.imported.nix_clang_21_1_8 import nix_clang_21_1_8
 from sods_packages.imported.nix_clang_22_0_0_rocm import nix_clang_22_0_0_rocm
+from sods_packages.imported.nix_clang_22_1_8 import nix_clang_22_1_8
 from sods_packages.imported.nix_clang_23_1_6 import nix_clang_23_1_6
 from sods_packages.imported.nix_clang_analyzer import nix_clang_analyzer
 from sods_packages.imported.nix_clang_manpages import nix_clang_manpages
@@ -19161,7 +19162,16 @@ from sods_packages.imported.nix_ocamlformat_lib import nix_ocamlformat_lib
 from sods_packages.imported.nix_ocamlgraph import nix_ocamlgraph
 from sods_packages.imported.nix_ocamlify import nix_ocamlify
 from sods_packages.imported.nix_ocamlmod import nix_ocamlmod
+from sods_packages.imported.nix_ocelot import nix_ocelot
+from sods_packages.imported.nix_ocelot_desktop import nix_ocelot_desktop
+from sods_packages.imported.nix_ocenaudio import nix_ocenaudio
+from sods_packages.imported.nix_oci_cli import nix_oci_cli
+from sods_packages.imported.nix_oci2git import nix_oci2git
+from sods_packages.imported.nix_ocinferno import nix_ocinferno
+from sods_packages.imported.nix_ocis_5_bin import nix_ocis_5_bin
+from sods_packages.imported.nix_ockam import nix_ockam
 from sods_packages.imported.nix_ocl_icd import nix_ocl_icd
+from sods_packages.imported.nix_oclgrind import nix_oclgrind
 from sods_packages.imported.nix_ocolor import nix_ocolor
 from sods_packages.imported.nix_ocp_indent import nix_ocp_indent
 from sods_packages.imported.nix_ocp_index import nix_ocp_index
@@ -28031,6 +28041,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clang-19.1.7', nix_clang_19_1_7),
   ('clang-21.1.8', nix_clang_21_1_8),
   ('clang-22.0.0-rocm', nix_clang_22_0_0_rocm),
+  ('clang-22.1.8', nix_clang_22_1_8),
   ('clang-23.1.6', nix_clang_23_1_6),
   ('clang-analyzer', nix_clang_analyzer),
   ('clang-manpages', nix_clang_manpages),
@@ -40927,7 +40938,16 @@ PACKAGES: Map[str, Package] = Map([
   ('ocamlgraph', nix_ocamlgraph),
   ('ocamlify', nix_ocamlify),
   ('ocamlmod', nix_ocamlmod),
+  ('ocelot', nix_ocelot),
+  ('ocelot-desktop', nix_ocelot_desktop),
+  ('ocenaudio', nix_ocenaudio),
+  ('oci-cli', nix_oci_cli),
+  ('oci2git', nix_oci2git),
+  ('ocinferno', nix_ocinferno),
+  ('ocis_5-bin', nix_ocis_5_bin),
+  ('ockam', nix_ockam),
   ('ocl-icd', nix_ocl_icd),
+  ('oclgrind', nix_oclgrind),
   ('ocolor', nix_ocolor),
   ('ocp-indent', nix_ocp_indent),
   ('ocp-index', nix_ocp_index),

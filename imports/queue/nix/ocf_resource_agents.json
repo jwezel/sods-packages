@@ -1,0 +1,51 @@
+{
+  "attr": "ocf-resource-agents",
+  "error": "ocf-resource-agents: missing source metadata",
+  "metadata": {
+    "attr": "ocf-resource-agents",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/qa5x6g0fy3xxqih644x6waipq59xiqs3-ocf-resource-agents.drv": {
+        "attr": "ocf-resource-agents",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/qa5x6g0fy3xxqih644x6waipq59xiqs3-ocf-resource-agents.drv",
+        "homepage": "",
+        "license": "",
+        "name": "ocf-resource-agents",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/qa5x6g0fy3xxqih644x6waipq59xiqs3-ocf-resource-agents.drv",
+    "homepage": "",
+    "license": "",
+    "name": "ocf-resource-agents",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
