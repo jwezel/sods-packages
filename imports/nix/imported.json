@@ -115499,17 +115499,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nova"
   },
+  "nova-filters": {
+    "attr": "nova-filters",
+    "module": "nix_nova_filters",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nova_filters"
+  },
+  "nova-password": {
+    "attr": "nova-password",
+    "module": "nix_nova_password",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nova_password"
+  },
+  "novalist": {
+    "attr": "novalist",
+    "module": "nix_novalist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_novalist"
+  },
+  "novelwriter": {
+    "attr": "novelwriter",
+    "module": "nix_novelwriter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_novelwriter"
+  },
+  "novnc": {
+    "attr": "novnc",
+    "module": "nix_novnc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_novnc"
+  },
+  "novops": {
+    "attr": "novops",
+    "module": "nix_novops",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_novops"
+  },
+  "noweb": {
+    "attr": "noweb",
+    "module": "nix_noweb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_noweb"
+  },
   "nox": {
-    "attr": "dependency:/nix/store/vf18dlkhay7cf0rh53kgkfr3rf9ppaig-python3.14-nox-2026.10.20.drv",
+    "attr": "nox",
     "module": "nix_nox",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nox"
   },
+  "noxdir": {
+    "attr": "noxdir",
+    "module": "nix_noxdir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_noxdir"
+  },
+  "np": {
+    "attr": "np",
+    "module": "nix_np",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_np"
+  },
+  "np2kai": {
+    "attr": "np2kai",
+    "module": "nix_np2kai",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_np2kai"
+  },
+  "npapi-sdk": {
+    "attr": "npapi_sdk",
+    "module": "nix_npapi_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_npapi_sdk"
+  },
+  "npb": {
+    "attr": "npb",
+    "module": "nix_npb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_npb"
+  },
+  "npc": {
+    "attr": "npc",
+    "module": "nix_npc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_npc"
+  },
+  "nph": {
+    "attr": "nph",
+    "module": "nix_nph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nph"
+  },
+  "npiet": {
+    "attr": "npiet",
+    "module": "nix_npiet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_npiet"
+  },
+  "npingler": {
+    "attr": "npingler",
+    "module": "nix_npingler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_npingler"
+  },
+  "npins": {
+    "attr": "npins",
+    "module": "nix_npins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_npins"
+  },
+  "npkill": {
+    "attr": "npkill",
+    "module": "nix_npkill",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_npkill"
+  },
+  "npm-check": {
+    "attr": "npm-check",
+    "module": "nix_npm_check",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_npm_check"
+  },
+  "npm-check-updates": {
+    "attr": "npm-check-updates",
+    "module": "nix_npm_check_updates",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_npm_check_updates"
+  },
+  "npm-groovy-lint": {
+    "attr": "npm-groovy-lint",
+    "module": "nix_npm_groovy_lint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_npm_groovy_lint"
+  },
   "npm-lockfile-fix": {
-    "attr": "dependency:/nix/store/px9wk85vgi2a20k9lw49h6i8s0pas221-npm-lockfile-fix-0.1.1.drv",
+    "attr": "npm-lockfile-fix",
     "module": "nix_npm_lockfile_fix",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_npm_lockfile_fix"
+  },
+  "npq": {
+    "attr": "npq",
+    "module": "nix_npq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_npq"
   },
   "npth": {
     "attr": "dependency:/nix/store/qc0pkw3qz3621l9gjikra7jvh6wam9y8-npth-1.8.drv",

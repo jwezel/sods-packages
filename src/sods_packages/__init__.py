@@ -18797,8 +18797,30 @@ from sods_packages.imported.nix_nottui_unix import nix_nottui_unix
 from sods_packages.imported.nix_notty_community import nix_notty_community
 from sods_packages.imported.nix_notus_scanner import nix_notus_scanner
 from sods_packages.imported.nix_nova import nix_nova
+from sods_packages.imported.nix_nova_filters import nix_nova_filters
+from sods_packages.imported.nix_nova_password import nix_nova_password
+from sods_packages.imported.nix_novalist import nix_novalist
+from sods_packages.imported.nix_novelwriter import nix_novelwriter
+from sods_packages.imported.nix_novnc import nix_novnc
+from sods_packages.imported.nix_novops import nix_novops
+from sods_packages.imported.nix_noweb import nix_noweb
 from sods_packages.imported.nix_nox import nix_nox
+from sods_packages.imported.nix_noxdir import nix_noxdir
+from sods_packages.imported.nix_np import nix_np
+from sods_packages.imported.nix_np2kai import nix_np2kai
+from sods_packages.imported.nix_npapi_sdk import nix_npapi_sdk
+from sods_packages.imported.nix_npb import nix_npb
+from sods_packages.imported.nix_npc import nix_npc
+from sods_packages.imported.nix_nph import nix_nph
+from sods_packages.imported.nix_npiet import nix_npiet
+from sods_packages.imported.nix_npingler import nix_npingler
+from sods_packages.imported.nix_npins import nix_npins
+from sods_packages.imported.nix_npkill import nix_npkill
+from sods_packages.imported.nix_npm_check import nix_npm_check
+from sods_packages.imported.nix_npm_check_updates import nix_npm_check_updates
+from sods_packages.imported.nix_npm_groovy_lint import nix_npm_groovy_lint
 from sods_packages.imported.nix_npm_lockfile_fix import nix_npm_lockfile_fix
+from sods_packages.imported.nix_npq import nix_npq
 from sods_packages.imported.nix_npth import nix_npth
 from sods_packages.imported.nix_nsgenbind import nix_nsgenbind
 from sods_packages.imported.nix_nspr import nix_nspr
@@ -40307,8 +40329,30 @@ PACKAGES: Map[str, Package] = Map([
   ('notty-community', nix_notty_community),
   ('notus-scanner', nix_notus_scanner),
   ('nova', nix_nova),
+  ('nova-filters', nix_nova_filters),
+  ('nova-password', nix_nova_password),
+  ('novalist', nix_novalist),
+  ('novelwriter', nix_novelwriter),
+  ('novnc', nix_novnc),
+  ('novops', nix_novops),
+  ('noweb', nix_noweb),
   ('nox', nix_nox),
+  ('noxdir', nix_noxdir),
+  ('np', nix_np),
+  ('np2kai', nix_np2kai),
+  ('npapi-sdk', nix_npapi_sdk),
+  ('npb', nix_npb),
+  ('npc', nix_npc),
+  ('nph', nix_nph),
+  ('npiet', nix_npiet),
+  ('npingler', nix_npingler),
+  ('npins', nix_npins),
+  ('npkill', nix_npkill),
+  ('npm-check', nix_npm_check),
+  ('npm-check-updates', nix_npm_check_updates),
+  ('npm-groovy-lint', nix_npm_groovy_lint),
   ('npm-lockfile-fix', nix_npm_lockfile_fix),
+  ('npq', nix_npq),
   ('npth', nix_npth),
   ('nsgenbind', nix_nsgenbind),
   ('nspr', nix_nspr),
