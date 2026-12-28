@@ -127560,11 +127560,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_penelope"
   },
+  "penguin-subtitle-player": {
+    "attr": "penguin-subtitle-player",
+    "module": "nix_penguin_subtitle_player",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_penguin_subtitle_player"
+  },
   "penlight": {
     "attr": "dependency:/nix/store/agns3ad25xrwkmg8nc40jlinzsci2gnj-luajit2.1-penlight-1.15.0-1.drv",
     "module": "nix_penlight",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_penlight"
+  },
+  "penna": {
+    "attr": "penna",
+    "module": "nix_penna",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_penna"
+  },
+  "penpot-desktop": {
+    "attr": "penpot-desktop",
+    "module": "nix_penpot_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_penpot_desktop"
+  },
+  "pentestgpt": {
+    "attr": "pentestgpt",
+    "module": "nix_pentestgpt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pentestgpt"
   },
   "pep440": {
     "attr": "dependency:/nix/store/knjc9260ahrh0499ypbygsk4rglvm3r2-python3.14-pep440-0.1.2.drv",
@@ -127578,8 +127602,100 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pep517"
   },
+  "peppercarrot-fonts": {
+    "attr": "peppercarrot-fonts",
+    "module": "nix_peppercarrot_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_peppercarrot_fonts"
+  },
+  "perccli": {
+    "attr": "perccli",
+    "module": "nix_perccli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perccli"
+  },
+  "percollate": {
+    "attr": "percollate",
+    "module": "nix_percollate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_percollate"
+  },
+  "percona-server": {
+    "aliases": [
+      "percona-server_8_4",
+      "percona-server_9_7"
+    ],
+    "attr": "percona-server",
+    "module": "nix_percona_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_percona_server"
+  },
+  "percona-xtrabackup": {
+    "aliases": [
+      "percona-xtrabackup_8_4",
+      "percona-xtrabackup_9_7"
+    ],
+    "attr": "percona-xtrabackup",
+    "module": "nix_percona_xtrabackup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_percona_xtrabackup"
+  },
+  "perf-linux": {
+    "attr": "perf",
+    "module": "nix_perf_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perf_linux"
+  },
+  "perf-tools": {
+    "attr": "perf-tools",
+    "module": "nix_perf_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perf_tools"
+  },
+  "perf_data_converter": {
+    "attr": "perf_data_converter",
+    "module": "nix_perf_data_converter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perf_data_converter"
+  },
+  "perfect-hash": {
+    "attr": "perfect-hash",
+    "module": "nix_perfect_hash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perfect_hash"
+  },
+  "perfect_dark": {
+    "attr": "perfect_dark",
+    "module": "nix_perfect_dark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perfect_dark"
+  },
+  "perfetto": {
+    "attr": "perfetto",
+    "module": "nix_perfetto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perfetto"
+  },
+  "perfetto-sdk": {
+    "attr": "perfetto-sdk",
+    "module": "nix_perfetto_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perfetto_sdk"
+  },
+  "performous": {
+    "attr": "performous",
+    "module": "nix_performous",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_performous"
+  },
+  "perkeep": {
+    "attr": "perkeep",
+    "module": "nix_perkeep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perkeep"
+  },
   "perl": {
-    "attr": "dependency:/nix/store/2b78idwp7jg6156v1q0h0imnn9di0wsy-perl-5.42.3.drv",
+    "attr": "perl",
     "module": "nix_perl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_perl"
@@ -127589,6 +127705,12 @@
     "module": "nix_perl_ldap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_perl_ldap"
+  },
+  "perl5.42.3-Percona-Toolkit-3.7.1-4": {
+    "attr": "percona-toolkit",
+    "module": "nix_perl5_42_3_Percona_Toolkit_3_7_1_4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perl5_42_3_Percona_Toolkit_3_7_1_4"
   },
   "persistent": {
     "attr": "dependency:/nix/store/l655xgkn1bx32h8ijivyvvnl6b9jkd3m-persistent-2.18.1.0.drv",
@@ -136805,6 +136927,12 @@
     "module": "nix_systemd_python",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_systemd_python"
+  },
+  "systemtap": {
+    "attr": "dependency:/nix/store/kyi10lr9ngcwqmp544izx4nvpw5l75ay-systemtap-5.5.drv",
+    "module": "nix_systemtap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_systemtap"
   },
   "t1utils": {
     "attr": "dependency:/nix/store/7w14y5n0h7l47vfylh57hq6s4sm3ylcy-t1utils-1.42.drv",

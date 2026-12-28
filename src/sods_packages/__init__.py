@@ -20757,11 +20757,30 @@ from sods_packages.imported.nix_pencil import nix_pencil
 from sods_packages.imported.nix_pencil2d import nix_pencil2d
 from sods_packages.imported.nix_pendulum import nix_pendulum
 from sods_packages.imported.nix_penelope import nix_penelope
+from sods_packages.imported.nix_penguin_subtitle_player import nix_penguin_subtitle_player
 from sods_packages.imported.nix_penlight import nix_penlight
+from sods_packages.imported.nix_penna import nix_penna
+from sods_packages.imported.nix_penpot_desktop import nix_penpot_desktop
+from sods_packages.imported.nix_pentestgpt import nix_pentestgpt
 from sods_packages.imported.nix_pep440 import nix_pep440
 from sods_packages.imported.nix_pep517 import nix_pep517
+from sods_packages.imported.nix_peppercarrot_fonts import nix_peppercarrot_fonts
+from sods_packages.imported.nix_perccli import nix_perccli
+from sods_packages.imported.nix_percollate import nix_percollate
+from sods_packages.imported.nix_percona_server import nix_percona_server
+from sods_packages.imported.nix_percona_xtrabackup import nix_percona_xtrabackup
+from sods_packages.imported.nix_perf_linux import nix_perf_linux
+from sods_packages.imported.nix_perf_tools import nix_perf_tools
+from sods_packages.imported.nix_perf_data_converter import nix_perf_data_converter
+from sods_packages.imported.nix_perfect_hash import nix_perfect_hash
+from sods_packages.imported.nix_perfect_dark import nix_perfect_dark
+from sods_packages.imported.nix_perfetto import nix_perfetto
+from sods_packages.imported.nix_perfetto_sdk import nix_perfetto_sdk
+from sods_packages.imported.nix_performous import nix_performous
+from sods_packages.imported.nix_perkeep import nix_perkeep
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_perl_ldap import nix_perl_ldap
+from sods_packages.imported.nix_perl5_42_3_Percona_Toolkit_3_7_1_4 import nix_perl5_42_3_Percona_Toolkit_3_7_1_4
 from sods_packages.imported.nix_persistent import nix_persistent
 from sods_packages.imported.nix_persistent_sqlite import nix_persistent_sqlite
 from sods_packages.imported.nix_persistent_template import nix_persistent_template
@@ -22294,6 +22313,7 @@ from sods_packages.imported.nix_systemd import nix_systemd
 from sods_packages.imported.nix_systemd_minimal import nix_systemd_minimal
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_systemd_python import nix_systemd_python
+from sods_packages.imported.nix_systemtap import nix_systemtap
 from sods_packages.imported.nix_t1utils import nix_t1utils
 from sods_packages.imported.nix_tablib import nix_tablib
 from sods_packages.imported.nix_tabular import nix_tabular
@@ -43939,11 +43959,30 @@ PACKAGES: Map[str, Package] = Map([
   ('pencil2d', nix_pencil2d),
   ('pendulum', nix_pendulum),
   ('penelope', nix_penelope),
+  ('penguin-subtitle-player', nix_penguin_subtitle_player),
   ('penlight', nix_penlight),
+  ('penna', nix_penna),
+  ('penpot-desktop', nix_penpot_desktop),
+  ('pentestgpt', nix_pentestgpt),
   ('pep440', nix_pep440),
   ('pep517', nix_pep517),
+  ('peppercarrot-fonts', nix_peppercarrot_fonts),
+  ('perccli', nix_perccli),
+  ('percollate', nix_percollate),
+  ('percona-server', nix_percona_server),
+  ('percona-xtrabackup', nix_percona_xtrabackup),
+  ('perf-linux', nix_perf_linux),
+  ('perf-tools', nix_perf_tools),
+  ('perf_data_converter', nix_perf_data_converter),
+  ('perfect-hash', nix_perfect_hash),
+  ('perfect_dark', nix_perfect_dark),
+  ('perfetto', nix_perfetto),
+  ('perfetto-sdk', nix_perfetto_sdk),
+  ('performous', nix_performous),
+  ('perkeep', nix_perkeep),
   ('perl', nix_perl),
   ('perl-ldap', nix_perl_ldap),
+  ('perl5.42.3-Percona-Toolkit-3.7.1-4', nix_perl5_42_3_Percona_Toolkit_3_7_1_4),
   ('persistent', nix_persistent),
   ('persistent-sqlite', nix_persistent_sqlite),
   ('persistent-template', nix_persistent_template),
@@ -45476,6 +45515,7 @@ PACKAGES: Map[str, Package] = Map([
   ('systemd-minimal', nix_systemd_minimal),
   ('systemd-minimal-libs', nix_systemd_minimal_libs),
   ('systemd-python', nix_systemd_python),
+  ('systemtap', nix_systemtap),
   ('t1utils', nix_t1utils),
   ('tablib', nix_tablib),
   ('tabular', nix_tabular),
