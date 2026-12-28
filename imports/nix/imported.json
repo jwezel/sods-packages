@@ -116794,6 +116794,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nlopt"
   },
+  "nls": {
+    "attr": "nls",
+    "module": "nix_nls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nls"
+  },
   "nltk": {
     "attr": "dependency:/nix/store/w22pzrlai7ba5xai9qwzj6myl2fljrfl-python3.14-nltk-3.10.3.drv",
     "module": "nix_nltk",

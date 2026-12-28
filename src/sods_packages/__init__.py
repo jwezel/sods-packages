@@ -19014,6 +19014,7 @@ from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
 from sods_packages.imported.nix_nlohmann_json_schema_validator import nix_nlohmann_json_schema_validator
 from sods_packages.imported.nix_nlojet import nix_nlojet
 from sods_packages.imported.nix_nlopt import nix_nlopt
+from sods_packages.imported.nix_nls import nix_nls
 from sods_packages.imported.nix_nltk import nix_nltk
 from sods_packages.imported.nix_nm_file_secret_agent import nix_nm_file_secret_agent
 from sods_packages.imported.nix_nmap import nix_nmap
@@ -41803,6 +41804,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nlohmann_json_schema_validator', nix_nlohmann_json_schema_validator),
   ('nlojet++', nix_nlojet),
   ('nlopt', nix_nlopt),
+  ('nls', nix_nls),
   ('nltk', nix_nltk),
   ('nm-file-secret-agent', nix_nm_file_secret_agent),
   ('nmap', nix_nmap),
