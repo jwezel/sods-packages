@@ -119255,6 +119255,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nxv"
   },
+  "nxwitness-client": {
+    "attr": "nxwitness-client",
+    "module": "nix_nxwitness_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nxwitness_client"
+  },
   "nyaa": {
     "attr": "nyaa",
     "module": "nix_nyaa",

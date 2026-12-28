@@ -19412,6 +19412,7 @@ from sods_packages.imported.nix_nxdumpclient import nix_nxdumpclient
 from sods_packages.imported.nix_nxengine_evo import nix_nxengine_evo
 from sods_packages.imported.nix_nxpmicro_mfgtools import nix_nxpmicro_mfgtools
 from sods_packages.imported.nix_nxv import nix_nxv
+from sods_packages.imported.nix_nxwitness_client import nix_nxwitness_client
 from sods_packages.imported.nix_nyaa import nix_nyaa
 from sods_packages.imported.nix_nyan import nix_nyan
 from sods_packages.imported.nix_nyancat import nix_nyancat
@@ -42716,6 +42717,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nxengine-evo', nix_nxengine_evo),
   ('nxpmicro-mfgtools', nix_nxpmicro_mfgtools),
   ('nxv', nix_nxv),
+  ('nxwitness-client', nix_nxwitness_client),
   ('nyaa', nix_nyaa),
   ('nyan', nix_nyan),
   ('nyancat', nix_nyancat),
