@@ -118033,6 +118033,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nrfconnect"
   },
+  "nrfconnect-bluetooth-low-energy": {
+    "attr": "nrfconnect-bluetooth-low-energy",
+    "module": "nix_nrfconnect_bluetooth_low_energy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nrfconnect_bluetooth_low_energy"
+  },
   "nrg2iso": {
     "attr": "nrg2iso",
     "module": "nix_nrg2iso",
