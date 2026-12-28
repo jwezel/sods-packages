@@ -20486,21 +20486,43 @@ from sods_packages.imported.nix_parinfer_rust import nix_parinfer_rust
 from sods_packages.imported.nix_parinfer_rust_emacs import nix_parinfer_rust_emacs
 from sods_packages.imported.nix_parla import nix_parla
 from sods_packages.imported.nix_parlatype import nix_parlatype
+from sods_packages.imported.nix_parlay import nix_parlay
+from sods_packages.imported.nix_parlov import nix_parlov
 from sods_packages.imported.nix_parmap import nix_parmap
+from sods_packages.imported.nix_parmetis import nix_parmetis
+from sods_packages.imported.nix_parmmg import nix_parmmg
+from sods_packages.imported.nix_parole import nix_parole
+from sods_packages.imported.nix_parpd import nix_parpd
+from sods_packages.imported.nix_parquet_tools import nix_parquet_tools
+from sods_packages.imported.nix_parrot import nix_parrot
 from sods_packages.imported.nix_parse import nix_parse
+from sods_packages.imported.nix_parse_cli_bin import nix_parse_cli_bin
 from sods_packages.imported.nix_parse_type import nix_parse_type
+from sods_packages.imported.nix_parseable import nix_parseable
+from sods_packages.imported.nix_parsec_bin import nix_parsec_bin
 from sods_packages.imported.nix_parsec_class import nix_parsec_class
+from sods_packages.imported.nix_parsedmarc import nix_parsedmarc
 from sods_packages.imported.nix_parsel import nix_parsel
 from sods_packages.imported.nix_parser_combinators import nix_parser_combinators
+from sods_packages.imported.nix_parsero import nix_parsero
 from sods_packages.imported.nix_parsers import nix_parsers
 from sods_packages.imported.nix_parsexp import nix_parsexp
 from sods_packages.imported.nix_parsexp_0_16_0 import nix_parsexp_0_16_0
+from sods_packages.imported.nix_parsify import nix_parsify
 from sods_packages.imported.nix_parso import nix_parso
 from sods_packages.imported.nix_parson import nix_parson
 from sods_packages.imported.nix_parsy import nix_parsy
+from sods_packages.imported.nix_parsync import nix_parsync
+from sods_packages.imported.nix_part_db import nix_part_db
+from sods_packages.imported.nix_partclone import nix_partclone
+from sods_packages.imported.nix_partclone_utils import nix_partclone_utils
 from sods_packages.imported.nix_partd import nix_partd
 from sods_packages.imported.nix_parted import nix_parted
+from sods_packages.imported.nix_particl_core import nix_particl_core
+from sods_packages.imported.nix_particle_cli import nix_particle_cli
+from sods_packages.imported.nix_partimage import nix_partimage
 from sods_packages.imported.nix_partio import nix_partio
+from sods_packages.imported.nix_paru import nix_paru
 from sods_packages.imported.nix_passt import nix_passt
 from sods_packages.imported.nix_paste import nix_paste
 from sods_packages.imported.nix_pastel import nix_pastel
@@ -43456,21 +43478,43 @@ PACKAGES: Map[str, Package] = Map([
   ('parinfer-rust-emacs', nix_parinfer_rust_emacs),
   ('parla', nix_parla),
   ('parlatype', nix_parlatype),
+  ('parlay', nix_parlay),
+  ('parlov', nix_parlov),
   ('parmap', nix_parmap),
+  ('parmetis', nix_parmetis),
+  ('parmmg', nix_parmmg),
+  ('parole', nix_parole),
+  ('parpd', nix_parpd),
+  ('parquet-tools', nix_parquet_tools),
+  ('parrot', nix_parrot),
   ('parse', nix_parse),
+  ('parse-cli-bin', nix_parse_cli_bin),
   ('parse-type', nix_parse_type),
+  ('parseable', nix_parseable),
+  ('parsec-bin', nix_parsec_bin),
   ('parsec-class', nix_parsec_class),
+  ('parsedmarc', nix_parsedmarc),
   ('parsel', nix_parsel),
   ('parser-combinators', nix_parser_combinators),
+  ('parsero', nix_parsero),
   ('parsers', nix_parsers),
   ('parsexp', nix_parsexp),
   ('parsexp-0.16.0', nix_parsexp_0_16_0),
+  ('parsify', nix_parsify),
   ('parso', nix_parso),
   ('parson', nix_parson),
   ('parsy', nix_parsy),
+  ('parsync', nix_parsync),
+  ('part-db', nix_part_db),
+  ('partclone', nix_partclone),
+  ('partclone-utils', nix_partclone_utils),
   ('partd', nix_partd),
   ('parted', nix_parted),
+  ('particl-core', nix_particl_core),
+  ('particle-cli', nix_particle_cli),
+  ('partimage', nix_partimage),
   ('partio', nix_partio),
+  ('paru', nix_paru),
   ('passt', nix_passt),
   ('paste', nix_paste),
   ('pastel', nix_pastel),
