@@ -17146,6 +17146,7 @@ from sods_packages.imported.nix_monadlist import nix_monadlist
 from sods_packages.imported.nix_monado import nix_monado
 from sods_packages.imported.nix_monado_vulkan_layers import nix_monado_vulkan_layers
 from sods_packages.imported.nix_monads_tf import nix_monads_tf
+from sods_packages.imported.nix_monaspace import nix_monaspace
 from sods_packages.imported.nix_monero_cli import nix_monero_cli
 from sods_packages.imported.nix_monero_gui import nix_monero_gui
 from sods_packages.imported.nix_monetdb import nix_monetdb
@@ -37210,6 +37211,7 @@ PACKAGES: Map[str, Package] = Map([
   ('monado', nix_monado),
   ('monado-vulkan-layers', nix_monado_vulkan_layers),
   ('monads-tf', nix_monads_tf),
+  ('monaspace', nix_monaspace),
   ('monero-cli', nix_monero_cli),
   ('monero-gui', nix_monero_gui),
   ('monetdb', nix_monetdb),

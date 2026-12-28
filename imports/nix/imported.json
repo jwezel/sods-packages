@@ -105393,6 +105393,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_monads_tf"
   },
+  "monaspace": {
+    "attr": "monaspace",
+    "module": "nix_monaspace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_monaspace"
+  },
   "monero-cli": {
     "attr": "monero-cli",
     "module": "nix_monero_cli",
