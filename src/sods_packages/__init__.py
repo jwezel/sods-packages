@@ -7591,6 +7591,7 @@ from sods_packages.imported.nix_curlpp import nix_curlpp
 from sods_packages.imported.nix_curly import nix_curly
 from sods_packages.imported.nix_curseofwar import nix_curseofwar
 from sods_packages.imported.nix_curseradio import nix_curseradio
+from sods_packages.imported.nix_curses import nix_curses
 from sods_packages.imported.nix_cursewords import nix_cursewords
 from sods_packages.imported.nix_cursor import nix_cursor
 from sods_packages.imported.nix_cursor_cli import nix_cursor_cli
@@ -12094,6 +12095,7 @@ from sods_packages.imported.nix_gsettings_qt import nix_gsettings_qt
 from sods_packages.imported.nix_gshhg_gmt import nix_gshhg_gmt
 from sods_packages.imported.nix_gsimplecal import nix_gsimplecal
 from sods_packages.imported.nix_gsl import nix_gsl
+from sods_packages.imported.nix_gsl_1_25_1 import nix_gsl_1_25_1
 from sods_packages.imported.nix_gsl_lite import nix_gsl_lite
 from sods_packages.imported.nix_gsm import nix_gsm
 from sods_packages.imported.nix_gsmartcontrol import nix_gsmartcontrol
@@ -19356,12 +19358,15 @@ from sods_packages.imported.nix_ocaml_top import nix_ocaml_top
 from sods_packages.imported.nix_ocaml_version import nix_ocaml_version
 from sods_packages.imported.nix_ocaml4_14_5_astring import nix_ocaml4_14_5_astring
 from sods_packages.imported.nix_ocaml4_14_5_bap import nix_ocaml4_14_5_bap
+from sods_packages.imported.nix_ocaml4_14_5_bos import nix_ocaml4_14_5_bos
 from sods_packages.imported.nix_ocaml4_14_5_camlidl import nix_ocaml4_14_5_camlidl
+from sods_packages.imported.nix_ocaml4_14_5_camlp5 import nix_ocaml4_14_5_camlp5
 from sods_packages.imported.nix_ocaml4_14_5_camlzip import nix_ocaml4_14_5_camlzip
 from sods_packages.imported.nix_ocaml4_14_5_erm_xml import nix_ocaml4_14_5_erm_xml
 from sods_packages.imported.nix_ocaml4_14_5_erm_xmpp import nix_ocaml4_14_5_erm_xmpp
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 from sods_packages.imported.nix_ocaml4_14_5_fmt import nix_ocaml4_14_5_fmt
+from sods_packages.imported.nix_ocaml4_14_5_fpath import nix_ocaml4_14_5_fpath
 from sods_packages.imported.nix_ocaml4_14_5_functory import nix_ocaml4_14_5_functory
 from sods_packages.imported.nix_ocaml4_14_5_lablgl import nix_ocaml4_14_5_lablgl
 from sods_packages.imported.nix_ocaml4_14_5_mlcuddidl import nix_ocaml4_14_5_mlcuddidl
@@ -19370,6 +19375,7 @@ from sods_packages.imported.nix_ocaml4_14_5_num import nix_ocaml4_14_5_num
 from sods_packages.imported.nix_ocaml4_14_5_ocamlbuild import nix_ocaml4_14_5_ocamlbuild
 from sods_packages.imported.nix_ocaml4_14_5_ounit import nix_ocaml4_14_5_ounit
 from sods_packages.imported.nix_ocaml4_14_5_ptime import nix_ocaml4_14_5_ptime
+from sods_packages.imported.nix_ocaml4_14_5_rresult import nix_ocaml4_14_5_rresult
 from sods_packages.imported.nix_ocaml4_14_5_topkg import nix_ocaml4_14_5_topkg
 from sods_packages.imported.nix_ocaml4_14_5_tsdl import nix_ocaml4_14_5_tsdl
 from sods_packages.imported.nix_ocaml4_14_5_uchar import nix_ocaml4_14_5_uchar
@@ -19711,6 +19717,7 @@ from sods_packages.imported.nix_openbsm import nix_openbsm
 from sods_packages.imported.nix_opencamlib import nix_opencamlib
 from sods_packages.imported.nix_opencascade_occt import nix_opencascade_occt
 from sods_packages.imported.nix_opencascade_occt_7_6_2 import nix_opencascade_occt_7_6_2
+from sods_packages.imported.nix_opencascade_occt_8_0_1 import nix_opencascade_occt_8_0_1
 from sods_packages.imported.nix_opencbm import nix_opencbm
 from sods_packages.imported.nix_opencc import nix_opencc
 from sods_packages.imported.nix_opence_unwrapped import nix_opence_unwrapped
@@ -20034,14 +20041,36 @@ from sods_packages.imported.nix_orbuculum import nix_orbuculum
 from sods_packages.imported.nix_orbvis import nix_orbvis
 from sods_packages.imported.nix_orc import nix_orc
 from sods_packages.imported.nix_orca import nix_orca
+from sods_packages.imported.nix_orca_c import nix_orca_c
+from sods_packages.imported.nix_orca_slicer import nix_orca_slicer
+from sods_packages.imported.nix_orca_slicer_slvs import nix_orca_slicer_slvs
 from sods_packages.imported.nix_orcania import nix_orcania
+from sods_packages.imported.nix_orchard import nix_orchard
+from sods_packages.imported.nix_orchis_theme import nix_orchis_theme
+from sods_packages.imported.nix_ord import nix_ord
 from sods_packages.imported.nix_ordered_containers import nix_ordered_containers
 from sods_packages.imported.nix_ordered_set import nix_ordered_set
 from sods_packages.imported.nix_orderedmultidict import nix_orderedmultidict
 from sods_packages.imported.nix_ordering import nix_ordering
+from sods_packages.imported.nix_oreo_cursors_plus import nix_oreo_cursors_plus
+from sods_packages.imported.nix_org_freedesktop_filemanager1_common import nix_org_freedesktop_filemanager1_common
+from sods_packages.imported.nix_org_stats import nix_org_stats
+from sods_packages.imported.nix_organicmaps import nix_organicmaps
+from sods_packages.imported.nix_orioledb_postgres_and_plugins import nix_orioledb_postgres_and_plugins
 from sods_packages.imported.nix_orjson import nix_orjson
+from sods_packages.imported.nix_ormolu import nix_ormolu
 from sods_packages.imported.nix_ormsgpack import nix_ormsgpack
+from sods_packages.imported.nix_orocos_kdl import nix_orocos_kdl
+from sods_packages.imported.nix_orpie import nix_orpie
+from sods_packages.imported.nix_orthanc import nix_orthanc
+from sods_packages.imported.nix_orthanc_framework import nix_orthanc_framework
+from sods_packages.imported.nix_orthanc_plugin_dicomweb import nix_orthanc_plugin_dicomweb
+from sods_packages.imported.nix_orthorobot import nix_orthorobot
+from sods_packages.imported.nix_ortie import nix_ortie
 from sods_packages.imported.nix_ortp import nix_ortp
+from sods_packages.imported.nix_ory import nix_ory
+from sods_packages.imported.nix_orz import nix_orz
+from sods_packages.imported.nix_os_agent import nix_os_agent
 from sods_packages.imported.nix_oseq import nix_oseq
 from sods_packages.imported.nix_osi import nix_osi
 from sods_packages.imported.nix_osm_gps_map import nix_osm_gps_map
@@ -21676,6 +21705,7 @@ from sods_packages.imported.nix_tagsoup import nix_tagsoup
 from sods_packages.imported.nix_tailwindcss_4 import nix_tailwindcss_4
 from sods_packages.imported.nix_taktuk import nix_taktuk
 from sods_packages.imported.nix_talloc import nix_talloc
+from sods_packages.imported.nix_talos import nix_talos
 from sods_packages.imported.nix_tar_unix import nix_tar_unix
 from sods_packages.imported.nix_taskflow import nix_taskflow
 from sods_packages.imported.nix_tasty import nix_tasty
@@ -22282,6 +22312,7 @@ from sods_packages.imported.nix_wt import nix_wt
 from sods_packages.imported.nix_wtf8 import nix_wtf8
 from sods_packages.imported.nix_wuffs import nix_wuffs
 from sods_packages.imported.nix_wuss import nix_wuss
+from sods_packages.imported.nix_wxinspector import nix_wxinspector
 from sods_packages.imported.nix_wxpython import nix_wxpython
 from sods_packages.imported.nix_wxpython_4_2_5 import nix_wxpython_4_2_5
 from sods_packages.imported.nix_wxsqlite3 import nix_wxsqlite3
@@ -30133,6 +30164,7 @@ PACKAGES: Map[str, Package] = Map([
   ('curly', nix_curly),
   ('curseofwar', nix_curseofwar),
   ('curseradio', nix_curseradio),
+  ('curses', nix_curses),
   ('cursewords', nix_cursewords),
   ('cursor', nix_cursor),
   ('cursor-cli', nix_cursor_cli),
@@ -34636,6 +34668,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gshhg-gmt', nix_gshhg_gmt),
   ('gsimplecal', nix_gsimplecal),
   ('gsl', nix_gsl),
+  ('gsl-1.25.1', nix_gsl_1_25_1),
   ('gsl-lite', nix_gsl_lite),
   ('gsm', nix_gsm),
   ('gsmartcontrol', nix_gsmartcontrol),
@@ -41898,12 +41931,15 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml-version', nix_ocaml_version),
   ('ocaml4.14.5-astring', nix_ocaml4_14_5_astring),
   ('ocaml4.14.5-bap', nix_ocaml4_14_5_bap),
+  ('ocaml4.14.5-bos', nix_ocaml4_14_5_bos),
   ('ocaml4.14.5-camlidl', nix_ocaml4_14_5_camlidl),
+  ('ocaml4.14.5-camlp5', nix_ocaml4_14_5_camlp5),
   ('ocaml4.14.5-camlzip', nix_ocaml4_14_5_camlzip),
   ('ocaml4.14.5-erm_xml', nix_ocaml4_14_5_erm_xml),
   ('ocaml4.14.5-erm_xmpp', nix_ocaml4_14_5_erm_xmpp),
   ('ocaml4.14.5-findlib', nix_ocaml4_14_5_findlib),
   ('ocaml4.14.5-fmt', nix_ocaml4_14_5_fmt),
+  ('ocaml4.14.5-fpath', nix_ocaml4_14_5_fpath),
   ('ocaml4.14.5-functory', nix_ocaml4_14_5_functory),
   ('ocaml4.14.5-lablgl', nix_ocaml4_14_5_lablgl),
   ('ocaml4.14.5-mlcuddidl', nix_ocaml4_14_5_mlcuddidl),
@@ -41912,6 +41948,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml4.14.5-ocamlbuild', nix_ocaml4_14_5_ocamlbuild),
   ('ocaml4.14.5-ounit', nix_ocaml4_14_5_ounit),
   ('ocaml4.14.5-ptime', nix_ocaml4_14_5_ptime),
+  ('ocaml4.14.5-rresult', nix_ocaml4_14_5_rresult),
   ('ocaml4.14.5-topkg', nix_ocaml4_14_5_topkg),
   ('ocaml4.14.5-tsdl', nix_ocaml4_14_5_tsdl),
   ('ocaml4.14.5-uchar', nix_ocaml4_14_5_uchar),
@@ -42253,6 +42290,7 @@ PACKAGES: Map[str, Package] = Map([
   ('opencamlib', nix_opencamlib),
   ('opencascade-occt', nix_opencascade_occt),
   ('opencascade-occt-7.6.2', nix_opencascade_occt_7_6_2),
+  ('opencascade-occt-8.0.1', nix_opencascade_occt_8_0_1),
   ('opencbm', nix_opencbm),
   ('opencc', nix_opencc),
   ('opence-unwrapped', nix_opence_unwrapped),
@@ -42576,14 +42614,36 @@ PACKAGES: Map[str, Package] = Map([
   ('orbvis', nix_orbvis),
   ('orc', nix_orc),
   ('orca', nix_orca),
+  ('orca-c', nix_orca_c),
+  ('orca-slicer', nix_orca_slicer),
+  ('orca-slicer-slvs', nix_orca_slicer_slvs),
   ('orcania', nix_orcania),
+  ('orchard', nix_orchard),
+  ('orchis-theme', nix_orchis_theme),
+  ('ord', nix_ord),
   ('ordered-containers', nix_ordered_containers),
   ('ordered-set', nix_ordered_set),
   ('orderedmultidict', nix_orderedmultidict),
   ('ordering', nix_ordering),
+  ('oreo-cursors-plus', nix_oreo_cursors_plus),
+  ('org-freedesktop-filemanager1-common', nix_org_freedesktop_filemanager1_common),
+  ('org-stats', nix_org_stats),
+  ('organicmaps', nix_organicmaps),
+  ('orioledb-postgres-and-plugins', nix_orioledb_postgres_and_plugins),
   ('orjson', nix_orjson),
+  ('ormolu', nix_ormolu),
   ('ormsgpack', nix_ormsgpack),
+  ('orocos-kdl', nix_orocos_kdl),
+  ('orpie', nix_orpie),
+  ('orthanc', nix_orthanc),
+  ('orthanc-framework', nix_orthanc_framework),
+  ('orthanc-plugin-dicomweb', nix_orthanc_plugin_dicomweb),
+  ('orthorobot', nix_orthorobot),
+  ('ortie', nix_ortie),
   ('ortp', nix_ortp),
+  ('ory', nix_ory),
+  ('orz', nix_orz),
+  ('os-agent', nix_os_agent),
   ('oseq', nix_oseq),
   ('osi', nix_osi),
   ('osm-gps-map', nix_osm_gps_map),
@@ -44218,6 +44278,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tailwindcss_4', nix_tailwindcss_4),
   ('taktuk', nix_taktuk),
   ('talloc', nix_talloc),
+  ('talos', nix_talos),
   ('tar-unix', nix_tar_unix),
   ('taskflow', nix_taskflow),
   ('tasty', nix_tasty),
@@ -44824,6 +44885,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wtf8', nix_wtf8),
   ('wuffs', nix_wuffs),
   ('wuss', nix_wuss),
+  ('wxinspector', nix_wxinspector),
   ('wxpython', nix_wxpython),
   ('wxpython-4.2.5', nix_wxpython_4_2_5),
   ('wxsqlite3', nix_wxsqlite3),
