@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "nix-required-mounts",
   "error": "nix-required-mounts: missing source metadata",
+  "last_triage_at": "2026-12-28T11:07:50Z",
+  "last_triage_error": "nix-required-mounts source is an in-tree nixpkgs directory (lib.sourceByRegex ./. in pkgs/by-name/ni/nix-required-mounts), not a fetchable upstream URL",
   "metadata": {
     "attr": "nix-required-mounts",
     "availableOnHost": true,
@@ -4299,5 +4302,5 @@
     "version": "0.0.1"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "source-unavailable"
 }
