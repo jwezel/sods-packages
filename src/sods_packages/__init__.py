@@ -19765,11 +19765,25 @@ from sods_packages.imported.nix_opensmtpd_table_socketmap import nix_opensmtpd_t
 from sods_packages.imported.nix_opensmtpd_table_sqlite import nix_opensmtpd_table_sqlite
 from sods_packages.imported.nix_opensnitch import nix_opensnitch
 from sods_packages.imported.nix_opensnitch_ui import nix_opensnitch_ui
+from sods_packages.imported.nix_opensoldat import nix_opensoldat
+from sods_packages.imported.nix_opensoundmeter import nix_opensoundmeter
 from sods_packages.imported.nix_opensp import nix_opensp
+from sods_packages.imported.nix_openspades import nix_openspades
+from sods_packages.imported.nix_openspec import nix_openspec
+from sods_packages.imported.nix_openspecfun import nix_openspecfun
+from sods_packages.imported.nix_openspeedrun import nix_openspeedrun
+from sods_packages.imported.nix_openspin import nix_openspin
+from sods_packages.imported.nix_opensplat import nix_opensplat
+from sods_packages.imported.nix_opensrc import nix_opensrc
 from sods_packages.imported.nix_openssh import nix_openssh
+from sods_packages.imported.nix_openssh_askpass import nix_openssh_askpass
+from sods_packages.imported.nix_openssh_test import nix_openssh_test
+from sods_packages.imported.nix_openssh_with_gssapi import nix_openssh_with_gssapi
+from sods_packages.imported.nix_openssh_with_hpn import nix_openssh_with_hpn
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_openssl_4_1_1 import nix_openssl_4_1_1
 from sods_packages.imported.nix_openssl_gclient import nix_openssl_gclient
+from sods_packages.imported.nix_openstack_rs import nix_openstack_rs
 from sods_packages.imported.nix_openstep_plist import nix_openstep_plist
 from sods_packages.imported.nix_opensubdiv import nix_opensubdiv
 from sods_packages.imported.nix_opentelemetry_api import nix_opentelemetry_api
@@ -20515,6 +20529,7 @@ from sods_packages.imported.nix_python_musicpd import nix_python_musicpd
 from sods_packages.imported.nix_python_neutronclient import nix_python_neutronclient
 from sods_packages.imported.nix_python_nmap import nix_python_nmap
 from sods_packages.imported.nix_python_olm import nix_python_olm
+from sods_packages.imported.nix_python_openstackclient import nix_python_openstackclient
 from sods_packages.imported.nix_python_pam import nix_python_pam
 from sods_packages.imported.nix_python_pkcs11 import nix_python_pkcs11
 from sods_packages.imported.nix_python_poppler_qt5 import nix_python_poppler_qt5
@@ -21186,6 +21201,7 @@ from sods_packages.imported.nix_socks import nix_socks
 from sods_packages.imported.nix_socksio import nix_socksio
 from sods_packages.imported.nix_soco import nix_soco
 from sods_packages.imported.nix_sofia_sip import nix_sofia_sip
+from sods_packages.imported.nix_softhsm import nix_softhsm
 from sods_packages.imported.nix_soil import nix_soil
 from sods_packages.imported.nix_sol2 import nix_sol2
 from sods_packages.imported.nix_solaar import nix_solaar
@@ -42062,11 +42078,25 @@ PACKAGES: Map[str, Package] = Map([
   ('opensmtpd-table-sqlite', nix_opensmtpd_table_sqlite),
   ('opensnitch', nix_opensnitch),
   ('opensnitch-ui', nix_opensnitch_ui),
+  ('opensoldat', nix_opensoldat),
+  ('opensoundmeter', nix_opensoundmeter),
   ('opensp', nix_opensp),
+  ('openspades', nix_openspades),
+  ('openspec', nix_openspec),
+  ('openspecfun', nix_openspecfun),
+  ('openspeedrun', nix_openspeedrun),
+  ('openspin', nix_openspin),
+  ('opensplat', nix_opensplat),
+  ('opensrc', nix_opensrc),
   ('openssh', nix_openssh),
+  ('openssh-askpass', nix_openssh_askpass),
+  ('openssh-test', nix_openssh_test),
+  ('openssh-with-gssapi', nix_openssh_with_gssapi),
+  ('openssh-with-hpn', nix_openssh_with_hpn),
   ('openssl', nix_openssl),
   ('openssl-4.1.1', nix_openssl_4_1_1),
   ('openssl-gclient', nix_openssl_gclient),
+  ('openstack-rs', nix_openstack_rs),
   ('openstep-plist', nix_openstep_plist),
   ('opensubdiv', nix_opensubdiv),
   ('opentelemetry-api', nix_opentelemetry_api),
@@ -42812,6 +42842,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-neutronclient', nix_python_neutronclient),
   ('python-nmap', nix_python_nmap),
   ('python-olm', nix_python_olm),
+  ('python-openstackclient', nix_python_openstackclient),
   ('python-pam', nix_python_pam),
   ('python-pkcs11', nix_python_pkcs11),
   ('python-poppler-qt5', nix_python_poppler_qt5),
@@ -43483,6 +43514,7 @@ PACKAGES: Map[str, Package] = Map([
   ('socksio', nix_socksio),
   ('soco', nix_soco),
   ('sofia-sip', nix_sofia_sip),
+  ('softhsm', nix_softhsm),
   ('soil', nix_soil),
   ('sol2', nix_sol2),
   ('solaar', nix_solaar),

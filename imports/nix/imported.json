@@ -121477,20 +121477,112 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opensnitch_ui"
   },
+  "opensoldat": {
+    "attr": "opensoldat",
+    "module": "nix_opensoldat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensoldat"
+  },
+  "opensoundmeter": {
+    "attr": "opensoundmeter",
+    "module": "nix_opensoundmeter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensoundmeter"
+  },
   "opensp": {
-    "attr": "dependency:/nix/store/sr2rww7071mjbd9hqr6y32hhlrhfasgp-opensp-1.5.2.drv",
+    "attr": "opensp",
     "module": "nix_opensp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opensp"
   },
+  "openspades": {
+    "attr": "openspades",
+    "module": "nix_openspades",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openspades"
+  },
+  "openspec": {
+    "attr": "openspec",
+    "module": "nix_openspec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openspec"
+  },
+  "openspecfun": {
+    "attr": "openspecfun",
+    "module": "nix_openspecfun",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openspecfun"
+  },
+  "openspeedrun": {
+    "attr": "openspeedrun",
+    "module": "nix_openspeedrun",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openspeedrun"
+  },
+  "openspin": {
+    "attr": "openspin",
+    "module": "nix_openspin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openspin"
+  },
+  "opensplat": {
+    "aliases": [
+      "opensplatWithCuda",
+      "opensplatWithRocm"
+    ],
+    "attr": "opensplat",
+    "module": "nix_opensplat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensplat"
+  },
+  "opensrc": {
+    "attr": "opensrc",
+    "module": "nix_opensrc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opensrc"
+  },
   "openssh": {
-    "attr": "dependency:/nix/store/d7kd5rf1bxwv3l0hbkqsyn9882v8ka62-openssh-10.6p2.drv",
+    "aliases": [
+      "opensshWithKerberos"
+    ],
+    "attr": "openssh",
     "module": "nix_openssh",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openssh"
   },
+  "openssh-askpass": {
+    "attr": "openssh-askpass",
+    "module": "nix_openssh_askpass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openssh_askpass"
+  },
+  "openssh-test": {
+    "attr": "opensshTest",
+    "module": "nix_openssh_test",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openssh_test"
+  },
+  "openssh-with-gssapi": {
+    "attr": "openssh_gssapi",
+    "module": "nix_openssh_with_gssapi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openssh_with_gssapi"
+  },
+  "openssh-with-hpn": {
+    "aliases": [
+      "openssh_hpnWithKerberos"
+    ],
+    "attr": "openssh_hpn",
+    "module": "nix_openssh_with_hpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openssh_with_hpn"
+  },
   "openssl": {
-    "attr": "dependency:/nix/store/qwazf7d3fkrhm7j25av36mi00ad95dd6-openssl-3.5.9.drv",
+    "aliases": [
+      "openssl_3_5",
+      "openssl_4_1"
+    ],
+    "attr": "openssl",
     "module": "nix_openssl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openssl"
@@ -121506,6 +121598,12 @@
     "module": "nix_openssl_gclient",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openssl_gclient"
+  },
+  "openstack-rs": {
+    "attr": "openstack-rs",
+    "module": "nix_openstack_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openstack_rs"
   },
   "openstep-plist": {
     "attr": "dependency:/nix/store/arkz5c719644325jw63bg9by94b30svx-python3.14-openstep-plist-0.5.2.drv",
@@ -125989,6 +126087,15 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_olm"
   },
+  "python-openstackclient": {
+    "aliases": [
+      "openstackclient-full"
+    ],
+    "attr": "openstackclient",
+    "module": "nix_python_openstackclient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_openstackclient"
+  },
   "python-pam": {
     "attr": "dependency:/nix/store/4gvnmx4c3hhnyf3k79adafbqma0l8nq4-python3.14-python-pam-2.0.2.drv",
     "module": "nix_python_pam",
@@ -130026,6 +130133,12 @@
     "module": "nix_sofia_sip",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sofia_sip"
+  },
+  "softhsm": {
+    "attr": "dependency:/nix/store/1b851pn6cmxkgi6fw72y65i04629zmvf-softhsm-2.7.0.drv",
+    "module": "nix_softhsm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_softhsm"
   },
   "soil": {
     "attr": "dependency:/nix/store/wjpqxzs327zzmx1w99mmmgsvfskygsss-soil-unstable-2020-01-04.drv",
