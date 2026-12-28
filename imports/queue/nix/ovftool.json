@@ -1,7 +1,10 @@
 {
+  "attempts": 1,
   "attr": "ovftool",
   "error": "nix eval failed for ovftool: unpacking 'github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6' into the Git cache...\nerror:\n       \u2026 while evaluating attribute 'attr'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:619:7:\n          618|     {\n          619|       attr = effective.pname or effective.name or \"\";\n             |       ^\n          620|       name = effective.name or \"\";\n\n       \u2026 while evaluating a branch condition\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:387:9:\n          386|       effective =\n          387|         if hasFetchableSource direct then direct\n             |         ^\n          388|         else if sibling == null then direct\n\n       (stack trace truncated; use '--show-trace' to show the full, detailed trace)\n\n       error: See the following URL for terms of using this software:\n       https://developer.broadcom.com/tools/open-virtualization-format-ovf-tool/latest\n\n       Use `ovftool.override { acceptBroadcomEula = true; }` if you accept Broadcom's terms\n       and would like to use this package.",
+  "last_triage_at": "2026-12-28T20:59:16Z",
+  "last_triage_error": "ovftool is an unfree proprietary binary that requires explicitly accepting Broadcom's EULA via ovftool.override { acceptBroadcomEula = true; } (nix evaluation throws otherwise), and its source is a custom fetchFromBroadcom JSON-API download (artifact 29848) returning a time-limited signed URL rather than a static fetchable URL; SODS cannot represent that custom/EULA-gated fetch, and the recipe also relies on autoPatchelfHook and multiple C++ library overrides.",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
