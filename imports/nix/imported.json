@@ -136151,11 +136151,110 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protoscan"
   },
+  "protoscope": {
+    "attr": "protoscope",
+    "module": "nix_protoscope",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoscope"
+  },
+  "prototext": {
+    "attr": "prototext",
+    "module": "nix_prototext",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prototext"
+  },
+  "prototype": {
+    "attr": "prototypejs",
+    "module": "nix_prototype",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prototype"
+  },
+  "protox": {
+    "attr": "protox",
+    "module": "nix_protox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protox"
+  },
   "protozero": {
-    "attr": "dependency:/nix/store/y4lk2cw89912j3sxyn3mbfh04xcp47g9-protozero-1.8.2.drv",
+    "attr": "protozero",
     "module": "nix_protozero",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protozero"
+  },
+  "prover9": {
+    "attr": "prover9",
+    "module": "nix_prover9",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prover9"
+  },
+  "proverif": {
+    "aliases": [
+      "proverifWithGui"
+    ],
+    "attr": "proverif",
+    "module": "nix_proverif",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proverif"
+  },
+  "prow": {
+    "attr": "prow",
+    "module": "nix_prow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prow"
+  },
+  "prowler": {
+    "attr": "prowler",
+    "module": "nix_prowler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prowler"
+  },
+  "prox": {
+    "attr": "prox",
+    "module": "nix_prox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prox"
+  },
+  "proxelar": {
+    "attr": "proxelar",
+    "module": "nix_proxelar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proxelar"
+  },
+  "proxify": {
+    "attr": "proxify",
+    "module": "nix_proxify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proxify"
+  },
+  "proximity-sort": {
+    "attr": "proximity-sort",
+    "module": "nix_proximity_sort",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proximity_sort"
+  },
+  "proxmark3": {
+    "attr": "proxmark3",
+    "module": "nix_proxmark3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proxmark3"
+  },
+  "proxmove": {
+    "attr": "proxmove",
+    "module": "nix_proxmove",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proxmove"
+  },
+  "proxmox-auto-install-assistant": {
+    "attr": "proxmox-auto-install-assistant",
+    "module": "nix_proxmox_auto_install_assistant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proxmox_auto_install_assistant"
+  },
+  "proxmox-backup-client": {
+    "attr": "proxmox-backup-client",
+    "module": "nix_proxmox_backup_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proxmox_backup_client"
   },
   "proxmoxer": {
     "attr": "dependency:/nix/store/dsv5q4wphqsl8g9qa4ic9lbs9w1grgzw-python3.14-proxmoxer-2.3.0.drv",
@@ -136164,7 +136263,7 @@
     "variable": "nix_proxmoxer"
   },
   "proxsuite": {
-    "attr": "dependency:/nix/store/5dr5i2aj9576xn7xl892a18j2kdaw5hy-proxsuite-0.8.2.drv",
+    "attr": "proxsuite",
     "module": "nix_proxsuite",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_proxsuite"
@@ -136174,6 +136273,36 @@
     "module": "nix_proxy_py",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_proxy_py"
+  },
+  "proxyauth": {
+    "attr": "proxyauth",
+    "module": "nix_proxyauth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proxyauth"
+  },
+  "proxychains": {
+    "attr": "proxychains",
+    "module": "nix_proxychains",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proxychains"
+  },
+  "proxychains-ng": {
+    "attr": "proxychains-ng",
+    "module": "nix_proxychains_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proxychains_ng"
+  },
+  "proxyman": {
+    "attr": "proxyman",
+    "module": "nix_proxyman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proxyman"
+  },
+  "proxypin": {
+    "attr": "proxypin",
+    "module": "nix_proxypin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proxypin"
   },
   "prrte": {
     "attr": "dependency:/nix/store/27sark37dblrw73kwms4gkz50b3cgdgb-prrte-4.1.0.drv",
@@ -147418,6 +147547,12 @@
     "module": "nix_wheezy_template",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wheezy_template"
+  },
+  "whereami": {
+    "attr": "dependency:/nix/store/5hwv3nqxnysgkmwhagh5da8smxb1xblp-whereami-0-unstable-2022-02-18.drv",
+    "module": "nix_whereami",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_whereami"
   },
   "wherefrom-compat": {
     "attr": "dependency:/nix/store/bvpq5ivsrpnfisb3dn0929arbhd17pc6-wherefrom-compat-0.2.0.0.drv",

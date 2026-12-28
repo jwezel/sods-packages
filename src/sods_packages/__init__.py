@@ -22163,10 +22163,31 @@ from sods_packages.imported.nix_protonup_qt import nix_protonup_qt
 from sods_packages.imported.nix_protonup_rs import nix_protonup_rs
 from sods_packages.imported.nix_protorpc import nix_protorpc
 from sods_packages.imported.nix_protoscan import nix_protoscan
+from sods_packages.imported.nix_protoscope import nix_protoscope
+from sods_packages.imported.nix_prototext import nix_prototext
+from sods_packages.imported.nix_prototype import nix_prototype
+from sods_packages.imported.nix_protox import nix_protox
 from sods_packages.imported.nix_protozero import nix_protozero
+from sods_packages.imported.nix_prover9 import nix_prover9
+from sods_packages.imported.nix_proverif import nix_proverif
+from sods_packages.imported.nix_prow import nix_prow
+from sods_packages.imported.nix_prowler import nix_prowler
+from sods_packages.imported.nix_prox import nix_prox
+from sods_packages.imported.nix_proxelar import nix_proxelar
+from sods_packages.imported.nix_proxify import nix_proxify
+from sods_packages.imported.nix_proximity_sort import nix_proximity_sort
+from sods_packages.imported.nix_proxmark3 import nix_proxmark3
+from sods_packages.imported.nix_proxmove import nix_proxmove
+from sods_packages.imported.nix_proxmox_auto_install_assistant import nix_proxmox_auto_install_assistant
+from sods_packages.imported.nix_proxmox_backup_client import nix_proxmox_backup_client
 from sods_packages.imported.nix_proxmoxer import nix_proxmoxer
 from sods_packages.imported.nix_proxsuite import nix_proxsuite
 from sods_packages.imported.nix_proxy_py import nix_proxy_py
+from sods_packages.imported.nix_proxyauth import nix_proxyauth
+from sods_packages.imported.nix_proxychains import nix_proxychains
+from sods_packages.imported.nix_proxychains_ng import nix_proxychains_ng
+from sods_packages.imported.nix_proxyman import nix_proxyman
+from sods_packages.imported.nix_proxypin import nix_proxypin
 from sods_packages.imported.nix_prrte import nix_prrte
 from sods_packages.imported.nix_psautohint import nix_psautohint
 from sods_packages.imported.nix_pslib import nix_pslib
@@ -24033,6 +24054,7 @@ from sods_packages.imported.nix_werkzeug import nix_werkzeug
 from sods_packages.imported.nix_wget import nix_wget
 from sods_packages.imported.nix_wheel import nix_wheel
 from sods_packages.imported.nix_wheezy_template import nix_wheezy_template
+from sods_packages.imported.nix_whereami import nix_whereami
 from sods_packages.imported.nix_wherefrom_compat import nix_wherefrom_compat
 from sods_packages.imported.nix_whisper_cpp import nix_whisper_cpp
 from sods_packages.imported.nix_whitenoise import nix_whitenoise
@@ -46509,10 +46531,31 @@ PACKAGES: Map[str, Package] = Map([
   ('protonup-rs', nix_protonup_rs),
   ('protorpc', nix_protorpc),
   ('protoscan', nix_protoscan),
+  ('protoscope', nix_protoscope),
+  ('prototext', nix_prototext),
+  ('prototype', nix_prototype),
+  ('protox', nix_protox),
   ('protozero', nix_protozero),
+  ('prover9', nix_prover9),
+  ('proverif', nix_proverif),
+  ('prow', nix_prow),
+  ('prowler', nix_prowler),
+  ('prox', nix_prox),
+  ('proxelar', nix_proxelar),
+  ('proxify', nix_proxify),
+  ('proximity-sort', nix_proximity_sort),
+  ('proxmark3', nix_proxmark3),
+  ('proxmove', nix_proxmove),
+  ('proxmox-auto-install-assistant', nix_proxmox_auto_install_assistant),
+  ('proxmox-backup-client', nix_proxmox_backup_client),
   ('proxmoxer', nix_proxmoxer),
   ('proxsuite', nix_proxsuite),
   ('proxy-py', nix_proxy_py),
+  ('proxyauth', nix_proxyauth),
+  ('proxychains', nix_proxychains),
+  ('proxychains-ng', nix_proxychains_ng),
+  ('proxyman', nix_proxyman),
+  ('proxypin', nix_proxypin),
   ('prrte', nix_prrte),
   ('psautohint', nix_psautohint),
   ('pslib', nix_pslib),
@@ -48379,6 +48422,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wget', nix_wget),
   ('wheel', nix_wheel),
   ('wheezy.template', nix_wheezy_template),
+  ('whereami', nix_whereami),
   ('wherefrom-compat', nix_wherefrom_compat),
   ('whisper-cpp', nix_whisper_cpp),
   ('whitenoise', nix_whitenoise),
