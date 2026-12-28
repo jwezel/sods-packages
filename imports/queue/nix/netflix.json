@@ -1,0 +1,59 @@
+{
+  "attr": "netflix",
+  "error": "netflix-via-google-chrome: missing source metadata",
+  "metadata": {
+    "attr": "netflix-via-google-chrome",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/pb2nxgnpgb7falapdrdp3d8nj4byqbvr-netflix-via-google-chrome.drv": {
+        "attr": "netflix-via-google-chrome",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Open Netflix in Google Chrome app mode",
+        "doCheck": false,
+        "drvPath": "/nix/store/pb2nxgnpgb7falapdrdp3d8nj4byqbvr-netflix-via-google-chrome.drv",
+        "homepage": "https://www.google.com/chrome/browser/",
+        "license": "",
+        "name": "netflix-via-google-chrome",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "aarch64-darwin",
+          "aarch64-linux",
+          "x86_64-linux"
+        ],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "Open Netflix in Google Chrome app mode",
+    "doCheck": false,
+    "drvPath": "/nix/store/pb2nxgnpgb7falapdrdp3d8nj4byqbvr-netflix-via-google-chrome.drv",
+    "homepage": "https://www.google.com/chrome/browser/",
+    "license": "",
+    "name": "netflix-via-google-chrome",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "aarch64-darwin",
+      "aarch64-linux",
+      "x86_64-linux"
+    ],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

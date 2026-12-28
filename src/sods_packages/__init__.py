@@ -17742,6 +17742,7 @@ from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods_packages.imported.nix_mpfshell import nix_mpfshell
 from sods_packages.imported.nix_mpg123 import nix_mpg123
 from sods_packages.imported.nix_mph_2b_damase import nix_mph_2b_damase
+from sods_packages.imported.nix_mpi4py import nix_mpi4py
 from sods_packages.imported.nix_mpich import nix_mpich
 from sods_packages.imported.nix_mpifileutils import nix_mpifileutils
 from sods_packages.imported.nix_mpir import nix_mpir
@@ -18250,9 +18251,28 @@ from sods_packages.imported.nix_netcat_gnu import nix_netcat_gnu
 from sods_packages.imported.nix_netcat_openbsd import nix_netcat_openbsd
 from sods_packages.imported.nix_netcdf import nix_netcdf
 from sods_packages.imported.nix_netcdf_cxx4 import nix_netcdf_cxx4
+from sods_packages.imported.nix_netcdf_fortran import nix_netcdf_fortran
 from sods_packages.imported.nix_netcdf_mpi import nix_netcdf_mpi
 from sods_packages.imported.nix_netcdf4 import nix_netcdf4
+from sods_packages.imported.nix_netclient import nix_netclient
+from sods_packages.imported.nix_netcoredbg import nix_netcoredbg
+from sods_packages.imported.nix_netdata import nix_netdata
+from sods_packages.imported.nix_netdiscover import nix_netdiscover
+from sods_packages.imported.nix_netease_cloud_music_gtk import nix_netease_cloud_music_gtk
+from sods_packages.imported.nix_netevent import nix_netevent
+from sods_packages.imported.nix_netexec import nix_netexec
+from sods_packages.imported.nix_netfetch import nix_netfetch
+from sods_packages.imported.nix_netflow2ng import nix_netflow2ng
+from sods_packages.imported.nix_netfoil import nix_netfoil
+from sods_packages.imported.nix_netgen import nix_netgen
+from sods_packages.imported.nix_nethack import nix_nethack
+from sods_packages.imported.nix_nethack_3d import nix_nethack_3d
+from sods_packages.imported.nix_nethack_qt import nix_nethack_qt
+from sods_packages.imported.nix_nethack_x11 import nix_nethack_x11
+from sods_packages.imported.nix_nethogs import nix_nethogs
+from sods_packages.imported.nix_nethoscope import nix_nethoscope
 from sods_packages.imported.nix_netifaces import nix_netifaces
+from sods_packages.imported.nix_netifd import nix_netifd
 from sods_packages.imported.nix_netpbm import nix_netpbm
 from sods_packages.imported.nix_netperf import nix_netperf
 from sods_packages.imported.nix_netsurf_buildsystem import nix_netsurf_buildsystem
@@ -19074,6 +19094,7 @@ from sods_packages.imported.nix_pyasn1 import nix_pyasn1
 from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
 from sods_packages.imported.nix_pyatspi import nix_pyatspi
 from sods_packages.imported.nix_pybind11 import nix_pybind11
+from sods_packages.imported.nix_pybind11_stubgen import nix_pybind11_stubgen
 from sods_packages.imported.nix_pybluez import nix_pybluez
 from sods_packages.imported.nix_pybreaker import nix_pybreaker
 from sods_packages.imported.nix_pycairo import nix_pycairo
@@ -20456,13 +20477,17 @@ from sods_packages.imported.nix_tzlocal import nix_tzlocal
 from sods_packages.imported.nix_u_msgpack_python import nix_u_msgpack_python
 from sods_packages.imported.nix_uasm import nix_uasm
 from sods_packages.imported.nix_uavs3d import nix_uavs3d
+from sods_packages.imported.nix_ubus import nix_ubus
 from sods_packages.imported.nix_ucc import nix_ucc
 from sods_packages.imported.nix_uchardet import nix_uchardet
+from sods_packages.imported.nix_uci import nix_uci
 from sods_packages.imported.nix_ucl import nix_ucl
+from sods_packages.imported.nix_ucode import nix_ucode
 from sods_packages.imported.nix_ucommon import nix_ucommon
 from sods_packages.imported.nix_ucto import nix_ucto
 from sods_packages.imported.nix_uctodata import nix_uctodata
 from sods_packages.imported.nix_ucx import nix_ucx
+from sods_packages.imported.nix_udebug import nix_udebug
 from sods_packages.imported.nix_udis86 import nix_udis86
 from sods_packages.imported.nix_udisks import nix_udisks
 from sods_packages.imported.nix_udns import nix_udns
@@ -38742,6 +38767,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mpfshell', nix_mpfshell),
   ('mpg123', nix_mpg123),
   ('mph-2b-damase', nix_mph_2b_damase),
+  ('mpi4py', nix_mpi4py),
   ('mpich', nix_mpich),
   ('mpifileutils', nix_mpifileutils),
   ('mpir', nix_mpir),
@@ -39250,9 +39276,28 @@ PACKAGES: Map[str, Package] = Map([
   ('netcat-openbsd', nix_netcat_openbsd),
   ('netcdf', nix_netcdf),
   ('netcdf-cxx4', nix_netcdf_cxx4),
+  ('netcdf-fortran', nix_netcdf_fortran),
   ('netcdf-mpi', nix_netcdf_mpi),
   ('netcdf4', nix_netcdf4),
+  ('netclient', nix_netclient),
+  ('netcoredbg', nix_netcoredbg),
+  ('netdata', nix_netdata),
+  ('netdiscover', nix_netdiscover),
+  ('netease-cloud-music-gtk', nix_netease_cloud_music_gtk),
+  ('netevent', nix_netevent),
+  ('netexec', nix_netexec),
+  ('netfetch', nix_netfetch),
+  ('netflow2ng', nix_netflow2ng),
+  ('netfoil', nix_netfoil),
+  ('netgen', nix_netgen),
+  ('nethack', nix_nethack),
+  ('nethack-3d', nix_nethack_3d),
+  ('nethack-qt', nix_nethack_qt),
+  ('nethack-x11', nix_nethack_x11),
+  ('nethogs', nix_nethogs),
+  ('nethoscope', nix_nethoscope),
   ('netifaces', nix_netifaces),
+  ('netifd', nix_netifd),
   ('netpbm', nix_netpbm),
   ('netperf', nix_netperf),
   ('netsurf-buildsystem', nix_netsurf_buildsystem),
@@ -40074,6 +40119,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyasn1-modules', nix_pyasn1_modules),
   ('pyatspi', nix_pyatspi),
   ('pybind11', nix_pybind11),
+  ('pybind11-stubgen', nix_pybind11_stubgen),
   ('pybluez', nix_pybluez),
   ('pybreaker', nix_pybreaker),
   ('pycairo', nix_pycairo),
@@ -41456,13 +41502,17 @@ PACKAGES: Map[str, Package] = Map([
   ('u-msgpack-python', nix_u_msgpack_python),
   ('uasm', nix_uasm),
   ('uavs3d', nix_uavs3d),
+  ('ubus', nix_ubus),
   ('ucc', nix_ucc),
   ('uchardet', nix_uchardet),
+  ('uci', nix_uci),
   ('ucl', nix_ucl),
+  ('ucode', nix_ucode),
   ('ucommon', nix_ucommon),
   ('ucto', nix_ucto),
   ('uctodata', nix_uctodata),
   ('ucx', nix_ucx),
+  ('udebug', nix_udebug),
   ('udis86', nix_udis86),
   ('udisks', nix_udisks),
   ('udns', nix_udns),
