@@ -2206,6 +2206,7 @@ from sods_packages.imported.nix_Onova import nix_Onova
 from sods_packages.imported.nix_Ookii_CommandLine import nix_Ookii_CommandLine
 from sods_packages.imported.nix_Ookii_Common import nix_Ookii_Common
 from sods_packages.imported.nix_Opcodes import nix_Opcodes
+from sods_packages.imported.nix_OpenCorsairLink import nix_OpenCorsairLink
 from sods_packages.imported.nix_OpenIPMI import nix_OpenIPMI
 from sods_packages.imported.nix_OpenMcdf import nix_OpenMcdf
 from sods_packages.imported.nix_OpenMcdf_3_1_3 import nix_OpenMcdf_3_1_3
@@ -19573,13 +19574,27 @@ from sods_packages.imported.nix_opencloud_desktop_shell_integration_dolphin impo
 from sods_packages.imported.nix_opencloud_desktop_shell_integration_resources import nix_opencloud_desktop_shell_integration_resources
 from sods_packages.imported.nix_opencloud_production import nix_opencloud_production
 from sods_packages.imported.nix_opencode import nix_opencode
+from sods_packages.imported.nix_opencode_claude_auth import nix_opencode_claude_auth
+from sods_packages.imported.nix_opencode_desktop import nix_opencode_desktop
 from sods_packages.imported.nix_opencolorio import nix_opencolorio
+from sods_packages.imported.nix_opencommit import nix_opencommit
+from sods_packages.imported.nix_opencomposite import nix_opencomposite
 from sods_packages.imported.nix_openconnect import nix_openconnect
 from sods_packages.imported.nix_opencore_amr import nix_opencore_amr
+from sods_packages.imported.nix_opencpn import nix_opencpn
+from sods_packages.imported.nix_opencryptoki import nix_opencryptoki
+from sods_packages.imported.nix_opencsg import nix_opencsg
+from sods_packages.imported.nix_openct import nix_openct
 from sods_packages.imported.nix_openctm import nix_openctm
 from sods_packages.imported.nix_opencv import nix_opencv
+from sods_packages.imported.nix_opendataloader_pdf import nix_opendataloader_pdf
+from sods_packages.imported.nix_opendbx import nix_opendbx
 from sods_packages.imported.nix_opendht import nix_opendht
+from sods_packages.imported.nix_opendkim import nix_opendkim
 from sods_packages.imported.nix_opendmarc import nix_opendmarc
+from sods_packages.imported.nix_opendune import nix_opendune
+from sods_packages.imported.nix_opendungeons import nix_opendungeons
+from sods_packages.imported.nix_openems import nix_openems
 from sods_packages.imported.nix_openexr import nix_openexr
 from sods_packages.imported.nix_openfec import nix_openfec
 from sods_packages.imported.nix_openfst import nix_openfst
@@ -20400,6 +20415,7 @@ from sods_packages.imported.nix_qcheck_multicoretests_util import nix_qcheck_mul
 from sods_packages.imported.nix_qcheck_ounit import nix_qcheck_ounit
 from sods_packages.imported.nix_qcheck_stm import nix_qcheck_stm
 from sods_packages.imported.nix_qcoro import nix_qcoro
+from sods_packages.imported.nix_qcsxcad import nix_qcsxcad
 from sods_packages.imported.nix_qdarkstyle import nix_qdarkstyle
 from sods_packages.imported.nix_qdldl import nix_qdldl
 from sods_packages.imported.nix_qemu import nix_qemu
@@ -21513,6 +21529,7 @@ from sods_packages.imported.nix_triton import nix_triton
 from sods_packages.imported.nix_triton_llvm import nix_triton_llvm
 from sods_packages.imported.nix_trlib import nix_trlib
 from sods_packages.imported.nix_trompeloeil import nix_trompeloeil
+from sods_packages.imported.nix_trousers import nix_trousers
 from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
 from sods_packages.imported.nix_trustme import nix_trustme
 from sods_packages.imported.nix_truststore import nix_truststore
@@ -24328,6 +24345,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Ookii.CommandLine', nix_Ookii_CommandLine),
   ('Ookii.Common', nix_Ookii_Common),
   ('Opcodes', nix_Opcodes),
+  ('OpenCorsairLink', nix_OpenCorsairLink),
   ('OpenIPMI', nix_OpenIPMI),
   ('OpenMcdf', nix_OpenMcdf),
   ('OpenMcdf-3.1.3', nix_OpenMcdf_3_1_3),
@@ -41695,13 +41713,27 @@ PACKAGES: Map[str, Package] = Map([
   ('opencloud-desktop-shell-integration-resources', nix_opencloud_desktop_shell_integration_resources),
   ('opencloud-production', nix_opencloud_production),
   ('opencode', nix_opencode),
+  ('opencode-claude-auth', nix_opencode_claude_auth),
+  ('opencode-desktop', nix_opencode_desktop),
   ('opencolorio', nix_opencolorio),
+  ('opencommit', nix_opencommit),
+  ('opencomposite', nix_opencomposite),
   ('openconnect', nix_openconnect),
   ('opencore-amr', nix_opencore_amr),
+  ('opencpn', nix_opencpn),
+  ('opencryptoki', nix_opencryptoki),
+  ('opencsg', nix_opencsg),
+  ('openct', nix_openct),
   ('openctm', nix_openctm),
   ('opencv', nix_opencv),
+  ('opendataloader-pdf', nix_opendataloader_pdf),
+  ('opendbx', nix_opendbx),
   ('opendht', nix_opendht),
+  ('opendkim', nix_opendkim),
   ('opendmarc', nix_opendmarc),
+  ('opendune', nix_opendune),
+  ('opendungeons', nix_opendungeons),
+  ('openems', nix_openems),
   ('openexr', nix_openexr),
   ('openfec', nix_openfec),
   ('openfst', nix_openfst),
@@ -42522,6 +42554,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qcheck-ounit', nix_qcheck_ounit),
   ('qcheck-stm', nix_qcheck_stm),
   ('qcoro', nix_qcoro),
+  ('qcsxcad', nix_qcsxcad),
   ('qdarkstyle', nix_qdarkstyle),
   ('qdldl', nix_qdldl),
   ('qemu', nix_qemu),
@@ -43635,6 +43668,7 @@ PACKAGES: Map[str, Package] = Map([
   ('triton-llvm', nix_triton_llvm),
   ('trlib', nix_trlib),
   ('trompeloeil', nix_trompeloeil),
+  ('trousers', nix_trousers),
   ('trove-classifiers', nix_trove_classifiers),
   ('trustme', nix_trustme),
   ('truststore', nix_truststore),

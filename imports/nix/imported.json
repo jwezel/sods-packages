@@ -13232,6 +13232,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Opcodes"
   },
+  "OpenCorsairLink": {
+    "attr": "opencorsairlink",
+    "module": "nix_OpenCorsairLink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_OpenCorsairLink"
+  },
   "OpenIPMI": {
     "attr": "dependency:/nix/store/2ksmh3ksy2w8almm6i4misvmigdnrdxa-OpenIPMI-2.0.37.drv",
     "module": "nix_OpenIPMI",
@@ -120257,47 +120263,138 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opencode"
   },
+  "opencode-claude-auth": {
+    "attr": "opencode-claude-auth",
+    "module": "nix_opencode_claude_auth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opencode_claude_auth"
+  },
+  "opencode-desktop": {
+    "attr": "opencode-desktop",
+    "module": "nix_opencode_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opencode_desktop"
+  },
   "opencolorio": {
-    "attr": "dependency:/nix/store/vfnb6mvcizg24i56vgxmbvagls7wm26d-opencolorio-2.5.2.drv",
+    "attr": "opencolorio",
     "module": "nix_opencolorio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opencolorio"
   },
+  "opencommit": {
+    "attr": "opencommit",
+    "module": "nix_opencommit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opencommit"
+  },
+  "opencomposite": {
+    "attr": "opencomposite",
+    "module": "nix_opencomposite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opencomposite"
+  },
   "openconnect": {
-    "attr": "dependency:/nix/store/xb4q6qzihndwk3zbgc23wbyhrz4mbv6j-openconnect-9.21.drv",
+    "aliases": [
+      "openconnect_openssl"
+    ],
+    "attr": "openconnect",
     "module": "nix_openconnect",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openconnect"
   },
   "opencore-amr": {
-    "attr": "dependency:/nix/store/rsjhv97pcz5m10j1bs4fj8pn7qwzqvdd-opencore-amr-0.1.6.drv",
+    "attr": "opencore-amr",
     "module": "nix_opencore_amr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opencore_amr"
   },
+  "opencpn": {
+    "attr": "opencpn",
+    "module": "nix_opencpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opencpn"
+  },
+  "opencryptoki": {
+    "attr": "opencryptoki",
+    "module": "nix_opencryptoki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opencryptoki"
+  },
+  "opencsg": {
+    "attr": "opencsg",
+    "module": "nix_opencsg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opencsg"
+  },
+  "openct": {
+    "attr": "openct",
+    "module": "nix_openct",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openct"
+  },
   "openctm": {
-    "attr": "dependency:/nix/store/rc3bf5crnqzacq012qyp00scjw455680-openctm-1.0.3.drv",
+    "attr": "openctm",
     "module": "nix_openctm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openctm"
   },
   "opencv": {
-    "attr": "dependency:/nix/store/0p4mq2gpmmhd7ybiwmivlcal9x3m24al-opencv-4.13.0.drv",
+    "aliases": [
+      "opencv4",
+      "opencv4WithoutCuda"
+    ],
+    "attr": "opencv",
     "module": "nix_opencv",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opencv"
   },
+  "opendataloader-pdf": {
+    "attr": "opendataloader-pdf",
+    "module": "nix_opendataloader_pdf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opendataloader_pdf"
+  },
+  "opendbx": {
+    "attr": "opendbx",
+    "module": "nix_opendbx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opendbx"
+  },
   "opendht": {
-    "attr": "dependency:/nix/store/jqjbv81znkg1q0skjnh0gpdhw5b6ql7n-opendht-4.4.1.drv",
+    "attr": "opendht",
     "module": "nix_opendht",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opendht"
   },
+  "opendkim": {
+    "attr": "opendkim",
+    "module": "nix_opendkim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opendkim"
+  },
   "opendmarc": {
-    "attr": "dependency:/nix/store/5p5nx83jpmvc9s5xpi4l8myjmdv9s4y1-opendmarc-1.4.2.drv",
+    "attr": "opendmarc",
     "module": "nix_opendmarc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opendmarc"
+  },
+  "opendune": {
+    "attr": "opendune",
+    "module": "nix_opendune",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opendune"
+  },
+  "opendungeons": {
+    "attr": "opendungeons",
+    "module": "nix_opendungeons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opendungeons"
+  },
+  "openems": {
+    "attr": "openems",
+    "module": "nix_openems",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openems"
   },
   "openexr": {
     "attr": "dependency:/nix/store/1kml3cf59adp7ikqhq6lxsrkiisknp7i-openexr-3.5.4.drv",
@@ -125263,6 +125360,12 @@
     "module": "nix_qcoro",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qcoro"
+  },
+  "qcsxcad": {
+    "attr": "dependency:/nix/store/q31f8zhnhhld3nmw707jm9czkp9iw0p1-qcsxcad-0.6.3.drv",
+    "module": "nix_qcsxcad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qcsxcad"
   },
   "qdarkstyle": {
     "attr": "dependency:/nix/store/plpxgm3g9vi2wr9bk6i2mbs78m0rpacn-python3.14-qdarkstyle-3.2.3.drv",
@@ -131959,6 +132062,12 @@
     "module": "nix_trompeloeil",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_trompeloeil"
+  },
+  "trousers": {
+    "attr": "dependency:/nix/store/gi19sjrfkivyapzil64igh2gw4dflgp4-trousers-0.3.15.drv",
+    "module": "nix_trousers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trousers"
   },
   "trove-classifiers": {
     "attr": "dependency:/nix/store/gz8m0y0p1xqxdkjv3z1k7p539gg8lhyr-python3.14-trove-classifiers-2026.9.21.13.drv",
