@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "nixos-init",
   "error": "nixos-init: missing source metadata",
+  "last_triage_at": "2026-12-28T12:36:37Z",
+  "last_triage_error": "nixos-init: source is an in-tree nixpkgs local path (lib.sourceFilesBySuffices ./.); no fetchable upstream URL/hash",
   "metadata": {
     "attr": "nixos-init",
     "availableOnHost": true,
@@ -12251,5 +12254,5 @@
     "version": "0.1.0"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "source-unavailable"
 }
