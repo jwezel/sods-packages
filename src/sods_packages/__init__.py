@@ -21912,12 +21912,34 @@ from sods_packages.imported.nix_prisma_7 import nix_prisma_7
 from sods_packages.imported.nix_prismlauncher import nix_prismlauncher
 from sods_packages.imported.nix_prismlauncher_unwrapped import nix_prismlauncher_unwrapped
 from sods_packages.imported.nix_prison import nix_prison
+from sods_packages.imported.nix_pritunl_client import nix_pritunl_client
+from sods_packages.imported.nix_pritunl_ssh import nix_pritunl_ssh
+from sods_packages.imported.nix_privatebin import nix_privatebin
+from sods_packages.imported.nix_privoxy import nix_privoxy
+from sods_packages.imported.nix_prjoxide import nix_prjoxide
+from sods_packages.imported.nix_prjpeppercorn import nix_prjpeppercorn
+from sods_packages.imported.nix_prl_tools import nix_prl_tools
+from sods_packages.imported.nix_prmers import nix_prmers
+from sods_packages.imported.nix_prmt import nix_prmt
+from sods_packages.imported.nix_pro_office_calculator import nix_pro_office_calculator
+from sods_packages.imported.nix_probe_rs_tools import nix_probe_rs_tools
+from sods_packages.imported.nix_probezen import nix_probezen
+from sods_packages.imported.nix_proc_cli import nix_proc_cli
+from sods_packages.imported.nix_procdump import nix_procdump
+from sods_packages.imported.nix_process_compose import nix_process_compose
 from sods_packages.imported.nix_process_cpp import nix_process_cpp
 from sods_packages.imported.nix_process_extras import nix_process_extras
 from sods_packages.imported.nix_process_tests import nix_process_tests
+from sods_packages.imported.nix_process_viewer import nix_process_viewer
+from sods_packages.imported.nix_processing import nix_processing
 from sods_packages.imported.nix_processor import nix_processor
+from sods_packages.imported.nix_procfd import nix_procfd
 from sods_packages.imported.nix_prociono import nix_prociono
+from sods_packages.imported.nix_procmail import nix_procmail
+from sods_packages.imported.nix_procodile import nix_procodile
 from sods_packages.imported.nix_procps import nix_procps
+from sods_packages.imported.nix_procs import nix_procs
+from sods_packages.imported.nix_procyon import nix_procyon
 from sods_packages.imported.nix_profunctors import nix_profunctors
 from sods_packages.imported.nix_progress import nix_progress
 from sods_packages.imported.nix_progressbar33 import nix_progressbar33
@@ -46028,12 +46050,34 @@ PACKAGES: Map[str, Package] = Map([
   ('prismlauncher', nix_prismlauncher),
   ('prismlauncher-unwrapped', nix_prismlauncher_unwrapped),
   ('prison', nix_prison),
+  ('pritunl-client', nix_pritunl_client),
+  ('pritunl-ssh', nix_pritunl_ssh),
+  ('privatebin', nix_privatebin),
+  ('privoxy', nix_privoxy),
+  ('prjoxide', nix_prjoxide),
+  ('prjpeppercorn', nix_prjpeppercorn),
+  ('prl-tools', nix_prl_tools),
+  ('prmers', nix_prmers),
+  ('prmt', nix_prmt),
+  ('pro-office-calculator', nix_pro_office_calculator),
+  ('probe-rs-tools', nix_probe_rs_tools),
+  ('probezen', nix_probezen),
+  ('proc-cli', nix_proc_cli),
+  ('procdump', nix_procdump),
+  ('process-compose', nix_process_compose),
   ('process-cpp', nix_process_cpp),
   ('process-extras', nix_process_extras),
   ('process-tests', nix_process_tests),
+  ('process-viewer', nix_process_viewer),
+  ('processing', nix_processing),
   ('processor', nix_processor),
+  ('procfd', nix_procfd),
   ('prociono', nix_prociono),
+  ('procmail', nix_procmail),
+  ('procodile', nix_procodile),
   ('procps', nix_procps),
+  ('procs', nix_procs),
+  ('procyon', nix_procyon),
   ('profunctors', nix_profunctors),
   ('progress', nix_progress),
   ('progressbar33', nix_progressbar33),

@@ -134619,8 +134619,98 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prison"
   },
+  "pritunl-client": {
+    "attr": "pritunl-client",
+    "module": "nix_pritunl_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pritunl_client"
+  },
+  "pritunl-ssh": {
+    "attr": "pritunl-ssh",
+    "module": "nix_pritunl_ssh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pritunl_ssh"
+  },
+  "privatebin": {
+    "attr": "privatebin",
+    "module": "nix_privatebin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_privatebin"
+  },
+  "privoxy": {
+    "attr": "privoxy",
+    "module": "nix_privoxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_privoxy"
+  },
+  "prjoxide": {
+    "attr": "prjoxide",
+    "module": "nix_prjoxide",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prjoxide"
+  },
+  "prjpeppercorn": {
+    "attr": "prjpeppercorn",
+    "module": "nix_prjpeppercorn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prjpeppercorn"
+  },
+  "prl-tools": {
+    "attr": "prl-tools",
+    "module": "nix_prl_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prl_tools"
+  },
+  "prmers": {
+    "attr": "prmers",
+    "module": "nix_prmers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prmers"
+  },
+  "prmt": {
+    "attr": "prmt",
+    "module": "nix_prmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prmt"
+  },
+  "pro-office-calculator": {
+    "attr": "pro-office-calculator",
+    "module": "nix_pro_office_calculator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pro_office_calculator"
+  },
+  "probe-rs-tools": {
+    "attr": "probe-rs-tools",
+    "module": "nix_probe_rs_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_probe_rs_tools"
+  },
+  "probezen": {
+    "attr": "probezen",
+    "module": "nix_probezen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_probezen"
+  },
+  "proc-cli": {
+    "attr": "proc-cli",
+    "module": "nix_proc_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proc_cli"
+  },
+  "procdump": {
+    "attr": "procdump",
+    "module": "nix_procdump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_procdump"
+  },
+  "process-compose": {
+    "attr": "process-compose",
+    "module": "nix_process_compose",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_process_compose"
+  },
   "process-cpp": {
-    "attr": "dependency:/nix/store/7fzjpik2f4ms4y134qg5rq57zmbwnwbv-process-cpp-3.1.1.drv",
+    "attr": "process-cpp",
     "module": "nix_process_cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_process_cpp"
@@ -134637,11 +134727,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_process_tests"
   },
+  "process-viewer": {
+    "attr": "process-viewer",
+    "module": "nix_process_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_process_viewer"
+  },
+  "processing": {
+    "attr": "processing",
+    "module": "nix_processing",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_processing"
+  },
   "processor": {
     "attr": "dependency:/nix/store/pcxnj2c0xh2vzw6k1wqrjzfpnh1llh5l-ocaml5.4.1-processor-0.1-unstable-2024-07-23.drv",
     "module": "nix_processor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_processor"
+  },
+  "procfd": {
+    "attr": "procfd",
+    "module": "nix_procfd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_procfd"
   },
   "prociono": {
     "attr": "prociono",
@@ -134649,11 +134757,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prociono"
   },
+  "procmail": {
+    "attr": "procmail",
+    "module": "nix_procmail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_procmail"
+  },
+  "procodile": {
+    "attr": "procodile",
+    "module": "nix_procodile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_procodile"
+  },
   "procps": {
-    "attr": "dependency:/nix/store/1fd1fjql0jmgx5z5hcblvix5xwyhvsdz-procps-4.0.7.drv",
+    "aliases": [
+      "procps-ng"
+    ],
+    "attr": "procps",
     "module": "nix_procps",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_procps"
+  },
+  "procs": {
+    "attr": "procs",
+    "module": "nix_procs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_procs"
+  },
+  "procyon": {
+    "attr": "procyon",
+    "module": "nix_procyon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_procyon"
   },
   "profunctors": {
     "attr": "dependency:/nix/store/2dfbc0sk2fi92xcziqx1njhc63flj59g-profunctors-5.6.3.drv",
