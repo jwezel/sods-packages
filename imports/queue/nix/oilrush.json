@@ -1,7 +1,10 @@
 {
+  "attempts": 1,
   "attr": "oilrush",
   "error": "nix eval failed for oilrush: unpacking 'github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6' into the Git cache...\nerror:\n       \u2026 while evaluating attribute 'buildSystem'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:618:7:\n          617|       license = license;\n          618|       buildSystem = buildSystem;\n             |       ^\n          619|       packageKind = packageKind;\n\n       \u2026 while evaluating a branch condition\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:581:9:\n          580|       buildSystem =\n          581|         if baseBuildSystem == \"gnu\" && separateBuildDirectory\n             |         ^\n          582|         then \"gnu-out-of-tree\"\n\n       (stack trace truncated; use '--show-trace' to show the full, detailed trace)\n\n       error: assertion '((url != null) && (sha256 != null))' failed\n       at /nix/store/5q9z4gxizaxcifgzyvg7nzccqi2chxm5-source/pkgs/by-name/oi/oilrush/package.nix:28:5:\n           27|     in\n           28|     assert url != null && sha256 != null;\n             |     ^\n           29|     fetchurl { inherit url sha256; };",
+  "last_triage_at": "2026-12-28T19:10:47Z",
+  "last_triage_error": "oilrush: source requires Nixpkgs configuration (config.oilrush.url/sha256, assertion url != null && sha256 != null) and has no fetchable URL; importer now classifies configuration-gated src assertions as source-unavailable",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "source-unavailable"
 }
