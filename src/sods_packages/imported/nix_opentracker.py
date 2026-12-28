@@ -4,22 +4,27 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods.pkgs import zlib
+from sods_packages.imported.nix_libowfat import nix_libowfat
 
 nix_opentracker = package(
   name='opentracker',
-  version='1.8.6',
+  version='1.0',
   source=origin(
     name='source',
-    sha256='06kmcw22n50sf1pwms4x630l5kwn29a39s287nr7zdgr2pf6fh70',
-    url='https://github.com/trippsc2/opentracker/archive/refs/tags/1.8.6.tar.gz',
-    method='git-fetch',
-    commit='refs/tags/1.8.6',
+    sha256='0w46pajvdfcdhdpkw1nxn9p2kfl2d70rw5nf0jxl3v49w4pxcq1q',
+    url='https://erdgeist.org/arts/software/opentracker/opentracker-1.0.tar.bz2',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
+  inputs=(
+    zlib,
+    nix_libowfat,
+  ),
   impure_host_toolchain=True,
-  synopsis='Tracking application for A Link to the Past Randomizer',
-  home_page='https://github.com/trippsc2/OpenTracker',
-  license='MIT',
+  synopsis='Bittorrent tracker project which aims for minimal resource usage and is intended to run at your wlan router',
+  home_page='https://erdgeist.org/arts/software/opentracker/',
+  license='Beerware',
 )
