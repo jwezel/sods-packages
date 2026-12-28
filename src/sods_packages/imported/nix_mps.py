@@ -4,67 +4,25 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_libxdamage import nix_libxdamage
-from sods_packages.imported.nix_nss import nix_nss
-from sods_packages.imported.nix_pango import nix_pango
-from sods_packages.imported.nix_libxrandr import nix_libxrandr
-from sods_packages.imported.nix_cups import nix_cups
-from sods_packages.imported.nix_libxcb import nix_libxcb
-from sods_packages.imported.nix_libxext import nix_libxext
-from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
-from sods_packages.imported.nix_libx11 import nix_libx11
-from sods_packages.imported.nix_libglvnd import nix_libglvnd
-from sods_packages.imported.nix_dbus import nix_dbus
-from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
-from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
-from sods_packages.imported.nix_patchelf import nix_patchelf
-from sods_packages.imported.nix_gcc import nix_gcc
-from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
-from sods_packages.imported.nix_unzip import nix_unzip
-from sods_packages.imported.nix_fontconfig import nix_fontconfig
-from sods_packages.imported.nix_nspr import nix_nspr
-from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
-from sods_packages.imported.nix_libxfixes import nix_libxfixes
-from sods_packages.imported.nix_cairo import nix_cairo
-from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods.pkgs import sqlite
 
 nix_mps = package(
   name='mps',
-  version='2026.2',
+  version='1.118.0',
   source=origin(
-    name='MPS-2026.2.tar.gz',
-    sha256='1y2cpwi1glg5wld3vgrq84b4llyf5wmynrlh9c0mmz4f2w7g436f',
-    url='https://download.jetbrains.com/mps/2026.2/MPS-2026.2.tar.gz',
+    name='source',
+    sha256='078iv3fsz0dnfwb7g63apkvcksczbqfxrxm73k80jwnwca6pgafy',
+    url='https://github.com/Ravenbrook/mps/archive/refs/tags/release-1.118.0.tar.gz',
+    recursive=True,
+    directory=True,
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
-    nix_libxdamage,
-    nix_nss,
-    nix_pango,
-    nix_libxrandr,
-    nix_cups,
-    nix_libxcb,
-    nix_libxext,
-    nix_libxkbcommon,
-    nix_libx11,
-    nix_libglvnd,
-    nix_dbus,
-    nix_at_spi2_core,
-    nix_libxcomposite,
-    nix_patchelf,
-    nix_gcc,
-    nix_systemd_minimal_libs,
-    nix_unzip,
-    nix_fontconfig,
-    nix_nspr,
-    nix_alsa_lib,
-    nix_libxfixes,
-    nix_cairo,
-    nix_mesa_libgbm,
+    sqlite,
   ),
   impure_host_toolchain=True,
-  synopsis='IDE for building domain-specific languages from JetBrains',
-  home_page='https://www.jetbrains.com/mps/',
-  license='',
+  synopsis='Flexible memory management and garbage collection library',
+  home_page='https://github.com/Ravenbrook/mps',
+  license='Sleepycat',
 )

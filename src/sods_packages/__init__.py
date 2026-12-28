@@ -17353,14 +17353,28 @@ from sods_packages.imported.nix_mpeghdec import nix_mpeghdec
 from sods_packages.imported.nix_mpf_check import nix_mpf_check
 from sods_packages.imported.nix_mpfi import nix_mpfi
 from sods_packages.imported.nix_mpfr import nix_mpfr
+from sods_packages.imported.nix_mpfshell import nix_mpfshell
 from sods_packages.imported.nix_mpg123 import nix_mpg123
+from sods_packages.imported.nix_mph_2b_damase import nix_mph_2b_damase
 from sods_packages.imported.nix_mpich import nix_mpich
+from sods_packages.imported.nix_mpifileutils import nix_mpifileutils
 from sods_packages.imported.nix_mpir import nix_mpir
+from sods_packages.imported.nix_mpls import nix_mpls
 from sods_packages.imported.nix_mpmath import nix_mpmath
+from sods_packages.imported.nix_mpop import nix_mpop
+from sods_packages.imported.nix_mpremote import nix_mpremote
+from sods_packages.imported.nix_mprime import nix_mprime
+from sods_packages.imported.nix_mpris_notifier import nix_mpris_notifier
+from sods_packages.imported.nix_mpris_scrobbler import nix_mpris_scrobbler
+from sods_packages.imported.nix_mpris_timer import nix_mpris_timer
+from sods_packages.imported.nix_mprisence import nix_mprisence
+from sods_packages.imported.nix_mprocs import nix_mprocs
 from sods_packages.imported.nix_mps import nix_mps
 from sods_packages.imported.nix_mpsolve import nix_mpsolve
+from sods_packages.imported.nix_mptcpd import nix_mptcpd
 from sods_packages.imported.nix_mpv import nix_mpv
 from sods_packages.imported.nix_mpv_1_0_8 import nix_mpv_1_0_8
+from sods_packages.imported.nix_mpv_with_scripts import nix_mpv_with_scripts
 from sods_packages.imported.nix_mpvqt import nix_mpvqt
 from sods_packages.imported.nix_msal import nix_msal
 from sods_packages.imported.nix_msal_extensions import nix_msal_extensions
@@ -37489,14 +37503,28 @@ PACKAGES: Map[str, Package] = Map([
   ('mpf-check', nix_mpf_check),
   ('mpfi', nix_mpfi),
   ('mpfr', nix_mpfr),
+  ('mpfshell', nix_mpfshell),
   ('mpg123', nix_mpg123),
+  ('mph-2b-damase', nix_mph_2b_damase),
   ('mpich', nix_mpich),
+  ('mpifileutils', nix_mpifileutils),
   ('mpir', nix_mpir),
+  ('mpls', nix_mpls),
   ('mpmath', nix_mpmath),
+  ('mpop', nix_mpop),
+  ('mpremote', nix_mpremote),
+  ('mprime', nix_mprime),
+  ('mpris-notifier', nix_mpris_notifier),
+  ('mpris-scrobbler', nix_mpris_scrobbler),
+  ('mpris-timer', nix_mpris_timer),
+  ('mprisence', nix_mprisence),
+  ('mprocs', nix_mprocs),
   ('mps', nix_mps),
   ('mpsolve', nix_mpsolve),
+  ('mptcpd', nix_mptcpd),
   ('mpv', nix_mpv),
   ('mpv-1.0.8', nix_mpv_1_0_8),
+  ('mpv-with-scripts', nix_mpv_with_scripts),
   ('mpvqt', nix_mpvqt),
   ('msal', nix_msal),
   ('msal-extensions', nix_msal_extensions),

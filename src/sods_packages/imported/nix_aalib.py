@@ -16,6 +16,7 @@ nix_aalib = package(
     urls=('https://prdownloads.sourceforge.net/aa-project/aalib-1.4rc5.tar.gz', 'https://netcologne.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz', 'https://versaweb.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz', 'https://freefr.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz', 'https://osdn.dl.sourceforge.net/sourceforge/aa-project/aalib-1.4rc5.tar.gz'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out', 'man', 'info'),
   inputs=(
     ncurses,
