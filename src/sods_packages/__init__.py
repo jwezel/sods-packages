@@ -20353,6 +20353,7 @@ from sods_packages.imported.nix_p4est_sc import nix_p4est_sc
 from sods_packages.imported.nix_p7zip import nix_p7zip
 from sods_packages.imported.nix_p8_platform import nix_p8_platform
 from sods_packages.imported.nix_p910nd import nix_p910nd
+from sods_packages.imported.nix_pHash import nix_pHash
 from sods_packages.imported.nix_pa_dlna import nix_pa_dlna
 from sods_packages.imported.nix_pa_notify import nix_pa_notify
 from sods_packages.imported.nix_pablodraw import nix_pablodraw
@@ -20882,6 +20883,29 @@ from sods_packages.imported.nix_pgpool import nix_pgpool
 from sods_packages.imported.nix_pgpy import nix_pgpy
 from sods_packages.imported.nix_pgraphs import nix_pgraphs
 from sods_packages.imported.nix_pgread import nix_pgread
+from sods_packages.imported.nix_pgrok import nix_pgrok
+from sods_packages.imported.nix_pgroll import nix_pgroll
+from sods_packages.imported.nix_pgschema import nix_pgschema
+from sods_packages.imported.nix_pgscv import nix_pgscv
+from sods_packages.imported.nix_pgsql_tools import nix_pgsql_tools
+from sods_packages.imported.nix_pgsrip import nix_pgsrip
+from sods_packages.imported.nix_pgsync import nix_pgsync
+from sods_packages.imported.nix_pgtop import nix_pgtop
+from sods_packages.imported.nix_pgtui import nix_pgtui
+from sods_packages.imported.nix_pgweb import nix_pgweb
+from sods_packages.imported.nix_phantom import nix_phantom
+from sods_packages.imported.nix_phantomsocks import nix_phantomsocks
+from sods_packages.imported.nix_phantun import nix_phantun
+from sods_packages.imported.nix_pharo import nix_pharo
+from sods_packages.imported.nix_phart import nix_phart
+from sods_packages.imported.nix_phase_cli import nix_phase_cli
+from sods_packages.imported.nix_phd2 import nix_phd2
+from sods_packages.imported.nix_phel import nix_phel
+from sods_packages.imported.nix_phetch import nix_phetch
+from sods_packages.imported.nix_philipstv import nix_philipstv
+from sods_packages.imported.nix_phinger_cursors import nix_phinger_cursors
+from sods_packages.imported.nix_phira import nix_phira
+from sods_packages.imported.nix_phira_mp import nix_phira_mp
 from sods_packages.imported.nix_phodav import nix_phodav
 from sods_packages.imported.nix_phonenumbers import nix_phonenumbers
 from sods_packages.imported.nix_phonon import nix_phonon
@@ -43658,6 +43682,7 @@ PACKAGES: Map[str, Package] = Map([
   ('p7zip', nix_p7zip),
   ('p8-platform', nix_p8_platform),
   ('p910nd', nix_p910nd),
+  ('pHash', nix_pHash),
   ('pa-dlna', nix_pa_dlna),
   ('pa-notify', nix_pa_notify),
   ('pablodraw', nix_pablodraw),
@@ -44187,6 +44212,29 @@ PACKAGES: Map[str, Package] = Map([
   ('pgpy', nix_pgpy),
   ('pgraphs', nix_pgraphs),
   ('pgread', nix_pgread),
+  ('pgrok', nix_pgrok),
+  ('pgroll', nix_pgroll),
+  ('pgschema', nix_pgschema),
+  ('pgscv', nix_pgscv),
+  ('pgsql-tools', nix_pgsql_tools),
+  ('pgsrip', nix_pgsrip),
+  ('pgsync', nix_pgsync),
+  ('pgtop', nix_pgtop),
+  ('pgtui', nix_pgtui),
+  ('pgweb', nix_pgweb),
+  ('phantom', nix_phantom),
+  ('phantomsocks', nix_phantomsocks),
+  ('phantun', nix_phantun),
+  ('pharo', nix_pharo),
+  ('phart', nix_phart),
+  ('phase-cli', nix_phase_cli),
+  ('phd2', nix_phd2),
+  ('phel', nix_phel),
+  ('phetch', nix_phetch),
+  ('philipstv', nix_philipstv),
+  ('phinger-cursors', nix_phinger_cursors),
+  ('phira', nix_phira),
+  ('phira-mp', nix_phira_mp),
   ('phodav', nix_phodav),
   ('phonenumbers', nix_phonenumbers),
   ('phonon', nix_phonon),
