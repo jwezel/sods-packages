@@ -19981,11 +19981,29 @@ from sods_packages.imported.nix_openxray import nix_openxray
 from sods_packages.imported.nix_openzone_cursors import nix_openzone_cursors
 from sods_packages.imported.nix_operational import nix_operational
 from sods_packages.imported.nix_operator_sdk import nix_operator_sdk
+from sods_packages.imported.nix_ophcrack import nix_ophcrack
+from sods_packages.imported.nix_ophis import nix_ophis
+from sods_packages.imported.nix_opkg import nix_opkg
+from sods_packages.imported.nix_opkg_utils import nix_opkg_utils
+from sods_packages.imported.nix_opkssh import nix_opkssh
+from sods_packages.imported.nix_opl3bankeditor import nix_opl3bankeditor
+from sods_packages.imported.nix_opn2bankeditor import nix_opn2bankeditor
+from sods_packages.imported.nix_opnborg import nix_opnborg
+from sods_packages.imported.nix_opnplug import nix_opnplug
+from sods_packages.imported.nix_oppai_ng import nix_oppai_ng
+from sods_packages.imported.nix_oprofile import nix_oprofile
+from sods_packages.imported.nix_ops import nix_ops
+from sods_packages.imported.nix_opsdroid import nix_opsdroid
+from sods_packages.imported.nix_opshin import nix_opshin
 from sods_packages.imported.nix_opt_einsum import nix_opt_einsum
+from sods_packages.imported.nix_optar import nix_optar
 from sods_packages.imported.nix_optics import nix_optics
 from sods_packages.imported.nix_optics_core import nix_optics_core
 from sods_packages.imported.nix_optics_extra import nix_optics_extra
 from sods_packages.imported.nix_optics_th import nix_optics_th
+from sods_packages.imported.nix_optifine import nix_optifine
+from sods_packages.imported.nix_optiland_python_env import nix_optiland_python_env
+from sods_packages.imported.nix_optimism import nix_optimism
 from sods_packages.imported.nix_optint import nix_optint
 from sods_packages.imported.nix_optional_args import nix_optional_args
 from sods_packages.imported.nix_options import nix_options
@@ -42489,11 +42507,29 @@ PACKAGES: Map[str, Package] = Map([
   ('openzone-cursors', nix_openzone_cursors),
   ('operational', nix_operational),
   ('operator-sdk', nix_operator_sdk),
+  ('ophcrack', nix_ophcrack),
+  ('ophis', nix_ophis),
+  ('opkg', nix_opkg),
+  ('opkg-utils', nix_opkg_utils),
+  ('opkssh', nix_opkssh),
+  ('opl3bankeditor', nix_opl3bankeditor),
+  ('opn2bankeditor', nix_opn2bankeditor),
+  ('opnborg', nix_opnborg),
+  ('opnplug', nix_opnplug),
+  ('oppai-ng', nix_oppai_ng),
+  ('oprofile', nix_oprofile),
+  ('ops', nix_ops),
+  ('opsdroid', nix_opsdroid),
+  ('opshin', nix_opshin),
   ('opt-einsum', nix_opt_einsum),
+  ('optar', nix_optar),
   ('optics', nix_optics),
   ('optics-core', nix_optics_core),
   ('optics-extra', nix_optics_extra),
   ('optics-th', nix_optics_th),
+  ('optifine', nix_optifine),
+  ('optiland-python-env', nix_optiland_python_env),
+  ('optimism', nix_optimism),
   ('optint', nix_optint),
   ('optional-args', nix_optional_args),
   ('options', nix_options),

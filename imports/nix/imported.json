@@ -122813,11 +122813,104 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_operator_sdk"
   },
+  "ophcrack": {
+    "aliases": [
+      "ophcrack-cli"
+    ],
+    "attr": "ophcrack",
+    "module": "nix_ophcrack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ophcrack"
+  },
+  "ophis": {
+    "attr": "ophis",
+    "module": "nix_ophis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ophis"
+  },
+  "opkg": {
+    "attr": "opkg",
+    "module": "nix_opkg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opkg"
+  },
+  "opkg-utils": {
+    "attr": "opkg-utils",
+    "module": "nix_opkg_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opkg_utils"
+  },
+  "opkssh": {
+    "attr": "opkssh",
+    "module": "nix_opkssh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opkssh"
+  },
+  "opl3bankeditor": {
+    "attr": "opl3bankeditor",
+    "module": "nix_opl3bankeditor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opl3bankeditor"
+  },
+  "opn2bankeditor": {
+    "attr": "opn2bankeditor",
+    "module": "nix_opn2bankeditor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opn2bankeditor"
+  },
+  "opnborg": {
+    "attr": "opnborg",
+    "module": "nix_opnborg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opnborg"
+  },
+  "opnplug": {
+    "attr": "opnplug",
+    "module": "nix_opnplug",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opnplug"
+  },
+  "oppai-ng": {
+    "attr": "oppai-ng",
+    "module": "nix_oppai_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oppai_ng"
+  },
+  "oprofile": {
+    "attr": "oprofile",
+    "module": "nix_oprofile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oprofile"
+  },
+  "ops": {
+    "attr": "ops",
+    "module": "nix_ops",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ops"
+  },
+  "opsdroid": {
+    "attr": "opsdroid",
+    "module": "nix_opsdroid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opsdroid"
+  },
+  "opshin": {
+    "attr": "opshin",
+    "module": "nix_opshin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opshin"
+  },
   "opt-einsum": {
     "attr": "dependency:/nix/store/9zmvmz1bhggc90qpaw3n844vl44c43r2-python3.14-opt-einsum-3.4.0.drv",
     "module": "nix_opt_einsum",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opt_einsum"
+  },
+  "optar": {
+    "attr": "optar",
+    "module": "nix_optar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_optar"
   },
   "optics": {
     "attr": "dependency:/nix/store/h8vnpidwivyy76qdk4fsfrasngfli548-optics-0.4.2.1.drv",
@@ -122842,6 +122935,24 @@
     "module": "nix_optics_th",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_optics_th"
+  },
+  "optifine": {
+    "attr": "optifine",
+    "module": "nix_optifine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_optifine"
+  },
+  "optiland-python-env": {
+    "attr": "optiland",
+    "module": "nix_optiland_python_env",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_optiland_python_env"
+  },
+  "optimism": {
+    "attr": "optimism",
+    "module": "nix_optimism",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_optimism"
   },
   "optint": {
     "attr": "dependency:/nix/store/mdlgvgcxjbsifnc23w4vny3diqgc1531-ocaml5.5.2-optint-0.3.1.drv",
