@@ -128487,11 +128487,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_phira_mp"
   },
+  "phira-unwrapped": {
+    "attr": "phira-unwrapped",
+    "module": "nix_phira_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phira_unwrapped"
+  },
+  "phoc": {
+    "attr": "phoc",
+    "module": "nix_phoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phoc"
+  },
+  "phockup": {
+    "attr": "phockup",
+    "module": "nix_phockup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phockup"
+  },
   "phodav": {
-    "attr": "dependency:/nix/store/03y64l4x1viaiz3gbasg4mbya5qcfr8a-phodav-3.0.drv",
+    "attr": "phodav",
     "module": "nix_phodav",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_phodav"
+  },
+  "phoenixd": {
+    "attr": "phoenixd",
+    "module": "nix_phoenixd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phoenixd"
+  },
+  "phonemizer": {
+    "attr": "phonemizer",
+    "module": "nix_phonemizer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phonemizer"
   },
   "phonenumbers": {
     "attr": "dependency:/nix/store/6gc7sz5sxkgxjxc36q0dwv05ydvg0ani-python3.14-phonenumbers-9.0.37.drv",
@@ -128499,14 +128529,111 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_phonenumbers"
   },
+  "phonetisaurus": {
+    "attr": "phonetisaurus",
+    "module": "nix_phonetisaurus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phonetisaurus"
+  },
   "phonon": {
     "attr": "dependency:/nix/store/jjlqhqbzc9m0jrvfrfnppvp4lbny8xdw-phonon-4.12.0.drv",
     "module": "nix_phonon",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_phonon"
   },
+  "phoronix-test-suite": {
+    "attr": "phoronix-test-suite",
+    "module": "nix_phoronix_test_suite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phoronix_test_suite"
+  },
+  "phosh": {
+    "attr": "phosh",
+    "module": "nix_phosh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phosh"
+  },
+  "phosh-mobile-settings": {
+    "attr": "phosh-mobile-settings",
+    "module": "nix_phosh_mobile_settings",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phosh_mobile_settings"
+  },
+  "photini": {
+    "attr": "photini",
+    "module": "nix_photini",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_photini"
+  },
+  "photocollage": {
+    "attr": "photocollage",
+    "module": "nix_photocollage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_photocollage"
+  },
+  "photocraft": {
+    "attr": "photocraft",
+    "module": "nix_photocraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_photocraft"
+  },
+  "photofield": {
+    "attr": "photofield",
+    "module": "nix_photofield",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_photofield"
+  },
+  "photoflare": {
+    "attr": "photoflare",
+    "module": "nix_photoflare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_photoflare"
+  },
+  "photon": {
+    "aliases": [
+      "photon-rss"
+    ],
+    "attr": "photon",
+    "module": "nix_photon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_photon"
+  },
+  "photonvision": {
+    "attr": "photonvision",
+    "module": "nix_photonvision",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_photonvision"
+  },
+  "photoprism": {
+    "attr": "photoprism",
+    "module": "nix_photoprism",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_photoprism"
+  },
+  "photoqt": {
+    "attr": "photoqt",
+    "module": "nix_photoqt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_photoqt"
+  },
+  "phototonic": {
+    "attr": "phototonic",
+    "module": "nix_phototonic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phototonic"
+  },
+  "photoview": {
+    "attr": "photoview",
+    "module": "nix_photoview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_photoview"
+  },
   "php": {
-    "attr": "dependency:/nix/store/r933zzvx3isak7ppfnm7f4bqjdfv2ayc-php-8.5.13.drv",
+    "aliases": [
+      "php83",
+      "php84"
+    ],
+    "attr": "php",
     "module": "nix_php",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_php"
@@ -137070,6 +137197,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_stevedore"
   },
+  "stevia": {
+    "attr": "dependency:/nix/store/fkdg8b3mrhhwd4jyqma3mflmdp2m6s2f-stevia-0.59.0.drv",
+    "module": "nix_stevia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stevia"
+  },
   "stm-chans": {
     "attr": "dependency:/nix/store/85c9azhqy3svdyphgjn0q18ngpa40i15-stm-chans-3.0.0.11.drv",
     "module": "nix_stm_chans",
@@ -138753,6 +138886,12 @@
     "module": "nix_tl_expected",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tl_expected"
+  },
+  "tld": {
+    "attr": "dependency:/nix/store/56hbqpgphkzix6dbzxkvvbjjf165qiqs-python3.14-tld-0.13.2.drv",
+    "module": "nix_tld",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tld"
   },
   "tldextract": {
     "attr": "dependency:/nix/store/2r1ymdzhgm9dlnx04yjph6v2pc66ilhn-python3.14-tldextract-5.4.0.drv",

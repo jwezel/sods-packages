@@ -20906,9 +20906,29 @@ from sods_packages.imported.nix_philipstv import nix_philipstv
 from sods_packages.imported.nix_phinger_cursors import nix_phinger_cursors
 from sods_packages.imported.nix_phira import nix_phira
 from sods_packages.imported.nix_phira_mp import nix_phira_mp
+from sods_packages.imported.nix_phira_unwrapped import nix_phira_unwrapped
+from sods_packages.imported.nix_phoc import nix_phoc
+from sods_packages.imported.nix_phockup import nix_phockup
 from sods_packages.imported.nix_phodav import nix_phodav
+from sods_packages.imported.nix_phoenixd import nix_phoenixd
+from sods_packages.imported.nix_phonemizer import nix_phonemizer
 from sods_packages.imported.nix_phonenumbers import nix_phonenumbers
+from sods_packages.imported.nix_phonetisaurus import nix_phonetisaurus
 from sods_packages.imported.nix_phonon import nix_phonon
+from sods_packages.imported.nix_phoronix_test_suite import nix_phoronix_test_suite
+from sods_packages.imported.nix_phosh import nix_phosh
+from sods_packages.imported.nix_phosh_mobile_settings import nix_phosh_mobile_settings
+from sods_packages.imported.nix_photini import nix_photini
+from sods_packages.imported.nix_photocollage import nix_photocollage
+from sods_packages.imported.nix_photocraft import nix_photocraft
+from sods_packages.imported.nix_photofield import nix_photofield
+from sods_packages.imported.nix_photoflare import nix_photoflare
+from sods_packages.imported.nix_photon import nix_photon
+from sods_packages.imported.nix_photonvision import nix_photonvision
+from sods_packages.imported.nix_photoprism import nix_photoprism
+from sods_packages.imported.nix_photoqt import nix_photoqt
+from sods_packages.imported.nix_phototonic import nix_phototonic
+from sods_packages.imported.nix_photoview import nix_photoview
 from sods_packages.imported.nix_php import nix_php
 from sods_packages.imported.nix_physfs import nix_physfs
 from sods_packages.imported.nix_picasso import nix_picasso
@@ -22333,6 +22353,7 @@ from sods_packages.imported.nix_stellarsolver import nix_stellarsolver
 from sods_packages.imported.nix_stem import nix_stem
 from sods_packages.imported.nix_stepcode import nix_stepcode
 from sods_packages.imported.nix_stevedore import nix_stevedore
+from sods_packages.imported.nix_stevia import nix_stevia
 from sods_packages.imported.nix_stm_chans import nix_stm_chans
 from sods_packages.imported.nix_stm_delay import nix_stm_delay
 from sods_packages.imported.nix_stm32flash import nix_stm32flash
@@ -22612,6 +22633,7 @@ from sods_packages.imported.nix_titlecase import nix_titlecase
 from sods_packages.imported.nix_tk import nix_tk
 from sods_packages.imported.nix_tkinter import nix_tkinter
 from sods_packages.imported.nix_tl_expected import nix_tl_expected
+from sods_packages.imported.nix_tld import nix_tld
 from sods_packages.imported.nix_tldextract import nix_tldextract
 from sods_packages.imported.nix_tllist import nix_tllist
 from sods_packages.imported.nix_tlottie import nix_tlottie
@@ -44235,9 +44257,29 @@ PACKAGES: Map[str, Package] = Map([
   ('phinger-cursors', nix_phinger_cursors),
   ('phira', nix_phira),
   ('phira-mp', nix_phira_mp),
+  ('phira-unwrapped', nix_phira_unwrapped),
+  ('phoc', nix_phoc),
+  ('phockup', nix_phockup),
   ('phodav', nix_phodav),
+  ('phoenixd', nix_phoenixd),
+  ('phonemizer', nix_phonemizer),
   ('phonenumbers', nix_phonenumbers),
+  ('phonetisaurus', nix_phonetisaurus),
   ('phonon', nix_phonon),
+  ('phoronix-test-suite', nix_phoronix_test_suite),
+  ('phosh', nix_phosh),
+  ('phosh-mobile-settings', nix_phosh_mobile_settings),
+  ('photini', nix_photini),
+  ('photocollage', nix_photocollage),
+  ('photocraft', nix_photocraft),
+  ('photofield', nix_photofield),
+  ('photoflare', nix_photoflare),
+  ('photon', nix_photon),
+  ('photonvision', nix_photonvision),
+  ('photoprism', nix_photoprism),
+  ('photoqt', nix_photoqt),
+  ('phototonic', nix_phototonic),
+  ('photoview', nix_photoview),
   ('php', nix_php),
   ('physfs', nix_physfs),
   ('picasso', nix_picasso),
@@ -45662,6 +45704,7 @@ PACKAGES: Map[str, Package] = Map([
   ('stem', nix_stem),
   ('stepcode', nix_stepcode),
   ('stevedore', nix_stevedore),
+  ('stevia', nix_stevia),
   ('stm-chans', nix_stm_chans),
   ('stm-delay', nix_stm_delay),
   ('stm32flash', nix_stm32flash),
@@ -45941,6 +45984,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tk', nix_tk),
   ('tkinter', nix_tkinter),
   ('tl-expected', nix_tl_expected),
+  ('tld', nix_tld),
   ('tldextract', nix_tldextract),
   ('tllist', nix_tllist),
   ('tlottie', nix_tlottie),
