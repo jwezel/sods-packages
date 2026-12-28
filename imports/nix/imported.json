@@ -133264,6 +133264,42 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_powersploit"
   },
+  "powerstat": {
+    "attr": "powerstat",
+    "module": "nix_powerstat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerstat"
+  },
+  "powerstation": {
+    "attr": "powerstation",
+    "module": "nix_powerstation",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerstation"
+  },
+  "powersupply": {
+    "attr": "powersupply",
+    "module": "nix_powersupply",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powersupply"
+  },
+  "powertabeditor": {
+    "attr": "powertabeditor",
+    "module": "nix_powertabeditor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powertabeditor"
+  },
+  "powertop": {
+    "attr": "powertop",
+    "module": "nix_powertop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powertop"
+  },
+  "powerview": {
+    "attr": "powerview",
+    "module": "nix_powerview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_powerview"
+  },
   "pp": {
     "attr": "dependency:/nix/store/ram179bfqijphjz2gry3rvqgl34sww7y-ocaml5.5.2-pp-2.0.0.drv",
     "module": "nix_pp",
@@ -133276,20 +133312,26 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pp_loc"
   },
+  "pphack": {
+    "attr": "pphack",
+    "module": "nix_pphack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pphack"
+  },
   "ppl": {
-    "attr": "dependency:/nix/store/d6vvqav9vcxvx02iw00m113mddf4vrag-ppl-1.2.drv",
+    "attr": "ppl",
     "module": "nix_ppl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ppl"
   },
   "pplite": {
-    "attr": "dependency:/nix/store/h5p62wgn1bn7b685vz7xp0aydfzc4m79-pplite-0.12.drv",
+    "attr": "pplite",
     "module": "nix_pplite",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pplite"
   },
   "ppp": {
-    "attr": "dependency:/nix/store/05cxkfnxrplx193f7mab97px1ais1qkr-ppp-2.5.5.drv",
+    "attr": "ppp",
     "module": "nix_ppp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ppp"
@@ -133300,6 +133342,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pprint"
   },
+  "pprof": {
+    "attr": "pprof",
+    "module": "nix_pprof",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pprof"
+  },
   "pproxy": {
     "attr": "dependency:/nix/store/camd3rwyzl5668jncl4s1bbld7bkmffd-python3.14-pproxy-2.7.9.drv",
     "module": "nix_pproxy",
@@ -133307,16 +133355,33 @@
     "variable": "nix_pproxy"
   },
   "pps-tools": {
-    "attr": "dependency:/nix/store/gqp52yjfn2q6zqm57g4pkinnbn3j1sq5-pps-tools-1.0.3.drv",
+    "attr": "pps-tools",
     "module": "nix_pps_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pps_tools"
   },
+  "ppsspp": {
+    "aliases": [
+      "ppsspp-qt",
+      "ppsspp-sdl",
+      "ppsspp-sdl-wayland"
+    ],
+    "attr": "ppsspp",
+    "module": "nix_ppsspp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ppsspp"
+  },
   "pptp": {
-    "attr": "dependency:/nix/store/kdgldagh3bgqqj72dab6s3nhfnfs1pqr-pptp-1.10.0.drv",
+    "attr": "pptp",
     "module": "nix_pptp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pptp"
+  },
+  "pptpd": {
+    "attr": "pptpd",
+    "module": "nix_pptpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pptpd"
   },
   "ppx_assert": {
     "attr": "dependency:/nix/store/273jnfb91abc360fidhqijvzpxmm2i77-ocaml5.5.2-ppx_assert-0.17.0.drv",
@@ -133983,6 +134048,42 @@
     "module": "nix_ppy_osuTK_NS20",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ppy_osuTK_NS20"
+  },
+  "pq-cli": {
+    "attr": "pq-cli",
+    "module": "nix_pq_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pq_cli"
+  },
+  "pqc-audit": {
+    "attr": "pqc-scanner",
+    "module": "nix_pqc_audit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pqc_audit"
+  },
+  "pqc-bench": {
+    "attr": "pqc-bench",
+    "module": "nix_pqc_bench",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pqc_bench"
+  },
+  "pqcscan": {
+    "attr": "pqcscan",
+    "module": "nix_pqcscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pqcscan"
+  },
+  "pqiv": {
+    "attr": "pqiv",
+    "module": "nix_pqiv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pqiv"
+  },
+  "pql": {
+    "attr": "pql",
+    "module": "nix_pql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pql"
   },
   "praw": {
     "attr": "dependency:/nix/store/8y61jc7sni1sgrs7x8b6h2c4dsq80lw3-python3.14-praw-7.8.2.drv",

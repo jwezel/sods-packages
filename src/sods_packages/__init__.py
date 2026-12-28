@@ -21689,15 +21689,25 @@ from sods_packages.imported.nix_powerpipe import nix_powerpipe
 from sods_packages.imported.nix_powershell import nix_powershell
 from sods_packages.imported.nix_powershell_editor_services import nix_powershell_editor_services
 from sods_packages.imported.nix_powersploit import nix_powersploit
+from sods_packages.imported.nix_powerstat import nix_powerstat
+from sods_packages.imported.nix_powerstation import nix_powerstation
+from sods_packages.imported.nix_powersupply import nix_powersupply
+from sods_packages.imported.nix_powertabeditor import nix_powertabeditor
+from sods_packages.imported.nix_powertop import nix_powertop
+from sods_packages.imported.nix_powerview import nix_powerview
 from sods_packages.imported.nix_pp import nix_pp
 from sods_packages.imported.nix_pp_loc import nix_pp_loc
+from sods_packages.imported.nix_pphack import nix_pphack
 from sods_packages.imported.nix_ppl import nix_ppl
 from sods_packages.imported.nix_pplite import nix_pplite
 from sods_packages.imported.nix_ppp import nix_ppp
 from sods_packages.imported.nix_pprint import nix_pprint
+from sods_packages.imported.nix_pprof import nix_pprof
 from sods_packages.imported.nix_pproxy import nix_pproxy
 from sods_packages.imported.nix_pps_tools import nix_pps_tools
+from sods_packages.imported.nix_ppsspp import nix_ppsspp
 from sods_packages.imported.nix_pptp import nix_pptp
+from sods_packages.imported.nix_pptpd import nix_pptpd
 from sods_packages.imported.nix_ppx_assert import nix_ppx_assert
 from sods_packages.imported.nix_ppx_assert_0_16_0 import nix_ppx_assert_0_16_0
 from sods_packages.imported.nix_ppx_bap import nix_ppx_bap
@@ -21809,6 +21819,12 @@ from sods_packages.imported.nix_ppy_osu_Framework_NativeLibs import nix_ppy_osu_
 from sods_packages.imported.nix_ppy_osu_Framework_SourceGeneration import nix_ppy_osu_Framework_SourceGeneration
 from sods_packages.imported.nix_ppy_osu_Game_Resources import nix_ppy_osu_Game_Resources
 from sods_packages.imported.nix_ppy_osuTK_NS20 import nix_ppy_osuTK_NS20
+from sods_packages.imported.nix_pq_cli import nix_pq_cli
+from sods_packages.imported.nix_pqc_audit import nix_pqc_audit
+from sods_packages.imported.nix_pqc_bench import nix_pqc_bench
+from sods_packages.imported.nix_pqcscan import nix_pqcscan
+from sods_packages.imported.nix_pqiv import nix_pqiv
+from sods_packages.imported.nix_pql import nix_pql
 from sods_packages.imported.nix_praw import nix_praw
 from sods_packages.imported.nix_prawcore import nix_prawcore
 from sods_packages.imported.nix_prefixed import nix_prefixed
@@ -45732,15 +45748,25 @@ PACKAGES: Map[str, Package] = Map([
   ('powershell', nix_powershell),
   ('powershell-editor-services', nix_powershell_editor_services),
   ('powersploit', nix_powersploit),
+  ('powerstat', nix_powerstat),
+  ('powerstation', nix_powerstation),
+  ('powersupply', nix_powersupply),
+  ('powertabeditor', nix_powertabeditor),
+  ('powertop', nix_powertop),
+  ('powerview', nix_powerview),
   ('pp', nix_pp),
   ('pp_loc', nix_pp_loc),
+  ('pphack', nix_pphack),
   ('ppl', nix_ppl),
   ('pplite', nix_pplite),
   ('ppp', nix_ppp),
   ('pprint', nix_pprint),
+  ('pprof', nix_pprof),
   ('pproxy', nix_pproxy),
   ('pps-tools', nix_pps_tools),
+  ('ppsspp', nix_ppsspp),
   ('pptp', nix_pptp),
+  ('pptpd', nix_pptpd),
   ('ppx_assert', nix_ppx_assert),
   ('ppx_assert-0.16.0', nix_ppx_assert_0_16_0),
   ('ppx_bap', nix_ppx_bap),
@@ -45852,6 +45878,12 @@ PACKAGES: Map[str, Package] = Map([
   ('ppy.osu.Framework.SourceGeneration', nix_ppy_osu_Framework_SourceGeneration),
   ('ppy.osu.Game.Resources', nix_ppy_osu_Game_Resources),
   ('ppy.osuTK.NS20', nix_ppy_osuTK_NS20),
+  ('pq-cli', nix_pq_cli),
+  ('pqc-audit', nix_pqc_audit),
+  ('pqc-bench', nix_pqc_bench),
+  ('pqcscan', nix_pqcscan),
+  ('pqiv', nix_pqiv),
+  ('pql', nix_pql),
   ('praw', nix_praw),
   ('prawcore', nix_prawcore),
   ('prefixed', nix_prefixed),
