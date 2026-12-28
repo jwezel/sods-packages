@@ -108896,8 +108896,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mufetch"
   },
+  "muffet": {
+    "attr": "muffet",
+    "module": "nix_muffet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_muffet"
+  },
+  "muffin": {
+    "attr": "muffin",
+    "module": "nix_muffin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_muffin"
+  },
+  "muffon": {
+    "attr": "muffon",
+    "module": "nix_muffon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_muffon"
+  },
+  "mujmap": {
+    "attr": "mujmap",
+    "module": "nix_mujmap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mujmap"
+  },
+  "mujoco": {
+    "attr": "mujoco",
+    "module": "nix_mujoco",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mujoco"
+  },
   "mujs": {
-    "attr": "dependency:/nix/store/z9y5n8gk1dc2g87yzcrmf1wfqbqisvnc-mujs-1.3.6.drv",
+    "attr": "mujs",
     "module": "nix_mujs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mujs"
@@ -108908,8 +108938,44 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mujson"
   },
+  "mullvad": {
+    "attr": "mullvad",
+    "module": "nix_mullvad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mullvad"
+  },
+  "mullvad-browser": {
+    "attr": "mullvad-browser",
+    "module": "nix_mullvad_browser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mullvad_browser"
+  },
+  "mullvad-compass": {
+    "attr": "mullvad-compass",
+    "module": "nix_mullvad_compass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mullvad_compass"
+  },
+  "mullvad-vpn": {
+    "attr": "mullvad-vpn",
+    "module": "nix_mullvad_vpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mullvad_vpn"
+  },
+  "multi-scrobbler": {
+    "attr": "multi-scrobbler",
+    "module": "nix_multi_scrobbler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multi_scrobbler"
+  },
+  "multica-cli": {
+    "attr": "multica-cli",
+    "module": "nix_multica_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multica_cli"
+  },
   "multicharge": {
-    "attr": "dependency:/nix/store/5r414sq17c2qydcs7jlv7as3yq0q9f9z-multicharge-0.6.0.drv",
+    "attr": "multicharge",
     "module": "nix_multicharge",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_multicharge"
@@ -108938,11 +109004,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_multidict"
   },
+  "multilockscreen": {
+    "attr": "multilockscreen",
+    "module": "nix_multilockscreen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multilockscreen"
+  },
   "multimarkdown": {
-    "attr": "dependency:/nix/store/phrciwq65haxxr5i95gz87bqk0wszk7g-multimarkdown-6.8.0.drv",
+    "attr": "multimarkdown",
     "module": "nix_multimarkdown",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_multimarkdown"
+  },
+  "multimon-ng": {
+    "attr": "multimon-ng",
+    "module": "nix_multimon_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multimon_ng"
   },
   "multipart": {
     "attr": "dependency:/nix/store/i0ppvqlvr6c866l7y5pbb2azd40xznxx-python3.14-multipart-2.0.1.drv",
@@ -108950,17 +109028,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_multipart"
   },
+  "multipart-parser-c": {
+    "attr": "multipart-parser-c",
+    "module": "nix_multipart_parser_c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multipart_parser_c"
+  },
   "multipart_form": {
     "attr": "dependency:/nix/store/zvgnxapjl91lfd1qazbrhfhzav8d55as-ocaml5.5.2-multipart_form-0.8.0.drv",
     "module": "nix_multipart_form",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_multipart_form"
   },
+  "multipath-tools": {
+    "attr": "multipath-tools",
+    "module": "nix_multipath_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multipath_tools"
+  },
+  "multiplex": {
+    "attr": "multiplex",
+    "module": "nix_multiplex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multiplex"
+  },
   "multiprocess": {
     "attr": "dependency:/nix/store/v5azwcmibnwd5gp0f9prkrcdw6c33dpk-python3.14-multiprocess-0.70.19.drv",
     "module": "nix_multiprocess",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_multiprocess"
+  },
+  "multiqc": {
+    "attr": "multiqc",
+    "module": "nix_multiqc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multiqc"
+  },
+  "multirun": {
+    "attr": "multirun",
+    "module": "nix_multirun",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multirun"
+  },
+  "multitail": {
+    "attr": "multitail",
+    "module": "nix_multitail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multitail"
+  },
+  "multitime": {
+    "attr": "multitime",
+    "module": "nix_multitime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multitime"
+  },
+  "multiviewer-for-f1": {
+    "attr": "multiviewer-for-f1",
+    "module": "nix_multiviewer_for_f1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_multiviewer_for_f1"
   },
   "mumps": {
     "attr": "dependency:/nix/store/kvp0jq320nkh6brzj1kd66a4si22xwfd-mumps-5.9.1.drv",

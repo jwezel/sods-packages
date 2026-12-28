@@ -17725,17 +17725,38 @@ from sods_packages.imported.nix_mud import nix_mud
 from sods_packages.imported.nix_mudlet import nix_mudlet
 from sods_packages.imported.nix_mueval import nix_mueval
 from sods_packages.imported.nix_mufetch import nix_mufetch
+from sods_packages.imported.nix_muffet import nix_muffet
+from sods_packages.imported.nix_muffin import nix_muffin
+from sods_packages.imported.nix_muffon import nix_muffon
+from sods_packages.imported.nix_mujmap import nix_mujmap
+from sods_packages.imported.nix_mujoco import nix_mujoco
 from sods_packages.imported.nix_mujs import nix_mujs
 from sods_packages.imported.nix_mujson import nix_mujson
+from sods_packages.imported.nix_mullvad import nix_mullvad
+from sods_packages.imported.nix_mullvad_browser import nix_mullvad_browser
+from sods_packages.imported.nix_mullvad_compass import nix_mullvad_compass
+from sods_packages.imported.nix_mullvad_vpn import nix_mullvad_vpn
+from sods_packages.imported.nix_multi_scrobbler import nix_multi_scrobbler
+from sods_packages.imported.nix_multica_cli import nix_multica_cli
 from sods_packages.imported.nix_multicharge import nix_multicharge
 from sods_packages.imported.nix_multicore_bench import nix_multicore_bench
 from sods_packages.imported.nix_multicore_magic import nix_multicore_magic
 from sods_packages.imported.nix_multicore_magic_dscheck import nix_multicore_magic_dscheck
 from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_multilockscreen import nix_multilockscreen
 from sods_packages.imported.nix_multimarkdown import nix_multimarkdown
+from sods_packages.imported.nix_multimon_ng import nix_multimon_ng
 from sods_packages.imported.nix_multipart import nix_multipart
+from sods_packages.imported.nix_multipart_parser_c import nix_multipart_parser_c
 from sods_packages.imported.nix_multipart_form import nix_multipart_form
+from sods_packages.imported.nix_multipath_tools import nix_multipath_tools
+from sods_packages.imported.nix_multiplex import nix_multiplex
 from sods_packages.imported.nix_multiprocess import nix_multiprocess
+from sods_packages.imported.nix_multiqc import nix_multiqc
+from sods_packages.imported.nix_multirun import nix_multirun
+from sods_packages.imported.nix_multitail import nix_multitail
+from sods_packages.imported.nix_multitime import nix_multitime
+from sods_packages.imported.nix_multiviewer_for_f1 import nix_multiviewer_for_f1
 from sods_packages.imported.nix_mumps import nix_mumps
 from sods_packages.imported.nix_munge import nix_munge
 from sods_packages.imported.nix_muparser import nix_muparser
@@ -38216,17 +38237,38 @@ PACKAGES: Map[str, Package] = Map([
   ('mudlet', nix_mudlet),
   ('mueval', nix_mueval),
   ('mufetch', nix_mufetch),
+  ('muffet', nix_muffet),
+  ('muffin', nix_muffin),
+  ('muffon', nix_muffon),
+  ('mujmap', nix_mujmap),
+  ('mujoco', nix_mujoco),
   ('mujs', nix_mujs),
   ('mujson', nix_mujson),
+  ('mullvad', nix_mullvad),
+  ('mullvad-browser', nix_mullvad_browser),
+  ('mullvad-compass', nix_mullvad_compass),
+  ('mullvad-vpn', nix_mullvad_vpn),
+  ('multi-scrobbler', nix_multi_scrobbler),
+  ('multica-cli', nix_multica_cli),
   ('multicharge', nix_multicharge),
   ('multicore-bench', nix_multicore_bench),
   ('multicore-magic', nix_multicore_magic),
   ('multicore-magic-dscheck', nix_multicore_magic_dscheck),
   ('multidict', nix_multidict),
+  ('multilockscreen', nix_multilockscreen),
   ('multimarkdown', nix_multimarkdown),
+  ('multimon-ng', nix_multimon_ng),
   ('multipart', nix_multipart),
+  ('multipart-parser-c', nix_multipart_parser_c),
   ('multipart_form', nix_multipart_form),
+  ('multipath-tools', nix_multipath_tools),
+  ('multiplex', nix_multiplex),
   ('multiprocess', nix_multiprocess),
+  ('multiqc', nix_multiqc),
+  ('multirun', nix_multirun),
+  ('multitail', nix_multitail),
+  ('multitime', nix_multitime),
+  ('multiviewer-for-f1', nix_multiviewer_for_f1),
   ('mumps', nix_mumps),
   ('munge', nix_munge),
   ('muparser', nix_muparser),
