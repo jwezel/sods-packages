@@ -1,0 +1,55 @@
+{
+  "attr": "nxwitness-client",
+  "error": "nxwitness-client: missing source metadata",
+  "metadata": {
+    "attr": "nxwitness-client",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/h556gladsh8whnkjw9s5rshnpwxlsm9g-nxwitness-client-6.0.6.41837.drv": {
+        "attr": "nxwitness-client",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Desktop Client for Nx Witness Video Systems",
+        "doCheck": false,
+        "drvPath": "/nix/store/h556gladsh8whnkjw9s5rshnpwxlsm9g-nxwitness-client-6.0.6.41837.drv",
+        "homepage": "https://nxvms.com/",
+        "license": "",
+        "name": "nxwitness-client-6.0.6.41837",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "nxwitness-client",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "6.0.6.41837"
+      }
+    },
+    "description": "Desktop Client for Nx Witness Video Systems",
+    "doCheck": false,
+    "drvPath": "/nix/store/h556gladsh8whnkjw9s5rshnpwxlsm9g-nxwitness-client-6.0.6.41837.drv",
+    "homepage": "https://nxvms.com/",
+    "license": "",
+    "name": "nxwitness-client-6.0.6.41837",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "nxwitness-client",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "6.0.6.41837"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

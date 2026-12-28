@@ -1,0 +1,65 @@
+{
+  "attr": "nzportable",
+  "error": "nzportable: missing source metadata",
+  "metadata": {
+    "attr": "nzportable",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/8irqvgwh3qdv2398i9lmjm3m9v6zbpq1-nzportable.drv": {
+        "attr": "nzportable",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Call of Duty: Zombies demake, powered by various Quake sourceports (PC version)",
+        "doCheck": false,
+        "drvPath": "/nix/store/8irqvgwh3qdv2398i9lmjm3m9v6zbpq1-nzportable.drv",
+        "homepage": "https://docs.nzp.gay",
+        "license": "GPL-2.0-or-later",
+        "name": "nzportable",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux",
+          "i686-linux",
+          "armv7l-linux",
+          "aarch64-linux",
+          "x86_64-windows",
+          "i686-windows"
+        ],
+        "pname": "nzportable",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "2.0.0-indev+20251126"
+      }
+    },
+    "description": "Call of Duty: Zombies demake, powered by various Quake sourceports (PC version)",
+    "doCheck": false,
+    "drvPath": "/nix/store/8irqvgwh3qdv2398i9lmjm3m9v6zbpq1-nzportable.drv",
+    "homepage": "https://docs.nzp.gay",
+    "license": "GPL-2.0-or-later",
+    "name": "nzportable",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux",
+      "i686-linux",
+      "armv7l-linux",
+      "aarch64-linux",
+      "x86_64-windows",
+      "i686-windows"
+    ],
+    "pname": "nzportable",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "2.0.0-indev+20251126"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

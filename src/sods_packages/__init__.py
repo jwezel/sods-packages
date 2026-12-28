@@ -19001,6 +19001,26 @@ from sods_packages.imported.nix_nwg_panel import nix_nwg_panel
 from sods_packages.imported.nix_nwg_wrapper import nix_nwg_wrapper
 from sods_packages.imported.nix_nwipe import nix_nwipe
 from sods_packages.imported.nix_nwjs import nix_nwjs
+from sods_packages.imported.nix_nwjs_ffmpeg_prebuilt import nix_nwjs_ffmpeg_prebuilt
+from sods_packages.imported.nix_nx_libs import nix_nx_libs
+from sods_packages.imported.nix_nx2elf import nix_nx2elf
+from sods_packages.imported.nix_nxc_rs import nix_nxc_rs
+from sods_packages.imported.nix_nxdomain import nix_nxdomain
+from sods_packages.imported.nix_nxdumpclient import nix_nxdumpclient
+from sods_packages.imported.nix_nxengine_evo import nix_nxengine_evo
+from sods_packages.imported.nix_nxpmicro_mfgtools import nix_nxpmicro_mfgtools
+from sods_packages.imported.nix_nxv import nix_nxv
+from sods_packages.imported.nix_nyaa import nix_nyaa
+from sods_packages.imported.nix_nyan import nix_nyan
+from sods_packages.imported.nix_nyancat import nix_nyancat
+from sods_packages.imported.nix_nylon import nix_nylon
+from sods_packages.imported.nix_nym import nix_nym
+from sods_packages.imported.nix_nyx import nix_nyx
+from sods_packages.imported.nix_nyxt import nix_nyxt
+from sods_packages.imported.nix_nzbget import nix_nzbget
+from sods_packages.imported.nix_nzbhydra2 import nix_nzbhydra2
+from sods_packages.imported.nix_oak import nix_oak
+from sods_packages.imported.nix_oakctl import nix_oakctl
 from sods_packages.imported.nix_oaknut import nix_oaknut
 from sods_packages.imported.nix_oath_toolkit import nix_oath_toolkit
 from sods_packages.imported.nix_oauthlib import nix_oauthlib
@@ -20399,6 +20419,7 @@ from sods_packages.imported.nix_saxon import nix_saxon
 from sods_packages.imported.nix_say import nix_say
 from sods_packages.imported.nix_sbc import nix_sbc
 from sods_packages.imported.nix_sbcl import nix_sbcl
+from sods_packages.imported.nix_sbcl_2_4_6 import nix_sbcl_2_4_6
 from sods_packages.imported.nix_sbsigntool import nix_sbsigntool
 from sods_packages.imported.nix_scalapack import nix_scalapack
 from sods_packages.imported.nix_scales import nix_scales
@@ -40689,6 +40710,26 @@ PACKAGES: Map[str, Package] = Map([
   ('nwg-wrapper', nix_nwg_wrapper),
   ('nwipe', nix_nwipe),
   ('nwjs', nix_nwjs),
+  ('nwjs-ffmpeg-prebuilt', nix_nwjs_ffmpeg_prebuilt),
+  ('nx-libs', nix_nx_libs),
+  ('nx2elf', nix_nx2elf),
+  ('nxc-rs', nix_nxc_rs),
+  ('nxdomain', nix_nxdomain),
+  ('nxdumpclient', nix_nxdumpclient),
+  ('nxengine-evo', nix_nxengine_evo),
+  ('nxpmicro-mfgtools', nix_nxpmicro_mfgtools),
+  ('nxv', nix_nxv),
+  ('nyaa', nix_nyaa),
+  ('nyan', nix_nyan),
+  ('nyancat', nix_nyancat),
+  ('nylon', nix_nylon),
+  ('nym', nix_nym),
+  ('nyx', nix_nyx),
+  ('nyxt', nix_nyxt),
+  ('nzbget', nix_nzbget),
+  ('nzbhydra2', nix_nzbhydra2),
+  ('oak', nix_oak),
+  ('oakctl', nix_oakctl),
   ('oaknut', nix_oaknut),
   ('oath-toolkit', nix_oath_toolkit),
   ('oauthlib', nix_oauthlib),
@@ -42087,6 +42128,7 @@ PACKAGES: Map[str, Package] = Map([
   ('say', nix_say),
   ('sbc', nix_sbc),
   ('sbcl', nix_sbcl),
+  ('sbcl-2.4.6', nix_sbcl_2_4_6),
   ('sbsigntool', nix_sbsigntool),
   ('scalapack', nix_scalapack),
   ('scales', nix_scales),
