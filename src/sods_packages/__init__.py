@@ -591,7 +591,9 @@ from sods_packages.imported.nix_Docker_DotNet import nix_Docker_DotNet
 from sods_packages.imported.nix_Docker_DotNet_X509 import nix_Docker_DotNet_X509
 from sods_packages.imported.nix_Docnet_Core import nix_Docnet_Core
 from sods_packages.imported.nix_DocumentFormat_OpenXml import nix_DocumentFormat_OpenXml
+from sods_packages.imported.nix_DocumentFormat_OpenXml_3_4_1 import nix_DocumentFormat_OpenXml_3_4_1
 from sods_packages.imported.nix_DocumentFormat_OpenXml_Framework import nix_DocumentFormat_OpenXml_Framework
+from sods_packages.imported.nix_DocumentFormat_OpenXml_Framework_3_4_1 import nix_DocumentFormat_OpenXml_Framework_3_4_1
 from sods_packages.imported.nix_DotNet_Bundle import nix_DotNet_Bundle
 from sods_packages.imported.nix_DotNet_Glob import nix_DotNet_Glob
 from sods_packages.imported.nix_DotNet_ReproducibleBuilds import nix_DotNet_ReproducibleBuilds
@@ -2137,6 +2139,7 @@ from sods_packages.imported.nix_Ookii_Common import nix_Ookii_Common
 from sods_packages.imported.nix_Opcodes import nix_Opcodes
 from sods_packages.imported.nix_OpenIPMI import nix_OpenIPMI
 from sods_packages.imported.nix_OpenMcdf import nix_OpenMcdf
+from sods_packages.imported.nix_OpenMcdf_3_1_3 import nix_OpenMcdf_3_1_3
 from sods_packages.imported.nix_OpenTK import nix_OpenTK
 from sods_packages.imported.nix_OpenTK_4_8_2 import nix_OpenTK_4_8_2
 from sods_packages.imported.nix_OpenTK_Audio_OpenAL import nix_OpenTK_Audio_OpenAL
@@ -2612,6 +2615,7 @@ from sods_packages.imported.nix_System_CommandLine_2_0_0 import nix_System_Comma
 from sods_packages.imported.nix_System_CommandLine_2_0_0_beta4_22272_1 import nix_System_CommandLine_2_0_0_beta4_22272_1
 from sods_packages.imported.nix_System_CommandLine_2_0_0_rc_2_25502_107 import nix_System_CommandLine_2_0_0_rc_2_25502_107
 from sods_packages.imported.nix_System_CommandLine_2_0_2 import nix_System_CommandLine_2_0_2
+from sods_packages.imported.nix_System_CommandLine_3_0_0_preview_2_26159_112 import nix_System_CommandLine_3_0_0_preview_2_26159_112
 from sods_packages.imported.nix_System_CommandLine_Hosting import nix_System_CommandLine_Hosting
 from sods_packages.imported.nix_System_CommandLine_NamingConventionBinder import nix_System_CommandLine_NamingConventionBinder
 from sods_packages.imported.nix_System_ComponentModel import nix_System_ComponentModel
@@ -19237,13 +19241,33 @@ from sods_packages.imported.nix_odpic import nix_odpic
 from sods_packages.imported.nix_odroid_xu3_bootloader import nix_odroid_xu3_bootloader
 from sods_packages.imported.nix_odt2txt import nix_odt2txt
 from sods_packages.imported.nix_odyssey import nix_odyssey
+from sods_packages.imported.nix_oed import nix_oed
 from sods_packages.imported.nix_oeis import nix_oeis
 from sods_packages.imported.nix_oelint_adv import nix_oelint_adv
 from sods_packages.imported.nix_oelint_data import nix_oelint_data
 from sods_packages.imported.nix_oelint_parser import nix_oelint_parser
+from sods_packages.imported.nix_offat import nix_offat
+from sods_packages.imported.nix_offensive_azure import nix_offensive_azure
+from sods_packages.imported.nix_office_code_pro import nix_office_code_pro
+from sods_packages.imported.nix_officecli import nix_officecli
+from sods_packages.imported.nix_offlineimap import nix_offlineimap
+from sods_packages.imported.nix_offpunk import nix_offpunk
+from sods_packages.imported.nix_offzip import nix_offzip
 from sods_packages.imported.nix_ofono import nix_ofono
+from sods_packages.imported.nix_ofono_phonesim import nix_ofono_phonesim
+from sods_packages.imported.nix_ogdf import nix_ogdf
+from sods_packages.imported.nix_ogen import nix_ogen
 from sods_packages.imported.nix_ogg import nix_ogg
+from sods_packages.imported.nix_oggvideotools import nix_oggvideotools
+from sods_packages.imported.nix_ogmtools import nix_ogmtools
+from sods_packages.imported.nix_ograc import nix_ograc
 from sods_packages.imported.nix_ogre import nix_ogre
+from sods_packages.imported.nix_ogre_next import nix_ogre_next
+from sods_packages.imported.nix_oh import nix_oh
+from sods_packages.imported.nix_oh_my_fish import nix_oh_my_fish
+from sods_packages.imported.nix_oh_my_git import nix_oh_my_git
+from sods_packages.imported.nix_oh_my_posh import nix_oh_my_posh
+from sods_packages.imported.nix_oh_my_rime import nix_oh_my_rime
 from sods_packages.imported.nix_ohex import nix_ohex
 from sods_packages.imported.nix_ois import nix_ois
 from sods_packages.imported.nix_okta import nix_okta
@@ -22428,7 +22452,9 @@ PACKAGES: Map[str, Package] = Map([
   ('Docker.DotNet.X509', nix_Docker_DotNet_X509),
   ('Docnet.Core', nix_Docnet_Core),
   ('DocumentFormat.OpenXml', nix_DocumentFormat_OpenXml),
+  ('DocumentFormat.OpenXml-3.4.1', nix_DocumentFormat_OpenXml_3_4_1),
   ('DocumentFormat.OpenXml.Framework', nix_DocumentFormat_OpenXml_Framework),
+  ('DocumentFormat.OpenXml.Framework-3.4.1', nix_DocumentFormat_OpenXml_Framework_3_4_1),
   ('DotNet.Bundle', nix_DotNet_Bundle),
   ('DotNet.Glob', nix_DotNet_Glob),
   ('DotNet.ReproducibleBuilds', nix_DotNet_ReproducibleBuilds),
@@ -23974,6 +24000,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Opcodes', nix_Opcodes),
   ('OpenIPMI', nix_OpenIPMI),
   ('OpenMcdf', nix_OpenMcdf),
+  ('OpenMcdf-3.1.3', nix_OpenMcdf_3_1_3),
   ('OpenTK', nix_OpenTK),
   ('OpenTK-4.8.2', nix_OpenTK_4_8_2),
   ('OpenTK.Audio.OpenAL', nix_OpenTK_Audio_OpenAL),
@@ -24449,6 +24476,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.CommandLine-2.0.0-beta4.22272.1', nix_System_CommandLine_2_0_0_beta4_22272_1),
   ('System.CommandLine-2.0.0-rc.2.25502.107', nix_System_CommandLine_2_0_0_rc_2_25502_107),
   ('System.CommandLine-2.0.2', nix_System_CommandLine_2_0_2),
+  ('System.CommandLine-3.0.0-preview.2.26159.112', nix_System_CommandLine_3_0_0_preview_2_26159_112),
   ('System.CommandLine.Hosting', nix_System_CommandLine_Hosting),
   ('System.CommandLine.NamingConventionBinder', nix_System_CommandLine_NamingConventionBinder),
   ('System.ComponentModel', nix_System_ComponentModel),
@@ -41074,13 +41102,33 @@ PACKAGES: Map[str, Package] = Map([
   ('odroid-xu3-bootloader', nix_odroid_xu3_bootloader),
   ('odt2txt', nix_odt2txt),
   ('odyssey', nix_odyssey),
+  ('oed', nix_oed),
   ('oeis', nix_oeis),
   ('oelint-adv', nix_oelint_adv),
   ('oelint-data', nix_oelint_data),
   ('oelint-parser', nix_oelint_parser),
+  ('offat', nix_offat),
+  ('offensive-azure', nix_offensive_azure),
+  ('office-code-pro', nix_office_code_pro),
+  ('officecli', nix_officecli),
+  ('offlineimap', nix_offlineimap),
+  ('offpunk', nix_offpunk),
+  ('offzip', nix_offzip),
   ('ofono', nix_ofono),
+  ('ofono-phonesim', nix_ofono_phonesim),
+  ('ogdf', nix_ogdf),
+  ('ogen', nix_ogen),
   ('ogg', nix_ogg),
+  ('oggvideotools', nix_oggvideotools),
+  ('ogmtools', nix_ogmtools),
+  ('ograc', nix_ograc),
   ('ogre', nix_ogre),
+  ('ogre-next', nix_ogre_next),
+  ('oh', nix_oh),
+  ('oh-my-fish', nix_oh_my_fish),
+  ('oh-my-git', nix_oh_my_git),
+  ('oh-my-posh', nix_oh_my_posh),
+  ('oh-my-rime', nix_oh_my_rime),
   ('ohex', nix_ohex),
   ('ois', nix_ois),
   ('okta', nix_okta),
