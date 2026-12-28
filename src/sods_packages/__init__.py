@@ -2003,6 +2003,7 @@ from sods_packages.imported.nix_Nerdbank_MessagePack import nix_Nerdbank_Message
 from sods_packages.imported.nix_Nerdbank_Streams import nix_Nerdbank_Streams
 from sods_packages.imported.nix_Nerdbank_Streams_2_12_87 import nix_Nerdbank_Streams_2_12_87
 from sods_packages.imported.nix_Net_CIDR import nix_Net_CIDR
+from sods_packages.imported.nix_Net_CUPS import nix_Net_CUPS
 from sods_packages.imported.nix_Net_DNS import nix_Net_DNS
 from sods_packages.imported.nix_Net_DNS_Native import nix_Net_DNS_Native
 from sods_packages.imported.nix_Net_DNS_Resolver_Mock import nix_Net_DNS_Resolver_Mock
@@ -2104,6 +2105,7 @@ from sods_packages.imported.nix_Nullable import nix_Nullable
 from sods_packages.imported.nix_NumInstances import nix_NumInstances
 from sods_packages.imported.nix_Number_Compare import nix_Number_Compare
 from sods_packages.imported.nix_NunitXml_TestLogger import nix_NunitXml_TestLogger
+from sods_packages.imported.nix_OCR_A import nix_OCR_A
 from sods_packages.imported.nix_OLE_Storage_Lite import nix_OLE_Storage_Lite
 from sods_packages.imported.nix_OVMF import nix_OVMF
 from sods_packages.imported.nix_OVMF_amdsev import nix_OVMF_amdsev
@@ -2113,6 +2115,10 @@ from sods_packages.imported.nix_OVMF_xen import nix_OVMF_xen
 from sods_packages.imported.nix_OVMFFull import nix_OVMFFull
 from sods_packages.imported.nix_Object_Realize_Later import nix_Object_Realize_Later
 from sods_packages.imported.nix_ObservableCollections import nix_ObservableCollections
+from sods_packages.imported.nix_OctoPrint import nix_OctoPrint
+from sods_packages.imported.nix_OctoPrint_FileCheck import nix_OctoPrint_FileCheck
+from sods_packages.imported.nix_OctoPrint_FirmwareCheck import nix_OctoPrint_FirmwareCheck
+from sods_packages.imported.nix_OctoPrint_PiSupport import nix_OctoPrint_PiSupport
 from sods_packages.imported.nix_Octokit import nix_Octokit
 from sods_packages.imported.nix_Octokit_14_0_0 import nix_Octokit_14_0_0
 from sods_packages.imported.nix_OfxSharp_NetStandard import nix_OfxSharp_NetStandard
@@ -3685,6 +3691,7 @@ from sods_packages.imported.nix_anarch import nix_anarch
 from sods_packages.imported.nix_anarchism import nix_anarchism
 from sods_packages.imported.nix_anchor import nix_anchor
 from sods_packages.imported.nix_ancient import nix_ancient
+from sods_packages.imported.nix_ancient_2_3_0 import nix_ancient_2_3_0
 from sods_packages.imported.nix_anda import nix_anda
 from sods_packages.imported.nix_andagii import nix_andagii
 from sods_packages.imported.nix_andcli import nix_andcli
@@ -9704,10 +9711,13 @@ from sods_packages.imported.nix_flashprint import nix_flashprint
 from sods_packages.imported.nix_flashprog import nix_flashprog
 from sods_packages.imported.nix_flashrom import nix_flashrom
 from sods_packages.imported.nix_flask import nix_flask
+from sods_packages.imported.nix_flask_assets import nix_flask_assets
+from sods_packages.imported.nix_flask_babel import nix_flask_babel
 from sods_packages.imported.nix_flask_caching import nix_flask_caching
 from sods_packages.imported.nix_flask_compress import nix_flask_compress
 from sods_packages.imported.nix_flask_cors import nix_flask_cors
 from sods_packages.imported.nix_flask_limiter import nix_flask_limiter
+from sods_packages.imported.nix_flask_login import nix_flask_login
 from sods_packages.imported.nix_flask_sqlalchemy import nix_flask_sqlalchemy
 from sods_packages.imported.nix_flask_unsign import nix_flask_unsign
 from sods_packages.imported.nix_flasm import nix_flasm
@@ -10127,6 +10137,7 @@ from sods_packages.imported.nix_frostwire import nix_frostwire
 from sods_packages.imported.nix_frotz import nix_frotz
 from sods_packages.imported.nix_frozen import nix_frozen
 from sods_packages.imported.nix_frozen_containers import nix_frozen_containers
+from sods_packages.imported.nix_frozendict import nix_frozendict
 from sods_packages.imported.nix_frozenlist import nix_frozenlist
 from sods_packages.imported.nix_frp import nix_frp
 from sods_packages.imported.nix_frr import nix_frr
@@ -12608,6 +12619,7 @@ from sods_packages.imported.nix_html_entities import nix_html_entities
 from sods_packages.imported.nix_html_entity_map import nix_html_entity_map
 from sods_packages.imported.nix_html_minifier import nix_html_minifier
 from sods_packages.imported.nix_html_proofer import nix_html_proofer
+from sods_packages.imported.nix_html_sanitizer import nix_html_sanitizer
 from sods_packages.imported.nix_html_tidy import nix_html_tidy
 from sods_packages.imported.nix_html_xml_utils import nix_html_xml_utils
 from sods_packages.imported.nix_html2pdf import nix_html2pdf
@@ -15494,6 +15506,7 @@ from sods_packages.imported.nix_libpano13 import nix_libpano13
 from sods_packages.imported.nix_libpaper import nix_libpaper
 from sods_packages.imported.nix_libpar2 import nix_libpar2
 from sods_packages.imported.nix_libparserutils import nix_libparserutils
+from sods_packages.imported.nix_libpass import nix_libpass
 from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
 from sods_packages.imported.nix_libpeas import nix_libpeas
@@ -19172,14 +19185,33 @@ from sods_packages.imported.nix_ocis_5_bin import nix_ocis_5_bin
 from sods_packages.imported.nix_ockam import nix_ockam
 from sods_packages.imported.nix_ocl_icd import nix_ocl_icd
 from sods_packages.imported.nix_oclgrind import nix_oclgrind
+from sods_packages.imported.nix_oclock import nix_oclock
+from sods_packages.imported.nix_ocm import nix_ocm
+from sods_packages.imported.nix_ocm_cli import nix_ocm_cli
 from sods_packages.imported.nix_ocolor import nix_ocolor
+from sods_packages.imported.nix_ocp import nix_ocp
 from sods_packages.imported.nix_ocp_indent import nix_ocp_indent
 from sods_packages.imported.nix_ocp_index import nix_ocp_index
 from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
 from sods_packages.imported.nix_ocplib_simplex import nix_ocplib_simplex
+from sods_packages.imported.nix_ocproxy import nix_ocproxy
+from sods_packages.imported.nix_ocrad import nix_ocrad
+from sods_packages.imported.nix_ocrfeeder import nix_ocrfeeder
+from sods_packages.imported.nix_ocrmypdf import nix_ocrmypdf
+from sods_packages.imported.nix_ocrodjvu import nix_ocrodjvu
+from sods_packages.imported.nix_ocrs import nix_ocrs
+from sods_packages.imported.nix_ocs_url import nix_ocs_url
+from sods_packages.imported.nix_ocserv import nix_ocserv
+from sods_packages.imported.nix_ocsigen_i18n import nix_ocsigen_i18n
+from sods_packages.imported.nix_ocsinventory_agent import nix_ocsinventory_agent
+from sods_packages.imported.nix_ocsp_server import nix_ocsp_server
 from sods_packages.imported.nix_octave import nix_octave
 from sods_packages.imported.nix_octavius import nix_octavius
+from sods_packages.imported.nix_octo_sts import nix_octo_sts
+from sods_packages.imported.nix_octodns import nix_octodns
+from sods_packages.imported.nix_octofetch import nix_octofetch
 from sods_packages.imported.nix_octomap import nix_octomap
+from sods_packages.imported.nix_octopus import nix_octopus
 from sods_packages.imported.nix_ocurl import nix_ocurl
 from sods_packages.imported.nix_ode import nix_ode
 from sods_packages.imported.nix_oeis import nix_oeis
@@ -19867,6 +19899,7 @@ from sods_packages.imported.nix_pylev import nix_pylev
 from sods_packages.imported.nix_pyliblo3 import nix_pyliblo3
 from sods_packages.imported.nix_pylibmc import nix_pylibmc
 from sods_packages.imported.nix_pylint import nix_pylint
+from sods_packages.imported.nix_pylru import nix_pylru
 from sods_packages.imported.nix_pylsqpack import nix_pylsqpack
 from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
 from sods_packages.imported.nix_pymeeus import nix_pymeeus
@@ -19926,6 +19959,7 @@ from sods_packages.imported.nix_pytaglib import nix_pytaglib
 from sods_packages.imported.nix_pytesseract import nix_pytesseract
 from sods_packages.imported.nix_pytest import nix_pytest
 from sods_packages.imported.nix_pytest_aiohttp import nix_pytest_aiohttp
+from sods_packages.imported.nix_pytest_archon import nix_pytest_archon
 from sods_packages.imported.nix_pytest_astropy_header import nix_pytest_astropy_header
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_pytest_asyncio_0_26_0 import nix_pytest_asyncio_0_26_0
@@ -20478,6 +20512,7 @@ from sods_packages.imported.nix_sane_backends import nix_sane_backends
 from sods_packages.imported.nix_sanic import nix_sanic
 from sods_packages.imported.nix_sanic_routing import nix_sanic_routing
 from sods_packages.imported.nix_sanic_testing import nix_sanic_testing
+from sods_packages.imported.nix_sarge import nix_sarge
 from sods_packages.imported.nix_sassc import nix_sassc
 from sods_packages.imported.nix_saturn import nix_saturn
 from sods_packages.imported.nix_saxon import nix_saxon
@@ -21476,6 +21511,7 @@ from sods_packages.imported.nix_wcmatch import nix_wcmatch
 from sods_packages.imported.nix_wcpg import nix_wcpg
 from sods_packages.imported.nix_wcslib import nix_wcslib
 from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_webassets import nix_webassets
 from sods_packages.imported.nix_webcolors import nix_webcolors
 from sods_packages.imported.nix_webencodings import nix_webencodings
 from sods_packages.imported.nix_webkitgtk import nix_webkitgtk
@@ -21760,6 +21796,7 @@ from sods_packages.imported.nix_zlib_net_mutliplatform import nix_zlib_net_mutli
 from sods_packages.imported.nix_zmij import nix_zmij
 from sods_packages.imported.nix_zmq import nix_zmq
 from sods_packages.imported.nix_zmusic import nix_zmusic
+from sods_packages.imported.nix_zope_dottedname import nix_zope_dottedname
 from sods_packages.imported.nix_zope_event import nix_zope_event
 from sods_packages.imported.nix_zope_interface import nix_zope_interface
 from sods_packages.imported.nix_zope_testing import nix_zope_testing
@@ -23779,6 +23816,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Nerdbank.Streams', nix_Nerdbank_Streams),
   ('Nerdbank.Streams-2.12.87', nix_Nerdbank_Streams_2_12_87),
   ('Net-CIDR', nix_Net_CIDR),
+  ('Net-CUPS', nix_Net_CUPS),
   ('Net-DNS', nix_Net_DNS),
   ('Net-DNS-Native', nix_Net_DNS_Native),
   ('Net-DNS-Resolver-Mock', nix_Net_DNS_Resolver_Mock),
@@ -23880,6 +23918,7 @@ PACKAGES: Map[str, Package] = Map([
   ('NumInstances', nix_NumInstances),
   ('Number-Compare', nix_Number_Compare),
   ('NunitXml.TestLogger', nix_NunitXml_TestLogger),
+  ('OCR-A', nix_OCR_A),
   ('OLE-Storage_Lite', nix_OLE_Storage_Lite),
   ('OVMF', nix_OVMF),
   ('OVMF-amdsev', nix_OVMF_amdsev),
@@ -23889,6 +23928,10 @@ PACKAGES: Map[str, Package] = Map([
   ('OVMFFull', nix_OVMFFull),
   ('Object-Realize-Later', nix_Object_Realize_Later),
   ('ObservableCollections', nix_ObservableCollections),
+  ('OctoPrint', nix_OctoPrint),
+  ('OctoPrint-FileCheck', nix_OctoPrint_FileCheck),
+  ('OctoPrint-FirmwareCheck', nix_OctoPrint_FirmwareCheck),
+  ('OctoPrint-PiSupport', nix_OctoPrint_PiSupport),
   ('Octokit', nix_Octokit),
   ('Octokit-14.0.0', nix_Octokit_14_0_0),
   ('OfxSharp.NetStandard', nix_OfxSharp_NetStandard),
@@ -25461,6 +25504,7 @@ PACKAGES: Map[str, Package] = Map([
   ('anarchism', nix_anarchism),
   ('anchor', nix_anchor),
   ('ancient', nix_ancient),
+  ('ancient-2.3.0', nix_ancient_2_3_0),
   ('anda', nix_anda),
   ('andagii', nix_andagii),
   ('andcli', nix_andcli),
@@ -31480,10 +31524,13 @@ PACKAGES: Map[str, Package] = Map([
   ('flashprog', nix_flashprog),
   ('flashrom', nix_flashrom),
   ('flask', nix_flask),
+  ('flask-assets', nix_flask_assets),
+  ('flask-babel', nix_flask_babel),
   ('flask-caching', nix_flask_caching),
   ('flask-compress', nix_flask_compress),
   ('flask-cors', nix_flask_cors),
   ('flask-limiter', nix_flask_limiter),
+  ('flask-login', nix_flask_login),
   ('flask-sqlalchemy', nix_flask_sqlalchemy),
   ('flask-unsign', nix_flask_unsign),
   ('flasm', nix_flasm),
@@ -31903,6 +31950,7 @@ PACKAGES: Map[str, Package] = Map([
   ('frotz', nix_frotz),
   ('frozen', nix_frozen),
   ('frozen-containers', nix_frozen_containers),
+  ('frozendict', nix_frozendict),
   ('frozenlist', nix_frozenlist),
   ('frp', nix_frp),
   ('frr', nix_frr),
@@ -34384,6 +34432,7 @@ PACKAGES: Map[str, Package] = Map([
   ('html-entity-map', nix_html_entity_map),
   ('html-minifier', nix_html_minifier),
   ('html-proofer', nix_html_proofer),
+  ('html-sanitizer', nix_html_sanitizer),
   ('html-tidy', nix_html_tidy),
   ('html-xml-utils', nix_html_xml_utils),
   ('html2pdf', nix_html2pdf),
@@ -37270,6 +37319,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libpaper', nix_libpaper),
   ('libpar2', nix_libpar2),
   ('libparserutils', nix_libparserutils),
+  ('libpass', nix_libpass),
   ('libpcap', nix_libpcap),
   ('libpciaccess', nix_libpciaccess),
   ('libpeas', nix_libpeas),
@@ -40948,14 +40998,33 @@ PACKAGES: Map[str, Package] = Map([
   ('ockam', nix_ockam),
   ('ocl-icd', nix_ocl_icd),
   ('oclgrind', nix_oclgrind),
+  ('oclock', nix_oclock),
+  ('ocm', nix_ocm),
+  ('ocm-cli', nix_ocm_cli),
   ('ocolor', nix_ocolor),
+  ('ocp', nix_ocp),
   ('ocp-indent', nix_ocp_indent),
   ('ocp-index', nix_ocp_index),
   ('ocplib-endian', nix_ocplib_endian),
   ('ocplib-simplex', nix_ocplib_simplex),
+  ('ocproxy', nix_ocproxy),
+  ('ocrad', nix_ocrad),
+  ('ocrfeeder', nix_ocrfeeder),
+  ('ocrmypdf', nix_ocrmypdf),
+  ('ocrodjvu', nix_ocrodjvu),
+  ('ocrs', nix_ocrs),
+  ('ocs-url', nix_ocs_url),
+  ('ocserv', nix_ocserv),
+  ('ocsigen-i18n', nix_ocsigen_i18n),
+  ('ocsinventory-agent', nix_ocsinventory_agent),
+  ('ocsp-server', nix_ocsp_server),
   ('octave', nix_octave),
   ('octavius', nix_octavius),
+  ('octo-sts', nix_octo_sts),
+  ('octodns', nix_octodns),
+  ('octofetch', nix_octofetch),
   ('octomap', nix_octomap),
+  ('octopus', nix_octopus),
   ('ocurl', nix_ocurl),
   ('ode', nix_ode),
   ('oeis', nix_oeis),
@@ -41643,6 +41712,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyliblo3', nix_pyliblo3),
   ('pylibmc', nix_pylibmc),
   ('pylint', nix_pylint),
+  ('pylru', nix_pylru),
   ('pylsqpack', nix_pylsqpack),
   ('pymdown-extensions', nix_pymdown_extensions),
   ('pymeeus', nix_pymeeus),
@@ -41702,6 +41772,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pytesseract', nix_pytesseract),
   ('pytest', nix_pytest),
   ('pytest-aiohttp', nix_pytest_aiohttp),
+  ('pytest-archon', nix_pytest_archon),
   ('pytest-astropy-header', nix_pytest_astropy_header),
   ('pytest-asyncio', nix_pytest_asyncio),
   ('pytest-asyncio-0.26.0', nix_pytest_asyncio_0_26_0),
@@ -42254,6 +42325,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sanic', nix_sanic),
   ('sanic-routing', nix_sanic_routing),
   ('sanic-testing', nix_sanic_testing),
+  ('sarge', nix_sarge),
   ('sassc', nix_sassc),
   ('saturn', nix_saturn),
   ('saxon', nix_saxon),
@@ -43252,6 +43324,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wcpg', nix_wcpg),
   ('wcslib', nix_wcslib),
   ('wcwidth', nix_wcwidth),
+  ('webassets', nix_webassets),
   ('webcolors', nix_webcolors),
   ('webencodings', nix_webencodings),
   ('webkitgtk', nix_webkitgtk),
@@ -43536,6 +43609,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zmij', nix_zmij),
   ('zmq', nix_zmq),
   ('zmusic', nix_zmusic),
+  ('zope-dottedname', nix_zope_dottedname),
   ('zope-event', nix_zope_event),
   ('zope-interface', nix_zope_interface),
   ('zope-testing', nix_zope_testing),
