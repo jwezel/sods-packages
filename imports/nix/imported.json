@@ -43959,6 +43959,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_config_value"
   },
+  "config-visualizer": {
+    "attr": "precice-config-visualizer",
+    "module": "nix_config_visualizer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_config_visualizer"
+  },
   "configargparse": {
     "attr": "dependency:/nix/store/09fzw6360kdlbx382cqf5a3f1lkb0mix-python2.7-configargparse-1.5.3.drv",
     "module": "nix_configargparse",
@@ -134085,6 +134091,42 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pql"
   },
+  "pqrs": {
+    "attr": "pqrs",
+    "module": "nix_pqrs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pqrs"
+  },
+  "pr-tracker": {
+    "attr": "pr-tracker",
+    "module": "nix_pr_tracker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pr_tracker"
+  },
+  "praat": {
+    "attr": "praat",
+    "module": "nix_praat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_praat"
+  },
+  "practrand": {
+    "attr": "practrand",
+    "module": "nix_practrand",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_practrand"
+  },
+  "pragha": {
+    "attr": "pragha",
+    "module": "nix_pragha",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pragha"
+  },
+  "pragtical": {
+    "attr": "pragtical",
+    "module": "nix_pragtical",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pragtical"
+  },
   "praw": {
     "attr": "dependency:/nix/store/8y61jc7sni1sgrs7x8b6h2c4dsq80lw3-python3.14-praw-7.8.2.drv",
     "module": "nix_praw",
@@ -134097,11 +134139,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prawcore"
   },
+  "prctl": {
+    "attr": "prctl",
+    "module": "nix_prctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prctl"
+  },
+  "pre-commit": {
+    "attr": "pre-commit",
+    "module": "nix_pre_commit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pre_commit"
+  },
+  "pre-commit-hook-ensure-sops": {
+    "attr": "pre-commit-hook-ensure-sops",
+    "module": "nix_pre_commit_hook_ensure_sops",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pre_commit_hook_ensure_sops"
+  },
+  "pre2k": {
+    "attr": "pre2k",
+    "module": "nix_pre2k",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pre2k"
+  },
+  "precice": {
+    "attr": "precice",
+    "module": "nix_precice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_precice"
+  },
+  "precious": {
+    "attr": "precious",
+    "module": "nix_precious",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_precious"
+  },
+  "prefect": {
+    "attr": "prefect",
+    "module": "nix_prefect",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prefect"
+  },
   "prefixed": {
     "attr": "dependency:/nix/store/9dr3r9n0x0z10kxgzk0hh9hsb51krscp-python3.14-prefixed-0.9.0.drv",
     "module": "nix_prefixed",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prefixed"
+  },
+  "prek": {
+    "attr": "prek",
+    "module": "nix_prek",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prek"
+  },
+  "prelink": {
+    "attr": "prelink",
+    "module": "nix_prelink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prelink"
   },
   "prelude": {
     "attr": "dependency:/nix/store/br1wa46gqxy2f58rk5kb1pff50p648la-ocaml5.4.1-prelude-0.5.drv",
@@ -134110,10 +134206,34 @@
     "variable": "nix_prelude"
   },
   "premake": {
-    "attr": "dependency:/nix/store/2ihmm7i6c6xanbf4a8v6w646wp2nb5k0-premake-4.3.drv",
+    "aliases": [
+      "premake4"
+    ],
+    "attr": "premake",
     "module": "nix_premake",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_premake"
+  },
+  "premake5": {
+    "attr": "premake5",
+    "module": "nix_premake5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_premake5"
+  },
+  "present": {
+    "aliases": [
+      "present-cli"
+    ],
+    "attr": "present",
+    "module": "nix_present",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_present"
+  },
+  "presenterm": {
+    "attr": "presenterm",
+    "module": "nix_presenterm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_presenterm"
   },
   "pretend": {
     "attr": "dependency:/nix/store/6rpxz8xx2vq572ypb2dgn33k4b809qmq-python3.14-pretend-1.0.9.drv",

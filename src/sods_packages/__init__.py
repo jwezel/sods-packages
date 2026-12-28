@@ -7245,6 +7245,7 @@ from sods_packages.imported.nix_config_ini import nix_config_ini
 from sods_packages.imported.nix_config_schema import nix_config_schema
 from sods_packages.imported.nix_config_store import nix_config_store
 from sods_packages.imported.nix_config_value import nix_config_value
+from sods_packages.imported.nix_config_visualizer import nix_config_visualizer
 from sods_packages.imported.nix_configargparse import nix_configargparse
 from sods_packages.imported.nix_configobj import nix_configobj
 from sods_packages.imported.nix_configshell_fb import nix_configshell_fb
@@ -21825,11 +21826,29 @@ from sods_packages.imported.nix_pqc_bench import nix_pqc_bench
 from sods_packages.imported.nix_pqcscan import nix_pqcscan
 from sods_packages.imported.nix_pqiv import nix_pqiv
 from sods_packages.imported.nix_pql import nix_pql
+from sods_packages.imported.nix_pqrs import nix_pqrs
+from sods_packages.imported.nix_pr_tracker import nix_pr_tracker
+from sods_packages.imported.nix_praat import nix_praat
+from sods_packages.imported.nix_practrand import nix_practrand
+from sods_packages.imported.nix_pragha import nix_pragha
+from sods_packages.imported.nix_pragtical import nix_pragtical
 from sods_packages.imported.nix_praw import nix_praw
 from sods_packages.imported.nix_prawcore import nix_prawcore
+from sods_packages.imported.nix_prctl import nix_prctl
+from sods_packages.imported.nix_pre_commit import nix_pre_commit
+from sods_packages.imported.nix_pre_commit_hook_ensure_sops import nix_pre_commit_hook_ensure_sops
+from sods_packages.imported.nix_pre2k import nix_pre2k
+from sods_packages.imported.nix_precice import nix_precice
+from sods_packages.imported.nix_precious import nix_precious
+from sods_packages.imported.nix_prefect import nix_prefect
 from sods_packages.imported.nix_prefixed import nix_prefixed
+from sods_packages.imported.nix_prek import nix_prek
+from sods_packages.imported.nix_prelink import nix_prelink
 from sods_packages.imported.nix_prelude import nix_prelude
 from sods_packages.imported.nix_premake import nix_premake
+from sods_packages.imported.nix_premake5 import nix_premake5
+from sods_packages.imported.nix_present import nix_present
+from sods_packages.imported.nix_presenterm import nix_presenterm
 from sods_packages.imported.nix_pretend import nix_pretend
 from sods_packages.imported.nix_pretty_hex import nix_pretty_hex
 from sods_packages.imported.nix_pretty_show import nix_pretty_show
@@ -31304,6 +31323,7 @@ PACKAGES: Map[str, Package] = Map([
   ('config-schema', nix_config_schema),
   ('config-store', nix_config_store),
   ('config-value', nix_config_value),
+  ('config-visualizer', nix_config_visualizer),
   ('configargparse', nix_configargparse),
   ('configobj', nix_configobj),
   ('configshell-fb', nix_configshell_fb),
@@ -45884,11 +45904,29 @@ PACKAGES: Map[str, Package] = Map([
   ('pqcscan', nix_pqcscan),
   ('pqiv', nix_pqiv),
   ('pql', nix_pql),
+  ('pqrs', nix_pqrs),
+  ('pr-tracker', nix_pr_tracker),
+  ('praat', nix_praat),
+  ('practrand', nix_practrand),
+  ('pragha', nix_pragha),
+  ('pragtical', nix_pragtical),
   ('praw', nix_praw),
   ('prawcore', nix_prawcore),
+  ('prctl', nix_prctl),
+  ('pre-commit', nix_pre_commit),
+  ('pre-commit-hook-ensure-sops', nix_pre_commit_hook_ensure_sops),
+  ('pre2k', nix_pre2k),
+  ('precice', nix_precice),
+  ('precious', nix_precious),
+  ('prefect', nix_prefect),
   ('prefixed', nix_prefixed),
+  ('prek', nix_prek),
+  ('prelink', nix_prelink),
   ('prelude', nix_prelude),
   ('premake', nix_premake),
+  ('premake5', nix_premake5),
+  ('present', nix_present),
+  ('presenterm', nix_presenterm),
   ('pretend', nix_pretend),
   ('pretty-hex', nix_pretty_hex),
   ('pretty-show', nix_pretty_show),

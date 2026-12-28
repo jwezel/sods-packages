@@ -1,0 +1,51 @@
+{
+  "attr": "prefetch-swiftpm-deps",
+  "error": "prefetch-swiftpm-deps: missing source metadata",
+  "metadata": {
+    "attr": "prefetch-swiftpm-deps",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/lsmh16wnbij6jbjs49y7r4fnc9fmmi9x-prefetch-swiftpm-deps.drv": {
+        "attr": "prefetch-swiftpm-deps",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/lsmh16wnbij6jbjs49y7r4fnc9fmmi9x-prefetch-swiftpm-deps.drv",
+        "homepage": "",
+        "license": "",
+        "name": "prefetch-swiftpm-deps",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/lsmh16wnbij6jbjs49y7r4fnc9fmmi9x-prefetch-swiftpm-deps.drv",
+    "homepage": "",
+    "license": "",
+    "name": "prefetch-swiftpm-deps",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
