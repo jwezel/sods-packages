@@ -13239,6 +13239,9 @@
     "variable": "nix_OpenCorsairLink"
   },
   "OpenIPMI": {
+    "aliases": [
+      "openipmi"
+    ],
     "attr": "dependency:/nix/store/2ksmh3ksy2w8almm6i4misvmigdnrdxa-OpenIPMI-2.0.37.drv",
     "module": "nix_OpenIPMI",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -119795,6 +119798,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_open_interpreter"
   },
+  "open-iscsi": {
+    "attr": "openiscsi",
+    "module": "nix_open_iscsi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_iscsi"
+  },
   "open-isns": {
     "attr": "open-isns",
     "module": "nix_open_isns",
@@ -120541,10 +120550,16 @@
     "variable": "nix_openimagedenoise"
   },
   "openimageio": {
-    "attr": "dependency:/nix/store/x8i2r6yfbl4mfxjzwjjdl7jl3ss3l80s-openimageio-3.1.18.1.drv",
+    "attr": "openimageio",
     "module": "nix_openimageio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openimageio"
+  },
+  "openjade": {
+    "attr": "openjade",
+    "module": "nix_openjade",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openjade"
   },
   "openjdk": {
     "aliases": [
@@ -120556,9 +120571,15 @@
       "jdk27",
       "jdk8",
       "jre",
-      "jre8"
+      "jre8",
+      "openjdk11",
+      "openjdk17",
+      "openjdk21",
+      "openjdk25",
+      "openjdk27",
+      "openjdk8"
     ],
-    "attr": "dependency:/nix/store/08hh01dkl3wpy25vri8ls0i374w5y8dr-openjdk-21.0.13.1+2.drv",
+    "attr": "openjdk",
     "module": "nix_openjdk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openjdk"
@@ -120603,7 +120624,14 @@
       "jdk8_headless",
       "jdk_headless",
       "jre8_headless",
-      "jre_headless"
+      "jre_headless",
+      "openjdk11_headless",
+      "openjdk17_headless",
+      "openjdk21_headless",
+      "openjdk25_headless",
+      "openjdk27_headless",
+      "openjdk8_headless",
+      "openjdk_headless"
     ],
     "attr": "dependency:/nix/store/1bmn2zyrhhj7693fq93bx297w01cdxs1-openjdk-headless-21.0.13.1+2.drv",
     "module": "nix_openjdk_headless",
@@ -120647,6 +120675,17 @@
     "module": "nix_openjdk_minimal_jre",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openjdk_minimal_jre"
+  },
+  "openjfx-modular-sdk": {
+    "aliases": [
+      "openjfx17",
+      "openjfx21",
+      "openjfx25"
+    ],
+    "attr": "openjfx",
+    "module": "nix_openjfx_modular_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openjfx_modular_sdk"
   },
   "openjpeg": {
     "attr": "dependency:/nix/store/xzqa02mnvhzvq1cr04ns44bq1cvgnc2x-openjpeg-2.5.4.drv",
@@ -131042,6 +131081,16 @@
     "module": "nix_temporary",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_temporary"
+  },
+  "temurin-bin": {
+    "aliases": [
+      "openjdk17-bootstrap",
+      "openjdk8-bootstrap"
+    ],
+    "attr": "openjdk11-bootstrap",
+    "module": "nix_temurin_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_temurin_bin"
   },
   "tenacity": {
     "attr": "dependency:/nix/store/dngnvxzpjwpz81nlx54b6f32n10pmys1-python3.14-tenacity-9.2.0.drv",

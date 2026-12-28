@@ -19500,6 +19500,7 @@ from sods_packages.imported.nix_open_fonts import nix_open_fonts
 from sods_packages.imported.nix_open_fprintd import nix_open_fprintd
 from sods_packages.imported.nix_open_in_mpv import nix_open_in_mpv
 from sods_packages.imported.nix_open_interpreter import nix_open_interpreter
+from sods_packages.imported.nix_open_iscsi import nix_open_iscsi
 from sods_packages.imported.nix_open_isns import nix_open_isns
 from sods_packages.imported.nix_open_pdf_sign import nix_open_pdf_sign
 from sods_packages.imported.nix_open_policy_agent import nix_open_policy_agent
@@ -19620,6 +19621,7 @@ from sods_packages.imported.nix_openhantek6022 import nix_openhantek6022
 from sods_packages.imported.nix_openhue_cli import nix_openhue_cli
 from sods_packages.imported.nix_openimagedenoise import nix_openimagedenoise
 from sods_packages.imported.nix_openimageio import nix_openimageio
+from sods_packages.imported.nix_openjade import nix_openjade
 from sods_packages.imported.nix_openjdk import nix_openjdk
 from sods_packages.imported.nix_openjdk_11_0_33_1_1 import nix_openjdk_11_0_33_1_1
 from sods_packages.imported.nix_openjdk_17_0_21_1_2 import nix_openjdk_17_0_21_1_2
@@ -19632,6 +19634,7 @@ from sods_packages.imported.nix_openjdk_headless_17_0_21_1_2 import nix_openjdk_
 from sods_packages.imported.nix_openjdk_headless_25_0_5_1_2 import nix_openjdk_headless_25_0_5_1_2
 from sods_packages.imported.nix_openjdk_headless_8u514_b01 import nix_openjdk_headless_8u514_b01
 from sods_packages.imported.nix_openjdk_minimal_jre import nix_openjdk_minimal_jre
+from sods_packages.imported.nix_openjfx_modular_sdk import nix_openjfx_modular_sdk
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_openjph import nix_openjph
 from sods_packages.imported.nix_openldap import nix_openldap
@@ -21359,6 +21362,7 @@ from sods_packages.imported.nix_template_haskell_lift import nix_template_haskel
 from sods_packages.imported.nix_tempora import nix_tempora
 from sods_packages.imported.nix_temporal_capi import nix_temporal_capi
 from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_temurin_bin import nix_temurin_bin
 from sods_packages.imported.nix_tenacity import nix_tenacity
 from sods_packages.imported.nix_tensile import nix_tensile
 from sods_packages.imported.nix_tensorboard import nix_tensorboard
@@ -41658,6 +41662,7 @@ PACKAGES: Map[str, Package] = Map([
   ('open-fprintd', nix_open_fprintd),
   ('open-in-mpv', nix_open_in_mpv),
   ('open-interpreter', nix_open_interpreter),
+  ('open-iscsi', nix_open_iscsi),
   ('open-isns', nix_open_isns),
   ('open-pdf-sign', nix_open_pdf_sign),
   ('open-policy-agent', nix_open_policy_agent),
@@ -41778,6 +41783,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openhue-cli', nix_openhue_cli),
   ('openimagedenoise', nix_openimagedenoise),
   ('openimageio', nix_openimageio),
+  ('openjade', nix_openjade),
   ('openjdk', nix_openjdk),
   ('openjdk-11.0.33.1+1', nix_openjdk_11_0_33_1_1),
   ('openjdk-17.0.21.1+2', nix_openjdk_17_0_21_1_2),
@@ -41790,6 +41796,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openjdk-headless-25.0.5.1+2', nix_openjdk_headless_25_0_5_1_2),
   ('openjdk-headless-8u514-b01', nix_openjdk_headless_8u514_b01),
   ('openjdk-minimal-jre', nix_openjdk_minimal_jre),
+  ('openjfx-modular-sdk', nix_openjfx_modular_sdk),
   ('openjpeg', nix_openjpeg),
   ('openjph', nix_openjph),
   ('openldap', nix_openldap),
@@ -43517,6 +43524,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tempora', nix_tempora),
   ('temporal_capi', nix_temporal_capi),
   ('temporary', nix_temporary),
+  ('temurin-bin', nix_temurin_bin),
   ('tenacity', nix_tenacity),
   ('tensile', nix_tensile),
   ('tensorboard', nix_tensorboard),
