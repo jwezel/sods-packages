@@ -7414,6 +7414,7 @@ from sods_packages.imported.nix_cyrus_imapd import nix_cyrus_imapd
 from sods_packages.imported.nix_cyrus_sasl import nix_cyrus_sasl
 from sods_packages.imported.nix_cyrus_sasl_xoauth2 import nix_cyrus_sasl_xoauth2
 from sods_packages.imported.nix_cython import nix_cython
+from sods_packages.imported.nix_cython_3_2_5 import nix_cython_3_2_5
 from sods_packages.imported.nix_cython_test_exception_raiser import nix_cython_test_exception_raiser
 from sods_packages.imported.nix_cytoscape import nix_cytoscape
 from sods_packages.imported.nix_cz_cli import nix_cz_cli
@@ -8863,6 +8864,7 @@ from sods_packages.imported.nix_enhanced_ctorrent_dhn import nix_enhanced_ctorre
 from sods_packages.imported.nix_enigma import nix_enigma
 from sods_packages.imported.nix_enjarify import nix_enjarify
 from sods_packages.imported.nix_enkei import nix_enkei
+from sods_packages.imported.nix_enlighten import nix_enlighten
 from sods_packages.imported.nix_enochecker_core import nix_enochecker_core
 from sods_packages.imported.nix_enochecker_test import nix_enochecker_test
 from sods_packages.imported.nix_enpass import nix_enpass
@@ -14203,6 +14205,8 @@ from sods_packages.imported.nix_kitty_img import nix_kitty_img
 from sods_packages.imported.nix_kitty_themes import nix_kitty_themes
 from sods_packages.imported.nix_kittycad_kcl_lsp import nix_kittycad_kcl_lsp
 from sods_packages.imported.nix_kittysay import nix_kittysay
+from sods_packages.imported.nix_kivy import nix_kivy
+from sods_packages.imported.nix_kivy_garden import nix_kivy_garden
 from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
 from sods_packages.imported.nix_kiwix import nix_kiwix
 from sods_packages.imported.nix_kiwix_tools import nix_kiwix_tools
@@ -18843,12 +18847,28 @@ from sods_packages.imported.nix_nsd import nix_nsd
 from sods_packages.imported.nix_nsdiff import nix_nsdiff
 from sods_packages.imported.nix_nsf_ordlista import nix_nsf_ordlista
 from sods_packages.imported.nix_nsgenbind import nix_nsgenbind
+from sods_packages.imported.nix_nsh import nix_nsh
+from sods_packages.imported.nix_nsis import nix_nsis
+from sods_packages.imported.nix_nsjail import nix_nsjail
+from sods_packages.imported.nix_nsnake import nix_nsnake
+from sods_packages.imported.nix_nsncd import nix_nsncd
+from sods_packages.imported.nix_nsplist import nix_nsplist
 from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_nsq import nix_nsq
 from sods_packages.imported.nix_nss import nix_nss
 from sods_packages.imported.nix_nss_3_135 import nix_nss_3_135
 from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
 from sods_packages.imported.nix_nss_mdns import nix_nss_mdns
+from sods_packages.imported.nix_nss_pam_ldapd import nix_nss_pam_ldapd
+from sods_packages.imported.nix_nss_ldap import nix_nss_ldap
 from sods_packages.imported.nix_nss_wrapper import nix_nss_wrapper
+from sods_packages.imported.nix_nsss import nix_nsss
+from sods_packages.imported.nix_nstool import nix_nstool
+from sods_packages.imported.nix_nsxiv import nix_nsxiv
+from sods_packages.imported.nix_nsync import nix_nsync
+from sods_packages.imported.nix_nsz import nix_nsz
+from sods_packages.imported.nix_ntdswolf import nix_ntdswolf
+from sods_packages.imported.nix_ntfs2btrfs import nix_ntfs2btrfs
 from sods_packages.imported.nix_ntfs3g import nix_ntfs3g
 from sods_packages.imported.nix_ntirpc import nix_ntirpc
 from sods_packages.imported.nix_ntk import nix_ntk
@@ -19478,6 +19498,7 @@ from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
 from sods_packages.imported.nix_ppxlib_jane_0_17_2 import nix_ppxlib_jane_0_17_2
 from sods_packages.imported.nix_praw import nix_praw
 from sods_packages.imported.nix_prawcore import nix_prawcore
+from sods_packages.imported.nix_prefixed import nix_prefixed
 from sods_packages.imported.nix_premake import nix_premake
 from sods_packages.imported.nix_pretend import nix_pretend
 from sods_packages.imported.nix_pretty_hex import nix_pretty_hex
@@ -28966,6 +28987,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cyrus-sasl', nix_cyrus_sasl),
   ('cyrus-sasl-xoauth2', nix_cyrus_sasl_xoauth2),
   ('cython', nix_cython),
+  ('cython-3.2.5', nix_cython_3_2_5),
   ('cython-test-exception-raiser', nix_cython_test_exception_raiser),
   ('cytoscape', nix_cytoscape),
   ('cz-cli', nix_cz_cli),
@@ -30415,6 +30437,7 @@ PACKAGES: Map[str, Package] = Map([
   ('enigma', nix_enigma),
   ('enjarify', nix_enjarify),
   ('enkei', nix_enkei),
+  ('enlighten', nix_enlighten),
   ('enochecker-core', nix_enochecker_core),
   ('enochecker-test', nix_enochecker_test),
   ('enpass', nix_enpass),
@@ -35755,6 +35778,8 @@ PACKAGES: Map[str, Package] = Map([
   ('kitty-themes', nix_kitty_themes),
   ('kittycad-kcl-lsp', nix_kittycad_kcl_lsp),
   ('kittysay', nix_kittysay),
+  ('kivy', nix_kivy),
+  ('kivy-garden', nix_kivy_garden),
   ('kiwisolver', nix_kiwisolver),
   ('kiwix', nix_kiwix),
   ('kiwix-tools', nix_kiwix_tools),
@@ -40395,12 +40420,28 @@ PACKAGES: Map[str, Package] = Map([
   ('nsdiff', nix_nsdiff),
   ('nsf-ordlista', nix_nsf_ordlista),
   ('nsgenbind', nix_nsgenbind),
+  ('nsh', nix_nsh),
+  ('nsis', nix_nsis),
+  ('nsjail', nix_nsjail),
+  ('nsnake', nix_nsnake),
+  ('nsncd', nix_nsncd),
+  ('nsplist', nix_nsplist),
   ('nspr', nix_nspr),
+  ('nsq', nix_nsq),
   ('nss', nix_nss),
   ('nss-3.135', nix_nss_3_135),
   ('nss-cacert', nix_nss_cacert),
   ('nss-mdns', nix_nss_mdns),
+  ('nss-pam-ldapd', nix_nss_pam_ldapd),
+  ('nss_ldap', nix_nss_ldap),
   ('nss_wrapper', nix_nss_wrapper),
+  ('nsss', nix_nsss),
+  ('nstool', nix_nstool),
+  ('nsxiv', nix_nsxiv),
+  ('nsync', nix_nsync),
+  ('nsz', nix_nsz),
+  ('ntdswolf', nix_ntdswolf),
+  ('ntfs2btrfs', nix_ntfs2btrfs),
   ('ntfs3g', nix_ntfs3g),
   ('ntirpc', nix_ntirpc),
   ('ntk', nix_ntk),
@@ -41030,6 +41071,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ppxlib_jane-0.17.2', nix_ppxlib_jane_0_17_2),
   ('praw', nix_praw),
   ('prawcore', nix_prawcore),
+  ('prefixed', nix_prefixed),
   ('premake', nix_premake),
   ('pretend', nix_pretend),
   ('pretty-hex', nix_pretty_hex),
