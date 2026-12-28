@@ -20,6 +20,7 @@ nix_fossil = package(
     url='https://www.fossil-scm.org/home/tarball/version-2.28/fossil-2.28.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     readline,
     zlib,

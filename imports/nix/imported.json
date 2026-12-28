@@ -114249,6 +114249,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nix_prefetch_docker"
   },
+  "nix-prefetch-fossil": {
+    "attr": "nix-prefetch-fossil",
+    "module": "nix_nix_prefetch_fossil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nix_prefetch_fossil"
+  },
   "nix-prefetch-github": {
     "attr": "nix-prefetch-github",
     "module": "nix_nix_prefetch_github",

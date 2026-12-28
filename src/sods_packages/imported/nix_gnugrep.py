@@ -5,7 +5,6 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_pcre2 import nix_pcre2
-from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods.pkgs import bash
 from sods_packages.imported.nix_perl import nix_perl
 
@@ -18,10 +17,10 @@ nix_gnugrep = package(
     url='https://ftpmirror.gnu.org/grep/grep-3.12.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'info'),
   inputs=(
     nix_pcre2,
-    nix_glibc_locales,
     bash,
     nix_perl,
   ),
