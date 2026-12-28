@@ -22054,6 +22054,16 @@ from sods_packages.imported.nix_prometheus_opnsense_exporter import nix_promethe
 from sods_packages.imported.nix_prometheus_packet_sd import nix_prometheus_packet_sd
 from sods_packages.imported.nix_prometheus_paperless_exporter import nix_prometheus_paperless_exporter
 from sods_packages.imported.nix_prometheus_podman_exporter import nix_prometheus_podman_exporter
+from sods_packages.imported.nix_prometheus_qbittorrent_exporter import nix_prometheus_qbittorrent_exporter
+from sods_packages.imported.nix_prometheus_rasdaemon_exporter import nix_prometheus_rasdaemon_exporter
+from sods_packages.imported.nix_prometheus_restic_exporter import nix_prometheus_restic_exporter
+from sods_packages.imported.nix_prometheus_siebenmann_zfs_exporter import nix_prometheus_siebenmann_zfs_exporter
+from sods_packages.imported.nix_prometheus_slurm_exporter import nix_prometheus_slurm_exporter
+from sods_packages.imported.nix_prometheus_snowflake_exporter import nix_prometheus_snowflake_exporter
+from sods_packages.imported.nix_prometheus_solaredge_exporter import nix_prometheus_solaredge_exporter
+from sods_packages.imported.nix_prometheus_speedtest_exporter import nix_prometheus_speedtest_exporter
+from sods_packages.imported.nix_prometheus_storagebox_exporter import nix_prometheus_storagebox_exporter
+from sods_packages.imported.nix_prometheus_pve_exporter import nix_prometheus_pve_exporter
 from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
 from sods_packages.imported.nix_proot import nix_proot
 from sods_packages.imported.nix_propcache import nix_propcache
@@ -22081,6 +22091,7 @@ from sods_packages.imported.nix_protoc_go_inject_tag import nix_protoc_go_inject
 from sods_packages.imported.nix_protoletariat import nix_protoletariat
 from sods_packages.imported.nix_protolude import nix_protolude
 from sods_packages.imported.nix_protozero import nix_protozero
+from sods_packages.imported.nix_proxmoxer import nix_proxmoxer
 from sods_packages.imported.nix_proxsuite import nix_proxsuite
 from sods_packages.imported.nix_proxy_py import nix_proxy_py
 from sods_packages.imported.nix_prrte import nix_prrte
@@ -22119,6 +22130,7 @@ from sods_packages.imported.nix_puremagic import nix_puremagic
 from sods_packages.imported.nix_puresat import nix_puresat
 from sods_packages.imported.nix_purl import nix_purl
 from sods_packages.imported.nix_purpose import nix_purpose
+from sods_packages.imported.nix_pushgateway import nix_pushgateway
 from sods_packages.imported.nix_pwdlib import nix_pwdlib
 from sods_packages.imported.nix_py import nix_py
 from sods_packages.imported.nix_py_cpuinfo import nix_py_cpuinfo
@@ -22531,6 +22543,7 @@ from sods_packages.imported.nix_qwt_6_3_0 import nix_qwt_6_3_0
 from sods_packages.imported.nix_qxmpp import nix_qxmpp
 from sods_packages.imported.nix_qzxing import nix_qzxing
 from sods_packages.imported.nix_rabbitmq_c import nix_rabbitmq_c
+from sods_packages.imported.nix_rabbitmq_exporter import nix_rabbitmq_exporter
 from sods_packages.imported.nix_radare2 import nix_radare2
 from sods_packages.imported.nix_radcli import nix_radcli
 from sods_packages.imported.nix_radicale import nix_radicale
@@ -22592,6 +22605,7 @@ from sods_packages.imported.nix_recurring_ical_events import nix_recurring_ical_
 from sods_packages.imported.nix_recursion import nix_recursion
 from sods_packages.imported.nix_recv import nix_recv
 from sods_packages.imported.nix_redis import nix_redis
+from sods_packages.imported.nix_redis_exporter import nix_redis_exporter
 from sods_packages.imported.nix_redland import nix_redland
 from sods_packages.imported.nix_ref_tf import nix_ref_tf
 from sods_packages.imported.nix_refact import nix_refact
@@ -22707,6 +22721,7 @@ from sods_packages.imported.nix_rtaudio_5_2_0 import nix_rtaudio_5_2_0
 from sods_packages.imported.nix_rtg_tools import nix_rtg_tools
 from sods_packages.imported.nix_rtl_sdr_blog import nix_rtl_sdr_blog
 from sods_packages.imported.nix_rtl_sdr_librtlsdr import nix_rtl_sdr_librtlsdr
+from sods_packages.imported.nix_rtl_433_exporter import nix_rtl_433_exporter
 from sods_packages.imported.nix_rtmidi import nix_rtmidi
 from sods_packages.imported.nix_rtmpdump import nix_rtmpdump
 from sods_packages.imported.nix_rtrlib import nix_rtrlib
@@ -22830,6 +22845,8 @@ from sods_packages.imported.nix_rvar import nix_rvar
 from sods_packages.imported.nix_rygel import nix_rygel
 from sods_packages.imported.nix_s2n_tls import nix_s2n_tls
 from sods_packages.imported.nix_s3transfer import nix_s3transfer
+from sods_packages.imported.nix_sabnzbd_exporter import nix_sabnzbd_exporter
+from sods_packages.imported.nix_sachet import nix_sachet
 from sods_packages.imported.nix_safe import nix_safe
 from sods_packages.imported.nix_safe_exceptions import nix_safe_exceptions
 from sods_packages.imported.nix_safe_pysha3 import nix_safe_pysha3
@@ -22889,6 +22906,7 @@ from sods_packages.imported.nix_scour import nix_scour
 from sods_packages.imported.nix_scramp import nix_scramp
 from sods_packages.imported.nix_scrap_engine import nix_scrap_engine
 from sods_packages.imported.nix_screen import nix_screen
+from sods_packages.imported.nix_script_exporter import nix_script_exporter
 from sods_packages.imported.nix_scrypt import nix_scrypt
 from sods_packages.imported.nix_scrypt_0_9_4 import nix_scrypt_0_9_4
 from sods_packages.imported.nix_sd import nix_sd
@@ -22990,6 +23008,7 @@ from sods_packages.imported.nix_shell import nix_shell
 from sods_packages.imported.nix_shell_escape import nix_shell_escape
 from sods_packages.imported.nix_shellingham import nix_shellingham
 from sods_packages.imported.nix_shellspec import nix_shellspec
+from sods_packages.imported.nix_shelly_exporter import nix_shelly_exporter
 from sods_packages.imported.nix_sherpa_onnx import nix_sherpa_onnx
 from sods_packages.imported.nix_shiboken2 import nix_shiboken2
 from sods_packages.imported.nix_shiboken6 import nix_shiboken6
@@ -23043,9 +23062,11 @@ from sods_packages.imported.nix_slirp4netns import nix_slirp4netns
 from sods_packages.imported.nix_slop import nix_slop
 from sods_packages.imported.nix_small import nix_small
 from sods_packages.imported.nix_smallcheck import nix_smallcheck
+from sods_packages.imported.nix_smartctl_exporter import nix_smartctl_exporter
 from sods_packages.imported.nix_smartypants import nix_smartypants
 from sods_packages.imported.nix_smbus_cffi import nix_smbus_cffi
 from sods_packages.imported.nix_smmap import nix_smmap
+from sods_packages.imported.nix_smokeping_prober import nix_smokeping_prober
 from sods_packages.imported.nix_smooth import nix_smooth
 from sods_packages.imported.nix_smpeg import nix_smpeg
 from sods_packages.imported.nix_smpq import nix_smpq
@@ -23058,6 +23079,7 @@ from sods_packages.imported.nix_snappy import nix_snappy
 from sods_packages.imported.nix_sndio import nix_sndio
 from sods_packages.imported.nix_sniffio import nix_sniffio
 from sods_packages.imported.nix_sniglet import nix_sniglet
+from sods_packages.imported.nix_snmp_exporter import nix_snmp_exporter
 from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
 from sods_packages.imported.nix_snowflake import nix_snowflake
 from sods_packages.imported.nix_soapysdr import nix_soapysdr
@@ -23165,6 +23187,7 @@ from sods_packages.imported.nix_spool import nix_spool
 from sods_packages.imported.nix_spooles import nix_spooles
 from sods_packages.imported.nix_spotifast import nix_spotifast
 from sods_packages.imported.nix_spral import nix_spral
+from sods_packages.imported.nix_sql_exporter import nix_sql_exporter
 from sods_packages.imported.nix_sqlalchemy import nix_sqlalchemy
 from sods_packages.imported.nix_sqlalchemy_utils import nix_sqlalchemy_utils
 from sods_packages.imported.nix_sqlcipher import nix_sqlcipher
@@ -23184,6 +23207,7 @@ from sods_packages.imported.nix_sqlite_orm import nix_sqlite_orm
 from sods_packages.imported.nix_sqlparse import nix_sqlparse
 from sods_packages.imported.nix_squashfs_tools import nix_squashfs_tools
 from sods_packages.imported.nix_squashfuse import nix_squashfuse
+from sods_packages.imported.nix_squid_exporter import nix_squid_exporter
 from sods_packages.imported.nix_sratom import nix_sratom
 from sods_packages.imported.nix_srcloc import nix_srcloc
 from sods_packages.imported.nix_srecord import nix_srecord
@@ -23209,6 +23233,7 @@ from sods_packages.imported.nix_starlark import nix_starlark
 from sods_packages.imported.nix_starlette import nix_starlette
 from sods_packages.imported.nix_statistics import nix_statistics
 from sods_packages.imported.nix_statsd import nix_statsd
+from sods_packages.imported.nix_statsd_exporter import nix_statsd_exporter
 from sods_packages.imported.nix_statsmodels import nix_statsmodels
 from sods_packages.imported.nix_stb import nix_stb
 from sods_packages.imported.nix_stdcompat import nix_stdcompat
@@ -23275,6 +23300,7 @@ from sods_packages.imported.nix_superlu import nix_superlu
 from sods_packages.imported.nix_superlu_dist import nix_superlu_dist
 from sods_packages.imported.nix_superscs import nix_superscs
 from sods_packages.imported.nix_sure import nix_sure
+from sods_packages.imported.nix_surfboard_exporter import nix_surfboard_exporter
 from sods_packages.imported.nix_surgescript import nix_surgescript
 from sods_packages.imported.nix_sv_lang import nix_sv_lang
 from sods_packages.imported.nix_svgwrite import nix_svgwrite
@@ -46294,6 +46320,16 @@ PACKAGES: Map[str, Package] = Map([
   ('prometheus-packet-sd', nix_prometheus_packet_sd),
   ('prometheus-paperless-exporter', nix_prometheus_paperless_exporter),
   ('prometheus-podman-exporter', nix_prometheus_podman_exporter),
+  ('prometheus-qbittorrent-exporter', nix_prometheus_qbittorrent_exporter),
+  ('prometheus-rasdaemon-exporter', nix_prometheus_rasdaemon_exporter),
+  ('prometheus-restic-exporter', nix_prometheus_restic_exporter),
+  ('prometheus-siebenmann-zfs-exporter', nix_prometheus_siebenmann_zfs_exporter),
+  ('prometheus-slurm-exporter', nix_prometheus_slurm_exporter),
+  ('prometheus-snowflake-exporter', nix_prometheus_snowflake_exporter),
+  ('prometheus-solaredge-exporter', nix_prometheus_solaredge_exporter),
+  ('prometheus-speedtest-exporter', nix_prometheus_speedtest_exporter),
+  ('prometheus-storagebox-exporter', nix_prometheus_storagebox_exporter),
+  ('prometheus_pve_exporter', nix_prometheus_pve_exporter),
   ('prompt-toolkit', nix_prompt_toolkit),
   ('proot', nix_proot),
   ('propcache', nix_propcache),
@@ -46321,6 +46357,7 @@ PACKAGES: Map[str, Package] = Map([
   ('protoletariat', nix_protoletariat),
   ('protolude', nix_protolude),
   ('protozero', nix_protozero),
+  ('proxmoxer', nix_proxmoxer),
   ('proxsuite', nix_proxsuite),
   ('proxy-py', nix_proxy_py),
   ('prrte', nix_prrte),
@@ -46359,6 +46396,7 @@ PACKAGES: Map[str, Package] = Map([
   ('puresat', nix_puresat),
   ('purl', nix_purl),
   ('purpose', nix_purpose),
+  ('pushgateway', nix_pushgateway),
   ('pwdlib', nix_pwdlib),
   ('py', nix_py),
   ('py-cpuinfo', nix_py_cpuinfo),
@@ -46771,6 +46809,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qxmpp', nix_qxmpp),
   ('qzxing', nix_qzxing),
   ('rabbitmq-c', nix_rabbitmq_c),
+  ('rabbitmq_exporter', nix_rabbitmq_exporter),
   ('radare2', nix_radare2),
   ('radcli', nix_radcli),
   ('radicale', nix_radicale),
@@ -46832,6 +46871,7 @@ PACKAGES: Map[str, Package] = Map([
   ('recursion', nix_recursion),
   ('recv', nix_recv),
   ('redis', nix_redis),
+  ('redis_exporter', nix_redis_exporter),
   ('redland', nix_redland),
   ('ref-tf', nix_ref_tf),
   ('refact', nix_refact),
@@ -46947,6 +46987,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rtg-tools', nix_rtg_tools),
   ('rtl-sdr-blog', nix_rtl_sdr_blog),
   ('rtl-sdr-librtlsdr', nix_rtl_sdr_librtlsdr),
+  ('rtl_433-exporter', nix_rtl_433_exporter),
   ('rtmidi', nix_rtmidi),
   ('rtmpdump', nix_rtmpdump),
   ('rtrlib', nix_rtrlib),
@@ -47070,6 +47111,8 @@ PACKAGES: Map[str, Package] = Map([
   ('rygel', nix_rygel),
   ('s2n-tls', nix_s2n_tls),
   ('s3transfer', nix_s3transfer),
+  ('sabnzbd_exporter', nix_sabnzbd_exporter),
+  ('sachet', nix_sachet),
   ('safe', nix_safe),
   ('safe-exceptions', nix_safe_exceptions),
   ('safe-pysha3', nix_safe_pysha3),
@@ -47129,6 +47172,7 @@ PACKAGES: Map[str, Package] = Map([
   ('scramp', nix_scramp),
   ('scrap-engine', nix_scrap_engine),
   ('screen', nix_screen),
+  ('script_exporter', nix_script_exporter),
   ('scrypt', nix_scrypt),
   ('scrypt-0.9.4', nix_scrypt_0_9_4),
   ('sd', nix_sd),
@@ -47230,6 +47274,7 @@ PACKAGES: Map[str, Package] = Map([
   ('shell-escape', nix_shell_escape),
   ('shellingham', nix_shellingham),
   ('shellspec', nix_shellspec),
+  ('shelly_exporter', nix_shelly_exporter),
   ('sherpa-onnx', nix_sherpa_onnx),
   ('shiboken2', nix_shiboken2),
   ('shiboken6', nix_shiboken6),
@@ -47283,9 +47328,11 @@ PACKAGES: Map[str, Package] = Map([
   ('slop', nix_slop),
   ('small', nix_small),
   ('smallcheck', nix_smallcheck),
+  ('smartctl_exporter', nix_smartctl_exporter),
   ('smartypants', nix_smartypants),
   ('smbus-cffi', nix_smbus_cffi),
   ('smmap', nix_smmap),
+  ('smokeping_prober', nix_smokeping_prober),
   ('smooth', nix_smooth),
   ('smpeg', nix_smpeg),
   ('smpq', nix_smpq),
@@ -47298,6 +47345,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sndio', nix_sndio),
   ('sniffio', nix_sniffio),
   ('sniglet', nix_sniglet),
+  ('snmp_exporter', nix_snmp_exporter),
   ('snowballstemmer', nix_snowballstemmer),
   ('snowflake', nix_snowflake),
   ('soapysdr', nix_soapysdr),
@@ -47405,6 +47453,7 @@ PACKAGES: Map[str, Package] = Map([
   ('spooles', nix_spooles),
   ('spotifast', nix_spotifast),
   ('spral', nix_spral),
+  ('sql_exporter', nix_sql_exporter),
   ('sqlalchemy', nix_sqlalchemy),
   ('sqlalchemy-utils', nix_sqlalchemy_utils),
   ('sqlcipher', nix_sqlcipher),
@@ -47424,6 +47473,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sqlparse', nix_sqlparse),
   ('squashfs-tools', nix_squashfs_tools),
   ('squashfuse', nix_squashfuse),
+  ('squid-exporter', nix_squid_exporter),
   ('sratom', nix_sratom),
   ('srcloc', nix_srcloc),
   ('srecord', nix_srecord),
@@ -47449,6 +47499,7 @@ PACKAGES: Map[str, Package] = Map([
   ('starlette', nix_starlette),
   ('statistics', nix_statistics),
   ('statsd', nix_statsd),
+  ('statsd_exporter', nix_statsd_exporter),
   ('statsmodels', nix_statsmodels),
   ('stb', nix_stb),
   ('stdcompat', nix_stdcompat),
@@ -47515,6 +47566,7 @@ PACKAGES: Map[str, Package] = Map([
   ('superlu_dist', nix_superlu_dist),
   ('superscs', nix_superscs),
   ('sure', nix_sure),
+  ('surfboard_exporter', nix_surfboard_exporter),
   ('surgescript', nix_surgescript),
   ('sv-lang', nix_sv_lang),
   ('svgwrite', nix_svgwrite),
