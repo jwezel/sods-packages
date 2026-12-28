@@ -18036,10 +18036,33 @@ from sods_packages.imported.nix_nautilus_open_any_terminal import nix_nautilus_o
 from sods_packages.imported.nix_nautilus_open_in_blackbox import nix_nautilus_open_in_blackbox
 from sods_packages.imported.nix_nautilus_python import nix_nautilus_python
 from sods_packages.imported.nix_nauty import nix_nauty
+from sods_packages.imported.nix_nav import nix_nav
+from sods_packages.imported.nix_navi import nix_navi
+from sods_packages.imported.nix_navicat_premium import nix_navicat_premium
+from sods_packages.imported.nix_navidrome import nix_navidrome
+from sods_packages.imported.nix_navidrome_wrapped import nix_navidrome_wrapped
+from sods_packages.imported.nix_navilu_font import nix_navilu_font
+from sods_packages.imported.nix_nawk import nix_nawk
+from sods_packages.imported.nix_nb import nix_nb
+from sods_packages.imported.nix_nb_cli import nix_nb_cli
+from sods_packages.imported.nix_nbcat import nix_nbcat
 from sods_packages.imported.nix_nbclient import nix_nbclient
 from sods_packages.imported.nix_nbconvert import nix_nbconvert
+from sods_packages.imported.nix_nbd import nix_nbd
+from sods_packages.imported.nix_nbdkit import nix_nbdkit
+from sods_packages.imported.nix_nbench_byte import nix_nbench_byte
+from sods_packages.imported.nix_nbfc_linux import nix_nbfc_linux
 from sods_packages.imported.nix_nbformat import nix_nbformat
 from sods_packages.imported.nix_nbmake import nix_nbmake
+from sods_packages.imported.nix_nbmerge import nix_nbmerge
+from sods_packages.imported.nix_nbping import nix_nbping
+from sods_packages.imported.nix_nbqa import nix_nbqa
+from sods_packages.imported.nix_nbsdgames import nix_nbsdgames
+from sods_packages.imported.nix_nbstripout import nix_nbstripout
+from sods_packages.imported.nix_nbted import nix_nbted
+from sods_packages.imported.nix_nbtscan import nix_nbtscan
+from sods_packages.imported.nix_nbtscanner import nix_nbtscanner
+from sods_packages.imported.nix_nbutools import nix_nbutools
 from sods_packages.imported.nix_nbytes import nix_nbytes
 from sods_packages.imported.nix_ncompress import nix_ncompress
 from sods_packages.imported.nix_ncurses_abi5_compat import nix_ncurses_abi5_compat
@@ -38796,10 +38819,33 @@ PACKAGES: Map[str, Package] = Map([
   ('nautilus-open-in-blackbox', nix_nautilus_open_in_blackbox),
   ('nautilus-python', nix_nautilus_python),
   ('nauty', nix_nauty),
+  ('nav', nix_nav),
+  ('navi', nix_navi),
+  ('navicat-premium', nix_navicat_premium),
+  ('navidrome', nix_navidrome),
+  ('navidrome-wrapped', nix_navidrome_wrapped),
+  ('navilu-font', nix_navilu_font),
+  ('nawk', nix_nawk),
+  ('nb', nix_nb),
+  ('nb-cli', nix_nb_cli),
+  ('nbcat', nix_nbcat),
   ('nbclient', nix_nbclient),
   ('nbconvert', nix_nbconvert),
+  ('nbd', nix_nbd),
+  ('nbdkit', nix_nbdkit),
+  ('nbench-byte', nix_nbench_byte),
+  ('nbfc-linux', nix_nbfc_linux),
   ('nbformat', nix_nbformat),
   ('nbmake', nix_nbmake),
+  ('nbmerge', nix_nbmerge),
+  ('nbping', nix_nbping),
+  ('nbqa', nix_nbqa),
+  ('nbsdgames', nix_nbsdgames),
+  ('nbstripout', nix_nbstripout),
+  ('nbted', nix_nbted),
+  ('nbtscan', nix_nbtscan),
+  ('nbtscanner', nix_nbtscanner),
+  ('nbutools', nix_nbutools),
   ('nbytes', nix_nbytes),
   ('ncompress', nix_ncompress),
   ('ncurses-abi5-compat', nix_ncurses_abi5_compat),

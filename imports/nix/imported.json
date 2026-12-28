@@ -110789,10 +110789,70 @@
     "variable": "nix_nautilus_python"
   },
   "nauty": {
-    "attr": "dependency:/nix/store/lfd5llipqj8i7j7zyjv22laf7cx9ivnr-nauty-2.9.3.drv",
+    "attr": "nauty",
     "module": "nix_nauty",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nauty"
+  },
+  "nav": {
+    "attr": "nav",
+    "module": "nix_nav",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nav"
+  },
+  "navi": {
+    "attr": "navi",
+    "module": "nix_navi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_navi"
+  },
+  "navicat-premium": {
+    "attr": "navicat-premium",
+    "module": "nix_navicat_premium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_navicat_premium"
+  },
+  "navidrome": {
+    "attr": "navidrome-unwrapped",
+    "module": "nix_navidrome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_navidrome"
+  },
+  "navidrome-wrapped": {
+    "attr": "navidrome",
+    "module": "nix_navidrome_wrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_navidrome_wrapped"
+  },
+  "navilu-font": {
+    "attr": "navilu-font",
+    "module": "nix_navilu_font",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_navilu_font"
+  },
+  "nawk": {
+    "attr": "nawk",
+    "module": "nix_nawk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nawk"
+  },
+  "nb": {
+    "attr": "nb",
+    "module": "nix_nb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nb"
+  },
+  "nb-cli": {
+    "attr": "nb-cli",
+    "module": "nix_nb_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nb_cli"
+  },
+  "nbcat": {
+    "attr": "nbcat",
+    "module": "nix_nbcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbcat"
   },
   "nbclient": {
     "attr": "dependency:/nix/store/m0dl767w0x9w4szgyalx5rq0c0g381x9-python3.14-nbclient-0.10.4.drv",
@@ -110806,6 +110866,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nbconvert"
   },
+  "nbd": {
+    "attr": "nbd",
+    "module": "nix_nbd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbd"
+  },
+  "nbdkit": {
+    "attr": "nbdkit",
+    "module": "nix_nbdkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbdkit"
+  },
+  "nbench-byte": {
+    "attr": "nbench",
+    "module": "nix_nbench_byte",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbench_byte"
+  },
+  "nbfc-linux": {
+    "attr": "nbfc-linux",
+    "module": "nix_nbfc_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbfc_linux"
+  },
   "nbformat": {
     "attr": "dependency:/nix/store/sbadf9gjcfqck9dj0x4ks91yzk8fj18i-python3.14-nbformat-5.11.1.drv",
     "module": "nix_nbformat",
@@ -110817,6 +110901,60 @@
     "module": "nix_nbmake",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nbmake"
+  },
+  "nbmerge": {
+    "attr": "nbmerge",
+    "module": "nix_nbmerge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbmerge"
+  },
+  "nbping": {
+    "attr": "nbping",
+    "module": "nix_nbping",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbping"
+  },
+  "nbqa": {
+    "attr": "nbqa",
+    "module": "nix_nbqa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbqa"
+  },
+  "nbsdgames": {
+    "attr": "nbsdgames",
+    "module": "nix_nbsdgames",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbsdgames"
+  },
+  "nbstripout": {
+    "attr": "nbstripout",
+    "module": "nix_nbstripout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbstripout"
+  },
+  "nbted": {
+    "attr": "nbted",
+    "module": "nix_nbted",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbted"
+  },
+  "nbtscan": {
+    "attr": "nbtscan",
+    "module": "nix_nbtscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbtscan"
+  },
+  "nbtscanner": {
+    "attr": "nbtscanner",
+    "module": "nix_nbtscanner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbtscanner"
+  },
+  "nbutools": {
+    "attr": "nbutools",
+    "module": "nix_nbutools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nbutools"
   },
   "nbytes": {
     "attr": "dependency:/nix/store/gj6aqzpki4ni1r3fvqlabxj2ylk20x1m-nbytes-0.1.5.drv",
