@@ -45441,6 +45441,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_das_watchdog"
   },
+  "dasbus": {
+    "attr": "dependency:/nix/store/xdmxknldymxqjwcb9irrw5c49sacmzp6-python3.14-dasbus-unstable-11-10-2022.drv",
+    "module": "nix_dasbus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dasbus"
+  },
   "dasel": {
     "attr": "dasel",
     "module": "nix_dasel",
@@ -116586,6 +116592,156 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nvmet_cli"
   },
+  "nvmetcfg": {
+    "attr": "nvmetcfg",
+    "module": "nix_nvmetcfg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvmetcfg"
+  },
+  "nvpy": {
+    "attr": "nvpy",
+    "module": "nix_nvpy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvpy"
+  },
+  "nvramtool": {
+    "attr": "nvramtool",
+    "module": "nix_nvramtool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvramtool"
+  },
+  "nvrh": {
+    "attr": "nvrh",
+    "module": "nix_nvrh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvrh"
+  },
+  "nvrs": {
+    "attr": "nvrs",
+    "module": "nix_nvrs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvrs"
+  },
+  "nvs": {
+    "attr": "nvs",
+    "module": "nix_nvs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvs"
+  },
+  "nvtop": {
+    "attr": "nvtop",
+    "module": "nix_nvtop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvtop"
+  },
+  "nvx": {
+    "attr": "nvx",
+    "module": "nix_nvx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvx"
+  },
+  "nwchem": {
+    "attr": "nwchem",
+    "module": "nix_nwchem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwchem"
+  },
+  "nwdiag": {
+    "attr": "nwdiag",
+    "module": "nix_nwdiag",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwdiag"
+  },
+  "nwg-bar": {
+    "attr": "nwg-bar",
+    "module": "nix_nwg_bar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_bar"
+  },
+  "nwg-clipman": {
+    "attr": "nwg-clipman",
+    "module": "nix_nwg_clipman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_clipman"
+  },
+  "nwg-displays": {
+    "attr": "nwg-displays",
+    "module": "nix_nwg_displays",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_displays"
+  },
+  "nwg-dock": {
+    "attr": "nwg-dock",
+    "module": "nix_nwg_dock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_dock"
+  },
+  "nwg-dock-hyprland": {
+    "attr": "nwg-dock-hyprland",
+    "module": "nix_nwg_dock_hyprland",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_dock_hyprland"
+  },
+  "nwg-drawer": {
+    "attr": "nwg-drawer",
+    "module": "nix_nwg_drawer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_drawer"
+  },
+  "nwg-hello": {
+    "attr": "nwg-hello",
+    "module": "nix_nwg_hello",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_hello"
+  },
+  "nwg-icon-picker": {
+    "attr": "nwg-icon-picker",
+    "module": "nix_nwg_icon_picker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_icon_picker"
+  },
+  "nwg-launchers": {
+    "attr": "nwg-launchers",
+    "module": "nix_nwg_launchers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_launchers"
+  },
+  "nwg-look": {
+    "attr": "nwg-look",
+    "module": "nix_nwg_look",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_look"
+  },
+  "nwg-menu": {
+    "attr": "nwg-menu",
+    "module": "nix_nwg_menu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_menu"
+  },
+  "nwg-panel": {
+    "attr": "nwg-panel",
+    "module": "nix_nwg_panel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_panel"
+  },
+  "nwg-wrapper": {
+    "attr": "nwg-wrapper",
+    "module": "nix_nwg_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwg_wrapper"
+  },
+  "nwipe": {
+    "attr": "nwipe",
+    "module": "nix_nwipe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwipe"
+  },
+  "nwjs": {
+    "attr": "nwjs",
+    "module": "nix_nwjs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nwjs"
+  },
   "oaknut": {
     "attr": "dependency:/nix/store/z6hzlhln1dxj5r5aky9mz9pz7d5ja7kq-oaknut-2.0.3.drv",
     "module": "nix_oaknut",
@@ -131230,6 +131386,12 @@
     "module": "nix_wlr_protocols",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wlr_protocols"
+  },
+  "wlr-randr": {
+    "attr": "dependency:/nix/store/iaxgw7fxb7zwrhxs70v4vn2b3kzljj7a-wlr-randr-0.5.0.drv",
+    "module": "nix_wlr_randr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wlr_randr"
   },
   "wlroots": {
     "attr": "dependency:/nix/store/c7d4ysz776ajb7nfn2q6a2mcvjas3258-wlroots-0.20.3.drv",

@@ -7477,6 +7477,7 @@ from sods_packages.imported.nix_dart_frog_cli import nix_dart_frog_cli
 from sods_packages.imported.nix_dartsim import nix_dartsim
 from sods_packages.imported.nix_das import nix_das
 from sods_packages.imported.nix_das_watchdog import nix_das_watchdog
+from sods_packages.imported.nix_dasbus import nix_dasbus
 from sods_packages.imported.nix_dasel import nix_dasel
 from sods_packages.imported.nix_dash import nix_dash
 from sods_packages.imported.nix_dash_mpd_cli import nix_dash_mpd_cli
@@ -18974,6 +18975,31 @@ from sods_packages.imported.nix_nvitop import nix_nvitop
 from sods_packages.imported.nix_nvme_cli import nix_nvme_cli
 from sods_packages.imported.nix_nvme_rs import nix_nvme_rs
 from sods_packages.imported.nix_nvmet_cli import nix_nvmet_cli
+from sods_packages.imported.nix_nvmetcfg import nix_nvmetcfg
+from sods_packages.imported.nix_nvpy import nix_nvpy
+from sods_packages.imported.nix_nvramtool import nix_nvramtool
+from sods_packages.imported.nix_nvrh import nix_nvrh
+from sods_packages.imported.nix_nvrs import nix_nvrs
+from sods_packages.imported.nix_nvs import nix_nvs
+from sods_packages.imported.nix_nvtop import nix_nvtop
+from sods_packages.imported.nix_nvx import nix_nvx
+from sods_packages.imported.nix_nwchem import nix_nwchem
+from sods_packages.imported.nix_nwdiag import nix_nwdiag
+from sods_packages.imported.nix_nwg_bar import nix_nwg_bar
+from sods_packages.imported.nix_nwg_clipman import nix_nwg_clipman
+from sods_packages.imported.nix_nwg_displays import nix_nwg_displays
+from sods_packages.imported.nix_nwg_dock import nix_nwg_dock
+from sods_packages.imported.nix_nwg_dock_hyprland import nix_nwg_dock_hyprland
+from sods_packages.imported.nix_nwg_drawer import nix_nwg_drawer
+from sods_packages.imported.nix_nwg_hello import nix_nwg_hello
+from sods_packages.imported.nix_nwg_icon_picker import nix_nwg_icon_picker
+from sods_packages.imported.nix_nwg_launchers import nix_nwg_launchers
+from sods_packages.imported.nix_nwg_look import nix_nwg_look
+from sods_packages.imported.nix_nwg_menu import nix_nwg_menu
+from sods_packages.imported.nix_nwg_panel import nix_nwg_panel
+from sods_packages.imported.nix_nwg_wrapper import nix_nwg_wrapper
+from sods_packages.imported.nix_nwipe import nix_nwipe
+from sods_packages.imported.nix_nwjs import nix_nwjs
 from sods_packages.imported.nix_oaknut import nix_oaknut
 from sods_packages.imported.nix_oath_toolkit import nix_oath_toolkit
 from sods_packages.imported.nix_oauthlib import nix_oauthlib
@@ -21401,6 +21427,7 @@ from sods_packages.imported.nix_wl_pprint import nix_wl_pprint
 from sods_packages.imported.nix_wl_pprint_annotated import nix_wl_pprint_annotated
 from sods_packages.imported.nix_wlcs import nix_wlcs
 from sods_packages.imported.nix_wlr_protocols import nix_wlr_protocols
+from sods_packages.imported.nix_wlr_randr import nix_wlr_randr
 from sods_packages.imported.nix_wlroots import nix_wlroots
 from sods_packages.imported.nix_wmctrl import nix_wmctrl
 from sods_packages.imported.nix_woff2 import nix_woff2
@@ -29137,6 +29164,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dartsim', nix_dartsim),
   ('das', nix_das),
   ('das_watchdog', nix_das_watchdog),
+  ('dasbus', nix_dasbus),
   ('dasel', nix_dasel),
   ('dash', nix_dash),
   ('dash-mpd-cli', nix_dash_mpd_cli),
@@ -40634,6 +40662,31 @@ PACKAGES: Map[str, Package] = Map([
   ('nvme-cli', nix_nvme_cli),
   ('nvme-rs', nix_nvme_rs),
   ('nvmet-cli', nix_nvmet_cli),
+  ('nvmetcfg', nix_nvmetcfg),
+  ('nvpy', nix_nvpy),
+  ('nvramtool', nix_nvramtool),
+  ('nvrh', nix_nvrh),
+  ('nvrs', nix_nvrs),
+  ('nvs', nix_nvs),
+  ('nvtop', nix_nvtop),
+  ('nvx', nix_nvx),
+  ('nwchem', nix_nwchem),
+  ('nwdiag', nix_nwdiag),
+  ('nwg-bar', nix_nwg_bar),
+  ('nwg-clipman', nix_nwg_clipman),
+  ('nwg-displays', nix_nwg_displays),
+  ('nwg-dock', nix_nwg_dock),
+  ('nwg-dock-hyprland', nix_nwg_dock_hyprland),
+  ('nwg-drawer', nix_nwg_drawer),
+  ('nwg-hello', nix_nwg_hello),
+  ('nwg-icon-picker', nix_nwg_icon_picker),
+  ('nwg-launchers', nix_nwg_launchers),
+  ('nwg-look', nix_nwg_look),
+  ('nwg-menu', nix_nwg_menu),
+  ('nwg-panel', nix_nwg_panel),
+  ('nwg-wrapper', nix_nwg_wrapper),
+  ('nwipe', nix_nwipe),
+  ('nwjs', nix_nwjs),
   ('oaknut', nix_oaknut),
   ('oath-toolkit', nix_oath_toolkit),
   ('oauthlib', nix_oauthlib),
@@ -43061,6 +43114,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wl-pprint-annotated', nix_wl_pprint_annotated),
   ('wlcs', nix_wlcs),
   ('wlr-protocols', nix_wlr_protocols),
+  ('wlr-randr', nix_wlr_randr),
   ('wlroots', nix_wlroots),
   ('wmctrl', nix_wmctrl),
   ('woff2', nix_woff2),
