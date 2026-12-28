@@ -106052,23 +106052,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_moshi"
   },
+  "mosml": {
+    "attr": "mosml",
+    "module": "nix_mosml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mosml"
+  },
   "mosquitto": {
-    "attr": "dependency:/nix/store/48lnm5hhf4x511h47lgl564h44kqxrwa-mosquitto-2.1.4.drv",
+    "attr": "mosquitto",
     "module": "nix_mosquitto",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mosquitto"
   },
+  "most": {
+    "attr": "most",
+    "module": "nix_most",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_most"
+  },
   "motif": {
-    "attr": "dependency:/nix/store/3sywjanbvpblirkxaw23x0nk2rc53412-motif-2.3.8.drv",
+    "attr": "motif",
     "module": "nix_motif",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_motif"
   },
   "motion": {
-    "attr": "go-motion",
+    "attr": "motion",
     "module": "nix_motion",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_motion"
+  },
+  "motioneye": {
+    "attr": "motioneye",
+    "module": "nix_motioneye",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_motioneye"
   },
   "moto": {
     "attr": "dependency:/nix/store/y28ggswrw6cp2dcv1q5bzlcd9kaxyhsr-python3.14-moto-5.2.3.drv",
@@ -106076,17 +106094,107 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_moto"
   },
+  "motoc": {
+    "attr": "motoc",
+    "module": "nix_motoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_motoc"
+  },
   "motor": {
     "attr": "dependency:/nix/store/hcqa2fk14pzis771xpjw98v160s8ybgd-python3.14-motor-3.7.1.drv",
     "module": "nix_motor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_motor"
   },
+  "motrix": {
+    "attr": "motrix",
+    "module": "nix_motrix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_motrix"
+  },
+  "motus": {
+    "attr": "motus",
+    "module": "nix_motus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_motus"
+  },
+  "mount-zip": {
+    "attr": "mount-zip",
+    "module": "nix_mount_zip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mount_zip"
+  },
+  "mountpoint-s3": {
+    "attr": "mountpoint-s3",
+    "module": "nix_mountpoint_s3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mountpoint_s3"
+  },
   "mountpoints": {
     "attr": "dependency:/nix/store/ws781cmj27xrc0ddws0daz212pw5ns1q-mountpoints-1.0.2.drv",
     "module": "nix_mountpoints",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mountpoints"
+  },
+  "mousai": {
+    "attr": "mousai",
+    "module": "nix_mousai",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mousai"
+  },
+  "mousam": {
+    "attr": "mousam",
+    "module": "nix_mousam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mousam"
+  },
+  "mouse-actions": {
+    "attr": "mouse-actions",
+    "module": "nix_mouse_actions",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mouse_actions"
+  },
+  "mouse_m908": {
+    "attr": "mouse_m908",
+    "module": "nix_mouse_m908",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mouse_m908"
+  },
+  "mouseless": {
+    "attr": "mouseless",
+    "module": "nix_mouseless",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mouseless"
+  },
+  "mousepad": {
+    "attr": "mousepad",
+    "module": "nix_mousepad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mousepad"
+  },
+  "mouser": {
+    "attr": "mouser",
+    "module": "nix_mouser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mouser"
+  },
+  "mousetweaks": {
+    "attr": "mousetweaks",
+    "module": "nix_mousetweaks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mousetweaks"
+  },
+  "mov-cli": {
+    "attr": "mov-cli",
+    "module": "nix_mov_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mov_cli"
+  },
+  "movim": {
+    "attr": "movim",
+    "module": "nix_movim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_movim"
   },
   "movit": {
     "attr": "dependency:/nix/store/1ilrx1mv34bnakn19hcjl90943dz9bbv-movit-1.7.2.drv",
@@ -120343,7 +120451,8 @@
       "eject",
       "libsmartcols",
       "logger",
-      "more"
+      "more",
+      "mount"
     ],
     "attr": "dependency:/nix/store/3bsm2pviamil9addvhgsd4f7dfpk5007-util-linux-2.42.4.drv",
     "module": "nix_util_linux",

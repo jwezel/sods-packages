@@ -4,24 +4,29 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_go import nix_go
+from sods_packages.imported.nix_libmicrohttpd import nix_libmicrohttpd
+from sods_packages.imported.nix_ffmpeg_headless import nix_ffmpeg_headless
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_motion = package(
   name='motion',
-  version='1.2.0',
+  version='4.7.1',
   source=origin(
     name='source',
-    sha256='1yz3y7m836mhfw3hmzgznv64d7m84cijl765s8gl09dq6f30rygf',
-    url='https://github.com/fatih/motion/archive/v1.2.0.tar.gz',
+    sha256='1lsz0vc6wl3hrp47ixmmyqlh1rx2iqipr8l3c6iwzjlvclaxa31l',
+    url='https://github.com/Motion-Project/motion/archive/release-4.7.1.tar.gz',
     recursive=True,
     directory=True,
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
-    nix_go,
+    nix_libmicrohttpd,
+    nix_ffmpeg_headless,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
-  synopsis='Navigation and insight in Go',
-  home_page='https://github.com/fatih/motion',
-  license='BSD-3-Clause',
+  synopsis='Monitors the video signal from cameras',
+  home_page='https://motion-project.github.io/',
+  license='GPL-2.0-or-later',
 )

@@ -17254,12 +17254,30 @@ from sods_packages.imported.nix_moserial import nix_moserial
 from sods_packages.imported.nix_mosflm import nix_mosflm
 from sods_packages.imported.nix_mosh import nix_mosh
 from sods_packages.imported.nix_moshi import nix_moshi
+from sods_packages.imported.nix_mosml import nix_mosml
 from sods_packages.imported.nix_mosquitto import nix_mosquitto
+from sods_packages.imported.nix_most import nix_most
 from sods_packages.imported.nix_motif import nix_motif
 from sods_packages.imported.nix_motion import nix_motion
+from sods_packages.imported.nix_motioneye import nix_motioneye
 from sods_packages.imported.nix_moto import nix_moto
+from sods_packages.imported.nix_motoc import nix_motoc
 from sods_packages.imported.nix_motor import nix_motor
+from sods_packages.imported.nix_motrix import nix_motrix
+from sods_packages.imported.nix_motus import nix_motus
+from sods_packages.imported.nix_mount_zip import nix_mount_zip
+from sods_packages.imported.nix_mountpoint_s3 import nix_mountpoint_s3
 from sods_packages.imported.nix_mountpoints import nix_mountpoints
+from sods_packages.imported.nix_mousai import nix_mousai
+from sods_packages.imported.nix_mousam import nix_mousam
+from sods_packages.imported.nix_mouse_actions import nix_mouse_actions
+from sods_packages.imported.nix_mouse_m908 import nix_mouse_m908
+from sods_packages.imported.nix_mouseless import nix_mouseless
+from sods_packages.imported.nix_mousepad import nix_mousepad
+from sods_packages.imported.nix_mouser import nix_mouser
+from sods_packages.imported.nix_mousetweaks import nix_mousetweaks
+from sods_packages.imported.nix_mov_cli import nix_mov_cli
+from sods_packages.imported.nix_movim import nix_movim
 from sods_packages.imported.nix_movit import nix_movit
 from sods_packages.imported.nix_mozjpeg import nix_mozjpeg
 from sods_packages.imported.nix_mp4v2 import nix_mp4v2
@@ -37300,12 +37318,30 @@ PACKAGES: Map[str, Package] = Map([
   ('mosflm', nix_mosflm),
   ('mosh', nix_mosh),
   ('moshi', nix_moshi),
+  ('mosml', nix_mosml),
   ('mosquitto', nix_mosquitto),
+  ('most', nix_most),
   ('motif', nix_motif),
   ('motion', nix_motion),
+  ('motioneye', nix_motioneye),
   ('moto', nix_moto),
+  ('motoc', nix_motoc),
   ('motor', nix_motor),
+  ('motrix', nix_motrix),
+  ('motus', nix_motus),
+  ('mount-zip', nix_mount_zip),
+  ('mountpoint-s3', nix_mountpoint_s3),
   ('mountpoints', nix_mountpoints),
+  ('mousai', nix_mousai),
+  ('mousam', nix_mousam),
+  ('mouse-actions', nix_mouse_actions),
+  ('mouse_m908', nix_mouse_m908),
+  ('mouseless', nix_mouseless),
+  ('mousepad', nix_mousepad),
+  ('mouser', nix_mouser),
+  ('mousetweaks', nix_mousetweaks),
+  ('mov-cli', nix_mov_cli),
+  ('movim', nix_movim),
   ('movit', nix_movit),
   ('mozjpeg', nix_mozjpeg),
   ('mp4v2', nix_mp4v2),
