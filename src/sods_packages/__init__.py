@@ -18480,32 +18480,61 @@ from sods_packages.imported.nix_nitrokey_app import nix_nitrokey_app
 from sods_packages.imported.nix_nitrokey_app2 import nix_nitrokey_app2
 from sods_packages.imported.nix_nitrokey_pro_firmware import nix_nitrokey_pro_firmware
 from sods_packages.imported.nix_nitrokey_start_firmware import nix_nitrokey_start_firmware
+from sods_packages.imported.nix_nitrokey_storage_firmware import nix_nitrokey_storage_firmware
+from sods_packages.imported.nix_nitrokey_trng_rs232_firmware import nix_nitrokey_trng_rs232_firmware
+from sods_packages.imported.nix_nitrokey_udev_rules import nix_nitrokey_udev_rules
+from sods_packages.imported.nix_nitrotpm_tools import nix_nitrotpm_tools
+from sods_packages.imported.nix_nitter import nix_nitter
+from sods_packages.imported.nix_niv import nix_niv
 from sods_packages.imported.nix_nix import nix_nix
 from sods_packages.imported.nix_nix_2_34_9 import nix_nix_2_34_9
+from sods_packages.imported.nix_nix_auth import nix_nix_auth
+from sods_packages.imported.nix_nix_bash_completions import nix_nix_bash_completions
+from sods_packages.imported.nix_nix_bisect import nix_nix_bisect
+from sods_packages.imported.nix_nix_btm import nix_nix_btm
+from sods_packages.imported.nix_nix_build_uncached import nix_nix_build_uncached
+from sods_packages.imported.nix_nix_bundle import nix_nix_bundle
+from sods_packages.imported.nix_nix_check_deps import nix_nix_check_deps
 from sods_packages.imported.nix_nix_cmd import nix_nix_cmd
 from sods_packages.imported.nix_nix_cmd_2_34_9 import nix_nix_cmd_2_34_9
+from sods_packages.imported.nix_nix_cmd_2_35_6 import nix_nix_cmd_2_35_6
 from sods_packages.imported.nix_nix_cmd_c import nix_nix_cmd_c
+from sods_packages.imported.nix_nix_converter import nix_nix_converter
+from sods_packages.imported.nix_nix_delegate import nix_nix_delegate
+from sods_packages.imported.nix_nix_deploy import nix_nix_deploy
 from sods_packages.imported.nix_nix_derivation import nix_nix_derivation
+from sods_packages.imported.nix_nix_diff import nix_nix_diff
+from sods_packages.imported.nix_nix_direnv import nix_nix_direnv
+from sods_packages.imported.nix_nix_doc import nix_nix_doc
+from sods_packages.imported.nix_nix_du import nix_nix_du
+from sods_packages.imported.nix_nix_eval_jobs import nix_nix_eval_jobs
 from sods_packages.imported.nix_nix_expr import nix_nix_expr
 from sods_packages.imported.nix_nix_expr_2_34_9 import nix_nix_expr_2_34_9
+from sods_packages.imported.nix_nix_expr_2_35_6 import nix_nix_expr_2_35_6
 from sods_packages.imported.nix_nix_expr_c import nix_nix_expr_c
+from sods_packages.imported.nix_nix_fast_build import nix_nix_fast_build
 from sods_packages.imported.nix_nix_fetchers import nix_nix_fetchers
 from sods_packages.imported.nix_nix_fetchers_2_34_9 import nix_nix_fetchers_2_34_9
+from sods_packages.imported.nix_nix_fetchers_2_35_6 import nix_nix_fetchers_2_35_6
 from sods_packages.imported.nix_nix_fetchers_c import nix_nix_fetchers_c
 from sods_packages.imported.nix_nix_flake import nix_nix_flake
 from sods_packages.imported.nix_nix_flake_2_34_9 import nix_nix_flake_2_34_9
+from sods_packages.imported.nix_nix_flake_2_35_6 import nix_nix_flake_2_35_6
 from sods_packages.imported.nix_nix_flake_c import nix_nix_flake_c
 from sods_packages.imported.nix_nix_functional_tests import nix_nix_functional_tests
 from sods_packages.imported.nix_nix_functional_tests_2_34_9 import nix_nix_functional_tests_2_34_9
 from sods_packages.imported.nix_nix_main import nix_nix_main
 from sods_packages.imported.nix_nix_main_2_34_9 import nix_nix_main_2_34_9
+from sods_packages.imported.nix_nix_main_2_35_6 import nix_nix_main_2_35_6
 from sods_packages.imported.nix_nix_main_c import nix_nix_main_c
 from sods_packages.imported.nix_nix_perl import nix_nix_perl
 from sods_packages.imported.nix_nix_store import nix_nix_store
 from sods_packages.imported.nix_nix_store_2_34_9 import nix_nix_store_2_34_9
+from sods_packages.imported.nix_nix_store_2_35_6 import nix_nix_store_2_35_6
 from sods_packages.imported.nix_nix_store_c import nix_nix_store_c
 from sods_packages.imported.nix_nix_util import nix_nix_util
 from sods_packages.imported.nix_nix_util_2_34_9 import nix_nix_util_2_34_9
+from sods_packages.imported.nix_nix_util_2_35_6 import nix_nix_util_2_35_6
 from sods_packages.imported.nix_nix_util_c import nix_nix_util_c
 from sods_packages.imported.nix_nkf import nix_nkf
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
@@ -39718,32 +39747,61 @@ PACKAGES: Map[str, Package] = Map([
   ('nitrokey-app2', nix_nitrokey_app2),
   ('nitrokey-pro-firmware', nix_nitrokey_pro_firmware),
   ('nitrokey-start-firmware', nix_nitrokey_start_firmware),
+  ('nitrokey-storage-firmware', nix_nitrokey_storage_firmware),
+  ('nitrokey-trng-rs232-firmware', nix_nitrokey_trng_rs232_firmware),
+  ('nitrokey-udev-rules', nix_nitrokey_udev_rules),
+  ('nitrotpm-tools', nix_nitrotpm_tools),
+  ('nitter', nix_nitter),
+  ('niv', nix_niv),
   ('nix', nix_nix),
   ('nix-2.34.9', nix_nix_2_34_9),
+  ('nix-auth', nix_nix_auth),
+  ('nix-bash-completions', nix_nix_bash_completions),
+  ('nix-bisect', nix_nix_bisect),
+  ('nix-btm', nix_nix_btm),
+  ('nix-build-uncached', nix_nix_build_uncached),
+  ('nix-bundle', nix_nix_bundle),
+  ('nix-check-deps', nix_nix_check_deps),
   ('nix-cmd', nix_nix_cmd),
   ('nix-cmd-2.34.9', nix_nix_cmd_2_34_9),
+  ('nix-cmd-2.35.6', nix_nix_cmd_2_35_6),
   ('nix-cmd-c', nix_nix_cmd_c),
+  ('nix-converter', nix_nix_converter),
+  ('nix-delegate', nix_nix_delegate),
+  ('nix-deploy', nix_nix_deploy),
   ('nix-derivation', nix_nix_derivation),
+  ('nix-diff', nix_nix_diff),
+  ('nix-direnv', nix_nix_direnv),
+  ('nix-doc', nix_nix_doc),
+  ('nix-du', nix_nix_du),
+  ('nix-eval-jobs', nix_nix_eval_jobs),
   ('nix-expr', nix_nix_expr),
   ('nix-expr-2.34.9', nix_nix_expr_2_34_9),
+  ('nix-expr-2.35.6', nix_nix_expr_2_35_6),
   ('nix-expr-c', nix_nix_expr_c),
+  ('nix-fast-build', nix_nix_fast_build),
   ('nix-fetchers', nix_nix_fetchers),
   ('nix-fetchers-2.34.9', nix_nix_fetchers_2_34_9),
+  ('nix-fetchers-2.35.6', nix_nix_fetchers_2_35_6),
   ('nix-fetchers-c', nix_nix_fetchers_c),
   ('nix-flake', nix_nix_flake),
   ('nix-flake-2.34.9', nix_nix_flake_2_34_9),
+  ('nix-flake-2.35.6', nix_nix_flake_2_35_6),
   ('nix-flake-c', nix_nix_flake_c),
   ('nix-functional-tests', nix_nix_functional_tests),
   ('nix-functional-tests-2.34.9', nix_nix_functional_tests_2_34_9),
   ('nix-main', nix_nix_main),
   ('nix-main-2.34.9', nix_nix_main_2_34_9),
+  ('nix-main-2.35.6', nix_nix_main_2_35_6),
   ('nix-main-c', nix_nix_main_c),
   ('nix-perl', nix_nix_perl),
   ('nix-store', nix_nix_store),
   ('nix-store-2.34.9', nix_nix_store_2_34_9),
+  ('nix-store-2.35.6', nix_nix_store_2_35_6),
   ('nix-store-c', nix_nix_store_c),
   ('nix-util', nix_nix_util),
   ('nix-util-2.34.9', nix_nix_util_2_34_9),
+  ('nix-util-2.35.6', nix_nix_util_2_35_6),
   ('nix-util-c', nix_nix_util_c),
   ('nkf', nix_nkf),
   ('nlohmann_json', nix_nlohmann_json),
