@@ -117634,6 +117634,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ocaml5_5_2_astring"
   },
+  "ocaml5.5.2-b0": {
+    "attr": "dependency:/nix/store/v1d2yj2sws2f54cxlynwgz7dv4xr2yk7-ocaml5.5.2-b0-0.0.6.drv",
+    "module": "nix_ocaml5_5_2_b0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ocaml5_5_2_b0"
+  },
   "ocaml5.5.2-bos": {
     "attr": "dependency:/nix/store/9zd3k5gh6idzy2ap11gzkrgr0j3zpr9l-ocaml5.5.2-bos-0.3.0.drv",
     "module": "nix_ocaml5_5_2_bos",
@@ -118047,17 +118053,153 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_octopus"
   },
+  "octorus": {
+    "attr": "octorus",
+    "module": "nix_octorus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_octorus"
+  },
+  "octoscan": {
+    "attr": "octoscan",
+    "module": "nix_octoscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_octoscan"
+  },
+  "octosql": {
+    "attr": "octosql",
+    "module": "nix_octosql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_octosql"
+  },
+  "octosuite": {
+    "attr": "octosuite",
+    "module": "nix_octosuite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_octosuite"
+  },
+  "oculante": {
+    "attr": "oculante",
+    "module": "nix_oculante",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oculante"
+  },
   "ocurl": {
     "attr": "dependency:/nix/store/j69irznf8z46jbq55dmsj1plwk2z3dgr-ocurl-0.9.2.drv",
     "module": "nix_ocurl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ocurl"
   },
+  "oda-file-converter": {
+    "attr": "odafileconverter",
+    "module": "nix_oda_file_converter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oda_file_converter"
+  },
+  "odamex": {
+    "attr": "odamex",
+    "module": "nix_odamex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odamex"
+  },
+  "oddjob": {
+    "attr": "oddjob",
+    "module": "nix_oddjob",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oddjob"
+  },
+  "oddsprout": {
+    "attr": "oddsprout",
+    "module": "nix_oddsprout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oddsprout"
+  },
   "ode": {
-    "attr": "dependency:/nix/store/aym5jjrn5db76axvki382r8cpf8dll87-ode-0.16.6.drv",
+    "attr": "ode",
     "module": "nix_ode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ode"
+  },
+  "odhcp6c": {
+    "attr": "odhcp6c",
+    "module": "nix_odhcp6c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odhcp6c"
+  },
+  "odhcpd": {
+    "attr": "odhcpd",
+    "module": "nix_odhcpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odhcpd"
+  },
+  "odiff": {
+    "attr": "odiff",
+    "module": "nix_odiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odiff"
+  },
+  "odig": {
+    "attr": "odig",
+    "module": "nix_odig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odig"
+  },
+  "odin": {
+    "attr": "odin",
+    "module": "nix_odin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odin"
+  },
+  "odin2": {
+    "attr": "odin2",
+    "module": "nix_odin2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odin2"
+  },
+  "odo": {
+    "attr": "odo",
+    "module": "nix_odo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odo"
+  },
+  "odoo": {
+    "aliases": [
+      "odoo18",
+      "odoo19"
+    ],
+    "attr": "odoo17",
+    "module": "nix_odoo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odoo"
+  },
+  "odp-dpdk": {
+    "attr": "odp-dpdk",
+    "module": "nix_odp_dpdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odp_dpdk"
+  },
+  "odpic": {
+    "attr": "odpic",
+    "module": "nix_odpic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odpic"
+  },
+  "odroid-xu3-bootloader": {
+    "attr": "odroid-xu3-bootloader",
+    "module": "nix_odroid_xu3_bootloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odroid_xu3_bootloader"
+  },
+  "odt2txt": {
+    "attr": "odt2txt",
+    "module": "nix_odt2txt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odt2txt"
+  },
+  "odyssey": {
+    "attr": "odyssey",
+    "module": "nix_odyssey",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_odyssey"
   },
   "oeis": {
     "attr": "dependency:/nix/store/ikkxx7z847nhj3cgmav1p4sj5rdqyf00-oeis-0.3.10.2.drv",
@@ -131899,6 +132041,12 @@
     "module": "nix_wayland_scanner",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wayland_scanner"
+  },
+  "waylandpp": {
+    "attr": "dependency:/nix/store/1jz3ciwrrlzswj7gw7liqbv86cjn5d7f-waylandpp-1.0.1.drv",
+    "module": "nix_waylandpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waylandpp"
   },
   "wcmatch": {
     "attr": "dependency:/nix/store/cpvps6f37p05qjbwzkhaknsxdydjmhmq-python3.14-wcmatch-10.2.1.drv",

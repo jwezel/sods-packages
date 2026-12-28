@@ -19147,6 +19147,7 @@ from sods_packages.imported.nix_ocaml5_4_1_topkg import nix_ocaml5_4_1_topkg
 from sods_packages.imported.nix_ocaml5_4_1_zarith import nix_ocaml5_4_1_zarith
 from sods_packages.imported.nix_ocaml5_5_2_apron import nix_ocaml5_5_2_apron
 from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
+from sods_packages.imported.nix_ocaml5_5_2_b0 import nix_ocaml5_5_2_b0
 from sods_packages.imported.nix_ocaml5_5_2_bos import nix_ocaml5_5_2_bos
 from sods_packages.imported.nix_ocaml5_5_2_camlidl import nix_ocaml5_5_2_camlidl
 from sods_packages.imported.nix_ocaml5_5_2_camlp5 import nix_ocaml5_5_2_camlp5
@@ -19212,8 +19213,30 @@ from sods_packages.imported.nix_octodns import nix_octodns
 from sods_packages.imported.nix_octofetch import nix_octofetch
 from sods_packages.imported.nix_octomap import nix_octomap
 from sods_packages.imported.nix_octopus import nix_octopus
+from sods_packages.imported.nix_octorus import nix_octorus
+from sods_packages.imported.nix_octoscan import nix_octoscan
+from sods_packages.imported.nix_octosql import nix_octosql
+from sods_packages.imported.nix_octosuite import nix_octosuite
+from sods_packages.imported.nix_oculante import nix_oculante
 from sods_packages.imported.nix_ocurl import nix_ocurl
+from sods_packages.imported.nix_oda_file_converter import nix_oda_file_converter
+from sods_packages.imported.nix_odamex import nix_odamex
+from sods_packages.imported.nix_oddjob import nix_oddjob
+from sods_packages.imported.nix_oddsprout import nix_oddsprout
 from sods_packages.imported.nix_ode import nix_ode
+from sods_packages.imported.nix_odhcp6c import nix_odhcp6c
+from sods_packages.imported.nix_odhcpd import nix_odhcpd
+from sods_packages.imported.nix_odiff import nix_odiff
+from sods_packages.imported.nix_odig import nix_odig
+from sods_packages.imported.nix_odin import nix_odin
+from sods_packages.imported.nix_odin2 import nix_odin2
+from sods_packages.imported.nix_odo import nix_odo
+from sods_packages.imported.nix_odoo import nix_odoo
+from sods_packages.imported.nix_odp_dpdk import nix_odp_dpdk
+from sods_packages.imported.nix_odpic import nix_odpic
+from sods_packages.imported.nix_odroid_xu3_bootloader import nix_odroid_xu3_bootloader
+from sods_packages.imported.nix_odt2txt import nix_odt2txt
+from sods_packages.imported.nix_odyssey import nix_odyssey
 from sods_packages.imported.nix_oeis import nix_oeis
 from sods_packages.imported.nix_oelint_adv import nix_oelint_adv
 from sods_packages.imported.nix_oelint_data import nix_oelint_data
@@ -21507,6 +21530,7 @@ from sods_packages.imported.nix_wavpack import nix_wavpack
 from sods_packages.imported.nix_wayland import nix_wayland
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
+from sods_packages.imported.nix_waylandpp import nix_waylandpp
 from sods_packages.imported.nix_wcmatch import nix_wcmatch
 from sods_packages.imported.nix_wcpg import nix_wcpg
 from sods_packages.imported.nix_wcslib import nix_wcslib
@@ -40960,6 +40984,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml5.4.1-zarith', nix_ocaml5_4_1_zarith),
   ('ocaml5.5.2-apron', nix_ocaml5_5_2_apron),
   ('ocaml5.5.2-astring', nix_ocaml5_5_2_astring),
+  ('ocaml5.5.2-b0', nix_ocaml5_5_2_b0),
   ('ocaml5.5.2-bos', nix_ocaml5_5_2_bos),
   ('ocaml5.5.2-camlidl', nix_ocaml5_5_2_camlidl),
   ('ocaml5.5.2-camlp5', nix_ocaml5_5_2_camlp5),
@@ -41025,8 +41050,30 @@ PACKAGES: Map[str, Package] = Map([
   ('octofetch', nix_octofetch),
   ('octomap', nix_octomap),
   ('octopus', nix_octopus),
+  ('octorus', nix_octorus),
+  ('octoscan', nix_octoscan),
+  ('octosql', nix_octosql),
+  ('octosuite', nix_octosuite),
+  ('oculante', nix_oculante),
   ('ocurl', nix_ocurl),
+  ('oda-file-converter', nix_oda_file_converter),
+  ('odamex', nix_odamex),
+  ('oddjob', nix_oddjob),
+  ('oddsprout', nix_oddsprout),
   ('ode', nix_ode),
+  ('odhcp6c', nix_odhcp6c),
+  ('odhcpd', nix_odhcpd),
+  ('odiff', nix_odiff),
+  ('odig', nix_odig),
+  ('odin', nix_odin),
+  ('odin2', nix_odin2),
+  ('odo', nix_odo),
+  ('odoo', nix_odoo),
+  ('odp-dpdk', nix_odp_dpdk),
+  ('odpic', nix_odpic),
+  ('odroid-xu3-bootloader', nix_odroid_xu3_bootloader),
+  ('odt2txt', nix_odt2txt),
+  ('odyssey', nix_odyssey),
   ('oeis', nix_oeis),
   ('oelint-adv', nix_oelint_adv),
   ('oelint-data', nix_oelint_data),
@@ -43320,6 +43367,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wayland', nix_wayland),
   ('wayland-protocols', nix_wayland_protocols),
   ('wayland-scanner', nix_wayland_scanner),
+  ('waylandpp', nix_waylandpp),
   ('wcmatch', nix_wcmatch),
   ('wcpg', nix_wcpg),
   ('wcslib', nix_wcslib),
