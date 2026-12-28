@@ -20930,7 +20930,28 @@ from sods_packages.imported.nix_photoqt import nix_photoqt
 from sods_packages.imported.nix_phototonic import nix_phototonic
 from sods_packages.imported.nix_photoview import nix_photoview
 from sods_packages.imported.nix_php import nix_php
+from sods_packages.imported.nix_phpactor import nix_phpactor
+from sods_packages.imported.nix_phpantom_lsp import nix_phpantom_lsp
+from sods_packages.imported.nix_phpdocumentor import nix_phpdocumentor
+from sods_packages.imported.nix_phpstan import nix_phpstan
+from sods_packages.imported.nix_phpstorm import nix_phpstorm
+from sods_packages.imported.nix_phpunit import nix_phpunit
+from sods_packages.imported.nix_phrase_cli import nix_phrase_cli
+from sods_packages.imported.nix_phrasendrescher import nix_phrasendrescher
+from sods_packages.imported.nix_phraze import nix_phraze
+from sods_packages.imported.nix_phrog import nix_phrog
+from sods_packages.imported.nix_phylactery import nix_phylactery
+from sods_packages.imported.nix_phylophlan import nix_phylophlan
+from sods_packages.imported.nix_physac import nix_physac
 from sods_packages.imported.nix_physfs import nix_physfs
+from sods_packages.imported.nix_physlock import nix_physlock
+from sods_packages.imported.nix_phytool import nix_phytool
+from sods_packages.imported.nix_pi_acp import nix_pi_acp
+from sods_packages.imported.nix_pi_coding_agent import nix_pi_coding_agent
+from sods_packages.imported.nix_piano_rs import nix_piano_rs
+from sods_packages.imported.nix_pianobar import nix_pianobar
+from sods_packages.imported.nix_pianobooster import nix_pianobooster
+from sods_packages.imported.nix_picard import nix_picard
 from sods_packages.imported.nix_picasso import nix_picasso
 from sods_packages.imported.nix_pickleshare import nix_pickleshare
 from sods_packages.imported.nix_picocom import nix_picocom
@@ -44281,7 +44302,28 @@ PACKAGES: Map[str, Package] = Map([
   ('phototonic', nix_phototonic),
   ('photoview', nix_photoview),
   ('php', nix_php),
+  ('phpactor', nix_phpactor),
+  ('phpantom-lsp', nix_phpantom_lsp),
+  ('phpdocumentor', nix_phpdocumentor),
+  ('phpstan', nix_phpstan),
+  ('phpstorm', nix_phpstorm),
+  ('phpunit', nix_phpunit),
+  ('phrase-cli', nix_phrase_cli),
+  ('phrasendrescher', nix_phrasendrescher),
+  ('phraze', nix_phraze),
+  ('phrog', nix_phrog),
+  ('phylactery', nix_phylactery),
+  ('phylophlan', nix_phylophlan),
+  ('physac', nix_physac),
   ('physfs', nix_physfs),
+  ('physlock', nix_physlock),
+  ('phytool', nix_phytool),
+  ('pi-acp', nix_pi_acp),
+  ('pi-coding-agent', nix_pi_coding_agent),
+  ('piano-rs', nix_piano_rs),
+  ('pianobar', nix_pianobar),
+  ('pianobooster', nix_pianobooster),
+  ('picard', nix_picard),
   ('picasso', nix_picasso),
   ('pickleshare', nix_pickleshare),
   ('picocom', nix_picocom),

@@ -128631,18 +128631,149 @@
   "php": {
     "aliases": [
       "php83",
-      "php84"
+      "php84",
+      "php85",
+      "php86"
     ],
     "attr": "php",
     "module": "nix_php",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_php"
   },
+  "phpactor": {
+    "attr": "phpactor",
+    "module": "nix_phpactor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phpactor"
+  },
+  "phpantom-lsp": {
+    "attr": "phpantom-lsp",
+    "module": "nix_phpantom_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phpantom_lsp"
+  },
+  "phpdocumentor": {
+    "attr": "phpdocumentor",
+    "module": "nix_phpdocumentor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phpdocumentor"
+  },
+  "phpstan": {
+    "attr": "phpstan",
+    "module": "nix_phpstan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phpstan"
+  },
+  "phpstorm": {
+    "attr": "phpstorm",
+    "module": "nix_phpstorm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phpstorm"
+  },
+  "phpunit": {
+    "attr": "phpunit",
+    "module": "nix_phpunit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phpunit"
+  },
+  "phrase-cli": {
+    "attr": "phrase-cli",
+    "module": "nix_phrase_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phrase_cli"
+  },
+  "phrasendrescher": {
+    "attr": "phrasendrescher",
+    "module": "nix_phrasendrescher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phrasendrescher"
+  },
+  "phraze": {
+    "attr": "phraze",
+    "module": "nix_phraze",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phraze"
+  },
+  "phrog": {
+    "attr": "phrog",
+    "module": "nix_phrog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phrog"
+  },
+  "phylactery": {
+    "attr": "phylactery",
+    "module": "nix_phylactery",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phylactery"
+  },
+  "phylophlan": {
+    "attr": "phylophlan",
+    "module": "nix_phylophlan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phylophlan"
+  },
+  "physac": {
+    "attr": "physac",
+    "module": "nix_physac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_physac"
+  },
   "physfs": {
-    "attr": "dependency:/nix/store/06678zx10sc2vg8zjsnh9r8nkkfm4sc9-physfs-3.2.0.drv",
+    "aliases": [
+      "physfs_2"
+    ],
+    "attr": "physfs",
     "module": "nix_physfs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_physfs"
+  },
+  "physlock": {
+    "attr": "physlock",
+    "module": "nix_physlock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_physlock"
+  },
+  "phytool": {
+    "attr": "phytool",
+    "module": "nix_phytool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_phytool"
+  },
+  "pi-acp": {
+    "attr": "pi-acp",
+    "module": "nix_pi_acp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pi_acp"
+  },
+  "pi-coding-agent": {
+    "attr": "pi-coding-agent",
+    "module": "nix_pi_coding_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pi_coding_agent"
+  },
+  "piano-rs": {
+    "attr": "piano-rs",
+    "module": "nix_piano_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_piano_rs"
+  },
+  "pianobar": {
+    "attr": "pianobar",
+    "module": "nix_pianobar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pianobar"
+  },
+  "pianobooster": {
+    "attr": "pianobooster",
+    "module": "nix_pianobooster",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pianobooster"
+  },
+  "picard": {
+    "attr": "picard",
+    "module": "nix_picard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_picard"
   },
   "picasso": {
     "attr": "dependency:/nix/store/7zxixzx9scv2wp28q97zi9q3hjrqyh0x-ocaml5.5.2-picasso-0.4.drv",
