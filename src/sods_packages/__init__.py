@@ -2047,6 +2047,7 @@ from sods_packages.imported.nix_Nito_AsyncEx_Tasks import nix_Nito_AsyncEx_Tasks
 from sods_packages.imported.nix_Nito_Collections_Deque import nix_Nito_Collections_Deque
 from sods_packages.imported.nix_Nito_Disposables import nix_Nito_Disposables
 from sods_packages.imported.nix_NodaTime import nix_NodaTime
+from sods_packages.imported.nix_NoiseTorch import nix_NoiseTorch
 from sods_packages.imported.nix_Npgsql import nix_Npgsql
 from sods_packages.imported.nix_Npgsql_10_0_3 import nix_Npgsql_10_0_3
 from sods_packages.imported.nix_Npgsql_9_0_5 import nix_Npgsql_9_0_5
@@ -14150,6 +14151,7 @@ from sods_packages.imported.nix_killport import nix_killport
 from sods_packages.imported.nix_kiln import nix_kiln
 from sods_packages.imported.nix_kilo import nix_kilo
 from sods_packages.imported.nix_kimageannotator import nix_kimageannotator
+from sods_packages.imported.nix_kimageformats import nix_kimageformats
 from sods_packages.imported.nix_kimai import nix_kimai
 from sods_packages.imported.nix_kime import nix_kime
 from sods_packages.imported.nix_kimg import nix_kimg
@@ -16171,6 +16173,7 @@ from sods_packages.imported.nix_lobtui import nix_lobtui
 from sods_packages.imported.nix_local_ai import nix_local_ai
 from sods_packages.imported.nix_local_content_share import nix_local_content_share
 from sods_packages.imported.nix_local_lib import nix_local_lib
+from sods_packages.imported.nix_localimport import nix_localimport
 from sods_packages.imported.nix_localproxy import nix_localproxy
 from sods_packages.imported.nix_localsearch import nix_localsearch
 from sods_packages.imported.nix_localsend import nix_localsend
@@ -18683,9 +18686,26 @@ from sods_packages.imported.nix_nodejs_26_15_0 import nix_nodejs_26_15_0
 from sods_packages.imported.nix_nodejs_slim import nix_nodejs_slim
 from sods_packages.imported.nix_nodejs_slim_22_24_0 import nix_nodejs_slim_22_24_0
 from sods_packages.imported.nix_nodemon import nix_nodemon
+from sods_packages.imported.nix_nodenv import nix_nodenv
+from sods_packages.imported.nix_nodepy_runtime import nix_nodepy_runtime
+from sods_packages.imported.nix_nodezator import nix_nodezator
 from sods_packages.imported.nix_nodtool import nix_nodtool
 from sods_packages.imported.nix_nogon import nix_nogon
+from sods_packages.imported.nix_nohang import nix_nohang
+from sods_packages.imported.nix_noice import nix_noice
+from sods_packages.imported.nix_noip import nix_noip
+from sods_packages.imported.nix_noise_repellent import nix_noise_repellent
 from sods_packages.imported.nix_noiseprotocol import nix_noiseprotocol
+from sods_packages.imported.nix_nom import nix_nom
+from sods_packages.imported.nix_nomachine_client import nix_nomachine_client
+from sods_packages.imported.nix_nomacs import nix_nomacs
+from sods_packages.imported.nix_nomad import nix_nomad
+from sods_packages.imported.nix_nomad_autoscaler import nix_nomad_autoscaler
+from sods_packages.imported.nix_nomad_driver_containerd import nix_nomad_driver_containerd
+from sods_packages.imported.nix_nomad_driver_podman import nix_nomad_driver_podman
+from sods_packages.imported.nix_nomad_pack import nix_nomad_pack
+from sods_packages.imported.nix_nomadnet import nix_nomadnet
+from sods_packages.imported.nix_nominatim import nix_nominatim
 from sods_packages.imported.nix_normaliz import nix_normaliz
 from sods_packages.imported.nix_notebook import nix_notebook
 from sods_packages.imported.nix_notebook_shim import nix_notebook_shim
@@ -19064,6 +19084,7 @@ from sods_packages.imported.nix_path_0_9_6 import nix_path_0_9_6
 from sods_packages.imported.nix_path_io import nix_path_io
 from sods_packages.imported.nix_path_pieces import nix_path_pieces
 from sods_packages.imported.nix_pathable import nix_pathable
+from sods_packages.imported.nix_pathlib2 import nix_pathlib2
 from sods_packages.imported.nix_pathspec import nix_pathspec
 from sods_packages.imported.nix_pathvalidate import nix_pathvalidate
 from sods_packages.imported.nix_pathways_into_darkness import nix_pathways_into_darkness
@@ -23450,6 +23471,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Nito.Collections.Deque', nix_Nito_Collections_Deque),
   ('Nito.Disposables', nix_Nito_Disposables),
   ('NodaTime', nix_NodaTime),
+  ('NoiseTorch', nix_NoiseTorch),
   ('Npgsql', nix_Npgsql),
   ('Npgsql-10.0.3', nix_Npgsql_10_0_3),
   ('Npgsql-9.0.5', nix_Npgsql_9_0_5),
@@ -35553,6 +35575,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kiln', nix_kiln),
   ('kilo', nix_kilo),
   ('kimageannotator', nix_kimageannotator),
+  ('kimageformats', nix_kimageformats),
   ('kimai', nix_kimai),
   ('kime', nix_kime),
   ('kimg', nix_kimg),
@@ -37574,6 +37597,7 @@ PACKAGES: Map[str, Package] = Map([
   ('local-ai', nix_local_ai),
   ('local-content-share', nix_local_content_share),
   ('local-lib', nix_local_lib),
+  ('localimport', nix_localimport),
   ('localproxy', nix_localproxy),
   ('localsearch', nix_localsearch),
   ('localsend', nix_localsend),
@@ -40086,9 +40110,26 @@ PACKAGES: Map[str, Package] = Map([
   ('nodejs-slim', nix_nodejs_slim),
   ('nodejs-slim-22.24.0', nix_nodejs_slim_22_24_0),
   ('nodemon', nix_nodemon),
+  ('nodenv', nix_nodenv),
+  ('nodepy-runtime', nix_nodepy_runtime),
+  ('nodezator', nix_nodezator),
   ('nodtool', nix_nodtool),
   ('nogon', nix_nogon),
+  ('nohang', nix_nohang),
+  ('noice', nix_noice),
+  ('noip', nix_noip),
+  ('noise-repellent', nix_noise_repellent),
   ('noiseprotocol', nix_noiseprotocol),
+  ('nom', nix_nom),
+  ('nomachine-client', nix_nomachine_client),
+  ('nomacs', nix_nomacs),
+  ('nomad', nix_nomad),
+  ('nomad-autoscaler', nix_nomad_autoscaler),
+  ('nomad-driver-containerd', nix_nomad_driver_containerd),
+  ('nomad-driver-podman', nix_nomad_driver_podman),
+  ('nomad-pack', nix_nomad_pack),
+  ('nomadnet', nix_nomadnet),
+  ('nominatim', nix_nominatim),
   ('normaliz', nix_normaliz),
   ('notebook', nix_notebook),
   ('notebook-shim', nix_notebook_shim),
@@ -40467,6 +40508,7 @@ PACKAGES: Map[str, Package] = Map([
   ('path-io', nix_path_io),
   ('path-pieces', nix_path_pieces),
   ('pathable', nix_pathable),
+  ('pathlib2', nix_pathlib2),
   ('pathspec', nix_pathspec),
   ('pathvalidate', nix_pathvalidate),
   ('pathways-into-darkness', nix_pathways_into_darkness),

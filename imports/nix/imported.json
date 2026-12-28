@@ -12278,6 +12278,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_NodaTime"
   },
+  "NoiseTorch": {
+    "attr": "noisetorch",
+    "module": "nix_NoiseTorch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NoiseTorch"
+  },
   "Npgsql": {
     "attr": "dependency:/nix/store/143jv27vz7x33irmjndqbydswynzzcvy-Npgsql-10.0.4.drv",
     "module": "nix_Npgsql",
@@ -86702,6 +86708,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kimageannotator"
   },
+  "kimageformats": {
+    "attr": "dependency:/nix/store/clvpyf57id3wlcavmbvl3yxxfy0rhxpw-kimageformats-6.33.0.drv",
+    "module": "nix_kimageformats",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kimageformats"
+  },
   "kimai": {
     "attr": "kimai",
     "module": "nix_kimai",
@@ -99347,6 +99359,12 @@
     "module": "nix_local_lib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_local_lib"
+  },
+  "localimport": {
+    "attr": "dependency:/nix/store/9wdzxjzj9vm9g67w7q4akrcwhrk6101w-python3.14-localimport-1.7.6.drv",
+    "module": "nix_localimport",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_localimport"
   },
   "localproxy": {
     "attr": "localproxy",
@@ -114800,23 +114818,134 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nodemon"
   },
+  "nodenv": {
+    "attr": "nodenv",
+    "module": "nix_nodenv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nodenv"
+  },
+  "nodepy-runtime": {
+    "attr": "nodepy-runtime",
+    "module": "nix_nodepy_runtime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nodepy_runtime"
+  },
+  "nodezator": {
+    "attr": "nodezator",
+    "module": "nix_nodezator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nodezator"
+  },
   "nodtool": {
-    "attr": "dependency:/nix/store/7pgjypx4m7d7i55vi60ga0jb5cx9b8k3-nodtool-2.0.0-alpha.12.drv",
+    "attr": "nodtool",
     "module": "nix_nodtool",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nodtool"
   },
   "nogon": {
-    "attr": "hister",
+    "attr": "nogon",
     "module": "nix_nogon",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nogon"
+  },
+  "nohang": {
+    "attr": "nohang",
+    "module": "nix_nohang",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nohang"
+  },
+  "noice": {
+    "attr": "noice",
+    "module": "nix_noice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_noice"
+  },
+  "noip": {
+    "attr": "noip",
+    "module": "nix_noip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_noip"
+  },
+  "noise-repellent": {
+    "attr": "noise-repellent",
+    "module": "nix_noise_repellent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_noise_repellent"
   },
   "noiseprotocol": {
     "attr": "dependency:/nix/store/dzh8yc8h7gmh433qlqsqsb1lblry6sa4-python3.14-noiseprotocol-0.3.1.drv",
     "module": "nix_noiseprotocol",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_noiseprotocol"
+  },
+  "nom": {
+    "attr": "nom",
+    "module": "nix_nom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nom"
+  },
+  "nomachine-client": {
+    "attr": "nomachine-client",
+    "module": "nix_nomachine_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomachine_client"
+  },
+  "nomacs": {
+    "aliases": [
+      "nomacs-qt6"
+    ],
+    "attr": "nomacs",
+    "module": "nix_nomacs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomacs"
+  },
+  "nomad": {
+    "aliases": [
+      "nomad_1_10",
+      "nomad_1_11",
+      "nomad_1_9",
+      "nomad_2_0"
+    ],
+    "attr": "nomad",
+    "module": "nix_nomad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomad"
+  },
+  "nomad-autoscaler": {
+    "attr": "nomad-autoscaler",
+    "module": "nix_nomad_autoscaler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomad_autoscaler"
+  },
+  "nomad-driver-containerd": {
+    "attr": "nomad-driver-containerd",
+    "module": "nix_nomad_driver_containerd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomad_driver_containerd"
+  },
+  "nomad-driver-podman": {
+    "attr": "nomad-driver-podman",
+    "module": "nix_nomad_driver_podman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomad_driver_podman"
+  },
+  "nomad-pack": {
+    "attr": "nomad-pack",
+    "module": "nix_nomad_pack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomad_pack"
+  },
+  "nomadnet": {
+    "attr": "nomadnet",
+    "module": "nix_nomadnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomadnet"
+  },
+  "nominatim": {
+    "attr": "nominatim",
+    "module": "nix_nominatim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nominatim"
   },
   "normaliz": {
     "attr": "dependency:/nix/store/hfk92yah8cp5fr0hvlhlmlp30h3rby6j-normaliz-3.11.1.drv",
@@ -117130,6 +117259,12 @@
     "module": "nix_pathable",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pathable"
+  },
+  "pathlib2": {
+    "attr": "dependency:/nix/store/nmdqp6fhaz2ams9gcwdwrb41xkpn8xav-python3.14-pathlib2-2.3.7.post1.drv",
+    "module": "nix_pathlib2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pathlib2"
   },
   "pathspec": {
     "attr": "dependency:/nix/store/hi3iviy9n1jggxy0pg6878jh48bd13lj-python3.14-pathspec-1.1.1.drv",
