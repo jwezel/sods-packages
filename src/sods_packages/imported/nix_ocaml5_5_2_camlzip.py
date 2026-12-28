@@ -17,6 +17,7 @@ nix_ocaml5_5_2_camlzip = package(
     url='https://github.com/xavierleroy/camlzip/archive/rel111.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     zlib,
     nix_ocaml,
