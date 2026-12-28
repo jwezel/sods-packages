@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "obs-studio-plugin-set",
   "error": "obs-studio-plugin-set: missing source metadata",
+  "last_triage_at": "2026-12-28T18:12:32Z",
+  "last_triage_error": "obs-studio-plugin-set is a source-less nixpkgs-vet dummy package (stdenvNoCC.mkDerivation with dontUnpack=true, no src/srcs/buildCommand, installPhase just creates an empty $out); no upstream URL or hash exists",
   "metadata": {
     "attr": "obs-studio-plugin-set",
     "availableOnHost": true,
@@ -209,5 +212,5 @@
     "version": "0"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
