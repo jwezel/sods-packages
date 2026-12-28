@@ -14201,6 +14201,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Otp_NET"
   },
+  "OttoMatic": {
+    "attr": "otto-matic",
+    "module": "nix_OttoMatic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_OttoMatic"
+  },
   "PDFtoImage": {
     "attr": "dependency:/nix/store/26wd6kx16kjb10nvaf44dz3wns2xdsmq-PDFtoImage-5.2.1.drv",
     "module": "nix_PDFtoImage",
@@ -84175,6 +84181,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_itk_5_2_1"
   },
+  "itk-5.3.0": {
+    "attr": "dependency:/nix/store/5w18f2fj323l8aj41ycsn84zig7kr4c4-itk-5.3.0.drv",
+    "module": "nix_itk_5_3_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_itk_5_3_0"
+  },
   "itools": {
     "attr": "itools",
     "module": "nix_itools",
@@ -124013,14 +124025,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_osu_lazer"
   },
+  "osu-micro-benchmarks": {
+    "attr": "osu-micro-benchmarks",
+    "module": "nix_osu_micro_benchmarks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osu_micro_benchmarks"
+  },
+  "osv-detector": {
+    "attr": "osv-detector",
+    "module": "nix_osv_detector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osv_detector"
+  },
+  "osv-scanner": {
+    "attr": "osv-scanner",
+    "module": "nix_osv_scanner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osv_scanner"
+  },
+  "oswald": {
+    "attr": "oswald",
+    "module": "nix_oswald",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oswald"
+  },
+  "otadump": {
+    "attr": "otadump",
+    "module": "nix_otadump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_otadump"
+  },
+  "otb": {
+    "attr": "otb",
+    "module": "nix_otb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_otb"
+  },
+  "otel-cli": {
+    "attr": "otel-cli",
+    "module": "nix_otel_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_otel_cli"
+  },
+  "otel-desktop-viewer": {
+    "attr": "otel-desktop-viewer",
+    "module": "nix_otel_desktop_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_otel_desktop_viewer"
+  },
+  "otel-tui": {
+    "attr": "otel-tui",
+    "module": "nix_otel_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_otel_tui"
+  },
+  "oterm": {
+    "attr": "oterm",
+    "module": "nix_oterm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oterm"
+  },
   "otf2": {
-    "attr": "dependency:/nix/store/7wq6y44gk8iq0dksazr4p2rr9zrznqxh-otf2-3.2.drv",
+    "attr": "otf2",
     "module": "nix_otf2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_otf2"
   },
   "otf2bdf": {
-    "attr": "dependency:/nix/store/dj06v7dr5dknys2zg9fk2ahwc19b9m4s-otf2bdf-3.1.drv",
+    "attr": "otf2bdf",
     "module": "nix_otf2bdf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_otf2bdf"
@@ -124031,11 +124103,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_otoml"
   },
+  "otp-migration-tool": {
+    "attr": "otp-migration-tool",
+    "module": "nix_otp_migration_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_otp_migration_tool"
+  },
+  "otpauth": {
+    "attr": "otpauth",
+    "module": "nix_otpauth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_otpauth"
+  },
+  "otpclient": {
+    "attr": "otpclient",
+    "module": "nix_otpclient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_otpclient"
+  },
   "otpkeyprov": {
     "attr": "keepass-otpkeyprov",
     "module": "nix_otpkeyprov",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_otpkeyprov"
+  },
+  "otpw": {
+    "attr": "otpw",
+    "module": "nix_otpw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_otpw"
   },
   "otr": {
     "attr": "dependency:/nix/store/dz1pyxxy7rbnn2mn872ngizz2nyfy0mf-ocaml4.14.5-otr-1.0.0.drv",
@@ -124043,11 +124139,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_otr"
   },
+  "otree": {
+    "attr": "otree",
+    "module": "nix_otree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_otree"
+  },
+  "ots": {
+    "attr": "ots",
+    "module": "nix_ots",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ots"
+  },
   "ots-python": {
     "attr": "dependency:/nix/store/gkbr7s404s9r8jww51p2yb6f5fx8man9-python3.14-ots-python-9.1.0.drv",
     "module": "nix_ots_python",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ots_python"
+  },
+  "ott": {
+    "attr": "ott",
+    "module": "nix_ott",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ott"
+  },
+  "otus-lisp": {
+    "attr": "otus-lisp",
+    "module": "nix_otus_lisp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_otus_lisp"
+  },
+  "ouch": {
+    "attr": "ouch",
+    "module": "nix_ouch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ouch"
   },
   "ounit2": {
     "attr": "dependency:/nix/store/8vyhl56kxvwkf0lgas7m3zymmqlq7nms-ocaml5.5.2-ounit2-2.2.7.drv",
@@ -131890,6 +132016,12 @@
     "module": "nix_shared_mime_info",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shared_mime_info"
+  },
+  "shark": {
+    "attr": "dependency:/nix/store/25lpc123bh6b7qj9n99i9mmn0256sljy-shark-4.0-unstable-2024-05-25.drv",
+    "module": "nix_shark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shark"
   },
   "sharutils": {
     "attr": "dependency:/nix/store/dsl1269miamc11qghd7mknh5y1kz8pkb-sharutils-4.15.2.drv",

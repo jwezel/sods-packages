@@ -1,0 +1,87 @@
+{
+  "attr": "osu-lazer-bin",
+  "error": "osu-lazer-bin: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "osu-lazer-bin",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/g14pky1kks8vp6k72c3r6nrqkjliy1a6-osu-lazer-bin-2026.1215.0.drv": {
+        "attr": "osu-lazer-bin",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Rhythm is just a *click* away (AppImage version for score submission and multiplayer, and binary distribution for Darwin systems)",
+        "doCheck": false,
+        "drvPath": "/nix/store/g14pky1kks8vp6k72c3r6nrqkjliy1a6-osu-lazer-bin-2026.1215.0.drv",
+        "homepage": "https://osu.ppy.sh",
+        "license": "MIT OR CC-BY-NC-4.0 OR ",
+        "name": "osu-lazer-bin-2026.1215.0",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [
+          "aarch64-darwin",
+          "x86_64-linux"
+        ],
+        "pname": "osu-lazer-bin",
+        "source": {
+          "name": "osu.AppImage",
+          "outputHashAlgo": null,
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://github.com/ppy/osu/releases/download/2026.1215.0-lazer/osu.AppImage",
+            "https://github.com/ppy/osu/releases/download/2026.1215.0-lazer/osu.AppImage"
+          ],
+          "rev": "",
+          "sha256": "sha256-I3i85Hi2kJf+fJ/dDJZRpQlFUo9x/kn1ePMfWfnmp40=",
+          "submodules": false,
+          "url": "https://github.com/ppy/osu/releases/download/2026.1215.0-lazer/osu.AppImage",
+          "urls": [
+            "https://github.com/ppy/osu/releases/download/2026.1215.0-lazer/osu.AppImage"
+          ]
+        },
+        "sourceReason": null,
+        "sourceRoot": "",
+        "version": "2026.1215.0"
+      }
+    },
+    "description": "Rhythm is just a *click* away (AppImage version for score submission and multiplayer, and binary distribution for Darwin systems)",
+    "doCheck": false,
+    "drvPath": "/nix/store/g14pky1kks8vp6k72c3r6nrqkjliy1a6-osu-lazer-bin-2026.1215.0.drv",
+    "homepage": "https://osu.ppy.sh",
+    "license": "MIT OR CC-BY-NC-4.0 OR ",
+    "name": "osu-lazer-bin-2026.1215.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [
+      "aarch64-darwin",
+      "x86_64-linux"
+    ],
+    "pname": "osu-lazer-bin",
+    "source": {
+      "name": "osu.AppImage",
+      "outputHashAlgo": null,
+      "outputHashMode": "flat",
+      "resolvedUrls": [
+        "https://github.com/ppy/osu/releases/download/2026.1215.0-lazer/osu.AppImage",
+        "https://github.com/ppy/osu/releases/download/2026.1215.0-lazer/osu.AppImage"
+      ],
+      "rev": "",
+      "sha256": "sha256-I3i85Hi2kJf+fJ/dDJZRpQlFUo9x/kn1ePMfWfnmp40=",
+      "submodules": false,
+      "url": "https://github.com/ppy/osu/releases/download/2026.1215.0-lazer/osu.AppImage",
+      "urls": [
+        "https://github.com/ppy/osu/releases/download/2026.1215.0-lazer/osu.AppImage"
+      ]
+    },
+    "sourceReason": null,
+    "sourceRoot": "",
+    "version": "2026.1215.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

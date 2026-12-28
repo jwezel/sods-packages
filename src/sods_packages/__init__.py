@@ -2367,6 +2367,7 @@ from sods_packages.imported.nix_OpenUtau import nix_OpenUtau
 from sods_packages.imported.nix_OpenWeatherMap_API import nix_OpenWeatherMap_API
 from sods_packages.imported.nix_OrasProject_Oras import nix_OrasProject_Oras
 from sods_packages.imported.nix_Otp_NET import nix_Otp_NET
+from sods_packages.imported.nix_OttoMatic import nix_OttoMatic
 from sods_packages.imported.nix_PDFtoImage import nix_PDFtoImage
 from sods_packages.imported.nix_PPI import nix_PPI
 from sods_packages.imported.nix_PPIx_QuoteLike import nix_PPIx_QuoteLike
@@ -13744,6 +13745,7 @@ from sods_packages.imported.nix_iterable_io import nix_iterable_io
 from sods_packages.imported.nix_itgmania import nix_itgmania
 from sods_packages.imported.nix_itk import nix_itk
 from sods_packages.imported.nix_itk_5_2_1 import nix_itk_5_2_1
+from sods_packages.imported.nix_itk_5_3_0 import nix_itk_5_3_0
 from sods_packages.imported.nix_itools import nix_itools
 from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
 from sods_packages.imported.nix_itstool import nix_itstool
@@ -20178,12 +20180,31 @@ from sods_packages.imported.nix_ostree_rs_ext import nix_ostree_rs_ext
 from sods_packages.imported.nix_ostrich_sans import nix_ostrich_sans
 from sods_packages.imported.nix_ostui import nix_ostui
 from sods_packages.imported.nix_osu_lazer import nix_osu_lazer
+from sods_packages.imported.nix_osu_micro_benchmarks import nix_osu_micro_benchmarks
+from sods_packages.imported.nix_osv_detector import nix_osv_detector
+from sods_packages.imported.nix_osv_scanner import nix_osv_scanner
+from sods_packages.imported.nix_oswald import nix_oswald
+from sods_packages.imported.nix_otadump import nix_otadump
+from sods_packages.imported.nix_otb import nix_otb
+from sods_packages.imported.nix_otel_cli import nix_otel_cli
+from sods_packages.imported.nix_otel_desktop_viewer import nix_otel_desktop_viewer
+from sods_packages.imported.nix_otel_tui import nix_otel_tui
+from sods_packages.imported.nix_oterm import nix_oterm
 from sods_packages.imported.nix_otf2 import nix_otf2
 from sods_packages.imported.nix_otf2bdf import nix_otf2bdf
 from sods_packages.imported.nix_otoml import nix_otoml
+from sods_packages.imported.nix_otp_migration_tool import nix_otp_migration_tool
+from sods_packages.imported.nix_otpauth import nix_otpauth
+from sods_packages.imported.nix_otpclient import nix_otpclient
 from sods_packages.imported.nix_otpkeyprov import nix_otpkeyprov
+from sods_packages.imported.nix_otpw import nix_otpw
 from sods_packages.imported.nix_otr import nix_otr
+from sods_packages.imported.nix_otree import nix_otree
+from sods_packages.imported.nix_ots import nix_ots
 from sods_packages.imported.nix_ots_python import nix_ots_python
+from sods_packages.imported.nix_ott import nix_ott
+from sods_packages.imported.nix_otus_lisp import nix_otus_lisp
+from sods_packages.imported.nix_ouch import nix_ouch
 from sods_packages.imported.nix_ounit2 import nix_ounit2
 from sods_packages.imported.nix_outcome import nix_outcome
 from sods_packages.imported.nix_outputcheck import nix_outputcheck
@@ -21487,6 +21508,7 @@ from sods_packages.imported.nix_shapelib import nix_shapelib
 from sods_packages.imported.nix_shapely import nix_shapely
 from sods_packages.imported.nix_shards import nix_shards
 from sods_packages.imported.nix_shared_mime_info import nix_shared_mime_info
+from sods_packages.imported.nix_shark import nix_shark
 from sods_packages.imported.nix_sharutils import nix_sharutils
 from sods_packages.imported.nix_shell import nix_shell
 from sods_packages.imported.nix_shell_escape import nix_shell_escape
@@ -25064,6 +25086,7 @@ PACKAGES: Map[str, Package] = Map([
   ('OpenWeatherMap.API', nix_OpenWeatherMap_API),
   ('OrasProject.Oras', nix_OrasProject_Oras),
   ('Otp.NET', nix_Otp_NET),
+  ('OttoMatic', nix_OttoMatic),
   ('PDFtoImage', nix_PDFtoImage),
   ('PPI', nix_PPI),
   ('PPIx-QuoteLike', nix_PPIx_QuoteLike),
@@ -36441,6 +36464,7 @@ PACKAGES: Map[str, Package] = Map([
   ('itgmania', nix_itgmania),
   ('itk', nix_itk),
   ('itk-5.2.1', nix_itk_5_2_1),
+  ('itk-5.3.0', nix_itk_5_3_0),
   ('itools', nix_itools),
   ('itsdangerous', nix_itsdangerous),
   ('itstool', nix_itstool),
@@ -42875,12 +42899,31 @@ PACKAGES: Map[str, Package] = Map([
   ('ostrich-sans', nix_ostrich_sans),
   ('ostui', nix_ostui),
   ('osu-lazer', nix_osu_lazer),
+  ('osu-micro-benchmarks', nix_osu_micro_benchmarks),
+  ('osv-detector', nix_osv_detector),
+  ('osv-scanner', nix_osv_scanner),
+  ('oswald', nix_oswald),
+  ('otadump', nix_otadump),
+  ('otb', nix_otb),
+  ('otel-cli', nix_otel_cli),
+  ('otel-desktop-viewer', nix_otel_desktop_viewer),
+  ('otel-tui', nix_otel_tui),
+  ('oterm', nix_oterm),
   ('otf2', nix_otf2),
   ('otf2bdf', nix_otf2bdf),
   ('otoml', nix_otoml),
+  ('otp-migration-tool', nix_otp_migration_tool),
+  ('otpauth', nix_otpauth),
+  ('otpclient', nix_otpclient),
   ('otpkeyprov', nix_otpkeyprov),
+  ('otpw', nix_otpw),
   ('otr', nix_otr),
+  ('otree', nix_otree),
+  ('ots', nix_ots),
   ('ots-python', nix_ots_python),
+  ('ott', nix_ott),
+  ('otus-lisp', nix_otus_lisp),
+  ('ouch', nix_ouch),
   ('ounit2', nix_ounit2),
   ('outcome', nix_outcome),
   ('outputcheck', nix_outputcheck),
@@ -44184,6 +44227,7 @@ PACKAGES: Map[str, Package] = Map([
   ('shapely', nix_shapely),
   ('shards', nix_shards),
   ('shared-mime-info', nix_shared_mime_info),
+  ('shark', nix_shark),
   ('sharutils', nix_sharutils),
   ('shell', nix_shell),
   ('shell-escape', nix_shell_escape),
