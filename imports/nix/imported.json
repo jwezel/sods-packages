@@ -114976,6 +114976,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nix_prefetch_scripts"
   },
+  "nix-prefetch-svn": {
+    "attr": "nix-prefetch-svn",
+    "module": "nix_nix_prefetch_svn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nix_prefetch_svn"
+  },
   "nix-query-tree-viewer": {
     "attr": "nix-query-tree-viewer",
     "module": "nix_nix_query_tree_viewer",
