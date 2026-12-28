@@ -29,6 +29,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_0xproto"
   },
+  "0xtools": {
+    "attr": "oxtools",
+    "module": "nix_pkg_0xtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_0xtools"
+  },
   "1fps": {
     "attr": "_1fps",
     "module": "nix_pkg_1fps",
@@ -124574,20 +124580,140 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_oxidezap"
   },
+  "oxidized": {
+    "attr": "oxidized",
+    "module": "nix_oxidized",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oxidized"
+  },
+  "oxidized-exporter": {
+    "attr": "oxidized-exporter",
+    "module": "nix_oxidized_exporter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oxidized_exporter"
+  },
+  "oxigraph": {
+    "attr": "oxigraph",
+    "module": "nix_oxigraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oxigraph"
+  },
+  "oxipng": {
+    "attr": "oxipng",
+    "module": "nix_oxipng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oxipng"
+  },
+  "oxker": {
+    "attr": "oxker",
+    "module": "nix_oxker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oxker"
+  },
+  "oxlint": {
+    "attr": "oxlint",
+    "module": "nix_oxlint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oxlint"
+  },
+  "oxvg": {
+    "attr": "oxvg",
+    "module": "nix_oxvg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oxvg"
+  },
+  "oxwm": {
+    "attr": "oxwm",
+    "module": "nix_oxwm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oxwm"
+  },
   "oxygen-icons": {
     "attr": "dependency:/nix/store/8jmwdns0yxirdd1cdcdhs0xgvx8bf66c-oxygen-icons-6.33.0.drv",
     "module": "nix_oxygen_icons",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_oxygen_icons"
   },
+  "oxygenfonts": {
+    "attr": "oxygenfonts",
+    "module": "nix_oxygenfonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oxygenfonts"
+  },
+  "oxyromon": {
+    "attr": "oxyromon",
+    "module": "nix_oxyromon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oxyromon"
+  },
+  "oyui": {
+    "attr": "oyui",
+    "module": "nix_oyui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oyui"
+  },
+  "p0f": {
+    "attr": "p0f",
+    "module": "nix_p0f",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_p0f"
+  },
   "p11-kit": {
-    "attr": "dependency:/nix/store/b30iql7xrvbdyx24y00123j7p2r22nn2-p11-kit-0.26.5.drv",
+    "attr": "p11-kit",
     "module": "nix_p11_kit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_p11_kit"
   },
+  "p2pool": {
+    "attr": "p2pool",
+    "module": "nix_p2pool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_p2pool"
+  },
+  "p3x-onenote": {
+    "attr": "p3x-onenote",
+    "module": "nix_p3x_onenote",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_p3x_onenote"
+  },
+  "p4": {
+    "attr": "p4",
+    "module": "nix_p4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_p4"
+  },
+  "p4c": {
+    "attr": "p4c",
+    "module": "nix_p4c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_p4c"
+  },
+  "p4d": {
+    "attr": "p4d",
+    "module": "nix_p4d",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_p4d"
+  },
+  "p4est": {
+    "aliases": [
+      "p4est-dbg"
+    ],
+    "attr": "p4est",
+    "module": "nix_p4est",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_p4est"
+  },
+  "p4est-sc": {
+    "aliases": [
+      "p4est-sc-dbg"
+    ],
+    "attr": "p4est-sc",
+    "module": "nix_p4est_sc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_p4est_sc"
+  },
   "p7zip": {
-    "attr": "dependency:/nix/store/gl54cndcbwm1r031ldaqmyn0f62pdv76-p7zip-17.06.drv",
+    "attr": "p7zip",
     "module": "nix_p7zip",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_p7zip"

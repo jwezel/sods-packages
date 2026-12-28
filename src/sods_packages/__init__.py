@@ -10,6 +10,7 @@ from sods_packages.imported.nix_pkg_0x import nix_pkg_0x
 from sods_packages.imported.nix_pkg_0xFFFF import nix_pkg_0xFFFF
 from sods_packages.imported.nix_pkg_0xpropo import nix_pkg_0xpropo
 from sods_packages.imported.nix_pkg_0xproto import nix_pkg_0xproto
+from sods_packages.imported.nix_pkg_0xtools import nix_pkg_0xtools
 from sods_packages.imported.nix_pkg_1fps import nix_pkg_1fps
 from sods_packages.imported.nix_pkg_1oom import nix_pkg_1oom
 from sods_packages.imported.nix_pkg_1password import nix_pkg_1password
@@ -20271,8 +20272,27 @@ from sods_packages.imported.nix_oxfmt import nix_oxfmt
 from sods_packages.imported.nix_oxicloud import nix_oxicloud
 from sods_packages.imported.nix_oxide_rs import nix_oxide_rs
 from sods_packages.imported.nix_oxidezap import nix_oxidezap
+from sods_packages.imported.nix_oxidized import nix_oxidized
+from sods_packages.imported.nix_oxidized_exporter import nix_oxidized_exporter
+from sods_packages.imported.nix_oxigraph import nix_oxigraph
+from sods_packages.imported.nix_oxipng import nix_oxipng
+from sods_packages.imported.nix_oxker import nix_oxker
+from sods_packages.imported.nix_oxlint import nix_oxlint
+from sods_packages.imported.nix_oxvg import nix_oxvg
+from sods_packages.imported.nix_oxwm import nix_oxwm
 from sods_packages.imported.nix_oxygen_icons import nix_oxygen_icons
+from sods_packages.imported.nix_oxygenfonts import nix_oxygenfonts
+from sods_packages.imported.nix_oxyromon import nix_oxyromon
+from sods_packages.imported.nix_oyui import nix_oyui
+from sods_packages.imported.nix_p0f import nix_p0f
 from sods_packages.imported.nix_p11_kit import nix_p11_kit
+from sods_packages.imported.nix_p2pool import nix_p2pool
+from sods_packages.imported.nix_p3x_onenote import nix_p3x_onenote
+from sods_packages.imported.nix_p4 import nix_p4
+from sods_packages.imported.nix_p4c import nix_p4c
+from sods_packages.imported.nix_p4d import nix_p4d
+from sods_packages.imported.nix_p4est import nix_p4est
+from sods_packages.imported.nix_p4est_sc import nix_p4est_sc
 from sods_packages.imported.nix_p7zip import nix_p7zip
 from sods_packages.imported.nix_p8_platform import nix_p8_platform
 from sods_packages.imported.nix_pack import nix_pack
@@ -22800,6 +22820,7 @@ PACKAGES: Map[str, Package] = Map([
   ('0xFFFF', nix_pkg_0xFFFF),
   ('0xpropo', nix_pkg_0xpropo),
   ('0xproto', nix_pkg_0xproto),
+  ('0xtools', nix_pkg_0xtools),
   ('1fps', nix_pkg_1fps),
   ('1oom', nix_pkg_1oom),
   ('1password', nix_pkg_1password),
@@ -43061,8 +43082,27 @@ PACKAGES: Map[str, Package] = Map([
   ('oxicloud', nix_oxicloud),
   ('oxide-rs', nix_oxide_rs),
   ('oxidezap', nix_oxidezap),
+  ('oxidized', nix_oxidized),
+  ('oxidized-exporter', nix_oxidized_exporter),
+  ('oxigraph', nix_oxigraph),
+  ('oxipng', nix_oxipng),
+  ('oxker', nix_oxker),
+  ('oxlint', nix_oxlint),
+  ('oxvg', nix_oxvg),
+  ('oxwm', nix_oxwm),
   ('oxygen-icons', nix_oxygen_icons),
+  ('oxygenfonts', nix_oxygenfonts),
+  ('oxyromon', nix_oxyromon),
+  ('oyui', nix_oyui),
+  ('p0f', nix_p0f),
   ('p11-kit', nix_p11_kit),
+  ('p2pool', nix_p2pool),
+  ('p3x-onenote', nix_p3x_onenote),
+  ('p4', nix_p4),
+  ('p4c', nix_p4c),
+  ('p4d', nix_p4d),
+  ('p4est', nix_p4est),
+  ('p4est-sc', nix_p4est_sc),
   ('p7zip', nix_p7zip),
   ('p8-platform', nix_p8_platform),
   ('pack', nix_pack),

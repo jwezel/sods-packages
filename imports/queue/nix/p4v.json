@@ -1,0 +1,57 @@
+{
+  "attr": "p4v",
+  "error": "p4v: missing source metadata",
+  "metadata": {
+    "attr": "p4v",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/hqxqljmlvnyk8abrr60rbsrfdfk5qsrc-p4v-2026.1-2933292.drv": {
+        "attr": "p4v",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Perforce Helix Visual Client",
+        "doCheck": false,
+        "drvPath": "/nix/store/hqxqljmlvnyk8abrr60rbsrfdfk5qsrc-p4v-2026.1-2933292.drv",
+        "homepage": "https://www.perforce.com",
+        "license": "",
+        "name": "p4v-2026.1-2933292",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "aarch64-darwin",
+          "x86_64-linux"
+        ],
+        "pname": "p4v",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "2026.1/2933292"
+      }
+    },
+    "description": "Perforce Helix Visual Client",
+    "doCheck": false,
+    "drvPath": "/nix/store/hqxqljmlvnyk8abrr60rbsrfdfk5qsrc-p4v-2026.1-2933292.drv",
+    "homepage": "https://www.perforce.com",
+    "license": "",
+    "name": "p4v-2026.1-2933292",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "aarch64-darwin",
+      "x86_64-linux"
+    ],
+    "pname": "p4v",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "2026.1/2933292"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}
