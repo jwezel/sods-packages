@@ -502,6 +502,7 @@ from sods_packages.imported.nix_CycloneDX_Spdx_Interop import nix_CycloneDX_Spdx
 from sods_packages.imported.nix_CycloneDX_Utils import nix_CycloneDX_Utils
 from sods_packages.imported.nix_DAV import nix_DAV
 from sods_packages.imported.nix_DBD_Pg import nix_DBD_Pg
+from sods_packages.imported.nix_DBD_SQLite import nix_DBD_SQLite
 from sods_packages.imported.nix_DBD_mysql import nix_DBD_mysql
 from sods_packages.imported.nix_DBI import nix_DBI
 from sods_packages.imported.nix_DB_File import nix_DB_File
@@ -10349,6 +10350,7 @@ from sods_packages.imported.nix_gcan import nix_gcan
 from sods_packages.imported.nix_gcc import nix_gcc
 from sods_packages.imported.nix_gcc_14_4_0 import nix_gcc_14_4_0
 from sods_packages.imported.nix_gcc_arm_embedded import nix_gcc_arm_embedded
+from sods_packages.imported.nix_gcc_arm_embedded_13_3_rel1 import nix_gcc_arm_embedded_13_3_rel1
 from sods_packages.imported.nix_gcc_wrapper import nix_gcc_wrapper
 from sods_packages.imported.nix_gccgo import nix_gccgo
 from sods_packages.imported.nix_gccmakedep import nix_gccmakedep
@@ -18453,8 +18455,31 @@ from sods_packages.imported.nix_nimble import nix_nimble
 from sods_packages.imported.nix_nimdow import nix_nimdow
 from sods_packages.imported.nix_nimlangserver import nix_nimlangserver
 from sods_packages.imported.nix_nimlsp import nix_nimlsp
+from sods_packages.imported.nix_nimmm import nix_nimmm
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_ninjabrain_bot import nix_ninjabrain_bot
+from sods_packages.imported.nix_ninjas2 import nix_ninjas2
+from sods_packages.imported.nix_ninjavis import nix_ninjavis
+from sods_packages.imported.nix_ninka import nix_ninka
+from sods_packages.imported.nix_ninvaders import nix_ninvaders
+from sods_packages.imported.nix_nip4 import nix_nip4
+from sods_packages.imported.nix_nipap import nix_nipap
+from sods_packages.imported.nix_nipap_cli import nix_nipap_cli
+from sods_packages.imported.nix_nipap_www import nix_nipap_www
+from sods_packages.imported.nix_nippon_safes_inc import nix_nippon_safes_inc
 from sods_packages.imported.nix_niquests import nix_niquests
+from sods_packages.imported.nix_niri import nix_niri
+from sods_packages.imported.nix_niri_sidebar import nix_niri_sidebar
+from sods_packages.imported.nix_nirimod import nix_nirimod
+from sods_packages.imported.nix_nirimon import nix_nirimon
+from sods_packages.imported.nix_niriswitcher import nix_niriswitcher
+from sods_packages.imported.nix_nirius import nix_nirius
+from sods_packages.imported.nix_nitch import nix_nitch
+from sods_packages.imported.nix_nitrocli import nix_nitrocli
+from sods_packages.imported.nix_nitrokey_app import nix_nitrokey_app
+from sods_packages.imported.nix_nitrokey_app2 import nix_nitrokey_app2
+from sods_packages.imported.nix_nitrokey_pro_firmware import nix_nitrokey_pro_firmware
+from sods_packages.imported.nix_nitrokey_start_firmware import nix_nitrokey_start_firmware
 from sods_packages.imported.nix_nix import nix_nix
 from sods_packages.imported.nix_nix_2_34_9 import nix_nix_2_34_9
 from sods_packages.imported.nix_nix_cmd import nix_nix_cmd
@@ -20238,6 +20263,7 @@ from sods_packages.imported.nix_squashfs_tools import nix_squashfs_tools
 from sods_packages.imported.nix_squashfuse import nix_squashfuse
 from sods_packages.imported.nix_sratom import nix_sratom
 from sods_packages.imported.nix_srcloc import nix_srcloc
+from sods_packages.imported.nix_srecord import nix_srecord
 from sods_packages.imported.nix_srm_cuarzo import nix_srm_cuarzo
 from sods_packages.imported.nix_srt import nix_srt
 from sods_packages.imported.nix_srt_0_3_4 import nix_srt_0_3_4
@@ -20430,6 +20456,7 @@ from sods_packages.imported.nix_tensorboard import nix_tensorboard
 from sods_packages.imported.nix_tensorboard_data_server import nix_tensorboard_data_server
 from sods_packages.imported.nix_tensorboardx import nix_tensorboardx
 from sods_packages.imported.nix_termbench_pro import nix_termbench_pro
+from sods_packages.imported.nix_termbox import nix_termbox
 from sods_packages.imported.nix_termcap import nix_termcap
 from sods_packages.imported.nix_termcolor import nix_termcolor
 from sods_packages.imported.nix_terminado import nix_terminado
@@ -21713,6 +21740,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CycloneDX.Utils', nix_CycloneDX_Utils),
   ('DAV', nix_DAV),
   ('DBD-Pg', nix_DBD_Pg),
+  ('DBD-SQLite', nix_DBD_SQLite),
   ('DBD-mysql', nix_DBD_mysql),
   ('DBI', nix_DBI),
   ('DB_File', nix_DB_File),
@@ -31560,6 +31588,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gcc', nix_gcc),
   ('gcc-14.4.0', nix_gcc_14_4_0),
   ('gcc-arm-embedded', nix_gcc_arm_embedded),
+  ('gcc-arm-embedded-13.3.rel1', nix_gcc_arm_embedded_13_3_rel1),
   ('gcc-wrapper', nix_gcc_wrapper),
   ('gccgo', nix_gccgo),
   ('gccmakedep', nix_gccmakedep),
@@ -39664,8 +39693,31 @@ PACKAGES: Map[str, Package] = Map([
   ('nimdow', nix_nimdow),
   ('nimlangserver', nix_nimlangserver),
   ('nimlsp', nix_nimlsp),
+  ('nimmm', nix_nimmm),
   ('ninja', nix_ninja),
+  ('ninjabrain-bot', nix_ninjabrain_bot),
+  ('ninjas2', nix_ninjas2),
+  ('ninjavis', nix_ninjavis),
+  ('ninka', nix_ninka),
+  ('ninvaders', nix_ninvaders),
+  ('nip4', nix_nip4),
+  ('nipap', nix_nipap),
+  ('nipap-cli', nix_nipap_cli),
+  ('nipap-www', nix_nipap_www),
+  ('nippon-safes-inc', nix_nippon_safes_inc),
   ('niquests', nix_niquests),
+  ('niri', nix_niri),
+  ('niri-sidebar', nix_niri_sidebar),
+  ('nirimod', nix_nirimod),
+  ('nirimon', nix_nirimon),
+  ('niriswitcher', nix_niriswitcher),
+  ('nirius', nix_nirius),
+  ('nitch', nix_nitch),
+  ('nitrocli', nix_nitrocli),
+  ('nitrokey-app', nix_nitrokey_app),
+  ('nitrokey-app2', nix_nitrokey_app2),
+  ('nitrokey-pro-firmware', nix_nitrokey_pro_firmware),
+  ('nitrokey-start-firmware', nix_nitrokey_start_firmware),
   ('nix', nix_nix),
   ('nix-2.34.9', nix_nix_2_34_9),
   ('nix-cmd', nix_nix_cmd),
@@ -41449,6 +41501,7 @@ PACKAGES: Map[str, Package] = Map([
   ('squashfuse', nix_squashfuse),
   ('sratom', nix_sratom),
   ('srcloc', nix_srcloc),
+  ('srecord', nix_srecord),
   ('srm-cuarzo', nix_srm_cuarzo),
   ('srt', nix_srt),
   ('srt-0.3.4', nix_srt_0_3_4),
@@ -41641,6 +41694,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tensorboard-data-server', nix_tensorboard_data_server),
   ('tensorboardx', nix_tensorboardx),
   ('termbench-pro', nix_termbench_pro),
+  ('termbox', nix_termbox),
   ('termcap', nix_termcap),
   ('termcolor', nix_termcolor),
   ('terminado', nix_terminado),
