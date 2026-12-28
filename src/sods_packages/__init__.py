@@ -21447,12 +21447,24 @@ from sods_packages.imported.nix_pnetcdf import nix_pnetcdf
 from sods_packages.imported.nix_pnfft_double import nix_pnfft_double
 from sods_packages.imported.nix_pngcheck import nix_pngcheck
 from sods_packages.imported.nix_pngcrush import nix_pngcrush
+from sods_packages.imported.nix_pnglatex import nix_pnglatex
+from sods_packages.imported.nix_pngloss import nix_pngloss
+from sods_packages.imported.nix_pngnq import nix_pngnq
+from sods_packages.imported.nix_pngoptimizer import nix_pngoptimizer
+from sods_packages.imported.nix_pngout import nix_pngout
 from sods_packages.imported.nix_pngpp import nix_pngpp
 from sods_packages.imported.nix_pngquant import nix_pngquant
+from sods_packages.imported.nix_pngtoico import nix_pngtoico
+from sods_packages.imported.nix_pngtools import nix_pngtools
+from sods_packages.imported.nix_pnmixer import nix_pnmixer
 from sods_packages.imported.nix_pnpm import nix_pnpm
 from sods_packages.imported.nix_pnpm_10_34_7 import nix_pnpm_10_34_7
 from sods_packages.imported.nix_pnpm_11_27_0 import nix_pnpm_11_27_0
+from sods_packages.imported.nix_pnpm_shell_completion import nix_pnpm_shell_completion
+from sods_packages.imported.nix_pnut import nix_pnut
 from sods_packages.imported.nix_po4a import nix_po4a
+from sods_packages.imported.nix_pocket_casts import nix_pocket_casts
+from sods_packages.imported.nix_pocket_id import nix_pocket_id
 from sods_packages.imported.nix_pocketsphinx import nix_pocketsphinx
 from sods_packages.imported.nix_poco import nix_poco
 from sods_packages.imported.nix_podofo import nix_podofo
@@ -45282,12 +45294,24 @@ PACKAGES: Map[str, Package] = Map([
   ('pnfft-double', nix_pnfft_double),
   ('pngcheck', nix_pngcheck),
   ('pngcrush', nix_pngcrush),
+  ('pnglatex', nix_pnglatex),
+  ('pngloss', nix_pngloss),
+  ('pngnq', nix_pngnq),
+  ('pngoptimizer', nix_pngoptimizer),
+  ('pngout', nix_pngout),
   ('pngpp', nix_pngpp),
   ('pngquant', nix_pngquant),
+  ('pngtoico', nix_pngtoico),
+  ('pngtools', nix_pngtools),
+  ('pnmixer', nix_pnmixer),
   ('pnpm', nix_pnpm),
   ('pnpm-10.34.7', nix_pnpm_10_34_7),
   ('pnpm-11.27.0', nix_pnpm_11_27_0),
+  ('pnpm-shell-completion', nix_pnpm_shell_completion),
+  ('pnut', nix_pnut),
   ('po4a', nix_po4a),
+  ('pocket-casts', nix_pocket_casts),
+  ('pocket-id', nix_pocket_id),
   ('pocketsphinx', nix_pocketsphinx),
   ('poco', nix_poco),
   ('podofo', nix_podofo),

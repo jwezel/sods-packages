@@ -131774,20 +131774,75 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pngcrush"
   },
+  "pnglatex": {
+    "attr": "pnglatex",
+    "module": "nix_pnglatex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pnglatex"
+  },
+  "pngloss": {
+    "attr": "pngloss",
+    "module": "nix_pngloss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pngloss"
+  },
+  "pngnq": {
+    "attr": "pngnq",
+    "module": "nix_pngnq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pngnq"
+  },
+  "pngoptimizer": {
+    "attr": "pngoptimizer",
+    "module": "nix_pngoptimizer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pngoptimizer"
+  },
+  "pngout": {
+    "attr": "pngout",
+    "module": "nix_pngout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pngout"
+  },
   "pngpp": {
-    "attr": "dependency:/nix/store/xc9vjwqyzyfn38r5dkvjgv0a2y5n6yik-pngpp-0.2.10.drv",
+    "attr": "pngpp",
     "module": "nix_pngpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pngpp"
   },
   "pngquant": {
-    "attr": "dependency:/nix/store/j9xany098s569fs75w8aalvcqd0vjhaw-pngquant-3.0.3.drv",
+    "attr": "pngquant",
     "module": "nix_pngquant",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pngquant"
   },
+  "pngtoico": {
+    "attr": "pngtoico",
+    "module": "nix_pngtoico",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pngtoico"
+  },
+  "pngtools": {
+    "attr": "pngtools",
+    "module": "nix_pngtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pngtools"
+  },
+  "pnmixer": {
+    "attr": "pnmixer",
+    "module": "nix_pnmixer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pnmixer"
+  },
   "pnpm": {
-    "attr": "dependency:/nix/store/ijdwsjm6sc5bx1zcbpdz884w6w5zgrap-pnpm-12.9.0.drv",
+    "aliases": [
+      "pnpm_10",
+      "pnpm_10_29_2",
+      "pnpm_10_34_0",
+      "pnpm_11",
+      "pnpm_12"
+    ],
+    "attr": "pnpm",
     "module": "nix_pnpm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pnpm"
@@ -131804,11 +131859,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pnpm_11_27_0"
   },
+  "pnpm-shell-completion": {
+    "attr": "pnpm-shell-completion",
+    "module": "nix_pnpm_shell_completion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pnpm_shell_completion"
+  },
+  "pnut": {
+    "attr": "pnut",
+    "module": "nix_pnut",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pnut"
+  },
   "po4a": {
-    "attr": "dependency:/nix/store/9raqh00vzh2kvgfi0yhfrfmjw4jq01wp-perl5.42.3-po4a-0.74.drv",
+    "attr": "po4a",
     "module": "nix_po4a",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_po4a"
+  },
+  "pocket-casts": {
+    "attr": "pocket-casts",
+    "module": "nix_pocket_casts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pocket_casts"
+  },
+  "pocket-id": {
+    "attr": "pocket-id",
+    "module": "nix_pocket_id",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pocket_id"
   },
   "pocketsphinx": {
     "attr": "dependency:/nix/store/xyz07yzagmy9ilhmzlvbc76464a7xizp-pocketsphinx-5.1.1.drv",

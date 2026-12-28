@@ -1,0 +1,51 @@
+{
+  "attr": "pnpmBuildHook",
+  "error": "pnpm-build-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "pnpm-build-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/3j0mp0jsjnn75mzx1xsfrjj2hbyr1ba3-pnpm-build-hook.drv": {
+        "attr": "pnpm-build-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/3j0mp0jsjnn75mzx1xsfrjj2hbyr1ba3-pnpm-build-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "pnpm-build-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "pnpm-build-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/3j0mp0jsjnn75mzx1xsfrjj2hbyr1ba3-pnpm-build-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "pnpm-build-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "pnpm-build-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}
