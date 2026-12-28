@@ -2430,6 +2430,7 @@ from sods_packages.imported.nix_SixLabors_ImageSharp_1_0_3 import nix_SixLabors_
 from sods_packages.imported.nix_SixLabors_ImageSharp_1_0_4 import nix_SixLabors_ImageSharp_1_0_4
 from sods_packages.imported.nix_SixLabors_ImageSharp_3_1_11 import nix_SixLabors_ImageSharp_3_1_11
 from sods_packages.imported.nix_SixLabors_ImageSharp_3_1_12 import nix_SixLabors_ImageSharp_3_1_12
+from sods_packages.imported.nix_SixLabors_ImageSharp_3_1_5 import nix_SixLabors_ImageSharp_3_1_5
 from sods_packages.imported.nix_SixLabors_ImageSharp_Drawing import nix_SixLabors_ImageSharp_Drawing
 from sods_packages.imported.nix_SixLabors_ImageSharp_Drawing_1_0_0_beta13 import nix_SixLabors_ImageSharp_Drawing_1_0_0_beta13
 from sods_packages.imported.nix_SkiaSharp import nix_SkiaSharp
@@ -19022,9 +19023,32 @@ from sods_packages.imported.nix_nzbhydra2 import nix_nzbhydra2
 from sods_packages.imported.nix_oak import nix_oak
 from sods_packages.imported.nix_oakctl import nix_oakctl
 from sods_packages.imported.nix_oaknut import nix_oaknut
+from sods_packages.imported.nix_oama import nix_oama
+from sods_packages.imported.nix_oapi_codegen import nix_oapi_codegen
+from sods_packages.imported.nix_oas2html import nix_oas2html
+from sods_packages.imported.nix_oasdiff import nix_oasdiff
 from sods_packages.imported.nix_oath_toolkit import nix_oath_toolkit
+from sods_packages.imported.nix_oathkeeper import nix_oathkeeper
+from sods_packages.imported.nix_oatpp import nix_oatpp
+from sods_packages.imported.nix_oauth2_proxy import nix_oauth2_proxy
+from sods_packages.imported.nix_oauth2c import nix_oauth2c
+from sods_packages.imported.nix_oauth2l import nix_oauth2l
+from sods_packages.imported.nix_oauth2ms import nix_oauth2ms
 from sods_packages.imported.nix_oauthlib import nix_oauthlib
+from sods_packages.imported.nix_ob_xf import nix_ob_xf
+from sods_packages.imported.nix_obah import nix_obah
+from sods_packages.imported.nix_obconf import nix_obconf
+from sods_packages.imported.nix_obdautodoctor import nix_obdautodoctor
+from sods_packages.imported.nix_obelisk import nix_obelisk
+from sods_packages.imported.nix_oberon_risc_emu import nix_oberon_risc_emu
+from sods_packages.imported.nix_obex_data_server import nix_obex_data_server
+from sods_packages.imported.nix_obexd import nix_obexd
+from sods_packages.imported.nix_obexftp import nix_obexftp
 from sods_packages.imported.nix_obfs4 import nix_obfs4
+from sods_packages.imported.nix_obitools3 import nix_obitools3
+from sods_packages.imported.nix_obj_magic import nix_obj_magic
+from sods_packages.imported.nix_obj2tiles import nix_obj2tiles
+from sods_packages.imported.nix_objconv import nix_objconv
 from sods_packages.imported.nix_objgraph import nix_objgraph
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml_4_14_5 import nix_ocaml_4_14_5
@@ -19168,6 +19192,7 @@ from sods_packages.imported.nix_openav_artyfx import nix_openav_artyfx
 from sods_packages.imported.nix_openbabel import nix_openbabel
 from sods_packages.imported.nix_openbangla_keyboard import nix_openbangla_keyboard
 from sods_packages.imported.nix_openblas import nix_openblas
+from sods_packages.imported.nix_openbox import nix_openbox
 from sods_packages.imported.nix_opencamlib import nix_opencamlib
 from sods_packages.imported.nix_opencascade_occt import nix_opencascade_occt
 from sods_packages.imported.nix_opencascade_occt_7_6_2 import nix_opencascade_occt_7_6_2
@@ -19210,6 +19235,7 @@ from sods_packages.imported.nix_openmp import nix_openmp
 from sods_packages.imported.nix_openmp_19_1_7 import nix_openmp_19_1_7
 from sods_packages.imported.nix_openmp_22_0_0_rocm import nix_openmp_22_0_0_rocm
 from sods_packages.imported.nix_openmpi import nix_openmpi
+from sods_packages.imported.nix_openobex import nix_openobex
 from sods_packages.imported.nix_openpace import nix_openpace
 from sods_packages.imported.nix_openpgl import nix_openpgl
 from sods_packages.imported.nix_openpyxl import nix_openpyxl
@@ -20789,6 +20815,7 @@ from sods_packages.imported.nix_string_interpolate import nix_string_interpolate
 from sods_packages.imported.nix_string_qq import nix_string_qq
 from sods_packages.imported.nix_stringbuilder import nix_stringbuilder
 from sods_packages.imported.nix_stringext import nix_stringext
+from sods_packages.imported.nix_strings import nix_strings
 from sods_packages.imported.nix_strip_ansi_escape import nix_strip_ansi_escape
 from sods_packages.imported.nix_strip_nondeterminism import nix_strip_nondeterminism
 from sods_packages.imported.nix_striprtf import nix_striprtf
@@ -21117,6 +21144,7 @@ from sods_packages.imported.nix_tuple import nix_tuple
 from sods_packages.imported.nix_turbohtml import nix_turbohtml
 from sods_packages.imported.nix_turso import nix_turso
 from sods_packages.imported.nix_turtle import nix_turtle
+from sods_packages.imported.nix_twain import nix_twain
 from sods_packages.imported.nix_twine import nix_twine
 from sods_packages.imported.nix_twisted import nix_twisted
 from sods_packages.imported.nix_twolame import nix_twolame
@@ -24139,6 +24167,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SixLabors.ImageSharp-1.0.4', nix_SixLabors_ImageSharp_1_0_4),
   ('SixLabors.ImageSharp-3.1.11', nix_SixLabors_ImageSharp_3_1_11),
   ('SixLabors.ImageSharp-3.1.12', nix_SixLabors_ImageSharp_3_1_12),
+  ('SixLabors.ImageSharp-3.1.5', nix_SixLabors_ImageSharp_3_1_5),
   ('SixLabors.ImageSharp.Drawing', nix_SixLabors_ImageSharp_Drawing),
   ('SixLabors.ImageSharp.Drawing-1.0.0-beta13', nix_SixLabors_ImageSharp_Drawing_1_0_0_beta13),
   ('SkiaSharp', nix_SkiaSharp),
@@ -40731,9 +40760,32 @@ PACKAGES: Map[str, Package] = Map([
   ('oak', nix_oak),
   ('oakctl', nix_oakctl),
   ('oaknut', nix_oaknut),
+  ('oama', nix_oama),
+  ('oapi-codegen', nix_oapi_codegen),
+  ('oas2html', nix_oas2html),
+  ('oasdiff', nix_oasdiff),
   ('oath-toolkit', nix_oath_toolkit),
+  ('oathkeeper', nix_oathkeeper),
+  ('oatpp', nix_oatpp),
+  ('oauth2-proxy', nix_oauth2_proxy),
+  ('oauth2c', nix_oauth2c),
+  ('oauth2l', nix_oauth2l),
+  ('oauth2ms', nix_oauth2ms),
   ('oauthlib', nix_oauthlib),
+  ('ob-xf', nix_ob_xf),
+  ('obah', nix_obah),
+  ('obconf', nix_obconf),
+  ('obdautodoctor', nix_obdautodoctor),
+  ('obelisk', nix_obelisk),
+  ('oberon-risc-emu', nix_oberon_risc_emu),
+  ('obex-data-server', nix_obex_data_server),
+  ('obexd', nix_obexd),
+  ('obexftp', nix_obexftp),
   ('obfs4', nix_obfs4),
+  ('obitools3', nix_obitools3),
+  ('obj-magic', nix_obj_magic),
+  ('obj2tiles', nix_obj2tiles),
+  ('objconv', nix_objconv),
   ('objgraph', nix_objgraph),
   ('ocaml', nix_ocaml),
   ('ocaml-4.14.5', nix_ocaml_4_14_5),
@@ -40877,6 +40929,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openbabel', nix_openbabel),
   ('openbangla-keyboard', nix_openbangla_keyboard),
   ('openblas', nix_openblas),
+  ('openbox', nix_openbox),
   ('opencamlib', nix_opencamlib),
   ('opencascade-occt', nix_opencascade_occt),
   ('opencascade-occt-7.6.2', nix_opencascade_occt_7_6_2),
@@ -40919,6 +40972,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openmp-19.1.7', nix_openmp_19_1_7),
   ('openmp-22.0.0-rocm', nix_openmp_22_0_0_rocm),
   ('openmpi', nix_openmpi),
+  ('openobex', nix_openobex),
   ('openpace', nix_openpace),
   ('openpgl', nix_openpgl),
   ('openpyxl', nix_openpyxl),
@@ -42498,6 +42552,7 @@ PACKAGES: Map[str, Package] = Map([
   ('string-qq', nix_string_qq),
   ('stringbuilder', nix_stringbuilder),
   ('stringext', nix_stringext),
+  ('strings', nix_strings),
   ('strip-ansi-escape', nix_strip_ansi_escape),
   ('strip-nondeterminism', nix_strip_nondeterminism),
   ('striprtf', nix_striprtf),
@@ -42826,6 +42881,7 @@ PACKAGES: Map[str, Package] = Map([
   ('turbohtml', nix_turbohtml),
   ('turso', nix_turso),
   ('turtle', nix_turtle),
+  ('twain', nix_twain),
   ('twine', nix_twine),
   ('twisted', nix_twisted),
   ('twolame', nix_twolame),
