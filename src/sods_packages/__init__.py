@@ -380,7 +380,9 @@ from sods_packages.imported.nix_BeatPrints import nix_BeatPrints
 from sods_packages.imported.nix_BeautyLine import nix_BeautyLine
 from sods_packages.imported.nix_Ben_Demystifier import nix_Ben_Demystifier
 from sods_packages.imported.nix_BenchmarkDotNet import nix_BenchmarkDotNet
+from sods_packages.imported.nix_BenchmarkDotNet_0_15_8 import nix_BenchmarkDotNet_0_15_8
 from sods_packages.imported.nix_BenchmarkDotNet_Annotations import nix_BenchmarkDotNet_Annotations
+from sods_packages.imported.nix_BenchmarkDotNet_Annotations_0_15_8 import nix_BenchmarkDotNet_Annotations_0_15_8
 from sods_packages.imported.nix_BencodeNET import nix_BencodeNET
 from sods_packages.imported.nix_Bend import nix_Bend
 from sods_packages.imported.nix_BinaryObjectScanner import nix_BinaryObjectScanner
@@ -796,6 +798,7 @@ from sods_packages.imported.nix_Gameloop_Vdf import nix_Gameloop_Vdf
 from sods_packages.imported.nix_Games_Solitaire_Verify import nix_Games_Solitaire_Verify
 from sods_packages.imported.nix_GdkSharp import nix_GdkSharp
 from sods_packages.imported.nix_GdkSharp_3_24_24_34 import nix_GdkSharp_3_24_24_34
+from sods_packages.imported.nix_Gee_External_Capstone import nix_Gee_External_Capstone
 from sods_packages.imported.nix_GeoIPJava import nix_GeoIPJava
 from sods_packages.imported.nix_Geralt import nix_Geralt
 from sods_packages.imported.nix_GetText_NET import nix_GetText_NET
@@ -805,19 +808,34 @@ from sods_packages.imported.nix_Getopt_Tabular import nix_Getopt_Tabular
 from sods_packages.imported.nix_GioSharp import nix_GioSharp
 from sods_packages.imported.nix_GioSharp_3_24_24_34 import nix_GioSharp_3_24_24_34
 from sods_packages.imported.nix_GirCore_Adw_1 import nix_GirCore_Adw_1
+from sods_packages.imported.nix_GirCore_Adw_1_0_7_0 import nix_GirCore_Adw_1_0_7_0
 from sods_packages.imported.nix_GirCore_Cairo_1_0 import nix_GirCore_Cairo_1_0
+from sods_packages.imported.nix_GirCore_Cairo_1_0_0_7_0 import nix_GirCore_Cairo_1_0_0_7_0
 from sods_packages.imported.nix_GirCore_FreeType2_2_0 import nix_GirCore_FreeType2_2_0
+from sods_packages.imported.nix_GirCore_FreeType2_2_0_0_7_0 import nix_GirCore_FreeType2_2_0_0_7_0
 from sods_packages.imported.nix_GirCore_GLib_2_0 import nix_GirCore_GLib_2_0
+from sods_packages.imported.nix_GirCore_GLib_2_0_0_7_0 import nix_GirCore_GLib_2_0_0_7_0
 from sods_packages.imported.nix_GirCore_GObject_2_0 import nix_GirCore_GObject_2_0
+from sods_packages.imported.nix_GirCore_GObject_2_0_0_7_0 import nix_GirCore_GObject_2_0_0_7_0
+from sods_packages.imported.nix_GirCore_GObject_2_0_Integration import nix_GirCore_GObject_2_0_Integration
 from sods_packages.imported.nix_GirCore_Gdk_4_0 import nix_GirCore_Gdk_4_0
+from sods_packages.imported.nix_GirCore_Gdk_4_0_0_7_0 import nix_GirCore_Gdk_4_0_0_7_0
 from sods_packages.imported.nix_GirCore_GdkPixbuf_2_0 import nix_GirCore_GdkPixbuf_2_0
+from sods_packages.imported.nix_GirCore_GdkPixbuf_2_0_0_7_0 import nix_GirCore_GdkPixbuf_2_0_0_7_0
 from sods_packages.imported.nix_GirCore_Gio_2_0 import nix_GirCore_Gio_2_0
+from sods_packages.imported.nix_GirCore_Gio_2_0_0_7_0 import nix_GirCore_Gio_2_0_0_7_0
 from sods_packages.imported.nix_GirCore_Graphene_1_0 import nix_GirCore_Graphene_1_0
+from sods_packages.imported.nix_GirCore_Graphene_1_0_0_7_0 import nix_GirCore_Graphene_1_0_0_7_0
 from sods_packages.imported.nix_GirCore_Gsk_4_0 import nix_GirCore_Gsk_4_0
+from sods_packages.imported.nix_GirCore_Gsk_4_0_0_7_0 import nix_GirCore_Gsk_4_0_0_7_0
 from sods_packages.imported.nix_GirCore_Gtk_4_0 import nix_GirCore_Gtk_4_0
+from sods_packages.imported.nix_GirCore_Gtk_4_0_0_7_0 import nix_GirCore_Gtk_4_0_0_7_0
 from sods_packages.imported.nix_GirCore_HarfBuzz_0_0 import nix_GirCore_HarfBuzz_0_0
+from sods_packages.imported.nix_GirCore_HarfBuzz_0_0_0_7_0 import nix_GirCore_HarfBuzz_0_0_0_7_0
 from sods_packages.imported.nix_GirCore_Pango_1_0 import nix_GirCore_Pango_1_0
+from sods_packages.imported.nix_GirCore_Pango_1_0_0_7_0 import nix_GirCore_Pango_1_0_0_7_0
 from sods_packages.imported.nix_GirCore_PangoCairo_1_0 import nix_GirCore_PangoCairo_1_0
+from sods_packages.imported.nix_GirCore_PangoCairo_1_0_0_7_0 import nix_GirCore_PangoCairo_1_0_0_7_0
 from sods_packages.imported.nix_Git_Repository import nix_Git_Repository
 from sods_packages.imported.nix_Git_Version_Compare import nix_Git_Version_Compare
 from sods_packages.imported.nix_GitVersion_Tool import nix_GitVersion_Tool
@@ -1356,6 +1374,7 @@ from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_3_8_0 import nix_M
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_4_11_0 import nix_Microsoft_CodeAnalysis_CSharp_4_11_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_4_12_0 import nix_Microsoft_CodeAnalysis_CSharp_4_12_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_4_13_0 import nix_Microsoft_CodeAnalysis_CSharp_4_13_0
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_4_14_0 import nix_Microsoft_CodeAnalysis_CSharp_4_14_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_4_6_0 import nix_Microsoft_CodeAnalysis_CSharp_4_6_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_4_7_0 import nix_Microsoft_CodeAnalysis_CSharp_4_7_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp_4_8_0 import nix_Microsoft_CodeAnalysis_CSharp_4_8_0
@@ -1384,6 +1403,7 @@ from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_3_11_0 import nix_
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_3_8_0 import nix_Microsoft_CodeAnalysis_Common_3_8_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_4_12_0 import nix_Microsoft_CodeAnalysis_Common_4_12_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_4_13_0 import nix_Microsoft_CodeAnalysis_Common_4_13_0
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_4_14_0 import nix_Microsoft_CodeAnalysis_Common_4_14_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_4_6_0 import nix_Microsoft_CodeAnalysis_Common_4_6_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_4_7_0 import nix_Microsoft_CodeAnalysis_Common_4_7_0
 from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_4_8_0 import nix_Microsoft_CodeAnalysis_Common_4_8_0
@@ -1438,11 +1458,15 @@ from sods_packages.imported.nix_Microsoft_DiaSymReader_Converter_Xml import nix_
 from sods_packages.imported.nix_Microsoft_DiaSymReader_Native import nix_Microsoft_DiaSymReader_Native
 from sods_packages.imported.nix_Microsoft_DiaSymReader_PortablePdb import nix_Microsoft_DiaSymReader_PortablePdb
 from sods_packages.imported.nix_Microsoft_Diagnostics_NETCore_Client import nix_Microsoft_Diagnostics_NETCore_Client
+from sods_packages.imported.nix_Microsoft_Diagnostics_NETCore_Client_0_2_410101 import nix_Microsoft_Diagnostics_NETCore_Client_0_2_410101
+from sods_packages.imported.nix_Microsoft_Diagnostics_NETCore_Client_0_2_510501 import nix_Microsoft_Diagnostics_NETCore_Client_0_2_510501
 from sods_packages.imported.nix_Microsoft_Diagnostics_Runtime import nix_Microsoft_Diagnostics_Runtime
 from sods_packages.imported.nix_Microsoft_Diagnostics_Runtime_2_0_161401 import nix_Microsoft_Diagnostics_Runtime_2_0_161401
+from sods_packages.imported.nix_Microsoft_Diagnostics_Runtime_3_1_512801 import nix_Microsoft_Diagnostics_Runtime_3_1_512801
 from sods_packages.imported.nix_Microsoft_Diagnostics_Tracing_EventRegister import nix_Microsoft_Diagnostics_Tracing_EventRegister
 from sods_packages.imported.nix_Microsoft_Diagnostics_Tracing_TraceEvent import nix_Microsoft_Diagnostics_Tracing_TraceEvent
 from sods_packages.imported.nix_Microsoft_Diagnostics_Tracing_TraceEvent_2_0_49 import nix_Microsoft_Diagnostics_Tracing_TraceEvent_2_0_49
+from sods_packages.imported.nix_Microsoft_Diagnostics_Tracing_TraceEvent_3_1_21 import nix_Microsoft_Diagnostics_Tracing_TraceEvent_3_1_21
 from sods_packages.imported.nix_Microsoft_DotNet_Arcade_Sdk import nix_Microsoft_DotNet_Arcade_Sdk
 from sods_packages.imported.nix_Microsoft_DotNet_ILCompiler import nix_Microsoft_DotNet_ILCompiler
 from sods_packages.imported.nix_Microsoft_DotNet_ILCompiler_10_0_15 import nix_Microsoft_DotNet_ILCompiler_10_0_15
@@ -1654,6 +1678,7 @@ from sods_packages.imported.nix_Microsoft_Extensions_Logging_10_0_14 import nix_
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_10_0_15 import nix_Microsoft_Extensions_Logging_10_0_15
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_10_0_4 import nix_Microsoft_Extensions_Logging_10_0_4
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_10_0_5 import nix_Microsoft_Extensions_Logging_10_0_5
+from sods_packages.imported.nix_Microsoft_Extensions_Logging_2_1_1 import nix_Microsoft_Extensions_Logging_2_1_1
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_6_0_0 import nix_Microsoft_Extensions_Logging_6_0_0
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_7_0_0 import nix_Microsoft_Extensions_Logging_7_0_0
 from sods_packages.imported.nix_Microsoft_Extensions_Logging_8_0_0 import nix_Microsoft_Extensions_Logging_8_0_0
@@ -1923,6 +1948,7 @@ from sods_packages.imported.nix_Microsoft_SourceLink_GitHub_10_0_403 import nix_
 from sods_packages.imported.nix_Microsoft_SourceLink_GitHub_8_0_0 import nix_Microsoft_SourceLink_GitHub_8_0_0
 from sods_packages.imported.nix_Microsoft_SymbolUploader_Build_Task import nix_Microsoft_SymbolUploader_Build_Task
 from sods_packages.imported.nix_Microsoft_TestPlatform_AdapterUtilities import nix_Microsoft_TestPlatform_AdapterUtilities
+from sods_packages.imported.nix_Microsoft_TestPlatform_AdapterUtilities_18_0_1 import nix_Microsoft_TestPlatform_AdapterUtilities_18_0_1
 from sods_packages.imported.nix_Microsoft_TestPlatform_Extensions_TrxLogger import nix_Microsoft_TestPlatform_Extensions_TrxLogger
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel import nix_Microsoft_TestPlatform_ObjectModel
 from sods_packages.imported.nix_Microsoft_TestPlatform_ObjectModel_17_10_0 import nix_Microsoft_TestPlatform_ObjectModel_17_10_0
@@ -1957,19 +1983,24 @@ from sods_packages.imported.nix_Microsoft_TestPlatform_TranslationLayer import n
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_CodeCoverage import nix_Microsoft_Testing_Extensions_CodeCoverage
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_Telemetry import nix_Microsoft_Testing_Extensions_Telemetry
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_Telemetry_1_8_4 import nix_Microsoft_Testing_Extensions_Telemetry_1_8_4
+from sods_packages.imported.nix_Microsoft_Testing_Extensions_Telemetry_2_0_2 import nix_Microsoft_Testing_Extensions_Telemetry_2_0_2
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_Telemetry_2_3_3 import nix_Microsoft_Testing_Extensions_Telemetry_2_3_3
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_TrxReport import nix_Microsoft_Testing_Extensions_TrxReport
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_TrxReport_Abstractions import nix_Microsoft_Testing_Extensions_TrxReport_Abstractions
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_TrxReport_Abstractions_1_8_4 import nix_Microsoft_Testing_Extensions_TrxReport_Abstractions_1_8_4
+from sods_packages.imported.nix_Microsoft_Testing_Extensions_TrxReport_Abstractions_2_0_2 import nix_Microsoft_Testing_Extensions_TrxReport_Abstractions_2_0_2
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_TrxReport_Abstractions_2_3_3 import nix_Microsoft_Testing_Extensions_TrxReport_Abstractions_2_3_3
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_VSTestBridge import nix_Microsoft_Testing_Extensions_VSTestBridge
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_VSTestBridge_1_8_4 import nix_Microsoft_Testing_Extensions_VSTestBridge_1_8_4
+from sods_packages.imported.nix_Microsoft_Testing_Extensions_VSTestBridge_2_0_2 import nix_Microsoft_Testing_Extensions_VSTestBridge_2_0_2
 from sods_packages.imported.nix_Microsoft_Testing_Extensions_VSTestBridge_2_3_3 import nix_Microsoft_Testing_Extensions_VSTestBridge_2_3_3
 from sods_packages.imported.nix_Microsoft_Testing_Platform import nix_Microsoft_Testing_Platform
 from sods_packages.imported.nix_Microsoft_Testing_Platform_1_8_4 import nix_Microsoft_Testing_Platform_1_8_4
+from sods_packages.imported.nix_Microsoft_Testing_Platform_2_0_2 import nix_Microsoft_Testing_Platform_2_0_2
 from sods_packages.imported.nix_Microsoft_Testing_Platform_2_3_3 import nix_Microsoft_Testing_Platform_2_3_3
 from sods_packages.imported.nix_Microsoft_Testing_Platform_MSBuild import nix_Microsoft_Testing_Platform_MSBuild
 from sods_packages.imported.nix_Microsoft_Testing_Platform_MSBuild_1_8_4 import nix_Microsoft_Testing_Platform_MSBuild_1_8_4
+from sods_packages.imported.nix_Microsoft_Testing_Platform_MSBuild_2_0_2 import nix_Microsoft_Testing_Platform_MSBuild_2_0_2
 from sods_packages.imported.nix_Microsoft_Testing_Platform_MSBuild_2_3_3 import nix_Microsoft_Testing_Platform_MSBuild_2_3_3
 from sods_packages.imported.nix_Microsoft_Toolkit_HighPerformance import nix_Microsoft_Toolkit_HighPerformance
 from sods_packages.imported.nix_Microsoft_Toolkit_Uwp_Notifications import nix_Microsoft_Toolkit_Uwp_Notifications
@@ -2053,7 +2084,11 @@ from sods_packages.imported.nix_MolBar import nix_MolBar
 from sods_packages.imported.nix_MonadPrompt import nix_MonadPrompt
 from sods_packages.imported.nix_MonadRandom import nix_MonadRandom
 from sods_packages.imported.nix_MongoDB_Bson import nix_MongoDB_Bson
+from sods_packages.imported.nix_Mono_Addins import nix_Mono_Addins
+from sods_packages.imported.nix_Mono_Addins_CecilReflector import nix_Mono_Addins_CecilReflector
+from sods_packages.imported.nix_Mono_Addins_Setup import nix_Mono_Addins_Setup
 from sods_packages.imported.nix_Mono_Cecil import nix_Mono_Cecil
+from sods_packages.imported.nix_Mono_Cecil_0_10_1 import nix_Mono_Cecil_0_10_1
 from sods_packages.imported.nix_Mono_Cecil_0_10_4 import nix_Mono_Cecil_0_10_4
 from sods_packages.imported.nix_Mono_Cecil_0_11_4 import nix_Mono_Cecil_0_11_4
 from sods_packages.imported.nix_Mono_Cecil_0_11_5 import nix_Mono_Cecil_0_11_5
@@ -2148,11 +2183,13 @@ from sods_packages.imported.nix_NSwag_MSBuild import nix_NSwag_MSBuild
 from sods_packages.imported.nix_NTLM import nix_NTLM
 from sods_packages.imported.nix_NUnit import nix_NUnit
 from sods_packages.imported.nix_NUnit_3_14_0 import nix_NUnit_3_14_0
+from sods_packages.imported.nix_NUnit_4_3_2 import nix_NUnit_4_3_2
 from sods_packages.imported.nix_NUnit_4_5_1 import nix_NUnit_4_5_1
 from sods_packages.imported.nix_NUnit_4_6_1 import nix_NUnit_4_6_1
 from sods_packages.imported.nix_NUnit_ConsoleRunner import nix_NUnit_ConsoleRunner
 from sods_packages.imported.nix_NUnit3TestAdapter import nix_NUnit3TestAdapter
 from sods_packages.imported.nix_NUnit3TestAdapter_4_5_0 import nix_NUnit3TestAdapter_4_5_0
+from sods_packages.imported.nix_NUnit3TestAdapter_6_0_1 import nix_NUnit3TestAdapter_6_0_1
 from sods_packages.imported.nix_NUnit3TestAdapter_6_3_0 import nix_NUnit3TestAdapter_6_3_0
 from sods_packages.imported.nix_NVorbis import nix_NVorbis
 from sods_packages.imported.nix_NVorbis_0_10_5 import nix_NVorbis_0_10_5
@@ -2390,6 +2427,7 @@ from sods_packages.imported.nix_PadWalker import nix_PadWalker
 from sods_packages.imported.nix_Pango import nix_Pango
 from sods_packages.imported.nix_PangoSharp import nix_PangoSharp
 from sods_packages.imported.nix_PangoSharp_3_24_24_34 import nix_PangoSharp_3_24_24_34
+from sods_packages.imported.nix_ParagonClipper import nix_ParagonClipper
 from sods_packages.imported.nix_Parallel_ForkManager import nix_Parallel_ForkManager
 from sods_packages.imported.nix_Parallel_Loops import nix_Parallel_Loops
 from sods_packages.imported.nix_Params_Classify import nix_Params_Classify
@@ -2409,6 +2447,7 @@ from sods_packages.imported.nix_PeNet import nix_PeNet
 from sods_packages.imported.nix_PeNet_Asn1 import nix_PeNet_Asn1
 from sods_packages.imported.nix_Pegex import nix_Pegex
 from sods_packages.imported.nix_Perfolizer import nix_Perfolizer
+from sods_packages.imported.nix_Perfolizer_0_6_1 import nix_Perfolizer_0_6_1
 from sods_packages.imported.nix_Perl_Critic import nix_Perl_Critic
 from sods_packages.imported.nix_Perl_PrereqScanner_NotQuiteLite import nix_Perl_PrereqScanner_NotQuiteLite
 from sods_packages.imported.nix_Perl_Tidy import nix_Perl_Tidy
@@ -2417,6 +2456,7 @@ from sods_packages.imported.nix_PerlIO_utf8_strict import nix_PerlIO_utf8_strict
 from sods_packages.imported.nix_PerlIO_via_Timeout import nix_PerlIO_via_Timeout
 from sods_packages.imported.nix_Pfim import nix_Pfim
 from sods_packages.imported.nix_PicoLisp import nix_PicoLisp
+from sods_packages.imported.nix_Pinta import nix_Pinta
 from sods_packages.imported.nix_PkgConfig import nix_PkgConfig
 from sods_packages.imported.nix_PlaylistsNET import nix_PlaylistsNET
 from sods_packages.imported.nix_Pod_Coverage import nix_Pod_Coverage
@@ -2444,6 +2484,7 @@ from sods_packages.imported.nix_Polyfill import nix_Polyfill
 from sods_packages.imported.nix_Portable_BouncyCastle import nix_Portable_BouncyCastle
 from sods_packages.imported.nix_PowerArgs import nix_PowerArgs
 from sods_packages.imported.nix_PowerKit import nix_PowerKit
+from sods_packages.imported.nix_Pragmastat import nix_Pragmastat
 from sods_packages.imported.nix_Prism_Avalonia import nix_Prism_Avalonia
 from sods_packages.imported.nix_Prism_Container_Abstractions import nix_Prism_Container_Abstractions
 from sods_packages.imported.nix_Prism_Container_DryIoc import nix_Prism_Container_DryIoc
@@ -2846,6 +2887,7 @@ from sods_packages.imported.nix_System_ClientModel_1_7_0 import nix_System_Clien
 from sods_packages.imported.nix_System_ClientModel_1_8_0 import nix_System_ClientModel_1_8_0
 from sods_packages.imported.nix_System_CodeDom import nix_System_CodeDom
 from sods_packages.imported.nix_System_CodeDom_7_0_0 import nix_System_CodeDom_7_0_0
+from sods_packages.imported.nix_System_CodeDom_9_0_5 import nix_System_CodeDom_9_0_5
 from sods_packages.imported.nix_System_Collections import nix_System_Collections
 from sods_packages.imported.nix_System_Collections_4_3_0 import nix_System_Collections_4_3_0
 from sods_packages.imported.nix_System_Collections_Concurrent import nix_System_Collections_Concurrent
@@ -3021,6 +3063,7 @@ from sods_packages.imported.nix_System_Management import nix_System_Management
 from sods_packages.imported.nix_System_Management_4_5_0 import nix_System_Management_4_5_0
 from sods_packages.imported.nix_System_Management_6_0_1 import nix_System_Management_6_0_1
 from sods_packages.imported.nix_System_Management_7_0_2 import nix_System_Management_7_0_2
+from sods_packages.imported.nix_System_Management_9_0_5 import nix_System_Management_9_0_5
 from sods_packages.imported.nix_System_Memory import nix_System_Memory
 from sods_packages.imported.nix_System_Memory_4_5_3 import nix_System_Memory_4_5_3
 from sods_packages.imported.nix_System_Memory_4_5_4 import nix_System_Memory_4_5_4
@@ -3392,6 +3435,7 @@ from sods_packages.imported.nix_Time_Period import nix_Time_Period
 from sods_packages.imported.nix_Time_Piece import nix_Time_Piece
 from sods_packages.imported.nix_TimeDate import nix_TimeDate
 from sods_packages.imported.nix_Tmds_DBus import nix_Tmds_DBus
+from sods_packages.imported.nix_Tmds_DBus_0_22_0 import nix_Tmds_DBus_0_22_0
 from sods_packages.imported.nix_Tmds_DBus_Protocol import nix_Tmds_DBus_Protocol
 from sods_packages.imported.nix_Tmds_DBus_Protocol_0_15_0 import nix_Tmds_DBus_Protocol_0_15_0
 from sods_packages.imported.nix_Tmds_DBus_Protocol_0_21_2 import nix_Tmds_DBus_Protocol_0_21_2
@@ -21040,9 +21084,29 @@ from sods_packages.imported.nix_pinentry_bemenu import nix_pinentry_bemenu
 from sods_packages.imported.nix_pinentry_curses import nix_pinentry_curses
 from sods_packages.imported.nix_pinentry_dmenu import nix_pinentry_dmenu
 from sods_packages.imported.nix_pinentry_egui import nix_pinentry_egui
+from sods_packages.imported.nix_pinentry_emacs import nix_pinentry_emacs
+from sods_packages.imported.nix_pinentry_gnome3 import nix_pinentry_gnome3
+from sods_packages.imported.nix_pinentry_qt import nix_pinentry_qt
+from sods_packages.imported.nix_pinentry_rofi import nix_pinentry_rofi
+from sods_packages.imported.nix_pinentry_tty import nix_pinentry_tty
+from sods_packages.imported.nix_pinfo import nix_pinfo
 from sods_packages.imported.nix_ping3 import nix_ping3
+from sods_packages.imported.nix_pingme import nix_pingme
+from sods_packages.imported.nix_pingr import nix_pingr
+from sods_packages.imported.nix_pingtcp import nix_pingtcp
+from sods_packages.imported.nix_pingtunnel import nix_pingtunnel
+from sods_packages.imported.nix_pingu import nix_pingu
+from sods_packages.imported.nix_pingus import nix_pingus
+from sods_packages.imported.nix_pinit import nix_pinit
 from sods_packages.imported.nix_pinkindexer import nix_pinkindexer
+from sods_packages.imported.nix_pinless import nix_pinless
+from sods_packages.imported.nix_pinnacle_server import nix_pinnacle_server
+from sods_packages.imported.nix_pinniped import nix_pinniped
+from sods_packages.imported.nix_pinnwand import nix_pinnwand
 from sods_packages.imported.nix_pinocchio import nix_pinocchio
+from sods_packages.imported.nix_pinokio import nix_pinokio
+from sods_packages.imported.nix_pinpoint import nix_pinpoint
+from sods_packages.imported.nix_pinsel import nix_pinsel
 from sods_packages.imported.nix_pint import nix_pint
 from sods_packages.imported.nix_pip import nix_pip
 from sods_packages.imported.nix_pip_install_test import nix_pip_install_test
@@ -21283,6 +21347,7 @@ from sods_packages.imported.nix_primesieve import nix_primesieve
 from sods_packages.imported.nix_primitive import nix_primitive
 from sods_packages.imported.nix_primitive_addr import nix_primitive_addr
 from sods_packages.imported.nix_primp import nix_primp
+from sods_packages.imported.nix_priocpp import nix_priocpp
 from sods_packages.imported.nix_priority import nix_priority
 from sods_packages.imported.nix_prisma_6 import nix_prisma_6
 from sods_packages.imported.nix_prisma_7 import nix_prisma_7
@@ -22197,6 +22262,7 @@ from sods_packages.imported.nix_setuptools_generate import nix_setuptools_genera
 from sods_packages.imported.nix_setuptools_rust import nix_setuptools_rust
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_setxkbmap import nix_setxkbmap
+from sods_packages.imported.nix_sexp_cpp import nix_sexp_cpp
 from sods_packages.imported.nix_sexp_pretty import nix_sexp_pretty
 from sods_packages.imported.nix_sexpdata import nix_sexpdata
 from sods_packages.imported.nix_sexplib import nix_sexplib
@@ -22491,6 +22557,7 @@ from sods_packages.imported.nix_strip_nondeterminism import nix_strip_nondetermi
 from sods_packages.imported.nix_striprtf import nix_striprtf
 from sods_packages.imported.nix_strongswan import nix_strongswan
 from sods_packages.imported.nix_structuresynth import nix_structuresynth
+from sods_packages.imported.nix_strutcpp import nix_strutcpp
 from sods_packages.imported.nix_stuffbin import nix_stuffbin
 from sods_packages.imported.nix_subunit import nix_subunit
 from sods_packages.imported.nix_sudachidict_core import nix_sudachidict_core
@@ -22727,6 +22794,7 @@ from sods_packages.imported.nix_tiny_httpd import nix_tiny_httpd
 from sods_packages.imported.nix_tinycdb import nix_tinycdb
 from sods_packages.imported.nix_tinycmmc import nix_tinycmmc
 from sods_packages.imported.nix_tinycss2 import nix_tinycss2
+from sods_packages.imported.nix_tinygettext import nix_tinygettext
 from sods_packages.imported.nix_tinygltf import nix_tinygltf
 from sods_packages.imported.nix_tinygo import nix_tinygo
 from sods_packages.imported.nix_tinysparql import nix_tinysparql
@@ -22902,6 +22970,7 @@ from sods_packages.imported.nix_uhd import nix_uhd
 from sods_packages.imported.nix_uhttpmock import nix_uhttpmock
 from sods_packages.imported.nix_uid_wrapper import nix_uid_wrapper
 from sods_packages.imported.nix_uim import nix_uim
+from sods_packages.imported.nix_uitest import nix_uitest
 from sods_packages.imported.nix_ujson import nix_ujson
 from sods_packages.imported.nix_ukpostcodeparser import nix_ukpostcodeparser
 from sods_packages.imported.nix_ulfius import nix_ulfius
@@ -23189,6 +23258,7 @@ from sods_packages.imported.nix_wreq import nix_wreq
 from sods_packages.imported.nix_wsjtx import nix_wsjtx
 from sods_packages.imported.nix_wslay import nix_wslay
 from sods_packages.imported.nix_wsproto import nix_wsproto
+from sods_packages.imported.nix_wstsound import nix_wstsound
 from sods_packages.imported.nix_wt import nix_wt
 from sods_packages.imported.nix_wtf8 import nix_wtf8
 from sods_packages.imported.nix_wtforms import nix_wtforms
@@ -23238,6 +23308,7 @@ from sods_packages.imported.nix_xdg_desktop_portal import nix_xdg_desktop_portal
 from sods_packages.imported.nix_xdg_utils import nix_xdg_utils
 from sods_packages.imported.nix_xdg_utils_cxx import nix_xdg_utils_cxx
 from sods_packages.imported.nix_xdg_directories import nix_xdg_directories
+from sods_packages.imported.nix_xdgcpp import nix_xdgcpp
 from sods_packages.imported.nix_xdotool import nix_xdotool
 from sods_packages.imported.nix_xdp_tools import nix_xdp_tools
 from sods_packages.imported.nix_xdpyinfo import nix_xdpyinfo
@@ -23838,7 +23909,9 @@ PACKAGES: Map[str, Package] = Map([
   ('BeautyLine', nix_BeautyLine),
   ('Ben.Demystifier', nix_Ben_Demystifier),
   ('BenchmarkDotNet', nix_BenchmarkDotNet),
+  ('BenchmarkDotNet-0.15.8', nix_BenchmarkDotNet_0_15_8),
   ('BenchmarkDotNet.Annotations', nix_BenchmarkDotNet_Annotations),
+  ('BenchmarkDotNet.Annotations-0.15.8', nix_BenchmarkDotNet_Annotations_0_15_8),
   ('BencodeNET', nix_BencodeNET),
   ('Bend', nix_Bend),
   ('BinaryObjectScanner', nix_BinaryObjectScanner),
@@ -24254,6 +24327,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Games-Solitaire-Verify', nix_Games_Solitaire_Verify),
   ('GdkSharp', nix_GdkSharp),
   ('GdkSharp-3.24.24.34', nix_GdkSharp_3_24_24_34),
+  ('Gee.External.Capstone', nix_Gee_External_Capstone),
   ('GeoIPJava', nix_GeoIPJava),
   ('Geralt', nix_Geralt),
   ('GetText.NET', nix_GetText_NET),
@@ -24263,19 +24337,34 @@ PACKAGES: Map[str, Package] = Map([
   ('GioSharp', nix_GioSharp),
   ('GioSharp-3.24.24.34', nix_GioSharp_3_24_24_34),
   ('GirCore.Adw-1', nix_GirCore_Adw_1),
+  ('GirCore.Adw-1-0.7.0', nix_GirCore_Adw_1_0_7_0),
   ('GirCore.Cairo-1.0', nix_GirCore_Cairo_1_0),
+  ('GirCore.Cairo-1.0-0.7.0', nix_GirCore_Cairo_1_0_0_7_0),
   ('GirCore.FreeType2-2.0', nix_GirCore_FreeType2_2_0),
+  ('GirCore.FreeType2-2.0-0.7.0', nix_GirCore_FreeType2_2_0_0_7_0),
   ('GirCore.GLib-2.0', nix_GirCore_GLib_2_0),
+  ('GirCore.GLib-2.0-0.7.0', nix_GirCore_GLib_2_0_0_7_0),
   ('GirCore.GObject-2.0', nix_GirCore_GObject_2_0),
+  ('GirCore.GObject-2.0-0.7.0', nix_GirCore_GObject_2_0_0_7_0),
+  ('GirCore.GObject-2.0.Integration', nix_GirCore_GObject_2_0_Integration),
   ('GirCore.Gdk-4.0', nix_GirCore_Gdk_4_0),
+  ('GirCore.Gdk-4.0-0.7.0', nix_GirCore_Gdk_4_0_0_7_0),
   ('GirCore.GdkPixbuf-2.0', nix_GirCore_GdkPixbuf_2_0),
+  ('GirCore.GdkPixbuf-2.0-0.7.0', nix_GirCore_GdkPixbuf_2_0_0_7_0),
   ('GirCore.Gio-2.0', nix_GirCore_Gio_2_0),
+  ('GirCore.Gio-2.0-0.7.0', nix_GirCore_Gio_2_0_0_7_0),
   ('GirCore.Graphene-1.0', nix_GirCore_Graphene_1_0),
+  ('GirCore.Graphene-1.0-0.7.0', nix_GirCore_Graphene_1_0_0_7_0),
   ('GirCore.Gsk-4.0', nix_GirCore_Gsk_4_0),
+  ('GirCore.Gsk-4.0-0.7.0', nix_GirCore_Gsk_4_0_0_7_0),
   ('GirCore.Gtk-4.0', nix_GirCore_Gtk_4_0),
+  ('GirCore.Gtk-4.0-0.7.0', nix_GirCore_Gtk_4_0_0_7_0),
   ('GirCore.HarfBuzz-0.0', nix_GirCore_HarfBuzz_0_0),
+  ('GirCore.HarfBuzz-0.0-0.7.0', nix_GirCore_HarfBuzz_0_0_0_7_0),
   ('GirCore.Pango-1.0', nix_GirCore_Pango_1_0),
+  ('GirCore.Pango-1.0-0.7.0', nix_GirCore_Pango_1_0_0_7_0),
   ('GirCore.PangoCairo-1.0', nix_GirCore_PangoCairo_1_0),
+  ('GirCore.PangoCairo-1.0-0.7.0', nix_GirCore_PangoCairo_1_0_0_7_0),
   ('Git-Repository', nix_Git_Repository),
   ('Git-Version-Compare', nix_Git_Version_Compare),
   ('GitVersion.Tool', nix_GitVersion_Tool),
@@ -24814,6 +24903,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CodeAnalysis.CSharp-4.11.0', nix_Microsoft_CodeAnalysis_CSharp_4_11_0),
   ('Microsoft.CodeAnalysis.CSharp-4.12.0', nix_Microsoft_CodeAnalysis_CSharp_4_12_0),
   ('Microsoft.CodeAnalysis.CSharp-4.13.0', nix_Microsoft_CodeAnalysis_CSharp_4_13_0),
+  ('Microsoft.CodeAnalysis.CSharp-4.14.0', nix_Microsoft_CodeAnalysis_CSharp_4_14_0),
   ('Microsoft.CodeAnalysis.CSharp-4.6.0', nix_Microsoft_CodeAnalysis_CSharp_4_6_0),
   ('Microsoft.CodeAnalysis.CSharp-4.7.0', nix_Microsoft_CodeAnalysis_CSharp_4_7_0),
   ('Microsoft.CodeAnalysis.CSharp-4.8.0', nix_Microsoft_CodeAnalysis_CSharp_4_8_0),
@@ -24842,6 +24932,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CodeAnalysis.Common-3.8.0', nix_Microsoft_CodeAnalysis_Common_3_8_0),
   ('Microsoft.CodeAnalysis.Common-4.12.0', nix_Microsoft_CodeAnalysis_Common_4_12_0),
   ('Microsoft.CodeAnalysis.Common-4.13.0', nix_Microsoft_CodeAnalysis_Common_4_13_0),
+  ('Microsoft.CodeAnalysis.Common-4.14.0', nix_Microsoft_CodeAnalysis_Common_4_14_0),
   ('Microsoft.CodeAnalysis.Common-4.6.0', nix_Microsoft_CodeAnalysis_Common_4_6_0),
   ('Microsoft.CodeAnalysis.Common-4.7.0', nix_Microsoft_CodeAnalysis_Common_4_7_0),
   ('Microsoft.CodeAnalysis.Common-4.8.0', nix_Microsoft_CodeAnalysis_Common_4_8_0),
@@ -24896,11 +24987,15 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.DiaSymReader.Native', nix_Microsoft_DiaSymReader_Native),
   ('Microsoft.DiaSymReader.PortablePdb', nix_Microsoft_DiaSymReader_PortablePdb),
   ('Microsoft.Diagnostics.NETCore.Client', nix_Microsoft_Diagnostics_NETCore_Client),
+  ('Microsoft.Diagnostics.NETCore.Client-0.2.410101', nix_Microsoft_Diagnostics_NETCore_Client_0_2_410101),
+  ('Microsoft.Diagnostics.NETCore.Client-0.2.510501', nix_Microsoft_Diagnostics_NETCore_Client_0_2_510501),
   ('Microsoft.Diagnostics.Runtime', nix_Microsoft_Diagnostics_Runtime),
   ('Microsoft.Diagnostics.Runtime-2.0.161401', nix_Microsoft_Diagnostics_Runtime_2_0_161401),
+  ('Microsoft.Diagnostics.Runtime-3.1.512801', nix_Microsoft_Diagnostics_Runtime_3_1_512801),
   ('Microsoft.Diagnostics.Tracing.EventRegister', nix_Microsoft_Diagnostics_Tracing_EventRegister),
   ('Microsoft.Diagnostics.Tracing.TraceEvent', nix_Microsoft_Diagnostics_Tracing_TraceEvent),
   ('Microsoft.Diagnostics.Tracing.TraceEvent-2.0.49', nix_Microsoft_Diagnostics_Tracing_TraceEvent_2_0_49),
+  ('Microsoft.Diagnostics.Tracing.TraceEvent-3.1.21', nix_Microsoft_Diagnostics_Tracing_TraceEvent_3_1_21),
   ('Microsoft.DotNet.Arcade.Sdk', nix_Microsoft_DotNet_Arcade_Sdk),
   ('Microsoft.DotNet.ILCompiler', nix_Microsoft_DotNet_ILCompiler),
   ('Microsoft.DotNet.ILCompiler-10.0.15', nix_Microsoft_DotNet_ILCompiler_10_0_15),
@@ -25112,6 +25207,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Extensions.Logging-10.0.15', nix_Microsoft_Extensions_Logging_10_0_15),
   ('Microsoft.Extensions.Logging-10.0.4', nix_Microsoft_Extensions_Logging_10_0_4),
   ('Microsoft.Extensions.Logging-10.0.5', nix_Microsoft_Extensions_Logging_10_0_5),
+  ('Microsoft.Extensions.Logging-2.1.1', nix_Microsoft_Extensions_Logging_2_1_1),
   ('Microsoft.Extensions.Logging-6.0.0', nix_Microsoft_Extensions_Logging_6_0_0),
   ('Microsoft.Extensions.Logging-7.0.0', nix_Microsoft_Extensions_Logging_7_0_0),
   ('Microsoft.Extensions.Logging-8.0.0', nix_Microsoft_Extensions_Logging_8_0_0),
@@ -25381,6 +25477,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.SourceLink.GitHub-8.0.0', nix_Microsoft_SourceLink_GitHub_8_0_0),
   ('Microsoft.SymbolUploader.Build.Task', nix_Microsoft_SymbolUploader_Build_Task),
   ('Microsoft.TestPlatform.AdapterUtilities', nix_Microsoft_TestPlatform_AdapterUtilities),
+  ('Microsoft.TestPlatform.AdapterUtilities-18.0.1', nix_Microsoft_TestPlatform_AdapterUtilities_18_0_1),
   ('Microsoft.TestPlatform.Extensions.TrxLogger', nix_Microsoft_TestPlatform_Extensions_TrxLogger),
   ('Microsoft.TestPlatform.ObjectModel', nix_Microsoft_TestPlatform_ObjectModel),
   ('Microsoft.TestPlatform.ObjectModel-17.10.0', nix_Microsoft_TestPlatform_ObjectModel_17_10_0),
@@ -25415,19 +25512,24 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Testing.Extensions.CodeCoverage', nix_Microsoft_Testing_Extensions_CodeCoverage),
   ('Microsoft.Testing.Extensions.Telemetry', nix_Microsoft_Testing_Extensions_Telemetry),
   ('Microsoft.Testing.Extensions.Telemetry-1.8.4', nix_Microsoft_Testing_Extensions_Telemetry_1_8_4),
+  ('Microsoft.Testing.Extensions.Telemetry-2.0.2', nix_Microsoft_Testing_Extensions_Telemetry_2_0_2),
   ('Microsoft.Testing.Extensions.Telemetry-2.3.3', nix_Microsoft_Testing_Extensions_Telemetry_2_3_3),
   ('Microsoft.Testing.Extensions.TrxReport', nix_Microsoft_Testing_Extensions_TrxReport),
   ('Microsoft.Testing.Extensions.TrxReport.Abstractions', nix_Microsoft_Testing_Extensions_TrxReport_Abstractions),
   ('Microsoft.Testing.Extensions.TrxReport.Abstractions-1.8.4', nix_Microsoft_Testing_Extensions_TrxReport_Abstractions_1_8_4),
+  ('Microsoft.Testing.Extensions.TrxReport.Abstractions-2.0.2', nix_Microsoft_Testing_Extensions_TrxReport_Abstractions_2_0_2),
   ('Microsoft.Testing.Extensions.TrxReport.Abstractions-2.3.3', nix_Microsoft_Testing_Extensions_TrxReport_Abstractions_2_3_3),
   ('Microsoft.Testing.Extensions.VSTestBridge', nix_Microsoft_Testing_Extensions_VSTestBridge),
   ('Microsoft.Testing.Extensions.VSTestBridge-1.8.4', nix_Microsoft_Testing_Extensions_VSTestBridge_1_8_4),
+  ('Microsoft.Testing.Extensions.VSTestBridge-2.0.2', nix_Microsoft_Testing_Extensions_VSTestBridge_2_0_2),
   ('Microsoft.Testing.Extensions.VSTestBridge-2.3.3', nix_Microsoft_Testing_Extensions_VSTestBridge_2_3_3),
   ('Microsoft.Testing.Platform', nix_Microsoft_Testing_Platform),
   ('Microsoft.Testing.Platform-1.8.4', nix_Microsoft_Testing_Platform_1_8_4),
+  ('Microsoft.Testing.Platform-2.0.2', nix_Microsoft_Testing_Platform_2_0_2),
   ('Microsoft.Testing.Platform-2.3.3', nix_Microsoft_Testing_Platform_2_3_3),
   ('Microsoft.Testing.Platform.MSBuild', nix_Microsoft_Testing_Platform_MSBuild),
   ('Microsoft.Testing.Platform.MSBuild-1.8.4', nix_Microsoft_Testing_Platform_MSBuild_1_8_4),
+  ('Microsoft.Testing.Platform.MSBuild-2.0.2', nix_Microsoft_Testing_Platform_MSBuild_2_0_2),
   ('Microsoft.Testing.Platform.MSBuild-2.3.3', nix_Microsoft_Testing_Platform_MSBuild_2_3_3),
   ('Microsoft.Toolkit.HighPerformance', nix_Microsoft_Toolkit_HighPerformance),
   ('Microsoft.Toolkit.Uwp.Notifications', nix_Microsoft_Toolkit_Uwp_Notifications),
@@ -25511,7 +25613,11 @@ PACKAGES: Map[str, Package] = Map([
   ('MonadPrompt', nix_MonadPrompt),
   ('MonadRandom', nix_MonadRandom),
   ('MongoDB.Bson', nix_MongoDB_Bson),
+  ('Mono.Addins', nix_Mono_Addins),
+  ('Mono.Addins.CecilReflector', nix_Mono_Addins_CecilReflector),
+  ('Mono.Addins.Setup', nix_Mono_Addins_Setup),
   ('Mono.Cecil', nix_Mono_Cecil),
+  ('Mono.Cecil-0.10.1', nix_Mono_Cecil_0_10_1),
   ('Mono.Cecil-0.10.4', nix_Mono_Cecil_0_10_4),
   ('Mono.Cecil-0.11.4', nix_Mono_Cecil_0_11_4),
   ('Mono.Cecil-0.11.5', nix_Mono_Cecil_0_11_5),
@@ -25606,11 +25712,13 @@ PACKAGES: Map[str, Package] = Map([
   ('NTLM', nix_NTLM),
   ('NUnit', nix_NUnit),
   ('NUnit-3.14.0', nix_NUnit_3_14_0),
+  ('NUnit-4.3.2', nix_NUnit_4_3_2),
   ('NUnit-4.5.1', nix_NUnit_4_5_1),
   ('NUnit-4.6.1', nix_NUnit_4_6_1),
   ('NUnit.ConsoleRunner', nix_NUnit_ConsoleRunner),
   ('NUnit3TestAdapter', nix_NUnit3TestAdapter),
   ('NUnit3TestAdapter-4.5.0', nix_NUnit3TestAdapter_4_5_0),
+  ('NUnit3TestAdapter-6.0.1', nix_NUnit3TestAdapter_6_0_1),
   ('NUnit3TestAdapter-6.3.0', nix_NUnit3TestAdapter_6_3_0),
   ('NVorbis', nix_NVorbis),
   ('NVorbis-0.10.5', nix_NVorbis_0_10_5),
@@ -25848,6 +25956,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Pango', nix_Pango),
   ('PangoSharp', nix_PangoSharp),
   ('PangoSharp-3.24.24.34', nix_PangoSharp_3_24_24_34),
+  ('ParagonClipper', nix_ParagonClipper),
   ('Parallel-ForkManager', nix_Parallel_ForkManager),
   ('Parallel-Loops', nix_Parallel_Loops),
   ('Params-Classify', nix_Params_Classify),
@@ -25867,6 +25976,7 @@ PACKAGES: Map[str, Package] = Map([
   ('PeNet.Asn1', nix_PeNet_Asn1),
   ('Pegex', nix_Pegex),
   ('Perfolizer', nix_Perfolizer),
+  ('Perfolizer-0.6.1', nix_Perfolizer_0_6_1),
   ('Perl-Critic', nix_Perl_Critic),
   ('Perl-PrereqScanner-NotQuiteLite', nix_Perl_PrereqScanner_NotQuiteLite),
   ('Perl-Tidy', nix_Perl_Tidy),
@@ -25875,6 +25985,7 @@ PACKAGES: Map[str, Package] = Map([
   ('PerlIO-via-Timeout', nix_PerlIO_via_Timeout),
   ('Pfim', nix_Pfim),
   ('PicoLisp', nix_PicoLisp),
+  ('Pinta', nix_Pinta),
   ('PkgConfig', nix_PkgConfig),
   ('PlaylistsNET', nix_PlaylistsNET),
   ('Pod-Coverage', nix_Pod_Coverage),
@@ -25902,6 +26013,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Portable.BouncyCastle', nix_Portable_BouncyCastle),
   ('PowerArgs', nix_PowerArgs),
   ('PowerKit', nix_PowerKit),
+  ('Pragmastat', nix_Pragmastat),
   ('Prism.Avalonia', nix_Prism_Avalonia),
   ('Prism.Container.Abstractions', nix_Prism_Container_Abstractions),
   ('Prism.Container.DryIoc', nix_Prism_Container_DryIoc),
@@ -26304,6 +26416,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.ClientModel-1.8.0', nix_System_ClientModel_1_8_0),
   ('System.CodeDom', nix_System_CodeDom),
   ('System.CodeDom-7.0.0', nix_System_CodeDom_7_0_0),
+  ('System.CodeDom-9.0.5', nix_System_CodeDom_9_0_5),
   ('System.Collections', nix_System_Collections),
   ('System.Collections-4.3.0', nix_System_Collections_4_3_0),
   ('System.Collections.Concurrent', nix_System_Collections_Concurrent),
@@ -26479,6 +26592,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Management-4.5.0', nix_System_Management_4_5_0),
   ('System.Management-6.0.1', nix_System_Management_6_0_1),
   ('System.Management-7.0.2', nix_System_Management_7_0_2),
+  ('System.Management-9.0.5', nix_System_Management_9_0_5),
   ('System.Memory', nix_System_Memory),
   ('System.Memory-4.5.3', nix_System_Memory_4_5_3),
   ('System.Memory-4.5.4', nix_System_Memory_4_5_4),
@@ -26850,6 +26964,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Time-Piece', nix_Time_Piece),
   ('TimeDate', nix_TimeDate),
   ('Tmds.DBus', nix_Tmds_DBus),
+  ('Tmds.DBus-0.22.0', nix_Tmds_DBus_0_22_0),
   ('Tmds.DBus.Protocol', nix_Tmds_DBus_Protocol),
   ('Tmds.DBus.Protocol-0.15.0', nix_Tmds_DBus_Protocol_0_15_0),
   ('Tmds.DBus.Protocol-0.21.2', nix_Tmds_DBus_Protocol_0_21_2),
@@ -44498,9 +44613,29 @@ PACKAGES: Map[str, Package] = Map([
   ('pinentry-curses', nix_pinentry_curses),
   ('pinentry-dmenu', nix_pinentry_dmenu),
   ('pinentry-egui', nix_pinentry_egui),
+  ('pinentry-emacs', nix_pinentry_emacs),
+  ('pinentry-gnome3', nix_pinentry_gnome3),
+  ('pinentry-qt', nix_pinentry_qt),
+  ('pinentry-rofi', nix_pinentry_rofi),
+  ('pinentry-tty', nix_pinentry_tty),
+  ('pinfo', nix_pinfo),
   ('ping3', nix_ping3),
+  ('pingme', nix_pingme),
+  ('pingr', nix_pingr),
+  ('pingtcp', nix_pingtcp),
+  ('pingtunnel', nix_pingtunnel),
+  ('pingu', nix_pingu),
+  ('pingus', nix_pingus),
+  ('pinit', nix_pinit),
   ('pinkindexer', nix_pinkindexer),
+  ('pinless', nix_pinless),
+  ('pinnacle-server', nix_pinnacle_server),
+  ('pinniped', nix_pinniped),
+  ('pinnwand', nix_pinnwand),
   ('pinocchio', nix_pinocchio),
+  ('pinokio', nix_pinokio),
+  ('pinpoint', nix_pinpoint),
+  ('pinsel', nix_pinsel),
   ('pint', nix_pint),
   ('pip', nix_pip),
   ('pip-install-test', nix_pip_install_test),
@@ -44741,6 +44876,7 @@ PACKAGES: Map[str, Package] = Map([
   ('primitive', nix_primitive),
   ('primitive-addr', nix_primitive_addr),
   ('primp', nix_primp),
+  ('priocpp', nix_priocpp),
   ('priority', nix_priority),
   ('prisma_6', nix_prisma_6),
   ('prisma_7', nix_prisma_7),
@@ -45655,6 +45791,7 @@ PACKAGES: Map[str, Package] = Map([
   ('setuptools-rust', nix_setuptools_rust),
   ('setuptools-scm', nix_setuptools_scm),
   ('setxkbmap', nix_setxkbmap),
+  ('sexp-cpp', nix_sexp_cpp),
   ('sexp_pretty', nix_sexp_pretty),
   ('sexpdata', nix_sexpdata),
   ('sexplib', nix_sexplib),
@@ -45949,6 +46086,7 @@ PACKAGES: Map[str, Package] = Map([
   ('striprtf', nix_striprtf),
   ('strongswan', nix_strongswan),
   ('structuresynth', nix_structuresynth),
+  ('strutcpp', nix_strutcpp),
   ('stuffbin', nix_stuffbin),
   ('subunit', nix_subunit),
   ('sudachidict-core', nix_sudachidict_core),
@@ -46185,6 +46323,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tinycdb', nix_tinycdb),
   ('tinycmmc', nix_tinycmmc),
   ('tinycss2', nix_tinycss2),
+  ('tinygettext', nix_tinygettext),
   ('tinygltf', nix_tinygltf),
   ('tinygo', nix_tinygo),
   ('tinysparql', nix_tinysparql),
@@ -46360,6 +46499,7 @@ PACKAGES: Map[str, Package] = Map([
   ('uhttpmock', nix_uhttpmock),
   ('uid_wrapper', nix_uid_wrapper),
   ('uim', nix_uim),
+  ('uitest', nix_uitest),
   ('ujson', nix_ujson),
   ('ukpostcodeparser', nix_ukpostcodeparser),
   ('ulfius', nix_ulfius),
@@ -46647,6 +46787,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wsjtx', nix_wsjtx),
   ('wslay', nix_wslay),
   ('wsproto', nix_wsproto),
+  ('wstsound', nix_wstsound),
   ('wt', nix_wt),
   ('wtf8', nix_wtf8),
   ('wtforms', nix_wtforms),
@@ -46696,6 +46837,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xdg-utils', nix_xdg_utils),
   ('xdg-utils-cxx', nix_xdg_utils_cxx),
   ('xdg_directories', nix_xdg_directories),
+  ('xdgcpp', nix_xdgcpp),
   ('xdotool', nix_xdotool),
   ('xdp-tools', nix_xdp_tools),
   ('xdpyinfo', nix_xdpyinfo),
