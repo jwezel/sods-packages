@@ -16602,6 +16602,7 @@ from sods_packages.imported.nix_manifold import nix_manifold
 from sods_packages.imported.nix_manim import nix_manim
 from sods_packages.imported.nix_manim_slides import nix_manim_slides
 from sods_packages.imported.nix_manix import nix_manix
+from sods_packages.imported.nix_manta import nix_manta
 from sods_packages.imported.nix_manticore_cctz import nix_manticore_cctz
 from sods_packages.imported.nix_manticore_columnar import nix_manticore_columnar
 from sods_packages.imported.nix_manticore_xxhash import nix_manticore_xxhash
@@ -18667,7 +18668,13 @@ from sods_packages.imported.nix_node_client import nix_node_client
 from sods_packages.imported.nix_node_core_utils import nix_node_core_utils
 from sods_packages.imported.nix_node_gyp import nix_node_gyp
 from sods_packages.imported.nix_node_gyp_build import nix_node_gyp_build
+from sods_packages.imported.nix_node_hp_scan_to import nix_node_hp_scan_to
 from sods_packages.imported.nix_node_pre_gyp import nix_node_pre_gyp
+from sods_packages.imported.nix_node_problem_detector import nix_node_problem_detector
+from sods_packages.imported.nix_node_red import nix_node_red
+from sods_packages.imported.nix_nodeenv import nix_nodeenv
+from sods_packages.imported.nix_nodehun import nix_nodehun
+from sods_packages.imported.nix_nodeinfo import nix_nodeinfo
 from sods_packages.imported.nix_nodejs import nix_nodejs
 from sods_packages.imported.nix_nodejs_22_24_0 import nix_nodejs_22_24_0
 from sods_packages.imported.nix_nodejs_22_24_0_lhJqZCIn import nix_nodejs_22_24_0_lhJqZCIn
@@ -18675,6 +18682,7 @@ from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
 from sods_packages.imported.nix_nodejs_26_15_0 import nix_nodejs_26_15_0
 from sods_packages.imported.nix_nodejs_slim import nix_nodejs_slim
 from sods_packages.imported.nix_nodejs_slim_22_24_0 import nix_nodejs_slim_22_24_0
+from sods_packages.imported.nix_nodemon import nix_nodemon
 from sods_packages.imported.nix_nodtool import nix_nodtool
 from sods_packages.imported.nix_nogon import nix_nogon
 from sods_packages.imported.nix_noiseprotocol import nix_noiseprotocol
@@ -37997,6 +38005,7 @@ PACKAGES: Map[str, Package] = Map([
   ('manim', nix_manim),
   ('manim-slides', nix_manim_slides),
   ('manix', nix_manix),
+  ('manta', nix_manta),
   ('manticore-cctz', nix_manticore_cctz),
   ('manticore-columnar', nix_manticore_columnar),
   ('manticore-xxhash', nix_manticore_xxhash),
@@ -40062,7 +40071,13 @@ PACKAGES: Map[str, Package] = Map([
   ('node-core-utils', nix_node_core_utils),
   ('node-gyp', nix_node_gyp),
   ('node-gyp-build', nix_node_gyp_build),
+  ('node-hp-scan-to', nix_node_hp_scan_to),
   ('node-pre-gyp', nix_node_pre_gyp),
+  ('node-problem-detector', nix_node_problem_detector),
+  ('node-red', nix_node_red),
+  ('nodeenv', nix_nodeenv),
+  ('nodehun', nix_nodehun),
+  ('nodeinfo', nix_nodeinfo),
   ('nodejs', nix_nodejs),
   ('nodejs-22.24.0', nix_nodejs_22_24_0),
   ('nodejs-22.24.0-lhJqZCIn', nix_nodejs_22_24_0_lhJqZCIn),
@@ -40070,6 +40085,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nodejs-26.15.0', nix_nodejs_26_15_0),
   ('nodejs-slim', nix_nodejs_slim),
   ('nodejs-slim-22.24.0', nix_nodejs_slim_22_24_0),
+  ('nodemon', nix_nodemon),
   ('nodtool', nix_nodtool),
   ('nogon', nix_nogon),
   ('noiseprotocol', nix_noiseprotocol),
