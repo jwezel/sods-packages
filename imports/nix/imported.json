@@ -135834,7 +135834,7 @@
     "variable": "nix_protoc_gen_go"
   },
   "protoc-gen-go-grpc": {
-    "attr": "dependency:/nix/store/p9rammq8369p36yg05w5k5lzspkpjji2-protoc-gen-go-grpc-1.6.2.drv",
+    "attr": "protoc-gen-go-grpc",
     "module": "nix_protoc_gen_go_grpc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protoc_gen_go_grpc"
@@ -135845,11 +135845,125 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protoc_gen_go_grpc_1_3_0"
   },
+  "protoc-gen-go-ttrpc": {
+    "attr": "protoc-gen-go-ttrpc",
+    "module": "nix_protoc_gen_go_ttrpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_go_ttrpc"
+  },
+  "protoc-gen-go-vtproto": {
+    "attr": "protoc-gen-go-vtproto",
+    "module": "nix_protoc_gen_go_vtproto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_go_vtproto"
+  },
+  "protoc-gen-grpc-java": {
+    "attr": "protoc-gen-grpc-java",
+    "module": "nix_protoc_gen_grpc_java",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_grpc_java"
+  },
+  "protoc-gen-grpc-web": {
+    "attr": "protoc-gen-grpc-web",
+    "module": "nix_protoc_gen_grpc_web",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_grpc_web"
+  },
+  "protoc-gen-js": {
+    "attr": "protoc-gen-js",
+    "module": "nix_protoc_gen_js",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_js"
+  },
+  "protoc-gen-lint": {
+    "attr": "protoc-gen-lint",
+    "module": "nix_protoc_gen_lint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_lint"
+  },
+  "protoc-gen-prost": {
+    "attr": "protoc-gen-prost",
+    "module": "nix_protoc_gen_prost",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_prost"
+  },
+  "protoc-gen-prost-crate": {
+    "attr": "protoc-gen-prost-crate",
+    "module": "nix_protoc_gen_prost_crate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_prost_crate"
+  },
+  "protoc-gen-prost-serde": {
+    "attr": "protoc-gen-prost-serde",
+    "module": "nix_protoc_gen_prost_serde",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_prost_serde"
+  },
+  "protoc-gen-rust": {
+    "attr": "protoc-gen-rust",
+    "module": "nix_protoc_gen_rust",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_rust"
+  },
+  "protoc-gen-rust-grpc": {
+    "attr": "protoc-gen-rust-grpc",
+    "module": "nix_protoc_gen_rust_grpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_rust_grpc"
+  },
+  "protoc-gen-swift": {
+    "attr": "protoc-gen-swift",
+    "module": "nix_protoc_gen_swift",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_swift"
+  },
+  "protoc-gen-tonic": {
+    "attr": "protoc-gen-tonic",
+    "module": "nix_protoc_gen_tonic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_tonic"
+  },
+  "protoc-gen-twirp": {
+    "attr": "protoc-gen-twirp",
+    "module": "nix_protoc_gen_twirp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_twirp"
+  },
+  "protoc-gen-twirp_php": {
+    "attr": "protoc-gen-twirp_php",
+    "module": "nix_protoc_gen_twirp_php",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_twirp_php"
+  },
+  "protoc-gen-twirp_typescript": {
+    "attr": "protoc-gen-twirp_typescript",
+    "module": "nix_protoc_gen_twirp_typescript",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_twirp_typescript"
+  },
+  "protoc-gen-validate": {
+    "attr": "protoc-gen-validate",
+    "module": "nix_protoc_gen_validate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_validate"
+  },
   "protoc-go-inject-tag": {
-    "attr": "dependency:/nix/store/malijvdkbqva8bibdlg03m8hidmyn11m-protoc-go-inject-tag-1.4.0.drv",
+    "attr": "protoc-go-inject-tag",
     "module": "nix_protoc_go_inject_tag",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protoc_go_inject_tag"
+  },
+  "protocol": {
+    "attr": "protocol",
+    "module": "nix_protocol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protocol"
+  },
+  "protolens": {
+    "attr": "protolens",
+    "module": "nix_protolens",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protolens"
   },
   "protoletariat": {
     "attr": "dependency:/nix/store/sjcdd0q4s8xynkihm3q8y96idw6sq0a9-python3.14-protoletariat-3.3.10.drv",
@@ -135857,11 +135971,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protoletariat"
   },
+  "protolint": {
+    "attr": "protolint",
+    "module": "nix_protolint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protolint"
+  },
+  "protolock": {
+    "attr": "protolock",
+    "module": "nix_protolock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protolock"
+  },
+  "protols": {
+    "attr": "protols",
+    "module": "nix_protols",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protols"
+  },
   "protolude": {
     "attr": "dependency:/nix/store/6ab96cpd83fnbk7qg7d6662q5l09wsx7-protolude-0.3.5.drv",
     "module": "nix_protolude",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protolude"
+  },
+  "proton-authenticator": {
+    "attr": "proton-authenticator",
+    "module": "nix_proton_authenticator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proton_authenticator"
   },
   "protozero": {
     "attr": "dependency:/nix/store/y4lk2cw89912j3sxyn3mbfh04xcp47g9-protozero-1.8.2.drv",

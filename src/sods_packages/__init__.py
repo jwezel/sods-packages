@@ -22113,9 +22113,32 @@ from sods_packages.imported.nix_protoc_gen_es import nix_protoc_gen_es
 from sods_packages.imported.nix_protoc_gen_go import nix_protoc_gen_go
 from sods_packages.imported.nix_protoc_gen_go_grpc import nix_protoc_gen_go_grpc
 from sods_packages.imported.nix_protoc_gen_go_grpc_1_3_0 import nix_protoc_gen_go_grpc_1_3_0
+from sods_packages.imported.nix_protoc_gen_go_ttrpc import nix_protoc_gen_go_ttrpc
+from sods_packages.imported.nix_protoc_gen_go_vtproto import nix_protoc_gen_go_vtproto
+from sods_packages.imported.nix_protoc_gen_grpc_java import nix_protoc_gen_grpc_java
+from sods_packages.imported.nix_protoc_gen_grpc_web import nix_protoc_gen_grpc_web
+from sods_packages.imported.nix_protoc_gen_js import nix_protoc_gen_js
+from sods_packages.imported.nix_protoc_gen_lint import nix_protoc_gen_lint
+from sods_packages.imported.nix_protoc_gen_prost import nix_protoc_gen_prost
+from sods_packages.imported.nix_protoc_gen_prost_crate import nix_protoc_gen_prost_crate
+from sods_packages.imported.nix_protoc_gen_prost_serde import nix_protoc_gen_prost_serde
+from sods_packages.imported.nix_protoc_gen_rust import nix_protoc_gen_rust
+from sods_packages.imported.nix_protoc_gen_rust_grpc import nix_protoc_gen_rust_grpc
+from sods_packages.imported.nix_protoc_gen_swift import nix_protoc_gen_swift
+from sods_packages.imported.nix_protoc_gen_tonic import nix_protoc_gen_tonic
+from sods_packages.imported.nix_protoc_gen_twirp import nix_protoc_gen_twirp
+from sods_packages.imported.nix_protoc_gen_twirp_php import nix_protoc_gen_twirp_php
+from sods_packages.imported.nix_protoc_gen_twirp_typescript import nix_protoc_gen_twirp_typescript
+from sods_packages.imported.nix_protoc_gen_validate import nix_protoc_gen_validate
 from sods_packages.imported.nix_protoc_go_inject_tag import nix_protoc_go_inject_tag
+from sods_packages.imported.nix_protocol import nix_protocol
+from sods_packages.imported.nix_protolens import nix_protolens
 from sods_packages.imported.nix_protoletariat import nix_protoletariat
+from sods_packages.imported.nix_protolint import nix_protolint
+from sods_packages.imported.nix_protolock import nix_protolock
+from sods_packages.imported.nix_protols import nix_protols
 from sods_packages.imported.nix_protolude import nix_protolude
+from sods_packages.imported.nix_proton_authenticator import nix_proton_authenticator
 from sods_packages.imported.nix_protozero import nix_protozero
 from sods_packages.imported.nix_proxmoxer import nix_proxmoxer
 from sods_packages.imported.nix_proxsuite import nix_proxsuite
@@ -46411,9 +46434,32 @@ PACKAGES: Map[str, Package] = Map([
   ('protoc-gen-go', nix_protoc_gen_go),
   ('protoc-gen-go-grpc', nix_protoc_gen_go_grpc),
   ('protoc-gen-go-grpc-1.3.0', nix_protoc_gen_go_grpc_1_3_0),
+  ('protoc-gen-go-ttrpc', nix_protoc_gen_go_ttrpc),
+  ('protoc-gen-go-vtproto', nix_protoc_gen_go_vtproto),
+  ('protoc-gen-grpc-java', nix_protoc_gen_grpc_java),
+  ('protoc-gen-grpc-web', nix_protoc_gen_grpc_web),
+  ('protoc-gen-js', nix_protoc_gen_js),
+  ('protoc-gen-lint', nix_protoc_gen_lint),
+  ('protoc-gen-prost', nix_protoc_gen_prost),
+  ('protoc-gen-prost-crate', nix_protoc_gen_prost_crate),
+  ('protoc-gen-prost-serde', nix_protoc_gen_prost_serde),
+  ('protoc-gen-rust', nix_protoc_gen_rust),
+  ('protoc-gen-rust-grpc', nix_protoc_gen_rust_grpc),
+  ('protoc-gen-swift', nix_protoc_gen_swift),
+  ('protoc-gen-tonic', nix_protoc_gen_tonic),
+  ('protoc-gen-twirp', nix_protoc_gen_twirp),
+  ('protoc-gen-twirp_php', nix_protoc_gen_twirp_php),
+  ('protoc-gen-twirp_typescript', nix_protoc_gen_twirp_typescript),
+  ('protoc-gen-validate', nix_protoc_gen_validate),
   ('protoc-go-inject-tag', nix_protoc_go_inject_tag),
+  ('protocol', nix_protocol),
+  ('protolens', nix_protolens),
   ('protoletariat', nix_protoletariat),
+  ('protolint', nix_protolint),
+  ('protolock', nix_protolock),
+  ('protols', nix_protols),
   ('protolude', nix_protolude),
+  ('proton-authenticator', nix_proton_authenticator),
   ('protozero', nix_protozero),
   ('proxmoxer', nix_proxmoxer),
   ('proxsuite', nix_proxsuite),
