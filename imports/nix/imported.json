@@ -125743,8 +125743,17 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_par2cmdline_turbo"
   },
+  "parabolic": {
+    "attr": "parabolic",
+    "module": "nix_parabolic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_parabolic"
+  },
   "parallel": {
-    "attr": "dependency:/nix/store/zw5c2byci71984bls958hrqccg7hzn5c-parallel-3.3.0.0.drv",
+    "aliases": [
+      "parallel-full"
+    ],
+    "attr": "parallel",
     "module": "nix_parallel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_parallel"
@@ -125755,11 +125764,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_parallel_20261022"
   },
+  "parallel-disk-usage": {
+    "attr": "parallel-disk-usage",
+    "module": "nix_parallel_disk_usage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_parallel_disk_usage"
+  },
   "parallel-hashmap": {
-    "attr": "dependency:/nix/store/i8d1z1d1gx5iv7fsg28aqm943m4bd5bv-parallel-hashmap-2.0.0.drv",
+    "attr": "parallel-hashmap",
     "module": "nix_parallel_hashmap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_parallel_hashmap"
+  },
+  "parallel-launcher": {
+    "attr": "parallel-launcher",
+    "module": "nix_parallel_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_parallel_launcher"
+  },
+  "paralus-cli": {
+    "attr": "paralus-cli",
+    "module": "nix_paralus_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paralus_cli"
   },
   "parameterized": {
     "attr": "dependency:/nix/store/bf60cgmz4n6nzpjx7d3i1qb2iak7fcs9-python3.14-parameterized-0.9.0.drv",
@@ -125773,23 +125800,119 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_paramiko"
   },
+  "paranoia": {
+    "attr": "paranoia",
+    "module": "nix_paranoia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paranoia"
+  },
   "parany": {
     "attr": "dependency:/nix/store/3ffsdn371djamprwqpff7syw5zrgmnvx-ocaml5.5.2-parany-14.0.1.drv",
     "module": "nix_parany",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_parany"
   },
+  "parastoo-fonts": {
+    "attr": "parastoo-fonts",
+    "module": "nix_parastoo_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_parastoo_fonts"
+  },
+  "paratest": {
+    "attr": "paratest",
+    "module": "nix_paratest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paratest"
+  },
+  "paratype-pt-mono": {
+    "attr": "paratype-pt-mono",
+    "module": "nix_paratype_pt_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paratype_pt_mono"
+  },
+  "paratype-pt-sans": {
+    "attr": "paratype-pt-sans",
+    "module": "nix_paratype_pt_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paratype_pt_sans"
+  },
+  "paratype-pt-serif": {
+    "attr": "paratype-pt-serif",
+    "module": "nix_paratype_pt_serif",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paratype_pt_serif"
+  },
+  "paraview": {
+    "attr": "paraview",
+    "module": "nix_paraview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paraview"
+  },
+  "parca": {
+    "attr": "parca",
+    "module": "nix_parca",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_parca"
+  },
+  "parca-agent": {
+    "attr": "parca-agent",
+    "module": "nix_parca_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_parca_agent"
+  },
+  "parca-debuginfo": {
+    "attr": "parca-debuginfo",
+    "module": "nix_parca_debuginfo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_parca_debuginfo"
+  },
+  "paretosecurity": {
+    "attr": "paretosecurity",
+    "module": "nix_paretosecurity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paretosecurity"
+  },
   "pari": {
-    "attr": "dependency:/nix/store/jbrs4b3irkcxf06faiibrlf2fbkdfvhq-pari-2.17.3.drv",
+    "attr": "pari",
     "module": "nix_pari",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pari"
   },
+  "pari-galdata": {
+    "attr": "pari-galdata",
+    "module": "nix_pari_galdata",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pari_galdata"
+  },
+  "pari-seadata-small": {
+    "attr": "pari-seadata-small",
+    "module": "nix_pari_seadata_small",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pari_seadata_small"
+  },
   "parinfer-rust": {
-    "attr": "dependency:/nix/store/pwc5r8wzlsrkr2amcwq42m179rpi2g6j-parinfer-rust-0.4.3-unstable-2024-05-07.drv",
+    "attr": "parinfer-rust",
     "module": "nix_parinfer_rust",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_parinfer_rust"
+  },
+  "parinfer-rust-emacs": {
+    "attr": "parinfer-rust-emacs",
+    "module": "nix_parinfer_rust_emacs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_parinfer_rust_emacs"
+  },
+  "parla": {
+    "attr": "parla",
+    "module": "nix_parla",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_parla"
+  },
+  "parlatype": {
+    "attr": "parlatype",
+    "module": "nix_parlatype",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_parlatype"
   },
   "parmap": {
     "attr": "dependency:/nix/store/lpphn3i0gklxjbxgzfa4zicz7xf25qsm-ocaml4.14.5-parmap-1.2.5.drv",

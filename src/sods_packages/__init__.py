@@ -20458,14 +20458,34 @@ from sods_packages.imported.nix_par import nix_par
 from sods_packages.imported.nix_par_lang import nix_par_lang
 from sods_packages.imported.nix_par2cmdline import nix_par2cmdline
 from sods_packages.imported.nix_par2cmdline_turbo import nix_par2cmdline_turbo
+from sods_packages.imported.nix_parabolic import nix_parabolic
 from sods_packages.imported.nix_parallel import nix_parallel
 from sods_packages.imported.nix_parallel_20261022 import nix_parallel_20261022
+from sods_packages.imported.nix_parallel_disk_usage import nix_parallel_disk_usage
 from sods_packages.imported.nix_parallel_hashmap import nix_parallel_hashmap
+from sods_packages.imported.nix_parallel_launcher import nix_parallel_launcher
+from sods_packages.imported.nix_paralus_cli import nix_paralus_cli
 from sods_packages.imported.nix_parameterized import nix_parameterized
 from sods_packages.imported.nix_paramiko import nix_paramiko
+from sods_packages.imported.nix_paranoia import nix_paranoia
 from sods_packages.imported.nix_parany import nix_parany
+from sods_packages.imported.nix_parastoo_fonts import nix_parastoo_fonts
+from sods_packages.imported.nix_paratest import nix_paratest
+from sods_packages.imported.nix_paratype_pt_mono import nix_paratype_pt_mono
+from sods_packages.imported.nix_paratype_pt_sans import nix_paratype_pt_sans
+from sods_packages.imported.nix_paratype_pt_serif import nix_paratype_pt_serif
+from sods_packages.imported.nix_paraview import nix_paraview
+from sods_packages.imported.nix_parca import nix_parca
+from sods_packages.imported.nix_parca_agent import nix_parca_agent
+from sods_packages.imported.nix_parca_debuginfo import nix_parca_debuginfo
+from sods_packages.imported.nix_paretosecurity import nix_paretosecurity
 from sods_packages.imported.nix_pari import nix_pari
+from sods_packages.imported.nix_pari_galdata import nix_pari_galdata
+from sods_packages.imported.nix_pari_seadata_small import nix_pari_seadata_small
 from sods_packages.imported.nix_parinfer_rust import nix_parinfer_rust
+from sods_packages.imported.nix_parinfer_rust_emacs import nix_parinfer_rust_emacs
+from sods_packages.imported.nix_parla import nix_parla
+from sods_packages.imported.nix_parlatype import nix_parlatype
 from sods_packages.imported.nix_parmap import nix_parmap
 from sods_packages.imported.nix_parse import nix_parse
 from sods_packages.imported.nix_parse_type import nix_parse_type
@@ -43408,14 +43428,34 @@ PACKAGES: Map[str, Package] = Map([
   ('par-lang', nix_par_lang),
   ('par2cmdline', nix_par2cmdline),
   ('par2cmdline-turbo', nix_par2cmdline_turbo),
+  ('parabolic', nix_parabolic),
   ('parallel', nix_parallel),
   ('parallel-20261022', nix_parallel_20261022),
+  ('parallel-disk-usage', nix_parallel_disk_usage),
   ('parallel-hashmap', nix_parallel_hashmap),
+  ('parallel-launcher', nix_parallel_launcher),
+  ('paralus-cli', nix_paralus_cli),
   ('parameterized', nix_parameterized),
   ('paramiko', nix_paramiko),
+  ('paranoia', nix_paranoia),
   ('parany', nix_parany),
+  ('parastoo-fonts', nix_parastoo_fonts),
+  ('paratest', nix_paratest),
+  ('paratype-pt-mono', nix_paratype_pt_mono),
+  ('paratype-pt-sans', nix_paratype_pt_sans),
+  ('paratype-pt-serif', nix_paratype_pt_serif),
+  ('paraview', nix_paraview),
+  ('parca', nix_parca),
+  ('parca-agent', nix_parca_agent),
+  ('parca-debuginfo', nix_parca_debuginfo),
+  ('paretosecurity', nix_paretosecurity),
   ('pari', nix_pari),
+  ('pari-galdata', nix_pari_galdata),
+  ('pari-seadata-small', nix_pari_seadata_small),
   ('parinfer-rust', nix_parinfer_rust),
+  ('parinfer-rust-emacs', nix_parinfer_rust_emacs),
+  ('parla', nix_parla),
+  ('parlatype', nix_parlatype),
   ('parmap', nix_parmap),
   ('parse', nix_parse),
   ('parse-type', nix_parse_type),
