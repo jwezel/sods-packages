@@ -26,6 +26,7 @@ from sods_packages.imported.nix_pkg_389_ds_base import nix_pkg_389_ds_base
 from sods_packages.imported.nix_pkg_389_ds_base_3_3_0 import nix_pkg_389_ds_base_3_3_0
 from sods_packages.imported.nix_pkg_3beans import nix_pkg_3beans
 from sods_packages.imported.nix_pkg_3cpio import nix_pkg_3cpio
+from sods_packages.imported.nix_pkg_3dpong import nix_pkg_3dpong
 from sods_packages.imported.nix_pkg_3llo import nix_pkg_3llo
 from sods_packages.imported.nix_pkg_3mux import nix_pkg_3mux
 from sods_packages.imported.nix_pkg_3proxy import nix_pkg_3proxy
@@ -20141,6 +20142,7 @@ from sods_packages.imported.nix_openpomodoro_cli import nix_openpomodoro_cli
 from sods_packages.imported.nix_openpyxl import nix_openpyxl
 from sods_packages.imported.nix_openra_release import nix_openra_release
 from sods_packages.imported.nix_openra_2019 import nix_openra_2019
+from sods_packages.imported.nix_openrazer import nix_openrazer
 from sods_packages.imported.nix_openrazer_daemon import nix_openrazer_daemon
 from sods_packages.imported.nix_openrct2 import nix_openrct2
 from sods_packages.imported.nix_openrefine import nix_openrefine
@@ -21523,12 +21525,33 @@ from sods_packages.imported.nix_polkit_gnome import nix_polkit_gnome
 from sods_packages.imported.nix_polkit_qt_1 import nix_polkit_qt_1
 from sods_packages.imported.nix_polkit_stdin_agent import nix_polkit_stdin_agent
 from sods_packages.imported.nix_pololu_tic import nix_pololu_tic
+from sods_packages.imported.nix_polonium import nix_polonium
+from sods_packages.imported.nix_poly import nix_poly
 from sods_packages.imported.nix_poly2tri_c import nix_poly2tri_c
+from sods_packages.imported.nix_polybar import nix_polybar
+from sods_packages.imported.nix_polybar_pulseaudio_control import nix_polybar_pulseaudio_control
+from sods_packages.imported.nix_polychromatic import nix_polychromatic
 from sods_packages.imported.nix_polyfactory import nix_polyfactory
 from sods_packages.imported.nix_polyglot import nix_polyglot
+from sods_packages.imported.nix_polygon_cli import nix_polygon_cli
+from sods_packages.imported.nix_polygraph import nix_polygraph
+from sods_packages.imported.nix_polylith import nix_polylith
+from sods_packages.imported.nix_polylux2pdfpc import nix_polylux2pdfpc
+from sods_packages.imported.nix_polymake import nix_polymake
 from sods_packages.imported.nix_polyml import nix_polyml
 from sods_packages.imported.nix_polyml_for_isabelle import nix_polyml_for_isabelle
 from sods_packages.imported.nix_polyparse import nix_polyparse
+from sods_packages.imported.nix_polyphone import nix_polyphone
+from sods_packages.imported.nix_polysh import nix_polysh
+from sods_packages.imported.nix_polytopes_db import nix_polytopes_db
+from sods_packages.imported.nix_pom import nix_pom
+from sods_packages.imported.nix_pomerium import nix_pomerium
+from sods_packages.imported.nix_pomerium_cli import nix_pomerium_cli
+from sods_packages.imported.nix_pommed_light import nix_pommed_light
+from sods_packages.imported.nix_pomo import nix_pomo
+from sods_packages.imported.nix_pomodoro import nix_pomodoro
+from sods_packages.imported.nix_pomsky import nix_pomsky
+from sods_packages.imported.nix_pond import nix_pond
 from sods_packages.imported.nix_pooch import nix_pooch
 from sods_packages.imported.nix_pook import nix_pook
 from sods_packages.imported.nix_pop_icon_theme import nix_pop_icon_theme
@@ -23924,6 +23947,7 @@ PACKAGES: Map[str, Package] = Map([
   ('389-ds-base-3.3.0', nix_pkg_389_ds_base_3_3_0),
   ('3beans', nix_pkg_3beans),
   ('3cpio', nix_pkg_3cpio),
+  ('3dpong', nix_pkg_3dpong),
   ('3llo', nix_pkg_3llo),
   ('3mux', nix_pkg_3mux),
   ('3proxy', nix_pkg_3proxy),
@@ -44039,6 +44063,7 @@ PACKAGES: Map[str, Package] = Map([
   ('openpyxl', nix_openpyxl),
   ('openra-release', nix_openra_release),
   ('openra_2019', nix_openra_2019),
+  ('openrazer', nix_openrazer),
   ('openrazer-daemon', nix_openrazer_daemon),
   ('openrct2', nix_openrct2),
   ('openrefine', nix_openrefine),
@@ -45421,12 +45446,33 @@ PACKAGES: Map[str, Package] = Map([
   ('polkit-qt-1', nix_polkit_qt_1),
   ('polkit-stdin-agent', nix_polkit_stdin_agent),
   ('pololu-tic', nix_pololu_tic),
+  ('polonium', nix_polonium),
+  ('poly', nix_poly),
   ('poly2tri-c', nix_poly2tri_c),
+  ('polybar', nix_polybar),
+  ('polybar-pulseaudio-control', nix_polybar_pulseaudio_control),
+  ('polychromatic', nix_polychromatic),
   ('polyfactory', nix_polyfactory),
   ('polyglot', nix_polyglot),
+  ('polygon-cli', nix_polygon_cli),
+  ('polygraph', nix_polygraph),
+  ('polylith', nix_polylith),
+  ('polylux2pdfpc', nix_polylux2pdfpc),
+  ('polymake', nix_polymake),
   ('polyml', nix_polyml),
   ('polyml-for-isabelle', nix_polyml_for_isabelle),
   ('polyparse', nix_polyparse),
+  ('polyphone', nix_polyphone),
+  ('polysh', nix_polysh),
+  ('polytopes_db', nix_polytopes_db),
+  ('pom', nix_pom),
+  ('pomerium', nix_pomerium),
+  ('pomerium-cli', nix_pomerium_cli),
+  ('pommed-light', nix_pommed_light),
+  ('pomo', nix_pomo),
+  ('pomodoro', nix_pomodoro),
+  ('pomsky', nix_pomsky),
+  ('pond', nix_pond),
   ('pooch', nix_pooch),
   ('pook', nix_pook),
   ('pop-icon-theme', nix_pop_icon_theme),

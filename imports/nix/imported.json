@@ -125,6 +125,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pkg_3cpio"
   },
+  "3dpong": {
+    "attr": "pong3d",
+    "module": "nix_pkg_3dpong",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pkg_3dpong"
+  },
   "3llo": {
     "attr": "_3llo",
     "module": "nix_pkg_3llo",
@@ -123772,6 +123778,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openra_2019"
   },
+  "openrazer": {
+    "attr": "dependency:/nix/store/mynvnsixfy6yd97p2wfbzym4mchfbqm6-python3.14-openrazer-3.12.4.drv",
+    "module": "nix_openrazer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openrazer"
+  },
   "openrazer-daemon": {
     "attr": "openrazer-daemon",
     "module": "nix_openrazer_daemon",
@@ -132241,11 +132253,44 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pololu_tic"
   },
+  "polonium": {
+    "attr": "polonium",
+    "module": "nix_polonium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polonium"
+  },
+  "poly": {
+    "attr": "poly",
+    "module": "nix_poly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_poly"
+  },
   "poly2tri-c": {
-    "attr": "dependency:/nix/store/482jf2qp135x7x41v9q8wcmjb451s8mx-poly2tri-c-0.1.0.drv",
+    "attr": "poly2tri-c",
     "module": "nix_poly2tri_c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_poly2tri_c"
+  },
+  "polybar": {
+    "aliases": [
+      "polybarFull"
+    ],
+    "attr": "polybar",
+    "module": "nix_polybar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polybar"
+  },
+  "polybar-pulseaudio-control": {
+    "attr": "polybar-pulseaudio-control",
+    "module": "nix_polybar_pulseaudio_control",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polybar_pulseaudio_control"
+  },
+  "polychromatic": {
+    "attr": "polychromatic",
+    "module": "nix_polychromatic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polychromatic"
   },
   "polyfactory": {
     "attr": "dependency:/nix/store/xhywk3whgfwkak2hicm5zk4vll1c3q75-python3.14-polyfactory-3.3.0.drv",
@@ -132259,8 +132304,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_polyglot"
   },
+  "polygon-cli": {
+    "attr": "polygon-cli",
+    "module": "nix_polygon_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polygon_cli"
+  },
+  "polygraph": {
+    "attr": "polygraph",
+    "module": "nix_polygraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polygraph"
+  },
+  "polylith": {
+    "attr": "polylith",
+    "module": "nix_polylith",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polylith"
+  },
+  "polylux2pdfpc": {
+    "attr": "polylux2pdfpc",
+    "module": "nix_polylux2pdfpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polylux2pdfpc"
+  },
+  "polymake": {
+    "attr": "polymake",
+    "module": "nix_polymake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polymake"
+  },
   "polyml": {
-    "attr": "dependency:/nix/store/yhihkpvrk0fjgd6ipkg9hrfi4qp8yjj3-polyml-5.9.2.drv",
+    "attr": "polyml",
     "module": "nix_polyml",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_polyml"
@@ -132276,6 +132351,72 @@
     "module": "nix_polyparse",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_polyparse"
+  },
+  "polyphone": {
+    "attr": "polyphone",
+    "module": "nix_polyphone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polyphone"
+  },
+  "polysh": {
+    "attr": "polysh",
+    "module": "nix_polysh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polysh"
+  },
+  "polytopes_db": {
+    "attr": "polytopes_db",
+    "module": "nix_polytopes_db",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polytopes_db"
+  },
+  "pom": {
+    "attr": "pom",
+    "module": "nix_pom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pom"
+  },
+  "pomerium": {
+    "attr": "pomerium",
+    "module": "nix_pomerium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pomerium"
+  },
+  "pomerium-cli": {
+    "attr": "pomerium-cli",
+    "module": "nix_pomerium_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pomerium_cli"
+  },
+  "pommed-light": {
+    "attr": "pommed_light",
+    "module": "nix_pommed_light",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pommed_light"
+  },
+  "pomo": {
+    "attr": "pomo",
+    "module": "nix_pomo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pomo"
+  },
+  "pomodoro": {
+    "attr": "pomodoro",
+    "module": "nix_pomodoro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pomodoro"
+  },
+  "pomsky": {
+    "attr": "pomsky",
+    "module": "nix_pomsky",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pomsky"
+  },
+  "pond": {
+    "attr": "pond",
+    "module": "nix_pond",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pond"
   },
   "pooch": {
     "attr": "dependency:/nix/store/r4lvhqvq2ksjj3yh29194ildzsngjclr-python3.14-pooch-1.9.0.drv",
