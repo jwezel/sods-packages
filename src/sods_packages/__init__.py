@@ -2098,6 +2098,7 @@ from sods_packages.imported.nix_NuGet_Versioning_5_9_1_rc_8 import nix_NuGet_Ver
 from sods_packages.imported.nix_NuGet_Versioning_6_3_4 import nix_NuGet_Versioning_6_3_4
 from sods_packages.imported.nix_NuGet_Versioning_8_0_0 import nix_NuGet_Versioning_8_0_0
 from sods_packages.imported.nix_NuGetizer import nix_NuGetizer
+from sods_packages.imported.nix_NuSMV import nix_NuSMV
 from sods_packages.imported.nix_Nuget import nix_Nuget
 from sods_packages.imported.nix_Nullable import nix_Nullable
 from sods_packages.imported.nix_NumInstances import nix_NumInstances
@@ -18923,12 +18924,25 @@ from sods_packages.imported.nix_numexpr import nix_numexpr
 from sods_packages.imported.nix_numix_cursor_theme import nix_numix_cursor_theme
 from sods_packages.imported.nix_numix_gtk_theme import nix_numix_gtk_theme
 from sods_packages.imported.nix_numix_icon_theme import nix_numix_icon_theme
+from sods_packages.imported.nix_numix_icon_theme_circle import nix_numix_icon_theme_circle
+from sods_packages.imported.nix_numix_icon_theme_square import nix_numix_icon_theme_square
+from sods_packages.imported.nix_numlockx import nix_numlockx
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_numpydoc import nix_numpydoc
+from sods_packages.imported.nix_numr import nix_numr
 from sods_packages.imported.nix_numsa import nix_numsa
+from sods_packages.imported.nix_numworks_epsilon import nix_numworks_epsilon
 from sods_packages.imported.nix_nunicode import nix_nunicode
+from sods_packages.imported.nix_nunito import nix_nunito
+from sods_packages.imported.nix_nunito_sans import nix_nunito_sans
+from sods_packages.imported.nix_nuraft import nix_nuraft
 from sods_packages.imported.nix_nurl import nix_nurl
+from sods_packages.imported.nix_nushell import nix_nushell
 from sods_packages.imported.nix_nuspell import nix_nuspell
+from sods_packages.imported.nix_nut import nix_nut
+from sods_packages.imported.nix_nuttcp import nix_nuttcp
+from sods_packages.imported.nix_nuv import nix_nuv
+from sods_packages.imported.nix_nuweb import nix_nuweb
 from sods_packages.imported.nix_nuxmv import nix_nuxmv
 from sods_packages.imported.nix_nv_codec_headers import nix_nv_codec_headers
 from sods_packages.imported.nix_nv_codec_headers_11_1_5_2 import nix_nv_codec_headers_11_1_5_2
@@ -23716,6 +23730,7 @@ PACKAGES: Map[str, Package] = Map([
   ('NuGet.Versioning-6.3.4', nix_NuGet_Versioning_6_3_4),
   ('NuGet.Versioning-8.0.0', nix_NuGet_Versioning_8_0_0),
   ('NuGetizer', nix_NuGetizer),
+  ('NuSMV', nix_NuSMV),
   ('Nuget', nix_Nuget),
   ('Nullable', nix_Nullable),
   ('NumInstances', nix_NumInstances),
@@ -40541,12 +40556,25 @@ PACKAGES: Map[str, Package] = Map([
   ('numix-cursor-theme', nix_numix_cursor_theme),
   ('numix-gtk-theme', nix_numix_gtk_theme),
   ('numix-icon-theme', nix_numix_icon_theme),
+  ('numix-icon-theme-circle', nix_numix_icon_theme_circle),
+  ('numix-icon-theme-square', nix_numix_icon_theme_square),
+  ('numlockx', nix_numlockx),
   ('numpy', nix_numpy),
   ('numpydoc', nix_numpydoc),
+  ('numr', nix_numr),
   ('numsa', nix_numsa),
+  ('numworks-epsilon', nix_numworks_epsilon),
   ('nunicode', nix_nunicode),
+  ('nunito', nix_nunito),
+  ('nunito-sans', nix_nunito_sans),
+  ('nuraft', nix_nuraft),
   ('nurl', nix_nurl),
+  ('nushell', nix_nushell),
   ('nuspell', nix_nuspell),
+  ('nut', nix_nut),
+  ('nuttcp', nix_nuttcp),
+  ('nuv', nix_nuv),
+  ('nuweb', nix_nuweb),
   ('nuxmv', nix_nuxmv),
   ('nv-codec-headers', nix_nv_codec_headers),
   ('nv-codec-headers-11.1.5.2', nix_nv_codec_headers_11_1_5_2),

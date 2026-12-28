@@ -12584,6 +12584,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_NuGetizer"
   },
+  "NuSMV": {
+    "attr": "nusmv",
+    "module": "nix_NuSMV",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NuSMV"
+  },
   "Nuget": {
     "attr": "nuget",
     "module": "nix_Nuget",
@@ -116273,6 +116279,24 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_numix_icon_theme"
   },
+  "numix-icon-theme-circle": {
+    "attr": "numix-icon-theme-circle",
+    "module": "nix_numix_icon_theme_circle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_numix_icon_theme_circle"
+  },
+  "numix-icon-theme-square": {
+    "attr": "numix-icon-theme-square",
+    "module": "nix_numix_icon_theme_square",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_numix_icon_theme_square"
+  },
+  "numlockx": {
+    "attr": "numlockx",
+    "module": "nix_numlockx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_numlockx"
+  },
   "numpy": {
     "attr": "dependency:/nix/store/mpyq0y6p6nmry719a434fgrr3znxhl9g-python3.14-numpy-2.5.4.drv",
     "module": "nix_numpy",
@@ -116285,17 +116309,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_numpydoc"
   },
+  "numr": {
+    "attr": "numr",
+    "module": "nix_numr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_numr"
+  },
   "numsa": {
-    "attr": "dependency:/nix/store/4hkrh6dcg89qihgzq9fd8jmv4fglq256-numsa-0.2.0.drv",
+    "attr": "numsa",
     "module": "nix_numsa",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_numsa"
   },
+  "numworks-epsilon": {
+    "attr": "numworks-epsilon",
+    "module": "nix_numworks_epsilon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_numworks_epsilon"
+  },
   "nunicode": {
-    "attr": "dependency:/nix/store/cm6j3g163jyqg3w1qv9l7l0kaafs9d9p-nunicode-1.18.drv",
+    "attr": "nunicode",
     "module": "nix_nunicode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nunicode"
+  },
+  "nunito": {
+    "attr": "nunito",
+    "module": "nix_nunito",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nunito"
+  },
+  "nunito-sans": {
+    "attr": "nunito-sans",
+    "module": "nix_nunito_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nunito_sans"
+  },
+  "nuraft": {
+    "attr": "nuraft",
+    "module": "nix_nuraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nuraft"
   },
   "nurl": {
     "attr": "nurl",
@@ -116303,20 +116357,56 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nurl"
   },
+  "nushell": {
+    "attr": "nushell",
+    "module": "nix_nushell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nushell"
+  },
   "nuspell": {
-    "attr": "dependency:/nix/store/94c31qgpgcwmnhjab0sw1k42ihzrsg3r-nuspell-5.1.9.drv",
+    "attr": "nuspell",
     "module": "nix_nuspell",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nuspell"
   },
+  "nut": {
+    "attr": "nut",
+    "module": "nix_nut",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nut"
+  },
+  "nuttcp": {
+    "attr": "nuttcp",
+    "module": "nix_nuttcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nuttcp"
+  },
+  "nuv": {
+    "attr": "nuv",
+    "module": "nix_nuv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nuv"
+  },
+  "nuweb": {
+    "attr": "nuweb",
+    "module": "nix_nuweb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nuweb"
+  },
   "nuxmv": {
-    "attr": "nuXmv",
+    "attr": "nuxmv",
     "module": "nix_nuxmv",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nuxmv"
   },
   "nv-codec-headers": {
-    "attr": "dependency:/nix/store/z8hyxdpbpd47brrsd8y493mi0l84s6m8-nv-codec-headers-12.1.14.0.drv",
+    "aliases": [
+      "nv-codec-headers-10",
+      "nv-codec-headers-11",
+      "nv-codec-headers-12",
+      "nv-codec-headers-13"
+    ],
+    "attr": "nv-codec-headers",
     "module": "nix_nv_codec_headers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nv_codec_headers"
