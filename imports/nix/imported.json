@@ -85661,6 +85661,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_js8call"
   },
+  "js8py": {
+    "attr": "dependency:/nix/store/va2j6j1433j64l57byvb7cxmjjj3h3j5-python3.14-js8py-0.1.1.drv",
+    "module": "nix_js8py",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_js8py"
+  },
   "js_of_ocaml": {
     "attr": "dependency:/nix/store/5bxas3sis4p3n6p1gpdzi1zg1yksb2hx-ocaml5.5.2-js_of_ocaml-6.5.0.drv",
     "module": "nix_js_of_ocaml",
@@ -122652,46 +122658,160 @@
     "variable": "nix_openvas_smb"
   },
   "openvdb": {
-    "attr": "dependency:/nix/store/s2z5fbgggzizmndx9hhxp3b66wlmycip-openvdb-12.1.0.drv",
+    "attr": "openvdb",
     "module": "nix_openvdb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openvdb"
   },
   "openvfs": {
-    "attr": "dependency:/nix/store/vp2sfnwpgh6mwrfvca14vvqm137hkm52-openvfs-0-unstable-2026-11-09.drv",
+    "attr": "openvfs",
     "module": "nix_openvfs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openvfs"
   },
+  "openvi": {
+    "attr": "openvi",
+    "module": "nix_openvi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvi"
+  },
   "openvino": {
-    "attr": "dependency:/nix/store/nppm3fl7fg7m41fb0gf465xihmacmah2-openvino-2026.4.0.drv",
+    "attr": "openvino",
     "module": "nix_openvino",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openvino"
   },
+  "openvino-genai": {
+    "attr": "openvino-genai",
+    "module": "nix_openvino_genai",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvino_genai"
+  },
+  "openvino-intel-npu-compiler": {
+    "attr": "openvino-intel-npu-compiler",
+    "module": "nix_openvino_intel_npu_compiler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvino_intel_npu_compiler"
+  },
+  "openvino-tokenizers": {
+    "attr": "openvino-tokenizers",
+    "module": "nix_openvino_tokenizers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvino_tokenizers"
+  },
+  "openvmm": {
+    "attr": "openvmm",
+    "module": "nix_openvmm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvmm"
+  },
+  "openvox": {
+    "attr": "openvox",
+    "module": "nix_openvox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvox"
+  },
   "openvpn": {
-    "attr": "dependency:/nix/store/i3zn0njgy0ha48gza2pj6j3jaslbnmj6-openvpn-2.6.23.drv",
+    "attr": "openvpn",
     "module": "nix_openvpn",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openvpn"
   },
+  "openvpn-auth-ldap": {
+    "attr": "openvpn-auth-ldap",
+    "module": "nix_openvpn_auth_ldap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvpn_auth_ldap"
+  },
+  "openvpn-learnaddress": {
+    "attr": "openvpn_learnaddress",
+    "module": "nix_openvpn_learnaddress",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvpn_learnaddress"
+  },
+  "openvpn3": {
+    "attr": "openvpn3",
+    "module": "nix_openvpn3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvpn3"
+  },
   "openvr": {
-    "attr": "dependency:/nix/store/xg2bh15x7bav6gasv7sd9lsqif89h004-openvr-2.18.4.drv",
+    "attr": "openvr",
     "module": "nix_openvr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openvr"
   },
+  "openvscode-server": {
+    "attr": "openvscode-server",
+    "module": "nix_openvscode_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvscode_server"
+  },
+  "openvswitch": {
+    "attr": "openvswitch",
+    "module": "nix_openvswitch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvswitch"
+  },
+  "openvswitch-dpdk": {
+    "attr": "openvswitch-dpdk",
+    "module": "nix_openvswitch_dpdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openvswitch_dpdk"
+  },
+  "openwebrx": {
+    "attr": "openwebrx",
+    "module": "nix_openwebrx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openwebrx"
+  },
+  "openwsman": {
+    "attr": "openwsman",
+    "module": "nix_openwsman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openwsman"
+  },
+  "openxcom": {
+    "attr": "openxcom",
+    "module": "nix_openxcom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openxcom"
+  },
+  "openxcom-extended": {
+    "attr": "openxcom-extended",
+    "module": "nix_openxcom_extended",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openxcom_extended"
+  },
   "openxr-loader": {
-    "attr": "dependency:/nix/store/nfycni1472yxnly2axh6irgfq8i93j7s-openxr-loader-1.1.65.drv",
+    "attr": "openxr-loader",
     "module": "nix_openxr_loader",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openxr_loader"
+  },
+  "openxray": {
+    "attr": "openxray",
+    "module": "nix_openxray",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openxray"
+  },
+  "openzone-cursors": {
+    "attr": "openzone-cursors",
+    "module": "nix_openzone_cursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openzone_cursors"
   },
   "operational": {
     "attr": "dependency:/nix/store/mm4cqfn9dd49nas85s560dm31gm0sgvq-operational-0.2.4.2.drv",
     "module": "nix_operational",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_operational"
+  },
+  "operator-sdk": {
+    "attr": "operator-sdk",
+    "module": "nix_operator_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_operator_sdk"
   },
   "opt-einsum": {
     "attr": "dependency:/nix/store/9zmvmz1bhggc90qpaw3n844vl44c43r2-python3.14-opt-einsum-3.4.0.drv",
@@ -122950,6 +123070,12 @@
     "module": "nix_overrides",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_overrides"
+  },
+  "owrx_connector": {
+    "attr": "dependency:/nix/store/is68hja74q7sl78sh36jjg5nwbnn23z7-owrx_connector-0.6.0.drv",
+    "module": "nix_owrx_connector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_owrx_connector"
   },
   "oxygen-icons": {
     "attr": "dependency:/nix/store/8jmwdns0yxirdd1cdcdhs0xgvx8bf66c-oxygen-icons-6.33.0.drv",
@@ -125696,6 +125822,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyasn1_modules"
   },
+  "pyasynchat": {
+    "attr": "dependency:/nix/store/pwl6zafkjb812cjazw79ldxfi8vmlkzl-python3.14-pyasynchat-1.0.5.drv",
+    "module": "nix_pyasynchat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyasynchat"
+  },
+  "pyasyncore": {
+    "attr": "dependency:/nix/store/7xxwgm33cqwvgz7z3j6n9vslpb4kyh57-python3.14-pyasyncore-1.0.5.drv",
+    "module": "nix_pyasyncore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyasyncore"
+  },
   "pyatem": {
     "attr": "dependency:/nix/store/b1bm1l5bb6wq2k6n8bjrdzmm1i08yj1j-python3.14-pyatem-0.13.0.drv",
     "module": "nix_pyatem",
@@ -125834,6 +125972,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pycryptodomex"
   },
+  "pycsdr": {
+    "attr": "dependency:/nix/store/426b0iyq2513j096l9g4jbgyfvi4zblg-python3.14-pycsdr-0.18.2.drv",
+    "module": "nix_pycsdr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pycsdr"
+  },
   "pycurl": {
     "attr": "dependency:/nix/store/24g722r6msfwp4p4aczcr0x3sslh0yg5-python3.14-pycurl-7.46.0.drv",
     "module": "nix_pycurl",
@@ -125894,6 +126038,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pydicom"
   },
+  "pydigiham": {
+    "attr": "dependency:/nix/store/8lyva8iv6yj79g7h84k0w43b6lw00pvr-python3.14-pydigiham-0.6.2.drv",
+    "module": "nix_pydigiham",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pydigiham"
+  },
   "pydocstyle": {
     "attr": "dependency:/nix/store/6bl9xhp70iam53fpqd06wqfdl7yv3xvs-python3.14-pydocstyle-6.3.0.drv",
     "module": "nix_pydocstyle",
@@ -125953,6 +126103,12 @@
     "module": "nix_pyflakes",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyflakes"
+  },
+  "pyftpdlib": {
+    "attr": "dependency:/nix/store/al7j188rwaywx95k4lcmvv21r4g014hw-python3.14-pyftpdlib-2.2.0.drv",
+    "module": "nix_pyftpdlib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyftpdlib"
   },
   "pygal": {
     "attr": "dependency:/nix/store/gpdiv18zzj5fplwm8mbqnsrgljbfdg7c-python3.14-pygal-3.1.3.drv",
@@ -126379,6 +126535,12 @@
     "module": "nix_pyscard",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyscard"
+  },
+  "pysendfile": {
+    "attr": "dependency:/nix/store/rh1jcwri91gva7im1yw2njcp92nwnk50-python3.14-pysendfile-2.0.1.drv",
+    "module": "nix_pysendfile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pysendfile"
   },
   "pyserial": {
     "attr": "dependency:/nix/store/as6havx7zmfrba5mwb6ncwq3vs0gb2hp-python3.14-pyserial-3.5.drv",
@@ -129878,6 +130040,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sbcl_2_4_6"
   },
+  "sblim-sfcc": {
+    "attr": "dependency:/nix/store/1cdnf1i5cvc9kbpbiby3zhgwb3jksjkk-sblim-sfcc-2.2.8-unstable-2023-06-26.drv",
+    "module": "nix_sblim_sfcc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sblim_sfcc"
+  },
   "sbsigntool": {
     "attr": "dependency:/nix/store/2b893lgqq40jn4c0xgsjh43f1fgh7zdq-sbsigntool-0.9.5.drv",
     "module": "nix_sbsigntool",
@@ -133215,6 +133383,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_textutils_kernel"
   },
+  "tftpy": {
+    "attr": "dependency:/nix/store/2s5jyhx192jdb7h2vwwz3x2xl3472h3z-python3.14-tftpy-0.8.7.drv",
+    "module": "nix_tftpy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tftpy"
+  },
   "tg_owt": {
     "attr": "dependency:/nix/store/pjqz80fdvy1amnnmvg7rrsar57jd8hqc-tg_owt-0-unstable-2026-11-11.drv",
     "module": "nix_tg_owt",
@@ -136249,6 +136423,12 @@
     "module": "nix_wreq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wreq"
+  },
+  "wsjtx": {
+    "attr": "dependency:/nix/store/lgwdi3js9nqy15b4sinblncxg0i0js59-wsjtx-3.0.2.drv",
+    "module": "nix_wsjtx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wsjtx"
   },
   "wslay": {
     "attr": "dependency:/nix/store/b0ccpdba2jqk76xwmbmxwg0w6c2k45k8-wslay-1.1.1.drv",
