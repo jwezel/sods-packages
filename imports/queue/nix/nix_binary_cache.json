@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "nix-binary-cache",
   "error": "nix-binary-cache: missing source metadata",
+  "last_triage_at": "2026-12-28T06:03:36Z",
+  "last_triage_error": "nix-binary-cache is a source-less Nixpkgs recipe (dontUnpack = true) that installs two local template files from pkgs/by-name/ni/nix-binary-cache (nix-binary-cache.cgi.in and nix-binary-cache-start.in); it has no upstream source URL or hash, so the importer cannot create a SODS package source",
   "metadata": {
     "attr": "nix-binary-cache",
     "availableOnHost": true,
@@ -209,5 +212,5 @@
     "version": "2014-06-29-1"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
