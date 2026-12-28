@@ -12609,6 +12609,7 @@ from sods_packages.imported.nix_html5validator import nix_html5validator
 from sods_packages.imported.nix_htmlcxx import nix_htmlcxx
 from sods_packages.imported.nix_htmldoc import nix_htmldoc
 from sods_packages.imported.nix_htmlhint import nix_htmlhint
+from sods_packages.imported.nix_htmlmin import nix_htmlmin
 from sods_packages.imported.nix_htmlq import nix_htmlq
 from sods_packages.imported.nix_htmltest import nix_htmltest
 from sods_packages.imported.nix_htmlunit_driver_standalone import nix_htmlunit_driver_standalone
@@ -13732,6 +13733,7 @@ from sods_packages.imported.nix_jshint import nix_jshint
 from sods_packages.imported.nix_jshon import nix_jshon
 from sods_packages.imported.nix_jsign import nix_jsign
 from sods_packages.imported.nix_jsluice import nix_jsluice
+from sods_packages.imported.nix_jsmin import nix_jsmin
 from sods_packages.imported.nix_jsmn import nix_jsmn
 from sods_packages.imported.nix_json import nix_json
 from sods_packages.imported.nix_json_c import nix_json_c
@@ -17459,6 +17461,7 @@ from sods_packages.imported.nix_mkdocs_macros_plugin import nix_mkdocs_macros_pl
 from sods_packages.imported.nix_mkdocs_macros_test import nix_mkdocs_macros_test
 from sods_packages.imported.nix_mkdocs_material import nix_mkdocs_material
 from sods_packages.imported.nix_mkdocs_material_extensions import nix_mkdocs_material_extensions
+from sods_packages.imported.nix_mkdocs_minify_plugin import nix_mkdocs_minify_plugin
 from sods_packages.imported.nix_mkdocs_redirects import nix_mkdocs_redirects
 from sods_packages.imported.nix_mkdocs_table_reader_plugin import nix_mkdocs_table_reader_plugin
 from sods_packages.imported.nix_mkdocs_test import nix_mkdocs_test
@@ -18870,9 +18873,28 @@ from sods_packages.imported.nix_nsz import nix_nsz
 from sods_packages.imported.nix_ntdswolf import nix_ntdswolf
 from sods_packages.imported.nix_ntfs2btrfs import nix_ntfs2btrfs
 from sods_packages.imported.nix_ntfs3g import nix_ntfs3g
+from sods_packages.imported.nix_ntfsprogs_plus import nix_ntfsprogs_plus
+from sods_packages.imported.nix_ntfy import nix_ntfy
+from sods_packages.imported.nix_ntfy_alertmanager import nix_ntfy_alertmanager
+from sods_packages.imported.nix_ntfy_sh import nix_ntfy_sh
 from sods_packages.imported.nix_ntirpc import nix_ntirpc
 from sods_packages.imported.nix_ntk import nix_ntk
 from sods_packages.imported.nix_ntl import nix_ntl
+from sods_packages.imported.nix_ntlm_challenger import nix_ntlm_challenger
+from sods_packages.imported.nix_ntlm_theft import nix_ntlm_theft
+from sods_packages.imported.nix_ntlmrecon import nix_ntlmrecon
+from sods_packages.imported.nix_ntopng import nix_ntopng
+from sods_packages.imported.nix_ntp import nix_ntp
+from sods_packages.imported.nix_ntpd_rs import nix_ntpd_rs
+from sods_packages.imported.nix_ntpsec import nix_ntpsec
+from sods_packages.imported.nix_ntpstat import nix_ntpstat
+from sods_packages.imported.nix_nttcp import nix_nttcp
+from sods_packages.imported.nix_ntttcp import nix_ntttcp
+from sods_packages.imported.nix_nu_lint import nix_nu_lint
+from sods_packages.imported.nix_nu_scripts import nix_nu_scripts
+from sods_packages.imported.nix_nuclear import nix_nuclear
+from sods_packages.imported.nix_nuclei import nix_nuclei
+from sods_packages.imported.nix_nuclei_templates import nix_nuclei_templates
 from sods_packages.imported.nix_numactl import nix_numactl
 from sods_packages.imported.nix_numba import nix_numba
 from sods_packages.imported.nix_numbagg import nix_numbagg
@@ -18885,6 +18907,7 @@ from sods_packages.imported.nix_numsa import nix_numsa
 from sods_packages.imported.nix_nunicode import nix_nunicode
 from sods_packages.imported.nix_nurl import nix_nurl
 from sods_packages.imported.nix_nuspell import nix_nuspell
+from sods_packages.imported.nix_nuxmv import nix_nuxmv
 from sods_packages.imported.nix_nv_codec_headers import nix_nv_codec_headers
 from sods_packages.imported.nix_nv_codec_headers_11_1_5_2 import nix_nv_codec_headers_11_1_5_2
 from sods_packages.imported.nix_nv_codec_headers_9_1_23_1 import nix_nv_codec_headers_9_1_23_1
@@ -34182,6 +34205,7 @@ PACKAGES: Map[str, Package] = Map([
   ('htmlcxx', nix_htmlcxx),
   ('htmldoc', nix_htmldoc),
   ('htmlhint', nix_htmlhint),
+  ('htmlmin', nix_htmlmin),
   ('htmlq', nix_htmlq),
   ('htmltest', nix_htmltest),
   ('htmlunit-driver-standalone', nix_htmlunit_driver_standalone),
@@ -35305,6 +35329,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jshon', nix_jshon),
   ('jsign', nix_jsign),
   ('jsluice', nix_jsluice),
+  ('jsmin', nix_jsmin),
   ('jsmn', nix_jsmn),
   ('json', nix_json),
   ('json-c', nix_json_c),
@@ -39032,6 +39057,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mkdocs-macros-test', nix_mkdocs_macros_test),
   ('mkdocs-material', nix_mkdocs_material),
   ('mkdocs-material-extensions', nix_mkdocs_material_extensions),
+  ('mkdocs-minify-plugin', nix_mkdocs_minify_plugin),
   ('mkdocs-redirects', nix_mkdocs_redirects),
   ('mkdocs-table-reader-plugin', nix_mkdocs_table_reader_plugin),
   ('mkdocs-test', nix_mkdocs_test),
@@ -40443,9 +40469,28 @@ PACKAGES: Map[str, Package] = Map([
   ('ntdswolf', nix_ntdswolf),
   ('ntfs2btrfs', nix_ntfs2btrfs),
   ('ntfs3g', nix_ntfs3g),
+  ('ntfsprogs-plus', nix_ntfsprogs_plus),
+  ('ntfy', nix_ntfy),
+  ('ntfy-alertmanager', nix_ntfy_alertmanager),
+  ('ntfy-sh', nix_ntfy_sh),
   ('ntirpc', nix_ntirpc),
   ('ntk', nix_ntk),
   ('ntl', nix_ntl),
+  ('ntlm-challenger', nix_ntlm_challenger),
+  ('ntlm_theft', nix_ntlm_theft),
+  ('ntlmrecon', nix_ntlmrecon),
+  ('ntopng', nix_ntopng),
+  ('ntp', nix_ntp),
+  ('ntpd-rs', nix_ntpd_rs),
+  ('ntpsec', nix_ntpsec),
+  ('ntpstat', nix_ntpstat),
+  ('nttcp', nix_nttcp),
+  ('ntttcp', nix_ntttcp),
+  ('nu-lint', nix_nu_lint),
+  ('nu_scripts', nix_nu_scripts),
+  ('nuclear', nix_nuclear),
+  ('nuclei', nix_nuclei),
+  ('nuclei-templates', nix_nuclei_templates),
   ('numactl', nix_numactl),
   ('numba', nix_numba),
   ('numbagg', nix_numbagg),
@@ -40458,6 +40503,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nunicode', nix_nunicode),
   ('nurl', nix_nurl),
   ('nuspell', nix_nuspell),
+  ('nuxmv', nix_nuxmv),
   ('nv-codec-headers', nix_nv_codec_headers),
   ('nv-codec-headers-11.1.5.2', nix_nv_codec_headers_11_1_5_2),
   ('nv-codec-headers-9.1.23.1', nix_nv_codec_headers_9_1_23_1),
