@@ -20779,14 +20779,36 @@ from sods_packages.imported.nix_perfetto_sdk import nix_perfetto_sdk
 from sods_packages.imported.nix_performous import nix_performous
 from sods_packages.imported.nix_perkeep import nix_perkeep
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_perl_debug_adapter import nix_perl_debug_adapter
 from sods_packages.imported.nix_perl_ldap import nix_perl_ldap
 from sods_packages.imported.nix_perl5_42_3_Percona_Toolkit_3_7_1_4 import nix_perl5_42_3_Percona_Toolkit_3_7_1_4
+from sods_packages.imported.nix_perlnavigator import nix_perlnavigator
+from sods_packages.imported.nix_perplexity_mcp import nix_perplexity_mcp
+from sods_packages.imported.nix_persepolis import nix_persepolis
+from sods_packages.imported.nix_perses import nix_perses
+from sods_packages.imported.nix_perseus import nix_perseus
+from sods_packages.imported.nix_perseus_cli import nix_perseus_cli
 from sods_packages.imported.nix_persistent import nix_persistent
+from sods_packages.imported.nix_persistent_cache_cpp import nix_persistent_cache_cpp
+from sods_packages.imported.nix_persistent_evdev import nix_persistent_evdev
 from sods_packages.imported.nix_persistent_sqlite import nix_persistent_sqlite
 from sods_packages.imported.nix_persistent_template import nix_persistent_template
 from sods_packages.imported.nix_persistent_test import nix_persistent_test
+from sods_packages.imported.nix_peru import nix_peru
+from sods_packages.imported.nix_pesde import nix_pesde
+from sods_packages.imported.nix_pesign import nix_pesign
+from sods_packages.imported.nix_pest import nix_pest
+from sods_packages.imported.nix_pest_ide_tools import nix_pest_ide_tools
+from sods_packages.imported.nix_pet import nix_pet
+from sods_packages.imported.nix_petidomo import nix_petidomo
 from sods_packages.imported.nix_petsc import nix_petsc
+from sods_packages.imported.nix_pev import nix_pev
+from sods_packages.imported.nix_pew import nix_pew
 from sods_packages.imported.nix_pexpect import nix_pexpect
+from sods_packages.imported.nix_pfcpsim import nix_pfcpsim
+from sods_packages.imported.nix_pferd import nix_pferd
+from sods_packages.imported.nix_pfetch import nix_pfetch
+from sods_packages.imported.nix_pfetch_rs import nix_pfetch_rs
 from sods_packages.imported.nix_pg8000 import nix_pg8000
 from sods_packages.imported.nix_pgm_index import nix_pgm_index
 from sods_packages.imported.nix_pgpgpg import nix_pgpgpg
@@ -43981,14 +44003,36 @@ PACKAGES: Map[str, Package] = Map([
   ('performous', nix_performous),
   ('perkeep', nix_perkeep),
   ('perl', nix_perl),
+  ('perl-debug-adapter', nix_perl_debug_adapter),
   ('perl-ldap', nix_perl_ldap),
   ('perl5.42.3-Percona-Toolkit-3.7.1-4', nix_perl5_42_3_Percona_Toolkit_3_7_1_4),
+  ('perlnavigator', nix_perlnavigator),
+  ('perplexity-mcp', nix_perplexity_mcp),
+  ('persepolis', nix_persepolis),
+  ('perses', nix_perses),
+  ('perseus', nix_perseus),
+  ('perseus-cli', nix_perseus_cli),
   ('persistent', nix_persistent),
+  ('persistent-cache-cpp', nix_persistent_cache_cpp),
+  ('persistent-evdev', nix_persistent_evdev),
   ('persistent-sqlite', nix_persistent_sqlite),
   ('persistent-template', nix_persistent_template),
   ('persistent-test', nix_persistent_test),
+  ('peru', nix_peru),
+  ('pesde', nix_pesde),
+  ('pesign', nix_pesign),
+  ('pest', nix_pest),
+  ('pest-ide-tools', nix_pest_ide_tools),
+  ('pet', nix_pet),
+  ('petidomo', nix_petidomo),
   ('petsc', nix_petsc),
+  ('pev', nix_pev),
+  ('pew', nix_pew),
   ('pexpect', nix_pexpect),
+  ('pfcpsim', nix_pfcpsim),
+  ('pferd', nix_pferd),
+  ('pfetch', nix_pfetch),
+  ('pfetch-rs', nix_pfetch_rs),
   ('pg8000', nix_pg8000),
   ('pgm-index', nix_pgm_index),
   ('pgpgpg', nix_pgpgpg),

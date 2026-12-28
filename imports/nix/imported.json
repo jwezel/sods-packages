@@ -14448,6 +14448,9 @@
     "variable": "nix_Perfolizer"
   },
   "Perl-Critic": {
+    "aliases": [
+      "perlcritic"
+    ],
     "attr": "dependency:/nix/store/0hb6y0q2z6g1gjw7w134vwgh9mzhsjvk-perl5.42.3-Perl-Critic-1.150.drv",
     "module": "nix_Perl_Critic",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -127695,10 +127698,19 @@
     "variable": "nix_perkeep"
   },
   "perl": {
+    "aliases": [
+      "perl5"
+    ],
     "attr": "perl",
     "module": "nix_perl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_perl"
+  },
+  "perl-debug-adapter": {
+    "attr": "perl-debug-adapter",
+    "module": "nix_perl_debug_adapter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perl_debug_adapter"
   },
   "perl-ldap": {
     "attr": "dependency:/nix/store/lkbsidxysmlcb9rmy49bb19l21pk059d-perl5.42.3-perl-ldap-0.68.drv",
@@ -127712,11 +127724,59 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_perl5_42_3_Percona_Toolkit_3_7_1_4"
   },
+  "perlnavigator": {
+    "attr": "perlnavigator",
+    "module": "nix_perlnavigator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perlnavigator"
+  },
+  "perplexity-mcp": {
+    "attr": "perplexity-mcp",
+    "module": "nix_perplexity_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perplexity_mcp"
+  },
+  "persepolis": {
+    "attr": "persepolis",
+    "module": "nix_persepolis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_persepolis"
+  },
+  "perses": {
+    "attr": "perses",
+    "module": "nix_perses",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perses"
+  },
+  "perseus": {
+    "attr": "perseus",
+    "module": "nix_perseus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perseus"
+  },
+  "perseus-cli": {
+    "attr": "perseus-cli",
+    "module": "nix_perseus_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_perseus_cli"
+  },
   "persistent": {
     "attr": "dependency:/nix/store/l655xgkn1bx32h8ijivyvvnl6b9jkd3m-persistent-2.18.1.0.drv",
     "module": "nix_persistent",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_persistent"
+  },
+  "persistent-cache-cpp": {
+    "attr": "persistent-cache-cpp",
+    "module": "nix_persistent_cache_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_persistent_cache_cpp"
+  },
+  "persistent-evdev": {
+    "attr": "persistent-evdev",
+    "module": "nix_persistent_evdev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_persistent_evdev"
   },
   "persistent-sqlite": {
     "attr": "dependency:/nix/store/4gwciig3yq5y400f5avw0pb432k8gg91-persistent-sqlite-2.13.3.1.drv",
@@ -127736,17 +127796,95 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_persistent_test"
   },
+  "peru": {
+    "attr": "peru",
+    "module": "nix_peru",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_peru"
+  },
+  "pesde": {
+    "attr": "pesde",
+    "module": "nix_pesde",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pesde"
+  },
+  "pesign": {
+    "attr": "pesign",
+    "module": "nix_pesign",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pesign"
+  },
+  "pest": {
+    "attr": "pest",
+    "module": "nix_pest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pest"
+  },
+  "pest-ide-tools": {
+    "attr": "pest-ide-tools",
+    "module": "nix_pest_ide_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pest_ide_tools"
+  },
+  "pet": {
+    "attr": "pet",
+    "module": "nix_pet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pet"
+  },
+  "petidomo": {
+    "attr": "petidomo",
+    "module": "nix_petidomo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_petidomo"
+  },
   "petsc": {
-    "attr": "dependency:/nix/store/6qj1chrlchjzvags9mwpfbx5cm0572kx-petsc-3.25.5.drv",
+    "attr": "petsc",
     "module": "nix_petsc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_petsc"
+  },
+  "pev": {
+    "attr": "pev",
+    "module": "nix_pev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pev"
+  },
+  "pew": {
+    "attr": "pew",
+    "module": "nix_pew",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pew"
   },
   "pexpect": {
     "attr": "dependency:/nix/store/dsxym0kwgxd4c82zbm6d7wdqjic4psmm-python3.14-pexpect-4.9.0.drv",
     "module": "nix_pexpect",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pexpect"
+  },
+  "pfcpsim": {
+    "attr": "pfcpsim",
+    "module": "nix_pfcpsim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pfcpsim"
+  },
+  "pferd": {
+    "attr": "pferd",
+    "module": "nix_pferd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pferd"
+  },
+  "pfetch": {
+    "attr": "pfetch",
+    "module": "nix_pfetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pfetch"
+  },
+  "pfetch-rs": {
+    "attr": "pfetch-rs",
+    "module": "nix_pfetch_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pfetch_rs"
   },
   "pg8000": {
     "attr": "dependency:/nix/store/zm497sm0c64iz72dfvr9xra6c9wam2si-python3.14-pg8000-1.31.5.drv",
