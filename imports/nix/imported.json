@@ -106845,6 +106845,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_milou"
   },
+  "miltertest": {
+    "attr": "dependency:/nix/store/kcwpj016ykw3ha2vbx5l02i4vny328d5-python3.14-miltertest-1.0.0.drv",
+    "module": "nix_miltertest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_miltertest"
+  },
   "milu-nightly": {
     "attr": "milu",
     "module": "nix_milu_nightly",
@@ -119933,6 +119939,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_open62541pp"
   },
+  "openafs": {
+    "attr": "openafs",
+    "module": "nix_openafs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openafs"
+  },
   "openai": {
     "attr": "dependency:/nix/store/vdlgrvg9rw6rr1gwacmml2hrbai58572-python3.14-openai-3.14.1.drv",
     "module": "nix_openai",
@@ -119940,22 +119952,56 @@
     "variable": "nix_openai"
   },
   "openai-whisper": {
-    "attr": "dependency:/nix/store/ws2345szviig6hgrj32il9six3jhyih7-python3.14-openai-whisper-20250625.drv",
+    "attr": "openai-whisper",
     "module": "nix_openai_whisper",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openai_whisper"
   },
   "openal-soft": {
-    "attr": "dependency:local/openal-soft-1.24.3",
+    "aliases": [
+      "openal",
+      "openalSoft"
+    ],
+    "attr": "openal-soft",
     "module": "nix_openal_soft",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openal_soft"
+  },
+  "openambit": {
+    "attr": "openambit",
+    "module": "nix_openambit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openambit"
+  },
+  "openapi-changes": {
+    "attr": "openapi-changes",
+    "module": "nix_openapi_changes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openapi_changes"
   },
   "openapi-core": {
     "attr": "dependency:/nix/store/skgnfw59nx9fvy9q32ddk7f4avmlzmag-python3.14-openapi-core-0.23.1.drv",
     "module": "nix_openapi_core",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openapi_core"
+  },
+  "openapi-down-convert": {
+    "attr": "openapi-down-convert",
+    "module": "nix_openapi_down_convert",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openapi_down_convert"
+  },
+  "openapi-generator-cli": {
+    "attr": "openapi-generator-cli",
+    "module": "nix_openapi_generator_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openapi_generator_cli"
+  },
+  "openapi-python-client": {
+    "attr": "openapi-python-client",
+    "module": "nix_openapi_python_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openapi_python_client"
   },
   "openapi-schema-validator": {
     "attr": "dependency:/nix/store/5jx953iqgsxck401cnn1fm0bpn7pn5zs-python3.14-openapi-schema-validator-0.8.1.drv",
@@ -119969,6 +120015,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openapi_spec_validator"
   },
+  "openapi-tui": {
+    "attr": "openapi-tui",
+    "module": "nix_openapi_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openapi_tui"
+  },
   "openapi3": {
     "attr": "dependency:/nix/store/ls8hd3gady0mz1sdjhwz5jllawnr7nrv-openapi3-3.2.5.drv",
     "module": "nix_openapi3",
@@ -119976,34 +120028,82 @@
     "variable": "nix_openapi3"
   },
   "openapv": {
-    "attr": "dependency:/nix/store/nc0agb2nzq41pk7w3yi7qpskalis5cw7-openapv-1.1.2.0.drv",
+    "attr": "openapv",
     "module": "nix_openapv",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openapv"
   },
+  "openarc": {
+    "attr": "openarc",
+    "module": "nix_openarc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openarc"
+  },
+  "openarena": {
+    "attr": "openarena",
+    "module": "nix_openarena",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openarena"
+  },
+  "openasar": {
+    "attr": "openasar",
+    "module": "nix_openasar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openasar"
+  },
   "openav-artyfx": {
-    "attr": "artyFX",
+    "attr": "openav-artyfx",
     "module": "nix_openav_artyfx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openav_artyfx"
   },
   "openbabel": {
-    "attr": "dependency:/nix/store/zrysj1pxa6qh8wv6d0vybd1d8aq26xpn-openbabel-3.1.1-unstable-2024-12-21.drv",
+    "aliases": [
+      "openbabel3"
+    ],
+    "attr": "openbabel",
     "module": "nix_openbabel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openbabel"
   },
   "openbangla-keyboard": {
-    "attr": "fcitx5-openbangla-keyboard",
+    "attr": "openbangla-keyboard",
     "module": "nix_openbangla_keyboard",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openbangla_keyboard"
   },
+  "openbao": {
+    "attr": "openbao",
+    "module": "nix_openbao",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openbao"
+  },
+  "openbgpd": {
+    "attr": "openbgpd",
+    "module": "nix_openbgpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openbgpd"
+  },
   "openblas": {
-    "attr": "dependency:/nix/store/sk50nblrnxy5khas06baf5jdb11942w5-openblas-0.3.33.drv",
+    "aliases": [
+      "openblasCompat"
+    ],
+    "attr": "openblas",
     "module": "nix_openblas",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openblas"
+  },
+  "openboard": {
+    "attr": "openboard",
+    "module": "nix_openboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openboard"
+  },
+  "openboardview": {
+    "attr": "openboardview",
+    "module": "nix_openboardview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openboardview"
   },
   "openbox": {
     "attr": "dependency:/nix/store/kdmmmfv478dxdg1y0fq3ckvhypnc3w45-openbox-3.6.1.drv",

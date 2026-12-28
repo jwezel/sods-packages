@@ -17393,6 +17393,7 @@ from sods_packages.imported.nix_millet import nix_millet
 from sods_packages.imported.nix_millipixels import nix_millipixels
 from sods_packages.imported.nix_millisecond import nix_millisecond
 from sods_packages.imported.nix_milou import nix_milou
+from sods_packages.imported.nix_miltertest import nix_miltertest
 from sods_packages.imported.nix_milu_nightly import nix_milu_nightly
 from sods_packages.imported.nix_mim_solvers import nix_mim_solvers
 from sods_packages.imported.nix_mimalloc import nix_mimalloc
@@ -19522,18 +19523,32 @@ from sods_packages.imported.nix_open5gs import nix_open5gs
 from sods_packages.imported.nix_open5gs_webui import nix_open5gs_webui
 from sods_packages.imported.nix_open62541 import nix_open62541
 from sods_packages.imported.nix_open62541pp import nix_open62541pp
+from sods_packages.imported.nix_openafs import nix_openafs
 from sods_packages.imported.nix_openai import nix_openai
 from sods_packages.imported.nix_openai_whisper import nix_openai_whisper
 from sods_packages.imported.nix_openal_soft import nix_openal_soft
+from sods_packages.imported.nix_openambit import nix_openambit
+from sods_packages.imported.nix_openapi_changes import nix_openapi_changes
 from sods_packages.imported.nix_openapi_core import nix_openapi_core
+from sods_packages.imported.nix_openapi_down_convert import nix_openapi_down_convert
+from sods_packages.imported.nix_openapi_generator_cli import nix_openapi_generator_cli
+from sods_packages.imported.nix_openapi_python_client import nix_openapi_python_client
 from sods_packages.imported.nix_openapi_schema_validator import nix_openapi_schema_validator
 from sods_packages.imported.nix_openapi_spec_validator import nix_openapi_spec_validator
+from sods_packages.imported.nix_openapi_tui import nix_openapi_tui
 from sods_packages.imported.nix_openapi3 import nix_openapi3
 from sods_packages.imported.nix_openapv import nix_openapv
+from sods_packages.imported.nix_openarc import nix_openarc
+from sods_packages.imported.nix_openarena import nix_openarena
+from sods_packages.imported.nix_openasar import nix_openasar
 from sods_packages.imported.nix_openav_artyfx import nix_openav_artyfx
 from sods_packages.imported.nix_openbabel import nix_openbabel
 from sods_packages.imported.nix_openbangla_keyboard import nix_openbangla_keyboard
+from sods_packages.imported.nix_openbao import nix_openbao
+from sods_packages.imported.nix_openbgpd import nix_openbgpd
 from sods_packages.imported.nix_openblas import nix_openblas
+from sods_packages.imported.nix_openboard import nix_openboard
+from sods_packages.imported.nix_openboardview import nix_openboardview
 from sods_packages.imported.nix_openbox import nix_openbox
 from sods_packages.imported.nix_opencamlib import nix_opencamlib
 from sods_packages.imported.nix_opencascade_occt import nix_opencascade_occt
@@ -39482,6 +39497,7 @@ PACKAGES: Map[str, Package] = Map([
   ('millipixels', nix_millipixels),
   ('millisecond', nix_millisecond),
   ('milou', nix_milou),
+  ('miltertest', nix_miltertest),
   ('milu-nightly', nix_milu_nightly),
   ('mim-solvers', nix_mim_solvers),
   ('mimalloc', nix_mimalloc),
@@ -41611,18 +41627,32 @@ PACKAGES: Map[str, Package] = Map([
   ('open5gs-webui', nix_open5gs_webui),
   ('open62541', nix_open62541),
   ('open62541pp', nix_open62541pp),
+  ('openafs', nix_openafs),
   ('openai', nix_openai),
   ('openai-whisper', nix_openai_whisper),
   ('openal-soft', nix_openal_soft),
+  ('openambit', nix_openambit),
+  ('openapi-changes', nix_openapi_changes),
   ('openapi-core', nix_openapi_core),
+  ('openapi-down-convert', nix_openapi_down_convert),
+  ('openapi-generator-cli', nix_openapi_generator_cli),
+  ('openapi-python-client', nix_openapi_python_client),
   ('openapi-schema-validator', nix_openapi_schema_validator),
   ('openapi-spec-validator', nix_openapi_spec_validator),
+  ('openapi-tui', nix_openapi_tui),
   ('openapi3', nix_openapi3),
   ('openapv', nix_openapv),
+  ('openarc', nix_openarc),
+  ('openarena', nix_openarena),
+  ('openasar', nix_openasar),
   ('openav-artyfx', nix_openav_artyfx),
   ('openbabel', nix_openbabel),
   ('openbangla-keyboard', nix_openbangla_keyboard),
+  ('openbao', nix_openbao),
+  ('openbgpd', nix_openbgpd),
   ('openblas', nix_openblas),
+  ('openboard', nix_openboard),
+  ('openboardview', nix_openboardview),
   ('openbox', nix_openbox),
   ('opencamlib', nix_opencamlib),
   ('opencascade-occt', nix_opencascade_occt),

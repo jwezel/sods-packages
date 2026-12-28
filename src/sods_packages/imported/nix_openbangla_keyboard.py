@@ -4,8 +4,8 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
-from sods_packages.imported.nix_fcitx5 import nix_fcitx5
 from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_ibus import nix_ibus
 from sods.pkgs import zstd
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
 from sods_packages.imported.nix_qtbase import nix_qtbase
@@ -25,8 +25,8 @@ nix_openbangla_keyboard = package(
   ),
   build_system=cmake_build_system,
   inputs=(
-    nix_fcitx5,
     nix_rustc,
+    nix_ibus,
     zstd,
     nix_cargo_1_99_1,
     nix_qtbase,

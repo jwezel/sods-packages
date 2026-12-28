@@ -12,7 +12,6 @@ from sods_packages.imported.nix_ntk import nix_ntk
 from sods_packages.imported.nix_cairomm import nix_cairomm
 from sods_packages.imported.nix_libpthread_stubs import nix_libpthread_stubs
 from sods_packages.imported.nix_lv2 import nix_lv2
-from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_openav_artyfx = package(
   name='openav-artyfx',
@@ -34,7 +33,6 @@ nix_openav_artyfx = package(
     nix_cairomm,
     nix_libpthread_stubs,
     nix_lv2,
-    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='LV2 plugin bundle of artistic realtime effects',
