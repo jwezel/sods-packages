@@ -879,6 +879,7 @@ from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_1 import 
 from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_3 import nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_3
 from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_5 import nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_5
 from sods_packages.imported.nix_Hash_MoreUtils import nix_Hash_MoreUtils
+from sods_packages.imported.nix_Hash_Ordered import nix_Hash_Ordered
 from sods_packages.imported.nix_Hazzik_Qif import nix_Hazzik_Qif
 from sods_packages.imported.nix_Hclip import nix_Hclip
 from sods_packages.imported.nix_Helion_GLFW import nix_Helion_GLFW
@@ -1079,6 +1080,7 @@ from sods_packages.imported.nix_MCFM import nix_MCFM
 from sods_packages.imported.nix_MHonArc import nix_MHonArc
 from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
 from sods_packages.imported.nix_MIME_Charset import nix_MIME_Charset
+from sods_packages.imported.nix_MIME_Types import nix_MIME_Types
 from sods_packages.imported.nix_MIME_tools import nix_MIME_tools
 from sods_packages.imported.nix_MNI_Perllib import nix_MNI_Perllib
 from sods_packages.imported.nix_MP3_Info import nix_MP3_Info
@@ -1096,8 +1098,12 @@ from sods_packages.imported.nix_MSTest_TestFramework_2_2_10 import nix_MSTest_Te
 from sods_packages.imported.nix_MSTest_TestFramework_3_10_4 import nix_MSTest_TestFramework_3_10_4
 from sods_packages.imported.nix_MacBundle import nix_MacBundle
 from sods_packages.imported.nix_Mail_AuthenticationResults import nix_Mail_AuthenticationResults
+from sods_packages.imported.nix_Mail_Box import nix_Mail_Box
 from sods_packages.imported.nix_Mail_DKIM import nix_Mail_DKIM
 from sods_packages.imported.nix_Mail_IMAPClient import nix_Mail_IMAPClient
+from sods_packages.imported.nix_Mail_Maildir import nix_Mail_Maildir
+from sods_packages.imported.nix_Mail_Message import nix_Mail_Message
+from sods_packages.imported.nix_Mail_Transport import nix_Mail_Transport
 from sods_packages.imported.nix_MailHog import nix_MailHog
 from sods_packages.imported.nix_MailKit import nix_MailKit
 from sods_packages.imported.nix_MailKit_4_16_0 import nix_MailKit_4_16_0
@@ -2103,6 +2109,7 @@ from sods_packages.imported.nix_OVMF_cloud_hypervisor import nix_OVMF_cloud_hype
 from sods_packages.imported.nix_OVMF_inteltdx import nix_OVMF_inteltdx
 from sods_packages.imported.nix_OVMF_xen import nix_OVMF_xen
 from sods_packages.imported.nix_OVMFFull import nix_OVMFFull
+from sods_packages.imported.nix_Object_Realize_Later import nix_Object_Realize_Later
 from sods_packages.imported.nix_ObservableCollections import nix_ObservableCollections
 from sods_packages.imported.nix_Octokit import nix_Octokit
 from sods_packages.imported.nix_Octokit_14_0_0 import nix_Octokit_14_0_0
@@ -2982,6 +2989,7 @@ from sods_packages.imported.nix_Task_Test_Run_AllPlugins import nix_Task_Test_Ru
 from sods_packages.imported.nix_Task_Weaken import nix_Task_Weaken
 from sods_packages.imported.nix_Template_Toolkit import nix_Template_Toolkit
 from sods_packages.imported.nix_Tencent_QCloud_Cos_Sdk import nix_Tencent_QCloud_Cos_Sdk
+from sods_packages.imported.nix_Term_ReadLine_Gnu import nix_Term_ReadLine_Gnu
 from sods_packages.imported.nix_Term_Table import nix_Term_Table
 from sods_packages.imported.nix_TermReadKey import nix_TermReadKey
 from sods_packages.imported.nix_Terminal_Gui import nix_Terminal_Gui
@@ -3119,6 +3127,7 @@ from sods_packages.imported.nix_Unique import nix_Unique
 from sods_packages.imported.nix_UnitsNet import nix_UnitsNet
 from sods_packages.imported.nix_Unosquare_Swan_Lite import nix_Unosquare_Swan_Lite
 from sods_packages.imported.nix_UnshieldSharp import nix_UnshieldSharp
+from sods_packages.imported.nix_User_Identity import nix_User_Identity
 from sods_packages.imported.nix_ValveKeyValue import nix_ValveKeyValue
 from sods_packages.imported.nix_ValveKeyValue_0_20_0_417 import nix_ValveKeyValue_0_20_0_417
 from sods_packages.imported.nix_Vanara_Core import nix_Vanara_Core
@@ -5241,6 +5250,7 @@ from sods_packages.imported.nix_brotab import nix_brotab
 from sods_packages.imported.nix_brother_udev_rule_type1 import nix_brother_udev_rule_type1
 from sods_packages.imported.nix_brotli import nix_brotli
 from sods_packages.imported.nix_brotlicffi import nix_brotlicffi
+from sods_packages.imported.nix_brotlipy import nix_brotlipy
 from sods_packages.imported.nix_brows import nix_brows
 from sods_packages.imported.nix_browser_sync import nix_browser_sync
 from sods_packages.imported.nix_browserpass import nix_browserpass
@@ -18761,11 +18771,32 @@ from sods_packages.imported.nix_notify_osd import nix_notify_osd
 from sods_packages.imported.nix_notify_push import nix_notify_push
 from sods_packages.imported.nix_notifymuch import nix_notifymuch
 from sods_packages.imported.nix_notion import nix_notion
+from sods_packages.imported.nix_notion_app_enhanced import nix_notion_app_enhanced
+from sods_packages.imported.nix_notion_electron import nix_notion_electron
 from sods_packages.imported.nix_notmuch import nix_notmuch
+from sods_packages.imported.nix_notmuch_addrlookup import nix_notmuch_addrlookup
+from sods_packages.imported.nix_notmuch_bower import nix_notmuch_bower
+from sods_packages.imported.nix_notmuch_mailmover import nix_notmuch_mailmover
+from sods_packages.imported.nix_notmuch_mutt import nix_notmuch_mutt
+from sods_packages.imported.nix_noto_fonts import nix_noto_fonts
 from sods_packages.imported.nix_noto_fonts_cjk_sans import nix_noto_fonts_cjk_sans
+from sods_packages.imported.nix_noto_fonts_cjk_serif import nix_noto_fonts_cjk_serif
+from sods_packages.imported.nix_noto_fonts_color_emoji import nix_noto_fonts_color_emoji
+from sods_packages.imported.nix_noto_fonts_emoji_blob_bin import nix_noto_fonts_emoji_blob_bin
+from sods_packages.imported.nix_noto_fonts_lgc_plus import nix_noto_fonts_lgc_plus
+from sods_packages.imported.nix_noto_fonts_monochrome_emoji import nix_noto_fonts_monochrome_emoji
+from sods_packages.imported.nix_notonoto import nix_notonoto
+from sods_packages.imported.nix_notonoto_35 import nix_notonoto_35
+from sods_packages.imported.nix_notonoto_console import nix_notonoto_console
+from sods_packages.imported.nix_notonoto_hs import nix_notonoto_hs
+from sods_packages.imported.nix_notonoto_hs_35 import nix_notonoto_hs_35
+from sods_packages.imported.nix_notonoto_hs_console import nix_notonoto_hs_console
+from sods_packages.imported.nix_nototools import nix_nototools
 from sods_packages.imported.nix_nottui import nix_nottui
 from sods_packages.imported.nix_nottui_unix import nix_nottui_unix
 from sods_packages.imported.nix_notty_community import nix_notty_community
+from sods_packages.imported.nix_notus_scanner import nix_notus_scanner
+from sods_packages.imported.nix_nova import nix_nova
 from sods_packages.imported.nix_nox import nix_nox
 from sods_packages.imported.nix_npm_lockfile_fix import nix_npm_lockfile_fix
 from sods_packages.imported.nix_npth import nix_npth
@@ -19466,6 +19497,7 @@ from sods_packages.imported.nix_protozero import nix_protozero
 from sods_packages.imported.nix_proxsuite import nix_proxsuite
 from sods_packages.imported.nix_proxy_py import nix_proxy_py
 from sods_packages.imported.nix_prrte import nix_prrte
+from sods_packages.imported.nix_psautohint import nix_psautohint
 from sods_packages.imported.nix_pslib import nix_pslib
 from sods_packages.imported.nix_psmisc import nix_psmisc
 from sods_packages.imported.nix_psmt2_frontend import nix_psmt2_frontend
@@ -20214,6 +20246,7 @@ from sods_packages.imported.nix_scitokens_cpp import nix_scitokens_cpp
 from sods_packages.imported.nix_scons import nix_scons
 from sods_packages.imported.nix_scotch import nix_scotch
 from sods_packages.imported.nix_scotty import nix_scotty
+from sods_packages.imported.nix_scour import nix_scour
 from sods_packages.imported.nix_scramp import nix_scramp
 from sods_packages.imported.nix_screen import nix_screen
 from sods_packages.imported.nix_scrypt import nix_scrypt
@@ -21465,6 +21498,7 @@ from sods_packages.imported.nix_zope_event import nix_zope_event
 from sods_packages.imported.nix_zope_interface import nix_zope_interface
 from sods_packages.imported.nix_zope_testing import nix_zope_testing
 from sods_packages.imported.nix_zopfli import nix_zopfli
+from sods_packages.imported.nix_zopfli_0_4_3 import nix_zopfli_0_4_3
 from sods_packages.imported.nix_zpaq import nix_zpaq
 from sods_packages.imported.nix_zsh import nix_zsh
 from sods_packages.imported.nix_zstandard import nix_zstandard
@@ -22355,6 +22389,7 @@ PACKAGES: Map[str, Package] = Map([
   ('HarfBuzzSharp.NativeAssets.macOS-8.3.1.3', nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_3),
   ('HarfBuzzSharp.NativeAssets.macOS-8.3.1.5', nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_5),
   ('Hash-MoreUtils', nix_Hash_MoreUtils),
+  ('Hash-Ordered', nix_Hash_Ordered),
   ('Hazzik.Qif', nix_Hazzik_Qif),
   ('Hclip', nix_Hclip),
   ('Helion.GLFW', nix_Helion_GLFW),
@@ -22555,6 +22590,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MHonArc', nix_MHonArc),
   ('MIME-Base32', nix_MIME_Base32),
   ('MIME-Charset', nix_MIME_Charset),
+  ('MIME-Types', nix_MIME_Types),
   ('MIME-tools', nix_MIME_tools),
   ('MNI-Perllib', nix_MNI_Perllib),
   ('MP3-Info', nix_MP3_Info),
@@ -22572,8 +22608,12 @@ PACKAGES: Map[str, Package] = Map([
   ('MSTest.TestFramework-3.10.4', nix_MSTest_TestFramework_3_10_4),
   ('MacBundle', nix_MacBundle),
   ('Mail-AuthenticationResults', nix_Mail_AuthenticationResults),
+  ('Mail-Box', nix_Mail_Box),
   ('Mail-DKIM', nix_Mail_DKIM),
   ('Mail-IMAPClient', nix_Mail_IMAPClient),
+  ('Mail-Maildir', nix_Mail_Maildir),
+  ('Mail-Message', nix_Mail_Message),
+  ('Mail-Transport', nix_Mail_Transport),
   ('MailHog', nix_MailHog),
   ('MailKit', nix_MailKit),
   ('MailKit-4.16.0', nix_MailKit_4_16_0),
@@ -23579,6 +23619,7 @@ PACKAGES: Map[str, Package] = Map([
   ('OVMF-inteltdx', nix_OVMF_inteltdx),
   ('OVMF-xen', nix_OVMF_xen),
   ('OVMFFull', nix_OVMFFull),
+  ('Object-Realize-Later', nix_Object_Realize_Later),
   ('ObservableCollections', nix_ObservableCollections),
   ('Octokit', nix_Octokit),
   ('Octokit-14.0.0', nix_Octokit_14_0_0),
@@ -24458,6 +24499,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Task-Weaken', nix_Task_Weaken),
   ('Template-Toolkit', nix_Template_Toolkit),
   ('Tencent.QCloud.Cos.Sdk', nix_Tencent_QCloud_Cos_Sdk),
+  ('Term-ReadLine-Gnu', nix_Term_ReadLine_Gnu),
   ('Term-Table', nix_Term_Table),
   ('TermReadKey', nix_TermReadKey),
   ('Terminal.Gui', nix_Terminal_Gui),
@@ -24595,6 +24637,7 @@ PACKAGES: Map[str, Package] = Map([
   ('UnitsNet', nix_UnitsNet),
   ('Unosquare.Swan.Lite', nix_Unosquare_Swan_Lite),
   ('UnshieldSharp', nix_UnshieldSharp),
+  ('User-Identity', nix_User_Identity),
   ('ValveKeyValue', nix_ValveKeyValue),
   ('ValveKeyValue-0.20.0.417', nix_ValveKeyValue_0_20_0_417),
   ('Vanara.Core', nix_Vanara_Core),
@@ -26717,6 +26760,7 @@ PACKAGES: Map[str, Package] = Map([
   ('brother-udev-rule-type1', nix_brother_udev_rule_type1),
   ('brotli', nix_brotli),
   ('brotlicffi', nix_brotlicffi),
+  ('brotlipy', nix_brotlipy),
   ('brows', nix_brows),
   ('browser-sync', nix_browser_sync),
   ('browserpass', nix_browserpass),
@@ -40237,11 +40281,32 @@ PACKAGES: Map[str, Package] = Map([
   ('notify_push', nix_notify_push),
   ('notifymuch', nix_notifymuch),
   ('notion', nix_notion),
+  ('notion-app-enhanced', nix_notion_app_enhanced),
+  ('notion-electron', nix_notion_electron),
   ('notmuch', nix_notmuch),
+  ('notmuch-addrlookup', nix_notmuch_addrlookup),
+  ('notmuch-bower', nix_notmuch_bower),
+  ('notmuch-mailmover', nix_notmuch_mailmover),
+  ('notmuch-mutt', nix_notmuch_mutt),
+  ('noto-fonts', nix_noto_fonts),
   ('noto-fonts-cjk-sans', nix_noto_fonts_cjk_sans),
+  ('noto-fonts-cjk-serif', nix_noto_fonts_cjk_serif),
+  ('noto-fonts-color-emoji', nix_noto_fonts_color_emoji),
+  ('noto-fonts-emoji-blob-bin', nix_noto_fonts_emoji_blob_bin),
+  ('noto-fonts-lgc-plus', nix_noto_fonts_lgc_plus),
+  ('noto-fonts-monochrome-emoji', nix_noto_fonts_monochrome_emoji),
+  ('notonoto', nix_notonoto),
+  ('notonoto-35', nix_notonoto_35),
+  ('notonoto-console', nix_notonoto_console),
+  ('notonoto-hs', nix_notonoto_hs),
+  ('notonoto-hs-35', nix_notonoto_hs_35),
+  ('notonoto-hs-console', nix_notonoto_hs_console),
+  ('nototools', nix_nototools),
   ('nottui', nix_nottui),
   ('nottui-unix', nix_nottui_unix),
   ('notty-community', nix_notty_community),
+  ('notus-scanner', nix_notus_scanner),
+  ('nova', nix_nova),
   ('nox', nix_nox),
   ('npm-lockfile-fix', nix_npm_lockfile_fix),
   ('npth', nix_npth),
@@ -40942,6 +41007,7 @@ PACKAGES: Map[str, Package] = Map([
   ('proxsuite', nix_proxsuite),
   ('proxy-py', nix_proxy_py),
   ('prrte', nix_prrte),
+  ('psautohint', nix_psautohint),
   ('pslib', nix_pslib),
   ('psmisc', nix_psmisc),
   ('psmt2-frontend', nix_psmt2_frontend),
@@ -41690,6 +41756,7 @@ PACKAGES: Map[str, Package] = Map([
   ('scons', nix_scons),
   ('scotch', nix_scotch),
   ('scotty', nix_scotty),
+  ('scour', nix_scour),
   ('scramp', nix_scramp),
   ('screen', nix_screen),
   ('scrypt', nix_scrypt),
@@ -42941,6 +43008,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zope-interface', nix_zope_interface),
   ('zope-testing', nix_zope_testing),
   ('zopfli', nix_zopfli),
+  ('zopfli-0.4.3', nix_zopfli_0_4_3),
   ('zpaq', nix_zpaq),
   ('zsh', nix_zsh),
   ('zstandard', nix_zstandard),
