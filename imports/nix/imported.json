@@ -100618,6 +100618,9 @@
     "variable": "nix_linux_manual"
   },
   "linux-pam": {
+    "aliases": [
+      "pam"
+    ],
     "attr": "linux-pam",
     "module": "nix_linux_pam",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -125091,11 +125094,134 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_palera1n"
   },
+  "paleta": {
+    "attr": "paleta",
+    "module": "nix_paleta",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paleta"
+  },
+  "palette": {
+    "attr": "palette",
+    "module": "nix_palette",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_palette"
+  },
+  "palettum": {
+    "attr": "palettum",
+    "module": "nix_palettum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_palettum"
+  },
   "palp": {
-    "attr": "dependency:/nix/store/g0p8968aj7jm5wxdicyr00cngcd7288g-palp-2.21.drv",
+    "attr": "palp",
     "module": "nix_palp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_palp"
+  },
+  "pam-honeycreds": {
+    "attr": "pam-honeycreds",
+    "module": "nix_pam_honeycreds",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_honeycreds"
+  },
+  "pam-krb5": {
+    "attr": "pam_krb5",
+    "module": "nix_pam_krb5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_krb5"
+  },
+  "pam-pgsql": {
+    "aliases": [
+      "pam_pgsql"
+    ],
+    "attr": "pam-pgsql",
+    "module": "nix_pam_pgsql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_pgsql"
+  },
+  "pam_ccreds": {
+    "attr": "pam_ccreds",
+    "module": "nix_pam_ccreds",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_ccreds"
+  },
+  "pam_dp9ik": {
+    "attr": "pam_dp9ik",
+    "module": "nix_pam_dp9ik",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_dp9ik"
+  },
+  "pam_fde_boot_pw": {
+    "attr": "pam_fde_boot_pw",
+    "module": "nix_pam_fde_boot_pw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_fde_boot_pw"
+  },
+  "pam_gnupg": {
+    "attr": "pam_gnupg",
+    "module": "nix_pam_gnupg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_gnupg"
+  },
+  "pam_ldap": {
+    "attr": "pam_ldap",
+    "module": "nix_pam_ldap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_ldap"
+  },
+  "pam_mktemp": {
+    "attr": "pam_mktemp",
+    "module": "nix_pam_mktemp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_mktemp"
+  },
+  "pam_mount": {
+    "attr": "pam_mount",
+    "module": "nix_pam_mount",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_mount"
+  },
+  "pam_mysql": {
+    "attr": "pam_mysql",
+    "module": "nix_pam_mysql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_mysql"
+  },
+  "pam_p11": {
+    "attr": "pam_p11",
+    "module": "nix_pam_p11",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_p11"
+  },
+  "pam_rssh": {
+    "attr": "pam_rssh",
+    "module": "nix_pam_rssh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_rssh"
+  },
+  "pam_rundir": {
+    "attr": "pam_rundir",
+    "module": "nix_pam_rundir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_rundir"
+  },
+  "pam_ssh_agent_auth": {
+    "attr": "pam_ssh_agent_auth",
+    "module": "nix_pam_ssh_agent_auth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_ssh_agent_auth"
+  },
+  "pam_tmpdir": {
+    "attr": "pam_tmpdir",
+    "module": "nix_pam_tmpdir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_tmpdir"
+  },
+  "pam_u2f": {
+    "attr": "pam_u2f",
+    "module": "nix_pam_u2f",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pam_u2f"
   },
   "pan-bindings": {
     "attr": "dependency:/nix/store/6yyi4yblybjrnp55q54n38ps9ky9vvii-pan-bindings-unstable-2025-06-15.drv",

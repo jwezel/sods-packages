@@ -20354,7 +20354,27 @@ from sods_packages.imported.nix_paisa import nix_paisa
 from sods_packages.imported.nix_pakcs import nix_pakcs
 from sods_packages.imported.nix_pakku import nix_pakku
 from sods_packages.imported.nix_palera1n import nix_palera1n
+from sods_packages.imported.nix_paleta import nix_paleta
+from sods_packages.imported.nix_palette import nix_palette
+from sods_packages.imported.nix_palettum import nix_palettum
 from sods_packages.imported.nix_palp import nix_palp
+from sods_packages.imported.nix_pam_honeycreds import nix_pam_honeycreds
+from sods_packages.imported.nix_pam_krb5 import nix_pam_krb5
+from sods_packages.imported.nix_pam_pgsql import nix_pam_pgsql
+from sods_packages.imported.nix_pam_ccreds import nix_pam_ccreds
+from sods_packages.imported.nix_pam_dp9ik import nix_pam_dp9ik
+from sods_packages.imported.nix_pam_fde_boot_pw import nix_pam_fde_boot_pw
+from sods_packages.imported.nix_pam_gnupg import nix_pam_gnupg
+from sods_packages.imported.nix_pam_ldap import nix_pam_ldap
+from sods_packages.imported.nix_pam_mktemp import nix_pam_mktemp
+from sods_packages.imported.nix_pam_mount import nix_pam_mount
+from sods_packages.imported.nix_pam_mysql import nix_pam_mysql
+from sods_packages.imported.nix_pam_p11 import nix_pam_p11
+from sods_packages.imported.nix_pam_rssh import nix_pam_rssh
+from sods_packages.imported.nix_pam_rundir import nix_pam_rundir
+from sods_packages.imported.nix_pam_ssh_agent_auth import nix_pam_ssh_agent_auth
+from sods_packages.imported.nix_pam_tmpdir import nix_pam_tmpdir
+from sods_packages.imported.nix_pam_u2f import nix_pam_u2f
 from sods_packages.imported.nix_pan_bindings import nix_pan_bindings
 from sods_packages.imported.nix_pandas import nix_pandas
 from sods_packages.imported.nix_pandoc import nix_pandoc
@@ -43216,7 +43236,27 @@ PACKAGES: Map[str, Package] = Map([
   ('pakcs', nix_pakcs),
   ('pakku', nix_pakku),
   ('palera1n', nix_palera1n),
+  ('paleta', nix_paleta),
+  ('palette', nix_palette),
+  ('palettum', nix_palettum),
   ('palp', nix_palp),
+  ('pam-honeycreds', nix_pam_honeycreds),
+  ('pam-krb5', nix_pam_krb5),
+  ('pam-pgsql', nix_pam_pgsql),
+  ('pam_ccreds', nix_pam_ccreds),
+  ('pam_dp9ik', nix_pam_dp9ik),
+  ('pam_fde_boot_pw', nix_pam_fde_boot_pw),
+  ('pam_gnupg', nix_pam_gnupg),
+  ('pam_ldap', nix_pam_ldap),
+  ('pam_mktemp', nix_pam_mktemp),
+  ('pam_mount', nix_pam_mount),
+  ('pam_mysql', nix_pam_mysql),
+  ('pam_p11', nix_pam_p11),
+  ('pam_rssh', nix_pam_rssh),
+  ('pam_rundir', nix_pam_rundir),
+  ('pam_ssh_agent_auth', nix_pam_ssh_agent_auth),
+  ('pam_tmpdir', nix_pam_tmpdir),
+  ('pam_u2f', nix_pam_u2f),
   ('pan-bindings', nix_pan_bindings),
   ('pandas', nix_pandas),
   ('pandoc', nix_pandoc),
