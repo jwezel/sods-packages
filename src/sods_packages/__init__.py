@@ -21322,12 +21322,35 @@ from sods_packages.imported.nix_plakar_plugin_rclone import nix_plakar_plugin_rc
 from sods_packages.imported.nix_plakar_plugin_s3 import nix_plakar_plugin_s3
 from sods_packages.imported.nix_plakar_plugin_sftp import nix_plakar_plugin_sftp
 from sods_packages.imported.nix_plakar_plugin_smb import nix_plakar_plugin_smb
+from sods_packages.imported.nix_plakar_plugin_sqlite import nix_plakar_plugin_sqlite
+from sods_packages.imported.nix_plakativ import nix_plakativ
+from sods_packages.imported.nix_plamo_translate import nix_plamo_translate
+from sods_packages.imported.nix_plan_exporter import nix_plan_exporter
+from sods_packages.imported.nix_plan9port import nix_plan9port
+from sods_packages.imported.nix_plan9port_wayland import nix_plan9port_wayland
+from sods_packages.imported.nix_planarity import nix_planarity
+from sods_packages.imported.nix_planetblupi import nix_planetblupi
+from sods_packages.imported.nix_plangothic import nix_plangothic
+from sods_packages.imported.nix_planify import nix_planify
+from sods_packages.imported.nix_plank import nix_plank
+from sods_packages.imported.nix_plann import nix_plann
+from sods_packages.imported.nix_planner import nix_planner
+from sods_packages.imported.nix_plantuml import nix_plantuml
+from sods_packages.imported.nix_plantuml_server import nix_plantuml_server
+from sods_packages.imported.nix_planus import nix_planus
 from sods_packages.imported.nix_plasma_activities import nix_plasma_activities
 from sods_packages.imported.nix_plasma_activities_stats import nix_plasma_activities_stats
+from sods_packages.imported.nix_plasma_applet_commandoutput import nix_plasma_applet_commandoutput
+from sods_packages.imported.nix_plasma_applet_qalculate import nix_plasma_applet_qalculate
+from sods_packages.imported.nix_plasma_hud import nix_plasma_hud
 from sods_packages.imported.nix_plasma_nano import nix_plasma_nano
+from sods_packages.imported.nix_plasma_overdose_kde_theme import nix_plasma_overdose_kde_theme
+from sods_packages.imported.nix_plasma_plugin_blurredwallpaper import nix_plasma_plugin_blurredwallpaper
 from sods_packages.imported.nix_plasma_wayland_protocols import nix_plasma_wayland_protocols
 from sods_packages.imported.nix_plasma_workspace import nix_plasma_workspace
 from sods_packages.imported.nix_plasma5support import nix_plasma5support
+from sods_packages.imported.nix_plasmavantage import nix_plasmavantage
+from sods_packages.imported.nix_plasmusic_toolbar import nix_plasmusic_toolbar
 from sods_packages.imported.nix_platformdirs import nix_platformdirs
 from sods_packages.imported.nix_platformio import nix_platformio
 from sods_packages.imported.nix_playerctl import nix_playerctl
@@ -22403,6 +22426,7 @@ from sods_packages.imported.nix_sdbus_networkmanager import nix_sdbus_networkman
 from sods_packages.imported.nix_sdcc import nix_sdcc
 from sods_packages.imported.nix_sdcv import nix_sdcv
 from sods_packages.imported.nix_sdf_parse import nix_sdf_parse
+from sods_packages.imported.nix_sdl_kitchensink import nix_sdl_kitchensink
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
 from sods_packages.imported.nix_sdl2_pango import nix_sdl2_pango
@@ -45052,12 +45076,35 @@ PACKAGES: Map[str, Package] = Map([
   ('plakar-plugin-s3', nix_plakar_plugin_s3),
   ('plakar-plugin-sftp', nix_plakar_plugin_sftp),
   ('plakar-plugin-smb', nix_plakar_plugin_smb),
+  ('plakar-plugin-sqlite', nix_plakar_plugin_sqlite),
+  ('plakativ', nix_plakativ),
+  ('plamo-translate', nix_plamo_translate),
+  ('plan-exporter', nix_plan_exporter),
+  ('plan9port', nix_plan9port),
+  ('plan9port-wayland', nix_plan9port_wayland),
+  ('planarity', nix_planarity),
+  ('planetblupi', nix_planetblupi),
+  ('plangothic', nix_plangothic),
+  ('planify', nix_planify),
+  ('plank', nix_plank),
+  ('plann', nix_plann),
+  ('planner', nix_planner),
+  ('plantuml', nix_plantuml),
+  ('plantuml-server', nix_plantuml_server),
+  ('planus', nix_planus),
   ('plasma-activities', nix_plasma_activities),
   ('plasma-activities-stats', nix_plasma_activities_stats),
+  ('plasma-applet-commandoutput', nix_plasma_applet_commandoutput),
+  ('plasma-applet-qalculate', nix_plasma_applet_qalculate),
+  ('plasma-hud', nix_plasma_hud),
   ('plasma-nano', nix_plasma_nano),
+  ('plasma-overdose-kde-theme', nix_plasma_overdose_kde_theme),
+  ('plasma-plugin-blurredwallpaper', nix_plasma_plugin_blurredwallpaper),
   ('plasma-wayland-protocols', nix_plasma_wayland_protocols),
   ('plasma-workspace', nix_plasma_workspace),
   ('plasma5support', nix_plasma5support),
+  ('plasmavantage', nix_plasmavantage),
+  ('plasmusic-toolbar', nix_plasmusic_toolbar),
   ('platformdirs', nix_platformdirs),
   ('platformio', nix_platformio),
   ('playerctl', nix_playerctl),
@@ -46133,6 +46180,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sdcc', nix_sdcc),
   ('sdcv', nix_sdcv),
   ('sdf_parse', nix_sdf_parse),
+  ('sdl-kitchensink', nix_sdl_kitchensink),
   ('sdl12-compat', nix_sdl12_compat),
   ('sdl2-compat', nix_sdl2_compat),
   ('sdl2-pango', nix_sdl2_pango),
