@@ -33721,6 +33721,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_boost_1_79_0"
   },
+  "boost-1.81.0": {
+    "attr": "dependency:/nix/store/9gx92px8cdzpm9iyrvadwnkqiyc92qi1-boost-1.81.0.drv",
+    "module": "nix_boost_1_81_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_boost_1_81_0"
+  },
   "boost-1.83.0": {
     "attr": "dependency:/nix/store/g80ck0124jzsspnnl5lkw9xzp4092np0-boost-1.83.0.drv",
     "module": "nix_boost_1_83_0",
@@ -33774,6 +33780,12 @@
     "module": "nix_boost_build_boost_1_79_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_boost_build_boost_1_79_0"
+  },
+  "boost-build-boost-1.81.0": {
+    "attr": "dependency:/nix/store/r0rgrjp8njh9wrj9mdfmyf48737dvs6k-boost-build-boost-1.81.0.drv",
+    "module": "nix_boost_build_boost_1_81_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_boost_build_boost_1_81_0"
   },
   "boost-build-boost-1.83.0": {
     "attr": "dependency:/nix/store/s34cf531yi97n16s9hpzmrimd29ngd79-boost-build-boost-1.83.0.drv",
@@ -132061,11 +132073,107 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pokefinder"
   },
+  "pokeget-rs": {
+    "attr": "pokeget-rs",
+    "module": "nix_pokeget_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pokeget_rs"
+  },
+  "pokego": {
+    "attr": "pokego",
+    "module": "nix_pokego",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pokego"
+  },
+  "pokemmo": {
+    "attr": "pokemmo",
+    "module": "nix_pokemmo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pokemmo"
+  },
+  "pokemon-colorscripts": {
+    "attr": "pokemon-colorscripts",
+    "module": "nix_pokemon_colorscripts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pokemon_colorscripts"
+  },
+  "pokemon-colorscripts-mac": {
+    "attr": "pokemon-colorscripts-mac",
+    "module": "nix_pokemon_colorscripts_mac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pokemon_colorscripts_mac"
+  },
+  "pokemon-cursor": {
+    "attr": "pokemon-cursor",
+    "module": "nix_pokemon_cursor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pokemon_cursor"
+  },
+  "pokemonsay": {
+    "attr": "pokemonsay",
+    "module": "nix_pokemonsay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pokemonsay"
+  },
+  "pokerth-client": {
+    "attr": "pokerth",
+    "module": "nix_pokerth_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pokerth_client"
+  },
+  "pokerth-server": {
+    "attr": "pokerth-server",
+    "module": "nix_pokerth_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pokerth_server"
+  },
+  "pokete": {
+    "attr": "pokete",
+    "module": "nix_pokete",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pokete"
+  },
+  "polar": {
+    "attr": "polar",
+    "module": "nix_polar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polar"
+  },
+  "polari": {
+    "attr": "polari",
+    "module": "nix_polari",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polari"
+  },
+  "polaris": {
+    "attr": "polaris",
+    "module": "nix_polaris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polaris"
+  },
+  "polaris-web": {
+    "attr": "polaris-web",
+    "module": "nix_polaris_web",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polaris_web"
+  },
+  "polarity": {
+    "attr": "polarity",
+    "module": "nix_polarity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polarity"
+  },
   "polars": {
     "attr": "dependency:/nix/store/c5h14h74bldir8225b9d54c64z58dx21-python3.14-polars-1.42.1.drv",
     "module": "nix_polars",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_polars"
+  },
+  "polenum": {
+    "attr": "polenum",
+    "module": "nix_polenum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polenum"
   },
   "polib": {
     "attr": "dependency:/nix/store/gqz8q5y1dfbfhb430y9pyznrimk98c27-python3.14-polib-1.2.0.drv",
@@ -132073,17 +132181,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_polib"
   },
+  "policycoreutils": {
+    "attr": "policycoreutils",
+    "module": "nix_policycoreutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_policycoreutils"
+  },
+  "policyserv": {
+    "attr": "policyserv",
+    "module": "nix_policyserv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_policyserv"
+  },
+  "policyserv-setup-bot": {
+    "attr": "policyserv-setup-bot",
+    "module": "nix_policyserv_setup_bot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_policyserv_setup_bot"
+  },
+  "poliedros": {
+    "attr": "poliedros",
+    "module": "nix_poliedros",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_poliedros"
+  },
+  "polkadot": {
+    "attr": "polkadot",
+    "module": "nix_polkadot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polkadot"
+  },
   "polkit": {
-    "attr": "dependency:/nix/store/1rp5axw5aw3gs445c01w47k65gfcrpb8-polkit-128.drv",
+    "attr": "polkit",
     "module": "nix_polkit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_polkit"
+  },
+  "polkit-gnome": {
+    "attr": "polkit_gnome",
+    "module": "nix_polkit_gnome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polkit_gnome"
   },
   "polkit-qt-1": {
     "attr": "dependency:/nix/store/jsfdz6pfqh4iszj55iaawpzjf9dsycyp-polkit-qt-1-0.201.1.drv",
     "module": "nix_polkit_qt_1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_polkit_qt_1"
+  },
+  "polkit-stdin-agent": {
+    "attr": "polkit-stdin-agent",
+    "module": "nix_polkit_stdin_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_polkit_stdin_agent"
+  },
+  "pololu-tic": {
+    "attr": "pololu-tic",
+    "module": "nix_pololu_tic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pololu_tic"
   },
   "poly2tri-c": {
     "attr": "dependency:/nix/store/482jf2qp135x7x41v9q8wcmjb451s8mx-poly2tri-c-0.1.0.drv",
@@ -134328,6 +134484,12 @@
     "module": "nix_pynng",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pynng"
+  },
+  "pynput": {
+    "attr": "dependency:/nix/store/xhr5nlpn16pz88lbaidir5zhpwcf8m17-python3.14-pynput-1.8.2.drv",
+    "module": "nix_pynput",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pynput"
   },
   "pyodbc": {
     "attr": "dependency:/nix/store/9l91yz4z4sgg4w1zjc8bb0b5lza37dzw-python3.14-pyodbc-5.3.0.drv",
@@ -138277,6 +138439,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scramp"
   },
+  "scrap-engine": {
+    "attr": "dependency:/nix/store/nqarghp80bijs1mr6llqjz4wimch4yxd-python3.14-scrap-engine-1.6.0.drv",
+    "module": "nix_scrap_engine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scrap_engine"
+  },
   "screen": {
     "attr": "dependency:/nix/store/wgxs1cbsd77zz3nxf34r6hk51qrf63xp-screen-5.0.3.drv",
     "module": "nix_screen",
@@ -138693,6 +138861,12 @@
     "module": "nix_setuptools_generate",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_setuptools_generate"
+  },
+  "setuptools-lint": {
+    "attr": "dependency:/nix/store/hhqxlavmsk5j87vwhrir50bq3mxplyss-python3.14-setuptools-lint-0.6.0.drv",
+    "module": "nix_setuptools_lint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_setuptools_lint"
   },
   "setuptools-rust": {
     "attr": "dependency:/nix/store/dpq0550ihpiznyv1lamfjvn76cv13ycz-python3.14-setuptools-rust-1.13.0.drv",
@@ -141237,6 +141411,12 @@
     "module": "nix_tecla_1_6_3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tecla_1_6_3"
+  },
+  "telepathy-glib": {
+    "attr": "dependency:/nix/store/pxr6k5zrqky716wnj77nkmw48zcn9qkp-telepathy-glib-0.24.2.drv",
+    "module": "nix_telepathy_glib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telepathy_glib"
   },
   "templ-foks": {
     "attr": "dependency:/nix/store/g1facv8xdf0awsl8ywkm5kmm4qalwvy9-templ-foks-0.3.833.drv",

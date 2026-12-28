@@ -5574,6 +5574,7 @@ from sods_packages.imported.nix_boomerang import nix_boomerang
 from sods_packages.imported.nix_boops import nix_boops
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_boost_1_79_0 import nix_boost_1_79_0
+from sods_packages.imported.nix_boost_1_81_0 import nix_boost_1_81_0
 from sods_packages.imported.nix_boost_1_83_0 import nix_boost_1_83_0
 from sods_packages.imported.nix_boost_1_86_0 import nix_boost_1_86_0
 from sods_packages.imported.nix_boost_1_87_0 import nix_boost_1_87_0
@@ -5583,6 +5584,7 @@ from sods_packages.imported.nix_boost_1_92_0 import nix_boost_1_92_0
 from sods_packages.imported.nix_boost_1_93_0 import nix_boost_1_93_0
 from sods_packages.imported.nix_boost_build import nix_boost_build
 from sods_packages.imported.nix_boost_build_boost_1_79_0 import nix_boost_build_boost_1_79_0
+from sods_packages.imported.nix_boost_build_boost_1_81_0 import nix_boost_build_boost_1_81_0
 from sods_packages.imported.nix_boost_build_boost_1_83_0 import nix_boost_build_boost_1_83_0
 from sods_packages.imported.nix_boost_build_boost_1_86_0 import nix_boost_build_boost_1_86_0
 from sods_packages.imported.nix_boost_build_boost_1_87_0 import nix_boost_build_boost_1_87_0
@@ -21493,10 +21495,34 @@ from sods_packages.imported.nix_poezio import nix_poezio
 from sods_packages.imported.nix_pointed import nix_pointed
 from sods_packages.imported.nix_poke import nix_poke
 from sods_packages.imported.nix_pokefinder import nix_pokefinder
+from sods_packages.imported.nix_pokeget_rs import nix_pokeget_rs
+from sods_packages.imported.nix_pokego import nix_pokego
+from sods_packages.imported.nix_pokemmo import nix_pokemmo
+from sods_packages.imported.nix_pokemon_colorscripts import nix_pokemon_colorscripts
+from sods_packages.imported.nix_pokemon_colorscripts_mac import nix_pokemon_colorscripts_mac
+from sods_packages.imported.nix_pokemon_cursor import nix_pokemon_cursor
+from sods_packages.imported.nix_pokemonsay import nix_pokemonsay
+from sods_packages.imported.nix_pokerth_client import nix_pokerth_client
+from sods_packages.imported.nix_pokerth_server import nix_pokerth_server
+from sods_packages.imported.nix_pokete import nix_pokete
+from sods_packages.imported.nix_polar import nix_polar
+from sods_packages.imported.nix_polari import nix_polari
+from sods_packages.imported.nix_polaris import nix_polaris
+from sods_packages.imported.nix_polaris_web import nix_polaris_web
+from sods_packages.imported.nix_polarity import nix_polarity
 from sods_packages.imported.nix_polars import nix_polars
+from sods_packages.imported.nix_polenum import nix_polenum
 from sods_packages.imported.nix_polib import nix_polib
+from sods_packages.imported.nix_policycoreutils import nix_policycoreutils
+from sods_packages.imported.nix_policyserv import nix_policyserv
+from sods_packages.imported.nix_policyserv_setup_bot import nix_policyserv_setup_bot
+from sods_packages.imported.nix_poliedros import nix_poliedros
+from sods_packages.imported.nix_polkadot import nix_polkadot
 from sods_packages.imported.nix_polkit import nix_polkit
+from sods_packages.imported.nix_polkit_gnome import nix_polkit_gnome
 from sods_packages.imported.nix_polkit_qt_1 import nix_polkit_qt_1
+from sods_packages.imported.nix_polkit_stdin_agent import nix_polkit_stdin_agent
+from sods_packages.imported.nix_pololu_tic import nix_pololu_tic
 from sods_packages.imported.nix_poly2tri_c import nix_poly2tri_c
 from sods_packages.imported.nix_polyfactory import nix_polyfactory
 from sods_packages.imported.nix_polyglot import nix_polyglot
@@ -21870,6 +21896,7 @@ from sods_packages.imported.nix_pynacl import nix_pynacl
 from sods_packages.imported.nix_pynamodb import nix_pynamodb
 from sods_packages.imported.nix_pynetbox import nix_pynetbox
 from sods_packages.imported.nix_pynng import nix_pynng
+from sods_packages.imported.nix_pynput import nix_pynput
 from sods_packages.imported.nix_pyodbc import nix_pyodbc
 from sods_packages.imported.nix_pyopengl import nix_pyopengl
 from sods_packages.imported.nix_pyopenjtalk_plus import nix_pyopenjtalk_plus
@@ -22526,6 +22553,7 @@ from sods_packages.imported.nix_scotch import nix_scotch
 from sods_packages.imported.nix_scotty import nix_scotty
 from sods_packages.imported.nix_scour import nix_scour
 from sods_packages.imported.nix_scramp import nix_scramp
+from sods_packages.imported.nix_scrap_engine import nix_scrap_engine
 from sods_packages.imported.nix_screen import nix_screen
 from sods_packages.imported.nix_scrypt import nix_scrypt
 from sods_packages.imported.nix_scrypt_0_9_4 import nix_scrypt_0_9_4
@@ -22595,6 +22623,7 @@ from sods_packages.imported.nix_setproctitle import nix_setproctitle
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_setuptools_80_10_2 import nix_setuptools_80_10_2
 from sods_packages.imported.nix_setuptools_generate import nix_setuptools_generate
+from sods_packages.imported.nix_setuptools_lint import nix_setuptools_lint
 from sods_packages.imported.nix_setuptools_rust import nix_setuptools_rust
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_setxkbmap import nix_setxkbmap
@@ -23018,6 +23047,7 @@ from sods_packages.imported.nix_teamcity_messages import nix_teamcity_messages
 from sods_packages.imported.nix_teamtype import nix_teamtype
 from sods_packages.imported.nix_tecla import nix_tecla
 from sods_packages.imported.nix_tecla_1_6_3 import nix_tecla_1_6_3
+from sods_packages.imported.nix_telepathy_glib import nix_telepathy_glib
 from sods_packages.imported.nix_templ_foks import nix_templ_foks
 from sods_packages.imported.nix_template_glib import nix_template_glib
 from sods_packages.imported.nix_template_haskell_compat_v0208 import nix_template_haskell_compat_v0208
@@ -29442,6 +29472,7 @@ PACKAGES: Map[str, Package] = Map([
   ('boops', nix_boops),
   ('boost', nix_boost),
   ('boost-1.79.0', nix_boost_1_79_0),
+  ('boost-1.81.0', nix_boost_1_81_0),
   ('boost-1.83.0', nix_boost_1_83_0),
   ('boost-1.86.0', nix_boost_1_86_0),
   ('boost-1.87.0', nix_boost_1_87_0),
@@ -29451,6 +29482,7 @@ PACKAGES: Map[str, Package] = Map([
   ('boost-1.93.0', nix_boost_1_93_0),
   ('boost-build', nix_boost_build),
   ('boost-build-boost-1.79.0', nix_boost_build_boost_1_79_0),
+  ('boost-build-boost-1.81.0', nix_boost_build_boost_1_81_0),
   ('boost-build-boost-1.83.0', nix_boost_build_boost_1_83_0),
   ('boost-build-boost-1.86.0', nix_boost_build_boost_1_86_0),
   ('boost-build-boost-1.87.0', nix_boost_build_boost_1_87_0),
@@ -45361,10 +45393,34 @@ PACKAGES: Map[str, Package] = Map([
   ('pointed', nix_pointed),
   ('poke', nix_poke),
   ('pokefinder', nix_pokefinder),
+  ('pokeget-rs', nix_pokeget_rs),
+  ('pokego', nix_pokego),
+  ('pokemmo', nix_pokemmo),
+  ('pokemon-colorscripts', nix_pokemon_colorscripts),
+  ('pokemon-colorscripts-mac', nix_pokemon_colorscripts_mac),
+  ('pokemon-cursor', nix_pokemon_cursor),
+  ('pokemonsay', nix_pokemonsay),
+  ('pokerth-client', nix_pokerth_client),
+  ('pokerth-server', nix_pokerth_server),
+  ('pokete', nix_pokete),
+  ('polar', nix_polar),
+  ('polari', nix_polari),
+  ('polaris', nix_polaris),
+  ('polaris-web', nix_polaris_web),
+  ('polarity', nix_polarity),
   ('polars', nix_polars),
+  ('polenum', nix_polenum),
   ('polib', nix_polib),
+  ('policycoreutils', nix_policycoreutils),
+  ('policyserv', nix_policyserv),
+  ('policyserv-setup-bot', nix_policyserv_setup_bot),
+  ('poliedros', nix_poliedros),
+  ('polkadot', nix_polkadot),
   ('polkit', nix_polkit),
+  ('polkit-gnome', nix_polkit_gnome),
   ('polkit-qt-1', nix_polkit_qt_1),
+  ('polkit-stdin-agent', nix_polkit_stdin_agent),
+  ('pololu-tic', nix_pololu_tic),
   ('poly2tri-c', nix_poly2tri_c),
   ('polyfactory', nix_polyfactory),
   ('polyglot', nix_polyglot),
@@ -45738,6 +45794,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pynamodb', nix_pynamodb),
   ('pynetbox', nix_pynetbox),
   ('pynng', nix_pynng),
+  ('pynput', nix_pynput),
   ('pyodbc', nix_pyodbc),
   ('pyopengl', nix_pyopengl),
   ('pyopenjtalk-plus', nix_pyopenjtalk_plus),
@@ -46394,6 +46451,7 @@ PACKAGES: Map[str, Package] = Map([
   ('scotty', nix_scotty),
   ('scour', nix_scour),
   ('scramp', nix_scramp),
+  ('scrap-engine', nix_scrap_engine),
   ('screen', nix_screen),
   ('scrypt', nix_scrypt),
   ('scrypt-0.9.4', nix_scrypt_0_9_4),
@@ -46463,6 +46521,7 @@ PACKAGES: Map[str, Package] = Map([
   ('setuptools', nix_setuptools),
   ('setuptools-80.10.2', nix_setuptools_80_10_2),
   ('setuptools-generate', nix_setuptools_generate),
+  ('setuptools-lint', nix_setuptools_lint),
   ('setuptools-rust', nix_setuptools_rust),
   ('setuptools-scm', nix_setuptools_scm),
   ('setxkbmap', nix_setxkbmap),
@@ -46886,6 +46945,7 @@ PACKAGES: Map[str, Package] = Map([
   ('teamtype', nix_teamtype),
   ('tecla', nix_tecla),
   ('tecla-1.6.3', nix_tecla_1_6_3),
+  ('telepathy-glib', nix_telepathy_glib),
   ('templ-foks', nix_templ_foks),
   ('template-glib', nix_template_glib),
   ('template-haskell-compat-v0208', nix_template_haskell_compat_v0208),
