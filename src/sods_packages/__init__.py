@@ -3956,6 +3956,7 @@ from sods_packages.imported.nix_altair_6_1_0 import nix_altair_6_1_0
 from sods_packages.imported.nix_altdns import nix_altdns
 from sods_packages.imported.nix_altermime import nix_altermime
 from sods_packages.imported.nix_alterx import nix_alterx
+from sods_packages.imported.nix_altgraph import nix_altgraph
 from sods_packages.imported.nix_althttpd import nix_althttpd
 from sods_packages.imported.nix_altserver_linux import nix_altserver_linux
 from sods_packages.imported.nix_alttab import nix_alttab
@@ -16938,6 +16939,7 @@ from sods_packages.imported.nix_macchanger import nix_macchanger
 from sods_packages.imported.nix_macchina import nix_macchina
 from sods_packages.imported.nix_macdylibbundler import nix_macdylibbundler
 from sods_packages.imported.nix_machines import nix_machines
+from sods_packages.imported.nix_macholib import nix_macholib
 from sods_packages.imported.nix_mackerel_agent import nix_mackerel_agent
 from sods_packages.imported.nix_mackup import nix_mackup
 from sods_packages.imported.nix_macopix import nix_macopix
@@ -21136,11 +21138,36 @@ from sods_packages.imported.nix_pipeweaver import nix_pipeweaver
 from sods_packages.imported.nix_pipewire import nix_pipewire
 from sods_packages.imported.nix_pipewire_control_center import nix_pipewire_control_center
 from sods_packages.imported.nix_pipeworld import nix_pipeworld
+from sods_packages.imported.nix_pipeworld_wrapped import nix_pipeworld_wrapped
+from sods_packages.imported.nix_piping_server_rust import nix_piping_server_rust
+from sods_packages.imported.nix_pipr import nix_pipr
+from sods_packages.imported.nix_pipreqs import nix_pipreqs
+from sods_packages.imported.nix_pipx import nix_pipx
 from sods_packages.imported.nix_piqi import nix_piqi
 from sods_packages.imported.nix_piqi_ocaml import nix_piqi_ocaml
+from sods_packages.imported.nix_pirate_get import nix_pirate_get
+from sods_packages.imported.nix_pirate_radio_launcher import nix_pirate_radio_launcher
+from sods_packages.imported.nix_piscope import nix_piscope
+from sods_packages.imported.nix_piskel import nix_piskel
+from sods_packages.imported.nix_pistol import nix_pistol
+from sods_packages.imported.nix_piston_cli import nix_piston_cli
+from sods_packages.imported.nix_pitch_black import nix_pitch_black
+from sods_packages.imported.nix_pitchfork import nix_pitchfork
+from sods_packages.imported.nix_pithos import nix_pithos
+from sods_packages.imported.nix_pitivi import nix_pitivi
+from sods_packages.imported.nix_pius import nix_pius
+from sods_packages.imported.nix_piv_agent import nix_piv_agent
 from sods_packages.imported.nix_pivy import nix_pivy
+from sods_packages.imported.nix_pix import nix_pix
+from sods_packages.imported.nix_pixcat import nix_pixcat
+from sods_packages.imported.nix_pixd import nix_pixd
+from sods_packages.imported.nix_pixel_code import nix_pixel_code
 from sods_packages.imported.nix_pixel_font_builder import nix_pixel_font_builder
 from sods_packages.imported.nix_pixel_font_knife import nix_pixel_font_knife
+from sods_packages.imported.nix_pixel2svg import nix_pixel2svg
+from sods_packages.imported.nix_pixelfed import nix_pixelfed
+from sods_packages.imported.nix_pixelflasher import nix_pixelflasher
+from sods_packages.imported.nix_pixelnuke import nix_pixelnuke
 from sods_packages.imported.nix_pixman import nix_pixman
 from sods_packages.imported.nix_pjsip import nix_pjsip
 from sods_packages.imported.nix_pkcs11_helper import nix_pkcs11_helper
@@ -21532,6 +21559,8 @@ from sods_packages.imported.nix_pyhamcrest import nix_pyhamcrest
 from sods_packages.imported.nix_pyhcl import nix_pyhcl
 from sods_packages.imported.nix_pyhibp import nix_pyhibp
 from sods_packages.imported.nix_pyicu import nix_pyicu
+from sods_packages.imported.nix_pyinstaller import nix_pyinstaller
+from sods_packages.imported.nix_pyinstaller_hooks_contrib import nix_pyinstaller_hooks_contrib
 from sods_packages.imported.nix_pyinstrument import nix_pyinstrument
 from sods_packages.imported.nix_pyixapi import nix_pyixapi
 from sods_packages.imported.nix_pyjwt import nix_pyjwt
@@ -27507,6 +27536,7 @@ PACKAGES: Map[str, Package] = Map([
   ('altdns', nix_altdns),
   ('altermime', nix_altermime),
   ('alterx', nix_alterx),
+  ('altgraph', nix_altgraph),
   ('althttpd', nix_althttpd),
   ('altserver-linux', nix_altserver_linux),
   ('alttab', nix_alttab),
@@ -40489,6 +40519,7 @@ PACKAGES: Map[str, Package] = Map([
   ('macchina', nix_macchina),
   ('macdylibbundler', nix_macdylibbundler),
   ('machines', nix_machines),
+  ('macholib', nix_macholib),
   ('mackerel-agent', nix_mackerel_agent),
   ('mackup', nix_mackup),
   ('macopix', nix_macopix),
@@ -44687,11 +44718,36 @@ PACKAGES: Map[str, Package] = Map([
   ('pipewire', nix_pipewire),
   ('pipewire-control-center', nix_pipewire_control_center),
   ('pipeworld', nix_pipeworld),
+  ('pipeworld-wrapped', nix_pipeworld_wrapped),
+  ('piping-server-rust', nix_piping_server_rust),
+  ('pipr', nix_pipr),
+  ('pipreqs', nix_pipreqs),
+  ('pipx', nix_pipx),
   ('piqi', nix_piqi),
   ('piqi-ocaml', nix_piqi_ocaml),
+  ('pirate-get', nix_pirate_get),
+  ('pirate-radio-launcher', nix_pirate_radio_launcher),
+  ('piscope', nix_piscope),
+  ('piskel', nix_piskel),
+  ('pistol', nix_pistol),
+  ('piston-cli', nix_piston_cli),
+  ('pitch-black', nix_pitch_black),
+  ('pitchfork', nix_pitchfork),
+  ('pithos', nix_pithos),
+  ('pitivi', nix_pitivi),
+  ('pius', nix_pius),
+  ('piv-agent', nix_piv_agent),
   ('pivy', nix_pivy),
+  ('pix', nix_pix),
+  ('pixcat', nix_pixcat),
+  ('pixd', nix_pixd),
+  ('pixel-code', nix_pixel_code),
   ('pixel-font-builder', nix_pixel_font_builder),
   ('pixel-font-knife', nix_pixel_font_knife),
+  ('pixel2svg', nix_pixel2svg),
+  ('pixelfed', nix_pixelfed),
+  ('pixelflasher', nix_pixelflasher),
+  ('pixelnuke', nix_pixelnuke),
   ('pixman', nix_pixman),
   ('pjsip', nix_pjsip),
   ('pkcs11-helper', nix_pkcs11_helper),
@@ -45083,6 +45139,8 @@ PACKAGES: Map[str, Package] = Map([
   ('pyhcl', nix_pyhcl),
   ('pyhibp', nix_pyhibp),
   ('pyicu', nix_pyicu),
+  ('pyinstaller', nix_pyinstaller),
+  ('pyinstaller-hooks-contrib', nix_pyinstaller_hooks_contrib),
   ('pyinstrument', nix_pyinstrument),
   ('pyixapi', nix_pyixapi),
   ('pyjwt', nix_pyjwt),
