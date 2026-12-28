@@ -129147,6 +129147,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_peertube"
   },
+  "peertube-viewer": {
+    "attr": "peertube-viewer",
+    "module": "nix_peertube_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_peertube_viewer"
+  },
   "peewee": {
     "attr": "dependency:/nix/store/88fcr0qaydndgijp981rawqpamhsr56h-python3.14-peewee-4.4.0.drv",
     "module": "nix_peewee",

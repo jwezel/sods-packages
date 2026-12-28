@@ -21020,6 +21020,7 @@ from sods_packages.imported.nix_peerflix_server import nix_peerflix_server
 from sods_packages.imported.nix_peergos import nix_peergos
 from sods_packages.imported.nix_peering_manager import nix_peering_manager
 from sods_packages.imported.nix_peertube import nix_peertube
+from sods_packages.imported.nix_peertube_viewer import nix_peertube_viewer
 from sods_packages.imported.nix_peewee import nix_peewee
 from sods_packages.imported.nix_pefile import nix_pefile
 from sods_packages.imported.nix_peg import nix_peg
@@ -45365,6 +45366,7 @@ PACKAGES: Map[str, Package] = Map([
   ('peergos', nix_peergos),
   ('peering-manager', nix_peering_manager),
   ('peertube', nix_peertube),
+  ('peertube-viewer', nix_peertube_viewer),
   ('peewee', nix_peewee),
   ('pefile', nix_pefile),
   ('peg', nix_peg),
