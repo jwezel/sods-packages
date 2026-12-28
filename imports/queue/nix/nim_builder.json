@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "nim_builder",
   "error": "nim_builder: missing source metadata",
+  "last_triage_at": "2026-12-28T05:48:07Z",
+  "last_triage_error": "nim_builder is a Nixpkgs-internal utility (pkgs/by-name/ni/nim_builder/package.nix) whose only source is the Nixpkgs-local file nim_builder.nim copied via dontUnpack=true buildPhase; there is no upstream tarball URL or hash to import, and the importer retry still reports missing source metadata",
   "metadata": {
     "attr": "nim_builder",
     "availableOnHost": true,
@@ -47,5 +50,5 @@
     "version": "2.2.12"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
