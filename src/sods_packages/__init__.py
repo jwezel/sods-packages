@@ -18133,6 +18133,7 @@ from sods_packages.imported.nix_nbutools import nix_nbutools
 from sods_packages.imported.nix_nbxplorer import nix_nbxplorer
 from sods_packages.imported.nix_nbytes import nix_nbytes
 from sods_packages.imported.nix_nc4nix import nix_nc4nix
+from sods_packages.imported.nix_ncalayer import nix_ncalayer
 from sods_packages.imported.nix_ncbi_vdb import nix_ncbi_vdb
 from sods_packages.imported.nix_ncdc import nix_ncdc
 from sods_packages.imported.nix_ncdns import nix_ncdns
@@ -39132,6 +39133,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nbxplorer', nix_nbxplorer),
   ('nbytes', nix_nbytes),
   ('nc4nix', nix_nc4nix),
+  ('ncalayer', nix_ncalayer),
   ('ncbi-vdb', nix_ncbi_vdb),
   ('ncdc', nix_ncdc),
   ('ncdns', nix_ncdns),

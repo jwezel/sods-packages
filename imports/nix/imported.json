@@ -111377,6 +111377,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nc4nix"
   },
+  "ncalayer": {
+    "attr": "ncalayer",
+    "module": "nix_ncalayer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ncalayer"
+  },
   "ncbi-vdb": {
     "attr": "ncbi-vdb",
     "module": "nix_ncbi_vdb",
