@@ -19497,10 +19497,31 @@ from sods_packages.imported.nix_open_english_wordnet import nix_open_english_wor
 from sods_packages.imported.nix_open_fonts import nix_open_fonts
 from sods_packages.imported.nix_open_fprintd import nix_open_fprintd
 from sods_packages.imported.nix_open_in_mpv import nix_open_in_mpv
+from sods_packages.imported.nix_open_interpreter import nix_open_interpreter
+from sods_packages.imported.nix_open_isns import nix_open_isns
+from sods_packages.imported.nix_open_pdf_sign import nix_open_pdf_sign
+from sods_packages.imported.nix_open_policy_agent import nix_open_policy_agent
 from sods_packages.imported.nix_open_relay_constructium import nix_open_relay_constructium
 from sods_packages.imported.nix_open_relay_fairfax import nix_open_relay_fairfax
 from sods_packages.imported.nix_open_relay_fairfax_hd import nix_open_relay_fairfax_hd
 from sods_packages.imported.nix_open_relay_kreative_square import nix_open_relay_kreative_square
+from sods_packages.imported.nix_open_sans import nix_open_sans
+from sods_packages.imported.nix_open_scq30 import nix_open_scq30
+from sods_packages.imported.nix_open_stage_control_headless import nix_open_stage_control_headless
+from sods_packages.imported.nix_open_terminal import nix_open_terminal
+from sods_packages.imported.nix_open_vm_tools import nix_open_vm_tools
+from sods_packages.imported.nix_open_watcom_bin import nix_open_watcom_bin
+from sods_packages.imported.nix_open_watcom_bin_unwrapped import nix_open_watcom_bin_unwrapped
+from sods_packages.imported.nix_open_watcom_v2 import nix_open_watcom_v2
+from sods_packages.imported.nix_open_watcom_v2_unwrapped import nix_open_watcom_v2_unwrapped
+from sods_packages.imported.nix_open_wbo import nix_open_wbo
+from sods_packages.imported.nix_open_web_calendar import nix_open_web_calendar
+from sods_packages.imported.nix_open_websearch import nix_open_websearch
+from sods_packages.imported.nix_open_webui import nix_open_webui
+from sods_packages.imported.nix_open5gs import nix_open5gs
+from sods_packages.imported.nix_open5gs_webui import nix_open5gs_webui
+from sods_packages.imported.nix_open62541 import nix_open62541
+from sods_packages.imported.nix_open62541pp import nix_open62541pp
 from sods_packages.imported.nix_openai import nix_openai
 from sods_packages.imported.nix_openai_whisper import nix_openai_whisper
 from sods_packages.imported.nix_openal_soft import nix_openal_soft
@@ -20307,6 +20328,7 @@ from sods_packages.imported.nix_python_olm import nix_python_olm
 from sods_packages.imported.nix_python_pam import nix_python_pam
 from sods_packages.imported.nix_python_pkcs11 import nix_python_pkcs11
 from sods_packages.imported.nix_python_poppler_qt5 import nix_python_poppler_qt5
+from sods_packages.imported.nix_python_rtmidi import nix_python_rtmidi
 from sods_packages.imported.nix_python_sbom import nix_python_sbom
 from sods_packages.imported.nix_python_slugify import nix_python_slugify
 from sods_packages.imported.nix_python_socks import nix_python_socks
@@ -41564,10 +41586,31 @@ PACKAGES: Map[str, Package] = Map([
   ('open-fonts', nix_open_fonts),
   ('open-fprintd', nix_open_fprintd),
   ('open-in-mpv', nix_open_in_mpv),
+  ('open-interpreter', nix_open_interpreter),
+  ('open-isns', nix_open_isns),
+  ('open-pdf-sign', nix_open_pdf_sign),
+  ('open-policy-agent', nix_open_policy_agent),
   ('open-relay-constructium', nix_open_relay_constructium),
   ('open-relay-fairfax', nix_open_relay_fairfax),
   ('open-relay-fairfax-hd', nix_open_relay_fairfax_hd),
   ('open-relay-kreative-square', nix_open_relay_kreative_square),
+  ('open-sans', nix_open_sans),
+  ('open-scq30', nix_open_scq30),
+  ('open-stage-control-headless', nix_open_stage_control_headless),
+  ('open-terminal', nix_open_terminal),
+  ('open-vm-tools', nix_open_vm_tools),
+  ('open-watcom-bin', nix_open_watcom_bin),
+  ('open-watcom-bin-unwrapped', nix_open_watcom_bin_unwrapped),
+  ('open-watcom-v2', nix_open_watcom_v2),
+  ('open-watcom-v2-unwrapped', nix_open_watcom_v2_unwrapped),
+  ('open-wbo', nix_open_wbo),
+  ('open-web-calendar', nix_open_web_calendar),
+  ('open-websearch', nix_open_websearch),
+  ('open-webui', nix_open_webui),
+  ('open5gs', nix_open5gs),
+  ('open5gs-webui', nix_open5gs_webui),
+  ('open62541', nix_open62541),
+  ('open62541pp', nix_open62541pp),
   ('openai', nix_openai),
   ('openai-whisper', nix_openai_whisper),
   ('openal-soft', nix_openal_soft),
@@ -42374,6 +42417,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-pam', nix_python_pam),
   ('python-pkcs11', nix_python_pkcs11),
   ('python-poppler-qt5', nix_python_poppler_qt5),
+  ('python-rtmidi', nix_python_rtmidi),
   ('python-sbom', nix_python_sbom),
   ('python-slugify', nix_python_slugify),
   ('python-socks', nix_python_socks),

@@ -119777,6 +119777,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_open_in_mpv"
   },
+  "open-interpreter": {
+    "attr": "open-interpreter",
+    "module": "nix_open_interpreter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_interpreter"
+  },
+  "open-isns": {
+    "attr": "open-isns",
+    "module": "nix_open_isns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_isns"
+  },
+  "open-pdf-sign": {
+    "attr": "open-pdf-sign",
+    "module": "nix_open_pdf_sign",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_pdf_sign"
+  },
+  "open-policy-agent": {
+    "attr": "open-policy-agent",
+    "module": "nix_open_policy_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_policy_agent"
+  },
   "open-relay-constructium": {
     "attr": "constructium",
     "module": "nix_open_relay_constructium",
@@ -119800,6 +119824,114 @@
     "module": "nix_open_relay_kreative_square",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_open_relay_kreative_square"
+  },
+  "open-sans": {
+    "attr": "open-sans",
+    "module": "nix_open_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_sans"
+  },
+  "open-scq30": {
+    "attr": "open-scq30",
+    "module": "nix_open_scq30",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_scq30"
+  },
+  "open-stage-control-headless": {
+    "attr": "open-stage-control-headless",
+    "module": "nix_open_stage_control_headless",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_stage_control_headless"
+  },
+  "open-terminal": {
+    "attr": "open-terminal",
+    "module": "nix_open_terminal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_terminal"
+  },
+  "open-vm-tools": {
+    "aliases": [
+      "open-vm-tools-headless"
+    ],
+    "attr": "open-vm-tools",
+    "module": "nix_open_vm_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_vm_tools"
+  },
+  "open-watcom-bin": {
+    "attr": "open-watcom-bin",
+    "module": "nix_open_watcom_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_watcom_bin"
+  },
+  "open-watcom-bin-unwrapped": {
+    "attr": "open-watcom-bin-unwrapped",
+    "module": "nix_open_watcom_bin_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_watcom_bin_unwrapped"
+  },
+  "open-watcom-v2": {
+    "aliases": [
+      "open-watcom-v2-full"
+    ],
+    "attr": "open-watcom-v2",
+    "module": "nix_open_watcom_v2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_watcom_v2"
+  },
+  "open-watcom-v2-unwrapped": {
+    "attr": "open-watcom-v2-unwrapped",
+    "module": "nix_open_watcom_v2_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_watcom_v2_unwrapped"
+  },
+  "open-wbo": {
+    "attr": "open-wbo",
+    "module": "nix_open_wbo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_wbo"
+  },
+  "open-web-calendar": {
+    "attr": "open-web-calendar",
+    "module": "nix_open_web_calendar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_web_calendar"
+  },
+  "open-websearch": {
+    "attr": "open-websearch",
+    "module": "nix_open_websearch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_websearch"
+  },
+  "open-webui": {
+    "attr": "open-webui",
+    "module": "nix_open_webui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open_webui"
+  },
+  "open5gs": {
+    "attr": "open5gs",
+    "module": "nix_open5gs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open5gs"
+  },
+  "open5gs-webui": {
+    "attr": "open5gs-webui",
+    "module": "nix_open5gs_webui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open5gs_webui"
+  },
+  "open62541": {
+    "attr": "open62541",
+    "module": "nix_open62541",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open62541"
+  },
+  "open62541pp": {
+    "attr": "open62541pp",
+    "module": "nix_open62541pp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_open62541pp"
   },
   "openai": {
     "attr": "dependency:/nix/store/vdlgrvg9rw6rr1gwacmml2hrbai58572-python3.14-openai-3.14.1.drv",
@@ -120342,6 +120474,9 @@
     "variable": "nix_opentelemetry_util_http"
   },
   "opentimelineio": {
+    "aliases": [
+      "open-timeline-io"
+    ],
     "attr": "dependency:/nix/store/f6lv88isbz9mm5ppqrqv11wdwyds3b4x-opentimelineio-0.18.1.drv",
     "module": "nix_opentimelineio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -124681,6 +124816,12 @@
     "module": "nix_python_poppler_qt5",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_poppler_qt5"
+  },
+  "python-rtmidi": {
+    "attr": "dependency:/nix/store/0xka65byncimymsflvjwrkdsc7kwadaq-python3.14-python-rtmidi-1.5.8.drv",
+    "module": "nix_python_rtmidi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_rtmidi"
   },
   "python-sbom": {
     "attr": "dependency:/nix/store/5w29qc2jhwqi8rlayz5gzi3846h673fl-python3.14-python-sbom-0.5.0.drv",

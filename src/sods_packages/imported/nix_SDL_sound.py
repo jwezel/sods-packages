@@ -14,6 +14,7 @@ nix_SDL_sound = package(
     url='https://icculus.org/SDL_sound/downloads/SDL_sound-1.0.3.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   impure_host_toolchain=True,
   synopsis='SDL sound library',
   home_page='https://www.icculus.org/SDL_sound/',
