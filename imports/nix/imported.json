@@ -134790,17 +134790,77 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_procyon"
   },
+  "prodigal": {
+    "attr": "prodigal",
+    "module": "nix_prodigal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prodigal"
+  },
+  "profanity": {
+    "attr": "profanity",
+    "module": "nix_profanity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_profanity"
+  },
+  "professor": {
+    "attr": "professor",
+    "module": "nix_professor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_professor"
+  },
+  "profetch": {
+    "attr": "profetch",
+    "module": "nix_profetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_profetch"
+  },
+  "profile-cleaner": {
+    "attr": "profile-cleaner",
+    "module": "nix_profile_cleaner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_profile_cleaner"
+  },
+  "profile-sync-daemon": {
+    "attr": "profile-sync-daemon",
+    "module": "nix_profile_sync_daemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_profile_sync_daemon"
+  },
+  "proftpd": {
+    "attr": "proftpd",
+    "module": "nix_proftpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proftpd"
+  },
   "profunctors": {
     "attr": "dependency:/nix/store/2dfbc0sk2fi92xcziqx1njhc63flj59g-profunctors-5.6.3.drv",
     "module": "nix_profunctors",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_profunctors"
   },
+  "proggyfonts": {
+    "attr": "proggyfonts",
+    "module": "nix_proggyfonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proggyfonts"
+  },
+  "programmer-calculator": {
+    "attr": "programmer-calculator",
+    "module": "nix_programmer_calculator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_programmer_calculator"
+  },
   "progress": {
-    "attr": "dependency:/nix/store/bdmwkq4cqnficr57xfj3qlfhpws0cpgp-ocaml5.5.2-progress-0.5.0.drv",
+    "attr": "progress",
     "module": "nix_progress",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_progress"
+  },
+  "progress-tracker": {
+    "attr": "progress-tracker",
+    "module": "nix_progress_tracker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_progress_tracker"
   },
   "progressbar33": {
     "attr": "dependency:/nix/store/px0s8s16ah1imiyiqmzfyckpmkyjrm8j-python3.14-progressbar33-2.4.drv",
@@ -134809,10 +134869,82 @@
     "variable": "nix_progressbar33"
   },
   "proj": {
-    "attr": "dependency:/nix/store/p3nmph7mrmwjs1ldhghd8jnwyf9g2cmx-proj-9.9.0.drv",
+    "attr": "proj",
     "module": "nix_proj",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_proj"
+  },
+  "proj-datumgrid": {
+    "attr": "proj-datumgrid",
+    "module": "nix_proj_datumgrid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proj_datumgrid"
+  },
+  "projclean": {
+    "attr": "projclean",
+    "module": "nix_projclean",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_projclean"
+  },
+  "project-graph": {
+    "attr": "project-graph",
+    "module": "nix_project_graph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_project_graph"
+  },
+  "project-lemonlime": {
+    "attr": "project-lemonlime",
+    "module": "nix_project_lemonlime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_project_lemonlime"
+  },
+  "projectable": {
+    "attr": "projectable",
+    "module": "nix_projectable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_projectable"
+  },
+  "projectcenter": {
+    "attr": "projectcenter",
+    "module": "nix_projectcenter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_projectcenter"
+  },
+  "projecteur": {
+    "attr": "projecteur",
+    "module": "nix_projecteur",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_projecteur"
+  },
+  "projectlibre": {
+    "attr": "projectlibre",
+    "module": "nix_projectlibre",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_projectlibre"
+  },
+  "projectm": {
+    "attr": "projectm_3",
+    "module": "nix_projectm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_projectm"
+  },
+  "projectm-sdl-cpp": {
+    "attr": "projectm-sdl-cpp",
+    "module": "nix_projectm_sdl_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_projectm_sdl_cpp"
+  },
+  "proksi": {
+    "attr": "proksi",
+    "module": "nix_proksi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proksi"
+  },
+  "prom2json": {
+    "attr": "prom2json",
+    "module": "nix_prom2json",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prom2json"
   },
   "prometheus-client": {
     "attr": "dependency:/nix/store/5iiwhs2izbcfzhd4gyxsz0sigxhfm087-python3.14-prometheus-client-0.25.0.drv",

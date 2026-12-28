@@ -21940,10 +21940,32 @@ from sods_packages.imported.nix_procodile import nix_procodile
 from sods_packages.imported.nix_procps import nix_procps
 from sods_packages.imported.nix_procs import nix_procs
 from sods_packages.imported.nix_procyon import nix_procyon
+from sods_packages.imported.nix_prodigal import nix_prodigal
+from sods_packages.imported.nix_profanity import nix_profanity
+from sods_packages.imported.nix_professor import nix_professor
+from sods_packages.imported.nix_profetch import nix_profetch
+from sods_packages.imported.nix_profile_cleaner import nix_profile_cleaner
+from sods_packages.imported.nix_profile_sync_daemon import nix_profile_sync_daemon
+from sods_packages.imported.nix_proftpd import nix_proftpd
 from sods_packages.imported.nix_profunctors import nix_profunctors
+from sods_packages.imported.nix_proggyfonts import nix_proggyfonts
+from sods_packages.imported.nix_programmer_calculator import nix_programmer_calculator
 from sods_packages.imported.nix_progress import nix_progress
+from sods_packages.imported.nix_progress_tracker import nix_progress_tracker
 from sods_packages.imported.nix_progressbar33 import nix_progressbar33
 from sods_packages.imported.nix_proj import nix_proj
+from sods_packages.imported.nix_proj_datumgrid import nix_proj_datumgrid
+from sods_packages.imported.nix_projclean import nix_projclean
+from sods_packages.imported.nix_project_graph import nix_project_graph
+from sods_packages.imported.nix_project_lemonlime import nix_project_lemonlime
+from sods_packages.imported.nix_projectable import nix_projectable
+from sods_packages.imported.nix_projectcenter import nix_projectcenter
+from sods_packages.imported.nix_projecteur import nix_projecteur
+from sods_packages.imported.nix_projectlibre import nix_projectlibre
+from sods_packages.imported.nix_projectm import nix_projectm
+from sods_packages.imported.nix_projectm_sdl_cpp import nix_projectm_sdl_cpp
+from sods_packages.imported.nix_proksi import nix_proksi
+from sods_packages.imported.nix_prom2json import nix_prom2json
 from sods_packages.imported.nix_prometheus_client import nix_prometheus_client
 from sods_packages.imported.nix_prometheus_client_1_1_2 import nix_prometheus_client_1_1_2
 from sods_packages.imported.nix_prometheus_cpp import nix_prometheus_cpp
@@ -46078,10 +46100,32 @@ PACKAGES: Map[str, Package] = Map([
   ('procps', nix_procps),
   ('procs', nix_procs),
   ('procyon', nix_procyon),
+  ('prodigal', nix_prodigal),
+  ('profanity', nix_profanity),
+  ('professor', nix_professor),
+  ('profetch', nix_profetch),
+  ('profile-cleaner', nix_profile_cleaner),
+  ('profile-sync-daemon', nix_profile_sync_daemon),
+  ('proftpd', nix_proftpd),
   ('profunctors', nix_profunctors),
+  ('proggyfonts', nix_proggyfonts),
+  ('programmer-calculator', nix_programmer_calculator),
   ('progress', nix_progress),
+  ('progress-tracker', nix_progress_tracker),
   ('progressbar33', nix_progressbar33),
   ('proj', nix_proj),
+  ('proj-datumgrid', nix_proj_datumgrid),
+  ('projclean', nix_projclean),
+  ('project-graph', nix_project_graph),
+  ('project-lemonlime', nix_project_lemonlime),
+  ('projectable', nix_projectable),
+  ('projectcenter', nix_projectcenter),
+  ('projecteur', nix_projecteur),
+  ('projectlibre', nix_projectlibre),
+  ('projectm', nix_projectm),
+  ('projectm-sdl-cpp', nix_projectm_sdl_cpp),
+  ('proksi', nix_proksi),
+  ('prom2json', nix_prom2json),
   ('prometheus-client', nix_prometheus_client),
   ('prometheus-client-1.1.2', nix_prometheus_client_1_1_2),
   ('prometheus-cpp', nix_prometheus_cpp),
