@@ -4573,6 +4573,7 @@ from sods_packages.imported.nix_base16_shell_preview import nix_base16_shell_pre
 from sods_packages.imported.nix_base16_universal_manager import nix_base16_universal_manager
 from sods_packages.imported.nix_base16384 import nix_base16384
 from sods_packages.imported.nix_base24_schemes import nix_base24_schemes
+from sods_packages.imported.nix_base32 import nix_base32
 from sods_packages.imported.nix_base45 import nix_base45
 from sods_packages.imported.nix_base58 import nix_base58
 from sods_packages.imported.nix_base64 import nix_base64
@@ -18550,10 +18551,25 @@ from sods_packages.imported.nix_nix_pin import nix_nix_pin
 from sods_packages.imported.nix_nix_playground import nix_nix_playground
 from sods_packages.imported.nix_nix_plugins import nix_nix_plugins
 from sods_packages.imported.nix_nix_prefetch import nix_nix_prefetch
+from sods_packages.imported.nix_nix_prefetch_github import nix_nix_prefetch_github
+from sods_packages.imported.nix_nix_query_tree_viewer import nix_nix_query_tree_viewer
+from sods_packages.imported.nix_nix_run import nix_nix_run
+from sods_packages.imported.nix_nix_script import nix_nix_script
+from sods_packages.imported.nix_nix_search import nix_nix_search
+from sods_packages.imported.nix_nix_search_cli import nix_nix_search_cli
+from sods_packages.imported.nix_nix_search_tv import nix_nix_search_tv
+from sods_packages.imported.nix_nix_serve import nix_nix_serve
+from sods_packages.imported.nix_nix_serve_ng import nix_nix_serve_ng
+from sods_packages.imported.nix_nix_snapshotter import nix_nix_snapshotter
 from sods_packages.imported.nix_nix_store import nix_nix_store
 from sods_packages.imported.nix_nix_store_2_34_9 import nix_nix_store_2_34_9
 from sods_packages.imported.nix_nix_store_2_35_6 import nix_nix_store_2_35_6
 from sods_packages.imported.nix_nix_store_c import nix_nix_store_c
+from sods_packages.imported.nix_nix_store_gcs_proxy import nix_nix_store_gcs_proxy
+from sods_packages.imported.nix_nix_store_veritysetup_generator import nix_nix_store_veritysetup_generator
+from sods_packages.imported.nix_nix_sweep import nix_nix_sweep
+from sods_packages.imported.nix_nix_template import nix_nix_template
+from sods_packages.imported.nix_nix_top import nix_nix_top
 from sods_packages.imported.nix_nix_util import nix_nix_util
 from sods_packages.imported.nix_nix_util_2_34_9 import nix_nix_util_2_34_9
 from sods_packages.imported.nix_nix_util_2_35_6 import nix_nix_util_2_35_6
@@ -25864,6 +25880,7 @@ PACKAGES: Map[str, Package] = Map([
   ('base16-universal-manager', nix_base16_universal_manager),
   ('base16384', nix_base16384),
   ('base24-schemes', nix_base24_schemes),
+  ('base32', nix_base32),
   ('base45', nix_base45),
   ('base58', nix_base58),
   ('base64', nix_base64),
@@ -39841,10 +39858,25 @@ PACKAGES: Map[str, Package] = Map([
   ('nix-playground', nix_nix_playground),
   ('nix-plugins', nix_nix_plugins),
   ('nix-prefetch', nix_nix_prefetch),
+  ('nix-prefetch-github', nix_nix_prefetch_github),
+  ('nix-query-tree-viewer', nix_nix_query_tree_viewer),
+  ('nix-run', nix_nix_run),
+  ('nix-script', nix_nix_script),
+  ('nix-search', nix_nix_search),
+  ('nix-search-cli', nix_nix_search_cli),
+  ('nix-search-tv', nix_nix_search_tv),
+  ('nix-serve', nix_nix_serve),
+  ('nix-serve-ng', nix_nix_serve_ng),
+  ('nix-snapshotter', nix_nix_snapshotter),
   ('nix-store', nix_nix_store),
   ('nix-store-2.34.9', nix_nix_store_2_34_9),
   ('nix-store-2.35.6', nix_nix_store_2_35_6),
   ('nix-store-c', nix_nix_store_c),
+  ('nix-store-gcs-proxy', nix_nix_store_gcs_proxy),
+  ('nix-store-veritysetup-generator', nix_nix_store_veritysetup_generator),
+  ('nix-sweep', nix_nix_sweep),
+  ('nix-template', nix_nix_template),
+  ('nix-top', nix_nix_top),
   ('nix-util', nix_nix_util),
   ('nix-util-2.34.9', nix_nix_util_2_34_9),
   ('nix-util-2.35.6', nix_nix_util_2_35_6),
