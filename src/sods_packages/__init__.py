@@ -8645,6 +8645,7 @@ from sods_packages.imported.nix_drawing import nix_drawing
 from sods_packages.imported.nix_drawio import nix_drawio
 from sods_packages.imported.nix_drawio_headless import nix_drawio_headless
 from sods_packages.imported.nix_drawpile import nix_drawpile
+from sods_packages.imported.nix_drawsvg import nix_drawsvg
 from sods_packages.imported.nix_drawterm import nix_drawterm
 from sods_packages.imported.nix_drawy import nix_drawy
 from sods_packages.imported.nix_drbd import nix_drbd
@@ -20326,12 +20327,33 @@ from sods_packages.imported.nix_packj import nix_packj
 from sods_packages.imported.nix_packsquash import nix_packsquash
 from sods_packages.imported.nix_packwiz import nix_packwiz
 from sods_packages.imported.nix_pacman import nix_pacman
+from sods_packages.imported.nix_pacman_game import nix_pacman_game
+from sods_packages.imported.nix_pacparser import nix_pacparser
+from sods_packages.imported.nix_pacproxy import nix_pacproxy
+from sods_packages.imported.nix_pacu import nix_pacu
+from sods_packages.imported.nix_pacvim import nix_pacvim
+from sods_packages.imported.nix_padbuster import nix_padbuster
+from sods_packages.imported.nix_padne import nix_padne
+from sods_packages.imported.nix_padre import nix_padre
+from sods_packages.imported.nix_padthv1 import nix_padthv1
 from sods_packages.imported.nix_paf import nix_paf
+from sods_packages.imported.nix_page import nix_page
+from sods_packages.imported.nix_pageedit import nix_pageedit
+from sods_packages.imported.nix_pagefind_extended import nix_pagefind_extended
+from sods_packages.imported.nix_pagemon import nix_pagemon
 from sods_packages.imported.nix_paginate import nix_paginate
+from sods_packages.imported.nix_paging_calculator import nix_paging_calculator
 from sods_packages.imported.nix_pagmo2 import nix_pagmo2
+from sods_packages.imported.nix_pagsuite import nix_pagsuite
 from sods_packages.imported.nix_paho_mqtt import nix_paho_mqtt
 from sods_packages.imported.nix_paho_mqtt_c import nix_paho_mqtt_c
+from sods_packages.imported.nix_paho_mqtt_cpp import nix_paho_mqtt_cpp
 from sods_packages.imported.nix_pahole import nix_pahole
+from sods_packages.imported.nix_pairdrop import nix_pairdrop
+from sods_packages.imported.nix_paisa import nix_paisa
+from sods_packages.imported.nix_pakcs import nix_pakcs
+from sods_packages.imported.nix_pakku import nix_pakku
+from sods_packages.imported.nix_palera1n import nix_palera1n
 from sods_packages.imported.nix_palp import nix_palp
 from sods_packages.imported.nix_pan_bindings import nix_pan_bindings
 from sods_packages.imported.nix_pandas import nix_pandas
@@ -20849,6 +20871,7 @@ from sods_packages.imported.nix_pygal import nix_pygal
 from sods_packages.imported.nix_pygame import nix_pygame
 from sods_packages.imported.nix_pygame_ce import nix_pygame_ce
 from sods_packages.imported.nix_pygccxml import nix_pygccxml
+from sods_packages.imported.nix_pygerber import nix_pygerber
 from sods_packages.imported.nix_pygit2 import nix_pygit2
 from sods_packages.imported.nix_pygithub import nix_pygithub
 from sods_packages.imported.nix_pygls import nix_pygls
@@ -20966,6 +20989,7 @@ from sods_packages.imported.nix_pytest_jupyter import nix_pytest_jupyter
 from sods_packages.imported.nix_pytest_lazy_fixture import nix_pytest_lazy_fixture
 from sods_packages.imported.nix_pytest_lazy_fixtures import nix_pytest_lazy_fixtures
 from sods_packages.imported.nix_pytest_localserver import nix_pytest_localserver
+from sods_packages.imported.nix_pytest_lsp import nix_pytest_lsp
 from sods_packages.imported.nix_pytest_mock import nix_pytest_mock
 from sods_packages.imported.nix_pytest_mpi import nix_pytest_mpi
 from sods_packages.imported.nix_pytest_mpl import nix_pytest_mpl
@@ -21910,6 +21934,7 @@ from sods_packages.imported.nix_svt_av1 import nix_svt_av1
 from sods_packages.imported.nix_swagger2 import nix_swagger2
 from sods_packages.imported.nix_swh_plugins import nix_swh_plugins
 from sods_packages.imported.nix_swhid_core import nix_swhid_core
+from sods_packages.imported.nix_swi_prolog import nix_swi_prolog
 from sods_packages.imported.nix_swift_argument_parser import nix_swift_argument_parser
 from sods_packages.imported.nix_swift_asn1 import nix_swift_asn1
 from sods_packages.imported.nix_swift_build import nix_swift_build
@@ -31482,6 +31507,7 @@ PACKAGES: Map[str, Package] = Map([
   ('drawio', nix_drawio),
   ('drawio-headless', nix_drawio_headless),
   ('drawpile', nix_drawpile),
+  ('drawsvg', nix_drawsvg),
   ('drawterm', nix_drawterm),
   ('drawy', nix_drawy),
   ('drbd', nix_drbd),
@@ -43163,12 +43189,33 @@ PACKAGES: Map[str, Package] = Map([
   ('packsquash', nix_packsquash),
   ('packwiz', nix_packwiz),
   ('pacman', nix_pacman),
+  ('pacman-game', nix_pacman_game),
+  ('pacparser', nix_pacparser),
+  ('pacproxy', nix_pacproxy),
+  ('pacu', nix_pacu),
+  ('pacvim', nix_pacvim),
+  ('padbuster', nix_padbuster),
+  ('padne', nix_padne),
+  ('padre', nix_padre),
+  ('padthv1', nix_padthv1),
   ('paf', nix_paf),
+  ('page', nix_page),
+  ('pageedit', nix_pageedit),
+  ('pagefind-extended', nix_pagefind_extended),
+  ('pagemon', nix_pagemon),
   ('paginate', nix_paginate),
+  ('paging-calculator', nix_paging_calculator),
   ('pagmo2', nix_pagmo2),
+  ('pagsuite', nix_pagsuite),
   ('paho-mqtt', nix_paho_mqtt),
   ('paho.mqtt.c', nix_paho_mqtt_c),
+  ('paho.mqtt.cpp', nix_paho_mqtt_cpp),
   ('pahole', nix_pahole),
+  ('pairdrop', nix_pairdrop),
+  ('paisa', nix_paisa),
+  ('pakcs', nix_pakcs),
+  ('pakku', nix_pakku),
+  ('palera1n', nix_palera1n),
   ('palp', nix_palp),
   ('pan-bindings', nix_pan_bindings),
   ('pandas', nix_pandas),
@@ -43686,6 +43733,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pygame', nix_pygame),
   ('pygame-ce', nix_pygame_ce),
   ('pygccxml', nix_pygccxml),
+  ('pygerber', nix_pygerber),
   ('pygit2', nix_pygit2),
   ('pygithub', nix_pygithub),
   ('pygls', nix_pygls),
@@ -43803,6 +43851,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pytest-lazy-fixture', nix_pytest_lazy_fixture),
   ('pytest-lazy-fixtures', nix_pytest_lazy_fixtures),
   ('pytest-localserver', nix_pytest_localserver),
+  ('pytest-lsp', nix_pytest_lsp),
   ('pytest-mock', nix_pytest_mock),
   ('pytest-mpi', nix_pytest_mpi),
   ('pytest-mpl', nix_pytest_mpl),
@@ -44747,6 +44796,7 @@ PACKAGES: Map[str, Package] = Map([
   ('swagger2', nix_swagger2),
   ('swh-plugins', nix_swh_plugins),
   ('swhid_core', nix_swhid_core),
+  ('swi-prolog', nix_swi_prolog),
   ('swift-argument-parser', nix_swift_argument_parser),
   ('swift-asn1', nix_swift_asn1),
   ('swift-build', nix_swift_build),
