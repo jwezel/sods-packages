@@ -4789,6 +4789,7 @@ from sods_packages.imported.nix_bdsync import nix_bdsync
 from sods_packages.imported.nix_bdt import nix_bdt
 from sods_packages.imported.nix_beads import nix_beads
 from sods_packages.imported.nix_beadwork import nix_beadwork
+from sods_packages.imported.nix_beaker import nix_beaker
 from sods_packages.imported.nix_beamerpresenter import nix_beamerpresenter
 from sods_packages.imported.nix_beammp_launcher import nix_beammp_launcher
 from sods_packages.imported.nix_bean_add import nix_bean_add
@@ -9323,6 +9324,7 @@ from sods_packages.imported.nix_falco import nix_falco
 from sods_packages.imported.nix_falco_plugin_container import nix_falco_plugin_container
 from sods_packages.imported.nix_falcoctl import nix_falcoctl
 from sods_packages.imported.nix_falcon import nix_falcon
+from sods_packages.imported.nix_falcon_cors import nix_falcon_cors
 from sods_packages.imported.nix_fallout_ce import nix_fallout_ce
 from sods_packages.imported.nix_fallout2_ce import nix_fallout2_ce
 from sods_packages.imported.nix_famistudio import nix_famistudio
@@ -9898,6 +9900,7 @@ from sods_packages.imported.nix_flutter_wrapped import nix_flutter_wrapped
 from sods_packages.imported.nix_flutter_discord_rpc_fork import nix_flutter_discord_rpc_fork
 from sods_packages.imported.nix_flutter_rust_bridge_codegen import nix_flutter_rust_bridge_codegen
 from sods_packages.imported.nix_flutter_volume_controller import nix_flutter_volume_controller
+from sods_packages.imported.nix_flutter_volume_controller_1_3_4 import nix_flutter_volume_controller_1_3_4
 from sods_packages.imported.nix_fluux_messenger import nix_fluux_messenger
 from sods_packages.imported.nix_fluvio_cli import nix_fluvio_cli
 from sods_packages.imported.nix_flux import nix_flux
@@ -13467,6 +13470,7 @@ from sods_packages.imported.nix_irccloud import nix_irccloud
 from sods_packages.imported.nix_ircd_hybrid import nix_ircd_hybrid
 from sods_packages.imported.nix_ircdog import nix_ircdog
 from sods_packages.imported.nix_iredis import nix_iredis
+from sods_packages.imported.nix_irisclient import nix_irisclient
 from sods_packages.imported.nix_irker import nix_irker
 from sods_packages.imported.nix_iro import nix_iro
 from sods_packages.imported.nix_irods import nix_irods
@@ -17102,16 +17106,19 @@ from sods_packages.imported.nix_media_downloader import nix_media_downloader
 from sods_packages.imported.nix_media_player_info import nix_media_player_info
 from sods_packages.imported.nix_media_kit import nix_media_kit
 from sods_packages.imported.nix_media_kit_1_1_11 import nix_media_kit_1_1_11
+from sods_packages.imported.nix_media_kit_1_1_11_3eAIaq8V import nix_media_kit_1_1_11_3eAIaq8V
 from sods_packages.imported.nix_media_kit_1_1_11_TCiQmgJf import nix_media_kit_1_1_11_TCiQmgJf
 from sods_packages.imported.nix_media_kit_1_2_0 import nix_media_kit_1_2_0
 from sods_packages.imported.nix_media_kit_1_2_2 import nix_media_kit_1_2_2
 from sods_packages.imported.nix_media_kit_1_2_6 import nix_media_kit_1_2_6
 from sods_packages.imported.nix_media_kit_libs_linux import nix_media_kit_libs_linux
 from sods_packages.imported.nix_media_kit_libs_linux_1_1_3 import nix_media_kit_libs_linux_1_1_3
+from sods_packages.imported.nix_media_kit_libs_linux_1_1_3_3eAIaq8V import nix_media_kit_libs_linux_1_1_3_3eAIaq8V
 from sods_packages.imported.nix_media_kit_libs_linux_1_2_1 import nix_media_kit_libs_linux_1_2_1
 from sods_packages.imported.nix_media_kit_libs_linux_1_2_1_LdNrSRgM import nix_media_kit_libs_linux_1_2_1_LdNrSRgM
 from sods_packages.imported.nix_media_kit_video import nix_media_kit_video
 from sods_packages.imported.nix_media_kit_video_1_2_5 import nix_media_kit_video_1_2_5
+from sods_packages.imported.nix_media_kit_video_1_2_5_3eAIaq8V import nix_media_kit_video_1_2_5_3eAIaq8V
 from sods_packages.imported.nix_mediaelch import nix_mediaelch
 from sods_packages.imported.nix_mediafire_rs import nix_mediafire_rs
 from sods_packages.imported.nix_mediagoblin import nix_mediagoblin
@@ -19402,8 +19409,30 @@ from sods_packages.imported.nix_omniorb import nix_omniorb
 from sods_packages.imported.nix_omniroute import nix_omniroute
 from sods_packages.imported.nix_omnisharp_roslyn import nix_omnisharp_roslyn
 from sods_packages.imported.nix_omnissa_horizon_client import nix_omnissa_horizon_client
+from sods_packages.imported.nix_omnix import nix_omnix
+from sods_packages.imported.nix_omnom import nix_omnom
+from sods_packages.imported.nix_omorfi import nix_omorfi
+from sods_packages.imported.nix_omp import nix_omp
+from sods_packages.imported.nix_ompl import nix_ompl
+from sods_packages.imported.nix_onagre import nix_onagre
+from sods_packages.imported.nix_onboard import nix_onboard
 from sods_packages.imported.nix_oncalendar import nix_oncalendar
+from sods_packages.imported.nix_oncall import nix_oncall
+from sods_packages.imported.nix_ondir import nix_ondir
+from sods_packages.imported.nix_one_click_backup import nix_one_click_backup
+from sods_packages.imported.nix_oneMath import nix_oneMath
+from sods_packages.imported.nix_one_gadget import nix_one_gadget
+from sods_packages.imported.nix_oneanime import nix_oneanime
+from sods_packages.imported.nix_onednn import nix_onednn
+from sods_packages.imported.nix_onedpl import nix_onedpl
+from sods_packages.imported.nix_onedrive import nix_onedrive
+from sods_packages.imported.nix_onedrivegui import nix_onedrivegui
+from sods_packages.imported.nix_onedriver import nix_onedriver
+from sods_packages.imported.nix_onefetch import nix_onefetch
+from sods_packages.imported.nix_oneko import nix_oneko
 from sods_packages.imported.nix_onenote_parser import nix_onenote_parser
+from sods_packages.imported.nix_oneshot import nix_oneshot
+from sods_packages.imported.nix_onesixtyone import nix_onesixtyone
 from sods_packages.imported.nix_onetbb import nix_onetbb
 from sods_packages.imported.nix_onetimepad import nix_onetimepad
 from sods_packages.imported.nix_oniguruma import nix_oniguruma
@@ -26774,6 +26803,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bdt', nix_bdt),
   ('beads', nix_beads),
   ('beadwork', nix_beadwork),
+  ('beaker', nix_beaker),
   ('beamerpresenter', nix_beamerpresenter),
   ('beammp-launcher', nix_beammp_launcher),
   ('bean-add', nix_bean_add),
@@ -31308,6 +31338,7 @@ PACKAGES: Map[str, Package] = Map([
   ('falco-plugin-container', nix_falco_plugin_container),
   ('falcoctl', nix_falcoctl),
   ('falcon', nix_falcon),
+  ('falcon-cors', nix_falcon_cors),
   ('fallout-ce', nix_fallout_ce),
   ('fallout2-ce', nix_fallout2_ce),
   ('famistudio', nix_famistudio),
@@ -31883,6 +31914,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flutter_discord_rpc_fork', nix_flutter_discord_rpc_fork),
   ('flutter_rust_bridge_codegen', nix_flutter_rust_bridge_codegen),
   ('flutter_volume_controller', nix_flutter_volume_controller),
+  ('flutter_volume_controller-1.3.4', nix_flutter_volume_controller_1_3_4),
   ('fluux-messenger', nix_fluux_messenger),
   ('fluvio-cli', nix_fluvio_cli),
   ('flux', nix_flux),
@@ -35452,6 +35484,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ircd-hybrid', nix_ircd_hybrid),
   ('ircdog', nix_ircdog),
   ('iredis', nix_iredis),
+  ('irisclient', nix_irisclient),
   ('irker', nix_irker),
   ('iro', nix_iro),
   ('irods', nix_irods),
@@ -39087,16 +39120,19 @@ PACKAGES: Map[str, Package] = Map([
   ('media-player-info', nix_media_player_info),
   ('media_kit', nix_media_kit),
   ('media_kit-1.1.11', nix_media_kit_1_1_11),
+  ('media_kit-1.1.11-3eAIaq8V', nix_media_kit_1_1_11_3eAIaq8V),
   ('media_kit-1.1.11-TCiQmgJf', nix_media_kit_1_1_11_TCiQmgJf),
   ('media_kit-1.2.0', nix_media_kit_1_2_0),
   ('media_kit-1.2.2', nix_media_kit_1_2_2),
   ('media_kit-1.2.6', nix_media_kit_1_2_6),
   ('media_kit_libs_linux', nix_media_kit_libs_linux),
   ('media_kit_libs_linux-1.1.3', nix_media_kit_libs_linux_1_1_3),
+  ('media_kit_libs_linux-1.1.3-3eAIaq8V', nix_media_kit_libs_linux_1_1_3_3eAIaq8V),
   ('media_kit_libs_linux-1.2.1', nix_media_kit_libs_linux_1_2_1),
   ('media_kit_libs_linux-1.2.1-LdNrSRgM', nix_media_kit_libs_linux_1_2_1_LdNrSRgM),
   ('media_kit_video', nix_media_kit_video),
   ('media_kit_video-1.2.5', nix_media_kit_video_1_2_5),
+  ('media_kit_video-1.2.5-3eAIaq8V', nix_media_kit_video_1_2_5_3eAIaq8V),
   ('mediaelch', nix_mediaelch),
   ('mediafire_rs', nix_mediafire_rs),
   ('mediagoblin', nix_mediagoblin),
@@ -41387,8 +41423,30 @@ PACKAGES: Map[str, Package] = Map([
   ('omniroute', nix_omniroute),
   ('omnisharp-roslyn', nix_omnisharp_roslyn),
   ('omnissa-horizon-client', nix_omnissa_horizon_client),
+  ('omnix', nix_omnix),
+  ('omnom', nix_omnom),
+  ('omorfi', nix_omorfi),
+  ('omp', nix_omp),
+  ('ompl', nix_ompl),
+  ('onagre', nix_onagre),
+  ('onboard', nix_onboard),
   ('oncalendar', nix_oncalendar),
+  ('oncall', nix_oncall),
+  ('ondir', nix_ondir),
+  ('one-click-backup', nix_one_click_backup),
+  ('oneMath', nix_oneMath),
+  ('one_gadget', nix_one_gadget),
+  ('oneanime', nix_oneanime),
+  ('onednn', nix_onednn),
+  ('onedpl', nix_onedpl),
+  ('onedrive', nix_onedrive),
+  ('onedrivegui', nix_onedrivegui),
+  ('onedriver', nix_onedriver),
+  ('onefetch', nix_onefetch),
+  ('oneko', nix_oneko),
   ('onenote_parser', nix_onenote_parser),
+  ('oneshot', nix_oneshot),
+  ('onesixtyone', nix_onesixtyone),
   ('onetbb', nix_onetbb),
   ('onetimepad', nix_onetimepad),
   ('oniguruma', nix_oniguruma),
