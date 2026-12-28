@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_libxcb import nix_libxcb
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
 
 nix_libxcb_wm = package(
   name='libxcb-wm',
@@ -24,6 +27,9 @@ nix_libxcb_wm = package(
     nix_gnum4,
     nix_libxcb,
     nix_xorgproto,
+    nix_libxau,
+    nix_libxdmcp,
+    nix_libxcb_util,
   ),
   impure_host_toolchain=True,
   synopsis='XCB client and window-manager helpers for ICCCM & EWMH.',

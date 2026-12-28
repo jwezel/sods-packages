@@ -4,11 +4,15 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods.pkgs import bzip2
 from sods.pkgs import zlib
 from sods_packages.imported.nix_xtrans import nix_xtrans
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng import nix_libpng
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_brotli import nix_brotli
 
 nix_libxfont_2 = package(
   name='libxfont_2',
@@ -23,11 +27,15 @@ nix_libxfont_2 = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev'),
   inputs=(
+    bzip2,
     zlib,
     nix_xtrans,
     nix_freetype,
     nix_libfontenc,
     nix_xorgproto,
+    nix_libpng,
+    nix_libpng_apng,
+    nix_brotli,
   ),
   impure_host_toolchain=True,
   synopsis='X font handling library for server & utilities',

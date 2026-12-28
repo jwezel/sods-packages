@@ -9,6 +9,11 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
+from sods_packages.imported.nix_util_linux_minimal import nix_util_linux_minimal
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_libice import nix_libice
 
 nix_xauth = package(
   name='xauth',
@@ -27,6 +32,11 @@ nix_xauth = package(
     nix_libxau,
     nix_libxmu,
     nix_xorgproto,
+    nix_libxcb,
+    nix_libxdmcp,
+    nix_util_linux_minimal,
+    nix_libsm,
+    nix_libice,
   ),
   impure_host_toolchain=True,
   synopsis='X authority file utility',

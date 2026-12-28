@@ -8,6 +8,9 @@ from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
 
 nix_libglvnd = package(
   name='libglvnd',
@@ -27,6 +30,9 @@ nix_libglvnd = package(
     nix_libx11,
     nix_xorgproto,
     nix_python3,
+    nix_libxau,
+    nix_libxcb,
+    nix_libxdmcp,
   ),
   impure_host_toolchain=True,
   synopsis='GL Vendor-Neutral Dispatch library',

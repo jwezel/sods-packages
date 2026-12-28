@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libxcb import nix_libxcb
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
 
 nix_libxcb_render_util = package(
   name='libxcb-render-util',
@@ -22,6 +24,8 @@ nix_libxcb_render_util = package(
   inputs=(
     nix_libxcb,
     nix_xorgproto,
+    nix_libxau,
+    nix_libxdmcp,
   ),
   impure_host_toolchain=True,
   synopsis='XCB convenience functions for the Render extension',

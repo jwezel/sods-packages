@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
 from sods_packages.imported.nix_xcb_proto import nix_xcb_proto
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_libpthread_stubs import nix_libpthread_stubs
 from sods_packages.imported.nix_python3 import nix_python3
@@ -25,6 +26,7 @@ nix_libxcb = package(
   inputs=(
     nix_libxdmcp,
     nix_xcb_proto,
+    nix_xorgproto,
     nix_libxau,
     nix_libpthread_stubs,
     nix_python3,

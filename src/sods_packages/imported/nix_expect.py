@@ -10,7 +10,7 @@ from sods.pkgs import bash
 from sods_packages.imported.nix_tcl import nix_tcl
 
 _CONFIGURE = Shell(Text(r'''set -- --with-tcl="$(printf '%s\n' "${SODS_INPUTS:-}" | sed -n 's/^tcl=//p' | head -n 1)/lib"
-./configure --prefix="$out" "$@"'''))
+./configure --prefix="$out" --exec-prefix="$out" "$@"'''))
 
 nix_expect = package(
   name='expect',

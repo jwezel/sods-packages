@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
 
 nix_libxext = package(
   name='libxext',
@@ -24,6 +26,8 @@ nix_libxext = package(
     nix_libx11,
     nix_libxau,
     nix_xorgproto,
+    nix_libxcb,
+    nix_libxdmcp,
   ),
   impure_host_toolchain=True,
   synopsis='Xlib-based library for common extensions to the X11 protocol',

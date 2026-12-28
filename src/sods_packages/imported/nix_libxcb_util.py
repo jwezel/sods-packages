@@ -5,6 +5,9 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_libxcb_util = package(
   name='libxcb-util',
@@ -20,6 +23,9 @@ nix_libxcb_util = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_libxcb,
+    nix_libxau,
+    nix_libxdmcp,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='XCB utility libraries',

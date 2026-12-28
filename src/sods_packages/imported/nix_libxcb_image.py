@@ -8,6 +8,8 @@ from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_libxcb import nix_libxcb
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
 
 nix_libxcb_image = package(
   name='libxcb-image',
@@ -26,6 +28,8 @@ nix_libxcb_image = package(
     nix_libxcb,
     nix_xorgproto,
     nix_libxcb_util,
+    nix_libxau,
+    nix_libxdmcp,
   ),
   impure_host_toolchain=True,
   synopsis="XCB port of Xlib's XImage and XShmImage functions.",

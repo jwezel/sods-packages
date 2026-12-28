@@ -4,8 +4,13 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_libice import nix_libice
 from sods_packages.imported.nix_libsm import nix_libsm
 from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
+from sods_packages.imported.nix_util_linux_minimal import nix_util_linux_minimal
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_libxt = package(
@@ -21,8 +26,13 @@ nix_libxt = package(
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'devdoc'),
   inputs=(
+    nix_libice,
     nix_libsm,
     nix_libx11,
+    nix_libxau,
+    nix_libxcb,
+    nix_libxdmcp,
+    nix_util_linux_minimal,
     nix_xorgproto,
   ),
   impure_host_toolchain=True,

@@ -8305,6 +8305,7 @@ from sods_packages.imported.nix_drat_trim import nix_drat_trim
 from sods_packages.imported.nix_draupnir import nix_draupnir
 from sods_packages.imported.nix_drawing import nix_drawing
 from sods_packages.imported.nix_drawio import nix_drawio
+from sods_packages.imported.nix_drawio_headless import nix_drawio_headless
 from sods_packages.imported.nix_drawpile import nix_drawpile
 from sods_packages.imported.nix_drawterm import nix_drawterm
 from sods_packages.imported.nix_drawy import nix_drawy
@@ -29477,6 +29478,7 @@ PACKAGES: Map[str, Package] = Map([
   ('draupnir', nix_draupnir),
   ('drawing', nix_drawing),
   ('drawio', nix_drawio),
+  ('drawio-headless', nix_drawio_headless),
   ('drawpile', nix_drawpile),
   ('drawterm', nix_drawterm),
   ('drawy', nix_drawy),
