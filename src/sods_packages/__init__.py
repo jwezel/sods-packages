@@ -19793,6 +19793,7 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
 from sods_packages.imported.nix_ocaml5_5_2_fpath import nix_ocaml5_5_2_fpath
 from sods_packages.imported.nix_ocaml5_5_2_jsonm import nix_ocaml5_5_2_jsonm
+from sods_packages.imported.nix_ocaml5_5_2_lablgtk import nix_ocaml5_5_2_lablgtk
 from sods_packages.imported.nix_ocaml5_5_2_lem import nix_ocaml5_5_2_lem
 from sods_packages.imported.nix_ocaml5_5_2_mlgmpidl import nix_ocaml5_5_2_mlgmpidl
 from sods_packages.imported.nix_ocaml5_5_2_mtime import nix_ocaml5_5_2_mtime
@@ -22063,11 +22064,28 @@ from sods_packages.imported.nix_prometheus_snowflake_exporter import nix_prometh
 from sods_packages.imported.nix_prometheus_solaredge_exporter import nix_prometheus_solaredge_exporter
 from sods_packages.imported.nix_prometheus_speedtest_exporter import nix_prometheus_speedtest_exporter
 from sods_packages.imported.nix_prometheus_storagebox_exporter import nix_prometheus_storagebox_exporter
+from sods_packages.imported.nix_prometheus_tibber_exporter import nix_prometheus_tibber_exporter
+from sods_packages.imported.nix_prometheus_xmpp_alerts import nix_prometheus_xmpp_alerts
+from sods_packages.imported.nix_prometheus_xray_exporter import nix_prometheus_xray_exporter
 from sods_packages.imported.nix_prometheus_pve_exporter import nix_prometheus_pve_exporter
+from sods_packages.imported.nix_promexplorer import nix_promexplorer
 from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
+from sods_packages.imported.nix_promptfoo import nix_promptfoo
+from sods_packages.imported.nix_promql_cli import nix_promql_cli
+from sods_packages.imported.nix_promscale import nix_promscale
+from sods_packages.imported.nix_prooftree import nix_prooftree
 from sods_packages.imported.nix_proot import nix_proot
 from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_properdocs import nix_properdocs
 from sods_packages.imported.nix_properties_cpp import nix_properties_cpp
+from sods_packages.imported.nix_prose import nix_prose
+from sods_packages.imported.nix_proselint import nix_proselint
+from sods_packages.imported.nix_prosody import nix_prosody
+from sods_packages.imported.nix_prospector import nix_prospector
+from sods_packages.imported.nix_protege import nix_protege
+from sods_packages.imported.nix_protege_distribution import nix_protege_distribution
+from sods_packages.imported.nix_proteus import nix_proteus
+from sods_packages.imported.nix_proto import nix_proto
 from sods_packages.imported.nix_proto_plus import nix_proto_plus
 from sods_packages.imported.nix_protobuf import nix_protobuf
 from sods_packages.imported.nix_protobuf_21_12 import nix_protobuf_21_12
@@ -23355,6 +23373,7 @@ from sods_packages.imported.nix_systemd import nix_systemd
 from sods_packages.imported.nix_systemd_minimal import nix_systemd_minimal
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_systemd_python import nix_systemd_python
+from sods_packages.imported.nix_systemd_exporter import nix_systemd_exporter
 from sods_packages.imported.nix_systemtap import nix_systemtap
 from sods_packages.imported.nix_t1utils import nix_t1utils
 from sods_packages.imported.nix_tablib import nix_tablib
@@ -23367,6 +23386,7 @@ from sods_packages.imported.nix_taglib_0_3_10 import nix_taglib_0_3_10
 from sods_packages.imported.nix_taglib_2_2_1 import nix_taglib_2_2_1
 from sods_packages.imported.nix_taglib_extras import nix_taglib_extras
 from sods_packages.imported.nix_tagsoup import nix_tagsoup
+from sods_packages.imported.nix_tailscale_exporter import nix_tailscale_exporter
 from sods_packages.imported.nix_tailwindcss_3 import nix_tailwindcss_3
 from sods_packages.imported.nix_tailwindcss_4 import nix_tailwindcss_4
 from sods_packages.imported.nix_taktuk import nix_taktuk
@@ -23712,6 +23732,7 @@ from sods_packages.imported.nix_umockdev import nix_umockdev
 from sods_packages.imported.nix_umpire import nix_umpire
 from sods_packages.imported.nix_unagi_chan import nix_unagi_chan
 from sods_packages.imported.nix_unbound import nix_unbound
+from sods_packages.imported.nix_unbound_exporter import nix_unbound_exporter
 from sods_packages.imported.nix_unbounded_delays import nix_unbounded_delays
 from sods_packages.imported.nix_uncertainties import nix_uncertainties
 from sods_packages.imported.nix_uncompresspy import nix_uncompresspy
@@ -23809,6 +23830,7 @@ from sods_packages.imported.nix_uvicorn import nix_uvicorn
 from sods_packages.imported.nix_uvloop import nix_uvloop
 from sods_packages.imported.nix_uvwasi import nix_uvwasi
 from sods_packages.imported.nix_uwsgi import nix_uwsgi
+from sods_packages.imported.nix_v2ray_exporter import nix_v2ray_exporter
 from sods_packages.imported.nix_v4l_utils import nix_v4l_utils
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_valgrind import nix_valgrind
@@ -23968,6 +23990,7 @@ from sods_packages.imported.nix_wine_wow64 import nix_wine_wow64
 from sods_packages.imported.nix_wingpanel import nix_wingpanel
 from sods_packages.imported.nix_wingpanel_indicator_sound import nix_wingpanel_indicator_sound
 from sods_packages.imported.nix_wire import nix_wire
+from sods_packages.imported.nix_wireguard_exporter import nix_wireguard_exporter
 from sods_packages.imported.nix_wireless_tools import nix_wireless_tools
 from sods_packages.imported.nix_wireplumber import nix_wireplumber
 from sods_packages.imported.nix_wireshark_cli import nix_wireshark_cli
@@ -24222,6 +24245,7 @@ from sods_packages.imported.nix_zeroconf import nix_zeroconf
 from sods_packages.imported.nix_zeromq import nix_zeromq
 from sods_packages.imported.nix_zfp import nix_zfp
 from sods_packages.imported.nix_zfs import nix_zfs
+from sods_packages.imported.nix_zfs_exporter import nix_zfs_exporter
 from sods_packages.imported.nix_zict import nix_zict
 from sods_packages.imported.nix_zig import nix_zig
 from sods_packages.imported.nix_zig_0_14_1 import nix_zig_0_14_1
@@ -44059,6 +44083,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml5.5.2-fmt', nix_ocaml5_5_2_fmt),
   ('ocaml5.5.2-fpath', nix_ocaml5_5_2_fpath),
   ('ocaml5.5.2-jsonm', nix_ocaml5_5_2_jsonm),
+  ('ocaml5.5.2-lablgtk', nix_ocaml5_5_2_lablgtk),
   ('ocaml5.5.2-lem', nix_ocaml5_5_2_lem),
   ('ocaml5.5.2-mlgmpidl', nix_ocaml5_5_2_mlgmpidl),
   ('ocaml5.5.2-mtime', nix_ocaml5_5_2_mtime),
@@ -46329,11 +46354,28 @@ PACKAGES: Map[str, Package] = Map([
   ('prometheus-solaredge-exporter', nix_prometheus_solaredge_exporter),
   ('prometheus-speedtest-exporter', nix_prometheus_speedtest_exporter),
   ('prometheus-storagebox-exporter', nix_prometheus_storagebox_exporter),
+  ('prometheus-tibber-exporter', nix_prometheus_tibber_exporter),
+  ('prometheus-xmpp-alerts', nix_prometheus_xmpp_alerts),
+  ('prometheus-xray-exporter', nix_prometheus_xray_exporter),
   ('prometheus_pve_exporter', nix_prometheus_pve_exporter),
+  ('promexplorer', nix_promexplorer),
   ('prompt-toolkit', nix_prompt_toolkit),
+  ('promptfoo', nix_promptfoo),
+  ('promql-cli', nix_promql_cli),
+  ('promscale', nix_promscale),
+  ('prooftree', nix_prooftree),
   ('proot', nix_proot),
   ('propcache', nix_propcache),
+  ('properdocs', nix_properdocs),
   ('properties-cpp', nix_properties_cpp),
+  ('prose', nix_prose),
+  ('proselint', nix_proselint),
+  ('prosody', nix_prosody),
+  ('prospector', nix_prospector),
+  ('protege', nix_protege),
+  ('protege-distribution', nix_protege_distribution),
+  ('proteus', nix_proteus),
+  ('proto', nix_proto),
   ('proto-plus', nix_proto_plus),
   ('protobuf', nix_protobuf),
   ('protobuf-21.12', nix_protobuf_21_12),
@@ -47621,6 +47663,7 @@ PACKAGES: Map[str, Package] = Map([
   ('systemd-minimal', nix_systemd_minimal),
   ('systemd-minimal-libs', nix_systemd_minimal_libs),
   ('systemd-python', nix_systemd_python),
+  ('systemd_exporter', nix_systemd_exporter),
   ('systemtap', nix_systemtap),
   ('t1utils', nix_t1utils),
   ('tablib', nix_tablib),
@@ -47633,6 +47676,7 @@ PACKAGES: Map[str, Package] = Map([
   ('taglib-2.2.1', nix_taglib_2_2_1),
   ('taglib-extras', nix_taglib_extras),
   ('tagsoup', nix_tagsoup),
+  ('tailscale-exporter', nix_tailscale_exporter),
   ('tailwindcss_3', nix_tailwindcss_3),
   ('tailwindcss_4', nix_tailwindcss_4),
   ('taktuk', nix_taktuk),
@@ -47978,6 +48022,7 @@ PACKAGES: Map[str, Package] = Map([
   ('umpire', nix_umpire),
   ('unagi-chan', nix_unagi_chan),
   ('unbound', nix_unbound),
+  ('unbound_exporter', nix_unbound_exporter),
   ('unbounded-delays', nix_unbounded_delays),
   ('uncertainties', nix_uncertainties),
   ('uncompresspy', nix_uncompresspy),
@@ -48075,6 +48120,7 @@ PACKAGES: Map[str, Package] = Map([
   ('uvloop', nix_uvloop),
   ('uvwasi', nix_uvwasi),
   ('uwsgi', nix_uwsgi),
+  ('v2ray-exporter', nix_v2ray_exporter),
   ('v4l-utils', nix_v4l_utils),
   ('vala', nix_vala),
   ('valgrind', nix_valgrind),
@@ -48234,6 +48280,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wingpanel', nix_wingpanel),
   ('wingpanel-indicator-sound', nix_wingpanel_indicator_sound),
   ('wire', nix_wire),
+  ('wireguard-exporter', nix_wireguard_exporter),
   ('wireless-tools', nix_wireless_tools),
   ('wireplumber', nix_wireplumber),
   ('wireshark-cli', nix_wireshark_cli),
@@ -48488,6 +48535,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zeromq', nix_zeromq),
   ('zfp', nix_zfp),
   ('zfs', nix_zfs),
+  ('zfs_exporter', nix_zfs_exporter),
   ('zict', nix_zict),
   ('zig', nix_zig),
   ('zig-0.14.1', nix_zig_0_14_1),
