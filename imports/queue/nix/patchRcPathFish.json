@@ -1,0 +1,51 @@
+{
+  "attr": "patchRcPathFish",
+  "error": "patch-rc-path-fish: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "patch-rc-path-fish",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/b3dhjp8rrwj2d6fi6khpsay486jc4hig-patch-rc-path-fish.drv": {
+        "attr": "patch-rc-path-fish",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Setup-hook to inject source-time PATH prefix to a Fish script",
+        "doCheck": false,
+        "drvPath": "/nix/store/b3dhjp8rrwj2d6fi6khpsay486jc4hig-patch-rc-path-fish.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "patch-rc-path-fish",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "patch-rc-path-fish",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Setup-hook to inject source-time PATH prefix to a Fish script",
+    "doCheck": false,
+    "drvPath": "/nix/store/b3dhjp8rrwj2d6fi6khpsay486jc4hig-patch-rc-path-fish.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "patch-rc-path-fish",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "patch-rc-path-fish",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

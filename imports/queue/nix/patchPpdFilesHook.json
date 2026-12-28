@@ -1,0 +1,51 @@
+{
+  "attr": "patchPpdFilesHook",
+  "error": "patch-ppd-files: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "patch-ppd-files",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/11vpz0c7wbww8z0nxjgq53kf1h0kf2j2-patch-ppd-files.drv": {
+        "attr": "patch-ppd-files",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Setup hook to patch executable paths in ppd files",
+        "doCheck": false,
+        "drvPath": "/nix/store/11vpz0c7wbww8z0nxjgq53kf1h0kf2j2-patch-ppd-files.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "patch-ppd-files",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "patch-ppd-files",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Setup hook to patch executable paths in ppd files",
+    "doCheck": false,
+    "drvPath": "/nix/store/11vpz0c7wbww8z0nxjgq53kf1h0kf2j2-patch-ppd-files.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "patch-ppd-files",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "patch-ppd-files",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

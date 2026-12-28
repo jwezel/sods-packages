@@ -98,9 +98,13 @@ from sods_packages.imported.nix_Argu import nix_Argu
 from sods_packages.imported.nix_Array_Diff import nix_Array_Diff
 from sods_packages.imported.nix_Artalk_Xmpp import nix_Artalk_Xmpp
 from sods_packages.imported.nix_AsmResolver import nix_AsmResolver
+from sods_packages.imported.nix_AsmResolver_6_0_0_beta_1 import nix_AsmResolver_6_0_0_beta_1
 from sods_packages.imported.nix_AsmResolver_DotNet import nix_AsmResolver_DotNet
+from sods_packages.imported.nix_AsmResolver_DotNet_6_0_0_beta_1 import nix_AsmResolver_DotNet_6_0_0_beta_1
 from sods_packages.imported.nix_AsmResolver_PE import nix_AsmResolver_PE
+from sods_packages.imported.nix_AsmResolver_PE_6_0_0_beta_1 import nix_AsmResolver_PE_6_0_0_beta_1
 from sods_packages.imported.nix_AsmResolver_PE_File import nix_AsmResolver_PE_File
+from sods_packages.imported.nix_AsmResolver_PE_File_6_0_0_beta_1 import nix_AsmResolver_PE_File_6_0_0_beta_1
 from sods_packages.imported.nix_AssetRipper_CIL import nix_AssetRipper_CIL
 from sods_packages.imported.nix_AssetRipper_Checksum import nix_AssetRipper_Checksum
 from sods_packages.imported.nix_AssetRipper_Conversions_Crunch import nix_AssetRipper_Conversions_Crunch
@@ -13800,6 +13804,7 @@ from sods_packages.imported.nix_jabcode_reader import nix_jabcode_reader
 from sods_packages.imported.nix_jabcode_writer import nix_jabcode_writer
 from sods_packages.imported.nix_jabref import nix_jabref
 from sods_packages.imported.nix_jacinda import nix_jacinda
+from sods_packages.imported.nix_jack_client import nix_jack_client
 from sods_packages.imported.nix_jack_example_tools import nix_jack_example_tools
 from sods_packages.imported.nix_jack_link import nix_jack_link
 from sods_packages.imported.nix_jack_passthrough import nix_jack_passthrough
@@ -20550,12 +20555,25 @@ from sods_packages.imported.nix_passphrase2pgp import nix_passphrase2pgp
 from sods_packages.imported.nix_passt import nix_passt
 from sods_packages.imported.nix_passwdqc import nix_passwdqc
 from sods_packages.imported.nix_password_store import nix_password_store
+from sods_packages.imported.nix_past_time import nix_past_time
 from sods_packages.imported.nix_paste import nix_paste
+from sods_packages.imported.nix_pastebinit import nix_pastebinit
 from sods_packages.imported.nix_pastel import nix_pastel
+from sods_packages.imported.nix_pasystray import nix_pasystray
+from sods_packages.imported.nix_pat import nix_pat
+from sods_packages.imported.nix_patatt import nix_patatt
 from sods_packages.imported.nix_patch_ng import nix_patch_ng
+from sods_packages.imported.nix_patch_package import nix_patch_package
+from sods_packages.imported.nix_patch2pr import nix_patch2pr
+from sods_packages.imported.nix_patchance import nix_patchance
+from sods_packages.imported.nix_patchcil import nix_patchcil
 from sods_packages.imported.nix_patchelf import nix_patchelf
 from sods_packages.imported.nix_patchelf_0_19_2_unstable_2026_10_20 import nix_patchelf_0_19_2_unstable_2026_10_20
+from sods_packages.imported.nix_patcher9x import nix_patcher9x
 from sods_packages.imported.nix_patchrom import nix_patchrom
+from sods_packages.imported.nix_patchutils import nix_patchutils
+from sods_packages.imported.nix_patchy import nix_patchy
+from sods_packages.imported.nix_patdiff import nix_patdiff
 from sods_packages.imported.nix_path import nix_path
 from sods_packages.imported.nix_path_0_9_6 import nix_path_0_9_6
 from sods_packages.imported.nix_path_io import nix_path_io
@@ -21647,6 +21665,7 @@ from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
 from sods_packages.imported.nix_rustc_demangle import nix_rustc_demangle
 from sods_packages.imported.nix_rustfmt import nix_rustfmt
 from sods_packages.imported.nix_rustworkx import nix_rustworkx
+from sods_packages.imported.nix_rusty_path_of_building import nix_rusty_path_of_building
 from sods_packages.imported.nix_rutabaga_gfx import nix_rutabaga_gfx
 from sods_packages.imported.nix_rvar import nix_rvar
 from sods_packages.imported.nix_rygel import nix_rygel
@@ -23116,9 +23135,13 @@ PACKAGES: Map[str, Package] = Map([
   ('Array-Diff', nix_Array_Diff),
   ('Artalk.Xmpp', nix_Artalk_Xmpp),
   ('AsmResolver', nix_AsmResolver),
+  ('AsmResolver-6.0.0-beta.1', nix_AsmResolver_6_0_0_beta_1),
   ('AsmResolver.DotNet', nix_AsmResolver_DotNet),
+  ('AsmResolver.DotNet-6.0.0-beta.1', nix_AsmResolver_DotNet_6_0_0_beta_1),
   ('AsmResolver.PE', nix_AsmResolver_PE),
+  ('AsmResolver.PE-6.0.0-beta.1', nix_AsmResolver_PE_6_0_0_beta_1),
   ('AsmResolver.PE.File', nix_AsmResolver_PE_File),
+  ('AsmResolver.PE.File-6.0.0-beta.1', nix_AsmResolver_PE_File_6_0_0_beta_1),
   ('AssetRipper.CIL', nix_AssetRipper_CIL),
   ('AssetRipper.Checksum', nix_AssetRipper_Checksum),
   ('AssetRipper.Conversions.Crunch', nix_AssetRipper_Conversions_Crunch),
@@ -36818,6 +36841,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jabcode-writer', nix_jabcode_writer),
   ('jabref', nix_jabref),
   ('jacinda', nix_jacinda),
+  ('jack-client', nix_jack_client),
   ('jack-example-tools', nix_jack_example_tools),
   ('jack-link', nix_jack_link),
   ('jack-passthrough', nix_jack_passthrough),
@@ -43568,12 +43592,25 @@ PACKAGES: Map[str, Package] = Map([
   ('passt', nix_passt),
   ('passwdqc', nix_passwdqc),
   ('password-store', nix_password_store),
+  ('past-time', nix_past_time),
   ('paste', nix_paste),
+  ('pastebinit', nix_pastebinit),
   ('pastel', nix_pastel),
+  ('pasystray', nix_pasystray),
+  ('pat', nix_pat),
+  ('patatt', nix_patatt),
   ('patch-ng', nix_patch_ng),
+  ('patch-package', nix_patch_package),
+  ('patch2pr', nix_patch2pr),
+  ('patchance', nix_patchance),
+  ('patchcil', nix_patchcil),
   ('patchelf', nix_patchelf),
   ('patchelf-0.19.2-unstable-2026-10-20', nix_patchelf_0_19_2_unstable_2026_10_20),
+  ('patcher9x', nix_patcher9x),
   ('patchrom', nix_patchrom),
+  ('patchutils', nix_patchutils),
+  ('patchy', nix_patchy),
+  ('patdiff', nix_patdiff),
   ('path', nix_path),
   ('path-0.9.6', nix_path_0_9_6),
   ('path-io', nix_path_io),
@@ -44665,6 +44702,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rustc-demangle', nix_rustc_demangle),
   ('rustfmt', nix_rustfmt),
   ('rustworkx', nix_rustworkx),
+  ('rusty-path-of-building', nix_rusty_path_of_building),
   ('rutabaga_gfx', nix_rutabaga_gfx),
   ('rvar', nix_rvar),
   ('rygel', nix_rygel),

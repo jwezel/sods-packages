@@ -1,0 +1,51 @@
+{
+  "attr": "patchRcPathPosix",
+  "error": "patch-rc-path-posix: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "patch-rc-path-posix",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/zsb8igdzcn171aca0knbmhr0fxrlf84f-patch-rc-path-posix.drv": {
+        "attr": "patch-rc-path-posix",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Setup-hook to inject source-time PATH prefix to a POSIX shell script",
+        "doCheck": false,
+        "drvPath": "/nix/store/zsb8igdzcn171aca0knbmhr0fxrlf84f-patch-rc-path-posix.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "patch-rc-path-posix",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "patch-rc-path-posix",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Setup-hook to inject source-time PATH prefix to a POSIX shell script",
+    "doCheck": false,
+    "drvPath": "/nix/store/zsb8igdzcn171aca0knbmhr0fxrlf84f-patch-rc-path-posix.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "patch-rc-path-posix",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "patch-rc-path-posix",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

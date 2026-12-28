@@ -1,0 +1,51 @@
+{
+  "attr": "patchRcPathCsh",
+  "error": "patch-rc-path-csh: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "patch-rc-path-csh",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/4ryligffs26ivb494ldwska5zxilvzvx-patch-rc-path-csh.drv": {
+        "attr": "patch-rc-path-csh",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Setup-hook to inject source-time PATH prefix to a Csh script",
+        "doCheck": false,
+        "drvPath": "/nix/store/4ryligffs26ivb494ldwska5zxilvzvx-patch-rc-path-csh.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "patch-rc-path-csh",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "patch-rc-path-csh",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Setup-hook to inject source-time PATH prefix to a Csh script",
+    "doCheck": false,
+    "drvPath": "/nix/store/4ryligffs26ivb494ldwska5zxilvzvx-patch-rc-path-csh.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "patch-rc-path-csh",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "patch-rc-path-csh",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}
