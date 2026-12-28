@@ -20701,10 +20701,31 @@ from sods_packages.imported.nix_pdfstudio2021 import nix_pdfstudio2021
 from sods_packages.imported.nix_pdfstudio2022 import nix_pdfstudio2022
 from sods_packages.imported.nix_pdfstudio2023 import nix_pdfstudio2023
 from sods_packages.imported.nix_pdfstudio2024 import nix_pdfstudio2024
+from sods_packages.imported.nix_pdfstudioviewer import nix_pdfstudioviewer
+from sods_packages.imported.nix_pdftag import nix_pdftag
+from sods_packages.imported.nix_pdftitle import nix_pdftitle
 from sods_packages.imported.nix_pdftk import nix_pdftk
+from sods_packages.imported.nix_pdftoipe import nix_pdftoipe
+from sods_packages.imported.nix_pdftowrite import nix_pdftowrite
+from sods_packages.imported.nix_pdftricks import nix_pdftricks
+from sods_packages.imported.nix_pdi import nix_pdi
+from sods_packages.imported.nix_pdisk import nix_pdisk
+from sods_packages.imported.nix_pdk import nix_pdk
+from sods_packages.imported.nix_pdm import nix_pdm
 from sods_packages.imported.nix_pdm_backend import nix_pdm_backend
+from sods_packages.imported.nix_pdns import nix_pdns
+from sods_packages.imported.nix_pdns_recursor import nix_pdns_recursor
+from sods_packages.imported.nix_pdnsd import nix_pdnsd
+from sods_packages.imported.nix_pdnsgrep import nix_pdnsgrep
+from sods_packages.imported.nix_pdpmake import nix_pdpmake
+from sods_packages.imported.nix_pdqsort import nix_pdqsort
 from sods_packages.imported.nix_pds import nix_pds
 from sods_packages.imported.nix_pdsadmin import nix_pdsadmin
+from sods_packages.imported.nix_pdsh import nix_pdsh
+from sods_packages.imported.nix_pdudaemon import nix_pdudaemon
+from sods_packages.imported.nix_pe_bear import nix_pe_bear
+from sods_packages.imported.nix_pe_parse import nix_pe_parse
+from sods_packages.imported.nix_peaclock import nix_peaclock
 from sods_packages.imported.nix_pebble import nix_pebble
 from sods_packages.imported.nix_pecu import nix_pecu
 from sods_packages.imported.nix_peewee import nix_peewee
@@ -22411,6 +22432,7 @@ from sods_packages.imported.nix_timezone_series import nix_timezone_series
 from sods_packages.imported.nix_timidity import nix_timidity
 from sods_packages.imported.nix_tiny_proxy import nix_tiny_proxy
 from sods_packages.imported.nix_tiny_httpd import nix_tiny_httpd
+from sods_packages.imported.nix_tinycdb import nix_tinycdb
 from sods_packages.imported.nix_tinycmmc import nix_tinycmmc
 from sods_packages.imported.nix_tinycss2 import nix_tinycss2
 from sods_packages.imported.nix_tinygltf import nix_tinygltf
@@ -23124,6 +23146,7 @@ from sods_packages.imported.nix_zope_testing import nix_zope_testing
 from sods_packages.imported.nix_zopfli import nix_zopfli
 from sods_packages.imported.nix_zopfli_0_4_3 import nix_zopfli_0_4_3
 from sods_packages.imported.nix_zpaq import nix_zpaq
+from sods_packages.imported.nix_zpp import nix_zpp
 from sods_packages.imported.nix_zsh import nix_zsh
 from sods_packages.imported.nix_zstandard import nix_zstandard
 from sods_packages.imported.nix_zug import nix_zug
@@ -43835,10 +43858,31 @@ PACKAGES: Map[str, Package] = Map([
   ('pdfstudio2022', nix_pdfstudio2022),
   ('pdfstudio2023', nix_pdfstudio2023),
   ('pdfstudio2024', nix_pdfstudio2024),
+  ('pdfstudioviewer', nix_pdfstudioviewer),
+  ('pdftag', nix_pdftag),
+  ('pdftitle', nix_pdftitle),
   ('pdftk', nix_pdftk),
+  ('pdftoipe', nix_pdftoipe),
+  ('pdftowrite', nix_pdftowrite),
+  ('pdftricks', nix_pdftricks),
+  ('pdi', nix_pdi),
+  ('pdisk', nix_pdisk),
+  ('pdk', nix_pdk),
+  ('pdm', nix_pdm),
   ('pdm-backend', nix_pdm_backend),
+  ('pdns', nix_pdns),
+  ('pdns-recursor', nix_pdns_recursor),
+  ('pdnsd', nix_pdnsd),
+  ('pdnsgrep', nix_pdnsgrep),
+  ('pdpmake', nix_pdpmake),
+  ('pdqsort', nix_pdqsort),
   ('pds', nix_pds),
   ('pdsadmin', nix_pdsadmin),
+  ('pdsh', nix_pdsh),
+  ('pdudaemon', nix_pdudaemon),
+  ('pe-bear', nix_pe_bear),
+  ('pe-parse', nix_pe_parse),
+  ('peaclock', nix_peaclock),
   ('pebble', nix_pebble),
   ('pecu', nix_pecu),
   ('peewee', nix_peewee),
@@ -45545,6 +45589,7 @@ PACKAGES: Map[str, Package] = Map([
   ('timidity', nix_timidity),
   ('tiny-proxy', nix_tiny_proxy),
   ('tiny_httpd', nix_tiny_httpd),
+  ('tinycdb', nix_tinycdb),
   ('tinycmmc', nix_tinycmmc),
   ('tinycss2', nix_tinycss2),
   ('tinygltf', nix_tinygltf),
@@ -46258,6 +46303,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zopfli', nix_zopfli),
   ('zopfli-0.4.3', nix_zopfli_0_4_3),
   ('zpaq', nix_zpaq),
+  ('zpp', nix_zpp),
   ('zsh', nix_zsh),
   ('zstandard', nix_zstandard),
   ('zug', nix_zug),

@@ -39438,6 +39438,9 @@
     "variable": "nix_cie_middleware_linux"
   },
   "ciel": {
+    "aliases": [
+      "pdk-ciel"
+    ],
     "attr": "ciel",
     "module": "nix_ciel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -127215,11 +127218,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pdfstudio2024"
   },
+  "pdfstudioviewer": {
+    "attr": "pdfstudioviewer",
+    "module": "nix_pdfstudioviewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfstudioviewer"
+  },
+  "pdftag": {
+    "attr": "pdftag",
+    "module": "nix_pdftag",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdftag"
+  },
+  "pdftitle": {
+    "attr": "pdftitle",
+    "module": "nix_pdftitle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdftitle"
+  },
   "pdftk": {
-    "attr": "dependency:/nix/store/z8ir2wn0sg8228y0n5wdiy4mhal8rd2g-pdftk-3.3.3.drv",
+    "attr": "pdftk",
     "module": "nix_pdftk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pdftk"
+  },
+  "pdftoipe": {
+    "attr": "pdftoipe",
+    "module": "nix_pdftoipe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdftoipe"
+  },
+  "pdftowrite": {
+    "attr": "pdftowrite",
+    "module": "nix_pdftowrite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdftowrite"
+  },
+  "pdftricks": {
+    "attr": "pdftricks",
+    "module": "nix_pdftricks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdftricks"
+  },
+  "pdi": {
+    "attr": "pdi",
+    "module": "nix_pdi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdi"
+  },
+  "pdisk": {
+    "attr": "pdisk",
+    "module": "nix_pdisk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdisk"
+  },
+  "pdk": {
+    "attr": "pdk",
+    "module": "nix_pdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdk"
+  },
+  "pdm": {
+    "attr": "pdm",
+    "module": "nix_pdm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdm"
   },
   "pdm-backend": {
     "attr": "dependency:/nix/store/hl82f97s1pwmydjid5qh1lwgl0nwm90l-python3.14-pdm-backend-2.4.9.drv",
@@ -127227,17 +127290,89 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pdm_backend"
   },
+  "pdns": {
+    "attr": "pdns",
+    "module": "nix_pdns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdns"
+  },
+  "pdns-recursor": {
+    "attr": "pdns-recursor",
+    "module": "nix_pdns_recursor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdns_recursor"
+  },
+  "pdnsd": {
+    "attr": "pdnsd",
+    "module": "nix_pdnsd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdnsd"
+  },
+  "pdnsgrep": {
+    "attr": "pdnsgrep",
+    "module": "nix_pdnsgrep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdnsgrep"
+  },
+  "pdpmake": {
+    "attr": "pdpmake",
+    "module": "nix_pdpmake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdpmake"
+  },
+  "pdqsort": {
+    "attr": "pdqsort",
+    "module": "nix_pdqsort",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdqsort"
+  },
   "pds": {
+    "aliases": [
+      "pds"
+    ],
     "attr": "bluesky-pds",
     "module": "nix_pds",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pds"
   },
   "pdsadmin": {
+    "aliases": [
+      "pdsadmin"
+    ],
     "attr": "bluesky-pdsadmin",
     "module": "nix_pdsadmin",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pdsadmin"
+  },
+  "pdsh": {
+    "attr": "pdsh",
+    "module": "nix_pdsh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdsh"
+  },
+  "pdudaemon": {
+    "attr": "pdudaemon",
+    "module": "nix_pdudaemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdudaemon"
+  },
+  "pe-bear": {
+    "attr": "pe-bear",
+    "module": "nix_pe_bear",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pe_bear"
+  },
+  "pe-parse": {
+    "attr": "pe-parse",
+    "module": "nix_pe_parse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pe_parse"
+  },
+  "peaclock": {
+    "attr": "peaclock",
+    "module": "nix_peaclock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_peaclock"
   },
   "pebble": {
     "attr": "dependency:/nix/store/iv70nghnhackd8zmq8nm8f136xim1jij-python3.14-pebble-5.2.1.drv",
@@ -137506,6 +137641,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tiny_httpd"
   },
+  "tinycdb": {
+    "attr": "dependency:/nix/store/jwx1fc2hgr653a4l5mgfssn2pdcsjzv5-tinycdb-0.81.drv",
+    "module": "nix_tinycdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tinycdb"
+  },
   "tinycmmc": {
     "attr": "dependency:/nix/store/ykbjknapr5x5f0r2y8a4vln82zf37bjy-tinycmmc-0.1.0-unstable-2025-07-21.drv",
     "module": "nix_tinycmmc",
@@ -141806,6 +141947,12 @@
     "module": "nix_zpaq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zpaq"
+  },
+  "zpp": {
+    "attr": "dependency:/nix/store/bmmmpqmsa4599h9wa91bgljz1ipxzw5y-python3.14-zpp-1.1.1.drv",
+    "module": "nix_zpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zpp"
   },
   "zsh": {
     "attr": "dependency:/nix/store/ra7yw4vb4dh637bpnslkqyd91r4bhjzk-zsh-5.9.2.drv",
