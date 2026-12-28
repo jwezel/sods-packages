@@ -8324,6 +8324,7 @@ from sods_packages.imported.nix_django_ninja import nix_django_ninja
 from sods_packages.imported.nix_django_oauth_toolkit import nix_django_oauth_toolkit
 from sods_packages.imported.nix_django_pgware import nix_django_pgware
 from sods_packages.imported.nix_django_polymorphic import nix_django_polymorphic
+from sods_packages.imported.nix_django_postgresql_netfields import nix_django_postgresql_netfields
 from sods_packages.imported.nix_django_prometheus import nix_django_prometheus
 from sods_packages.imported.nix_django_redis import nix_django_redis
 from sods_packages.imported.nix_django_rest_auth import nix_django_rest_auth
@@ -20727,14 +20728,35 @@ from sods_packages.imported.nix_pdudaemon import nix_pdudaemon
 from sods_packages.imported.nix_pe_bear import nix_pe_bear
 from sods_packages.imported.nix_pe_parse import nix_pe_parse
 from sods_packages.imported.nix_peaclock import nix_peaclock
+from sods_packages.imported.nix_peacock import nix_peacock
+from sods_packages.imported.nix_peakperf import nix_peakperf
+from sods_packages.imported.nix_pear_desktop import nix_pear_desktop
+from sods_packages.imported.nix_peazip import nix_peazip
 from sods_packages.imported.nix_pebble import nix_pebble
+from sods_packages.imported.nix_pecita import nix_pecita
+from sods_packages.imported.nix_peco import nix_peco
 from sods_packages.imported.nix_pecu import nix_pecu
+from sods_packages.imported.nix_pedantix import nix_pedantix
+from sods_packages.imported.nix_peek import nix_peek
+from sods_packages.imported.nix_peep import nix_peep
+from sods_packages.imported.nix_peerflix_server import nix_peerflix_server
+from sods_packages.imported.nix_peergos import nix_peergos
+from sods_packages.imported.nix_peering_manager import nix_peering_manager
+from sods_packages.imported.nix_peertube import nix_peertube
 from sods_packages.imported.nix_peewee import nix_peewee
 from sods_packages.imported.nix_pefile import nix_pefile
 from sods_packages.imported.nix_peg import nix_peg
+from sods_packages.imported.nix_pegasus_frontend import nix_pegasus_frontend
 from sods_packages.imported.nix_pegtl import nix_pegtl
+from sods_packages.imported.nix_peirates import nix_peirates
+from sods_packages.imported.nix_pekwm import nix_pekwm
+from sods_packages.imported.nix_pelican_panel import nix_pelican_panel
+from sods_packages.imported.nix_pelican_wings import nix_pelican_wings
 from sods_packages.imported.nix_pem import nix_pem
+from sods_packages.imported.nix_pencil import nix_pencil
+from sods_packages.imported.nix_pencil2d import nix_pencil2d
 from sods_packages.imported.nix_pendulum import nix_pendulum
+from sods_packages.imported.nix_penelope import nix_penelope
 from sods_packages.imported.nix_penlight import nix_penlight
 from sods_packages.imported.nix_pep440 import nix_pep440
 from sods_packages.imported.nix_pep517 import nix_pep517
@@ -21172,6 +21194,7 @@ from sods_packages.imported.nix_pyhcl import nix_pyhcl
 from sods_packages.imported.nix_pyhibp import nix_pyhibp
 from sods_packages.imported.nix_pyicu import nix_pyicu
 from sods_packages.imported.nix_pyinstrument import nix_pyinstrument
+from sods_packages.imported.nix_pyixapi import nix_pyixapi
 from sods_packages.imported.nix_pyjwt import nix_pyjwt
 from sods_packages.imported.nix_pykcs11 import nix_pykcs11
 from sods_packages.imported.nix_pykeepass import nix_pykeepass
@@ -21195,6 +21218,7 @@ from sods_packages.imported.nix_pymupdf_fonts import nix_pymupdf_fonts
 from sods_packages.imported.nix_pymysql import nix_pymysql
 from sods_packages.imported.nix_pynacl import nix_pynacl
 from sods_packages.imported.nix_pynamodb import nix_pynamodb
+from sods_packages.imported.nix_pynetbox import nix_pynetbox
 from sods_packages.imported.nix_pynng import nix_pynng
 from sods_packages.imported.nix_pyodbc import nix_pyodbc
 from sods_packages.imported.nix_pyopengl import nix_pyopengl
@@ -31482,6 +31506,7 @@ PACKAGES: Map[str, Package] = Map([
   ('django-oauth-toolkit', nix_django_oauth_toolkit),
   ('django-pgware', nix_django_pgware),
   ('django-polymorphic', nix_django_polymorphic),
+  ('django-postgresql-netfields', nix_django_postgresql_netfields),
   ('django-prometheus', nix_django_prometheus),
   ('django-redis', nix_django_redis),
   ('django-rest-auth', nix_django_rest_auth),
@@ -43885,14 +43910,35 @@ PACKAGES: Map[str, Package] = Map([
   ('pe-bear', nix_pe_bear),
   ('pe-parse', nix_pe_parse),
   ('peaclock', nix_peaclock),
+  ('peacock', nix_peacock),
+  ('peakperf', nix_peakperf),
+  ('pear-desktop', nix_pear_desktop),
+  ('peazip', nix_peazip),
   ('pebble', nix_pebble),
+  ('pecita', nix_pecita),
+  ('peco', nix_peco),
   ('pecu', nix_pecu),
+  ('pedantix', nix_pedantix),
+  ('peek', nix_peek),
+  ('peep', nix_peep),
+  ('peerflix-server', nix_peerflix_server),
+  ('peergos', nix_peergos),
+  ('peering-manager', nix_peering_manager),
+  ('peertube', nix_peertube),
   ('peewee', nix_peewee),
   ('pefile', nix_pefile),
   ('peg', nix_peg),
+  ('pegasus-frontend', nix_pegasus_frontend),
   ('pegtl', nix_pegtl),
+  ('peirates', nix_peirates),
+  ('pekwm', nix_pekwm),
+  ('pelican-panel', nix_pelican_panel),
+  ('pelican-wings', nix_pelican_wings),
   ('pem', nix_pem),
+  ('pencil', nix_pencil),
+  ('pencil2d', nix_pencil2d),
   ('pendulum', nix_pendulum),
+  ('penelope', nix_penelope),
   ('penlight', nix_penlight),
   ('pep440', nix_pep440),
   ('pep517', nix_pep517),
@@ -44330,6 +44376,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyhibp', nix_pyhibp),
   ('pyicu', nix_pyicu),
   ('pyinstrument', nix_pyinstrument),
+  ('pyixapi', nix_pyixapi),
   ('pyjwt', nix_pyjwt),
   ('pykcs11', nix_pykcs11),
   ('pykeepass', nix_pykeepass),
@@ -44353,6 +44400,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pymysql', nix_pymysql),
   ('pynacl', nix_pynacl),
   ('pynamodb', nix_pynamodb),
+  ('pynetbox', nix_pynetbox),
   ('pynng', nix_pynng),
   ('pyodbc', nix_pyodbc),
   ('pyopengl', nix_pyopengl),
