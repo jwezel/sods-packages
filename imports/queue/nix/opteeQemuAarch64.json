@@ -1,7 +1,10 @@
 {
+  "attempts": 1,
   "attr": "opteeQemuAarch64",
   "error": "nix eval failed for opteeQemuAarch64: unpacking 'github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6' into the Git cache...\nerror:\n       \u2026 while evaluating attribute 'buildSystem'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:626:7:\n          625|       license = license;\n          626|       buildSystem = buildSystem;\n             |       ^\n          627|       packageKind = packageKind;\n\n       \u2026 while evaluating a branch condition\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:589:9:\n          588|       buildSystem =\n          589|         if baseBuildSystem == \"gnu\" && separateBuildDirectory\n             |         ^\n          590|         then \"gnu-out-of-tree\"\n\n       (stack trace truncated; use '--show-trace' to show the full, detailed trace)\n\n       error: attribute 'x86_64' missing\n       at /nix/store/5q9z4gxizaxcifgzyvg7nzccqi2chxm5-source/pkgs/misc/optee-os/default.nix:34:9:\n           33|       taTarget =\n           34|         {\n             |         ^\n           35|           \"arm\" = \"ta_arm32\";",
+  "last_triage_at": "2026-12-28T20:03:55Z",
+  "last_triage_error": "opteeQemuAarch64 is aarch64-linux-only (OP-TEE vexpress firmware); not available on the x86_64 import host. Fixed eval-package.nix to short-circuit unavailable platforms instead of forcing platform-specific derivations, so the importer now classifies it unsupported-platform.",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "unsupported-platform"
 }
