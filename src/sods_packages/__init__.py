@@ -18732,10 +18732,34 @@ from sods_packages.imported.nix_normcap import nix_normcap
 from sods_packages.imported.nix_norminette import nix_norminette
 from sods_packages.imported.nix_norwester import nix_norwester
 from sods_packages.imported.nix_nose2pytest import nix_nose2pytest
+from sods_packages.imported.nix_noseyparker import nix_noseyparker
+from sods_packages.imported.nix_noson import nix_noson
+from sods_packages.imported.nix_nosql_booster import nix_nosql_booster
+from sods_packages.imported.nix_nosql_workbench import nix_nosql_workbench
+from sods_packages.imported.nix_nosqli import nix_nosqli
+from sods_packages.imported.nix_nostr_rs_relay import nix_nostr_rs_relay
+from sods_packages.imported.nix_nostui import nix_nostui
+from sods_packages.imported.nix_nota import nix_nota
+from sods_packages.imported.nix_notable import nix_notable
+from sods_packages.imported.nix_notation import nix_notation
+from sods_packages.imported.nix_notcurses import nix_notcurses
 from sods_packages.imported.nix_notebook import nix_notebook
 from sods_packages.imported.nix_notebook_shim import nix_notebook_shim
+from sods_packages.imported.nix_notejot import nix_notejot
+from sods_packages.imported.nix_notemap import nix_notemap
+from sods_packages.imported.nix_notepad_next import nix_notepad_next
+from sods_packages.imported.nix_notes import nix_notes
+from sods_packages.imported.nix_noteshrink import nix_noteshrink
+from sods_packages.imported.nix_notesnook import nix_notesnook
 from sods_packages.imported.nix_nothunks import nix_nothunks
+from sods_packages.imported.nix_noti import nix_noti
+from sods_packages.imported.nix_notify import nix_notify
+from sods_packages.imported.nix_notify_client import nix_notify_client
+from sods_packages.imported.nix_notify_desktop import nix_notify_desktop
+from sods_packages.imported.nix_notify_osd import nix_notify_osd
 from sods_packages.imported.nix_notify_push import nix_notify_push
+from sods_packages.imported.nix_notifymuch import nix_notifymuch
+from sods_packages.imported.nix_notion import nix_notion
 from sods_packages.imported.nix_notmuch import nix_notmuch
 from sods_packages.imported.nix_noto_fonts_cjk_sans import nix_noto_fonts_cjk_sans
 from sods_packages.imported.nix_nottui import nix_nottui
@@ -19761,6 +19785,7 @@ from sods_packages.imported.nix_qqc2_breeze_style import nix_qqc2_breeze_style
 from sods_packages.imported.nix_qqc2_desktop_style import nix_qqc2_desktop_style
 from sods_packages.imported.nix_qqwing import nix_qqwing
 from sods_packages.imported.nix_qrcode import nix_qrcode
+from sods_packages.imported.nix_qrcodegen import nix_qrcodegen
 from sods_packages.imported.nix_qrencode import nix_qrencode
 from sods_packages.imported.nix_qrtr import nix_qrtr
 from sods_packages.imported.nix_qrupdate import nix_qrupdate
@@ -21056,6 +21081,7 @@ from sods_packages.imported.nix_vector_instances import nix_vector_instances
 from sods_packages.imported.nix_vector_space import nix_vector_space
 from sods_packages.imported.nix_vector_stream import nix_vector_stream
 from sods_packages.imported.nix_vector_th_unbox import nix_vector_th_unbox
+from sods_packages.imported.nix_vectorscan import nix_vectorscan
 from sods_packages.imported.nix_vega_datasets import nix_vega_datasets
 from sods_packages.imported.nix_venus_protocol import nix_venus_protocol
 from sods_packages.imported.nix_verboselogs import nix_verboselogs
@@ -40181,10 +40207,34 @@ PACKAGES: Map[str, Package] = Map([
   ('norminette', nix_norminette),
   ('norwester', nix_norwester),
   ('nose2pytest', nix_nose2pytest),
+  ('noseyparker', nix_noseyparker),
+  ('noson', nix_noson),
+  ('nosql-booster', nix_nosql_booster),
+  ('nosql-workbench', nix_nosql_workbench),
+  ('nosqli', nix_nosqli),
+  ('nostr-rs-relay', nix_nostr_rs_relay),
+  ('nostui', nix_nostui),
+  ('nota', nix_nota),
+  ('notable', nix_notable),
+  ('notation', nix_notation),
+  ('notcurses', nix_notcurses),
   ('notebook', nix_notebook),
   ('notebook-shim', nix_notebook_shim),
+  ('notejot', nix_notejot),
+  ('notemap', nix_notemap),
+  ('notepad-next', nix_notepad_next),
+  ('notes', nix_notes),
+  ('noteshrink', nix_noteshrink),
+  ('notesnook', nix_notesnook),
   ('nothunks', nix_nothunks),
+  ('noti', nix_noti),
+  ('notify', nix_notify),
+  ('notify-client', nix_notify_client),
+  ('notify-desktop', nix_notify_desktop),
+  ('notify-osd', nix_notify_osd),
   ('notify_push', nix_notify_push),
+  ('notifymuch', nix_notifymuch),
+  ('notion', nix_notion),
   ('notmuch', nix_notmuch),
   ('noto-fonts-cjk-sans', nix_noto_fonts_cjk_sans),
   ('nottui', nix_nottui),
@@ -41210,6 +41260,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qqc2-desktop-style', nix_qqc2_desktop_style),
   ('qqwing', nix_qqwing),
   ('qrcode', nix_qrcode),
+  ('qrcodegen', nix_qrcodegen),
   ('qrencode', nix_qrencode),
   ('qrtr', nix_qrtr),
   ('qrupdate', nix_qrupdate),
@@ -42505,6 +42556,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vector-space', nix_vector_space),
   ('vector-stream', nix_vector_stream),
   ('vector-th-unbox', nix_vector_th_unbox),
+  ('vectorscan', nix_vectorscan),
   ('vega-datasets', nix_vega_datasets),
   ('venus-protocol', nix_venus_protocol),
   ('verboselogs', nix_verboselogs),

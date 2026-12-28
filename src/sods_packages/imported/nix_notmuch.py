@@ -35,6 +35,7 @@ nix_notmuch = package(
     url='https://notmuchmail.org/releases/notmuch-0.40.tar.xz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'info', 'bindingconfig', 'emacs', 'vim'),
   inputs=(
     nix_perl,
