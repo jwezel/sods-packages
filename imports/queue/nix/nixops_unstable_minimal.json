@@ -1,8 +1,0 @@
-{
-  "attr": "nixops_unstable_minimal",
-  "canonical": "nixops_unstable_full",
-  "error": "nixops-2.0.0-unstable-2026-12-02: already queued for triage as nixops_unstable_full",
-  "metadata": null,
-  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "already-queued"
-}
