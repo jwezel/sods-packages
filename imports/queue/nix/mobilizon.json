@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "mobilizon",
   "error": "mobilizon: dependency graph has 1377 packages (limit 128)",
+  "last_triage_at": "2026-12-28T00:13:51Z",
+  "last_triage_error": "mobilizon dependency graph has 1377 packages (limit 128); Nixpkgs recipe is a beamPackages.mixRelease needing ~175 Erlang/Elixir hex packages plus a separate mobilizon-frontend Node build and a mixRelease build system SODS does not have, so no compact manual package is feasible",
   "metadata": {
     "attr": "mobilizon",
     "availableOnHost": true,
@@ -136708,5 +136711,5 @@
     "version": "5.3.0"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
