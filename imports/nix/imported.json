@@ -134235,17 +134235,113 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_presenterm"
   },
+  "preserves-tools": {
+    "attr": "preserves-tools",
+    "module": "nix_preserves_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_preserves_tools"
+  },
+  "pretalx": {
+    "attr": "pretalx",
+    "module": "nix_pretalx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pretalx"
+  },
   "pretend": {
     "attr": "dependency:/nix/store/6rpxz8xx2vq572ypb2dgn33k4b809qmq-python3.14-pretend-1.0.9.drv",
     "module": "nix_pretend",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pretend"
   },
+  "pretendard": {
+    "attr": "pretendard",
+    "module": "nix_pretendard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pretendard"
+  },
+  "pretendard-gov": {
+    "attr": "pretendard-gov",
+    "module": "nix_pretendard_gov",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pretendard_gov"
+  },
+  "pretendard-jp": {
+    "attr": "pretendard-jp",
+    "module": "nix_pretendard_jp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pretendard_jp"
+  },
+  "pretendard-std": {
+    "attr": "pretendard-std",
+    "module": "nix_pretendard_std",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pretendard_std"
+  },
+  "pretender": {
+    "attr": "pretender",
+    "module": "nix_pretender",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pretender"
+  },
+  "pretix": {
+    "attr": "pretix",
+    "module": "nix_pretix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pretix"
+  },
+  "pretix-banktool": {
+    "attr": "pretix-banktool",
+    "module": "nix_pretix_banktool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pretix_banktool"
+  },
+  "prettier": {
+    "attr": "prettier",
+    "module": "nix_prettier",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prettier"
+  },
+  "prettier-d-slim": {
+    "attr": "prettier-d-slim",
+    "module": "nix_prettier_d_slim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prettier_d_slim"
+  },
+  "prettier-plugin-go-template": {
+    "attr": "prettier-plugin-go-template",
+    "module": "nix_prettier_plugin_go_template",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prettier_plugin_go_template"
+  },
+  "prettier-plugin-jinja-template": {
+    "attr": "prettier-plugin-jinja-template",
+    "module": "nix_prettier_plugin_jinja_template",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prettier_plugin_jinja_template"
+  },
+  "prettier-plugin-tailwindcss": {
+    "attr": "prettier-plugin-tailwindcss",
+    "module": "nix_prettier_plugin_tailwindcss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prettier_plugin_tailwindcss"
+  },
+  "prettierd": {
+    "attr": "prettierd",
+    "module": "nix_prettierd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prettierd"
+  },
   "pretty-hex": {
     "attr": "dependency:/nix/store/417dyl4n9qryfxrran6kvxk2jwkfqg30-pretty-hex-1.1.drv",
     "module": "nix_pretty_hex",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pretty_hex"
+  },
+  "pretty-php": {
+    "attr": "pretty-php",
+    "module": "nix_pretty_php",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pretty_php"
   },
   "pretty-show": {
     "attr": "dependency:/nix/store/bp5h794ifyqisxcm1ylcsha1593gi4m3-pretty-show-1.10.drv",
@@ -134254,7 +134350,7 @@
     "variable": "nix_pretty_show"
   },
   "pretty-simple": {
-    "attr": "dependency:/nix/store/mw72103lki2jn7wfc136xdwjl2yjdy8y-pretty-simple-4.1.4.0.drv",
+    "attr": "pretty-simple",
     "module": "nix_pretty_simple",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pretty_simple"
@@ -134270,6 +134366,12 @@
     "module": "nix_prettym",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prettym"
+  },
+  "prettyping": {
+    "attr": "prettyping",
+    "module": "nix_prettyping",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prettyping"
   },
   "prettyprinter": {
     "attr": "dependency:/nix/store/r42ivh7l5ndkg5aa9akdq0ckar1rbshq-prettyprinter-1.7.2.drv",
@@ -134289,6 +134391,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prettyprinter_compat_ansi_wl_pprint"
   },
+  "prettypst": {
+    "attr": "prettypst",
+    "module": "nix_prettypst",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prettypst"
+  },
   "prettytable": {
     "attr": "dependency:/nix/store/fmr7qd2qvaq21ak7axx0rl0l3by5wvnb-python3.14-prettytable-3.18.0.drv",
     "module": "nix_prettytable",
@@ -134296,10 +134404,40 @@
     "variable": "nix_prettytable"
   },
   "prevail": {
-    "attr": "ebpf-verifier",
+    "attr": "prevail",
     "module": "nix_prevail",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prevail"
+  },
+  "previewqt": {
+    "attr": "previewqt",
+    "module": "nix_previewqt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_previewqt"
+  },
+  "prevo": {
+    "attr": "prevo",
+    "module": "nix_prevo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prevo"
+  },
+  "prevo-data": {
+    "attr": "prevo-data",
+    "module": "nix_prevo_data",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prevo_data"
+  },
+  "prevo-tools": {
+    "attr": "prevo-tools",
+    "module": "nix_prevo_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prevo_tools"
+  },
+  "pricehist": {
+    "attr": "pricehist",
+    "module": "nix_pricehist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pricehist"
   },
   "prim-uniq": {
     "attr": "dependency:/nix/store/nnl8dy1lkzkdqy22j9r8xwalkvr22lql-prim-uniq-0.2.drv",

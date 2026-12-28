@@ -21849,17 +21849,40 @@ from sods_packages.imported.nix_premake import nix_premake
 from sods_packages.imported.nix_premake5 import nix_premake5
 from sods_packages.imported.nix_present import nix_present
 from sods_packages.imported.nix_presenterm import nix_presenterm
+from sods_packages.imported.nix_preserves_tools import nix_preserves_tools
+from sods_packages.imported.nix_pretalx import nix_pretalx
 from sods_packages.imported.nix_pretend import nix_pretend
+from sods_packages.imported.nix_pretendard import nix_pretendard
+from sods_packages.imported.nix_pretendard_gov import nix_pretendard_gov
+from sods_packages.imported.nix_pretendard_jp import nix_pretendard_jp
+from sods_packages.imported.nix_pretendard_std import nix_pretendard_std
+from sods_packages.imported.nix_pretender import nix_pretender
+from sods_packages.imported.nix_pretix import nix_pretix
+from sods_packages.imported.nix_pretix_banktool import nix_pretix_banktool
+from sods_packages.imported.nix_prettier import nix_prettier
+from sods_packages.imported.nix_prettier_d_slim import nix_prettier_d_slim
+from sods_packages.imported.nix_prettier_plugin_go_template import nix_prettier_plugin_go_template
+from sods_packages.imported.nix_prettier_plugin_jinja_template import nix_prettier_plugin_jinja_template
+from sods_packages.imported.nix_prettier_plugin_tailwindcss import nix_prettier_plugin_tailwindcss
+from sods_packages.imported.nix_prettierd import nix_prettierd
 from sods_packages.imported.nix_pretty_hex import nix_pretty_hex
+from sods_packages.imported.nix_pretty_php import nix_pretty_php
 from sods_packages.imported.nix_pretty_show import nix_pretty_show
 from sods_packages.imported.nix_pretty_simple import nix_pretty_simple
 from sods_packages.imported.nix_pretty_terminal import nix_pretty_terminal
 from sods_packages.imported.nix_prettym import nix_prettym
+from sods_packages.imported.nix_prettyping import nix_prettyping
 from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
 from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
 from sods_packages.imported.nix_prettyprinter_compat_ansi_wl_pprint import nix_prettyprinter_compat_ansi_wl_pprint
+from sods_packages.imported.nix_prettypst import nix_prettypst
 from sods_packages.imported.nix_prettytable import nix_prettytable
 from sods_packages.imported.nix_prevail import nix_prevail
+from sods_packages.imported.nix_previewqt import nix_previewqt
+from sods_packages.imported.nix_prevo import nix_prevo
+from sods_packages.imported.nix_prevo_data import nix_prevo_data
+from sods_packages.imported.nix_prevo_tools import nix_prevo_tools
+from sods_packages.imported.nix_pricehist import nix_pricehist
 from sods_packages.imported.nix_prim_uniq import nix_prim_uniq
 from sods_packages.imported.nix_prime_server import nix_prime_server
 from sods_packages.imported.nix_primes import nix_primes
@@ -45927,17 +45950,40 @@ PACKAGES: Map[str, Package] = Map([
   ('premake5', nix_premake5),
   ('present', nix_present),
   ('presenterm', nix_presenterm),
+  ('preserves-tools', nix_preserves_tools),
+  ('pretalx', nix_pretalx),
   ('pretend', nix_pretend),
+  ('pretendard', nix_pretendard),
+  ('pretendard-gov', nix_pretendard_gov),
+  ('pretendard-jp', nix_pretendard_jp),
+  ('pretendard-std', nix_pretendard_std),
+  ('pretender', nix_pretender),
+  ('pretix', nix_pretix),
+  ('pretix-banktool', nix_pretix_banktool),
+  ('prettier', nix_prettier),
+  ('prettier-d-slim', nix_prettier_d_slim),
+  ('prettier-plugin-go-template', nix_prettier_plugin_go_template),
+  ('prettier-plugin-jinja-template', nix_prettier_plugin_jinja_template),
+  ('prettier-plugin-tailwindcss', nix_prettier_plugin_tailwindcss),
+  ('prettierd', nix_prettierd),
   ('pretty-hex', nix_pretty_hex),
+  ('pretty-php', nix_pretty_php),
   ('pretty-show', nix_pretty_show),
   ('pretty-simple', nix_pretty_simple),
   ('pretty-terminal', nix_pretty_terminal),
   ('prettym', nix_prettym),
+  ('prettyping', nix_prettyping),
   ('prettyprinter', nix_prettyprinter),
   ('prettyprinter-ansi-terminal', nix_prettyprinter_ansi_terminal),
   ('prettyprinter-compat-ansi-wl-pprint', nix_prettyprinter_compat_ansi_wl_pprint),
+  ('prettypst', nix_prettypst),
   ('prettytable', nix_prettytable),
   ('prevail', nix_prevail),
+  ('previewqt', nix_previewqt),
+  ('prevo', nix_prevo),
+  ('prevo-data', nix_prevo_data),
+  ('prevo-tools', nix_prevo_tools),
+  ('pricehist', nix_pricehist),
   ('prim-uniq', nix_prim_uniq),
   ('prime-server', nix_prime_server),
   ('primes', nix_primes),
