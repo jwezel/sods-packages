@@ -118820,6 +118820,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nvidia_container_toolkit"
   },
+  "nvidia-docker": {
+    "attr": "nvidia-docker",
+    "module": "nix_nvidia_docker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvidia_docker"
+  },
   "nvidia-mig-parted": {
     "attr": "nvidia-mig-parted",
     "module": "nix_nvidia_mig_parted",

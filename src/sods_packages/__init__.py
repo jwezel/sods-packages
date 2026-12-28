@@ -19340,6 +19340,7 @@ from sods_packages.imported.nix_nvi import nix_nvi
 from sods_packages.imported.nix_nvibrant import nix_nvibrant
 from sods_packages.imported.nix_nvidia_cg_toolkit import nix_nvidia_cg_toolkit
 from sods_packages.imported.nix_nvidia_container_toolkit import nix_nvidia_container_toolkit
+from sods_packages.imported.nix_nvidia_docker import nix_nvidia_docker
 from sods_packages.imported.nix_nvidia_mig_parted import nix_nvidia_mig_parted
 from sods_packages.imported.nix_nvidia_modprobe import nix_nvidia_modprobe
 from sods_packages.imported.nix_nvidia_optical_flow_sdk import nix_nvidia_optical_flow_sdk
@@ -42564,6 +42565,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nvibrant', nix_nvibrant),
   ('nvidia-cg-toolkit', nix_nvidia_cg_toolkit),
   ('nvidia-container-toolkit', nix_nvidia_container_toolkit),
+  ('nvidia-docker', nix_nvidia_docker),
   ('nvidia-mig-parted', nix_nvidia_mig_parted),
   ('nvidia-modprobe', nix_nvidia_modprobe),
   ('nvidia-optical-flow-sdk', nix_nvidia_optical_flow_sdk),
