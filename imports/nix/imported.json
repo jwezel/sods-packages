@@ -114952,6 +114952,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nix_prefetch_pijul"
   },
+  "nix-prefetch-scripts": {
+    "attr": "nix-prefetch-scripts",
+    "module": "nix_nix_prefetch_scripts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nix_prefetch_scripts"
+  },
   "nix-query-tree-viewer": {
     "attr": "nix-query-tree-viewer",
     "module": "nix_nix_query_tree_viewer",
