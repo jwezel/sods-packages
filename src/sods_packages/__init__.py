@@ -15472,6 +15472,7 @@ from sods_packages.imported.nix_libfixposix import nix_libfixposix
 from sods_packages.imported.nix_libflowmanager import nix_libflowmanager
 from sods_packages.imported.nix_libfm import nix_libfm
 from sods_packages.imported.nix_libfm_extra import nix_libfm_extra
+from sods_packages.imported.nix_libfm_qt import nix_libfm_qt
 from sods_packages.imported.nix_libfmvoice import nix_libfmvoice
 from sods_packages.imported.nix_libfolia import nix_libfolia
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
@@ -16816,6 +16817,8 @@ from sods_packages.imported.nix_lxmf_rs import nix_lxmf_rs
 from sods_packages.imported.nix_lxml import nix_lxml
 from sods_packages.imported.nix_lxml_html_clean import nix_lxml_html_clean
 from sods_packages.imported.nix_lxpanel import nix_lxpanel
+from sods_packages.imported.nix_lxqt_build_tools import nix_lxqt_build_tools
+from sods_packages.imported.nix_lxqt_menu_data import nix_lxqt_menu_data
 from sods_packages.imported.nix_lxqt_panel_profiles import nix_lxqt_panel_profiles
 from sods_packages.imported.nix_lxrandr import nix_lxrandr
 from sods_packages.imported.nix_lxsession import nix_lxsession
@@ -20616,14 +20619,34 @@ from sods_packages.imported.nix_pazi import nix_pazi
 from sods_packages.imported.nix_pb import nix_pb
 from sods_packages.imported.nix_pb_cli_unstable import nix_pb_cli_unstable
 from sods_packages.imported.nix_pbc import nix_pbc
+from sods_packages.imported.nix_pbgopy import nix_pbgopy
 from sods_packages.imported.nix_pbkdf2 import nix_pbkdf2
+from sods_packages.imported.nix_pbkdf2_password_hash import nix_pbkdf2_password_hash
+from sods_packages.imported.nix_pbpctrl import nix_pbpctrl
 from sods_packages.imported.nix_pbr import nix_pbr
+from sods_packages.imported.nix_pbrt_v3 import nix_pbrt_v3
+from sods_packages.imported.nix_pbzip2 import nix_pbzip2
+from sods_packages.imported.nix_pbzx import nix_pbzx
+from sods_packages.imported.nix_pc import nix_pc
+from sods_packages.imported.nix_pc_ble_driver import nix_pc_ble_driver
+from sods_packages.imported.nix_pcalc import nix_pcalc
 from sods_packages.imported.nix_pcap_format import nix_pcap_format
+from sods_packages.imported.nix_pcapc import nix_pcapc
+from sods_packages.imported.nix_pcapfix import nix_pcapfix
 from sods_packages.imported.nix_pcaudiolib import nix_pcaudiolib
+from sods_packages.imported.nix_pcem import nix_pcem
 from sods_packages.imported.nix_pcffont import nix_pcffont
+from sods_packages.imported.nix_pcg_c import nix_pcg_c
 from sods_packages.imported.nix_pcg_random import nix_pcg_random
+from sods_packages.imported.nix_pcimem import nix_pcimem
 from sods_packages.imported.nix_pciutils import nix_pciutils
 from sods_packages.imported.nix_pcl import nix_pcl
+from sods_packages.imported.nix_pcloud import nix_pcloud
+from sods_packages.imported.nix_pcm import nix_pcm
+from sods_packages.imported.nix_pcmanfm import nix_pcmanfm
+from sods_packages.imported.nix_pcmanfm_qt import nix_pcmanfm_qt
+from sods_packages.imported.nix_pcmciautils import nix_pcmciautils
+from sods_packages.imported.nix_pcmsolver import nix_pcmsolver
 from sods_packages.imported.nix_pcodec import nix_pcodec
 from sods_packages.imported.nix_pcre_heavy import nix_pcre_heavy
 from sods_packages.imported.nix_pcre_light import nix_pcre_light
@@ -22826,6 +22849,7 @@ from sods_packages.imported.nix_xalan_c import nix_xalan_c
 from sods_packages.imported.nix_xandikos import nix_xandikos
 from sods_packages.imported.nix_xapian import nix_xapian
 from sods_packages.imported.nix_xapp import nix_xapp
+from sods_packages.imported.nix_xar import nix_xar
 from sods_packages.imported.nix_xarray import nix_xarray
 from sods_packages.imported.nix_xauth import nix_xauth
 from sods_packages.imported.nix_xavs import nix_xavs
@@ -38536,6 +38560,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libflowmanager', nix_libflowmanager),
   ('libfm', nix_libfm),
   ('libfm-extra', nix_libfm_extra),
+  ('libfm-qt', nix_libfm_qt),
   ('libfmvoice', nix_libfmvoice),
   ('libfolia', nix_libfolia),
   ('libfontenc', nix_libfontenc),
@@ -39880,6 +39905,8 @@ PACKAGES: Map[str, Package] = Map([
   ('lxml', nix_lxml),
   ('lxml-html-clean', nix_lxml_html_clean),
   ('lxpanel', nix_lxpanel),
+  ('lxqt-build-tools', nix_lxqt_build_tools),
+  ('lxqt-menu-data', nix_lxqt_menu_data),
   ('lxqt-panel-profiles', nix_lxqt_panel_profiles),
   ('lxrandr', nix_lxrandr),
   ('lxsession', nix_lxsession),
@@ -43680,14 +43707,34 @@ PACKAGES: Map[str, Package] = Map([
   ('pb', nix_pb),
   ('pb_cli-unstable', nix_pb_cli_unstable),
   ('pbc', nix_pbc),
+  ('pbgopy', nix_pbgopy),
   ('pbkdf2', nix_pbkdf2),
+  ('pbkdf2-password-hash', nix_pbkdf2_password_hash),
+  ('pbpctrl', nix_pbpctrl),
   ('pbr', nix_pbr),
+  ('pbrt-v3', nix_pbrt_v3),
+  ('pbzip2', nix_pbzip2),
+  ('pbzx', nix_pbzx),
+  ('pc', nix_pc),
+  ('pc-ble-driver', nix_pc_ble_driver),
+  ('pcalc', nix_pcalc),
   ('pcap-format', nix_pcap_format),
+  ('pcapc', nix_pcapc),
+  ('pcapfix', nix_pcapfix),
   ('pcaudiolib', nix_pcaudiolib),
+  ('pcem', nix_pcem),
   ('pcffont', nix_pcffont),
+  ('pcg-c', nix_pcg_c),
   ('pcg-random', nix_pcg_random),
+  ('pcimem', nix_pcimem),
   ('pciutils', nix_pciutils),
   ('pcl', nix_pcl),
+  ('pcloud', nix_pcloud),
+  ('pcm', nix_pcm),
+  ('pcmanfm', nix_pcmanfm),
+  ('pcmanfm-qt', nix_pcmanfm_qt),
+  ('pcmciautils', nix_pcmciautils),
+  ('pcmsolver', nix_pcmsolver),
   ('pcodec', nix_pcodec),
   ('pcre-heavy', nix_pcre_heavy),
   ('pcre-light', nix_pcre_light),
@@ -45890,6 +45937,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xandikos', nix_xandikos),
   ('xapian', nix_xapian),
   ('xapp', nix_xapp),
+  ('xar', nix_xar),
   ('xarray', nix_xarray),
   ('xauth', nix_xauth),
   ('xavs', nix_xavs),
