@@ -18707,7 +18707,31 @@ from sods_packages.imported.nix_nomad_driver_podman import nix_nomad_driver_podm
 from sods_packages.imported.nix_nomad_pack import nix_nomad_pack
 from sods_packages.imported.nix_nomadnet import nix_nomadnet
 from sods_packages.imported.nix_nominatim import nix_nominatim
+from sods_packages.imported.nix_nominatim_ui import nix_nominatim_ui
+from sods_packages.imported.nix_nomino import nix_nomino
+from sods_packages.imported.nix_nomm import nix_nomm
+from sods_packages.imported.nix_nomnatong import nix_nomnatong
+from sods_packages.imported.nix_nomore403 import nix_nomore403
+from sods_packages.imported.nix_non import nix_non
+from sods_packages.imported.nix_nono import nix_nono
+from sods_packages.imported.nix_noogle_search import nix_noogle_search
+from sods_packages.imported.nix_nootka import nix_nootka
+from sods_packages.imported.nix_nordic import nix_nordic
+from sods_packages.imported.nix_nordpass import nix_nordpass
+from sods_packages.imported.nix_nordvpn import nix_nordvpn
+from sods_packages.imported.nix_nordzy_cursor_theme import nix_nordzy_cursor_theme
+from sods_packages.imported.nix_nordzy_icon_theme import nix_nordzy_icon_theme
+from sods_packages.imported.nix_norgolith import nix_norgolith
+from sods_packages.imported.nix_norgolith_mcp import nix_norgolith_mcp
+from sods_packages.imported.nix_norgolith_plugin_sdk import nix_norgolith_plugin_sdk
+from sods_packages.imported.nix_noriskclient_launcher import nix_noriskclient_launcher
+from sods_packages.imported.nix_noriskclient_launcher_unwrapped import nix_noriskclient_launcher_unwrapped
 from sods_packages.imported.nix_normaliz import nix_normaliz
+from sods_packages.imported.nix_normalize import nix_normalize
+from sods_packages.imported.nix_normcap import nix_normcap
+from sods_packages.imported.nix_norminette import nix_norminette
+from sods_packages.imported.nix_norwester import nix_norwester
+from sods_packages.imported.nix_nose2pytest import nix_nose2pytest
 from sods_packages.imported.nix_notebook import nix_notebook
 from sods_packages.imported.nix_notebook_shim import nix_notebook_shim
 from sods_packages.imported.nix_nothunks import nix_nothunks
@@ -40132,7 +40156,31 @@ PACKAGES: Map[str, Package] = Map([
   ('nomad-pack', nix_nomad_pack),
   ('nomadnet', nix_nomadnet),
   ('nominatim', nix_nominatim),
+  ('nominatim-ui', nix_nominatim_ui),
+  ('nomino', nix_nomino),
+  ('nomm', nix_nomm),
+  ('nomnatong', nix_nomnatong),
+  ('nomore403', nix_nomore403),
+  ('non', nix_non),
+  ('nono', nix_nono),
+  ('noogle-search', nix_noogle_search),
+  ('nootka', nix_nootka),
+  ('nordic', nix_nordic),
+  ('nordpass', nix_nordpass),
+  ('nordvpn', nix_nordvpn),
+  ('nordzy-cursor-theme', nix_nordzy_cursor_theme),
+  ('nordzy-icon-theme', nix_nordzy_icon_theme),
+  ('norgolith', nix_norgolith),
+  ('norgolith-mcp', nix_norgolith_mcp),
+  ('norgolith-plugin-sdk', nix_norgolith_plugin_sdk),
+  ('noriskclient-launcher', nix_noriskclient_launcher),
+  ('noriskclient-launcher-unwrapped', nix_noriskclient_launcher_unwrapped),
   ('normaliz', nix_normaliz),
+  ('normalize', nix_normalize),
+  ('normcap', nix_normcap),
+  ('norminette', nix_norminette),
+  ('norwester', nix_norwester),
+  ('nose2pytest', nix_nose2pytest),
   ('notebook', nix_notebook),
   ('notebook-shim', nix_notebook_shim),
   ('nothunks', nix_nothunks),

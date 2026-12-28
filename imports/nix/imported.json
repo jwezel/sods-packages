@@ -114953,11 +114953,155 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nominatim"
   },
+  "nominatim-ui": {
+    "attr": "nominatim-ui",
+    "module": "nix_nominatim_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nominatim_ui"
+  },
+  "nomino": {
+    "attr": "nomino",
+    "module": "nix_nomino",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomino"
+  },
+  "nomm": {
+    "attr": "nomm",
+    "module": "nix_nomm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomm"
+  },
+  "nomnatong": {
+    "attr": "nomnatong",
+    "module": "nix_nomnatong",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomnatong"
+  },
+  "nomore403": {
+    "attr": "nomore403",
+    "module": "nix_nomore403",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nomore403"
+  },
+  "non": {
+    "attr": "non",
+    "module": "nix_non",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_non"
+  },
+  "nono": {
+    "attr": "nono",
+    "module": "nix_nono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nono"
+  },
+  "noogle-search": {
+    "attr": "noogle-search",
+    "module": "nix_noogle_search",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_noogle_search"
+  },
+  "nootka": {
+    "attr": "nootka",
+    "module": "nix_nootka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nootka"
+  },
+  "nordic": {
+    "attr": "nordic",
+    "module": "nix_nordic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nordic"
+  },
+  "nordpass": {
+    "attr": "nordpass",
+    "module": "nix_nordpass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nordpass"
+  },
+  "nordvpn": {
+    "attr": "nordvpn",
+    "module": "nix_nordvpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nordvpn"
+  },
+  "nordzy-cursor-theme": {
+    "attr": "nordzy-cursor-theme",
+    "module": "nix_nordzy_cursor_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nordzy_cursor_theme"
+  },
+  "nordzy-icon-theme": {
+    "attr": "nordzy-icon-theme",
+    "module": "nix_nordzy_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nordzy_icon_theme"
+  },
+  "norgolith": {
+    "attr": "norgolith",
+    "module": "nix_norgolith",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_norgolith"
+  },
+  "norgolith-mcp": {
+    "attr": "norgolith-mcp",
+    "module": "nix_norgolith_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_norgolith_mcp"
+  },
+  "norgolith-plugin-sdk": {
+    "attr": "norgolith-plugin-sdk",
+    "module": "nix_norgolith_plugin_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_norgolith_plugin_sdk"
+  },
+  "noriskclient-launcher": {
+    "attr": "noriskclient-launcher",
+    "module": "nix_noriskclient_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_noriskclient_launcher"
+  },
+  "noriskclient-launcher-unwrapped": {
+    "attr": "noriskclient-launcher-unwrapped",
+    "module": "nix_noriskclient_launcher_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_noriskclient_launcher_unwrapped"
+  },
   "normaliz": {
-    "attr": "dependency:/nix/store/hfk92yah8cp5fr0hvlhlmlp30h3rby6j-normaliz-3.11.1.drv",
+    "attr": "normaliz",
     "module": "nix_normaliz",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_normaliz"
+  },
+  "normalize": {
+    "attr": "normalize",
+    "module": "nix_normalize",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_normalize"
+  },
+  "normcap": {
+    "attr": "normcap",
+    "module": "nix_normcap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_normcap"
+  },
+  "norminette": {
+    "attr": "norminette",
+    "module": "nix_norminette",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_norminette"
+  },
+  "norwester": {
+    "attr": "norwester-font",
+    "module": "nix_norwester",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_norwester"
+  },
+  "nose2pytest": {
+    "attr": "nose2pytest",
+    "module": "nix_nose2pytest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nose2pytest"
   },
   "notebook": {
     "attr": "dependency:/nix/store/7cqw2qs3z9ndjsbcdcar9k9rvl5jnmmi-python3.14-notebook-7.6.3.drv",
