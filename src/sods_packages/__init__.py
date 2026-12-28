@@ -19637,11 +19637,27 @@ from sods_packages.imported.nix_openjdk_headless_25_0_5_1_2 import nix_openjdk_h
 from sods_packages.imported.nix_openjdk_headless_8u514_b01 import nix_openjdk_headless_8u514_b01
 from sods_packages.imported.nix_openjdk_minimal_jre import nix_openjdk_minimal_jre
 from sods_packages.imported.nix_openjfx_modular_sdk import nix_openjfx_modular_sdk
+from sods_packages.imported.nix_openjk import nix_openjk
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_openjph import nix_openjph
+from sods_packages.imported.nix_openjump import nix_openjump
 from sods_packages.imported.nix_openldap import nix_openldap
 from sods_packages.imported.nix_openlibm import nix_openlibm
+from sods_packages.imported.nix_openlierox import nix_openlierox
+from sods_packages.imported.nix_openlinkhub import nix_openlinkhub
+from sods_packages.imported.nix_openlist import nix_openlist
+from sods_packages.imported.nix_openllm import nix_openllm
+from sods_packages.imported.nix_openloco import nix_openloco
+from sods_packages.imported.nix_openlogi import nix_openlogi
 from sods_packages.imported.nix_openmesh import nix_openmesh
+from sods_packages.imported.nix_openmeters import nix_openmeters
+from sods_packages.imported.nix_openmm import nix_openmm
+from sods_packages.imported.nix_openmoji import nix_openmoji
+from sods_packages.imported.nix_openmolcas import nix_openmolcas
+from sods_packages.imported.nix_openmono import nix_openmono
+from sods_packages.imported.nix_openmono_kinky import nix_openmono_kinky
+from sods_packages.imported.nix_openmono_nerd import nix_openmono_nerd
+from sods_packages.imported.nix_openmotor import nix_openmotor
 from sods_packages.imported.nix_openmp import nix_openmp
 from sods_packages.imported.nix_openmp_19_1_7 import nix_openmp_19_1_7
 from sods_packages.imported.nix_openmp_22_0_0_rocm import nix_openmp_22_0_0_rocm
@@ -41803,11 +41819,27 @@ PACKAGES: Map[str, Package] = Map([
   ('openjdk-headless-8u514-b01', nix_openjdk_headless_8u514_b01),
   ('openjdk-minimal-jre', nix_openjdk_minimal_jre),
   ('openjfx-modular-sdk', nix_openjfx_modular_sdk),
+  ('openjk', nix_openjk),
   ('openjpeg', nix_openjpeg),
   ('openjph', nix_openjph),
+  ('openjump', nix_openjump),
   ('openldap', nix_openldap),
   ('openlibm', nix_openlibm),
+  ('openlierox', nix_openlierox),
+  ('openlinkhub', nix_openlinkhub),
+  ('openlist', nix_openlist),
+  ('openllm', nix_openllm),
+  ('openloco', nix_openloco),
+  ('openlogi', nix_openlogi),
   ('openmesh', nix_openmesh),
+  ('openmeters', nix_openmeters),
+  ('openmm', nix_openmm),
+  ('openmoji', nix_openmoji),
+  ('openmolcas', nix_openmolcas),
+  ('openmono', nix_openmono),
+  ('openmono-kinky', nix_openmono_kinky),
+  ('openmono-nerd', nix_openmono_nerd),
+  ('openmotor', nix_openmotor),
   ('openmp', nix_openmp),
   ('openmp-19.1.7', nix_openmp_19_1_7),
   ('openmp-22.0.0-rocm', nix_openmp_22_0_0_rocm),

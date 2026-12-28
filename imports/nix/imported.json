@@ -120692,42 +120692,142 @@
     "aliases": [
       "openjfx17",
       "openjfx21",
-      "openjfx25"
+      "openjfx25",
+      "openjfx27"
     ],
     "attr": "openjfx",
     "module": "nix_openjfx_modular_sdk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openjfx_modular_sdk"
   },
+  "openjk": {
+    "attr": "openjk",
+    "module": "nix_openjk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openjk"
+  },
   "openjpeg": {
-    "attr": "dependency:/nix/store/xzqa02mnvhzvq1cr04ns44bq1cvgnc2x-openjpeg-2.5.4.drv",
+    "attr": "openjpeg",
     "module": "nix_openjpeg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openjpeg"
   },
   "openjph": {
-    "attr": "dependency:/nix/store/nykhdgixnhi6744bdn66vlzyrdj8vwza-openjph-0.31.0.drv",
+    "attr": "openjph",
     "module": "nix_openjph",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openjph"
   },
+  "openjump": {
+    "attr": "openjump",
+    "module": "nix_openjump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openjump"
+  },
   "openldap": {
-    "attr": "dependency:/nix/store/2770k2ccrasz5pm191zif5vs07rj8ynx-openldap-2.6.13.drv",
+    "attr": "openldap",
     "module": "nix_openldap",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openldap"
   },
   "openlibm": {
-    "attr": "dependency:/nix/store/5v9fam30ngspndwqpb1b70q5sfh4rcgm-openlibm-0.8.8.drv",
+    "attr": "openlibm",
     "module": "nix_openlibm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openlibm"
   },
+  "openlierox": {
+    "attr": "openlierox",
+    "module": "nix_openlierox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openlierox"
+  },
+  "openlinkhub": {
+    "attr": "openlinkhub",
+    "module": "nix_openlinkhub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openlinkhub"
+  },
+  "openlist": {
+    "attr": "openlist",
+    "module": "nix_openlist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openlist"
+  },
+  "openllm": {
+    "attr": "openllm",
+    "module": "nix_openllm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openllm"
+  },
+  "openloco": {
+    "attr": "openloco",
+    "module": "nix_openloco",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openloco"
+  },
+  "openlogi": {
+    "attr": "openlogi",
+    "module": "nix_openlogi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openlogi"
+  },
   "openmesh": {
-    "attr": "dependency:/nix/store/wx3bcwzzi6vky8hinb1i479yxp6xs8rg-openmesh-11.0.0.drv",
+    "attr": "openmesh",
     "module": "nix_openmesh",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openmesh"
+  },
+  "openmeters": {
+    "attr": "openmeters",
+    "module": "nix_openmeters",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openmeters"
+  },
+  "openmm": {
+    "attr": "openmm",
+    "module": "nix_openmm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openmm"
+  },
+  "openmoji": {
+    "aliases": [
+      "openmoji-color"
+    ],
+    "attr": "openmoji-black",
+    "module": "nix_openmoji",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openmoji"
+  },
+  "openmolcas": {
+    "attr": "openmolcas",
+    "module": "nix_openmolcas",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openmolcas"
+  },
+  "openmono": {
+    "attr": "openmono",
+    "module": "nix_openmono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openmono"
+  },
+  "openmono-kinky": {
+    "attr": "openmono-kinky",
+    "module": "nix_openmono_kinky",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openmono_kinky"
+  },
+  "openmono-nerd": {
+    "attr": "openmono-nerd",
+    "module": "nix_openmono_nerd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openmono_nerd"
+  },
+  "openmotor": {
+    "attr": "openmotor",
+    "module": "nix_openmotor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openmotor"
   },
   "openmp": {
     "attr": "dependency:/nix/store/f4awmjhh7vclpqynmd729kwih66libir-openmp-21.1.8.drv",
@@ -120751,7 +120851,7 @@
     "aliases": [
       "mpi"
     ],
-    "attr": "dependency:/nix/store/sad08g38hpqkm744m8rnp3854ldns4xk-openmpi-5.0.11.drv",
+    "attr": "openmpi",
     "module": "nix_openmpi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openmpi"
