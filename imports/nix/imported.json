@@ -11705,6 +11705,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_NEbml"
   },
+  "NGT": {
+    "attr": "ngt",
+    "module": "nix_NGT",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_NGT"
+  },
   "NGettext": {
     "attr": "dependency:/nix/store/2v40iqk99qixhqin2czxr05f0472yglg-NGettext-0.6.7.drv",
     "module": "nix_NGettext",
@@ -50282,6 +50288,9 @@
     "variable": "nix_doublecmd"
   },
   "doujinshi-dl": {
+    "aliases": [
+      "nhentai"
+    ],
     "attr": "doujinshi-dl",
     "module": "nix_doujinshi_dl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -113127,8 +113136,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ngrok"
   },
+  "ngrrram": {
+    "attr": "ngrrram",
+    "module": "nix_ngrrram",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ngrrram"
+  },
+  "ngspice": {
+    "attr": "ngspice",
+    "module": "nix_ngspice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ngspice"
+  },
   "ngtcp2": {
-    "attr": "dependency:/nix/store/p5id1vvys0xhl71r4vvmmkrw8cig7v7h-ngtcp2-1.26.0.drv",
+    "aliases": [
+      "ngtcp2-gnutls"
+    ],
+    "attr": "ngtcp2",
     "module": "nix_ngtcp2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ngtcp2"
@@ -113139,17 +113163,119 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ngtcp2_1_26_0"
   },
+  "nh": {
+    "attr": "nh",
+    "module": "nix_nh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nh"
+  },
   "nh3": {
     "attr": "dependency:/nix/store/lgr6347bccyf5pk4mhf6zybm3l8f326x-python3.14-nh3-0.3.7.drv",
     "module": "nix_nh3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nh3"
   },
+  "nheko": {
+    "attr": "nheko",
+    "module": "nix_nheko",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nheko"
+  },
+  "nhost-cli": {
+    "attr": "nhost-cli",
+    "module": "nix_nhost_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nhost_cli"
+  },
+  "ni": {
+    "attr": "ni",
+    "module": "nix_ni",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ni"
+  },
+  "nibtools": {
+    "attr": "nibtools",
+    "module": "nix_nibtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nibtools"
+  },
+  "nice-dcv-client": {
+    "attr": "nice-dcv-client",
+    "module": "nix_nice_dcv_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nice_dcv_client"
+  },
+  "nickel": {
+    "attr": "nickel",
+    "module": "nix_nickel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nickel"
+  },
+  "nicotine-plus": {
+    "attr": "nicotine-plus",
+    "module": "nix_nicotine_plus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nicotine_plus"
+  },
+  "nicstat": {
+    "attr": "nicstat",
+    "module": "nix_nicstat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nicstat"
+  },
+  "niff": {
+    "attr": "niff",
+    "module": "nix_niff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_niff"
+  },
+  "nifi": {
+    "attr": "nifi",
+    "module": "nix_nifi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nifi"
+  },
+  "nifskope": {
+    "attr": "nifskope",
+    "module": "nix_nifskope",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nifskope"
+  },
   "nifticlib": {
-    "attr": "dependency:/nix/store/381712m5bra7q37cmwayf4dg8jx214ms-nifticlib-3.0.1.drv",
+    "attr": "nifticlib",
     "module": "nix_nifticlib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nifticlib"
+  },
+  "niftyreg": {
+    "attr": "niftyreg",
+    "module": "nix_niftyreg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_niftyreg"
+  },
+  "niftyseg": {
+    "attr": "niftyseg",
+    "module": "nix_niftyseg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_niftyseg"
+  },
+  "nightdiamond-cursors": {
+    "attr": "nightdiamond-cursors",
+    "module": "nix_nightdiamond_cursors",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nightdiamond_cursors"
+  },
+  "nih-plug": {
+    "attr": "nih-plug",
+    "module": "nix_nih_plug",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nih_plug"
+  },
+  "nihstro": {
+    "attr": "nihstro",
+    "module": "nix_nihstro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nihstro"
   },
   "ninja": {
     "attr": "dependency:/nix/store/y9ihy2gv5rqlayimvva1ysgg556y3hms-ninja-1.13.2.drv",
@@ -114602,6 +114728,12 @@
     "module": "nix_opencascade_occt_7_6_2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_opencascade_occt_7_6_2"
+  },
+  "opencbm": {
+    "attr": "dependency:/nix/store/sac184ji2llsyqrb5fc9h89q7di3zrbb-opencbm-0.4.99.104.drv",
+    "module": "nix_opencbm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opencbm"
   },
   "opencc": {
     "attr": "dependency:/nix/store/4gxn1gh0qywbq6i239pb3c8gcbkd9jdj-opencc-1.4.2.drv",
@@ -119699,6 +119831,12 @@
     "module": "nix_qt_color_widgets",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qt_color_widgets"
+  },
+  "qt-jdenticon": {
+    "attr": "dependency:/nix/store/yap7sr3c0087zw033fmy02zkcljq5hm4-qt-jdenticon-0.3.1.drv",
+    "module": "nix_qt_jdenticon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qt_jdenticon"
   },
   "qt3d": {
     "attr": "dependency:/nix/store/b6lrcnlfnl1f70cqvhy8hhc0lhdy5if2-qt3d-6.12.1.drv",

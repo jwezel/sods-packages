@@ -1952,6 +1952,7 @@ from sods_packages.imported.nix_NETStandard_Library_1_6_1 import nix_NETStandard
 from sods_packages.imported.nix_NETStandard_Library_2_0_0 import nix_NETStandard_Library_2_0_0
 from sods_packages.imported.nix_NETStandard_Library_Ref import nix_NETStandard_Library_Ref
 from sods_packages.imported.nix_NEbml import nix_NEbml
+from sods_packages.imported.nix_NGT import nix_NGT
 from sods_packages.imported.nix_NGettext import nix_NGettext
 from sods_packages.imported.nix_NJsonSchema import nix_NJsonSchema
 from sods_packages.imported.nix_NJsonSchema_Annotations import nix_NJsonSchema_Annotations
@@ -18414,10 +18415,29 @@ from sods_packages.imported.nix_nginx_sso import nix_nginx_sso
 from sods_packages.imported.nix_ngircd import nix_ngircd
 from sods_packages.imported.nix_ngrep import nix_ngrep
 from sods_packages.imported.nix_ngrok import nix_ngrok
+from sods_packages.imported.nix_ngrrram import nix_ngrrram
+from sods_packages.imported.nix_ngspice import nix_ngspice
 from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
 from sods_packages.imported.nix_ngtcp2_1_26_0 import nix_ngtcp2_1_26_0
+from sods_packages.imported.nix_nh import nix_nh
 from sods_packages.imported.nix_nh3 import nix_nh3
+from sods_packages.imported.nix_nheko import nix_nheko
+from sods_packages.imported.nix_nhost_cli import nix_nhost_cli
+from sods_packages.imported.nix_ni import nix_ni
+from sods_packages.imported.nix_nibtools import nix_nibtools
+from sods_packages.imported.nix_nice_dcv_client import nix_nice_dcv_client
+from sods_packages.imported.nix_nickel import nix_nickel
+from sods_packages.imported.nix_nicotine_plus import nix_nicotine_plus
+from sods_packages.imported.nix_nicstat import nix_nicstat
+from sods_packages.imported.nix_niff import nix_niff
+from sods_packages.imported.nix_nifi import nix_nifi
+from sods_packages.imported.nix_nifskope import nix_nifskope
 from sods_packages.imported.nix_nifticlib import nix_nifticlib
+from sods_packages.imported.nix_niftyreg import nix_niftyreg
+from sods_packages.imported.nix_niftyseg import nix_niftyseg
+from sods_packages.imported.nix_nightdiamond_cursors import nix_nightdiamond_cursors
+from sods_packages.imported.nix_nih_plug import nix_nih_plug
+from sods_packages.imported.nix_nihstro import nix_nihstro
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_niquests import nix_niquests
 from sods_packages.imported.nix_nix import nix_nix
@@ -18659,6 +18679,7 @@ from sods_packages.imported.nix_openblas import nix_openblas
 from sods_packages.imported.nix_opencamlib import nix_opencamlib
 from sods_packages.imported.nix_opencascade_occt import nix_opencascade_occt
 from sods_packages.imported.nix_opencascade_occt_7_6_2 import nix_opencascade_occt_7_6_2
+from sods_packages.imported.nix_opencbm import nix_opencbm
 from sods_packages.imported.nix_opencc import nix_opencc
 from sods_packages.imported.nix_opencl_clhpp import nix_opencl_clhpp
 from sods_packages.imported.nix_opencl_headers import nix_opencl_headers
@@ -19501,6 +19522,7 @@ from sods_packages.imported.nix_qrupdate import nix_qrupdate
 from sods_packages.imported.nix_qscintilla_qt5 import nix_qscintilla_qt5
 from sods_packages.imported.nix_qscintilla_qt6 import nix_qscintilla_qt6
 from sods_packages.imported.nix_qt_color_widgets import nix_qt_color_widgets
+from sods_packages.imported.nix_qt_jdenticon import nix_qt_jdenticon
 from sods_packages.imported.nix_qt3d import nix_qt3d
 from sods_packages.imported.nix_qt3d_5_15_19 import nix_qt3d_5_15_19
 from sods_packages.imported.nix_qt5compat import nix_qt5compat
@@ -23125,6 +23147,7 @@ PACKAGES: Map[str, Package] = Map([
   ('NETStandard.Library-2.0.0', nix_NETStandard_Library_2_0_0),
   ('NETStandard.Library.Ref', nix_NETStandard_Library_Ref),
   ('NEbml', nix_NEbml),
+  ('NGT', nix_NGT),
   ('NGettext', nix_NGettext),
   ('NJsonSchema', nix_NJsonSchema),
   ('NJsonSchema.Annotations', nix_NJsonSchema_Annotations),
@@ -39587,10 +39610,29 @@ PACKAGES: Map[str, Package] = Map([
   ('ngircd', nix_ngircd),
   ('ngrep', nix_ngrep),
   ('ngrok', nix_ngrok),
+  ('ngrrram', nix_ngrrram),
+  ('ngspice', nix_ngspice),
   ('ngtcp2', nix_ngtcp2),
   ('ngtcp2-1.26.0', nix_ngtcp2_1_26_0),
+  ('nh', nix_nh),
   ('nh3', nix_nh3),
+  ('nheko', nix_nheko),
+  ('nhost-cli', nix_nhost_cli),
+  ('ni', nix_ni),
+  ('nibtools', nix_nibtools),
+  ('nice-dcv-client', nix_nice_dcv_client),
+  ('nickel', nix_nickel),
+  ('nicotine-plus', nix_nicotine_plus),
+  ('nicstat', nix_nicstat),
+  ('niff', nix_niff),
+  ('nifi', nix_nifi),
+  ('nifskope', nix_nifskope),
   ('nifticlib', nix_nifticlib),
+  ('niftyreg', nix_niftyreg),
+  ('niftyseg', nix_niftyseg),
+  ('nightdiamond-cursors', nix_nightdiamond_cursors),
+  ('nih-plug', nix_nih_plug),
+  ('nihstro', nix_nihstro),
   ('ninja', nix_ninja),
   ('niquests', nix_niquests),
   ('nix', nix_nix),
@@ -39832,6 +39874,7 @@ PACKAGES: Map[str, Package] = Map([
   ('opencamlib', nix_opencamlib),
   ('opencascade-occt', nix_opencascade_occt),
   ('opencascade-occt-7.6.2', nix_opencascade_occt_7_6_2),
+  ('opencbm', nix_opencbm),
   ('opencc', nix_opencc),
   ('opencl-clhpp', nix_opencl_clhpp),
   ('opencl-headers', nix_opencl_headers),
@@ -40674,6 +40717,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qscintilla-qt5', nix_qscintilla_qt5),
   ('qscintilla-qt6', nix_qscintilla_qt6),
   ('qt-color-widgets', nix_qt_color_widgets),
+  ('qt-jdenticon', nix_qt_jdenticon),
   ('qt3d', nix_qt3d),
   ('qt3d-5.15.19', nix_qt3d_5_15_19),
   ('qt5compat', nix_qt5compat),
