@@ -9454,6 +9454,7 @@ from sods_packages.imported.nix_erlang import nix_erlang
 from sods_packages.imported.nix_erlang_27_3_4_21 import nix_erlang_27_3_4_21
 from sods_packages.imported.nix_erlang_29_2 import nix_erlang_29_2
 from sods_packages.imported.nix_erlang_language_platform import nix_erlang_language_platform
+from sods_packages.imported.nix_erlang27_3_4_21_hex import nix_erlang27_3_4_21_hex
 from sods_packages.imported.nix_erlang28_5_0_10_hex import nix_erlang28_5_0_10_hex
 from sods_packages.imported.nix_erlang29_2_hex import nix_erlang29_2_hex
 from sods_packages.imported.nix_erlfmt import nix_erlfmt
@@ -13703,6 +13704,7 @@ from sods_packages.imported.nix_inspector import nix_inspector
 from sods_packages.imported.nix_inspectrum import nix_inspectrum
 from sods_packages.imported.nix_inspircd import nix_inspircd
 from sods_packages.imported.nix_install_agent_skills import nix_install_agent_skills
+from sods_packages.imported.nix_install_freedesktop import nix_install_freedesktop
 from sods_packages.imported.nix_install_nothing import nix_install_nothing
 from sods_packages.imported.nix_installer import nix_installer
 from sods_packages.imported.nix_instaloader import nix_instaloader
@@ -21351,10 +21353,27 @@ from sods_packages.imported.nix_plasma_workspace import nix_plasma_workspace
 from sods_packages.imported.nix_plasma5support import nix_plasma5support
 from sods_packages.imported.nix_plasmavantage import nix_plasmavantage
 from sods_packages.imported.nix_plasmusic_toolbar import nix_plasmusic_toolbar
+from sods_packages.imported.nix_plasticity import nix_plasticity
+from sods_packages.imported.nix_plasticscm_client_core_unwrapped import nix_plasticscm_client_core_unwrapped
+from sods_packages.imported.nix_plasticscm_client_gui import nix_plasticscm_client_gui
+from sods_packages.imported.nix_plasticscm_client_gui_unwrapped import nix_plasticscm_client_gui_unwrapped
+from sods_packages.imported.nix_plasticscm_theme import nix_plasticscm_theme
+from sods_packages.imported.nix_plater import nix_plater
+from sods_packages.imported.nix_platform_folders import nix_platform_folders
 from sods_packages.imported.nix_platformdirs import nix_platformdirs
 from sods_packages.imported.nix_platformio import nix_platformio
+from sods_packages.imported.nix_platformsh import nix_platformsh
+from sods_packages.imported.nix_plattenalbum import nix_plattenalbum
+from sods_packages.imported.nix_plausible import nix_plausible
+from sods_packages.imported.nix_play import nix_play
+from sods_packages.imported.nix_play_with_mpv import nix_play_with_mpv
+from sods_packages.imported.nix_playball import nix_playball
+from sods_packages.imported.nix_playdate_sdk import nix_playdate_sdk
 from sods_packages.imported.nix_playerctl import nix_playerctl
+from sods_packages.imported.nix_playit import nix_playit
+from sods_packages.imported.nix_playonlinux import nix_playonlinux
 from sods_packages.imported.nix_playwright import nix_playwright
+from sods_packages.imported.nix_playwright_core import nix_playwright_core
 from sods_packages.imported.nix_plfit import nix_plfit
 from sods_packages.imported.nix_plib import nix_plib
 from sods_packages.imported.nix_plog import nix_plog
@@ -22974,6 +22993,7 @@ from sods_packages.imported.nix_th_orphans import nix_th_orphans
 from sods_packages.imported.nix_th_reify_many import nix_th_reify_many
 from sods_packages.imported.nix_the_foundation import nix_the_foundation
 from sods_packages.imported.nix_the_neue_black import nix_the_neue_black
+from sods_packages.imported.nix_the_platinum_searcher import nix_the_platinum_searcher
 from sods_packages.imported.nix_theora import nix_theora
 from sods_packages.imported.nix_thepeg import nix_thepeg
 from sods_packages.imported.nix_these import nix_these
@@ -23085,6 +23105,7 @@ from sods_packages.imported.nix_traitlets import nix_traitlets
 from sods_packages.imported.nix_transformers_base import nix_transformers_base
 from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
 from sods_packages.imported.nix_transmission import nix_transmission
+from sods_packages.imported.nix_trash_cli import nix_trash_cli
 from sods_packages.imported.nix_tre import nix_tre
 from sods_packages.imported.nix_tree_sitter import nix_tree_sitter
 from sods_packages.imported.nix_tree_sitter_0_25_2 import nix_tree_sitter_0_25_2
@@ -33208,6 +33229,7 @@ PACKAGES: Map[str, Package] = Map([
   ('erlang-27.3.4.21', nix_erlang_27_3_4_21),
   ('erlang-29.2', nix_erlang_29_2),
   ('erlang-language-platform', nix_erlang_language_platform),
+  ('erlang27.3.4.21-hex', nix_erlang27_3_4_21_hex),
   ('erlang28.5.0.10-hex', nix_erlang28_5_0_10_hex),
   ('erlang29.2-hex', nix_erlang29_2_hex),
   ('erlfmt', nix_erlfmt),
@@ -37457,6 +37479,7 @@ PACKAGES: Map[str, Package] = Map([
   ('inspectrum', nix_inspectrum),
   ('inspircd', nix_inspircd),
   ('install-agent-skills', nix_install_agent_skills),
+  ('install-freedesktop', nix_install_freedesktop),
   ('install-nothing', nix_install_nothing),
   ('installer', nix_installer),
   ('instaloader', nix_instaloader),
@@ -45105,10 +45128,27 @@ PACKAGES: Map[str, Package] = Map([
   ('plasma5support', nix_plasma5support),
   ('plasmavantage', nix_plasmavantage),
   ('plasmusic-toolbar', nix_plasmusic_toolbar),
+  ('plasticity', nix_plasticity),
+  ('plasticscm-client-core-unwrapped', nix_plasticscm_client_core_unwrapped),
+  ('plasticscm-client-gui', nix_plasticscm_client_gui),
+  ('plasticscm-client-gui-unwrapped', nix_plasticscm_client_gui_unwrapped),
+  ('plasticscm-theme', nix_plasticscm_theme),
+  ('plater', nix_plater),
+  ('platform-folders', nix_platform_folders),
   ('platformdirs', nix_platformdirs),
   ('platformio', nix_platformio),
+  ('platformsh', nix_platformsh),
+  ('plattenalbum', nix_plattenalbum),
+  ('plausible', nix_plausible),
+  ('play', nix_play),
+  ('play-with-mpv', nix_play_with_mpv),
+  ('playball', nix_playball),
+  ('playdate-sdk', nix_playdate_sdk),
   ('playerctl', nix_playerctl),
+  ('playit', nix_playit),
+  ('playonlinux', nix_playonlinux),
   ('playwright', nix_playwright),
+  ('playwright-core', nix_playwright_core),
   ('plfit', nix_plfit),
   ('plib', nix_plib),
   ('plog', nix_plog),
@@ -46728,6 +46768,7 @@ PACKAGES: Map[str, Package] = Map([
   ('th-reify-many', nix_th_reify_many),
   ('the-foundation', nix_the_foundation),
   ('the-neue-black', nix_the_neue_black),
+  ('the_platinum_searcher', nix_the_platinum_searcher),
   ('theora', nix_theora),
   ('thepeg', nix_thepeg),
   ('these', nix_these),
@@ -46839,6 +46880,7 @@ PACKAGES: Map[str, Package] = Map([
   ('transformers-base', nix_transformers_base),
   ('transformers-compat', nix_transformers_compat),
   ('transmission', nix_transmission),
+  ('trash-cli', nix_trash_cli),
   ('tre', nix_tre),
   ('tree-sitter', nix_tree_sitter),
   ('tree-sitter-0.25.2', nix_tree_sitter_0_25_2),
