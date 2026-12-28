@@ -20004,20 +20004,36 @@ from sods_packages.imported.nix_optics_th import nix_optics_th
 from sods_packages.imported.nix_optifine import nix_optifine
 from sods_packages.imported.nix_optiland_python_env import nix_optiland_python_env
 from sods_packages.imported.nix_optimism import nix_optimism
+from sods_packages.imported.nix_optinix import nix_optinix
 from sods_packages.imported.nix_optint import nix_optint
 from sods_packages.imported.nix_optional_args import nix_optional_args
+from sods_packages.imported.nix_optional_lite import nix_optional_lite
 from sods_packages.imported.nix_options import nix_options
 from sods_packages.imported.nix_optipng import nix_optipng
+from sods_packages.imported.nix_optnix import nix_optnix
 from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
 from sods_packages.imported.nix_optparse_generic import nix_optparse_generic
 from sods_packages.imported.nix_optparse_simple import nix_optparse_simple
 from sods_packages.imported.nix_opus import nix_opus
+from sods_packages.imported.nix_opus_tools import nix_opus_tools
 from sods_packages.imported.nix_opusfile import nix_opusfile
+from sods_packages.imported.nix_opustags import nix_opustags
+from sods_packages.imported.nix_oq import nix_oq
 from sods_packages.imported.nix_oqo0_SwaggerThemes import nix_oqo0_SwaggerThemes
 from sods_packages.imported.nix_or_tools import nix_or_tools
+from sods_packages.imported.nix_or1k_newlib import nix_or1k_newlib
+from sods_packages.imported.nix_oracle_instantclient import nix_oracle_instantclient
+from sods_packages.imported.nix_orage import nix_orage
+from sods_packages.imported.nix_oranchelo_icon_theme import nix_oranchelo_icon_theme
+from sods_packages.imported.nix_oranda import nix_oranda
+from sods_packages.imported.nix_orangefs import nix_orangefs
 from sods_packages.imported.nix_oras import nix_oras
+from sods_packages.imported.nix_orbiton import nix_orbiton
 from sods_packages.imported.nix_orbitron import nix_orbitron
+from sods_packages.imported.nix_orbuculum import nix_orbuculum
+from sods_packages.imported.nix_orbvis import nix_orbvis
 from sods_packages.imported.nix_orc import nix_orc
+from sods_packages.imported.nix_orca import nix_orca
 from sods_packages.imported.nix_orcania import nix_orcania
 from sods_packages.imported.nix_ordered_containers import nix_ordered_containers
 from sods_packages.imported.nix_ordered_set import nix_ordered_set
@@ -42530,20 +42546,36 @@ PACKAGES: Map[str, Package] = Map([
   ('optifine', nix_optifine),
   ('optiland-python-env', nix_optiland_python_env),
   ('optimism', nix_optimism),
+  ('optinix', nix_optinix),
   ('optint', nix_optint),
   ('optional-args', nix_optional_args),
+  ('optional-lite', nix_optional_lite),
   ('options', nix_options),
   ('optipng', nix_optipng),
+  ('optnix', nix_optnix),
   ('optparse-applicative', nix_optparse_applicative),
   ('optparse-generic', nix_optparse_generic),
   ('optparse-simple', nix_optparse_simple),
   ('opus', nix_opus),
+  ('opus-tools', nix_opus_tools),
   ('opusfile', nix_opusfile),
+  ('opustags', nix_opustags),
+  ('oq', nix_oq),
   ('oqo0.SwaggerThemes', nix_oqo0_SwaggerThemes),
   ('or-tools', nix_or_tools),
+  ('or1k-newlib', nix_or1k_newlib),
+  ('oracle-instantclient', nix_oracle_instantclient),
+  ('orage', nix_orage),
+  ('oranchelo-icon-theme', nix_oranchelo_icon_theme),
+  ('oranda', nix_oranda),
+  ('orangefs', nix_orangefs),
   ('oras', nix_oras),
+  ('orbiton', nix_orbiton),
   ('orbitron', nix_orbitron),
+  ('orbuculum', nix_orbuculum),
+  ('orbvis', nix_orbvis),
   ('orc', nix_orc),
+  ('orca', nix_orca),
   ('orcania', nix_orcania),
   ('ordered-containers', nix_ordered_containers),
   ('ordered-set', nix_ordered_set),
