@@ -5592,6 +5592,7 @@ from sods_packages.imported.nix_bsd_fingerd import nix_bsd_fingerd
 from sods_packages.imported.nix_bsd_games import nix_bsd_games
 from sods_packages.imported.nix_bsdbuild import nix_bsdbuild
 from sods_packages.imported.nix_bsdiff import nix_bsdiff
+from sods_packages.imported.nix_bsdiff4 import nix_bsdiff4
 from sods_packages.imported.nix_bsequencer import nix_bsequencer
 from sods_packages.imported.nix_bsh import nix_bsh
 from sods_packages.imported.nix_bshapr import nix_bshapr
@@ -11322,6 +11323,7 @@ from sods_packages.imported.nix_glean_parser import nix_glean_parser
 from sods_packages.imported.nix_glee import nix_glee
 from sods_packages.imported.nix_glew import nix_glew
 from sods_packages.imported.nix_glfw import nix_glfw
+from sods_packages.imported.nix_glfw_2_7_9 import nix_glfw_2_7_9
 from sods_packages.imported.nix_glfw_minecraft import nix_glfw_minecraft
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
@@ -16713,6 +16715,7 @@ from sods_packages.imported.nix_luacheck import nix_luacheck
 from sods_packages.imported.nix_luafilesystem import nix_luafilesystem
 from sods_packages.imported.nix_luaformatter import nix_luaformatter
 from sods_packages.imported.nix_luajit import nix_luajit
+from sods_packages.imported.nix_luajit_2_0_1791886455 import nix_luajit_2_0_1791886455
 from sods_packages.imported.nix_luajit_2_1_20260824 import nix_luajit_2_1_20260824
 from sods_packages.imported.nix_luakit import nix_luakit
 from sods_packages.imported.nix_luanti import nix_luanti
@@ -20583,13 +20586,36 @@ from sods_packages.imported.nix_pathable import nix_pathable
 from sods_packages.imported.nix_pathlib2 import nix_pathlib2
 from sods_packages.imported.nix_pathspec import nix_pathspec
 from sods_packages.imported.nix_pathvalidate import nix_pathvalidate
+from sods_packages.imported.nix_pathvector import nix_pathvector
 from sods_packages.imported.nix_pathways_into_darkness import nix_pathways_into_darkness
 from sods_packages.imported.nix_patience import nix_patience
 from sods_packages.imported.nix_patience_diff import nix_patience_diff
 from sods_packages.imported.nix_patool import nix_patool
+from sods_packages.imported.nix_patray import nix_patray
 from sods_packages.imported.nix_patricia_tree import nix_patricia_tree
+from sods_packages.imported.nix_patroni import nix_patroni
 from sods_packages.imported.nix_patsh import nix_patsh
 from sods_packages.imported.nix_patsy import nix_patsy
+from sods_packages.imported.nix_pattypan import nix_pattypan
+from sods_packages.imported.nix_paulstretch import nix_paulstretch
+from sods_packages.imported.nix_paup_cli import nix_paup_cli
+from sods_packages.imported.nix_pavolctld import nix_pavolctld
+from sods_packages.imported.nix_pavucontrol import nix_pavucontrol
+from sods_packages.imported.nix_pawn_appetit import nix_pawn_appetit
+from sods_packages.imported.nix_pax import nix_pax
+from sods_packages.imported.nix_pax_britannica import nix_pax_britannica
+from sods_packages.imported.nix_pax_utils import nix_pax_utils
+from sods_packages.imported.nix_paxctl import nix_paxctl
+from sods_packages.imported.nix_paxtest import nix_paxtest
+from sods_packages.imported.nix_pay_respects import nix_pay_respects
+from sods_packages.imported.nix_payload_dumper_go import nix_payload_dumper_go
+from sods_packages.imported.nix_payload_dumper import nix_payload_dumper
+from sods_packages.imported.nix_payloadsallthethings import nix_payloadsallthethings
+from sods_packages.imported.nix_payme import nix_payme
+from sods_packages.imported.nix_pazi import nix_pazi
+from sods_packages.imported.nix_pb import nix_pb
+from sods_packages.imported.nix_pb_cli_unstable import nix_pb_cli_unstable
+from sods_packages.imported.nix_pbc import nix_pbc
 from sods_packages.imported.nix_pbkdf2 import nix_pbkdf2
 from sods_packages.imported.nix_pbr import nix_pbr
 from sods_packages.imported.nix_pcap_format import nix_pcap_format
@@ -28630,6 +28656,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bsd-games', nix_bsd_games),
   ('bsdbuild', nix_bsdbuild),
   ('bsdiff', nix_bsdiff),
+  ('bsdiff4', nix_bsdiff4),
   ('bsequencer', nix_bsequencer),
   ('bsh', nix_bsh),
   ('bshapr', nix_bshapr),
@@ -34360,6 +34387,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glee', nix_glee),
   ('glew', nix_glew),
   ('glfw', nix_glfw),
+  ('glfw-2.7.9', nix_glfw_2_7_9),
   ('glfw-minecraft', nix_glfw_minecraft),
   ('glib', nix_glib),
   ('glib-2.90.1', nix_glib_2_90_1),
@@ -39751,6 +39779,7 @@ PACKAGES: Map[str, Package] = Map([
   ('luafilesystem', nix_luafilesystem),
   ('luaformatter', nix_luaformatter),
   ('luajit', nix_luajit),
+  ('luajit-2.0.1791886455', nix_luajit_2_0_1791886455),
   ('luajit-2.1-20260824', nix_luajit_2_1_20260824),
   ('luakit', nix_luakit),
   ('luanti', nix_luanti),
@@ -43621,13 +43650,36 @@ PACKAGES: Map[str, Package] = Map([
   ('pathlib2', nix_pathlib2),
   ('pathspec', nix_pathspec),
   ('pathvalidate', nix_pathvalidate),
+  ('pathvector', nix_pathvector),
   ('pathways-into-darkness', nix_pathways_into_darkness),
   ('patience', nix_patience),
   ('patience_diff', nix_patience_diff),
   ('patool', nix_patool),
+  ('patray', nix_patray),
   ('patricia-tree', nix_patricia_tree),
+  ('patroni', nix_patroni),
   ('patsh', nix_patsh),
   ('patsy', nix_patsy),
+  ('pattypan', nix_pattypan),
+  ('paulstretch', nix_paulstretch),
+  ('paup-cli', nix_paup_cli),
+  ('pavolctld', nix_pavolctld),
+  ('pavucontrol', nix_pavucontrol),
+  ('pawn-appetit', nix_pawn_appetit),
+  ('pax', nix_pax),
+  ('pax-britannica', nix_pax_britannica),
+  ('pax-utils', nix_pax_utils),
+  ('paxctl', nix_paxctl),
+  ('paxtest', nix_paxtest),
+  ('pay-respects', nix_pay_respects),
+  ('payload-dumper-go', nix_payload_dumper_go),
+  ('payload_dumper', nix_payload_dumper),
+  ('payloadsallthethings', nix_payloadsallthethings),
+  ('payme', nix_payme),
+  ('pazi', nix_pazi),
+  ('pb', nix_pb),
+  ('pb_cli-unstable', nix_pb_cli_unstable),
+  ('pbc', nix_pbc),
   ('pbkdf2', nix_pbkdf2),
   ('pbr', nix_pbr),
   ('pcap-format', nix_pcap_format),
