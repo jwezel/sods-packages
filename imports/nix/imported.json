@@ -120396,32 +120396,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openems"
   },
+  "opener": {
+    "attr": "opener",
+    "module": "nix_opener",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opener"
+  },
   "openexr": {
-    "attr": "dependency:/nix/store/1kml3cf59adp7ikqhq6lxsrkiisknp7i-openexr-3.5.4.drv",
+    "attr": "openexr",
     "module": "nix_openexr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openexr"
   },
   "openfec": {
-    "attr": "dependency:/nix/store/3lazh3x42vhfmqg7z5cicv0a5zmcmny4-openfec-1.4.2.12.drv",
+    "attr": "openfec",
     "module": "nix_openfec",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openfec"
   },
+  "openfga": {
+    "attr": "openfga",
+    "module": "nix_openfga",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openfga"
+  },
+  "openfga-cli": {
+    "attr": "openfga-cli",
+    "module": "nix_openfga_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openfga_cli"
+  },
+  "openfoam": {
+    "attr": "openfoam",
+    "module": "nix_openfoam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openfoam"
+  },
+  "openfoam-unwrapped": {
+    "attr": "openfoam-unwrapped",
+    "module": "nix_openfoam_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openfoam_unwrapped"
+  },
+  "openfortivpn": {
+    "attr": "openfortivpn",
+    "module": "nix_openfortivpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openfortivpn"
+  },
+  "openfortivpn-webview-qt": {
+    "attr": "openfortivpn-webview-qt",
+    "module": "nix_openfortivpn_webview_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openfortivpn_webview_qt"
+  },
+  "openfpgaloader": {
+    "attr": "openfpgaloader",
+    "module": "nix_openfpgaloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openfpgaloader"
+  },
+  "openfreebuds": {
+    "attr": "openfreebuds",
+    "module": "nix_openfreebuds",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openfreebuds"
+  },
   "openfst": {
-    "attr": "dependency:/nix/store/am53p3bvyzqva9yzx6x7z61xcfpjg99h-openfst-1.8.4.drv",
+    "attr": "openfst",
     "module": "nix_openfst",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openfst"
   },
+  "openfx": {
+    "attr": "openfx",
+    "module": "nix_openfx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openfx"
+  },
+  "opengamepadui": {
+    "attr": "opengamepadui",
+    "module": "nix_opengamepadui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opengamepadui"
+  },
+  "opengist": {
+    "attr": "opengist",
+    "module": "nix_opengist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opengist"
+  },
+  "opengothic": {
+    "attr": "opengothic",
+    "module": "nix_opengothic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opengothic"
+  },
+  "opengrm-ngram": {
+    "attr": "opengrm-ngram",
+    "module": "nix_opengrm_ngram",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opengrm_ngram"
+  },
+  "opengrok": {
+    "attr": "opengrok",
+    "module": "nix_opengrok",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opengrok"
+  },
+  "opengv": {
+    "attr": "opengv",
+    "module": "nix_opengv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_opengv"
+  },
   "openh264": {
-    "attr": "dependency:/nix/store/b5ky6x9np1i144aimvmbkv91jchn6bd1-openh264-2.6.0.drv",
+    "attr": "openh264",
     "module": "nix_openh264",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openh264"
   },
+  "openhack": {
+    "attr": "openhack",
+    "module": "nix_openhack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openhack"
+  },
+  "openhantek6022": {
+    "attr": "openhantek6022",
+    "module": "nix_openhantek6022",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openhantek6022"
+  },
+  "openhue-cli": {
+    "attr": "openhue-cli",
+    "module": "nix_openhue_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openhue_cli"
+  },
   "openimagedenoise": {
-    "attr": "dependency:/nix/store/qlrv2p1q68r41ck5amxd5nj5d13d01z8-openimagedenoise-2.4.1.drv",
+    "attr": "openimagedenoise",
     "module": "nix_openimagedenoise",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openimagedenoise"

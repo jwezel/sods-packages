@@ -19595,10 +19595,29 @@ from sods_packages.imported.nix_opendmarc import nix_opendmarc
 from sods_packages.imported.nix_opendune import nix_opendune
 from sods_packages.imported.nix_opendungeons import nix_opendungeons
 from sods_packages.imported.nix_openems import nix_openems
+from sods_packages.imported.nix_opener import nix_opener
 from sods_packages.imported.nix_openexr import nix_openexr
 from sods_packages.imported.nix_openfec import nix_openfec
+from sods_packages.imported.nix_openfga import nix_openfga
+from sods_packages.imported.nix_openfga_cli import nix_openfga_cli
+from sods_packages.imported.nix_openfoam import nix_openfoam
+from sods_packages.imported.nix_openfoam_unwrapped import nix_openfoam_unwrapped
+from sods_packages.imported.nix_openfortivpn import nix_openfortivpn
+from sods_packages.imported.nix_openfortivpn_webview_qt import nix_openfortivpn_webview_qt
+from sods_packages.imported.nix_openfpgaloader import nix_openfpgaloader
+from sods_packages.imported.nix_openfreebuds import nix_openfreebuds
 from sods_packages.imported.nix_openfst import nix_openfst
+from sods_packages.imported.nix_openfx import nix_openfx
+from sods_packages.imported.nix_opengamepadui import nix_opengamepadui
+from sods_packages.imported.nix_opengist import nix_opengist
+from sods_packages.imported.nix_opengothic import nix_opengothic
+from sods_packages.imported.nix_opengrm_ngram import nix_opengrm_ngram
+from sods_packages.imported.nix_opengrok import nix_opengrok
+from sods_packages.imported.nix_opengv import nix_opengv
 from sods_packages.imported.nix_openh264 import nix_openh264
+from sods_packages.imported.nix_openhack import nix_openhack
+from sods_packages.imported.nix_openhantek6022 import nix_openhantek6022
+from sods_packages.imported.nix_openhue_cli import nix_openhue_cli
 from sods_packages.imported.nix_openimagedenoise import nix_openimagedenoise
 from sods_packages.imported.nix_openimageio import nix_openimageio
 from sods_packages.imported.nix_openjdk import nix_openjdk
@@ -41734,10 +41753,29 @@ PACKAGES: Map[str, Package] = Map([
   ('opendune', nix_opendune),
   ('opendungeons', nix_opendungeons),
   ('openems', nix_openems),
+  ('opener', nix_opener),
   ('openexr', nix_openexr),
   ('openfec', nix_openfec),
+  ('openfga', nix_openfga),
+  ('openfga-cli', nix_openfga_cli),
+  ('openfoam', nix_openfoam),
+  ('openfoam-unwrapped', nix_openfoam_unwrapped),
+  ('openfortivpn', nix_openfortivpn),
+  ('openfortivpn-webview-qt', nix_openfortivpn_webview_qt),
+  ('openfpgaloader', nix_openfpgaloader),
+  ('openfreebuds', nix_openfreebuds),
   ('openfst', nix_openfst),
+  ('openfx', nix_openfx),
+  ('opengamepadui', nix_opengamepadui),
+  ('opengist', nix_opengist),
+  ('opengothic', nix_opengothic),
+  ('opengrm-ngram', nix_opengrm_ngram),
+  ('opengrok', nix_opengrok),
+  ('opengv', nix_opengv),
   ('openh264', nix_openh264),
+  ('openhack', nix_openhack),
+  ('openhantek6022', nix_openhantek6022),
+  ('openhue-cli', nix_openhue_cli),
   ('openimagedenoise', nix_openimagedenoise),
   ('openimageio', nix_openimageio),
   ('openjdk', nix_openjdk),
