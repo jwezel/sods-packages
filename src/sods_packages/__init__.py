@@ -9527,6 +9527,7 @@ from sods_packages.imported.nix_filecheck import nix_filecheck
 from sods_packages.imported.nix_filegive import nix_filegive
 from sods_packages.imported.nix_fileinfo import nix_fileinfo
 from sods_packages.imported.nix_filelock import nix_filelock
+from sods_packages.imported.nix_filelock_0_1_1_9 import nix_filelock_0_1_1_9
 from sods_packages.imported.nix_filemanip import nix_filemanip
 from sods_packages.imported.nix_filen_cli import nix_filen_cli
 from sods_packages.imported.nix_filen_desktop import nix_filen_desktop
@@ -10172,6 +10173,7 @@ from sods_packages.imported.nix_fused_effects import nix_fused_effects
 from sods_packages.imported.nix_fusee_interfacee_tk import nix_fusee_interfacee_tk
 from sods_packages.imported.nix_fusee_nano import nix_fusee_nano
 from sods_packages.imported.nix_fusesoc import nix_fusesoc
+from sods_packages.imported.nix_fusion_plugin_types import nix_fusion_plugin_types
 from sods_packages.imported.nix_fusioninventory_agent import nix_fusioninventory_agent
 from sods_packages.imported.nix_fusuma import nix_fusuma
 from sods_packages.imported.nix_fut import nix_fut
@@ -12297,6 +12299,7 @@ from sods_packages.imported.nix_herdr_core import nix_herdr_core
 from sods_packages.imported.nix_herdr_desktop import nix_herdr_desktop
 from sods_packages.imported.nix_here import nix_here
 from sods_packages.imported.nix_heretic_llm import nix_heretic_llm
+from sods_packages.imported.nix_hermes_json import nix_hermes_json
 from sods_packages.imported.nix_hermit import nix_hermit
 from sods_packages.imported.nix_heroic import nix_heroic
 from sods_packages.imported.nix_heroic_unwrapped import nix_heroic_unwrapped
@@ -18521,13 +18524,32 @@ from sods_packages.imported.nix_nix_flake import nix_nix_flake
 from sods_packages.imported.nix_nix_flake_2_34_9 import nix_nix_flake_2_34_9
 from sods_packages.imported.nix_nix_flake_2_35_6 import nix_nix_flake_2_35_6
 from sods_packages.imported.nix_nix_flake_c import nix_nix_flake_c
+from sods_packages.imported.nix_nix_forecast import nix_nix_forecast
 from sods_packages.imported.nix_nix_functional_tests import nix_nix_functional_tests
 from sods_packages.imported.nix_nix_functional_tests_2_34_9 import nix_nix_functional_tests_2_34_9
+from sods_packages.imported.nix_nix_graph import nix_nix_graph
+from sods_packages.imported.nix_nix_health import nix_nix_health
+from sods_packages.imported.nix_nix_heuristic_gc import nix_nix_heuristic_gc
+from sods_packages.imported.nix_nix_index import nix_nix_index
+from sods_packages.imported.nix_nix_init import nix_nix_init
+from sods_packages.imported.nix_nix_inspect import nix_nix_inspect
+from sods_packages.imported.nix_nix_janitor import nix_nix_janitor
+from sods_packages.imported.nix_nix_ld import nix_nix_ld
+from sods_packages.imported.nix_nix_lib_nmd import nix_nix_lib_nmd
+from sods_packages.imported.nix_nix_lib_nmt import nix_nix_lib_nmt
 from sods_packages.imported.nix_nix_main import nix_nix_main
 from sods_packages.imported.nix_nix_main_2_34_9 import nix_nix_main_2_34_9
 from sods_packages.imported.nix_nix_main_2_35_6 import nix_nix_main_2_35_6
 from sods_packages.imported.nix_nix_main_c import nix_nix_main_c
+from sods_packages.imported.nix_nix_manipulator import nix_nix_manipulator
+from sods_packages.imported.nix_nix_melt import nix_nix_melt
+from sods_packages.imported.nix_nix_olde import nix_nix_olde
+from sods_packages.imported.nix_nix_output_monitor import nix_nix_output_monitor
 from sods_packages.imported.nix_nix_perl import nix_nix_perl
+from sods_packages.imported.nix_nix_pin import nix_nix_pin
+from sods_packages.imported.nix_nix_playground import nix_nix_playground
+from sods_packages.imported.nix_nix_plugins import nix_nix_plugins
+from sods_packages.imported.nix_nix_prefetch import nix_nix_prefetch
 from sods_packages.imported.nix_nix_store import nix_nix_store
 from sods_packages.imported.nix_nix_store_2_34_9 import nix_nix_store_2_34_9
 from sods_packages.imported.nix_nix_store_2_35_6 import nix_nix_store_2_35_6
@@ -19959,6 +19981,7 @@ from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
 from sods_packages.imported.nix_rustc_demangle import nix_rustc_demangle
 from sods_packages.imported.nix_rustfmt import nix_rustfmt
+from sods_packages.imported.nix_rustworkx import nix_rustworkx
 from sods_packages.imported.nix_rutabaga_gfx import nix_rutabaga_gfx
 from sods_packages.imported.nix_rvar import nix_rvar
 from sods_packages.imported.nix_rygel import nix_rygel
@@ -20343,6 +20366,7 @@ from sods_packages.imported.nix_strawberry_graphql_django import nix_strawberry_
 from sods_packages.imported.nix_streaming import nix_streaming
 from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
 from sods_packages.imported.nix_streamlit import nix_streamlit
+from sods_packages.imported.nix_streamly_core import nix_streamly_core
 from sods_packages.imported.nix_streamvbyte import nix_streamvbyte
 from sods_packages.imported.nix_strict import nix_strict
 from sods_packages.imported.nix_strict_rfc3339 import nix_strict_rfc3339
@@ -30794,6 +30818,7 @@ PACKAGES: Map[str, Package] = Map([
   ('filegive', nix_filegive),
   ('fileinfo', nix_fileinfo),
   ('filelock', nix_filelock),
+  ('filelock-0.1.1.9', nix_filelock_0_1_1_9),
   ('filemanip', nix_filemanip),
   ('filen-cli', nix_filen_cli),
   ('filen-desktop', nix_filen_desktop),
@@ -31439,6 +31464,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fusee-interfacee-tk', nix_fusee_interfacee_tk),
   ('fusee-nano', nix_fusee_nano),
   ('fusesoc', nix_fusesoc),
+  ('fusion-plugin-types', nix_fusion_plugin_types),
   ('fusioninventory-agent', nix_fusioninventory_agent),
   ('fusuma', nix_fusuma),
   ('fut', nix_fut),
@@ -33564,6 +33590,7 @@ PACKAGES: Map[str, Package] = Map([
   ('herdr-desktop', nix_herdr_desktop),
   ('here', nix_here),
   ('heretic-llm', nix_heretic_llm),
+  ('hermes-json', nix_hermes_json),
   ('hermit', nix_hermit),
   ('heroic', nix_heroic),
   ('heroic-unwrapped', nix_heroic_unwrapped),
@@ -39788,13 +39815,32 @@ PACKAGES: Map[str, Package] = Map([
   ('nix-flake-2.34.9', nix_nix_flake_2_34_9),
   ('nix-flake-2.35.6', nix_nix_flake_2_35_6),
   ('nix-flake-c', nix_nix_flake_c),
+  ('nix-forecast', nix_nix_forecast),
   ('nix-functional-tests', nix_nix_functional_tests),
   ('nix-functional-tests-2.34.9', nix_nix_functional_tests_2_34_9),
+  ('nix-graph', nix_nix_graph),
+  ('nix-health', nix_nix_health),
+  ('nix-heuristic-gc', nix_nix_heuristic_gc),
+  ('nix-index', nix_nix_index),
+  ('nix-init', nix_nix_init),
+  ('nix-inspect', nix_nix_inspect),
+  ('nix-janitor', nix_nix_janitor),
+  ('nix-ld', nix_nix_ld),
+  ('nix-lib-nmd', nix_nix_lib_nmd),
+  ('nix-lib-nmt', nix_nix_lib_nmt),
   ('nix-main', nix_nix_main),
   ('nix-main-2.34.9', nix_nix_main_2_34_9),
   ('nix-main-2.35.6', nix_nix_main_2_35_6),
   ('nix-main-c', nix_nix_main_c),
+  ('nix-manipulator', nix_nix_manipulator),
+  ('nix-melt', nix_nix_melt),
+  ('nix-olde', nix_nix_olde),
+  ('nix-output-monitor', nix_nix_output_monitor),
   ('nix-perl', nix_nix_perl),
+  ('nix-pin', nix_nix_pin),
+  ('nix-playground', nix_nix_playground),
+  ('nix-plugins', nix_nix_plugins),
+  ('nix-prefetch', nix_nix_prefetch),
   ('nix-store', nix_nix_store),
   ('nix-store-2.34.9', nix_nix_store_2_34_9),
   ('nix-store-2.35.6', nix_nix_store_2_35_6),
@@ -41226,6 +41272,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rustc-bootstrap', nix_rustc_bootstrap),
   ('rustc-demangle', nix_rustc_demangle),
   ('rustfmt', nix_rustfmt),
+  ('rustworkx', nix_rustworkx),
   ('rutabaga_gfx', nix_rutabaga_gfx),
   ('rvar', nix_rvar),
   ('rygel', nix_rygel),
@@ -41610,6 +41657,7 @@ PACKAGES: Map[str, Package] = Map([
   ('streaming', nix_streaming),
   ('streaming-commons', nix_streaming_commons),
   ('streamlit', nix_streamlit),
+  ('streamly-core', nix_streamly_core),
   ('streamvbyte', nix_streamvbyte),
   ('strict', nix_strict),
   ('strict-rfc3339', nix_strict_rfc3339),
