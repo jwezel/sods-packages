@@ -1122,6 +1122,7 @@ from sods_packages.imported.nix_Material_Icons_Avalonia_2_2_0 import nix_Materia
 from sods_packages.imported.nix_Math_Random_ISAAC import nix_Math_Random_ISAAC
 from sods_packages.imported.nix_MatrixZulipBridge import nix_MatrixZulipBridge
 from sods_packages.imported.nix_McMaster_Extensions_CommandLineUtils import nix_McMaster_Extensions_CommandLineUtils
+from sods_packages.imported.nix_McMaster_Extensions_CommandLineUtils_2_2_5 import nix_McMaster_Extensions_CommandLineUtils_2_2_5
 from sods_packages.imported.nix_MediatR import nix_MediatR
 from sods_packages.imported.nix_MeerK40t import nix_MeerK40t
 from sods_packages.imported.nix_MegaApiClient import nix_MegaApiClient
@@ -2586,6 +2587,7 @@ from sods_packages.imported.nix_System_ComponentModel import nix_System_Componen
 from sods_packages.imported.nix_System_ComponentModel_4_3_0 import nix_System_ComponentModel_4_3_0
 from sods_packages.imported.nix_System_ComponentModel_Annotations import nix_System_ComponentModel_Annotations
 from sods_packages.imported.nix_System_ComponentModel_Annotations_4_3_0 import nix_System_ComponentModel_Annotations_4_3_0
+from sods_packages.imported.nix_System_ComponentModel_Annotations_4_4_1 import nix_System_ComponentModel_Annotations_4_4_1
 from sods_packages.imported.nix_System_ComponentModel_Annotations_5_0_0 import nix_System_ComponentModel_Annotations_5_0_0
 from sods_packages.imported.nix_System_ComponentModel_Composition import nix_System_ComponentModel_Composition
 from sods_packages.imported.nix_System_ComponentModel_Composition_4_5_0 import nix_System_ComponentModel_Composition_4_5_0
@@ -18005,12 +18007,33 @@ from sods_packages.imported.nix_napalm import nix_napalm
 from sods_packages.imported.nix_napari import nix_napari
 from sods_packages.imported.nix_napi_rs_cli import nix_napi_rs_cli
 from sods_packages.imported.nix_naps2 import nix_naps2
+from sods_packages.imported.nix_nar_serve import nix_nar_serve
+from sods_packages.imported.nix_narchive import nix_narchive
+from sods_packages.imported.nix_narrowlink import nix_narrowlink
+from sods_packages.imported.nix_narsil import nix_narsil
 from sods_packages.imported.nix_narwhals import nix_narwhals
 from sods_packages.imported.nix_nas import nix_nas
+from sods_packages.imported.nix_nasctui import nix_nasctui
+from sods_packages.imported.nix_nasin_nanpa import nix_nasin_nanpa
+from sods_packages.imported.nix_nasin_nanpa_helvetica import nix_nasin_nanpa_helvetica
+from sods_packages.imported.nix_nasin_nanpa_ucsur import nix_nasin_nanpa_ucsur
 from sods_packages.imported.nix_nasm import nix_nasm
+from sods_packages.imported.nix_nasmfmt import nix_nasmfmt
+from sods_packages.imported.nix_nasty import nix_nasty
+from sods_packages.imported.nix_nat_traverse import nix_nat_traverse
+from sods_packages.imported.nix_national_park_typeface import nix_national_park_typeface
 from sods_packages.imported.nix_nativefiledialog_extended import nix_nativefiledialog_extended
+from sods_packages.imported.nix_natls import nix_natls
+from sods_packages.imported.nix_natron import nix_natron
+from sods_packages.imported.nix_nats_kafka import nix_nats_kafka
+from sods_packages.imported.nix_nats_server import nix_nats_server
+from sods_packages.imported.nix_nats_top import nix_nats_top
+from sods_packages.imported.nix_natscli import nix_natscli
 from sods_packages.imported.nix_natsort import nix_natsort
+from sods_packages.imported.nix_natural_docs import nix_natural_docs
 from sods_packages.imported.nix_nautilus import nix_nautilus
+from sods_packages.imported.nix_nautilus_open_any_terminal import nix_nautilus_open_any_terminal
+from sods_packages.imported.nix_nautilus_open_in_blackbox import nix_nautilus_open_in_blackbox
 from sods_packages.imported.nix_nautilus_python import nix_nautilus_python
 from sods_packages.imported.nix_nauty import nix_nauty
 from sods_packages.imported.nix_nbclient import nix_nbclient
@@ -21859,6 +21882,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Math-Random-ISAAC', nix_Math_Random_ISAAC),
   ('MatrixZulipBridge', nix_MatrixZulipBridge),
   ('McMaster.Extensions.CommandLineUtils', nix_McMaster_Extensions_CommandLineUtils),
+  ('McMaster.Extensions.CommandLineUtils-2.2.5', nix_McMaster_Extensions_CommandLineUtils_2_2_5),
   ('MediatR', nix_MediatR),
   ('MeerK40t', nix_MeerK40t),
   ('MegaApiClient', nix_MegaApiClient),
@@ -23323,6 +23347,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.ComponentModel-4.3.0', nix_System_ComponentModel_4_3_0),
   ('System.ComponentModel.Annotations', nix_System_ComponentModel_Annotations),
   ('System.ComponentModel.Annotations-4.3.0', nix_System_ComponentModel_Annotations_4_3_0),
+  ('System.ComponentModel.Annotations-4.4.1', nix_System_ComponentModel_Annotations_4_4_1),
   ('System.ComponentModel.Annotations-5.0.0', nix_System_ComponentModel_Annotations_5_0_0),
   ('System.ComponentModel.Composition', nix_System_ComponentModel_Composition),
   ('System.ComponentModel.Composition-4.5.0', nix_System_ComponentModel_Composition_4_5_0),
@@ -38742,12 +38767,33 @@ PACKAGES: Map[str, Package] = Map([
   ('napari', nix_napari),
   ('napi-rs-cli', nix_napi_rs_cli),
   ('naps2', nix_naps2),
+  ('nar-serve', nix_nar_serve),
+  ('narchive', nix_narchive),
+  ('narrowlink', nix_narrowlink),
+  ('narsil', nix_narsil),
   ('narwhals', nix_narwhals),
   ('nas', nix_nas),
+  ('nasctui', nix_nasctui),
+  ('nasin-nanpa', nix_nasin_nanpa),
+  ('nasin-nanpa-helvetica', nix_nasin_nanpa_helvetica),
+  ('nasin-nanpa-ucsur', nix_nasin_nanpa_ucsur),
   ('nasm', nix_nasm),
+  ('nasmfmt', nix_nasmfmt),
+  ('nasty', nix_nasty),
+  ('nat-traverse', nix_nat_traverse),
+  ('national-park-typeface', nix_national_park_typeface),
   ('nativefiledialog-extended', nix_nativefiledialog_extended),
+  ('natls', nix_natls),
+  ('natron', nix_natron),
+  ('nats-kafka', nix_nats_kafka),
+  ('nats-server', nix_nats_server),
+  ('nats-top', nix_nats_top),
+  ('natscli', nix_natscli),
   ('natsort', nix_natsort),
+  ('natural-docs', nix_natural_docs),
   ('nautilus', nix_nautilus),
+  ('nautilus-open-any-terminal', nix_nautilus_open_any_terminal),
+  ('nautilus-open-in-blackbox', nix_nautilus_open_in_blackbox),
   ('nautilus-python', nix_nautilus_python),
   ('nauty', nix_nauty),
   ('nbclient', nix_nbclient),
