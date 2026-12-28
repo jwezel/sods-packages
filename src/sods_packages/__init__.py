@@ -19267,6 +19267,7 @@ from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
 from sods_packages.imported.nix_nodejs_26_15_0 import nix_nodejs_26_15_0
 from sods_packages.imported.nix_nodejs_slim import nix_nodejs_slim
 from sods_packages.imported.nix_nodejs_slim_22_24_0 import nix_nodejs_slim_22_24_0
+from sods_packages.imported.nix_nodejs_slim_26_15_0 import nix_nodejs_slim_26_15_0
 from sods_packages.imported.nix_nodemon import nix_nodemon
 from sods_packages.imported.nix_nodenv import nix_nodenv
 from sods_packages.imported.nix_nodepy_runtime import nix_nodepy_runtime
@@ -21465,13 +21466,33 @@ from sods_packages.imported.nix_pnut import nix_pnut
 from sods_packages.imported.nix_po4a import nix_po4a
 from sods_packages.imported.nix_pocket_casts import nix_pocket_casts
 from sods_packages.imported.nix_pocket_id import nix_pocket_id
+from sods_packages.imported.nix_pocket_tts import nix_pocket_tts
+from sods_packages.imported.nix_pocketbase import nix_pocketbase
 from sods_packages.imported.nix_pocketsphinx import nix_pocketsphinx
+from sods_packages.imported.nix_pocl import nix_pocl
 from sods_packages.imported.nix_poco import nix_poco
+from sods_packages.imported.nix_pod2mdoc import nix_pod2mdoc
+from sods_packages.imported.nix_podget import nix_podget
+from sods_packages.imported.nix_podiff import nix_podiff
+from sods_packages.imported.nix_podlet import nix_podlet
+from sods_packages.imported.nix_podman import nix_podman
+from sods_packages.imported.nix_podman_bootc import nix_podman_bootc
+from sods_packages.imported.nix_podman_compose import nix_podman_compose
+from sods_packages.imported.nix_podman_desktop import nix_podman_desktop
+from sods_packages.imported.nix_podman_tui import nix_podman_tui
 from sods_packages.imported.nix_podofo import nix_podofo
 from sods_packages.imported.nix_podofo_0_10_6 import nix_podofo_0_10_6
+from sods_packages.imported.nix_pods import nix_pods
+from sods_packages.imported.nix_poedit import nix_poedit
+from sods_packages.imported.nix_poethepoet import nix_poethepoet
+from sods_packages.imported.nix_poetry import nix_poetry
 from sods_packages.imported.nix_poetry_core import nix_poetry_core
 from sods_packages.imported.nix_poetry_dynamic_versioning import nix_poetry_dynamic_versioning
+from sods_packages.imported.nix_poetry2conda import nix_poetry2conda
+from sods_packages.imported.nix_poezio import nix_poezio
 from sods_packages.imported.nix_pointed import nix_pointed
+from sods_packages.imported.nix_poke import nix_poke
+from sods_packages.imported.nix_pokefinder import nix_pokefinder
 from sods_packages.imported.nix_polars import nix_polars
 from sods_packages.imported.nix_polib import nix_polib
 from sods_packages.imported.nix_polkit import nix_polkit
@@ -43114,6 +43135,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nodejs-26.15.0', nix_nodejs_26_15_0),
   ('nodejs-slim', nix_nodejs_slim),
   ('nodejs-slim-22.24.0', nix_nodejs_slim_22_24_0),
+  ('nodejs-slim-26.15.0', nix_nodejs_slim_26_15_0),
   ('nodemon', nix_nodemon),
   ('nodenv', nix_nodenv),
   ('nodepy-runtime', nix_nodepy_runtime),
@@ -45312,13 +45334,33 @@ PACKAGES: Map[str, Package] = Map([
   ('po4a', nix_po4a),
   ('pocket-casts', nix_pocket_casts),
   ('pocket-id', nix_pocket_id),
+  ('pocket-tts', nix_pocket_tts),
+  ('pocketbase', nix_pocketbase),
   ('pocketsphinx', nix_pocketsphinx),
+  ('pocl', nix_pocl),
   ('poco', nix_poco),
+  ('pod2mdoc', nix_pod2mdoc),
+  ('podget', nix_podget),
+  ('podiff', nix_podiff),
+  ('podlet', nix_podlet),
+  ('podman', nix_podman),
+  ('podman-bootc', nix_podman_bootc),
+  ('podman-compose', nix_podman_compose),
+  ('podman-desktop', nix_podman_desktop),
+  ('podman-tui', nix_podman_tui),
   ('podofo', nix_podofo),
   ('podofo-0.10.6', nix_podofo_0_10_6),
+  ('pods', nix_pods),
+  ('poedit', nix_poedit),
+  ('poethepoet', nix_poethepoet),
+  ('poetry', nix_poetry),
   ('poetry-core', nix_poetry_core),
   ('poetry-dynamic-versioning', nix_poetry_dynamic_versioning),
+  ('poetry2conda', nix_poetry2conda),
+  ('poezio', nix_poezio),
   ('pointed', nix_pointed),
+  ('poke', nix_poke),
+  ('pokefinder', nix_pokefinder),
   ('polars', nix_polars),
   ('polib', nix_polib),
   ('polkit', nix_polkit),

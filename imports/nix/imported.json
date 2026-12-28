@@ -118339,6 +118339,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nodejs_slim_22_24_0"
   },
+  "nodejs-slim-26.15.0": {
+    "attr": "dependency:/nix/store/p84rw3abdwbx190j2jpn48kdigbnif80-nodejs-slim-26.15.0.drv",
+    "module": "nix_nodejs_slim_26_15_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nodejs_slim_26_15_0"
+  },
   "nodemon": {
     "attr": "nodemon",
     "module": "nix_nodemon",
@@ -131889,20 +131895,96 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pocket_id"
   },
+  "pocket-tts": {
+    "attr": "pocket-tts",
+    "module": "nix_pocket_tts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pocket_tts"
+  },
+  "pocketbase": {
+    "attr": "pocketbase",
+    "module": "nix_pocketbase",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pocketbase"
+  },
   "pocketsphinx": {
-    "attr": "dependency:/nix/store/xyz07yzagmy9ilhmzlvbc76464a7xizp-pocketsphinx-5.1.1.drv",
+    "attr": "pocketsphinx",
     "module": "nix_pocketsphinx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pocketsphinx"
   },
+  "pocl": {
+    "attr": "pocl",
+    "module": "nix_pocl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pocl"
+  },
   "poco": {
-    "attr": "dependency:/nix/store/zmj87n473krhjp1hxk84c2k8iwsvqpkw-poco-1.15.4.drv",
+    "attr": "poco",
     "module": "nix_poco",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_poco"
   },
+  "pod2mdoc": {
+    "attr": "pod2mdoc",
+    "module": "nix_pod2mdoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pod2mdoc"
+  },
+  "podget": {
+    "attr": "podget",
+    "module": "nix_podget",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_podget"
+  },
+  "podiff": {
+    "attr": "podiff",
+    "module": "nix_podiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_podiff"
+  },
+  "podlet": {
+    "attr": "podlet",
+    "module": "nix_podlet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_podlet"
+  },
+  "podman": {
+    "attr": "podman",
+    "module": "nix_podman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_podman"
+  },
+  "podman-bootc": {
+    "attr": "podman-bootc",
+    "module": "nix_podman_bootc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_podman_bootc"
+  },
+  "podman-compose": {
+    "attr": "podman-compose",
+    "module": "nix_podman_compose",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_podman_compose"
+  },
+  "podman-desktop": {
+    "attr": "podman-desktop",
+    "module": "nix_podman_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_podman_desktop"
+  },
+  "podman-tui": {
+    "attr": "podman-tui",
+    "module": "nix_podman_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_podman_tui"
+  },
   "podofo": {
-    "attr": "dependency:/nix/store/ggw5y7zm4cfyp83xb0hz80qnqn2s7ap5-podofo-1.1.3.drv",
+    "aliases": [
+      "podofo0",
+      "podofo_0_10"
+    ],
+    "attr": "podofo",
     "module": "nix_podofo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_podofo"
@@ -131912,6 +131994,30 @@
     "module": "nix_podofo_0_10_6",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_podofo_0_10_6"
+  },
+  "pods": {
+    "attr": "pods",
+    "module": "nix_pods",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pods"
+  },
+  "poedit": {
+    "attr": "poedit",
+    "module": "nix_poedit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_poedit"
+  },
+  "poethepoet": {
+    "attr": "poethepoet",
+    "module": "nix_poethepoet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_poethepoet"
+  },
+  "poetry": {
+    "attr": "poetry",
+    "module": "nix_poetry",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_poetry"
   },
   "poetry-core": {
     "attr": "dependency:/nix/store/xlvdljc5kaqvzrbvr4j00xg3xcbzncck-python3.14-poetry-core-2.5.0.drv",
@@ -131925,11 +132031,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_poetry_dynamic_versioning"
   },
+  "poetry2conda": {
+    "attr": "poetry2conda",
+    "module": "nix_poetry2conda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_poetry2conda"
+  },
+  "poezio": {
+    "attr": "poezio",
+    "module": "nix_poezio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_poezio"
+  },
   "pointed": {
     "attr": "dependency:/nix/store/ara2xiq6whzfg4pr2m11ypzhgc4myj89-pointed-5.0.5.drv",
     "module": "nix_pointed",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pointed"
+  },
+  "poke": {
+    "attr": "poke",
+    "module": "nix_poke",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_poke"
+  },
+  "pokefinder": {
+    "attr": "pokefinder",
+    "module": "nix_pokefinder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pokefinder"
   },
   "polars": {
     "attr": "dependency:/nix/store/c5h14h74bldir8225b9d54c64z58dx21-python3.14-polars-1.42.1.drv",
