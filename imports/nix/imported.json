@@ -131618,6 +131618,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plutovg"
   },
+  "plwm": {
+    "attr": "plwm",
+    "module": "nix_plwm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plwm"
+  },
   "ply": {
     "attr": "dependency:/nix/store/wvdqjn4038c9a4s5ss1pf0ni2h7fc9ii-python3.14-ply-3.11.drv",
     "module": "nix_ply",
@@ -131625,25 +131631,145 @@
     "variable": "nix_ply"
   },
   "plymouth": {
-    "attr": "dependency:/nix/store/lwghidz42lbn1r7vlkrqlcrbp3klj9gw-plymouth-26.134.222.drv",
+    "attr": "plymouth",
     "module": "nix_plymouth",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plymouth"
   },
+  "plymouth-blahaj-theme": {
+    "attr": "plymouth-blahaj-theme",
+    "module": "nix_plymouth_blahaj_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plymouth_blahaj_theme"
+  },
+  "plymouth-matrix-theme": {
+    "attr": "plymouth-matrix-theme",
+    "module": "nix_plymouth_matrix_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plymouth_matrix_theme"
+  },
+  "plymouth-proxzima-theme": {
+    "attr": "plymouth-proxzima-theme",
+    "module": "nix_plymouth_proxzima_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plymouth_proxzima_theme"
+  },
+  "plymouth-vortex-ubuntu-theme": {
+    "attr": "plymouth-vortex-ubuntu-theme",
+    "module": "nix_plymouth_vortex_ubuntu_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plymouth_vortex_ubuntu_theme"
+  },
+  "plzip": {
+    "attr": "plzip",
+    "module": "nix_plzip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plzip"
+  },
   "pm-utils": {
+    "aliases": [
+      "pmutils"
+    ],
     "attr": "dependency:/nix/store/fzzjh2lk57qjfsvfn9yziclxisrdb1c0-pm-utils-1.4.1.drv",
     "module": "nix_pm_utils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pm_utils"
   },
+  "pm2": {
+    "attr": "pm2",
+    "module": "nix_pm2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pm2"
+  },
+  "pmacct": {
+    "attr": "pmacct",
+    "module": "nix_pmacct",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pmacct"
+  },
+  "pmars": {
+    "aliases": [
+      "pmars-x11"
+    ],
+    "attr": "pmars",
+    "module": "nix_pmars",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pmars"
+  },
+  "pmbootstrap": {
+    "attr": "pmbootstrap",
+    "module": "nix_pmbootstrap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pmbootstrap"
+  },
+  "pmccabe": {
+    "attr": "pmccabe",
+    "module": "nix_pmccabe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pmccabe"
+  },
+  "pmd": {
+    "attr": "pmd",
+    "module": "nix_pmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pmd"
+  },
+  "pmenu": {
+    "attr": "pmenu",
+    "module": "nix_pmenu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pmenu"
+  },
+  "pmidi": {
+    "attr": "pmidi",
+    "module": "nix_pmidi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pmidi"
+  },
   "pmix": {
-    "attr": "dependency:/nix/store/51m84d6xbz52qadr8v84y4csskl4kbjv-pmix-6.1.0.drv",
+    "attr": "pmix",
     "module": "nix_pmix",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pmix"
   },
+  "pmount": {
+    "attr": "pmount",
+    "module": "nix_pmount",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pmount"
+  },
+  "pms": {
+    "attr": "pms",
+    "module": "nix_pms",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pms"
+  },
+  "pmtiles": {
+    "attr": "pmtiles",
+    "module": "nix_pmtiles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pmtiles"
+  },
+  "pnetcdf": {
+    "attr": "pnetcdf",
+    "module": "nix_pnetcdf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pnetcdf"
+  },
+  "pnfft-double": {
+    "attr": "pnfft",
+    "module": "nix_pnfft_double",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pnfft_double"
+  },
+  "pngcheck": {
+    "attr": "pngcheck",
+    "module": "nix_pngcheck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pngcheck"
+  },
   "pngcrush": {
-    "attr": "dependency:/nix/store/2pyk44kxy9nslr6nkv8sqhakabmyvs89-pngcrush-1.8.13.drv",
+    "attr": "pngcrush",
     "module": "nix_pngcrush",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pngcrush"

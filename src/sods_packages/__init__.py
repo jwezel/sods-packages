@@ -21422,10 +21422,30 @@ from sods_packages.imported.nix_plus42 import nix_plus42
 from sods_packages.imported.nix_pluto import nix_pluto
 from sods_packages.imported.nix_plutosvg import nix_plutosvg
 from sods_packages.imported.nix_plutovg import nix_plutovg
+from sods_packages.imported.nix_plwm import nix_plwm
 from sods_packages.imported.nix_ply import nix_ply
 from sods_packages.imported.nix_plymouth import nix_plymouth
+from sods_packages.imported.nix_plymouth_blahaj_theme import nix_plymouth_blahaj_theme
+from sods_packages.imported.nix_plymouth_matrix_theme import nix_plymouth_matrix_theme
+from sods_packages.imported.nix_plymouth_proxzima_theme import nix_plymouth_proxzima_theme
+from sods_packages.imported.nix_plymouth_vortex_ubuntu_theme import nix_plymouth_vortex_ubuntu_theme
+from sods_packages.imported.nix_plzip import nix_plzip
 from sods_packages.imported.nix_pm_utils import nix_pm_utils
+from sods_packages.imported.nix_pm2 import nix_pm2
+from sods_packages.imported.nix_pmacct import nix_pmacct
+from sods_packages.imported.nix_pmars import nix_pmars
+from sods_packages.imported.nix_pmbootstrap import nix_pmbootstrap
+from sods_packages.imported.nix_pmccabe import nix_pmccabe
+from sods_packages.imported.nix_pmd import nix_pmd
+from sods_packages.imported.nix_pmenu import nix_pmenu
+from sods_packages.imported.nix_pmidi import nix_pmidi
 from sods_packages.imported.nix_pmix import nix_pmix
+from sods_packages.imported.nix_pmount import nix_pmount
+from sods_packages.imported.nix_pms import nix_pms
+from sods_packages.imported.nix_pmtiles import nix_pmtiles
+from sods_packages.imported.nix_pnetcdf import nix_pnetcdf
+from sods_packages.imported.nix_pnfft_double import nix_pnfft_double
+from sods_packages.imported.nix_pngcheck import nix_pngcheck
 from sods_packages.imported.nix_pngcrush import nix_pngcrush
 from sods_packages.imported.nix_pngpp import nix_pngpp
 from sods_packages.imported.nix_pngquant import nix_pngquant
@@ -45237,10 +45257,30 @@ PACKAGES: Map[str, Package] = Map([
   ('pluto', nix_pluto),
   ('plutosvg', nix_plutosvg),
   ('plutovg', nix_plutovg),
+  ('plwm', nix_plwm),
   ('ply', nix_ply),
   ('plymouth', nix_plymouth),
+  ('plymouth-blahaj-theme', nix_plymouth_blahaj_theme),
+  ('plymouth-matrix-theme', nix_plymouth_matrix_theme),
+  ('plymouth-proxzima-theme', nix_plymouth_proxzima_theme),
+  ('plymouth-vortex-ubuntu-theme', nix_plymouth_vortex_ubuntu_theme),
+  ('plzip', nix_plzip),
   ('pm-utils', nix_pm_utils),
+  ('pm2', nix_pm2),
+  ('pmacct', nix_pmacct),
+  ('pmars', nix_pmars),
+  ('pmbootstrap', nix_pmbootstrap),
+  ('pmccabe', nix_pmccabe),
+  ('pmd', nix_pmd),
+  ('pmenu', nix_pmenu),
+  ('pmidi', nix_pmidi),
   ('pmix', nix_pmix),
+  ('pmount', nix_pmount),
+  ('pms', nix_pms),
+  ('pmtiles', nix_pmtiles),
+  ('pnetcdf', nix_pnetcdf),
+  ('pnfft-double', nix_pnfft_double),
+  ('pngcheck', nix_pngcheck),
   ('pngcrush', nix_pngcrush),
   ('pngpp', nix_pngpp),
   ('pngquant', nix_pngquant),
