@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "nixos-render-docs",
   "error": "nixos-render-docs: missing source metadata",
+  "last_triage_at": "2026-12-28T13:05:23Z",
+  "last_triage_error": "nixos-render-docs: source is a local path (pkgs/by-name/ni/nixos-render-docs/src wrapped in lib.cleanSourceWith), not a fetchable URL",
   "metadata": {
     "attr": "nixos-render-docs",
     "availableOnHost": true,
@@ -4598,5 +4601,5 @@
     "version": "0.0"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "source-unavailable"
 }
