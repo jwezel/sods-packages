@@ -5513,6 +5513,7 @@ from sods_packages.imported.nix_caido_cli import nix_caido_cli
 from sods_packages.imported.nix_caido_desktop import nix_caido_desktop
 from sods_packages.imported.nix_caio import nix_caio
 from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_cairo2 import nix_cairo2
 from sods_packages.imported.nix_cairocffi import nix_cairocffi
 from sods_packages.imported.nix_cairomm import nix_cairomm
 from sods_packages.imported.nix_cairomm_1_18_0 import nix_cairomm_1_18_0
@@ -5930,6 +5931,7 @@ from sods_packages.imported.nix_cecdaemon import nix_cecdaemon
 from sods_packages.imported.nix_cedar import nix_cedar
 from sods_packages.imported.nix_ceedling import nix_ceedling
 from sods_packages.imported.nix_cef_binary import nix_cef_binary
+from sods_packages.imported.nix_cef_binary_7871 import nix_cef_binary_7871
 from sods_packages.imported.nix_cegui import nix_cegui
 from sods_packages.imported.nix_cel_go import nix_cel_go
 from sods_packages.imported.nix_cel_python import nix_cel_python
@@ -7157,6 +7159,7 @@ from sods_packages.imported.nix_cruise import nix_cruise
 from sods_packages.imported.nix_crumbs import nix_crumbs
 from sods_packages.imported.nix_crun import nix_crun
 from sods_packages.imported.nix_crunch import nix_crunch
+from sods_packages.imported.nix_crunch_4_1_0 import nix_crunch_4_1_0
 from sods_packages.imported.nix_crusader import nix_crusader
 from sods_packages.imported.nix_crush import nix_crush
 from sods_packages.imported.nix_cry import nix_cry
@@ -14555,6 +14558,8 @@ from sods_packages.imported.nix_labctl import nix_labctl
 from sods_packages.imported.nix_labelImg import nix_labelImg
 from sods_packages.imported.nix_labelife_label_printer import nix_labelife_label_printer
 from sods_packages.imported.nix_labelle import nix_labelle
+from sods_packages.imported.nix_lablgtk3 import nix_lablgtk3
+from sods_packages.imported.nix_lablgtk3_sourceview3 import nix_lablgtk3_sourceview3
 from sods_packages.imported.nix_labplot import nix_labplot
 from sods_packages.imported.nix_labwc import nix_labwc
 from sods_packages.imported.nix_labwc_gtktheme import nix_labwc_gtktheme
@@ -19049,7 +19054,22 @@ from sods_packages.imported.nix_obitools3 import nix_obitools3
 from sods_packages.imported.nix_obj_magic import nix_obj_magic
 from sods_packages.imported.nix_obj2tiles import nix_obj2tiles
 from sods_packages.imported.nix_objconv import nix_objconv
+from sods_packages.imported.nix_objdiff import nix_objdiff
+from sods_packages.imported.nix_objection import nix_objection
+from sods_packages.imported.nix_objfw import nix_objfw
 from sods_packages.imported.nix_objgraph import nix_objgraph
+from sods_packages.imported.nix_obliteratus import nix_obliteratus
+from sods_packages.imported.nix_oboete import nix_oboete
+from sods_packages.imported.nix_obs_cli import nix_obs_cli
+from sods_packages.imported.nix_obs_cmd import nix_obs_cmd
+from sods_packages.imported.nix_obs_do import nix_obs_do
+from sods_packages.imported.nix_obs_studio import nix_obs_studio
+from sods_packages.imported.nix_obscura import nix_obscura
+from sods_packages.imported.nix_obsidian import nix_obsidian
+from sods_packages.imported.nix_obsidian_export import nix_obsidian_export
+from sods_packages.imported.nix_obsidian_headless import nix_obsidian_headless
+from sods_packages.imported.nix_obuild import nix_obuild
+from sods_packages.imported.nix_oc import nix_oc
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml_4_14_5 import nix_ocaml_4_14_5
 from sods_packages.imported.nix_ocaml_5_2_1 import nix_ocaml_5_2_1
@@ -19059,10 +19079,13 @@ from sods_packages.imported.nix_ocaml_augeas import nix_ocaml_augeas
 from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
 from sods_packages.imported.nix_ocaml_iso8601 import nix_ocaml_iso8601
 from sods_packages.imported.nix_ocaml_libvirt import nix_ocaml_libvirt
+from sods_packages.imported.nix_ocaml_make import nix_ocaml_make
 from sods_packages.imported.nix_ocaml_oasis import nix_ocaml_oasis
+from sods_packages.imported.nix_ocaml_pds import nix_ocaml_pds
 from sods_packages.imported.nix_ocaml_react import nix_ocaml_react
 from sods_packages.imported.nix_ocaml_solo5 import nix_ocaml_solo5
 from sods_packages.imported.nix_ocaml_syntax_shims import nix_ocaml_syntax_shims
+from sods_packages.imported.nix_ocaml_top import nix_ocaml_top
 from sods_packages.imported.nix_ocaml_version import nix_ocaml_version
 from sods_packages.imported.nix_ocaml4_14_5_astring import nix_ocaml4_14_5_astring
 from sods_packages.imported.nix_ocaml4_14_5_bap import nix_ocaml4_14_5_bap
@@ -19124,6 +19147,7 @@ from sods_packages.imported.nix_ocaml5_5_2_mtime import nix_ocaml5_5_2_mtime
 from sods_packages.imported.nix_ocaml5_5_2_num import nix_ocaml5_5_2_num
 from sods_packages.imported.nix_ocaml5_5_2_ocamlbuild import nix_ocaml5_5_2_ocamlbuild
 from sods_packages.imported.nix_ocaml5_5_2_ounit import nix_ocaml5_5_2_ounit
+from sods_packages.imported.nix_ocaml5_5_2_process import nix_ocaml5_5_2_process
 from sods_packages.imported.nix_ocaml5_5_2_ptime import nix_ocaml5_5_2_ptime
 from sods_packages.imported.nix_ocaml5_5_2_rresult import nix_ocaml5_5_2_rresult
 from sods_packages.imported.nix_ocaml5_5_2_topkg import nix_ocaml5_5_2_topkg
@@ -19132,11 +19156,15 @@ from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
 from sods_packages.imported.nix_ocaml_intrinsics import nix_ocaml_intrinsics
 from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
 from sods_packages.imported.nix_ocamlc_loc import nix_ocamlc_loc
+from sods_packages.imported.nix_ocamlformat import nix_ocamlformat
+from sods_packages.imported.nix_ocamlformat_lib import nix_ocamlformat_lib
 from sods_packages.imported.nix_ocamlgraph import nix_ocamlgraph
 from sods_packages.imported.nix_ocamlify import nix_ocamlify
 from sods_packages.imported.nix_ocamlmod import nix_ocamlmod
 from sods_packages.imported.nix_ocl_icd import nix_ocl_icd
 from sods_packages.imported.nix_ocolor import nix_ocolor
+from sods_packages.imported.nix_ocp_indent import nix_ocp_indent
+from sods_packages.imported.nix_ocp_index import nix_ocp_index
 from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
 from sods_packages.imported.nix_ocplib_simplex import nix_ocplib_simplex
 from sods_packages.imported.nix_octave import nix_octave
@@ -20039,6 +20067,7 @@ from sods_packages.imported.nix_qqc2_desktop_style import nix_qqc2_desktop_style
 from sods_packages.imported.nix_qqwing import nix_qqwing
 from sods_packages.imported.nix_qrcode import nix_qrcode
 from sods_packages.imported.nix_qrcodegen import nix_qrcodegen
+from sods_packages.imported.nix_qrcodegencpp import nix_qrcodegencpp
 from sods_packages.imported.nix_qrencode import nix_qrencode
 from sods_packages.imported.nix_qrtr import nix_qrtr
 from sods_packages.imported.nix_qrupdate import nix_qrupdate
@@ -27250,6 +27279,7 @@ PACKAGES: Map[str, Package] = Map([
   ('caido-desktop', nix_caido_desktop),
   ('caio', nix_caio),
   ('cairo', nix_cairo),
+  ('cairo2', nix_cairo2),
   ('cairocffi', nix_cairocffi),
   ('cairomm', nix_cairomm),
   ('cairomm-1.18.0', nix_cairomm_1_18_0),
@@ -27667,6 +27697,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cedar', nix_cedar),
   ('ceedling', nix_ceedling),
   ('cef-binary', nix_cef_binary),
+  ('cef-binary-7871', nix_cef_binary_7871),
   ('cegui', nix_cegui),
   ('cel-go', nix_cel_go),
   ('cel-python', nix_cel_python),
@@ -28894,6 +28925,7 @@ PACKAGES: Map[str, Package] = Map([
   ('crumbs', nix_crumbs),
   ('crun', nix_crun),
   ('crunch', nix_crunch),
+  ('crunch-4.1.0', nix_crunch_4_1_0),
   ('crusader', nix_crusader),
   ('crush', nix_crush),
   ('cry', nix_cry),
@@ -36292,6 +36324,8 @@ PACKAGES: Map[str, Package] = Map([
   ('labelImg', nix_labelImg),
   ('labelife-label-printer', nix_labelife_label_printer),
   ('labelle', nix_labelle),
+  ('lablgtk3', nix_lablgtk3),
+  ('lablgtk3-sourceview3', nix_lablgtk3_sourceview3),
   ('labplot', nix_labplot),
   ('labwc', nix_labwc),
   ('labwc-gtktheme', nix_labwc_gtktheme),
@@ -40786,7 +40820,22 @@ PACKAGES: Map[str, Package] = Map([
   ('obj-magic', nix_obj_magic),
   ('obj2tiles', nix_obj2tiles),
   ('objconv', nix_objconv),
+  ('objdiff', nix_objdiff),
+  ('objection', nix_objection),
+  ('objfw', nix_objfw),
   ('objgraph', nix_objgraph),
+  ('obliteratus', nix_obliteratus),
+  ('oboete', nix_oboete),
+  ('obs-cli', nix_obs_cli),
+  ('obs-cmd', nix_obs_cmd),
+  ('obs-do', nix_obs_do),
+  ('obs-studio', nix_obs_studio),
+  ('obscura', nix_obscura),
+  ('obsidian', nix_obsidian),
+  ('obsidian-export', nix_obsidian_export),
+  ('obsidian-headless', nix_obsidian_headless),
+  ('obuild', nix_obuild),
+  ('oc', nix_oc),
   ('ocaml', nix_ocaml),
   ('ocaml-4.14.5', nix_ocaml_4_14_5),
   ('ocaml-5.2.1', nix_ocaml_5_2_1),
@@ -40796,10 +40845,13 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml-compiler-libs', nix_ocaml_compiler_libs),
   ('ocaml-iso8601', nix_ocaml_iso8601),
   ('ocaml-libvirt', nix_ocaml_libvirt),
+  ('ocaml-make', nix_ocaml_make),
   ('ocaml-oasis', nix_ocaml_oasis),
+  ('ocaml-pds', nix_ocaml_pds),
   ('ocaml-react', nix_ocaml_react),
   ('ocaml-solo5', nix_ocaml_solo5),
   ('ocaml-syntax-shims', nix_ocaml_syntax_shims),
+  ('ocaml-top', nix_ocaml_top),
   ('ocaml-version', nix_ocaml_version),
   ('ocaml4.14.5-astring', nix_ocaml4_14_5_astring),
   ('ocaml4.14.5-bap', nix_ocaml4_14_5_bap),
@@ -40861,6 +40913,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml5.5.2-num', nix_ocaml5_5_2_num),
   ('ocaml5.5.2-ocamlbuild', nix_ocaml5_5_2_ocamlbuild),
   ('ocaml5.5.2-ounit', nix_ocaml5_5_2_ounit),
+  ('ocaml5.5.2-process', nix_ocaml5_5_2_process),
   ('ocaml5.5.2-ptime', nix_ocaml5_5_2_ptime),
   ('ocaml5.5.2-rresult', nix_ocaml5_5_2_rresult),
   ('ocaml5.5.2-topkg', nix_ocaml5_5_2_topkg),
@@ -40869,11 +40922,15 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml_intrinsics', nix_ocaml_intrinsics),
   ('ocaml_intrinsics_kernel', nix_ocaml_intrinsics_kernel),
   ('ocamlc-loc', nix_ocamlc_loc),
+  ('ocamlformat', nix_ocamlformat),
+  ('ocamlformat-lib', nix_ocamlformat_lib),
   ('ocamlgraph', nix_ocamlgraph),
   ('ocamlify', nix_ocamlify),
   ('ocamlmod', nix_ocamlmod),
   ('ocl-icd', nix_ocl_icd),
   ('ocolor', nix_ocolor),
+  ('ocp-indent', nix_ocp_indent),
+  ('ocp-index', nix_ocp_index),
   ('ocplib-endian', nix_ocplib_endian),
   ('ocplib-simplex', nix_ocplib_simplex),
   ('octave', nix_octave),
@@ -41776,6 +41833,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qqwing', nix_qqwing),
   ('qrcode', nix_qrcode),
   ('qrcodegen', nix_qrcodegen),
+  ('qrcodegencpp', nix_qrcodegencpp),
   ('qrencode', nix_qrencode),
   ('qrtr', nix_qrtr),
   ('qrupdate', nix_qrupdate),
