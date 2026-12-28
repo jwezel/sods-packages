@@ -3974,6 +3974,7 @@ from sods_packages.imported.nix_argonaut import nix_argonaut
 from sods_packages.imported.nix_argononed import nix_argononed
 from sods_packages.imported.nix_argp_standalone import nix_argp_standalone
 from sods_packages.imported.nix_argparse import nix_argparse
+from sods_packages.imported.nix_argparse_0_7_2_1 import nix_argparse_0_7_2_1
 from sods_packages.imported.nix_argparse_manpage import nix_argparse_manpage
 from sods_packages.imported.nix_argpp import nix_argpp
 from sods_packages.imported.nix_args import nix_args
@@ -16238,6 +16239,7 @@ from sods_packages.imported.nix_lua_language_server import nix_lua_language_serv
 from sods_packages.imported.nix_lua_zlib import nix_lua_zlib
 from sods_packages.imported.nix_luabind import nix_luabind
 from sods_packages.imported.nix_luabridge import nix_luabridge
+from sods_packages.imported.nix_luacheck import nix_luacheck
 from sods_packages.imported.nix_luafilesystem import nix_luafilesystem
 from sods_packages.imported.nix_luaformatter import nix_luaformatter
 from sods_packages.imported.nix_luajit import nix_luajit
@@ -18113,8 +18115,30 @@ from sods_packages.imported.nix_nebula_lighthouse_service import nix_nebula_ligh
 from sods_packages.imported.nix_nebula_sans import nix_nebula_sans
 from sods_packages.imported.nix_necesse_server import nix_necesse_server
 from sods_packages.imported.nix_nedit import nix_nedit
+from sods_packages.imported.nix_neil import nix_neil
 from sods_packages.imported.nix_neko import nix_neko
+from sods_packages.imported.nix_nelm import nix_nelm
+from sods_packages.imported.nix_nelua import nix_nelua
+from sods_packages.imported.nix_nemo import nix_nemo
+from sods_packages.imported.nix_nemo_emblems import nix_nemo_emblems
+from sods_packages.imported.nix_nemo_fileroller import nix_nemo_fileroller
+from sods_packages.imported.nix_nemo_preview import nix_nemo_preview
+from sods_packages.imported.nix_nemo_python import nix_nemo_python
+from sods_packages.imported.nix_nemo_qml_plugin_dbus import nix_nemo_qml_plugin_dbus
+from sods_packages.imported.nix_nemo_seahorse import nix_nemo_seahorse
+from sods_packages.imported.nix_nemo_with_extensions_6_8_6 import nix_nemo_with_extensions_6_8_6
+from sods_packages.imported.nix_nemorosa import nix_nemorosa
+from sods_packages.imported.nix_nemu import nix_nemu
+from sods_packages.imported.nix_nengo_gui import nix_nengo_gui
+from sods_packages.imported.nix_neo import nix_neo
+from sods_packages.imported.nix_neo_cowsay import nix_neo_cowsay
+from sods_packages.imported.nix_neo4j import nix_neo4j
+from sods_packages.imported.nix_neocities import nix_neocities
+from sods_packages.imported.nix_neocmakelsp import nix_neocmakelsp
+from sods_packages.imported.nix_neohtop import nix_neohtop
+from sods_packages.imported.nix_neomutt import nix_neomutt
 from sods_packages.imported.nix_neon import nix_neon
+from sods_packages.imported.nix_neonmodem import nix_neonmodem
 from sods_packages.imported.nix_nest_asyncio import nix_nest_asyncio
 from sods_packages.imported.nix_nest_asyncio2 import nix_nest_asyncio2
 from sods_packages.imported.nix_net_snmp import nix_net_snmp
@@ -18629,6 +18653,7 @@ from sods_packages.imported.nix_php import nix_php
 from sods_packages.imported.nix_physfs import nix_physfs
 from sods_packages.imported.nix_picasso import nix_picasso
 from sods_packages.imported.nix_pickleshare import nix_pickleshare
+from sods_packages.imported.nix_picocom import nix_picocom
 from sods_packages.imported.nix_picosvg import nix_picosvg
 from sods_packages.imported.nix_piexif import nix_piexif
 from sods_packages.imported.nix_pika import nix_pika
@@ -20132,11 +20157,13 @@ from sods_packages.imported.nix_threads import nix_threads
 from sods_packages.imported.nix_threadweaver import nix_threadweaver
 from sods_packages.imported.nix_thrift import nix_thrift
 from sods_packages.imported.nix_thrift_0_24_0 import nix_thrift_0_24_0
+from sods_packages.imported.nix_throne import nix_throne
 from sods_packages.imported.nix_tibs import nix_tibs
 from sods_packages.imported.nix_ticcutils import nix_ticcutils
 from sods_packages.imported.nix_tidalapi import nix_tidalapi
 from sods_packages.imported.nix_tie import nix_tie
 from sods_packages.imported.nix_tifffile import nix_tifffile
+from sods_packages.imported.nix_tigervnc import nix_tigervnc
 from sods_packages.imported.nix_tiktoken import nix_tiktoken
 from sods_packages.imported.nix_tiledb import nix_tiledb
 from sods_packages.imported.nix_timbl import nix_timbl
@@ -20677,6 +20704,7 @@ from sods_packages.imported.nix_xprop import nix_xprop
 from sods_packages.imported.nix_xqilla import nix_xqilla
 from sods_packages.imported.nix_xrandr import nix_xrandr
 from sods_packages.imported.nix_xrdb import nix_xrdb
+from sods_packages.imported.nix_xreader import nix_xreader
 from sods_packages.imported.nix_xrootd import nix_xrootd
 from sods_packages.imported.nix_xsel import nix_xsel
 from sods_packages.imported.nix_xset import nix_xset
@@ -24804,6 +24832,7 @@ PACKAGES: Map[str, Package] = Map([
   ('argononed', nix_argononed),
   ('argp-standalone', nix_argp_standalone),
   ('argparse', nix_argparse),
+  ('argparse-0.7.2-1', nix_argparse_0_7_2_1),
   ('argparse-manpage', nix_argparse_manpage),
   ('argpp', nix_argpp),
   ('args', nix_args),
@@ -37068,6 +37097,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lua-zlib', nix_lua_zlib),
   ('luabind', nix_luabind),
   ('luabridge', nix_luabridge),
+  ('luacheck', nix_luacheck),
   ('luafilesystem', nix_luafilesystem),
   ('luaformatter', nix_luaformatter),
   ('luajit', nix_luajit),
@@ -38943,8 +38973,30 @@ PACKAGES: Map[str, Package] = Map([
   ('nebula-sans', nix_nebula_sans),
   ('necesse-server', nix_necesse_server),
   ('nedit', nix_nedit),
+  ('neil', nix_neil),
   ('neko', nix_neko),
+  ('nelm', nix_nelm),
+  ('nelua', nix_nelua),
+  ('nemo', nix_nemo),
+  ('nemo-emblems', nix_nemo_emblems),
+  ('nemo-fileroller', nix_nemo_fileroller),
+  ('nemo-preview', nix_nemo_preview),
+  ('nemo-python', nix_nemo_python),
+  ('nemo-qml-plugin-dbus', nix_nemo_qml_plugin_dbus),
+  ('nemo-seahorse', nix_nemo_seahorse),
+  ('nemo-with-extensions-6.8.6', nix_nemo_with_extensions_6_8_6),
+  ('nemorosa', nix_nemorosa),
+  ('nemu', nix_nemu),
+  ('nengo-gui', nix_nengo_gui),
+  ('neo', nix_neo),
+  ('neo-cowsay', nix_neo_cowsay),
+  ('neo4j', nix_neo4j),
+  ('neocities', nix_neocities),
+  ('neocmakelsp', nix_neocmakelsp),
+  ('neohtop', nix_neohtop),
+  ('neomutt', nix_neomutt),
   ('neon', nix_neon),
+  ('neonmodem', nix_neonmodem),
   ('nest-asyncio', nix_nest_asyncio),
   ('nest-asyncio2', nix_nest_asyncio2),
   ('net-snmp', nix_net_snmp),
@@ -39459,6 +39511,7 @@ PACKAGES: Map[str, Package] = Map([
   ('physfs', nix_physfs),
   ('picasso', nix_picasso),
   ('pickleshare', nix_pickleshare),
+  ('picocom', nix_picocom),
   ('picosvg', nix_picosvg),
   ('piexif', nix_piexif),
   ('pika', nix_pika),
@@ -40962,11 +41015,13 @@ PACKAGES: Map[str, Package] = Map([
   ('threadweaver', nix_threadweaver),
   ('thrift', nix_thrift),
   ('thrift-0.24.0', nix_thrift_0_24_0),
+  ('throne', nix_throne),
   ('tibs', nix_tibs),
   ('ticcutils', nix_ticcutils),
   ('tidalapi', nix_tidalapi),
   ('tie', nix_tie),
   ('tifffile', nix_tifffile),
+  ('tigervnc', nix_tigervnc),
   ('tiktoken', nix_tiktoken),
   ('tiledb', nix_tiledb),
   ('timbl', nix_timbl),
@@ -41507,6 +41562,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xqilla', nix_xqilla),
   ('xrandr', nix_xrandr),
   ('xrdb', nix_xrdb),
+  ('xreader', nix_xreader),
   ('xrootd', nix_xrootd),
   ('xsel', nix_xsel),
   ('xset', nix_xset),
