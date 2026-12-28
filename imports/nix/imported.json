@@ -41058,6 +41058,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_configobj"
   },
+  "configshell-fb": {
+    "attr": "dependency:/nix/store/cwxjhnxcgl8wm6invvd9rk0z4fl36dk6-python3.14-configshell-fb-2.0.3.drv",
+    "module": "nix_configshell_fb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_configshell_fb"
+  },
   "configurable-http-proxy": {
     "attr": "configurable-http-proxy",
     "module": "nix_configurable_http_proxy",
@@ -115232,6 +115238,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_norwester"
   },
+  "nose2": {
+    "attr": "dependency:/nix/store/j881923nxfslvqxfmsn7svgxg1dx4kl3-python3.14-nose2-0.16.0.drv",
+    "module": "nix_nose2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nose2"
+  },
   "nose2pytest": {
     "attr": "nose2pytest",
     "module": "nix_nose2pytest",
@@ -116404,7 +116416,8 @@
       "nv-codec-headers-10",
       "nv-codec-headers-11",
       "nv-codec-headers-12",
-      "nv-codec-headers-13"
+      "nv-codec-headers-13",
+      "nv-codec-headers-9"
     ],
     "attr": "nv-codec-headers",
     "module": "nix_nv_codec_headers",
@@ -116423,6 +116436,114 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nv_codec_headers_9_1_23_1"
   },
+  "nvc": {
+    "attr": "nvc",
+    "module": "nix_nvc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvc"
+  },
+  "nvcat": {
+    "attr": "nvcat",
+    "module": "nix_nvcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvcat"
+  },
+  "nvchecker": {
+    "attr": "nvchecker",
+    "module": "nix_nvchecker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvchecker"
+  },
+  "nvd": {
+    "attr": "nvd",
+    "module": "nix_nvd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvd"
+  },
+  "nvdtools": {
+    "attr": "nvdtools",
+    "module": "nix_nvdtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvdtools"
+  },
+  "nvfancontrol": {
+    "attr": "nvfancontrol",
+    "module": "nix_nvfancontrol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvfancontrol"
+  },
+  "nvfetcher": {
+    "attr": "nvfetcher",
+    "module": "nix_nvfetcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvfetcher"
+  },
+  "nvi": {
+    "attr": "nvi",
+    "module": "nix_nvi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvi"
+  },
+  "nvibrant": {
+    "attr": "nvibrant",
+    "module": "nix_nvibrant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvibrant"
+  },
+  "nvidia-cg-toolkit": {
+    "attr": "nvidia_cg_toolkit",
+    "module": "nix_nvidia_cg_toolkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvidia_cg_toolkit"
+  },
+  "nvidia-container-toolkit": {
+    "attr": "nvidia-container-toolkit",
+    "module": "nix_nvidia_container_toolkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvidia_container_toolkit"
+  },
+  "nvidia-mig-parted": {
+    "attr": "nvidia-mig-parted",
+    "module": "nix_nvidia_mig_parted",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvidia_mig_parted"
+  },
+  "nvidia-modprobe": {
+    "attr": "nvidia-modprobe",
+    "module": "nix_nvidia_modprobe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvidia_modprobe"
+  },
+  "nvidia-optical-flow-sdk": {
+    "attr": "nvidia-optical-flow-sdk",
+    "module": "nix_nvidia_optical_flow_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvidia_optical_flow_sdk"
+  },
+  "nvidia-system-monitor-qt": {
+    "attr": "nvidia-system-monitor-qt",
+    "module": "nix_nvidia_system_monitor_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvidia_system_monitor_qt"
+  },
+  "nvidia-texture-tools": {
+    "attr": "nvidia-texture-tools",
+    "module": "nix_nvidia_texture_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvidia_texture_tools"
+  },
+  "nvidia-vaapi-driver": {
+    "attr": "nvidia-vaapi-driver",
+    "module": "nix_nvidia_vaapi_driver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvidia_vaapi_driver"
+  },
+  "nvidia_oc": {
+    "attr": "nvidia_oc",
+    "module": "nix_nvidia_oc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvidia_oc"
+  },
   "nvim-hs": {
     "attr": "dependency:/nix/store/j9hh4kfppca57q8vrchgrydgvv594w9c-nvim-hs-2.3.2.6.drv",
     "module": "nix_nvim_hs",
@@ -116434,6 +116555,36 @@
     "module": "nix_nvim_hs_contrib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nvim_hs_contrib"
+  },
+  "nvimpager": {
+    "attr": "nvimpager",
+    "module": "nix_nvimpager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvimpager"
+  },
+  "nvitop": {
+    "attr": "nvitop",
+    "module": "nix_nvitop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvitop"
+  },
+  "nvme-cli": {
+    "attr": "nvme-cli",
+    "module": "nix_nvme_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvme_cli"
+  },
+  "nvme-rs": {
+    "attr": "nvme-rs",
+    "module": "nix_nvme_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvme_rs"
+  },
+  "nvmet-cli": {
+    "attr": "nvmet-cli",
+    "module": "nix_nvmet_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nvmet_cli"
   },
   "oaknut": {
     "attr": "dependency:/nix/store/z6hzlhln1dxj5r5aky9mz9pz7d5ja7kq-oaknut-2.0.3.drv",
@@ -123311,6 +123462,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_recommonmark"
   },
+  "recover-rtti": {
+    "attr": "dependency:/nix/store/xygvpbyzyhw9qn164gpa1k7d17xijmd6-recover-rtti-0.6.1.drv",
+    "module": "nix_recover_rtti",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_recover_rtti"
+  },
   "recurring-ical-events": {
     "attr": "dependency:/nix/store/rvr84v8b826ba6agp5q2fzhvxqngrmca-python3.14-recurring-ical-events-3.10.3.drv",
     "module": "nix_recurring_ical_events",
@@ -125776,6 +125933,12 @@
     "module": "nix_skein",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_skein"
+  },
+  "skeletest": {
+    "attr": "dependency:/nix/store/17177msaa6v8lyjcncswl37hky18g5qv-skeletest-0.4.2.drv",
+    "module": "nix_skeletest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_skeletest"
   },
   "skia": {
     "attr": "dependency:/nix/store/yifcrsni7cz4d1jr0yl5wlidv0yw3mhw-skia-148-unstable-2026-04-14.drv",
@@ -128644,6 +128807,12 @@
     "module": "nix_toml_parser",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_toml_parser"
+  },
+  "toml-reader": {
+    "attr": "dependency:/nix/store/k357r7nibvzvqnsia8a2mrvpfkzma26w-toml-reader-0.3.0.0.drv",
+    "module": "nix_toml_reader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_toml_reader"
   },
   "toml11": {
     "attr": "dependency:/nix/store/rk50ycy6ffv2zwgk5vmiijxwydw8i8m8-toml11-4.4.0.drv",

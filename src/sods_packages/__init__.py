@@ -6763,6 +6763,7 @@ from sods_packages.imported.nix_config_schema import nix_config_schema
 from sods_packages.imported.nix_config_store import nix_config_store
 from sods_packages.imported.nix_config_value import nix_config_value
 from sods_packages.imported.nix_configobj import nix_configobj
+from sods_packages.imported.nix_configshell_fb import nix_configshell_fb
 from sods_packages.imported.nix_configurable_http_proxy import nix_configurable_http_proxy
 from sods_packages.imported.nix_confluencepot import nix_confluencepot
 from sods_packages.imported.nix_confluent_cli import nix_confluent_cli
@@ -18753,6 +18754,7 @@ from sods_packages.imported.nix_normalize import nix_normalize
 from sods_packages.imported.nix_normcap import nix_normcap
 from sods_packages.imported.nix_norminette import nix_norminette
 from sods_packages.imported.nix_norwester import nix_norwester
+from sods_packages.imported.nix_nose2 import nix_nose2
 from sods_packages.imported.nix_nose2pytest import nix_nose2pytest
 from sods_packages.imported.nix_noseyparker import nix_noseyparker
 from sods_packages.imported.nix_noson import nix_noson
@@ -18947,8 +18949,31 @@ from sods_packages.imported.nix_nuxmv import nix_nuxmv
 from sods_packages.imported.nix_nv_codec_headers import nix_nv_codec_headers
 from sods_packages.imported.nix_nv_codec_headers_11_1_5_2 import nix_nv_codec_headers_11_1_5_2
 from sods_packages.imported.nix_nv_codec_headers_9_1_23_1 import nix_nv_codec_headers_9_1_23_1
+from sods_packages.imported.nix_nvc import nix_nvc
+from sods_packages.imported.nix_nvcat import nix_nvcat
+from sods_packages.imported.nix_nvchecker import nix_nvchecker
+from sods_packages.imported.nix_nvd import nix_nvd
+from sods_packages.imported.nix_nvdtools import nix_nvdtools
+from sods_packages.imported.nix_nvfancontrol import nix_nvfancontrol
+from sods_packages.imported.nix_nvfetcher import nix_nvfetcher
+from sods_packages.imported.nix_nvi import nix_nvi
+from sods_packages.imported.nix_nvibrant import nix_nvibrant
+from sods_packages.imported.nix_nvidia_cg_toolkit import nix_nvidia_cg_toolkit
+from sods_packages.imported.nix_nvidia_container_toolkit import nix_nvidia_container_toolkit
+from sods_packages.imported.nix_nvidia_mig_parted import nix_nvidia_mig_parted
+from sods_packages.imported.nix_nvidia_modprobe import nix_nvidia_modprobe
+from sods_packages.imported.nix_nvidia_optical_flow_sdk import nix_nvidia_optical_flow_sdk
+from sods_packages.imported.nix_nvidia_system_monitor_qt import nix_nvidia_system_monitor_qt
+from sods_packages.imported.nix_nvidia_texture_tools import nix_nvidia_texture_tools
+from sods_packages.imported.nix_nvidia_vaapi_driver import nix_nvidia_vaapi_driver
+from sods_packages.imported.nix_nvidia_oc import nix_nvidia_oc
 from sods_packages.imported.nix_nvim_hs import nix_nvim_hs
 from sods_packages.imported.nix_nvim_hs_contrib import nix_nvim_hs_contrib
+from sods_packages.imported.nix_nvimpager import nix_nvimpager
+from sods_packages.imported.nix_nvitop import nix_nvitop
+from sods_packages.imported.nix_nvme_cli import nix_nvme_cli
+from sods_packages.imported.nix_nvme_rs import nix_nvme_rs
+from sods_packages.imported.nix_nvmet_cli import nix_nvmet_cli
 from sods_packages.imported.nix_oaknut import nix_oaknut
 from sods_packages.imported.nix_oath_toolkit import nix_oath_toolkit
 from sods_packages.imported.nix_oauthlib import nix_oauthlib
@@ -20086,6 +20111,7 @@ from sods_packages.imported.nix_recaptcha import nix_recaptcha
 from sods_packages.imported.nix_recastai import nix_recastai
 from sods_packages.imported.nix_recode import nix_recode
 from sods_packages.imported.nix_recommonmark import nix_recommonmark
+from sods_packages.imported.nix_recover_rtti import nix_recover_rtti
 from sods_packages.imported.nix_recurring_ical_events import nix_recurring_ical_events
 from sods_packages.imported.nix_recursion import nix_recursion
 from sods_packages.imported.nix_recv import nix_recv
@@ -20496,6 +20522,7 @@ from sods_packages.imported.nix_sirit import nix_sirit
 from sods_packages.imported.nix_six import nix_six
 from sods_packages.imported.nix_skalibs import nix_skalibs
 from sods_packages.imported.nix_skein import nix_skein
+from sods_packages.imported.nix_skeletest import nix_skeletest
 from sods_packages.imported.nix_skia import nix_skia
 from sods_packages.imported.nix_skia_aseprite import nix_skia_aseprite
 from sods_packages.imported.nix_skia_pathops import nix_skia_pathops
@@ -20973,6 +21000,7 @@ from sods_packages.imported.nix_toml import nix_toml
 from sods_packages.imported.nix_toml_7_1_0 import nix_toml_7_1_0
 from sods_packages.imported.nix_toml_f import nix_toml_f
 from sods_packages.imported.nix_toml_parser import nix_toml_parser
+from sods_packages.imported.nix_toml_reader import nix_toml_reader
 from sods_packages.imported.nix_toml11 import nix_toml11
 from sods_packages.imported.nix_tomland import nix_tomland
 from sods_packages.imported.nix_tomli import nix_tomli
@@ -28395,6 +28423,7 @@ PACKAGES: Map[str, Package] = Map([
   ('config-store', nix_config_store),
   ('config-value', nix_config_value),
   ('configobj', nix_configobj),
+  ('configshell-fb', nix_configshell_fb),
   ('configurable-http-proxy', nix_configurable_http_proxy),
   ('confluencepot', nix_confluencepot),
   ('confluent-cli', nix_confluent_cli),
@@ -40385,6 +40414,7 @@ PACKAGES: Map[str, Package] = Map([
   ('normcap', nix_normcap),
   ('norminette', nix_norminette),
   ('norwester', nix_norwester),
+  ('nose2', nix_nose2),
   ('nose2pytest', nix_nose2pytest),
   ('noseyparker', nix_noseyparker),
   ('noson', nix_noson),
@@ -40579,8 +40609,31 @@ PACKAGES: Map[str, Package] = Map([
   ('nv-codec-headers', nix_nv_codec_headers),
   ('nv-codec-headers-11.1.5.2', nix_nv_codec_headers_11_1_5_2),
   ('nv-codec-headers-9.1.23.1', nix_nv_codec_headers_9_1_23_1),
+  ('nvc', nix_nvc),
+  ('nvcat', nix_nvcat),
+  ('nvchecker', nix_nvchecker),
+  ('nvd', nix_nvd),
+  ('nvdtools', nix_nvdtools),
+  ('nvfancontrol', nix_nvfancontrol),
+  ('nvfetcher', nix_nvfetcher),
+  ('nvi', nix_nvi),
+  ('nvibrant', nix_nvibrant),
+  ('nvidia-cg-toolkit', nix_nvidia_cg_toolkit),
+  ('nvidia-container-toolkit', nix_nvidia_container_toolkit),
+  ('nvidia-mig-parted', nix_nvidia_mig_parted),
+  ('nvidia-modprobe', nix_nvidia_modprobe),
+  ('nvidia-optical-flow-sdk', nix_nvidia_optical_flow_sdk),
+  ('nvidia-system-monitor-qt', nix_nvidia_system_monitor_qt),
+  ('nvidia-texture-tools', nix_nvidia_texture_tools),
+  ('nvidia-vaapi-driver', nix_nvidia_vaapi_driver),
+  ('nvidia_oc', nix_nvidia_oc),
   ('nvim-hs', nix_nvim_hs),
   ('nvim-hs-contrib', nix_nvim_hs_contrib),
+  ('nvimpager', nix_nvimpager),
+  ('nvitop', nix_nvitop),
+  ('nvme-cli', nix_nvme_cli),
+  ('nvme-rs', nix_nvme_rs),
+  ('nvmet-cli', nix_nvmet_cli),
   ('oaknut', nix_oaknut),
   ('oath-toolkit', nix_oath_toolkit),
   ('oauthlib', nix_oauthlib),
@@ -41718,6 +41771,7 @@ PACKAGES: Map[str, Package] = Map([
   ('recastai', nix_recastai),
   ('recode', nix_recode),
   ('recommonmark', nix_recommonmark),
+  ('recover-rtti', nix_recover_rtti),
   ('recurring-ical-events', nix_recurring_ical_events),
   ('recursion', nix_recursion),
   ('recv', nix_recv),
@@ -42128,6 +42182,7 @@ PACKAGES: Map[str, Package] = Map([
   ('six', nix_six),
   ('skalibs', nix_skalibs),
   ('skein', nix_skein),
+  ('skeletest', nix_skeletest),
   ('skia', nix_skia),
   ('skia-aseprite', nix_skia_aseprite),
   ('skia-pathops', nix_skia_pathops),
@@ -42605,6 +42660,7 @@ PACKAGES: Map[str, Package] = Map([
   ('toml-7.1.0', nix_toml_7_1_0),
   ('toml-f', nix_toml_f),
   ('toml-parser', nix_toml_parser),
+  ('toml-reader', nix_toml_reader),
   ('toml11', nix_toml11),
   ('tomland', nix_tomland),
   ('tomli', nix_tomli),
