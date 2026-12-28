@@ -9881,6 +9881,7 @@ from sods_packages.imported.nix_file_picker_10_3_10 import nix_file_picker_10_3_
 from sods_packages.imported.nix_file_picker_10_3_2 import nix_file_picker_10_3_2
 from sods_packages.imported.nix_file_picker_11_0_3 import nix_file_picker_11_0_3
 from sods_packages.imported.nix_file_picker_12_3_0 import nix_file_picker_12_3_0
+from sods_packages.imported.nix_file_picker_13_3_3 import nix_file_picker_13_3_3
 from sods_packages.imported.nix_filebeat import nix_filebeat
 from sods_packages.imported.nix_filebench import nix_filebench
 from sods_packages.imported.nix_filebot import nix_filebot
@@ -17378,6 +17379,7 @@ from sods_packages.imported.nix_media_downloader import nix_media_downloader
 from sods_packages.imported.nix_media_player_info import nix_media_player_info
 from sods_packages.imported.nix_media_kit import nix_media_kit
 from sods_packages.imported.nix_media_kit_1_1_11 import nix_media_kit_1_1_11
+from sods_packages.imported.nix_media_kit_1_1_11_0qS6x6uh import nix_media_kit_1_1_11_0qS6x6uh
 from sods_packages.imported.nix_media_kit_1_1_11_3eAIaq8V import nix_media_kit_1_1_11_3eAIaq8V
 from sods_packages.imported.nix_media_kit_1_1_11_TCiQmgJf import nix_media_kit_1_1_11_TCiQmgJf
 from sods_packages.imported.nix_media_kit_1_2_0 import nix_media_kit_1_2_0
@@ -21011,9 +21013,33 @@ from sods_packages.imported.nix_pikchr import nix_pikchr
 from sods_packages.imported.nix_pike import nix_pike
 from sods_packages.imported.nix_pike_bootstrap import nix_pike_bootstrap
 from sods_packages.imported.nix_pikepdf import nix_pikepdf
+from sods_packages.imported.nix_piknik import nix_piknik
+from sods_packages.imported.nix_pikopixel import nix_pikopixel
+from sods_packages.imported.nix_pikpaktui import nix_pikpaktui
+from sods_packages.imported.nix_piliplus import nix_piliplus
 from sods_packages.imported.nix_pillow import nix_pillow
 from sods_packages.imported.nix_pillow_heif import nix_pillow_heif
 from sods_packages.imported.nix_pillow_jxl_plugin import nix_pillow_jxl_plugin
+from sods_packages.imported.nix_pilot_link import nix_pilot_link
+from sods_packages.imported.nix_pim6sd import nix_pim6sd
+from sods_packages.imported.nix_pimsync import nix_pimsync
+from sods_packages.imported.nix_pinact import nix_pinact
+from sods_packages.imported.nix_pinball import nix_pinball
+from sods_packages.imported.nix_pinboard import nix_pinboard
+from sods_packages.imported.nix_pinboard_notes_backup import nix_pinboard_notes_backup
+from sods_packages.imported.nix_pince import nix_pince
+from sods_packages.imported.nix_pinchflat import nix_pinchflat
+from sods_packages.imported.nix_pinchflat_ngx import nix_pinchflat_ngx
+from sods_packages.imported.nix_pineapple_pictures import nix_pineapple_pictures
+from sods_packages.imported.nix_pineconemc import nix_pineconemc
+from sods_packages.imported.nix_pineconemc_unwrapped import nix_pineconemc_unwrapped
+from sods_packages.imported.nix_pineflash import nix_pineflash
+from sods_packages.imported.nix_pinegrow import nix_pinegrow
+from sods_packages.imported.nix_pinentry_all import nix_pinentry_all
+from sods_packages.imported.nix_pinentry_bemenu import nix_pinentry_bemenu
+from sods_packages.imported.nix_pinentry_curses import nix_pinentry_curses
+from sods_packages.imported.nix_pinentry_dmenu import nix_pinentry_dmenu
+from sods_packages.imported.nix_pinentry_egui import nix_pinentry_egui
 from sods_packages.imported.nix_ping3 import nix_ping3
 from sods_packages.imported.nix_pinkindexer import nix_pinkindexer
 from sods_packages.imported.nix_pinocchio import nix_pinocchio
@@ -21113,6 +21139,7 @@ from sods_packages.imported.nix_postgresql_simple import nix_postgresql_simple
 from sods_packages.imported.nix_posthog import nix_posthog
 from sods_packages.imported.nix_potrace import nix_potrace
 from sods_packages.imported.nix_povray import nix_povray
+from sods_packages.imported.nix_powershell import nix_powershell
 from sods_packages.imported.nix_pp import nix_pp
 from sods_packages.imported.nix_pp_loc import nix_pp_loc
 from sods_packages.imported.nix_ppl import nix_ppl
@@ -22544,6 +22571,7 @@ from sods_packages.imported.nix_taglib_0_3_10 import nix_taglib_0_3_10
 from sods_packages.imported.nix_taglib_2_2_1 import nix_taglib_2_2_1
 from sods_packages.imported.nix_taglib_extras import nix_taglib_extras
 from sods_packages.imported.nix_tagsoup import nix_tagsoup
+from sods_packages.imported.nix_tailwindcss_3 import nix_tailwindcss_3
 from sods_packages.imported.nix_tailwindcss_4 import nix_tailwindcss_4
 from sods_packages.imported.nix_taktuk import nix_taktuk
 from sods_packages.imported.nix_talloc import nix_talloc
@@ -33311,6 +33339,7 @@ PACKAGES: Map[str, Package] = Map([
   ('file_picker-10.3.2', nix_file_picker_10_3_2),
   ('file_picker-11.0.3', nix_file_picker_11_0_3),
   ('file_picker-12.3.0', nix_file_picker_12_3_0),
+  ('file_picker-13.3.3', nix_file_picker_13_3_3),
   ('filebeat', nix_filebeat),
   ('filebench', nix_filebench),
   ('filebot', nix_filebot),
@@ -40808,6 +40837,7 @@ PACKAGES: Map[str, Package] = Map([
   ('media-player-info', nix_media_player_info),
   ('media_kit', nix_media_kit),
   ('media_kit-1.1.11', nix_media_kit_1_1_11),
+  ('media_kit-1.1.11-0qS6x6uh', nix_media_kit_1_1_11_0qS6x6uh),
   ('media_kit-1.1.11-3eAIaq8V', nix_media_kit_1_1_11_3eAIaq8V),
   ('media_kit-1.1.11-TCiQmgJf', nix_media_kit_1_1_11_TCiQmgJf),
   ('media_kit-1.2.0', nix_media_kit_1_2_0),
@@ -44441,9 +44471,33 @@ PACKAGES: Map[str, Package] = Map([
   ('pike', nix_pike),
   ('pike-bootstrap', nix_pike_bootstrap),
   ('pikepdf', nix_pikepdf),
+  ('piknik', nix_piknik),
+  ('pikopixel', nix_pikopixel),
+  ('pikpaktui', nix_pikpaktui),
+  ('piliplus', nix_piliplus),
   ('pillow', nix_pillow),
   ('pillow-heif', nix_pillow_heif),
   ('pillow-jxl-plugin', nix_pillow_jxl_plugin),
+  ('pilot-link', nix_pilot_link),
+  ('pim6sd', nix_pim6sd),
+  ('pimsync', nix_pimsync),
+  ('pinact', nix_pinact),
+  ('pinball', nix_pinball),
+  ('pinboard', nix_pinboard),
+  ('pinboard-notes-backup', nix_pinboard_notes_backup),
+  ('pince', nix_pince),
+  ('pinchflat', nix_pinchflat),
+  ('pinchflat-ngx', nix_pinchflat_ngx),
+  ('pineapple-pictures', nix_pineapple_pictures),
+  ('pineconemc', nix_pineconemc),
+  ('pineconemc-unwrapped', nix_pineconemc_unwrapped),
+  ('pineflash', nix_pineflash),
+  ('pinegrow', nix_pinegrow),
+  ('pinentry-all', nix_pinentry_all),
+  ('pinentry-bemenu', nix_pinentry_bemenu),
+  ('pinentry-curses', nix_pinentry_curses),
+  ('pinentry-dmenu', nix_pinentry_dmenu),
+  ('pinentry-egui', nix_pinentry_egui),
   ('ping3', nix_ping3),
   ('pinkindexer', nix_pinkindexer),
   ('pinocchio', nix_pinocchio),
@@ -44543,6 +44597,7 @@ PACKAGES: Map[str, Package] = Map([
   ('posthog', nix_posthog),
   ('potrace', nix_potrace),
   ('povray', nix_povray),
+  ('powershell', nix_powershell),
   ('pp', nix_pp),
   ('pp_loc', nix_pp_loc),
   ('ppl', nix_ppl),
@@ -45974,6 +46029,7 @@ PACKAGES: Map[str, Package] = Map([
   ('taglib-2.2.1', nix_taglib_2_2_1),
   ('taglib-extras', nix_taglib_extras),
   ('tagsoup', nix_tagsoup),
+  ('tailwindcss_3', nix_tailwindcss_3),
   ('tailwindcss_4', nix_tailwindcss_4),
   ('taktuk', nix_taktuk),
   ('talloc', nix_talloc),
