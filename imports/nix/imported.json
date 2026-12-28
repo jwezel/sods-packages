@@ -109455,13 +109455,40 @@
     "variable": "nix_mutatormath"
   },
   "mutest": {
-    "attr": "dependency:/nix/store/lhbsqrqrvfxa2nhq7f4ksx5ybbaxvh69-mutest-0-unstable-2023-02-24.drv",
+    "attr": "mutest",
     "module": "nix_mutest",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mutest"
   },
+  "mutmut": {
+    "attr": "mutmut",
+    "module": "nix_mutmut",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mutmut"
+  },
+  "mutt": {
+    "attr": "mutt",
+    "module": "nix_mutt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mutt"
+  },
+  "mutt-ics": {
+    "attr": "mutt-ics",
+    "module": "nix_mutt_ics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mutt_ics"
+  },
+  "mutt-wizard": {
+    "attr": "mutt-wizard",
+    "module": "nix_mutt_wizard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mutt_wizard"
+  },
   "mutter": {
-    "attr": "dependency:/nix/store/inwk80nc4n9p0ic78s6lwxkc4b9haqv4-mutter-51.1.drv",
+    "aliases": [
+      "mutter48"
+    ],
+    "attr": "mutter",
     "module": "nix_mutter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mutter"
@@ -109472,17 +109499,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mutter_48_7"
   },
+  "muvm": {
+    "attr": "muvm",
+    "module": "nix_muvm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_muvm"
+  },
+  "mvapich": {
+    "attr": "mvapich",
+    "module": "nix_mvapich",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mvapich"
+  },
+  "mvebu64boot": {
+    "attr": "mvebu64boot",
+    "module": "nix_mvebu64boot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mvebu64boot"
+  },
   "mvfst": {
-    "attr": "dependency:/nix/store/l0v67i71ijkdsszcsmbnbzp5v20yl821-mvfst-2026.07.27.00.drv",
+    "attr": "mvfst",
     "module": "nix_mvfst",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mvfst"
+  },
+  "mvnd": {
+    "attr": "mvnd",
+    "module": "nix_mvnd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mvnd"
+  },
+  "mvoice": {
+    "attr": "mvoice",
+    "module": "nix_mvoice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mvoice"
+  },
+  "mvt": {
+    "attr": "mvt",
+    "module": "nix_mvt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mvt"
+  },
+  "mw": {
+    "attr": "mw",
+    "module": "nix_mw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mw"
   },
   "mwc-random": {
     "attr": "dependency:/nix/store/63hsn25f8clpf57zpnisgpi2wmy38w12-mwc-random-0.15.3.0.drv",
     "module": "nix_mwc_random",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mwc_random"
+  },
+  "mwic": {
+    "attr": "mwic",
+    "module": "nix_mwic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mwic"
+  },
+  "mx-takeover": {
+    "attr": "mx-takeover",
+    "module": "nix_mx_takeover",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mx_takeover"
   },
   "mxml": {
     "aliases": [
@@ -109492,6 +109573,54 @@
     "module": "nix_mxml",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mxml"
+  },
+  "mxnet": {
+    "attr": "mxnet",
+    "module": "nix_mxnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mxnet"
+  },
+  "mxt-app": {
+    "attr": "mxt-app",
+    "module": "nix_mxt_app",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mxt_app"
+  },
+  "my-b-bscan": {
+    "attr": "mybbscan",
+    "module": "nix_my_b_bscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_my_b_bscan"
+  },
+  "mya": {
+    "attr": "mya",
+    "module": "nix_mya",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mya"
+  },
+  "myanon": {
+    "attr": "myanon",
+    "module": "nix_myanon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_myanon"
+  },
+  "mycelium": {
+    "attr": "mycelium",
+    "module": "nix_mycelium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mycelium"
+  },
+  "mycli": {
+    "attr": "mycli",
+    "module": "nix_mycli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mycli"
+  },
+  "mycorrhiza": {
+    "attr": "mycorrhiza",
+    "module": "nix_mycorrhiza",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mycorrhiza"
   },
   "mypaint-brushes": {
     "attr": "dependency:/nix/store/g00nm0y84i53vvd6mfq74720sxgapnnh-mypaint-brushes-2.0.2.drv",

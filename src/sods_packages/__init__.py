@@ -17817,11 +17817,32 @@ from sods_packages.imported.nix_mutagen import nix_mutagen
 from sods_packages.imported.nix_mutagen_compose import nix_mutagen_compose
 from sods_packages.imported.nix_mutatormath import nix_mutatormath
 from sods_packages.imported.nix_mutest import nix_mutest
+from sods_packages.imported.nix_mutmut import nix_mutmut
+from sods_packages.imported.nix_mutt import nix_mutt
+from sods_packages.imported.nix_mutt_ics import nix_mutt_ics
+from sods_packages.imported.nix_mutt_wizard import nix_mutt_wizard
 from sods_packages.imported.nix_mutter import nix_mutter
 from sods_packages.imported.nix_mutter_48_7 import nix_mutter_48_7
+from sods_packages.imported.nix_muvm import nix_muvm
+from sods_packages.imported.nix_mvapich import nix_mvapich
+from sods_packages.imported.nix_mvebu64boot import nix_mvebu64boot
 from sods_packages.imported.nix_mvfst import nix_mvfst
+from sods_packages.imported.nix_mvnd import nix_mvnd
+from sods_packages.imported.nix_mvoice import nix_mvoice
+from sods_packages.imported.nix_mvt import nix_mvt
+from sods_packages.imported.nix_mw import nix_mw
 from sods_packages.imported.nix_mwc_random import nix_mwc_random
+from sods_packages.imported.nix_mwic import nix_mwic
+from sods_packages.imported.nix_mx_takeover import nix_mx_takeover
 from sods_packages.imported.nix_mxml import nix_mxml
+from sods_packages.imported.nix_mxnet import nix_mxnet
+from sods_packages.imported.nix_mxt_app import nix_mxt_app
+from sods_packages.imported.nix_my_b_bscan import nix_my_b_bscan
+from sods_packages.imported.nix_mya import nix_mya
+from sods_packages.imported.nix_myanon import nix_myanon
+from sods_packages.imported.nix_mycelium import nix_mycelium
+from sods_packages.imported.nix_mycli import nix_mycli
+from sods_packages.imported.nix_mycorrhiza import nix_mycorrhiza
 from sods_packages.imported.nix_mypaint_brushes import nix_mypaint_brushes
 from sods_packages.imported.nix_mypy import nix_mypy
 from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
@@ -38380,11 +38401,32 @@ PACKAGES: Map[str, Package] = Map([
   ('mutagen-compose', nix_mutagen_compose),
   ('mutatormath', nix_mutatormath),
   ('mutest', nix_mutest),
+  ('mutmut', nix_mutmut),
+  ('mutt', nix_mutt),
+  ('mutt-ics', nix_mutt_ics),
+  ('mutt-wizard', nix_mutt_wizard),
   ('mutter', nix_mutter),
   ('mutter-48.7', nix_mutter_48_7),
+  ('muvm', nix_muvm),
+  ('mvapich', nix_mvapich),
+  ('mvebu64boot', nix_mvebu64boot),
   ('mvfst', nix_mvfst),
+  ('mvnd', nix_mvnd),
+  ('mvoice', nix_mvoice),
+  ('mvt', nix_mvt),
+  ('mw', nix_mw),
   ('mwc-random', nix_mwc_random),
+  ('mwic', nix_mwic),
+  ('mx-takeover', nix_mx_takeover),
   ('mxml', nix_mxml),
+  ('mxnet', nix_mxnet),
+  ('mxt-app', nix_mxt_app),
+  ('my-b-bscan', nix_my_b_bscan),
+  ('mya', nix_mya),
+  ('myanon', nix_myanon),
+  ('mycelium', nix_mycelium),
+  ('mycli', nix_mycli),
+  ('mycorrhiza', nix_mycorrhiza),
   ('mypaint-brushes', nix_mypaint_brushes),
   ('mypy', nix_mypy),
   ('mypy-extensions', nix_mypy_extensions),
