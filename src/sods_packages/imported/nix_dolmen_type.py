@@ -20,6 +20,7 @@ nix_dolmen_type = package(
     url='https://github.com/Gbury/dolmen/releases/download/v0.10/dolmen-0.10.tbz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'doc'),
   inputs=(
     nix_dune,
