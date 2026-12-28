@@ -135666,14 +135666,40 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_proto"
   },
+  "proto-contrib": {
+    "attr": "proto-contrib",
+    "module": "nix_proto_contrib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_proto_contrib"
+  },
   "proto-plus": {
     "attr": "dependency:/nix/store/iv766pdpn5wn6pc9hxranb5kipwq0s8a-python3.14-proto-plus-1.27.1.drv",
     "module": "nix_proto_plus",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_proto_plus"
   },
+  "protoback": {
+    "attr": "protoback",
+    "module": "nix_protoback",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoback"
+  },
   "protobuf": {
-    "attr": "dependency:/nix/store/0x4a4g0r6706bzzlrfvb9iw7s7rw69ab-protobuf-33.6.drv",
+    "aliases": [
+      "protobuf_21",
+      "protobuf_25",
+      "protobuf_27",
+      "protobuf_29",
+      "protobuf_30",
+      "protobuf_31",
+      "protobuf_32",
+      "protobuf_33",
+      "protobuf_34",
+      "protobuf_35",
+      "protobuf_36",
+      "protobuf_37"
+    ],
+    "attr": "protobuf",
     "module": "nix_protobuf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protobuf"
@@ -135721,13 +135747,22 @@
     "variable": "nix_protobuf_7_36_2"
   },
   "protobuf-c": {
+    "aliases": [
+      "protobufc"
+    ],
     "attr": "dependency:/nix/store/85ip27r3faxy3mps9j57qwvcf1p0bp1b-protobuf-c-1.5.2.drv",
     "module": "nix_protobuf_c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protobuf_c"
   },
+  "protobuf-language-server": {
+    "attr": "protobuf-language-server",
+    "module": "nix_protobuf_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protobuf_language_server"
+  },
   "protobuf-matchers": {
-    "attr": "dependency:/nix/store/rg4vcv25z17i93ndcgsha1q542d4m7wk-protobuf-matchers-0.1.2.drv",
+    "attr": "protobuf-matchers",
     "module": "nix_protobuf_matchers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protobuf_matchers"
@@ -135756,14 +135791,44 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protobuf_net_Core_3_2_52"
   },
+  "protoc-gen-connect-go": {
+    "attr": "protoc-gen-connect-go",
+    "module": "nix_protoc_gen_connect_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_connect_go"
+  },
   "protoc-gen-dart": {
-    "attr": "dependency:/nix/store/xgfq6hrp7lbq79l1a21ylxzqa5y8bp1v-protoc-gen-dart-25.1.0.drv",
+    "attr": "protoc-gen-dart",
     "module": "nix_protoc_gen_dart",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protoc_gen_dart"
   },
+  "protoc-gen-doc": {
+    "attr": "protoc-gen-doc",
+    "module": "nix_protoc_gen_doc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_doc"
+  },
+  "protoc-gen-elixir": {
+    "attr": "protoc-gen-elixir",
+    "module": "nix_protoc_gen_elixir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_elixir"
+  },
+  "protoc-gen-entgrpc": {
+    "attr": "protoc-gen-entgrpc",
+    "module": "nix_protoc_gen_entgrpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_entgrpc"
+  },
+  "protoc-gen-es": {
+    "attr": "protoc-gen-es",
+    "module": "nix_protoc_gen_es",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_protoc_gen_es"
+  },
   "protoc-gen-go": {
-    "attr": "dependency:/nix/store/77s05qrn5fzip987dwllfl5fdlsv7ps9-protoc-gen-go-1.36.12.drv",
+    "attr": "protoc-gen-go",
     "module": "nix_protoc_gen_go",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_protoc_gen_go"

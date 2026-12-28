@@ -22086,7 +22086,9 @@ from sods_packages.imported.nix_protege import nix_protege
 from sods_packages.imported.nix_protege_distribution import nix_protege_distribution
 from sods_packages.imported.nix_proteus import nix_proteus
 from sods_packages.imported.nix_proto import nix_proto
+from sods_packages.imported.nix_proto_contrib import nix_proto_contrib
 from sods_packages.imported.nix_proto_plus import nix_proto_plus
+from sods_packages.imported.nix_protoback import nix_protoback
 from sods_packages.imported.nix_protobuf import nix_protobuf
 from sods_packages.imported.nix_protobuf_21_12 import nix_protobuf_21_12
 from sods_packages.imported.nix_protobuf_25_9 import nix_protobuf_25_9
@@ -22096,12 +22098,18 @@ from sods_packages.imported.nix_protobuf_4_21_12 import nix_protobuf_4_21_12
 from sods_packages.imported.nix_protobuf_6_33_6 import nix_protobuf_6_33_6
 from sods_packages.imported.nix_protobuf_7_36_2 import nix_protobuf_7_36_2
 from sods_packages.imported.nix_protobuf_c import nix_protobuf_c
+from sods_packages.imported.nix_protobuf_language_server import nix_protobuf_language_server
 from sods_packages.imported.nix_protobuf_matchers import nix_protobuf_matchers
 from sods_packages.imported.nix_protobuf_net import nix_protobuf_net
 from sods_packages.imported.nix_protobuf_net_3_2_52 import nix_protobuf_net_3_2_52
 from sods_packages.imported.nix_protobuf_net_Core import nix_protobuf_net_Core
 from sods_packages.imported.nix_protobuf_net_Core_3_2_52 import nix_protobuf_net_Core_3_2_52
+from sods_packages.imported.nix_protoc_gen_connect_go import nix_protoc_gen_connect_go
 from sods_packages.imported.nix_protoc_gen_dart import nix_protoc_gen_dart
+from sods_packages.imported.nix_protoc_gen_doc import nix_protoc_gen_doc
+from sods_packages.imported.nix_protoc_gen_elixir import nix_protoc_gen_elixir
+from sods_packages.imported.nix_protoc_gen_entgrpc import nix_protoc_gen_entgrpc
+from sods_packages.imported.nix_protoc_gen_es import nix_protoc_gen_es
 from sods_packages.imported.nix_protoc_gen_go import nix_protoc_gen_go
 from sods_packages.imported.nix_protoc_gen_go_grpc import nix_protoc_gen_go_grpc
 from sods_packages.imported.nix_protoc_gen_go_grpc_1_3_0 import nix_protoc_gen_go_grpc_1_3_0
@@ -46376,7 +46384,9 @@ PACKAGES: Map[str, Package] = Map([
   ('protege-distribution', nix_protege_distribution),
   ('proteus', nix_proteus),
   ('proto', nix_proto),
+  ('proto-contrib', nix_proto_contrib),
   ('proto-plus', nix_proto_plus),
+  ('protoback', nix_protoback),
   ('protobuf', nix_protobuf),
   ('protobuf-21.12', nix_protobuf_21_12),
   ('protobuf-25.9', nix_protobuf_25_9),
@@ -46386,12 +46396,18 @@ PACKAGES: Map[str, Package] = Map([
   ('protobuf-6.33.6', nix_protobuf_6_33_6),
   ('protobuf-7.36.2', nix_protobuf_7_36_2),
   ('protobuf-c', nix_protobuf_c),
+  ('protobuf-language-server', nix_protobuf_language_server),
   ('protobuf-matchers', nix_protobuf_matchers),
   ('protobuf-net', nix_protobuf_net),
   ('protobuf-net-3.2.52', nix_protobuf_net_3_2_52),
   ('protobuf-net.Core', nix_protobuf_net_Core),
   ('protobuf-net.Core-3.2.52', nix_protobuf_net_Core_3_2_52),
+  ('protoc-gen-connect-go', nix_protoc_gen_connect_go),
   ('protoc-gen-dart', nix_protoc_gen_dart),
+  ('protoc-gen-doc', nix_protoc_gen_doc),
+  ('protoc-gen-elixir', nix_protoc_gen_elixir),
+  ('protoc-gen-entgrpc', nix_protoc_gen_entgrpc),
+  ('protoc-gen-es', nix_protoc_gen_es),
   ('protoc-gen-go', nix_protoc_gen_go),
   ('protoc-gen-go-grpc', nix_protoc_gen_go_grpc),
   ('protoc-gen-go-grpc-1.3.0', nix_protoc_gen_go_grpc_1_3_0),
