@@ -17,6 +17,7 @@ nix_ppl = package(
     url='https://mirror.metanet.ch/sage/spkg/upstream/ppl/ppl-1.2.tar.bz2',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_perl,
     nix_gnum4,

@@ -1712,6 +1712,7 @@ from sods_packages.imported.nix_Moose import nix_Moose
 from sods_packages.imported.nix_MooseX_Getopt import nix_MooseX_Getopt
 from sods_packages.imported.nix_MooseX_Role_Parameterized import nix_MooseX_Role_Parameterized
 from sods_packages.imported.nix_MooseX_StrictConstructor import nix_MooseX_StrictConstructor
+from sods_packages.imported.nix_Mopidy_Tidal import nix_Mopidy_Tidal
 from sods_packages.imported.nix_Moq import nix_Moq
 from sods_packages.imported.nix_Moq_4_20_70 import nix_Moq_4_20_70
 from sods_packages.imported.nix_Morestachio import nix_Morestachio
@@ -3625,6 +3626,7 @@ from sods_packages.imported.nix_ares_rs import nix_ares_rs
 from sods_packages.imported.nix_arf import nix_arf
 from sods_packages.imported.nix_arf_wrapper import nix_arf_wrapper
 from sods_packages.imported.nix_arftracksat import nix_arftracksat
+from sods_packages.imported.nix_arg_complete import nix_arg_complete
 from sods_packages.imported.nix_argagg import nix_argagg
 from sods_packages.imported.nix_argbash import nix_argbash
 from sods_packages.imported.nix_argc import nix_argc
@@ -5889,6 +5891,7 @@ from sods_packages.imported.nix_clairvoyant import nix_clairvoyant
 from sods_packages.imported.nix_clamav import nix_clamav
 from sods_packages.imported.nix_clamtk import nix_clamtk
 from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_clang_19_1_7 import nix_clang_19_1_7
 from sods_packages.imported.nix_clang_21_1_8 import nix_clang_21_1_8
 from sods_packages.imported.nix_clang_22_0_0_rocm import nix_clang_22_0_0_rocm
 from sods_packages.imported.nix_clang_23_1_6 import nix_clang_23_1_6
@@ -17203,6 +17206,30 @@ from sods_packages.imported.nix_moospace import nix_moospace
 from sods_packages.imported.nix_mop import nix_mop
 from sods_packages.imported.nix_mopac import nix_mopac
 from sods_packages.imported.nix_mopidy import nix_mopidy
+from sods_packages.imported.nix_mopidy_argos import nix_mopidy_argos
+from sods_packages.imported.nix_mopidy_bandcamp import nix_mopidy_bandcamp
+from sods_packages.imported.nix_mopidy_iris import nix_mopidy_iris
+from sods_packages.imported.nix_mopidy_jellyfin import nix_mopidy_jellyfin
+from sods_packages.imported.nix_mopidy_listenbrainz import nix_mopidy_listenbrainz
+from sods_packages.imported.nix_mopidy_local import nix_mopidy_local
+from sods_packages.imported.nix_mopidy_moped import nix_mopidy_moped
+from sods_packages.imported.nix_mopidy_mopify import nix_mopidy_mopify
+from sods_packages.imported.nix_mopidy_mpd import nix_mopidy_mpd
+from sods_packages.imported.nix_mopidy_mpris import nix_mopidy_mpris
+from sods_packages.imported.nix_mopidy_muse import nix_mopidy_muse
+from sods_packages.imported.nix_mopidy_musicbox_webclient import nix_mopidy_musicbox_webclient
+from sods_packages.imported.nix_mopidy_notify import nix_mopidy_notify
+from sods_packages.imported.nix_mopidy_podcast import nix_mopidy_podcast
+from sods_packages.imported.nix_mopidy_scrobbler import nix_mopidy_scrobbler
+from sods_packages.imported.nix_mopidy_somafm import nix_mopidy_somafm
+from sods_packages.imported.nix_mopidy_soundcloud import nix_mopidy_soundcloud
+from sods_packages.imported.nix_mopidy_spotify import nix_mopidy_spotify
+from sods_packages.imported.nix_mopidy_subidy import nix_mopidy_subidy
+from sods_packages.imported.nix_mopidy_tunein import nix_mopidy_tunein
+from sods_packages.imported.nix_mopidy_youtube import nix_mopidy_youtube
+from sods_packages.imported.nix_mopidy_ytmusic import nix_mopidy_ytmusic
+from sods_packages.imported.nix_moproxy import nix_moproxy
+from sods_packages.imported.nix_mopsa import nix_mopsa
 from sods_packages.imported.nix_more_itertools import nix_more_itertools
 from sods_packages.imported.nix_moreutils import nix_moreutils
 from sods_packages.imported.nix_mosflm import nix_mosflm
@@ -21710,6 +21737,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MooseX-Getopt', nix_MooseX_Getopt),
   ('MooseX-Role-Parameterized', nix_MooseX_Role_Parameterized),
   ('MooseX-StrictConstructor', nix_MooseX_StrictConstructor),
+  ('Mopidy-Tidal', nix_Mopidy_Tidal),
   ('Moq', nix_Moq),
   ('Moq-4.20.70', nix_Moq_4_20_70),
   ('Morestachio', nix_Morestachio),
@@ -23623,6 +23651,7 @@ PACKAGES: Map[str, Package] = Map([
   ('arf', nix_arf),
   ('arf-wrapper', nix_arf_wrapper),
   ('arftracksat', nix_arftracksat),
+  ('arg-complete', nix_arg_complete),
   ('argagg', nix_argagg),
   ('argbash', nix_argbash),
   ('argc', nix_argc),
@@ -25887,6 +25916,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clamav', nix_clamav),
   ('clamtk', nix_clamtk),
   ('clang', nix_clang),
+  ('clang-19.1.7', nix_clang_19_1_7),
   ('clang-21.1.8', nix_clang_21_1_8),
   ('clang-22.0.0-rocm', nix_clang_22_0_0_rocm),
   ('clang-23.1.6', nix_clang_23_1_6),
@@ -37201,6 +37231,30 @@ PACKAGES: Map[str, Package] = Map([
   ('mop', nix_mop),
   ('mopac', nix_mopac),
   ('mopidy', nix_mopidy),
+  ('mopidy-argos', nix_mopidy_argos),
+  ('mopidy-bandcamp', nix_mopidy_bandcamp),
+  ('mopidy-iris', nix_mopidy_iris),
+  ('mopidy-jellyfin', nix_mopidy_jellyfin),
+  ('mopidy-listenbrainz', nix_mopidy_listenbrainz),
+  ('mopidy-local', nix_mopidy_local),
+  ('mopidy-moped', nix_mopidy_moped),
+  ('mopidy-mopify', nix_mopidy_mopify),
+  ('mopidy-mpd', nix_mopidy_mpd),
+  ('mopidy-mpris', nix_mopidy_mpris),
+  ('mopidy-muse', nix_mopidy_muse),
+  ('mopidy-musicbox-webclient', nix_mopidy_musicbox_webclient),
+  ('mopidy-notify', nix_mopidy_notify),
+  ('mopidy-podcast', nix_mopidy_podcast),
+  ('mopidy-scrobbler', nix_mopidy_scrobbler),
+  ('mopidy-somafm', nix_mopidy_somafm),
+  ('mopidy-soundcloud', nix_mopidy_soundcloud),
+  ('mopidy-spotify', nix_mopidy_spotify),
+  ('mopidy-subidy', nix_mopidy_subidy),
+  ('mopidy-tunein', nix_mopidy_tunein),
+  ('mopidy-youtube', nix_mopidy_youtube),
+  ('mopidy-ytmusic', nix_mopidy_ytmusic),
+  ('moproxy', nix_moproxy),
+  ('mopsa', nix_mopsa),
   ('more-itertools', nix_more_itertools),
   ('moreutils', nix_moreutils),
   ('mosflm', nix_mosflm),

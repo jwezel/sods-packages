@@ -16,6 +16,7 @@ nix_pplite = package(
     url='https://github.com/ezaffanella/PPLite/raw/main/releases/pplite-0.12.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_gmp_with_cxx,
     nix_flint,

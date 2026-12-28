@@ -10265,6 +10265,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_MooseX_StrictConstructor"
   },
+  "Mopidy-Tidal": {
+    "attr": "mopidy-tidal",
+    "module": "nix_Mopidy_Tidal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Mopidy_Tidal"
+  },
   "Moq": {
     "attr": "dependency:/nix/store/x5253kmb3ln9xvl828mq2cfdpjv5gwlf-Moq-4.18.4.drv",
     "module": "nix_Moq",
@@ -21851,6 +21857,12 @@
     "module": "nix_arftracksat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_arftracksat"
+  },
+  "arg-complete": {
+    "attr": "dependency:/nix/store/mckiffyc8na8hlsvn7qxmcsf8n3whfpg-ocaml5.5.2-arg-complete-0.2.1.drv",
+    "module": "nix_arg_complete",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_arg_complete"
   },
   "argagg": {
     "attr": "argagg",
@@ -35739,6 +35751,12 @@
     "module": "nix_clang",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_clang"
+  },
+  "clang-19.1.7": {
+    "attr": "dependency:/nix/store/3shyrp9gr2y0y7avanf0lihz04wr0slp-clang-19.1.7.drv",
+    "module": "nix_clang_19_1_7",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clang_19_1_7"
   },
   "clang-21.1.8": {
     "attr": "dependency:/nix/store/bmyzkfbdf3nbzypbdxlgc0bx5idcaygr-clang-21.1.8.drv",
@@ -105745,6 +105763,150 @@
     "module": "nix_mopidy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mopidy"
+  },
+  "mopidy-argos": {
+    "attr": "mopidy-argos",
+    "module": "nix_mopidy_argos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_argos"
+  },
+  "mopidy-bandcamp": {
+    "attr": "mopidy-bandcamp",
+    "module": "nix_mopidy_bandcamp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_bandcamp"
+  },
+  "mopidy-iris": {
+    "attr": "mopidy-iris",
+    "module": "nix_mopidy_iris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_iris"
+  },
+  "mopidy-jellyfin": {
+    "attr": "mopidy-jellyfin",
+    "module": "nix_mopidy_jellyfin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_jellyfin"
+  },
+  "mopidy-listenbrainz": {
+    "attr": "mopidy-listenbrainz",
+    "module": "nix_mopidy_listenbrainz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_listenbrainz"
+  },
+  "mopidy-local": {
+    "attr": "mopidy-local",
+    "module": "nix_mopidy_local",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_local"
+  },
+  "mopidy-moped": {
+    "attr": "mopidy-moped",
+    "module": "nix_mopidy_moped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_moped"
+  },
+  "mopidy-mopify": {
+    "attr": "mopidy-mopify",
+    "module": "nix_mopidy_mopify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_mopify"
+  },
+  "mopidy-mpd": {
+    "attr": "mopidy-mpd",
+    "module": "nix_mopidy_mpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_mpd"
+  },
+  "mopidy-mpris": {
+    "attr": "mopidy-mpris",
+    "module": "nix_mopidy_mpris",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_mpris"
+  },
+  "mopidy-muse": {
+    "attr": "mopidy-muse",
+    "module": "nix_mopidy_muse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_muse"
+  },
+  "mopidy-musicbox-webclient": {
+    "attr": "mopidy-musicbox-webclient",
+    "module": "nix_mopidy_musicbox_webclient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_musicbox_webclient"
+  },
+  "mopidy-notify": {
+    "attr": "mopidy-notify",
+    "module": "nix_mopidy_notify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_notify"
+  },
+  "mopidy-podcast": {
+    "attr": "mopidy-podcast",
+    "module": "nix_mopidy_podcast",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_podcast"
+  },
+  "mopidy-scrobbler": {
+    "attr": "mopidy-scrobbler",
+    "module": "nix_mopidy_scrobbler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_scrobbler"
+  },
+  "mopidy-somafm": {
+    "attr": "mopidy-somafm",
+    "module": "nix_mopidy_somafm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_somafm"
+  },
+  "mopidy-soundcloud": {
+    "attr": "mopidy-soundcloud",
+    "module": "nix_mopidy_soundcloud",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_soundcloud"
+  },
+  "mopidy-spotify": {
+    "attr": "mopidy-spotify",
+    "module": "nix_mopidy_spotify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_spotify"
+  },
+  "mopidy-subidy": {
+    "attr": "mopidy-subidy",
+    "module": "nix_mopidy_subidy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_subidy"
+  },
+  "mopidy-tunein": {
+    "attr": "mopidy-tunein",
+    "module": "nix_mopidy_tunein",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_tunein"
+  },
+  "mopidy-youtube": {
+    "attr": "mopidy-youtube",
+    "module": "nix_mopidy_youtube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_youtube"
+  },
+  "mopidy-ytmusic": {
+    "attr": "mopidy-ytmusic",
+    "module": "nix_mopidy_ytmusic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopidy_ytmusic"
+  },
+  "moproxy": {
+    "attr": "moproxy",
+    "module": "nix_moproxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_moproxy"
+  },
+  "mopsa": {
+    "attr": "mopsa",
+    "module": "nix_mopsa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mopsa"
   },
   "more-itertools": {
     "attr": "dependency:/nix/store/lrpnybr7gylax8r93vxpvjgy11sz9jn3-python3.14-more-itertools-11.1.0.drv",
