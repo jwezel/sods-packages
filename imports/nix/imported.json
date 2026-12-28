@@ -105701,6 +105701,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mono"
   },
+  "mono-dll-fixer": {
+    "attr": "monoDLLFixer",
+    "module": "nix_mono_dll_fixer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mono_dll_fixer"
+  },
   "mono-traversable": {
     "attr": "dependency:/nix/store/pp7y7gkwkk7x5azpr4rjyz0qp5pm47gf-mono-traversable-1.0.21.0.drv",
     "module": "nix_mono_traversable",

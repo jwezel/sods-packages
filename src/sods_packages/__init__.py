@@ -17195,6 +17195,7 @@ from sods_packages.imported.nix_monitoring_plugins import nix_monitoring_plugins
 from sods_packages.imported.nix_monkeys_audio import nix_monkeys_audio
 from sods_packages.imported.nix_monkeysphere import nix_monkeysphere
 from sods_packages.imported.nix_mono import nix_mono
+from sods_packages.imported.nix_mono_dll_fixer import nix_mono_dll_fixer
 from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
 from sods_packages.imported.nix_mono_repo import nix_mono_repo
 from sods_packages.imported.nix_monocle import nix_monocle
@@ -37330,6 +37331,7 @@ PACKAGES: Map[str, Package] = Map([
   ('monkeys-audio', nix_monkeys_audio),
   ('monkeysphere', nix_monkeysphere),
   ('mono', nix_mono),
+  ('mono-dll-fixer', nix_mono_dll_fixer),
   ('mono-traversable', nix_mono_traversable),
   ('mono_repo', nix_mono_repo),
   ('monocle', nix_monocle),
