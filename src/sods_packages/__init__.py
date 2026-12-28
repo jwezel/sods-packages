@@ -10833,6 +10833,7 @@ from sods_packages.imported.nix_glibc import nix_glibc
 from sods_packages.imported.nix_glibc_gd import nix_glibc_gd
 from sods_packages.imported.nix_glibc_info import nix_glibc_info
 from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
+from sods_packages.imported.nix_glibc_mtrace import nix_glibc_mtrace
 from sods_packages.imported.nix_glibmm import nix_glibmm
 from sods_packages.imported.nix_glibmm_2_90_0 import nix_glibmm_2_90_0
 from sods_packages.imported.nix_glibtool import nix_glibtool
@@ -17698,12 +17699,32 @@ from sods_packages.imported.nix_mt_940 import nix_mt_940
 from sods_packages.imported.nix_mt_st import nix_mt_st
 from sods_packages.imported.nix_mt32emu_qt import nix_mt32emu_qt
 from sods_packages.imported.nix_mt32emu_smf2wav import nix_mt32emu_smf2wav
+from sods_packages.imported.nix_mtPaint import nix_mtPaint
 from sods_packages.imported.nix_mtail import nix_mtail
+from sods_packages.imported.nix_mtd_utils import nix_mtd_utils
 from sods_packages.imported.nix_mtdev import nix_mtdev
+from sods_packages.imported.nix_mtk_uartboot import nix_mtk_uartboot
+from sods_packages.imported.nix_mtkclient import nix_mtkclient
 from sods_packages.imported.nix_mtl_compat import nix_mtl_compat
+from sods_packages.imported.nix_mtm import nix_mtm
 from sods_packages.imported.nix_mtools import nix_mtools
+from sods_packages.imported.nix_mtp_mount import nix_mtp_mount
+from sods_packages.imported.nix_mtprotoproxy import nix_mtprotoproxy
+from sods_packages.imported.nix_mtproxy import nix_mtproxy
+from sods_packages.imported.nix_mtr import nix_mtr
+from sods_packages.imported.nix_mtr_exporter import nix_mtr_exporter
+from sods_packages.imported.nix_mtr_gui import nix_mtr_gui
+from sods_packages.imported.nix_mtx import nix_mtx
+from sods_packages.imported.nix_mtxclient import nix_mtxclient
 from sods_packages.imported.nix_mu import nix_mu
+from sods_packages.imported.nix_mu_repo import nix_mu_repo
+from sods_packages.imported.nix_mubeng import nix_mubeng
+from sods_packages.imported.nix_muchsync import nix_muchsync
+from sods_packages.imported.nix_mucommander import nix_mucommander
+from sods_packages.imported.nix_mud import nix_mud
+from sods_packages.imported.nix_mudlet import nix_mudlet
 from sods_packages.imported.nix_mueval import nix_mueval
+from sods_packages.imported.nix_mufetch import nix_mufetch
 from sods_packages.imported.nix_mujs import nix_mujs
 from sods_packages.imported.nix_mujson import nix_mujson
 from sods_packages.imported.nix_multicharge import nix_multicharge
@@ -31303,6 +31324,7 @@ PACKAGES: Map[str, Package] = Map([
   ('glibc-gd', nix_glibc_gd),
   ('glibc-info', nix_glibc_info),
   ('glibc-locales', nix_glibc_locales),
+  ('glibc-mtrace', nix_glibc_mtrace),
   ('glibmm', nix_glibmm),
   ('glibmm-2.90.0', nix_glibmm_2_90_0),
   ('glibtool', nix_glibtool),
@@ -38168,12 +38190,32 @@ PACKAGES: Map[str, Package] = Map([
   ('mt-st', nix_mt_st),
   ('mt32emu-qt', nix_mt32emu_qt),
   ('mt32emu-smf2wav', nix_mt32emu_smf2wav),
+  ('mtPaint', nix_mtPaint),
   ('mtail', nix_mtail),
+  ('mtd-utils', nix_mtd_utils),
   ('mtdev', nix_mtdev),
+  ('mtk-uartboot', nix_mtk_uartboot),
+  ('mtkclient', nix_mtkclient),
   ('mtl-compat', nix_mtl_compat),
+  ('mtm', nix_mtm),
   ('mtools', nix_mtools),
+  ('mtp-mount', nix_mtp_mount),
+  ('mtprotoproxy', nix_mtprotoproxy),
+  ('mtproxy', nix_mtproxy),
+  ('mtr', nix_mtr),
+  ('mtr-exporter', nix_mtr_exporter),
+  ('mtr-gui', nix_mtr_gui),
+  ('mtx', nix_mtx),
+  ('mtxclient', nix_mtxclient),
   ('mu', nix_mu),
+  ('mu-repo', nix_mu_repo),
+  ('mubeng', nix_mubeng),
+  ('muchsync', nix_muchsync),
+  ('mucommander', nix_mucommander),
+  ('mud', nix_mud),
+  ('mudlet', nix_mudlet),
   ('mueval', nix_mueval),
+  ('mufetch', nix_mufetch),
   ('mujs', nix_mujs),
   ('mujson', nix_mujson),
   ('multicharge', nix_multicharge),
