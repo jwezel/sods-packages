@@ -4207,6 +4207,7 @@ from sods_packages.imported.nix_anomaly_hex import nix_anomaly_hex
 from sods_packages.imported.nix_anonymous_pro_fonts import nix_anonymous_pro_fonts
 from sods_packages.imported.nix_anonymousPro import nix_anonymousPro
 from sods_packages.imported.nix_ansel import nix_ansel
+from sods_packages.imported.nix_ansi import nix_ansi
 from sods_packages.imported.nix_ansi_escape_sequences_cli import nix_ansi_escape_sequences_cli
 from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
 from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
@@ -6668,6 +6669,7 @@ from sods_packages.imported.nix_chromium_bsu import nix_chromium_bsu
 from sods_packages.imported.nix_chromium_codecs_ffmpeg_extra import nix_chromium_codecs_ffmpeg_extra
 from sods_packages.imported.nix_chromium_hsts_preload_list import nix_chromium_hsts_preload_list
 from sods_packages.imported.nix_chroncal import nix_chroncal
+from sods_packages.imported.nix_chronic import nix_chronic
 from sods_packages.imported.nix_chrony import nix_chrony
 from sods_packages.imported.nix_chrpath import nix_chrpath
 from sods_packages.imported.nix_chruby import nix_chruby
@@ -20732,6 +20734,7 @@ from sods_packages.imported.nix_paperlib import nix_paperlib
 from sods_packages.imported.nix_paperlike_go import nix_paperlike_go
 from sods_packages.imported.nix_papermc import nix_papermc
 from sods_packages.imported.nix_papers import nix_papers
+from sods_packages.imported.nix_papertrail import nix_papertrail
 from sods_packages.imported.nix_paperview import nix_paperview
 from sods_packages.imported.nix_paperwork import nix_paperwork
 from sods_packages.imported.nix_papi import nix_papi
@@ -28444,6 +28447,7 @@ PACKAGES: Map[str, Package] = Map([
   ('anonymous-pro-fonts', nix_anonymous_pro_fonts),
   ('anonymousPro', nix_anonymousPro),
   ('ansel', nix_ansel),
+  ('ansi', nix_ansi),
   ('ansi-escape-sequences-cli', nix_ansi_escape_sequences_cli),
   ('ansi-terminal', nix_ansi_terminal),
   ('ansi-terminal-types', nix_ansi_terminal_types),
@@ -30905,6 +30909,7 @@ PACKAGES: Map[str, Package] = Map([
   ('chromium-codecs-ffmpeg-extra', nix_chromium_codecs_ffmpeg_extra),
   ('chromium-hsts-preload-list', nix_chromium_hsts_preload_list),
   ('chroncal', nix_chroncal),
+  ('chronic', nix_chronic),
   ('chrony', nix_chrony),
   ('chrpath', nix_chrpath),
   ('chruby', nix_chruby),
@@ -44969,6 +44974,7 @@ PACKAGES: Map[str, Package] = Map([
   ('paperlike-go', nix_paperlike_go),
   ('papermc', nix_papermc),
   ('papers', nix_papers),
+  ('papertrail', nix_papertrail),
   ('paperview', nix_paperview),
   ('paperwork', nix_paperwork),
   ('papi', nix_papi),

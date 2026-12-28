@@ -25297,6 +25297,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ansel"
   },
+  "ansi": {
+    "attr": "ansi",
+    "module": "nix_ansi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ansi"
+  },
   "ansi-escape-sequences-cli": {
     "attr": "ansi",
     "module": "nix_ansi_escape_sequences_cli",
@@ -40411,6 +40417,12 @@
     "module": "nix_chroncal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_chroncal"
+  },
+  "chronic": {
+    "attr": "chronic",
+    "module": "nix_chronic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_chronic"
   },
   "chrony": {
     "attr": "chrony",
@@ -127392,6 +127404,12 @@
     "module": "nix_papers",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_papers"
+  },
+  "papertrail": {
+    "attr": "papertrail",
+    "module": "nix_papertrail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_papertrail"
   },
   "paperview": {
     "attr": "paperview",
