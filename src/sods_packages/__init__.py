@@ -9638,6 +9638,7 @@ from sods_packages.imported.nix_file_embed import nix_file_embed
 from sods_packages.imported.nix_file_roller import nix_file_roller
 from sods_packages.imported.nix_file_picker import nix_file_picker
 from sods_packages.imported.nix_file_picker_10_3_10 import nix_file_picker_10_3_10
+from sods_packages.imported.nix_file_picker_10_3_2 import nix_file_picker_10_3_2
 from sods_packages.imported.nix_file_picker_11_0_3 import nix_file_picker_11_0_3
 from sods_packages.imported.nix_file_picker_12_3_0 import nix_file_picker_12_3_0
 from sods_packages.imported.nix_filebeat import nix_filebeat
@@ -19433,11 +19434,33 @@ from sods_packages.imported.nix_oneko import nix_oneko
 from sods_packages.imported.nix_onenote_parser import nix_onenote_parser
 from sods_packages.imported.nix_oneshot import nix_oneshot
 from sods_packages.imported.nix_onesixtyone import nix_onesixtyone
+from sods_packages.imported.nix_onestepback import nix_onestepback
 from sods_packages.imported.nix_onetbb import nix_onetbb
 from sods_packages.imported.nix_onetimepad import nix_onetimepad
+from sods_packages.imported.nix_onetun import nix_onetun
 from sods_packages.imported.nix_oniguruma import nix_oniguruma
+from sods_packages.imported.nix_onion_lang import nix_onion_lang
+from sods_packages.imported.nix_onionbalance import nix_onionbalance
+from sods_packages.imported.nix_onioncircuits import nix_onioncircuits
+from sods_packages.imported.nix_onionprobe import nix_onionprobe
+from sods_packages.imported.nix_onionshare import nix_onionshare
+from sods_packages.imported.nix_onionshare_cli import nix_onionshare_cli
+from sods_packages.imported.nix_oniux import nix_oniux
+from sods_packages.imported.nix_online_judge_api_client import nix_online_judge_api_client
+from sods_packages.imported.nix_online_judge_template_generator import nix_online_judge_template_generator
+from sods_packages.imported.nix_online_judge_tools import nix_online_judge_tools
+from sods_packages.imported.nix_online_judge_verify_helper import nix_online_judge_verify_helper
+from sods_packages.imported.nix_onlykey import nix_onlykey
+from sods_packages.imported.nix_onlykey_agent import nix_onlykey_agent
+from sods_packages.imported.nix_onlykey_cli import nix_onlykey_cli
+from sods_packages.imported.nix_onlyoffice_desktopeditors import nix_onlyoffice_desktopeditors
+from sods_packages.imported.nix_onlyoffice_documentserver import nix_onlyoffice_documentserver
+from sods_packages.imported.nix_onmetal_image import nix_onmetal_image
 from sods_packages.imported.nix_onnx import nix_onnx
 from sods_packages.imported.nix_onnxruntime import nix_onnxruntime
+from sods_packages.imported.nix_onscripter import nix_onscripter
+from sods_packages.imported.nix_onyx import nix_onyx
+from sods_packages.imported.nix_oo7 import nix_oo7
 from sods_packages.imported.nix_opam import nix_opam
 from sods_packages.imported.nix_opam_core import nix_opam_core
 from sods_packages.imported.nix_opam_file_format import nix_opam_file_format
@@ -20894,6 +20917,7 @@ from sods_packages.imported.nix_smallcheck import nix_smallcheck
 from sods_packages.imported.nix_smartypants import nix_smartypants
 from sods_packages.imported.nix_smmap import nix_smmap
 from sods_packages.imported.nix_smooth import nix_smooth
+from sods_packages.imported.nix_smpeg import nix_smpeg
 from sods_packages.imported.nix_smpq import nix_smpq
 from sods_packages.imported.nix_smt2_parser import nix_smt2_parser
 from sods_packages.imported.nix_smug_gerbil import nix_smug_gerbil
@@ -31652,6 +31676,7 @@ PACKAGES: Map[str, Package] = Map([
   ('file-roller', nix_file_roller),
   ('file_picker', nix_file_picker),
   ('file_picker-10.3.10', nix_file_picker_10_3_10),
+  ('file_picker-10.3.2', nix_file_picker_10_3_2),
   ('file_picker-11.0.3', nix_file_picker_11_0_3),
   ('file_picker-12.3.0', nix_file_picker_12_3_0),
   ('filebeat', nix_filebeat),
@@ -41447,11 +41472,33 @@ PACKAGES: Map[str, Package] = Map([
   ('onenote_parser', nix_onenote_parser),
   ('oneshot', nix_oneshot),
   ('onesixtyone', nix_onesixtyone),
+  ('onestepback', nix_onestepback),
   ('onetbb', nix_onetbb),
   ('onetimepad', nix_onetimepad),
+  ('onetun', nix_onetun),
   ('oniguruma', nix_oniguruma),
+  ('onion-lang', nix_onion_lang),
+  ('onionbalance', nix_onionbalance),
+  ('onioncircuits', nix_onioncircuits),
+  ('onionprobe', nix_onionprobe),
+  ('onionshare', nix_onionshare),
+  ('onionshare-cli', nix_onionshare_cli),
+  ('oniux', nix_oniux),
+  ('online-judge-api-client', nix_online_judge_api_client),
+  ('online-judge-template-generator', nix_online_judge_template_generator),
+  ('online-judge-tools', nix_online_judge_tools),
+  ('online-judge-verify-helper', nix_online_judge_verify_helper),
+  ('onlykey', nix_onlykey),
+  ('onlykey-agent', nix_onlykey_agent),
+  ('onlykey-cli', nix_onlykey_cli),
+  ('onlyoffice-desktopeditors', nix_onlyoffice_desktopeditors),
+  ('onlyoffice-documentserver', nix_onlyoffice_documentserver),
+  ('onmetal-image', nix_onmetal_image),
   ('onnx', nix_onnx),
   ('onnxruntime', nix_onnxruntime),
+  ('onscripter', nix_onscripter),
+  ('onyx', nix_onyx),
+  ('oo7', nix_oo7),
   ('opam', nix_opam),
   ('opam-core', nix_opam_core),
   ('opam-file-format', nix_opam_file_format),
@@ -42908,6 +42955,7 @@ PACKAGES: Map[str, Package] = Map([
   ('smartypants', nix_smartypants),
   ('smmap', nix_smmap),
   ('smooth', nix_smooth),
+  ('smpeg', nix_smpeg),
   ('smpq', nix_smpq),
   ('smt2-parser', nix_smt2_parser),
   ('smug-gerbil', nix_smug_gerbil),
