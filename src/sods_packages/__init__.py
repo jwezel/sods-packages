@@ -19312,6 +19312,7 @@ from sods_packages.imported.nix_numpydoc import nix_numpydoc
 from sods_packages.imported.nix_numr import nix_numr
 from sods_packages.imported.nix_numsa import nix_numsa
 from sods_packages.imported.nix_numworks_epsilon import nix_numworks_epsilon
+from sods_packages.imported.nix_numworks_udev_rules import nix_numworks_udev_rules
 from sods_packages.imported.nix_nunicode import nix_nunicode
 from sods_packages.imported.nix_nunito import nix_nunito
 from sods_packages.imported.nix_nunito_sans import nix_nunito_sans
@@ -42469,6 +42470,7 @@ PACKAGES: Map[str, Package] = Map([
   ('numr', nix_numr),
   ('numsa', nix_numsa),
   ('numworks-epsilon', nix_numworks_epsilon),
+  ('numworks-udev-rules', nix_numworks_udev_rules),
   ('nunicode', nix_nunicode),
   ('nunito', nix_nunito),
   ('nunito-sans', nix_nunito_sans),
