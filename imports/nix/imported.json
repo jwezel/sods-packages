@@ -69840,6 +69840,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_go_toolchain_hover"
   },
+  "go-toolchain-treefmt": {
+    "attr": "go-toolchain-treefmt",
+    "module": "nix_go_toolchain_treefmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_go_toolchain_treefmt"
+  },
   "go-tools": {
     "attr": "go-tools",
     "module": "nix_go_tools",
@@ -115264,6 +115270,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nixfmt_rs"
   },
+  "nixfmt-tree": {
+    "attr": "nixfmt-tree",
+    "module": "nix_nixfmt_tree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nixfmt_tree"
+  },
   "nixl": {
     "attr": "nixl",
     "module": "nix_nixl",
@@ -132147,6 +132159,18 @@
     "module": "nix_tree_view",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tree_view"
+  },
+  "treefmt": {
+    "attr": "treefmt",
+    "module": "nix_treefmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_treefmt"
+  },
+  "treefmt-go-modules": {
+    "attr": "treefmt-go-modules",
+    "module": "nix_treefmt_go_modules",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_treefmt_go_modules"
   },
   "treetop": {
     "attr": "treetop",

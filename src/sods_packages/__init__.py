@@ -11404,6 +11404,7 @@ from sods_packages.imported.nix_go_toml import nix_go_toml
 from sods_packages.imported.nix_go_toolchain_alda import nix_go_toolchain_alda
 from sods_packages.imported.nix_go_toolchain_arduino import nix_go_toolchain_arduino
 from sods_packages.imported.nix_go_toolchain_hover import nix_go_toolchain_hover
+from sods_packages.imported.nix_go_toolchain_treefmt import nix_go_toolchain_treefmt
 from sods_packages.imported.nix_go_tools import nix_go_tools
 from sods_packages.imported.nix_go_tpc import nix_go_tpc
 from sods_packages.imported.nix_go_xmlstruct import nix_go_xmlstruct
@@ -18761,6 +18762,7 @@ from sods_packages.imported.nix_nixf import nix_nixf
 from sods_packages.imported.nix_nixf_diagnose import nix_nixf_diagnose
 from sods_packages.imported.nix_nixfmt import nix_nixfmt
 from sods_packages.imported.nix_nixfmt_rs import nix_nixfmt_rs
+from sods_packages.imported.nix_nixfmt_tree import nix_nixfmt_tree
 from sods_packages.imported.nix_nixl import nix_nixl
 from sods_packages.imported.nix_nixmate import nix_nixmate
 from sods_packages.imported.nix_nixos_anywhere import nix_nixos_anywhere
@@ -21539,6 +21541,8 @@ from sods_packages.imported.nix_tree_sitter_make import nix_tree_sitter_make
 from sods_packages.imported.nix_tree_sitter_python import nix_tree_sitter_python
 from sods_packages.imported.nix_tree_sitter_rust import nix_tree_sitter_rust
 from sods_packages.imported.nix_tree_view import nix_tree_view
+from sods_packages.imported.nix_treefmt import nix_treefmt
+from sods_packages.imported.nix_treefmt_go_modules import nix_treefmt_go_modules
 from sods_packages.imported.nix_treetop import nix_treetop
 from sods_packages.imported.nix_treq import nix_treq
 from sods_packages.imported.nix_trexio import nix_trexio
@@ -33566,6 +33570,7 @@ PACKAGES: Map[str, Package] = Map([
   ('go-toolchain-alda', nix_go_toolchain_alda),
   ('go-toolchain-arduino', nix_go_toolchain_arduino),
   ('go-toolchain-hover', nix_go_toolchain_hover),
+  ('go-toolchain-treefmt', nix_go_toolchain_treefmt),
   ('go-tools', nix_go_tools),
   ('go-tpc', nix_go_tpc),
   ('go-xmlstruct', nix_go_xmlstruct),
@@ -40923,6 +40928,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nixf-diagnose', nix_nixf_diagnose),
   ('nixfmt', nix_nixfmt),
   ('nixfmt-rs', nix_nixfmt_rs),
+  ('nixfmt-tree', nix_nixfmt_tree),
   ('nixl', nix_nixl),
   ('nixmate', nix_nixmate),
   ('nixos-anywhere', nix_nixos_anywhere),
@@ -43701,6 +43707,8 @@ PACKAGES: Map[str, Package] = Map([
   ('tree-sitter-python', nix_tree_sitter_python),
   ('tree-sitter-rust', nix_tree_sitter_rust),
   ('tree-view', nix_tree_view),
+  ('treefmt', nix_treefmt),
+  ('treefmt-go-modules', nix_treefmt_go_modules),
   ('treetop', nix_treetop),
   ('treq', nix_treq),
   ('trexio', nix_trexio),
