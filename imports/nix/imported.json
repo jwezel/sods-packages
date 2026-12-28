@@ -111118,11 +111118,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ncview"
   },
+  "ndcurves": {
+    "attr": "ndcurves",
+    "module": "nix_ndcurves",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ndcurves"
+  },
+  "ndg": {
+    "attr": "ndg",
+    "module": "nix_ndg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ndg"
+  },
+  "ndi-6": {
+    "aliases": [
+      "ndi-6"
+    ],
+    "attr": "ndi",
+    "module": "nix_ndi_6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ndi_6"
+  },
+  "ndisc6": {
+    "attr": "ndisc6",
+    "module": "nix_ndisc6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ndisc6"
+  },
+  "ndn-cxx": {
+    "attr": "ndn-cxx",
+    "module": "nix_ndn_cxx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ndn_cxx"
+  },
+  "ndn-tools": {
+    "attr": "ndn-tools",
+    "module": "nix_ndn_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ndn_tools"
+  },
+  "ndpi": {
+    "attr": "ndpi",
+    "module": "nix_ndpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ndpi"
+  },
+  "ndppd": {
+    "attr": "ndppd",
+    "module": "nix_ndppd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ndppd"
+  },
+  "ndstool": {
+    "attr": "ndstool",
+    "module": "nix_ndstool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ndstool"
+  },
+  "ndstrim-rs": {
+    "attr": "ndstrim-rs",
+    "module": "nix_ndstrim_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ndstrim_rs"
+  },
+  "ne": {
+    "attr": "ne",
+    "module": "nix_ne",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ne"
+  },
+  "near-facsimile": {
+    "attr": "near-facsimile",
+    "module": "nix_near_facsimile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_near_facsimile"
+  },
+  "nearcore": {
+    "attr": "nearcore",
+    "module": "nix_nearcore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nearcore"
+  },
+  "neard": {
+    "attr": "neard",
+    "module": "nix_neard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_neard"
+  },
+  "neargye-semver": {
+    "attr": "neargye-semver",
+    "module": "nix_neargye_semver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_neargye_semver"
+  },
   "neat-interpolation": {
     "attr": "dependency:/nix/store/l2p7d4l7wj2np8kwcggb7rkzwn55876p-neat-interpolation-0.5.1.4.drv",
     "module": "nix_neat_interpolation",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_neat_interpolation"
+  },
+  "neatvnc": {
+    "attr": "neatvnc",
+    "module": "nix_neatvnc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_neatvnc"
+  },
+  "nebula": {
+    "attr": "nebula",
+    "module": "nix_nebula",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nebula"
+  },
+  "nebula-de-esser": {
+    "attr": "nebula-de-esser",
+    "module": "nix_nebula_de_esser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nebula_de_esser"
+  },
+  "nebula-lighthouse-service": {
+    "attr": "nebula-lighthouse-service",
+    "module": "nix_nebula_lighthouse_service",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nebula_lighthouse_service"
+  },
+  "nebula-sans": {
+    "attr": "nebula-sans",
+    "module": "nix_nebula_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nebula_sans"
+  },
+  "necesse-server": {
+    "attr": "necesse-server",
+    "module": "nix_necesse_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_necesse_server"
+  },
+  "nedit": {
+    "attr": "nedit",
+    "module": "nix_nedit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nedit"
   },
   "neko": {
     "attr": "dependency:/nix/store/b7y2a11hw071n8yb61da61lzy9z5d6hz-neko-2.4.1.drv",

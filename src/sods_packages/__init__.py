@@ -18089,7 +18089,29 @@ from sods_packages.imported.nix_ncrack import nix_ncrack
 from sods_packages.imported.nix_ncspot import nix_ncspot
 from sods_packages.imported.nix_ncurses_abi5_compat import nix_ncurses_abi5_compat
 from sods_packages.imported.nix_ncview import nix_ncview
+from sods_packages.imported.nix_ndcurves import nix_ndcurves
+from sods_packages.imported.nix_ndg import nix_ndg
+from sods_packages.imported.nix_ndi_6 import nix_ndi_6
+from sods_packages.imported.nix_ndisc6 import nix_ndisc6
+from sods_packages.imported.nix_ndn_cxx import nix_ndn_cxx
+from sods_packages.imported.nix_ndn_tools import nix_ndn_tools
+from sods_packages.imported.nix_ndpi import nix_ndpi
+from sods_packages.imported.nix_ndppd import nix_ndppd
+from sods_packages.imported.nix_ndstool import nix_ndstool
+from sods_packages.imported.nix_ndstrim_rs import nix_ndstrim_rs
+from sods_packages.imported.nix_ne import nix_ne
+from sods_packages.imported.nix_near_facsimile import nix_near_facsimile
+from sods_packages.imported.nix_nearcore import nix_nearcore
+from sods_packages.imported.nix_neard import nix_neard
+from sods_packages.imported.nix_neargye_semver import nix_neargye_semver
 from sods_packages.imported.nix_neat_interpolation import nix_neat_interpolation
+from sods_packages.imported.nix_neatvnc import nix_neatvnc
+from sods_packages.imported.nix_nebula import nix_nebula
+from sods_packages.imported.nix_nebula_de_esser import nix_nebula_de_esser
+from sods_packages.imported.nix_nebula_lighthouse_service import nix_nebula_lighthouse_service
+from sods_packages.imported.nix_nebula_sans import nix_nebula_sans
+from sods_packages.imported.nix_necesse_server import nix_necesse_server
+from sods_packages.imported.nix_nedit import nix_nedit
 from sods_packages.imported.nix_neko import nix_neko
 from sods_packages.imported.nix_neon import nix_neon
 from sods_packages.imported.nix_nest_asyncio import nix_nest_asyncio
@@ -38896,7 +38918,29 @@ PACKAGES: Map[str, Package] = Map([
   ('ncspot', nix_ncspot),
   ('ncurses-abi5-compat', nix_ncurses_abi5_compat),
   ('ncview', nix_ncview),
+  ('ndcurves', nix_ndcurves),
+  ('ndg', nix_ndg),
+  ('ndi-6', nix_ndi_6),
+  ('ndisc6', nix_ndisc6),
+  ('ndn-cxx', nix_ndn_cxx),
+  ('ndn-tools', nix_ndn_tools),
+  ('ndpi', nix_ndpi),
+  ('ndppd', nix_ndppd),
+  ('ndstool', nix_ndstool),
+  ('ndstrim-rs', nix_ndstrim_rs),
+  ('ne', nix_ne),
+  ('near-facsimile', nix_near_facsimile),
+  ('nearcore', nix_nearcore),
+  ('neard', nix_neard),
+  ('neargye-semver', nix_neargye_semver),
   ('neat-interpolation', nix_neat_interpolation),
+  ('neatvnc', nix_neatvnc),
+  ('nebula', nix_nebula),
+  ('nebula-de-esser', nix_nebula_de_esser),
+  ('nebula-lighthouse-service', nix_nebula_lighthouse_service),
+  ('nebula-sans', nix_nebula_sans),
+  ('necesse-server', nix_necesse_server),
+  ('nedit', nix_nedit),
   ('neko', nix_neko),
   ('neon', nix_neon),
   ('nest-asyncio', nix_nest_asyncio),
