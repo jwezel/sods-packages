@@ -1,0 +1,51 @@
+{
+  "attr": "pkgConfigCheckHook",
+  "error": "pkg-config-check-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "pkg-config-check-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/fxm5xd6628br42jwfxz98g316dzpahmc-pkg-config-check-hook.drv": {
+        "attr": "pkg-config-check-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Validate pkg-config files",
+        "doCheck": false,
+        "drvPath": "/nix/store/fxm5xd6628br42jwfxz98g316dzpahmc-pkg-config-check-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "pkg-config-check-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "pkg-config-check-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Validate pkg-config files",
+    "doCheck": false,
+    "drvPath": "/nix/store/fxm5xd6628br42jwfxz98g316dzpahmc-pkg-config-check-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "pkg-config-check-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "pkg-config-check-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

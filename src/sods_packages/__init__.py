@@ -3593,6 +3593,7 @@ from sods_packages.imported.nix_WebMarkupMin_Core import nix_WebMarkupMin_Core
 from sods_packages.imported.nix_Websocket_Client import nix_Websocket_Client
 from sods_packages.imported.nix_WindowsShortcutFactory import nix_WindowsShortcutFactory
 from sods_packages.imported.nix_WiseUnpacker import nix_WiseUnpacker
+from sods_packages.imported.nix_X11 import nix_X11
 from sods_packages.imported.nix_X11_XCB import nix_X11_XCB
 from sods_packages.imported.nix_XML_Descent import nix_XML_Descent
 from sods_packages.imported.nix_XML_LibXML import nix_XML_LibXML
@@ -21296,8 +21297,31 @@ from sods_packages.imported.nix_pkg import nix_pkg
 from sods_packages.imported.nix_pkg_config import nix_pkg_config
 from sods_packages.imported.nix_pkg_config_wrapper import nix_pkg_config_wrapper
 from sods_packages.imported.nix_pkgconf import nix_pkgconf
+from sods_packages.imported.nix_pkgconf_lite import nix_pkgconf_lite
+from sods_packages.imported.nix_pkgconf_wrapper import nix_pkgconf_wrapper
 from sods_packages.imported.nix_pkgconfig import nix_pkgconfig
+from sods_packages.imported.nix_pkgdiff import nix_pkgdiff
+from sods_packages.imported.nix_pkger import nix_pkger
 from sods_packages.imported.nix_pkginfo import nix_pkginfo
+from sods_packages.imported.nix_pkgit import nix_pkgit
+from sods_packages.imported.nix_pkgsite import nix_pkgsite
+from sods_packages.imported.nix_pkgtop import nix_pkgtop
+from sods_packages.imported.nix_pkl import nix_pkl
+from sods_packages.imported.nix_pkl_lsp import nix_pkl_lsp
+from sods_packages.imported.nix_pktgen import nix_pktgen
+from sods_packages.imported.nix_place_cursor_at import nix_place_cursor_at
+from sods_packages.imported.nix_plakar import nix_plakar
+from sods_packages.imported.nix_plakar_plugin_etcd import nix_plakar_plugin_etcd
+from sods_packages.imported.nix_plakar_plugin_ftp import nix_plakar_plugin_ftp
+from sods_packages.imported.nix_plakar_plugin_gcs import nix_plakar_plugin_gcs
+from sods_packages.imported.nix_plakar_plugin_imap import nix_plakar_plugin_imap
+from sods_packages.imported.nix_plakar_plugin_k8s import nix_plakar_plugin_k8s
+from sods_packages.imported.nix_plakar_plugin_nfs import nix_plakar_plugin_nfs
+from sods_packages.imported.nix_plakar_plugin_proxmox import nix_plakar_plugin_proxmox
+from sods_packages.imported.nix_plakar_plugin_rclone import nix_plakar_plugin_rclone
+from sods_packages.imported.nix_plakar_plugin_s3 import nix_plakar_plugin_s3
+from sods_packages.imported.nix_plakar_plugin_sftp import nix_plakar_plugin_sftp
+from sods_packages.imported.nix_plakar_plugin_smb import nix_plakar_plugin_smb
 from sods_packages.imported.nix_plasma_activities import nix_plasma_activities
 from sods_packages.imported.nix_plasma_activities_stats import nix_plasma_activities_stats
 from sods_packages.imported.nix_plasma_nano import nix_plasma_nano
@@ -27299,6 +27323,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Websocket.Client', nix_Websocket_Client),
   ('WindowsShortcutFactory', nix_WindowsShortcutFactory),
   ('WiseUnpacker', nix_WiseUnpacker),
+  ('X11', nix_X11),
   ('X11-XCB', nix_X11_XCB),
   ('XML-Descent', nix_XML_Descent),
   ('XML-LibXML', nix_XML_LibXML),
@@ -45002,8 +45027,31 @@ PACKAGES: Map[str, Package] = Map([
   ('pkg-config', nix_pkg_config),
   ('pkg-config-wrapper', nix_pkg_config_wrapper),
   ('pkgconf', nix_pkgconf),
+  ('pkgconf-lite', nix_pkgconf_lite),
+  ('pkgconf-wrapper', nix_pkgconf_wrapper),
   ('pkgconfig', nix_pkgconfig),
+  ('pkgdiff', nix_pkgdiff),
+  ('pkger', nix_pkger),
   ('pkginfo', nix_pkginfo),
+  ('pkgit', nix_pkgit),
+  ('pkgsite', nix_pkgsite),
+  ('pkgtop', nix_pkgtop),
+  ('pkl', nix_pkl),
+  ('pkl-lsp', nix_pkl_lsp),
+  ('pktgen', nix_pktgen),
+  ('place-cursor-at', nix_place_cursor_at),
+  ('plakar', nix_plakar),
+  ('plakar-plugin-etcd', nix_plakar_plugin_etcd),
+  ('plakar-plugin-ftp', nix_plakar_plugin_ftp),
+  ('plakar-plugin-gcs', nix_plakar_plugin_gcs),
+  ('plakar-plugin-imap', nix_plakar_plugin_imap),
+  ('plakar-plugin-k8s', nix_plakar_plugin_k8s),
+  ('plakar-plugin-nfs', nix_plakar_plugin_nfs),
+  ('plakar-plugin-proxmox', nix_plakar_plugin_proxmox),
+  ('plakar-plugin-rclone', nix_plakar_plugin_rclone),
+  ('plakar-plugin-s3', nix_plakar_plugin_s3),
+  ('plakar-plugin-sftp', nix_plakar_plugin_sftp),
+  ('plakar-plugin-smb', nix_plakar_plugin_smb),
   ('plasma-activities', nix_plasma_activities),
   ('plasma-activities-stats', nix_plasma_activities_stats),
   ('plasma-nano', nix_plasma_nano),
