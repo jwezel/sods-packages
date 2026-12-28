@@ -20071,9 +20071,32 @@ from sods_packages.imported.nix_ortp import nix_ortp
 from sods_packages.imported.nix_ory import nix_ory
 from sods_packages.imported.nix_orz import nix_orz
 from sods_packages.imported.nix_os_agent import nix_os_agent
+from sods_packages.imported.nix_os_prober import nix_os_prober
+from sods_packages.imported.nix_osc import nix_osc
+from sods_packages.imported.nix_osc_cli import nix_osc_cli
+from sods_packages.imported.nix_oscar import nix_oscar
+from sods_packages.imported.nix_oscar64 import nix_oscar64
+from sods_packages.imported.nix_oscavmgr import nix_oscavmgr
+from sods_packages.imported.nix_oscclip import nix_oscclip
+from sods_packages.imported.nix_osdlyrics import nix_osdlyrics
 from sods_packages.imported.nix_oseq import nix_oseq
+from sods_packages.imported.nix_oshka import nix_oshka
+from sods_packages.imported.nix_oshu import nix_oshu
 from sods_packages.imported.nix_osi import nix_osi
+from sods_packages.imported.nix_osinfo_db import nix_osinfo_db
+from sods_packages.imported.nix_osinfo_db_tools import nix_osinfo_db_tools
 from sods_packages.imported.nix_osm_gps_map import nix_osm_gps_map
+from sods_packages.imported.nix_osm2pgsql import nix_osm2pgsql
+from sods_packages.imported.nix_osmctools import nix_osmctools
+from sods_packages.imported.nix_osmid import nix_osmid
+from sods_packages.imported.nix_osmium import nix_osmium
+from sods_packages.imported.nix_osmium_tool import nix_osmium_tool
+from sods_packages.imported.nix_osmo import nix_osmo
+from sods_packages.imported.nix_osmo_bsc import nix_osmo_bsc
+from sods_packages.imported.nix_osmo_bts import nix_osmo_bts
+from sods_packages.imported.nix_osmo_ggsn import nix_osmo_ggsn
+from sods_packages.imported.nix_osmo_hlr import nix_osmo_hlr
+from sods_packages.imported.nix_osmo_mgw import nix_osmo_mgw
 from sods_packages.imported.nix_osqp import nix_osqp
 from sods_packages.imported.nix_ostree import nix_ostree
 from sods_packages.imported.nix_ostrich_sans import nix_ostrich_sans
@@ -42644,9 +42667,32 @@ PACKAGES: Map[str, Package] = Map([
   ('ory', nix_ory),
   ('orz', nix_orz),
   ('os-agent', nix_os_agent),
+  ('os-prober', nix_os_prober),
+  ('osc', nix_osc),
+  ('osc-cli', nix_osc_cli),
+  ('oscar', nix_oscar),
+  ('oscar64', nix_oscar64),
+  ('oscavmgr', nix_oscavmgr),
+  ('oscclip', nix_oscclip),
+  ('osdlyrics', nix_osdlyrics),
   ('oseq', nix_oseq),
+  ('oshka', nix_oshka),
+  ('oshu', nix_oshu),
   ('osi', nix_osi),
+  ('osinfo-db', nix_osinfo_db),
+  ('osinfo-db-tools', nix_osinfo_db_tools),
   ('osm-gps-map', nix_osm_gps_map),
+  ('osm2pgsql', nix_osm2pgsql),
+  ('osmctools', nix_osmctools),
+  ('osmid', nix_osmid),
+  ('osmium', nix_osmium),
+  ('osmium-tool', nix_osmium_tool),
+  ('osmo', nix_osmo),
+  ('osmo-bsc', nix_osmo_bsc),
+  ('osmo-bts', nix_osmo_bts),
+  ('osmo-ggsn', nix_osmo_ggsn),
+  ('osmo-hlr', nix_osmo_hlr),
+  ('osmo-mgw', nix_osmo_mgw),
   ('osqp', nix_osqp),
   ('ostree', nix_ostree),
   ('ostrich-sans', nix_ostrich_sans),

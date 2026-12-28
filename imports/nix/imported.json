@@ -122164,6 +122164,9 @@
     "variable": "nix_openseeface"
   },
   "openshadinglanguage": {
+    "aliases": [
+      "osl"
+    ],
     "attr": "openshadinglanguage",
     "module": "nix_openshadinglanguage",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -123365,23 +123368,161 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_os_agent"
   },
+  "os-prober": {
+    "attr": "os-prober",
+    "module": "nix_os_prober",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_os_prober"
+  },
+  "osc": {
+    "attr": "osc",
+    "module": "nix_osc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osc"
+  },
+  "osc-cli": {
+    "attr": "osc-cli",
+    "module": "nix_osc_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osc_cli"
+  },
+  "oscar": {
+    "attr": "oscar",
+    "module": "nix_oscar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oscar"
+  },
+  "oscar64": {
+    "attr": "oscar64",
+    "module": "nix_oscar64",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oscar64"
+  },
+  "oscavmgr": {
+    "attr": "oscavmgr",
+    "module": "nix_oscavmgr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oscavmgr"
+  },
+  "oscclip": {
+    "attr": "oscclip",
+    "module": "nix_oscclip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oscclip"
+  },
+  "osdlyrics": {
+    "attr": "osdlyrics",
+    "module": "nix_osdlyrics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osdlyrics"
+  },
   "oseq": {
     "attr": "dependency:/nix/store/4gwcaw86fqcspm3c072w8d112h2f1fvq-ocaml5.5.2-oseq-0.5.1.drv",
     "module": "nix_oseq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_oseq"
   },
+  "oshka": {
+    "attr": "oshka",
+    "module": "nix_oshka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oshka"
+  },
+  "oshu": {
+    "attr": "oshu",
+    "module": "nix_oshu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_oshu"
+  },
   "osi": {
-    "attr": "dependency:/nix/store/x2jrls06gm7bavar1agmj01xqb6d4vzm-osi-0.108.11.drv",
+    "attr": "osi",
     "module": "nix_osi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_osi"
   },
+  "osinfo-db": {
+    "attr": "osinfo-db",
+    "module": "nix_osinfo_db",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osinfo_db"
+  },
+  "osinfo-db-tools": {
+    "attr": "osinfo-db-tools",
+    "module": "nix_osinfo_db_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osinfo_db_tools"
+  },
   "osm-gps-map": {
-    "attr": "dependency:/nix/store/dw15bm5ldqbb09jrx307d1g32grp77gk-osm-gps-map-1.2.0.drv",
+    "attr": "osm-gps-map",
     "module": "nix_osm_gps_map",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_osm_gps_map"
+  },
+  "osm2pgsql": {
+    "attr": "osm2pgsql",
+    "module": "nix_osm2pgsql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osm2pgsql"
+  },
+  "osmctools": {
+    "attr": "osmctools",
+    "module": "nix_osmctools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osmctools"
+  },
+  "osmid": {
+    "attr": "osmid",
+    "module": "nix_osmid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osmid"
+  },
+  "osmium": {
+    "attr": "osmium",
+    "module": "nix_osmium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osmium"
+  },
+  "osmium-tool": {
+    "attr": "osmium-tool",
+    "module": "nix_osmium_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osmium_tool"
+  },
+  "osmo": {
+    "attr": "osmo",
+    "module": "nix_osmo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osmo"
+  },
+  "osmo-bsc": {
+    "attr": "osmo-bsc",
+    "module": "nix_osmo_bsc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osmo_bsc"
+  },
+  "osmo-bts": {
+    "attr": "osmo-bts",
+    "module": "nix_osmo_bts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osmo_bts"
+  },
+  "osmo-ggsn": {
+    "attr": "osmo-ggsn",
+    "module": "nix_osmo_ggsn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osmo_ggsn"
+  },
+  "osmo-hlr": {
+    "attr": "osmo-hlr",
+    "module": "nix_osmo_hlr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osmo_hlr"
+  },
+  "osmo-mgw": {
+    "attr": "dependency:/nix/store/7cbaxdv4x89zaa8svz8mlk3cw66cr66i-osmo-mgw-1.16.1.drv",
+    "module": "nix_osmo_mgw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_osmo_mgw"
   },
   "osqp": {
     "attr": "dependency:/nix/store/sfmszc6iqjcnxv3k5yag5fgr9qgbxs0r-osqp-1.0.0.drv",
