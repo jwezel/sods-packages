@@ -18390,11 +18390,29 @@ from sods_packages.imported.nix_nezha import nix_nezha
 from sods_packages.imported.nix_nezha_agent import nix_nezha_agent
 from sods_packages.imported.nix_nezha_theme_admin import nix_nezha_theme_admin
 from sods_packages.imported.nix_nezha_theme_nazhua import nix_nezha_theme_nazhua
+from sods_packages.imported.nix_nezha_theme_user import nix_nezha_theme_user
+from sods_packages.imported.nix_nf_test import nix_nf_test
+from sods_packages.imported.nix_nfd import nix_nfd
 from sods_packages.imported.nix_nfdump import nix_nfdump
+from sods_packages.imported.nix_nfft import nix_nfft
+from sods_packages.imported.nix_nflz import nix_nflz
+from sods_packages.imported.nix_nfpm import nix_nfpm
+from sods_packages.imported.nix_nfs_ganesha import nix_nfs_ganesha
 from sods_packages.imported.nix_nfs_utils import nix_nfs_utils
+from sods_packages.imported.nix_nfswolf import nix_nfswolf
 from sods_packages.imported.nix_nftables import nix_nftables
+from sods_packages.imported.nix_nftrace import nix_nftrace
+from sods_packages.imported.nix_ngadmin import nix_ngadmin
 from sods_packages.imported.nix_nghttp2 import nix_nghttp2
 from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_nginx import nix_nginx
+from sods_packages.imported.nix_nginx_config_formatter import nix_nginx_config_formatter
+from sods_packages.imported.nix_nginx_doc_unstable import nix_nginx_doc_unstable
+from sods_packages.imported.nix_nginx_language_server import nix_nginx_language_server
+from sods_packages.imported.nix_nginx_sso import nix_nginx_sso
+from sods_packages.imported.nix_ngircd import nix_ngircd
+from sods_packages.imported.nix_ngrep import nix_ngrep
+from sods_packages.imported.nix_ngrok import nix_ngrok
 from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
 from sods_packages.imported.nix_ngtcp2_1_26_0 import nix_ngtcp2_1_26_0
 from sods_packages.imported.nix_nh3 import nix_nh3
@@ -18470,6 +18488,7 @@ from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
 from sods_packages.imported.nix_nss_mdns import nix_nss_mdns
 from sods_packages.imported.nix_nss_wrapper import nix_nss_wrapper
 from sods_packages.imported.nix_ntfs3g import nix_ntfs3g
+from sods_packages.imported.nix_ntirpc import nix_ntirpc
 from sods_packages.imported.nix_ntk import nix_ntk
 from sods_packages.imported.nix_ntl import nix_ntl
 from sods_packages.imported.nix_numactl import nix_numactl
@@ -18688,6 +18707,7 @@ from sods_packages.imported.nix_openslide import nix_openslide
 from sods_packages.imported.nix_opensp import nix_opensp
 from sods_packages.imported.nix_openssh import nix_openssh
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_openssl_4_1_1 import nix_openssl_4_1_1
 from sods_packages.imported.nix_openssl_gclient import nix_openssl_gclient
 from sods_packages.imported.nix_openstep_plist import nix_openstep_plist
 from sods_packages.imported.nix_opensubdiv import nix_opensubdiv
@@ -19127,6 +19147,7 @@ from sods_packages.imported.nix_proj import nix_proj
 from sods_packages.imported.nix_prometheus_client import nix_prometheus_client
 from sods_packages.imported.nix_prometheus_client_1_1_2 import nix_prometheus_client_1_1_2
 from sods_packages.imported.nix_prometheus_cpp import nix_prometheus_cpp
+from sods_packages.imported.nix_prometheus_cpp_lite import nix_prometheus_cpp_lite
 from sods_packages.imported.nix_prometheus_metrics_ghc import nix_prometheus_metrics_ghc
 from sods_packages.imported.nix_prometheus_net import nix_prometheus_net
 from sods_packages.imported.nix_prometheus_net_3_1_2 import nix_prometheus_net_3_1_2
@@ -39541,11 +39562,29 @@ PACKAGES: Map[str, Package] = Map([
   ('nezha-agent', nix_nezha_agent),
   ('nezha-theme-admin', nix_nezha_theme_admin),
   ('nezha-theme-nazhua', nix_nezha_theme_nazhua),
+  ('nezha-theme-user', nix_nezha_theme_user),
+  ('nf-test', nix_nf_test),
+  ('nfd', nix_nfd),
   ('nfdump', nix_nfdump),
+  ('nfft', nix_nfft),
+  ('nflz', nix_nflz),
+  ('nfpm', nix_nfpm),
+  ('nfs-ganesha', nix_nfs_ganesha),
   ('nfs-utils', nix_nfs_utils),
+  ('nfswolf', nix_nfswolf),
   ('nftables', nix_nftables),
+  ('nftrace', nix_nftrace),
+  ('ngadmin', nix_ngadmin),
   ('nghttp2', nix_nghttp2),
   ('nghttp3', nix_nghttp3),
+  ('nginx', nix_nginx),
+  ('nginx-config-formatter', nix_nginx_config_formatter),
+  ('nginx-doc-unstable', nix_nginx_doc_unstable),
+  ('nginx-language-server', nix_nginx_language_server),
+  ('nginx-sso', nix_nginx_sso),
+  ('ngircd', nix_ngircd),
+  ('ngrep', nix_ngrep),
+  ('ngrok', nix_ngrok),
   ('ngtcp2', nix_ngtcp2),
   ('ngtcp2-1.26.0', nix_ngtcp2_1_26_0),
   ('nh3', nix_nh3),
@@ -39621,6 +39660,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nss-mdns', nix_nss_mdns),
   ('nss_wrapper', nix_nss_wrapper),
   ('ntfs3g', nix_ntfs3g),
+  ('ntirpc', nix_ntirpc),
   ('ntk', nix_ntk),
   ('ntl', nix_ntl),
   ('numactl', nix_numactl),
@@ -39839,6 +39879,7 @@ PACKAGES: Map[str, Package] = Map([
   ('opensp', nix_opensp),
   ('openssh', nix_openssh),
   ('openssl', nix_openssl),
+  ('openssl-4.1.1', nix_openssl_4_1_1),
   ('openssl-gclient', nix_openssl_gclient),
   ('openstep-plist', nix_openstep_plist),
   ('opensubdiv', nix_opensubdiv),
@@ -40278,6 +40319,7 @@ PACKAGES: Map[str, Package] = Map([
   ('prometheus-client', nix_prometheus_client),
   ('prometheus-client-1.1.2', nix_prometheus_client_1_1_2),
   ('prometheus-cpp', nix_prometheus_cpp),
+  ('prometheus-cpp-lite', nix_prometheus_cpp_lite),
   ('prometheus-metrics-ghc', nix_prometheus_metrics_ghc),
   ('prometheus-net', nix_prometheus_net),
   ('prometheus-net-3.1.2', nix_prometheus_net_3_1_2),

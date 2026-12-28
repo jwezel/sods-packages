@@ -112976,38 +112976,150 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nezha_theme_nazhua"
   },
+  "nezha-theme-user": {
+    "attr": "nezha-theme-user",
+    "module": "nix_nezha_theme_user",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nezha_theme_user"
+  },
+  "nf-test": {
+    "attr": "nf-test",
+    "module": "nix_nf_test",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nf_test"
+  },
+  "nfd": {
+    "attr": "nfd",
+    "module": "nix_nfd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nfd"
+  },
   "nfdump": {
-    "attr": "dependency:/nix/store/f3lqyskkc9574k1cq2l9nq8aw3dlzfpj-nfdump-1.7.8.drv",
+    "attr": "nfdump",
     "module": "nix_nfdump",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nfdump"
   },
+  "nfft": {
+    "attr": "nfft",
+    "module": "nix_nfft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nfft"
+  },
+  "nflz": {
+    "attr": "nflz",
+    "module": "nix_nflz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nflz"
+  },
+  "nfpm": {
+    "attr": "nfpm",
+    "module": "nix_nfpm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nfpm"
+  },
+  "nfs-ganesha": {
+    "attr": "nfs-ganesha",
+    "module": "nix_nfs_ganesha",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nfs_ganesha"
+  },
   "nfs-utils": {
-    "attr": "dependency:/nix/store/53bb827kx1qzja9j78zvwz3adiy4pcq4-nfs-utils-3.2.1.drv",
+    "attr": "nfs-utils",
     "module": "nix_nfs_utils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nfs_utils"
   },
+  "nfswolf": {
+    "attr": "nfswolf",
+    "module": "nix_nfswolf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nfswolf"
+  },
   "nftables": {
-    "attr": "dependency:/nix/store/rf3vhna50azxixf3lfs00k6ilfabsci7-nftables-1.1.7.drv",
+    "attr": "nftables",
     "module": "nix_nftables",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nftables"
+  },
+  "nftrace": {
+    "attr": "nftrace",
+    "module": "nix_nftrace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nftrace"
+  },
+  "ngadmin": {
+    "attr": "ngadmin",
+    "module": "nix_ngadmin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ngadmin"
   },
   "nghttp2": {
     "aliases": [
       "libnghttp2"
     ],
-    "attr": "dependency:/nix/store/m4aqb3drzp4cllv6kvbpyw37q87343i2-nghttp2-1.70.0.drv",
+    "attr": "nghttp2",
     "module": "nix_nghttp2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nghttp2"
   },
   "nghttp3": {
-    "attr": "dependency:/nix/store/x0034rnhbviax4zivpglifngggbi9iql-nghttp3-1.19.0.drv",
+    "attr": "nghttp3",
     "module": "nix_nghttp3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nghttp3"
+  },
+  "nginx": {
+    "aliases": [
+      "nginxMainline",
+      "nginxStable"
+    ],
+    "attr": "nginx",
+    "module": "nix_nginx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nginx"
+  },
+  "nginx-config-formatter": {
+    "attr": "nginx-config-formatter",
+    "module": "nix_nginx_config_formatter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nginx_config_formatter"
+  },
+  "nginx-doc-unstable": {
+    "attr": "nginx-doc",
+    "module": "nix_nginx_doc_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nginx_doc_unstable"
+  },
+  "nginx-language-server": {
+    "attr": "nginx-language-server",
+    "module": "nix_nginx_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nginx_language_server"
+  },
+  "nginx-sso": {
+    "attr": "nginx-sso",
+    "module": "nix_nginx_sso",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nginx_sso"
+  },
+  "ngircd": {
+    "attr": "ngircd",
+    "module": "nix_ngircd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ngircd"
+  },
+  "ngrep": {
+    "attr": "ngrep",
+    "module": "nix_ngrep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ngrep"
+  },
+  "ngrok": {
+    "attr": "ngrok",
+    "module": "nix_ngrok",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ngrok"
   },
   "ngtcp2": {
     "attr": "dependency:/nix/store/p5id1vvys0xhl71r4vvmmkrw8cig7v7h-ngtcp2-1.26.0.drv",
@@ -113461,6 +113573,12 @@
     "module": "nix_ntfs3g",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ntfs3g"
+  },
+  "ntirpc": {
+    "attr": "dependency:/nix/store/0bpjph27sjinmrj767rcf4wwpym7b95w-ntirpc-15.11.drv",
+    "module": "nix_ntirpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ntirpc"
   },
   "ntk": {
     "attr": "dependency:/nix/store/i4fb9gg49wwq7n58fd9swlzpr67jdyj0-ntk-1.3.1001.drv",
@@ -114808,6 +114926,12 @@
     "module": "nix_openssl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_openssl"
+  },
+  "openssl-4.1.1": {
+    "attr": "dependency:/nix/store/75ydn2ma93cfw4sp0s7vbl2kjpwcc12k-openssl-4.1.1.drv",
+    "module": "nix_openssl_4_1_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_openssl_4_1_1"
   },
   "openssl-gclient": {
     "attr": "gclient2nix:openssl",
@@ -117445,6 +117569,12 @@
     "module": "nix_prometheus_cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prometheus_cpp"
+  },
+  "prometheus-cpp-lite": {
+    "attr": "dependency:/nix/store/k1mn9sm11kysw8g1xqw4q6n9wcaf4dr4-prometheus-cpp-lite-1.0-unstable-2023-08-13.drv",
+    "module": "nix_prometheus_cpp_lite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prometheus_cpp_lite"
   },
   "prometheus-metrics-ghc": {
     "attr": "dependency:/nix/store/a5rx5w6faxgynm3qn44myjw1kspnncfd-prometheus-metrics-ghc-1.0.1.2.drv",
