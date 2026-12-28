@@ -105112,6 +105112,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_microlens_th"
   },
+  "micromamba": {
+    "attr": "micromamba",
+    "module": "nix_micromamba",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_micromamba"
+  },
   "micromdm": {
     "attr": "micromdm",
     "module": "nix_micromdm",

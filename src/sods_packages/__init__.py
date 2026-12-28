@@ -17107,6 +17107,7 @@ from sods_packages.imported.nix_microlens_ghc import nix_microlens_ghc
 from sods_packages.imported.nix_microlens_mtl import nix_microlens_mtl
 from sods_packages.imported.nix_microlens_platform import nix_microlens_platform
 from sods_packages.imported.nix_microlens_th import nix_microlens_th
+from sods_packages.imported.nix_micromamba import nix_micromamba
 from sods_packages.imported.nix_micromdm import nix_micromdm
 from sods_packages.imported.nix_micronaut import nix_micronaut
 from sods_packages.imported.nix_micronucleus import nix_micronucleus
@@ -37936,6 +37937,7 @@ PACKAGES: Map[str, Package] = Map([
   ('microlens-mtl', nix_microlens_mtl),
   ('microlens-platform', nix_microlens_platform),
   ('microlens-th', nix_microlens_th),
+  ('micromamba', nix_micromamba),
   ('micromdm', nix_micromdm),
   ('micronaut', nix_micronaut),
   ('micronucleus', nix_micronucleus),
