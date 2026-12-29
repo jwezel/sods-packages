@@ -15944,6 +15944,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_QCDNUM"
   },
+  "QMediathekView": {
+    "attr": "qmediathekview",
+    "module": "nix_QMediathekView",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_QMediathekView"
+  },
   "QRCoder": {
     "attr": "dependency:/nix/store/ssj5qn4nw74p0yycsww1lkg2r4xzqsyl-QRCoder-1.9.0.drv",
     "module": "nix_QRCoder",
@@ -43686,6 +43692,12 @@
     "module": "nix_cog",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_cog"
+  },
+  "cogapp": {
+    "attr": "dependency:/nix/store/f97rnbpbd0vy8f2gbpcbi0jf2fnjq5mh-python3.14-cogapp-3.6.0.drv",
+    "module": "nix_cogapp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_cogapp"
   },
   "cogfly": {
     "attr": "cogfly",
@@ -140811,20 +140823,128 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qidi_studio"
   },
+  "qiec104": {
+    "attr": "qiec104",
+    "module": "nix_qiec104",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qiec104"
+  },
+  "qimgv": {
+    "attr": "qimgv",
+    "module": "nix_qimgv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qimgv"
+  },
+  "qir-runner": {
+    "attr": "qir-runner",
+    "module": "nix_qir_runner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qir_runner"
+  },
+  "qiv": {
+    "attr": "qiv",
+    "module": "nix_qiv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qiv"
+  },
+  "qjackctl": {
+    "attr": "qjackctl",
+    "module": "nix_qjackctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qjackctl"
+  },
+  "qjournalctl": {
+    "attr": "qjournalctl",
+    "module": "nix_qjournalctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qjournalctl"
+  },
+  "qjoypad": {
+    "attr": "qjoypad",
+    "module": "nix_qjoypad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qjoypad"
+  },
+  "qlcplus": {
+    "attr": "qlcplus",
+    "module": "nix_qlcplus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qlcplus"
+  },
+  "qlementine": {
+    "attr": "qlementine",
+    "module": "nix_qlementine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qlementine"
+  },
+  "qlementine-icons": {
+    "attr": "qlementine-icons",
+    "module": "nix_qlementine_icons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qlementine_icons"
+  },
+  "qlever": {
+    "attr": "qlever",
+    "module": "nix_qlever",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qlever"
+  },
+  "qlever-control": {
+    "attr": "qlever-control",
+    "module": "nix_qlever_control",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qlever_control"
+  },
+  "qlog": {
+    "attr": "qlog",
+    "module": "nix_qlog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qlog"
+  },
   "qm-dsp": {
-    "attr": "dependency:/nix/store/0m7jv1av6001blddxkl84bx2vmx26qjm-qm-dsp-1.7.1.drv",
+    "attr": "qm-dsp",
     "module": "nix_qm_dsp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qm_dsp"
   },
+  "qmake2cmake": {
+    "attr": "qmake2cmake",
+    "module": "nix_qmake2cmake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qmake2cmake"
+  },
+  "qman": {
+    "attr": "qman",
+    "module": "nix_qman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qman"
+  },
+  "qmapshack": {
+    "attr": "qmapshack",
+    "module": "nix_qmapshack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qmapshack"
+  },
+  "qmarkdowntextedit": {
+    "attr": "qmarkdowntextedit",
+    "module": "nix_qmarkdowntextedit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qmarkdowntextedit"
+  },
   "qmasterpassword": {
     "aliases": [
-      "qMasterPassword-wayland"
+      "qmasterpassword-wayland"
     ],
-    "attr": "qMasterPassword",
+    "attr": "qmasterpassword",
     "module": "nix_qmasterpassword",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qmasterpassword"
+  },
+  "qmidiarp": {
+    "attr": "qmidiarp",
+    "module": "nix_qmidiarp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qmidiarp"
   },
   "qml-box2d": {
     "attr": "dependency:/nix/store/y5azdahpw3lnyf3489b3jr3q1z7s8j5k-qml-box2d-0-unstable-2025-09-30.drv",
@@ -142436,6 +142556,12 @@
     "module": "nix_rosezipper",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rosezipper"
+  },
+  "routino": {
+    "attr": "dependency:/nix/store/7hrp2yy2rxfi05grd7s9p8bk9a193xf5-routino-3.5.drv",
+    "module": "nix_routino",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_routino"
   },
   "row-types": {
     "attr": "dependency:/nix/store/5smi5zbjamlb32zp9b6xxc6dx2nbja95-row-types-1.0.1.2.drv",

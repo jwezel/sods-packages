@@ -2657,6 +2657,7 @@ from sods_packages.imported.nix_Protocol_Redis_Faster import nix_Protocol_Redis_
 from sods_packages.imported.nix_PyF import nix_PyF
 from sods_packages.imported.nix_QBittorrent_Client import nix_QBittorrent_Client
 from sods_packages.imported.nix_QCDNUM import nix_QCDNUM
+from sods_packages.imported.nix_QMediathekView import nix_QMediathekView
 from sods_packages.imported.nix_QRCoder import nix_QRCoder
 from sods_packages.imported.nix_Qoi_NetStandard import nix_Qoi_NetStandard
 from sods_packages.imported.nix_Quartz import nix_Quartz
@@ -7206,6 +7207,7 @@ from sods_packages.imported.nix_coeurl import nix_coeurl
 from sods_packages.imported.nix_coffeegrindsize import nix_coffeegrindsize
 from sods_packages.imported.nix_coffeescript import nix_coffeescript
 from sods_packages.imported.nix_cog import nix_cog
+from sods_packages.imported.nix_cogapp import nix_cogapp
 from sods_packages.imported.nix_cogfly import nix_cogfly
 from sods_packages.imported.nix_cogitator import nix_cogitator
 from sods_packages.imported.nix_cogl import nix_cogl
@@ -22926,8 +22928,26 @@ from sods_packages.imported.nix_qhexedit2 import nix_qhexedit2
 from sods_packages.imported.nix_qhull import nix_qhull
 from sods_packages.imported.nix_qidi_slicer import nix_qidi_slicer
 from sods_packages.imported.nix_qidi_studio import nix_qidi_studio
+from sods_packages.imported.nix_qiec104 import nix_qiec104
+from sods_packages.imported.nix_qimgv import nix_qimgv
+from sods_packages.imported.nix_qir_runner import nix_qir_runner
+from sods_packages.imported.nix_qiv import nix_qiv
+from sods_packages.imported.nix_qjackctl import nix_qjackctl
+from sods_packages.imported.nix_qjournalctl import nix_qjournalctl
+from sods_packages.imported.nix_qjoypad import nix_qjoypad
+from sods_packages.imported.nix_qlcplus import nix_qlcplus
+from sods_packages.imported.nix_qlementine import nix_qlementine
+from sods_packages.imported.nix_qlementine_icons import nix_qlementine_icons
+from sods_packages.imported.nix_qlever import nix_qlever
+from sods_packages.imported.nix_qlever_control import nix_qlever_control
+from sods_packages.imported.nix_qlog import nix_qlog
 from sods_packages.imported.nix_qm_dsp import nix_qm_dsp
+from sods_packages.imported.nix_qmake2cmake import nix_qmake2cmake
+from sods_packages.imported.nix_qman import nix_qman
+from sods_packages.imported.nix_qmapshack import nix_qmapshack
+from sods_packages.imported.nix_qmarkdowntextedit import nix_qmarkdowntextedit
 from sods_packages.imported.nix_qmasterpassword import nix_qmasterpassword
+from sods_packages.imported.nix_qmidiarp import nix_qmidiarp
 from sods_packages.imported.nix_qml_box2d import nix_qml_box2d
 from sods_packages.imported.nix_qmltermwidget import nix_qmltermwidget
 from sods_packages.imported.nix_qmqtt import nix_qmqtt
@@ -23195,6 +23215,7 @@ from sods_packages.imported.nix_romkatv_libgit2 import nix_romkatv_libgit2
 from sods_packages.imported.nix_root import nix_root
 from sods_packages.imported.nix_rosbags import nix_rosbags
 from sods_packages.imported.nix_rosezipper import nix_rosezipper
+from sods_packages.imported.nix_routino import nix_routino
 from sods_packages.imported.nix_row_types import nix_row_types
 from sods_packages.imported.nix_rpcsvc_proto import nix_rpcsvc_proto
 from sods_packages.imported.nix_rpds_py import nix_rpds_py
@@ -27435,6 +27456,7 @@ PACKAGES: Map[str, Package] = Map([
   ('PyF', nix_PyF),
   ('QBittorrent.Client', nix_QBittorrent_Client),
   ('QCDNUM', nix_QCDNUM),
+  ('QMediathekView', nix_QMediathekView),
   ('QRCoder', nix_QRCoder),
   ('Qoi.NetStandard', nix_Qoi_NetStandard),
   ('Quartz', nix_Quartz),
@@ -31984,6 +32006,7 @@ PACKAGES: Map[str, Package] = Map([
   ('coffeegrindsize', nix_coffeegrindsize),
   ('coffeescript', nix_coffeescript),
   ('cog', nix_cog),
+  ('cogapp', nix_cogapp),
   ('cogfly', nix_cogfly),
   ('cogitator', nix_cogitator),
   ('cogl', nix_cogl),
@@ -47704,8 +47727,26 @@ PACKAGES: Map[str, Package] = Map([
   ('qhull', nix_qhull),
   ('qidi-slicer', nix_qidi_slicer),
   ('qidi-studio', nix_qidi_studio),
+  ('qiec104', nix_qiec104),
+  ('qimgv', nix_qimgv),
+  ('qir-runner', nix_qir_runner),
+  ('qiv', nix_qiv),
+  ('qjackctl', nix_qjackctl),
+  ('qjournalctl', nix_qjournalctl),
+  ('qjoypad', nix_qjoypad),
+  ('qlcplus', nix_qlcplus),
+  ('qlementine', nix_qlementine),
+  ('qlementine-icons', nix_qlementine_icons),
+  ('qlever', nix_qlever),
+  ('qlever-control', nix_qlever_control),
+  ('qlog', nix_qlog),
   ('qm-dsp', nix_qm_dsp),
+  ('qmake2cmake', nix_qmake2cmake),
+  ('qman', nix_qman),
+  ('qmapshack', nix_qmapshack),
+  ('qmarkdowntextedit', nix_qmarkdowntextedit),
   ('qmasterpassword', nix_qmasterpassword),
+  ('qmidiarp', nix_qmidiarp),
   ('qml-box2d', nix_qml_box2d),
   ('qmltermwidget', nix_qmltermwidget),
   ('qmqtt', nix_qmqtt),
@@ -47973,6 +48014,7 @@ PACKAGES: Map[str, Package] = Map([
   ('root', nix_root),
   ('rosbags', nix_rosbags),
   ('rosezipper', nix_rosezipper),
+  ('routino', nix_routino),
   ('row-types', nix_row_types),
   ('rpcsvc-proto', nix_rpcsvc_proto),
   ('rpds-py', nix_rpds_py),

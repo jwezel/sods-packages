@@ -1,0 +1,103 @@
+{
+  "attr": "qmic",
+  "error": "qmic: not available on the import host platform (Nixpkgs platforms: aarch64-darwin, aarch64-linux, aarch64-freebsd, aarch64-genode, aarch64-netbsd, aarch64_be-none, aarch64-none, aarch64-windows, arm64ec-windows, aarch64-uefi)",
+  "metadata": {
+    "attr": "qmic",
+    "availableOnHost": false,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/3kjwljwg5dcv1xdzc5sxj5xqjm4q5w61-qmic-1.0.drv": {
+        "attr": "qmic",
+        "availableOnHost": false,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "QMI IDL compiler",
+        "doCheck": false,
+        "drvPath": "/nix/store/3kjwljwg5dcv1xdzc5sxj5xqjm4q5w61-qmic-1.0.drv",
+        "homepage": "https://github.com/andersson/qmic",
+        "license": "BSD-3-Clause",
+        "name": "qmic-1.0",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "aarch64-darwin",
+          "aarch64-linux",
+          "aarch64-freebsd",
+          "aarch64-genode",
+          "aarch64-netbsd",
+          "aarch64_be-none",
+          "aarch64-none",
+          "aarch64-windows",
+          "arm64ec-windows",
+          "aarch64-uefi"
+        ],
+        "pname": "qmic",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://github.com/linux-msm/qmic/archive/refs/tags/v1.0.tar.gz",
+            "https://github.com/linux-msm/qmic/archive/refs/tags/v1.0.tar.gz"
+          ],
+          "rev": "refs/tags/v1.0",
+          "sha256": "sha256-0/mIg98pN66ZaVsQ6KmZINuNfiKvdEHMsqDx0iciF8w=",
+          "submodules": false,
+          "url": "https://github.com/linux-msm/qmic/archive/refs/tags/v1.0.tar.gz",
+          "urls": [
+            "https://github.com/linux-msm/qmic/archive/refs/tags/v1.0.tar.gz"
+          ]
+        },
+        "sourceReason": null,
+        "sourceRoot": "",
+        "version": "1.0"
+      }
+    },
+    "description": "QMI IDL compiler",
+    "doCheck": false,
+    "drvPath": "/nix/store/3kjwljwg5dcv1xdzc5sxj5xqjm4q5w61-qmic-1.0.drv",
+    "homepage": "https://github.com/andersson/qmic",
+    "license": "BSD-3-Clause",
+    "name": "qmic-1.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "aarch64-darwin",
+      "aarch64-linux",
+      "aarch64-freebsd",
+      "aarch64-genode",
+      "aarch64-netbsd",
+      "aarch64_be-none",
+      "aarch64-none",
+      "aarch64-windows",
+      "arm64ec-windows",
+      "aarch64-uefi"
+    ],
+    "pname": "qmic",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "resolvedUrls": [
+        "https://github.com/linux-msm/qmic/archive/refs/tags/v1.0.tar.gz",
+        "https://github.com/linux-msm/qmic/archive/refs/tags/v1.0.tar.gz"
+      ],
+      "rev": "refs/tags/v1.0",
+      "sha256": "sha256-0/mIg98pN66ZaVsQ6KmZINuNfiKvdEHMsqDx0iciF8w=",
+      "submodules": false,
+      "url": "https://github.com/linux-msm/qmic/archive/refs/tags/v1.0.tar.gz",
+      "urls": [
+        "https://github.com/linux-msm/qmic/archive/refs/tags/v1.0.tar.gz"
+      ]
+    },
+    "sourceReason": null,
+    "sourceRoot": "",
+    "version": "1.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}
