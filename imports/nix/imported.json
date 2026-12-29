@@ -149366,6 +149366,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qwt_6_3_0"
   },
+  "qxlsx": {
+    "attr": "dependency:/nix/store/159rrmy39kw5hljmnyv8kwjfkw57a025-qxlsx-1.5.0.drv",
+    "module": "nix_qxlsx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qxlsx"
+  },
   "qxmledit": {
     "attr": "qxmledit",
     "module": "nix_qxmledit",
@@ -167274,17 +167280,113 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_steamback"
   },
+  "steamcmd": {
+    "attr": "steamcmd",
+    "module": "nix_steamcmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_steamcmd"
+  },
+  "steamguard-cli": {
+    "attr": "steamguard-cli",
+    "module": "nix_steamguard_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_steamguard_cli"
+  },
+  "steampipe": {
+    "attr": "steampipe",
+    "module": "nix_steampipe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_steampipe"
+  },
+  "steamtinkerlaunch": {
+    "attr": "steamtinkerlaunch",
+    "module": "nix_steamtinkerlaunch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_steamtinkerlaunch"
+  },
+  "steamvr-linux-fixes": {
+    "attr": "steamvr-linux-fixes",
+    "module": "nix_steamvr_linux_fixes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_steamvr_linux_fixes"
+  },
   "steamworks": {
-    "attr": "dependency:/nix/store/wmdqla3z34mbz2s80lnn0b6iclid69bb-python3.14-steamworks-1.6.5-unstable-2026-06-18.drv",
+    "attr": "steamworks",
     "module": "nix_steamworks",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_steamworks"
   },
+  "steck": {
+    "attr": "steck",
+    "module": "nix_steck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_steck"
+  },
+  "steel": {
+    "attr": "steel",
+    "module": "nix_steel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_steel"
+  },
+  "steel-language-server": {
+    "attr": "steel-language-server",
+    "module": "nix_steel_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_steel_language_server"
+  },
+  "steelix-unwrapped": {
+    "attr": "steelix",
+    "module": "nix_steelix_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_steelix_unwrapped"
+  },
+  "steghide": {
+    "attr": "steghide",
+    "module": "nix_steghide",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_steghide"
+  },
+  "stegseek": {
+    "attr": "stegseek",
+    "module": "nix_stegseek",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stegseek"
+  },
+  "stegsolve": {
+    "attr": "stegsolve",
+    "module": "nix_stegsolve",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stegsolve"
+  },
+  "stella": {
+    "attr": "stella",
+    "module": "nix_stella",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stella"
+  },
+  "stellar-core": {
+    "attr": "stellar-core",
+    "module": "nix_stellar_core",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stellar_core"
+  },
+  "stellarium": {
+    "attr": "stellarium",
+    "module": "nix_stellarium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stellarium"
+  },
   "stellarsolver": {
-    "attr": "dependency:/nix/store/mf4c9dlsa6lk8cdlgfjf7wz1y4zg4xkn-stellarsolver-2.9.drv",
+    "attr": "stellarsolver",
     "module": "nix_stellarsolver",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_stellarsolver"
+  },
+  "stelliberty": {
+    "attr": "stelliberty",
+    "module": "nix_stelliberty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stelliberty"
   },
   "stem": {
     "attr": "dependency:/nix/store/4bw7izvm4pi7k3969m6nvzbxx3kvvlz1-python3.14-stem-1.8.3.drv",
@@ -167292,11 +167394,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_stem"
   },
+  "stenc": {
+    "attr": "stenc",
+    "module": "nix_stenc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stenc"
+  },
+  "step-agent": {
+    "attr": "step-agent",
+    "module": "nix_step_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_step_agent"
+  },
+  "step-ca": {
+    "attr": "step-ca",
+    "module": "nix_step_ca",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_step_ca"
+  },
+  "step-cli": {
+    "attr": "step-cli",
+    "module": "nix_step_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_step_cli"
+  },
+  "step-kms-plugin": {
+    "attr": "step-kms-plugin",
+    "module": "nix_step_kms_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_step_kms_plugin"
+  },
   "stepcode": {
-    "attr": "dependency:/nix/store/qwhdpgbh4qa8r7mm3pw2wqbk09fn6c8b-stepcode-0.8.2-unstable-2026-02-09.drv",
+    "attr": "stepcode",
     "module": "nix_stepcode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_stepcode"
+  },
+  "stepmania": {
+    "attr": "stepmania",
+    "module": "nix_stepmania",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stepmania"
   },
   "stevedore": {
     "attr": "dependency:/nix/store/ag70rk3vn9qnfdaqb53gfl0yzbg0mzci-python3.14-stevedore-5.9.1.drv",
@@ -173441,6 +173579,18 @@
     "module": "nix_yt_dlp_ejs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yt_dlp_ejs"
+  },
+  "yubihsm-connector": {
+    "attr": "dependency:/nix/store/166w723g4wnz226lva1isf84m5vwbm8m-yubihsm-connector-3.0.7.drv",
+    "module": "nix_yubihsm_connector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yubihsm_connector"
+  },
+  "yubihsm-shell": {
+    "attr": "dependency:/nix/store/4z7ifaxrshsgizlngjag9i70djk674wg-yubihsm-shell-2.8.0.drv",
+    "module": "nix_yubihsm_shell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yubihsm_shell"
   },
   "yubikey-personalization": {
     "attr": "dependency:/nix/store/hxffa4alzgq0axsvcqcwr86rzidrys7x-yubikey-personalization-1.20.0.drv",

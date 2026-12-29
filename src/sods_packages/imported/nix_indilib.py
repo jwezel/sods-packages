@@ -18,6 +18,19 @@ from sods_packages.imported.nix_libnova import nix_libnova
 from sods_packages.imported.nix_libxisf import nix_libxisf
 from sods_packages.imported.nix_rtl_sdr_librtlsdr import nix_rtl_sdr_librtlsdr
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libvorbis import nix_libvorbis
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_indilib = package(
   name='indilib',
@@ -45,6 +58,19 @@ nix_indilib = package(
     nix_libxisf,
     nix_rtl_sdr_librtlsdr,
     nix_libjpeg_turbo,
+    nix_krb5,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libvorbis,
+    nix_libssh2,
+    nix_libpsl,
+    nix_systemd_minimal_libs,
+    nix_libogg,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_cmake,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of the INDI protocol for POSIX operating systems',

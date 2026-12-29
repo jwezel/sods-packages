@@ -12,6 +12,16 @@ from sods_packages.imported.nix_libxt import nix_libxt
 from sods_packages.imported.nix_pcsclite import nix_pcsclite
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_docbook_xml_4_1_2 import nix_docbook_xml_4_1_2
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 
 nix_opensc = package(
   name='opensc',
@@ -34,6 +44,16 @@ nix_opensc = package(
     nix_pcsclite,
     nix_openssl,
     nix_docbook_xml_4_1_2,
+    nix_libtool,
+    nix_gnum4,
+    nix_libice,
+    nix_libsm,
+    nix_gettext,
+    nix_libx11,
+    nix_autoconf,
+    nix_automake,
+    nix_xorgproto,
+    nix_docbook_xml,
   ),
   impure_host_toolchain=True,
   synopsis='Set of libraries and utilities to access smart cards',

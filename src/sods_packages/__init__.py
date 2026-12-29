@@ -24337,6 +24337,7 @@ from sods_packages.imported.nix_qwertone import nix_qwertone
 from sods_packages.imported.nix_qwerty_fr import nix_qwerty_fr
 from sods_packages.imported.nix_qwt import nix_qwt
 from sods_packages.imported.nix_qwt_6_3_0 import nix_qwt_6_3_0
+from sods_packages.imported.nix_qxlsx import nix_qxlsx
 from sods_packages.imported.nix_qxmledit import nix_qxmledit
 from sods_packages.imported.nix_qxmpp import nix_qxmpp
 from sods_packages.imported.nix_qzdl import nix_qzdl
@@ -27254,10 +27255,32 @@ from sods_packages.imported.nix_steam_rom_manager import nix_steam_rom_manager
 from sods_packages.imported.nix_steam_tui import nix_steam_tui
 from sods_packages.imported.nix_steam_unwrapped import nix_steam_unwrapped
 from sods_packages.imported.nix_steamback import nix_steamback
+from sods_packages.imported.nix_steamcmd import nix_steamcmd
+from sods_packages.imported.nix_steamguard_cli import nix_steamguard_cli
+from sods_packages.imported.nix_steampipe import nix_steampipe
+from sods_packages.imported.nix_steamtinkerlaunch import nix_steamtinkerlaunch
+from sods_packages.imported.nix_steamvr_linux_fixes import nix_steamvr_linux_fixes
 from sods_packages.imported.nix_steamworks import nix_steamworks
+from sods_packages.imported.nix_steck import nix_steck
+from sods_packages.imported.nix_steel import nix_steel
+from sods_packages.imported.nix_steel_language_server import nix_steel_language_server
+from sods_packages.imported.nix_steelix_unwrapped import nix_steelix_unwrapped
+from sods_packages.imported.nix_steghide import nix_steghide
+from sods_packages.imported.nix_stegseek import nix_stegseek
+from sods_packages.imported.nix_stegsolve import nix_stegsolve
+from sods_packages.imported.nix_stella import nix_stella
+from sods_packages.imported.nix_stellar_core import nix_stellar_core
+from sods_packages.imported.nix_stellarium import nix_stellarium
 from sods_packages.imported.nix_stellarsolver import nix_stellarsolver
+from sods_packages.imported.nix_stelliberty import nix_stelliberty
 from sods_packages.imported.nix_stem import nix_stem
+from sods_packages.imported.nix_stenc import nix_stenc
+from sods_packages.imported.nix_step_agent import nix_step_agent
+from sods_packages.imported.nix_step_ca import nix_step_ca
+from sods_packages.imported.nix_step_cli import nix_step_cli
+from sods_packages.imported.nix_step_kms_plugin import nix_step_kms_plugin
 from sods_packages.imported.nix_stepcode import nix_stepcode
+from sods_packages.imported.nix_stepmania import nix_stepmania
 from sods_packages.imported.nix_stevedore import nix_stevedore
 from sods_packages.imported.nix_stevia import nix_stevia
 from sods_packages.imported.nix_stfl import nix_stfl
@@ -28277,6 +28300,8 @@ from sods_packages.imported.nix_yq import nix_yq
 from sods_packages.imported.nix_yq_go import nix_yq_go
 from sods_packages.imported.nix_yt_dlp import nix_yt_dlp
 from sods_packages.imported.nix_yt_dlp_ejs import nix_yt_dlp_ejs
+from sods_packages.imported.nix_yubihsm_connector import nix_yubihsm_connector
+from sods_packages.imported.nix_yubihsm_shell import nix_yubihsm_shell
 from sods_packages.imported.nix_yubikey_personalization import nix_yubikey_personalization
 from sods_packages.imported.nix_yuge import nix_yuge
 from sods_packages.imported.nix_yuicompressor import nix_yuicompressor
@@ -52684,6 +52709,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qwerty-fr', nix_qwerty_fr),
   ('qwt', nix_qwt),
   ('qwt-6.3.0', nix_qwt_6_3_0),
+  ('qxlsx', nix_qxlsx),
   ('qxmledit', nix_qxmledit),
   ('qxmpp', nix_qxmpp),
   ('qzdl', nix_qzdl),
@@ -55601,10 +55627,32 @@ PACKAGES: Map[str, Package] = Map([
   ('steam-tui', nix_steam_tui),
   ('steam-unwrapped', nix_steam_unwrapped),
   ('steamback', nix_steamback),
+  ('steamcmd', nix_steamcmd),
+  ('steamguard-cli', nix_steamguard_cli),
+  ('steampipe', nix_steampipe),
+  ('steamtinkerlaunch', nix_steamtinkerlaunch),
+  ('steamvr-linux-fixes', nix_steamvr_linux_fixes),
   ('steamworks', nix_steamworks),
+  ('steck', nix_steck),
+  ('steel', nix_steel),
+  ('steel-language-server', nix_steel_language_server),
+  ('steelix-unwrapped', nix_steelix_unwrapped),
+  ('steghide', nix_steghide),
+  ('stegseek', nix_stegseek),
+  ('stegsolve', nix_stegsolve),
+  ('stella', nix_stella),
+  ('stellar-core', nix_stellar_core),
+  ('stellarium', nix_stellarium),
   ('stellarsolver', nix_stellarsolver),
+  ('stelliberty', nix_stelliberty),
   ('stem', nix_stem),
+  ('stenc', nix_stenc),
+  ('step-agent', nix_step_agent),
+  ('step-ca', nix_step_ca),
+  ('step-cli', nix_step_cli),
+  ('step-kms-plugin', nix_step_kms_plugin),
   ('stepcode', nix_stepcode),
+  ('stepmania', nix_stepmania),
   ('stevedore', nix_stevedore),
   ('stevia', nix_stevia),
   ('stfl', nix_stfl),
@@ -56624,6 +56672,8 @@ PACKAGES: Map[str, Package] = Map([
   ('yq-go', nix_yq_go),
   ('yt-dlp', nix_yt_dlp),
   ('yt-dlp-ejs', nix_yt_dlp_ejs),
+  ('yubihsm-connector', nix_yubihsm_connector),
+  ('yubihsm-shell', nix_yubihsm_shell),
   ('yubikey-personalization', nix_yubikey_personalization),
   ('yuge', nix_yuge),
   ('yuicompressor', nix_yuicompressor),
