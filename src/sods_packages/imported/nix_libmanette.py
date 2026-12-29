@@ -11,6 +11,11 @@ from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_libevdev import nix_libevdev
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_hidapi import nix_hidapi
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libmanette = package(
   name='libmanette',
@@ -30,6 +35,11 @@ nix_libmanette = package(
     nix_libevdev,
     nix_vala,
     nix_hidapi,
+    nix_gettext,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Simple GObject game controller library',

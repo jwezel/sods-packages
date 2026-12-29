@@ -149113,10 +149113,34 @@
     "variable": "nix_rpm2targz"
   },
   "rq": {
-    "attr": "dependency:/nix/store/dn9n0n0nbmmfy4a1yfxns816y7j139zd-python3.14-rq-2.12.drv",
+    "attr": "rq",
     "module": "nix_rq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rq"
+  },
+  "rqbit": {
+    "attr": "rqbit",
+    "module": "nix_rqbit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rqbit"
+  },
+  "rqlite": {
+    "attr": "rqlite",
+    "module": "nix_rqlite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rqlite"
+  },
+  "rquickshare": {
+    "attr": "rquickshare",
+    "module": "nix_rquickshare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rquickshare"
+  },
+  "rr": {
+    "attr": "rr",
+    "module": "nix_rr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rr"
   },
   "rrbvec": {
     "attr": "dependency:/nix/store/pwb690hjkfhczhanpgg51d3bipxls2l5-ocaml5.5.2-rrbvec-0-unstable-2026-07-12.drv",
@@ -149125,16 +149149,124 @@
     "variable": "nix_rrbvec"
   },
   "rrdtool": {
-    "attr": "dependency:/nix/store/p548x69w9a6v7d5jd2p2cs3v8xddm911-rrdtool-1.9.0.drv",
+    "attr": "rrdtool",
     "module": "nix_rrdtool",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rrdtool"
+  },
+  "rrootage": {
+    "attr": "rrootage",
+    "module": "nix_rrootage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rrootage"
+  },
+  "rrsync": {
+    "attr": "rrsync",
+    "module": "nix_rrsync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rrsync"
+  },
+  "rs": {
+    "attr": "rs",
+    "module": "nix_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rs"
+  },
+  "rs-git-fsmonitor": {
+    "attr": "rs-git-fsmonitor",
+    "module": "nix_rs_git_fsmonitor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rs_git_fsmonitor"
+  },
+  "rs-lxmf": {
+    "attr": "rs-lxmf",
+    "module": "nix_rs_lxmf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rs_lxmf"
+  },
+  "rs-reticulum": {
+    "attr": "rs-reticulum",
+    "module": "nix_rs_reticulum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rs_reticulum"
+  },
+  "rs-tftpd": {
+    "attr": "rs-tftpd",
+    "module": "nix_rs_tftpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rs_tftpd"
+  },
+  "rsClock": {
+    "attr": "rsclock",
+    "module": "nix_rsClock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsClock"
   },
   "rsa": {
     "attr": "dependency:/nix/store/k5ywldpgj91fhp8kac4fm1800nc0hk87-python3.14-rsa-4.9.drv",
     "module": "nix_rsa",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rsa"
+  },
+  "rsass": {
+    "attr": "rsass",
+    "module": "nix_rsass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsass"
+  },
+  "rsbep": {
+    "attr": "rsbep",
+    "module": "nix_rsbep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsbep"
+  },
+  "rsbkb": {
+    "attr": "rsbkb",
+    "module": "nix_rsbkb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsbkb"
+  },
+  "rscw": {
+    "attr": "rscw",
+    "module": "nix_rscw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rscw"
+  },
+  "rset": {
+    "attr": "rset",
+    "module": "nix_rset",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rset"
+  },
+  "rsgain": {
+    "attr": "rsgain",
+    "module": "nix_rsgain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsgain"
+  },
+  "rshell": {
+    "attr": "rshell",
+    "module": "nix_rshell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rshell"
+  },
+  "rshijack": {
+    "attr": "rshijack",
+    "module": "nix_rshijack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rshijack"
+  },
+  "rshim-user-space": {
+    "attr": "rshim-user-space",
+    "module": "nix_rshim_user_space",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rshim_user_space"
+  },
+  "rsibreak": {
+    "attr": "rsibreak",
+    "module": "nix_rsibreak",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsibreak"
   },
   "rstr": {
     "attr": "dependency:/nix/store/1ymj71926v2k94a1k8a4bkb88nrzx4ax-python3.14-rstr-4.0.0.drv",

@@ -8,6 +8,7 @@ from sods_packages.imported.nix_pandoc_cli import nix_pandoc_cli
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_catch2 import nix_catch2
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_nuspell = package(
   name='nuspell',
@@ -26,6 +27,7 @@ nix_nuspell = package(
     nix_doxygen,
     nix_icu4c,
     nix_catch2,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Free and open source C++ spell checking library',

@@ -24283,9 +24283,31 @@ from sods_packages.imported.nix_rpm_ostree import nix_rpm_ostree
 from sods_packages.imported.nix_rpm_sequoia import nix_rpm_sequoia
 from sods_packages.imported.nix_rpm2targz import nix_rpm2targz
 from sods_packages.imported.nix_rq import nix_rq
+from sods_packages.imported.nix_rqbit import nix_rqbit
+from sods_packages.imported.nix_rqlite import nix_rqlite
+from sods_packages.imported.nix_rquickshare import nix_rquickshare
+from sods_packages.imported.nix_rr import nix_rr
 from sods_packages.imported.nix_rrbvec import nix_rrbvec
 from sods_packages.imported.nix_rrdtool import nix_rrdtool
+from sods_packages.imported.nix_rrootage import nix_rrootage
+from sods_packages.imported.nix_rrsync import nix_rrsync
+from sods_packages.imported.nix_rs import nix_rs
+from sods_packages.imported.nix_rs_git_fsmonitor import nix_rs_git_fsmonitor
+from sods_packages.imported.nix_rs_lxmf import nix_rs_lxmf
+from sods_packages.imported.nix_rs_reticulum import nix_rs_reticulum
+from sods_packages.imported.nix_rs_tftpd import nix_rs_tftpd
+from sods_packages.imported.nix_rsClock import nix_rsClock
 from sods_packages.imported.nix_rsa import nix_rsa
+from sods_packages.imported.nix_rsass import nix_rsass
+from sods_packages.imported.nix_rsbep import nix_rsbep
+from sods_packages.imported.nix_rsbkb import nix_rsbkb
+from sods_packages.imported.nix_rscw import nix_rscw
+from sods_packages.imported.nix_rset import nix_rset
+from sods_packages.imported.nix_rsgain import nix_rsgain
+from sods_packages.imported.nix_rshell import nix_rshell
+from sods_packages.imported.nix_rshijack import nix_rshijack
+from sods_packages.imported.nix_rshim_user_space import nix_rshim_user_space
+from sods_packages.imported.nix_rsibreak import nix_rsibreak
 from sods_packages.imported.nix_rstr import nix_rstr
 from sods_packages.imported.nix_rsync import nix_rsync
 from sods_packages.imported.nix_rtaudio import nix_rtaudio
@@ -50165,9 +50187,31 @@ PACKAGES: Map[str, Package] = Map([
   ('rpm-sequoia', nix_rpm_sequoia),
   ('rpm2targz', nix_rpm2targz),
   ('rq', nix_rq),
+  ('rqbit', nix_rqbit),
+  ('rqlite', nix_rqlite),
+  ('rquickshare', nix_rquickshare),
+  ('rr', nix_rr),
   ('rrbvec', nix_rrbvec),
   ('rrdtool', nix_rrdtool),
+  ('rrootage', nix_rrootage),
+  ('rrsync', nix_rrsync),
+  ('rs', nix_rs),
+  ('rs-git-fsmonitor', nix_rs_git_fsmonitor),
+  ('rs-lxmf', nix_rs_lxmf),
+  ('rs-reticulum', nix_rs_reticulum),
+  ('rs-tftpd', nix_rs_tftpd),
+  ('rsClock', nix_rsClock),
   ('rsa', nix_rsa),
+  ('rsass', nix_rsass),
+  ('rsbep', nix_rsbep),
+  ('rsbkb', nix_rsbkb),
+  ('rscw', nix_rscw),
+  ('rset', nix_rset),
+  ('rsgain', nix_rsgain),
+  ('rshell', nix_rshell),
+  ('rshijack', nix_rshijack),
+  ('rshim-user-space', nix_rshim_user_space),
+  ('rsibreak', nix_rsibreak),
   ('rstr', nix_rstr),
   ('rsync', nix_rsync),
   ('rtaudio', nix_rtaudio),

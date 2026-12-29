@@ -6,6 +6,12 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gpgme import nix_gpgme
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
+from sods_packages.imported.nix_libassuan import nix_libassuan
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_pth import nix_pth
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gpgmepp = package(
   name='gpgmepp',
@@ -21,6 +27,12 @@ nix_gpgmepp = package(
   inputs=(
     nix_gpgme,
     nix_libgpg_error,
+    nix_libassuan,
+    nix_gettext,
+    nix_pth,
+    nix_cmake,
+    nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='C++ bindings/wrapper for GPGME',

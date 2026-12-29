@@ -63,6 +63,64 @@ from sods.pkgs import which
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_sqlite_connector_odbc import nix_sqlite_connector_odbc
+from sods_packages.imported.nix_libselinux import nix_libselinux
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_util_linux import nix_util_linux
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
+from sods_packages.imported.nix_qtlanguageserver import nix_qtlanguageserver
+from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
+from sods_packages.imported.nix_libxcb_image import nix_libxcb_image
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
+from sods_packages.imported.nix_lttng_ust import nix_lttng_ust
+from sods_packages.imported.nix_psqlodbc import nix_psqlodbc
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libdatrie import nix_libdatrie
+from sods_packages.imported.nix_mariadb_connector_odbc import nix_mariadb_connector_odbc
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libepoxy import nix_libepoxy
+from sods_packages.imported.nix_qtsvg import nix_qtsvg
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libproxy import nix_libproxy
+from sods_packages.imported.nix_libthai import nix_libthai
+from sods_packages.imported.nix_lndir import nix_lndir
+from sods_packages.imported.nix_qtbase import nix_qtbase
+from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
+from sods_packages.imported.nix_libxcb_cursor import nix_libxcb_cursor
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_mtdev import nix_mtdev
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libsepol import nix_libsepol
+from sods_packages.imported.nix_liburcu import nix_liburcu
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_libb2 import nix_libb2
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_unixodbc import nix_unixodbc
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_qtshadertools import nix_qtshadertools
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_md4c import nix_md4c
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_qtserialport import nix_qtserialport
+from sods_packages.imported.nix_double_conversion import nix_double_conversion
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_qtwebengine = package(
   name='qtwebengine',
@@ -137,6 +195,64 @@ nix_qtwebengine = package(
     nix_libjpeg_turbo,
     nix_ffmpeg,
     nix_mesa_libgbm,
+    nix_libxcb_wm,
+    nix_sqlite_connector_odbc,
+    nix_libselinux,
+    nix_wayland,
+    nix_pcre2,
+    nix_libxcb_keysyms,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_util_linux,
+    nix_libxdmcp,
+    nix_qtlanguageserver,
+    nix_libxcb_render_util,
+    nix_libxcb_image,
+    nix_brotli,
+    nix_wayland_scanner,
+    nix_lttng_ust,
+    nix_psqlodbc,
+    nix_gettext,
+    nix_vulkan_headers,
+    nix_libxcb,
+    nix_libxkbcommon,
+    nix_libx11,
+    nix_lerc,
+    nix_libdatrie,
+    nix_mariadb_connector_odbc,
+    nix_libglvnd,
+    nix_gmp_with_cxx,
+    nix_libepoxy,
+    nix_qtsvg,
+    nix_graphite2,
+    nix_libproxy,
+    nix_libthai,
+    nix_lndir,
+    nix_qtbase,
+    nix_lksctp_tools,
+    nix_libxcb_cursor,
+    nix_systemd_minimal_libs,
+    nix_mtdev,
+    nix_libxau,
+    nix_libsepol,
+    nix_liburcu,
+    nix_libxrender,
+    nix_libb2,
+    nix_abseil_cpp,
+    nix_unixodbc,
+    nix_cmake,
+    nix_nspr,
+    nix_qtshadertools,
+    nix_vulkan_loader,
+    nix_xorgproto,
+    nix_md4c,
+    nix_libxfixes,
+    nix_qtserialport,
+    nix_double_conversion,
+    nix_libdeflate,
+    nix_libxcb_util,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Web engine based on the Chromium web browser',

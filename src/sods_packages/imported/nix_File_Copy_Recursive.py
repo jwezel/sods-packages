@@ -10,6 +10,8 @@ from sods_packages.imported.nix_Test_File import nix_Test_File
 from sods_packages.imported.nix_Test_Warnings import nix_Test_Warnings
 from sods_packages.imported.nix_Path_Tiny import nix_Path_Tiny
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 
 nix_File_Copy_Recursive = package(
   name='File-Copy-Recursive',
@@ -29,6 +31,8 @@ nix_File_Copy_Recursive = package(
     nix_Test_Warnings,
     nix_Path_Tiny,
     nix_Test_Fatal,
+    nix_libxcrypt,
+    nix_Try_Tiny,
   ),
   impure_host_toolchain=True,
   synopsis='Perl extension for recursively copying files and directories',

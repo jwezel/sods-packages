@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods.pkgs import zlib
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_hspell = package(
   name='hspell',
@@ -20,6 +21,7 @@ nix_hspell = package(
   inputs=(
     nix_perl,
     zlib,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Hebrew spell checker',

@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_webrtc_audio_processing = package(
   name='webrtc-audio-processing',
@@ -24,6 +25,7 @@ nix_webrtc_audio_processing = package(
     nix_abseil_cpp,
     nix_meson,
     nix_ninja,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='More Linux packaging friendly copy of the AudioProcessing module from the WebRTC project',

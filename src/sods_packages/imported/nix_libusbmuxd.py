@@ -6,6 +6,11 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libimobiledevice_glue import nix_libimobiledevice_glue
 from sods_packages.imported.nix_libplist import nix_libplist
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_libusbmuxd = package(
   name='libusbmuxd',
@@ -22,6 +27,11 @@ nix_libusbmuxd = package(
   inputs=(
     nix_libimobiledevice_glue,
     nix_libplist,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Client library to multiplex connections from and to iOS devices',

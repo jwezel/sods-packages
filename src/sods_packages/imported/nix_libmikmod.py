@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_texinfo import nix_texinfo
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_libcap import nix_libcap
 
 nix_libmikmod = package(
   name='libmikmod',
@@ -24,6 +25,7 @@ nix_libmikmod = package(
     nix_libpulseaudio,
     nix_texinfo,
     nix_alsa_lib,
+    nix_libcap,
   ),
   impure_host_toolchain=True,
   synopsis='Library for playing tracker music module files',

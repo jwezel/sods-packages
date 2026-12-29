@@ -15,6 +15,11 @@ from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_speech_dispatcher = package(
   name='speech-dispatcher',
@@ -38,6 +43,11 @@ nix_speech_dispatcher = package(
     nix_systemd_minimal_libs,
     nix_glib,
     nix_python3,
+    nix_gnum4,
+    nix_libcap,
+    nix_autoconf,
+    nix_automake,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Common high-level interface to speech synthesis - client libraries only',

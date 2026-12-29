@@ -6,6 +6,13 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libarchive import nix_libarchive
 from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_acl import nix_acl
 
 nix_hfst_ospell = package(
   name='hfst-ospell',
@@ -22,6 +29,13 @@ nix_hfst_ospell = package(
   inputs=(
     nix_libarchive,
     nix_icu4c,
+    nix_libtool,
+    nix_gnum4,
+    nix_attr,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_acl,
   ),
   impure_host_toolchain=True,
   synopsis='HFST spell checker library and command line tool',

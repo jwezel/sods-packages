@@ -14,6 +14,7 @@ from sods_packages.imported.nix_openssl import nix_openssl
 from sods.pkgs import zstd
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_rsync = package(
   name='rsync',
@@ -36,6 +37,7 @@ nix_rsync = package(
     zstd,
     nix_python3,
     nix_acl,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Fast incremental file transfer utility',

@@ -10,6 +10,7 @@ from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 
 nix_procps = package(
   name='procps',
@@ -30,6 +31,7 @@ nix_procps = package(
     nix_gettext,
     nix_autoconf,
     nix_automake,
+    nix_systemd_minimal_libs,
   ),
   impure_host_toolchain=True,
   synopsis='Utilities that give information about processes using the /proc filesystem',

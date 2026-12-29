@@ -8,6 +8,9 @@ from sods_packages.imported.nix_libxrandr import nix_libxrandr
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_xrandr = package(
   name='xrandr',
@@ -24,6 +27,9 @@ nix_xrandr = package(
     nix_libx11,
     nix_libxrender,
     nix_xorgproto,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Command line interface to X11 Resize, Rotate, and Reflect (RandR) extension',

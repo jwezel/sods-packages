@@ -12,6 +12,10 @@ from sods_packages.imported.nix_hunspell import nix_hunspell
 from sods_packages.imported.nix_aspell import nix_aspell
 from sods_packages.imported.nix_hspell import nix_hspell
 from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_enchant = package(
   name='enchant',
@@ -32,6 +36,10 @@ nix_enchant = package(
     nix_aspell,
     nix_hspell,
     nix_glib_2_90_1,
+    nix_gettext,
+    nix_icu4c,
+    nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Generic spell checking library',
