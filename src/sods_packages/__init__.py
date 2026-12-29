@@ -22494,6 +22494,7 @@ from sods_packages.imported.nix_pycobertura import nix_pycobertura
 from sods_packages.imported.nix_pycodestyle import nix_pycodestyle
 from sods_packages.imported.nix_pycoin import nix_pycoin
 from sods_packages.imported.nix_pycollada import nix_pycollada
+from sods_packages.imported.nix_pycotap import nix_pycotap
 from sods_packages.imported.nix_pycountry import nix_pycountry
 from sods_packages.imported.nix_pycparser import nix_pycparser
 from sods_packages.imported.nix_pycritty import nix_pycritty
@@ -22605,12 +22606,18 @@ from sods_packages.imported.nix_pyperclip import nix_pyperclip
 from sods_packages.imported.nix_pyperf import nix_pyperf
 from sods_packages.imported.nix_pyphen import nix_pyphen
 from sods_packages.imported.nix_pypi_mirror import nix_pypi_mirror
+from sods_packages.imported.nix_pypiserver import nix_pypiserver
 from sods_packages.imported.nix_pypng import nix_pypng
 from sods_packages.imported.nix_pypresence import nix_pypresence
+from sods_packages.imported.nix_pyprland import nix_pyprland
+from sods_packages.imported.nix_pyprof2calltree import nix_pyprof2calltree
 from sods_packages.imported.nix_pyproject_api import nix_pyproject_api
 from sods_packages.imported.nix_pyproject_hooks import nix_pyproject_hooks
 from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
+from sods_packages.imported.nix_pyprojectize import nix_pyprojectize
 from sods_packages.imported.nix_pypy import nix_pypy
+from sods_packages.imported.nix_pypy3_10 import nix_pypy3_10
+from sods_packages.imported.nix_pypy3_11 import nix_pypy3_11
 from sods_packages.imported.nix_pypytools import nix_pypytools
 from sods_packages.imported.nix_pyqt_builder import nix_pyqt_builder
 from sods_packages.imported.nix_pyqt5 import nix_pyqt5
@@ -22621,17 +22628,29 @@ from sods_packages.imported.nix_pyqt6_sip import nix_pyqt6_sip
 from sods_packages.imported.nix_pyqt6_webengine import nix_pyqt6_webengine
 from sods_packages.imported.nix_pyqtgraph import nix_pyqtgraph
 from sods_packages.imported.nix_pyquery import nix_pyquery
+from sods_packages.imported.nix_pyradio import nix_pyradio
 from sods_packages.imported.nix_pyrate_limiter import nix_pyrate_limiter
+from sods_packages.imported.nix_pyrefly import nix_pyrefly
+from sods_packages.imported.nix_pyright import nix_pyright
+from sods_packages.imported.nix_pyroscope import nix_pyroscope
+from sods_packages.imported.nix_pyrosimple import nix_pyrosimple
+from sods_packages.imported.nix_pyrra import nix_pyrra
+from sods_packages.imported.nix_pyrseas import nix_pyrseas
 from sods_packages.imported.nix_pyrsistent import nix_pyrsistent
+from sods_packages.imported.nix_pyscan import nix_pyscan
 from sods_packages.imported.nix_pyscard import nix_pyscard
 from sods_packages.imported.nix_pysendfile import nix_pysendfile
+from sods_packages.imported.nix_pysentation import nix_pysentation
 from sods_packages.imported.nix_pyserial import nix_pyserial
 from sods_packages.imported.nix_pyside2 import nix_pyside2
 from sods_packages.imported.nix_pyside6 import nix_pyside6
 from sods_packages.imported.nix_pysilero_vad import nix_pysilero_vad
 from sods_packages.imported.nix_pysocks import nix_pysocks
 from sods_packages.imported.nix_pysol_cards import nix_pysol_cards
+from sods_packages.imported.nix_pysolfc import nix_pysolfc
 from sods_packages.imported.nix_pyspark import nix_pyspark
+from sods_packages.imported.nix_pyspread import nix_pyspread
+from sods_packages.imported.nix_pysqlrecon import nix_pysqlrecon
 from sods_packages.imported.nix_pystache import nix_pystache
 from sods_packages.imported.nix_pystemmer import nix_pystemmer
 from sods_packages.imported.nix_pystray import nix_pystray
@@ -22707,11 +22726,13 @@ from sods_packages.imported.nix_pytest_watch import nix_pytest_watch
 from sods_packages.imported.nix_pytest_xdist import nix_pytest_xdist
 from sods_packages.imported.nix_pytest_xprocess import nix_pytest_xprocess
 from sods_packages.imported.nix_pytest_xvfb import nix_pytest_xvfb
+from sods_packages.imported.nix_pythia import nix_pythia
 from sods_packages.imported.nix_python import nix_python
 from sods_packages.imported.nix_python_augeas import nix_python_augeas
 from sods_packages.imported.nix_python_barbicanclient import nix_python_barbicanclient
 from sods_packages.imported.nix_python_bidi import nix_python_bidi
 from sods_packages.imported.nix_python_bitcoinlib import nix_python_bitcoinlib
+from sods_packages.imported.nix_python_caja import nix_python_caja
 from sods_packages.imported.nix_python_crontab import nix_python_crontab
 from sods_packages.imported.nix_python_daemon import nix_python_daemon
 from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
@@ -47130,6 +47151,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pycodestyle', nix_pycodestyle),
   ('pycoin', nix_pycoin),
   ('pycollada', nix_pycollada),
+  ('pycotap', nix_pycotap),
   ('pycountry', nix_pycountry),
   ('pycparser', nix_pycparser),
   ('pycritty', nix_pycritty),
@@ -47241,12 +47263,18 @@ PACKAGES: Map[str, Package] = Map([
   ('pyperf', nix_pyperf),
   ('pyphen', nix_pyphen),
   ('pypi-mirror', nix_pypi_mirror),
+  ('pypiserver', nix_pypiserver),
   ('pypng', nix_pypng),
   ('pypresence', nix_pypresence),
+  ('pyprland', nix_pyprland),
+  ('pyprof2calltree', nix_pyprof2calltree),
   ('pyproject-api', nix_pyproject_api),
   ('pyproject-hooks', nix_pyproject_hooks),
   ('pyproject-metadata', nix_pyproject_metadata),
+  ('pyprojectize', nix_pyprojectize),
   ('pypy', nix_pypy),
+  ('pypy3.10', nix_pypy3_10),
+  ('pypy3.11', nix_pypy3_11),
   ('pypytools', nix_pypytools),
   ('pyqt-builder', nix_pyqt_builder),
   ('pyqt5', nix_pyqt5),
@@ -47257,17 +47285,29 @@ PACKAGES: Map[str, Package] = Map([
   ('pyqt6-webengine', nix_pyqt6_webengine),
   ('pyqtgraph', nix_pyqtgraph),
   ('pyquery', nix_pyquery),
+  ('pyradio', nix_pyradio),
   ('pyrate-limiter', nix_pyrate_limiter),
+  ('pyrefly', nix_pyrefly),
+  ('pyright', nix_pyright),
+  ('pyroscope', nix_pyroscope),
+  ('pyrosimple', nix_pyrosimple),
+  ('pyrra', nix_pyrra),
+  ('pyrseas', nix_pyrseas),
   ('pyrsistent', nix_pyrsistent),
+  ('pyscan', nix_pyscan),
   ('pyscard', nix_pyscard),
   ('pysendfile', nix_pysendfile),
+  ('pysentation', nix_pysentation),
   ('pyserial', nix_pyserial),
   ('pyside2', nix_pyside2),
   ('pyside6', nix_pyside6),
   ('pysilero-vad', nix_pysilero_vad),
   ('pysocks', nix_pysocks),
   ('pysol-cards', nix_pysol_cards),
+  ('pysolfc', nix_pysolfc),
   ('pyspark', nix_pyspark),
+  ('pyspread', nix_pyspread),
+  ('pysqlrecon', nix_pysqlrecon),
   ('pystache', nix_pystache),
   ('pystemmer', nix_pystemmer),
   ('pystray', nix_pystray),
@@ -47343,11 +47383,13 @@ PACKAGES: Map[str, Package] = Map([
   ('pytest-xdist', nix_pytest_xdist),
   ('pytest-xprocess', nix_pytest_xprocess),
   ('pytest-xvfb', nix_pytest_xvfb),
+  ('pythia', nix_pythia),
   ('python', nix_python),
   ('python-augeas', nix_python_augeas),
   ('python-barbicanclient', nix_python_barbicanclient),
   ('python-bidi', nix_python_bidi),
   ('python-bitcoinlib', nix_python_bitcoinlib),
+  ('python-caja', nix_python_caja),
   ('python-crontab', nix_python_crontab),
   ('python-daemon', nix_python_daemon),
   ('python-dateutil', nix_python_dateutil),
