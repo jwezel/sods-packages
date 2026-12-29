@@ -57,6 +57,7 @@ from sods_packages.imported.nix_AAXClean_Codecs import nix_AAXClean_Codecs
 from sods_packages.imported.nix_ANSITerminal import nix_ANSITerminal
 from sods_packages.imported.nix_ANTs import nix_ANTs
 from sods_packages.imported.nix_ANTs_2_6_5 import nix_ANTs_2_6_5
+from sods_packages.imported.nix_AWS_Signature4 import nix_AWS_Signature4
 from sods_packages.imported.nix_AWSSDK_Core import nix_AWSSDK_Core
 from sods_packages.imported.nix_AWSSDK_Core_3_7_300_11 import nix_AWSSDK_Core_3_7_300_11
 from sods_packages.imported.nix_AWSSDK_IdentityManagement import nix_AWSSDK_IdentityManagement
@@ -527,6 +528,8 @@ from sods_packages.imported.nix_CliWrap_3_10_5 import nix_CliWrap_3_10_5
 from sods_packages.imported.nix_Clipper import nix_Clipper
 from sods_packages.imported.nix_Cloak import nix_Cloak
 from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_Clone_Choose import nix_Clone_Choose
+from sods_packages.imported.nix_Clone_PP import nix_Clone_PP
 from sods_packages.imported.nix_ClosedXML import nix_ClosedXML
 from sods_packages.imported.nix_ClosedXML_Parser import nix_ClosedXML_Parser
 from sods_packages.imported.nix_CoCoL import nix_CoCoL
@@ -638,6 +641,7 @@ from sods_packages.imported.nix_Deorcify import nix_Deorcify
 from sods_packages.imported.nix_Desktop_Robot import nix_Desktop_Robot
 from sods_packages.imported.nix_DesktopNotifications import nix_DesktopNotifications
 from sods_packages.imported.nix_DesktopNotifications_Windows import nix_DesktopNotifications_Windows
+from sods_packages.imported.nix_Devel_Caller import nix_Devel_Caller
 from sods_packages.imported.nix_Devel_CheckBin import nix_Devel_CheckBin
 from sods_packages.imported.nix_Devel_CheckCompiler import nix_Devel_CheckCompiler
 from sods_packages.imported.nix_Devel_CheckLib import nix_Devel_CheckLib
@@ -815,6 +819,7 @@ from sods_packages.imported.nix_File_Find_Object import nix_File_Find_Object
 from sods_packages.imported.nix_File_Find_Object_Rule import nix_File_Find_Object_Rule
 from sods_packages.imported.nix_File_Find_Rule import nix_File_Find_Rule
 from sods_packages.imported.nix_File_HomeDir import nix_File_HomeDir
+from sods_packages.imported.nix_File_LibMagic import nix_File_LibMagic
 from sods_packages.imported.nix_File_Listing import nix_File_Listing
 from sods_packages.imported.nix_File_Map import nix_File_Map
 from sods_packages.imported.nix_File_MimeInfo import nix_File_MimeInfo
@@ -1054,6 +1059,7 @@ from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_macOS_8_3_0_1 import 
 from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_1 import nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_1
 from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_3 import nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_3
 from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_5 import nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_5
+from sods_packages.imported.nix_Hash_Merge import nix_Hash_Merge
 from sods_packages.imported.nix_Hash_MoreUtils import nix_Hash_MoreUtils
 from sods_packages.imported.nix_Hash_MultiValue import nix_Hash_MultiValue
 from sods_packages.imported.nix_Hash_Ordered import nix_Hash_Ordered
@@ -2421,7 +2427,9 @@ from sods_packages.imported.nix_Net_IP import nix_Net_IP
 from sods_packages.imported.nix_Net_Netmask import nix_Net_Netmask
 from sods_packages.imported.nix_Net_OpenID_Common import nix_Net_OpenID_Common
 from sods_packages.imported.nix_Net_OpenID_Consumer import nix_Net_OpenID_Consumer
+from sods_packages.imported.nix_Net_OpenSSH import nix_Net_OpenSSH
 from sods_packages.imported.nix_Net_Ping import nix_Net_Ping
+from sods_packages.imported.nix_Net_SFTP_Foreign import nix_Net_SFTP_Foreign
 from sods_packages.imported.nix_Net_SNMP import nix_Net_SNMP
 from sods_packages.imported.nix_Net_SSLeay import nix_Net_SSLeay
 from sods_packages.imported.nix_Net_Server import nix_Net_Server
@@ -2797,6 +2805,7 @@ from sods_packages.imported.nix_Reposilite import nix_Reposilite
 from sods_packages.imported.nix_RestSharp import nix_RestSharp
 from sods_packages.imported.nix_RestSharp_Serializers_SystemTextJson import nix_RestSharp_Serializers_SystemTextJson
 from sods_packages.imported.nix_ReusableTasks import nix_ReusableTasks
+from sods_packages.imported.nix_Rex import nix_Rex
 from sods_packages.imported.nix_RichardSzalay_MockHttp import nix_RichardSzalay_MockHttp
 from sods_packages.imported.nix_Riok_Mapperly import nix_Riok_Mapperly
 from sods_packages.imported.nix_Role_Hooks import nix_Role_Hooks
@@ -10760,6 +10769,7 @@ from sods_packages.imported.nix_fortran_fpm import nix_fortran_fpm
 from sods_packages.imported.nix_fortran_language_server import nix_fortran_language_server
 from sods_packages.imported.nix_fortune_kind import nix_fortune_kind
 from sods_packages.imported.nix_fortune_mod import nix_fortune_mod
+from sods_packages.imported.nix_fortune_python import nix_fortune_python
 from sods_packages.imported.nix_foss_flame import nix_foss_flame
 from sods_packages.imported.nix_fossil import nix_fossil
 from sods_packages.imported.nix_fotema import nix_fotema
@@ -23822,12 +23832,34 @@ from sods_packages.imported.nix_retry import nix_retry
 from sods_packages.imported.nix_reuse import nix_reuse
 from sods_packages.imported.nix_revanced_cli import nix_revanced_cli
 from sods_packages.imported.nix_revanity_go import nix_revanity_go
+from sods_packages.imported.nix_revdiff import nix_revdiff
+from sods_packages.imported.nix_reveal_md import nix_reveal_md
+from sods_packages.imported.nix_reversal_icon_theme import nix_reversal_icon_theme
+from sods_packages.imported.nix_reviewdog import nix_reviewdog
+from sods_packages.imported.nix_revive import nix_revive
+from sods_packages.imported.nix_revolt_desktop import nix_revolt_desktop
+from sods_packages.imported.nix_revolver import nix_revolver
+from sods_packages.imported.nix_revpfw3 import nix_revpfw3
+from sods_packages.imported.nix_revup import nix_revup
+from sods_packages.imported.nix_rewaita import nix_rewaita
+from sods_packages.imported.nix_rewatch import nix_rewatch
+from sods_packages.imported.nix_rewritefs import nix_rewritefs
+from sods_packages.imported.nix_rewrk import nix_rewrk
+from sods_packages.imported.nix_rexi import nix_rexi
+from sods_packages.imported.nix_rfc import nix_rfc
+from sods_packages.imported.nix_rfc_bibtex import nix_rfc_bibtex
+from sods_packages.imported.nix_rfc_reader import nix_rfc_reader
 from sods_packages.imported.nix_rfc3339_validator import nix_rfc3339_validator
 from sods_packages.imported.nix_rfc3986 import nix_rfc3986
 from sods_packages.imported.nix_rfc3986_validator import nix_rfc3986_validator
 from sods_packages.imported.nix_rfc3987 import nix_rfc3987
 from sods_packages.imported.nix_rfc3987_syntax import nix_rfc3987_syntax
+from sods_packages.imported.nix_rfdump import nix_rfdump
 from sods_packages.imported.nix_rgbds import nix_rgbds
+from sods_packages.imported.nix_rgl import nix_rgl
+from sods_packages.imported.nix_rgp import nix_rgp
+from sods_packages.imported.nix_rgrc import nix_rgrc
+from sods_packages.imported.nix_rgx import nix_rgx
 from sods_packages.imported.nix_rhash import nix_rhash
 from sods_packages.imported.nix_rhino import nix_rhino
 from sods_packages.imported.nix_rhttp import nix_rhttp
@@ -25525,6 +25557,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ANSITerminal', nix_ANSITerminal),
   ('ANTs', nix_ANTs),
   ('ANTs-2.6.5', nix_ANTs_2_6_5),
+  ('AWS-Signature4', nix_AWS_Signature4),
   ('AWSSDK.Core', nix_AWSSDK_Core),
   ('AWSSDK.Core-3.7.300.11', nix_AWSSDK_Core_3_7_300_11),
   ('AWSSDK.IdentityManagement', nix_AWSSDK_IdentityManagement),
@@ -25995,6 +26028,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Clipper', nix_Clipper),
   ('Cloak', nix_Cloak),
   ('Clone', nix_Clone),
+  ('Clone-Choose', nix_Clone_Choose),
+  ('Clone-PP', nix_Clone_PP),
   ('ClosedXML', nix_ClosedXML),
   ('ClosedXML.Parser', nix_ClosedXML_Parser),
   ('CoCoL', nix_CoCoL),
@@ -26106,6 +26141,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Desktop.Robot', nix_Desktop_Robot),
   ('DesktopNotifications', nix_DesktopNotifications),
   ('DesktopNotifications.Windows', nix_DesktopNotifications_Windows),
+  ('Devel-Caller', nix_Devel_Caller),
   ('Devel-CheckBin', nix_Devel_CheckBin),
   ('Devel-CheckCompiler', nix_Devel_CheckCompiler),
   ('Devel-CheckLib', nix_Devel_CheckLib),
@@ -26283,6 +26319,7 @@ PACKAGES: Map[str, Package] = Map([
   ('File-Find-Object-Rule', nix_File_Find_Object_Rule),
   ('File-Find-Rule', nix_File_Find_Rule),
   ('File-HomeDir', nix_File_HomeDir),
+  ('File-LibMagic', nix_File_LibMagic),
   ('File-Listing', nix_File_Listing),
   ('File-Map', nix_File_Map),
   ('File-MimeInfo', nix_File_MimeInfo),
@@ -26522,6 +26559,7 @@ PACKAGES: Map[str, Package] = Map([
   ('HarfBuzzSharp.NativeAssets.macOS-8.3.1.1', nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_1),
   ('HarfBuzzSharp.NativeAssets.macOS-8.3.1.3', nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_3),
   ('HarfBuzzSharp.NativeAssets.macOS-8.3.1.5', nix_HarfBuzzSharp_NativeAssets_macOS_8_3_1_5),
+  ('Hash-Merge', nix_Hash_Merge),
   ('Hash-MoreUtils', nix_Hash_MoreUtils),
   ('Hash-MultiValue', nix_Hash_MultiValue),
   ('Hash-Ordered', nix_Hash_Ordered),
@@ -27889,7 +27927,9 @@ PACKAGES: Map[str, Package] = Map([
   ('Net-Netmask', nix_Net_Netmask),
   ('Net-OpenID-Common', nix_Net_OpenID_Common),
   ('Net-OpenID-Consumer', nix_Net_OpenID_Consumer),
+  ('Net-OpenSSH', nix_Net_OpenSSH),
   ('Net-Ping', nix_Net_Ping),
+  ('Net-SFTP-Foreign', nix_Net_SFTP_Foreign),
   ('Net-SNMP', nix_Net_SNMP),
   ('Net-SSLeay', nix_Net_SSLeay),
   ('Net-Server', nix_Net_Server),
@@ -28265,6 +28305,7 @@ PACKAGES: Map[str, Package] = Map([
   ('RestSharp', nix_RestSharp),
   ('RestSharp.Serializers.SystemTextJson', nix_RestSharp_Serializers_SystemTextJson),
   ('ReusableTasks', nix_ReusableTasks),
+  ('Rex', nix_Rex),
   ('RichardSzalay.MockHttp', nix_RichardSzalay_MockHttp),
   ('Riok.Mapperly', nix_Riok_Mapperly),
   ('Role-Hooks', nix_Role_Hooks),
@@ -36228,6 +36269,7 @@ PACKAGES: Map[str, Package] = Map([
   ('fortran-language-server', nix_fortran_language_server),
   ('fortune-kind', nix_fortune_kind),
   ('fortune-mod', nix_fortune_mod),
+  ('fortune-python', nix_fortune_python),
   ('foss-flame', nix_foss_flame),
   ('fossil', nix_fossil),
   ('fotema', nix_fotema),
@@ -49290,12 +49332,34 @@ PACKAGES: Map[str, Package] = Map([
   ('reuse', nix_reuse),
   ('revanced-cli', nix_revanced_cli),
   ('revanity-go', nix_revanity_go),
+  ('revdiff', nix_revdiff),
+  ('reveal-md', nix_reveal_md),
+  ('reversal-icon-theme', nix_reversal_icon_theme),
+  ('reviewdog', nix_reviewdog),
+  ('revive', nix_revive),
+  ('revolt-desktop', nix_revolt_desktop),
+  ('revolver', nix_revolver),
+  ('revpfw3', nix_revpfw3),
+  ('revup', nix_revup),
+  ('rewaita', nix_rewaita),
+  ('rewatch', nix_rewatch),
+  ('rewritefs', nix_rewritefs),
+  ('rewrk', nix_rewrk),
+  ('rexi', nix_rexi),
+  ('rfc', nix_rfc),
+  ('rfc-bibtex', nix_rfc_bibtex),
+  ('rfc-reader', nix_rfc_reader),
   ('rfc3339-validator', nix_rfc3339_validator),
   ('rfc3986', nix_rfc3986),
   ('rfc3986-validator', nix_rfc3986_validator),
   ('rfc3987', nix_rfc3987),
   ('rfc3987-syntax', nix_rfc3987_syntax),
+  ('rfdump', nix_rfdump),
   ('rgbds', nix_rgbds),
+  ('rgl', nix_rgl),
+  ('rgp', nix_rgp),
+  ('rgrc', nix_rgrc),
+  ('rgx', nix_rgx),
   ('rhash', nix_rhash),
   ('rhino', nix_rhino),
   ('rhttp', nix_rhttp),
