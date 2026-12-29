@@ -146596,6 +146596,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rfdump"
   },
+  "rfkill-udev": {
+    "attr": "rfkill_udev",
+    "module": "nix_rfkill_udev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rfkill_udev"
+  },
   "rgbds": {
     "attr": "rgbds",
     "module": "nix_rgbds",

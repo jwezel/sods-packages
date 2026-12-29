@@ -23874,6 +23874,7 @@ from sods_packages.imported.nix_rfc3986_validator import nix_rfc3986_validator
 from sods_packages.imported.nix_rfc3987 import nix_rfc3987
 from sods_packages.imported.nix_rfc3987_syntax import nix_rfc3987_syntax
 from sods_packages.imported.nix_rfdump import nix_rfdump
+from sods_packages.imported.nix_rfkill_udev import nix_rfkill_udev
 from sods_packages.imported.nix_rgbds import nix_rgbds
 from sods_packages.imported.nix_rgl import nix_rgl
 from sods_packages.imported.nix_rgp import nix_rgp
@@ -49499,6 +49500,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rfc3987', nix_rfc3987),
   ('rfc3987-syntax', nix_rfc3987_syntax),
   ('rfdump', nix_rfdump),
+  ('rfkill-udev', nix_rfkill_udev),
   ('rgbds', nix_rgbds),
   ('rgl', nix_rgl),
   ('rgp', nix_rgp),
