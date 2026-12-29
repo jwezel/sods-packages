@@ -238,6 +238,76 @@ from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common_2_10_0 import nix_
 from sods_packages.imported.nix_System_Security_Principal_Windows_4_7_0 import nix_System_Security_Principal_Windows_4_7_0
 from sods_packages.imported.nix_runtime_native_System_4_3_0 import nix_runtime_native_System_4_3_0
 from sods_packages.imported.nix_System_Text_Encoding_Extensions_4_0_11 import nix_System_Text_Encoding_Extensions_4_0_11
+from sods_packages.imported.nix_Microsoft_Net_Compilers_Toolset import nix_Microsoft_Net_Compilers_Toolset
+from sods_packages.imported.nix_System_Security_Cryptography_Primitives import nix_System_Security_Cryptography_Primitives
+from sods_packages.imported.nix_System_Security_Cryptography_Encoding import nix_System_Security_Cryptography_Encoding
+from sods_packages.imported.nix_System_Text_Encoding_CodePages import nix_System_Text_Encoding_CodePages
+from sods_packages.imported.nix_System_Runtime_Numerics import nix_System_Runtime_Numerics
+from sods_packages.imported.nix_Microsoft_Build_Utilities_Core import nix_Microsoft_Build_Utilities_Core
+from sods_packages.imported.nix_Iced import nix_Iced
+from sods_packages.imported.nix_System_Collections_Immutable import nix_System_Collections_Immutable
+from sods_packages.imported.nix_NuGet_Common import nix_NuGet_Common
+from sods_packages.imported.nix_NETStandard_Library import nix_NETStandard_Library
+from sods_packages.imported.nix_System_IO_Compression_ZipFile import nix_System_IO_Compression_ZipFile
+from sods_packages.imported.nix_System_Diagnostics_Tools import nix_System_Diagnostics_Tools
+from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies import nix_Microsoft_NETFramework_ReferenceAssemblies
+from sods_packages.imported.nix_System_Security_AccessControl import nix_System_Security_AccessControl
+from sods_packages.imported.nix_NuGet_Packaging import nix_NuGet_Packaging
+from sods_packages.imported.nix_System_Net_Http import nix_System_Net_Http
+from sods_packages.imported.nix_xunit_extensibility_execution import nix_xunit_extensibility_execution
+from sods_packages.imported.nix_System_Reflection_Metadata import nix_System_Reflection_Metadata
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_Analyzers import nix_Microsoft_CodeAnalysis_Analyzers
+from sods_packages.imported.nix_System_Security_Cryptography_X509Certificates import nix_System_Security_Cryptography_X509Certificates
+from sods_packages.imported.nix_System_Security_Permissions import nix_System_Security_Permissions
+from sods_packages.imported.nix_System_Threading_Tasks_Extensions import nix_System_Threading_Tasks_Extensions
+from sods_packages.imported.nix_System_Runtime_CompilerServices_Unsafe import nix_System_Runtime_CompilerServices_Unsafe
+from sods_packages.imported.nix_Microsoft_SourceLink_GitHub import nix_Microsoft_SourceLink_GitHub
+from sods_packages.imported.nix_xunit_runner_visualstudio import nix_xunit_runner_visualstudio
+from sods_packages.imported.nix_System_Security_Principal_Windows import nix_System_Security_Principal_Windows
+from sods_packages.imported.nix_Microsoft_Build_Tasks_Git import nix_Microsoft_Build_Tasks_Git
+from sods_packages.imported.nix_System_Buffers import nix_System_Buffers
+from sods_packages.imported.nix_runtime_native_System_IO_Compression import nix_runtime_native_System_IO_Compression
+from sods_packages.imported.nix_System_Text_Json import nix_System_Text_Json
+from sods_packages.imported.nix_System_Diagnostics_DiagnosticSource import nix_System_Diagnostics_DiagnosticSource
+from sods_packages.imported.nix_Microsoft_Build_Framework import nix_Microsoft_Build_Framework
+from sods_packages.imported.nix_System_IO_Compression import nix_System_IO_Compression
+from sods_packages.imported.nix_System_Numerics_Vectors import nix_System_Numerics_Vectors
+from sods_packages.imported.nix_System_Net_Primitives import nix_System_Net_Primitives
+from sods_packages.imported.nix_NuGet_Resolver import nix_NuGet_Resolver
+from sods_packages.imported.nix_Microsoft_CodeCoverage import nix_Microsoft_CodeCoverage
+from sods_packages.imported.nix_System_Net_Sockets import nix_System_Net_Sockets
+from sods_packages.imported.nix_System_Threading_Tasks_Dataflow import nix_System_Threading_Tasks_Dataflow
+from sods_packages.imported.nix_System_Text_Encodings_Web import nix_System_Text_Encodings_Web
+from sods_packages.imported.nix_dotnet_sdk import nix_dotnet_sdk
+from sods_packages.imported.nix_Newtonsoft_Json import nix_Newtonsoft_Json
+from sods_packages.imported.nix_xunit import nix_xunit
+from sods_packages.imported.nix_System_Configuration_ConfigurationManager import nix_System_Configuration_ConfigurationManager
+from sods_packages.imported.nix_Microsoft_Bcl_AsyncInterfaces import nix_Microsoft_Bcl_AsyncInterfaces
+from sods_packages.imported.nix_System_Resources_Extensions import nix_System_Resources_Extensions
+from sods_packages.imported.nix_System_Reflection_Emit import nix_System_Reflection_Emit
+from sods_packages.imported.nix_System_Memory import nix_System_Memory
+from sods_packages.imported.nix_System_Xml_XDocument import nix_System_Xml_XDocument
+from sods_packages.imported.nix_CommandLineParser import nix_CommandLineParser
+from sods_packages.imported.nix_xunit_analyzers import nix_xunit_analyzers
+from sods_packages.imported.nix_System_Security_Cryptography_Algorithms import nix_System_Security_Cryptography_Algorithms
+from sods_packages.imported.nix_NuGet_Protocol import nix_NuGet_Protocol
+from sods_packages.imported.nix_NuGet_Frameworks import nix_NuGet_Frameworks
+from sods_packages.imported.nix_System_Globalization_Calendars import nix_System_Globalization_Calendars
+from sods_packages.imported.nix_xunit_runner_console import nix_xunit_runner_console
+from sods_packages.imported.nix_Microsoft_DotNet_PlatformAbstractions import nix_Microsoft_DotNet_PlatformAbstractions
+from sods_packages.imported.nix_Microsoft_SourceLink_Common import nix_Microsoft_SourceLink_Common
+from sods_packages.imported.nix_Microsoft_Build import nix_Microsoft_Build
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_CSharp import nix_Microsoft_CodeAnalysis_CSharp
+from sods_packages.imported.nix_System_Dynamic_Runtime import nix_System_Dynamic_Runtime
+from sods_packages.imported.nix_NuGet_Versioning import nix_NuGet_Versioning
+from sods_packages.imported.nix_Microsoft_Diagnostics_Tracing_TraceEvent import nix_Microsoft_Diagnostics_Tracing_TraceEvent
+from sods_packages.imported.nix_System_Management import nix_System_Management
+from sods_packages.imported.nix_System_Linq_Expressions import nix_System_Linq_Expressions
+from sods_packages.imported.nix_Microsoft_Win32_Registry import nix_Microsoft_Win32_Registry
+from sods_packages.imported.nix_System_Xml_XPath import nix_System_Xml_XPath
+from sods_packages.imported.nix_NuGet_Configuration import nix_NuGet_Configuration
+from sods_packages.imported.nix_Microsoft_NET_Test_Sdk import nix_Microsoft_NET_Test_Sdk
+from sods_packages.imported.nix_Microsoft_CodeAnalysis_Common import nix_Microsoft_CodeAnalysis_Common
 
 nix_msbuild = package(
   name='msbuild',
@@ -484,6 +554,76 @@ nix_msbuild = package(
     nix_System_Security_Principal_Windows_4_7_0,
     nix_runtime_native_System_4_3_0,
     nix_System_Text_Encoding_Extensions_4_0_11,
+    nix_Microsoft_Net_Compilers_Toolset,
+    nix_System_Security_Cryptography_Primitives,
+    nix_System_Security_Cryptography_Encoding,
+    nix_System_Text_Encoding_CodePages,
+    nix_System_Runtime_Numerics,
+    nix_Microsoft_Build_Utilities_Core,
+    nix_Iced,
+    nix_System_Collections_Immutable,
+    nix_NuGet_Common,
+    nix_NETStandard_Library,
+    nix_System_IO_Compression_ZipFile,
+    nix_System_Diagnostics_Tools,
+    nix_Microsoft_NETFramework_ReferenceAssemblies,
+    nix_System_Security_AccessControl,
+    nix_NuGet_Packaging,
+    nix_System_Net_Http,
+    nix_xunit_extensibility_execution,
+    nix_System_Reflection_Metadata,
+    nix_Microsoft_CodeAnalysis_Analyzers,
+    nix_System_Security_Cryptography_X509Certificates,
+    nix_System_Security_Permissions,
+    nix_System_Threading_Tasks_Extensions,
+    nix_System_Runtime_CompilerServices_Unsafe,
+    nix_Microsoft_SourceLink_GitHub,
+    nix_xunit_runner_visualstudio,
+    nix_System_Security_Principal_Windows,
+    nix_Microsoft_Build_Tasks_Git,
+    nix_System_Buffers,
+    nix_runtime_native_System_IO_Compression,
+    nix_System_Text_Json,
+    nix_System_Diagnostics_DiagnosticSource,
+    nix_Microsoft_Build_Framework,
+    nix_System_IO_Compression,
+    nix_System_Numerics_Vectors,
+    nix_System_Net_Primitives,
+    nix_NuGet_Resolver,
+    nix_Microsoft_CodeCoverage,
+    nix_System_Net_Sockets,
+    nix_System_Threading_Tasks_Dataflow,
+    nix_System_Text_Encodings_Web,
+    nix_dotnet_sdk,
+    nix_Newtonsoft_Json,
+    nix_xunit,
+    nix_System_Configuration_ConfigurationManager,
+    nix_Microsoft_Bcl_AsyncInterfaces,
+    nix_System_Resources_Extensions,
+    nix_System_Reflection_Emit,
+    nix_System_Memory,
+    nix_System_Xml_XDocument,
+    nix_CommandLineParser,
+    nix_xunit_analyzers,
+    nix_System_Security_Cryptography_Algorithms,
+    nix_NuGet_Protocol,
+    nix_NuGet_Frameworks,
+    nix_System_Globalization_Calendars,
+    nix_xunit_runner_console,
+    nix_Microsoft_DotNet_PlatformAbstractions,
+    nix_Microsoft_SourceLink_Common,
+    nix_Microsoft_Build,
+    nix_Microsoft_CodeAnalysis_CSharp,
+    nix_System_Dynamic_Runtime,
+    nix_NuGet_Versioning,
+    nix_Microsoft_Diagnostics_Tracing_TraceEvent,
+    nix_System_Management,
+    nix_System_Linq_Expressions,
+    nix_Microsoft_Win32_Registry,
+    nix_System_Xml_XPath,
+    nix_NuGet_Configuration,
+    nix_Microsoft_NET_Test_Sdk,
+    nix_Microsoft_CodeAnalysis_Common,
   ),
   impure_host_toolchain=True,
   synopsis='Mono version of Microsoft Build Engine, the build platform for .NET, and Visual Studio',

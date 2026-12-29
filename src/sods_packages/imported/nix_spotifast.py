@@ -8,9 +8,11 @@ from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_libcap import nix_libcap
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_pipewire import nix_pipewire
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
 
 nix_spotifast = package(
@@ -29,9 +31,11 @@ nix_spotifast = package(
     nix_libx11,
     nix_libglvnd,
     nix_dbus,
+    nix_libcap,
     nix_rustc,
     nix_pipewire,
     nix_alsa_lib,
+    nix_xorgproto,
     nix_cargo_1_99_1,
   ),
   impure_host_toolchain=True,

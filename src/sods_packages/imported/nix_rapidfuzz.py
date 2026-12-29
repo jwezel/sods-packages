@@ -11,6 +11,21 @@ from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_scikit_build_core import nix_scikit_build_core
 from sods_packages.imported.nix_taskflow import nix_taskflow
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_rapidfuzz = package(
   name='rapidfuzz',
@@ -32,6 +47,21 @@ nix_rapidfuzz = package(
     nix_scikit_build_core,
     nix_taskflow,
     nix_python3,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_six,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
+    nix_pathspec,
+    nix_pytz,
+    nix_numpy,
+    nix_tzdata,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Rapid fuzzy string matching',

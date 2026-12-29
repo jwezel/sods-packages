@@ -163961,6 +163961,9 @@
     "variable": "nix_soundfont_arachno"
   },
   "soundfont-generaluser-gs": {
+    "aliases": [
+      "soundfont-generaluser"
+    ],
     "attr": "soundfont-generaluser-gs",
     "module": "nix_soundfont_generaluser_gs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -164267,6 +164270,9 @@
     "variable": "nix_spaghettikart"
   },
   "spago-legacy": {
+    "aliases": [
+      "spago"
+    ],
     "attr": "spago-legacy",
     "module": "nix_spago_legacy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -165086,6 +165092,9 @@
     "variable": "nix_splat"
   },
   "splayer-next": {
+    "aliases": [
+      "splayer"
+    ],
     "attr": "splayer-next",
     "module": "nix_splayer_next",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -165169,6 +165178,21 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_spoof_mac"
   },
+  "spoofer": {
+    "aliases": [
+      "spoofer-gui"
+    ],
+    "attr": "spoofer",
+    "module": "nix_spoofer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spoofer"
+  },
+  "spooftooph": {
+    "attr": "spooftooph",
+    "module": "nix_spooftooph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spooftooph"
+  },
   "spool": {
     "attr": "dependency:/nix/store/vaq10anybvl32h4nd788z8g2qcdllq3k-spool-0.1.drv",
     "module": "nix_spool",
@@ -165176,16 +165200,118 @@
     "variable": "nix_spool"
   },
   "spooles": {
-    "attr": "dependency:/nix/store/8q596d00rkp2xa66d9xfp1q5ncxqzw1s-spooles-2.2.drv",
+    "attr": "spooles",
     "module": "nix_spooles",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_spooles"
   },
+  "spoolman": {
+    "attr": "spoolman",
+    "module": "nix_spoolman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spoolman"
+  },
+  "sportstracker": {
+    "attr": "sportstracker",
+    "module": "nix_sportstracker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sportstracker"
+  },
+  "spot": {
+    "attr": "spot",
+    "module": "nix_spot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spot"
+  },
+  "spotatui": {
+    "attr": "spotatui",
+    "module": "nix_spotatui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotatui"
+  },
+  "spotdl": {
+    "attr": "spotdl",
+    "module": "nix_spotdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotdl"
+  },
   "spotifast": {
-    "attr": "fastpotify",
+    "attr": "spotifast",
     "module": "nix_spotifast",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_spotifast"
+  },
+  "spotiflac": {
+    "attr": "spotiflac",
+    "module": "nix_spotiflac",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotiflac"
+  },
+  "spotify": {
+    "attr": "spotify",
+    "module": "nix_spotify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotify"
+  },
+  "spotify-cli-linux": {
+    "attr": "spotify-cli-linux",
+    "module": "nix_spotify_cli_linux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotify_cli_linux"
+  },
+  "spotify-player": {
+    "attr": "spotify-player",
+    "module": "nix_spotify_player",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotify_player"
+  },
+  "spotify-qt": {
+    "attr": "spotify-qt",
+    "module": "nix_spotify_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotify_qt"
+  },
+  "spotify-tray": {
+    "attr": "spotify-tray",
+    "module": "nix_spotify_tray",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotify_tray"
+  },
+  "spotifycli": {
+    "attr": "spotifycli",
+    "module": "nix_spotifycli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotifycli"
+  },
+  "spotifyd": {
+    "attr": "spotifyd",
+    "module": "nix_spotifyd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotifyd"
+  },
+  "spotifywm": {
+    "attr": "spotifywm",
+    "module": "nix_spotifywm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotifywm"
+  },
+  "spotlight-downloader": {
+    "attr": "spotlight-downloader",
+    "module": "nix_spotlight_downloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotlight_downloader"
+  },
+  "spotube": {
+    "attr": "spotube",
+    "module": "nix_spotube",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spotube"
+  },
+  "spr": {
+    "attr": "spr",
+    "module": "nix_spr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spr"
   },
   "spral": {
     "attr": "dependency:/nix/store/g7hk6r760ibx7vax6c6zphb9xj5l8war-spral-2025.09.18.drv",

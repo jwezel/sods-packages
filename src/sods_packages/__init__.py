@@ -26912,9 +26912,28 @@ from sods_packages.imported.nix_sploitscan import nix_sploitscan
 from sods_packages.imported.nix_splot import nix_splot
 from sods_packages.imported.nix_spnavcfg import nix_spnavcfg
 from sods_packages.imported.nix_spoof_mac import nix_spoof_mac
+from sods_packages.imported.nix_spoofer import nix_spoofer
+from sods_packages.imported.nix_spooftooph import nix_spooftooph
 from sods_packages.imported.nix_spool import nix_spool
 from sods_packages.imported.nix_spooles import nix_spooles
+from sods_packages.imported.nix_spoolman import nix_spoolman
+from sods_packages.imported.nix_sportstracker import nix_sportstracker
+from sods_packages.imported.nix_spot import nix_spot
+from sods_packages.imported.nix_spotatui import nix_spotatui
+from sods_packages.imported.nix_spotdl import nix_spotdl
 from sods_packages.imported.nix_spotifast import nix_spotifast
+from sods_packages.imported.nix_spotiflac import nix_spotiflac
+from sods_packages.imported.nix_spotify import nix_spotify
+from sods_packages.imported.nix_spotify_cli_linux import nix_spotify_cli_linux
+from sods_packages.imported.nix_spotify_player import nix_spotify_player
+from sods_packages.imported.nix_spotify_qt import nix_spotify_qt
+from sods_packages.imported.nix_spotify_tray import nix_spotify_tray
+from sods_packages.imported.nix_spotifycli import nix_spotifycli
+from sods_packages.imported.nix_spotifyd import nix_spotifyd
+from sods_packages.imported.nix_spotifywm import nix_spotifywm
+from sods_packages.imported.nix_spotlight_downloader import nix_spotlight_downloader
+from sods_packages.imported.nix_spotube import nix_spotube
+from sods_packages.imported.nix_spr import nix_spr
 from sods_packages.imported.nix_spral import nix_spral
 from sods_packages.imported.nix_sql_exporter import nix_sql_exporter
 from sods_packages.imported.nix_sqlalchemy import nix_sqlalchemy
@@ -54977,9 +54996,28 @@ PACKAGES: Map[str, Package] = Map([
   ('splot', nix_splot),
   ('spnavcfg', nix_spnavcfg),
   ('spoof-mac', nix_spoof_mac),
+  ('spoofer', nix_spoofer),
+  ('spooftooph', nix_spooftooph),
   ('spool', nix_spool),
   ('spooles', nix_spooles),
+  ('spoolman', nix_spoolman),
+  ('sportstracker', nix_sportstracker),
+  ('spot', nix_spot),
+  ('spotatui', nix_spotatui),
+  ('spotdl', nix_spotdl),
   ('spotifast', nix_spotifast),
+  ('spotiflac', nix_spotiflac),
+  ('spotify', nix_spotify),
+  ('spotify-cli-linux', nix_spotify_cli_linux),
+  ('spotify-player', nix_spotify_player),
+  ('spotify-qt', nix_spotify_qt),
+  ('spotify-tray', nix_spotify_tray),
+  ('spotifycli', nix_spotifycli),
+  ('spotifyd', nix_spotifyd),
+  ('spotifywm', nix_spotifywm),
+  ('spotlight-downloader', nix_spotlight_downloader),
+  ('spotube', nix_spotube),
+  ('spr', nix_spr),
   ('spral', nix_spral),
   ('sql_exporter', nix_sql_exporter),
   ('sqlalchemy', nix_sqlalchemy),

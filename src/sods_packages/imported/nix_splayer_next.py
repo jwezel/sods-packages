@@ -4,6 +4,18 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_aws_lc import nix_aws_lc
+from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_pnpm import nix_pnpm
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_pipewire import nix_pipewire
+from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_nodejs import nix_nodejs
 
 nix_splayer_next = package(
   name='splayer-next',
@@ -18,6 +30,20 @@ nix_splayer_next = package(
     directory=True,
   ),
   build_system=cargo_build_system,
+  inputs=(
+    nix_aws_lc,
+    nix_libpulseaudio,
+    nix_dbus,
+    nix_libcap,
+    nix_rustc,
+    nix_pnpm,
+    nix_openssl,
+    nix_pipewire,
+    nix_alsa_lib,
+    nix_python3,
+    nix_cargo,
+    nix_nodejs,
+  ),
   impure_host_toolchain=True,
   synopsis='Cross-platform desktop music player with rich lyric support and wide audio format compatibility',
   home_page='https://github.com/SPlayer-Dev/SPlayer-Next',

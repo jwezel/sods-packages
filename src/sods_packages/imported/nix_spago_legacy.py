@@ -209,6 +209,12 @@ from sods_packages.imported.nix_foldl import nix_foldl
 from sods_packages.imported.nix_safe import nix_safe
 from sods_packages.imported.nix_easy_file import nix_easy_file
 from sods_packages.imported.nix_fgl import nix_fgl
+from sods_packages.imported.nix_conduit import nix_conduit
+from sods_packages.imported.nix_either import nix_either
+from sods_packages.imported.nix_say import nix_say
+from sods_packages.imported.nix_libyaml import nix_libyaml
+from sods_packages.imported.nix_half import nix_half
+from sods_packages.imported.nix_cereal import nix_cereal
 
 nix_spago_legacy = package(
   name='spago-legacy',
@@ -431,6 +437,12 @@ nix_spago_legacy = package(
     nix_safe,
     nix_easy_file,
     nix_fgl,
+    nix_conduit,
+    nix_either,
+    nix_say,
+    nix_libyaml,
+    nix_half,
+    nix_cereal,
   ),
   impure_host_toolchain=True,
   synopsis='',
