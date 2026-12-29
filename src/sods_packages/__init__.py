@@ -24403,9 +24403,28 @@ from sods_packages.imported.nix_ruby import nix_ruby
 from sods_packages.imported.nix_ruby_csv import nix_ruby_csv
 from sods_packages.imported.nix_ruby_lsp import nix_ruby_lsp
 from sods_packages.imported.nix_ruby_matrix import nix_ruby_matrix
+from sods_packages.imported.nix_ruby_mine import nix_ruby_mine
 from sods_packages.imported.nix_ruby_progressbar import nix_ruby_progressbar
+from sods_packages.imported.nix_rubyfmt import nix_rubyfmt
+from sods_packages.imported.nix_rubyripper import nix_rubyripper
+from sods_packages.imported.nix_rucio import nix_rucio
+from sods_packages.imported.nix_rucola import nix_rucola
+from sods_packages.imported.nix_rucredstash import nix_rucredstash
 from sods_packages.imported.nix_ruff import nix_ruff
+from sods_packages.imported.nix_ruffle import nix_ruffle
+from sods_packages.imported.nix_rufin import nix_rufin
+from sods_packages.imported.nix_rufo import nix_rufo
+from sods_packages.imported.nix_ruler import nix_ruler
+from sods_packages.imported.nix_rumdl import nix_rumdl
+from sods_packages.imported.nix_rumno import nix_rumno
+from sods_packages.imported.nix_rumqttd import nix_rumqttd
+from sods_packages.imported.nix_run import nix_run
+from sods_packages.imported.nix_run0_sudo_shim import nix_run0_sudo_shim
+from sods_packages.imported.nix_runapp import nix_runapp
 from sods_packages.imported.nix_runc import nix_runc
+from sods_packages.imported.nix_rund import nix_rund
+from sods_packages.imported.nix_rundeck import nix_rundeck
+from sods_packages.imported.nix_rundeck_cli import nix_rundeck_cli
 from sods_packages.imported.nix_runs import nix_runs
 from sods_packages.imported.nix_runtime_any_System_Collections import nix_runtime_any_System_Collections
 from sods_packages.imported.nix_runtime_any_System_Diagnostics_Tools import nix_runtime_any_System_Diagnostics_Tools
@@ -50387,9 +50406,28 @@ PACKAGES: Map[str, Package] = Map([
   ('ruby-csv', nix_ruby_csv),
   ('ruby-lsp', nix_ruby_lsp),
   ('ruby-matrix', nix_ruby_matrix),
+  ('ruby-mine', nix_ruby_mine),
   ('ruby-progressbar', nix_ruby_progressbar),
+  ('rubyfmt', nix_rubyfmt),
+  ('rubyripper', nix_rubyripper),
+  ('rucio', nix_rucio),
+  ('rucola', nix_rucola),
+  ('rucredstash', nix_rucredstash),
   ('ruff', nix_ruff),
+  ('ruffle', nix_ruffle),
+  ('rufin', nix_rufin),
+  ('rufo', nix_rufo),
+  ('ruler', nix_ruler),
+  ('rumdl', nix_rumdl),
+  ('rumno', nix_rumno),
+  ('rumqttd', nix_rumqttd),
+  ('run', nix_run),
+  ('run0-sudo-shim', nix_run0_sudo_shim),
+  ('runapp', nix_runapp),
   ('runc', nix_runc),
+  ('rund', nix_rund),
+  ('rundeck', nix_rundeck),
+  ('rundeck-cli', nix_rundeck_cli),
   ('runs', nix_runs),
   ('runtime.any.System.Collections', nix_runtime_any_System_Collections),
   ('runtime.any.System.Diagnostics.Tools', nix_runtime_any_System_Diagnostics_Tools),

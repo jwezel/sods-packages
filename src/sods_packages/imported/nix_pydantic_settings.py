@@ -8,6 +8,18 @@ from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
 from sods_packages.imported.nix_pydantic import nix_pydantic
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_pydantic_settings = package(
   name='pydantic-settings',
@@ -26,6 +38,18 @@ nix_pydantic_settings = package(
     nix_pydantic,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_typing_extensions,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_tomlkit,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Settings management using pydantic',

@@ -11,6 +11,14 @@ from sods_packages.imported.nix_pytest_xdist import nix_pytest_xdist
 from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_sqlalchemy = package(
   name='sqlalchemy',
@@ -32,6 +40,14 @@ nix_sqlalchemy = package(
     nix_cython,
     nix_mock,
     nix_python3,
+    nix_packaging,
+    nix_execnet,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Python SQL toolkit and Object Relational Mapper',

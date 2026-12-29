@@ -24,6 +24,43 @@ from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pyu2f import nix_pyu2f
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_types_toml import nix_types_toml
+from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_types_pyyaml import nix_types_pyyaml
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_blinker import nix_blinker
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
 
 nix_google_auth = package(
   name='google-auth',
@@ -58,6 +95,43 @@ nix_google_auth = package(
     nix_requests,
     nix_python3,
     nix_pyu2f,
+    nix_frozenlist,
+    nix_pyasn1,
+    nix_six,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_multidict,
+    nix_types_toml,
+    nix_werkzeug,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_types_pyyaml,
+    nix_brotli,
+    nix_propcache,
+    nix_blinker,
+    nix_click,
+    nix_pycares,
+    nix_markupsafe,
+    nix_pyyaml,
+    nix_installer,
+    nix_aiosignal,
+    nix_jinja2,
+    nix_aiohappyeyeballs,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_aiodns,
+    nix_yarl,
+    nix_pytest,
+    nix_certifi,
+    nix_pycparser,
+    nix_itsdangerous,
   ),
   impure_host_toolchain=True,
   synopsis='Google Auth Python Library',

@@ -8,6 +8,8 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_wheel import nix_wheel
 from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_cython_test_exception_raiser = package(
   name='cython-test-exception-raiser',
@@ -26,6 +28,8 @@ nix_cython_test_exception_raiser = package(
     nix_wheel,
     nix_cython,
     nix_python3,
+    nix_packaging,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Testing only. A cython simple extension which is used as helper for twisted/twisted Failure tests',

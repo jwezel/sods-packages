@@ -149837,6 +149837,11 @@
     "variable": "nix_rubocop_ast"
   },
   "ruby": {
+    "aliases": [
+      "ruby_3_4",
+      "ruby_3_5",
+      "ruby_4_0"
+    ],
     "attr": "ruby",
     "module": "nix_ruby",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -149860,23 +149865,137 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ruby_matrix"
   },
+  "ruby-mine": {
+    "attr": "ruby-mine",
+    "module": "nix_ruby_mine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ruby_mine"
+  },
   "ruby-progressbar": {
     "attr": "dependency:/nix/store/lcrx3r20r7m8d3kmkf6k7chbdxls65ka-ruby3.4-ruby-progressbar-1.13.0.drv",
     "module": "nix_ruby_progressbar",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ruby_progressbar"
   },
+  "rubyfmt": {
+    "attr": "rubyfmt",
+    "module": "nix_rubyfmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rubyfmt"
+  },
+  "rubyripper": {
+    "attr": "rubyripper",
+    "module": "nix_rubyripper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rubyripper"
+  },
+  "rucio": {
+    "attr": "rucio",
+    "module": "nix_rucio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rucio"
+  },
+  "rucola": {
+    "attr": "rucola",
+    "module": "nix_rucola",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rucola"
+  },
+  "rucredstash": {
+    "attr": "rucredstash",
+    "module": "nix_rucredstash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rucredstash"
+  },
   "ruff": {
-    "attr": "dependency:/nix/store/94r8dx53dhy3xilq5z2f9m2xhgwspchk-python3.14-ruff-0.17.4.drv",
+    "attr": "ruff",
     "module": "nix_ruff",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ruff"
   },
+  "ruffle": {
+    "attr": "ruffle",
+    "module": "nix_ruffle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ruffle"
+  },
+  "rufin": {
+    "attr": "rufin",
+    "module": "nix_rufin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rufin"
+  },
+  "rufo": {
+    "attr": "rufo",
+    "module": "nix_rufo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rufo"
+  },
+  "ruler": {
+    "attr": "ruler",
+    "module": "nix_ruler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ruler"
+  },
+  "rumdl": {
+    "attr": "rumdl",
+    "module": "nix_rumdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rumdl"
+  },
+  "rumno": {
+    "attr": "rumno",
+    "module": "nix_rumno",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rumno"
+  },
+  "rumqttd": {
+    "attr": "rumqttd",
+    "module": "nix_rumqttd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rumqttd"
+  },
+  "run": {
+    "attr": "run",
+    "module": "nix_run",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_run"
+  },
+  "run0-sudo-shim": {
+    "attr": "run0-sudo-shim",
+    "module": "nix_run0_sudo_shim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_run0_sudo_shim"
+  },
+  "runapp": {
+    "attr": "runapp",
+    "module": "nix_runapp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runapp"
+  },
   "runc": {
-    "attr": "dependency:/nix/store/2nj83v3h00m5psp8srm55ybs6c72b9v6-runc-1.6.0.drv",
+    "attr": "runc",
     "module": "nix_runc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_runc"
+  },
+  "rund": {
+    "attr": "rund",
+    "module": "nix_rund",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rund"
+  },
+  "rundeck": {
+    "attr": "rundeck",
+    "module": "nix_rundeck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rundeck"
+  },
+  "rundeck-cli": {
+    "attr": "rundeck-cli",
+    "module": "nix_rundeck_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rundeck_cli"
   },
   "runs": {
     "attr": "dependency:/nix/store/izdsdyf6bkxi3nlcbr32dkffd0fh4aj0-python3.14-runs-1.2.2.drv",

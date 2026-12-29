@@ -7,6 +7,12 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_werkzeug import nix_werkzeug
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_pytest_localserver = package(
   name='pytest-localserver',
@@ -23,6 +29,12 @@ nix_pytest_localserver = package(
     nix_werkzeug,
     nix_setuptools_scm,
     nix_python3,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_setuptools,
+    nix_wheel,
+    nix_markupsafe,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Plugin for the pytest testing framework to test server connections locally',

@@ -17,6 +17,15 @@ from sods_packages.imported.nix_voms import nix_voms
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_isa_l import nix_isa_l
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_xrootd = package(
   name='xrootd',
@@ -47,6 +56,15 @@ nix_xrootd = package(
     nix_openssl,
     nix_isa_l,
     nix_libxml2_2_15_4,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_cmake,
+    nix_nghttp3,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='High performance, scalable fault tolerant data access',

@@ -29,6 +29,26 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_appdirs import nix_appdirs
 from sods_packages.imported.nix_zope_interface import nix_zope_interface
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_hyperframe import nix_hyperframe
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_hpack import nix_hpack
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_twisted = package(
   name='twisted',
@@ -68,6 +88,26 @@ nix_twisted = package(
     nix_appdirs,
     nix_zope_interface,
     nix_hatchling,
+    nix_pyasn1,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_anyio,
+    nix_h11,
+    nix_pluggy,
+    nix_httpcore,
+    nix_hyperframe,
+    nix_nss_cacert,
+    nix_editables,
+    nix_wheel,
+    nix_hpack,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_cffi,
+    nix_pyasn1_modules,
+    nix_tomlkit,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Asynchronous networking framework written in Python',

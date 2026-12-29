@@ -10,6 +10,11 @@ from sods_packages.imported.nix_gsoap import nix_gsoap
 from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_voms = package(
   name='voms',
@@ -31,6 +36,11 @@ nix_voms = package(
     flex,
     bison,
     nix_openssl,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='C/C++ VOMS server, client and APIs v2.x',

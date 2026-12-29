@@ -12,6 +12,10 @@ from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_protobuf import nix_protobuf
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 
 nix_grpcio = package(
   name='grpcio',
@@ -33,6 +37,10 @@ nix_grpcio = package(
     nix_protobuf,
     nix_openssl,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
+    nix_abseil_cpp,
   ),
   impure_host_toolchain=True,
   synopsis='HTTP/2-based RPC framework',

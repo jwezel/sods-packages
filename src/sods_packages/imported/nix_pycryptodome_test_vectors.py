@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_unzip import nix_unzip
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_pycryptodome_test_vectors = package(
   name='pycryptodome-test-vectors',
@@ -23,6 +26,9 @@ nix_pycryptodome_test_vectors = package(
     nix_setuptools,
     nix_unzip,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Test vectors for PyCryptodome cryptographic library',

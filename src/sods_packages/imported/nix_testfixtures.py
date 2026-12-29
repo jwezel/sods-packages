@@ -9,6 +9,25 @@ from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_twisted import nix_twisted
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_incremental import nix_incremental
+from sods_packages.imported.nix_automat import nix_automat
+from sods_packages.imported.nix_hyperlink import nix_hyperlink
+from sods_packages.imported.nix_constantly import nix_constantly
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_zope_interface import nix_zope_interface
 
 nix_testfixtures = package(
   name='testfixtures',
@@ -27,6 +46,25 @@ nix_testfixtures = package(
     nix_twisted,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_idna,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_incremental,
+    nix_automat,
+    nix_hyperlink,
+    nix_constantly,
+    nix_tomlkit,
+    nix_pytest,
+    nix_zope_interface,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of helpers and mock objects for unit tests and doc tests',

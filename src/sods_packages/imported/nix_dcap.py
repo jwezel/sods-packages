@@ -10,6 +10,7 @@ from sods_packages.imported.nix_CUnit import nix_CUnit
 from sods.pkgs import zlib
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_dcap = package(
   name='dcap',
@@ -30,6 +31,7 @@ nix_dcap = package(
     zlib,
     nix_autoconf,
     nix_automake,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='dCache access protocol client library',

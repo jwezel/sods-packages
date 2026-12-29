@@ -1,0 +1,51 @@
+{
+  "attr": "run-npush",
+  "error": "run-npush: missing source metadata",
+  "metadata": {
+    "attr": "run-npush",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/vcpvcmmfypbvq6chlz272dx675snqj32-run-npush-0.7.drv": {
+        "attr": "run-npush",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/vcpvcmmfypbvq6chlz272dx675snqj32-run-npush-0.7.drv",
+        "homepage": "",
+        "license": "",
+        "name": "run-npush-0.7",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "run-npush",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "0.7"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/vcpvcmmfypbvq6chlz272dx675snqj32-run-npush-0.7.drv",
+    "homepage": "",
+    "license": "",
+    "name": "run-npush-0.7",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "run-npush",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "0.7"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

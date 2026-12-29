@@ -15,6 +15,11 @@ from sods_packages.imported.nix_dcap import nix_dcap
 from sods_packages.imported.nix_xrootd import nix_xrootd
 from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_crypto import nix_crypto
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gfal2 = package(
   name='gfal2',
@@ -39,6 +44,11 @@ nix_gfal2 = package(
     nix_xrootd,
     nix_glib_2_90_1,
     nix_crypto,
+    nix_gettext,
+    nix_openssl,
+    nix_cmake,
+    nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Multi-protocol data management library by CERN',

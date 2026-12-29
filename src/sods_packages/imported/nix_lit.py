@@ -4,6 +4,11 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_lit = package(
   name='lit',
@@ -16,6 +21,13 @@ nix_lit = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
+    nix_python3,
+  ),
   impure_host_toolchain=True,
   synopsis='Portable tool for executing LLVM and Clang style test suites',
   home_page='http://llvm.org/docs/CommandGuide/lit.html',

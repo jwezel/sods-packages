@@ -8,6 +8,12 @@ from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_gfal2 import nix_gfal2
 from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gfal2_python = package(
   name='gfal2-python',
@@ -26,6 +32,12 @@ nix_gfal2_python = package(
     nix_gfal2,
     nix_glib_2_90_1,
     nix_python3,
+    nix_setuptools,
+    nix_gettext,
+    nix_wheel,
+    nix_installer,
+    nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Python binding for gfal2',
