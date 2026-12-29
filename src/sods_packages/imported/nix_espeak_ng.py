@@ -10,6 +10,9 @@ from sods_packages.imported.nix_sonic_unstable import nix_sonic_unstable
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
 from sods.pkgs import which
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_espeak_ng = package(
   name='espeak-ng',
@@ -29,6 +32,9 @@ nix_espeak_ng = package(
     nix_autoconf,
     nix_automake,
     which,
+    nix_gnum4,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Speech synthesizer that supports more than hundred languages and accents',

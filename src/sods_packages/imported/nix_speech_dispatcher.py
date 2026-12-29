@@ -20,6 +20,12 @@ from sods_packages.imported.nix_libcap import nix_libcap
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_espeak_ng import nix_espeak_ng
+from sods_packages.imported.nix_pcaudiolib import nix_pcaudiolib
+from sods_packages.imported.nix_sonic_unstable import nix_sonic_unstable
+from sods_packages.imported.nix_flite import nix_flite
+from sods_packages.imported.nix_picotts import nix_picotts
+from sods_packages.imported.nix_pipewire import nix_pipewire
 
 nix_speech_dispatcher = package(
   name='speech-dispatcher',
@@ -48,6 +54,12 @@ nix_speech_dispatcher = package(
     nix_autoconf,
     nix_automake,
     nix_libffi,
+    nix_espeak_ng,
+    nix_pcaudiolib,
+    nix_sonic_unstable,
+    nix_flite,
+    nix_picotts,
+    nix_pipewire,
   ),
   impure_host_toolchain=True,
   synopsis='Common high-level interface to speech synthesis - client libraries only',

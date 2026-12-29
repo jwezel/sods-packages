@@ -11,6 +11,8 @@ from sods_packages.imported.nix_portaudio import nix_portaudio
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods.pkgs import which
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libcap import nix_libcap
 
 nix_pcaudiolib = package(
   name='pcaudiolib',
@@ -32,6 +34,8 @@ nix_pcaudiolib = package(
     nix_automake,
     nix_alsa_lib,
     which,
+    nix_gnum4,
+    nix_libcap,
   ),
   impure_host_toolchain=True,
   synopsis='Provides a C API to different audio devices',

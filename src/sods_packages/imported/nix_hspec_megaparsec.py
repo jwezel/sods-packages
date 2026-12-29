@@ -7,6 +7,25 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_megaparsec import nix_megaparsec
 from sods_packages.imported.nix_hspec import nix_hspec
 from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_parser_combinators import nix_parser_combinators
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_quickcheck_io import nix_quickcheck_io
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_hspec_core import nix_hspec_core
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_hspec_discover import nix_hspec_discover
+from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_hspec_megaparsec = package(
   name='hspec-megaparsec',
@@ -22,6 +41,25 @@ nix_hspec_megaparsec = package(
     nix_megaparsec,
     nix_hspec,
     nix_hspec_expectations,
+    nix_primitive,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_parser_combinators,
+    nix_integer_logarithms,
+    nix_quickcheck_io,
+    nix_scientific,
+    nix_hspec_core,
+    nix_hashable,
+    nix_splitmix,
+    nix_call_stack,
+    nix_haskell_lexer,
+    nix_random,
+    nix_QuickCheck,
+    nix_hspec_discover,
+    nix_case_insensitive,
+    nix_ansi_terminal_types,
+    nix_HUnit,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Utility functions for testing Megaparsec parsers with Hspec',

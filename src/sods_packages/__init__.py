@@ -24983,6 +24983,7 @@ from sods_packages.imported.nix_rnginline import nix_rnginline
 from sods_packages.imported.nix_rnm import nix_rnm
 from sods_packages.imported.nix_rnmon import nix_rnmon
 from sods_packages.imported.nix_rnnoise import nix_rnnoise
+from sods_packages.imported.nix_rnnoise_nu import nix_rnnoise_nu
 from sods_packages.imported.nix_rnnoise_plugin import nix_rnnoise_plugin
 from sods_packages.imported.nix_rnote import nix_rnote
 from sods_packages.imported.nix_rnp import nix_rnp
@@ -26788,9 +26789,28 @@ from sods_packages.imported.nix_spdx_license import nix_spdx_license
 from sods_packages.imported.nix_spdx_license_list_data import nix_spdx_license_list_data
 from sods_packages.imported.nix_spdx_tools import nix_spdx_tools
 from sods_packages.imported.nix_spdx_licenses import nix_spdx_licenses
+from sods_packages.imported.nix_speakeasy_cli import nix_speakeasy_cli
+from sods_packages.imported.nix_speakersafetyd import nix_speakersafetyd
+from sods_packages.imported.nix_spearspray import nix_spearspray
+from sods_packages.imported.nix_spec_cleaner import nix_spec_cleaner
+from sods_packages.imported.nix_spec_kit import nix_spec_kit
+from sods_packages.imported.nix_specr_transpile import nix_specr_transpile
+from sods_packages.imported.nix_spectmorph import nix_spectmorph
 from sods_packages.imported.nix_spectra import nix_spectra
+from sods_packages.imported.nix_spectral import nix_spectral
+from sods_packages.imported.nix_spectral_language_server import nix_spectral_language_server
+from sods_packages.imported.nix_spectral_mic import nix_spectral_mic
+from sods_packages.imported.nix_spectre_cli import nix_spectre_cli
+from sods_packages.imported.nix_spectre_meltdown_checker import nix_spectre_meltdown_checker
+from sods_packages.imported.nix_spectrwm import nix_spectrwm
+from sods_packages.imported.nix_specup import nix_specup
+from sods_packages.imported.nix_spedread import nix_spedread
+from sods_packages.imported.nix_speech_denoiser import nix_speech_denoiser
 from sods_packages.imported.nix_speech_dispatcher import nix_speech_dispatcher
+from sods_packages.imported.nix_speech_to_phrase import nix_speech_to_phrase
+from sods_packages.imported.nix_speech_tools import nix_speech_tools
 from sods_packages.imported.nix_speechrecognition import nix_speechrecognition
+from sods_packages.imported.nix_speed_dreams import nix_speed_dreams
 from sods_packages.imported.nix_speex import nix_speex
 from sods_packages.imported.nix_speex_1_0_0 import nix_speex_1_0_0
 from sods_packages.imported.nix_speexdsp import nix_speexdsp
@@ -26877,6 +26897,7 @@ from sods_packages.imported.nix_ssl import nix_ssl
 from sods_packages.imported.nix_sssd import nix_sssd
 from sods_packages.imported.nix_sstp_client import nix_sstp_client
 from sods_packages.imported.nix_ssw import nix_ssw
+from sods_packages.imported.nix_stache import nix_stache
 from sods_packages.imported.nix_stack_data import nix_stack_data
 from sods_packages.imported.nix_stage0_posix_1_9_1_source import nix_stage0_posix_1_9_1_source
 from sods_packages.imported.nix_stanc import nix_stanc
@@ -52970,6 +52991,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rnm', nix_rnm),
   ('rnmon', nix_rnmon),
   ('rnnoise', nix_rnnoise),
+  ('rnnoise-nu', nix_rnnoise_nu),
   ('rnnoise-plugin', nix_rnnoise_plugin),
   ('rnote', nix_rnote),
   ('rnp', nix_rnp),
@@ -54775,9 +54797,28 @@ PACKAGES: Map[str, Package] = Map([
   ('spdx-license-list-data', nix_spdx_license_list_data),
   ('spdx-tools', nix_spdx_tools),
   ('spdx_licenses', nix_spdx_licenses),
+  ('speakeasy-cli', nix_speakeasy_cli),
+  ('speakersafetyd', nix_speakersafetyd),
+  ('spearspray', nix_spearspray),
+  ('spec-cleaner', nix_spec_cleaner),
+  ('spec-kit', nix_spec_kit),
+  ('specr-transpile', nix_specr_transpile),
+  ('spectmorph', nix_spectmorph),
   ('spectra', nix_spectra),
+  ('spectral', nix_spectral),
+  ('spectral-language-server', nix_spectral_language_server),
+  ('spectral-mic', nix_spectral_mic),
+  ('spectre-cli', nix_spectre_cli),
+  ('spectre-meltdown-checker', nix_spectre_meltdown_checker),
+  ('spectrwm', nix_spectrwm),
+  ('specup', nix_specup),
+  ('spedread', nix_spedread),
+  ('speech-denoiser', nix_speech_denoiser),
   ('speech-dispatcher', nix_speech_dispatcher),
+  ('speech-to-phrase', nix_speech_to_phrase),
+  ('speech_tools', nix_speech_tools),
   ('speechrecognition', nix_speechrecognition),
+  ('speed-dreams', nix_speed_dreams),
   ('speex', nix_speex),
   ('speex-1.0.0', nix_speex_1_0_0),
   ('speexdsp', nix_speexdsp),
@@ -54864,6 +54905,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sssd', nix_sssd),
   ('sstp-client', nix_sstp_client),
   ('ssw', nix_ssw),
+  ('stache', nix_stache),
   ('stack-data', nix_stack_data),
   ('stage0-posix-1.9.1-source', nix_stage0_posix_1_9_1_source),
   ('stanc', nix_stanc),
