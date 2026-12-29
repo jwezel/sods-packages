@@ -1,7 +1,10 @@
 {
+  "attempts": 1,
   "attr": "reattach-to-user-namespace",
   "error": "nix eval failed for reattach-to-user-namespace: unpacking 'github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6' into the Git cache...\nerror:\n       \u2026 while evaluating attribute 'dependencyGraph'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:734:3:\n          733|   drvPath = rootKey;\n          734|   dependencyGraph = dependencyGraph;\n             |   ^\n          735| }\n\n       \u2026 while calling the 'listToAttrs' builtin\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:727:21:\n          726|   };\n          727|   dependencyGraph = builtins.listToAttrs (map (node: {\n             |                     ^\n          728|     name = node.key;\n\n       (stack trace truncated; use '--show-trace' to show the full, detailed trace)\n\n       error: reattach-to-user-namespace isn't being built for x86_64-linux yet.",
+  "last_triage_at": "2026-12-29T05:41:57Z",
+  "last_triage_error": "reattach-to-user-namespace is macOS-only (Nixpkgs platforms: aarch64-darwin); eval-package.nix now skips forcing the derivation for platform-unavailable packages so the importer classifies it instead of crashing on the recipe's non-Darwin throw",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "unsupported-platform"
 }
