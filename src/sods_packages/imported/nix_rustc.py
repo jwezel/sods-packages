@@ -4,6 +4,13 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_jemalloc import nix_jemalloc
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_rustc = package(
   name='rustc',
@@ -16,6 +23,15 @@ nix_rustc = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'man', 'doc'),
+  inputs=(
+    nix_jemalloc,
+    nix_llvm,
+    nix_openssl,
+    nix_cmake,
+    nix_rustc_bootstrap,
+    nix_python3,
+    nix_libffi,
+  ),
   impure_host_toolchain=True,
   synopsis='Safe, concurrent, practical language (wrapper script)',
   home_page='https://www.rust-lang.org/',

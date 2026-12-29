@@ -88918,6 +88918,10 @@
     "variable": "nix_jellytui"
   },
   "jemalloc": {
+    "aliases": [
+      "rust-jemalloc-sys",
+      "rust-jemalloc-sys-unprefixed"
+    ],
     "attr": "jemalloc",
     "module": "nix_jemalloc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -150759,17 +150763,104 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rust_analyzer"
   },
+  "rust-analyzer-unwrapped": {
+    "attr": "rust-analyzer-unwrapped",
+    "module": "nix_rust_analyzer_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_analyzer_unwrapped"
+  },
+  "rust-audit-info": {
+    "attr": "rust-audit-info",
+    "module": "nix_rust_audit_info",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_audit_info"
+  },
   "rust-bindgen-unwrapped": {
-    "attr": "dependency:/nix/store/m1lr48g39jbdw7zp5nci1nav2wsjrf1f-rust-bindgen-unwrapped-0.72.1.drv",
+    "aliases": [
+      "rust-bindgen"
+    ],
+    "attr": "rust-bindgen-unwrapped",
     "module": "nix_rust_bindgen_unwrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rust_bindgen_unwrapped"
   },
   "rust-cbindgen": {
-    "attr": "dependency:/nix/store/ivfna30s86kjn7yn4zr8lvx69v3rbx3c-rust-cbindgen-0.29.4.drv",
+    "attr": "rust-cbindgen",
     "module": "nix_rust_cbindgen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rust_cbindgen"
+  },
+  "rust-code-analysis": {
+    "attr": "rust-code-analysis",
+    "module": "nix_rust_code_analysis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_code_analysis"
+  },
+  "rust-federation-tester": {
+    "attr": "rust-federation-tester",
+    "module": "nix_rust_federation_tester",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_federation_tester"
+  },
+  "rust-motd": {
+    "attr": "rust-motd",
+    "module": "nix_rust_motd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_motd"
+  },
+  "rust-parallel": {
+    "attr": "rust-parallel",
+    "module": "nix_rust_parallel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_parallel"
+  },
+  "rust-petname": {
+    "attr": "rust-petname",
+    "module": "nix_rust_petname",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_petname"
+  },
+  "rust-rover": {
+    "attr": "rust-rover",
+    "module": "nix_rust_rover",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_rover"
+  },
+  "rust-rpxy": {
+    "attr": "rust-rpxy",
+    "module": "nix_rust_rpxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_rpxy"
+  },
+  "rust-script": {
+    "attr": "rust-script",
+    "module": "nix_rust_script",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_script"
+  },
+  "rust-stakeholder": {
+    "attr": "rust-stakeholder",
+    "module": "nix_rust_stakeholder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_stakeholder"
+  },
+  "rust-streamdeck": {
+    "attr": "rust-streamdeck",
+    "module": "nix_rust_streamdeck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_streamdeck"
+  },
+  "rust-synapse-compress-state": {
+    "attr": "rust-synapse-compress-state",
+    "module": "nix_rust_synapse_compress_state",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_synapse_compress_state"
+  },
+  "rust-traverse": {
+    "attr": "rust-traverse",
+    "module": "nix_rust_traverse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_traverse"
   },
   "rust_lib_localsend_app": {
     "attr": "dependency:/nix/store/wiysqyncy2lg76kwnf9wkq6k25b8anv0-rust_lib_localsend_app-0.0.1.drv",
@@ -150784,7 +150875,10 @@
     "variable": "nix_rust_lib_mangayomi"
   },
   "rustc": {
-    "attr": "dependency:/nix/store/iiq2wh0s6sx0ls83ynxii5kavdpclkha-rustc-wrapper-1.99.1.drv",
+    "aliases": [
+      "rustc-unwrapped"
+    ],
+    "attr": "rustc",
     "module": "nix_rustc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rustc"
@@ -150796,10 +150890,22 @@
     "variable": "nix_rustc_bootstrap"
   },
   "rustc-demangle": {
-    "attr": "dependency:/nix/store/7xmqlkb014fhx6aljy7rsbrl6fgh7pxz-rustc-demangle-0.1.28.drv",
+    "attr": "rustc-demangle",
     "module": "nix_rustc_demangle",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rustc_demangle"
+  },
+  "rustcat": {
+    "attr": "rustcat",
+    "module": "nix_rustcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustcat"
+  },
+  "rustdesk": {
+    "attr": "rustdesk",
+    "module": "nix_rustdesk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustdesk"
   },
   "rustfmt": {
     "attr": "dependency:/nix/store/vfdn150xivzk3jma4d212dl6cppsal8n-rustfmt-1.99.1.drv",

@@ -24552,13 +24552,29 @@ from sods_packages.imported.nix_rush_parallel import nix_rush_parallel
 from sods_packages.imported.nix_russ import nix_russ
 from sods_packages.imported.nix_rust_addr2line import nix_rust_addr2line
 from sods_packages.imported.nix_rust_analyzer import nix_rust_analyzer
+from sods_packages.imported.nix_rust_analyzer_unwrapped import nix_rust_analyzer_unwrapped
+from sods_packages.imported.nix_rust_audit_info import nix_rust_audit_info
 from sods_packages.imported.nix_rust_bindgen_unwrapped import nix_rust_bindgen_unwrapped
 from sods_packages.imported.nix_rust_cbindgen import nix_rust_cbindgen
+from sods_packages.imported.nix_rust_code_analysis import nix_rust_code_analysis
+from sods_packages.imported.nix_rust_federation_tester import nix_rust_federation_tester
+from sods_packages.imported.nix_rust_motd import nix_rust_motd
+from sods_packages.imported.nix_rust_parallel import nix_rust_parallel
+from sods_packages.imported.nix_rust_petname import nix_rust_petname
+from sods_packages.imported.nix_rust_rover import nix_rust_rover
+from sods_packages.imported.nix_rust_rpxy import nix_rust_rpxy
+from sods_packages.imported.nix_rust_script import nix_rust_script
+from sods_packages.imported.nix_rust_stakeholder import nix_rust_stakeholder
+from sods_packages.imported.nix_rust_streamdeck import nix_rust_streamdeck
+from sods_packages.imported.nix_rust_synapse_compress_state import nix_rust_synapse_compress_state
+from sods_packages.imported.nix_rust_traverse import nix_rust_traverse
 from sods_packages.imported.nix_rust_lib_localsend_app import nix_rust_lib_localsend_app
 from sods_packages.imported.nix_rust_lib_mangayomi import nix_rust_lib_mangayomi
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
 from sods_packages.imported.nix_rustc_demangle import nix_rustc_demangle
+from sods_packages.imported.nix_rustcat import nix_rustcat
+from sods_packages.imported.nix_rustdesk import nix_rustdesk
 from sods_packages.imported.nix_rustfmt import nix_rustfmt
 from sods_packages.imported.nix_rustworkx import nix_rustworkx
 from sods_packages.imported.nix_rusty_path_of_building import nix_rusty_path_of_building
@@ -50580,13 +50596,29 @@ PACKAGES: Map[str, Package] = Map([
   ('russ', nix_russ),
   ('rust-addr2line', nix_rust_addr2line),
   ('rust-analyzer', nix_rust_analyzer),
+  ('rust-analyzer-unwrapped', nix_rust_analyzer_unwrapped),
+  ('rust-audit-info', nix_rust_audit_info),
   ('rust-bindgen-unwrapped', nix_rust_bindgen_unwrapped),
   ('rust-cbindgen', nix_rust_cbindgen),
+  ('rust-code-analysis', nix_rust_code_analysis),
+  ('rust-federation-tester', nix_rust_federation_tester),
+  ('rust-motd', nix_rust_motd),
+  ('rust-parallel', nix_rust_parallel),
+  ('rust-petname', nix_rust_petname),
+  ('rust-rover', nix_rust_rover),
+  ('rust-rpxy', nix_rust_rpxy),
+  ('rust-script', nix_rust_script),
+  ('rust-stakeholder', nix_rust_stakeholder),
+  ('rust-streamdeck', nix_rust_streamdeck),
+  ('rust-synapse-compress-state', nix_rust_synapse_compress_state),
+  ('rust-traverse', nix_rust_traverse),
   ('rust_lib_localsend_app', nix_rust_lib_localsend_app),
   ('rust_lib_mangayomi', nix_rust_lib_mangayomi),
   ('rustc', nix_rustc),
   ('rustc-bootstrap', nix_rustc_bootstrap),
   ('rustc-demangle', nix_rustc_demangle),
+  ('rustcat', nix_rustcat),
+  ('rustdesk', nix_rustdesk),
   ('rustfmt', nix_rustfmt),
   ('rustworkx', nix_rustworkx),
   ('rusty-path-of-building', nix_rusty_path_of_building),
