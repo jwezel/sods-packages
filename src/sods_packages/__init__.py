@@ -22414,7 +22414,30 @@ from sods_packages.imported.nix_putter import nix_putter
 from sods_packages.imported.nix_putty import nix_putty
 from sods_packages.imported.nix_putzen import nix_putzen
 from sods_packages.imported.nix_puyotools import nix_puyotools
+from sods_packages.imported.nix_pv import nix_pv
+from sods_packages.imported.nix_pv_migrate import nix_pv_migrate
+from sods_packages.imported.nix_pve_tool import nix_pve_tool
+from sods_packages.imported.nix_pvetui import nix_pvetui
+from sods_packages.imported.nix_pvs_studio import nix_pvs_studio
+from sods_packages.imported.nix_pvsneslib import nix_pvsneslib
+from sods_packages.imported.nix_pvz_portable_unwrapped import nix_pvz_portable_unwrapped
+from sods_packages.imported.nix_pvzge import nix_pvzge
+from sods_packages.imported.nix_pw_viz import nix_pw_viz
+from sods_packages.imported.nix_pw3270 import nix_pw3270
+from sods_packages.imported.nix_pwalarmctl import nix_pwalarmctl
+from sods_packages.imported.nix_pwalarmd import nix_pwalarmd
 from sods_packages.imported.nix_pwdlib import nix_pwdlib
+from sods_packages.imported.nix_pwdsafety import nix_pwdsafety
+from sods_packages.imported.nix_pwdsphinx import nix_pwdsphinx
+from sods_packages.imported.nix_pwgen import nix_pwgen
+from sods_packages.imported.nix_pwgen_secure import nix_pwgen_secure
+from sods_packages.imported.nix_pwmenu import nix_pwmenu
+from sods_packages.imported.nix_pwnat import nix_pwnat
+from sods_packages.imported.nix_pwncat import nix_pwncat
+from sods_packages.imported.nix_pwneye import nix_pwneye
+from sods_packages.imported.nix_pwninit import nix_pwninit
+from sods_packages.imported.nix_pwntools import nix_pwntools
+from sods_packages.imported.nix_pwru import nix_pwru
 from sods_packages.imported.nix_py import nix_py
 from sods_packages.imported.nix_py_cpuinfo import nix_py_cpuinfo
 from sods_packages.imported.nix_py_cpuinfo2 import nix_py_cpuinfo2
@@ -46979,7 +47002,30 @@ PACKAGES: Map[str, Package] = Map([
   ('putty', nix_putty),
   ('putzen', nix_putzen),
   ('puyotools', nix_puyotools),
+  ('pv', nix_pv),
+  ('pv-migrate', nix_pv_migrate),
+  ('pve-tool', nix_pve_tool),
+  ('pvetui', nix_pvetui),
+  ('pvs-studio', nix_pvs_studio),
+  ('pvsneslib', nix_pvsneslib),
+  ('pvz-portable-unwrapped', nix_pvz_portable_unwrapped),
+  ('pvzge', nix_pvzge),
+  ('pw-viz', nix_pw_viz),
+  ('pw3270', nix_pw3270),
+  ('pwalarmctl', nix_pwalarmctl),
+  ('pwalarmd', nix_pwalarmd),
   ('pwdlib', nix_pwdlib),
+  ('pwdsafety', nix_pwdsafety),
+  ('pwdsphinx', nix_pwdsphinx),
+  ('pwgen', nix_pwgen),
+  ('pwgen-secure', nix_pwgen_secure),
+  ('pwmenu', nix_pwmenu),
+  ('pwnat', nix_pwnat),
+  ('pwncat', nix_pwncat),
+  ('pwneye', nix_pwneye),
+  ('pwninit', nix_pwninit),
+  ('pwntools', nix_pwntools),
+  ('pwru', nix_pwru),
   ('py', nix_py),
   ('py-cpuinfo', nix_py_cpuinfo),
   ('py-cpuinfo2', nix_py_cpuinfo2),

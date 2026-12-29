@@ -137692,11 +137692,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_puyotools"
   },
+  "pv": {
+    "attr": "pv",
+    "module": "nix_pv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pv"
+  },
+  "pv-migrate": {
+    "attr": "pv-migrate",
+    "module": "nix_pv_migrate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pv_migrate"
+  },
+  "pve-tool": {
+    "attr": "pve-tool",
+    "module": "nix_pve_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pve_tool"
+  },
+  "pvetui": {
+    "attr": "pvetui",
+    "module": "nix_pvetui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pvetui"
+  },
+  "pvs-studio": {
+    "attr": "pvs-studio",
+    "module": "nix_pvs_studio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pvs_studio"
+  },
+  "pvsneslib": {
+    "attr": "pvsneslib",
+    "module": "nix_pvsneslib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pvsneslib"
+  },
+  "pvz-portable-unwrapped": {
+    "attr": "pvz-portable-unwrapped",
+    "module": "nix_pvz_portable_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pvz_portable_unwrapped"
+  },
+  "pvzge": {
+    "attr": "pvzge",
+    "module": "nix_pvzge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pvzge"
+  },
+  "pw-viz": {
+    "attr": "pw-viz",
+    "module": "nix_pw_viz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pw_viz"
+  },
+  "pw3270": {
+    "attr": "pw3270",
+    "module": "nix_pw3270",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pw3270"
+  },
+  "pwalarmctl": {
+    "attr": "pwalarmctl",
+    "module": "nix_pwalarmctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwalarmctl"
+  },
+  "pwalarmd": {
+    "attr": "pwalarmd",
+    "module": "nix_pwalarmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwalarmd"
+  },
   "pwdlib": {
     "attr": "dependency:/nix/store/cfmr08m47d73620znq0w7imf2j431b5p-python3.14-pwdlib-0.3.1.drv",
     "module": "nix_pwdlib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pwdlib"
+  },
+  "pwdsafety": {
+    "attr": "pwdsafety",
+    "module": "nix_pwdsafety",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwdsafety"
+  },
+  "pwdsphinx": {
+    "attr": "pwdsphinx",
+    "module": "nix_pwdsphinx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwdsphinx"
+  },
+  "pwgen": {
+    "attr": "pwgen",
+    "module": "nix_pwgen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwgen"
+  },
+  "pwgen-secure": {
+    "attr": "pwgen-secure",
+    "module": "nix_pwgen_secure",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwgen_secure"
+  },
+  "pwmenu": {
+    "attr": "pwmenu",
+    "module": "nix_pwmenu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwmenu"
+  },
+  "pwnat": {
+    "attr": "pwnat",
+    "module": "nix_pwnat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwnat"
+  },
+  "pwncat": {
+    "attr": "pwncat",
+    "module": "nix_pwncat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwncat"
+  },
+  "pwneye": {
+    "attr": "pwneye",
+    "module": "nix_pwneye",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwneye"
+  },
+  "pwninit": {
+    "attr": "pwninit",
+    "module": "nix_pwninit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwninit"
+  },
+  "pwntools": {
+    "attr": "pwntools",
+    "module": "nix_pwntools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwntools"
+  },
+  "pwru": {
+    "attr": "pwru",
+    "module": "nix_pwru",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwru"
   },
   "py": {
     "attr": "dependency:/nix/store/1b6548gq09g3n8y7gpin0y56wcfdg0r5-python3.14-py-1.11.0.drv",
