@@ -23927,10 +23927,32 @@ from sods_packages.imported.nix_rimgo import nix_rimgo
 from sods_packages.imported.nix_rimsort import nix_rimsort
 from sods_packages.imported.nix_rimstack import nix_rimstack
 from sods_packages.imported.nix_rinetd import nix_rinetd
+from sods_packages.imported.nix_rinf_cli import nix_rinf_cli
+from sods_packages.imported.nix_ringboard import nix_ringboard
+from sods_packages.imported.nix_ringboard_wayland import nix_ringboard_wayland
+from sods_packages.imported.nix_ringfairy import nix_ringfairy
+from sods_packages.imported.nix_ringing_lib import nix_ringing_lib
+from sods_packages.imported.nix_ringracers import nix_ringracers
+from sods_packages.imported.nix_rink import nix_rink
 from sods_packages.imported.nix_rinutils import nix_rinutils
 from sods_packages.imported.nix_rio import nix_rio
+from sods_packages.imported.nix_riotx import nix_riotx
+from sods_packages.imported.nix_rip2 import nix_rip2
+from sods_packages.imported.nix_ripasso_cursive import nix_ripasso_cursive
+from sods_packages.imported.nix_ripcord import nix_ripcord
+from sods_packages.imported.nix_ripdrag import nix_ripdrag
+from sods_packages.imported.nix_ripe_atlas_tools import nix_ripe_atlas_tools
+from sods_packages.imported.nix_ripes import nix_ripes
 from sods_packages.imported.nix_ripgrep import nix_ripgrep
+from sods_packages.imported.nix_ripgrep_all import nix_ripgrep_all
+from sods_packages.imported.nix_ripmime import nix_ripmime
+from sods_packages.imported.nix_rippkgs import nix_rippkgs
+from sods_packages.imported.nix_ripplerx import nix_ripplerx
 from sods_packages.imported.nix_riprova import nix_riprova
+from sods_packages.imported.nix_ripsecrets import nix_ripsecrets
+from sods_packages.imported.nix_ripser import nix_ripser
+from sods_packages.imported.nix_ripunzip import nix_ripunzip
+from sods_packages.imported.nix_ripwire import nix_ripwire
 from sods_packages.imported.nix_river import nix_river
 from sods_packages.imported.nix_river_channel import nix_river_channel
 from sods_packages.imported.nix_rivet import nix_rivet
@@ -49492,10 +49514,32 @@ PACKAGES: Map[str, Package] = Map([
   ('rimsort', nix_rimsort),
   ('rimstack', nix_rimstack),
   ('rinetd', nix_rinetd),
+  ('rinf_cli', nix_rinf_cli),
+  ('ringboard', nix_ringboard),
+  ('ringboard-wayland', nix_ringboard_wayland),
+  ('ringfairy', nix_ringfairy),
+  ('ringing-lib', nix_ringing_lib),
+  ('ringracers', nix_ringracers),
+  ('rink', nix_rink),
   ('rinutils', nix_rinutils),
   ('rio', nix_rio),
+  ('riotx', nix_riotx),
+  ('rip2', nix_rip2),
+  ('ripasso-cursive', nix_ripasso_cursive),
+  ('ripcord', nix_ripcord),
+  ('ripdrag', nix_ripdrag),
+  ('ripe-atlas-tools', nix_ripe_atlas_tools),
+  ('ripes', nix_ripes),
   ('ripgrep', nix_ripgrep),
+  ('ripgrep-all', nix_ripgrep_all),
+  ('ripmime', nix_ripmime),
+  ('rippkgs', nix_rippkgs),
+  ('ripplerx', nix_ripplerx),
   ('riprova', nix_riprova),
+  ('ripsecrets', nix_ripsecrets),
+  ('ripser', nix_ripser),
+  ('ripunzip', nix_ripunzip),
+  ('ripwire', nix_ripwire),
   ('river', nix_river),
   ('river-channel', nix_river_channel),
   ('rivet', nix_rivet),
