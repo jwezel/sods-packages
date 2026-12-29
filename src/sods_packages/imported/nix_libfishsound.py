@@ -7,6 +7,13 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_flac import nix_flac
 from sods_packages.imported.nix_libvorbis import nix_libvorbis
 from sods_packages.imported.nix_speex import nix_speex
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_speexdsp import nix_speexdsp
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_libfishsound = package(
   name='libfishsound',
@@ -22,6 +29,13 @@ nix_libfishsound = package(
     nix_flac,
     nix_libvorbis,
     nix_speex,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_speexdsp,
+    nix_autoconf,
+    nix_libogg,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Simple programming interface for decoding and encoding audio data using Xiph.org codecs (FLAC, Speex and Vorbis)',

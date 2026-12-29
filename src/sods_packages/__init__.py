@@ -3577,6 +3577,7 @@ from sods_packages.imported.nix_SocketIO_Serializer_Core import nix_SocketIO_Ser
 from sods_packages.imported.nix_SocketIO_Serializer_SystemTextJson import nix_SocketIO_Serializer_SystemTextJson
 from sods_packages.imported.nix_SocketIOClient import nix_SocketIOClient
 from sods_packages.imported.nix_Software_License import nix_Software_License
+from sods_packages.imported.nix_SonyHeadphonesClient import nix_SonyHeadphonesClient
 from sods_packages.imported.nix_Sort_Key import nix_Sort_Key
 from sods_packages.imported.nix_Sort_Naturally import nix_Sort_Naturally
 from sods_packages.imported.nix_Sort_Versions import nix_Sort_Versions
@@ -26511,11 +26512,28 @@ from sods_packages.imported.nix_somebar import nix_somebar
 from sods_packages.imported.nix_sommelier import nix_sommelier
 from sods_packages.imported.nix_somo import nix_somo
 from sods_packages.imported.nix_sonar import nix_sonar
+from sods_packages.imported.nix_sonar_scanner_cli import nix_sonar_scanner_cli
+from sods_packages.imported.nix_sonarlint_ls import nix_sonarlint_ls
+from sods_packages.imported.nix_sonarqube_cli import nix_sonarqube_cli
+from sods_packages.imported.nix_sonata import nix_sonata
+from sods_packages.imported.nix_sone import nix_sone
+from sods_packages.imported.nix_songrec import nix_songrec
+from sods_packages.imported.nix_sonic_lineup import nix_sonic_lineup
+from sods_packages.imported.nix_sonic_pi import nix_sonic_pi
+from sods_packages.imported.nix_sonic_server import nix_sonic_server
 from sods_packages.imported.nix_sonic_unstable import nix_sonic_unstable
+from sods_packages.imported.nix_sonic_visualiser import nix_sonic_visualiser
 from sods_packages.imported.nix_sonivox import nix_sonivox
 from sods_packages.imported.nix_sonnet import nix_sonnet
+from sods_packages.imported.nix_sonobuoy import nix_sonobuoy
+from sods_packages.imported.nix_sonobus import nix_sonobus
+from sods_packages.imported.nix_sonoscli import nix_sonoscli
+from sods_packages.imported.nix_sonota_unstable import nix_sonota_unstable
+from sods_packages.imported.nix_sony_dump import nix_sony_dump
+from sods_packages.imported.nix_sooperlooper import nix_sooperlooper
 from sods_packages.imported.nix_sop_core import nix_sop_core
 from sods_packages.imported.nix_sope import nix_sope
+from sods_packages.imported.nix_sophus import nix_sophus
 from sods_packages.imported.nix_soqt import nix_soqt
 from sods_packages.imported.nix_sord import nix_sord
 from sods_packages.imported.nix_sorl_thumbnail import nix_sorl_thumbnail
@@ -31318,6 +31336,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SocketIO.Serializer.SystemTextJson', nix_SocketIO_Serializer_SystemTextJson),
   ('SocketIOClient', nix_SocketIOClient),
   ('Software-License', nix_Software_License),
+  ('SonyHeadphonesClient', nix_SonyHeadphonesClient),
   ('Sort-Key', nix_Sort_Key),
   ('Sort-Naturally', nix_Sort_Naturally),
   ('Sort-Versions', nix_Sort_Versions),
@@ -54252,11 +54271,28 @@ PACKAGES: Map[str, Package] = Map([
   ('sommelier', nix_sommelier),
   ('somo', nix_somo),
   ('sonar', nix_sonar),
+  ('sonar-scanner-cli', nix_sonar_scanner_cli),
+  ('sonarlint-ls', nix_sonarlint_ls),
+  ('sonarqube-cli', nix_sonarqube_cli),
+  ('sonata', nix_sonata),
+  ('sone', nix_sone),
+  ('songrec', nix_songrec),
+  ('sonic-lineup', nix_sonic_lineup),
+  ('sonic-pi', nix_sonic_pi),
+  ('sonic-server', nix_sonic_server),
   ('sonic-unstable', nix_sonic_unstable),
+  ('sonic-visualiser', nix_sonic_visualiser),
   ('sonivox', nix_sonivox),
   ('sonnet', nix_sonnet),
+  ('sonobuoy', nix_sonobuoy),
+  ('sonobus', nix_sonobus),
+  ('sonoscli', nix_sonoscli),
+  ('sonota-unstable', nix_sonota_unstable),
+  ('sony-dump', nix_sony_dump),
+  ('sooperlooper', nix_sooperlooper),
   ('sop-core', nix_sop_core),
   ('sope', nix_sope),
+  ('sophus', nix_sophus),
   ('soqt', nix_soqt),
   ('sord', nix_sord),
   ('sorl-thumbnail', nix_sorl_thumbnail),

@@ -21486,6 +21486,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Software_License"
   },
+  "SonyHeadphonesClient": {
+    "attr": "sony-headphones-client",
+    "module": "nix_SonyHeadphonesClient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SonyHeadphonesClient"
+  },
   "Sort-Key": {
     "attr": "dependency:/nix/store/wkijri92ffrr3ncf8bmvy9h9lr6qhglj-perl5.42.3-Sort-Key-1.33.drv",
     "module": "nix_Sort_Key",
@@ -162543,6 +162549,9 @@
     "variable": "nix_sol2"
   },
   "solaar": {
+    "aliases": [
+      "logitech-udev-rules"
+    ],
     "attr": "solaar",
     "module": "nix_solaar",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -162571,6 +162580,9 @@
     "variable": "nix_solana_platform_tools"
   },
   "solanum": {
+    "aliases": [
+      "gnome-solanum"
+    ],
     "attr": "solanum",
     "module": "nix_solanum",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -162708,14 +162720,80 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sonar"
   },
+  "sonar-scanner-cli": {
+    "aliases": [
+      "sonar-scanner-cli-minimal"
+    ],
+    "attr": "sonar-scanner-cli",
+    "module": "nix_sonar_scanner_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonar_scanner_cli"
+  },
+  "sonarlint-ls": {
+    "attr": "sonarlint-ls",
+    "module": "nix_sonarlint_ls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonarlint_ls"
+  },
+  "sonarqube-cli": {
+    "attr": "sonarqube-cli",
+    "module": "nix_sonarqube_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonarqube_cli"
+  },
+  "sonata": {
+    "attr": "sonata",
+    "module": "nix_sonata",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonata"
+  },
+  "sone": {
+    "attr": "sone",
+    "module": "nix_sone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sone"
+  },
+  "songrec": {
+    "attr": "songrec",
+    "module": "nix_songrec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_songrec"
+  },
+  "sonic-lineup": {
+    "attr": "sonic-lineup",
+    "module": "nix_sonic_lineup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonic_lineup"
+  },
+  "sonic-pi": {
+    "attr": "sonic-pi",
+    "module": "nix_sonic_pi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonic_pi"
+  },
+  "sonic-server": {
+    "attr": "sonic-server",
+    "module": "nix_sonic_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonic_server"
+  },
   "sonic-unstable": {
+    "aliases": [
+      "sonic"
+    ],
     "attr": "dependency:/nix/store/ai26rwd3f5yyfhqqpvpqhbhl6482n4gy-sonic-unstable-2020-12-27.drv",
     "module": "nix_sonic_unstable",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sonic_unstable"
   },
+  "sonic-visualiser": {
+    "attr": "sonic-visualiser",
+    "module": "nix_sonic_visualiser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonic_visualiser"
+  },
   "sonivox": {
-    "attr": "dependency:/nix/store/7rw0cxmhd6pyamvkvh4qvf011xrfgr2l-sonivox-4.0.2.drv",
+    "attr": "sonivox",
     "module": "nix_sonivox",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sonivox"
@@ -162726,6 +162804,42 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sonnet"
   },
+  "sonobuoy": {
+    "attr": "sonobuoy",
+    "module": "nix_sonobuoy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonobuoy"
+  },
+  "sonobus": {
+    "attr": "sonobus",
+    "module": "nix_sonobus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonobus"
+  },
+  "sonoscli": {
+    "attr": "sonoscli",
+    "module": "nix_sonoscli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonoscli"
+  },
+  "sonota-unstable": {
+    "attr": "sonota",
+    "module": "nix_sonota_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sonota_unstable"
+  },
+  "sony-dump": {
+    "attr": "sony-dump",
+    "module": "nix_sony_dump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sony_dump"
+  },
+  "sooperlooper": {
+    "attr": "sooperlooper",
+    "module": "nix_sooperlooper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sooperlooper"
+  },
   "sop-core": {
     "attr": "dependency:/nix/store/m2sjbjsdz8sx1z1791fr09skiyp9czji-sop-core-0.5.0.2.drv",
     "module": "nix_sop_core",
@@ -162733,10 +162847,16 @@
     "variable": "nix_sop_core"
   },
   "sope": {
-    "attr": "dependency:/nix/store/s08808dg9hdgglh5wly9bbr9j8816w79-sope-5.12.14.drv",
+    "attr": "sope",
     "module": "nix_sope",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sope"
+  },
+  "sophus": {
+    "attr": "sophus",
+    "module": "nix_sophus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sophus"
   },
   "soqt": {
     "attr": "dependency:/nix/store/la97ql2sq9c6z7y1z85xkyd7zamy37pw-soqt-1.6.4.drv",

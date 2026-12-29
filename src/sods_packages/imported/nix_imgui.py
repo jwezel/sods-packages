@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_glfw import nix_glfw
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_imgui = package(
   name='imgui',
@@ -22,6 +23,7 @@ nix_imgui = package(
   inputs=(
     nix_libglvnd,
     nix_glfw,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Bloat-free Graphical User interface for C++ with minimal dependencies',

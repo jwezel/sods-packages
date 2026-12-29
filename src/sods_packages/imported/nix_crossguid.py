@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_util_linux_minimal import nix_util_linux_minimal
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_crossguid = package(
   name='crossguid',
@@ -19,6 +20,7 @@ nix_crossguid = package(
   build_system=cmake_build_system,
   inputs=(
     nix_util_linux_minimal,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Lightweight cross platform C++ GUID/UUID library',

@@ -7,6 +7,18 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_python3_3_13_18 import nix_python3_3_13_18
 from sods_packages.imported.nix_twisted import nix_twisted
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_incremental import nix_incremental
+from sods_packages.imported.nix_automat import nix_automat
+from sods_packages.imported.nix_hyperlink import nix_hyperlink
+from sods_packages.imported.nix_constantly import nix_constantly
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_zope_interface import nix_zope_interface
 
 nix_python_mpd2 = package(
   name='python-mpd2',
@@ -24,6 +36,18 @@ nix_python_mpd2 = package(
     nix_setuptools,
     nix_python3_3_13_18,
     nix_twisted,
+    nix_packaging,
+    nix_idna,
+    nix_typing_extensions,
+    nix_wheel,
+    nix_attrs,
+    nix_installer,
+    nix_incremental,
+    nix_automat,
+    nix_hyperlink,
+    nix_constantly,
+    nix_python3,
+    nix_zope_interface,
   ),
   impure_host_toolchain=True,
   synopsis='Python client module for the Music Player Daemon',

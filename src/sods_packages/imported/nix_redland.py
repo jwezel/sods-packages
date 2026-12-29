@@ -12,6 +12,17 @@ from sods.pkgs import sqlite
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_raptor2 import nix_raptor2
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_redland = package(
   name='redland',
@@ -32,6 +43,17 @@ nix_redland = package(
     nix_gmp_with_cxx,
     nix_openssl,
     nix_libxml2_2_15_4,
+    nix_krb5,
+    nix_raptor2,
+    nix_libxcrypt,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_nghttp3,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='C libraries that provide support for the Resource Description Framework (RDF)',

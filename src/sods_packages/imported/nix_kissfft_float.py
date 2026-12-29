@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_fftw_single import nix_fftw_single
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_kissfft_float = package(
   name='kissfft-float',
@@ -22,6 +24,8 @@ nix_kissfft_float = package(
   inputs=(
     nix_fftw_single,
     nix_libpng_apng,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Mixed-radix Fast Fourier Transform based up on the KISS principle',
