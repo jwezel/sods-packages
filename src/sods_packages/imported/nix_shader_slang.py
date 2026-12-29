@@ -11,6 +11,12 @@ from sods_packages.imported.nix_lz4 import nix_lz4
 from sods_packages.imported.nix_miniz import nix_miniz
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_shader_slang = package(
   name='shader-slang',
@@ -35,6 +41,12 @@ nix_shader_slang = package(
     nix_miniz,
     nix_python3,
     nix_libxml2_2_15_4,
+    nix_spirv_tools,
+    nix_cmake,
+    nix_xorgproto,
+    nix_spirv_headers,
+    nix_libxml2,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Shading language that makes it easier to build and maintain large shader codebases in a modular and extensible fashion',

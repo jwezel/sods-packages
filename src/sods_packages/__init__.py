@@ -3125,6 +3125,7 @@ from sods_packages.imported.nix_SDL_sound import nix_SDL_sound
 from sods_packages.imported.nix_SDL_stretch import nix_SDL_stretch
 from sods_packages.imported.nix_SDL_ttf import nix_SDL_ttf
 from sods_packages.imported.nix_SDL_ttf_2_0_11_unstable_2026_07_05 import nix_SDL_ttf_2_0_11_unstable_2026_07_05
+from sods_packages.imported.nix_SG_323 import nix_SG_323
 from sods_packages.imported.nix_SGMLSpm import nix_SGMLSpm
 from sods_packages.imported.nix_SHA import nix_SHA
 from sods_packages.imported.nix_SIRIUS import nix_SIRIUS
@@ -5572,6 +5573,7 @@ from sods_packages.imported.nix_azure_artifacts_credprovider import nix_azure_ar
 from sods_packages.imported.nix_azure_cli import nix_azure_cli
 from sods_packages.imported.nix_azure_common import nix_azure_common
 from sods_packages.imported.nix_azure_core import nix_azure_core
+from sods_packages.imported.nix_azure_dcap_client import nix_azure_dcap_client
 from sods_packages.imported.nix_azure_functions_core_tools import nix_azure_functions_core_tools
 from sods_packages.imported.nix_azure_identity import nix_azure_identity
 from sods_packages.imported.nix_azure_keyvault_keys import nix_azure_keyvault_keys
@@ -25545,11 +25547,30 @@ from sods_packages.imported.nix_sfsexp import nix_sfsexp
 from sods_packages.imported.nix_sftool import nix_sftool
 from sods_packages.imported.nix_sftool_gui import nix_sftool_gui
 from sods_packages.imported.nix_sftpgo import nix_sftpgo
+from sods_packages.imported.nix_sftpgo_plugin_auth import nix_sftpgo_plugin_auth
+from sods_packages.imported.nix_sftpman import nix_sftpman
+from sods_packages.imported.nix_sfwbar import nix_sfwbar
+from sods_packages.imported.nix_sfxr import nix_sfxr
+from sods_packages.imported.nix_sfxr_qt import nix_sfxr_qt
+from sods_packages.imported.nix_sfz import nix_sfz
 from sods_packages.imported.nix_sg3_utils import nix_sg3_utils
+from sods_packages.imported.nix_sgdboop import nix_sgdboop
+from sods_packages.imported.nix_sgfutils import nix_sgfutils
 from sods_packages.imported.nix_sgp4 import nix_sgp4
+from sods_packages.imported.nix_sgt_puzzles import nix_sgt_puzzles
+from sods_packages.imported.nix_sgx_psw import nix_sgx_psw
+from sods_packages.imported.nix_sgxs_tools import nix_sgxs_tools
 from sods_packages.imported.nix_sh import nix_sh
+from sods_packages.imported.nix_sh4d0wup import nix_sh4d0wup
 from sods_packages.imported.nix_sha import nix_sha
+from sods_packages.imported.nix_sha1collisiondetection import nix_sha1collisiondetection
+from sods_packages.imported.nix_sha2wordlist import nix_sha2wordlist
+from sods_packages.imported.nix_shaarli import nix_shaarli
+from sods_packages.imported.nix_shab import nix_shab
+from sods_packages.imported.nix_shabnam_fonts import nix_shabnam_fonts
+from sods_packages.imported.nix_shadcn import nix_shadcn
 from sods_packages.imported.nix_shader_slang import nix_shader_slang
+from sods_packages.imported.nix_shaderbg import nix_shaderbg
 from sods_packages.imported.nix_shaderc import nix_shaderc
 from sods_packages.imported.nix_shaderc_net import nix_shaderc_net
 from sods_packages.imported.nix_shadow import nix_shadow
@@ -30004,6 +30025,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SDL_stretch', nix_SDL_stretch),
   ('SDL_ttf', nix_SDL_ttf),
   ('SDL_ttf-2.0.11-unstable-2026-07-05', nix_SDL_ttf_2_0_11_unstable_2026_07_05),
+  ('SG-323', nix_SG_323),
   ('SGMLSpm', nix_SGMLSpm),
   ('SHA', nix_SHA),
   ('SIRIUS', nix_SIRIUS),
@@ -32451,6 +32473,7 @@ PACKAGES: Map[str, Package] = Map([
   ('azure-cli', nix_azure_cli),
   ('azure-common', nix_azure_common),
   ('azure-core', nix_azure_core),
+  ('azure-dcap-client', nix_azure_dcap_client),
   ('azure-functions-core-tools', nix_azure_functions_core_tools),
   ('azure-identity', nix_azure_identity),
   ('azure-keyvault-keys', nix_azure_keyvault_keys),
@@ -52424,11 +52447,30 @@ PACKAGES: Map[str, Package] = Map([
   ('sftool', nix_sftool),
   ('sftool-gui', nix_sftool_gui),
   ('sftpgo', nix_sftpgo),
+  ('sftpgo-plugin-auth', nix_sftpgo_plugin_auth),
+  ('sftpman', nix_sftpman),
+  ('sfwbar', nix_sfwbar),
+  ('sfxr', nix_sfxr),
+  ('sfxr-qt', nix_sfxr_qt),
+  ('sfz', nix_sfz),
   ('sg3_utils', nix_sg3_utils),
+  ('sgdboop', nix_sgdboop),
+  ('sgfutils', nix_sgfutils),
   ('sgp4', nix_sgp4),
+  ('sgt-puzzles', nix_sgt_puzzles),
+  ('sgx-psw', nix_sgx_psw),
+  ('sgxs-tools', nix_sgxs_tools),
   ('sh', nix_sh),
+  ('sh4d0wup', nix_sh4d0wup),
   ('sha', nix_sha),
+  ('sha1collisiondetection', nix_sha1collisiondetection),
+  ('sha2wordlist', nix_sha2wordlist),
+  ('shaarli', nix_shaarli),
+  ('shab', nix_shab),
+  ('shabnam-fonts', nix_shabnam_fonts),
+  ('shadcn', nix_shadcn),
   ('shader-slang', nix_shader_slang),
+  ('shaderbg', nix_shaderbg),
   ('shaderc', nix_shaderc),
   ('shaderc.net', nix_shaderc_net),
   ('shadow', nix_shadow),

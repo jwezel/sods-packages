@@ -18767,6 +18767,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SDL_ttf_2_0_11_unstable_2026_07_05"
   },
+  "SG-323": {
+    "attr": "sg-323",
+    "module": "nix_SG_323",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SG_323"
+  },
   "SGMLSpm": {
     "attr": "dependency:/nix/store/cd8xifhfvhypv308bpi64p0g8ym49ncn-perl5.42.3-SGMLSpm-1.1.drv",
     "module": "nix_SGMLSpm",
@@ -33623,6 +33629,12 @@
     "module": "nix_azure_core",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_azure_core"
+  },
+  "azure-dcap-client": {
+    "attr": "sgx-azure-dcap-client",
+    "module": "nix_azure_dcap_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_azure_dcap_client"
   },
   "azure-functions-core-tools": {
     "attr": "azure-functions-core-tools",
@@ -156836,17 +156848,86 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sftpgo"
   },
+  "sftpgo-plugin-auth": {
+    "attr": "sftpgo-plugin-auth",
+    "module": "nix_sftpgo_plugin_auth",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sftpgo_plugin_auth"
+  },
+  "sftpman": {
+    "attr": "sftpman",
+    "module": "nix_sftpman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sftpman"
+  },
+  "sfwbar": {
+    "attr": "sfwbar",
+    "module": "nix_sfwbar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sfwbar"
+  },
+  "sfxr": {
+    "attr": "sfxr",
+    "module": "nix_sfxr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sfxr"
+  },
+  "sfxr-qt": {
+    "attr": "sfxr-qt",
+    "module": "nix_sfxr_qt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sfxr_qt"
+  },
+  "sfz": {
+    "attr": "sfz",
+    "module": "nix_sfz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sfz"
+  },
   "sg3_utils": {
-    "attr": "dependency:/nix/store/ak771zsq4hq3hc44b2h5d9j3l2cj71xw-sg3_utils-1.49.drv",
+    "attr": "sg3_utils",
     "module": "nix_sg3_utils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sg3_utils"
   },
+  "sgdboop": {
+    "attr": "sgdboop",
+    "module": "nix_sgdboop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sgdboop"
+  },
+  "sgfutils": {
+    "attr": "sgfutils",
+    "module": "nix_sgfutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sgfutils"
+  },
   "sgp4": {
-    "attr": "dependency:/nix/store/ix8986nyndg62g64x9zbrrd0jg8rq2vl-sgp4-unstable-2022-11-13.drv",
+    "attr": "sgp4",
     "module": "nix_sgp4",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sgp4"
+  },
+  "sgt-puzzles": {
+    "aliases": [
+      "sgt-puzzles-mobile"
+    ],
+    "attr": "sgt-puzzles",
+    "module": "nix_sgt_puzzles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sgt_puzzles"
+  },
+  "sgx-psw": {
+    "attr": "sgx-psw",
+    "module": "nix_sgx_psw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sgx_psw"
+  },
+  "sgxs-tools": {
+    "attr": "sgxs-tools",
+    "module": "nix_sgxs_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sgxs_tools"
   },
   "sh": {
     "attr": "dependency:/nix/store/hdi9lzwq3nq41gy3cakvgsbzhcrpqq2j-python3.14-sh-2.3.0.drv",
@@ -156854,17 +156935,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sh"
   },
+  "sh4d0wup": {
+    "attr": "sh4d0wup",
+    "module": "nix_sh4d0wup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sh4d0wup"
+  },
   "sha": {
     "attr": "dependency:/nix/store/v9n112j5xpxdganaxklq3l6r72mjqfdq-ocaml5.5.2-sha-1.15.4.drv",
     "module": "nix_sha",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sha"
   },
+  "sha1collisiondetection": {
+    "attr": "sha1collisiondetection",
+    "module": "nix_sha1collisiondetection",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sha1collisiondetection"
+  },
+  "sha2wordlist": {
+    "attr": "sha2wordlist",
+    "module": "nix_sha2wordlist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sha2wordlist"
+  },
+  "shaarli": {
+    "attr": "shaarli",
+    "module": "nix_shaarli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shaarli"
+  },
+  "shab": {
+    "attr": "shab",
+    "module": "nix_shab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shab"
+  },
+  "shabnam-fonts": {
+    "attr": "shabnam-fonts",
+    "module": "nix_shabnam_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shabnam_fonts"
+  },
+  "shadcn": {
+    "attr": "shadcn",
+    "module": "nix_shadcn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shadcn"
+  },
   "shader-slang": {
-    "attr": "dependency:/nix/store/lg8fhhfspcn276z7mp6j95bz23bgl2ab-shader-slang-2026.21.drv",
+    "attr": "shader-slang",
     "module": "nix_shader_slang",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shader_slang"
+  },
+  "shaderbg": {
+    "attr": "shaderbg",
+    "module": "nix_shaderbg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shaderbg"
   },
   "shaderc": {
     "attr": "dependency:/nix/store/q5g0i3k8i341gpc8l6in8wxrbbbxnzsq-shaderc-2026.1.drv",

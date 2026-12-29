@@ -4,6 +4,13 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_aws_lc import nix_aws_lc
+from sods_packages.imported.nix_capnproto import nix_capnproto
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_sequoia_sq = package(
   name='sequoia-sq',
@@ -16,6 +23,15 @@ nix_sequoia_sq = package(
     directory=True,
   ),
   build_system=cargo_build_system,
+  inputs=(
+    nix_aws_lc,
+    nix_capnproto,
+    nix_gmp_with_cxx,
+    nix_rustc,
+    nix_nettle,
+    nix_openssl,
+    nix_cargo,
+  ),
   impure_host_toolchain=True,
   synopsis='Command line application exposing a useful set of OpenPGP functionality for common tasks',
   home_page='https://sequoia-pgp.org/',
