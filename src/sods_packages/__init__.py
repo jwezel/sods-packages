@@ -16196,6 +16196,7 @@ from sods_packages.imported.nix_libopenglrecorder import nix_libopenglrecorder
 from sods_packages.imported.nix_libopenmpt import nix_libopenmpt
 from sods_packages.imported.nix_libopenmpt_modplug import nix_libopenmpt_modplug
 from sods_packages.imported.nix_libopenraw import nix_libopenraw
+from sods_packages.imported.nix_libopenrazer import nix_libopenrazer
 from sods_packages.imported.nix_libopenshot import nix_libopenshot
 from sods_packages.imported.nix_libopenshot_audio import nix_libopenshot_audio
 from sods_packages.imported.nix_libopensmtpd import nix_libopensmtpd
@@ -23374,7 +23375,31 @@ from sods_packages.imported.nix_raylib_games import nix_raylib_games
 from sods_packages.imported.nix_raysession import nix_raysession
 from sods_packages.imported.nix_raze import nix_raze
 from sods_packages.imported.nix_razer_cli import nix_razer_cli
+from sods_packages.imported.nix_razergenie import nix_razergenie
+from sods_packages.imported.nix_rbdoom_3_bfg import nix_rbdoom_3_bfg
+from sods_packages.imported.nix_rbenv import nix_rbenv
+from sods_packages.imported.nix_rbitcoin import nix_rbitcoin
+from sods_packages.imported.nix_rblake2sum import nix_rblake2sum
+from sods_packages.imported.nix_rblake3sum import nix_rblake3sum
+from sods_packages.imported.nix_rbspy import nix_rbspy
+from sods_packages.imported.nix_rbw import nix_rbw
+from sods_packages.imported.nix_rc import nix_rc
+from sods_packages.imported.nix_rc_9front import nix_rc_9front
+from sods_packages.imported.nix_rclip import nix_rclip
+from sods_packages.imported.nix_rclone import nix_rclone
+from sods_packages.imported.nix_rclone_browser import nix_rclone_browser
+from sods_packages.imported.nix_rclone_ui import nix_rclone_ui
+from sods_packages.imported.nix_rcm import nix_rcm
+from sods_packages.imported.nix_rcodesign import nix_rcodesign
+from sods_packages.imported.nix_rcon import nix_rcon
+from sods_packages.imported.nix_rcon_cli import nix_rcon_cli
+from sods_packages.imported.nix_rconc import nix_rconc
+from sods_packages.imported.nix_rcp import nix_rcp
+from sods_packages.imported.nix_rcs import nix_rcs
+from sods_packages.imported.nix_rcshist import nix_rcshist
 from sods_packages.imported.nix_rcssmin import nix_rcssmin
+from sods_packages.imported.nix_rdap import nix_rdap
+from sods_packages.imported.nix_rdbtools import nix_rdbtools
 from sods_packages.imported.nix_rdfind import nix_rdfind
 from sods_packages.imported.nix_rdflib import nix_rdflib
 from sods_packages.imported.nix_rdkafka import nix_rdkafka
@@ -41291,6 +41316,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libopenmpt', nix_libopenmpt),
   ('libopenmpt-modplug', nix_libopenmpt_modplug),
   ('libopenraw', nix_libopenraw),
+  ('libopenrazer', nix_libopenrazer),
   ('libopenshot', nix_libopenshot),
   ('libopenshot-audio', nix_libopenshot_audio),
   ('libopensmtpd', nix_libopensmtpd),
@@ -48469,7 +48495,31 @@ PACKAGES: Map[str, Package] = Map([
   ('raysession', nix_raysession),
   ('raze', nix_raze),
   ('razer-cli', nix_razer_cli),
+  ('razergenie', nix_razergenie),
+  ('rbdoom-3-bfg', nix_rbdoom_3_bfg),
+  ('rbenv', nix_rbenv),
+  ('rbitcoin', nix_rbitcoin),
+  ('rblake2sum', nix_rblake2sum),
+  ('rblake3sum', nix_rblake3sum),
+  ('rbspy', nix_rbspy),
+  ('rbw', nix_rbw),
+  ('rc', nix_rc),
+  ('rc-9front', nix_rc_9front),
+  ('rclip', nix_rclip),
+  ('rclone', nix_rclone),
+  ('rclone-browser', nix_rclone_browser),
+  ('rclone-ui', nix_rclone_ui),
+  ('rcm', nix_rcm),
+  ('rcodesign', nix_rcodesign),
+  ('rcon', nix_rcon),
+  ('rcon-cli', nix_rcon_cli),
+  ('rconc', nix_rconc),
+  ('rcp', nix_rcp),
+  ('rcs', nix_rcs),
+  ('rcshist', nix_rcshist),
   ('rcssmin', nix_rcssmin),
+  ('rdap', nix_rdap),
+  ('rdbtools', nix_rdbtools),
   ('rdfind', nix_rdfind),
   ('rdflib', nix_rdflib),
   ('rdkafka', nix_rdkafka),

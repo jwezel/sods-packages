@@ -99221,6 +99221,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libopenraw"
   },
+  "libopenrazer": {
+    "attr": "dependency:/nix/store/8c51fzdrdjgfwbpq8nxbhqhs1m1zfywy-libopenrazer-0.4.0.drv",
+    "module": "nix_libopenrazer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libopenrazer"
+  },
   "libopenshot": {
     "attr": "libopenshot",
     "module": "nix_libopenshot",
@@ -143542,11 +143548,155 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_razer_cli"
   },
+  "razergenie": {
+    "attr": "razergenie",
+    "module": "nix_razergenie",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_razergenie"
+  },
+  "rbdoom-3-bfg": {
+    "attr": "rbdoom-3-bfg",
+    "module": "nix_rbdoom_3_bfg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rbdoom_3_bfg"
+  },
+  "rbenv": {
+    "attr": "rbenv",
+    "module": "nix_rbenv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rbenv"
+  },
+  "rbitcoin": {
+    "attr": "rbitcoin",
+    "module": "nix_rbitcoin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rbitcoin"
+  },
+  "rblake2sum": {
+    "attr": "rblake2sum",
+    "module": "nix_rblake2sum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rblake2sum"
+  },
+  "rblake3sum": {
+    "attr": "rblake3sum",
+    "module": "nix_rblake3sum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rblake3sum"
+  },
+  "rbspy": {
+    "attr": "rbspy",
+    "module": "nix_rbspy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rbspy"
+  },
+  "rbw": {
+    "attr": "rbw",
+    "module": "nix_rbw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rbw"
+  },
+  "rc": {
+    "attr": "rc",
+    "module": "nix_rc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rc"
+  },
+  "rc-9front": {
+    "attr": "rc-9front",
+    "module": "nix_rc_9front",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rc_9front"
+  },
+  "rclip": {
+    "attr": "rclip",
+    "module": "nix_rclip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rclip"
+  },
+  "rclone": {
+    "attr": "rclone",
+    "module": "nix_rclone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rclone"
+  },
+  "rclone-browser": {
+    "attr": "rclone-browser",
+    "module": "nix_rclone_browser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rclone_browser"
+  },
+  "rclone-ui": {
+    "attr": "rclone-ui",
+    "module": "nix_rclone_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rclone_ui"
+  },
+  "rcm": {
+    "attr": "rcm",
+    "module": "nix_rcm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rcm"
+  },
+  "rcodesign": {
+    "attr": "rcodesign",
+    "module": "nix_rcodesign",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rcodesign"
+  },
+  "rcon": {
+    "attr": "rcon",
+    "module": "nix_rcon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rcon"
+  },
+  "rcon-cli": {
+    "attr": "rcon-cli",
+    "module": "nix_rcon_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rcon_cli"
+  },
+  "rconc": {
+    "attr": "rconc",
+    "module": "nix_rconc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rconc"
+  },
+  "rcp": {
+    "attr": "rcp",
+    "module": "nix_rcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rcp"
+  },
+  "rcs": {
+    "attr": "rcs",
+    "module": "nix_rcs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rcs"
+  },
+  "rcshist": {
+    "attr": "rcshist",
+    "module": "nix_rcshist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rcshist"
+  },
   "rcssmin": {
     "attr": "dependency:/nix/store/8hxfjn9pikzyymf2r0s741lrz9xv5vn4-python3.14-rcssmin-1.2.2.drv",
     "module": "nix_rcssmin",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rcssmin"
+  },
+  "rdap": {
+    "attr": "rdap",
+    "module": "nix_rdap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rdap"
+  },
+  "rdbtools": {
+    "attr": "rdbtools",
+    "module": "nix_rdbtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rdbtools"
   },
   "rdfind": {
     "attr": "dependency:/nix/store/hsaij3xhjkpchrh99zx0x7zx7l7v3lp8-rdfind-1.8.0.drv",
