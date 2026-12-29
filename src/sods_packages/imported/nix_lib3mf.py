@@ -9,6 +9,8 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_libzip import nix_libzip
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_lib3mf = package(
   name='lib3mf',
@@ -28,6 +30,8 @@ nix_lib3mf = package(
     nix_libzip,
     nix_gtest,
     nix_openssl,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Reference implementation of the 3D Manufacturing Format file standard',

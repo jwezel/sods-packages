@@ -31,6 +31,63 @@ from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_double_conversion import nix_double_conversion
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_qtbase import nix_qtbase
+from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
+from sods_packages.imported.nix_libxslt import nix_libxslt
+from sods_packages.imported.nix_qtmultimedia import nix_qtmultimedia
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
+from sods_packages.imported.nix_libxcb_image import nix_libxcb_image
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_librsvg import nix_librsvg
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_gtk_3 import nix_gtk_3
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_lndir import nix_lndir
+from sods_packages.imported.nix_qtquickcontrols import nix_qtquickcontrols
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_qtwayland import nix_qtwayland
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_cgal import nix_cgal
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_qtsvg import nix_qtsvg
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
 
 nix_openscad = package(
   name='openscad',
@@ -72,6 +129,63 @@ nix_openscad = package(
     nix_double_conversion,
     nix_wayland_protocols,
     nix_qtbase,
+    nix_libxcb_wm,
+    nix_pcre2,
+    nix_libxdamage,
+    nix_libxcb_keysyms,
+    nix_libxslt,
+    nix_qtmultimedia,
+    nix_gnum4,
+    nix_expat,
+    nix_libice,
+    nix_libxcb_render_util,
+    nix_libxcb_image,
+    nix_libsm,
+    nix_pango,
+    nix_librsvg,
+    nix_brotli,
+    nix_libdrm,
+    nix_libxrandr,
+    nix_cups,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_libxkbcommon,
+    nix_gtk_3,
+    nix_libx11,
+    nix_lerc,
+    nix_icu4c,
+    nix_libxcursor,
+    nix_dbus,
+    nix_at_spi2_core,
+    nix_libxcomposite,
+    nix_graphite2,
+    nix_lndir,
+    nix_qtquickcontrols,
+    nix_systemd_minimal_libs,
+    nix_qtwayland,
+    nix_libxau,
+    nix_qtdeclarative,
+    nix_libxrender,
+    nix_fribidi,
+    nix_libtiff,
+    nix_openssl,
+    nix_gsettings_desktop_schemas,
+    nix_cgal,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libxi,
+    nix_qtsvg,
+    nix_libxfixes,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_gdk_pixbuf,
+    nix_libxcb_util,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
+    nix_libxinerama,
   ),
   impure_host_toolchain=True,
   synopsis='3D parametric model compiler',

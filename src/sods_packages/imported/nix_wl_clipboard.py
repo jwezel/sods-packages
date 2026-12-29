@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_wayland import nix_wayland
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_wl_clipboard = package(
   name='wl-clipboard',
@@ -23,6 +26,9 @@ nix_wl_clipboard = package(
     nix_wayland,
     nix_wayland_scanner,
     nix_wayland_protocols,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Command-line copy/paste utilities for Wayland',

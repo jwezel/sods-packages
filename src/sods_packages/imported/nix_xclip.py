@@ -6,6 +6,16 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import bash
 from sods_packages.imported.nix_libxmu import nix_libxmu
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_xclip = package(
   name='xclip',
@@ -22,6 +32,16 @@ nix_xclip = package(
   inputs=(
     bash,
     nix_libxmu,
+    nix_libtool,
+    nix_gnum4,
+    nix_libice,
+    nix_libsm,
+    nix_gettext,
+    nix_libx11,
+    nix_libxt,
+    nix_autoconf,
+    nix_automake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Tool to access the X clipboard from a console application',

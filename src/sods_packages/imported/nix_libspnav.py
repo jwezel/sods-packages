@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_libspnav = package(
   name='libspnav',
@@ -20,6 +21,7 @@ nix_libspnav = package(
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libx11,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Device driver and SDK for 3Dconnexion 3D input devices',

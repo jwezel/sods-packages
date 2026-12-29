@@ -11,6 +11,12 @@ from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_glew import nix_glew
 from sods_packages.imported.nix_freeglut import nix_freeglut
 from sods_packages.imported.nix_libxmu import nix_libxmu
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_opencsg = package(
   name='opencsg',
@@ -29,6 +35,12 @@ nix_opencsg = package(
     nix_glew,
     nix_freeglut,
     nix_libxmu,
+    nix_libice,
+    nix_libsm,
+    nix_libxt,
+    nix_libxau,
+    nix_cmake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Constructive Solid Geometry library',

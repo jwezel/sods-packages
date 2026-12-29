@@ -26361,8 +26361,32 @@ from sods_packages.imported.nix_snid import nix_snid
 from sods_packages.imported.nix_sniffcrack import nix_sniffcrack
 from sods_packages.imported.nix_sniffglue import nix_sniffglue
 from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_sniffnet import nix_sniffnet
 from sods_packages.imported.nix_sniglet import nix_sniglet
+from sods_packages.imported.nix_snip import nix_snip
+from sods_packages.imported.nix_snipaste import nix_snipaste
+from sods_packages.imported.nix_snipe_it import nix_snipe_it
+from sods_packages.imported.nix_snipes import nix_snipes
+from sods_packages.imported.nix_snippetexpander import nix_snippetexpander
+from sods_packages.imported.nix_snippetexpanderd import nix_snippetexpanderd
+from sods_packages.imported.nix_snippetexpandergui import nix_snippetexpandergui
+from sods_packages.imported.nix_snippetexpanderx import nix_snippetexpanderx
+from sods_packages.imported.nix_snippetpixie import nix_snippetpixie
+from sods_packages.imported.nix_sniproxy import nix_sniproxy
+from sods_packages.imported.nix_snips_sh import nix_snips_sh
+from sods_packages.imported.nix_snipt import nix_snipt
+from sods_packages.imported.nix_snis import nix_snis
+from sods_packages.imported.nix_snis_assets import nix_snis_assets
+from sods_packages.imported.nix_snitch import nix_snitch
+from sods_packages.imported.nix_snixembed import nix_snixembed
+from sods_packages.imported.nix_snmalloc import nix_snmalloc
 from sods_packages.imported.nix_snmp_exporter import nix_snmp_exporter
+from sods_packages.imported.nix_snmpcheck import nix_snmpcheck
+from sods_packages.imported.nix_snmpen import nix_snmpen
+from sods_packages.imported.nix_snobol4 import nix_snobol4
+from sods_packages.imported.nix_snoop import nix_snoop
+from sods_packages.imported.nix_snooze import nix_snooze
+from sods_packages.imported.nix_snore import nix_snore
 from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
 from sods_packages.imported.nix_snowflake import nix_snowflake
 from sods_packages.imported.nix_soapysdr import nix_soapysdr
@@ -27323,6 +27347,7 @@ from sods_packages.imported.nix_wstsound import nix_wstsound
 from sods_packages.imported.nix_wt import nix_wt
 from sods_packages.imported.nix_wtf8 import nix_wtf8
 from sods_packages.imported.nix_wtforms import nix_wtforms
+from sods_packages.imported.nix_wtype import nix_wtype
 from sods_packages.imported.nix_wuffs import nix_wuffs
 from sods_packages.imported.nix_wuss import nix_wuss
 from sods_packages.imported.nix_wxinspector import nix_wxinspector
@@ -53967,8 +53992,32 @@ PACKAGES: Map[str, Package] = Map([
   ('sniffcrack', nix_sniffcrack),
   ('sniffglue', nix_sniffglue),
   ('sniffio', nix_sniffio),
+  ('sniffnet', nix_sniffnet),
   ('sniglet', nix_sniglet),
+  ('snip', nix_snip),
+  ('snipaste', nix_snipaste),
+  ('snipe-it', nix_snipe_it),
+  ('snipes', nix_snipes),
+  ('snippetexpander', nix_snippetexpander),
+  ('snippetexpanderd', nix_snippetexpanderd),
+  ('snippetexpandergui', nix_snippetexpandergui),
+  ('snippetexpanderx', nix_snippetexpanderx),
+  ('snippetpixie', nix_snippetpixie),
+  ('sniproxy', nix_sniproxy),
+  ('snips-sh', nix_snips_sh),
+  ('snipt', nix_snipt),
+  ('snis', nix_snis),
+  ('snis_assets', nix_snis_assets),
+  ('snitch', nix_snitch),
+  ('snixembed', nix_snixembed),
+  ('snmalloc', nix_snmalloc),
   ('snmp_exporter', nix_snmp_exporter),
+  ('snmpcheck', nix_snmpcheck),
+  ('snmpen', nix_snmpen),
+  ('snobol4', nix_snobol4),
+  ('snoop', nix_snoop),
+  ('snooze', nix_snooze),
+  ('snore', nix_snore),
   ('snowballstemmer', nix_snowballstemmer),
   ('snowflake', nix_snowflake),
   ('soapysdr', nix_soapysdr),
@@ -54929,6 +54978,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wt', nix_wt),
   ('wtf8', nix_wtf8),
   ('wtforms', nix_wtforms),
+  ('wtype', nix_wtype),
   ('wuffs', nix_wuffs),
   ('wuss', nix_wuss),
   ('wxinspector', nix_wxinspector),
