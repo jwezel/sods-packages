@@ -137839,6 +137839,48 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pwru"
   },
+  "pwsafe": {
+    "attr": "pwsafe",
+    "module": "nix_pwsafe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwsafe"
+  },
+  "pwvucontrol": {
+    "attr": "pwvucontrol",
+    "module": "nix_pwvucontrol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pwvucontrol"
+  },
+  "px0": {
+    "attr": "px0",
+    "module": "nix_px0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_px0"
+  },
+  "pxa-mkbootimg": {
+    "attr": "pxa-mkbootimg",
+    "module": "nix_pxa_mkbootimg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pxa_mkbootimg"
+  },
+  "pxattr": {
+    "attr": "pxattr",
+    "module": "nix_pxattr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pxattr"
+  },
+  "pxder": {
+    "attr": "pxder",
+    "module": "nix_pxder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pxder"
+  },
+  "pxz": {
+    "attr": "pxz",
+    "module": "nix_pxz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pxz"
+  },
   "py": {
     "attr": "dependency:/nix/store/1b6548gq09g3n8y7gpin0y56wcfdg0r5-python3.14-py-1.11.0.drv",
     "module": "nix_py",
@@ -137863,17 +137905,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_py_partiql_parser"
   },
+  "py-spy": {
+    "attr": "py-spy",
+    "module": "nix_py_spy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_py_spy"
+  },
   "py-ubjson": {
     "attr": "dependency:/nix/store/rxh5srz652kf5vkpvg0s47q0n84x22h4-python3.14-py-ubjson-0.16.1.drv",
     "module": "nix_py_ubjson",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_py_ubjson"
   },
+  "py3c": {
+    "attr": "py3c",
+    "module": "nix_py3c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_py3c"
+  },
+  "py3dtiles": {
+    "attr": "py3dtiles",
+    "module": "nix_py3dtiles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_py3dtiles"
+  },
   "py4j": {
     "attr": "dependency:/nix/store/11ld7bl1f0ml012jv8nvdr9x3i66kpfg-python3.14-py4j-0.10.9.9.drv",
     "module": "nix_py4j",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_py4j"
+  },
+  "py65": {
+    "attr": "py65",
+    "module": "nix_py65",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_py65"
+  },
+  "py7zr": {
+    "attr": "py7zr",
+    "module": "nix_py7zr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_py7zr"
   },
   "pyaaf2": {
     "attr": "dependency:/nix/store/0s9d919javzyihhs71s9sq5llrh66dqj-python3.14-pyaaf2-1.7.1.drv",
@@ -137898,6 +137970,12 @@
     "module": "nix_pyaml",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyaml"
+  },
+  "pyamlboot": {
+    "attr": "pyamlboot",
+    "module": "nix_pyamlboot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyamlboot"
   },
   "pyarrow": {
     "attr": "dependency:/nix/store/pqgglhawkphm9br37vz2fik8ri5bph5z-python3.14-pyarrow-24.0.0.drv",
@@ -137953,6 +138031,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyaudio"
   },
+  "pybibget": {
+    "attr": "pybibget",
+    "module": "nix_pybibget",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pybibget"
+  },
   "pybind11": {
     "attr": "dependency:/nix/store/q0iqrcw7jb6k0kdmqnx9frybyh8gg4d4-python3.14-pybind11-3.1.0.drv",
     "module": "nix_pybind11",
@@ -137995,6 +138079,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pybreaker"
   },
+  "pybugz": {
+    "attr": "pybugz",
+    "module": "nix_pybugz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pybugz"
+  },
   "pycairo": {
     "attr": "dependency:/nix/store/mpdamqarl9k1i4l6m0mabjk2idnhl2ib-python3.14-pycairo-1.29.0.drv",
     "module": "nix_pycairo",
@@ -138013,11 +138103,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pycares"
   },
+  "pycdc": {
+    "attr": "pycdc",
+    "module": "nix_pycdc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pycdc"
+  },
   "pycdlib": {
     "attr": "dependency:/nix/store/nppymplhjsiljdj100cln8hn707idkij-python3.14-pycdlib-1.22.0.drv",
     "module": "nix_pycdlib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pycdlib"
+  },
+  "pycflow2dot": {
+    "attr": "pycflow2dot",
+    "module": "nix_pycflow2dot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pycflow2dot"
+  },
+  "pycharm": {
+    "attr": "pycharm",
+    "module": "nix_pycharm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pycharm"
+  },
+  "pycharm-oss": {
+    "attr": "pycharm-oss",
+    "module": "nix_pycharm_oss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pycharm_oss"
+  },
+  "pychess": {
+    "attr": "pychess",
+    "module": "nix_pychess",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pychess"
   },
   "pychromecast": {
     "attr": "dependency:/nix/store/206r6s9b3wlzh69723lgp2zq4fyxs3xf-python3.14-pychromecast-14.1.1.drv",
@@ -138031,11 +138151,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyclipper"
   },
+  "pycobertura": {
+    "attr": "pycobertura",
+    "module": "nix_pycobertura",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pycobertura"
+  },
   "pycodestyle": {
     "attr": "dependency:/nix/store/kbyxbx6jalpf9war6yxjli8v7fkcp3wv-python3.14-pycodestyle-2.15.0.drv",
     "module": "nix_pycodestyle",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pycodestyle"
+  },
+  "pycoin": {
+    "attr": "pycoin",
+    "module": "nix_pycoin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pycoin"
   },
   "pycollada": {
     "attr": "dependency:/nix/store/x6zir31d30czcxpj5vfnsnb730sbg0cz-python3.14-pycollada-0.9.3.drv",
@@ -138054,6 +138186,12 @@
     "module": "nix_pycparser",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pycparser"
+  },
+  "pycritty": {
+    "attr": "pycritty",
+    "module": "nix_pycritty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pycritty"
   },
   "pycryptodome": {
     "attr": "dependency:/nix/store/fc1fvsq5yfksd574vr4iyk5qnlbiwjhj-python3.14-pycryptodome-3.24.1.drv",
@@ -138132,6 +138270,12 @@
     "module": "nix_pydeck",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pydeck"
+  },
+  "pydeps": {
+    "attr": "pydeps",
+    "module": "nix_pydeps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pydeps"
   },
   "pydicom": {
     "attr": "dependency:/nix/store/0mlwscsg4n468q6xdykh10diqp9iip5q-python3.14-pydicom-3.0.2.drv",
@@ -148591,6 +148735,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_w3m"
   },
+  "wacz": {
+    "attr": "py-wacz",
+    "module": "nix_wacz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wacz"
+  },
   "waffle": {
     "attr": "dependency:/nix/store/c1jk3pllnigz24ps5k499clnns71mwcw-waffle-1.8.3.drv",
     "module": "nix_waffle",
@@ -150375,6 +150525,12 @@
     "module": "nix_yt_dlp_ejs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yt_dlp_ejs"
+  },
+  "yubikey-personalization": {
+    "attr": "dependency:/nix/store/hxffa4alzgq0axsvcqcwr86rzidrys7x-yubikey-personalization-1.20.0.drv",
+    "module": "nix_yubikey_personalization",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_yubikey_personalization"
   },
   "yuge": {
     "attr": "alephone-yuge",
