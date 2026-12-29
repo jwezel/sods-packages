@@ -27603,6 +27603,7 @@ from sods_packages.imported.nix_svls import nix_svls
 from sods_packages.imported.nix_svn_all_fast_export import nix_svn_all_fast_export
 from sods_packages.imported.nix_svn2git import nix_svn2git
 from sods_packages.imported.nix_svndumpsanitizer import nix_svndumpsanitizer
+from sods_packages.imported.nix_svp import nix_svp
 from sods_packages.imported.nix_svrcore import nix_svrcore
 from sods_packages.imported.nix_svt_av1 import nix_svt_av1
 from sods_packages.imported.nix_svt_av1_hdr import nix_svt_av1_hdr
@@ -56310,6 +56311,7 @@ PACKAGES: Map[str, Package] = Map([
   ('svn-all-fast-export', nix_svn_all_fast_export),
   ('svn2git', nix_svn2git),
   ('svndumpsanitizer', nix_svndumpsanitizer),
+  ('svp', nix_svp),
   ('svrcore', nix_svrcore),
   ('svt-av1', nix_svt_av1),
   ('svt-av1-hdr', nix_svt_av1_hdr),

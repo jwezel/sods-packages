@@ -169410,6 +169410,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_svndumpsanitizer"
   },
+  "svp": {
+    "attr": "svp",
+    "module": "nix_svp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svp"
+  },
   "svrcore": {
     "attr": "svrcore",
     "module": "nix_svrcore",
