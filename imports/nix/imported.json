@@ -143704,8 +143704,14 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rdbtools"
   },
+  "rdedup": {
+    "attr": "rdedup",
+    "module": "nix_rdedup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rdedup"
+  },
   "rdfind": {
-    "attr": "dependency:/nix/store/hsaij3xhjkpchrh99zx0x7zx7l7v3lp8-rdfind-1.8.0.drv",
+    "attr": "rdfind",
     "module": "nix_rdfind",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rdfind"
@@ -143716,17 +143722,59 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rdflib"
   },
+  "rdiff-backup": {
+    "attr": "rdiff-backup",
+    "module": "nix_rdiff_backup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rdiff_backup"
+  },
   "rdkafka": {
-    "attr": "dependency:/nix/store/1hksi813knf97cg9wzxjfwfc15psxvdl-rdkafka-2.15.0.drv",
+    "attr": "rdkafka",
     "module": "nix_rdkafka",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rdkafka"
   },
   "rdma-core": {
-    "attr": "dependency:/nix/store/42k9jp7jwbn6wrhkhfi8d2pnlkx4pvxc-rdma-core-66.0.drv",
+    "attr": "rdma-core",
     "module": "nix_rdma_core",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rdma_core"
+  },
+  "rdocker": {
+    "attr": "rdocker",
+    "module": "nix_rdocker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rdocker"
+  },
+  "rdpgw": {
+    "attr": "rdpgw",
+    "module": "nix_rdpgw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rdpgw"
+  },
+  "rdrview": {
+    "attr": "rdrview",
+    "module": "nix_rdrview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rdrview"
+  },
+  "rdup": {
+    "attr": "rdup",
+    "module": "nix_rdup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rdup"
+  },
+  "rdwatool": {
+    "attr": "rdwatool",
+    "module": "nix_rdwatool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rdwatool"
+  },
+  "rdx": {
+    "attr": "rdx",
+    "module": "nix_rdx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rdx"
   },
   "re": {
     "attr": "dependency:/nix/store/r4b0s75q261j8iqmjgh29bxakaa1f24i-ocaml5.5.2-re-1.12.0.drv",
@@ -143734,29 +143782,95 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_re"
   },
+  "re-Isearch": {
+    "attr": "re-isearch",
+    "module": "nix_re_Isearch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_re_Isearch"
+  },
+  "re-appintentsmetadataprocessor": {
+    "attr": "re-appintentsmetadataprocessor",
+    "module": "nix_re_appintentsmetadataprocessor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_re_appintentsmetadataprocessor"
+  },
   "re-assert": {
     "attr": "dependency:/nix/store/6pad3qva8rw6awvx0dw86qaknf7yj3qr-python3.14-re-assert-1.1.0.drv",
     "module": "nix_re_assert",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_re_assert"
   },
+  "re-derq": {
+    "attr": "re-derq",
+    "module": "nix_re_derq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_re_derq"
+  },
+  "re-flex": {
+    "attr": "re-flex",
+    "module": "nix_re_flex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_re_flex"
+  },
+  "re-intentbuilderc": {
+    "attr": "re-intentbuilderc",
+    "module": "nix_re_intentbuilderc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_re_intentbuilderc"
+  },
   "re2": {
-    "attr": "dependency:/nix/store/4a3y02x1pg247ml5ilsqk05f1xccn7kz-re2-2025-11-05.drv",
+    "attr": "re2",
     "module": "nix_re2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_re2"
   },
   "re2c": {
-    "attr": "dependency:/nix/store/2k0mz969964x2w2hcia4gl7h7q7bqgwc-re2c-4.6.drv",
+    "attr": "re2c",
     "module": "nix_re2c",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_re2c"
+  },
+  "rea": {
+    "attr": "rea",
+    "module": "nix_rea",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rea"
+  },
+  "reactguard": {
+    "attr": "reactguard",
+    "module": "nix_reactguard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reactguard"
+  },
+  "reaction": {
+    "attr": "reaction",
+    "module": "nix_reaction",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reaction"
   },
   "reactivex": {
     "attr": "dependency:/nix/store/3rqjsb0h9cbj87bh8ydswlffswn1yw99-python3.14-reactivex-6.1.2.drv",
     "module": "nix_reactivex",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_reactivex"
+  },
+  "reactphysics3d": {
+    "attr": "reactphysics3d",
+    "module": "nix_reactphysics3d",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reactphysics3d"
+  },
+  "read-edid": {
+    "attr": "read-edid",
+    "module": "nix_read_edid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_read_edid"
+  },
+  "read-it-later": {
+    "attr": "read-it-later",
+    "module": "nix_read_it_later",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_read_it_later"
   },
   "readability-lxml": {
     "attr": "dependency:/nix/store/hhaarvi8gqvig4mndi4nc6fwfgwqiqgy-python3.14-readability-lxml-0.9.drv",

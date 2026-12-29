@@ -23401,15 +23401,34 @@ from sods_packages.imported.nix_rcshist import nix_rcshist
 from sods_packages.imported.nix_rcssmin import nix_rcssmin
 from sods_packages.imported.nix_rdap import nix_rdap
 from sods_packages.imported.nix_rdbtools import nix_rdbtools
+from sods_packages.imported.nix_rdedup import nix_rdedup
 from sods_packages.imported.nix_rdfind import nix_rdfind
 from sods_packages.imported.nix_rdflib import nix_rdflib
+from sods_packages.imported.nix_rdiff_backup import nix_rdiff_backup
 from sods_packages.imported.nix_rdkafka import nix_rdkafka
 from sods_packages.imported.nix_rdma_core import nix_rdma_core
+from sods_packages.imported.nix_rdocker import nix_rdocker
+from sods_packages.imported.nix_rdpgw import nix_rdpgw
+from sods_packages.imported.nix_rdrview import nix_rdrview
+from sods_packages.imported.nix_rdup import nix_rdup
+from sods_packages.imported.nix_rdwatool import nix_rdwatool
+from sods_packages.imported.nix_rdx import nix_rdx
 from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_re_Isearch import nix_re_Isearch
+from sods_packages.imported.nix_re_appintentsmetadataprocessor import nix_re_appintentsmetadataprocessor
 from sods_packages.imported.nix_re_assert import nix_re_assert
+from sods_packages.imported.nix_re_derq import nix_re_derq
+from sods_packages.imported.nix_re_flex import nix_re_flex
+from sods_packages.imported.nix_re_intentbuilderc import nix_re_intentbuilderc
 from sods_packages.imported.nix_re2 import nix_re2
 from sods_packages.imported.nix_re2c import nix_re2c
+from sods_packages.imported.nix_rea import nix_rea
+from sods_packages.imported.nix_reactguard import nix_reactguard
+from sods_packages.imported.nix_reaction import nix_reaction
 from sods_packages.imported.nix_reactivex import nix_reactivex
+from sods_packages.imported.nix_reactphysics3d import nix_reactphysics3d
+from sods_packages.imported.nix_read_edid import nix_read_edid
+from sods_packages.imported.nix_read_it_later import nix_read_it_later
 from sods_packages.imported.nix_readability_lxml import nix_readability_lxml
 from sods_packages.imported.nix_readchar import nix_readchar
 from sods_packages.imported.nix_readerwriterqueue import nix_readerwriterqueue
@@ -48522,15 +48541,34 @@ PACKAGES: Map[str, Package] = Map([
   ('rcssmin', nix_rcssmin),
   ('rdap', nix_rdap),
   ('rdbtools', nix_rdbtools),
+  ('rdedup', nix_rdedup),
   ('rdfind', nix_rdfind),
   ('rdflib', nix_rdflib),
+  ('rdiff-backup', nix_rdiff_backup),
   ('rdkafka', nix_rdkafka),
   ('rdma-core', nix_rdma_core),
+  ('rdocker', nix_rdocker),
+  ('rdpgw', nix_rdpgw),
+  ('rdrview', nix_rdrview),
+  ('rdup', nix_rdup),
+  ('rdwatool', nix_rdwatool),
+  ('rdx', nix_rdx),
   ('re', nix_re),
+  ('re-Isearch', nix_re_Isearch),
+  ('re-appintentsmetadataprocessor', nix_re_appintentsmetadataprocessor),
   ('re-assert', nix_re_assert),
+  ('re-derq', nix_re_derq),
+  ('re-flex', nix_re_flex),
+  ('re-intentbuilderc', nix_re_intentbuilderc),
   ('re2', nix_re2),
   ('re2c', nix_re2c),
+  ('rea', nix_rea),
+  ('reactguard', nix_reactguard),
+  ('reaction', nix_reaction),
   ('reactivex', nix_reactivex),
+  ('reactphysics3d', nix_reactphysics3d),
+  ('read-edid', nix_read_edid),
+  ('read-it-later', nix_read_it_later),
   ('readability-lxml', nix_readability_lxml),
   ('readchar', nix_readchar),
   ('readerwriterqueue', nix_readerwriterqueue),
