@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "pleroma",
   "error": "pleroma: dependency graph has 1397 packages (limit 128)",
+  "last_triage_at": "2026-12-29T00:17:52Z",
+  "last_triage_error": "pleroma: dependency graph has 1397 packages (limit 128); Nixpkgs recipe is a beamPackages.mixRelease with ~1400 Hex/Erlang deps and patched overrides, and SODS has no Elixir/Mix build system, so no compact manual package can represent it",
   "metadata": {
     "attr": "pleroma",
     "availableOnHost": true,
@@ -139942,5 +139945,5 @@
     "version": "2.12.0"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
