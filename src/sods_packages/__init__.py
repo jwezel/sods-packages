@@ -22249,12 +22249,33 @@ from sods_packages.imported.nix_ps3iso_utils import nix_ps3iso_utils
 from sods_packages.imported.nix_ps3netsrv import nix_ps3netsrv
 from sods_packages.imported.nix_ps_mem import nix_ps_mem
 from sods_packages.imported.nix_psautohint import nix_psautohint
+from sods_packages.imported.nix_psb_status import nix_psb_status
+from sods_packages.imported.nix_psc_package_simple import nix_psc_package_simple
+from sods_packages.imported.nix_pscale import nix_pscale
+from sods_packages.imported.nix_pscircle import nix_pscircle
+from sods_packages.imported.nix_pseudo import nix_pseudo
+from sods_packages.imported.nix_psftools import nix_psftools
+from sods_packages.imported.nix_pshash import nix_pshash
+from sods_packages.imported.nix_pshs import nix_pshs
+from sods_packages.imported.nix_psi_notify import nix_psi_notify
+from sods_packages.imported.nix_psi_plus import nix_psi_plus
+from sods_packages.imported.nix_psitop import nix_psitop
+from sods_packages.imported.nix_psitransfer import nix_psitransfer
+from sods_packages.imported.nix_psleep import nix_psleep
 from sods_packages.imported.nix_pslib import nix_pslib
 from sods_packages.imported.nix_psmisc import nix_psmisc
 from sods_packages.imported.nix_psmt2_frontend import nix_psmt2_frontend
+from sods_packages.imported.nix_psol import nix_psol
+from sods_packages.imported.nix_pspg import nix_pspg
+from sods_packages.imported.nix_pspp import nix_pspp
+from sods_packages.imported.nix_pspy import nix_pspy
 from sods_packages.imported.nix_psq import nix_psq
+from sods_packages.imported.nix_psql2csv import nix_psql2csv
 from sods_packages.imported.nix_psqlodbc import nix_psqlodbc
 from sods_packages.imported.nix_psqueues import nix_psqueues
+from sods_packages.imported.nix_psrecord import nix_psrecord
+from sods_packages.imported.nix_pssh import nix_pssh
+from sods_packages.imported.nix_psst import nix_psst
 from sods_packages.imported.nix_pstoedit import nix_pstoedit
 from sods_packages.imported.nix_psutil import nix_psutil
 from sods_packages.imported.nix_psutils import nix_psutils
@@ -23377,6 +23398,7 @@ from sods_packages.imported.nix_sshtunnel import nix_sshtunnel
 from sods_packages.imported.nix_ssl import nix_ssl
 from sods_packages.imported.nix_sssd import nix_sssd
 from sods_packages.imported.nix_sstp_client import nix_sstp_client
+from sods_packages.imported.nix_ssw import nix_ssw
 from sods_packages.imported.nix_stack_data import nix_stack_data
 from sods_packages.imported.nix_stage0_posix_1_9_1_source import nix_stage0_posix_1_9_1_source
 from sods_packages.imported.nix_stanc import nix_stanc
@@ -46678,12 +46700,33 @@ PACKAGES: Map[str, Package] = Map([
   ('ps3netsrv', nix_ps3netsrv),
   ('ps_mem', nix_ps_mem),
   ('psautohint', nix_psautohint),
+  ('psb_status', nix_psb_status),
+  ('psc-package-simple', nix_psc_package_simple),
+  ('pscale', nix_pscale),
+  ('pscircle', nix_pscircle),
+  ('pseudo', nix_pseudo),
+  ('psftools', nix_psftools),
+  ('pshash', nix_pshash),
+  ('pshs', nix_pshs),
+  ('psi-notify', nix_psi_notify),
+  ('psi-plus', nix_psi_plus),
+  ('psitop', nix_psitop),
+  ('psitransfer', nix_psitransfer),
+  ('psleep', nix_psleep),
   ('pslib', nix_pslib),
   ('psmisc', nix_psmisc),
   ('psmt2-frontend', nix_psmt2_frontend),
+  ('psol', nix_psol),
+  ('pspg', nix_pspg),
+  ('pspp', nix_pspp),
+  ('pspy', nix_pspy),
   ('psq', nix_psq),
+  ('psql2csv', nix_psql2csv),
   ('psqlodbc', nix_psqlodbc),
   ('psqueues', nix_psqueues),
+  ('psrecord', nix_psrecord),
+  ('pssh', nix_pssh),
+  ('psst', nix_psst),
   ('pstoedit', nix_pstoedit),
   ('psutil', nix_psutil),
   ('psutils', nix_psutils),
@@ -47806,6 +47849,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ssl', nix_ssl),
   ('sssd', nix_sssd),
   ('sstp-client', nix_sstp_client),
+  ('ssw', nix_ssw),
   ('stack-data', nix_stack_data),
   ('stage0-posix-1.9.1-source', nix_stage0_posix_1_9_1_source),
   ('stanc', nix_stanc),
