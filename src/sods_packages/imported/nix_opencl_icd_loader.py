@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_opencl_headers import nix_opencl_headers
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_opencl_icd_loader = package(
   name='opencl-icd-loader',
@@ -19,6 +20,7 @@ nix_opencl_icd_loader = package(
   build_system=cmake_build_system,
   inputs=(
     nix_opencl_headers,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Official Khronos OpenCL ICD Loader',

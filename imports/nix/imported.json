@@ -3458,6 +3458,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Config_INI"
   },
+  "Config-IniFiles": {
+    "attr": "dependency:/nix/store/40y6mqz21483iy1ijyw3j0b6gxc4lgrx-perl5.42.3-Config-IniFiles-3.002000.drv",
+    "module": "nix_Config_IniFiles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Config_IniFiles"
+  },
   "Config-Tiny": {
     "attr": "dependency:/nix/store/y3g2q32vnffnjs029y1gmhclmbjyf593-perl5.42.3-Config-Tiny-2.29.drv",
     "module": "nix_Config_Tiny",
@@ -152930,6 +152936,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_saml2aws"
   },
+  "samloader-rs": {
+    "attr": "samloader-rs",
+    "module": "nix_samloader_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samloader_rs"
+  },
+  "sammler": {
+    "attr": "sammler",
+    "module": "nix_sammler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sammler"
+  },
+  "samplebrain": {
+    "attr": "samplebrain",
+    "module": "nix_samplebrain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samplebrain"
+  },
+  "sampler": {
+    "attr": "sampler",
+    "module": "nix_sampler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sampler"
+  },
   "samplerate": {
     "attr": "dependency:/nix/store/d4qm0aypf39psfh0m5h15cbkl44g8fl8-ocaml4.14.5-samplerate-0.1.6.drv",
     "module": "nix_samplerate",
@@ -152942,11 +152972,88 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_samplerate_0_2_4"
   },
+  "samplicator": {
+    "attr": "samplicator",
+    "module": "nix_samplicator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samplicator"
+  },
+  "samplv1": {
+    "attr": "samplv1",
+    "module": "nix_samplv1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samplv1"
+  },
+  "samply": {
+    "attr": "samply",
+    "module": "nix_samply",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samply"
+  },
+  "sampo": {
+    "attr": "sampo",
+    "module": "nix_sampo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sampo"
+  },
+  "sampradaya": {
+    "attr": "sampradaya",
+    "module": "nix_sampradaya",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sampradaya"
+  },
+  "samrewritten": {
+    "attr": "samrewritten",
+    "module": "nix_samrewritten",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samrewritten"
+  },
+  "samsung-unified-linux-driver": {
+    "aliases": [
+      "samsung-unified-linux-driver_1_00_36",
+      "samsung-unified-linux-driver_1_00_37",
+      "samsung-unified-linux-driver_4_01_17"
+    ],
+    "attr": "samsung-unified-linux-driver",
+    "module": "nix_samsung_unified_linux_driver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samsung_unified_linux_driver"
+  },
+  "samtools": {
+    "attr": "samtools",
+    "module": "nix_samtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samtools"
+  },
   "samurai": {
-    "attr": "dependency:/nix/store/c6k6p0cs770bk4f54s9fi58lv1q7nwld-samurai-1.3.drv",
+    "attr": "samurai",
     "module": "nix_samurai",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_samurai"
+  },
+  "sanctity": {
+    "attr": "sanctity",
+    "module": "nix_sanctity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sanctity"
+  },
+  "sandbar": {
+    "attr": "sandbar",
+    "module": "nix_sandbar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sandbar"
+  },
+  "sandbox-runtime": {
+    "attr": "sandbox-runtime",
+    "module": "nix_sandbox_runtime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sandbox_runtime"
+  },
+  "sandhole": {
+    "attr": "sandhole",
+    "module": "nix_sandhole",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sandhole"
   },
   "sandi": {
     "attr": "dependency:/nix/store/g11bmf3pln2jls2awv0qfmz1a5c234fi-sandi-0.5.drv",
@@ -152960,11 +153067,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sandwich"
   },
+  "sane-airscan": {
+    "attr": "sane-airscan",
+    "module": "nix_sane_airscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sane_airscan"
+  },
   "sane-backends": {
-    "attr": "dependency:/nix/store/mwadb0mv6gyzd2kc6ib5yb4d19x11383-sane-backends-1.4.0.drv",
+    "attr": "sane-backends",
     "module": "nix_sane_backends",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sane_backends"
+  },
+  "sane-frontends": {
+    "attr": "sane-frontends",
+    "module": "nix_sane_frontends",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sane_frontends"
   },
   "sanic": {
     "attr": "dependency:/nix/store/yqlrqgavfyqsm71rna92h155fz3pd7q0-python3.14-sanic-25.12.1.drv",
@@ -152983,6 +153102,18 @@
     "module": "nix_sanic_testing",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sanic_testing"
+  },
+  "sanjuuni": {
+    "attr": "sanjuuni",
+    "module": "nix_sanjuuni",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sanjuuni"
+  },
+  "sanoid": {
+    "attr": "sanoid",
+    "module": "nix_sanoid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sanoid"
   },
   "sarge": {
     "attr": "dependency:/nix/store/gah6c92r954lzn623cbsfvjh1qns7q4v-python3.14-sarge-0.1.7.post1.drv",

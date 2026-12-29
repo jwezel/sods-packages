@@ -10,6 +10,8 @@ from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 from sods_packages.imported.nix_docbook_xml_4_1_2 import nix_docbook_xml_4_1_2
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 
 nix_libieee1284 = package(
   name='libieee1284',
@@ -30,6 +32,8 @@ nix_libieee1284 = package(
     nix_automake,
     nix_docbook_xsl_nons,
     nix_docbook_xml_4_1_2,
+    nix_gnum4,
+    nix_docbook_xml,
   ),
   impure_host_toolchain=True,
   synopsis='Parallel port communication library',

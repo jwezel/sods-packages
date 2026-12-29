@@ -8,6 +8,7 @@ from sods_packages.imported.nix_opencl_headers import nix_opencl_headers
 from sods_packages.imported.nix_ruby import nix_ruby
 from sods_packages.imported.nix_opencl_icd_loader import nix_opencl_icd_loader
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_opencl_clhpp = package(
   name='opencl-clhpp',
@@ -28,6 +29,7 @@ nix_opencl_clhpp = package(
     nix_ruby,
     nix_opencl_icd_loader,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='OpenCL Host API C++ bindings',

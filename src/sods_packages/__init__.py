@@ -579,6 +579,7 @@ from sods_packages.imported.nix_Concentus_2_2_2 import nix_Concentus_2_2_2
 from sods_packages.imported.nix_Concentus_Oggfile import nix_Concentus_Oggfile
 from sods_packages.imported.nix_Config_AutoConf import nix_Config_AutoConf
 from sods_packages.imported.nix_Config_INI import nix_Config_INI
+from sods_packages.imported.nix_Config_IniFiles import nix_Config_IniFiles
 from sods_packages.imported.nix_Config_Tiny import nix_Config_Tiny
 from sods_packages.imported.nix_ConfigFile import nix_ConfigFile
 from sods_packages.imported.nix_Convert_ASN1 import nix_Convert_ASN1
@@ -24908,15 +24909,35 @@ from sods_packages.imported.nix_samfirm_js import nix_samfirm_js
 from sods_packages.imported.nix_samim_fonts import nix_samim_fonts
 from sods_packages.imported.nix_samira import nix_samira
 from sods_packages.imported.nix_saml2aws import nix_saml2aws
+from sods_packages.imported.nix_samloader_rs import nix_samloader_rs
+from sods_packages.imported.nix_sammler import nix_sammler
+from sods_packages.imported.nix_samplebrain import nix_samplebrain
+from sods_packages.imported.nix_sampler import nix_sampler
 from sods_packages.imported.nix_samplerate import nix_samplerate
 from sods_packages.imported.nix_samplerate_0_2_4 import nix_samplerate_0_2_4
+from sods_packages.imported.nix_samplicator import nix_samplicator
+from sods_packages.imported.nix_samplv1 import nix_samplv1
+from sods_packages.imported.nix_samply import nix_samply
+from sods_packages.imported.nix_sampo import nix_sampo
+from sods_packages.imported.nix_sampradaya import nix_sampradaya
+from sods_packages.imported.nix_samrewritten import nix_samrewritten
+from sods_packages.imported.nix_samsung_unified_linux_driver import nix_samsung_unified_linux_driver
+from sods_packages.imported.nix_samtools import nix_samtools
 from sods_packages.imported.nix_samurai import nix_samurai
+from sods_packages.imported.nix_sanctity import nix_sanctity
+from sods_packages.imported.nix_sandbar import nix_sandbar
+from sods_packages.imported.nix_sandbox_runtime import nix_sandbox_runtime
+from sods_packages.imported.nix_sandhole import nix_sandhole
 from sods_packages.imported.nix_sandi import nix_sandi
 from sods_packages.imported.nix_sandwich import nix_sandwich
+from sods_packages.imported.nix_sane_airscan import nix_sane_airscan
 from sods_packages.imported.nix_sane_backends import nix_sane_backends
+from sods_packages.imported.nix_sane_frontends import nix_sane_frontends
 from sods_packages.imported.nix_sanic import nix_sanic
 from sods_packages.imported.nix_sanic_routing import nix_sanic_routing
 from sods_packages.imported.nix_sanic_testing import nix_sanic_testing
+from sods_packages.imported.nix_sanjuuni import nix_sanjuuni
+from sods_packages.imported.nix_sanoid import nix_sanoid
 from sods_packages.imported.nix_sarge import nix_sarge
 from sods_packages.imported.nix_sassc import nix_sassc
 from sods_packages.imported.nix_saturn import nix_saturn
@@ -26939,6 +26960,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Concentus.Oggfile', nix_Concentus_Oggfile),
   ('Config-AutoConf', nix_Config_AutoConf),
   ('Config-INI', nix_Config_INI),
+  ('Config-IniFiles', nix_Config_IniFiles),
   ('Config-Tiny', nix_Config_Tiny),
   ('ConfigFile', nix_ConfigFile),
   ('Convert-ASN1', nix_Convert_ASN1),
@@ -51268,15 +51290,35 @@ PACKAGES: Map[str, Package] = Map([
   ('samim-fonts', nix_samim_fonts),
   ('samira', nix_samira),
   ('saml2aws', nix_saml2aws),
+  ('samloader-rs', nix_samloader_rs),
+  ('sammler', nix_sammler),
+  ('samplebrain', nix_samplebrain),
+  ('sampler', nix_sampler),
   ('samplerate', nix_samplerate),
   ('samplerate-0.2.4', nix_samplerate_0_2_4),
+  ('samplicator', nix_samplicator),
+  ('samplv1', nix_samplv1),
+  ('samply', nix_samply),
+  ('sampo', nix_sampo),
+  ('sampradaya', nix_sampradaya),
+  ('samrewritten', nix_samrewritten),
+  ('samsung-unified-linux-driver', nix_samsung_unified_linux_driver),
+  ('samtools', nix_samtools),
   ('samurai', nix_samurai),
+  ('sanctity', nix_sanctity),
+  ('sandbar', nix_sandbar),
+  ('sandbox-runtime', nix_sandbox_runtime),
+  ('sandhole', nix_sandhole),
   ('sandi', nix_sandi),
   ('sandwich', nix_sandwich),
+  ('sane-airscan', nix_sane_airscan),
   ('sane-backends', nix_sane_backends),
+  ('sane-frontends', nix_sane_frontends),
   ('sanic', nix_sanic),
   ('sanic-routing', nix_sanic_routing),
   ('sanic-testing', nix_sanic_testing),
+  ('sanjuuni', nix_sanjuuni),
+  ('sanoid', nix_sanoid),
   ('sarge', nix_sarge),
   ('sassc', nix_sassc),
   ('saturn', nix_saturn),
