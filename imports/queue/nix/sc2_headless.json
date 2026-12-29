@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "sc2-headless",
   "error": "nix eval failed for sc2-headless: unpacking 'github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6' into the Git cache...\nerror:\n       \u2026 while evaluating attribute 'buildSystem'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:643:7:\n          642|       license = license;\n          643|       buildSystem = buildSystem;\n             |       ^\n          644|       packageKind = packageKind;\n\n       \u2026 while evaluating a branch condition\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:606:9:\n          605|       buildSystem =\n          606|         if baseBuildSystem == \"gnu\" && separateBuildDirectory\n             |         ^\n          607|         then \"gnu-out-of-tree\"\n\n       (stack trace truncated; use '--show-trace' to show the full, detailed trace)\n\n       error: You must accept the Blizzard\u00ae Starcraft\u00ae II AI and Machine Learning License at\n       https://blzdistsc2-a.akamaihd.net/AI_AND_MACHINE_LEARNING_LICENSE.html\n       by setting nixpkgs config option 'sc2-headless.accept_license = true;'",
+  "last_triage_at": "2026-12-29T12:07:23Z",
+  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
   "metadata": null,
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
   "status": "needs-triage"
