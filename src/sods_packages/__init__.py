@@ -5367,6 +5367,7 @@ from sods_packages.imported.nix_apache_jena_fuseki import nix_apache_jena_fuseki
 from sods_packages.imported.nix_apache_kafka import nix_apache_kafka
 from sods_packages.imported.nix_apache_libcloud import nix_apache_libcloud
 from sods_packages.imported.nix_apache_orc import nix_apache_orc
+from sods_packages.imported.nix_apache_storm import nix_apache_storm
 from sods_packages.imported.nix_apache_users import nix_apache_users
 from sods_packages.imported.nix_apachetomcatscanner import nix_apachetomcatscanner
 from sods_packages.imported.nix_apbs import nix_apbs
@@ -14137,6 +14138,7 @@ from sods_packages.imported.nix_highscore_prosystem import nix_highscore_prosyst
 from sods_packages.imported.nix_highscore_sameboy import nix_highscore_sameboy
 from sods_packages.imported.nix_highscore_stella import nix_highscore_stella
 from sods_packages.imported.nix_highscore_unwrapped import nix_highscore_unwrapped
+from sods_packages.imported.nix_higlo import nix_higlo
 from sods_packages.imported.nix_hii import nix_hii
 from sods_packages.imported.nix_hijridate import nix_hijridate
 from sods_packages.imported.nix_hikounomizu import nix_hikounomizu
@@ -15117,6 +15119,7 @@ from sods_packages.imported.nix_irccloud import nix_irccloud
 from sods_packages.imported.nix_ircd_hybrid import nix_ircd_hybrid
 from sods_packages.imported.nix_ircdog import nix_ircdog
 from sods_packages.imported.nix_iredis import nix_iredis
+from sods_packages.imported.nix_iri import nix_iri
 from sods_packages.imported.nix_irisclient import nix_irisclient
 from sods_packages.imported.nix_irker import nix_irker
 from sods_packages.imported.nix_iro import nix_iro
@@ -21054,6 +21057,8 @@ from sods_packages.imported.nix_ocb import nix_ocb
 from sods_packages.imported.nix_ocelot import nix_ocelot
 from sods_packages.imported.nix_ocelot_desktop import nix_ocelot_desktop
 from sods_packages.imported.nix_ocenaudio import nix_ocenaudio
+from sods_packages.imported.nix_ocf import nix_ocf
+from sods_packages.imported.nix_ocf_ppx import nix_ocf_ppx
 from sods_packages.imported.nix_oci_cli import nix_oci_cli
 from sods_packages.imported.nix_oci2git import nix_oci2git
 from sods_packages.imported.nix_ocinferno import nix_ocinferno
@@ -27310,12 +27315,30 @@ from sods_packages.imported.nix_stm_hamt import nix_stm_hamt
 from sods_packages.imported.nix_stm32cubemx import nix_stm32cubemx
 from sods_packages.imported.nix_stm32flash import nix_stm32flash
 from sods_packages.imported.nix_stm32loader import nix_stm32loader
+from sods_packages.imported.nix_stm8flash import nix_stm8flash
+from sods_packages.imported.nix_stoat_desktop import nix_stoat_desktop
+from sods_packages.imported.nix_stochas import nix_stochas
+from sods_packages.imported.nix_stock_tui import nix_stock_tui
+from sods_packages.imported.nix_stockfish import nix_stockfish
+from sods_packages.imported.nix_stockpile import nix_stockpile
+from sods_packages.imported.nix_stog import nix_stog
 from sods_packages.imported.nix_stoken import nix_stoken
 from sods_packages.imported.nix_stone import nix_stone
+from sods_packages.imported.nix_stone_kingdoms import nix_stone_kingdoms
+from sods_packages.imported.nix_stone_phaser import nix_stone_phaser
+from sods_packages.imported.nix_stopmotion import nix_stopmotion
 from sods_packages.imported.nix_stops import nix_stops
 from sods_packages.imported.nix_storable_record import nix_storable_record
 from sods_packages.imported.nix_storable_tuple import nix_storable_tuple
+from sods_packages.imported.nix_storcli import nix_storcli
+from sods_packages.imported.nix_storebackup import nix_storebackup
+from sods_packages.imported.nix_storj_uplink import nix_storj_uplink
+from sods_packages.imported.nix_stork import nix_stork
 from sods_packages.imported.nix_stormlib import nix_stormlib
+from sods_packages.imported.nix_storrent import nix_storrent
+from sods_packages.imported.nix_stow import nix_stow
+from sods_packages.imported.nix_stowaway import nix_stowaway
+from sods_packages.imported.nix_stown import nix_stown
 from sods_packages.imported.nix_stp import nix_stp
 from sods_packages.imported.nix_strace import nix_strace
 from sods_packages.imported.nix_strawberry_graphql import nix_strawberry_graphql
@@ -28222,6 +28245,8 @@ from sods_packages.imported.nix_xstatic_jquery_file_upload import nix_xstatic_jq
 from sods_packages.imported.nix_xstatic_jquery_ui import nix_xstatic_jquery_ui
 from sods_packages.imported.nix_xstatic_pygments import nix_xstatic_pygments
 from sods_packages.imported.nix_xterm import nix_xterm
+from sods_packages.imported.nix_xtmpl import nix_xtmpl
+from sods_packages.imported.nix_xtmpl_ppx import nix_xtmpl_ppx
 from sods_packages.imported.nix_xtrans import nix_xtrans
 from sods_packages.imported.nix_xunit import nix_xunit
 from sods_packages.imported.nix_xunit_2_4_1 import nix_xunit_2_4_1
@@ -33760,6 +33785,7 @@ PACKAGES: Map[str, Package] = Map([
   ('apache-kafka', nix_apache_kafka),
   ('apache-libcloud', nix_apache_libcloud),
   ('apache-orc', nix_apache_orc),
+  ('apache-storm', nix_apache_storm),
   ('apache-users', nix_apache_users),
   ('apachetomcatscanner', nix_apachetomcatscanner),
   ('apbs', nix_apbs),
@@ -42530,6 +42556,7 @@ PACKAGES: Map[str, Package] = Map([
   ('highscore-sameboy', nix_highscore_sameboy),
   ('highscore-stella', nix_highscore_stella),
   ('highscore-unwrapped', nix_highscore_unwrapped),
+  ('higlo', nix_higlo),
   ('hii', nix_hii),
   ('hijridate', nix_hijridate),
   ('hikounomizu', nix_hikounomizu),
@@ -43510,6 +43537,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ircd-hybrid', nix_ircd_hybrid),
   ('ircdog', nix_ircdog),
   ('iredis', nix_iredis),
+  ('iri', nix_iri),
   ('irisclient', nix_irisclient),
   ('irker', nix_irker),
   ('iro', nix_iro),
@@ -49447,6 +49475,8 @@ PACKAGES: Map[str, Package] = Map([
   ('ocelot', nix_ocelot),
   ('ocelot-desktop', nix_ocelot_desktop),
   ('ocenaudio', nix_ocenaudio),
+  ('ocf', nix_ocf),
+  ('ocf_ppx', nix_ocf_ppx),
   ('oci-cli', nix_oci_cli),
   ('oci2git', nix_oci2git),
   ('ocinferno', nix_ocinferno),
@@ -55703,12 +55733,30 @@ PACKAGES: Map[str, Package] = Map([
   ('stm32cubemx', nix_stm32cubemx),
   ('stm32flash', nix_stm32flash),
   ('stm32loader', nix_stm32loader),
+  ('stm8flash', nix_stm8flash),
+  ('stoat-desktop', nix_stoat_desktop),
+  ('stochas', nix_stochas),
+  ('stock-tui', nix_stock_tui),
+  ('stockfish', nix_stockfish),
+  ('stockpile', nix_stockpile),
+  ('stog', nix_stog),
   ('stoken', nix_stoken),
   ('stone', nix_stone),
+  ('stone-kingdoms', nix_stone_kingdoms),
+  ('stone-phaser', nix_stone_phaser),
+  ('stopmotion', nix_stopmotion),
   ('stops', nix_stops),
   ('storable-record', nix_storable_record),
   ('storable-tuple', nix_storable_tuple),
+  ('storcli', nix_storcli),
+  ('storebackup', nix_storebackup),
+  ('storj-uplink', nix_storj_uplink),
+  ('stork', nix_stork),
   ('stormlib', nix_stormlib),
+  ('storrent', nix_storrent),
+  ('stow', nix_stow),
+  ('stowaway', nix_stowaway),
+  ('stown', nix_stown),
   ('stp', nix_stp),
   ('strace', nix_strace),
   ('strawberry-graphql', nix_strawberry_graphql),
@@ -56615,6 +56663,8 @@ PACKAGES: Map[str, Package] = Map([
   ('xstatic-jquery-ui', nix_xstatic_jquery_ui),
   ('xstatic-pygments', nix_xstatic_pygments),
   ('xterm', nix_xterm),
+  ('xtmpl', nix_xtmpl),
+  ('xtmpl_ppx', nix_xtmpl_ppx),
   ('xtrans', nix_xtrans),
   ('xunit', nix_xunit),
   ('xunit-2.4.1', nix_xunit_2_4_1),

@@ -17,6 +17,10 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_outputcheck import nix_outputcheck
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_minisat import nix_minisat
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_stp = package(
   name='stp',
@@ -47,6 +51,10 @@ nix_stp = package(
     bison,
     nix_python3,
     nix_outputcheck,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_minisat,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Simple Theorem Prover',
