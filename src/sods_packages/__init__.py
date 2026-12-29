@@ -22030,6 +22030,7 @@ from sods_packages.imported.nix_precice import nix_precice
 from sods_packages.imported.nix_precious import nix_precious
 from sods_packages.imported.nix_prefect import nix_prefect
 from sods_packages.imported.nix_prefetch_swiftpm_deps import nix_prefetch_swiftpm_deps
+from sods_packages.imported.nix_prefetch_yarn_deps import nix_prefetch_yarn_deps
 from sods_packages.imported.nix_prefixed import nix_prefixed
 from sods_packages.imported.nix_prek import nix_prek
 from sods_packages.imported.nix_prelink import nix_prelink
@@ -46784,6 +46785,7 @@ PACKAGES: Map[str, Package] = Map([
   ('precious', nix_precious),
   ('prefect', nix_prefect),
   ('prefetch-swiftpm-deps', nix_prefetch_swiftpm_deps),
+  ('prefetch-yarn-deps', nix_prefetch_yarn_deps),
   ('prefixed', nix_prefixed),
   ('prek', nix_prek),
   ('prelink', nix_prelink),

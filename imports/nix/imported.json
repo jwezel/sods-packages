@@ -135328,6 +135328,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_prefetch_swiftpm_deps"
   },
+  "prefetch-yarn-deps": {
+    "attr": "prefetch-yarn-deps",
+    "module": "nix_prefetch_yarn_deps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_prefetch_yarn_deps"
+  },
   "prefixed": {
     "attr": "dependency:/nix/store/9dr3r9n0x0z10kxgzk0hh9hsb51krscp-python3.14-prefixed-0.9.0.drv",
     "module": "nix_prefixed",
