@@ -11,6 +11,13 @@ from sods_packages.imported.nix_CPAN_Meta_Check import nix_CPAN_Meta_Check
 from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
 from sods_packages.imported.nix_Params_Validate import nix_Params_Validate
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Install import nix_Sub_Install
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
+from sods_packages.imported.nix_Data_OptList import nix_Data_OptList
 
 nix_Getopt_Long_Descriptive = package(
   name='Getopt-Long-Descriptive',
@@ -31,6 +38,13 @@ nix_Getopt_Long_Descriptive = package(
     nix_Getopt_Long,
     nix_Params_Validate,
     nix_Test_Fatal,
+    nix_libxcrypt,
+    nix_Sub_Install,
+    nix_Params_Util,
+    nix_Try_Tiny,
+    nix_Module_Runtime,
+    nix_Module_Implementation,
+    nix_Data_OptList,
   ),
   impure_host_toolchain=True,
   synopsis='Getopt::Long, but simpler and more powerful',

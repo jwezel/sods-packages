@@ -95,6 +95,7 @@ from sods_packages.imported.nix_App_cpanminus import nix_App_cpanminus
 from sods_packages.imported.nix_AppConfig import nix_AppConfig
 from sods_packages.imported.nix_Archive_Any_Lite import nix_Archive_Any_Lite
 from sods_packages.imported.nix_Archive_Cpio import nix_Archive_Cpio
+from sods_packages.imported.nix_Archive_Extract import nix_Archive_Extract
 from sods_packages.imported.nix_Archive_Libarchive import nix_Archive_Libarchive
 from sods_packages.imported.nix_Archive_Libarchive_Extract import nix_Archive_Libarchive_Extract
 from sods_packages.imported.nix_Archive_Libarchive_Peek import nix_Archive_Libarchive_Peek
@@ -487,6 +488,7 @@ from sods_packages.imported.nix_CLSEncoderDecoder import nix_CLSEncoderDecoder
 from sods_packages.imported.nix_COSTA import nix_COSTA
 from sods_packages.imported.nix_CPAN_DistnameInfo import nix_CPAN_DistnameInfo
 from sods_packages.imported.nix_CPAN_Meta_Check import nix_CPAN_Meta_Check
+from sods_packages.imported.nix_CPANPLUS import nix_CPANPLUS
 from sods_packages.imported.nix_CSharpier import nix_CSharpier
 from sods_packages.imported.nix_CSharpier_MsBuild import nix_CSharpier_MsBuild
 from sods_packages.imported.nix_CT10nlo import nix_CT10nlo
@@ -1288,6 +1290,8 @@ from sods_packages.imported.nix_Log_Dispatch import nix_Log_Dispatch
 from sods_packages.imported.nix_Log_Dispatch_Array import nix_Log_Dispatch_Array
 from sods_packages.imported.nix_Log_Log4perl import nix_Log_Log4perl
 from sods_packages.imported.nix_Log_LogLite import nix_Log_LogLite
+from sods_packages.imported.nix_Log_Message import nix_Log_Message
+from sods_packages.imported.nix_Log_Message_Simple import nix_Log_Message_Simple
 from sods_packages.imported.nix_Long_Jump import nix_Long_Jump
 from sods_packages.imported.nix_LrcParser import nix_LrcParser
 from sods_packages.imported.nix_LuceneNet303r2 import nix_LuceneNet303r2
@@ -2555,6 +2559,7 @@ from sods_packages.imported.nix_OVMF_cloud_hypervisor import nix_OVMF_cloud_hype
 from sods_packages.imported.nix_OVMF_inteltdx import nix_OVMF_inteltdx
 from sods_packages.imported.nix_OVMF_xen import nix_OVMF_xen
 from sods_packages.imported.nix_OVMFFull import nix_OVMFFull
+from sods_packages.imported.nix_Object_Accessor import nix_Object_Accessor
 from sods_packages.imported.nix_Object_Realize_Later import nix_Object_Realize_Later
 from sods_packages.imported.nix_ObservableCollections import nix_ObservableCollections
 from sods_packages.imported.nix_OctoPrint import nix_OctoPrint
@@ -2646,6 +2651,7 @@ from sods_packages.imported.nix_PPIx_Regexp import nix_PPIx_Regexp
 from sods_packages.imported.nix_PPIx_Utilities import nix_PPIx_Utilities
 from sods_packages.imported.nix_PPIx_Utils import nix_PPIx_Utils
 from sods_packages.imported.nix_PStreams import nix_PStreams
+from sods_packages.imported.nix_Package_Constants import nix_Package_Constants
 from sods_packages.imported.nix_Package_DeprecationManager import nix_Package_DeprecationManager
 from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
 from sods_packages.imported.nix_Package_Stash_XS import nix_Package_Stash_XS
@@ -3660,6 +3666,7 @@ from sods_packages.imported.nix_Template_Toolkit import nix_Template_Toolkit
 from sods_packages.imported.nix_Tencent_QCloud_Cos_Sdk import nix_Tencent_QCloud_Cos_Sdk
 from sods_packages.imported.nix_Term_ReadLine_Gnu import nix_Term_ReadLine_Gnu
 from sods_packages.imported.nix_Term_Table import nix_Term_Table
+from sods_packages.imported.nix_Term_UI import nix_Term_UI
 from sods_packages.imported.nix_TermReadKey import nix_TermReadKey
 from sods_packages.imported.nix_Terminal_Gui import nix_Terminal_Gui
 from sods_packages.imported.nix_TerraFX_Interop_Windows import nix_TerraFX_Interop_Windows
@@ -19486,6 +19493,7 @@ from sods_packages.imported.nix_nix_flake_c import nix_nix_flake_c
 from sods_packages.imported.nix_nix_forecast import nix_nix_forecast
 from sods_packages.imported.nix_nix_functional_tests import nix_nix_functional_tests
 from sods_packages.imported.nix_nix_functional_tests_2_34_9 import nix_nix_functional_tests_2_34_9
+from sods_packages.imported.nix_generate_from_cpan import nix_generate_from_cpan
 from sods_packages.imported.nix_nix_graph import nix_nix_graph
 from sods_packages.imported.nix_nix_health import nix_nix_health
 from sods_packages.imported.nix_nix_heuristic_gc import nix_nix_heuristic_gc
@@ -25836,6 +25844,7 @@ PACKAGES: Map[str, Package] = Map([
   ('AppConfig', nix_AppConfig),
   ('Archive-Any-Lite', nix_Archive_Any_Lite),
   ('Archive-Cpio', nix_Archive_Cpio),
+  ('Archive-Extract', nix_Archive_Extract),
   ('Archive-Libarchive', nix_Archive_Libarchive),
   ('Archive-Libarchive-Extract', nix_Archive_Libarchive_Extract),
   ('Archive-Libarchive-Peek', nix_Archive_Libarchive_Peek),
@@ -26228,6 +26237,7 @@ PACKAGES: Map[str, Package] = Map([
   ('COSTA', nix_COSTA),
   ('CPAN-DistnameInfo', nix_CPAN_DistnameInfo),
   ('CPAN-Meta-Check', nix_CPAN_Meta_Check),
+  ('CPANPLUS', nix_CPANPLUS),
   ('CSharpier', nix_CSharpier),
   ('CSharpier.MsBuild', nix_CSharpier_MsBuild),
   ('CT10nlo', nix_CT10nlo),
@@ -27029,6 +27039,8 @@ PACKAGES: Map[str, Package] = Map([
   ('Log-Dispatch-Array', nix_Log_Dispatch_Array),
   ('Log-Log4perl', nix_Log_Log4perl),
   ('Log-LogLite', nix_Log_LogLite),
+  ('Log-Message', nix_Log_Message),
+  ('Log-Message-Simple', nix_Log_Message_Simple),
   ('Long-Jump', nix_Long_Jump),
   ('LrcParser', nix_LrcParser),
   ('LuceneNet303r2', nix_LuceneNet303r2),
@@ -28296,6 +28308,7 @@ PACKAGES: Map[str, Package] = Map([
   ('OVMF-inteltdx', nix_OVMF_inteltdx),
   ('OVMF-xen', nix_OVMF_xen),
   ('OVMFFull', nix_OVMFFull),
+  ('Object-Accessor', nix_Object_Accessor),
   ('Object-Realize-Later', nix_Object_Realize_Later),
   ('ObservableCollections', nix_ObservableCollections),
   ('OctoPrint', nix_OctoPrint),
@@ -28387,6 +28400,7 @@ PACKAGES: Map[str, Package] = Map([
   ('PPIx-Utilities', nix_PPIx_Utilities),
   ('PPIx-Utils', nix_PPIx_Utils),
   ('PStreams', nix_PStreams),
+  ('Package-Constants', nix_Package_Constants),
   ('Package-DeprecationManager', nix_Package_DeprecationManager),
   ('Package-Stash', nix_Package_Stash),
   ('Package-Stash-XS', nix_Package_Stash_XS),
@@ -29401,6 +29415,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Tencent.QCloud.Cos.Sdk', nix_Tencent_QCloud_Cos_Sdk),
   ('Term-ReadLine-Gnu', nix_Term_ReadLine_Gnu),
   ('Term-Table', nix_Term_Table),
+  ('Term-UI', nix_Term_UI),
   ('TermReadKey', nix_TermReadKey),
   ('Terminal.Gui', nix_Terminal_Gui),
   ('TerraFX.Interop.Windows', nix_TerraFX_Interop_Windows),
@@ -45227,6 +45242,7 @@ PACKAGES: Map[str, Package] = Map([
   ('nix-forecast', nix_nix_forecast),
   ('nix-functional-tests', nix_nix_functional_tests),
   ('nix-functional-tests-2.34.9', nix_nix_functional_tests_2_34_9),
+  ('nix-generate-from-cpan', nix_generate_from_cpan),
   ('nix-graph', nix_nix_graph),
   ('nix-health', nix_nix_health),
   ('nix-heuristic-gc', nix_nix_heuristic_gc),

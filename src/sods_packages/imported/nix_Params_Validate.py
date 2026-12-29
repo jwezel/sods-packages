@@ -9,6 +9,9 @@ from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
 from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
 
 nix_Params_Validate = package(
   name='Params-Validate',
@@ -27,6 +30,9 @@ nix_Params_Validate = package(
     nix_Test_Requires,
     nix_Test_Fatal,
     nix_Module_Implementation,
+    nix_libxcrypt,
+    nix_Try_Tiny,
+    nix_Module_Runtime,
   ),
   impure_host_toolchain=True,
   synopsis='Validate method/function parameters',

@@ -9,6 +9,7 @@ from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Module_Implementation = package(
   name='Module-Implementation',
@@ -27,6 +28,7 @@ nix_Module_Implementation = package(
     nix_Module_Runtime,
     nix_Test_Requires,
     nix_Test_Fatal,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Loads one of several alternate underlying implementations for a module',

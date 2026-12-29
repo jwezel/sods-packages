@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Test_Fatal = package(
   name='Test-Fatal',
@@ -21,6 +22,7 @@ nix_Test_Fatal = package(
   inputs=(
     nix_perl,
     nix_Try_Tiny,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Incredibly simple helpers for testing code with exceptions',

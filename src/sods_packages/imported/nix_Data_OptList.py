@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Sub_Install import nix_Sub_Install
 from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Data_OptList = package(
   name='Data-OptList',
@@ -23,6 +24,7 @@ nix_Data_OptList = package(
     nix_perl,
     nix_Sub_Install,
     nix_Params_Util,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Parse and validate simple name/value option pairs',

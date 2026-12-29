@@ -545,6 +545,15 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Archive_Cpio"
   },
+  "Archive-Extract": {
+    "aliases": [
+      "perlPackages.ArchiveExtract"
+    ],
+    "attr": "dependency:/nix/store/9qnahq1vn953w74aw4x5d46h0g50410s-perl5.42.3-Archive-Extract-0.88.drv",
+    "module": "nix_Archive_Extract",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Archive_Extract"
+  },
   "Archive-Libarchive": {
     "attr": "dependency:/nix/store/l4a1mfxbc8zghp0hzd7xs8zvivq8zgxr-perl5.42.3-Archive-Libarchive-0.09.drv",
     "module": "nix_Archive_Libarchive",
@@ -2899,6 +2908,12 @@
     "module": "nix_CPAN_Meta_Check",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_CPAN_Meta_Check"
+  },
+  "CPANPLUS": {
+    "attr": "perlPackages.CPANPLUS",
+    "module": "nix_CPANPLUS",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_CPANPLUS"
   },
   "CSharpier": {
     "attr": "dependency:/nix/store/qvqi5kafijcg9x2a0vcj22qcrl0dgsjp-CSharpier-0.27.3.drv",
@@ -7720,6 +7735,24 @@
     "module": "nix_Log_LogLite",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Log_LogLite"
+  },
+  "Log-Message": {
+    "aliases": [
+      "perlPackages.LogMessage"
+    ],
+    "attr": "dependency:/nix/store/x6a3ymv9ffqc28cy8jicwia6gsnq704m-perl5.42.3-Log-Message-0.08.drv",
+    "module": "nix_Log_Message",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Log_Message"
+  },
+  "Log-Message-Simple": {
+    "aliases": [
+      "perlPackages.LogMessageSimple"
+    ],
+    "attr": "dependency:/nix/store/62ql29wn40ppgmrlnh49chccrwi314h2-perl5.42.3-Log-Message-Simple-0.10.drv",
+    "module": "nix_Log_Message_Simple",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Log_Message_Simple"
   },
   "Long-Jump": {
     "attr": "dependency:/nix/store/946qvj6rcl2mk69522v0qcjvqs8p91gm-perl5.42.3-Long-Jump-0.000001.drv",
@@ -15326,6 +15359,15 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_OVMFFull"
   },
+  "Object-Accessor": {
+    "aliases": [
+      "perlPackages.ObjectAccessor"
+    ],
+    "attr": "dependency:/nix/store/rnmy125yaq7aqj4sf9c40216cccnpi1y-perl5.42.3-Object-Accessor-0.48.drv",
+    "module": "nix_Object_Accessor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Object_Accessor"
+  },
   "Object-Realize-Later": {
     "attr": "dependency:/nix/store/rp8s3qnjdkf8nrjq1njwvwzb3q3z1wg5-perl5.42.3-Object-Realize-Later-0.21.drv",
     "module": "nix_Object_Realize_Later",
@@ -15874,6 +15916,15 @@
     "module": "nix_PStreams",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_PStreams"
+  },
+  "Package-Constants": {
+    "aliases": [
+      "perlPackages.PackageConstants"
+    ],
+    "attr": "dependency:/nix/store/gldxably4cy5158vggcaxbpblalnd4m4-perl5.42.3-Package-Constants-0.06.drv",
+    "module": "nix_Package_Constants",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Package_Constants"
   },
   "Package-DeprecationManager": {
     "attr": "dependency:/nix/store/i12ydmh7zkmgipx2xmbx50swfyg9ds83-perl5.42.3-Package-DeprecationManager-0.18.drv",
@@ -21961,6 +22012,15 @@
     "module": "nix_Term_Table",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Term_Table"
+  },
+  "Term-UI": {
+    "aliases": [
+      "perlPackages.TermUI"
+    ],
+    "attr": "dependency:/nix/store/4a8w3rpdrmwi89zysv61qw38cdc41f68-perl5.42.3-Term-UI-0.50.drv",
+    "module": "nix_Term_UI",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Term_UI"
   },
   "TermReadKey": {
     "attr": "dependency:/nix/store/aqx2cjflqm9n9b50dmwwixqqwy3div8b-perl5.42.3-TermReadKey-2.38.drv",
@@ -119627,6 +119687,12 @@
     "module": "nix_nix_functional_tests_2_34_9",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_nix_functional_tests_2_34_9"
+  },
+  "nix-generate-from-cpan": {
+    "attr": "nix-generate-from-cpan",
+    "module": "nix_generate_from_cpan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_generate_from_cpan"
   },
   "nix-graph": {
     "attr": "nix-graph",

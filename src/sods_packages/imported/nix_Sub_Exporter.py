@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Data_OptList import nix_Data_OptList
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Install import nix_Sub_Install
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
 
 nix_Sub_Exporter = package(
   name='Sub-Exporter',
@@ -21,6 +24,9 @@ nix_Sub_Exporter = package(
   inputs=(
     nix_perl,
     nix_Data_OptList,
+    nix_libxcrypt,
+    nix_Sub_Install,
+    nix_Params_Util,
   ),
   impure_host_toolchain=True,
   synopsis='Sophisticated exporter for custom-built routines',

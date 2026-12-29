@@ -9,6 +9,9 @@ from sods_packages.imported.nix_ExtUtils_Helpers import nix_ExtUtils_Helpers
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_ExtUtils_InstallPaths import nix_ExtUtils_InstallPaths
 from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_ExtUtils_Config import nix_ExtUtils_Config
 
 nix_Module_Build_Tiny = package(
   name='Module-Build-Tiny',
@@ -27,6 +30,9 @@ nix_Module_Build_Tiny = package(
     nix_Module_Build,
     nix_ExtUtils_InstallPaths,
     nix_File_ShareDir,
+    nix_libxcrypt,
+    nix_Class_Inspector,
+    nix_ExtUtils_Config,
   ),
   impure_host_toolchain=True,
   synopsis='Tiny replacement for Module::Build',
