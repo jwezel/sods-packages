@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_glibc import nix_glibc
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_wildmidi = package(
   name='wildmidi',
@@ -21,6 +22,7 @@ nix_wildmidi = package(
   inputs=(
     nix_glibc,
     nix_alsa_lib,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Software MIDI player and library',

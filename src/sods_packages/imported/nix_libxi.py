@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libxau import nix_libxau
 
 nix_libxi = package(
   name='libxi',
@@ -26,6 +27,7 @@ nix_libxi = package(
     nix_libx11,
     nix_xorgproto,
     nix_libxfixes,
+    nix_libxau,
   ),
   impure_host_toolchain=True,
   synopsis='library for the X Input Extension',

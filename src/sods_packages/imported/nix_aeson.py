@@ -39,6 +39,34 @@ from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_base16_bytestring import nix_base16_bytestring
 from sods_packages.imported.nix_tasty import nix_tasty
 from sods_packages.imported.nix_semialign import nix_semialign
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_old_time import nix_old_time
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_indexed_traversable_instances import nix_indexed_traversable_instances
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_async import nix_async
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_old_locale import nix_old_locale
+from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_typed_process import nix_typed_process
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
 
 nix_aeson = package(
   name='aeson',
@@ -86,6 +114,34 @@ nix_aeson = package(
     nix_base16_bytestring,
     nix_tasty,
     nix_semialign,
+    nix_prettyprinter_ansi_terminal,
+    nix_distributive,
+    nix_ghc,
+    nix_old_time,
+    nix_transformers_compat,
+    nix_ansi_terminal,
+    nix_StateVar,
+    nix_indexed_traversable_instances,
+    nix_assoc,
+    nix_bifunctors,
+    nix_contravariant,
+    nix_async,
+    nix_splitmix,
+    nix_temporary,
+    nix_call_stack,
+    nix_optparse_applicative,
+    nix_random,
+    nix_semigroupoids,
+    nix_prettyprinter,
+    nix_vector_stream,
+    nix_old_locale,
+    nix_comonad,
+    nix_typed_process,
+    nix_th_compat,
+    nix_case_insensitive,
+    nix_ansi_terminal_types,
+    nix_colour,
+    nix_unliftio_core,
   ),
   impure_host_toolchain=True,
   synopsis='Fast JSON parsing and encoding',

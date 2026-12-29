@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_call_stack import nix_call_stack
 from sods_packages.imported.nix_nanospec import nix_nanospec
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_hspec_expectations = package(
   name='hspec-expectations',
@@ -22,6 +23,7 @@ nix_hspec_expectations = package(
     nix_call_stack,
     nix_nanospec,
     nix_HUnit,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Catchy combinators for HUnit',

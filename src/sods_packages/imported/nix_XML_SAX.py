@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_XML_SAX_Base import nix_XML_SAX_Base
 from sods_packages.imported.nix_XML_NamespaceSupport import nix_XML_NamespaceSupport
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_XML_SAX = package(
   name='XML-SAX',
@@ -23,6 +24,7 @@ nix_XML_SAX = package(
     nix_perl,
     nix_XML_SAX_Base,
     nix_XML_NamespaceSupport,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Simple API for XML',

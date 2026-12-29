@@ -14,6 +14,15 @@ from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
 
 nix_imlib2 = package(
   name='imlib2',
@@ -38,6 +47,15 @@ nix_imlib2 = package(
     nix_libtiff,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_expat,
+    nix_brotli,
+    nix_libx11,
+    nix_lerc,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_xorgproto,
+    nix_libdeflate,
   ),
   impure_host_toolchain=True,
   synopsis='Image manipulation library',

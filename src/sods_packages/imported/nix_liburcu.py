@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_liburcu = package(
   name='liburcu',
@@ -18,6 +19,7 @@ nix_liburcu = package(
   outputs=('out', 'dev', 'doc'),
   inputs=(
     nix_perl,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Userspace RCU (read-copy-update) library',

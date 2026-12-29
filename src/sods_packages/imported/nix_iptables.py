@@ -12,6 +12,11 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_iptables = package(
   name='iptables',
@@ -33,6 +38,11 @@ nix_iptables = package(
     bison,
     nix_libpcap,
     nix_bash_interactive,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Program to configure the Linux IP packet filtering ruleset',

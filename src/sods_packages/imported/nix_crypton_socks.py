@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_network import nix_network
 from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_crypton_socks = package(
   name='crypton-socks',
@@ -20,6 +21,7 @@ nix_crypton_socks = package(
   inputs=(
     nix_network,
     nix_cereal,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='SOCKS Protocol Version 5',

@@ -14,6 +14,12 @@ from sods.pkgs import zstd
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_acl import nix_acl
 from sods.pkgs import xz
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_libarchive = package(
   name='libarchive',
@@ -39,6 +45,12 @@ nix_libarchive = package(
     nix_libxml2_2_15_4,
     nix_acl,
     xz,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='Multi-format archive and compression library',

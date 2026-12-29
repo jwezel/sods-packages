@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_ghc_binary import nix_ghc_binary
 
 nix_happy_lib = package(
   name='happy-lib',
@@ -16,6 +17,9 @@ nix_happy_lib = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'data'),
+  inputs=(
+    nix_ghc_binary,
+  ),
   impure_host_toolchain=True,
   synopsis='Happy is a parser generator for Haskell implemented using this library',
   home_page='https://hackage.haskell.org/package/happy-lib',

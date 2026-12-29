@@ -7,6 +7,18 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_crypton_x509_store import nix_crypton_x509_store
 from sods_packages.imported.nix_crypton_pem import nix_crypton_pem
 from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_crypton import nix_crypton
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_base64 import nix_base64
+from sods_packages.imported.nix_crypton_asn1_encoding import nix_crypton_asn1_encoding
+from sods_packages.imported.nix_ram import nix_ram
+from sods_packages.imported.nix_base16 import nix_base16
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_crypton_asn1_parse import nix_crypton_asn1_parse
+from sods_packages.imported.nix_time_hourglass import nix_time_hourglass
+from sods_packages.imported.nix_crypton_asn1_types import nix_crypton_asn1_types
 
 nix_crypton_x509_system = package(
   name='crypton-x509-system',
@@ -22,6 +34,18 @@ nix_crypton_x509_system = package(
     nix_crypton_x509_store,
     nix_crypton_pem,
     nix_crypton_x509,
+    nix_primitive,
+    nix_crypton,
+    nix_ghc,
+    nix_base64,
+    nix_crypton_asn1_encoding,
+    nix_ram,
+    nix_base16,
+    nix_text_short,
+    nix_hashable,
+    nix_crypton_asn1_parse,
+    nix_time_hourglass,
+    nix_crypton_asn1_types,
   ),
   impure_host_toolchain=True,
   synopsis='Handle per-operating-system X.509 accessors and storage',

@@ -10,6 +10,11 @@ from sods_packages.imported.nix_bifunctors import nix_bifunctors
 from sods_packages.imported.nix_base_orphans import nix_base_orphans
 from sods_packages.imported.nix_contravariant import nix_contravariant
 from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
 
 nix_profunctors = package(
   name='profunctors',
@@ -28,6 +33,11 @@ nix_profunctors = package(
     nix_base_orphans,
     nix_contravariant,
     nix_comonad,
+    nix_ghc,
+    nix_StateVar,
+    nix_assoc,
+    nix_indexed_traversable,
+    nix_th_abstraction,
   ),
   impure_host_toolchain=True,
   synopsis='Profunctors',

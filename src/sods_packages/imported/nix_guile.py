@@ -11,6 +11,7 @@ from sods_packages.imported.nix_libunistring import nix_libunistring
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_guile = package(
   name='guile',
@@ -32,6 +33,7 @@ nix_guile = package(
     nix_gmp_with_cxx,
     nix_boehm_gc,
     nix_libffi,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Embeddable Scheme implementation',

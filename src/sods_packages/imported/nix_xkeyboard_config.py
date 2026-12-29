@@ -10,6 +10,7 @@ from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_xkeyboard_config = package(
   name='xkeyboard-config',
@@ -29,6 +30,7 @@ nix_xkeyboard_config = package(
     nix_meson,
     nix_python3,
     nix_ninja,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Provides a consistent, well-structured, database of keyboard configuration data',

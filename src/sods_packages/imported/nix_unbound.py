@@ -13,6 +13,8 @@ from sods.pkgs import bash
 from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 
 # unbound's configure looks for SSL, expat, and libevent only under fixed system
 # prefixes unless given ``--with-*=`` pointing at them.  SODS does not install
@@ -64,6 +66,8 @@ nix_unbound = package(
     flex,
     bison,
     nix_openssl,
+    nix_gnum4,
+    nix_gmp_with_cxx,
   ),
   impure_host_toolchain=True,
   synopsis='Validating, recursive, and caching DNS resolver',

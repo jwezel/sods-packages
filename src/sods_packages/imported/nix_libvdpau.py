@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libvdpau = package(
   name='libvdpau',
@@ -22,6 +26,10 @@ nix_libvdpau = package(
     nix_libxext,
     nix_libx11,
     nix_xorgproto,
+    nix_libxau,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Library to use the Video Decode and Presentation API for Unix (VDPAU)',

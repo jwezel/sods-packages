@@ -17,6 +17,15 @@ from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_cairo = package(
   name='cairo',
@@ -42,6 +51,15 @@ nix_cairo = package(
     nix_python3,
     nix_libpng_apng,
     nix_docbook_xsl_nons,
+    nix_expat,
+    nix_brotli,
+    nix_gettext,
+    nix_libx11,
+    nix_libxau,
+    nix_xorgproto,
+    nix_meson,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='2D graphics library with support for multiple output devices',

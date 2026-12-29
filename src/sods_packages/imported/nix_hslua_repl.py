@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_lua import nix_lua
 from sods_packages.imported.nix_isocline import nix_isocline
 from sods_packages.imported.nix_hslua_core import nix_hslua_core
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_hslua_repl = package(
   name='hslua-repl',
@@ -22,6 +23,7 @@ nix_hslua_repl = package(
     nix_lua,
     nix_isocline,
     nix_hslua_core,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Isocline-based Lua REPL',

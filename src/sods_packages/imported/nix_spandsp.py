@@ -16,6 +16,12 @@ from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods.pkgs import which
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_netpbm import nix_netpbm
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_spandsp = package(
   name='spandsp',
@@ -41,6 +47,12 @@ nix_spandsp = package(
     nix_automake,
     nix_libxml2,
     which,
+    nix_gnum4,
+    nix_lerc,
+    nix_netpbm,
+    nix_libdeflate,
+    nix_libwebp,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Portable and modular SIP User-Agent with audio and video support',

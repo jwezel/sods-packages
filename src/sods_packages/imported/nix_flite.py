@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
+from sods_packages.imported.nix_libcap import nix_libcap
 
 nix_flite = package(
   name='flite',
@@ -21,6 +22,7 @@ nix_flite = package(
   outputs=('bin', 'dev', 'lib', 'out'),
   inputs=(
     nix_libpulseaudio,
+    nix_libcap,
   ),
   impure_host_toolchain=True,
   synopsis='Small, fast run-time speech synthesis engine',

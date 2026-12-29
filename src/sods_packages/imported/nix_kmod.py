@@ -14,6 +14,9 @@ from sods.pkgs import zstd
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods.pkgs import xz
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_kmod = package(
   name='kmod',
@@ -39,6 +42,9 @@ nix_kmod = package(
     nix_gtk_doc,
     xz,
     nix_docbook_xsl_nons,
+    nix_gnum4,
+    nix_docbook_xml,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Tools for loading and managing Linux kernel modules',

@@ -21,6 +21,7 @@ from sods.pkgs import zstd
 from sods_packages.imported.nix_dejagnu import nix_dejagnu
 from sods_packages.imported.nix_python3 import nix_python3
 from sods.pkgs import xz
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_gdb = package(
   name='gdb',
@@ -51,6 +52,7 @@ nix_gdb = package(
     nix_dejagnu,
     nix_python3,
     xz,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='GNU Project debugger',

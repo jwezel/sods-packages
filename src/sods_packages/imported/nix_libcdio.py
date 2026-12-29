@@ -8,6 +8,11 @@ from sods_packages.imported.nix_help2man import nix_help2man
 from sods_packages.imported.nix_texinfo import nix_texinfo
 from sods_packages.imported.nix_libcddb import nix_libcddb
 from sods.pkgs import ncurses
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_libcdio = package(
   name='libcdio',
@@ -26,6 +31,11 @@ nix_libcdio = package(
     nix_texinfo,
     nix_libcddb,
     ncurses,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Library for OS-independent CD-ROM and CD image access',

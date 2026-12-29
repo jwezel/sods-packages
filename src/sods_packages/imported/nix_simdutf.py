@@ -5,6 +5,7 @@ from sods.core.text import Text
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_simdutf = package(
   name='simdutf',
@@ -19,6 +20,9 @@ nix_simdutf = package(
   build_system=cmake_build_system,
   configure_flags=(Text('-DBUILD_SHARED_LIBS=ON'),),
   outputs=('out', 'dev'),
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Unicode routines validation and transcoding at billions of characters per second',
   home_page='https://github.com/simdutf/simdutf',

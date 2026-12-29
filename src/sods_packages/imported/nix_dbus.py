@@ -16,6 +16,9 @@ from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_dbus = package(
   name='dbus',
@@ -40,6 +43,9 @@ nix_dbus = package(
     nix_libx11,
     nix_python3,
     nix_docbook_xsl_nons,
+    nix_xorgproto,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Simple interprocess messaging system',

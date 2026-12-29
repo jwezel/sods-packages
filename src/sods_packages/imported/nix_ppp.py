@@ -10,6 +10,11 @@ from sods_packages.imported.nix_linux_pam import nix_linux_pam
 from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_ppp = package(
   name='ppp',
@@ -30,6 +35,11 @@ nix_ppp = package(
     nix_libpcap,
     nix_bash_interactive,
     nix_openssl,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Point-to-point implementation to provide Internet connections over serial lines',

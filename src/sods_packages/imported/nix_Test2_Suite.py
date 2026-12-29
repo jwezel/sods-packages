@@ -9,6 +9,8 @@ from sods_packages.imported.nix_Module_Pluggable import nix_Module_Pluggable
 from sods_packages.imported.nix_Scope_Guard import nix_Scope_Guard
 from sods_packages.imported.nix_Term_Table import nix_Term_Table
 from sods_packages.imported.nix_Sub_Info import nix_Sub_Info
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Importer import nix_Importer
 
 nix_Test2_Suite = package(
   name='Test2-Suite',
@@ -27,6 +29,8 @@ nix_Test2_Suite = package(
     nix_Scope_Guard,
     nix_Term_Table,
     nix_Sub_Info,
+    nix_libxcrypt,
+    nix_Importer,
   ),
   impure_host_toolchain=True,
   synopsis='Distribution with a rich set of tools built upon the Test2 framework',

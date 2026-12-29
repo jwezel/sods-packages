@@ -11,6 +11,58 @@ from sods_packages.imported.nix_syb import nix_syb
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_aeson import nix_aeson
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_regex_posix import nix_regex_posix
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_network_uri import nix_network_uri
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_ansi_wl_pprint import nix_ansi_wl_pprint
+from sods_packages.imported.nix_indexed_traversable_instances import nix_indexed_traversable_instances
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_hostname import nix_hostname
+from sods_packages.imported.nix_uuid_types import nix_uuid_types
+from sods_packages.imported.nix_data_fix import nix_data_fix
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_prettyprinter_compat_ansi_wl_pprint import nix_prettyprinter_compat_ansi_wl_pprint
+from sods_packages.imported.nix_OneTuple import nix_OneTuple
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_integer_conversion import nix_integer_conversion
+from sods_packages.imported.nix_strict import nix_strict
+from sods_packages.imported.nix_time_compat import nix_time_compat
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_these import nix_these
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_witherable import nix_witherable
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_regex_base import nix_regex_base
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_text_iso8601 import nix_text_iso8601
+from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_character_ps import nix_character_ps
+from sods_packages.imported.nix_xml import nix_xml
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_semialign import nix_semialign
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_pandoc_types = package(
   name='pandoc-types',
@@ -30,6 +82,58 @@ nix_pandoc_types = package(
     nix_QuickCheck,
     nix_aeson,
     nix_HUnit,
+    nix_regex_posix,
+    nix_prettyprinter_ansi_terminal,
+    nix_network_uri,
+    nix_primitive,
+    nix_distributive,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_ansi_terminal,
+    nix_StateVar,
+    nix_ansi_wl_pprint,
+    nix_indexed_traversable_instances,
+    nix_assoc,
+    nix_hostname,
+    nix_uuid_types,
+    nix_data_fix,
+    nix_tagged,
+    nix_bifunctors,
+    nix_base_orphans,
+    nix_integer_logarithms,
+    nix_prettyprinter_compat_ansi_wl_pprint,
+    nix_OneTuple,
+    nix_text_short,
+    nix_contravariant,
+    nix_scientific,
+    nix_hashable,
+    nix_splitmix,
+    nix_integer_conversion,
+    nix_strict,
+    nix_time_compat,
+    nix_indexed_traversable,
+    nix_these,
+    nix_call_stack,
+    nix_optparse_applicative,
+    nix_witherable,
+    nix_random,
+    nix_vector,
+    nix_semigroupoids,
+    nix_prettyprinter,
+    nix_dlist,
+    nix_regex_base,
+    nix_vector_stream,
+    nix_text_iso8601,
+    nix_comonad,
+    nix_th_abstraction,
+    nix_unordered_containers,
+    nix_character_ps,
+    nix_xml,
+    nix_th_compat,
+    nix_tasty,
+    nix_semialign,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Types for representing a structured document',

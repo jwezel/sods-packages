@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_indexed_traversable = package(
   name='indexed-traversable',
@@ -15,6 +16,9 @@ nix_indexed_traversable = package(
   ),
   build_system=gnu_build_system,
   outputs=('out', 'doc'),
+  inputs=(
+    nix_ghc,
+  ),
   impure_host_toolchain=True,
   synopsis='FunctorWithIndex, FoldableWithIndex, TraversableWithIndex',
   home_page='https://hackage.haskell.org/package/indexed-traversable',

@@ -13,6 +13,25 @@ from sods_packages.imported.nix_tasty_hunit import nix_tasty_hunit
 from sods_packages.imported.nix_zip_archive import nix_zip_archive
 from sods_packages.imported.nix_hslua_list import nix_hslua_list
 from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_lua_arbitrary import nix_lua_arbitrary
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_hslua_typing import nix_hslua_typing
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_file_embed import nix_file_embed
+from sods_packages.imported.nix_lua import nix_lua
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_hslua_objectorientation import nix_hslua_objectorientation
+from sods_packages.imported.nix_digest import nix_digest
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_hslua_module_zip = package(
   name='hslua-module-zip',
@@ -34,6 +53,25 @@ nix_hslua_module_zip = package(
     nix_zip_archive,
     nix_hslua_list,
     nix_tasty,
+    nix_lua_arbitrary,
+    nix_prettyprinter_ansi_terminal,
+    nix_hslua_typing,
+    nix_ghc,
+    nix_file_embed,
+    nix_lua,
+    nix_ansi_terminal,
+    nix_tagged,
+    nix_hslua_objectorientation,
+    nix_digest,
+    nix_splitmix,
+    nix_temporary,
+    nix_call_stack,
+    nix_optparse_applicative,
+    nix_random,
+    nix_prettyprinter,
+    nix_QuickCheck,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Lua module to work with file zips',

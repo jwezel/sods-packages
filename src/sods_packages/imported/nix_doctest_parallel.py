@@ -20,6 +20,21 @@ from sods_packages.imported.nix_stringbuilder import nix_stringbuilder
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_hspec import nix_hspec
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_quickcheck_io import nix_quickcheck_io
+from sods_packages.imported.nix_logging_facade import nix_logging_facade
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_hspec_discover import nix_hspec_discover
+from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_doctest_parallel = package(
   name='doctest-parallel',
@@ -47,6 +62,21 @@ nix_doctest_parallel = package(
     nix_QuickCheck,
     nix_hspec,
     nix_HUnit,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_ansi_terminal,
+    nix_quickcheck_io,
+    nix_logging_facade,
+    nix_hashable,
+    nix_splitmix,
+    nix_temporary,
+    nix_call_stack,
+    nix_haskell_lexer,
+    nix_dlist,
+    nix_hspec_discover,
+    nix_hspec_expectations,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Test interactive Haskell examples',

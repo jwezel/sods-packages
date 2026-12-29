@@ -4,6 +4,11 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_libxml2 = package(
   name='libxml2',
@@ -18,6 +23,13 @@ nix_libxml2 = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   outputs=('bin', 'dev', 'out'),
+  inputs=(
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+  ),
   impure_host_toolchain=True,
   synopsis='XML parsing library for C',
   home_page='https://gitlab.gnome.org/GNOME/libxml2',

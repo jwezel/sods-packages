@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_simdutf import nix_simdutf
 from sods_packages.imported.nix_gtest import nix_gtest
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_merve = package(
   name='merve',
@@ -22,6 +23,7 @@ nix_merve = package(
   inputs=(
     nix_simdutf,
     nix_gtest,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Lexer to extract named exports via analysis from CommonJS modules',

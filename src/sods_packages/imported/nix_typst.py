@@ -18,6 +18,72 @@ from sods_packages.imported.nix_aeson import nix_aeson
 from sods_packages.imported.nix_tasty import nix_tasty
 from sods_packages.imported.nix_xml_conduit import nix_xml_conduit
 from sods_packages.imported.nix_toml_parser import nix_toml_parser
+from sods_packages.imported.nix_conduit import nix_conduit
+from sods_packages.imported.nix_Only import nix_Only
+from sods_packages.imported.nix_data_default import nix_data_default
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_network_uri import nix_network_uri
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_vector_algorithms import nix_vector_algorithms
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_libyaml import nix_libyaml
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_blaze_html import nix_blaze_html
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_indexed_traversable_instances import nix_indexed_traversable_instances
+from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_uuid_types import nix_uuid_types
+from sods_packages.imported.nix_xml_types import nix_xml_types
+from sods_packages.imported.nix_data_fix import nix_data_fix
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_OneTuple import nix_OneTuple
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_conduit_extra import nix_conduit_extra
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_async import nix_async
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_integer_conversion import nix_integer_conversion
+from sods_packages.imported.nix_strict import nix_strict
+from sods_packages.imported.nix_time_compat import nix_time_compat
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_these import nix_these
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_witherable import nix_witherable
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_network import nix_network
+from sods_packages.imported.nix_bitvec import nix_bitvec
+from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
+from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_regex_base import nix_regex_base
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_text_iso8601 import nix_text_iso8601
+from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_blaze_builder import nix_blaze_builder
+from sods_packages.imported.nix_typed_process import nix_typed_process
+from sods_packages.imported.nix_split import nix_split
+from sods_packages.imported.nix_character_ps import nix_character_ps
+from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_attoparsec import nix_attoparsec
+from sods_packages.imported.nix_semialign import nix_semialign
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_blaze_markup import nix_blaze_markup
+from sods_packages.imported.nix_resourcet import nix_resourcet
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
 
 nix_typst = package(
   name='typst',
@@ -44,6 +110,72 @@ nix_typst = package(
     nix_tasty,
     nix_xml_conduit,
     nix_toml_parser,
+    nix_conduit,
+    nix_Only,
+    nix_data_default,
+    nix_prettyprinter_ansi_terminal,
+    nix_network_uri,
+    nix_primitive,
+    nix_distributive,
+    nix_ghc,
+    nix_vector_algorithms,
+    nix_transformers_compat,
+    nix_libyaml,
+    nix_ansi_terminal,
+    nix_blaze_html,
+    nix_StateVar,
+    nix_indexed_traversable_instances,
+    nix_streaming_commons,
+    nix_assoc,
+    nix_uuid_types,
+    nix_xml_types,
+    nix_data_fix,
+    nix_tagged,
+    nix_bifunctors,
+    nix_base_orphans,
+    nix_integer_logarithms,
+    nix_OneTuple,
+    nix_text_short,
+    nix_contravariant,
+    nix_conduit_extra,
+    nix_hashable,
+    nix_async,
+    nix_splitmix,
+    nix_integer_conversion,
+    nix_strict,
+    nix_time_compat,
+    nix_indexed_traversable,
+    nix_temporary,
+    nix_these,
+    nix_optparse_applicative,
+    nix_witherable,
+    nix_haskell_lexer,
+    nix_random,
+    nix_network,
+    nix_bitvec,
+    nix_mono_traversable,
+    nix_semigroupoids,
+    nix_prettyprinter,
+    nix_dlist,
+    nix_regex_base,
+    nix_vector_stream,
+    nix_text_iso8601,
+    nix_comonad,
+    nix_th_abstraction,
+    nix_unordered_containers,
+    nix_blaze_builder,
+    nix_typed_process,
+    nix_split,
+    nix_character_ps,
+    nix_QuickCheck,
+    nix_th_compat,
+    nix_attoparsec,
+    nix_semialign,
+    nix_ansi_terminal_types,
+    nix_blaze_markup,
+    nix_resourcet,
+    nix_colour,
+    nix_unliftio_core,
   ),
   impure_host_toolchain=True,
   synopsis='Parsing and evaluating typst syntax',

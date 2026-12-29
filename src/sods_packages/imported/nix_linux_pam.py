@@ -16,6 +16,11 @@ from sods.pkgs import flex
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods_packages.imported.nix_docbook_xsl_ns import nix_docbook_xsl_ns
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_db import nix_db
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_linux_pam = package(
   name='linux-pam',
@@ -42,6 +47,11 @@ nix_linux_pam = package(
     nix_bash_interactive,
     nix_docbook_xsl_ns,
     nix_libxml2,
+    nix_gnum4,
+    nix_db,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Pluggable Authentication Modules, a flexible mechanism for authenticating user',

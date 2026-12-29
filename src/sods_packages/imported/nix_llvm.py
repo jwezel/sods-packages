@@ -11,6 +11,8 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods.pkgs import which
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_llvm = package(
   name='llvm',
@@ -33,6 +35,8 @@ nix_llvm = package(
     nix_libxml2,
     which,
     nix_libffi,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of modular and reusable compiler and toolchain technologies',

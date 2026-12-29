@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxau import nix_libxau
 
 nix_libxrandr = package(
   name='libxrandr',
@@ -26,6 +27,7 @@ nix_libxrandr = package(
     nix_libx11,
     nix_libxrender,
     nix_xorgproto,
+    nix_libxau,
   ),
   impure_host_toolchain=True,
   synopsis='Xlib Resize, Rotate and Reflection (RandR) extension library',

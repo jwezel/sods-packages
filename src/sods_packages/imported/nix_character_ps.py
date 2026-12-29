@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_character_ps = package(
   name='character-ps',
@@ -15,6 +16,9 @@ nix_character_ps = package(
   ),
   build_system=gnu_build_system,
   outputs=('out', 'doc'),
+  inputs=(
+    nix_ghc,
+  ),
   impure_host_toolchain=True,
   synopsis='Pattern synonyms for ASCII characters for Word8, Word16 etc',
   home_page='https://hackage.haskell.org/package/character-ps',

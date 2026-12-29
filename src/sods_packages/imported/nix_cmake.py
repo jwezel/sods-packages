@@ -14,6 +14,11 @@ from sods.pkgs import bash
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_curl import nix_curl
 from sods.pkgs import xz
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_acl import nix_acl
 
 nix_cmake = package(
   name='cmake',
@@ -37,6 +42,11 @@ nix_cmake = package(
     nix_openssl,
     nix_curl,
     xz,
+    nix_krb5,
+    nix_attr,
+    nix_libssh2,
+    nix_nghttp2,
+    nix_acl,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform, open-source build system generator',

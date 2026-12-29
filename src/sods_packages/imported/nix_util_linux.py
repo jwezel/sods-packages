@@ -12,6 +12,18 @@ from sods.pkgs import sqlite
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_linux_pam import nix_linux_pam
 from sods.pkgs import ncurses
+from sods_packages.imported.nix_Text_WrapI18N import nix_Text_WrapI18N
+from sods_packages.imported.nix_YAML_Tiny import nix_YAML_Tiny
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_MIME_Charset import nix_MIME_Charset
+from sods_packages.imported.nix_XS_Parse_Keyword import nix_XS_Parse_Keyword
+from sods_packages.imported.nix_SGMLSpm import nix_SGMLSpm
+from sods_packages.imported.nix_Syntax_Keyword_Try import nix_Syntax_Keyword_Try
+from sods_packages.imported.nix_Text_CharWidth import nix_Text_CharWidth
+from sods_packages.imported.nix_Unicode_LineBreak import nix_Unicode_LineBreak
+from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
+from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
+from sods_packages.imported.nix_gettext import nix_gettext
 
 nix_util_linux = package(
   name='util-linux',
@@ -34,6 +46,18 @@ nix_util_linux = package(
     nix_systemd_minimal_libs,
     nix_linux_pam,
     ncurses,
+    nix_Text_WrapI18N,
+    nix_YAML_Tiny,
+    nix_Class_Inspector,
+    nix_MIME_Charset,
+    nix_XS_Parse_Keyword,
+    nix_SGMLSpm,
+    nix_Syntax_Keyword_Try,
+    nix_Text_CharWidth,
+    nix_Unicode_LineBreak,
+    nix_File_ShareDir,
+    nix_Pod_Parser,
+    nix_gettext,
   ),
   impure_host_toolchain=True,
   synopsis='Set of system utilities for Linux',

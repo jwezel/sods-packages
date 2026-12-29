@@ -52,6 +52,23 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libfreeaptx import nix_libfreeaptx
 from sods_packages.imported.nix_bluez import nix_bluez
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_openfec import nix_openfec
+from sods_packages.imported.nix_libuv import nix_libuv
+from sods_packages.imported.nix_libunwind import nix_libunwind
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_sox import nix_sox
+from sods_packages.imported.nix_speexdsp import nix_speexdsp
+from sods_packages.imported.nix_audiofile import nix_audiofile
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_lv2 import nix_lv2
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_pipewire = package(
   name='pipewire',
@@ -114,6 +131,23 @@ nix_pipewire = package(
     nix_libfreeaptx,
     nix_bluez,
     nix_ninja,
+    nix_abseil_cpp,
+    nix_openfec,
+    nix_libuv,
+    nix_libunwind,
+    nix_gettext,
+    nix_sox,
+    nix_speexdsp,
+    nix_audiofile,
+    nix_lerc,
+    nix_libcap,
+    nix_lv2,
+    nix_libtiff,
+    nix_xorgproto,
+    nix_libdeflate,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Server and user space API to deal with multimedia pipelines',

@@ -13,6 +13,7 @@ from sods.pkgs import flex
 from sods_packages.imported.nix_automake import nix_automake
 from sods.pkgs import zstd
 from sods_packages.imported.nix_libpipeline import nix_libpipeline
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_man_db = package(
   name='man-db',
@@ -36,6 +37,7 @@ nix_man_db = package(
     nix_automake,
     zstd,
     nix_libpipeline,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of the standard Unix documentation system accessed using the man command',

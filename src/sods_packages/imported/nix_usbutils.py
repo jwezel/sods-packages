@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 
 nix_usbutils = package(
   name='usbutils',
@@ -25,6 +26,7 @@ nix_usbutils = package(
     nix_meson,
     nix_python3,
     nix_ninja,
+    nix_systemd_minimal_libs,
   ),
   impure_host_toolchain=True,
   synopsis='Tools for working with USB devices, such as lsusb',

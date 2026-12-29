@@ -12,6 +12,12 @@ from sods_packages.imported.nix_contravariant import nix_contravariant
 from sods_packages.imported.nix_hashable import nix_hashable
 from sods_packages.imported.nix_comonad import nix_comonad
 from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
 
 nix_semigroupoids = package(
   name='semigroupoids',
@@ -32,6 +38,12 @@ nix_semigroupoids = package(
     nix_hashable,
     nix_comonad,
     nix_unordered_containers,
+    nix_distributive,
+    nix_ghc,
+    nix_StateVar,
+    nix_assoc,
+    nix_indexed_traversable,
+    nix_th_abstraction,
   ),
   impure_host_toolchain=True,
   synopsis='Semigroupoids: Category sans id',

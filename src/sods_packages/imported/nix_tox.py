@@ -16,6 +16,17 @@ from sods_packages.imported.nix_hatch_vcs import nix_hatch_vcs
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_filelock import nix_filelock
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_python_discovery import nix_python_discovery
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_distlib import nix_distlib
 
 nix_tox = package(
   name='tox',
@@ -42,6 +53,17 @@ nix_tox = package(
     nix_python3,
     nix_filelock,
     nix_hatchling,
+    nix_vcs_versioning,
+    nix_python_discovery,
+    nix_setuptools,
+    nix_editables,
+    nix_wheel,
+    nix_installer,
+    nix_setuptools_scm,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_tomlkit,
+    nix_distlib,
   ),
   impure_host_toolchain=True,
   synopsis='Generic virtualenv management and test command line tool',

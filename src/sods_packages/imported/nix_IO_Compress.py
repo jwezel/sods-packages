@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
 from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_IO_Compress = package(
   name='IO-Compress',
@@ -24,6 +25,7 @@ nix_IO_Compress = package(
     nix_perl,
     nix_Compress_Raw_Bzip2,
     nix_Compress_Raw_Zlib,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='IO Interface to compressed data files/buffers',

@@ -31,6 +31,16 @@ from sods_packages.imported.nix_libva import nix_libva
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libhwy import nix_libhwy
+from sods_packages.imported.nix_imath import nix_imath
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_opencv = package(
   name='opencv',
@@ -72,6 +82,16 @@ nix_opencv = package(
     nix_libpng_apng,
     nix_openjpeg,
     nix_libjpeg_turbo,
+    nix_brotli,
+    nix_gettext,
+    nix_libdrm,
+    nix_libhwy,
+    nix_imath,
+    nix_lerc,
+    nix_abseil_cpp,
+    nix_cmake,
+    nix_libdeflate,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Open Computer Vision Library with more than 500 algorithms',

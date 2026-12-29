@@ -4,6 +4,9 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_ldacbt = package(
   name='ldacbt',
@@ -17,6 +20,11 @@ nix_ldacbt = package(
   ),
   build_system=meson_build_system,
   outputs=('out', 'dev'),
+  inputs=(
+    nix_meson,
+    nix_python3,
+    nix_ninja,
+  ),
   impure_host_toolchain=True,
   synopsis='Sony LDAC Bluetooth decoder library (from AOSP via open-vela)',
   home_page='https://github.com/open-vela/external_libldac',

@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_sop_core import nix_sop_core
 from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_generics_sop = package(
   name='generics-sop',
@@ -20,6 +21,7 @@ nix_generics_sop = package(
   inputs=(
     nix_sop_core,
     nix_th_abstraction,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Generic Programming using True Sums of Products',

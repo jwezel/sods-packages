@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_ghc_binary import nix_ghc_binary
 
 nix_random = package(
   name='random',
@@ -19,6 +20,7 @@ nix_random = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_splitmix,
+    nix_ghc_binary,
   ),
   impure_host_toolchain=True,
   synopsis='Pseudo-random number generation',

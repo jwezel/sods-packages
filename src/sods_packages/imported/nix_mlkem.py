@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_primitive import nix_primitive
 from sods_packages.imported.nix_crypton import nix_crypton
 from sods_packages.imported.nix_ram import nix_ram
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_base16 import nix_base16
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_hashable import nix_hashable
 
 nix_mlkem = package(
   name='mlkem',
@@ -23,6 +27,10 @@ nix_mlkem = package(
     nix_primitive,
     nix_crypton,
     nix_ram,
+    nix_ghc,
+    nix_base16,
+    nix_text_short,
+    nix_hashable,
   ),
   impure_host_toolchain=True,
   synopsis='Module-Lattice-based Key-Encapsulation Mechanism',

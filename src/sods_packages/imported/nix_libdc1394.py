@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libraw1394 import nix_libraw1394
 from sods_packages.imported.nix_libusb import nix_libusb
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 
 nix_libdc1394 = package(
   name='libdc1394',
@@ -21,6 +22,7 @@ nix_libdc1394 = package(
   inputs=(
     nix_libraw1394,
     nix_libusb,
+    nix_systemd_minimal_libs,
   ),
   impure_host_toolchain=True,
   synopsis='Capture and control API for IIDC compliant cameras',

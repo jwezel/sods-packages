@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_gflags import nix_gflags
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_glog = package(
   name='glog',
@@ -23,6 +25,8 @@ nix_glog = package(
     nix_perl,
     nix_gtest,
     nix_gflags,
+    nix_libxcrypt,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library for application-level logging',

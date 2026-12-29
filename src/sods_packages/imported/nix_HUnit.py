@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_HUnit = package(
   name='HUnit',
@@ -18,6 +19,7 @@ nix_HUnit = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_call_stack,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='A unit testing framework for Haskell',

@@ -9,6 +9,10 @@ from sods_packages.imported.nix_temporary import nix_temporary
 from sods.pkgs import zlib
 from sods.pkgs import which
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_random import nix_random
 
 nix_zip_archive = package(
   name='zip-archive',
@@ -26,6 +30,10 @@ nix_zip_archive = package(
     zlib,
     which,
     nix_HUnit,
+    nix_ghc,
+    nix_splitmix,
+    nix_call_stack,
+    nix_random,
   ),
   impure_host_toolchain=True,
   synopsis='Library for creating and modifying zip archives',

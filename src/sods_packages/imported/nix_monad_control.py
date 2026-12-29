@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
 from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
 
 nix_monad_control = package(
   name='monad-control',
@@ -20,6 +22,8 @@ nix_monad_control = package(
   inputs=(
     nix_transformers_compat,
     nix_transformers_base,
+    nix_ghc,
+    nix_base_orphans,
   ),
   impure_host_toolchain=True,
   synopsis='Lift control operations, like exception catching, through monad transformers',

@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_prettyprinter = package(
   name='prettyprinter',
@@ -16,6 +17,9 @@ nix_prettyprinter = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
+  inputs=(
+    nix_ghc,
+  ),
   impure_host_toolchain=True,
   synopsis='A modern, easy to use, well-documented, extensible pretty-printer',
   home_page='https://hackage.haskell.org/package/prettyprinter',

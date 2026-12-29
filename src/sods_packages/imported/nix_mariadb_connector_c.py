@@ -8,6 +8,15 @@ from sods_packages.imported.nix_curl import nix_curl
 from sods.pkgs import zlib
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods.pkgs import zstd
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_mariadb_connector_c = package(
   name='mariadb-connector-c',
@@ -26,6 +35,15 @@ nix_mariadb_connector_c = package(
     zlib,
     nix_openssl,
     zstd,
+    nix_krb5,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_cmake,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis='Client library that can be used to connect to MySQL or MariaDB',

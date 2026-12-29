@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 
 nix_ExtUtils_CChecker = package(
   name='ExtUtils-CChecker',
@@ -23,6 +25,8 @@ nix_ExtUtils_CChecker = package(
     nix_perl,
     nix_Module_Build,
     nix_Test_Fatal,
+    nix_libxcrypt,
+    nix_Try_Tiny,
   ),
   impure_host_toolchain=True,
   synopsis='Configure-time utilities for using C headers',

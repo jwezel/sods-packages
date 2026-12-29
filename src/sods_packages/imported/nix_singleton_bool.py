@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_boring import nix_boring
 from sods_packages.imported.nix_dec import nix_dec
 from sods_packages.imported.nix_some import nix_some
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_tagged import nix_tagged
 
 nix_singleton_bool = package(
   name='singleton-bool',
@@ -22,6 +24,8 @@ nix_singleton_bool = package(
     nix_boring,
     nix_dec,
     nix_some,
+    nix_ghc,
+    nix_tagged,
   ),
   impure_host_toolchain=True,
   synopsis='Type level booleans',

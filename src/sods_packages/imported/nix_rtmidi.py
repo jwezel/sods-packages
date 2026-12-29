@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libjack2 import nix_libjack2
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_rtmidi = package(
   name='rtmidi',
@@ -21,6 +22,7 @@ nix_rtmidi = package(
   inputs=(
     nix_libjack2,
     nix_alsa_lib,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Set of C++ classes that provide a cross platform API for realtime MIDI input/output',

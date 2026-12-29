@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libpcap import nix_libpcap
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_libsrtp = package(
   name='libsrtp',
@@ -26,6 +27,7 @@ nix_libsrtp = package(
     nix_openssl,
     nix_meson,
     nix_ninja,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Secure RTP (SRTP) Reference Implementation',

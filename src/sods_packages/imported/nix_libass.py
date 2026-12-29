@@ -9,6 +9,10 @@ from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_fribidi import nix_fribidi
 from sods_packages.imported.nix_yasm import nix_yasm
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_libass = package(
   name='libass',
@@ -27,6 +31,10 @@ nix_libass = package(
     nix_fontconfig,
     nix_fribidi,
     nix_yasm,
+    nix_expat,
+    nix_brotli,
+    nix_graphite2,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Portable ASS/SSA subtitle renderer',

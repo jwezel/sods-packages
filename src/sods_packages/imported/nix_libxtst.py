@@ -8,6 +8,8 @@ from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
 
 nix_libxtst = package(
   name='libxtst',
@@ -25,6 +27,8 @@ nix_libxtst = package(
     nix_libx11,
     nix_xorgproto,
     nix_libxi,
+    nix_libxau,
+    nix_libxfixes,
   ),
   impure_host_toolchain=True,
   synopsis='Library for the XTEST and RECORD X11 extensions',

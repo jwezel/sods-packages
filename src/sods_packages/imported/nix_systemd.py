@@ -45,6 +45,47 @@ from sods_packages.imported.nix_acl import nix_acl
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods.pkgs import xz
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_libargon2 import nix_libargon2
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_WWW_RobotRules import nix_WWW_RobotRules
+from sods_packages.imported.nix_json_c import nix_json_c
+from sods_packages.imported.nix_HTTP_Message import nix_HTTP_Message
+from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
+from sods_packages.imported.nix_Net_HTTP import nix_Net_HTTP
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_LWP_MediaTypes import nix_LWP_MediaTypes
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_HTTP_Cookies import nix_HTTP_Cookies
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
+from sods_packages.imported.nix_IO_HTML import nix_IO_HTML
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_HTTP_Negotiate import nix_HTTP_Negotiate
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_libwww_perl import nix_libwww_perl
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_Encode_Locale import nix_Encode_Locale
+from sods_packages.imported.nix_File_Listing import nix_File_Listing
+from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
+from sods_packages.imported.nix_TimeDate import nix_TimeDate
+from sods_packages.imported.nix_popt import nix_popt
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_XML_Parser import nix_XML_Parser
+from sods_packages.imported.nix_URI import nix_URI
+from sods_packages.imported.nix_HTML_Parser import nix_HTML_Parser
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_HTTP_Date import nix_HTTP_Date
+from sods_packages.imported.nix_HTTP_CookieJar import nix_HTTP_CookieJar
+from sods_packages.imported.nix_HTML_Tagset import nix_HTML_Tagset
+from sods_packages.imported.nix_lvm2 import nix_lvm2
 
 nix_systemd = package(
   name='systemd',
@@ -100,6 +141,47 @@ nix_systemd = package(
     nix_ninja,
     xz,
     nix_docbook_xsl_nons,
+    nix_libargon2,
+    nix_krb5,
+    nix_perl,
+    nix_WWW_RobotRules,
+    nix_json_c,
+    nix_HTTP_Message,
+    nix_Compress_Raw_Bzip2,
+    nix_Net_HTTP,
+    nix_llvm,
+    nix_LWP_MediaTypes,
+    nix_publicsuffix_list,
+    nix_HTTP_Cookies,
+    nix_attr,
+    nix_brotli,
+    nix_Compress_Raw_Zlib,
+    nix_IO_HTML,
+    nix_libssh2,
+    nix_gmp_with_cxx,
+    nix_HTTP_Negotiate,
+    nix_libpsl,
+    nix_Try_Tiny,
+    nix_libwww_perl,
+    nix_nettle,
+    nix_Encode_Locale,
+    nix_File_Listing,
+    nix_IO_Compress,
+    nix_nghttp2,
+    nix_MIME_Base32,
+    nix_TimeDate,
+    nix_popt,
+    nix_Clone,
+    nix_ngtcp2,
+    nix_XML_Parser,
+    nix_URI,
+    nix_HTML_Parser,
+    nix_python3,
+    nix_nghttp3,
+    nix_HTTP_Date,
+    nix_HTTP_CookieJar,
+    nix_HTML_Tagset,
+    nix_lvm2,
   ),
   impure_host_toolchain=True,
   synopsis='System and service manager for Linux',

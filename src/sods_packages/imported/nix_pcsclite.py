@@ -11,6 +11,8 @@ from sods.pkgs import flex
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_pcsclite = package(
   name='pcsclite',
@@ -32,6 +34,8 @@ nix_pcsclite = package(
     nix_meson,
     nix_python3,
     nix_ninja,
+    nix_gnum4,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Middleware to access a smart card using SCard API (PC/SC)',

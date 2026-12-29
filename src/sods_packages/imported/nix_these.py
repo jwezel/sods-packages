@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_assoc import nix_assoc
 from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_these = package(
   name='these',
@@ -20,6 +21,7 @@ nix_these = package(
   inputs=(
     nix_assoc,
     nix_hashable,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='An either-or-both data type',

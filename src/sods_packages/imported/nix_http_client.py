@@ -16,6 +16,15 @@ from sods_packages.imported.nix_random import nix_random
 from sods_packages.imported.nix_network import nix_network
 from sods_packages.imported.nix_blaze_builder import nix_blaze_builder
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_data_default import nix_data_default
+from sods_packages.imported.nix_appar import nix_appar
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_byteorder import nix_byteorder
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_data_default_class import nix_data_default_class
 
 nix_http_client = package(
   name='http-client',
@@ -41,6 +50,15 @@ nix_http_client = package(
     nix_network,
     nix_blaze_builder,
     nix_case_insensitive,
+    nix_data_default,
+    nix_appar,
+    nix_ghc,
+    nix_hashable,
+    nix_splitmix,
+    nix_unordered_containers,
+    nix_byteorder,
+    nix_th_compat,
+    nix_data_default_class,
   ),
   impure_host_toolchain=True,
   synopsis='An HTTP client engine',

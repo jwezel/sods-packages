@@ -11,6 +11,7 @@ from sods_packages.imported.nix_libsodium import nix_libsodium
 from sods_packages.imported.nix_cyrus_sasl import nix_cyrus_sasl
 from sods_packages.imported.nix_groff import nix_groff
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_openldap = package(
   name='openldap',
@@ -30,6 +31,7 @@ nix_openldap = package(
     nix_cyrus_sasl,
     nix_groff,
     nix_openssl,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Open source implementation of the Lightweight Directory Access Protocol',

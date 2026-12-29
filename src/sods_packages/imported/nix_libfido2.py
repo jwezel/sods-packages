@@ -9,6 +9,7 @@ from sods_packages.imported.nix_libcbor import nix_libcbor
 from sods_packages.imported.nix_pcsclite import nix_pcsclite
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libfido2 = package(
   name='libfido2',
@@ -26,6 +27,7 @@ nix_libfido2 = package(
     nix_pcsclite,
     nix_systemd_minimal_libs,
     nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Provides library functionality for FIDO 2.0, including communication with a device over USB.\n',

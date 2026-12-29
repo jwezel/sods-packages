@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_cmocka = package(
   name='cmocka',
@@ -14,6 +15,9 @@ nix_cmocka = package(
     url='https://cmocka.org/files/2.0/cmocka-2.0.2.tar.xz',
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Lightweight library to simplify and generalize unit tests for C',
   home_page='https://cmocka.org/',

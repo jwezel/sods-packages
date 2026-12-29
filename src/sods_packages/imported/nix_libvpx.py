@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_yasm import nix_yasm
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_libvpx = package(
   name='libvpx',
@@ -23,6 +24,7 @@ nix_libvpx = package(
   inputs=(
     nix_perl,
     nix_yasm,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='WebM VP8/VP9 codec SDK',

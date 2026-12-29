@@ -8,6 +8,7 @@ from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_rust_cbindgen = package(
   name='rust-cbindgen',
@@ -25,6 +26,7 @@ nix_rust_cbindgen = package(
     nix_rustc,
     nix_cmake,
     nix_cargo,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Project for generating C bindings from Rust code',

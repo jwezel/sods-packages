@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxau import nix_libxau
 
 nix_libxv = package(
   name='libxv',
@@ -24,6 +25,7 @@ nix_libxv = package(
     nix_libxext,
     nix_libx11,
     nix_xorgproto,
+    nix_libxau,
   ),
   impure_host_toolchain=True,
   synopsis='Xlib-based library for the X Video (Xv) extension to the X Window System',

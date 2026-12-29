@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libxcb import nix_libxcb
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_libstartup_notification = package(
   name='libstartup-notification',
@@ -22,6 +23,7 @@ nix_libstartup_notification = package(
     nix_libxcb,
     nix_libx11,
     nix_libxcb_util,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Application startup notification and feedback library',

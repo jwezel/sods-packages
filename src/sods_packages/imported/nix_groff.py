@@ -7,6 +7,12 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_texinfo import nix_texinfo
 from sods.pkgs import bash
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_groff = package(
   name='groff',
@@ -23,6 +29,12 @@ nix_groff = package(
     nix_perl,
     nix_texinfo,
     bash,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='GNU Troff, a typesetting package that reads plain text and produces formatted output',

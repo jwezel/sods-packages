@@ -16,6 +16,8 @@ from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods.pkgs import zstd
 from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
 
 nix_curl = package(
   name='curl',
@@ -42,6 +44,8 @@ nix_curl = package(
     nix_openssl,
     zstd,
     nix_nghttp3,
+    nix_libxcrypt,
+    nix_publicsuffix_list,
   ),
   impure_host_toolchain=True,
   synopsis='Command line tool for transferring files with URL syntax',

@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_tagged import nix_tagged
 from sods_packages.imported.nix_entropy import nix_entropy
 from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_crypto_api = package(
   name='crypto-api',
@@ -22,6 +23,7 @@ nix_crypto_api = package(
     nix_tagged,
     nix_entropy,
     nix_cereal,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='A generic interface for cryptographic operations',

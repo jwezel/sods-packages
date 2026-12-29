@@ -24256,13 +24256,32 @@ from sods_packages.imported.nix_router import nix_router
 from sods_packages.imported.nix_routersploit import nix_routersploit
 from sods_packages.imported.nix_routinator import nix_routinator
 from sods_packages.imported.nix_routino import nix_routino
+from sods_packages.imported.nix_rover import nix_rover
+from sods_packages.imported.nix_rovium import nix_rovium
 from sods_packages.imported.nix_row_types import nix_row_types
+from sods_packages.imported.nix_rowhammer_test import nix_rowhammer_test
+from sods_packages.imported.nix_roxctl import nix_roxctl
+from sods_packages.imported.nix_roxterm import nix_roxterm
+from sods_packages.imported.nix_rp import nix_rp
+from sods_packages.imported.nix_rp_pppoe import nix_rp_pppoe
 from sods_packages.imported.nix_rpart import nix_rpart
+from sods_packages.imported.nix_rpatool import nix_rpatool
+from sods_packages.imported.nix_rpcbind import nix_rpcbind
+from sods_packages.imported.nix_rpcemu import nix_rpcemu
+from sods_packages.imported.nix_rpclib import nix_rpclib
+from sods_packages.imported.nix_rpcs3 import nix_rpcs3
 from sods_packages.imported.nix_rpcsvc_proto import nix_rpcsvc_proto
 from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_rpg_cli import nix_rpg_cli
+from sods_packages.imported.nix_rpi_imager import nix_rpi_imager
+from sods_packages.imported.nix_rpiboot import nix_rpiboot
+from sods_packages.imported.nix_rpiplay import nix_rpiplay
+from sods_packages.imported.nix_rpl import nix_rpl
 from sods_packages.imported.nix_rply import nix_rply
 from sods_packages.imported.nix_rpm import nix_rpm
+from sods_packages.imported.nix_rpm_ostree import nix_rpm_ostree
 from sods_packages.imported.nix_rpm_sequoia import nix_rpm_sequoia
+from sods_packages.imported.nix_rpm2targz import nix_rpm2targz
 from sods_packages.imported.nix_rq import nix_rq
 from sods_packages.imported.nix_rrbvec import nix_rrbvec
 from sods_packages.imported.nix_rrdtool import nix_rrdtool
@@ -50119,13 +50138,32 @@ PACKAGES: Map[str, Package] = Map([
   ('routersploit', nix_routersploit),
   ('routinator', nix_routinator),
   ('routino', nix_routino),
+  ('rover', nix_rover),
+  ('rovium', nix_rovium),
   ('row-types', nix_row_types),
+  ('rowhammer-test', nix_rowhammer_test),
+  ('roxctl', nix_roxctl),
+  ('roxterm', nix_roxterm),
+  ('rp', nix_rp),
+  ('rp-pppoe', nix_rp_pppoe),
   ('rpart', nix_rpart),
+  ('rpatool', nix_rpatool),
+  ('rpcbind', nix_rpcbind),
+  ('rpcemu', nix_rpcemu),
+  ('rpclib', nix_rpclib),
+  ('rpcs3', nix_rpcs3),
   ('rpcsvc-proto', nix_rpcsvc_proto),
   ('rpds-py', nix_rpds_py),
+  ('rpg-cli', nix_rpg_cli),
+  ('rpi-imager', nix_rpi_imager),
+  ('rpiboot', nix_rpiboot),
+  ('rpiplay', nix_rpiplay),
+  ('rpl', nix_rpl),
   ('rply', nix_rply),
   ('rpm', nix_rpm),
+  ('rpm-ostree', nix_rpm_ostree),
   ('rpm-sequoia', nix_rpm_sequoia),
+  ('rpm2targz', nix_rpm2targz),
   ('rq', nix_rq),
   ('rrbvec', nix_rrbvec),
   ('rrdtool', nix_rrdtool),

@@ -14,6 +14,11 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_tzdata import nix_tzdata
 from sods_packages.imported.nix_versioneer import nix_versioneer
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_pandas = package(
   name='pandas',
@@ -38,6 +43,11 @@ nix_pandas = package(
     nix_tzdata,
     nix_versioneer,
     nix_python3,
+    nix_packaging,
+    nix_six,
+    nix_installer,
+    nix_pyproject_metadata,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Powerful data structures for data analysis, time series, and statistics',

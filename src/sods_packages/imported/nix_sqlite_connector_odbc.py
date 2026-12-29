@@ -8,6 +8,7 @@ from sods.pkgs import zlib
 from sods.pkgs import sqlite
 from sods_packages.imported.nix_unixodbc import nix_unixodbc
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_sqlite_connector_odbc = package(
   name='sqlite-connector-odbc',
@@ -24,6 +25,7 @@ nix_sqlite_connector_odbc = package(
     sqlite,
     nix_unixodbc,
     nix_libxml2_2_15_4,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='ODBC driver for SQLite',

@@ -15,6 +15,12 @@ from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_bluez = package(
   name='bluez',
@@ -40,6 +46,12 @@ nix_bluez = package(
     nix_glib,
     nix_docutils,
     nix_python3,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Official Linux Bluetooth protocol stack',

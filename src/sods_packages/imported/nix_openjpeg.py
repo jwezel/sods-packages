@@ -9,6 +9,10 @@ from sods_packages.imported.nix_lcms2 import nix_lcms2
 from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_openjpeg = package(
   name='openjpeg',
@@ -28,6 +32,10 @@ nix_openjpeg = package(
     nix_libtiff,
     nix_cmake,
     nix_libpng_apng,
+    nix_lerc,
+    nix_libdeflate,
+    nix_libwebp,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source JPEG 2000 codec written in C language',

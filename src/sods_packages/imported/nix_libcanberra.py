@@ -12,6 +12,12 @@ from sods_packages.imported.nix_gstreamer import nix_gstreamer
 from sods_packages.imported.nix_libcap import nix_libcap
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libcanberra = package(
   name='libcanberra',
@@ -33,6 +39,12 @@ nix_libcanberra = package(
     nix_libcap,
     nix_systemd_minimal_libs,
     nix_alsa_lib,
+    nix_gnum4,
+    nix_gettext,
+    nix_libdrm,
+    nix_libogg,
+    nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of the XDG Sound Theme and Name Specifications',

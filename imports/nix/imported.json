@@ -148576,6 +148576,9 @@
     "variable": "nix_rofi_top"
   },
   "rofi-unwrapped": {
+    "aliases": [
+      "rofi"
+    ],
     "attr": "rofi-unwrapped",
     "module": "nix_rofi_unwrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -148950,11 +148953,56 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_routino"
   },
+  "rover": {
+    "attr": "rover",
+    "module": "nix_rover",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rover"
+  },
+  "rovium": {
+    "attr": "rovium",
+    "module": "nix_rovium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rovium"
+  },
   "row-types": {
     "attr": "dependency:/nix/store/5smi5zbjamlb32zp9b6xxc6dx2nbja95-row-types-1.0.1.2.drv",
     "module": "nix_row_types",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_row_types"
+  },
+  "rowhammer-test": {
+    "attr": "rowhammer-test",
+    "module": "nix_rowhammer_test",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rowhammer_test"
+  },
+  "roxctl": {
+    "attr": "roxctl",
+    "module": "nix_roxctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roxctl"
+  },
+  "roxterm": {
+    "attr": "roxterm",
+    "module": "nix_roxterm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roxterm"
+  },
+  "rp": {
+    "attr": "rp",
+    "module": "nix_rp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rp"
+  },
+  "rp-pppoe": {
+    "aliases": [
+      "rpPPPoE"
+    ],
+    "attr": "rp-pppoe",
+    "module": "nix_rp_pppoe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rp_pppoe"
   },
   "rpart": {
     "attr": "dependency:/nix/store/5k7346diwmhzhzvys9p616gwjp8d6h17-r-rpart-4.1.27.drv",
@@ -148962,8 +149010,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rpart"
   },
+  "rpatool": {
+    "attr": "rpatool",
+    "module": "nix_rpatool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpatool"
+  },
+  "rpcbind": {
+    "attr": "rpcbind",
+    "module": "nix_rpcbind",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpcbind"
+  },
+  "rpcemu": {
+    "attr": "rpcemu",
+    "module": "nix_rpcemu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpcemu"
+  },
+  "rpclib": {
+    "attr": "rpclib",
+    "module": "nix_rpclib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpclib"
+  },
+  "rpcs3": {
+    "attr": "rpcs3",
+    "module": "nix_rpcs3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpcs3"
+  },
   "rpcsvc-proto": {
-    "attr": "dependency:/nix/store/25yjm9hc6rfp2immc8jvvbxn7xnc6bmy-rpcsvc-proto-1.4.4.drv",
+    "attr": "rpcsvc-proto",
     "module": "nix_rpcsvc_proto",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rpcsvc_proto"
@@ -148974,23 +149052,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rpds_py"
   },
+  "rpg-cli": {
+    "attr": "rpg-cli",
+    "module": "nix_rpg_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpg_cli"
+  },
+  "rpi-imager": {
+    "attr": "rpi-imager",
+    "module": "nix_rpi_imager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpi_imager"
+  },
+  "rpiboot": {
+    "attr": "rpiboot",
+    "module": "nix_rpiboot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpiboot"
+  },
+  "rpiplay": {
+    "attr": "rpiplay",
+    "module": "nix_rpiplay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpiplay"
+  },
+  "rpl": {
+    "attr": "rpl",
+    "module": "nix_rpl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpl"
+  },
   "rply": {
-    "attr": "dependency:/nix/store/fzf54zi48mcrjc4hzg73vz4fkxvrbzz9-rply-1.1.4.drv",
+    "attr": "rply",
     "module": "nix_rply",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rply"
   },
   "rpm": {
-    "attr": "dependency:/nix/store/4mcnzxk5mpbaaf1vdaahn9ya6j6xrpid-rpm-6.1.0.drv",
+    "attr": "rpm",
     "module": "nix_rpm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rpm"
   },
+  "rpm-ostree": {
+    "attr": "rpm-ostree",
+    "module": "nix_rpm_ostree",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpm_ostree"
+  },
   "rpm-sequoia": {
-    "attr": "dependency:/nix/store/5gvagv4gic6hds5cp6s4ngvjib9cjdg0-rpm-sequoia-1.10.3.drv",
+    "attr": "rpm-sequoia",
     "module": "nix_rpm_sequoia",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rpm_sequoia"
+  },
+  "rpm2targz": {
+    "attr": "rpm2targz",
+    "module": "nix_rpm2targz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rpm2targz"
   },
   "rq": {
     "attr": "dependency:/nix/store/dn9n0n0nbmmfy4a1yfxns816y7j139zd-python3.14-rq-2.12.drv",

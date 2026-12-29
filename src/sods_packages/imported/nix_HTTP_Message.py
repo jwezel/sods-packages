@@ -16,6 +16,9 @@ from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
 from sods_packages.imported.nix_Clone import nix_Clone
 from sods_packages.imported.nix_URI import nix_URI
 from sods_packages.imported.nix_HTTP_Date import nix_HTTP_Date
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
+from sods_packages.imported.nix_TimeDate import nix_TimeDate
 
 nix_HTTP_Message = package(
   name='HTTP-Message',
@@ -41,6 +44,9 @@ nix_HTTP_Message = package(
     nix_Clone,
     nix_URI,
     nix_HTTP_Date,
+    nix_libxcrypt,
+    nix_MIME_Base32,
+    nix_TimeDate,
   ),
   impure_host_toolchain=True,
   synopsis='HTTP style message (base class)',

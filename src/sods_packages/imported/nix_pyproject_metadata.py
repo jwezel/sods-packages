@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_packaging import nix_packaging
 from sods_packages.imported.nix_flit_core import nix_flit_core
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_pyproject_metadata = package(
   name='pyproject-metadata',
@@ -23,6 +25,8 @@ nix_pyproject_metadata = package(
     nix_packaging,
     nix_flit_core,
     nix_python3,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='PEP 621 metadata parsing',

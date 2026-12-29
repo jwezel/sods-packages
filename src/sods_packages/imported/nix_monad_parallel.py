@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
 from sods_packages.imported.nix_parallel import nix_parallel
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_monad_parallel = package(
   name='monad-parallel',
@@ -20,6 +21,7 @@ nix_monad_parallel = package(
   inputs=(
     nix_transformers_compat,
     nix_parallel,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Parallel execution of monadic computations',

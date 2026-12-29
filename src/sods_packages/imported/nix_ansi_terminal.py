@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
 from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_ansi_terminal = package(
   name='ansi-terminal',
@@ -20,6 +21,7 @@ nix_ansi_terminal = package(
   inputs=(
     nix_ansi_terminal_types,
     nix_colour,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Simple ANSI terminal support',

@@ -6,6 +6,10 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_extra import nix_extra
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_clock import nix_clock
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_random import nix_random
 
 nix_filepattern = package(
   name='filepattern',
@@ -21,6 +25,10 @@ nix_filepattern = package(
   inputs=(
     nix_extra,
     nix_QuickCheck,
+    nix_clock,
+    nix_splitmix,
+    nix_ghc,
+    nix_random,
   ),
   impure_host_toolchain=True,
   synopsis='File path glob-like matching',

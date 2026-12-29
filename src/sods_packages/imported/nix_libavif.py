@@ -14,6 +14,15 @@ from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libvmaf import nix_libvmaf
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libavif = package(
   name='libavif',
@@ -38,6 +47,15 @@ nix_libavif = package(
     nix_libxml2_2_15_4,
     nix_gdk_pixbuf,
     nix_libjpeg_turbo,
+    nix_gettext,
+    nix_lerc,
+    nix_libvmaf,
+    nix_libtiff,
+    nix_cmake,
+    nix_glib,
+    nix_libdeflate,
+    nix_libxml2,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='C implementation of the AV1 Image File Format',

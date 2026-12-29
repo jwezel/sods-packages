@@ -6,6 +6,11 @@ from sods.pkgs.buildsystems import GNU_ENVIRONMENT_SCRIPT, gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs.phases import Shell
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 # Nixpkgs configures Berkeley DB out of tree: its ``preConfigure`` enters
 # ``build_unix`` and runs the in-tree ``dist/configure`` script instead of a
@@ -34,6 +39,13 @@ nix_db = package(
     (Shell(GNU_ENVIRONMENT_SCRIPT), Shell(_CONFIGURE_SCRIPT)),
   ),
   outputs=('bin', 'out', 'dev'),
+  inputs=(
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+  ),
   impure_host_toolchain=True,
   synopsis='Berkeley DB',
   home_page='https://www.oracle.com/database/technologies/related/berkeleydb.html',

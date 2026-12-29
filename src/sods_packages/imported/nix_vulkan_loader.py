@@ -10,6 +10,8 @@ from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
 from sods_packages.imported.nix_libxcb import nix_libxcb
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_vulkan_loader = package(
   name='vulkan-loader',
@@ -30,6 +32,8 @@ nix_vulkan_loader = package(
     nix_libxcb,
     nix_libx11,
     nix_cmake,
+    nix_libxrender,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='LunarG Vulkan loader',

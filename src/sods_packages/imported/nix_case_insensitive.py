@@ -8,6 +8,21 @@ from sods_packages.imported.nix_test_framework import nix_test_framework
 from sods_packages.imported.nix_hashable import nix_hashable
 from sods_packages.imported.nix_test_framework_hunit import nix_test_framework_hunit
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_regex_base import nix_regex_base
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_hostname import nix_hostname
+from sods_packages.imported.nix_prettyprinter_compat_ansi_wl_pprint import nix_prettyprinter_compat_ansi_wl_pprint
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ansi_wl_pprint import nix_ansi_wl_pprint
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_xml import nix_xml
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_regex_posix import nix_regex_posix
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
 
 nix_case_insensitive = package(
   name='case-insensitive',
@@ -24,6 +39,21 @@ nix_case_insensitive = package(
     nix_hashable,
     nix_test_framework_hunit,
     nix_HUnit,
+    nix_regex_base,
+    nix_call_stack,
+    nix_hostname,
+    nix_prettyprinter_compat_ansi_wl_pprint,
+    nix_colour,
+    nix_splitmix,
+    nix_prettyprinter_ansi_terminal,
+    nix_ansi_wl_pprint,
+    nix_ghc,
+    nix_xml,
+    nix_ansi_terminal,
+    nix_random,
+    nix_regex_posix,
+    nix_prettyprinter,
+    nix_ansi_terminal_types,
   ),
   impure_host_toolchain=True,
   synopsis='Case insensitive string comparison',

@@ -25,6 +25,13 @@ from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_ibus = package(
   name='ibus',
@@ -61,6 +68,13 @@ nix_ibus = package(
     nix_gtk_doc,
     nix_wayland_protocols,
     nix_gdk_pixbuf,
+    nix_libtool,
+    nix_gnum4,
+    nix_autoconf,
+    nix_automake,
+    nix_xorgproto,
+    nix_python3,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Intelligent Input Bus, input method framework',

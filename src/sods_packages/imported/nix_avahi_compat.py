@@ -11,6 +11,11 @@ from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_libevent import nix_libevent
 from sods_packages.imported.nix_autoconf_archive import nix_autoconf_archive
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_avahi_compat = package(
   name='avahi-compat',
@@ -31,6 +36,11 @@ nix_avahi_compat = package(
     nix_libevent,
     nix_autoconf_archive,
     nix_glib,
+    nix_libtool,
+    nix_gnum4,
+    nix_autoconf,
+    nix_automake,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='mDNS/DNS-SD implementation',

@@ -20,6 +20,9 @@ from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_duktape import nix_duktape
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_polkit = package(
   name='polkit',
@@ -50,6 +53,9 @@ nix_polkit = package(
     nix_duktape,
     nix_docbook_xsl_nons,
     nix_docbook_xml,
+    nix_libxcrypt,
+    nix_python3,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Toolkit for defining and handling the policy that allows unprivileged processes to speak to privileged processes',

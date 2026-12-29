@@ -67,6 +67,109 @@ from sods_packages.imported.nix_xml_conduit import nix_xml_conduit
 from sods_packages.imported.nix_blaze_markup import nix_blaze_markup
 from sods_packages.imported.nix_crypton_connection import nix_crypton_connection
 from sods_packages.imported.nix_safe import nix_safe
+from sods_packages.imported.nix_conduit import nix_conduit
+from sods_packages.imported.nix_Only import nix_Only
+from sods_packages.imported.nix_erf import nix_erf
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_skylighting_format_typst import nix_skylighting_format_typst
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_appar import nix_appar
+from sods_packages.imported.nix_skylighting_format_latex import nix_skylighting_format_latex
+from sods_packages.imported.nix_cryptohash_md5 import nix_cryptohash_md5
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_vector_algorithms import nix_vector_algorithms
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_half import nix_half
+from sods_packages.imported.nix_base64 import nix_base64
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_crypton_asn1_encoding import nix_crypton_asn1_encoding
+from sods_packages.imported.nix_cookie import nix_cookie
+from sods_packages.imported.nix_skylighting_format_blaze_html import nix_skylighting_format_blaze_html
+from sods_packages.imported.nix_indexed_traversable_instances import nix_indexed_traversable_instances
+from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
+from sods_packages.imported.nix_th_lift_instances import nix_th_lift_instances
+from sods_packages.imported.nix_base_compat import nix_base_compat
+from sods_packages.imported.nix_ram import nix_ram
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_uuid_types import nix_uuid_types
+from sods_packages.imported.nix_cmdargs import nix_cmdargs
+from sods_packages.imported.nix_base16 import nix_base16
+from sods_packages.imported.nix_data_fix import nix_data_fix
+from sods_packages.imported.nix_unix_time import nix_unix_time
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_uniplate import nix_uniplate
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_regex_tdfa import nix_regex_tdfa
+from sods_packages.imported.nix_typst_symbols import nix_typst_symbols
+from sods_packages.imported.nix_OneTuple import nix_OneTuple
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_conduit_extra import nix_conduit_extra
+from sods_packages.imported.nix_attoparsec_aeson import nix_attoparsec_aeson
+from sods_packages.imported.nix_digest import nix_digest
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_iproute import nix_iproute
+from sods_packages.imported.nix_mlkem import nix_mlkem
+from sods_packages.imported.nix_async import nix_async
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_hpke import nix_hpke
+from sods_packages.imported.nix_integer_conversion import nix_integer_conversion
+from sods_packages.imported.nix_strict import nix_strict
+from sods_packages.imported.nix_th_lift import nix_th_lift
+from sods_packages.imported.nix_crypton_x509_store import nix_crypton_x509_store
+from sods_packages.imported.nix_time_compat import nix_time_compat
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_serialise import nix_serialise
+from sods_packages.imported.nix_crypton_asn1_parse import nix_crypton_asn1_parse
+from sods_packages.imported.nix_these import nix_these
+from sods_packages.imported.nix_crypton_socks import nix_crypton_socks
+from sods_packages.imported.nix_crypton_x509_validation import nix_crypton_x509_validation
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_cborg import nix_cborg
+from sods_packages.imported.nix_time_hourglass import nix_time_hourglass
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_witherable import nix_witherable
+from sods_packages.imported.nix_ordered_containers import nix_ordered_containers
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_network_byte_order import nix_network_byte_order
+from sods_packages.imported.nix_skylighting_format_context import nix_skylighting_format_context
+from sods_packages.imported.nix_cassava import nix_cassava
+from sods_packages.imported.nix_ech_config import nix_ech_config
+from sods_packages.imported.nix_bitvec import nix_bitvec
+from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
+from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_regex_base import nix_regex_base
+from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_text_iso8601 import nix_text_iso8601
+from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_skylighting_format_ansi import nix_skylighting_format_ansi
+from sods_packages.imported.nix_blaze_builder import nix_blaze_builder
+from sods_packages.imported.nix_byteorder import nix_byteorder
+from sods_packages.imported.nix_typed_process import nix_typed_process
+from sods_packages.imported.nix_character_ps import nix_character_ps
+from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_crypton_asn1_types import nix_crypton_asn1_types
+from sods_packages.imported.nix_base16_bytestring import nix_base16_bytestring
+from sods_packages.imported.nix_data_default_class import nix_data_default_class
+from sods_packages.imported.nix_semialign import nix_semialign
+from sods_packages.imported.nix_crypton_pem import nix_crypton_pem
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_utf8_string import nix_utf8_string
+from sods_packages.imported.nix_toml_parser import nix_toml_parser
+from sods_packages.imported.nix_resourcet import nix_resourcet
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
+from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
 
 nix_pandoc = package(
   name='pandoc',
@@ -141,6 +244,109 @@ nix_pandoc = package(
     nix_blaze_markup,
     nix_crypton_connection,
     nix_safe,
+    nix_conduit,
+    nix_Only,
+    nix_erf,
+    nix_prettyprinter_ansi_terminal,
+    nix_skylighting_format_typst,
+    nix_primitive,
+    nix_distributive,
+    nix_appar,
+    nix_skylighting_format_latex,
+    nix_cryptohash_md5,
+    nix_ghc,
+    nix_vector_algorithms,
+    nix_transformers_compat,
+    nix_ansi_terminal,
+    nix_half,
+    nix_base64,
+    nix_StateVar,
+    nix_crypton_asn1_encoding,
+    nix_cookie,
+    nix_skylighting_format_blaze_html,
+    nix_indexed_traversable_instances,
+    nix_streaming_commons,
+    nix_th_lift_instances,
+    nix_base_compat,
+    nix_ram,
+    nix_assoc,
+    nix_uuid_types,
+    nix_cmdargs,
+    nix_base16,
+    nix_data_fix,
+    nix_unix_time,
+    nix_tagged,
+    nix_bifunctors,
+    nix_uniplate,
+    nix_base_orphans,
+    nix_integer_logarithms,
+    nix_regex_tdfa,
+    nix_typst_symbols,
+    nix_OneTuple,
+    nix_text_short,
+    nix_contravariant,
+    nix_conduit_extra,
+    nix_attoparsec_aeson,
+    nix_digest,
+    nix_hashable,
+    nix_iproute,
+    nix_mlkem,
+    nix_async,
+    nix_splitmix,
+    nix_hpke,
+    nix_integer_conversion,
+    nix_strict,
+    nix_th_lift,
+    nix_crypton_x509_store,
+    nix_time_compat,
+    nix_indexed_traversable,
+    nix_serialise,
+    nix_crypton_asn1_parse,
+    nix_these,
+    nix_crypton_socks,
+    nix_crypton_x509_validation,
+    nix_call_stack,
+    nix_cborg,
+    nix_time_hourglass,
+    nix_optparse_applicative,
+    nix_witherable,
+    nix_ordered_containers,
+    nix_haskell_lexer,
+    nix_network_byte_order,
+    nix_skylighting_format_context,
+    nix_cassava,
+    nix_ech_config,
+    nix_bitvec,
+    nix_mono_traversable,
+    nix_semigroupoids,
+    nix_prettyprinter,
+    nix_dlist,
+    nix_regex_base,
+    nix_cereal,
+    nix_vector_stream,
+    nix_text_iso8601,
+    nix_comonad,
+    nix_th_abstraction,
+    nix_unordered_containers,
+    nix_skylighting_format_ansi,
+    nix_blaze_builder,
+    nix_byteorder,
+    nix_typed_process,
+    nix_character_ps,
+    nix_QuickCheck,
+    nix_th_compat,
+    nix_crypton_asn1_types,
+    nix_base16_bytestring,
+    nix_data_default_class,
+    nix_semialign,
+    nix_crypton_pem,
+    nix_ansi_terminal_types,
+    nix_utf8_string,
+    nix_toml_parser,
+    nix_resourcet,
+    nix_colour,
+    nix_crypton_x509,
+    nix_unliftio_core,
   ),
   impure_host_toolchain=True,
   synopsis='Conversion between markup formats',

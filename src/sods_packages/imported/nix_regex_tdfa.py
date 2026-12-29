@@ -7,6 +7,19 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_doctest_parallel import nix_doctest_parallel
 from sods_packages.imported.nix_regex_base import nix_regex_base
 from sods_packages.imported.nix_utf8_string import nix_utf8_string
+from sods_packages.imported.nix_code_page import nix_code_page
+from sods_packages.imported.nix_ghc_paths import nix_ghc_paths
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_Glob import nix_Glob
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_base_compat import nix_base_compat
+from sods_packages.imported.nix_ghc_exactprint import nix_ghc_exactprint
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_syb import nix_syb
+from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
 
 nix_regex_tdfa = package(
   name='regex-tdfa',
@@ -22,6 +35,19 @@ nix_regex_tdfa = package(
     nix_doctest_parallel,
     nix_regex_base,
     nix_utf8_string,
+    nix_code_page,
+    nix_ghc_paths,
+    nix_ghc,
+    nix_Glob,
+    nix_transformers_compat,
+    nix_base_compat,
+    nix_ghc_exactprint,
+    nix_hashable,
+    nix_splitmix,
+    nix_random,
+    nix_syb,
+    nix_dlist,
+    nix_unordered_containers,
   ),
   impure_host_toolchain=True,
   synopsis='Pure Haskell Tagged DFA Backend for "Text.Regex" (regex-base)',

@@ -9,6 +9,13 @@ from sods_packages.imported.nix_ExtUtils_CChecker import nix_ExtUtils_CChecker
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Test2_Suite import nix_Test2_Suite
 from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_Module_Pluggable import nix_Module_Pluggable
+from sods_packages.imported.nix_Scope_Guard import nix_Scope_Guard
+from sods_packages.imported.nix_Term_Table import nix_Term_Table
+from sods_packages.imported.nix_Importer import nix_Importer
+from sods_packages.imported.nix_Sub_Info import nix_Sub_Info
 
 nix_XS_Parse_Keyword = package(
   name='XS-Parse-Keyword',
@@ -27,6 +34,13 @@ nix_XS_Parse_Keyword = package(
     nix_Module_Build,
     nix_Test2_Suite,
     nix_File_ShareDir,
+    nix_libxcrypt,
+    nix_Class_Inspector,
+    nix_Module_Pluggable,
+    nix_Scope_Guard,
+    nix_Term_Table,
+    nix_Importer,
+    nix_Sub_Info,
   ),
   impure_host_toolchain=True,
   synopsis='XS functions to assist in parsing keyword syntax',

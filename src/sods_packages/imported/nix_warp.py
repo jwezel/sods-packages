@@ -28,6 +28,57 @@ from sods_packages.imported.nix_wai import nix_wai
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
 from sods_packages.imported.nix_hspec import nix_hspec
 from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
+from sods_packages.imported.nix_data_default import nix_data_default
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_network_uri import nix_network_uri
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_crypton import nix_crypton
+from sods_packages.imported.nix_appar import nix_appar
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_base64 import nix_base64
+from sods_packages.imported.nix_crypton_asn1_encoding import nix_crypton_asn1_encoding
+from sods_packages.imported.nix_cookie import nix_cookie
+from sods_packages.imported.nix_ram import nix_ram
+from sods_packages.imported.nix_base16 import nix_base16
+from sods_packages.imported.nix_unix_time import nix_unix_time
+from sods_packages.imported.nix_mime_types import nix_mime_types
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_quickcheck_io import nix_quickcheck_io
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_hspec_core import nix_hspec_core
+from sods_packages.imported.nix_base64_bytestring import nix_base64_bytestring
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_psqueues import nix_psqueues
+from sods_packages.imported.nix_crypton_asn1_parse import nix_crypton_asn1_parse
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_time_hourglass import nix_time_hourglass
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_network_byte_order import nix_network_byte_order
+from sods_packages.imported.nix_network_control import nix_network_control
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_blaze_builder import nix_blaze_builder
+from sods_packages.imported.nix_byteorder import nix_byteorder
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_crypton_asn1_types import nix_crypton_asn1_types
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_data_default_class import nix_data_default_class
+from sods_packages.imported.nix_attoparsec import nix_attoparsec
+from sods_packages.imported.nix_crypton_pem import nix_crypton_pem
+from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_utf8_string import nix_utf8_string
+from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_warp = package(
   name='warp',
@@ -64,6 +115,57 @@ nix_warp = package(
     nix_case_insensitive,
     nix_hspec,
     nix_crypton_x509,
+    nix_data_default,
+    nix_krb5,
+    nix_network_uri,
+    nix_primitive,
+    nix_crypton,
+    nix_appar,
+    nix_publicsuffix_list,
+    nix_ghc,
+    nix_brotli,
+    nix_ansi_terminal,
+    nix_base64,
+    nix_crypton_asn1_encoding,
+    nix_cookie,
+    nix_ram,
+    nix_base16,
+    nix_unix_time,
+    nix_mime_types,
+    nix_integer_logarithms,
+    nix_text_short,
+    nix_quickcheck_io,
+    nix_libssh2,
+    nix_scientific,
+    nix_libpsl,
+    nix_hspec_core,
+    nix_base64_bytestring,
+    nix_splitmix,
+    nix_psqueues,
+    nix_crypton_asn1_parse,
+    nix_call_stack,
+    nix_time_hourglass,
+    nix_haskell_lexer,
+    nix_random,
+    nix_nghttp2,
+    nix_network_byte_order,
+    nix_network_control,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_unordered_containers,
+    nix_blaze_builder,
+    nix_byteorder,
+    nix_th_compat,
+    nix_crypton_asn1_types,
+    nix_nghttp3,
+    nix_data_default_class,
+    nix_attoparsec,
+    nix_crypton_pem,
+    nix_hspec_expectations,
+    nix_ansi_terminal_types,
+    nix_utf8_string,
+    nix_HUnit,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='A fast, light-weight web server for WAI applications',

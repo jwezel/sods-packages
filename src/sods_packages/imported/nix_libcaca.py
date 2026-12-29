@@ -9,6 +9,13 @@ from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_imlib2 import nix_imlib2
 from sods.pkgs import ncurses
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_libcaca = package(
   name='libcaca',
@@ -29,6 +36,13 @@ nix_libcaca = package(
     nix_libx11,
     nix_imlib2,
     ncurses,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_libxau,
+    nix_automake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Graphics library that outputs text instead of pixels',

@@ -10,6 +10,8 @@ from sods_packages.imported.nix_network_byte_order import nix_network_byte_order
 from sods_packages.imported.nix_network import nix_network
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
 from sods_packages.imported.nix_utf8_string import nix_utf8_string
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_hashable import nix_hashable
 
 nix_http_semantics = package(
   name='http-semantics',
@@ -28,6 +30,8 @@ nix_http_semantics = package(
     nix_network,
     nix_case_insensitive,
     nix_utf8_string,
+    nix_ghc,
+    nix_hashable,
   ),
   impure_host_toolchain=True,
   synopsis='HTTP semantics library',

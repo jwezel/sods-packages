@@ -14,6 +14,21 @@ from sods_packages.imported.nix_vector_stream import nix_vector_stream
 from sods_packages.imported.nix_tasty_quickcheck import nix_tasty_quickcheck
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_syb import nix_syb
+from sods_packages.imported.nix_inspection_testing import nix_inspection_testing
+from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_ghc_paths import nix_ghc_paths
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_code_page import nix_code_page
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
 
 nix_vector = package(
   name='vector',
@@ -35,6 +50,21 @@ nix_vector = package(
     nix_tasty_quickcheck,
     nix_QuickCheck,
     nix_tasty,
+    nix_call_stack,
+    nix_colour,
+    nix_tagged,
+    nix_splitmix,
+    nix_optparse_applicative,
+    nix_prettyprinter_ansi_terminal,
+    nix_syb,
+    nix_inspection_testing,
+    nix_temporary,
+    nix_ghc_paths,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_code_page,
+    nix_prettyprinter,
+    nix_ansi_terminal_types,
   ),
   impure_host_toolchain=True,
   synopsis='Efficient Arrays',

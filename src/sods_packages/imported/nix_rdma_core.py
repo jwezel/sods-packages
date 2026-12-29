@@ -10,6 +10,7 @@ from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_rdma_core = package(
   name='rdma-core',
@@ -28,6 +29,7 @@ nix_rdma_core = package(
     nix_cmake,
     nix_docutils,
     nix_python3,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='RDMA Core Userspace Libraries and Daemons',

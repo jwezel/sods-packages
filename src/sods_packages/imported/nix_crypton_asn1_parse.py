@@ -5,6 +5,12 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_crypton_asn1_types import nix_crypton_asn1_types
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_base16 import nix_base16
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_time_hourglass import nix_time_hourglass
 
 nix_crypton_asn1_parse = package(
   name='crypton-asn1-parse',
@@ -18,6 +24,12 @@ nix_crypton_asn1_parse = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_crypton_asn1_types,
+    nix_primitive,
+    nix_ghc,
+    nix_base16,
+    nix_text_short,
+    nix_hashable,
+    nix_time_hourglass,
   ),
   impure_host_toolchain=True,
   synopsis='A monadic parser combinator for a ASN.1 stream.',

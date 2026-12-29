@@ -5,6 +5,9 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_random import nix_random
 
 nix_split = package(
   name='split',
@@ -18,6 +21,9 @@ nix_split = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_QuickCheck,
+    nix_ghc,
+    nix_splitmix,
+    nix_random,
   ),
   impure_host_toolchain=True,
   synopsis='Combinator library for splitting lists',

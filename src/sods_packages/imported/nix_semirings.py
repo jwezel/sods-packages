@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_hashable import nix_hashable
 from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_semirings = package(
   name='semirings',
@@ -20,6 +21,7 @@ nix_semirings = package(
   inputs=(
     nix_hashable,
     nix_unordered_containers,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='two monoids as one, in holy haskimony',

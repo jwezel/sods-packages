@@ -58,6 +58,22 @@ from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods.pkgs import xz
 from sods_packages.imported.nix_nv_codec_headers import nix_nv_codec_headers
 from sods_packages.imported.nix_amf_headers import nix_amf_headers
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libsamplerate import nix_libsamplerate
+from sods_packages.imported.nix_speexdsp import nix_speexdsp
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_libvmaf import nix_libvmaf
+from sods_packages.imported.nix_fftw_double import nix_fftw_double
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_ffmpeg = package(
   name='ffmpeg',
@@ -130,6 +146,22 @@ nix_ffmpeg = package(
     xz,
     nix_nv_codec_headers,
     nix_amf_headers,
+    nix_libxcrypt,
+    nix_expat,
+    nix_brotli,
+    nix_libsamplerate,
+    nix_speexdsp,
+    nix_libx11,
+    nix_libcap,
+    nix_graphite2,
+    nix_nettle,
+    nix_libogg,
+    nix_libvmaf,
+    nix_fftw_double,
+    nix_xorgproto,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Complete, cross-platform solution to record, convert and stream audio and video',

@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_gmp import nix_gmp
 
 nix_libmpc = package(
   name='libmpc',
@@ -20,6 +21,7 @@ nix_libmpc = package(
   inputs=(
     nix_mpfr,
     nix_gmp_with_cxx,
+    nix_gmp,
   ),
   impure_host_toolchain=True,
   synopsis='Library for multiprecision complex arithmetic with exact rounding',

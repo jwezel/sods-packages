@@ -12,6 +12,10 @@ from sods_packages.imported.nix_rpm import nix_rpm
 from sods_packages.imported.nix_zchunk import nix_zchunk
 from sods.pkgs import zstd
 from sods.pkgs import xz
+from sods_packages.imported.nix_popt import nix_popt
+from sods_packages.imported.nix_elfutils import nix_elfutils
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libsolv = package(
   name='libsolv',
@@ -33,6 +37,10 @@ nix_libsolv = package(
     nix_zchunk,
     zstd,
     xz,
+    nix_popt,
+    nix_elfutils,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Free package dependency solver',

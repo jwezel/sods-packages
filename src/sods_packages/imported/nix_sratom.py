@@ -9,6 +9,8 @@ from sods_packages.imported.nix_sord import nix_sord
 from sods_packages.imported.nix_lv2 import nix_lv2
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_zix import nix_zix
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_sratom = package(
   name='sratom',
@@ -26,6 +28,8 @@ nix_sratom = package(
     nix_lv2,
     nix_meson,
     nix_ninja,
+    nix_zix,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Library for serialising LV2 atoms to/from RDF',

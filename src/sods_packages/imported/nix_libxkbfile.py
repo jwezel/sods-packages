@@ -9,6 +9,9 @@ from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_libxcb import nix_libxcb
 from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libxkbfile = package(
   name='libxkbfile',
@@ -27,6 +30,9 @@ nix_libxkbfile = package(
     nix_libxau,
     nix_libxcb,
     nix_libxdmcp,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='XKB file handling routines',

@@ -8,6 +8,11 @@ from sods_packages.imported.nix_re2 import nix_re2
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_pybind11 import nix_pybind11
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 
 nix_google_re2 = package(
   name='google-re2',
@@ -25,6 +30,11 @@ nix_google_re2 = package(
     nix_setuptools,
     nix_pybind11,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_icu4c,
+    nix_installer,
+    nix_abseil_cpp,
   ),
   impure_host_toolchain=True,
   synopsis='RE2 Python bindings',

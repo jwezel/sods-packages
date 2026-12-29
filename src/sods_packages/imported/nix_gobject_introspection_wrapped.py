@@ -13,6 +13,9 @@ from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_gobject_introspection_wrapped = package(
   name='gobject-introspection-wrapped',
@@ -34,6 +37,9 @@ nix_gobject_introspection_wrapped = package(
     nix_ninja,
     nix_libffi,
     nix_docbook_xsl_nons,
+    nix_gnum4,
+    nix_gettext,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Middleware layer between C libraries and language bindings',

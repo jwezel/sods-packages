@@ -6,6 +6,10 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_simdutf import nix_simdutf
+from sods_packages.imported.nix_gbenchmark import nix_gbenchmark
+from sods_packages.imported.nix_simdjson import nix_simdjson
+from sods_packages.imported.nix_gtest import nix_gtest
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_ada = package(
   name='ada',
@@ -28,6 +32,10 @@ nix_ada = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_simdutf,
+    nix_gbenchmark,
+    nix_simdjson,
+    nix_gtest,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='WHATWG-compliant and fast URL parser written in modern C',

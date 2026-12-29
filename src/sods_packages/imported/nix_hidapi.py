@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_libusb import nix_libusb
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_hidapi = package(
   name='hidapi',
@@ -21,6 +22,7 @@ nix_hidapi = package(
   inputs=(
     nix_systemd_minimal_libs,
     nix_libusb,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library for communicating with USB and Bluetooth HID devices',

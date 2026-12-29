@@ -11,6 +11,12 @@ from sods_packages.imported.nix_texinfo import nix_texinfo
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
 from sods.pkgs import which
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gpgme = package(
   name='gpgme',
@@ -31,6 +37,12 @@ nix_gpgme = package(
     nix_glib,
     nix_libgpg_error,
     which,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Library for making GnuPG easier to use',

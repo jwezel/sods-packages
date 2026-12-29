@@ -13,6 +13,23 @@ from sods_packages.imported.nix_scons import nix_scons
 from sods_packages.imported.nix_libiec61883 import nix_libiec61883
 from sods.pkgs import which
 from sods_packages.imported.nix_dbus_cplusplus import nix_dbus_cplusplus
+from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_jaraco_classes import nix_jaraco_classes
+from sods_packages.imported.nix_jaraco_collections import nix_jaraco_collections
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
+from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_distutils import nix_distutils
+from sods_packages.imported.nix_typer import nix_typer
+from sods_packages.imported.nix_more_itertools import nix_more_itertools
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_shellingham import nix_shellingham
 
 nix_ffado = package(
   name='ffado',
@@ -35,6 +52,23 @@ nix_ffado = package(
     nix_libiec61883,
     which,
     nix_dbus_cplusplus,
+    nix_jaraco_context,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_jaraco_classes,
+    nix_jaraco_collections,
+    nix_pygments,
+    nix_annotated_doc,
+    nix_jaraco_text,
+    nix_jaraco_functools,
+    nix_mdurl,
+    nix_markdown_it_py,
+    nix_distutils,
+    nix_typer,
+    nix_more_itertools,
+    nix_python3,
+    nix_shellingham,
   ),
   impure_host_toolchain=True,
   synopsis='FireWire audio drivers',

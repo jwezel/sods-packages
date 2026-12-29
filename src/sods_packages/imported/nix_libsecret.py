@@ -18,6 +18,13 @@ from sods_packages.imported.nix_gjs import nix_gjs
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_pycairo import nix_pycairo
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libsecret = package(
   name='libsecret',
@@ -44,6 +51,13 @@ nix_libsecret = package(
     nix_vala,
     nix_python3,
     nix_docbook_xsl_nons,
+    nix_gmp_with_cxx,
+    nix_nettle,
+    nix_docbook_xml,
+    nix_pycairo,
+    nix_meson,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Library for storing and retrieving passwords and other secrets',

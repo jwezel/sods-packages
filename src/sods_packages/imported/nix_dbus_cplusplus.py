@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_expat import nix_expat
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_dbus_cplusplus = package(
   name='dbus-cplusplus',
@@ -23,6 +25,8 @@ nix_dbus_cplusplus = package(
     nix_expat,
     nix_dbus,
     nix_glib,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='C++ API for D-BUS',

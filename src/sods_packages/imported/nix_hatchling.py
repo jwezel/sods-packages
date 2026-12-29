@@ -11,6 +11,8 @@ from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
 from sods_packages.imported.nix_pathspec import nix_pathspec
 from sods_packages.imported.nix_tomlkit import nix_tomlkit
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_hatchling = package(
   name='hatchling',
@@ -31,6 +33,8 @@ nix_hatchling = package(
     nix_pathspec,
     nix_tomlkit,
     nix_python3,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Modern, extensible Python build backend',

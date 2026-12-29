@@ -11,6 +11,9 @@ from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_texinfo import nix_texinfo
 from sods_packages.imported.nix_fuse import nix_fuse
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_acl import nix_acl
 
 nix_e2fsprogs = package(
   name='e2fsprogs',
@@ -31,6 +34,9 @@ nix_e2fsprogs = package(
     nix_texinfo,
     nix_fuse,
     nix_bash_interactive,
+    nix_libxcrypt,
+    nix_attr,
+    nix_acl,
   ),
   impure_host_toolchain=True,
   synopsis='Tools for creating and checking ext2/ext3/ext4 filesystems',

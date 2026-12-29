@@ -4,6 +4,8 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_nasm = package(
   name='nasm',
@@ -15,6 +17,10 @@ nix_nasm = package(
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
+  inputs=(
+    nix_perl,
+    nix_libxcrypt,
+  ),
   impure_host_toolchain=True,
   synopsis='80x86 and x86-64 assembler designed for portability and modularity',
   home_page='https://www.nasm.us/',

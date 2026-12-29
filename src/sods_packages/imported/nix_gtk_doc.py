@@ -12,6 +12,9 @@ from sods_packages.imported.nix_lxml import nix_lxml
 from sods.pkgs import bash
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_gtk_doc = package(
   name='gtk-doc',
@@ -33,6 +36,9 @@ nix_gtk_doc = package(
     bash,
     nix_python3,
     nix_docbook_xsl_nons,
+    nix_docbook_xml,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Tools to extract documentation embedded in GTK and GNOME source code',

@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_nasm import nix_nasm
 from sods_packages.imported.nix_xxhash import nix_xxhash
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_dav1d = package(
   name='dav1d',
@@ -22,6 +25,9 @@ nix_dav1d = package(
   inputs=(
     nix_nasm,
     nix_xxhash,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform AV1 decoder focused on speed and correctness',

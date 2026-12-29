@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_time_manager import nix_time_manager
 from sods_packages.imported.nix_network import nix_network
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_network_run = package(
   name='network-run',
@@ -20,6 +21,7 @@ nix_network_run = package(
   inputs=(
     nix_time_manager,
     nix_network,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Simple network runner library',

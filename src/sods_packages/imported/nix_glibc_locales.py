@@ -9,6 +9,7 @@ from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_glibc import nix_glibc
 from sods_packages.imported.nix_python3_minimal import nix_python3_minimal
 from sods.pkgs import bison
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_glibc_locales = package(
   name='glibc-locales',
@@ -27,6 +28,7 @@ nix_glibc_locales = package(
     nix_glibc,
     nix_python3_minimal,
     bison,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Locale information for the GNU C Library',

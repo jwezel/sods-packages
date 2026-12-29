@@ -9,6 +9,8 @@ from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_gcc import nix_gcc
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_fluidsynth = package(
   name='fluidsynth',
@@ -31,6 +33,8 @@ nix_fluidsynth = package(
     nix_gcc,
     nix_libsndfile,
     nix_alsa_lib,
+    nix_libcap,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Real-time software synthesizer based on the SoundFont 2 specifications',

@@ -33,6 +33,16 @@ from sods_packages.imported.nix_libxfixes import nix_libxfixes
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_ibus import nix_ibus
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_ayatana_ido import nix_ayatana_ido
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libayatana_indicator import nix_libayatana_indicator
+from sods_packages.imported.nix_libdbusmenu_gtk3 import nix_libdbusmenu_gtk3
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_sdl3 = package(
   name='sdl3',
@@ -76,6 +86,16 @@ nix_sdl3 = package(
     nix_ninja,
     nix_ibus,
     nix_mesa_libgbm,
+    nix_ayatana_ido,
+    nix_gettext,
+    nix_libayatana_indicator,
+    nix_libdbusmenu_gtk3,
+    nix_libcap,
+    nix_libxau,
+    nix_libxrender,
+    nix_glib,
+    nix_xorgproto,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform development library',

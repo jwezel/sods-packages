@@ -15,6 +15,11 @@ from sods_packages.imported.nix_autoconf_archive import nix_autoconf_archive
 from sods_packages.imported.nix_dejagnu import nix_dejagnu
 from sods_packages.imported.nix_python3 import nix_python3
 from sods.pkgs import which
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_libapparmor = package(
   name='libapparmor',
@@ -40,6 +45,11 @@ nix_libapparmor = package(
     nix_dejagnu,
     nix_python3,
     which,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Mandatory access control system - core library',

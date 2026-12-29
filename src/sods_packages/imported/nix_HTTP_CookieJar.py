@@ -9,6 +9,9 @@ from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
 from sods_packages.imported.nix_URI import nix_URI
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
 from sods_packages.imported.nix_HTTP_Date import nix_HTTP_Date
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
+from sods_packages.imported.nix_TimeDate import nix_TimeDate
 
 nix_HTTP_CookieJar = package(
   name='HTTP-CookieJar',
@@ -28,6 +31,9 @@ nix_HTTP_CookieJar = package(
     nix_URI,
     nix_Test_Requires,
     nix_HTTP_Date,
+    nix_libxcrypt,
+    nix_MIME_Base32,
+    nix_TimeDate,
   ),
   impure_host_toolchain=True,
   synopsis='Minimalist HTTP user agent cookie jar',

@@ -8,6 +8,8 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_perl import nix_perl
 from sods.pkgs import bison
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_binutils = package(
   name='binutils',
@@ -25,6 +27,8 @@ nix_binutils = package(
     nix_gettext,
     nix_perl,
     bison,
+    nix_gnum4,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Tools for manipulating binaries (linker, assembler, etc.)',

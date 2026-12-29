@@ -9,6 +9,7 @@ from sods_packages.imported.nix_tasty_hunit import nix_tasty_hunit
 from sods_packages.imported.nix_tasty_quickcheck import nix_tasty_quickcheck
 from sods_packages.imported.nix_base16_bytestring import nix_base16_bytestring
 from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_ghc_binary import nix_ghc_binary
 
 nix_cryptohash_sha256 = package(
   name='cryptohash-sha256',
@@ -27,6 +28,7 @@ nix_cryptohash_sha256 = package(
     nix_tasty_quickcheck,
     nix_base16_bytestring,
     nix_tasty,
+    nix_ghc_binary,
   ),
   impure_host_toolchain=True,
   synopsis='Fast, pure and practical SHA-256 implementation',

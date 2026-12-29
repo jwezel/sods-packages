@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_texinfo import nix_texinfo
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_autoconf = package(
   name='autoconf',
@@ -24,6 +25,7 @@ nix_autoconf = package(
     nix_perl,
     nix_gnum4,
     nix_texinfo,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Part of the GNU Build System',

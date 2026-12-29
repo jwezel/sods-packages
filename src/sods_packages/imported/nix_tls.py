@@ -28,6 +28,41 @@ from sods_packages.imported.nix_crypton_asn1_types import nix_crypton_asn1_types
 from sods_packages.imported.nix_base16_bytestring import nix_base16_bytestring
 from sods_packages.imported.nix_hspec import nix_hspec
 from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_appar import nix_appar
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_half import nix_half
+from sods_packages.imported.nix_base64 import nix_base64
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_base16 import nix_base16
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_quickcheck_io import nix_quickcheck_io
+from sods_packages.imported.nix_hspec_core import nix_hspec_core
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_iproute import nix_iproute
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_strict import nix_strict
+from sods_packages.imported.nix_crypton_asn1_parse import nix_crypton_asn1_parse
+from sods_packages.imported.nix_these import nix_these
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_cborg import nix_cborg
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_network_byte_order import nix_network_byte_order
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_byteorder import nix_byteorder
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_crypton_pem import nix_crypton_pem
+from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_tls = package(
   name='tls',
@@ -64,6 +99,41 @@ nix_tls = package(
     nix_base16_bytestring,
     nix_hspec,
     nix_crypton_x509,
+    nix_prettyprinter_ansi_terminal,
+    nix_primitive,
+    nix_appar,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_half,
+    nix_base64,
+    nix_assoc,
+    nix_base16,
+    nix_tagged,
+    nix_text_short,
+    nix_quickcheck_io,
+    nix_hspec_core,
+    nix_hashable,
+    nix_iproute,
+    nix_splitmix,
+    nix_strict,
+    nix_crypton_asn1_parse,
+    nix_these,
+    nix_call_stack,
+    nix_cborg,
+    nix_optparse_applicative,
+    nix_haskell_lexer,
+    nix_network_byte_order,
+    nix_vector,
+    nix_prettyprinter,
+    nix_vector_stream,
+    nix_unordered_containers,
+    nix_byteorder,
+    nix_tasty,
+    nix_crypton_pem,
+    nix_hspec_expectations,
+    nix_ansi_terminal_types,
+    nix_HUnit,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='TLS protocol native implementation',

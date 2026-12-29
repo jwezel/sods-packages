@@ -9,6 +9,14 @@ from sods_packages.imported.nix_base_unicode_symbols import nix_base_unicode_sym
 from sods_packages.imported.nix_wai import nix_wai
 from sods_packages.imported.nix_attoparsec import nix_attoparsec
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_vault import nix_vault
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_network import nix_network
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
 
 nix_wai_cors = package(
   name='wai-cors',
@@ -27,6 +35,14 @@ nix_wai_cors = package(
     nix_wai,
     nix_attoparsec,
     nix_case_insensitive,
+    nix_primitive,
+    nix_vault,
+    nix_ghc,
+    nix_integer_logarithms,
+    nix_scientific,
+    nix_hashable,
+    nix_network,
+    nix_unordered_containers,
   ),
   impure_host_toolchain=True,
   synopsis='CORS for WAI',

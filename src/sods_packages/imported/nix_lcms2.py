@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
 
 nix_lcms2 = package(
   name='lcms2',
@@ -24,6 +27,9 @@ nix_lcms2 = package(
     zlib,
     nix_libtiff,
     nix_libjpeg_turbo,
+    nix_lerc,
+    nix_libdeflate,
+    nix_libwebp,
   ),
   impure_host_toolchain=True,
   synopsis='Color management engine',

@@ -8,6 +8,8 @@ from sods_packages.imported.nix_lua import nix_lua
 from sods_packages.imported.nix_hslua_marshalling import nix_hslua_marshalling
 from sods_packages.imported.nix_hslua_core import nix_hslua_core
 from sods_packages.imported.nix_hslua_repl import nix_hslua_repl
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_isocline import nix_isocline
 
 nix_hslua_cli = package(
   name='hslua-cli',
@@ -24,6 +26,8 @@ nix_hslua_cli = package(
     nix_hslua_marshalling,
     nix_hslua_core,
     nix_hslua_repl,
+    nix_ghc,
+    nix_isocline,
   ),
   impure_host_toolchain=True,
   synopsis='Command-line interface for Lua',

@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_nanospec import nix_nanospec
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_call_stack = package(
   name='call-stack',
@@ -18,6 +19,7 @@ nix_call_stack = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_nanospec,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Use GHC call-stacks in a backward compatible way',

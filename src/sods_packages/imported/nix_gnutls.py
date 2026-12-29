@@ -17,6 +17,7 @@ from sods_packages.imported.nix_net_tools import nix_net_tools
 from sods_packages.imported.nix_unbound import nix_unbound
 from sods.pkgs import which
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_gnutls = package(
   name='gnutls',
@@ -43,6 +44,7 @@ nix_gnutls = package(
     nix_unbound,
     which,
     nix_libtasn1,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='GNU Transport Layer Security Library',

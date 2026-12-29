@@ -16,6 +16,8 @@ from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_cargo import nix_cargo
 from sods.pkgs import which
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_llvm import nix_llvm
 
 nix_spidermonkey = package(
   name='spidermonkey',
@@ -42,6 +44,8 @@ nix_spidermonkey = package(
     nix_cargo,
     which,
     nix_python3,
+    nix_libxcrypt,
+    nix_llvm,
   ),
   impure_host_toolchain=True,
   synopsis="Mozilla's JavaScript engine written in C/C++",

@@ -8,6 +8,8 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_libvmaf import nix_libvmaf
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_yasm import nix_yasm
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libaom = package(
   name='libaom',
@@ -26,6 +28,8 @@ nix_libaom = package(
     nix_libvmaf,
     nix_python3,
     nix_yasm,
+    nix_libxcrypt,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Alliance for Open Media AV1 codec library',

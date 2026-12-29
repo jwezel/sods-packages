@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_mtl_compat = package(
   name='mtl-compat',
@@ -14,6 +15,9 @@ nix_mtl_compat = package(
     url='https://hackage.haskell.org/package/mtl-compat-0.2.2.tar.gz',
   ),
   build_system=gnu_build_system,
+  inputs=(
+    nix_ghc,
+  ),
   impure_host_toolchain=True,
   synopsis='Backported Control.Monad.Except module from mtl',
   home_page='https://hackage.haskell.org/package/mtl-compat',

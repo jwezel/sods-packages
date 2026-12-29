@@ -18,6 +18,15 @@ from sods_packages.imported.nix_socat import nix_socat
 from sods_packages.imported.nix_python3 import nix_python3
 from sods.pkgs import which
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_tcl import nix_tcl
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_swtpm = package(
   name='swtpm',
@@ -46,6 +55,15 @@ nix_swtpm = package(
     nix_python3,
     which,
     nix_libtasn1,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_autoconf,
+    nix_nettle,
+    nix_automake,
+    nix_tcl,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Libtpms-based TPM emulator',

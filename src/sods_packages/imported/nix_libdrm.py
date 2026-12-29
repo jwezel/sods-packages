@@ -8,6 +8,9 @@ from sods_packages.imported.nix_libpthread_stubs import nix_libpthread_stubs
 from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
 from sods_packages.imported.nix_valgrind import nix_valgrind
 from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libdrm = package(
   name='libdrm',
@@ -24,6 +27,9 @@ nix_libdrm = package(
     nix_libpciaccess,
     nix_valgrind,
     nix_docutils,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Direct Rendering Manager library and headers',

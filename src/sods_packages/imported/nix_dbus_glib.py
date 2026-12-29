@@ -8,6 +8,7 @@ from sods_packages.imported.nix_expat import nix_expat
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_dbus_glib = package(
   name='dbus-glib',
@@ -25,6 +26,7 @@ nix_dbus_glib = package(
     nix_gettext,
     nix_dbus,
     nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Obsolete glib bindings for D-Bus lightweight IPC mechanism',

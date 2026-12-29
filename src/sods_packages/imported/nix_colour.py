@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_colour = package(
   name='colour',
@@ -16,6 +17,9 @@ nix_colour = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'data', 'doc'),
+  inputs=(
+    nix_ghc,
+  ),
   impure_host_toolchain=True,
   synopsis='A model for human colour/color perception',
   home_page='https://hackage.haskell.org/package/colour',

@@ -21,6 +21,8 @@ from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_tinysparql = package(
   name='tinysparql',
@@ -50,6 +52,8 @@ nix_tinysparql = package(
     nix_vala,
     nix_libxml2,
     nix_ninja,
+    nix_python3,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Desktop-neutral user information store, search tool and indexer',

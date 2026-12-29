@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_flit_core import nix_flit_core
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_pyproject_hooks = package(
   name='pyproject-hooks',
@@ -21,6 +22,7 @@ nix_pyproject_hooks = package(
   inputs=(
     nix_flit_core,
     nix_python3,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Low-level library for calling build-backends in `pyproject.toml`-based project',

@@ -11,6 +11,8 @@ from sods_packages.imported.nix_boost_build import nix_boost_build
 from sods.pkgs import zstd
 from sods.pkgs import which
 from sods.pkgs import xz
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_boost = package(
   name='boost',
@@ -31,6 +33,8 @@ nix_boost = package(
     zstd,
     which,
     xz,
+    nix_libxcrypt,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of C++ libraries',

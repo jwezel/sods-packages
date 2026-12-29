@@ -7,6 +7,11 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
 from sods_packages.imported.nix_tagged import nix_tagged
 from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
 
 nix_tasty = package(
   name='tasty',
@@ -22,6 +27,11 @@ nix_tasty = package(
     nix_ansi_terminal,
     nix_tagged,
     nix_optparse_applicative,
+    nix_colour,
+    nix_prettyprinter_ansi_terminal,
+    nix_ghc,
+    nix_prettyprinter,
+    nix_ansi_terminal_types,
   ),
   impure_host_toolchain=True,
   synopsis='Modern and extensible testing framework',

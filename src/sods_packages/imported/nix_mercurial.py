@@ -14,6 +14,9 @@ from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_google_re2 import nix_google_re2
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pybind11 import nix_pybind11
 
 nix_mercurial = package(
   name='mercurial',
@@ -35,6 +38,9 @@ nix_mercurial = package(
     nix_google_re2,
     nix_python3,
     nix_cargo,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_pybind11,
   ),
   impure_host_toolchain=True,
   synopsis='Fast, lightweight SCM system for very large distributed projects',

@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_gmp import nix_gmp
 
 nix_isl = package(
   name='isl',
@@ -19,6 +20,7 @@ nix_isl = package(
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_gmp_with_cxx,
+    nix_gmp,
   ),
   impure_host_toolchain=True,
   synopsis='Library for manipulating sets and relations of integer points bounded by linear constraints',

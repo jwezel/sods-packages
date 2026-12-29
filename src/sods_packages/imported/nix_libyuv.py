@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libyuv = package(
   name='libyuv',
@@ -24,6 +25,7 @@ nix_libyuv = package(
   inputs=(
     nix_gtest,
     nix_libjpeg_turbo,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Open source project that includes YUV scaling and conversion functionality',

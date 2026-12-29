@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_happy import nix_happy
 from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_pretty_show = package(
   name='pretty-show',
@@ -20,6 +21,7 @@ nix_pretty_show = package(
   inputs=(
     nix_happy,
     nix_haskell_lexer,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Tools for working with derived `Show` instances and generic inspection of values',

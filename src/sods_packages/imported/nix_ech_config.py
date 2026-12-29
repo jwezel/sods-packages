@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_network_byte_order import nix_network_byte_order
 from sods_packages.imported.nix_base16_bytestring import nix_base16_bytestring
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_ech_config = package(
   name='ech-config',
@@ -20,6 +21,7 @@ nix_ech_config = package(
   inputs=(
     nix_network_byte_order,
     nix_base16_bytestring,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Config for TLS Encrypted Client Hello',

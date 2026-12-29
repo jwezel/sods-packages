@@ -6,6 +6,16 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_ram = package(
   name='ram',
@@ -20,6 +30,16 @@ nix_ram = package(
   inputs=(
     nix_QuickCheck,
     nix_tasty,
+    nix_prettyprinter_ansi_terminal,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_tagged,
+    nix_splitmix,
+    nix_optparse_applicative,
+    nix_random,
+    nix_prettyprinter,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='memory and related abstraction stuff',

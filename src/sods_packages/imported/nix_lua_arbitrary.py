@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_lua import nix_lua
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_random import nix_random
 
 nix_lua_arbitrary = package(
   name='lua-arbitrary',
@@ -20,6 +23,9 @@ nix_lua_arbitrary = package(
   inputs=(
     nix_lua,
     nix_QuickCheck,
+    nix_ghc,
+    nix_splitmix,
+    nix_random,
   ),
   impure_host_toolchain=True,
   synopsis='Arbitrary instances for Lua types',

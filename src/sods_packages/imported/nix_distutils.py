@@ -10,6 +10,39 @@ from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_more_itertools import nix_more_itertools
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
+from sods_packages.imported.nix_pyfakefs import nix_pyfakefs
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_jaraco_classes import nix_jaraco_classes
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_python_discovery import nix_python_discovery
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_virtualenv import nix_virtualenv
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_chardet import nix_chardet
+from sods_packages.imported.nix_jaraco_envs import nix_jaraco_envs
+from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_jaraco_path import nix_jaraco_path
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_pyproject_api import nix_pyproject_api
+from sods_packages.imported.nix_typer import nix_typer
+from sods_packages.imported.nix_cachetools import nix_cachetools
+from sods_packages.imported.nix_path import nix_path
+from sods_packages.imported.nix_tox import nix_tox
+from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_distlib import nix_distlib
+from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_filelock import nix_filelock
 
 nix_distutils = package(
   name='distutils',
@@ -30,6 +63,39 @@ nix_distutils = package(
     nix_setuptools_scm,
     nix_more_itertools,
     nix_python3,
+    nix_jaraco_context,
+    nix_pyfakefs,
+    nix_rich,
+    nix_six,
+    nix_jaraco_classes,
+    nix_colorama,
+    nix_vcs_versioning,
+    nix_python_discovery,
+    nix_platformdirs,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_virtualenv,
+    nix_annotated_doc,
+    nix_chardet,
+    nix_jaraco_envs,
+    nix_jaraco_text,
+    nix_wheel,
+    nix_iniconfig,
+    nix_jaraco_path,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_pyproject_api,
+    nix_typer,
+    nix_cachetools,
+    nix_path,
+    nix_tox,
+    nix_docutils,
+    nix_pytest,
+    nix_distlib,
+    nix_shellingham,
+    nix_filelock,
   ),
   impure_host_toolchain=True,
   synopsis='Distutils as found in cpython',

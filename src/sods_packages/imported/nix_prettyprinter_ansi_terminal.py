@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
 from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_prettyprinter_ansi_terminal = package(
   name='prettyprinter-ansi-terminal',
@@ -21,6 +24,9 @@ nix_prettyprinter_ansi_terminal = package(
   inputs=(
     nix_ansi_terminal,
     nix_prettyprinter,
+    nix_ghc,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='ANSI terminal backend for the »prettyprinter« package',

@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_libsodium import nix_libsodium
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libssh = package(
   name='libssh',
@@ -22,6 +23,7 @@ nix_libssh = package(
     zlib,
     nix_libsodium,
     nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='SSH client library',

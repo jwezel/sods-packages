@@ -17,6 +17,10 @@ from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_acl import nix_acl
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
 
 nix_cups = package(
   name='cups',
@@ -43,6 +47,10 @@ nix_cups = package(
     nix_libpng_apng,
     nix_acl,
     nix_libjpeg_turbo,
+    nix_lerc,
+    nix_nettle,
+    nix_libdeflate,
+    nix_libwebp,
   ),
   impure_host_toolchain=True,
   synopsis='Standards-based printing system for UNIX',

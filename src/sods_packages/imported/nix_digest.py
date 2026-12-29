@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_digest = package(
   name='digest',
@@ -18,6 +19,7 @@ nix_digest = package(
   outputs=('out', 'doc'),
   inputs=(
     zlib,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='CRC32 and Adler32 hashes for bytestrings',

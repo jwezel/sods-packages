@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_buildcatrust import nix_buildcatrust
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_nss_cacert = package(
   name='nss-cacert',
@@ -20,6 +21,7 @@ nix_nss_cacert = package(
   outputs=('out', 'unbundled', 'p11kit', 'hashed'),
   inputs=(
     nix_buildcatrust,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Bundle of X.509 certificates of public Certificate Authorities (CA)',

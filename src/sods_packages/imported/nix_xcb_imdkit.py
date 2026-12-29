@@ -9,6 +9,9 @@ from sods_packages.imported.nix_uthash import nix_uthash
 from sods_packages.imported.nix_extra_cmake_modules import nix_extra_cmake_modules
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_xcb_imdkit = package(
   name='xcb-imdkit',
@@ -27,6 +30,9 @@ nix_xcb_imdkit = package(
     nix_extra_cmake_modules,
     nix_xorgproto,
     nix_libxcb_util,
+    nix_libxcb,
+    nix_cmake,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Input method development support for xcb',

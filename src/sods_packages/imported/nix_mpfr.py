@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gmp import nix_gmp
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 
 nix_mpfr = package(
   name='mpfr',
@@ -18,6 +19,7 @@ nix_mpfr = package(
   outputs=('out', 'dev', 'doc', 'info'),
   inputs=(
     nix_gmp,
+    nix_gmp_with_cxx,
   ),
   impure_host_toolchain=True,
   synopsis='Library for multiple-precision floating-point arithmetic',

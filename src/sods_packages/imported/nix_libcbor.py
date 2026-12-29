@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_cmocka import nix_cmocka
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libcbor = package(
   name='libcbor',
@@ -20,6 +21,7 @@ nix_libcbor = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_cmocka,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='CBOR protocol implementation for C and others',

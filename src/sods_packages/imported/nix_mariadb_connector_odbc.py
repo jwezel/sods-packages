@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_unixodbc import nix_unixodbc
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_mariadb_connector_odbc = package(
   name='mariadb-connector-odbc',
@@ -26,6 +27,7 @@ nix_mariadb_connector_odbc = package(
     zlib,
     nix_unixodbc,
     nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='MariaDB ODBC database driver',

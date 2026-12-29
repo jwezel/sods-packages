@@ -8,6 +8,7 @@ from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_libxcb import nix_libxcb
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_xcb_util_xrm = package(
   name='xcb-util-xrm',
@@ -23,6 +24,7 @@ nix_xcb_util_xrm = package(
     nix_libxcb,
     nix_libx11,
     nix_libxcb_util,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='XCB utility functions for the X resource manager',

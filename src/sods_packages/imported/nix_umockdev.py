@@ -16,6 +16,8 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods.pkgs import which
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_umockdev = package(
   name='umockdev',
@@ -40,6 +42,8 @@ nix_umockdev = package(
     nix_ninja,
     which,
     nix_docbook_xsl_nons,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Mock hardware devices for creating unit tests',

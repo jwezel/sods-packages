@@ -29,6 +29,13 @@ from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods.pkgs import which
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
 
 nix_openjdk_headless = package(
   name='openjdk-headless',
@@ -69,6 +76,13 @@ nix_openjdk_headless = package(
     which,
     nix_libjpeg_turbo,
     nix_libxinerama,
+    nix_expat,
+    nix_libsm,
+    nix_brotli,
+    nix_gmp_with_cxx,
+    nix_libxau,
+    nix_xorgproto,
+    nix_libxfixes,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source Java Development Kit',

@@ -12,6 +12,10 @@ from sods_packages.imported.nix_random import nix_random
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_hspec_core = package(
   name='hspec-core',
@@ -33,6 +37,10 @@ nix_hspec_core = package(
     nix_QuickCheck,
     nix_hspec_expectations,
     nix_HUnit,
+    nix_ghc,
+    nix_splitmix,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='A Testing Framework for Haskell',

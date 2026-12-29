@@ -8,6 +8,8 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_libjack2 import nix_libjack2
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_libcap import nix_libcap
 
 nix_mpg123 = package(
   name='mpg123',
@@ -26,6 +28,8 @@ nix_mpg123 = package(
     nix_libjack2,
     nix_libpulseaudio,
     nix_alsa_lib,
+    nix_libxcrypt,
+    nix_libcap,
   ),
   impure_host_toolchain=True,
   synopsis='Fast console MPEG Audio Player and decoder library',

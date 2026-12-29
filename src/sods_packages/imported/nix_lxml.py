@@ -10,6 +10,9 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_lxml = package(
   name='lxml',
@@ -30,6 +33,9 @@ nix_lxml = package(
     nix_cython,
     nix_python3,
     nix_libxml2,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Pythonic binding for the libxml2 and libxslt libraries',

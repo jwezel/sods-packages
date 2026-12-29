@@ -9,6 +9,8 @@ from sods_packages.imported.nix_speexdsp import nix_speexdsp
 from sods_packages.imported.nix_sndio import nix_sndio
 from sods_packages.imported.nix_jack2 import nix_jack2
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_cubeb = package(
   name='cubeb',
@@ -28,6 +30,8 @@ nix_cubeb = package(
     nix_sndio,
     nix_jack2,
     nix_alsa_lib,
+    nix_libcap,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Cross platform audio library',

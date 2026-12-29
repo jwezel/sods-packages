@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_ghc_binary import nix_ghc_binary
 
 nix_splitmix = package(
   name='splitmix',
@@ -16,6 +17,9 @@ nix_splitmix = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'doc'),
+  inputs=(
+    nix_ghc_binary,
+  ),
   impure_host_toolchain=True,
   synopsis='Fast Splittable PRNG',
   home_page='https://hackage.haskell.org/package/splitmix',

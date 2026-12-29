@@ -8,6 +8,8 @@ from sods_packages.imported.nix_mbedtls import nix_mbedtls
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libajantv2 = package(
   name='libajantv2',
@@ -26,6 +28,8 @@ nix_libajantv2 = package(
     nix_systemd_minimal_libs,
     nix_alsa_lib,
     nix_python3,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='AJA NTV2 Open Source Static Libs and Headers for building applications that only wish to statically link against',

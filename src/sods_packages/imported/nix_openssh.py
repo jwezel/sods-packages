@@ -9,6 +9,11 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_linux_pam import nix_linux_pam
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libedit import nix_libedit
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_openssh = package(
   name='openssh',
@@ -27,6 +32,11 @@ nix_openssh = package(
     nix_linux_pam,
     nix_openssl,
     nix_libedit,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of the SSH protocol',

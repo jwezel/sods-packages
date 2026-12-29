@@ -10,6 +10,13 @@ from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_libxxf86vm import nix_libxxf86vm
 from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
 
 nix_freeglut = package(
   name='freeglut',
@@ -29,6 +36,13 @@ nix_freeglut = package(
     nix_glu,
     nix_libxxf86vm,
     nix_libxi,
+    nix_libx11,
+    nix_libglvnd,
+    nix_libxau,
+    nix_libxrender,
+    nix_cmake,
+    nix_xorgproto,
+    nix_libxfixes,
   ),
   impure_host_toolchain=True,
   synopsis='Create and manage windows containing OpenGL contexts',

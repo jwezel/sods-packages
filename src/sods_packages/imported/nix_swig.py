@@ -11,6 +11,7 @@ from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods.pkgs import bison
 from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 # The GitHub source archive ships no generated ``configure``.  Nixpkgs runs
 # the project's own ``autogen.sh`` instead of a bare ``autoreconf`` so the
@@ -36,6 +37,7 @@ nix_swig = package(
     nix_autoconf,
     bison,
     nix_automake,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Interface compiler that connects C/C++ code to higher-level languages',

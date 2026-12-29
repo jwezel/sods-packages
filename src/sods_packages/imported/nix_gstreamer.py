@@ -18,6 +18,23 @@ from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_bash_completion import nix_bash_completion
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_wheezy_template import nix_wheezy_template
+from sods_packages.imported.nix_faust_cchardet import nix_faust_cchardet
+from sods_packages.imported.nix_networkx import nix_networkx
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_feedgen import nix_feedgen
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_dbus_deviation import nix_dbus_deviation
+from sods_packages.imported.nix_toposort import nix_toposort
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_pkgconfig import nix_pkgconfig
+from sods_packages.imported.nix_schema import nix_schema
+from sods_packages.imported.nix_backports_entry_points_selectable import nix_backports_entry_points_selectable
+from sods_packages.imported.nix_appdirs import nix_appdirs
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gstreamer = package(
   name='gstreamer',
@@ -44,6 +61,23 @@ nix_gstreamer = package(
     nix_python3,
     nix_bash_completion,
     nix_ninja,
+    nix_six,
+    nix_gnum4,
+    nix_wheezy_template,
+    nix_faust_cchardet,
+    nix_networkx,
+    nix_setuptools,
+    nix_feedgen,
+    nix_python_dateutil,
+    nix_dbus_deviation,
+    nix_toposort,
+    nix_lxml,
+    nix_pyyaml,
+    nix_pkgconfig,
+    nix_schema,
+    nix_backports_entry_points_selectable,
+    nix_appdirs,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Open source multimedia framework',

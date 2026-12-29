@@ -9,6 +9,7 @@ from sods_packages.imported.nix_rdma_core import nix_rdma_core
 from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_libpcap = package(
   name='libpcap',
@@ -27,6 +28,7 @@ nix_libpcap = package(
     flex,
     bison,
     nix_bash_interactive,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Packet Capture Library',

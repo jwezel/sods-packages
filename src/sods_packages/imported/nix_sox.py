@@ -16,6 +16,13 @@ from sods_packages.imported.nix_autoconf_archive import nix_autoconf_archive
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libmad import nix_libmad
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libopus import nix_libopus
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_sox = package(
   name='sox',
@@ -46,6 +53,13 @@ nix_sox = package(
     nix_alsa_lib,
     nix_libpng_apng,
     nix_libmad,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_libopus,
+    nix_libcap,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Sample Rate Converter for audio',

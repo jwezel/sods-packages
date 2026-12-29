@@ -9,6 +9,7 @@ from sods.pkgs import zlib
 from sods.pkgs import sqlite
 from sods_packages.imported.nix_nspr import nix_nspr
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_nss = package(
   name='nss',
@@ -28,6 +29,7 @@ nix_nss = package(
     sqlite,
     nix_nspr,
     nix_ninja,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Set of libraries for development of security-enabled client and server applications',

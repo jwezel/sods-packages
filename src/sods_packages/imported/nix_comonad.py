@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_distributive import nix_distributive
 from sods_packages.imported.nix_tagged import nix_tagged
 from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_comonad = package(
   name='comonad',
@@ -22,6 +23,7 @@ nix_comonad = package(
     nix_distributive,
     nix_tagged,
     nix_indexed_traversable,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Comonads',

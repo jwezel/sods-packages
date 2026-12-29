@@ -12,6 +12,26 @@ from sods_packages.imported.nix_tasty_quickcheck import nix_tasty_quickcheck
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_base16_bytestring import nix_base16_bytestring
 from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_data_default import nix_data_default
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_mwc_random import nix_mwc_random
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_pcg_random import nix_pcg_random
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_entropy import nix_entropy
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_math_functions import nix_math_functions
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_data_default_class import nix_data_default_class
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_base16 = package(
   name='base16',
@@ -32,6 +52,26 @@ nix_base16 = package(
     nix_QuickCheck,
     nix_base16_bytestring,
     nix_tasty,
+    nix_data_default,
+    nix_prettyprinter_ansi_terminal,
+    nix_mwc_random,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_tagged,
+    nix_pcg_random,
+    nix_hashable,
+    nix_splitmix,
+    nix_entropy,
+    nix_call_stack,
+    nix_optparse_applicative,
+    nix_random,
+    nix_vector,
+    nix_prettyprinter,
+    nix_math_functions,
+    nix_vector_stream,
+    nix_data_default_class,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Fast RFC 4648-compliant Base16 encoding',

@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_base_compat import nix_base_compat
 from sods_packages.imported.nix_logging_facade import nix_logging_facade
 from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_random import nix_random
 
 nix_mockery = package(
   name='mockery',
@@ -23,6 +27,10 @@ nix_mockery = package(
     nix_base_compat,
     nix_logging_facade,
     nix_temporary,
+    nix_ghc,
+    nix_splitmix,
+    nix_call_stack,
+    nix_random,
   ),
   impure_host_toolchain=True,
   synopsis='Support functions for automated testing',

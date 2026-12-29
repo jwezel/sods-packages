@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_glslang import nix_glslang
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
+from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
 
 nix_shaderc = package(
   name='shaderc',
@@ -24,6 +26,8 @@ nix_shaderc = package(
     nix_glslang,
     nix_cmake,
     nix_python3,
+    nix_spirv_tools,
+    nix_spirv_headers,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of tools, libraries and tests for shader compilation',

@@ -17,6 +17,9 @@ from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libsoup = package(
   name='libsoup',
@@ -42,6 +45,9 @@ nix_libsoup = package(
     nix_vala,
     nix_python3,
     nix_ninja,
+    nix_publicsuffix_list,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='HTTP client/server library for GNOME',

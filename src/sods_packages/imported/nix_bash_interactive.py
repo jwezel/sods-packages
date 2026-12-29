@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import readline
 from sods.pkgs import bison
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_bash_interactive = package(
   name='bash-interactive',
@@ -22,6 +23,7 @@ nix_bash_interactive = package(
   inputs=(
     readline,
     bison,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='GNU Bourne-Again Shell, the de facto standard shell on Linux (for interactive use)',

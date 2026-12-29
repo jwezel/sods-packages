@@ -13,6 +13,11 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_libxfixes import nix_libxfixes
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libva = package(
   name='libva',
@@ -36,6 +41,11 @@ nix_libva = package(
     nix_libglvnd,
     nix_libxfixes,
     nix_libffi,
+    nix_libxau,
+    nix_xorgproto,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation for VA-API (Video Acceleration API)',

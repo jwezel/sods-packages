@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_call_stack import nix_call_stack
 
 nix_raw_strings_qq = package(
   name='raw-strings-qq',
@@ -18,6 +20,8 @@ nix_raw_strings_qq = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_HUnit,
+    nix_ghc,
+    nix_call_stack,
   ),
   impure_host_toolchain=True,
   synopsis='Raw string literals for Haskell',

@@ -24,6 +24,9 @@ from sods.pkgs import zstd
 from sods_packages.imported.nix_scdoc import nix_scdoc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods.pkgs import xz
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_acl import nix_acl
 
 nix_rpm = package(
   name='rpm',
@@ -58,6 +61,9 @@ nix_rpm = package(
     nix_scdoc,
     nix_python3,
     xz,
+    nix_attr,
+    nix_cmake,
+    nix_acl,
   ),
   impure_host_toolchain=True,
   synopsis='RPM package manager',

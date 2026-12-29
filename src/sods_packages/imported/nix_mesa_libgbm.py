@@ -13,6 +13,8 @@ from sods.pkgs import bison
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
 
 nix_mesa_libgbm = package(
   name='mesa-libgbm',
@@ -35,6 +37,8 @@ nix_mesa_libgbm = package(
     nix_meson,
     nix_python3,
     nix_ninja,
+    nix_gnum4,
+    nix_markupsafe,
   ),
   impure_host_toolchain=True,
   synopsis='Open source 3D graphics library',

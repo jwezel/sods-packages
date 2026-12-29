@@ -7,6 +7,16 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_meson_python import nix_meson_python
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_faust_cchardet = package(
   name='faust-cchardet',
@@ -27,6 +37,16 @@ nix_faust_cchardet = package(
     nix_cython,
     nix_meson_python,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_meson,
+    nix_pyproject_metadata,
+    nix_pytest,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='High-speed universal character encoding detector',

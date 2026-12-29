@@ -13,6 +13,8 @@ from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_v4l_utils = package(
   name='v4l-utils',
@@ -34,6 +36,8 @@ nix_v4l_utils = package(
     nix_meson,
     nix_ninja,
     nix_libjpeg_turbo,
+    nix_libxcrypt,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='V4L utils and libv4l, provide common image formats regardless of the v4l device',

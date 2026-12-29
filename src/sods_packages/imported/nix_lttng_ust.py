@@ -9,6 +9,11 @@ from sods_packages.imported.nix_asciidoc import nix_asciidoc
 from sods_packages.imported.nix_numactl import nix_numactl
 from sods_packages.imported.nix_liburcu import nix_liburcu
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_lttng_ust = package(
   name='lttng-ust',
@@ -29,6 +34,11 @@ nix_lttng_ust = package(
     nix_numactl,
     nix_liburcu,
     nix_python3,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='LTTng Userspace Tracer libraries',

@@ -8,6 +8,13 @@ from sods_packages.imported.nix_libxrandr import nix_libxrandr
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_util_macros import nix_util_macros
 from sods_packages.imported.nix_libxkbfile import nix_libxkbfile
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_setxkbmap = package(
   name='setxkbmap',
@@ -26,6 +33,13 @@ nix_setxkbmap = package(
     nix_libx11,
     nix_util_macros,
     nix_libxkbfile,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_libxrender,
+    nix_automake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Set keymaps, layouts, and options via the X Keyboard Extension (XKB)',

@@ -8,6 +8,7 @@ from sods_packages.imported.nix_expat import nix_expat
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_wayland_scanner = package(
   name='wayland-scanner',
@@ -24,6 +25,7 @@ nix_wayland_scanner = package(
     nix_meson,
     nix_libxml2,
     nix_ninja,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='C code generator for Wayland protocol XML files',

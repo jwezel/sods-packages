@@ -9,6 +9,23 @@ from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_path import nix_path
 from sods_packages.imported.nix_tox import nix_tox
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_python_discovery import nix_python_discovery
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_chardet import nix_chardet
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pyproject_api import nix_pyproject_api
+from sods_packages.imported.nix_cachetools import nix_cachetools
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_distlib import nix_distlib
+from sods_packages.imported.nix_filelock import nix_filelock
 
 nix_jaraco_envs = package(
   name='jaraco-envs',
@@ -28,6 +45,23 @@ nix_jaraco_envs = package(
     nix_path,
     nix_tox,
     nix_python3,
+    nix_packaging,
+    nix_colorama,
+    nix_vcs_versioning,
+    nix_python_discovery,
+    nix_platformdirs,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_chardet,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pyproject_api,
+    nix_cachetools,
+    nix_pytest,
+    nix_distlib,
+    nix_filelock,
   ),
   impure_host_toolchain=True,
   synopsis='Classes for orchestrating Python (virtual) environments',

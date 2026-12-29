@@ -35,6 +35,7 @@ from sods_packages.imported.nix_libxkbfile import nix_libxkbfile
 from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_font_util import nix_font_util
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_xvfb = package(
   name='xvfb',
@@ -89,6 +90,7 @@ nix_xvfb = package(
     nix_libxcb_util,
     nix_ninja,
     nix_font_util,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='X virtual framebuffer',

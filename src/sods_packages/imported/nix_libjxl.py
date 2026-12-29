@@ -19,6 +19,14 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_imath import nix_imath
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libjxl = package(
   name='libjxl',
@@ -51,6 +59,14 @@ nix_libjxl = package(
     nix_libpng_apng,
     nix_gdk_pixbuf,
     nix_libjpeg_turbo,
+    nix_gettext,
+    nix_imath,
+    nix_lerc,
+    nix_libtiff,
+    nix_cmake,
+    nix_glib,
+    nix_libdeflate,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='JPEG XL image format reference implementation',

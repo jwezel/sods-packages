@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gtest import nix_gtest
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_abseil_cpp = package(
   name='abseil-cpp',
@@ -20,6 +21,7 @@ nix_abseil_cpp = package(
   outputs=('out', 'dev', 'testing'),
   inputs=(
     nix_gtest,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source collection of C++ code designed to augment the C++ standard library',

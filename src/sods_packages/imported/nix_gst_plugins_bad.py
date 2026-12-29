@@ -80,6 +80,62 @@ from sods_packages.imported.nix_bluez import nix_bluez
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_libdc1394 import nix_libdc1394
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_raptor2 import nix_raptor2
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_wheezy_template import nix_wheezy_template
+from sods_packages.imported.nix_faust_cchardet import nix_faust_cchardet
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_networkx import nix_networkx
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_feedgen import nix_feedgen
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_dbus_deviation import nix_dbus_deviation
+from sods_packages.imported.nix_toposort import nix_toposort
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_imath import nix_imath
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_audiofile import nix_audiofile
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libvmaf import nix_libvmaf
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_pkgconfig import nix_pkgconfig
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_zix import nix_zix
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_schema import nix_schema
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_backports_entry_points_selectable import nix_backports_entry_points_selectable
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_appdirs import nix_appdirs
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_gst_plugins_bad = package(
   name='gst-plugins-bad',
@@ -168,6 +224,62 @@ nix_gst_plugins_bad = package(
     nix_libxml2,
     nix_openjpeg,
     nix_libdc1394,
+    nix_six,
+    nix_krb5,
+    nix_raptor2,
+    nix_expat,
+    nix_wheezy_template,
+    nix_faust_cchardet,
+    nix_publicsuffix_list,
+    nix_networkx,
+    nix_brotli,
+    nix_setuptools,
+    nix_feedgen,
+    nix_python_dateutil,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_dbus_deviation,
+    nix_toposort,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_imath,
+    nix_libx11,
+    nix_audiofile,
+    nix_lerc,
+    nix_libssh2,
+    nix_gmp_with_cxx,
+    nix_libpsl,
+    nix_lxml,
+    nix_pyyaml,
+    nix_graphite2,
+    nix_systemd_minimal_libs,
+    nix_nettle,
+    nix_libvmaf,
+    nix_libxau,
+    nix_pkgconfig,
+    nix_fontconfig,
+    nix_nghttp2,
+    nix_zix,
+    nix_libxrender,
+    nix_abseil_cpp,
+    nix_ngtcp2,
+    nix_libtiff,
+    nix_schema,
+    nix_glib,
+    nix_xorgproto,
+    nix_backports_entry_points_selectable,
+    nix_pixman,
+    nix_meson,
+    nix_cairo,
+    nix_nghttp3,
+    nix_appdirs,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_gdk_pixbuf,
+    nix_ninja,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='GStreamer Bad Plugins',

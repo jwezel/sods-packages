@@ -12,6 +12,7 @@ from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_portaudio import nix_portaudio
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_libcap import nix_libcap
 
 nix_libopenmpt = package(
   name='libopenmpt',
@@ -32,6 +33,7 @@ nix_libopenmpt = package(
     nix_portaudio,
     nix_libsndfile,
     nix_libogg,
+    nix_libcap,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform C++ and C library to decode tracked music files into a raw PCM audio stream',

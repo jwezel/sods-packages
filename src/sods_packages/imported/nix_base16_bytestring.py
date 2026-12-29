@@ -9,6 +9,7 @@ from sods_packages.imported.nix_test_framework_hunit import nix_test_framework_h
 from sods_packages.imported.nix_test_framework_quickcheck2 import nix_test_framework_quickcheck2
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_ghc_binary import nix_ghc_binary
 
 nix_base16_bytestring = package(
   name='base16-bytestring',
@@ -27,6 +28,7 @@ nix_base16_bytestring = package(
     nix_test_framework_quickcheck2,
     nix_QuickCheck,
     nix_HUnit,
+    nix_ghc_binary,
   ),
   impure_host_toolchain=True,
   synopsis='RFC 4648-compliant Base16 encodings for ByteStrings',

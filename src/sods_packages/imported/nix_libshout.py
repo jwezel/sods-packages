@@ -8,6 +8,8 @@ from sods_packages.imported.nix_libtheora import nix_libtheora
 from sods_packages.imported.nix_libvorbis import nix_libvorbis
 from sods_packages.imported.nix_speex import nix_speex
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_speexdsp import nix_speexdsp
+from sods_packages.imported.nix_libogg import nix_libogg
 
 nix_libshout = package(
   name='libshout',
@@ -25,6 +27,8 @@ nix_libshout = package(
     nix_libvorbis,
     nix_speex,
     nix_openssl,
+    nix_speexdsp,
+    nix_libogg,
   ),
   impure_host_toolchain=True,
   synopsis='Icecast C language bindings',

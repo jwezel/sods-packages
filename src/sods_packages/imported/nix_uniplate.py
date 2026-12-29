@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_hashable import nix_hashable
 from sods_packages.imported.nix_syb import nix_syb
 from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_uniplate = package(
   name='uniplate',
@@ -22,6 +23,7 @@ nix_uniplate = package(
     nix_hashable,
     nix_syb,
     nix_unordered_containers,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Help writing simple, concise and fast generic operations',

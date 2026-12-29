@@ -6,6 +6,10 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_base16 import nix_base16
 from sods_packages.imported.nix_time_hourglass import nix_time_hourglass
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_hashable import nix_hashable
 
 nix_crypton_asn1_types = package(
   name='crypton-asn1-types',
@@ -20,6 +24,10 @@ nix_crypton_asn1_types = package(
   inputs=(
     nix_base16,
     nix_time_hourglass,
+    nix_primitive,
+    nix_ghc,
+    nix_text_short,
+    nix_hashable,
   ),
   impure_host_toolchain=True,
   synopsis='ASN.1 types',

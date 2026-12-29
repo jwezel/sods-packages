@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_texinfo import nix_texinfo
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_libtasn1 = package(
   name='libtasn1',
@@ -21,6 +22,7 @@ nix_libtasn1 = package(
   inputs=(
     nix_perl,
     nix_texinfo,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='ASN.1 library',

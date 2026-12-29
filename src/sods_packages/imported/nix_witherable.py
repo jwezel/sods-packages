@@ -14,6 +14,31 @@ from sods_packages.imported.nix_unordered_containers import nix_unordered_contai
 from sods_packages.imported.nix_tasty_quickcheck import nix_tasty_quickcheck
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_old_time import nix_old_time
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_uuid_types import nix_uuid_types
+from sods_packages.imported.nix_data_fix import nix_data_fix
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_OneTuple import nix_OneTuple
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_strict import nix_strict
+from sods_packages.imported.nix_time_compat import nix_time_compat
+from sods_packages.imported.nix_these import nix_these
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_old_locale import nix_old_locale
+from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_witherable = package(
   name='witherable',
@@ -36,6 +61,31 @@ nix_witherable = package(
     nix_tasty_quickcheck,
     nix_QuickCheck,
     nix_tasty,
+    nix_prettyprinter_ansi_terminal,
+    nix_primitive,
+    nix_ghc,
+    nix_old_time,
+    nix_ansi_terminal,
+    nix_assoc,
+    nix_uuid_types,
+    nix_data_fix,
+    nix_tagged,
+    nix_integer_logarithms,
+    nix_OneTuple,
+    nix_text_short,
+    nix_scientific,
+    nix_splitmix,
+    nix_strict,
+    nix_time_compat,
+    nix_these,
+    nix_optparse_applicative,
+    nix_random,
+    nix_prettyprinter,
+    nix_vector_stream,
+    nix_old_locale,
+    nix_case_insensitive,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='filterable traversable',

@@ -9,6 +9,15 @@ from sods_packages.imported.nix_git_minimal import nix_git_minimal
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_editables import nix_editables
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pybind11 import nix_pybind11
+from sods_packages.imported.nix_google_re2 import nix_google_re2
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_pdm_backend = package(
   name='pdm-backend',
@@ -28,6 +37,15 @@ nix_pdm_backend = package(
     nix_setuptools,
     nix_editables,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pybind11,
+    nix_google_re2,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Yet another PEP 517 backend',

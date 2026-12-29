@@ -5,6 +5,12 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_prettyprinter_compat_ansi_wl_pprint import nix_prettyprinter_compat_ansi_wl_pprint
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_ansi_wl_pprint = package(
   name='ansi-wl-pprint',
@@ -18,6 +24,12 @@ nix_ansi_wl_pprint = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_prettyprinter_compat_ansi_wl_pprint,
+    nix_prettyprinter_ansi_terminal,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_prettyprinter,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='The Wadler/Leijen Pretty Printer for colored ANSI terminal output',

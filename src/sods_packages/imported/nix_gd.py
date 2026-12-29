@@ -15,6 +15,16 @@ from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_dav1d import nix_dav1d
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libyuv import nix_libyuv
+from sods_packages.imported.nix_libvmaf import nix_libvmaf
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libaom import nix_libaom
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
 
 nix_gd = package(
   name='gd',
@@ -39,6 +49,16 @@ nix_gd = package(
     nix_automake,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_expat,
+    nix_dav1d,
+    nix_brotli,
+    nix_libx11,
+    nix_lerc,
+    nix_libyuv,
+    nix_libvmaf,
+    nix_xorgproto,
+    nix_libaom,
+    nix_libdeflate,
   ),
   impure_host_toolchain=True,
   synopsis='Dynamic image creation library',

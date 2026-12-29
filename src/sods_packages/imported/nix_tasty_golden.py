@@ -9,6 +9,20 @@ from sods_packages.imported.nix_temporary import nix_temporary
 from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
 from sods_packages.imported.nix_typed_process import nix_typed_process
 from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_async import nix_async
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
 
 nix_tasty_golden = package(
   name='tasty-golden',
@@ -26,6 +40,20 @@ nix_tasty_golden = package(
     nix_optparse_applicative,
     nix_typed_process,
     nix_tasty,
+    nix_prettyprinter_ansi_terminal,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_tagged,
+    nix_hashable,
+    nix_async,
+    nix_splitmix,
+    nix_call_stack,
+    nix_random,
+    nix_prettyprinter,
+    nix_unordered_containers,
+    nix_ansi_terminal_types,
+    nix_colour,
+    nix_unliftio_core,
   ),
   impure_host_toolchain=True,
   synopsis='Golden tests support for tasty',

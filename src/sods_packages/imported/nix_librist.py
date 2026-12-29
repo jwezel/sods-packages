@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_cmocka import nix_cmocka
 from sods_packages.imported.nix_mbedtls import nix_mbedtls
 from sods_packages.imported.nix_cjson import nix_cjson
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_librist = package(
   name='librist',
@@ -23,6 +26,9 @@ nix_librist = package(
     nix_cmocka,
     nix_mbedtls,
     nix_cjson,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Library that can be used to easily add the RIST protocol to your application',

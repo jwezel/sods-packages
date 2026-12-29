@@ -9,6 +9,9 @@ from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxt import nix_libxt
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_libxau import nix_libxau
 
 nix_libxpm = package(
   name='libxpm',
@@ -28,6 +31,9 @@ nix_libxpm = package(
     nix_libx11,
     nix_libxt,
     nix_xorgproto,
+    nix_libice,
+    nix_libsm,
+    nix_libxau,
   ),
   impure_host_toolchain=True,
   synopsis='X Pixmap (XPM) image file format library',

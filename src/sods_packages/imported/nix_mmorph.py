@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_mmorph = package(
   name='mmorph',
@@ -18,6 +19,7 @@ nix_mmorph = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_transformers_compat,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Monad morphisms',

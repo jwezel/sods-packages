@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_HTTP_Date import nix_HTTP_Date
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_TimeDate import nix_TimeDate
 
 nix_File_Listing = package(
   name='File-Listing',
@@ -21,6 +23,8 @@ nix_File_Listing = package(
   inputs=(
     nix_perl,
     nix_HTTP_Date,
+    nix_libxcrypt,
+    nix_TimeDate,
   ),
   impure_host_toolchain=True,
   synopsis='Parse directory listing',

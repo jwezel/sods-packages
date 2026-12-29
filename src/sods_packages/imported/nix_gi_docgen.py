@@ -11,6 +11,9 @@ from sods_packages.imported.nix_markupsafe import nix_markupsafe
 from sods_packages.imported.nix_jinja2 import nix_jinja2
 from sods_packages.imported.nix_typogrify import nix_typogrify
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_smartypants import nix_smartypants
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_gi_docgen = package(
   name='gi-docgen',
@@ -29,6 +32,9 @@ nix_gi_docgen = package(
     nix_jinja2,
     nix_typogrify,
     nix_python3,
+    nix_smartypants,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Documentation generator for GObject-based libraries',

@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_URI import nix_URI
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
 
 nix_WWW_RobotRules = package(
   name='WWW-RobotRules',
@@ -21,6 +23,8 @@ nix_WWW_RobotRules = package(
   inputs=(
     nix_perl,
     nix_URI,
+    nix_libxcrypt,
+    nix_MIME_Base32,
   ),
   impure_host_toolchain=True,
   synopsis='Database of robots.txt-derived permissions',

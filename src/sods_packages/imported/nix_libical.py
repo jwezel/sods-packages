@@ -10,6 +10,12 @@ from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libical = package(
   name='libical',
@@ -30,6 +36,12 @@ nix_libical = package(
     nix_glib,
     nix_vala,
     nix_libxml2_2_15_4,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_cmake,
+    nix_libxml2,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Open Source implementation of the iCalendar protocols',

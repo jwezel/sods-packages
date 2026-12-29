@@ -8,6 +8,16 @@ from sods_packages.imported.nix_hspec_core import nix_hspec_core
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_hspec_discover import nix_hspec_discover
 from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_quickcheck_io import nix_quickcheck_io
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
 
 nix_hspec = package(
   name='hspec',
@@ -24,6 +34,16 @@ nix_hspec = package(
     nix_QuickCheck,
     nix_hspec_discover,
     nix_hspec_expectations,
+    nix_call_stack,
+    nix_colour,
+    nix_splitmix,
+    nix_quickcheck_io,
+    nix_haskell_lexer,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_random,
+    nix_HUnit,
+    nix_ansi_terminal_types,
   ),
   impure_host_toolchain=True,
   synopsis='A Testing Framework for Haskell',

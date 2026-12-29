@@ -22,6 +22,15 @@ from sods_packages.imported.nix_libksba import nix_libksba
 from sods_packages.imported.nix_npth import nix_npth
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
+from sods_packages.imported.nix_openldap import nix_openldap
+from sods_packages.imported.nix_adns import nix_adns
+from sods_packages.imported.nix_openssh import nix_openssh
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libusb import nix_libusb
+from sods_packages.imported.nix_gnutls import nix_gnutls
+from sods_packages.imported.nix_tpm2_tss import nix_tpm2_tss
 
 nix_gnupg = package(
   name='gnupg',
@@ -56,6 +65,15 @@ nix_gnupg = package(
     nix_npth,
     nix_libgcrypt,
     nix_libgpg_error,
+    nix_openldap,
+    nix_adns,
+    nix_openssh,
+    nix_gmp_with_cxx,
+    nix_systemd_minimal_libs,
+    nix_nettle,
+    nix_libusb,
+    nix_gnutls,
+    nix_tpm2_tss,
   ),
   impure_host_toolchain=True,
   synopsis='Modern release of the GNU Privacy Guard, a GPL OpenPGP implementation',

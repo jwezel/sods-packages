@@ -10,6 +10,7 @@ from sods.pkgs import bash
 from sods_packages.imported.nix_byacc import nix_byacc
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libedit import nix_libedit
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_krb5 = package(
   name='krb5',
@@ -30,6 +31,7 @@ nix_krb5 = package(
     nix_byacc,
     nix_openssl,
     nix_libedit,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='MIT Kerberos 5',

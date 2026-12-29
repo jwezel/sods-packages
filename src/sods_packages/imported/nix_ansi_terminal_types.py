@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_ansi_terminal_types = package(
   name='ansi-terminal-types',
@@ -18,6 +19,7 @@ nix_ansi_terminal_types = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_colour,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Types and functions used to represent SGR aspects',

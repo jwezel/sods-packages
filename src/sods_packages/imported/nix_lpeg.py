@@ -7,6 +7,15 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_lua import nix_lua
 from sods_packages.imported.nix_tasty_hunit import nix_tasty_hunit
 from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_lpeg = package(
   name='lpeg',
@@ -23,6 +32,15 @@ nix_lpeg = package(
     nix_lua,
     nix_tasty_hunit,
     nix_tasty,
+    nix_prettyprinter_ansi_terminal,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_tagged,
+    nix_call_stack,
+    nix_optparse_applicative,
+    nix_prettyprinter,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='LPeg – Parsing Expression Grammars For Lua',

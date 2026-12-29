@@ -9,6 +9,9 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_libxft = package(
   name='libxft',
@@ -28,6 +31,9 @@ nix_libxft = package(
     nix_fontconfig,
     nix_libxrender,
     nix_xorgproto,
+    nix_expat,
+    nix_brotli,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='X FreeType library',

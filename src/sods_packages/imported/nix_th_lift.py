@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_th_lift = package(
   name='th-lift',
@@ -18,6 +19,7 @@ nix_th_lift = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_th_abstraction,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis="Derive Template Haskell's Lift class for datatypes",

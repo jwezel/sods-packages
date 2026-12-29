@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_OneTuple = package(
   name='OneTuple',
@@ -18,6 +19,7 @@ nix_OneTuple = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_hashable,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Singleton Tuple',

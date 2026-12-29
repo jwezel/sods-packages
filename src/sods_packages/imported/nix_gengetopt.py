@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_help2man_1_49_3 import nix_help2man_1_49_3
 from sods_packages.imported.nix_texinfo import nix_texinfo
+from sods_packages.imported.nix_help2man import nix_help2man
 
 nix_gengetopt = package(
   name='gengetopt',
@@ -20,6 +21,7 @@ nix_gengetopt = package(
   inputs=(
     nix_help2man_1_49_3,
     nix_texinfo,
+    nix_help2man,
   ),
   impure_host_toolchain=True,
   synopsis='Command-line option parser generator',

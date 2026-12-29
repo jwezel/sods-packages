@@ -9,6 +9,13 @@ from sods_packages.imported.nix_async import nix_async
 from sods_packages.imported.nix_constraints import nix_constraints
 from sods_packages.imported.nix_monad_control import nix_monad_control
 from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_boring import nix_boring
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
 
 nix_lifted_async = package(
   name='lifted-async',
@@ -27,6 +34,13 @@ nix_lifted_async = package(
     nix_constraints,
     nix_monad_control,
     nix_transformers_base,
+    nix_boring,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_tagged,
+    nix_base_orphans,
+    nix_hashable,
+    nix_unordered_containers,
   ),
   impure_host_toolchain=True,
   synopsis='Run lifted IO operations asynchronously and wait for their results',

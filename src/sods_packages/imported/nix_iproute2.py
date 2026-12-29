@@ -12,6 +12,7 @@ from sods.pkgs import flex
 from sods_packages.imported.nix_elfutils import nix_elfutils
 from sods.pkgs import bison
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_iproute2 = package(
   name='iproute2',
@@ -34,6 +35,7 @@ nix_iproute2 = package(
     nix_elfutils,
     bison,
     nix_python3,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of utilities for controlling TCP/IP networking and traffic control in Linux',

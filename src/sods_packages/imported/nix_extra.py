@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_quickcheck_instances import nix_quickcheck_instances
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_clock import nix_clock
+from sods_packages.imported.nix_ghc_binary import nix_ghc_binary
 
 nix_extra = package(
   name='extra',
@@ -23,6 +24,7 @@ nix_extra = package(
     nix_quickcheck_instances,
     nix_QuickCheck,
     nix_clock,
+    nix_ghc_binary,
   ),
   impure_host_toolchain=True,
   synopsis='Extra functions I use',

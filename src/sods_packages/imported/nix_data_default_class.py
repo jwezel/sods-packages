@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_data_default import nix_data_default
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_data_default_class = package(
   name='data-default-class',
@@ -18,6 +19,7 @@ nix_data_default_class = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_data_default,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='A class for types with a default value (compatibility shim)',

@@ -9,6 +9,15 @@ from sods_packages.imported.nix_fast_logger import nix_fast_logger
 from sods_packages.imported.nix_network import nix_network
 from sods_packages.imported.nix_byteorder import nix_byteorder
 from sods_packages.imported.nix_wai import nix_wai
+from sods_packages.imported.nix_vault import nix_vault
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_auto_update import nix_auto_update
+from sods_packages.imported.nix_unix_time import nix_unix_time
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_unix_compat import nix_unix_compat
+from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_easy_file import nix_easy_file
 
 nix_wai_logger = package(
   name='wai-logger',
@@ -26,6 +35,15 @@ nix_wai_logger = package(
     nix_network,
     nix_byteorder,
     nix_wai,
+    nix_vault,
+    nix_ghc,
+    nix_auto_update,
+    nix_unix_time,
+    nix_hashable,
+    nix_unordered_containers,
+    nix_unix_compat,
+    nix_case_insensitive,
+    nix_easy_file,
   ),
   impure_host_toolchain=True,
   synopsis='A logging system for WAI',

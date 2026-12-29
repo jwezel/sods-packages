@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
 from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
 from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_pretty_simple = package(
   name='pretty-simple',
@@ -22,6 +26,10 @@ nix_pretty_simple = package(
     nix_prettyprinter_ansi_terminal,
     nix_optparse_applicative,
     nix_prettyprinter,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis="pretty printer for data types with a 'Show' instance",

@@ -13,6 +13,13 @@ from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gdk_pixbuf = package(
   name='gdk-pixbuf',
@@ -34,6 +41,13 @@ nix_gdk_pixbuf = package(
     nix_python3,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_lerc,
+    nix_glib,
+    nix_meson,
+    nix_libdeflate,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Library for image loading and manipulation',

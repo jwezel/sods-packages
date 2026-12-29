@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_expect import nix_expect
 from sods.pkgs import bash
+from sods_packages.imported.nix_tcl import nix_tcl
 
 nix_dejagnu = package(
   name='dejagnu',
@@ -20,6 +21,7 @@ nix_dejagnu = package(
   inputs=(
     nix_expect,
     bash,
+    nix_tcl,
   ),
   impure_host_toolchain=True,
   synopsis='Framework for testing other programs',

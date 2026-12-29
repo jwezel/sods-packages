@@ -10,6 +10,9 @@ from sods_packages.imported.nix_silently import nix_silently
 from sods_packages.imported.nix_extra import nix_extra
 from sods_packages.imported.nix_syb import nix_syb
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_clock import nix_clock
 
 nix_ghc_exactprint = package(
   name='ghc-exactprint',
@@ -28,6 +31,9 @@ nix_ghc_exactprint = package(
     nix_extra,
     nix_syb,
     nix_HUnit,
+    nix_ghc,
+    nix_call_stack,
+    nix_clock,
   ),
   impure_host_toolchain=True,
   synopsis='ExactPrint for GHC',

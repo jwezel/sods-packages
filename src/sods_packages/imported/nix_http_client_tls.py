@@ -14,6 +14,60 @@ from sods_packages.imported.nix_tls import nix_tls
 from sods_packages.imported.nix_network import nix_network
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
 from sods_packages.imported.nix_crypton_connection import nix_crypton_connection
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_crypton import nix_crypton
+from sods_packages.imported.nix_appar import nix_appar
+from sods_packages.imported.nix_crypton_x509_system import nix_crypton_x509_system
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_half import nix_half
+from sods_packages.imported.nix_base64 import nix_base64
+from sods_packages.imported.nix_crypton_asn1_encoding import nix_crypton_asn1_encoding
+from sods_packages.imported.nix_cookie import nix_cookie
+from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
+from sods_packages.imported.nix_ram import nix_ram
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_unix_time import nix_unix_time
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_mime_types import nix_mime_types
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_base64_bytestring import nix_base64_bytestring
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_iproute import nix_iproute
+from sods_packages.imported.nix_mlkem import nix_mlkem
+from sods_packages.imported.nix_async import nix_async
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_hpke import nix_hpke
+from sods_packages.imported.nix_strict import nix_strict
+from sods_packages.imported.nix_crypton_x509_store import nix_crypton_x509_store
+from sods_packages.imported.nix_serialise import nix_serialise
+from sods_packages.imported.nix_crypton_asn1_parse import nix_crypton_asn1_parse
+from sods_packages.imported.nix_these import nix_these
+from sods_packages.imported.nix_crypton_socks import nix_crypton_socks
+from sods_packages.imported.nix_crypton_x509_validation import nix_crypton_x509_validation
+from sods_packages.imported.nix_cborg import nix_cborg
+from sods_packages.imported.nix_time_hourglass import nix_time_hourglass
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_network_byte_order import nix_network_byte_order
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_ech_config import nix_ech_config
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_blaze_builder import nix_blaze_builder
+from sods_packages.imported.nix_byteorder import nix_byteorder
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_crypton_asn1_types import nix_crypton_asn1_types
+from sods_packages.imported.nix_base16_bytestring import nix_base16_bytestring
+from sods_packages.imported.nix_data_default_class import nix_data_default_class
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_crypton_pem import nix_crypton_pem
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
 
 nix_http_client_tls = package(
   name='http-client-tls',
@@ -37,6 +91,60 @@ nix_http_client_tls = package(
     nix_network,
     nix_case_insensitive,
     nix_crypton_connection,
+    nix_prettyprinter_ansi_terminal,
+    nix_primitive,
+    nix_crypton,
+    nix_appar,
+    nix_crypton_x509_system,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_half,
+    nix_base64,
+    nix_crypton_asn1_encoding,
+    nix_cookie,
+    nix_streaming_commons,
+    nix_ram,
+    nix_assoc,
+    nix_unix_time,
+    nix_tagged,
+    nix_mime_types,
+    nix_text_short,
+    nix_base64_bytestring,
+    nix_hashable,
+    nix_iproute,
+    nix_mlkem,
+    nix_async,
+    nix_splitmix,
+    nix_hpke,
+    nix_strict,
+    nix_crypton_x509_store,
+    nix_serialise,
+    nix_crypton_asn1_parse,
+    nix_these,
+    nix_crypton_socks,
+    nix_crypton_x509_validation,
+    nix_cborg,
+    nix_time_hourglass,
+    nix_optparse_applicative,
+    nix_random,
+    nix_network_byte_order,
+    nix_vector,
+    nix_ech_config,
+    nix_prettyprinter,
+    nix_cereal,
+    nix_vector_stream,
+    nix_unordered_containers,
+    nix_blaze_builder,
+    nix_byteorder,
+    nix_th_compat,
+    nix_crypton_asn1_types,
+    nix_base16_bytestring,
+    nix_data_default_class,
+    nix_tasty,
+    nix_crypton_pem,
+    nix_ansi_terminal_types,
+    nix_colour,
+    nix_crypton_x509,
   ),
   impure_host_toolchain=True,
   synopsis='http-client backend using the connection package and tls library',

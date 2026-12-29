@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_zint import nix_zint
 from sods_packages.imported.nix_stb import nix_stb
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_zxing_cpp = package(
   name='zxing-cpp',
@@ -21,6 +23,8 @@ nix_zxing_cpp = package(
   inputs=(
     nix_zint,
     nix_stb,
+    nix_cmake,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='C++ port of zxing (a Java barcode image processing library)',

@@ -9,6 +9,9 @@ from sods_packages.imported.nix_libxslt import nix_libxslt
 from sods_packages.imported.nix_libcap import nix_libcap
 from sods_packages.imported.nix_bash_completion import nix_bash_completion
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_bubblewrap = package(
   name='bubblewrap',
@@ -28,6 +31,9 @@ nix_bubblewrap = package(
     nix_libcap,
     nix_bash_completion,
     nix_docbook_xsl_nons,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Unprivileged sandboxing tool',

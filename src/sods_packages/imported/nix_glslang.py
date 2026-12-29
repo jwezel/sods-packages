@@ -8,6 +8,7 @@ from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_glslang = package(
   name='glslang',
@@ -26,6 +27,7 @@ nix_glslang = package(
     nix_gtest,
     nix_spirv_headers,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Khronos reference front-end for GLSL and ESSL',

@@ -10,6 +10,13 @@ from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_poetry_core import nix_poetry_core
 from sods.pkgs import which
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_rich = package(
   name='rich',
@@ -30,6 +37,13 @@ nix_rich = package(
     nix_python3,
     nix_poetry_core,
     which,
+    nix_packaging,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_mdurl,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Render rich text, tables, progress bars, syntax highlighting, markdown and more to the terminal',

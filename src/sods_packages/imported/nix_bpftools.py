@@ -12,6 +12,7 @@ from sods_packages.imported.nix_elfutils import nix_elfutils
 from sods.pkgs import bison
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_bpftools = package(
   name='bpftools',
@@ -34,6 +35,7 @@ nix_bpftools = package(
     bison,
     nix_openssl,
     nix_python3,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Debugging/program analysis tools for the eBPF subsystem',

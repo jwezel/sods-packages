@@ -12,6 +12,15 @@ from sods_packages.imported.nix_random import nix_random
 from sods_packages.imported.nix_xml import nix_xml
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_prettyprinter_compat_ansi_wl_pprint import nix_prettyprinter_compat_ansi_wl_pprint
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_regex_base import nix_regex_base
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_test_framework = package(
   name='test-framework',
@@ -32,6 +41,15 @@ nix_test_framework = package(
     nix_xml,
     nix_QuickCheck,
     nix_HUnit,
+    nix_prettyprinter_ansi_terminal,
+    nix_ghc,
+    nix_prettyprinter_compat_ansi_wl_pprint,
+    nix_splitmix,
+    nix_call_stack,
+    nix_prettyprinter,
+    nix_regex_base,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Framework for running and organising tests, with HUnit and QuickCheck support',

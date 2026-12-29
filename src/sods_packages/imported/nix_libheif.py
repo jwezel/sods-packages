@@ -12,6 +12,15 @@ from sods_packages.imported.nix_libaom import nix_libaom
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libvmaf import nix_libvmaf
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libheif = package(
   name='libheif',
@@ -34,6 +43,15 @@ nix_libheif = package(
     nix_libpng_apng,
     nix_gdk_pixbuf,
     nix_libjpeg_turbo,
+    nix_gettext,
+    nix_lerc,
+    nix_libvmaf,
+    nix_libtiff,
+    nix_cmake,
+    nix_glib,
+    nix_libdeflate,
+    nix_libwebp,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='ISO/IEC 23008-12:2017 HEIF image file format decoder and encoder',

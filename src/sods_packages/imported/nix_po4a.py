@@ -21,6 +21,12 @@ from sods_packages.imported.nix_docbook_xsl_ns import nix_docbook_xsl_ns
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_MIME_Charset import nix_MIME_Charset
+from sods_packages.imported.nix_XS_Parse_Keyword import nix_XS_Parse_Keyword
+from sods_packages.imported.nix_Text_CharWidth import nix_Text_CharWidth
+from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
 
 nix_po4a = package(
   name='po4a',
@@ -50,6 +56,12 @@ nix_po4a = package(
     nix_libxml2,
     nix_Pod_Parser,
     nix_docbook_xsl_nons,
+    nix_libxcrypt,
+    nix_Class_Inspector,
+    nix_MIME_Charset,
+    nix_XS_Parse_Keyword,
+    nix_Text_CharWidth,
+    nix_File_ShareDir,
   ),
   impure_host_toolchain=True,
   synopsis='Tools for helping translation of documentation',

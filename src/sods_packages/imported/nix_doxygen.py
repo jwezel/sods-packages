@@ -10,6 +10,8 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_spdlog import nix_spdlog
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_doxygen = package(
   name='doxygen',
@@ -30,6 +32,8 @@ nix_doxygen = package(
     bison,
     nix_python3,
     nix_spdlog,
+    nix_gnum4,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Source code documentation generator tool',

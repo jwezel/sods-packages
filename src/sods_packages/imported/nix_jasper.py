@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_freeglut import nix_freeglut
 from sods_packages.imported.nix_libheif import nix_libheif
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_jasper = package(
   name='jasper',
@@ -26,6 +27,7 @@ nix_jasper = package(
     nix_freeglut,
     nix_libheif,
     nix_libjpeg_turbo,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Image processing/coding toolkit',

@@ -9,6 +9,12 @@ from sods_packages.imported.nix_cabal_doctest import nix_cabal_doctest
 from sods_packages.imported.nix_entropy import nix_entropy
 from sods_packages.imported.nix_doctest import nix_doctest
 from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_code_page import nix_code_page
+from sods_packages.imported.nix_ghc_paths import nix_ghc_paths
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_syb import nix_syb
 
 nix_pcg_random = package(
   name='pcg-random',
@@ -26,6 +32,12 @@ nix_pcg_random = package(
     nix_entropy,
     nix_doctest,
     nix_random,
+    nix_code_page,
+    nix_ghc_paths,
+    nix_ghc,
+    nix_splitmix,
+    nix_temporary,
+    nix_syb,
   ),
   impure_host_toolchain=True,
   synopsis='Haskell bindings to the PCG random number generator',

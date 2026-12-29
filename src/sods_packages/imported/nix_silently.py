@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_temporary import nix_temporary
 from sods_packages.imported.nix_nanospec import nix_nanospec
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_random import nix_random
 
 nix_silently = package(
   name='silently',
@@ -20,6 +23,9 @@ nix_silently = package(
   inputs=(
     nix_temporary,
     nix_nanospec,
+    nix_ghc,
+    nix_splitmix,
+    nix_random,
   ),
   impure_host_toolchain=True,
   synopsis='Prevent or capture writing to stdout and other handles',

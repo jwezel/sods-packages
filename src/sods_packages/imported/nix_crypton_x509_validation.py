@@ -16,6 +16,24 @@ from sods_packages.imported.nix_crypton_asn1_types import nix_crypton_asn1_types
 from sods_packages.imported.nix_tasty import nix_tasty
 from sods_packages.imported.nix_crypton_pem import nix_crypton_pem
 from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_appar import nix_appar
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_base64 import nix_base64
+from sods_packages.imported.nix_base16 import nix_base16
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_crypton_asn1_parse import nix_crypton_asn1_parse
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_network import nix_network
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_byteorder import nix_byteorder
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_crypton_x509_validation = package(
   name='crypton-x509-validation',
@@ -40,6 +58,24 @@ nix_crypton_x509_validation = package(
     nix_tasty,
     nix_crypton_pem,
     nix_crypton_x509,
+    nix_prettyprinter_ansi_terminal,
+    nix_primitive,
+    nix_appar,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_base64,
+    nix_base16,
+    nix_tagged,
+    nix_text_short,
+    nix_hashable,
+    nix_crypton_asn1_parse,
+    nix_call_stack,
+    nix_optparse_applicative,
+    nix_network,
+    nix_prettyprinter,
+    nix_byteorder,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='X.509 Certificate and CRL validation',

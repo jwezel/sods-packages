@@ -12,6 +12,7 @@ from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_p11_kit = package(
   name='p11-kit',
@@ -37,6 +38,7 @@ nix_p11_kit = package(
     nix_libtasn1,
     nix_libffi,
     nix_docbook_xsl_nons,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Library for loading and sharing PKCS#11 modules',

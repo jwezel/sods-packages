@@ -8,6 +8,7 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Needs import nix_Test_Needs
 from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
 from sods_packages.imported.nix_Test_Warnings import nix_Test_Warnings
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_URI = package(
   name='URI',
@@ -25,6 +26,7 @@ nix_URI = package(
     nix_Test_Needs,
     nix_MIME_Base32,
     nix_Test_Warnings,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Uniform Resource Identifiers (absolute and relative)',

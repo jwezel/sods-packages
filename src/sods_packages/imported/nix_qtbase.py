@@ -45,6 +45,44 @@ from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
 from sods.pkgs import which
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
 
 nix_qtbase = package(
   name='qtbase',
@@ -104,6 +142,44 @@ nix_qtbase = package(
     nix_libxcb_util,
     which,
     nix_libjpeg_turbo,
+    nix_wayland,
+    nix_krb5,
+    nix_libxdamage,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_expat,
+    nix_libice,
+    nix_curl,
+    nix_libsm,
+    nix_publicsuffix_list,
+    nix_pango,
+    nix_brotli,
+    nix_gettext,
+    nix_libxrandr,
+    nix_libxft,
+    nix_lerc,
+    nix_libxcursor,
+    nix_libssh2,
+    nix_gmp_with_cxx,
+    nix_libpsl,
+    nix_graphite2,
+    nix_libxau,
+    nix_nghttp2,
+    nix_fribidi,
+    nix_ngtcp2,
+    nix_libtiff,
+    nix_gsettings_desktop_schemas,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libxfixes,
+    nix_cairo,
+    nix_nghttp3,
+    nix_libdeflate,
+    nix_wayland_protocols,
+    nix_gdk_pixbuf,
+    nix_libwebp,
+    nix_libffi,
+    nix_libxinerama,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform application framework for C++',

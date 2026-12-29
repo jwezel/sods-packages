@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_B_COW import nix_B_COW
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Clone = package(
   name='Clone',
@@ -21,6 +22,7 @@ nix_Clone = package(
   inputs=(
     nix_perl,
     nix_B_COW,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Recursively copy Perl datatypes',
