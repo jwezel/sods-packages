@@ -3899,6 +3899,7 @@ from sods_packages.imported.nix_admin_fe import nix_admin_fe
 from sods_packages.imported.nix_adminer import nix_adminer
 from sods_packages.imported.nix_adminneo import nix_adminneo
 from sods_packages.imported.nix_adms import nix_adms
+from sods_packages.imported.nix_adms_2_3_7 import nix_adms_2_3_7
 from sods_packages.imported.nix_adno import nix_adno
 from sods_packages.imported.nix_adns import nix_adns
 from sods_packages.imported.nix_adolc import nix_adolc
@@ -16275,6 +16276,7 @@ from sods_packages.imported.nix_libqmi_1_38_0 import nix_libqmi_1_38_0
 from sods_packages.imported.nix_libqrtr_glib import nix_libqrtr_glib
 from sods_packages.imported.nix_libqrtr_glib_1_4_0 import nix_libqrtr_glib_1_4_0
 from sods_packages.imported.nix_libqtpas import nix_libqtpas
+from sods_packages.imported.nix_libquotient import nix_libquotient
 from sods_packages.imported.nix_libqxp import nix_libqxp
 from sods_packages.imported.nix_libr3 import nix_libr3
 from sods_packages.imported.nix_librandombytes import nix_librandombytes
@@ -23114,10 +23116,30 @@ from sods_packages.imported.nix_quark import nix_quark
 from sods_packages.imported.nix_quark_engine import nix_quark_engine
 from sods_packages.imported.nix_quark_goldleaf import nix_quark_goldleaf
 from sods_packages.imported.nix_quarkdown import nix_quarkdown
+from sods_packages.imported.nix_quarkus_cli import nix_quarkus_cli
 from sods_packages.imported.nix_quart import nix_quart
+from sods_packages.imported.nix_quarto import nix_quarto
+from sods_packages.imported.nix_quartus_prime_lite_unwrapped import nix_quartus_prime_lite_unwrapped
+from sods_packages.imported.nix_quartus_prime_pro_unwrapped import nix_quartus_prime_pro_unwrapped
+from sods_packages.imported.nix_quartus_prime_standard_unwrapped import nix_quartus_prime_standard_unwrapped
+from sods_packages.imported.nix_quassel import nix_quassel
+from sods_packages.imported.nix_quassel_client import nix_quassel_client
+from sods_packages.imported.nix_quassel_daemon import nix_quassel_daemon
+from sods_packages.imported.nix_quast import nix_quast
+from sods_packages.imported.nix_quaternion import nix_quaternion
+from sods_packages.imported.nix_quattrocento import nix_quattrocento
+from sods_packages.imported.nix_quattrocento_sans import nix_quattrocento_sans
 from sods_packages.imported.nix_quazip import nix_quazip
+from sods_packages.imported.nix_quba import nix_quba
+from sods_packages.imported.nix_qucs_s import nix_qucs_s
+from sods_packages.imported.nix_qucsator_rf import nix_qucsator_rf
 from sods_packages.imported.nix_quesoglc import nix_quesoglc
+from sods_packages.imported.nix_questdb import nix_questdb
 from sods_packages.imported.nix_questionary import nix_questionary
+from sods_packages.imported.nix_qui import nix_qui
+from sods_packages.imported.nix_quich import nix_quich
+from sods_packages.imported.nix_quick_lint_js import nix_quick_lint_js
+from sods_packages.imported.nix_quick_lookup import nix_quick_lookup
 from sods_packages.imported.nix_quick_sasl import nix_quick_sasl
 from sods_packages.imported.nix_quickcheck_assertions import nix_quickcheck_assertions
 from sods_packages.imported.nix_quickcheck_classes import nix_quickcheck_classes
@@ -24362,6 +24384,7 @@ from sods_packages.imported.nix_unordered_containers import nix_unordered_contai
 from sods_packages.imported.nix_unordered_dense import nix_unordered_dense
 from sods_packages.imported.nix_unpaddedbase64 import nix_unpaddedbase64
 from sods_packages.imported.nix_unshield import nix_unshield
+from sods_packages.imported.nix_unstick import nix_unstick
 from sods_packages.imported.nix_unstrctrd import nix_unstrctrd
 from sods_packages.imported.nix_untangle import nix_untangle
 from sods_packages.imported.nix_unzip import nix_unzip
@@ -28787,6 +28810,7 @@ PACKAGES: Map[str, Package] = Map([
   ('adminer', nix_adminer),
   ('adminneo', nix_adminneo),
   ('adms', nix_adms),
+  ('adms-2.3.7', nix_adms_2_3_7),
   ('adno', nix_adno),
   ('adns', nix_adns),
   ('adolc', nix_adolc),
@@ -41163,6 +41187,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libqrtr-glib', nix_libqrtr_glib),
   ('libqrtr-glib-1.4.0', nix_libqrtr_glib_1_4_0),
   ('libqtpas', nix_libqtpas),
+  ('libquotient', nix_libquotient),
   ('libqxp', nix_libqxp),
   ('libr3', nix_libr3),
   ('librandombytes', nix_librandombytes),
@@ -48002,10 +48027,30 @@ PACKAGES: Map[str, Package] = Map([
   ('quark-engine', nix_quark_engine),
   ('quark-goldleaf', nix_quark_goldleaf),
   ('quarkdown', nix_quarkdown),
+  ('quarkus-cli', nix_quarkus_cli),
   ('quart', nix_quart),
+  ('quarto', nix_quarto),
+  ('quartus-prime-lite-unwrapped', nix_quartus_prime_lite_unwrapped),
+  ('quartus-prime-pro-unwrapped', nix_quartus_prime_pro_unwrapped),
+  ('quartus-prime-standard-unwrapped', nix_quartus_prime_standard_unwrapped),
+  ('quassel', nix_quassel),
+  ('quassel-client', nix_quassel_client),
+  ('quassel-daemon', nix_quassel_daemon),
+  ('quast', nix_quast),
+  ('quaternion', nix_quaternion),
+  ('quattrocento', nix_quattrocento),
+  ('quattrocento-sans', nix_quattrocento_sans),
   ('quazip', nix_quazip),
+  ('quba', nix_quba),
+  ('qucs-s', nix_qucs_s),
+  ('qucsator-rf', nix_qucsator_rf),
   ('quesoglc', nix_quesoglc),
+  ('questdb', nix_questdb),
   ('questionary', nix_questionary),
+  ('qui', nix_qui),
+  ('quich', nix_quich),
+  ('quick-lint-js', nix_quick_lint_js),
+  ('quick-lookup', nix_quick_lookup),
   ('quick-sasl', nix_quick_sasl),
   ('quickcheck-assertions', nix_quickcheck_assertions),
   ('quickcheck-classes', nix_quickcheck_classes),
@@ -49250,6 +49295,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unordered_dense', nix_unordered_dense),
   ('unpaddedbase64', nix_unpaddedbase64),
   ('unshield', nix_unshield),
+  ('unstick', nix_unstick),
   ('unstrctrd', nix_unstrctrd),
   ('untangle', nix_untangle),
   ('unzip', nix_unzip),
