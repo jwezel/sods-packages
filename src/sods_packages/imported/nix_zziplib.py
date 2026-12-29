@@ -10,6 +10,7 @@ from sods_packages.imported.nix_xmlto import nix_xmlto
 from sods_packages.imported.nix_zip import nix_zip
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_zziplib = package(
   name='zziplib',
@@ -29,6 +30,7 @@ nix_zziplib = package(
     nix_zip,
     nix_cmake,
     nix_python3,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Library to extract data from files archived in a zip file',

@@ -11,6 +11,17 @@ from sods_packages.imported.nix_tasty_hunit import nix_tasty_hunit
 from sods_packages.imported.nix_extra import nix_extra
 from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
 from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_syb import nix_syb
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_clock import nix_clock
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_ghc_lib_parser_ex = package(
   name='ghc-lib-parser-ex',
@@ -30,6 +41,17 @@ nix_ghc_lib_parser_ex = package(
     nix_extra,
     nix_optparse_applicative,
     nix_tasty,
+    nix_prettyprinter_ansi_terminal,
+    nix_ansi_terminal,
+    nix_tagged,
+    nix_hashable,
+    nix_call_stack,
+    nix_syb,
+    nix_prettyprinter,
+    nix_unordered_containers,
+    nix_clock,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Programming with GHC parse trees',

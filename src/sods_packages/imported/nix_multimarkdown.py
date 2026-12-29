@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_multimarkdown = package(
   name='multimarkdown',
@@ -19,6 +21,8 @@ nix_multimarkdown = package(
   build_system=cmake_build_system,
   inputs=(
     nix_perl,
+    nix_libxcrypt,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Derivative of Markdown that adds new syntax features',

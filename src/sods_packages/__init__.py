@@ -5637,6 +5637,7 @@ from sods_packages.imported.nix_ascii_draw import nix_ascii_draw
 from sods_packages.imported.nix_ascii_image_converter import nix_ascii_image_converter
 from sods_packages.imported.nix_asciicam import nix_asciicam
 from sods_packages.imported.nix_asciidoc import nix_asciidoc
+from sods_packages.imported.nix_asciidoc_0_1_0_5 import nix_asciidoc_0_1_0_5
 from sods_packages.imported.nix_asciidoc_full import nix_asciidoc_full
 from sods_packages.imported.nix_asciidoc_full_with_plugins import nix_asciidoc_full_with_plugins
 from sods_packages.imported.nix_asciidoctor import nix_asciidoctor
@@ -19890,6 +19891,7 @@ from sods_packages.imported.nix_mydumper import nix_mydumper
 from sods_packages.imported.nix_myfitnesspal import nix_myfitnesspal
 from sods_packages.imported.nix_mygpoclient import nix_mygpoclient
 from sods_packages.imported.nix_mygui import nix_mygui
+from sods_packages.imported.nix_mygui_0_unstable_2024_02_01 import nix_mygui_0_unstable_2024_02_01
 from sods_packages.imported.nix_myjwt import nix_myjwt
 from sods_packages.imported.nix_myks import nix_myks
 from sods_packages.imported.nix_mylvmbackup import nix_mylvmbackup
@@ -22061,6 +22063,7 @@ from sods_packages.imported.nix_parsers import nix_parsers
 from sods_packages.imported.nix_parsexp import nix_parsexp
 from sods_packages.imported.nix_parsexp_0_16_0 import nix_parsexp_0_16_0
 from sods_packages.imported.nix_parsify import nix_parsify
+from sods_packages.imported.nix_parsimonious import nix_parsimonious
 from sods_packages.imported.nix_parso import nix_parso
 from sods_packages.imported.nix_parson import nix_parson
 from sods_packages.imported.nix_parsy import nix_parsy
@@ -26605,6 +26608,7 @@ from sods_packages.imported.nix_sniffnet import nix_sniffnet
 from sods_packages.imported.nix_sniglet import nix_sniglet
 from sods_packages.imported.nix_snip import nix_snip
 from sods_packages.imported.nix_snipaste import nix_snipaste
+from sods_packages.imported.nix_snipcheck import nix_snipcheck
 from sods_packages.imported.nix_snipe_it import nix_snipe_it
 from sods_packages.imported.nix_snipes import nix_snipes
 from sods_packages.imported.nix_snippetexpander import nix_snippetexpander
@@ -27425,6 +27429,29 @@ from sods_packages.imported.nix_stump import nix_stump
 from sods_packages.imported.nix_stumpish import nix_stumpish
 from sods_packages.imported.nix_stumpwm import nix_stumpwm
 from sods_packages.imported.nix_stun import nix_stun
+from sods_packages.imported.nix_stunnel import nix_stunnel
+from sods_packages.imported.nix_stunner import nix_stunner
+from sods_packages.imported.nix_stuntman import nix_stuntman
+from sods_packages.imported.nix_stuntrally import nix_stuntrally
+from sods_packages.imported.nix_stupidterm import nix_stupidterm
+from sods_packages.imported.nix_sturmflut import nix_sturmflut
+from sods_packages.imported.nix_stutter import nix_stutter
+from sods_packages.imported.nix_stw import nix_stw
+from sods_packages.imported.nix_stxxl import nix_stxxl
+from sods_packages.imported.nix_stylance_cli import nix_stylance_cli
+from sods_packages.imported.nix_style50 import nix_style50
+from sods_packages.imported.nix_stylelint import nix_stylelint
+from sods_packages.imported.nix_stylelint_lsp import nix_stylelint_lsp
+from sods_packages.imported.nix_stylish import nix_stylish
+from sods_packages.imported.nix_stylish_cabal import nix_stylish_cabal
+from sods_packages.imported.nix_stylish_haskell import nix_stylish_haskell
+from sods_packages.imported.nix_stylua import nix_stylua
+from sods_packages.imported.nix_styluslabs_write import nix_styluslabs_write
+from sods_packages.imported.nix_styluslabs_write_bin import nix_styluslabs_write_bin
+from sods_packages.imported.nix_styx import nix_styx
+from sods_packages.imported.nix_styx_cli import nix_styx_cli
+from sods_packages.imported.nix_su_exec import nix_su_exec
+from sods_packages.imported.nix_sub_batch import nix_sub_batch
 from sods_packages.imported.nix_subprocess_tee import nix_subprocess_tee
 from sods_packages.imported.nix_subunit import nix_subunit
 from sods_packages.imported.nix_sudachidict_core import nix_sudachidict_core
@@ -27528,6 +27555,7 @@ from sods_packages.imported.nix_tar_conduit import nix_tar_conduit
 from sods_packages.imported.nix_tar_unix import nix_tar_unix
 from sods_packages.imported.nix_taskflow import nix_taskflow
 from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_tasty_ant_xml import nix_tasty_ant_xml
 from sods_packages.imported.nix_tasty_discover import nix_tasty_discover
 from sods_packages.imported.nix_tasty_expected_failure import nix_tasty_expected_failure
 from sods_packages.imported.nix_tasty_golden import nix_tasty_golden
@@ -34116,6 +34144,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ascii-image-converter', nix_ascii_image_converter),
   ('asciicam', nix_asciicam),
   ('asciidoc', nix_asciidoc),
+  ('asciidoc-0.1.0.5', nix_asciidoc_0_1_0_5),
   ('asciidoc-full', nix_asciidoc_full),
   ('asciidoc-full-with-plugins', nix_asciidoc_full_with_plugins),
   ('asciidoctor', nix_asciidoctor),
@@ -48369,6 +48398,7 @@ PACKAGES: Map[str, Package] = Map([
   ('myfitnesspal', nix_myfitnesspal),
   ('mygpoclient', nix_mygpoclient),
   ('mygui', nix_mygui),
+  ('mygui-0-unstable-2024-02-01', nix_mygui_0_unstable_2024_02_01),
   ('myjwt', nix_myjwt),
   ('myks', nix_myks),
   ('mylvmbackup', nix_mylvmbackup),
@@ -50540,6 +50570,7 @@ PACKAGES: Map[str, Package] = Map([
   ('parsexp', nix_parsexp),
   ('parsexp-0.16.0', nix_parsexp_0_16_0),
   ('parsify', nix_parsify),
+  ('parsimonious', nix_parsimonious),
   ('parso', nix_parso),
   ('parson', nix_parson),
   ('parsy', nix_parsy),
@@ -55084,6 +55115,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sniglet', nix_sniglet),
   ('snip', nix_snip),
   ('snipaste', nix_snipaste),
+  ('snipcheck', nix_snipcheck),
   ('snipe-it', nix_snipe_it),
   ('snipes', nix_snipes),
   ('snippetexpander', nix_snippetexpander),
@@ -55904,6 +55936,29 @@ PACKAGES: Map[str, Package] = Map([
   ('stumpish', nix_stumpish),
   ('stumpwm', nix_stumpwm),
   ('stun', nix_stun),
+  ('stunnel', nix_stunnel),
+  ('stunner', nix_stunner),
+  ('stuntman', nix_stuntman),
+  ('stuntrally', nix_stuntrally),
+  ('stupidterm', nix_stupidterm),
+  ('sturmflut', nix_sturmflut),
+  ('stutter', nix_stutter),
+  ('stw', nix_stw),
+  ('stxxl', nix_stxxl),
+  ('stylance-cli', nix_stylance_cli),
+  ('style50', nix_style50),
+  ('stylelint', nix_stylelint),
+  ('stylelint-lsp', nix_stylelint_lsp),
+  ('stylish', nix_stylish),
+  ('stylish-cabal', nix_stylish_cabal),
+  ('stylish-haskell', nix_stylish_haskell),
+  ('stylua', nix_stylua),
+  ('styluslabs-write', nix_styluslabs_write),
+  ('styluslabs-write-bin', nix_styluslabs_write_bin),
+  ('styx', nix_styx),
+  ('styx-cli', nix_styx_cli),
+  ('su-exec', nix_su_exec),
+  ('sub-batch', nix_sub_batch),
   ('subprocess-tee', nix_subprocess_tee),
   ('subunit', nix_subunit),
   ('sudachidict-core', nix_sudachidict_core),
@@ -56007,6 +56062,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tar-unix', nix_tar_unix),
   ('taskflow', nix_taskflow),
   ('tasty', nix_tasty),
+  ('tasty-ant-xml', nix_tasty_ant_xml),
   ('tasty-discover', nix_tasty_discover),
   ('tasty-expected-failure', nix_tasty_expected_failure),
   ('tasty-golden', nix_tasty_golden),

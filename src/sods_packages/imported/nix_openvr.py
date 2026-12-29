@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_jsoncpp import nix_jsoncpp
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_openvr = package(
   name='openvr',
@@ -21,6 +22,7 @@ nix_openvr = package(
   inputs=(
     nix_libglvnd,
     nix_jsoncpp,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='API and runtime that allows access to VR hardware from multiple vendors without requiring that applications have specific knowledge of the hardware they are targeting',

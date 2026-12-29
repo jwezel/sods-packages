@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_alex import nix_alex
 from sods_packages.imported.nix_happy import nix_happy
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_ghc_lib_parser = package(
   name='ghc-lib-parser',
@@ -20,6 +21,7 @@ nix_ghc_lib_parser = package(
   inputs=(
     nix_alex,
     nix_happy,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='The GHC API, decoupled from GHC versions',

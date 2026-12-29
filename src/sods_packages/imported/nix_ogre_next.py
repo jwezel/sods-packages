@@ -17,6 +17,15 @@ from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_tinyxml import nix_tinyxml
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
 from sods_packages.imported.nix_openvr import nix_openvr
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libxmu import nix_libxmu
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_ogre_next = package(
   name='ogre-next',
@@ -43,6 +52,15 @@ nix_ogre_next = package(
     nix_tinyxml,
     nix_sdl2_compat,
     nix_openvr,
+    nix_libice,
+    nix_libsm,
+    nix_brotli,
+    nix_libxrender,
+    nix_cmake,
+    nix_libxmu,
+    nix_xorgproto,
+    nix_libpng_apng,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='3D Object-Oriented Graphics Rendering Engine',

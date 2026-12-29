@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_freeglut import nix_freeglut
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_bullet = package(
   name='bullet',
@@ -23,6 +24,7 @@ nix_bullet = package(
     nix_libglvnd,
     nix_glu,
     nix_freeglut,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Professional free 3D Game Multiphysics Library',

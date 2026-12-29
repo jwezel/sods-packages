@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_ois = package(
   name='ois',
@@ -19,6 +21,8 @@ nix_ois = package(
   build_system=cmake_build_system,
   inputs=(
     nix_libx11,
+    nix_cmake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Object-oriented C++ input system',
