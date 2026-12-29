@@ -11,6 +11,7 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_angstrom import nix_angstrom
 from sods_packages.imported.nix_timedesc_tzdb import nix_timedesc_tzdb
+from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
 
 nix_timedesc = package(
   name='timedesc',
@@ -31,6 +32,7 @@ nix_timedesc = package(
     nix_ocaml5_5_2_findlib,
     nix_angstrom,
     nix_timedesc_tzdb,
+    nix_bigstringaf,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml date time handling library',

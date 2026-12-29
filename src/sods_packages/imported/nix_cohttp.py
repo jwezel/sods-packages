@@ -18,6 +18,34 @@ from sods_packages.imported.nix_logs import nix_logs
 from sods_packages.imported.nix_ppx_sexp_conv import nix_ppx_sexp_conv
 from sods_packages.imported.nix_re import nix_re
 from sods_packages.imported.nix_base64 import nix_base64
+from sods_packages.imported.nix_ppx_here import nix_ppx_here
+from sods_packages.imported.nix_ppx_hash import nix_ppx_hash
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_uri import nix_uri
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_ppx_cold import nix_ppx_cold
+from sods_packages.imported.nix_cmdliner import nix_cmdliner
+from sods_packages.imported.nix_ppx_inline_test import nix_ppx_inline_test
+from sods_packages.imported.nix_ppx_base import nix_ppx_base
+from sods_packages.imported.nix_ppxlib import nix_ppxlib
+from sods_packages.imported.nix_time_now import nix_time_now
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_ppx_globalize import nix_ppx_globalize
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_domain_name import nix_domain_name
+from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
+from sods_packages.imported.nix_ppx_compare import nix_ppx_compare
+from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_angstrom import nix_angstrom
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_ppx_enumerate import nix_ppx_enumerate
+from sods_packages.imported.nix_jane_street_headers import nix_jane_street_headers
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
+from sods_packages.imported.nix_macaddr import nix_macaddr
 
 nix_cohttp = package(
   name='cohttp',
@@ -44,6 +72,34 @@ nix_cohttp = package(
     nix_ppx_sexp_conv,
     nix_re,
     nix_base64,
+    nix_ppx_here,
+    nix_ppx_hash,
+    nix_ocaml5_5_2_uchar,
+    nix_uri,
+    nix_ocaml_compiler_libs,
+    nix_ppx_cold,
+    nix_cmdliner,
+    nix_ppx_inline_test,
+    nix_ppx_base,
+    nix_ppxlib,
+    nix_time_now,
+    nix_stdio,
+    nix_sexplib0,
+    nix_uutf,
+    nix_ppx_globalize,
+    nix_base,
+    nix_domain_name,
+    nix_bigstringaf,
+    nix_stdlib_shims,
+    nix_ocaml5_5_2_astring,
+    nix_ppx_compare,
+    nix_ppxlib_jane,
+    nix_angstrom,
+    nix_ppx_derivers,
+    nix_ppx_enumerate,
+    nix_jane_street_headers,
+    nix_ocaml_intrinsics_kernel,
+    nix_macaddr,
   ),
   impure_host_toolchain=True,
   synopsis='HTTP(S) library for Lwt, Async and Mirage',

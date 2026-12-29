@@ -9,6 +9,9 @@ from sods_packages.imported.nix_lwt import nix_lwt
 from sods_packages.imported.nix_ssl import nix_ssl
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_libev import nix_libev
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
 
 nix_lwt_ssl = package(
   name='lwt_ssl',
@@ -27,6 +30,9 @@ nix_lwt_ssl = package(
     nix_ssl,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_libev,
+    nix_openssl,
+    nix_ocplib_endian,
   ),
   impure_host_toolchain=True,
   synopsis='OpenSSL binding with concurrent I/O',

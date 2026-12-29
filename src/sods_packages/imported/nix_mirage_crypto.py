@@ -11,6 +11,8 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ohex import nix_ohex
 from sods_packages.imported.nix_eqaf import nix_eqaf
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_mirage_crypto = package(
   name='mirage-crypto',
@@ -30,6 +32,8 @@ nix_mirage_crypto = package(
     nix_ocaml5_5_2_findlib,
     nix_ohex,
     nix_eqaf,
+    nix_stdlib_shims,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='Simple symmetric cryptography for the modern age',

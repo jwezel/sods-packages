@@ -14,6 +14,11 @@ from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
 from sods_packages.imported.nix_ohex import nix_ohex
 from sods_packages.imported.nix_randomconv import nix_randomconv
 from sods_packages.imported.nix_mirage_crypto_rng import nix_mirage_crypto_rng
+from sods_packages.imported.nix_duration import nix_duration
+from sods_packages.imported.nix_digestif import nix_digestif
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_logs import nix_logs
+from sods_packages.imported.nix_eqaf import nix_eqaf
 
 nix_mirage_crypto_pk = package(
   name='mirage-crypto-pk',
@@ -36,6 +41,11 @@ nix_mirage_crypto_pk = package(
     nix_ohex,
     nix_randomconv,
     nix_mirage_crypto_rng,
+    nix_duration,
+    nix_digestif,
+    nix_stdlib_shims,
+    nix_logs,
+    nix_eqaf,
   ),
   impure_host_toolchain=True,
   synopsis='Simple public-key cryptography for the modern age',

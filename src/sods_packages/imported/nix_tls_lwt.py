@@ -10,6 +10,33 @@ from sods_packages.imported.nix_mirage_crypto_rng import nix_mirage_crypto_rng
 from sods_packages.imported.nix_ocaml_4_14_5 import nix_ocaml_4_14_5
 from sods_packages.imported.nix_tls_2_1_5 import nix_tls_2_1_5
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_mirage_crypto import nix_mirage_crypto
+from sods_packages.imported.nix_tls import nix_tls
+from sods_packages.imported.nix_kdf import nix_kdf
+from sods_packages.imported.nix_duration import nix_duration
+from sods_packages.imported.nix_ocaml5_5_2_ptime import nix_ocaml5_5_2_ptime
+from sods_packages.imported.nix_x509 import nix_x509
+from sods_packages.imported.nix_lwt import nix_lwt
+from sods_packages.imported.nix_ipaddr import nix_ipaddr
+from sods_packages.imported.nix_asn1_combinators import nix_asn1_combinators
+from sods_packages.imported.nix_mirage_crypto_pk import nix_mirage_crypto_pk
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_ocaml import nix_ocaml
+from sods_packages.imported.nix_domain_name import nix_domain_name
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_digestif import nix_digestif
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
+from sods_packages.imported.nix_libev import nix_libev
+from sods_packages.imported.nix_logs import nix_logs
+from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
+from sods_packages.imported.nix_ohex import nix_ohex
+from sods_packages.imported.nix_mirage_crypto_ec import nix_mirage_crypto_ec
+from sods_packages.imported.nix_eqaf import nix_eqaf
+from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
+from sods_packages.imported.nix_macaddr import nix_macaddr
+from sods_packages.imported.nix_base64 import nix_base64
+from sods_packages.imported.nix_gmap import nix_gmap
 
 nix_tls_lwt = package(
   name='tls-lwt',
@@ -28,6 +55,33 @@ nix_tls_lwt = package(
     nix_ocaml_4_14_5,
     nix_tls_2_1_5,
     nix_ocaml4_14_5_findlib,
+    nix_mirage_crypto,
+    nix_tls,
+    nix_kdf,
+    nix_duration,
+    nix_ocaml5_5_2_ptime,
+    nix_x509,
+    nix_lwt,
+    nix_ipaddr,
+    nix_asn1_combinators,
+    nix_mirage_crypto_pk,
+    nix_gmp_with_cxx,
+    nix_ocaml,
+    nix_domain_name,
+    nix_ocaml5_5_2_findlib,
+    nix_digestif,
+    nix_stdlib_shims,
+    nix_ocaml5_5_2_fmt,
+    nix_libev,
+    nix_logs,
+    nix_ocaml5_5_2_zarith,
+    nix_ohex,
+    nix_mirage_crypto_ec,
+    nix_eqaf,
+    nix_ocplib_endian,
+    nix_macaddr,
+    nix_base64,
+    nix_gmap,
   ),
   impure_host_toolchain=True,
   synopsis='TLS in pure OCaml',

@@ -15,6 +15,9 @@ from sods_packages.imported.nix_digestif import nix_digestif
 from sods_packages.imported.nix_logs import nix_logs
 from sods_packages.imported.nix_ohex import nix_ohex
 from sods_packages.imported.nix_randomconv import nix_randomconv
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_eqaf import nix_eqaf
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_mirage_crypto_rng = package(
   name='mirage-crypto-rng',
@@ -38,6 +41,9 @@ nix_mirage_crypto_rng = package(
     nix_logs,
     nix_ohex,
     nix_randomconv,
+    nix_stdlib_shims,
+    nix_eqaf,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='Cryptographically secure PRNG',

@@ -9,6 +9,9 @@ from sods_packages.imported.nix_ipaddr import nix_ipaddr
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_cstruct import nix_cstruct
+from sods_packages.imported.nix_domain_name import nix_domain_name
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_macaddr import nix_macaddr
 
 nix_ipaddr_cstruct = package(
   name='ipaddr-cstruct',
@@ -26,6 +29,9 @@ nix_ipaddr_cstruct = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_cstruct,
+    nix_domain_name,
+    nix_stdlib_shims,
+    nix_macaddr,
   ),
   impure_host_toolchain=True,
   synopsis='Library for manipulation of IP address representations using Cstructs',

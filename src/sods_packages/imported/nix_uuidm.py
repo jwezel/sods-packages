@@ -9,6 +9,10 @@ from sods_packages.imported.nix_cmdliner import nix_cmdliner
 from sods_packages.imported.nix_ocaml_4_14_5 import nix_ocaml_4_14_5
 from sods_packages.imported.nix_ocaml4_14_5_ocamlbuild import nix_ocaml4_14_5_ocamlbuild
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_ocaml5_5_2_ocamlbuild import nix_ocaml5_5_2_ocamlbuild
+from sods_packages.imported.nix_ocaml import nix_ocaml
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_ocaml5_5_2_topkg import nix_ocaml5_5_2_topkg
 
 nix_uuidm = package(
   name='uuidm',
@@ -26,6 +30,10 @@ nix_uuidm = package(
     nix_ocaml_4_14_5,
     nix_ocaml4_14_5_ocamlbuild,
     nix_ocaml4_14_5_findlib,
+    nix_ocaml5_5_2_ocamlbuild,
+    nix_ocaml,
+    nix_ocaml5_5_2_findlib,
+    nix_ocaml5_5_2_topkg,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml module implementing 128 bits universally unique identifiers version 3, 5 (name based with MD5, SHA-1 hashing) and 4 (random based) according to RFC 4122',

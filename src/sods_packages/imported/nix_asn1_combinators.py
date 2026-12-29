@@ -10,6 +10,13 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ohex import nix_ohex
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_cmdliner import nix_cmdliner
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
+from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
+from sods_packages.imported.nix_re import nix_re
 
 nix_asn1_combinators = package(
   name='asn1-combinators',
@@ -28,6 +35,13 @@ nix_asn1_combinators = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_ohex,
+    nix_ocaml5_5_2_uchar,
+    nix_cmdliner,
+    nix_uutf,
+    nix_stdlib_shims,
+    nix_ocaml5_5_2_fmt,
+    nix_ocaml5_5_2_astring,
+    nix_re,
   ),
   impure_host_toolchain=True,
   synopsis='Combinators for expressing ASN.1 grammars in OCaml',

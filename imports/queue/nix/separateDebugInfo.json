@@ -1,0 +1,51 @@
+{
+  "attr": "separateDebugInfo",
+  "error": "separate-debug-info-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "separate-debug-info-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/ddlsl3iz93vm5hhq4r6n7mzmj64rhim5-separate-debug-info-hook.drv": {
+        "attr": "separate-debug-info-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/ddlsl3iz93vm5hhq4r6n7mzmj64rhim5-separate-debug-info-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "separate-debug-info-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "separate-debug-info-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/ddlsl3iz93vm5hhq4r6n7mzmj64rhim5-separate-debug-info-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "separate-debug-info-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "separate-debug-info-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

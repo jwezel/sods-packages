@@ -7,6 +7,15 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_cryptography import nix_cryptography
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_noiseprotocol = package(
   name='noiseprotocol',
@@ -24,6 +33,15 @@ nix_noiseprotocol = package(
     nix_cryptography,
     nix_setuptools,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_cffi,
+    nix_pytest,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Noise Protocol Framework',

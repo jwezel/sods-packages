@@ -9,6 +9,7 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods.pkgs import sqlite
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_sqlite3 = package(
   name='sqlite3',
@@ -27,6 +28,7 @@ nix_sqlite3 = package(
     sqlite,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml bindings to the SQLite 3 database access library',

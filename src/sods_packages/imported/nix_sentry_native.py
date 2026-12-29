@@ -6,6 +6,16 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_curl import nix_curl
 from sods_packages.imported.nix_breakpad import nix_breakpad
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_sentry_native = package(
   name='sentry-native',
@@ -21,6 +31,16 @@ nix_sentry_native = package(
   inputs=(
     nix_curl,
     nix_breakpad,
+    nix_krb5,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_cmake,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis='Sentry SDK for C, C++ and native applications',

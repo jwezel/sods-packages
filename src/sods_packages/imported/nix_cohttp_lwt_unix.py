@@ -15,6 +15,56 @@ from sods_packages.imported.nix_logs import nix_logs
 from sods_packages.imported.nix_ppx_sexp_conv import nix_ppx_sexp_conv
 from sods_packages.imported.nix_conduit_lwt_unix import nix_conduit_lwt_unix
 from sods_packages.imported.nix_cohttp_lwt import nix_cohttp_lwt
+from sods_packages.imported.nix_uri_sexp import nix_uri_sexp
+from sods_packages.imported.nix_mirage_crypto import nix_mirage_crypto
+from sods_packages.imported.nix_stringext import nix_stringext
+from sods_packages.imported.nix_kdf import nix_kdf
+from sods_packages.imported.nix_uri import nix_uri
+from sods_packages.imported.nix_lwt_ssl import nix_lwt_ssl
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_duration import nix_duration
+from sods_packages.imported.nix_ocaml5_5_2_ptime import nix_ocaml5_5_2_ptime
+from sods_packages.imported.nix_x509 import nix_x509
+from sods_packages.imported.nix_lwt import nix_lwt
+from sods_packages.imported.nix_ipaddr import nix_ipaddr
+from sods_packages.imported.nix_ocaml5_5_2_bos import nix_ocaml5_5_2_bos
+from sods_packages.imported.nix_ppxlib import nix_ppxlib
+from sods_packages.imported.nix_result import nix_result
+from sods_packages.imported.nix_ssl import nix_ssl
+from sods_packages.imported.nix_ocaml5_5_2_fpath import nix_ocaml5_5_2_fpath
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_asn1_combinators import nix_asn1_combinators
+from sods_packages.imported.nix_mirage_crypto_pk import nix_mirage_crypto_pk
+from sods_packages.imported.nix_ca_certs import nix_ca_certs
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_ocaml5_5_2_rresult import nix_ocaml5_5_2_rresult
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_domain_name import nix_domain_name
+from sods_packages.imported.nix_http import nix_http
+from sods_packages.imported.nix_conduit import nix_conduit
+from sods_packages.imported.nix_digestif import nix_digestif
+from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
+from sods_packages.imported.nix_ipaddr_sexp import nix_ipaddr_sexp
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
+from sods_packages.imported.nix_libev import nix_libev
+from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
+from sods_packages.imported.nix_ohex import nix_ohex
+from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_angstrom import nix_angstrom
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_mirage_crypto_ec import nix_mirage_crypto_ec
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_mirage_crypto_rng import nix_mirage_crypto_rng
+from sods_packages.imported.nix_eqaf import nix_eqaf
+from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
+from sods_packages.imported.nix_macaddr import nix_macaddr
+from sods_packages.imported.nix_cohttp import nix_cohttp
+from sods_packages.imported.nix_base64 import nix_base64
+from sods_packages.imported.nix_gmap import nix_gmap
 
 nix_cohttp_lwt_unix = package(
   name='cohttp-lwt-unix',
@@ -39,6 +89,56 @@ nix_cohttp_lwt_unix = package(
     nix_ppx_sexp_conv,
     nix_conduit_lwt_unix,
     nix_cohttp_lwt,
+    nix_uri_sexp,
+    nix_mirage_crypto,
+    nix_stringext,
+    nix_kdf,
+    nix_uri,
+    nix_lwt_ssl,
+    nix_ocaml_compiler_libs,
+    nix_duration,
+    nix_ocaml5_5_2_ptime,
+    nix_x509,
+    nix_lwt,
+    nix_ipaddr,
+    nix_ocaml5_5_2_bos,
+    nix_ppxlib,
+    nix_result,
+    nix_ssl,
+    nix_ocaml5_5_2_fpath,
+    nix_stdio,
+    nix_sexplib0,
+    nix_asn1_combinators,
+    nix_mirage_crypto_pk,
+    nix_ca_certs,
+    nix_gmp_with_cxx,
+    nix_ocaml5_5_2_rresult,
+    nix_base,
+    nix_domain_name,
+    nix_http,
+    nix_conduit,
+    nix_digestif,
+    nix_bigstringaf,
+    nix_ipaddr_sexp,
+    nix_stdlib_shims,
+    nix_ocaml5_5_2_astring,
+    nix_libev,
+    nix_ocaml5_5_2_zarith,
+    nix_ohex,
+    nix_ppxlib_jane,
+    nix_angstrom,
+    nix_openssl,
+    nix_re,
+    nix_mirage_crypto_ec,
+    nix_ppx_derivers,
+    nix_mirage_crypto_rng,
+    nix_eqaf,
+    nix_ocplib_endian,
+    nix_ocaml_intrinsics_kernel,
+    nix_macaddr,
+    nix_cohttp,
+    nix_base64,
+    nix_gmap,
   ),
   impure_host_toolchain=True,
   synopsis='CoHTTP implementation for Unix and Windows using Lwt',

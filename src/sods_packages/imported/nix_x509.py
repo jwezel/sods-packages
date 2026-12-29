@@ -20,6 +20,20 @@ from sods_packages.imported.nix_ohex import nix_ohex
 from sods_packages.imported.nix_mirage_crypto_ec import nix_mirage_crypto_ec
 from sods_packages.imported.nix_base64 import nix_base64
 from sods_packages.imported.nix_gmap import nix_gmap
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_duration import nix_duration
+from sods_packages.imported.nix_ocaml5_5_2_ptime import nix_ocaml5_5_2_ptime
+from sods_packages.imported.nix_cmdliner import nix_cmdliner
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_digestif import nix_digestif
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
+from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_mirage_crypto_rng import nix_mirage_crypto_rng
+from sods_packages.imported.nix_eqaf import nix_eqaf
+from sods_packages.imported.nix_macaddr import nix_macaddr
 
 nix_x509 = package(
   name='x509',
@@ -48,6 +62,20 @@ nix_x509 = package(
     nix_mirage_crypto_ec,
     nix_base64,
     nix_gmap,
+    nix_ocaml5_5_2_uchar,
+    nix_duration,
+    nix_ocaml5_5_2_ptime,
+    nix_cmdliner,
+    nix_uutf,
+    nix_gmp_with_cxx,
+    nix_digestif,
+    nix_stdlib_shims,
+    nix_ocaml5_5_2_astring,
+    nix_ocaml5_5_2_zarith,
+    nix_re,
+    nix_mirage_crypto_rng,
+    nix_eqaf,
+    nix_macaddr,
   ),
   impure_host_toolchain=True,
   synopsis='X509 (RFC5280) handling in OCaml',

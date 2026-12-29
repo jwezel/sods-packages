@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_pulseaudio import nix_pulseaudio
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_pulsectl = package(
   name='pulsectl',
@@ -23,6 +27,10 @@ nix_pulsectl = package(
     nix_setuptools,
     nix_pulseaudio,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_libcap,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Python high-level interface and ctypes-based bindings for PulseAudio (libpulse)',

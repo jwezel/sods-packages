@@ -14,6 +14,9 @@ from sods_packages.imported.nix_iter import nix_iter
 from sods_packages.imported.nix_dune_configurator import nix_dune_configurator
 from sods_packages.imported.nix_either import nix_either
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_containers = package(
   name='containers',
@@ -38,6 +41,9 @@ nix_containers = package(
     nix_dune_configurator,
     nix_either,
     nix_ocaml4_14_5_findlib,
+    nix_ocaml5_5_2_uchar,
+    nix_ocaml5_5_2_findlib,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='Modular standard library focused on data structures',

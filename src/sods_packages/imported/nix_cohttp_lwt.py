@@ -14,6 +14,25 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_logs import nix_logs
 from sods_packages.imported.nix_ppx_sexp_conv import nix_ppx_sexp_conv
 from sods_packages.imported.nix_cohttp import nix_cohttp
+from sods_packages.imported.nix_uri_sexp import nix_uri_sexp
+from sods_packages.imported.nix_stringext import nix_stringext
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_ppxlib import nix_ppxlib
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_domain_name import nix_domain_name
+from sods_packages.imported.nix_http import nix_http
+from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_libev import nix_libev
+from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_angstrom import nix_angstrom
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
+from sods_packages.imported.nix_macaddr import nix_macaddr
+from sods_packages.imported.nix_base64 import nix_base64
 
 nix_cohttp_lwt = package(
   name='cohttp-lwt',
@@ -37,6 +56,25 @@ nix_cohttp_lwt = package(
     nix_logs,
     nix_ppx_sexp_conv,
     nix_cohttp,
+    nix_uri_sexp,
+    nix_stringext,
+    nix_ocaml_compiler_libs,
+    nix_ppxlib,
+    nix_stdio,
+    nix_base,
+    nix_domain_name,
+    nix_http,
+    nix_bigstringaf,
+    nix_stdlib_shims,
+    nix_libev,
+    nix_ppxlib_jane,
+    nix_angstrom,
+    nix_re,
+    nix_ppx_derivers,
+    nix_ocplib_endian,
+    nix_ocaml_intrinsics_kernel,
+    nix_macaddr,
+    nix_base64,
   ),
   impure_host_toolchain=True,
   synopsis='CoHTTP implementation using the Lwt concurrency library',

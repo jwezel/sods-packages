@@ -9,6 +9,10 @@ from sods_packages.imported.nix_dunamai import nix_dunamai
 from sods_packages.imported.nix_tomlkit import nix_tomlkit
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_poetry_core import nix_poetry_core
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_poetry_dynamic_versioning = package(
   name='poetry-dynamic-versioning',
@@ -28,6 +32,10 @@ nix_poetry_dynamic_versioning = package(
     nix_tomlkit,
     nix_python3,
     nix_poetry_core,
+    nix_packaging,
+    nix_wheel,
+    nix_markupsafe,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Plugin for Poetry to enable dynamic versioning based on VCS tags',

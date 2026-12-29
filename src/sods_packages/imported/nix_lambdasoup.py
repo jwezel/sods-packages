@@ -10,6 +10,9 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_camlp_streams import nix_camlp_streams
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_markup import nix_markup
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
 
 nix_lambdasoup = package(
   name='lambdasoup',
@@ -30,6 +33,9 @@ nix_lambdasoup = package(
     nix_camlp_streams,
     nix_ocaml5_5_2_findlib,
     nix_markup,
+    nix_ocaml5_5_2_uchar,
+    nix_uutf,
+    nix_stdlib_shims,
   ),
   impure_host_toolchain=True,
   synopsis='Functional HTML scraping and rewriting with CSS in OCaml',
