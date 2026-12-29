@@ -16046,6 +16046,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_R_4_6_1_wrapper"
   },
+  "RAxML": {
+    "attr": "raxml",
+    "module": "nix_RAxML",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_RAxML"
+  },
+  "RAxML-mpi": {
+    "attr": "raxml-mpi",
+    "module": "nix_RAxML_mpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_RAxML_mpi"
+  },
   "RBush.Signed": {
     "attr": "dependency:/nix/store/z8k0bihmcj4dp9q9332yd7rvxjm6gcvg-RBush.Signed-4.0.0.drv",
     "module": "nix_RBush_Signed",
@@ -143386,17 +143398,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ratspeak"
   },
+  "ratt": {
+    "attr": "ratt",
+    "module": "nix_ratt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratt"
+  },
+  "rattler-build": {
+    "attr": "rattler-build",
+    "module": "nix_rattler_build",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rattler_build"
+  },
+  "ratty": {
+    "attr": "ratty",
+    "module": "nix_ratty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratty"
+  },
+  "ratune": {
+    "attr": "ratune",
+    "module": "nix_ratune",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratune"
+  },
+  "rauc": {
+    "attr": "rauc",
+    "module": "nix_rauc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rauc"
+  },
   "raul": {
-    "attr": "dependency:/nix/store/1rig8navdjgl28m7k9kal3sfplw5avqz-raul-2.0.0-unstable-2024-07-04.drv",
+    "attr": "raul",
     "module": "nix_raul",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_raul"
   },
+  "rauthy": {
+    "attr": "rauthy",
+    "module": "nix_rauthy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rauthy"
+  },
+  "rav1d": {
+    "attr": "rav1d",
+    "module": "nix_rav1d",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rav1d"
+  },
   "rav1e": {
-    "attr": "dependency:/nix/store/a1h61jaa4k2jck2i71ka94hf4yhqxm8f-rav1e-0.8.1.drv",
+    "attr": "rav1e",
     "module": "nix_rav1e",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rav1e"
+  },
+  "ravedude": {
+    "attr": "ravedude",
+    "module": "nix_ravedude",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ravedude"
   },
   "raven-haskell": {
     "attr": "dependency:/nix/store/mzivw535fmxgykayx5bb5009dps6bi13-raven-haskell-0.1.4.1.drv",
@@ -143404,17 +143464,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_raven_haskell"
   },
+  "raven-reader": {
+    "attr": "raven-reader",
+    "module": "nix_raven_reader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raven_reader"
+  },
   "raw-strings-qq": {
     "attr": "dependency:/nix/store/1byvfj1c0ndji6aqzf7kp135x7dqhixw-raw-strings-qq-1.1.drv",
     "module": "nix_raw_strings_qq",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_raw_strings_qq"
   },
+  "rawst": {
+    "attr": "rawst",
+    "module": "nix_rawst",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rawst"
+  },
+  "rawtherapee": {
+    "attr": "rawtherapee",
+    "module": "nix_rawtherapee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rawtherapee"
+  },
+  "rayburst": {
+    "attr": "rayburst",
+    "module": "nix_rayburst",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rayburst"
+  },
+  "rayfish": {
+    "attr": "rayfish",
+    "module": "nix_rayfish",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rayfish"
+  },
+  "rayforge": {
+    "attr": "rayforge",
+    "module": "nix_rayforge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rayforge"
+  },
+  "raygui": {
+    "attr": "raygui",
+    "module": "nix_raygui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raygui"
+  },
   "raylib": {
-    "attr": "dependency:/nix/store/5dnxc8q85ivkclks637gpaj50j7r0aig-raylib-6.2.drv",
+    "attr": "raylib",
     "module": "nix_raylib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_raylib"
+  },
+  "raylib-games": {
+    "attr": "raylib-games",
+    "module": "nix_raylib_games",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raylib_games"
+  },
+  "raysession": {
+    "attr": "raysession",
+    "module": "nix_raysession",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raysession"
+  },
+  "raze": {
+    "attr": "raze",
+    "module": "nix_raze",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raze"
+  },
+  "razer-cli": {
+    "attr": "razer-cli",
+    "module": "nix_razer_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_razer_cli"
   },
   "rcssmin": {
     "attr": "dependency:/nix/store/8hxfjn9pikzyymf2r0s741lrz9xv5vn4-python3.14-rcssmin-1.2.2.drv",

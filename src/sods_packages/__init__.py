@@ -2674,6 +2674,8 @@ from sods_packages.imported.nix_QuickCheck_safe import nix_QuickCheck_safe
 from sods_packages.imported.nix_QuikGraph import nix_QuikGraph
 from sods_packages.imported.nix_R import nix_R
 from sods_packages.imported.nix_R_4_6_1_wrapper import nix_R_4_6_1_wrapper
+from sods_packages.imported.nix_RAxML import nix_RAxML
+from sods_packages.imported.nix_RAxML_mpi import nix_RAxML_mpi
 from sods_packages.imported.nix_RBush_Signed import nix_RBush_Signed
 from sods_packages.imported.nix_RPC_XML import nix_RPC_XML
 from sods_packages.imported.nix_RSA import nix_RSA
@@ -23348,11 +23350,30 @@ from sods_packages.imported.nix_ratpoints import nix_ratpoints
 from sods_packages.imported.nix_ratpoison import nix_ratpoison
 from sods_packages.imported.nix_ratslap import nix_ratslap
 from sods_packages.imported.nix_ratspeak import nix_ratspeak
+from sods_packages.imported.nix_ratt import nix_ratt
+from sods_packages.imported.nix_rattler_build import nix_rattler_build
+from sods_packages.imported.nix_ratty import nix_ratty
+from sods_packages.imported.nix_ratune import nix_ratune
+from sods_packages.imported.nix_rauc import nix_rauc
 from sods_packages.imported.nix_raul import nix_raul
+from sods_packages.imported.nix_rauthy import nix_rauthy
+from sods_packages.imported.nix_rav1d import nix_rav1d
 from sods_packages.imported.nix_rav1e import nix_rav1e
+from sods_packages.imported.nix_ravedude import nix_ravedude
 from sods_packages.imported.nix_raven_haskell import nix_raven_haskell
+from sods_packages.imported.nix_raven_reader import nix_raven_reader
 from sods_packages.imported.nix_raw_strings_qq import nix_raw_strings_qq
+from sods_packages.imported.nix_rawst import nix_rawst
+from sods_packages.imported.nix_rawtherapee import nix_rawtherapee
+from sods_packages.imported.nix_rayburst import nix_rayburst
+from sods_packages.imported.nix_rayfish import nix_rayfish
+from sods_packages.imported.nix_rayforge import nix_rayforge
+from sods_packages.imported.nix_raygui import nix_raygui
 from sods_packages.imported.nix_raylib import nix_raylib
+from sods_packages.imported.nix_raylib_games import nix_raylib_games
+from sods_packages.imported.nix_raysession import nix_raysession
+from sods_packages.imported.nix_raze import nix_raze
+from sods_packages.imported.nix_razer_cli import nix_razer_cli
 from sods_packages.imported.nix_rcssmin import nix_rcssmin
 from sods_packages.imported.nix_rdfind import nix_rdfind
 from sods_packages.imported.nix_rdflib import nix_rdflib
@@ -27748,6 +27769,8 @@ PACKAGES: Map[str, Package] = Map([
   ('QuikGraph', nix_QuikGraph),
   ('R', nix_R),
   ('R-4.6.1-wrapper', nix_R_4_6_1_wrapper),
+  ('RAxML', nix_RAxML),
+  ('RAxML-mpi', nix_RAxML_mpi),
   ('RBush.Signed', nix_RBush_Signed),
   ('RPC-XML', nix_RPC_XML),
   ('RSA', nix_RSA),
@@ -48422,11 +48445,30 @@ PACKAGES: Map[str, Package] = Map([
   ('ratpoison', nix_ratpoison),
   ('ratslap', nix_ratslap),
   ('ratspeak', nix_ratspeak),
+  ('ratt', nix_ratt),
+  ('rattler-build', nix_rattler_build),
+  ('ratty', nix_ratty),
+  ('ratune', nix_ratune),
+  ('rauc', nix_rauc),
   ('raul', nix_raul),
+  ('rauthy', nix_rauthy),
+  ('rav1d', nix_rav1d),
   ('rav1e', nix_rav1e),
+  ('ravedude', nix_ravedude),
   ('raven-haskell', nix_raven_haskell),
+  ('raven-reader', nix_raven_reader),
   ('raw-strings-qq', nix_raw_strings_qq),
+  ('rawst', nix_rawst),
+  ('rawtherapee', nix_rawtherapee),
+  ('rayburst', nix_rayburst),
+  ('rayfish', nix_rayfish),
+  ('rayforge', nix_rayforge),
+  ('raygui', nix_raygui),
   ('raylib', nix_raylib),
+  ('raylib-games', nix_raylib_games),
+  ('raysession', nix_raysession),
+  ('raze', nix_raze),
+  ('razer-cli', nix_razer_cli),
   ('rcssmin', nix_rcssmin),
   ('rdfind', nix_rdfind),
   ('rdflib', nix_rdflib),
