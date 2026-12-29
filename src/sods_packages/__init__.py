@@ -66,6 +66,7 @@ from sods_packages.imported.nix_AWSSDK_SecretsManager import nix_AWSSDK_SecretsM
 from sods_packages.imported.nix_AWSSDK_SecretsManager_Caching import nix_AWSSDK_SecretsManager_Caching
 from sods_packages.imported.nix_Ace4896_DBus_Services_Secrets import nix_Ace4896_DBus_Services_Secrets
 from sods_packages.imported.nix_AdvancedStringBuilder import nix_AdvancedStringBuilder
+from sods_packages.imported.nix_Alba_CsConsoleFormat import nix_Alba_CsConsoleFormat
 from sods_packages.imported.nix_Albatross import nix_Albatross
 from sods_packages.imported.nix_Algorithm_Diff import nix_Algorithm_Diff
 from sods_packages.imported.nix_Alien_Build import nix_Alien_Build
@@ -415,6 +416,7 @@ from sods_packages.imported.nix_BenchmarkDotNet_0_15_8 import nix_BenchmarkDotNe
 from sods_packages.imported.nix_BenchmarkDotNet_Annotations import nix_BenchmarkDotNet_Annotations
 from sods_packages.imported.nix_BenchmarkDotNet_Annotations_0_15_8 import nix_BenchmarkDotNet_Annotations_0_15_8
 from sods_packages.imported.nix_BencodeNET import nix_BencodeNET
+from sods_packages.imported.nix_BencodeNET_2_3_0 import nix_BencodeNET_2_3_0
 from sods_packages.imported.nix_Bend import nix_Bend
 from sods_packages.imported.nix_BinaryObjectScanner import nix_BinaryObjectScanner
 from sods_packages.imported.nix_BinaryObjectScanner_3_10_0 import nix_BinaryObjectScanner_3_10_0
@@ -564,6 +566,7 @@ from sods_packages.imported.nix_Crypt_UnixCrypt_XS import nix_Crypt_UnixCrypt_XS
 from sods_packages.imported.nix_CryptSharpStandard import nix_CryptSharpStandard
 from sods_packages.imported.nix_CryptX import nix_CryptX
 from sods_packages.imported.nix_CsvHelper import nix_CsvHelper
+from sods_packages.imported.nix_CsvHelper_12_1_2 import nix_CsvHelper_12_1_2
 from sods_packages.imported.nix_CsvHelper_33_1_0 import nix_CsvHelper_33_1_0
 from sods_packages.imported.nix_Curses import nix_Curses
 from sods_packages.imported.nix_Curses_UI import nix_Curses_UI
@@ -1125,6 +1128,7 @@ from sods_packages.imported.nix_IPC_Run3 import nix_IPC_Run3
 from sods_packages.imported.nix_IPC_System_Simple import nix_IPC_System_Simple
 from sods_packages.imported.nix_IPMIView import nix_IPMIView
 from sods_packages.imported.nix_IPNetwork2 import nix_IPNetwork2
+from sods_packages.imported.nix_IPNetwork2_2_5_235 import nix_IPNetwork2_2_5_235
 from sods_packages.imported.nix_IRC_Utils import nix_IRC_Utils
 from sods_packages.imported.nix_Ical_Net import nix_Ical_Net
 from sods_packages.imported.nix_Iced import nix_Iced
@@ -1300,6 +1304,7 @@ from sods_packages.imported.nix_Math_Random_ISAAC import nix_Math_Random_ISAAC
 from sods_packages.imported.nix_MatrixZulipBridge import nix_MatrixZulipBridge
 from sods_packages.imported.nix_McMaster_Extensions_CommandLineUtils import nix_McMaster_Extensions_CommandLineUtils
 from sods_packages.imported.nix_McMaster_Extensions_CommandLineUtils_2_2_5 import nix_McMaster_Extensions_CommandLineUtils_2_2_5
+from sods_packages.imported.nix_McMaster_Extensions_CommandLineUtils_2_4_4 import nix_McMaster_Extensions_CommandLineUtils_2_4_4
 from sods_packages.imported.nix_McMaster_Extensions_CommandLineUtils_4_1_0 import nix_McMaster_Extensions_CommandLineUtils_4_1_0
 from sods_packages.imported.nix_MediatR import nix_MediatR
 from sods_packages.imported.nix_MeerK40t import nix_MeerK40t
@@ -1343,16 +1348,20 @@ from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref import nix_Microsof
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_10_0_15 import nix_Microsoft_AspNetCore_App_Ref_10_0_15
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_10_0_15_4_Ts5jpA import nix_Microsoft_AspNetCore_App_Ref_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_11_0_0 import nix_Microsoft_AspNetCore_App_Ref_11_0_0
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_3_1_10 import nix_Microsoft_AspNetCore_App_Ref_3_1_10
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_5_0_0 import nix_Microsoft_AspNetCore_App_Ref_5_0_0
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_6_0_36 import nix_Microsoft_AspNetCore_App_Ref_6_0_36
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_7_0_20 import nix_Microsoft_AspNetCore_App_Ref_7_0_20
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_8_0_34 import nix_Microsoft_AspNetCore_App_Ref_8_0_34
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_9_0_23 import nix_Microsoft_AspNetCore_App_Ref_9_0_23
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref_9_0_23_tTUJLRiv import nix_Microsoft_AspNetCore_App_Ref_9_0_23_tTUJLRiv
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_arm64 import nix_Microsoft_AspNetCore_App_Runtime_linux_arm64
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_arm64_3_1_32 import nix_Microsoft_AspNetCore_App_Runtime_linux_arm64_3_1_32
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15_4_Ts5jpA import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_11_0_0 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_11_0_0
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_3_1_32 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_3_1_32
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_5_0_17 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_5_0_17
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_6_0_36 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_6_0_36
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_7_0_20 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_7_0_20
@@ -1360,6 +1369,9 @@ from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_3
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_5 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_5
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23
 from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23_bizRsMfO import nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23_bizRsMfO
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_osx_arm64 import nix_Microsoft_AspNetCore_App_Runtime_osx_arm64
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_osx_x64 import nix_Microsoft_AspNetCore_App_Runtime_osx_x64
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_osx_x64_3_1_32 import nix_Microsoft_AspNetCore_App_Runtime_osx_x64_3_1_32
 from sods_packages.imported.nix_Microsoft_AspNetCore_Authentication_JwtBearer import nix_Microsoft_AspNetCore_Authentication_JwtBearer
 from sods_packages.imported.nix_Microsoft_AspNetCore_Authorization import nix_Microsoft_AspNetCore_Authorization
 from sods_packages.imported.nix_Microsoft_AspNetCore_Connections_Abstractions import nix_Microsoft_AspNetCore_Connections_Abstractions
@@ -1433,6 +1445,7 @@ from sods_packages.imported.nix_Microsoft_Build_Utilities_Core_15_5_180 import n
 from sods_packages.imported.nix_Microsoft_Build_Utilities_Core_17_5_0 import nix_Microsoft_Build_Utilities_Core_17_5_0
 from sods_packages.imported.nix_Microsoft_CSharp import nix_Microsoft_CSharp
 from sods_packages.imported.nix_Microsoft_CSharp_4_3_0 import nix_Microsoft_CSharp_4_3_0
+from sods_packages.imported.nix_Microsoft_CSharp_4_4_0 import nix_Microsoft_CSharp_4_4_0
 from sods_packages.imported.nix_Microsoft_CSharp_4_7_0 import nix_Microsoft_CSharp_4_7_0
 from sods_packages.imported.nix_Microsoft_ClearScript_Core import nix_Microsoft_ClearScript_Core
 from sods_packages.imported.nix_Microsoft_ClearScript_V8 import nix_Microsoft_ClearScript_V8
@@ -1961,20 +1974,27 @@ from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_11_0_0
 from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_8_0_34 import nix_Microsoft_NETCore_App_Crossgen2_linux_x64_8_0_34
 from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23 import nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23
 from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23_NnoIwr4V import nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23_NnoIwr4V
+from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_arm64 import nix_Microsoft_NETCore_App_Host_linux_arm64
+from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_arm64_3_1_32 import nix_Microsoft_NETCore_App_Host_linux_arm64_3_1_32
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64 import nix_Microsoft_NETCore_App_Host_linux_x64
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15 import nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15_4_Ts5jpA import nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_11_0_0 import nix_Microsoft_NETCore_App_Host_linux_x64_11_0_0
+from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_3_1_32 import nix_Microsoft_NETCore_App_Host_linux_x64_3_1_32
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_5_0_17 import nix_Microsoft_NETCore_App_Host_linux_x64_5_0_17
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_6_0_36 import nix_Microsoft_NETCore_App_Host_linux_x64_6_0_36
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_7_0_20 import nix_Microsoft_NETCore_App_Host_linux_x64_7_0_20
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_8_0_34 import nix_Microsoft_NETCore_App_Host_linux_x64_8_0_34
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23 import nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23
 from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23_5401zjNq import nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23_5401zjNq
+from sods_packages.imported.nix_Microsoft_NETCore_App_Host_osx_arm64 import nix_Microsoft_NETCore_App_Host_osx_arm64
+from sods_packages.imported.nix_Microsoft_NETCore_App_Host_osx_x64 import nix_Microsoft_NETCore_App_Host_osx_x64
+from sods_packages.imported.nix_Microsoft_NETCore_App_Host_osx_x64_3_1_32 import nix_Microsoft_NETCore_App_Host_osx_x64_3_1_32
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref import nix_Microsoft_NETCore_App_Ref
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_10_0_15 import nix_Microsoft_NETCore_App_Ref_10_0_15
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_10_0_15_4_Ts5jpA import nix_Microsoft_NETCore_App_Ref_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_11_0_0 import nix_Microsoft_NETCore_App_Ref_11_0_0
+from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_3_1_0 import nix_Microsoft_NETCore_App_Ref_3_1_0
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_5_0_0 import nix_Microsoft_NETCore_App_Ref_5_0_0
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_6_0_36 import nix_Microsoft_NETCore_App_Ref_6_0_36
 from sods_packages.imported.nix_Microsoft_NETCore_App_Ref_7_0_20 import nix_Microsoft_NETCore_App_Ref_7_0_20
@@ -1986,10 +2006,13 @@ from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x6
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_10_0_15 import nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_10_0_15
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_10_0_15_4_Ts5jpA import nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_11_0_0 import nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_11_0_0
+from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_arm64 import nix_Microsoft_NETCore_App_Runtime_linux_arm64
+from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_arm64_3_1_32 import nix_Microsoft_NETCore_App_Runtime_linux_arm64_3_1_32
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64 import nix_Microsoft_NETCore_App_Runtime_linux_x64
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_10_0_15 import nix_Microsoft_NETCore_App_Runtime_linux_x64_10_0_15
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_10_0_15_4_Ts5jpA import nix_Microsoft_NETCore_App_Runtime_linux_x64_10_0_15_4_Ts5jpA
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_11_0_0 import nix_Microsoft_NETCore_App_Runtime_linux_x64_11_0_0
+from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_3_1_32 import nix_Microsoft_NETCore_App_Runtime_linux_x64_3_1_32
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_5_0_17 import nix_Microsoft_NETCore_App_Runtime_linux_x64_5_0_17
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_6_0_36 import nix_Microsoft_NETCore_App_Runtime_linux_x64_6_0_36
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_7_0_20 import nix_Microsoft_NETCore_App_Runtime_linux_x64_7_0_20
@@ -1997,6 +2020,9 @@ from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_34 i
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_5 import nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_5
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23 import nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23
 from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23_vXCR5xzr import nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23_vXCR5xzr
+from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_osx_arm64 import nix_Microsoft_NETCore_App_Runtime_osx_arm64
+from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_osx_x64 import nix_Microsoft_NETCore_App_Runtime_osx_x64
+from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_osx_x64_3_1_32 import nix_Microsoft_NETCore_App_Runtime_osx_x64_3_1_32
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost import nix_Microsoft_NETCore_DotNetAppHost
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost_10_0_15 import nix_Microsoft_NETCore_DotNetAppHost_10_0_15
 from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost_10_0_15_4_Ts5jpA import nix_Microsoft_NETCore_DotNetAppHost_10_0_15_4_Ts5jpA
@@ -2028,6 +2054,7 @@ from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_1_0_0
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net35 import nix_Microsoft_NETFramework_ReferenceAssemblies_net35
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net45 import nix_Microsoft_NETFramework_ReferenceAssemblies_net45
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net452 import nix_Microsoft_NETFramework_ReferenceAssemblies_net452
+from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net46 import nix_Microsoft_NETFramework_ReferenceAssemblies_net46
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net461 import nix_Microsoft_NETFramework_ReferenceAssemblies_net461
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net461_1_0_0 import nix_Microsoft_NETFramework_ReferenceAssemblies_net461_1_0_0
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net472 import nix_Microsoft_NETFramework_ReferenceAssemblies_net472
@@ -2205,7 +2232,9 @@ from sods_packages.imported.nix_Mono_Cecil_0_11_5 import nix_Mono_Cecil_0_11_5
 from sods_packages.imported.nix_Mono_Nat import nix_Mono_Nat
 from sods_packages.imported.nix_Mono_Nat_3_0_4 import nix_Mono_Nat_3_0_4
 from sods_packages.imported.nix_Mono_Posix import nix_Mono_Posix
+from sods_packages.imported.nix_Mono_Posix_5_4_0_201 import nix_Mono_Posix_5_4_0_201
 from sods_packages.imported.nix_Mono_Posix_NETStandard import nix_Mono_Posix_NETStandard
+from sods_packages.imported.nix_Mono_Posix_NETStandard_1_0_0 import nix_Mono_Posix_NETStandard_1_0_0
 from sods_packages.imported.nix_Mono_Posix_NETStandard_5_20_1_preview import nix_Mono_Posix_NETStandard_5_20_1_preview
 from sods_packages.imported.nix_Mono_TextTemplating import nix_Mono_TextTemplating
 from sods_packages.imported.nix_Mono_Unix import nix_Mono_Unix
@@ -2267,6 +2296,7 @@ from sods_packages.imported.nix_NEbml import nix_NEbml
 from sods_packages.imported.nix_NGT import nix_NGT
 from sods_packages.imported.nix_NGettext import nix_NGettext
 from sods_packages.imported.nix_NJsonSchema import nix_NJsonSchema
+from sods_packages.imported.nix_NJsonSchema_9_14_1 import nix_NJsonSchema_9_14_1
 from sods_packages.imported.nix_NJsonSchema_Annotations import nix_NJsonSchema_Annotations
 from sods_packages.imported.nix_NLayer import nix_NLayer
 from sods_packages.imported.nix_NLayer_NAudioSupport import nix_NLayer_NAudioSupport
@@ -2603,6 +2633,8 @@ from sods_packages.imported.nix_PolySharp_1_14_1 import nix_PolySharp_1_14_1
 from sods_packages.imported.nix_PolyType import nix_PolyType
 from sods_packages.imported.nix_Polyfill import nix_Polyfill
 from sods_packages.imported.nix_Portable_BouncyCastle import nix_Portable_BouncyCastle
+from sods_packages.imported.nix_Portable_BouncyCastle_1_8_8 import nix_Portable_BouncyCastle_1_8_8
+from sods_packages.imported.nix_Portable_Xaml import nix_Portable_Xaml
 from sods_packages.imported.nix_PortfolioPerformance import nix_PortfolioPerformance
 from sods_packages.imported.nix_PotreeConverter import nix_PotreeConverter
 from sods_packages.imported.nix_PowerArgs import nix_PowerArgs
@@ -2623,6 +2655,7 @@ from sods_packages.imported.nix_PropertyChanged_SourceGenerator import nix_Prope
 from sods_packages.imported.nix_Protocol_Redis import nix_Protocol_Redis
 from sods_packages.imported.nix_Protocol_Redis_Faster import nix_Protocol_Redis_Faster
 from sods_packages.imported.nix_PyF import nix_PyF
+from sods_packages.imported.nix_QBittorrent_Client import nix_QBittorrent_Client
 from sods_packages.imported.nix_QRCoder import nix_QRCoder
 from sods_packages.imported.nix_Qoi_NetStandard import nix_Qoi_NetStandard
 from sods_packages.imported.nix_Quartz import nix_Quartz
@@ -3297,6 +3330,7 @@ from sods_packages.imported.nix_System_Reflection_Primitives import nix_System_R
 from sods_packages.imported.nix_System_Reflection_Primitives_4_0_1 import nix_System_Reflection_Primitives_4_0_1
 from sods_packages.imported.nix_System_Reflection_TypeExtensions import nix_System_Reflection_TypeExtensions
 from sods_packages.imported.nix_System_Reflection_TypeExtensions_4_3_0 import nix_System_Reflection_TypeExtensions_4_3_0
+from sods_packages.imported.nix_System_Reflection_TypeExtensions_4_4_0 import nix_System_Reflection_TypeExtensions_4_4_0
 from sods_packages.imported.nix_System_Reflection_TypeExtensions_4_7_0 import nix_System_Reflection_TypeExtensions_4_7_0
 from sods_packages.imported.nix_System_Resources_Extensions import nix_System_Resources_Extensions
 from sods_packages.imported.nix_System_Resources_Extensions_10_0_10 import nix_System_Resources_Extensions_10_0_10
@@ -3367,6 +3401,7 @@ from sods_packages.imported.nix_System_Security_Cryptography_ProtectedData_10_0_
 from sods_packages.imported.nix_System_Security_Cryptography_ProtectedData_11_0_1 import nix_System_Security_Cryptography_ProtectedData_11_0_1
 from sods_packages.imported.nix_System_Security_Cryptography_ProtectedData_4_5_0 import nix_System_Security_Cryptography_ProtectedData_4_5_0
 from sods_packages.imported.nix_System_Security_Cryptography_ProtectedData_4_7_0 import nix_System_Security_Cryptography_ProtectedData_4_7_0
+from sods_packages.imported.nix_System_Security_Cryptography_ProtectedData_5_0_0 import nix_System_Security_Cryptography_ProtectedData_5_0_0
 from sods_packages.imported.nix_System_Security_Cryptography_ProtectedData_6_0_0 import nix_System_Security_Cryptography_ProtectedData_6_0_0
 from sods_packages.imported.nix_System_Security_Cryptography_ProtectedData_8_0_0 import nix_System_Security_Cryptography_ProtectedData_8_0_0
 from sods_packages.imported.nix_System_Security_Cryptography_X509Certificates import nix_System_Security_Cryptography_X509Certificates
@@ -3467,6 +3502,7 @@ from sods_packages.imported.nix_System_Threading_ThreadPool import nix_System_Th
 from sods_packages.imported.nix_System_Threading_Timer import nix_System_Threading_Timer
 from sods_packages.imported.nix_System_Threading_Timer_4_3_0 import nix_System_Threading_Timer_4_3_0
 from sods_packages.imported.nix_System_ValueTuple import nix_System_ValueTuple
+from sods_packages.imported.nix_System_ValueTuple_4_4_0 import nix_System_ValueTuple_4_4_0
 from sods_packages.imported.nix_System_ValueTuple_4_6_2 import nix_System_ValueTuple_4_6_2
 from sods_packages.imported.nix_System_Web_Services_Description import nix_System_Web_Services_Description
 from sods_packages.imported.nix_System_Windows_Extensions import nix_System_Windows_Extensions
@@ -22808,8 +22844,29 @@ from sods_packages.imported.nix_pyzmq import nix_pyzmq
 from sods_packages.imported.nix_pyznap import nix_pyznap
 from sods_packages.imported.nix_pyzstd import nix_pyzstd
 from sods_packages.imported.nix_pyzy import nix_pyzy
+from sods_packages.imported.nix_q import nix_q
+from sods_packages.imported.nix_q_text_as_data import nix_q_text_as_data
+from sods_packages.imported.nix_q2repro import nix_q2repro
+from sods_packages.imported.nix_q4wine import nix_q4wine
+from sods_packages.imported.nix_q6voiced import nix_q6voiced
+from sods_packages.imported.nix_qFlipper import nix_qFlipper
+from sods_packages.imported.nix_qadwaitadecorations import nix_qadwaitadecorations
+from sods_packages.imported.nix_qaic import nix_qaic
+from sods_packages.imported.nix_qalculate_gtk import nix_qalculate_gtk
+from sods_packages.imported.nix_qalculate_qt import nix_qalculate_qt
+from sods_packages.imported.nix_qarte import nix_qarte
+from sods_packages.imported.nix_qaseprite import nix_qaseprite
+from sods_packages.imported.nix_qastools import nix_qastools
 from sods_packages.imported.nix_qasync import nix_qasync
 from sods_packages.imported.nix_qbe import nix_qbe
+from sods_packages.imported.nix_qbec import nix_qbec
+from sods_packages.imported.nix_qbit_manage import nix_qbit_manage
+from sods_packages.imported.nix_qbittorrent import nix_qbittorrent
+from sods_packages.imported.nix_qbittorrent_cli import nix_qbittorrent_cli
+from sods_packages.imported.nix_qbittorrent_enhanced import nix_qbittorrent_enhanced
+from sods_packages.imported.nix_qbittorrent_enhanced_nox import nix_qbittorrent_enhanced_nox
+from sods_packages.imported.nix_qbittorrent_nox import nix_qbittorrent_nox
+from sods_packages.imported.nix_qbom import nix_qbom
 from sods_packages.imported.nix_qca import nix_qca
 from sods_packages.imported.nix_qcbor import nix_qcbor
 from sods_packages.imported.nix_qcheck import nix_qcheck
@@ -22827,6 +22884,7 @@ from sods_packages.imported.nix_qemu_for_vm_tests import nix_qemu_for_vm_tests
 from sods_packages.imported.nix_qh3 import nix_qh3
 from sods_packages.imported.nix_qhull import nix_qhull
 from sods_packages.imported.nix_qm_dsp import nix_qm_dsp
+from sods_packages.imported.nix_qmasterpassword import nix_qmasterpassword
 from sods_packages.imported.nix_qml_box2d import nix_qml_box2d
 from sods_packages.imported.nix_qmltermwidget import nix_qmltermwidget
 from sods_packages.imported.nix_qmqtt import nix_qmqtt
@@ -23194,6 +23252,10 @@ from sods_packages.imported.nix_runtime_opensuse_42_1_x64_runtime_native_System_
 from sods_packages.imported.nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2 import nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2
 from sods_packages.imported.nix_runtime_osx_arm64_Microsoft_DotNet_ILCompiler import nix_runtime_osx_arm64_Microsoft_DotNet_ILCompiler
 from sods_packages.imported.nix_runtime_osx_arm64_runtime_native_System_IO_Ports import nix_runtime_osx_arm64_runtime_native_System_IO_Ports
+from sods_packages.imported.nix_runtime_osx_x64_Microsoft_NETCore_App import nix_runtime_osx_x64_Microsoft_NETCore_App
+from sods_packages.imported.nix_runtime_osx_x64_Microsoft_NETCore_DotNetAppHost import nix_runtime_osx_x64_Microsoft_NETCore_DotNetAppHost
+from sods_packages.imported.nix_runtime_osx_x64_Microsoft_NETCore_DotNetHostPolicy import nix_runtime_osx_x64_Microsoft_NETCore_DotNetHostPolicy
+from sods_packages.imported.nix_runtime_osx_x64_Microsoft_NETCore_DotNetHostResolver import nix_runtime_osx_x64_Microsoft_NETCore_DotNetHostResolver
 from sods_packages.imported.nix_runtime_osx_x64_runtime_native_System_IO_Ports import nix_runtime_osx_x64_runtime_native_System_IO_Ports
 from sods_packages.imported.nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_Apple import nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_Apple
 from sods_packages.imported.nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl import nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl
@@ -24736,6 +24798,7 @@ PACKAGES: Map[str, Package] = Map([
   ('AWSSDK.SecretsManager.Caching', nix_AWSSDK_SecretsManager_Caching),
   ('Ace4896.DBus.Services.Secrets', nix_Ace4896_DBus_Services_Secrets),
   ('AdvancedStringBuilder', nix_AdvancedStringBuilder),
+  ('Alba.CsConsoleFormat', nix_Alba_CsConsoleFormat),
   ('Albatross', nix_Albatross),
   ('Algorithm-Diff', nix_Algorithm_Diff),
   ('Alien-Build', nix_Alien_Build),
@@ -25085,6 +25148,7 @@ PACKAGES: Map[str, Package] = Map([
   ('BenchmarkDotNet.Annotations', nix_BenchmarkDotNet_Annotations),
   ('BenchmarkDotNet.Annotations-0.15.8', nix_BenchmarkDotNet_Annotations_0_15_8),
   ('BencodeNET', nix_BencodeNET),
+  ('BencodeNET-2.3.0', nix_BencodeNET_2_3_0),
   ('Bend', nix_Bend),
   ('BinaryObjectScanner', nix_BinaryObjectScanner),
   ('BinaryObjectScanner-3.10.0', nix_BinaryObjectScanner_3_10_0),
@@ -25234,6 +25298,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CryptSharpStandard', nix_CryptSharpStandard),
   ('CryptX', nix_CryptX),
   ('CsvHelper', nix_CsvHelper),
+  ('CsvHelper-12.1.2', nix_CsvHelper_12_1_2),
   ('CsvHelper-33.1.0', nix_CsvHelper_33_1_0),
   ('Curses', nix_Curses),
   ('Curses-UI', nix_Curses_UI),
@@ -25795,6 +25860,7 @@ PACKAGES: Map[str, Package] = Map([
   ('IPC-System-Simple', nix_IPC_System_Simple),
   ('IPMIView', nix_IPMIView),
   ('IPNetwork2', nix_IPNetwork2),
+  ('IPNetwork2-2.5.235', nix_IPNetwork2_2_5_235),
   ('IRC-Utils', nix_IRC_Utils),
   ('Ical.Net', nix_Ical_Net),
   ('Iced', nix_Iced),
@@ -25970,6 +26036,7 @@ PACKAGES: Map[str, Package] = Map([
   ('MatrixZulipBridge', nix_MatrixZulipBridge),
   ('McMaster.Extensions.CommandLineUtils', nix_McMaster_Extensions_CommandLineUtils),
   ('McMaster.Extensions.CommandLineUtils-2.2.5', nix_McMaster_Extensions_CommandLineUtils_2_2_5),
+  ('McMaster.Extensions.CommandLineUtils-2.4.4', nix_McMaster_Extensions_CommandLineUtils_2_4_4),
   ('McMaster.Extensions.CommandLineUtils-4.1.0', nix_McMaster_Extensions_CommandLineUtils_4_1_0),
   ('MediatR', nix_MediatR),
   ('MeerK40t', nix_MeerK40t),
@@ -26013,16 +26080,20 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.AspNetCore.App.Ref-10.0.15', nix_Microsoft_AspNetCore_App_Ref_10_0_15),
   ('Microsoft.AspNetCore.App.Ref-10.0.15-4+Ts5jpA', nix_Microsoft_AspNetCore_App_Ref_10_0_15_4_Ts5jpA),
   ('Microsoft.AspNetCore.App.Ref-11.0.0', nix_Microsoft_AspNetCore_App_Ref_11_0_0),
+  ('Microsoft.AspNetCore.App.Ref-3.1.10', nix_Microsoft_AspNetCore_App_Ref_3_1_10),
   ('Microsoft.AspNetCore.App.Ref-5.0.0', nix_Microsoft_AspNetCore_App_Ref_5_0_0),
   ('Microsoft.AspNetCore.App.Ref-6.0.36', nix_Microsoft_AspNetCore_App_Ref_6_0_36),
   ('Microsoft.AspNetCore.App.Ref-7.0.20', nix_Microsoft_AspNetCore_App_Ref_7_0_20),
   ('Microsoft.AspNetCore.App.Ref-8.0.34', nix_Microsoft_AspNetCore_App_Ref_8_0_34),
   ('Microsoft.AspNetCore.App.Ref-9.0.23', nix_Microsoft_AspNetCore_App_Ref_9_0_23),
   ('Microsoft.AspNetCore.App.Ref-9.0.23-tTUJLRiv', nix_Microsoft_AspNetCore_App_Ref_9_0_23_tTUJLRiv),
+  ('Microsoft.AspNetCore.App.Runtime.linux-arm64', nix_Microsoft_AspNetCore_App_Runtime_linux_arm64),
+  ('Microsoft.AspNetCore.App.Runtime.linux-arm64-3.1.32', nix_Microsoft_AspNetCore_App_Runtime_linux_arm64_3_1_32),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64', nix_Microsoft_AspNetCore_App_Runtime_linux_x64),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-10.0.15', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-10.0.15-4+Ts5jpA', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_10_0_15_4_Ts5jpA),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-11.0.0', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_11_0_0),
+  ('Microsoft.AspNetCore.App.Runtime.linux-x64-3.1.32', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_3_1_32),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-5.0.17', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_5_0_17),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-6.0.36', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_6_0_36),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-7.0.20', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_7_0_20),
@@ -26030,6 +26101,9 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-8.0.5', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_8_0_5),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-9.0.23', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23),
   ('Microsoft.AspNetCore.App.Runtime.linux-x64-9.0.23-bizRsMfO', nix_Microsoft_AspNetCore_App_Runtime_linux_x64_9_0_23_bizRsMfO),
+  ('Microsoft.AspNetCore.App.Runtime.osx-arm64', nix_Microsoft_AspNetCore_App_Runtime_osx_arm64),
+  ('Microsoft.AspNetCore.App.Runtime.osx-x64', nix_Microsoft_AspNetCore_App_Runtime_osx_x64),
+  ('Microsoft.AspNetCore.App.Runtime.osx-x64-3.1.32', nix_Microsoft_AspNetCore_App_Runtime_osx_x64_3_1_32),
   ('Microsoft.AspNetCore.Authentication.JwtBearer', nix_Microsoft_AspNetCore_Authentication_JwtBearer),
   ('Microsoft.AspNetCore.Authorization', nix_Microsoft_AspNetCore_Authorization),
   ('Microsoft.AspNetCore.Connections.Abstractions', nix_Microsoft_AspNetCore_Connections_Abstractions),
@@ -26103,6 +26177,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Build.Utilities.Core-17.5.0', nix_Microsoft_Build_Utilities_Core_17_5_0),
   ('Microsoft.CSharp', nix_Microsoft_CSharp),
   ('Microsoft.CSharp-4.3.0', nix_Microsoft_CSharp_4_3_0),
+  ('Microsoft.CSharp-4.4.0', nix_Microsoft_CSharp_4_4_0),
   ('Microsoft.CSharp-4.7.0', nix_Microsoft_CSharp_4_7_0),
   ('Microsoft.ClearScript.Core', nix_Microsoft_ClearScript_Core),
   ('Microsoft.ClearScript.V8', nix_Microsoft_ClearScript_V8),
@@ -26631,20 +26706,27 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETCore.App.Crossgen2.linux-x64-8.0.34', nix_Microsoft_NETCore_App_Crossgen2_linux_x64_8_0_34),
   ('Microsoft.NETCore.App.Crossgen2.linux-x64-9.0.23', nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23),
   ('Microsoft.NETCore.App.Crossgen2.linux-x64-9.0.23-NnoIwr4V', nix_Microsoft_NETCore_App_Crossgen2_linux_x64_9_0_23_NnoIwr4V),
+  ('Microsoft.NETCore.App.Host.linux-arm64', nix_Microsoft_NETCore_App_Host_linux_arm64),
+  ('Microsoft.NETCore.App.Host.linux-arm64-3.1.32', nix_Microsoft_NETCore_App_Host_linux_arm64_3_1_32),
   ('Microsoft.NETCore.App.Host.linux-x64', nix_Microsoft_NETCore_App_Host_linux_x64),
   ('Microsoft.NETCore.App.Host.linux-x64-10.0.15', nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15),
   ('Microsoft.NETCore.App.Host.linux-x64-10.0.15-4+Ts5jpA', nix_Microsoft_NETCore_App_Host_linux_x64_10_0_15_4_Ts5jpA),
   ('Microsoft.NETCore.App.Host.linux-x64-11.0.0', nix_Microsoft_NETCore_App_Host_linux_x64_11_0_0),
+  ('Microsoft.NETCore.App.Host.linux-x64-3.1.32', nix_Microsoft_NETCore_App_Host_linux_x64_3_1_32),
   ('Microsoft.NETCore.App.Host.linux-x64-5.0.17', nix_Microsoft_NETCore_App_Host_linux_x64_5_0_17),
   ('Microsoft.NETCore.App.Host.linux-x64-6.0.36', nix_Microsoft_NETCore_App_Host_linux_x64_6_0_36),
   ('Microsoft.NETCore.App.Host.linux-x64-7.0.20', nix_Microsoft_NETCore_App_Host_linux_x64_7_0_20),
   ('Microsoft.NETCore.App.Host.linux-x64-8.0.34', nix_Microsoft_NETCore_App_Host_linux_x64_8_0_34),
   ('Microsoft.NETCore.App.Host.linux-x64-9.0.23', nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23),
   ('Microsoft.NETCore.App.Host.linux-x64-9.0.23-5401zjNq', nix_Microsoft_NETCore_App_Host_linux_x64_9_0_23_5401zjNq),
+  ('Microsoft.NETCore.App.Host.osx-arm64', nix_Microsoft_NETCore_App_Host_osx_arm64),
+  ('Microsoft.NETCore.App.Host.osx-x64', nix_Microsoft_NETCore_App_Host_osx_x64),
+  ('Microsoft.NETCore.App.Host.osx-x64-3.1.32', nix_Microsoft_NETCore_App_Host_osx_x64_3_1_32),
   ('Microsoft.NETCore.App.Ref', nix_Microsoft_NETCore_App_Ref),
   ('Microsoft.NETCore.App.Ref-10.0.15', nix_Microsoft_NETCore_App_Ref_10_0_15),
   ('Microsoft.NETCore.App.Ref-10.0.15-4+Ts5jpA', nix_Microsoft_NETCore_App_Ref_10_0_15_4_Ts5jpA),
   ('Microsoft.NETCore.App.Ref-11.0.0', nix_Microsoft_NETCore_App_Ref_11_0_0),
+  ('Microsoft.NETCore.App.Ref-3.1.0', nix_Microsoft_NETCore_App_Ref_3_1_0),
   ('Microsoft.NETCore.App.Ref-5.0.0', nix_Microsoft_NETCore_App_Ref_5_0_0),
   ('Microsoft.NETCore.App.Ref-6.0.36', nix_Microsoft_NETCore_App_Ref_6_0_36),
   ('Microsoft.NETCore.App.Ref-7.0.20', nix_Microsoft_NETCore_App_Ref_7_0_20),
@@ -26656,10 +26738,13 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETCore.App.Runtime.NativeAOT.linux-x64-10.0.15', nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_10_0_15),
   ('Microsoft.NETCore.App.Runtime.NativeAOT.linux-x64-10.0.15-4+Ts5jpA', nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_10_0_15_4_Ts5jpA),
   ('Microsoft.NETCore.App.Runtime.NativeAOT.linux-x64-11.0.0', nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64_11_0_0),
+  ('Microsoft.NETCore.App.Runtime.linux-arm64', nix_Microsoft_NETCore_App_Runtime_linux_arm64),
+  ('Microsoft.NETCore.App.Runtime.linux-arm64-3.1.32', nix_Microsoft_NETCore_App_Runtime_linux_arm64_3_1_32),
   ('Microsoft.NETCore.App.Runtime.linux-x64', nix_Microsoft_NETCore_App_Runtime_linux_x64),
   ('Microsoft.NETCore.App.Runtime.linux-x64-10.0.15', nix_Microsoft_NETCore_App_Runtime_linux_x64_10_0_15),
   ('Microsoft.NETCore.App.Runtime.linux-x64-10.0.15-4+Ts5jpA', nix_Microsoft_NETCore_App_Runtime_linux_x64_10_0_15_4_Ts5jpA),
   ('Microsoft.NETCore.App.Runtime.linux-x64-11.0.0', nix_Microsoft_NETCore_App_Runtime_linux_x64_11_0_0),
+  ('Microsoft.NETCore.App.Runtime.linux-x64-3.1.32', nix_Microsoft_NETCore_App_Runtime_linux_x64_3_1_32),
   ('Microsoft.NETCore.App.Runtime.linux-x64-5.0.17', nix_Microsoft_NETCore_App_Runtime_linux_x64_5_0_17),
   ('Microsoft.NETCore.App.Runtime.linux-x64-6.0.36', nix_Microsoft_NETCore_App_Runtime_linux_x64_6_0_36),
   ('Microsoft.NETCore.App.Runtime.linux-x64-7.0.20', nix_Microsoft_NETCore_App_Runtime_linux_x64_7_0_20),
@@ -26667,6 +26752,9 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETCore.App.Runtime.linux-x64-8.0.5', nix_Microsoft_NETCore_App_Runtime_linux_x64_8_0_5),
   ('Microsoft.NETCore.App.Runtime.linux-x64-9.0.23', nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23),
   ('Microsoft.NETCore.App.Runtime.linux-x64-9.0.23-vXCR5xzr', nix_Microsoft_NETCore_App_Runtime_linux_x64_9_0_23_vXCR5xzr),
+  ('Microsoft.NETCore.App.Runtime.osx-arm64', nix_Microsoft_NETCore_App_Runtime_osx_arm64),
+  ('Microsoft.NETCore.App.Runtime.osx-x64', nix_Microsoft_NETCore_App_Runtime_osx_x64),
+  ('Microsoft.NETCore.App.Runtime.osx-x64-3.1.32', nix_Microsoft_NETCore_App_Runtime_osx_x64_3_1_32),
   ('Microsoft.NETCore.DotNetAppHost', nix_Microsoft_NETCore_DotNetAppHost),
   ('Microsoft.NETCore.DotNetAppHost-10.0.15', nix_Microsoft_NETCore_DotNetAppHost_10_0_15),
   ('Microsoft.NETCore.DotNetAppHost-10.0.15-4+Ts5jpA', nix_Microsoft_NETCore_DotNetAppHost_10_0_15_4_Ts5jpA),
@@ -26698,6 +26786,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETFramework.ReferenceAssemblies.net35', nix_Microsoft_NETFramework_ReferenceAssemblies_net35),
   ('Microsoft.NETFramework.ReferenceAssemblies.net45', nix_Microsoft_NETFramework_ReferenceAssemblies_net45),
   ('Microsoft.NETFramework.ReferenceAssemblies.net452', nix_Microsoft_NETFramework_ReferenceAssemblies_net452),
+  ('Microsoft.NETFramework.ReferenceAssemblies.net46', nix_Microsoft_NETFramework_ReferenceAssemblies_net46),
   ('Microsoft.NETFramework.ReferenceAssemblies.net461', nix_Microsoft_NETFramework_ReferenceAssemblies_net461),
   ('Microsoft.NETFramework.ReferenceAssemblies.net461-1.0.0', nix_Microsoft_NETFramework_ReferenceAssemblies_net461_1_0_0),
   ('Microsoft.NETFramework.ReferenceAssemblies.net472', nix_Microsoft_NETFramework_ReferenceAssemblies_net472),
@@ -26875,7 +26964,9 @@ PACKAGES: Map[str, Package] = Map([
   ('Mono.Nat', nix_Mono_Nat),
   ('Mono.Nat-3.0.4', nix_Mono_Nat_3_0_4),
   ('Mono.Posix', nix_Mono_Posix),
+  ('Mono.Posix-5.4.0.201', nix_Mono_Posix_5_4_0_201),
   ('Mono.Posix.NETStandard', nix_Mono_Posix_NETStandard),
+  ('Mono.Posix.NETStandard-1.0.0', nix_Mono_Posix_NETStandard_1_0_0),
   ('Mono.Posix.NETStandard-5.20.1-preview', nix_Mono_Posix_NETStandard_5_20_1_preview),
   ('Mono.TextTemplating', nix_Mono_TextTemplating),
   ('Mono.Unix', nix_Mono_Unix),
@@ -26937,6 +27028,7 @@ PACKAGES: Map[str, Package] = Map([
   ('NGT', nix_NGT),
   ('NGettext', nix_NGettext),
   ('NJsonSchema', nix_NJsonSchema),
+  ('NJsonSchema-9.14.1', nix_NJsonSchema_9_14_1),
   ('NJsonSchema.Annotations', nix_NJsonSchema_Annotations),
   ('NLayer', nix_NLayer),
   ('NLayer.NAudioSupport', nix_NLayer_NAudioSupport),
@@ -27273,6 +27365,8 @@ PACKAGES: Map[str, Package] = Map([
   ('PolyType', nix_PolyType),
   ('Polyfill', nix_Polyfill),
   ('Portable.BouncyCastle', nix_Portable_BouncyCastle),
+  ('Portable.BouncyCastle-1.8.8', nix_Portable_BouncyCastle_1_8_8),
+  ('Portable.Xaml', nix_Portable_Xaml),
   ('PortfolioPerformance', nix_PortfolioPerformance),
   ('PotreeConverter', nix_PotreeConverter),
   ('PowerArgs', nix_PowerArgs),
@@ -27293,6 +27387,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Protocol-Redis', nix_Protocol_Redis),
   ('Protocol-Redis-Faster', nix_Protocol_Redis_Faster),
   ('PyF', nix_PyF),
+  ('QBittorrent.Client', nix_QBittorrent_Client),
   ('QRCoder', nix_QRCoder),
   ('Qoi.NetStandard', nix_Qoi_NetStandard),
   ('Quartz', nix_Quartz),
@@ -27967,6 +28062,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Reflection.Primitives-4.0.1', nix_System_Reflection_Primitives_4_0_1),
   ('System.Reflection.TypeExtensions', nix_System_Reflection_TypeExtensions),
   ('System.Reflection.TypeExtensions-4.3.0', nix_System_Reflection_TypeExtensions_4_3_0),
+  ('System.Reflection.TypeExtensions-4.4.0', nix_System_Reflection_TypeExtensions_4_4_0),
   ('System.Reflection.TypeExtensions-4.7.0', nix_System_Reflection_TypeExtensions_4_7_0),
   ('System.Resources.Extensions', nix_System_Resources_Extensions),
   ('System.Resources.Extensions-10.0.10', nix_System_Resources_Extensions_10_0_10),
@@ -28037,6 +28133,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Security.Cryptography.ProtectedData-11.0.1', nix_System_Security_Cryptography_ProtectedData_11_0_1),
   ('System.Security.Cryptography.ProtectedData-4.5.0', nix_System_Security_Cryptography_ProtectedData_4_5_0),
   ('System.Security.Cryptography.ProtectedData-4.7.0', nix_System_Security_Cryptography_ProtectedData_4_7_0),
+  ('System.Security.Cryptography.ProtectedData-5.0.0', nix_System_Security_Cryptography_ProtectedData_5_0_0),
   ('System.Security.Cryptography.ProtectedData-6.0.0', nix_System_Security_Cryptography_ProtectedData_6_0_0),
   ('System.Security.Cryptography.ProtectedData-8.0.0', nix_System_Security_Cryptography_ProtectedData_8_0_0),
   ('System.Security.Cryptography.X509Certificates', nix_System_Security_Cryptography_X509Certificates),
@@ -28137,6 +28234,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Threading.Timer', nix_System_Threading_Timer),
   ('System.Threading.Timer-4.3.0', nix_System_Threading_Timer_4_3_0),
   ('System.ValueTuple', nix_System_ValueTuple),
+  ('System.ValueTuple-4.4.0', nix_System_ValueTuple_4_4_0),
   ('System.ValueTuple-4.6.2', nix_System_ValueTuple_4_6_2),
   ('System.Web.Services.Description', nix_System_Web_Services_Description),
   ('System.Windows.Extensions', nix_System_Windows_Extensions),
@@ -47478,8 +47576,29 @@ PACKAGES: Map[str, Package] = Map([
   ('pyznap', nix_pyznap),
   ('pyzstd', nix_pyzstd),
   ('pyzy', nix_pyzy),
+  ('q', nix_q),
+  ('q-text-as-data', nix_q_text_as_data),
+  ('q2repro', nix_q2repro),
+  ('q4wine', nix_q4wine),
+  ('q6voiced', nix_q6voiced),
+  ('qFlipper', nix_qFlipper),
+  ('qadwaitadecorations', nix_qadwaitadecorations),
+  ('qaic', nix_qaic),
+  ('qalculate-gtk', nix_qalculate_gtk),
+  ('qalculate-qt', nix_qalculate_qt),
+  ('qarte', nix_qarte),
+  ('qaseprite', nix_qaseprite),
+  ('qastools', nix_qastools),
   ('qasync', nix_qasync),
   ('qbe', nix_qbe),
+  ('qbec', nix_qbec),
+  ('qbit-manage', nix_qbit_manage),
+  ('qbittorrent', nix_qbittorrent),
+  ('qbittorrent-cli', nix_qbittorrent_cli),
+  ('qbittorrent-enhanced', nix_qbittorrent_enhanced),
+  ('qbittorrent-enhanced-nox', nix_qbittorrent_enhanced_nox),
+  ('qbittorrent-nox', nix_qbittorrent_nox),
+  ('qbom', nix_qbom),
   ('qca', nix_qca),
   ('qcbor', nix_qcbor),
   ('qcheck', nix_qcheck),
@@ -47497,6 +47616,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qh3', nix_qh3),
   ('qhull', nix_qhull),
   ('qm-dsp', nix_qm_dsp),
+  ('qmasterpassword', nix_qmasterpassword),
   ('qml-box2d', nix_qml_box2d),
   ('qmltermwidget', nix_qmltermwidget),
   ('qmqtt', nix_qmqtt),
@@ -47864,6 +47984,10 @@ PACKAGES: Map[str, Package] = Map([
   ('runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl-4.3.2', nix_runtime_opensuse_42_1_x64_runtime_native_System_Security_Cryptography_OpenSsl_4_3_2),
   ('runtime.osx-arm64.Microsoft.DotNet.ILCompiler', nix_runtime_osx_arm64_Microsoft_DotNet_ILCompiler),
   ('runtime.osx-arm64.runtime.native.System.IO.Ports', nix_runtime_osx_arm64_runtime_native_System_IO_Ports),
+  ('runtime.osx-x64.Microsoft.NETCore.App', nix_runtime_osx_x64_Microsoft_NETCore_App),
+  ('runtime.osx-x64.Microsoft.NETCore.DotNetAppHost', nix_runtime_osx_x64_Microsoft_NETCore_DotNetAppHost),
+  ('runtime.osx-x64.Microsoft.NETCore.DotNetHostPolicy', nix_runtime_osx_x64_Microsoft_NETCore_DotNetHostPolicy),
+  ('runtime.osx-x64.Microsoft.NETCore.DotNetHostResolver', nix_runtime_osx_x64_Microsoft_NETCore_DotNetHostResolver),
   ('runtime.osx-x64.runtime.native.System.IO.Ports', nix_runtime_osx_x64_runtime_native_System_IO_Ports),
   ('runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple', nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_Apple),
   ('runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl', nix_runtime_osx_10_10_x64_runtime_native_System_Security_Cryptography_OpenSsl),
