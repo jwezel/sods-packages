@@ -23239,6 +23239,7 @@ from sods_packages.imported.nix_radcli import nix_radcli
 from sods_packages.imported.nix_radeontool import nix_radeontool
 from sods_packages.imported.nix_radeontop import nix_radeontop
 from sods_packages.imported.nix_radian import nix_radian
+from sods_packages.imported.nix_radian_0_8_0_wrapper import nix_radian_0_8_0_wrapper
 from sods_packages.imported.nix_radiance import nix_radiance
 from sods_packages.imported.nix_radicale import nix_radicale
 from sods_packages.imported.nix_radicle_artifact import nix_radicle_artifact
@@ -48359,6 +48360,7 @@ PACKAGES: Map[str, Package] = Map([
   ('radeontool', nix_radeontool),
   ('radeontop', nix_radeontop),
   ('radian', nix_radian),
+  ('radian-0.8.0-wrapper', nix_radian_0_8_0_wrapper),
   ('radiance', nix_radiance),
   ('radicale', nix_radicale),
   ('radicle-artifact', nix_radicle_artifact),
