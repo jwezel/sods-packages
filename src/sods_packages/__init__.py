@@ -2766,6 +2766,7 @@ from sods_packages.imported.nix_Regexp_Grammars import nix_Regexp_Grammars
 from sods_packages.imported.nix_Regexp_IPv6 import nix_Regexp_IPv6
 from sods_packages.imported.nix_Regexp_Trie import nix_Regexp_Trie
 from sods_packages.imported.nix_Remotion_Linq import nix_Remotion_Linq
+from sods_packages.imported.nix_Reposilite import nix_Reposilite
 from sods_packages.imported.nix_RestSharp import nix_RestSharp
 from sods_packages.imported.nix_RestSharp_Serializers_SystemTextJson import nix_RestSharp_Serializers_SystemTextJson
 from sods_packages.imported.nix_ReusableTasks import nix_ReusableTasks
@@ -23695,10 +23696,24 @@ from sods_packages.imported.nix_replay_node_cli import nix_replay_node_cli
 from sods_packages.imported.nix_replibyte import nix_replibyte
 from sods_packages.imported.nix_repline import nix_repline
 from sods_packages.imported.nix_replxx import nix_replxx
+from sods_packages.imported.nix_repocheck import nix_repocheck
+from sods_packages.imported.nix_repomix import nix_repomix
 from sods_packages.imported.nix_reporter import nix_reporter
 from sods_packages.imported.nix_reportlab import nix_reportlab
+from sods_packages.imported.nix_reposurgeon import nix_reposurgeon
+from sods_packages.imported.nix_repren import nix_repren
+from sods_packages.imported.nix_reprepro import nix_reprepro
+from sods_packages.imported.nix_repro_env import nix_repro_env
+from sods_packages.imported.nix_repro_get import nix_repro_get
 from sods_packages.imported.nix_reproc import nix_reproc
+from sods_packages.imported.nix_reproto import nix_reproto
+from sods_packages.imported.nix_reproxy import nix_reproxy
+from sods_packages.imported.nix_repseek import nix_repseek
+from sods_packages.imported.nix_reptor import nix_reptor
+from sods_packages.imported.nix_reptyr import nix_reptyr
 from sods_packages.imported.nix_req import nix_req
+from sods_packages.imported.nix_reqable import nix_reqable
+from sods_packages.imported.nix_requestly import nix_requestly
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_requests_file import nix_requests_file
 from sods_packages.imported.nix_requests_futures import nix_requests_futures
@@ -23707,7 +23722,15 @@ from sods_packages.imported.nix_requests_oauthlib import nix_requests_oauthlib
 from sods_packages.imported.nix_requests_toolbelt import nix_requests_toolbelt
 from sods_packages.imported.nix_requests_unixsocket import nix_requests_unixsocket
 from sods_packages.imported.nix_rerebase import nix_rerebase
+from sods_packages.imported.nix_reredirect import nix_reredirect
+from sods_packages.imported.nix_rerun import nix_rerun
 from sods_packages.imported.nix_resampy import nix_resampy
+from sods_packages.imported.nix_rescript_language_server import nix_rescript_language_server
+from sods_packages.imported.nix_rescrobbled import nix_rescrobbled
+from sods_packages.imported.nix_rescuetime import nix_rescuetime
+from sods_packages.imported.nix_resetti import nix_resetti
+from sods_packages.imported.nix_resgate import nix_resgate
+from sods_packages.imported.nix_reshape import nix_reshape
 from sods_packages.imported.nix_resholve import nix_resholve
 from sods_packages.imported.nix_resolv import nix_resolv
 from sods_packages.imported.nix_resource_pool import nix_resource_pool
@@ -28131,6 +28154,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Regexp-IPv6', nix_Regexp_IPv6),
   ('Regexp-Trie', nix_Regexp_Trie),
   ('Remotion.Linq', nix_Remotion_Linq),
+  ('Reposilite', nix_Reposilite),
   ('RestSharp', nix_RestSharp),
   ('RestSharp.Serializers.SystemTextJson', nix_RestSharp_Serializers_SystemTextJson),
   ('ReusableTasks', nix_ReusableTasks),
@@ -49060,10 +49084,24 @@ PACKAGES: Map[str, Package] = Map([
   ('replibyte', nix_replibyte),
   ('repline', nix_repline),
   ('replxx', nix_replxx),
+  ('repocheck', nix_repocheck),
+  ('repomix', nix_repomix),
   ('reporter', nix_reporter),
   ('reportlab', nix_reportlab),
+  ('reposurgeon', nix_reposurgeon),
+  ('repren', nix_repren),
+  ('reprepro', nix_reprepro),
+  ('repro-env', nix_repro_env),
+  ('repro-get', nix_repro_get),
   ('reproc', nix_reproc),
+  ('reproto', nix_reproto),
+  ('reproxy', nix_reproxy),
+  ('repseek', nix_repseek),
+  ('reptor', nix_reptor),
+  ('reptyr', nix_reptyr),
   ('req', nix_req),
+  ('reqable', nix_reqable),
+  ('requestly', nix_requestly),
   ('requests', nix_requests),
   ('requests-file', nix_requests_file),
   ('requests-futures', nix_requests_futures),
@@ -49072,7 +49110,15 @@ PACKAGES: Map[str, Package] = Map([
   ('requests-toolbelt', nix_requests_toolbelt),
   ('requests-unixsocket', nix_requests_unixsocket),
   ('rerebase', nix_rerebase),
+  ('reredirect', nix_reredirect),
+  ('rerun', nix_rerun),
   ('resampy', nix_resampy),
+  ('rescript-language-server', nix_rescript_language_server),
+  ('rescrobbled', nix_rescrobbled),
+  ('rescuetime', nix_rescuetime),
+  ('resetti', nix_resetti),
+  ('resgate', nix_resgate),
+  ('reshape', nix_reshape),
   ('resholve', nix_resholve),
   ('resolv', nix_resolv),
   ('resource-pool', nix_resource_pool),
