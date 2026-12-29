@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_cgal = package(
   name='cgal',
@@ -21,6 +22,7 @@ nix_cgal = package(
     nix_mpfr,
     nix_boost,
     nix_gmp_with_cxx,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Computational Geometry Algorithms Library',

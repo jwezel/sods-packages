@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods.pkgs import bzip2
 from sods.pkgs import zlib
 from sods_packages.imported.nix_gtest import nix_gtest
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_sexpp = package(
   name='sexpp',
@@ -24,6 +25,7 @@ nix_sexpp = package(
     bzip2,
     zlib,
     nix_gtest,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='S-expressions parser and generator C++ library, fully compliant to [https://people.csail.mit.edu/rivest/Sexp.txt]',

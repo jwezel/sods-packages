@@ -1,0 +1,51 @@
+{
+  "attr": "setupDebugInfoDirs",
+  "error": "setup-debug-info-dirs-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "setup-debug-info-dirs-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/z1li126if7ddwgvnl9d91g18ivis9214-setup-debug-info-dirs-hook.drv": {
+        "attr": "setup-debug-info-dirs-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/z1li126if7ddwgvnl9d91g18ivis9214-setup-debug-info-dirs-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "setup-debug-info-dirs-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "setup-debug-info-dirs-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/z1li126if7ddwgvnl9d91g18ivis9214-setup-debug-info-dirs-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "setup-debug-info-dirs-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "setup-debug-info-dirs-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

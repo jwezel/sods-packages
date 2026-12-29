@@ -25516,7 +25516,12 @@ from sods_packages.imported.nix_setuptools_generate import nix_setuptools_genera
 from sods_packages.imported.nix_setuptools_lint import nix_setuptools_lint
 from sods_packages.imported.nix_setuptools_rust import nix_setuptools_rust
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
+from sods_packages.imported.nix_seturgent import nix_seturgent
 from sods_packages.imported.nix_setxkbmap import nix_setxkbmap
+from sods_packages.imported.nix_setzer import nix_setzer
+from sods_packages.imported.nix_sev_snp_measure import nix_sev_snp_measure
+from sods_packages.imported.nix_seventeenlands import nix_seventeenlands
+from sods_packages.imported.nix_sewer import nix_sewer
 from sods_packages.imported.nix_sexp_cpp import nix_sexp_cpp
 from sods_packages.imported.nix_sexp_pretty import nix_sexp_pretty
 from sods_packages.imported.nix_sexpdata import nix_sexpdata
@@ -25525,9 +25530,21 @@ from sods_packages.imported.nix_sexplib_0_16_0 import nix_sexplib_0_16_0
 from sods_packages.imported.nix_sexplib0 import nix_sexplib0
 from sods_packages.imported.nix_sexplib0_0_16_0 import nix_sexplib0_0_16_0
 from sods_packages.imported.nix_sexpp import nix_sexpp
+from sods_packages.imported.nix_sextractor import nix_sextractor
+from sods_packages.imported.nix_seyren import nix_seyren
+from sods_packages.imported.nix_sfcgal import nix_sfcgal
+from sods_packages.imported.nix_sfeed import nix_sfeed
+from sods_packages.imported.nix_sfinx import nix_sfinx
+from sods_packages.imported.nix_sfizz import nix_sfizz
+from sods_packages.imported.nix_sfizz_ui import nix_sfizz_ui
+from sods_packages.imported.nix_sfm import nix_sfm
 from sods_packages.imported.nix_sfml import nix_sfml
 from sods_packages.imported.nix_sfml_3_0_2 import nix_sfml_3_0_2
+from sods_packages.imported.nix_sfrotz import nix_sfrotz
 from sods_packages.imported.nix_sfsexp import nix_sfsexp
+from sods_packages.imported.nix_sftool import nix_sftool
+from sods_packages.imported.nix_sftool_gui import nix_sftool_gui
+from sods_packages.imported.nix_sftpgo import nix_sftpgo
 from sods_packages.imported.nix_sg3_utils import nix_sg3_utils
 from sods_packages.imported.nix_sgp4 import nix_sgp4
 from sods_packages.imported.nix_sh import nix_sh
@@ -52378,7 +52395,12 @@ PACKAGES: Map[str, Package] = Map([
   ('setuptools-lint', nix_setuptools_lint),
   ('setuptools-rust', nix_setuptools_rust),
   ('setuptools-scm', nix_setuptools_scm),
+  ('seturgent', nix_seturgent),
   ('setxkbmap', nix_setxkbmap),
+  ('setzer', nix_setzer),
+  ('sev-snp-measure', nix_sev_snp_measure),
+  ('seventeenlands', nix_seventeenlands),
+  ('sewer', nix_sewer),
   ('sexp-cpp', nix_sexp_cpp),
   ('sexp_pretty', nix_sexp_pretty),
   ('sexpdata', nix_sexpdata),
@@ -52387,9 +52409,21 @@ PACKAGES: Map[str, Package] = Map([
   ('sexplib0', nix_sexplib0),
   ('sexplib0-0.16.0', nix_sexplib0_0_16_0),
   ('sexpp', nix_sexpp),
+  ('sextractor', nix_sextractor),
+  ('seyren', nix_seyren),
+  ('sfcgal', nix_sfcgal),
+  ('sfeed', nix_sfeed),
+  ('sfinx', nix_sfinx),
+  ('sfizz', nix_sfizz),
+  ('sfizz-ui', nix_sfizz_ui),
+  ('sfm', nix_sfm),
   ('sfml', nix_sfml),
   ('sfml-3.0.2', nix_sfml_3_0_2),
+  ('sfrotz', nix_sfrotz),
   ('sfsexp', nix_sfsexp),
+  ('sftool', nix_sftool),
+  ('sftool-gui', nix_sftool_gui),
+  ('sftpgo', nix_sftpgo),
   ('sg3_utils', nix_sg3_utils),
   ('sgp4', nix_sgp4),
   ('sh', nix_sh),

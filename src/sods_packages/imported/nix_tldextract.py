@@ -15,6 +15,21 @@ from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_requests_file import nix_requests_file
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_filelock import nix_filelock
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_types_toml import nix_types_toml
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_types_pyyaml import nix_types_pyyaml
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_tldextract = package(
   name='tldextract',
@@ -40,6 +55,21 @@ nix_tldextract = package(
     nix_requests_file,
     nix_python3,
     nix_filelock,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_charset_normalizer,
+    nix_pygments,
+    nix_pluggy,
+    nix_types_toml,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_types_pyyaml,
+    nix_pyyaml,
+    nix_installer,
+    nix_urllib3,
+    nix_pytest,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Python module to accurately separate the TLD from the domain of an URL',

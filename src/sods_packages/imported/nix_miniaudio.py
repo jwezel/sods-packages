@@ -10,6 +10,11 @@ from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_opusfile import nix_opusfile
 from sods_packages.imported.nix_sndio import nix_sndio
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_libopus import nix_libopus
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_miniaudio = package(
   name='miniaudio',
@@ -30,6 +35,11 @@ nix_miniaudio = package(
     nix_opusfile,
     nix_sndio,
     nix_alsa_lib,
+    nix_libopus,
+    nix_libcap,
+    nix_libogg,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Single header audio playback and capture library written in C',

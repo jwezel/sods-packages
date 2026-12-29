@@ -16,6 +16,14 @@ from sods_packages.imported.nix_glew import nix_glew
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_glu import nix_glu
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_sfml = package(
   name='sfml',
@@ -41,6 +49,14 @@ nix_sfml = package(
     nix_systemd_minimal_libs,
     nix_libxrender,
     nix_libjpeg_turbo,
+    nix_brotli,
+    nix_libxcb,
+    nix_libglvnd,
+    nix_glu,
+    nix_libogg,
+    nix_cmake,
+    nix_xorgproto,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Simple and fast multimedia library',

@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_tinycmmc import nix_tinycmmc
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_sexp_cpp = package(
   name='sexp-cpp',
@@ -21,6 +22,7 @@ nix_sexp_cpp = package(
   inputs=(
     nix_gtest,
     nix_tinycmmc,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='S-Expression parser for C++',
