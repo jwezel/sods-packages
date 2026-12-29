@@ -21491,6 +21491,7 @@ from sods_packages.imported.nix_plasma5support import nix_plasma5support
 from sods_packages.imported.nix_plasmavantage import nix_plasmavantage
 from sods_packages.imported.nix_plasmusic_toolbar import nix_plasmusic_toolbar
 from sods_packages.imported.nix_plasticity import nix_plasticity
+from sods_packages.imported.nix_plasticscm_client_complete import nix_plasticscm_client_complete
 from sods_packages.imported.nix_plasticscm_client_core_unwrapped import nix_plasticscm_client_core_unwrapped
 from sods_packages.imported.nix_plasticscm_client_gui import nix_plasticscm_client_gui
 from sods_packages.imported.nix_plasticscm_client_gui_unwrapped import nix_plasticscm_client_gui_unwrapped
@@ -45919,6 +45920,7 @@ PACKAGES: Map[str, Package] = Map([
   ('plasmavantage', nix_plasmavantage),
   ('plasmusic-toolbar', nix_plasmusic_toolbar),
   ('plasticity', nix_plasticity),
+  ('plasticscm-client-complete', nix_plasticscm_client_complete),
   ('plasticscm-client-core-unwrapped', nix_plasticscm_client_core_unwrapped),
   ('plasticscm-client-gui', nix_plasticscm_client_gui),
   ('plasticscm-client-gui-unwrapped', nix_plasticscm_client_gui_unwrapped),

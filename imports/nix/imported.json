@@ -132024,6 +132024,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_plasticity"
   },
+  "plasticscm-client-complete": {
+    "attr": "plasticscm-client-complete",
+    "module": "nix_plasticscm_client_complete",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_plasticscm_client_complete"
+  },
   "plasticscm-client-core-unwrapped": {
     "aliases": [
       "plasticscm-client-core"
