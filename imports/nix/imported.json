@@ -139622,6 +139622,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_caja"
   },
+  "python-cosmopolitan": {
+    "attr": "python-cosmopolitan",
+    "module": "nix_python_cosmopolitan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_cosmopolitan"
+  },
   "python-crontab": {
     "attr": "dependency:/nix/store/fqr8hrb7xq6ybv2bdwmgf5fljq58sqsz-python3.14-python-crontab-3.4.0.drv",
     "module": "nix_python_crontab",
@@ -139700,6 +139706,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_json_logger"
   },
+  "python-launcher": {
+    "attr": "python-launcher",
+    "module": "nix_python_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_launcher"
+  },
   "python-ldap": {
     "attr": "dependency:/nix/store/glrcq4mgp47p9bwxch8qb6kwfzlib826-python3.14-python-ldap-3.4.8.drv",
     "module": "nix_python_ldap",
@@ -139729,6 +139741,12 @@
     "module": "nix_python_manilaclient",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_manilaclient"
+  },
+  "python-matter-server": {
+    "attr": "python-matter-server",
+    "module": "nix_python_matter_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_matter_server"
   },
   "python-memcached": {
     "attr": "dependency:/nix/store/yrgkxslmczyy6ryvjx5q26mrqx6np0kx-python3.14-python-memcached-1.62.drv",
@@ -139860,7 +139878,19 @@
     "variable": "nix_python_yubico"
   },
   "python3": {
-    "attr": "dependency:/nix/store/wxclgk5616941k6944raf7qcpp96gr8l-python3-3.14.10.drv",
+    "aliases": [
+      "python311",
+      "python312",
+      "python313",
+      "python313FreeThreading",
+      "python314",
+      "python314FreeThreading",
+      "python315",
+      "python315FreeThreading",
+      "python316",
+      "python316FreeThreading"
+    ],
+    "attr": "python3",
     "module": "nix_python3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python3"
@@ -139890,6 +139920,9 @@
     "variable": "nix_python3_3_14_10_llm_0_38"
   },
   "python3-minimal": {
+    "aliases": [
+      "python3Minimal"
+    ],
     "attr": "dependency:/nix/store/ibzw9rj5vin11ix7mvj9pjb3fg6rzhyd-python3-minimal-3.14.10.drv",
     "module": "nix_python3_minimal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -139919,6 +139952,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pytorch_lightning"
   },
+  "pytr": {
+    "attr": "pytr",
+    "module": "nix_pytr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pytr"
+  },
+  "pytrainer": {
+    "attr": "pytrainer",
+    "module": "nix_pytrainer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pytrainer"
+  },
   "pytz": {
     "attr": "dependency:/nix/store/mk9vhv80nzazi7545xns6jvxmhlq5sms-python3.14-pytz-2026.5.drv",
     "module": "nix_pytz",
@@ -139943,6 +139988,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyunbound"
   },
+  "pyupgrade": {
+    "attr": "pyupgrade",
+    "module": "nix_pyupgrade",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyupgrade"
+  },
   "pyusb": {
     "attr": "dependency:/nix/store/xgkabvj2zg9f569f4h95630r41m2vdyv-python3.14-pyusb-1.3.1.drv",
     "module": "nix_pyusb",
@@ -139961,11 +140012,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyvirtualdisplay"
   },
+  "pywal16": {
+    "attr": "pywal16",
+    "module": "nix_pywal16",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pywal16"
+  },
+  "pywalfox-native": {
+    "attr": "pywalfox-native",
+    "module": "nix_pywalfox_native",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pywalfox_native"
+  },
+  "pywhisker": {
+    "attr": "pywhisker",
+    "module": "nix_pywhisker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pywhisker"
+  },
   "pyxdg": {
     "attr": "dependency:/nix/store/yjkd96p1i21z6xhy0r30cj1ljv82aawy-python3.14-pyxdg-0.28.drv",
     "module": "nix_pyxdg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyxdg"
+  },
+  "pyxel": {
+    "attr": "pyxel",
+    "module": "nix_pyxel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyxel"
   },
   "pyyaml": {
     "attr": "dependency:/nix/store/fd3kzj13x3vwk7fzqh85ih4l8vdqpdcw-python3.14-pyyaml-6.0.4.drv",
@@ -139991,11 +140066,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyzmq"
   },
+  "pyznap": {
+    "attr": "pyznap",
+    "module": "nix_pyznap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyznap"
+  },
   "pyzstd": {
     "attr": "dependency:/nix/store/9br09mpl8b3imzdvck8zfqhz9m2kqd59-python3.14-pyzstd-0.19.1.drv",
     "module": "nix_pyzstd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyzstd"
+  },
+  "pyzy": {
+    "attr": "pyzy",
+    "module": "nix_pyzy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyzy"
   },
   "qasync": {
     "attr": "dependency:/nix/store/5a8ml085vavalxiyfs7wbqjs5q9b4ldw-python3.14-qasync-0.28.0.drv",

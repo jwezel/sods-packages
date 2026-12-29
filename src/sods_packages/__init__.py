@@ -22733,6 +22733,7 @@ from sods_packages.imported.nix_python_barbicanclient import nix_python_barbican
 from sods_packages.imported.nix_python_bidi import nix_python_bidi
 from sods_packages.imported.nix_python_bitcoinlib import nix_python_bitcoinlib
 from sods_packages.imported.nix_python_caja import nix_python_caja
+from sods_packages.imported.nix_python_cosmopolitan import nix_python_cosmopolitan
 from sods_packages.imported.nix_python_crontab import nix_python_crontab
 from sods_packages.imported.nix_python_daemon import nix_python_daemon
 from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
@@ -22746,11 +22747,13 @@ from sods_packages.imported.nix_python_heatclient import nix_python_heatclient
 from sods_packages.imported.nix_python_hglib import nix_python_hglib
 from sods_packages.imported.nix_python_ironicclient import nix_python_ironicclient
 from sods_packages.imported.nix_python_json_logger import nix_python_json_logger
+from sods_packages.imported.nix_python_launcher import nix_python_launcher
 from sods_packages.imported.nix_python_ldap import nix_python_ldap
 from sods_packages.imported.nix_python_lorem import nix_python_lorem
 from sods_packages.imported.nix_python_magic import nix_python_magic
 from sods_packages.imported.nix_python_magnumclient import nix_python_magnumclient
 from sods_packages.imported.nix_python_manilaclient import nix_python_manilaclient
+from sods_packages.imported.nix_python_matter_server import nix_python_matter_server
 from sods_packages.imported.nix_python_memcached import nix_python_memcached
 from sods_packages.imported.nix_python_mistralclient import nix_python_mistralclient
 from sods_packages.imported.nix_python_mpd2 import nix_python_mpd2
@@ -22782,19 +22785,28 @@ from sods_packages.imported.nix_python3_openid import nix_python3_openid
 from sods_packages.imported.nix_python3_saml import nix_python3_saml
 from sods_packages.imported.nix_pythran import nix_pythran
 from sods_packages.imported.nix_pytorch_lightning import nix_pytorch_lightning
+from sods_packages.imported.nix_pytr import nix_pytr
+from sods_packages.imported.nix_pytrainer import nix_pytrainer
 from sods_packages.imported.nix_pytz import nix_pytz
 from sods_packages.imported.nix_pyu2f import nix_pyu2f
 from sods_packages.imported.nix_pyudev import nix_pyudev
 from sods_packages.imported.nix_pyunbound import nix_pyunbound
+from sods_packages.imported.nix_pyupgrade import nix_pyupgrade
 from sods_packages.imported.nix_pyusb import nix_pyusb
 from sods_packages.imported.nix_pyuv import nix_pyuv
 from sods_packages.imported.nix_pyvirtualdisplay import nix_pyvirtualdisplay
+from sods_packages.imported.nix_pywal16 import nix_pywal16
+from sods_packages.imported.nix_pywalfox_native import nix_pywalfox_native
+from sods_packages.imported.nix_pywhisker import nix_pywhisker
 from sods_packages.imported.nix_pyxdg import nix_pyxdg
+from sods_packages.imported.nix_pyxel import nix_pyxel
 from sods_packages.imported.nix_pyyaml import nix_pyyaml
 from sods_packages.imported.nix_pyyaml_env_tag import nix_pyyaml_env_tag
 from sods_packages.imported.nix_pyzbar import nix_pyzbar
 from sods_packages.imported.nix_pyzmq import nix_pyzmq
+from sods_packages.imported.nix_pyznap import nix_pyznap
 from sods_packages.imported.nix_pyzstd import nix_pyzstd
+from sods_packages.imported.nix_pyzy import nix_pyzy
 from sods_packages.imported.nix_qasync import nix_qasync
 from sods_packages.imported.nix_qbe import nix_qbe
 from sods_packages.imported.nix_qca import nix_qca
@@ -47390,6 +47402,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-bidi', nix_python_bidi),
   ('python-bitcoinlib', nix_python_bitcoinlib),
   ('python-caja', nix_python_caja),
+  ('python-cosmopolitan', nix_python_cosmopolitan),
   ('python-crontab', nix_python_crontab),
   ('python-daemon', nix_python_daemon),
   ('python-dateutil', nix_python_dateutil),
@@ -47403,11 +47416,13 @@ PACKAGES: Map[str, Package] = Map([
   ('python-hglib', nix_python_hglib),
   ('python-ironicclient', nix_python_ironicclient),
   ('python-json-logger', nix_python_json_logger),
+  ('python-launcher', nix_python_launcher),
   ('python-ldap', nix_python_ldap),
   ('python-lorem', nix_python_lorem),
   ('python-magic', nix_python_magic),
   ('python-magnumclient', nix_python_magnumclient),
   ('python-manilaclient', nix_python_manilaclient),
+  ('python-matter-server', nix_python_matter_server),
   ('python-memcached', nix_python_memcached),
   ('python-mistralclient', nix_python_mistralclient),
   ('python-mpd2', nix_python_mpd2),
@@ -47439,19 +47454,28 @@ PACKAGES: Map[str, Package] = Map([
   ('python3-saml', nix_python3_saml),
   ('pythran', nix_pythran),
   ('pytorch-lightning', nix_pytorch_lightning),
+  ('pytr', nix_pytr),
+  ('pytrainer', nix_pytrainer),
   ('pytz', nix_pytz),
   ('pyu2f', nix_pyu2f),
   ('pyudev', nix_pyudev),
   ('pyunbound', nix_pyunbound),
+  ('pyupgrade', nix_pyupgrade),
   ('pyusb', nix_pyusb),
   ('pyuv', nix_pyuv),
   ('pyvirtualdisplay', nix_pyvirtualdisplay),
+  ('pywal16', nix_pywal16),
+  ('pywalfox-native', nix_pywalfox_native),
+  ('pywhisker', nix_pywhisker),
   ('pyxdg', nix_pyxdg),
+  ('pyxel', nix_pyxel),
   ('pyyaml', nix_pyyaml),
   ('pyyaml-env-tag', nix_pyyaml_env_tag),
   ('pyzbar', nix_pyzbar),
   ('pyzmq', nix_pyzmq),
+  ('pyznap', nix_pyznap),
   ('pyzstd', nix_pyzstd),
+  ('pyzy', nix_pyzy),
   ('qasync', nix_qasync),
   ('qbe', nix_qbe),
   ('qca', nix_qca),
