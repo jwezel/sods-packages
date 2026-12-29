@@ -25166,6 +25166,7 @@ from sods_packages.imported.nix_scala_runners import nix_scala_runners
 from sods_packages.imported.nix_scalable_cli import nix_scalable_cli
 from sods_packages.imported.nix_scalafix import nix_scalafix
 from sods_packages.imported.nix_scalafix_java_deps import nix_scalafix_java_deps
+from sods_packages.imported.nix_scalafmt import nix_scalafmt
 from sods_packages.imported.nix_scalapack import nix_scalapack
 from sods_packages.imported.nix_scaleft import nix_scaleft
 from sods_packages.imported.nix_scalene import nix_scalene
@@ -52066,6 +52067,7 @@ PACKAGES: Map[str, Package] = Map([
   ('scalable-cli', nix_scalable_cli),
   ('scalafix', nix_scalafix),
   ('scalafix-java-deps', nix_scalafix_java_deps),
+  ('scalafmt', nix_scalafmt),
   ('scalapack', nix_scalapack),
   ('scaleft', nix_scaleft),
   ('scalene', nix_scalene),
