@@ -57889,6 +57889,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dotmatch"
   },
+  "dotnet-aspnetcore-runtime": {
+    "attr": "dotnet-aspnetcore-runtime",
+    "module": "nix_dotnet_aspnetcore_runtime_8_0_34",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dotnet_aspnetcore_runtime_8_0_34"
+  },
   "dotnet-aspnetcore-runtime-wrapped": {
     "aliases": [
       "dotnet-aspnetcore_10",
@@ -158127,6 +158133,12 @@
     "module": "nix_shogun",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shogun"
+  },
+  "shoko": {
+    "attr": "shoko",
+    "module": "nix_shoko",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shoko"
   },
   "shoko-webui": {
     "attr": "shoko-webui",

@@ -9531,6 +9531,7 @@ from sods_packages.imported.nix_dotfiles import nix_dotfiles
 from sods_packages.imported.nix_dotgen import nix_dotgen
 from sods_packages.imported.nix_dotherside import nix_dotherside
 from sods_packages.imported.nix_dotmatch import nix_dotmatch
+from sods_packages.imported.nix_dotnet_aspnetcore_runtime_8_0_34 import nix_dotnet_aspnetcore_runtime_8_0_34
 from sods_packages.imported.nix_dotnet_aspnetcore_runtime_wrapped import nix_dotnet_aspnetcore_runtime_wrapped
 from sods_packages.imported.nix_dotnet_ef import nix_dotnet_ef
 from sods_packages.imported.nix_dotnet_format import nix_dotnet_format
@@ -25757,6 +25758,7 @@ from sods_packages.imported.nix_shocco import nix_shocco
 from sods_packages.imported.nix_shod import nix_shod
 from sods_packages.imported.nix_shogihome import nix_shogihome
 from sods_packages.imported.nix_shogun import nix_shogun
+from sods_packages.imported.nix_shoko import nix_shoko
 from sods_packages.imported.nix_shoko_webui import nix_shoko_webui
 from sods_packages.imported.nix_shopify import nix_shopify
 from sods_packages.imported.nix_shopify_spy import nix_shopify_spy
@@ -36768,6 +36770,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dotgen', nix_dotgen),
   ('dotherside', nix_dotherside),
   ('dotmatch', nix_dotmatch),
+  ('dotnet-aspnetcore-runtime', nix_dotnet_aspnetcore_runtime_8_0_34),
   ('dotnet-aspnetcore-runtime-wrapped', nix_dotnet_aspnetcore_runtime_wrapped),
   ('dotnet-ef', nix_dotnet_ef),
   ('dotnet-format', nix_dotnet_format),
@@ -52994,6 +52997,7 @@ PACKAGES: Map[str, Package] = Map([
   ('shod', nix_shod),
   ('shogihome', nix_shogihome),
   ('shogun', nix_shogun),
+  ('shoko', nix_shoko),
   ('shoko-webui', nix_shoko_webui),
   ('shopify', nix_shopify),
   ('shopify-spy', nix_shopify_spy),
