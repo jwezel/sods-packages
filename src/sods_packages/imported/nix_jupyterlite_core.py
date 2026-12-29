@@ -4,6 +4,25 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_jupyter_core import nix_jupyter_core
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_doit import nix_doit
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_traitlets import nix_traitlets
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_hatchling import nix_hatchling
 
 nix_jupyterlite_core = package(
   name='jupyterlite-core',
@@ -18,6 +37,27 @@ nix_jupyterlite_core = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   source_root='py/jupyterlite-core',
+  inputs=(
+    nix_packaging,
+    nix_toml,
+    nix_jupyter_core,
+    nix_platformdirs,
+    nix_pluggy,
+    nix_doit,
+    nix_editables,
+    nix_wheel,
+    nix_installer,
+    nix_traitlets,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_zipp,
+    nix_importlib_metadata,
+    nix_cloudpickle,
+    nix_tomlkit,
+    nix_python3,
+    nix_pycparser,
+    nix_hatchling,
+  ),
   impure_host_toolchain=True,
   synopsis='Wasm powered Jupyter running in the browser',
   home_page='https://github.com/jupyterlite/jupyterlite',

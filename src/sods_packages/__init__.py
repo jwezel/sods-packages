@@ -26811,11 +26811,23 @@ from sods_packages.imported.nix_speech_to_phrase import nix_speech_to_phrase
 from sods_packages.imported.nix_speech_tools import nix_speech_tools
 from sods_packages.imported.nix_speechrecognition import nix_speechrecognition
 from sods_packages.imported.nix_speed_dreams import nix_speed_dreams
+from sods_packages.imported.nix_speedcrunch import nix_speedcrunch
+from sods_packages.imported.nix_speedify import nix_speedify
+from sods_packages.imported.nix_speedread import nix_speedread
+from sods_packages.imported.nix_speedscope import nix_speedscope
+from sods_packages.imported.nix_speedtest import nix_speedtest
+from sods_packages.imported.nix_speedtest_cli import nix_speedtest_cli
+from sods_packages.imported.nix_speedtest_go import nix_speedtest_go
+from sods_packages.imported.nix_speedtest_rs import nix_speedtest_rs
+from sods_packages.imported.nix_speedtest_tracker import nix_speedtest_tracker
 from sods_packages.imported.nix_speex import nix_speex
 from sods_packages.imported.nix_speex_1_0_0 import nix_speex_1_0_0
 from sods_packages.imported.nix_speexdsp import nix_speexdsp
 from sods_packages.imported.nix_spef_parser import nix_spef_parser
+from sods_packages.imported.nix_spek import nix_spek
+from sods_packages.imported.nix_spellchecker_cli import nix_spellchecker_cli
 from sods_packages.imported.nix_spelll import nix_spelll
+from sods_packages.imported.nix_spf_engine import nix_spf_engine
 from sods_packages.imported.nix_spglib import nix_spglib
 from sods_packages.imported.nix_sphinx import nix_sphinx
 from sods_packages.imported.nix_sphinx_9_1_0 import nix_sphinx_9_1_0
@@ -26826,12 +26838,15 @@ from sods_packages.imported.nix_sphinx_basic_ng import nix_sphinx_basic_ng
 from sods_packages.imported.nix_sphinx_better_theme import nix_sphinx_better_theme
 from sods_packages.imported.nix_sphinx_copybutton import nix_sphinx_copybutton
 from sods_packages.imported.nix_sphinx_design import nix_sphinx_design
+from sods_packages.imported.nix_sphinx_gallery import nix_sphinx_gallery
 from sods_packages.imported.nix_sphinx_inline_tabs import nix_sphinx_inline_tabs
 from sods_packages.imported.nix_sphinx_issues import nix_sphinx_issues
 from sods_packages.imported.nix_sphinx_jinja import nix_sphinx_jinja
+from sods_packages.imported.nix_sphinx_lint import nix_sphinx_lint
 from sods_packages.imported.nix_sphinx_lv2_theme import nix_sphinx_lv2_theme
 from sods_packages.imported.nix_sphinx_pytest import nix_sphinx_pytest
 from sods_packages.imported.nix_sphinx_rtd_theme import nix_sphinx_rtd_theme
+from sods_packages.imported.nix_sphinx_serve import nix_sphinx_serve
 from sods_packages.imported.nix_sphinxcontrib_applehelp import nix_sphinxcontrib_applehelp
 from sods_packages.imported.nix_sphinxcontrib_devhelp import nix_sphinxcontrib_devhelp
 from sods_packages.imported.nix_sphinxcontrib_htmlhelp import nix_sphinxcontrib_htmlhelp
@@ -26843,6 +26858,7 @@ from sods_packages.imported.nix_sphinxcontrib_serializinghtml import nix_sphinxc
 from sods_packages.imported.nix_sphinxcontrib_websupport import nix_sphinxcontrib_websupport
 from sods_packages.imported.nix_sphinxcontrib_youtube import nix_sphinxcontrib_youtube
 from sods_packages.imported.nix_sphinxext_opengraph import nix_sphinxext_opengraph
+from sods_packages.imported.nix_sphinxsearch import nix_sphinxsearch
 from sods_packages.imported.nix_sphinxygen import nix_sphinxygen
 from sods_packages.imported.nix_spice import nix_spice
 from sods_packages.imported.nix_spice_gtk import nix_spice_gtk
@@ -54819,11 +54835,23 @@ PACKAGES: Map[str, Package] = Map([
   ('speech_tools', nix_speech_tools),
   ('speechrecognition', nix_speechrecognition),
   ('speed-dreams', nix_speed_dreams),
+  ('speedcrunch', nix_speedcrunch),
+  ('speedify', nix_speedify),
+  ('speedread', nix_speedread),
+  ('speedscope', nix_speedscope),
+  ('speedtest', nix_speedtest),
+  ('speedtest-cli', nix_speedtest_cli),
+  ('speedtest-go', nix_speedtest_go),
+  ('speedtest-rs', nix_speedtest_rs),
+  ('speedtest-tracker', nix_speedtest_tracker),
   ('speex', nix_speex),
   ('speex-1.0.0', nix_speex_1_0_0),
   ('speexdsp', nix_speexdsp),
   ('spef-parser', nix_spef_parser),
+  ('spek', nix_spek),
+  ('spellchecker-cli', nix_spellchecker_cli),
   ('spelll', nix_spelll),
+  ('spf-engine', nix_spf_engine),
   ('spglib', nix_spglib),
   ('sphinx', nix_sphinx),
   ('sphinx-9.1.0', nix_sphinx_9_1_0),
@@ -54834,12 +54862,15 @@ PACKAGES: Map[str, Package] = Map([
   ('sphinx-better-theme', nix_sphinx_better_theme),
   ('sphinx-copybutton', nix_sphinx_copybutton),
   ('sphinx-design', nix_sphinx_design),
+  ('sphinx-gallery', nix_sphinx_gallery),
   ('sphinx-inline-tabs', nix_sphinx_inline_tabs),
   ('sphinx-issues', nix_sphinx_issues),
   ('sphinx-jinja', nix_sphinx_jinja),
+  ('sphinx-lint', nix_sphinx_lint),
   ('sphinx-lv2-theme', nix_sphinx_lv2_theme),
   ('sphinx-pytest', nix_sphinx_pytest),
   ('sphinx-rtd-theme', nix_sphinx_rtd_theme),
+  ('sphinx-serve', nix_sphinx_serve),
   ('sphinxcontrib-applehelp', nix_sphinxcontrib_applehelp),
   ('sphinxcontrib-devhelp', nix_sphinxcontrib_devhelp),
   ('sphinxcontrib-htmlhelp', nix_sphinxcontrib_htmlhelp),
@@ -54851,6 +54882,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sphinxcontrib-websupport', nix_sphinxcontrib_websupport),
   ('sphinxcontrib-youtube', nix_sphinxcontrib_youtube),
   ('sphinxext-opengraph', nix_sphinxext_opengraph),
+  ('sphinxsearch', nix_sphinxsearch),
   ('sphinxygen', nix_sphinxygen),
   ('spice', nix_spice),
   ('spice-gtk', nix_spice_gtk),

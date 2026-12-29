@@ -59,6 +59,8 @@ from sods_packages.imported.nix_libxfixes import nix_libxfixes
 from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_pkg_config import nix_pkg_config
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_speed_dreams = package(
   name='speed-dreams',
@@ -130,6 +132,8 @@ nix_speed_dreams = package(
     nix_nghttp3,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_pkg_config,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Car racing game - TORCS fork with more experimental approach',

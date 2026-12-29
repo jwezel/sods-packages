@@ -4,6 +4,15 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_doit = package(
   name='doit',
@@ -16,6 +25,17 @@ nix_doit = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_toml,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
+    nix_zipp,
+    nix_importlib_metadata,
+    nix_cloudpickle,
+    nix_python3,
+  ),
   impure_host_toolchain=True,
   synopsis='Task management & automation tool',
   home_page='https://pydoit.org/',
