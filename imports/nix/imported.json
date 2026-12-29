@@ -145034,23 +145034,155 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_reiser4progs"
   },
+  "reknife": {
+    "attr": "reknife",
+    "module": "nix_reknife",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reknife"
+  },
+  "rekor-cli": {
+    "attr": "rekor-cli",
+    "module": "nix_rekor_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rekor_cli"
+  },
+  "rekor-server": {
+    "attr": "rekor-server",
+    "module": "nix_rekor_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rekor_server"
+  },
+  "release-plz": {
+    "attr": "release-plz",
+    "module": "nix_release_plz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_release_plz"
+  },
+  "relic": {
+    "attr": "relic",
+    "module": "nix_relic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_relic"
+  },
   "relude": {
     "attr": "dependency:/nix/store/sbmndr80392bfgga8pk8jpq4cfr0myf2-relude-1.2.2.2.drv",
     "module": "nix_relude",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_relude"
   },
+  "remake": {
+    "attr": "remake",
+    "module": "nix_remake",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remake"
+  },
+  "remark42": {
+    "attr": "remark42",
+    "module": "nix_remark42",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remark42"
+  },
+  "remarkable-mouse": {
+    "attr": "remarkable-mouse",
+    "module": "nix_remarkable_mouse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remarkable_mouse"
+  },
+  "remarkable-toolchain": {
+    "attr": "remarkable-toolchain",
+    "module": "nix_remarkable_toolchain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remarkable_toolchain"
+  },
+  "remarkable2-toolchain": {
+    "attr": "remarkable2-toolchain",
+    "module": "nix_remarkable2_toolchain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remarkable2_toolchain"
+  },
   "remarshal": {
-    "attr": "dependency:/nix/store/bxdzjdc88sk48hmrga9s5w80fnr1zacy-python3.14-remarshal-2.1.4.drv",
+    "attr": "remarshal",
     "module": "nix_remarshal",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_remarshal"
   },
+  "rembg": {
+    "attr": "rembg",
+    "module": "nix_rembg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rembg"
+  },
+  "remctl": {
+    "attr": "remctl",
+    "module": "nix_remctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remctl"
+  },
+  "remind": {
+    "attr": "remind",
+    "module": "nix_remind",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remind"
+  },
+  "remkrom": {
+    "attr": "remkrom",
+    "module": "nix_remkrom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remkrom"
+  },
+  "remmina": {
+    "attr": "remmina",
+    "module": "nix_remmina",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remmina"
+  },
+  "remnote": {
+    "attr": "remnote",
+    "module": "nix_remnote",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remnote"
+  },
+  "remod": {
+    "attr": "remod",
+    "module": "nix_remod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remod"
+  },
+  "remontoire": {
+    "attr": "remontoire",
+    "module": "nix_remontoire",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remontoire"
+  },
+  "remote-exec": {
+    "attr": "remote-exec",
+    "module": "nix_remote_exec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remote_exec"
+  },
+  "remote-touchpad": {
+    "attr": "remote-touchpad",
+    "module": "nix_remote_touchpad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_remote_touchpad"
+  },
+  "ren-find": {
+    "attr": "ren-find",
+    "module": "nix_ren_find",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ren_find"
+  },
   "rename": {
-    "attr": "dependency:/nix/store/diizcx03yl4cmjkqyzxzn0q3lrwxqhpy-perl5.42.3-rename-1.16.3.drv",
+    "attr": "rename",
     "module": "nix_rename",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rename"
+  },
+  "renameutils": {
+    "attr": "renameutils",
+    "module": "nix_renameutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_renameutils"
   },
   "rencode": {
     "attr": "dependency:/nix/store/9kli7rz8zf4g608fjl0qv08nwlg37g30-python3.14-rencode-1.0.8.drv",

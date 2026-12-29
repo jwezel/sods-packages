@@ -23616,9 +23616,31 @@ from sods_packages.imported.nix_regrippy import nix_regrippy
 from sods_packages.imported.nix_rehex import nix_rehex
 from sods_packages.imported.nix_reindeer import nix_reindeer
 from sods_packages.imported.nix_reiser4progs import nix_reiser4progs
+from sods_packages.imported.nix_reknife import nix_reknife
+from sods_packages.imported.nix_rekor_cli import nix_rekor_cli
+from sods_packages.imported.nix_rekor_server import nix_rekor_server
+from sods_packages.imported.nix_release_plz import nix_release_plz
+from sods_packages.imported.nix_relic import nix_relic
 from sods_packages.imported.nix_relude import nix_relude
+from sods_packages.imported.nix_remake import nix_remake
+from sods_packages.imported.nix_remark42 import nix_remark42
+from sods_packages.imported.nix_remarkable_mouse import nix_remarkable_mouse
+from sods_packages.imported.nix_remarkable_toolchain import nix_remarkable_toolchain
+from sods_packages.imported.nix_remarkable2_toolchain import nix_remarkable2_toolchain
 from sods_packages.imported.nix_remarshal import nix_remarshal
+from sods_packages.imported.nix_rembg import nix_rembg
+from sods_packages.imported.nix_remctl import nix_remctl
+from sods_packages.imported.nix_remind import nix_remind
+from sods_packages.imported.nix_remkrom import nix_remkrom
+from sods_packages.imported.nix_remmina import nix_remmina
+from sods_packages.imported.nix_remnote import nix_remnote
+from sods_packages.imported.nix_remod import nix_remod
+from sods_packages.imported.nix_remontoire import nix_remontoire
+from sods_packages.imported.nix_remote_exec import nix_remote_exec
+from sods_packages.imported.nix_remote_touchpad import nix_remote_touchpad
+from sods_packages.imported.nix_ren_find import nix_ren_find
 from sods_packages.imported.nix_rename import nix_rename
+from sods_packages.imported.nix_renameutils import nix_renameutils
 from sods_packages.imported.nix_rencode import nix_rencode
 from sods_packages.imported.nix_renpy import nix_renpy
 from sods_packages.imported.nix_replace_megaparsec import nix_replace_megaparsec
@@ -48910,9 +48932,31 @@ PACKAGES: Map[str, Package] = Map([
   ('rehex', nix_rehex),
   ('reindeer', nix_reindeer),
   ('reiser4progs', nix_reiser4progs),
+  ('reknife', nix_reknife),
+  ('rekor-cli', nix_rekor_cli),
+  ('rekor-server', nix_rekor_server),
+  ('release-plz', nix_release_plz),
+  ('relic', nix_relic),
   ('relude', nix_relude),
+  ('remake', nix_remake),
+  ('remark42', nix_remark42),
+  ('remarkable-mouse', nix_remarkable_mouse),
+  ('remarkable-toolchain', nix_remarkable_toolchain),
+  ('remarkable2-toolchain', nix_remarkable2_toolchain),
   ('remarshal', nix_remarshal),
+  ('rembg', nix_rembg),
+  ('remctl', nix_remctl),
+  ('remind', nix_remind),
+  ('remkrom', nix_remkrom),
+  ('remmina', nix_remmina),
+  ('remnote', nix_remnote),
+  ('remod', nix_remod),
+  ('remontoire', nix_remontoire),
+  ('remote-exec', nix_remote_exec),
+  ('remote-touchpad', nix_remote_touchpad),
+  ('ren-find', nix_ren_find),
   ('rename', nix_rename),
+  ('renameutils', nix_renameutils),
   ('rencode', nix_rencode),
   ('renpy', nix_renpy),
   ('replace-megaparsec', nix_replace_megaparsec),
