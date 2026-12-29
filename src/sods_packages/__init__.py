@@ -26124,6 +26124,8 @@ from sods_packages.imported.nix_simulide import nix_simulide
 from sods_packages.imported.nix_simutrans import nix_simutrans
 from sods_packages.imported.nix_sing_box import nix_sing_box
 from sods_packages.imported.nix_sing_box_dashboard import nix_sing_box_dashboard
+from sods_packages.imported.nix_sing_geoip import nix_sing_geoip
+from sods_packages.imported.nix_sing_geoip_go_modules import nix_sing_geoip_go_modules
 from sods_packages.imported.nix_sing_geosite import nix_sing_geosite
 from sods_packages.imported.nix_single_file_cli import nix_single_file_cli
 from sods_packages.imported.nix_singleton_bool import nix_singleton_bool
@@ -53755,6 +53757,8 @@ PACKAGES: Map[str, Package] = Map([
   ('simutrans', nix_simutrans),
   ('sing-box', nix_sing_box),
   ('sing-box-dashboard', nix_sing_box_dashboard),
+  ('sing-geoip', nix_sing_geoip),
+  ('sing-geoip-go-modules', nix_sing_geoip_go_modules),
   ('sing-geosite', nix_sing_geosite),
   ('single-file-cli', nix_single_file_cli),
   ('singleton-bool', nix_singleton_bool),

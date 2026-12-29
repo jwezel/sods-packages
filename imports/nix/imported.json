@@ -160348,6 +160348,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sing_box_dashboard"
   },
+  "sing-geoip": {
+    "attr": "sing-geoip",
+    "module": "nix_sing_geoip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sing_geoip"
+  },
+  "sing-geoip-go-modules": {
+    "attr": "sing-geoip-go-modules",
+    "module": "nix_sing_geoip_go_modules",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sing_geoip_go_modules"
+  },
   "sing-geosite": {
     "attr": "sing-geosite",
     "module": "nix_sing_geosite",
