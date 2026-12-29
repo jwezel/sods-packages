@@ -17,6 +17,30 @@ from sods_packages.imported.nix_requests_unixsocket import nix_requests_unixsock
 from sods_packages.imported.nix_requests_toolbelt import nix_requests_toolbelt
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_py import nix_py
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_tempora import nix_tempora
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_typer import nix_typer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_cheroot = package(
   name='cheroot',
@@ -43,6 +67,30 @@ nix_cheroot = package(
     nix_requests_toolbelt,
     nix_requests,
     nix_python3,
+    nix_jaraco_context,
+    nix_packaging,
+    nix_rich,
+    nix_py,
+    nix_idna,
+    nix_vcs_versioning,
+    nix_charset_normalizer,
+    nix_tempora,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_annotated_doc,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_typer,
+    nix_urllib3,
+    nix_pytest,
+    nix_shellingham,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='High-performance, pure-Python HTTP',

@@ -9,6 +9,16 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_pyjwt import nix_pyjwt
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_msal = package(
   name='msal',
@@ -27,6 +37,16 @@ nix_msal = package(
     nix_pyjwt,
     nix_requests,
     nix_python3,
+    nix_packaging,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_installer,
+    nix_urllib3,
+    nix_cffi,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Library to access the Microsoft Cloud by supporting authentication of users with Microsoft Azure Active Directory accounts (AAD) and Microsoft Accounts (MSA) using industry standard OAuth2 and OpenID Connect',

@@ -23,6 +23,59 @@ from sods_packages.imported.nix_gevent import nix_gevent
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_orderedmultidict import nix_orderedmultidict
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_zope_event import nix_zope_event
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_starlette import nix_starlette
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_xmltodict import nix_xmltodict
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_furl import nix_furl
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_mock import nix_mock
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_xxhash import nix_xxhash
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_zope_interface import nix_zope_interface
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_mocket = package(
   name='mocket',
@@ -55,6 +108,59 @@ nix_mocket = package(
     nix_requests,
     nix_python3,
     nix_hatchling,
+    nix_frozenlist,
+    nix_packaging,
+    nix_six,
+    nix_toml,
+    nix_anyio,
+    nix_greenlet,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_pygments,
+    nix_pluggy,
+    nix_orderedmultidict,
+    nix_httpcore,
+    nix_multidict,
+    nix_annotated_doc,
+    nix_zope_event,
+    nix_nss_cacert,
+    nix_editables,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_brotli,
+    nix_starlette,
+    nix_propcache,
+    nix_pycares,
+    nix_referencing,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_aiosignal,
+    nix_pathspec,
+    nix_jsonschema_specifications,
+    nix_zipp,
+    nix_importlib_metadata,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_aiohappyeyeballs,
+    nix_xmltodict,
+    nix_pydantic,
+    nix_furl,
+    nix_cffi,
+    nix_aiodns,
+    nix_mock,
+    nix_yarl,
+    nix_xxhash,
+    nix_tomlkit,
+    nix_ply,
+    nix_pytest,
+    nix_jsonpath_ng,
+    nix_zope_interface,
+    nix_rpds_py,
+    nix_certifi,
+    nix_pycparser,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Socket mock framework for all kinds of sockets including web-clients',

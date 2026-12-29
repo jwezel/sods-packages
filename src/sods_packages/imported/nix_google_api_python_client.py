@@ -11,6 +11,29 @@ from sods_packages.imported.nix_uritemplate import nix_uritemplate
 from sods_packages.imported.nix_google_auth_httplib2 import nix_google_auth_httplib2
 from sods_packages.imported.nix_httplib2 import nix_httplib2
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_proto_plus import nix_proto_plus
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_google_api_python_client = package(
   name='google-api-python-client',
@@ -32,6 +55,29 @@ nix_google_api_python_client = package(
     nix_google_auth_httplib2,
     nix_httplib2,
     nix_python3,
+    nix_pyasn1,
+    nix_packaging,
+    nix_idna,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_re2,
+    nix_cryptography,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_pyparsing,
+    nix_icu4c,
+    nix_googleapis_common_protos,
+    nix_installer,
+    nix_proto_plus,
+    nix_urllib3,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_pyasn1_modules,
+    nix_grpc,
+    nix_requests,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis="Official Python client library for Google's discovery based APIs",

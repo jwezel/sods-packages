@@ -8,6 +8,28 @@ from sods_packages.imported.nix_pook import nix_pook
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pytest import nix_pytest
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_orderedmultidict import nix_orderedmultidict
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_xmltodict import nix_xmltodict
+from sods_packages.imported.nix_furl import nix_furl
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
 
 nix_pytest_pook = package(
   name='pytest-pook',
@@ -26,6 +48,28 @@ nix_pytest_pook = package(
     nix_python3,
     nix_pytest,
     nix_hatchling,
+    nix_packaging,
+    nix_six,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_orderedmultidict,
+    nix_editables,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_referencing,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_jsonschema_specifications,
+    nix_xmltodict,
+    nix_furl,
+    nix_tomlkit,
+    nix_ply,
+    nix_jsonpath_ng,
+    nix_rpds_py,
   ),
   impure_host_toolchain=True,
   synopsis='Pytest plugin for pook',

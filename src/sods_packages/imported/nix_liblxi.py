@@ -8,6 +8,12 @@ from sods_packages.imported.nix_rpcsvc_proto import nix_rpcsvc_proto
 from sods_packages.imported.nix_libtirpc import nix_libtirpc
 from sods_packages.imported.nix_avahi import nix_avahi
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_liblxi = package(
   name='liblxi',
@@ -25,6 +31,12 @@ nix_liblxi = package(
     nix_libtirpc,
     nix_avahi,
     nix_libxml2_2_15_4,
+    nix_krb5,
+    nix_cmake,
+    nix_meson,
+    nix_python3,
+    nix_libxml2,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Library for communicating with LXI compatible instruments',

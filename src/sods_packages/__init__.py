@@ -23246,6 +23246,7 @@ from sods_packages.imported.nix_pypy import nix_pypy
 from sods_packages.imported.nix_pypy3_10 import nix_pypy3_10
 from sods_packages.imported.nix_pypy3_11 import nix_pypy3_11
 from sods_packages.imported.nix_pypytools import nix_pypytools
+from sods_packages.imported.nix_pyqrcode import nix_pyqrcode
 from sods_packages.imported.nix_pyqt_builder import nix_pyqt_builder
 from sods_packages.imported.nix_pyqt5 import nix_pyqt5
 from sods_packages.imported.nix_pyqt5_sip import nix_pyqt5_sip
@@ -25210,14 +25211,33 @@ from sods_packages.imported.nix_scipopt_zimpl import nix_scipopt_zimpl
 from sods_packages.imported.nix_scipy import nix_scipy
 from sods_packages.imported.nix_scite import nix_scite
 from sods_packages.imported.nix_scitokens_cpp import nix_scitokens_cpp
+from sods_packages.imported.nix_scli import nix_scli
+from sods_packages.imported.nix_scmccid import nix_scmccid
+from sods_packages.imported.nix_scmpuff import nix_scmpuff
+from sods_packages.imported.nix_scmutils import nix_scmutils
+from sods_packages.imported.nix_scom import nix_scom
 from sods_packages.imported.nix_scons import nix_scons
+from sods_packages.imported.nix_scooter import nix_scooter
+from sods_packages.imported.nix_scope_lite import nix_scope_lite
+from sods_packages.imported.nix_scope_tui import nix_scope_tui
+from sods_packages.imported.nix_scopebuddy import nix_scopebuddy
+from sods_packages.imported.nix_scopehal_apps import nix_scopehal_apps
+from sods_packages.imported.nix_scorched3d import nix_scorched3d
+from sods_packages.imported.nix_scorecard import nix_scorecard
 from sods_packages.imported.nix_scotch import nix_scotch
 from sods_packages.imported.nix_scotty import nix_scotty
 from sods_packages.imported.nix_scour import nix_scour
+from sods_packages.imported.nix_scout import nix_scout
+from sods_packages.imported.nix_scoutsuite import nix_scoutsuite
+from sods_packages.imported.nix_scowl import nix_scowl
 from sods_packages.imported.nix_scp import nix_scp
+from sods_packages.imported.nix_scponly import nix_scponly
 from sods_packages.imported.nix_scramp import nix_scramp
 from sods_packages.imported.nix_scrap_engine import nix_scrap_engine
+from sods_packages.imported.nix_scraper import nix_scraper
 from sods_packages.imported.nix_scrcpy import nix_scrcpy
+from sods_packages.imported.nix_scream import nix_scream
+from sods_packages.imported.nix_screego_server import nix_screego_server
 from sods_packages.imported.nix_screen import nix_screen
 from sods_packages.imported.nix_script_exporter import nix_script_exporter
 from sods_packages.imported.nix_scrypt import nix_scrypt
@@ -26126,6 +26146,7 @@ from sods_packages.imported.nix_url import nix_url
 from sods_packages.imported.nix_urllib3 import nix_urllib3
 from sods_packages.imported.nix_urllib3_future import nix_urllib3_future
 from sods_packages.imported.nix_urwid import nix_urwid
+from sods_packages.imported.nix_urwid_readline import nix_urwid_readline
 from sods_packages.imported.nix_usbmuxd import nix_usbmuxd
 from sods_packages.imported.nix_usbredir import nix_usbredir
 from sods_packages.imported.nix_usbutils import nix_usbutils
@@ -49880,6 +49901,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pypy3.10', nix_pypy3_10),
   ('pypy3.11', nix_pypy3_11),
   ('pypytools', nix_pypytools),
+  ('pyqrcode', nix_pyqrcode),
   ('pyqt-builder', nix_pyqt_builder),
   ('pyqt5', nix_pyqt5),
   ('pyqt5-sip', nix_pyqt5_sip),
@@ -51844,14 +51866,33 @@ PACKAGES: Map[str, Package] = Map([
   ('scipy', nix_scipy),
   ('scite', nix_scite),
   ('scitokens-cpp', nix_scitokens_cpp),
+  ('scli', nix_scli),
+  ('scmccid', nix_scmccid),
+  ('scmpuff', nix_scmpuff),
+  ('scmutils', nix_scmutils),
+  ('scom', nix_scom),
   ('scons', nix_scons),
+  ('scooter', nix_scooter),
+  ('scope-lite', nix_scope_lite),
+  ('scope-tui', nix_scope_tui),
+  ('scopebuddy', nix_scopebuddy),
+  ('scopehal-apps', nix_scopehal_apps),
+  ('scorched3d', nix_scorched3d),
+  ('scorecard', nix_scorecard),
   ('scotch', nix_scotch),
   ('scotty', nix_scotty),
   ('scour', nix_scour),
+  ('scout', nix_scout),
+  ('scoutsuite', nix_scoutsuite),
+  ('scowl', nix_scowl),
   ('scp', nix_scp),
+  ('scponly', nix_scponly),
   ('scramp', nix_scramp),
   ('scrap-engine', nix_scrap_engine),
+  ('scraper', nix_scraper),
   ('scrcpy', nix_scrcpy),
+  ('scream', nix_scream),
+  ('screego-server', nix_screego_server),
   ('screen', nix_screen),
   ('script_exporter', nix_script_exporter),
   ('scrypt', nix_scrypt),
@@ -52760,6 +52801,7 @@ PACKAGES: Map[str, Package] = Map([
   ('urllib3', nix_urllib3),
   ('urllib3-future', nix_urllib3_future),
   ('urwid', nix_urwid),
+  ('urwid-readline', nix_urwid_readline),
   ('usbmuxd', nix_usbmuxd),
   ('usbredir', nix_usbredir),
   ('usbutils', nix_usbutils),

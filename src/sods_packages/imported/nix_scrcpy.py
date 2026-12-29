@@ -8,6 +8,10 @@ from sods_packages.imported.nix_sdl3 import nix_sdl3
 from sods_packages.imported.nix_libdrm import nix_libdrm
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_scrcpy = package(
   name='scrcpy',
@@ -25,6 +29,10 @@ nix_scrcpy = package(
     nix_libdrm,
     nix_libusb,
     nix_ffmpeg,
+    nix_systemd_minimal_libs,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Display and control Android devices over USB or TCP/IP',

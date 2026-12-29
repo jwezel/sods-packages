@@ -11,6 +11,40 @@ from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_httpretty import nix_httpretty
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_isodate import nix_isodate
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_oauthlib import nix_oauthlib
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_requests_oauthlib import nix_requests_oauthlib
+from sods_packages.imported.nix_pyjwt import nix_pyjwt
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_azure_core import nix_azure_core
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_msrestazure = package(
   name='msrestazure',
@@ -32,6 +66,40 @@ nix_msrestazure = package(
     nix_pytest_asyncio,
     nix_python3,
     nix_httpretty,
+    nix_frozenlist,
+    nix_packaging,
+    nix_six,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_isodate,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_multidict,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_brotli,
+    nix_propcache,
+    nix_pycares,
+    nix_oauthlib,
+    nix_installer,
+    nix_aiosignal,
+    nix_requests_oauthlib,
+    nix_pyjwt,
+    nix_urllib3,
+    nix_aiohappyeyeballs,
+    nix_cffi,
+    nix_aiodns,
+    nix_azure_core,
+    nix_aiohttp,
+    nix_yarl,
+    nix_requests,
+    nix_pytest,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis="Runtime library 'msrestazure' for AutoRest generated Python clients",

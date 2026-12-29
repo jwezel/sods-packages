@@ -19,6 +19,22 @@ from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_aiofiles import nix_aiofiles
 from sods_packages.imported.nix_cbor2 import nix_cbor2
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_falcon = package(
   name='falcon',
@@ -48,6 +64,22 @@ nix_falcon = package(
     nix_python3,
     nix_aiofiles,
     nix_cbor2,
+    nix_packaging,
+    nix_anyio,
+    nix_idna,
+    nix_h11,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_pytest,
+    nix_pluggy,
+    nix_httpcore,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_click,
+    nix_installer,
+    nix_urllib3,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Ultra-reliable, fast ASGI+WSGI framework for building data plane APIs at scale',

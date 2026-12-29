@@ -12,6 +12,7 @@ from sods_packages.imported.nix_texinfo import nix_texinfo
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_mit_scheme_x11 = package(
   name='mit-scheme-x11',
@@ -33,6 +34,7 @@ nix_mit_scheme_x11 = package(
     nix_autoconf,
     ncurses,
     nix_automake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='MIT/GNU Scheme, a native code Scheme compiler',

@@ -10,6 +10,40 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_azure_mgmt_core import nix_azure_mgmt_core
 from sods_packages.imported.nix_azure_mgmt_common import nix_azure_mgmt_common
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_adal import nix_adal
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_azure_nspkg import nix_azure_nspkg
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_oauthlib import nix_oauthlib
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_requests_oauthlib import nix_requests_oauthlib
+from sods_packages.imported.nix_msrest import nix_msrest
+from sods_packages.imported.nix_pyjwt import nix_pyjwt
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_azure_common import nix_azure_common
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_azure_core import nix_azure_core
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_msrestazure import nix_msrestazure
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_azure_mgmt_nspkg import nix_azure_mgmt_nspkg
 
 nix_azure_mgmt_resource = package(
   name='azure-mgmt-resource',
@@ -29,6 +63,40 @@ nix_azure_mgmt_resource = package(
     nix_azure_mgmt_core,
     nix_azure_mgmt_common,
     nix_python3,
+    nix_frozenlist,
+    nix_packaging,
+    nix_six,
+    nix_adal,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_python_dateutil,
+    nix_multidict,
+    nix_azure_nspkg,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_attrs,
+    nix_brotli,
+    nix_propcache,
+    nix_pycares,
+    nix_oauthlib,
+    nix_installer,
+    nix_aiosignal,
+    nix_requests_oauthlib,
+    nix_msrest,
+    nix_pyjwt,
+    nix_urllib3,
+    nix_aiohappyeyeballs,
+    nix_cffi,
+    nix_azure_common,
+    nix_aiodns,
+    nix_azure_core,
+    nix_aiohttp,
+    nix_yarl,
+    nix_msrestazure,
+    nix_requests,
+    nix_certifi,
+    nix_pycparser,
+    nix_azure_mgmt_nspkg,
   ),
   impure_host_toolchain=True,
   synopsis='Microsoft Azure SDK for Python',

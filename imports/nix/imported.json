@@ -142725,6 +142725,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pypytools"
   },
+  "pyqrcode": {
+    "attr": "dependency:/nix/store/hz70dbaz05fkjfhmxrmc2y1xyrxgm2zp-python3.14-pyqrcode-1.2.1.drv",
+    "module": "nix_pyqrcode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyqrcode"
+  },
   "pyqt-builder": {
     "attr": "dependency:/nix/store/822rfz2xfj119a512r1lqy1z6x1p4hyk-python3.14-pyqt-builder-1.19.1.drv",
     "module": "nix_pyqt_builder",
@@ -154772,40 +154778,136 @@
     "variable": "nix_scite"
   },
   "scitokens-cpp": {
-    "attr": "dependency:/nix/store/kp6x1cqs62g7qmljyh71qfkgraz7ky01-scitokens-cpp-1.4.1.drv",
+    "attr": "scitokens-cpp",
     "module": "nix_scitokens_cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scitokens_cpp"
   },
+  "scli": {
+    "attr": "scli",
+    "module": "nix_scli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scli"
+  },
+  "scmccid": {
+    "attr": "scmccid",
+    "module": "nix_scmccid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scmccid"
+  },
+  "scmpuff": {
+    "attr": "scmpuff",
+    "module": "nix_scmpuff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scmpuff"
+  },
+  "scmutils": {
+    "attr": "scmutils",
+    "module": "nix_scmutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scmutils"
+  },
+  "scom": {
+    "attr": "scom",
+    "module": "nix_scom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scom"
+  },
   "scons": {
-    "attr": "dependency:/nix/store/ml90q34wzn0dkgq1ncwddd3mr2gbx7zc-scons-4.10.1.drv",
+    "attr": "scons",
     "module": "nix_scons",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scons"
   },
+  "scooter": {
+    "attr": "scooter",
+    "module": "nix_scooter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scooter"
+  },
+  "scope-lite": {
+    "attr": "scope-lite",
+    "module": "nix_scope_lite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scope_lite"
+  },
+  "scope-tui": {
+    "attr": "scope-tui",
+    "module": "nix_scope_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scope_tui"
+  },
+  "scopebuddy": {
+    "attr": "scopebuddy",
+    "module": "nix_scopebuddy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scopebuddy"
+  },
+  "scopehal-apps": {
+    "attr": "scopehal-apps",
+    "module": "nix_scopehal_apps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scopehal_apps"
+  },
+  "scorched3d": {
+    "attr": "scorched3d",
+    "module": "nix_scorched3d",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scorched3d"
+  },
+  "scorecard": {
+    "attr": "scorecard",
+    "module": "nix_scorecard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scorecard"
+  },
   "scotch": {
-    "attr": "dependency:/nix/store/mwapm57vx67pxpl1x379jwv0yagnv1zg-scotch-7.0.12.drv",
+    "attr": "scotch",
     "module": "nix_scotch",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scotch"
   },
   "scotty": {
-    "attr": "dependency:/nix/store/idfm4ms95rpx4m3fpg9yxbs4ib7b082c-scotty-0.30.drv",
+    "attr": "scotty",
     "module": "nix_scotty",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scotty"
   },
   "scour": {
-    "attr": "dependency:/nix/store/f6wgdf9y3fmx4ivb4n4jfrn7fipm87ww-python3.14-scour-0.38.2.drv",
+    "attr": "scour",
     "module": "nix_scour",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scour"
+  },
+  "scout": {
+    "attr": "scout",
+    "module": "nix_scout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scout"
+  },
+  "scoutsuite": {
+    "attr": "scoutsuite",
+    "module": "nix_scoutsuite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scoutsuite"
+  },
+  "scowl": {
+    "attr": "scowl",
+    "module": "nix_scowl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scowl"
   },
   "scp": {
     "attr": "dependency:/nix/store/vxgd3106ahdi2afhj962kwff91yv7vai-python3.14-scp-0.16.1.drv",
     "module": "nix_scp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scp"
+  },
+  "scponly": {
+    "attr": "scponly",
+    "module": "nix_scponly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scponly"
   },
   "scramp": {
     "attr": "dependency:/nix/store/bpzb820rnihgk9fzzzhqif2kivf0px52-python3.14-scramp-1.4.5.drv",
@@ -154819,11 +154921,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scrap_engine"
   },
+  "scraper": {
+    "attr": "scraper",
+    "module": "nix_scraper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scraper"
+  },
   "scrcpy": {
-    "attr": "dependency:/nix/store/m2z2ss9bmd0wls5bi127azhy7zbzdll0-scrcpy-5.0.1.drv",
+    "attr": "scrcpy",
     "module": "nix_scrcpy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scrcpy"
+  },
+  "scream": {
+    "attr": "scream",
+    "module": "nix_scream",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scream"
+  },
+  "screego-server": {
+    "attr": "screego",
+    "module": "nix_screego_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_screego_server"
   },
   "screen": {
     "attr": "dependency:/nix/store/wgxs1cbsd77zz3nxf34r6hk51qrf63xp-screen-5.0.3.drv",
@@ -160288,6 +160408,12 @@
     "module": "nix_urwid",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_urwid"
+  },
+  "urwid-readline": {
+    "attr": "dependency:/nix/store/fly1yhsmfwsjsm5zc69k7r89v1rfp702-python3.14-urwid-readline-0.15.1.drv",
+    "module": "nix_urwid_readline",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_urwid_readline"
   },
   "usbmuxd": {
     "attr": "dependency:/nix/store/rshjpblybyfz43pdz39ip5n7h8ibzgxf-usbmuxd-1.1.1+date=2025-12-06.drv",
