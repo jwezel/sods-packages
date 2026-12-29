@@ -17,6 +17,8 @@ from sods_packages.imported.nix_logs import nix_logs
 from sods_packages.imported.nix_angstrom import nix_angstrom
 from sods_packages.imported.nix_pecu import nix_pecu
 from sods_packages.imported.nix_base64 import nix_base64
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_bstr import nix_bstr
 
 nix_multipart_form = package(
   name='multipart_form',
@@ -43,6 +45,8 @@ nix_multipart_form = package(
     nix_angstrom,
     nix_pecu,
     nix_base64,
+    nix_ocaml5_5_2_uchar,
+    nix_bstr,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of RFC7578 in OCaml',

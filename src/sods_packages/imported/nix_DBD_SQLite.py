@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods.pkgs import sqlite
 from sods_packages.imported.nix_DBI import nix_DBI
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_DBD_SQLite = package(
   name='DBD-SQLite',
@@ -23,6 +24,7 @@ nix_DBD_SQLite = package(
     nix_perl,
     sqlite,
     nix_DBI,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Self Contained SQLite RDBMS in a DBI Driver',

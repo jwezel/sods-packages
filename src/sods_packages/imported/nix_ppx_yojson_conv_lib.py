@@ -8,6 +8,9 @@ from sods_packages.imported.nix_ocaml5_3_0_findlib import nix_ocaml5_3_0_findlib
 from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml_5_3_0 import nix_ocaml_5_3_0
 from sods_packages.imported.nix_yojson_3_0_0 import nix_yojson_3_0_0
+from sods_packages.imported.nix_ocaml import nix_ocaml
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_yojson import nix_yojson
 
 nix_ppx_yojson_conv_lib = package(
   name='ppx_yojson_conv_lib',
@@ -27,6 +30,9 @@ nix_ppx_yojson_conv_lib = package(
     nix_dune,
     nix_ocaml_5_3_0,
     nix_yojson_3_0_0,
+    nix_ocaml,
+    nix_ocaml5_5_2_findlib,
+    nix_yojson,
   ),
   impure_host_toolchain=True,
   synopsis='Runtime lib for ppx_yojson_conv',

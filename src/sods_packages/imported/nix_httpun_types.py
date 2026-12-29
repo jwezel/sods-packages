@@ -8,6 +8,7 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_faraday import nix_faraday
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
 
 nix_httpun_types = package(
   name='httpun-types',
@@ -25,6 +26,7 @@ nix_httpun_types = package(
     nix_faraday,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_bigstringaf,
   ),
   impure_host_toolchain=True,
   synopsis='Common HTTP/1.x types',

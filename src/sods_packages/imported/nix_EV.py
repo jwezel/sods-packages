@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_common_sense import nix_common_sense
 from sods_packages.imported.nix_Canary_Stability import nix_Canary_Stability
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_EV = package(
   name='EV',
@@ -23,6 +24,7 @@ nix_EV = package(
     nix_perl,
     nix_common_sense,
     nix_Canary_Stability,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Perl interface to libev, a high performance full-featured event loop',

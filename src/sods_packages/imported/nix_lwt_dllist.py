@@ -8,6 +8,8 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_lwt import nix_lwt
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_libev import nix_libev
+from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
 
 nix_lwt_dllist = package(
   name='lwt-dllist',
@@ -24,6 +26,8 @@ nix_lwt_dllist = package(
     nix_lwt,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_libev,
+    nix_ocplib_endian,
   ),
   impure_host_toolchain=True,
   synopsis='Mutable doubly-linked list with Lwt iterators',

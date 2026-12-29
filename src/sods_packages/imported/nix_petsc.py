@@ -18,6 +18,7 @@ from sods_packages.imported.nix_superlu_dist import nix_superlu_dist
 from sods_packages.imported.nix_hypre import nix_hypre
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_superlu import nix_superlu
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_petsc = package(
   name='petsc',
@@ -46,6 +47,7 @@ nix_petsc = package(
     nix_hypre,
     nix_python3,
     nix_superlu,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Portable Extensible Toolkit for Scientific computation',

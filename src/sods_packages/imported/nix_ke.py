@@ -10,6 +10,12 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
 from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_cmdliner import nix_cmdliner
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
+from sods_packages.imported.nix_re import nix_re
 
 nix_ke = package(
   name='ke',
@@ -28,6 +34,12 @@ nix_ke = package(
     nix_ocaml5_5_2_findlib,
     nix_bigstringaf,
     nix_ocaml5_5_2_fmt,
+    nix_ocaml5_5_2_uchar,
+    nix_cmdliner,
+    nix_uutf,
+    nix_stdlib_shims,
+    nix_ocaml5_5_2_astring,
+    nix_re,
   ),
   impure_host_toolchain=True,
   synopsis='Fast implementation of queue in OCaml',

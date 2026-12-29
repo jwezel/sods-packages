@@ -8,6 +8,9 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_types_urllib3 import nix_types_urllib3
 from sods_packages.imported.nix_urllib3 import nix_urllib3
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_types_requests = package(
   name='types-requests',
@@ -25,6 +28,9 @@ nix_types_requests = package(
     nix_types_urllib3,
     nix_urllib3,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Typing stubs for requests',

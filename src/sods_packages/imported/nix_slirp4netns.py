@@ -8,6 +8,12 @@ from sods_packages.imported.nix_libseccomp import nix_libseccomp
 from sods_packages.imported.nix_libslirp import nix_libslirp
 from sods_packages.imported.nix_libcap import nix_libcap
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_slirp4netns = package(
   name='slirp4netns',
@@ -27,6 +33,12 @@ nix_slirp4netns = package(
     nix_libslirp,
     nix_libcap,
     nix_glib,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='User-mode networking for unprivileged network namespaces',

@@ -16,6 +16,16 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
 from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
 from sods_packages.imported.nix_angstrom import nix_angstrom
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_cmdliner import nix_cmdliner
+from sods_packages.imported.nix_lwt import nix_lwt
+from sods_packages.imported.nix_result import nix_result
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
+from sods_packages.imported.nix_libev import nix_libev
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_afl_persistent import nix_afl_persistent
+from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
 
 nix_unstrctrd = package(
   name='unstrctrd',
@@ -42,6 +52,16 @@ nix_unstrctrd = package(
     nix_bigstringaf,
     nix_ocaml5_5_2_fmt,
     nix_angstrom,
+    nix_ocaml5_5_2_uchar,
+    nix_cmdliner,
+    nix_lwt,
+    nix_result,
+    nix_stdlib_shims,
+    nix_ocaml5_5_2_astring,
+    nix_libev,
+    nix_re,
+    nix_afl_persistent,
+    nix_ocplib_endian,
   ),
   impure_host_toolchain=True,
   synopsis='Library for parsing email headers',

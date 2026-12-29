@@ -7,6 +7,11 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_B_C import nix_B_C
 from sods_packages.imported.nix_Devel_CheckBin import nix_Devel_CheckBin
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_IPC_Run import nix_IPC_Run
+from sods_packages.imported.nix_Opcodes import nix_Opcodes
+from sods_packages.imported.nix_B_Flags import nix_B_Flags
+from sods_packages.imported.nix_IO_Tty import nix_IO_Tty
 
 nix_Sub_Name = package(
   name='Sub-Name',
@@ -23,6 +28,11 @@ nix_Sub_Name = package(
     nix_perl,
     nix_B_C,
     nix_Devel_CheckBin,
+    nix_libxcrypt,
+    nix_IPC_Run,
+    nix_Opcodes,
+    nix_B_Flags,
+    nix_IO_Tty,
   ),
   impure_host_toolchain=True,
   synopsis='(Re)name a sub',

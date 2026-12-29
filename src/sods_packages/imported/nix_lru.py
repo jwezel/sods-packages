@@ -9,6 +9,15 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_qcheck_alcotest import nix_qcheck_alcotest
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_alcotest import nix_alcotest
+from sods_packages.imported.nix_cmdliner import nix_cmdliner
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
+from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_qcheck_core import nix_qcheck_core
 
 nix_lru = package(
   name='lru',
@@ -26,6 +35,15 @@ nix_lru = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_qcheck_alcotest,
+    nix_ocaml5_5_2_uchar,
+    nix_alcotest,
+    nix_cmdliner,
+    nix_uutf,
+    nix_stdlib_shims,
+    nix_ocaml5_5_2_fmt,
+    nix_ocaml5_5_2_astring,
+    nix_re,
+    nix_qcheck_core,
   ),
   impure_host_toolchain=True,
   synopsis='Scalable LRU caches for OCaml',

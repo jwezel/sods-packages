@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 
 nix_trace = package(
   name='trace',
@@ -25,6 +26,7 @@ nix_trace = package(
     nix_dune,
     nix_ocaml,
     nix_ocaml4_14_5_findlib,
+    nix_ocaml5_5_2_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Common interface for tracing/instrumentation libraries in OCaml',

@@ -8,6 +8,8 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_IPC_Run import nix_IPC_Run
 from sods_packages.imported.nix_Opcodes import nix_Opcodes
 from sods_packages.imported.nix_B_Flags import nix_B_Flags
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_IO_Tty import nix_IO_Tty
 
 nix_B_C = package(
   name='B-C',
@@ -26,6 +28,8 @@ nix_B_C = package(
     nix_IPC_Run,
     nix_Opcodes,
     nix_B_Flags,
+    nix_libxcrypt,
+    nix_IO_Tty,
   ),
   impure_host_toolchain=True,
   synopsis='Perl compiler',

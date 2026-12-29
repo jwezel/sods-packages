@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Warnings import nix_Test_Warnings
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_YAML_LibYAML = package(
   name='YAML-LibYAML',
@@ -21,6 +22,7 @@ nix_YAML_LibYAML = package(
   inputs=(
     nix_perl,
     nix_Test_Warnings,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Perl YAML Serialization using XS and libyaml',

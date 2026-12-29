@@ -9,6 +9,18 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ppxlib import nix_ppxlib
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_js_of_ocaml_compiler import nix_js_of_ocaml_compiler
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_menhirLib import nix_menhirLib
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_gen import nix_gen
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
+from sods_packages.imported.nix_yojson import nix_yojson
+from sods_packages.imported.nix_sedlex import nix_sedlex
 
 nix_js_of_ocaml_ppx = package(
   name='js_of_ocaml-ppx',
@@ -27,6 +39,18 @@ nix_js_of_ocaml_ppx = package(
     nix_ppxlib,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_js_of_ocaml_compiler,
+    nix_ocaml_compiler_libs,
+    nix_stdio,
+    nix_sexplib0,
+    nix_base,
+    nix_stdlib_shims,
+    nix_menhirLib,
+    nix_ppx_derivers,
+    nix_gen,
+    nix_ocaml_intrinsics_kernel,
+    nix_yojson,
+    nix_sedlex,
   ),
   impure_host_toolchain=True,
   synopsis='Compiler from OCaml bytecode to Javascript',

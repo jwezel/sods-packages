@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Canary_Stability import nix_Canary_Stability
 from sods_packages.imported.nix_Types_Serialiser import nix_Types_Serialiser
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_common_sense import nix_common_sense
 
 nix_JSON_XS = package(
   name='JSON-XS',
@@ -23,6 +25,8 @@ nix_JSON_XS = package(
     nix_perl,
     nix_Canary_Stability,
     nix_Types_Serialiser,
+    nix_libxcrypt,
+    nix_common_sense,
   ),
   impure_host_toolchain=True,
   synopsis='JSON serialising/deserialising, done correctly and fast',

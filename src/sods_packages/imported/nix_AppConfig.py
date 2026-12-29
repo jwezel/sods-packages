@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Pod import nix_Test_Pod
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_AppConfig = package(
   name='AppConfig',
@@ -21,6 +22,7 @@ nix_AppConfig = package(
   inputs=(
     nix_perl,
     nix_Test_Pod,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Bundle of Perl5 modules for reading configuration files and parsing command line arguments',

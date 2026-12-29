@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Readonly import nix_Readonly
 from sods_packages.imported.nix_IO_Tty import nix_IO_Tty
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_IPC_Run = package(
   name='IPC-Run',
@@ -24,6 +25,7 @@ nix_IPC_Run = package(
     nix_perl,
     nix_Readonly,
     nix_IO_Tty,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='System() and background procs w/ piping, redirs, ptys (Unix, Win32)',

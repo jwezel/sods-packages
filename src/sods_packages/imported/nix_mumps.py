@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_metis import nix_metis
 from sods_packages.imported.nix_scotch import nix_scotch
+from sods_packages.imported.nix_scalapack import nix_scalapack
+from sods_packages.imported.nix_openmpi import nix_openmpi
 
 nix_mumps = package(
   name='mumps',
@@ -22,6 +24,8 @@ nix_mumps = package(
   inputs=(
     nix_metis,
     nix_scotch,
+    nix_scalapack,
+    nix_openmpi,
   ),
   impure_host_toolchain=True,
   synopsis='MUltifrontal Massively Parallel sparse direct Solver',

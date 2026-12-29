@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_libaec import nix_libaec
 from sods_packages.imported.nix_openmpi import nix_openmpi
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_hdf5_fortran_mpi = package(
   name='hdf5-fortran-mpi',
@@ -24,6 +25,7 @@ nix_hdf5_fortran_mpi = package(
     zlib,
     nix_libaec,
     nix_openmpi,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Data model, library, and file format for storing and managing data',
