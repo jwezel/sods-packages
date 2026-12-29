@@ -10,6 +10,8 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_gd import nix_gd
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_ploticus = package(
   name='ploticus',
@@ -29,6 +31,8 @@ nix_ploticus = package(
     nix_gd,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_brotli,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Non-interactive software package for producing plots and charts',

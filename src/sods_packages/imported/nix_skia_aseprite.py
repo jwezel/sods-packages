@@ -17,6 +17,13 @@ from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_skia_aseprite = package(
   name='skia-aseprite',
@@ -43,6 +50,13 @@ nix_skia_aseprite = package(
     nix_ninja,
     nix_libjpeg_turbo,
     nix_mesa_libgbm,
+    nix_brotli,
+    nix_libdrm,
+    nix_harfbuzz,
+    nix_freetype,
+    nix_icu4c,
+    nix_graphite2,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis="Complete 2D graphic library for drawing Text, Geometries, and Images (Aseprite's fork)",

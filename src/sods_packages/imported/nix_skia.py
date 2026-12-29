@@ -17,6 +17,12 @@ from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_harfbuzz_icu import nix_harfbuzz_icu
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_skia = package(
   name='skia',
@@ -46,6 +52,12 @@ nix_skia = package(
     nix_harfbuzz_icu,
     nix_python3,
     nix_libjpeg_turbo,
+    nix_brotli,
+    nix_harfbuzz,
+    nix_graphite2,
+    nix_xorgproto,
+    nix_libpng_apng,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='2D graphic library for drawing text, geometries and images',

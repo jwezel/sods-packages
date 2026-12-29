@@ -8,6 +8,12 @@ from sods_packages.imported.nix_gperf import nix_gperf
 from sods_packages.imported.nix_guile import nix_guile
 from sods_packages.imported.nix_guile_lib import nix_guile_lib
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_libunistring import nix_libunistring
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
 
 nix_guile_reader = package(
   name='guile-reader',
@@ -25,6 +31,12 @@ nix_guile_reader = package(
     nix_guile,
     nix_guile_lib,
     nix_libffi,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_libunistring,
+    nix_gmp_with_cxx,
+    nix_boehm_gc,
   ),
   impure_host_toolchain=True,
   synopsis='Simple framework for building readers for GNU Guile',
