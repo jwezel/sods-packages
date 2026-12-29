@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "quake3arena",
   "error": "quake3-ioquake3-0-unstable-2026-11-04: missing source metadata",
+  "last_triage_at": "2026-12-29T03:16:44Z",
+  "last_triage_error": "quake3arena is a quake3wrapper composition with no source of its own; its pak quake3arenadata fetches pak0.pk3 via Nixpkgs requireFile (sha256-fOizkQYgzVCgnk8RAPQm6MYYD2iJXVifgOa9la9UvK4=) with no upstream URL, since the original Quake 3 Arena content is proprietary and must be supplied locally by the user. No fetchable source URL exists, so it cannot be built automatically with SODS.",
   "metadata": {
     "attr": "quake3-ioquake3-0-unstable-2026-11-04",
     "availableOnHost": true,
@@ -139,5 +142,5 @@
     "version": "1.32c"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
