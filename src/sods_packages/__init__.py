@@ -11359,6 +11359,7 @@ from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_gettext_1_07 import nix_gettext_1_07
 from sods_packages.imported.nix_getxbook import nix_getxbook
 from sods_packages.imported.nix_gevent import nix_gevent
+from sods_packages.imported.nix_gevent_eventemitter import nix_gevent_eventemitter
 from sods_packages.imported.nix_geventhttpclient import nix_geventhttpclient
 from sods_packages.imported.nix_gex import nix_gex
 from sods_packages.imported.nix_gexiv2 import nix_gexiv2
@@ -17115,6 +17116,7 @@ from sods_packages.imported.nix_logstash_contrib import nix_logstash_contrib
 from sods_packages.imported.nix_logstash_oss import nix_logstash_oss
 from sods_packages.imported.nix_logtop import nix_logtop
 from sods_packages.imported.nix_loguru import nix_loguru
+from sods_packages.imported.nix_loguru_0_7_3 import nix_loguru_0_7_3
 from sods_packages.imported.nix_lok import nix_lok
 from sods_packages.imported.nix_lokalise2_cli import nix_lokalise2_cli
 from sods_packages.imported.nix_loki import nix_loki
@@ -22901,6 +22903,7 @@ from sods_packages.imported.nix_pytest_param_files import nix_pytest_param_files
 from sods_packages.imported.nix_pytest_playwright import nix_pytest_playwright
 from sods_packages.imported.nix_pytest_pook import nix_pytest_pook
 from sods_packages.imported.nix_pytest_postgresql import nix_pytest_postgresql
+from sods_packages.imported.nix_pytest_qt import nix_pytest_qt
 from sods_packages.imported.nix_pytest_random_order import nix_pytest_random_order
 from sods_packages.imported.nix_pytest_randomly import nix_pytest_randomly
 from sods_packages.imported.nix_pytest_recording import nix_pytest_recording
@@ -23902,6 +23905,28 @@ from sods_packages.imported.nix_riemann import nix_riemann
 from sods_packages.imported.nix_riemann_c_client import nix_riemann_c_client
 from sods_packages.imported.nix_riemann_dash import nix_riemann_dash
 from sods_packages.imported.nix_riemann_tools import nix_riemann_tools
+from sods_packages.imported.nix_ries import nix_ries
+from sods_packages.imported.nix_riff import nix_riff
+from sods_packages.imported.nix_riffdiff import nix_riffdiff
+from sods_packages.imported.nix_riffle import nix_riffle
+from sods_packages.imported.nix_rifiuti import nix_rifiuti
+from sods_packages.imported.nix_rig import nix_rig
+from sods_packages.imported.nix_rigel_engine import nix_rigel_engine
+from sods_packages.imported.nix_rigsofrods_bin import nix_rigsofrods_bin
+from sods_packages.imported.nix_rill import nix_rill
+from sods_packages.imported.nix_rime_cli import nix_rime_cli
+from sods_packages.imported.nix_rime_data import nix_rime_data
+from sods_packages.imported.nix_rime_ice import nix_rime_ice
+from sods_packages.imported.nix_rime_japanese import nix_rime_japanese
+from sods_packages.imported.nix_rime_latex import nix_rime_latex
+from sods_packages.imported.nix_rime_ls import nix_rime_ls
+from sods_packages.imported.nix_rime_moegirl import nix_rime_moegirl
+from sods_packages.imported.nix_rime_wanxiang import nix_rime_wanxiang
+from sods_packages.imported.nix_rime_zhwiki import nix_rime_zhwiki
+from sods_packages.imported.nix_rimgo import nix_rimgo
+from sods_packages.imported.nix_rimsort import nix_rimsort
+from sods_packages.imported.nix_rimstack import nix_rimstack
+from sods_packages.imported.nix_rinetd import nix_rinetd
 from sods_packages.imported.nix_rinutils import nix_rinutils
 from sods_packages.imported.nix_rio import nix_rio
 from sods_packages.imported.nix_ripgrep import nix_ripgrep
@@ -24497,6 +24522,8 @@ from sods_packages.imported.nix_stdio_0_16_0 import nix_stdio_0_16_0
 from sods_packages.imported.nix_stdlib import nix_stdlib
 from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
 from sods_packages.imported.nix_stdune import nix_stdune
+from sods_packages.imported.nix_steam import nix_steam
+from sods_packages.imported.nix_steamworks import nix_steamworks
 from sods_packages.imported.nix_stellarsolver import nix_stellarsolver
 from sods_packages.imported.nix_stem import nix_stem
 from sods_packages.imported.nix_stepcode import nix_stepcode
@@ -24812,6 +24839,7 @@ from sods_packages.imported.nix_tls_session_manager import nix_tls_session_manag
 from sods_packages.imported.nix_tmux import nix_tmux
 from sods_packages.imported.nix_tmx2lua import nix_tmx2lua
 from sods_packages.imported.nix_tnt import nix_tnt
+from sods_packages.imported.nix_todds import nix_todds
 from sods_packages.imported.nix_tofu_ls import nix_tofu_ls
 from sods_packages.imported.nix_tokenize_rt import nix_tokenize_rt
 from sods_packages.imported.nix_tokenizers import nix_tokenizers
@@ -36896,6 +36924,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gettext-1.07', nix_gettext_1_07),
   ('getxbook', nix_getxbook),
   ('gevent', nix_gevent),
+  ('gevent-eventemitter', nix_gevent_eventemitter),
   ('geventhttpclient', nix_geventhttpclient),
   ('gex', nix_gex),
   ('gexiv2', nix_gexiv2),
@@ -42652,6 +42681,7 @@ PACKAGES: Map[str, Package] = Map([
   ('logstash-oss', nix_logstash_oss),
   ('logtop', nix_logtop),
   ('loguru', nix_loguru),
+  ('loguru-0.7.3', nix_loguru_0_7_3),
   ('lok', nix_lok),
   ('lokalise2-cli', nix_lokalise2_cli),
   ('loki', nix_loki),
@@ -48438,6 +48468,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pytest-playwright', nix_pytest_playwright),
   ('pytest-pook', nix_pytest_pook),
   ('pytest-postgresql', nix_pytest_postgresql),
+  ('pytest-qt', nix_pytest_qt),
   ('pytest-random-order', nix_pytest_random_order),
   ('pytest-randomly', nix_pytest_randomly),
   ('pytest-recording', nix_pytest_recording),
@@ -49439,6 +49470,28 @@ PACKAGES: Map[str, Package] = Map([
   ('riemann-c-client', nix_riemann_c_client),
   ('riemann-dash', nix_riemann_dash),
   ('riemann-tools', nix_riemann_tools),
+  ('ries', nix_ries),
+  ('riff', nix_riff),
+  ('riffdiff', nix_riffdiff),
+  ('riffle', nix_riffle),
+  ('rifiuti', nix_rifiuti),
+  ('rig', nix_rig),
+  ('rigel-engine', nix_rigel_engine),
+  ('rigsofrods-bin', nix_rigsofrods_bin),
+  ('rill', nix_rill),
+  ('rime-cli', nix_rime_cli),
+  ('rime-data', nix_rime_data),
+  ('rime-ice', nix_rime_ice),
+  ('rime-japanese', nix_rime_japanese),
+  ('rime-latex', nix_rime_latex),
+  ('rime-ls', nix_rime_ls),
+  ('rime-moegirl', nix_rime_moegirl),
+  ('rime-wanxiang', nix_rime_wanxiang),
+  ('rime-zhwiki', nix_rime_zhwiki),
+  ('rimgo', nix_rimgo),
+  ('rimsort', nix_rimsort),
+  ('rimstack', nix_rimstack),
+  ('rinetd', nix_rinetd),
   ('rinutils', nix_rinutils),
   ('rio', nix_rio),
   ('ripgrep', nix_ripgrep),
@@ -50034,6 +50087,8 @@ PACKAGES: Map[str, Package] = Map([
   ('stdlib', nix_stdlib),
   ('stdlib-shims', nix_stdlib_shims),
   ('stdune', nix_stdune),
+  ('steam', nix_steam),
+  ('steamworks', nix_steamworks),
   ('stellarsolver', nix_stellarsolver),
   ('stem', nix_stem),
   ('stepcode', nix_stepcode),
@@ -50349,6 +50404,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tmux', nix_tmux),
   ('tmx2lua', nix_tmx2lua),
   ('tnt', nix_tnt),
+  ('todds', nix_todds),
   ('tofu-ls', nix_tofu_ls),
   ('tokenize-rt', nix_tokenize_rt),
   ('tokenizers', nix_tokenizers),
