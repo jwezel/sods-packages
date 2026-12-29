@@ -22434,6 +22434,7 @@ from sods_packages.imported.nix_pumpkin import nix_pumpkin
 from sods_packages.imported.nix_puncia import nix_puncia
 from sods_packages.imported.nix_punes import nix_punes
 from sods_packages.imported.nix_pup import nix_pup
+from sods_packages.imported.nix_pupdate import nix_pupdate
 from sods_packages.imported.nix_puppet_lint import nix_puppet_lint
 from sods_packages.imported.nix_puppeteer_cli import nix_puppeteer_cli
 from sods_packages.imported.nix_pur import nix_pur
@@ -47302,6 +47303,7 @@ PACKAGES: Map[str, Package] = Map([
   ('puncia', nix_puncia),
   ('punes', nix_punes),
   ('pup', nix_pup),
+  ('pupdate', nix_pupdate),
   ('puppet-lint', nix_puppet_lint),
   ('puppeteer-cli', nix_puppeteer_cli),
   ('pur', nix_pur),
