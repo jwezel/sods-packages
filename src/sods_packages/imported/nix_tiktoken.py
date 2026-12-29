@@ -12,6 +12,19 @@ from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_pycryptodomex import nix_pycryptodomex
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_semantic_version import nix_semantic_version
+from sods_packages.imported.nix_filelock import nix_filelock
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_tiktoken = package(
   name='tiktoken',
@@ -33,6 +46,19 @@ nix_tiktoken = package(
     nix_requests,
     nix_python3,
     nix_cargo_1_99_1,
+    nix_packaging,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_lxml,
+    nix_pycryptodomex,
+    nix_installer,
+    nix_urllib3,
+    nix_cargo,
+    nix_semantic_version,
+    nix_filelock,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis="Fast BPE tokeniser for use with OpenAI's models",

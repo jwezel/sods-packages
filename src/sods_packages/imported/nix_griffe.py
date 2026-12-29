@@ -4,6 +4,26 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_git import nix_git
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_pytest_gitconfig import nix_pytest_gitconfig
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pdm_backend import nix_pdm_backend
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
 
 nix_griffe = package(
   name='griffe',
@@ -17,6 +37,28 @@ nix_griffe = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_colorama,
+    nix_git,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_pytest_gitconfig,
+    nix_referencing,
+    nix_installer,
+    nix_pdm_backend,
+    nix_jsonschema_specifications,
+    nix_ply,
+    nix_python3,
+    nix_pytest,
+    nix_jsonpath_ng,
+    nix_rpds_py,
+  ),
   impure_host_toolchain=True,
   synopsis='Signatures for entire Python programs',
   home_page='https://github.com/mkdocstrings/griffe',

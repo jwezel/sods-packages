@@ -155412,20 +155412,152 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_seadrive_gui"
   },
+  "seafile-client": {
+    "attr": "seafile-client",
+    "module": "nix_seafile_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seafile_client"
+  },
   "seafile-shared": {
-    "attr": "dependency:/nix/store/nx8ks2ckcd2mqgkzf2lwy4s03m1hw7p4-seafile-shared-9.0.20.drv",
+    "attr": "seafile-shared",
     "module": "nix_seafile_shared",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_seafile_shared"
   },
+  "seagoat": {
+    "attr": "seagoat",
+    "module": "nix_seagoat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seagoat"
+  },
+  "seahorse": {
+    "attr": "seahorse",
+    "module": "nix_seahorse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seahorse"
+  },
+  "sealcurses": {
+    "attr": "sealcurses",
+    "module": "nix_sealcurses",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sealcurses"
+  },
+  "seamly2d": {
+    "attr": "seamly2d",
+    "module": "nix_seamly2d",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seamly2d"
+  },
+  "seamonkey": {
+    "attr": "seamonkey",
+    "module": "nix_seamonkey",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seamonkey"
+  },
+  "seanime": {
+    "attr": "seanime",
+    "module": "nix_seanime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seanime"
+  },
+  "search-vulns": {
+    "attr": "search-vulns",
+    "module": "nix_search_vulns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_search_vulns"
+  },
+  "searchix": {
+    "attr": "searchix",
+    "module": "nix_searchix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_searchix"
+  },
+  "searxng": {
+    "attr": "searxng",
+    "module": "nix_searxng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_searxng"
+  },
+  "seashells": {
+    "attr": "seashells",
+    "module": "nix_seashells",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seashells"
+  },
+  "seasocks": {
+    "attr": "seasocks",
+    "module": "nix_seasocks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seasocks"
+  },
   "seatd": {
-    "attr": "dependency:/nix/store/f6vhjnw2xjndpzjf6p1ngz2nm6q0g7aj-seatd-0.9.3.drv",
+    "attr": "seatd",
     "module": "nix_seatd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_seatd"
   },
+  "seaview": {
+    "attr": "seaview",
+    "module": "nix_seaview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seaview"
+  },
+  "seaweedfs": {
+    "attr": "seaweedfs",
+    "module": "nix_seaweedfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seaweedfs"
+  },
+  "seaweedfs-vector": {
+    "attr": "seaweedfs-vector",
+    "module": "nix_seaweedfs_vector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seaweedfs_vector"
+  },
+  "seaweedfs-volume": {
+    "attr": "seaweedfs-volume",
+    "module": "nix_seaweedfs_volume",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seaweedfs_volume"
+  },
+  "seaweedfs-worker": {
+    "attr": "seaweedfs-worker",
+    "module": "nix_seaweedfs_worker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seaweedfs_worker"
+  },
+  "sec": {
+    "attr": "sec",
+    "module": "nix_sec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sec"
+  },
+  "seccure": {
+    "attr": "seccure",
+    "module": "nix_seccure",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seccure"
+  },
+  "secilc": {
+    "attr": "secilc",
+    "module": "nix_secilc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_secilc"
+  },
+  "seclists": {
+    "attr": "seclists",
+    "module": "nix_seclists",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seclists"
+  },
+  "seconlay": {
+    "attr": "seconlay",
+    "module": "nix_seconlay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seconlay"
+  },
   "secp256k1": {
-    "attr": "dependency:/nix/store/ab5p9hqbxaswswmhgbfl9w6j1p0zzpfs-secp256k1-0.8.0.drv",
+    "attr": "secp256k1",
     "module": "nix_secp256k1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_secp256k1"

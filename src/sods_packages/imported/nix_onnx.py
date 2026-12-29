@@ -9,6 +9,19 @@ from sods_packages.imported.nix_scikit_build_core import nix_scikit_build_core
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_build import nix_build
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_parameterized import nix_parameterized
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_ml_dtypes import nix_ml_dtypes
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_onnx = package(
   name='onnx',
@@ -28,6 +41,19 @@ nix_onnx = package(
     nix_gtest,
     nix_build,
     nix_python3,
+    nix_packaging,
+    nix_typing_extensions,
+    nix_pillow,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_parameterized,
+    nix_installer,
+    nix_ml_dtypes,
+    nix_numpy,
+    nix_abseil_cpp,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Open Neural Network Exchange',

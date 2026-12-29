@@ -37,6 +37,95 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_opentelemetry_sdk import nix_opentelemetry_sdk
 from sods_packages.imported.nix_hatchling import nix_hatchling
 from sods_packages.imported.nix_coverage import nix_coverage
+from sods_packages.imported.nix_pytokens import nix_pytokens
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_markdown import nix_markdown
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_opentelemetry_semantic_conventions import nix_opentelemetry_semantic_conventions
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_ruff import nix_ruff
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
+from sods_packages.imported.nix_truststore import nix_truststore
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_black import nix_black
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_opentelemetry_exporter_otlp_proto_http import nix_opentelemetry_exporter_otlp_proto_http
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_opentelemetry_exporter_otlp_proto_common import nix_opentelemetry_exporter_otlp_proto_common
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_httpcore2 import nix_httpcore2
+from sods_packages.imported.nix_tomli import nix_tomli
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_deepmerge import nix_deepmerge
+from sods_packages.imported.nix_zensical_ui import nix_zensical_ui
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_dunamai import nix_dunamai
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_trustme import nix_trustme
+from sods_packages.imported.nix_forbiddenfruit import nix_forbiddenfruit
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_flit_core import nix_flit_core
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_opentelemetry_instrumentation import nix_opentelemetry_instrumentation
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_deprecated import nix_deprecated
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_opentelemetry_proto import nix_opentelemetry_proto
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_mcp = package(
   name='mcp',
@@ -84,6 +173,95 @@ nix_mcp = package(
     nix_opentelemetry_sdk,
     nix_hatchling,
     nix_coverage,
+    nix_pytokens,
+    nix_frozenlist,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_toml,
+    nix_markdown,
+    nix_idna,
+    nix_h11,
+    nix_wrapt,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_re2,
+    nix_platformdirs,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_setuptools,
+    nix_multidict,
+    nix_annotated_doc,
+    nix_opentelemetry_semantic_conventions,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_ruff,
+    nix_editables,
+    nix_mypy_extensions,
+    nix_truststore,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_black,
+    nix_brotli,
+    nix_icu4c,
+    nix_opentelemetry_exporter_otlp_proto_http,
+    nix_propcache,
+    nix_googleapis_common_protos,
+    nix_click,
+    nix_opentelemetry_exporter_otlp_proto_common,
+    nix_pycares,
+    nix_mdurl,
+    nix_markupsafe,
+    nix_referencing,
+    nix_outcome,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_asttokens,
+    nix_trove_classifiers,
+    nix_aiosignal,
+    nix_pathspec,
+    nix_jsonschema_specifications,
+    nix_httpx,
+    nix_zipp,
+    nix_httpcore2,
+    nix_tomli,
+    nix_executing,
+    nix_jinja2,
+    nix_deepmerge,
+    nix_zensical_ui,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_sniffio,
+    nix_annotated_types,
+    nix_aiohappyeyeballs,
+    nix_dunamai,
+    nix_pytz,
+    nix_trustme,
+    nix_forbiddenfruit,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_flit_core,
+    nix_aiodns,
+    nix_aiohttp,
+    nix_yarl,
+    nix_opentelemetry_instrumentation,
+    nix_grpc,
+    nix_deprecated,
+    nix_pyopenssl,
+    nix_requests,
+    nix_tomlkit,
+    nix_ply,
+    nix_pytest,
+    nix_shellingham,
+    nix_jsonpath_ng,
+    nix_opentelemetry_proto,
+    nix_rpds_py,
+    nix_certifi,
+    nix_pycparser,
+    nix_pymdown_extensions,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Official Python SDK for Model Context Protocol servers and clients',

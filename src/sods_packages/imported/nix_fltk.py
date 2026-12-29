@@ -22,6 +22,16 @@ from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_fltk = package(
   name='fltk',
@@ -54,6 +64,16 @@ nix_fltk = package(
     nix_libpng_apng,
     nix_libjpeg_turbo,
     nix_libxinerama,
+    nix_expat,
+    nix_brotli,
+    nix_gettext,
+    nix_libxcb,
+    nix_libxau,
+    nix_cmake,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='C++ cross-platform lightweight GUI library',

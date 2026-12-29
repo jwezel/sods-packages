@@ -25314,8 +25314,30 @@ from sods_packages.imported.nix_seabios import nix_seabios
 from sods_packages.imported.nix_seabird import nix_seabird
 from sods_packages.imported.nix_seadrive_fuse import nix_seadrive_fuse
 from sods_packages.imported.nix_seadrive_gui import nix_seadrive_gui
+from sods_packages.imported.nix_seafile_client import nix_seafile_client
 from sods_packages.imported.nix_seafile_shared import nix_seafile_shared
+from sods_packages.imported.nix_seagoat import nix_seagoat
+from sods_packages.imported.nix_seahorse import nix_seahorse
+from sods_packages.imported.nix_sealcurses import nix_sealcurses
+from sods_packages.imported.nix_seamly2d import nix_seamly2d
+from sods_packages.imported.nix_seamonkey import nix_seamonkey
+from sods_packages.imported.nix_seanime import nix_seanime
+from sods_packages.imported.nix_search_vulns import nix_search_vulns
+from sods_packages.imported.nix_searchix import nix_searchix
+from sods_packages.imported.nix_searxng import nix_searxng
+from sods_packages.imported.nix_seashells import nix_seashells
+from sods_packages.imported.nix_seasocks import nix_seasocks
 from sods_packages.imported.nix_seatd import nix_seatd
+from sods_packages.imported.nix_seaview import nix_seaview
+from sods_packages.imported.nix_seaweedfs import nix_seaweedfs
+from sods_packages.imported.nix_seaweedfs_vector import nix_seaweedfs_vector
+from sods_packages.imported.nix_seaweedfs_volume import nix_seaweedfs_volume
+from sods_packages.imported.nix_seaweedfs_worker import nix_seaweedfs_worker
+from sods_packages.imported.nix_sec import nix_sec
+from sods_packages.imported.nix_seccure import nix_seccure
+from sods_packages.imported.nix_secilc import nix_secilc
+from sods_packages.imported.nix_seclists import nix_seclists
+from sods_packages.imported.nix_seconlay import nix_seconlay
 from sods_packages.imported.nix_secp256k1 import nix_secp256k1
 from sods_packages.imported.nix_secretstorage import nix_secretstorage
 from sods_packages.imported.nix_securemem import nix_securemem
@@ -52026,8 +52048,30 @@ PACKAGES: Map[str, Package] = Map([
   ('seabird', nix_seabird),
   ('seadrive-fuse', nix_seadrive_fuse),
   ('seadrive-gui', nix_seadrive_gui),
+  ('seafile-client', nix_seafile_client),
   ('seafile-shared', nix_seafile_shared),
+  ('seagoat', nix_seagoat),
+  ('seahorse', nix_seahorse),
+  ('sealcurses', nix_sealcurses),
+  ('seamly2d', nix_seamly2d),
+  ('seamonkey', nix_seamonkey),
+  ('seanime', nix_seanime),
+  ('search-vulns', nix_search_vulns),
+  ('searchix', nix_searchix),
+  ('searxng', nix_searxng),
+  ('seashells', nix_seashells),
+  ('seasocks', nix_seasocks),
   ('seatd', nix_seatd),
+  ('seaview', nix_seaview),
+  ('seaweedfs', nix_seaweedfs),
+  ('seaweedfs-vector', nix_seaweedfs_vector),
+  ('seaweedfs-volume', nix_seaweedfs_volume),
+  ('seaweedfs-worker', nix_seaweedfs_worker),
+  ('sec', nix_sec),
+  ('seccure', nix_seccure),
+  ('secilc', nix_secilc),
+  ('seclists', nix_seclists),
+  ('seconlay', nix_seconlay),
   ('secp256k1', nix_secp256k1),
   ('secretstorage', nix_secretstorage),
   ('securemem', nix_securemem),

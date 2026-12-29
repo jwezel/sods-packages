@@ -17,6 +17,15 @@ from sods_packages.imported.nix_installer import nix_installer
 from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
 from sods_packages.imported.nix_pathspec import nix_pathspec
 from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_invoke import nix_invoke
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pytest_xdist import nix_pytest_xdist
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_syrupy = package(
   name='syrupy',
@@ -44,6 +53,15 @@ nix_syrupy = package(
     nix_trove_classifiers,
     nix_pathspec,
     nix_tomlkit,
+    nix_sortedcontainers,
+    nix_invoke,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_pytest_xdist,
+    nix_attrs,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Pytest Snapshot Test Utility',

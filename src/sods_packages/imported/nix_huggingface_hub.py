@@ -4,6 +4,46 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_httpx2 import nix_httpx2
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_fsspec import nix_fsspec
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_truststore import nix_truststore
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_httpcore2 import nix_httpcore2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_trustme import nix_trustme
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_tqdm import nix_tqdm
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_filelock import nix_filelock
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_huggingface_hub = package(
   name='huggingface-hub',
@@ -17,6 +57,48 @@ nix_huggingface_hub = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_frozenlist,
+    nix_packaging,
+    nix_anyio,
+    nix_idna,
+    nix_httpx2,
+    nix_h11,
+    nix_fsspec,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_cryptography,
+    nix_httpcore,
+    nix_setuptools,
+    nix_multidict,
+    nix_nss_cacert,
+    nix_truststore,
+    nix_wheel,
+    nix_attrs,
+    nix_brotli,
+    nix_propcache,
+    nix_click,
+    nix_pycares,
+    nix_pyyaml,
+    nix_installer,
+    nix_aiosignal,
+    nix_httpx,
+    nix_httpcore2,
+    nix_urllib3,
+    nix_aiohappyeyeballs,
+    nix_trustme,
+    nix_cffi,
+    nix_aiodns,
+    nix_aiohttp,
+    nix_yarl,
+    nix_tqdm,
+    nix_pyopenssl,
+    nix_requests,
+    nix_python3,
+    nix_filelock,
+    nix_certifi,
+    nix_pycparser,
+  ),
   impure_host_toolchain=True,
   synopsis='Download and publish models and other files on the huggingface.co hub',
   home_page='https://github.com/huggingface/huggingface_hub',

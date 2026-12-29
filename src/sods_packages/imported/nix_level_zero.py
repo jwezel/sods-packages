@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_level_zero = package(
   name='level-zero',
@@ -16,6 +17,9 @@ nix_level_zero = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='oneAPI Level Zero Specification Headers and Loader',
   home_page='https://github.com/oneapi-src/level-zero',

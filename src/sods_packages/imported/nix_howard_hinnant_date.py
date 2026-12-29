@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_howard_hinnant_date = package(
   name='howard-hinnant-date',
@@ -17,6 +18,9 @@ nix_howard_hinnant_date = package(
   ),
   build_system=cmake_build_system,
   outputs=('out', 'dev'),
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Date and time library based on the C++11/14/17 <chrono> header',
   home_page='https://github.com/HowardHinnant/date',

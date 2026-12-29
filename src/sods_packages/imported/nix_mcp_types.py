@@ -9,6 +9,20 @@ from sods_packages.imported.nix_uv_dynamic_versioning import nix_uv_dynamic_vers
 from sods_packages.imported.nix_pydantic import nix_pydantic
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_dunamai import nix_dunamai
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_mcp_types = package(
   name='mcp-types',
@@ -28,6 +42,20 @@ nix_mcp_types = package(
     nix_pydantic,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_markupsafe,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_jinja2,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_dunamai,
+    nix_tomlkit,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Model Context Protocol wire types',

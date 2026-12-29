@@ -14,6 +14,39 @@ from sods_packages.imported.nix_opentelemetry_instrumentation import nix_opentel
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_opentelemetry_sdk import nix_opentelemetry_sdk
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_opentelemetry_api import nix_opentelemetry_api
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_opentelemetry_semantic_conventions import nix_opentelemetry_semantic_conventions
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_opentelemetry_exporter_otlp_proto_common import nix_opentelemetry_exporter_otlp_proto_common
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_deprecated import nix_deprecated
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_opentelemetry_proto import nix_opentelemetry_proto
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_logfire = package(
   name='logfire',
@@ -38,6 +71,39 @@ nix_logfire = package(
     nix_python3,
     nix_opentelemetry_sdk,
     nix_hatchling,
+    nix_packaging,
+    nix_toml,
+    nix_opentelemetry_api,
+    nix_idna,
+    nix_wrapt,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_re2,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_opentelemetry_semantic_conventions,
+    nix_nss_cacert,
+    nix_editables,
+    nix_wheel,
+    nix_icu4c,
+    nix_googleapis_common_protos,
+    nix_opentelemetry_exporter_otlp_proto_common,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_zipp,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_abseil_cpp,
+    nix_grpc,
+    nix_deprecated,
+    nix_requests,
+    nix_tomlkit,
+    nix_opentelemetry_proto,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Uncomplicated Observability for Python and beyond',

@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libsepol import nix_libsepol
 from sods.pkgs import flex
 from sods.pkgs import bison
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_checkpolicy = package(
   name='checkpolicy',
@@ -22,6 +23,7 @@ nix_checkpolicy = package(
     nix_libsepol,
     flex,
     bison,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='SELinux policy compiler',

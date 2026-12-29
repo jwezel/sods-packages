@@ -15,6 +15,13 @@ from sods_packages.imported.nix_deepmerge import nix_deepmerge
 from sods_packages.imported.nix_zensical_ui import nix_zensical_ui
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_maturin import nix_maturin
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_zensical = package(
   name='zensical',
@@ -40,6 +47,13 @@ nix_zensical = package(
     nix_zensical_ui,
     nix_python3,
     nix_pymdown_extensions,
+    nix_packaging,
+    nix_wheel,
+    nix_markupsafe,
+    nix_installer,
+    nix_maturin,
+    nix_rustc,
+    nix_cargo,
   ),
   impure_host_toolchain=True,
   synopsis='Static site generator for documentation',

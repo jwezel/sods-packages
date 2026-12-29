@@ -17,6 +17,10 @@ from sods_packages.imported.nix_onetbb import nix_onetbb
 from sods_packages.imported.nix_level_zero import nix_level_zero
 from sods_packages.imported.nix_gflags import nix_gflags
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_acl import nix_acl
 
 nix_openvino = package(
   name='openvino',
@@ -47,6 +51,10 @@ nix_openvino = package(
     nix_level_zero,
     nix_gflags,
     nix_libxml2,
+    nix_attr,
+    nix_systemd_minimal_libs,
+    nix_cmake,
+    nix_acl,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source toolkit for optimizing and deploying AI inference',
