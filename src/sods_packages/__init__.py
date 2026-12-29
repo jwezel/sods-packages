@@ -24023,10 +24023,31 @@ from sods_packages.imported.nix_rnp import nix_rnp
 from sods_packages.imported.nix_rnr import nix_rnr
 from sods_packages.imported.nix_rns import nix_rns
 from sods_packages.imported.nix_rns_proxy import nix_rns_proxy
+from sods_packages.imported.nix_rnv import nix_rnv
+from sods_packages.imported.nix_rnxcmp import nix_rnxcmp
+from sods_packages.imported.nix_roadrunner import nix_roadrunner
+from sods_packages.imported.nix_roadtools import nix_roadtools
+from sods_packages.imported.nix_roapi_http import nix_roapi_http
+from sods_packages.imported.nix_roave_backward_compatibility_check import nix_roave_backward_compatibility_check
 from sods_packages.imported.nix_robin_hood_hashing import nix_robin_hood_hashing
 from sods_packages.imported.nix_robin_map import nix_robin_map
+from sods_packages.imported.nix_robo3t import nix_robo3t
+from sods_packages.imported.nix_robodoc import nix_robodoc
+from sods_packages.imported.nix_robotfindskitten import nix_robotfindskitten
+from sods_packages.imported.nix_robotframework_tidy import nix_robotframework_tidy
+from sods_packages.imported.nix_roboto import nix_roboto
+from sods_packages.imported.nix_roboto_flex import nix_roboto_flex
+from sods_packages.imported.nix_roboto_mono import nix_roboto_mono
+from sods_packages.imported.nix_roboto_serif import nix_roboto_serif
+from sods_packages.imported.nix_roboto_slab import nix_roboto_slab
+from sods_packages.imported.nix_robustirc_bridge import nix_robustirc_bridge
+from sods_packages.imported.nix_roc import nix_roc
 from sods_packages.imported.nix_roc_toolkit import nix_roc_toolkit
 from sods_packages.imported.nix_rocblas import nix_rocblas
+from sods_packages.imported.nix_roccat_tools import nix_roccat_tools
+from sods_packages.imported.nix_rockbox_utility import nix_rockbox_utility
+from sods_packages.imported.nix_rocket import nix_rocket
+from sods_packages.imported.nix_rocketchat_desktop import nix_rocketchat_desktop
 from sods_packages.imported.nix_rocksdb import nix_rocksdb
 from sods_packages.imported.nix_rocksdb_9_10_0 import nix_rocksdb_9_10_0
 from sods_packages.imported.nix_rocm_cmake import nix_rocm_cmake
@@ -49673,10 +49694,31 @@ PACKAGES: Map[str, Package] = Map([
   ('rnr', nix_rnr),
   ('rns', nix_rns),
   ('rns-proxy', nix_rns_proxy),
+  ('rnv', nix_rnv),
+  ('rnxcmp', nix_rnxcmp),
+  ('roadrunner', nix_roadrunner),
+  ('roadtools', nix_roadtools),
+  ('roapi-http', nix_roapi_http),
+  ('roave-backward-compatibility-check', nix_roave_backward_compatibility_check),
   ('robin-hood-hashing', nix_robin_hood_hashing),
   ('robin-map', nix_robin_map),
+  ('robo3t', nix_robo3t),
+  ('robodoc', nix_robodoc),
+  ('robotfindskitten', nix_robotfindskitten),
+  ('robotframework-tidy', nix_robotframework_tidy),
+  ('roboto', nix_roboto),
+  ('roboto-flex', nix_roboto_flex),
+  ('roboto-mono', nix_roboto_mono),
+  ('roboto-serif', nix_roboto_serif),
+  ('roboto-slab', nix_roboto_slab),
+  ('robustirc-bridge', nix_robustirc_bridge),
+  ('roc', nix_roc),
   ('roc-toolkit', nix_roc_toolkit),
   ('rocblas', nix_rocblas),
+  ('roccat-tools', nix_roccat_tools),
+  ('rockbox-utility', nix_rockbox_utility),
+  ('rocket', nix_rocket),
+  ('rocketchat-desktop', nix_rocketchat_desktop),
   ('rocksdb', nix_rocksdb),
   ('rocksdb-9.10.0', nix_rocksdb_9_10_0),
   ('rocm-cmake', nix_rocm_cmake),

@@ -147512,6 +147512,42 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rns_proxy"
   },
+  "rnv": {
+    "attr": "rnv",
+    "module": "nix_rnv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rnv"
+  },
+  "rnxcmp": {
+    "attr": "rnxcmp",
+    "module": "nix_rnxcmp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rnxcmp"
+  },
+  "roadrunner": {
+    "attr": "roadrunner",
+    "module": "nix_roadrunner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roadrunner"
+  },
+  "roadtools": {
+    "attr": "roadtools",
+    "module": "nix_roadtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roadtools"
+  },
+  "roapi-http": {
+    "attr": "roapi-http",
+    "module": "nix_roapi_http",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roapi_http"
+  },
+  "roave-backward-compatibility-check": {
+    "attr": "roave-backward-compatibility-check",
+    "module": "nix_roave_backward_compatibility_check",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roave_backward_compatibility_check"
+  },
   "robin-hood-hashing": {
     "attr": "dependency:/nix/store/grx46kcsy0fxb1xykva790jcc7x8k9rj-robin-hood-hashing-3.11.5.drv",
     "module": "nix_robin_hood_hashing",
@@ -147519,13 +147555,79 @@
     "variable": "nix_robin_hood_hashing"
   },
   "robin-map": {
-    "attr": "dependency:/nix/store/7fi530lb8fwbdb5yl3wcjisjsqa3val8-robin-map-1.4.1.drv",
+    "attr": "robin-map",
     "module": "nix_robin_map",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_robin_map"
   },
+  "robo3t": {
+    "attr": "robo3t",
+    "module": "nix_robo3t",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_robo3t"
+  },
+  "robodoc": {
+    "attr": "robodoc",
+    "module": "nix_robodoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_robodoc"
+  },
+  "robotfindskitten": {
+    "attr": "robotfindskitten",
+    "module": "nix_robotfindskitten",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_robotfindskitten"
+  },
+  "robotframework-tidy": {
+    "attr": "robotframework-tidy",
+    "module": "nix_robotframework_tidy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_robotframework_tidy"
+  },
+  "roboto": {
+    "attr": "roboto",
+    "module": "nix_roboto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roboto"
+  },
+  "roboto-flex": {
+    "attr": "roboto-flex",
+    "module": "nix_roboto_flex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roboto_flex"
+  },
+  "roboto-mono": {
+    "attr": "roboto-mono",
+    "module": "nix_roboto_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roboto_mono"
+  },
+  "roboto-serif": {
+    "attr": "roboto-serif",
+    "module": "nix_roboto_serif",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roboto_serif"
+  },
+  "roboto-slab": {
+    "attr": "roboto-slab",
+    "module": "nix_roboto_slab",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roboto_slab"
+  },
+  "robustirc-bridge": {
+    "attr": "robustirc-bridge",
+    "module": "nix_robustirc_bridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_robustirc_bridge"
+  },
+  "roc": {
+    "attr": "roc",
+    "module": "nix_roc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roc"
+  },
   "roc-toolkit": {
-    "attr": "dependency:/nix/store/nncciaiw2an0zmab1hqm36rxx3dq9jxg-roc-toolkit-0.4.0.drv",
+    "attr": "roc-toolkit",
     "module": "nix_roc_toolkit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_roc_toolkit"
@@ -147536,8 +147638,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rocblas"
   },
+  "roccat-tools": {
+    "attr": "roccat-tools",
+    "module": "nix_roccat_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roccat_tools"
+  },
+  "rockbox-utility": {
+    "attr": "rockbox-utility",
+    "module": "nix_rockbox_utility",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rockbox_utility"
+  },
+  "rocket": {
+    "attr": "rocket",
+    "module": "nix_rocket",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rocket"
+  },
+  "rocketchat-desktop": {
+    "attr": "rocketchat-desktop",
+    "module": "nix_rocketchat_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rocketchat_desktop"
+  },
   "rocksdb": {
-    "attr": "dependency:/nix/store/5i31bw7x9hgdh4vm5f98jrw4rq049i54-rocksdb-10.10.1.drv",
+    "aliases": [
+      "rocksdb_11_8"
+    ],
+    "attr": "rocksdb",
     "module": "nix_rocksdb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rocksdb"
