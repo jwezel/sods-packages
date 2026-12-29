@@ -17,6 +17,8 @@ from sods_packages.imported.nix_swift_tools_protocols import nix_swift_tools_pro
 from sods_packages.imported.nix_swift_system import nix_swift_system
 from sods_packages.imported.nix_swift_build import nix_swift_build
 from sods_packages.imported.nix_swift_collections import nix_swift_collections
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_swiftpm = package(
   name='swiftpm',
@@ -44,6 +46,8 @@ nix_swiftpm = package(
     nix_swift_system,
     nix_swift_build,
     nix_swift_collections,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Package Manager for the Swift Programming Language',

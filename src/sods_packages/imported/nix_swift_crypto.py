@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_swift_asn1 import nix_swift_asn1
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_swift_crypto = package(
   name='swift-crypto',
@@ -20,6 +22,8 @@ nix_swift_crypto = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_swift_asn1,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source implementation of most of CryptoKit for Swift',

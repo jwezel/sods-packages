@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_swift_asn1 import nix_swift_asn1
 from sods_packages.imported.nix_swift_crypto import nix_swift_crypto
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_swift_certificates = package(
   name='swift-certificates',
@@ -22,6 +24,8 @@ nix_swift_certificates = package(
   inputs=(
     nix_swift_asn1,
     nix_swift_crypto,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='An implementation of X.509 for Swift',

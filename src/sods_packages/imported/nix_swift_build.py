@@ -11,6 +11,8 @@ from sods_packages.imported.nix_swift_driver import nix_swift_driver
 from sods_packages.imported.nix_swift_tools_support_core import nix_swift_tools_support_core
 from sods_packages.imported.nix_swift_tools_protocols import nix_swift_tools_protocols
 from sods_packages.imported.nix_swift_system import nix_swift_system
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_swift_build = package(
   name='swift-build',
@@ -32,6 +34,8 @@ nix_swift_build = package(
     nix_swift_tools_support_core,
     nix_swift_tools_protocols,
     nix_swift_system,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='High-level build system based on llbuild',

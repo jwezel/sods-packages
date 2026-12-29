@@ -4,6 +4,8 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_swift_argument_parser = package(
   name='swift-argument-parser',
@@ -17,6 +19,10 @@ nix_swift_argument_parser = package(
   ),
   build_system=cmake_build_system,
   outputs=('out', 'dev'),
+  inputs=(
+    nix_cmake,
+    nix_ninja,
+  ),
   impure_host_toolchain=True,
   synopsis='Type-safe argument parsing for Swift',
   home_page='https://github.com/apple/swift-argument-parser',

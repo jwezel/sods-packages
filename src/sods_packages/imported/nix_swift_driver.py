@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_swift_llbuild import nix_swift_llbuild
 from sods_packages.imported.nix_swift_argument_parser import nix_swift_argument_parser
 from sods_packages.imported.nix_swift_tools_support_core import nix_swift_tools_support_core
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_swift_driver = package(
   name='swift-driver',
@@ -24,6 +26,8 @@ nix_swift_driver = package(
     nix_swift_llbuild,
     nix_swift_argument_parser,
     nix_swift_tools_support_core,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Swift compiler driver written in Swift',

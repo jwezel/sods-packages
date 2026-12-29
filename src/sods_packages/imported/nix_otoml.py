@@ -10,6 +10,7 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_menhir import nix_menhir
 from sods_packages.imported.nix_menhirLib import nix_menhirLib
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
 
 nix_otoml = package(
   name='otoml',
@@ -31,6 +32,7 @@ nix_otoml = package(
     nix_ocaml5_5_2_findlib,
     nix_menhir,
     nix_menhirLib,
+    nix_ocaml5_5_2_uchar,
   ),
   impure_host_toolchain=True,
   synopsis='TOML parsing and manipulation library for OCaml',

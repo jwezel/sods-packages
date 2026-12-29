@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import sqlite
 from sods.pkgs import ncurses
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_swift_llbuild = package(
   name='swift-llbuild',
@@ -22,6 +24,8 @@ nix_swift_llbuild = package(
   inputs=(
     sqlite,
     ncurses,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Low-level build system used by SwiftPM and Xcode',
