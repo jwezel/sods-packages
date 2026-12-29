@@ -148077,17 +148077,134 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ronin"
   },
+  "roogle": {
+    "attr": "roogle",
+    "module": "nix_roogle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roogle"
+  },
+  "roomarranger": {
+    "attr": "roomarranger",
+    "module": "nix_roomarranger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roomarranger"
+  },
+  "roomeqwizard": {
+    "attr": "roomeqwizard",
+    "module": "nix_roomeqwizard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roomeqwizard"
+  },
+  "roon-bridge": {
+    "attr": "roon-bridge",
+    "module": "nix_roon_bridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roon_bridge"
+  },
+  "roon-server": {
+    "attr": "roon-server",
+    "module": "nix_roon_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roon_server"
+  },
+  "roon-tui": {
+    "attr": "roon-tui",
+    "module": "nix_roon_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_roon_tui"
+  },
   "root": {
-    "attr": "dependency:/nix/store/9k142w3nd7f0h8akpjnn1b1907f3j3h4-root-6.42.00.drv",
+    "attr": "root",
     "module": "nix_root",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_root"
+  },
+  "rootbar": {
+    "attr": "rootbar",
+    "module": "nix_rootbar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rootbar"
+  },
+  "rootlesskit": {
+    "attr": "rootlesskit",
+    "module": "nix_rootlesskit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rootlesskit"
+  },
+  "ropebwt2": {
+    "attr": "ropebwt2",
+    "module": "nix_ropebwt2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ropebwt2"
+  },
+  "ropgadget": {
+    "attr": "ropgadget",
+    "module": "nix_ropgadget",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ropgadget"
+  },
+  "ropr": {
+    "attr": "ropr",
+    "module": "nix_ropr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ropr"
+  },
+  "rops": {
+    "attr": "rops",
+    "module": "nix_rops",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rops"
+  },
+  "rosa": {
+    "attr": "rosa",
+    "module": "nix_rosa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rosa"
+  },
+  "rosa-backdoor-detector": {
+    "attr": "rosa-backdoor-detector",
+    "module": "nix_rosa_backdoor_detector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rosa_backdoor_detector"
   },
   "rosbags": {
     "attr": "dependency:/nix/store/fbsqd3l1v2qv41alvkmf9wjkpd9cih0j-python3.14-rosbags-0.11.11.drv",
     "module": "nix_rosbags",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rosbags"
+  },
+  "rose-pine-cursor": {
+    "attr": "rose-pine-cursor",
+    "module": "nix_rose_pine_cursor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rose_pine_cursor"
+  },
+  "rose-pine-hyprcursor": {
+    "attr": "rose-pine-hyprcursor",
+    "module": "nix_rose_pine_hyprcursor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rose_pine_hyprcursor"
+  },
+  "rose-pine-icon-theme": {
+    "attr": "rose-pine-icon-theme",
+    "module": "nix_rose_pine_icon_theme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rose_pine_icon_theme"
+  },
+  "rose-pine-kvantum": {
+    "attr": "rose-pine-kvantum",
+    "module": "nix_rose_pine_kvantum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rose_pine_kvantum"
+  },
+  "rosec": {
+    "aliases": [
+      "rosecFull"
+    ],
+    "attr": "rosec",
+    "module": "nix_rosec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rosec"
   },
   "rosezipper": {
     "attr": "dependency:/nix/store/k3y716l7ixnl7wwyvp9i735ifvdxpj1x-rosezipper-0.2.drv",

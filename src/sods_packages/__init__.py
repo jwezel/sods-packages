@@ -24114,8 +24114,27 @@ from sods_packages.imported.nix_romkatv_libgit2 import nix_romkatv_libgit2
 from sods_packages.imported.nix_romm import nix_romm
 from sods_packages.imported.nix_ron_lsp import nix_ron_lsp
 from sods_packages.imported.nix_ronin import nix_ronin
+from sods_packages.imported.nix_roogle import nix_roogle
+from sods_packages.imported.nix_roomarranger import nix_roomarranger
+from sods_packages.imported.nix_roomeqwizard import nix_roomeqwizard
+from sods_packages.imported.nix_roon_bridge import nix_roon_bridge
+from sods_packages.imported.nix_roon_server import nix_roon_server
+from sods_packages.imported.nix_roon_tui import nix_roon_tui
 from sods_packages.imported.nix_root import nix_root
+from sods_packages.imported.nix_rootbar import nix_rootbar
+from sods_packages.imported.nix_rootlesskit import nix_rootlesskit
+from sods_packages.imported.nix_ropebwt2 import nix_ropebwt2
+from sods_packages.imported.nix_ropgadget import nix_ropgadget
+from sods_packages.imported.nix_ropr import nix_ropr
+from sods_packages.imported.nix_rops import nix_rops
+from sods_packages.imported.nix_rosa import nix_rosa
+from sods_packages.imported.nix_rosa_backdoor_detector import nix_rosa_backdoor_detector
 from sods_packages.imported.nix_rosbags import nix_rosbags
+from sods_packages.imported.nix_rose_pine_cursor import nix_rose_pine_cursor
+from sods_packages.imported.nix_rose_pine_hyprcursor import nix_rose_pine_hyprcursor
+from sods_packages.imported.nix_rose_pine_icon_theme import nix_rose_pine_icon_theme
+from sods_packages.imported.nix_rose_pine_kvantum import nix_rose_pine_kvantum
+from sods_packages.imported.nix_rosec import nix_rosec
 from sods_packages.imported.nix_rosezipper import nix_rosezipper
 from sods_packages.imported.nix_routino import nix_routino
 from sods_packages.imported.nix_row_types import nix_row_types
@@ -49836,8 +49855,27 @@ PACKAGES: Map[str, Package] = Map([
   ('romm', nix_romm),
   ('ron-lsp', nix_ron_lsp),
   ('ronin', nix_ronin),
+  ('roogle', nix_roogle),
+  ('roomarranger', nix_roomarranger),
+  ('roomeqwizard', nix_roomeqwizard),
+  ('roon-bridge', nix_roon_bridge),
+  ('roon-server', nix_roon_server),
+  ('roon-tui', nix_roon_tui),
   ('root', nix_root),
+  ('rootbar', nix_rootbar),
+  ('rootlesskit', nix_rootlesskit),
+  ('ropebwt2', nix_ropebwt2),
+  ('ropgadget', nix_ropgadget),
+  ('ropr', nix_ropr),
+  ('rops', nix_rops),
+  ('rosa', nix_rosa),
+  ('rosa-backdoor-detector', nix_rosa_backdoor_detector),
   ('rosbags', nix_rosbags),
+  ('rose-pine-cursor', nix_rose_pine_cursor),
+  ('rose-pine-hyprcursor', nix_rose_pine_hyprcursor),
+  ('rose-pine-icon-theme', nix_rose_pine_icon_theme),
+  ('rose-pine-kvantum', nix_rose_pine_kvantum),
+  ('rosec', nix_rosec),
   ('rosezipper', nix_rosezipper),
   ('routino', nix_routino),
   ('row-types', nix_row_types),
