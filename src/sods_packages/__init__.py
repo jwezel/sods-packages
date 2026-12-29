@@ -5911,6 +5911,7 @@ from sods_packages.imported.nix_backintime_common import nix_backintime_common
 from sods_packages.imported.nix_backintime_qt import nix_backintime_qt
 from sods_packages.imported.nix_backoff import nix_backoff
 from sods_packages.imported.nix_backoff_0_1_1 import nix_backoff_0_1_1
+from sods_packages.imported.nix_backport import nix_backport
 from sods_packages.imported.nix_backports_entry_points_selectable import nix_backports_entry_points_selectable
 from sods_packages.imported.nix_backrefs import nix_backrefs
 from sods_packages.imported.nix_backrest import nix_backrest
@@ -6157,6 +6158,7 @@ from sods_packages.imported.nix_bemoji import nix_bemoji
 from sods_packages.imported.nix_bench import nix_bench
 from sods_packages.imported.nix_bencher_cli import nix_bencher_cli
 from sods_packages.imported.nix_benchexec import nix_benchexec
+from sods_packages.imported.nix_benchmark import nix_benchmark
 from sods_packages.imported.nix_bencode import nix_bencode
 from sods_packages.imported.nix_bencoder import nix_bencoder
 from sods_packages.imported.nix_bencodetools import nix_bencodetools
@@ -9318,6 +9320,7 @@ from sods_packages.imported.nix_dieharder import nix_dieharder
 from sods_packages.imported.nix_diesel_cli import nix_diesel_cli
 from sods_packages.imported.nix_diesel_cli_ext import nix_diesel_cli_ext
 from sods_packages.imported.nix_diet import nix_diet
+from sods_packages.imported.nix_diff_lcs import nix_diff_lcs
 from sods_packages.imported.nix_diff_loc import nix_diff_loc
 from sods_packages.imported.nix_diff_pdf import nix_diff_pdf
 from sods_packages.imported.nix_diff_so_fancy import nix_diff_so_fancy
@@ -15095,6 +15098,7 @@ from sods_packages.imported.nix_jaraco_path import nix_jaraco_path
 from sods_packages.imported.nix_jaraco_test import nix_jaraco_test
 from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
 from sods_packages.imported.nix_jarl import nix_jarl
+from sods_packages.imported.nix_jaro_winkler import nix_jaro_winkler
 from sods_packages.imported.nix_jasmin import nix_jasmin
 from sods_packages.imported.nix_jasmin_compiler import nix_jasmin_compiler
 from sods_packages.imported.nix_jasp_desktop import nix_jasp_desktop
@@ -18957,6 +18961,7 @@ from sods_packages.imported.nix_mini_calc import nix_mini_calc
 from sods_packages.imported.nix_mini_httpd import nix_mini_httpd
 from sods_packages.imported.nix_mini_pqc import nix_mini_pqc
 from sods_packages.imported.nix_mini_redis import nix_mini_redis
+from sods_packages.imported.nix_mini_portile2 import nix_mini_portile2
 from sods_packages.imported.nix_minia import nix_minia
 from sods_packages.imported.nix_miniaudicle import nix_miniaudicle
 from sods_packages.imported.nix_miniaudio import nix_miniaudio
@@ -20405,6 +20410,7 @@ from sods_packages.imported.nix_noip import nix_noip
 from sods_packages.imported.nix_noise_repellent import nix_noise_repellent
 from sods_packages.imported.nix_noiseprotocol import nix_noiseprotocol
 from sods_packages.imported.nix_nokogiri import nix_nokogiri
+from sods_packages.imported.nix_nokogiri_1_19_4 import nix_nokogiri_1_19_4
 from sods_packages.imported.nix_nom import nix_nom
 from sods_packages.imported.nix_nomachine_client import nix_nomachine_client
 from sods_packages.imported.nix_nomacs import nix_nomacs
@@ -20750,6 +20756,7 @@ from sods_packages.imported.nix_obs_cmd import nix_obs_cmd
 from sods_packages.imported.nix_obs_do import nix_obs_do
 from sods_packages.imported.nix_obs_studio import nix_obs_studio
 from sods_packages.imported.nix_obscura import nix_obscura
+from sods_packages.imported.nix_observer import nix_observer
 from sods_packages.imported.nix_obsidian import nix_obsidian
 from sods_packages.imported.nix_obsidian_export import nix_obsidian_export
 from sods_packages.imported.nix_obsidian_headless import nix_obsidian_headless
@@ -21555,6 +21562,7 @@ from sods_packages.imported.nix_ostinato import nix_ostinato
 from sods_packages.imported.nix_ostree import nix_ostree
 from sods_packages.imported.nix_ostree_rs_ext import nix_ostree_rs_ext
 from sods_packages.imported.nix_ostrich_sans import nix_ostrich_sans
+from sods_packages.imported.nix_ostruct import nix_ostruct
 from sods_packages.imported.nix_ostui import nix_ostui
 from sods_packages.imported.nix_osu_lazer import nix_osu_lazer
 from sods_packages.imported.nix_osu_micro_benchmarks import nix_osu_micro_benchmarks
@@ -24662,6 +24670,7 @@ from sods_packages.imported.nix_revanity_go import nix_revanity_go
 from sods_packages.imported.nix_revdiff import nix_revdiff
 from sods_packages.imported.nix_reveal_md import nix_reveal_md
 from sods_packages.imported.nix_reversal_icon_theme import nix_reversal_icon_theme
+from sods_packages.imported.nix_reverse_markdown import nix_reverse_markdown
 from sods_packages.imported.nix_reviewdog import nix_reviewdog
 from sods_packages.imported.nix_revive import nix_revive
 from sods_packages.imported.nix_revolt_desktop import nix_revolt_desktop
@@ -24673,6 +24682,7 @@ from sods_packages.imported.nix_rewatch import nix_rewatch
 from sods_packages.imported.nix_rewritefs import nix_rewritefs
 from sods_packages.imported.nix_rewrk import nix_rewrk
 from sods_packages.imported.nix_rexi import nix_rexi
+from sods_packages.imported.nix_rexml import nix_rexml
 from sods_packages.imported.nix_rfc import nix_rfc
 from sods_packages.imported.nix_rfc_bibtex import nix_rfc_bibtex
 from sods_packages.imported.nix_rfc_reader import nix_rfc_reader
@@ -26479,10 +26489,28 @@ from sods_packages.imported.nix_solana_agave import nix_solana_agave
 from sods_packages.imported.nix_solana_cli import nix_solana_cli
 from sods_packages.imported.nix_solana_platform_tools import nix_solana_platform_tools
 from sods_packages.imported.nix_solanum import nix_solanum
+from sods_packages.imported.nix_solargraph import nix_solargraph
+from sods_packages.imported.nix_solarus import nix_solarus
+from sods_packages.imported.nix_solc import nix_solc
+from sods_packages.imported.nix_solc_select import nix_solc_select
+from sods_packages.imported.nix_solfege import nix_solfege
+from sods_packages.imported.nix_solicurses import nix_solicurses
 from sods_packages.imported.nix_solid import nix_solid
+from sods_packages.imported.nix_solidcraft import nix_solidcraft
+from sods_packages.imported.nix_solidtime_desktop import nix_solidtime_desktop
+from sods_packages.imported.nix_solitaire_tui import nix_solitaire_tui
 from sods_packages.imported.nix_sollya import nix_sollya
+from sods_packages.imported.nix_solo2_cli import nix_solo2_cli
 from sods_packages.imported.nix_solo5 import nix_solo5
+from sods_packages.imported.nix_soloist import nix_soloist
+from sods_packages.imported.nix_soltys import nix_soltys
+from sods_packages.imported.nix_solvespace import nix_solvespace
+from sods_packages.imported.nix_somafm_cli import nix_somafm_cli
 from sods_packages.imported.nix_some import nix_some
+from sods_packages.imported.nix_somebar import nix_somebar
+from sods_packages.imported.nix_sommelier import nix_sommelier
+from sods_packages.imported.nix_somo import nix_somo
+from sods_packages.imported.nix_sonar import nix_sonar
 from sods_packages.imported.nix_sonic_unstable import nix_sonic_unstable
 from sods_packages.imported.nix_sonivox import nix_sonivox
 from sods_packages.imported.nix_sonnet import nix_sonnet
@@ -26892,6 +26920,7 @@ from sods_packages.imported.nix_the_platinum_searcher import nix_the_platinum_se
 from sods_packages.imported.nix_theora import nix_theora
 from sods_packages.imported.nix_thepeg import nix_thepeg
 from sods_packages.imported.nix_these import nix_these
+from sods_packages.imported.nix_thor import nix_thor
 from sods_packages.imported.nix_thread_table import nix_thread_table
 from sods_packages.imported.nix_threadpoolctl import nix_threadpoolctl
 from sods_packages.imported.nix_threads import nix_threads
@@ -26908,6 +26937,7 @@ from sods_packages.imported.nix_tifffile import nix_tifffile
 from sods_packages.imported.nix_tigervnc import nix_tigervnc
 from sods_packages.imported.nix_tiktoken import nix_tiktoken
 from sods_packages.imported.nix_tiledb import nix_tiledb
+from sods_packages.imported.nix_tilt import nix_tilt
 from sods_packages.imported.nix_timbl import nix_timbl
 from sods_packages.imported.nix_time import nix_time
 from sods_packages.imported.nix_time_compat import nix_time_compat
@@ -27607,6 +27637,9 @@ from sods_packages.imported.nix_yangson import nix_yangson
 from sods_packages.imported.nix_yara import nix_yara
 from sods_packages.imported.nix_yara_python import nix_yara_python
 from sods_packages.imported.nix_yara_x import nix_yara_x
+from sods_packages.imported.nix_yard import nix_yard
+from sods_packages.imported.nix_yard_activesupport_concern import nix_yard_activesupport_concern
+from sods_packages.imported.nix_yard_solargraph import nix_yard_solargraph
 from sods_packages.imported.nix_yarl import nix_yarl
 from sods_packages.imported.nix_yarn import nix_yarn
 from sods_packages.imported.nix_yarn_berry import nix_yarn_berry
@@ -33619,6 +33652,7 @@ PACKAGES: Map[str, Package] = Map([
   ('backintime-qt', nix_backintime_qt),
   ('backoff', nix_backoff),
   ('backoff-0.1.1', nix_backoff_0_1_1),
+  ('backport', nix_backport),
   ('backports-entry-points-selectable', nix_backports_entry_points_selectable),
   ('backrefs', nix_backrefs),
   ('backrest', nix_backrest),
@@ -33865,6 +33899,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bench', nix_bench),
   ('bencher-cli', nix_bencher_cli),
   ('benchexec', nix_benchexec),
+  ('benchmark', nix_benchmark),
   ('bencode', nix_bencode),
   ('bencoder', nix_bencoder),
   ('bencodetools', nix_bencodetools),
@@ -37026,6 +37061,7 @@ PACKAGES: Map[str, Package] = Map([
   ('diesel-cli', nix_diesel_cli),
   ('diesel-cli-ext', nix_diesel_cli_ext),
   ('diet', nix_diet),
+  ('diff-lcs', nix_diff_lcs),
   ('diff-loc', nix_diff_loc),
   ('diff-pdf', nix_diff_pdf),
   ('diff-so-fancy', nix_diff_so_fancy),
@@ -42803,6 +42839,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jaraco-test', nix_jaraco_test),
   ('jaraco-text', nix_jaraco_text),
   ('jarl', nix_jarl),
+  ('jaro_winkler', nix_jaro_winkler),
   ('jasmin', nix_jasmin),
   ('jasmin-compiler', nix_jasmin_compiler),
   ('jasp-desktop', nix_jasp_desktop),
@@ -46665,6 +46702,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mini-httpd', nix_mini_httpd),
   ('mini-pqc', nix_mini_pqc),
   ('mini-redis', nix_mini_redis),
+  ('mini_portile2', nix_mini_portile2),
   ('minia', nix_minia),
   ('miniaudicle', nix_miniaudicle),
   ('miniaudio', nix_miniaudio),
@@ -48113,6 +48151,7 @@ PACKAGES: Map[str, Package] = Map([
   ('noise-repellent', nix_noise_repellent),
   ('noiseprotocol', nix_noiseprotocol),
   ('nokogiri', nix_nokogiri),
+  ('nokogiri-1.19.4', nix_nokogiri_1_19_4),
   ('nom', nix_nom),
   ('nomachine-client', nix_nomachine_client),
   ('nomacs', nix_nomacs),
@@ -48458,6 +48497,7 @@ PACKAGES: Map[str, Package] = Map([
   ('obs-do', nix_obs_do),
   ('obs-studio', nix_obs_studio),
   ('obscura', nix_obscura),
+  ('observer', nix_observer),
   ('obsidian', nix_obsidian),
   ('obsidian-export', nix_obsidian_export),
   ('obsidian-headless', nix_obsidian_headless),
@@ -49263,6 +49303,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ostree', nix_ostree),
   ('ostree-rs-ext', nix_ostree_rs_ext),
   ('ostrich-sans', nix_ostrich_sans),
+  ('ostruct', nix_ostruct),
   ('ostui', nix_ostui),
   ('osu-lazer', nix_osu_lazer),
   ('osu-micro-benchmarks', nix_osu_micro_benchmarks),
@@ -52370,6 +52411,7 @@ PACKAGES: Map[str, Package] = Map([
   ('revdiff', nix_revdiff),
   ('reveal-md', nix_reveal_md),
   ('reversal-icon-theme', nix_reversal_icon_theme),
+  ('reverse_markdown', nix_reverse_markdown),
   ('reviewdog', nix_reviewdog),
   ('revive', nix_revive),
   ('revolt-desktop', nix_revolt_desktop),
@@ -52381,6 +52423,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rewritefs', nix_rewritefs),
   ('rewrk', nix_rewrk),
   ('rexi', nix_rexi),
+  ('rexml', nix_rexml),
   ('rfc', nix_rfc),
   ('rfc-bibtex', nix_rfc_bibtex),
   ('rfc-reader', nix_rfc_reader),
@@ -54187,10 +54230,28 @@ PACKAGES: Map[str, Package] = Map([
   ('solana-cli', nix_solana_cli),
   ('solana-platform-tools', nix_solana_platform_tools),
   ('solanum', nix_solanum),
+  ('solargraph', nix_solargraph),
+  ('solarus', nix_solarus),
+  ('solc', nix_solc),
+  ('solc-select', nix_solc_select),
+  ('solfege', nix_solfege),
+  ('solicurses', nix_solicurses),
   ('solid', nix_solid),
+  ('solidcraft', nix_solidcraft),
+  ('solidtime-desktop', nix_solidtime_desktop),
+  ('solitaire-tui', nix_solitaire_tui),
   ('sollya', nix_sollya),
+  ('solo2-cli', nix_solo2_cli),
   ('solo5', nix_solo5),
+  ('soloist', nix_soloist),
+  ('soltys', nix_soltys),
+  ('solvespace', nix_solvespace),
+  ('somafm-cli', nix_somafm_cli),
   ('some', nix_some),
+  ('somebar', nix_somebar),
+  ('sommelier', nix_sommelier),
+  ('somo', nix_somo),
+  ('sonar', nix_sonar),
   ('sonic-unstable', nix_sonic_unstable),
   ('sonivox', nix_sonivox),
   ('sonnet', nix_sonnet),
@@ -54600,6 +54661,7 @@ PACKAGES: Map[str, Package] = Map([
   ('theora', nix_theora),
   ('thepeg', nix_thepeg),
   ('these', nix_these),
+  ('thor', nix_thor),
   ('thread-table', nix_thread_table),
   ('threadpoolctl', nix_threadpoolctl),
   ('threads', nix_threads),
@@ -54616,6 +54678,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tigervnc', nix_tigervnc),
   ('tiktoken', nix_tiktoken),
   ('tiledb', nix_tiledb),
+  ('tilt', nix_tilt),
   ('timbl', nix_timbl),
   ('time', nix_time),
   ('time-compat', nix_time_compat),
@@ -55315,6 +55378,9 @@ PACKAGES: Map[str, Package] = Map([
   ('yara', nix_yara),
   ('yara-python', nix_yara_python),
   ('yara-x', nix_yara_x),
+  ('yard', nix_yard),
+  ('yard-activesupport-concern', nix_yard_activesupport_concern),
+  ('yard-solargraph', nix_yard_solargraph),
   ('yarl', nix_yarl),
   ('yarn', nix_yarn),
   ('yarn-berry', nix_yarn_berry),

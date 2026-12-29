@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_rake_12_0_0 import nix_rake_12_0_0
 from sods_packages.imported.nix_ruby import nix_ruby
+from sods_packages.imported.nix_rake import nix_rake
 
 nix_rainbow = package(
   name='rainbow',
@@ -20,6 +21,7 @@ nix_rainbow = package(
   inputs=(
     nix_rake_12_0_0,
     nix_ruby,
+    nix_rake,
   ),
   impure_host_toolchain=True,
   synopsis='',

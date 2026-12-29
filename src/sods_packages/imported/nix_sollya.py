@@ -9,6 +9,7 @@ from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_fplll import nix_fplll
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_sollya = package(
   name='sollya',
@@ -25,6 +26,7 @@ nix_sollya = package(
     nix_gmp_with_cxx,
     nix_fplll,
     nix_libxml2_2_15_4,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='Tool environment for safe floating-point code development',

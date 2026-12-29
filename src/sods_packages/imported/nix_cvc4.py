@@ -15,6 +15,7 @@ from sods_packages.imported.nix_antlr import nix_antlr
 from sods_packages.imported.nix_cln import nix_cln
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_cvc4 = package(
   name='cvc4',
@@ -39,6 +40,7 @@ nix_cvc4 = package(
     nix_cln,
     nix_swig,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='High-performance theorem prover and SMT solver',

@@ -12,6 +12,10 @@ from sods.pkgs import ncurses
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_tcl import nix_tcl
 from sods_packages.imported.nix_bluez import nix_bluez
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_brltty = package(
   name='brltty',
@@ -32,6 +36,10 @@ nix_brltty = package(
     nix_alsa_lib,
     nix_tcl,
     nix_bluez,
+    nix_gettext,
+    nix_glib,
+    nix_python3,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Access software for a blind person using a braille display',

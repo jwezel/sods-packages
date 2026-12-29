@@ -19,6 +19,9 @@ from sods_packages.imported.nix_ruby import nix_ruby
 from sods_packages.imported.nix_racc import nix_racc
 from sods_packages.imported.nix_rainbow import nix_rainbow
 from sods_packages.imported.nix_language_server_protocol import nix_language_server_protocol
+from sods_packages.imported.nix_json import nix_json
+from sods_packages.imported.nix_parallel import nix_parallel
+from sods_packages.imported.nix_prism import nix_prism
 
 nix_rubocop = package(
   name='rubocop',
@@ -46,6 +49,9 @@ nix_rubocop = package(
     nix_racc,
     nix_rainbow,
     nix_language_server_protocol,
+    nix_json,
+    nix_parallel,
+    nix_prism,
   ),
   impure_host_toolchain=True,
   synopsis='',

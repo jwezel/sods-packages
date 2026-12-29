@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_doxygen import nix_doxygen
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_physfs = package(
   name='physfs',
@@ -21,6 +22,7 @@ nix_physfs = package(
   inputs=(
     zlib,
     nix_doxygen,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library to provide abstract access to various archives',

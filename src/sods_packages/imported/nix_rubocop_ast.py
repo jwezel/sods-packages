@@ -9,6 +9,7 @@ from sods_packages.imported.nix_ast import nix_ast
 from sods_packages.imported.nix_prism_1_6_0 import nix_prism_1_6_0
 from sods_packages.imported.nix_ruby import nix_ruby
 from sods_packages.imported.nix_racc import nix_racc
+from sods_packages.imported.nix_prism import nix_prism
 
 nix_rubocop_ast = package(
   name='rubocop-ast',
@@ -26,6 +27,7 @@ nix_rubocop_ast = package(
     nix_prism_1_6_0,
     nix_ruby,
     nix_racc,
+    nix_prism,
   ),
   impure_host_toolchain=True,
   synopsis='',
