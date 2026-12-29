@@ -23318,12 +23318,36 @@ from sods_packages.imported.nix_rarcrack import nix_rarcrack
 from sods_packages.imported.nix_rare import nix_rare
 from sods_packages.imported.nix_rarezip import nix_rarezip
 from sods_packages.imported.nix_rarfile import nix_rarfile
+from sods_packages.imported.nix_rars import nix_rars
+from sods_packages.imported.nix_rascal import nix_rascal
+from sods_packages.imported.nix_rasdaemon import nix_rasdaemon
+from sods_packages.imported.nix_rasm import nix_rasm
+from sods_packages.imported.nix_raspa import nix_raspa
+from sods_packages.imported.nix_raspa_data import nix_raspa_data
 from sods_packages.imported.nix_raspberrypi_dtbs import nix_raspberrypi_dtbs
+from sods_packages.imported.nix_raspberrypi_eeprom import nix_raspberrypi_eeprom
 from sods_packages.imported.nix_raspberrypi_firmware import nix_raspberrypi_firmware
+from sods_packages.imported.nix_raspberrypi_wireless_firmware import nix_raspberrypi_wireless_firmware
+from sods_packages.imported.nix_raspi_utils import nix_raspi_utils
 from sods_packages.imported.nix_rasqal import nix_rasqal
+from sods_packages.imported.nix_rassumfrassum import nix_rassumfrassum
+from sods_packages.imported.nix_rastertoezpl import nix_rastertoezpl
 from sods_packages.imported.nix_rastertosag_gdi import nix_rastertosag_gdi
+from sods_packages.imported.nix_rat_king_adventure import nix_rat_king_adventure
+from sods_packages.imported.nix_ratarmount import nix_ratarmount
+from sods_packages.imported.nix_ratatouille_lv2 import nix_ratatouille_lv2
+from sods_packages.imported.nix_ratchet import nix_ratchet
 from sods_packages.imported.nix_ratelimit import nix_ratelimit
+from sods_packages.imported.nix_rathole import nix_rathole
 from sods_packages.imported.nix_ratify import nix_ratify
+from sods_packages.imported.nix_ratman import nix_ratman
+from sods_packages.imported.nix_ratmen import nix_ratmen
+from sods_packages.imported.nix_ratools import nix_ratools
+from sods_packages.imported.nix_ratox import nix_ratox
+from sods_packages.imported.nix_ratpoints import nix_ratpoints
+from sods_packages.imported.nix_ratpoison import nix_ratpoison
+from sods_packages.imported.nix_ratslap import nix_ratslap
+from sods_packages.imported.nix_ratspeak import nix_ratspeak
 from sods_packages.imported.nix_raul import nix_raul
 from sods_packages.imported.nix_rav1e import nix_rav1e
 from sods_packages.imported.nix_raven_haskell import nix_raven_haskell
@@ -48368,12 +48392,36 @@ PACKAGES: Map[str, Package] = Map([
   ('rare', nix_rare),
   ('rarezip', nix_rarezip),
   ('rarfile', nix_rarfile),
+  ('rars', nix_rars),
+  ('rascal', nix_rascal),
+  ('rasdaemon', nix_rasdaemon),
+  ('rasm', nix_rasm),
+  ('raspa', nix_raspa),
+  ('raspa-data', nix_raspa_data),
   ('raspberrypi-dtbs', nix_raspberrypi_dtbs),
+  ('raspberrypi-eeprom', nix_raspberrypi_eeprom),
   ('raspberrypi-firmware', nix_raspberrypi_firmware),
+  ('raspberrypi-wireless-firmware', nix_raspberrypi_wireless_firmware),
+  ('raspi-utils', nix_raspi_utils),
   ('rasqal', nix_rasqal),
+  ('rassumfrassum', nix_rassumfrassum),
+  ('rastertoezpl', nix_rastertoezpl),
   ('rastertosag-gdi', nix_rastertosag_gdi),
+  ('rat-king-adventure', nix_rat_king_adventure),
+  ('ratarmount', nix_ratarmount),
+  ('ratatouille-lv2', nix_ratatouille_lv2),
+  ('ratchet', nix_ratchet),
   ('ratelimit', nix_ratelimit),
+  ('rathole', nix_rathole),
   ('ratify', nix_ratify),
+  ('ratman', nix_ratman),
+  ('ratmen', nix_ratmen),
+  ('ratools', nix_ratools),
+  ('ratox', nix_ratox),
+  ('ratpoints', nix_ratpoints),
+  ('ratpoison', nix_ratpoison),
+  ('ratslap', nix_ratslap),
+  ('ratspeak', nix_ratspeak),
   ('raul', nix_raul),
   ('rav1e', nix_rav1e),
   ('raven-haskell', nix_raven_haskell),

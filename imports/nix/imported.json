@@ -143203,17 +143203,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rarfile"
   },
+  "rars": {
+    "attr": "rars",
+    "module": "nix_rars",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rars"
+  },
+  "rascal": {
+    "attr": "rascal",
+    "module": "nix_rascal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rascal"
+  },
+  "rasdaemon": {
+    "attr": "rasdaemon",
+    "module": "nix_rasdaemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rasdaemon"
+  },
+  "rasm": {
+    "attr": "rasm",
+    "module": "nix_rasm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rasm"
+  },
+  "raspa": {
+    "attr": "raspa",
+    "module": "nix_raspa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raspa"
+  },
+  "raspa-data": {
+    "attr": "raspa-data",
+    "module": "nix_raspa_data",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raspa_data"
+  },
   "raspberrypi-dtbs": {
     "attr": "device-tree_rpi",
     "module": "nix_raspberrypi_dtbs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_raspberrypi_dtbs"
   },
+  "raspberrypi-eeprom": {
+    "attr": "raspberrypi-eeprom",
+    "module": "nix_raspberrypi_eeprom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raspberrypi_eeprom"
+  },
   "raspberrypi-firmware": {
     "attr": "raspberrypifw",
     "module": "nix_raspberrypi_firmware",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_raspberrypi_firmware"
+  },
+  "raspberrypi-wireless-firmware": {
+    "attr": "raspberrypiWirelessFirmware",
+    "module": "nix_raspberrypi_wireless_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raspberrypi_wireless_firmware"
+  },
+  "raspi-utils": {
+    "attr": "raspi-utils",
+    "module": "nix_raspi_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_raspi_utils"
   },
   "rasqal": {
     "aliases": [
@@ -143224,11 +143278,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rasqal"
   },
+  "rassumfrassum": {
+    "attr": "rassumfrassum",
+    "module": "nix_rassumfrassum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rassumfrassum"
+  },
+  "rastertoezpl": {
+    "attr": "rastertoezpl",
+    "module": "nix_rastertoezpl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rastertoezpl"
+  },
   "rastertosag-gdi": {
     "attr": "cups-drv-rastertosag-gdi",
     "module": "nix_rastertosag_gdi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rastertosag_gdi"
+  },
+  "rat-king-adventure": {
+    "attr": "rat-king-adventure",
+    "module": "nix_rat_king_adventure",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rat_king_adventure"
+  },
+  "ratarmount": {
+    "attr": "ratarmount",
+    "module": "nix_ratarmount",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratarmount"
+  },
+  "ratatouille-lv2": {
+    "attr": "ratatouille-lv2",
+    "module": "nix_ratatouille_lv2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratatouille_lv2"
+  },
+  "ratchet": {
+    "attr": "ratchet",
+    "module": "nix_ratchet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratchet"
   },
   "ratelimit": {
     "attr": "dependency:/nix/store/871yfidh0whd3k5s3d0znqc759rl0hby-python3.13-ratelimit-2.2.1.drv",
@@ -143236,11 +143326,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ratelimit"
   },
+  "rathole": {
+    "attr": "rathole",
+    "module": "nix_rathole",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rathole"
+  },
   "ratify": {
     "attr": "dependency:/nix/store/9aq04p0q819wm7qqdm0sl8cmvwyv805h-ratify-0-unstable-2021-02-21.drv",
     "module": "nix_ratify",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ratify"
+  },
+  "ratman": {
+    "attr": "ratman",
+    "module": "nix_ratman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratman"
+  },
+  "ratmen": {
+    "attr": "ratmen",
+    "module": "nix_ratmen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratmen"
+  },
+  "ratools": {
+    "attr": "ratools",
+    "module": "nix_ratools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratools"
+  },
+  "ratox": {
+    "attr": "ratox",
+    "module": "nix_ratox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratox"
+  },
+  "ratpoints": {
+    "attr": "ratpoints",
+    "module": "nix_ratpoints",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratpoints"
+  },
+  "ratpoison": {
+    "attr": "ratpoison",
+    "module": "nix_ratpoison",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratpoison"
+  },
+  "ratslap": {
+    "attr": "ratslap",
+    "module": "nix_ratslap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratslap"
+  },
+  "ratspeak": {
+    "attr": "ratspeak",
+    "module": "nix_ratspeak",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ratspeak"
   },
   "raul": {
     "attr": "dependency:/nix/store/1rig8navdjgl28m7k9kal3sfplw5avqz-raul-2.0.0-unstable-2024-07-04.drv",
