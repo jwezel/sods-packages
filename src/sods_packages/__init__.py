@@ -27048,8 +27048,30 @@ from sods_packages.imported.nix_ss14_launcher import nix_ss14_launcher
 from sods_packages.imported.nix_sscep import nix_sscep
 from sods_packages.imported.nix_sscg import nix_sscg
 from sods_packages.imported.nix_ssdeep import nix_ssdeep
+from sods_packages.imported.nix_ssdfs_utils import nix_ssdfs_utils
 from sods_packages.imported.nix_sse_starlette import nix_sse_starlette
 from sods_packages.imported.nix_sse2neon import nix_sse2neon
+from sods_packages.imported.nix_sselp import nix_sselp
+from sods_packages.imported.nix_ssh_agent_mux import nix_ssh_agent_mux
+from sods_packages.imported.nix_ssh_agent_switcher import nix_ssh_agent_switcher
+from sods_packages.imported.nix_ssh_agents import nix_ssh_agents
+from sods_packages.imported.nix_ssh_audit import nix_ssh_audit
+from sods_packages.imported.nix_ssh_chat import nix_ssh_chat
+from sods_packages.imported.nix_ssh_ident import nix_ssh_ident
+from sods_packages.imported.nix_ssh_import_id import nix_ssh_import_id
+from sods_packages.imported.nix_ssh_key_confirmer import nix_ssh_key_confirmer
+from sods_packages.imported.nix_ssh_mitm import nix_ssh_mitm
+from sods_packages.imported.nix_ssh_to_age import nix_ssh_to_age
+from sods_packages.imported.nix_ssh_to_pgp import nix_ssh_to_pgp
+from sods_packages.imported.nix_ssh_tools import nix_ssh_tools
+from sods_packages.imported.nix_ssh_tpm_agent import nix_ssh_tpm_agent
+from sods_packages.imported.nix_ssh_vault import nix_ssh_vault
+from sods_packages.imported.nix_sshamble import nix_sshamble
+from sods_packages.imported.nix_sshchecker import nix_sshchecker
+from sods_packages.imported.nix_sshed import nix_sshed
+from sods_packages.imported.nix_sshesame import nix_sshesame
+from sods_packages.imported.nix_sshfs_fuse import nix_sshfs_fuse
+from sods_packages.imported.nix_sshguard import nix_sshguard
 from sods_packages.imported.nix_sshtunnel import nix_sshtunnel
 from sods_packages.imported.nix_ssl import nix_ssl
 from sods_packages.imported.nix_sssd import nix_sssd
@@ -55216,8 +55238,30 @@ PACKAGES: Map[str, Package] = Map([
   ('sscep', nix_sscep),
   ('sscg', nix_sscg),
   ('ssdeep', nix_ssdeep),
+  ('ssdfs-utils', nix_ssdfs_utils),
   ('sse-starlette', nix_sse_starlette),
   ('sse2neon', nix_sse2neon),
+  ('sselp', nix_sselp),
+  ('ssh-agent-mux', nix_ssh_agent_mux),
+  ('ssh-agent-switcher', nix_ssh_agent_switcher),
+  ('ssh-agents', nix_ssh_agents),
+  ('ssh-audit', nix_ssh_audit),
+  ('ssh-chat', nix_ssh_chat),
+  ('ssh-ident', nix_ssh_ident),
+  ('ssh-import-id', nix_ssh_import_id),
+  ('ssh-key-confirmer', nix_ssh_key_confirmer),
+  ('ssh-mitm', nix_ssh_mitm),
+  ('ssh-to-age', nix_ssh_to_age),
+  ('ssh-to-pgp', nix_ssh_to_pgp),
+  ('ssh-tools', nix_ssh_tools),
+  ('ssh-tpm-agent', nix_ssh_tpm_agent),
+  ('ssh-vault', nix_ssh_vault),
+  ('sshamble', nix_sshamble),
+  ('sshchecker', nix_sshchecker),
+  ('sshed', nix_sshed),
+  ('sshesame', nix_sshesame),
+  ('sshfs-fuse', nix_sshfs_fuse),
+  ('sshguard', nix_sshguard),
   ('sshtunnel', nix_sshtunnel),
   ('ssl', nix_ssl),
   ('sssd', nix_sssd),

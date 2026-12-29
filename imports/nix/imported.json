@@ -166009,6 +166009,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ssdeep"
   },
+  "ssdfs-utils": {
+    "attr": "ssdfs-utils",
+    "module": "nix_ssdfs_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssdfs_utils"
+  },
   "sse-starlette": {
     "attr": "dependency:/nix/store/w0py7wi7vx339496x0ybzkj9axnbpjck-python3.14-sse-starlette-3.4.5.drv",
     "module": "nix_sse_starlette",
@@ -166016,10 +166022,136 @@
     "variable": "nix_sse_starlette"
   },
   "sse2neon": {
-    "attr": "dependency:/nix/store/dl2w6lq8d7qhmw8b7ckxpa12n7hdla64-sse2neon-1.8.0.drv",
+    "attr": "sse2neon",
     "module": "nix_sse2neon",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sse2neon"
+  },
+  "sselp": {
+    "attr": "sselp",
+    "module": "nix_sselp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sselp"
+  },
+  "ssh-agent-mux": {
+    "attr": "ssh-agent-mux",
+    "module": "nix_ssh_agent_mux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_agent_mux"
+  },
+  "ssh-agent-switcher": {
+    "attr": "ssh-agent-switcher",
+    "module": "nix_ssh_agent_switcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_agent_switcher"
+  },
+  "ssh-agents": {
+    "attr": "ssh-agents",
+    "module": "nix_ssh_agents",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_agents"
+  },
+  "ssh-audit": {
+    "attr": "ssh-audit",
+    "module": "nix_ssh_audit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_audit"
+  },
+  "ssh-chat": {
+    "attr": "ssh-chat",
+    "module": "nix_ssh_chat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_chat"
+  },
+  "ssh-ident": {
+    "attr": "ssh-ident",
+    "module": "nix_ssh_ident",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_ident"
+  },
+  "ssh-import-id": {
+    "attr": "ssh-import-id",
+    "module": "nix_ssh_import_id",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_import_id"
+  },
+  "ssh-key-confirmer": {
+    "attr": "ssh-key-confirmer",
+    "module": "nix_ssh_key_confirmer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_key_confirmer"
+  },
+  "ssh-mitm": {
+    "attr": "ssh-mitm",
+    "module": "nix_ssh_mitm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_mitm"
+  },
+  "ssh-to-age": {
+    "attr": "ssh-to-age",
+    "module": "nix_ssh_to_age",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_to_age"
+  },
+  "ssh-to-pgp": {
+    "attr": "ssh-to-pgp",
+    "module": "nix_ssh_to_pgp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_to_pgp"
+  },
+  "ssh-tools": {
+    "attr": "ssh-tools",
+    "module": "nix_ssh_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_tools"
+  },
+  "ssh-tpm-agent": {
+    "attr": "ssh-tpm-agent",
+    "module": "nix_ssh_tpm_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_tpm_agent"
+  },
+  "ssh-vault": {
+    "attr": "ssh-vault",
+    "module": "nix_ssh_vault",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_vault"
+  },
+  "sshamble": {
+    "attr": "sshamble",
+    "module": "nix_sshamble",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshamble"
+  },
+  "sshchecker": {
+    "attr": "sshchecker",
+    "module": "nix_sshchecker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshchecker"
+  },
+  "sshed": {
+    "attr": "sshed",
+    "module": "nix_sshed",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshed"
+  },
+  "sshesame": {
+    "attr": "sshesame",
+    "module": "nix_sshesame",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshesame"
+  },
+  "sshfs-fuse": {
+    "attr": "sshfs-fuse",
+    "module": "nix_sshfs_fuse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshfs_fuse"
+  },
+  "sshguard": {
+    "attr": "sshguard",
+    "module": "nix_sshguard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshguard"
   },
   "sshtunnel": {
     "attr": "dependency:/nix/store/navl2gpgys4m1897dpnnmwvfn5i3g750-python3.14-sshtunnel-0.4.0.drv",
