@@ -14,6 +14,7 @@ from sods_packages.imported.nix_e2fsprogs import nix_e2fsprogs
 from sods_packages.imported.nix_check import nix_check
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_lvm2 import nix_lvm2
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_parted = package(
   name='parted',
@@ -37,6 +38,7 @@ nix_parted = package(
     nix_check,
     nix_python3,
     nix_lvm2,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Create, destroy, resize, check, and copy partitions',

@@ -15,6 +15,7 @@ from sods_packages.imported.nix_tdb import nix_tdb
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_talloc import nix_talloc
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 
 nix_ldb = package(
   name='ldb',
@@ -40,6 +41,7 @@ nix_ldb = package(
     nix_python3,
     nix_talloc,
     nix_docbook_xsl_nons,
+    nix_docbook_xml,
   ),
   impure_host_toolchain=True,
   synopsis='LDAP-like embedded database',

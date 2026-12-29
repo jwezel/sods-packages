@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_rgbds = package(
   name='rgbds',
@@ -24,6 +25,7 @@ nix_rgbds = package(
     flex,
     bison,
     nix_libpng_apng,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Free assembler/linker package for the Game Boy and Game Boy Color',

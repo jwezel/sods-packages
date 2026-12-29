@@ -4,22 +4,74 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods.pkgs import bzip2
+from sods_packages.imported.nix_sepaxml import nix_sepaxml
+from sods_packages.imported.nix_rstr import nix_rstr
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
+from sods_packages.imported.nix_idna import nix_idna
 from sods_packages.imported.nix_appstream import nix_appstream
+from sods_packages.imported.nix_expat import nix_expat
 from sods_packages.imported.nix_onetimepad import nix_onetimepad
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods.pkgs import zlib
 from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_iso3166 import nix_iso3166
+from sods_packages.imported.nix_pango import nix_pango
 from sods_packages.imported.nix_librsvg import nix_librsvg
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_bleach import nix_bleach
+from sods_packages.imported.nix_graphene import nix_graphene
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_fints import nix_fints
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_lxml import nix_lxml
 from sods_packages.imported.nix_libadwaita import nix_libadwaita
+from sods_packages.imported.nix_graphite2 import nix_graphite2
 from sods_packages.imported.nix_desktop_file_utils import nix_desktop_file_utils
+from sods_packages.imported.nix_xmlschema import nix_xmlschema
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_text_unidecode import nix_text_unidecode
 from sods_packages.imported.nix_mt_940 import nix_mt_940
 from sods_packages.imported.nix_gtk4 import nix_gtk4
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_pycairo import nix_pycairo
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_pygobject import nix_pygobject
+from sods.pkgs import zstd
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_elementpath import nix_elementpath
+from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_pycountry import nix_pycountry
 from sods_packages.imported.nix_schwifty import nix_schwifty
-from sods_packages.imported.nix_blueprint_compiler import nix_blueprint_compiler
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_webencodings import nix_webencodings
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_blueprint_compiler_0_22_2 import nix_blueprint_compiler_0_22_2
+from sods.pkgs import xz
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_saldo = package(
   name='saldo',
@@ -33,22 +85,74 @@ nix_saldo = package(
   ),
   build_system=meson_build_system,
   inputs=(
+    nix_wayland,
+    bzip2,
+    nix_sepaxml,
+    nix_rstr,
     nix_gobject_introspection_wrapped,
+    nix_idna,
     nix_appstream,
+    nix_expat,
     nix_onetimepad,
+    nix_charset_normalizer,
+    zlib,
     nix_cryptography,
+    nix_iso3166,
+    nix_pango,
     nix_librsvg,
+    nix_brotli,
+    nix_gettext,
+    nix_bleach,
+    nix_graphene,
+    nix_nss_cacert,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
     nix_fints,
+    nix_libx11,
+    nix_lerc,
+    nix_lxml,
     nix_libadwaita,
+    nix_graphite2,
     nix_desktop_file_utils,
+    nix_xmlschema,
+    nix_libxau,
+    nix_urllib3,
+    nix_text_unidecode,
     nix_mt_940,
     nix_gtk4,
+    nix_fontconfig,
+    nix_pycairo,
+    nix_libxrender,
+    nix_cffi,
+    nix_libtiff,
+    nix_gsettings_desktop_schemas,
+    nix_vulkan_loader,
     nix_glib,
     nix_pygobject,
+    zstd,
+    nix_xorgproto,
+    nix_pixman,
+    nix_cairo,
+    nix_elementpath,
+    nix_requests,
     nix_python3,
+    nix_libdeflate,
+    nix_libpng_apng,
     nix_libxml2,
+    nix_gdk_pixbuf,
+    nix_pycountry,
     nix_schwifty,
-    nix_blueprint_compiler,
+    nix_libwebp,
+    nix_webencodings,
+    nix_libffi,
+    nix_certifi,
+    nix_libjpeg_turbo,
+    nix_blueprint_compiler_0_22_2,
+    xz,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Banking application for small screens',

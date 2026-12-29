@@ -37,6 +37,23 @@ from sods_packages.imported.nix_acl import nix_acl
 from sods_packages.imported.nix_libbsd import nix_libbsd
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libmd import nix_libmd
+from sods_packages.imported.nix_markdown import nix_markdown
+from sods_packages.imported.nix_openldap import nix_openldap
+from sods_packages.imported.nix_libassuan import nix_libassuan
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_pth import nix_pth
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_avahi import nix_avahi
+from sods_packages.imported.nix_gpgme import nix_gpgme
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_samba = package(
   name='samba',
@@ -83,6 +100,23 @@ nix_samba = package(
     nix_libbsd,
     nix_libtasn1,
     nix_docbook_xsl_nons,
+    nix_gnum4,
+    nix_attr,
+    nix_gmp_with_cxx,
+    nix_nettle,
+    nix_libmd,
+    nix_markdown,
+    nix_openldap,
+    nix_libassuan,
+    nix_gettext,
+    nix_cups,
+    nix_pth,
+    nix_dnspython,
+    nix_avahi,
+    nix_gpgme,
+    nix_glib,
+    nix_libgpg_error,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Standard Windows interoperability suite of programs for Linux and Unix',

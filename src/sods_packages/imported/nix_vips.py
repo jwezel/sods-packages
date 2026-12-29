@@ -37,6 +37,42 @@ from sods_packages.imported.nix_libheif import nix_libheif
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libraw import nix_libraw
 from sods_packages.imported.nix_imagemagick import nix_imagemagick
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_nss import nix_nss
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_imath import nix_imath
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_vips = package(
   name='vips',
@@ -84,6 +120,42 @@ nix_vips = package(
     nix_libjpeg_turbo,
     nix_libraw,
     nix_imagemagick,
+    nix_krb5,
+    nix_nss,
+    nix_libice,
+    nix_curl,
+    nix_libsm,
+    nix_publicsuffix_list,
+    nix_attr,
+    nix_brotli,
+    nix_gettext,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_imath,
+    nix_libx11,
+    nix_lerc,
+    nix_libxt,
+    nix_libssh2,
+    nix_libpsl,
+    nix_graphite2,
+    nix_libxau,
+    nix_fontconfig,
+    nix_nghttp2,
+    nix_libxrender,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_nspr,
+    nix_xorgproto,
+    nix_pixman,
+    nix_cairo,
+    nix_nghttp3,
+    nix_libdeflate,
+    nix_acl,
+    nix_gdk_pixbuf,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Image processing system for large images',

@@ -29,6 +29,32 @@ from sods_packages.imported.nix_docbook_xsl_ns import nix_docbook_xsl_ns
 from sods_packages.imported.nix_bash_completion import nix_bash_completion
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_onetbb import nix_onetbb
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_appstream = package(
   name='appstream',
@@ -68,6 +94,32 @@ nix_appstream = package(
     nix_bash_completion,
     nix_libxml2,
     nix_ninja,
+    nix_krb5,
+    nix_expat,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_libssh2,
+    nix_libpsl,
+    nix_graphite2,
+    nix_libxau,
+    nix_onetbb,
+    nix_fontconfig,
+    nix_nghttp2,
+    nix_libxrender,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_xorgproto,
+    nix_pixman,
+    nix_python3,
+    nix_nghttp3,
+    nix_libpng_apng,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Software metadata handling library',

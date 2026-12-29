@@ -17426,6 +17426,7 @@ from sods_packages.imported.nix_looking_glass_client import nix_looking_glass_cl
 from sods_packages.imported.nix_lookout import nix_lookout
 from sods_packages.imported.nix_lookup_license import nix_lookup_license
 from sods_packages.imported.nix_loops_server import nix_loops_server
+from sods_packages.imported.nix_looseversion import nix_looseversion
 from sods_packages.imported.nix_lora import nix_lora
 from sods_packages.imported.nix_loramon import nix_loramon
 from sods_packages.imported.nix_lorem import nix_lorem
@@ -24886,9 +24887,27 @@ from sods_packages.imported.nix_sail_0_20_1 import nix_sail_0_20_1
 from sods_packages.imported.nix_sail_riscv import nix_sail_riscv
 from sods_packages.imported.nix_sailfish_access_control import nix_sailfish_access_control
 from sods_packages.imported.nix_sailsd import nix_sailsd
+from sods_packages.imported.nix_sakura import nix_sakura
+from sods_packages.imported.nix_saldl import nix_saldl
 from sods_packages.imported.nix_saldo import nix_saldo
+from sods_packages.imported.nix_saleae_logic import nix_saleae_logic
+from sods_packages.imported.nix_saleae_logic_2 import nix_saleae_logic_2
+from sods_packages.imported.nix_salmon import nix_salmon
+from sods_packages.imported.nix_salt import nix_salt
+from sods_packages.imported.nix_salt_lint import nix_salt_lint
 from sods_packages.imported.nix_saltine import nix_saltine
+from sods_packages.imported.nix_salut import nix_salut
+from sods_packages.imported.nix_sam_ba import nix_sam_ba
+from sods_packages.imported.nix_saman_ttf import nix_saman_ttf
 from sods_packages.imported.nix_samba import nix_samba
+from sods_packages.imported.nix_sambamba import nix_sambamba
+from sods_packages.imported.nix_samblaster import nix_samblaster
+from sods_packages.imported.nix_samdump2 import nix_samdump2
+from sods_packages.imported.nix_sameboy import nix_sameboy
+from sods_packages.imported.nix_samfirm_js import nix_samfirm_js
+from sods_packages.imported.nix_samim_fonts import nix_samim_fonts
+from sods_packages.imported.nix_samira import nix_samira
+from sods_packages.imported.nix_saml2aws import nix_saml2aws
 from sods_packages.imported.nix_samplerate import nix_samplerate
 from sods_packages.imported.nix_samplerate_0_2_4 import nix_samplerate_0_2_4
 from sods_packages.imported.nix_samurai import nix_samurai
@@ -43767,6 +43786,7 @@ PACKAGES: Map[str, Package] = Map([
   ('lookout', nix_lookout),
   ('lookup-license', nix_lookup_license),
   ('loops-server', nix_loops_server),
+  ('looseversion', nix_looseversion),
   ('lora', nix_lora),
   ('loramon', nix_loramon),
   ('lorem', nix_lorem),
@@ -51227,9 +51247,27 @@ PACKAGES: Map[str, Package] = Map([
   ('sail-riscv', nix_sail_riscv),
   ('sailfish-access-control', nix_sailfish_access_control),
   ('sailsd', nix_sailsd),
+  ('sakura', nix_sakura),
+  ('saldl', nix_saldl),
   ('saldo', nix_saldo),
+  ('saleae-logic', nix_saleae_logic),
+  ('saleae-logic-2', nix_saleae_logic_2),
+  ('salmon', nix_salmon),
+  ('salt', nix_salt),
+  ('salt-lint', nix_salt_lint),
   ('saltine', nix_saltine),
+  ('salut', nix_salut),
+  ('sam-ba', nix_sam_ba),
+  ('saman_ttf', nix_saman_ttf),
   ('samba', nix_samba),
+  ('sambamba', nix_sambamba),
+  ('samblaster', nix_samblaster),
+  ('samdump2', nix_samdump2),
+  ('sameboy', nix_sameboy),
+  ('samfirm-js', nix_samfirm_js),
+  ('samim-fonts', nix_samim_fonts),
+  ('samira', nix_samira),
+  ('saml2aws', nix_saml2aws),
   ('samplerate', nix_samplerate),
   ('samplerate-0.2.4', nix_samplerate_0_2_4),
   ('samurai', nix_samurai),

@@ -106939,6 +106939,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_loops_server"
   },
+  "looseversion": {
+    "attr": "dependency:/nix/store/w52s51wwfr2d6sn0i800wpq6x1cjq4k3-python3.14-looseversion-1.3.0.drv",
+    "module": "nix_looseversion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_looseversion"
+  },
   "lora": {
     "attr": "lora",
     "module": "nix_lora",
@@ -152165,6 +152171,9 @@
     "variable": "nix_rusty_man"
   },
   "rusty-path-of-building": {
+    "aliases": [
+      "path-of-building"
+    ],
     "attr": "rusty-path-of-building",
     "module": "nix_rusty_path_of_building",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -152575,6 +152584,9 @@
     "variable": "nix_sabiql"
   },
   "sable-unwrapped": {
+    "aliases": [
+      "sable"
+    ],
     "attr": "sable-unwrapped",
     "module": "nix_sable_unwrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -152787,11 +152799,53 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sailsd"
   },
+  "sakura": {
+    "attr": "sakura",
+    "module": "nix_sakura",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sakura"
+  },
+  "saldl": {
+    "attr": "saldl",
+    "module": "nix_saldl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_saldl"
+  },
   "saldo": {
-    "attr": "banking",
+    "attr": "saldo",
     "module": "nix_saldo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_saldo"
+  },
+  "saleae-logic": {
+    "attr": "saleae-logic",
+    "module": "nix_saleae_logic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_saleae_logic"
+  },
+  "saleae-logic-2": {
+    "attr": "saleae-logic-2",
+    "module": "nix_saleae_logic_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_saleae_logic_2"
+  },
+  "salmon": {
+    "attr": "salmon",
+    "module": "nix_salmon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_salmon"
+  },
+  "salt": {
+    "attr": "salt",
+    "module": "nix_salt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_salt"
+  },
+  "salt-lint": {
+    "attr": "salt-lint",
+    "module": "nix_salt_lint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_salt_lint"
   },
   "saltine": {
     "attr": "dependency:/nix/store/piqsbcy324jr51lyp8041gnwr81w4ly4-saltine-0.2.2.0.drv",
@@ -152799,11 +152853,82 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_saltine"
   },
+  "salut": {
+    "attr": "salut",
+    "module": "nix_salut",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_salut"
+  },
+  "sam-ba": {
+    "attr": "sam-ba",
+    "module": "nix_sam_ba",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sam_ba"
+  },
+  "saman_ttf": {
+    "attr": "saman_ttf",
+    "module": "nix_saman_ttf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_saman_ttf"
+  },
   "samba": {
-    "attr": "dependency:/nix/store/1744v5q0q2bpj367v5wlq3mlb0y5agn2-samba-4.25.1.drv",
+    "aliases": [
+      "samba4",
+      "samba4Full",
+      "sambaFull"
+    ],
+    "attr": "samba",
     "module": "nix_samba",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_samba"
+  },
+  "sambamba": {
+    "attr": "sambamba",
+    "module": "nix_sambamba",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sambamba"
+  },
+  "samblaster": {
+    "attr": "samblaster",
+    "module": "nix_samblaster",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samblaster"
+  },
+  "samdump2": {
+    "attr": "samdump2",
+    "module": "nix_samdump2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samdump2"
+  },
+  "sameboy": {
+    "attr": "sameboy",
+    "module": "nix_sameboy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sameboy"
+  },
+  "samfirm-js": {
+    "attr": "samfirm-js",
+    "module": "nix_samfirm_js",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samfirm_js"
+  },
+  "samim-fonts": {
+    "attr": "samim-fonts",
+    "module": "nix_samim_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samim_fonts"
+  },
+  "samira": {
+    "attr": "samira",
+    "module": "nix_samira",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_samira"
+  },
+  "saml2aws": {
+    "attr": "saml2aws",
+    "module": "nix_saml2aws",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_saml2aws"
   },
   "samplerate": {
     "attr": "dependency:/nix/store/d4qm0aypf39psfh0m5h15cbkl44g8fl8-ocaml4.14.5-samplerate-0.1.6.drv",

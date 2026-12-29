@@ -9,6 +9,15 @@ from sods_packages.imported.nix_fuse import nix_fuse
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_bash_completion import nix_bash_completion
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_libnbd = package(
   name='libnbd',
@@ -26,6 +35,15 @@ nix_libnbd = package(
     nix_gnutls,
     nix_bash_completion,
     nix_libxml2_2_15_4,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_gmp_with_cxx,
+    nix_autoconf,
+    nix_nettle,
+    nix_automake,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='Network Block Device client library in userspace',

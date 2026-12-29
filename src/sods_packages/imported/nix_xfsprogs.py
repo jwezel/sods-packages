@@ -10,6 +10,10 @@ from sods_packages.imported.nix_inih import nix_inih
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_liburcu import nix_liburcu
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_xfsprogs = package(
   name='xfsprogs',
@@ -30,6 +34,10 @@ nix_xfsprogs = package(
     nix_gettext,
     nix_icu4c,
     nix_liburcu,
+    nix_libtool,
+    nix_gnum4,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='SGI XFS utilities',

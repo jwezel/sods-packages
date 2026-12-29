@@ -10,6 +10,16 @@ from sods_packages.imported.nix_curl import nix_curl
 from sods.pkgs import zlib
 from sods_packages.imported.nix_libdeflate import nix_libdeflate
 from sods.pkgs import xz
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_htslib = package(
   name='htslib',
@@ -27,6 +37,16 @@ nix_htslib = package(
     zlib,
     nix_libdeflate,
     xz,
+    nix_krb5,
+    nix_libxcrypt,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis='C library for reading/writing high-throughput sequencing data',

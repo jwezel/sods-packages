@@ -8,6 +8,7 @@ from sods_packages.imported.nix_pnpm_10_34_7 import nix_pnpm_10_34_7
 from sods.pkgs import sqlite
 from sods.pkgs import zstd
 from sods_packages.imported.nix_nodejs_slim import nix_nodejs_slim
+from sods_packages.imported.nix_pnpm import nix_pnpm
 
 nix_sable_unwrapped = package(
   name='sable-unwrapped',
@@ -26,6 +27,7 @@ nix_sable_unwrapped = package(
     sqlite,
     zstd,
     nix_nodejs_slim,
+    nix_pnpm,
   ),
   impure_host_toolchain=True,
   synopsis='An almost stable Matrix client',

@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_liblqr_1 = package(
   name='liblqr-1',
@@ -21,6 +23,8 @@ nix_liblqr_1 = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_glib,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Seam-carving C/C++ library called Liquid Rescaling',

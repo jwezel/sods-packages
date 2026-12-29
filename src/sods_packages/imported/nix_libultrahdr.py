@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libultrahdr = package(
   name='libultrahdr',
@@ -22,6 +24,8 @@ nix_libultrahdr = package(
   inputs=(
     nix_gtest,
     nix_libjpeg_turbo,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Reference codec for the Ultra HDR format',

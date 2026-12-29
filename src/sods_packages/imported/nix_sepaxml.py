@@ -8,6 +8,15 @@ from sods_packages.imported.nix_lxml import nix_lxml
 from sods_packages.imported.nix_xmlschema import nix_xmlschema
 from sods_packages.imported.nix_text_unidecode import nix_text_unidecode
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_elementpath import nix_elementpath
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_sepaxml = package(
   name='sepaxml',
@@ -27,6 +36,15 @@ nix_sepaxml = package(
     nix_xmlschema,
     nix_text_unidecode,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_elementpath,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='SEPA Direct Debit XML generation in python',

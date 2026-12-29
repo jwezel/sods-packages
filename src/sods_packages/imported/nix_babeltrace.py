@@ -8,6 +8,12 @@ from sods_packages.imported.nix_util_linux_minimal import nix_util_linux_minimal
 from sods_packages.imported.nix_popt import nix_popt
 from sods_packages.imported.nix_elfutils import nix_elfutils
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_babeltrace = package(
   name='babeltrace',
@@ -24,6 +30,12 @@ nix_babeltrace = package(
     nix_popt,
     nix_elfutils,
     nix_glib,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Command-line tool and library to read and convert LTTng tracefiles',
