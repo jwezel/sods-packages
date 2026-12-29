@@ -22948,11 +22948,32 @@ from sods_packages.imported.nix_qmapshack import nix_qmapshack
 from sods_packages.imported.nix_qmarkdowntextedit import nix_qmarkdowntextedit
 from sods_packages.imported.nix_qmasterpassword import nix_qmasterpassword
 from sods_packages.imported.nix_qmidiarp import nix_qmidiarp
+from sods_packages.imported.nix_qmidinet import nix_qmidinet
+from sods_packages.imported.nix_qmk import nix_qmk
+from sods_packages.imported.nix_qmk_udev_rules import nix_qmk_udev_rules
+from sods_packages.imported.nix_qmk_hid import nix_qmk_hid
 from sods_packages.imported.nix_qml_box2d import nix_qml_box2d
 from sods_packages.imported.nix_qmltermwidget import nix_qmltermwidget
+from sods_packages.imported.nix_qmmp import nix_qmmp
+from sods_packages.imported.nix_qmplay2_qt5 import nix_qmplay2_qt5
+from sods_packages.imported.nix_qmplay2_qt6 import nix_qmplay2_qt6
 from sods_packages.imported.nix_qmqtt import nix_qmqtt
+from sods_packages.imported.nix_qnotero import nix_qnotero
+from sods_packages.imported.nix_qobuz_player import nix_qobuz_player
+from sods_packages.imported.nix_qodem import nix_qodem
+from sods_packages.imported.nix_qogir_icon_theme import nix_qogir_icon_theme
+from sods_packages.imported.nix_qogir_kde import nix_qogir_kde
+from sods_packages.imported.nix_qogir_theme import nix_qogir_theme
 from sods_packages.imported.nix_qoi import nix_qoi
+from sods_packages.imported.nix_qolibri import nix_qolibri
+from sods_packages.imported.nix_qosmic import nix_qosmic
+from sods_packages.imported.nix_qovery_cli import nix_qovery_cli
+from sods_packages.imported.nix_qownnotes import nix_qownnotes
+from sods_packages.imported.nix_qownnotes_tui import nix_qownnotes_tui
+from sods_packages.imported.nix_qpaeq import nix_qpaeq
 from sods_packages.imported.nix_qpdf import nix_qpdf
+from sods_packages.imported.nix_qpdfview import nix_qpdfview
+from sods_packages.imported.nix_qperf import nix_qperf
 from sods_packages.imported.nix_qqc2_breeze_style import nix_qqc2_breeze_style
 from sods_packages.imported.nix_qqc2_desktop_style import nix_qqc2_desktop_style
 from sods_packages.imported.nix_qqwing import nix_qqwing
@@ -24421,6 +24442,7 @@ from sods_packages.imported.nix_vty_crossplatform import nix_vty_crossplatform
 from sods_packages.imported.nix_vty_unix import nix_vty_unix
 from sods_packages.imported.nix_vulkan_extension_layer import nix_vulkan_extension_layer
 from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
+from sods_packages.imported.nix_vulkan_headers_1_4_350 import nix_vulkan_headers_1_4_350
 from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
 from sods_packages.imported.nix_vulkan_memory_allocator import nix_vulkan_memory_allocator
 from sods_packages.imported.nix_vulkan_tools import nix_vulkan_tools
@@ -47747,11 +47769,32 @@ PACKAGES: Map[str, Package] = Map([
   ('qmarkdowntextedit', nix_qmarkdowntextedit),
   ('qmasterpassword', nix_qmasterpassword),
   ('qmidiarp', nix_qmidiarp),
+  ('qmidinet', nix_qmidinet),
+  ('qmk', nix_qmk),
+  ('qmk-udev-rules', nix_qmk_udev_rules),
+  ('qmk_hid', nix_qmk_hid),
   ('qml-box2d', nix_qml_box2d),
   ('qmltermwidget', nix_qmltermwidget),
+  ('qmmp', nix_qmmp),
+  ('qmplay2-qt5', nix_qmplay2_qt5),
+  ('qmplay2-qt6', nix_qmplay2_qt6),
   ('qmqtt', nix_qmqtt),
+  ('qnotero', nix_qnotero),
+  ('qobuz-player', nix_qobuz_player),
+  ('qodem', nix_qodem),
+  ('qogir-icon-theme', nix_qogir_icon_theme),
+  ('qogir-kde', nix_qogir_kde),
+  ('qogir-theme', nix_qogir_theme),
   ('qoi', nix_qoi),
+  ('qolibri', nix_qolibri),
+  ('qosmic', nix_qosmic),
+  ('qovery-cli', nix_qovery_cli),
+  ('qownnotes', nix_qownnotes),
+  ('qownnotes-tui', nix_qownnotes_tui),
+  ('qpaeq', nix_qpaeq),
   ('qpdf', nix_qpdf),
+  ('qpdfview', nix_qpdfview),
+  ('qperf', nix_qperf),
   ('qqc2-breeze-style', nix_qqc2_breeze_style),
   ('qqc2-desktop-style', nix_qqc2_desktop_style),
   ('qqwing', nix_qqwing),
@@ -49220,6 +49263,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vty-unix', nix_vty_unix),
   ('vulkan-extension-layer', nix_vulkan_extension_layer),
   ('vulkan-headers', nix_vulkan_headers),
+  ('vulkan-headers-1.4.350', nix_vulkan_headers_1_4_350),
   ('vulkan-loader', nix_vulkan_loader),
   ('vulkan-memory-allocator', nix_vulkan_memory_allocator),
   ('vulkan-tools', nix_vulkan_tools),
