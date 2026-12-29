@@ -127147,6 +127147,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_owrx_connector"
   },
+  "owslib": {
+    "attr": "dependency:/nix/store/38fphnwkkjz9smm1xqyyyk7amsig93y0-python3.14-owslib-0.36.0.drv",
+    "module": "nix_owslib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_owslib"
+  },
   "ox": {
     "attr": "ox",
     "module": "nix_ox",
@@ -139202,6 +139208,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pyqt6_charts"
   },
+  "pyqt6-qscintilla": {
+    "attr": "dependency:/nix/store/l5c4j3jbc0qa4agpwhp03pnzkbyjvyh1-python3.14-pyqt6-qscintilla-2.14.1.drv",
+    "module": "nix_pyqt6_qscintilla",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pyqt6_qscintilla"
+  },
   "pyqt6-sip": {
     "attr": "dependency:/nix/store/hdkr5w4r6w37jwwcayjj7ng94pdnwigz-python3.14-pyqt6-sip-13.10.2.drv",
     "module": "nix_pyqt6_sip",
@@ -140651,17 +140663,123 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qdng"
   },
+  "qdocumentview": {
+    "attr": "qdocumentview",
+    "module": "nix_qdocumentview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qdocumentview"
+  },
+  "qdrant": {
+    "attr": "qdrant",
+    "module": "nix_qdrant",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qdrant"
+  },
+  "qdrant-web-ui": {
+    "attr": "qdrant-web-ui",
+    "module": "nix_qdrant_web_ui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qdrant_web_ui"
+  },
+  "qelectrotech": {
+    "attr": "qelectrotech",
+    "module": "nix_qelectrotech",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qelectrotech"
+  },
+  "qemacs": {
+    "attr": "qemacs",
+    "module": "nix_qemacs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qemacs"
+  },
   "qemu": {
-    "attr": "dependency:/nix/store/0rr56rb0nicc94rjbhrmhkv10z88iz8l-qemu-11.1.2.drv",
+    "aliases": [
+      "qemu-python-utils",
+      "qemu_full"
+    ],
+    "attr": "qemu",
     "module": "nix_qemu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qemu"
   },
   "qemu-for-vm-tests": {
+    "aliases": [
+      "qemu_test"
+    ],
     "attr": "dependency:/nix/store/d603dhhl1y9xs6465ng2n2pz0hxcl6jf-qemu-for-vm-tests-11.1.2.drv",
     "module": "nix_qemu_for_vm_tests",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qemu_for_vm_tests"
+  },
+  "qemu-host-cpu-only": {
+    "attr": "qemu_kvm",
+    "module": "nix_qemu_host_cpu_only",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qemu_host_cpu_only"
+  },
+  "qemu-user": {
+    "attr": "qemu-user",
+    "module": "nix_qemu_user",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qemu_user"
+  },
+  "qemu-utils": {
+    "attr": "qemu-utils",
+    "module": "nix_qemu_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qemu_utils"
+  },
+  "qemu-xen": {
+    "attr": "qemu_xen",
+    "module": "nix_qemu_xen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qemu_xen"
+  },
+  "qgis-ltr-unwrapped": {
+    "attr": "qgis-ltr",
+    "module": "nix_qgis_ltr_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qgis_ltr_unwrapped"
+  },
+  "qgis-unwrapped": {
+    "attr": "qgis",
+    "module": "nix_qgis_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qgis_unwrapped"
+  },
+  "qgit": {
+    "attr": "qgit",
+    "module": "nix_qgit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qgit"
+  },
+  "qgnomeplatform": {
+    "aliases": [
+      "qgnomeplatform-qt6"
+    ],
+    "attr": "qgnomeplatform",
+    "module": "nix_qgnomeplatform",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qgnomeplatform"
+  },
+  "qgrep": {
+    "attr": "qgrep",
+    "module": "nix_qgrep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qgrep"
+  },
+  "qgroundcontrol": {
+    "attr": "qgroundcontrol",
+    "module": "nix_qgroundcontrol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qgroundcontrol"
+  },
+  "qgv": {
+    "attr": "qgv",
+    "module": "nix_qgv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qgv"
   },
   "qh3": {
     "attr": "dependency:/nix/store/z46y24fvmml30yh500k6rh0g6zxlqraw-python3.14-qh3-2.1.2.drv",
@@ -140669,11 +140787,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qh3"
   },
+  "qhexedit2": {
+    "attr": "qhexedit2",
+    "module": "nix_qhexedit2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qhexedit2"
+  },
   "qhull": {
-    "attr": "dependency:/nix/store/s5nx41hdv0y2f28krvb5imbz2p9i9r5y-qhull-2020.2.drv",
+    "attr": "qhull",
     "module": "nix_qhull",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qhull"
+  },
+  "qidi-slicer": {
+    "attr": "qidi-slicer-bin",
+    "module": "nix_qidi_slicer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qidi_slicer"
+  },
+  "qidi-studio": {
+    "attr": "qidi-studio",
+    "module": "nix_qidi_studio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qidi_studio"
   },
   "qm-dsp": {
     "attr": "dependency:/nix/store/0m7jv1av6001blddxkl84bx2vmx26qjm-qm-dsp-1.7.1.drv",
@@ -140773,6 +140909,12 @@
     "module": "nix_qrupdate",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qrupdate"
+  },
+  "qscintilla": {
+    "attr": "dependency:/nix/store/71xc9fd7nnalg9arwax1w9khbj7b6xfi-python3.14-qscintilla-2.14.1.drv",
+    "module": "nix_qscintilla",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qscintilla"
   },
   "qscintilla-qt5": {
     "attr": "dependency:/nix/store/vp4b0vzz6ihlm99cv1a9llrqnaznj9w6-qscintilla-qt5-2.14.1.drv",
@@ -141061,6 +141203,12 @@
     "module": "nix_qtspeech",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qtspeech"
+  },
+  "qtspeech-5.15.19": {
+    "attr": "dependency:/nix/store/hprpvhzjykmimiwxxj1v5x3iv5g53yik-qtspeech-5.15.19.drv",
+    "module": "nix_qtspeech_5_15_19",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qtspeech_5_15_19"
   },
   "qtsvg": {
     "attr": "dependency:/nix/store/wg69ybi86ph7yjj85jn87is0vyxbsfhj-qtsvg-5.15.19.drv",

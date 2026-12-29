@@ -20696,6 +20696,7 @@ from sods_packages.imported.nix_owntracks_recorder import nix_owntracks_recorder
 from sods_packages.imported.nix_owocr import nix_owocr
 from sods_packages.imported.nix_owofetch import nix_owofetch
 from sods_packages.imported.nix_owrx_connector import nix_owrx_connector
+from sods_packages.imported.nix_owslib import nix_owslib
 from sods_packages.imported.nix_ox import nix_ox
 from sods_packages.imported.nix_oxcaml import nix_oxcaml
 from sods_packages.imported.nix_oxdraw import nix_oxdraw
@@ -22663,6 +22664,7 @@ from sods_packages.imported.nix_pyqt5 import nix_pyqt5
 from sods_packages.imported.nix_pyqt5_sip import nix_pyqt5_sip
 from sods_packages.imported.nix_pyqt6 import nix_pyqt6
 from sods_packages.imported.nix_pyqt6_charts import nix_pyqt6_charts
+from sods_packages.imported.nix_pyqt6_qscintilla import nix_pyqt6_qscintilla
 from sods_packages.imported.nix_pyqt6_sip import nix_pyqt6_sip
 from sods_packages.imported.nix_pyqt6_webengine import nix_pyqt6_webengine
 from sods_packages.imported.nix_pyqtgraph import nix_pyqtgraph
@@ -22901,10 +22903,29 @@ from sods_packages.imported.nix_qdl import nix_qdl
 from sods_packages.imported.nix_qdldl import nix_qdldl
 from sods_packages.imported.nix_qdmr import nix_qdmr
 from sods_packages.imported.nix_qdng import nix_qdng
+from sods_packages.imported.nix_qdocumentview import nix_qdocumentview
+from sods_packages.imported.nix_qdrant import nix_qdrant
+from sods_packages.imported.nix_qdrant_web_ui import nix_qdrant_web_ui
+from sods_packages.imported.nix_qelectrotech import nix_qelectrotech
+from sods_packages.imported.nix_qemacs import nix_qemacs
 from sods_packages.imported.nix_qemu import nix_qemu
 from sods_packages.imported.nix_qemu_for_vm_tests import nix_qemu_for_vm_tests
+from sods_packages.imported.nix_qemu_host_cpu_only import nix_qemu_host_cpu_only
+from sods_packages.imported.nix_qemu_user import nix_qemu_user
+from sods_packages.imported.nix_qemu_utils import nix_qemu_utils
+from sods_packages.imported.nix_qemu_xen import nix_qemu_xen
+from sods_packages.imported.nix_qgis_ltr_unwrapped import nix_qgis_ltr_unwrapped
+from sods_packages.imported.nix_qgis_unwrapped import nix_qgis_unwrapped
+from sods_packages.imported.nix_qgit import nix_qgit
+from sods_packages.imported.nix_qgnomeplatform import nix_qgnomeplatform
+from sods_packages.imported.nix_qgrep import nix_qgrep
+from sods_packages.imported.nix_qgroundcontrol import nix_qgroundcontrol
+from sods_packages.imported.nix_qgv import nix_qgv
 from sods_packages.imported.nix_qh3 import nix_qh3
+from sods_packages.imported.nix_qhexedit2 import nix_qhexedit2
 from sods_packages.imported.nix_qhull import nix_qhull
+from sods_packages.imported.nix_qidi_slicer import nix_qidi_slicer
+from sods_packages.imported.nix_qidi_studio import nix_qidi_studio
 from sods_packages.imported.nix_qm_dsp import nix_qm_dsp
 from sods_packages.imported.nix_qmasterpassword import nix_qmasterpassword
 from sods_packages.imported.nix_qml_box2d import nix_qml_box2d
@@ -22921,6 +22942,7 @@ from sods_packages.imported.nix_qrcodegencpp import nix_qrcodegencpp
 from sods_packages.imported.nix_qrencode import nix_qrencode
 from sods_packages.imported.nix_qrtr import nix_qrtr
 from sods_packages.imported.nix_qrupdate import nix_qrupdate
+from sods_packages.imported.nix_qscintilla import nix_qscintilla
 from sods_packages.imported.nix_qscintilla_qt5 import nix_qscintilla_qt5
 from sods_packages.imported.nix_qscintilla_qt6 import nix_qscintilla_qt6
 from sods_packages.imported.nix_qt_color_widgets import nix_qt_color_widgets
@@ -22969,6 +22991,7 @@ from sods_packages.imported.nix_qtserialport import nix_qtserialport
 from sods_packages.imported.nix_qtserialport_5_15_19 import nix_qtserialport_5_15_19
 from sods_packages.imported.nix_qtshadertools import nix_qtshadertools
 from sods_packages.imported.nix_qtspeech import nix_qtspeech
+from sods_packages.imported.nix_qtspeech_5_15_19 import nix_qtspeech_5_15_19
 from sods_packages.imported.nix_qtsvg import nix_qtsvg
 from sods_packages.imported.nix_qtsvg_6_12_1 import nix_qtsvg_6_12_1
 from sods_packages.imported.nix_qttools import nix_qttools
@@ -45451,6 +45474,7 @@ PACKAGES: Map[str, Package] = Map([
   ('owocr', nix_owocr),
   ('owofetch', nix_owofetch),
   ('owrx_connector', nix_owrx_connector),
+  ('owslib', nix_owslib),
   ('ox', nix_ox),
   ('oxcaml', nix_oxcaml),
   ('oxdraw', nix_oxdraw),
@@ -47418,6 +47442,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyqt5-sip', nix_pyqt5_sip),
   ('pyqt6', nix_pyqt6),
   ('pyqt6-charts', nix_pyqt6_charts),
+  ('pyqt6-qscintilla', nix_pyqt6_qscintilla),
   ('pyqt6-sip', nix_pyqt6_sip),
   ('pyqt6-webengine', nix_pyqt6_webengine),
   ('pyqtgraph', nix_pyqtgraph),
@@ -47656,10 +47681,29 @@ PACKAGES: Map[str, Package] = Map([
   ('qdldl', nix_qdldl),
   ('qdmr', nix_qdmr),
   ('qdng', nix_qdng),
+  ('qdocumentview', nix_qdocumentview),
+  ('qdrant', nix_qdrant),
+  ('qdrant-web-ui', nix_qdrant_web_ui),
+  ('qelectrotech', nix_qelectrotech),
+  ('qemacs', nix_qemacs),
   ('qemu', nix_qemu),
   ('qemu-for-vm-tests', nix_qemu_for_vm_tests),
+  ('qemu-host-cpu-only', nix_qemu_host_cpu_only),
+  ('qemu-user', nix_qemu_user),
+  ('qemu-utils', nix_qemu_utils),
+  ('qemu-xen', nix_qemu_xen),
+  ('qgis-ltr-unwrapped', nix_qgis_ltr_unwrapped),
+  ('qgis-unwrapped', nix_qgis_unwrapped),
+  ('qgit', nix_qgit),
+  ('qgnomeplatform', nix_qgnomeplatform),
+  ('qgrep', nix_qgrep),
+  ('qgroundcontrol', nix_qgroundcontrol),
+  ('qgv', nix_qgv),
   ('qh3', nix_qh3),
+  ('qhexedit2', nix_qhexedit2),
   ('qhull', nix_qhull),
+  ('qidi-slicer', nix_qidi_slicer),
+  ('qidi-studio', nix_qidi_studio),
   ('qm-dsp', nix_qm_dsp),
   ('qmasterpassword', nix_qmasterpassword),
   ('qml-box2d', nix_qml_box2d),
@@ -47676,6 +47720,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qrencode', nix_qrencode),
   ('qrtr', nix_qrtr),
   ('qrupdate', nix_qrupdate),
+  ('qscintilla', nix_qscintilla),
   ('qscintilla-qt5', nix_qscintilla_qt5),
   ('qscintilla-qt6', nix_qscintilla_qt6),
   ('qt-color-widgets', nix_qt_color_widgets),
@@ -47724,6 +47769,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtserialport-5.15.19', nix_qtserialport_5_15_19),
   ('qtshadertools', nix_qtshadertools),
   ('qtspeech', nix_qtspeech),
+  ('qtspeech-5.15.19', nix_qtspeech_5_15_19),
   ('qtsvg', nix_qtsvg),
   ('qtsvg-6.12.1', nix_qtsvg_6_12_1),
   ('qttools', nix_qttools),
