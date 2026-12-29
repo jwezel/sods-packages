@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_test_drive import nix_test_drive
 from sods_packages.imported.nix_toml_f import nix_toml_f
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_jonquil = package(
   name='jonquil',
@@ -22,6 +25,9 @@ nix_jonquil = package(
   inputs=(
     nix_test_drive,
     nix_toml_f,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='JSON parser on top of TOML implementation',

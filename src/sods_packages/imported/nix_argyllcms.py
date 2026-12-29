@@ -19,6 +19,10 @@ from sods_packages.imported.nix_libxscrnsaver import nix_libxscrnsaver
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
 
 nix_argyllcms = package(
   name='argyllcms',
@@ -48,6 +52,10 @@ nix_argyllcms = package(
     nix_libpng_apng,
     nix_libjpeg_turbo,
     nix_libxinerama,
+    nix_lerc,
+    nix_xorgproto,
+    nix_libdeflate,
+    nix_libwebp,
   ),
   impure_host_toolchain=True,
   synopsis='Color management system (compatible with ICC)',

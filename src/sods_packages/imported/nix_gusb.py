@@ -10,6 +10,12 @@ from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_vala import nix_vala
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gusb = package(
   name='gusb',
@@ -30,6 +36,12 @@ nix_gusb = package(
     nix_gi_docgen,
     nix_json_glib,
     nix_vala,
+    nix_gettext,
+    nix_systemd_minimal_libs,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='GLib libusb wrapper',

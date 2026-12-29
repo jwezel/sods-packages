@@ -24,6 +24,12 @@ from sods_packages.imported.nix_docbook_xsl_ns import nix_docbook_xsl_ns
 from sods_packages.imported.nix_bash_completion import nix_bash_completion
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_libusb import nix_libusb
+from sods_packages.imported.nix_json_glib import nix_json_glib
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_colord = package(
   name='colord',
@@ -56,6 +62,12 @@ nix_colord = package(
     nix_bash_completion,
     nix_docbook_xsl_nons,
     nix_docbook_xml,
+    nix_libusb,
+    nix_json_glib,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='System service to manage, install and generate color profiles to accurately color manage input and output devices',

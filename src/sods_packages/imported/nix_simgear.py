@@ -27,6 +27,21 @@ from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libxi import nix_libxi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_pkg_config import nix_pkg_config
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_openscenegraph import nix_openscenegraph
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_simgear = package(
   name='simgear',
@@ -63,6 +78,21 @@ nix_simgear = package(
     nix_libxi,
     nix_libjpeg_turbo,
     xz,
+    nix_krb5,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_libpsl,
+    nix_libxau,
+    nix_pkg_config,
+    nix_nghttp2,
+    nix_openscenegraph,
+    nix_ngtcp2,
+    nix_sdl12_compat,
+    nix_openssl,
+    nix_cmake,
+    nix_libxfixes,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis='Simulation construction toolkit',

@@ -4,6 +4,11 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_jemalloc import nix_jemalloc
+from sods_packages.imported.nix_git_minimal import nix_git_minimal
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_libgit2 import nix_libgit2
 
 nix_biome = package(
   name='biome',
@@ -16,6 +21,13 @@ nix_biome = package(
     directory=True,
   ),
   build_system=cargo_build_system,
+  inputs=(
+    nix_jemalloc,
+    nix_git_minimal,
+    nix_rustc,
+    nix_cargo,
+    nix_libgit2,
+  ),
   impure_host_toolchain=True,
   synopsis='Toolchain of the web',
   home_page='https://biomejs.dev/',

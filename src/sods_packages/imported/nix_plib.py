@@ -13,6 +13,12 @@ from sods_packages.imported.nix_freeglut import nix_freeglut
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_pkg_config import nix_pkg_config
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
 
 nix_plib = package(
   name='plib',
@@ -34,6 +40,12 @@ nix_plib = package(
     nix_sdl12_compat,
     nix_libxmu,
     nix_libxi,
+    nix_libice,
+    nix_libxt,
+    nix_libxau,
+    nix_pkg_config,
+    nix_xorgproto,
+    nix_libxfixes,
   ),
   impure_host_toolchain=True,
   synopsis='Suite of portable game libraries',

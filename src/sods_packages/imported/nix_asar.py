@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_nodejs import nix_nodejs
+from sods_packages.imported.nix_yarn import nix_yarn
 
 nix_asar = package(
   name='asar',
@@ -20,6 +21,7 @@ nix_asar = package(
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_nodejs,
+    nix_yarn,
   ),
   impure_host_toolchain=True,
   synopsis='Simple extensive tar-like archive format with indexing',

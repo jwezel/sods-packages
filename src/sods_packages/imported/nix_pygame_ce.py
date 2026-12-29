@@ -64,6 +64,7 @@ from sods_packages.imported.nix_sphinxcontrib_qthelp import nix_sphinxcontrib_qt
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_smpeg2 import nix_smpeg2
 
 nix_pygame_ce = package(
   name='pygame-ce',
@@ -138,6 +139,7 @@ nix_pygame_ce = package(
     nix_requests,
     nix_ninja,
     nix_certifi,
+    nix_smpeg2,
   ),
   impure_host_toolchain=True,
   synopsis='Pygame Community Edition (CE) - library for multimedia application built on SDL',

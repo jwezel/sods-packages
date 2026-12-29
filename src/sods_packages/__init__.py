@@ -10764,6 +10764,7 @@ from sods_packages.imported.nix_file_picker_11_0_3 import nix_file_picker_11_0_3
 from sods_packages.imported.nix_file_picker_12_3_0 import nix_file_picker_12_3_0
 from sods_packages.imported.nix_file_picker_13_3_3 import nix_file_picker_13_3_3
 from sods_packages.imported.nix_file_picker_8_1_4 import nix_file_picker_8_1_4
+from sods_packages.imported.nix_file_picker_8_3_7 import nix_file_picker_8_3_7
 from sods_packages.imported.nix_filebeat import nix_filebeat
 from sods_packages.imported.nix_filebench import nix_filebench
 from sods_packages.imported.nix_filebot import nix_filebot
@@ -18331,6 +18332,7 @@ from sods_packages.imported.nix_media_kit import nix_media_kit
 from sods_packages.imported.nix_media_kit_1_1_11 import nix_media_kit_1_1_11
 from sods_packages.imported.nix_media_kit_1_1_11_0qS6x6uh import nix_media_kit_1_1_11_0qS6x6uh
 from sods_packages.imported.nix_media_kit_1_1_11_3eAIaq8V import nix_media_kit_1_1_11_3eAIaq8V
+from sods_packages.imported.nix_media_kit_1_1_11_Hx3u4UhT import nix_media_kit_1_1_11_Hx3u4UhT
 from sods_packages.imported.nix_media_kit_1_1_11_TCiQmgJf import nix_media_kit_1_1_11_TCiQmgJf
 from sods_packages.imported.nix_media_kit_1_2_0 import nix_media_kit_1_2_0
 from sods_packages.imported.nix_media_kit_1_2_2 import nix_media_kit_1_2_2
@@ -25774,14 +25776,32 @@ from sods_packages.imported.nix_silo import nix_silo
 from sods_packages.imported.nix_silver_platter import nix_silver_platter
 from sods_packages.imported.nix_silver_searcher_ng import nix_silver_searcher_ng
 from sods_packages.imported.nix_silverbullet import nix_silverbullet
+from sods_packages.imported.nix_silx import nix_silx
+from sods_packages.imported.nix_simavr import nix_simavr
+from sods_packages.imported.nix_simbaplusplus import nix_simbaplusplus
 from sods_packages.imported.nix_simde import nix_simde
 from sods_packages.imported.nix_simdjson import nix_simdjson
 from sods_packages.imported.nix_simdutf import nix_simdutf
+from sods_packages.imported.nix_simg2img import nix_simg2img
 from sods_packages.imported.nix_simgear import nix_simgear
+from sods_packages.imported.nix_simgrid import nix_simgrid
+from sods_packages.imported.nix_simh import nix_simh
+from sods_packages.imported.nix_similarity import nix_similarity
+from sods_packages.imported.nix_simp1e_cursors import nix_simp1e_cursors
+from sods_packages.imported.nix_simp_le_client import nix_simp_le_client
+from sods_packages.imported.nix_simple_binary_encoding import nix_simple_binary_encoding
+from sods_packages.imported.nix_simple_completion_language_server import nix_simple_completion_language_server
 from sods_packages.imported.nix_simple_dftd3 import nix_simple_dftd3
+from sods_packages.imported.nix_simple_dlna_browser import nix_simple_dlna_browser
+from sods_packages.imported.nix_simple_http_server import nix_simple_http_server
+from sods_packages.imported.nix_simple_live_app import nix_simple_live_app
 from sods_packages.imported.nix_simple_reflect import nix_simple_reflect
+from sods_packages.imported.nix_simple_revision_control import nix_simple_revision_control
+from sods_packages.imported.nix_simple_scan import nix_simple_scan
 from sods_packages.imported.nix_simple_sendfile import nix_simple_sendfile
+from sods_packages.imported.nix_simple_tpm_pk11 import nix_simple_tpm_pk11
 from sods_packages.imported.nix_simple_websocket import nix_simple_websocket
+from sods_packages.imported.nix_simplebluez import nix_simplebluez
 from sods_packages.imported.nix_simpleeval import nix_simpleeval
 from sods_packages.imported.nix_simpleini import nix_simpleini
 from sods_packages.imported.nix_simplejson import nix_simplejson
@@ -26666,6 +26686,7 @@ from sods_packages.imported.nix_void import nix_void
 from sods_packages.imported.nix_volk import nix_volk
 from sods_packages.imported.nix_volk_3_2_0 import nix_volk_3_2_0
 from sods_packages.imported.nix_volume_controller import nix_volume_controller
+from sods_packages.imported.nix_volume_controller_2_0_8 import nix_volume_controller_2_0_8
 from sods_packages.imported.nix_volume_controller_3_7_1 import nix_volume_controller_3_7_1
 from sods_packages.imported.nix_volume_key import nix_volume_key
 from sods_packages.imported.nix_voluptuous import nix_voluptuous
@@ -37837,6 +37858,7 @@ PACKAGES: Map[str, Package] = Map([
   ('file_picker-12.3.0', nix_file_picker_12_3_0),
   ('file_picker-13.3.3', nix_file_picker_13_3_3),
   ('file_picker-8.1.4', nix_file_picker_8_1_4),
+  ('file_picker-8.3.7', nix_file_picker_8_3_7),
   ('filebeat', nix_filebeat),
   ('filebench', nix_filebench),
   ('filebot', nix_filebot),
@@ -45404,6 +45426,7 @@ PACKAGES: Map[str, Package] = Map([
   ('media_kit-1.1.11', nix_media_kit_1_1_11),
   ('media_kit-1.1.11-0qS6x6uh', nix_media_kit_1_1_11_0qS6x6uh),
   ('media_kit-1.1.11-3eAIaq8V', nix_media_kit_1_1_11_3eAIaq8V),
+  ('media_kit-1.1.11-Hx3u4UhT', nix_media_kit_1_1_11_Hx3u4UhT),
   ('media_kit-1.1.11-TCiQmgJf', nix_media_kit_1_1_11_TCiQmgJf),
   ('media_kit-1.2.0', nix_media_kit_1_2_0),
   ('media_kit-1.2.2', nix_media_kit_1_2_2),
@@ -52847,14 +52870,32 @@ PACKAGES: Map[str, Package] = Map([
   ('silver-platter', nix_silver_platter),
   ('silver-searcher-ng', nix_silver_searcher_ng),
   ('silverbullet', nix_silverbullet),
+  ('silx', nix_silx),
+  ('simavr', nix_simavr),
+  ('simbaplusplus', nix_simbaplusplus),
   ('simde', nix_simde),
   ('simdjson', nix_simdjson),
   ('simdutf', nix_simdutf),
+  ('simg2img', nix_simg2img),
   ('simgear', nix_simgear),
+  ('simgrid', nix_simgrid),
+  ('simh', nix_simh),
+  ('similarity', nix_similarity),
+  ('simp1e-cursors', nix_simp1e_cursors),
+  ('simp_le-client', nix_simp_le_client),
+  ('simple-binary-encoding', nix_simple_binary_encoding),
+  ('simple-completion-language-server', nix_simple_completion_language_server),
   ('simple-dftd3', nix_simple_dftd3),
+  ('simple-dlna-browser', nix_simple_dlna_browser),
+  ('simple-http-server', nix_simple_http_server),
+  ('simple-live-app', nix_simple_live_app),
   ('simple-reflect', nix_simple_reflect),
+  ('simple-revision-control', nix_simple_revision_control),
+  ('simple-scan', nix_simple_scan),
   ('simple-sendfile', nix_simple_sendfile),
+  ('simple-tpm-pk11', nix_simple_tpm_pk11),
   ('simple-websocket', nix_simple_websocket),
+  ('simplebluez', nix_simplebluez),
   ('simpleeval', nix_simpleeval),
   ('simpleini', nix_simpleini),
   ('simplejson', nix_simplejson),
@@ -53739,6 +53780,7 @@ PACKAGES: Map[str, Package] = Map([
   ('volk', nix_volk),
   ('volk-3.2.0', nix_volk_3_2_0),
   ('volume_controller', nix_volume_controller),
+  ('volume_controller-2.0.8', nix_volume_controller_2_0_8),
   ('volume_controller-3.7.1', nix_volume_controller_3_7_1),
   ('volume_key', nix_volume_key),
   ('voluptuous', nix_voluptuous),
