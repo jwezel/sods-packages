@@ -42239,6 +42239,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_clion"
   },
+  "clipboard": {
+    "attr": "clipboard",
+    "module": "nix_clipboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_clipboard"
+  },
   "clipboard-jh": {
     "attr": "clipboard-jh",
     "module": "nix_clipboard_jh",
@@ -127696,6 +127702,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pahole"
   },
+  "paint": {
+    "attr": "paint",
+    "module": "nix_paint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_paint"
+  },
   "pairdrop": {
     "attr": "pairdrop",
     "module": "nix_pairdrop",
@@ -129246,6 +129258,12 @@
     "module": "nix_pbkdf2_password_hash",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pbkdf2_password_hash"
+  },
+  "pbkdf2-ruby": {
+    "attr": "pbkdf2-ruby",
+    "module": "nix_pbkdf2_ruby",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pbkdf2_ruby"
   },
   "pbpctrl": {
     "attr": "pbpctrl",
@@ -138135,6 +138153,12 @@
     "module": "nix_pwru",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pwru"
+  },
+  "pws": {
+    "attr": "pws",
+    "module": "nix_pws",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pws"
   },
   "pwsafe": {
     "attr": "pwsafe",

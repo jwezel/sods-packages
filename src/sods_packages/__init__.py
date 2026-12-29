@@ -6967,6 +6967,7 @@ from sods_packages.imported.nix_clingo import nix_clingo
 from sods_packages.imported.nix_clini import nix_clini
 from sods_packages.imported.nix_clink import nix_clink
 from sods_packages.imported.nix_clion import nix_clion
+from sods_packages.imported.nix_clipboard import nix_clipboard
 from sods_packages.imported.nix_clipboard_jh import nix_clipboard_jh
 from sods_packages.imported.nix_clipcat import nix_clipcat
 from sods_packages.imported.nix_cliphist import nix_cliphist
@@ -20784,6 +20785,7 @@ from sods_packages.imported.nix_paho_mqtt import nix_paho_mqtt
 from sods_packages.imported.nix_paho_mqtt_c import nix_paho_mqtt_c
 from sods_packages.imported.nix_paho_mqtt_cpp import nix_paho_mqtt_cpp
 from sods_packages.imported.nix_pahole import nix_pahole
+from sods_packages.imported.nix_paint import nix_paint
 from sods_packages.imported.nix_pairdrop import nix_pairdrop
 from sods_packages.imported.nix_paisa import nix_paisa
 from sods_packages.imported.nix_pakcs import nix_pakcs
@@ -21038,6 +21040,7 @@ from sods_packages.imported.nix_pbc import nix_pbc
 from sods_packages.imported.nix_pbgopy import nix_pbgopy
 from sods_packages.imported.nix_pbkdf2 import nix_pbkdf2
 from sods_packages.imported.nix_pbkdf2_password_hash import nix_pbkdf2_password_hash
+from sods_packages.imported.nix_pbkdf2_ruby import nix_pbkdf2_ruby
 from sods_packages.imported.nix_pbpctrl import nix_pbpctrl
 from sods_packages.imported.nix_pbr import nix_pbr
 from sods_packages.imported.nix_pbrt_v3 import nix_pbrt_v3
@@ -22487,6 +22490,7 @@ from sods_packages.imported.nix_pwneye import nix_pwneye
 from sods_packages.imported.nix_pwninit import nix_pwninit
 from sods_packages.imported.nix_pwntools import nix_pwntools
 from sods_packages.imported.nix_pwru import nix_pwru
+from sods_packages.imported.nix_pws import nix_pws
 from sods_packages.imported.nix_pwsafe import nix_pwsafe
 from sods_packages.imported.nix_pwvucontrol import nix_pwvucontrol
 from sods_packages.imported.nix_px0 import nix_px0
@@ -31878,6 +31882,7 @@ PACKAGES: Map[str, Package] = Map([
   ('clini', nix_clini),
   ('clink', nix_clink),
   ('clion', nix_clion),
+  ('clipboard', nix_clipboard),
   ('clipboard-jh', nix_clipboard_jh),
   ('clipcat', nix_clipcat),
   ('cliphist', nix_cliphist),
@@ -45695,6 +45700,7 @@ PACKAGES: Map[str, Package] = Map([
   ('paho.mqtt.c', nix_paho_mqtt_c),
   ('paho.mqtt.cpp', nix_paho_mqtt_cpp),
   ('pahole', nix_pahole),
+  ('paint', nix_paint),
   ('pairdrop', nix_pairdrop),
   ('paisa', nix_paisa),
   ('pakcs', nix_pakcs),
@@ -45949,6 +45955,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pbgopy', nix_pbgopy),
   ('pbkdf2', nix_pbkdf2),
   ('pbkdf2-password-hash', nix_pbkdf2_password_hash),
+  ('pbkdf2-ruby', nix_pbkdf2_ruby),
   ('pbpctrl', nix_pbpctrl),
   ('pbr', nix_pbr),
   ('pbrt-v3', nix_pbrt_v3),
@@ -47398,6 +47405,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pwninit', nix_pwninit),
   ('pwntools', nix_pwntools),
   ('pwru', nix_pwru),
+  ('pws', nix_pws),
   ('pwsafe', nix_pwsafe),
   ('pwvucontrol', nix_pwvucontrol),
   ('px0', nix_px0),
