@@ -22088,6 +22088,7 @@ from sods_packages.imported.nix_primitive_addr import nix_primitive_addr
 from sods_packages.imported.nix_primitive_extras import nix_primitive_extras
 from sods_packages.imported.nix_primitive_unlifted import nix_primitive_unlifted
 from sods_packages.imported.nix_primp import nix_primp
+from sods_packages.imported.nix_primus import nix_primus
 from sods_packages.imported.nix_primus_lib import nix_primus_lib
 from sods_packages.imported.nix_principia import nix_principia
 from sods_packages.imported.nix_printrun import nix_printrun
@@ -46909,6 +46910,7 @@ PACKAGES: Map[str, Package] = Map([
   ('primitive-extras', nix_primitive_extras),
   ('primitive-unlifted', nix_primitive_unlifted),
   ('primp', nix_primp),
+  ('primus', nix_primus),
   ('primus-lib', nix_primus_lib),
   ('principia', nix_principia),
   ('printrun', nix_printrun),
