@@ -6,24 +6,84 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_evdev import nix_evdev
 from sods_packages.imported.nix_pytest_mock import nix_pytest_mock
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods.pkgs import bzip2
 from sods_packages.imported.nix_python_xlib import nix_python_xlib
+from sods_packages.imported.nix_polkit import nix_polkit
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
 from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods.pkgs import zlib
 from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_pango import nix_pango
 from sods_packages.imported.nix_librsvg import nix_librsvg
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
 from sods_packages.imported.nix_pyudev import nix_pyudev
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libdbusmenu_gtk3 import nix_libdbusmenu_gtk3
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
 from sods_packages.imported.nix_gtk_3 import nix_gtk_3
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_xvfb import nix_xvfb
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
 from sods_packages.imported.nix_libnotify import nix_libnotify
 from sods_packages.imported.nix_pyyaml import nix_pyyaml
 from sods_packages.imported.nix_upower import nix_upower
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_pytest_xvfb import nix_pytest_xvfb
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_pycairo import nix_pycairo
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_fribidi import nix_fribidi
 from sods_packages.imported.nix_hid_parser import nix_hid_parser
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_pyvirtualdisplay import nix_pyvirtualdisplay
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
 from sods_packages.imported.nix_dbus_python import nix_dbus_python
+from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_pygobject import nix_pygobject
 from sods_packages.imported.nix_libappindicator_gtk3 import nix_libappindicator_gtk3
+from sods.pkgs import zstd
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
 from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods.pkgs import xz
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
 
 nix_solaar = package(
   name='solaar',
@@ -41,24 +101,84 @@ nix_solaar = package(
   inputs=(
     nix_evdev,
     nix_pytest_mock,
+    nix_wayland,
+    nix_packaging,
+    nix_six,
+    bzip2,
     nix_python_xlib,
+    nix_polkit,
+    nix_libxdamage,
     nix_gobject_introspection_wrapped,
+    nix_expat,
+    nix_libice,
+    zlib,
     nix_typing_extensions,
+    nix_libsm,
+    nix_pango,
     nix_librsvg,
+    nix_pygments,
+    nix_pluggy,
+    nix_brotli,
+    nix_setuptools,
+    nix_gettext,
+    nix_libxrandr,
+    nix_cups,
+    nix_harfbuzz,
+    nix_libxcb,
     nix_pyudev,
+    nix_wheel,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_libdbusmenu_gtk3,
+    nix_iniconfig,
     nix_gtk_3,
+    nix_libx11,
+    nix_lerc,
+    nix_libglvnd,
     nix_xvfb,
+    nix_libxcursor,
+    nix_dbus,
+    nix_at_spi2_core,
+    nix_gmp_with_cxx,
+    nix_libxcomposite,
     nix_libnotify,
     nix_pyyaml,
     nix_upower,
+    nix_installer,
+    nix_graphite2,
+    nix_libxau,
     nix_pytest_xvfb,
+    nix_fontconfig,
+    nix_pycairo,
+    nix_libxrender,
+    nix_fribidi,
     nix_hid_parser,
+    nix_libtiff,
+    nix_pyvirtualdisplay,
+    nix_gsettings_desktop_schemas,
     nix_dbus_python,
+    nix_glib,
     nix_pygobject,
     nix_libappindicator_gtk3,
+    zstd,
+    nix_xorgproto,
+    nix_pixman,
     nix_psutil,
+    nix_libxi,
+    nix_libxfixes,
+    nix_cairo,
     nix_python3,
+    nix_pytest,
+    nix_libdeflate,
+    nix_wayland_protocols,
+    nix_libpng_apng,
     nix_gdk_pixbuf,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
+    xz,
+    nix_libxinerama,
   ),
   impure_host_toolchain=True,
   synopsis='Linux devices manager for the Logitech Unifying Receiver',

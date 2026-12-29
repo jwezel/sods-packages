@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_lua_5_2_4 import nix_lua_5_2_4
+from sods_packages.imported.nix_lua import nix_lua
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_sol2 = package(
   name='sol2',
@@ -19,6 +21,8 @@ nix_sol2 = package(
   build_system=cmake_build_system,
   inputs=(
     nix_lua_5_2_4,
+    nix_lua,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Lua API wrapper with advanced features and top notch performance',

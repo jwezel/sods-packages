@@ -26455,11 +26455,29 @@ from sods_packages.imported.nix_socks_to_http_proxy import nix_socks_to_http_pro
 from sods_packages.imported.nix_sockseek import nix_sockseek
 from sods_packages.imported.nix_socksio import nix_socksio
 from sods_packages.imported.nix_soco import nix_soco
+from sods_packages.imported.nix_soco_cli import nix_soco_cli
+from sods_packages.imported.nix_sof_firmware import nix_sof_firmware
+from sods_packages.imported.nix_sof_tools import nix_sof_tools
+from sods_packages.imported.nix_sofa import nix_sofa
 from sods_packages.imported.nix_sofia_sip import nix_sofia_sip
+from sods_packages.imported.nix_sofka import nix_sofka
+from sods_packages.imported.nix_soft_serve import nix_soft_serve
+from sods_packages.imported.nix_softether import nix_softether
+from sods_packages.imported.nix_softflowd import nix_softflowd
 from sods_packages.imported.nix_softhsm import nix_softhsm
+from sods_packages.imported.nix_softmaker_office import nix_softmaker_office
+from sods_packages.imported.nix_softmaker_office_nx import nix_softmaker_office_nx
+from sods_packages.imported.nix_sogo import nix_sogo
+from sods_packages.imported.nix_soi import nix_soi
 from sods_packages.imported.nix_soil import nix_soil
+from sods_packages.imported.nix_sointu import nix_sointu
+from sods_packages.imported.nix_soju import nix_soju
+from sods_packages.imported.nix_sokol import nix_sokol
 from sods_packages.imported.nix_sol2 import nix_sol2
 from sods_packages.imported.nix_solaar import nix_solaar
+from sods_packages.imported.nix_solana_agave import nix_solana_agave
+from sods_packages.imported.nix_solana_cli import nix_solana_cli
+from sods_packages.imported.nix_solana_platform_tools import nix_solana_platform_tools
 from sods_packages.imported.nix_solanum import nix_solanum
 from sods_packages.imported.nix_solid import nix_solid
 from sods_packages.imported.nix_sollya import nix_sollya
@@ -26469,6 +26487,7 @@ from sods_packages.imported.nix_sonic_unstable import nix_sonic_unstable
 from sods_packages.imported.nix_sonivox import nix_sonivox
 from sods_packages.imported.nix_sonnet import nix_sonnet
 from sods_packages.imported.nix_sop_core import nix_sop_core
+from sods_packages.imported.nix_sope import nix_sope
 from sods_packages.imported.nix_soqt import nix_soqt
 from sods_packages.imported.nix_sord import nix_sord
 from sods_packages.imported.nix_sorl_thumbnail import nix_sorl_thumbnail
@@ -54144,11 +54163,29 @@ PACKAGES: Map[str, Package] = Map([
   ('sockseek', nix_sockseek),
   ('socksio', nix_socksio),
   ('soco', nix_soco),
+  ('soco-cli', nix_soco_cli),
+  ('sof-firmware', nix_sof_firmware),
+  ('sof-tools', nix_sof_tools),
+  ('sofa', nix_sofa),
   ('sofia-sip', nix_sofia_sip),
+  ('sofka', nix_sofka),
+  ('soft-serve', nix_soft_serve),
+  ('softether', nix_softether),
+  ('softflowd', nix_softflowd),
   ('softhsm', nix_softhsm),
+  ('softmaker-office', nix_softmaker_office),
+  ('softmaker-office-nx', nix_softmaker_office_nx),
+  ('sogo', nix_sogo),
+  ('soi', nix_soi),
   ('soil', nix_soil),
+  ('sointu', nix_sointu),
+  ('soju', nix_soju),
+  ('sokol', nix_sokol),
   ('sol2', nix_sol2),
   ('solaar', nix_solaar),
+  ('solana-agave', nix_solana_agave),
+  ('solana-cli', nix_solana_cli),
+  ('solana-platform-tools', nix_solana_platform_tools),
   ('solanum', nix_solanum),
   ('solid', nix_solid),
   ('sollya', nix_sollya),
@@ -54158,6 +54195,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sonivox', nix_sonivox),
   ('sonnet', nix_sonnet),
   ('sop-core', nix_sop_core),
+  ('sope', nix_sope),
   ('soqt', nix_soqt),
   ('sord', nix_sord),
   ('sorl-thumbnail', nix_sorl_thumbnail),

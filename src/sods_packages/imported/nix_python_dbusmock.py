@@ -13,6 +13,21 @@ from sods_packages.imported.nix_dbus_python import nix_dbus_python
 from sods_packages.imported.nix_pygobject import nix_pygobject
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_bluez import nix_bluez
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_gnutls import nix_gnutls
+from sods_packages.imported.nix_pycairo import nix_pycairo
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_python_dbusmock = package(
   name='python-dbusmock',
@@ -36,6 +51,21 @@ nix_python_dbusmock = package(
     nix_pygobject,
     nix_python3,
     nix_bluez,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_pygments,
+    nix_pluggy,
+    nix_gettext,
+    nix_wheel,
+    nix_iniconfig,
+    nix_gmp_with_cxx,
+    nix_installer,
+    nix_nettle,
+    nix_gnutls,
+    nix_pycairo,
+    nix_glib,
+    nix_pytest,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Mock D-Bus objects for tests',

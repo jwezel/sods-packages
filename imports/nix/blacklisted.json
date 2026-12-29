@@ -1751,5 +1751,23 @@
       }
     },
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "sockstat": {
+    "attr": "sockstat",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "softnet": {
+    "attr": "softnet",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
   }
 }

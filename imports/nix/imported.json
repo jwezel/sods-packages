@@ -162365,35 +162365,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_soco"
   },
+  "soco-cli": {
+    "attr": "soco-cli",
+    "module": "nix_soco_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soco_cli"
+  },
+  "sof-firmware": {
+    "attr": "sof-firmware",
+    "module": "nix_sof_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sof_firmware"
+  },
+  "sof-tools": {
+    "attr": "sof-tools",
+    "module": "nix_sof_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sof_tools"
+  },
+  "sofa": {
+    "attr": "sofa",
+    "module": "nix_sofa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sofa"
+  },
   "sofia-sip": {
+    "aliases": [
+      "sofia_sip"
+    ],
     "attr": "dependency:/nix/store/xf8fckg7xlc46ggdwp6h0249y0ja5cgr-sofia-sip-1.13.17.drv",
     "module": "nix_sofia_sip",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sofia_sip"
   },
+  "sofka": {
+    "attr": "sofka",
+    "module": "nix_sofka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sofka"
+  },
+  "soft-serve": {
+    "attr": "soft-serve",
+    "module": "nix_soft_serve",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soft_serve"
+  },
+  "softether": {
+    "attr": "softether",
+    "module": "nix_softether",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_softether"
+  },
+  "softflowd": {
+    "attr": "softflowd",
+    "module": "nix_softflowd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_softflowd"
+  },
   "softhsm": {
-    "attr": "dependency:/nix/store/1b851pn6cmxkgi6fw72y65i04629zmvf-softhsm-2.7.0.drv",
+    "attr": "softhsm",
     "module": "nix_softhsm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_softhsm"
   },
+  "softmaker-office": {
+    "attr": "softmaker-office",
+    "module": "nix_softmaker_office",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_softmaker_office"
+  },
+  "softmaker-office-nx": {
+    "attr": "softmaker-office-nx",
+    "module": "nix_softmaker_office_nx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_softmaker_office_nx"
+  },
+  "sogo": {
+    "attr": "sogo",
+    "module": "nix_sogo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sogo"
+  },
+  "soi": {
+    "attr": "soi",
+    "module": "nix_soi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soi"
+  },
   "soil": {
-    "attr": "dependency:/nix/store/wjpqxzs327zzmx1w99mmmgsvfskygsss-soil-unstable-2020-01-04.drv",
+    "attr": "soil",
     "module": "nix_soil",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_soil"
   },
+  "sointu": {
+    "attr": "sointu",
+    "module": "nix_sointu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sointu"
+  },
+  "soju": {
+    "attr": "soju",
+    "module": "nix_soju",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soju"
+  },
+  "sokol": {
+    "attr": "sokol",
+    "module": "nix_sokol",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sokol"
+  },
   "sol2": {
-    "attr": "dependency:/nix/store/i6x6blv431hl8f4f5x3hnss1c38zf8vi-sol2-3.5.0.drv",
+    "attr": "sol2",
     "module": "nix_sol2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sol2"
   },
   "solaar": {
-    "attr": "logitech-udev-rules",
+    "attr": "solaar",
     "module": "nix_solaar",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_solaar"
+  },
+  "solana-agave": {
+    "attr": "solana-agave",
+    "module": "nix_solana_agave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_solana_agave"
+  },
+  "solana-cli": {
+    "attr": "solana-cli",
+    "module": "nix_solana_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_solana_cli"
+  },
+  "solana-platform-tools": {
+    "attr": "solana-platform-tools",
+    "module": "nix_solana_platform_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_solana_platform_tools"
   },
   "solanum": {
     "attr": "gnome-solanum",
@@ -162448,6 +162559,12 @@
     "module": "nix_sop_core",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sop_core"
+  },
+  "sope": {
+    "attr": "dependency:/nix/store/s08808dg9hdgglh5wly9bbr9j8816w79-sope-5.12.14.drv",
+    "module": "nix_sope",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sope"
   },
   "soqt": {
     "attr": "dependency:/nix/store/la97ql2sq9c6z7y1z85xkyd7zamy37pw-soqt-1.6.4.drv",

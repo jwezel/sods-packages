@@ -22,6 +22,11 @@ from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libwebp import nix_libwebp
 
 nix_gnustep_base = package(
   name='gnustep-base',
@@ -55,6 +60,11 @@ nix_gnustep_base = package(
     nix_libxml2_2_15_4,
     nix_libffi,
     nix_libjpeg_turbo,
+    nix_lerc,
+    nix_nettle,
+    nix_libdeflate,
+    nix_libxml2,
+    nix_libwebp,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of AppKit and Foundation libraries of OPENSTEP and Cocoa',

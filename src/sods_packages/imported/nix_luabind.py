@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_lua_5_1_5 import nix_lua_5_1_5
+from sods_packages.imported.nix_lua import nix_lua
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_luabind = package(
   name='luabind',
@@ -21,6 +23,8 @@ nix_luabind = package(
   inputs=(
     nix_boost,
     nix_lua_5_1_5,
+    nix_lua,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library that helps you create bindings between C++ and Lua',

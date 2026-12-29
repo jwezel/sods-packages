@@ -23,6 +23,16 @@ from sods_packages.imported.nix_libimobiledevice import nix_libimobiledevice
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_libtatsu import nix_libtatsu
+from sods_packages.imported.nix_libusbmuxd import nix_libusbmuxd
+from sods_packages.imported.nix_libimobiledevice_glue import nix_libimobiledevice_glue
+from sods_packages.imported.nix_pycairo import nix_pycairo
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_libplist import nix_libplist
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libtasn1 import nix_libtasn1
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_upower = package(
   name='upower',
@@ -56,6 +66,16 @@ nix_upower = package(
     nix_gtk_doc,
     nix_python3,
     nix_docbook_xsl_nons,
+    nix_libtatsu,
+    nix_libusbmuxd,
+    nix_libimobiledevice_glue,
+    nix_pycairo,
+    nix_openssl,
+    nix_libplist,
+    nix_meson,
+    nix_ninja,
+    nix_libtasn1,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='D-Bus service for power management',

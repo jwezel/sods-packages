@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_robin_map import nix_robin_map
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_gnustep_libobjc = package(
   name='gnustep-libobjc',
@@ -22,6 +23,7 @@ nix_gnustep_libobjc = package(
   build_system=cmake_build_system,
   inputs=(
     nix_robin_map,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Objective-C runtime for use with GNUstep',

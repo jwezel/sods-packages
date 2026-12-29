@@ -34,6 +34,22 @@ from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_bluez import nix_bluez
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_networkmanager = package(
   name='networkmanager',
@@ -76,6 +92,22 @@ nix_networkmanager = package(
     nix_gtk_doc,
     nix_bluez,
     nix_docbook_xsl_nons,
+    nix_krb5,
+    nix_libxcrypt,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_gmp_with_cxx,
+    nix_nettle,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_glib,
+    nix_meson,
+    nix_python3,
+    nix_nghttp3,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Network configuration and management tool',

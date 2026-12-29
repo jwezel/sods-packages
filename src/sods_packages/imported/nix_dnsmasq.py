@@ -8,6 +8,8 @@ from sods_packages.imported.nix_libnetfilter_conntrack import nix_libnetfilter_c
 from sods_packages.imported.nix_dbus import nix_dbus
 from sods_packages.imported.nix_nettle import nix_nettle
 from sods_packages.imported.nix_nftables import nix_nftables
+from sods_packages.imported.nix_libnfnetlink import nix_libnfnetlink
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 
 nix_dnsmasq = package(
   name='dnsmasq',
@@ -24,6 +26,8 @@ nix_dnsmasq = package(
     nix_dbus,
     nix_nettle,
     nix_nftables,
+    nix_libnfnetlink,
+    nix_gmp_with_cxx,
   ),
   impure_host_toolchain=True,
   synopsis='Integrated DNS, DHCP and TFTP server for small networks',

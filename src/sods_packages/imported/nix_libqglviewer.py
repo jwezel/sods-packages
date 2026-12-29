@@ -42,6 +42,34 @@ from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_sqlite_connector_odbc import nix_sqlite_connector_odbc
+from sods_packages.imported.nix_libselinux import nix_libselinux
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_util_linux import nix_util_linux
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
+from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
+from sods_packages.imported.nix_lttng_ust import nix_lttng_ust
+from sods_packages.imported.nix_psqlodbc import nix_psqlodbc
+from sods_packages.imported.nix_libxtst import nix_libxtst
+from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_libdatrie import nix_libdatrie
+from sods_packages.imported.nix_mariadb_connector_odbc import nix_mariadb_connector_odbc
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libepoxy import nix_libepoxy
+from sods_packages.imported.nix_libproxy import nix_libproxy
+from sods_packages.imported.nix_libthai import nix_libthai
+from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
+from sods_packages.imported.nix_libxcb_cursor import nix_libxcb_cursor
+from sods_packages.imported.nix_mtdev import nix_mtdev
+from sods_packages.imported.nix_libsepol import nix_libsepol
+from sods_packages.imported.nix_liburcu import nix_liburcu
+from sods_packages.imported.nix_libb2 import nix_libb2
+from sods_packages.imported.nix_unixodbc import nix_unixodbc
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
+from sods_packages.imported.nix_md4c import nix_md4c
+from sods_packages.imported.nix_double_conversion import nix_double_conversion
+from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
 
 nix_libqglviewer = package(
   name='libqglviewer',
@@ -94,6 +122,34 @@ nix_libqglviewer = package(
     nix_libxcb_util,
     nix_libffi,
     nix_libjpeg_turbo,
+    nix_sqlite_connector_odbc,
+    nix_libselinux,
+    nix_wayland,
+    nix_util_linux,
+    nix_libxdmcp,
+    nix_wayland_scanner,
+    nix_lttng_ust,
+    nix_psqlodbc,
+    nix_libxtst,
+    nix_vulkan_headers,
+    nix_cups,
+    nix_libdatrie,
+    nix_mariadb_connector_odbc,
+    nix_gmp_with_cxx,
+    nix_libepoxy,
+    nix_libproxy,
+    nix_libthai,
+    nix_lksctp_tools,
+    nix_libxcb_cursor,
+    nix_mtdev,
+    nix_libsepol,
+    nix_liburcu,
+    nix_libb2,
+    nix_unixodbc,
+    nix_vulkan_loader,
+    nix_md4c,
+    nix_double_conversion,
+    nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
   synopsis='C++ library based on Qt that eases the creation of OpenGL 3D viewers',

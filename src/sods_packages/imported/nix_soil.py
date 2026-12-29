@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_soil = package(
   name='soil',
@@ -22,6 +23,7 @@ nix_soil = package(
   inputs=(
     nix_libx11,
     nix_libglvnd,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Simple OpenGL Image Library',

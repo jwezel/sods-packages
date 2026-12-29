@@ -12,6 +12,9 @@ from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_check import nix_check
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_sofia_sip = package(
   name='sofia-sip',
@@ -33,6 +36,9 @@ nix_sofia_sip = package(
     nix_openssl,
     nix_check,
     nix_glib,
+    nix_gnum4,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source SIP User-Agent library, compliant with the IETF RFC3261 specification',
