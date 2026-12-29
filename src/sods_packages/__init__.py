@@ -22511,18 +22511,23 @@ from sods_packages.imported.nix_pydata_sphinx_theme import nix_pydata_sphinx_the
 from sods_packages.imported.nix_pydbus import nix_pydbus
 from sods_packages.imported.nix_pydeck import nix_pydeck
 from sods_packages.imported.nix_pydeps import nix_pydeps
+from sods_packages.imported.nix_pydf import nix_pydf
 from sods_packages.imported.nix_pydicom import nix_pydicom
 from sods_packages.imported.nix_pydigiham import nix_pydigiham
+from sods_packages.imported.nix_pyditz import nix_pyditz
 from sods_packages.imported.nix_pydocstyle import nix_pydocstyle
 from sods_packages.imported.nix_pydocumentdb import nix_pydocumentdb
 from sods_packages.imported.nix_pydub import nix_pydub
 from sods_packages.imported.nix_pyelftools import nix_pyelftools
 from sods_packages.imported.nix_pyenchant import nix_pyenchant
+from sods_packages.imported.nix_pyenv import nix_pyenv
 from sods_packages.imported.nix_pyerfa import nix_pyerfa
 from sods_packages.imported.nix_pyexiv2 import nix_pyexiv2
+from sods_packages.imported.nix_pyfa import nix_pyfa
 from sods_packages.imported.nix_pyfakefs import nix_pyfakefs
 from sods_packages.imported.nix_pyfiglet import nix_pyfiglet
 from sods_packages.imported.nix_pyflakes import nix_pyflakes
+from sods_packages.imported.nix_pyflyby import nix_pyflyby
 from sods_packages.imported.nix_pyftpdlib import nix_pyftpdlib
 from sods_packages.imported.nix_pygal import nix_pygal
 from sods_packages.imported.nix_pygame import nix_pygame
@@ -22531,14 +22536,18 @@ from sods_packages.imported.nix_pygccxml import nix_pygccxml
 from sods_packages.imported.nix_pygerber import nix_pygerber
 from sods_packages.imported.nix_pygit2 import nix_pygit2
 from sods_packages.imported.nix_pygithub import nix_pygithub
+from sods_packages.imported.nix_pyglossary import nix_pyglossary
 from sods_packages.imported.nix_pygls import nix_pygls
 from sods_packages.imported.nix_pygments import nix_pygments
 from sods_packages.imported.nix_pygobject import nix_pygobject
+from sods_packages.imported.nix_pygpoabuse import nix_pygpoabuse
 from sods_packages.imported.nix_pygtkspellcheck import nix_pygtkspellcheck
 from sods_packages.imported.nix_pyhamcrest import nix_pyhamcrest
+from sods_packages.imported.nix_pyhanko_cli import nix_pyhanko_cli
 from sods_packages.imported.nix_pyhcl import nix_pyhcl
 from sods_packages.imported.nix_pyhibp import nix_pyhibp
 from sods_packages.imported.nix_pyicu import nix_pyicu
+from sods_packages.imported.nix_pyinfra import nix_pyinfra
 from sods_packages.imported.nix_pyinstaller import nix_pyinstaller
 from sods_packages.imported.nix_pyinstaller_hooks_contrib import nix_pyinstaller_hooks_contrib
 from sods_packages.imported.nix_pyinstrument import nix_pyinstrument
@@ -22546,43 +22555,56 @@ from sods_packages.imported.nix_pyixapi import nix_pyixapi
 from sods_packages.imported.nix_pyjwt import nix_pyjwt
 from sods_packages.imported.nix_pykcs11 import nix_pykcs11
 from sods_packages.imported.nix_pykeepass import nix_pykeepass
+from sods_packages.imported.nix_pykickstart import nix_pykickstart
+from sods_packages.imported.nix_pykms import nix_pykms
 from sods_packages.imported.nix_pylama import nix_pylama
 from sods_packages.imported.nix_pylast import nix_pylast
 from sods_packages.imported.nix_pylatexenc import nix_pylatexenc
+from sods_packages.imported.nix_pyldapsearch import nix_pyldapsearch
 from sods_packages.imported.nix_pylev import nix_pylev
 from sods_packages.imported.nix_pyliblo3 import nix_pyliblo3
 from sods_packages.imported.nix_pylibmc import nix_pylibmc
 from sods_packages.imported.nix_pylint import nix_pylint
+from sods_packages.imported.nix_pylode import nix_pylode
 from sods_packages.imported.nix_pylru import nix_pylru
 from sods_packages.imported.nix_pylsqpack import nix_pylsqpack
+from sods_packages.imported.nix_pylyzer import nix_pylyzer
+from sods_packages.imported.nix_pymcuprog import nix_pymcuprog
 from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
 from sods_packages.imported.nix_pymeeus import nix_pymeeus
 from sods_packages.imported.nix_pymemcache import nix_pymemcache
 from sods_packages.imported.nix_pyml import nix_pyml
+from sods_packages.imported.nix_pymol import nix_pymol
 from sods_packages.imported.nix_pymongo import nix_pymongo
 from sods_packages.imported.nix_pympler import nix_pympler
+from sods_packages.imported.nix_pympress import nix_pympress
 from sods_packages.imported.nix_pymupdf import nix_pymupdf
 from sods_packages.imported.nix_pymupdf_fonts import nix_pymupdf_fonts
 from sods_packages.imported.nix_pymysql import nix_pymysql
 from sods_packages.imported.nix_pynacl import nix_pynacl
 from sods_packages.imported.nix_pynamodb import nix_pynamodb
 from sods_packages.imported.nix_pynetbox import nix_pynetbox
+from sods_packages.imported.nix_pynitrokey import nix_pynitrokey
 from sods_packages.imported.nix_pynng import nix_pynng
 from sods_packages.imported.nix_pynput import nix_pynput
+from sods_packages.imported.nix_pyocd import nix_pyocd
 from sods_packages.imported.nix_pyodbc import nix_pyodbc
 from sods_packages.imported.nix_pyopengl import nix_pyopengl
 from sods_packages.imported.nix_pyopenjtalk_plus import nix_pyopenjtalk_plus
 from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
 from sods_packages.imported.nix_pyotherside import nix_pyotherside
 from sods_packages.imported.nix_pyotp import nix_pyotp
+from sods_packages.imported.nix_pyp import nix_pyp
 from sods_packages.imported.nix_pypandoc import nix_pypandoc
 from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_pypass import nix_pypass
 from sods_packages.imported.nix_pypdf import nix_pypdf
 from sods_packages.imported.nix_pypdf2 import nix_pypdf2
 from sods_packages.imported.nix_pypdf3 import nix_pypdf3
 from sods_packages.imported.nix_pyperclip import nix_pyperclip
 from sods_packages.imported.nix_pyperf import nix_pyperf
 from sods_packages.imported.nix_pyphen import nix_pyphen
+from sods_packages.imported.nix_pypi_mirror import nix_pypi_mirror
 from sods_packages.imported.nix_pypng import nix_pypng
 from sods_packages.imported.nix_pypresence import nix_pypresence
 from sods_packages.imported.nix_pyproject_api import nix_pyproject_api
@@ -47125,18 +47147,23 @@ PACKAGES: Map[str, Package] = Map([
   ('pydbus', nix_pydbus),
   ('pydeck', nix_pydeck),
   ('pydeps', nix_pydeps),
+  ('pydf', nix_pydf),
   ('pydicom', nix_pydicom),
   ('pydigiham', nix_pydigiham),
+  ('pyditz', nix_pyditz),
   ('pydocstyle', nix_pydocstyle),
   ('pydocumentdb', nix_pydocumentdb),
   ('pydub', nix_pydub),
   ('pyelftools', nix_pyelftools),
   ('pyenchant', nix_pyenchant),
+  ('pyenv', nix_pyenv),
   ('pyerfa', nix_pyerfa),
   ('pyexiv2', nix_pyexiv2),
+  ('pyfa', nix_pyfa),
   ('pyfakefs', nix_pyfakefs),
   ('pyfiglet', nix_pyfiglet),
   ('pyflakes', nix_pyflakes),
+  ('pyflyby', nix_pyflyby),
   ('pyftpdlib', nix_pyftpdlib),
   ('pygal', nix_pygal),
   ('pygame', nix_pygame),
@@ -47145,14 +47172,18 @@ PACKAGES: Map[str, Package] = Map([
   ('pygerber', nix_pygerber),
   ('pygit2', nix_pygit2),
   ('pygithub', nix_pygithub),
+  ('pyglossary', nix_pyglossary),
   ('pygls', nix_pygls),
   ('pygments', nix_pygments),
   ('pygobject', nix_pygobject),
+  ('pygpoabuse', nix_pygpoabuse),
   ('pygtkspellcheck', nix_pygtkspellcheck),
   ('pyhamcrest', nix_pyhamcrest),
+  ('pyhanko-cli', nix_pyhanko_cli),
   ('pyhcl', nix_pyhcl),
   ('pyhibp', nix_pyhibp),
   ('pyicu', nix_pyicu),
+  ('pyinfra', nix_pyinfra),
   ('pyinstaller', nix_pyinstaller),
   ('pyinstaller-hooks-contrib', nix_pyinstaller_hooks_contrib),
   ('pyinstrument', nix_pyinstrument),
@@ -47160,43 +47191,56 @@ PACKAGES: Map[str, Package] = Map([
   ('pyjwt', nix_pyjwt),
   ('pykcs11', nix_pykcs11),
   ('pykeepass', nix_pykeepass),
+  ('pykickstart', nix_pykickstart),
+  ('pykms', nix_pykms),
   ('pylama', nix_pylama),
   ('pylast', nix_pylast),
   ('pylatexenc', nix_pylatexenc),
+  ('pyldapsearch', nix_pyldapsearch),
   ('pylev', nix_pylev),
   ('pyliblo3', nix_pyliblo3),
   ('pylibmc', nix_pylibmc),
   ('pylint', nix_pylint),
+  ('pylode', nix_pylode),
   ('pylru', nix_pylru),
   ('pylsqpack', nix_pylsqpack),
+  ('pylyzer', nix_pylyzer),
+  ('pymcuprog', nix_pymcuprog),
   ('pymdown-extensions', nix_pymdown_extensions),
   ('pymeeus', nix_pymeeus),
   ('pymemcache', nix_pymemcache),
   ('pyml', nix_pyml),
+  ('pymol', nix_pymol),
   ('pymongo', nix_pymongo),
   ('pympler', nix_pympler),
+  ('pympress', nix_pympress),
   ('pymupdf', nix_pymupdf),
   ('pymupdf-fonts', nix_pymupdf_fonts),
   ('pymysql', nix_pymysql),
   ('pynacl', nix_pynacl),
   ('pynamodb', nix_pynamodb),
   ('pynetbox', nix_pynetbox),
+  ('pynitrokey', nix_pynitrokey),
   ('pynng', nix_pynng),
   ('pynput', nix_pynput),
+  ('pyocd', nix_pyocd),
   ('pyodbc', nix_pyodbc),
   ('pyopengl', nix_pyopengl),
   ('pyopenjtalk-plus', nix_pyopenjtalk_plus),
   ('pyopenssl', nix_pyopenssl),
   ('pyotherside', nix_pyotherside),
   ('pyotp', nix_pyotp),
+  ('pyp', nix_pyp),
   ('pypandoc', nix_pypandoc),
   ('pyparsing', nix_pyparsing),
+  ('pypass', nix_pypass),
   ('pypdf', nix_pypdf),
   ('pypdf2', nix_pypdf2),
   ('pypdf3', nix_pypdf3),
   ('pyperclip', nix_pyperclip),
   ('pyperf', nix_pyperf),
   ('pyphen', nix_pyphen),
+  ('pypi-mirror', nix_pypi_mirror),
   ('pypng', nix_pypng),
   ('pypresence', nix_pypresence),
   ('pyproject-api', nix_pyproject_api),
