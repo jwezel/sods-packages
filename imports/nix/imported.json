@@ -60276,6 +60276,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_exo"
   },
+  "exo-4.20.0": {
+    "attr": "dependency:/nix/store/fdqpja8iby95m313zs6s5dvxznghvdk4-exo-4.20.0.drv",
+    "module": "nix_exo_4_20_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_exo_4_20_0"
+  },
   "exomizer": {
     "attr": "exomizer",
     "module": "nix_exomizer",
@@ -147082,20 +147088,110 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ripwire"
   },
+  "riseup-vpn": {
+    "attr": "riseup-vpn",
+    "module": "nix_riseup_vpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_riseup_vpn"
+  },
+  "risor": {
+    "attr": "risor",
+    "module": "nix_risor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_risor"
+  },
+  "ristate": {
+    "attr": "ristate",
+    "module": "nix_ristate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ristate"
+  },
+  "ristretto": {
+    "attr": "ristretto",
+    "module": "nix_ristretto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ristretto"
+  },
+  "rita": {
+    "attr": "rita",
+    "module": "nix_rita",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rita"
+  },
+  "rivalcfg": {
+    "attr": "rivalcfg",
+    "module": "nix_rivalcfg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rivalcfg"
+  },
   "river": {
-    "attr": "dependency:/nix/store/zav7rxwq928s0p40ni8mrpjixq8ia7jn-river-0.5.2.drv",
+    "attr": "river",
     "module": "nix_river",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_river"
   },
+  "river-bedload": {
+    "attr": "river-bedload",
+    "module": "nix_river_bedload",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_river_bedload"
+  },
+  "river-bnf": {
+    "attr": "river-bnf",
+    "module": "nix_river_bnf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_river_bnf"
+  },
+  "river-bsp-layout": {
+    "attr": "river-bsp-layout",
+    "module": "nix_river_bsp_layout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_river_bsp_layout"
+  },
   "river-channel": {
-    "attr": "dependency:/nix/store/1pdvda40xgciqs8qfhlf6yp06aq9p3i6-river-channel-0.5.2.drv",
+    "attr": "river-channel",
     "module": "nix_river_channel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_river_channel"
   },
+  "river-classic": {
+    "attr": "river-classic",
+    "module": "nix_river_classic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_river_classic"
+  },
+  "river-filtile": {
+    "attr": "river-filtile",
+    "module": "nix_river_filtile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_river_filtile"
+  },
+  "river-luatile": {
+    "attr": "river-luatile",
+    "module": "nix_river_luatile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_river_luatile"
+  },
+  "river-tag-overlay": {
+    "attr": "river-tag-overlay",
+    "module": "nix_river_tag_overlay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_river_tag_overlay"
+  },
+  "river-ultitile": {
+    "attr": "river-ultitile",
+    "module": "nix_river_ultitile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_river_ultitile"
+  },
+  "rivercarro": {
+    "attr": "rivercarro",
+    "module": "nix_rivercarro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rivercarro"
+  },
   "rivet": {
-    "attr": "dependency:/nix/store/7q7dbkc01w9ab4v0759a4y52ih0dl528-rivet-4.1.3.drv",
+    "attr": "rivet",
     "module": "nix_rivet",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rivet"
@@ -147107,7 +147203,7 @@
     "variable": "nix_rix0rrr_BeaconLib"
   },
   "rizin": {
-    "attr": "dependency:/nix/store/n0qjjs502qw0gczrhcfk1yikxrmqv2zc-rizin-0.9.1.drv",
+    "attr": "rizin",
     "module": "nix_rizin",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rizin"
@@ -147117,6 +147213,33 @@
     "module": "nix_rjsmin",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rjsmin"
+  },
+  "rkbin": {
+    "attr": "rkbin",
+    "module": "nix_rkbin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rkbin"
+  },
+  "rkboot": {
+    "attr": "rkboot",
+    "module": "nix_rkboot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rkboot"
+  },
+  "rkdeveloptool": {
+    "aliases": [
+      "rkdeveloptool-pine64"
+    ],
+    "attr": "rkdeveloptool",
+    "module": "nix_rkdeveloptool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rkdeveloptool"
+  },
+  "rke": {
+    "attr": "rke",
+    "module": "nix_rke",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rke"
   },
   "rlottie": {
     "attr": "dependency:/nix/store/nb6vcl8niln281gfpl45m8aq76afmj32-rlottie-0.2-unstable-2026-10-01.drv",

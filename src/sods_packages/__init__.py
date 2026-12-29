@@ -9904,6 +9904,7 @@ from sods_packages.imported.nix_exiftags import nix_exiftags
 from sods_packages.imported.nix_exim import nix_exim
 from sods_packages.imported.nix_exiv2 import nix_exiv2
 from sods_packages.imported.nix_exo import nix_exo
+from sods_packages.imported.nix_exo_4_20_0 import nix_exo_4_20_0
 from sods_packages.imported.nix_exomizer import nix_exomizer
 from sods_packages.imported.nix_exonerate import nix_exonerate
 from sods_packages.imported.nix_exoscale_cli import nix_exoscale_cli
@@ -23954,12 +23955,31 @@ from sods_packages.imported.nix_ripsecrets import nix_ripsecrets
 from sods_packages.imported.nix_ripser import nix_ripser
 from sods_packages.imported.nix_ripunzip import nix_ripunzip
 from sods_packages.imported.nix_ripwire import nix_ripwire
+from sods_packages.imported.nix_riseup_vpn import nix_riseup_vpn
+from sods_packages.imported.nix_risor import nix_risor
+from sods_packages.imported.nix_ristate import nix_ristate
+from sods_packages.imported.nix_ristretto import nix_ristretto
+from sods_packages.imported.nix_rita import nix_rita
+from sods_packages.imported.nix_rivalcfg import nix_rivalcfg
 from sods_packages.imported.nix_river import nix_river
+from sods_packages.imported.nix_river_bedload import nix_river_bedload
+from sods_packages.imported.nix_river_bnf import nix_river_bnf
+from sods_packages.imported.nix_river_bsp_layout import nix_river_bsp_layout
 from sods_packages.imported.nix_river_channel import nix_river_channel
+from sods_packages.imported.nix_river_classic import nix_river_classic
+from sods_packages.imported.nix_river_filtile import nix_river_filtile
+from sods_packages.imported.nix_river_luatile import nix_river_luatile
+from sods_packages.imported.nix_river_tag_overlay import nix_river_tag_overlay
+from sods_packages.imported.nix_river_ultitile import nix_river_ultitile
+from sods_packages.imported.nix_rivercarro import nix_rivercarro
 from sods_packages.imported.nix_rivet import nix_rivet
 from sods_packages.imported.nix_rix0rrr_BeaconLib import nix_rix0rrr_BeaconLib
 from sods_packages.imported.nix_rizin import nix_rizin
 from sods_packages.imported.nix_rjsmin import nix_rjsmin
+from sods_packages.imported.nix_rkbin import nix_rkbin
+from sods_packages.imported.nix_rkboot import nix_rkboot
+from sods_packages.imported.nix_rkdeveloptool import nix_rkdeveloptool
+from sods_packages.imported.nix_rke import nix_rke
 from sods_packages.imported.nix_rlottie import nix_rlottie
 from sods_packages.imported.nix_rlwrap import nix_rlwrap
 from sods_packages.imported.nix_rnnoise import nix_rnnoise
@@ -35492,6 +35512,7 @@ PACKAGES: Map[str, Package] = Map([
   ('exim', nix_exim),
   ('exiv2', nix_exiv2),
   ('exo', nix_exo),
+  ('exo-4.20.0', nix_exo_4_20_0),
   ('exomizer', nix_exomizer),
   ('exonerate', nix_exonerate),
   ('exoscale-cli', nix_exoscale_cli),
@@ -49542,12 +49563,31 @@ PACKAGES: Map[str, Package] = Map([
   ('ripser', nix_ripser),
   ('ripunzip', nix_ripunzip),
   ('ripwire', nix_ripwire),
+  ('riseup-vpn', nix_riseup_vpn),
+  ('risor', nix_risor),
+  ('ristate', nix_ristate),
+  ('ristretto', nix_ristretto),
+  ('rita', nix_rita),
+  ('rivalcfg', nix_rivalcfg),
   ('river', nix_river),
+  ('river-bedload', nix_river_bedload),
+  ('river-bnf', nix_river_bnf),
+  ('river-bsp-layout', nix_river_bsp_layout),
   ('river-channel', nix_river_channel),
+  ('river-classic', nix_river_classic),
+  ('river-filtile', nix_river_filtile),
+  ('river-luatile', nix_river_luatile),
+  ('river-tag-overlay', nix_river_tag_overlay),
+  ('river-ultitile', nix_river_ultitile),
+  ('rivercarro', nix_rivercarro),
   ('rivet', nix_rivet),
   ('rix0rrr.BeaconLib', nix_rix0rrr_BeaconLib),
   ('rizin', nix_rizin),
   ('rjsmin', nix_rjsmin),
+  ('rkbin', nix_rkbin),
+  ('rkboot', nix_rkboot),
+  ('rkdeveloptool', nix_rkdeveloptool),
+  ('rke', nix_rke),
   ('rlottie', nix_rlottie),
   ('rlwrap', nix_rlwrap),
   ('rnnoise', nix_rnnoise),

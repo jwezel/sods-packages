@@ -1,0 +1,95 @@
+{
+  "attr": "riscv-pk",
+  "error": "riscv-pk: not available on the import host platform (Nixpkgs platforms: riscv32-linux, riscv64-linux, riscv32-netbsd, riscv64-netbsd, riscv32-none, riscv64-none)",
+  "metadata": {
+    "attr": "riscv-pk",
+    "availableOnHost": false,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/49k1k3xsizf26wi3lax4agh93f04x1k4-riscv-pk-1.0.0-unstable-2025-09-18.drv": {
+        "attr": "riscv-pk",
+        "availableOnHost": false,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "RISC-V Proxy Kernel and Bootloader",
+        "doCheck": false,
+        "drvPath": "/nix/store/49k1k3xsizf26wi3lax4agh93f04x1k4-riscv-pk-1.0.0-unstable-2025-09-18.drv",
+        "homepage": "https://github.com/riscv-software-src/riscv-pk",
+        "license": "BSD-3-Clause",
+        "name": "riscv-pk-1.0.0-unstable-2025-09-18",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "riscv32-linux",
+          "riscv64-linux",
+          "riscv32-netbsd",
+          "riscv64-netbsd",
+          "riscv32-none",
+          "riscv64-none"
+        ],
+        "pname": "riscv-pk",
+        "source": {
+          "name": "source",
+          "outputHashAlgo": null,
+          "outputHashMode": "recursive",
+          "resolvedUrls": [
+            "https://github.com/riscv-software-src/riscv-pk/archive/9c61d29846d8521d9487a57739330f9682d5b542.tar.gz",
+            "https://github.com/riscv-software-src/riscv-pk/archive/9c61d29846d8521d9487a57739330f9682d5b542.tar.gz"
+          ],
+          "rev": "9c61d29846d8521d9487a57739330f9682d5b542",
+          "sha256": "sha256-jYva0aIom809y02WgEYEdeqMMjh5DcvoFVzF3nyHqkw=",
+          "submodules": false,
+          "url": "https://github.com/riscv-software-src/riscv-pk/archive/9c61d29846d8521d9487a57739330f9682d5b542.tar.gz",
+          "urls": [
+            "https://github.com/riscv-software-src/riscv-pk/archive/9c61d29846d8521d9487a57739330f9682d5b542.tar.gz"
+          ]
+        },
+        "sourceReason": null,
+        "sourceRoot": "",
+        "version": "1.0.0-unstable-2025-09-18"
+      }
+    },
+    "description": "RISC-V Proxy Kernel and Bootloader",
+    "doCheck": false,
+    "drvPath": "/nix/store/49k1k3xsizf26wi3lax4agh93f04x1k4-riscv-pk-1.0.0-unstable-2025-09-18.drv",
+    "homepage": "https://github.com/riscv-software-src/riscv-pk",
+    "license": "BSD-3-Clause",
+    "name": "riscv-pk-1.0.0-unstable-2025-09-18",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "riscv32-linux",
+      "riscv64-linux",
+      "riscv32-netbsd",
+      "riscv64-netbsd",
+      "riscv32-none",
+      "riscv64-none"
+    ],
+    "pname": "riscv-pk",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "resolvedUrls": [
+        "https://github.com/riscv-software-src/riscv-pk/archive/9c61d29846d8521d9487a57739330f9682d5b542.tar.gz",
+        "https://github.com/riscv-software-src/riscv-pk/archive/9c61d29846d8521d9487a57739330f9682d5b542.tar.gz"
+      ],
+      "rev": "9c61d29846d8521d9487a57739330f9682d5b542",
+      "sha256": "sha256-jYva0aIom809y02WgEYEdeqMMjh5DcvoFVzF3nyHqkw=",
+      "submodules": false,
+      "url": "https://github.com/riscv-software-src/riscv-pk/archive/9c61d29846d8521d9487a57739330f9682d5b542.tar.gz",
+      "urls": [
+        "https://github.com/riscv-software-src/riscv-pk/archive/9c61d29846d8521d9487a57739330f9682d5b542.tar.gz"
+      ]
+    },
+    "sourceReason": null,
+    "sourceRoot": "",
+    "version": "1.0.0-unstable-2025-09-18"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}
