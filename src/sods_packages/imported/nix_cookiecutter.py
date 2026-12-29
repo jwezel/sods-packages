@@ -4,6 +4,40 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_pytest_mock import nix_pytest_mock
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_git import nix_git
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_chardet import nix_chardet
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_types_python_dateutil import nix_types_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_binaryornot import nix_binaryornot
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_text_unidecode import nix_text_unidecode
+from sods_packages.imported.nix_arrow import nix_arrow
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_freezegun import nix_freezegun
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_python_slugify import nix_python_slugify
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_cookiecutter = package(
   name='cookiecutter',
@@ -16,6 +50,42 @@ nix_cookiecutter = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_pytest_mock,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_git,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_python_dateutil,
+    nix_chardet,
+    nix_nss_cacert,
+    nix_types_python_dateutil,
+    nix_wheel,
+    nix_iniconfig,
+    nix_binaryornot,
+    nix_click,
+    nix_mdurl,
+    nix_markupsafe,
+    nix_pyyaml,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_jinja2,
+    nix_urllib3,
+    nix_text_unidecode,
+    nix_arrow,
+    nix_tzdata,
+    nix_freezegun,
+    nix_requests,
+    nix_python3,
+    nix_pytest,
+    nix_python_slugify,
+    nix_certifi,
+  ),
   impure_host_toolchain=True,
   synopsis='Command-line utility that creates projects from project templates',
   home_page='https://github.com/audreyr/cookiecutter',

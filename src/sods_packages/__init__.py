@@ -26935,9 +26935,32 @@ from sods_packages.imported.nix_spotlight_downloader import nix_spotlight_downlo
 from sods_packages.imported.nix_spotube import nix_spotube
 from sods_packages.imported.nix_spr import nix_spr
 from sods_packages.imported.nix_spral import nix_spral
+from sods_packages.imported.nix_spraycharles import nix_spraycharles
+from sods_packages.imported.nix_spread import nix_spread
+from sods_packages.imported.nix_spring_boot_cli import nix_spring_boot_cli
+from sods_packages.imported.nix_sprite import nix_sprite
+from sods_packages.imported.nix_spruce import nix_spruce
+from sods_packages.imported.nix_sptk import nix_sptk
+from sods_packages.imported.nix_sptlrx import nix_sptlrx
+from sods_packages.imported.nix_spyder import nix_spyder
+from sods_packages.imported.nix_spyre import nix_spyre
+from sods_packages.imported.nix_spytrap_adb import nix_spytrap_adb
+from sods_packages.imported.nix_sq import nix_sq
+from sods_packages.imported.nix_sqawk import nix_sqawk
+from sods_packages.imported.nix_sqitch_mysql import nix_sqitch_mysql
+from sods_packages.imported.nix_sqitch_pg import nix_sqitch_pg
+from sods_packages.imported.nix_sqitch_sqlite import nix_sqitch_sqlite
+from sods_packages.imported.nix_sql_formatter import nix_sql_formatter
+from sods_packages.imported.nix_sql_migrate import nix_sql_migrate
+from sods_packages.imported.nix_sql_studio import nix_sql_studio
 from sods_packages.imported.nix_sql_exporter import nix_sql_exporter
 from sods_packages.imported.nix_sqlalchemy import nix_sqlalchemy
 from sods_packages.imported.nix_sqlalchemy_utils import nix_sqlalchemy_utils
+from sods_packages.imported.nix_sqlauncher import nix_sqlauncher
+from sods_packages.imported.nix_sqlboiler import nix_sqlboiler
+from sods_packages.imported.nix_sqlboiler_crbd import nix_sqlboiler_crbd
+from sods_packages.imported.nix_sqlc import nix_sqlc
+from sods_packages.imported.nix_sqlcheck import nix_sqlcheck
 from sods_packages.imported.nix_sqlcipher import nix_sqlcipher
 from sods_packages.imported.nix_sqlframe import nix_sqlframe
 from sods_packages.imported.nix_sqlglot import nix_sqlglot
@@ -55019,9 +55042,32 @@ PACKAGES: Map[str, Package] = Map([
   ('spotube', nix_spotube),
   ('spr', nix_spr),
   ('spral', nix_spral),
+  ('spraycharles', nix_spraycharles),
+  ('spread', nix_spread),
+  ('spring-boot-cli', nix_spring_boot_cli),
+  ('sprite', nix_sprite),
+  ('spruce', nix_spruce),
+  ('sptk', nix_sptk),
+  ('sptlrx', nix_sptlrx),
+  ('spyder', nix_spyder),
+  ('spyre', nix_spyre),
+  ('spytrap-adb', nix_spytrap_adb),
+  ('sq', nix_sq),
+  ('sqawk', nix_sqawk),
+  ('sqitch-mysql', nix_sqitch_mysql),
+  ('sqitch-pg', nix_sqitch_pg),
+  ('sqitch-sqlite', nix_sqitch_sqlite),
+  ('sql-formatter', nix_sql_formatter),
+  ('sql-migrate', nix_sql_migrate),
+  ('sql-studio', nix_sql_studio),
   ('sql_exporter', nix_sql_exporter),
   ('sqlalchemy', nix_sqlalchemy),
   ('sqlalchemy-utils', nix_sqlalchemy_utils),
+  ('sqlauncher', nix_sqlauncher),
+  ('sqlboiler', nix_sqlboiler),
+  ('sqlboiler-crbd', nix_sqlboiler_crbd),
+  ('sqlc', nix_sqlc),
+  ('sqlcheck', nix_sqlcheck),
   ('sqlcipher', nix_sqlcipher),
   ('sqlframe', nix_sqlframe),
   ('sqlglot', nix_sqlglot),

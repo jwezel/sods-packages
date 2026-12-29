@@ -165314,10 +165314,118 @@
     "variable": "nix_spr"
   },
   "spral": {
-    "attr": "dependency:/nix/store/g7hk6r760ibx7vax6c6zphb9xj5l8war-spral-2025.09.18.drv",
+    "attr": "spral",
     "module": "nix_spral",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_spral"
+  },
+  "spraycharles": {
+    "attr": "spraycharles",
+    "module": "nix_spraycharles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spraycharles"
+  },
+  "spread": {
+    "attr": "spread",
+    "module": "nix_spread",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spread"
+  },
+  "spring-boot-cli": {
+    "attr": "spring-boot-cli",
+    "module": "nix_spring_boot_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spring_boot_cli"
+  },
+  "sprite": {
+    "attr": "sprite",
+    "module": "nix_sprite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sprite"
+  },
+  "spruce": {
+    "attr": "spruce",
+    "module": "nix_spruce",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spruce"
+  },
+  "sptk": {
+    "attr": "sptk",
+    "module": "nix_sptk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sptk"
+  },
+  "sptlrx": {
+    "attr": "sptlrx",
+    "module": "nix_sptlrx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sptlrx"
+  },
+  "spyder": {
+    "attr": "spyder",
+    "module": "nix_spyder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spyder"
+  },
+  "spyre": {
+    "attr": "spyre",
+    "module": "nix_spyre",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spyre"
+  },
+  "spytrap-adb": {
+    "attr": "spytrap-adb",
+    "module": "nix_spytrap_adb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spytrap_adb"
+  },
+  "sq": {
+    "attr": "sq",
+    "module": "nix_sq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sq"
+  },
+  "sqawk": {
+    "attr": "sqawk",
+    "module": "nix_sqawk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqawk"
+  },
+  "sqitch-mysql": {
+    "attr": "sqitchMysql",
+    "module": "nix_sqitch_mysql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqitch_mysql"
+  },
+  "sqitch-pg": {
+    "attr": "sqitchPg",
+    "module": "nix_sqitch_pg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqitch_pg"
+  },
+  "sqitch-sqlite": {
+    "attr": "sqitchSqlite",
+    "module": "nix_sqitch_sqlite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqitch_sqlite"
+  },
+  "sql-formatter": {
+    "attr": "sql-formatter",
+    "module": "nix_sql_formatter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sql_formatter"
+  },
+  "sql-migrate": {
+    "attr": "sql-migrate",
+    "module": "nix_sql_migrate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sql_migrate"
+  },
+  "sql-studio": {
+    "attr": "sql-studio",
+    "module": "nix_sql_studio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sql_studio"
   },
   "sql_exporter": {
     "attr": "prometheus-sql-exporter",
@@ -165337,8 +165445,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlalchemy_utils"
   },
+  "sqlauncher": {
+    "attr": "sqlauncher",
+    "module": "nix_sqlauncher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlauncher"
+  },
+  "sqlboiler": {
+    "attr": "sqlboiler",
+    "module": "nix_sqlboiler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlboiler"
+  },
+  "sqlboiler-crbd": {
+    "attr": "sqlboiler-crdb",
+    "module": "nix_sqlboiler_crbd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlboiler_crbd"
+  },
+  "sqlc": {
+    "attr": "sqlc",
+    "module": "nix_sqlc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlc"
+  },
+  "sqlcheck": {
+    "attr": "sqlcheck",
+    "module": "nix_sqlcheck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlcheck"
+  },
   "sqlcipher": {
-    "attr": "dependency:/nix/store/qfxcf0xjkayanl5xyib93xb7avmzydm9-sqlcipher-4.21.0.drv",
+    "attr": "sqlcipher",
     "module": "nix_sqlcipher",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlcipher"

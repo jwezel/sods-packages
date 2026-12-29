@@ -10,6 +10,115 @@ from sods_packages.imported.nix_lndir import nix_lndir
 from sods_packages.imported.nix_sip import nix_sip
 from sods_packages.imported.nix_pyqt6 import nix_pyqt6
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_sqlite_connector_odbc import nix_sqlite_connector_odbc
+from sods_packages.imported.nix_libselinux import nix_libselinux
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_qtwebchannel import nix_qtwebchannel
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_pciutils import nix_pciutils
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
+from sods_packages.imported.nix_libxslt import nix_libxslt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_util_linux import nix_util_linux
+from sods_packages.imported.nix_nss import nix_nss
+from sods_packages.imported.nix_libxdmcp import nix_libxdmcp
+from sods_packages.imported.nix_qtlanguageserver import nix_qtlanguageserver
+from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
+from sods_packages.imported.nix_libxcb_image import nix_libxcb_image
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
+from sods_packages.imported.nix_snappy import nix_snappy
+from sods_packages.imported.nix_lttng_ust import nix_lttng_ust
+from sods_packages.imported.nix_libxshmfence import nix_libxshmfence
+from sods_packages.imported.nix_psqlodbc import nix_psqlodbc
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libxtst import nix_libxtst
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
+from sods_packages.imported.nix_libopus import nix_libopus
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libdatrie import nix_libdatrie
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_mariadb_connector_odbc import nix_mariadb_connector_odbc
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_libepoxy import nix_libepoxy
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_qtsvg import nix_qtsvg
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libproxy import nix_libproxy
+from sods_packages.imported.nix_libevent import nix_libevent
+from sods_packages.imported.nix_libthai import nix_libthai
+from sods_packages.imported.nix_qtbase import nix_qtbase
+from sods_packages.imported.nix_pyqt6_sip import nix_pyqt6_sip
+from sods_packages.imported.nix_lksctp_tools import nix_lksctp_tools
+from sods_packages.imported.nix_libxcb_cursor import nix_libxcb_cursor
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_pulseaudio import nix_pulseaudio
+from sods_packages.imported.nix_mtdev import nix_mtdev
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libsepol import nix_libsepol
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_liburcu import nix_liburcu
+from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
+from sods_packages.imported.nix_qtpositioning import nix_qtpositioning
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_libb2 import nix_libb2
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_unixodbc import nix_unixodbc
+from sods_packages.imported.nix_lcms2 import nix_lcms2
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_dbus_python import nix_dbus_python
+from sods_packages.imported.nix_pipewire import nix_pipewire
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_libsrtp import nix_libsrtp
+from sods_packages.imported.nix_qtshadertools import nix_qtshadertools
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
+from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_minizip import nix_minizip
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libxscrnsaver import nix_libxscrnsaver
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_md4c import nix_md4c
+from sods_packages.imported.nix_xrandr import nix_xrandr
+from sods_packages.imported.nix_libva import nix_libva
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_jsoncpp import nix_jsoncpp
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_qtserialport import nix_qtserialport
+from sods_packages.imported.nix_libxkbfile import nix_libxkbfile
+from sods_packages.imported.nix_qtwebsockets import nix_qtwebsockets
+from sods_packages.imported.nix_double_conversion import nix_double_conversion
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
+from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
 
 nix_pyqt6_webengine = package(
   name='pyqt6-webengine',
@@ -29,6 +138,115 @@ nix_pyqt6_webengine = package(
     nix_sip,
     nix_pyqt6,
     nix_python3,
+    nix_libxcb_wm,
+    nix_sqlite_connector_odbc,
+    nix_libselinux,
+    nix_wayland,
+    nix_pcre2,
+    nix_packaging,
+    nix_qtwebchannel,
+    nix_krb5,
+    nix_pciutils,
+    nix_libxdamage,
+    nix_libxcb_keysyms,
+    nix_libxslt,
+    nix_expat,
+    nix_util_linux,
+    nix_nss,
+    nix_libxdmcp,
+    nix_qtlanguageserver,
+    nix_libxcb_render_util,
+    nix_libxcb_image,
+    nix_brotli,
+    nix_wayland_scanner,
+    nix_snappy,
+    nix_lttng_ust,
+    nix_libxshmfence,
+    nix_psqlodbc,
+    nix_setuptools,
+    nix_gettext,
+    nix_libdrm,
+    nix_libxtst,
+    nix_libxrandr,
+    nix_vulkan_headers,
+    nix_libopus,
+    nix_protobuf,
+    nix_cups,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_wheel,
+    nix_libxext,
+    nix_libxkbcommon,
+    nix_freetype,
+    nix_qtdeclarative,
+    nix_libx11,
+    nix_lerc,
+    nix_libdatrie,
+    nix_icu4c,
+    nix_mariadb_connector_odbc,
+    nix_libglvnd,
+    nix_libxcursor,
+    nix_dbus,
+    nix_gmp_with_cxx,
+    nix_libxcomposite,
+    nix_libepoxy,
+    nix_libcap,
+    nix_qtsvg,
+    nix_installer,
+    nix_graphite2,
+    nix_libproxy,
+    nix_libevent,
+    nix_libthai,
+    nix_qtbase,
+    nix_pyqt6_sip,
+    nix_lksctp_tools,
+    nix_libxcb_cursor,
+    nix_systemd_minimal_libs,
+    nix_libwebp,
+    nix_pulseaudio,
+    nix_mtdev,
+    nix_libxau,
+    nix_libsepol,
+    nix_fontconfig,
+    nix_liburcu,
+    nix_libpciaccess,
+    nix_qtpositioning,
+    nix_libxrender,
+    nix_libb2,
+    nix_abseil_cpp,
+    nix_unixodbc,
+    nix_lcms2,
+    nix_libtiff,
+    nix_openssl,
+    nix_dbus_python,
+    nix_pipewire,
+    nix_nspr,
+    nix_libsrtp,
+    nix_qtshadertools,
+    nix_vulkan_loader,
+    nix_alsa_lib,
+    nix_minizip,
+    nix_glib,
+    nix_libxscrnsaver,
+    nix_xorgproto,
+    nix_md4c,
+    nix_xrandr,
+    nix_libva,
+    nix_libxi,
+    nix_jsoncpp,
+    nix_libxfixes,
+    nix_qtserialport,
+    nix_libxkbfile,
+    nix_qtwebsockets,
+    nix_double_conversion,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_libxcb_util,
+    nix_libffi,
+    nix_libjpeg_turbo,
+    nix_ffmpeg,
+    nix_mesa_libgbm,
   ),
   impure_host_toolchain=True,
   synopsis='Python bindings for Qt6 WebEngine',
