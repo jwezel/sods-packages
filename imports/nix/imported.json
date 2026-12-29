@@ -6110,6 +6110,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_FsToolkit_ErrorHandling_TaskResult"
   },
+  "FurnitureLibraryEditor": {
+    "attr": "sweethome3d-furniture-editor",
+    "module": "nix_FurnitureLibraryEditor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_FurnitureLibraryEditor"
+  },
   "Future": {
     "attr": "dependency:/nix/store/4cfvw647b465nb9q4qczwl5a860i8pk0-perl5.42.3-Future-0.50.drv",
     "module": "nix_Future",
@@ -27332,6 +27338,12 @@
     "module": "nix_TextMateSharp_Grammars_2_0_4",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_TextMateSharp_Grammars_2_0_4"
+  },
+  "TexturesLibraryEditor": {
+    "attr": "sweethome3d-textures-editor",
+    "module": "nix_TexturesLibraryEditor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_TexturesLibraryEditor"
   },
   "ThisAssembly.AssemblyInfo": {
     "attr": "dependency:/nix/store/c3p1n7jl5g4kvd43xa3bszlfv0iw6msv-ThisAssembly.AssemblyInfo-1.2.14.drv",
@@ -134203,6 +134215,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_p7zip"
   },
+  "p7zip-17.06": {
+    "attr": "dependency:/nix/store/gl54cndcbwm1r031ldaqmyn0f62pdv76-p7zip-17.06.drv",
+    "module": "nix_p7zip_17_06",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_p7zip_17_06"
+  },
   "p8-platform": {
     "aliases": [
       "libcec_platform"
@@ -147226,6 +147244,12 @@
     "module": "nix_python_socks",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_python_socks"
+  },
+  "python-swiftclient": {
+    "attr": "swiftclient",
+    "module": "nix_python_swiftclient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_python_swiftclient"
   },
   "python-ulid": {
     "attr": "dependency:/nix/store/3266gprcq89fhn90d1y8sjn075vl59fr-python3.14-python-ulid-3.1.0.drv",
@@ -169710,6 +169734,66 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_swc"
   },
+  "sweet": {
+    "attr": "sweet",
+    "module": "nix_sweet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sweet"
+  },
+  "sweet-folders": {
+    "attr": "sweet-folders",
+    "module": "nix_sweet_folders",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sweet_folders"
+  },
+  "sweet-nova": {
+    "attr": "sweet-nova",
+    "module": "nix_sweet_nova",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sweet_nova"
+  },
+  "sweethome3d": {
+    "attr": "sweethome3d",
+    "module": "nix_sweethome3d",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sweethome3d"
+  },
+  "swego": {
+    "attr": "swego",
+    "module": "nix_swego",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swego"
+  },
+  "swell-foop": {
+    "attr": "swell-foop",
+    "module": "nix_swell_foop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swell_foop"
+  },
+  "swfmill": {
+    "attr": "swfmill",
+    "module": "nix_swfmill",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swfmill"
+  },
+  "swftools": {
+    "attr": "swftools",
+    "module": "nix_swftools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swftools"
+  },
+  "swgp-go": {
+    "attr": "swgp-go",
+    "module": "nix_swgp_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swgp_go"
+  },
+  "swh-lv2": {
+    "attr": "swh_lv2",
+    "module": "nix_swh_lv2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swh_lv2"
+  },
   "swh-plugins": {
     "aliases": [
       "ladspaPlugins"
@@ -169726,7 +169810,10 @@
     "variable": "nix_swhid_core"
   },
   "swi-prolog": {
-    "attr": "dependency:/nix/store/kjq3nikwwhlccdhzwc1195vvjs8w90xq-swi-prolog-10.0.2.drv",
+    "aliases": [
+      "swi-prolog-gui"
+    ],
+    "attr": "swi-prolog",
     "module": "nix_swi_prolog",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_swi_prolog"
@@ -169774,6 +169861,9 @@
     "variable": "nix_swift_corelibs_libdispatch"
   },
   "swift-corelibs-libdispatch-swift-overlay": {
+    "aliases": [
+      "swift-corelibs-libdispatch"
+    ],
     "attr": "dependency:/nix/store/925h0x82ap554fwpvvijf4jpr9sv1psw-swift-corelibs-libdispatch-swift-overlay-6.4.2.drv",
     "module": "nix_swift_corelibs_libdispatch_swift_overlay",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -169790,6 +169880,12 @@
     "module": "nix_swift_driver",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_swift_driver"
+  },
+  "swift-format": {
+    "attr": "swift-format",
+    "module": "nix_swift_format",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swift_format"
   },
   "swift-foundation": {
     "attr": "dependency:/nix/store/s9f4ynqnrwjbpr7v5421lvsgy04drmc2-swift-foundation-6.4.2.drv",
@@ -169838,6 +169934,18 @@
     "module": "nix_swift_tools_support_core",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_swift_tools_support_core"
+  },
+  "swiften": {
+    "attr": "swiften",
+    "module": "nix_swiften",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swiften"
+  },
+  "swiftformat": {
+    "attr": "swiftformat",
+    "module": "nix_swiftformat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swiftformat"
   },
   "swiftpm": {
     "attr": "dependency:/nix/store/h1006l988b2lr85rlfmxrypax6mqh8yn-swiftpm-6.4.2.drv",

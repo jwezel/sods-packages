@@ -1021,6 +1021,7 @@ from sods_packages.imported.nix_FsConfig import nix_FsConfig
 from sods_packages.imported.nix_FsToolkit_ErrorHandling import nix_FsToolkit_ErrorHandling
 from sods_packages.imported.nix_FsToolkit_ErrorHandling_4_15_2 import nix_FsToolkit_ErrorHandling_4_15_2
 from sods_packages.imported.nix_FsToolkit_ErrorHandling_TaskResult import nix_FsToolkit_ErrorHandling_TaskResult
+from sods_packages.imported.nix_FurnitureLibraryEditor import nix_FurnitureLibraryEditor
 from sods_packages.imported.nix_Future import nix_Future
 from sods_packages.imported.nix_Future_AsyncAwait import nix_Future_AsyncAwait
 from sods_packages.imported.nix_FuzzySharp import nix_FuzzySharp
@@ -4550,6 +4551,7 @@ from sods_packages.imported.nix_TextMateSharp_Grammars import nix_TextMateSharp_
 from sods_packages.imported.nix_TextMateSharp_Grammars_1_0_70 import nix_TextMateSharp_Grammars_1_0_70
 from sods_packages.imported.nix_TextMateSharp_Grammars_2_0_3 import nix_TextMateSharp_Grammars_2_0_3
 from sods_packages.imported.nix_TextMateSharp_Grammars_2_0_4 import nix_TextMateSharp_Grammars_2_0_4
+from sods_packages.imported.nix_TexturesLibraryEditor import nix_TexturesLibraryEditor
 from sods_packages.imported.nix_ThisAssembly_AssemblyInfo import nix_ThisAssembly_AssemblyInfo
 from sods_packages.imported.nix_ThisAssembly_Constants import nix_ThisAssembly_Constants
 from sods_packages.imported.nix_ThisAssembly_Project import nix_ThisAssembly_Project
@@ -21861,6 +21863,7 @@ from sods_packages.imported.nix_p4est import nix_p4est
 from sods_packages.imported.nix_p4est_sc import nix_p4est_sc
 from sods_packages.imported.nix_p4v import nix_p4v
 from sods_packages.imported.nix_p7zip import nix_p7zip
+from sods_packages.imported.nix_p7zip_17_06 import nix_p7zip_17_06
 from sods_packages.imported.nix_p8_platform import nix_p8_platform
 from sods_packages.imported.nix_p910nd import nix_p910nd
 from sods_packages.imported.nix_pHash import nix_pHash
@@ -23990,6 +23993,7 @@ from sods_packages.imported.nix_python_sbom import nix_python_sbom
 from sods_packages.imported.nix_python_slugify import nix_python_slugify
 from sods_packages.imported.nix_python_socketio import nix_python_socketio
 from sods_packages.imported.nix_python_socks import nix_python_socks
+from sods_packages.imported.nix_python_swiftclient import nix_python_swiftclient
 from sods_packages.imported.nix_python_ulid import nix_python_ulid
 from sods_packages.imported.nix_python_wayland_extra import nix_python_wayland_extra
 from sods_packages.imported.nix_python_xlib import nix_python_xlib
@@ -27653,6 +27657,16 @@ from sods_packages.imported.nix_swaytreesave import nix_swaytreesave
 from sods_packages.imported.nix_swayws import nix_swayws
 from sods_packages.imported.nix_swaywsr import nix_swaywsr
 from sods_packages.imported.nix_swc import nix_swc
+from sods_packages.imported.nix_sweet import nix_sweet
+from sods_packages.imported.nix_sweet_folders import nix_sweet_folders
+from sods_packages.imported.nix_sweet_nova import nix_sweet_nova
+from sods_packages.imported.nix_sweethome3d import nix_sweethome3d
+from sods_packages.imported.nix_swego import nix_swego
+from sods_packages.imported.nix_swell_foop import nix_swell_foop
+from sods_packages.imported.nix_swfmill import nix_swfmill
+from sods_packages.imported.nix_swftools import nix_swftools
+from sods_packages.imported.nix_swgp_go import nix_swgp_go
+from sods_packages.imported.nix_swh_lv2 import nix_swh_lv2
 from sods_packages.imported.nix_swh_plugins import nix_swh_plugins
 from sods_packages.imported.nix_swhid_core import nix_swhid_core
 from sods_packages.imported.nix_swi_prolog import nix_swi_prolog
@@ -27666,6 +27680,7 @@ from sods_packages.imported.nix_swift_corelibs_libdispatch import nix_swift_core
 from sods_packages.imported.nix_swift_corelibs_libdispatch_swift_overlay import nix_swift_corelibs_libdispatch_swift_overlay
 from sods_packages.imported.nix_swift_crypto import nix_swift_crypto
 from sods_packages.imported.nix_swift_driver import nix_swift_driver
+from sods_packages.imported.nix_swift_format import nix_swift_format
 from sods_packages.imported.nix_swift_foundation import nix_swift_foundation
 from sods_packages.imported.nix_swift_foundation_icu import nix_swift_foundation_icu
 from sods_packages.imported.nix_swift_llbuild import nix_swift_llbuild
@@ -27674,6 +27689,8 @@ from sods_packages.imported.nix_swift_syntax import nix_swift_syntax
 from sods_packages.imported.nix_swift_system import nix_swift_system
 from sods_packages.imported.nix_swift_tools_protocols import nix_swift_tools_protocols
 from sods_packages.imported.nix_swift_tools_support_core import nix_swift_tools_support_core
+from sods_packages.imported.nix_swiften import nix_swiften
+from sods_packages.imported.nix_swiftformat import nix_swiftformat
 from sods_packages.imported.nix_swiftpm import nix_swiftpm
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_swig_3_0_9_forth import nix_swig_3_0_9_forth
@@ -29711,6 +29728,7 @@ PACKAGES: Map[str, Package] = Map([
   ('FsToolkit.ErrorHandling', nix_FsToolkit_ErrorHandling),
   ('FsToolkit.ErrorHandling-4.15.2', nix_FsToolkit_ErrorHandling_4_15_2),
   ('FsToolkit.ErrorHandling.TaskResult', nix_FsToolkit_ErrorHandling_TaskResult),
+  ('FurnitureLibraryEditor', nix_FurnitureLibraryEditor),
   ('Future', nix_Future),
   ('Future-AsyncAwait', nix_Future_AsyncAwait),
   ('FuzzySharp', nix_FuzzySharp),
@@ -33240,6 +33258,7 @@ PACKAGES: Map[str, Package] = Map([
   ('TextMateSharp.Grammars-1.0.70', nix_TextMateSharp_Grammars_1_0_70),
   ('TextMateSharp.Grammars-2.0.3', nix_TextMateSharp_Grammars_2_0_3),
   ('TextMateSharp.Grammars-2.0.4', nix_TextMateSharp_Grammars_2_0_4),
+  ('TexturesLibraryEditor', nix_TexturesLibraryEditor),
   ('ThisAssembly.AssemblyInfo', nix_ThisAssembly_AssemblyInfo),
   ('ThisAssembly.Constants', nix_ThisAssembly_Constants),
   ('ThisAssembly.Project', nix_ThisAssembly_Project),
@@ -50551,6 +50570,7 @@ PACKAGES: Map[str, Package] = Map([
   ('p4est-sc', nix_p4est_sc),
   ('p4v', nix_p4v),
   ('p7zip', nix_p7zip),
+  ('p7zip-17.06', nix_p7zip_17_06),
   ('p8-platform', nix_p8_platform),
   ('p910nd', nix_p910nd),
   ('pHash', nix_pHash),
@@ -52680,6 +52700,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-slugify', nix_python_slugify),
   ('python-socketio', nix_python_socketio),
   ('python-socks', nix_python_socks),
+  ('python-swiftclient', nix_python_swiftclient),
   ('python-ulid', nix_python_ulid),
   ('python-wayland-extra', nix_python_wayland_extra),
   ('python-xlib', nix_python_xlib),
@@ -56343,6 +56364,16 @@ PACKAGES: Map[str, Package] = Map([
   ('swayws', nix_swayws),
   ('swaywsr', nix_swaywsr),
   ('swc', nix_swc),
+  ('sweet', nix_sweet),
+  ('sweet-folders', nix_sweet_folders),
+  ('sweet-nova', nix_sweet_nova),
+  ('sweethome3d', nix_sweethome3d),
+  ('swego', nix_swego),
+  ('swell-foop', nix_swell_foop),
+  ('swfmill', nix_swfmill),
+  ('swftools', nix_swftools),
+  ('swgp-go', nix_swgp_go),
+  ('swh-lv2', nix_swh_lv2),
   ('swh-plugins', nix_swh_plugins),
   ('swhid_core', nix_swhid_core),
   ('swi-prolog', nix_swi_prolog),
@@ -56356,6 +56387,7 @@ PACKAGES: Map[str, Package] = Map([
   ('swift-corelibs-libdispatch-swift-overlay', nix_swift_corelibs_libdispatch_swift_overlay),
   ('swift-crypto', nix_swift_crypto),
   ('swift-driver', nix_swift_driver),
+  ('swift-format', nix_swift_format),
   ('swift-foundation', nix_swift_foundation),
   ('swift-foundation-icu', nix_swift_foundation_icu),
   ('swift-llbuild', nix_swift_llbuild),
@@ -56364,6 +56396,8 @@ PACKAGES: Map[str, Package] = Map([
   ('swift-system', nix_swift_system),
   ('swift-tools-protocols', nix_swift_tools_protocols),
   ('swift-tools-support-core', nix_swift_tools_support_core),
+  ('swiften', nix_swiften),
+  ('swiftformat', nix_swiftformat),
   ('swiftpm', nix_swiftpm),
   ('swig', nix_swig),
   ('swig-3.0.9-forth', nix_swig_3_0_9_forth),

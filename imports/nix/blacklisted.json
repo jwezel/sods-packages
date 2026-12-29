@@ -1832,5 +1832,32 @@
       }
     },
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "swift-quit": {
+    "attr": "swift-quit",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "swiftbar": {
+    "attr": "swiftbar",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "swiftdefaultapps": {
+    "attr": "swiftdefaultapps",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
   }
 }

@@ -23,6 +23,49 @@ from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_distlib import nix_distlib
 from sods_packages.imported.nix_liburing import nix_liburing
+from sods_packages.imported.nix_sphinxcontrib_applehelp import nix_sphinxcontrib_applehelp
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_pystemmer import nix_pystemmer
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_sphinxcontrib_websupport import nix_sphinxcontrib_websupport
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_imagesize import nix_imagesize
+from sods_packages.imported.nix_sphinxcontrib_jsmath import nix_sphinxcontrib_jsmath
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_sphinx import nix_sphinx
+from sods_packages.imported.nix_sphinxcontrib_serializinghtml import nix_sphinxcontrib_serializinghtml
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_sphinxcontrib_jquery import nix_sphinxcontrib_jquery
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_sphinxcontrib_htmlhelp import nix_sphinxcontrib_htmlhelp
+from sods_packages.imported.nix_sphinxcontrib_devhelp import nix_sphinxcontrib_devhelp
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_alabaster import nix_alabaster
+from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_sphinxcontrib_qthelp import nix_sphinxcontrib_qthelp
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_qemu_utils = package(
   name='qemu-utils',
@@ -54,6 +97,49 @@ nix_qemu_utils = package(
     nix_python3,
     nix_distlib,
     nix_liburing,
+    nix_sphinxcontrib_applehelp,
+    nix_packaging,
+    nix_krb5,
+    nix_pystemmer,
+    nix_idna,
+    nix_sphinxcontrib_websupport,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_charset_normalizer,
+    nix_publicsuffix_list,
+    nix_snowballstemmer,
+    nix_pygments,
+    nix_brotli,
+    nix_gettext,
+    nix_imagesize,
+    nix_sphinxcontrib_jsmath,
+    nix_nss_cacert,
+    nix_sphinx,
+    nix_sphinxcontrib_serializinghtml,
+    nix_libssh2,
+    nix_sphinxcontrib_jquery,
+    nix_gmp_with_cxx,
+    nix_libpsl,
+    nix_markupsafe,
+    nix_sphinxcontrib_htmlhelp,
+    nix_sphinxcontrib_devhelp,
+    nix_nettle,
+    nix_jinja2,
+    nix_urllib3,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_roman_numerals,
+    nix_openssl,
+    nix_alabaster,
+    nix_docutils,
+    nix_babel,
+    nix_meson,
+    nix_sphinxcontrib_qthelp,
+    nix_requests,
+    nix_nghttp3,
+    nix_ninja,
+    nix_libffi,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Generic and open source machine emulator and virtualizer',

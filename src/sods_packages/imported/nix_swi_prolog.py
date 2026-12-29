@@ -17,6 +17,27 @@ from sods_packages.imported.nix_unixodbc import nix_unixodbc
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libedit import nix_libedit
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libxpm import nix_libxpm
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
 
 nix_swi_prolog = package(
   name='swi-prolog',
@@ -46,6 +67,27 @@ nix_swi_prolog = package(
     nix_openssl,
     nix_libedit,
     nix_python3,
+    nix_attr,
+    nix_cmake,
+    nix_acl,
+    nix_ninja,
+    nix_expat,
+    nix_libice,
+    nix_libsm,
+    nix_brotli,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_libxt,
+    nix_libxpm,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_xorgproto,
+    nix_libpng_apng,
+    nix_libjpeg_turbo,
+    nix_libxinerama,
   ),
   impure_host_toolchain=True,
   synopsis='Prolog compiler and interpreter',

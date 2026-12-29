@@ -1,0 +1,122 @@
+{
+  "attr": "swift",
+  "error": "swift: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "swift",
+    "availableOnHost": true,
+    "buildSystem": "pyproject",
+    "dependencyGraph": {
+      "/nix/store/vbxh949yp4bqfq7za5945p5nqjlkhl6y-swift-6.4.2.drv": {
+        "attr": "swift",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Swift Programming Language",
+        "doCheck": false,
+        "drvPath": "/nix/store/vbxh949yp4bqfq7za5945p5nqjlkhl6y-swift-6.4.2.drv",
+        "homepage": "https://github.com/swiftlang/swift",
+        "license": "Apache-2.0",
+        "name": "swift-6.4.2",
+        "outputs": [
+          "out",
+          "doc",
+          "man"
+        ],
+        "packageKind": "hook",
+        "platforms": [
+          "aarch64-darwin",
+          "x86_64-linux",
+          "aarch64-linux",
+          "arc-linux",
+          "armv5tel-linux",
+          "armv6l-linux",
+          "armv7a-linux",
+          "armv7l-linux",
+          "i686-linux",
+          "loongarch64-linux",
+          "m68k-linux",
+          "sh4-linux",
+          "microblaze-linux",
+          "microblazeel-linux",
+          "mips-linux",
+          "mips64-linux",
+          "mips64el-linux",
+          "mipsel-linux",
+          "powerpc-linux",
+          "powerpc64-linux",
+          "powerpc64le-linux",
+          "riscv32-linux",
+          "riscv64-linux",
+          "s390-linux",
+          "s390x-linux"
+        ],
+        "pname": "swift",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "6.4.2"
+      }
+    },
+    "description": "Swift Programming Language",
+    "doCheck": false,
+    "drvPath": "/nix/store/vbxh949yp4bqfq7za5945p5nqjlkhl6y-swift-6.4.2.drv",
+    "homepage": "https://github.com/swiftlang/swift",
+    "license": "Apache-2.0",
+    "name": "python3.14-swift-2.38.3",
+    "outputs": [
+      "out",
+      "doc",
+      "man"
+    ],
+    "packageKind": "hook",
+    "platforms": [
+      "aarch64-darwin",
+      "x86_64-linux",
+      "aarch64-linux",
+      "arc-linux",
+      "armv5tel-linux",
+      "armv6l-linux",
+      "armv7a-linux",
+      "armv7l-linux",
+      "i686-linux",
+      "loongarch64-linux",
+      "m68k-linux",
+      "sh4-linux",
+      "microblaze-linux",
+      "microblazeel-linux",
+      "mips-linux",
+      "mips64-linux",
+      "mips64el-linux",
+      "mipsel-linux",
+      "powerpc-linux",
+      "powerpc64-linux",
+      "powerpc64le-linux",
+      "riscv32-linux",
+      "riscv64-linux",
+      "s390-linux",
+      "s390x-linux"
+    ],
+    "pname": "swift",
+    "source": {
+      "name": "source",
+      "outputHashAlgo": null,
+      "outputHashMode": "recursive",
+      "resolvedUrls": [
+        "https://github.com/openstack/swift/archive/refs/tags/2.38.3.tar.gz",
+        "https://github.com/openstack/swift/archive/refs/tags/2.38.3.tar.gz"
+      ],
+      "rev": "refs/tags/2.38.3",
+      "sha256": "sha256-EzG3P6If2Rjj6ufEbOQFKe8LOterWef+C1xRJEwM4tg=",
+      "submodules": false,
+      "url": "https://github.com/openstack/swift/archive/refs/tags/2.38.3.tar.gz",
+      "urls": [
+        "https://github.com/openstack/swift/archive/refs/tags/2.38.3.tar.gz"
+      ]
+    },
+    "sourceReason": null,
+    "sourceRoot": "",
+    "version": "2.38.3"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

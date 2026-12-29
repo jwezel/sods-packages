@@ -4,6 +4,8 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_swift_corelibs_libdispatch_swift_overlay = package(
   name='swift-corelibs-libdispatch-swift-overlay',
@@ -17,6 +19,10 @@ nix_swift_corelibs_libdispatch_swift_overlay = package(
   ),
   build_system=cmake_build_system,
   outputs=('out', 'dev', 'man'),
+  inputs=(
+    nix_cmake,
+    nix_ninja,
+  ),
   impure_host_toolchain=True,
   synopsis='Grand Central Dispatch',
   home_page='https://github.com/swiftlang/swift-corelibs-libdispatch',
