@@ -4079,6 +4079,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_DiscordRichPresence_1_5_0_51"
   },
+  "DiscordRichPresence-1.6.1.70": {
+    "attr": "dependency:/nix/store/ivxrfcrnx78z06c8xv3j6s3cq9kmvsgl-DiscordRichPresence-1.6.1.70.drv",
+    "module": "nix_DiscordRichPresence_1_6_1_70",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_DiscordRichPresence_1_6_1_70"
+  },
   "Dist-Build": {
     "attr": "dependency:/nix/store/gcsdbcacpihlkd4q7yw65cfnxg1xhf8h-perl5.42.3-Dist-Build-0.028.drv",
     "module": "nix_Dist_Build",
@@ -5590,6 +5596,24 @@
     "module": "nix_Glob_1_1_9",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Glob_1_1_9"
+  },
+  "Godot.SourceGenerators": {
+    "attr": "dependency:/nix/store/ymqs83adfc53j7a8b0v00imqpgrzhibr-Godot.SourceGenerators-4.7.2.drv",
+    "module": "nix_Godot_SourceGenerators",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Godot_SourceGenerators"
+  },
+  "GodotSharp": {
+    "attr": "dependency:/nix/store/vr2fflc372d1ifpzxx5hgnqp69jiymrn-GodotSharp-4.7.2.drv",
+    "module": "nix_GodotSharp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_GodotSharp"
+  },
+  "GodotSharpEditor": {
+    "attr": "dependency:/nix/store/9vhavq59g8ys7cy10vz10038kzkd57wv-GodotSharpEditor-4.7.2.drv",
+    "module": "nix_GodotSharpEditor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_GodotSharpEditor"
   },
   "Google.Api.CommonProtos": {
     "attr": "dependency:/nix/store/knbi8czwljwg40z8588ganww8vcmndvx-Google.Api.CommonProtos-2.17.0.drv",
@@ -16838,6 +16862,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Rex"
   },
+  "RhodiumLibre": {
+    "attr": "rhodium-libre",
+    "module": "nix_RhodiumLibre",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_RhodiumLibre"
+  },
   "RichardSzalay.MockHttp": {
     "attr": "dependency:/nix/store/0ihqr5js4walky2scikmsfh3idjj22dg-RichardSzalay.MockHttp-7.0.0.drv",
     "module": "nix_RichardSzalay_MockHttp",
@@ -17132,6 +17162,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SQLitePCLRaw_core_2_1_13"
   },
+  "SQLitePCLRaw.core-2.1.2": {
+    "attr": "dependency:/nix/store/4glbyjjc7shwbw40j9jj3qbgngpqmqhw-SQLitePCLRaw.core-2.1.2.drv",
+    "module": "nix_SQLitePCLRaw_core_2_1_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SQLitePCLRaw_core_2_1_2"
+  },
   "SQLitePCLRaw.core-2.1.6": {
     "attr": "dependency:/nix/store/9gihlz88z6dyqxpcdn455gjfn0rkq6h2-SQLitePCLRaw.core-2.1.6.drv",
     "module": "nix_SQLitePCLRaw_core_2_1_6",
@@ -17162,6 +17198,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SQLitePCLRaw_lib_e_sqlite3_2_1_13"
   },
+  "SQLitePCLRaw.lib.e_sqlite3-2.1.2": {
+    "attr": "dependency:/nix/store/iky6i2kvjd0lim9s5cc116j4rlcn4jhk-SQLitePCLRaw.lib.e_sqlite3-2.1.2.drv",
+    "module": "nix_SQLitePCLRaw_lib_e_sqlite3_2_1_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SQLitePCLRaw_lib_e_sqlite3_2_1_2"
+  },
   "SQLitePCLRaw.lib.e_sqlite3-2.1.6": {
     "attr": "dependency:/nix/store/rc2vh82yf4l78s295k03cvxs6gms2dzw-SQLitePCLRaw.lib.e_sqlite3-2.1.6.drv",
     "module": "nix_SQLitePCLRaw_lib_e_sqlite3_2_1_6",
@@ -17185,6 +17227,12 @@
     "module": "nix_SQLitePCLRaw_provider_e_sqlite3_2_1_13",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SQLitePCLRaw_provider_e_sqlite3_2_1_13"
+  },
+  "SQLitePCLRaw.provider.e_sqlite3-2.1.2": {
+    "attr": "dependency:/nix/store/ypnqfaybdmnqbi0kfxrarxyhq5k0kg4m-SQLitePCLRaw.provider.e_sqlite3-2.1.2.drv",
+    "module": "nix_SQLitePCLRaw_provider_e_sqlite3_2_1_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SQLitePCLRaw_provider_e_sqlite3_2_1_2"
   },
   "SQLitePCLRaw.provider.e_sqlite3-2.1.6": {
     "attr": "dependency:/nix/store/ddk1slh1illlzf742r2ykyal5aln272w-SQLitePCLRaw.provider.e_sqlite3-2.1.6.drv",
@@ -22652,6 +22700,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Tomlyn_0_19_0"
   },
+  "Tomlyn-0.20.0": {
+    "attr": "dependency:/nix/store/d9bsnw73h7k0vhhly167b29wriw9hm3g-Tomlyn-0.20.0.drv",
+    "module": "nix_Tomlyn_0_20_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Tomlyn_0_20_0"
+  },
   "Try-Tiny": {
     "attr": "dependency:/nix/store/fmaii91qawag76vv0f9lbbb7k57bi86l-perl5.42.3-Try-Tiny-0.31.drv",
     "module": "nix_Try_Tiny",
@@ -22777,6 +22831,12 @@
     "module": "nix_UnshieldSharp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_UnshieldSharp"
+  },
+  "Updatum": {
+    "attr": "dependency:/nix/store/z2my808f5mznzbwdrm0qw4wm845mp1yg-Updatum-1.3.2.drv",
+    "module": "nix_Updatum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Updatum"
   },
   "User-Identity": {
     "attr": "dependency:/nix/store/rfsgbhlb1asvcm001rgqv7iy7iw3n51h-perl5.42.3-User-Identity-1.02.drv",
@@ -146535,23 +146595,77 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rgx"
   },
+  "rgxg": {
+    "attr": "rgxg",
+    "module": "nix_rgxg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rgxg"
+  },
+  "rhack": {
+    "attr": "rhack",
+    "module": "nix_rhack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rhack"
+  },
+  "rhai-doc": {
+    "attr": "rhai-doc",
+    "module": "nix_rhai_doc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rhai_doc"
+  },
   "rhash": {
-    "attr": "dependency:/nix/store/afz5kk2m29x6k5nq7d952k2ijz100l8y-rhash-1.4.6.drv",
+    "attr": "rhash",
     "module": "nix_rhash",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rhash"
   },
+  "rhine": {
+    "attr": "rhine",
+    "module": "nix_rhine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rhine"
+  },
   "rhino": {
-    "attr": "dependency:/nix/store/hkl296aa7f9apybbgsp9fhf4rcnhy65i-rhino-1.8.0.drv",
+    "attr": "rhino",
     "module": "nix_rhino",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rhino"
   },
+  "rhoas": {
+    "attr": "rhoas",
+    "module": "nix_rhoas",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rhoas"
+  },
   "rhttp": {
-    "attr": "rHttp",
+    "attr": "rhttp",
     "module": "nix_rhttp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rhttp"
+  },
+  "rhuffle": {
+    "attr": "rhuffle",
+    "module": "nix_rhuffle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rhuffle"
+  },
+  "rhvoice": {
+    "attr": "rhvoice",
+    "module": "nix_rhvoice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rhvoice"
+  },
+  "rhythia": {
+    "attr": "rhythia",
+    "module": "nix_rhythia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rhythia"
+  },
+  "rhythmbox": {
+    "attr": "rhythmbox",
+    "module": "nix_rhythmbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rhythmbox"
   },
   "rich": {
     "attr": "dependency:/nix/store/151pkzwh3x0p4g5fcb01zpbsmi431nvs-python3.14-rich-15.0.0.drv",
@@ -146564,6 +146678,12 @@
     "module": "nix_rich_argparse",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rich_argparse"
+  },
+  "rich-cli": {
+    "attr": "rich-cli",
+    "module": "nix_rich_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rich_cli"
   },
   "rich-click": {
     "attr": "dependency:/nix/store/qms41hs57gd06dlcrjppa51m9ppmh9y7-python3.14-rich-click-1.9.9.drv",
@@ -146583,11 +146703,68 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rich_toolkit"
   },
+  "richgo": {
+    "attr": "richgo",
+    "module": "nix_richgo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_richgo"
+  },
+  "ricochet-refresh": {
+    "attr": "ricochet-refresh",
+    "module": "nix_ricochet_refresh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ricochet_refresh"
+  },
+  "ricty": {
+    "attr": "ricty",
+    "module": "nix_ricty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ricty"
+  },
+  "rictydiminished-with-firacode": {
+    "attr": "rictydiminished-with-firacode",
+    "module": "nix_rictydiminished_with_firacode",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rictydiminished_with_firacode"
+  },
+  "ride": {
+    "attr": "ride",
+    "module": "nix_ride",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ride"
+  },
+  "rider": {
+    "attr": "rider",
+    "module": "nix_rider",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rider"
+  },
+  "riemann": {
+    "attr": "riemann",
+    "module": "nix_riemann",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_riemann"
+  },
   "riemann-c-client": {
+    "aliases": [
+      "riemann_c_client"
+    ],
     "attr": "dependency:/nix/store/0b329m3hq4d79552m9lvlqxsd41s552f-riemann-c-client-2.2.2.drv",
     "module": "nix_riemann_c_client",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_riemann_c_client"
+  },
+  "riemann-dash": {
+    "attr": "riemann-dash",
+    "module": "nix_riemann_dash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_riemann_dash"
+  },
+  "riemann-tools": {
+    "attr": "riemann-tools",
+    "module": "nix_riemann_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_riemann_tools"
   },
   "rinutils": {
     "attr": "dependency:/nix/store/98wqcld93z78qk5w8zpxyz7xkcrnhx7v-rinutils-0.10.3.drv",
@@ -146612,6 +146789,18 @@
     "module": "nix_riprova",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_riprova"
+  },
+  "river": {
+    "attr": "dependency:/nix/store/zav7rxwq928s0p40ni8mrpjixq8ia7jn-river-0.5.2.drv",
+    "module": "nix_river",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_river"
+  },
+  "river-channel": {
+    "attr": "dependency:/nix/store/1pdvda40xgciqs8qfhlf6yp06aq9p3i6-river-channel-0.5.2.drv",
+    "module": "nix_river_channel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_river_channel"
   },
   "rivet": {
     "attr": "dependency:/nix/store/7q7dbkc01w9ab4v0759a4y52ih0dl528-rivet-4.1.3.drv",

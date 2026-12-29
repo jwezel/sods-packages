@@ -683,6 +683,7 @@ from sods_packages.imported.nix_DiscUtils_Udf import nix_DiscUtils_Udf
 from sods_packages.imported.nix_DiscordRichPresence import nix_DiscordRichPresence
 from sods_packages.imported.nix_DiscordRichPresence_1_3_0_28 import nix_DiscordRichPresence_1_3_0_28
 from sods_packages.imported.nix_DiscordRichPresence_1_5_0_51 import nix_DiscordRichPresence_1_5_0_51
+from sods_packages.imported.nix_DiscordRichPresence_1_6_1_70 import nix_DiscordRichPresence_1_6_1_70
 from sods_packages.imported.nix_Dist_Build import nix_Dist_Build
 from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
 from sods_packages.imported.nix_DnsClient import nix_DnsClient
@@ -935,6 +936,9 @@ from sods_packages.imported.nix_Glib_Object_Introspection import nix_Glib_Object
 from sods_packages.imported.nix_GlmSharp_netstandard import nix_GlmSharp_netstandard
 from sods_packages.imported.nix_Glob import nix_Glob
 from sods_packages.imported.nix_Glob_1_1_9 import nix_Glob_1_1_9
+from sods_packages.imported.nix_Godot_SourceGenerators import nix_Godot_SourceGenerators
+from sods_packages.imported.nix_GodotSharp import nix_GodotSharp
+from sods_packages.imported.nix_GodotSharpEditor import nix_GodotSharpEditor
 from sods_packages.imported.nix_Google_Api_CommonProtos import nix_Google_Api_CommonProtos
 from sods_packages.imported.nix_Google_Api_Gax import nix_Google_Api_Gax
 from sods_packages.imported.nix_Google_Api_Gax_Grpc import nix_Google_Api_Gax_Grpc
@@ -2806,6 +2810,7 @@ from sods_packages.imported.nix_RestSharp import nix_RestSharp
 from sods_packages.imported.nix_RestSharp_Serializers_SystemTextJson import nix_RestSharp_Serializers_SystemTextJson
 from sods_packages.imported.nix_ReusableTasks import nix_ReusableTasks
 from sods_packages.imported.nix_Rex import nix_Rex
+from sods_packages.imported.nix_RhodiumLibre import nix_RhodiumLibre
 from sods_packages.imported.nix_RichardSzalay_MockHttp import nix_RichardSzalay_MockHttp
 from sods_packages.imported.nix_Riok_Mapperly import nix_Riok_Mapperly
 from sods_packages.imported.nix_Role_Hooks import nix_Role_Hooks
@@ -2855,15 +2860,18 @@ from sods_packages.imported.nix_SQLitePCLRaw_config_e_sqlite3 import nix_SQLiteP
 from sods_packages.imported.nix_SQLitePCLRaw_core import nix_SQLitePCLRaw_core
 from sods_packages.imported.nix_SQLitePCLRaw_core_2_1_11 import nix_SQLitePCLRaw_core_2_1_11
 from sods_packages.imported.nix_SQLitePCLRaw_core_2_1_13 import nix_SQLitePCLRaw_core_2_1_13
+from sods_packages.imported.nix_SQLitePCLRaw_core_2_1_2 import nix_SQLitePCLRaw_core_2_1_2
 from sods_packages.imported.nix_SQLitePCLRaw_core_2_1_6 import nix_SQLitePCLRaw_core_2_1_6
 from sods_packages.imported.nix_SQLitePCLRaw_core_3_0_5 import nix_SQLitePCLRaw_core_3_0_5
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlcipher import nix_SQLitePCLRaw_lib_e_sqlcipher
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3 import nix_SQLitePCLRaw_lib_e_sqlite3
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3_2_1_13 import nix_SQLitePCLRaw_lib_e_sqlite3_2_1_13
+from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3_2_1_2 import nix_SQLitePCLRaw_lib_e_sqlite3_2_1_2
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3_2_1_6 import nix_SQLitePCLRaw_lib_e_sqlite3_2_1_6
 from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlcipher import nix_SQLitePCLRaw_provider_e_sqlcipher
 from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3 import nix_SQLitePCLRaw_provider_e_sqlite3
 from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3_2_1_13 import nix_SQLitePCLRaw_provider_e_sqlite3_2_1_13
+from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3_2_1_2 import nix_SQLitePCLRaw_provider_e_sqlite3_2_1_2
 from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3_2_1_6 import nix_SQLitePCLRaw_provider_e_sqlite3_2_1_6
 from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3_3_0_5 import nix_SQLitePCLRaw_provider_e_sqlite3_3_0_5
 from sods_packages.imported.nix_SSH_NET import nix_SSH_NET
@@ -3775,6 +3783,7 @@ from sods_packages.imported.nix_Tmds_DBus_Protocol_0_94_1 import nix_Tmds_DBus_P
 from sods_packages.imported.nix_Tmds_DBus_Protocol_0_94_2 import nix_Tmds_DBus_Protocol_0_94_2
 from sods_packages.imported.nix_Tomlyn import nix_Tomlyn
 from sods_packages.imported.nix_Tomlyn_0_19_0 import nix_Tomlyn_0_19_0
+from sods_packages.imported.nix_Tomlyn_0_20_0 import nix_Tomlyn_0_20_0
 from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 from sods_packages.imported.nix_Type_Tiny import nix_Type_Tiny
 from sods_packages.imported.nix_TypeShape import nix_TypeShape
@@ -3796,6 +3805,7 @@ from sods_packages.imported.nix_Unique import nix_Unique
 from sods_packages.imported.nix_UnitsNet import nix_UnitsNet
 from sods_packages.imported.nix_Unosquare_Swan_Lite import nix_Unosquare_Swan_Lite
 from sods_packages.imported.nix_UnshieldSharp import nix_UnshieldSharp
+from sods_packages.imported.nix_Updatum import nix_Updatum
 from sods_packages.imported.nix_User_Identity import nix_User_Identity
 from sods_packages.imported.nix_Validation import nix_Validation
 from sods_packages.imported.nix_ValveKeyValue import nix_ValveKeyValue
@@ -23864,19 +23874,40 @@ from sods_packages.imported.nix_rgl import nix_rgl
 from sods_packages.imported.nix_rgp import nix_rgp
 from sods_packages.imported.nix_rgrc import nix_rgrc
 from sods_packages.imported.nix_rgx import nix_rgx
+from sods_packages.imported.nix_rgxg import nix_rgxg
+from sods_packages.imported.nix_rhack import nix_rhack
+from sods_packages.imported.nix_rhai_doc import nix_rhai_doc
 from sods_packages.imported.nix_rhash import nix_rhash
+from sods_packages.imported.nix_rhine import nix_rhine
 from sods_packages.imported.nix_rhino import nix_rhino
+from sods_packages.imported.nix_rhoas import nix_rhoas
 from sods_packages.imported.nix_rhttp import nix_rhttp
+from sods_packages.imported.nix_rhuffle import nix_rhuffle
+from sods_packages.imported.nix_rhvoice import nix_rhvoice
+from sods_packages.imported.nix_rhythia import nix_rhythia
+from sods_packages.imported.nix_rhythmbox import nix_rhythmbox
 from sods_packages.imported.nix_rich import nix_rich
 from sods_packages.imported.nix_rich_argparse import nix_rich_argparse
+from sods_packages.imported.nix_rich_cli import nix_rich_cli
 from sods_packages.imported.nix_rich_click import nix_rich_click
 from sods_packages.imported.nix_rich_rst import nix_rich_rst
 from sods_packages.imported.nix_rich_toolkit import nix_rich_toolkit
+from sods_packages.imported.nix_richgo import nix_richgo
+from sods_packages.imported.nix_ricochet_refresh import nix_ricochet_refresh
+from sods_packages.imported.nix_ricty import nix_ricty
+from sods_packages.imported.nix_rictydiminished_with_firacode import nix_rictydiminished_with_firacode
+from sods_packages.imported.nix_ride import nix_ride
+from sods_packages.imported.nix_rider import nix_rider
+from sods_packages.imported.nix_riemann import nix_riemann
 from sods_packages.imported.nix_riemann_c_client import nix_riemann_c_client
+from sods_packages.imported.nix_riemann_dash import nix_riemann_dash
+from sods_packages.imported.nix_riemann_tools import nix_riemann_tools
 from sods_packages.imported.nix_rinutils import nix_rinutils
 from sods_packages.imported.nix_rio import nix_rio
 from sods_packages.imported.nix_ripgrep import nix_ripgrep
 from sods_packages.imported.nix_riprova import nix_riprova
+from sods_packages.imported.nix_river import nix_river
+from sods_packages.imported.nix_river_channel import nix_river_channel
 from sods_packages.imported.nix_rivet import nix_rivet
 from sods_packages.imported.nix_rix0rrr_BeaconLib import nix_rix0rrr_BeaconLib
 from sods_packages.imported.nix_rizin import nix_rizin
@@ -26189,6 +26220,7 @@ PACKAGES: Map[str, Package] = Map([
   ('DiscordRichPresence', nix_DiscordRichPresence),
   ('DiscordRichPresence-1.3.0.28', nix_DiscordRichPresence_1_3_0_28),
   ('DiscordRichPresence-1.5.0.51', nix_DiscordRichPresence_1_5_0_51),
+  ('DiscordRichPresence-1.6.1.70', nix_DiscordRichPresence_1_6_1_70),
   ('Dist-Build', nix_Dist_Build),
   ('Dist-CheckConflicts', nix_Dist_CheckConflicts),
   ('DnsClient', nix_DnsClient),
@@ -26441,6 +26473,9 @@ PACKAGES: Map[str, Package] = Map([
   ('GlmSharp-netstandard', nix_GlmSharp_netstandard),
   ('Glob', nix_Glob),
   ('Glob-1.1.9', nix_Glob_1_1_9),
+  ('Godot.SourceGenerators', nix_Godot_SourceGenerators),
+  ('GodotSharp', nix_GodotSharp),
+  ('GodotSharpEditor', nix_GodotSharpEditor),
   ('Google.Api.CommonProtos', nix_Google_Api_CommonProtos),
   ('Google.Api.Gax', nix_Google_Api_Gax),
   ('Google.Api.Gax.Grpc', nix_Google_Api_Gax_Grpc),
@@ -28312,6 +28347,7 @@ PACKAGES: Map[str, Package] = Map([
   ('RestSharp.Serializers.SystemTextJson', nix_RestSharp_Serializers_SystemTextJson),
   ('ReusableTasks', nix_ReusableTasks),
   ('Rex', nix_Rex),
+  ('RhodiumLibre', nix_RhodiumLibre),
   ('RichardSzalay.MockHttp', nix_RichardSzalay_MockHttp),
   ('Riok.Mapperly', nix_Riok_Mapperly),
   ('Role-Hooks', nix_Role_Hooks),
@@ -28361,15 +28397,18 @@ PACKAGES: Map[str, Package] = Map([
   ('SQLitePCLRaw.core', nix_SQLitePCLRaw_core),
   ('SQLitePCLRaw.core-2.1.11', nix_SQLitePCLRaw_core_2_1_11),
   ('SQLitePCLRaw.core-2.1.13', nix_SQLitePCLRaw_core_2_1_13),
+  ('SQLitePCLRaw.core-2.1.2', nix_SQLitePCLRaw_core_2_1_2),
   ('SQLitePCLRaw.core-2.1.6', nix_SQLitePCLRaw_core_2_1_6),
   ('SQLitePCLRaw.core-3.0.5', nix_SQLitePCLRaw_core_3_0_5),
   ('SQLitePCLRaw.lib.e_sqlcipher', nix_SQLitePCLRaw_lib_e_sqlcipher),
   ('SQLitePCLRaw.lib.e_sqlite3', nix_SQLitePCLRaw_lib_e_sqlite3),
   ('SQLitePCLRaw.lib.e_sqlite3-2.1.13', nix_SQLitePCLRaw_lib_e_sqlite3_2_1_13),
+  ('SQLitePCLRaw.lib.e_sqlite3-2.1.2', nix_SQLitePCLRaw_lib_e_sqlite3_2_1_2),
   ('SQLitePCLRaw.lib.e_sqlite3-2.1.6', nix_SQLitePCLRaw_lib_e_sqlite3_2_1_6),
   ('SQLitePCLRaw.provider.e_sqlcipher', nix_SQLitePCLRaw_provider_e_sqlcipher),
   ('SQLitePCLRaw.provider.e_sqlite3', nix_SQLitePCLRaw_provider_e_sqlite3),
   ('SQLitePCLRaw.provider.e_sqlite3-2.1.13', nix_SQLitePCLRaw_provider_e_sqlite3_2_1_13),
+  ('SQLitePCLRaw.provider.e_sqlite3-2.1.2', nix_SQLitePCLRaw_provider_e_sqlite3_2_1_2),
   ('SQLitePCLRaw.provider.e_sqlite3-2.1.6', nix_SQLitePCLRaw_provider_e_sqlite3_2_1_6),
   ('SQLitePCLRaw.provider.e_sqlite3-3.0.5', nix_SQLitePCLRaw_provider_e_sqlite3_3_0_5),
   ('SSH.NET', nix_SSH_NET),
@@ -29281,6 +29320,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Tmds.DBus.Protocol-0.94.2', nix_Tmds_DBus_Protocol_0_94_2),
   ('Tomlyn', nix_Tomlyn),
   ('Tomlyn-0.19.0', nix_Tomlyn_0_19_0),
+  ('Tomlyn-0.20.0', nix_Tomlyn_0_20_0),
   ('Try-Tiny', nix_Try_Tiny),
   ('Type-Tiny', nix_Type_Tiny),
   ('TypeShape', nix_TypeShape),
@@ -29302,6 +29342,7 @@ PACKAGES: Map[str, Package] = Map([
   ('UnitsNet', nix_UnitsNet),
   ('Unosquare.Swan.Lite', nix_Unosquare_Swan_Lite),
   ('UnshieldSharp', nix_UnshieldSharp),
+  ('Updatum', nix_Updatum),
   ('User-Identity', nix_User_Identity),
   ('Validation', nix_Validation),
   ('ValveKeyValue', nix_ValveKeyValue),
@@ -49370,19 +49411,40 @@ PACKAGES: Map[str, Package] = Map([
   ('rgp', nix_rgp),
   ('rgrc', nix_rgrc),
   ('rgx', nix_rgx),
+  ('rgxg', nix_rgxg),
+  ('rhack', nix_rhack),
+  ('rhai-doc', nix_rhai_doc),
   ('rhash', nix_rhash),
+  ('rhine', nix_rhine),
   ('rhino', nix_rhino),
+  ('rhoas', nix_rhoas),
   ('rhttp', nix_rhttp),
+  ('rhuffle', nix_rhuffle),
+  ('rhvoice', nix_rhvoice),
+  ('rhythia', nix_rhythia),
+  ('rhythmbox', nix_rhythmbox),
   ('rich', nix_rich),
   ('rich-argparse', nix_rich_argparse),
+  ('rich-cli', nix_rich_cli),
   ('rich-click', nix_rich_click),
   ('rich-rst', nix_rich_rst),
   ('rich-toolkit', nix_rich_toolkit),
+  ('richgo', nix_richgo),
+  ('ricochet-refresh', nix_ricochet_refresh),
+  ('ricty', nix_ricty),
+  ('rictydiminished-with-firacode', nix_rictydiminished_with_firacode),
+  ('ride', nix_ride),
+  ('rider', nix_rider),
+  ('riemann', nix_riemann),
   ('riemann-c-client', nix_riemann_c_client),
+  ('riemann-dash', nix_riemann_dash),
+  ('riemann-tools', nix_riemann_tools),
   ('rinutils', nix_rinutils),
   ('rio', nix_rio),
   ('ripgrep', nix_ripgrep),
   ('riprova', nix_riprova),
+  ('river', nix_river),
+  ('river-channel', nix_river_channel),
   ('rivet', nix_rivet),
   ('rix0rrr.BeaconLib', nix_rix0rrr_BeaconLib),
   ('rizin', nix_rizin),
