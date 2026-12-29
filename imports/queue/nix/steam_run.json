@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "steam-run",
   "error": "steam-run: missing source metadata",
+  "last_triage_at": "2026-12-29T22:04:03Z",
+  "last_triage_error": "steam-run is a source-less buildFHSEnvBubblewrap wrapper: Nixpkgs' pkgs/by-name/st/steam/package.nix defines it via buildFHSEnv with only a writeShellScript runScript and a multi-arch FHS targetPkgs/multiPkgs tree; there is no upstream URL/hash and no FHS build system in SODS",
   "metadata": {
     "attr": "steam-run",
     "availableOnHost": true,
@@ -47,5 +50,5 @@
     "version": "1.0.0.87"
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "needs-human"
 }
