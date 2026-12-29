@@ -11,6 +11,9 @@ from sods_packages.imported.nix_seatd import nix_seatd
 from sods_packages.imported.nix_libdisplay_info import nix_libdisplay_info
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_srm_cuarzo = package(
   name='srm-cuarzo',
@@ -32,6 +35,9 @@ nix_srm_cuarzo = package(
     nix_libdisplay_info,
     nix_systemd_minimal_libs,
     nix_mesa_libgbm,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Simple Rendering Manager',

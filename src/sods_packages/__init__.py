@@ -22079,6 +22079,7 @@ from sods_packages.imported.nix_patchelf_0_19_2_unstable_2026_10_20 import nix_p
 from sods_packages.imported.nix_patcher9x import nix_patcher9x
 from sods_packages.imported.nix_patchrom import nix_patchrom
 from sods_packages.imported.nix_patchutils import nix_patchutils
+from sods_packages.imported.nix_patchwork import nix_patchwork
 from sods_packages.imported.nix_patchy import nix_patchy
 from sods_packages.imported.nix_patdiff import nix_patdiff
 from sods_packages.imported.nix_path import nix_path
@@ -27022,12 +27023,30 @@ from sods_packages.imported.nix_sr2t import nix_sr2t
 from sods_packages.imported.nix_srain import nix_srain
 from sods_packages.imported.nix_srandrd import nix_srandrd
 from sods_packages.imported.nix_sratom import nix_sratom
+from sods_packages.imported.nix_sratoolkit import nix_sratoolkit
+from sods_packages.imported.nix_srb2 import nix_srb2
+from sods_packages.imported.nix_srb2kart import nix_srb2kart
+from sods_packages.imported.nix_src_cli import nix_src_cli
 from sods_packages.imported.nix_srcloc import nix_srcloc
+from sods_packages.imported.nix_srec2bin import nix_srec2bin
 from sods_packages.imported.nix_srecord import nix_srecord
+from sods_packages.imported.nix_sregex import nix_sregex
+from sods_packages.imported.nix_srelay import nix_srelay
+from sods_packages.imported.nix_srgn import nix_srgn
+from sods_packages.imported.nix_srht_gen_oauth_tok import nix_srht_gen_oauth_tok
+from sods_packages.imported.nix_srisum import nix_srisum
+from sods_packages.imported.nix_srm import nix_srm
 from sods_packages.imported.nix_srm_cuarzo import nix_srm_cuarzo
+from sods_packages.imported.nix_srsran import nix_srsran
 from sods_packages.imported.nix_srt import nix_srt
 from sods_packages.imported.nix_srt_0_3_4 import nix_srt_0_3_4
+from sods_packages.imported.nix_srt_live_server import nix_srt_live_server
+from sods_packages.imported.nix_srt_to_vtt_cl import nix_srt_to_vtt_cl
+from sods_packages.imported.nix_srt_xtransmit import nix_srt_xtransmit
+from sods_packages.imported.nix_srtrelay import nix_srtrelay
 from sods_packages.imported.nix_ss14_launcher import nix_ss14_launcher
+from sods_packages.imported.nix_sscep import nix_sscep
+from sods_packages.imported.nix_sscg import nix_sscg
 from sods_packages.imported.nix_ssdeep import nix_ssdeep
 from sods_packages.imported.nix_sse_starlette import nix_sse_starlette
 from sods_packages.imported.nix_sse2neon import nix_sse2neon
@@ -50228,6 +50247,7 @@ PACKAGES: Map[str, Package] = Map([
   ('patcher9x', nix_patcher9x),
   ('patchrom', nix_patchrom),
   ('patchutils', nix_patchutils),
+  ('patchwork', nix_patchwork),
   ('patchy', nix_patchy),
   ('patdiff', nix_patdiff),
   ('path', nix_path),
@@ -55171,12 +55191,30 @@ PACKAGES: Map[str, Package] = Map([
   ('srain', nix_srain),
   ('srandrd', nix_srandrd),
   ('sratom', nix_sratom),
+  ('sratoolkit', nix_sratoolkit),
+  ('srb2', nix_srb2),
+  ('srb2kart', nix_srb2kart),
+  ('src-cli', nix_src_cli),
   ('srcloc', nix_srcloc),
+  ('srec2bin', nix_srec2bin),
   ('srecord', nix_srecord),
+  ('sregex', nix_sregex),
+  ('srelay', nix_srelay),
+  ('srgn', nix_srgn),
+  ('srht-gen-oauth-tok', nix_srht_gen_oauth_tok),
+  ('srisum', nix_srisum),
+  ('srm', nix_srm),
   ('srm-cuarzo', nix_srm_cuarzo),
+  ('srsran', nix_srsran),
   ('srt', nix_srt),
   ('srt-0.3.4', nix_srt_0_3_4),
+  ('srt-live-server', nix_srt_live_server),
+  ('srt-to-vtt-cl', nix_srt_to_vtt_cl),
+  ('srt-xtransmit', nix_srt_xtransmit),
+  ('srtrelay', nix_srtrelay),
   ('ss14-launcher', nix_ss14_launcher),
+  ('sscep', nix_sscep),
+  ('sscg', nix_sscg),
   ('ssdeep', nix_ssdeep),
   ('sse-starlette', nix_sse_starlette),
   ('sse2neon', nix_sse2neon),

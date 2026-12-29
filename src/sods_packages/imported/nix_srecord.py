@@ -9,6 +9,7 @@ from sods_packages.imported.nix_ghostscript_with_X import nix_ghostscript_with_X
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_groff import nix_groff
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_srecord = package(
   name='srecord',
@@ -27,6 +28,7 @@ nix_srecord = package(
     nix_boost,
     nix_groff,
     nix_libgcrypt,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of powerful tools for manipulating EPROM load files',
