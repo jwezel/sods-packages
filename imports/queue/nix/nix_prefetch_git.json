@@ -1,9 +1,9 @@
 {
-  "attempts": 1,
+  "attempts": 2,
   "attr": "nix-prefetch-git",
   "error": "nix-prefetch-git: missing source metadata",
-  "last_triage_at": "2026-12-28T09:32:12Z",
-  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
+  "last_triage_at": "2026-12-29T11:00:43Z",
+  "last_triage_error": "Applied: reverted unrelated prior changes (perl PERL5LIB buildsystems.py hunk, libuv check skip); kept/cleaned manual package src/sods_packages/imported/nix_nix_prefetch_git.py that fetches the pinned Nixpkgs script (sha256 verified: 17wl4m4yib18gd4a5zvqgvcki68gc65jczb8pffq25vmnk7amdyv) and wraps it with bash/coreutils/findutils/gawk/gnused (dropped nix_git/nix_git_lfs to avoid git's huge build chain); added manifest entry in imports/nix/imported.json and registry entries in src/sods_packages/__init__.py. Remaining: sods build nix-prefetch-git was blocked by stale unregistered .drv files in the shared store left by a concurrent verify build; removed stale .drv collisions (ncurses, readline, bash, libxcrypt, perl) and the build then began rebuilding the dependency chain (ncurses/readline/bash/libxcrypt/perl/sed) with new drv hashes but did not finish within the session budget. Next session should rerun the exact sods build command (removing any further stale unregistered .drv collisions from concurrent store users), confirm build success, remove imports/queue/nix/nix_prefetch_git.json, and run the offline pytest suite.",
   "metadata": {
     "attr": "nix-prefetch-git",
     "availableOnHost": true,
