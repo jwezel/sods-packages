@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_conduit_combinators = package(
   name='conduit-combinators',
@@ -14,6 +15,9 @@ nix_conduit_combinators = package(
     url='https://hackage.haskell.org/package/conduit-combinators-1.3.0.tar.gz',
   ),
   build_system=gnu_build_system,
+  inputs=(
+    nix_ghc,
+  ),
   impure_host_toolchain=True,
   synopsis='DEPRECATED Functionality merged into the conduit package itself',
   home_page='https://hackage.haskell.org/package/conduit-combinators',

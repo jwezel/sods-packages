@@ -12,6 +12,11 @@ from sods_packages.imported.nix_linux_pam import nix_linux_pam
 from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_talloc import nix_talloc
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_cifs_utils = package(
   name='cifs-utils',
@@ -33,6 +38,11 @@ nix_cifs_utils = package(
     nix_docutils,
     nix_python3,
     nix_talloc,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Tools for managing Linux CIFS client filesystems',

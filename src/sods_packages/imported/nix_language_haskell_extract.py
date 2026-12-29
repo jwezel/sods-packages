@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_regex_posix import nix_regex_posix
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_regex_base import nix_regex_base
 
 nix_language_haskell_extract = package(
   name='language-haskell-extract',
@@ -18,6 +20,8 @@ nix_language_haskell_extract = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_regex_posix,
+    nix_ghc,
+    nix_regex_base,
   ),
   impure_host_toolchain=True,
   synopsis='Module to automatically extract functions from the local code',

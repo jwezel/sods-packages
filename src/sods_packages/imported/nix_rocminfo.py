@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_rocm_runtime import nix_rocm_runtime
 from sods_packages.imported.nix_rocm_cmake import nix_rocm_cmake
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_rocminfo = package(
   name='rocminfo',
@@ -26,6 +27,7 @@ nix_rocminfo = package(
     nix_rocm_runtime,
     nix_rocm_cmake,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='ROCm Application for Reporting System Info',

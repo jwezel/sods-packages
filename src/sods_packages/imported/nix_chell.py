@@ -8,6 +8,11 @@ from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
 from sods_packages.imported.nix_options import nix_options
 from sods_packages.imported.nix_patience import nix_patience
 from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_monads_tf import nix_monads_tf
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_chell = package(
   name='chell',
@@ -24,6 +29,11 @@ nix_chell = package(
     nix_options,
     nix_patience,
     nix_random,
+    nix_ghc,
+    nix_monads_tf,
+    nix_splitmix,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='A simple and intuitive library for automated testing',

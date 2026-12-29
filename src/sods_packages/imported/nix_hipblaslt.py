@@ -19,6 +19,19 @@ from sods_packages.imported.nix_rocm_cmake import nix_rocm_cmake
 from sods.pkgs import zstd
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_rocm_core import nix_rocm_core
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_rocminfo import nix_rocminfo
+from sods_packages.imported.nix_amd_blis import nix_amd_blis
+from sods_packages.imported.nix_rocm_runtime import nix_rocm_runtime
+from sods_packages.imported.nix_boost import nix_boost
+from sods_packages.imported.nix_rocm_device_libs import nix_rocm_device_libs
+from sods_packages.imported.nix_openmp import nix_openmp
+from sods_packages.imported.nix_rocm_comgr import nix_rocm_comgr
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_hipblaslt = package(
   name='hipblaslt',
@@ -51,6 +64,19 @@ nix_hipblaslt = package(
     zstd,
     nix_libxml2,
     nix_libffi,
+    nix_rocm_core,
+    nix_llvm,
+    nix_libdrm,
+    nix_rocminfo,
+    nix_amd_blis,
+    nix_rocm_runtime,
+    nix_boost,
+    nix_rocm_device_libs,
+    nix_openmp,
+    nix_rocm_comgr,
+    nix_cmake,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Library that provides general matrix-matrix operations with a flexible API',

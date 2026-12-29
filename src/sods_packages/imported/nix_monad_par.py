@@ -15,6 +15,33 @@ from sods_packages.imported.nix_abstract_deque import nix_abstract_deque
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_HUnit import nix_HUnit
 from sods_packages.imported.nix_parallel import nix_parallel
+from sods_packages.imported.nix_regex_posix import nix_regex_posix
+from sods_packages.imported.nix_data_default import nix_data_default
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_ansi_wl_pprint import nix_ansi_wl_pprint
+from sods_packages.imported.nix_hostname import nix_hostname
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_prettyprinter_compat_ansi_wl_pprint import nix_prettyprinter_compat_ansi_wl_pprint
+from sods_packages.imported.nix_language_haskell_extract import nix_language_haskell_extract
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_math_functions import nix_math_functions
+from sods_packages.imported.nix_regex_base import nix_regex_base
+from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_xml import nix_xml
+from sods_packages.imported.nix_data_default_class import nix_data_default_class
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_haskell_src_exts import nix_haskell_src_exts
 
 nix_monad_par = package(
   name='monad-par',
@@ -38,6 +65,33 @@ nix_monad_par = package(
     nix_QuickCheck,
     nix_HUnit,
     nix_parallel,
+    nix_regex_posix,
+    nix_data_default,
+    nix_prettyprinter_ansi_terminal,
+    nix_primitive,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_ansi_wl_pprint,
+    nix_hostname,
+    nix_tagged,
+    nix_prettyprinter_compat_ansi_wl_pprint,
+    nix_language_haskell_extract,
+    nix_splitmix,
+    nix_call_stack,
+    nix_optparse_applicative,
+    nix_random,
+    nix_vector,
+    nix_prettyprinter,
+    nix_math_functions,
+    nix_regex_base,
+    nix_cereal,
+    nix_vector_stream,
+    nix_xml,
+    nix_data_default_class,
+    nix_tasty,
+    nix_ansi_terminal_types,
+    nix_colour,
+    nix_haskell_src_exts,
   ),
   impure_host_toolchain=True,
   synopsis='A library for parallel programming based on a monad',

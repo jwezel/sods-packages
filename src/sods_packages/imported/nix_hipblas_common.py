@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_rocm_cmake import nix_rocm_cmake
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_hipblas_common = package(
   name='hipblas-common',
@@ -22,6 +23,7 @@ nix_hipblas_common = package(
   source_root='projects/hipblas-common',
   inputs=(
     nix_rocm_cmake,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Common files shared by hipBLAS and hipBLASLt',

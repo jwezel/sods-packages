@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_abstract_par import nix_abstract_par
 from sods_packages.imported.nix_random import nix_random
 from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_splitmix import nix_splitmix
 
 nix_monad_par_extras = package(
   name='monad-par-extras',
@@ -22,6 +24,8 @@ nix_monad_par_extras = package(
     nix_abstract_par,
     nix_random,
     nix_cereal,
+    nix_ghc,
+    nix_splitmix,
   ),
   impure_host_toolchain=True,
   synopsis='Combinators and extra features for Par monads',

@@ -13,6 +13,38 @@ from sods_packages.imported.nix_conduit_combinators import nix_conduit_combinato
 from sods_packages.imported.nix_tasty_quickcheck import nix_tasty_quickcheck
 from sods_packages.imported.nix_tasty import nix_tasty
 from sods_packages.imported.nix_resourcet import nix_resourcet
+from sods_packages.imported.nix_conduit import nix_conduit
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_vector_algorithms import nix_vector_algorithms
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
+from sods_packages.imported.nix_base16 import nix_base16
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_async import nix_async
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_network import nix_network
+from sods_packages.imported.nix_bitvec import nix_bitvec
+from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_typed_process import nix_typed_process
+from sods_packages.imported.nix_split import nix_split
+from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_attoparsec import nix_attoparsec
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
 
 nix_crypton_conduit = package(
   name='crypton-conduit',
@@ -34,6 +66,38 @@ nix_crypton_conduit = package(
     nix_tasty_quickcheck,
     nix_tasty,
     nix_resourcet,
+    nix_conduit,
+    nix_prettyprinter_ansi_terminal,
+    nix_primitive,
+    nix_ghc,
+    nix_vector_algorithms,
+    nix_ansi_terminal,
+    nix_streaming_commons,
+    nix_base16,
+    nix_tagged,
+    nix_integer_logarithms,
+    nix_text_short,
+    nix_scientific,
+    nix_hashable,
+    nix_async,
+    nix_splitmix,
+    nix_call_stack,
+    nix_optparse_applicative,
+    nix_random,
+    nix_vector,
+    nix_network,
+    nix_bitvec,
+    nix_mono_traversable,
+    nix_prettyprinter,
+    nix_vector_stream,
+    nix_unordered_containers,
+    nix_typed_process,
+    nix_split,
+    nix_QuickCheck,
+    nix_attoparsec,
+    nix_ansi_terminal_types,
+    nix_colour,
+    nix_unliftio_core,
   ),
   impure_host_toolchain=True,
   synopsis='crypton conduit',

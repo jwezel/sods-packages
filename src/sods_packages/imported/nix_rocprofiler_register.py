@@ -15,6 +15,25 @@ from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
 from sods_packages.imported.nix_elfutils import nix_elfutils
 from sods_packages.imported.nix_barectf import nix_barectf
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_termcolor import nix_termcolor
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_gflags import nix_gflags
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
 
 nix_rocprofiler_register = package(
   name='rocprofiler-register',
@@ -42,6 +61,25 @@ nix_rocprofiler_register = package(
     nix_elfutils,
     nix_barectf,
     nix_libxml2,
+    nix_termcolor,
+    nix_six,
+    nix_typing_extensions,
+    nix_python_dateutil,
+    nix_jsonschema,
+    nix_attrs,
+    nix_markupsafe,
+    nix_referencing,
+    nix_jsonschema_specifications,
+    nix_jinja2,
+    nix_pytz,
+    nix_numpy,
+    nix_gflags,
+    nix_tzdata,
+    nix_cmake,
+    nix_ply,
+    nix_python3,
+    nix_jsonpath_ng,
+    nix_rpds_py,
   ),
   impure_host_toolchain=True,
   synopsis='Profiling with perf-counters and derived metrics',

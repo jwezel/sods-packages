@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_rocm_smi = package(
   name='rocm-smi',
@@ -22,6 +23,7 @@ nix_rocm_smi = package(
   source_root='projects/rocm-smi-lib',
   inputs=(
     nix_libdrm,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='System management interface for AMD GPUs supported by ROCm',

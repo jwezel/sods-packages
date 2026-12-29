@@ -8,6 +8,12 @@ from sods_packages.imported.nix_clr import nix_clr
 from sods_packages.imported.nix_rocblas import nix_rocblas
 from sods_packages.imported.nix_rocprim import nix_rocprim
 from sods_packages.imported.nix_rocm_cmake import nix_rocm_cmake
+from sods_packages.imported.nix_rocm_core import nix_rocm_core
+from sods_packages.imported.nix_rocminfo import nix_rocminfo
+from sods_packages.imported.nix_rocm_runtime import nix_rocm_runtime
+from sods_packages.imported.nix_rocm_device_libs import nix_rocm_device_libs
+from sods_packages.imported.nix_rocm_comgr import nix_rocm_comgr
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_rocsparse = package(
   name='rocsparse',
@@ -28,6 +34,12 @@ nix_rocsparse = package(
     nix_rocblas,
     nix_rocprim,
     nix_rocm_cmake,
+    nix_rocm_core,
+    nix_rocminfo,
+    nix_rocm_runtime,
+    nix_rocm_device_libs,
+    nix_rocm_comgr,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='ROCm SPARSE implementation',

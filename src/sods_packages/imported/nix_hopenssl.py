@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_call_stack import nix_call_stack
 
 nix_hopenssl = package(
   name='hopenssl',
@@ -20,6 +22,8 @@ nix_hopenssl = package(
   inputs=(
     nix_openssl,
     nix_HUnit,
+    nix_ghc,
+    nix_call_stack,
   ),
   impure_host_toolchain=True,
   synopsis="FFI Bindings to OpenSSL's EVP Digest Interface",

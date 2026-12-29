@@ -9,6 +9,13 @@ from sods_packages.imported.nix_clr import nix_clr
 from sods_packages.imported.nix_libbacktrace import nix_libbacktrace
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_rocm_core import nix_rocm_core
+from sods_packages.imported.nix_rocminfo import nix_rocminfo
+from sods_packages.imported.nix_rocm_runtime import nix_rocm_runtime
+from sods_packages.imported.nix_rocm_device_libs import nix_rocm_device_libs
+from sods_packages.imported.nix_rocm_comgr import nix_rocm_comgr
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ply import nix_ply
 
 nix_roctracer = package(
   name='roctracer',
@@ -30,6 +37,13 @@ nix_roctracer = package(
     nix_libbacktrace,
     nix_python3,
     nix_libxml2,
+    nix_rocm_core,
+    nix_rocminfo,
+    nix_rocm_runtime,
+    nix_rocm_device_libs,
+    nix_rocm_comgr,
+    nix_cmake,
+    nix_ply,
   ),
   impure_host_toolchain=True,
   synopsis='Tracer callback/activity library',

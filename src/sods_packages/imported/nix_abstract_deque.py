@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_splitmix import nix_splitmix
 
 nix_abstract_deque = package(
   name='abstract-deque',
@@ -18,6 +20,8 @@ nix_abstract_deque = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_random,
+    nix_ghc,
+    nix_splitmix,
   ),
   impure_host_toolchain=True,
   synopsis='Abstract, parameterized interface to mutable Deques',

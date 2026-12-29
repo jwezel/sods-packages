@@ -22,6 +22,30 @@ from sods_packages.imported.nix_roctracer import nix_roctracer
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_tensile import nix_tensile
+from sods_packages.imported.nix_rocm_core import nix_rocm_core
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pandas import nix_pandas
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_rocminfo import nix_rocminfo
+from sods_packages.imported.nix_amd_blis import nix_amd_blis
+from sods_packages.imported.nix_rocm_runtime import nix_rocm_runtime
+from sods_packages.imported.nix_boost import nix_boost
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_rocm_device_libs import nix_rocm_device_libs
+from sods_packages.imported.nix_openmp import nix_openmp
+from sods_packages.imported.nix_joblib import nix_joblib
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_rocm_comgr import nix_rocm_comgr
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_distro import nix_distro
 
 nix_rocblas = package(
   name='rocblas',
@@ -57,6 +81,30 @@ nix_rocblas = package(
     nix_python3,
     nix_libxml2,
     nix_tensile,
+    nix_rocm_core,
+    nix_rich,
+    nix_six,
+    nix_pandas,
+    nix_pygments,
+    nix_python_dateutil,
+    nix_libdrm,
+    nix_rocminfo,
+    nix_amd_blis,
+    nix_rocm_runtime,
+    nix_boost,
+    nix_mdurl,
+    nix_markdown_it_py,
+    nix_rocm_device_libs,
+    nix_openmp,
+    nix_joblib,
+    nix_lz4,
+    nix_pytz,
+    nix_numpy,
+    nix_rocm_comgr,
+    nix_tzdata,
+    nix_cmake,
+    nix_psutil,
+    nix_distro,
   ),
   impure_host_toolchain=True,
   synopsis='BLAS implementation for ROCm platform',

@@ -12,6 +12,19 @@ from sods_packages.imported.nix_pyyaml import nix_pyyaml
 from sods_packages.imported.nix_joblib import nix_joblib
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_distro import nix_distro
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_psutil import nix_psutil
 
 nix_tensile = package(
   name='tensile',
@@ -37,6 +50,19 @@ nix_tensile = package(
     nix_joblib,
     nix_python3,
     nix_distro,
+    nix_packaging,
+    nix_six,
+    nix_pygments,
+    nix_python_dateutil,
+    nix_wheel,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_lz4,
+    nix_pytz,
+    nix_numpy,
+    nix_tzdata,
+    nix_psutil,
   ),
   impure_host_toolchain=True,
   synopsis='GEMMs and tensor contractions',

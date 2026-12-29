@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_uid_wrapper = package(
   name='uid_wrapper',
@@ -15,6 +16,9 @@ nix_uid_wrapper = package(
     urls=('http://download.samba.org/pub/cwrap/uid_wrapper-1.3.2.tar.gz',),
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Wrapper for the user, group and hosts NSS API',
   home_page='https://git.samba.org/?p=uid_wrapper.git;a=summary;',

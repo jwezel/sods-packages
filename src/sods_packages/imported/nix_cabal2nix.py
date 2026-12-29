@@ -4,6 +4,139 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_monad_par_extras import nix_monad_par_extras
+from sods_packages.imported.nix_conduit import nix_conduit
+from sods_packages.imported.nix_http_types import nix_http_types
+from sods_packages.imported.nix_atomic_counter import nix_atomic_counter
+from sods_packages.imported.nix_kan_extensions import nix_kan_extensions
+from sods_packages.imported.nix_data_default import nix_data_default
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_profunctors import nix_profunctors
+from sods_packages.imported.nix_network_uri import nix_network_uri
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_abstract_par import nix_abstract_par
+from sods_packages.imported.nix_crypton import nix_crypton
+from sods_packages.imported.nix_appar import nix_appar
+from sods_packages.imported.nix_crypton_x509_system import nix_crypton_x509_system
+from sods_packages.imported.nix_cryptohash_md5 import nix_cryptohash_md5
+from sods_packages.imported.nix_lens import nix_lens
+from sods_packages.imported.nix_mwc_random import nix_mwc_random
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_Glob import nix_Glob
+from sods_packages.imported.nix_vector_algorithms import nix_vector_algorithms
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_libyaml import nix_libyaml
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_half import nix_half
+from sods_packages.imported.nix_base64 import nix_base64
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_hopenssl import nix_hopenssl
+from sods_packages.imported.nix_crypton_asn1_encoding import nix_crypton_asn1_encoding
+from sods_packages.imported.nix_cookie import nix_cookie
+from sods_packages.imported.nix_http_client import nix_http_client
+from sods_packages.imported.nix_indexed_traversable_instances import nix_indexed_traversable_instances
+from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
+from sods_packages.imported.nix_ram import nix_ram
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_uuid_types import nix_uuid_types
+from sods_packages.imported.nix_base16 import nix_base16
+from sods_packages.imported.nix_http_client_tls import nix_http_client_tls
+from sods_packages.imported.nix_data_fix import nix_data_fix
+from sods_packages.imported.nix_unix_time import nix_unix_time
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_mime_types import nix_mime_types
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_adjunctions import nix_adjunctions
+from sods_packages.imported.nix_OneTuple import nix_OneTuple
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_tasty_golden import nix_tasty_golden
+from sods_packages.imported.nix_reflection import nix_reflection
+from sods_packages.imported.nix_base64_bytestring import nix_base64_bytestring
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_iproute import nix_iproute
+from sods_packages.imported.nix_mlkem import nix_mlkem
+from sods_packages.imported.nix_async import nix_async
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_hpke import nix_hpke
+from sods_packages.imported.nix_integer_conversion import nix_integer_conversion
+from sods_packages.imported.nix_strict import nix_strict
+from sods_packages.imported.nix_tls import nix_tls
+from sods_packages.imported.nix_crypton_x509_store import nix_crypton_x509_store
+from sods_packages.imported.nix_time_compat import nix_time_compat
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_hpack import nix_hpack
+from sods_packages.imported.nix_cryptohash_sha256 import nix_cryptohash_sha256
+from sods_packages.imported.nix_serialise import nix_serialise
+from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_crypton_asn1_parse import nix_crypton_asn1_parse
+from sods_packages.imported.nix_these import nix_these
+from sods_packages.imported.nix_hackage_db import nix_hackage_db
+from sods_packages.imported.nix_crypton_socks import nix_crypton_socks
+from sods_packages.imported.nix_yaml import nix_yaml
+from sods_packages.imported.nix_crypton_x509_validation import nix_crypton_x509_validation
+from sods_packages.imported.nix_distribution_nixpkgs import nix_distribution_nixpkgs
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_cborg import nix_cborg
+from sods_packages.imported.nix_time_hourglass import nix_time_hourglass
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_witherable import nix_witherable
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_libyaml_clib import nix_libyaml_clib
+from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_network_byte_order import nix_network_byte_order
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_ech_config import nix_ech_config
+from sods_packages.imported.nix_abstract_deque import nix_abstract_deque
+from sods_packages.imported.nix_network import nix_network
+from sods_packages.imported.nix_bitvec import nix_bitvec
+from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
+from sods_packages.imported.nix_infer_license import nix_infer_license
+from sods_packages.imported.nix_invariant import nix_invariant
+from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
+from sods_packages.imported.nix_monad_par import nix_monad_par
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_math_functions import nix_math_functions
+from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_text_iso8601 import nix_text_iso8601
+from sods_packages.imported.nix_free import nix_free
+from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_blaze_builder import nix_blaze_builder
+from sods_packages.imported.nix_byteorder import nix_byteorder
+from sods_packages.imported.nix_typed_process import nix_typed_process
+from sods_packages.imported.nix_language_nix import nix_language_nix
+from sods_packages.imported.nix_split import nix_split
+from sods_packages.imported.nix_character_ps import nix_character_ps
+from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_aeson import nix_aeson
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_crypton_asn1_types import nix_crypton_asn1_types
+from sods_packages.imported.nix_base16_bytestring import nix_base16_bytestring
+from sods_packages.imported.nix_data_default_class import nix_data_default_class
+from sods_packages.imported.nix_parsec_class import nix_parsec_class
+from sods_packages.imported.nix_attoparsec import nix_attoparsec
+from sods_packages.imported.nix_directory_ospath_streaming import nix_directory_ospath_streaming
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_semialign import nix_semialign
+from sods_packages.imported.nix_crypton_pem import nix_crypton_pem
+from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_text_metrics import nix_text_metrics
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_utf8_string import nix_utf8_string
+from sods_packages.imported.nix_crypton_connection import nix_crypton_connection
+from sods_packages.imported.nix_resourcet import nix_resourcet
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
+from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
+from sods_packages.imported.nix_parallel import nix_parallel
 
 nix_cabal2nix = package(
   name='cabal2nix',
@@ -15,6 +148,141 @@ nix_cabal2nix = package(
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
+  inputs=(
+    nix_monad_par_extras,
+    nix_conduit,
+    nix_http_types,
+    nix_atomic_counter,
+    nix_kan_extensions,
+    nix_data_default,
+    nix_prettyprinter_ansi_terminal,
+    nix_profunctors,
+    nix_network_uri,
+    nix_primitive,
+    nix_distributive,
+    nix_abstract_par,
+    nix_crypton,
+    nix_appar,
+    nix_crypton_x509_system,
+    nix_cryptohash_md5,
+    nix_lens,
+    nix_mwc_random,
+    nix_ghc,
+    nix_Glob,
+    nix_vector_algorithms,
+    nix_transformers_compat,
+    nix_libyaml,
+    nix_ansi_terminal,
+    nix_half,
+    nix_base64,
+    nix_StateVar,
+    nix_hopenssl,
+    nix_crypton_asn1_encoding,
+    nix_cookie,
+    nix_http_client,
+    nix_indexed_traversable_instances,
+    nix_streaming_commons,
+    nix_ram,
+    nix_assoc,
+    nix_uuid_types,
+    nix_base16,
+    nix_http_client_tls,
+    nix_data_fix,
+    nix_unix_time,
+    nix_tagged,
+    nix_bifunctors,
+    nix_mime_types,
+    nix_base_orphans,
+    nix_integer_logarithms,
+    nix_adjunctions,
+    nix_OneTuple,
+    nix_text_short,
+    nix_contravariant,
+    nix_scientific,
+    nix_tasty_golden,
+    nix_reflection,
+    nix_base64_bytestring,
+    nix_hashable,
+    nix_iproute,
+    nix_mlkem,
+    nix_async,
+    nix_splitmix,
+    nix_hpke,
+    nix_integer_conversion,
+    nix_strict,
+    nix_tls,
+    nix_crypton_x509_store,
+    nix_time_compat,
+    nix_indexed_traversable,
+    nix_hpack,
+    nix_cryptohash_sha256,
+    nix_serialise,
+    nix_temporary,
+    nix_crypton_asn1_parse,
+    nix_these,
+    nix_hackage_db,
+    nix_crypton_socks,
+    nix_yaml,
+    nix_crypton_x509_validation,
+    nix_distribution_nixpkgs,
+    nix_call_stack,
+    nix_cborg,
+    nix_time_hourglass,
+    nix_optparse_applicative,
+    nix_witherable,
+    nix_random,
+    nix_libyaml_clib,
+    nix_transformers_base,
+    nix_network_byte_order,
+    nix_vector,
+    nix_ech_config,
+    nix_abstract_deque,
+    nix_network,
+    nix_bitvec,
+    nix_mono_traversable,
+    nix_infer_license,
+    nix_invariant,
+    nix_semigroupoids,
+    nix_monad_par,
+    nix_prettyprinter,
+    nix_math_functions,
+    nix_dlist,
+    nix_cereal,
+    nix_vector_stream,
+    nix_text_iso8601,
+    nix_free,
+    nix_comonad,
+    nix_th_abstraction,
+    nix_unordered_containers,
+    nix_blaze_builder,
+    nix_byteorder,
+    nix_typed_process,
+    nix_language_nix,
+    nix_split,
+    nix_character_ps,
+    nix_QuickCheck,
+    nix_aeson,
+    nix_th_compat,
+    nix_crypton_asn1_types,
+    nix_base16_bytestring,
+    nix_data_default_class,
+    nix_parsec_class,
+    nix_attoparsec,
+    nix_directory_ospath_streaming,
+    nix_tasty,
+    nix_semialign,
+    nix_crypton_pem,
+    nix_case_insensitive,
+    nix_text_metrics,
+    nix_ansi_terminal_types,
+    nix_utf8_string,
+    nix_crypton_connection,
+    nix_resourcet,
+    nix_colour,
+    nix_crypton_x509,
+    nix_unliftio_core,
+    nix_parallel,
+  ),
   impure_host_toolchain=True,
   synopsis='Convert Cabal files into Nix build instructions',
   home_page='https://hackage.haskell.org/package/cabal2nix',

@@ -18,6 +18,8 @@ from sods_packages.imported.nix_liburcu import nix_liburcu
 from sods_packages.imported.nix_nghttp2 import nix_nghttp2
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_bind = package(
   name='bind',
@@ -44,6 +46,8 @@ nix_bind = package(
     nix_nghttp2,
     nix_openssl,
     nix_libxml2,
+    nix_gnum4,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Domain name server',

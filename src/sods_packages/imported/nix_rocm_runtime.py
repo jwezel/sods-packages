@@ -10,6 +10,9 @@ from sods_packages.imported.nix_libdrm import nix_libdrm
 from sods_packages.imported.nix_rocprofiler_register import nix_rocprofiler_register
 from sods_packages.imported.nix_numactl import nix_numactl
 from sods_packages.imported.nix_elfutils import nix_elfutils
+from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_rocm_runtime = package(
   name='rocm-runtime',
@@ -33,6 +36,9 @@ nix_rocm_runtime = package(
     nix_rocprofiler_register,
     nix_numactl,
     nix_elfutils,
+    nix_clang,
+    nix_llvm,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Platform runtime for ROCm',

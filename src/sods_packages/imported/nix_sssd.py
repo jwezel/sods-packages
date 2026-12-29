@@ -46,6 +46,31 @@ from sods_packages.imported.nix_jose import nix_jose
 from sods_packages.imported.nix_ldb import nix_ldb
 from sods_packages.imported.nix_talloc import nix_talloc
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_Text_WrapI18N import nix_Text_WrapI18N
+from sods_packages.imported.nix_YAML_Tiny import nix_YAML_Tiny
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_MIME_Charset import nix_MIME_Charset
+from sods_packages.imported.nix_XS_Parse_Keyword import nix_XS_Parse_Keyword
+from sods_packages.imported.nix_SGMLSpm import nix_SGMLSpm
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_Syntax_Keyword_Try import nix_Syntax_Keyword_Try
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_Text_CharWidth import nix_Text_CharWidth
+from sods_packages.imported.nix_Unicode_LineBreak import nix_Unicode_LineBreak
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
+from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_sssd = package(
   name='sssd',
@@ -103,6 +128,31 @@ nix_sssd = package(
     nix_ldb,
     nix_talloc,
     nix_libxml2,
+    nix_Text_WrapI18N,
+    nix_YAML_Tiny,
+    nix_libtool,
+    nix_gnum4,
+    nix_Class_Inspector,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_gettext,
+    nix_MIME_Charset,
+    nix_XS_Parse_Keyword,
+    nix_SGMLSpm,
+    nix_libssh2,
+    nix_libpsl,
+    nix_autoconf,
+    nix_Syntax_Keyword_Try,
+    nix_nghttp2,
+    nix_Text_CharWidth,
+    nix_Unicode_LineBreak,
+    nix_ngtcp2,
+    nix_automake,
+    nix_openssl,
+    nix_nghttp3,
+    nix_File_ShareDir,
+    nix_Pod_Parser,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='System Security Services Daemon',

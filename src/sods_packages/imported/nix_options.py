@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_monads_tf import nix_monads_tf
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_options = package(
   name='options',
@@ -18,6 +19,7 @@ nix_options = package(
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_monads_tf,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Powerful and easy command-line option parser',

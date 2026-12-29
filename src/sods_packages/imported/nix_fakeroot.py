@@ -6,6 +6,22 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_po4a import nix_po4a
 from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_Text_WrapI18N import nix_Text_WrapI18N
+from sods_packages.imported.nix_YAML_Tiny import nix_YAML_Tiny
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_MIME_Charset import nix_MIME_Charset
+from sods_packages.imported.nix_XS_Parse_Keyword import nix_XS_Parse_Keyword
+from sods_packages.imported.nix_SGMLSpm import nix_SGMLSpm
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_Syntax_Keyword_Try import nix_Syntax_Keyword_Try
+from sods_packages.imported.nix_Text_CharWidth import nix_Text_CharWidth
+from sods_packages.imported.nix_Unicode_LineBreak import nix_Unicode_LineBreak
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
+from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
 
 nix_fakeroot = package(
   name='fakeroot',
@@ -22,6 +38,22 @@ nix_fakeroot = package(
   inputs=(
     nix_po4a,
     nix_libcap,
+    nix_Text_WrapI18N,
+    nix_YAML_Tiny,
+    nix_libtool,
+    nix_gnum4,
+    nix_Class_Inspector,
+    nix_gettext,
+    nix_MIME_Charset,
+    nix_XS_Parse_Keyword,
+    nix_SGMLSpm,
+    nix_autoconf,
+    nix_Syntax_Keyword_Try,
+    nix_Text_CharWidth,
+    nix_Unicode_LineBreak,
+    nix_automake,
+    nix_File_ShareDir,
+    nix_Pod_Parser,
   ),
   impure_host_toolchain=True,
   synopsis='Give a fake root environment through LD_PRELOAD',
