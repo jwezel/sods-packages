@@ -154484,6 +154484,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scalable_cli"
   },
+  "scalafix": {
+    "attr": "scalafix",
+    "module": "nix_scalafix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scalafix"
+  },
+  "scalafix-java-deps": {
+    "attr": "scalafix-java-deps",
+    "module": "nix_scalafix_java_deps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scalafix_java_deps"
+  },
   "scalapack": {
     "aliases": [
       "scalapack-ilp64"

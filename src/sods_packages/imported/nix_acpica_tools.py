@@ -30,10 +30,7 @@ nix_acpica_tools = package(
   .skip('check')
   .replace('build', (_BUILD,))
   .replace('install', (_INSTALL,)),
-  inputs=(flex, bison),
-  inputs=(
-    nix_gnum4,
-  ),
+  inputs=(flex, bison, nix_gnum4),
   impure_host_toolchain=True,
   synopsis='ACPICA Tools',
   home_page='https://www.acpica.org/',
