@@ -1,0 +1,85 @@
+{
+  "attr": "sbagen",
+  "error": "sbagen: not available on the import host platform (Nixpkgs platforms: i686-linux)",
+  "metadata": {
+    "attr": "sbagen",
+    "availableOnHost": false,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/krwll9ri705k76wpiybq2478zyh2g6jd-sbagen-1.4.4.drv": {
+        "attr": "sbagen",
+        "availableOnHost": false,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Binaural sound generator",
+        "doCheck": false,
+        "drvPath": "/nix/store/krwll9ri705k76wpiybq2478zyh2g6jd-sbagen-1.4.4.drv",
+        "homepage": "http://uazu.net/sbagen",
+        "license": "GPL-2.0",
+        "name": "sbagen-1.4.4",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "i686-linux"
+        ],
+        "pname": "sbagen",
+        "source": {
+          "name": "sbagen-1.4.4.tgz",
+          "outputHashAlgo": "sha256",
+          "outputHashMode": "flat",
+          "resolvedUrls": [
+            "https://uazu.net/sbagen/sbagen-1.4.4.tgz",
+            "https://uazu.net/sbagen/sbagen-1.4.4.tgz"
+          ],
+          "rev": "",
+          "sha256": "0w62yk1b0hq79kl0angma897yqa8p1ww0dwydf3zlwav333prkd2",
+          "submodules": false,
+          "url": "https://uazu.net/sbagen/sbagen-1.4.4.tgz",
+          "urls": [
+            "https://uazu.net/sbagen/sbagen-1.4.4.tgz"
+          ]
+        },
+        "sourceReason": null,
+        "sourceRoot": "",
+        "version": "1.4.4"
+      }
+    },
+    "description": "Binaural sound generator",
+    "doCheck": false,
+    "drvPath": "/nix/store/krwll9ri705k76wpiybq2478zyh2g6jd-sbagen-1.4.4.drv",
+    "homepage": "http://uazu.net/sbagen",
+    "license": "GPL-2.0",
+    "name": "sbagen-1.4.4",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "i686-linux"
+    ],
+    "pname": "sbagen",
+    "source": {
+      "name": "sbagen-1.4.4.tgz",
+      "outputHashAlgo": "sha256",
+      "outputHashMode": "flat",
+      "resolvedUrls": [
+        "https://uazu.net/sbagen/sbagen-1.4.4.tgz",
+        "https://uazu.net/sbagen/sbagen-1.4.4.tgz"
+      ],
+      "rev": "",
+      "sha256": "0w62yk1b0hq79kl0angma897yqa8p1ww0dwydf3zlwav333prkd2",
+      "submodules": false,
+      "url": "https://uazu.net/sbagen/sbagen-1.4.4.tgz",
+      "urls": [
+        "https://uazu.net/sbagen/sbagen-1.4.4.tgz"
+      ]
+    },
+    "sourceReason": null,
+    "sourceRoot": "",
+    "version": "1.4.4"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "unsupported-platform"
+}

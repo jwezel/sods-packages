@@ -9,6 +9,15 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_pytest_xdist import nix_pytest_xdist
 from sods_packages.imported.nix_flaky import nix_flaky
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_coverage = package(
   name='coverage',
@@ -28,6 +37,15 @@ nix_coverage = package(
     nix_pytest_xdist,
     nix_flaky,
     nix_python3,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_execnet,
+    nix_pytest,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Code coverage measurement for Python',

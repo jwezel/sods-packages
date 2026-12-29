@@ -22,6 +22,31 @@ from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_websockets import nix_websockets
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_aiofiles import nix_aiofiles
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pylsqpack import nix_pylsqpack
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_service_identity import nix_service_identity
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_soupsieve import nix_soupsieve
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_sanic = package(
   name='sanic',
@@ -54,6 +79,31 @@ nix_sanic = package(
     nix_websockets,
     nix_python3,
     nix_aiofiles,
+    nix_pyasn1,
+    nix_packaging,
+    nix_pylsqpack,
+    nix_anyio,
+    nix_idna,
+    nix_h11,
+    nix_service_identity,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_click,
+    nix_installer,
+    nix_httpx,
+    nix_cffi,
+    nix_pyasn1_modules,
+    nix_pyopenssl,
+    nix_pytest,
+    nix_soupsieve,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Web server and web framework',

@@ -8,6 +8,7 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_libunwind import nix_libunwind
 from sods.pkgs import bash
 from sods_packages.imported.nix_elfutils import nix_elfutils
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_strace = package(
   name='strace',
@@ -25,6 +26,7 @@ nix_strace = package(
     nix_libunwind,
     bash,
     nix_elfutils,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='System call tracer for Linux',

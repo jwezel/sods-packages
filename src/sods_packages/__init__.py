@@ -20370,6 +20370,7 @@ from sods_packages.imported.nix_ocaml5_5_2_camlzip import nix_ocaml5_5_2_camlzip
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
 from sods_packages.imported.nix_ocaml5_5_2_fpath import nix_ocaml5_5_2_fpath
+from sods_packages.imported.nix_ocaml5_5_2_javalib import nix_ocaml5_5_2_javalib
 from sods_packages.imported.nix_ocaml5_5_2_jsonm import nix_ocaml5_5_2_jsonm
 from sods_packages.imported.nix_ocaml5_5_2_lablgtk import nix_ocaml5_5_2_lablgtk
 from sods_packages.imported.nix_ocaml5_5_2_lem import nix_ocaml5_5_2_lem
@@ -20382,6 +20383,7 @@ from sods_packages.imported.nix_ocaml5_5_2_ounit import nix_ocaml5_5_2_ounit
 from sods_packages.imported.nix_ocaml5_5_2_process import nix_ocaml5_5_2_process
 from sods_packages.imported.nix_ocaml5_5_2_ptime import nix_ocaml5_5_2_ptime
 from sods_packages.imported.nix_ocaml5_5_2_rresult import nix_ocaml5_5_2_rresult
+from sods_packages.imported.nix_ocaml5_5_2_sawja import nix_ocaml5_5_2_sawja
 from sods_packages.imported.nix_ocaml5_5_2_topkg import nix_ocaml5_5_2_topkg
 from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
 from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
@@ -23534,6 +23536,7 @@ from sods_packages.imported.nix_qtscxml_5_15_19 import nix_qtscxml_5_15_19
 from sods_packages.imported.nix_qtsensors import nix_qtsensors
 from sods_packages.imported.nix_qtsensors_5_15_19 import nix_qtsensors_5_15_19
 from sods_packages.imported.nix_qtserialbus import nix_qtserialbus
+from sods_packages.imported.nix_qtserialbus_5_15_19 import nix_qtserialbus_5_15_19
 from sods_packages.imported.nix_qtserialport import nix_qtserialport
 from sods_packages.imported.nix_qtserialport_5_15_19 import nix_qtserialport_5_15_19
 from sods_packages.imported.nix_qtshadertools import nix_qtshadertools
@@ -24971,12 +24974,23 @@ from sods_packages.imported.nix_saucectl import nix_saucectl
 from sods_packages.imported.nix_sauerbraten import nix_sauerbraten
 from sods_packages.imported.nix_saunafs import nix_saunafs
 from sods_packages.imported.nix_savepagenow import nix_savepagenow
+from sods_packages.imported.nix_savvycan import nix_savvycan
+from sods_packages.imported.nix_saw_tools import nix_saw_tools
+from sods_packages.imported.nix_sawjap import nix_sawjap
 from sods_packages.imported.nix_saxon import nix_saxon
+from sods_packages.imported.nix_saxon_he import nix_saxon_he
+from sods_packages.imported.nix_saxonb import nix_saxonb
 from sods_packages.imported.nix_say import nix_say
+from sods_packages.imported.nix_sayonara import nix_sayonara
+from sods_packages.imported.nix_sbb_tui import nix_sbb_tui
 from sods_packages.imported.nix_sbc import nix_sbc
 from sods_packages.imported.nix_sbcl import nix_sbcl
 from sods_packages.imported.nix_sbcl_2_4_6 import nix_sbcl_2_4_6
+from sods_packages.imported.nix_sbctl import nix_sbctl
+from sods_packages.imported.nix_sblast import nix_sblast
 from sods_packages.imported.nix_sblim_sfcc import nix_sblim_sfcc
+from sods_packages.imported.nix_sbom_compliance_tool import nix_sbom_compliance_tool
+from sods_packages.imported.nix_sbom_cve_check import nix_sbom_cve_check
 from sods_packages.imported.nix_sbsigntool import nix_sbsigntool
 from sods_packages.imported.nix_scalapack import nix_scalapack
 from sods_packages.imported.nix_scales import nix_scales
@@ -46785,6 +46799,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml5.5.2-findlib', nix_ocaml5_5_2_findlib),
   ('ocaml5.5.2-fmt', nix_ocaml5_5_2_fmt),
   ('ocaml5.5.2-fpath', nix_ocaml5_5_2_fpath),
+  ('ocaml5.5.2-javalib', nix_ocaml5_5_2_javalib),
   ('ocaml5.5.2-jsonm', nix_ocaml5_5_2_jsonm),
   ('ocaml5.5.2-lablgtk', nix_ocaml5_5_2_lablgtk),
   ('ocaml5.5.2-lem', nix_ocaml5_5_2_lem),
@@ -46797,6 +46812,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml5.5.2-process', nix_ocaml5_5_2_process),
   ('ocaml5.5.2-ptime', nix_ocaml5_5_2_ptime),
   ('ocaml5.5.2-rresult', nix_ocaml5_5_2_rresult),
+  ('ocaml5.5.2-sawja', nix_ocaml5_5_2_sawja),
   ('ocaml5.5.2-topkg', nix_ocaml5_5_2_topkg),
   ('ocaml5.5.2-uchar', nix_ocaml5_5_2_uchar),
   ('ocaml5.5.2-zarith', nix_ocaml5_5_2_zarith),
@@ -49949,6 +49965,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtsensors', nix_qtsensors),
   ('qtsensors-5.15.19', nix_qtsensors_5_15_19),
   ('qtserialbus', nix_qtserialbus),
+  ('qtserialbus-5.15.19', nix_qtserialbus_5_15_19),
   ('qtserialport', nix_qtserialport),
   ('qtserialport-5.15.19', nix_qtserialport_5_15_19),
   ('qtshadertools', nix_qtshadertools),
@@ -51386,12 +51403,23 @@ PACKAGES: Map[str, Package] = Map([
   ('sauerbraten', nix_sauerbraten),
   ('saunafs', nix_saunafs),
   ('savepagenow', nix_savepagenow),
+  ('savvycan', nix_savvycan),
+  ('saw-tools', nix_saw_tools),
+  ('sawjap', nix_sawjap),
   ('saxon', nix_saxon),
+  ('saxon-he', nix_saxon_he),
+  ('saxonb', nix_saxonb),
   ('say', nix_say),
+  ('sayonara', nix_sayonara),
+  ('sbb-tui', nix_sbb_tui),
   ('sbc', nix_sbc),
   ('sbcl', nix_sbcl),
   ('sbcl-2.4.6', nix_sbcl_2_4_6),
+  ('sbctl', nix_sbctl),
+  ('sblast', nix_sblast),
   ('sblim-sfcc', nix_sblim_sfcc),
+  ('sbom-compliance-tool', nix_sbom_compliance_tool),
+  ('sbom-cve-check', nix_sbom_cve_check),
   ('sbsigntool', nix_sbsigntool),
   ('scalapack', nix_scalapack),
   ('scales', nix_scales),

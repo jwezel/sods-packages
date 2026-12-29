@@ -4,6 +4,26 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_boolean_py import nix_boolean_py
+from sods_packages.imported.nix_license_expression import nix_license_expression
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
 
 nix_foss_flame = package(
   name='foss-flame',
@@ -18,6 +38,28 @@ nix_foss_flame = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   source_root='python',
+  inputs=(
+    nix_packaging,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_boolean_py,
+    nix_license_expression,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_referencing,
+    nix_pyyaml,
+    nix_installer,
+    nix_jsonschema_specifications,
+    nix_ply,
+    nix_python3,
+    nix_pytest,
+    nix_jsonpath_ng,
+    nix_rpds_py,
+  ),
   impure_host_toolchain=True,
   synopsis='License meta data: data and python module/cli',
   home_page='https://github.com/hesa/foss-licenses',

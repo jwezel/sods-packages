@@ -9,6 +9,16 @@ from sods_packages.imported.nix_eventlet import nix_eventlet
 from sods_packages.imported.nix_more_itertools import nix_more_itertools
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_diskcache import nix_diskcache
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_fasteners = package(
   name='fasteners',
@@ -28,6 +38,16 @@ nix_fasteners = package(
     nix_more_itertools,
     nix_python3,
     nix_diskcache,
+    nix_packaging,
+    nix_six,
+    nix_greenlet,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_dnspython,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Module that provides useful locks',

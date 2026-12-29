@@ -4,6 +4,84 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
+from sods_packages.imported.nix_html5lib import nix_html5lib
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_rdflib import nix_rdflib
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_jaraco_classes import nix_jaraco_classes
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_jaraco_collections import nix_jaraco_collections
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_beartype import nix_beartype
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_chardet import nix_chardet
+from sods_packages.imported.nix_boolean_py import nix_boolean_py
+from sods_packages.imported.nix_license_expression import nix_license_expression
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_binaryornot import nix_binaryornot
+from sods_packages.imported.nix_foss_flame import nix_foss_flame
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pdfminer_six import nix_pdfminer_six
+from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_pycryptodome import nix_pycryptodome
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_spdx_tools import nix_spdx_tools
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_uritools import nix_uritools
+from sods_packages.imported.nix_python_magic import nix_python_magic
+from sods_packages.imported.nix_pefile import nix_pefile
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_distutils import nix_distutils
+from sods_packages.imported.nix_typer import nix_typer
+from sods_packages.imported.nix_cachetools import nix_cachetools
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_text_unidecode import nix_text_unidecode
+from sods_packages.imported.nix_xmltodict import nix_xmltodict
+from sods_packages.imported.nix_more_itertools import nix_more_itertools
+from sods_packages.imported.nix_pyicu import nix_pyicu
+from sods_packages.imported.nix_packageurl_python import nix_packageurl_python
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_beautifulsoup4 import nix_beautifulsoup4
+from sods_packages.imported.nix_pbr import nix_pbr
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_fasteners import nix_fasteners
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_appdirs import nix_appdirs
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_semantic_version import nix_semantic_version
+from sods_packages.imported.nix_soupsieve import nix_soupsieve
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_diskcache import nix_diskcache
+from sods_packages.imported.nix_webencodings import nix_webencodings
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_lookup_license = package(
   name='lookup-license',
@@ -17,6 +95,86 @@ nix_lookup_license = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_jaraco_context,
+    nix_html5lib,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_rdflib,
+    nix_toml,
+    nix_jaraco_classes,
+    nix_colorama,
+    nix_jaraco_collections,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_cryptography,
+    nix_beartype,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_annotated_doc,
+    nix_chardet,
+    nix_boolean_py,
+    nix_license_expression,
+    nix_nss_cacert,
+    nix_jaraco_text,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_pyparsing,
+    nix_attrs,
+    nix_binaryornot,
+    nix_foss_flame,
+    nix_click,
+    nix_pdfminer_six,
+    nix_jaraco_functools,
+    nix_mdurl,
+    nix_markupsafe,
+    nix_lxml,
+    nix_referencing,
+    nix_pycryptodome,
+    nix_pyyaml,
+    nix_spdx_tools,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_uritools,
+    nix_python_magic,
+    nix_pefile,
+    nix_jsonschema_specifications,
+    nix_zipp,
+    nix_distutils,
+    nix_typer,
+    nix_cachetools,
+    nix_jinja2,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_text_unidecode,
+    nix_xmltodict,
+    nix_more_itertools,
+    nix_pyicu,
+    nix_packageurl_python,
+    nix_cffi,
+    nix_beautifulsoup4,
+    nix_pbr,
+    nix_wcwidth,
+    nix_fasteners,
+    nix_requests,
+    nix_ply,
+    nix_python3,
+    nix_appdirs,
+    nix_pytest,
+    nix_shellingham,
+    nix_semantic_version,
+    nix_soupsieve,
+    nix_jsonpath_ng,
+    nix_diskcache,
+    nix_webencodings,
+    nix_rpds_py,
+    nix_certifi,
+    nix_pycparser,
+  ),
   impure_host_toolchain=True,
   synopsis='Python tool to identify license from license text',
   home_page='https://github.com/hesa/lookup-license',
