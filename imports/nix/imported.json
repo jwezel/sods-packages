@@ -166285,6 +166285,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ssh_chat"
   },
+  "ssh-copy-id": {
+    "attr": "ssh-copy-id",
+    "module": "nix_ssh_copy_id",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssh_copy_id"
+  },
   "ssh-ident": {
     "attr": "ssh-ident",
     "module": "nix_ssh_ident",

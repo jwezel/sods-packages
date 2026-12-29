@@ -27093,6 +27093,7 @@ from sods_packages.imported.nix_ssh_agent_switcher import nix_ssh_agent_switcher
 from sods_packages.imported.nix_ssh_agents import nix_ssh_agents
 from sods_packages.imported.nix_ssh_audit import nix_ssh_audit
 from sods_packages.imported.nix_ssh_chat import nix_ssh_chat
+from sods_packages.imported.nix_ssh_copy_id import nix_ssh_copy_id
 from sods_packages.imported.nix_ssh_ident import nix_ssh_ident
 from sods_packages.imported.nix_ssh_import_id import nix_ssh_import_id
 from sods_packages.imported.nix_ssh_key_confirmer import nix_ssh_key_confirmer
@@ -55465,6 +55466,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ssh-agents', nix_ssh_agents),
   ('ssh-audit', nix_ssh_audit),
   ('ssh-chat', nix_ssh_chat),
+  ('ssh-copy-id', nix_ssh_copy_id),
   ('ssh-ident', nix_ssh_ident),
   ('ssh-import-id', nix_ssh_import_id),
   ('ssh-key-confirmer', nix_ssh_key_confirmer),
