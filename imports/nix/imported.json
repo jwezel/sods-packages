@@ -94105,6 +94105,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ktailctl"
   },
+  "ktextaddons": {
+    "attr": "dependency:/nix/store/fpmhn4yna9aacfpk11pgx8njiv9xjks0-ktextaddons-2.3.0.drv",
+    "module": "nix_ktextaddons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ktextaddons"
+  },
   "ktexteditor": {
     "attr": "dependency:/nix/store/6jmj2axycil8dbyw5392ix1cwibl7h37-ktexteditor-6.33.0.drv",
     "module": "nix_ktexteditor",
@@ -149997,11 +150003,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rundeck_cli"
   },
+  "rune": {
+    "attr": "rune",
+    "module": "nix_rune",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rune"
+  },
+  "rune-languageserver": {
+    "attr": "rune-languageserver",
+    "module": "nix_rune_languageserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rune_languageserver"
+  },
+  "runelite": {
+    "attr": "runelite",
+    "module": "nix_runelite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runelite"
+  },
+  "runiq": {
+    "attr": "runiq",
+    "module": "nix_runiq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runiq"
+  },
+  "runit": {
+    "attr": "runit",
+    "module": "nix_runit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runit"
+  },
+  "runitor": {
+    "attr": "runitor",
+    "module": "nix_runitor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runitor"
+  },
+  "runmd": {
+    "attr": "runmd",
+    "module": "nix_runmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runmd"
+  },
+  "runme": {
+    "attr": "runme",
+    "module": "nix_runme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runme"
+  },
+  "runn": {
+    "attr": "runn",
+    "module": "nix_runn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runn"
+  },
+  "runningx": {
+    "attr": "runningx",
+    "module": "nix_runningx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runningx"
+  },
+  "runpodctl": {
+    "attr": "runpodctl",
+    "module": "nix_runpodctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runpodctl"
+  },
   "runs": {
     "attr": "dependency:/nix/store/izdsdyf6bkxi3nlcbr32dkffd0fh4aj0-python3.14-runs-1.2.2.drv",
     "module": "nix_runs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_runs"
+  },
+  "runs-on-cli": {
+    "attr": "runs-on-cli",
+    "module": "nix_runs_on_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runs_on_cli"
   },
   "runtime.any.System.Collections": {
     "attr": "dependency:/nix/store/vlacz71mfbv1cyvbvra0bkjrb2nxgw27-runtime.any.System.Collections-4.3.0.drv",
@@ -150603,11 +150681,77 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni"
   },
+  "runzip": {
+    "attr": "runzip",
+    "module": "nix_runzip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_runzip"
+  },
+  "ruplacer": {
+    "attr": "ruplacer",
+    "module": "nix_ruplacer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ruplacer"
+  },
+  "ruqola": {
+    "attr": "ruqola",
+    "module": "nix_ruqola",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ruqola"
+  },
+  "rura": {
+    "attr": "rura",
+    "module": "nix_rura",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rura"
+  },
   "rure": {
-    "attr": "dependency:/nix/store/ggbmc3bw2k74pn9wba61i8c606grsgcd-rure-0.2.5.drv",
+    "attr": "rure",
     "module": "nix_rure",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rure"
+  },
+  "ruri": {
+    "attr": "ruri",
+    "module": "nix_ruri",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ruri"
+  },
+  "rush": {
+    "attr": "rush",
+    "module": "nix_rush",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rush"
+  },
+  "rush-lyrics": {
+    "attr": "rush-lyrics",
+    "module": "nix_rush_lyrics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rush_lyrics"
+  },
+  "rush-parallel": {
+    "attr": "rush-parallel",
+    "module": "nix_rush_parallel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rush_parallel"
+  },
+  "russ": {
+    "attr": "russ",
+    "module": "nix_russ",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_russ"
+  },
+  "rust-addr2line": {
+    "attr": "rust-addr2line",
+    "module": "nix_rust_addr2line",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_addr2line"
+  },
+  "rust-analyzer": {
+    "attr": "rust-analyzer",
+    "module": "nix_rust_analyzer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rust_analyzer"
   },
   "rust-bindgen-unwrapped": {
     "attr": "dependency:/nix/store/m1lr48g39jbdw7zp5nci1nav2wsjrf1f-rust-bindgen-unwrapped-0.72.1.drv",

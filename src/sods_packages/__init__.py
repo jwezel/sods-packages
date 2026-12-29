@@ -15372,6 +15372,7 @@ from sods_packages.imported.nix_ksuperkey import nix_ksuperkey
 from sods_packages.imported.nix_ksvg import nix_ksvg
 from sods_packages.imported.nix_kt import nix_kt
 from sods_packages.imported.nix_ktailctl import nix_ktailctl
+from sods_packages.imported.nix_ktextaddons import nix_ktextaddons
 from sods_packages.imported.nix_ktexteditor import nix_ktexteditor
 from sods_packages.imported.nix_ktextwidgets import nix_ktextwidgets
 from sods_packages.imported.nix_ktfmt import nix_ktfmt
@@ -24425,7 +24426,19 @@ from sods_packages.imported.nix_runc import nix_runc
 from sods_packages.imported.nix_rund import nix_rund
 from sods_packages.imported.nix_rundeck import nix_rundeck
 from sods_packages.imported.nix_rundeck_cli import nix_rundeck_cli
+from sods_packages.imported.nix_rune import nix_rune
+from sods_packages.imported.nix_rune_languageserver import nix_rune_languageserver
+from sods_packages.imported.nix_runelite import nix_runelite
+from sods_packages.imported.nix_runiq import nix_runiq
+from sods_packages.imported.nix_runit import nix_runit
+from sods_packages.imported.nix_runitor import nix_runitor
+from sods_packages.imported.nix_runmd import nix_runmd
+from sods_packages.imported.nix_runme import nix_runme
+from sods_packages.imported.nix_runn import nix_runn
+from sods_packages.imported.nix_runningx import nix_runningx
+from sods_packages.imported.nix_runpodctl import nix_runpodctl
 from sods_packages.imported.nix_runs import nix_runs
+from sods_packages.imported.nix_runs_on_cli import nix_runs_on_cli
 from sods_packages.imported.nix_runtime_any_System_Collections import nix_runtime_any_System_Collections
 from sods_packages.imported.nix_runtime_any_System_Diagnostics_Tools import nix_runtime_any_System_Diagnostics_Tools
 from sods_packages.imported.nix_runtime_any_System_Diagnostics_Tracing import nix_runtime_any_System_Diagnostics_Tracing
@@ -24526,7 +24539,18 @@ from sods_packages.imported.nix_runtime_unix_System_Runtime_Extensions import ni
 from sods_packages.imported.nix_runtime_win_arm64_runtime_native_System_Data_SqlClient_sni import nix_runtime_win_arm64_runtime_native_System_Data_SqlClient_sni
 from sods_packages.imported.nix_runtime_win_x64_runtime_native_System_Data_SqlClient_sni import nix_runtime_win_x64_runtime_native_System_Data_SqlClient_sni
 from sods_packages.imported.nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni import nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni
+from sods_packages.imported.nix_runzip import nix_runzip
+from sods_packages.imported.nix_ruplacer import nix_ruplacer
+from sods_packages.imported.nix_ruqola import nix_ruqola
+from sods_packages.imported.nix_rura import nix_rura
 from sods_packages.imported.nix_rure import nix_rure
+from sods_packages.imported.nix_ruri import nix_ruri
+from sods_packages.imported.nix_rush import nix_rush
+from sods_packages.imported.nix_rush_lyrics import nix_rush_lyrics
+from sods_packages.imported.nix_rush_parallel import nix_rush_parallel
+from sods_packages.imported.nix_russ import nix_russ
+from sods_packages.imported.nix_rust_addr2line import nix_rust_addr2line
+from sods_packages.imported.nix_rust_analyzer import nix_rust_analyzer
 from sods_packages.imported.nix_rust_bindgen_unwrapped import nix_rust_bindgen_unwrapped
 from sods_packages.imported.nix_rust_cbindgen import nix_rust_cbindgen
 from sods_packages.imported.nix_rust_lib_localsend_app import nix_rust_lib_localsend_app
@@ -41375,6 +41399,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ksvg', nix_ksvg),
   ('kt', nix_kt),
   ('ktailctl', nix_ktailctl),
+  ('ktextaddons', nix_ktextaddons),
   ('ktexteditor', nix_ktexteditor),
   ('ktextwidgets', nix_ktextwidgets),
   ('ktfmt', nix_ktfmt),
@@ -50428,7 +50453,19 @@ PACKAGES: Map[str, Package] = Map([
   ('rund', nix_rund),
   ('rundeck', nix_rundeck),
   ('rundeck-cli', nix_rundeck_cli),
+  ('rune', nix_rune),
+  ('rune-languageserver', nix_rune_languageserver),
+  ('runelite', nix_runelite),
+  ('runiq', nix_runiq),
+  ('runit', nix_runit),
+  ('runitor', nix_runitor),
+  ('runmd', nix_runmd),
+  ('runme', nix_runme),
+  ('runn', nix_runn),
+  ('runningx', nix_runningx),
+  ('runpodctl', nix_runpodctl),
   ('runs', nix_runs),
+  ('runs-on-cli', nix_runs_on_cli),
   ('runtime.any.System.Collections', nix_runtime_any_System_Collections),
   ('runtime.any.System.Diagnostics.Tools', nix_runtime_any_System_Diagnostics_Tools),
   ('runtime.any.System.Diagnostics.Tracing', nix_runtime_any_System_Diagnostics_Tracing),
@@ -50529,7 +50566,18 @@ PACKAGES: Map[str, Package] = Map([
   ('runtime.win-arm64.runtime.native.System.Data.SqlClient.sni', nix_runtime_win_arm64_runtime_native_System_Data_SqlClient_sni),
   ('runtime.win-x64.runtime.native.System.Data.SqlClient.sni', nix_runtime_win_x64_runtime_native_System_Data_SqlClient_sni),
   ('runtime.win-x86.runtime.native.System.Data.SqlClient.sni', nix_runtime_win_x86_runtime_native_System_Data_SqlClient_sni),
+  ('runzip', nix_runzip),
+  ('ruplacer', nix_ruplacer),
+  ('ruqola', nix_ruqola),
+  ('rura', nix_rura),
   ('rure', nix_rure),
+  ('ruri', nix_ruri),
+  ('rush', nix_rush),
+  ('rush-lyrics', nix_rush_lyrics),
+  ('rush-parallel', nix_rush_parallel),
+  ('russ', nix_russ),
+  ('rust-addr2line', nix_rust_addr2line),
+  ('rust-analyzer', nix_rust_analyzer),
   ('rust-bindgen-unwrapped', nix_rust_bindgen_unwrapped),
   ('rust-cbindgen', nix_rust_cbindgen),
   ('rust_lib_localsend_app', nix_rust_lib_localsend_app),
