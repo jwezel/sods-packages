@@ -16322,6 +16322,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Readonly_XS"
   },
+  "Real-ESRGAN-ncnn-vulkan": {
+    "attr": "realesrgan-ncnn-vulkan",
+    "module": "nix_Real_ESRGAN_ncnn_vulkan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Real_ESRGAN_ncnn_vulkan"
+  },
   "Realm": {
     "attr": "dependency:/nix/store/ywi5psfs7y0graz8dcmw0a1ivfmr6drr-Realm-20.1.0.drv",
     "module": "nix_Realm",
@@ -143872,11 +143878,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_read_it_later"
   },
+  "readability-cli": {
+    "attr": "readability-cli",
+    "module": "nix_readability_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_readability_cli"
+  },
+  "readability-extractor": {
+    "attr": "readability-extractor",
+    "module": "nix_readability_extractor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_readability_extractor"
+  },
   "readability-lxml": {
     "attr": "dependency:/nix/store/hhaarvi8gqvig4mndi4nc6fwfgwqiqgy-python3.14-readability-lxml-0.9.drv",
     "module": "nix_readability_lxml",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_readability_lxml"
+  },
+  "readarr": {
+    "attr": "readarr",
+    "module": "nix_readarr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_readarr"
   },
   "readchar": {
     "attr": "dependency:/nix/store/jzlakqhc3kaw7gi17v3yq7k1r80drdhg-python3.14-readchar-4.2.1.drv",
@@ -143884,11 +143908,53 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_readchar"
   },
+  "readeck": {
+    "attr": "readeck",
+    "module": "nix_readeck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_readeck"
+  },
+  "reader": {
+    "attr": "reader",
+    "module": "nix_reader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reader"
+  },
   "readerwriterqueue": {
-    "attr": "dependency:/nix/store/qk1cahwlykx15rwlnrnk1450rldrkh1l-readerwriterqueue-1.0.6-2024-07-09.drv",
+    "attr": "readerwriterqueue",
     "module": "nix_readerwriterqueue",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_readerwriterqueue"
+  },
+  "readest": {
+    "attr": "readest",
+    "module": "nix_readest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_readest"
+  },
+  "readexe": {
+    "attr": "readexe",
+    "module": "nix_readexe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_readexe"
+  },
+  "readexpro": {
+    "attr": "readexpro",
+    "module": "nix_readexpro",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_readexpro"
+  },
+  "readium": {
+    "attr": "readium",
+    "module": "nix_readium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_readium"
+  },
+  "readmdict": {
+    "attr": "readmdict",
+    "module": "nix_readmdict",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_readmdict"
   },
   "readme-renderer": {
     "attr": "dependency:/nix/store/syzgic78jivcinmwb8zbdrrl8gdx8dr7-python3.14-readme-renderer-46.0.drv",
@@ -143897,16 +143963,70 @@
     "variable": "nix_readme_renderer"
   },
   "readosm": {
-    "attr": "dependency:/nix/store/5ddf2jmzsh67vhkqigxb4hx13jyrddiq-readosm-1.1.0a.drv",
+    "attr": "readosm",
     "module": "nix_readosm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_readosm"
   },
+  "readsb": {
+    "attr": "readsb",
+    "module": "nix_readsb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_readsb"
+  },
   "readstat": {
-    "attr": "dependency:/nix/store/p2gqac3cqmm98l4pj9wb2lpsiblxarkc-readstat-1.1.9.drv",
+    "attr": "readstat",
     "module": "nix_readstat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_readstat"
+  },
+  "ready-check": {
+    "attr": "ready-check",
+    "module": "nix_ready_check",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ready_check"
+  },
+  "realTimeConfigQuickScan": {
+    "attr": "real_time_config_quick_scan",
+    "module": "nix_realTimeConfigQuickScan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_realTimeConfigQuickScan"
+  },
+  "realcugan-ncnn-vulkan": {
+    "attr": "realcugan-ncnn-vulkan",
+    "module": "nix_realcugan_ncnn_vulkan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_realcugan_ncnn_vulkan"
+  },
+  "realm": {
+    "attr": "realm",
+    "module": "nix_realm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_realm"
+  },
+  "realmd": {
+    "attr": "realmd",
+    "module": "nix_realmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_realmd"
+  },
+  "realrtcw": {
+    "attr": "realrtcw",
+    "module": "nix_realrtcw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_realrtcw"
+  },
+  "realvnc-vnc-viewer": {
+    "attr": "realvnc-vnc-viewer",
+    "module": "nix_realvnc_vnc_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_realvnc_vnc_viewer"
+  },
+  "reap": {
+    "attr": "reap",
+    "module": "nix_reap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reap"
   },
   "rebar3": {
     "attr": "dependency:/nix/store/rynzrw05nzb9pwdfkx6f07wwrii0idl3-rebar3-3.28.1.drv",
@@ -148953,6 +149073,12 @@
     "module": "nix_telepathy_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_telepathy_glib"
+  },
+  "templ": {
+    "attr": "dependency:/nix/store/gbw5wwzpcxi044h61wbvipl2k7mfx9sp-templ-0.3.1118.drv",
+    "module": "nix_templ",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_templ"
   },
   "templ-foks": {
     "attr": "dependency:/nix/store/g1facv8xdf0awsl8ywkm5kmm4qalwvy9-templ-foks-0.3.833.drv",

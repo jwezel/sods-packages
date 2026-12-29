@@ -2720,6 +2720,7 @@ from sods_packages.imported.nix_ReactiveUI_SourceGenerators_Analyzers_CodeFixes 
 from sods_packages.imported.nix_ReadSharp_Ports_SgmlReader_Core import nix_ReadSharp_Ports_SgmlReader_Core
 from sods_packages.imported.nix_Readonly import nix_Readonly
 from sods_packages.imported.nix_Readonly_XS import nix_Readonly_XS
+from sods_packages.imported.nix_Real_ESRGAN_ncnn_vulkan import nix_Real_ESRGAN_ncnn_vulkan
 from sods_packages.imported.nix_Realm import nix_Realm
 from sods_packages.imported.nix_Redis import nix_Redis
 from sods_packages.imported.nix_Ref_Util import nix_Ref_Util
@@ -23429,12 +23430,31 @@ from sods_packages.imported.nix_reactivex import nix_reactivex
 from sods_packages.imported.nix_reactphysics3d import nix_reactphysics3d
 from sods_packages.imported.nix_read_edid import nix_read_edid
 from sods_packages.imported.nix_read_it_later import nix_read_it_later
+from sods_packages.imported.nix_readability_cli import nix_readability_cli
+from sods_packages.imported.nix_readability_extractor import nix_readability_extractor
 from sods_packages.imported.nix_readability_lxml import nix_readability_lxml
+from sods_packages.imported.nix_readarr import nix_readarr
 from sods_packages.imported.nix_readchar import nix_readchar
+from sods_packages.imported.nix_readeck import nix_readeck
+from sods_packages.imported.nix_reader import nix_reader
 from sods_packages.imported.nix_readerwriterqueue import nix_readerwriterqueue
+from sods_packages.imported.nix_readest import nix_readest
+from sods_packages.imported.nix_readexe import nix_readexe
+from sods_packages.imported.nix_readexpro import nix_readexpro
+from sods_packages.imported.nix_readium import nix_readium
+from sods_packages.imported.nix_readmdict import nix_readmdict
 from sods_packages.imported.nix_readme_renderer import nix_readme_renderer
 from sods_packages.imported.nix_readosm import nix_readosm
+from sods_packages.imported.nix_readsb import nix_readsb
 from sods_packages.imported.nix_readstat import nix_readstat
+from sods_packages.imported.nix_ready_check import nix_ready_check
+from sods_packages.imported.nix_realTimeConfigQuickScan import nix_realTimeConfigQuickScan
+from sods_packages.imported.nix_realcugan_ncnn_vulkan import nix_realcugan_ncnn_vulkan
+from sods_packages.imported.nix_realm import nix_realm
+from sods_packages.imported.nix_realmd import nix_realmd
+from sods_packages.imported.nix_realrtcw import nix_realrtcw
+from sods_packages.imported.nix_realvnc_vnc_viewer import nix_realvnc_vnc_viewer
+from sods_packages.imported.nix_reap import nix_reap
 from sods_packages.imported.nix_rebar3 import nix_rebar3
 from sods_packages.imported.nix_rebase import nix_rebase
 from sods_packages.imported.nix_recaptcha import nix_recaptcha
@@ -24274,6 +24294,7 @@ from sods_packages.imported.nix_teamtype import nix_teamtype
 from sods_packages.imported.nix_tecla import nix_tecla
 from sods_packages.imported.nix_tecla_1_6_3 import nix_tecla_1_6_3
 from sods_packages.imported.nix_telepathy_glib import nix_telepathy_glib
+from sods_packages.imported.nix_templ import nix_templ
 from sods_packages.imported.nix_templ_foks import nix_templ_foks
 from sods_packages.imported.nix_template_glib import nix_template_glib
 from sods_packages.imported.nix_template_haskell_compat_v0208 import nix_template_haskell_compat_v0208
@@ -27860,6 +27881,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ReadSharp.Ports.SgmlReader.Core', nix_ReadSharp_Ports_SgmlReader_Core),
   ('Readonly', nix_Readonly),
   ('Readonly-XS', nix_Readonly_XS),
+  ('Real-ESRGAN-ncnn-vulkan', nix_Real_ESRGAN_ncnn_vulkan),
   ('Realm', nix_Realm),
   ('Redis', nix_Redis),
   ('Ref-Util', nix_Ref_Util),
@@ -48569,12 +48591,31 @@ PACKAGES: Map[str, Package] = Map([
   ('reactphysics3d', nix_reactphysics3d),
   ('read-edid', nix_read_edid),
   ('read-it-later', nix_read_it_later),
+  ('readability-cli', nix_readability_cli),
+  ('readability-extractor', nix_readability_extractor),
   ('readability-lxml', nix_readability_lxml),
+  ('readarr', nix_readarr),
   ('readchar', nix_readchar),
+  ('readeck', nix_readeck),
+  ('reader', nix_reader),
   ('readerwriterqueue', nix_readerwriterqueue),
+  ('readest', nix_readest),
+  ('readexe', nix_readexe),
+  ('readexpro', nix_readexpro),
+  ('readium', nix_readium),
+  ('readmdict', nix_readmdict),
   ('readme-renderer', nix_readme_renderer),
   ('readosm', nix_readosm),
+  ('readsb', nix_readsb),
   ('readstat', nix_readstat),
+  ('ready-check', nix_ready_check),
+  ('realTimeConfigQuickScan', nix_realTimeConfigQuickScan),
+  ('realcugan-ncnn-vulkan', nix_realcugan_ncnn_vulkan),
+  ('realm', nix_realm),
+  ('realmd', nix_realmd),
+  ('realrtcw', nix_realrtcw),
+  ('realvnc-vnc-viewer', nix_realvnc_vnc_viewer),
+  ('reap', nix_reap),
   ('rebar3', nix_rebar3),
   ('rebase', nix_rebase),
   ('recaptcha', nix_recaptcha),
@@ -49414,6 +49455,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tecla', nix_tecla),
   ('tecla-1.6.3', nix_tecla_1_6_3),
   ('telepathy-glib', nix_telepathy_glib),
+  ('templ', nix_templ),
   ('templ-foks', nix_templ_foks),
   ('template-glib', nix_template_glib),
   ('template-haskell-compat-v0208', nix_template_haskell_compat_v0208),
