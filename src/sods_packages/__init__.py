@@ -10200,6 +10200,7 @@ from sods_packages.imported.nix_file_picker_11_0_2 import nix_file_picker_11_0_2
 from sods_packages.imported.nix_file_picker_11_0_3 import nix_file_picker_11_0_3
 from sods_packages.imported.nix_file_picker_12_3_0 import nix_file_picker_12_3_0
 from sods_packages.imported.nix_file_picker_13_3_3 import nix_file_picker_13_3_3
+from sods_packages.imported.nix_file_picker_8_1_4 import nix_file_picker_8_1_4
 from sods_packages.imported.nix_filebeat import nix_filebeat
 from sods_packages.imported.nix_filebench import nix_filebench
 from sods_packages.imported.nix_filebot import nix_filebot
@@ -23145,6 +23146,7 @@ from sods_packages.imported.nix_quich import nix_quich
 from sods_packages.imported.nix_quick_lint_js import nix_quick_lint_js
 from sods_packages.imported.nix_quick_lookup import nix_quick_lookup
 from sods_packages.imported.nix_quick_sasl import nix_quick_sasl
+from sods_packages.imported.nix_quick_webapps import nix_quick_webapps
 from sods_packages.imported.nix_quickcheck_assertions import nix_quickcheck_assertions
 from sods_packages.imported.nix_quickcheck_classes import nix_quickcheck_classes
 from sods_packages.imported.nix_quickcheck_classes_base import nix_quickcheck_classes_base
@@ -23153,10 +23155,29 @@ from sods_packages.imported.nix_quickcheck_io import nix_quickcheck_io
 from sods_packages.imported.nix_quickcheck_text import nix_quickcheck_text
 from sods_packages.imported.nix_quickcheck_unicode import nix_quickcheck_unicode
 from sods_packages.imported.nix_quickder import nix_quickder
+from sods_packages.imported.nix_quickemu import nix_quickemu
+from sods_packages.imported.nix_quickfix import nix_quickfix
+from sods_packages.imported.nix_quickgui import nix_quickgui
+from sods_packages.imported.nix_quickjs import nix_quickjs
+from sods_packages.imported.nix_quickjs_ng import nix_quickjs_ng
 from sods_packages.imported.nix_quickmem import nix_quickmem
+from sods_packages.imported.nix_quicksand import nix_quicksand
 from sods_packages.imported.nix_quickshell import nix_quickshell
+from sods_packages.imported.nix_quicktemplate import nix_quicktemplate
+from sods_packages.imported.nix_quicktun import nix_quicktun
+from sods_packages.imported.nix_quicktype import nix_quicktype
+from sods_packages.imported.nix_quickwit import nix_quickwit
+from sods_packages.imported.nix_quiet import nix_quiet
+from sods_packages.imported.nix_quill import nix_quill
+from sods_packages.imported.nix_quill_log import nix_quill_log
+from sods_packages.imported.nix_quill_qr import nix_quill_qr
 from sods_packages.imported.nix_quilt import nix_quilt
+from sods_packages.imported.nix_quint import nix_quint
+from sods_packages.imported.nix_quintom_cursor_theme import nix_quintom_cursor_theme
+from sods_packages.imported.nix_quinze import nix_quinze
 from sods_packages.imported.nix_quirc import nix_quirc
+from sods_packages.imported.nix_quisk import nix_quisk
+from sods_packages.imported.nix_quiver_launcher_unwrapped import nix_quiver_launcher_unwrapped
 from sods_packages.imported.nix_quota import nix_quota
 from sods_packages.imported.nix_quote_quot import nix_quote_quot
 from sods_packages.imported.nix_qwt import nix_qwt
@@ -35115,6 +35136,7 @@ PACKAGES: Map[str, Package] = Map([
   ('file_picker-11.0.3', nix_file_picker_11_0_3),
   ('file_picker-12.3.0', nix_file_picker_12_3_0),
   ('file_picker-13.3.3', nix_file_picker_13_3_3),
+  ('file_picker-8.1.4', nix_file_picker_8_1_4),
   ('filebeat', nix_filebeat),
   ('filebench', nix_filebench),
   ('filebot', nix_filebot),
@@ -48060,6 +48082,7 @@ PACKAGES: Map[str, Package] = Map([
   ('quick-lint-js', nix_quick_lint_js),
   ('quick-lookup', nix_quick_lookup),
   ('quick-sasl', nix_quick_sasl),
+  ('quick-webapps', nix_quick_webapps),
   ('quickcheck-assertions', nix_quickcheck_assertions),
   ('quickcheck-classes', nix_quickcheck_classes),
   ('quickcheck-classes-base', nix_quickcheck_classes_base),
@@ -48068,10 +48091,29 @@ PACKAGES: Map[str, Package] = Map([
   ('quickcheck-text', nix_quickcheck_text),
   ('quickcheck-unicode', nix_quickcheck_unicode),
   ('quickder', nix_quickder),
+  ('quickemu', nix_quickemu),
+  ('quickfix', nix_quickfix),
+  ('quickgui', nix_quickgui),
+  ('quickjs', nix_quickjs),
+  ('quickjs-ng', nix_quickjs_ng),
   ('quickmem', nix_quickmem),
+  ('quicksand', nix_quicksand),
   ('quickshell', nix_quickshell),
+  ('quicktemplate', nix_quicktemplate),
+  ('quicktun', nix_quicktun),
+  ('quicktype', nix_quicktype),
+  ('quickwit', nix_quickwit),
+  ('quiet', nix_quiet),
+  ('quill', nix_quill),
+  ('quill-log', nix_quill_log),
+  ('quill-qr', nix_quill_qr),
   ('quilt', nix_quilt),
+  ('quint', nix_quint),
+  ('quintom-cursor-theme', nix_quintom_cursor_theme),
+  ('quinze', nix_quinze),
   ('quirc', nix_quirc),
+  ('quisk', nix_quisk),
+  ('quiver-launcher-unwrapped', nix_quiver_launcher_unwrapped),
   ('quota', nix_quota),
   ('quote-quot', nix_quote_quot),
   ('qwt', nix_qwt),
