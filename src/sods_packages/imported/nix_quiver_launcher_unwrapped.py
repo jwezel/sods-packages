@@ -4,6 +4,15 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods.pkgs import bzip2
+from sods_packages.imported.nix_libayatana_appindicator import nix_libayatana_appindicator
+from sods_packages.imported.nix_pnpm_10_34_7 import nix_pnpm_10_34_7
+from sods_packages.imported.nix_webkitgtk import nix_webkitgtk
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_glib_networking import nix_glib_networking
+from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
+from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
 
 nix_quiver_launcher_unwrapped = package(
   name='quiver-launcher-unwrapped',
@@ -16,6 +25,17 @@ nix_quiver_launcher_unwrapped = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  inputs=(
+    bzip2,
+    nix_libayatana_appindicator,
+    nix_pnpm_10_34_7,
+    nix_webkitgtk,
+    nix_dbus,
+    nix_rustc,
+    nix_glib_networking,
+    nix_cargo_1_99_1,
+    nix_nodejs_24_22_3,
+  ),
   impure_host_toolchain=True,
   synopsis='Launcher for downloading, installing, and running apps from GitHub and GitLab releases',
   home_page='https://quiverlauncher.com',

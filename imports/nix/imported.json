@@ -141705,6 +141705,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qtscxml"
   },
+  "qtscxml-5.15.19": {
+    "attr": "dependency:/nix/store/1rgz2i0ymixvdjxpn4vxbm0v03rl5cyz-qtscxml-5.15.19.drv",
+    "module": "nix_qtscxml_5_15_19",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qtscxml_5_15_19"
+  },
   "qtsensors": {
     "attr": "dependency:/nix/store/nbrrxcs0762rb0j5fqqjf6hwlm19jiz7-qtsensors-6.12.1.drv",
     "module": "nix_qtsensors",
@@ -142330,13 +142336,49 @@
     "variable": "nix_quisk"
   },
   "quiver-launcher-unwrapped": {
-    "attr": "quiver-launcher",
+    "attr": "quiver-launcher-unwrapped",
     "module": "nix_quiver_launcher_unwrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_quiver_launcher_unwrapped"
   },
+  "quivira": {
+    "attr": "quivira",
+    "module": "nix_quivira",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quivira"
+  },
+  "quodlibet": {
+    "attr": "quodlibet",
+    "module": "nix_quodlibet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quodlibet"
+  },
+  "quodlibet-full": {
+    "attr": "quodlibet-full",
+    "module": "nix_quodlibet_full",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quodlibet_full"
+  },
+  "quodlibet-without-gst-plugins": {
+    "attr": "quodlibet-without-gst-plugins",
+    "module": "nix_quodlibet_without_gst_plugins",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quodlibet_without_gst_plugins"
+  },
+  "quodlibet-xine": {
+    "attr": "quodlibet-xine",
+    "module": "nix_quodlibet_xine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quodlibet_xine"
+  },
+  "quodlibet-xine-full": {
+    "attr": "quodlibet-xine-full",
+    "module": "nix_quodlibet_xine_full",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quodlibet_xine_full"
+  },
   "quota": {
-    "attr": "linuxquota",
+    "attr": "quota",
     "module": "nix_quota",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_quota"
@@ -142346,6 +142388,51 @@
     "module": "nix_quote_quot",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_quote_quot"
+  },
+  "qusb2snes": {
+    "attr": "qusb2snes",
+    "module": "nix_qusb2snes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qusb2snes"
+  },
+  "qutebrowser": {
+    "aliases": [
+      "qutebrowser-qt5"
+    ],
+    "attr": "qutebrowser",
+    "module": "nix_qutebrowser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qutebrowser"
+  },
+  "qvge": {
+    "attr": "qvge",
+    "module": "nix_qvge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qvge"
+  },
+  "qview": {
+    "attr": "qview",
+    "module": "nix_qview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qview"
+  },
+  "qwen-code": {
+    "attr": "qwen-code",
+    "module": "nix_qwen_code",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qwen_code"
+  },
+  "qwertone": {
+    "attr": "qwertone",
+    "module": "nix_qwertone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qwertone"
+  },
+  "qwerty-fr": {
+    "attr": "qwerty-fr",
+    "module": "nix_qwerty_fr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qwerty_fr"
   },
   "qwt": {
     "attr": "dependency:/nix/store/m7w4mc7diq5v8jg24g6m4pkrk5zjx1nn-qwt-6.1.6.drv",
@@ -142359,17 +142446,59 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qwt_6_3_0"
   },
+  "qxmledit": {
+    "attr": "qxmledit",
+    "module": "nix_qxmledit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qxmledit"
+  },
   "qxmpp": {
-    "attr": "dependency:/nix/store/677aiai8ybqixp999nk7srfml1xals6n-qxmpp-1.17.2.drv",
+    "attr": "qxmpp",
     "module": "nix_qxmpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qxmpp"
+  },
+  "qzdl": {
+    "attr": "qzdl",
+    "module": "nix_qzdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qzdl"
   },
   "qzxing": {
     "attr": "dependency:/nix/store/v7kzi94zwm2c0g5478yd9g89ci7a7vvs-qzxing-3.3.0.drv",
     "module": "nix_qzxing",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qzxing"
+  },
+  "r10k": {
+    "attr": "r10k",
+    "module": "nix_r10k",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_r10k"
+  },
+  "r2mod_cli": {
+    "attr": "r2mod_cli",
+    "module": "nix_r2mod_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_r2mod_cli"
+  },
+  "r2modman": {
+    "attr": "r2modman",
+    "module": "nix_r2modman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_r2modman"
+  },
+  "r3ctl": {
+    "attr": "r3ctl",
+    "module": "nix_r3ctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_r3ctl"
+  },
+  "r53-ddns": {
+    "attr": "r53-ddns",
+    "module": "nix_r53_ddns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_r53_ddns"
   },
   "rabbitmq-c": {
     "attr": "dependency:/nix/store/lncqvdb4vs13jjk0kyqq6d2mr9wzrxcw-rabbitmq-c-0.15.0.drv",
@@ -143105,6 +143234,12 @@
     "module": "nix_rhino",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rhino"
+  },
+  "rhttp": {
+    "attr": "rHttp",
+    "module": "nix_rhttp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rhttp"
   },
   "rich": {
     "attr": "dependency:/nix/store/151pkzwh3x0p4g5fcb01zpbsmi431nvs-python3.14-rich-15.0.0.drv",

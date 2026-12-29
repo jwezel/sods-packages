@@ -23074,6 +23074,7 @@ from sods_packages.imported.nix_qtremoteobjects import nix_qtremoteobjects
 from sods_packages.imported.nix_qtscrcpy import nix_qtscrcpy
 from sods_packages.imported.nix_qtscript import nix_qtscript
 from sods_packages.imported.nix_qtscxml import nix_qtscxml
+from sods_packages.imported.nix_qtscxml_5_15_19 import nix_qtscxml_5_15_19
 from sods_packages.imported.nix_qtsensors import nix_qtsensors
 from sods_packages.imported.nix_qtsensors_5_15_19 import nix_qtsensors_5_15_19
 from sods_packages.imported.nix_qtserialbus import nix_qtserialbus
@@ -23178,12 +23179,32 @@ from sods_packages.imported.nix_quinze import nix_quinze
 from sods_packages.imported.nix_quirc import nix_quirc
 from sods_packages.imported.nix_quisk import nix_quisk
 from sods_packages.imported.nix_quiver_launcher_unwrapped import nix_quiver_launcher_unwrapped
+from sods_packages.imported.nix_quivira import nix_quivira
+from sods_packages.imported.nix_quodlibet import nix_quodlibet
+from sods_packages.imported.nix_quodlibet_full import nix_quodlibet_full
+from sods_packages.imported.nix_quodlibet_without_gst_plugins import nix_quodlibet_without_gst_plugins
+from sods_packages.imported.nix_quodlibet_xine import nix_quodlibet_xine
+from sods_packages.imported.nix_quodlibet_xine_full import nix_quodlibet_xine_full
 from sods_packages.imported.nix_quota import nix_quota
 from sods_packages.imported.nix_quote_quot import nix_quote_quot
+from sods_packages.imported.nix_qusb2snes import nix_qusb2snes
+from sods_packages.imported.nix_qutebrowser import nix_qutebrowser
+from sods_packages.imported.nix_qvge import nix_qvge
+from sods_packages.imported.nix_qview import nix_qview
+from sods_packages.imported.nix_qwen_code import nix_qwen_code
+from sods_packages.imported.nix_qwertone import nix_qwertone
+from sods_packages.imported.nix_qwerty_fr import nix_qwerty_fr
 from sods_packages.imported.nix_qwt import nix_qwt
 from sods_packages.imported.nix_qwt_6_3_0 import nix_qwt_6_3_0
+from sods_packages.imported.nix_qxmledit import nix_qxmledit
 from sods_packages.imported.nix_qxmpp import nix_qxmpp
+from sods_packages.imported.nix_qzdl import nix_qzdl
 from sods_packages.imported.nix_qzxing import nix_qzxing
+from sods_packages.imported.nix_r10k import nix_r10k
+from sods_packages.imported.nix_r2mod_cli import nix_r2mod_cli
+from sods_packages.imported.nix_r2modman import nix_r2modman
+from sods_packages.imported.nix_r3ctl import nix_r3ctl
+from sods_packages.imported.nix_r53_ddns import nix_r53_ddns
 from sods_packages.imported.nix_rabbitmq_c import nix_rabbitmq_c
 from sods_packages.imported.nix_rabbitmq_exporter import nix_rabbitmq_exporter
 from sods_packages.imported.nix_radare2 import nix_radare2
@@ -23305,6 +23326,7 @@ from sods_packages.imported.nix_rfc3987_syntax import nix_rfc3987_syntax
 from sods_packages.imported.nix_rgbds import nix_rgbds
 from sods_packages.imported.nix_rhash import nix_rhash
 from sods_packages.imported.nix_rhino import nix_rhino
+from sods_packages.imported.nix_rhttp import nix_rhttp
 from sods_packages.imported.nix_rich import nix_rich
 from sods_packages.imported.nix_rich_argparse import nix_rich_argparse
 from sods_packages.imported.nix_rich_click import nix_rich_click
@@ -48010,6 +48032,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtscrcpy', nix_qtscrcpy),
   ('qtscript', nix_qtscript),
   ('qtscxml', nix_qtscxml),
+  ('qtscxml-5.15.19', nix_qtscxml_5_15_19),
   ('qtsensors', nix_qtsensors),
   ('qtsensors-5.15.19', nix_qtsensors_5_15_19),
   ('qtserialbus', nix_qtserialbus),
@@ -48114,12 +48137,32 @@ PACKAGES: Map[str, Package] = Map([
   ('quirc', nix_quirc),
   ('quisk', nix_quisk),
   ('quiver-launcher-unwrapped', nix_quiver_launcher_unwrapped),
+  ('quivira', nix_quivira),
+  ('quodlibet', nix_quodlibet),
+  ('quodlibet-full', nix_quodlibet_full),
+  ('quodlibet-without-gst-plugins', nix_quodlibet_without_gst_plugins),
+  ('quodlibet-xine', nix_quodlibet_xine),
+  ('quodlibet-xine-full', nix_quodlibet_xine_full),
   ('quota', nix_quota),
   ('quote-quot', nix_quote_quot),
+  ('qusb2snes', nix_qusb2snes),
+  ('qutebrowser', nix_qutebrowser),
+  ('qvge', nix_qvge),
+  ('qview', nix_qview),
+  ('qwen-code', nix_qwen_code),
+  ('qwertone', nix_qwertone),
+  ('qwerty-fr', nix_qwerty_fr),
   ('qwt', nix_qwt),
   ('qwt-6.3.0', nix_qwt_6_3_0),
+  ('qxmledit', nix_qxmledit),
   ('qxmpp', nix_qxmpp),
+  ('qzdl', nix_qzdl),
   ('qzxing', nix_qzxing),
+  ('r10k', nix_r10k),
+  ('r2mod_cli', nix_r2mod_cli),
+  ('r2modman', nix_r2modman),
+  ('r3ctl', nix_r3ctl),
+  ('r53-ddns', nix_r53_ddns),
   ('rabbitmq-c', nix_rabbitmq_c),
   ('rabbitmq_exporter', nix_rabbitmq_exporter),
   ('radare2', nix_radare2),
@@ -48241,6 +48284,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rgbds', nix_rgbds),
   ('rhash', nix_rhash),
   ('rhino', nix_rhino),
+  ('rhttp', nix_rhttp),
   ('rich', nix_rich),
   ('rich-argparse', nix_rich_argparse),
   ('rich-click', nix_rich_click),
