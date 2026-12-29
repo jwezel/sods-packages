@@ -9,6 +9,43 @@ from sods_packages.imported.nix_expat import nix_expat
 from sods.pkgs import zlib
 from sods_packages.imported.nix_vtk import nix_vtk
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
+from sods_packages.imported.nix_pugixml import nix_pugixml
+from sods_packages.imported.nix_viskores import nix_viskores
+from sods_packages.imported.nix_verdict import nix_verdict
+from sods_packages.imported.nix_libtheora import nix_libtheora
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_netcdf import nix_netcdf
+from sods_packages.imported.nix_libvorbis import nix_libvorbis
+from sods_packages.imported.nix_cgns import nix_cgns
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_catalyst import nix_catalyst
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_exprtk import nix_exprtk
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_gl2ps import nix_gl2ps
+from sods_packages.imported.nix_boost import nix_boost
+from sods_packages.imported.nix_cli11 import nix_cli11
+from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
+from sods_packages.imported.nix_adios2 import nix_adios2
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_onetbb import nix_onetbb
+from sods_packages.imported.nix_hdf5_cpp import nix_hdf5_cpp
+from sods_packages.imported.nix_proj import nix_proj
+from sods_packages.imported.nix_openslide import nix_openslide
+from sods_packages.imported.nix_libharu import nix_libharu
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_utf8cpp import nix_utf8cpp
+from sods_packages.imported.nix_jsoncpp import nix_jsoncpp
+from sods_packages.imported.nix_double_conversion import nix_double_conversion
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_gdcm = package(
   name='gdcm',
@@ -27,6 +64,43 @@ nix_gdcm = package(
     zlib,
     nix_vtk,
     nix_openjpeg,
+    nix_pugixml,
+    nix_viskores,
+    nix_verdict,
+    nix_libtheora,
+    nix_brotli,
+    nix_netcdf,
+    nix_libvorbis,
+    nix_cgns,
+    nix_freetype,
+    nix_catalyst,
+    nix_libx11,
+    nix_exprtk,
+    nix_lerc,
+    nix_gl2ps,
+    nix_boost,
+    nix_cli11,
+    nix_nlohmann_json,
+    nix_adios2,
+    nix_libogg,
+    nix_lz4,
+    nix_onetbb,
+    nix_hdf5_cpp,
+    nix_proj,
+    nix_openslide,
+    nix_libharu,
+    nix_libtiff,
+    nix_cmake,
+    nix_xorgproto,
+    nix_eigen,
+    nix_utf8cpp,
+    nix_jsoncpp,
+    nix_double_conversion,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_libwebp,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Grassroots cross-platform DICOM implementation',

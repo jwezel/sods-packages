@@ -25802,9 +25802,24 @@ from sods_packages.imported.nix_simple_sendfile import nix_simple_sendfile
 from sods_packages.imported.nix_simple_tpm_pk11 import nix_simple_tpm_pk11
 from sods_packages.imported.nix_simple_websocket import nix_simple_websocket
 from sods_packages.imported.nix_simplebluez import nix_simplebluez
+from sods_packages.imported.nix_simpledbus import nix_simpledbus
 from sods_packages.imported.nix_simpleeval import nix_simpleeval
+from sods_packages.imported.nix_simplehttp2server import nix_simplehttp2server
 from sods_packages.imported.nix_simpleini import nix_simpleini
+from sods_packages.imported.nix_simpleitk import nix_simpleitk
 from sods_packages.imported.nix_simplejson import nix_simplejson
+from sods_packages.imported.nix_simplenes import nix_simplenes
+from sods_packages.imported.nix_simplenote import nix_simplenote
+from sods_packages.imported.nix_simpleproxy import nix_simpleproxy
+from sods_packages.imported.nix_simplescreenrecorder import nix_simplescreenrecorder
+from sods_packages.imported.nix_simplex_chat_desktop import nix_simplex_chat_desktop
+from sods_packages.imported.nix_simplotask import nix_simplotask
+from sods_packages.imported.nix_simulide import nix_simulide
+from sods_packages.imported.nix_simutrans import nix_simutrans
+from sods_packages.imported.nix_sing_box import nix_sing_box
+from sods_packages.imported.nix_sing_box_dashboard import nix_sing_box_dashboard
+from sods_packages.imported.nix_sing_geosite import nix_sing_geosite
+from sods_packages.imported.nix_single_file_cli import nix_single_file_cli
 from sods_packages.imported.nix_singleton_bool import nix_singleton_bool
 from sods_packages.imported.nix_singular import nix_singular
 from sods_packages.imported.nix_sip import nix_sip
@@ -52896,9 +52911,24 @@ PACKAGES: Map[str, Package] = Map([
   ('simple-tpm-pk11', nix_simple_tpm_pk11),
   ('simple-websocket', nix_simple_websocket),
   ('simplebluez', nix_simplebluez),
+  ('simpledbus', nix_simpledbus),
   ('simpleeval', nix_simpleeval),
+  ('simplehttp2server', nix_simplehttp2server),
   ('simpleini', nix_simpleini),
+  ('simpleitk', nix_simpleitk),
   ('simplejson', nix_simplejson),
+  ('simplenes', nix_simplenes),
+  ('simplenote', nix_simplenote),
+  ('simpleproxy', nix_simpleproxy),
+  ('simplescreenrecorder', nix_simplescreenrecorder),
+  ('simplex-chat-desktop', nix_simplex_chat_desktop),
+  ('simplotask', nix_simplotask),
+  ('simulide', nix_simulide),
+  ('simutrans', nix_simutrans),
+  ('sing-box', nix_sing_box),
+  ('sing-box-dashboard', nix_sing_box_dashboard),
+  ('sing-geosite', nix_sing_geosite),
+  ('single-file-cli', nix_single_file_cli),
   ('singleton-bool', nix_singleton_bool),
   ('singular', nix_singular),
   ('sip', nix_sip),

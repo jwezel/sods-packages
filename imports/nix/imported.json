@@ -158384,6 +158384,9 @@
     "variable": "nix_simple_sendfile"
   },
   "simple-tpm-pk11": {
+    "aliases": [
+      "simpleTpmPk11"
+    ],
     "attr": "simple-tpm-pk11",
     "module": "nix_simple_tpm_pk11",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -158396,10 +158399,16 @@
     "variable": "nix_simple_websocket"
   },
   "simplebluez": {
-    "attr": "simpleBluez",
+    "attr": "simplebluez",
     "module": "nix_simplebluez",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_simplebluez"
+  },
+  "simpledbus": {
+    "attr": "simpledbus",
+    "module": "nix_simpledbus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simpledbus"
   },
   "simpleeval": {
     "attr": "dependency:/nix/store/qxplzxbsam1rg05yqkwcbgnk0349jq0j-python3.14-simpleeval-1.0.7.drv",
@@ -158407,17 +158416,110 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_simpleeval"
   },
+  "simplehttp2server": {
+    "attr": "simplehttp2server",
+    "module": "nix_simplehttp2server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simplehttp2server"
+  },
   "simpleini": {
-    "attr": "dependency:/nix/store/z4q8d843cr62j340clcb8s1v7bmyk79h-simpleini-4.28.drv",
+    "attr": "simpleini",
     "module": "nix_simpleini",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_simpleini"
+  },
+  "simpleitk": {
+    "attr": "simpleitk",
+    "module": "nix_simpleitk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simpleitk"
   },
   "simplejson": {
     "attr": "dependency:/nix/store/is9il8z6mdvmyinn7r2xichhvd4npzpd-python3.14-simplejson-4.1.1.drv",
     "module": "nix_simplejson",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_simplejson"
+  },
+  "simplenes": {
+    "attr": "simplenes",
+    "module": "nix_simplenes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simplenes"
+  },
+  "simplenote": {
+    "attr": "simplenote",
+    "module": "nix_simplenote",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simplenote"
+  },
+  "simpleproxy": {
+    "attr": "simpleproxy",
+    "module": "nix_simpleproxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simpleproxy"
+  },
+  "simplescreenrecorder": {
+    "attr": "simplescreenrecorder",
+    "module": "nix_simplescreenrecorder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simplescreenrecorder"
+  },
+  "simplex-chat-desktop": {
+    "attr": "simplex-chat-desktop",
+    "module": "nix_simplex_chat_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simplex_chat_desktop"
+  },
+  "simplotask": {
+    "attr": "simplotask",
+    "module": "nix_simplotask",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simplotask"
+  },
+  "simulide": {
+    "aliases": [
+      "simulide_0_4_15",
+      "simulide_1_0_0",
+      "simulide_1_1_0",
+      "simulide_1_2_0"
+    ],
+    "attr": "simulide",
+    "module": "nix_simulide",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simulide"
+  },
+  "simutrans": {
+    "aliases": [
+      "simutrans_binaries"
+    ],
+    "attr": "simutrans",
+    "module": "nix_simutrans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_simutrans"
+  },
+  "sing-box": {
+    "attr": "sing-box",
+    "module": "nix_sing_box",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sing_box"
+  },
+  "sing-box-dashboard": {
+    "attr": "sing-box-dashboard",
+    "module": "nix_sing_box_dashboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sing_box_dashboard"
+  },
+  "sing-geosite": {
+    "attr": "sing-geosite",
+    "module": "nix_sing_geosite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sing_geosite"
+  },
+  "single-file-cli": {
+    "attr": "single-file-cli",
+    "module": "nix_single_file_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_single_file_cli"
   },
   "singleton-bool": {
     "attr": "dependency:/nix/store/hnr7xmlz5kr39wl3p37aaw114rlkpzhj-singleton-bool-0.1.8.drv",

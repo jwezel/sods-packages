@@ -8,6 +8,7 @@ from sods_packages.imported.nix_nifticlib import nix_nifticlib
 from sods.pkgs import zlib
 from sods_packages.imported.nix_netcdf import nix_netcdf
 from sods_packages.imported.nix_hdf5_cpp import nix_hdf5_cpp
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libminc = package(
   name='libminc',
@@ -25,6 +26,7 @@ nix_libminc = package(
     zlib,
     nix_netcdf,
     nix_hdf5_cpp,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Medical imaging library based on HDF5',
