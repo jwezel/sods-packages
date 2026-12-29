@@ -2602,6 +2602,7 @@ from sods_packages.imported.nix_Parse_Edid import nix_Parse_Edid
 from sods_packages.imported.nix_Parse_IRC import nix_Parse_IRC
 from sods_packages.imported.nix_Parse_RecDescent import nix_Parse_RecDescent
 from sods_packages.imported.nix_Parse_Yapp import nix_Parse_Yapp
+from sods_packages.imported.nix_ParseWin32Registry import nix_ParseWin32Registry
 from sods_packages.imported.nix_Path_Class import nix_Path_Class
 from sods_packages.imported.nix_Path_Tiny import nix_Path_Tiny
 from sods_packages.imported.nix_PdfSharpCore import nix_PdfSharpCore
@@ -23600,7 +23601,21 @@ from sods_packages.imported.nix_regex_tdfa import nix_regex_tdfa
 from sods_packages.imported.nix_regex_tui import nix_regex_tui
 from sods_packages.imported.nix_regex2json import nix_regex2json
 from sods_packages.imported.nix_regexplain import nix_regexplain
+from sods_packages.imported.nix_regexploit import nix_regexploit
+from sods_packages.imported.nix_regextester import nix_regextester
 from sods_packages.imported.nix_regina_rexx import nix_regina_rexx
+from sods_packages.imported.nix_regionset import nix_regionset
+from sods_packages.imported.nix_regname import nix_regname
+from sods_packages.imported.nix_rego_query import nix_rego_query
+from sods_packages.imported.nix_regolith import nix_regolith
+from sods_packages.imported.nix_regols import nix_regols
+from sods_packages.imported.nix_regpg import nix_regpg
+from sods_packages.imported.nix_regreet import nix_regreet
+from sods_packages.imported.nix_regripper import nix_regripper
+from sods_packages.imported.nix_regrippy import nix_regrippy
+from sods_packages.imported.nix_rehex import nix_rehex
+from sods_packages.imported.nix_reindeer import nix_reindeer
+from sods_packages.imported.nix_reiser4progs import nix_reiser4progs
 from sods_packages.imported.nix_relude import nix_relude
 from sods_packages.imported.nix_remarshal import nix_remarshal
 from sods_packages.imported.nix_rename import nix_rename
@@ -27881,6 +27896,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Parse-IRC', nix_Parse_IRC),
   ('Parse-RecDescent', nix_Parse_RecDescent),
   ('Parse-Yapp', nix_Parse_Yapp),
+  ('ParseWin32Registry', nix_ParseWin32Registry),
   ('Path-Class', nix_Path_Class),
   ('Path-Tiny', nix_Path_Tiny),
   ('PdfSharpCore', nix_PdfSharpCore),
@@ -48879,7 +48895,21 @@ PACKAGES: Map[str, Package] = Map([
   ('regex-tui', nix_regex_tui),
   ('regex2json', nix_regex2json),
   ('regexplain', nix_regexplain),
+  ('regexploit', nix_regexploit),
+  ('regextester', nix_regextester),
   ('regina-rexx', nix_regina_rexx),
+  ('regionset', nix_regionset),
+  ('regname', nix_regname),
+  ('rego-query', nix_rego_query),
+  ('regolith', nix_regolith),
+  ('regols', nix_regols),
+  ('regpg', nix_regpg),
+  ('regreet', nix_regreet),
+  ('regripper', nix_regripper),
+  ('regrippy', nix_regrippy),
+  ('rehex', nix_rehex),
+  ('reindeer', nix_reindeer),
+  ('reiser4progs', nix_reiser4progs),
   ('relude', nix_relude),
   ('remarshal', nix_remarshal),
   ('rename', nix_rename),

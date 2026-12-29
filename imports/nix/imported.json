@@ -15611,6 +15611,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Parse_Yapp"
   },
+  "ParseWin32Registry": {
+    "attr": "dependency:/nix/store/hs24mm9czkdsfys9n9w8bwrf9q11yny6-perl5.42.3-ParseWin32Registry-1.1.drv",
+    "module": "nix_ParseWin32Registry",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ParseWin32Registry"
+  },
   "Path-Class": {
     "attr": "dependency:/nix/store/xm8kq8ya4ssj8xab58k68j7k9ghf1pv1-perl5.42.3-Path-Class-0.37.drv",
     "module": "nix_Path_Class",
@@ -140664,6 +140670,9 @@
     "variable": "nix_pyvirtualdisplay"
   },
   "pywal16": {
+    "aliases": [
+      "pywal"
+    ],
     "attr": "pywal16",
     "module": "nix_pywal16",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -141326,6 +141335,8 @@
   },
   "qmasterpassword": {
     "aliases": [
+      "qMasterPassword",
+      "qMasterPassword-wayland",
       "qmasterpassword-wayland"
     ],
     "attr": "qmasterpassword",
@@ -141388,6 +141399,9 @@
     "variable": "nix_qmplay2_qt5"
   },
   "qmplay2-qt6": {
+    "aliases": [
+      "qmplay2"
+    ],
     "attr": "qmplay2-qt6",
     "module": "nix_qmplay2_qt6",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -142201,6 +142215,9 @@
     "variable": "nix_quad_morph_filter"
   },
   "quadprogpp": {
+    "aliases": [
+      "QuadProgpp"
+    ],
     "attr": "quadprogpp",
     "module": "nix_quadprogpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -142657,6 +142674,9 @@
     "variable": "nix_quisk"
   },
   "quiver-launcher-unwrapped": {
+    "aliases": [
+      "quiver-launcher"
+    ],
     "attr": "quiver-launcher-unwrapped",
     "module": "nix_quiver_launcher_unwrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -142699,6 +142719,9 @@
     "variable": "nix_quodlibet_xine_full"
   },
   "quota": {
+    "aliases": [
+      "linuxquota"
+    ],
     "attr": "quota",
     "module": "nix_quota",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -144374,6 +144397,9 @@
     "variable": "nix_recommonmark"
   },
   "recomplauncher-unwrapped": {
+    "aliases": [
+      "recomplauncher"
+    ],
     "attr": "recomplauncher-unwrapped",
     "module": "nix_recomplauncher_unwrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -144828,7 +144854,9 @@
   },
   "regclient": {
     "aliases": [
-      "regctl"
+      "regbot",
+      "regctl",
+      "regsync"
     ],
     "attr": "regclient",
     "module": "nix_regclient",
@@ -144913,11 +144941,98 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_regexplain"
   },
+  "regexploit": {
+    "attr": "regexploit",
+    "module": "nix_regexploit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regexploit"
+  },
+  "regextester": {
+    "attr": "regextester",
+    "module": "nix_regextester",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regextester"
+  },
   "regina-rexx": {
+    "aliases": [
+      "regina"
+    ],
     "attr": "dependency:/nix/store/1j8jm26hidhnh7ng0cbv2y3nkyias9pk-regina-rexx-3.9.7.drv",
     "module": "nix_regina_rexx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_regina_rexx"
+  },
+  "regionset": {
+    "attr": "regionset",
+    "module": "nix_regionset",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regionset"
+  },
+  "regname": {
+    "attr": "regname",
+    "module": "nix_regname",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regname"
+  },
+  "rego-query": {
+    "attr": "rego-query",
+    "module": "nix_rego_query",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rego_query"
+  },
+  "regolith": {
+    "attr": "regolith",
+    "module": "nix_regolith",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regolith"
+  },
+  "regols": {
+    "attr": "regols",
+    "module": "nix_regols",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regols"
+  },
+  "regpg": {
+    "attr": "regpg",
+    "module": "nix_regpg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regpg"
+  },
+  "regreet": {
+    "attr": "regreet",
+    "module": "nix_regreet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regreet"
+  },
+  "regripper": {
+    "attr": "regripper",
+    "module": "nix_regripper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regripper"
+  },
+  "regrippy": {
+    "attr": "regrippy",
+    "module": "nix_regrippy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regrippy"
+  },
+  "rehex": {
+    "attr": "rehex",
+    "module": "nix_rehex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rehex"
+  },
+  "reindeer": {
+    "attr": "reindeer",
+    "module": "nix_reindeer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reindeer"
+  },
+  "reiser4progs": {
+    "attr": "reiser4progs",
+    "module": "nix_reiser4progs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reiser4progs"
   },
   "relude": {
     "attr": "dependency:/nix/store/sbmndr80392bfgga8pk8jpq4cfr0myf2-relude-1.2.2.2.drv",
