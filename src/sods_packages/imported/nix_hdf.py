@@ -8,6 +8,9 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_libaec import nix_libaec
 from sods_packages.imported.nix_libtirpc import nix_libtirpc
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_hdf = package(
   name='hdf',
@@ -26,6 +29,9 @@ nix_hdf = package(
     nix_libaec,
     nix_libtirpc,
     nix_libjpeg_turbo,
+    nix_krb5,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Data model, library, and file format for storing and managing data',

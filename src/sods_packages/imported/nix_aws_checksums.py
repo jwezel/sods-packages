@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_aws_c_common import nix_aws_c_common
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_aws_checksums = package(
   name='aws-checksums',
@@ -19,6 +20,7 @@ nix_aws_checksums = package(
   build_system=cmake_build_system,
   inputs=(
     nix_aws_c_common,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='HW accelerated CRC32c and CRC32',

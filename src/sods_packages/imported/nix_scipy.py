@@ -17,6 +17,29 @@ from sods_packages.imported.nix_pybind11 import nix_pybind11
 from sods_packages.imported.nix_pooch import nix_pooch
 from sods_packages.imported.nix_qhull import nix_qhull
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_gast import nix_gast
+from sods_packages.imported.nix_beniget import nix_beniget
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_scipy = package(
   name='scipy',
@@ -47,6 +70,29 @@ nix_scipy = package(
     nix_pooch,
     nix_qhull,
     nix_python3,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_platformdirs,
+    nix_pygments,
+    nix_pluggy,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_gast,
+    nix_beniget,
+    nix_installer,
+    nix_urllib3,
+    nix_meson,
+    nix_pyproject_metadata,
+    nix_requests,
+    nix_ply,
+    nix_pytest,
+    nix_ninja,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis="SciPy (pronounced 'Sigh Pie') is open-source software for mathematics, science, and engineering",

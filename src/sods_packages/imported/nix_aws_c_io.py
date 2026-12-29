@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_aws_c_common import nix_aws_c_common
 from sods_packages.imported.nix_aws_c_cal import nix_aws_c_cal
 from sods_packages.imported.nix_s2n_tls import nix_s2n_tls
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_aws_c_io = package(
   name='aws-c-io',
@@ -23,6 +25,8 @@ nix_aws_c_io = package(
     nix_aws_c_common,
     nix_aws_c_cal,
     nix_s2n_tls,
+    nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='AWS SDK for C module for IO and TLS',

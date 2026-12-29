@@ -13,6 +13,20 @@ from sods_packages.imported.nix_crc32c import nix_crc32c
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_google_cloud_cpp = package(
   name='google-cloud-cpp',
@@ -35,6 +49,20 @@ nix_google_cloud_cpp = package(
     nix_gtest,
     nix_openssl,
     nix_grpc,
+    nix_krb5,
+    nix_re2,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_protobuf,
+    nix_icu4c,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_abseil_cpp,
+    nix_ngtcp2,
+    nix_cmake,
+    nix_nghttp3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='C++ Idiomatic Clients for Google Cloud Platform services',

@@ -11,6 +11,8 @@ from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
 
 nix_ecl = package(
   name='ecl',
@@ -30,6 +32,8 @@ nix_ecl = package(
     nix_autoconf,
     nix_automake,
     nix_libffi,
+    nix_gnum4,
+    nix_boehm_gc,
   ),
   impure_host_toolchain=True,
   synopsis='Lisp implementation aiming to be small, fast and easy to embed',

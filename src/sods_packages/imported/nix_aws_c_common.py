@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_aws_c_common = package(
   name='aws-c-common',
@@ -16,6 +17,9 @@ nix_aws_c_common = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='AWS SDK for C common core',
   home_page='https://github.com/awslabs/aws-c-common',

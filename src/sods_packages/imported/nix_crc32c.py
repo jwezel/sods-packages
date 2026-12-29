@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gflags import nix_gflags
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_crc32c = package(
   name='crc32c',
@@ -22,6 +23,7 @@ nix_crc32c = package(
   build_system=cmake_build_system,
   inputs=(
     nix_gflags,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='CRC32C implementation with support for CPU-specific acceleration instructions',

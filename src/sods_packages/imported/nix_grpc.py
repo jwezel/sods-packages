@@ -11,6 +11,9 @@ from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
 from sods_packages.imported.nix_libnsl import nix_libnsl
 from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_grpc = package(
   name='grpc',
@@ -35,6 +38,9 @@ nix_grpc = package(
     nix_libnsl,
     nix_abseil_cpp,
     nix_openssl,
+    nix_protobuf,
+    nix_icu4c,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)',

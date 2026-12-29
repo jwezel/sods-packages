@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libsecret import nix_libsecret
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_nodejs import nix_nodejs
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_azurite = package(
   name='azurite',
@@ -24,6 +27,9 @@ nix_azurite = package(
     nix_libsecret,
     nix_python3,
     nix_nodejs,
+    nix_gettext,
+    nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Lightweight server clone of Azure Storage that simulates most of the commands supported by it with minimal dependencies',

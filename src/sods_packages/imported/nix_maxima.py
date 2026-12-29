@@ -7,6 +7,16 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_sbcl import nix_sbcl
 from sods_packages.imported.nix_texinfo import nix_texinfo
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_ecl import nix_ecl
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_mpfr import nix_mpfr
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_maxima = package(
   name='maxima',
@@ -23,6 +33,16 @@ nix_maxima = package(
     nix_sbcl,
     nix_texinfo,
     nix_python3,
+    nix_libtool,
+    nix_gnum4,
+    nix_ecl,
+    nix_gettext,
+    nix_mpfr,
+    nix_gmp_with_cxx,
+    nix_autoconf,
+    nix_boehm_gc,
+    nix_automake,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Computer algebra system',

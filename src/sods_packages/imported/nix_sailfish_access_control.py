@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_sailfish_access_control = package(
   name='sailfish-access-control',
@@ -21,6 +23,8 @@ nix_sailfish_access_control = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_glib,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Thin wrapper on top of pwd.h and grp.h of glibc',

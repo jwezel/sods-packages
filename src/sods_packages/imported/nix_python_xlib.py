@@ -12,6 +12,16 @@ from sods_packages.imported.nix_xvfb import nix_xvfb
 from sods_packages.imported.nix_xauth import nix_xauth
 from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_python_xlib = package(
   name='python-xlib',
@@ -34,6 +44,16 @@ nix_python_xlib = package(
     nix_xauth,
     nix_mock,
     nix_python3,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_setuptools,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_xorgproto,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Fully functional X client library for Python programs',

@@ -21,6 +21,11 @@ from sods.pkgs import bison
 from sods_packages.imported.nix_glpk import nix_glpk
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_ntl import nix_ntl
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_giac = package(
   name='giac',
@@ -50,6 +55,11 @@ nix_giac = package(
     nix_glpk,
     nix_libpng_apng,
     nix_ntl,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Free computer algebra system (CAS)',

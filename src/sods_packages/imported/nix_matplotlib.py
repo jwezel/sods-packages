@@ -23,6 +23,17 @@ from sods_packages.imported.nix_tkinter import nix_tkinter
 from sods_packages.imported.nix_qhull import nix_qhull
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_matplotlib = package(
   name='matplotlib',
@@ -56,6 +67,17 @@ nix_matplotlib = package(
     nix_qhull,
     nix_python3,
     nix_certifi,
+    nix_six,
+    nix_vcs_versioning,
+    nix_brotli,
+    nix_setuptools,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_installer,
+    nix_meson,
+    nix_pyproject_metadata,
+    nix_libpng_apng,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Python plotting library, making publication quality plots',

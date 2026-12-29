@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_hepmc = package(
   name='hepmc',
@@ -14,6 +15,9 @@ nix_hepmc = package(
     url='https://hepmc.web.cern.ch/hepmc/releases/HepMC-2.06.11.tar.gz',
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='HepMC package is an object oriented event record written in C++ for High Energy Physics Monte Carlo Generators',
   home_page='http://hepmc.web.cern.ch/hepmc/',

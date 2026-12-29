@@ -16,6 +16,23 @@ from sods_packages.imported.nix_defusedxml import nix_defusedxml
 from sods_packages.imported.nix_tqdm import nix_tqdm
 from sods_packages.imported.nix_python3 import nix_python3
 from sods.pkgs import which
+from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_contourpy import nix_contourpy
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_cycler import nix_cycler
+from sods_packages.imported.nix_tkinter import nix_tkinter
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_nltk = package(
   name='nltk',
@@ -42,6 +59,23 @@ nix_nltk = package(
     nix_tqdm,
     nix_python3,
     which,
+    nix_kiwisolver,
+    nix_packaging,
+    nix_six,
+    nix_pillow,
+    nix_contourpy,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_fonttools,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_lz4,
+    nix_cycler,
+    nix_tkinter,
+    nix_psutil,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Natural Language Processing ToolKit',

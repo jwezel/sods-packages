@@ -9,6 +9,8 @@ from sods.pkgs import readline
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_libpthread_stubs import nix_libpthread_stubs
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_pari = package(
   name='pari',
@@ -27,6 +29,8 @@ nix_pari = package(
     nix_libx11,
     nix_gmp_with_cxx,
     nix_libpthread_stubs,
+    nix_libxcrypt,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Computer algebra system for high-performance number theory computations',

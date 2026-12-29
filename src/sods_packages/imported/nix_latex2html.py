@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_ghostscript_with_X import nix_ghostscript_with_X
 from sods_packages.imported.nix_netpbm import nix_netpbm
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_latex2html = package(
   name='latex2html',
@@ -24,6 +25,7 @@ nix_latex2html = package(
     nix_perl,
     nix_ghostscript_with_X,
     nix_netpbm,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='LaTeX-to-HTML translator',

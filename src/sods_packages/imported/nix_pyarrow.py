@@ -18,6 +18,24 @@ from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
 from sods_packages.imported.nix_libcst import nix_libcst
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_arrow_cpp import nix_arrow_cpp
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_pyarrow = package(
   name='pyarrow',
@@ -46,6 +64,24 @@ nix_pyarrow = package(
     nix_libcst,
     nix_python3,
     nix_arrow_cpp,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_six,
+    nix_vcs_versioning,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_pyyaml,
+    nix_installer,
+    nix_pathspec,
+    nix_pytz,
+    nix_tzdata,
+    nix_cmake,
+    nix_pytest,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-language development platform for in-memory data',

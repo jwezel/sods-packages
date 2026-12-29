@@ -8,6 +8,12 @@ from sods_packages.imported.nix_meson_python import nix_meson_python
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_pybind11 import nix_pybind11
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_contourpy = package(
   name='contourpy',
@@ -26,6 +32,12 @@ nix_contourpy = package(
     nix_numpy,
     nix_pybind11,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
+    nix_meson,
+    nix_pyproject_metadata,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Python library for calculating contours in 2D quadrilateral grids',

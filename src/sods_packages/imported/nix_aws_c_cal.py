@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_aws_c_common import nix_aws_c_common
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_aws_c_cal = package(
   name='aws-c-cal',
@@ -21,6 +22,7 @@ nix_aws_c_cal = package(
   inputs=(
     nix_aws_c_common,
     nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='AWS Crypto Abstraction Layer',

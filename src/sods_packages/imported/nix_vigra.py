@@ -13,6 +13,11 @@ from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_hdf5_cpp import nix_hdf5_cpp
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_imath import nix_imath
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
 
 nix_vigra = package(
   name='vigra',
@@ -35,6 +40,11 @@ nix_vigra = package(
     nix_hdf5_cpp,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_imath,
+    nix_lerc,
+    nix_cmake,
+    nix_libdeflate,
+    nix_libwebp,
   ),
   impure_host_toolchain=True,
   synopsis='Novel computer vision C++ library with customizable algorithms and data structures',

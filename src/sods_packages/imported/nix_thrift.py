@@ -10,6 +10,8 @@ from sods_packages.imported.nix_libevent import nix_libevent
 from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_thrift = package(
   name='thrift',
@@ -29,6 +31,8 @@ nix_thrift = package(
     flex,
     bison,
     nix_openssl,
+    nix_gnum4,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library for scalable cross-language services',

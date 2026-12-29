@@ -6,6 +6,12 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_mpfr import nix_mpfr
 from sods_packages.imported.nix_texinfo import nix_texinfo
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_mpfi = package(
   name='mpfi',
@@ -23,6 +29,12 @@ nix_mpfi = package(
   inputs=(
     nix_mpfr,
     nix_texinfo,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_gmp_with_cxx,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Multiple precision interval arithmetic library based on MPFR',

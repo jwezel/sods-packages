@@ -10,6 +10,9 @@ from sods_packages.imported.nix_beniget import nix_beniget
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_ply import nix_ply
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_pythran = package(
   name='pythran',
@@ -30,6 +33,9 @@ nix_pythran = package(
     nix_numpy,
     nix_ply,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Ahead of Time compiler for numeric kernels',

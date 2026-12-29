@@ -9,6 +9,8 @@ from sods_packages.imported.nix_aws_checksums import nix_aws_checksums
 from sods_packages.imported.nix_aws_c_io import nix_aws_c_io
 from sods_packages.imported.nix_aws_c_cal import nix_aws_c_cal
 from sods_packages.imported.nix_s2n_tls import nix_s2n_tls
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_aws_c_event_stream = package(
   name='aws-c-event-stream',
@@ -27,6 +29,8 @@ nix_aws_c_event_stream = package(
     nix_aws_c_io,
     nix_aws_c_cal,
     nix_s2n_tls,
+    nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C99 implementation of the vnd.amazon.eventstream content-type',

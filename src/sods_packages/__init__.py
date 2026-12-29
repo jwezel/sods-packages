@@ -9574,6 +9574,7 @@ from sods_packages.imported.nix_dwproton_bin import nix_dwproton_bin
 from sods_packages.imported.nix_dwt1_shell_color_scripts import nix_dwt1_shell_color_scripts
 from sods_packages.imported.nix_dwz import nix_dwz
 from sods_packages.imported.nix_dxa import nix_dxa
+from sods_packages.imported.nix_dxflib import nix_dxflib
 from sods_packages.imported.nix_dxvk import nix_dxvk
 from sods_packages.imported.nix_dxx_rebirth import nix_dxx_rebirth
 from sods_packages.imported.nix_dyalog import nix_dyalog
@@ -17173,6 +17174,7 @@ from sods_packages.imported.nix_linearicons_free import nix_linearicons_free
 from sods_packages.imported.nix_linebreak import nix_linebreak
 from sods_packages.imported.nix_linecast import nix_linecast
 from sods_packages.imported.nix_linenoise import nix_linenoise
+from sods_packages.imported.nix_linenoise_1_5_1 import nix_linenoise_1_5_1
 from sods_packages.imported.nix_lineselect import nix_lineselect
 from sods_packages.imported.nix_lingeling import nix_lingeling
 from sods_packages.imported.nix_lingot import nix_lingot
@@ -20366,6 +20368,7 @@ from sods_packages.imported.nix_ocaml5_5_2_fpath import nix_ocaml5_5_2_fpath
 from sods_packages.imported.nix_ocaml5_5_2_jsonm import nix_ocaml5_5_2_jsonm
 from sods_packages.imported.nix_ocaml5_5_2_lablgtk import nix_ocaml5_5_2_lablgtk
 from sods_packages.imported.nix_ocaml5_5_2_lem import nix_ocaml5_5_2_lem
+from sods_packages.imported.nix_ocaml5_5_2_linksem import nix_ocaml5_5_2_linksem
 from sods_packages.imported.nix_ocaml5_5_2_mlgmpidl import nix_ocaml5_5_2_mlgmpidl
 from sods_packages.imported.nix_ocaml5_5_2_mtime import nix_ocaml5_5_2_mtime
 from sods_packages.imported.nix_ocaml5_5_2_num import nix_ocaml5_5_2_num
@@ -24851,14 +24854,38 @@ from sods_packages.imported.nix_sabiql import nix_sabiql
 from sods_packages.imported.nix_sable_unwrapped import nix_sable_unwrapped
 from sods_packages.imported.nix_sabnzbd import nix_sabnzbd
 from sods_packages.imported.nix_sabnzbd_exporter import nix_sabnzbd_exporter
+from sods_packages.imported.nix_sacad import nix_sacad
+from sods_packages.imported.nix_sacc import nix_sacc
+from sods_packages.imported.nix_sacd import nix_sacd
 from sods_packages.imported.nix_sachet import nix_sachet
+from sods_packages.imported.nix_sacrifice import nix_sacrifice
+from sods_packages.imported.nix_sad import nix_sad
 from sods_packages.imported.nix_safe import nix_safe
+from sods_packages.imported.nix_safe_chain import nix_safe_chain
 from sods_packages.imported.nix_safe_exceptions import nix_safe_exceptions
 from sods_packages.imported.nix_safe_pysha3 import nix_safe_pysha3
+from sods_packages.imported.nix_safe_rm import nix_safe_rm
+from sods_packages.imported.nix_safecloset import nix_safecloset
+from sods_packages.imported.nix_safecopy import nix_safecopy
+from sods_packages.imported.nix_safeeyes import nix_safeeyes
+from sods_packages.imported.nix_safefile import nix_safefile
 from sods_packages.imported.nix_safehouse import nix_safehouse
 from sods_packages.imported.nix_safelz4 import nix_safelz4
 from sods_packages.imported.nix_safestringlib import nix_safestringlib
+from sods_packages.imported.nix_safety import nix_safety
+from sods_packages.imported.nix_saga import nix_saga
+from sods_packages.imported.nix_sage import nix_sage
+from sods_packages.imported.nix_sage_tests import nix_sage_tests
+from sods_packages.imported.nix_sage_with_env import nix_sage_with_env
+from sods_packages.imported.nix_sagetex import nix_sagetex
+from sods_packages.imported.nix_sagittarius_scheme import nix_sagittarius_scheme
+from sods_packages.imported.nix_sagoin import nix_sagoin
+from sods_packages.imported.nix_sahel_fonts import nix_sahel_fonts
+from sods_packages.imported.nix_sail import nix_sail
+from sods_packages.imported.nix_sail_0_20_1 import nix_sail_0_20_1
+from sods_packages.imported.nix_sail_riscv import nix_sail_riscv
 from sods_packages.imported.nix_sailfish_access_control import nix_sailfish_access_control
+from sods_packages.imported.nix_sailsd import nix_sailsd
 from sods_packages.imported.nix_saldo import nix_saldo
 from sods_packages.imported.nix_saltine import nix_saltine
 from sods_packages.imported.nix_samba import nix_samba
@@ -25517,6 +25544,7 @@ from sods_packages.imported.nix_thread_table import nix_thread_table
 from sods_packages.imported.nix_threadpoolctl import nix_threadpoolctl
 from sods_packages.imported.nix_threads import nix_threads
 from sods_packages.imported.nix_threadweaver import nix_threadweaver
+from sods_packages.imported.nix_threejs_sage import nix_threejs_sage
 from sods_packages.imported.nix_thrift import nix_thrift
 from sods_packages.imported.nix_thrift_0_24_0 import nix_thrift_0_24_0
 from sods_packages.imported.nix_throne import nix_throne
@@ -35887,6 +35915,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dwt1-shell-color-scripts', nix_dwt1_shell_color_scripts),
   ('dwz', nix_dwz),
   ('dxa', nix_dxa),
+  ('dxflib', nix_dxflib),
   ('dxvk', nix_dxvk),
   ('dxx-rebirth', nix_dxx_rebirth),
   ('dyalog', nix_dyalog),
@@ -43486,6 +43515,7 @@ PACKAGES: Map[str, Package] = Map([
   ('linebreak', nix_linebreak),
   ('linecast', nix_linecast),
   ('linenoise', nix_linenoise),
+  ('linenoise-1.5.1', nix_linenoise_1_5_1),
   ('lineselect', nix_lineselect),
   ('lingeling', nix_lingeling),
   ('lingot', nix_lingot),
@@ -46679,6 +46709,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml5.5.2-jsonm', nix_ocaml5_5_2_jsonm),
   ('ocaml5.5.2-lablgtk', nix_ocaml5_5_2_lablgtk),
   ('ocaml5.5.2-lem', nix_ocaml5_5_2_lem),
+  ('ocaml5.5.2-linksem', nix_ocaml5_5_2_linksem),
   ('ocaml5.5.2-mlgmpidl', nix_ocaml5_5_2_mlgmpidl),
   ('ocaml5.5.2-mtime', nix_ocaml5_5_2_mtime),
   ('ocaml5.5.2-num', nix_ocaml5_5_2_num),
@@ -51164,14 +51195,38 @@ PACKAGES: Map[str, Package] = Map([
   ('sable-unwrapped', nix_sable_unwrapped),
   ('sabnzbd', nix_sabnzbd),
   ('sabnzbd_exporter', nix_sabnzbd_exporter),
+  ('sacad', nix_sacad),
+  ('sacc', nix_sacc),
+  ('sacd', nix_sacd),
   ('sachet', nix_sachet),
+  ('sacrifice', nix_sacrifice),
+  ('sad', nix_sad),
   ('safe', nix_safe),
+  ('safe-chain', nix_safe_chain),
   ('safe-exceptions', nix_safe_exceptions),
   ('safe-pysha3', nix_safe_pysha3),
+  ('safe-rm', nix_safe_rm),
+  ('safecloset', nix_safecloset),
+  ('safecopy', nix_safecopy),
+  ('safeeyes', nix_safeeyes),
+  ('safefile', nix_safefile),
   ('safehouse', nix_safehouse),
   ('safelz4', nix_safelz4),
   ('safestringlib', nix_safestringlib),
+  ('safety', nix_safety),
+  ('saga', nix_saga),
+  ('sage', nix_sage),
+  ('sage-tests', nix_sage_tests),
+  ('sage-with-env', nix_sage_with_env),
+  ('sagetex', nix_sagetex),
+  ('sagittarius-scheme', nix_sagittarius_scheme),
+  ('sagoin', nix_sagoin),
+  ('sahel-fonts', nix_sahel_fonts),
+  ('sail', nix_sail),
+  ('sail-0.20.1', nix_sail_0_20_1),
+  ('sail-riscv', nix_sail_riscv),
   ('sailfish-access-control', nix_sailfish_access_control),
+  ('sailsd', nix_sailsd),
   ('saldo', nix_saldo),
   ('saltine', nix_saltine),
   ('samba', nix_samba),
@@ -51830,6 +51885,7 @@ PACKAGES: Map[str, Package] = Map([
   ('threadpoolctl', nix_threadpoolctl),
   ('threads', nix_threads),
   ('threadweaver', nix_threadweaver),
+  ('threejs-sage', nix_threejs_sage),
   ('thrift', nix_thrift),
   ('thrift-0.24.0', nix_thrift_0_24_0),
   ('throne', nix_throne),

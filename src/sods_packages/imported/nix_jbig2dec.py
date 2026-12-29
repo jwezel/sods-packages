@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_jbig2dec = package(
   name='jbig2dec',
@@ -23,6 +24,7 @@ nix_jbig2dec = package(
     nix_autoconf,
     nix_automake,
     nix_python3,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Decoder implementation of the JBIG2 image compression format',

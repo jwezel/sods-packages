@@ -10,6 +10,12 @@ from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_semantic_version import nix_semantic_version
 
 nix_libcst = package(
   name='libcst',
@@ -30,6 +36,12 @@ nix_libcst = package(
     nix_rustc,
     nix_python3,
     nix_cargo,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
+    nix_semantic_version,
   ),
   impure_host_toolchain=True,
   synopsis='Concrete Syntax Tree (CST) parser and serializer library for Python',

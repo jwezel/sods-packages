@@ -9,6 +9,18 @@ from sods_packages.imported.nix_xvfb_run import nix_xvfb_run
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_tk import nix_tk
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_tkinter = package(
   name='tkinter',
@@ -26,6 +38,18 @@ nix_tkinter = package(
     nix_setuptools,
     nix_python3,
     nix_tk,
+    nix_packaging,
+    nix_expat,
+    nix_brotli,
+    nix_wheel,
+    nix_libxft,
+    nix_freetype,
+    nix_libx11,
+    nix_installer,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_xorgproto,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Standard Python interface to the Tcl/Tk GUI toolkit',

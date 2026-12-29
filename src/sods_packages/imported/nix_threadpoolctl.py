@@ -8,6 +8,13 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_flit_core import nix_flit_core
 from sods_packages.imported.nix_scipy import nix_scipy
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_threadpoolctl = package(
   name='threadpoolctl',
@@ -26,6 +33,13 @@ nix_threadpoolctl = package(
     nix_flit_core,
     nix_scipy,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Helpers to limit number of threads used in native libraries',

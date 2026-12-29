@@ -10,6 +10,8 @@ from sods_packages.imported.nix_aws_c_common import nix_aws_c_common
 from sods_packages.imported.nix_aws_c_io import nix_aws_c_io
 from sods_packages.imported.nix_aws_c_cal import nix_aws_c_cal
 from sods_packages.imported.nix_s2n_tls import nix_s2n_tls
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_aws_c_mqtt = package(
   name='aws-c-mqtt',
@@ -29,6 +31,8 @@ nix_aws_c_mqtt = package(
     nix_aws_c_io,
     nix_aws_c_cal,
     nix_s2n_tls,
+    nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C99 implementation of the MQTT 3.1.1 specification',

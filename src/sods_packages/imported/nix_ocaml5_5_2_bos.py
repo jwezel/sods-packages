@@ -13,6 +13,7 @@ from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
 from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
 from sods_packages.imported.nix_logs import nix_logs
 from sods_packages.imported.nix_ocaml5_5_2_topkg import nix_ocaml5_5_2_topkg
+from sods_packages.imported.nix_result import nix_result
 
 nix_ocaml5_5_2_bos = package(
   name='ocaml5.5.2-bos',
@@ -34,6 +35,7 @@ nix_ocaml5_5_2_bos = package(
     nix_ocaml5_5_2_astring,
     nix_logs,
     nix_ocaml5_5_2_topkg,
+    nix_result,
   ),
   impure_host_toolchain=True,
   synopsis='Basic OS interaction for OCaml',

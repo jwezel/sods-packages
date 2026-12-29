@@ -9,6 +9,7 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_num import nix_ocaml5_5_2_num
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 
 nix_ocaml5_5_2_lem = package(
   name='ocaml5.5.2-lem',
@@ -28,6 +29,7 @@ nix_ocaml5_5_2_lem = package(
     nix_ocaml5_5_2_num,
     nix_ocaml5_5_2_findlib,
     nix_ocaml5_5_2_zarith,
+    nix_gmp_with_cxx,
   ),
   impure_host_toolchain=True,
   synopsis='Tool for lightweight executable mathematics',

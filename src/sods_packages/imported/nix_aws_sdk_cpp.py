@@ -8,6 +8,27 @@ from sods_packages.imported.nix_aws_crt_cpp import nix_aws_crt_cpp
 from sods_packages.imported.nix_curl import nix_curl
 from sods.pkgs import zlib
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_aws_c_compression import nix_aws_c_compression
+from sods_packages.imported.nix_aws_c_http import nix_aws_c_http
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_aws_c_s3 import nix_aws_c_s3
+from sods_packages.imported.nix_aws_c_auth import nix_aws_c_auth
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_aws_c_mqtt import nix_aws_c_mqtt
+from sods_packages.imported.nix_aws_c_common import nix_aws_c_common
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_aws_c_sdkutils import nix_aws_c_sdkutils
+from sods_packages.imported.nix_aws_c_event_stream import nix_aws_c_event_stream
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_aws_checksums import nix_aws_checksums
+from sods_packages.imported.nix_aws_c_io import nix_aws_c_io
+from sods_packages.imported.nix_aws_c_cal import nix_aws_c_cal
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_s2n_tls import nix_s2n_tls
 
 nix_aws_sdk_cpp = package(
   name='aws-sdk-cpp',
@@ -26,6 +47,27 @@ nix_aws_sdk_cpp = package(
     nix_curl,
     zlib,
     nix_openssl,
+    nix_aws_c_compression,
+    nix_aws_c_http,
+    nix_krb5,
+    nix_aws_c_s3,
+    nix_aws_c_auth,
+    nix_publicsuffix_list,
+    nix_aws_c_mqtt,
+    nix_aws_c_common,
+    nix_brotli,
+    nix_aws_c_sdkutils,
+    nix_aws_c_event_stream,
+    nix_libssh2,
+    nix_libpsl,
+    nix_aws_checksums,
+    nix_aws_c_io,
+    nix_aws_c_cal,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_cmake,
+    nix_nghttp3,
+    nix_s2n_tls,
   ),
   impure_host_toolchain=True,
   synopsis='C++ interface for Amazon Web Services',

@@ -13,6 +13,22 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_valkey import nix_valkey
 from sods_packages.imported.nix_pymongo import nix_pymongo
 from sods_packages.imported.nix_pytest_xprocess import nix_pytest_xprocess
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_py import nix_py
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_botocore import nix_botocore
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_s3transfer import nix_s3transfer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_cachelib = package(
   name='cachelib',
@@ -36,6 +52,22 @@ nix_cachelib = package(
     nix_valkey,
     nix_pymongo,
     nix_pytest_xprocess,
+    nix_packaging,
+    nix_six,
+    nix_py,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_wheel,
+    nix_iniconfig,
+    nix_botocore,
+    nix_installer,
+    nix_urllib3,
+    nix_dnspython,
+    nix_jmespath,
+    nix_psutil,
+    nix_s3transfer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of cache libraries in the same API interface',

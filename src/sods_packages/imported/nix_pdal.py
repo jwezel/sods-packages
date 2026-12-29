@@ -35,6 +35,7 @@ from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 from sods_packages.imported.nix_libdeflate import nix_libdeflate
 from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_gdal import nix_gdal
 
 nix_pdal = package(
   name='pdal',
@@ -79,6 +80,7 @@ nix_pdal = package(
     nix_libdeflate,
     nix_libwebp,
     nix_libjpeg_turbo,
+    nix_gdal,
   ),
   impure_host_toolchain=True,
   synopsis='Point Data Abstraction Library. GDAL for point cloud data',

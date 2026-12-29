@@ -24,6 +24,14 @@ from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
 
 nix_ghostscript_with_X = package(
   name='ghostscript-with-X',
@@ -57,6 +65,14 @@ nix_ghostscript_with_X = package(
     nix_libpng_apng,
     nix_openjpeg,
     nix_libjpeg_turbo,
+    nix_libsm,
+    nix_brotli,
+    nix_lerc,
+    nix_gmp_with_cxx,
+    nix_libxau,
+    nix_xorgproto,
+    nix_libdeflate,
+    nix_libwebp,
   ),
   impure_host_toolchain=True,
   synopsis='PostScript interpreter (mainline version)',
