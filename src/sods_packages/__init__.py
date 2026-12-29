@@ -23292,13 +23292,31 @@ from sods_packages.imported.nix_random2 import nix_random2
 from sods_packages.imported.nix_randomX import nix_randomX
 from sods_packages.imported.nix_randomconv import nix_randomconv
 from sods_packages.imported.nix_randoop import nix_randoop
+from sods_packages.imported.nix_randtype import nix_randtype
+from sods_packages.imported.nix_rang import nix_rang
 from sods_packages.imported.nix_range_v3 import nix_range_v3
+from sods_packages.imported.nix_ranger import nix_ranger
+from sods_packages.imported.nix_rankwidth import nix_rankwidth
+from sods_packages.imported.nix_raphael_xiv import nix_raphael_xiv
+from sods_packages.imported.nix_rapid_photo_downloader import nix_rapid_photo_downloader
 from sods_packages.imported.nix_rapidcheck import nix_rapidcheck
+from sods_packages.imported.nix_rapidcsv import nix_rapidcsv
 from sods_packages.imported.nix_rapidfuzz import nix_rapidfuzz
 from sods_packages.imported.nix_rapidfuzz_cpp import nix_rapidfuzz_cpp
+from sods_packages.imported.nix_rapidgzip import nix_rapidgzip
 from sods_packages.imported.nix_rapidjson import nix_rapidjson
+from sods_packages.imported.nix_rapidraw import nix_rapidraw
+from sods_packages.imported.nix_rapids_cmake import nix_rapids_cmake
+from sods_packages.imported.nix_rapids_logger import nix_rapids_logger
+from sods_packages.imported.nix_rapidxml import nix_rapidxml
 from sods_packages.imported.nix_rapidyaml import nix_rapidyaml
+from sods_packages.imported.nix_rappel import nix_rappel
 from sods_packages.imported.nix_raptor2 import nix_raptor2
+from sods_packages.imported.nix_rar import nix_rar
+from sods_packages.imported.nix_rar2hashcat import nix_rar2hashcat
+from sods_packages.imported.nix_rarcrack import nix_rarcrack
+from sods_packages.imported.nix_rare import nix_rare
+from sods_packages.imported.nix_rarezip import nix_rarezip
 from sods_packages.imported.nix_rarfile import nix_rarfile
 from sods_packages.imported.nix_raspberrypi_dtbs import nix_raspberrypi_dtbs
 from sods_packages.imported.nix_raspberrypi_firmware import nix_raspberrypi_firmware
@@ -24503,6 +24521,7 @@ from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
 from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
 from sods_packages.imported.nix_unordered_dense import nix_unordered_dense
 from sods_packages.imported.nix_unpaddedbase64 import nix_unpaddedbase64
+from sods_packages.imported.nix_unrar import nix_unrar
 from sods_packages.imported.nix_unshield import nix_unshield
 from sods_packages.imported.nix_unstick import nix_unstick
 from sods_packages.imported.nix_unstrctrd import nix_unstrctrd
@@ -48323,13 +48342,31 @@ PACKAGES: Map[str, Package] = Map([
   ('randomX', nix_randomX),
   ('randomconv', nix_randomconv),
   ('randoop', nix_randoop),
+  ('randtype', nix_randtype),
+  ('rang', nix_rang),
   ('range-v3', nix_range_v3),
+  ('ranger', nix_ranger),
+  ('rankwidth', nix_rankwidth),
+  ('raphael-xiv', nix_raphael_xiv),
+  ('rapid-photo-downloader', nix_rapid_photo_downloader),
   ('rapidcheck', nix_rapidcheck),
+  ('rapidcsv', nix_rapidcsv),
   ('rapidfuzz', nix_rapidfuzz),
   ('rapidfuzz-cpp', nix_rapidfuzz_cpp),
+  ('rapidgzip', nix_rapidgzip),
   ('rapidjson', nix_rapidjson),
+  ('rapidraw', nix_rapidraw),
+  ('rapids-cmake', nix_rapids_cmake),
+  ('rapids-logger', nix_rapids_logger),
+  ('rapidxml', nix_rapidxml),
   ('rapidyaml', nix_rapidyaml),
+  ('rappel', nix_rappel),
   ('raptor2', nix_raptor2),
+  ('rar', nix_rar),
+  ('rar2hashcat', nix_rar2hashcat),
+  ('rarcrack', nix_rarcrack),
+  ('rare', nix_rare),
+  ('rarezip', nix_rarezip),
   ('rarfile', nix_rarfile),
   ('raspberrypi-dtbs', nix_raspberrypi_dtbs),
   ('raspberrypi-firmware', nix_raspberrypi_firmware),
@@ -49534,6 +49571,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unordered-containers', nix_unordered_containers),
   ('unordered_dense', nix_unordered_dense),
   ('unpaddedbase64', nix_unpaddedbase64),
+  ('unrar', nix_unrar),
   ('unshield', nix_unshield),
   ('unstick', nix_unstick),
   ('unstrctrd', nix_unstrctrd),
