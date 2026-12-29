@@ -25516,6 +25516,7 @@ from sods_packages.imported.nix_server_box import nix_server_box
 from sods_packages.imported.nix_serverpod_cli import nix_serverpod_cli
 from sods_packages.imported.nix_serverspec import nix_serverspec
 from sods_packages.imported.nix_service_identity import nix_service_identity
+from sods_packages.imported.nix_service_wrapper import nix_service_wrapper
 from sods_packages.imported.nix_serviio import nix_serviio
 from sods_packages.imported.nix_servo import nix_servo
 from sods_packages.imported.nix_sesh import nix_sesh
@@ -52588,6 +52589,7 @@ PACKAGES: Map[str, Package] = Map([
   ('serverpod_cli', nix_serverpod_cli),
   ('serverspec', nix_serverspec),
   ('service-identity', nix_service_identity),
+  ('service-wrapper', nix_service_wrapper),
   ('serviio', nix_serviio),
   ('servo', nix_servo),
   ('sesh', nix_sesh),

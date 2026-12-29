@@ -156669,6 +156669,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_service_identity"
   },
+  "service-wrapper": {
+    "attr": "service-wrapper",
+    "module": "nix_service_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_service_wrapper"
+  },
   "serviio": {
     "attr": "serviio",
     "module": "nix_serviio",
