@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_range_v3 = package(
   name='range-v3',
@@ -16,6 +17,9 @@ nix_range_v3 = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Experimental range library for C++11/14/17',
   home_page='https://github.com/ericniebler/range-v3',

@@ -4,6 +4,8 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_unzip import nix_unzip
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_angelscript = package(
   name='angelscript',
@@ -14,6 +16,10 @@ nix_angelscript = package(
     url='https://www.angelcode.com/angelscript/sdk/files/angelscript_2.38.0.zip',
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_unzip,
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Light-weight scripting library',
   home_page='https://www.angelcode.com/angelscript/',

@@ -9,6 +9,9 @@ from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_openh264 import nix_openh264
 from sods_packages.imported.nix_libvpx import nix_libvpx
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libopenglrecorder = package(
   name='libopenglrecorder',
@@ -27,6 +30,9 @@ nix_libopenglrecorder = package(
     nix_openh264,
     nix_libvpx,
     nix_libjpeg_turbo,
+    nix_libcap,
+    nix_libogg,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library allowing Optional async readback OpenGL frame buffer with optional audio recording',

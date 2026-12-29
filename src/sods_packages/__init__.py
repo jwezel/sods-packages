@@ -5182,6 +5182,7 @@ from sods_packages.imported.nix_ament_cmake_core_jazzy import nix_ament_cmake_co
 from sods_packages.imported.nix_amethyst_mod_manager import nix_amethyst_mod_manager
 from sods_packages.imported.nix_amf import nix_amf
 from sods_packages.imported.nix_amf_headers import nix_amf_headers
+from sods_packages.imported.nix_amf_headers_1_5_3 import nix_amf_headers_1_5_3
 from sods_packages.imported.nix_amfora import nix_amfora
 from sods_packages.imported.nix_amiberry import nix_amiberry
 from sods_packages.imported.nix_amidst import nix_amidst
@@ -27506,12 +27507,31 @@ from sods_packages.imported.nix_sumorobot_manager import nix_sumorobot_manager
 from sods_packages.imported.nix_sums import nix_sums
 from sods_packages.imported.nix_sundials import nix_sundials
 from sods_packages.imported.nix_sundtek import nix_sundtek
+from sods_packages.imported.nix_sunpaper import nix_sunpaper
+from sods_packages.imported.nix_sunsama import nix_sunsama
+from sods_packages.imported.nix_sunsetr import nix_sunsetr
+from sods_packages.imported.nix_sunshine import nix_sunshine
+from sods_packages.imported.nix_sunvox import nix_sunvox
+from sods_packages.imported.nix_sunwait import nix_sunwait
+from sods_packages.imported.nix_sunxi_tools import nix_sunxi_tools
+from sods_packages.imported.nix_supabase_cli import nix_supabase_cli
+from sods_packages.imported.nix_super import nix_super
 from sods_packages.imported.nix_super_collections import nix_super_collections
+from sods_packages.imported.nix_super_productivity import nix_super_productivity
+from sods_packages.imported.nix_super_slicer import nix_super_slicer
+from sods_packages.imported.nix_super_tiny_icons import nix_super_tiny_icons
 from sods_packages.imported.nix_super_native_extensions import nix_super_native_extensions
+from sods_packages.imported.nix_supercell_wx import nix_supercell_wx
 from sods_packages.imported.nix_supercollider import nix_supercollider
+from sods_packages.imported.nix_supercronic import nix_supercronic
+from sods_packages.imported.nix_superd import nix_superd
+from sods_packages.imported.nix_superfile import nix_superfile
+from sods_packages.imported.nix_supergee import nix_supergee
 from sods_packages.imported.nix_superlu import nix_superlu
 from sods_packages.imported.nix_superlu_dist import nix_superlu_dist
 from sods_packages.imported.nix_superscs import nix_superscs
+from sods_packages.imported.nix_supertux import nix_supertux
+from sods_packages.imported.nix_supertuxkart import nix_supertuxkart
 from sods_packages.imported.nix_sure import nix_sure
 from sods_packages.imported.nix_surfboard_exporter import nix_surfboard_exporter
 from sods_packages.imported.nix_surgescript import nix_surgescript
@@ -28175,6 +28195,7 @@ from sods_packages.imported.nix_wails import nix_wails
 from sods_packages.imported.nix_wails3 import nix_wails3
 from sods_packages.imported.nix_waitress import nix_waitress
 from sods_packages.imported.nix_wallet_engine import nix_wallet_engine
+from sods_packages.imported.nix_wallutils import nix_wallutils
 from sods_packages.imported.nix_wand import nix_wand
 from sods_packages.imported.nix_wandio import nix_wandio
 from sods_packages.imported.nix_wangle import nix_wangle
@@ -28223,6 +28244,7 @@ from sods_packages.imported.nix_whitenoise import nix_whitenoise
 from sods_packages.imported.nix_whois import nix_whois
 from sods_packages.imported.nix_why3 import nix_why3
 from sods_packages.imported.nix_widgetsnbextension import nix_widgetsnbextension
+from sods_packages.imported.nix_wiiuse import nix_wiiuse
 from sods_packages.imported.nix_wildmidi import nix_wildmidi
 from sods_packages.imported.nix_wimlib import nix_wimlib
 from sods_packages.imported.nix_wine_staging import nix_wine_staging
@@ -28271,6 +28293,7 @@ from sods_packages.imported.nix_wxsvg import nix_wxsvg
 from sods_packages.imported.nix_wxwidgets import nix_wxwidgets
 from sods_packages.imported.nix_wxwidgets_3_1_7 import nix_wxwidgets_3_1_7
 from sods_packages.imported.nix_wxwidgets_3_3_4 import nix_wxwidgets_3_3_4
+from sods_packages.imported.nix_wxwidgets_prusa3d_patched import nix_wxwidgets_prusa3d_patched
 from sods_packages.imported.nix_x_wr_timezone import nix_x_wr_timezone
 from sods_packages.imported.nix_x264 import nix_x264
 from sods_packages.imported.nix_x265 import nix_x265
@@ -28540,6 +28563,7 @@ from sods_packages.imported.nix_zope_interface import nix_zope_interface
 from sods_packages.imported.nix_zope_testing import nix_zope_testing
 from sods_packages.imported.nix_zopfli import nix_zopfli
 from sods_packages.imported.nix_zopfli_0_4_3 import nix_zopfli_0_4_3
+from sods_packages.imported.nix_zoxide import nix_zoxide
 from sods_packages.imported.nix_zpaq import nix_zpaq
 from sods_packages.imported.nix_zpp import nix_zpp
 from sods_packages.imported.nix_zsh import nix_zsh
@@ -33735,6 +33759,7 @@ PACKAGES: Map[str, Package] = Map([
   ('amethyst-mod-manager', nix_amethyst_mod_manager),
   ('amf', nix_amf),
   ('amf-headers', nix_amf_headers),
+  ('amf-headers-1.5.3', nix_amf_headers_1_5_3),
   ('amfora', nix_amfora),
   ('amiberry', nix_amiberry),
   ('amidst', nix_amidst),
@@ -56059,12 +56084,31 @@ PACKAGES: Map[str, Package] = Map([
   ('sums', nix_sums),
   ('sundials', nix_sundials),
   ('sundtek', nix_sundtek),
+  ('sunpaper', nix_sunpaper),
+  ('sunsama', nix_sunsama),
+  ('sunsetr', nix_sunsetr),
+  ('sunshine', nix_sunshine),
+  ('sunvox', nix_sunvox),
+  ('sunwait', nix_sunwait),
+  ('sunxi-tools', nix_sunxi_tools),
+  ('supabase-cli', nix_supabase_cli),
+  ('super', nix_super),
   ('super-collections', nix_super_collections),
+  ('super-productivity', nix_super_productivity),
+  ('super-slicer', nix_super_slicer),
+  ('super-tiny-icons', nix_super_tiny_icons),
   ('super_native_extensions', nix_super_native_extensions),
+  ('supercell-wx', nix_supercell_wx),
   ('supercollider', nix_supercollider),
+  ('supercronic', nix_supercronic),
+  ('superd', nix_superd),
+  ('superfile', nix_superfile),
+  ('supergee', nix_supergee),
   ('superlu', nix_superlu),
   ('superlu_dist', nix_superlu_dist),
   ('superscs', nix_superscs),
+  ('supertux', nix_supertux),
+  ('supertuxkart', nix_supertuxkart),
   ('sure', nix_sure),
   ('surfboard_exporter', nix_surfboard_exporter),
   ('surgescript', nix_surgescript),
@@ -56728,6 +56772,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wails3', nix_wails3),
   ('waitress', nix_waitress),
   ('wallet-engine', nix_wallet_engine),
+  ('wallutils', nix_wallutils),
   ('wand', nix_wand),
   ('wandio', nix_wandio),
   ('wangle', nix_wangle),
@@ -56776,6 +56821,7 @@ PACKAGES: Map[str, Package] = Map([
   ('whois', nix_whois),
   ('why3', nix_why3),
   ('widgetsnbextension', nix_widgetsnbextension),
+  ('wiiuse', nix_wiiuse),
   ('wildmidi', nix_wildmidi),
   ('wimlib', nix_wimlib),
   ('wine-staging', nix_wine_staging),
@@ -56824,6 +56870,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wxwidgets', nix_wxwidgets),
   ('wxwidgets-3.1.7', nix_wxwidgets_3_1_7),
   ('wxwidgets-3.3.4', nix_wxwidgets_3_3_4),
+  ('wxwidgets-prusa3d-patched', nix_wxwidgets_prusa3d_patched),
   ('x-wr-timezone', nix_x_wr_timezone),
   ('x264', nix_x264),
   ('x265', nix_x265),
@@ -57093,6 +57140,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zope-testing', nix_zope_testing),
   ('zopfli', nix_zopfli),
   ('zopfli-0.4.3', nix_zopfli_0_4_3),
+  ('zoxide', nix_zoxide),
   ('zpaq', nix_zpaq),
   ('zpp', nix_zpp),
   ('zsh', nix_zsh),
