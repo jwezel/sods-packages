@@ -154286,10 +154286,11 @@
   },
   "scala": {
     "aliases": [
+      "scala_2_12",
       "scala_2_13",
       "scala_3"
     ],
-    "attr": "scala_2_12",
+    "attr": "scala",
     "module": "nix_scala",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scala"
