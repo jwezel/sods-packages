@@ -93808,11 +93808,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_krakenx"
   },
+  "kramdown": {
+    "attr": "kramdown",
+    "module": "nix_kramdown",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kramdown"
+  },
   "kramdown-asciidoc": {
     "attr": "kramdown-asciidoc",
     "module": "nix_kramdown_asciidoc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kramdown_asciidoc"
+  },
+  "kramdown-parser-gfm": {
+    "attr": "kramdown-parser-gfm",
+    "module": "nix_kramdown_parser_gfm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_kramdown_parser_gfm"
   },
   "krane": {
     "attr": "krane",
@@ -116724,6 +116736,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_mustache_go"
   },
+  "mustache-ruby": {
+    "attr": "mustache-ruby",
+    "module": "nix_mustache_ruby",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_mustache_ruby"
+  },
   "mustache-spec": {
     "attr": "mustache-spec",
     "module": "nix_mustache_spec",
@@ -121261,6 +121279,12 @@
     "module": "nix_noiseprotocol",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_noiseprotocol"
+  },
+  "nokogiri": {
+    "attr": "nokogiri",
+    "module": "nix_nokogiri",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_nokogiri"
   },
   "nom": {
     "attr": "nom",
@@ -148673,6 +148697,12 @@
     "module": "nix_ronin",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ronin"
+  },
+  "ronn": {
+    "attr": "ronn",
+    "module": "nix_ronn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ronn"
   },
   "roogle": {
     "attr": "roogle",

@@ -15323,7 +15323,9 @@ from sods_packages.imported.nix_krabby import nix_krabby
 from sods_packages.imported.nix_kraft import nix_kraft
 from sods_packages.imported.nix_krakatau2 import nix_krakatau2
 from sods_packages.imported.nix_krakenx import nix_krakenx
+from sods_packages.imported.nix_kramdown import nix_kramdown
 from sods_packages.imported.nix_kramdown_asciidoc import nix_kramdown_asciidoc
+from sods_packages.imported.nix_kramdown_parser_gfm import nix_kramdown_parser_gfm
 from sods_packages.imported.nix_krane import nix_krane
 from sods_packages.imported.nix_krank import nix_krank
 from sods_packages.imported.nix_krankerl import nix_krankerl
@@ -19015,6 +19017,7 @@ from sods_packages.imported.nix_muso import nix_muso
 from sods_packages.imported.nix_mustache import nix_mustache
 from sods_packages.imported.nix_mustache_4_1 import nix_mustache_4_1
 from sods_packages.imported.nix_mustache_go import nix_mustache_go
+from sods_packages.imported.nix_mustache_ruby import nix_mustache_ruby
 from sods_packages.imported.nix_mustache_spec import nix_mustache_spec
 from sods_packages.imported.nix_mustang_cli import nix_mustang_cli
 from sods_packages.imported.nix_mutagen import nix_mutagen
@@ -19750,6 +19753,7 @@ from sods_packages.imported.nix_noice import nix_noice
 from sods_packages.imported.nix_noip import nix_noip
 from sods_packages.imported.nix_noise_repellent import nix_noise_repellent
 from sods_packages.imported.nix_noiseprotocol import nix_noiseprotocol
+from sods_packages.imported.nix_nokogiri import nix_nokogiri
 from sods_packages.imported.nix_nom import nix_nom
 from sods_packages.imported.nix_nomachine_client import nix_nomachine_client
 from sods_packages.imported.nix_nomacs import nix_nomacs
@@ -24210,6 +24214,7 @@ from sods_packages.imported.nix_romkatv_libgit2 import nix_romkatv_libgit2
 from sods_packages.imported.nix_romm import nix_romm
 from sods_packages.imported.nix_ron_lsp import nix_ron_lsp
 from sods_packages.imported.nix_ronin import nix_ronin
+from sods_packages.imported.nix_ronn import nix_ronn
 from sods_packages.imported.nix_roogle import nix_roogle
 from sods_packages.imported.nix_roomarranger import nix_roomarranger
 from sods_packages.imported.nix_roomeqwizard import nix_roomeqwizard
@@ -41249,7 +41254,9 @@ PACKAGES: Map[str, Package] = Map([
   ('kraft', nix_kraft),
   ('krakatau2', nix_krakatau2),
   ('krakenx', nix_krakenx),
+  ('kramdown', nix_kramdown),
   ('kramdown-asciidoc', nix_kramdown_asciidoc),
+  ('kramdown-parser-gfm', nix_kramdown_parser_gfm),
   ('krane', nix_krane),
   ('krank', nix_krank),
   ('krankerl', nix_krankerl),
@@ -44941,6 +44948,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mustache', nix_mustache),
   ('mustache-4.1', nix_mustache_4_1),
   ('mustache-go', nix_mustache_go),
+  ('mustache-ruby', nix_mustache_ruby),
   ('mustache-spec', nix_mustache_spec),
   ('mustang-cli', nix_mustang_cli),
   ('mutagen', nix_mutagen),
@@ -45676,6 +45684,7 @@ PACKAGES: Map[str, Package] = Map([
   ('noip', nix_noip),
   ('noise-repellent', nix_noise_repellent),
   ('noiseprotocol', nix_noiseprotocol),
+  ('nokogiri', nix_nokogiri),
   ('nom', nix_nom),
   ('nomachine-client', nix_nomachine_client),
   ('nomacs', nix_nomacs),
@@ -50136,6 +50145,7 @@ PACKAGES: Map[str, Package] = Map([
   ('romm', nix_romm),
   ('ron-lsp', nix_ron_lsp),
   ('ronin', nix_ronin),
+  ('ronn', nix_ronn),
   ('roogle', nix_roogle),
   ('roomarranger', nix_roomarranger),
   ('roomeqwizard', nix_roomeqwizard),
