@@ -15,6 +15,107 @@ from sods_packages.imported.nix_tornado import nix_tornado
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_nbconvert import nix_nbconvert
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_turbohtml import nix_turbohtml
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_uri_template import nix_uri_template
+from sods_packages.imported.nix_rfc3987_syntax import nix_rfc3987_syntax
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_ipython_pygments_lexers import nix_ipython_pygments_lexers
+from sods_packages.imported.nix_stack_data import nix_stack_data
+from sods_packages.imported.nix_nest_asyncio2 import nix_nest_asyncio2
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_json5 import nix_json5
+from sods_packages.imported.nix_jupyter_core import nix_jupyter_core
+from sods_packages.imported.nix_pure_eval import nix_pure_eval
+from sods_packages.imported.nix_prometheus_client import nix_prometheus_client
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_jupyter_client import nix_jupyter_client
+from sods_packages.imported.nix_fqdn import nix_fqdn
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_types_python_dateutil import nix_types_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_pexpect import nix_pexpect
+from sods_packages.imported.nix_jupyter_lsp import nix_jupyter_lsp
+from sods_packages.imported.nix_terminado import nix_terminado
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_rfc3339_validator import nix_rfc3339_validator
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_traitlets import nix_traitlets
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_jupyterlab_pygments import nix_jupyterlab_pygments
+from sods_packages.imported.nix_tomli import nix_tomli
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_jupyter_server_terminals import nix_jupyter_server_terminals
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_websocket_client import nix_websocket_client
+from sods_packages.imported.nix_isoduration import nix_isoduration
+from sods_packages.imported.nix_comm import nix_comm
+from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
+from sods_packages.imported.nix_nbclient import nix_nbclient
+from sods_packages.imported.nix_fastjsonschema import nix_fastjsonschema
+from sods_packages.imported.nix_arrow import nix_arrow
+from sods_packages.imported.nix_ipykernel import nix_ipykernel
+from sods_packages.imported.nix_ptyprocess import nix_ptyprocess
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_beautifulsoup4 import nix_beautifulsoup4
+from sods_packages.imported.nix_argon2_cffi_bindings import nix_argon2_cffi_bindings
+from sods_packages.imported.nix_ipython import nix_ipython
+from sods_packages.imported.nix_parso import nix_parso
+from sods_packages.imported.nix_jupyter_events import nix_jupyter_events
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_send2trash import nix_send2trash
+from sods_packages.imported.nix_pyzmq import nix_pyzmq
+from sods_packages.imported.nix_defusedxml import nix_defusedxml
+from sods_packages.imported.nix_jedi import nix_jedi
+from sods_packages.imported.nix_nbformat import nix_nbformat
+from sods_packages.imported.nix_async_lru import nix_async_lru
+from sods_packages.imported.nix_mistune import nix_mistune
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_matplotlib_inline import nix_matplotlib_inline
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_pandocfilters import nix_pandocfilters
+from sods_packages.imported.nix_webcolors import nix_webcolors
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_argon2_cffi import nix_argon2_cffi
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_lark import nix_lark
+from sods_packages.imported.nix_rfc3986_validator import nix_rfc3986_validator
+from sods_packages.imported.nix_overrides import nix_overrides
+from sods_packages.imported.nix_nodejs import nix_nodejs
+from sods_packages.imported.nix_soupsieve import nix_soupsieve
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_python_json_logger import nix_python_json_logger
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_jsonpointer import nix_jsonpointer
 
 nix_notebook = package(
   name='notebook',
@@ -40,6 +141,107 @@ nix_notebook = package(
     nix_python3,
     nix_nodejs_24_22_3,
     nix_hatchling,
+    nix_nbconvert,
+    nix_packaging,
+    nix_six,
+    nix_turbohtml,
+    nix_toml,
+    nix_anyio,
+    nix_uri_template,
+    nix_rfc3987_syntax,
+    nix_regex,
+    nix_idna,
+    nix_asgiref,
+    nix_h11,
+    nix_ipython_pygments_lexers,
+    nix_stack_data,
+    nix_nest_asyncio2,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_json5,
+    nix_jupyter_core,
+    nix_pure_eval,
+    nix_prometheus_client,
+    nix_decorator,
+    nix_platformdirs,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_python_dateutil,
+    nix_jupyter_client,
+    nix_fqdn,
+    nix_nss_cacert,
+    nix_editables,
+    nix_types_python_dateutil,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_pexpect,
+    nix_jupyter_lsp,
+    nix_terminado,
+    nix_markupsafe,
+    nix_referencing,
+    nix_pyyaml,
+    nix_installer,
+    nix_rfc3339_validator,
+    nix_asttokens,
+    nix_traitlets,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_jsonschema_specifications,
+    nix_httpx,
+    nix_jupyterlab_pygments,
+    nix_tomli,
+    nix_executing,
+    nix_jupyter_server_terminals,
+    nix_jinja2,
+    nix_urllib3,
+    nix_websocket_client,
+    nix_isoduration,
+    nix_comm,
+    nix_prompt_toolkit,
+    nix_nbclient,
+    nix_fastjsonschema,
+    nix_arrow,
+    nix_ipykernel,
+    nix_ptyprocess,
+    nix_cffi,
+    nix_beautifulsoup4,
+    nix_argon2_cffi_bindings,
+    nix_ipython,
+    nix_parso,
+    nix_jupyter_events,
+    nix_tzdata,
+    nix_send2trash,
+    nix_pyzmq,
+    nix_defusedxml,
+    nix_jedi,
+    nix_nbformat,
+    nix_async_lru,
+    nix_mistune,
+    nix_wcwidth,
+    nix_babel,
+    nix_matplotlib_inline,
+    nix_psutil,
+    nix_pandocfilters,
+    nix_webcolors,
+    nix_requests,
+    nix_tomlkit,
+    nix_ply,
+    nix_argon2_cffi,
+    nix_pytest,
+    nix_lark,
+    nix_rfc3986_validator,
+    nix_overrides,
+    nix_nodejs,
+    nix_soupsieve,
+    nix_jsonpath_ng,
+    nix_python_json_logger,
+    nix_rpds_py,
+    nix_certifi,
+    nix_pycparser,
+    nix_jsonpointer,
   ),
   impure_host_toolchain=True,
   synopsis='Web-based notebook environment for interactive computing',

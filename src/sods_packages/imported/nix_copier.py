@@ -67,6 +67,7 @@ from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
 from sods_packages.imported.nix_hatchling import nix_hatchling
 from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
+from sods_packages.imported.nix_plumbum import nix_plumbum
 
 nix_copier = package(
   name='copier',
@@ -144,6 +145,7 @@ nix_copier = package(
     nix_pymdown_extensions,
     nix_hatchling,
     nix_pydantic_core,
+    nix_plumbum,
   ),
   impure_host_toolchain=True,
   synopsis='Library and command-line utility for rendering projects templates',

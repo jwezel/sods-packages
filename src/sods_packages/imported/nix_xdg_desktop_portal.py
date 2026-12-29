@@ -24,6 +24,33 @@ from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_flatpak import nix_flatpak
 from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_ostree import nix_ostree
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_glib_networking import nix_glib_networking
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_xdg_desktop_portal = package(
   name='xdg-desktop-portal',
@@ -58,6 +85,33 @@ nix_xdg_desktop_portal = package(
     nix_flatpak,
     nix_docutils,
     nix_gdk_pixbuf,
+    nix_expat,
+    nix_brotli,
+    nix_gettext,
+    nix_libdrm,
+    nix_libxcb,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_lerc,
+    nix_ostree,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_glib_networking,
+    nix_libtiff,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_meson,
+    nix_cairo,
+    nix_python3,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Desktop integration portals for sandboxed apps',

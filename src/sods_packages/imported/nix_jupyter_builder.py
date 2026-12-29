@@ -70,6 +70,7 @@ from sods_packages.imported.nix_soupsieve import nix_soupsieve
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
 from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
+from sods_packages.imported.nix_plumbum import nix_plumbum
 
 nix_jupyter_builder = package(
   name='jupyter-builder',
@@ -150,6 +151,7 @@ nix_jupyter_builder = package(
     nix_certifi,
     nix_pymdown_extensions,
     nix_pydantic_core,
+    nix_plumbum,
   ),
   impure_host_toolchain=True,
   synopsis='Build tools for JupyterLab',

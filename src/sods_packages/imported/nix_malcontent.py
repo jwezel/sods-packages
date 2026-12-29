@@ -11,6 +11,11 @@ from sods_packages.imported.nix_glib_testing import nix_glib_testing
 from sods_packages.imported.nix_linux_pam import nix_linux_pam
 from sods_packages.imported.nix_accountsservice import nix_accountsservice
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_malcontent = package(
   name='malcontent',
@@ -32,6 +37,11 @@ nix_malcontent = package(
     nix_linux_pam,
     nix_accountsservice,
     nix_glib,
+    nix_gettext,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Parental controls library',

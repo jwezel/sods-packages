@@ -9,6 +9,14 @@ from sods.pkgs import sqlite
 from sods.pkgs import zstd
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_maturin import nix_maturin
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_vl_convert_python = package(
   name='vl-convert-python',
@@ -28,6 +36,14 @@ nix_vl_convert_python = package(
     zstd,
     nix_python3,
     nix_libffi,
+    nix_packaging,
+    nix_protobuf,
+    nix_wheel,
+    nix_installer,
+    nix_maturin,
+    nix_rustc,
+    nix_abseil_cpp,
+    nix_cargo,
   ),
   impure_host_toolchain=True,
   synopsis='Utilities for converting Vega-Lite specs from the command line and Python',

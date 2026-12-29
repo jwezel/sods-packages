@@ -32,6 +32,40 @@ from sods_packages.imported.nix_websockets import nix_websockets
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_toolz import nix_toolz
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_smmap import nix_smmap
+from sods_packages.imported.nix_altair import nix_altair
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_gitdb import nix_gitdb
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_narwhals import nix_narwhals
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_streamlit = package(
   name='streamlit',
@@ -73,6 +107,40 @@ nix_streamlit = package(
     nix_requests,
     nix_python3,
     nix_itsdangerous,
+    nix_six,
+    nix_idna,
+    nix_h11,
+    nix_charset_normalizer,
+    nix_pygments,
+    nix_python_dateutil,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_jsonschema,
+    nix_attrs,
+    nix_click,
+    nix_mdurl,
+    nix_markupsafe,
+    nix_referencing,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_jsonschema_specifications,
+    nix_jinja2,
+    nix_urllib3,
+    nix_toolz,
+    nix_pytz,
+    nix_smmap,
+    nix_altair,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_tzdata,
+    nix_gitdb,
+    nix_ply,
+    nix_narwhals,
+    nix_jsonpath_ng,
+    nix_rpds_py,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Fastest way to build custom ML tools',

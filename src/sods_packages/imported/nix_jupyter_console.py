@@ -16,6 +16,36 @@ from sods_packages.imported.nix_ipython import nix_ipython
 from sods_packages.imported.nix_pyzmq import nix_pyzmq
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_ipython_pygments_lexers import nix_ipython_pygments_lexers
+from sods_packages.imported.nix_stack_data import nix_stack_data
+from sods_packages.imported.nix_nest_asyncio2 import nix_nest_asyncio2
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pure_eval import nix_pure_eval
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_comm import nix_comm
+from sods_packages.imported.nix_ptyprocess import nix_ptyprocess
+from sods_packages.imported.nix_tornado import nix_tornado
+from sods_packages.imported.nix_parso import nix_parso
+from sods_packages.imported.nix_jedi import nix_jedi
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_matplotlib_inline import nix_matplotlib_inline
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_jupyter_console = package(
   name='jupyter-console',
@@ -42,6 +72,36 @@ nix_jupyter_console = package(
     nix_pyzmq,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_six,
+    nix_toml,
+    nix_ipython_pygments_lexers,
+    nix_stack_data,
+    nix_nest_asyncio2,
+    nix_typing_extensions,
+    nix_pure_eval,
+    nix_decorator,
+    nix_platformdirs,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_asttokens,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_executing,
+    nix_comm,
+    nix_ptyprocess,
+    nix_tornado,
+    nix_parso,
+    nix_jedi,
+    nix_wcwidth,
+    nix_matplotlib_inline,
+    nix_psutil,
+    nix_tomlkit,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Jupyter terminal console',

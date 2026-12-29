@@ -7,6 +7,15 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_pylint import nix_pylint
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_astroid import nix_astroid
+from sods_packages.imported.nix_isort import nix_isort
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_mccabe import nix_mccabe
+from sods_packages.imported.nix_dill import nix_dill
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
 
 nix_setuptools_lint = package(
   name='setuptools-lint',
@@ -23,6 +32,15 @@ nix_setuptools_lint = package(
     nix_setuptools,
     nix_pylint,
     nix_python3,
+    nix_packaging,
+    nix_platformdirs,
+    nix_astroid,
+    nix_isort,
+    nix_wheel,
+    nix_installer,
+    nix_mccabe,
+    nix_dill,
+    nix_tomlkit,
   ),
   impure_host_toolchain=True,
   synopsis='Package to expose pylint as a lint command into setup.py',

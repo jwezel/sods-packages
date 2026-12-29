@@ -9,6 +9,14 @@ from sods_packages.imported.nix_rapidfuzz import nix_rapidfuzz
 from sods_packages.imported.nix_scikit_build_core import nix_scikit_build_core
 from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_levenshtein = package(
   name='levenshtein',
@@ -28,6 +36,14 @@ nix_levenshtein = package(
     nix_scikit_build_core,
     nix_cython,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pathspec,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Functions for fast computation of Levenshtein distance and string similarity',
