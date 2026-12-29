@@ -144547,14 +144547,152 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_redis_exporter"
   },
+  "redisbloom": {
+    "attr": "redisbloom",
+    "module": "nix_redisbloom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redisbloom"
+  },
+  "redisinsight": {
+    "attr": "redisinsight",
+    "module": "nix_redisinsight",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redisinsight"
+  },
+  "redka": {
+    "attr": "redka",
+    "module": "nix_redka",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redka"
+  },
   "redland": {
     "aliases": [
       "librdf_redland"
     ],
-    "attr": "dependency:/nix/store/8ph2668bxiy99g13d2d8mg8z46qi15fy-redland-1.0.17.drv",
+    "attr": "redland",
     "module": "nix_redland",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_redland"
+  },
+  "redland-wayland": {
+    "attr": "redland-wayland",
+    "module": "nix_redland_wayland",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redland_wayland"
+  },
+  "redli": {
+    "attr": "redli",
+    "module": "nix_redli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redli"
+  },
+  "redlib": {
+    "attr": "redlib",
+    "module": "nix_redlib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redlib"
+  },
+  "redlist": {
+    "attr": "redlist",
+    "module": "nix_redlist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redlist"
+  },
+  "redmine": {
+    "attr": "redmine",
+    "module": "nix_redmine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redmine"
+  },
+  "rednotebook": {
+    "attr": "rednotebook",
+    "module": "nix_rednotebook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rednotebook"
+  },
+  "redo": {
+    "attr": "redo",
+    "module": "nix_redo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redo"
+  },
+  "redo-apenwarr": {
+    "attr": "redo-apenwarr",
+    "module": "nix_redo_apenwarr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redo_apenwarr"
+  },
+  "redo-c": {
+    "attr": "redo-c",
+    "module": "nix_redo_c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redo_c"
+  },
+  "redo-sh": {
+    "attr": "redo-sh",
+    "module": "nix_redo_sh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redo_sh"
+  },
+  "redocly": {
+    "attr": "redocly",
+    "module": "nix_redocly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redocly"
+  },
+  "redoflacs": {
+    "attr": "redoflacs",
+    "module": "nix_redoflacs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redoflacs"
+  },
+  "redpanda-rpk": {
+    "attr": "redpanda-client",
+    "module": "nix_redpanda_rpk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redpanda_rpk"
+  },
+  "redshift": {
+    "attr": "redshift",
+    "module": "nix_redshift",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redshift"
+  },
+  "redshift-jdbc": {
+    "attr": "redshift_jdbc",
+    "module": "nix_redshift_jdbc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redshift_jdbc"
+  },
+  "redsocks": {
+    "attr": "redsocks",
+    "module": "nix_redsocks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redsocks"
+  },
+  "redstore": {
+    "attr": "redstore",
+    "module": "nix_redstore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redstore"
+  },
+  "redu": {
+    "attr": "redu",
+    "module": "nix_redu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redu"
+  },
+  "redumper": {
+    "attr": "redumper",
+    "module": "nix_redumper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redumper"
+  },
+  "redumper-gui": {
+    "attr": "redumper-gui",
+    "module": "nix_redumper_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redumper_gui"
   },
   "reedsolo": {
     "attr": "dependency:/nix/store/0qssgk8zrbz86sh8ppyn6kgl96zn732q-python3.14-reedsolo-1.7.0.drv",

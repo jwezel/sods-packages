@@ -1,0 +1,51 @@
+{
+  "attr": "redisTestHook",
+  "error": "redis-test-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "redis-test-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/zps4nwiknvawx78wgyvn6mn63jdzax11-redis-test-hook.drv": {
+        "attr": "redis-test-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/zps4nwiknvawx78wgyvn6mn63jdzax11-redis-test-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "redis-test-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "redis-test-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/zps4nwiknvawx78wgyvn6mn63jdzax11-redis-test-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "redis-test-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "redis-test-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

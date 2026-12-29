@@ -23540,7 +23540,30 @@ from sods_packages.imported.nix_redis_dump import nix_redis_dump
 from sods_packages.imported.nix_redis_dump_go import nix_redis_dump_go
 from sods_packages.imported.nix_redis_plus_plus import nix_redis_plus_plus
 from sods_packages.imported.nix_redis_exporter import nix_redis_exporter
+from sods_packages.imported.nix_redisbloom import nix_redisbloom
+from sods_packages.imported.nix_redisinsight import nix_redisinsight
+from sods_packages.imported.nix_redka import nix_redka
 from sods_packages.imported.nix_redland import nix_redland
+from sods_packages.imported.nix_redland_wayland import nix_redland_wayland
+from sods_packages.imported.nix_redli import nix_redli
+from sods_packages.imported.nix_redlib import nix_redlib
+from sods_packages.imported.nix_redlist import nix_redlist
+from sods_packages.imported.nix_redmine import nix_redmine
+from sods_packages.imported.nix_rednotebook import nix_rednotebook
+from sods_packages.imported.nix_redo import nix_redo
+from sods_packages.imported.nix_redo_apenwarr import nix_redo_apenwarr
+from sods_packages.imported.nix_redo_c import nix_redo_c
+from sods_packages.imported.nix_redo_sh import nix_redo_sh
+from sods_packages.imported.nix_redocly import nix_redocly
+from sods_packages.imported.nix_redoflacs import nix_redoflacs
+from sods_packages.imported.nix_redpanda_rpk import nix_redpanda_rpk
+from sods_packages.imported.nix_redshift import nix_redshift
+from sods_packages.imported.nix_redshift_jdbc import nix_redshift_jdbc
+from sods_packages.imported.nix_redsocks import nix_redsocks
+from sods_packages.imported.nix_redstore import nix_redstore
+from sods_packages.imported.nix_redu import nix_redu
+from sods_packages.imported.nix_redumper import nix_redumper
+from sods_packages.imported.nix_redumper_gui import nix_redumper_gui
 from sods_packages.imported.nix_reedsolo import nix_reedsolo
 from sods_packages.imported.nix_ref_tf import nix_ref_tf
 from sods_packages.imported.nix_refact import nix_refact
@@ -48775,7 +48798,30 @@ PACKAGES: Map[str, Package] = Map([
   ('redis-dump-go', nix_redis_dump_go),
   ('redis-plus-plus', nix_redis_plus_plus),
   ('redis_exporter', nix_redis_exporter),
+  ('redisbloom', nix_redisbloom),
+  ('redisinsight', nix_redisinsight),
+  ('redka', nix_redka),
   ('redland', nix_redland),
+  ('redland-wayland', nix_redland_wayland),
+  ('redli', nix_redli),
+  ('redlib', nix_redlib),
+  ('redlist', nix_redlist),
+  ('redmine', nix_redmine),
+  ('rednotebook', nix_rednotebook),
+  ('redo', nix_redo),
+  ('redo-apenwarr', nix_redo_apenwarr),
+  ('redo-c', nix_redo_c),
+  ('redo-sh', nix_redo_sh),
+  ('redocly', nix_redocly),
+  ('redoflacs', nix_redoflacs),
+  ('redpanda-rpk', nix_redpanda_rpk),
+  ('redshift', nix_redshift),
+  ('redshift-jdbc', nix_redshift_jdbc),
+  ('redsocks', nix_redsocks),
+  ('redstore', nix_redstore),
+  ('redu', nix_redu),
+  ('redumper', nix_redumper),
+  ('redumper-gui', nix_redumper_gui),
   ('reedsolo', nix_reedsolo),
   ('ref-tf', nix_ref_tf),
   ('refact', nix_refact),
