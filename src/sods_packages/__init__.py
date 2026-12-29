@@ -27148,14 +27148,37 @@ from sods_packages.imported.nix_stalwart_cli import nix_stalwart_cli
 from sods_packages.imported.nix_stalwart_enterprise import nix_stalwart_enterprise
 from sods_packages.imported.nix_stalwart_migrate import nix_stalwart_migrate
 from sods_packages.imported.nix_stalwart_migrate_enterprise import nix_stalwart_migrate_enterprise
+from sods_packages.imported.nix_stamp import nix_stamp
 from sods_packages.imported.nix_stanc import nix_stanc
 from sods_packages.imported.nix_standard_aifc import nix_standard_aifc
 from sods_packages.imported.nix_standard_cgi import nix_standard_cgi
 from sods_packages.imported.nix_standard_chunk import nix_standard_chunk
 from sods_packages.imported.nix_standard_pkg_resources import nix_standard_pkg_resources
 from sods_packages.imported.nix_standard_sunau import nix_standard_sunau
+from sods_packages.imported.nix_standardnotes import nix_standardnotes
+from sods_packages.imported.nix_star import nix_star
+from sods_packages.imported.nix_star_history import nix_star_history
+from sods_packages.imported.nix_starboard import nix_starboard
+from sods_packages.imported.nix_starc import nix_starc
+from sods_packages.imported.nix_starcharts import nix_starcharts
+from sods_packages.imported.nix_stardust import nix_stardust
+from sods_packages.imported.nix_stardust_xr_atmosphere import nix_stardust_xr_atmosphere
+from sods_packages.imported.nix_stardust_xr_flatland import nix_stardust_xr_flatland
+from sods_packages.imported.nix_stardust_xr_gravity import nix_stardust_xr_gravity
+from sods_packages.imported.nix_stardust_xr_non_spatial_input import nix_stardust_xr_non_spatial_input
+from sods_packages.imported.nix_stardust_xr_protostar import nix_stardust_xr_protostar
+from sods_packages.imported.nix_stardust_xr_server import nix_stardust_xr_server
+from sods_packages.imported.nix_starfetch import nix_starfetch
+from sods_packages.imported.nix_starfox64recomp import nix_starfox64recomp
+from sods_packages.imported.nix_stargate_libcds import nix_stargate_libcds
+from sods_packages.imported.nix_stargazer import nix_stargazer
+from sods_packages.imported.nix_starkiller import nix_starkiller
 from sods_packages.imported.nix_starlark import nix_starlark
+from sods_packages.imported.nix_starlark_rust import nix_starlark_rust
 from sods_packages.imported.nix_starlette import nix_starlette
+from sods_packages.imported.nix_starpls import nix_starpls
+from sods_packages.imported.nix_starry import nix_starry
+from sods_packages.imported.nix_starsector import nix_starsector
 from sods_packages.imported.nix_static_bytes import nix_static_bytes
 from sods_packages.imported.nix_statistics import nix_statistics
 from sods_packages.imported.nix_statsd import nix_statsd
@@ -55411,14 +55434,37 @@ PACKAGES: Map[str, Package] = Map([
   ('stalwart-enterprise', nix_stalwart_enterprise),
   ('stalwart-migrate', nix_stalwart_migrate),
   ('stalwart-migrate-enterprise', nix_stalwart_migrate_enterprise),
+  ('stamp', nix_stamp),
   ('stanc', nix_stanc),
   ('standard-aifc', nix_standard_aifc),
   ('standard-cgi', nix_standard_cgi),
   ('standard-chunk', nix_standard_chunk),
   ('standard-pkg-resources', nix_standard_pkg_resources),
   ('standard-sunau', nix_standard_sunau),
+  ('standardnotes', nix_standardnotes),
+  ('star', nix_star),
+  ('star-history', nix_star_history),
+  ('starboard', nix_starboard),
+  ('starc', nix_starc),
+  ('starcharts', nix_starcharts),
+  ('stardust', nix_stardust),
+  ('stardust-xr-atmosphere', nix_stardust_xr_atmosphere),
+  ('stardust-xr-flatland', nix_stardust_xr_flatland),
+  ('stardust-xr-gravity', nix_stardust_xr_gravity),
+  ('stardust-xr-non-spatial-input', nix_stardust_xr_non_spatial_input),
+  ('stardust-xr-protostar', nix_stardust_xr_protostar),
+  ('stardust-xr-server', nix_stardust_xr_server),
+  ('starfetch', nix_starfetch),
+  ('starfox64recomp', nix_starfox64recomp),
+  ('stargate-libcds', nix_stargate_libcds),
+  ('stargazer', nix_stargazer),
+  ('starkiller', nix_starkiller),
   ('starlark', nix_starlark),
+  ('starlark-rust', nix_starlark_rust),
   ('starlette', nix_starlette),
+  ('starpls', nix_starpls),
+  ('starry', nix_starry),
+  ('starsector', nix_starsector),
   ('static-bytes', nix_static_bytes),
   ('statistics', nix_statistics),
   ('statsd', nix_statsd),

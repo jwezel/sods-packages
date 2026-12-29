@@ -12,6 +12,21 @@ from sods.pkgs import ncurses
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_gpgme import nix_gpgme
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_util_linux_minimal import nix_util_linux_minimal
+from sods_packages.imported.nix_libargon2 import nix_libargon2
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_json_c import nix_json_c
+from sods_packages.imported.nix_libassuan import nix_libassuan
+from sods_packages.imported.nix_pth import nix_pth
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_popt import nix_popt
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
+from sods_packages.imported.nix_lvm2 import nix_lvm2
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_volume_key = package(
   name='volume_key',
@@ -38,6 +53,21 @@ nix_volume_key = package(
     nix_swig,
     nix_gpgme,
     nix_glib,
+    nix_util_linux_minimal,
+    nix_libargon2,
+    nix_libtool,
+    nix_gnum4,
+    nix_json_c,
+    nix_libassuan,
+    nix_pth,
+    nix_autoconf,
+    nix_popt,
+    nix_automake,
+    nix_openssl,
+    nix_nspr,
+    nix_libgpg_error,
+    nix_lvm2,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Library for manipulating storage volume encryption keys and storing them separately from volumes to handle forgotten passphrases, and the associated command-line tool',

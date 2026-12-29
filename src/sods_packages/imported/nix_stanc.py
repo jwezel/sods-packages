@@ -17,6 +17,20 @@ from sods_packages.imported.nix_menhir import nix_menhir
 from sods_packages.imported.nix_menhirLib import nix_menhirLib
 from sods_packages.imported.nix_ppx_deriving import nix_ppx_deriving
 from sods_packages.imported.nix_yojson import nix_yojson
+from sods_packages.imported.nix_parsexp import nix_parsexp
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_ppxlib import nix_ppxlib
+from sods_packages.imported.nix_ocaml5_5_2_mtime import nix_ocaml5_5_2_mtime
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_dune_build_info import nix_dune_build_info
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_ocaml5_5_2_num import nix_ocaml5_5_2_num
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ppx_inline_test_nobase import nix_ppx_inline_test_nobase
+from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_sexplib import nix_sexplib
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
 
 nix_stanc = package(
   name='stanc',
@@ -45,6 +59,20 @@ nix_stanc = package(
     nix_menhirLib,
     nix_ppx_deriving,
     nix_yojson,
+    nix_parsexp,
+    nix_ocaml_compiler_libs,
+    nix_ppxlib,
+    nix_ocaml5_5_2_mtime,
+    nix_stdio,
+    nix_dune_build_info,
+    nix_base,
+    nix_ocaml5_5_2_num,
+    nix_stdlib_shims,
+    nix_ppx_inline_test_nobase,
+    nix_ppxlib_jane,
+    nix_ppx_derivers,
+    nix_sexplib,
+    nix_ocaml_intrinsics_kernel,
   ),
   impure_host_toolchain=True,
   synopsis='Stan compiler and utilities',

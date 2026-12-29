@@ -9,6 +9,9 @@ from sods_packages.imported.nix_xmlto import nix_xmlto
 from sods_packages.imported.nix_asciidoc import nix_asciidoc
 from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libtraceevent = package(
   name='libtraceevent',
@@ -31,6 +34,9 @@ nix_libtraceevent = package(
     nix_asciidoc,
     nix_docbook_xml,
     nix_docbook_xsl_nons,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Linux kernel trace event library',

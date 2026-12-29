@@ -13,6 +13,11 @@ from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_libbytesize = package(
   name='libbytesize',
@@ -37,6 +42,11 @@ nix_libbytesize = package(
     nix_gtk_doc,
     nix_python3,
     nix_docbook_xsl_nons,
+    nix_libtool,
+    nix_gnum4,
+    nix_docbook_xml,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis="Tiny library providing a C 'class' for working with arbitrary big sizes in bytes",

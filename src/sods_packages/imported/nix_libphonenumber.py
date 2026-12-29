@@ -9,6 +9,9 @@ from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
 from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_gtest import nix_gtest
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libphonenumber = package(
   name='libphonenumber',
@@ -28,6 +31,9 @@ nix_libphonenumber = package(
     nix_icu4c,
     nix_boost,
     nix_gtest,
+    nix_protobuf,
+    nix_abseil_cpp,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis="Google's i18n library for parsing and using phone numbers",

@@ -9,6 +9,8 @@ from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 
 nix_libmtp = package(
   name='libmtp',
@@ -29,6 +31,8 @@ nix_libmtp = package(
     nix_autoconf,
     nix_libusb,
     nix_automake,
+    nix_gnum4,
+    nix_systemd_minimal_libs,
   ),
   impure_host_toolchain=True,
   synopsis="Implementation of Microsoft's Media Transfer Protocol",

@@ -29,6 +29,19 @@ from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_lvm2 import nix_lvm2
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_util_linux_minimal import nix_util_linux_minimal
+from sods_packages.imported.nix_libargon2 import nix_libargon2
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_json_c import nix_json_c
+from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_popt import nix_popt
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libblockdev = package(
   name='libblockdev',
@@ -69,6 +82,19 @@ nix_libblockdev = package(
     nix_python3,
     nix_lvm2,
     nix_docbook_xsl_nons,
+    nix_util_linux_minimal,
+    nix_libargon2,
+    nix_libtool,
+    nix_gnum4,
+    nix_json_c,
+    nix_docbook_xml,
+    nix_gettext,
+    nix_autoconf,
+    nix_popt,
+    nix_automake,
+    nix_openssl,
+    nix_nspr,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Library for manipulating block devices',

@@ -12,6 +12,9 @@ from sods_packages.imported.nix_kmod import nix_kmod
 from sods_packages.imported.nix_iniparser import nix_iniparser
 from sods_packages.imported.nix_libtraceevent import nix_libtraceevent
 from sods_packages.imported.nix_libtracefs import nix_libtracefs
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libndctl = package(
   name='libndctl',
@@ -34,6 +37,9 @@ nix_libndctl = package(
     nix_iniparser,
     nix_libtraceevent,
     nix_libtracefs,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Tools for managing the Linux Non-Volatile Memory Device sub-system',

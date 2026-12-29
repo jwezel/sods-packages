@@ -11,6 +11,16 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ppx_inline_test_nobase import nix_ppx_inline_test_nobase
 from sods_packages.imported.nix_sexplib import nix_sexplib
+from sods_packages.imported.nix_parsexp import nix_parsexp
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_ocaml5_5_2_mtime import nix_ocaml5_5_2_mtime
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_ocaml5_5_2_num import nix_ocaml5_5_2_num
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
 
 nix_ppx_expect_nobase = package(
   name='ppx_expect_nobase',
@@ -33,6 +43,16 @@ nix_ppx_expect_nobase = package(
     nix_ocaml5_5_2_findlib,
     nix_ppx_inline_test_nobase,
     nix_sexplib,
+    nix_parsexp,
+    nix_ocaml_compiler_libs,
+    nix_ocaml5_5_2_mtime,
+    nix_stdio,
+    nix_sexplib0,
+    nix_base,
+    nix_ocaml5_5_2_num,
+    nix_stdlib_shims,
+    nix_ppx_derivers,
+    nix_ocaml_intrinsics_kernel,
   ),
   impure_host_toolchain=True,
   synopsis='Cram like framework for OCaml',

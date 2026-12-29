@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_ruby import nix_ruby
 from sods_packages.imported.nix_unity_test import nix_unity_test
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_iniparser = package(
   name='iniparser',
@@ -23,6 +24,7 @@ nix_iniparser = package(
     nix_doxygen,
     nix_ruby,
     nix_unity_test,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Free standalone ini file parsing library',
