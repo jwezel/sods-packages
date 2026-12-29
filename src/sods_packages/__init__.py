@@ -24089,10 +24089,31 @@ from sods_packages.imported.nix_rofi_file_browser_extended import nix_rofi_file_
 from sods_packages.imported.nix_rofi_games import nix_rofi_games
 from sods_packages.imported.nix_rofi_menugen import nix_rofi_menugen
 from sods_packages.imported.nix_rofi_mpd import nix_rofi_mpd
+from sods_packages.imported.nix_rofi_nerdy import nix_rofi_nerdy
+from sods_packages.imported.nix_rofi_network_manager import nix_rofi_network_manager
+from sods_packages.imported.nix_rofi_obsidian import nix_rofi_obsidian
+from sods_packages.imported.nix_rofi_power_menu import nix_rofi_power_menu
+from sods_packages.imported.nix_rofi_pulse_select import nix_rofi_pulse_select
+from sods_packages.imported.nix_rofi_rbw import nix_rofi_rbw
+from sods_packages.imported.nix_rofi_screenshot import nix_rofi_screenshot
+from sods_packages.imported.nix_rofi_systemd import nix_rofi_systemd
+from sods_packages.imported.nix_rofi_top import nix_rofi_top
 from sods_packages.imported.nix_rofi_unwrapped import nix_rofi_unwrapped
+from sods_packages.imported.nix_rofi_vpn import nix_rofi_vpn
+from sods_packages.imported.nix_rofimoji import nix_rofimoji
+from sods_packages.imported.nix_rogcat import nix_rogcat
+from sods_packages.imported.nix_rogitproxy import nix_rogitproxy
+from sods_packages.imported.nix_rogue import nix_rogue
+from sods_packages.imported.nix_rojo import nix_rojo
+from sods_packages.imported.nix_rolespec import nix_rolespec
 from sods_packages.imported.nix_rolldown import nix_rolldown
+from sods_packages.imported.nix_rollo_printer import nix_rollo_printer
+from sods_packages.imported.nix_rom import nix_rom
 from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
 from sods_packages.imported.nix_romkatv_libgit2 import nix_romkatv_libgit2
+from sods_packages.imported.nix_romm import nix_romm
+from sods_packages.imported.nix_ron_lsp import nix_ron_lsp
+from sods_packages.imported.nix_ronin import nix_ronin
 from sods_packages.imported.nix_root import nix_root
 from sods_packages.imported.nix_rosbags import nix_rosbags
 from sods_packages.imported.nix_rosezipper import nix_rosezipper
@@ -49790,10 +49811,31 @@ PACKAGES: Map[str, Package] = Map([
   ('rofi-games', nix_rofi_games),
   ('rofi-menugen', nix_rofi_menugen),
   ('rofi-mpd', nix_rofi_mpd),
+  ('rofi-nerdy', nix_rofi_nerdy),
+  ('rofi-network-manager', nix_rofi_network_manager),
+  ('rofi-obsidian', nix_rofi_obsidian),
+  ('rofi-power-menu', nix_rofi_power_menu),
+  ('rofi-pulse-select', nix_rofi_pulse_select),
+  ('rofi-rbw', nix_rofi_rbw),
+  ('rofi-screenshot', nix_rofi_screenshot),
+  ('rofi-systemd', nix_rofi_systemd),
+  ('rofi-top', nix_rofi_top),
   ('rofi-unwrapped', nix_rofi_unwrapped),
+  ('rofi-vpn', nix_rofi_vpn),
+  ('rofimoji', nix_rofimoji),
+  ('rogcat', nix_rogcat),
+  ('rogitproxy', nix_rogitproxy),
+  ('rogue', nix_rogue),
+  ('rojo', nix_rojo),
+  ('rolespec', nix_rolespec),
   ('rolldown', nix_rolldown),
+  ('rollo-printer', nix_rollo_printer),
+  ('rom', nix_rom),
   ('roman-numerals', nix_roman_numerals),
   ('romkatv_libgit2', nix_romkatv_libgit2),
+  ('romm', nix_romm),
+  ('ron-lsp', nix_ron_lsp),
+  ('ronin', nix_ronin),
   ('root', nix_root),
   ('rosbags', nix_rosbags),
   ('rosezipper', nix_rosezipper),

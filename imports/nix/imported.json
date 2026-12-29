@@ -147923,17 +147923,129 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rofi_mpd"
   },
+  "rofi-nerdy": {
+    "attr": "rofi-nerdy",
+    "module": "nix_rofi_nerdy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rofi_nerdy"
+  },
+  "rofi-network-manager": {
+    "attr": "rofi-network-manager",
+    "module": "nix_rofi_network_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rofi_network_manager"
+  },
+  "rofi-obsidian": {
+    "attr": "rofi-obsidian",
+    "module": "nix_rofi_obsidian",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rofi_obsidian"
+  },
+  "rofi-power-menu": {
+    "attr": "rofi-power-menu",
+    "module": "nix_rofi_power_menu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rofi_power_menu"
+  },
+  "rofi-pulse-select": {
+    "attr": "rofi-pulse-select",
+    "module": "nix_rofi_pulse_select",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rofi_pulse_select"
+  },
+  "rofi-rbw": {
+    "aliases": [
+      "rofi-rbw-wayland",
+      "rofi-rbw-x11"
+    ],
+    "attr": "rofi-rbw",
+    "module": "nix_rofi_rbw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rofi_rbw"
+  },
+  "rofi-screenshot": {
+    "attr": "rofi-screenshot",
+    "module": "nix_rofi_screenshot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rofi_screenshot"
+  },
+  "rofi-systemd": {
+    "attr": "rofi-systemd",
+    "module": "nix_rofi_systemd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rofi_systemd"
+  },
+  "rofi-top": {
+    "attr": "rofi-top",
+    "module": "nix_rofi_top",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rofi_top"
+  },
   "rofi-unwrapped": {
-    "attr": "rofi",
+    "attr": "rofi-unwrapped",
     "module": "nix_rofi_unwrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rofi_unwrapped"
   },
+  "rofi-vpn": {
+    "attr": "rofi-vpn",
+    "module": "nix_rofi_vpn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rofi_vpn"
+  },
+  "rofimoji": {
+    "attr": "rofimoji",
+    "module": "nix_rofimoji",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rofimoji"
+  },
+  "rogcat": {
+    "attr": "rogcat",
+    "module": "nix_rogcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rogcat"
+  },
+  "rogitproxy": {
+    "attr": "rogitproxy",
+    "module": "nix_rogitproxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rogitproxy"
+  },
+  "rogue": {
+    "attr": "rogue",
+    "module": "nix_rogue",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rogue"
+  },
+  "rojo": {
+    "attr": "rojo",
+    "module": "nix_rojo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rojo"
+  },
+  "rolespec": {
+    "attr": "rolespec",
+    "module": "nix_rolespec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rolespec"
+  },
   "rolldown": {
-    "attr": "dependency:/nix/store/qlbsic0njn0bhi9am4yi5mk0gg0gjcjl-rolldown-1.4.0.drv",
+    "attr": "rolldown",
     "module": "nix_rolldown",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rolldown"
+  },
+  "rollo-printer": {
+    "attr": "rollo-printer",
+    "module": "nix_rollo_printer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rollo_printer"
+  },
+  "rom": {
+    "attr": "rom",
+    "module": "nix_rom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rom"
   },
   "roman-numerals": {
     "attr": "dependency:/nix/store/q4ryld7k86rncnjj5d0fyjqagvs32zr5-python3.14-roman-numerals-4.1.0.drv",
@@ -147946,6 +148058,24 @@
     "module": "nix_romkatv_libgit2",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_romkatv_libgit2"
+  },
+  "romm": {
+    "attr": "romm",
+    "module": "nix_romm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_romm"
+  },
+  "ron-lsp": {
+    "attr": "ron-lsp",
+    "module": "nix_ron_lsp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ron_lsp"
+  },
+  "ronin": {
+    "attr": "ronin",
+    "module": "nix_ronin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ronin"
   },
   "root": {
     "attr": "dependency:/nix/store/9k142w3nd7f0h8akpjnn1b1907f3j3h4-root-6.42.00.drv",
