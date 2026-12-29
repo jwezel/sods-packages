@@ -168614,6 +168614,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sublime_syntax_convertor"
   },
+  "sublimetext3": {
+    "attr": "sublime3",
+    "module": "nix_sublimetext3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sublimetext3"
+  },
   "sublimetext4-bin": {
     "aliases": [
       "sublime4-dev"

@@ -27473,6 +27473,7 @@ from sods_packages.imported.nix_subjack import nix_subjack
 from sods_packages.imported.nix_subjs import nix_subjs
 from sods_packages.imported.nix_sublime_merge_bin import nix_sublime_merge_bin
 from sods_packages.imported.nix_sublime_syntax_convertor import nix_sublime_syntax_convertor
+from sods_packages.imported.nix_sublimetext3 import nix_sublimetext3
 from sods_packages.imported.nix_sublimetext4_bin import nix_sublimetext4_bin
 from sods_packages.imported.nix_submit50 import nix_submit50
 from sods_packages.imported.nix_subnetcalc import nix_subnetcalc
@@ -56111,6 +56112,7 @@ PACKAGES: Map[str, Package] = Map([
   ('subjs', nix_subjs),
   ('sublime-merge-bin', nix_sublime_merge_bin),
   ('sublime_syntax_convertor', nix_sublime_syntax_convertor),
+  ('sublimetext3', nix_sublimetext3),
   ('sublimetext4-bin', nix_sublimetext4_bin),
   ('submit50', nix_submit50),
   ('subnetcalc', nix_subnetcalc),
