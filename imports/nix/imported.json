@@ -117515,6 +117515,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_netfetch"
   },
+  "netflix-via-google-chrome": {
+    "attr": "netflix",
+    "module": "nix_netflix_via_google_chrome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_netflix_via_google_chrome"
+  },
   "netflow2ng": {
     "attr": "netflow2ng",
     "module": "nix_netflow2ng",

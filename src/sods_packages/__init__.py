@@ -19141,6 +19141,7 @@ from sods_packages.imported.nix_netease_cloud_music_gtk import nix_netease_cloud
 from sods_packages.imported.nix_netevent import nix_netevent
 from sods_packages.imported.nix_netexec import nix_netexec
 from sods_packages.imported.nix_netfetch import nix_netfetch
+from sods_packages.imported.nix_netflix_via_google_chrome import nix_netflix_via_google_chrome
 from sods_packages.imported.nix_netflow2ng import nix_netflow2ng
 from sods_packages.imported.nix_netfoil import nix_netfoil
 from sods_packages.imported.nix_netgen import nix_netgen
@@ -44399,6 +44400,7 @@ PACKAGES: Map[str, Package] = Map([
   ('netevent', nix_netevent),
   ('netexec', nix_netexec),
   ('netfetch', nix_netfetch),
+  ('netflix-via-google-chrome', nix_netflix_via_google_chrome),
   ('netflow2ng', nix_netflow2ng),
   ('netfoil', nix_netfoil),
   ('netgen', nix_netgen),
