@@ -12,7 +12,6 @@ from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 from sods.pkgs import zlib
 from sods_packages.imported.nix_gperf import nix_gperf
 from sods_packages.imported.nix_gettext import nix_gettext
-from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_intltool import nix_intltool
 from sods_packages.imported.nix_lz4 import nix_lz4
 from sods_packages.imported.nix_kmod import nix_kmod
@@ -46,6 +45,7 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_HTTP_Date import nix_HTTP_Date
 from sods_packages.imported.nix_HTTP_CookieJar import nix_HTTP_CookieJar
 from sods_packages.imported.nix_HTML_Tagset import nix_HTML_Tagset
+from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 
 nix_systemd_minimal_libs = package(
   name='systemd-minimal-libs',
@@ -68,7 +68,6 @@ nix_systemd_minimal_libs = package(
     zlib,
     nix_gperf,
     nix_gettext,
-    nix_glibc_locales,
     nix_intltool,
     nix_lz4,
     nix_kmod,
@@ -102,6 +101,7 @@ nix_systemd_minimal_libs = package(
     nix_HTTP_Date,
     nix_HTTP_CookieJar,
     nix_HTML_Tagset,
+    nix_glibc_locales,
   ),
   impure_host_toolchain=True,
   synopsis='System and service manager for Linux',

@@ -8,7 +8,6 @@ from sods.pkgs import bzip2
 from sods.pkgs import zlib
 from sods_packages.imported.nix_attr import nix_attr
 from sods_packages.imported.nix_lzo import nix_lzo
-from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods.pkgs import zstd
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
@@ -20,6 +19,7 @@ from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 
 nix_libarchive = package(
   name='libarchive',
@@ -39,7 +39,6 @@ nix_libarchive = package(
     zlib,
     nix_attr,
     nix_lzo,
-    nix_glibc_locales,
     nix_openssl,
     zstd,
     nix_libxml2_2_15_4,
@@ -51,6 +50,7 @@ nix_libarchive = package(
     nix_autoconf,
     nix_automake,
     nix_libxml2,
+    nix_glibc_locales,
   ),
   impure_host_toolchain=True,
   synopsis='Multi-format archive and compression library',

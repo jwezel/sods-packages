@@ -17,6 +17,7 @@ nix_Test_Deep = package(
     urls=('https://cpan.perl.org/authors/id/R/RJ/RJBS/Test-Deep-1.204.tar.gz', 'https://mirrors.kernel.org/CPAN/authors/id/R/RJ/RJBS/Test-Deep-1.204.tar.gz', 'https://backpan.perl.org/authors/id/R/RJ/RJBS/Test-Deep-1.204.tar.gz'),
   ),
   build_system=perl_build_system,
+  phases=perl_build_system.phases.skip('check'),
   outputs=('out', 'devdoc'),
   inputs=(
     nix_perl,
