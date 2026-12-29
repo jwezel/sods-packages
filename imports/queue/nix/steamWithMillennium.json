@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "steamWithMillennium",
   "error": "steam-with-millennium: missing source metadata",
+  "last_triage_at": "2026-12-29T21:58:56Z",
+  "last_triage_error": "hermes failed or timed out without an outcome (exit 124)",
   "metadata": {
     "attr": "steam-with-millennium",
     "availableOnHost": true,
