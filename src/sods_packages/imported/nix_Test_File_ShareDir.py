@@ -11,6 +11,9 @@ from sods_packages.imported.nix_Class_Tiny import nix_Class_Tiny
 from sods_packages.imported.nix_Path_Tiny import nix_Path_Tiny
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
 from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 
 nix_Test_File_ShareDir = package(
   name='Test-File-ShareDir',
@@ -31,6 +34,9 @@ nix_Test_File_ShareDir = package(
     nix_Path_Tiny,
     nix_Test_Fatal,
     nix_File_ShareDir,
+    nix_libxcrypt,
+    nix_Class_Inspector,
+    nix_Try_Tiny,
   ),
   impure_host_toolchain=True,
   synopsis='Create a Fake ShareDir for your modules for testing',

@@ -16,6 +16,31 @@ from sods_packages.imported.nix_Params_ValidationCompiler import nix_Params_Vali
 from sods_packages.imported.nix_Test2_Suite import nix_Test2_Suite
 from sods_packages.imported.nix_Test2_Plugin_NoWarnings import nix_Test2_Plugin_NoWarnings
 from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
+from sods_packages.imported.nix_Class_Data_Inheritable import nix_Class_Data_Inheritable
+from sods_packages.imported.nix_Exception_Class import nix_Exception_Class
+from sods_packages.imported.nix_namespace_clean import nix_namespace_clean
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
+from sods_packages.imported.nix_Module_Pluggable import nix_Module_Pluggable
+from sods_packages.imported.nix_Role_Tiny import nix_Role_Tiny
+from sods_packages.imported.nix_Scope_Guard import nix_Scope_Guard
+from sods_packages.imported.nix_File_Copy_Recursive import nix_File_Copy_Recursive
+from sods_packages.imported.nix_Sub_Exporter_Progressive import nix_Sub_Exporter_Progressive
+from sods_packages.imported.nix_Term_Table import nix_Term_Table
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Importer import nix_Importer
+from sods_packages.imported.nix_Class_Tiny import nix_Class_Tiny
+from sods_packages.imported.nix_Sub_Info import nix_Sub_Info
+from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
+from sods_packages.imported.nix_MRO_Compat import nix_MRO_Compat
+from sods_packages.imported.nix_Devel_StackTrace import nix_Devel_StackTrace
+from sods_packages.imported.nix_Sub_Quote import nix_Sub_Quote
+from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_B_Hooks_EndOfScope import nix_B_Hooks_EndOfScope
+from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
 
 nix_DateTime_Locale = package(
   name='DateTime-Locale',
@@ -41,6 +66,31 @@ nix_DateTime_Locale = package(
     nix_Test2_Suite,
     nix_Test2_Plugin_NoWarnings,
     nix_File_ShareDir,
+    nix_Class_Data_Inheritable,
+    nix_Exception_Class,
+    nix_namespace_clean,
+    nix_libxcrypt,
+    nix_Class_Inspector,
+    nix_Sub_Identify,
+    nix_Module_Pluggable,
+    nix_Role_Tiny,
+    nix_Scope_Guard,
+    nix_File_Copy_Recursive,
+    nix_Sub_Exporter_Progressive,
+    nix_Term_Table,
+    nix_Try_Tiny,
+    nix_Importer,
+    nix_Class_Tiny,
+    nix_Sub_Info,
+    nix_Dist_CheckConflicts,
+    nix_MRO_Compat,
+    nix_Devel_StackTrace,
+    nix_Sub_Quote,
+    nix_Package_Stash,
+    nix_Module_Runtime,
+    nix_B_Hooks_EndOfScope,
+    nix_Eval_Closure,
+    nix_Module_Implementation,
   ),
   impure_host_toolchain=True,
   synopsis='Localization support for DateTime.pm',

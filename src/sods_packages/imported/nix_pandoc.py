@@ -170,6 +170,7 @@ from sods_packages.imported.nix_resourcet import nix_resourcet
 from sods_packages.imported.nix_colour import nix_colour
 from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
 from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
+from sods_packages.imported.nix_libyaml_clib import nix_libyaml_clib
 
 nix_pandoc = package(
   name='pandoc',
@@ -347,6 +348,7 @@ nix_pandoc = package(
     nix_colour,
     nix_crypton_x509,
     nix_unliftio_core,
+    nix_libyaml_clib,
   ),
   impure_host_toolchain=True,
   synopsis='Conversion between markup formats',

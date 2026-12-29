@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_LeakTrace import nix_Test_LeakTrace
 from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
 
 nix_List_SomeUtils = package(
   name='List-SomeUtils',
@@ -23,6 +26,9 @@ nix_List_SomeUtils = package(
     nix_perl,
     nix_Test_LeakTrace,
     nix_Module_Implementation,
+    nix_libxcrypt,
+    nix_Try_Tiny,
+    nix_Module_Runtime,
   ),
   impure_host_toolchain=True,
   synopsis='Provide the stuff missing in List::Util',

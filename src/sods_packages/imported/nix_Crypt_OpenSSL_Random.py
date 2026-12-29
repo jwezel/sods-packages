@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Crypt_OpenSSL_Guess import nix_Crypt_OpenSSL_Guess
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Crypt_OpenSSL_Random = package(
   name='Crypt-OpenSSL-Random',
@@ -21,6 +22,7 @@ nix_Crypt_OpenSSL_Random = package(
   inputs=(
     nix_perl,
     nix_Crypt_OpenSSL_Guess,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='OpenSSL/LibreSSL pseudo-random number generator access',

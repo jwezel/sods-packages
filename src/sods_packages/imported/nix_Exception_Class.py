@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_Class_Data_Inheritable import nix_Class_Data_Inheritable
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Devel_StackTrace import nix_Devel_StackTrace
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Exception_Class = package(
   name='Exception-Class',
@@ -23,6 +24,7 @@ nix_Exception_Class = package(
     nix_Class_Data_Inheritable,
     nix_perl,
     nix_Devel_StackTrace,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Exception Object Class',

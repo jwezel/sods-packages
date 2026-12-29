@@ -73,6 +73,7 @@ from sods_packages.imported.nix_hspec_expectations import nix_hspec_expectations
 from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
 from sods_packages.imported.nix_colour import nix_colour
 from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
+from sods_packages.imported.nix_libyaml_clib import nix_libyaml_clib
 
 nix_yaml = package(
   name='yaml',
@@ -154,6 +155,7 @@ nix_yaml = package(
     nix_ansi_terminal_types,
     nix_colour,
     nix_unliftio_core,
+    nix_libyaml_clib,
   ),
   impure_host_toolchain=True,
   synopsis='Support for parsing and rendering YAML documents',

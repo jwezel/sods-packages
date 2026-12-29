@@ -8,6 +8,7 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Crypt_OpenSSL_Guess import nix_Crypt_OpenSSL_Guess
 from sods_packages.imported.nix_Crypt_OpenSSL_Random import nix_Crypt_OpenSSL_Random
 from sods_packages.imported.nix_Crypt_OpenSSL_Bignum import nix_Crypt_OpenSSL_Bignum
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Crypt_OpenSSL_RSA = package(
   name='Crypt-OpenSSL-RSA',
@@ -25,6 +26,7 @@ nix_Crypt_OpenSSL_RSA = package(
     nix_Crypt_OpenSSL_Guess,
     nix_Crypt_OpenSSL_Random,
     nix_Crypt_OpenSSL_Bignum,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='RSA encoding and decoding, using the openSSL libraries',

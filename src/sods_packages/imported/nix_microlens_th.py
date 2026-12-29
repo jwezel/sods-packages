@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_tagged import nix_tagged
 from sods_packages.imported.nix_microlens import nix_microlens
 from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_microlens_th = package(
   name='microlens-th',
@@ -22,6 +23,7 @@ nix_microlens_th = package(
     nix_tagged,
     nix_microlens,
     nix_th_abstraction,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Automatic generation of record lenses for microlens',

@@ -204,6 +204,7 @@ from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
 from sods_packages.imported.nix_safe import nix_safe
 from sods_packages.imported.nix_warp import nix_warp
 from sods_packages.imported.nix_easy_file import nix_easy_file
+from sods_packages.imported.nix_libyaml_clib import nix_libyaml_clib
 
 nix_pandoc_server = package(
   name='pandoc-server',
@@ -416,6 +417,7 @@ nix_pandoc_server = package(
     nix_safe,
     nix_warp,
     nix_easy_file,
+    nix_libyaml_clib,
   ),
   impure_host_toolchain=True,
   synopsis='Pandoc document conversion as an HTTP servant-server',

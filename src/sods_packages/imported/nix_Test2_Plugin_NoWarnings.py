@@ -7,6 +7,12 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_IPC_Run3 import nix_IPC_Run3
 from sods_packages.imported.nix_Test2_Suite import nix_Test2_Suite
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Module_Pluggable import nix_Module_Pluggable
+from sods_packages.imported.nix_Scope_Guard import nix_Scope_Guard
+from sods_packages.imported.nix_Term_Table import nix_Term_Table
+from sods_packages.imported.nix_Importer import nix_Importer
+from sods_packages.imported.nix_Sub_Info import nix_Sub_Info
 
 nix_Test2_Plugin_NoWarnings = package(
   name='Test2-Plugin-NoWarnings',
@@ -23,6 +29,12 @@ nix_Test2_Plugin_NoWarnings = package(
     nix_perl,
     nix_IPC_Run3,
     nix_Test2_Suite,
+    nix_libxcrypt,
+    nix_Module_Pluggable,
+    nix_Scope_Guard,
+    nix_Term_Table,
+    nix_Importer,
+    nix_Sub_Info,
   ),
   impure_host_toolchain=True,
   synopsis='Fail if tests warn',

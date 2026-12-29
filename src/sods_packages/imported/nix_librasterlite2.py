@@ -27,6 +27,28 @@ from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_librasterlite2 = package(
   name='librasterlite2',
@@ -62,6 +84,28 @@ nix_librasterlite2 = package(
     nix_openjpeg,
     nix_libjpeg_turbo,
     xz,
+    nix_krb5,
+    nix_expat,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_gettext,
+    nix_libxcb,
+    nix_libxext,
+    nix_libx11,
+    nix_lerc,
+    nix_libssh2,
+    nix_libpsl,
+    nix_libxau,
+    nix_nghttp2,
+    nix_libxrender,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_glib,
+    nix_xorgproto,
+    nix_nghttp3,
+    nix_libdeflate,
+    nix_libxml2,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Advanced library supporting raster handling methods',

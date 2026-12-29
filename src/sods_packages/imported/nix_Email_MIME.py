@@ -12,6 +12,9 @@ from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
 from sods_packages.imported.nix_Email_MessageID import nix_Email_MessageID
 from sods_packages.imported.nix_Email_Simple import nix_Email_Simple
 from sods_packages.imported.nix_Email_Address_XS import nix_Email_Address_XS
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Email_Date_Format import nix_Email_Date_Format
+from sods_packages.imported.nix_Text_Unidecode import nix_Text_Unidecode
 
 nix_Email_MIME = package(
   name='Email-MIME',
@@ -33,6 +36,9 @@ nix_Email_MIME = package(
     nix_Email_MessageID,
     nix_Email_Simple,
     nix_Email_Address_XS,
+    nix_libxcrypt,
+    nix_Email_Date_Format,
+    nix_Text_Unidecode,
   ),
   impure_host_toolchain=True,
   synopsis='Easy MIME message handling',

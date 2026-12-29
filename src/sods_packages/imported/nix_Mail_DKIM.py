@@ -13,6 +13,13 @@ from sods_packages.imported.nix_MailTools import nix_MailTools
 from sods_packages.imported.nix_Crypt_OpenSSL_RSA import nix_Crypt_OpenSSL_RSA
 from sods_packages.imported.nix_Net_DNS import nix_Net_DNS
 from sods_packages.imported.nix_CryptX import nix_CryptX
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_JSON import nix_JSON
+from sods_packages.imported.nix_Digest_HMAC import nix_Digest_HMAC
+from sods_packages.imported.nix_TimeDate import nix_TimeDate
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_Crypt_OpenSSL_Random import nix_Crypt_OpenSSL_Random
+from sods_packages.imported.nix_Crypt_OpenSSL_Bignum import nix_Crypt_OpenSSL_Bignum
 
 nix_Mail_DKIM = package(
   name='Mail-DKIM',
@@ -36,6 +43,13 @@ nix_Mail_DKIM = package(
     nix_Crypt_OpenSSL_RSA,
     nix_Net_DNS,
     nix_CryptX,
+    nix_libxcrypt,
+    nix_JSON,
+    nix_Digest_HMAC,
+    nix_TimeDate,
+    nix_Clone,
+    nix_Crypt_OpenSSL_Random,
+    nix_Crypt_OpenSSL_Bignum,
   ),
   impure_host_toolchain=True,
   synopsis='Signs/verifies Internet mail with DKIM/DomainKey signatures',

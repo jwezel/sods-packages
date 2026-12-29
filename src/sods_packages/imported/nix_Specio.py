@@ -14,6 +14,7 @@ from sods_packages.imported.nix_Sub_Quote import nix_Sub_Quote
 from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
 from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Specio = package(
   name='Specio',
@@ -37,6 +38,7 @@ nix_Specio = package(
     nix_Module_Runtime,
     nix_Test_Fatal,
     nix_Eval_Closure,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Type constraints and coercions for Perl',

@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_List_UtilsBy import nix_List_UtilsBy
 from sods_packages.imported.nix_List_SomeUtils import nix_List_SomeUtils
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
 
 nix_List_AllUtils = package(
   name='List-AllUtils',
@@ -23,6 +27,10 @@ nix_List_AllUtils = package(
     nix_perl,
     nix_List_UtilsBy,
     nix_List_SomeUtils,
+    nix_libxcrypt,
+    nix_Try_Tiny,
+    nix_Module_Runtime,
+    nix_Module_Implementation,
   ),
   impure_host_toolchain=True,
   synopsis='Combines List::Util, List::SomeUtils and List::UtilsBy in one bite-sized package',

@@ -84,6 +84,7 @@ from sods_packages.imported.nix_blaze_markup import nix_blaze_markup
 from sods_packages.imported.nix_resourcet import nix_resourcet
 from sods_packages.imported.nix_colour import nix_colour
 from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
+from sods_packages.imported.nix_libyaml_clib import nix_libyaml_clib
 
 nix_typst = package(
   name='typst',
@@ -176,6 +177,7 @@ nix_typst = package(
     nix_resourcet,
     nix_colour,
     nix_unliftio_core,
+    nix_libyaml_clib,
   ),
   impure_host_toolchain=True,
   synopsis='Parsing and evaluating typst syntax',

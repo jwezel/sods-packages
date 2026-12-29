@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_th_compat import nix_th_compat
 from sods_packages.imported.nix_markdown_unlit import nix_markdown_unlit
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_base_compat import nix_base_compat
 
 nix_th_env = package(
   name='th-env',
@@ -20,6 +22,8 @@ nix_th_env = package(
   inputs=(
     nix_th_compat,
     nix_markdown_unlit,
+    nix_ghc,
+    nix_base_compat,
   ),
   impure_host_toolchain=True,
   synopsis='Template Haskell splices that expand to an environment variable',

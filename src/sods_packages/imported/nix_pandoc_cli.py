@@ -227,6 +227,7 @@ from sods_packages.imported.nix_colour import nix_colour
 from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
 from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
 from sods_packages.imported.nix_easy_file import nix_easy_file
+from sods_packages.imported.nix_libyaml_clib import nix_libyaml_clib
 
 nix_pandoc_cli = package(
   name='pandoc-cli',
@@ -461,6 +462,7 @@ nix_pandoc_cli = package(
     nix_crypton_x509,
     nix_unliftio_core,
     nix_easy_file,
+    nix_libyaml_clib,
   ),
   impure_host_toolchain=True,
   synopsis='Conversion between documentation formats',

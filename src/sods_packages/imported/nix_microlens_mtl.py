@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
 from sods_packages.imported.nix_microlens import nix_microlens
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_microlens_mtl = package(
   name='microlens-mtl',
@@ -20,6 +21,7 @@ nix_microlens_mtl = package(
   inputs=(
     nix_transformers_compat,
     nix_microlens,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='microlens support for Reader/Writer/State from mtl',

@@ -8,6 +8,14 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_namespace_clean import nix_namespace_clean
 from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
 from sods_packages.imported.nix_Test_Needs import nix_Test_Needs
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Exporter_Progressive import nix_Sub_Exporter_Progressive
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
+from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_B_Hooks_EndOfScope import nix_B_Hooks_EndOfScope
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
 
 nix_namespace_autoclean = package(
   name='namespace-autoclean',
@@ -25,6 +33,14 @@ nix_namespace_autoclean = package(
     nix_namespace_clean,
     nix_Sub_Identify,
     nix_Test_Needs,
+    nix_libxcrypt,
+    nix_Sub_Exporter_Progressive,
+    nix_Try_Tiny,
+    nix_Dist_CheckConflicts,
+    nix_Package_Stash,
+    nix_Module_Runtime,
+    nix_B_Hooks_EndOfScope,
+    nix_Module_Implementation,
   ),
   impure_host_toolchain=True,
   synopsis='Keep imports out of your namespace',

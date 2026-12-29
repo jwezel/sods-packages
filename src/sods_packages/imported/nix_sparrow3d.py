@@ -9,6 +9,9 @@ from sods_packages.imported.nix_SDL_image import nix_SDL_image
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_SDL_net_1_2_8_unstable_2026_05_27 import nix_SDL_net_1_2_8_unstable_2026_05_27
 from sods_packages.imported.nix_SDL_ttf_2_0_11_unstable_2026_07_05 import nix_SDL_ttf_2_0_11_unstable_2026_07_05
+from sods_packages.imported.nix_pkg_config import nix_pkg_config
+from sods_packages.imported.nix_SDL_net import nix_SDL_net
+from sods_packages.imported.nix_SDL_ttf import nix_SDL_ttf
 
 nix_sparrow3d = package(
   name='sparrow3d',
@@ -28,6 +31,9 @@ nix_sparrow3d = package(
     nix_sdl12_compat,
     nix_SDL_net_1_2_8_unstable_2026_05_27,
     nix_SDL_ttf_2_0_11_unstable_2026_07_05,
+    nix_pkg_config,
+    nix_SDL_net,
+    nix_SDL_ttf,
   ),
   impure_host_toolchain=True,
   synopsis='Software renderer for different open handhelds like the gp2x, wiz, caanoo and pandora',

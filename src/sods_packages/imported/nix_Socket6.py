@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods.pkgs import which
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Socket6 = package(
   name='Socket6',
@@ -21,6 +22,7 @@ nix_Socket6 = package(
   inputs=(
     nix_perl,
     which,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='IPv6 related part of the C socket.h defines and structure manipulators',

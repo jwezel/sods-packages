@@ -8,6 +8,8 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Exception import nix_Test_Exception
 from sods_packages.imported.nix_JSON import nix_JSON
 from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
 
 nix_Mail_AuthenticationResults = package(
   name='Mail-AuthenticationResults',
@@ -25,6 +27,8 @@ nix_Mail_AuthenticationResults = package(
     nix_Test_Exception,
     nix_JSON,
     nix_Clone,
+    nix_libxcrypt,
+    nix_Sub_Uplevel,
   ),
   impure_host_toolchain=True,
   synopsis='Object Oriented Authentication-Results Headers',

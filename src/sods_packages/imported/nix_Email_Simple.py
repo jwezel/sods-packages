@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Email_Date_Format import nix_Email_Date_Format
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Email_Simple = package(
   name='Email-Simple',
@@ -21,6 +22,7 @@ nix_Email_Simple = package(
   inputs=(
     nix_perl,
     nix_Email_Date_Format,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Simple parsing of RFC2822 message format and headers',

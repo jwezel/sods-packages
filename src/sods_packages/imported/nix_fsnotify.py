@@ -16,6 +16,105 @@ from sods_packages.imported.nix_hinotify import nix_hinotify
 from sods_packages.imported.nix_monad_logger import nix_monad_logger
 from sods_packages.imported.nix_unix_compat import nix_unix_compat
 from sods_packages.imported.nix_sandwich import nix_sandwich
+from sods_packages.imported.nix_conduit import nix_conduit
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_profunctors import nix_profunctors
+from sods_packages.imported.nix_mtl_compat import nix_mtl_compat
+from sods_packages.imported.nix_network_uri import nix_network_uri
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_megaparsec import nix_megaparsec
+from sods_packages.imported.nix_microlens_th import nix_microlens_th
+from sods_packages.imported.nix_monad_loops import nix_monad_loops
+from sods_packages.imported.nix_haskell_src_meta import nix_haskell_src_meta
+from sods_packages.imported.nix_word_wrap import nix_word_wrap
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_vector_algorithms import nix_vector_algorithms
+from sods_packages.imported.nix_auto_update import nix_auto_update
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_bimap import nix_bimap
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_parser_combinators import nix_parser_combinators
+from sods_packages.imported.nix_microlens_mtl import nix_microlens_mtl
+from sods_packages.imported.nix_stm_chans import nix_stm_chans
+from sods_packages.imported.nix_indexed_traversable_instances import nix_indexed_traversable_instances
+from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_text_zipper import nix_text_zipper
+from sods_packages.imported.nix_uuid_types import nix_uuid_types
+from sods_packages.imported.nix_data_fix import nix_data_fix
+from sods_packages.imported.nix_unix_time import nix_unix_time
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_pretty_show import nix_pretty_show
+from sods_packages.imported.nix_lifted_base import nix_lifted_base
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_microlens import nix_microlens
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_OneTuple import nix_OneTuple
+from sods_packages.imported.nix_th_orphans import nix_th_orphans
+from sods_packages.imported.nix_text_short import nix_text_short
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_vty_crossplatform import nix_vty_crossplatform
+from sods_packages.imported.nix_conduit_extra import nix_conduit_extra
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_th_reify_many import nix_th_reify_many
+from sods_packages.imported.nix_text_conversions import nix_text_conversions
+from sods_packages.imported.nix_base64_bytestring import nix_base64_bytestring
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_integer_conversion import nix_integer_conversion
+from sods_packages.imported.nix_strict import nix_strict
+from sods_packages.imported.nix_th_lift import nix_th_lift
+from sods_packages.imported.nix_th_expand_syns import nix_th_expand_syns
+from sods_packages.imported.nix_vty_unix import nix_vty_unix
+from sods_packages.imported.nix_time_compat import nix_time_compat
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_fast_logger import nix_fast_logger
+from sods_packages.imported.nix_these import nix_these
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_witherable import nix_witherable
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_network import nix_network
+from sods_packages.imported.nix_bitvec import nix_bitvec
+from sods_packages.imported.nix_mono_traversable import nix_mono_traversable
+from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
+from sods_packages.imported.nix_data_clist import nix_data_clist
+from sods_packages.imported.nix_syb import nix_syb
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_config_ini import nix_config_ini
+from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_text_iso8601 import nix_text_iso8601
+from sods_packages.imported.nix_free import nix_free
+from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_blaze_builder import nix_blaze_builder
+from sods_packages.imported.nix_typed_process import nix_typed_process
+from sods_packages.imported.nix_split import nix_split
+from sods_packages.imported.nix_character_ps import nix_character_ps
+from sods_packages.imported.nix_vty import nix_vty
+from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_aeson import nix_aeson
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_base16_bytestring import nix_base16_bytestring
+from sods_packages.imported.nix_attoparsec import nix_attoparsec
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_semialign import nix_semialign
+from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_utf8_string import nix_utf8_string
+from sods_packages.imported.nix_resourcet import nix_resourcet
+from sods_packages.imported.nix_brick import nix_brick
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_haskell_src_exts import nix_haskell_src_exts
+from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
+from sods_packages.imported.nix_safe import nix_safe
+from sods_packages.imported.nix_easy_file import nix_easy_file
 
 nix_fsnotify = package(
   name='fsnotify',
@@ -40,6 +139,105 @@ nix_fsnotify = package(
     nix_monad_logger,
     nix_unix_compat,
     nix_sandwich,
+    nix_conduit,
+    nix_prettyprinter_ansi_terminal,
+    nix_profunctors,
+    nix_mtl_compat,
+    nix_network_uri,
+    nix_primitive,
+    nix_distributive,
+    nix_megaparsec,
+    nix_microlens_th,
+    nix_monad_loops,
+    nix_haskell_src_meta,
+    nix_word_wrap,
+    nix_ghc,
+    nix_vector_algorithms,
+    nix_auto_update,
+    nix_transformers_compat,
+    nix_bimap,
+    nix_ansi_terminal,
+    nix_StateVar,
+    nix_parser_combinators,
+    nix_microlens_mtl,
+    nix_stm_chans,
+    nix_indexed_traversable_instances,
+    nix_streaming_commons,
+    nix_assoc,
+    nix_text_zipper,
+    nix_uuid_types,
+    nix_data_fix,
+    nix_unix_time,
+    nix_tagged,
+    nix_pretty_show,
+    nix_lifted_base,
+    nix_bifunctors,
+    nix_microlens,
+    nix_base_orphans,
+    nix_integer_logarithms,
+    nix_OneTuple,
+    nix_th_orphans,
+    nix_text_short,
+    nix_contravariant,
+    nix_vty_crossplatform,
+    nix_conduit_extra,
+    nix_scientific,
+    nix_th_reify_many,
+    nix_text_conversions,
+    nix_base64_bytestring,
+    nix_hashable,
+    nix_splitmix,
+    nix_integer_conversion,
+    nix_strict,
+    nix_th_lift,
+    nix_th_expand_syns,
+    nix_vty_unix,
+    nix_time_compat,
+    nix_indexed_traversable,
+    nix_fast_logger,
+    nix_these,
+    nix_optparse_applicative,
+    nix_witherable,
+    nix_haskell_lexer,
+    nix_transformers_base,
+    nix_vector,
+    nix_network,
+    nix_bitvec,
+    nix_mono_traversable,
+    nix_semigroupoids,
+    nix_data_clist,
+    nix_syb,
+    nix_prettyprinter,
+    nix_config_ini,
+    nix_dlist,
+    nix_vector_stream,
+    nix_text_iso8601,
+    nix_free,
+    nix_comonad,
+    nix_th_abstraction,
+    nix_unordered_containers,
+    nix_blaze_builder,
+    nix_typed_process,
+    nix_split,
+    nix_character_ps,
+    nix_vty,
+    nix_QuickCheck,
+    nix_aeson,
+    nix_th_compat,
+    nix_base16_bytestring,
+    nix_attoparsec,
+    nix_tasty,
+    nix_semialign,
+    nix_case_insensitive,
+    nix_ansi_terminal_types,
+    nix_utf8_string,
+    nix_resourcet,
+    nix_brick,
+    nix_colour,
+    nix_haskell_src_exts,
+    nix_unliftio_core,
+    nix_safe,
+    nix_easy_file,
   ),
   impure_host_toolchain=True,
   synopsis='Cross platform library for file change notification',

@@ -12,6 +12,19 @@ from sods_packages.imported.nix_Sort_Versions import nix_Sort_Versions
 from sods_packages.imported.nix_URI import nix_URI
 from sods_packages.imported.nix_Test2_Suite import nix_Test2_Suite
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_Capture_Tiny import nix_Capture_Tiny
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Module_Pluggable import nix_Module_Pluggable
+from sods_packages.imported.nix_File_Which import nix_File_Which
+from sods_packages.imported.nix_Scope_Guard import nix_Scope_Guard
+from sods_packages.imported.nix_File_chdir import nix_File_chdir
+from sods_packages.imported.nix_Term_Table import nix_Term_Table
+from sods_packages.imported.nix_Importer import nix_Importer
+from sods_packages.imported.nix_Sub_Info import nix_Sub_Info
+from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
+from sods_packages.imported.nix_FFI_CheckLib import nix_FFI_CheckLib
+from sods_packages.imported.nix_Path_Tiny import nix_Path_Tiny
+from sods_packages.imported.nix_PkgConfig import nix_PkgConfig
 
 nix_Alien_Libxml2 = package(
   name='Alien-Libxml2',
@@ -33,6 +46,19 @@ nix_Alien_Libxml2 = package(
     nix_URI,
     nix_Test2_Suite,
     nix_libxml2,
+    nix_Capture_Tiny,
+    nix_libxcrypt,
+    nix_Module_Pluggable,
+    nix_File_Which,
+    nix_Scope_Guard,
+    nix_File_chdir,
+    nix_Term_Table,
+    nix_Importer,
+    nix_Sub_Info,
+    nix_MIME_Base32,
+    nix_FFI_CheckLib,
+    nix_Path_Tiny,
+    nix_PkgConfig,
   ),
   impure_host_toolchain=True,
   synopsis='Install the C libxml2 library on your system',

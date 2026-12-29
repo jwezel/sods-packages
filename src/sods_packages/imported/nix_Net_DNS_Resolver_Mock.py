@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Exception import nix_Test_Exception
 from sods_packages.imported.nix_Net_DNS import nix_Net_DNS
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Digest_HMAC import nix_Digest_HMAC
+from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
 
 nix_Net_DNS_Resolver_Mock = package(
   name='Net-DNS-Resolver-Mock',
@@ -23,6 +26,9 @@ nix_Net_DNS_Resolver_Mock = package(
     nix_perl,
     nix_Test_Exception,
     nix_Net_DNS,
+    nix_libxcrypt,
+    nix_Digest_HMAC,
+    nix_Sub_Uplevel,
   ),
   impure_host_toolchain=True,
   synopsis='Mock a DNS Resolver object for testing',

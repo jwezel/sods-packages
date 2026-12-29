@@ -11,6 +11,19 @@ from sods_packages.imported.nix_Test_Without_Module import nix_Test_Without_Modu
 from sods_packages.imported.nix_Test2_Suite import nix_Test2_Suite
 from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
 from sods_packages.imported.nix_Test2_Plugin_NoWarnings import nix_Test2_Plugin_NoWarnings
+from sods_packages.imported.nix_Class_Data_Inheritable import nix_Class_Data_Inheritable
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Module_Pluggable import nix_Module_Pluggable
+from sods_packages.imported.nix_Role_Tiny import nix_Role_Tiny
+from sods_packages.imported.nix_Scope_Guard import nix_Scope_Guard
+from sods_packages.imported.nix_Term_Table import nix_Term_Table
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Importer import nix_Importer
+from sods_packages.imported.nix_Sub_Info import nix_Sub_Info
+from sods_packages.imported.nix_MRO_Compat import nix_MRO_Compat
+from sods_packages.imported.nix_Devel_StackTrace import nix_Devel_StackTrace
+from sods_packages.imported.nix_Sub_Quote import nix_Sub_Quote
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
 
 nix_Params_ValidationCompiler = package(
   name='Params-ValidationCompiler',
@@ -31,6 +44,19 @@ nix_Params_ValidationCompiler = package(
     nix_Test2_Suite,
     nix_Eval_Closure,
     nix_Test2_Plugin_NoWarnings,
+    nix_Class_Data_Inheritable,
+    nix_libxcrypt,
+    nix_Module_Pluggable,
+    nix_Role_Tiny,
+    nix_Scope_Guard,
+    nix_Term_Table,
+    nix_Try_Tiny,
+    nix_Importer,
+    nix_Sub_Info,
+    nix_MRO_Compat,
+    nix_Devel_StackTrace,
+    nix_Sub_Quote,
+    nix_Module_Runtime,
   ),
   impure_host_toolchain=True,
   synopsis='Build an optimized subroutine parameter validator once, use it forever',

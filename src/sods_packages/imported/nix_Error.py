@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Error = package(
   name='Error',
@@ -21,6 +22,7 @@ nix_Error = package(
   inputs=(
     nix_perl,
     nix_Module_Build,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Error/exception handling in an OO-ish way',

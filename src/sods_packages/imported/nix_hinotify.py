@@ -5,6 +5,9 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_async import nix_async
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
 
 nix_hinotify = package(
   name='hinotify',
@@ -18,6 +21,9 @@ nix_hinotify = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_async,
+    nix_ghc,
+    nix_hashable,
+    nix_unordered_containers,
   ),
   impure_host_toolchain=True,
   synopsis='Haskell binding to inotify',

@@ -190,6 +190,7 @@ from sods_packages.imported.nix_colour import nix_colour
 from sods_packages.imported.nix_crypton_x509 import nix_crypton_x509
 from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
 from sods_packages.imported.nix_safe import nix_safe
+from sods_packages.imported.nix_libyaml_clib import nix_libyaml_clib
 
 nix_pandoc_lua_engine = package(
   name='pandoc-lua-engine',
@@ -388,6 +389,7 @@ nix_pandoc_lua_engine = package(
     nix_crypton_x509,
     nix_unliftio_core,
     nix_safe,
+    nix_libyaml_clib,
   ),
   impure_host_toolchain=True,
   synopsis='Lua engine to power custom pandoc conversions',

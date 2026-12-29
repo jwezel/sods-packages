@@ -11,6 +11,23 @@ from sods_packages.imported.nix_namespace_autoclean import nix_namespace_autocle
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
 from sods_packages.imported.nix_Params_ValidationCompiler import nix_Params_ValidationCompiler
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_Class_Data_Inheritable import nix_Class_Data_Inheritable
+from sods_packages.imported.nix_Exception_Class import nix_Exception_Class
+from sods_packages.imported.nix_namespace_clean import nix_namespace_clean
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
+from sods_packages.imported.nix_Role_Tiny import nix_Role_Tiny
+from sods_packages.imported.nix_Sub_Exporter_Progressive import nix_Sub_Exporter_Progressive
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
+from sods_packages.imported.nix_MRO_Compat import nix_MRO_Compat
+from sods_packages.imported.nix_Devel_StackTrace import nix_Devel_StackTrace
+from sods_packages.imported.nix_Sub_Quote import nix_Sub_Quote
+from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_B_Hooks_EndOfScope import nix_B_Hooks_EndOfScope
+from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
 
 nix_DateTime_TimeZone = package(
   name='DateTime-TimeZone',
@@ -31,6 +48,23 @@ nix_DateTime_TimeZone = package(
     nix_Test_Requires,
     nix_Params_ValidationCompiler,
     nix_Test_Fatal,
+    nix_Class_Data_Inheritable,
+    nix_Exception_Class,
+    nix_namespace_clean,
+    nix_libxcrypt,
+    nix_Sub_Identify,
+    nix_Role_Tiny,
+    nix_Sub_Exporter_Progressive,
+    nix_Try_Tiny,
+    nix_Dist_CheckConflicts,
+    nix_MRO_Compat,
+    nix_Devel_StackTrace,
+    nix_Sub_Quote,
+    nix_Package_Stash,
+    nix_Module_Runtime,
+    nix_B_Hooks_EndOfScope,
+    nix_Eval_Closure,
+    nix_Module_Implementation,
   ),
   impure_host_toolchain=True,
   synopsis='Time zone object base class and factory',

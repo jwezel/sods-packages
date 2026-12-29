@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_span_lite = package(
   name='span-lite',
@@ -16,6 +17,9 @@ nix_span_lite = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='C++20-like span for C++98, C++11 and later in a single-file header-only library',
   home_page='https://github.com/nonstd-lite/span-lite',

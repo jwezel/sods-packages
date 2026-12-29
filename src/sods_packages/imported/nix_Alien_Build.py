@@ -13,6 +13,12 @@ from sods_packages.imported.nix_Devel_Hide import nix_Devel_Hide
 from sods_packages.imported.nix_Path_Tiny import nix_Path_Tiny
 from sods_packages.imported.nix_PkgConfig import nix_PkgConfig
 from sods_packages.imported.nix_Test2_Suite import nix_Test2_Suite
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Module_Pluggable import nix_Module_Pluggable
+from sods_packages.imported.nix_Scope_Guard import nix_Scope_Guard
+from sods_packages.imported.nix_Term_Table import nix_Term_Table
+from sods_packages.imported.nix_Importer import nix_Importer
+from sods_packages.imported.nix_Sub_Info import nix_Sub_Info
 
 nix_Alien_Build = package(
   name='Alien-Build',
@@ -35,6 +41,12 @@ nix_Alien_Build = package(
     nix_Path_Tiny,
     nix_PkgConfig,
     nix_Test2_Suite,
+    nix_libxcrypt,
+    nix_Module_Pluggable,
+    nix_Scope_Guard,
+    nix_Term_Table,
+    nix_Importer,
+    nix_Sub_Info,
   ),
   impure_host_toolchain=True,
   synopsis='Build external dependencies for use in CPAN',

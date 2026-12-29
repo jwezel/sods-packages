@@ -8,6 +8,15 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Alien_Libxml2 import nix_Alien_Libxml2
 from sods_packages.imported.nix_Alien_Build import nix_Alien_Build
 from sods_packages.imported.nix_XML_SAX import nix_XML_SAX
+from sods_packages.imported.nix_Capture_Tiny import nix_Capture_Tiny
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_File_Which import nix_File_Which
+from sods_packages.imported.nix_XML_SAX_Base import nix_XML_SAX_Base
+from sods_packages.imported.nix_File_chdir import nix_File_chdir
+from sods_packages.imported.nix_XML_NamespaceSupport import nix_XML_NamespaceSupport
+from sods_packages.imported.nix_FFI_CheckLib import nix_FFI_CheckLib
+from sods_packages.imported.nix_Path_Tiny import nix_Path_Tiny
+from sods_packages.imported.nix_PkgConfig import nix_PkgConfig
 
 nix_XML_LibXML = package(
   name='XML-LibXML',
@@ -25,6 +34,15 @@ nix_XML_LibXML = package(
     nix_Alien_Libxml2,
     nix_Alien_Build,
     nix_XML_SAX,
+    nix_Capture_Tiny,
+    nix_libxcrypt,
+    nix_File_Which,
+    nix_XML_SAX_Base,
+    nix_File_chdir,
+    nix_XML_NamespaceSupport,
+    nix_FFI_CheckLib,
+    nix_Path_Tiny,
+    nix_PkgConfig,
   ),
   impure_host_toolchain=True,
   synopsis='Perl Binding for libxml2',

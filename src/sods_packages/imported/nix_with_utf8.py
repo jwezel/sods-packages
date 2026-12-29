@@ -13,6 +13,43 @@ from sods_packages.imported.nix_th_env import nix_th_env
 from sods_packages.imported.nix_tasty_discover import nix_tasty_discover
 from sods_packages.imported.nix_tasty import nix_tasty
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_erf import nix_erf
+from sods_packages.imported.nix_boring import nix_boring
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_mmorph import nix_mmorph
+from sods_packages.imported.nix_wl_pprint_annotated import nix_wl_pprint_annotated
+from sods_packages.imported.nix_barbies import nix_barbies
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_Glob import nix_Glob
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_lifted_async import nix_lifted_async
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_pretty_show import nix_pretty_show
+from sods_packages.imported.nix_lifted_base import nix_lifted_base
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_async import nix_async
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_constraints import nix_constraints
+from sods_packages.imported.nix_monad_control import nix_monad_control
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_concurrent_output import nix_concurrent_output
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_haskell_lexer import nix_haskell_lexer
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_terminal_size import nix_terminal_size
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_resourcet import nix_resourcet
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_unliftio_core import nix_unliftio_core
 
 nix_with_utf8 = package(
   name='with-utf8',
@@ -34,6 +71,43 @@ nix_with_utf8 = package(
     nix_tasty_discover,
     nix_tasty,
     nix_HUnit,
+    nix_erf,
+    nix_boring,
+    nix_prettyprinter_ansi_terminal,
+    nix_primitive,
+    nix_distributive,
+    nix_mmorph,
+    nix_wl_pprint_annotated,
+    nix_barbies,
+    nix_ghc,
+    nix_Glob,
+    nix_transformers_compat,
+    nix_ansi_terminal,
+    nix_lifted_async,
+    nix_tagged,
+    nix_pretty_show,
+    nix_lifted_base,
+    nix_base_orphans,
+    nix_hashable,
+    nix_async,
+    nix_splitmix,
+    nix_constraints,
+    nix_monad_control,
+    nix_call_stack,
+    nix_concurrent_output,
+    nix_optparse_applicative,
+    nix_haskell_lexer,
+    nix_random,
+    nix_transformers_base,
+    nix_prettyprinter,
+    nix_dlist,
+    nix_unordered_containers,
+    nix_terminal_size,
+    nix_th_compat,
+    nix_ansi_terminal_types,
+    nix_resourcet,
+    nix_colour,
+    nix_unliftio_core,
   ),
   impure_host_toolchain=True,
   synopsis='Get your IO right on the first try',
