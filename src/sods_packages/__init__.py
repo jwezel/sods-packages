@@ -23732,12 +23732,35 @@ from sods_packages.imported.nix_resetti import nix_resetti
 from sods_packages.imported.nix_resgate import nix_resgate
 from sods_packages.imported.nix_reshape import nix_reshape
 from sods_packages.imported.nix_resholve import nix_resholve
+from sods_packages.imported.nix_resilio_sync import nix_resilio_sync
+from sods_packages.imported.nix_resnap import nix_resnap
 from sods_packages.imported.nix_resolv import nix_resolv
+from sods_packages.imported.nix_resolv_wrapper import nix_resolv_wrapper
+from sods_packages.imported.nix_resolve_march_native import nix_resolve_march_native
+from sods_packages.imported.nix_resolvematrix import nix_resolvematrix
+from sods_packages.imported.nix_resonance import nix_resonance
+from sods_packages.imported.nix_resonarium import nix_resonarium
+from sods_packages.imported.nix_resorter import nix_resorter
 from sods_packages.imported.nix_resource_pool import nix_resource_pool
+from sods_packages.imported.nix_resources import nix_resources
 from sods_packages.imported.nix_resourcet import nix_resourcet
+from sods_packages.imported.nix_responder import nix_responder
 from sods_packages.imported.nix_responses import nix_responses
 from sods_packages.imported.nix_respx import nix_respx
+from sods_packages.imported.nix_restate import nix_restate
+from sods_packages.imported.nix_resterm import nix_resterm
+from sods_packages.imported.nix_restic import nix_restic
+from sods_packages.imported.nix_restic_browser import nix_restic_browser
+from sods_packages.imported.nix_restic_integrity import nix_restic_integrity
+from sods_packages.imported.nix_restic_rest_server import nix_restic_rest_server
+from sods_packages.imported.nix_resticprofile import nix_resticprofile
 from sods_packages.imported.nix_restinio import nix_restinio
+from sods_packages.imported.nix_restique import nix_restique
+from sods_packages.imported.nix_restish import nix_restish
+from sods_packages.imported.nix_restls import nix_restls
+from sods_packages.imported.nix_restman import nix_restman
+from sods_packages.imported.nix_restool import nix_restool
+from sods_packages.imported.nix_restorecond import nix_restorecond
 from sods_packages.imported.nix_restructuredtext_lint import nix_restructuredtext_lint
 from sods_packages.imported.nix_result import nix_result
 from sods_packages.imported.nix_resvg import nix_resvg
@@ -49120,12 +49143,35 @@ PACKAGES: Map[str, Package] = Map([
   ('resgate', nix_resgate),
   ('reshape', nix_reshape),
   ('resholve', nix_resholve),
+  ('resilio-sync', nix_resilio_sync),
+  ('resnap', nix_resnap),
   ('resolv', nix_resolv),
+  ('resolv_wrapper', nix_resolv_wrapper),
+  ('resolve-march-native', nix_resolve_march_native),
+  ('resolvematrix', nix_resolvematrix),
+  ('resonance', nix_resonance),
+  ('resonarium', nix_resonarium),
+  ('resorter', nix_resorter),
   ('resource-pool', nix_resource_pool),
+  ('resources', nix_resources),
   ('resourcet', nix_resourcet),
+  ('responder', nix_responder),
   ('responses', nix_responses),
   ('respx', nix_respx),
+  ('restate', nix_restate),
+  ('resterm', nix_resterm),
+  ('restic', nix_restic),
+  ('restic-browser', nix_restic_browser),
+  ('restic-integrity', nix_restic_integrity),
+  ('restic-rest-server', nix_restic_rest_server),
+  ('resticprofile', nix_resticprofile),
   ('restinio', nix_restinio),
+  ('restique', nix_restique),
+  ('restish', nix_restish),
+  ('restls', nix_restls),
+  ('restman', nix_restman),
+  ('restool', nix_restool),
+  ('restorecond', nix_restorecond),
   ('restructuredtext-lint', nix_restructuredtext_lint),
   ('result', nix_result),
   ('resvg', nix_resvg),
