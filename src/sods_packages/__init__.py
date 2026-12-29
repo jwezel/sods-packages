@@ -23261,8 +23261,29 @@ from sods_packages.imported.nix_ragel import nix_ragel
 from sods_packages.imported.nix_ragenix import nix_ragenix
 from sods_packages.imported.nix_rahasher import nix_rahasher
 from sods_packages.imported.nix_raider import nix_raider
+from sods_packages.imported.nix_raiderio_client import nix_raiderio_client
+from sods_packages.imported.nix_rails_new import nix_rails_new
+from sods_packages.imported.nix_railway import nix_railway
+from sods_packages.imported.nix_railway_wallet import nix_railway_wallet
+from sods_packages.imported.nix_rain import nix_rain
+from sods_packages.imported.nix_raindrop import nix_raindrop
+from sods_packages.imported.nix_rainfrog import nix_rainfrog
+from sods_packages.imported.nix_raiseorlaunch import nix_raiseorlaunch
+from sods_packages.imported.nix_rakarrack import nix_rakarrack
+from sods_packages.imported.nix_rake import nix_rake
+from sods_packages.imported.nix_rakkess import nix_rakkess
+from sods_packages.imported.nix_rakudo import nix_rakudo
 from sods_packages.imported.nix_raleway import nix_raleway
+from sods_packages.imported.nix_ralphex import nix_ralphex
 from sods_packages.imported.nix_ram import nix_ram
+from sods_packages.imported.nix_ramalama import nix_ramalama
+from sods_packages.imported.nix_rambox import nix_rambox
+from sods_packages.imported.nix_ramfetch import nix_ramfetch
+from sods_packages.imported.nix_ramus import nix_ramus
+from sods_packages.imported.nix_ran import nix_ran
+from sods_packages.imported.nix_rana import nix_rana
+from sods_packages.imported.nix_rancher import nix_rancher
+from sods_packages.imported.nix_rancid import nix_rancid
 from sods_packages.imported.nix_random import nix_random
 from sods_packages.imported.nix_random_bytestring import nix_random_bytestring
 from sods_packages.imported.nix_random_fu import nix_random_fu
@@ -23270,6 +23291,7 @@ from sods_packages.imported.nix_random_shuffle import nix_random_shuffle
 from sods_packages.imported.nix_random2 import nix_random2
 from sods_packages.imported.nix_randomX import nix_randomX
 from sods_packages.imported.nix_randomconv import nix_randomconv
+from sods_packages.imported.nix_randoop import nix_randoop
 from sods_packages.imported.nix_range_v3 import nix_range_v3
 from sods_packages.imported.nix_rapidcheck import nix_rapidcheck
 from sods_packages.imported.nix_rapidfuzz import nix_rapidfuzz
@@ -48270,8 +48292,29 @@ PACKAGES: Map[str, Package] = Map([
   ('ragenix', nix_ragenix),
   ('rahasher', nix_rahasher),
   ('raider', nix_raider),
+  ('raiderio-client', nix_raiderio_client),
+  ('rails-new', nix_rails_new),
+  ('railway', nix_railway),
+  ('railway-wallet', nix_railway_wallet),
+  ('rain', nix_rain),
+  ('raindrop', nix_raindrop),
+  ('rainfrog', nix_rainfrog),
+  ('raiseorlaunch', nix_raiseorlaunch),
+  ('rakarrack', nix_rakarrack),
+  ('rake', nix_rake),
+  ('rakkess', nix_rakkess),
+  ('rakudo', nix_rakudo),
   ('raleway', nix_raleway),
+  ('ralphex', nix_ralphex),
   ('ram', nix_ram),
+  ('ramalama', nix_ramalama),
+  ('rambox', nix_rambox),
+  ('ramfetch', nix_ramfetch),
+  ('ramus', nix_ramus),
+  ('ran', nix_ran),
+  ('rana', nix_rana),
+  ('rancher', nix_rancher),
+  ('rancid', nix_rancid),
   ('random', nix_random),
   ('random-bytestring', nix_random_bytestring),
   ('random-fu', nix_random_fu),
@@ -48279,6 +48322,7 @@ PACKAGES: Map[str, Package] = Map([
   ('random2', nix_random2),
   ('randomX', nix_randomX),
   ('randomconv', nix_randomconv),
+  ('randoop', nix_randoop),
   ('range-v3', nix_range_v3),
   ('rapidcheck', nix_rapidcheck),
   ('rapidfuzz', nix_rapidfuzz),
