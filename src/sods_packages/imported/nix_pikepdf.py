@@ -16,6 +16,22 @@ from sods_packages.imported.nix_scikit_build_core import nix_scikit_build_core
 from sods_packages.imported.nix_nanobind import nix_nanobind
 from sods_packages.imported.nix_qpdf import nix_qpdf
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
 
 nix_pikepdf = package(
   name='pikepdf',
@@ -42,6 +58,22 @@ nix_pikepdf = package(
     nix_nanobind,
     nix_qpdf,
     nix_python3,
+    nix_sortedcontainers,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
+    nix_pathspec,
+    nix_jsonschema_specifications,
+    nix_eigen,
+    nix_ply,
+    nix_pytest,
+    nix_jsonpath_ng,
+    nix_rpds_py,
   ),
   impure_host_toolchain=True,
   synopsis='Read and write PDFs with Python, powered by qpdf',

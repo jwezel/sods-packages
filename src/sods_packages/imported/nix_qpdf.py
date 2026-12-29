@@ -8,6 +8,8 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods.pkgs import zlib
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_qpdf = package(
   name='qpdf',
@@ -26,6 +28,8 @@ nix_qpdf = package(
     zlib,
     nix_bash_interactive,
     nix_libjpeg_turbo,
+    nix_libxcrypt,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C++ library and set of programs that inspect and manipulate the structure of PDF files',

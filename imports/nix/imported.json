@@ -149440,13 +149440,62 @@
     "variable": "nix_rstudio_server"
   },
   "rsync": {
-    "attr": "dependency:/nix/store/prkp1rnrqwdjjsj98glf20g0r15chg85-rsync-3.5.2.drv",
+    "attr": "rsync",
     "module": "nix_rsync",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rsync"
   },
+  "rsyncy": {
+    "attr": "rsyncy",
+    "module": "nix_rsyncy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsyncy"
+  },
+  "rsyslog": {
+    "aliases": [
+      "rsyslog-light"
+    ],
+    "attr": "rsyslog",
+    "module": "nix_rsyslog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsyslog"
+  },
+  "rt": {
+    "attr": "rt",
+    "module": "nix_rt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rt"
+  },
+  "rt-tests": {
+    "attr": "rt-tests",
+    "module": "nix_rt_tests",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rt_tests"
+  },
+  "rt5677-firmware": {
+    "attr": "rt5677-firmware",
+    "module": "nix_rt5677_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rt5677_firmware"
+  },
+  "rtabmap": {
+    "attr": "rtabmap",
+    "module": "nix_rtabmap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtabmap"
+  },
+  "rtags": {
+    "attr": "rtags",
+    "module": "nix_rtags",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtags"
+  },
   "rtaudio": {
-    "attr": "dependency:/nix/store/ba5ci6f3i8clw04s50krmpwvydnd3xyv-rtaudio-6.0.1.drv",
+    "aliases": [
+      "rtaudio_5",
+      "rtaudio_6"
+    ],
+    "attr": "rtaudio",
     "module": "nix_rtaudio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rtaudio"
@@ -149457,23 +149506,80 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rtaudio_5_2_0"
   },
+  "rtfm": {
+    "attr": "rtfm",
+    "module": "nix_rtfm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtfm"
+  },
   "rtg-tools": {
-    "attr": "dependency:/nix/store/zyr75npn7l10xzhrs61frsdkbwjqcgr8-rtg-tools-3.13.drv",
+    "attr": "rtg-tools",
     "module": "nix_rtg_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rtg_tools"
   },
+  "rtk": {
+    "attr": "rtk",
+    "module": "nix_rtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtk"
+  },
+  "rtkit": {
+    "attr": "rtkit",
+    "module": "nix_rtkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtkit"
+  },
+  "rtklib-ex": {
+    "attr": "rtklib-ex",
+    "module": "nix_rtklib_ex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtklib_ex"
+  },
+  "rtl": {
+    "attr": "rtl",
+    "module": "nix_rtl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtl"
+  },
+  "rtl-ais": {
+    "attr": "rtl-ais",
+    "module": "nix_rtl_ais",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtl_ais"
+  },
   "rtl-sdr-blog": {
-    "attr": "dependency:/nix/store/4xdw8kp7p1mdg27v9rky7p6ly741nk19-rtl-sdr-blog-1.3.5.drv",
+    "aliases": [
+      "rtl-sdr"
+    ],
+    "attr": "rtl-sdr-blog",
     "module": "nix_rtl_sdr_blog",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rtl_sdr_blog"
   },
   "rtl-sdr-librtlsdr": {
-    "attr": "dependency:/nix/store/sn9i574jvsvnr9r8380dm2jvcbvnrv01-rtl-sdr-librtlsdr-0.9.0.drv",
+    "attr": "rtl-sdr-librtlsdr",
     "module": "nix_rtl_sdr_librtlsdr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rtl_sdr_librtlsdr"
+  },
+  "rtl-sdr-osmocom": {
+    "attr": "rtl-sdr-osmocom",
+    "module": "nix_rtl_sdr_osmocom",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtl_sdr_osmocom"
+  },
+  "rtl8192su-firmware": {
+    "attr": "rtl8192su-firmware",
+    "module": "nix_rtl8192su_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtl8192su_firmware"
+  },
+  "rtl8761b-firmware": {
+    "attr": "rtl8761b-firmware",
+    "module": "nix_rtl8761b_firmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rtl8761b_firmware"
   },
   "rtl_433-exporter": {
     "attr": "prometheus-rtl_433-exporter",
@@ -158723,6 +158829,12 @@
     "module": "nix_zed",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_zed"
+  },
+  "zed-open-capture": {
+    "attr": "dependency:/nix/store/l0ai5jgz59dkqd8m6882n310p01vrf9p-zed-open-capture-0.5.0-unstable-2023-24-19.drv",
+    "module": "nix_zed_open_capture",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_zed_open_capture"
   },
   "zeitgeist": {
     "attr": "dependency:/nix/store/z14367p072f18nyykrjaqdbz7vb113xn-zeitgeist-1.0.4.drv",

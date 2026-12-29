@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
 from sods_packages.imported.nix_gcc import nix_gcc
 from sods_packages.imported.nix_libusb import nix_libusb
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_librealsense = package(
   name='librealsense',
@@ -24,6 +27,9 @@ nix_librealsense = package(
     nix_nlohmann_json,
     nix_gcc,
     nix_libusb,
+    nix_systemd_minimal_libs,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform library for Intel® RealSense™ depth cameras (D400 series and the SR300)',

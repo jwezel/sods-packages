@@ -9,6 +9,7 @@ from sods_packages.imported.nix_ipopt import nix_ipopt
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_onetbb import nix_onetbb
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_pagmo2 = package(
   name='pagmo2',
@@ -27,6 +28,7 @@ nix_pagmo2 = package(
     nix_boost,
     nix_onetbb,
     nix_eigen,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Scientific library for massively parallel optimization',

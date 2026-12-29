@@ -10,6 +10,20 @@ from sods.pkgs import sqlite
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_proj = package(
   name='proj',
@@ -30,6 +44,20 @@ nix_proj = package(
     nix_nlohmann_json,
     nix_gtest,
     nix_libtiff,
+    nix_krb5,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_lerc,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_cmake,
+    nix_nghttp3,
+    nix_libdeflate,
+    nix_libwebp,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Cartographic Projections Library',

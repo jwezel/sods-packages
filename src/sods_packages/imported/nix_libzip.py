@@ -10,6 +10,8 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_groff import nix_groff
 from sods.pkgs import zstd
 from sods.pkgs import xz
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libzip = package(
   name='libzip',
@@ -28,6 +30,8 @@ nix_libzip = package(
     nix_groff,
     zstd,
     xz,
+    nix_libxcrypt,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C library for reading, creating and modifying zip archives',

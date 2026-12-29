@@ -9,6 +9,7 @@ from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_jemalloc import nix_jemalloc
 from sods_packages.imported.nix_onetbb import nix_onetbb
 from sods_packages.imported.nix_c_blosc import nix_c_blosc
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_openvdb = package(
   name='openvdb',
@@ -28,6 +29,7 @@ nix_openvdb = package(
     nix_jemalloc,
     nix_onetbb,
     nix_c_blosc,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Open framework for voxel',

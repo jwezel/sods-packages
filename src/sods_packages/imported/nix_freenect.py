@@ -10,6 +10,16 @@ from sods_packages.imported.nix_freeglut import nix_freeglut
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
 
 nix_freenect = package(
   name='freenect',
@@ -29,6 +39,16 @@ nix_freenect = package(
     nix_libusb,
     nix_libxmu,
     nix_libxi,
+    nix_libice,
+    nix_libsm,
+    nix_libxext,
+    nix_libx11,
+    nix_libxt,
+    nix_systemd_minimal_libs,
+    nix_libxau,
+    nix_cmake,
+    nix_xorgproto,
+    nix_libxfixes,
   ),
   impure_host_toolchain=True,
   synopsis='Drivers and libraries for the Xbox Kinect device on Windows, Linux, and macOS',

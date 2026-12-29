@@ -10,6 +10,7 @@ from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_cyrus_sasl import nix_cyrus_sasl
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods.pkgs import zstd
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_mongoc = package(
   name='mongoc',
@@ -29,6 +30,7 @@ nix_mongoc = package(
     nix_cyrus_sasl,
     nix_openssl,
     zstd,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Official C client library for MongoDB',

@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_brunsli = package(
   name='brunsli',
@@ -20,6 +21,7 @@ nix_brunsli = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_brotli,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Lossless JPEG repacking library',

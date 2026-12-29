@@ -31,6 +31,37 @@ from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libxaw3d_1_6_6 import nix_libxaw3d_1_6_6
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libxmu import nix_libxmu
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libxaw3d import nix_libxaw3d
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_emacs = package(
   name='emacs',
@@ -75,6 +106,37 @@ nix_emacs = package(
     nix_libxml2_2_15_4,
     nix_libxaw3d_1_6_6,
     nix_libjpeg_turbo,
+    nix_libtool,
+    nix_gnum4,
+    nix_expat,
+    nix_libice,
+    nix_libsm,
+    nix_brotli,
+    nix_gettext,
+    nix_libxcb,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_lerc,
+    nix_libxt,
+    nix_gmp_with_cxx,
+    nix_graphite2,
+    nix_autoconf,
+    nix_nettle,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_automake,
+    nix_glib,
+    nix_libxmu,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libxfixes,
+    nix_libdeflate,
+    nix_libxml2,
+    nix_gdk_pixbuf,
+    nix_libxaw3d,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Extensible, customizable GNU text editor',

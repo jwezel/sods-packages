@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_hwloc import nix_hwloc
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_pciutils import nix_pciutils
 
 nix_onetbb = package(
   name='onetbb',
@@ -24,6 +25,7 @@ nix_onetbb = package(
     nix_cmake,
     nix_hwloc,
     nix_ninja,
+    nix_pciutils,
   ),
   impure_host_toolchain=True,
   synopsis='oneAPI Threading Building Blocks',

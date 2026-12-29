@@ -8,6 +8,8 @@ from sods_packages.imported.nix_metis import nix_metis
 from sods_packages.imported.nix_hwloc import nix_hwloc
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_pciutils import nix_pciutils
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_spral = package(
   name='spral',
@@ -25,6 +27,8 @@ nix_spral = package(
     nix_hwloc,
     nix_meson,
     nix_ninja,
+    nix_pciutils,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Sparse Parallel Robust Algorithms Library',

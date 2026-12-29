@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_libnet = package(
   name='libnet',
@@ -27,6 +28,7 @@ nix_libnet = package(
     nix_autoconf,
     nix_bash_interactive,
     nix_automake,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Portable framework for low-level network packet construction',

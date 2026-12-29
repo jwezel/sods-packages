@@ -10,6 +10,12 @@ from sods_packages.imported.nix_webob import nix_webob
 from sods_packages.imported.nix_beautifulsoup4 import nix_beautifulsoup4
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_waitress import nix_waitress
+from sods_packages.imported.nix_legacy_cgi import nix_legacy_cgi
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_soupsieve import nix_soupsieve
 
 nix_webtest = package(
   name='webtest',
@@ -29,6 +35,12 @@ nix_webtest = package(
     nix_beautifulsoup4,
     nix_python3,
     nix_waitress,
+    nix_legacy_cgi,
+    nix_packaging,
+    nix_typing_extensions,
+    nix_wheel,
+    nix_installer,
+    nix_soupsieve,
   ),
   impure_host_toolchain=True,
   synopsis='Helper to test WSGI applications',

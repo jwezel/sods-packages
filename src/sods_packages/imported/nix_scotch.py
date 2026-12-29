@@ -10,6 +10,7 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods.pkgs import xz
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_scotch = package(
   name='scotch',
@@ -30,6 +31,7 @@ nix_scotch = package(
     bison,
     nix_cmake,
     xz,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Graph and mesh/hypergraph partitioning, graph clustering, and sparse matrix ordering',

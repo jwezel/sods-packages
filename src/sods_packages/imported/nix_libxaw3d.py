@@ -12,6 +12,15 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_libxaw3d = package(
   name='libxaw3d',
@@ -34,6 +43,15 @@ nix_libxaw3d = package(
     bison,
     nix_libxmu,
     nix_xorgproto,
+    nix_libtool,
+    nix_gnum4,
+    nix_libice,
+    nix_libsm,
+    nix_gettext,
+    nix_libx11,
+    nix_autoconf,
+    nix_libxau,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='3D appearance variant of the X Athena Widget Set',

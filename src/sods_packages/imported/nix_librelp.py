@@ -7,6 +7,13 @@ from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_librelp = package(
   name='librelp',
@@ -24,6 +31,13 @@ nix_librelp = package(
     zlib,
     nix_gnutls,
     nix_openssl,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_gmp_with_cxx,
+    nix_autoconf,
+    nix_nettle,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Reliable logging library',

@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_zfp = package(
   name='zfp',
@@ -23,6 +24,7 @@ nix_zfp = package(
     nix_cython,
     nix_numpy,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library for random-access compression of floating-point arrays',

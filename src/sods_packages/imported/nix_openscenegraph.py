@@ -19,6 +19,23 @@ from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_openscenegraph = package(
   name='openscenegraph',
@@ -47,6 +64,23 @@ nix_openscenegraph = package(
     nix_libxml2,
     nix_libjpeg_turbo,
     nix_libxinerama,
+    nix_krb5,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_gettext,
+    nix_lerc,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_libxrender,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_cmake,
+    nix_xorgproto,
+    nix_nghttp3,
+    nix_libdeflate,
+    nix_libwebp,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='3D graphics toolkit',

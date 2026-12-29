@@ -8,6 +8,7 @@ from sods_packages.imported.nix_yaml_cpp import nix_yaml_cpp
 from sods_packages.imported.nix_libnabo import nix_libnabo
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libpointmatcher = package(
   name='libpointmatcher',
@@ -25,6 +26,7 @@ nix_libpointmatcher = package(
     nix_libnabo,
     nix_boost,
     nix_eigen,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='"Iterative Closest Point" library for 2-D/3-D mapping in robotic',

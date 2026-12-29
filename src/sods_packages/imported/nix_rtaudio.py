@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libjack2 import nix_libjack2
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_rtaudio = package(
   name='rtaudio',
@@ -23,6 +25,8 @@ nix_rtaudio = package(
     nix_libjack2,
     nix_libpulseaudio,
     nix_alsa_lib,
+    nix_libcap,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Set of C++ classes that provide a cross platform API for realtime audio input/output',

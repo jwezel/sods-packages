@@ -24336,11 +24336,27 @@ from sods_packages.imported.nix_rstr import nix_rstr
 from sods_packages.imported.nix_rstudio import nix_rstudio
 from sods_packages.imported.nix_rstudio_server import nix_rstudio_server
 from sods_packages.imported.nix_rsync import nix_rsync
+from sods_packages.imported.nix_rsyncy import nix_rsyncy
+from sods_packages.imported.nix_rsyslog import nix_rsyslog
+from sods_packages.imported.nix_rt import nix_rt
+from sods_packages.imported.nix_rt_tests import nix_rt_tests
+from sods_packages.imported.nix_rt5677_firmware import nix_rt5677_firmware
+from sods_packages.imported.nix_rtabmap import nix_rtabmap
+from sods_packages.imported.nix_rtags import nix_rtags
 from sods_packages.imported.nix_rtaudio import nix_rtaudio
 from sods_packages.imported.nix_rtaudio_5_2_0 import nix_rtaudio_5_2_0
+from sods_packages.imported.nix_rtfm import nix_rtfm
 from sods_packages.imported.nix_rtg_tools import nix_rtg_tools
+from sods_packages.imported.nix_rtk import nix_rtk
+from sods_packages.imported.nix_rtkit import nix_rtkit
+from sods_packages.imported.nix_rtklib_ex import nix_rtklib_ex
+from sods_packages.imported.nix_rtl import nix_rtl
+from sods_packages.imported.nix_rtl_ais import nix_rtl_ais
 from sods_packages.imported.nix_rtl_sdr_blog import nix_rtl_sdr_blog
 from sods_packages.imported.nix_rtl_sdr_librtlsdr import nix_rtl_sdr_librtlsdr
+from sods_packages.imported.nix_rtl_sdr_osmocom import nix_rtl_sdr_osmocom
+from sods_packages.imported.nix_rtl8192su_firmware import nix_rtl8192su_firmware
+from sods_packages.imported.nix_rtl8761b_firmware import nix_rtl8761b_firmware
 from sods_packages.imported.nix_rtl_433_exporter import nix_rtl_433_exporter
 from sods_packages.imported.nix_rtmidi import nix_rtmidi
 from sods_packages.imported.nix_rtmpdump import nix_rtmpdump
@@ -25877,6 +25893,7 @@ from sods_packages.imported.nix_zc_lockfile import nix_zc_lockfile
 from sods_packages.imported.nix_zchunk import nix_zchunk
 from sods_packages.imported.nix_zdbspSharp import nix_zdbspSharp
 from sods_packages.imported.nix_zed import nix_zed
+from sods_packages.imported.nix_zed_open_capture import nix_zed_open_capture
 from sods_packages.imported.nix_zeitgeist import nix_zeitgeist
 from sods_packages.imported.nix_zenity import nix_zenity
 from sods_packages.imported.nix_zensical import nix_zensical
@@ -50267,11 +50284,27 @@ PACKAGES: Map[str, Package] = Map([
   ('rstudio', nix_rstudio),
   ('rstudio-server', nix_rstudio_server),
   ('rsync', nix_rsync),
+  ('rsyncy', nix_rsyncy),
+  ('rsyslog', nix_rsyslog),
+  ('rt', nix_rt),
+  ('rt-tests', nix_rt_tests),
+  ('rt5677-firmware', nix_rt5677_firmware),
+  ('rtabmap', nix_rtabmap),
+  ('rtags', nix_rtags),
   ('rtaudio', nix_rtaudio),
   ('rtaudio-5.2.0', nix_rtaudio_5_2_0),
+  ('rtfm', nix_rtfm),
   ('rtg-tools', nix_rtg_tools),
+  ('rtk', nix_rtk),
+  ('rtkit', nix_rtkit),
+  ('rtklib-ex', nix_rtklib_ex),
+  ('rtl', nix_rtl),
+  ('rtl-ais', nix_rtl_ais),
   ('rtl-sdr-blog', nix_rtl_sdr_blog),
   ('rtl-sdr-librtlsdr', nix_rtl_sdr_librtlsdr),
+  ('rtl-sdr-osmocom', nix_rtl_sdr_osmocom),
+  ('rtl8192su-firmware', nix_rtl8192su_firmware),
+  ('rtl8761b-firmware', nix_rtl8761b_firmware),
   ('rtl_433-exporter', nix_rtl_433_exporter),
   ('rtmidi', nix_rtmidi),
   ('rtmpdump', nix_rtmpdump),
@@ -51808,6 +51841,7 @@ PACKAGES: Map[str, Package] = Map([
   ('zchunk', nix_zchunk),
   ('zdbspSharp', nix_zdbspSharp),
   ('zed', nix_zed),
+  ('zed-open-capture', nix_zed_open_capture),
   ('zeitgeist', nix_zeitgeist),
   ('zenity', nix_zenity),
   ('zensical', nix_zensical),

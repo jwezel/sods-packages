@@ -9,6 +9,12 @@ from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_laszip_2_2_0 import nix_laszip_2_2_0
 from sods_packages.imported.nix_libgeotiff import nix_libgeotiff
 from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_laszip import nix_laszip
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_liblas = package(
   name='liblas',
@@ -27,6 +33,12 @@ nix_liblas = package(
     nix_laszip_2_2_0,
     nix_libgeotiff,
     nix_libtiff,
+    nix_lerc,
+    nix_laszip,
+    nix_cmake,
+    nix_libdeflate,
+    nix_libwebp,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='LAS 1.0/1.1/1.2 ASPRS LiDAR data translation toolset',

@@ -18,6 +18,23 @@ from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_openslide = package(
   name='openslide',
@@ -45,6 +62,23 @@ nix_openslide = package(
     nix_openjpeg,
     nix_ninja,
     nix_libjpeg_turbo,
+    nix_expat,
+    nix_brotli,
+    nix_gettext,
+    nix_libxcb,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_lerc,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_xorgproto,
+    nix_pixman,
+    nix_python3,
+    nix_libdeflate,
+    nix_libwebp,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='C library that provides a simple interface to read whole-slide images',

@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_dlib = package(
   name='dlib',
@@ -23,6 +24,7 @@ nix_dlib = package(
     nix_libwebp,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='General purpose cross-platform C++ machine learning library',

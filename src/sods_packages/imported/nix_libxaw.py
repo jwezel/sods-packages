@@ -10,6 +10,9 @@ from sods_packages.imported.nix_libxt import nix_libxt
 from sods_packages.imported.nix_libxpm import nix_libxpm
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_libxau import nix_libxau
 
 nix_libxaw = package(
   name='libxaw',
@@ -30,6 +33,9 @@ nix_libxaw = package(
     nix_libxpm,
     nix_libxmu,
     nix_xorgproto,
+    nix_libice,
+    nix_libsm,
+    nix_libxau,
   ),
   impure_host_toolchain=True,
   synopsis='X Athena Widget Set, based on the X Toolkit Intrinsics (Xt) Library',

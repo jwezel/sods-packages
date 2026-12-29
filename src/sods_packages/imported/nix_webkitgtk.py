@@ -106,6 +106,8 @@ from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_graphene import nix_graphene
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
 
 nix_webkitgtk = package(
   name='webkitgtk',
@@ -220,6 +222,8 @@ nix_webkitgtk = package(
     nix_libffi,
     nix_libjpeg_turbo,
     nix_libxinerama,
+    nix_graphene,
+    nix_vulkan_loader,
   ),
   impure_host_toolchain=True,
   synopsis='Web content rendering engine, GTK port',

@@ -8,6 +8,7 @@ from sods_packages.imported.nix_zlib_ng import nix_zlib_ng
 from sods_packages.imported.nix_lz4 import nix_lz4
 from sods.pkgs import zstd
 from sods_packages.imported.nix_zfp import nix_zfp
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_c_blosc2 = package(
   name='c-blosc2',
@@ -25,6 +26,7 @@ nix_c_blosc2 = package(
     nix_lz4,
     zstd,
     nix_zfp,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Fast, compressed, persistent binary data store library for C',

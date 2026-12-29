@@ -47,6 +47,24 @@ from sods_packages.imported.nix_pytest_benchmark import nix_pytest_benchmark
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
 from sods_packages.imported.nix_crypto import nix_crypto
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_imath import nix_imath
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_py_cpuinfo2 import nix_py_cpuinfo2
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_gdal_minimal = package(
   name='gdal-minimal',
@@ -103,6 +121,24 @@ nix_gdal_minimal = package(
     nix_libjpeg_turbo,
     xz,
     nix_crypto,
+    nix_packaging,
+    nix_krb5,
+    nix_gnum4,
+    nix_publicsuffix_list,
+    nix_pygments,
+    nix_pluggy,
+    nix_brotli,
+    nix_imath,
+    nix_iniconfig,
+    nix_libssh2,
+    nix_libpsl,
+    nix_python_dotenv,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_cmake,
+    nix_py_cpuinfo2,
+    nix_nghttp3,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Translator library for raster geospatial data formats',

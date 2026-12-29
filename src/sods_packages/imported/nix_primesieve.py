@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_primesieve = package(
   name='primesieve',
@@ -17,6 +18,9 @@ nix_primesieve = package(
   ),
   build_system=cmake_build_system,
   outputs=('out', 'dev', 'lib', 'man'),
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Fast C/C++ prime number generator',
   home_page='https://primesieve.org/',

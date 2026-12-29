@@ -8,6 +8,11 @@ from sods_packages.imported.nix_pcre2 import nix_pcre2
 from sods_packages.imported.nix_json_c import nix_json_c
 from sods_packages.imported.nix_libfastjson import nix_libfastjson
 from sods_packages.imported.nix_libestr import nix_libestr
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_liblognorm = package(
   name='liblognorm',
@@ -25,6 +30,11 @@ nix_liblognorm = package(
     nix_json_c,
     nix_libfastjson,
     nix_libestr,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Help to make sense out of syslog data, or, actually, any event data that is present in text form',

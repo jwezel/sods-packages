@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_catch2 import nix_catch2
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_cli11 = package(
   name='cli11',
@@ -23,6 +24,7 @@ nix_cli11 = package(
     nix_catch2,
     nix_boost,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Command line parser for C++11',

@@ -17,6 +17,31 @@ from sods_packages.imported.nix_matplotlib_inline import nix_matplotlib_inline
 from sods_packages.imported.nix_psutil import nix_psutil
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_ipython_pygments_lexers import nix_ipython_pygments_lexers
+from sods_packages.imported.nix_stack_data import nix_stack_data
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pure_eval import nix_pure_eval
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_pexpect import nix_pexpect
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
+from sods_packages.imported.nix_ptyprocess import nix_ptyprocess
+from sods_packages.imported.nix_parso import nix_parso
+from sods_packages.imported.nix_jedi import nix_jedi
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
 
 nix_ipykernel = package(
   name='ipykernel',
@@ -43,6 +68,31 @@ nix_ipykernel = package(
     nix_psutil,
     nix_python3,
     nix_hatchling,
+    nix_six,
+    nix_toml,
+    nix_ipython_pygments_lexers,
+    nix_stack_data,
+    nix_typing_extensions,
+    nix_pure_eval,
+    nix_decorator,
+    nix_platformdirs,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_editables,
+    nix_wheel,
+    nix_pexpect,
+    nix_installer,
+    nix_asttokens,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_executing,
+    nix_prompt_toolkit,
+    nix_ptyprocess,
+    nix_parso,
+    nix_jedi,
+    nix_wcwidth,
+    nix_tomlkit,
   ),
   impure_host_toolchain=True,
   synopsis='IPython Kernel for Jupyter',

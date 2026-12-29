@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_openexr import nix_openexr
 from sods_packages.imported.nix_hdf5_threadsafe import nix_hdf5_threadsafe
 from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_imath import nix_imath
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
 
 nix_alembic = package(
   name='alembic',
@@ -24,6 +26,8 @@ nix_alembic = package(
     nix_openexr,
     nix_hdf5_threadsafe,
     nix_cmake,
+    nix_imath,
+    nix_libdeflate,
   ),
   impure_host_toolchain=True,
   synopsis='Open framework for storing and sharing scene data',

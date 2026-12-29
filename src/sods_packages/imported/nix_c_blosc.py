@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_lz4 import nix_lz4
 from sods.pkgs import zstd
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_c_blosc = package(
   name='c-blosc',
@@ -23,6 +24,7 @@ nix_c_blosc = package(
     zlib,
     nix_lz4,
     zstd,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Blocking, shuffling and loss-less compression library',

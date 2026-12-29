@@ -11,6 +11,50 @@ from sods_packages.imported.nix_ipykernel import nix_ipykernel
 from sods_packages.imported.nix_nbformat import nix_nbformat
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_ipython_pygments_lexers import nix_ipython_pygments_lexers
+from sods_packages.imported.nix_stack_data import nix_stack_data
+from sods_packages.imported.nix_nest_asyncio2 import nix_nest_asyncio2
+from sods_packages.imported.nix_jupyter_core import nix_jupyter_core
+from sods_packages.imported.nix_pure_eval import nix_pure_eval
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_jupyter_client import nix_jupyter_client
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_pexpect import nix_pexpect
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_traitlets import nix_traitlets
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_comm import nix_comm
+from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
+from sods_packages.imported.nix_fastjsonschema import nix_fastjsonschema
+from sods_packages.imported.nix_ptyprocess import nix_ptyprocess
+from sods_packages.imported.nix_tornado import nix_tornado
+from sods_packages.imported.nix_ipython import nix_ipython
+from sods_packages.imported.nix_parso import nix_parso
+from sods_packages.imported.nix_pyzmq import nix_pyzmq
+from sods_packages.imported.nix_jedi import nix_jedi
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_matplotlib_inline import nix_matplotlib_inline
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
 
 nix_nbmake = package(
   name='nbmake',
@@ -32,6 +76,50 @@ nix_nbmake = package(
     nix_nbformat,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_six,
+    nix_toml,
+    nix_ipython_pygments_lexers,
+    nix_stack_data,
+    nix_nest_asyncio2,
+    nix_jupyter_core,
+    nix_pure_eval,
+    nix_decorator,
+    nix_platformdirs,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_jupyter_client,
+    nix_editables,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_pexpect,
+    nix_referencing,
+    nix_installer,
+    nix_asttokens,
+    nix_traitlets,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_jsonschema_specifications,
+    nix_executing,
+    nix_comm,
+    nix_prompt_toolkit,
+    nix_fastjsonschema,
+    nix_ptyprocess,
+    nix_tornado,
+    nix_ipython,
+    nix_parso,
+    nix_pyzmq,
+    nix_jedi,
+    nix_wcwidth,
+    nix_matplotlib_inline,
+    nix_psutil,
+    nix_tomlkit,
+    nix_ply,
+    nix_pytest,
+    nix_jsonpath_ng,
+    nix_rpds_py,
   ),
   impure_host_toolchain=True,
   synopsis='Pytest plugin for testing notebooks',

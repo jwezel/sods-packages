@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_hdf5_cpp import nix_hdf5_cpp
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_cgns = package(
   name='cgns',
@@ -19,6 +20,7 @@ nix_cgns = package(
   build_system=cmake_build_system,
   inputs=(
     nix_hdf5_cpp,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='CFD General Notation System standard library',

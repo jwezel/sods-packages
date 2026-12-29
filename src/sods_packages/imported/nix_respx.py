@@ -12,6 +12,29 @@ from sods_packages.imported.nix_starlette import nix_starlette
 from sods_packages.imported.nix_httpx import nix_httpx
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_blinker import nix_blinker
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
 
 nix_respx = package(
   name='respx',
@@ -34,6 +57,29 @@ nix_respx = package(
     nix_httpx,
     nix_pytest_asyncio,
     nix_python3,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_anyio,
+    nix_idna,
+    nix_h11,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_werkzeug,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_blinker,
+    nix_click,
+    nix_markupsafe,
+    nix_outcome,
+    nix_installer,
+    nix_jinja2,
+    nix_sniffio,
+    nix_pytest,
+    nix_certifi,
+    nix_itsdangerous,
   ),
   impure_host_toolchain=True,
   synopsis='Python library for mocking HTTPX',

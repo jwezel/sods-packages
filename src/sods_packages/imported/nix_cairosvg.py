@@ -4,6 +4,39 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_cairocffi import nix_cairocffi
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_tinycss2 import nix_tinycss2
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_cssselect2 import nix_cssselect2
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_defusedxml import nix_defusedxml
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_webencodings import nix_webencodings
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_cairosvg = package(
   name='cairosvg',
@@ -17,6 +50,41 @@ nix_cairosvg = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_expat,
+    nix_pillow,
+    nix_pygments,
+    nix_pluggy,
+    nix_brotli,
+    nix_setuptools,
+    nix_gettext,
+    nix_libxcb,
+    nix_wheel,
+    nix_libxext,
+    nix_freetype,
+    nix_iniconfig,
+    nix_libx11,
+    nix_cairocffi,
+    nix_installer,
+    nix_tinycss2,
+    nix_libxau,
+    nix_cssselect2,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_cffi,
+    nix_defusedxml,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_cairo,
+    nix_python3,
+    nix_pytest,
+    nix_libpng_apng,
+    nix_webencodings,
+    nix_libffi,
+    nix_pycparser,
+  ),
   impure_host_toolchain=True,
   synopsis='SVG converter based on Cairo',
   home_page='https://cairosvg.org',

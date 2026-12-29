@@ -8,6 +8,8 @@ from sods_packages.imported.nix_glog import nix_glog
 from sods_packages.imported.nix_metis import nix_metis
 from sods_packages.imported.nix_suitesparse import nix_suitesparse
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_gflags import nix_gflags
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_ceres_solver = package(
   name='ceres-solver',
@@ -26,6 +28,8 @@ nix_ceres_solver = package(
     nix_metis,
     nix_suitesparse,
     nix_eigen,
+    nix_gflags,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C++ library for modeling and solving large, complicated optimization problems',

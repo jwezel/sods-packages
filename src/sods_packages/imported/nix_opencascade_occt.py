@@ -12,6 +12,22 @@ from sods_packages.imported.nix_tk import nix_tk
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_libxi import nix_libxi
 from sods_packages.imported.nix_tcl import nix_tcl
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_opencascade_occt = package(
   name='opencascade-occt',
@@ -33,6 +49,22 @@ nix_opencascade_occt = package(
     nix_libxmu,
     nix_libxi,
     nix_tcl,
+    nix_expat,
+    nix_libice,
+    nix_libsm,
+    nix_brotli,
+    nix_libxft,
+    nix_freetype,
+    nix_libx11,
+    nix_libxt,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_cmake,
+    nix_xorgproto,
+    nix_libxfixes,
+    nix_libpng_apng,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Open CASCADE Technology, libraries for 3D modeling and numerical simulation',

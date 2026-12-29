@@ -4,6 +4,21 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_skia_pathops import nix_skia_pathops
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
+from sods_packages.imported.nix_uharfbuzz import nix_uharfbuzz
+from sods_packages.imported.nix_zopfli import nix_zopfli
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_fonttools = package(
   name='fonttools',
@@ -17,6 +32,23 @@ nix_fonttools = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_wheel,
+    nix_iniconfig,
+    nix_brotli,
+    nix_skia_pathops,
+    nix_installer,
+    nix_setuptools_scm,
+    nix_uharfbuzz,
+    nix_zopfli,
+    nix_python3,
+    nix_pytest,
+  ),
   impure_host_toolchain=True,
   synopsis='Library to manipulate font files from Python',
   home_page='https://github.com/fonttools/fonttools',

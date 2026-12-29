@@ -9,6 +9,17 @@ from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
 from sods_packages.imported.nix_deprecated import nix_deprecated
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
 
 nix_opentelemetry_api = package(
   name='opentelemetry-api',
@@ -28,6 +39,17 @@ nix_opentelemetry_api = package(
     nix_deprecated,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_toml,
+    nix_wrapt,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_zipp,
+    nix_tomlkit,
   ),
   impure_host_toolchain=True,
   synopsis='OpenTelemetry Python API',

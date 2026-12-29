@@ -13,6 +13,7 @@ from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods.pkgs import which
+from sods_packages.imported.nix_llvm import nix_llvm
 
 nix_crystal = package(
   name='crystal',
@@ -37,6 +38,7 @@ nix_crystal = package(
     nix_openssl,
     nix_libxml2,
     which,
+    nix_llvm,
   ),
   impure_host_toolchain=True,
   synopsis='Compiled language with Ruby like syntax and type inference',

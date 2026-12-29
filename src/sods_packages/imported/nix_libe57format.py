@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_xerces_c import nix_xerces_c
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libe57format = package(
   name='libe57format',
@@ -21,6 +22,7 @@ nix_libe57format = package(
   inputs=(
     nix_gtest,
     nix_xerces_c,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library for reading & writing the E57 file format',

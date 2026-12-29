@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libharu = package(
   name='libharu',
@@ -21,6 +22,7 @@ nix_libharu = package(
   inputs=(
     zlib,
     nix_libpng_apng,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Cross platform, open source library for generating PDF files',

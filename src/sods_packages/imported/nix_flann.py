@@ -8,6 +8,7 @@ from sods_packages.imported.nix_lz4 import nix_lz4
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_unzip import nix_unzip
 from sods_packages.imported.nix_hdf5_cpp import nix_hdf5_cpp
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_flann = package(
   name='flann',
@@ -26,6 +27,7 @@ nix_flann = package(
     nix_gtest,
     nix_unzip,
     nix_hdf5_cpp,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Fast approximate nearest neighbor searches in high dimensional spaces',

@@ -18,6 +18,12 @@ from sods_packages.imported.nix_dlib import nix_dlib
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_cminpack import nix_cminpack
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_glog import nix_glog
+from sods_packages.imported.nix_metis import nix_metis
+from sods_packages.imported.nix_suitesparse import nix_suitesparse
+from sods_packages.imported.nix_gflags import nix_gflags
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_eigen import nix_eigen
 
 nix_openturns = package(
   name='openturns',
@@ -45,6 +51,12 @@ nix_openturns = package(
     nix_swig,
     nix_cminpack,
     nix_libxml2,
+    nix_glog,
+    nix_metis,
+    nix_suitesparse,
+    nix_gflags,
+    nix_cmake,
+    nix_eigen,
   ),
   impure_host_toolchain=True,
   synopsis='Multivariate probabilistic modeling and uncertainty treatment library',

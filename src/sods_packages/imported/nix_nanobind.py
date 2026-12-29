@@ -8,6 +8,9 @@ from sods_packages.imported.nix_scikit_build_core import nix_scikit_build_core
 from sods_packages.imported.nix_pathspec import nix_pathspec
 from sods_packages.imported.nix_eigen import nix_eigen
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_nanobind = package(
   name='nanobind',
@@ -29,6 +32,9 @@ nix_nanobind = package(
     nix_pathspec,
     nix_eigen,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Tiny and efficient C++/Python bindings',

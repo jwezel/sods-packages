@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_spectra = package(
   name='spectra',
@@ -19,6 +20,7 @@ nix_spectra = package(
   build_system=cmake_build_system,
   inputs=(
     nix_eigen,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C++ library for large scale eigenvalue problems, built on top of Eigen',

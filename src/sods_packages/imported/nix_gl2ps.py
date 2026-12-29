@@ -9,6 +9,7 @@ from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_freeglut import nix_freeglut
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_gl2ps = package(
   name='gl2ps',
@@ -25,6 +26,7 @@ nix_gl2ps = package(
     nix_glu,
     nix_freeglut,
     nix_libpng_apng,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='OpenGL to PostScript printing library',
