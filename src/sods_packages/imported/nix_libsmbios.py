@@ -10,6 +10,12 @@ from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_help2man import nix_help2man
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_libsmbios = package(
   name='libsmbios',
@@ -30,6 +36,12 @@ nix_libsmbios = package(
     nix_help2man,
     nix_python3,
     nix_libxml2_2_15_4,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_autoconf,
+    nix_automake,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='Library to obtain BIOS information',

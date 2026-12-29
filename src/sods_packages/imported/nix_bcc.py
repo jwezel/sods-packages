@@ -16,6 +16,10 @@ from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods_packages.imported.nix_netperf import nix_netperf
 from sods_packages.imported.nix_luajit import nix_luajit
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_bcc = package(
   name='bcc',
@@ -42,6 +46,10 @@ nix_bcc = package(
     nix_netperf,
     nix_luajit,
     nix_python3,
+    nix_gnum4,
+    nix_llvm,
+    nix_clang,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Dynamic Tracing Tools for Linux',

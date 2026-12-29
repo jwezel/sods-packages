@@ -455,6 +455,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_AngleSharp_1_3_0"
   },
+  "AngleSharp-1.8.5": {
+    "attr": "dependency:/nix/store/b4ck97yf6l2vaf6w3csbaidsr9hbxas3-AngleSharp-1.8.5.drv",
+    "module": "nix_AngleSharp_1_8_5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_AngleSharp_1_8_5"
+  },
   "AngleSharp.Css": {
     "attr": "dependency:/nix/store/5wb97m9b6hiyibmrqs10lgzaj5h5kxb3-AngleSharp.Css-1.6.0.drv",
     "module": "nix_AngleSharp_Css",
@@ -6296,6 +6302,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Google_Apis_1_69_0"
   },
+  "Google.Apis-1.77.0": {
+    "attr": "dependency:/nix/store/jnj9sfwnr4x1mvk0pi9m71qpbndl00yc-Google.Apis-1.77.0.drv",
+    "module": "nix_Google_Apis_1_77_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Google_Apis_1_77_0"
+  },
   "Google.Apis.Admin.Directory.directory_v1": {
     "attr": "dependency:/nix/store/vkvfzd20icn2fv3jbjm7g0gdyzhqcdfd-Google.Apis.Admin.Directory.directory_v1-1.68.0.3428.drv",
     "module": "nix_Google_Apis_Admin_Directory_directory_v1",
@@ -6313,6 +6325,12 @@
     "module": "nix_Google_Apis_Auth_1_68_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Google_Apis_Auth_1_68_0"
+  },
+  "Google.Apis.Auth-1.77.0": {
+    "attr": "dependency:/nix/store/737c01xzgyw8zb2p7f0j32ynh9pyahsh-Google.Apis.Auth-1.77.0.drv",
+    "module": "nix_Google_Apis_Auth_1_77_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Google_Apis_Auth_1_77_0"
   },
   "Google.Apis.Calendar.v3": {
     "attr": "dependency:/nix/store/ccz6x6kh4w4fl95p821r28kgz9wkxsis-Google.Apis.Calendar.v3-1.68.0.3430.drv",
@@ -6343,6 +6361,12 @@
     "module": "nix_Google_Apis_Core_1_69_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Google_Apis_Core_1_69_0"
+  },
+  "Google.Apis.Core-1.77.0": {
+    "attr": "dependency:/nix/store/f6nbg6lqqwzyvn8n7wf2m34ivhhlp5yd-Google.Apis.Core-1.77.0.drv",
+    "module": "nix_Google_Apis_Core_1_77_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Google_Apis_Core_1_77_0"
   },
   "Google.Apis.Drive.v3": {
     "attr": "dependency:/nix/store/8n82yq5mb09qaidajm34rjqy7spwlq45-Google.Apis.Drive.v3-1.68.0.3428.drv",
@@ -6397,6 +6421,12 @@
     "module": "nix_Google_Apis_YouTube_v3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Google_Apis_YouTube_v3"
+  },
+  "Google.Apis.YouTube.v3-1.77.0.4302": {
+    "attr": "dependency:/nix/store/dg0xsig6d3gfh04wa3i28q5496pl5vp7-Google.Apis.YouTube.v3-1.77.0.4302.drv",
+    "module": "nix_Google_Apis_YouTube_v3_1_77_0_4302",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Google_Apis_YouTube_v3_1_77_0_4302"
   },
   "Google.Cloud.Iam.V1": {
     "attr": "dependency:/nix/store/q7dmfk45lznw131nq65bz73l6n2kzlhv-Google.Cloud.Iam.V1-3.2.0.drv",
@@ -7231,6 +7261,12 @@
     "module": "nix_HtmlAgilityPack_1_13_0",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_HtmlAgilityPack_1_13_0"
+  },
+  "HtmlAgilityPack-1.13.1": {
+    "attr": "dependency:/nix/store/qgbviypnn05wjpxcw20wqvpq1368gpg9-HtmlAgilityPack-1.13.1.drv",
+    "module": "nix_HtmlAgilityPack_1_13_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_HtmlAgilityPack_1_13_1"
   },
   "HtmlSanitizer": {
     "attr": "dependency:/nix/store/682xff4znacs4acwnwd69hdmyd4zml03-HtmlSanitizer-11.0.88.drv",
@@ -9170,6 +9206,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Markdig_0_43_0"
   },
+  "Markdig-1.4.0": {
+    "attr": "dependency:/nix/store/pm67jw3cjk5ddlsq7dy26yzd6wdzkgqh-Markdig-1.4.0.drv",
+    "module": "nix_Markdig_1_4_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Markdig_1_4_0"
+  },
   "Markdig.Signed": {
     "attr": "dependency:/nix/store/8zpznb1bsci2p14m6bra69a52z3hn2nz-Markdig.Signed-1.6.0.drv",
     "module": "nix_Markdig_Signed",
@@ -9895,6 +9937,12 @@
     "module": "nix_Microsoft_AspNetCore_OpenApi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_AspNetCore_OpenApi"
+  },
+  "Microsoft.AspNetCore.OpenApi-10.0.13": {
+    "attr": "dependency:/nix/store/rbs3wiarwg6saabprrqr2blfg2is917g-Microsoft.AspNetCore.OpenApi-10.0.13.drv",
+    "module": "nix_Microsoft_AspNetCore_OpenApi_10_0_13",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_AspNetCore_OpenApi_10_0_13"
   },
   "Microsoft.AspNetCore.SignalR.Client": {
     "attr": "dependency:/nix/store/55l4wxn3ij50cns27ngrbv54dasndnax-Microsoft.AspNetCore.SignalR.Client-10.0.13.drv",
@@ -11749,6 +11797,12 @@
     "module": "nix_Microsoft_Extensions_ApiDescription_Server",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_Extensions_ApiDescription_Server"
+  },
+  "Microsoft.Extensions.ApiDescription.Server-10.0.13": {
+    "attr": "dependency:/nix/store/51m9npvzq467z6bhimvmizi2x9q0h9vz-Microsoft.Extensions.ApiDescription.Server-10.0.13.drv",
+    "module": "nix_Microsoft_Extensions_ApiDescription_Server_10_0_13",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_Extensions_ApiDescription_Server_10_0_13"
   },
   "Microsoft.Extensions.ApiDescription.Server-6.0.5": {
     "attr": "dependency:/nix/store/dl8bncs43n72jik4p9pblxvy2b44n771-Microsoft.Extensions.ApiDescription.Server-6.0.5.drv",
@@ -14881,6 +14935,12 @@
     "module": "nix_Microsoft_OpenApi_1_6_25",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Microsoft_OpenApi_1_6_25"
+  },
+  "Microsoft.OpenApi-2.12.2": {
+    "attr": "dependency:/nix/store/dwr3pb5mzcvxzqzl6hzyb6f06nd7ynfz-Microsoft.OpenApi-2.12.2.drv",
+    "module": "nix_Microsoft_OpenApi_2_12_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Microsoft_OpenApi_2_12_2"
   },
   "Microsoft.PowerPlatform.ResourceStack": {
     "attr": "dependency:/nix/store/5xsanmba8n0sq2mqzlcb2kw0bv1dcb6v-Microsoft.PowerPlatform.ResourceStack-7.0.0.2080.drv",
@@ -21720,11 +21780,23 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SpotifyAPI_Web_7_2_1"
   },
+  "SpotifyAPI.Web-7.4.2": {
+    "attr": "dependency:/nix/store/ni3m9fj928qiax6l7lqyrxfc7shxjlpk-SpotifyAPI.Web-7.4.2.drv",
+    "module": "nix_SpotifyAPI_Web_7_4_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SpotifyAPI_Web_7_4_2"
+  },
   "SpotifyAPI.Web.Auth": {
     "attr": "dependency:/nix/store/zk00a905741wqlnhlb82sjd5k527gwj7-SpotifyAPI.Web.Auth-7.2.1.drv",
     "module": "nix_SpotifyAPI_Web_Auth",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SpotifyAPI_Web_Auth"
+  },
+  "SpotifyAPI.Web.Auth-7.4.2": {
+    "attr": "dependency:/nix/store/wr8q4x7m1l6f7zvqvrfkx62gksy5wq8k-SpotifyAPI.Web.Auth-7.4.2.drv",
+    "module": "nix_SpotifyAPI_Web_Auth_7_4_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SpotifyAPI_Web_Auth_7_4_2"
   },
   "Sprache": {
     "attr": "dependency:/nix/store/npd2pw5jd064ik3awqva73ij5dlmf3g4-Sprache-2.3.1.drv",
@@ -27254,6 +27326,12 @@
     "module": "nix_YoutubeExplode_6_5_6",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_YoutubeExplode_6_5_6"
+  },
+  "YoutubeExplode-6.6.2": {
+    "attr": "dependency:/nix/store/z087vyxxaxkmzck8c6a1298lys1mbkad-YoutubeExplode-6.6.2.drv",
+    "module": "nix_YoutubeExplode_6_6_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_YoutubeExplode_6_6_2"
   },
   "ZXing.Net": {
     "attr": "dependency:/nix/store/rbdf3y7734q1ygxkw63nh4xcy3iwwclh-ZXing.Net-0.16.11.drv",
@@ -162110,20 +162188,95 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_soapyhackrf"
   },
+  "soapyplutosdr": {
+    "attr": "soapyplutosdr",
+    "module": "nix_soapyplutosdr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soapyplutosdr"
+  },
+  "soapyremote": {
+    "attr": "soapyremote",
+    "module": "nix_soapyremote",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soapyremote"
+  },
+  "soapyrtlsdr": {
+    "attr": "soapyrtlsdr",
+    "module": "nix_soapyrtlsdr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soapyrtlsdr"
+  },
   "soapysdr": {
-    "attr": "dependency:/nix/store/mjc9pkl5xyvmx8dlh6cf7j0xsxm6ykf5-soapysdr-0.9.0.drv",
+    "aliases": [
+      "soapysdr-with-plugins"
+    ],
+    "attr": "soapysdr",
     "module": "nix_soapysdr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_soapysdr"
   },
+  "soapysdr-sdrplay3": {
+    "attr": "soapysdrplay",
+    "module": "nix_soapysdr_sdrplay3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soapysdr_sdrplay3"
+  },
+  "soapyuhd": {
+    "attr": "soapyuhd",
+    "module": "nix_soapyuhd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soapyuhd"
+  },
+  "sobjectizer": {
+    "attr": "sobjectizer",
+    "module": "nix_sobjectizer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sobjectizer"
+  },
+  "socalabs-papu": {
+    "attr": "socalabs-papu",
+    "module": "nix_socalabs_papu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_socalabs_papu"
+  },
+  "socalabs-piano": {
+    "attr": "socalabs-piano",
+    "module": "nix_socalabs_piano",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_socalabs_piano"
+  },
+  "socalabs-rp2a03": {
+    "attr": "socalabs-rp2a03",
+    "module": "nix_socalabs_rp2a03",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_socalabs_rp2a03"
+  },
+  "socalabs-sid": {
+    "attr": "socalabs-sid",
+    "module": "nix_socalabs_sid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_socalabs_sid"
+  },
+  "socalabs-sn76489": {
+    "attr": "socalabs-sn76489",
+    "module": "nix_socalabs_sn76489",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_socalabs_sn76489"
+  },
+  "socalabs-voc": {
+    "attr": "socalabs-voc",
+    "module": "nix_socalabs_voc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_socalabs_voc"
+  },
   "socat": {
-    "attr": "dependency:/nix/store/vh5hilcgl94ld626gg4b773lyz8ifpn1-socat-1.8.1.3.drv",
+    "attr": "socat",
     "module": "nix_socat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_socat"
   },
   "soci": {
-    "attr": "dependency:/nix/store/w5d3ay9lzjzlmbmyhlrlc2k14z8ljd2k-soci-4.1.2.drv",
+    "attr": "soci",
     "module": "nix_soci",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_soci"
@@ -162140,11 +162293,59 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_social_auth_core"
   },
+  "social-engineer-toolkit": {
+    "attr": "social-engineer-toolkit",
+    "module": "nix_social_engineer_toolkit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_social_engineer_toolkit"
+  },
+  "socialscan": {
+    "attr": "socialscan",
+    "module": "nix_socialscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_socialscan"
+  },
+  "sockdump": {
+    "attr": "sockdump",
+    "module": "nix_sockdump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sockdump"
+  },
+  "socket_wrapper": {
+    "attr": "socket_wrapper",
+    "module": "nix_socket_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_socket_wrapper"
+  },
+  "socklog": {
+    "attr": "socklog",
+    "module": "nix_socklog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_socklog"
+  },
+  "sockperf": {
+    "attr": "sockperf",
+    "module": "nix_sockperf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sockperf"
+  },
   "socks": {
     "attr": "dependency:/nix/store/4c0c2h3mqbc9xr2jqa4pkn6acxkkxyw2-socks-0.6.1.drv",
     "module": "nix_socks",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_socks"
+  },
+  "socks-to-http-proxy": {
+    "attr": "socks-to-http-proxy",
+    "module": "nix_socks_to_http_proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_socks_to_http_proxy"
+  },
+  "sockseek": {
+    "attr": "sockseek",
+    "module": "nix_sockseek",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sockseek"
   },
   "socksio": {
     "attr": "dependency:/nix/store/1j2pwbi9cnng1384fdzz26shyhl2lwh2-python3.14-socksio-1.0.0.drv",

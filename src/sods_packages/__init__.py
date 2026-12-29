@@ -80,6 +80,7 @@ from sods_packages.imported.nix_AlphaVSS_Native_NetCore import nix_AlphaVSS_Nati
 from sods_packages.imported.nix_AngleSharp import nix_AngleSharp
 from sods_packages.imported.nix_AngleSharp_1_11_1 import nix_AngleSharp_1_11_1
 from sods_packages.imported.nix_AngleSharp_1_3_0 import nix_AngleSharp_1_3_0
+from sods_packages.imported.nix_AngleSharp_1_8_5 import nix_AngleSharp_1_8_5
 from sods_packages.imported.nix_AngleSharp_Css import nix_AngleSharp_Css
 from sods_packages.imported.nix_AngleSharp_Xml import nix_AngleSharp_Xml
 from sods_packages.imported.nix_AnimatedImage_Avalonia import nix_AnimatedImage_Avalonia
@@ -1052,14 +1053,17 @@ from sods_packages.imported.nix_Google_Api_Gax import nix_Google_Api_Gax
 from sods_packages.imported.nix_Google_Api_Gax_Grpc import nix_Google_Api_Gax_Grpc
 from sods_packages.imported.nix_Google_Apis import nix_Google_Apis
 from sods_packages.imported.nix_Google_Apis_1_69_0 import nix_Google_Apis_1_69_0
+from sods_packages.imported.nix_Google_Apis_1_77_0 import nix_Google_Apis_1_77_0
 from sods_packages.imported.nix_Google_Apis_Admin_Directory_directory_v1 import nix_Google_Apis_Admin_Directory_directory_v1
 from sods_packages.imported.nix_Google_Apis_Auth import nix_Google_Apis_Auth
 from sods_packages.imported.nix_Google_Apis_Auth_1_68_0 import nix_Google_Apis_Auth_1_68_0
+from sods_packages.imported.nix_Google_Apis_Auth_1_77_0 import nix_Google_Apis_Auth_1_77_0
 from sods_packages.imported.nix_Google_Apis_Calendar_v3 import nix_Google_Apis_Calendar_v3
 from sods_packages.imported.nix_Google_Apis_Calendar_v3_1_68_0_3536 import nix_Google_Apis_Calendar_v3_1_68_0_3536
 from sods_packages.imported.nix_Google_Apis_Core import nix_Google_Apis_Core
 from sods_packages.imported.nix_Google_Apis_Core_1_68_0 import nix_Google_Apis_Core_1_68_0
 from sods_packages.imported.nix_Google_Apis_Core_1_69_0 import nix_Google_Apis_Core_1_69_0
+from sods_packages.imported.nix_Google_Apis_Core_1_77_0 import nix_Google_Apis_Core_1_77_0
 from sods_packages.imported.nix_Google_Apis_Drive_v3 import nix_Google_Apis_Drive_v3
 from sods_packages.imported.nix_Google_Apis_Drive_v3_1_68_0_3544 import nix_Google_Apis_Drive_v3_1_68_0_3544
 from sods_packages.imported.nix_Google_Apis_Gmail_v1 import nix_Google_Apis_Gmail_v1
@@ -1069,6 +1073,7 @@ from sods_packages.imported.nix_Google_Apis_Keep_v1 import nix_Google_Apis_Keep_
 from sods_packages.imported.nix_Google_Apis_PeopleService_v1 import nix_Google_Apis_PeopleService_v1
 from sods_packages.imported.nix_Google_Apis_Tasks_v1 import nix_Google_Apis_Tasks_v1
 from sods_packages.imported.nix_Google_Apis_YouTube_v3 import nix_Google_Apis_YouTube_v3
+from sods_packages.imported.nix_Google_Apis_YouTube_v3_1_77_0_4302 import nix_Google_Apis_YouTube_v3_1_77_0_4302
 from sods_packages.imported.nix_Google_Cloud_Iam_V1 import nix_Google_Cloud_Iam_V1
 from sods_packages.imported.nix_Google_Cloud_Location import nix_Google_Cloud_Location
 from sods_packages.imported.nix_Google_Cloud_SecretManager_V1 import nix_Google_Cloud_SecretManager_V1
@@ -1208,6 +1213,7 @@ from sods_packages.imported.nix_HtmlAgilityPack_1_11_58 import nix_HtmlAgilityPa
 from sods_packages.imported.nix_HtmlAgilityPack_1_11_72 import nix_HtmlAgilityPack_1_11_72
 from sods_packages.imported.nix_HtmlAgilityPack_1_12_4 import nix_HtmlAgilityPack_1_12_4
 from sods_packages.imported.nix_HtmlAgilityPack_1_13_0 import nix_HtmlAgilityPack_1_13_0
+from sods_packages.imported.nix_HtmlAgilityPack_1_13_1 import nix_HtmlAgilityPack_1_13_1
 from sods_packages.imported.nix_HtmlSanitizer import nix_HtmlSanitizer
 from sods_packages.imported.nix_Humanizer import nix_Humanizer
 from sods_packages.imported.nix_Humanizer_2_14_1 import nix_Humanizer_2_14_1
@@ -1528,6 +1534,7 @@ from sods_packages.imported.nix_Markdig import nix_Markdig
 from sods_packages.imported.nix_Markdig_0_23_0 import nix_Markdig_0_23_0
 from sods_packages.imported.nix_Markdig_0_41_3 import nix_Markdig_0_41_3
 from sods_packages.imported.nix_Markdig_0_43_0 import nix_Markdig_0_43_0
+from sods_packages.imported.nix_Markdig_1_4_0 import nix_Markdig_1_4_0
 from sods_packages.imported.nix_Markdig_Signed import nix_Markdig_Signed
 from sods_packages.imported.nix_Markdown_Avalonia import nix_Markdown_Avalonia
 from sods_packages.imported.nix_Markdown_Avalonia_11_0_2 import nix_Markdown_Avalonia_11_0_2
@@ -1649,6 +1656,7 @@ from sods_packages.imported.nix_Microsoft_AspNetCore_JsonPatch import nix_Micros
 from sods_packages.imported.nix_Microsoft_AspNetCore_Metadata import nix_Microsoft_AspNetCore_Metadata
 from sods_packages.imported.nix_Microsoft_AspNetCore_Mvc_NewtonsoftJson import nix_Microsoft_AspNetCore_Mvc_NewtonsoftJson
 from sods_packages.imported.nix_Microsoft_AspNetCore_OpenApi import nix_Microsoft_AspNetCore_OpenApi
+from sods_packages.imported.nix_Microsoft_AspNetCore_OpenApi_10_0_13 import nix_Microsoft_AspNetCore_OpenApi_10_0_13
 from sods_packages.imported.nix_Microsoft_AspNetCore_SignalR_Client import nix_Microsoft_AspNetCore_SignalR_Client
 from sods_packages.imported.nix_Microsoft_AspNetCore_SignalR_Client_10_0_9 import nix_Microsoft_AspNetCore_SignalR_Client_10_0_9
 from sods_packages.imported.nix_Microsoft_AspNetCore_SignalR_Client_Core import nix_Microsoft_AspNetCore_SignalR_Client_Core
@@ -1958,6 +1966,7 @@ from sods_packages.imported.nix_Microsoft_EntityFrameworkCore_Tools import nix_M
 from sods_packages.imported.nix_Microsoft_Extensions_AI_Abstractions import nix_Microsoft_Extensions_AI_Abstractions
 from sods_packages.imported.nix_Microsoft_Extensions_ApiDescription_Client import nix_Microsoft_Extensions_ApiDescription_Client
 from sods_packages.imported.nix_Microsoft_Extensions_ApiDescription_Server import nix_Microsoft_Extensions_ApiDescription_Server
+from sods_packages.imported.nix_Microsoft_Extensions_ApiDescription_Server_10_0_13 import nix_Microsoft_Extensions_ApiDescription_Server_10_0_13
 from sods_packages.imported.nix_Microsoft_Extensions_ApiDescription_Server_6_0_5 import nix_Microsoft_Extensions_ApiDescription_Server_6_0_5
 from sods_packages.imported.nix_Microsoft_Extensions_Caching_Abstractions import nix_Microsoft_Extensions_Caching_Abstractions
 from sods_packages.imported.nix_Microsoft_Extensions_Caching_Abstractions_10_0_10 import nix_Microsoft_Extensions_Caching_Abstractions_10_0_10
@@ -2480,6 +2489,7 @@ from sods_packages.imported.nix_Microsoft_Net_Http_Headers_2_3_14 import nix_Mic
 from sods_packages.imported.nix_Microsoft_OpenApi import nix_Microsoft_OpenApi
 from sods_packages.imported.nix_Microsoft_OpenApi_1_6_14 import nix_Microsoft_OpenApi_1_6_14
 from sods_packages.imported.nix_Microsoft_OpenApi_1_6_25 import nix_Microsoft_OpenApi_1_6_25
+from sods_packages.imported.nix_Microsoft_OpenApi_2_12_2 import nix_Microsoft_OpenApi_2_12_2
 from sods_packages.imported.nix_Microsoft_PowerPlatform_ResourceStack import nix_Microsoft_PowerPlatform_ResourceStack
 from sods_packages.imported.nix_Microsoft_ServiceHub_Analyzers import nix_Microsoft_ServiceHub_Analyzers
 from sods_packages.imported.nix_Microsoft_ServiceHub_Analyzers_4_8_40 import nix_Microsoft_ServiceHub_Analyzers_4_8_40
@@ -3616,7 +3626,9 @@ from sods_packages.imported.nix_Splat_Microsoft_Extensions_DependencyInjection_1
 from sods_packages.imported.nix_Splat_Serilog import nix_Splat_Serilog
 from sods_packages.imported.nix_SpotifyAPI_Web import nix_SpotifyAPI_Web
 from sods_packages.imported.nix_SpotifyAPI_Web_7_2_1 import nix_SpotifyAPI_Web_7_2_1
+from sods_packages.imported.nix_SpotifyAPI_Web_7_4_2 import nix_SpotifyAPI_Web_7_4_2
 from sods_packages.imported.nix_SpotifyAPI_Web_Auth import nix_SpotifyAPI_Web_Auth
+from sods_packages.imported.nix_SpotifyAPI_Web_Auth_7_4_2 import nix_SpotifyAPI_Web_Auth_7_4_2
 from sods_packages.imported.nix_Sprache import nix_Sprache
 from sods_packages.imported.nix_Sprache_StrongNamed import nix_Sprache_StrongNamed
 from sods_packages.imported.nix_Spreadsheet_ParseExcel import nix_Spreadsheet_ParseExcel
@@ -4538,6 +4550,7 @@ from sods_packages.imported.nix_YamlDotNet_9_1_0 import nix_YamlDotNet_9_1_0
 from sods_packages.imported.nix_YoloDev_Expecto_TestSdk import nix_YoloDev_Expecto_TestSdk
 from sods_packages.imported.nix_YoutubeExplode import nix_YoutubeExplode
 from sods_packages.imported.nix_YoutubeExplode_6_5_6 import nix_YoutubeExplode_6_5_6
+from sods_packages.imported.nix_YoutubeExplode_6_6_2 import nix_YoutubeExplode_6_6_2
 from sods_packages.imported.nix_ZXing_Net import nix_ZXing_Net
 from sods_packages.imported.nix_ZstdNet import nix_ZstdNet
 from sods_packages.imported.nix_ZstdSharp_Port import nix_ZstdSharp_Port
@@ -26413,12 +26426,32 @@ from sods_packages.imported.nix_soapyairspy import nix_soapyairspy
 from sods_packages.imported.nix_soapyaudio import nix_soapyaudio
 from sods_packages.imported.nix_soapybladerf import nix_soapybladerf
 from sods_packages.imported.nix_soapyhackrf import nix_soapyhackrf
+from sods_packages.imported.nix_soapyplutosdr import nix_soapyplutosdr
+from sods_packages.imported.nix_soapyremote import nix_soapyremote
+from sods_packages.imported.nix_soapyrtlsdr import nix_soapyrtlsdr
 from sods_packages.imported.nix_soapysdr import nix_soapysdr
+from sods_packages.imported.nix_soapysdr_sdrplay3 import nix_soapysdr_sdrplay3
+from sods_packages.imported.nix_soapyuhd import nix_soapyuhd
+from sods_packages.imported.nix_sobjectizer import nix_sobjectizer
+from sods_packages.imported.nix_socalabs_papu import nix_socalabs_papu
+from sods_packages.imported.nix_socalabs_piano import nix_socalabs_piano
+from sods_packages.imported.nix_socalabs_rp2a03 import nix_socalabs_rp2a03
+from sods_packages.imported.nix_socalabs_sid import nix_socalabs_sid
+from sods_packages.imported.nix_socalabs_sn76489 import nix_socalabs_sn76489
+from sods_packages.imported.nix_socalabs_voc import nix_socalabs_voc
 from sods_packages.imported.nix_socat import nix_socat
 from sods_packages.imported.nix_soci import nix_soci
 from sods_packages.imported.nix_social_auth_app_django import nix_social_auth_app_django
 from sods_packages.imported.nix_social_auth_core import nix_social_auth_core
+from sods_packages.imported.nix_social_engineer_toolkit import nix_social_engineer_toolkit
+from sods_packages.imported.nix_socialscan import nix_socialscan
+from sods_packages.imported.nix_sockdump import nix_sockdump
+from sods_packages.imported.nix_socket_wrapper import nix_socket_wrapper
+from sods_packages.imported.nix_socklog import nix_socklog
+from sods_packages.imported.nix_sockperf import nix_sockperf
 from sods_packages.imported.nix_socks import nix_socks
+from sods_packages.imported.nix_socks_to_http_proxy import nix_socks_to_http_proxy
+from sods_packages.imported.nix_sockseek import nix_sockseek
 from sods_packages.imported.nix_socksio import nix_socksio
 from sods_packages.imported.nix_soco import nix_soco
 from sods_packages.imported.nix_sofia_sip import nix_sofia_sip
@@ -27735,6 +27768,7 @@ PACKAGES: Map[str, Package] = Map([
   ('AngleSharp', nix_AngleSharp),
   ('AngleSharp-1.11.1', nix_AngleSharp_1_11_1),
   ('AngleSharp-1.3.0', nix_AngleSharp_1_3_0),
+  ('AngleSharp-1.8.5', nix_AngleSharp_1_8_5),
   ('AngleSharp.Css', nix_AngleSharp_Css),
   ('AngleSharp.Xml', nix_AngleSharp_Xml),
   ('AnimatedImage.Avalonia', nix_AnimatedImage_Avalonia),
@@ -28707,14 +28741,17 @@ PACKAGES: Map[str, Package] = Map([
   ('Google.Api.Gax.Grpc', nix_Google_Api_Gax_Grpc),
   ('Google.Apis', nix_Google_Apis),
   ('Google.Apis-1.69.0', nix_Google_Apis_1_69_0),
+  ('Google.Apis-1.77.0', nix_Google_Apis_1_77_0),
   ('Google.Apis.Admin.Directory.directory_v1', nix_Google_Apis_Admin_Directory_directory_v1),
   ('Google.Apis.Auth', nix_Google_Apis_Auth),
   ('Google.Apis.Auth-1.68.0', nix_Google_Apis_Auth_1_68_0),
+  ('Google.Apis.Auth-1.77.0', nix_Google_Apis_Auth_1_77_0),
   ('Google.Apis.Calendar.v3', nix_Google_Apis_Calendar_v3),
   ('Google.Apis.Calendar.v3-1.68.0.3536', nix_Google_Apis_Calendar_v3_1_68_0_3536),
   ('Google.Apis.Core', nix_Google_Apis_Core),
   ('Google.Apis.Core-1.68.0', nix_Google_Apis_Core_1_68_0),
   ('Google.Apis.Core-1.69.0', nix_Google_Apis_Core_1_69_0),
+  ('Google.Apis.Core-1.77.0', nix_Google_Apis_Core_1_77_0),
   ('Google.Apis.Drive.v3', nix_Google_Apis_Drive_v3),
   ('Google.Apis.Drive.v3-1.68.0.3544', nix_Google_Apis_Drive_v3_1_68_0_3544),
   ('Google.Apis.Gmail.v1', nix_Google_Apis_Gmail_v1),
@@ -28724,6 +28761,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Google.Apis.PeopleService.v1', nix_Google_Apis_PeopleService_v1),
   ('Google.Apis.Tasks.v1', nix_Google_Apis_Tasks_v1),
   ('Google.Apis.YouTube.v3', nix_Google_Apis_YouTube_v3),
+  ('Google.Apis.YouTube.v3-1.77.0.4302', nix_Google_Apis_YouTube_v3_1_77_0_4302),
   ('Google.Cloud.Iam.V1', nix_Google_Cloud_Iam_V1),
   ('Google.Cloud.Location', nix_Google_Cloud_Location),
   ('Google.Cloud.SecretManager.V1', nix_Google_Cloud_SecretManager_V1),
@@ -28863,6 +28901,7 @@ PACKAGES: Map[str, Package] = Map([
   ('HtmlAgilityPack-1.11.72', nix_HtmlAgilityPack_1_11_72),
   ('HtmlAgilityPack-1.12.4', nix_HtmlAgilityPack_1_12_4),
   ('HtmlAgilityPack-1.13.0', nix_HtmlAgilityPack_1_13_0),
+  ('HtmlAgilityPack-1.13.1', nix_HtmlAgilityPack_1_13_1),
   ('HtmlSanitizer', nix_HtmlSanitizer),
   ('Humanizer', nix_Humanizer),
   ('Humanizer-2.14.1', nix_Humanizer_2_14_1),
@@ -29183,6 +29222,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Markdig-0.23.0', nix_Markdig_0_23_0),
   ('Markdig-0.41.3', nix_Markdig_0_41_3),
   ('Markdig-0.43.0', nix_Markdig_0_43_0),
+  ('Markdig-1.4.0', nix_Markdig_1_4_0),
   ('Markdig.Signed', nix_Markdig_Signed),
   ('Markdown.Avalonia', nix_Markdown_Avalonia),
   ('Markdown.Avalonia-11.0.2', nix_Markdown_Avalonia_11_0_2),
@@ -29304,6 +29344,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.AspNetCore.Metadata', nix_Microsoft_AspNetCore_Metadata),
   ('Microsoft.AspNetCore.Mvc.NewtonsoftJson', nix_Microsoft_AspNetCore_Mvc_NewtonsoftJson),
   ('Microsoft.AspNetCore.OpenApi', nix_Microsoft_AspNetCore_OpenApi),
+  ('Microsoft.AspNetCore.OpenApi-10.0.13', nix_Microsoft_AspNetCore_OpenApi_10_0_13),
   ('Microsoft.AspNetCore.SignalR.Client', nix_Microsoft_AspNetCore_SignalR_Client),
   ('Microsoft.AspNetCore.SignalR.Client-10.0.9', nix_Microsoft_AspNetCore_SignalR_Client_10_0_9),
   ('Microsoft.AspNetCore.SignalR.Client.Core', nix_Microsoft_AspNetCore_SignalR_Client_Core),
@@ -29613,6 +29654,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Extensions.AI.Abstractions', nix_Microsoft_Extensions_AI_Abstractions),
   ('Microsoft.Extensions.ApiDescription.Client', nix_Microsoft_Extensions_ApiDescription_Client),
   ('Microsoft.Extensions.ApiDescription.Server', nix_Microsoft_Extensions_ApiDescription_Server),
+  ('Microsoft.Extensions.ApiDescription.Server-10.0.13', nix_Microsoft_Extensions_ApiDescription_Server_10_0_13),
   ('Microsoft.Extensions.ApiDescription.Server-6.0.5', nix_Microsoft_Extensions_ApiDescription_Server_6_0_5),
   ('Microsoft.Extensions.Caching.Abstractions', nix_Microsoft_Extensions_Caching_Abstractions),
   ('Microsoft.Extensions.Caching.Abstractions-10.0.10', nix_Microsoft_Extensions_Caching_Abstractions_10_0_10),
@@ -30135,6 +30177,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.OpenApi', nix_Microsoft_OpenApi),
   ('Microsoft.OpenApi-1.6.14', nix_Microsoft_OpenApi_1_6_14),
   ('Microsoft.OpenApi-1.6.25', nix_Microsoft_OpenApi_1_6_25),
+  ('Microsoft.OpenApi-2.12.2', nix_Microsoft_OpenApi_2_12_2),
   ('Microsoft.PowerPlatform.ResourceStack', nix_Microsoft_PowerPlatform_ResourceStack),
   ('Microsoft.ServiceHub.Analyzers', nix_Microsoft_ServiceHub_Analyzers),
   ('Microsoft.ServiceHub.Analyzers-4.8.40', nix_Microsoft_ServiceHub_Analyzers_4_8_40),
@@ -31271,7 +31314,9 @@ PACKAGES: Map[str, Package] = Map([
   ('Splat.Serilog', nix_Splat_Serilog),
   ('SpotifyAPI.Web', nix_SpotifyAPI_Web),
   ('SpotifyAPI.Web-7.2.1', nix_SpotifyAPI_Web_7_2_1),
+  ('SpotifyAPI.Web-7.4.2', nix_SpotifyAPI_Web_7_4_2),
   ('SpotifyAPI.Web.Auth', nix_SpotifyAPI_Web_Auth),
+  ('SpotifyAPI.Web.Auth-7.4.2', nix_SpotifyAPI_Web_Auth_7_4_2),
   ('Sprache', nix_Sprache),
   ('Sprache.StrongNamed', nix_Sprache_StrongNamed),
   ('Spreadsheet-ParseExcel', nix_Spreadsheet_ParseExcel),
@@ -32193,6 +32238,7 @@ PACKAGES: Map[str, Package] = Map([
   ('YoloDev.Expecto.TestSdk', nix_YoloDev_Expecto_TestSdk),
   ('YoutubeExplode', nix_YoutubeExplode),
   ('YoutubeExplode-6.5.6', nix_YoutubeExplode_6_5_6),
+  ('YoutubeExplode-6.6.2', nix_YoutubeExplode_6_6_2),
   ('ZXing.Net', nix_ZXing_Net),
   ('ZstdNet', nix_ZstdNet),
   ('ZstdSharp.Port', nix_ZstdSharp_Port),
@@ -54068,12 +54114,32 @@ PACKAGES: Map[str, Package] = Map([
   ('soapyaudio', nix_soapyaudio),
   ('soapybladerf', nix_soapybladerf),
   ('soapyhackrf', nix_soapyhackrf),
+  ('soapyplutosdr', nix_soapyplutosdr),
+  ('soapyremote', nix_soapyremote),
+  ('soapyrtlsdr', nix_soapyrtlsdr),
   ('soapysdr', nix_soapysdr),
+  ('soapysdr-sdrplay3', nix_soapysdr_sdrplay3),
+  ('soapyuhd', nix_soapyuhd),
+  ('sobjectizer', nix_sobjectizer),
+  ('socalabs-papu', nix_socalabs_papu),
+  ('socalabs-piano', nix_socalabs_piano),
+  ('socalabs-rp2a03', nix_socalabs_rp2a03),
+  ('socalabs-sid', nix_socalabs_sid),
+  ('socalabs-sn76489', nix_socalabs_sn76489),
+  ('socalabs-voc', nix_socalabs_voc),
   ('socat', nix_socat),
   ('soci', nix_soci),
   ('social-auth-app-django', nix_social_auth_app_django),
   ('social-auth-core', nix_social_auth_core),
+  ('social-engineer-toolkit', nix_social_engineer_toolkit),
+  ('socialscan', nix_socialscan),
+  ('sockdump', nix_sockdump),
+  ('socket_wrapper', nix_socket_wrapper),
+  ('socklog', nix_socklog),
+  ('sockperf', nix_sockperf),
   ('socks', nix_socks),
+  ('socks-to-http-proxy', nix_socks_to_http_proxy),
+  ('sockseek', nix_sockseek),
   ('socksio', nix_socksio),
   ('soco', nix_soco),
   ('sofia-sip', nix_sofia_sip),
