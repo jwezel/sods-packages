@@ -964,6 +964,7 @@ from sods_packages.imported.nix_FluentMigrator_Runner_Postgres import nix_Fluent
 from sods_packages.imported.nix_FluentMigrator_Runner_SQLite import nix_FluentMigrator_Runner_SQLite
 from sods_packages.imported.nix_FluentValidation import nix_FluentValidation
 from sods_packages.imported.nix_FluentValidation_12_1_1 import nix_FluentValidation_12_1_1
+from sods_packages.imported.nix_Fluid import nix_Fluid
 from sods_packages.imported.nix_Fmod5Sharp import nix_Fmod5Sharp
 from sods_packages.imported.nix_Fody import nix_Fody
 from sods_packages.imported.nix_Fody_6_9_1 import nix_Fody_6_9_1
@@ -24868,6 +24869,7 @@ from sods_packages.imported.nix_rockbox_utility import nix_rockbox_utility
 from sods_packages.imported.nix_rocket import nix_rocket
 from sods_packages.imported.nix_rocketchat_desktop import nix_rocketchat_desktop
 from sods_packages.imported.nix_rocksdb import nix_rocksdb
+from sods_packages.imported.nix_rocksdb_8_3_2 import nix_rocksdb_8_3_2
 from sods_packages.imported.nix_rocksdb_9_10_0 import nix_rocksdb_9_10_0
 from sods_packages.imported.nix_rocksndiamonds import nix_rocksndiamonds
 from sods_packages.imported.nix_rockstarlang import nix_rockstarlang
@@ -26534,16 +26536,33 @@ from sods_packages.imported.nix_sooperlooper import nix_sooperlooper
 from sods_packages.imported.nix_sop_core import nix_sop_core
 from sods_packages.imported.nix_sope import nix_sope
 from sods_packages.imported.nix_sophus import nix_sophus
+from sods_packages.imported.nix_soplex import nix_soplex
+from sods_packages.imported.nix_sops import nix_sops
+from sods_packages.imported.nix_sopwith import nix_sopwith
 from sods_packages.imported.nix_soqt import nix_soqt
+from sods_packages.imported.nix_sorcer import nix_sorcer
 from sods_packages.imported.nix_sord import nix_sord
 from sods_packages.imported.nix_sorl_thumbnail import nix_sorl_thumbnail
+from sods_packages.imported.nix_sorted_grep import nix_sorted_grep
 from sods_packages.imported.nix_sorted_list import nix_sorted_list
 from sods_packages.imported.nix_sortedcollections import nix_sortedcollections
 from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_sortmerna import nix_sortmerna
 from sods_packages.imported.nix_sorts_mill_goudy import nix_sorts_mill_goudy
+from sods_packages.imported.nix_sos import nix_sos
+from sods_packages.imported.nix_soteria import nix_soteria
+from sods_packages.imported.nix_sou import nix_sou
+from sods_packages.imported.nix_souffle import nix_souffle
+from sods_packages.imported.nix_sound_juicer import nix_sound_juicer
+from sods_packages.imported.nix_sound_of_sorting import nix_sound_of_sorting
 from sods_packages.imported.nix_sound_theme_freedesktop import nix_sound_theme_freedesktop
+from sods_packages.imported.nix_soundalike import nix_soundalike
+from sods_packages.imported.nix_soundconverter import nix_soundconverter
+from sods_packages.imported.nix_soundcraft import nix_soundcraft
 from sods_packages.imported.nix_sounddevice import nix_sounddevice
 from sods_packages.imported.nix_soundfile import nix_soundfile
+from sods_packages.imported.nix_soundfont_arachno import nix_soundfont_arachno
+from sods_packages.imported.nix_soundfont_generaluser_gs import nix_soundfont_generaluser_gs
 from sods_packages.imported.nix_soundtouch import nix_soundtouch
 from sods_packages.imported.nix_soundtouch_0_1_9 import nix_soundtouch_0_1_9
 from sods_packages.imported.nix_soupsieve import nix_soupsieve
@@ -27667,6 +27686,7 @@ from sods_packages.imported.nix_yash import nix_yash
 from sods_packages.imported.nix_yasm import nix_yasm
 from sods_packages.imported.nix_yaxmldiff import nix_yaxmldiff
 from sods_packages.imported.nix_yder import nix_yder
+from sods_packages.imported.nix_ydp_grand import nix_ydp_grand
 from sods_packages.imported.nix_yelp import nix_yelp
 from sods_packages.imported.nix_yelp_tools import nix_yelp_tools
 from sods_packages.imported.nix_yelp_xsl import nix_yelp_xsl
@@ -28723,6 +28743,7 @@ PACKAGES: Map[str, Package] = Map([
   ('FluentMigrator.Runner.SQLite', nix_FluentMigrator_Runner_SQLite),
   ('FluentValidation', nix_FluentValidation),
   ('FluentValidation-12.1.1', nix_FluentValidation_12_1_1),
+  ('Fluid', nix_Fluid),
   ('Fmod5Sharp', nix_Fmod5Sharp),
   ('Fody', nix_Fody),
   ('Fody-6.9.1', nix_Fody_6_9_1),
@@ -52627,6 +52648,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rocket', nix_rocket),
   ('rocketchat-desktop', nix_rocketchat_desktop),
   ('rocksdb', nix_rocksdb),
+  ('rocksdb-8.3.2', nix_rocksdb_8_3_2),
   ('rocksdb-9.10.0', nix_rocksdb_9_10_0),
   ('rocksndiamonds', nix_rocksndiamonds),
   ('rockstarlang', nix_rockstarlang),
@@ -54293,16 +54315,33 @@ PACKAGES: Map[str, Package] = Map([
   ('sop-core', nix_sop_core),
   ('sope', nix_sope),
   ('sophus', nix_sophus),
+  ('soplex', nix_soplex),
+  ('sops', nix_sops),
+  ('sopwith', nix_sopwith),
   ('soqt', nix_soqt),
+  ('sorcer', nix_sorcer),
   ('sord', nix_sord),
   ('sorl-thumbnail', nix_sorl_thumbnail),
+  ('sorted-grep', nix_sorted_grep),
   ('sorted-list', nix_sorted_list),
   ('sortedcollections', nix_sortedcollections),
   ('sortedcontainers', nix_sortedcontainers),
+  ('sortmerna', nix_sortmerna),
   ('sorts-mill-goudy', nix_sorts_mill_goudy),
+  ('sos', nix_sos),
+  ('soteria', nix_soteria),
+  ('sou', nix_sou),
+  ('souffle', nix_souffle),
+  ('sound-juicer', nix_sound_juicer),
+  ('sound-of-sorting', nix_sound_of_sorting),
   ('sound-theme-freedesktop', nix_sound_theme_freedesktop),
+  ('soundalike', nix_soundalike),
+  ('soundconverter', nix_soundconverter),
+  ('soundcraft', nix_soundcraft),
   ('sounddevice', nix_sounddevice),
   ('soundfile', nix_soundfile),
+  ('soundfont-arachno', nix_soundfont_arachno),
+  ('soundfont-generaluser-gs', nix_soundfont_generaluser_gs),
   ('soundtouch', nix_soundtouch),
   ('soundtouch-0.1.9', nix_soundtouch_0_1_9),
   ('soupsieve', nix_soupsieve),
@@ -55426,6 +55465,7 @@ PACKAGES: Map[str, Package] = Map([
   ('yasm', nix_yasm),
   ('yaxmldiff', nix_yaxmldiff),
   ('yder', nix_yder),
+  ('ydp-grand', nix_ydp_grand),
   ('yelp', nix_yelp),
   ('yelp-tools', nix_yelp_tools),
   ('yelp-xsl', nix_yelp_xsl),

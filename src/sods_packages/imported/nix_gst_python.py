@@ -10,6 +10,13 @@ from sods_packages.imported.nix_gst_plugins_bad import nix_gst_plugins_bad
 from sods_packages.imported.nix_pygobject import nix_pygobject
 from sods_packages.imported.nix_gst_rtsp_server import nix_gst_rtsp_server
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_gstreamer import nix_gstreamer
+from sods_packages.imported.nix_pycairo import nix_pycairo
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gst_python = package(
   name='gst-python',
@@ -28,6 +35,13 @@ nix_gst_python = package(
     nix_pygobject,
     nix_gst_rtsp_server,
     nix_python3,
+    nix_gettext,
+    nix_libdrm,
+    nix_gstreamer,
+    nix_pycairo,
+    nix_glib,
+    nix_meson,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Python bindings for GStreamer',

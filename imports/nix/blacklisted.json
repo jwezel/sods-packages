@@ -1769,5 +1769,14 @@
       }
     },
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "soundsource": {
+    "attr": "soundsource",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
   }
 }

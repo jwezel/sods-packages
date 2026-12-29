@@ -5768,6 +5768,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_FluentValidation_12_1_1"
   },
+  "Fluid": {
+    "attr": "soundfont-fluid",
+    "module": "nix_Fluid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Fluid"
+  },
   "Fmod5Sharp": {
     "attr": "dependency:/nix/store/knwr7bvi8wly17r9rl9vw497fwmn3b5l-Fmod5Sharp-3.1.0.drv",
     "module": "nix_Fmod5Sharp",
@@ -152628,6 +152634,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rocksdb"
   },
+  "rocksdb-8.3.2": {
+    "attr": "dependency:/nix/store/smcfby007jdsnapg5rcr2v4m6yfab2dy-rocksdb-8.3.2.drv",
+    "module": "nix_rocksdb_8_3_2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rocksdb_8_3_2"
+  },
   "rocksdb-9.10.0": {
     "attr": "dependency:/nix/store/2jjly7r62dwhak64b6dgjckk56i2ksbz-rocksdb-9.10.0.drv",
     "module": "nix_rocksdb_9_10_0",
@@ -162858,14 +162870,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sophus"
   },
+  "soplex": {
+    "attr": "soplex",
+    "module": "nix_soplex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soplex"
+  },
+  "sops": {
+    "attr": "sops",
+    "module": "nix_sops",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sops"
+  },
+  "sopwith": {
+    "attr": "sopwith",
+    "module": "nix_sopwith",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sopwith"
+  },
   "soqt": {
-    "attr": "dependency:/nix/store/la97ql2sq9c6z7y1z85xkyd7zamy37pw-soqt-1.6.4.drv",
+    "attr": "soqt",
     "module": "nix_soqt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_soqt"
   },
+  "sorcer": {
+    "attr": "sorcer",
+    "module": "nix_sorcer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sorcer"
+  },
   "sord": {
-    "attr": "dependency:/nix/store/p3zsv1qnyycnn2nxaxzgg4xfhydqqqhm-sord-0.16.22.drv",
+    "attr": "sord",
     "module": "nix_sord",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sord"
@@ -162875,6 +162911,12 @@
     "module": "nix_sorl_thumbnail",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sorl_thumbnail"
+  },
+  "sorted-grep": {
+    "attr": "sorted-grep",
+    "module": "nix_sorted_grep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sorted_grep"
   },
   "sorted-list": {
     "attr": "dependency:/nix/store/lmq99g4g8m7c5yn5c4vjyxklliz1lf4s-sorted-list-0.3.1.0.drv",
@@ -162894,17 +162936,80 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sortedcontainers"
   },
+  "sortmerna": {
+    "attr": "sortmerna",
+    "module": "nix_sortmerna",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sortmerna"
+  },
   "sorts-mill-goudy": {
     "attr": "sorts-mill-goudy",
     "module": "nix_sorts_mill_goudy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sorts_mill_goudy"
   },
+  "sos": {
+    "aliases": [
+      "sosreport"
+    ],
+    "attr": "sos",
+    "module": "nix_sos",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sos"
+  },
+  "soteria": {
+    "attr": "soteria",
+    "module": "nix_soteria",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soteria"
+  },
+  "sou": {
+    "attr": "sou",
+    "module": "nix_sou",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sou"
+  },
+  "souffle": {
+    "attr": "souffle",
+    "module": "nix_souffle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_souffle"
+  },
+  "sound-juicer": {
+    "attr": "sound-juicer",
+    "module": "nix_sound_juicer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sound_juicer"
+  },
+  "sound-of-sorting": {
+    "attr": "sound-of-sorting",
+    "module": "nix_sound_of_sorting",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sound_of_sorting"
+  },
   "sound-theme-freedesktop": {
-    "attr": "dependency:/nix/store/y02yfjk8w92bck5727h8h1yprmq8miqk-sound-theme-freedesktop-0.8.drv",
+    "attr": "sound-theme-freedesktop",
     "module": "nix_sound_theme_freedesktop",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sound_theme_freedesktop"
+  },
+  "soundalike": {
+    "attr": "soundalike",
+    "module": "nix_soundalike",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soundalike"
+  },
+  "soundconverter": {
+    "attr": "soundconverter",
+    "module": "nix_soundconverter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soundconverter"
+  },
+  "soundcraft": {
+    "attr": "soundcraft",
+    "module": "nix_soundcraft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soundcraft"
   },
   "sounddevice": {
     "attr": "dependency:/nix/store/19823awx0f0almdx4dnwh8jwr5jfp594-python3.14-sounddevice-0.5.6.drv",
@@ -162917,6 +163022,18 @@
     "module": "nix_soundfile",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_soundfile"
+  },
+  "soundfont-arachno": {
+    "attr": "soundfont-arachno",
+    "module": "nix_soundfont_arachno",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soundfont_arachno"
+  },
+  "soundfont-generaluser-gs": {
+    "attr": "soundfont-generaluser-gs",
+    "module": "nix_soundfont_generaluser_gs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soundfont_generaluser_gs"
   },
   "soundtouch": {
     "attr": "dependency:/nix/store/ls85czfb3xll43i15v215h01sghs3avv-soundtouch-2.4.1.drv",
@@ -169685,6 +169802,12 @@
     "module": "nix_yder",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_yder"
+  },
+  "ydp-grand": {
+    "attr": "soundfont-ydp-grand",
+    "module": "nix_ydp_grand",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ydp_grand"
   },
   "yelp": {
     "attr": "dependency:/nix/store/w3szb8g3k4a9av351i4k6jdhrkj8rvcx-yelp-49.2.drv",

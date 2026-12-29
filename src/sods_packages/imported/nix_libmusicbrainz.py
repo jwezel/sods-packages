@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libdiscid import nix_libdiscid
 from sods_packages.imported.nix_neon import nix_neon
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_libmusicbrainz = package(
   name='libmusicbrainz',
@@ -23,6 +25,8 @@ nix_libmusicbrainz = package(
     nix_libdiscid,
     nix_neon,
     nix_libxml2_2_15_4,
+    nix_cmake,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='MusicBrainz Client Library',

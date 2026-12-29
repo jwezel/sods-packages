@@ -14,6 +14,10 @@ from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_coin = package(
   name='coin',
@@ -37,6 +41,10 @@ nix_coin = package(
     nix_libglvnd,
     nix_glu,
     nix_fontconfig,
+    nix_brotli,
+    nix_cmake,
+    nix_xorgproto,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='High-level, retained-mode toolkit for effective 3D graphics development',
