@@ -20,6 +20,20 @@ from sods_packages.imported.nix_zopfli import nix_zopfli
 from sods_packages.imported.nix_ufo2ft import nix_ufo2ft
 from sods_packages.imported.nix_tomlkit import nix_tomlkit
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_fontmath import nix_fontmath
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_cffsubr import nix_cffsubr
+from sods_packages.imported.nix_skia_pathops import nix_skia_pathops
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pyclipper import nix_pyclipper
+from sods_packages.imported.nix_booleanoperations import nix_booleanoperations
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_nanoemoji = package(
   name='nanoemoji',
@@ -50,6 +64,20 @@ nix_nanoemoji = package(
     nix_ufo2ft,
     nix_tomlkit,
     nix_python3,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_pygments,
+    nix_pluggy,
+    nix_fontmath,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_cffsubr,
+    nix_skia_pathops,
+    nix_installer,
+    nix_pyclipper,
+    nix_booleanoperations,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Wee tool to build color fonts',

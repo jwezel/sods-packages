@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_libfaketime = package(
   name='libfaketime',
@@ -20,6 +21,7 @@ nix_libfaketime = package(
   outputs=('out', 'doc', 'man'),
   inputs=(
     nix_perl,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Report faked system time to programs without having to change the system-wide time',

@@ -25,6 +25,8 @@ from sods_packages.imported.nix_pnpm_10_34_7 import nix_pnpm_10_34_7
 from sods.pkgs import zstd
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_nodejs_slim import nix_nodejs_slim
+from sods_packages.imported.nix_pnpm import nix_pnpm
 
 nix_seerr = package(
   name='seerr',
@@ -60,6 +62,8 @@ nix_seerr = package(
     zstd,
     nix_python3,
     nix_shellingham,
+    nix_nodejs_slim,
+    nix_pnpm,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source media request and discovery manager for Jellyfin, Plex, and Emby',

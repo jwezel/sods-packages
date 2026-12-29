@@ -9,6 +9,7 @@ from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_sdl12_compat = package(
   name='sdl12-compat',
@@ -27,6 +28,7 @@ nix_sdl12_compat = package(
     nix_glu,
     nix_sdl2_compat,
     nix_xorgproto,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform multimedia library - build SDL 1.2 applications against 2.0',

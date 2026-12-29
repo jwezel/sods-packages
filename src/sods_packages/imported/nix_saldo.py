@@ -72,6 +72,9 @@ from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_blueprint_compiler_0_22_2 import nix_blueprint_compiler_0_22_2
 from sods.pkgs import xz
 from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_blueprint_compiler import nix_blueprint_compiler
 
 nix_saldo = package(
   name='saldo',
@@ -153,6 +156,9 @@ nix_saldo = package(
     nix_blueprint_compiler_0_22_2,
     xz,
     nix_pycparser,
+    nix_meson,
+    nix_ninja,
+    nix_blueprint_compiler,
   ),
   impure_host_toolchain=True,
   synopsis='Banking application for small screens',

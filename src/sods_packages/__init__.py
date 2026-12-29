@@ -22094,6 +22094,7 @@ from sods_packages.imported.nix_pius import nix_pius
 from sods_packages.imported.nix_piv_agent import nix_piv_agent
 from sods_packages.imported.nix_pivy import nix_pivy
 from sods_packages.imported.nix_pix import nix_pix
+from sods_packages.imported.nix_pixart2svg import nix_pixart2svg
 from sods_packages.imported.nix_pixcat import nix_pixcat
 from sods_packages.imported.nix_pixd import nix_pixd
 from sods_packages.imported.nix_pixel_code import nix_pixel_code
@@ -25446,10 +25447,26 @@ from sods_packages.imported.nix_seqkit import nix_seqkit
 from sods_packages.imported.nix_seqtk import nix_seqtk
 from sods_packages.imported.nix_sequin import nix_sequin
 from sods_packages.imported.nix_sequoia_chameleon_gnupg import nix_sequoia_chameleon_gnupg
+from sods_packages.imported.nix_sequoia_git import nix_sequoia_git
+from sods_packages.imported.nix_sequoia_sop import nix_sequoia_sop
+from sods_packages.imported.nix_sequoia_sq import nix_sequoia_sq
+from sods_packages.imported.nix_sequoia_sqv import nix_sequoia_sqv
+from sods_packages.imported.nix_sequoia_wot import nix_sequoia_wot
+from sods_packages.imported.nix_ser2net import nix_ser2net
 from sods_packages.imported.nix_serd import nix_serd
+from sods_packages.imported.nix_seren import nix_seren
+from sods_packages.imported.nix_serenityos_emoji_font import nix_serenityos_emoji_font
+from sods_packages.imported.nix_serf import nix_serf
+from sods_packages.imported.nix_serial_studio import nix_serial_studio
 from sods_packages.imported.nix_serialdv import nix_serialdv
 from sods_packages.imported.nix_serialise import nix_serialise
+from sods_packages.imported.nix_serie import nix_serie
+from sods_packages.imported.nix_seriesoftubes import nix_seriesoftubes
+from sods_packages.imported.nix_serigy import nix_serigy
 from sods_packages.imported.nix_serious_proton import nix_serious_proton
+from sods_packages.imported.nix_serious_sam_classic import nix_serious_sam_classic
+from sods_packages.imported.nix_serious_sam_classic_vulkan import nix_serious_sam_classic_vulkan
+from sods_packages.imported.nix_serpent import nix_serpent
 from sods_packages.imported.nix_servant import nix_servant
 from sods_packages.imported.nix_servant_auth import nix_servant_auth
 from sods_packages.imported.nix_servant_auth_client import nix_servant_auth_client
@@ -48912,6 +48929,7 @@ PACKAGES: Map[str, Package] = Map([
   ('piv-agent', nix_piv_agent),
   ('pivy', nix_pivy),
   ('pix', nix_pix),
+  ('pixart2svg', nix_pixart2svg),
   ('pixcat', nix_pixcat),
   ('pixd', nix_pixd),
   ('pixel-code', nix_pixel_code),
@@ -52264,10 +52282,26 @@ PACKAGES: Map[str, Package] = Map([
   ('seqtk', nix_seqtk),
   ('sequin', nix_sequin),
   ('sequoia-chameleon-gnupg', nix_sequoia_chameleon_gnupg),
+  ('sequoia-git', nix_sequoia_git),
+  ('sequoia-sop', nix_sequoia_sop),
+  ('sequoia-sq', nix_sequoia_sq),
+  ('sequoia-sqv', nix_sequoia_sqv),
+  ('sequoia-wot', nix_sequoia_wot),
+  ('ser2net', nix_ser2net),
   ('serd', nix_serd),
+  ('seren', nix_seren),
+  ('serenityos-emoji-font', nix_serenityos_emoji_font),
+  ('serf', nix_serf),
+  ('serial-studio', nix_serial_studio),
   ('serialdv', nix_serialdv),
   ('serialise', nix_serialise),
+  ('serie', nix_serie),
+  ('seriesoftubes', nix_seriesoftubes),
+  ('serigy', nix_serigy),
   ('serious-proton', nix_serious_proton),
+  ('serious-sam-classic', nix_serious_sam_classic),
+  ('serious-sam-classic-vulkan', nix_serious_sam_classic_vulkan),
+  ('serpent', nix_serpent),
   ('servant', nix_servant),
   ('servant-auth', nix_servant_auth),
   ('servant-auth-client', nix_servant_auth_client),

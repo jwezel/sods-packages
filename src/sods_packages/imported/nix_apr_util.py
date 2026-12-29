@@ -10,6 +10,11 @@ from sods_packages.imported.nix_expat import nix_expat
 from sods_packages.imported.nix_db import nix_db
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_apr import nix_apr
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_apr_util = package(
   name='apr-util',
@@ -30,6 +35,11 @@ nix_apr_util = package(
     nix_db,
     nix_openssl,
     nix_apr,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Companion library to APR, the Apache Portable Runtime',
