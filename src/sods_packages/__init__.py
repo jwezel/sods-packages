@@ -2660,6 +2660,7 @@ from sods_packages.imported.nix_QCDNUM import nix_QCDNUM
 from sods_packages.imported.nix_QMediathekView import nix_QMediathekView
 from sods_packages.imported.nix_QRCoder import nix_QRCoder
 from sods_packages.imported.nix_Qoi_NetStandard import nix_Qoi_NetStandard
+from sods_packages.imported.nix_QtRVSim import nix_QtRVSim
 from sods_packages.imported.nix_Quartz import nix_Quartz
 from sods_packages.imported.nix_Quartz_Extensions_DependencyInjection import nix_Quartz_Extensions_DependencyInjection
 from sods_packages.imported.nix_Quartz_Extensions_Hosting import nix_Quartz_Extensions_Hosting
@@ -23006,25 +23007,39 @@ from sods_packages.imported.nix_qscintilla_qt6 import nix_qscintilla_qt6
 from sods_packages.imported.nix_qscreenshot import nix_qscreenshot
 from sods_packages.imported.nix_qspeakers import nix_qspeakers
 from sods_packages.imported.nix_qsreplace import nix_qsreplace
+from sods_packages.imported.nix_qsstv import nix_qsstv
+from sods_packages.imported.nix_qstopmotion import nix_qstopmotion
+from sods_packages.imported.nix_qsv import nix_qsv
+from sods_packages.imported.nix_qsynth import nix_qsynth
+from sods_packages.imported.nix_qt_box_editor import nix_qt_box_editor
 from sods_packages.imported.nix_qt_color_widgets import nix_qt_color_widgets
 from sods_packages.imported.nix_qt_jdenticon import nix_qt_jdenticon
 from sods_packages.imported.nix_qt3d import nix_qt3d
 from sods_packages.imported.nix_qt3d_5_15_19 import nix_qt3d_5_15_19
 from sods_packages.imported.nix_qt5compat import nix_qt5compat
+from sods_packages.imported.nix_qtads import nix_qtads
+from sods_packages.imported.nix_qtalarm import nix_qtalarm
+from sods_packages.imported.nix_qtappinstancemanager import nix_qtappinstancemanager
 from sods_packages.imported.nix_qtbase import nix_qtbase
 from sods_packages.imported.nix_qtbase_6_12_1 import nix_qtbase_6_12_1
+from sods_packages.imported.nix_qtbitcointrader import nix_qtbitcointrader
 from sods_packages.imported.nix_qtcharts import nix_qtcharts
 from sods_packages.imported.nix_qtcharts_5_15_19 import nix_qtcharts_5_15_19
 from sods_packages.imported.nix_qtconnectivity import nix_qtconnectivity
+from sods_packages.imported.nix_qtcreator import nix_qtcreator
 from sods_packages.imported.nix_qtdatavis3d import nix_qtdatavis3d
 from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
 from sods_packages.imported.nix_qtdeclarative_6_12_1 import nix_qtdeclarative_6_12_1
 from sods_packages.imported.nix_qtdoc import nix_qtdoc
+from sods_packages.imported.nix_qtemu import nix_qtemu
+from sods_packages.imported.nix_qtengine import nix_qtengine
 from sods_packages.imported.nix_qtest import nix_qtest
 from sods_packages.imported.nix_qtfeedback import nix_qtfeedback
 from sods_packages.imported.nix_qtgraphicaleffects import nix_qtgraphicaleffects
 from sods_packages.imported.nix_qtgraphs import nix_qtgraphs
+from sods_packages.imported.nix_qtgreet import nix_qtgreet
 from sods_packages.imported.nix_qthttpserver import nix_qthttpserver
+from sods_packages.imported.nix_qtikz import nix_qtikz
 from sods_packages.imported.nix_qtimageformats import nix_qtimageformats
 from sods_packages.imported.nix_qtimageformats_5_15_19 import nix_qtimageformats_5_15_19
 from sods_packages.imported.nix_qtkeychain import nix_qtkeychain
@@ -23034,6 +23049,9 @@ from sods_packages.imported.nix_qtlocation_5_15_19 import nix_qtlocation_5_15_19
 from sods_packages.imported.nix_qtmultimedia import nix_qtmultimedia
 from sods_packages.imported.nix_qtmultimedia_5_15_19 import nix_qtmultimedia_5_15_19
 from sods_packages.imported.nix_qtnetworkauth import nix_qtnetworkauth
+from sods_packages.imported.nix_qtorganizer_mkcal import nix_qtorganizer_mkcal
+from sods_packages.imported.nix_qtox import nix_qtox
+from sods_packages.imported.nix_qtpass import nix_qtpass
 from sods_packages.imported.nix_qtpim import nix_qtpim
 from sods_packages.imported.nix_qtpositioning import nix_qtpositioning
 from sods_packages.imported.nix_qtpositioning_5_15_2 import nix_qtpositioning_5_15_2
@@ -23042,7 +23060,9 @@ from sods_packages.imported.nix_qtquick3d import nix_qtquick3d
 from sods_packages.imported.nix_qtquickcontrols import nix_qtquickcontrols
 from sods_packages.imported.nix_qtquickcontrols2 import nix_qtquickcontrols2
 from sods_packages.imported.nix_qtquicktimeline import nix_qtquicktimeline
+from sods_packages.imported.nix_qtractor import nix_qtractor
 from sods_packages.imported.nix_qtremoteobjects import nix_qtremoteobjects
+from sods_packages.imported.nix_qtscrcpy import nix_qtscrcpy
 from sods_packages.imported.nix_qtscript import nix_qtscript
 from sods_packages.imported.nix_qtscxml import nix_qtscxml
 from sods_packages.imported.nix_qtsensors import nix_qtsensors
@@ -23053,6 +23073,7 @@ from sods_packages.imported.nix_qtserialport_5_15_19 import nix_qtserialport_5_1
 from sods_packages.imported.nix_qtshadertools import nix_qtshadertools
 from sods_packages.imported.nix_qtspeech import nix_qtspeech
 from sods_packages.imported.nix_qtspeech_5_15_19 import nix_qtspeech_5_15_19
+from sods_packages.imported.nix_qtspim import nix_qtspim
 from sods_packages.imported.nix_qtsvg import nix_qtsvg
 from sods_packages.imported.nix_qtsvg_6_12_1 import nix_qtsvg_6_12_1
 from sods_packages.imported.nix_qttools import nix_qttools
@@ -23068,8 +23089,10 @@ from sods_packages.imported.nix_qtwebengine import nix_qtwebengine
 from sods_packages.imported.nix_qtwebsockets import nix_qtwebsockets
 from sods_packages.imported.nix_qtwebsockets_5_15_19 import nix_qtwebsockets_5_15_19
 from sods_packages.imported.nix_qtwebview import nix_qtwebview
+from sods_packages.imported.nix_qtwirediff import nix_qtwirediff
 from sods_packages.imported.nix_qtx11extras import nix_qtx11extras
 from sods_packages.imported.nix_qtxmlpatterns import nix_qtxmlpatterns
+from sods_packages.imported.nix_quad_morph_filter import nix_quad_morph_filter
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
 from sods_packages.imported.nix_quart import nix_quart
 from sods_packages.imported.nix_quazip import nix_quazip
@@ -23466,6 +23489,7 @@ from sods_packages.imported.nix_scotty import nix_scotty
 from sods_packages.imported.nix_scour import nix_scour
 from sods_packages.imported.nix_scramp import nix_scramp
 from sods_packages.imported.nix_scrap_engine import nix_scrap_engine
+from sods_packages.imported.nix_scrcpy import nix_scrcpy
 from sods_packages.imported.nix_screen import nix_screen
 from sods_packages.imported.nix_script_exporter import nix_script_exporter
 from sods_packages.imported.nix_scrypt import nix_scrypt
@@ -24002,6 +24026,7 @@ from sods_packages.imported.nix_terminal import nix_terminal
 from sods_packages.imported.nix_terminal_progress_bar import nix_terminal_progress_bar
 from sods_packages.imported.nix_terminal_size import nix_terminal_size
 from sods_packages.imported.nix_tesseract import nix_tesseract
+from sods_packages.imported.nix_tesseract_4_1_3 import nix_tesseract_4_1_3
 from sods_packages.imported.nix_test_drive import nix_test_drive
 from sods_packages.imported.nix_test_framework import nix_test_framework
 from sods_packages.imported.nix_test_framework_hunit import nix_test_framework_hunit
@@ -24505,6 +24530,7 @@ from sods_packages.imported.nix_wayland import nix_wayland
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
 from sods_packages.imported.nix_waylandpp import nix_waylandpp
+from sods_packages.imported.nix_wayqt import nix_wayqt
 from sods_packages.imported.nix_wcmatch import nix_wcmatch
 from sods_packages.imported.nix_wcpg import nix_wcpg
 from sods_packages.imported.nix_wcslib import nix_wcslib
@@ -27502,6 +27528,7 @@ PACKAGES: Map[str, Package] = Map([
   ('QMediathekView', nix_QMediathekView),
   ('QRCoder', nix_QRCoder),
   ('Qoi.NetStandard', nix_Qoi_NetStandard),
+  ('QtRVSim', nix_QtRVSim),
   ('Quartz', nix_Quartz),
   ('Quartz.Extensions.DependencyInjection', nix_Quartz_Extensions_DependencyInjection),
   ('Quartz.Extensions.Hosting', nix_Quartz_Extensions_Hosting),
@@ -47848,25 +47875,39 @@ PACKAGES: Map[str, Package] = Map([
   ('qscreenshot', nix_qscreenshot),
   ('qspeakers', nix_qspeakers),
   ('qsreplace', nix_qsreplace),
+  ('qsstv', nix_qsstv),
+  ('qstopmotion', nix_qstopmotion),
+  ('qsv', nix_qsv),
+  ('qsynth', nix_qsynth),
+  ('qt-box-editor', nix_qt_box_editor),
   ('qt-color-widgets', nix_qt_color_widgets),
   ('qt-jdenticon', nix_qt_jdenticon),
   ('qt3d', nix_qt3d),
   ('qt3d-5.15.19', nix_qt3d_5_15_19),
   ('qt5compat', nix_qt5compat),
+  ('qtads', nix_qtads),
+  ('qtalarm', nix_qtalarm),
+  ('qtappinstancemanager', nix_qtappinstancemanager),
   ('qtbase', nix_qtbase),
   ('qtbase-6.12.1', nix_qtbase_6_12_1),
+  ('qtbitcointrader', nix_qtbitcointrader),
   ('qtcharts', nix_qtcharts),
   ('qtcharts-5.15.19', nix_qtcharts_5_15_19),
   ('qtconnectivity', nix_qtconnectivity),
+  ('qtcreator', nix_qtcreator),
   ('qtdatavis3d', nix_qtdatavis3d),
   ('qtdeclarative', nix_qtdeclarative),
   ('qtdeclarative-6.12.1', nix_qtdeclarative_6_12_1),
   ('qtdoc', nix_qtdoc),
+  ('qtemu', nix_qtemu),
+  ('qtengine', nix_qtengine),
   ('qtest', nix_qtest),
   ('qtfeedback', nix_qtfeedback),
   ('qtgraphicaleffects', nix_qtgraphicaleffects),
   ('qtgraphs', nix_qtgraphs),
+  ('qtgreet', nix_qtgreet),
   ('qthttpserver', nix_qthttpserver),
+  ('qtikz', nix_qtikz),
   ('qtimageformats', nix_qtimageformats),
   ('qtimageformats-5.15.19', nix_qtimageformats_5_15_19),
   ('qtkeychain', nix_qtkeychain),
@@ -47876,6 +47917,9 @@ PACKAGES: Map[str, Package] = Map([
   ('qtmultimedia', nix_qtmultimedia),
   ('qtmultimedia-5.15.19', nix_qtmultimedia_5_15_19),
   ('qtnetworkauth', nix_qtnetworkauth),
+  ('qtorganizer-mkcal', nix_qtorganizer_mkcal),
+  ('qtox', nix_qtox),
+  ('qtpass', nix_qtpass),
   ('qtpim', nix_qtpim),
   ('qtpositioning', nix_qtpositioning),
   ('qtpositioning-5.15.2', nix_qtpositioning_5_15_2),
@@ -47884,7 +47928,9 @@ PACKAGES: Map[str, Package] = Map([
   ('qtquickcontrols', nix_qtquickcontrols),
   ('qtquickcontrols2', nix_qtquickcontrols2),
   ('qtquicktimeline', nix_qtquicktimeline),
+  ('qtractor', nix_qtractor),
   ('qtremoteobjects', nix_qtremoteobjects),
+  ('qtscrcpy', nix_qtscrcpy),
   ('qtscript', nix_qtscript),
   ('qtscxml', nix_qtscxml),
   ('qtsensors', nix_qtsensors),
@@ -47895,6 +47941,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtshadertools', nix_qtshadertools),
   ('qtspeech', nix_qtspeech),
   ('qtspeech-5.15.19', nix_qtspeech_5_15_19),
+  ('qtspim', nix_qtspim),
   ('qtsvg', nix_qtsvg),
   ('qtsvg-6.12.1', nix_qtsvg_6_12_1),
   ('qttools', nix_qttools),
@@ -47910,8 +47957,10 @@ PACKAGES: Map[str, Package] = Map([
   ('qtwebsockets', nix_qtwebsockets),
   ('qtwebsockets-5.15.19', nix_qtwebsockets_5_15_19),
   ('qtwebview', nix_qtwebview),
+  ('qtwirediff', nix_qtwirediff),
   ('qtx11extras', nix_qtx11extras),
   ('qtxmlpatterns', nix_qtxmlpatterns),
+  ('quad-morph-filter', nix_quad_morph_filter),
   ('quadprogpp', nix_quadprogpp),
   ('quart', nix_quart),
   ('quazip', nix_quazip),
@@ -48308,6 +48357,7 @@ PACKAGES: Map[str, Package] = Map([
   ('scour', nix_scour),
   ('scramp', nix_scramp),
   ('scrap-engine', nix_scrap_engine),
+  ('scrcpy', nix_scrcpy),
   ('screen', nix_screen),
   ('script_exporter', nix_script_exporter),
   ('scrypt', nix_scrypt),
@@ -48844,6 +48894,7 @@ PACKAGES: Map[str, Package] = Map([
   ('terminal-progress-bar', nix_terminal_progress_bar),
   ('terminal-size', nix_terminal_size),
   ('tesseract', nix_tesseract),
+  ('tesseract-4.1.3', nix_tesseract_4_1_3),
   ('test-drive', nix_test_drive),
   ('test-framework', nix_test_framework),
   ('test-framework-hunit', nix_test_framework_hunit),
@@ -49347,6 +49398,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wayland-protocols', nix_wayland_protocols),
   ('wayland-scanner', nix_wayland_scanner),
   ('waylandpp', nix_waylandpp),
+  ('wayqt', nix_wayqt),
   ('wcmatch', nix_wcmatch),
   ('wcpg', nix_wcpg),
   ('wcslib', nix_wcslib),
