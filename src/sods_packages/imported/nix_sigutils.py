@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_volk_3_2_0 import nix_volk_3_2_0
 from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_fftw_single import nix_fftw_single
+from sods_packages.imported.nix_volk import nix_volk
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_sigutils = package(
   name='sigutils',
@@ -23,6 +25,8 @@ nix_sigutils = package(
     nix_volk_3_2_0,
     nix_libsndfile,
     nix_fftw_single,
+    nix_volk,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Small signal processing utility library',

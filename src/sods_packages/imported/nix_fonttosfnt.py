@@ -8,6 +8,13 @@ from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
 from sods_packages.imported.nix_util_macros import nix_util_macros
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_fonttosfnt = package(
   name='fonttosfnt',
@@ -26,6 +33,13 @@ nix_fonttosfnt = package(
     nix_libfontenc,
     nix_util_macros,
     nix_xorgproto,
+    nix_libtool,
+    nix_gnum4,
+    nix_brotli,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Wraps a set of bdf or pcf bitmap fonts in a sfnt (TrueType or OpenType) wrapper',

@@ -3286,6 +3286,7 @@ from sods_packages.imported.nix_Shoko_Plugin_Abstractions import nix_Shoko_Plugi
 from sods_packages.imported.nix_Shouldly import nix_Shouldly
 from sods_packages.imported.nix_Shouldly_4_2_1 import nix_Shouldly_4_2_1
 from sods_packages.imported.nix_Shouldly_4_3_0 import nix_Shouldly_4_3_0
+from sods_packages.imported.nix_Sil import nix_Sil
 from sods_packages.imported.nix_Silk_NET_Core import nix_Silk_NET_Core
 from sods_packages.imported.nix_Silk_NET_Maths import nix_Silk_NET_Maths
 from sods_packages.imported.nix_Silk_NET_OpenGL import nix_Silk_NET_OpenGL
@@ -25750,8 +25751,28 @@ from sods_packages.imported.nix_signalbackup_tools import nix_signalbackup_tools
 from sods_packages.imported.nix_signaturepdf import nix_signaturepdf
 from sods_packages.imported.nix_signify import nix_signify
 from sods_packages.imported.nix_signing_party import nix_signing_party
+from sods_packages.imported.nix_signls import nix_signls
+from sods_packages.imported.nix_sigrok_cli import nix_sigrok_cli
+from sods_packages.imported.nix_sigrok_firmware_fx2lafw import nix_sigrok_firmware_fx2lafw
+from sods_packages.imported.nix_sigslot import nix_sigslot
+from sods_packages.imported.nix_sigsum import nix_sigsum
+from sods_packages.imported.nix_sigtop import nix_sigtop
 from sods_packages.imported.nix_sigutils import nix_sigutils
+from sods_packages.imported.nix_sigwood import nix_sigwood
+from sods_packages.imported.nix_siji import nix_siji
+from sods_packages.imported.nix_sil_abyssinica import nix_sil_abyssinica
+from sods_packages.imported.nix_sil_padauk import nix_sil_padauk
+from sods_packages.imported.nix_sil_q import nix_sil_q
+from sods_packages.imported.nix_sile import nix_sile
+from sods_packages.imported.nix_silenthound import nix_silenthound
 from sods_packages.imported.nix_silently import nix_silently
+from sods_packages.imported.nix_silice import nix_silice
+from sods_packages.imported.nix_silicon import nix_silicon
+from sods_packages.imported.nix_sillytavern import nix_sillytavern
+from sods_packages.imported.nix_silo import nix_silo
+from sods_packages.imported.nix_silver_platter import nix_silver_platter
+from sods_packages.imported.nix_silver_searcher_ng import nix_silver_searcher_ng
+from sods_packages.imported.nix_silverbullet import nix_silverbullet
 from sods_packages.imported.nix_simde import nix_simde
 from sods_packages.imported.nix_simdjson import nix_simdjson
 from sods_packages.imported.nix_simdutf import nix_simdutf
@@ -30337,6 +30358,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Shouldly', nix_Shouldly),
   ('Shouldly-4.2.1', nix_Shouldly_4_2_1),
   ('Shouldly-4.3.0', nix_Shouldly_4_3_0),
+  ('Sil', nix_Sil),
   ('Silk.NET.Core', nix_Silk_NET_Core),
   ('Silk.NET.Maths', nix_Silk_NET_Maths),
   ('Silk.NET.OpenGL', nix_Silk_NET_OpenGL),
@@ -52801,8 +52823,28 @@ PACKAGES: Map[str, Package] = Map([
   ('signaturepdf', nix_signaturepdf),
   ('signify', nix_signify),
   ('signing-party', nix_signing_party),
+  ('signls', nix_signls),
+  ('sigrok-cli', nix_sigrok_cli),
+  ('sigrok-firmware-fx2lafw', nix_sigrok_firmware_fx2lafw),
+  ('sigslot', nix_sigslot),
+  ('sigsum', nix_sigsum),
+  ('sigtop', nix_sigtop),
   ('sigutils', nix_sigutils),
+  ('sigwood', nix_sigwood),
+  ('siji', nix_siji),
+  ('sil-abyssinica', nix_sil_abyssinica),
+  ('sil-padauk', nix_sil_padauk),
+  ('sil-q', nix_sil_q),
+  ('sile', nix_sile),
+  ('silenthound', nix_silenthound),
   ('silently', nix_silently),
+  ('silice', nix_silice),
+  ('silicon', nix_silicon),
+  ('sillytavern', nix_sillytavern),
+  ('silo', nix_silo),
+  ('silver-platter', nix_silver_platter),
+  ('silver-searcher-ng', nix_silver_searcher_ng),
+  ('silverbullet', nix_silverbullet),
   ('simde', nix_simde),
   ('simdjson', nix_simdjson),
   ('simdutf', nix_simdutf),

@@ -8,6 +8,8 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_libfontenc import nix_libfontenc
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_mkfontscale = package(
   name='mkfontscale',
@@ -25,6 +27,8 @@ nix_mkfontscale = package(
     nix_freetype,
     nix_libfontenc,
     nix_xorgproto,
+    nix_brotli,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Utilities to create the fonts.scale and fonts.dir index files used by the legacy X11 font system',

@@ -16,6 +16,19 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_scipy import nix_scipy
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_narwhals import nix_narwhals
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_scikit_learn = package(
   name='scikit-learn',
@@ -41,6 +54,19 @@ nix_scikit_learn = package(
     nix_scipy,
     nix_python3,
     nix_narwhals,
+    nix_packaging,
+    nix_execnet,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_meson,
+    nix_lz4,
+    nix_psutil,
+    nix_pyproject_metadata,
+    nix_pytest,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Set of python modules for machine learning and data mining',

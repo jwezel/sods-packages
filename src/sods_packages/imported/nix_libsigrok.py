@@ -16,6 +16,15 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_bluez import nix_bluez
 from sods_packages.imported.nix_libieee1284 import nix_libieee1284
 from sods_packages.imported.nix_hidapi import nix_hidapi
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libsigc import nix_libsigc
+from sods_packages.imported.nix_libftdi import nix_libftdi
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libsigrok = package(
   name='libsigrok',
@@ -45,6 +54,15 @@ nix_libsigrok = package(
     nix_bluez,
     nix_libieee1284,
     nix_hidapi,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_libsigc,
+    nix_libftdi,
+    nix_autoconf,
+    nix_systemd_minimal_libs,
+    nix_automake,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Core library of the sigrok signal analysis software suite',

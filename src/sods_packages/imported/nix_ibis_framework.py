@@ -58,6 +58,7 @@ from sods_packages.imported.nix_py_cpuinfo2 import nix_py_cpuinfo2
 from sods_packages.imported.nix_tomlkit import nix_tomlkit
 from sods_packages.imported.nix_pytest import nix_pytest
 from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pytokens import nix_pytokens
 
 nix_ibis_framework = package(
   name='ibis-framework',
@@ -126,6 +127,7 @@ nix_ibis_framework = package(
     nix_tomlkit,
     nix_pytest,
     nix_pycparser,
+    nix_pytokens,
   ),
   impure_host_toolchain=True,
   synopsis='Productivity-centric Python Big Data Framework',

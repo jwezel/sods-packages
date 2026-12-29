@@ -4,6 +4,42 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_fastimport import nix_fastimport
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_cython import nix_cython
+from sods_packages.imported.nix_tzlocal import nix_tzlocal
+from sods_packages.imported.nix_setuptools_rust import nix_setuptools_rust
+from sods_packages.imported.nix_oauthlib import nix_oauthlib
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_pyjwt import nix_pyjwt
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_merge3 import nix_merge3
+from sods_packages.imported.nix_pynacl import nix_pynacl
+from sods_packages.imported.nix_configobj import nix_configobj
+from sods_packages.imported.nix_httplib2 import nix_httplib2
+from sods_packages.imported.nix_deprecated import nix_deprecated
+from sods_packages.imported.nix_pygithub import nix_pygithub
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_dulwich import nix_dulwich
+from sods_packages.imported.nix_semantic_version import nix_semantic_version
+from sods_packages.imported.nix_distro import nix_distro
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_breezy = package(
   name='breezy',
@@ -17,6 +53,44 @@ nix_breezy = package(
   ),
   build_system=cargo_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_six,
+    nix_fastimport,
+    nix_idna,
+    nix_wrapt,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_cryptography,
+    nix_setuptools,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_pyparsing,
+    nix_cython,
+    nix_tzlocal,
+    nix_setuptools_rust,
+    nix_oauthlib,
+    nix_pyyaml,
+    nix_installer,
+    nix_rustc,
+    nix_pyjwt,
+    nix_urllib3,
+    nix_cffi,
+    nix_merge3,
+    nix_pynacl,
+    nix_configobj,
+    nix_httplib2,
+    nix_deprecated,
+    nix_pygithub,
+    nix_requests,
+    nix_python3,
+    nix_cargo,
+    nix_dulwich,
+    nix_semantic_version,
+    nix_distro,
+    nix_certifi,
+    nix_pycparser,
+  ),
   impure_host_toolchain=True,
   synopsis='Friendly distributed version control system',
   home_page='https://www.breezy-vcs.org/',

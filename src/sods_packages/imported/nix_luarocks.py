@@ -8,6 +8,8 @@ from sods_packages.imported.nix_lua_5_2_4 import nix_lua_5_2_4
 from sods_packages.imported.nix_zip import nix_zip
 from sods_packages.imported.nix_unzip import nix_unzip
 from sods_packages.imported.nix_luarocks_bootstrap import nix_luarocks_bootstrap
+from sods_packages.imported.nix_lua import nix_lua
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_luarocks = package(
   name='luarocks',
@@ -26,6 +28,8 @@ nix_luarocks = package(
     nix_zip,
     nix_unzip,
     nix_luarocks_bootstrap,
+    nix_lua,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='A package manager for Lua modules.',

@@ -19737,6 +19737,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Shouldly_4_3_0"
   },
+  "Sil": {
+    "attr": "sil",
+    "module": "nix_Sil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Sil"
+  },
   "Silk.NET.Core": {
     "attr": "dependency:/nix/store/rfdhlya0ipxfb44dn1hg9hr6zzfmxsgg-Silk.NET.Core-2.22.0.drv",
     "module": "nix_Silk_NET_Core",
@@ -72714,6 +72720,9 @@
     "variable": "nix_ghqr"
   },
   "ghr": {
+    "aliases": [
+      "siketyan-ghr"
+    ],
     "attr": "ghr",
     "module": "nix_ghr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -158082,17 +158091,140 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_signing_party"
   },
+  "signls": {
+    "attr": "signls",
+    "module": "nix_signls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_signls"
+  },
+  "sigrok-cli": {
+    "attr": "sigrok-cli",
+    "module": "nix_sigrok_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sigrok_cli"
+  },
+  "sigrok-firmware-fx2lafw": {
+    "attr": "sigrok-firmware-fx2lafw",
+    "module": "nix_sigrok_firmware_fx2lafw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sigrok_firmware_fx2lafw"
+  },
+  "sigslot": {
+    "attr": "sigslot",
+    "module": "nix_sigslot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sigslot"
+  },
+  "sigsum": {
+    "attr": "sigsum",
+    "module": "nix_sigsum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sigsum"
+  },
+  "sigtop": {
+    "attr": "sigtop",
+    "module": "nix_sigtop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sigtop"
+  },
   "sigutils": {
-    "attr": "dependency:/nix/store/qr3wy05ds9aq595a8dg0wjm1np7q4xvz-sigutils-unstable-2022-07-05.drv",
+    "attr": "sigutils",
     "module": "nix_sigutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sigutils"
+  },
+  "sigwood": {
+    "attr": "sigwood",
+    "module": "nix_sigwood",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sigwood"
+  },
+  "siji": {
+    "attr": "siji",
+    "module": "nix_siji",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_siji"
+  },
+  "sil-abyssinica": {
+    "attr": "sil-abyssinica",
+    "module": "nix_sil_abyssinica",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sil_abyssinica"
+  },
+  "sil-padauk": {
+    "attr": "sil-padauk",
+    "module": "nix_sil_padauk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sil_padauk"
+  },
+  "sil-q": {
+    "attr": "sil-q",
+    "module": "nix_sil_q",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sil_q"
+  },
+  "sile": {
+    "attr": "sile",
+    "module": "nix_sile",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sile"
+  },
+  "silenthound": {
+    "attr": "silenthound",
+    "module": "nix_silenthound",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_silenthound"
   },
   "silently": {
     "attr": "dependency:/nix/store/gzzzz0f7rb0riwkj1jghavd1ylhx1kdb-silently-1.2.5.4.drv",
     "module": "nix_silently",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_silently"
+  },
+  "silice": {
+    "attr": "silice",
+    "module": "nix_silice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_silice"
+  },
+  "silicon": {
+    "attr": "silicon",
+    "module": "nix_silicon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_silicon"
+  },
+  "sillytavern": {
+    "attr": "sillytavern",
+    "module": "nix_sillytavern",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sillytavern"
+  },
+  "silo": {
+    "attr": "silo",
+    "module": "nix_silo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_silo"
+  },
+  "silver-platter": {
+    "attr": "silver-platter",
+    "module": "nix_silver_platter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_silver_platter"
+  },
+  "silver-searcher-ng": {
+    "attr": "silver-searcher-ng",
+    "module": "nix_silver_searcher_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_silver_searcher_ng"
+  },
+  "silverbullet": {
+    "aliases": [
+      "silverbullet-cli"
+    ],
+    "attr": "silverbullet",
+    "module": "nix_silverbullet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_silverbullet"
   },
   "simde": {
     "attr": "dependency:/nix/store/527sccbad08szamcj95rq3hvcg2wlh04-simde-0.8.2.drv",
