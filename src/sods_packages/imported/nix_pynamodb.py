@@ -11,6 +11,18 @@ from sods_packages.imported.nix_blinker import nix_blinker
 from sods_packages.imported.nix_botocore import nix_botocore
 from sods_packages.imported.nix_freezegun import nix_freezegun
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_pynamodb = package(
   name='pynamodb',
@@ -32,6 +44,18 @@ nix_pynamodb = package(
     nix_botocore,
     nix_freezegun,
     nix_python3,
+    nix_packaging,
+    nix_six,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_wheel,
+    nix_iniconfig,
+    nix_python_dotenv,
+    nix_installer,
+    nix_urllib3,
+    nix_jmespath,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Interface for Amazon’s DynamoDB',

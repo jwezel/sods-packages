@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_abseil_cpp_20240722_2 import nix_abseil_cpp_20240722_2
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_s2geometry = package(
   name='s2geometry',
@@ -21,6 +23,8 @@ nix_s2geometry = package(
   inputs=(
     nix_abseil_cpp_20240722_2,
     nix_openssl,
+    nix_abseil_cpp,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Computational geometry and spatial indexing on the sphere',

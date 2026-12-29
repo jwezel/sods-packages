@@ -29,6 +29,53 @@ from sods_packages.imported.nix_pyotp import nix_pyotp
 from sods_packages.imported.nix_boto3 import nix_boto3
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pydantic_settings import nix_pydantic_settings
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_openapi_schema_validator import nix_openapi_schema_validator
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_types_toml import nix_types_toml
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_types_pyyaml import nix_types_pyyaml
+from sods_packages.imported.nix_blinker import nix_blinker
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_docker import nix_docker
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_rfc3339_validator import nix_rfc3339_validator
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_pathable import nix_pathable
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_jsonschema_path import nix_jsonschema_path
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_jsonpickle import nix_jsonpickle
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_s3transfer import nix_s3transfer
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_lazy_object_proxy import nix_lazy_object_proxy
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_moto = package(
   name='moto',
@@ -68,6 +115,53 @@ nix_moto = package(
     nix_boto3,
     nix_requests,
     nix_python3,
+    nix_pydantic_settings,
+    nix_packaging,
+    nix_six,
+    nix_idna,
+    nix_wrapt,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_openapi_schema_validator,
+    nix_pygments,
+    nix_pluggy,
+    nix_types_toml,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_types_pyyaml,
+    nix_blinker,
+    nix_click,
+    nix_docker,
+    nix_markupsafe,
+    nix_referencing,
+    nix_pyyaml,
+    nix_python_dotenv,
+    nix_installer,
+    nix_rfc3339_validator,
+    nix_jsonschema_specifications,
+    nix_urllib3,
+    nix_pathable,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_jsonschema_path,
+    nix_pydantic,
+    nix_cffi,
+    nix_jsonpickle,
+    nix_jmespath,
+    nix_s3transfer,
+    nix_ply,
+    nix_lazy_object_proxy,
+    nix_pytest,
+    nix_jsonpath_ng,
+    nix_rpds_py,
+    nix_certifi,
+    nix_pycparser,
+    nix_itsdangerous,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Allows your tests to easily mock out AWS Services',

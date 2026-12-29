@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libptytty = package(
   name='libptytty',
@@ -14,6 +15,9 @@ nix_libptytty = package(
     url='https://dist.schmorp.de/libptytty/libptytty-2.0.tar.gz',
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='OS independent and secure pty/tty and utmp/wtmp/lastlog',
   home_page='http://dist.schmorp.de/libptytty',

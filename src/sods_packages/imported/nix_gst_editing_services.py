@@ -14,6 +14,30 @@ from sods_packages.imported.nix_gst_devtools import nix_gst_devtools
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_bash_completion import nix_bash_completion
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_wheezy_template import nix_wheezy_template
+from sods_packages.imported.nix_faust_cchardet import nix_faust_cchardet
+from sods_packages.imported.nix_networkx import nix_networkx
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_feedgen import nix_feedgen
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_dbus_deviation import nix_dbus_deviation
+from sods_packages.imported.nix_toposort import nix_toposort
+from sods_packages.imported.nix_gstreamer import nix_gstreamer
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_pkgconfig import nix_pkgconfig
+from sods_packages.imported.nix_schema import nix_schema
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_backports_entry_points_selectable import nix_backports_entry_points_selectable
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_gst_rtsp_server import nix_gst_rtsp_server
+from sods_packages.imported.nix_appdirs import nix_appdirs
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gst_editing_services = package(
   name='gst-editing-services',
@@ -36,6 +60,30 @@ nix_gst_editing_services = package(
     nix_python3,
     nix_bash_completion,
     nix_libxml2_2_15_4,
+    nix_six,
+    nix_gnum4,
+    nix_wheezy_template,
+    nix_faust_cchardet,
+    nix_networkx,
+    nix_setuptools,
+    nix_feedgen,
+    nix_python_dateutil,
+    nix_libdrm,
+    nix_dbus_deviation,
+    nix_toposort,
+    nix_gstreamer,
+    nix_lxml,
+    nix_pyyaml,
+    nix_pkgconfig,
+    nix_schema,
+    nix_glib,
+    nix_backports_entry_points_selectable,
+    nix_meson,
+    nix_gst_rtsp_server,
+    nix_appdirs,
+    nix_libxml2,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Library for creation of audio/video non-linear editors',

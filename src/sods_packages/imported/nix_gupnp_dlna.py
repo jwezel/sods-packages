@@ -11,6 +11,16 @@ from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
 from sods_packages.imported.nix_docbook_xml_4_1_2 import nix_docbook_xml_4_1_2
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_gstreamer import nix_gstreamer
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 
 nix_gupnp_dlna = package(
   name='gupnp-dlna',
@@ -30,6 +40,16 @@ nix_gupnp_dlna = package(
     nix_libxml2_2_15_4,
     nix_docbook_xsl_nons,
     nix_docbook_xml_4_1_2,
+    nix_gettext,
+    nix_libdrm,
+    nix_gstreamer,
+    nix_glib,
+    nix_meson,
+    nix_python3,
+    nix_libxml2,
+    nix_ninja,
+    nix_libffi,
+    nix_docbook_xml,
   ),
   impure_host_toolchain=True,
   synopsis='Library to ease DLNA-related bits for applications using GUPnP',

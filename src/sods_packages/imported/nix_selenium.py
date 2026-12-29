@@ -18,6 +18,29 @@ from sods_packages.imported.nix_pysocks import nix_pysocks
 from sods_packages.imported.nix_trio_websocket import nix_trio_websocket
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_flit_core import nix_flit_core
+from sods_packages.imported.nix_wsproto import nix_wsproto
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_async_generator import nix_async_generator
 
 nix_selenium = package(
   name='selenium',
@@ -46,6 +69,29 @@ nix_selenium = package(
     nix_trio_websocket,
     nix_python3,
     nix_certifi,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_toml,
+    nix_idna,
+    nix_h11,
+    nix_pygments,
+    nix_pluggy,
+    nix_nss_cacert,
+    nix_mypy_extensions,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_mdurl,
+    nix_outcome,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_zipp,
+    nix_importlib_metadata,
+    nix_sniffio,
+    nix_flit_core,
+    nix_wsproto,
+    nix_pytest,
+    nix_async_generator,
   ),
   impure_host_toolchain=True,
   synopsis='Bindings for Selenium WebDriver',

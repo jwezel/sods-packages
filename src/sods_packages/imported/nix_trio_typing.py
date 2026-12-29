@@ -11,6 +11,17 @@ from sods_packages.imported.nix_trio import nix_trio
 from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_async_generator import nix_async_generator
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_flit_core import nix_flit_core
 
 nix_trio_typing = package(
   name='trio-typing',
@@ -32,6 +43,17 @@ nix_trio_typing = package(
     nix_importlib_metadata,
     nix_python3,
     nix_async_generator,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_toml,
+    nix_idna,
+    nix_wheel,
+    nix_attrs,
+    nix_outcome,
+    nix_installer,
+    nix_zipp,
+    nix_sniffio,
+    nix_flit_core,
   ),
   impure_host_toolchain=True,
   synopsis='Type hints for Trio and related projects',

@@ -8,6 +8,8 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_vala import nix_vala
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libgee = package(
   name='libgee',
@@ -24,6 +26,8 @@ nix_libgee = package(
     nix_autoconf,
     nix_glib,
     nix_vala,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Utility library providing GObject-based interfaces and classes for commonly used data structures',

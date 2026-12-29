@@ -24,6 +24,49 @@ from sods_packages.imported.nix_aiosmtpd import nix_aiosmtpd
 from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_argon2_cffi import nix_argon2_cffi
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_trio import nix_trio
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_trio_typing import nix_trio_typing
+from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_maxminddb import nix_maxminddb
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_websocket_client import nix_websocket_client
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_atpublic import nix_atpublic
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_flit_core import nix_flit_core
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_argon2_cffi_bindings import nix_argon2_cffi_bindings
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_pysocks import nix_pysocks
+from sods_packages.imported.nix_wsproto import nix_wsproto
+from sods_packages.imported.nix_trio_websocket import nix_trio_websocket
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_async_generator import nix_async_generator
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_django = package(
   name='django',
@@ -58,6 +101,49 @@ nix_django = package(
     nix_docutils,
     nix_python3,
     nix_argon2_cffi,
+    nix_frozenlist,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_toml,
+    nix_idna,
+    nix_h11,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_multidict,
+    nix_nss_cacert,
+    nix_mypy_extensions,
+    nix_wheel,
+    nix_trio,
+    nix_attrs,
+    nix_brotli,
+    nix_propcache,
+    nix_pycares,
+    nix_markupsafe,
+    nix_trio_typing,
+    nix_outcome,
+    nix_installer,
+    nix_aiosignal,
+    nix_zipp,
+    nix_maxminddb,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_websocket_client,
+    nix_sniffio,
+    nix_atpublic,
+    nix_aiohappyeyeballs,
+    nix_cffi,
+    nix_flit_core,
+    nix_aiodns,
+    nix_argon2_cffi_bindings,
+    nix_aiohttp,
+    nix_yarl,
+    nix_pysocks,
+    nix_wsproto,
+    nix_trio_websocket,
+    nix_requests,
+    nix_certifi,
+    nix_async_generator,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='High-level Python Web framework that encourages rapid development and clean, pragmatic design',

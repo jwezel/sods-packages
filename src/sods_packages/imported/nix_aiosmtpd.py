@@ -8,6 +8,9 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_attrs import nix_attrs
 from sods_packages.imported.nix_atpublic import nix_atpublic
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_aiosmtpd = package(
   name='aiosmtpd',
@@ -26,6 +29,9 @@ nix_aiosmtpd = package(
     nix_attrs,
     nix_atpublic,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Asyncio based SMTP server',

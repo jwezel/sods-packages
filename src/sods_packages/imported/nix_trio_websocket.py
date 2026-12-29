@@ -10,6 +10,22 @@ from sods_packages.imported.nix_pytest_trio import nix_pytest_trio
 from sods_packages.imported.nix_trustme import nix_trustme
 from sods_packages.imported.nix_wsproto import nix_wsproto
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_trio_websocket = package(
   name='trio-websocket',
@@ -30,6 +46,22 @@ nix_trio_websocket = package(
     nix_trustme,
     nix_wsproto,
     nix_python3,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_idna,
+    nix_h11,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_outcome,
+    nix_installer,
+    nix_sniffio,
+    nix_cffi,
+    nix_pytest,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='WebSocket client and server implementation for Python Trio',

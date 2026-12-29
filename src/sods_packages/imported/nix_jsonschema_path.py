@@ -10,6 +10,24 @@ from sods_packages.imported.nix_pathable import nix_pathable
 from sods_packages.imported.nix_responses import nix_responses
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_poetry_core import nix_poetry_core
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_types_toml import nix_types_toml
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_types_pyyaml import nix_types_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_jsonschema_path = package(
   name='jsonschema-path',
@@ -30,6 +48,24 @@ nix_jsonschema_path = package(
     nix_responses,
     nix_python3,
     nix_poetry_core,
+    nix_packaging,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_types_toml,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_types_pyyaml,
+    nix_installer,
+    nix_urllib3,
+    nix_requests,
+    nix_pytest,
+    nix_rpds_py,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='JSONSchema Spec with object-oriented paths',

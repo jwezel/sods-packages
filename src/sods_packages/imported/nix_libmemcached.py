@@ -9,6 +9,8 @@ from sods_packages.imported.nix_cyrus_sasl import nix_cyrus_sasl
 from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_memcached import nix_memcached
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libmemcached = package(
   name='libmemcached',
@@ -27,6 +29,8 @@ nix_libmemcached = package(
     flex,
     bison,
     nix_memcached,
+    nix_gnum4,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Open source C/C++ client library and tools for the memcached server',

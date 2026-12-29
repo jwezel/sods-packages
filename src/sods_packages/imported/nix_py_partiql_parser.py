@@ -7,6 +7,19 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_sure import nix_sure
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_mock import nix_mock
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_py_partiql_parser = package(
   name='py-partiql-parser',
@@ -24,6 +37,19 @@ nix_py_partiql_parser = package(
     nix_sure,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_six,
+    nix_pygments,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_mock,
+    nix_tomlkit,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Tokenizer/parser/executor for the PartiQL-language',

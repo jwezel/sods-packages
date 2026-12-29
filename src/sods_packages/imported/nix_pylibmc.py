@@ -8,6 +8,9 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_libmemcached import nix_libmemcached
 from sods_packages.imported.nix_cyrus_sasl import nix_cyrus_sasl
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_pylibmc = package(
   name='pylibmc',
@@ -26,6 +29,9 @@ nix_pylibmc = package(
     nix_libmemcached,
     nix_cyrus_sasl,
     nix_python3,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Quick and small memcached client for Python',

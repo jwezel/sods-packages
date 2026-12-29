@@ -16,6 +16,29 @@ from sods_packages.imported.nix_pygobject import nix_pygobject
 from sods_packages.imported.nix_wcwidth import nix_wcwidth
 from sods_packages.imported.nix_twisted import nix_twisted
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_incremental import nix_incremental
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_automat import nix_automat
+from sods_packages.imported.nix_hyperlink import nix_hyperlink
+from sods_packages.imported.nix_pycairo import nix_pycairo
+from sods_packages.imported.nix_constantly import nix_constantly
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_zope_interface import nix_zope_interface
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_urwid = package(
   name='urwid',
@@ -42,6 +65,29 @@ nix_urwid = package(
     nix_wcwidth,
     nix_twisted,
     nix_python3,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_gobject_introspection_wrapped,
+    nix_idna,
+    nix_vcs_versioning,
+    nix_pygments,
+    nix_pluggy,
+    nix_gettext,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_outcome,
+    nix_installer,
+    nix_incremental,
+    nix_sniffio,
+    nix_automat,
+    nix_hyperlink,
+    nix_pycairo,
+    nix_constantly,
+    nix_glib,
+    nix_pytest,
+    nix_zope_interface,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Full-featured console (xterm et al.) user interface library',
