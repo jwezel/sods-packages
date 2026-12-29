@@ -18,6 +18,37 @@ from sods_packages.imported.nix_uvicorn import nix_uvicorn
 from sods_packages.imported.nix_psutil import nix_psutil
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_tempora import nix_tempora
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_docker import nix_docker
+from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
+from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_more_itertools import nix_more_itertools
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_sse_starlette = package(
   name='sse-starlette',
@@ -46,6 +77,37 @@ nix_sse_starlette = package(
     nix_psutil,
     nix_pytest_asyncio,
     nix_python3,
+    nix_packaging,
+    nix_six,
+    nix_idna,
+    nix_h11,
+    nix_wrapt,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_tempora,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_python_dateutil,
+    nix_annotated_doc,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_click,
+    nix_docker,
+    nix_jaraco_functools,
+    nix_python_dotenv,
+    nix_installer,
+    nix_urllib3,
+    nix_sniffio,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_more_itertools,
+    nix_pydantic,
+    nix_requests,
+    nix_pytest,
+    nix_certifi,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Server Sent Events for Starlette and FastAPI',

@@ -17,6 +17,25 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_curl_cffi import nix_curl_cffi
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jeepney import nix_jeepney
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_yt_dlp = package(
   name='yt-dlp',
@@ -44,6 +63,25 @@ nix_yt_dlp = package(
     nix_certifi,
     nix_curl_cffi,
     nix_hatchling,
+    nix_packaging,
+    nix_rich,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_nss_cacert,
+    nix_editables,
+    nix_wheel,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_jeepney,
+    nix_cffi,
+    nix_tomlkit,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Feature-rich command-line audio/video downloader',

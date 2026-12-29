@@ -4,6 +4,67 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_pytest_mock import nix_pytest_mock
+from sods_packages.imported.nix_msgspec import nix_msgspec
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_pytest_rerunfailures import nix_pytest_rerunfailures
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_email_validator import nix_email_validator
+from sods_packages.imported.nix_httpx_sse import nix_httpx_sse
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_hypothesis import nix_hypothesis
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_pytest_xdist import nix_pytest_xdist
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_trio import nix_trio
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_pytest_timeout import nix_pytest_timeout
+from sods_packages.imported.nix_time_machine import nix_time_machine
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_sqlalchemy import nix_sqlalchemy
+from sods_packages.imported.nix_aiosqlite import nix_aiosqlite
+from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_multipart import nix_multipart
+from sods_packages.imported.nix_faker import nix_faker
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_pytest_lazy_fixtures import nix_pytest_lazy_fixtures
+from sods_packages.imported.nix_litestar_htmx import nix_litestar_htmx
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_rich_click import nix_rich_click
+from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_polyfactory import nix_polyfactory
+from sods_packages.imported.nix_pymongo import nix_pymongo
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_litestar = package(
   name='litestar',
@@ -17,6 +78,69 @@ nix_litestar = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_pytest_mock,
+    nix_msgspec,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_anyio,
+    nix_pytest_rerunfailures,
+    nix_greenlet,
+    nix_idna,
+    nix_h11,
+    nix_email_validator,
+    nix_httpx_sse,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_hypothesis,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_pytest_xdist,
+    nix_python_dateutil,
+    nix_multidict,
+    nix_nss_cacert,
+    nix_editables,
+    nix_wheel,
+    nix_trio,
+    nix_iniconfig,
+    nix_attrs,
+    nix_pytest_timeout,
+    nix_time_machine,
+    nix_click,
+    nix_mdurl,
+    nix_pyyaml,
+    nix_sqlalchemy,
+    nix_aiosqlite,
+    nix_outcome,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_httpx,
+    nix_multipart,
+    nix_faker,
+    nix_sniffio,
+    nix_pytest_lazy_fixtures,
+    nix_litestar_htmx,
+    nix_dnspython,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_pydantic,
+    nix_tzdata,
+    nix_rich_click,
+    nix_pytest_asyncio,
+    nix_tomlkit,
+    nix_python3,
+    nix_pytest,
+    nix_polyfactory,
+    nix_pymongo,
+    nix_certifi,
+    nix_hatchling,
+    nix_pydantic_core,
+  ),
   impure_host_toolchain=True,
   synopsis='Production-ready, Light, Flexible and Extensible ASGI API framework',
   home_page='https://litestar.dev/',

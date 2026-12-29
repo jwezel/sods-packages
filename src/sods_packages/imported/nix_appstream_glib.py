@@ -20,6 +20,58 @@ from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
 
 nix_appstream_glib = package(
   name='appstream-glib',
@@ -50,6 +102,58 @@ nix_appstream_glib = package(
     nix_gtk_doc,
     nix_gdk_pixbuf,
     nix_docbook_xsl_nons,
+    nix_wayland,
+    nix_krb5,
+    nix_libxdamage,
+    nix_expat,
+    nix_libice,
+    nix_libsm,
+    nix_publicsuffix_list,
+    nix_pango,
+    nix_attr,
+    nix_brotli,
+    nix_libxrandr,
+    nix_cups,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_libx11,
+    nix_lerc,
+    nix_libglvnd,
+    nix_libxcursor,
+    nix_dbus,
+    nix_libssh2,
+    nix_at_spi2_core,
+    nix_gmp_with_cxx,
+    nix_libpsl,
+    nix_libxcomposite,
+    nix_graphite2,
+    nix_libxau,
+    nix_nghttp2,
+    nix_libxrender,
+    nix_fribidi,
+    nix_ngtcp2,
+    nix_libtiff,
+    nix_openssl,
+    nix_gsettings_desktop_schemas,
+    nix_xorgproto,
+    nix_pixman,
+    nix_meson,
+    nix_libxi,
+    nix_libxfixes,
+    nix_cairo,
+    nix_python3,
+    nix_nghttp3,
+    nix_libdeflate,
+    nix_wayland_protocols,
+    nix_libpng_apng,
+    nix_acl,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
+    nix_libxinerama,
   ),
   impure_host_toolchain=True,
   synopsis='Objects and helper methods to read and write AppStream metadata',

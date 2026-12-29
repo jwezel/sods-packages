@@ -22,6 +22,56 @@ from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_websockets import nix_websockets
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_msgspec import nix_msgspec
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_invoke import nix_invoke
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_email_validator import nix_email_validator
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_hypothesis import nix_hypothesis
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_paramiko import nix_paramiko
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_trio import nix_trio
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_bcrypt import nix_bcrypt
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_starlette import nix_starlette
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_sqlalchemy import nix_sqlalchemy
+from sods_packages.imported.nix_aiosqlite import nix_aiosqlite
+from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_multipart import nix_multipart
+from sods_packages.imported.nix_faker import nix_faker
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_litestar_htmx import nix_litestar_htmx
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_pynacl import nix_pynacl
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_rich_click import nix_rich_click
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_polyfactory import nix_polyfactory
+from sods_packages.imported.nix_pymongo import nix_pymongo
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_curl_cffi = package(
   name='curl-cffi',
@@ -54,6 +104,56 @@ nix_curl_cffi = package(
     nix_websockets,
     nix_python3,
     nix_certifi,
+    nix_msgspec,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_six,
+    nix_anyio,
+    nix_invoke,
+    nix_greenlet,
+    nix_idna,
+    nix_h11,
+    nix_email_validator,
+    nix_typing_extensions,
+    nix_hypothesis,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_python_dateutil,
+    nix_paramiko,
+    nix_multidict,
+    nix_annotated_doc,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_trio,
+    nix_iniconfig,
+    nix_bcrypt,
+    nix_attrs,
+    nix_starlette,
+    nix_click,
+    nix_mdurl,
+    nix_pyyaml,
+    nix_sqlalchemy,
+    nix_aiosqlite,
+    nix_outcome,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_multipart,
+    nix_faker,
+    nix_sniffio,
+    nix_litestar_htmx,
+    nix_dnspython,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_pydantic,
+    nix_pynacl,
+    nix_tzdata,
+    nix_rich_click,
+    nix_pytest,
+    nix_polyfactory,
+    nix_pymongo,
+    nix_pycparser,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Python binding for curl-impersonate via cffi',

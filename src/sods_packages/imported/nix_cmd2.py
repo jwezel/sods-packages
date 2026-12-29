@@ -12,6 +12,18 @@ from sods_packages.imported.nix_pyperclip import nix_pyperclip
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_cmd2 = package(
   name='cmd2',
@@ -34,6 +46,18 @@ nix_cmd2 = package(
     nix_setuptools_scm,
     nix_prompt_toolkit,
     nix_python3,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_wheel,
+    nix_iniconfig,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_wcwidth,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis="Enhancements for standard library's cmd module",

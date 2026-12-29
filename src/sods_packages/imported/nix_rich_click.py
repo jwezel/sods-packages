@@ -9,6 +9,13 @@ from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_click_8_5_1 import nix_click_8_5_1
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
 
 nix_rich_click = package(
   name='rich-click',
@@ -28,6 +35,13 @@ nix_rich_click = package(
     nix_setuptools,
     nix_click_8_5_1,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_wheel,
+    nix_click,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
   ),
   impure_host_toolchain=True,
   synopsis='Module to format click help output nicely with rich',

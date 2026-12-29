@@ -10,6 +10,9 @@ from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
 from sods_packages.imported.nix_libdrm import nix_libdrm
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_egl_wayland = package(
   name='egl-wayland',
@@ -30,6 +33,9 @@ nix_egl_wayland = package(
     nix_libdrm,
     nix_libglvnd,
     nix_wayland_protocols,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='EGLStream-based Wayland external platform',

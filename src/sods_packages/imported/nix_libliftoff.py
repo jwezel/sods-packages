@@ -5,6 +5,9 @@ from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libliftoff = package(
   name='libliftoff',
@@ -19,6 +22,9 @@ nix_libliftoff = package(
   build_system=meson_build_system,
   inputs=(
     nix_libdrm,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Lightweight KMS plane library',

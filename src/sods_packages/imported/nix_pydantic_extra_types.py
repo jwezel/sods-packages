@@ -17,6 +17,23 @@ from sods_packages.imported.nix_cron_converter import nix_cron_converter
 from sods_packages.imported.nix_pymongo import nix_pymongo
 from sods_packages.imported.nix_pycountry import nix_pycountry
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_pydantic_extra_types = package(
   name='pydantic-extra-types',
@@ -44,6 +61,23 @@ nix_pydantic_extra_types = package(
     nix_pymongo,
     nix_pycountry,
     nix_hatchling,
+    nix_packaging,
+    nix_six,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_dnspython,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_tomlkit,
+    nix_pytest,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Extra Pydantic types',

@@ -8,6 +8,9 @@ from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_unzip import nix_unzip
 from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_curl_impersonate = package(
   name='curl-impersonate',
@@ -26,6 +29,9 @@ nix_curl_impersonate = package(
     nix_autoconf,
     nix_unzip,
     nix_automake,
+    nix_gnum4,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Special build of curl that can impersonate Chrome, Edge, Safari and Firefox',

@@ -9,6 +9,11 @@ from sods_packages.imported.nix_protobuf_36_2 import nix_protobuf_36_2
 from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
 from sods_packages.imported.nix_libevdev import nix_libevdev
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libei = package(
   name='libei',
@@ -27,6 +32,11 @@ nix_libei = package(
     nix_libxkbcommon,
     nix_systemd_minimal_libs,
     nix_libevdev,
+    nix_protobuf,
+    nix_abseil_cpp,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Library for Emulated Input',

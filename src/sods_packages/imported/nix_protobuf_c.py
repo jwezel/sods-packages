@@ -6,6 +6,12 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_protobuf import nix_protobuf
 from sods.pkgs import zlib
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_protobuf_c = package(
   name='protobuf-c',
@@ -23,6 +29,12 @@ nix_protobuf_c = package(
   inputs=(
     nix_protobuf,
     zlib,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_abseil_cpp,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis="C bindings for Google's Protocol Buffers",

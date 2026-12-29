@@ -8,6 +8,7 @@ from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_
 from sods_packages.imported.nix_scdoc import nix_scdoc
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_seatd = package(
   name='seatd',
@@ -26,6 +27,7 @@ nix_seatd = package(
     nix_scdoc,
     nix_meson,
     nix_ninja,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Minimal seat management daemon, and a universal seat management library',

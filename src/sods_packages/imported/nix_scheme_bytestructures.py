@@ -5,6 +5,15 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_guile import nix_guile
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libunistring import nix_libunistring
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_boehm_gc import nix_boehm_gc
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_scheme_bytestructures = package(
   name='scheme-bytestructures',
@@ -19,6 +28,15 @@ nix_scheme_bytestructures = package(
   build_system=gnu_build_system,
   inputs=(
     nix_guile,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_libunistring,
+    nix_gmp_with_cxx,
+    nix_autoconf,
+    nix_boehm_gc,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Structured access to bytevector contents',

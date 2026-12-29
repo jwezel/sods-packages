@@ -4,6 +4,31 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_watchfiles import nix_watchfiles
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_httptools import nix_httptools
+from sods_packages.imported.nix_pdm_backend import nix_pdm_backend
+from sods_packages.imported.nix_uvloop import nix_uvloop
+from sods_packages.imported.nix_typer import nix_typer
+from sods_packages.imported.nix_uvicorn import nix_uvicorn
+from sods_packages.imported.nix_rich_toolkit import nix_rich_toolkit
+from sods_packages.imported.nix_websockets import nix_websockets
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_shellingham import nix_shellingham
 
 nix_fastapi_cli = package(
   name='fastapi-cli',
@@ -17,6 +42,33 @@ nix_fastapi_cli = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_rich,
+    nix_anyio,
+    nix_idna,
+    nix_h11,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_annotated_doc,
+    nix_wheel,
+    nix_watchfiles,
+    nix_click,
+    nix_mdurl,
+    nix_pyyaml,
+    nix_python_dotenv,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_httptools,
+    nix_pdm_backend,
+    nix_uvloop,
+    nix_typer,
+    nix_uvicorn,
+    nix_rich_toolkit,
+    nix_websockets,
+    nix_python3,
+    nix_shellingham,
+  ),
   impure_host_toolchain=True,
   synopsis='Run and manage FastAPI apps from the command line with FastAPI CLI',
   home_page='https://github.com/fastapi/fastapi-cli',

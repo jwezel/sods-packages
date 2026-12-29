@@ -17,6 +17,11 @@ from sods_packages.imported.nix_scdoc import nix_scdoc
 from sods_packages.imported.nix_pixman import nix_pixman
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_libinput import nix_libinput
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_scenefx = package(
   name='scenefx',
@@ -43,6 +48,11 @@ nix_scenefx = package(
     nix_pixman,
     nix_wayland_protocols,
     nix_mesa_libgbm,
+    nix_libinput,
+    nix_systemd_minimal_libs,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Drop-in replacement for the wlroots scene API that allows wayland compositors to render surfaces with eye-candy effects',

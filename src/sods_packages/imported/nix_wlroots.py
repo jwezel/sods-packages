@@ -26,6 +26,15 @@ from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_libxcb_errors import nix_libxcb_errors
 from sods_packages.imported.nix_hwdata import nix_hwdata
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_wlroots = package(
   name='wlroots',
@@ -62,6 +71,15 @@ nix_wlroots = package(
     nix_libxcb_errors,
     nix_hwdata,
     nix_mesa_libgbm,
+    nix_libdrm,
+    nix_spirv_tools,
+    nix_libxcb,
+    nix_systemd_minimal_libs,
+    nix_xorgproto,
+    nix_meson,
+    nix_spirv_headers,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Modular Wayland compositor library',

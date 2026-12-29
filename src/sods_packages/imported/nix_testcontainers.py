@@ -11,6 +11,19 @@ from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
 from sods_packages.imported.nix_urllib3 import nix_urllib3
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_testcontainers = package(
   name='testcontainers',
@@ -32,6 +45,19 @@ nix_testcontainers = package(
     nix_urllib3,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_pluggy,
+    nix_nss_cacert,
+    nix_editables,
+    nix_wheel,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_requests,
+    nix_tomlkit,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Allows using docker containers for functional and integration testing',

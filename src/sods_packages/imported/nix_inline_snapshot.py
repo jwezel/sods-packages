@@ -43,6 +43,7 @@ from sods_packages.imported.nix_pytest_freezer import nix_pytest_freezer
 from sods_packages.imported.nix_freezegun import nix_freezegun
 from sods_packages.imported.nix_dirty_equals import nix_dirty_equals
 from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
+from sods_packages.imported.nix_pytokens import nix_pytokens
 
 nix_inline_snapshot = package(
   name='inline-snapshot',
@@ -96,6 +97,7 @@ nix_inline_snapshot = package(
     nix_freezegun,
     nix_dirty_equals,
     nix_pydantic_core,
+    nix_pytokens,
   ),
   impure_host_toolchain=True,
   synopsis='Create and update inline snapshots in Python tests',

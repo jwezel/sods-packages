@@ -25150,12 +25150,33 @@ from sods_packages.imported.nix_scantpaper import nix_scantpaper
 from sods_packages.imported.nix_scap_security_guide import nix_scap_security_guide
 from sods_packages.imported.nix_scapy import nix_scapy
 from sods_packages.imported.nix_scarab import nix_scarab
+from sods_packages.imported.nix_scarlett2 import nix_scarlett2
 from sods_packages.imported.nix_scas import nix_scas
+from sods_packages.imported.nix_scc import nix_scc
+from sods_packages.imported.nix_sccache import nix_sccache
+from sods_packages.imported.nix_sccmhunter import nix_sccmhunter
+from sods_packages.imported.nix_scd2html import nix_scd2html
+from sods_packages.imported.nix_scdl import nix_scdl
 from sods_packages.imported.nix_scdoc import nix_scdoc
+from sods_packages.imported.nix_scenebuilder import nix_scenebuilder
 from sods_packages.imported.nix_scenefx import nix_scenefx
+from sods_packages.imported.nix_scenic_view import nix_scenic_view
+from sods_packages.imported.nix_scfbuild import nix_scfbuild
 from sods_packages.imported.nix_scfg import nix_scfg
+from sods_packages.imported.nix_schedctl import nix_schedctl
+from sods_packages.imported.nix_schedtool import nix_schedtool
+from sods_packages.imported.nix_scheherazade import nix_scheherazade
+from sods_packages.imported.nix_scheherazade_new import nix_scheherazade_new
 from sods_packages.imported.nix_schema import nix_schema
+from sods_packages.imported.nix_schema2ldif import nix_schema2ldif
+from sods_packages.imported.nix_schemacrawler import nix_schemacrawler
+from sods_packages.imported.nix_schemamap import nix_schemamap
+from sods_packages.imported.nix_schemaspy import nix_schemaspy
+from sods_packages.imported.nix_schemat import nix_schemat
 from sods_packages.imported.nix_scheme_bytestructures import nix_scheme_bytestructures
+from sods_packages.imported.nix_scheme_manpages import nix_scheme_manpages
+from sods_packages.imported.nix_scheme48 import nix_scheme48
+from sods_packages.imported.nix_schemes import nix_schemes
 from sods_packages.imported.nix_schroedinger import nix_schroedinger
 from sods_packages.imported.nix_schwifty import nix_schwifty
 from sods_packages.imported.nix_scientific import nix_scientific
@@ -51743,12 +51764,33 @@ PACKAGES: Map[str, Package] = Map([
   ('scap-security-guide', nix_scap_security_guide),
   ('scapy', nix_scapy),
   ('scarab', nix_scarab),
+  ('scarlett2', nix_scarlett2),
   ('scas', nix_scas),
+  ('scc', nix_scc),
+  ('sccache', nix_sccache),
+  ('sccmhunter', nix_sccmhunter),
+  ('scd2html', nix_scd2html),
+  ('scdl', nix_scdl),
   ('scdoc', nix_scdoc),
+  ('scenebuilder', nix_scenebuilder),
   ('scenefx', nix_scenefx),
+  ('scenic-view', nix_scenic_view),
+  ('scfbuild', nix_scfbuild),
   ('scfg', nix_scfg),
+  ('schedctl', nix_schedctl),
+  ('schedtool', nix_schedtool),
+  ('scheherazade', nix_scheherazade),
+  ('scheherazade-new', nix_scheherazade_new),
   ('schema', nix_schema),
+  ('schema2ldif', nix_schema2ldif),
+  ('schemacrawler', nix_schemacrawler),
+  ('schemamap', nix_schemamap),
+  ('schemaspy', nix_schemaspy),
+  ('schemat', nix_schemat),
   ('scheme-bytestructures', nix_scheme_bytestructures),
+  ('scheme-manpages', nix_scheme_manpages),
+  ('scheme48', nix_scheme48),
+  ('schemes', nix_schemes),
   ('schroedinger', nix_schroedinger),
   ('schwifty', nix_schwifty),
   ('scientific', nix_scientific),

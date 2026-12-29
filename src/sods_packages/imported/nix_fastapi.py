@@ -37,6 +37,63 @@ from sods_packages.imported.nix_websockets import nix_websockets
 from sods_packages.imported.nix_dirty_equals import nix_dirty_equals
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_baize import nix_baize
+from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_truststore import nix_truststore
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_bcrypt import nix_bcrypt
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_blinker import nix_blinker
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_outcome import nix_outcome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_httpcore2 import nix_httpcore2
+from sods_packages.imported.nix_typer import nix_typer
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_trustme import nix_trustme
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_rich_toolkit import nix_rich_toolkit
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_argon2_cffi_bindings import nix_argon2_cffi_bindings
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_argon2_cffi import nix_argon2_cffi
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_fastapi = package(
   name='fastapi',
@@ -84,6 +141,63 @@ nix_fastapi = package(
     nix_dirty_equals,
     nix_python3,
     nix_itsdangerous,
+    nix_frozenlist,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_rich,
+    nix_idna,
+    nix_h11,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_multidict,
+    nix_baize,
+    nix_werkzeug,
+    nix_nss_cacert,
+    nix_truststore,
+    nix_wheel,
+    nix_iniconfig,
+    nix_bcrypt,
+    nix_attrs,
+    nix_brotli,
+    nix_propcache,
+    nix_blinker,
+    nix_click,
+    nix_pycares,
+    nix_mdurl,
+    nix_markupsafe,
+    nix_outcome,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_asttokens,
+    nix_aiosignal,
+    nix_httpcore2,
+    nix_typer,
+    nix_executing,
+    nix_urllib3,
+    nix_sniffio,
+    nix_dnspython,
+    nix_annotated_types,
+    nix_aiohappyeyeballs,
+    nix_pytz,
+    nix_trustme,
+    nix_cffi,
+    nix_rich_toolkit,
+    nix_aiodns,
+    nix_argon2_cffi_bindings,
+    nix_aiohttp,
+    nix_yarl,
+    nix_pyopenssl,
+    nix_requests,
+    nix_argon2_cffi,
+    nix_pytest,
+    nix_shellingham,
+    nix_certifi,
+    nix_pycparser,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Web framework for building APIs',

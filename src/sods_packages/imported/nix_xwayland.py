@@ -42,6 +42,13 @@ from sods_packages.imported.nix_libxkbfile import nix_libxkbfile
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_font_util import nix_font_util
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_eglexternalplatform import nix_eglexternalplatform
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_xwayland = package(
   name='xwayland',
@@ -92,6 +99,13 @@ nix_xwayland = package(
     nix_wayland_protocols,
     nix_font_util,
     nix_mesa_libgbm,
+    nix_krb5,
+    nix_eglexternalplatform,
+    nix_libice,
+    nix_libsm,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='X server for interfacing X11 apps with the Wayland protocol',

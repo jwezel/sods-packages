@@ -16,6 +16,28 @@ from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pymongo import nix_pymongo
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_polyfactory = package(
   name='polyfactory',
@@ -42,6 +64,28 @@ nix_polyfactory = package(
     nix_python3,
     nix_pymongo,
     nix_hatchling,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_six,
+    nix_greenlet,
+    nix_idna,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_dnspython,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_tzdata,
+    nix_tomlkit,
+    nix_pytest,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Simple and powerful factories for mock data generation',

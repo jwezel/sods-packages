@@ -61,6 +61,7 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pytest import nix_pytest
 from sods_packages.imported.nix_pycparser import nix_pycparser
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_pytokens import nix_pytokens
 
 nix_black = package(
   name='black',
@@ -132,6 +133,7 @@ nix_black = package(
     nix_pytest,
     nix_pycparser,
     nix_hatchling,
+    nix_pytokens,
   ),
   impure_host_toolchain=True,
   synopsis='Uncompromising Python code formatter',

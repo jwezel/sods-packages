@@ -16,6 +16,25 @@ from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
 from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_ldap3 import nix_ldap3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_blinker import nix_blinker
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_pycryptodome import nix_pycryptodome
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
 
 nix_impacket = package(
   name='impacket',
@@ -41,6 +60,25 @@ nix_impacket = package(
     nix_pyopenssl,
     nix_python3,
     nix_ldap3,
+    nix_packaging,
+    nix_typing_extensions,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_werkzeug,
+    nix_wheel,
+    nix_iniconfig,
+    nix_blinker,
+    nix_click,
+    nix_markupsafe,
+    nix_pycryptodome,
+    nix_installer,
+    nix_jinja2,
+    nix_dnspython,
+    nix_cffi,
+    nix_pytest,
+    nix_pycparser,
+    nix_itsdangerous,
   ),
   impure_host_toolchain=True,
   synopsis='Network protocols Constructors and Dissectors',
