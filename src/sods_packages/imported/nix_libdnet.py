@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_check import nix_check
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_libdnet = package(
   name='libdnet',
@@ -26,6 +27,7 @@ nix_libdnet = package(
     nix_autoconf,
     nix_automake,
     nix_check,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Provides a simplified, portable interface to several low-level networking routines',

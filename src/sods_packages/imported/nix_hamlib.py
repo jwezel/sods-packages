@@ -14,6 +14,10 @@ from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_gd import nix_gd
 from sods_packages.imported.nix_tcl import nix_tcl
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_hamlib = package(
   name='hamlib',
@@ -37,6 +41,10 @@ nix_hamlib = package(
     nix_gd,
     nix_tcl,
     nix_libxml2_2_15_4,
+    nix_python3,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='Runtime library to control radio transceivers and receivers',

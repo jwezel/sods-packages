@@ -6,6 +6,11 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gcc import nix_gcc
 from sods_packages.imported.nix_libpcap import nix_libpcap
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_libdaq = package(
   name='libdaq',
@@ -23,6 +28,11 @@ nix_libdaq = package(
   inputs=(
     nix_gcc,
     nix_libpcap,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Data AcQuisition library (libDAQ), for snort packet I/O',

@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_simpledbus = package(
   name='simpledbus',
@@ -21,6 +22,7 @@ nix_simpledbus = package(
   source_root='simpledbus',
   inputs=(
     nix_dbus,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C++ wrapper for libdbus-1',

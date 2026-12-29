@@ -26389,8 +26389,30 @@ from sods_packages.imported.nix_snobol4 import nix_snobol4
 from sods_packages.imported.nix_snoop import nix_snoop
 from sods_packages.imported.nix_snooze import nix_snooze
 from sods_packages.imported.nix_snore import nix_snore
+from sods_packages.imported.nix_snort import nix_snort
+from sods_packages.imported.nix_snouty import nix_snouty
+from sods_packages.imported.nix_snow import nix_snow
 from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
+from sods_packages.imported.nix_snowcat import nix_snowcat
+from sods_packages.imported.nix_snowcrash import nix_snowcrash
+from sods_packages.imported.nix_snowemu import nix_snowemu
 from sods_packages.imported.nix_snowflake import nix_snowflake
+from sods_packages.imported.nix_snowflake_cli import nix_snowflake_cli
+from sods_packages.imported.nix_snowmachine import nix_snowmachine
+from sods_packages.imported.nix_snowsql import nix_snowsql
+from sods_packages.imported.nix_snpeff import nix_snpeff
+from sods_packages.imported.nix_snpguest import nix_snpguest
+from sods_packages.imported.nix_snphost import nix_snphost
+from sods_packages.imported.nix_snscrape import nix_snscrape
+from sods_packages.imported.nix_snx_rs import nix_snx_rs
+from sods_packages.imported.nix_snyk import nix_snyk
+from sods_packages.imported.nix_snzip import nix_snzip
+from sods_packages.imported.nix_so import nix_so
+from sods_packages.imported.nix_soapui import nix_soapui
+from sods_packages.imported.nix_soapyairspy import nix_soapyairspy
+from sods_packages.imported.nix_soapyaudio import nix_soapyaudio
+from sods_packages.imported.nix_soapybladerf import nix_soapybladerf
+from sods_packages.imported.nix_soapyhackrf import nix_soapyhackrf
 from sods_packages.imported.nix_soapysdr import nix_soapysdr
 from sods_packages.imported.nix_socat import nix_socat
 from sods_packages.imported.nix_soci import nix_soci
@@ -54022,8 +54044,30 @@ PACKAGES: Map[str, Package] = Map([
   ('snoop', nix_snoop),
   ('snooze', nix_snooze),
   ('snore', nix_snore),
+  ('snort', nix_snort),
+  ('snouty', nix_snouty),
+  ('snow', nix_snow),
   ('snowballstemmer', nix_snowballstemmer),
+  ('snowcat', nix_snowcat),
+  ('snowcrash', nix_snowcrash),
+  ('snowemu', nix_snowemu),
   ('snowflake', nix_snowflake),
+  ('snowflake-cli', nix_snowflake_cli),
+  ('snowmachine', nix_snowmachine),
+  ('snowsql', nix_snowsql),
+  ('snpeff', nix_snpeff),
+  ('snpguest', nix_snpguest),
+  ('snphost', nix_snphost),
+  ('snscrape', nix_snscrape),
+  ('snx-rs', nix_snx_rs),
+  ('snyk', nix_snyk),
+  ('snzip', nix_snzip),
+  ('so', nix_so),
+  ('soapui', nix_soapui),
+  ('soapyairspy', nix_soapyairspy),
+  ('soapyaudio', nix_soapyaudio),
+  ('soapybladerf', nix_soapybladerf),
+  ('soapyhackrf', nix_soapyhackrf),
   ('soapysdr', nix_soapysdr),
   ('socat', nix_socat),
   ('soci', nix_soci),

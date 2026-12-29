@@ -12,6 +12,12 @@ from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_
 from sods_packages.imported.nix_gpgme import nix_gpgme
 from sods_packages.imported.nix_btrfs_progs import nix_btrfs_progs
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libassuan import nix_libassuan
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_pth import nix_pth
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_podman = package(
   name='podman',
@@ -35,6 +41,12 @@ nix_podman = package(
     nix_gpgme,
     nix_btrfs_progs,
     nix_python3,
+    nix_libassuan,
+    nix_gettext,
+    nix_pth,
+    nix_glib,
+    nix_libgpg_error,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Program for managing pods, containers and container images',
