@@ -19,6 +19,41 @@ from sods_packages.imported.nix_twine import nix_twine
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_distro import nix_distro
+from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_jaraco_classes import nix_jaraco_classes
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_secretstorage import nix_secretstorage
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_rfc3986 import nix_rfc3986
+from sods_packages.imported.nix_jeepney import nix_jeepney
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_keyring import nix_keyring
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_nh3 import nix_nh3
+from sods_packages.imported.nix_more_itertools import nix_more_itertools
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_requests_toolbelt import nix_requests_toolbelt
+from sods_packages.imported.nix_id import nix_id
+from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_readme_renderer import nix_readme_renderer
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_google_genai = package(
   name='google-genai',
@@ -48,6 +83,41 @@ nix_google_genai = package(
     nix_requests,
     nix_python3,
     nix_distro,
+    nix_jaraco_context,
+    nix_pyasn1,
+    nix_rich,
+    nix_six,
+    nix_jaraco_classes,
+    nix_idna,
+    nix_h11,
+    nix_charset_normalizer,
+    nix_cryptography,
+    nix_pygments,
+    nix_httpcore,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_jaraco_functools,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_secretstorage,
+    nix_urllib3,
+    nix_rfc3986,
+    nix_jeepney,
+    nix_typing_inspection,
+    nix_keyring,
+    nix_annotated_types,
+    nix_nh3,
+    nix_more_itertools,
+    nix_cffi,
+    nix_pyasn1_modules,
+    nix_requests_toolbelt,
+    nix_id,
+    nix_docutils,
+    nix_readme_renderer,
+    nix_certifi,
+    nix_pycparser,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Google Generative AI Python SDK',

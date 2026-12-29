@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_spirv_cross = package(
   name='spirv-cross',
@@ -19,6 +20,7 @@ nix_spirv_cross = package(
   build_system=cmake_build_system,
   inputs=(
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Tool designed for parsing and converting SPIR-V to other shader languages',

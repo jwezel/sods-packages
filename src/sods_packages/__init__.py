@@ -3728,6 +3728,7 @@ from sods_packages.imported.nix_Splat_Logging_21_0_0 import nix_Splat_Logging_21
 from sods_packages.imported.nix_Splat_Microsoft_Extensions_DependencyInjection import nix_Splat_Microsoft_Extensions_DependencyInjection
 from sods_packages.imported.nix_Splat_Microsoft_Extensions_DependencyInjection_14_6_37 import nix_Splat_Microsoft_Extensions_DependencyInjection_14_6_37
 from sods_packages.imported.nix_Splat_Serilog import nix_Splat_Serilog
+from sods_packages.imported.nix_SpoofDPI import nix_SpoofDPI
 from sods_packages.imported.nix_SpotifyAPI_Web import nix_SpotifyAPI_Web
 from sods_packages.imported.nix_SpotifyAPI_Web_7_2_1 import nix_SpotifyAPI_Web_7_2_1
 from sods_packages.imported.nix_SpotifyAPI_Web_7_4_2 import nix_SpotifyAPI_Web_7_4_2
@@ -6986,6 +6987,7 @@ from sods_packages.imported.nix_bypass_url_parser import nix_bypass_url_parser
 from sods_packages.imported.nix_byteable import nix_byteable
 from sods_packages.imported.nix_bytecode_viewer import nix_bytecode_viewer
 from sods_packages.imported.nix_byteorder import nix_byteorder
+from sods_packages.imported.nix_bytestring_lexing import nix_bytestring_lexing
 from sods_packages.imported.nix_bytestring_strict_builder import nix_bytestring_strict_builder
 from sods_packages.imported.nix_bytestring_to_vector import nix_bytestring_to_vector
 from sods_packages.imported.nix_bytestring_tree_builder import nix_bytestring_tree_builder
@@ -7067,6 +7069,7 @@ from sods_packages.imported.nix_caido_cli import nix_caido_cli
 from sods_packages.imported.nix_caido_desktop import nix_caido_desktop
 from sods_packages.imported.nix_caio import nix_caio
 from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_cairo_0_13_12_0 import nix_cairo_0_13_12_0
 from sods_packages.imported.nix_cairo2 import nix_cairo2
 from sods_packages.imported.nix_cairocffi import nix_cairocffi
 from sods_packages.imported.nix_cairomm import nix_cairomm
@@ -13575,6 +13578,7 @@ from sods_packages.imported.nix_gtk_session_lock import nix_gtk_session_lock
 from sods_packages.imported.nix_gtk_sharp import nix_gtk_sharp
 from sods_packages.imported.nix_gtk_theme_framework import nix_gtk_theme_framework
 from sods_packages.imported.nix_gtk_vnc import nix_gtk_vnc
+from sods_packages.imported.nix_gtk2hs_buildtools import nix_gtk2hs_buildtools
 from sods_packages.imported.nix_gtk4 import nix_gtk4
 from sods_packages.imported.nix_gtk4_layer_shell import nix_gtk4_layer_shell
 from sods_packages.imported.nix_gtkclipblock import nix_gtkclipblock
@@ -26883,15 +26887,31 @@ from sods_packages.imported.nix_spinshare import nix_spinshare
 from sods_packages.imported.nix_spip import nix_spip
 from sods_packages.imported.nix_spiped import nix_spiped
 from sods_packages.imported.nix_spire import nix_spire
+from sods_packages.imported.nix_spire_tpm_plugin import nix_spire_tpm_plugin
+from sods_packages.imported.nix_spirit import nix_spirit
 from sods_packages.imported.nix_spirv_cross import nix_spirv_cross
 from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
 from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
+from sods_packages.imported.nix_spit import nix_spit
+from sods_packages.imported.nix_spl import nix_spl
 from sods_packages.imported.nix_spla import nix_spla
+from sods_packages.imported.nix_splash import nix_splash
+from sods_packages.imported.nix_splash_cli import nix_splash_cli
+from sods_packages.imported.nix_splat import nix_splat
+from sods_packages.imported.nix_splayer_next import nix_splayer_next
+from sods_packages.imported.nix_spleen import nix_spleen
+from sods_packages.imported.nix_splint import nix_splint
 from sods_packages.imported.nix_split import nix_split
+from sods_packages.imported.nix_splitcode import nix_splitcode
 from sods_packages.imported.nix_splitmix import nix_splitmix
 from sods_packages.imported.nix_splittable_random import nix_splittable_random
 from sods_packages.imported.nix_splittable_random_0_16_0 import nix_splittable_random_0_16_0
 from sods_packages.imported.nix_splitter import nix_splitter
+from sods_packages.imported.nix_splix_svn import nix_splix_svn
+from sods_packages.imported.nix_sploitscan import nix_sploitscan
+from sods_packages.imported.nix_splot import nix_splot
+from sods_packages.imported.nix_spnavcfg import nix_spnavcfg
+from sods_packages.imported.nix_spoof_mac import nix_spoof_mac
 from sods_packages.imported.nix_spool import nix_spool
 from sods_packages.imported.nix_spooles import nix_spooles
 from sods_packages.imported.nix_spotifast import nix_spotifast
@@ -27000,6 +27020,7 @@ from sods_packages.imported.nix_strip_ansi_escape import nix_strip_ansi_escape
 from sods_packages.imported.nix_strip_nondeterminism import nix_strip_nondeterminism
 from sods_packages.imported.nix_striprtf import nix_striprtf
 from sods_packages.imported.nix_strongswan import nix_strongswan
+from sods_packages.imported.nix_strptime import nix_strptime
 from sods_packages.imported.nix_structuresynth import nix_structuresynth
 from sods_packages.imported.nix_strutcpp import nix_strutcpp
 from sods_packages.imported.nix_stuffbin import nix_stuffbin
@@ -27578,6 +27599,7 @@ from sods_packages.imported.nix_vcdimager import nix_vcdimager
 from sods_packages.imported.nix_vcg import nix_vcg
 from sods_packages.imported.nix_vcr import nix_vcr
 from sods_packages.imported.nix_vcrpy import nix_vcrpy
+from sods_packages.imported.nix_vcs_revision import nix_vcs_revision
 from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
 from sods_packages.imported.nix_vde2 import nix_vde2
 from sods_packages.imported.nix_vdf import nix_vdf
@@ -31771,6 +31793,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Splat.Microsoft.Extensions.DependencyInjection', nix_Splat_Microsoft_Extensions_DependencyInjection),
   ('Splat.Microsoft.Extensions.DependencyInjection-14.6.37', nix_Splat_Microsoft_Extensions_DependencyInjection_14_6_37),
   ('Splat.Serilog', nix_Splat_Serilog),
+  ('SpoofDPI', nix_SpoofDPI),
   ('SpotifyAPI.Web', nix_SpotifyAPI_Web),
   ('SpotifyAPI.Web-7.2.1', nix_SpotifyAPI_Web_7_2_1),
   ('SpotifyAPI.Web-7.4.2', nix_SpotifyAPI_Web_7_4_2),
@@ -35029,6 +35052,7 @@ PACKAGES: Map[str, Package] = Map([
   ('byteable', nix_byteable),
   ('bytecode-viewer', nix_bytecode_viewer),
   ('byteorder', nix_byteorder),
+  ('bytestring-lexing', nix_bytestring_lexing),
   ('bytestring-strict-builder', nix_bytestring_strict_builder),
   ('bytestring-to-vector', nix_bytestring_to_vector),
   ('bytestring-tree-builder', nix_bytestring_tree_builder),
@@ -35110,6 +35134,7 @@ PACKAGES: Map[str, Package] = Map([
   ('caido-desktop', nix_caido_desktop),
   ('caio', nix_caio),
   ('cairo', nix_cairo),
+  ('cairo-0.13.12.0', nix_cairo_0_13_12_0),
   ('cairo2', nix_cairo2),
   ('cairocffi', nix_cairocffi),
   ('cairomm', nix_cairomm),
@@ -41618,6 +41643,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gtk-sharp', nix_gtk_sharp),
   ('gtk-theme-framework', nix_gtk_theme_framework),
   ('gtk-vnc', nix_gtk_vnc),
+  ('gtk2hs-buildtools', nix_gtk2hs_buildtools),
   ('gtk4', nix_gtk4),
   ('gtk4-layer-shell', nix_gtk4_layer_shell),
   ('gtkclipblock', nix_gtkclipblock),
@@ -54926,15 +54952,31 @@ PACKAGES: Map[str, Package] = Map([
   ('spip', nix_spip),
   ('spiped', nix_spiped),
   ('spire', nix_spire),
+  ('spire-tpm-plugin', nix_spire_tpm_plugin),
+  ('spirit', nix_spirit),
   ('spirv-cross', nix_spirv_cross),
   ('spirv-headers', nix_spirv_headers),
   ('spirv-tools', nix_spirv_tools),
+  ('spit', nix_spit),
+  ('spl', nix_spl),
   ('spla', nix_spla),
+  ('splash', nix_splash),
+  ('splash-cli', nix_splash_cli),
+  ('splat', nix_splat),
+  ('splayer-next', nix_splayer_next),
+  ('spleen', nix_spleen),
+  ('splint', nix_splint),
   ('split', nix_split),
+  ('splitcode', nix_splitcode),
   ('splitmix', nix_splitmix),
   ('splittable_random', nix_splittable_random),
   ('splittable_random-0.16.0', nix_splittable_random_0_16_0),
   ('splitter', nix_splitter),
+  ('splix-svn', nix_splix_svn),
+  ('sploitscan', nix_sploitscan),
+  ('splot', nix_splot),
+  ('spnavcfg', nix_spnavcfg),
+  ('spoof-mac', nix_spoof_mac),
   ('spool', nix_spool),
   ('spooles', nix_spooles),
   ('spotifast', nix_spotifast),
@@ -55043,6 +55085,7 @@ PACKAGES: Map[str, Package] = Map([
   ('strip-nondeterminism', nix_strip_nondeterminism),
   ('striprtf', nix_striprtf),
   ('strongswan', nix_strongswan),
+  ('strptime', nix_strptime),
   ('structuresynth', nix_structuresynth),
   ('strutcpp', nix_strutcpp),
   ('stuffbin', nix_stuffbin),
@@ -55621,6 +55664,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vcg', nix_vcg),
   ('vcr', nix_vcr),
   ('vcrpy', nix_vcrpy),
+  ('vcs-revision', nix_vcs_revision),
   ('vcs-versioning', nix_vcs_versioning),
   ('vde2', nix_vde2),
   ('vdf', nix_vdf),
