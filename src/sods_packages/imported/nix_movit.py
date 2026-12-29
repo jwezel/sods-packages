@@ -11,6 +11,7 @@ from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_fftw_double import nix_fftw_double
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_movit = package(
   name='movit',
@@ -31,6 +32,7 @@ nix_movit = package(
     nix_fftw_double,
     nix_sdl2_compat,
     nix_eigen,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='High-performance, high-quality video filters for the GPU',

@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_libmysofa import nix_libmysofa
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libspatialaudio = package(
   name='libspatialaudio',
@@ -21,6 +22,7 @@ nix_libspatialaudio = package(
   inputs=(
     zlib,
     nix_libmysofa,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Ambisonic encoding / decoding and binauralization library in C++',

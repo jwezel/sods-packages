@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_git import nix_git
 from sods_packages.imported.nix_go import nix_go
 from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 
 nix_buf = package(
   name='buf',
@@ -23,6 +24,7 @@ nix_buf = package(
     nix_git,
     nix_go,
     nix_protobuf,
+    nix_abseil_cpp,
   ),
   impure_host_toolchain=True,
   synopsis='Create consistent Protobuf APIs that preserve compatibility and comply with design best-practices',

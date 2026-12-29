@@ -1,0 +1,51 @@
+{
+  "attr": "shortenPerlShebang",
+  "error": "shorten-perl-shebang-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "shorten-perl-shebang-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/r95bxyhn5ms2caq9vdm6yl8qvh1csd8m-shorten-perl-shebang-hook.drv": {
+        "attr": "shorten-perl-shebang-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/r95bxyhn5ms2caq9vdm6yl8qvh1csd8m-shorten-perl-shebang-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "shorten-perl-shebang-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "shorten-perl-shebang-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/r95bxyhn5ms2caq9vdm6yl8qvh1csd8m-shorten-perl-shebang-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "shorten-perl-shebang-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "shorten-perl-shebang-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

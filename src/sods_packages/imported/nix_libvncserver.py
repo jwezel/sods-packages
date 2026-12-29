@@ -9,6 +9,7 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libvncserver = package(
   name='libvncserver',
@@ -28,6 +29,7 @@ nix_libvncserver = package(
     nix_openssl,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='VNC server library',

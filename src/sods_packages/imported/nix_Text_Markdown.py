@@ -8,6 +8,13 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_List_MoreUtils import nix_List_MoreUtils
 from sods_packages.imported.nix_Test_Exception import nix_Test_Exception
 from sods_packages.imported.nix_Test_Differences import nix_Test_Differences
+from sods_packages.imported.nix_Capture_Tiny import nix_Capture_Tiny
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Algorithm_Diff import nix_Algorithm_Diff
+from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
+from sods_packages.imported.nix_List_MoreUtils_XS import nix_List_MoreUtils_XS
+from sods_packages.imported.nix_Exporter_Tiny import nix_Exporter_Tiny
+from sods_packages.imported.nix_Text_Diff import nix_Text_Diff
 
 nix_Text_Markdown = package(
   name='Text-Markdown',
@@ -25,6 +32,13 @@ nix_Text_Markdown = package(
     nix_List_MoreUtils,
     nix_Test_Exception,
     nix_Test_Differences,
+    nix_Capture_Tiny,
+    nix_libxcrypt,
+    nix_Algorithm_Diff,
+    nix_Sub_Uplevel,
+    nix_List_MoreUtils_XS,
+    nix_Exporter_Tiny,
+    nix_Text_Diff,
   ),
   impure_host_toolchain=True,
   synopsis='Convert Markdown syntax to (X)HTML',

@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_Capture_Tiny import nix_Capture_Tiny
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Text_Diff import nix_Text_Diff
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Algorithm_Diff import nix_Algorithm_Diff
 
 nix_Test_Differences = package(
   name='Test-Differences',
@@ -23,6 +25,8 @@ nix_Test_Differences = package(
     nix_Capture_Tiny,
     nix_perl,
     nix_Text_Diff,
+    nix_libxcrypt,
+    nix_Algorithm_Diff,
   ),
   impure_host_toolchain=True,
   synopsis='Test strings and data structures and show differences if not ok',

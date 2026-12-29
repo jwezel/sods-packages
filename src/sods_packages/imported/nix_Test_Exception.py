@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Test_Exception = package(
   name='Test-Exception',
@@ -21,6 +22,7 @@ nix_Test_Exception = package(
   inputs=(
     nix_perl,
     nix_Sub_Uplevel,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Test exception-based code',

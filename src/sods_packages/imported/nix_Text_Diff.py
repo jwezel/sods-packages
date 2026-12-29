@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Algorithm_Diff import nix_Algorithm_Diff
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Text_Diff = package(
   name='Text-Diff',
@@ -21,6 +22,7 @@ nix_Text_Diff = package(
   inputs=(
     nix_perl,
     nix_Algorithm_Diff,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Perform diffs on files and record sets',

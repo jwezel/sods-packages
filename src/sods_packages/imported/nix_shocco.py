@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_pygments import nix_pygments
 from sods_packages.imported.nix_Text_Markdown import nix_Text_Markdown
 from sods.pkgs import bash
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_shocco = package(
   name='shocco',
@@ -24,6 +25,7 @@ nix_shocco = package(
     nix_pygments,
     nix_Text_Markdown,
     bash,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Quick-and-dirty, literate-programming-style documentation generator for / in POSIX shell',

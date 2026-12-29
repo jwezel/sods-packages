@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_pcre2 import nix_pcre2
 from sods.pkgs import bash
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 
 nix_gnugrep = package(
   name='gnugrep',
@@ -23,6 +24,7 @@ nix_gnugrep = package(
     nix_pcre2,
     bash,
     nix_perl,
+    nix_glibc_locales,
   ),
   impure_host_toolchain=True,
   synopsis='GNU implementation of the Unix grep command',

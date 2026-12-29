@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import perl_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_List_MoreUtils_XS = package(
   name='List-MoreUtils-XS',
@@ -19,6 +20,7 @@ nix_List_MoreUtils_XS = package(
   outputs=('out', 'devdoc'),
   inputs=(
     nix_perl,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Provide the stuff missing in List::Util in XS',

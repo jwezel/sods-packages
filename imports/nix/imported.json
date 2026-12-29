@@ -157548,11 +157548,137 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shishi"
   },
+  "shittier": {
+    "attr": "shittier",
+    "module": "nix_shittier",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shittier"
+  },
+  "shiv": {
+    "attr": "shiv",
+    "module": "nix_shiv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shiv"
+  },
+  "shmig": {
+    "attr": "shmig",
+    "module": "nix_shmig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shmig"
+  },
+  "shncpd": {
+    "attr": "shncpd",
+    "module": "nix_shncpd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shncpd"
+  },
+  "shntool": {
+    "attr": "shntool",
+    "module": "nix_shntool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shntool"
+  },
   "shocco": {
-    "attr": "dependency:/nix/store/hvrkqli4f5fiwvhnzlm4nrkc08d45w09-shocco-1.0.drv",
+    "attr": "shocco",
     "module": "nix_shocco",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shocco"
+  },
+  "shod": {
+    "attr": "shod",
+    "module": "nix_shod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shod"
+  },
+  "shogihome": {
+    "attr": "shogihome",
+    "module": "nix_shogihome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shogihome"
+  },
+  "shogun": {
+    "attr": "shogun",
+    "module": "nix_shogun",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shogun"
+  },
+  "shoko-webui": {
+    "attr": "shoko-webui",
+    "module": "nix_shoko_webui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shoko_webui"
+  },
+  "shopify": {
+    "attr": "shopify-cli",
+    "module": "nix_shopify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shopify"
+  },
+  "shopify-spy": {
+    "attr": "shopify-spy",
+    "module": "nix_shopify_spy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shopify_spy"
+  },
+  "shopify-themekit": {
+    "attr": "shopify-themekit",
+    "module": "nix_shopify_themekit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shopify_themekit"
+  },
+  "shopware-cli": {
+    "attr": "shopware-cli",
+    "module": "nix_shopware_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shopware_cli"
+  },
+  "shore": {
+    "attr": "shore",
+    "module": "nix_shore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shore"
+  },
+  "shoreline": {
+    "attr": "shoreline",
+    "module": "nix_shoreline",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shoreline"
+  },
+  "shorewall": {
+    "attr": "shorewall",
+    "module": "nix_shorewall",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shorewall"
+  },
+  "shorter-pixel-dungeon": {
+    "attr": "shorter-pixel-dungeon",
+    "module": "nix_shorter_pixel_dungeon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shorter_pixel_dungeon"
+  },
+  "shortscan": {
+    "attr": "shortscan",
+    "module": "nix_shortscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shortscan"
+  },
+  "shortwave": {
+    "attr": "shortwave",
+    "module": "nix_shortwave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shortwave"
+  },
+  "shot-scraper": {
+    "attr": "shot-scraper",
+    "module": "nix_shot_scraper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shot_scraper"
+  },
+  "shotcut": {
+    "attr": "shotcut",
+    "module": "nix_shotcut",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shotcut"
   },
   "should-not-typecheck": {
     "attr": "dependency:/nix/store/1d5k9blyl91rsbwqfs88fjlq0ki6cgg3-should-not-typecheck-2.1.0.drv",

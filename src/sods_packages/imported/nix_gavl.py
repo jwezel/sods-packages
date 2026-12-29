@@ -12,6 +12,12 @@ from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_nettle import nix_nettle
 from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_gavl = package(
   name='gavl',
@@ -34,6 +40,12 @@ nix_gavl = package(
     nix_nettle,
     nix_gnutls,
     nix_libpng_apng,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_gmp_with_cxx,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Low level library for handling uncompressed audio and video data',

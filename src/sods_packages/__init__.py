@@ -25662,7 +25662,28 @@ from sods_packages.imported.nix_shipwright import nix_shipwright
 from sods_packages.imported.nix_shira import nix_shira
 from sods_packages.imported.nix_shiru import nix_shiru
 from sods_packages.imported.nix_shishi import nix_shishi
+from sods_packages.imported.nix_shittier import nix_shittier
+from sods_packages.imported.nix_shiv import nix_shiv
+from sods_packages.imported.nix_shmig import nix_shmig
+from sods_packages.imported.nix_shncpd import nix_shncpd
+from sods_packages.imported.nix_shntool import nix_shntool
 from sods_packages.imported.nix_shocco import nix_shocco
+from sods_packages.imported.nix_shod import nix_shod
+from sods_packages.imported.nix_shogihome import nix_shogihome
+from sods_packages.imported.nix_shogun import nix_shogun
+from sods_packages.imported.nix_shoko_webui import nix_shoko_webui
+from sods_packages.imported.nix_shopify import nix_shopify
+from sods_packages.imported.nix_shopify_spy import nix_shopify_spy
+from sods_packages.imported.nix_shopify_themekit import nix_shopify_themekit
+from sods_packages.imported.nix_shopware_cli import nix_shopware_cli
+from sods_packages.imported.nix_shore import nix_shore
+from sods_packages.imported.nix_shoreline import nix_shoreline
+from sods_packages.imported.nix_shorewall import nix_shorewall
+from sods_packages.imported.nix_shorter_pixel_dungeon import nix_shorter_pixel_dungeon
+from sods_packages.imported.nix_shortscan import nix_shortscan
+from sods_packages.imported.nix_shortwave import nix_shortwave
+from sods_packages.imported.nix_shot_scraper import nix_shot_scraper
+from sods_packages.imported.nix_shotcut import nix_shotcut
 from sods_packages.imported.nix_should_not_typecheck import nix_should_not_typecheck
 from sods_packages.imported.nix_show import nix_show
 from sods_packages.imported.nix_show_combinators import nix_show_combinators
@@ -52628,7 +52649,28 @@ PACKAGES: Map[str, Package] = Map([
   ('shira', nix_shira),
   ('shiru', nix_shiru),
   ('shishi', nix_shishi),
+  ('shittier', nix_shittier),
+  ('shiv', nix_shiv),
+  ('shmig', nix_shmig),
+  ('shncpd', nix_shncpd),
+  ('shntool', nix_shntool),
   ('shocco', nix_shocco),
+  ('shod', nix_shod),
+  ('shogihome', nix_shogihome),
+  ('shogun', nix_shogun),
+  ('shoko-webui', nix_shoko_webui),
+  ('shopify', nix_shopify),
+  ('shopify-spy', nix_shopify_spy),
+  ('shopify-themekit', nix_shopify_themekit),
+  ('shopware-cli', nix_shopware_cli),
+  ('shore', nix_shore),
+  ('shoreline', nix_shoreline),
+  ('shorewall', nix_shorewall),
+  ('shorter-pixel-dungeon', nix_shorter_pixel_dungeon),
+  ('shortscan', nix_shortscan),
+  ('shortwave', nix_shortwave),
+  ('shot-scraper', nix_shot_scraper),
+  ('shotcut', nix_shotcut),
   ('should-not-typecheck', nix_should_not_typecheck),
   ('show', nix_show),
   ('show-combinators', nix_show_combinators),
