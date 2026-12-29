@@ -103591,6 +103591,9 @@
     "variable": "nix_libsecret"
   },
   "libsecretspec": {
+    "aliases": [
+      "secretspec-ffi"
+    ],
     "attr": "libsecretspec",
     "module": "nix_libsecretspec",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -155562,6 +155565,36 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_secp256k1"
   },
+  "secp256k1-jdk": {
+    "attr": "secp256k1-jdk",
+    "module": "nix_secp256k1_jdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_secp256k1_jdk"
+  },
+  "secrethound": {
+    "attr": "secrethound",
+    "module": "nix_secrethound",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_secrethound"
+  },
+  "secrets-extractor": {
+    "attr": "secrets-extractor",
+    "module": "nix_secrets_extractor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_secrets_extractor"
+  },
+  "secretscanner": {
+    "attr": "secretscanner",
+    "module": "nix_secretscanner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_secretscanner"
+  },
+  "secretspec": {
+    "attr": "secretspec",
+    "module": "nix_secretspec",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_secretspec"
+  },
   "secretstorage": {
     "attr": "dependency:/nix/store/j6xi1ihqi6flskmsfygy16hl4dzvkdj9-python3.14-secretstorage-3.5.0.drv",
     "module": "nix_secretstorage",
@@ -155598,11 +155631,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sedparse"
   },
+  "sedutil": {
+    "attr": "sedutil",
+    "module": "nix_sedutil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sedutil"
+  },
+  "see": {
+    "attr": "see",
+    "module": "nix_see",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_see"
+  },
+  "see-cat": {
+    "attr": "see-cat",
+    "module": "nix_see_cat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_see_cat"
+  },
+  "seedfiles": {
+    "attr": "seedfiles",
+    "module": "nix_seedfiles",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seedfiles"
+  },
+  "seednaut": {
+    "attr": "seednaut",
+    "module": "nix_seednaut",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seednaut"
+  },
+  "seehecht": {
+    "attr": "seehecht",
+    "module": "nix_seehecht",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seehecht"
+  },
+  "seer": {
+    "attr": "seer",
+    "module": "nix_seer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seer"
+  },
   "seerr": {
-    "attr": "jellyseerr",
+    "attr": "seerr",
     "module": "nix_seerr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_seerr"
+  },
+  "segger-jlink": {
+    "attr": "segger-jlink-headless",
+    "module": "nix_segger_jlink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_segger_jlink"
+  },
+  "segger-ozone": {
+    "attr": "segger-ozone",
+    "module": "nix_segger_ozone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_segger_ozone"
   },
   "segno": {
     "attr": "dependency:/nix/store/fizwfdl4ks64hr2vff5f0n5drid6cv6w-python3.14-segno-1.6.6.drv",
@@ -155610,17 +155697,53 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_segno"
   },
+  "seilfahrt": {
+    "attr": "seilfahrt",
+    "module": "nix_seilfahrt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seilfahrt"
+  },
+  "selectdefaultapplication": {
+    "attr": "selectdefaultapplication",
+    "module": "nix_selectdefaultapplication",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_selectdefaultapplication"
+  },
   "selective": {
     "attr": "dependency:/nix/store/pq3libpsxcy5nr0ndwxgr0my8m8z8jhm-selective-0.7.0.1.drv",
     "module": "nix_selective",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_selective"
   },
+  "selene": {
+    "attr": "selene",
+    "module": "nix_selene",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_selene"
+  },
   "selenium": {
     "attr": "dependency:/nix/store/fld8v3pnlfp5xx1l2gsvdpim4cf923zi-python3.14-selenium-4.40.0.drv",
     "module": "nix_selenium",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_selenium"
+  },
+  "selenium-manager": {
+    "attr": "selenium-manager",
+    "module": "nix_selenium_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_selenium_manager"
+  },
+  "selenium-server-standalone": {
+    "attr": "selenium-server-standalone",
+    "module": "nix_selenium_server_standalone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_selenium_server_standalone"
+  },
+  "selfci": {
+    "attr": "selfci",
+    "module": "nix_selfci",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_selfci"
   },
   "semantic-version": {
     "attr": "dependency:/nix/store/xnxs1a45scmllvnnljgv0p1h7n76zx2b-python3.14-semantic-version-2.10.0.drv",

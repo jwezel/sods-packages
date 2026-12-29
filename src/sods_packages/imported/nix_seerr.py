@@ -4,11 +4,27 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_jaraco_classes import nix_jaraco_classes
+from sods_packages.imported.nix_jaraco_collections import nix_jaraco_collections
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
 from sods.pkgs import sqlite
+from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
 from sods_packages.imported.nix_distutils import nix_distutils
+from sods_packages.imported.nix_typer import nix_typer
 from sods_packages.imported.nix_nodejs_slim_22_24_0 import nix_nodejs_slim_22_24_0
+from sods_packages.imported.nix_more_itertools import nix_more_itertools
 from sods_packages.imported.nix_pnpm_10_34_7 import nix_pnpm_10_34_7
+from sods.pkgs import zstd
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_shellingham import nix_shellingham
 
 nix_seerr = package(
   name='seerr',
@@ -23,11 +39,27 @@ nix_seerr = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
+    nix_jaraco_context,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_jaraco_classes,
+    nix_jaraco_collections,
+    nix_pygments,
+    nix_annotated_doc,
+    nix_jaraco_text,
     sqlite,
+    nix_jaraco_functools,
+    nix_mdurl,
+    nix_markdown_it_py,
     nix_distutils,
+    nix_typer,
     nix_nodejs_slim_22_24_0,
+    nix_more_itertools,
     nix_pnpm_10_34_7,
+    zstd,
     nix_python3,
+    nix_shellingham,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source media request and discovery manager for Jellyfin, Plex, and Emby',

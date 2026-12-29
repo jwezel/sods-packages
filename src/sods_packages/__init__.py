@@ -25339,16 +25339,36 @@ from sods_packages.imported.nix_secilc import nix_secilc
 from sods_packages.imported.nix_seclists import nix_seclists
 from sods_packages.imported.nix_seconlay import nix_seconlay
 from sods_packages.imported.nix_secp256k1 import nix_secp256k1
+from sods_packages.imported.nix_secp256k1_jdk import nix_secp256k1_jdk
+from sods_packages.imported.nix_secrethound import nix_secrethound
+from sods_packages.imported.nix_secrets_extractor import nix_secrets_extractor
+from sods_packages.imported.nix_secretscanner import nix_secretscanner
+from sods_packages.imported.nix_secretspec import nix_secretspec
 from sods_packages.imported.nix_secretstorage import nix_secretstorage
 from sods_packages.imported.nix_securemem import nix_securemem
 from sods_packages.imported.nix_securifybv_PropertyStore import nix_securifybv_PropertyStore
 from sods_packages.imported.nix_securifybv_ShellLink import nix_securifybv_ShellLink
 from sods_packages.imported.nix_sedlex import nix_sedlex
 from sods_packages.imported.nix_sedparse import nix_sedparse
+from sods_packages.imported.nix_sedutil import nix_sedutil
+from sods_packages.imported.nix_see import nix_see
+from sods_packages.imported.nix_see_cat import nix_see_cat
+from sods_packages.imported.nix_seedfiles import nix_seedfiles
+from sods_packages.imported.nix_seednaut import nix_seednaut
+from sods_packages.imported.nix_seehecht import nix_seehecht
+from sods_packages.imported.nix_seer import nix_seer
 from sods_packages.imported.nix_seerr import nix_seerr
+from sods_packages.imported.nix_segger_jlink import nix_segger_jlink
+from sods_packages.imported.nix_segger_ozone import nix_segger_ozone
 from sods_packages.imported.nix_segno import nix_segno
+from sods_packages.imported.nix_seilfahrt import nix_seilfahrt
+from sods_packages.imported.nix_selectdefaultapplication import nix_selectdefaultapplication
 from sods_packages.imported.nix_selective import nix_selective
+from sods_packages.imported.nix_selene import nix_selene
 from sods_packages.imported.nix_selenium import nix_selenium
+from sods_packages.imported.nix_selenium_manager import nix_selenium_manager
+from sods_packages.imported.nix_selenium_server_standalone import nix_selenium_server_standalone
+from sods_packages.imported.nix_selfci import nix_selfci
 from sods_packages.imported.nix_semantic_version import nix_semantic_version
 from sods_packages.imported.nix_semialign import nix_semialign
 from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
@@ -52073,16 +52093,36 @@ PACKAGES: Map[str, Package] = Map([
   ('seclists', nix_seclists),
   ('seconlay', nix_seconlay),
   ('secp256k1', nix_secp256k1),
+  ('secp256k1-jdk', nix_secp256k1_jdk),
+  ('secrethound', nix_secrethound),
+  ('secrets-extractor', nix_secrets_extractor),
+  ('secretscanner', nix_secretscanner),
+  ('secretspec', nix_secretspec),
   ('secretstorage', nix_secretstorage),
   ('securemem', nix_securemem),
   ('securifybv.PropertyStore', nix_securifybv_PropertyStore),
   ('securifybv.ShellLink', nix_securifybv_ShellLink),
   ('sedlex', nix_sedlex),
   ('sedparse', nix_sedparse),
+  ('sedutil', nix_sedutil),
+  ('see', nix_see),
+  ('see-cat', nix_see_cat),
+  ('seedfiles', nix_seedfiles),
+  ('seednaut', nix_seednaut),
+  ('seehecht', nix_seehecht),
+  ('seer', nix_seer),
   ('seerr', nix_seerr),
+  ('segger-jlink', nix_segger_jlink),
+  ('segger-ozone', nix_segger_ozone),
   ('segno', nix_segno),
+  ('seilfahrt', nix_seilfahrt),
+  ('selectdefaultapplication', nix_selectdefaultapplication),
   ('selective', nix_selective),
+  ('selene', nix_selene),
   ('selenium', nix_selenium),
+  ('selenium-manager', nix_selenium_manager),
+  ('selenium-server-standalone', nix_selenium_server_standalone),
+  ('selfci', nix_selfci),
   ('semantic-version', nix_semantic_version),
   ('semialign', nix_semialign),
   ('semigroupoids', nix_semigroupoids),
