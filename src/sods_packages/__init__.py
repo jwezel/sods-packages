@@ -23980,8 +23980,25 @@ from sods_packages.imported.nix_rkbin import nix_rkbin
 from sods_packages.imported.nix_rkboot import nix_rkboot
 from sods_packages.imported.nix_rkdeveloptool import nix_rkdeveloptool
 from sods_packages.imported.nix_rke import nix_rke
+from sods_packages.imported.nix_rke2 import nix_rke2
+from sods_packages.imported.nix_rkflashtool import nix_rkflashtool
+from sods_packages.imported.nix_rkik import nix_rkik
+from sods_packages.imported.nix_rkmon import nix_rkmon
+from sods_packages.imported.nix_rkpd2 import nix_rkpd2
+from sods_packages.imported.nix_rkrlv2 import nix_rkrlv2
+from sods_packages.imported.nix_rkvm import nix_rkvm
+from sods_packages.imported.nix_rlama import nix_rlama
+from sods_packages.imported.nix_rlaunch import nix_rlaunch
+from sods_packages.imported.nix_rlci import nix_rlci
+from sods_packages.imported.nix_rlog import nix_rlog
 from sods_packages.imported.nix_rlottie import nix_rlottie
 from sods_packages.imported.nix_rlwrap import nix_rlwrap
+from sods_packages.imported.nix_rm_improved import nix_rm_improved
+from sods_packages.imported.nix_rman import nix_rman
+from sods_packages.imported.nix_rmapi import nix_rmapi
+from sods_packages.imported.nix_rmate import nix_rmate
+from sods_packages.imported.nix_rmatrix import nix_rmatrix
+from sods_packages.imported.nix_rmenu import nix_rmenu
 from sods_packages.imported.nix_rnnoise import nix_rnnoise
 from sods_packages.imported.nix_robin_hood_hashing import nix_robin_hood_hashing
 from sods_packages.imported.nix_robin_map import nix_robin_map
@@ -49588,8 +49605,25 @@ PACKAGES: Map[str, Package] = Map([
   ('rkboot', nix_rkboot),
   ('rkdeveloptool', nix_rkdeveloptool),
   ('rke', nix_rke),
+  ('rke2', nix_rke2),
+  ('rkflashtool', nix_rkflashtool),
+  ('rkik', nix_rkik),
+  ('rkmon', nix_rkmon),
+  ('rkpd2', nix_rkpd2),
+  ('rkrlv2', nix_rkrlv2),
+  ('rkvm', nix_rkvm),
+  ('rlama', nix_rlama),
+  ('rlaunch', nix_rlaunch),
+  ('rlci', nix_rlci),
+  ('rlog', nix_rlog),
   ('rlottie', nix_rlottie),
   ('rlwrap', nix_rlwrap),
+  ('rm-improved', nix_rm_improved),
+  ('rman', nix_rman),
+  ('rmapi', nix_rmapi),
+  ('rmate', nix_rmate),
+  ('rmatrix', nix_rmatrix),
+  ('rmenu', nix_rmenu),
   ('rnnoise', nix_rnnoise),
   ('robin-hood-hashing', nix_robin_hood_hashing),
   ('robin-map', nix_robin_map),
