@@ -25,6 +25,11 @@ from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_libheif import nix_libheif
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libhwy import nix_libhwy
+from sods_packages.imported.nix_imath import nix_imath
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
 
 nix_openimageio = package(
   name='openimageio',
@@ -60,6 +65,11 @@ nix_openimageio = package(
     nix_openjpeg,
     nix_libheif,
     nix_libjpeg_turbo,
+    nix_brotli,
+    nix_libhwy,
+    nix_imath,
+    nix_lerc,
+    nix_libdeflate,
   ),
   impure_host_toolchain=True,
   synopsis='Library and tools for reading and writing images',

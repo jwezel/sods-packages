@@ -9,6 +9,34 @@ from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_sox import nix_sox
 from sods_packages.imported.nix_gstreamer import nix_gstreamer
 from sods_packages.imported.nix_graphviz import nix_graphviz
+from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_sounddevice import nix_sounddevice
+from sods_packages.imported.nix_matplotlib import nix_matplotlib
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_contourpy import nix_contourpy
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_cython import nix_cython
+from sods_packages.imported.nix_scikit_build_core import nix_scikit_build_core
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_portaudio import nix_portaudio
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_cycler import nix_cycler
+from sods_packages.imported.nix_tkinter import nix_tkinter
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_memory_profiler import nix_memory_profiler
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_pocketsphinx = package(
   name='pocketsphinx',
@@ -28,6 +56,34 @@ nix_pocketsphinx = package(
     nix_sox,
     nix_gstreamer,
     nix_graphviz,
+    nix_kiwisolver,
+    nix_packaging,
+    nix_six,
+    nix_sounddevice,
+    nix_matplotlib,
+    nix_pillow,
+    nix_contourpy,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_fonttools,
+    nix_wheel,
+    nix_iniconfig,
+    nix_pyparsing,
+    nix_cython,
+    nix_scikit_build_core,
+    nix_installer,
+    nix_portaudio,
+    nix_pathspec,
+    nix_numpy,
+    nix_cffi,
+    nix_cycler,
+    nix_tkinter,
+    nix_psutil,
+    nix_python3,
+    nix_pytest,
+    nix_memory_profiler,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Small speech recognizer',

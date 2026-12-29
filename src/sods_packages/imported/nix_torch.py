@@ -22,6 +22,11 @@ from sods_packages.imported.nix_pybind11 import nix_pybind11
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_filelock import nix_filelock
 from sods.pkgs import which
+from sods_packages.imported.nix_mpmath import nix_mpmath
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pathspec import nix_pathspec
 
 nix_torch = package(
   name='torch',
@@ -54,6 +59,11 @@ nix_torch = package(
     nix_python3,
     nix_filelock,
     which,
+    nix_mpmath,
+    nix_wheel,
+    nix_markupsafe,
+    nix_installer,
+    nix_pathspec,
   ),
   impure_host_toolchain=True,
   synopsis='PyTorch: Tensors and Dynamic neural networks in Python with strong GPU acceleration',

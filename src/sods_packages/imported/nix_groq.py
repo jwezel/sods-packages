@@ -20,6 +20,40 @@ from sods_packages.imported.nix_dirty_equals import nix_dirty_equals
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_distro import nix_distro
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_groq = package(
   name='groq',
@@ -50,6 +84,40 @@ nix_groq = package(
     nix_python3,
     nix_distro,
     nix_hatchling,
+    nix_frozenlist,
+    nix_packaging,
+    nix_idna,
+    nix_h11,
+    nix_execnet,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_multidict,
+    nix_nss_cacert,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_brotli,
+    nix_propcache,
+    nix_pycares,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_aiosignal,
+    nix_pathspec,
+    nix_httpx,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_aiohappyeyeballs,
+    nix_pytz,
+    nix_cffi,
+    nix_aiodns,
+    nix_yarl,
+    nix_tomlkit,
+    nix_pytest,
+    nix_certifi,
+    nix_pycparser,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Library for the Groq API',

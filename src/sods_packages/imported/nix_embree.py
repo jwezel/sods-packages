@@ -12,6 +12,10 @@ from sods_packages.imported.nix_libpthread_stubs import nix_libpthread_stubs
 from sods_packages.imported.nix_openimageio import nix_openimageio
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_fmt import nix_fmt
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_embree = package(
   name='embree',
@@ -33,6 +37,10 @@ nix_embree = package(
     nix_openimageio,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_fmt,
+    nix_libglvnd,
+    nix_cmake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='High performance ray tracing kernels from Intel',

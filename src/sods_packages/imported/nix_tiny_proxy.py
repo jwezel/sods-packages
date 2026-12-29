@@ -7,6 +7,11 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_anyio import nix_anyio
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_tiny_proxy = package(
   name='tiny-proxy',
@@ -24,6 +29,11 @@ nix_tiny_proxy = package(
     nix_anyio,
     nix_setuptools,
     nix_python3,
+    nix_packaging,
+    nix_idna,
+    nix_typing_extensions,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='SOCKS5/SOCKS4/HTTP proxy server',

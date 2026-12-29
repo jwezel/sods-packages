@@ -14,6 +14,34 @@ from sods_packages.imported.nix_scipy import nix_scipy
 from sods_packages.imported.nix_torch import nix_torch
 from sods_packages.imported.nix_tqdm import nix_tqdm
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sympy import nix_sympy
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_fsspec import nix_fsspec
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_mpmath import nix_mpmath
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_networkx import nix_networkx
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_pycryptodomex import nix_pycryptodomex
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_llvmlite import nix_llvmlite
+from sods_packages.imported.nix_blobfile import nix_blobfile
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_pybind11 import nix_pybind11
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_filelock import nix_filelock
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_openai_whisper = package(
   name='openai-whisper',
@@ -38,6 +66,34 @@ nix_openai_whisper = package(
     nix_torch,
     nix_tqdm,
     nix_python3,
+    nix_sympy,
+    nix_packaging,
+    nix_six,
+    nix_regex,
+    nix_idna,
+    nix_fsspec,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_mpmath,
+    nix_pygments,
+    nix_pluggy,
+    nix_networkx,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_markupsafe,
+    nix_lxml,
+    nix_pycryptodomex,
+    nix_installer,
+    nix_llvmlite,
+    nix_blobfile,
+    nix_jinja2,
+    nix_urllib3,
+    nix_pybind11,
+    nix_requests,
+    nix_pytest,
+    nix_filelock,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='General-purpose speech recognition model',

@@ -17,6 +17,9 @@ from sods_packages.imported.nix_pystring import nix_pystring
 from sods_packages.imported.nix_pybind11 import nix_pybind11
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_glu import nix_glu
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
 
 nix_opencolorio = package(
   name='opencolorio',
@@ -43,6 +46,9 @@ nix_opencolorio = package(
     nix_pybind11,
     nix_cmake,
     nix_python3,
+    nix_libglvnd,
+    nix_glu,
+    nix_libdeflate,
   ),
   impure_host_toolchain=True,
   synopsis='Color management framework for visual effects and animation',

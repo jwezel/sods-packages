@@ -13,6 +13,8 @@ from sods_packages.imported.nix_libxxf86vm import nix_libxxf86vm
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_openxr_loader = package(
   name='openxr-loader',
@@ -36,6 +38,8 @@ nix_openxr_loader = package(
     nix_cmake,
     nix_vulkan_loader,
     nix_python3,
+    nix_libxrender,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Khronos OpenXR loader',

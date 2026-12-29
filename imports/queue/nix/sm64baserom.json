@@ -1,0 +1,51 @@
+{
+  "attr": "sm64baserom",
+  "error": "baserom-us-safety-dir: missing source metadata",
+  "metadata": {
+    "attr": "baserom-us-safety-dir",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/0cr7qajwsd3yf1zy3k6yrlshrsyac4fy-baserom-us-safety-dir.drv": {
+        "attr": "baserom-us-safety-dir",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/0cr7qajwsd3yf1zy3k6yrlshrsyac4fy-baserom-us-safety-dir.drv",
+        "homepage": "",
+        "license": "",
+        "name": "baserom-us-safety-dir",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": ""
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/0cr7qajwsd3yf1zy3k6yrlshrsyac4fy-baserom-us-safety-dir.drv",
+    "homepage": "",
+    "license": "",
+    "name": "baserom-us-safety-dir",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": ""
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

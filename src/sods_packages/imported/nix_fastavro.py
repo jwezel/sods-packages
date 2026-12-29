@@ -13,6 +13,18 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_zlib_ng_1_0_0 import nix_zlib_ng_1_0_0
 from sods_packages.imported.nix_cramjam import nix_cramjam
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_zlib_ng import nix_zlib_ng
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_fastavro = package(
   name='fastavro',
@@ -36,6 +48,18 @@ nix_fastavro = package(
     nix_zlib_ng_1_0_0,
     nix_cramjam,
     nix_python3,
+    nix_packaging,
+    nix_six,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_lz4,
+    nix_pytz,
+    nix_zlib_ng,
+    nix_tzdata,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Fast read/write of AVRO files',

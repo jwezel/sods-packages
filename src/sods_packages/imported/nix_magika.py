@@ -4,6 +4,27 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_coloredlogs import nix_coloredlogs
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_humanfriendly import nix_humanfriendly
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_onnxruntime import nix_onnxruntime
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_tabulate import nix_tabulate
+from sods_packages.imported.nix_tqdm import nix_tqdm
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_hatchling import nix_hatchling
 
 nix_magika = package(
   name='magika',
@@ -16,6 +37,29 @@ nix_magika = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_coloredlogs,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_editables,
+    nix_humanfriendly,
+    nix_wheel,
+    nix_iniconfig,
+    nix_click,
+    nix_python_dotenv,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_onnxruntime,
+    nix_numpy,
+    nix_tabulate,
+    nix_tqdm,
+    nix_tomlkit,
+    nix_python3,
+    nix_pytest,
+    nix_hatchling,
+  ),
   impure_host_toolchain=True,
   synopsis='Detect file content types with deep learning',
   home_page='https://github.com/google/magika',

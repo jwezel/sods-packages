@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_pystring = package(
   name='pystring',
@@ -21,6 +22,7 @@ nix_pystring = package(
   inputs=(
     nix_meson,
     nix_ninja,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis="Collection of C++ functions which match the interface and behavior of python's string class methods using std::string",

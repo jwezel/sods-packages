@@ -8,6 +8,9 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_llvm import nix_llvm
 from sods_packages.imported.nix_lit import nix_lit
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_openmp = package(
   name='openmp',
@@ -27,6 +30,9 @@ nix_openmp = package(
     nix_llvm,
     nix_lit,
     nix_python3,
+    nix_libxcrypt,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Support for the OpenMP language',

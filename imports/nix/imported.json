@@ -160451,8 +160451,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sm64ap"
   },
+  "sm64coopdx": {
+    "attr": "sm64coopdx",
+    "module": "nix_sm64coopdx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sm64coopdx"
+  },
+  "sm64ex": {
+    "attr": "sm64ex",
+    "module": "nix_sm64ex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sm64ex"
+  },
+  "sm64tools": {
+    "attr": "sm64tools",
+    "module": "nix_sm64tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sm64tools"
+  },
+  "smack": {
+    "attr": "smack",
+    "module": "nix_smack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smack"
+  },
+  "smag": {
+    "attr": "smag",
+    "module": "nix_smag",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smag"
+  },
   "small": {
-    "attr": "dependency:/nix/store/bc7zzy388labqmnnpcc1yw7q6l31kwy6-small-0.2.2.drv",
+    "attr": "small",
     "module": "nix_small",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_small"
@@ -160463,23 +160493,125 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_smallcheck"
   },
+  "smallwm": {
+    "attr": "smallwm",
+    "module": "nix_smallwm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smallwm"
+  },
+  "smap": {
+    "attr": "smap",
+    "module": "nix_smap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smap"
+  },
+  "smart-wallpaper": {
+    "attr": "smart-wallpaper",
+    "module": "nix_smart_wallpaper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smart_wallpaper"
+  },
+  "smartcat": {
+    "attr": "smartcat",
+    "module": "nix_smartcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smartcat"
+  },
+  "smartcrop": {
+    "attr": "smartcrop",
+    "module": "nix_smartcrop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smartcrop"
+  },
   "smartctl_exporter": {
     "attr": "prometheus-smartctl-exporter",
     "module": "nix_smartctl_exporter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_smartctl_exporter"
   },
+  "smartdeblur": {
+    "attr": "smartdeblur",
+    "module": "nix_smartdeblur",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smartdeblur"
+  },
+  "smartdns": {
+    "attr": "smartdns",
+    "module": "nix_smartdns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smartdns"
+  },
+  "smartgit": {
+    "attr": "smartgit",
+    "module": "nix_smartgit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smartgit"
+  },
   "smartmontools": {
-    "attr": "dependency:/nix/store/36jsj1d84z8zvr080ggsdpfnjd47vm4k-smartmontools-7.5.drv",
+    "attr": "smartmontools",
     "module": "nix_smartmontools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_smartmontools"
+  },
+  "smartsynchronize": {
+    "attr": "smartsynchronize",
+    "module": "nix_smartsynchronize",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smartsynchronize"
   },
   "smartypants": {
     "attr": "dependency:/nix/store/g0kbv0yn8mv8s1z53wf5wqsa2ab8i6jl-python3.14-smartypants-2.0.2.drv",
     "module": "nix_smartypants",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_smartypants"
+  },
+  "smassh": {
+    "attr": "smassh",
+    "module": "nix_smassh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smassh"
+  },
+  "smatch": {
+    "attr": "smatch",
+    "module": "nix_smatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smatch"
+  },
+  "smb1r": {
+    "attr": "smb1r",
+    "module": "nix_smb1r",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smb1r"
+  },
+  "smb3-foundry": {
+    "attr": "smb3-foundry",
+    "module": "nix_smb3_foundry",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smb3_foundry"
+  },
+  "smbclient-ng": {
+    "attr": "smbclient-ng",
+    "module": "nix_smbclient_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smbclient_ng"
+  },
+  "smbcrawler": {
+    "attr": "smbcrawler",
+    "module": "nix_smbcrawler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smbcrawler"
+  },
+  "smbmap": {
+    "attr": "smbmap",
+    "module": "nix_smbmap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smbmap"
+  },
+  "smbscan": {
+    "attr": "smbscan",
+    "module": "nix_smbscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smbscan"
   },
   "smbus-cffi": {
     "attr": "dependency:/nix/store/y22v7vwjxzawjdsvqh2am5b87b9rwvpw-python3.14-smbus-cffi-0.5.1.drv",

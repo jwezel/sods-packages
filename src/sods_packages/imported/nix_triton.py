@@ -14,6 +14,10 @@ from sods_packages.imported.nix_nanobind import nix_nanobind
 from sods_packages.imported.nix_lit import nix_lit
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_filelock import nix_filelock
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_eigen import nix_eigen
 
 nix_triton = package(
   name='triton',
@@ -38,6 +42,10 @@ nix_triton = package(
     nix_lit,
     nix_python3,
     nix_filelock,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
+    nix_eigen,
   ),
   impure_host_toolchain=True,
   synopsis='Language and compiler for writing highly efficient custom Deep-Learning primitives',

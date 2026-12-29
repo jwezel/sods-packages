@@ -24,6 +24,33 @@ from sods_packages.imported.nix_jsonschema_rs import nix_jsonschema_rs
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_poetry_core import nix_poetry_core
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_rdflib import nix_rdflib
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_beartype import nix_beartype
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_boolean_py import nix_boolean_py
+from sods_packages.imported.nix_license_expression import nix_license_expression
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_uritools import nix_uritools
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_xmltodict import nix_xmltodict
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_semantic_version import nix_semantic_version
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_pyproject_hooks import nix_pyproject_hooks
 
 nix_python_sbom = package(
   name='python-sbom',
@@ -58,6 +85,33 @@ nix_python_sbom = package(
     nix_python3,
     nix_poetry_core,
     nix_hatchling,
+    nix_rdflib,
+    nix_vcs_versioning,
+    nix_beartype,
+    nix_pygments,
+    nix_pluggy,
+    nix_boolean_py,
+    nix_license_expression,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_pyparsing,
+    nix_click,
+    nix_pyyaml,
+    nix_setuptools_scm,
+    nix_trove_classifiers,
+    nix_uritools,
+    nix_pathspec,
+    nix_meson,
+    nix_xmltodict,
+    nix_cmake,
+    nix_pyproject_metadata,
+    nix_tomlkit,
+    nix_ply,
+    nix_pytest,
+    nix_semantic_version,
+    nix_ninja,
+    nix_pyproject_hooks,
   ),
   impure_host_toolchain=True,
   synopsis='SBOMs for Python distributions: write PEP 770 CycloneDX SBOMs into wheels',

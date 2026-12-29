@@ -7,6 +7,17 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_hypothesis_6_168_1 import nix_hypothesis_6_168_1
 from sods_packages.imported.nix_rfc3987 import nix_rfc3987
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_hypothesis import nix_hypothesis
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_rfc3986_validator = package(
   name='rfc3986-validator',
@@ -24,6 +35,17 @@ nix_rfc3986_validator = package(
     nix_hypothesis_6_168_1,
     nix_rfc3987,
     nix_python3,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_hypothesis,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Pure python rfc3986 validator',

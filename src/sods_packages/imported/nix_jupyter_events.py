@@ -25,6 +25,34 @@ from sods_packages.imported.nix_rfc3986_validator import nix_rfc3986_validator
 from sods_packages.imported.nix_python_json_logger import nix_python_json_logger
 from sods_packages.imported.nix_jsonpointer import nix_jsonpointer
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_types_python_dateutil import nix_types_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_arrow import nix_arrow
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_lark import nix_lark
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
 
 nix_jupyter_events = package(
   name='jupyter-events',
@@ -60,6 +88,34 @@ nix_jupyter_events = package(
     nix_python_json_logger,
     nix_jsonpointer,
     nix_hatchling,
+    nix_six,
+    nix_regex,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_python_dateutil,
+    nix_editables,
+    nix_types_python_dateutil,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_click,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_jsonschema_specifications,
+    nix_arrow,
+    nix_tzdata,
+    nix_tomlkit,
+    nix_ply,
+    nix_pytest,
+    nix_lark,
+    nix_jsonpath_ng,
+    nix_rpds_py,
   ),
   impure_host_toolchain=True,
   synopsis='Configurable event system for Jupyter applications and extensions',

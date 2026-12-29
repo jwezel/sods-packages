@@ -8,6 +8,12 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
 from sods_packages.imported.nix_ruamel_yaml import nix_ruamel_yaml
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_ruamel_yaml_clib import nix_ruamel_yaml_clib
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_ruamel_base import nix_ruamel_base
 
 nix_strictyaml = package(
   name='strictyaml',
@@ -25,6 +31,12 @@ nix_strictyaml = package(
     nix_python_dateutil,
     nix_ruamel_yaml,
     nix_python3,
+    nix_packaging,
+    nix_six,
+    nix_ruamel_yaml_clib,
+    nix_wheel,
+    nix_installer,
+    nix_ruamel_base,
   ),
   impure_host_toolchain=True,
   synopsis='Strict, typed YAML parser',

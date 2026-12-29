@@ -4,6 +4,68 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_pydub import nix_pydub
+from sods_packages.imported.nix_coloredlogs import nix_coloredlogs
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pandas import nix_pandas
+from sods_packages.imported.nix_portalocker import nix_portalocker
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_xlrd import nix_xlrd
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_xlsxwriter import nix_xlsxwriter
+from sods_packages.imported.nix_magika import nix_magika
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_isodate import nix_isodate
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_msal import nix_msal
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_humanfriendly import nix_humanfriendly
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_standard_aifc import nix_standard_aifc
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pdfminer_six import nix_pdfminer_six
+from sods_packages.imported.nix_markdownify import nix_markdownify
+from sods_packages.imported.nix_olefile import nix_olefile
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_speechrecognition import nix_speechrecognition
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_openpyxl import nix_openpyxl
+from sods_packages.imported.nix_pyjwt import nix_pyjwt
+from sods_packages.imported.nix_audioop_lts import nix_audioop_lts
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_msal_extensions import nix_msal_extensions
+from sods_packages.imported.nix_onnxruntime import nix_onnxruntime
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_azure_identity import nix_azure_identity
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_tabulate import nix_tabulate
+from sods_packages.imported.nix_beautifulsoup4 import nix_beautifulsoup4
+from sods_packages.imported.nix_redis import nix_redis
+from sods_packages.imported.nix_azure_core import nix_azure_core
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_defusedxml import nix_defusedxml
+from sods_packages.imported.nix_tqdm import nix_tqdm
+from sods_packages.imported.nix_et_xmlfile import nix_et_xmlfile
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_soupsieve import nix_soupsieve
+from sods_packages.imported.nix_standard_chunk import nix_standard_chunk
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_hatchling import nix_hatchling
 
 nix_markitdown = package(
   name='markitdown',
@@ -18,6 +80,70 @@ nix_markitdown = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   source_root='packages/markitdown',
+  inputs=(
+    nix_pydub,
+    nix_coloredlogs,
+    nix_packaging,
+    nix_six,
+    nix_pandas,
+    nix_portalocker,
+    nix_idna,
+    nix_xlrd,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_xlsxwriter,
+    nix_magika,
+    nix_cryptography,
+    nix_isodate,
+    nix_pillow,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_msal,
+    nix_nss_cacert,
+    nix_editables,
+    nix_humanfriendly,
+    nix_wheel,
+    nix_iniconfig,
+    nix_standard_aifc,
+    nix_click,
+    nix_pdfminer_six,
+    nix_markdownify,
+    nix_olefile,
+    nix_lxml,
+    nix_python_dotenv,
+    nix_installer,
+    nix_speechrecognition,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_openpyxl,
+    nix_pyjwt,
+    nix_audioop_lts,
+    nix_urllib3,
+    nix_msal_extensions,
+    nix_onnxruntime,
+    nix_pytz,
+    nix_numpy,
+    nix_azure_identity,
+    nix_cffi,
+    nix_tabulate,
+    nix_beautifulsoup4,
+    nix_redis,
+    nix_azure_core,
+    nix_tzdata,
+    nix_defusedxml,
+    nix_tqdm,
+    nix_et_xmlfile,
+    nix_requests,
+    nix_tomlkit,
+    nix_python3,
+    nix_pytest,
+    nix_soupsieve,
+    nix_standard_chunk,
+    nix_certifi,
+    nix_pycparser,
+    nix_hatchling,
+  ),
   impure_host_toolchain=True,
   synopsis='Python tool for converting files and office documents to Markdown',
   home_page='https://github.com/microsoft/markitdown',

@@ -21,6 +21,100 @@ from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_openai_whisper import nix_openai_whisper
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_faster_whisper import nix_faster_whisper
+from sods_packages.imported.nix_sympy import nix_sympy
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_coloredlogs import nix_coloredlogs
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_sounddevice import nix_sounddevice
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_google_api_core import nix_google_api_core
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_httpx2 import nix_httpx2
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_fsspec import nix_fsspec
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_types_requests import nix_types_requests
+from sods_packages.imported.nix_mpmath import nix_mpmath
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_networkx import nix_networkx
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_humanfriendly import nix_humanfriendly
+from sods_packages.imported.nix_truststore import nix_truststore
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_types_urllib3 import nix_types_urllib3
+from sods_packages.imported.nix_grpcio_status import nix_grpcio_status
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_fastavro import nix_fastavro
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_google_auth import nix_google_auth
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_tiktoken import nix_tiktoken
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_pycryptodomex import nix_pycryptodomex
+from sods_packages.imported.nix_triton import nix_triton
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_tokenizers import nix_tokenizers
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_llvmlite import nix_llvmlite
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_portaudio import nix_portaudio
+from sods_packages.imported.nix_blobfile import nix_blobfile
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_httpcore2 import nix_httpcore2
+from sods_packages.imported.nix_proto_plus import nix_proto_plus
+from sods_packages.imported.nix_numba import nix_numba
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_audioop_lts import nix_audioop_lts
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_ctranslate2 import nix_ctranslate2
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_onnxruntime import nix_onnxruntime
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_more_itertools import nix_more_itertools
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_trustme import nix_trustme
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_huggingface_hub import nix_huggingface_hub
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_pybind11 import nix_pybind11
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_jiter import nix_jiter
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_torch import nix_torch
+from sods_packages.imported.nix_tqdm import nix_tqdm
+from sods_packages.imported.nix_grpcio import nix_grpcio
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_distro import nix_distro
+from sods_packages.imported.nix_filelock import nix_filelock
+from sods_packages.imported.nix_standard_chunk import nix_standard_chunk
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_av import nix_av
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_speechrecognition = package(
   name='speechrecognition',
@@ -52,6 +146,100 @@ nix_speechrecognition = package(
     nix_openai_whisper,
     nix_python3,
     nix_faster_whisper,
+    nix_sympy,
+    nix_frozenlist,
+    nix_pyasn1,
+    nix_coloredlogs,
+    nix_packaging,
+    nix_six,
+    nix_sounddevice,
+    nix_anyio,
+    nix_regex,
+    nix_google_api_core,
+    nix_idna,
+    nix_httpx2,
+    nix_h11,
+    nix_fsspec,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_re2,
+    nix_types_requests,
+    nix_mpmath,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_networkx,
+    nix_httpcore,
+    nix_multidict,
+    nix_werkzeug,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_humanfriendly,
+    nix_truststore,
+    nix_wheel,
+    nix_types_urllib3,
+    nix_grpcio_status,
+    nix_iniconfig,
+    nix_attrs,
+    nix_brotli,
+    nix_icu4c,
+    nix_fastavro,
+    nix_propcache,
+    nix_googleapis_common_protos,
+    nix_click,
+    nix_google_auth,
+    nix_pycares,
+    nix_tiktoken,
+    nix_markupsafe,
+    nix_lxml,
+    nix_pycryptodomex,
+    nix_triton,
+    nix_pyyaml,
+    nix_tokenizers,
+    nix_installer,
+    nix_llvmlite,
+    nix_aiosignal,
+    nix_portaudio,
+    nix_blobfile,
+    nix_httpx,
+    nix_httpcore2,
+    nix_proto_plus,
+    nix_numba,
+    nix_jinja2,
+    nix_audioop_lts,
+    nix_urllib3,
+    nix_sniffio,
+    nix_ctranslate2,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_onnxruntime,
+    nix_aiohappyeyeballs,
+    nix_more_itertools,
+    nix_numpy,
+    nix_trustme,
+    nix_pydantic,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_huggingface_hub,
+    nix_aiodns,
+    nix_pybind11,
+    nix_aiohttp,
+    nix_yarl,
+    nix_pyasn1_modules,
+    nix_jiter,
+    nix_grpc,
+    nix_torch,
+    nix_tqdm,
+    nix_grpcio,
+    nix_pyopenssl,
+    nix_pytest,
+    nix_distro,
+    nix_filelock,
+    nix_standard_chunk,
+    nix_certifi,
+    nix_av,
+    nix_pycparser,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Speech recognition module for Python, supporting several engines and APIs, online and offline',

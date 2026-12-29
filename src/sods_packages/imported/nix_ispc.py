@@ -14,6 +14,8 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_python3 import nix_python3
 from sods.pkgs import which
+from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_ispc = package(
   name='ispc',
@@ -37,6 +39,8 @@ nix_ispc = package(
     bison,
     nix_python3,
     which,
+    nix_clang,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis="Intel 'Single Program, Multiple Data' Compiler, a vectorised language",

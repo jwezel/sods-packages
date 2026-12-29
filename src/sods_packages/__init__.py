@@ -26139,11 +26139,33 @@ from sods_packages.imported.nix_slushload import nix_slushload
 from sods_packages.imported.nix_slweb import nix_slweb
 from sods_packages.imported.nix_sly import nix_sly
 from sods_packages.imported.nix_sm64ap import nix_sm64ap
+from sods_packages.imported.nix_sm64coopdx import nix_sm64coopdx
+from sods_packages.imported.nix_sm64ex import nix_sm64ex
+from sods_packages.imported.nix_sm64tools import nix_sm64tools
+from sods_packages.imported.nix_smack import nix_smack
+from sods_packages.imported.nix_smag import nix_smag
 from sods_packages.imported.nix_small import nix_small
 from sods_packages.imported.nix_smallcheck import nix_smallcheck
+from sods_packages.imported.nix_smallwm import nix_smallwm
+from sods_packages.imported.nix_smap import nix_smap
+from sods_packages.imported.nix_smart_wallpaper import nix_smart_wallpaper
+from sods_packages.imported.nix_smartcat import nix_smartcat
+from sods_packages.imported.nix_smartcrop import nix_smartcrop
 from sods_packages.imported.nix_smartctl_exporter import nix_smartctl_exporter
+from sods_packages.imported.nix_smartdeblur import nix_smartdeblur
+from sods_packages.imported.nix_smartdns import nix_smartdns
+from sods_packages.imported.nix_smartgit import nix_smartgit
 from sods_packages.imported.nix_smartmontools import nix_smartmontools
+from sods_packages.imported.nix_smartsynchronize import nix_smartsynchronize
 from sods_packages.imported.nix_smartypants import nix_smartypants
+from sods_packages.imported.nix_smassh import nix_smassh
+from sods_packages.imported.nix_smatch import nix_smatch
+from sods_packages.imported.nix_smb1r import nix_smb1r
+from sods_packages.imported.nix_smb3_foundry import nix_smb3_foundry
+from sods_packages.imported.nix_smbclient_ng import nix_smbclient_ng
+from sods_packages.imported.nix_smbcrawler import nix_smbcrawler
+from sods_packages.imported.nix_smbmap import nix_smbmap
+from sods_packages.imported.nix_smbscan import nix_smbscan
 from sods_packages.imported.nix_smbus_cffi import nix_smbus_cffi
 from sods_packages.imported.nix_smmap import nix_smmap
 from sods_packages.imported.nix_smokeping_prober import nix_smokeping_prober
@@ -53542,11 +53564,33 @@ PACKAGES: Map[str, Package] = Map([
   ('slweb', nix_slweb),
   ('sly', nix_sly),
   ('sm64ap', nix_sm64ap),
+  ('sm64coopdx', nix_sm64coopdx),
+  ('sm64ex', nix_sm64ex),
+  ('sm64tools', nix_sm64tools),
+  ('smack', nix_smack),
+  ('smag', nix_smag),
   ('small', nix_small),
   ('smallcheck', nix_smallcheck),
+  ('smallwm', nix_smallwm),
+  ('smap', nix_smap),
+  ('smart-wallpaper', nix_smart_wallpaper),
+  ('smartcat', nix_smartcat),
+  ('smartcrop', nix_smartcrop),
   ('smartctl_exporter', nix_smartctl_exporter),
+  ('smartdeblur', nix_smartdeblur),
+  ('smartdns', nix_smartdns),
+  ('smartgit', nix_smartgit),
   ('smartmontools', nix_smartmontools),
+  ('smartsynchronize', nix_smartsynchronize),
   ('smartypants', nix_smartypants),
+  ('smassh', nix_smassh),
+  ('smatch', nix_smatch),
+  ('smb1r', nix_smb1r),
+  ('smb3-foundry', nix_smb3_foundry),
+  ('smbclient-ng', nix_smbclient_ng),
+  ('smbcrawler', nix_smbcrawler),
+  ('smbmap', nix_smbmap),
+  ('smbscan', nix_smbscan),
   ('smbus-cffi', nix_smbus_cffi),
   ('smmap', nix_smmap),
   ('smokeping_prober', nix_smokeping_prober),

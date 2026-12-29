@@ -7,6 +7,20 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_matplotlib import nix_matplotlib
 from sods_packages.imported.nix_psutil import nix_psutil
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_contourpy import nix_contourpy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_cycler import nix_cycler
+from sods_packages.imported.nix_tkinter import nix_tkinter
 
 nix_memory_profiler = package(
   name='memory-profiler',
@@ -24,6 +38,20 @@ nix_memory_profiler = package(
     nix_matplotlib,
     nix_psutil,
     nix_python3,
+    nix_kiwisolver,
+    nix_packaging,
+    nix_six,
+    nix_pillow,
+    nix_contourpy,
+    nix_setuptools,
+    nix_python_dateutil,
+    nix_fonttools,
+    nix_wheel,
+    nix_pyparsing,
+    nix_installer,
+    nix_numpy,
+    nix_cycler,
+    nix_tkinter,
   ),
   impure_host_toolchain=True,
   synopsis='Module for monitoring memory usage of a process',
