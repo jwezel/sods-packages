@@ -1,0 +1,51 @@
+{
+  "attr": "recaf-launcher",
+  "error": "recaf-launcher: missing source metadata",
+  "metadata": {
+    "attr": "recaf-launcher",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/0x03g13l19m0hxn288v7m33ar59llhsq-recaf-launcher-0.8.1.drv": {
+        "attr": "recaf-launcher",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Simple launcher for Recaf 4.X and above - a modern Java bytecode editor",
+        "doCheck": false,
+        "drvPath": "/nix/store/0x03g13l19m0hxn288v7m33ar59llhsq-recaf-launcher-0.8.1.drv",
+        "homepage": "https://recaf.coley.software",
+        "license": "MIT",
+        "name": "recaf-launcher-0.8.1",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "recaf-launcher",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "0.8.1"
+      }
+    },
+    "description": "Simple launcher for Recaf 4.X and above - a modern Java bytecode editor",
+    "doCheck": false,
+    "drvPath": "/nix/store/0x03g13l19m0hxn288v7m33ar59llhsq-recaf-launcher-0.8.1.drv",
+    "homepage": "https://recaf.coley.software",
+    "license": "MIT",
+    "name": "recaf-launcher-0.8.1",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "recaf-launcher",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "0.8.1"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -17875,6 +17875,7 @@ from sods_packages.imported.nix_mergerfs_tools import nix_mergerfs_tools
 from sods_packages.imported.nix_mergiraf import nix_mergiraf
 from sods_packages.imported.nix_meritous import nix_meritous
 from sods_packages.imported.nix_merkaartor import nix_merkaartor
+from sods_packages.imported.nix_merlin_extend import nix_merlin_extend
 from sods_packages.imported.nix_merlin_lib import nix_merlin_lib
 from sods_packages.imported.nix_mermaid_cli import nix_mermaid_cli
 from sods_packages.imported.nix_mermaid_filter import nix_mermaid_filter
@@ -23455,12 +23456,28 @@ from sods_packages.imported.nix_realmd import nix_realmd
 from sods_packages.imported.nix_realrtcw import nix_realrtcw
 from sods_packages.imported.nix_realvnc_vnc_viewer import nix_realvnc_vnc_viewer
 from sods_packages.imported.nix_reap import nix_reap
+from sods_packages.imported.nix_reaper import nix_reaper
+from sods_packages.imported.nix_reaper_go import nix_reaper_go
+from sods_packages.imported.nix_reaper_reapack_extension import nix_reaper_reapack_extension
+from sods_packages.imported.nix_reaper_sws_extension import nix_reaper_sws_extension
+from sods_packages.imported.nix_reason import nix_reason
+from sods_packages.imported.nix_reaver_wps import nix_reaver_wps
+from sods_packages.imported.nix_reaver_wps_t6x import nix_reaver_wps_t6x
+from sods_packages.imported.nix_rebar import nix_rebar
 from sods_packages.imported.nix_rebar3 import nix_rebar3
 from sods_packages.imported.nix_rebase import nix_rebase
+from sods_packages.imported.nix_rebels_in_the_sky import nix_rebels_in_the_sky
+from sods_packages.imported.nix_rebuilderd import nix_rebuilderd
 from sods_packages.imported.nix_recaptcha import nix_recaptcha
 from sods_packages.imported.nix_recastai import nix_recastai
+from sods_packages.imported.nix_reco import nix_reco
 from sods_packages.imported.nix_recode import nix_recode
+from sods_packages.imported.nix_recoll import nix_recoll
+from sods_packages.imported.nix_recoll_kio import nix_recoll_kio
+from sods_packages.imported.nix_recoll_krunner import nix_recoll_krunner
 from sods_packages.imported.nix_recommonmark import nix_recommonmark
+from sods_packages.imported.nix_recomplauncher_unwrapped import nix_recomplauncher_unwrapped
+from sods_packages.imported.nix_recon import nix_recon
 from sods_packages.imported.nix_recover_rtti import nix_recover_rtti
 from sods_packages.imported.nix_recurring_ical_events import nix_recurring_ical_events
 from sods_packages.imported.nix_recursion import nix_recursion
@@ -23714,6 +23731,7 @@ from sods_packages.imported.nix_rusty_path_of_building import nix_rusty_path_of_
 from sods_packages.imported.nix_rutabaga_gfx import nix_rutabaga_gfx
 from sods_packages.imported.nix_rvar import nix_rvar
 from sods_packages.imported.nix_rygel import nix_rygel
+from sods_packages.imported.nix_ryokucha import nix_ryokucha
 from sods_packages.imported.nix_s2geometry import nix_s2geometry
 from sods_packages.imported.nix_s2n_tls import nix_s2n_tls
 from sods_packages.imported.nix_s3transfer import nix_s3transfer
@@ -43036,6 +43054,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mergiraf', nix_mergiraf),
   ('meritous', nix_meritous),
   ('merkaartor', nix_merkaartor),
+  ('merlin-extend', nix_merlin_extend),
   ('merlin-lib', nix_merlin_lib),
   ('mermaid-cli', nix_mermaid_cli),
   ('mermaid-filter', nix_mermaid_filter),
@@ -48616,12 +48635,28 @@ PACKAGES: Map[str, Package] = Map([
   ('realrtcw', nix_realrtcw),
   ('realvnc-vnc-viewer', nix_realvnc_vnc_viewer),
   ('reap', nix_reap),
+  ('reaper', nix_reaper),
+  ('reaper-go', nix_reaper_go),
+  ('reaper-reapack-extension', nix_reaper_reapack_extension),
+  ('reaper-sws-extension', nix_reaper_sws_extension),
+  ('reason', nix_reason),
+  ('reaver-wps', nix_reaver_wps),
+  ('reaver-wps-t6x', nix_reaver_wps_t6x),
+  ('rebar', nix_rebar),
   ('rebar3', nix_rebar3),
   ('rebase', nix_rebase),
+  ('rebels-in-the-sky', nix_rebels_in_the_sky),
+  ('rebuilderd', nix_rebuilderd),
   ('recaptcha', nix_recaptcha),
   ('recastai', nix_recastai),
+  ('reco', nix_reco),
   ('recode', nix_recode),
+  ('recoll', nix_recoll),
+  ('recoll-kio', nix_recoll_kio),
+  ('recoll-krunner', nix_recoll_krunner),
   ('recommonmark', nix_recommonmark),
+  ('recomplauncher-unwrapped', nix_recomplauncher_unwrapped),
+  ('recon', nix_recon),
   ('recover-rtti', nix_recover_rtti),
   ('recurring-ical-events', nix_recurring_ical_events),
   ('recursion', nix_recursion),
@@ -48875,6 +48910,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rutabaga_gfx', nix_rutabaga_gfx),
   ('rvar', nix_rvar),
   ('rygel', nix_rygel),
+  ('ryokucha', nix_ryokucha),
   ('s2geometry', nix_s2geometry),
   ('s2n-tls', nix_s2n_tls),
   ('s3transfer', nix_s3transfer),
