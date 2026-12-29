@@ -2661,6 +2661,7 @@ from sods_packages.imported.nix_QMediathekView import nix_QMediathekView
 from sods_packages.imported.nix_QRCoder import nix_QRCoder
 from sods_packages.imported.nix_Qoi_NetStandard import nix_Qoi_NetStandard
 from sods_packages.imported.nix_QtRVSim import nix_QtRVSim
+from sods_packages.imported.nix_Quake3e import nix_Quake3e
 from sods_packages.imported.nix_Quartz import nix_Quartz
 from sods_packages.imported.nix_Quartz_Extensions_DependencyInjection import nix_Quartz_Extensions_DependencyInjection
 from sods_packages.imported.nix_Quartz_Extensions_Hosting import nix_Quartz_Extensions_Hosting
@@ -23095,6 +23096,24 @@ from sods_packages.imported.nix_qtx11extras import nix_qtx11extras
 from sods_packages.imported.nix_qtxmlpatterns import nix_qtxmlpatterns
 from sods_packages.imported.nix_quad_morph_filter import nix_quad_morph_filter
 from sods_packages.imported.nix_quadprogpp import nix_quadprogpp
+from sods_packages.imported.nix_quadrafuzz import nix_quadrafuzz
+from sods_packages.imported.nix_quadrapassel import nix_quadrapassel
+from sods_packages.imported.nix_quake_injector import nix_quake_injector
+from sods_packages.imported.nix_quake_shareware import nix_quake_shareware
+from sods_packages.imported.nix_quake3_demodata import nix_quake3_demodata
+from sods_packages.imported.nix_quake3_pointrelease import nix_quake3_pointrelease
+from sods_packages.imported.nix_quake3hires import nix_quake3hires
+from sods_packages.imported.nix_quakespasm import nix_quakespasm
+from sods_packages.imported.nix_qualisys_cpp_sdk import nix_qualisys_cpp_sdk
+from sods_packages.imported.nix_quantframe import nix_quantframe
+from sods_packages.imported.nix_quantlib import nix_quantlib
+from sods_packages.imported.nix_quantomatic import nix_quantomatic
+from sods_packages.imported.nix_quantum_espresso import nix_quantum_espresso
+from sods_packages.imported.nix_quantumminigolf import nix_quantumminigolf
+from sods_packages.imported.nix_quark import nix_quark
+from sods_packages.imported.nix_quark_engine import nix_quark_engine
+from sods_packages.imported.nix_quark_goldleaf import nix_quark_goldleaf
+from sods_packages.imported.nix_quarkdown import nix_quarkdown
 from sods_packages.imported.nix_quart import nix_quart
 from sods_packages.imported.nix_quazip import nix_quazip
 from sods_packages.imported.nix_quesoglc import nix_quesoglc
@@ -27530,6 +27549,7 @@ PACKAGES: Map[str, Package] = Map([
   ('QRCoder', nix_QRCoder),
   ('Qoi.NetStandard', nix_Qoi_NetStandard),
   ('QtRVSim', nix_QtRVSim),
+  ('Quake3e', nix_Quake3e),
   ('Quartz', nix_Quartz),
   ('Quartz.Extensions.DependencyInjection', nix_Quartz_Extensions_DependencyInjection),
   ('Quartz.Extensions.Hosting', nix_Quartz_Extensions_Hosting),
@@ -47964,6 +47984,24 @@ PACKAGES: Map[str, Package] = Map([
   ('qtxmlpatterns', nix_qtxmlpatterns),
   ('quad-morph-filter', nix_quad_morph_filter),
   ('quadprogpp', nix_quadprogpp),
+  ('quadrafuzz', nix_quadrafuzz),
+  ('quadrapassel', nix_quadrapassel),
+  ('quake-injector', nix_quake_injector),
+  ('quake-shareware', nix_quake_shareware),
+  ('quake3-demodata', nix_quake3_demodata),
+  ('quake3-pointrelease', nix_quake3_pointrelease),
+  ('quake3hires', nix_quake3hires),
+  ('quakespasm', nix_quakespasm),
+  ('qualisys-cpp-sdk', nix_qualisys_cpp_sdk),
+  ('quantframe', nix_quantframe),
+  ('quantlib', nix_quantlib),
+  ('quantomatic', nix_quantomatic),
+  ('quantum-espresso', nix_quantum_espresso),
+  ('quantumminigolf', nix_quantumminigolf),
+  ('quark', nix_quark),
+  ('quark-engine', nix_quark_engine),
+  ('quark-goldleaf', nix_quark_goldleaf),
+  ('quarkdown', nix_quarkdown),
   ('quart', nix_quart),
   ('quazip', nix_quazip),
   ('quesoglc', nix_quesoglc),

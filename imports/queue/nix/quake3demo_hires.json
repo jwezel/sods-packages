@@ -1,0 +1,8 @@
+{
+  "attr": "quake3demo-hires",
+  "canonical": "quake3demo",
+  "error": "quake3-demo-ioquake3-0-unstable-2026-11-04: already queued for triage as quake3demo",
+  "metadata": null,
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "already-queued"
+}

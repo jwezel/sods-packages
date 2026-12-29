@@ -12,8 +12,6 @@ nix_quadprogpp = package(
     name='source',
     sha256='05mdcishsx6z7wh4gvj7n65pbxsakw9fx8yd91i46vf1wjs9qwn9',
     url='https://github.com/liuq/QuadProgpp/archive/0c25447365c980876fdc395f55d60300a5e5793c.tar.gz',
-    method='git-fetch',
-    commit='0c25447365c980876fdc395f55d60300a5e5793c',
     recursive=True,
     directory=True,
   ),

@@ -15968,6 +15968,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_QtRVSim"
   },
+  "Quake3e": {
+    "attr": "quake3e",
+    "module": "nix_Quake3e",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Quake3e"
+  },
   "Quartz": {
     "attr": "dependency:/nix/store/lwczrh20h6jck4qx58amppkgiscjazdg-Quartz-3.15.1.drv",
     "module": "nix_Quartz",
@@ -141826,10 +141832,118 @@
     "variable": "nix_quad_morph_filter"
   },
   "quadprogpp": {
-    "attr": "QuadProgpp",
+    "attr": "quadprogpp",
     "module": "nix_quadprogpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_quadprogpp"
+  },
+  "quadrafuzz": {
+    "attr": "quadrafuzz",
+    "module": "nix_quadrafuzz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quadrafuzz"
+  },
+  "quadrapassel": {
+    "attr": "quadrapassel",
+    "module": "nix_quadrapassel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quadrapassel"
+  },
+  "quake-injector": {
+    "attr": "quake-injector",
+    "module": "nix_quake_injector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quake_injector"
+  },
+  "quake-shareware": {
+    "attr": "quake-shareware",
+    "module": "nix_quake_shareware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quake_shareware"
+  },
+  "quake3-demodata": {
+    "attr": "quake3demodata",
+    "module": "nix_quake3_demodata",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quake3_demodata"
+  },
+  "quake3-pointrelease": {
+    "attr": "quake3pointrelease",
+    "module": "nix_quake3_pointrelease",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quake3_pointrelease"
+  },
+  "quake3hires": {
+    "attr": "quake3hires",
+    "module": "nix_quake3hires",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quake3hires"
+  },
+  "quakespasm": {
+    "attr": "quakespasm",
+    "module": "nix_quakespasm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quakespasm"
+  },
+  "qualisys-cpp-sdk": {
+    "attr": "qualisys-cpp-sdk",
+    "module": "nix_qualisys_cpp_sdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qualisys_cpp_sdk"
+  },
+  "quantframe": {
+    "attr": "quantframe",
+    "module": "nix_quantframe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quantframe"
+  },
+  "quantlib": {
+    "attr": "quantlib",
+    "module": "nix_quantlib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quantlib"
+  },
+  "quantomatic": {
+    "attr": "quantomatic",
+    "module": "nix_quantomatic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quantomatic"
+  },
+  "quantum-espresso": {
+    "attr": "quantum-espresso",
+    "module": "nix_quantum_espresso",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quantum_espresso"
+  },
+  "quantumminigolf": {
+    "attr": "quantumminigolf",
+    "module": "nix_quantumminigolf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quantumminigolf"
+  },
+  "quark": {
+    "attr": "quark",
+    "module": "nix_quark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quark"
+  },
+  "quark-engine": {
+    "attr": "quark-engine",
+    "module": "nix_quark_engine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quark_engine"
+  },
+  "quark-goldleaf": {
+    "attr": "quark-goldleaf",
+    "module": "nix_quark_goldleaf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quark_goldleaf"
+  },
+  "quarkdown": {
+    "attr": "quarkdown",
+    "module": "nix_quarkdown",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_quarkdown"
   },
   "quart": {
     "attr": "dependency:/nix/store/6ya8y1k7j44mv75p6q0admzmg4fn9zh8-python3.14-quart-0.22.0.drv",
