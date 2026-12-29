@@ -21813,6 +21813,7 @@ from sods_packages.imported.nix_p4c import nix_p4c
 from sods_packages.imported.nix_p4d import nix_p4d
 from sods_packages.imported.nix_p4est import nix_p4est
 from sods_packages.imported.nix_p4est_sc import nix_p4est_sc
+from sods_packages.imported.nix_p4v import nix_p4v
 from sods_packages.imported.nix_p7zip import nix_p7zip
 from sods_packages.imported.nix_p8_platform import nix_p8_platform
 from sods_packages.imported.nix_p910nd import nix_p910nd
@@ -49920,6 +49921,7 @@ PACKAGES: Map[str, Package] = Map([
   ('p4d', nix_p4d),
   ('p4est', nix_p4est),
   ('p4est-sc', nix_p4est_sc),
+  ('p4v', nix_p4v),
   ('p7zip', nix_p7zip),
   ('p8-platform', nix_p8_platform),
   ('p910nd', nix_p910nd),

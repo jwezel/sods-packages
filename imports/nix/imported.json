@@ -133903,6 +133903,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_p4est_sc"
   },
+  "p4v": {
+    "attr": "p4v",
+    "module": "nix_p4v",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_p4v"
+  },
   "p7zip": {
     "aliases": [
       "p7zip-rar"
