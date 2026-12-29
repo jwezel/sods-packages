@@ -155973,6 +155973,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_selective"
   },
+  "selendroid-standalone": {
+    "attr": "selendroid",
+    "module": "nix_selendroid_standalone",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_selendroid_standalone"
+  },
   "selene": {
     "attr": "selene",
     "module": "nix_selene",

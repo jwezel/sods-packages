@@ -25404,6 +25404,7 @@ from sods_packages.imported.nix_segno import nix_segno
 from sods_packages.imported.nix_seilfahrt import nix_seilfahrt
 from sods_packages.imported.nix_selectdefaultapplication import nix_selectdefaultapplication
 from sods_packages.imported.nix_selective import nix_selective
+from sods_packages.imported.nix_selendroid_standalone import nix_selendroid_standalone
 from sods_packages.imported.nix_selene import nix_selene
 from sods_packages.imported.nix_selenium import nix_selenium
 from sods_packages.imported.nix_selenium_manager import nix_selenium_manager
@@ -52391,6 +52392,7 @@ PACKAGES: Map[str, Package] = Map([
   ('seilfahrt', nix_seilfahrt),
   ('selectdefaultapplication', nix_selectdefaultapplication),
   ('selective', nix_selective),
+  ('selendroid-standalone', nix_selendroid_standalone),
   ('selene', nix_selene),
   ('selenium', nix_selenium),
   ('selenium-manager', nix_selenium_manager),
