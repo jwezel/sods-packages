@@ -23754,6 +23754,7 @@ from sods_packages.imported.nix_repath_studio import nix_repath_studio
 from sods_packages.imported.nix_repgrep import nix_repgrep
 from sods_packages.imported.nix_replace import nix_replace
 from sods_packages.imported.nix_replace_megaparsec import nix_replace_megaparsec
+from sods_packages.imported.nix_replace_secret import nix_replace_secret
 from sods_packages.imported.nix_replacement import nix_replacement
 from sods_packages.imported.nix_replay_io import nix_replay_io
 from sods_packages.imported.nix_replay_node_cli import nix_replay_node_cli
@@ -49341,6 +49342,7 @@ PACKAGES: Map[str, Package] = Map([
   ('repgrep', nix_repgrep),
   ('replace', nix_replace),
   ('replace-megaparsec', nix_replace_megaparsec),
+  ('replace-secret', nix_replace_secret),
   ('replacement', nix_replacement),
   ('replay-io', nix_replay_io),
   ('replay-node-cli', nix_replay_node_cli),
