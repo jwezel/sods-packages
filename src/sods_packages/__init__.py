@@ -24000,7 +24000,29 @@ from sods_packages.imported.nix_rmapi import nix_rmapi
 from sods_packages.imported.nix_rmate import nix_rmate
 from sods_packages.imported.nix_rmatrix import nix_rmatrix
 from sods_packages.imported.nix_rmenu import nix_rmenu
+from sods_packages.imported.nix_rmfakecloud import nix_rmfakecloud
+from sods_packages.imported.nix_rmg import nix_rmg
+from sods_packages.imported.nix_rml import nix_rml
+from sods_packages.imported.nix_rmlint import nix_rmlint
+from sods_packages.imported.nix_rmount import nix_rmount
+from sods_packages.imported.nix_rmpc import nix_rmpc
+from sods_packages.imported.nix_rmpd import nix_rmpd
+from sods_packages.imported.nix_rmtrash import nix_rmtrash
+from sods_packages.imported.nix_rmux import nix_rmux
+from sods_packages.imported.nix_rmview import nix_rmview
+from sods_packages.imported.nix_rmw import nix_rmw
+from sods_packages.imported.nix_rnd_name import nix_rnd_name
+from sods_packages.imported.nix_rng_tools import nix_rng_tools
+from sods_packages.imported.nix_rnginline import nix_rnginline
+from sods_packages.imported.nix_rnm import nix_rnm
+from sods_packages.imported.nix_rnmon import nix_rnmon
 from sods_packages.imported.nix_rnnoise import nix_rnnoise
+from sods_packages.imported.nix_rnnoise_plugin import nix_rnnoise_plugin
+from sods_packages.imported.nix_rnote import nix_rnote
+from sods_packages.imported.nix_rnp import nix_rnp
+from sods_packages.imported.nix_rnr import nix_rnr
+from sods_packages.imported.nix_rns import nix_rns
+from sods_packages.imported.nix_rns_proxy import nix_rns_proxy
 from sods_packages.imported.nix_robin_hood_hashing import nix_robin_hood_hashing
 from sods_packages.imported.nix_robin_map import nix_robin_map
 from sods_packages.imported.nix_roc_toolkit import nix_roc_toolkit
@@ -24322,6 +24344,7 @@ from sods_packages.imported.nix_sexplib import nix_sexplib
 from sods_packages.imported.nix_sexplib_0_16_0 import nix_sexplib_0_16_0
 from sods_packages.imported.nix_sexplib0 import nix_sexplib0
 from sods_packages.imported.nix_sexplib0_0_16_0 import nix_sexplib0_0_16_0
+from sods_packages.imported.nix_sexpp import nix_sexpp
 from sods_packages.imported.nix_sfml import nix_sfml
 from sods_packages.imported.nix_sfml_3_0_2 import nix_sfml_3_0_2
 from sods_packages.imported.nix_sfsexp import nix_sfsexp
@@ -25398,6 +25421,7 @@ from sods_packages.imported.nix_xdg import nix_xdg
 from sods_packages.imported.nix_xdg_6_0_0 import nix_xdg_6_0_0
 from sods_packages.imported.nix_xdg_basedir import nix_xdg_basedir
 from sods_packages.imported.nix_xdg_desktop_portal import nix_xdg_desktop_portal
+from sods_packages.imported.nix_xdg_user_dirs import nix_xdg_user_dirs
 from sods_packages.imported.nix_xdg_utils import nix_xdg_utils
 from sods_packages.imported.nix_xdg_utils_cxx import nix_xdg_utils_cxx
 from sods_packages.imported.nix_xdg_directories import nix_xdg_directories
@@ -49626,7 +49650,29 @@ PACKAGES: Map[str, Package] = Map([
   ('rmate', nix_rmate),
   ('rmatrix', nix_rmatrix),
   ('rmenu', nix_rmenu),
+  ('rmfakecloud', nix_rmfakecloud),
+  ('rmg', nix_rmg),
+  ('rml', nix_rml),
+  ('rmlint', nix_rmlint),
+  ('rmount', nix_rmount),
+  ('rmpc', nix_rmpc),
+  ('rmpd', nix_rmpd),
+  ('rmtrash', nix_rmtrash),
+  ('rmux', nix_rmux),
+  ('rmview', nix_rmview),
+  ('rmw', nix_rmw),
+  ('rnd-name', nix_rnd_name),
+  ('rng-tools', nix_rng_tools),
+  ('rnginline', nix_rnginline),
+  ('rnm', nix_rnm),
+  ('rnmon', nix_rnmon),
   ('rnnoise', nix_rnnoise),
+  ('rnnoise-plugin', nix_rnnoise_plugin),
+  ('rnote', nix_rnote),
+  ('rnp', nix_rnp),
+  ('rnr', nix_rnr),
+  ('rns', nix_rns),
+  ('rns-proxy', nix_rns_proxy),
   ('robin-hood-hashing', nix_robin_hood_hashing),
   ('robin-map', nix_robin_map),
   ('roc-toolkit', nix_roc_toolkit),
@@ -49948,6 +49994,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sexplib-0.16.0', nix_sexplib_0_16_0),
   ('sexplib0', nix_sexplib0),
   ('sexplib0-0.16.0', nix_sexplib0_0_16_0),
+  ('sexpp', nix_sexpp),
   ('sfml', nix_sfml),
   ('sfml-3.0.2', nix_sfml_3_0_2),
   ('sfsexp', nix_sfsexp),
@@ -51024,6 +51071,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xdg-6.0.0', nix_xdg_6_0_0),
   ('xdg-basedir', nix_xdg_basedir),
   ('xdg-desktop-portal', nix_xdg_desktop_portal),
+  ('xdg-user-dirs', nix_xdg_user_dirs),
   ('xdg-utils', nix_xdg_utils),
   ('xdg-utils-cxx', nix_xdg_utils_cxx),
   ('xdg_directories', nix_xdg_directories),
