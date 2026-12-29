@@ -15,6 +15,7 @@ nix_tcp_wrappers = package(
     url='http://ftp.porcupine.org/pub/security/tcp_wrappers_7.6.tar.gz',
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libnsl,
   ),

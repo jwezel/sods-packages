@@ -166153,17 +166153,167 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sshguard"
   },
+  "sshified": {
+    "attr": "sshified",
+    "module": "nix_sshified",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshified"
+  },
+  "sshlatex": {
+    "attr": "sshlatex",
+    "module": "nix_sshlatex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshlatex"
+  },
+  "sshm": {
+    "attr": "sshm",
+    "module": "nix_sshm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshm"
+  },
+  "sshocker": {
+    "attr": "sshocker",
+    "module": "nix_sshocker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshocker"
+  },
+  "sshoogr": {
+    "attr": "sshoogr",
+    "module": "nix_sshoogr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshoogr"
+  },
+  "sshp": {
+    "attr": "sshp",
+    "module": "nix_sshp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshp"
+  },
+  "sshpass": {
+    "attr": "sshpass",
+    "module": "nix_sshpass",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshpass"
+  },
+  "sshping": {
+    "attr": "sshping",
+    "module": "nix_sshping",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshping"
+  },
+  "sshportal": {
+    "attr": "sshportal",
+    "module": "nix_sshportal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshportal"
+  },
+  "sshs": {
+    "attr": "sshs",
+    "module": "nix_sshs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshs"
+  },
   "sshtunnel": {
     "attr": "dependency:/nix/store/navl2gpgys4m1897dpnnmwvfn5i3g750-python3.14-sshtunnel-0.4.0.drv",
     "module": "nix_sshtunnel",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sshtunnel"
   },
+  "sshuttle": {
+    "attr": "sshuttle",
+    "module": "nix_sshuttle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshuttle"
+  },
+  "sshwifty": {
+    "attr": "sshwifty",
+    "module": "nix_sshwifty",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshwifty"
+  },
+  "sshx": {
+    "attr": "sshx",
+    "module": "nix_sshx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshx"
+  },
+  "sshx-server": {
+    "attr": "sshx-server",
+    "module": "nix_sshx_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sshx_server"
+  },
+  "ssimulacra2": {
+    "attr": "ssimulacra2",
+    "module": "nix_ssimulacra2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssimulacra2"
+  },
   "ssl": {
     "attr": "dependency:/nix/store/aqxb0izafc7s7y1p3z4qh9q1c25axp0h-ocaml5.5.2-ssl-0.8.1.drv",
     "module": "nix_ssl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ssl"
+  },
+  "ssl-cert-check": {
+    "attr": "ssl-cert-check",
+    "module": "nix_ssl_cert_check",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssl_cert_check"
+  },
+  "ssldump": {
+    "attr": "ssldump",
+    "module": "nix_ssldump",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssldump"
+  },
+  "sslh": {
+    "attr": "sslh",
+    "module": "nix_sslh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sslh"
+  },
+  "sslmate": {
+    "attr": "sslmate",
+    "module": "nix_sslmate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sslmate"
+  },
+  "sslmate-agent": {
+    "attr": "sslmate-agent",
+    "module": "nix_sslmate_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sslmate_agent"
+  },
+  "sslscan": {
+    "attr": "sslscan",
+    "module": "nix_sslscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sslscan"
+  },
+  "sslsplit": {
+    "attr": "sslsplit",
+    "module": "nix_sslsplit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sslsplit"
+  },
+  "sslstrip": {
+    "attr": "sslstrip",
+    "module": "nix_sslstrip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sslstrip"
+  },
+  "ssm-session-manager-plugin": {
+    "attr": "ssm-session-manager-plugin",
+    "module": "nix_ssm_session_manager_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssm_session_manager_plugin"
+  },
+  "ssmsh": {
+    "attr": "ssmsh",
+    "module": "nix_ssmsh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ssmsh"
   },
   "sssd": {
     "attr": "dependency:/nix/store/knknhc4zk8syxiv3dviz44k0940szi17-sssd-2.13.2.drv",

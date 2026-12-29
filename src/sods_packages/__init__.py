@@ -27072,8 +27072,33 @@ from sods_packages.imported.nix_sshed import nix_sshed
 from sods_packages.imported.nix_sshesame import nix_sshesame
 from sods_packages.imported.nix_sshfs_fuse import nix_sshfs_fuse
 from sods_packages.imported.nix_sshguard import nix_sshguard
+from sods_packages.imported.nix_sshified import nix_sshified
+from sods_packages.imported.nix_sshlatex import nix_sshlatex
+from sods_packages.imported.nix_sshm import nix_sshm
+from sods_packages.imported.nix_sshocker import nix_sshocker
+from sods_packages.imported.nix_sshoogr import nix_sshoogr
+from sods_packages.imported.nix_sshp import nix_sshp
+from sods_packages.imported.nix_sshpass import nix_sshpass
+from sods_packages.imported.nix_sshping import nix_sshping
+from sods_packages.imported.nix_sshportal import nix_sshportal
+from sods_packages.imported.nix_sshs import nix_sshs
 from sods_packages.imported.nix_sshtunnel import nix_sshtunnel
+from sods_packages.imported.nix_sshuttle import nix_sshuttle
+from sods_packages.imported.nix_sshwifty import nix_sshwifty
+from sods_packages.imported.nix_sshx import nix_sshx
+from sods_packages.imported.nix_sshx_server import nix_sshx_server
+from sods_packages.imported.nix_ssimulacra2 import nix_ssimulacra2
 from sods_packages.imported.nix_ssl import nix_ssl
+from sods_packages.imported.nix_ssl_cert_check import nix_ssl_cert_check
+from sods_packages.imported.nix_ssldump import nix_ssldump
+from sods_packages.imported.nix_sslh import nix_sslh
+from sods_packages.imported.nix_sslmate import nix_sslmate
+from sods_packages.imported.nix_sslmate_agent import nix_sslmate_agent
+from sods_packages.imported.nix_sslscan import nix_sslscan
+from sods_packages.imported.nix_sslsplit import nix_sslsplit
+from sods_packages.imported.nix_sslstrip import nix_sslstrip
+from sods_packages.imported.nix_ssm_session_manager_plugin import nix_ssm_session_manager_plugin
+from sods_packages.imported.nix_ssmsh import nix_ssmsh
 from sods_packages.imported.nix_sssd import nix_sssd
 from sods_packages.imported.nix_sstp_client import nix_sstp_client
 from sods_packages.imported.nix_ssw import nix_ssw
@@ -55262,8 +55287,33 @@ PACKAGES: Map[str, Package] = Map([
   ('sshesame', nix_sshesame),
   ('sshfs-fuse', nix_sshfs_fuse),
   ('sshguard', nix_sshguard),
+  ('sshified', nix_sshified),
+  ('sshlatex', nix_sshlatex),
+  ('sshm', nix_sshm),
+  ('sshocker', nix_sshocker),
+  ('sshoogr', nix_sshoogr),
+  ('sshp', nix_sshp),
+  ('sshpass', nix_sshpass),
+  ('sshping', nix_sshping),
+  ('sshportal', nix_sshportal),
+  ('sshs', nix_sshs),
   ('sshtunnel', nix_sshtunnel),
+  ('sshuttle', nix_sshuttle),
+  ('sshwifty', nix_sshwifty),
+  ('sshx', nix_sshx),
+  ('sshx-server', nix_sshx_server),
+  ('ssimulacra2', nix_ssimulacra2),
   ('ssl', nix_ssl),
+  ('ssl-cert-check', nix_ssl_cert_check),
+  ('ssldump', nix_ssldump),
+  ('sslh', nix_sslh),
+  ('sslmate', nix_sslmate),
+  ('sslmate-agent', nix_sslmate_agent),
+  ('sslscan', nix_sslscan),
+  ('sslsplit', nix_sslsplit),
+  ('sslstrip', nix_sslstrip),
+  ('ssm-session-manager-plugin', nix_ssm_session_manager_plugin),
+  ('ssmsh', nix_ssmsh),
   ('sssd', nix_sssd),
   ('sstp-client', nix_sstp_client),
   ('ssw', nix_ssw),
