@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_protobuf import nix_protobuf
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_nanopb_runtime = package(
   name='nanopb-runtime',
@@ -21,6 +23,8 @@ nix_nanopb_runtime = package(
   inputs=(
     nix_protobuf,
     nix_python3,
+    nix_abseil_cpp,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='',

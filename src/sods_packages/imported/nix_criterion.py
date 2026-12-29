@@ -14,6 +14,14 @@ from sods_packages.imported.nix_boxfort import nix_boxfort
 from sods_packages.imported.nix_dyncall import nix_dyncall
 from sods_packages.imported.nix_libgit2 import nix_libgit2
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_nanopb_runtime import nix_nanopb_runtime
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_criterion = package(
   name='criterion',
@@ -38,6 +46,14 @@ nix_criterion = package(
     nix_dyncall,
     nix_libgit2,
     nix_libffi,
+    nix_six,
+    nix_nanopb_runtime,
+    nix_setuptools,
+    nix_abseil_cpp,
+    nix_cmake,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform C and C++ unit testing framework for the 21th century',

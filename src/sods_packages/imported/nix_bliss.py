@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_unzip import nix_unzip
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_bliss = package(
   name='bliss',
@@ -19,6 +20,7 @@ nix_bliss = package(
   inputs=(
     nix_doxygen,
     nix_unzip,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Open source tool for computing automorphism groups and canonical forms of graphs',

@@ -25177,18 +25177,38 @@ from sods_packages.imported.nix_scheme_bytestructures import nix_scheme_bytestru
 from sods_packages.imported.nix_scheme_manpages import nix_scheme_manpages
 from sods_packages.imported.nix_scheme48 import nix_scheme48
 from sods_packages.imported.nix_schemes import nix_schemes
+from sods_packages.imported.nix_schemesh import nix_schemesh
+from sods_packages.imported.nix_schildi_revenge import nix_schildi_revenge
+from sods_packages.imported.nix_schismtracker import nix_schismtracker
+from sods_packages.imported.nix_schleuder import nix_schleuder
+from sods_packages.imported.nix_schleuder_cli import nix_schleuder_cli
 from sods_packages.imported.nix_schroedinger import nix_schroedinger
+from sods_packages.imported.nix_schroot import nix_schroot
 from sods_packages.imported.nix_schwifty import nix_schwifty
+from sods_packages.imported.nix_scid import nix_scid
+from sods_packages.imported.nix_scid_vs_pc import nix_scid_vs_pc
 from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_scientifica import nix_scientifica
 from sods_packages.imported.nix_scikit_build import nix_scikit_build
 from sods_packages.imported.nix_scikit_build_core import nix_scikit_build_core
 from sods_packages.imported.nix_scikit_image import nix_scikit_image
 from sods_packages.imported.nix_scikit_learn import nix_scikit_learn
+from sods_packages.imported.nix_scilab_bin import nix_scilab_bin
+from sods_packages.imported.nix_scilla import nix_scilla
+from sods_packages.imported.nix_scimark import nix_scimark
+from sods_packages.imported.nix_scion import nix_scion
+from sods_packages.imported.nix_scion_apps import nix_scion_apps
+from sods_packages.imported.nix_scion_bootstrapper import nix_scion_bootstrapper
+from sods_packages.imported.nix_scip import nix_scip
+from sods_packages.imported.nix_scip_go import nix_scip_go
+from sods_packages.imported.nix_scipopt_gcg import nix_scipopt_gcg
 from sods_packages.imported.nix_scipopt_papilo import nix_scipopt_papilo
 from sods_packages.imported.nix_scipopt_scip import nix_scipopt_scip
 from sods_packages.imported.nix_scipopt_soplex import nix_scipopt_soplex
+from sods_packages.imported.nix_scipopt_ug import nix_scipopt_ug
 from sods_packages.imported.nix_scipopt_zimpl import nix_scipopt_zimpl
 from sods_packages.imported.nix_scipy import nix_scipy
+from sods_packages.imported.nix_scite import nix_scite
 from sods_packages.imported.nix_scitokens_cpp import nix_scitokens_cpp
 from sods_packages.imported.nix_scons import nix_scons
 from sods_packages.imported.nix_scotch import nix_scotch
@@ -51791,18 +51811,38 @@ PACKAGES: Map[str, Package] = Map([
   ('scheme-manpages', nix_scheme_manpages),
   ('scheme48', nix_scheme48),
   ('schemes', nix_schemes),
+  ('schemesh', nix_schemesh),
+  ('schildi-revenge', nix_schildi_revenge),
+  ('schismtracker', nix_schismtracker),
+  ('schleuder', nix_schleuder),
+  ('schleuder-cli', nix_schleuder_cli),
   ('schroedinger', nix_schroedinger),
+  ('schroot', nix_schroot),
   ('schwifty', nix_schwifty),
+  ('scid', nix_scid),
+  ('scid-vs-pc', nix_scid_vs_pc),
   ('scientific', nix_scientific),
+  ('scientifica', nix_scientifica),
   ('scikit-build', nix_scikit_build),
   ('scikit-build-core', nix_scikit_build_core),
   ('scikit-image', nix_scikit_image),
   ('scikit-learn', nix_scikit_learn),
+  ('scilab-bin', nix_scilab_bin),
+  ('scilla', nix_scilla),
+  ('scimark', nix_scimark),
+  ('scion', nix_scion),
+  ('scion-apps', nix_scion_apps),
+  ('scion-bootstrapper', nix_scion_bootstrapper),
+  ('scip', nix_scip),
+  ('scip-go', nix_scip_go),
+  ('scipopt-gcg', nix_scipopt_gcg),
   ('scipopt-papilo', nix_scipopt_papilo),
   ('scipopt-scip', nix_scipopt_scip),
   ('scipopt-soplex', nix_scipopt_soplex),
+  ('scipopt-ug', nix_scipopt_ug),
   ('scipopt-zimpl', nix_scipopt_zimpl),
   ('scipy', nix_scipy),
+  ('scite', nix_scite),
   ('scitokens-cpp', nix_scitokens_cpp),
   ('scons', nix_scons),
   ('scotch', nix_scotch),

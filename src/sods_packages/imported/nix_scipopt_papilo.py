@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_onetbb import nix_onetbb
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_scipopt_papilo = package(
   name='scipopt-papilo',
@@ -23,6 +24,7 @@ nix_scipopt_papilo = package(
     nix_boost,
     nix_gmp_with_cxx,
     nix_onetbb,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Parallel Presolve for Integer and Linear Optimization',

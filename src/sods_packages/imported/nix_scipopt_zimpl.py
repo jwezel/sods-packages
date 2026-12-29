@@ -8,6 +8,8 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods.pkgs import flex
 from sods.pkgs import bison
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_scipopt_zimpl = package(
   name='scipopt-zimpl',
@@ -25,6 +27,8 @@ nix_scipopt_zimpl = package(
     nix_gmp_with_cxx,
     flex,
     bison,
+    nix_gnum4,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Zuse Institute Mathematical Programming Language',

@@ -9,6 +9,7 @@ from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_lz4 import nix_lz4
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_chez_scheme = package(
   name='chez-scheme',
@@ -31,6 +32,7 @@ nix_chez_scheme = package(
     nix_lz4,
     ncurses,
     nix_libffi,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Powerful and incredibly fast R6RS Scheme compiler',

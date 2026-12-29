@@ -154579,11 +154579,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_schemes"
   },
+  "schemesh": {
+    "attr": "schemesh",
+    "module": "nix_schemesh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_schemesh"
+  },
+  "schildi-revenge": {
+    "attr": "schildi-revenge",
+    "module": "nix_schildi_revenge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_schildi_revenge"
+  },
+  "schismtracker": {
+    "attr": "schismtracker",
+    "module": "nix_schismtracker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_schismtracker"
+  },
+  "schleuder": {
+    "attr": "schleuder",
+    "module": "nix_schleuder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_schleuder"
+  },
+  "schleuder-cli": {
+    "attr": "schleuder-cli",
+    "module": "nix_schleuder_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_schleuder_cli"
+  },
   "schroedinger": {
-    "attr": "dependency:/nix/store/n5zrp750310vfi44iclkpxjjflvp30mf-schroedinger-1.0.11.drv",
+    "attr": "schroedinger",
     "module": "nix_schroedinger",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_schroedinger"
+  },
+  "schroot": {
+    "attr": "schroot",
+    "module": "nix_schroot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_schroot"
   },
   "schwifty": {
     "attr": "dependency:/nix/store/y6mayzynf4ipj32lhccm5xbfaws1n8hb-python3.14-schwifty-2026.07.1.drv",
@@ -154591,11 +154627,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_schwifty"
   },
+  "scid": {
+    "attr": "scid",
+    "module": "nix_scid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scid"
+  },
+  "scid-vs-pc": {
+    "attr": "scid-vs-pc",
+    "module": "nix_scid_vs_pc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scid_vs_pc"
+  },
   "scientific": {
     "attr": "dependency:/nix/store/dll80cnlmkc91k2nvliba1l6n9la524a-scientific-0.3.8.1.drv",
     "module": "nix_scientific",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scientific"
+  },
+  "scientifica": {
+    "attr": "scientifica",
+    "module": "nix_scientifica",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scientifica"
   },
   "scikit-build": {
     "attr": "dependency:/nix/store/dnnnahcxc73k1is74ak057fi1scly9jp-python3.14-scikit-build-0.19.1.drv",
@@ -154621,26 +154675,86 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scikit_learn"
   },
+  "scilab-bin": {
+    "attr": "scilab-bin",
+    "module": "nix_scilab_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scilab_bin"
+  },
+  "scilla": {
+    "attr": "scilla",
+    "module": "nix_scilla",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scilla"
+  },
+  "scimark": {
+    "attr": "scimark",
+    "module": "nix_scimark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scimark"
+  },
+  "scion": {
+    "attr": "scion",
+    "module": "nix_scion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scion"
+  },
+  "scion-apps": {
+    "attr": "scion-apps",
+    "module": "nix_scion_apps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scion_apps"
+  },
+  "scion-bootstrapper": {
+    "attr": "scion-bootstrapper",
+    "module": "nix_scion_bootstrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scion_bootstrapper"
+  },
+  "scip": {
+    "attr": "scip",
+    "module": "nix_scip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scip"
+  },
+  "scip-go": {
+    "attr": "scip-go",
+    "module": "nix_scip_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scip_go"
+  },
+  "scipopt-gcg": {
+    "attr": "scipopt-gcg",
+    "module": "nix_scipopt_gcg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scipopt_gcg"
+  },
   "scipopt-papilo": {
-    "attr": "dependency:/nix/store/gx02jmz2mrq0v53r46ancn2xi7an53aw-scipopt-papilo-3.0.1.drv",
+    "attr": "scipopt-papilo",
     "module": "nix_scipopt_papilo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scipopt_papilo"
   },
   "scipopt-scip": {
-    "attr": "dependency:/nix/store/xnmyqinj1ps1137p3ch765qzq9z27gc9-scipopt-scip-10.0.3.drv",
+    "attr": "scipopt-scip",
     "module": "nix_scipopt_scip",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scipopt_scip"
   },
   "scipopt-soplex": {
-    "attr": "dependency:/nix/store/k08s27x2gfd08m6g74rp3bq6j7vh90al-scipopt-soplex-8.1.0.drv",
+    "attr": "scipopt-soplex",
     "module": "nix_scipopt_soplex",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scipopt_soplex"
   },
+  "scipopt-ug": {
+    "attr": "scipopt-ug",
+    "module": "nix_scipopt_ug",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scipopt_ug"
+  },
   "scipopt-zimpl": {
-    "attr": "dependency:/nix/store/hj0r7dai5bi6azzdf0r62658zpflz4x8-scipopt-zimpl-3.7.0.drv",
+    "attr": "scipopt-zimpl",
     "module": "nix_scipopt_zimpl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scipopt_zimpl"
@@ -154650,6 +154764,12 @@
     "module": "nix_scipy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scipy"
+  },
+  "scite": {
+    "attr": "scite",
+    "module": "nix_scite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scite"
   },
   "scitokens-cpp": {
     "attr": "dependency:/nix/store/kp6x1cqs62g7qmljyh71qfkgraz7ky01-scitokens-cpp-1.4.1.drv",

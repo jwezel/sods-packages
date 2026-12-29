@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_cram import nix_cram
 from sods_packages.imported.nix_git_minimal import nix_git_minimal
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_boxfort = package(
   name='boxfort',
@@ -22,6 +25,9 @@ nix_boxfort = package(
   inputs=(
     nix_cram,
     nix_git_minimal,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Convenient & cross-platform sandboxing C library',

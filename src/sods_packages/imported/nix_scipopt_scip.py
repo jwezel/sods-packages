@@ -15,6 +15,7 @@ from sods_packages.imported.nix_scipopt_papilo import nix_scipopt_papilo
 from sods_packages.imported.nix_scipopt_zimpl import nix_scipopt_zimpl
 from sods_packages.imported.nix_scipopt_soplex import nix_scipopt_soplex
 from sods_packages.imported.nix_onetbb import nix_onetbb
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_scipopt_scip = package(
   name='scipopt-scip',
@@ -39,6 +40,7 @@ nix_scipopt_scip = package(
     nix_scipopt_zimpl,
     nix_scipopt_soplex,
     nix_onetbb,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Solving Constraint Integer Programs',
