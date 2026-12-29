@@ -4,6 +4,9 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_libsndfile import nix_libsndfile
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_aptdec = package(
   name='aptdec',
@@ -18,6 +21,11 @@ nix_aptdec = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_libsndfile,
+    nix_cmake,
+    nix_libpng_apng,
+  ),
   impure_host_toolchain=True,
   synopsis='NOAA APT satellite imagery decoding library',
   home_page='https://github.com/Xerbo/aptdec',

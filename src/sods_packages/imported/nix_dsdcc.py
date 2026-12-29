@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_mbelib import nix_mbelib
 from sods_packages.imported.nix_serialdv import nix_serialdv
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_dsdcc = package(
   name='dsdcc',
@@ -21,6 +22,7 @@ nix_dsdcc = package(
   inputs=(
     nix_mbelib,
     nix_serialdv,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Digital Speech Decoder (DSD) rewritten as a C++ library',

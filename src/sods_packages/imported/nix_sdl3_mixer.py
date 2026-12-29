@@ -16,6 +16,9 @@ from sods_packages.imported.nix_libsndfile import nix_libsndfile
 from sods_packages.imported.nix_libogg import nix_libogg
 from sods_packages.imported.nix_timidity import nix_timidity
 from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
+from sods_packages.imported.nix_libopus import nix_libopus
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_sdl3_mixer = package(
   name='sdl3-mixer',
@@ -42,6 +45,9 @@ nix_sdl3_mixer = package(
     nix_libogg,
     nix_timidity,
     nix_fluidsynth,
+    nix_libopus,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='SDL audio mixer library for SDL3',

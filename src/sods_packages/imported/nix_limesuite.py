@@ -8,6 +8,8 @@ from sods_packages.imported.nix_gnuplot import nix_gnuplot
 from sods_packages.imported.nix_soapysdr import nix_soapysdr
 from sods.pkgs import sqlite
 from sods_packages.imported.nix_libusb import nix_libusb
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_limesuite = package(
   name='limesuite',
@@ -25,6 +27,8 @@ nix_limesuite = package(
     nix_soapysdr,
     sqlite,
     nix_libusb,
+    nix_systemd_minimal_libs,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Driver and GUI for LMS7002M-based SDR platforms',

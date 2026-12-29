@@ -155270,22 +155270,19 @@
     "variable": "nix_sdl_jstest"
   },
   "sdl-kitchensink": {
-    "attr": "dependency:/nix/store/cbdc88pqp6n0bxfaspwz323yycb6il2b-sdl-kitchensink-1.0.13.drv",
+    "attr": "sdl-kitchensink",
     "module": "nix_sdl_kitchensink",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl_kitchensink"
   },
   "sdl12-compat": {
-    "aliases": [
-      "SDL_compat"
-    ],
-    "attr": "SDL",
+    "attr": "sdl12-compat",
     "module": "nix_sdl12_compat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl12_compat"
   },
   "sdl2-compat": {
-    "attr": "SDL2",
+    "attr": "sdl2-compat",
     "module": "nix_sdl2_compat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl2_compat"
@@ -155297,40 +155294,129 @@
     "variable": "nix_sdl2_pango"
   },
   "sdl3": {
-    "attr": "dependency:/nix/store/578wg0azlswqsw5ma0cdbizvxcpp9vd3-sdl3-3.4.20.drv",
+    "attr": "sdl3",
     "module": "nix_sdl3",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl3"
   },
   "sdl3-image": {
-    "attr": "dependency:/nix/store/1abl7ghqf712l3si35m9krnwiiybgvmd-sdl3-image-3.4.10.drv",
+    "attr": "sdl3-image",
     "module": "nix_sdl3_image",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl3_image"
   },
   "sdl3-mixer": {
-    "attr": "dependency:/nix/store/my69mfbzpadi4j40hncxm8ngl64bz57r-sdl3-mixer-3.2.6.drv",
+    "attr": "sdl3-mixer",
     "module": "nix_sdl3_mixer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl3_mixer"
   },
   "sdl3-net": {
-    "attr": "dependency:/nix/store/7ljxf7fh51vsi3kdbp4gfwvxwdgz81yd-sdl3-net-3.2.0.drv",
+    "attr": "sdl3-net",
     "module": "nix_sdl3_net",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl3_net"
   },
+  "sdl3-shadercross": {
+    "attr": "sdl3-shadercross",
+    "module": "nix_sdl3_shadercross",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdl3_shadercross"
+  },
   "sdl3-ttf": {
-    "attr": "dependency:/nix/store/qfdmbg66rx94f894kzdzhvmq0b9cp98v-sdl3-ttf-3.2.2.drv",
+    "attr": "sdl3-ttf",
     "module": "nix_sdl3_ttf",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl3_ttf"
   },
   "sdl_gamecontrollerdb": {
-    "attr": "dependency:/nix/store/gdwwa0pid4mfmksxp660r6dwahkgv2wj-sdl_gamecontrollerdb-0-unstable-2026-12-03.drv",
+    "attr": "sdl_gamecontrollerdb",
     "module": "nix_sdl_gamecontrollerdb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sdl_gamecontrollerdb"
+  },
+  "sdlookup": {
+    "attr": "sdlookup",
+    "module": "nix_sdlookup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdlookup"
+  },
+  "sdlpop": {
+    "attr": "sdlpop",
+    "module": "nix_sdlpop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdlpop"
+  },
+  "sdparm": {
+    "attr": "sdparm",
+    "module": "nix_sdparm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdparm"
+  },
+  "sdr-j-fm": {
+    "attr": "sdr-j-fm",
+    "module": "nix_sdr_j_fm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdr_j_fm"
+  },
+  "sdrangel": {
+    "attr": "sdrangel",
+    "module": "nix_sdrangel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdrangel"
+  },
+  "sdrplay": {
+    "attr": "sdrplay",
+    "module": "nix_sdrplay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdrplay"
+  },
+  "sdrpp": {
+    "attr": "sdrpp",
+    "module": "nix_sdrpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sdrpp"
+  },
+  "sea-orm-cli": {
+    "attr": "sea-orm-cli",
+    "module": "nix_sea_orm_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sea_orm_cli"
+  },
+  "seabios": {
+    "aliases": [
+      "seabios-coreboot",
+      "seabios-csm",
+      "seabios-qemu"
+    ],
+    "attr": "seabios",
+    "module": "nix_seabios",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seabios"
+  },
+  "seabird": {
+    "attr": "seabird",
+    "module": "nix_seabird",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seabird"
+  },
+  "seadrive-fuse": {
+    "attr": "seadrive-fuse",
+    "module": "nix_seadrive_fuse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seadrive_fuse"
+  },
+  "seadrive-gui": {
+    "attr": "seadrive-gui",
+    "module": "nix_seadrive_gui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seadrive_gui"
+  },
+  "seafile-shared": {
+    "attr": "dependency:/nix/store/nx8ks2ckcd2mqgkzf2lwy4s03m1hw7p4-seafile-shared-9.0.20.drv",
+    "module": "nix_seafile_shared",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_seafile_shared"
   },
   "seatd": {
     "attr": "dependency:/nix/store/f6vhjnw2xjndpzjf6p1ngz2nm6q0g7aj-seatd-0.9.3.drv",
@@ -155739,6 +155825,12 @@
     "module": "nix_sg3_utils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sg3_utils"
+  },
+  "sgp4": {
+    "attr": "dependency:/nix/store/ix8986nyndg62g64x9zbrrd0jg8rq2vl-sgp4-unstable-2022-11-13.drv",
+    "module": "nix_sgp4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sgp4"
   },
   "sh": {
     "attr": "dependency:/nix/store/hdi9lzwq3nq41gy3cakvgsbzhcrpqq2j-python3.14-sh-2.3.0.drv",
@@ -156915,6 +157007,12 @@
     "module": "nix_spidermonkey",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_spidermonkey"
+  },
+  "spirv-cross": {
+    "attr": "dependency:/nix/store/79a7g5da7b775lxc6gd42miz60rmagx6-spirv-cross-1.4.363.0.drv",
+    "module": "nix_spirv_cross",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spirv_cross"
   },
   "spirv-headers": {
     "attr": "dependency:/nix/store/vihyhc0az4k4j7a6cmd4a415zjs823vb-spirv-headers-1.4.363.0.drv",

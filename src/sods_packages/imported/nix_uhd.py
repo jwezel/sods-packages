@@ -13,6 +13,19 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_grpc import nix_grpc
 from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_uhd = package(
   name='uhd',
@@ -36,6 +49,19 @@ nix_uhd = package(
     nix_openssl,
     nix_grpc,
     nix_requests,
+    nix_idna,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_re2,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_icu4c,
+    nix_systemd_minimal_libs,
+    nix_urllib3,
+    nix_abseil_cpp,
+    nix_cmake,
+    nix_python3,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='USRP Hardware Driver (for Software Defined Radio)',

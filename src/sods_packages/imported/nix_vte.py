@@ -68,6 +68,8 @@ from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_graphene import nix_graphene
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
 
 nix_vte = package(
   name='vte',
@@ -144,6 +146,8 @@ nix_vte = package(
     nix_libffi,
     nix_libjpeg_turbo,
     nix_libxinerama,
+    nix_graphene,
+    nix_vulkan_loader,
   ),
   impure_host_toolchain=True,
   synopsis='Library implementing a terminal emulator widget for GTK',

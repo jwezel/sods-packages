@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libuv import nix_libuv
 from sods.pkgs import zlib
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libwebsockets = package(
   name='libwebsockets',
@@ -24,6 +25,7 @@ nix_libwebsockets = package(
     nix_libuv,
     zlib,
     nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Light, portable C library for websockets',

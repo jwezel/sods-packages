@@ -9,6 +9,15 @@ from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_plutosvg import nix_plutosvg
 from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_plutovg import nix_plutovg
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_sdl3_ttf = package(
   name='sdl3-ttf',
@@ -27,6 +36,15 @@ nix_sdl3_ttf = package(
     nix_freetype,
     nix_plutosvg,
     nix_glib_2_90_1,
+    nix_brotli,
+    nix_plutovg,
+    nix_gettext,
+    nix_graphite2,
+    nix_cmake,
+    nix_glib,
+    nix_libpng_apng,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='SDL TrueType font library',

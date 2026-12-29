@@ -6,6 +6,7 @@ from sods.pkgs import bison, flex
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods.pkgs.phases import Phase, Shell
 
 _BUILD = Shell(Text('make -j${SODS_JOBS:-1} NOWERROR=TRUE'))
@@ -30,6 +31,9 @@ nix_acpica_tools = package(
   .replace('build', (_BUILD,))
   .replace('install', (_INSTALL,)),
   inputs=(flex, bison),
+  inputs=(
+    nix_gnum4,
+  ),
   impure_host_toolchain=True,
   synopsis='ACPICA Tools',
   home_page='https://www.acpica.org/',

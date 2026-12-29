@@ -25299,8 +25299,22 @@ from sods_packages.imported.nix_sdl3 import nix_sdl3
 from sods_packages.imported.nix_sdl3_image import nix_sdl3_image
 from sods_packages.imported.nix_sdl3_mixer import nix_sdl3_mixer
 from sods_packages.imported.nix_sdl3_net import nix_sdl3_net
+from sods_packages.imported.nix_sdl3_shadercross import nix_sdl3_shadercross
 from sods_packages.imported.nix_sdl3_ttf import nix_sdl3_ttf
 from sods_packages.imported.nix_sdl_gamecontrollerdb import nix_sdl_gamecontrollerdb
+from sods_packages.imported.nix_sdlookup import nix_sdlookup
+from sods_packages.imported.nix_sdlpop import nix_sdlpop
+from sods_packages.imported.nix_sdparm import nix_sdparm
+from sods_packages.imported.nix_sdr_j_fm import nix_sdr_j_fm
+from sods_packages.imported.nix_sdrangel import nix_sdrangel
+from sods_packages.imported.nix_sdrplay import nix_sdrplay
+from sods_packages.imported.nix_sdrpp import nix_sdrpp
+from sods_packages.imported.nix_sea_orm_cli import nix_sea_orm_cli
+from sods_packages.imported.nix_seabios import nix_seabios
+from sods_packages.imported.nix_seabird import nix_seabird
+from sods_packages.imported.nix_seadrive_fuse import nix_seadrive_fuse
+from sods_packages.imported.nix_seadrive_gui import nix_seadrive_gui
+from sods_packages.imported.nix_seafile_shared import nix_seafile_shared
 from sods_packages.imported.nix_seatd import nix_seatd
 from sods_packages.imported.nix_secp256k1 import nix_secp256k1
 from sods_packages.imported.nix_secretstorage import nix_secretstorage
@@ -25369,6 +25383,7 @@ from sods_packages.imported.nix_sfml import nix_sfml
 from sods_packages.imported.nix_sfml_3_0_2 import nix_sfml_3_0_2
 from sods_packages.imported.nix_sfsexp import nix_sfsexp
 from sods_packages.imported.nix_sg3_utils import nix_sg3_utils
+from sods_packages.imported.nix_sgp4 import nix_sgp4
 from sods_packages.imported.nix_sh import nix_sh
 from sods_packages.imported.nix_sha import nix_sha
 from sods_packages.imported.nix_shader_slang import nix_shader_slang
@@ -25565,6 +25580,7 @@ from sods_packages.imported.nix_spice import nix_spice
 from sods_packages.imported.nix_spice_gtk import nix_spice_gtk
 from sods_packages.imported.nix_spice_protocol import nix_spice_protocol
 from sods_packages.imported.nix_spidermonkey import nix_spidermonkey
+from sods_packages.imported.nix_spirv_cross import nix_spirv_cross
 from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
 from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
 from sods_packages.imported.nix_spla import nix_spla
@@ -51995,8 +52011,22 @@ PACKAGES: Map[str, Package] = Map([
   ('sdl3-image', nix_sdl3_image),
   ('sdl3-mixer', nix_sdl3_mixer),
   ('sdl3-net', nix_sdl3_net),
+  ('sdl3-shadercross', nix_sdl3_shadercross),
   ('sdl3-ttf', nix_sdl3_ttf),
   ('sdl_gamecontrollerdb', nix_sdl_gamecontrollerdb),
+  ('sdlookup', nix_sdlookup),
+  ('sdlpop', nix_sdlpop),
+  ('sdparm', nix_sdparm),
+  ('sdr-j-fm', nix_sdr_j_fm),
+  ('sdrangel', nix_sdrangel),
+  ('sdrplay', nix_sdrplay),
+  ('sdrpp', nix_sdrpp),
+  ('sea-orm-cli', nix_sea_orm_cli),
+  ('seabios', nix_seabios),
+  ('seabird', nix_seabird),
+  ('seadrive-fuse', nix_seadrive_fuse),
+  ('seadrive-gui', nix_seadrive_gui),
+  ('seafile-shared', nix_seafile_shared),
   ('seatd', nix_seatd),
   ('secp256k1', nix_secp256k1),
   ('secretstorage', nix_secretstorage),
@@ -52065,6 +52095,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sfml-3.0.2', nix_sfml_3_0_2),
   ('sfsexp', nix_sfsexp),
   ('sg3_utils', nix_sg3_utils),
+  ('sgp4', nix_sgp4),
   ('sh', nix_sh),
   ('sha', nix_sha),
   ('shader-slang', nix_shader_slang),
@@ -52261,6 +52292,7 @@ PACKAGES: Map[str, Package] = Map([
   ('spice-gtk', nix_spice_gtk),
   ('spice-protocol', nix_spice_protocol),
   ('spidermonkey', nix_spidermonkey),
+  ('spirv-cross', nix_spirv_cross),
   ('spirv-headers', nix_spirv_headers),
   ('spirv-tools', nix_spirv_tools),
   ('spla', nix_spla),

@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libass import nix_libass
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_sdl_kitchensink = package(
   name='sdl-kitchensink',
@@ -26,6 +27,7 @@ nix_sdl_kitchensink = package(
     nix_doxygen,
     nix_sdl2_compat,
     nix_ffmpeg,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='FFmpeg and SDL2 based library for audio and video playback',

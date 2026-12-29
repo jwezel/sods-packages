@@ -10,6 +10,16 @@ from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libjxl import nix_libjxl
 from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_dav1d import nix_dav1d
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libhwy import nix_libhwy
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libyuv import nix_libyuv
+from sods_packages.imported.nix_libvmaf import nix_libvmaf
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libaom import nix_libaom
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_sdl3_image = package(
   name='sdl3-image',
@@ -30,6 +40,16 @@ nix_sdl3_image = package(
     nix_libjxl,
     nix_libtiff,
     nix_libpng_apng,
+    nix_dav1d,
+    nix_brotli,
+    nix_libhwy,
+    nix_lerc,
+    nix_libyuv,
+    nix_libvmaf,
+    nix_cmake,
+    nix_libaom,
+    nix_libdeflate,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='SDL image library',
