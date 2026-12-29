@@ -26963,19 +26963,39 @@ from sods_packages.imported.nix_sqlboiler_crbd import nix_sqlboiler_crbd
 from sods_packages.imported.nix_sqlc import nix_sqlc
 from sods_packages.imported.nix_sqlcheck import nix_sqlcheck
 from sods_packages.imported.nix_sqlcipher import nix_sqlcipher
+from sods_packages.imported.nix_sqlcl import nix_sqlcl
+from sods_packages.imported.nix_sqlcmd import nix_sqlcmd
+from sods_packages.imported.nix_sqld import nix_sqld
+from sods_packages.imported.nix_sqldef import nix_sqldef
+from sods_packages.imported.nix_sqldiff import nix_sqldiff
+from sods_packages.imported.nix_sqlfluff import nix_sqlfluff
 from sods_packages.imported.nix_sqlframe import nix_sqlframe
 from sods_packages.imported.nix_sqlglot import nix_sqlglot
+from sods_packages.imported.nix_sqlint import nix_sqlint
+from sods_packages.imported.nix_sqlit_tui import nix_sqlit_tui
+from sods_packages.imported.nix_sqlite_analyzer import nix_sqlite_analyzer
 from sods_packages.imported.nix_sqlite_connector_odbc import nix_sqlite_connector_odbc
+from sods_packages.imported.nix_sqlite_interactive import nix_sqlite_interactive
+from sods_packages.imported.nix_sqlite_jdbc import nix_sqlite_jdbc
+from sods_packages.imported.nix_sqlite_modern_cpp import nix_sqlite_modern_cpp
 from sods_packages.imported.nix_sqlite_net_pcl import nix_sqlite_net_pcl
+from sods_packages.imported.nix_sqlite_rsync import nix_sqlite_rsync
 from sods_packages.imported.nix_sqlite_simple import nix_sqlite_simple
+from sods_packages.imported.nix_sqlite_utils import nix_sqlite_utils
 from sods_packages.imported.nix_sqlite_vec import nix_sqlite_vec
+from sods_packages.imported.nix_sqlite_vss import nix_sqlite_vss
+from sods_packages.imported.nix_sqlite_web import nix_sqlite_web
 from sods_packages.imported.nix_sqlite3 import nix_sqlite3
 from sods_packages.imported.nix_sqlite3_2_5_0 import nix_sqlite3_2_5_0
 from sods_packages.imported.nix_sqlite3_3_5_0 import nix_sqlite3_3_5_0
 from sods_packages.imported.nix_sqlite3_3_5_2 import nix_sqlite3_3_5_2
 from sods_packages.imported.nix_sqlite3_3_9_2 import nix_sqlite3_3_9_2
+from sods_packages.imported.nix_sqlite3_to_mysql import nix_sqlite3_to_mysql
 from sods_packages.imported.nix_sqlite3_flutter_libs import nix_sqlite3_flutter_libs
 from sods_packages.imported.nix_sqlite_orm import nix_sqlite_orm
+from sods_packages.imported.nix_sqlitebrowser import nix_sqlitebrowser
+from sods_packages.imported.nix_sqlitecpp import nix_sqlitecpp
+from sods_packages.imported.nix_sqlline import nix_sqlline
 from sods_packages.imported.nix_sqlparse import nix_sqlparse
 from sods_packages.imported.nix_squashfs_tools import nix_squashfs_tools
 from sods_packages.imported.nix_squashfuse import nix_squashfuse
@@ -55071,19 +55091,39 @@ PACKAGES: Map[str, Package] = Map([
   ('sqlc', nix_sqlc),
   ('sqlcheck', nix_sqlcheck),
   ('sqlcipher', nix_sqlcipher),
+  ('sqlcl', nix_sqlcl),
+  ('sqlcmd', nix_sqlcmd),
+  ('sqld', nix_sqld),
+  ('sqldef', nix_sqldef),
+  ('sqldiff', nix_sqldiff),
+  ('sqlfluff', nix_sqlfluff),
   ('sqlframe', nix_sqlframe),
   ('sqlglot', nix_sqlglot),
+  ('sqlint', nix_sqlint),
+  ('sqlit-tui', nix_sqlit_tui),
+  ('sqlite-analyzer', nix_sqlite_analyzer),
   ('sqlite-connector-odbc', nix_sqlite_connector_odbc),
+  ('sqlite-interactive', nix_sqlite_interactive),
+  ('sqlite-jdbc', nix_sqlite_jdbc),
+  ('sqlite-modern-cpp', nix_sqlite_modern_cpp),
   ('sqlite-net-pcl', nix_sqlite_net_pcl),
+  ('sqlite-rsync', nix_sqlite_rsync),
   ('sqlite-simple', nix_sqlite_simple),
+  ('sqlite-utils', nix_sqlite_utils),
   ('sqlite-vec', nix_sqlite_vec),
+  ('sqlite-vss', nix_sqlite_vss),
+  ('sqlite-web', nix_sqlite_web),
   ('sqlite3', nix_sqlite3),
   ('sqlite3-2.5.0', nix_sqlite3_2_5_0),
   ('sqlite3-3.5.0', nix_sqlite3_3_5_0),
   ('sqlite3-3.5.2', nix_sqlite3_3_5_2),
   ('sqlite3-3.9.2', nix_sqlite3_3_9_2),
+  ('sqlite3-to-mysql', nix_sqlite3_to_mysql),
   ('sqlite3_flutter_libs', nix_sqlite3_flutter_libs),
   ('sqlite_orm', nix_sqlite_orm),
+  ('sqlitebrowser', nix_sqlitebrowser),
+  ('sqlitecpp', nix_sqlitecpp),
+  ('sqlline', nix_sqlline),
   ('sqlparse', nix_sqlparse),
   ('squashfs-tools', nix_squashfs_tools),
   ('squashfuse', nix_squashfuse),

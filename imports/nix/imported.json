@@ -101445,12 +101445,18 @@
     "variable": "nix_lethe"
   },
   "letos": {
+    "aliases": [
+      "sqlitestudio"
+    ],
     "attr": "letos",
     "module": "nix_letos",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_letos"
   },
   "letos-plugins": {
+    "aliases": [
+      "sqlitestudio-plugins"
+    ],
     "attr": "letos-plugins",
     "module": "nix_letos_plugins",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -165487,6 +165493,42 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlcipher"
   },
+  "sqlcl": {
+    "attr": "sqlcl",
+    "module": "nix_sqlcl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlcl"
+  },
+  "sqlcmd": {
+    "attr": "sqlcmd",
+    "module": "nix_sqlcmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlcmd"
+  },
+  "sqld": {
+    "attr": "sqld",
+    "module": "nix_sqld",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqld"
+  },
+  "sqldef": {
+    "attr": "sqldef",
+    "module": "nix_sqldef",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqldef"
+  },
+  "sqldiff": {
+    "attr": "sqldiff",
+    "module": "nix_sqldiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqldiff"
+  },
+  "sqlfluff": {
+    "attr": "sqlfluff",
+    "module": "nix_sqlfluff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlfluff"
+  },
   "sqlframe": {
     "attr": "dependency:/nix/store/1dmv21pjjs2w9n6bsxdvc60164jczqll-python3.14-sqlframe-3.46.2.drv",
     "module": "nix_sqlframe",
@@ -165499,11 +165541,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlglot"
   },
+  "sqlint": {
+    "attr": "sqlint",
+    "module": "nix_sqlint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlint"
+  },
+  "sqlit-tui": {
+    "attr": "sqlit-tui",
+    "module": "nix_sqlit_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlit_tui"
+  },
+  "sqlite-analyzer": {
+    "attr": "sqlite-analyzer",
+    "module": "nix_sqlite_analyzer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlite_analyzer"
+  },
   "sqlite-connector-odbc": {
     "attr": "dependency:/nix/store/0gy4090awjrgdy624waxq1py8k1ynd42-sqlite-connector-odbc-0.99991.drv",
     "module": "nix_sqlite_connector_odbc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlite_connector_odbc"
+  },
+  "sqlite-interactive": {
+    "attr": "sqlite-interactive",
+    "module": "nix_sqlite_interactive",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlite_interactive"
+  },
+  "sqlite-jdbc": {
+    "attr": "sqlite-jdbc",
+    "module": "nix_sqlite_jdbc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlite_jdbc"
+  },
+  "sqlite-modern-cpp": {
+    "attr": "sqlite-modern-cpp",
+    "module": "nix_sqlite_modern_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlite_modern_cpp"
   },
   "sqlite-net-pcl": {
     "attr": "dependency:/nix/store/ki2hfjp4c3b4qx51p5ap1ll15k6hz8wf-sqlite-net-pcl-1.9.172.drv",
@@ -165511,17 +165589,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlite_net_pcl"
   },
+  "sqlite-rsync": {
+    "attr": "sqlite-rsync",
+    "module": "nix_sqlite_rsync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlite_rsync"
+  },
   "sqlite-simple": {
     "attr": "dependency:/nix/store/w0p3sh3jr2fmymyf5y6s51vq1yn1y319-sqlite-simple-0.4.19.0.drv",
     "module": "nix_sqlite_simple",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlite_simple"
   },
+  "sqlite-utils": {
+    "attr": "sqlite-utils",
+    "module": "nix_sqlite_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlite_utils"
+  },
   "sqlite-vec": {
-    "attr": "dependency:/nix/store/mi85508blb3iz93w9c4cshkcg6jn6h42-sqlite-vec-0.1.9.drv",
+    "attr": "sqlite-vec",
     "module": "nix_sqlite_vec",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlite_vec"
+  },
+  "sqlite-vss": {
+    "attr": "sqlite-vss",
+    "module": "nix_sqlite_vss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlite_vss"
+  },
+  "sqlite-web": {
+    "attr": "sqlite-web",
+    "module": "nix_sqlite_web",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlite_web"
   },
   "sqlite3": {
     "attr": "dependency:/nix/store/sivlmillypbvab0vydb0fj525jpk2840-ocaml5.5.2-sqlite3-5.4.2.drv",
@@ -165553,6 +165655,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlite3_3_9_2"
   },
+  "sqlite3-to-mysql": {
+    "attr": "sqlite3-to-mysql",
+    "module": "nix_sqlite3_to_mysql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlite3_to_mysql"
+  },
   "sqlite3_flutter_libs": {
     "attr": "dependency:/nix/store/l0izv4wvri2cgywmaws068xiydyfai2i-sqlite3_flutter_libs-0.6.0+eol.drv",
     "module": "nix_sqlite3_flutter_libs",
@@ -165560,10 +165668,28 @@
     "variable": "nix_sqlite3_flutter_libs"
   },
   "sqlite_orm": {
-    "attr": "dependency:/nix/store/4zsq6lpilihdjaqsk4976plxk5ayhqdi-sqlite_orm-1.9.1.drv",
+    "attr": "sqlite_orm",
     "module": "nix_sqlite_orm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlite_orm"
+  },
+  "sqlitebrowser": {
+    "attr": "sqlitebrowser",
+    "module": "nix_sqlitebrowser",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlitebrowser"
+  },
+  "sqlitecpp": {
+    "attr": "sqlitecpp",
+    "module": "nix_sqlitecpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlitecpp"
+  },
+  "sqlline": {
+    "attr": "sqlline",
+    "module": "nix_sqlline",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlline"
   },
   "sqlparse": {
     "attr": "dependency:/nix/store/bcm64m58zsi5y56585zilzzpkrywzyhr-python3.14-sqlparse-0.6.0.drv",

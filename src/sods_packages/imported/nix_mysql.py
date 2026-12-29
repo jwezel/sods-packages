@@ -21,6 +21,18 @@ from sods.pkgs import bison
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libedit import nix_libedit
 from sods.pkgs import zstd
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_mysql = package(
   name='mysql',
@@ -50,6 +62,18 @@ nix_mysql = package(
     nix_openssl,
     nix_libedit,
     zstd,
+    nix_krb5,
+    nix_gnum4,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_libpsl,
+    nix_abseil_cpp,
+    nix_nghttp2,
+    nix_protobuf,
+    nix_ngtcp2,
+    nix_cmake,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis="World's most popular open source database",
