@@ -15938,6 +15938,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_QBittorrent_Client"
   },
+  "QCDNUM": {
+    "attr": "qcdnum",
+    "module": "nix_QCDNUM",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_QCDNUM"
+  },
   "QRCoder": {
     "attr": "dependency:/nix/store/ssj5qn4nw74p0yycsww1lkg2r4xzqsyl-QRCoder-1.9.0.drv",
     "module": "nix_QRCoder",
@@ -140447,14 +140453,62 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qbom"
   },
+  "qboot": {
+    "attr": "qboot",
+    "module": "nix_qboot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qboot"
+  },
+  "qbootctl": {
+    "attr": "qbootctl",
+    "module": "nix_qbootctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qbootctl"
+  },
+  "qbs": {
+    "attr": "qbs",
+    "module": "nix_qbs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qbs"
+  },
+  "qc": {
+    "attr": "qc",
+    "module": "nix_qc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qc"
+  },
   "qca": {
     "attr": "dependency:/nix/store/qbwapx0nkykd6ma9a0vdz8za8x8d8bl7-qca-2.3.12.drv",
     "module": "nix_qca",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qca"
   },
+  "qca-swiss-army-knife": {
+    "attr": "qca-swiss-army-knife",
+    "module": "nix_qca_swiss_army_knife",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qca_swiss_army_knife"
+  },
+  "qcad": {
+    "attr": "qcad",
+    "module": "nix_qcad",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qcad"
+  },
+  "qcal": {
+    "attr": "qcal",
+    "module": "nix_qcal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qcal"
+  },
+  "qcard": {
+    "attr": "qcard",
+    "module": "nix_qcard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qcard"
+  },
   "qcbor": {
-    "attr": "dependency:/nix/store/ks7rr9d9773p4g1bbxmjplqdsbf194pq-qcbor-1.6.1.drv",
+    "attr": "qcbor",
     "module": "nix_qcbor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qcbor"
@@ -140495,17 +140549,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qcheck_stm"
   },
+  "qcm": {
+    "attr": "qcm",
+    "module": "nix_qcm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qcm"
+  },
+  "qcomicbook": {
+    "attr": "qcomicbook",
+    "module": "nix_qcomicbook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qcomicbook"
+  },
   "qcoro": {
     "attr": "dependency:/nix/store/7w9infm6k0188y4aarygyab048aq2k0f-qcoro-0.12.0.drv",
     "module": "nix_qcoro",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qcoro"
   },
+  "qcsuper": {
+    "attr": "qcsuper",
+    "module": "nix_qcsuper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qcsuper"
+  },
   "qcsxcad": {
-    "attr": "dependency:/nix/store/q31f8zhnhhld3nmw707jm9czkp9iw0p1-qcsxcad-0.6.3.drv",
+    "attr": "qcsxcad",
     "module": "nix_qcsxcad",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qcsxcad"
+  },
+  "qctools": {
+    "attr": "qctools",
+    "module": "nix_qctools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qctools"
   },
   "qdarkstyle": {
     "attr": "dependency:/nix/store/plpxgm3g9vi2wr9bk6i2mbs78m0rpacn-python3.14-qdarkstyle-3.2.3.drv",
@@ -140513,11 +140591,59 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qdarkstyle"
   },
+  "qdelay": {
+    "attr": "qdelay",
+    "module": "nix_qdelay",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qdelay"
+  },
+  "qdigidoc": {
+    "attr": "qdigidoc",
+    "module": "nix_qdigidoc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qdigidoc"
+  },
+  "qdirstat": {
+    "attr": "qdirstat",
+    "module": "nix_qdirstat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qdirstat"
+  },
+  "qdiskinfo": {
+    "attr": "qdiskinfo",
+    "module": "nix_qdiskinfo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qdiskinfo"
+  },
+  "qdjango": {
+    "attr": "qdjango",
+    "module": "nix_qdjango",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qdjango"
+  },
+  "qdl": {
+    "attr": "qdl",
+    "module": "nix_qdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qdl"
+  },
   "qdldl": {
-    "attr": "dependency:/nix/store/0pz1vqh0yg19505q4m33rw4m6390hz7q-qdldl-0.1.9.drv",
+    "attr": "qdldl",
     "module": "nix_qdldl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qdldl"
+  },
+  "qdmr": {
+    "attr": "qdmr",
+    "module": "nix_qdmr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qdmr"
+  },
+  "qdng": {
+    "attr": "qdng",
+    "module": "nix_qdng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qdng"
   },
   "qemu": {
     "attr": "dependency:/nix/store/0rr56rb0nicc94rjbhrmhkv10z88iz8l-qemu-11.1.2.drv",
@@ -144361,6 +144487,12 @@
     "module": "nix_smartctl_exporter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_smartctl_exporter"
+  },
+  "smartmontools": {
+    "attr": "dependency:/nix/store/36jsj1d84z8zvr080ggsdpfnjd47vm4k-smartmontools-7.5.drv",
+    "module": "nix_smartmontools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_smartmontools"
   },
   "smartypants": {
     "attr": "dependency:/nix/store/g0kbv0yn8mv8s1z53wf5wqsa2ab8i6jl-python3.14-smartypants-2.0.2.drv",

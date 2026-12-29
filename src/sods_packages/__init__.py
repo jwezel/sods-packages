@@ -2656,6 +2656,7 @@ from sods_packages.imported.nix_Protocol_Redis import nix_Protocol_Redis
 from sods_packages.imported.nix_Protocol_Redis_Faster import nix_Protocol_Redis_Faster
 from sods_packages.imported.nix_PyF import nix_PyF
 from sods_packages.imported.nix_QBittorrent_Client import nix_QBittorrent_Client
+from sods_packages.imported.nix_QCDNUM import nix_QCDNUM
 from sods_packages.imported.nix_QRCoder import nix_QRCoder
 from sods_packages.imported.nix_Qoi_NetStandard import nix_Qoi_NetStandard
 from sods_packages.imported.nix_Quartz import nix_Quartz
@@ -22867,7 +22868,15 @@ from sods_packages.imported.nix_qbittorrent_enhanced import nix_qbittorrent_enha
 from sods_packages.imported.nix_qbittorrent_enhanced_nox import nix_qbittorrent_enhanced_nox
 from sods_packages.imported.nix_qbittorrent_nox import nix_qbittorrent_nox
 from sods_packages.imported.nix_qbom import nix_qbom
+from sods_packages.imported.nix_qboot import nix_qboot
+from sods_packages.imported.nix_qbootctl import nix_qbootctl
+from sods_packages.imported.nix_qbs import nix_qbs
+from sods_packages.imported.nix_qc import nix_qc
 from sods_packages.imported.nix_qca import nix_qca
+from sods_packages.imported.nix_qca_swiss_army_knife import nix_qca_swiss_army_knife
+from sods_packages.imported.nix_qcad import nix_qcad
+from sods_packages.imported.nix_qcal import nix_qcal
+from sods_packages.imported.nix_qcard import nix_qcard
 from sods_packages.imported.nix_qcbor import nix_qcbor
 from sods_packages.imported.nix_qcheck import nix_qcheck
 from sods_packages.imported.nix_qcheck_alcotest import nix_qcheck_alcotest
@@ -22875,10 +22884,22 @@ from sods_packages.imported.nix_qcheck_core import nix_qcheck_core
 from sods_packages.imported.nix_qcheck_multicoretests_util import nix_qcheck_multicoretests_util
 from sods_packages.imported.nix_qcheck_ounit import nix_qcheck_ounit
 from sods_packages.imported.nix_qcheck_stm import nix_qcheck_stm
+from sods_packages.imported.nix_qcm import nix_qcm
+from sods_packages.imported.nix_qcomicbook import nix_qcomicbook
 from sods_packages.imported.nix_qcoro import nix_qcoro
+from sods_packages.imported.nix_qcsuper import nix_qcsuper
 from sods_packages.imported.nix_qcsxcad import nix_qcsxcad
+from sods_packages.imported.nix_qctools import nix_qctools
 from sods_packages.imported.nix_qdarkstyle import nix_qdarkstyle
+from sods_packages.imported.nix_qdelay import nix_qdelay
+from sods_packages.imported.nix_qdigidoc import nix_qdigidoc
+from sods_packages.imported.nix_qdirstat import nix_qdirstat
+from sods_packages.imported.nix_qdiskinfo import nix_qdiskinfo
+from sods_packages.imported.nix_qdjango import nix_qdjango
+from sods_packages.imported.nix_qdl import nix_qdl
 from sods_packages.imported.nix_qdldl import nix_qdldl
+from sods_packages.imported.nix_qdmr import nix_qdmr
+from sods_packages.imported.nix_qdng import nix_qdng
 from sods_packages.imported.nix_qemu import nix_qemu
 from sods_packages.imported.nix_qemu_for_vm_tests import nix_qemu_for_vm_tests
 from sods_packages.imported.nix_qh3 import nix_qh3
@@ -23517,6 +23538,7 @@ from sods_packages.imported.nix_slop import nix_slop
 from sods_packages.imported.nix_small import nix_small
 from sods_packages.imported.nix_smallcheck import nix_smallcheck
 from sods_packages.imported.nix_smartctl_exporter import nix_smartctl_exporter
+from sods_packages.imported.nix_smartmontools import nix_smartmontools
 from sods_packages.imported.nix_smartypants import nix_smartypants
 from sods_packages.imported.nix_smbus_cffi import nix_smbus_cffi
 from sods_packages.imported.nix_smmap import nix_smmap
@@ -27388,6 +27410,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Protocol-Redis-Faster', nix_Protocol_Redis_Faster),
   ('PyF', nix_PyF),
   ('QBittorrent.Client', nix_QBittorrent_Client),
+  ('QCDNUM', nix_QCDNUM),
   ('QRCoder', nix_QRCoder),
   ('Qoi.NetStandard', nix_Qoi_NetStandard),
   ('Quartz', nix_Quartz),
@@ -47599,7 +47622,15 @@ PACKAGES: Map[str, Package] = Map([
   ('qbittorrent-enhanced-nox', nix_qbittorrent_enhanced_nox),
   ('qbittorrent-nox', nix_qbittorrent_nox),
   ('qbom', nix_qbom),
+  ('qboot', nix_qboot),
+  ('qbootctl', nix_qbootctl),
+  ('qbs', nix_qbs),
+  ('qc', nix_qc),
   ('qca', nix_qca),
+  ('qca-swiss-army-knife', nix_qca_swiss_army_knife),
+  ('qcad', nix_qcad),
+  ('qcal', nix_qcal),
+  ('qcard', nix_qcard),
   ('qcbor', nix_qcbor),
   ('qcheck', nix_qcheck),
   ('qcheck-alcotest', nix_qcheck_alcotest),
@@ -47607,10 +47638,22 @@ PACKAGES: Map[str, Package] = Map([
   ('qcheck-multicoretests-util', nix_qcheck_multicoretests_util),
   ('qcheck-ounit', nix_qcheck_ounit),
   ('qcheck-stm', nix_qcheck_stm),
+  ('qcm', nix_qcm),
+  ('qcomicbook', nix_qcomicbook),
   ('qcoro', nix_qcoro),
+  ('qcsuper', nix_qcsuper),
   ('qcsxcad', nix_qcsxcad),
+  ('qctools', nix_qctools),
   ('qdarkstyle', nix_qdarkstyle),
+  ('qdelay', nix_qdelay),
+  ('qdigidoc', nix_qdigidoc),
+  ('qdirstat', nix_qdirstat),
+  ('qdiskinfo', nix_qdiskinfo),
+  ('qdjango', nix_qdjango),
+  ('qdl', nix_qdl),
   ('qdldl', nix_qdldl),
+  ('qdmr', nix_qdmr),
+  ('qdng', nix_qdng),
   ('qemu', nix_qemu),
   ('qemu-for-vm-tests', nix_qemu_for_vm_tests),
   ('qh3', nix_qh3),
@@ -48249,6 +48292,7 @@ PACKAGES: Map[str, Package] = Map([
   ('small', nix_small),
   ('smallcheck', nix_smallcheck),
   ('smartctl_exporter', nix_smartctl_exporter),
+  ('smartmontools', nix_smartmontools),
   ('smartypants', nix_smartypants),
   ('smbus-cffi', nix_smbus_cffi),
   ('smmap', nix_smmap),
