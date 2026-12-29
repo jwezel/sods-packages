@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "run-npush",
   "error": "run-npush: missing source metadata",
+  "last_triage_at": "2026-12-29T10:27:53Z",
+  "last_triage_error": "hermes failed (exit 0) or build validation failed",
   "metadata": {
     "attr": "run-npush",
     "availableOnHost": true,
