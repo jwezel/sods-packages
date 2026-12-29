@@ -15,6 +15,14 @@ from sods_packages.imported.nix_xxhash import nix_xxhash
 from sods_packages.imported.nix_lcms2 import nix_lcms2
 from sods_packages.imported.nix_shaderc import nix_shaderc
 from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
+from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_glslang import nix_glslang
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libplacebo = package(
   name='libplacebo',
@@ -39,6 +47,14 @@ nix_libplacebo = package(
     nix_lcms2,
     nix_shaderc,
     nix_vulkan_loader,
+    nix_spirv_tools,
+    nix_markupsafe,
+    nix_glslang,
+    nix_xorgproto,
+    nix_meson,
+    nix_spirv_headers,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Reusable library for GPU-accelerated video/image rendering primitives',

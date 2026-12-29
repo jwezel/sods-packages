@@ -1,0 +1,51 @@
+{
+  "attr": "rss-bridge-cli",
+  "error": "rss-bridge-cli: missing source metadata",
+  "metadata": {
+    "attr": "rss-bridge-cli",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/p78ch09sss0zc9vmjf24qqdxhyaqjn3y-rss-bridge-cli.drv": {
+        "attr": "rss-bridge-cli",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Command-line interface for RSS-Bridge",
+        "doCheck": false,
+        "drvPath": "/nix/store/p78ch09sss0zc9vmjf24qqdxhyaqjn3y-rss-bridge-cli.drv",
+        "homepage": "https://github.com/RSS-Bridge/rss-bridge",
+        "license": "Unlicense",
+        "name": "rss-bridge-cli",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "rss-bridge-cli",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "2026-09-30"
+      }
+    },
+    "description": "Command-line interface for RSS-Bridge",
+    "doCheck": false,
+    "drvPath": "/nix/store/p78ch09sss0zc9vmjf24qqdxhyaqjn3y-rss-bridge-cli.drv",
+    "homepage": "https://github.com/RSS-Bridge/rss-bridge",
+    "license": "Unlicense",
+    "name": "rss-bridge-cli",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "rss-bridge-cli",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "2026-09-30"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

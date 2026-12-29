@@ -4,6 +4,63 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_ipython_pygments_lexers import nix_ipython_pygments_lexers
+from sods_packages.imported.nix_stack_data import nix_stack_data
+from sods_packages.imported.nix_pure_eval import nix_pure_eval
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_parameterized import nix_parameterized
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_tokenize_rt import nix_tokenize_rt
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pexpect import nix_pexpect
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_hatch_fancy_pypi_readme import nix_hatch_fancy_pypi_readme
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_traitlets import nix_traitlets
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_uvloop import nix_uvloop
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_hatch_vcs import nix_hatch_vcs
+from sods_packages.imported.nix_ptyprocess import nix_ptyprocess
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_flit_core import nix_flit_core
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_ipython import nix_ipython
+from sods_packages.imported.nix_parso import nix_parso
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_jedi import nix_jedi
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_matplotlib_inline import nix_matplotlib_inline
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_hatchling import nix_hatchling
 
 nix_black = package(
   name='black',
@@ -17,6 +74,65 @@ nix_black = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_frozenlist,
+    nix_packaging,
+    nix_toml,
+    nix_colorama,
+    nix_idna,
+    nix_vcs_versioning,
+    nix_ipython_pygments_lexers,
+    nix_stack_data,
+    nix_pure_eval,
+    nix_decorator,
+    nix_platformdirs,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_multidict,
+    nix_editables,
+    nix_mypy_extensions,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_parameterized,
+    nix_brotli,
+    nix_propcache,
+    nix_tokenize_rt,
+    nix_click,
+    nix_pexpect,
+    nix_pycares,
+    nix_hatch_fancy_pypi_readme,
+    nix_installer,
+    nix_setuptools_scm,
+    nix_asttokens,
+    nix_traitlets,
+    nix_trove_classifiers,
+    nix_aiosignal,
+    nix_pathspec,
+    nix_uvloop,
+    nix_executing,
+    nix_prompt_toolkit,
+    nix_aiohappyeyeballs,
+    nix_hatch_vcs,
+    nix_ptyprocess,
+    nix_cffi,
+    nix_flit_core,
+    nix_aiodns,
+    nix_ipython,
+    nix_parso,
+    nix_aiohttp,
+    nix_yarl,
+    nix_jedi,
+    nix_wcwidth,
+    nix_matplotlib_inline,
+    nix_psutil,
+    nix_tomlkit,
+    nix_python3,
+    nix_pytest,
+    nix_pycparser,
+    nix_hatchling,
+  ),
   impure_host_toolchain=True,
   synopsis='Uncompromising Python code formatter',
   home_page='https://github.com/psf/black',

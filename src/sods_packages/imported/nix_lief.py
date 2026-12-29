@@ -10,6 +10,14 @@ from sods_packages.imported.nix_pydantic import nix_pydantic
 from sods_packages.imported.nix_build import nix_build
 from sods_packages.imported.nix_pip import nix_pip
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_pyproject_hooks import nix_pyproject_hooks
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_lief = package(
   name='lief',
@@ -30,6 +38,14 @@ nix_lief = package(
     nix_build,
     nix_pip,
     nix_python3,
+    nix_packaging,
+    nix_typing_extensions,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_cmake,
+    nix_ninja,
+    nix_pyproject_hooks,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Library to Instrument Executable Formats',

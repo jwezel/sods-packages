@@ -7,6 +7,11 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_flit_core import nix_flit_core
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_flit_scm = package(
   name='flit-scm',
@@ -24,6 +29,11 @@ nix_flit_scm = package(
     nix_setuptools_scm,
     nix_flit_core,
     nix_python3,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='PEP 518 build backend that uses setuptools_scm to generate a version file from your version control system, then flit to build the package',

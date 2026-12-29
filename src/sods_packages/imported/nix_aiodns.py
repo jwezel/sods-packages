@@ -7,6 +7,12 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_pycares import nix_pycares
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_aiodns = package(
   name='aiodns',
@@ -24,6 +30,12 @@ nix_aiodns = package(
     nix_setuptools,
     nix_pycares,
     nix_python3,
+    nix_packaging,
+    nix_idna,
+    nix_wheel,
+    nix_installer,
+    nix_cffi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Simple DNS resolver for asyncio',

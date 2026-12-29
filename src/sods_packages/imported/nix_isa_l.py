@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_nasm import nix_nasm
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_isa_l = package(
   name='isa-l',
@@ -21,6 +22,7 @@ nix_isa_l = package(
   inputs=(
     zlib,
     nix_nasm,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of optimised low-level functions targeting storage applications',

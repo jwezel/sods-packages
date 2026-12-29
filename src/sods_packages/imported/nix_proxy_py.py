@@ -17,6 +17,31 @@ from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_gnumake import nix_gnumake
+from sods_packages.imported.nix_invoke import nix_invoke
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_bcrypt import nix_bcrypt
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pynacl import nix_pynacl
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_proxy_py = package(
   name='proxy-py',
@@ -44,6 +69,31 @@ nix_proxy_py = package(
     nix_pytest_asyncio,
     nix_requests,
     nix_python3,
+    nix_packaging,
+    nix_anyio,
+    nix_gnumake,
+    nix_invoke,
+    nix_idna,
+    nix_vcs_versioning,
+    nix_h11,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_setuptools,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_bcrypt,
+    nix_installer,
+    nix_urllib3,
+    nix_cffi,
+    nix_pynacl,
+    nix_pytest,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Python proxy framework',

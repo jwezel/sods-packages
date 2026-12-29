@@ -8,6 +8,9 @@ from sods_packages.imported.nix_ruamel_yaml_clib import nix_ruamel_yaml_clib
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_ruamel_base import nix_ruamel_base
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_ruamel_yaml = package(
   name='ruamel-yaml',
@@ -25,6 +28,9 @@ nix_ruamel_yaml = package(
     nix_setuptools,
     nix_ruamel_base,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='YAML parser/emitter that supports roundtrip preservation of comments, seq/map flow style, and map key order',

@@ -149268,11 +149268,146 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rsibreak"
   },
+  "rsign2": {
+    "attr": "rsign2",
+    "module": "nix_rsign2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsign2"
+  },
+  "rslint": {
+    "attr": "rslint",
+    "module": "nix_rslint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rslint"
+  },
+  "rsmangler": {
+    "attr": "rsmangler",
+    "module": "nix_rsmangler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsmangler"
+  },
+  "rsnapshot": {
+    "attr": "rsnapshot",
+    "module": "nix_rsnapshot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsnapshot"
+  },
+  "rsonpath": {
+    "attr": "rsonpath",
+    "module": "nix_rsonpath",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsonpath"
+  },
+  "rsop": {
+    "attr": "rsop",
+    "module": "nix_rsop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsop"
+  },
+  "rspamd": {
+    "attr": "rspamd",
+    "module": "nix_rspamd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rspamd"
+  },
+  "rspamd-trainer": {
+    "attr": "rspamd-trainer",
+    "module": "nix_rspamd_trainer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rspamd_trainer"
+  },
+  "rsrpc": {
+    "attr": "rsrpc",
+    "module": "nix_rsrpc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsrpc"
+  },
+  "rss-bridge": {
+    "attr": "rss-bridge",
+    "module": "nix_rss_bridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rss_bridge"
+  },
+  "rss2email": {
+    "attr": "rss2email",
+    "module": "nix_rss2email",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rss2email"
+  },
+  "rssguard": {
+    "attr": "rssguard",
+    "module": "nix_rssguard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rssguard"
+  },
+  "rsshub": {
+    "attr": "rsshub",
+    "module": "nix_rsshub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsshub"
+  },
+  "rsstail": {
+    "attr": "rsstail",
+    "module": "nix_rsstail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsstail"
+  },
+  "rsstail-py": {
+    "attr": "rsstail-py",
+    "module": "nix_rsstail_py",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rsstail_py"
+  },
+  "rst2html5": {
+    "attr": "rst2html5",
+    "module": "nix_rst2html5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rst2html5"
+  },
+  "rst2pdf": {
+    "attr": "rst2pdf",
+    "module": "nix_rst2pdf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rst2pdf"
+  },
+  "rstcheck": {
+    "aliases": [
+      "rstcheckWithSphinx"
+    ],
+    "attr": "rstcheck",
+    "module": "nix_rstcheck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rstcheck"
+  },
+  "rstfmt": {
+    "attr": "rstfmt",
+    "module": "nix_rstfmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rstfmt"
+  },
   "rstr": {
     "attr": "dependency:/nix/store/1ymj71926v2k94a1k8a4bkb88nrzx4ax-python3.14-rstr-4.0.0.drv",
     "module": "nix_rstr",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rstr"
+  },
+  "rstudio": {
+    "aliases": [
+      "rstudioWrapper"
+    ],
+    "attr": "rstudio",
+    "module": "nix_rstudio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rstudio"
+  },
+  "rstudio-server": {
+    "aliases": [
+      "rstudioServerWrapper"
+    ],
+    "attr": "rstudio-server",
+    "module": "nix_rstudio_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rstudio_server"
   },
   "rsync": {
     "attr": "dependency:/nix/store/prkp1rnrqwdjjsj98glf20g0r15chg85-rsync-3.5.2.drv",
@@ -151586,6 +151721,12 @@
     "module": "nix_socat",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_socat"
+  },
+  "soci": {
+    "attr": "dependency:/nix/store/w5d3ay9lzjzlmbmyhlrlc2k14z8ljd2k-soci-4.1.2.drv",
+    "module": "nix_soci",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_soci"
   },
   "social-auth-app-django": {
     "attr": "dependency:/nix/store/zbghfkxccqacmnkpxydsv82cfv2ihys6-python3.14-social-auth-app-django-6.0.1.drv",

@@ -9,6 +9,11 @@ from sods_packages.imported.nix_pillow import nix_pillow
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_reportlab = package(
   name='reportlab',
@@ -27,6 +32,11 @@ nix_reportlab = package(
     nix_setuptools,
     nix_freetype,
     nix_python3,
+    nix_packaging,
+    nix_brotli,
+    nix_wheel,
+    nix_installer,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Open Source Python library for generating PDFs and graphics',

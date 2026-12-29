@@ -9,6 +9,7 @@ from sods_packages.imported.nix_simde import nix_simde
 from sods_packages.imported.nix_ragel import nix_ragel
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_vectorscan = package(
   name='vectorscan',
@@ -27,6 +28,7 @@ nix_vectorscan = package(
     nix_ragel,
     nix_boost,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Portable fork of the high-performance regular expression matching library',

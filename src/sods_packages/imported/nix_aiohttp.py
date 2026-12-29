@@ -29,6 +29,30 @@ from sods_packages.imported.nix_aiodns import nix_aiodns
 from sods_packages.imported.nix_yarl import nix_yarl
 from sods_packages.imported.nix_freezegun import nix_freezegun
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_invoke import nix_invoke
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_paramiko import nix_paramiko
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_bcrypt import nix_bcrypt
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pynacl import nix_pynacl
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_aiohttp = package(
   name='aiohttp',
@@ -68,6 +92,30 @@ nix_aiohttp = package(
     nix_yarl,
     nix_freezegun,
     nix_python3,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_regex,
+    nix_invoke,
+    nix_idna,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_paramiko,
+    nix_wheel,
+    nix_iniconfig,
+    nix_bcrypt,
+    nix_pycares,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_cffi,
+    nix_pynacl,
+    nix_pytest,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Asynchronous HTTP Client/Server for Python and asyncio',

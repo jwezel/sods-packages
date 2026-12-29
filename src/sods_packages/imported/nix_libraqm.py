@@ -7,6 +7,12 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libraqm = package(
   name='libraqm',
@@ -23,6 +29,12 @@ nix_libraqm = package(
     nix_harfbuzz,
     nix_freetype,
     nix_fribidi,
+    nix_brotli,
+    nix_graphite2,
+    nix_meson,
+    nix_python3,
+    nix_libpng_apng,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Library for complex text layout',

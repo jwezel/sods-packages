@@ -46,6 +46,30 @@ from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_mujs import nix_mujs
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
+from sods_packages.imported.nix_libsamplerate import nix_libsamplerate
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_glslang import nix_glslang
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fftw_double import nix_fftw_double
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_mpv = package(
   name='mpv',
@@ -102,6 +126,30 @@ nix_mpv = package(
     nix_ffmpeg,
     nix_mujs,
     nix_mesa_libgbm,
+    nix_krb5,
+    nix_publicsuffix_list,
+    nix_attr,
+    nix_brotli,
+    nix_spirv_tools,
+    nix_libsamplerate,
+    nix_libssh2,
+    nix_libpsl,
+    nix_glslang,
+    nix_libcap,
+    nix_libxau,
+    nix_fftw_double,
+    nix_nghttp2,
+    nix_libxrender,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_xorgproto,
+    nix_meson,
+    nix_spirv_headers,
+    nix_libxfixes,
+    nix_nghttp3,
+    nix_libpng_apng,
+    nix_acl,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='General-purpose media player, fork of MPlayer and mplayer2',

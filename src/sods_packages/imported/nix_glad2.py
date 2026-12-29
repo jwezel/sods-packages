@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_jinja2 import nix_jinja2
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_glad2 = package(
   name='glad2',
@@ -23,6 +27,10 @@ nix_glad2 = package(
     nix_setuptools,
     nix_jinja2,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_markupsafe,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Multi-Language GL/GLES/EGL/GLX/WGL Loader-Generator based on the official specifications',

@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_uchardet = package(
   name='uchardet',
@@ -15,6 +16,9 @@ nix_uchardet = package(
   ),
   build_system=cmake_build_system,
   outputs=('bin', 'out', 'man', 'dev'),
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis="Mozilla's Universal Charset Detector C/C++ API",
   home_page='https://www.freedesktop.org/wiki/Software/uchardet/',

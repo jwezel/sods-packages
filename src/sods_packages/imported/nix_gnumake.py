@@ -5,6 +5,11 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_texinfo import nix_texinfo
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_gnumake = package(
   name='gnumake',
@@ -20,6 +25,11 @@ nix_gnumake = package(
   outputs=('out', 'man', 'info', 'doc', 'debug'),
   inputs=(
     nix_texinfo,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Tool to control the generation of non-source files from sources',

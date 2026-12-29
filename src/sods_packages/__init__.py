@@ -24308,7 +24308,28 @@ from sods_packages.imported.nix_rshell import nix_rshell
 from sods_packages.imported.nix_rshijack import nix_rshijack
 from sods_packages.imported.nix_rshim_user_space import nix_rshim_user_space
 from sods_packages.imported.nix_rsibreak import nix_rsibreak
+from sods_packages.imported.nix_rsign2 import nix_rsign2
+from sods_packages.imported.nix_rslint import nix_rslint
+from sods_packages.imported.nix_rsmangler import nix_rsmangler
+from sods_packages.imported.nix_rsnapshot import nix_rsnapshot
+from sods_packages.imported.nix_rsonpath import nix_rsonpath
+from sods_packages.imported.nix_rsop import nix_rsop
+from sods_packages.imported.nix_rspamd import nix_rspamd
+from sods_packages.imported.nix_rspamd_trainer import nix_rspamd_trainer
+from sods_packages.imported.nix_rsrpc import nix_rsrpc
+from sods_packages.imported.nix_rss_bridge import nix_rss_bridge
+from sods_packages.imported.nix_rss2email import nix_rss2email
+from sods_packages.imported.nix_rssguard import nix_rssguard
+from sods_packages.imported.nix_rsshub import nix_rsshub
+from sods_packages.imported.nix_rsstail import nix_rsstail
+from sods_packages.imported.nix_rsstail_py import nix_rsstail_py
+from sods_packages.imported.nix_rst2html5 import nix_rst2html5
+from sods_packages.imported.nix_rst2pdf import nix_rst2pdf
+from sods_packages.imported.nix_rstcheck import nix_rstcheck
+from sods_packages.imported.nix_rstfmt import nix_rstfmt
 from sods_packages.imported.nix_rstr import nix_rstr
+from sods_packages.imported.nix_rstudio import nix_rstudio
+from sods_packages.imported.nix_rstudio_server import nix_rstudio_server
 from sods_packages.imported.nix_rsync import nix_rsync
 from sods_packages.imported.nix_rtaudio import nix_rtaudio
 from sods_packages.imported.nix_rtaudio_5_2_0 import nix_rtaudio_5_2_0
@@ -24694,6 +24715,7 @@ from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
 from sods_packages.imported.nix_snowflake import nix_snowflake
 from sods_packages.imported.nix_soapysdr import nix_soapysdr
 from sods_packages.imported.nix_socat import nix_socat
+from sods_packages.imported.nix_soci import nix_soci
 from sods_packages.imported.nix_social_auth_app_django import nix_social_auth_app_django
 from sods_packages.imported.nix_social_auth_core import nix_social_auth_core
 from sods_packages.imported.nix_socks import nix_socks
@@ -50212,7 +50234,28 @@ PACKAGES: Map[str, Package] = Map([
   ('rshijack', nix_rshijack),
   ('rshim-user-space', nix_rshim_user_space),
   ('rsibreak', nix_rsibreak),
+  ('rsign2', nix_rsign2),
+  ('rslint', nix_rslint),
+  ('rsmangler', nix_rsmangler),
+  ('rsnapshot', nix_rsnapshot),
+  ('rsonpath', nix_rsonpath),
+  ('rsop', nix_rsop),
+  ('rspamd', nix_rspamd),
+  ('rspamd-trainer', nix_rspamd_trainer),
+  ('rsrpc', nix_rsrpc),
+  ('rss-bridge', nix_rss_bridge),
+  ('rss2email', nix_rss2email),
+  ('rssguard', nix_rssguard),
+  ('rsshub', nix_rsshub),
+  ('rsstail', nix_rsstail),
+  ('rsstail-py', nix_rsstail_py),
+  ('rst2html5', nix_rst2html5),
+  ('rst2pdf', nix_rst2pdf),
+  ('rstcheck', nix_rstcheck),
+  ('rstfmt', nix_rstfmt),
   ('rstr', nix_rstr),
+  ('rstudio', nix_rstudio),
+  ('rstudio-server', nix_rstudio_server),
   ('rsync', nix_rsync),
   ('rtaudio', nix_rtaudio),
   ('rtaudio-5.2.0', nix_rtaudio_5_2_0),
@@ -50598,6 +50641,7 @@ PACKAGES: Map[str, Package] = Map([
   ('snowflake', nix_snowflake),
   ('soapysdr', nix_soapysdr),
   ('socat', nix_socat),
+  ('soci', nix_soci),
   ('social-auth-app-django', nix_social_auth_app_django),
   ('social-auth-core', nix_social_auth_core),
   ('socks', nix_socks),

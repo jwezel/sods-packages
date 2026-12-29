@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_Matrix import nix_Matrix
 from sods_packages.imported.nix_R import nix_R
 from sods_packages.imported.nix_nlme import nix_nlme
+from sods_packages.imported.nix_lattice import nix_lattice
 
 nix_mgcv = package(
   name='mgcv',
@@ -22,6 +23,7 @@ nix_mgcv = package(
     nix_Matrix,
     nix_R,
     nix_nlme,
+    nix_lattice,
   ),
   impure_host_toolchain=True,
   synopsis='',

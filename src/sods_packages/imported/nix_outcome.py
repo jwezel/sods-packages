@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_attrs import nix_attrs
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_outcome = package(
   name='outcome',
@@ -23,6 +25,8 @@ nix_outcome = package(
     nix_setuptools,
     nix_attrs,
     nix_python3,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Capture the outcome of Python function calls',

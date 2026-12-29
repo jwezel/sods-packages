@@ -8,6 +8,16 @@ from sods_packages.imported.nix_pytest_regressions import nix_pytest_regressions
 from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
 from sods_packages.imported.nix_flit_core import nix_flit_core
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pytest_datadir import nix_pytest_datadir
 
 nix_mdit_py_plugins = package(
   name='mdit-py-plugins',
@@ -26,6 +36,16 @@ nix_mdit_py_plugins = package(
     nix_markdown_it_py,
     nix_flit_core,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_mdurl,
+    nix_pyyaml,
+    nix_installer,
+    nix_pytest,
+    nix_pytest_datadir,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of core plugins for markdown-it-py',

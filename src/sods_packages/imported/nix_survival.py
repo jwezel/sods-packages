@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_Matrix import nix_Matrix
 from sods_packages.imported.nix_R import nix_R
+from sods_packages.imported.nix_lattice import nix_lattice
 
 nix_survival = package(
   name='survival',
@@ -20,6 +21,7 @@ nix_survival = package(
   inputs=(
     nix_Matrix,
     nix_R,
+    nix_lattice,
   ),
   impure_host_toolchain=True,
   synopsis='',

@@ -21,6 +21,21 @@ from sods_packages.imported.nix_defusedxml import nix_defusedxml
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_dav1d import nix_dav1d
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libyuv import nix_libyuv
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_libvmaf import nix_libvmaf
+from sods_packages.imported.nix_libaom import nix_libaom
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_pillow = package(
   name='pillow',
@@ -52,6 +67,21 @@ nix_pillow = package(
     nix_python3,
     nix_openjpeg,
     nix_libjpeg_turbo,
+    nix_packaging,
+    nix_dav1d,
+    nix_pygments,
+    nix_pluggy,
+    nix_brotli,
+    nix_wheel,
+    nix_iniconfig,
+    nix_lerc,
+    nix_libyuv,
+    nix_installer,
+    nix_libvmaf,
+    nix_libaom,
+    nix_pytest,
+    nix_libdeflate,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Friendly PIL fork (Python Imaging Library)',

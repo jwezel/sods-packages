@@ -8,6 +8,23 @@ from sods_packages.imported.nix_referencing import nix_referencing
 from sods_packages.imported.nix_hatch_vcs import nix_hatch_vcs
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
 
 nix_jsonschema_specifications = package(
   name='jsonschema-specifications',
@@ -25,6 +42,23 @@ nix_jsonschema_specifications = package(
     nix_hatch_vcs,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
+    nix_setuptools_scm,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_tomlkit,
+    nix_pytest,
+    nix_rpds_py,
   ),
   impure_host_toolchain=True,
   synopsis='Support files exposing JSON from the JSON Schema specifications',

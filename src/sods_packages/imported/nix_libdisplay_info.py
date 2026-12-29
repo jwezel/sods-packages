@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_v4l_utils import nix_v4l_utils
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hwdata import nix_hwdata
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_libdisplay_info = package(
   name='libdisplay-info',
@@ -23,6 +26,9 @@ nix_libdisplay_info = package(
     nix_v4l_utils,
     nix_python3,
     nix_hwdata,
+    nix_meson,
+    nix_ninja,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='EDID and DisplayID library',

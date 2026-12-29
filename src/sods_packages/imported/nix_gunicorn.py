@@ -12,6 +12,20 @@ from sods_packages.imported.nix_tornado import nix_tornado
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_gevent import nix_gevent
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_zope_event import nix_zope_event
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_zope_interface import nix_zope_interface
 
 nix_gunicorn = package(
   name='gunicorn',
@@ -34,6 +48,20 @@ nix_gunicorn = package(
     nix_pytest_asyncio,
     nix_gevent,
     nix_python3,
+    nix_six,
+    nix_toml,
+    nix_greenlet,
+    nix_pygments,
+    nix_pluggy,
+    nix_zope_event,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_zipp,
+    nix_importlib_metadata,
+    nix_dnspython,
+    nix_pytest,
+    nix_zope_interface,
   ),
   impure_host_toolchain=True,
   synopsis='WSGI HTTP Server for UNIX, fast clients and sleepy applications',

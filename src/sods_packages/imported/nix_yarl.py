@@ -15,6 +15,25 @@ from sods_packages.imported.nix_propcache import nix_propcache
 from sods_packages.imported.nix_pydantic import nix_pydantic
 from sods_packages.imported.nix_expandvars import nix_expandvars
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_yarl = package(
   name='yarl',
@@ -40,6 +59,25 @@ nix_yarl = package(
     nix_pydantic,
     nix_expandvars,
     nix_python3,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_rich,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_cffi,
+    nix_pytest,
+    nix_pycparser,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Yet another URL library',

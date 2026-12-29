@@ -9,6 +9,14 @@ from sods_packages.imported.nix_setuptools_rust import nix_setuptools_rust
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_semantic_version import nix_semantic_version
 
 nix_bcrypt = package(
   name='bcrypt',
@@ -28,6 +36,14 @@ nix_bcrypt = package(
     nix_rustc,
     nix_python3,
     nix_cargo,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pytest,
+    nix_semantic_version,
   ),
   impure_host_toolchain=True,
   synopsis='Modern password hashing for your software and your servers',
