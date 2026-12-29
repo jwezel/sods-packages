@@ -13188,6 +13188,7 @@ from sods_packages.imported.nix_google_re2 import nix_google_re2
 from sods_packages.imported.nix_google_resumable_media import nix_google_resumable_media
 from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
 from sods_packages.imported.nix_googleearth_pro import nix_googleearth_pro
+from sods_packages.imported.nix_googlemaps import nix_googlemaps
 from sods_packages.imported.nix_googlesans_code import nix_googlesans_code
 from sods_packages.imported.nix_googletrans import nix_googletrans
 from sods_packages.imported.nix_goose import nix_goose
@@ -16830,6 +16831,7 @@ from sods_packages.imported.nix_libdiscid import nix_libdiscid
 from sods_packages.imported.nix_libdislocator import nix_libdislocator
 from sods_packages.imported.nix_libdisplay_info import nix_libdisplay_info
 from sods_packages.imported.nix_libdivecomputer import nix_libdivecomputer
+from sods_packages.imported.nix_libdivecomputer_ssrf import nix_libdivecomputer_ssrf
 from sods_packages.imported.nix_libdivsufsort import nix_libdivsufsort
 from sods_packages.imported.nix_libdjinterop import nix_libdjinterop
 from sods_packages.imported.nix_libdlcr import nix_libdlcr
@@ -24191,6 +24193,7 @@ from sods_packages.imported.nix_qtbitcointrader import nix_qtbitcointrader
 from sods_packages.imported.nix_qtcharts import nix_qtcharts
 from sods_packages.imported.nix_qtcharts_5_15_19 import nix_qtcharts_5_15_19
 from sods_packages.imported.nix_qtconnectivity import nix_qtconnectivity
+from sods_packages.imported.nix_qtconnectivity_5_15_19 import nix_qtconnectivity_5_15_19
 from sods_packages.imported.nix_qtcreator import nix_qtcreator
 from sods_packages.imported.nix_qtdatavis3d import nix_qtdatavis3d
 from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
@@ -27452,7 +27455,27 @@ from sods_packages.imported.nix_styx import nix_styx
 from sods_packages.imported.nix_styx_cli import nix_styx_cli
 from sods_packages.imported.nix_su_exec import nix_su_exec
 from sods_packages.imported.nix_sub_batch import nix_sub_batch
+from sods_packages.imported.nix_sub_store import nix_sub_store
+from sods_packages.imported.nix_sub_store_frontend import nix_sub_store_frontend
+from sods_packages.imported.nix_subcat import nix_subcat
+from sods_packages.imported.nix_subdl import nix_subdl
+from sods_packages.imported.nix_subedit import nix_subedit
+from sods_packages.imported.nix_subfinder import nix_subfinder
+from sods_packages.imported.nix_subfont import nix_subfont
+from sods_packages.imported.nix_subgit import nix_subgit
+from sods_packages.imported.nix_subjack import nix_subjack
+from sods_packages.imported.nix_subjs import nix_subjs
+from sods_packages.imported.nix_sublime_merge_bin import nix_sublime_merge_bin
+from sods_packages.imported.nix_sublime_syntax_convertor import nix_sublime_syntax_convertor
+from sods_packages.imported.nix_sublimetext4_bin import nix_sublimetext4_bin
+from sods_packages.imported.nix_submit50 import nix_submit50
+from sods_packages.imported.nix_subnetcalc import nix_subnetcalc
+from sods_packages.imported.nix_subprober import nix_subprober
 from sods_packages.imported.nix_subprocess_tee import nix_subprocess_tee
+from sods_packages.imported.nix_subread import nix_subread
+from sods_packages.imported.nix_subsonic import nix_subsonic
+from sods_packages.imported.nix_substudy import nix_substudy
+from sods_packages.imported.nix_subsurface import nix_subsurface
 from sods_packages.imported.nix_subunit import nix_subunit
 from sods_packages.imported.nix_sudachidict_core import nix_sudachidict_core
 from sods_packages.imported.nix_sudachipy import nix_sudachipy
@@ -41695,6 +41718,7 @@ PACKAGES: Map[str, Package] = Map([
   ('google-resumable-media', nix_google_resumable_media),
   ('googleapis-common-protos', nix_googleapis_common_protos),
   ('googleearth-pro', nix_googleearth_pro),
+  ('googlemaps', nix_googlemaps),
   ('googlesans-code', nix_googlesans_code),
   ('googletrans', nix_googletrans),
   ('goose', nix_goose),
@@ -45337,6 +45361,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libdislocator', nix_libdislocator),
   ('libdisplay-info', nix_libdisplay_info),
   ('libdivecomputer', nix_libdivecomputer),
+  ('libdivecomputer-ssrf', nix_libdivecomputer_ssrf),
   ('libdivsufsort', nix_libdivsufsort),
   ('libdjinterop', nix_libdjinterop),
   ('libdlcr', nix_libdlcr),
@@ -52698,6 +52723,7 @@ PACKAGES: Map[str, Package] = Map([
   ('qtcharts', nix_qtcharts),
   ('qtcharts-5.15.19', nix_qtcharts_5_15_19),
   ('qtconnectivity', nix_qtconnectivity),
+  ('qtconnectivity-5.15.19', nix_qtconnectivity_5_15_19),
   ('qtcreator', nix_qtcreator),
   ('qtdatavis3d', nix_qtdatavis3d),
   ('qtdeclarative', nix_qtdeclarative),
@@ -55959,7 +55985,27 @@ PACKAGES: Map[str, Package] = Map([
   ('styx-cli', nix_styx_cli),
   ('su-exec', nix_su_exec),
   ('sub-batch', nix_sub_batch),
+  ('sub-store', nix_sub_store),
+  ('sub-store-frontend', nix_sub_store_frontend),
+  ('subcat', nix_subcat),
+  ('subdl', nix_subdl),
+  ('subedit', nix_subedit),
+  ('subfinder', nix_subfinder),
+  ('subfont', nix_subfont),
+  ('subgit', nix_subgit),
+  ('subjack', nix_subjack),
+  ('subjs', nix_subjs),
+  ('sublime-merge-bin', nix_sublime_merge_bin),
+  ('sublime_syntax_convertor', nix_sublime_syntax_convertor),
+  ('sublimetext4-bin', nix_sublimetext4_bin),
+  ('submit50', nix_submit50),
+  ('subnetcalc', nix_subnetcalc),
+  ('subprober', nix_subprober),
   ('subprocess-tee', nix_subprocess_tee),
+  ('subread', nix_subread),
+  ('subsonic', nix_subsonic),
+  ('substudy', nix_substudy),
+  ('subsurface', nix_subsurface),
   ('subunit', nix_subunit),
   ('sudachidict-core', nix_sudachidict_core),
   ('sudachipy', nix_sudachipy),

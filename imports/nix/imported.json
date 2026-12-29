@@ -80627,6 +80627,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_googleearth_pro"
   },
+  "googlemaps": {
+    "attr": "dependency:/nix/store/gbhq2qaavjnb1d5ls3gn8fbrgccfpnwn-googlemaps-0.0.0.2.drv",
+    "module": "nix_googlemaps",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_googlemaps"
+  },
   "googlesans-code": {
     "attr": "googlesans-code",
     "module": "nix_googlesans_code",
@@ -102977,6 +102983,12 @@
     "module": "nix_libdivecomputer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libdivecomputer"
+  },
+  "libdivecomputer-ssrf": {
+    "attr": "dependency:/nix/store/2jiw9maq62mhrvkbaajjg0wb24w2hwsr-libdivecomputer-ssrf-6.0.5841.drv",
+    "module": "nix_libdivecomputer_ssrf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libdivecomputer_ssrf"
   },
   "libdivsufsort": {
     "attr": "libdivsufsort",
@@ -148472,6 +148484,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qtconnectivity"
   },
+  "qtconnectivity-5.15.19": {
+    "attr": "dependency:/nix/store/m4qhyz1wsaxqivgksxxamvr1zgkcr5ky-qtconnectivity-5.15.19.drv",
+    "module": "nix_qtconnectivity_5_15_19",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qtconnectivity_5_15_19"
+  },
   "qtcreator": {
     "attr": "qtcreator",
     "module": "nix_qtcreator",
@@ -168482,11 +168500,137 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sub_batch"
   },
+  "sub-store": {
+    "attr": "sub-store",
+    "module": "nix_sub_store",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sub_store"
+  },
+  "sub-store-frontend": {
+    "attr": "sub-store-frontend",
+    "module": "nix_sub_store_frontend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sub_store_frontend"
+  },
+  "subcat": {
+    "attr": "subcat",
+    "module": "nix_subcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subcat"
+  },
+  "subdl": {
+    "attr": "subdl",
+    "module": "nix_subdl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subdl"
+  },
+  "subedit": {
+    "attr": "subedit",
+    "module": "nix_subedit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subedit"
+  },
+  "subfinder": {
+    "attr": "subfinder",
+    "module": "nix_subfinder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subfinder"
+  },
+  "subfont": {
+    "attr": "subfont",
+    "module": "nix_subfont",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subfont"
+  },
+  "subgit": {
+    "attr": "subgit",
+    "module": "nix_subgit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subgit"
+  },
+  "subjack": {
+    "attr": "subjack",
+    "module": "nix_subjack",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subjack"
+  },
+  "subjs": {
+    "attr": "subjs",
+    "module": "nix_subjs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subjs"
+  },
+  "sublime-merge-bin": {
+    "aliases": [
+      "sublime-merge-dev"
+    ],
+    "attr": "sublime-merge",
+    "module": "nix_sublime_merge_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sublime_merge_bin"
+  },
+  "sublime_syntax_convertor": {
+    "attr": "sublime_syntax_convertor",
+    "module": "nix_sublime_syntax_convertor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sublime_syntax_convertor"
+  },
+  "sublimetext4-bin": {
+    "aliases": [
+      "sublime4-dev"
+    ],
+    "attr": "sublime4",
+    "module": "nix_sublimetext4_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sublimetext4_bin"
+  },
+  "submit50": {
+    "attr": "submit50",
+    "module": "nix_submit50",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_submit50"
+  },
+  "subnetcalc": {
+    "attr": "subnetcalc",
+    "module": "nix_subnetcalc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subnetcalc"
+  },
+  "subprober": {
+    "attr": "subprober",
+    "module": "nix_subprober",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subprober"
+  },
   "subprocess-tee": {
     "attr": "dependency:/nix/store/p3kv5j2r0p473bx6kv65fr1pnh80x6g9-python3.14-subprocess-tee-0.4.2.drv",
     "module": "nix_subprocess_tee",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_subprocess_tee"
+  },
+  "subread": {
+    "attr": "subread",
+    "module": "nix_subread",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subread"
+  },
+  "subsonic": {
+    "attr": "subsonic",
+    "module": "nix_subsonic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subsonic"
+  },
+  "substudy": {
+    "attr": "substudy",
+    "module": "nix_substudy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_substudy"
+  },
+  "subsurface": {
+    "attr": "subsurface",
+    "module": "nix_subsurface",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subsurface"
   },
   "subunit": {
     "attr": "dependency:/nix/store/idamr4kcy6hwhx08lvj4jjnih51chhj8-subunit-1.4.6.drv",
