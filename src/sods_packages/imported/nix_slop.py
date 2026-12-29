@@ -13,6 +13,11 @@ from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_glew import nix_glew
 from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_slop = package(
   name='slop',
@@ -35,6 +40,11 @@ nix_slop = package(
     nix_glu,
     nix_glew,
     nix_libxrender,
+    nix_libice,
+    nix_icu4c,
+    nix_libxau,
+    nix_cmake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Queries for a selection from the user and prints the region to stdout',

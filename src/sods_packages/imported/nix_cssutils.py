@@ -12,6 +12,28 @@ from sods_packages.imported.nix_more_itertools import nix_more_itertools
 from sods_packages.imported.nix_mock import nix_mock
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_cssselect import nix_cssselect
+from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_jaraco_classes import nix_jaraco_classes
+from sods_packages.imported.nix_jaraco_collections import nix_jaraco_collections
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_chardet import nix_chardet
+from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_typer import nix_typer
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_shellingham import nix_shellingham
 
 nix_cssutils = package(
   name='cssutils',
@@ -34,6 +56,28 @@ nix_cssutils = package(
     nix_mock,
     nix_python3,
     nix_cssselect,
+    nix_jaraco_context,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_jaraco_classes,
+    nix_jaraco_collections,
+    nix_vcs_versioning,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_annotated_doc,
+    nix_chardet,
+    nix_jaraco_text,
+    nix_wheel,
+    nix_iniconfig,
+    nix_jaraco_functools,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_typer,
+    nix_pytest,
+    nix_shellingham,
   ),
   impure_host_toolchain=True,
   synopsis='CSS Cascading Style Sheets library for Python',

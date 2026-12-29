@@ -4,6 +4,13 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pyicu import nix_pyicu
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_pyglossary = package(
   name='pyglossary',
@@ -17,6 +24,15 @@ nix_pyglossary = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_setuptools,
+    nix_wheel,
+    nix_lxml,
+    nix_installer,
+    nix_pyicu,
+    nix_python3,
+  ),
   impure_host_toolchain=True,
   synopsis='Tool for converting dictionary files aka glossaries. Mainly to help use our offline glossaries in any Open Source dictionary we like on any operating system / device',
   home_page='https://github.com/ilius/pyglossary',

@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_ixwebsocket = package(
   name='ixwebsocket',
@@ -21,6 +22,7 @@ nix_ixwebsocket = package(
   inputs=(
     zlib,
     nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C++ library for WebSocket client and server development',
