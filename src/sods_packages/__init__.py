@@ -25325,6 +25325,7 @@ from sods_packages.imported.nix_rumdl import nix_rumdl
 from sods_packages.imported.nix_rumno import nix_rumno
 from sods_packages.imported.nix_rumqttd import nix_rumqttd
 from sods_packages.imported.nix_run import nix_run
+from sods_packages.imported.nix_run_npush import nix_run_npush
 from sods_packages.imported.nix_run0_sudo_shim import nix_run0_sudo_shim
 from sods_packages.imported.nix_runapp import nix_runapp
 from sods_packages.imported.nix_runc import nix_runc
@@ -53855,6 +53856,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rumno', nix_rumno),
   ('rumqttd', nix_rumqttd),
   ('run', nix_run),
+  ('run-npush', nix_run_npush),
   ('run0-sudo-shim', nix_run0_sudo_shim),
   ('runapp', nix_runapp),
   ('runc', nix_runc),

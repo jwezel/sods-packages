@@ -155433,6 +155433,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_run"
   },
+  "run-npush": {
+    "attr": "run-npush",
+    "module": "nix_run_npush",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_run_npush"
+  },
   "run0-sudo-shim": {
     "attr": "run0-sudo-shim",
     "module": "nix_run0_sudo_shim",
