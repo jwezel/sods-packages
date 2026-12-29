@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "quake3demo",
   "error": "quake3-demo-ioquake3-0-unstable-2026-11-04: missing source metadata",
+  "last_triage_at": "2026-12-29T03:57:20Z",
+  "last_triage_error": "Fixed dependency packages in sods-packages: nix_quake3_demodata.py and nix_quake3_pointrelease.py now use custom build phases matching Nixpkgs buildCommand (both build successfully), nix_CUnit.py runs autoreconf during bootstrap (builds), nix_keyutils.py install phase passes Nixpkgs installFlags for the lib/dev/man outputs (builds), and nix_libuv.py skips the network-dependent check suite (builds). Remaining work: ioquake3 build currently fails in its dependency chain at glibc-locales-2.44 (status 127); fix that dependency, finish building ioquake3, then add the manual source-less wrapper package nix_quake3demo.py (package name quake3-demo-ioquake3-0-unstable-2026-11-04, version 1.11-6) with inputs (nix_ioquake3, nix_quake3_demodata, nix_quake3_pointrelease), creating wrapper scripts for quake3-demo/quake3-demo-server with fs_basepath over a merged env, add its manifest and registry entries, build it, run the offline test suite, and remove the queue entry.",
   "metadata": {
     "attr": "quake3-demo-ioquake3-0-unstable-2026-11-04",
     "availableOnHost": true,
