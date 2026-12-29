@@ -5,6 +5,28 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libmatchbox import nix_libmatchbox
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_matchbox = package(
   name='matchbox',
@@ -18,6 +40,28 @@ nix_matchbox = package(
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libmatchbox,
+    nix_expat,
+    nix_libice,
+    nix_pango,
+    nix_brotli,
+    nix_gettext,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_graphite2,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_cairo,
+    nix_libpng_apng,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='X window manager for non-desktop embedded systems',

@@ -27527,13 +27527,32 @@ from sods_packages.imported.nix_supercronic import nix_supercronic
 from sods_packages.imported.nix_superd import nix_superd
 from sods_packages.imported.nix_superfile import nix_superfile
 from sods_packages.imported.nix_supergee import nix_supergee
+from sods_packages.imported.nix_supergfxctl import nix_supergfxctl
+from sods_packages.imported.nix_supergfxctl_plasmoid import nix_supergfxctl_plasmoid
+from sods_packages.imported.nix_superhtml import nix_superhtml
+from sods_packages.imported.nix_superiotool import nix_superiotool
+from sods_packages.imported.nix_superlight import nix_superlight
 from sods_packages.imported.nix_superlu import nix_superlu
 from sods_packages.imported.nix_superlu_dist import nix_superlu_dist
+from sods_packages.imported.nix_supermariowar import nix_supermariowar
+from sods_packages.imported.nix_supermin import nix_supermin
+from sods_packages.imported.nix_supermodel import nix_supermodel
+from sods_packages.imported.nix_supernovas import nix_supernovas
 from sods_packages.imported.nix_superscs import nix_superscs
+from sods_packages.imported.nix_supersonic import nix_supersonic
 from sods_packages.imported.nix_supertux import nix_supertux
 from sods_packages.imported.nix_supertuxkart import nix_supertuxkart
+from sods_packages.imported.nix_supertuxkart_server import nix_supertuxkart_server
+from sods_packages.imported.nix_supervise import nix_supervise
+from sods_packages.imported.nix_supervisord import nix_supervisord
 from sods_packages.imported.nix_sure import nix_sure
+from sods_packages.imported.nix_surelog import nix_surelog
+from sods_packages.imported.nix_surf import nix_surf
+from sods_packages.imported.nix_surf_display import nix_surf_display
+from sods_packages.imported.nix_surface_control import nix_surface_control
 from sods_packages.imported.nix_surfboard_exporter import nix_surfboard_exporter
+from sods_packages.imported.nix_surfer import nix_surfer
+from sods_packages.imported.nix_surfpool_cli import nix_surfpool_cli
 from sods_packages.imported.nix_surgescript import nix_surgescript
 from sods_packages.imported.nix_survival import nix_survival
 from sods_packages.imported.nix_suscan import nix_suscan
@@ -27963,6 +27982,7 @@ from sods_packages.imported.nix_ufoprocessor import nix_ufoprocessor
 from sods_packages.imported.nix_uglymemo import nix_uglymemo
 from sods_packages.imported.nix_uharfbuzz import nix_uharfbuzz
 from sods_packages.imported.nix_uhd import nix_uhd
+from sods_packages.imported.nix_uhdm import nix_uhdm
 from sods_packages.imported.nix_uhttpmock import nix_uhttpmock
 from sods_packages.imported.nix_uid_wrapper import nix_uid_wrapper
 from sods_packages.imported.nix_uim import nix_uim
@@ -27977,6 +27997,7 @@ from sods_packages.imported.nix_unbound import nix_unbound
 from sods_packages.imported.nix_unbound_exporter import nix_unbound_exporter
 from sods_packages.imported.nix_unbounded_delays import nix_unbounded_delays
 from sods_packages.imported.nix_uncertainties import nix_uncertainties
+from sods_packages.imported.nix_unclutter import nix_unclutter
 from sods_packages.imported.nix_uncompresspy import nix_uncompresspy
 from sods_packages.imported.nix_uncrustify import nix_uncrustify
 from sods_packages.imported.nix_undmg import nix_undmg
@@ -28381,6 +28402,7 @@ from sods_packages.imported.nix_xorg_server import nix_xorg_server
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_xplanet import nix_xplanet
 from sods_packages.imported.nix_xpm_pixbuf import nix_xpm_pixbuf
+from sods_packages.imported.nix_xprintidle_ng import nix_xprintidle_ng
 from sods_packages.imported.nix_xprop import nix_xprop
 from sods_packages.imported.nix_xqilla import nix_xqilla
 from sods_packages.imported.nix_xrandr import nix_xrandr
@@ -56104,13 +56126,32 @@ PACKAGES: Map[str, Package] = Map([
   ('superd', nix_superd),
   ('superfile', nix_superfile),
   ('supergee', nix_supergee),
+  ('supergfxctl', nix_supergfxctl),
+  ('supergfxctl-plasmoid', nix_supergfxctl_plasmoid),
+  ('superhtml', nix_superhtml),
+  ('superiotool', nix_superiotool),
+  ('superlight', nix_superlight),
   ('superlu', nix_superlu),
   ('superlu_dist', nix_superlu_dist),
+  ('supermariowar', nix_supermariowar),
+  ('supermin', nix_supermin),
+  ('supermodel', nix_supermodel),
+  ('supernovas', nix_supernovas),
   ('superscs', nix_superscs),
+  ('supersonic', nix_supersonic),
   ('supertux', nix_supertux),
   ('supertuxkart', nix_supertuxkart),
+  ('supertuxkart-server', nix_supertuxkart_server),
+  ('supervise', nix_supervise),
+  ('supervisord', nix_supervisord),
   ('sure', nix_sure),
+  ('surelog', nix_surelog),
+  ('surf', nix_surf),
+  ('surf-display', nix_surf_display),
+  ('surface-control', nix_surface_control),
   ('surfboard_exporter', nix_surfboard_exporter),
+  ('surfer', nix_surfer),
+  ('surfpool-cli', nix_surfpool_cli),
   ('surgescript', nix_surgescript),
   ('survival', nix_survival),
   ('suscan', nix_suscan),
@@ -56540,6 +56581,7 @@ PACKAGES: Map[str, Package] = Map([
   ('uglymemo', nix_uglymemo),
   ('uharfbuzz', nix_uharfbuzz),
   ('uhd', nix_uhd),
+  ('uhdm', nix_uhdm),
   ('uhttpmock', nix_uhttpmock),
   ('uid_wrapper', nix_uid_wrapper),
   ('uim', nix_uim),
@@ -56554,6 +56596,7 @@ PACKAGES: Map[str, Package] = Map([
   ('unbound_exporter', nix_unbound_exporter),
   ('unbounded-delays', nix_unbounded_delays),
   ('uncertainties', nix_uncertainties),
+  ('unclutter', nix_unclutter),
   ('uncompresspy', nix_uncompresspy),
   ('uncrustify', nix_uncrustify),
   ('undmg', nix_undmg),
@@ -56958,6 +57001,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xorgproto', nix_xorgproto),
   ('xplanet', nix_xplanet),
   ('xpm-pixbuf', nix_xpm_pixbuf),
+  ('xprintidle-ng', nix_xprintidle_ng),
   ('xprop', nix_xprop),
   ('xqilla', nix_xqilla),
   ('xrandr', nix_xrandr),

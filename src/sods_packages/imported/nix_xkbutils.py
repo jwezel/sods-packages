@@ -8,6 +8,9 @@ from sods_packages.imported.nix_libxaw import nix_libxaw
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_libxt import nix_libxt
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_libxmu import nix_libxmu
 
 nix_xkbutils = package(
   name='xkbutils',
@@ -19,11 +22,15 @@ nix_xkbutils = package(
     urls=('https://ftp.x.org/archive/individual/app/xkbutils-1.0.7.tar.xz',),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_libxaw,
     nix_libx11,
     nix_libxt,
     nix_xorgproto,
+    nix_libice,
+    nix_libsm,
+    nix_libxmu,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of small XKB utilities',

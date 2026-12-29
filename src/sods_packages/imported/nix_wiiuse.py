@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_bluez import nix_bluez
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_wiiuse = package(
   name='wiiuse',
@@ -20,6 +21,7 @@ nix_wiiuse = package(
   outputs=('out', 'dev', 'doc', 'lib'),
   inputs=(
     nix_bluez,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Feature complete cross-platform Wii Remote access library',

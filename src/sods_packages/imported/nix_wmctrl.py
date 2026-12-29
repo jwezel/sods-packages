@@ -7,6 +7,12 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_libxmu import nix_libxmu
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_wmctrl = package(
   name='wmctrl',
@@ -22,6 +28,12 @@ nix_wmctrl = package(
     nix_libx11,
     nix_glib,
     nix_libxmu,
+    nix_libice,
+    nix_libsm,
+    nix_gettext,
+    nix_libxt,
+    nix_xorgproto,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='CLI tool to interact with EWMH/NetWM compatible X Window Managers',
