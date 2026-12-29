@@ -1,0 +1,51 @@
+{
+  "attr": "pruneLibtoolFiles",
+  "error": "prune-libtool-files: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "prune-libtool-files",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/jxsz2afzc5hxbx81pdijas7sx0k00qrl-prune-libtool-files.drv": {
+        "attr": "prune-libtool-files",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "",
+        "doCheck": false,
+        "drvPath": "/nix/store/jxsz2afzc5hxbx81pdijas7sx0k00qrl-prune-libtool-files.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "prune-libtool-files",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "prune-libtool-files",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "",
+    "doCheck": false,
+    "drvPath": "/nix/store/jxsz2afzc5hxbx81pdijas7sx0k00qrl-prune-libtool-files.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "prune-libtool-files",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "prune-libtool-files",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}
