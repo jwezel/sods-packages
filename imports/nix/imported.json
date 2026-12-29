@@ -165691,23 +165691,116 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlline"
   },
+  "sqlmap": {
+    "attr": "sqlmap",
+    "module": "nix_sqlmap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlmap"
+  },
+  "sqlmc": {
+    "attr": "sqlmc",
+    "module": "nix_sqlmc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlmc"
+  },
+  "sqlpage": {
+    "attr": "sqlpage",
+    "module": "nix_sqlpage",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlpage"
+  },
   "sqlparse": {
     "attr": "dependency:/nix/store/bcm64m58zsi5y56585zilzzpkrywzyhr-python3.14-sqlparse-0.6.0.drv",
     "module": "nix_sqlparse",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sqlparse"
   },
+  "sqlpkg-cli": {
+    "attr": "sqlpkg-cli",
+    "module": "nix_sqlpkg_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlpkg_cli"
+  },
+  "sqls": {
+    "attr": "sqls",
+    "module": "nix_sqls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqls"
+  },
+  "sqlx-cli": {
+    "attr": "sqlx-cli",
+    "module": "nix_sqlx_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqlx_cli"
+  },
+  "sqruff": {
+    "attr": "sqruff",
+    "module": "nix_sqruff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqruff"
+  },
+  "sqsh": {
+    "attr": "sqsh",
+    "module": "nix_sqsh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sqsh"
+  },
   "squashfs-tools": {
-    "attr": "dependency:/nix/store/pp07bhzddwcs6y0zrallmamdsipzzqa2-squashfs-tools-4.7.5.drv",
+    "aliases": [
+      "squashfsTools"
+    ],
+    "attr": "squashfs-tools",
     "module": "nix_squashfs_tools",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_squashfs_tools"
   },
+  "squashfs-tools-ng": {
+    "attr": "squashfs-tools-ng",
+    "module": "nix_squashfs_tools_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_squashfs_tools_ng"
+  },
   "squashfuse": {
-    "attr": "dependency:/nix/store/7xr6qibnckmlggwklhws7p70yj1yl3ca-squashfuse-0.6.5.drv",
+    "attr": "squashfuse",
     "module": "nix_squashfuse",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_squashfuse"
+  },
+  "squawk": {
+    "attr": "squawk",
+    "module": "nix_squawk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_squawk"
+  },
+  "squeak": {
+    "attr": "squeak",
+    "module": "nix_squeak",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_squeak"
+  },
+  "squeekboard": {
+    "attr": "squeekboard",
+    "module": "nix_squeekboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_squeekboard"
+  },
+  "squeezelite": {
+    "attr": "squeezelite",
+    "module": "nix_squeezelite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_squeezelite"
+  },
+  "squeezelite-pulse": {
+    "attr": "squeezelite-pulse",
+    "module": "nix_squeezelite_pulse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_squeezelite_pulse"
+  },
+  "squid": {
+    "attr": "squid",
+    "module": "nix_squid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_squid"
   },
   "squid-exporter": {
     "attr": "prometheus-squid-exporter",
@@ -165715,8 +165808,44 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_squid_exporter"
   },
+  "squirrel-sql": {
+    "attr": "squirrel-sql",
+    "module": "nix_squirrel_sql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_squirrel_sql"
+  },
+  "squishyball": {
+    "attr": "squishyball",
+    "module": "nix_squishyball",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_squishyball"
+  },
+  "squix": {
+    "attr": "squix",
+    "module": "nix_squix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_squix"
+  },
+  "sr2t": {
+    "attr": "sr2t",
+    "module": "nix_sr2t",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sr2t"
+  },
+  "srain": {
+    "attr": "srain",
+    "module": "nix_srain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_srain"
+  },
+  "srandrd": {
+    "attr": "srandrd",
+    "module": "nix_srandrd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_srandrd"
+  },
   "sratom": {
-    "attr": "dependency:/nix/store/155grsp5x79v1phsklazi61kb2in6jh5-sratom-0.6.22.drv",
+    "attr": "sratom",
     "module": "nix_sratom",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sratom"

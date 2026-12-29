@@ -10,6 +10,11 @@ from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_json_glib import nix_json_glib
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gmobile = package(
   name='gmobile',
@@ -29,6 +34,11 @@ nix_gmobile = package(
     nix_json_glib,
     nix_vala,
     nix_gtk_doc,
+    nix_gettext,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Functions useful in mobile related, glib based projects',

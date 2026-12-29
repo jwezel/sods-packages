@@ -26996,10 +26996,31 @@ from sods_packages.imported.nix_sqlite_orm import nix_sqlite_orm
 from sods_packages.imported.nix_sqlitebrowser import nix_sqlitebrowser
 from sods_packages.imported.nix_sqlitecpp import nix_sqlitecpp
 from sods_packages.imported.nix_sqlline import nix_sqlline
+from sods_packages.imported.nix_sqlmap import nix_sqlmap
+from sods_packages.imported.nix_sqlmc import nix_sqlmc
+from sods_packages.imported.nix_sqlpage import nix_sqlpage
 from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_sqlpkg_cli import nix_sqlpkg_cli
+from sods_packages.imported.nix_sqls import nix_sqls
+from sods_packages.imported.nix_sqlx_cli import nix_sqlx_cli
+from sods_packages.imported.nix_sqruff import nix_sqruff
+from sods_packages.imported.nix_sqsh import nix_sqsh
 from sods_packages.imported.nix_squashfs_tools import nix_squashfs_tools
+from sods_packages.imported.nix_squashfs_tools_ng import nix_squashfs_tools_ng
 from sods_packages.imported.nix_squashfuse import nix_squashfuse
+from sods_packages.imported.nix_squawk import nix_squawk
+from sods_packages.imported.nix_squeak import nix_squeak
+from sods_packages.imported.nix_squeekboard import nix_squeekboard
+from sods_packages.imported.nix_squeezelite import nix_squeezelite
+from sods_packages.imported.nix_squeezelite_pulse import nix_squeezelite_pulse
+from sods_packages.imported.nix_squid import nix_squid
 from sods_packages.imported.nix_squid_exporter import nix_squid_exporter
+from sods_packages.imported.nix_squirrel_sql import nix_squirrel_sql
+from sods_packages.imported.nix_squishyball import nix_squishyball
+from sods_packages.imported.nix_squix import nix_squix
+from sods_packages.imported.nix_sr2t import nix_sr2t
+from sods_packages.imported.nix_srain import nix_srain
+from sods_packages.imported.nix_srandrd import nix_srandrd
 from sods_packages.imported.nix_sratom import nix_sratom
 from sods_packages.imported.nix_srcloc import nix_srcloc
 from sods_packages.imported.nix_srecord import nix_srecord
@@ -55124,10 +55145,31 @@ PACKAGES: Map[str, Package] = Map([
   ('sqlitebrowser', nix_sqlitebrowser),
   ('sqlitecpp', nix_sqlitecpp),
   ('sqlline', nix_sqlline),
+  ('sqlmap', nix_sqlmap),
+  ('sqlmc', nix_sqlmc),
+  ('sqlpage', nix_sqlpage),
   ('sqlparse', nix_sqlparse),
+  ('sqlpkg-cli', nix_sqlpkg_cli),
+  ('sqls', nix_sqls),
+  ('sqlx-cli', nix_sqlx_cli),
+  ('sqruff', nix_sqruff),
+  ('sqsh', nix_sqsh),
   ('squashfs-tools', nix_squashfs_tools),
+  ('squashfs-tools-ng', nix_squashfs_tools_ng),
   ('squashfuse', nix_squashfuse),
+  ('squawk', nix_squawk),
+  ('squeak', nix_squeak),
+  ('squeekboard', nix_squeekboard),
+  ('squeezelite', nix_squeezelite),
+  ('squeezelite-pulse', nix_squeezelite_pulse),
+  ('squid', nix_squid),
   ('squid-exporter', nix_squid_exporter),
+  ('squirrel-sql', nix_squirrel_sql),
+  ('squishyball', nix_squishyball),
+  ('squix', nix_squix),
+  ('sr2t', nix_sr2t),
+  ('srain', nix_srain),
+  ('srandrd', nix_srandrd),
   ('sratom', nix_sratom),
   ('srcloc', nix_srcloc),
   ('srecord', nix_srecord),
