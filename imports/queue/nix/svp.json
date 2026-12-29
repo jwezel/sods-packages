@@ -1,0 +1,55 @@
+{
+  "attr": "svp",
+  "error": "svp: missing source metadata",
+  "metadata": {
+    "attr": "svp",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/a7knp3scqmi21q8gfwqal59bibhxi7mj-svp-4.7.305.drv": {
+        "attr": "svp",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "SmoothVideo Project 4 (SVP4) converts any video to 60 fps (and even higher) and performs this in real time right in your favorite video player",
+        "doCheck": false,
+        "drvPath": "/nix/store/a7knp3scqmi21q8gfwqal59bibhxi7mj-svp-4.7.305.drv",
+        "homepage": "https://www.svp-team.com/wiki/SVP:Linux",
+        "license": "",
+        "name": "svp-4.7.305",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux"
+        ],
+        "pname": "svp",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "4.7.305"
+      }
+    },
+    "description": "SmoothVideo Project 4 (SVP4) converts any video to 60 fps (and even higher) and performs this in real time right in your favorite video player",
+    "doCheck": false,
+    "drvPath": "/nix/store/a7knp3scqmi21q8gfwqal59bibhxi7mj-svp-4.7.305.drv",
+    "homepage": "https://www.svp-team.com/wiki/SVP:Linux",
+    "license": "",
+    "name": "svp-4.7.305",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux"
+    ],
+    "pname": "svp",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "4.7.305"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -20879,6 +20879,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SUPER"
   },
+  "SVGCleaner": {
+    "attr": "svgcleaner",
+    "module": "nix_SVGCleaner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SVGCleaner"
+  },
   "SabreTools.ASN1": {
     "attr": "dependency:/nix/store/4q82dpj6mv1ad4hy50rkr5x7mr0sialg-SabreTools.ASN1-1.5.1.drv",
     "module": "nix_SabreTools_ASN1",
@@ -138137,6 +138143,9 @@
     "variable": "nix_picotool"
   },
   "picotts": {
+    "aliases": [
+      "svox"
+    ],
     "attr": "picotts",
     "module": "nix_picotts",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -169239,23 +169248,143 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_svaba"
   },
+  "svd2rust": {
+    "attr": "svd2rust",
+    "module": "nix_svd2rust",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svd2rust"
+  },
+  "svd2rust-form": {
+    "attr": "svd2rust-form",
+    "module": "nix_svd2rust_form",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svd2rust_form"
+  },
+  "svdtools": {
+    "attr": "svdtools",
+    "module": "nix_svdtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svdtools"
+  },
+  "svelte-check": {
+    "attr": "svelte-check",
+    "module": "nix_svelte_check",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svelte_check"
+  },
+  "svelte-language-server": {
+    "attr": "svelte-language-server",
+    "module": "nix_svelte_language_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svelte_language_server"
+  },
+  "svg-term": {
+    "attr": "svg-term",
+    "module": "nix_svg_term",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svg_term"
+  },
+  "svg-text-to-path": {
+    "attr": "svg-text-to-path",
+    "module": "nix_svg_text_to_path",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svg_text_to_path"
+  },
+  "svg2tikz": {
+    "attr": "svg2tikz",
+    "module": "nix_svg2tikz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svg2tikz"
+  },
+  "svgbob": {
+    "attr": "svgbob",
+    "module": "nix_svgbob",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svgbob"
+  },
+  "svgo": {
+    "attr": "svgo",
+    "module": "nix_svgo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svgo"
+  },
   "svgwrite": {
     "attr": "dependency:/nix/store/kb8y778rjaddk2avys7rn42xb591fzn5-python3.14-svgwrite-1.4.3.drv",
     "module": "nix_svgwrite",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_svgwrite"
   },
+  "sview": {
+    "attr": "sview",
+    "module": "nix_sview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sview"
+  },
+  "svix-cli": {
+    "attr": "svix-cli",
+    "module": "nix_svix_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svix_cli"
+  },
+  "svix-server": {
+    "attr": "svix-server",
+    "module": "nix_svix_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svix_server"
+  },
+  "svkbd": {
+    "attr": "svkbd",
+    "module": "nix_svkbd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svkbd"
+  },
+  "svlint": {
+    "attr": "svlint",
+    "module": "nix_svlint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svlint"
+  },
+  "svls": {
+    "attr": "svls",
+    "module": "nix_svls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svls"
+  },
+  "svn-all-fast-export": {
+    "attr": "svn-all-fast-export",
+    "module": "nix_svn_all_fast_export",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svn_all_fast_export"
+  },
+  "svn2git": {
+    "attr": "svn2git",
+    "module": "nix_svn2git",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svn2git"
+  },
+  "svndumpsanitizer": {
+    "attr": "svndumpsanitizer",
+    "module": "nix_svndumpsanitizer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svndumpsanitizer"
+  },
   "svrcore": {
-    "attr": "dependency:/nix/store/d58wnv002bsamm8n2fl0zpfcbz7r1fz0-svrcore-4.0.4.drv",
+    "attr": "svrcore",
     "module": "nix_svrcore",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_svrcore"
   },
   "svt-av1": {
-    "attr": "dependency:/nix/store/qp0br8xdvgyv5ikypfxmzbr0331nfifk-svt-av1-4.1.0.drv",
+    "attr": "svt-av1",
     "module": "nix_svt_av1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_svt_av1"
+  },
+  "svt-av1-hdr": {
+    "attr": "svt-av1-hdr",
+    "module": "nix_svt_av1_hdr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svt_av1_hdr"
   },
   "swagger2": {
     "attr": "dependency:/nix/store/3xbsgfx3m5sjf356bv8xsqxg0k1dknny-swagger2-2.9.1.drv",

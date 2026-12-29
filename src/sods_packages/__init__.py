@@ -3476,6 +3476,7 @@ from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3_3_0_5 import nix
 from sods_packages.imported.nix_SSH_NET import nix_SSH_NET
 from sods_packages.imported.nix_SSH_NET_2024_1_0 import nix_SSH_NET_2024_1_0
 from sods_packages.imported.nix_SUPER import nix_SUPER
+from sods_packages.imported.nix_SVGCleaner import nix_SVGCleaner
 from sods_packages.imported.nix_SabreTools_ASN1 import nix_SabreTools_ASN1
 from sods_packages.imported.nix_SabreTools_CommandLine import nix_SabreTools_CommandLine
 from sods_packages.imported.nix_SabreTools_Compression import nix_SabreTools_Compression
@@ -27575,9 +27576,29 @@ from sods_packages.imported.nix_suwayomi_server import nix_suwayomi_server
 from sods_packages.imported.nix_suwidgets import nix_suwidgets
 from sods_packages.imported.nix_sv_lang import nix_sv_lang
 from sods_packages.imported.nix_svaba import nix_svaba
+from sods_packages.imported.nix_svd2rust import nix_svd2rust
+from sods_packages.imported.nix_svd2rust_form import nix_svd2rust_form
+from sods_packages.imported.nix_svdtools import nix_svdtools
+from sods_packages.imported.nix_svelte_check import nix_svelte_check
+from sods_packages.imported.nix_svelte_language_server import nix_svelte_language_server
+from sods_packages.imported.nix_svg_term import nix_svg_term
+from sods_packages.imported.nix_svg_text_to_path import nix_svg_text_to_path
+from sods_packages.imported.nix_svg2tikz import nix_svg2tikz
+from sods_packages.imported.nix_svgbob import nix_svgbob
+from sods_packages.imported.nix_svgo import nix_svgo
 from sods_packages.imported.nix_svgwrite import nix_svgwrite
+from sods_packages.imported.nix_sview import nix_sview
+from sods_packages.imported.nix_svix_cli import nix_svix_cli
+from sods_packages.imported.nix_svix_server import nix_svix_server
+from sods_packages.imported.nix_svkbd import nix_svkbd
+from sods_packages.imported.nix_svlint import nix_svlint
+from sods_packages.imported.nix_svls import nix_svls
+from sods_packages.imported.nix_svn_all_fast_export import nix_svn_all_fast_export
+from sods_packages.imported.nix_svn2git import nix_svn2git
+from sods_packages.imported.nix_svndumpsanitizer import nix_svndumpsanitizer
 from sods_packages.imported.nix_svrcore import nix_svrcore
 from sods_packages.imported.nix_svt_av1 import nix_svt_av1
+from sods_packages.imported.nix_svt_av1_hdr import nix_svt_av1_hdr
 from sods_packages.imported.nix_swagger2 import nix_swagger2
 from sods_packages.imported.nix_swagger2_2_8_10 import nix_swagger2_2_8_10
 from sods_packages.imported.nix_swh_plugins import nix_swh_plugins
@@ -32093,6 +32114,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SSH.NET', nix_SSH_NET),
   ('SSH.NET-2024.1.0', nix_SSH_NET_2024_1_0),
   ('SUPER', nix_SUPER),
+  ('SVGCleaner', nix_SVGCleaner),
   ('SabreTools.ASN1', nix_SabreTools_ASN1),
   ('SabreTools.CommandLine', nix_SabreTools_CommandLine),
   ('SabreTools.Compression', nix_SabreTools_Compression),
@@ -56192,9 +56214,29 @@ PACKAGES: Map[str, Package] = Map([
   ('suwidgets', nix_suwidgets),
   ('sv-lang', nix_sv_lang),
   ('svaba', nix_svaba),
+  ('svd2rust', nix_svd2rust),
+  ('svd2rust-form', nix_svd2rust_form),
+  ('svdtools', nix_svdtools),
+  ('svelte-check', nix_svelte_check),
+  ('svelte-language-server', nix_svelte_language_server),
+  ('svg-term', nix_svg_term),
+  ('svg-text-to-path', nix_svg_text_to_path),
+  ('svg2tikz', nix_svg2tikz),
+  ('svgbob', nix_svgbob),
+  ('svgo', nix_svgo),
   ('svgwrite', nix_svgwrite),
+  ('sview', nix_sview),
+  ('svix-cli', nix_svix_cli),
+  ('svix-server', nix_svix_server),
+  ('svkbd', nix_svkbd),
+  ('svlint', nix_svlint),
+  ('svls', nix_svls),
+  ('svn-all-fast-export', nix_svn_all_fast_export),
+  ('svn2git', nix_svn2git),
+  ('svndumpsanitizer', nix_svndumpsanitizer),
   ('svrcore', nix_svrcore),
   ('svt-av1', nix_svt_av1),
+  ('svt-av1-hdr', nix_svt_av1_hdr),
   ('swagger2', nix_swagger2),
   ('swagger2-2.8.10', nix_swagger2_2_8_10),
   ('swh-plugins', nix_swh_plugins),
