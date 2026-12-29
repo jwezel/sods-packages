@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods.pkgs import readline
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_sdcv = package(
   name='sdcv',
@@ -23,6 +25,8 @@ nix_sdcv = package(
     readline,
     nix_gettext,
     nix_glib,
+    nix_cmake,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Console version of StarDict',

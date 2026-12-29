@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_expat import nix_expat
 from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_sdbus_cpp = package(
   name='sdbus-cpp',
@@ -21,6 +22,7 @@ nix_sdbus_cpp = package(
   inputs=(
     nix_expat,
     nix_systemd_minimal_libs,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='High-level C++ D-Bus library designed to provide easy-to-use yet powerful API',

@@ -8,6 +8,7 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_boost import nix_boost
 from sods.pkgs import flex
 from sods.pkgs import bison
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_sdcc = package(
   name='sdcc',
@@ -26,6 +27,7 @@ nix_sdcc = package(
     nix_boost,
     flex,
     bison,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Small Device C Compiler',

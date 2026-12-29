@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_composer_phar import nix_composer_phar
+from sods_packages.imported.nix_jq import nix_jq
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
 
 nix_composer = package(
   name='composer',
@@ -19,6 +21,8 @@ nix_composer = package(
   build_system=gnu_build_system,
   inputs=(
     nix_composer_phar,
+    nix_jq,
+    nix_nss_cacert,
   ),
   impure_host_toolchain=True,
   synopsis='Dependency Manager for PHP',

@@ -4260,6 +4260,7 @@ from sods_packages.imported.nix_a2ps import nix_a2ps
 from sods_packages.imported.nix_a2wsgi import nix_a2wsgi
 from sods_packages.imported.nix_a4 import nix_a4
 from sods_packages.imported.nix_a52dec import nix_a52dec
+from sods_packages.imported.nix_a52dec_0_8_0 import nix_a52dec_0_8_0
 from sods_packages.imported.nix_aaa import nix_aaa
 from sods_packages.imported.nix_aaaaxy import nix_aaaaxy
 from sods_packages.imported.nix_aab import nix_aab
@@ -25263,14 +25264,33 @@ from sods_packages.imported.nix_scryer_prolog import nix_scryer_prolog
 from sods_packages.imported.nix_scrypt import nix_scrypt
 from sods_packages.imported.nix_scrypt_0_9_4 import nix_scrypt_0_9_4
 from sods_packages.imported.nix_scs import nix_scs
+from sods_packages.imported.nix_scsh import nix_scsh
+from sods_packages.imported.nix_scspell3k import nix_scspell3k
+from sods_packages.imported.nix_scss_lint import nix_scss_lint
+from sods_packages.imported.nix_sct import nix_sct
+from sods_packages.imported.nix_scuba import nix_scuba
+from sods_packages.imported.nix_sculpin import nix_sculpin
+from sods_packages.imported.nix_scummvm import nix_scummvm
+from sods_packages.imported.nix_scx_loader import nix_scx_loader
 from sods_packages.imported.nix_sd import nix_sd
+from sods_packages.imported.nix_sd_local import nix_sd_local
+from sods_packages.imported.nix_sd_mux_ctrl_unstable import nix_sd_mux_ctrl_unstable
+from sods_packages.imported.nix_sd_switch import nix_sd_switch
+from sods_packages.imported.nix_sdat2img import nix_sdat2img
+from sods_packages.imported.nix_sdate import nix_sdate
 from sods_packages.imported.nix_sdbus import nix_sdbus
 from sods_packages.imported.nix_sdbus_cpp import nix_sdbus_cpp
 from sods_packages.imported.nix_sdbus_cpp_1_5_0 import nix_sdbus_cpp_1_5_0
 from sods_packages.imported.nix_sdbus_networkmanager import nix_sdbus_networkmanager
 from sods_packages.imported.nix_sdcc import nix_sdcc
 from sods_packages.imported.nix_sdcv import nix_sdcv
+from sods_packages.imported.nix_sddm_astronaut import nix_sddm_astronaut
+from sods_packages.imported.nix_sddm_chili_theme import nix_sddm_chili_theme
+from sods_packages.imported.nix_sddm_sugar_dark import nix_sddm_sugar_dark
 from sods_packages.imported.nix_sdf_parse import nix_sdf_parse
+from sods_packages.imported.nix_sdformatlinux import nix_sdformatlinux
+from sods_packages.imported.nix_sdkmanager import nix_sdkmanager
+from sods_packages.imported.nix_sdl_jstest import nix_sdl_jstest
 from sods_packages.imported.nix_sdl_kitchensink import nix_sdl_kitchensink
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
@@ -30936,6 +30956,7 @@ PACKAGES: Map[str, Package] = Map([
   ('a2wsgi', nix_a2wsgi),
   ('a4', nix_a4),
   ('a52dec', nix_a52dec),
+  ('a52dec-0.8.0', nix_a52dec_0_8_0),
   ('aaa', nix_aaa),
   ('aaaaxy', nix_aaaaxy),
   ('aab', nix_aab),
@@ -51939,14 +51960,33 @@ PACKAGES: Map[str, Package] = Map([
   ('scrypt', nix_scrypt),
   ('scrypt-0.9.4', nix_scrypt_0_9_4),
   ('scs', nix_scs),
+  ('scsh', nix_scsh),
+  ('scspell3k', nix_scspell3k),
+  ('scss_lint', nix_scss_lint),
+  ('sct', nix_sct),
+  ('scuba', nix_scuba),
+  ('sculpin', nix_sculpin),
+  ('scummvm', nix_scummvm),
+  ('scx-loader', nix_scx_loader),
   ('sd', nix_sd),
+  ('sd-local', nix_sd_local),
+  ('sd-mux-ctrl-unstable', nix_sd_mux_ctrl_unstable),
+  ('sd-switch', nix_sd_switch),
+  ('sdat2img', nix_sdat2img),
+  ('sdate', nix_sdate),
   ('sdbus', nix_sdbus),
   ('sdbus-cpp', nix_sdbus_cpp),
   ('sdbus-cpp-1.5.0', nix_sdbus_cpp_1_5_0),
   ('sdbus-networkmanager', nix_sdbus_networkmanager),
   ('sdcc', nix_sdcc),
   ('sdcv', nix_sdcv),
+  ('sddm-astronaut', nix_sddm_astronaut),
+  ('sddm-chili-theme', nix_sddm_chili_theme),
+  ('sddm-sugar-dark', nix_sddm_sugar_dark),
   ('sdf_parse', nix_sdf_parse),
+  ('sdformatlinux', nix_sdformatlinux),
+  ('sdkmanager', nix_sdkmanager),
+  ('sdl-jstest', nix_sdl_jstest),
   ('sdl-kitchensink', nix_sdl_kitchensink),
   ('sdl12-compat', nix_sdl12_compat),
   ('sdl2-compat', nix_sdl2_compat),
