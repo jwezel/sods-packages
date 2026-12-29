@@ -89,6 +89,64 @@ from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64_10_0_1
 from sods_packages.imported.nix_libsodium_1_0_20_1 import nix_libsodium_1_0_20_1
 from sods_packages.imported.nix_Microsoft_Data_Sqlite_Core_7_0_4 import nix_Microsoft_Data_Sqlite_Core_7_0_4
 from sods_packages.imported.nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_10_0_15 import nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_10_0_15
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Runtime_linux_x64 import nix_Microsoft_AspNetCore_App_Runtime_linux_x64
+from sods_packages.imported.nix_SkiaSharp_NativeAssets_macOS import nix_SkiaSharp_NativeAssets_macOS
+from sods_packages.imported.nix_Microsoft_NETCore_App_Host_linux_x64 import nix_Microsoft_NETCore_App_Host_linux_x64
+from sods_packages.imported.nix_JetBrains_Annotations import nix_JetBrains_Annotations
+from sods_packages.imported.nix_Avalonia_Win32 import nix_Avalonia_Win32
+from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_Linux import nix_HarfBuzzSharp_NativeAssets_Linux
+from sods_packages.imported.nix_SkiaSharp_NativeAssets_Linux import nix_SkiaSharp_NativeAssets_Linux
+from sods_packages.imported.nix_Splat import nix_Splat
+from sods_packages.imported.nix_Serilog_Sinks_Console import nix_Serilog_Sinks_Console
+from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_linux_x64 import nix_Microsoft_NETCore_App_Runtime_linux_x64
+from sods_packages.imported.nix_Avalonia_Desktop import nix_Avalonia_Desktop
+from sods_packages.imported.nix_Avalonia_Controls_ColorPicker import nix_Avalonia_Controls_ColorPicker
+from sods_packages.imported.nix_MicroCom_Runtime import nix_MicroCom_Runtime
+from sods_packages.imported.nix_SQLitePCLRaw_provider_e_sqlite3 import nix_SQLitePCLRaw_provider_e_sqlite3
+from sods_packages.imported.nix_SQLitePCLRaw_core import nix_SQLitePCLRaw_core
+from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_WebAssembly import nix_HarfBuzzSharp_NativeAssets_WebAssembly
+from sods_packages.imported.nix_Fody import nix_Fody
+from sods_packages.imported.nix_Microsoft_NET_ILLink_Tasks import nix_Microsoft_NET_ILLink_Tasks
+from sods_packages.imported.nix_Microsoft_DotNet_ILCompiler import nix_Microsoft_DotNet_ILCompiler
+from sods_packages.imported.nix_Serilog import nix_Serilog
+from sods_packages.imported.nix_Mono_Posix_NETStandard import nix_Mono_Posix_NETStandard
+from sods_packages.imported.nix_Avalonia_Skia import nix_Avalonia_Skia
+from sods_packages.imported.nix_Dapper import nix_Dapper
+from sods_packages.imported.nix_HarfBuzzSharp import nix_HarfBuzzSharp
+from sods_packages.imported.nix_Avalonia_BuildServices import nix_Avalonia_BuildServices
+from sods_packages.imported.nix_Avalonia_Themes_Simple import nix_Avalonia_Themes_Simple
+from sods_packages.imported.nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost import nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost
+from sods_packages.imported.nix_Avalonia_X11 import nix_Avalonia_X11
+from sods_packages.imported.nix_SkiaSharp_NativeAssets_WebAssembly import nix_SkiaSharp_NativeAssets_WebAssembly
+from sods_packages.imported.nix_TerraFX_Interop_Windows import nix_TerraFX_Interop_Windows
+from sods_packages.imported.nix_SkiaSharp_NativeAssets_Win32 import nix_SkiaSharp_NativeAssets_Win32
+from sods_packages.imported.nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64 import nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64
+from sods_packages.imported.nix_System_Reactive import nix_System_Reactive
+from sods_packages.imported.nix_Avalonia_Diagnostics import nix_Avalonia_Diagnostics
+from sods_packages.imported.nix_Avalonia_Markup_Xaml_Loader import nix_Avalonia_Markup_Xaml_Loader
+from sods_packages.imported.nix_DynamicData import nix_DynamicData
+from sods_packages.imported.nix_Avalonia_Remote_Protocol import nix_Avalonia_Remote_Protocol
+from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_Win32 import nix_HarfBuzzSharp_NativeAssets_Win32
+from sods_packages.imported.nix_SkiaSharp import nix_SkiaSharp
+from sods_packages.imported.nix_Avalonia_FreeDesktop import nix_Avalonia_FreeDesktop
+from sods_packages.imported.nix_HarfBuzzSharp_NativeAssets_macOS import nix_HarfBuzzSharp_NativeAssets_macOS
+from sods_packages.imported.nix_Avalonia import nix_Avalonia
+from sods_packages.imported.nix_Microsoft_NETCore_App_Ref import nix_Microsoft_NETCore_App_Ref
+from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3 import nix_SQLitePCLRaw_lib_e_sqlite3
+from sods_packages.imported.nix_Tmds_DBus_Protocol import nix_Tmds_DBus_Protocol
+from sods_packages.imported.nix_Avalonia_Controls_DataGrid import nix_Avalonia_Controls_DataGrid
+from sods_packages.imported.nix_Microsoft_AspNetCore_App_Ref import nix_Microsoft_AspNetCore_App_Ref
+from sods_packages.imported.nix_YamlDotNet import nix_YamlDotNet
+from sods_packages.imported.nix_Microsoft_NETCore_DotNetAppHost import nix_Microsoft_NETCore_DotNetAppHost
+from sods_packages.imported.nix_Avalonia_Angle_Windows_Natives import nix_Avalonia_Angle_Windows_Natives
+from sods_packages.imported.nix_dotnet_sdk import nix_dotnet_sdk
+from sods_packages.imported.nix_Avalonia_Native import nix_Avalonia_Native
+from sods_packages.imported.nix_SQLitePCLRaw_bundle_e_sqlite3 import nix_SQLitePCLRaw_bundle_e_sqlite3
+from sods_packages.imported.nix_Serilog_Sinks_File import nix_Serilog_Sinks_File
+from sods_packages.imported.nix_Microsoft_NETCore_App_Crossgen2_linux_x64 import nix_Microsoft_NETCore_App_Crossgen2_linux_x64
+from sods_packages.imported.nix_libsodium import nix_libsodium
+from sods_packages.imported.nix_Microsoft_Data_Sqlite_Core import nix_Microsoft_Data_Sqlite_Core
+from sods_packages.imported.nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler import nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler
 
 nix_ss14_launcher = package(
   name='ss14-launcher',
@@ -191,6 +249,64 @@ nix_ss14_launcher = package(
     nix_libsodium_1_0_20_1,
     nix_Microsoft_Data_Sqlite_Core_7_0_4,
     nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler_10_0_15,
+    nix_Microsoft_AspNetCore_App_Runtime_linux_x64,
+    nix_SkiaSharp_NativeAssets_macOS,
+    nix_Microsoft_NETCore_App_Host_linux_x64,
+    nix_JetBrains_Annotations,
+    nix_Avalonia_Win32,
+    nix_HarfBuzzSharp_NativeAssets_Linux,
+    nix_SkiaSharp_NativeAssets_Linux,
+    nix_Splat,
+    nix_Serilog_Sinks_Console,
+    nix_Microsoft_NETCore_App_Runtime_linux_x64,
+    nix_Avalonia_Desktop,
+    nix_Avalonia_Controls_ColorPicker,
+    nix_MicroCom_Runtime,
+    nix_SQLitePCLRaw_provider_e_sqlite3,
+    nix_SQLitePCLRaw_core,
+    nix_HarfBuzzSharp_NativeAssets_WebAssembly,
+    nix_Fody,
+    nix_Microsoft_NET_ILLink_Tasks,
+    nix_Microsoft_DotNet_ILCompiler,
+    nix_Serilog,
+    nix_Mono_Posix_NETStandard,
+    nix_Avalonia_Skia,
+    nix_Dapper,
+    nix_HarfBuzzSharp,
+    nix_Avalonia_BuildServices,
+    nix_Avalonia_Themes_Simple,
+    nix_runtime_linux_x64_Microsoft_NETCore_DotNetAppHost,
+    nix_Avalonia_X11,
+    nix_SkiaSharp_NativeAssets_WebAssembly,
+    nix_TerraFX_Interop_Windows,
+    nix_SkiaSharp_NativeAssets_Win32,
+    nix_Microsoft_NETCore_App_Runtime_NativeAOT_linux_x64,
+    nix_System_Reactive,
+    nix_Avalonia_Diagnostics,
+    nix_Avalonia_Markup_Xaml_Loader,
+    nix_DynamicData,
+    nix_Avalonia_Remote_Protocol,
+    nix_HarfBuzzSharp_NativeAssets_Win32,
+    nix_SkiaSharp,
+    nix_Avalonia_FreeDesktop,
+    nix_HarfBuzzSharp_NativeAssets_macOS,
+    nix_Avalonia,
+    nix_Microsoft_NETCore_App_Ref,
+    nix_SQLitePCLRaw_lib_e_sqlite3,
+    nix_Tmds_DBus_Protocol,
+    nix_Avalonia_Controls_DataGrid,
+    nix_Microsoft_AspNetCore_App_Ref,
+    nix_YamlDotNet,
+    nix_Microsoft_NETCore_DotNetAppHost,
+    nix_Avalonia_Angle_Windows_Natives,
+    nix_dotnet_sdk,
+    nix_Avalonia_Native,
+    nix_SQLitePCLRaw_bundle_e_sqlite3,
+    nix_Serilog_Sinks_File,
+    nix_Microsoft_NETCore_App_Crossgen2_linux_x64,
+    nix_libsodium,
+    nix_Microsoft_Data_Sqlite_Core,
+    nix_runtime_linux_x64_Microsoft_DotNet_ILCompiler,
   ),
   impure_host_toolchain=True,
   synopsis='Launcher for Space Station 14, a multiplayer game about paranoia and disaster',

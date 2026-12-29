@@ -14,6 +14,8 @@ from sods_packages.imported.nix_pipewire import nix_pipewire
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_spotifast = package(
   name='spotifast',
@@ -37,6 +39,8 @@ nix_spotifast = package(
     nix_alsa_lib,
     nix_xorgproto,
     nix_cargo_1_99_1,
+    nix_cmake,
+    nix_cargo,
   ),
   impure_host_toolchain=True,
   synopsis='Fast native Spotify client with local playback and Spotify Connect',

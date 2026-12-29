@@ -23433,6 +23433,7 @@ from sods_packages.imported.nix_proxmox_auto_install_assistant import nix_proxmo
 from sods_packages.imported.nix_proxmox_backup_client import nix_proxmox_backup_client
 from sods_packages.imported.nix_proxmoxer import nix_proxmoxer
 from sods_packages.imported.nix_proxsuite import nix_proxsuite
+from sods_packages.imported.nix_proxy import nix_proxy
 from sods_packages.imported.nix_proxy_py import nix_proxy_py
 from sods_packages.imported.nix_proxyauth import nix_proxyauth
 from sods_packages.imported.nix_proxychains import nix_proxychains
@@ -26780,6 +26781,7 @@ from sods_packages.imported.nix_spades import nix_spades
 from sods_packages.imported.nix_spaghettikart import nix_spaghettikart
 from sods_packages.imported.nix_spago_legacy import nix_spago_legacy
 from sods_packages.imported.nix_spake2 import nix_spake2
+from sods_packages.imported.nix_spam_filter import nix_spam_filter
 from sods_packages.imported.nix_span_lite import nix_span_lite
 from sods_packages.imported.nix_spandsp import nix_spandsp
 from sods_packages.imported.nix_spandsp_3_0_0 import nix_spandsp_3_0_0
@@ -27132,7 +27134,20 @@ from sods_packages.imported.nix_stack_data import nix_stack_data
 from sods_packages.imported.nix_stack2nix import nix_stack2nix
 from sods_packages.imported.nix_stackblur_go import nix_stackblur_go
 from sods_packages.imported.nix_stackit_cli import nix_stackit_cli
+from sods_packages.imported.nix_stackql import nix_stackql
+from sods_packages.imported.nix_stacks import nix_stacks
+from sods_packages.imported.nix_stacktile import nix_stacktile
+from sods_packages.imported.nix_stackwhere import nix_stackwhere
+from sods_packages.imported.nix_stag import nix_stag
 from sods_packages.imported.nix_stage0_posix_1_9_1_source import nix_stage0_posix_1_9_1_source
+from sods_packages.imported.nix_stagit import nix_stagit
+from sods_packages.imported.nix_stakk import nix_stakk
+from sods_packages.imported.nix_stalonetray import nix_stalonetray
+from sods_packages.imported.nix_stalwart import nix_stalwart
+from sods_packages.imported.nix_stalwart_cli import nix_stalwart_cli
+from sods_packages.imported.nix_stalwart_enterprise import nix_stalwart_enterprise
+from sods_packages.imported.nix_stalwart_migrate import nix_stalwart_migrate
+from sods_packages.imported.nix_stalwart_migrate_enterprise import nix_stalwart_migrate_enterprise
 from sods_packages.imported.nix_stanc import nix_stanc
 from sods_packages.imported.nix_standard_aifc import nix_standard_aifc
 from sods_packages.imported.nix_standard_cgi import nix_standard_cgi
@@ -27771,6 +27786,7 @@ from sods_packages.imported.nix_valijson import nix_valijson
 from sods_packages.imported.nix_valkey import nix_valkey
 from sods_packages.imported.nix_vamp_plugin_sdk import nix_vamp_plugin_sdk
 from sods_packages.imported.nix_vampire_for_isabelle import nix_vampire_for_isabelle
+from sods_packages.imported.nix_vandelay import nix_vandelay
 from sods_packages.imported.nix_variantslib import nix_variantslib
 from sods_packages.imported.nix_variantslib_0_16_0 import nix_variantslib_0_16_0
 from sods_packages.imported.nix_vault import nix_vault
@@ -27895,6 +27911,7 @@ from sods_packages.imported.nix_wcmatch import nix_wcmatch
 from sods_packages.imported.nix_wcpg import nix_wcpg
 from sods_packages.imported.nix_wcslib import nix_wcslib
 from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_webadmin import nix_webadmin
 from sods_packages.imported.nix_webassets import nix_webassets
 from sods_packages.imported.nix_webauthn import nix_webauthn
 from sods_packages.imported.nix_webcolors import nix_webcolors
@@ -51679,6 +51696,7 @@ PACKAGES: Map[str, Package] = Map([
   ('proxmox-backup-client', nix_proxmox_backup_client),
   ('proxmoxer', nix_proxmoxer),
   ('proxsuite', nix_proxsuite),
+  ('proxy', nix_proxy),
   ('proxy-py', nix_proxy_py),
   ('proxyauth', nix_proxyauth),
   ('proxychains', nix_proxychains),
@@ -55026,6 +55044,7 @@ PACKAGES: Map[str, Package] = Map([
   ('spaghettikart', nix_spaghettikart),
   ('spago-legacy', nix_spago_legacy),
   ('spake2', nix_spake2),
+  ('spam-filter', nix_spam_filter),
   ('span-lite', nix_span_lite),
   ('spandsp', nix_spandsp),
   ('spandsp-3.0.0', nix_spandsp_3_0_0),
@@ -55378,7 +55397,20 @@ PACKAGES: Map[str, Package] = Map([
   ('stack2nix', nix_stack2nix),
   ('stackblur-go', nix_stackblur_go),
   ('stackit-cli', nix_stackit_cli),
+  ('stackql', nix_stackql),
+  ('stacks', nix_stacks),
+  ('stacktile', nix_stacktile),
+  ('stackwhere', nix_stackwhere),
+  ('stag', nix_stag),
   ('stage0-posix-1.9.1-source', nix_stage0_posix_1_9_1_source),
+  ('stagit', nix_stagit),
+  ('stakk', nix_stakk),
+  ('stalonetray', nix_stalonetray),
+  ('stalwart', nix_stalwart),
+  ('stalwart-cli', nix_stalwart_cli),
+  ('stalwart-enterprise', nix_stalwart_enterprise),
+  ('stalwart-migrate', nix_stalwart_migrate),
+  ('stalwart-migrate-enterprise', nix_stalwart_migrate_enterprise),
   ('stanc', nix_stanc),
   ('standard-aifc', nix_standard_aifc),
   ('standard-cgi', nix_standard_cgi),
@@ -56017,6 +56049,7 @@ PACKAGES: Map[str, Package] = Map([
   ('valkey', nix_valkey),
   ('vamp-plugin-sdk', nix_vamp_plugin_sdk),
   ('vampire-for-isabelle', nix_vampire_for_isabelle),
+  ('vandelay', nix_vandelay),
   ('variantslib', nix_variantslib),
   ('variantslib-0.16.0', nix_variantslib_0_16_0),
   ('vault', nix_vault),
@@ -56141,6 +56174,7 @@ PACKAGES: Map[str, Package] = Map([
   ('wcpg', nix_wcpg),
   ('wcslib', nix_wcslib),
   ('wcwidth', nix_wcwidth),
+  ('webadmin', nix_webadmin),
   ('webassets', nix_webassets),
   ('webauthn', nix_webauthn),
   ('webcolors', nix_webcolors),

@@ -11,6 +11,8 @@ from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_sshfs_fuse = package(
   name='sshfs-fuse',
@@ -32,6 +34,8 @@ nix_sshfs_fuse = package(
     nix_docutils,
     nix_python3,
     nix_libffi,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='FUSE-based filesystem that allows remote filesystems to be mounted over SSH',
