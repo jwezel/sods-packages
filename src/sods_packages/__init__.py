@@ -26337,8 +26337,29 @@ from sods_packages.imported.nix_snap7 import nix_snap7
 from sods_packages.imported.nix_snapcast import nix_snapcast
 from sods_packages.imported.nix_snapmaker_luban import nix_snapmaker_luban
 from sods_packages.imported.nix_snapper import nix_snapper
+from sods_packages.imported.nix_snapper_gui import nix_snapper_gui
 from sods_packages.imported.nix_snappy import nix_snappy
+from sods_packages.imported.nix_snappymail import nix_snappymail
+from sods_packages.imported.nix_snapraid import nix_snapraid
+from sods_packages.imported.nix_snapshot import nix_snapshot
+from sods_packages.imported.nix_snapweb import nix_snapweb
+from sods_packages.imported.nix_snarkos import nix_snarkos
+from sods_packages.imported.nix_snazy import nix_snazy
+from sods_packages.imported.nix_snd import nix_snd
 from sods_packages.imported.nix_sndio import nix_sndio
+from sods_packages.imported.nix_sndpeek import nix_sndpeek
+from sods_packages.imported.nix_sneakerweb import nix_sneakerweb
+from sods_packages.imported.nix_snekim import nix_snekim
+from sods_packages.imported.nix_snell_server import nix_snell_server
+from sods_packages.imported.nix_snes9x import nix_snes9x
+from sods_packages.imported.nix_snes9x_gtk import nix_snes9x_gtk
+from sods_packages.imported.nix_snet import nix_snet
+from sods_packages.imported.nix_sng import nix_sng
+from sods_packages.imported.nix_sngrep import nix_sngrep
+from sods_packages.imported.nix_snicat import nix_snicat
+from sods_packages.imported.nix_snid import nix_snid
+from sods_packages.imported.nix_sniffcrack import nix_sniffcrack
+from sods_packages.imported.nix_sniffglue import nix_sniffglue
 from sods_packages.imported.nix_sniffio import nix_sniffio
 from sods_packages.imported.nix_sniglet import nix_sniglet
 from sods_packages.imported.nix_snmp_exporter import nix_snmp_exporter
@@ -53922,8 +53943,29 @@ PACKAGES: Map[str, Package] = Map([
   ('snapcast', nix_snapcast),
   ('snapmaker-luban', nix_snapmaker_luban),
   ('snapper', nix_snapper),
+  ('snapper-gui', nix_snapper_gui),
   ('snappy', nix_snappy),
+  ('snappymail', nix_snappymail),
+  ('snapraid', nix_snapraid),
+  ('snapshot', nix_snapshot),
+  ('snapweb', nix_snapweb),
+  ('snarkos', nix_snarkos),
+  ('snazy', nix_snazy),
+  ('snd', nix_snd),
   ('sndio', nix_sndio),
+  ('sndpeek', nix_sndpeek),
+  ('sneakerweb', nix_sneakerweb),
+  ('snekim', nix_snekim),
+  ('snell-server', nix_snell_server),
+  ('snes9x', nix_snes9x),
+  ('snes9x-gtk', nix_snes9x_gtk),
+  ('snet', nix_snet),
+  ('sng', nix_sng),
+  ('sngrep', nix_sngrep),
+  ('snicat', nix_snicat),
+  ('snid', nix_snid),
+  ('sniffcrack', nix_sniffcrack),
+  ('sniffglue', nix_sniffglue),
   ('sniffio', nix_sniffio),
   ('sniglet', nix_sniglet),
   ('snmp_exporter', nix_snmp_exporter),

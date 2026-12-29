@@ -7,6 +7,13 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
 from sods_packages.imported.nix_glibmm import nix_glibmm
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libsigc import nix_libsigc
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_atkmm = package(
   name='atkmm',
@@ -22,6 +29,13 @@ nix_atkmm = package(
     nix_at_spi2_core,
     nix_glibmm,
     nix_python3,
+    nix_gettext,
+    nix_libsigc,
+    nix_dbus,
+    nix_glib,
+    nix_meson,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='C++ wrappers for ATK accessibility toolkit',

@@ -8,6 +8,10 @@ from sods_packages.imported.nix_libxrandr import nix_libxrandr
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_glfw import nix_glfw
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_raylib = package(
   name='raylib',
@@ -25,6 +29,10 @@ nix_raylib = package(
     nix_libx11,
     nix_glu,
     nix_glfw,
+    nix_libglvnd,
+    nix_libxrender,
+    nix_cmake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Simple and easy-to-use library to enjoy videogames programming',

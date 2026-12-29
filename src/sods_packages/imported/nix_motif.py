@@ -17,6 +17,14 @@ from sods.pkgs import flex
 from sods_packages.imported.nix_libxmu import nix_libxmu
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_motif = package(
   name='motif',
@@ -43,6 +51,14 @@ nix_motif = package(
     nix_libxmu,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_gnum4,
+    nix_libice,
+    nix_libsm,
+    nix_brotli,
+    nix_freetype,
+    nix_libx11,
+    nix_fontconfig,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Unix standard widget-toolkit and window-manager',

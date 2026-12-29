@@ -22,6 +22,11 @@ from sods_packages.imported.nix_lvm2 import nix_lvm2
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_acl import nix_acl
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_snapper = package(
   name='snapper',
@@ -54,6 +59,11 @@ nix_snapper = package(
     nix_libxml2,
     nix_acl,
     nix_docbook_xsl_nons,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Tool for Linux filesystem snapshot management',
