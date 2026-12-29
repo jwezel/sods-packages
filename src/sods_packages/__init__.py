@@ -27282,14 +27282,34 @@ from sods_packages.imported.nix_step_cli import nix_step_cli
 from sods_packages.imported.nix_step_kms_plugin import nix_step_kms_plugin
 from sods_packages.imported.nix_stepcode import nix_stepcode
 from sods_packages.imported.nix_stepmania import nix_stepmania
+from sods_packages.imported.nix_stepreduce import nix_stepreduce
+from sods_packages.imported.nix_stereotool import nix_stereotool
+from sods_packages.imported.nix_stern import nix_stern
+from sods_packages.imported.nix_steve import nix_steve
 from sods_packages.imported.nix_stevedore import nix_stevedore
+from sods_packages.imported.nix_stevenblack_blocklist import nix_stevenblack_blocklist
 from sods_packages.imported.nix_stevia import nix_stevia
 from sods_packages.imported.nix_stfl import nix_stfl
+from sods_packages.imported.nix_stgit import nix_stgit
+from sods_packages.imported.nix_sticky import nix_sticky
+from sods_packages.imported.nix_sticky_notes import nix_sticky_notes
+from sods_packages.imported.nix_stig import nix_stig
+from sods_packages.imported.nix_still import nix_still
+from sods_packages.imported.nix_stirling_pdf import nix_stirling_pdf
+from sods_packages.imported.nix_stirling_pdf_desktop import nix_stirling_pdf_desktop
+from sods_packages.imported.nix_stirling_pdf_free import nix_stirling_pdf_free
+from sods_packages.imported.nix_stix_otf import nix_stix_otf
+from sods_packages.imported.nix_stix_two import nix_stix_two
+from sods_packages.imported.nix_stl_to_obj import nix_stl_to_obj
+from sods_packages.imported.nix_stlink import nix_stlink
+from sods_packages.imported.nix_stlink_tool import nix_stlink_tool
 from sods_packages.imported.nix_stm_chans import nix_stm_chans
 from sods_packages.imported.nix_stm_containers import nix_stm_containers
 from sods_packages.imported.nix_stm_delay import nix_stm_delay
 from sods_packages.imported.nix_stm_hamt import nix_stm_hamt
+from sods_packages.imported.nix_stm32cubemx import nix_stm32cubemx
 from sods_packages.imported.nix_stm32flash import nix_stm32flash
+from sods_packages.imported.nix_stm32loader import nix_stm32loader
 from sods_packages.imported.nix_stoken import nix_stoken
 from sods_packages.imported.nix_stone import nix_stone
 from sods_packages.imported.nix_stops import nix_stops
@@ -55655,14 +55675,34 @@ PACKAGES: Map[str, Package] = Map([
   ('step-kms-plugin', nix_step_kms_plugin),
   ('stepcode', nix_stepcode),
   ('stepmania', nix_stepmania),
+  ('stepreduce', nix_stepreduce),
+  ('stereotool', nix_stereotool),
+  ('stern', nix_stern),
+  ('steve', nix_steve),
   ('stevedore', nix_stevedore),
+  ('stevenblack-blocklist', nix_stevenblack_blocklist),
   ('stevia', nix_stevia),
   ('stfl', nix_stfl),
+  ('stgit', nix_stgit),
+  ('sticky', nix_sticky),
+  ('sticky-notes', nix_sticky_notes),
+  ('stig', nix_stig),
+  ('still', nix_still),
+  ('stirling-pdf', nix_stirling_pdf),
+  ('stirling-pdf-desktop', nix_stirling_pdf_desktop),
+  ('stirling-pdf-free', nix_stirling_pdf_free),
+  ('stix-otf', nix_stix_otf),
+  ('stix-two', nix_stix_two),
+  ('stl-to-obj', nix_stl_to_obj),
+  ('stlink', nix_stlink),
+  ('stlink-tool', nix_stlink_tool),
   ('stm-chans', nix_stm_chans),
   ('stm-containers', nix_stm_containers),
   ('stm-delay', nix_stm_delay),
   ('stm-hamt', nix_stm_hamt),
+  ('stm32cubemx', nix_stm32cubemx),
   ('stm32flash', nix_stm32flash),
+  ('stm32loader', nix_stm32loader),
   ('stoken', nix_stoken),
   ('stone', nix_stone),
   ('stops', nix_stops),

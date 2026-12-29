@@ -10,6 +10,11 @@ from sods_packages.imported.nix_mate_common import nix_mate_common
 from sods_packages.imported.nix_autoconf_archive import nix_autoconf_archive
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_mate_menus = package(
   name='mate-menus',
@@ -30,6 +35,11 @@ nix_mate_menus = package(
     nix_autoconf_archive,
     nix_glib,
     nix_python3,
+    nix_libtool,
+    nix_gnum4,
+    nix_autoconf,
+    nix_automake,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Menu system for MATE',

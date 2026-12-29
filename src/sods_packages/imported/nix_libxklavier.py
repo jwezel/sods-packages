@@ -15,6 +15,18 @@ from sods_packages.imported.nix_libxkbfile import nix_libxkbfile
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
 from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libxklavier = package(
   name='libxklavier',
@@ -44,6 +56,18 @@ nix_libxklavier = package(
     nix_gtk_doc,
     nix_libxml2_2_15_4,
     nix_docbook_xsl_nons,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_libxext,
+    nix_autoconf,
+    nix_libxau,
+    nix_automake,
+    nix_xorgproto,
+    nix_libxfixes,
+    nix_python3,
+    nix_libxml2,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Library providing high-level API for X Keyboard Extension known as XKB',
