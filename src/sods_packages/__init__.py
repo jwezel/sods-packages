@@ -23565,21 +23565,41 @@ from sods_packages.imported.nix_redstore import nix_redstore
 from sods_packages.imported.nix_redu import nix_redu
 from sods_packages.imported.nix_redumper import nix_redumper
 from sods_packages.imported.nix_redumper_gui import nix_redumper_gui
+from sods_packages.imported.nix_redux import nix_redux
+from sods_packages.imported.nix_redwax_tool import nix_redwax_tool
 from sods_packages.imported.nix_reedsolo import nix_reedsolo
+from sods_packages.imported.nix_reef import nix_reef
+from sods_packages.imported.nix_reevr import nix_reevr
 from sods_packages.imported.nix_ref_tf import nix_ref_tf
 from sods_packages.imported.nix_refact import nix_refact
 from sods_packages.imported.nix_reference_fmus import nix_reference_fmus
 from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_refine import nix_refine
+from sods_packages.imported.nix_refinery_cli import nix_refinery_cli
 from sods_packages.imported.nix_reflection import nix_reflection
 from sods_packages.imported.nix_reflection_cpp import nix_reflection_cpp
+from sods_packages.imported.nix_reflectionhle import nix_reflectionhle
+from sods_packages.imported.nix_reflex import nix_reflex
+from sods_packages.imported.nix_refmt import nix_refmt
+from sods_packages.imported.nix_reframe import nix_reframe
+from sods_packages.imported.nix_reftools import nix_reftools
+from sods_packages.imported.nix_refurb import nix_refurb
+from sods_packages.imported.nix_reg import nix_reg
+from sods_packages.imported.nix_regal import nix_regal
+from sods_packages.imported.nix_regclient import nix_regclient
+from sods_packages.imported.nix_regenkfs import nix_regenkfs
 from sods_packages.imported.nix_regex import nix_regex
 from sods_packages.imported.nix_regex_applicative import nix_regex_applicative
 from sods_packages.imported.nix_regex_base import nix_regex_base
+from sods_packages.imported.nix_regex_cli import nix_regex_cli
 from sods_packages.imported.nix_regex_compat import nix_regex_compat
 from sods_packages.imported.nix_regex_pcre import nix_regex_pcre
 from sods_packages.imported.nix_regex_posix import nix_regex_posix
 from sods_packages.imported.nix_regex_rure import nix_regex_rure
 from sods_packages.imported.nix_regex_tdfa import nix_regex_tdfa
+from sods_packages.imported.nix_regex_tui import nix_regex_tui
+from sods_packages.imported.nix_regex2json import nix_regex2json
+from sods_packages.imported.nix_regexplain import nix_regexplain
 from sods_packages.imported.nix_regina_rexx import nix_regina_rexx
 from sods_packages.imported.nix_relude import nix_relude
 from sods_packages.imported.nix_remarshal import nix_remarshal
@@ -48824,21 +48844,41 @@ PACKAGES: Map[str, Package] = Map([
   ('redu', nix_redu),
   ('redumper', nix_redumper),
   ('redumper-gui', nix_redumper_gui),
+  ('redux', nix_redux),
+  ('redwax-tool', nix_redwax_tool),
   ('reedsolo', nix_reedsolo),
+  ('reef', nix_reef),
+  ('reevr', nix_reevr),
   ('ref-tf', nix_ref_tf),
   ('refact', nix_refact),
   ('reference-fmus', nix_reference_fmus),
   ('referencing', nix_referencing),
+  ('refine', nix_refine),
+  ('refinery-cli', nix_refinery_cli),
   ('reflection', nix_reflection),
   ('reflection-cpp', nix_reflection_cpp),
+  ('reflectionhle', nix_reflectionhle),
+  ('reflex', nix_reflex),
+  ('refmt', nix_refmt),
+  ('reframe', nix_reframe),
+  ('reftools', nix_reftools),
+  ('refurb', nix_refurb),
+  ('reg', nix_reg),
+  ('regal', nix_regal),
+  ('regclient', nix_regclient),
+  ('regenkfs', nix_regenkfs),
   ('regex', nix_regex),
   ('regex-applicative', nix_regex_applicative),
   ('regex-base', nix_regex_base),
+  ('regex-cli', nix_regex_cli),
   ('regex-compat', nix_regex_compat),
   ('regex-pcre', nix_regex_pcre),
   ('regex-posix', nix_regex_posix),
   ('regex-rure', nix_regex_rure),
   ('regex-tdfa', nix_regex_tdfa),
+  ('regex-tui', nix_regex_tui),
+  ('regex2json', nix_regex2json),
+  ('regexplain', nix_regexplain),
   ('regina-rexx', nix_regina_rexx),
   ('relude', nix_relude),
   ('remarshal', nix_remarshal),

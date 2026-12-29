@@ -144700,11 +144700,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_redumper_gui"
   },
+  "redux": {
+    "attr": "redux",
+    "module": "nix_redux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redux"
+  },
+  "redwax-tool": {
+    "attr": "redwax-tool",
+    "module": "nix_redwax_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_redwax_tool"
+  },
   "reedsolo": {
     "attr": "dependency:/nix/store/0qssgk8zrbz86sh8ppyn6kgl96zn732q-python3.14-reedsolo-1.7.0.drv",
     "module": "nix_reedsolo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_reedsolo"
+  },
+  "reef": {
+    "attr": "reef",
+    "module": "nix_reef",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reef"
+  },
+  "reevr": {
+    "attr": "reevr",
+    "module": "nix_reevr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reevr"
   },
   "ref-tf": {
     "attr": "dependency:/nix/store/dn3yd6kybnixa6pxq6qiiyxv05ylhx1j-ref-tf-0.5.0.1.drv",
@@ -144730,17 +144754,92 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_referencing"
   },
+  "refine": {
+    "attr": "refine",
+    "module": "nix_refine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_refine"
+  },
+  "refinery-cli": {
+    "attr": "refinery-cli",
+    "module": "nix_refinery_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_refinery_cli"
+  },
   "reflection": {
-    "attr": "dependency:/nix/store/fh8n0vmngn7jry2w7gbwn8pw5sjypdhq-reflection-2.1.9.drv",
+    "attr": "reflection",
     "module": "nix_reflection",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_reflection"
   },
   "reflection-cpp": {
-    "attr": "dependency:/nix/store/jkz6qzmksfgmszw4bhblxbw3q4f996vk-reflection-cpp-0.5.0.drv",
+    "attr": "reflection-cpp",
     "module": "nix_reflection_cpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_reflection_cpp"
+  },
+  "reflectionhle": {
+    "attr": "reflectionhle",
+    "module": "nix_reflectionhle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reflectionhle"
+  },
+  "reflex": {
+    "attr": "reflex",
+    "module": "nix_reflex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reflex"
+  },
+  "refmt": {
+    "attr": "refmt",
+    "module": "nix_refmt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_refmt"
+  },
+  "reframe": {
+    "attr": "reframe",
+    "module": "nix_reframe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reframe"
+  },
+  "reftools": {
+    "attr": "reftools",
+    "module": "nix_reftools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reftools"
+  },
+  "refurb": {
+    "attr": "refurb",
+    "module": "nix_refurb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_refurb"
+  },
+  "reg": {
+    "attr": "reg",
+    "module": "nix_reg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reg"
+  },
+  "regal": {
+    "attr": "regal",
+    "module": "nix_regal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regal"
+  },
+  "regclient": {
+    "aliases": [
+      "regctl"
+    ],
+    "attr": "regclient",
+    "module": "nix_regclient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regclient"
+  },
+  "regenkfs": {
+    "attr": "regenkfs",
+    "module": "nix_regenkfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regenkfs"
   },
   "regex": {
     "attr": "dependency:/nix/store/2fdbiw5p79hdfpfxx6d034kjzi1qnl7s-python3.14-regex-2026.9.29.drv",
@@ -144759,6 +144858,12 @@
     "module": "nix_regex_base",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_regex_base"
+  },
+  "regex-cli": {
+    "attr": "regex-cli",
+    "module": "nix_regex_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regex_cli"
   },
   "regex-compat": {
     "attr": "dependency:/nix/store/2ra07mfq5hn6vi19lxramdgaqj0g5hgn-regex-compat-0.95.2.2.drv",
@@ -144789,6 +144894,24 @@
     "module": "nix_regex_tdfa",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_regex_tdfa"
+  },
+  "regex-tui": {
+    "attr": "regex-tui",
+    "module": "nix_regex_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regex_tui"
+  },
+  "regex2json": {
+    "attr": "regex2json",
+    "module": "nix_regex2json",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regex2json"
+  },
+  "regexplain": {
+    "attr": "regexplain",
+    "module": "nix_regexplain",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_regexplain"
   },
   "regina-rexx": {
     "attr": "dependency:/nix/store/1j8jm26hidhnh7ng0cbv2y3nkyias9pk-regina-rexx-3.9.7.drv",
