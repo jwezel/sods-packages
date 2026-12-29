@@ -137283,20 +137283,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_puddletag"
   },
+  "pueue": {
+    "attr": "pueue",
+    "module": "nix_pueue",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pueue"
+  },
+  "pufferpanel": {
+    "attr": "pufferpanel",
+    "module": "nix_pufferpanel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pufferpanel"
+  },
+  "puffin": {
+    "attr": "puffin",
+    "module": "nix_puffin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_puffin"
+  },
   "pugixml": {
-    "attr": "dependency:/nix/store/19y9c8rzz2wia70aigrxm4p50df2d2lr-pugixml-1.16.drv",
+    "attr": "pugixml",
     "module": "nix_pugixml",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pugixml"
   },
   "pugl": {
-    "attr": "dependency:/nix/store/hqaasdplh8wadz3f8vasnlayyylrbx6h-pugl-0-unstable-2024-10-06.drv",
+    "attr": "pugl",
     "module": "nix_pugl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pugl"
   },
+  "pulldown-cmark": {
+    "attr": "pulldown-cmark",
+    "module": "nix_pulldown_cmark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulldown_cmark"
+  },
+  "pullomatic": {
+    "attr": "pullomatic",
+    "module": "nix_pullomatic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pullomatic"
+  },
+  "pulsar": {
+    "attr": "pulsar",
+    "module": "nix_pulsar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulsar"
+  },
+  "pulsarctl": {
+    "attr": "pulsarctl",
+    "module": "nix_pulsarctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulsarctl"
+  },
+  "pulse-visualizer": {
+    "attr": "pulse-visualizer",
+    "module": "nix_pulse_visualizer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulse_visualizer"
+  },
   "pulseaudio": {
-    "attr": "dependency:/nix/store/j6yc0dszh0z1y1n2ddb68v9w9l817w4m-pulseaudio-17.0.drv",
+    "aliases": [
+      "pulseaudioFull"
+    ],
+    "attr": "pulseaudio",
     "module": "nix_pulseaudio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pulseaudio"
@@ -137306,6 +137357,18 @@
     "module": "nix_pulseaudio_0_1_5",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pulseaudio_0_1_5"
+  },
+  "pulseaudio-ctl": {
+    "attr": "pulseaudio-ctl",
+    "module": "nix_pulseaudio_ctl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulseaudio_ctl"
+  },
+  "pulseaudio-module-xrdp": {
+    "attr": "pulseaudio-module-xrdp",
+    "module": "nix_pulseaudio_module_xrdp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulseaudio_module_xrdp"
   },
   "pulsectl": {
     "attr": "dependency:/nix/store/apr3drw6bbjjf3qzsdfc205i3mssq4h0-python3.14-pulsectl-24.12.0.drv",
@@ -137318,6 +137381,69 @@
     "module": "nix_pulsectl_asyncio",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pulsectl_asyncio"
+  },
+  "pulseeffects": {
+    "attr": "pulseeffects-legacy",
+    "module": "nix_pulseeffects",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulseeffects"
+  },
+  "pulsemeeter": {
+    "attr": "pulsemeeter",
+    "module": "nix_pulsemeeter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulsemeeter"
+  },
+  "pulsemixer": {
+    "attr": "pulsemixer",
+    "module": "nix_pulsemixer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulsemixer"
+  },
+  "pulseview": {
+    "attr": "pulseview",
+    "module": "nix_pulseview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulseview"
+  },
+  "pulumi": {
+    "aliases": [
+      "pulumi-bin"
+    ],
+    "attr": "pulumi",
+    "module": "nix_pulumi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulumi"
+  },
+  "pulumi-esc": {
+    "attr": "pulumi-esc",
+    "module": "nix_pulumi_esc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulumi_esc"
+  },
+  "pulumictl": {
+    "attr": "pulumictl",
+    "module": "nix_pulumictl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pulumictl"
+  },
+  "pumpkin": {
+    "attr": "pumpkin",
+    "module": "nix_pumpkin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pumpkin"
+  },
+  "puncia": {
+    "attr": "puncia",
+    "module": "nix_puncia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_puncia"
+  },
+  "punes": {
+    "attr": "punes",
+    "module": "nix_punes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_punes"
   },
   "pure-eval": {
     "attr": "dependency:/nix/store/5583hxd6r19nc363a0jjbk01rk19vdcy-python3.14-pure-eval-0.2.3.drv",

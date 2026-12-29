@@ -22348,12 +22348,32 @@ from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
 from sods_packages.imported.nix_publii import nix_publii
 from sods_packages.imported.nix_pubs import nix_pubs
 from sods_packages.imported.nix_puddletag import nix_puddletag
+from sods_packages.imported.nix_pueue import nix_pueue
+from sods_packages.imported.nix_pufferpanel import nix_pufferpanel
+from sods_packages.imported.nix_puffin import nix_puffin
 from sods_packages.imported.nix_pugixml import nix_pugixml
 from sods_packages.imported.nix_pugl import nix_pugl
+from sods_packages.imported.nix_pulldown_cmark import nix_pulldown_cmark
+from sods_packages.imported.nix_pullomatic import nix_pullomatic
+from sods_packages.imported.nix_pulsar import nix_pulsar
+from sods_packages.imported.nix_pulsarctl import nix_pulsarctl
+from sods_packages.imported.nix_pulse_visualizer import nix_pulse_visualizer
 from sods_packages.imported.nix_pulseaudio import nix_pulseaudio
 from sods_packages.imported.nix_pulseaudio_0_1_5 import nix_pulseaudio_0_1_5
+from sods_packages.imported.nix_pulseaudio_ctl import nix_pulseaudio_ctl
+from sods_packages.imported.nix_pulseaudio_module_xrdp import nix_pulseaudio_module_xrdp
 from sods_packages.imported.nix_pulsectl import nix_pulsectl
 from sods_packages.imported.nix_pulsectl_asyncio import nix_pulsectl_asyncio
+from sods_packages.imported.nix_pulseeffects import nix_pulseeffects
+from sods_packages.imported.nix_pulsemeeter import nix_pulsemeeter
+from sods_packages.imported.nix_pulsemixer import nix_pulsemixer
+from sods_packages.imported.nix_pulseview import nix_pulseview
+from sods_packages.imported.nix_pulumi import nix_pulumi
+from sods_packages.imported.nix_pulumi_esc import nix_pulumi_esc
+from sods_packages.imported.nix_pulumictl import nix_pulumictl
+from sods_packages.imported.nix_pumpkin import nix_pumpkin
+from sods_packages.imported.nix_puncia import nix_puncia
+from sods_packages.imported.nix_punes import nix_punes
 from sods_packages.imported.nix_pure_eval import nix_pure_eval
 from sods_packages.imported.nix_pureMD5 import nix_pureMD5
 from sods_packages.imported.nix_puredata import nix_puredata
@@ -46856,12 +46876,32 @@ PACKAGES: Map[str, Package] = Map([
   ('publii', nix_publii),
   ('pubs', nix_pubs),
   ('puddletag', nix_puddletag),
+  ('pueue', nix_pueue),
+  ('pufferpanel', nix_pufferpanel),
+  ('puffin', nix_puffin),
   ('pugixml', nix_pugixml),
   ('pugl', nix_pugl),
+  ('pulldown-cmark', nix_pulldown_cmark),
+  ('pullomatic', nix_pullomatic),
+  ('pulsar', nix_pulsar),
+  ('pulsarctl', nix_pulsarctl),
+  ('pulse-visualizer', nix_pulse_visualizer),
   ('pulseaudio', nix_pulseaudio),
   ('pulseaudio-0.1.5', nix_pulseaudio_0_1_5),
+  ('pulseaudio-ctl', nix_pulseaudio_ctl),
+  ('pulseaudio-module-xrdp', nix_pulseaudio_module_xrdp),
   ('pulsectl', nix_pulsectl),
   ('pulsectl-asyncio', nix_pulsectl_asyncio),
+  ('pulseeffects', nix_pulseeffects),
+  ('pulsemeeter', nix_pulsemeeter),
+  ('pulsemixer', nix_pulsemixer),
+  ('pulseview', nix_pulseview),
+  ('pulumi', nix_pulumi),
+  ('pulumi-esc', nix_pulumi_esc),
+  ('pulumictl', nix_pulumictl),
+  ('pumpkin', nix_pumpkin),
+  ('puncia', nix_puncia),
+  ('punes', nix_punes),
   ('pure-eval', nix_pure_eval),
   ('pureMD5', nix_pureMD5),
   ('puredata', nix_puredata),
