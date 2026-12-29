@@ -155746,11 +155746,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_selfci"
   },
+  "selfoss": {
+    "attr": "selfoss",
+    "module": "nix_selfoss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_selfoss"
+  },
+  "selinux-python": {
+    "attr": "selinux-python",
+    "module": "nix_selinux_python",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_selinux_python"
+  },
+  "selinux-refpolicy": {
+    "attr": "selinux-refpolicy",
+    "module": "nix_selinux_refpolicy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_selinux_refpolicy"
+  },
+  "selinux-sandbox": {
+    "attr": "selinux-sandbox",
+    "module": "nix_selinux_sandbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_selinux_sandbox"
+  },
+  "sem": {
+    "attr": "sem",
+    "module": "nix_sem",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sem"
+  },
+  "semantic-release": {
+    "attr": "semantic-release",
+    "module": "nix_semantic_release",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_semantic_release"
+  },
   "semantic-version": {
     "attr": "dependency:/nix/store/xnxs1a45scmllvnnljgv0p1h7n76zx2b-python3.14-semantic-version-2.10.0.drv",
     "module": "nix_semantic_version",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_semantic_version"
+  },
+  "semeru-bin": {
+    "aliases": [
+      "semeru-bin-11",
+      "semeru-bin-17",
+      "semeru-bin-21",
+      "semeru-bin-8"
+    ],
+    "attr": "semeru-bin",
+    "module": "nix_semeru_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_semeru_bin"
+  },
+  "semeru-jre-bin": {
+    "aliases": [
+      "semeru-jre-bin-11",
+      "semeru-jre-bin-17",
+      "semeru-jre-bin-21",
+      "semeru-jre-bin-8"
+    ],
+    "attr": "semeru-jre-bin",
+    "module": "nix_semeru_jre_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_semeru_jre_bin"
+  },
+  "semgrep": {
+    "attr": "semgrep",
+    "module": "nix_semgrep",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_semgrep"
+  },
+  "semgrep-core": {
+    "attr": "semgrep-core",
+    "module": "nix_semgrep_core",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_semgrep_core"
   },
   "semialign": {
     "attr": "dependency:/nix/store/y50lrh788adpkixkmf7ybasijs58k68b-semialign-1.3.1.1.drv",
@@ -155776,8 +155848,20 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_semirings"
   },
+  "semodule-utils": {
+    "attr": "semodule-utils",
+    "module": "nix_semodule_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_semodule_utils"
+  },
+  "semtools": {
+    "attr": "semtools",
+    "module": "nix_semtools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_semtools"
+  },
   "semver": {
-    "attr": "dependency:/nix/store/h2ckjn9nf2iy1if0zxv8qxp8njdv8kyx-python3.14-semver-3.1.0.drv",
+    "attr": "semver",
     "module": "nix_semver",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_semver"
@@ -155787,6 +155871,18 @@
     "module": "nix_semver_0_4_0_1",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_semver_0_4_0_1"
+  },
+  "semver-tool": {
+    "attr": "semver-tool",
+    "module": "nix_semver_tool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_semver_tool"
+  },
+  "send": {
+    "attr": "send",
+    "module": "nix_send",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_send"
   },
   "send2trash": {
     "attr": "dependency:/nix/store/qcc6n7a70ivkf36nlsh2yyqa5di4ybxv-python3.14-send2trash-2.1.0.drv",
@@ -155799,6 +155895,18 @@
     "module": "nix_sendfile",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sendfile"
+  },
+  "sendgmail": {
+    "attr": "sendgmail",
+    "module": "nix_sendgmail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sendgmail"
+  },
+  "sendme": {
+    "attr": "sendme",
+    "module": "nix_sendme",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sendme"
   },
   "sentinels": {
     "attr": "dependency:/nix/store/8xkczjdrg1yx134vg71gb5iz1355bdjr-python3.14-sentinels-1.1.1.drv",
@@ -162951,6 +163059,12 @@
     "module": "nix_xmod",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xmod"
+  },
+  "xmodmap": {
+    "attr": "dependency:/nix/store/rc0py83q0i65gcg81iqg2zha6l784q0n-xmodmap-1.0.12.drv",
+    "module": "nix_xmodmap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xmodmap"
   },
   "xorg-server": {
     "attr": "dependency:/nix/store/2n5c4125f3k0fpxjb2wckwm4qinhz2qi-xorg-server-21.1.25.drv",

@@ -25369,15 +25369,31 @@ from sods_packages.imported.nix_selenium import nix_selenium
 from sods_packages.imported.nix_selenium_manager import nix_selenium_manager
 from sods_packages.imported.nix_selenium_server_standalone import nix_selenium_server_standalone
 from sods_packages.imported.nix_selfci import nix_selfci
+from sods_packages.imported.nix_selfoss import nix_selfoss
+from sods_packages.imported.nix_selinux_python import nix_selinux_python
+from sods_packages.imported.nix_selinux_refpolicy import nix_selinux_refpolicy
+from sods_packages.imported.nix_selinux_sandbox import nix_selinux_sandbox
+from sods_packages.imported.nix_sem import nix_sem
+from sods_packages.imported.nix_semantic_release import nix_semantic_release
 from sods_packages.imported.nix_semantic_version import nix_semantic_version
+from sods_packages.imported.nix_semeru_bin import nix_semeru_bin
+from sods_packages.imported.nix_semeru_jre_bin import nix_semeru_jre_bin
+from sods_packages.imported.nix_semgrep import nix_semgrep
+from sods_packages.imported.nix_semgrep_core import nix_semgrep_core
 from sods_packages.imported.nix_semialign import nix_semialign
 from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
 from sods_packages.imported.nix_semigroups import nix_semigroups
 from sods_packages.imported.nix_semirings import nix_semirings
+from sods_packages.imported.nix_semodule_utils import nix_semodule_utils
+from sods_packages.imported.nix_semtools import nix_semtools
 from sods_packages.imported.nix_semver import nix_semver
 from sods_packages.imported.nix_semver_0_4_0_1 import nix_semver_0_4_0_1
+from sods_packages.imported.nix_semver_tool import nix_semver_tool
+from sods_packages.imported.nix_send import nix_send
 from sods_packages.imported.nix_send2trash import nix_send2trash
 from sods_packages.imported.nix_sendfile import nix_sendfile
+from sods_packages.imported.nix_sendgmail import nix_sendgmail
+from sods_packages.imported.nix_sendme import nix_sendme
 from sods_packages.imported.nix_sentinels import nix_sentinels
 from sods_packages.imported.nix_sentry_native import nix_sentry_native
 from sods_packages.imported.nix_sentry_sdk import nix_sentry_sdk
@@ -26565,6 +26581,7 @@ from sods_packages.imported.nix_xmlstarlet import nix_xmlstarlet
 from sods_packages.imported.nix_xmlto import nix_xmlto
 from sods_packages.imported.nix_xmltodict import nix_xmltodict
 from sods_packages.imported.nix_xmod import nix_xmod
+from sods_packages.imported.nix_xmodmap import nix_xmodmap
 from sods_packages.imported.nix_xorg_server import nix_xorg_server
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_xplanet import nix_xplanet
@@ -52123,15 +52140,31 @@ PACKAGES: Map[str, Package] = Map([
   ('selenium-manager', nix_selenium_manager),
   ('selenium-server-standalone', nix_selenium_server_standalone),
   ('selfci', nix_selfci),
+  ('selfoss', nix_selfoss),
+  ('selinux-python', nix_selinux_python),
+  ('selinux-refpolicy', nix_selinux_refpolicy),
+  ('selinux-sandbox', nix_selinux_sandbox),
+  ('sem', nix_sem),
+  ('semantic-release', nix_semantic_release),
   ('semantic-version', nix_semantic_version),
+  ('semeru-bin', nix_semeru_bin),
+  ('semeru-jre-bin', nix_semeru_jre_bin),
+  ('semgrep', nix_semgrep),
+  ('semgrep-core', nix_semgrep_core),
   ('semialign', nix_semialign),
   ('semigroupoids', nix_semigroupoids),
   ('semigroups', nix_semigroups),
   ('semirings', nix_semirings),
+  ('semodule-utils', nix_semodule_utils),
+  ('semtools', nix_semtools),
   ('semver', nix_semver),
   ('semver-0.4.0.1', nix_semver_0_4_0_1),
+  ('semver-tool', nix_semver_tool),
+  ('send', nix_send),
   ('send2trash', nix_send2trash),
   ('sendfile', nix_sendfile),
+  ('sendgmail', nix_sendgmail),
+  ('sendme', nix_sendme),
   ('sentinels', nix_sentinels),
   ('sentry-native', nix_sentry_native),
   ('sentry-sdk', nix_sentry_sdk),
@@ -53319,6 +53352,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xmlto', nix_xmlto),
   ('xmltodict', nix_xmltodict),
   ('xmod', nix_xmod),
+  ('xmodmap', nix_xmodmap),
   ('xorg-server', nix_xorg_server),
   ('xorgproto', nix_xorgproto),
   ('xplanet', nix_xplanet),

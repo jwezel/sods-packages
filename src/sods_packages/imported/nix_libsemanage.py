@@ -12,6 +12,7 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_libsemanage = package(
   name='libsemanage',
@@ -33,6 +34,7 @@ nix_libsemanage = package(
     bison,
     nix_swig,
     nix_python3,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Policy management tools for SELinux',
