@@ -24,6 +24,26 @@ from sods_packages.imported.nix_babel import nix_babel
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_colour_0_1_5 import nix_colour_0_1_5
 from sods_packages.imported.nix_pg8000 import nix_pg8000
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_orderedmultidict import nix_orderedmultidict
+from sods_packages.imported.nix_types_python_dateutil import nix_types_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_scramp import nix_scramp
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_libpass import nix_libpass
+from sods_packages.imported.nix_arrow import nix_arrow
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_asn1crypto import nix_asn1crypto
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_sqlalchemy_utils = package(
   name='sqlalchemy-utils',
@@ -58,6 +78,26 @@ nix_sqlalchemy_utils = package(
     nix_python3,
     nix_colour_0_1_5,
     nix_pg8000,
+    nix_packaging,
+    nix_six,
+    nix_greenlet,
+    nix_typing_extensions,
+    nix_pluggy,
+    nix_orderedmultidict,
+    nix_types_python_dateutil,
+    nix_wheel,
+    nix_iniconfig,
+    nix_scramp,
+    nix_markupsafe,
+    nix_installer,
+    nix_libpass,
+    nix_arrow,
+    nix_cffi,
+    nix_tzdata,
+    nix_asn1crypto,
+    nix_pytest,
+    nix_colour,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Various utility functions and datatypes for SQLAlchemy',

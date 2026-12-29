@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_oldest_supported_numpy = package(
   name='oldest-supported-numpy',
@@ -22,6 +25,9 @@ nix_oldest_supported_numpy = package(
   inputs=(
     nix_numpy,
     nix_python3,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Meta-package providing the oldest supported Numpy for a given Python version and platform',

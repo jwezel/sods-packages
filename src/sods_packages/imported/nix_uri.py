@@ -10,6 +10,9 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_ounit import nix_ocaml5_5_2_ounit
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_angstrom import nix_angstrom
+from sods_packages.imported.nix_ounit2 import nix_ounit2
+from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
 
 nix_uri = package(
   name='uri',
@@ -28,6 +31,9 @@ nix_uri = package(
     nix_ocaml5_5_2_ounit,
     nix_ocaml5_5_2_findlib,
     nix_angstrom,
+    nix_ounit2,
+    nix_bigstringaf,
+    nix_stdlib_shims,
   ),
   impure_host_toolchain=True,
   synopsis='RFC3986 URI parsing library for OCaml',

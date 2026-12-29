@@ -10,6 +10,7 @@ from sods_packages.imported.nix_menhirGLR import nix_menhirGLR
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_menhirLib import nix_menhirLib
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 
 nix_menhir = package(
   name='menhir',
@@ -31,6 +32,7 @@ nix_menhir = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_menhirLib,
+    nix_ocaml4_14_5_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='LR(1) parser generator for OCaml',

@@ -8,6 +8,7 @@ from sods_packages.imported.nix_ocaml4_14_5_topkg import nix_ocaml4_14_5_topkg
 from sods_packages.imported.nix_ocaml_4_14_5 import nix_ocaml_4_14_5
 from sods_packages.imported.nix_ocaml4_14_5_ocamlbuild import nix_ocaml4_14_5_ocamlbuild
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_ocaml import nix_ocaml
 
 nix_ocaml4_14_5_astring = package(
   name='ocaml4.14.5-astring',
@@ -24,6 +25,7 @@ nix_ocaml4_14_5_astring = package(
     nix_ocaml_4_14_5,
     nix_ocaml4_14_5_ocamlbuild,
     nix_ocaml4_14_5_findlib,
+    nix_ocaml,
   ),
   impure_host_toolchain=True,
   synopsis='Alternative String module for OCaml',

@@ -22,6 +22,48 @@ from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_sphinxcontrib_applehelp import nix_sphinxcontrib_applehelp
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pystemmer import nix_pystemmer
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_sphinxcontrib_websupport import nix_sphinxcontrib_websupport
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
+from sods_packages.imported.nix_flac import nix_flac
+from sods_packages.imported.nix_wavpack import nix_wavpack
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_game_music_emu import nix_game_music_emu
+from sods_packages.imported.nix_mpg123 import nix_mpg123
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libxmp import nix_libxmp
+from sods_packages.imported.nix_libvorbis import nix_libvorbis
+from sods_packages.imported.nix_imagesize import nix_imagesize
+from sods_packages.imported.nix_sphinxcontrib_jsmath import nix_sphinxcontrib_jsmath
+from sods_packages.imported.nix_libopus import nix_libopus
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_sphinxcontrib_serializinghtml import nix_sphinxcontrib_serializinghtml
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_sphinxcontrib_htmlhelp import nix_sphinxcontrib_htmlhelp
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_opusfile import nix_opusfile
+from sods_packages.imported.nix_sphinxcontrib_devhelp import nix_sphinxcontrib_devhelp
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_timidity import nix_timidity
+from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
+from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
+from sods_packages.imported.nix_alabaster import nix_alabaster
+from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_sphinxcontrib_qthelp import nix_sphinxcontrib_qthelp
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_pygame_ce = package(
   name='pygame-ce',
@@ -54,6 +96,48 @@ nix_pygame_ce = package(
     nix_python3,
     nix_libpng_apng,
     nix_libjpeg_turbo,
+    nix_sphinxcontrib_applehelp,
+    nix_packaging,
+    nix_pystemmer,
+    nix_idna,
+    nix_sphinxcontrib_websupport,
+    nix_charset_normalizer,
+    nix_snowballstemmer,
+    nix_flac,
+    nix_wavpack,
+    nix_pygments,
+    nix_game_music_emu,
+    nix_mpg123,
+    nix_brotli,
+    nix_libxmp,
+    nix_libvorbis,
+    nix_imagesize,
+    nix_sphinxcontrib_jsmath,
+    nix_libopus,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_sphinxcontrib_serializinghtml,
+    nix_markupsafe,
+    nix_pyyaml,
+    nix_sphinxcontrib_htmlhelp,
+    nix_installer,
+    nix_opusfile,
+    nix_sphinxcontrib_devhelp,
+    nix_libogg,
+    nix_jinja2,
+    nix_urllib3,
+    nix_meson,
+    nix_timidity,
+    nix_fluidsynth,
+    nix_roman_numerals,
+    nix_alabaster,
+    nix_docutils,
+    nix_xorgproto,
+    nix_babel,
+    nix_sphinxcontrib_qthelp,
+    nix_requests,
+    nix_ninja,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Pygame Community Edition (CE) - library for multimedia application built on SDL',

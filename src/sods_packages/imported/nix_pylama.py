@@ -13,6 +13,17 @@ from sods_packages.imported.nix_pycodestyle import nix_pycodestyle
 from sods_packages.imported.nix_mccabe import nix_mccabe
 from sods_packages.imported.nix_pyflakes import nix_pyflakes
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pystemmer import nix_pystemmer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
+from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
+from sods_packages.imported.nix_librt import nix_librt
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_ast_serialize import nix_ast_serialize
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_flit_core import nix_flit_core
 
 nix_pylama = package(
   name='pylama',
@@ -36,6 +47,17 @@ nix_pylama = package(
     nix_mccabe,
     nix_pyflakes,
     nix_python3,
+    nix_packaging,
+    nix_pystemmer,
+    nix_typing_extensions,
+    nix_snowballstemmer,
+    nix_mypy_extensions,
+    nix_librt,
+    nix_wheel,
+    nix_ast_serialize,
+    nix_installer,
+    nix_pathspec,
+    nix_flit_core,
   ),
   impure_host_toolchain=True,
   synopsis='Code audit tool for python',

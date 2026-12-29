@@ -14,6 +14,22 @@ from sods_packages.imported.nix_tabulate import nix_tabulate
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_bottleneck import nix_bottleneck
 from sods_packages.imported.nix_pytest_benchmark import nix_pytest_benchmark
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_llvmlite import nix_llvmlite
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_py_cpuinfo2 import nix_py_cpuinfo2
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_numbagg = package(
   name='numbagg',
@@ -38,6 +54,22 @@ nix_numbagg = package(
     nix_python3,
     nix_bottleneck,
     nix_pytest_benchmark,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_six,
+    nix_vcs_versioning,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
+    nix_llvmlite,
+    nix_pytz,
+    nix_tzdata,
+    nix_py_cpuinfo2,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Fast N-dimensional aggregation functions with Numba',

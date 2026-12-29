@@ -8,6 +8,13 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_protobuf import nix_protobuf
 from sods_packages.imported.nix_grpc import nix_grpc
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 
 nix_googleapis_common_protos = package(
   name='googleapis-common-protos',
@@ -26,6 +33,13 @@ nix_googleapis_common_protos = package(
     nix_protobuf,
     nix_grpc,
     nix_python3,
+    nix_packaging,
+    nix_c_ares,
+    nix_re2,
+    nix_wheel,
+    nix_icu4c,
+    nix_installer,
+    nix_abseil_cpp,
   ),
   impure_host_toolchain=True,
   synopsis='Common protobufs used in Google APIs',

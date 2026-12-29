@@ -8,6 +8,7 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_csexp import nix_csexp
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 
 nix_dune_configurator = package(
   name='dune-configurator',
@@ -25,6 +26,7 @@ nix_dune_configurator = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_csexp,
+    nix_ocaml4_14_5_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Helper library for gathering system configuration',

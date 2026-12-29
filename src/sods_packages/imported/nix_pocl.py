@@ -14,6 +14,10 @@ from sods_packages.imported.nix_SPIRV_LLVM_Translator import nix_SPIRV_LLVM_Tran
 from sods_packages.imported.nix_hwloc import nix_hwloc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_pciutils import nix_pciutils
+from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_liburcu import nix_liburcu
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_pocl = package(
   name='pocl',
@@ -37,6 +41,10 @@ nix_pocl = package(
     nix_hwloc,
     nix_python3,
     nix_libxml2,
+    nix_pciutils,
+    nix_clang,
+    nix_liburcu,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Portable open source (MIT-licensed) implementation of the OpenCL standard',

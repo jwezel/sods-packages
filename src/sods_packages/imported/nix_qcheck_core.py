@@ -15,6 +15,10 @@ from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
 from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
 from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
 from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_ocaml4_14_5_astring import nix_ocaml4_14_5_astring
+from sods_packages.imported.nix_ocaml4_14_5_fmt import nix_ocaml4_14_5_fmt
+from sods_packages.imported.nix_ocaml4_14_5_uchar import nix_ocaml4_14_5_uchar
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 
 nix_qcheck_core = package(
   name='qcheck-core',
@@ -40,6 +44,10 @@ nix_qcheck_core = package(
     nix_ocaml5_5_2_fmt,
     nix_ocaml5_5_2_astring,
     nix_re,
+    nix_ocaml4_14_5_astring,
+    nix_ocaml4_14_5_fmt,
+    nix_ocaml4_14_5_uchar,
+    nix_ocaml4_14_5_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Core qcheck library',

@@ -4,6 +4,42 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_pystemmer import nix_pystemmer
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_hypothesis import nix_hypothesis
+from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_pydocstyle import nix_pydocstyle
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
+from sods_packages.imported.nix_librt import nix_librt
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_ast_serialize import nix_ast_serialize
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_mypy import nix_mypy
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
+from sods_packages.imported.nix_eradicate import nix_eradicate
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_vulture import nix_vulture
+from sods_packages.imported.nix_pycodestyle import nix_pycodestyle
+from sods_packages.imported.nix_mccabe import nix_mccabe
+from sods_packages.imported.nix_hatch_vcs import nix_hatch_vcs
+from sods_packages.imported.nix_flit_core import nix_flit_core
+from sods_packages.imported.nix_pylama import nix_pylama
+from sods_packages.imported.nix_pyflakes import nix_pyflakes
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_hatchling import nix_hatchling
 
 nix_isort = package(
   name='isort',
@@ -17,6 +53,44 @@ nix_isort = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_colorama,
+    nix_pystemmer,
+    nix_vcs_versioning,
+    nix_typing_extensions,
+    nix_hypothesis,
+    nix_snowballstemmer,
+    nix_pygments,
+    nix_pluggy,
+    nix_pydocstyle,
+    nix_setuptools,
+    nix_editables,
+    nix_mypy_extensions,
+    nix_librt,
+    nix_wheel,
+    nix_ast_serialize,
+    nix_iniconfig,
+    nix_attrs,
+    nix_mypy,
+    nix_installer,
+    nix_setuptools_scm,
+    nix_eradicate,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_vulture,
+    nix_pycodestyle,
+    nix_mccabe,
+    nix_hatch_vcs,
+    nix_flit_core,
+    nix_pylama,
+    nix_pyflakes,
+    nix_tomlkit,
+    nix_python3,
+    nix_pytest,
+    nix_hatchling,
+  ),
   impure_host_toolchain=True,
   synopsis='Python utility / library to sort Python imports',
   home_page='https://github.com/PyCQA/isort',

@@ -28,6 +28,56 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_google_cloud_storage import nix_google_cloud_storage
 from sods_packages.imported.nix_google_cloud_bigquery_storage import nix_google_cloud_bigquery_storage
 from sods_packages.imported.nix_google_cloud_testutils import nix_google_cloud_testutils
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_ipython_pygments_lexers import nix_ipython_pygments_lexers
+from sods_packages.imported.nix_stack_data import nix_stack_data
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pure_eval import nix_pure_eval
+from sods_packages.imported.nix_google_crc32c import nix_google_crc32c
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_google_auth import nix_google_auth
+from sods_packages.imported.nix_pexpect import nix_pexpect
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_traitlets import nix_traitlets
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_ptyprocess import nix_ptyprocess
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_parso import nix_parso
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_jedi import nix_jedi
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_matplotlib_inline import nix_matplotlib_inline
+from sods_packages.imported.nix_libcst import nix_libcst
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_grpc_google_iam_v1 import nix_grpc_google_iam_v1
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_google_cloud_bigquery = package(
   name='google-cloud-bigquery',
@@ -65,6 +115,56 @@ nix_google_cloud_bigquery = package(
     nix_google_cloud_storage,
     nix_google_cloud_bigquery_storage,
     nix_google_cloud_testutils,
+    nix_pyasn1,
+    nix_six,
+    nix_toml,
+    nix_idna,
+    nix_ipython_pygments_lexers,
+    nix_stack_data,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_re2,
+    nix_typing_extensions,
+    nix_pure_eval,
+    nix_google_crc32c,
+    nix_cryptography,
+    nix_decorator,
+    nix_pygments,
+    nix_pluggy,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_icu4c,
+    nix_googleapis_common_protos,
+    nix_click,
+    nix_google_auth,
+    nix_pexpect,
+    nix_pyyaml,
+    nix_installer,
+    nix_asttokens,
+    nix_traitlets,
+    nix_pytest,
+    nix_executing,
+    nix_urllib3,
+    nix_prompt_toolkit,
+    nix_pytz,
+    nix_numpy,
+    nix_ptyprocess,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_parso,
+    nix_tzdata,
+    nix_pyasn1_modules,
+    nix_grpc,
+    nix_jedi,
+    nix_wcwidth,
+    nix_matplotlib_inline,
+    nix_libcst,
+    nix_certifi,
+    nix_grpc_google_iam_v1,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Google BigQuery API client library',

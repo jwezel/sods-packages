@@ -4,6 +4,27 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_pyhamcrest import nix_pyhamcrest
+from sods_packages.imported.nix_chardet import nix_chardet
+from sods_packages.imported.nix_parse_type import nix_parse_type
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_parse import nix_parse
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_path import nix_path
+from sods_packages.imported.nix_mock import nix_mock
+from sods_packages.imported.nix_freezegun import nix_freezegun
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_behave = package(
   name='behave',
@@ -17,6 +38,29 @@ nix_behave = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_six,
+    nix_colorama,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_python_dateutil,
+    nix_pyhamcrest,
+    nix_chardet,
+    nix_parse_type,
+    nix_wheel,
+    nix_iniconfig,
+    nix_parse,
+    nix_markupsafe,
+    nix_installer,
+    nix_jinja2,
+    nix_path,
+    nix_mock,
+    nix_freezegun,
+    nix_python3,
+    nix_pytest,
+  ),
   impure_host_toolchain=True,
   synopsis='Behaviour-driven development, Python style',
   home_page='https://github.com/behave/behave',

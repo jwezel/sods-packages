@@ -13,6 +13,18 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ppx_fields_conv import nix_ppx_fields_conv
 from sods_packages.imported.nix_ppx_compare import nix_ppx_compare
 from sods_packages.imported.nix_ppx_stable_witness import nix_ppx_stable_witness
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_variantslib import nix_variantslib
+from sods_packages.imported.nix_fieldslib import nix_fieldslib
+from sods_packages.imported.nix_ppxlib import nix_ppxlib
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ppx_sexp_conv import nix_ppx_sexp_conv
+from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
 
 nix_bin_prot = package(
   name='bin_prot',
@@ -36,6 +48,18 @@ nix_bin_prot = package(
     nix_ppx_fields_conv,
     nix_ppx_compare,
     nix_ppx_stable_witness,
+    nix_ocaml_compiler_libs,
+    nix_variantslib,
+    nix_fieldslib,
+    nix_ppxlib,
+    nix_stdio,
+    nix_sexplib0,
+    nix_base,
+    nix_stdlib_shims,
+    nix_ppx_sexp_conv,
+    nix_ppxlib_jane,
+    nix_ppx_derivers,
+    nix_ocaml_intrinsics_kernel,
   ),
   impure_host_toolchain=True,
   synopsis='Binary protocol generator',

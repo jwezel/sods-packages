@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_fftw_single import nix_fftw_single
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_hackrf = package(
   name='hackrf',
@@ -21,6 +23,8 @@ nix_hackrf = package(
   inputs=(
     nix_libusb,
     nix_fftw_single,
+    nix_systemd_minimal_libs,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Open source SDR platform',

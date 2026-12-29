@@ -11,6 +11,8 @@ from sods_packages.imported.nix_integers import nix_integers
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_bigarray_compat import nix_bigarray_compat
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_ctypes = package(
   name='ctypes',
@@ -32,6 +34,8 @@ nix_ctypes = package(
     nix_ocaml,
     nix_bigarray_compat,
     nix_ocaml5_5_2_findlib,
+    nix_stdlib_shims,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='Library for binding to C libraries using pure OCaml',

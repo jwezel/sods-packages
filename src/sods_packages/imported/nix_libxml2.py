@@ -9,6 +9,7 @@ from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_libxml2 = package(
   name='libxml2',
@@ -29,6 +30,7 @@ nix_libxml2 = package(
     nix_gettext,
     nix_autoconf,
     nix_automake,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='XML parsing library for C',

@@ -13,6 +13,41 @@ from sods_packages.imported.nix_mkdocs_autorefs import nix_mkdocs_autorefs
 from sods_packages.imported.nix_dirty_equals import nix_dirty_equals
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_backrefs import nix_backrefs
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_mkdocs_get_deps import nix_mkdocs_get_deps
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_paginate import nix_paginate
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_ghp_import import nix_ghp_import
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_mergedeep import nix_mergedeep
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_watchdog import nix_watchdog
+from sods_packages.imported.nix_mkdocs_material import nix_mkdocs_material
+from sods_packages.imported.nix_mkdocs_material_extensions import nix_mkdocs_material_extensions
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pyyaml_env_tag import nix_pyyaml_env_tag
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_mkdocstrings = package(
   name='mkdocstrings',
@@ -36,6 +71,41 @@ nix_mkdocstrings = package(
     nix_dirty_equals,
     nix_python3,
     nix_pymdown_extensions,
+    nix_packaging,
+    nix_backrefs,
+    nix_six,
+    nix_toml,
+    nix_colorama,
+    nix_regex,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_mkdocs_get_deps,
+    nix_platformdirs,
+    nix_pygments,
+    nix_paginate,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_ghp_import,
+    nix_click,
+    nix_pyyaml,
+    nix_installer,
+    nix_pathspec,
+    nix_zipp,
+    nix_mergedeep,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_pytz,
+    nix_babel,
+    nix_watchdog,
+    nix_mkdocs_material,
+    nix_mkdocs_material_extensions,
+    nix_requests,
+    nix_pytest,
+    nix_pyyaml_env_tag,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Automatic documentation from sources for MkDocs',

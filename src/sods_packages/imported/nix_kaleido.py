@@ -13,6 +13,12 @@ from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
 from sods_packages.imported.nix_nspr import nix_nspr
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_kaleido = package(
   name='kaleido',
@@ -35,6 +41,12 @@ nix_kaleido = package(
     nix_bash_interactive,
     nix_nspr,
     nix_python3,
+    nix_packaging,
+    nix_brotli,
+    nix_wheel,
+    nix_freetype,
+    nix_installer,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Fast static image export for web-based visualization libraries with zero dependencies',

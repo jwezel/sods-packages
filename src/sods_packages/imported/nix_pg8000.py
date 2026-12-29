@@ -9,6 +9,17 @@ from sods_packages.imported.nix_scramp import nix_scramp
 from sods_packages.imported.nix_versioningit import nix_versioningit
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_libpass import nix_libpass
+from sods_packages.imported.nix_asn1crypto import nix_asn1crypto
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
 
 nix_pg8000 = package(
   name='pg8000',
@@ -27,6 +38,17 @@ nix_pg8000 = package(
     nix_versioningit,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_six,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_libpass,
+    nix_asn1crypto,
+    nix_tomlkit,
   ),
   impure_host_toolchain=True,
   synopsis='Python driver for PostgreSQL',

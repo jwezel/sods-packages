@@ -24,6 +24,93 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_google_cloud_bigquery_storage import nix_google_cloud_bigquery_storage
 from sods_packages.imported.nix_pyspark import nix_pyspark
 from sods_packages.imported.nix_findspark import nix_findspark
+from sods_packages.imported.nix_google_resumable_media import nix_google_resumable_media
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_alembic import nix_alembic
+from sods_packages.imported.nix_py4j import nix_py4j
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_google_api_core import nix_google_api_core
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_httpx2 import nix_httpx2
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_psycopg import nix_psycopg
+from sods_packages.imported.nix_google_cloud_core import nix_google_cloud_core
+from sods_packages.imported.nix_google_crc32c import nix_google_crc32c
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_pybreaker import nix_pybreaker
+from sods_packages.imported.nix_psycopg_c import nix_psycopg_c
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_truststore import nix_truststore
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_grpcio_status import nix_grpcio_status
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_google_auth import nix_google_auth
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_oauthlib import nix_oauthlib
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_sqlalchemy import nix_sqlalchemy
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_duckdb import nix_duckdb
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_mako import nix_mako
+from sods_packages.imported.nix_openpyxl import nix_openpyxl
+from sods_packages.imported.nix_httpcore2 import nix_httpcore2
+from sods_packages.imported.nix_port_for import nix_port_for
+from sods_packages.imported.nix_thrift import nix_thrift
+from sods_packages.imported.nix_proto_plus import nix_proto_plus
+from sods_packages.imported.nix_mirakuru import nix_mirakuru
+from sods_packages.imported.nix_pyjwt import nix_pyjwt
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_trustme import nix_trustme
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_jiter import nix_jiter
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_et_xmlfile import nix_et_xmlfile
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_grpcio import nix_grpcio
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_sqlframe = package(
   name='sqlframe',
@@ -58,6 +145,93 @@ nix_sqlframe = package(
     nix_google_cloud_bigquery_storage,
     nix_pyspark,
     nix_findspark,
+    nix_google_resumable_media,
+    nix_frozenlist,
+    nix_pyasn1,
+    nix_alembic,
+    nix_py4j,
+    nix_packaging,
+    nix_six,
+    nix_anyio,
+    nix_google_api_core,
+    nix_greenlet,
+    nix_idna,
+    nix_httpx2,
+    nix_vcs_versioning,
+    nix_h11,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_re2,
+    nix_psycopg,
+    nix_google_cloud_core,
+    nix_google_crc32c,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_setuptools,
+    nix_python_dateutil,
+    nix_multidict,
+    nix_pybreaker,
+    nix_psycopg_c,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_truststore,
+    nix_wheel,
+    nix_grpcio_status,
+    nix_iniconfig,
+    nix_attrs,
+    nix_brotli,
+    nix_icu4c,
+    nix_propcache,
+    nix_googleapis_common_protos,
+    nix_google_auth,
+    nix_pycares,
+    nix_oauthlib,
+    nix_markupsafe,
+    nix_sqlalchemy,
+    nix_installer,
+    nix_duckdb,
+    nix_aiosignal,
+    nix_httpx,
+    nix_mako,
+    nix_openpyxl,
+    nix_httpcore2,
+    nix_port_for,
+    nix_thrift,
+    nix_proto_plus,
+    nix_mirakuru,
+    nix_pyjwt,
+    nix_urllib3,
+    nix_sniffio,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_aiohappyeyeballs,
+    nix_lz4,
+    nix_pytz,
+    nix_numpy,
+    nix_trustme,
+    nix_pydantic,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_aiodns,
+    nix_aiohttp,
+    nix_yarl,
+    nix_tzdata,
+    nix_pyasn1_modules,
+    nix_jiter,
+    nix_grpc,
+    nix_et_xmlfile,
+    nix_wcwidth,
+    nix_psutil,
+    nix_grpcio,
+    nix_pyopenssl,
+    nix_requests,
+    nix_pytest,
+    nix_certifi,
+    nix_pycparser,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Turning PySpark Into a Universal DataFrame API',

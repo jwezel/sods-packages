@@ -8,6 +8,15 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ppx_sexp_conv import nix_ppx_sexp_conv
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_ppxlib import nix_ppxlib
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
 
 nix_ppx_custom_printf = package(
   name='ppx_custom_printf',
@@ -26,6 +35,15 @@ nix_ppx_custom_printf = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_ppx_sexp_conv,
+    nix_ocaml_compiler_libs,
+    nix_ppxlib,
+    nix_stdio,
+    nix_sexplib0,
+    nix_base,
+    nix_stdlib_shims,
+    nix_ppxlib_jane,
+    nix_ppx_derivers,
+    nix_ocaml_intrinsics_kernel,
   ),
   impure_host_toolchain=True,
   synopsis='Printf-style format-strings for user-defined string conversion',

@@ -18,6 +18,14 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
 from sods_packages.imported.nix_narwhals import nix_narwhals
 from sods_packages.imported.nix_xyzservices import nix_xyzservices
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_nodejs import nix_nodejs
 
 nix_bokeh = package(
   name='bokeh',
@@ -45,6 +53,14 @@ nix_bokeh = package(
     nix_nodejs_24_22_3,
     nix_narwhals,
     nix_xyzservices,
+    nix_six,
+    nix_python_dateutil,
+    nix_wheel,
+    nix_markupsafe,
+    nix_installer,
+    nix_pytz,
+    nix_tzdata,
+    nix_nodejs,
   ),
   impure_host_toolchain=True,
   synopsis='Statistical and novel interactive HTML plots for Python',

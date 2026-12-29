@@ -6,6 +6,14 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_idna import nix_idna
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_rfc3986 = package(
   name='rfc3986',
@@ -22,6 +30,14 @@ nix_rfc3986 = package(
   inputs=(
     nix_idna,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Validating URI References per RFC 3986',

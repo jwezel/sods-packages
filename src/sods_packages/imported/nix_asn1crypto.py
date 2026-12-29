@@ -6,6 +6,13 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_asn1crypto = package(
   name='asn1crypto',
@@ -22,6 +29,13 @@ nix_asn1crypto = package(
   inputs=(
     nix_setuptools,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Fast ASN.1 parser and serializer with definitions for private keys, public keys, certificates, CRL, OCSP, CMS, PKCS#3, PKCS#7, PKCS#8, PKCS#12, PKCS#5, X.509 and TSP',

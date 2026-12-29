@@ -12,6 +12,14 @@ from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_build import nix_build
 from sods_packages.imported.nix_pip import nix_pip
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pyproject_hooks import nix_pyproject_hooks
 
 nix_extension_helpers = package(
   name='extension-helpers',
@@ -34,6 +42,14 @@ nix_extension_helpers = package(
     nix_build,
     nix_pip,
     nix_python3,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_pygments,
+    nix_pluggy,
+    nix_iniconfig,
+    nix_installer,
+    nix_pytest,
+    nix_pyproject_hooks,
   ),
   impure_host_toolchain=True,
   synopsis='Helpers to assist with building Python packages with compiled C/Cython extensions',

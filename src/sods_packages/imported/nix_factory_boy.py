@@ -14,6 +14,30 @@ from sods_packages.imported.nix_faker import nix_faker
 from sods_packages.imported.nix_mongoengine import nix_mongoengine
 from sods_packages.imported.nix_django import nix_django
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_sentinels import nix_sentinels
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_blinker import nix_blinker
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pymongo import nix_pymongo
+from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
 
 nix_factory_boy = package(
   name='factory-boy',
@@ -37,6 +61,30 @@ nix_factory_boy = package(
     nix_mongoengine,
     nix_django,
     nix_python3,
+    nix_packaging,
+    nix_six,
+    nix_greenlet,
+    nix_asgiref,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_werkzeug,
+    nix_sentinels,
+    nix_wheel,
+    nix_iniconfig,
+    nix_sqlparse,
+    nix_blinker,
+    nix_click,
+    nix_markupsafe,
+    nix_installer,
+    nix_jinja2,
+    nix_dnspython,
+    nix_pytz,
+    nix_tzdata,
+    nix_pytest,
+    nix_pymongo,
+    nix_itsdangerous,
   ),
   impure_host_toolchain=True,
   synopsis='Python package to create factories for complex objects',

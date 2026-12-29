@@ -10,6 +10,10 @@ from sods_packages.imported.nix_ocaml5_5_2_ocamlbuild import nix_ocaml5_5_2_ocam
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ocaml5_5_2_topkg import nix_ocaml5_5_2_topkg
+from sods_packages.imported.nix_ocaml4_14_5_topkg import nix_ocaml4_14_5_topkg
+from sods_packages.imported.nix_ocaml4_14_5_ocamlbuild import nix_ocaml4_14_5_ocamlbuild
+from sods_packages.imported.nix_ocaml4_14_5_uchar import nix_ocaml4_14_5_uchar
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 
 nix_uutf = package(
   name='uutf',
@@ -28,6 +32,10 @@ nix_uutf = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_ocaml5_5_2_topkg,
+    nix_ocaml4_14_5_topkg,
+    nix_ocaml4_14_5_ocamlbuild,
+    nix_ocaml4_14_5_uchar,
+    nix_ocaml4_14_5_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Non-blocking streaming Unicode codec for OCaml',

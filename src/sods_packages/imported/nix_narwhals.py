@@ -21,6 +21,43 @@ from sods_packages.imported.nix_pyarrow import nix_pyarrow
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_dask import nix_dask
 from sods_packages.imported.nix_pyspark import nix_pyspark
+from sods_packages.imported.nix_py4j import nix_py4j
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_partd import nix_partd
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_fsspec import nix_fsspec
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_parsy import nix_parsy
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_prettytable import nix_prettytable
+from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_duckdb import nix_duckdb
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_sqlglot import nix_sqlglot
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_atpublic import nix_atpublic
+from sods_packages.imported.nix_toolz import nix_toolz
+from sods_packages.imported.nix_more_itertools import nix_more_itertools
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_locket import nix_locket
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_narwhals = package(
   name='narwhals',
@@ -52,6 +89,43 @@ nix_narwhals = package(
     nix_python3,
     nix_dask,
     nix_pyspark,
+    nix_py4j,
+    nix_sortedcontainers,
+    nix_partd,
+    nix_six,
+    nix_toml,
+    nix_fsspec,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_wheel,
+    nix_iniconfig,
+    nix_parsy,
+    nix_attrs,
+    nix_click,
+    nix_mdurl,
+    nix_pyyaml,
+    nix_prettytable,
+    nix_python_dotenv,
+    nix_installer,
+    nix_duckdb,
+    nix_markdown_it_py,
+    nix_sqlglot,
+    nix_zipp,
+    nix_importlib_metadata,
+    nix_atpublic,
+    nix_toolz,
+    nix_more_itertools,
+    nix_pytz,
+    nix_cffi,
+    nix_tzdata,
+    nix_cloudpickle,
+    nix_wcwidth,
+    nix_pytest,
+    nix_locket,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Lightweight and extensible compatibility layer between dataframe libraries',

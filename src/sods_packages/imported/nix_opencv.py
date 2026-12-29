@@ -41,6 +41,11 @@ from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_libdeflate import nix_libdeflate
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_pip import nix_pip
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_opencv = package(
   name='opencv',
@@ -92,6 +97,11 @@ nix_opencv = package(
     nix_cmake,
     nix_libdeflate,
     nix_libffi,
+    nix_setuptools,
+    nix_wheel,
+    nix_numpy,
+    nix_pip,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Open Computer Vision Library with more than 500 algorithms',

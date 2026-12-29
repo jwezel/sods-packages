@@ -22,6 +22,17 @@ from sods_packages.imported.nix_watchdog import nix_watchdog
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pyyaml_env_tag import nix_pyyaml_env_tag
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
 
 nix_mkdocs = package(
   name='mkdocs',
@@ -54,6 +65,17 @@ nix_mkdocs = package(
     nix_python3,
     nix_pyyaml_env_tag,
     nix_hatchling,
+    nix_six,
+    nix_toml,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_editables,
+    nix_wheel,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_zipp,
+    nix_importlib_metadata,
+    nix_tomlkit,
   ),
   impure_host_toolchain=True,
   synopsis='Project documentation with Markdown / static website generator',

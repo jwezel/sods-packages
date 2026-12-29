@@ -13,6 +13,13 @@ from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_scipy import nix_scipy
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_tzdata import nix_tzdata
 
 nix_statsmodels = package(
   name='statsmodels',
@@ -36,6 +43,13 @@ nix_statsmodels = package(
     nix_numpy,
     nix_scipy,
     nix_python3,
+    nix_six,
+    nix_vcs_versioning,
+    nix_python_dateutil,
+    nix_wheel,
+    nix_installer,
+    nix_pytz,
+    nix_tzdata,
   ),
   impure_host_toolchain=True,
   synopsis='Statistical computations and models for use with SciPy',

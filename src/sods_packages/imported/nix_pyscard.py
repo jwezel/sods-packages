@@ -8,6 +8,13 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_pcsclite import nix_pcsclite
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_pyscard = package(
   name='pyscard',
@@ -26,6 +33,13 @@ nix_pyscard = package(
     nix_pcsclite,
     nix_swig,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Smartcard library for python',

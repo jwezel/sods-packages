@@ -9,6 +9,61 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_int_repr import nix_int_repr
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ppx_jane import nix_ppx_jane
+from sods_packages.imported.nix_ppx_here import nix_ppx_here
+from sods_packages.imported.nix_ppx_hash import nix_ppx_hash
+from sods_packages.imported.nix_ppx_bench import nix_ppx_bench
+from sods_packages.imported.nix_ppx_optcomp import nix_ppx_optcomp
+from sods_packages.imported.nix_splittable_random import nix_splittable_random
+from sods_packages.imported.nix_ppx_assert import nix_ppx_assert
+from sods_packages.imported.nix_ppx_expect import nix_ppx_expect
+from sods_packages.imported.nix_capitalization import nix_capitalization
+from sods_packages.imported.nix_parsexp import nix_parsexp
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_variantslib import nix_variantslib
+from sods_packages.imported.nix_ppx_string_conv import nix_ppx_string_conv
+from sods_packages.imported.nix_ppx_custom_printf import nix_ppx_custom_printf
+from sods_packages.imported.nix_ppx_cold import nix_ppx_cold
+from sods_packages.imported.nix_ppx_inline_test import nix_ppx_inline_test
+from sods_packages.imported.nix_ppx_base import nix_ppx_base
+from sods_packages.imported.nix_fieldslib import nix_fieldslib
+from sods_packages.imported.nix_ppxlib import nix_ppxlib
+from sods_packages.imported.nix_ppx_sexp_value import nix_ppx_sexp_value
+from sods_packages.imported.nix_time_now import nix_time_now
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_typerep import nix_typerep
+from sods_packages.imported.nix_ppx_globalize import nix_ppx_globalize
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_ppx_variants_conv import nix_ppx_variants_conv
+from sods_packages.imported.nix_ocaml5_5_2_num import nix_ocaml5_5_2_num
+from sods_packages.imported.nix_ppx_module_timer import nix_ppx_module_timer
+from sods_packages.imported.nix_ppx_disable_unused_warnings import nix_ppx_disable_unused_warnings
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ppx_fields_conv import nix_ppx_fields_conv
+from sods_packages.imported.nix_ppx_compare import nix_ppx_compare
+from sods_packages.imported.nix_ppx_sexp_conv import nix_ppx_sexp_conv
+from sods_packages.imported.nix_ppx_typerep_conv import nix_ppx_typerep_conv
+from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_ppx_let import nix_ppx_let
+from sods_packages.imported.nix_bin_prot import nix_bin_prot
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_ppx_stable_witness import nix_ppx_stable_witness
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_ppx_bin_prot import nix_ppx_bin_prot
+from sods_packages.imported.nix_base_quickcheck import nix_base_quickcheck
+from sods_packages.imported.nix_ppx_ignore_instrumentation import nix_ppx_ignore_instrumentation
+from sods_packages.imported.nix_ppx_enumerate import nix_ppx_enumerate
+from sods_packages.imported.nix_ppx_string import nix_ppx_string
+from sods_packages.imported.nix_jane_street_headers import nix_jane_street_headers
+from sods_packages.imported.nix_ppx_tydi import nix_ppx_tydi
+from sods_packages.imported.nix_sexplib import nix_sexplib
+from sods_packages.imported.nix_ppx_pipebang import nix_ppx_pipebang
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
+from sods_packages.imported.nix_ppx_log import nix_ppx_log
+from sods_packages.imported.nix_ppx_fixed_literal import nix_ppx_fixed_literal
+from sods_packages.imported.nix_ppx_stable import nix_ppx_stable
+from sods_packages.imported.nix_ppx_optional import nix_ppx_optional
+from sods_packages.imported.nix_ppx_sexp_message import nix_ppx_sexp_message
 
 nix_base_bigstring = package(
   name='base_bigstring',
@@ -28,6 +83,61 @@ nix_base_bigstring = package(
     nix_int_repr,
     nix_ocaml5_5_2_findlib,
     nix_ppx_jane,
+    nix_ppx_here,
+    nix_ppx_hash,
+    nix_ppx_bench,
+    nix_ppx_optcomp,
+    nix_splittable_random,
+    nix_ppx_assert,
+    nix_ppx_expect,
+    nix_capitalization,
+    nix_parsexp,
+    nix_ocaml_compiler_libs,
+    nix_variantslib,
+    nix_ppx_string_conv,
+    nix_ppx_custom_printf,
+    nix_ppx_cold,
+    nix_ppx_inline_test,
+    nix_ppx_base,
+    nix_fieldslib,
+    nix_ppxlib,
+    nix_ppx_sexp_value,
+    nix_time_now,
+    nix_stdio,
+    nix_sexplib0,
+    nix_typerep,
+    nix_ppx_globalize,
+    nix_base,
+    nix_ppx_variants_conv,
+    nix_ocaml5_5_2_num,
+    nix_ppx_module_timer,
+    nix_ppx_disable_unused_warnings,
+    nix_stdlib_shims,
+    nix_ppx_fields_conv,
+    nix_ppx_compare,
+    nix_ppx_sexp_conv,
+    nix_ppx_typerep_conv,
+    nix_ppxlib_jane,
+    nix_ppx_let,
+    nix_bin_prot,
+    nix_re,
+    nix_ppx_stable_witness,
+    nix_ppx_derivers,
+    nix_ppx_bin_prot,
+    nix_base_quickcheck,
+    nix_ppx_ignore_instrumentation,
+    nix_ppx_enumerate,
+    nix_ppx_string,
+    nix_jane_street_headers,
+    nix_ppx_tydi,
+    nix_sexplib,
+    nix_ppx_pipebang,
+    nix_ocaml_intrinsics_kernel,
+    nix_ppx_log,
+    nix_ppx_fixed_literal,
+    nix_ppx_stable,
+    nix_ppx_optional,
+    nix_ppx_sexp_message,
   ),
   impure_host_toolchain=True,
   synopsis='String type based on [Bigarray], for use in I/O and C-bindings',

@@ -8,6 +8,11 @@ from sods_packages.imported.nix_cython import nix_cython
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_asn1crypto import nix_asn1crypto
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_python_pkcs11 = package(
   name='python-pkcs11',
@@ -26,6 +31,11 @@ nix_python_pkcs11 = package(
     nix_setuptools_scm,
     nix_asn1crypto,
     nix_python3,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='PKCS#11/Cryptoki support for Python',

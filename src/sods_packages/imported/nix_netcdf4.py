@@ -18,6 +18,23 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pytest import nix_pytest
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_netcdf4 = package(
   name='netcdf4',
@@ -46,6 +63,23 @@ nix_netcdf4 = package(
     nix_pytest,
     nix_certifi,
     nix_libjpeg_turbo,
+    nix_packaging,
+    nix_krb5,
+    nix_vcs_versioning,
+    nix_publicsuffix_list,
+    nix_pygments,
+    nix_pluggy,
+    nix_brotli,
+    nix_setuptools,
+    nix_nss_cacert,
+    nix_iniconfig,
+    nix_libssh2,
+    nix_libpsl,
+    nix_installer,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis='Interface to netCDF library (versions 3 and 4)',

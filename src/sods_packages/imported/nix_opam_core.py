@@ -14,6 +14,8 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ocamlgraph import nix_ocamlgraph
 from sods_packages.imported.nix_re import nix_re
 from sods_packages.imported.nix_sha import nix_sha
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
 
 nix_opam_core = package(
   name='opam-core',
@@ -37,6 +39,8 @@ nix_opam_core = package(
     nix_ocamlgraph,
     nix_re,
     nix_sha,
+    nix_ocaml5_5_2_uchar,
+    nix_stdlib_shims,
   ),
   impure_host_toolchain=True,
   synopsis='Small standard library extensions, and generic system interaction modules used by opam',

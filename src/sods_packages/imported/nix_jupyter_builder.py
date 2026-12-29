@@ -11,6 +11,65 @@ from sods_packages.imported.nix_traitlets import nix_traitlets
 from sods_packages.imported.nix_tomli import nix_tomli
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_mkdocstrings import nix_mkdocstrings
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_backrefs import nix_backrefs
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_markdown import nix_markdown
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_fsspec import nix_fsspec
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_mkdocs_get_deps import nix_mkdocs_get_deps
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_paginate import nix_paginate
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_jsbeautifier import nix_jsbeautifier
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_mkdocs import nix_mkdocs
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_ghp_import import nix_ghp_import
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_questionary import nix_questionary
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_mergedeep import nix_mergedeep
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_dunamai import nix_dunamai
+from sods_packages.imported.nix_mkdocs_autorefs import nix_mkdocs_autorefs
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_beautifulsoup4 import nix_beautifulsoup4
+from sods_packages.imported.nix_editorconfig import nix_editorconfig
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_watchdog import nix_watchdog
+from sods_packages.imported.nix_mkdocs_material import nix_mkdocs_material
+from sods_packages.imported.nix_mkdocs_material_extensions import nix_mkdocs_material_extensions
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pyyaml_env_tag import nix_pyyaml_env_tag
+from sods_packages.imported.nix_soupsieve import nix_soupsieve
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_jupyter_builder = package(
   name='jupyter-builder',
@@ -32,6 +91,65 @@ nix_jupyter_builder = package(
     nix_tomli,
     nix_python3,
     nix_hatchling,
+    nix_mkdocstrings,
+    nix_packaging,
+    nix_backrefs,
+    nix_six,
+    nix_toml,
+    nix_colorama,
+    nix_markdown,
+    nix_regex,
+    nix_idna,
+    nix_fsspec,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_mkdocs_get_deps,
+    nix_decorator,
+    nix_platformdirs,
+    nix_pygments,
+    nix_paginate,
+    nix_pluggy,
+    nix_jsbeautifier,
+    nix_python_dateutil,
+    nix_mkdocs,
+    nix_nss_cacert,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_ghp_import,
+    nix_click,
+    nix_questionary,
+    nix_markupsafe,
+    nix_pyyaml,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_zipp,
+    nix_mergedeep,
+    nix_jinja2,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_typing_inspection,
+    nix_prompt_toolkit,
+    nix_annotated_types,
+    nix_dunamai,
+    nix_mkdocs_autorefs,
+    nix_pydantic,
+    nix_beautifulsoup4,
+    nix_editorconfig,
+    nix_wcwidth,
+    nix_babel,
+    nix_watchdog,
+    nix_mkdocs_material,
+    nix_mkdocs_material_extensions,
+    nix_requests,
+    nix_tomlkit,
+    nix_pytest,
+    nix_pyyaml_env_tag,
+    nix_soupsieve,
+    nix_certifi,
+    nix_pymdown_extensions,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Build tools for JupyterLab',

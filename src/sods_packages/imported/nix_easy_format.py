@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_ocaml5_3_0_findlib import nix_ocaml5_3_0_findlib
 from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml_5_3_0 import nix_ocaml_5_3_0
+from sods_packages.imported.nix_ocaml import nix_ocaml
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 
 nix_easy_format = package(
   name='easy-format',
@@ -22,6 +24,8 @@ nix_easy_format = package(
     nix_ocaml5_3_0_findlib,
     nix_dune,
     nix_ocaml_5_3_0,
+    nix_ocaml,
+    nix_ocaml4_14_5_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='High-level and functional interface to the Format module of the OCaml standard library',

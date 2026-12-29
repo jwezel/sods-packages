@@ -19,6 +19,19 @@ from sods_packages.imported.nix_fido2_2_2_1 import nix_fido2_2_2_1
 from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
 from sods_packages.imported.nix_ifaddr import nix_ifaddr
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_asn1crypto import nix_asn1crypto
+from sods_packages.imported.nix_fido2 import nix_fido2
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_asyncssh = package(
   name='asyncssh',
@@ -47,6 +60,19 @@ nix_asyncssh = package(
     nix_pyopenssl,
     nix_ifaddr,
     nix_python3,
+    nix_packaging,
+    nix_decorator,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_gmp_with_cxx,
+    nix_installer,
+    nix_cffi,
+    nix_asn1crypto,
+    nix_fido2,
+    nix_pytest,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Asynchronous SSHv2 Python client and server library',

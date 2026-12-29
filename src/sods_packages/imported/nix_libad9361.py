@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libiio import nix_libiio
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libad9361 = package(
   name='libad9361',
@@ -19,6 +20,7 @@ nix_libad9361 = package(
   build_system=cmake_build_system,
   inputs=(
     nix_libiio,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='IIO AD9361 library for filter design and handling, multi-chip sync, etc',

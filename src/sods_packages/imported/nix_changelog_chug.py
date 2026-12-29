@@ -10,6 +10,9 @@ from sods_packages.imported.nix_semver import nix_semver
 from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_testscenarios import nix_testscenarios
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_changelog_chug = package(
   name='changelog-chug',
@@ -33,6 +36,9 @@ nix_changelog_chug = package(
     nix_docutils,
     nix_testscenarios,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Changelog document parser',

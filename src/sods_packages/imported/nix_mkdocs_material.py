@@ -21,6 +21,32 @@ from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pymdown_extensions import nix_pymdown_extensions
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_mkdocs_get_deps import nix_mkdocs_get_deps
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_ghp_import import nix_ghp_import
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_mergedeep import nix_mergedeep
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_watchdog import nix_watchdog
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pyyaml_env_tag import nix_pyyaml_env_tag
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_mkdocs_material = package(
   name='mkdocs-material',
@@ -52,6 +78,32 @@ nix_mkdocs_material = package(
     nix_python3,
     nix_pymdown_extensions,
     nix_hatchling,
+    nix_packaging,
+    nix_six,
+    nix_toml,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_mkdocs_get_deps,
+    nix_platformdirs,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_nss_cacert,
+    nix_editables,
+    nix_wheel,
+    nix_ghp_import,
+    nix_click,
+    nix_markupsafe,
+    nix_pyyaml,
+    nix_installer,
+    nix_pathspec,
+    nix_zipp,
+    nix_mergedeep,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_watchdog,
+    nix_tomlkit,
+    nix_pyyaml_env_tag,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Material for mkdocs',

@@ -5,6 +5,16 @@ from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_maturin import nix_maturin
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_nh3 = package(
   name='nh3',
@@ -20,6 +30,16 @@ nix_nh3 = package(
   outputs=('out', 'dist'),
   inputs=(
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_maturin,
+    nix_rustc,
+    nix_cargo,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Python binding to Ammonia HTML sanitizer Rust crate',

@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
+from sods_packages.imported.nix_llvm import nix_llvm
 
 nix_SPIRV_LLVM_Translator = package(
   name='SPIRV-LLVM-Translator',
@@ -23,6 +24,7 @@ nix_SPIRV_LLVM_Translator = package(
     nix_spirv_tools,
     nix_cmake,
     nix_spirv_headers,
+    nix_llvm,
   ),
   impure_host_toolchain=True,
   synopsis='Tool and a library for bi-directional translation between SPIR-V and LLVM IR',

@@ -23,6 +23,25 @@ from sods_packages.imported.nix_scipy import nix_scipy
 from sods_packages.imported.nix_pytest_astropy_header import nix_pytest_astropy_header
 from sods_packages.imported.nix_pytest_doctestplus import nix_pytest_doctestplus
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_contourpy import nix_contourpy
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_cycler import nix_cycler
+from sods_packages.imported.nix_tkinter import nix_tkinter
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_astropy = package(
   name='astropy',
@@ -56,6 +75,25 @@ nix_astropy = package(
     nix_pytest_astropy_header,
     nix_pytest_doctestplus,
     nix_python3,
+    nix_kiwisolver,
+    nix_sortedcontainers,
+    nix_six,
+    nix_vcs_versioning,
+    nix_execnet,
+    nix_pillow,
+    nix_contourpy,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_fonttools,
+    nix_wheel,
+    nix_iniconfig,
+    nix_pyparsing,
+    nix_attrs,
+    nix_installer,
+    nix_cycler,
+    nix_tkinter,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Astronomy/Astrophysics library for Python',

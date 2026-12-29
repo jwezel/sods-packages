@@ -10,6 +10,30 @@ from sods_packages.imported.nix_grpcio_status import nix_grpcio_status
 from sods_packages.imported.nix_protobuf_7_36_2 import nix_protobuf_7_36_2
 from sods_packages.imported.nix_grpcio import nix_grpcio
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_google_auth import nix_google_auth
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_proto_plus import nix_proto_plus
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_google_cloud_bigquery_storage = package(
   name='google-cloud-bigquery-storage',
@@ -29,6 +53,30 @@ nix_google_cloud_bigquery_storage = package(
     nix_protobuf_7_36_2,
     nix_grpcio,
     nix_python3,
+    nix_pyasn1,
+    nix_packaging,
+    nix_idna,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_re2,
+    nix_typing_extensions,
+    nix_cryptography,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_icu4c,
+    nix_googleapis_common_protos,
+    nix_google_auth,
+    nix_installer,
+    nix_proto_plus,
+    nix_urllib3,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_pyasn1_modules,
+    nix_grpc,
+    nix_requests,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='BigQuery Storage API API client library',

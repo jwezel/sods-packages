@@ -11,6 +11,19 @@ from sods_packages.imported.nix_duckdb_1_5_5 import nix_duckdb_1_5_5
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_duckdb import nix_duckdb
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_sqlglot = package(
   name='sqlglot',
@@ -32,6 +45,19 @@ nix_sqlglot = package(
     nix_setuptools_scm,
     nix_numpy,
     nix_python3,
+    nix_packaging,
+    nix_six,
+    nix_vcs_versioning,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_duckdb,
+    nix_pytz,
+    nix_tzdata,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='No dependency Python SQL parser, transpiler, and optimizer',

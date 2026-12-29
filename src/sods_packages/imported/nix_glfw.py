@@ -16,6 +16,11 @@ from sods_packages.imported.nix_libxxf86vm import nix_libxxf86vm
 from sods_packages.imported.nix_libxi import nix_libxi
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
 
 nix_glfw = package(
   name='glfw',
@@ -42,6 +47,11 @@ nix_glfw = package(
     nix_libxi,
     nix_wayland_protocols,
     nix_libxinerama,
+    nix_libxau,
+    nix_libxrender,
+    nix_cmake,
+    nix_xorgproto,
+    nix_libxfixes,
   ),
   impure_host_toolchain=True,
   synopsis='Multi-platform library for creating OpenGL contexts and managing input, including keyboard, mouse, joystick and time',

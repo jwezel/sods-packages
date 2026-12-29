@@ -16,6 +16,15 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_scipy import nix_scipy
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_tifffile import nix_tifffile
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_gast import nix_gast
+from sods_packages.imported.nix_beniget import nix_beniget
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_pyproject_metadata import nix_pyproject_metadata
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_scikit_image = package(
   name='scikit-image',
@@ -42,6 +51,15 @@ nix_scikit_image = package(
     nix_scipy,
     nix_python3,
     nix_tifffile,
+    nix_setuptools,
+    nix_wheel,
+    nix_gast,
+    nix_beniget,
+    nix_installer,
+    nix_meson,
+    nix_pyproject_metadata,
+    nix_ply,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Image processing routines for SciPy',

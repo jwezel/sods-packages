@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_unzip import nix_unzip
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_portmidi = package(
   name='portmidi',
@@ -21,6 +22,7 @@ nix_portmidi = package(
   inputs=(
     nix_unzip,
     nix_alsa_lib,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Platform independent library for MIDI I/O',

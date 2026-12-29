@@ -30,6 +30,54 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_bottleneck import nix_bottleneck
 from sods_packages.imported.nix_dask import nix_dask
 from sods_packages.imported.nix_sparse import nix_sparse
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_partd import nix_partd
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_msgpack import nix_msgpack
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_donfig import nix_donfig
+from sods_packages.imported.nix_google_crc32c import nix_google_crc32c
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_contourpy import nix_contourpy
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_llvmlite import nix_llvmlite
+from sods_packages.imported.nix_tblib import nix_tblib
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_toolz import nix_toolz
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_tornado import nix_tornado
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
+from sods_packages.imported.nix_h5py import nix_h5py
+from sods_packages.imported.nix_numcodecs import nix_numcodecs
+from sods_packages.imported.nix_zict import nix_zict
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_locket import nix_locket
+from sods_packages.imported.nix_narwhals import nix_narwhals
+from sods_packages.imported.nix_xyzservices import nix_xyzservices
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_xarray = package(
   name='xarray',
@@ -70,6 +118,54 @@ nix_xarray = package(
     nix_bottleneck,
     nix_dask,
     nix_sparse,
+    nix_sortedcontainers,
+    nix_partd,
+    nix_six,
+    nix_toml,
+    nix_msgpack,
+    nix_idna,
+    nix_vcs_versioning,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_donfig,
+    nix_google_crc32c,
+    nix_pillow,
+    nix_platformdirs,
+    nix_contourpy,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_click,
+    nix_markupsafe,
+    nix_pyyaml,
+    nix_installer,
+    nix_llvmlite,
+    nix_tblib,
+    nix_zipp,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_toolz,
+    nix_lz4,
+    nix_pytz,
+    nix_cffi,
+    nix_tornado,
+    nix_tzdata,
+    nix_cloudpickle,
+    nix_h5py,
+    nix_numcodecs,
+    nix_zict,
+    nix_psutil,
+    nix_requests,
+    nix_pytest,
+    nix_locket,
+    nix_narwhals,
+    nix_xyzservices,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='N-D labeled arrays and datasets in Python',

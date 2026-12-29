@@ -14,6 +14,14 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_libaom import nix_libaom
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libheif import nix_libheif
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_libvmaf import nix_libvmaf
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_pillow_heif = package(
   name='pillow-heif',
@@ -38,6 +46,14 @@ nix_pillow_heif = package(
     nix_libaom,
     nix_python3,
     nix_libheif,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_libvmaf,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Python library for working with HEIF images and plugin for Pillow',

@@ -12,6 +12,13 @@ from sods_packages.imported.nix_ocaml5_5_2_ounit import nix_ocaml5_5_2_ounit
 from sods_packages.imported.nix_ocaml5_5_2_num import nix_ocaml5_5_2_num
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_qtest import nix_qtest
+from sods_packages.imported.nix_qcheck_ounit import nix_qcheck_ounit
+from sods_packages.imported.nix_qcheck_core import nix_qcheck_core
+from sods_packages.imported.nix_ocaml4_14_5_num import nix_ocaml4_14_5_num
+from sods_packages.imported.nix_ocaml4_14_5_ounit import nix_ocaml4_14_5_ounit
+from sods_packages.imported.nix_ounit2 import nix_ounit2
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
 
 nix_batteries = package(
   name='batteries',
@@ -34,6 +41,13 @@ nix_batteries = package(
     nix_ocaml5_5_2_num,
     nix_ocaml5_5_2_findlib,
     nix_qtest,
+    nix_qcheck_ounit,
+    nix_qcheck_core,
+    nix_ocaml4_14_5_num,
+    nix_ocaml4_14_5_ounit,
+    nix_ounit2,
+    nix_ocaml4_14_5_findlib,
+    nix_stdlib_shims,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml Batteries Included',

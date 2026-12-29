@@ -10,6 +10,11 @@ from sods_packages.imported.nix_portaudio import nix_portaudio
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_cffi import nix_cffi
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_sounddevice = package(
   name='sounddevice',
@@ -29,6 +34,11 @@ nix_sounddevice = package(
     nix_numpy,
     nix_cffi,
     nix_python3,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_wheel,
+    nix_installer,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Play and Record Sound with Python',

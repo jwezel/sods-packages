@@ -10,6 +10,9 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_sexplib0 import nix_sexplib0
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_cstruct import nix_cstruct
 
 nix_ezjsonm = package(
   name='ezjsonm',
@@ -29,6 +32,9 @@ nix_ezjsonm = package(
     nix_sexplib0,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_ocaml5_5_2_uchar,
+    nix_uutf,
+    nix_cstruct,
   ),
   impure_host_toolchain=True,
   synopsis='Easy interface on top of the Jsonm library',

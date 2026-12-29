@@ -12,6 +12,17 @@ from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_
 from sods_packages.imported.nix_libusb import nix_libusb
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_tecla_1_6_3 import nix_tecla_1_6_3
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_tecla import nix_tecla
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_libbladeRF = package(
   name='libbladeRF',
@@ -36,6 +47,17 @@ nix_libbladeRF = package(
     nix_libusb,
     ncurses,
     nix_tecla_1_6_3,
+    nix_krb5,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_tecla,
+    nix_openssl,
+    nix_cmake,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis='Supporting library of the BladeRF SDR opensource hardware',

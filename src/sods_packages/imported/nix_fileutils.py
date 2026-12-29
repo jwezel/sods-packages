@@ -9,6 +9,8 @@ from sods_packages.imported.nix_ounit2 import nix_ounit2
 from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml_5_3_0 import nix_ocaml_5_3_0
 from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml import nix_ocaml
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 
 nix_fileutils = package(
   name='fileutils',
@@ -26,6 +28,8 @@ nix_fileutils = package(
     nix_dune,
     nix_ocaml_5_3_0,
     nix_stdlib_shims,
+    nix_ocaml,
+    nix_ocaml5_5_2_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml API to manipulate real files (POSIX like) and filenames',

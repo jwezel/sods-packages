@@ -10,6 +10,7 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_ocaml5_5_2_zarith import nix_ocaml5_5_2_zarith
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 
 nix_coq = package(
   name='coq',
@@ -30,6 +31,7 @@ nix_coq = package(
     nix_ocaml5_5_2_findlib,
     ncurses,
     nix_ocaml5_5_2_zarith,
+    nix_gmp_with_cxx,
   ),
   impure_host_toolchain=True,
   synopsis='Coq proof assistant',

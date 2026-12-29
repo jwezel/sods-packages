@@ -15,6 +15,14 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
 from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
 from sods_packages.imported.nix_optint import nix_optint
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_cmdliner import nix_cmdliner
+from sods_packages.imported.nix_result import nix_result
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_logs import nix_logs
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_checkseum = package(
   name='checkseum',
@@ -38,6 +46,14 @@ nix_checkseum = package(
     nix_ocaml5_5_2_fmt,
     nix_ocaml5_5_2_astring,
     nix_optint,
+    nix_ocaml5_5_2_uchar,
+    nix_cmdliner,
+    nix_result,
+    nix_uutf,
+    nix_stdlib_shims,
+    nix_logs,
+    nix_re,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='ADLER-32 and CRC32C Cyclic Redundancy Check',

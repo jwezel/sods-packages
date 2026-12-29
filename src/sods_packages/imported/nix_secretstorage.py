@@ -8,6 +8,11 @@ from sods_packages.imported.nix_cryptography import nix_cryptography
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_jeepney import nix_jeepney
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_secretstorage = package(
   name='secretstorage',
@@ -26,6 +31,11 @@ nix_secretstorage = package(
     nix_setuptools,
     nix_jeepney,
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
+    nix_cffi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Python bindings to FreeDesktop.org Secret Service API',

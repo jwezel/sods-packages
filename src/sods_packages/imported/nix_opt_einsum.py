@@ -9,6 +9,20 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_hatch_vcs import nix_hatch_vcs
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_opt_einsum = package(
   name='opt-einsum',
@@ -27,6 +41,20 @@ nix_opt_einsum = package(
     nix_hatch_vcs,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_setuptools_scm,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_tomlkit,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis="Optimizing NumPy's einsum function with order optimization and GPU support",

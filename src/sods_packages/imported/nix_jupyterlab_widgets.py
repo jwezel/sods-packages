@@ -8,6 +8,18 @@ from sods_packages.imported.nix_hatch_jupyter_builder import nix_hatch_jupyter_b
 from sods_packages.imported.nix_jupyter_builder import nix_jupyter_builder
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_jupyter_core import nix_jupyter_core
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_traitlets import nix_traitlets
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_tomli import nix_tomli
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
 
 nix_jupyterlab_widgets = package(
   name='jupyterlab-widgets',
@@ -25,6 +37,18 @@ nix_jupyterlab_widgets = package(
     nix_jupyter_builder,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_jupyter_core,
+    nix_platformdirs,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_installer,
+    nix_traitlets,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_tomli,
+    nix_tomlkit,
   ),
   impure_host_toolchain=True,
   synopsis='Jupyter Widgets JupyterLab Extension',

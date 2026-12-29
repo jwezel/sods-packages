@@ -12,6 +12,13 @@ from sods_packages.imported.nix_lockfile import nix_lockfile
 from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_testscenarios import nix_testscenarios
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_semver import nix_semver
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_python_daemon = package(
   name='python-daemon',
@@ -33,6 +40,13 @@ nix_python_daemon = package(
     nix_docutils,
     nix_testscenarios,
     nix_python3,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_semver,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Library to implement a well-behaved Unix daemon process',

@@ -11,6 +11,28 @@ from sods_packages.imported.nix_zarr import nix_zarr
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_dask import nix_dask
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_partd import nix_partd
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_donfig import nix_donfig
+from sods_packages.imported.nix_google_crc32c import nix_google_crc32c
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_toolz import nix_toolz
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_cloudpickle import nix_cloudpickle
+from sods_packages.imported.nix_numcodecs import nix_numcodecs
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_locket import nix_locket
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_tifffile = package(
   name='tifffile',
@@ -31,6 +53,28 @@ nix_tifffile = package(
     nix_numpy,
     nix_python3,
     nix_dask,
+    nix_packaging,
+    nix_partd,
+    nix_toml,
+    nix_typing_extensions,
+    nix_donfig,
+    nix_google_crc32c,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_click,
+    nix_pyyaml,
+    nix_installer,
+    nix_zipp,
+    nix_importlib_metadata,
+    nix_toolz,
+    nix_cffi,
+    nix_cloudpickle,
+    nix_numcodecs,
+    nix_pytest,
+    nix_locket,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Read and write image data from and to TIFF files',

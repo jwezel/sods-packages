@@ -11,6 +11,18 @@ from sods_packages.imported.nix_cppo import nix_cppo
 from sods_packages.imported.nix_dune_configurator import nix_dune_configurator
 from sods_packages.imported.nix_stdio import nix_stdio
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_csexp import nix_csexp
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_camlimages = package(
   name='camlimages',
@@ -33,6 +45,18 @@ nix_camlimages = package(
     nix_dune_configurator,
     nix_stdio,
     nix_ocaml4_14_5_findlib,
+    nix_csexp,
+    nix_sexplib0,
+    nix_expat,
+    nix_brotli,
+    nix_libxft,
+    nix_freetype,
+    nix_libx11,
+    nix_base,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_xorgproto,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml image processing library',

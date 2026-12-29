@@ -8,6 +8,8 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_base import nix_base
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
 
 nix_variantslib = package(
   name='variantslib',
@@ -26,6 +28,8 @@ nix_variantslib = package(
     nix_ocaml,
     nix_base,
     nix_ocaml5_5_2_findlib,
+    nix_sexplib0,
+    nix_ocaml_intrinsics_kernel,
   ),
   impure_host_toolchain=True,
   synopsis="Part of Jane Street's Core library",

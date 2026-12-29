@@ -8,6 +8,13 @@ from sods_packages.imported.nix_teamcity_messages import nix_teamcity_messages
 from sods_packages.imported.nix_testtools import nix_testtools
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_poetry_core import nix_poetry_core
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_flexmock = package(
   name='flexmock',
@@ -25,6 +32,13 @@ nix_flexmock = package(
     nix_testtools,
     nix_python3,
     nix_poetry_core,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Testing library that makes it easy to create mocks,stubs and fakes',

@@ -18,6 +18,52 @@ from sods_packages.imported.nix_tomlkit import nix_tomlkit
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
 from sods_packages.imported.nix_numpydoc import nix_numpydoc
+from sods_packages.imported.nix_sphinxcontrib_applehelp import nix_sphinxcontrib_applehelp
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_pystemmer import nix_pystemmer
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_sphinxcontrib_websupport import nix_sphinxcontrib_websupport
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_imagesize import nix_imagesize
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_sphinxcontrib_jsmath import nix_sphinxcontrib_jsmath
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_sphinx import nix_sphinx
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_sphinxcontrib_serializinghtml import nix_sphinxcontrib_serializinghtml
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_sphinxcontrib_htmlhelp import nix_sphinxcontrib_htmlhelp
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_sphinxcontrib_devhelp import nix_sphinxcontrib_devhelp
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_tabulate import nix_tabulate
+from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
+from sods_packages.imported.nix_alabaster import nix_alabaster
+from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_sphinxcontrib_qthelp import nix_sphinxcontrib_qthelp
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_zarr = package(
   name='zarr',
@@ -46,6 +92,52 @@ nix_zarr = package(
     nix_python3,
     nix_hatchling,
     nix_numpydoc,
+    nix_sphinxcontrib_applehelp,
+    nix_sortedcontainers,
+    nix_rich,
+    nix_pystemmer,
+    nix_idna,
+    nix_sphinxcontrib_websupport,
+    nix_vcs_versioning,
+    nix_charset_normalizer,
+    nix_snowballstemmer,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_imagesize,
+    nix_annotated_doc,
+    nix_sphinxcontrib_jsmath,
+    nix_nss_cacert,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_sphinx,
+    nix_attrs,
+    nix_sphinxcontrib_serializinghtml,
+    nix_mdurl,
+    nix_markupsafe,
+    nix_pyyaml,
+    nix_sphinxcontrib_htmlhelp,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_setuptools_scm,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_sphinxcontrib_devhelp,
+    nix_jinja2,
+    nix_urllib3,
+    nix_cffi,
+    nix_tabulate,
+    nix_roman_numerals,
+    nix_alabaster,
+    nix_docutils,
+    nix_babel,
+    nix_sphinxcontrib_qthelp,
+    nix_requests,
+    nix_pytest,
+    nix_shellingham,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of chunked, compressed, N-dimensional arrays for Python',

@@ -9,6 +9,9 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_num import nix_ocaml5_5_2_num
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
 
 nix_sexplib = package(
   name='sexplib',
@@ -28,6 +31,9 @@ nix_sexplib = package(
     nix_ocaml,
     nix_ocaml5_5_2_num,
     nix_ocaml5_5_2_findlib,
+    nix_sexplib0,
+    nix_base,
+    nix_ocaml_intrinsics_kernel,
   ),
   impure_host_toolchain=True,
   synopsis='Library for serializing OCaml values to and from S-expressions',

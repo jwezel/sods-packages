@@ -26,6 +26,71 @@ from sods_packages.imported.nix_narwhals import nix_narwhals
 from sods.pkgs import which
 from sods_packages.imported.nix_anywidget import nix_anywidget
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_imageio import nix_imageio
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_ipython_pygments_lexers import nix_ipython_pygments_lexers
+from sods_packages.imported.nix_stack_data import nix_stack_data
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_jupyter_core import nix_jupyter_core
+from sods_packages.imported.nix_pure_eval import nix_pure_eval
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_contourpy import nix_contourpy
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_networkx import nix_networkx
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_mypy_extensions import nix_mypy_extensions
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_lazy_loader import nix_lazy_loader
+from sods_packages.imported.nix_patsy import nix_patsy
+from sods_packages.imported.nix_pexpect import nix_pexpect
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_psygnal import nix_psygnal
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_traitlets import nix_traitlets
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_jupyterlab_widgets import nix_jupyterlab_widgets
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_comm import nix_comm
+from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
+from sods_packages.imported.nix_fastjsonschema import nix_fastjsonschema
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_ptyprocess import nix_ptyprocess
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_flit_core import nix_flit_core
+from sods_packages.imported.nix_cycler import nix_cycler
+from sods_packages.imported.nix_parso import nix_parso
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_tkinter import nix_tkinter
+from sods_packages.imported.nix_jedi import nix_jedi
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_matplotlib_inline import nix_matplotlib_inline
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_widgetsnbextension import nix_widgetsnbextension
+from sods_packages.imported.nix_tifffile import nix_tifffile
 
 nix_plotly = package(
   name='plotly',
@@ -62,6 +127,71 @@ nix_plotly = package(
     which,
     nix_anywidget,
     nix_hatchling,
+    nix_kiwisolver,
+    nix_six,
+    nix_toml,
+    nix_imageio,
+    nix_idna,
+    nix_ipython_pygments_lexers,
+    nix_stack_data,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_jupyter_core,
+    nix_pure_eval,
+    nix_decorator,
+    nix_platformdirs,
+    nix_contourpy,
+    nix_pygments,
+    nix_pluggy,
+    nix_networkx,
+    nix_python_dateutil,
+    nix_fonttools,
+    nix_nss_cacert,
+    nix_editables,
+    nix_mypy_extensions,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_pyparsing,
+    nix_attrs,
+    nix_lazy_loader,
+    nix_patsy,
+    nix_pexpect,
+    nix_referencing,
+    nix_psygnal,
+    nix_installer,
+    nix_asttokens,
+    nix_traitlets,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_jsonschema_specifications,
+    nix_jupyterlab_widgets,
+    nix_executing,
+    nix_urllib3,
+    nix_comm,
+    nix_prompt_toolkit,
+    nix_fastjsonschema,
+    nix_pytz,
+    nix_ptyprocess,
+    nix_cffi,
+    nix_flit_core,
+    nix_cycler,
+    nix_parso,
+    nix_tzdata,
+    nix_tkinter,
+    nix_jedi,
+    nix_wcwidth,
+    nix_matplotlib_inline,
+    nix_psutil,
+    nix_tomlkit,
+    nix_ply,
+    nix_pytest,
+    nix_jsonpath_ng,
+    nix_rpds_py,
+    nix_certifi,
+    nix_pycparser,
+    nix_widgetsnbextension,
+    nix_tifffile,
   ),
   impure_host_toolchain=True,
   synopsis='Python plotting library for collaborative, interactive, publication-quality graphs',

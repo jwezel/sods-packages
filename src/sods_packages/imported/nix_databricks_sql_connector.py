@@ -19,6 +19,31 @@ from sods_packages.imported.nix_pyarrow import nix_pyarrow
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_poetry_core import nix_poetry_core
+from sods_packages.imported.nix_alembic import nix_alembic
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_mako import nix_mako
+from sods_packages.imported.nix_thrift import nix_thrift
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_et_xmlfile import nix_et_xmlfile
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_databricks_sql_connector = package(
   name='databricks-sql-connector',
@@ -48,6 +73,31 @@ nix_databricks_sql_connector = package(
     nix_requests,
     nix_python3,
     nix_poetry_core,
+    nix_alembic,
+    nix_packaging,
+    nix_six,
+    nix_greenlet,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_markupsafe,
+    nix_installer,
+    nix_mako,
+    nix_thrift,
+    nix_lz4,
+    nix_pytz,
+    nix_cffi,
+    nix_tzdata,
+    nix_et_xmlfile,
+    nix_pytest,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Databricks SQL Connector for Python',

@@ -11,6 +11,12 @@ from sods_packages.imported.nix_build import nix_build
 from sods.pkgs import zstd
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_maturin import nix_maturin
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_pyproject_hooks import nix_pyproject_hooks
 
 nix_polars = package(
   name='polars',
@@ -32,6 +38,12 @@ nix_polars = package(
     zstd,
     nix_python3,
     nix_cargo_1_99_1,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
+    nix_maturin,
+    nix_cargo,
+    nix_pyproject_hooks,
   ),
   impure_host_toolchain=True,
   synopsis='Dataframes powered by a multithreaded, vectorized query engine, written in Rust',

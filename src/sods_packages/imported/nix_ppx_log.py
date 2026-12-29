@@ -20,6 +20,26 @@ from sods_packages.imported.nix_ppx_enumerate import nix_ppx_enumerate
 from sods_packages.imported.nix_ppx_string import nix_ppx_string
 from sods_packages.imported.nix_sexplib import nix_sexplib
 from sods_packages.imported.nix_ppx_sexp_message import nix_ppx_sexp_message
+from sods_packages.imported.nix_ppx_hash import nix_ppx_hash
+from sods_packages.imported.nix_parsexp import nix_parsexp
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_variantslib import nix_variantslib
+from sods_packages.imported.nix_ppx_cold import nix_ppx_cold
+from sods_packages.imported.nix_ppx_inline_test import nix_ppx_inline_test
+from sods_packages.imported.nix_ppx_base import nix_ppx_base
+from sods_packages.imported.nix_fieldslib import nix_fieldslib
+from sods_packages.imported.nix_ppxlib import nix_ppxlib
+from sods_packages.imported.nix_time_now import nix_time_now
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_ppx_globalize import nix_ppx_globalize
+from sods_packages.imported.nix_ocaml5_5_2_num import nix_ocaml5_5_2_num
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_jane_street_headers import nix_jane_street_headers
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
 
 nix_ppx_log = package(
   name='ppx_log',
@@ -51,6 +71,26 @@ nix_ppx_log = package(
     nix_ppx_string,
     nix_sexplib,
     nix_ppx_sexp_message,
+    nix_ppx_hash,
+    nix_parsexp,
+    nix_ocaml_compiler_libs,
+    nix_variantslib,
+    nix_ppx_cold,
+    nix_ppx_inline_test,
+    nix_ppx_base,
+    nix_fieldslib,
+    nix_ppxlib,
+    nix_time_now,
+    nix_stdio,
+    nix_sexplib0,
+    nix_ppx_globalize,
+    nix_ocaml5_5_2_num,
+    nix_stdlib_shims,
+    nix_ppxlib_jane,
+    nix_re,
+    nix_ppx_derivers,
+    nix_jane_street_headers,
+    nix_ocaml_intrinsics_kernel,
   ),
   impure_host_toolchain=True,
   synopsis='Ppx_sexp_message-like extension nodes for lazily rendering log messages',

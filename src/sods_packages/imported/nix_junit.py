@@ -9,6 +9,9 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_tyxml import nix_tyxml
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_re import nix_re
 
 nix_junit = package(
   name='junit',
@@ -27,6 +30,9 @@ nix_junit = package(
     nix_tyxml,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_ocaml5_5_2_uchar,
+    nix_uutf,
+    nix_re,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml package for the creation of JUnit XML reports, proving a typed API to produce valid reports acceptable to Jenkins, comes with packages supporting OUnit and Alcotest',

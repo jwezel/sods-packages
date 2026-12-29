@@ -10,6 +10,18 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_lxml import nix_lxml
 from sods_packages.imported.nix_et_xmlfile import nix_et_xmlfile
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_openpyxl = package(
   name='openpyxl',
@@ -30,6 +42,18 @@ nix_openpyxl = package(
     nix_lxml,
     nix_et_xmlfile,
     nix_python3,
+    nix_packaging,
+    nix_six,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pytz,
+    nix_numpy,
+    nix_tzdata,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Python library to read/write Excel 2010 xlsx/xlsm files',

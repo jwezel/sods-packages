@@ -8,6 +8,19 @@ from sods_packages.imported.nix_toml import nix_toml
 from sods_packages.imported.nix_pint import nix_pint
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_flexcache import nix_flexcache
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_uncertainties import nix_uncertainties
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_flexparser import nix_flexparser
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_vulture = package(
   name='vulture',
@@ -25,6 +38,19 @@ nix_vulture = package(
     nix_pint,
     nix_setuptools,
     nix_python3,
+    nix_packaging,
+    nix_typing_extensions,
+    nix_platformdirs,
+    nix_pygments,
+    nix_pluggy,
+    nix_flexcache,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_uncertainties,
+    nix_numpy,
+    nix_flexparser,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Finds unused code in Python programs',

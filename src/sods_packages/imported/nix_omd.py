@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 
 nix_omd = package(
   name='omd',
@@ -23,6 +24,7 @@ nix_omd = package(
     nix_dune,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_ocaml4_14_5_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Extensible Markdown library and tool in OCaml',

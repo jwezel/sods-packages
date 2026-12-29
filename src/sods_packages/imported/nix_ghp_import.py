@@ -6,6 +6,10 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_ghp_import = package(
   name='ghp-import',
@@ -22,6 +26,10 @@ nix_ghp_import = package(
   inputs=(
     nix_python_dateutil,
     nix_python3,
+    nix_six,
+    nix_setuptools,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Copy your docs directly to the gh-pages branch',

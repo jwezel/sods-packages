@@ -21,6 +21,16 @@ from sods_packages.imported.nix_psutil import nix_psutil
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_locket import nix_locket
 from sods_packages.imported.nix_dask import nix_dask
+from sods_packages.imported.nix_partd import nix_partd
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_fsspec import nix_fsspec
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
 
 nix_distributed = package(
   name='distributed',
@@ -52,6 +62,16 @@ nix_distributed = package(
     nix_python3,
     nix_locket,
     nix_dask,
+    nix_partd,
+    nix_toml,
+    nix_vcs_versioning,
+    nix_fsspec,
+    nix_wheel,
+    nix_click,
+    nix_markupsafe,
+    nix_installer,
+    nix_zipp,
+    nix_importlib_metadata,
   ),
   impure_host_toolchain=True,
   synopsis='Distributed computation in Python',

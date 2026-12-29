@@ -12,6 +12,16 @@ from sods_packages.imported.nix_sortedcollections import nix_sortedcollections
 from sods_packages.imported.nix_uv_build import nix_uv_build
 from sods_packages.imported.nix_ty import nix_ty
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_hypothesis import nix_hypothesis
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_bidict = package(
   name='bidict',
@@ -34,6 +44,16 @@ nix_bidict = package(
     nix_uv_build,
     nix_ty,
     nix_python3,
+    nix_packaging,
+    nix_execnet,
+    nix_hypothesis,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Bidirectional mapping library for Python',

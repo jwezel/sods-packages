@@ -18,6 +18,21 @@ from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_av import nix_av
 from sods_packages.imported.nix_tifffile import nix_tifffile
+from sods_packages.imported.nix_pyerfa import nix_pyerfa
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_astropy_iers_data import nix_astropy_iers_data
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_imageio = package(
   name='imageio',
@@ -46,6 +61,21 @@ nix_imageio = package(
     nix_python3,
     nix_av,
     nix_tifffile,
+    nix_pyerfa,
+    nix_packaging,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_pygments,
+    nix_pluggy,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_astropy_iers_data,
+    nix_iniconfig,
+    nix_pyyaml,
+    nix_installer,
+    nix_urllib3,
+    nix_pytest,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Library for reading and writing a wide range of image, video, scientific, and volumetric data formats',

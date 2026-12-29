@@ -12,6 +12,27 @@ from sods_packages.imported.nix_aioquic import nix_aioquic
 from sods_packages.imported.nix_python_daemon import nix_python_daemon
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_asyncssh import nix_asyncssh
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pylsqpack import nix_pylsqpack
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_service_identity import nix_service_identity
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_lockfile import nix_lockfile
+from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_pproxy = package(
   name='pproxy',
@@ -34,6 +55,27 @@ nix_pproxy = package(
     nix_python_daemon,
     nix_python3,
     nix_asyncssh,
+    nix_pyasn1,
+    nix_packaging,
+    nix_pylsqpack,
+    nix_idna,
+    nix_vcs_versioning,
+    nix_service_identity,
+    nix_typing_extensions,
+    nix_cryptography,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_attrs,
+    nix_gmp_with_cxx,
+    nix_installer,
+    nix_nettle,
+    nix_cffi,
+    nix_pyasn1_modules,
+    nix_lockfile,
+    nix_docutils,
+    nix_pyopenssl,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Proxy server that can tunnel among remote servers by regex rules',

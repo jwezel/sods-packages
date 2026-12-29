@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_ounit2 import nix_ounit2
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
 
 nix_ocaml5_5_2_ounit = package(
   name='ocaml5.5.2-ounit',
@@ -20,6 +21,7 @@ nix_ocaml5_5_2_ounit = package(
   inputs=(
     nix_ounit2,
     nix_ocaml5_5_2_findlib,
+    nix_stdlib_shims,
   ),
   impure_host_toolchain=True,
   synopsis='Unit test framework for OCaml',

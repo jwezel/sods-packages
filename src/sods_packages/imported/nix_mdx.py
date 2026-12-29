@@ -19,6 +19,11 @@ from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
 from sods_packages.imported.nix_re import nix_re
 from sods_packages.imported.nix_cppo import nix_cppo
 from sods_packages.imported.nix_csexp import nix_csexp
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_libev import nix_libev
+from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
 
 nix_mdx = package(
   name='mdx',
@@ -46,6 +51,11 @@ nix_mdx = package(
     nix_re,
     nix_cppo,
     nix_csexp,
+    nix_ocaml5_5_2_uchar,
+    nix_uutf,
+    nix_stdlib_shims,
+    nix_libev,
+    nix_ocplib_endian,
   ),
   impure_host_toolchain=True,
   synopsis='Executable OCaml code blocks inside markdown files',

@@ -20,6 +20,32 @@ from sods_packages.imported.nix_id import nix_id
 from sods_packages.imported.nix_readme_renderer import nix_readme_renderer
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_jaraco_classes import nix_jaraco_classes
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_secretstorage import nix_secretstorage
+from sods_packages.imported.nix_jeepney import nix_jeepney
+from sods_packages.imported.nix_nh3 import nix_nh3
+from sods_packages.imported.nix_more_itertools import nix_more_itertools
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pyproject_hooks import nix_pyproject_hooks
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_twine = package(
   name='twine',
@@ -49,6 +75,32 @@ nix_twine = package(
     nix_readme_renderer,
     nix_requests,
     nix_python3,
+    nix_jaraco_context,
+    nix_six,
+    nix_jaraco_classes,
+    nix_idna,
+    nix_vcs_versioning,
+    nix_charset_normalizer,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_jaraco_functools,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_secretstorage,
+    nix_jeepney,
+    nix_nh3,
+    nix_more_itertools,
+    nix_cffi,
+    nix_docutils,
+    nix_pytest,
+    nix_certifi,
+    nix_pyproject_hooks,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of utilities for interacting with PyPI',

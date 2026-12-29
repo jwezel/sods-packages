@@ -12,6 +12,17 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_decompress import nix_decompress
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_checkseum import nix_checkseum
+from sods_packages.imported.nix_swhid_core import nix_swhid_core
+from sods_packages.imported.nix_ocaml5_5_2_jsonm import nix_ocaml5_5_2_jsonm
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_opam_core import nix_opam_core
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_opam_file_format import nix_opam_file_format
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_optint import nix_optint
+from sods_packages.imported.nix_ocamlgraph import nix_ocamlgraph
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_sha import nix_sha
 
 nix_opam_repository = package(
   name='opam-repository',
@@ -33,6 +44,17 @@ nix_opam_repository = package(
     nix_decompress,
     nix_ocaml5_5_2_findlib,
     nix_checkseum,
+    nix_swhid_core,
+    nix_ocaml5_5_2_jsonm,
+    nix_ocaml5_5_2_uchar,
+    nix_opam_core,
+    nix_uutf,
+    nix_opam_file_format,
+    nix_stdlib_shims,
+    nix_optint,
+    nix_ocamlgraph,
+    nix_re,
+    nix_sha,
   ),
   impure_host_toolchain=True,
   synopsis='OPAM repository and remote sources handling, including curl/wget, rsync, git, mercurial, darcs backends',

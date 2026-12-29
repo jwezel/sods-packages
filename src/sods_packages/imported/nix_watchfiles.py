@@ -9,6 +9,19 @@ from sods_packages.imported.nix_anyio import nix_anyio
 from sods_packages.imported.nix_pytest_timeout import nix_pytest_timeout
 from sods_packages.imported.nix_dirty_equals import nix_dirty_equals
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_maturin import nix_maturin
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_watchfiles = package(
   name='watchfiles',
@@ -28,6 +41,19 @@ nix_watchfiles = package(
     nix_pytest_timeout,
     nix_dirty_equals,
     nix_python3,
+    nix_packaging,
+    nix_idna,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_maturin,
+    nix_rustc,
+    nix_pytz,
+    nix_cargo,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='File watching and code reload',

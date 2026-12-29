@@ -12,6 +12,14 @@ from sods_packages.imported.nix_port_for import nix_port_for
 from sods_packages.imported.nix_mirakuru import nix_mirakuru
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_psycopg_c import nix_psycopg_c
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_psutil import nix_psutil
 
 nix_pytest_postgresql = package(
   name='pytest-postgresql',
@@ -34,6 +42,14 @@ nix_pytest_postgresql = package(
     nix_mirakuru,
     nix_python3,
     nix_pytest,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_psycopg_c,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_psutil,
   ),
   impure_host_toolchain=True,
   synopsis='Pytest plugin that enables you to test code on a temporary PostgreSQL database',

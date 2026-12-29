@@ -9,6 +9,7 @@ from sods_packages.imported.nix_uutf import nix_uutf
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ocaml5_5_2_topkg import nix_ocaml5_5_2_topkg
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
 
 nix_ocaml5_5_2_jsonm = package(
   name='ocaml5.5.2-jsonm',
@@ -26,6 +27,7 @@ nix_ocaml5_5_2_jsonm = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_ocaml5_5_2_topkg,
+    nix_ocaml5_5_2_uchar,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml non-blocking streaming codec to decode and encode the JSON data format',

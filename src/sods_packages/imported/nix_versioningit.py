@@ -13,6 +13,23 @@ from sods_packages.imported.nix_pydantic import nix_pydantic
 from sods_packages.imported.nix_build import nix_build
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_pybind11 import nix_pybind11
+from sods_packages.imported.nix_google_re2 import nix_google_re2
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pyproject_hooks import nix_pyproject_hooks
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_versioningit = package(
   name='versioningit',
@@ -35,6 +52,23 @@ nix_versioningit = package(
     nix_build,
     nix_python3,
     nix_hatchling,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_pybind11,
+    nix_google_re2,
+    nix_tomlkit,
+    nix_pytest,
+    nix_pyproject_hooks,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Setuptools plugin for determining package version from VCS',
