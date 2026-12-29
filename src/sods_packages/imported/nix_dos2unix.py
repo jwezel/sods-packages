@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_dos2unix = package(
   name='dos2unix',
@@ -21,6 +22,7 @@ nix_dos2unix = package(
   inputs=(
     nix_perl,
     nix_gettext,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Convert text files with DOS or Mac line breaks to Unix line breaks and vice versa',

@@ -11,6 +11,9 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
 from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
 
 nix_ppxlib = package(
   name='ppxlib',
@@ -31,6 +34,9 @@ nix_ppxlib = package(
     nix_ocaml5_5_2_findlib,
     nix_stdlib_shims,
     nix_ppx_derivers,
+    nix_sexplib0,
+    nix_base,
+    nix_ocaml_intrinsics_kernel,
   ),
   impure_host_toolchain=True,
   synopsis='Comprehensive ppx tool set',

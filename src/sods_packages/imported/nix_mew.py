@@ -9,6 +9,7 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_trie import nix_trie
 from sods_packages.imported.nix_result import nix_result
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 
 nix_mew = package(
   name='mew',
@@ -29,6 +30,7 @@ nix_mew = package(
     nix_trie,
     nix_result,
     nix_ocaml4_14_5_findlib,
+    nix_ocaml5_5_2_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Modal Editing Witch',

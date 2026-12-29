@@ -14,6 +14,8 @@ from sods_packages.imported.nix_dyn import nix_dyn
 from sods_packages.imported.nix_ocamlc_loc import nix_ocamlc_loc
 from sods_packages.imported.nix_pp import nix_pp
 from sods_packages.imported.nix_csexp import nix_csexp
+from sods_packages.imported.nix_fs_io import nix_fs_io
+from sods_packages.imported.nix_top_closure import nix_top_closure
 
 nix_dune_rpc = package(
   name='dune-rpc',
@@ -37,6 +39,8 @@ nix_dune_rpc = package(
     nix_ocamlc_loc,
     nix_pp,
     nix_csexp,
+    nix_fs_io,
+    nix_top_closure,
   ),
   impure_host_toolchain=True,
   synopsis='Library to connect and control a running dune instance',

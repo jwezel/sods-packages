@@ -9,6 +9,9 @@ from sods_packages.imported.nix_ounit2 import nix_ounit2
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_qcheck import nix_qcheck
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_qcheck_core import nix_qcheck_core
+from sods_packages.imported.nix_qcheck_ounit import nix_qcheck_ounit
 
 nix_gen = package(
   name='gen',
@@ -28,6 +31,9 @@ nix_gen = package(
     nix_ocaml,
     nix_qcheck,
     nix_ocaml5_5_2_findlib,
+    nix_stdlib_shims,
+    nix_qcheck_core,
+    nix_qcheck_ounit,
   ),
   impure_host_toolchain=True,
   synopsis='Simple, efficient iterators for OCaml',

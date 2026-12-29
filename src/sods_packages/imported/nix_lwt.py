@@ -11,6 +11,7 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_libev import nix_libev
 from sods_packages.imported.nix_cppo import nix_cppo
 from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_lwt = package(
   name='lwt',
@@ -33,6 +34,7 @@ nix_lwt = package(
     nix_libev,
     nix_cppo,
     nix_ocplib_endian,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='Cooperative threads library for OCaml',

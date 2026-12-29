@@ -8,6 +8,9 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_qcheck_ounit import nix_qcheck_ounit
+from sods_packages.imported.nix_ounit2 import nix_ounit2
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_qcheck_core import nix_qcheck_core
 
 nix_qcheck = package(
   name='qcheck',
@@ -27,6 +30,9 @@ nix_qcheck = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_qcheck_ounit,
+    nix_ounit2,
+    nix_stdlib_shims,
+    nix_qcheck_core,
   ),
   impure_host_toolchain=True,
   synopsis='Compatibility package for qcheck',

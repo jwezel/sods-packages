@@ -10,6 +10,10 @@ from sods_packages.imported.nix_uutf import nix_uutf
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml4_14_5_ocamlbuild import nix_ocaml4_14_5_ocamlbuild
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_ocaml5_5_2_ocamlbuild import nix_ocaml5_5_2_ocamlbuild
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_ocaml5_5_2_topkg import nix_ocaml5_5_2_topkg
 
 nix_uunf = package(
   name='uunf',
@@ -28,6 +32,10 @@ nix_uunf = package(
     nix_ocaml,
     nix_ocaml4_14_5_ocamlbuild,
     nix_ocaml4_14_5_findlib,
+    nix_ocaml5_5_2_uchar,
+    nix_ocaml5_5_2_ocamlbuild,
+    nix_ocaml5_5_2_findlib,
+    nix_ocaml5_5_2_topkg,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml module for normalizing Unicode text',

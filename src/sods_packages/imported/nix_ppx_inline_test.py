@@ -9,6 +9,22 @@ from sods_packages.imported.nix_ppxlib import nix_ppxlib
 from sods_packages.imported.nix_time_now import nix_time_now
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_ppx_hash import nix_ppx_hash
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_ppx_cold import nix_ppx_cold
+from sods_packages.imported.nix_ppx_base import nix_ppx_base
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_ppx_globalize import nix_ppx_globalize
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ppx_compare import nix_ppx_compare
+from sods_packages.imported.nix_ppx_sexp_conv import nix_ppx_sexp_conv
+from sods_packages.imported.nix_ppxlib_jane import nix_ppxlib_jane
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_ppx_enumerate import nix_ppx_enumerate
+from sods_packages.imported.nix_jane_street_headers import nix_jane_street_headers
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
 
 nix_ppx_inline_test = package(
   name='ppx_inline_test',
@@ -29,6 +45,22 @@ nix_ppx_inline_test = package(
     nix_time_now,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_ppx_hash,
+    nix_ocaml_compiler_libs,
+    nix_ppx_cold,
+    nix_ppx_base,
+    nix_stdio,
+    nix_sexplib0,
+    nix_ppx_globalize,
+    nix_base,
+    nix_stdlib_shims,
+    nix_ppx_compare,
+    nix_ppx_sexp_conv,
+    nix_ppxlib_jane,
+    nix_ppx_derivers,
+    nix_ppx_enumerate,
+    nix_jane_street_headers,
+    nix_ocaml_intrinsics_kernel,
   ),
   impure_host_toolchain=True,
   synopsis='Syntax extension for writing in-line tests in ocaml code',

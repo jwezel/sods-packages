@@ -8,6 +8,8 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_dyn import nix_dyn
+from sods_packages.imported.nix_ordering import nix_ordering
+from sods_packages.imported.nix_pp import nix_pp
 
 nix_ocamlc_loc = package(
   name='ocamlc-loc',
@@ -25,6 +27,8 @@ nix_ocamlc_loc = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_dyn,
+    nix_ordering,
+    nix_pp,
   ),
   impure_host_toolchain=True,
   synopsis='Parse ocaml compiler output into structured form',

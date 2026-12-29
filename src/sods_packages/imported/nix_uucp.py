@@ -12,6 +12,11 @@ from sods_packages.imported.nix_ocaml4_14_5_uucd import nix_ocaml4_14_5_uucd
 from sods_packages.imported.nix_ocaml4_14_5_ocamlbuild import nix_ocaml4_14_5_ocamlbuild
 from sods_packages.imported.nix_ocaml4_14_5_uchar import nix_ocaml4_14_5_uchar
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_ocaml5_5_2_ocamlbuild import nix_ocaml5_5_2_ocamlbuild
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_ocaml5_5_2_topkg import nix_ocaml5_5_2_topkg
+from sods_packages.imported.nix_xmlm import nix_xmlm
 
 nix_uucp = package(
   name='uucp',
@@ -31,6 +36,11 @@ nix_uucp = package(
     nix_ocaml4_14_5_ocamlbuild,
     nix_ocaml4_14_5_uchar,
     nix_ocaml4_14_5_findlib,
+    nix_ocaml5_5_2_uchar,
+    nix_ocaml5_5_2_ocamlbuild,
+    nix_ocaml5_5_2_findlib,
+    nix_ocaml5_5_2_topkg,
+    nix_xmlm,
   ),
   impure_host_toolchain=True,
   synopsis='OCaml library providing efficient access to a selection of character properties of the Unicode character database',

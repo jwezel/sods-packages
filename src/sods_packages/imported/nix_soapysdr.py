@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libusb_compat import nix_libusb_compat
 from sods.pkgs import ncurses
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_soapysdr = package(
   name='soapysdr',
@@ -21,6 +22,7 @@ nix_soapysdr = package(
   inputs=(
     nix_libusb_compat,
     ncurses,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Vendor and platform neutral SDR support library',

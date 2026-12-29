@@ -10,6 +10,16 @@ from sods_packages.imported.nix_dune_private_libs import nix_dune_private_libs
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_dune_glob import nix_dune_glob
 from sods_packages.imported.nix_dune_rpc import nix_dune_rpc
+from sods_packages.imported.nix_ordering import nix_ordering
+from sods_packages.imported.nix_fs_io import nix_fs_io
+from sods_packages.imported.nix_top_closure import nix_top_closure
+from sods_packages.imported.nix_xdg import nix_xdg
+from sods_packages.imported.nix_stdune import nix_stdune
+from sods_packages.imported.nix_dyn import nix_dyn
+from sods_packages.imported.nix_ocamlc_loc import nix_ocamlc_loc
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_pp import nix_pp
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_dune_action_plugin = package(
   name='dune-action-plugin',
@@ -29,6 +39,16 @@ nix_dune_action_plugin = package(
     nix_ocaml5_5_2_findlib,
     nix_dune_glob,
     nix_dune_rpc,
+    nix_ordering,
+    nix_fs_io,
+    nix_top_closure,
+    nix_xdg,
+    nix_stdune,
+    nix_dyn,
+    nix_ocamlc_loc,
+    nix_re,
+    nix_pp,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='API for writing dynamic Dune actions',

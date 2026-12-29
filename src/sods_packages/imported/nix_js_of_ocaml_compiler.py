@@ -13,6 +13,14 @@ from sods_packages.imported.nix_menhir import nix_menhir
 from sods_packages.imported.nix_menhirLib import nix_menhirLib
 from sods_packages.imported.nix_yojson import nix_yojson
 from sods_packages.imported.nix_sedlex import nix_sedlex
+from sods_packages.imported.nix_ocaml_compiler_libs import nix_ocaml_compiler_libs
+from sods_packages.imported.nix_stdio import nix_stdio
+from sods_packages.imported.nix_sexplib0 import nix_sexplib0
+from sods_packages.imported.nix_base import nix_base
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ppx_derivers import nix_ppx_derivers
+from sods_packages.imported.nix_gen import nix_gen
+from sods_packages.imported.nix_ocaml_intrinsics_kernel import nix_ocaml_intrinsics_kernel
 
 nix_js_of_ocaml_compiler = package(
   name='js_of_ocaml-compiler',
@@ -35,6 +43,14 @@ nix_js_of_ocaml_compiler = package(
     nix_menhirLib,
     nix_yojson,
     nix_sedlex,
+    nix_ocaml_compiler_libs,
+    nix_stdio,
+    nix_sexplib0,
+    nix_base,
+    nix_stdlib_shims,
+    nix_ppx_derivers,
+    nix_gen,
+    nix_ocaml_intrinsics_kernel,
   ),
   impure_host_toolchain=True,
   synopsis='Compiler from OCaml bytecode to Javascript',

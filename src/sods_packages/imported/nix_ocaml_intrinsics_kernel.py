@@ -8,6 +8,7 @@ from sods_packages.imported.nix_dune_configurator import nix_dune_configurator
 from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_ocaml_intrinsics_kernel = package(
   name='ocaml_intrinsics_kernel',
@@ -26,6 +27,7 @@ nix_ocaml_intrinsics_kernel = package(
     nix_dune,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='Kernel library of intrinsics for OCaml',

@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_gnutls import nix_gnutls
 
 nix_rtmpdump = package(
   name='rtmpdump',
@@ -26,6 +29,9 @@ nix_rtmpdump = package(
   inputs=(
     zlib,
     nix_openssl,
+    nix_gmp_with_cxx,
+    nix_nettle,
+    nix_gnutls,
   ),
   impure_host_toolchain=True,
   synopsis='Toolkit for RTMP streams',

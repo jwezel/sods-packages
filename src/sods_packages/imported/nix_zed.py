@@ -13,6 +13,8 @@ from sods_packages.imported.nix_ocaml_react import nix_ocaml_react
 from sods_packages.imported.nix_ocaml4_14_5_uchar import nix_ocaml4_14_5_uchar
 from sods_packages.imported.nix_result import nix_result
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 
 nix_zed = package(
   name='zed',
@@ -37,6 +39,8 @@ nix_zed = package(
     nix_ocaml4_14_5_uchar,
     nix_result,
     nix_ocaml4_14_5_findlib,
+    nix_ocaml5_5_2_uchar,
+    nix_ocaml5_5_2_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Abstract engine for text edition in OCaml',

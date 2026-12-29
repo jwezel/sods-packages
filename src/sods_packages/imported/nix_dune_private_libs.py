@@ -8,6 +8,12 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_stdune import nix_stdune
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_ordering import nix_ordering
+from sods_packages.imported.nix_fs_io import nix_fs_io
+from sods_packages.imported.nix_top_closure import nix_top_closure
+from sods_packages.imported.nix_dyn import nix_dyn
+from sods_packages.imported.nix_pp import nix_pp
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_dune_private_libs = package(
   name='dune-private-libs',
@@ -25,6 +31,12 @@ nix_dune_private_libs = package(
     nix_ocaml,
     nix_stdune,
     nix_ocaml5_5_2_findlib,
+    nix_ordering,
+    nix_fs_io,
+    nix_top_closure,
+    nix_dyn,
+    nix_pp,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='Private libraries of Dune',

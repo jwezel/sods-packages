@@ -12,6 +12,20 @@ from sods_packages.imported.nix_xdg import nix_xdg
 from sods_packages.imported.nix_cppo import nix_cppo
 from sods_packages.imported.nix_zed import nix_zed
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_ocaml_react import nix_ocaml_react
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_lwt import nix_lwt
+from sods_packages.imported.nix_result import nix_result
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_uucp import nix_uucp
+from sods_packages.imported.nix_mew_vi import nix_mew_vi
+from sods_packages.imported.nix_libev import nix_libev
+from sods_packages.imported.nix_trie import nix_trie
+from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
+from sods_packages.imported.nix_uuseg import nix_uuseg
+from sods_packages.imported.nix_lwt_react import nix_lwt_react
+from sods_packages.imported.nix_mew import nix_mew
 
 nix_utop = package(
   name='utop',
@@ -32,6 +46,20 @@ nix_utop = package(
     nix_cppo,
     nix_zed,
     nix_ocaml4_14_5_findlib,
+    nix_ocaml_react,
+    nix_ocaml5_5_2_uchar,
+    nix_lwt,
+    nix_result,
+    nix_uutf,
+    nix_ocaml5_5_2_findlib,
+    nix_uucp,
+    nix_mew_vi,
+    nix_libev,
+    nix_trie,
+    nix_ocplib_endian,
+    nix_uuseg,
+    nix_lwt_react,
+    nix_mew,
   ),
   impure_host_toolchain=True,
   synopsis='Universal toplevel for OCaml',

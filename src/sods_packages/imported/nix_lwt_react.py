@@ -10,6 +10,9 @@ from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_cppo import nix_cppo
 from sods_packages.imported.nix_ocaml_react import nix_ocaml_react
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_libev import nix_libev
+from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
 
 nix_lwt_react = package(
   name='lwt_react',
@@ -31,6 +34,9 @@ nix_lwt_react = package(
     nix_cppo,
     nix_ocaml_react,
     nix_ocaml4_14_5_findlib,
+    nix_ocaml5_5_2_findlib,
+    nix_libev,
+    nix_ocplib_endian,
   ),
   impure_host_toolchain=True,
   synopsis='Helpers for using React with Lwt',

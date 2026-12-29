@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_ocaml_5_4_1 import nix_ocaml_5_4_1
 from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml5_4_1_findlib import nix_ocaml5_4_1_findlib
+from sods_packages.imported.nix_ocaml import nix_ocaml
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 
 nix_fix = package(
   name='fix',
@@ -25,6 +27,8 @@ nix_fix = package(
     nix_ocaml_5_4_1,
     nix_dune,
     nix_ocaml5_4_1_findlib,
+    nix_ocaml,
+    nix_ocaml5_5_2_findlib,
   ),
   impure_host_toolchain=True,
   synopsis='Simple OCaml module for computing the least solution of a system of monotone equations',
