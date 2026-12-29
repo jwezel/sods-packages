@@ -159814,6 +159814,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shtab"
   },
+  "shticker_book_unwritten": {
+    "attr": "shticker-book-unwritten",
+    "module": "nix_shticker_book_unwritten",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shticker_book_unwritten"
+  },
   "shtk": {
     "attr": "shtk",
     "module": "nix_shtk",

@@ -26038,6 +26038,7 @@ from sods_packages.imported.nix_shpool import nix_shpool
 from sods_packages.imported.nix_shrikhand import nix_shrikhand
 from sods_packages.imported.nix_shrinkray import nix_shrinkray
 from sods_packages.imported.nix_shtab import nix_shtab
+from sods_packages.imported.nix_shticker_book_unwritten import nix_shticker_book_unwritten
 from sods_packages.imported.nix_shtk import nix_shtk
 from sods_packages.imported.nix_shtns import nix_shtns
 from sods_packages.imported.nix_shtris import nix_shtris
@@ -53726,6 +53727,7 @@ PACKAGES: Map[str, Package] = Map([
   ('shrikhand', nix_shrikhand),
   ('shrinkray', nix_shrinkray),
   ('shtab', nix_shtab),
+  ('shticker_book_unwritten', nix_shticker_book_unwritten),
   ('shtk', nix_shtk),
   ('shtns', nix_shtns),
   ('shtris', nix_shtris),
