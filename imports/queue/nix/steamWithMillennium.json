@@ -1,0 +1,51 @@
+{
+  "attr": "steamWithMillennium",
+  "error": "steam-with-millennium: missing source metadata",
+  "metadata": {
+    "attr": "steam-with-millennium",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/i2q4fa800hj587gfbhwnhy3idj3pn12v-steam-with-millennium-1.0.0.87.drv": {
+        "attr": "steam-with-millennium",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Digital distribution platform (with Millennium theming support)",
+        "doCheck": false,
+        "drvPath": "/nix/store/i2q4fa800hj587gfbhwnhy3idj3pn12v-steam-with-millennium-1.0.0.87.drv",
+        "homepage": "https://store.steampowered.com/",
+        "license": "",
+        "name": "steam-with-millennium-1.0.0.87",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "steam-with-millennium",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "1.0.0.87"
+      }
+    },
+    "description": "Digital distribution platform (with Millennium theming support)",
+    "doCheck": false,
+    "drvPath": "/nix/store/i2q4fa800hj587gfbhwnhy3idj3pn12v-steam-with-millennium-1.0.0.87.drv",
+    "homepage": "https://store.steampowered.com/",
+    "license": "",
+    "name": "steam-with-millennium-1.0.0.87",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "steam-with-millennium",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "1.0.0.87"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

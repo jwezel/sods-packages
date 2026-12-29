@@ -1,0 +1,51 @@
+{
+  "attr": "steam-run",
+  "error": "steam-run: missing source metadata",
+  "metadata": {
+    "attr": "steam-run",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/wyq48m8g074ni4l2pc215i3cdhwyhx1p-steam-run-1.0.0.87.drv": {
+        "attr": "steam-run",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Run commands in the same FHS environment that is used for Steam",
+        "doCheck": false,
+        "drvPath": "/nix/store/wyq48m8g074ni4l2pc215i3cdhwyhx1p-steam-run-1.0.0.87.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "steam-run-1.0.0.87",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "steam-run",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "1.0.0.87"
+      }
+    },
+    "description": "Run commands in the same FHS environment that is used for Steam",
+    "doCheck": false,
+    "drvPath": "/nix/store/wyq48m8g074ni4l2pc215i3cdhwyhx1p-steam-run-1.0.0.87.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "steam-run-1.0.0.87",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "steam-run",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "1.0.0.87"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

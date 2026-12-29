@@ -142,6 +142,7 @@ from sods_packages.imported.nix_AssetRipper_Text_Html import nix_AssetRipper_Tex
 from sods_packages.imported.nix_AssetRipper_Text_SourceGeneration import nix_AssetRipper_Text_SourceGeneration
 from sods_packages.imported.nix_AssetRipper_TextureDecoder import nix_AssetRipper_TextureDecoder
 from sods_packages.imported.nix_AssetRipper_Tpk import nix_AssetRipper_Tpk
+from sods_packages.imported.nix_AsyncFixer import nix_AsyncFixer
 from sods_packages.imported.nix_AsyncIO import nix_AsyncIO
 from sods_packages.imported.nix_AsyncImageLoader_Avalonia import nix_AsyncImageLoader_Avalonia
 from sods_packages.imported.nix_AsyncImageLoader_Avalonia_3_3_0 import nix_AsyncImageLoader_Avalonia_3_3_0
@@ -537,6 +538,7 @@ from sods_packages.imported.nix_BenchmarkDotNet_Annotations_0_15_8 import nix_Be
 from sods_packages.imported.nix_BencodeNET import nix_BencodeNET
 from sods_packages.imported.nix_BencodeNET_2_3_0 import nix_BencodeNET_2_3_0
 from sods_packages.imported.nix_Bend import nix_Bend
+from sods_packages.imported.nix_BepInEx_AssemblyPublicizer_MSBuild import nix_BepInEx_AssemblyPublicizer_MSBuild
 from sods_packages.imported.nix_BinaryObjectScanner import nix_BinaryObjectScanner
 from sods_packages.imported.nix_BinaryObjectScanner_3_10_0 import nix_BinaryObjectScanner_3_10_0
 from sods_packages.imported.nix_Bit_Vector import nix_Bit_Vector
@@ -574,6 +576,7 @@ from sods_packages.imported.nix_Business_ISBN_Data import nix_Business_ISBN_Data
 from sods_packages.imported.nix_Business_ISMN import nix_Business_ISMN
 from sods_packages.imported.nix_Business_ISSN import nix_Business_ISSN
 from sods_packages.imported.nix_ByteSize import nix_ByteSize
+from sods_packages.imported.nix_ByteSize_2_1_1 import nix_ByteSize_2_1_1
 from sods_packages.imported.nix_Bytes_Random_Secure import nix_Bytes_Random_Secure
 from sods_packages.imported.nix_CDDB_File import nix_CDDB_File
 from sods_packages.imported.nix_CDDB_get import nix_CDDB_get
@@ -776,6 +779,7 @@ from sods_packages.imported.nix_Devel_Symdump import nix_Devel_Symdump
 from sods_packages.imported.nix_DeviceId import nix_DeviceId
 from sods_packages.imported.nix_DeviceId_Linux import nix_DeviceId_Linux
 from sods_packages.imported.nix_Devlooped_CredentialManager import nix_Devlooped_CredentialManager
+from sods_packages.imported.nix_Devlooped_SponsorLink import nix_Devlooped_SponsorLink
 from sods_packages.imported.nix_Diacritical_Net import nix_Diacritical_Net
 from sods_packages.imported.nix_Diacritics import nix_Diacritics
 from sods_packages.imported.nix_DialogHost_Avalonia import nix_DialogHost_Avalonia
@@ -875,6 +879,7 @@ from sods_packages.imported.nix_EntityFramework import nix_EntityFramework
 from sods_packages.imported.nix_Env_Path import nix_Env_Path
 from sods_packages.imported.nix_Equ import nix_Equ
 from sods_packages.imported.nix_Error import nix_Error
+from sods_packages.imported.nix_ErrorProne_NET_Structs import nix_ErrorProne_NET_Structs
 from sods_packages.imported.nix_Esprima import nix_Esprima
 from sods_packages.imported.nix_Eto_Forms import nix_Eto_Forms
 from sods_packages.imported.nix_Eto_Forms_2_5_10 import nix_Eto_Forms_2_5_10
@@ -1237,6 +1242,7 @@ from sods_packages.imported.nix_Helion_HelionACS import nix_Helion_HelionACS
 from sods_packages.imported.nix_Helion_OpenALSoft import nix_Helion_OpenALSoft
 from sods_packages.imported.nix_Helion_SDLControllerWrapper import nix_Helion_SDLControllerWrapper
 from sods_packages.imported.nix_Helion_ZMusic import nix_Helion_ZMusic
+from sods_packages.imported.nix_HexMate import nix_HexMate
 from sods_packages.imported.nix_HidSharpCore import nix_HidSharpCore
 from sods_packages.imported.nix_Hook_LexWrap import nix_Hook_LexWrap
 from sods_packages.imported.nix_HotAvalonia import nix_HotAvalonia
@@ -1418,6 +1424,7 @@ from sods_packages.imported.nix_Inline import nix_Inline
 from sods_packages.imported.nix_Inline_C import nix_Inline_C
 from sods_packages.imported.nix_Instances import nix_Instances
 from sods_packages.imported.nix_Instances_3_0_0 import nix_Instances_3_0_0
+from sods_packages.imported.nix_Intellenum import nix_Intellenum
 from sods_packages.imported.nix_Iosevka import nix_Iosevka
 from sods_packages.imported.nix_Iosevka_bin import nix_Iosevka_bin
 from sods_packages.imported.nix_IronPython import nix_IronPython
@@ -1438,6 +1445,7 @@ from sods_packages.imported.nix_Jdenticon_net import nix_Jdenticon_net
 from sods_packages.imported.nix_Jellyfin_XmlTv import nix_Jellyfin_XmlTv
 from sods_packages.imported.nix_JetBrains_Annotations import nix_JetBrains_Annotations
 from sods_packages.imported.nix_JetBrains_Annotations_2019_1_3 import nix_JetBrains_Annotations_2019_1_3
+from sods_packages.imported.nix_JetBrains_Annotations_2022_1_0 import nix_JetBrains_Annotations_2022_1_0
 from sods_packages.imported.nix_JetBrains_Annotations_2023_2_0 import nix_JetBrains_Annotations_2023_2_0
 from sods_packages.imported.nix_JetBrains_Annotations_2023_2_0_eap3 import nix_JetBrains_Annotations_2023_2_0_eap3
 from sods_packages.imported.nix_JetBrains_Annotations_2024_2_0 import nix_JetBrains_Annotations_2024_2_0
@@ -1787,6 +1795,7 @@ from sods_packages.imported.nix_Microsoft_Build_Utilities_Core_17_5_0 import nix
 from sods_packages.imported.nix_Microsoft_CSharp import nix_Microsoft_CSharp
 from sods_packages.imported.nix_Microsoft_CSharp_4_3_0 import nix_Microsoft_CSharp_4_3_0
 from sods_packages.imported.nix_Microsoft_CSharp_4_4_0 import nix_Microsoft_CSharp_4_4_0
+from sods_packages.imported.nix_Microsoft_CSharp_4_5_0 import nix_Microsoft_CSharp_4_5_0
 from sods_packages.imported.nix_Microsoft_CSharp_4_7_0 import nix_Microsoft_CSharp_4_7_0
 from sods_packages.imported.nix_Microsoft_ClearScript_Core import nix_Microsoft_ClearScript_Core
 from sods_packages.imported.nix_Microsoft_ClearScript_V8 import nix_Microsoft_ClearScript_V8
@@ -2355,6 +2364,7 @@ from sods_packages.imported.nix_Microsoft_Identity_Client_NativeInterop import n
 from sods_packages.imported.nix_Microsoft_Identity_Client_NativeInterop_0_20_6 import nix_Microsoft_Identity_Client_NativeInterop_0_20_6
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions import nix_Microsoft_IdentityModel_Abstractions
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_6_22_0 import nix_Microsoft_IdentityModel_Abstractions_6_22_0
+from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_6_34_0 import nix_Microsoft_IdentityModel_Abstractions_6_34_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_6_35_0 import nix_Microsoft_IdentityModel_Abstractions_6_35_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_7_3_1 import nix_Microsoft_IdentityModel_Abstractions_7_3_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_0_1 import nix_Microsoft_IdentityModel_Abstractions_8_0_1
@@ -2363,6 +2373,7 @@ from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_22_0 impo
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_23_0 import nix_Microsoft_IdentityModel_Abstractions_8_23_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Abstractions_8_3_0 import nix_Microsoft_IdentityModel_Abstractions_8_3_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens import nix_Microsoft_IdentityModel_JsonWebTokens
+from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_6_34_0 import nix_Microsoft_IdentityModel_JsonWebTokens_6_34_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_7_3_1 import nix_Microsoft_IdentityModel_JsonWebTokens_7_3_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_0_1 import nix_Microsoft_IdentityModel_JsonWebTokens_8_0_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0
@@ -2370,6 +2381,7 @@ from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_22_0 imp
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_23_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_23_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_JsonWebTokens_8_3_0 import nix_Microsoft_IdentityModel_JsonWebTokens_8_3_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging import nix_Microsoft_IdentityModel_Logging
+from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_6_34_0 import nix_Microsoft_IdentityModel_Logging_6_34_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_7_3_1 import nix_Microsoft_IdentityModel_Logging_7_3_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_0_1 import nix_Microsoft_IdentityModel_Logging_8_0_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Logging_8_17_0 import nix_Microsoft_IdentityModel_Logging_8_17_0
@@ -2384,6 +2396,7 @@ from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_0_1 import nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_0_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_17_0 import nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_17_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens import nix_Microsoft_IdentityModel_Tokens
+from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_6_34_0 import nix_Microsoft_IdentityModel_Tokens_6_34_0
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_7_3_1 import nix_Microsoft_IdentityModel_Tokens_7_3_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_0_1 import nix_Microsoft_IdentityModel_Tokens_8_0_1
 from sods_packages.imported.nix_Microsoft_IdentityModel_Tokens_8_17_0 import nix_Microsoft_IdentityModel_Tokens_8_17_0
@@ -2677,6 +2690,7 @@ from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_17_15_20_alpha 
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_17_6_40 import nix_Microsoft_VisualStudio_Threading_17_6_40
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_18_7_131 import nix_Microsoft_VisualStudio_Threading_18_7_131
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Analyzers import nix_Microsoft_VisualStudio_Threading_Analyzers
+from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Analyzers_16_9_60 import nix_Microsoft_VisualStudio_Threading_Analyzers_16_9_60
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Analyzers_17_13_2 import nix_Microsoft_VisualStudio_Threading_Analyzers_17_13_2
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Analyzers_17_14_15 import nix_Microsoft_VisualStudio_Threading_Analyzers_17_14_15
 from sods_packages.imported.nix_Microsoft_VisualStudio_Threading_Analyzers_17_15_20_alpha import nix_Microsoft_VisualStudio_Threading_Analyzers_17_15_20_alpha
@@ -3692,6 +3706,7 @@ from sods_packages.imported.nix_Specio import nix_Specio
 from sods_packages.imported.nix_Specio_Library_Path_Tiny import nix_Specio_Library_Path_Tiny
 from sods_packages.imported.nix_Spectre_Console import nix_Spectre_Console
 from sods_packages.imported.nix_Spectre_Console_0_48_0 import nix_Spectre_Console_0_48_0
+from sods_packages.imported.nix_Spectre_Console_0_51_1 import nix_Spectre_Console_0_51_1
 from sods_packages.imported.nix_Spectre_Console_0_53_1 import nix_Spectre_Console_0_53_1
 from sods_packages.imported.nix_Spectre_Console_0_54_0 import nix_Spectre_Console_0_54_0
 from sods_packages.imported.nix_Spectre_Console_0_55_0 import nix_Spectre_Console_0_55_0
@@ -3750,6 +3765,7 @@ from sods_packages.imported.nix_StbImageWriteSharp import nix_StbImageWriteSharp
 from sods_packages.imported.nix_StbiSharp import nix_StbiSharp
 from sods_packages.imported.nix_Std_UriTemplate import nix_Std_UriTemplate
 from sods_packages.imported.nix_SteamKit2 import nix_SteamKit2
+from sods_packages.imported.nix_SteamKit2_3_4_0 import nix_SteamKit2_3_4_0
 from sods_packages.imported.nix_Stream import nix_Stream
 from sods_packages.imported.nix_Stream_Buffered import nix_Stream_Buffered
 from sods_packages.imported.nix_StreamJsonRpc import nix_StreamJsonRpc
@@ -4067,6 +4083,7 @@ from sods_packages.imported.nix_System_IO_Pipes_4_0_0 import nix_System_IO_Pipes
 from sods_packages.imported.nix_System_IO_Pipes_AccessControl import nix_System_IO_Pipes_AccessControl
 from sods_packages.imported.nix_System_IO_Ports import nix_System_IO_Ports
 from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt import nix_System_IdentityModel_Tokens_Jwt
+from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_6_34_0 import nix_System_IdentityModel_Tokens_Jwt_6_34_0
 from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_7_3_1 import nix_System_IdentityModel_Tokens_Jwt_7_3_1
 from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_8_0_1 import nix_System_IdentityModel_Tokens_Jwt_8_0_1
 from sods_packages.imported.nix_System_IdentityModel_Tokens_Jwt_8_17_0 import nix_System_IdentityModel_Tokens_Jwt_8_17_0
@@ -4217,6 +4234,7 @@ from sods_packages.imported.nix_System_Security_Cryptography_Algorithms import n
 from sods_packages.imported.nix_System_Security_Cryptography_Algorithms_4_3_0 import nix_System_Security_Cryptography_Algorithms_4_3_0
 from sods_packages.imported.nix_System_Security_Cryptography_Cng import nix_System_Security_Cryptography_Cng
 from sods_packages.imported.nix_System_Security_Cryptography_Cng_4_3_0 import nix_System_Security_Cryptography_Cng_4_3_0
+from sods_packages.imported.nix_System_Security_Cryptography_Cng_4_5_0 import nix_System_Security_Cryptography_Cng_4_5_0
 from sods_packages.imported.nix_System_Security_Cryptography_Csp import nix_System_Security_Cryptography_Csp
 from sods_packages.imported.nix_System_Security_Cryptography_Csp_4_3_0 import nix_System_Security_Cryptography_Csp_4_3_0
 from sods_packages.imported.nix_System_Security_Cryptography_Encoding import nix_System_Security_Cryptography_Encoding
@@ -4529,6 +4547,7 @@ from sods_packages.imported.nix_TextMateSharp_Grammars import nix_TextMateSharp_
 from sods_packages.imported.nix_TextMateSharp_Grammars_1_0_70 import nix_TextMateSharp_Grammars_1_0_70
 from sods_packages.imported.nix_TextMateSharp_Grammars_2_0_3 import nix_TextMateSharp_Grammars_2_0_3
 from sods_packages.imported.nix_TextMateSharp_Grammars_2_0_4 import nix_TextMateSharp_Grammars_2_0_4
+from sods_packages.imported.nix_ThisAssembly_AssemblyInfo import nix_ThisAssembly_AssemblyInfo
 from sods_packages.imported.nix_ThisAssembly_Constants import nix_ThisAssembly_Constants
 from sods_packages.imported.nix_ThisAssembly_Project import nix_ThisAssembly_Project
 from sods_packages.imported.nix_Throwable import nix_Throwable
@@ -4616,6 +4635,7 @@ from sods_packages.imported.nix_WanaKana_net import nix_WanaKana_net
 from sods_packages.imported.nix_Wasmtime import nix_Wasmtime
 from sods_packages.imported.nix_WaylandNET import nix_WaylandNET
 from sods_packages.imported.nix_Wcwidth import nix_Wcwidth
+from sods_packages.imported.nix_Wcwidth_1_0_0 import nix_Wcwidth_1_0_0
 from sods_packages.imported.nix_Web_Scraper import nix_Web_Scraper
 from sods_packages.imported.nix_WebMarkupMin_Core import nix_WebMarkupMin_Core
 from sods_packages.imported.nix_Websocket_Client import nix_Websocket_Client
@@ -4681,6 +4701,7 @@ from sods_packages.imported.nix_ZXing_Net import nix_ZXing_Net
 from sods_packages.imported.nix_ZstdNet import nix_ZstdNet
 from sods_packages.imported.nix_ZstdSharp_Port import nix_ZstdSharp_Port
 from sods_packages.imported.nix_ZstdSharp_Port_0_8_4 import nix_ZstdSharp_Port_0_8_4
+from sods_packages.imported.nix_ZstdSharp_Port_0_8_7 import nix_ZstdSharp_Port_0_8_7
 from sods_packages.imported.nix_a_keys_path import nix_a_keys_path
 from sods_packages.imported.nix_a2jmidid import nix_a2jmidid
 from sods_packages.imported.nix_a2ps import nix_a2ps
@@ -23354,8 +23375,10 @@ from sods_packages.imported.nix_protobuf_language_server import nix_protobuf_lan
 from sods_packages.imported.nix_protobuf_matchers import nix_protobuf_matchers
 from sods_packages.imported.nix_protobuf_net import nix_protobuf_net
 from sods_packages.imported.nix_protobuf_net_3_2_52 import nix_protobuf_net_3_2_52
+from sods_packages.imported.nix_protobuf_net_3_2_56 import nix_protobuf_net_3_2_56
 from sods_packages.imported.nix_protobuf_net_Core import nix_protobuf_net_Core
 from sods_packages.imported.nix_protobuf_net_Core_3_2_52 import nix_protobuf_net_Core_3_2_52
+from sods_packages.imported.nix_protobuf_net_Core_3_2_56 import nix_protobuf_net_Core_3_2_56
 from sods_packages.imported.nix_protoc_gen_connect_go import nix_protoc_gen_connect_go
 from sods_packages.imported.nix_protoc_gen_dart import nix_protoc_gen_dart
 from sods_packages.imported.nix_protoc_gen_doc import nix_protoc_gen_doc
@@ -27208,14 +27231,29 @@ from sods_packages.imported.nix_stave import nix_stave
 from sods_packages.imported.nix_stax import nix_stax
 from sods_packages.imported.nix_stayrtr import nix_stayrtr
 from sods_packages.imported.nix_stb import nix_stb
+from sods_packages.imported.nix_stc import nix_stc
+from sods_packages.imported.nix_std_man_pages import nix_std_man_pages
 from sods_packages.imported.nix_stdcompat import nix_stdcompat
+from sods_packages.imported.nix_stderred import nix_stderred
 from sods_packages.imported.nix_stdint import nix_stdint
 from sods_packages.imported.nix_stdio import nix_stdio
 from sods_packages.imported.nix_stdio_0_16_0 import nix_stdio_0_16_0
 from sods_packages.imported.nix_stdlib import nix_stdlib
 from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_stdman import nix_stdman
+from sods_packages.imported.nix_stdoutisatty import nix_stdoutisatty
 from sods_packages.imported.nix_stdune import nix_stdune
+from sods_packages.imported.nix_stduuid import nix_stduuid
 from sods_packages.imported.nix_steam import nix_steam
+from sods_packages.imported.nix_steam_acf import nix_steam_acf
+from sods_packages.imported.nix_steam_art_manager import nix_steam_art_manager
+from sods_packages.imported.nix_steam_devices_udev_rules import nix_steam_devices_udev_rules
+from sods_packages.imported.nix_steam_lancache_prefill import nix_steam_lancache_prefill
+from sods_packages.imported.nix_steam_play_none import nix_steam_play_none
+from sods_packages.imported.nix_steam_rom_manager import nix_steam_rom_manager
+from sods_packages.imported.nix_steam_tui import nix_steam_tui
+from sods_packages.imported.nix_steam_unwrapped import nix_steam_unwrapped
+from sods_packages.imported.nix_steamback import nix_steamback
 from sods_packages.imported.nix_steamworks import nix_steamworks
 from sods_packages.imported.nix_stellarsolver import nix_stellarsolver
 from sods_packages.imported.nix_stem import nix_stem
@@ -28451,6 +28489,7 @@ PACKAGES: Map[str, Package] = Map([
   ('AssetRipper.Text.SourceGeneration', nix_AssetRipper_Text_SourceGeneration),
   ('AssetRipper.TextureDecoder', nix_AssetRipper_TextureDecoder),
   ('AssetRipper.Tpk', nix_AssetRipper_Tpk),
+  ('AsyncFixer', nix_AsyncFixer),
   ('AsyncIO', nix_AsyncIO),
   ('AsyncImageLoader.Avalonia', nix_AsyncImageLoader_Avalonia),
   ('AsyncImageLoader.Avalonia-3.3.0', nix_AsyncImageLoader_Avalonia_3_3_0),
@@ -28846,6 +28885,7 @@ PACKAGES: Map[str, Package] = Map([
   ('BencodeNET', nix_BencodeNET),
   ('BencodeNET-2.3.0', nix_BencodeNET_2_3_0),
   ('Bend', nix_Bend),
+  ('BepInEx.AssemblyPublicizer.MSBuild', nix_BepInEx_AssemblyPublicizer_MSBuild),
   ('BinaryObjectScanner', nix_BinaryObjectScanner),
   ('BinaryObjectScanner-3.10.0', nix_BinaryObjectScanner_3_10_0),
   ('Bit-Vector', nix_Bit_Vector),
@@ -28883,6 +28923,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Business-ISMN', nix_Business_ISMN),
   ('Business-ISSN', nix_Business_ISSN),
   ('ByteSize', nix_ByteSize),
+  ('ByteSize-2.1.1', nix_ByteSize_2_1_1),
   ('Bytes-Random-Secure', nix_Bytes_Random_Secure),
   ('CDDB-File', nix_CDDB_File),
   ('CDDB_get', nix_CDDB_get),
@@ -29085,6 +29126,7 @@ PACKAGES: Map[str, Package] = Map([
   ('DeviceId', nix_DeviceId),
   ('DeviceId.Linux', nix_DeviceId_Linux),
   ('Devlooped.CredentialManager', nix_Devlooped_CredentialManager),
+  ('Devlooped.SponsorLink', nix_Devlooped_SponsorLink),
   ('Diacritical.Net', nix_Diacritical_Net),
   ('Diacritics', nix_Diacritics),
   ('DialogHost.Avalonia', nix_DialogHost_Avalonia),
@@ -29184,6 +29226,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Env-Path', nix_Env_Path),
   ('Equ', nix_Equ),
   ('Error', nix_Error),
+  ('ErrorProne.NET.Structs', nix_ErrorProne_NET_Structs),
   ('Esprima', nix_Esprima),
   ('Eto.Forms', nix_Eto_Forms),
   ('Eto.Forms-2.5.10', nix_Eto_Forms_2_5_10),
@@ -29546,6 +29589,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Helion.OpenALSoft', nix_Helion_OpenALSoft),
   ('Helion.SDLControllerWrapper', nix_Helion_SDLControllerWrapper),
   ('Helion.ZMusic', nix_Helion_ZMusic),
+  ('HexMate', nix_HexMate),
   ('HidSharpCore', nix_HidSharpCore),
   ('Hook-LexWrap', nix_Hook_LexWrap),
   ('HotAvalonia', nix_HotAvalonia),
@@ -29727,6 +29771,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Inline-C', nix_Inline_C),
   ('Instances', nix_Instances),
   ('Instances-3.0.0', nix_Instances_3_0_0),
+  ('Intellenum', nix_Intellenum),
   ('Iosevka', nix_Iosevka),
   ('Iosevka-bin', nix_Iosevka_bin),
   ('IronPython', nix_IronPython),
@@ -29747,6 +29792,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Jellyfin.XmlTv', nix_Jellyfin_XmlTv),
   ('JetBrains.Annotations', nix_JetBrains_Annotations),
   ('JetBrains.Annotations-2019.1.3', nix_JetBrains_Annotations_2019_1_3),
+  ('JetBrains.Annotations-2022.1.0', nix_JetBrains_Annotations_2022_1_0),
   ('JetBrains.Annotations-2023.2.0', nix_JetBrains_Annotations_2023_2_0),
   ('JetBrains.Annotations-2023.2.0-eap3', nix_JetBrains_Annotations_2023_2_0_eap3),
   ('JetBrains.Annotations-2024.2.0', nix_JetBrains_Annotations_2024_2_0),
@@ -30096,6 +30142,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.CSharp', nix_Microsoft_CSharp),
   ('Microsoft.CSharp-4.3.0', nix_Microsoft_CSharp_4_3_0),
   ('Microsoft.CSharp-4.4.0', nix_Microsoft_CSharp_4_4_0),
+  ('Microsoft.CSharp-4.5.0', nix_Microsoft_CSharp_4_5_0),
   ('Microsoft.CSharp-4.7.0', nix_Microsoft_CSharp_4_7_0),
   ('Microsoft.ClearScript.Core', nix_Microsoft_ClearScript_Core),
   ('Microsoft.ClearScript.V8', nix_Microsoft_ClearScript_V8),
@@ -30664,6 +30711,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.Identity.Client.NativeInterop-0.20.6', nix_Microsoft_Identity_Client_NativeInterop_0_20_6),
   ('Microsoft.IdentityModel.Abstractions', nix_Microsoft_IdentityModel_Abstractions),
   ('Microsoft.IdentityModel.Abstractions-6.22.0', nix_Microsoft_IdentityModel_Abstractions_6_22_0),
+  ('Microsoft.IdentityModel.Abstractions-6.34.0', nix_Microsoft_IdentityModel_Abstractions_6_34_0),
   ('Microsoft.IdentityModel.Abstractions-6.35.0', nix_Microsoft_IdentityModel_Abstractions_6_35_0),
   ('Microsoft.IdentityModel.Abstractions-7.3.1', nix_Microsoft_IdentityModel_Abstractions_7_3_1),
   ('Microsoft.IdentityModel.Abstractions-8.0.1', nix_Microsoft_IdentityModel_Abstractions_8_0_1),
@@ -30672,6 +30720,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.IdentityModel.Abstractions-8.23.0', nix_Microsoft_IdentityModel_Abstractions_8_23_0),
   ('Microsoft.IdentityModel.Abstractions-8.3.0', nix_Microsoft_IdentityModel_Abstractions_8_3_0),
   ('Microsoft.IdentityModel.JsonWebTokens', nix_Microsoft_IdentityModel_JsonWebTokens),
+  ('Microsoft.IdentityModel.JsonWebTokens-6.34.0', nix_Microsoft_IdentityModel_JsonWebTokens_6_34_0),
   ('Microsoft.IdentityModel.JsonWebTokens-7.3.1', nix_Microsoft_IdentityModel_JsonWebTokens_7_3_1),
   ('Microsoft.IdentityModel.JsonWebTokens-8.0.1', nix_Microsoft_IdentityModel_JsonWebTokens_8_0_1),
   ('Microsoft.IdentityModel.JsonWebTokens-8.17.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_17_0),
@@ -30679,6 +30728,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.IdentityModel.JsonWebTokens-8.23.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_23_0),
   ('Microsoft.IdentityModel.JsonWebTokens-8.3.0', nix_Microsoft_IdentityModel_JsonWebTokens_8_3_0),
   ('Microsoft.IdentityModel.Logging', nix_Microsoft_IdentityModel_Logging),
+  ('Microsoft.IdentityModel.Logging-6.34.0', nix_Microsoft_IdentityModel_Logging_6_34_0),
   ('Microsoft.IdentityModel.Logging-7.3.1', nix_Microsoft_IdentityModel_Logging_7_3_1),
   ('Microsoft.IdentityModel.Logging-8.0.1', nix_Microsoft_IdentityModel_Logging_8_0_1),
   ('Microsoft.IdentityModel.Logging-8.17.0', nix_Microsoft_IdentityModel_Logging_8_17_0),
@@ -30693,6 +30743,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.IdentityModel.Protocols.OpenIdConnect-8.0.1', nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_0_1),
   ('Microsoft.IdentityModel.Protocols.OpenIdConnect-8.17.0', nix_Microsoft_IdentityModel_Protocols_OpenIdConnect_8_17_0),
   ('Microsoft.IdentityModel.Tokens', nix_Microsoft_IdentityModel_Tokens),
+  ('Microsoft.IdentityModel.Tokens-6.34.0', nix_Microsoft_IdentityModel_Tokens_6_34_0),
   ('Microsoft.IdentityModel.Tokens-7.3.1', nix_Microsoft_IdentityModel_Tokens_7_3_1),
   ('Microsoft.IdentityModel.Tokens-8.0.1', nix_Microsoft_IdentityModel_Tokens_8_0_1),
   ('Microsoft.IdentityModel.Tokens-8.17.0', nix_Microsoft_IdentityModel_Tokens_8_17_0),
@@ -30986,6 +31037,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.VisualStudio.Threading-17.6.40', nix_Microsoft_VisualStudio_Threading_17_6_40),
   ('Microsoft.VisualStudio.Threading-18.7.131', nix_Microsoft_VisualStudio_Threading_18_7_131),
   ('Microsoft.VisualStudio.Threading.Analyzers', nix_Microsoft_VisualStudio_Threading_Analyzers),
+  ('Microsoft.VisualStudio.Threading.Analyzers-16.9.60', nix_Microsoft_VisualStudio_Threading_Analyzers_16_9_60),
   ('Microsoft.VisualStudio.Threading.Analyzers-17.13.2', nix_Microsoft_VisualStudio_Threading_Analyzers_17_13_2),
   ('Microsoft.VisualStudio.Threading.Analyzers-17.14.15', nix_Microsoft_VisualStudio_Threading_Analyzers_17_14_15),
   ('Microsoft.VisualStudio.Threading.Analyzers-17.15.20-alpha', nix_Microsoft_VisualStudio_Threading_Analyzers_17_15_20_alpha),
@@ -32001,6 +32053,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Specio-Library-Path-Tiny', nix_Specio_Library_Path_Tiny),
   ('Spectre.Console', nix_Spectre_Console),
   ('Spectre.Console-0.48.0', nix_Spectre_Console_0_48_0),
+  ('Spectre.Console-0.51.1', nix_Spectre_Console_0_51_1),
   ('Spectre.Console-0.53.1', nix_Spectre_Console_0_53_1),
   ('Spectre.Console-0.54.0', nix_Spectre_Console_0_54_0),
   ('Spectre.Console-0.55.0', nix_Spectre_Console_0_55_0),
@@ -32059,6 +32112,7 @@ PACKAGES: Map[str, Package] = Map([
   ('StbiSharp', nix_StbiSharp),
   ('Std.UriTemplate', nix_Std_UriTemplate),
   ('SteamKit2', nix_SteamKit2),
+  ('SteamKit2-3.4.0', nix_SteamKit2_3_4_0),
   ('Stream', nix_Stream),
   ('Stream-Buffered', nix_Stream_Buffered),
   ('StreamJsonRpc', nix_StreamJsonRpc),
@@ -32376,6 +32430,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.IO.Pipes.AccessControl', nix_System_IO_Pipes_AccessControl),
   ('System.IO.Ports', nix_System_IO_Ports),
   ('System.IdentityModel.Tokens.Jwt', nix_System_IdentityModel_Tokens_Jwt),
+  ('System.IdentityModel.Tokens.Jwt-6.34.0', nix_System_IdentityModel_Tokens_Jwt_6_34_0),
   ('System.IdentityModel.Tokens.Jwt-7.3.1', nix_System_IdentityModel_Tokens_Jwt_7_3_1),
   ('System.IdentityModel.Tokens.Jwt-8.0.1', nix_System_IdentityModel_Tokens_Jwt_8_0_1),
   ('System.IdentityModel.Tokens.Jwt-8.17.0', nix_System_IdentityModel_Tokens_Jwt_8_17_0),
@@ -32526,6 +32581,7 @@ PACKAGES: Map[str, Package] = Map([
   ('System.Security.Cryptography.Algorithms-4.3.0', nix_System_Security_Cryptography_Algorithms_4_3_0),
   ('System.Security.Cryptography.Cng', nix_System_Security_Cryptography_Cng),
   ('System.Security.Cryptography.Cng-4.3.0', nix_System_Security_Cryptography_Cng_4_3_0),
+  ('System.Security.Cryptography.Cng-4.5.0', nix_System_Security_Cryptography_Cng_4_5_0),
   ('System.Security.Cryptography.Csp', nix_System_Security_Cryptography_Csp),
   ('System.Security.Cryptography.Csp-4.3.0', nix_System_Security_Cryptography_Csp_4_3_0),
   ('System.Security.Cryptography.Encoding', nix_System_Security_Cryptography_Encoding),
@@ -32838,6 +32894,7 @@ PACKAGES: Map[str, Package] = Map([
   ('TextMateSharp.Grammars-1.0.70', nix_TextMateSharp_Grammars_1_0_70),
   ('TextMateSharp.Grammars-2.0.3', nix_TextMateSharp_Grammars_2_0_3),
   ('TextMateSharp.Grammars-2.0.4', nix_TextMateSharp_Grammars_2_0_4),
+  ('ThisAssembly.AssemblyInfo', nix_ThisAssembly_AssemblyInfo),
   ('ThisAssembly.Constants', nix_ThisAssembly_Constants),
   ('ThisAssembly.Project', nix_ThisAssembly_Project),
   ('Throwable', nix_Throwable),
@@ -32925,6 +32982,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Wasmtime', nix_Wasmtime),
   ('WaylandNET', nix_WaylandNET),
   ('Wcwidth', nix_Wcwidth),
+  ('Wcwidth-1.0.0', nix_Wcwidth_1_0_0),
   ('Web-Scraper', nix_Web_Scraper),
   ('WebMarkupMin.Core', nix_WebMarkupMin_Core),
   ('Websocket.Client', nix_Websocket_Client),
@@ -32990,6 +33048,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ZstdNet', nix_ZstdNet),
   ('ZstdSharp.Port', nix_ZstdSharp_Port),
   ('ZstdSharp.Port-0.8.4', nix_ZstdSharp_Port_0_8_4),
+  ('ZstdSharp.Port-0.8.7', nix_ZstdSharp_Port_0_8_7),
   ('a-keys-path', nix_a_keys_path),
   ('a2jmidid', nix_a2jmidid),
   ('a2ps', nix_a2ps),
@@ -51663,8 +51722,10 @@ PACKAGES: Map[str, Package] = Map([
   ('protobuf-matchers', nix_protobuf_matchers),
   ('protobuf-net', nix_protobuf_net),
   ('protobuf-net-3.2.52', nix_protobuf_net_3_2_52),
+  ('protobuf-net-3.2.56', nix_protobuf_net_3_2_56),
   ('protobuf-net.Core', nix_protobuf_net_Core),
   ('protobuf-net.Core-3.2.52', nix_protobuf_net_Core_3_2_52),
+  ('protobuf-net.Core-3.2.56', nix_protobuf_net_Core_3_2_56),
   ('protoc-gen-connect-go', nix_protoc_gen_connect_go),
   ('protoc-gen-dart', nix_protoc_gen_dart),
   ('protoc-gen-doc', nix_protoc_gen_doc),
@@ -55517,14 +55578,29 @@ PACKAGES: Map[str, Package] = Map([
   ('stax', nix_stax),
   ('stayrtr', nix_stayrtr),
   ('stb', nix_stb),
+  ('stc', nix_stc),
+  ('std-man-pages', nix_std_man_pages),
   ('stdcompat', nix_stdcompat),
+  ('stderred', nix_stderred),
   ('stdint', nix_stdint),
   ('stdio', nix_stdio),
   ('stdio-0.16.0', nix_stdio_0_16_0),
   ('stdlib', nix_stdlib),
   ('stdlib-shims', nix_stdlib_shims),
+  ('stdman', nix_stdman),
+  ('stdoutisatty', nix_stdoutisatty),
   ('stdune', nix_stdune),
+  ('stduuid', nix_stduuid),
   ('steam', nix_steam),
+  ('steam-acf', nix_steam_acf),
+  ('steam-art-manager', nix_steam_art_manager),
+  ('steam-devices-udev-rules', nix_steam_devices_udev_rules),
+  ('steam-lancache-prefill', nix_steam_lancache_prefill),
+  ('steam-play-none', nix_steam_play_none),
+  ('steam-rom-manager', nix_steam_rom_manager),
+  ('steam-tui', nix_steam_tui),
+  ('steam-unwrapped', nix_steam_unwrapped),
+  ('steamback', nix_steamback),
   ('steamworks', nix_steamworks),
   ('stellarsolver', nix_stellarsolver),
   ('stem', nix_stem),
