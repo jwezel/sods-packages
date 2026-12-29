@@ -23238,9 +23238,29 @@ from sods_packages.imported.nix_radeontop import nix_radeontop
 from sods_packages.imported.nix_radian import nix_radian
 from sods_packages.imported.nix_radiance import nix_radiance
 from sods_packages.imported.nix_radicale import nix_radicale
+from sods_packages.imported.nix_radicle_artifact import nix_radicle_artifact
+from sods_packages.imported.nix_radicle_ci_broker import nix_radicle_ci_broker
+from sods_packages.imported.nix_radicle_desktop import nix_radicle_desktop
+from sods_packages.imported.nix_radicle_explorer import nix_radicle_explorer
+from sods_packages.imported.nix_radicle_httpd import nix_radicle_httpd
+from sods_packages.imported.nix_radicle_job import nix_radicle_job
+from sods_packages.imported.nix_radicle_native_ci import nix_radicle_native_ci
+from sods_packages.imported.nix_radicle_node import nix_radicle_node
+from sods_packages.imported.nix_radicle_tui import nix_radicle_tui
+from sods_packages.imported.nix_radio_active import nix_radio_active
+from sods_packages.imported.nix_radio_cli import nix_radio_cli
+from sods_packages.imported.nix_radioboat import nix_radioboat
+from sods_packages.imported.nix_radiotray_ng import nix_radiotray_ng
 from sods_packages.imported.nix_radish_bdd import nix_radish_bdd
+from sods_packages.imported.nix_radsecproxy import nix_radsecproxy
+from sods_packages.imported.nix_radvd import nix_radvd
+from sods_packages.imported.nix_raffi import nix_raffi
 from sods_packages.imported.nix_raft_cowsql import nix_raft_cowsql
+from sods_packages.imported.nix_rage import nix_rage
 from sods_packages.imported.nix_ragel import nix_ragel
+from sods_packages.imported.nix_ragenix import nix_ragenix
+from sods_packages.imported.nix_rahasher import nix_rahasher
+from sods_packages.imported.nix_raider import nix_raider
 from sods_packages.imported.nix_raleway import nix_raleway
 from sods_packages.imported.nix_ram import nix_ram
 from sods_packages.imported.nix_random import nix_random
@@ -48227,9 +48247,29 @@ PACKAGES: Map[str, Package] = Map([
   ('radian', nix_radian),
   ('radiance', nix_radiance),
   ('radicale', nix_radicale),
+  ('radicle-artifact', nix_radicle_artifact),
+  ('radicle-ci-broker', nix_radicle_ci_broker),
+  ('radicle-desktop', nix_radicle_desktop),
+  ('radicle-explorer', nix_radicle_explorer),
+  ('radicle-httpd', nix_radicle_httpd),
+  ('radicle-job', nix_radicle_job),
+  ('radicle-native-ci', nix_radicle_native_ci),
+  ('radicle-node', nix_radicle_node),
+  ('radicle-tui', nix_radicle_tui),
+  ('radio-active', nix_radio_active),
+  ('radio-cli', nix_radio_cli),
+  ('radioboat', nix_radioboat),
+  ('radiotray-ng', nix_radiotray_ng),
   ('radish-bdd', nix_radish_bdd),
+  ('radsecproxy', nix_radsecproxy),
+  ('radvd', nix_radvd),
+  ('raffi', nix_raffi),
   ('raft-cowsql', nix_raft_cowsql),
+  ('rage', nix_rage),
   ('ragel', nix_ragel),
+  ('ragenix', nix_ragenix),
+  ('rahasher', nix_rahasher),
+  ('raider', nix_raider),
   ('raleway', nix_raleway),
   ('ram', nix_ram),
   ('random', nix_random),
