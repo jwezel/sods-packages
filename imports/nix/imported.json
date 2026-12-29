@@ -157288,6 +157288,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shamir_mnemonic"
   },
+  "shanggu-fonts": {
+    "attr": "shanggu-fonts",
+    "module": "nix_shanggu_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shanggu_fonts"
+  },
   "shantell-sans": {
     "attr": "shantell-sans",
     "module": "nix_shantell_sans",

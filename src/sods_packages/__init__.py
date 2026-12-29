@@ -25617,6 +25617,7 @@ from sods_packages.imported.nix_shaka_packager import nix_shaka_packager
 from sods_packages.imported.nix_shake import nix_shake
 from sods_packages.imported.nix_shakespeare import nix_shakespeare
 from sods_packages.imported.nix_shamir_mnemonic import nix_shamir_mnemonic
+from sods_packages.imported.nix_shanggu_fonts import nix_shanggu_fonts
 from sods_packages.imported.nix_shantell_sans import nix_shantell_sans
 from sods_packages.imported.nix_shapelib import nix_shapelib
 from sods_packages.imported.nix_shapely import nix_shapely
@@ -52747,6 +52748,7 @@ PACKAGES: Map[str, Package] = Map([
   ('shake', nix_shake),
   ('shakespeare', nix_shakespeare),
   ('shamir-mnemonic', nix_shamir_mnemonic),
+  ('shanggu-fonts', nix_shanggu_fonts),
   ('shantell-sans', nix_shantell_sans),
   ('shapelib', nix_shapelib),
   ('shapely', nix_shapely),
