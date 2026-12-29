@@ -4320,6 +4320,7 @@ from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 from sods_packages.imported.nix_abseil_cpp_20210324_2 import nix_abseil_cpp_20210324_2
 from sods_packages.imported.nix_abseil_cpp_20240722_2 import nix_abseil_cpp_20240722_2
 from sods_packages.imported.nix_abseil_cpp_20250814_2 import nix_abseil_cpp_20250814_2
+from sods_packages.imported.nix_abseil_cpp_20260107_1 import nix_abseil_cpp_20260107_1
 from sods_packages.imported.nix_absl_py import nix_absl_py
 from sods_packages.imported.nix_absolute import nix_absolute
 from sods_packages.imported.nix_abstract_deque import nix_abstract_deque
@@ -25574,13 +25575,31 @@ from sods_packages.imported.nix_shader_slang import nix_shader_slang
 from sods_packages.imported.nix_shaderbg import nix_shaderbg
 from sods_packages.imported.nix_shaderc import nix_shaderc
 from sods_packages.imported.nix_shaderc_net import nix_shaderc_net
+from sods_packages.imported.nix_shadershark import nix_shadershark
 from sods_packages.imported.nix_shadow import nix_shadow
+from sods_packages.imported.nix_shadow_tls import nix_shadow_tls
+from sods_packages.imported.nix_shadowenv import nix_shadowenv
+from sods_packages.imported.nix_shadowfox import nix_shadowfox
+from sods_packages.imported.nix_shadowsocks_libev import nix_shadowsocks_libev
+from sods_packages.imported.nix_shadowsocks_qtun_plugin import nix_shadowsocks_qtun_plugin
+from sods_packages.imported.nix_shadowsocks_rust import nix_shadowsocks_rust
+from sods_packages.imported.nix_shadowsocks_v2ray_plugin import nix_shadowsocks_v2ray_plugin
+from sods_packages.imported.nix_shadps4 import nix_shadps4
+from sods_packages.imported.nix_shadps4_qtlauncher import nix_shadps4_qtlauncher
+from sods_packages.imported.nix_shairplay_unstable import nix_shairplay_unstable
+from sods_packages.imported.nix_shairport_sync import nix_shairport_sync
+from sods_packages.imported.nix_shaka_packager import nix_shaka_packager
 from sods_packages.imported.nix_shake import nix_shake
 from sods_packages.imported.nix_shakespeare import nix_shakespeare
 from sods_packages.imported.nix_shamir_mnemonic import nix_shamir_mnemonic
+from sods_packages.imported.nix_shantell_sans import nix_shantell_sans
 from sods_packages.imported.nix_shapelib import nix_shapelib
 from sods_packages.imported.nix_shapely import nix_shapely
+from sods_packages.imported.nix_shaperglot import nix_shaperglot
+from sods_packages.imported.nix_shaperglot_cli import nix_shaperglot_cli
+from sods_packages.imported.nix_shaq import nix_shaq
 from sods_packages.imported.nix_shards import nix_shards
+from sods_packages.imported.nix_share_preview import nix_share_preview
 from sods_packages.imported.nix_shared_mime_info import nix_shared_mime_info
 from sods_packages.imported.nix_shark import nix_shark
 from sods_packages.imported.nix_sharutils import nix_sharutils
@@ -31221,6 +31240,7 @@ PACKAGES: Map[str, Package] = Map([
   ('abseil-cpp-20210324.2', nix_abseil_cpp_20210324_2),
   ('abseil-cpp-20240722.2', nix_abseil_cpp_20240722_2),
   ('abseil-cpp-20250814.2', nix_abseil_cpp_20250814_2),
+  ('abseil-cpp-20260107.1', nix_abseil_cpp_20260107_1),
   ('absl-py', nix_absl_py),
   ('absolute', nix_absolute),
   ('abstract-deque', nix_abstract_deque),
@@ -52475,13 +52495,31 @@ PACKAGES: Map[str, Package] = Map([
   ('shaderbg', nix_shaderbg),
   ('shaderc', nix_shaderc),
   ('shaderc.net', nix_shaderc_net),
+  ('shadershark', nix_shadershark),
   ('shadow', nix_shadow),
+  ('shadow-tls', nix_shadow_tls),
+  ('shadowenv', nix_shadowenv),
+  ('shadowfox', nix_shadowfox),
+  ('shadowsocks-libev', nix_shadowsocks_libev),
+  ('shadowsocks-qtun-plugin', nix_shadowsocks_qtun_plugin),
+  ('shadowsocks-rust', nix_shadowsocks_rust),
+  ('shadowsocks-v2ray-plugin', nix_shadowsocks_v2ray_plugin),
+  ('shadps4', nix_shadps4),
+  ('shadps4-qtlauncher', nix_shadps4_qtlauncher),
+  ('shairplay-unstable', nix_shairplay_unstable),
+  ('shairport-sync', nix_shairport_sync),
+  ('shaka-packager', nix_shaka_packager),
   ('shake', nix_shake),
   ('shakespeare', nix_shakespeare),
   ('shamir-mnemonic', nix_shamir_mnemonic),
+  ('shantell-sans', nix_shantell_sans),
   ('shapelib', nix_shapelib),
   ('shapely', nix_shapely),
+  ('shaperglot', nix_shaperglot),
+  ('shaperglot-cli', nix_shaperglot_cli),
+  ('shaq', nix_shaq),
   ('shards', nix_shards),
+  ('share-preview', nix_share_preview),
   ('shared-mime-info', nix_shared_mime_info),
   ('shark', nix_shark),
   ('sharutils', nix_sharutils),

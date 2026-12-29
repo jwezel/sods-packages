@@ -16,6 +16,12 @@ from sods.pkgs import bison
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libbsd import nix_libbsd
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libmd import nix_libmd
 
 nix_shadow = package(
   name='shadow',
@@ -42,6 +48,12 @@ nix_shadow = package(
     nix_libxml2,
     nix_libbsd,
     nix_docbook_xsl_nons,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_libmd,
   ),
   impure_host_toolchain=True,
   synopsis='Suite containing authentication-related tools such as passwd and su',

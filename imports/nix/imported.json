@@ -25950,6 +25950,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_abseil_cpp_20250814_2"
   },
+  "abseil-cpp-20260107.1": {
+    "attr": "dependency:/nix/store/s61qpwg7yyak2nv77kfyy7mkq7s4d81x-abseil-cpp-20260107.1.drv",
+    "module": "nix_abseil_cpp_20260107_1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abseil_cpp_20260107_1"
+  },
   "absl-py": {
     "attr": "dependency:/nix/store/n7swslhl47fgjkmh4vj3lyyka3kyk963-python3.14-absl-py-2.5.0.drv",
     "module": "nix_absl_py",
@@ -157002,7 +157008,7 @@
     "variable": "nix_shaderbg"
   },
   "shaderc": {
-    "attr": "dependency:/nix/store/q5g0i3k8i341gpc8l6in8wxrbbbxnzsq-shaderc-2026.1.drv",
+    "attr": "shaderc",
     "module": "nix_shaderc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shaderc"
@@ -157013,14 +157019,95 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shaderc_net"
   },
+  "shadershark": {
+    "attr": "shadershark",
+    "module": "nix_shadershark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shadershark"
+  },
   "shadow": {
-    "attr": "dependency:/nix/store/psnlvq06v19i4lhldgwxs2j3wxfr5gmd-shadow-4.20.4.drv",
+    "attr": "shadow",
     "module": "nix_shadow",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shadow"
   },
+  "shadow-tls": {
+    "attr": "shadow-tls",
+    "module": "nix_shadow_tls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shadow_tls"
+  },
+  "shadowenv": {
+    "attr": "shadowenv",
+    "module": "nix_shadowenv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shadowenv"
+  },
+  "shadowfox": {
+    "attr": "shadowfox",
+    "module": "nix_shadowfox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shadowfox"
+  },
+  "shadowsocks-libev": {
+    "attr": "shadowsocks-libev",
+    "module": "nix_shadowsocks_libev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shadowsocks_libev"
+  },
+  "shadowsocks-qtun-plugin": {
+    "attr": "shadowsocks-qtun-plugin",
+    "module": "nix_shadowsocks_qtun_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shadowsocks_qtun_plugin"
+  },
+  "shadowsocks-rust": {
+    "attr": "shadowsocks-rust",
+    "module": "nix_shadowsocks_rust",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shadowsocks_rust"
+  },
+  "shadowsocks-v2ray-plugin": {
+    "attr": "shadowsocks-v2ray-plugin",
+    "module": "nix_shadowsocks_v2ray_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shadowsocks_v2ray_plugin"
+  },
+  "shadps4": {
+    "attr": "shadps4",
+    "module": "nix_shadps4",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shadps4"
+  },
+  "shadps4-qtlauncher": {
+    "attr": "shadps4-qtlauncher",
+    "module": "nix_shadps4_qtlauncher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shadps4_qtlauncher"
+  },
+  "shairplay-unstable": {
+    "attr": "shairplay",
+    "module": "nix_shairplay_unstable",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shairplay_unstable"
+  },
+  "shairport-sync": {
+    "aliases": [
+      "shairport-sync-airplay2"
+    ],
+    "attr": "shairport-sync",
+    "module": "nix_shairport_sync",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shairport_sync"
+  },
+  "shaka-packager": {
+    "attr": "shaka-packager",
+    "module": "nix_shaka_packager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shaka_packager"
+  },
   "shake": {
-    "attr": "dependency:/nix/store/95ys462v786rslap707nhxps60xwhabm-shake-0.19.9.drv",
+    "attr": "shake",
     "module": "nix_shake",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shake"
@@ -157037,8 +157124,14 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shamir_mnemonic"
   },
+  "shantell-sans": {
+    "attr": "shantell-sans",
+    "module": "nix_shantell_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shantell_sans"
+  },
   "shapelib": {
-    "attr": "dependency:/nix/store/8v3606a08b1dwq778cmqax5dp7z01zs1-shapelib-1.6.3.drv",
+    "attr": "shapelib",
     "module": "nix_shapelib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shapelib"
@@ -157049,11 +157142,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shapely"
   },
+  "shaperglot": {
+    "attr": "shaperglot",
+    "module": "nix_shaperglot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shaperglot"
+  },
+  "shaperglot-cli": {
+    "attr": "shaperglot-cli",
+    "module": "nix_shaperglot_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shaperglot_cli"
+  },
+  "shaq": {
+    "attr": "shaq",
+    "module": "nix_shaq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shaq"
+  },
   "shards": {
-    "attr": "dependency:/nix/store/gqbv1hg8q78i2m87k2rvny7313gl7y75-shards-0.20.0.drv",
+    "attr": "shards",
     "module": "nix_shards",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shards"
+  },
+  "share-preview": {
+    "attr": "share-preview",
+    "module": "nix_share_preview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_share_preview"
   },
   "shared-mime-info": {
     "attr": "dependency:/nix/store/d9l9gil5pmvw0d394rm7nkkk114gimak-shared-mime-info-2.5.1.drv",

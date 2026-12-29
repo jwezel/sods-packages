@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_magic_enum = package(
   name='magic-enum',
@@ -16,6 +17,9 @@ nix_magic_enum = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Static reflection for enums (to string, from string, iteration) for modern C++',
   home_page='https://github.com/Neargye/magic_enum',

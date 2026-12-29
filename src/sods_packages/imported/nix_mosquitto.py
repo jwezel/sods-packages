@@ -16,6 +16,7 @@ from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_
 from sods_packages.imported.nix_cjson import nix_cjson
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_mosquitto = package(
   name='mosquitto',
@@ -42,6 +43,7 @@ nix_mosquitto = package(
     nix_cjson,
     nix_openssl,
     nix_docbook_xsl_nons,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Open source MQTT v3.1/3.1.1/5.0 broker',

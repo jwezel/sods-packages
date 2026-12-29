@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libjack2 import nix_libjack2
 from sods_packages.imported.nix_libpulseaudio import nix_libpulseaudio
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libsoundio = package(
   name='libsoundio',
@@ -23,6 +25,8 @@ nix_libsoundio = package(
     nix_libjack2,
     nix_libpulseaudio,
     nix_alsa_lib,
+    nix_libcap,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Cross platform audio input and output',

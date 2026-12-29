@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_nlohmann_json import nix_nlohmann_json
 from sods_packages.imported.nix_doctest import nix_doctest
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_toml11 = package(
   name='toml11',
@@ -21,6 +22,7 @@ nix_toml11 = package(
   inputs=(
     nix_nlohmann_json,
     nix_doctest,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='TOML for Modern C++',

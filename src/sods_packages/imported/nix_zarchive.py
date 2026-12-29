@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zstd
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_zarchive = package(
   name='zarchive',
@@ -19,6 +20,7 @@ nix_zarchive = package(
   build_system=cmake_build_system,
   inputs=(
     zstd,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='File archive format supporting random-access reads',
