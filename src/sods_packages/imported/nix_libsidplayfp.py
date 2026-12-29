@@ -11,6 +11,13 @@ from sods_packages.imported.nix_libusb import nix_libusb
 from sods_packages.imported.nix_graphviz import nix_graphviz
 from sods_packages.imported.nix_xa import nix_xa
 from sods_packages.imported.nix_libresidfp import nix_libresidfp
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_libsidplayfp = package(
   name='libsidplayfp',
@@ -35,6 +42,13 @@ nix_libsidplayfp = package(
     nix_graphviz,
     nix_xa,
     nix_libresidfp,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_autoconf,
+    nix_systemd_minimal_libs,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Library to play Commodore 64 music derived from libsidplay2',

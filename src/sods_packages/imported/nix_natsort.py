@@ -10,6 +10,17 @@ from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_fastnumbers import nix_fastnumbers
 from sods_packages.imported.nix_pyicu import nix_pyicu
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_natsort = package(
   name='natsort',
@@ -30,6 +41,17 @@ nix_natsort = package(
     nix_fastnumbers,
     nix_pyicu,
     nix_python3,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Natural sorting for Python',

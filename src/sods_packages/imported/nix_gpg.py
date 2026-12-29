@@ -10,6 +10,18 @@ from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_gpgme import nix_gpgme
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libassuan import nix_libassuan
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_pth import nix_pth
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_gpg = package(
   name='gpg',
@@ -29,6 +41,18 @@ nix_gpg = package(
     nix_gpgme,
     nix_libgpg_error,
     nix_python3,
+    nix_packaging,
+    nix_libtool,
+    nix_gnum4,
+    nix_libassuan,
+    nix_gettext,
+    nix_wheel,
+    nix_pth,
+    nix_installer,
+    nix_autoconf,
+    nix_automake,
+    nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Python bindings to the GPGME API of the GnuPG cryptography library',

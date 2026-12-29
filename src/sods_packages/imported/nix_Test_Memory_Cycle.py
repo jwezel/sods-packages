@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_PadWalker import nix_PadWalker
 from sods_packages.imported.nix_Devel_Cycle import nix_Devel_Cycle
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Test_Memory_Cycle = package(
   name='Test-Memory-Cycle',
@@ -23,6 +24,7 @@ nix_Test_Memory_Cycle = package(
     nix_perl,
     nix_PadWalker,
     nix_Devel_Cycle,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis="Verifies code hasn't left circular references",

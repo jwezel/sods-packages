@@ -9,6 +9,15 @@ from sods_packages.imported.nix_Sub_HandlesVia import nix_Sub_HandlesVia
 from sods_packages.imported.nix_Moo import nix_Moo
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Type_Tiny import nix_Type_Tiny
+from sods_packages.imported.nix_Role_Tiny import nix_Role_Tiny
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Sub_Quote import nix_Sub_Quote
+from sods_packages.imported.nix_Class_Method_Modifiers import nix_Class_Method_Modifiers
+from sods_packages.imported.nix_Role_Hooks import nix_Role_Hooks
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Exporter_Tiny import nix_Exporter_Tiny
 
 nix_MooX_late = package(
   name='MooX-late',
@@ -27,6 +36,15 @@ nix_MooX_late = package(
     nix_Moo,
     nix_Test_Requires,
     nix_Test_Fatal,
+    nix_libxcrypt,
+    nix_Type_Tiny,
+    nix_Role_Tiny,
+    nix_Try_Tiny,
+    nix_Sub_Quote,
+    nix_Class_Method_Modifiers,
+    nix_Role_Hooks,
+    nix_Module_Runtime,
+    nix_Exporter_Tiny,
   ),
   impure_host_toolchain=True,
   synopsis='Easily translate Moose code to Moo',

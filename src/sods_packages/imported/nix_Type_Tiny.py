@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Memory_Cycle import nix_Test_Memory_Cycle
 from sods_packages.imported.nix_Exporter_Tiny import nix_Exporter_Tiny
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_PadWalker import nix_PadWalker
+from sods_packages.imported.nix_Devel_Cycle import nix_Devel_Cycle
 
 nix_Type_Tiny = package(
   name='Type-Tiny',
@@ -23,6 +26,9 @@ nix_Type_Tiny = package(
     nix_perl,
     nix_Test_Memory_Cycle,
     nix_Exporter_Tiny,
+    nix_libxcrypt,
+    nix_PadWalker,
+    nix_Devel_Cycle,
   ),
   impure_host_toolchain=True,
   synopsis='Tiny, yet Moo(se)-compatible type constraint',

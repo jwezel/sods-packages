@@ -21,6 +21,32 @@ from sods_packages.imported.nix_gevent import nix_gevent
 from sods_packages.imported.nix_geventhttpclient import nix_geventhttpclient
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_invoke import nix_invoke
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_zope_event import nix_zope_event
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_bcrypt import nix_bcrypt
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pynacl import nix_pynacl
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_semantic_version import nix_semantic_version
+from sods_packages.imported.nix_zope_interface import nix_zope_interface
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_dulwich = package(
   name='dulwich',
@@ -52,6 +78,32 @@ nix_dulwich = package(
     nix_geventhttpclient,
     nix_python3,
     nix_cargo_1_99_1,
+    nix_packaging,
+    nix_toml,
+    nix_invoke,
+    nix_greenlet,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_zope_event,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_bcrypt,
+    nix_brotli,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_zipp,
+    nix_importlib_metadata,
+    nix_cffi,
+    nix_pynacl,
+    nix_cargo,
+    nix_pytest,
+    nix_semantic_version,
+    nix_zope_interface,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of the Git file formats and protocols',

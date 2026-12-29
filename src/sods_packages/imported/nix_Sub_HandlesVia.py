@@ -12,6 +12,8 @@ from sods_packages.imported.nix_Class_Method_Modifiers import nix_Class_Method_M
 from sods_packages.imported.nix_Role_Hooks import nix_Role_Hooks
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Exporter_Tiny import nix_Exporter_Tiny
 
 nix_Sub_HandlesVia = package(
   name='Sub-HandlesVia',
@@ -33,6 +35,8 @@ nix_Sub_HandlesVia = package(
     nix_Role_Hooks,
     nix_Test_Requires,
     nix_Test_Fatal,
+    nix_libxcrypt,
+    nix_Exporter_Tiny,
   ),
   impure_host_toolchain=True,
   synopsis='Alternative handles_via implementation',

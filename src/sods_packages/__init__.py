@@ -663,6 +663,7 @@ from sods_packages.imported.nix_Data_Float import nix_Data_Float
 from sods_packages.imported.nix_Data_Hexdumper import nix_Data_Hexdumper
 from sods_packages.imported.nix_Data_Integer import nix_Data_Integer
 from sods_packages.imported.nix_Data_OptList import nix_Data_OptList
+from sods_packages.imported.nix_Data_Perl import nix_Data_Perl
 from sods_packages.imported.nix_Data_Section import nix_Data_Section
 from sods_packages.imported.nix_Data_Structure_Util import nix_Data_Structure_Util
 from sods_packages.imported.nix_Data_UUID import nix_Data_UUID
@@ -990,6 +991,7 @@ from sods_packages.imported.nix_Glib_Object_Introspection import nix_Glib_Object
 from sods_packages.imported.nix_GlmSharp_netstandard import nix_GlmSharp_netstandard
 from sods_packages.imported.nix_Glob import nix_Glob
 from sods_packages.imported.nix_Glob_1_1_9 import nix_Glob_1_1_9
+from sods_packages.imported.nix_GnuPG_Interface import nix_GnuPG_Interface
 from sods_packages.imported.nix_Godot_SourceGenerators import nix_Godot_SourceGenerators
 from sods_packages.imported.nix_GodotSharp import nix_GodotSharp
 from sods_packages.imported.nix_GodotSharpEditor import nix_GodotSharpEditor
@@ -2560,6 +2562,7 @@ from sods_packages.imported.nix_MonoTorrent import nix_MonoTorrent
 from sods_packages.imported.nix_Monocypher import nix_Monocypher
 from sods_packages.imported.nix_Moo import nix_Moo
 from sods_packages.imported.nix_MooX import nix_MooX
+from sods_packages.imported.nix_MooX_HandlesVia import nix_MooX_HandlesVia
 from sods_packages.imported.nix_MooX_Types_MooseLike import nix_MooX_Types_MooseLike
 from sods_packages.imported.nix_MooX_Types_MooseLike_Numeric import nix_MooX_Types_MooseLike_Numeric
 from sods_packages.imported.nix_MooX_late import nix_MooX_late
@@ -4390,6 +4393,7 @@ from sods_packages.imported.nix_activemq import nix_activemq
 from sods_packages.imported.nix_activitywatch import nix_activitywatch
 from sods_packages.imported.nix_actkbd import nix_actkbd
 from sods_packages.imported.nix_actool import nix_actool
+from sods_packages.imported.nix_actool_2_2_4 import nix_actool_2_2_4
 from sods_packages.imported.nix_actor_framework import nix_actor_framework
 from sods_packages.imported.nix_actual_client import nix_actual_client
 from sods_packages.imported.nix_actual_server import nix_actual_server
@@ -11569,6 +11573,7 @@ from sods_packages.imported.nix_gatk import nix_gatk
 from sods_packages.imported.nix_gatling import nix_gatling
 from sods_packages.imported.nix_gato import nix_gato
 from sods_packages.imported.nix_gatsby_cli import nix_gatsby_cli
+from sods_packages.imported.nix_gatt import nix_gatt
 from sods_packages.imported.nix_gattlib import nix_gattlib
 from sods_packages.imported.nix_gatus import nix_gatus
 from sods_packages.imported.nix_gatus_cli import nix_gatus_cli
@@ -17927,6 +17932,7 @@ from sods_packages.imported.nix_man_pages import nix_man_pages
 from sods_packages.imported.nix_man_pages_posix import nix_man_pages_posix
 from sods_packages.imported.nix_managarr import nix_managarr
 from sods_packages.imported.nix_managed import nix_managed
+from sods_packages.imported.nix_managesieve import nix_managesieve
 from sods_packages.imported.nix_mandelbrot_cli import nix_mandelbrot_cli
 from sods_packages.imported.nix_mandelbulber import nix_mandelbulber
 from sods_packages.imported.nix_mandoc import nix_mandoc
@@ -25720,7 +25726,31 @@ from sods_packages.imported.nix_sideband import nix_sideband
 from sods_packages.imported.nix_sidekick import nix_sidekick
 from sods_packages.imported.nix_sidequest import nix_sidequest
 from sods_packages.imported.nix_sideswap import nix_sideswap
+from sods_packages.imported.nix_sidplayfp import nix_sidplayfp
+from sods_packages.imported.nix_siege import nix_siege
+from sods_packages.imported.nix_sienna import nix_sienna
+from sods_packages.imported.nix_siesta import nix_siesta
+from sods_packages.imported.nix_sieve_connect import nix_sieve_connect
+from sods_packages.imported.nix_sieve_editor_gui import nix_sieve_editor_gui
+from sods_packages.imported.nix_sif import nix_sif
+from sods_packages.imported.nix_sift import nix_sift
+from sods_packages.imported.nix_sig import nix_sig
+from sods_packages.imported.nix_sigal import nix_sigal
+from sods_packages.imported.nix_sigdigger import nix_sigdigger
+from sods_packages.imported.nix_sigi import nix_sigi
+from sods_packages.imported.nix_sigil import nix_sigil
+from sods_packages.imported.nix_siglo import nix_siglo
+from sods_packages.imported.nix_sigma_cli import nix_sigma_cli
 from sods_packages.imported.nix_signal import nix_signal
+from sods_packages.imported.nix_signal_backup_deduplicator import nix_signal_backup_deduplicator
+from sods_packages.imported.nix_signal_cli import nix_signal_cli
+from sods_packages.imported.nix_signal_desktop import nix_signal_desktop
+from sods_packages.imported.nix_signal_export import nix_signal_export
+from sods_packages.imported.nix_signalbackup_tools import nix_signalbackup_tools
+from sods_packages.imported.nix_signaturepdf import nix_signaturepdf
+from sods_packages.imported.nix_signify import nix_signify
+from sods_packages.imported.nix_signing_party import nix_signing_party
+from sods_packages.imported.nix_sigutils import nix_sigutils
 from sods_packages.imported.nix_silently import nix_silently
 from sods_packages.imported.nix_simde import nix_simde
 from sods_packages.imported.nix_simdjson import nix_simdjson
@@ -25982,6 +26012,7 @@ from sods_packages.imported.nix_streamvbyte import nix_streamvbyte
 from sods_packages.imported.nix_strict import nix_strict
 from sods_packages.imported.nix_strict_list import nix_strict_list
 from sods_packages.imported.nix_strict_rfc3339 import nix_strict_rfc3339
+from sods_packages.imported.nix_strictures import nix_strictures
 from sods_packages.imported.nix_strictyaml import nix_strictyaml
 from sods_packages.imported.nix_string_conv import nix_string_conv
 from sods_packages.imported.nix_string_conversions import nix_string_conversions
@@ -26016,6 +26047,8 @@ from sods_packages.imported.nix_sure import nix_sure
 from sods_packages.imported.nix_surfboard_exporter import nix_surfboard_exporter
 from sods_packages.imported.nix_surgescript import nix_surgescript
 from sods_packages.imported.nix_survival import nix_survival
+from sods_packages.imported.nix_suscan import nix_suscan
+from sods_packages.imported.nix_suwidgets import nix_suwidgets
 from sods_packages.imported.nix_sv_lang import nix_sv_lang
 from sods_packages.imported.nix_svgwrite import nix_svgwrite
 from sods_packages.imported.nix_svrcore import nix_svrcore
@@ -27681,6 +27714,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Data-Hexdumper', nix_Data_Hexdumper),
   ('Data-Integer', nix_Data_Integer),
   ('Data-OptList', nix_Data_OptList),
+  ('Data-Perl', nix_Data_Perl),
   ('Data-Section', nix_Data_Section),
   ('Data-Structure-Util', nix_Data_Structure_Util),
   ('Data-UUID', nix_Data_UUID),
@@ -28008,6 +28042,7 @@ PACKAGES: Map[str, Package] = Map([
   ('GlmSharp-netstandard', nix_GlmSharp_netstandard),
   ('Glob', nix_Glob),
   ('Glob-1.1.9', nix_Glob_1_1_9),
+  ('GnuPG-Interface', nix_GnuPG_Interface),
   ('Godot.SourceGenerators', nix_Godot_SourceGenerators),
   ('GodotSharp', nix_GodotSharp),
   ('GodotSharpEditor', nix_GodotSharpEditor),
@@ -29578,6 +29613,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Monocypher', nix_Monocypher),
   ('Moo', nix_Moo),
   ('MooX', nix_MooX),
+  ('MooX-HandlesVia', nix_MooX_HandlesVia),
   ('MooX-Types-MooseLike', nix_MooX_Types_MooseLike),
   ('MooX-Types-MooseLike-Numeric', nix_MooX_Types_MooseLike_Numeric),
   ('MooX-late', nix_MooX_late),
@@ -31408,6 +31444,7 @@ PACKAGES: Map[str, Package] = Map([
   ('activitywatch', nix_activitywatch),
   ('actkbd', nix_actkbd),
   ('actool', nix_actool),
+  ('actool-2.2.4', nix_actool_2_2_4),
   ('actor-framework', nix_actor_framework),
   ('actual-client', nix_actual_client),
   ('actual-server', nix_actual_server),
@@ -38587,6 +38624,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gatling', nix_gatling),
   ('gato', nix_gato),
   ('gatsby-cli', nix_gatsby_cli),
+  ('gatt', nix_gatt),
   ('gattlib', nix_gattlib),
   ('gatus', nix_gatus),
   ('gatus-cli', nix_gatus_cli),
@@ -44945,6 +44983,7 @@ PACKAGES: Map[str, Package] = Map([
   ('man-pages-posix', nix_man_pages_posix),
   ('managarr', nix_managarr),
   ('managed', nix_managed),
+  ('managesieve', nix_managesieve),
   ('mandelbrot-cli', nix_mandelbrot_cli),
   ('mandelbulber', nix_mandelbulber),
   ('mandoc', nix_mandoc),
@@ -52738,7 +52777,31 @@ PACKAGES: Map[str, Package] = Map([
   ('sidekick', nix_sidekick),
   ('sidequest', nix_sidequest),
   ('sideswap', nix_sideswap),
+  ('sidplayfp', nix_sidplayfp),
+  ('siege', nix_siege),
+  ('sienna', nix_sienna),
+  ('siesta', nix_siesta),
+  ('sieve-connect', nix_sieve_connect),
+  ('sieve-editor-gui', nix_sieve_editor_gui),
+  ('sif', nix_sif),
+  ('sift', nix_sift),
+  ('sig', nix_sig),
+  ('sigal', nix_sigal),
+  ('sigdigger', nix_sigdigger),
+  ('sigi', nix_sigi),
+  ('sigil', nix_sigil),
+  ('siglo', nix_siglo),
+  ('sigma-cli', nix_sigma_cli),
   ('signal', nix_signal),
+  ('signal-backup-deduplicator', nix_signal_backup_deduplicator),
+  ('signal-cli', nix_signal_cli),
+  ('signal-desktop', nix_signal_desktop),
+  ('signal-export', nix_signal_export),
+  ('signalbackup-tools', nix_signalbackup_tools),
+  ('signaturepdf', nix_signaturepdf),
+  ('signify', nix_signify),
+  ('signing-party', nix_signing_party),
+  ('sigutils', nix_sigutils),
   ('silently', nix_silently),
   ('simde', nix_simde),
   ('simdjson', nix_simdjson),
@@ -53000,6 +53063,7 @@ PACKAGES: Map[str, Package] = Map([
   ('strict', nix_strict),
   ('strict-list', nix_strict_list),
   ('strict-rfc3339', nix_strict_rfc3339),
+  ('strictures', nix_strictures),
   ('strictyaml', nix_strictyaml),
   ('string-conv', nix_string_conv),
   ('string-conversions', nix_string_conversions),
@@ -53034,6 +53098,8 @@ PACKAGES: Map[str, Package] = Map([
   ('surfboard_exporter', nix_surfboard_exporter),
   ('surgescript', nix_surgescript),
   ('survival', nix_survival),
+  ('suscan', nix_suscan),
+  ('suwidgets', nix_suwidgets),
   ('sv-lang', nix_sv_lang),
   ('svgwrite', nix_svgwrite),
   ('svrcore', nix_svrcore),
