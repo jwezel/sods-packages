@@ -1,9 +1,9 @@
 {
-  "attempts": 1,
+  "attempts": 2,
   "attr": "quake3demo",
   "error": "quake3-demo-ioquake3-0-unstable-2026-11-04: missing source metadata",
-  "last_triage_at": "2026-12-29T03:57:20Z",
-  "last_triage_error": "Fixed dependency packages in sods-packages: nix_quake3_demodata.py and nix_quake3_pointrelease.py now use custom build phases matching Nixpkgs buildCommand (both build successfully), nix_CUnit.py runs autoreconf during bootstrap (builds), nix_keyutils.py install phase passes Nixpkgs installFlags for the lib/dev/man outputs (builds), and nix_libuv.py skips the network-dependent check suite (builds). Remaining work: ioquake3 build currently fails in its dependency chain at glibc-locales-2.44 (status 127); fix that dependency, finish building ioquake3, then add the manual source-less wrapper package nix_quake3demo.py (package name quake3-demo-ioquake3-0-unstable-2026-11-04, version 1.11-6) with inputs (nix_ioquake3, nix_quake3_demodata, nix_quake3_pointrelease), creating wrapper scripts for quake3-demo/quake3-demo-server with fs_basepath over a merged env, add its manifest and registry entries, build it, run the offline test suite, and remove the queue entry.",
+  "last_triage_at": "2026-12-29T20:05:08Z",
+  "last_triage_error": "Reviewed and kept restored sods-packages fixes (nix_quake3_demodata.py, nix_quake3_pointrelease.py custom trivial build phases, nix_CUnit.py autoreconf bootstrap, nix_keyutils.py install flags for lib/dev/man, nix_libuv.py skipping checks). Main sods repo already contains the buildsystems fix that keeps C-library inputs off LD_LIBRARY_PATH (commit 6798070) for glibc-locales. Added manual wrapper package src/sods_packages/imported/nix_quake3demo.py (package name quake3-demo-ioquake3-0-unstable-2026-11-04, version 1.11-6) with merged env and quake3-demo/quake3-demo-server wrappers, plus manifest entry and registry entries. Remaining work: sods build of quake3-demo-ioquake3-0-unstable-2026-11-04 currently fails during source fetching with `source: git fetch failed: error: pathspec 'refs/tags/v1.23.2' did not match any file(s) known to git` (nix_ucx.py uses method=git-fetch commit='refs/tags/v1.23.2' in the closure); fix that source fetch, then rebuild glibc-locales/glibc and the full ioquake3->quake3-demo chain, verify the package builds, run the offline pytest suite to completion (it was still running at ~32% when the session budget expired), and remove imports/queue/nix/quake3demo.json.",
   "metadata": {
     "attr": "quake3-demo-ioquake3-0-unstable-2026-11-04",
     "availableOnHost": true,
