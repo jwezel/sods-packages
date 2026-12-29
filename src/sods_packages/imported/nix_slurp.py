@@ -28,6 +28,8 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_slurp = package(
   name='slurp',
@@ -65,6 +67,8 @@ nix_slurp = package(
     nix_wayland_protocols,
     nix_libpng_apng,
     nix_libffi,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Select a region in a Wayland compositor',

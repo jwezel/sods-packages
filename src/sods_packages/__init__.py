@@ -3841,6 +3841,7 @@ from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerGen_9_0_6 import n
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerUI import nix_Swashbuckle_AspNetCore_SwaggerUI
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerUI_10_3_1 import nix_Swashbuckle_AspNetCore_SwaggerUI_10_3_1
 from sods_packages.imported.nix_Swashbuckle_AspNetCore_SwaggerUI_6_9_0 import nix_Swashbuckle_AspNetCore_SwaggerUI_6_9_0
+from sods_packages.imported.nix_SwayNotificationCenter import nix_SwayNotificationCenter
 from sods_packages.imported.nix_Symbolism import nix_Symbolism
 from sods_packages.imported.nix_Syntax_Keyword_Try import nix_Syntax_Keyword_Try
 from sods_packages.imported.nix_Sys_CPU import nix_Sys_CPU
@@ -27628,6 +27629,30 @@ from sods_packages.imported.nix_sway_overfocus import nix_sway_overfocus
 from sods_packages.imported.nix_sway_scratch import nix_sway_scratch
 from sods_packages.imported.nix_sway_unwrapped import nix_sway_unwrapped
 from sods_packages.imported.nix_swaybg import nix_swaybg
+from sods_packages.imported.nix_swaycons import nix_swaycons
+from sods_packages.imported.nix_swaycwd import nix_swaycwd
+from sods_packages.imported.nix_swayest_workstyle import nix_swayest_workstyle
+from sods_packages.imported.nix_swayfx import nix_swayfx
+from sods_packages.imported.nix_swayfx_unwrapped import nix_swayfx_unwrapped
+from sods_packages.imported.nix_swayidle import nix_swayidle
+from sods_packages.imported.nix_swayimg import nix_swayimg
+from sods_packages.imported.nix_swaykbdd import nix_swaykbdd
+from sods_packages.imported.nix_swaylock import nix_swaylock
+from sods_packages.imported.nix_swaylock_effects import nix_swaylock_effects
+from sods_packages.imported.nix_swaylock_fancy import nix_swaylock_fancy
+from sods_packages.imported.nix_swaylock_plugin import nix_swaylock_plugin
+from sods_packages.imported.nix_swaymux import nix_swaymux
+from sods_packages.imported.nix_swaynag_battery import nix_swaynag_battery
+from sods_packages.imported.nix_swayosd import nix_swayosd
+from sods_packages.imported.nix_swayr import nix_swayr
+from sods_packages.imported.nix_swayrbar import nix_swayrbar
+from sods_packages.imported.nix_swaysettings import nix_swaysettings
+from sods_packages.imported.nix_swaysome import nix_swaysome
+from sods_packages.imported.nix_swaytools import nix_swaytools
+from sods_packages.imported.nix_swaytreesave import nix_swaytreesave
+from sods_packages.imported.nix_swayws import nix_swayws
+from sods_packages.imported.nix_swaywsr import nix_swaywsr
+from sods_packages.imported.nix_swc import nix_swc
 from sods_packages.imported.nix_swh_plugins import nix_swh_plugins
 from sods_packages.imported.nix_swhid_core import nix_swhid_core
 from sods_packages.imported.nix_swi_prolog import nix_swi_prolog
@@ -32506,6 +32531,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Swashbuckle.AspNetCore.SwaggerUI', nix_Swashbuckle_AspNetCore_SwaggerUI),
   ('Swashbuckle.AspNetCore.SwaggerUI-10.3.1', nix_Swashbuckle_AspNetCore_SwaggerUI_10_3_1),
   ('Swashbuckle.AspNetCore.SwaggerUI-6.9.0', nix_Swashbuckle_AspNetCore_SwaggerUI_6_9_0),
+  ('SwayNotificationCenter', nix_SwayNotificationCenter),
   ('Symbolism', nix_Symbolism),
   ('Syntax-Keyword-Try', nix_Syntax_Keyword_Try),
   ('Sys-CPU', nix_Sys_CPU),
@@ -56293,6 +56319,30 @@ PACKAGES: Map[str, Package] = Map([
   ('sway-scratch', nix_sway_scratch),
   ('sway-unwrapped', nix_sway_unwrapped),
   ('swaybg', nix_swaybg),
+  ('swaycons', nix_swaycons),
+  ('swaycwd', nix_swaycwd),
+  ('swayest-workstyle', nix_swayest_workstyle),
+  ('swayfx', nix_swayfx),
+  ('swayfx-unwrapped', nix_swayfx_unwrapped),
+  ('swayidle', nix_swayidle),
+  ('swayimg', nix_swayimg),
+  ('swaykbdd', nix_swaykbdd),
+  ('swaylock', nix_swaylock),
+  ('swaylock-effects', nix_swaylock_effects),
+  ('swaylock-fancy', nix_swaylock_fancy),
+  ('swaylock-plugin', nix_swaylock_plugin),
+  ('swaymux', nix_swaymux),
+  ('swaynag-battery', nix_swaynag_battery),
+  ('swayosd', nix_swayosd),
+  ('swayr', nix_swayr),
+  ('swayrbar', nix_swayrbar),
+  ('swaysettings', nix_swaysettings),
+  ('swaysome', nix_swaysome),
+  ('swaytools', nix_swaytools),
+  ('swaytreesave', nix_swaytreesave),
+  ('swayws', nix_swayws),
+  ('swaywsr', nix_swaywsr),
+  ('swc', nix_swc),
   ('swh-plugins', nix_swh_plugins),
   ('swhid_core', nix_swhid_core),
   ('swi-prolog', nix_swi_prolog),

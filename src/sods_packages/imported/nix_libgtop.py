@@ -9,6 +9,9 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_gtk_doc import nix_gtk_doc
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libgtop = package(
   name='libgtop',
@@ -27,6 +30,9 @@ nix_libgtop = package(
     nix_gettext,
     nix_glib,
     nix_gtk_doc,
+    nix_libxcrypt,
+    nix_python3,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Library that reads information about processes and the running system',

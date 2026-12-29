@@ -23076,6 +23076,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Swashbuckle_AspNetCore_SwaggerUI_6_9_0"
   },
+  "SwayNotificationCenter": {
+    "attr": "swaynotificationcenter",
+    "module": "nix_SwayNotificationCenter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_SwayNotificationCenter"
+  },
   "Symbolism": {
     "attr": "dependency:/nix/store/qcvhqynilr3zd54gizw7b8pv3zsf5zsj-Symbolism-1.0.4.drv",
     "module": "nix_Symbolism",
@@ -169559,6 +169565,150 @@
     "module": "nix_swaybg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_swaybg"
+  },
+  "swaycons": {
+    "attr": "swaycons",
+    "module": "nix_swaycons",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaycons"
+  },
+  "swaycwd": {
+    "attr": "swaycwd",
+    "module": "nix_swaycwd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaycwd"
+  },
+  "swayest-workstyle": {
+    "attr": "swayest-workstyle",
+    "module": "nix_swayest_workstyle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swayest_workstyle"
+  },
+  "swayfx": {
+    "attr": "swayfx",
+    "module": "nix_swayfx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swayfx"
+  },
+  "swayfx-unwrapped": {
+    "attr": "swayfx-unwrapped",
+    "module": "nix_swayfx_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swayfx_unwrapped"
+  },
+  "swayidle": {
+    "attr": "swayidle",
+    "module": "nix_swayidle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swayidle"
+  },
+  "swayimg": {
+    "attr": "swayimg",
+    "module": "nix_swayimg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swayimg"
+  },
+  "swaykbdd": {
+    "attr": "swaykbdd",
+    "module": "nix_swaykbdd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaykbdd"
+  },
+  "swaylock": {
+    "attr": "swaylock",
+    "module": "nix_swaylock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaylock"
+  },
+  "swaylock-effects": {
+    "attr": "swaylock-effects",
+    "module": "nix_swaylock_effects",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaylock_effects"
+  },
+  "swaylock-fancy": {
+    "attr": "swaylock-fancy",
+    "module": "nix_swaylock_fancy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaylock_fancy"
+  },
+  "swaylock-plugin": {
+    "attr": "swaylock-plugin",
+    "module": "nix_swaylock_plugin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaylock_plugin"
+  },
+  "swaymux": {
+    "attr": "swaymux",
+    "module": "nix_swaymux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaymux"
+  },
+  "swaynag-battery": {
+    "attr": "swaynag-battery",
+    "module": "nix_swaynag_battery",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaynag_battery"
+  },
+  "swayosd": {
+    "attr": "swayosd",
+    "module": "nix_swayosd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swayosd"
+  },
+  "swayr": {
+    "attr": "swayr",
+    "module": "nix_swayr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swayr"
+  },
+  "swayrbar": {
+    "attr": "swayrbar",
+    "module": "nix_swayrbar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swayrbar"
+  },
+  "swaysettings": {
+    "attr": "swaysettings",
+    "module": "nix_swaysettings",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaysettings"
+  },
+  "swaysome": {
+    "attr": "swaysome",
+    "module": "nix_swaysome",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaysome"
+  },
+  "swaytools": {
+    "attr": "swaytools",
+    "module": "nix_swaytools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaytools"
+  },
+  "swaytreesave": {
+    "attr": "swaytreesave",
+    "module": "nix_swaytreesave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaytreesave"
+  },
+  "swayws": {
+    "attr": "swayws",
+    "module": "nix_swayws",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swayws"
+  },
+  "swaywsr": {
+    "attr": "swaywsr",
+    "module": "nix_swaywsr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaywsr"
+  },
+  "swc": {
+    "attr": "swc",
+    "module": "nix_swc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swc"
   },
   "swh-plugins": {
     "aliases": [
