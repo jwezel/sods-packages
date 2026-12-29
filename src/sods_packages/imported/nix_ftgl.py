@@ -9,6 +9,13 @@ from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_glu import nix_glu
 from sods_packages.imported.nix_freeglut import nix_freeglut
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_ftgl = package(
   name='ftgl',
@@ -28,6 +35,13 @@ nix_ftgl = package(
     nix_libglvnd,
     nix_glu,
     nix_freeglut,
+    nix_libtool,
+    nix_gnum4,
+    nix_brotli,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Font rendering library for OpenGL applications',

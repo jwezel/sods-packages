@@ -11007,6 +11007,7 @@ from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
 from sods_packages.imported.nix_flutter_secure_storage_linux import nix_flutter_secure_storage_linux
 from sods_packages.imported.nix_flutter_secure_storage_linux_1_2_1 import nix_flutter_secure_storage_linux_1_2_1
 from sods_packages.imported.nix_flutter_secure_storage_linux_3_0_1 import nix_flutter_secure_storage_linux_3_0_1
+from sods_packages.imported.nix_flutter_secure_storage_linux_3_0_2 import nix_flutter_secure_storage_linux_3_0_2
 from sods_packages.imported.nix_flutter_secure_storage_linux_3_0_3 import nix_flutter_secure_storage_linux_3_0_3
 from sods_packages.imported.nix_flutter_wrapped import nix_flutter_wrapped
 from sods_packages.imported.nix_flutter_discord_rpc_fork import nix_flutter_discord_rpc_fork
@@ -25469,6 +25470,7 @@ from sods_packages.imported.nix_serious_proton import nix_serious_proton
 from sods_packages.imported.nix_serious_sam_classic import nix_serious_sam_classic
 from sods_packages.imported.nix_serious_sam_classic_vulkan import nix_serious_sam_classic_vulkan
 from sods_packages.imported.nix_serpent import nix_serpent
+from sods_packages.imported.nix_serpl import nix_serpl
 from sods_packages.imported.nix_servant import nix_servant
 from sods_packages.imported.nix_servant_auth import nix_servant_auth
 from sods_packages.imported.nix_servant_auth_client import nix_servant_auth_client
@@ -25482,11 +25484,32 @@ from sods_packages.imported.nix_servant_openapi3 import nix_servant_openapi3
 from sods_packages.imported.nix_servant_server import nix_servant_server
 from sods_packages.imported.nix_servant_swagger import nix_servant_swagger
 from sods_packages.imported.nix_servant_swagger_ui_core import nix_servant_swagger_ui_core
+from sods_packages.imported.nix_serve import nix_serve
+from sods_packages.imported.nix_serve_d import nix_serve_d
+from sods_packages.imported.nix_server_box import nix_server_box
+from sods_packages.imported.nix_serverpod_cli import nix_serverpod_cli
+from sods_packages.imported.nix_serverspec import nix_serverspec
 from sods_packages.imported.nix_service_identity import nix_service_identity
+from sods_packages.imported.nix_serviio import nix_serviio
+from sods_packages.imported.nix_servo import nix_servo
+from sods_packages.imported.nix_sesh import nix_sesh
+from sods_packages.imported.nix_seshat import nix_seshat
+from sods_packages.imported.nix_session_desktop import nix_session_desktop
+from sods_packages.imported.nix_sessiond import nix_sessiond
+from sods_packages.imported.nix_sessiond_backlight import nix_sessiond_backlight
+from sods_packages.imported.nix_sessiond_hooks import nix_sessiond_hooks
+from sods_packages.imported.nix_sessiond_power import nix_sessiond_power
+from sods_packages.imported.nix_sessiond_uaccess import nix_sessiond_uaccess
+from sods_packages.imported.nix_sessionprobe import nix_sessionprobe
 from sods_packages.imported.nix_sessreg import nix_sessreg
+from sods_packages.imported.nix_setbfree import nix_setbfree
+from sods_packages.imported.nix_setconf import nix_setconf
 from sods_packages.imported.nix_setenv import nix_setenv
 from sods_packages.imported.nix_setlocale import nix_setlocale
+from sods_packages.imported.nix_setools import nix_setools
 from sods_packages.imported.nix_setproctitle import nix_setproctitle
+from sods_packages.imported.nix_setroot import nix_setroot
+from sods_packages.imported.nix_setserial import nix_setserial
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_setuptools_80_10_2 import nix_setuptools_80_10_2
 from sods_packages.imported.nix_setuptools_generate import nix_setuptools_generate
@@ -25909,6 +25932,7 @@ from sods_packages.imported.nix_tailwindcss_4 import nix_tailwindcss_4
 from sods_packages.imported.nix_taktuk import nix_taktuk
 from sods_packages.imported.nix_talloc import nix_talloc
 from sods_packages.imported.nix_talos import nix_talos
+from sods_packages.imported.nix_taplo import nix_taplo
 from sods_packages.imported.nix_tar_unix import nix_tar_unix
 from sods_packages.imported.nix_taskflow import nix_taskflow
 from sods_packages.imported.nix_tasty import nix_tasty
@@ -26169,6 +26193,7 @@ from sods_packages.imported.nix_truststore import nix_truststore
 from sods_packages.imported.nix_tsdl_image import nix_tsdl_image
 from sods_packages.imported.nix_tsdl_ttf import nix_tsdl_ttf
 from sods_packages.imported.nix_tsx import nix_tsx
+from sods_packages.imported.nix_ttf_bitstream_vera import nix_ttf_bitstream_vera
 from sods_packages.imported.nix_ttfautohint import nix_ttfautohint
 from sods_packages.imported.nix_ttfautohint_py import nix_ttfautohint_py
 from sods_packages.imported.nix_ttp import nix_ttp
@@ -37844,6 +37869,7 @@ PACKAGES: Map[str, Package] = Map([
   ('flutter-secure-storage-linux', nix_flutter_secure_storage_linux),
   ('flutter-secure-storage-linux-1.2.1', nix_flutter_secure_storage_linux_1_2_1),
   ('flutter-secure-storage-linux-3.0.1', nix_flutter_secure_storage_linux_3_0_1),
+  ('flutter-secure-storage-linux-3.0.2', nix_flutter_secure_storage_linux_3_0_2),
   ('flutter-secure-storage-linux-3.0.3', nix_flutter_secure_storage_linux_3_0_3),
   ('flutter-wrapped', nix_flutter_wrapped),
   ('flutter_discord_rpc_fork', nix_flutter_discord_rpc_fork),
@@ -52306,6 +52332,7 @@ PACKAGES: Map[str, Package] = Map([
   ('serious-sam-classic', nix_serious_sam_classic),
   ('serious-sam-classic-vulkan', nix_serious_sam_classic_vulkan),
   ('serpent', nix_serpent),
+  ('serpl', nix_serpl),
   ('servant', nix_servant),
   ('servant-auth', nix_servant_auth),
   ('servant-auth-client', nix_servant_auth_client),
@@ -52319,11 +52346,32 @@ PACKAGES: Map[str, Package] = Map([
   ('servant-server', nix_servant_server),
   ('servant-swagger', nix_servant_swagger),
   ('servant-swagger-ui-core', nix_servant_swagger_ui_core),
+  ('serve', nix_serve),
+  ('serve-d', nix_serve_d),
+  ('server-box', nix_server_box),
+  ('serverpod_cli', nix_serverpod_cli),
+  ('serverspec', nix_serverspec),
   ('service-identity', nix_service_identity),
+  ('serviio', nix_serviio),
+  ('servo', nix_servo),
+  ('sesh', nix_sesh),
+  ('seshat', nix_seshat),
+  ('session-desktop', nix_session_desktop),
+  ('sessiond', nix_sessiond),
+  ('sessiond-backlight', nix_sessiond_backlight),
+  ('sessiond-hooks', nix_sessiond_hooks),
+  ('sessiond-power', nix_sessiond_power),
+  ('sessiond-uaccess', nix_sessiond_uaccess),
+  ('sessionprobe', nix_sessionprobe),
   ('sessreg', nix_sessreg),
+  ('setbfree', nix_setbfree),
+  ('setconf', nix_setconf),
   ('setenv', nix_setenv),
   ('setlocale', nix_setlocale),
+  ('setools', nix_setools),
   ('setproctitle', nix_setproctitle),
+  ('setroot', nix_setroot),
+  ('setserial', nix_setserial),
   ('setuptools', nix_setuptools),
   ('setuptools-80.10.2', nix_setuptools_80_10_2),
   ('setuptools-generate', nix_setuptools_generate),
@@ -52746,6 +52794,7 @@ PACKAGES: Map[str, Package] = Map([
   ('taktuk', nix_taktuk),
   ('talloc', nix_talloc),
   ('talos', nix_talos),
+  ('taplo', nix_taplo),
   ('tar-unix', nix_tar_unix),
   ('taskflow', nix_taskflow),
   ('tasty', nix_tasty),
@@ -53006,6 +53055,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tsdl-image', nix_tsdl_image),
   ('tsdl-ttf', nix_tsdl_ttf),
   ('tsx', nix_tsx),
+  ('ttf-bitstream-vera', nix_ttf_bitstream_vera),
   ('ttfautohint', nix_ttfautohint),
   ('ttfautohint-py', nix_ttfautohint_py),
   ('ttp', nix_ttp),
