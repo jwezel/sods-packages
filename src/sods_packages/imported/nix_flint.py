@@ -12,6 +12,7 @@ from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_openblas import nix_openblas
 from sods_packages.imported.nix_ntl import nix_ntl
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_flint = package(
   name='flint',
@@ -31,6 +32,7 @@ nix_flint = package(
     nix_automake,
     nix_openblas,
     nix_ntl,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Fast Library for Number Theory',

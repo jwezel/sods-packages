@@ -11,6 +11,7 @@ from sods_packages.imported.nix_libunistring import nix_libunistring
 from sods.pkgs import ncurses
 from sods_packages.imported.nix_libdeflate import nix_libdeflate
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_notcurses = package(
   name='notcurses',
@@ -32,6 +33,7 @@ nix_notcurses = package(
     ncurses,
     nix_libdeflate,
     nix_ffmpeg,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Blingful TUIs and character graphics',

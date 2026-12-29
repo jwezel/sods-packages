@@ -132314,6 +132314,18 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pdfid"
   },
+  "pdfium_dart": {
+    "attr": "dependency:/nix/store/9fhz00zn0njqami0wg65pj2xg8maapjn-pdfium_dart-0.2.5.drv",
+    "module": "nix_pdfium_dart",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfium_dart"
+  },
+  "pdfium_flutter": {
+    "attr": "dependency:/nix/store/hwi7lsfgs16fpc7pbvh03d52184a9j3d-pdfium_flutter-0.2.2.drv",
+    "module": "nix_pdfium_flutter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfium_flutter"
+  },
   "pdfjs": {
     "attr": "pdfjs",
     "module": "nix_pdfjs",
@@ -132361,6 +132373,12 @@
     "module": "nix_pdfrw",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_pdfrw"
+  },
+  "pdfrx": {
+    "attr": "dependency:/nix/store/pgla2iz7yf608mmjaq3h0nb3kx7kqlfn-pdfrx-2.4.4.drv",
+    "module": "nix_pdfrx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_pdfrx"
   },
   "pdfsam-basic": {
     "attr": "pdfsam-basic",
@@ -138412,6 +138430,12 @@
     "module": "nix_principia",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_principia"
+  },
+  "printing": {
+    "attr": "dependency:/nix/store/hwd60gkgx2n14zfxi8dfvxna99a04dix-printing-5.14.3.drv",
+    "module": "nix_printing",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_printing"
   },
   "printrun": {
     "attr": "printrun",
@@ -152394,11 +152418,155 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_s3fs_fuse"
   },
+  "s3proxy": {
+    "attr": "s3proxy",
+    "module": "nix_s3proxy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s3proxy"
+  },
+  "s3ql": {
+    "attr": "s3ql",
+    "module": "nix_s3ql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s3ql"
+  },
+  "s3rs": {
+    "attr": "s3rs",
+    "module": "nix_s3rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s3rs"
+  },
+  "s3scanner": {
+    "attr": "s3scanner",
+    "module": "nix_s3scanner",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s3scanner"
+  },
   "s3transfer": {
     "attr": "dependency:/nix/store/vxaq7lj679xlzlkh2xrvs0rxridqq250-python3.14-s3transfer-0.19.2.drv",
     "module": "nix_s3transfer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_s3transfer"
+  },
+  "s4cmd": {
+    "attr": "s4cmd",
+    "module": "nix_s4cmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s4cmd"
+  },
+  "s5": {
+    "attr": "s5",
+    "module": "nix_s5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s5"
+  },
+  "s5cmd": {
+    "attr": "s5cmd",
+    "module": "nix_s5cmd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s5cmd"
+  },
+  "s6": {
+    "attr": "s6",
+    "module": "nix_s6",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s6"
+  },
+  "s6-dns": {
+    "attr": "s6-dns",
+    "module": "nix_s6_dns",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s6_dns"
+  },
+  "s6-linux-init": {
+    "attr": "s6-linux-init",
+    "module": "nix_s6_linux_init",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s6_linux_init"
+  },
+  "s6-linux-utils": {
+    "attr": "s6-linux-utils",
+    "module": "nix_s6_linux_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s6_linux_utils"
+  },
+  "s6-man-pages": {
+    "attr": "s6-man-pages",
+    "module": "nix_s6_man_pages",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s6_man_pages"
+  },
+  "s6-networking": {
+    "attr": "s6-networking",
+    "module": "nix_s6_networking",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s6_networking"
+  },
+  "s6-networking-man-pages": {
+    "attr": "s6-networking-man-pages",
+    "module": "nix_s6_networking_man_pages",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s6_networking_man_pages"
+  },
+  "s6-portable-utils": {
+    "attr": "s6-portable-utils",
+    "module": "nix_s6_portable_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s6_portable_utils"
+  },
+  "s6-portable-utils-man-pages": {
+    "attr": "s6-portable-utils-man-pages",
+    "module": "nix_s6_portable_utils_man_pages",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s6_portable_utils_man_pages"
+  },
+  "s6-rc": {
+    "attr": "s6-rc",
+    "module": "nix_s6_rc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s6_rc"
+  },
+  "s6-rc-man-pages": {
+    "attr": "s6-rc-man-pages",
+    "module": "nix_s6_rc_man_pages",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s6_rc_man_pages"
+  },
+  "s7": {
+    "attr": "s7",
+    "module": "nix_s7",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s7"
+  },
+  "s9fes": {
+    "attr": "s9fes",
+    "module": "nix_s9fes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_s9fes"
+  },
+  "saber": {
+    "attr": "saber",
+    "module": "nix_saber",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_saber"
+  },
+  "sabiql": {
+    "attr": "sabiql",
+    "module": "nix_sabiql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sabiql"
+  },
+  "sable-unwrapped": {
+    "attr": "sable-unwrapped",
+    "module": "nix_sable_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sable_unwrapped"
+  },
+  "sabnzbd": {
+    "attr": "sabnzbd",
+    "module": "nix_sabnzbd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sabnzbd"
   },
   "sabnzbd_exporter": {
     "attr": "prometheus-sabnzbd-exporter",
@@ -153050,6 +153218,12 @@
     "module": "nix_sentry_flutter",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sentry_flutter"
+  },
+  "sentry_flutter-9.22.0": {
+    "attr": "dependency:/nix/store/94g2kb95vsl53ds9mdbhpan14wci6gpd-sentry_flutter-9.22.0.drv",
+    "module": "nix_sentry_flutter_9_22_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sentry_flutter_9_22_0"
   },
   "sepaxml": {
     "attr": "dependency:/nix/store/1gw516ccz008vcndhax7hfld51cv3j2h-python3.14-sepaxml-2.7.0.drv",

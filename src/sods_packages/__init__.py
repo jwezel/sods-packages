@@ -21544,6 +21544,8 @@ from sods_packages.imported.nix_pdfding import nix_pdfding
 from sods_packages.imported.nix_pdfgrep import nix_pdfgrep
 from sods_packages.imported.nix_pdfhummus import nix_pdfhummus
 from sods_packages.imported.nix_pdfid import nix_pdfid
+from sods_packages.imported.nix_pdfium_dart import nix_pdfium_dart
+from sods_packages.imported.nix_pdfium_flutter import nix_pdfium_flutter
 from sods_packages.imported.nix_pdfjs import nix_pdfjs
 from sods_packages.imported.nix_pdfminer_six import nix_pdfminer_six
 from sods_packages.imported.nix_pdfmixtool import nix_pdfmixtool
@@ -21552,6 +21554,7 @@ from sods_packages.imported.nix_pdfpc import nix_pdfpc
 from sods_packages.imported.nix_pdfposter import nix_pdfposter
 from sods_packages.imported.nix_pdfrip import nix_pdfrip
 from sods_packages.imported.nix_pdfrw import nix_pdfrw
+from sods_packages.imported.nix_pdfrx import nix_pdfrx
 from sods_packages.imported.nix_pdfsam_basic import nix_pdfsam_basic
 from sods_packages.imported.nix_pdfsandwich import nix_pdfsandwich
 from sods_packages.imported.nix_pdfstudio2021 import nix_pdfstudio2021
@@ -22538,6 +22541,7 @@ from sods_packages.imported.nix_primp import nix_primp
 from sods_packages.imported.nix_primus import nix_primus
 from sods_packages.imported.nix_primus_lib import nix_primus_lib
 from sods_packages.imported.nix_principia import nix_principia
+from sods_packages.imported.nix_printing import nix_printing
 from sods_packages.imported.nix_printrun import nix_printrun
 from sods_packages.imported.nix_prio import nix_prio
 from sods_packages.imported.nix_prio_wrapped import nix_prio_wrapped
@@ -24821,7 +24825,31 @@ from sods_packages.imported.nix_s3backer import nix_s3backer
 from sods_packages.imported.nix_s3bro import nix_s3bro
 from sods_packages.imported.nix_s3cmd import nix_s3cmd
 from sods_packages.imported.nix_s3fs_fuse import nix_s3fs_fuse
+from sods_packages.imported.nix_s3proxy import nix_s3proxy
+from sods_packages.imported.nix_s3ql import nix_s3ql
+from sods_packages.imported.nix_s3rs import nix_s3rs
+from sods_packages.imported.nix_s3scanner import nix_s3scanner
 from sods_packages.imported.nix_s3transfer import nix_s3transfer
+from sods_packages.imported.nix_s4cmd import nix_s4cmd
+from sods_packages.imported.nix_s5 import nix_s5
+from sods_packages.imported.nix_s5cmd import nix_s5cmd
+from sods_packages.imported.nix_s6 import nix_s6
+from sods_packages.imported.nix_s6_dns import nix_s6_dns
+from sods_packages.imported.nix_s6_linux_init import nix_s6_linux_init
+from sods_packages.imported.nix_s6_linux_utils import nix_s6_linux_utils
+from sods_packages.imported.nix_s6_man_pages import nix_s6_man_pages
+from sods_packages.imported.nix_s6_networking import nix_s6_networking
+from sods_packages.imported.nix_s6_networking_man_pages import nix_s6_networking_man_pages
+from sods_packages.imported.nix_s6_portable_utils import nix_s6_portable_utils
+from sods_packages.imported.nix_s6_portable_utils_man_pages import nix_s6_portable_utils_man_pages
+from sods_packages.imported.nix_s6_rc import nix_s6_rc
+from sods_packages.imported.nix_s6_rc_man_pages import nix_s6_rc_man_pages
+from sods_packages.imported.nix_s7 import nix_s7
+from sods_packages.imported.nix_s9fes import nix_s9fes
+from sods_packages.imported.nix_saber import nix_saber
+from sods_packages.imported.nix_sabiql import nix_sabiql
+from sods_packages.imported.nix_sable_unwrapped import nix_sable_unwrapped
+from sods_packages.imported.nix_sabnzbd import nix_sabnzbd
 from sods_packages.imported.nix_sabnzbd_exporter import nix_sabnzbd_exporter
 from sods_packages.imported.nix_sachet import nix_sachet
 from sods_packages.imported.nix_safe import nix_safe
@@ -24930,6 +24958,7 @@ from sods_packages.imported.nix_sentinels import nix_sentinels
 from sods_packages.imported.nix_sentry_native import nix_sentry_native
 from sods_packages.imported.nix_sentry_sdk import nix_sentry_sdk
 from sods_packages.imported.nix_sentry_flutter import nix_sentry_flutter
+from sods_packages.imported.nix_sentry_flutter_9_22_0 import nix_sentry_flutter_9_22_0
 from sods_packages.imported.nix_sepaxml import nix_sepaxml
 from sods_packages.imported.nix_serd import nix_serd
 from sods_packages.imported.nix_serialdv import nix_serialdv
@@ -47828,6 +47857,8 @@ PACKAGES: Map[str, Package] = Map([
   ('pdfgrep', nix_pdfgrep),
   ('pdfhummus', nix_pdfhummus),
   ('pdfid', nix_pdfid),
+  ('pdfium_dart', nix_pdfium_dart),
+  ('pdfium_flutter', nix_pdfium_flutter),
   ('pdfjs', nix_pdfjs),
   ('pdfminer-six', nix_pdfminer_six),
   ('pdfmixtool', nix_pdfmixtool),
@@ -47836,6 +47867,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pdfposter', nix_pdfposter),
   ('pdfrip', nix_pdfrip),
   ('pdfrw', nix_pdfrw),
+  ('pdfrx', nix_pdfrx),
   ('pdfsam-basic', nix_pdfsam_basic),
   ('pdfsandwich', nix_pdfsandwich),
   ('pdfstudio2021', nix_pdfstudio2021),
@@ -48822,6 +48854,7 @@ PACKAGES: Map[str, Package] = Map([
   ('primus', nix_primus),
   ('primus-lib', nix_primus_lib),
   ('principia', nix_principia),
+  ('printing', nix_printing),
   ('printrun', nix_printrun),
   ('prio', nix_prio),
   ('prio-wrapped', nix_prio_wrapped),
@@ -51105,7 +51138,31 @@ PACKAGES: Map[str, Package] = Map([
   ('s3bro', nix_s3bro),
   ('s3cmd', nix_s3cmd),
   ('s3fs-fuse', nix_s3fs_fuse),
+  ('s3proxy', nix_s3proxy),
+  ('s3ql', nix_s3ql),
+  ('s3rs', nix_s3rs),
+  ('s3scanner', nix_s3scanner),
   ('s3transfer', nix_s3transfer),
+  ('s4cmd', nix_s4cmd),
+  ('s5', nix_s5),
+  ('s5cmd', nix_s5cmd),
+  ('s6', nix_s6),
+  ('s6-dns', nix_s6_dns),
+  ('s6-linux-init', nix_s6_linux_init),
+  ('s6-linux-utils', nix_s6_linux_utils),
+  ('s6-man-pages', nix_s6_man_pages),
+  ('s6-networking', nix_s6_networking),
+  ('s6-networking-man-pages', nix_s6_networking_man_pages),
+  ('s6-portable-utils', nix_s6_portable_utils),
+  ('s6-portable-utils-man-pages', nix_s6_portable_utils_man_pages),
+  ('s6-rc', nix_s6_rc),
+  ('s6-rc-man-pages', nix_s6_rc_man_pages),
+  ('s7', nix_s7),
+  ('s9fes', nix_s9fes),
+  ('saber', nix_saber),
+  ('sabiql', nix_sabiql),
+  ('sable-unwrapped', nix_sable_unwrapped),
+  ('sabnzbd', nix_sabnzbd),
   ('sabnzbd_exporter', nix_sabnzbd_exporter),
   ('sachet', nix_sachet),
   ('safe', nix_safe),
@@ -51214,6 +51271,7 @@ PACKAGES: Map[str, Package] = Map([
   ('sentry-native', nix_sentry_native),
   ('sentry-sdk', nix_sentry_sdk),
   ('sentry_flutter', nix_sentry_flutter),
+  ('sentry_flutter-9.22.0', nix_sentry_flutter_9_22_0),
   ('sepaxml', nix_sepaxml),
   ('serd', nix_serd),
   ('serialdv', nix_serialdv),
