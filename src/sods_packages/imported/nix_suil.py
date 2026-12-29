@@ -13,6 +13,93 @@ from sods_packages.imported.nix_qtx11extras import nix_qtx11extras
 from sods_packages.imported.nix_sphinx import nix_sphinx
 from sods_packages.imported.nix_qtbase import nix_qtbase
 from sods_packages.imported.nix_sphinx_lv2_theme import nix_sphinx_lv2_theme
+from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_sphinxcontrib_applehelp import nix_sphinxcontrib_applehelp
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
+from sods_packages.imported.nix_libxslt import nix_libxslt
+from sods_packages.imported.nix_pystemmer import nix_pystemmer
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_sphinxcontrib_websupport import nix_sphinxcontrib_websupport
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
+from sods_packages.imported.nix_libxcb_image import nix_libxcb_image
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_imagesize import nix_imagesize
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_sphinxcontrib_jsmath import nix_sphinxcontrib_jsmath
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_sphinxcontrib_serializinghtml import nix_sphinxcontrib_serializinghtml
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_sphinxcontrib_htmlhelp import nix_sphinxcontrib_htmlhelp
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_lndir import nix_lndir
+from sods_packages.imported.nix_sphinxcontrib_devhelp import nix_sphinxcontrib_devhelp
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_alabaster import nix_alabaster
+from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_sphinxcontrib_qthelp import nix_sphinxcontrib_qthelp
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_qtsvg import nix_qtsvg
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
 
 nix_suil = package(
   name='suil',
@@ -35,6 +122,93 @@ nix_suil = package(
     nix_sphinx,
     nix_qtbase,
     nix_sphinx_lv2_theme,
+    nix_libxcb_wm,
+    nix_wayland,
+    nix_pcre2,
+    nix_sphinxcontrib_applehelp,
+    nix_packaging,
+    nix_libxdamage,
+    nix_libxcb_keysyms,
+    nix_libxslt,
+    nix_pystemmer,
+    nix_idna,
+    nix_sphinxcontrib_websupport,
+    nix_expat,
+    nix_libice,
+    nix_charset_normalizer,
+    nix_libxcb_render_util,
+    nix_libxcb_image,
+    nix_libsm,
+    nix_snowballstemmer,
+    nix_pango,
+    nix_pygments,
+    nix_brotli,
+    nix_gettext,
+    nix_imagesize,
+    nix_libdrm,
+    nix_libxrandr,
+    nix_sphinxcontrib_jsmath,
+    nix_cups,
+    nix_nss_cacert,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_libxkbcommon,
+    nix_freetype,
+    nix_libx11,
+    nix_lerc,
+    nix_icu4c,
+    nix_sphinxcontrib_serializinghtml,
+    nix_libglvnd,
+    nix_libxcursor,
+    nix_dbus,
+    nix_at_spi2_core,
+    nix_gmp_with_cxx,
+    nix_libxcomposite,
+    nix_markupsafe,
+    nix_sphinxcontrib_htmlhelp,
+    nix_graphite2,
+    nix_lndir,
+    nix_sphinxcontrib_devhelp,
+    nix_systemd_minimal_libs,
+    nix_jinja2,
+    nix_libxau,
+    nix_urllib3,
+    nix_qtdeclarative,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_fribidi,
+    nix_roman_numerals,
+    nix_libtiff,
+    nix_openssl,
+    nix_gsettings_desktop_schemas,
+    nix_glib,
+    nix_alabaster,
+    nix_docutils,
+    nix_xorgproto,
+    nix_babel,
+    nix_pixman,
+    nix_meson,
+    nix_sphinxcontrib_qthelp,
+    nix_libxi,
+    nix_qtsvg,
+    nix_libxfixes,
+    nix_cairo,
+    nix_requests,
+    nix_python3,
+    nix_libdeflate,
+    nix_wayland_protocols,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_gdk_pixbuf,
+    nix_libxcb_util,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
+    nix_certifi,
+    nix_libjpeg_turbo,
+    nix_libxinerama,
   ),
   impure_host_toolchain=True,
   synopsis='Lightweight C library for loading and wrapping LV2 plugin UIs',

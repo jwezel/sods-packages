@@ -3799,6 +3799,7 @@ from sods_packages.imported.nix_Sub_Name import nix_Sub_Name
 from sods_packages.imported.nix_Sub_Override import nix_Sub_Override
 from sods_packages.imported.nix_Sub_Quote import nix_Sub_Quote
 from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
+from sods_packages.imported.nix_Subtitlr import nix_Subtitlr
 from sods_packages.imported.nix_SuperLinq import nix_SuperLinq
 from sods_packages.imported.nix_Superpower import nix_Superpower
 from sods_packages.imported.nix_Superpower_3_2_1 import nix_Superpower_3_2_1
@@ -11677,6 +11678,7 @@ from sods_packages.imported.nix_foundry import nix_foundry
 from sods_packages.imported.nix_four_in_a_row import nix_four_in_a_row
 from sods_packages.imported.nix_fourmolu import nix_fourmolu
 from sods_packages.imported.nix_fox import nix_fox
+from sods_packages.imported.nix_fox_1_6_57 import nix_fox_1_6_57
 from sods_packages.imported.nix_foxdot import nix_foxdot
 from sods_packages.imported.nix_foxglove_cli import nix_foxglove_cli
 from sods_packages.imported.nix_foxglove_studio import nix_foxglove_studio
@@ -13587,6 +13589,7 @@ from sods_packages.imported.nix_gst_rtsp_server import nix_gst_rtsp_server
 from sods_packages.imported.nix_gst_thumbnailers import nix_gst_thumbnailers
 from sods_packages.imported.nix_gst123 import nix_gst123
 from sods_packages.imported.nix_gstreamer import nix_gstreamer
+from sods_packages.imported.nix_gstreamermm import nix_gstreamermm
 from sods_packages.imported.nix_gswatcher import nix_gswatcher
 from sods_packages.imported.nix_gt import nix_gt
 from sods_packages.imported.nix_gt5 import nix_gt5
@@ -27477,13 +27480,32 @@ from sods_packages.imported.nix_subread import nix_subread
 from sods_packages.imported.nix_subsonic import nix_subsonic
 from sods_packages.imported.nix_substudy import nix_substudy
 from sods_packages.imported.nix_subsurface import nix_subsurface
+from sods_packages.imported.nix_subtitlecomposer import nix_subtitlecomposer
+from sods_packages.imported.nix_subtitleeditor import nix_subtitleeditor
 from sods_packages.imported.nix_subunit import nix_subunit
+from sods_packages.imported.nix_subversion import nix_subversion
+from sods_packages.imported.nix_subversion_client import nix_subversion_client
+from sods_packages.imported.nix_subxt import nix_subxt
+from sods_packages.imported.nix_subzerod import nix_subzerod
+from sods_packages.imported.nix_suckit import nix_suckit
+from sods_packages.imported.nix_sudachi_rs import nix_sudachi_rs
+from sods_packages.imported.nix_sudachidict import nix_sudachidict
 from sods_packages.imported.nix_sudachidict_core import nix_sudachidict_core
 from sods_packages.imported.nix_sudachipy import nix_sudachipy
 from sods_packages.imported.nix_sudo import nix_sudo
+from sods_packages.imported.nix_sudo_font import nix_sudo_font
+from sods_packages.imported.nix_sudo_rs import nix_sudo_rs
 from sods_packages.imported.nix_suil import nix_suil
 from sods_packages.imported.nix_suitesparse import nix_suitesparse
+from sods_packages.imported.nix_suitesparse_graphblas import nix_suitesparse_graphblas
+from sods_packages.imported.nix_suitesparse_lagraph import nix_suitesparse_lagraph
+from sods_packages.imported.nix_summon import nix_summon
+from sods_packages.imported.nix_summoning_pixel_dungeon import nix_summoning_pixel_dungeon
+from sods_packages.imported.nix_sumo import nix_sumo
+from sods_packages.imported.nix_sumorobot_manager import nix_sumorobot_manager
+from sods_packages.imported.nix_sums import nix_sums
 from sods_packages.imported.nix_sundials import nix_sundials
+from sods_packages.imported.nix_sundtek import nix_sundtek
 from sods_packages.imported.nix_super_collections import nix_super_collections
 from sods_packages.imported.nix_super_native_extensions import nix_super_native_extensions
 from sods_packages.imported.nix_supercollider import nix_supercollider
@@ -32330,6 +32352,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Sub-Override', nix_Sub_Override),
   ('Sub-Quote', nix_Sub_Quote),
   ('Sub-Uplevel', nix_Sub_Uplevel),
+  ('Subtitlr', nix_Subtitlr),
   ('SuperLinq', nix_SuperLinq),
   ('Superpower', nix_Superpower),
   ('Superpower-3.2.1', nix_Superpower_3_2_1),
@@ -40208,6 +40231,7 @@ PACKAGES: Map[str, Package] = Map([
   ('four-in-a-row', nix_four_in_a_row),
   ('fourmolu', nix_fourmolu),
   ('fox', nix_fox),
+  ('fox-1.6.57', nix_fox_1_6_57),
   ('foxdot', nix_foxdot),
   ('foxglove-cli', nix_foxglove_cli),
   ('foxglove-studio', nix_foxglove_studio),
@@ -42118,6 +42142,7 @@ PACKAGES: Map[str, Package] = Map([
   ('gst-thumbnailers', nix_gst_thumbnailers),
   ('gst123', nix_gst123),
   ('gstreamer', nix_gstreamer),
+  ('gstreamermm', nix_gstreamermm),
   ('gswatcher', nix_gswatcher),
   ('gt', nix_gt),
   ('gt5', nix_gt5),
@@ -56008,13 +56033,32 @@ PACKAGES: Map[str, Package] = Map([
   ('subsonic', nix_subsonic),
   ('substudy', nix_substudy),
   ('subsurface', nix_subsurface),
+  ('subtitlecomposer', nix_subtitlecomposer),
+  ('subtitleeditor', nix_subtitleeditor),
   ('subunit', nix_subunit),
+  ('subversion', nix_subversion),
+  ('subversion-client', nix_subversion_client),
+  ('subxt', nix_subxt),
+  ('subzerod', nix_subzerod),
+  ('suckit', nix_suckit),
+  ('sudachi-rs', nix_sudachi_rs),
+  ('sudachidict', nix_sudachidict),
   ('sudachidict-core', nix_sudachidict_core),
   ('sudachipy', nix_sudachipy),
   ('sudo', nix_sudo),
+  ('sudo-font', nix_sudo_font),
+  ('sudo-rs', nix_sudo_rs),
   ('suil', nix_suil),
   ('suitesparse', nix_suitesparse),
+  ('suitesparse-graphblas', nix_suitesparse_graphblas),
+  ('suitesparse-lagraph', nix_suitesparse_lagraph),
+  ('summon', nix_summon),
+  ('summoning-pixel-dungeon', nix_summoning_pixel_dungeon),
+  ('sumo', nix_sumo),
+  ('sumorobot-manager', nix_sumorobot_manager),
+  ('sums', nix_sums),
   ('sundials', nix_sundials),
+  ('sundtek', nix_sundtek),
   ('super-collections', nix_super_collections),
   ('super_native_extensions', nix_super_native_extensions),
   ('supercollider', nix_supercollider),

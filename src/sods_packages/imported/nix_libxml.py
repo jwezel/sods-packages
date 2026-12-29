@@ -7,6 +7,11 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_glibmm import nix_glibmm
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libsigc import nix_libsigc
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libxml = package(
   name='libxml++',
@@ -23,6 +28,11 @@ nix_libxml = package(
     nix_perl,
     nix_glibmm,
     nix_libxml2,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_libsigc,
+    nix_glib,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='C++ wrapper for the libxml2 XML parser library',

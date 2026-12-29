@@ -9,6 +9,13 @@ from sods_packages.imported.nix_testtools import nix_testtools
 from sods_packages.imported.nix_cppunit import nix_cppunit
 from sods_packages.imported.nix_check import nix_check
 from sods_packages.imported.nix_testscenarios import nix_testscenarios
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_subunit = package(
   name='subunit',
@@ -28,6 +35,13 @@ nix_subunit = package(
     nix_cppunit,
     nix_check,
     nix_testscenarios,
+    nix_libtool,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Streaming protocol for test results',

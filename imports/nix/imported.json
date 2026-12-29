@@ -22824,6 +22824,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Sub_Uplevel"
   },
+  "Subtitlr": {
+    "attr": "subtitlr",
+    "module": "nix_Subtitlr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Subtitlr"
+  },
   "SuperLinq": {
     "attr": "dependency:/nix/store/yg8pa48hki8pxmmwh34igqcr9df4mcfw-SuperLinq-6.4.1.drv",
     "module": "nix_SuperLinq",
@@ -71253,6 +71259,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_fox"
   },
+  "fox-1.6.57": {
+    "attr": "dependency:/nix/store/h029qslhryg9d29qkns8qgxzl3k15l98-fox-1.6.57.drv",
+    "module": "nix_fox_1_6_57",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_fox_1_6_57"
+  },
   "foxdot": {
     "attr": "foxdot",
     "module": "nix_foxdot",
@@ -83081,6 +83093,12 @@
     "module": "nix_gstreamer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_gstreamer"
+  },
+  "gstreamermm": {
+    "attr": "dependency:/nix/store/9912w8cnrqcpcri8xqrhfjrpf3hzasy2-gstreamermm-1.10.0.drv",
+    "module": "nix_gstreamermm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_gstreamermm"
   },
   "gswatcher": {
     "attr": "gswatcher",
@@ -168638,11 +168656,65 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_subsurface"
   },
+  "subtitlecomposer": {
+    "attr": "subtitlecomposer",
+    "module": "nix_subtitlecomposer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subtitlecomposer"
+  },
+  "subtitleeditor": {
+    "attr": "subtitleeditor",
+    "module": "nix_subtitleeditor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subtitleeditor"
+  },
   "subunit": {
-    "attr": "dependency:/nix/store/idamr4kcy6hwhx08lvj4jjnih51chhj8-subunit-1.4.6.drv",
+    "attr": "subunit",
     "module": "nix_subunit",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_subunit"
+  },
+  "subversion": {
+    "attr": "subversion",
+    "module": "nix_subversion",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subversion"
+  },
+  "subversion-client": {
+    "attr": "subversionClient",
+    "module": "nix_subversion_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subversion_client"
+  },
+  "subxt": {
+    "attr": "subxt",
+    "module": "nix_subxt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subxt"
+  },
+  "subzerod": {
+    "attr": "subzerod",
+    "module": "nix_subzerod",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_subzerod"
+  },
+  "suckit": {
+    "attr": "suckit",
+    "module": "nix_suckit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_suckit"
+  },
+  "sudachi-rs": {
+    "attr": "sudachi-rs",
+    "module": "nix_sudachi_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sudachi_rs"
+  },
+  "sudachidict": {
+    "attr": "sudachidict",
+    "module": "nix_sudachidict",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sudachidict"
   },
   "sudachidict-core": {
     "attr": "dependency:/nix/store/vl1vf1mxzca4ykbycfnq2kcpk29qbrx4-python3.14-sudachidict-core-20260428.drv",
@@ -168657,28 +168729,88 @@
     "variable": "nix_sudachipy"
   },
   "sudo": {
-    "attr": "dependency:/nix/store/281h0qhx7ly7nrmvzx1sm8i4li60knh8-sudo-1.9.17p2.drv",
+    "attr": "sudo",
     "module": "nix_sudo",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sudo"
   },
+  "sudo-font": {
+    "attr": "sudo-font",
+    "module": "nix_sudo_font",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sudo_font"
+  },
+  "sudo-rs": {
+    "attr": "sudo-rs",
+    "module": "nix_sudo_rs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sudo_rs"
+  },
   "suil": {
-    "attr": "dependency:/nix/store/v03vsxj7fcl7k028hcv4rgmqdm7rhaqw-suil-0.10.20.drv",
+    "attr": "suil",
     "module": "nix_suil",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_suil"
   },
   "suitesparse": {
-    "attr": "dependency:/nix/store/cl5q07r2rmw7g4qcxxk7093a545lp175-suitesparse-7.10.0.drv",
+    "attr": "suitesparse",
     "module": "nix_suitesparse",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_suitesparse"
   },
+  "suitesparse-graphblas": {
+    "attr": "suitesparse-graphblas",
+    "module": "nix_suitesparse_graphblas",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_suitesparse_graphblas"
+  },
+  "suitesparse-lagraph": {
+    "attr": "suitesparse-lagraph",
+    "module": "nix_suitesparse_lagraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_suitesparse_lagraph"
+  },
+  "summon": {
+    "attr": "summon",
+    "module": "nix_summon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_summon"
+  },
+  "summoning-pixel-dungeon": {
+    "attr": "summoning-pixel-dungeon",
+    "module": "nix_summoning_pixel_dungeon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_summoning_pixel_dungeon"
+  },
+  "sumo": {
+    "attr": "sumo",
+    "module": "nix_sumo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sumo"
+  },
+  "sumorobot-manager": {
+    "attr": "sumorobot-manager",
+    "module": "nix_sumorobot_manager",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sumorobot_manager"
+  },
+  "sums": {
+    "attr": "sums",
+    "module": "nix_sums",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sums"
+  },
   "sundials": {
-    "attr": "dependency:/nix/store/rqybjd28jxpd99a2irliaa33b5hqqwzh-sundials-7.6.0.drv",
+    "attr": "sundials",
     "module": "nix_sundials",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sundials"
+  },
+  "sundtek": {
+    "attr": "sundtek",
+    "module": "nix_sundtek",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sundtek"
   },
   "super-collections": {
     "attr": "dependency:/nix/store/9ciy98904d094ks8h05wwgxzv7fk4r4p-python3.14-super-collections-0.6.2.drv",
