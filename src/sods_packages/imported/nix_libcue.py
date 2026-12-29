@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import flex
 from sods.pkgs import bison
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libcue = package(
   name='libcue',
@@ -21,6 +23,8 @@ nix_libcue = package(
   inputs=(
     flex,
     bison,
+    nix_gnum4,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='CUE Sheet Parser Library',

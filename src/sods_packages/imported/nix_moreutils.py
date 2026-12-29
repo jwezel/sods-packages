@@ -9,6 +9,7 @@ from sods_packages.imported.nix_libxslt import nix_libxslt
 from sods_packages.imported.nix_docbook_xml import nix_docbook_xml
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_moreutils = package(
   name='moreutils',
@@ -31,6 +32,7 @@ nix_moreutils = package(
     nix_docbook_xml,
     nix_libxml2,
     nix_docbook_xsl_nons,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Growing collection of the unix tools that nobody thought to write long ago when unix was young',

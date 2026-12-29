@@ -10,6 +10,7 @@ from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_graphviz import nix_graphviz
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_waylandpp = package(
   name='waylandpp',
@@ -30,6 +31,7 @@ nix_waylandpp = package(
     nix_libglvnd,
     nix_graphviz,
     nix_libffi,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Wayland C++ binding',

@@ -39,6 +39,45 @@ from sods_packages.imported.nix_totem_pl_parser import nix_totem_pl_parser
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_polkit import nix_polkit
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_nss import nix_nss
+from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_libarchive import nix_libarchive
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_inih import nix_inih
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_exiv2 import nix_exiv2
+from sods_packages.imported.nix_taglib import nix_taglib
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_lcms2 import nix_lcms2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_openjpeg import nix_openjpeg
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_localsearch = package(
   name='localsearch',
@@ -85,6 +124,45 @@ nix_localsearch = package(
     nix_libjpeg_turbo,
     nix_ffmpeg,
     nix_docbook_xsl_nons,
+    nix_krb5,
+    nix_polkit,
+    nix_expat,
+    nix_nss,
+    nix_curl,
+    nix_publicsuffix_list,
+    nix_libarchive,
+    nix_attr,
+    nix_brotli,
+    nix_inih,
+    nix_libxcb,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_lerc,
+    nix_libssh2,
+    nix_libpsl,
+    nix_exiv2,
+    nix_taglib,
+    nix_libxau,
+    nix_fontconfig,
+    nix_nghttp2,
+    nix_libxrender,
+    nix_ngtcp2,
+    nix_lcms2,
+    nix_openssl,
+    nix_nspr,
+    nix_xorgproto,
+    nix_pixman,
+    nix_meson,
+    nix_cairo,
+    nix_python3,
+    nix_nghttp3,
+    nix_libdeflate,
+    nix_acl,
+    nix_openjpeg,
+    nix_gdk_pixbuf,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Desktop-neutral user information store, search tool and indexer',

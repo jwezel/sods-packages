@@ -27553,11 +27553,28 @@ from sods_packages.imported.nix_surface_control import nix_surface_control
 from sods_packages.imported.nix_surfboard_exporter import nix_surfboard_exporter
 from sods_packages.imported.nix_surfer import nix_surfer
 from sods_packages.imported.nix_surfpool_cli import nix_surfpool_cli
+from sods_packages.imported.nix_surfraw import nix_surfraw
+from sods_packages.imported.nix_surge import nix_surge
+from sods_packages.imported.nix_surge_cli import nix_surge_cli
+from sods_packages.imported.nix_surge_downloader import nix_surge_downloader
+from sods_packages.imported.nix_surge_xt import nix_surge_xt
 from sods_packages.imported.nix_surgescript import nix_surgescript
+from sods_packages.imported.nix_suricata import nix_suricata
+from sods_packages.imported.nix_surreal_engine import nix_surreal_engine
+from sods_packages.imported.nix_surrealdb import nix_surrealdb
+from sods_packages.imported.nix_surrealdb_migrations import nix_surrealdb_migrations
+from sods_packages.imported.nix_surrealdb_surrealkv import nix_surrealdb_surrealkv
+from sods_packages.imported.nix_surrealist import nix_surrealist
+from sods_packages.imported.nix_survex import nix_survex
 from sods_packages.imported.nix_survival import nix_survival
+from sods_packages.imported.nix_sus_compiler import nix_sus_compiler
 from sods_packages.imported.nix_suscan import nix_suscan
+from sods_packages.imported.nix_sushi import nix_sushi
+from sods_packages.imported.nix_sutils import nix_sutils
+from sods_packages.imported.nix_suwayomi_server import nix_suwayomi_server
 from sods_packages.imported.nix_suwidgets import nix_suwidgets
 from sods_packages.imported.nix_sv_lang import nix_sv_lang
+from sods_packages.imported.nix_svaba import nix_svaba
 from sods_packages.imported.nix_svgwrite import nix_svgwrite
 from sods_packages.imported.nix_svrcore import nix_svrcore
 from sods_packages.imported.nix_svt_av1 import nix_svt_av1
@@ -28110,6 +28127,7 @@ from sods_packages.imported.nix_validation_selective import nix_validation_selec
 from sods_packages.imported.nix_validators import nix_validators
 from sods_packages.imported.nix_valijson import nix_valijson
 from sods_packages.imported.nix_valkey import nix_valkey
+from sods_packages.imported.nix_valkey_9_2_0 import nix_valkey_9_2_0
 from sods_packages.imported.nix_vamp_plugin_sdk import nix_vamp_plugin_sdk
 from sods_packages.imported.nix_vampire_for_isabelle import nix_vampire_for_isabelle
 from sods_packages.imported.nix_vandelay import nix_vandelay
@@ -56152,11 +56170,28 @@ PACKAGES: Map[str, Package] = Map([
   ('surfboard_exporter', nix_surfboard_exporter),
   ('surfer', nix_surfer),
   ('surfpool-cli', nix_surfpool_cli),
+  ('surfraw', nix_surfraw),
+  ('surge', nix_surge),
+  ('surge-cli', nix_surge_cli),
+  ('surge-downloader', nix_surge_downloader),
+  ('surge-xt', nix_surge_xt),
   ('surgescript', nix_surgescript),
+  ('suricata', nix_suricata),
+  ('surreal-engine', nix_surreal_engine),
+  ('surrealdb', nix_surrealdb),
+  ('surrealdb-migrations', nix_surrealdb_migrations),
+  ('surrealdb-surrealkv', nix_surrealdb_surrealkv),
+  ('surrealist', nix_surrealist),
+  ('survex', nix_survex),
   ('survival', nix_survival),
+  ('sus-compiler', nix_sus_compiler),
   ('suscan', nix_suscan),
+  ('sushi', nix_sushi),
+  ('sutils', nix_sutils),
+  ('suwayomi-server', nix_suwayomi_server),
   ('suwidgets', nix_suwidgets),
   ('sv-lang', nix_sv_lang),
+  ('svaba', nix_svaba),
   ('svgwrite', nix_svgwrite),
   ('svrcore', nix_svrcore),
   ('svt-av1', nix_svt_av1),
@@ -56709,6 +56744,7 @@ PACKAGES: Map[str, Package] = Map([
   ('validators', nix_validators),
   ('valijson', nix_valijson),
   ('valkey', nix_valkey),
+  ('valkey-9.2.0', nix_valkey_9_2_0),
   ('vamp-plugin-sdk', nix_vamp_plugin_sdk),
   ('vampire-for-isabelle', nix_vampire_for_isabelle),
   ('vandelay', nix_vandelay),

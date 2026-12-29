@@ -8,6 +8,10 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_totem_pl_parser = package(
   name='totem-pl-parser',
@@ -23,6 +27,10 @@ nix_totem_pl_parser = package(
     nix_gettext,
     nix_glib,
     nix_libxml2,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Simple GObject-based library to parse and save a host of playlist formats',

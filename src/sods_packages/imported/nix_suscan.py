@@ -11,6 +11,8 @@ from sods_packages.imported.nix_fftw_single import nix_fftw_single
 from sods_packages.imported.nix_soapysdr import nix_soapysdr
 from sods_packages.imported.nix_sigutils import nix_sigutils
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_volk import nix_volk
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_suscan = package(
   name='suscan',
@@ -31,6 +33,8 @@ nix_suscan = package(
     nix_soapysdr,
     nix_sigutils,
     nix_libxml2,
+    nix_volk,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Channel scanner based on sigutils library',

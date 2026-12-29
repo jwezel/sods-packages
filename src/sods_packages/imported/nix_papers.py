@@ -4,6 +4,80 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
+from sods_packages.imported.nix_libxslt import nix_libxslt
+from sods_packages.imported.nix_gtksourceview import nix_gtksourceview
+from sods_packages.imported.nix_appstream import nix_appstream
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_nss import nix_nss
+from sods_packages.imported.nix_itstool import nix_itstool
+from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_librsvg import nix_librsvg
+from sods_packages.imported.nix_libarchive import nix_libarchive
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_graphene import nix_graphene
+from sods_packages.imported.nix_yelp_tools import nix_yelp_tools
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_poppler_glib import nix_poppler_glib
+from sods_packages.imported.nix_shared_mime_info import nix_shared_mime_info
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_libadwaita import nix_libadwaita
+from sods_packages.imported.nix_djvulibre import nix_djvulibre
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_desktop_file_utils import nix_desktop_file_utils
+from sods_packages.imported.nix_libsysprof_capture import nix_libsysprof_capture
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_gtk4 import nix_gtk4
+from sods_packages.imported.nix_exempi import nix_exempi
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_pycairo import nix_pycairo
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_nautilus import nix_nautilus
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_lcms2 import nix_lcms2
+from sods_packages.imported.nix_libspelling import nix_libspelling
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_pygobject import nix_pygobject
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_libsecret import nix_libsecret
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_openjpeg import nix_openjpeg
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_blueprint_compiler import nix_blueprint_compiler
 
 nix_papers = package(
   name='papers',
@@ -15,6 +89,82 @@ nix_papers = package(
   ),
   build_system=cargo_build_system,
   outputs=('out', 'dev', 'devdoc'),
+  inputs=(
+    nix_wayland,
+    nix_krb5,
+    nix_gobject_introspection_wrapped,
+    nix_libxslt,
+    nix_gtksourceview,
+    nix_appstream,
+    nix_expat,
+    nix_nss,
+    nix_itstool,
+    nix_curl,
+    nix_publicsuffix_list,
+    nix_pango,
+    nix_librsvg,
+    nix_libarchive,
+    nix_attr,
+    nix_brotli,
+    nix_gettext,
+    nix_graphene,
+    nix_yelp_tools,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_lerc,
+    nix_poppler_glib,
+    nix_shared_mime_info,
+    nix_dbus,
+    nix_libssh2,
+    nix_libpsl,
+    nix_libadwaita,
+    nix_djvulibre,
+    nix_graphite2,
+    nix_desktop_file_utils,
+    nix_libsysprof_capture,
+    nix_libxau,
+    nix_gtk4,
+    nix_exempi,
+    nix_fontconfig,
+    nix_nghttp2,
+    nix_pycairo,
+    nix_libxrender,
+    nix_nautilus,
+    nix_ngtcp2,
+    nix_lcms2,
+    nix_libspelling,
+    nix_libtiff,
+    nix_openssl,
+    nix_gsettings_desktop_schemas,
+    nix_nspr,
+    nix_vulkan_loader,
+    nix_glib,
+    nix_pygobject,
+    nix_xorgproto,
+    nix_gi_docgen,
+    nix_pixman,
+    nix_meson,
+    nix_libsecret,
+    nix_cairo,
+    nix_python3,
+    nix_nghttp3,
+    nix_cargo,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_acl,
+    nix_openjpeg,
+    nix_gdk_pixbuf,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
+    nix_blueprint_compiler,
+  ),
   impure_host_toolchain=True,
   synopsis="GNOME's document viewer",
   home_page='https://gitlab.gnome.org/GNOME/papers',

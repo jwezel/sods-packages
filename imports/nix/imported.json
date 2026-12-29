@@ -169103,11 +169103,83 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_surfpool_cli"
   },
+  "surfraw": {
+    "attr": "surfraw",
+    "module": "nix_surfraw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_surfraw"
+  },
+  "surge": {
+    "attr": "surge",
+    "module": "nix_surge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_surge"
+  },
+  "surge-cli": {
+    "attr": "surge-cli",
+    "module": "nix_surge_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_surge_cli"
+  },
+  "surge-downloader": {
+    "attr": "surge-downloader",
+    "module": "nix_surge_downloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_surge_downloader"
+  },
+  "surge-xt": {
+    "attr": "surge-xt",
+    "module": "nix_surge_xt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_surge_xt"
+  },
   "surgescript": {
-    "attr": "dependency:/nix/store/h8kyi5d432xyccqwrza7klsdycxbn65y-surgescript-0.6.1.drv",
+    "attr": "surgescript",
     "module": "nix_surgescript",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_surgescript"
+  },
+  "suricata": {
+    "attr": "suricata",
+    "module": "nix_suricata",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_suricata"
+  },
+  "surreal-engine": {
+    "attr": "surreal-engine",
+    "module": "nix_surreal_engine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_surreal_engine"
+  },
+  "surrealdb": {
+    "attr": "surrealdb",
+    "module": "nix_surrealdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_surrealdb"
+  },
+  "surrealdb-migrations": {
+    "attr": "surrealdb-migrations",
+    "module": "nix_surrealdb_migrations",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_surrealdb_migrations"
+  },
+  "surrealdb-surrealkv": {
+    "attr": "surrealdb-surrealkv",
+    "module": "nix_surrealdb_surrealkv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_surrealdb_surrealkv"
+  },
+  "surrealist": {
+    "attr": "surrealist",
+    "module": "nix_surrealist",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_surrealist"
+  },
+  "survex": {
+    "attr": "survex",
+    "module": "nix_survex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_survex"
   },
   "survival": {
     "attr": "dependency:/nix/store/6x906yirlq6sj57y3db9pr4a09fpq1pn-r-survival-3.8-12.drv",
@@ -169115,23 +169187,57 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_survival"
   },
+  "sus-compiler": {
+    "attr": "sus-compiler",
+    "module": "nix_sus_compiler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sus_compiler"
+  },
   "suscan": {
-    "attr": "dependency:/nix/store/pvnrq3704wg0swhnghm6pjba78xbq9xi-suscan-0.3.0.drv",
+    "attr": "suscan",
     "module": "nix_suscan",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_suscan"
   },
+  "sushi": {
+    "attr": "sushi",
+    "module": "nix_sushi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sushi"
+  },
+  "sutils": {
+    "attr": "sutils",
+    "module": "nix_sutils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sutils"
+  },
+  "suwayomi-server": {
+    "attr": "suwayomi-server",
+    "module": "nix_suwayomi_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_suwayomi_server"
+  },
   "suwidgets": {
-    "attr": "dependency:/nix/store/vrxyjpra1zfx5g3b0wqwpkwb4qq5vifs-suwidgets-unstable-2022-04-03.drv",
+    "attr": "suwidgets",
     "module": "nix_suwidgets",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_suwidgets"
   },
   "sv-lang": {
-    "attr": "dependency:/nix/store/jr63i1zr6px7bm4vg0ycv7pdykclbqv1-sv-lang-12.2.drv",
+    "aliases": [
+      "sv-lang_10",
+      "sv-lang_9"
+    ],
+    "attr": "sv-lang",
     "module": "nix_sv_lang",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sv_lang"
+  },
+  "svaba": {
+    "attr": "svaba",
+    "module": "nix_svaba",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svaba"
   },
   "svgwrite": {
     "attr": "dependency:/nix/store/kb8y778rjaddk2avys7rn42xb591fzn5-python3.14-svgwrite-1.4.3.drv",
@@ -172471,6 +172577,12 @@
     "module": "nix_valkey",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_valkey"
+  },
+  "valkey-9.2.0": {
+    "attr": "dependency:/nix/store/fnazimllrwnb71fwhx802y10pf0c5nw1-valkey-9.2.0.drv",
+    "module": "nix_valkey_9_2_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_valkey_9_2_0"
   },
   "vamp-plugin-sdk": {
     "attr": "dependency:/nix/store/g6rzynnnxv4qq4g4bbr19mpwgd0npd51-vamp-plugin-sdk-2.10.drv",

@@ -87,6 +87,22 @@ from sods_packages.imported.nix_ninja import nix_ninja
 from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
 
 nix_gst_plugins_good = package(
   name='gst-plugins-good',
@@ -182,6 +198,22 @@ nix_gst_plugins_good = package(
     nix_libwebp,
     nix_libffi,
     nix_libjpeg_turbo,
+    nix_libice,
+    nix_libsm,
+    nix_pango,
+    nix_libxrandr,
+    nix_cups,
+    nix_harfbuzz,
+    nix_libxft,
+    nix_libxcursor,
+    nix_dbus,
+    nix_at_spi2_core,
+    nix_gmp_with_cxx,
+    nix_libxcomposite,
+    nix_graphite2,
+    nix_fribidi,
+    nix_gsettings_desktop_schemas,
+    nix_libxinerama,
   ),
   impure_host_toolchain=True,
   synopsis='GStreamer Good Plugins',

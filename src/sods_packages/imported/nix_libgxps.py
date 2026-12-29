@@ -12,6 +12,27 @@ from sods_packages.imported.nix_libtiff import nix_libtiff
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_cairo import nix_cairo
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libgxps = package(
   name='libgxps',
@@ -32,6 +53,27 @@ nix_libgxps = package(
     nix_glib,
     nix_cairo,
     nix_libjpeg_turbo,
+    nix_expat,
+    nix_attr,
+    nix_brotli,
+    nix_gettext,
+    nix_libxcb,
+    nix_libxext,
+    nix_libx11,
+    nix_lerc,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_xorgproto,
+    nix_pixman,
+    nix_meson,
+    nix_python3,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_acl,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='GObject based library for handling and rendering XPS documents',
