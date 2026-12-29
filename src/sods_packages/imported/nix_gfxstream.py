@@ -11,6 +11,10 @@ from sods_packages.imported.nix_libglvnd import nix_libglvnd
 from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_aemu_0_1_2 import nix_aemu_0_1_2
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_aemu import nix_aemu
 
 nix_gfxstream = package(
   name='gfxstream',
@@ -31,6 +35,10 @@ nix_gfxstream = package(
     nix_vulkan_loader,
     nix_python3,
     nix_aemu_0_1_2,
+    nix_xorgproto,
+    nix_meson,
+    nix_ninja,
+    nix_aemu,
   ),
   impure_host_toolchain=True,
   synopsis='Graphics Streaming Kit',

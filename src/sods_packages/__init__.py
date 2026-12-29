@@ -24600,9 +24600,31 @@ from sods_packages.imported.nix_rustup import nix_rustup
 from sods_packages.imported.nix_rustup_toolchain_install_master import nix_rustup_toolchain_install_master
 from sods_packages.imported.nix_rustus import nix_rustus
 from sods_packages.imported.nix_rustworkx import nix_rustworkx
+from sods_packages.imported.nix_rusty_bash import nix_rusty_bash
+from sods_packages.imported.nix_rusty_diceware import nix_rusty_diceware
+from sods_packages.imported.nix_rusty_man import nix_rusty_man
 from sods_packages.imported.nix_rusty_path_of_building import nix_rusty_path_of_building
+from sods_packages.imported.nix_rusty_psn import nix_rusty_psn
+from sods_packages.imported.nix_rusty_teams import nix_rusty_teams
+from sods_packages.imported.nix_rustycli import nix_rustycli
+from sods_packages.imported.nix_rustypaste import nix_rustypaste
+from sods_packages.imported.nix_rustypaste_cli import nix_rustypaste_cli
+from sods_packages.imported.nix_rustywind import nix_rustywind
 from sods_packages.imported.nix_rutabaga_gfx import nix_rutabaga_gfx
+from sods_packages.imported.nix_rutorrent import nix_rutorrent
+from sods_packages.imported.nix_ruwudu import nix_ruwudu
+from sods_packages.imported.nix_rux import nix_rux
 from sods_packages.imported.nix_rvar import nix_rvar
+from sods_packages.imported.nix_rvgl_launcher_unwrapped import nix_rvgl_launcher_unwrapped
+from sods_packages.imported.nix_rvvm import nix_rvvm
+from sods_packages.imported.nix_rvz import nix_rvz
+from sods_packages.imported.nix_rw import nix_rw
+from sods_packages.imported.nix_rwalk import nix_rwalk
+from sods_packages.imported.nix_rwc import nix_rwc
+from sods_packages.imported.nix_rwedid import nix_rwedid
+from sods_packages.imported.nix_rwpspread import nix_rwpspread
+from sods_packages.imported.nix_rxp import nix_rxp
+from sods_packages.imported.nix_rxvt import nix_rxvt
 from sods_packages.imported.nix_rygel import nix_rygel
 from sods_packages.imported.nix_ryokucha import nix_ryokucha
 from sods_packages.imported.nix_s2geometry import nix_s2geometry
@@ -50667,9 +50689,31 @@ PACKAGES: Map[str, Package] = Map([
   ('rustup-toolchain-install-master', nix_rustup_toolchain_install_master),
   ('rustus', nix_rustus),
   ('rustworkx', nix_rustworkx),
+  ('rusty-bash', nix_rusty_bash),
+  ('rusty-diceware', nix_rusty_diceware),
+  ('rusty-man', nix_rusty_man),
   ('rusty-path-of-building', nix_rusty_path_of_building),
+  ('rusty-psn', nix_rusty_psn),
+  ('rusty-teams', nix_rusty_teams),
+  ('rustycli', nix_rustycli),
+  ('rustypaste', nix_rustypaste),
+  ('rustypaste-cli', nix_rustypaste_cli),
+  ('rustywind', nix_rustywind),
   ('rutabaga_gfx', nix_rutabaga_gfx),
+  ('rutorrent', nix_rutorrent),
+  ('ruwudu', nix_ruwudu),
+  ('rux', nix_rux),
   ('rvar', nix_rvar),
+  ('rvgl-launcher-unwrapped', nix_rvgl_launcher_unwrapped),
+  ('rvvm', nix_rvvm),
+  ('rvz', nix_rvz),
+  ('rw', nix_rw),
+  ('rwalk', nix_rwalk),
+  ('rwc', nix_rwc),
+  ('rwedid', nix_rwedid),
+  ('rwpspread', nix_rwpspread),
+  ('rxp', nix_rxp),
+  ('rxvt', nix_rxvt),
   ('rygel', nix_rygel),
   ('ryokucha', nix_ryokucha),
   ('s2geometry', nix_s2geometry),

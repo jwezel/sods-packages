@@ -151060,23 +151060,158 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rustworkx"
   },
+  "rusty-bash": {
+    "attr": "rusty-bash",
+    "module": "nix_rusty_bash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rusty_bash"
+  },
+  "rusty-diceware": {
+    "attr": "rusty-diceware",
+    "module": "nix_rusty_diceware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rusty_diceware"
+  },
+  "rusty-man": {
+    "attr": "rusty-man",
+    "module": "nix_rusty_man",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rusty_man"
+  },
   "rusty-path-of-building": {
-    "attr": "path-of-building",
+    "attr": "rusty-path-of-building",
     "module": "nix_rusty_path_of_building",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rusty_path_of_building"
   },
+  "rusty-psn": {
+    "aliases": [
+      "rusty-psn-gui"
+    ],
+    "attr": "rusty-psn",
+    "module": "nix_rusty_psn",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rusty_psn"
+  },
+  "rusty-teams": {
+    "attr": "rusty-teams",
+    "module": "nix_rusty_teams",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rusty_teams"
+  },
+  "rustycli": {
+    "attr": "rustycli",
+    "module": "nix_rustycli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustycli"
+  },
+  "rustypaste": {
+    "attr": "rustypaste",
+    "module": "nix_rustypaste",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustypaste"
+  },
+  "rustypaste-cli": {
+    "attr": "rustypaste-cli",
+    "module": "nix_rustypaste_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustypaste_cli"
+  },
+  "rustywind": {
+    "attr": "rustywind",
+    "module": "nix_rustywind",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustywind"
+  },
   "rutabaga_gfx": {
-    "attr": "dependency:/nix/store/5sgmas6kszbkadjncyfp0am8zb7kx2yi-rutabaga_gfx-0.1.6.drv",
+    "attr": "rutabaga_gfx",
     "module": "nix_rutabaga_gfx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rutabaga_gfx"
+  },
+  "rutorrent": {
+    "attr": "rutorrent",
+    "module": "nix_rutorrent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rutorrent"
+  },
+  "ruwudu": {
+    "attr": "ruwudu",
+    "module": "nix_ruwudu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ruwudu"
+  },
+  "rux": {
+    "attr": "rux",
+    "module": "nix_rux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rux"
   },
   "rvar": {
     "attr": "dependency:/nix/store/0pk451pfz6k2ldlkj4180lv4d1wkmkps-rvar-0.3.0.2.drv",
     "module": "nix_rvar",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rvar"
+  },
+  "rvgl-launcher-unwrapped": {
+    "attr": "rvgl-launcher",
+    "module": "nix_rvgl_launcher_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rvgl_launcher_unwrapped"
+  },
+  "rvvm": {
+    "attr": "rvvm",
+    "module": "nix_rvvm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rvvm"
+  },
+  "rvz": {
+    "attr": "rvz",
+    "module": "nix_rvz",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rvz"
+  },
+  "rw": {
+    "attr": "rw",
+    "module": "nix_rw",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rw"
+  },
+  "rwalk": {
+    "attr": "rwalk",
+    "module": "nix_rwalk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rwalk"
+  },
+  "rwc": {
+    "attr": "rwc",
+    "module": "nix_rwc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rwc"
+  },
+  "rwedid": {
+    "attr": "rwedid",
+    "module": "nix_rwedid",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rwedid"
+  },
+  "rwpspread": {
+    "attr": "rwpspread",
+    "module": "nix_rwpspread",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rwpspread"
+  },
+  "rxp": {
+    "attr": "rxp",
+    "module": "nix_rxp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rxp"
+  },
+  "rxvt": {
+    "attr": "rxvt",
+    "module": "nix_rxvt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rxvt"
   },
   "rygel": {
     "attr": "dependency:/nix/store/cgcqngprk08z1d0xvgy9fk9cz63r2664-rygel-0.40.4.drv",

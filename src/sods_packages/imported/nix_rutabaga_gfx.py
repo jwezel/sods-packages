@@ -9,6 +9,9 @@ from sods_packages.imported.nix_gfxstream import nix_gfxstream
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_cargo import nix_cargo
 from sods_packages.imported.nix_aemu import nix_aemu
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_rutabaga_gfx = package(
   name='rutabaga_gfx',
@@ -31,6 +34,9 @@ nix_rutabaga_gfx = package(
     nix_rustc,
     nix_cargo,
     nix_aemu,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform abstraction for GPU and display virtualization',

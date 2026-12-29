@@ -9,6 +9,17 @@ from sods_packages.imported.nix_libxslt import nix_libxslt
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_docbook_xsl_ns import nix_docbook_xsl_ns
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_libnotify = package(
   name='libnotify',
@@ -26,6 +37,17 @@ nix_libnotify = package(
     nix_glib,
     nix_docbook_xsl_ns,
     nix_gdk_pixbuf,
+    nix_gettext,
+    nix_lerc,
+    nix_libtiff,
+    nix_meson,
+    nix_python3,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Library that sends desktop notifications to a notification daemon',
