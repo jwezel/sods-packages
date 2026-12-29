@@ -7,6 +7,11 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_xalan_c import nix_xalan_c
 from sods_packages.imported.nix_xerces_c import nix_xerces_c
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_xml_security_c = package(
   name='xml-security-c',
@@ -24,6 +29,11 @@ nix_xml_security_c = package(
     nix_xalan_c,
     nix_xerces_c,
     nix_openssl,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='C++ Implementation of W3C security standards for XML',

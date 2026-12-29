@@ -9,6 +9,10 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_onnxruntime import nix_onnxruntime
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_sherpa_onnx = package(
   name='sherpa-onnx',
@@ -28,6 +32,10 @@ nix_sherpa_onnx = package(
     nix_onnxruntime,
     nix_alsa_lib,
     nix_python3,
+    nix_typing_extensions,
+    nix_cffi,
+    nix_cmake,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Speech-to-text, text-to-speech, and speaker recognition using next-gen Kaldi with onnxruntime',

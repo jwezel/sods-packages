@@ -25631,15 +25631,36 @@ from sods_packages.imported.nix_shellhub_agent import nix_shellhub_agent
 from sods_packages.imported.nix_shellify import nix_shellify
 from sods_packages.imported.nix_shellingham import nix_shellingham
 from sods_packages.imported.nix_shellnoob import nix_shellnoob
+from sods_packages.imported.nix_shellshot import nix_shellshot
 from sods_packages.imported.nix_shellspec import nix_shellspec
 from sods_packages.imported.nix_shelly_exporter import nix_shelly_exporter
+from sods_packages.imported.nix_shellz import nix_shellz
+from sods_packages.imported.nix_shelter import nix_shelter
+from sods_packages.imported.nix_shen_sbcl import nix_shen_sbcl
+from sods_packages.imported.nix_shepherd import nix_shepherd
+from sods_packages.imported.nix_sherlock import nix_sherlock
+from sods_packages.imported.nix_sherlock_launcher import nix_sherlock_launcher
+from sods_packages.imported.nix_sherpa import nix_sherpa
 from sods_packages.imported.nix_sherpa_onnx import nix_sherpa_onnx
 from sods_packages.imported.nix_shexp import nix_shexp
+from sods_packages.imported.nix_shfm import nix_shfm
+from sods_packages.imported.nix_shfmt import nix_shfmt
+from sods_packages.imported.nix_shh import nix_shh
+from sods_packages.imported.nix_shhmsg import nix_shhmsg
+from sods_packages.imported.nix_shhopt import nix_shhopt
+from sods_packages.imported.nix_shibboleth_sp import nix_shibboleth_sp
 from sods_packages.imported.nix_shiboken2 import nix_shiboken2
 from sods_packages.imported.nix_shiboken6 import nix_shiboken6
 from sods_packages.imported.nix_shiboken6_generator import nix_shiboken6_generator
+from sods_packages.imported.nix_shikane import nix_shikane
+from sods_packages.imported.nix_shim import nix_shim
 from sods_packages.imported.nix_shine import nix_shine
 from sods_packages.imported.nix_shine_0_2_3 import nix_shine_0_2_3
+from sods_packages.imported.nix_shiori import nix_shiori
+from sods_packages.imported.nix_shipments import nix_shipments
+from sods_packages.imported.nix_shipwright import nix_shipwright
+from sods_packages.imported.nix_shira import nix_shira
+from sods_packages.imported.nix_shiru import nix_shiru
 from sods_packages.imported.nix_shishi import nix_shishi
 from sods_packages.imported.nix_shocco import nix_shocco
 from sods_packages.imported.nix_should_not_typecheck import nix_should_not_typecheck
@@ -52576,15 +52597,36 @@ PACKAGES: Map[str, Package] = Map([
   ('shellify', nix_shellify),
   ('shellingham', nix_shellingham),
   ('shellnoob', nix_shellnoob),
+  ('shellshot', nix_shellshot),
   ('shellspec', nix_shellspec),
   ('shelly_exporter', nix_shelly_exporter),
+  ('shellz', nix_shellz),
+  ('shelter', nix_shelter),
+  ('shen-sbcl', nix_shen_sbcl),
+  ('shepherd', nix_shepherd),
+  ('sherlock', nix_sherlock),
+  ('sherlock-launcher', nix_sherlock_launcher),
+  ('sherpa', nix_sherpa),
   ('sherpa-onnx', nix_sherpa_onnx),
   ('shexp', nix_shexp),
+  ('shfm', nix_shfm),
+  ('shfmt', nix_shfmt),
+  ('shh', nix_shh),
+  ('shhmsg', nix_shhmsg),
+  ('shhopt', nix_shhopt),
+  ('shibboleth-sp', nix_shibboleth_sp),
   ('shiboken2', nix_shiboken2),
   ('shiboken6', nix_shiboken6),
   ('shiboken6-generator', nix_shiboken6_generator),
+  ('shikane', nix_shikane),
+  ('shim', nix_shim),
   ('shine', nix_shine),
   ('shine-0.2.3', nix_shine_0_2_3),
+  ('shiori', nix_shiori),
+  ('shipments', nix_shipments),
+  ('shipwright', nix_shipwright),
+  ('shira', nix_shira),
+  ('shiru', nix_shiru),
   ('shishi', nix_shishi),
   ('shocco', nix_shocco),
   ('should-not-typecheck', nix_should_not_typecheck),

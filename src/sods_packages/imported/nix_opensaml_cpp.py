@@ -11,6 +11,11 @@ from sods_packages.imported.nix_log4shib import nix_log4shib
 from sods_packages.imported.nix_xml_tooling_c import nix_xml_tooling_c
 from sods_packages.imported.nix_xerces_c import nix_xerces_c
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_opensaml_cpp = package(
   name='opensaml-cpp',
@@ -33,6 +38,11 @@ nix_opensaml_cpp = package(
     nix_xml_tooling_c,
     nix_xerces_c,
     nix_openssl,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Low-level library written in C++ that provides support for producing and consuming SAML messages',

@@ -32,6 +32,13 @@ from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_installer import nix_installer
 from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 from sods_packages.imported.nix_onednn import nix_onednn
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_mpmath import nix_mpmath
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_ml_dtypes import nix_ml_dtypes
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_onnxruntime = package(
   name='onnxruntime',
@@ -77,6 +84,13 @@ nix_onnxruntime = package(
     nix_installer,
     nix_abseil_cpp,
     nix_onednn,
+    nix_typing_extensions,
+    nix_mpmath,
+    nix_pygments,
+    nix_pluggy,
+    nix_iniconfig,
+    nix_ml_dtypes,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform, high performance scoring engine for ML models',

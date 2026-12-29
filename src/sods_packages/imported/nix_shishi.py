@@ -10,6 +10,8 @@ from sods_packages.imported.nix_gnutls import nix_gnutls
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_nettle import nix_nettle
 
 nix_shishi = package(
   name='shishi',
@@ -29,6 +31,8 @@ nix_shishi = package(
     nix_libgcrypt,
     nix_libgpg_error,
     nix_libtasn1,
+    nix_gmp_with_cxx,
+    nix_nettle,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of the Kerberos 5 network security system',
