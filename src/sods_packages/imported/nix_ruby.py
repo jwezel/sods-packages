@@ -6,6 +6,7 @@ from sods.pkgs import zlib
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_libyaml import nix_libyaml
 
 nix_ruby = package(
   name='ruby',
@@ -21,9 +22,9 @@ nix_ruby = package(
     Text('--disable-install-doc'),
     Text('--disable-yjit'),
     Text('--without-gmp'),
-    Text('--with-out-ext=openssl,psych,fiddle'),
+    Text('--with-out-ext=openssl,fiddle'),
   ),
-  inputs=(zlib,),
+  inputs=(zlib, nix_libyaml),
   impure_host_toolchain=True,
   synopsis='Object-oriented language for quick and easy programming',
   home_page='https://www.ruby-lang.org/',

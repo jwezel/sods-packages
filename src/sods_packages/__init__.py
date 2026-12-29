@@ -3895,6 +3895,7 @@ from sods_packages.imported.nix_ab_av1 import nix_ab_av1
 from sods_packages.imported.nix_aba import nix_aba
 from sods_packages.imported.nix_abaddon import nix_abaddon
 from sods_packages.imported.nix_abbaye_des_morts import nix_abbaye_des_morts
+from sods_packages.imported.nix_abbrev import nix_abbrev
 from sods_packages.imported.nix_abc_verifier import nix_abc_verifier
 from sods_packages.imported.nix_abcde import nix_abcde
 from sods_packages.imported.nix_abcl import nix_abcl
@@ -13210,6 +13211,7 @@ from sods_packages.imported.nix_highfive import nix_highfive
 from sods_packages.imported.nix_highfive_mpi import nix_highfive_mpi
 from sods_packages.imported.nix_highlight import nix_highlight
 from sods_packages.imported.nix_highlight_pointer import nix_highlight_pointer
+from sods_packages.imported.nix_highline import nix_highline
 from sods_packages.imported.nix_highs import nix_highs
 from sods_packages.imported.nix_highscore import nix_highscore
 from sods_packages.imported.nix_highscore_blastem import nix_highscore_blastem
@@ -23500,6 +23502,7 @@ from sods_packages.imported.nix_rbspy import nix_rbspy
 from sods_packages.imported.nix_rbw import nix_rbw
 from sods_packages.imported.nix_rc import nix_rc
 from sods_packages.imported.nix_rc_9front import nix_rc_9front
+from sods_packages.imported.nix_rchardet import nix_rchardet
 from sods_packages.imported.nix_rclip import nix_rclip
 from sods_packages.imported.nix_rclone import nix_rclone
 from sods_packages.imported.nix_rclone_browser import nix_rclone_browser
@@ -23583,6 +23586,7 @@ from sods_packages.imported.nix_rebuilderd import nix_rebuilderd
 from sods_packages.imported.nix_recaf_launcher import nix_recaf_launcher
 from sods_packages.imported.nix_recaptcha import nix_recaptcha
 from sods_packages.imported.nix_recastai import nix_recastai
+from sods_packages.imported.nix_reckon import nix_reckon
 from sods_packages.imported.nix_reco import nix_reco
 from sods_packages.imported.nix_recode import nix_recode
 from sods_packages.imported.nix_recoll import nix_recoll
@@ -23935,6 +23939,8 @@ from sods_packages.imported.nix_rubberband import nix_rubberband
 from sods_packages.imported.nix_rubberband_4_0_0 import nix_rubberband_4_0_0
 from sods_packages.imported.nix_rubicon_x import nix_rubicon_x
 from sods_packages.imported.nix_ruby import nix_ruby
+from sods_packages.imported.nix_ruby_csv import nix_ruby_csv
+from sods_packages.imported.nix_ruby_matrix import nix_ruby_matrix
 from sods_packages.imported.nix_ruff import nix_ruff
 from sods_packages.imported.nix_runc import nix_runc
 from sods_packages.imported.nix_runs import nix_runs
@@ -29395,6 +29401,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aba', nix_aba),
   ('abaddon', nix_abaddon),
   ('abbaye-des-morts', nix_abbaye_des_morts),
+  ('abbrev', nix_abbrev),
   ('abc-verifier', nix_abc_verifier),
   ('abcde', nix_abcde),
   ('abcl', nix_abcl),
@@ -38710,6 +38717,7 @@ PACKAGES: Map[str, Package] = Map([
   ('highfive-mpi', nix_highfive_mpi),
   ('highlight', nix_highlight),
   ('highlight-pointer', nix_highlight_pointer),
+  ('highline', nix_highline),
   ('highs', nix_highs),
   ('highscore', nix_highscore),
   ('highscore-blastem', nix_highscore_blastem),
@@ -49000,6 +49008,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rbw', nix_rbw),
   ('rc', nix_rc),
   ('rc-9front', nix_rc_9front),
+  ('rchardet', nix_rchardet),
   ('rclip', nix_rclip),
   ('rclone', nix_rclone),
   ('rclone-browser', nix_rclone_browser),
@@ -49083,6 +49092,7 @@ PACKAGES: Map[str, Package] = Map([
   ('recaf-launcher', nix_recaf_launcher),
   ('recaptcha', nix_recaptcha),
   ('recastai', nix_recastai),
+  ('reckon', nix_reckon),
   ('reco', nix_reco),
   ('recode', nix_recode),
   ('recoll', nix_recoll),
@@ -49435,6 +49445,8 @@ PACKAGES: Map[str, Package] = Map([
   ('rubberband-4.0.0', nix_rubberband_4_0_0),
   ('rubicon-x', nix_rubicon_x),
   ('ruby', nix_ruby),
+  ('ruby-csv', nix_ruby_csv),
+  ('ruby-matrix', nix_ruby_matrix),
   ('ruff', nix_ruff),
   ('runc', nix_runc),
   ('runs', nix_runs),

@@ -23372,6 +23372,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_abbaye_des_morts"
   },
+  "abbrev": {
+    "attr": "abbrev",
+    "module": "nix_abbrev",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_abbrev"
+  },
   "abc-verifier": {
     "attr": "abc-verifier",
     "module": "nix_abc_verifier",
@@ -80875,6 +80881,12 @@
     "module": "nix_highlight_pointer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_highlight_pointer"
+  },
+  "highline": {
+    "attr": "highline",
+    "module": "nix_highline",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_highline"
   },
   "highs": {
     "attr": "highs",
@@ -144315,6 +144327,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rc_9front"
   },
+  "rchardet": {
+    "attr": "rchardet",
+    "module": "nix_rchardet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rchardet"
+  },
   "rclip": {
     "attr": "rclip",
     "module": "nix_rclip",
@@ -144818,6 +144836,12 @@
     "module": "nix_recastai",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_recastai"
+  },
+  "reckon": {
+    "attr": "reckon",
+    "module": "nix_reckon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reckon"
   },
   "reco": {
     "attr": "reco",
@@ -146960,6 +146984,18 @@
     "module": "nix_ruby",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ruby"
+  },
+  "ruby-csv": {
+    "attr": "ruby-csv",
+    "module": "nix_ruby_csv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ruby_csv"
+  },
+  "ruby-matrix": {
+    "attr": "ruby-matrix",
+    "module": "nix_ruby_matrix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ruby_matrix"
   },
   "ruff": {
     "attr": "dependency:/nix/store/94r8dx53dhy3xilq5z2f9m2xhgwspchk-python3.14-ruff-0.17.4.drv",
