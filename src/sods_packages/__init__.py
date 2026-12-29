@@ -25822,10 +25822,31 @@ from sods_packages.imported.nix_sing_geosite import nix_sing_geosite
 from sods_packages.imported.nix_single_file_cli import nix_single_file_cli
 from sods_packages.imported.nix_singleton_bool import nix_singleton_bool
 from sods_packages.imported.nix_singular import nix_singular
+from sods_packages.imported.nix_singularity_ce import nix_singularity_ce
+from sods_packages.imported.nix_sinit import nix_sinit
+from sods_packages.imported.nix_sink_rotate import nix_sink_rotate
+from sods_packages.imported.nix_siomon import nix_siomon
+from sods_packages.imported.nix_sioyek import nix_sioyek
 from sods_packages.imported.nix_sip import nix_sip
+from sods_packages.imported.nix_sipcalc import nix_sipcalc
+from sods_packages.imported.nix_sipexer import nix_sipexer
+from sods_packages.imported.nix_sipp import nix_sipp
+from sods_packages.imported.nix_sipsak import nix_sipsak
+from sods_packages.imported.nix_sipvicious import nix_sipvicious
+from sods_packages.imported.nix_sirial import nix_sirial
+from sods_packages.imported.nix_sirikali import nix_sirikali
+from sods_packages.imported.nix_siril import nix_siril
 from sods_packages.imported.nix_sirit import nix_sirit
+from sods_packages.imported.nix_sirula import nix_sirula
+from sods_packages.imported.nix_sis import nix_sis
+from sods_packages.imported.nix_sish import nix_sish
+from sods_packages.imported.nix_sispmctl import nix_sispmctl
+from sods_packages.imported.nix_sit import nix_sit
+from sods_packages.imported.nix_sitelen_seli_kiwen import nix_sitelen_seli_kiwen
+from sods_packages.imported.nix_sitespeed_io import nix_sitespeed_io
 from sods_packages.imported.nix_six import nix_six
 from sods_packages.imported.nix_six_1_16_0 import nix_six_1_16_0
+from sods_packages.imported.nix_six_sines import nix_six_sines
 from sods_packages.imported.nix_skalibs import nix_skalibs
 from sods_packages.imported.nix_skein import nix_skein
 from sods_packages.imported.nix_skeletest import nix_skeletest
@@ -52931,10 +52952,31 @@ PACKAGES: Map[str, Package] = Map([
   ('single-file-cli', nix_single_file_cli),
   ('singleton-bool', nix_singleton_bool),
   ('singular', nix_singular),
+  ('singularity-ce', nix_singularity_ce),
+  ('sinit', nix_sinit),
+  ('sink-rotate', nix_sink_rotate),
+  ('siomon', nix_siomon),
+  ('sioyek', nix_sioyek),
   ('sip', nix_sip),
+  ('sipcalc', nix_sipcalc),
+  ('sipexer', nix_sipexer),
+  ('sipp', nix_sipp),
+  ('sipsak', nix_sipsak),
+  ('sipvicious', nix_sipvicious),
+  ('sirial', nix_sirial),
+  ('sirikali', nix_sirikali),
+  ('siril', nix_siril),
   ('sirit', nix_sirit),
+  ('sirula', nix_sirula),
+  ('sis', nix_sis),
+  ('sish', nix_sish),
+  ('sispmctl', nix_sispmctl),
+  ('sit', nix_sit),
+  ('sitelen-seli-kiwen', nix_sitelen_seli_kiwen),
+  ('sitespeed-io', nix_sitespeed_io),
   ('six', nix_six),
   ('six-1.16.0', nix_six_1_16_0),
+  ('six-sines', nix_six_sines),
   ('skalibs', nix_skalibs),
   ('skein', nix_skein),
   ('skeletest', nix_skeletest),

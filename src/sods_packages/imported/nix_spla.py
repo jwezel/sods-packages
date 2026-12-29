@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_openmpi import nix_openmpi
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_spla = package(
   name='spla',
@@ -20,6 +21,7 @@ nix_spla = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_openmpi,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Specialized Parallel Linear Algebra, providing distributed GEMM functionality for specific matrix distributions with optional GPU acceleration',

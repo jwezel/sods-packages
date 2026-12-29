@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_scalapack import nix_scalapack
 from sods_packages.imported.nix_openmpi import nix_openmpi
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_COSTA = package(
   name='COSTA',
@@ -21,6 +22,7 @@ nix_COSTA = package(
   inputs=(
     nix_scalapack,
     nix_openmpi,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Distributed Communication-Optimal Shuffle and Transpose Algorithm',

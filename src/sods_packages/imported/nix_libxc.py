@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libxc = package(
   name='libxc',
@@ -20,6 +22,8 @@ nix_libxc = package(
   outputs=('out', 'dev'),
   inputs=(
     nix_perl,
+    nix_libxcrypt,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library of exchange-correlation functionals for density-functional theory',

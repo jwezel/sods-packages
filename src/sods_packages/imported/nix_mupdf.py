@@ -28,6 +28,11 @@ from sods_packages.imported.nix_nghttp2 import nix_nghttp2
 from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
 from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
 
 nix_mupdf = package(
   name='mupdf',
@@ -65,6 +70,11 @@ nix_mupdf = package(
     nix_ngtcp2,
     nix_nghttp3,
     nix_libpng_apng,
+    nix_libglvnd,
+    nix_libxau,
+    nix_libxrender,
+    nix_xorgproto,
+    nix_libxfixes,
   ),
   impure_host_toolchain=True,
   synopsis='Lightweight PDF, XPS, and E-book viewer and toolkit written in portable C',

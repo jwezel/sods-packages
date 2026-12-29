@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_openmpi import nix_openmpi
 
 nix_fftw_double = package(
   name='fftw-double',
@@ -16,6 +17,9 @@ nix_fftw_double = package(
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   outputs=('out', 'dev', 'man', 'info'),
+  inputs=(
+    nix_openmpi,
+  ),
   impure_host_toolchain=True,
   synopsis='Fastest Fourier Transform in the West library',
   home_page='https://www.fftw.org/',

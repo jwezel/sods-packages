@@ -24,6 +24,8 @@ from sods_packages.imported.nix_SpFFT import nix_SpFFT
 from sods_packages.imported.nix_spglib import nix_spglib
 from sods_packages.imported.nix_openmpi import nix_openmpi
 from sods_packages.imported.nix_eigen import nix_eigen
+from sods_packages.imported.nix_mstore import nix_mstore
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_SIRIUS = package(
   name='SIRIUS',
@@ -58,6 +60,8 @@ nix_SIRIUS = package(
     nix_spglib,
     nix_openmpi,
     nix_eigen,
+    nix_mstore,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Domain specific library for electronic structure calculations',

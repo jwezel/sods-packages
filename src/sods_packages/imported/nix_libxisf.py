@@ -8,6 +8,7 @@ from sods_packages.imported.nix_pugixml import nix_pugixml
 from sods.pkgs import zlib
 from sods_packages.imported.nix_lz4 import nix_lz4
 from sods.pkgs import zstd
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libxisf = package(
   name='libxisf',
@@ -25,6 +26,7 @@ nix_libxisf = package(
     zlib,
     nix_lz4,
     zstd,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library to load and write XISF format from PixInsight',

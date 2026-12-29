@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_sirit = package(
   name='sirit',
@@ -19,6 +21,8 @@ nix_sirit = package(
   build_system=cmake_build_system,
   inputs=(
     nix_spirv_headers,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Runtime SPIR-V assembler',

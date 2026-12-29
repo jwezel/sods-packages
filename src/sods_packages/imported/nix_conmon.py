@@ -8,6 +8,8 @@ from sods_packages.imported.nix_libseccomp import nix_libseccomp
 from sods_packages.imported.nix_systemd_minimal import nix_systemd_minimal
 from sods_packages.imported.nix_glibc import nix_glibc
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_conmon = package(
   name='conmon',
@@ -28,6 +30,8 @@ nix_conmon = package(
     nix_systemd_minimal,
     nix_glibc,
     nix_glib,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='OCI container runtime monitor',
