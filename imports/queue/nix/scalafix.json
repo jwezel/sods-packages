@@ -1,0 +1,51 @@
+{
+  "attr": "scalafix",
+  "error": "scalafix: missing source metadata",
+  "metadata": {
+    "attr": "scalafix",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/9vgscgdr4a7l9p99f1ga65z7ghxz7s5x-scalafix-0.12.0.drv": {
+        "attr": "scalafix",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Refactoring and linting tool for Scala",
+        "doCheck": false,
+        "drvPath": "/nix/store/9vgscgdr4a7l9p99f1ga65z7ghxz7s5x-scalafix-0.12.0.drv",
+        "homepage": "https://scalacenter.github.io/scalafix/",
+        "license": "BSD-3-Clause",
+        "name": "scalafix-0.12.0",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "scalafix",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "0.12.0"
+      }
+    },
+    "description": "Refactoring and linting tool for Scala",
+    "doCheck": false,
+    "drvPath": "/nix/store/9vgscgdr4a7l9p99f1ga65z7ghxz7s5x-scalafix-0.12.0.drv",
+    "homepage": "https://scalacenter.github.io/scalafix/",
+    "license": "BSD-3-Clause",
+    "name": "scalafix-0.12.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "scalafix",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "0.12.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

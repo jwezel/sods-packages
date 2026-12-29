@@ -63,6 +63,7 @@ from sods_packages.imported.nix_libdeflate import nix_libdeflate
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_ghostscript_with_X import nix_ghostscript_with_X
 
 nix_imagemagick = package(
   name='imagemagick',
@@ -137,6 +138,7 @@ nix_imagemagick = package(
     nix_libxml2,
     nix_gdk_pixbuf,
     nix_libffi,
+    nix_ghostscript_with_X,
   ),
   impure_host_toolchain=True,
   synopsis='Software suite to create, edit, compose, or convert bitmap images',

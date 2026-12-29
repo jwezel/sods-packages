@@ -4,6 +4,56 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_fpdf2 import nix_fpdf2
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_hypothesis import nix_hypothesis
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_pytest_xdist import nix_pytest_xdist
+from sods_packages.imported.nix_img2pdf import nix_img2pdf
+from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_pdfminer_six import nix_pdfminer_six
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_reportlab import nix_reportlab
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pikepdf import nix_pikepdf
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_hatch_vcs import nix_hatch_vcs
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_uharfbuzz import nix_uharfbuzz
+from sods_packages.imported.nix_defusedxml import nix_defusedxml
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_ocrmypdf = package(
   name='ocrmypdf',
@@ -17,6 +67,58 @@ nix_ocrmypdf = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_rich,
+    nix_fpdf2,
+    nix_vcs_versioning,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_hypothesis,
+    nix_cryptography,
+    nix_pillow,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_pytest_xdist,
+    nix_img2pdf,
+    nix_fonttools,
+    nix_editables,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_pdfminer_six,
+    nix_mdurl,
+    nix_lxml,
+    nix_referencing,
+    nix_reportlab,
+    nix_installer,
+    nix_pikepdf,
+    nix_markdown_it_py,
+    nix_setuptools_scm,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_jsonschema_specifications,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_hatch_vcs,
+    nix_pydantic,
+    nix_cffi,
+    nix_uharfbuzz,
+    nix_defusedxml,
+    nix_tomlkit,
+    nix_ply,
+    nix_python3,
+    nix_pytest,
+    nix_jsonpath_ng,
+    nix_rpds_py,
+    nix_pycparser,
+    nix_hatchling,
+    nix_pydantic_core,
+  ),
   impure_host_toolchain=True,
   synopsis='Adds an OCR text layer to scanned PDF files, allowing them to be searched',
   home_page='https://github.com/ocrmypdf/OCRmyPDF',

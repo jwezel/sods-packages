@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_MockModule import nix_Test_MockModule
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
+from sods_packages.imported.nix_SUPER import nix_SUPER
 
 nix_Archive_Zip = package(
   name='Archive-Zip',
@@ -21,6 +24,9 @@ nix_Archive_Zip = package(
   inputs=(
     nix_perl,
     nix_Test_MockModule,
+    nix_libxcrypt,
+    nix_Sub_Identify,
+    nix_SUPER,
   ),
   impure_host_toolchain=True,
   synopsis='Provide an interface to ZIP archive files',

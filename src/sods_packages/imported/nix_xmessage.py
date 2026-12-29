@@ -6,6 +6,11 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libxaw import nix_libxaw
 from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxmu import nix_libxmu
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_xmessage = package(
   name='xmessage',
@@ -21,6 +26,11 @@ nix_xmessage = package(
   inputs=(
     nix_libxaw,
     nix_libxt,
+    nix_libice,
+    nix_libsm,
+    nix_libx11,
+    nix_libxmu,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Display a message or query in a window',

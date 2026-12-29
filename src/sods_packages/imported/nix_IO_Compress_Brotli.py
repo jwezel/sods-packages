@@ -8,6 +8,7 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_brotli import nix_brotli
 from sods_packages.imported.nix_File_Slurper import nix_File_Slurper
 from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_IO_Compress_Brotli = package(
   name='IO-Compress-Brotli',
@@ -25,6 +26,7 @@ nix_IO_Compress_Brotli = package(
     nix_brotli,
     nix_File_Slurper,
     nix_Getopt_Long,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Write Brotli buffers/streams',

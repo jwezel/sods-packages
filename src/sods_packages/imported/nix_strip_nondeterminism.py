@@ -8,6 +8,7 @@ from sods_packages.imported.nix_Sub_Override import nix_Sub_Override
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Archive_Zip import nix_Archive_Zip
 from sods_packages.imported.nix_Archive_Cpio import nix_Archive_Cpio
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_strip_nondeterminism = package(
   name='strip-nondeterminism',
@@ -26,6 +27,7 @@ nix_strip_nondeterminism = package(
     nix_perl,
     nix_Archive_Zip,
     nix_Archive_Cpio,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Perl module for stripping bits of non-deterministic information',

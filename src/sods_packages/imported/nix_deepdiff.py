@@ -4,6 +4,33 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_uuid6 import nix_uuid6
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pandas import nix_pandas
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_polars import nix_polars
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_orjson import nix_orjson
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_flit_core import nix_flit_core
+from sods_packages.imported.nix_tomli_w import nix_tomli_w
+from sods_packages.imported.nix_jsonpickle import nix_jsonpickle
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_deepdiff = package(
   name='deepdiff',
@@ -17,6 +44,35 @@ nix_deepdiff = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_uuid6,
+    nix_packaging,
+    nix_six,
+    nix_pandas,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_wheel,
+    nix_iniconfig,
+    nix_polars,
+    nix_click,
+    nix_pyyaml,
+    nix_installer,
+    nix_orjson,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_pytz,
+    nix_numpy,
+    nix_pydantic,
+    nix_flit_core,
+    nix_tomli_w,
+    nix_jsonpickle,
+    nix_tzdata,
+    nix_python3,
+    nix_pytest,
+    nix_pydantic_core,
+  ),
   impure_host_toolchain=True,
   synopsis='Deep Difference and Search of any Python object/data',
   home_page='https://github.com/qlustered/deepdiff',

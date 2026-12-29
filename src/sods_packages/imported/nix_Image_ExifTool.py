@@ -9,6 +9,11 @@ from sods_packages.imported.nix_Compress_Raw_Lzma import nix_Compress_Raw_Lzma
 from sods_packages.imported.nix_Archive_Zip import nix_Archive_Zip
 from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
 from sods_packages.imported.nix_IO_Compress_Brotli import nix_IO_Compress_Brotli
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
+from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
+from sods_packages.imported.nix_File_Slurper import nix_File_Slurper
+from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
 
 nix_Image_ExifTool = package(
   name='Image-ExifTool',
@@ -28,6 +33,11 @@ nix_Image_ExifTool = package(
     nix_Archive_Zip,
     nix_IO_Compress,
     nix_IO_Compress_Brotli,
+    nix_libxcrypt,
+    nix_Compress_Raw_Bzip2,
+    nix_Compress_Raw_Zlib,
+    nix_File_Slurper,
+    nix_Getopt_Long,
   ),
   impure_host_toolchain=True,
   synopsis='Tool to read, write and edit EXIF meta information',

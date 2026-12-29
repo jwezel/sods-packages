@@ -12,6 +12,31 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_packaging import nix_packaging
 from sods_packages.imported.nix_wheel import nix_wheel
 from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pandas import nix_pandas
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_opencv import nix_opencv
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_chardet import nix_chardet
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pdfminer_six import nix_pdfminer_six
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_openpyxl import nix_openpyxl
+from sods_packages.imported.nix_qrcode import nix_qrcode
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_tabulate import nix_tabulate
+from sods_packages.imported.nix_uharfbuzz import nix_uharfbuzz
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_et_xmlfile import nix_et_xmlfile
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_fpdf2 = package(
   name='fpdf2',
@@ -34,6 +59,31 @@ nix_fpdf2 = package(
     nix_packaging,
     nix_wheel,
     nix_installer,
+    nix_six,
+    nix_pandas,
+    nix_charset_normalizer,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_opencv,
+    nix_python_dateutil,
+    nix_chardet,
+    nix_iniconfig,
+    nix_brotli,
+    nix_click,
+    nix_pdfminer_six,
+    nix_lxml,
+    nix_openpyxl,
+    nix_qrcode,
+    nix_pytz,
+    nix_numpy,
+    nix_cffi,
+    nix_tabulate,
+    nix_uharfbuzz,
+    nix_tzdata,
+    nix_et_xmlfile,
+    nix_pytest,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Simple PDF generation for Python',

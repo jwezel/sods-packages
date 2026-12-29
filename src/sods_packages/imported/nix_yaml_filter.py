@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libyaml import nix_libyaml
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_yaml_filter = package(
   name='yaml-filter',
@@ -19,6 +20,7 @@ nix_yaml_filter = package(
   build_system=cmake_build_system,
   inputs=(
     nix_libyaml,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='YAML document filtering for libyaml',

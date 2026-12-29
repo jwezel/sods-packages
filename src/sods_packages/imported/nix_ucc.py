@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libtool import nix_libtool
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_ucx import nix_ucx
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_ucc = package(
   name='ucc',
@@ -27,6 +28,7 @@ nix_ucc = package(
     nix_autoconf,
     nix_automake,
     nix_ucx,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Collective communication operations API',

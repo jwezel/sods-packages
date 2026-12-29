@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_SUPER = package(
   name='SUPER',
@@ -23,6 +24,7 @@ nix_SUPER = package(
     nix_perl,
     nix_Sub_Identify,
     nix_Module_Build,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Control superclass method dispatch',

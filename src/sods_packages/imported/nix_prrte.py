@@ -15,6 +15,9 @@ from sods.pkgs import flex
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_hwloc import nix_hwloc
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pciutils import nix_pciutils
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_prrte = package(
   name='prrte',
@@ -44,6 +47,9 @@ nix_prrte = package(
     nix_automake,
     nix_hwloc,
     nix_python3,
+    nix_pciutils,
+    nix_gnum4,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='PMIx Reference Runtime Environment',

@@ -14,6 +14,17 @@ from sods_packages.imported.nix_pynacl import nix_pynacl
 from sods_packages.imported.nix_deprecated import nix_deprecated
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_pygithub = package(
   name='pygithub',
@@ -38,6 +49,17 @@ nix_pygithub = package(
     nix_deprecated,
     nix_requests,
     nix_python3,
+    nix_packaging,
+    nix_idna,
+    nix_vcs_versioning,
+    nix_wrapt,
+    nix_charset_normalizer,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_installer,
+    nix_cffi,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Python library to access the GitHub API v3',

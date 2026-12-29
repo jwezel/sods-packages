@@ -17,6 +17,8 @@ from sods_packages.imported.nix_libevent import nix_libevent
 from sods_packages.imported.nix_libfabric import nix_libfabric
 from sods_packages.imported.nix_hwloc import nix_hwloc
 from sods_packages.imported.nix_ucx import nix_ucx
+from sods_packages.imported.nix_pciutils import nix_pciutils
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_openmpi = package(
   name='openmpi',
@@ -42,6 +44,8 @@ nix_openmpi = package(
     nix_libfabric,
     nix_hwloc,
     nix_ucx,
+    nix_pciutils,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Open source MPI-3 implementation',

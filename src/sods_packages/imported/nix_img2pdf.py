@@ -4,6 +4,72 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_nss import nix_nss
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
+from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_Image_ExifTool import nix_Image_ExifTool
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_Compress_Raw_Lzma import nix_Compress_Raw_Lzma
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_ghostscript_with_X import nix_ghostscript_with_X
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_poppler_utils import nix_poppler_utils
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_mupdf import nix_mupdf
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pikepdf import nix_pikepdf
+from sods_packages.imported.nix_File_Slurper import nix_File_Slurper
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_Archive_Zip import nix_Archive_Zip
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fftw_double import nix_fftw_double
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_netpbm import nix_netpbm
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_flit_core import nix_flit_core
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_lcms2 import nix_lcms2
+from sods_packages.imported.nix_scipy import nix_scipy
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_Getopt_Long import nix_Getopt_Long
+from sods_packages.imported.nix_IO_Compress_Brotli import nix_IO_Compress_Brotli
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_openjpeg import nix_openjpeg
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_imagemagick import nix_imagemagick
 
 nix_img2pdf = package(
   name='img2pdf',
@@ -17,6 +83,74 @@ nix_img2pdf = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_krb5,
+    nix_expat,
+    nix_nss,
+    nix_libice,
+    nix_Compress_Raw_Bzip2,
+    nix_curl,
+    nix_Image_ExifTool,
+    nix_libsm,
+    nix_publicsuffix_list,
+    nix_pillow,
+    nix_pygments,
+    nix_pluggy,
+    nix_brotli,
+    nix_gettext,
+    nix_Compress_Raw_Zlib,
+    nix_libxcb,
+    nix_wheel,
+    nix_libxext,
+    nix_freetype,
+    nix_iniconfig,
+    nix_libx11,
+    nix_Compress_Raw_Lzma,
+    nix_lerc,
+    nix_ghostscript_with_X,
+    nix_libxt,
+    nix_poppler_utils,
+    nix_libssh2,
+    nix_libpsl,
+    nix_lxml,
+    nix_mupdf,
+    nix_installer,
+    nix_pikepdf,
+    nix_File_Slurper,
+    nix_libwebp,
+    nix_Archive_Zip,
+    nix_libxau,
+    nix_fftw_double,
+    nix_fontconfig,
+    nix_IO_Compress,
+    nix_nghttp2,
+    nix_netpbm,
+    nix_numpy,
+    nix_libxrender,
+    nix_flit_core,
+    nix_ngtcp2,
+    nix_lcms2,
+    nix_scipy,
+    nix_libtiff,
+    nix_openssl,
+    nix_nspr,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_Getopt_Long,
+    nix_IO_Compress_Brotli,
+    nix_cairo,
+    nix_python3,
+    nix_nghttp3,
+    nix_pytest,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_openjpeg,
+    nix_libffi,
+    nix_libjpeg_turbo,
+    nix_imagemagick,
+  ),
   impure_host_toolchain=True,
   synopsis='Convert images to PDF via direct JPEG inclusion',
   home_page='https://gitlab.mister-muffin.de/josch/img2pdf',

@@ -14,6 +14,13 @@ from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
 from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_graalvm_ce = package(
   name='graalvm-ce',
@@ -36,6 +43,13 @@ nix_graalvm_ce = package(
     nix_libxrender,
     nix_alsa_lib,
     nix_libxi,
+    nix_expat,
+    nix_brotli,
+    nix_freetype,
+    nix_libxau,
+    nix_xorgproto,
+    nix_libxfixes,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='High-Performance Polyglot VM',

@@ -1,0 +1,63 @@
+{
+  "attr": "scalafmt",
+  "error": "scalafmt: missing source metadata",
+  "metadata": {
+    "attr": "scalafmt",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/fm07xmk653xxv0n258qajhiicp4mbzkn-scalafmt-3.11.5.drv": {
+        "attr": "scalafmt",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Opinionated code formatter for Scala",
+        "doCheck": false,
+        "drvPath": "/nix/store/fm07xmk653xxv0n258qajhiicp4mbzkn-scalafmt-3.11.5.drv",
+        "homepage": "http://scalameta.org/scalafmt",
+        "license": "Apache-2.0",
+        "name": "scalafmt-3.11.5",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [
+          "x86_64-linux",
+          "aarch64-linux",
+          "powerpc64le-linux",
+          "riscv64-linux",
+          "aarch64-darwin"
+        ],
+        "pname": "scalafmt",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "3.11.5"
+      }
+    },
+    "description": "Opinionated code formatter for Scala",
+    "doCheck": false,
+    "drvPath": "/nix/store/fm07xmk653xxv0n258qajhiicp4mbzkn-scalafmt-3.11.5.drv",
+    "homepage": "http://scalameta.org/scalafmt",
+    "license": "Apache-2.0",
+    "name": "scalafmt-3.11.5",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [
+      "x86_64-linux",
+      "aarch64-linux",
+      "powerpc64le-linux",
+      "riscv64-linux",
+      "aarch64-darwin"
+    ],
+    "pname": "scalafmt",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "3.11.5"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

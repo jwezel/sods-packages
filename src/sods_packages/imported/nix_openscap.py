@@ -35,6 +35,44 @@ from sods_packages.imported.nix_xmlsec import nix_xmlsec
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_XML_XPath import nix_XML_XPath
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_WWW_RobotRules import nix_WWW_RobotRules
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_HTTP_Message import nix_HTTP_Message
+from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
+from sods_packages.imported.nix_Net_HTTP import nix_Net_HTTP
+from sods_packages.imported.nix_LWP_MediaTypes import nix_LWP_MediaTypes
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_HTTP_Cookies import nix_HTTP_Cookies
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
+from sods_packages.imported.nix_IO_HTML import nix_IO_HTML
+from sods_packages.imported.nix_generic_deriving import nix_generic_deriving
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_HTTP_Negotiate import nix_HTTP_Negotiate
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_libwww_perl import nix_libwww_perl
+from sods_packages.imported.nix_Encode_Locale import nix_Encode_Locale
+from sods_packages.imported.nix_File_Listing import nix_File_Listing
+from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
+from sods_packages.imported.nix_TimeDate import nix_TimeDate
+from sods_packages.imported.nix_elfutils import nix_elfutils
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_XML_Parser import nix_XML_Parser
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_URI import nix_URI
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_HTML_Parser import nix_HTML_Parser
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_HTTP_Date import nix_HTTP_Date
+from sods_packages.imported.nix_HTTP_CookieJar import nix_HTTP_CookieJar
+from sods_packages.imported.nix_HTML_Tagset import nix_HTML_Tagset
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_openscap = package(
   name='openscap',
@@ -79,6 +117,44 @@ nix_openscap = package(
     nix_python3,
     nix_libxml2,
     nix_XML_XPath,
+    nix_krb5,
+    nix_WWW_RobotRules,
+    nix_libxcrypt,
+    nix_HTTP_Message,
+    nix_Compress_Raw_Bzip2,
+    nix_Net_HTTP,
+    nix_LWP_MediaTypes,
+    nix_publicsuffix_list,
+    nix_HTTP_Cookies,
+    nix_brotli,
+    nix_gettext,
+    nix_Compress_Raw_Zlib,
+    nix_IO_HTML,
+    nix_generic_deriving,
+    nix_libssh2,
+    nix_HTTP_Negotiate,
+    nix_libpsl,
+    nix_Try_Tiny,
+    nix_libwww_perl,
+    nix_Encode_Locale,
+    nix_File_Listing,
+    nix_IO_Compress,
+    nix_nghttp2,
+    nix_MIME_Base32,
+    nix_TimeDate,
+    nix_elfutils,
+    nix_Clone,
+    nix_ngtcp2,
+    nix_XML_Parser,
+    nix_cmake,
+    nix_URI,
+    nix_th_abstraction,
+    nix_HTML_Parser,
+    nix_nghttp3,
+    nix_HTTP_Date,
+    nix_HTTP_CookieJar,
+    nix_HTML_Tagset,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='NIST Certified SCAP 1.2 toolkit',

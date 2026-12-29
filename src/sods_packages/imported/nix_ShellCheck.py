@@ -10,6 +10,7 @@ from sods_packages.imported.nix_regex_tdfa import nix_regex_tdfa
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_aeson import nix_aeson
 from sods_packages.imported.nix_fgl import nix_fgl
+from sods_packages.imported.nix_pandoc_cli import nix_pandoc_cli
 
 nix_ShellCheck = package(
   name='ShellCheck',
@@ -29,6 +30,7 @@ nix_ShellCheck = package(
     nix_QuickCheck,
     nix_aeson,
     nix_fgl,
+    nix_pandoc_cli,
   ),
   impure_host_toolchain=True,
   synopsis='Shell script analysis tool',

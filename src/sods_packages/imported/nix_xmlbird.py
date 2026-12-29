@@ -8,6 +8,8 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_vala import nix_vala
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_xmlbird = package(
   name='xmlbird',
@@ -24,6 +26,8 @@ nix_xmlbird = package(
     nix_glib,
     nix_vala,
     nix_python3,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='XML parser for Vala and C programs',

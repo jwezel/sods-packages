@@ -8,6 +8,8 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Test_Warnings import nix_Test_Warnings
 from sods_packages.imported.nix_SUPER import nix_SUPER
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
 
 nix_Test_MockModule = package(
   name='Test-MockModule',
@@ -25,6 +27,8 @@ nix_Test_MockModule = package(
     nix_Module_Build,
     nix_Test_Warnings,
     nix_SUPER,
+    nix_libxcrypt,
+    nix_Sub_Identify,
   ),
   impure_host_toolchain=True,
   synopsis='Override subroutines in a module for unit testing',
