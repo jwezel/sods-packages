@@ -27692,14 +27692,29 @@ from sods_packages.imported.nix_swift_tools_protocols import nix_swift_tools_pro
 from sods_packages.imported.nix_swift_tools_support_core import nix_swift_tools_support_core
 from sods_packages.imported.nix_swiften import nix_swiften
 from sods_packages.imported.nix_swiftformat import nix_swiftformat
+from sods_packages.imported.nix_swiftlint import nix_swiftlint
 from sods_packages.imported.nix_swiftpm import nix_swiftpm
+from sods_packages.imported.nix_swiftshader import nix_swiftshader
 from sods_packages.imported.nix_swig import nix_swig
 from sods_packages.imported.nix_swig_3_0_9_forth import nix_swig_3_0_9_forth
 from sods_packages.imported.nix_swig_4_2_1 import nix_swig_4_2_1
+from sods_packages.imported.nix_swim import nix_swim
+from sods_packages.imported.nix_swingsane import nix_swingsane
+from sods_packages.imported.nix_swipe_guess import nix_swipe_guess
 from sods_packages.imported.nix_switchboard import nix_switchboard
+from sods_packages.imported.nix_switcheroo import nix_switcheroo
+from sods_packages.imported.nix_switcheroo_control import nix_switcheroo_control
+from sods_packages.imported.nix_switchfin import nix_switchfin
+from sods_packages.imported.nix_switchres import nix_switchres
 from sods_packages.imported.nix_sword import nix_sword
+from sods_packages.imported.nix_swpui import nix_swpui
 from sods_packages.imported.nix_swt import nix_swt
 from sods_packages.imported.nix_swtpm import nix_swtpm
+from sods_packages.imported.nix_sx import nix_sx
+from sods_packages.imported.nix_sx_go import nix_sx_go
+from sods_packages.imported.nix_sxcs import nix_sxcs
+from sods_packages.imported.nix_sxhkd import nix_sxhkd
+from sods_packages.imported.nix_sxiv import nix_sxiv
 from sods_packages.imported.nix_syb import nix_syb
 from sods_packages.imported.nix_sybil import nix_sybil
 from sods_packages.imported.nix_symex import nix_symex
@@ -56400,14 +56415,29 @@ PACKAGES: Map[str, Package] = Map([
   ('swift-tools-support-core', nix_swift_tools_support_core),
   ('swiften', nix_swiften),
   ('swiftformat', nix_swiftformat),
+  ('swiftlint', nix_swiftlint),
   ('swiftpm', nix_swiftpm),
+  ('swiftshader', nix_swiftshader),
   ('swig', nix_swig),
   ('swig-3.0.9-forth', nix_swig_3_0_9_forth),
   ('swig-4.2.1', nix_swig_4_2_1),
+  ('swim', nix_swim),
+  ('swingsane', nix_swingsane),
+  ('swipe-guess', nix_swipe_guess),
   ('switchboard', nix_switchboard),
+  ('switcheroo', nix_switcheroo),
+  ('switcheroo-control', nix_switcheroo_control),
+  ('switchfin', nix_switchfin),
+  ('switchres', nix_switchres),
   ('sword', nix_sword),
+  ('swpui', nix_swpui),
   ('swt', nix_swt),
   ('swtpm', nix_swtpm),
+  ('sx', nix_sx),
+  ('sx-go', nix_sx_go),
+  ('sxcs', nix_sxcs),
+  ('sxhkd', nix_sxhkd),
+  ('sxiv', nix_sxiv),
   ('syb', nix_syb),
   ('sybil', nix_sybil),
   ('symex', nix_symex),

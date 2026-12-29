@@ -4,6 +4,13 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_scdoc import nix_scdoc
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
 
 nix_awww = package(
   name='awww',
@@ -16,6 +23,15 @@ nix_awww = package(
     directory=True,
   ),
   build_system=cargo_build_system,
+  inputs=(
+    nix_wayland_scanner,
+    nix_libxkbcommon,
+    nix_rustc,
+    nix_lz4,
+    nix_scdoc,
+    nix_cargo,
+    nix_wayland_protocols,
+  ),
   impure_host_toolchain=True,
   synopsis='Efficient animated wallpaper daemon for wayland, controlled at runtime',
   home_page='https://codeberg.org/LGFae/awww',

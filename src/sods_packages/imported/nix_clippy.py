@@ -4,6 +4,9 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_clippy = package(
   name='clippy',
@@ -15,6 +18,11 @@ nix_clippy = package(
   ),
   build_system=cargo_build_system,
   outputs=('out', 'debug'),
+  inputs=(
+    nix_llvm,
+    nix_rustc,
+    nix_cargo,
+  ),
   impure_host_toolchain=True,
   synopsis='Bunch of lints to catch common mistakes and improve your Rust code',
   home_page='https://rust-lang.github.io/rust-clippy/',
