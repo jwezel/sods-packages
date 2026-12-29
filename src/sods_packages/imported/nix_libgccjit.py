@@ -15,6 +15,7 @@ from sods.pkgs import which
 from sods_packages.imported.nix_gmp import nix_gmp
 from sods_packages.imported.nix_autoconf_2_69 import nix_autoconf_2_69
 from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_autoconf import nix_autoconf
 
 nix_libgccjit = package(
   name='libgccjit',
@@ -39,6 +40,7 @@ nix_libgccjit = package(
     nix_gmp,
     nix_autoconf_2_69,
     nix_libxcrypt,
+    nix_autoconf,
   ),
   impure_host_toolchain=True,
   synopsis='GNU Compiler Collection, version 16.2.0',

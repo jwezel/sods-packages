@@ -8,6 +8,7 @@ from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_cmake import nix_cmake
 from sods_packages.imported.nix_meson import nix_meson
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_tomlplusplus = package(
   name='tomlplusplus',
@@ -25,6 +26,7 @@ nix_tomlplusplus = package(
     nix_cmake,
     nix_meson,
     nix_ninja,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='Header-only TOML config file parser and serializer for C++17',

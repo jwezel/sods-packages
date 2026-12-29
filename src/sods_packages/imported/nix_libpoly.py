@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libpoly = package(
   name='libpoly',
@@ -21,6 +22,7 @@ nix_libpoly = package(
   inputs=(
     nix_gmp_with_cxx,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C library for manipulating polynomials',

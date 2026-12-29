@@ -4,6 +4,74 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
+from sods_packages.imported.nix_sphinxcontrib_applehelp import nix_sphinxcontrib_applehelp
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_jaraco_classes import nix_jaraco_classes
+from sods_packages.imported.nix_pystemmer import nix_pystemmer
+from sods_packages.imported.nix_jaraco_collections import nix_jaraco_collections
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_sphinxcontrib_websupport import nix_sphinxcontrib_websupport
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_sphinx_basic_ng import nix_sphinx_basic_ng
+from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
+from sods_packages.imported.nix_myst_parser import nix_myst_parser
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_imagesize import nix_imagesize
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_chardet import nix_chardet
+from sods_packages.imported.nix_sphinxcontrib_jsmath import nix_sphinxcontrib_jsmath
+from sods_packages.imported.nix_boolean_py import nix_boolean_py
+from sods_packages.imported.nix_license_expression import nix_license_expression
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_sphinx import nix_sphinx
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_binaryornot import nix_binaryornot
+from sods_packages.imported.nix_sphinxcontrib_serializinghtml import nix_sphinxcontrib_serializinghtml
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_sphinxcontrib_htmlhelp import nix_sphinxcontrib_htmlhelp
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_sphinxcontrib_devhelp import nix_sphinxcontrib_devhelp
+from sods_packages.imported.nix_python_magic import nix_python_magic
+from sods_packages.imported.nix_distutils import nix_distutils
+from sods_packages.imported.nix_typer import nix_typer
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_pytest_lazy_fixtures import nix_pytest_lazy_fixtures
+from sods_packages.imported.nix_more_itertools import nix_more_itertools
+from sods_packages.imported.nix_furo import nix_furo
+from sods_packages.imported.nix_beautifulsoup4 import nix_beautifulsoup4
+from sods_packages.imported.nix_pbr import nix_pbr
+from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
+from sods_packages.imported.nix_freezegun import nix_freezegun
+from sods_packages.imported.nix_alabaster import nix_alabaster
+from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_mdit_py_plugins import nix_mdit_py_plugins
+from sods_packages.imported.nix_sphinxcontrib_qthelp import nix_sphinxcontrib_qthelp
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_accessible_pygments import nix_accessible_pygments
+from sods_packages.imported.nix_poetry_core import nix_poetry_core
+from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_soupsieve import nix_soupsieve
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_reuse = package(
   name='reuse',
@@ -17,6 +85,76 @@ nix_reuse = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'doc', 'man', 'dist'),
+  inputs=(
+    nix_jaraco_context,
+    nix_sphinxcontrib_applehelp,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_jaraco_classes,
+    nix_pystemmer,
+    nix_jaraco_collections,
+    nix_idna,
+    nix_sphinxcontrib_websupport,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_sphinx_basic_ng,
+    nix_snowballstemmer,
+    nix_myst_parser,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_imagesize,
+    nix_python_dateutil,
+    nix_annotated_doc,
+    nix_chardet,
+    nix_sphinxcontrib_jsmath,
+    nix_boolean_py,
+    nix_license_expression,
+    nix_nss_cacert,
+    nix_jaraco_text,
+    nix_wheel,
+    nix_iniconfig,
+    nix_sphinx,
+    nix_attrs,
+    nix_binaryornot,
+    nix_sphinxcontrib_serializinghtml,
+    nix_click,
+    nix_jaraco_functools,
+    nix_mdurl,
+    nix_markupsafe,
+    nix_pyyaml,
+    nix_sphinxcontrib_htmlhelp,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_sphinxcontrib_devhelp,
+    nix_python_magic,
+    nix_distutils,
+    nix_typer,
+    nix_jinja2,
+    nix_urllib3,
+    nix_pytest_lazy_fixtures,
+    nix_more_itertools,
+    nix_furo,
+    nix_beautifulsoup4,
+    nix_pbr,
+    nix_roman_numerals,
+    nix_freezegun,
+    nix_alabaster,
+    nix_docutils,
+    nix_babel,
+    nix_mdit_py_plugins,
+    nix_sphinxcontrib_qthelp,
+    nix_requests,
+    nix_tomlkit,
+    nix_python3,
+    nix_pytest,
+    nix_accessible_pygments,
+    nix_poetry_core,
+    nix_shellingham,
+    nix_soupsieve,
+    nix_certifi,
+  ),
   impure_host_toolchain=True,
   synopsis='Tool for compliance with the REUSE Initiative recommendations',
   home_page='https://codeberg.org/fsfe/reuse-tool',

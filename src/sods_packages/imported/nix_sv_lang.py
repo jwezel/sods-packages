@@ -10,6 +10,9 @@ from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_mimalloc import nix_mimalloc
 from sods_packages.imported.nix_catch2_3_16_1 import nix_catch2_3_16_1
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_catch2 import nix_catch2
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_sv_lang = package(
   name='sv-lang',
@@ -29,6 +32,9 @@ nix_sv_lang = package(
     nix_mimalloc,
     nix_catch2_3_16_1,
     nix_python3,
+    nix_cmake,
+    nix_catch2,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='SystemVerilog compiler and language services',

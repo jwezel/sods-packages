@@ -14,6 +14,8 @@ from sods.pkgs import bash
 from sods.pkgs import ncurses
 from sods.pkgs import flex
 from sods.pkgs import bison
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_iverilog = package(
   name='iverilog',
@@ -37,6 +39,8 @@ nix_iverilog = package(
     ncurses,
     flex,
     bison,
+    nix_gnum4,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Icarus Verilog compiler',

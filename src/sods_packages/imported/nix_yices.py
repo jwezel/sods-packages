@@ -9,6 +9,11 @@ from sods_packages.imported.nix_ncurses_abi5_compat import nix_ncurses_abi5_comp
 from sods_packages.imported.nix_gperf import nix_gperf
 from sods_packages.imported.nix_libpoly import nix_libpoly
 from sods_packages.imported.nix_cudd import nix_cudd
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_yices = package(
   name='yices',
@@ -27,6 +32,11 @@ nix_yices = package(
     nix_gperf,
     nix_libpoly,
     nix_cudd,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='High-performance theorem prover and SMT solver',

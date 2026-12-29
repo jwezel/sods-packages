@@ -12,6 +12,34 @@ from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_filelock import nix_filelock
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_dunamai import nix_dunamai
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_pyrate_limiter = package(
   name='pyrate-limiter',
@@ -34,6 +62,34 @@ nix_pyrate_limiter = package(
     nix_python3,
     nix_filelock,
     nix_hatchling,
+    nix_frozenlist,
+    nix_packaging,
+    nix_idna,
+    nix_execnet,
+    nix_pygments,
+    nix_pluggy,
+    nix_multidict,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_brotli,
+    nix_propcache,
+    nix_pycares,
+    nix_markupsafe,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_aiosignal,
+    nix_pathspec,
+    nix_jinja2,
+    nix_aiohappyeyeballs,
+    nix_dunamai,
+    nix_cffi,
+    nix_aiodns,
+    nix_yarl,
+    nix_tomlkit,
+    nix_pytest,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Python Rate-Limiter using Leaky-Bucket Algorimth Family',

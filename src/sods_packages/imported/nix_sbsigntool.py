@@ -12,6 +12,7 @@ from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_gnu_efi import nix_gnu_efi
 from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_help2man import nix_help2man
 
 nix_sbsigntool = package(
   name='sbsigntool',
@@ -37,6 +38,7 @@ nix_sbsigntool = package(
     nix_gnu_efi,
     nix_automake,
     nix_openssl,
+    nix_help2man,
   ),
   impure_host_toolchain=True,
   synopsis='Tools for maintaining UEFI signature databases',
