@@ -1,9 +1,9 @@
 {
-  "attempts": 1,
+  "attempts": 2,
   "attr": "rss-bridge-cli",
   "error": "rss-bridge-cli: missing source metadata",
-  "last_triage_at": "2026-12-29T10:05:42Z",
-  "last_triage_error": "Applied fixes: replaced rss-bridge's incorrect gnu build-system (no Makefile) with a copy-install trivial build; added manual rss-bridge-cli package (source-less writeShellScriptBin wrapper around php and rss-bridge) and registered it in imported.json/__init__.py; trimmed PHP's unnecessary valgrind and systemd-minimal-libs inputs to avoid huge build-only dependency chains. rss-bridge now builds. Remaining: build php (blocked by libcap-ng-0.9.6 failing to configure because PKG_PROG_PKG_CONFIG/PKG_CHECK_MODULES are unresolved, reached via php -> re2c -> python3 -> util-linux-minimal -> libcap-ng; requires adding pkg-config/pkgconf to libcap-ng or fixing bootstrap/autoreconf), then build rss-bridge-cli. No main-repo tests run yet.",
+  "last_triage_at": "2026-12-29T20:48:44Z",
+  "last_triage_error": "Restored prior fixes (manual rss-bridge copy-install trivial build, manual rss-bridge-cli writeShellScriptBin wrapper around php/rss-bridge, trimmed php valgrind/systemd-minimal-libs inputs) and additionally fixed libargon2-20190702: gnu install did not honor make_flags, so it installed to /usr; overrode its build/install phases with PREFIX=\"$out\" LIBRARY_REL=lib. Offline pytest suite passes. rss-bridge builds; rss-bridge-cli build is still working through php's dependency chain (latest log: python3-3.14.10, after libargon2/re2c/util-linux-minimal/libcap-ng/swig/openssl/sqlite). Remaining: let python3/re2c/php finish, verify php configure succeeds, then complete rss-bridge-cli build; remove queue entry upon success.",
   "metadata": {
     "attr": "rss-bridge-cli",
     "availableOnHost": true,
