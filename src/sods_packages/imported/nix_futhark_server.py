@@ -6,6 +6,29 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_futhark_data import nix_futhark_data
 from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_megaparsec import nix_megaparsec
+from sods_packages.imported.nix_bytestring_to_vector import nix_bytestring_to_vector
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_half import nix_half
+from sods_packages.imported.nix_parser_combinators import nix_parser_combinators
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_vector_binary_instances import nix_vector_binary_instances
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_futhark_server = package(
   name='futhark-server',
@@ -20,6 +43,29 @@ nix_futhark_server = package(
   inputs=(
     nix_futhark_data,
     nix_temporary,
+    nix_prettyprinter_ansi_terminal,
+    nix_primitive,
+    nix_megaparsec,
+    nix_bytestring_to_vector,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_half,
+    nix_parser_combinators,
+    nix_tagged,
+    nix_integer_logarithms,
+    nix_scientific,
+    nix_hashable,
+    nix_splitmix,
+    nix_optparse_applicative,
+    nix_random,
+    nix_vector,
+    nix_vector_binary_instances,
+    nix_prettyprinter,
+    nix_vector_stream,
+    nix_tasty,
+    nix_case_insensitive,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Client implementation of the Futhark server protocol',

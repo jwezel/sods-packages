@@ -8,6 +8,10 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_setuptools_scm import nix_setuptools_scm
 from sods_packages.imported.nix_unzip import nix_unzip
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_vcs_versioning import nix_vcs_versioning
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_ufonormalizer = package(
   name='ufonormalizer',
@@ -25,6 +29,10 @@ nix_ufonormalizer = package(
     nix_setuptools_scm,
     nix_unzip,
     nix_python3,
+    nix_packaging,
+    nix_vcs_versioning,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Script to normalize the XML and other data inside of a UFO',

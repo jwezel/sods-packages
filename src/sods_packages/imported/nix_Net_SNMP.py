@@ -9,6 +9,7 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Crypt_Rijndael import nix_Crypt_Rijndael
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Digest_HMAC import nix_Digest_HMAC
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Net_SNMP = package(
   name='Net-SNMP',
@@ -27,6 +28,7 @@ nix_Net_SNMP = package(
     nix_Crypt_Rijndael,
     nix_Module_Build,
     nix_Digest_HMAC,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Object oriented interface to SNMP',

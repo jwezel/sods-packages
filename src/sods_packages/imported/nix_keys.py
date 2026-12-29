@@ -10,6 +10,18 @@ from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
 from sods_packages.imported.nix_free import nix_free
 from sods_packages.imported.nix_comonad import nix_comonad
 from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_profunctors import nix_profunctors
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
 
 nix_keys = package(
   name='keys',
@@ -28,6 +40,18 @@ nix_keys = package(
     nix_free,
     nix_comonad,
     nix_unordered_containers,
+    nix_profunctors,
+    nix_distributive,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_StateVar,
+    nix_assoc,
+    nix_bifunctors,
+    nix_base_orphans,
+    nix_contravariant,
+    nix_indexed_traversable,
+    nix_transformers_base,
+    nix_th_abstraction,
   ),
   impure_host_toolchain=True,
   synopsis='Keyed functors and containers',

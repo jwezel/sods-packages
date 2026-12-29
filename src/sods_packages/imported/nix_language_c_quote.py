@@ -15,6 +15,31 @@ from sods_packages.imported.nix_test_framework_hunit import nix_test_framework_h
 from sods_packages.imported.nix_exception_transformers import nix_exception_transformers
 from sods_packages.imported.nix_syb import nix_syb
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_regex_posix import nix_regex_posix
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_fail import nix_fail
+from sods_packages.imported.nix_ansi_wl_pprint import nix_ansi_wl_pprint
+from sods_packages.imported.nix_hostname import nix_hostname
+from sods_packages.imported.nix_prettyprinter_compat_ansi_wl_pprint import nix_prettyprinter_compat_ansi_wl_pprint
+from sods_packages.imported.nix_th_orphans import nix_th_orphans
+from sods_packages.imported.nix_th_reify_many import nix_th_reify_many
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_th_lift import nix_th_lift
+from sods_packages.imported.nix_th_expand_syns import nix_th_expand_syns
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_regex_base import nix_regex_base
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_xml import nix_xml
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_haskell_src_exts import nix_haskell_src_exts
+from sods_packages.imported.nix_safe import nix_safe
 
 nix_language_c_quote = package(
   name='language-c-quote',
@@ -38,6 +63,31 @@ nix_language_c_quote = package(
     nix_exception_transformers,
     nix_syb,
     nix_HUnit,
+    nix_regex_posix,
+    nix_prettyprinter_ansi_terminal,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_ansi_terminal,
+    nix_fail,
+    nix_ansi_wl_pprint,
+    nix_hostname,
+    nix_prettyprinter_compat_ansi_wl_pprint,
+    nix_th_orphans,
+    nix_th_reify_many,
+    nix_splitmix,
+    nix_th_lift,
+    nix_th_expand_syns,
+    nix_call_stack,
+    nix_random,
+    nix_prettyprinter,
+    nix_regex_base,
+    nix_th_abstraction,
+    nix_xml,
+    nix_th_compat,
+    nix_ansi_terminal_types,
+    nix_colour,
+    nix_haskell_src_exts,
+    nix_safe,
   ),
   impure_host_toolchain=True,
   synopsis='C/CUDA/OpenCL/Objective-C quasiquoting library',

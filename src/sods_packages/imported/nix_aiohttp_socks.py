@@ -8,6 +8,22 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_python_socks import nix_python_socks
 from sods_packages.imported.nix_aiohttp import nix_aiohttp
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_aiohttp_socks = package(
   name='aiohttp-socks',
@@ -25,6 +41,22 @@ nix_aiohttp_socks = package(
     nix_python_socks,
     nix_aiohttp,
     nix_python3,
+    nix_frozenlist,
+    nix_packaging,
+    nix_idna,
+    nix_multidict,
+    nix_wheel,
+    nix_attrs,
+    nix_brotli,
+    nix_propcache,
+    nix_pycares,
+    nix_installer,
+    nix_aiosignal,
+    nix_aiohappyeyeballs,
+    nix_cffi,
+    nix_aiodns,
+    nix_yarl,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='SOCKS proxy connector for aiohttp',

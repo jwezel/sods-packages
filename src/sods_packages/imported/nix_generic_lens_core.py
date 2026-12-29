@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_indexed_profunctors import nix_indexed_profunctors
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_generic_lens_core = package(
   name='generic-lens-core',
@@ -18,6 +19,7 @@ nix_generic_lens_core = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_indexed_profunctors,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Generically derive traversals, lenses and prisms',

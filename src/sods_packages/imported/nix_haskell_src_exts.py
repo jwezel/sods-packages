@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_happy import nix_happy
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_haskell_src_exts = package(
   name='haskell-src-exts',
@@ -19,6 +20,7 @@ nix_haskell_src_exts = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_happy,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Manipulating Haskell source: abstract syntax, lexer, parser, and pretty-printer',

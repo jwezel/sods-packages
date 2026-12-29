@@ -9,6 +9,15 @@ from sods_packages.imported.nix_Type_Tiny import nix_Type_Tiny
 from sods_packages.imported.nix_Moo import nix_Moo
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Module_Build_Tiny import nix_Module_Build_Tiny
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_ExtUtils_Helpers import nix_ExtUtils_Helpers
+from sods_packages.imported.nix_ExtUtils_Config import nix_ExtUtils_Config
+from sods_packages.imported.nix_Role_Tiny import nix_Role_Tiny
+from sods_packages.imported.nix_Sub_Quote import nix_Sub_Quote
+from sods_packages.imported.nix_ExtUtils_InstallPaths import nix_ExtUtils_InstallPaths
+from sods_packages.imported.nix_Class_Method_Modifiers import nix_Class_Method_Modifiers
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Exporter_Tiny import nix_Exporter_Tiny
 
 nix_FCGI_Client = package(
   name='FCGI-Client',
@@ -27,6 +36,15 @@ nix_FCGI_Client = package(
     nix_Moo,
     nix_Module_Build,
     nix_Module_Build_Tiny,
+    nix_libxcrypt,
+    nix_ExtUtils_Helpers,
+    nix_ExtUtils_Config,
+    nix_Role_Tiny,
+    nix_Sub_Quote,
+    nix_ExtUtils_InstallPaths,
+    nix_Class_Method_Modifiers,
+    nix_Module_Runtime,
+    nix_Exporter_Tiny,
   ),
   impure_host_toolchain=True,
   synopsis='Client library for fastcgi protocol',

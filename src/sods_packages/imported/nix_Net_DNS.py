@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Digest_HMAC import nix_Digest_HMAC
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Net_DNS = package(
   name='Net-DNS',
@@ -21,6 +22,7 @@ nix_Net_DNS = package(
   inputs=(
     nix_perl,
     nix_Digest_HMAC,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Perl Interface to the Domain Name System',

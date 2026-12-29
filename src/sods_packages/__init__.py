@@ -548,6 +548,7 @@ from sods_packages.imported.nix_CDDB_get import nix_CDDB_get
 from sods_packages.imported.nix_CEmu import nix_CEmu
 from sods_packages.imported.nix_CGI import nix_CGI
 from sods_packages.imported.nix_CGI_Emulate_PSGI import nix_CGI_Emulate_PSGI
+from sods_packages.imported.nix_CGI_Fast import nix_CGI_Fast
 from sods_packages.imported.nix_CGI_FormBuilder import nix_CGI_FormBuilder
 from sods_packages.imported.nix_CGI_Session import nix_CGI_Session
 from sods_packages.imported.nix_CHI import nix_CHI
@@ -630,6 +631,7 @@ from sods_packages.imported.nix_Concentus import nix_Concentus
 from sods_packages.imported.nix_Concentus_2_2_2 import nix_Concentus_2_2_2
 from sods_packages.imported.nix_Concentus_Oggfile import nix_Concentus_Oggfile
 from sods_packages.imported.nix_Config_AutoConf import nix_Config_AutoConf
+from sods_packages.imported.nix_Config_Grammar import nix_Config_Grammar
 from sods_packages.imported.nix_Config_INI import nix_Config_INI
 from sods_packages.imported.nix_Config_IniFiles import nix_Config_IniFiles
 from sods_packages.imported.nix_Config_Tiny import nix_Config_Tiny
@@ -2789,6 +2791,7 @@ from sods_packages.imported.nix_Net_SFTP_Foreign import nix_Net_SFTP_Foreign
 from sods_packages.imported.nix_Net_SNMP import nix_Net_SNMP
 from sods_packages.imported.nix_Net_SSLeay import nix_Net_SSLeay
 from sods_packages.imported.nix_Net_Server import nix_Net_Server
+from sods_packages.imported.nix_Net_Telnet import nix_Net_Telnet
 from sods_packages.imported.nix_Net_Whois_IP import nix_Net_Whois_IP
 from sods_packages.imported.nix_Net_Codecrete_QrCodeGenerator import nix_Net_Codecrete_QrCodeGenerator
 from sods_packages.imported.nix_NetAddr_IP import nix_NetAddr_IP
@@ -7441,6 +7444,7 @@ from sods_packages.imported.nix_chicken_srfi_1 import nix_chicken_srfi_1
 from sods_packages.imported.nix_chicken_srfi_13 import nix_chicken_srfi_13
 from sods_packages.imported.nix_chicken_srfi_14 import nix_chicken_srfi_14
 from sods_packages.imported.nix_chicken_srfi_37 import nix_chicken_srfi_37
+from sods_packages.imported.nix_chilanka import nix_chilanka
 from sods_packages.imported.nix_chimara import nix_chimara
 from sods_packages.imported.nix_chipass import nix_chipass
 from sods_packages.imported.nix_chipmunk import nix_chipmunk
@@ -18127,6 +18131,7 @@ from sods_packages.imported.nix_manifest_tool import nix_manifest_tool
 from sods_packages.imported.nix_manifold import nix_manifold
 from sods_packages.imported.nix_manim import nix_manim
 from sods_packages.imported.nix_manim_slides import nix_manim_slides
+from sods_packages.imported.nix_manimpango import nix_manimpango
 from sods_packages.imported.nix_manix import nix_manix
 from sods_packages.imported.nix_manta import nix_manta
 from sods_packages.imported.nix_manticore_cctz import nix_manticore_cctz
@@ -26167,7 +26172,25 @@ from sods_packages.imported.nix_smbcrawler import nix_smbcrawler
 from sods_packages.imported.nix_smbmap import nix_smbmap
 from sods_packages.imported.nix_smbscan import nix_smbscan
 from sods_packages.imported.nix_smbus_cffi import nix_smbus_cffi
+from sods_packages.imported.nix_smc import nix_smc
+from sods_packages.imported.nix_smc_manjari import nix_smc_manjari
+from sods_packages.imported.nix_smcroute import nix_smcroute
+from sods_packages.imported.nix_smeagol import nix_smeagol
+from sods_packages.imported.nix_smem import nix_smem
+from sods_packages.imported.nix_smemstat import nix_smemstat
+from sods_packages.imported.nix_smenu import nix_smenu
+from sods_packages.imported.nix_smfh import nix_smfh
+from sods_packages.imported.nix_smile import nix_smile
+from sods_packages.imported.nix_smiley_sans import nix_smiley_sans
+from sods_packages.imported.nix_smithy_cli import nix_smithy_cli
+from sods_packages.imported.nix_smithy_language_server import nix_smithy_language_server
+from sods_packages.imported.nix_smlfmt import nix_smlfmt
+from sods_packages.imported.nix_smlfut import nix_smlfut
+from sods_packages.imported.nix_smlnj import nix_smlnj
+from sods_packages.imported.nix_smlpkg import nix_smlpkg
 from sods_packages.imported.nix_smmap import nix_smmap
+from sods_packages.imported.nix_smoked_salmon import nix_smoked_salmon
+from sods_packages.imported.nix_smokeping import nix_smokeping
 from sods_packages.imported.nix_smokeping_prober import nix_smokeping_prober
 from sods_packages.imported.nix_smooth import nix_smooth
 from sods_packages.imported.nix_smpeg import nix_smpeg
@@ -27973,6 +27996,7 @@ PACKAGES: Map[str, Package] = Map([
   ('CEmu', nix_CEmu),
   ('CGI', nix_CGI),
   ('CGI-Emulate-PSGI', nix_CGI_Emulate_PSGI),
+  ('CGI-Fast', nix_CGI_Fast),
   ('CGI-FormBuilder', nix_CGI_FormBuilder),
   ('CGI-Session', nix_CGI_Session),
   ('CHI', nix_CHI),
@@ -28055,6 +28079,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Concentus-2.2.2', nix_Concentus_2_2_2),
   ('Concentus.Oggfile', nix_Concentus_Oggfile),
   ('Config-AutoConf', nix_Config_AutoConf),
+  ('Config-Grammar', nix_Config_Grammar),
   ('Config-INI', nix_Config_INI),
   ('Config-IniFiles', nix_Config_IniFiles),
   ('Config-Tiny', nix_Config_Tiny),
@@ -30214,6 +30239,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Net-SNMP', nix_Net_SNMP),
   ('Net-SSLeay', nix_Net_SSLeay),
   ('Net-Server', nix_Net_Server),
+  ('Net-Telnet', nix_Net_Telnet),
   ('Net-Whois-IP', nix_Net_Whois_IP),
   ('Net.Codecrete.QrCodeGenerator', nix_Net_Codecrete_QrCodeGenerator),
   ('NetAddr-IP', nix_NetAddr_IP),
@@ -34866,6 +34892,7 @@ PACKAGES: Map[str, Package] = Map([
   ('chicken-srfi-13', nix_chicken_srfi_13),
   ('chicken-srfi-14', nix_chicken_srfi_14),
   ('chicken-srfi-37', nix_chicken_srfi_37),
+  ('chilanka', nix_chilanka),
   ('chimara', nix_chimara),
   ('chipass', nix_chipass),
   ('chipmunk', nix_chipmunk),
@@ -45552,6 +45579,7 @@ PACKAGES: Map[str, Package] = Map([
   ('manifold', nix_manifold),
   ('manim', nix_manim),
   ('manim-slides', nix_manim_slides),
+  ('manimpango', nix_manimpango),
   ('manix', nix_manix),
   ('manta', nix_manta),
   ('manticore-cctz', nix_manticore_cctz),
@@ -53592,7 +53620,25 @@ PACKAGES: Map[str, Package] = Map([
   ('smbmap', nix_smbmap),
   ('smbscan', nix_smbscan),
   ('smbus-cffi', nix_smbus_cffi),
+  ('smc', nix_smc),
+  ('smc-manjari', nix_smc_manjari),
+  ('smcroute', nix_smcroute),
+  ('smeagol', nix_smeagol),
+  ('smem', nix_smem),
+  ('smemstat', nix_smemstat),
+  ('smenu', nix_smenu),
+  ('smfh', nix_smfh),
+  ('smile', nix_smile),
+  ('smiley-sans', nix_smiley_sans),
+  ('smithy-cli', nix_smithy_cli),
+  ('smithy-language-server', nix_smithy_language_server),
+  ('smlfmt', nix_smlfmt),
+  ('smlfut', nix_smlfut),
+  ('smlnj', nix_smlnj),
+  ('smlpkg', nix_smlpkg),
   ('smmap', nix_smmap),
+  ('smoked-salmon', nix_smoked_salmon),
+  ('smokeping', nix_smokeping),
   ('smokeping_prober', nix_smokeping_prober),
   ('smooth', nix_smooth),
   ('smpeg', nix_smpeg),

@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_srcloc import nix_srcloc
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_mainland_pretty = package(
   name='mainland-pretty',
@@ -18,6 +19,7 @@ nix_mainland_pretty = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_srcloc,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Pretty printing designed for printing source code',

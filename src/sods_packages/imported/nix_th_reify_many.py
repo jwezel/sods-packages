@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_th_expand_syns import nix_th_expand_syns
 from sods_packages.imported.nix_safe import nix_safe
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_syb import nix_syb
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
 
 nix_th_reify_many = package(
   name='th-reify-many',
@@ -20,6 +23,9 @@ nix_th_reify_many = package(
   inputs=(
     nix_th_expand_syns,
     nix_safe,
+    nix_ghc,
+    nix_syb,
+    nix_th_abstraction,
   ),
   impure_host_toolchain=True,
   synopsis='Recurseively reify template haskell datatype info',

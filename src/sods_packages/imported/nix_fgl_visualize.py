@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_dotgen import nix_dotgen
 from sods_packages.imported.nix_fgl import nix_fgl
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_fgl_visualize = package(
   name='fgl-visualize',
@@ -20,6 +21,7 @@ nix_fgl_visualize = package(
   inputs=(
     nix_dotgen,
     nix_fgl,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Convert FGL graphs to dot (graphviz) files',

@@ -6,6 +6,14 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_FCGI_Client import nix_FCGI_Client
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Type_Tiny import nix_Type_Tiny
+from sods_packages.imported.nix_Role_Tiny import nix_Role_Tiny
+from sods_packages.imported.nix_Moo import nix_Moo
+from sods_packages.imported.nix_Sub_Quote import nix_Sub_Quote
+from sods_packages.imported.nix_Class_Method_Modifiers import nix_Class_Method_Modifiers
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Exporter_Tiny import nix_Exporter_Tiny
 
 nix_FCGI = package(
   name='FCGI',
@@ -21,6 +29,14 @@ nix_FCGI = package(
   inputs=(
     nix_perl,
     nix_FCGI_Client,
+    nix_libxcrypt,
+    nix_Type_Tiny,
+    nix_Role_Tiny,
+    nix_Moo,
+    nix_Sub_Quote,
+    nix_Class_Method_Modifiers,
+    nix_Module_Runtime,
+    nix_Exporter_Tiny,
   ),
   impure_host_toolchain=True,
   synopsis='Fast CGI module',

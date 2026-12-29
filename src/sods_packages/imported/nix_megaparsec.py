@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_parser_combinators import nix_parser_combinators
 from sods_packages.imported.nix_scientific import nix_scientific
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_hashable import nix_hashable
 
 nix_megaparsec = package(
   name='megaparsec',
@@ -22,6 +26,10 @@ nix_megaparsec = package(
     nix_parser_combinators,
     nix_scientific,
     nix_case_insensitive,
+    nix_primitive,
+    nix_ghc,
+    nix_integer_logarithms,
+    nix_hashable,
   ),
   impure_host_toolchain=True,
   synopsis='Monadic parser combinators',

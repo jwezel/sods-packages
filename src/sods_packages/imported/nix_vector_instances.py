@@ -10,6 +10,37 @@ from sods_packages.imported.nix_hashable import nix_hashable
 from sods_packages.imported.nix_vector import nix_vector
 from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
 from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_kan_extensions import nix_kan_extensions
+from sods_packages.imported.nix_data_default import nix_data_default
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_profunctors import nix_profunctors
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_adjunctions import nix_adjunctions
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_invariant import nix_invariant
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_free import nix_free
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_data_default_class import nix_data_default_class
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_vector_instances = package(
   name='vector-instances',
@@ -28,6 +59,37 @@ nix_vector_instances = package(
     nix_vector,
     nix_semigroupoids,
     nix_comonad,
+    nix_kan_extensions,
+    nix_data_default,
+    nix_prettyprinter_ansi_terminal,
+    nix_profunctors,
+    nix_primitive,
+    nix_distributive,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_ansi_terminal,
+    nix_StateVar,
+    nix_assoc,
+    nix_tagged,
+    nix_bifunctors,
+    nix_base_orphans,
+    nix_adjunctions,
+    nix_contravariant,
+    nix_splitmix,
+    nix_indexed_traversable,
+    nix_optparse_applicative,
+    nix_random,
+    nix_transformers_base,
+    nix_invariant,
+    nix_prettyprinter,
+    nix_vector_stream,
+    nix_free,
+    nix_th_abstraction,
+    nix_unordered_containers,
+    nix_data_default_class,
+    nix_tasty,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis="Orphan Instances for 'Data.Vector'",

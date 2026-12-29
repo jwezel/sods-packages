@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_syb import nix_syb
 from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_th_expand_syns = package(
   name='th-expand-syns',
@@ -20,6 +21,7 @@ nix_th_expand_syns = package(
   inputs=(
     nix_syb,
     nix_th_abstraction,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Expands type synonyms in Template Haskell ASTs',

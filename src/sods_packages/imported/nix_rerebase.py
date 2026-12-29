@@ -5,6 +5,58 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_rebase import nix_rebase
+from sods_packages.imported.nix_keys import nix_keys
+from sods_packages.imported.nix_kan_extensions import nix_kan_extensions
+from sods_packages.imported.nix_data_default import nix_data_default
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_profunctors import nix_profunctors
+from sods_packages.imported.nix_either import nix_either
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_cryptohash_md5 import nix_cryptohash_md5
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_uuid_types import nix_uuid_types
+from sods_packages.imported.nix_network_info import nix_network_info
+from sods_packages.imported.nix_pointed import nix_pointed
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_integer_logarithms import nix_integer_logarithms
+from sods_packages.imported.nix_void import nix_void
+from sods_packages.imported.nix_adjunctions import nix_adjunctions
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_scientific import nix_scientific
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_vector_instances import nix_vector_instances
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_time_compat import nix_time_compat
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_entropy import nix_entropy
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_groups import nix_groups
+from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_cryptohash_sha1 import nix_cryptohash_sha1
+from sods_packages.imported.nix_selective import nix_selective
+from sods_packages.imported.nix_invariant import nix_invariant
+from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_dlist import nix_dlist
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_free import nix_free
+from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_uuid import nix_uuid
+from sods_packages.imported.nix_data_default_class import nix_data_default_class
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_rerebase = package(
   name='rerebase',
@@ -17,6 +69,58 @@ nix_rerebase = package(
   build_system=gnu_build_system,
   inputs=(
     nix_rebase,
+    nix_keys,
+    nix_kan_extensions,
+    nix_data_default,
+    nix_prettyprinter_ansi_terminal,
+    nix_profunctors,
+    nix_either,
+    nix_primitive,
+    nix_distributive,
+    nix_cryptohash_md5,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_ansi_terminal,
+    nix_StateVar,
+    nix_assoc,
+    nix_uuid_types,
+    nix_network_info,
+    nix_pointed,
+    nix_tagged,
+    nix_bifunctors,
+    nix_base_orphans,
+    nix_integer_logarithms,
+    nix_void,
+    nix_adjunctions,
+    nix_contravariant,
+    nix_scientific,
+    nix_hashable,
+    nix_vector_instances,
+    nix_splitmix,
+    nix_time_compat,
+    nix_indexed_traversable,
+    nix_entropy,
+    nix_optparse_applicative,
+    nix_random,
+    nix_groups,
+    nix_transformers_base,
+    nix_vector,
+    nix_cryptohash_sha1,
+    nix_selective,
+    nix_invariant,
+    nix_semigroupoids,
+    nix_prettyprinter,
+    nix_dlist,
+    nix_vector_stream,
+    nix_free,
+    nix_comonad,
+    nix_th_abstraction,
+    nix_unordered_containers,
+    nix_uuid,
+    nix_data_default_class,
+    nix_tasty,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Reexports from "base" with a bunch of other standard libraries',

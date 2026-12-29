@@ -10,6 +10,50 @@ from sods_packages.imported.nix_inspection_testing import nix_inspection_testing
 from sods_packages.imported.nix_doctest import nix_doctest
 from sods_packages.imported.nix_generic_lens_core import nix_generic_lens_core
 from sods_packages.imported.nix_HUnit import nix_HUnit
+from sods_packages.imported.nix_kan_extensions import nix_kan_extensions
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_code_page import nix_code_page
+from sods_packages.imported.nix_ghc_paths import nix_ghc_paths
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_indexed_traversable_instances import nix_indexed_traversable_instances
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_indexed_profunctors import nix_indexed_profunctors
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_adjunctions import nix_adjunctions
+from sods_packages.imported.nix_OneTuple import nix_OneTuple
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_reflection import nix_reflection
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_strict import nix_strict
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_these import nix_these
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_vector import nix_vector
+from sods_packages.imported.nix_invariant import nix_invariant
+from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
+from sods_packages.imported.nix_syb import nix_syb
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_free import nix_free
+from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_parallel import nix_parallel
 
 nix_generic_lens = package(
   name='generic-lens',
@@ -28,6 +72,50 @@ nix_generic_lens = package(
     nix_doctest,
     nix_generic_lens_core,
     nix_HUnit,
+    nix_kan_extensions,
+    nix_prettyprinter_ansi_terminal,
+    nix_code_page,
+    nix_ghc_paths,
+    nix_primitive,
+    nix_distributive,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_ansi_terminal,
+    nix_StateVar,
+    nix_indexed_traversable_instances,
+    nix_assoc,
+    nix_indexed_profunctors,
+    nix_tagged,
+    nix_bifunctors,
+    nix_base_orphans,
+    nix_adjunctions,
+    nix_OneTuple,
+    nix_contravariant,
+    nix_reflection,
+    nix_hashable,
+    nix_splitmix,
+    nix_strict,
+    nix_indexed_traversable,
+    nix_temporary,
+    nix_these,
+    nix_call_stack,
+    nix_optparse_applicative,
+    nix_random,
+    nix_transformers_base,
+    nix_vector,
+    nix_invariant,
+    nix_semigroupoids,
+    nix_syb,
+    nix_prettyprinter,
+    nix_vector_stream,
+    nix_free,
+    nix_comonad,
+    nix_th_abstraction,
+    nix_unordered_containers,
+    nix_tasty,
+    nix_ansi_terminal_types,
+    nix_colour,
+    nix_parallel,
   ),
   impure_host_toolchain=True,
   synopsis='Generically derive traversals, lenses and prisms',

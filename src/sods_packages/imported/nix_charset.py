@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_hashable import nix_hashable
 
 nix_charset = package(
   name='charset',
@@ -18,6 +20,8 @@ nix_charset = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_unordered_containers,
+    nix_ghc,
+    nix_hashable,
   ),
   impure_host_toolchain=True,
   synopsis='Fast unicode character sets based on complemented PATRICIA tries',

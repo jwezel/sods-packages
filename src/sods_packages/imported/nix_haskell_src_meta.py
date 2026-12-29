@@ -10,6 +10,21 @@ from sods_packages.imported.nix_syb import nix_syb
 from sods_packages.imported.nix_tasty import nix_tasty
 from sods_packages.imported.nix_HUnit import nix_HUnit
 from sods_packages.imported.nix_haskell_src_exts import nix_haskell_src_exts
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_th_reify_many import nix_th_reify_many
+from sods_packages.imported.nix_th_lift import nix_th_lift
+from sods_packages.imported.nix_th_expand_syns import nix_th_expand_syns
+from sods_packages.imported.nix_call_stack import nix_call_stack
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
+from sods_packages.imported.nix_safe import nix_safe
 
 nix_haskell_src_meta = package(
   name='haskell-src-meta',
@@ -28,6 +43,21 @@ nix_haskell_src_meta = package(
     nix_tasty,
     nix_HUnit,
     nix_haskell_src_exts,
+    nix_prettyprinter_ansi_terminal,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_tagged,
+    nix_th_reify_many,
+    nix_th_lift,
+    nix_th_expand_syns,
+    nix_call_stack,
+    nix_optparse_applicative,
+    nix_prettyprinter,
+    nix_th_abstraction,
+    nix_th_compat,
+    nix_ansi_terminal_types,
+    nix_colour,
+    nix_safe,
   ),
   impure_host_toolchain=True,
   synopsis='Parse source to template-haskell abstract syntax',

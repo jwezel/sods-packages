@@ -8,6 +8,49 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_qtbase import nix_qtbase
+from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_libxslt import nix_libxslt
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
+from sods_packages.imported.nix_libxcb_image import nix_libxcb_image
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_lndir import nix_lndir
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_qtquickcontrols import nix_qtquickcontrols
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_qtwayland import nix_qtwayland
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_qtsvg import nix_qtsvg
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_ttfautohint = package(
   name='ttfautohint',
@@ -25,6 +68,49 @@ nix_ttfautohint = package(
     nix_harfbuzz,
     nix_freetype,
     nix_qtbase,
+    nix_libxcb_wm,
+    nix_pcre2,
+    nix_libxcb_keysyms,
+    nix_libtool,
+    nix_libxslt,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_expat,
+    nix_libxcb_render_util,
+    nix_libxcb_image,
+    nix_brotli,
+    nix_gettext,
+    nix_libdrm,
+    nix_libxcb,
+    nix_libxext,
+    nix_libxkbcommon,
+    nix_libx11,
+    nix_icu4c,
+    nix_libglvnd,
+    nix_dbus,
+    nix_libxcomposite,
+    nix_graphite2,
+    nix_lndir,
+    nix_autoconf,
+    nix_qtquickcontrols,
+    nix_systemd_minimal_libs,
+    nix_qtwayland,
+    nix_libxau,
+    nix_qtdeclarative,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_automake,
+    nix_openssl,
+    nix_glib,
+    nix_xorgproto,
+    nix_libxi,
+    nix_qtsvg,
+    nix_libxfixes,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_libxcb_util,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Automatic hinter for TrueType fonts',

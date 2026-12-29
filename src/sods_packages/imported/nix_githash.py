@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_githash = package(
   name='githash',
@@ -19,6 +20,7 @@ nix_githash = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_th_compat,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Compile git revision info into Haskell projects',

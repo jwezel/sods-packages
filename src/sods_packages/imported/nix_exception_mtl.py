@@ -5,6 +5,9 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_exception_transformers import nix_exception_transformers
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_fail import nix_fail
 
 nix_exception_mtl = package(
   name='exception-mtl',
@@ -18,6 +21,9 @@ nix_exception_mtl = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_exception_transformers,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_fail,
   ),
   impure_host_toolchain=True,
   synopsis='Exception monad transformer instances for mtl classes',

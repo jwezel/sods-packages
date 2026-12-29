@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_ieee754 = package(
   name='ieee754',
@@ -15,6 +16,9 @@ nix_ieee754 = package(
   ),
   build_system=gnu_build_system,
   outputs=('out', 'doc'),
+  inputs=(
+    nix_ghc,
+  ),
   impure_host_toolchain=True,
   synopsis='Utilities for dealing with IEEE floating point numbers',
   home_page='https://hackage.haskell.org/package/ieee754',

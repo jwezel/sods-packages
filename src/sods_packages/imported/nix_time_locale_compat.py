@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_old_locale import nix_old_locale
+from sods_packages.imported.nix_ghc import nix_ghc
 
 nix_time_locale_compat = package(
   name='time-locale-compat',
@@ -18,6 +19,7 @@ nix_time_locale_compat = package(
   outputs=('out', 'doc'),
   inputs=(
     nix_old_locale,
+    nix_ghc,
   ),
   impure_host_toolchain=True,
   synopsis='Compatibile module for time-format locale',

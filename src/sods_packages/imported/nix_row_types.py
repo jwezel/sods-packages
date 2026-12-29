@@ -9,6 +9,20 @@ from sods_packages.imported.nix_generic_lens import nix_generic_lens
 from sods_packages.imported.nix_hashable import nix_hashable
 from sods_packages.imported.nix_constraints import nix_constraints
 from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_boring import nix_boring
+from sods_packages.imported.nix_distributive import nix_distributive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_indexed_profunctors import nix_indexed_profunctors
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_generic_lens_core import nix_generic_lens_core
+from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
 
 nix_row_types = package(
   name='row-types',
@@ -26,6 +40,20 @@ nix_row_types = package(
     nix_hashable,
     nix_constraints,
     nix_unordered_containers,
+    nix_boring,
+    nix_distributive,
+    nix_ghc,
+    nix_StateVar,
+    nix_assoc,
+    nix_indexed_profunctors,
+    nix_tagged,
+    nix_bifunctors,
+    nix_base_orphans,
+    nix_contravariant,
+    nix_indexed_traversable,
+    nix_generic_lens_core,
+    nix_comonad,
+    nix_th_abstraction,
   ),
   impure_host_toolchain=True,
   synopsis='Open Records and Variants',

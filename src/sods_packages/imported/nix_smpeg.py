@@ -9,6 +9,7 @@ from sods_packages.imported.nix_gnum4 import nix_gnum4
 from sods_packages.imported.nix_autoconf import nix_autoconf
 from sods_packages.imported.nix_sdl12_compat import nix_sdl12_compat
 from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_pkg_config import nix_pkg_config
 
 nix_smpeg = package(
   name='smpeg',
@@ -29,6 +30,7 @@ nix_smpeg = package(
     nix_autoconf,
     nix_sdl12_compat,
     nix_automake,
+    nix_pkg_config,
   ),
   impure_host_toolchain=True,
   synopsis='MPEG decoding library',

@@ -6,6 +6,15 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_Glob import nix_Glob
 from sods_packages.imported.nix_doctest import nix_doctest
+from sods_packages.imported.nix_code_page import nix_code_page
+from sods_packages.imported.nix_ghc_paths import nix_ghc_paths
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_temporary import nix_temporary
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_syb import nix_syb
+from sods_packages.imported.nix_dlist import nix_dlist
 
 nix_co_log_core = package(
   name='co-log-core',
@@ -20,6 +29,15 @@ nix_co_log_core = package(
   inputs=(
     nix_Glob,
     nix_doctest,
+    nix_code_page,
+    nix_ghc_paths,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_splitmix,
+    nix_temporary,
+    nix_random,
+    nix_syb,
+    nix_dlist,
   ),
   impure_host_toolchain=True,
   synopsis='Composable Contravariant Comonadic Logging Library',
