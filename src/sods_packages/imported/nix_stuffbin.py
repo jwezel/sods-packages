@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_go_1_26_12 import nix_go_1_26_12
+from sods_packages.imported.nix_go import nix_go
 
 nix_stuffbin = package(
   name='stuffbin',
@@ -19,6 +20,7 @@ nix_stuffbin = package(
   build_system=gnu_build_system,
   inputs=(
     nix_go_1_26_12,
+    nix_go,
   ),
   impure_host_toolchain=True,
   synopsis='Compress and embed static files and assets into Go binaries and access them with a virtual file system in production',

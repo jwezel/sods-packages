@@ -25694,6 +25694,11 @@ from sods_packages.imported.nix_sbb_tui import nix_sbb_tui
 from sods_packages.imported.nix_sbc import nix_sbc
 from sods_packages.imported.nix_sbcl import nix_sbcl
 from sods_packages.imported.nix_sbcl_2_4_6 import nix_sbcl_2_4_6
+from sods_packages.imported.nix_sbcl_alexandria import nix_sbcl_alexandria
+from sods_packages.imported.nix_sbcl_cl_ppcre import nix_sbcl_cl_ppcre
+from sods_packages.imported.nix_sbcl_clx import nix_sbcl_clx
+from sods_packages.imported.nix_sbcl_fiasco import nix_sbcl_fiasco
+from sods_packages.imported.nix_sbcl_trivial_gray_streams import nix_sbcl_trivial_gray_streams
 from sods_packages.imported.nix_sbctl import nix_sbctl
 from sods_packages.imported.nix_sblast import nix_sblast
 from sods_packages.imported.nix_sblim_sfcc import nix_sblim_sfcc
@@ -27393,18 +27398,33 @@ from sods_packages.imported.nix_string_conversions import nix_string_conversions
 from sods_packages.imported.nix_string_interpolate import nix_string_interpolate
 from sods_packages.imported.nix_string_machine import nix_string_machine
 from sods_packages.imported.nix_string_qq import nix_string_qq
+from sods_packages.imported.nix_string_view_lite import nix_string_view_lite
 from sods_packages.imported.nix_stringbuilder import nix_stringbuilder
 from sods_packages.imported.nix_stringext import nix_stringext
 from sods_packages.imported.nix_strings import nix_strings
 from sods_packages.imported.nix_stringsearch import nix_stringsearch
+from sods_packages.imported.nix_strip_ansi import nix_strip_ansi
 from sods_packages.imported.nix_strip_ansi_escape import nix_strip_ansi_escape
 from sods_packages.imported.nix_strip_nondeterminism import nix_strip_nondeterminism
+from sods_packages.imported.nix_strip_tags import nix_strip_tags
+from sods_packages.imported.nix_stripe_cli import nix_stripe_cli
 from sods_packages.imported.nix_striprtf import nix_striprtf
+from sods_packages.imported.nix_strobealign import nix_strobealign
 from sods_packages.imported.nix_strongswan import nix_strongswan
 from sods_packages.imported.nix_strptime import nix_strptime
+from sods_packages.imported.nix_structorizer import nix_structorizer
 from sods_packages.imported.nix_structuresynth import nix_structuresynth
+from sods_packages.imported.nix_structurizr_cli import nix_structurizr_cli
 from sods_packages.imported.nix_strutcpp import nix_strutcpp
+from sods_packages.imported.nix_stt import nix_stt
+from sods_packages.imported.nix_sttr import nix_sttr
+from sods_packages.imported.nix_stu import nix_stu
+from sods_packages.imported.nix_stubby import nix_stubby
 from sods_packages.imported.nix_stuffbin import nix_stuffbin
+from sods_packages.imported.nix_stump import nix_stump
+from sods_packages.imported.nix_stumpish import nix_stumpish
+from sods_packages.imported.nix_stumpwm import nix_stumpwm
+from sods_packages.imported.nix_stun import nix_stun
 from sods_packages.imported.nix_subprocess_tee import nix_subprocess_tee
 from sods_packages.imported.nix_subunit import nix_subunit
 from sods_packages.imported.nix_sudachidict_core import nix_sudachidict_core
@@ -54153,6 +54173,11 @@ PACKAGES: Map[str, Package] = Map([
   ('sbc', nix_sbc),
   ('sbcl', nix_sbcl),
   ('sbcl-2.4.6', nix_sbcl_2_4_6),
+  ('sbcl-alexandria', nix_sbcl_alexandria),
+  ('sbcl-cl-ppcre', nix_sbcl_cl_ppcre),
+  ('sbcl-clx', nix_sbcl_clx),
+  ('sbcl-fiasco', nix_sbcl_fiasco),
+  ('sbcl-trivial-gray-streams', nix_sbcl_trivial_gray_streams),
   ('sbctl', nix_sbctl),
   ('sblast', nix_sblast),
   ('sblim-sfcc', nix_sblim_sfcc),
@@ -55852,18 +55877,33 @@ PACKAGES: Map[str, Package] = Map([
   ('string-interpolate', nix_string_interpolate),
   ('string-machine', nix_string_machine),
   ('string-qq', nix_string_qq),
+  ('string-view-lite', nix_string_view_lite),
   ('stringbuilder', nix_stringbuilder),
   ('stringext', nix_stringext),
   ('strings', nix_strings),
   ('stringsearch', nix_stringsearch),
+  ('strip-ansi', nix_strip_ansi),
   ('strip-ansi-escape', nix_strip_ansi_escape),
   ('strip-nondeterminism', nix_strip_nondeterminism),
+  ('strip-tags', nix_strip_tags),
+  ('stripe-cli', nix_stripe_cli),
   ('striprtf', nix_striprtf),
+  ('strobealign', nix_strobealign),
   ('strongswan', nix_strongswan),
   ('strptime', nix_strptime),
+  ('structorizer', nix_structorizer),
   ('structuresynth', nix_structuresynth),
+  ('structurizr-cli', nix_structurizr_cli),
   ('strutcpp', nix_strutcpp),
+  ('stt', nix_stt),
+  ('sttr', nix_sttr),
+  ('stu', nix_stu),
+  ('stubby', nix_stubby),
   ('stuffbin', nix_stuffbin),
+  ('stump', nix_stump),
+  ('stumpish', nix_stumpish),
+  ('stumpwm', nix_stumpwm),
+  ('stun', nix_stun),
   ('subprocess-tee', nix_subprocess_tee),
   ('subunit', nix_subunit),
   ('sudachidict-core', nix_sudachidict_core),

@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_tinycmmc import nix_tinycmmc
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_strutcpp = package(
   name='strutcpp',
@@ -21,6 +22,7 @@ nix_strutcpp = package(
   inputs=(
     nix_gtest,
     nix_tinycmmc,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Collection of string utilities',

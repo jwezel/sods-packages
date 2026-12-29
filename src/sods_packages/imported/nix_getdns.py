@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_unbound import nix_unbound
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_getdns = package(
   name='getdns',
@@ -22,6 +23,7 @@ nix_getdns = package(
     nix_doxygen,
     nix_openssl,
     nix_unbound,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Modern asynchronous DNS API',
