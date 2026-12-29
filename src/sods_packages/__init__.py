@@ -27179,11 +27179,34 @@ from sods_packages.imported.nix_starlette import nix_starlette
 from sods_packages.imported.nix_starpls import nix_starpls
 from sods_packages.imported.nix_starry import nix_starry
 from sods_packages.imported.nix_starsector import nix_starsector
+from sods_packages.imported.nix_starship import nix_starship
+from sods_packages.imported.nix_starship_jj import nix_starship_jj
+from sods_packages.imported.nix_starship_sf64 import nix_starship_sf64
+from sods_packages.imported.nix_startup_disk import nix_startup_disk
+from sods_packages.imported.nix_staruml import nix_staruml
+from sods_packages.imported.nix_stash import nix_stash
+from sods_packages.imported.nix_stash_clipboard import nix_stash_clipboard
+from sods_packages.imported.nix_stashcat import nix_stashcat
+from sods_packages.imported.nix_stasis import nix_stasis
 from sods_packages.imported.nix_static_bytes import nix_static_bytes
+from sods_packages.imported.nix_static_server import nix_static_server
+from sods_packages.imported.nix_static_web_server import nix_static_web_server
+from sods_packages.imported.nix_staticjinja import nix_staticjinja
+from sods_packages.imported.nix_statifier import nix_statifier
+from sods_packages.imported.nix_statik import nix_statik
+from sods_packages.imported.nix_statime import nix_statime
 from sods_packages.imported.nix_statistics import nix_statistics
+from sods_packages.imported.nix_statix import nix_statix
+from sods_packages.imported.nix_statping_ng import nix_statping_ng
 from sods_packages.imported.nix_statsd import nix_statsd
 from sods_packages.imported.nix_statsd_exporter import nix_statsd_exporter
+from sods_packages.imported.nix_statserial import nix_statserial
 from sods_packages.imported.nix_statsmodels import nix_statsmodels
+from sods_packages.imported.nix_status_desktop import nix_status_desktop
+from sods_packages.imported.nix_statverif import nix_statverif
+from sods_packages.imported.nix_stave import nix_stave
+from sods_packages.imported.nix_stax import nix_stax
+from sods_packages.imported.nix_stayrtr import nix_stayrtr
 from sods_packages.imported.nix_stb import nix_stb
 from sods_packages.imported.nix_stdcompat import nix_stdcompat
 from sods_packages.imported.nix_stdint import nix_stdint
@@ -55465,11 +55488,34 @@ PACKAGES: Map[str, Package] = Map([
   ('starpls', nix_starpls),
   ('starry', nix_starry),
   ('starsector', nix_starsector),
+  ('starship', nix_starship),
+  ('starship-jj', nix_starship_jj),
+  ('starship-sf64', nix_starship_sf64),
+  ('startup-disk', nix_startup_disk),
+  ('staruml', nix_staruml),
+  ('stash', nix_stash),
+  ('stash-clipboard', nix_stash_clipboard),
+  ('stashcat', nix_stashcat),
+  ('stasis', nix_stasis),
   ('static-bytes', nix_static_bytes),
+  ('static-server', nix_static_server),
+  ('static-web-server', nix_static_web_server),
+  ('staticjinja', nix_staticjinja),
+  ('statifier', nix_statifier),
+  ('statik', nix_statik),
+  ('statime', nix_statime),
   ('statistics', nix_statistics),
+  ('statix', nix_statix),
+  ('statping-ng', nix_statping_ng),
   ('statsd', nix_statsd),
   ('statsd_exporter', nix_statsd_exporter),
+  ('statserial', nix_statserial),
   ('statsmodels', nix_statsmodels),
+  ('status-desktop', nix_status_desktop),
+  ('statverif', nix_statverif),
+  ('stave', nix_stave),
+  ('stax', nix_stax),
+  ('stayrtr', nix_stayrtr),
   ('stb', nix_stb),
   ('stdcompat', nix_stdcompat),
   ('stdint', nix_stdint),

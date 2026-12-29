@@ -166821,17 +166821,119 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_starsector"
   },
+  "starship": {
+    "attr": "starship",
+    "module": "nix_starship",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_starship"
+  },
+  "starship-jj": {
+    "attr": "starship-jj",
+    "module": "nix_starship_jj",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_starship_jj"
+  },
+  "starship-sf64": {
+    "attr": "starship-sf64",
+    "module": "nix_starship_sf64",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_starship_sf64"
+  },
+  "startup-disk": {
+    "attr": "startup-disk",
+    "module": "nix_startup_disk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_startup_disk"
+  },
+  "staruml": {
+    "attr": "staruml",
+    "module": "nix_staruml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_staruml"
+  },
+  "stash": {
+    "attr": "stash",
+    "module": "nix_stash",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stash"
+  },
+  "stash-clipboard": {
+    "attr": "stash-clipboard",
+    "module": "nix_stash_clipboard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stash_clipboard"
+  },
+  "stashcat": {
+    "attr": "stashcat",
+    "module": "nix_stashcat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stashcat"
+  },
+  "stasis": {
+    "attr": "stasis",
+    "module": "nix_stasis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stasis"
+  },
   "static-bytes": {
     "attr": "dependency:/nix/store/h52dnimm6l355s6qk72378g7fhr6ylab-static-bytes-0.2.0.drv",
     "module": "nix_static_bytes",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_static_bytes"
   },
+  "static-server": {
+    "attr": "static-server",
+    "module": "nix_static_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_static_server"
+  },
+  "static-web-server": {
+    "attr": "static-web-server",
+    "module": "nix_static_web_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_static_web_server"
+  },
+  "staticjinja": {
+    "attr": "staticjinja",
+    "module": "nix_staticjinja",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_staticjinja"
+  },
+  "statifier": {
+    "attr": "statifier",
+    "module": "nix_statifier",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_statifier"
+  },
+  "statik": {
+    "attr": "statik",
+    "module": "nix_statik",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_statik"
+  },
+  "statime": {
+    "attr": "statime",
+    "module": "nix_statime",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_statime"
+  },
   "statistics": {
     "attr": "dependency:/nix/store/47hlzlz36hl6d5pixxgfk981m5lx3s16-statistics-0.16.5.0.drv",
     "module": "nix_statistics",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_statistics"
+  },
+  "statix": {
+    "attr": "statix",
+    "module": "nix_statix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_statix"
+  },
+  "statping-ng": {
+    "attr": "statping-ng",
+    "module": "nix_statping_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_statping_ng"
   },
   "statsd": {
     "attr": "dependency:/nix/store/ganx1yawcar7q90db60k0l7v6azwmz0c-python3.14-statsd-4.0.1.drv",
@@ -166845,14 +166947,50 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_statsd_exporter"
   },
+  "statserial": {
+    "attr": "statserial",
+    "module": "nix_statserial",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_statserial"
+  },
   "statsmodels": {
     "attr": "dependency:/nix/store/g51z0135vrg11mw9whidk0y7p4amdaqd-python3.14-statsmodels-0.14.6.drv",
     "module": "nix_statsmodels",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_statsmodels"
   },
+  "status-desktop": {
+    "attr": "status-im",
+    "module": "nix_status_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_status_desktop"
+  },
+  "statverif": {
+    "attr": "statverif",
+    "module": "nix_statverif",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_statverif"
+  },
+  "stave": {
+    "attr": "stave",
+    "module": "nix_stave",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stave"
+  },
+  "stax": {
+    "attr": "stax",
+    "module": "nix_stax",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stax"
+  },
+  "stayrtr": {
+    "attr": "stayrtr",
+    "module": "nix_stayrtr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_stayrtr"
+  },
   "stb": {
-    "attr": "dependency:/nix/store/nic7bq79lzfr0rah5ma7709lv0k33xl0-stb-0-unstable-2026-04-15.drv",
+    "attr": "stb",
     "module": "nix_stb",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_stb"
