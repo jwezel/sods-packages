@@ -10,6 +10,7 @@ from sods_packages.imported.nix_File_Copy_Recursive_Reduced import nix_File_Copy
 from sods_packages.imported.nix_Cwd_Guard import nix_Cwd_Guard
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Devel_CheckCompiler import nix_Devel_CheckCompiler
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Module_Build_XSUtil = package(
   name='Module-Build-XSUtil',
@@ -29,6 +30,7 @@ nix_Module_Build_XSUtil = package(
     nix_Cwd_Guard,
     nix_Module_Build,
     nix_Devel_CheckCompiler,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Module::Build class for building XS modules',

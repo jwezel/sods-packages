@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_ExtUtils_Depends import nix_ExtUtils_Depends
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 
 nix_XS_Object_Magic = package(
   name='XS-Object-Magic',
@@ -23,6 +25,8 @@ nix_XS_Object_Magic = package(
     nix_perl,
     nix_ExtUtils_Depends,
     nix_Test_Fatal,
+    nix_libxcrypt,
+    nix_Try_Tiny,
   ),
   impure_host_toolchain=True,
   synopsis='Opaque, extensible XS pointer backed objects using sv_magic',

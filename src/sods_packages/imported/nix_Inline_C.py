@@ -11,6 +11,11 @@ from sods_packages.imported.nix_Pegex import nix_Pegex
 from sods_packages.imported.nix_Parse_RecDescent import nix_Parse_RecDescent
 from sods_packages.imported.nix_Inline import nix_Inline
 from sods_packages.imported.nix_Test_Warn import nix_Test_Warn
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_File_ShareDir_Install import nix_File_ShareDir_Install
+from sods_packages.imported.nix_YAML_PP import nix_YAML_PP
+from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
+from sods_packages.imported.nix_XXX import nix_XXX
 
 nix_Inline_C = package(
   name='Inline-C',
@@ -31,6 +36,11 @@ nix_Inline_C = package(
     nix_Parse_RecDescent,
     nix_Inline,
     nix_Test_Warn,
+    nix_libxcrypt,
+    nix_File_ShareDir_Install,
+    nix_YAML_PP,
+    nix_Sub_Uplevel,
+    nix_XXX,
   ),
   impure_host_toolchain=True,
   synopsis='C Language Support for Inline',

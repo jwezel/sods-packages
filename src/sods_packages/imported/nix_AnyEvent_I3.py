@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_AnyEvent import nix_AnyEvent
 from sods_packages.imported.nix_JSON_XS import nix_JSON_XS
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_common_sense import nix_common_sense
+from sods_packages.imported.nix_Types_Serialiser import nix_Types_Serialiser
 
 nix_AnyEvent_I3 = package(
   name='AnyEvent-I3',
@@ -23,6 +26,9 @@ nix_AnyEvent_I3 = package(
     nix_perl,
     nix_AnyEvent,
     nix_JSON_XS,
+    nix_libxcrypt,
+    nix_common_sense,
+    nix_Types_Serialiser,
   ),
   impure_host_toolchain=True,
   synopsis='Communicate with the i3 window manager',

@@ -4,6 +4,111 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_pytest_mock import nix_pytest_mock
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_opentelemetry_instrumentation_requests import nix_opentelemetry_instrumentation_requests
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_ruamel_yaml_clib import nix_ruamel_yaml_clib
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_opentelemetry_api import nix_opentelemetry_api
+from sods_packages.imported.nix_exceptiongroup import nix_exceptiongroup
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_bracex import nix_bracex
+from sods_packages.imported.nix_httpx2 import nix_httpx2
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_opentelemetry_util_http import nix_opentelemetry_util_http
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_git_minimal import nix_git_minimal
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_ruamel_yaml import nix_ruamel_yaml
+from sods_packages.imported.nix_peewee import nix_peewee
+from sods_packages.imported.nix_opentelemetry_semantic_conventions import nix_opentelemetry_semantic_conventions
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_truststore import nix_truststore
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_opentelemetry_exporter_otlp_proto_http import nix_opentelemetry_exporter_otlp_proto_http
+from sods_packages.imported.nix_starlette import nix_starlette
+from sods_packages.imported.nix_pytest_timeout import nix_pytest_timeout
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_wcmatch import nix_wcmatch
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_opentelemetry_exporter_otlp_proto_common import nix_opentelemetry_exporter_otlp_proto_common
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_apsw import nix_apsw
+from sods_packages.imported.nix_mcp_types import nix_mcp_types
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_flaky import nix_flaky
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_httpcore2 import nix_httpcore2
+from sods_packages.imported.nix_uvicorn import nix_uvicorn
+from sods_packages.imported.nix_tomli import nix_tomli
+from sods_packages.imported.nix_pyjwt import nix_pyjwt
+from sods_packages.imported.nix_ruamel_base import nix_ruamel_base
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_python_multipart import nix_python_multipart
+from sods_packages.imported.nix_trustme import nix_trustme
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_mcp import nix_mcp
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_opentelemetry_instrumentation import nix_opentelemetry_instrumentation
+from sods_packages.imported.nix_requests_mock import nix_requests_mock
+from sods_packages.imported.nix_defusedxml import nix_defusedxml
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_freezegun import nix_freezegun
+from sods_packages.imported.nix_tqdm import nix_tqdm
+from sods_packages.imported.nix_deprecated import nix_deprecated
+from sods_packages.imported.nix_ujson import nix_ujson
+from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
+from sods_packages.imported.nix_pytest_snapshot import nix_pytest_snapshot
+from sods_packages.imported.nix_sse_starlette import nix_sse_starlette
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_semantic_version import nix_semantic_version
+from sods_packages.imported.nix_opentelemetry_sdk import nix_opentelemetry_sdk
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_opentelemetry_proto import nix_opentelemetry_proto
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_semgrep = package(
   name='semgrep',
@@ -18,6 +123,113 @@ nix_semgrep = package(
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
   source_root='cli',
+  inputs=(
+    nix_pytest_mock,
+    nix_frozenlist,
+    nix_opentelemetry_instrumentation_requests,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_ruamel_yaml_clib,
+    nix_toml,
+    nix_anyio,
+    nix_colorama,
+    nix_opentelemetry_api,
+    nix_exceptiongroup,
+    nix_idna,
+    nix_bracex,
+    nix_httpx2,
+    nix_h11,
+    nix_opentelemetry_util_http,
+    nix_wrapt,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_re2,
+    nix_typing_extensions,
+    nix_cryptography,
+    nix_git_minimal,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_setuptools,
+    nix_python_dateutil,
+    nix_multidict,
+    nix_ruamel_yaml,
+    nix_peewee,
+    nix_opentelemetry_semantic_conventions,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_truststore,
+    nix_wheel,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_brotli,
+    nix_icu4c,
+    nix_opentelemetry_exporter_otlp_proto_http,
+    nix_starlette,
+    nix_pytest_timeout,
+    nix_propcache,
+    nix_googleapis_common_protos,
+    nix_wcmatch,
+    nix_click,
+    nix_opentelemetry_exporter_otlp_proto_common,
+    nix_pycares,
+    nix_mdurl,
+    nix_referencing,
+    nix_apsw,
+    nix_mcp_types,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_flaky,
+    nix_aiosignal,
+    nix_jsonschema_specifications,
+    nix_httpx,
+    nix_zipp,
+    nix_httpcore2,
+    nix_uvicorn,
+    nix_tomli,
+    nix_pyjwt,
+    nix_ruamel_base,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_aiohappyeyeballs,
+    nix_python_multipart,
+    nix_trustme,
+    nix_pydantic,
+    nix_mcp,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_aiodns,
+    nix_aiohttp,
+    nix_yarl,
+    nix_opentelemetry_instrumentation,
+    nix_requests_mock,
+    nix_defusedxml,
+    nix_grpc,
+    nix_freezegun,
+    nix_tqdm,
+    nix_deprecated,
+    nix_ujson,
+    nix_pytest_asyncio,
+    nix_pytest_snapshot,
+    nix_sse_starlette,
+    nix_pyopenssl,
+    nix_requests,
+    nix_ply,
+    nix_python3,
+    nix_pytest,
+    nix_semantic_version,
+    nix_opentelemetry_sdk,
+    nix_jsonpath_ng,
+    nix_opentelemetry_proto,
+    nix_rpds_py,
+    nix_certifi,
+    nix_pycparser,
+    nix_pydantic_core,
+  ),
   impure_host_toolchain=True,
   synopsis='Lightweight static analysis for many languages - cli',
   home_page='https://semgrep.dev/',

@@ -9,6 +9,11 @@ from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
 from sods_packages.imported.nix_MRO_Compat import nix_MRO_Compat
 from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
 
 nix_Devel_OverloadInfo = package(
   name='Devel-OverloadInfo',
@@ -27,6 +32,11 @@ nix_Devel_OverloadInfo = package(
     nix_MRO_Compat,
     nix_Package_Stash,
     nix_Test_Fatal,
+    nix_libxcrypt,
+    nix_Try_Tiny,
+    nix_Dist_CheckConflicts,
+    nix_Module_Runtime,
+    nix_Module_Implementation,
   ),
   impure_host_toolchain=True,
   synopsis='Introspect overloaded operators',

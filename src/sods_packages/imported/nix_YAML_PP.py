@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
 from sods_packages.imported.nix_Test_Warn import nix_Test_Warn
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
 
 nix_YAML_PP = package(
   name='YAML-PP',
@@ -23,6 +25,8 @@ nix_YAML_PP = package(
     nix_perl,
     nix_Test_Deep,
     nix_Test_Warn,
+    nix_libxcrypt,
+    nix_Sub_Uplevel,
   ),
   impure_host_toolchain=True,
   synopsis='YAML 1.2 Processor',

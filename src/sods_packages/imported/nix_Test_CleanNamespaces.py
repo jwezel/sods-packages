@@ -16,6 +16,18 @@ from sods_packages.imported.nix_Test_Deep import nix_Test_Deep
 from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
 from sods_packages.imported.nix_Test_Warnings import nix_Test_Warnings
 from sods_packages.imported.nix_Mouse import nix_Mouse
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Exporter_Progressive import nix_Sub_Exporter_Progressive
+from sods_packages.imported.nix_Sub_Install import nix_Sub_Install
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
+from sods_packages.imported.nix_Sub_Quote import nix_Sub_Quote
+from sods_packages.imported.nix_Class_Method_Modifiers import nix_Class_Method_Modifiers
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_B_Hooks_EndOfScope import nix_B_Hooks_EndOfScope
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
+from sods_packages.imported.nix_Data_OptList import nix_Data_OptList
 
 nix_Test_CleanNamespaces = package(
   name='Test-CleanNamespaces',
@@ -41,6 +53,18 @@ nix_Test_CleanNamespaces = package(
     nix_Package_Stash,
     nix_Test_Warnings,
     nix_Mouse,
+    nix_libxcrypt,
+    nix_Sub_Exporter_Progressive,
+    nix_Sub_Install,
+    nix_Params_Util,
+    nix_Try_Tiny,
+    nix_Dist_CheckConflicts,
+    nix_Sub_Quote,
+    nix_Class_Method_Modifiers,
+    nix_Module_Runtime,
+    nix_B_Hooks_EndOfScope,
+    nix_Module_Implementation,
+    nix_Data_OptList,
   ),
   impure_host_toolchain=True,
   synopsis='Check for uncleaned imports',

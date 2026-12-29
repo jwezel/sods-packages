@@ -55835,6 +55835,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dbus_java"
   },
+  "dbus-next": {
+    "attr": "dependency:/nix/store/00jkylfvg3avd8qjjpdjkwp382406wsd-python3.14-dbus-next-0.2.3.drv",
+    "module": "nix_dbus_next",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dbus_next"
+  },
   "dbus-python": {
     "attr": "dependency:/nix/store/rdzcrfmani6k2pp483029m46x60i8iw2-python3.14-dbus-python-1.4.0.drv",
     "module": "nix_dbus_python",
@@ -169392,6 +169398,48 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_svt_av1_hdr"
   },
+  "svt-vp9": {
+    "attr": "svt-vp9",
+    "module": "nix_svt_vp9",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svt_vp9"
+  },
+  "svtplay-dl": {
+    "attr": "svtplay-dl",
+    "module": "nix_svtplay_dl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svtplay_dl"
+  },
+  "svu": {
+    "attr": "svu",
+    "module": "nix_svu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svu"
+  },
+  "svxlink": {
+    "attr": "svxlink",
+    "module": "nix_svxlink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_svxlink"
+  },
+  "swagger-codegen": {
+    "attr": "swagger-codegen",
+    "module": "nix_swagger_codegen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swagger_codegen"
+  },
+  "swagger-codegen3": {
+    "attr": "swagger-codegen3",
+    "module": "nix_swagger_codegen3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swagger_codegen3"
+  },
+  "swagger-typescript-api": {
+    "attr": "swagger-typescript-api",
+    "module": "nix_swagger_typescript_api",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swagger_typescript_api"
+  },
   "swagger2": {
     "attr": "dependency:/nix/store/3xbsgfx3m5sjf356bv8xsqxg0k1dknny-swagger2-2.9.1.drv",
     "module": "nix_swagger2",
@@ -169403,6 +169451,114 @@
     "module": "nix_swagger2_2_8_10",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_swagger2_2_8_10"
+  },
+  "swaggerhole": {
+    "attr": "swaggerhole",
+    "module": "nix_swaggerhole",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaggerhole"
+  },
+  "swaglyrics": {
+    "attr": "swaglyrics",
+    "module": "nix_swaglyrics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaglyrics"
+  },
+  "swaks": {
+    "attr": "swaks",
+    "module": "nix_swaks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaks"
+  },
+  "swappy": {
+    "attr": "swappy",
+    "module": "nix_swappy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swappy"
+  },
+  "swapspace": {
+    "attr": "swapspace",
+    "module": "nix_swapspace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swapspace"
+  },
+  "swaptop": {
+    "attr": "swaptop",
+    "module": "nix_swaptop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaptop"
+  },
+  "swapview": {
+    "attr": "swapview",
+    "module": "nix_swapview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swapview"
+  },
+  "swarm": {
+    "attr": "swarm",
+    "module": "nix_swarm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swarm"
+  },
+  "sway": {
+    "attr": "sway",
+    "module": "nix_sway",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sway"
+  },
+  "sway-assign-cgroups": {
+    "attr": "sway-assign-cgroups",
+    "module": "nix_sway_assign_cgroups",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sway_assign_cgroups"
+  },
+  "sway-audio-idle-inhibit": {
+    "attr": "sway-audio-idle-inhibit",
+    "module": "nix_sway_audio_idle_inhibit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sway_audio_idle_inhibit"
+  },
+  "sway-easyfocus": {
+    "attr": "sway-easyfocus",
+    "module": "nix_sway_easyfocus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sway_easyfocus"
+  },
+  "sway-launcher-desktop": {
+    "attr": "sway-launcher-desktop",
+    "module": "nix_sway_launcher_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sway_launcher_desktop"
+  },
+  "sway-new-workspace": {
+    "attr": "sway-new-workspace",
+    "module": "nix_sway_new_workspace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sway_new_workspace"
+  },
+  "sway-overfocus": {
+    "attr": "sway-overfocus",
+    "module": "nix_sway_overfocus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sway_overfocus"
+  },
+  "sway-scratch": {
+    "attr": "sway-scratch",
+    "module": "nix_sway_scratch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sway_scratch"
+  },
+  "sway-unwrapped": {
+    "attr": "sway-unwrapped",
+    "module": "nix_sway_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sway_unwrapped"
+  },
+  "swaybg": {
+    "attr": "swaybg",
+    "module": "nix_swaybg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_swaybg"
   },
   "swh-plugins": {
     "aliases": [

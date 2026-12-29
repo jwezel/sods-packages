@@ -7,6 +7,29 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Moose import nix_Moose
 from sods_packages.imported.nix_Mouse import nix_Mouse
+from sods_packages.imported.nix_Devel_OverloadInfo import nix_Devel_OverloadInfo
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
+from sods_packages.imported.nix_Class_Load import nix_Class_Load
+from sods_packages.imported.nix_Package_Stash_XS import nix_Package_Stash_XS
+from sods_packages.imported.nix_Sub_Name import nix_Sub_Name
+from sods_packages.imported.nix_Sub_Exporter_Progressive import nix_Sub_Exporter_Progressive
+from sods_packages.imported.nix_Sub_Install import nix_Sub_Install
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Sub_Exporter import nix_Sub_Exporter
+from sods_packages.imported.nix_Package_DeprecationManager import nix_Package_DeprecationManager
+from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
+from sods_packages.imported.nix_MRO_Compat import nix_MRO_Compat
+from sods_packages.imported.nix_Devel_StackTrace import nix_Devel_StackTrace
+from sods_packages.imported.nix_Devel_GlobalDestruction import nix_Devel_GlobalDestruction
+from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Class_Load_XS import nix_Class_Load_XS
+from sods_packages.imported.nix_Module_Runtime_Conflicts import nix_Module_Runtime_Conflicts
+from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
+from sods_packages.imported.nix_Data_OptList import nix_Data_OptList
 
 nix_Any_Moose = package(
   name='Any-Moose',
@@ -23,6 +46,29 @@ nix_Any_Moose = package(
     nix_perl,
     nix_Moose,
     nix_Mouse,
+    nix_Devel_OverloadInfo,
+    nix_libxcrypt,
+    nix_Sub_Identify,
+    nix_Class_Load,
+    nix_Package_Stash_XS,
+    nix_Sub_Name,
+    nix_Sub_Exporter_Progressive,
+    nix_Sub_Install,
+    nix_Params_Util,
+    nix_Try_Tiny,
+    nix_Sub_Exporter,
+    nix_Package_DeprecationManager,
+    nix_Dist_CheckConflicts,
+    nix_MRO_Compat,
+    nix_Devel_StackTrace,
+    nix_Devel_GlobalDestruction,
+    nix_Package_Stash,
+    nix_Module_Runtime,
+    nix_Class_Load_XS,
+    nix_Module_Runtime_Conflicts,
+    nix_Eval_Closure,
+    nix_Module_Implementation,
+    nix_Data_OptList,
   ),
   impure_host_toolchain=True,
   synopsis='(DEPRECATED) use Moo instead',

@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Cwd_Guard = package(
   name='Cwd-Guard',
@@ -23,6 +24,7 @@ nix_Cwd_Guard = package(
     nix_perl,
     nix_Module_Build,
     nix_Test_Requires,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Temporary changing working directory (chdir)',

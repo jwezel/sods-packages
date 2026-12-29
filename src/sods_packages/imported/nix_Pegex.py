@@ -9,6 +9,8 @@ from sods_packages.imported.nix_File_ShareDir_Install import nix_File_ShareDir_I
 from sods_packages.imported.nix_Tie_IxHash import nix_Tie_IxHash
 from sods_packages.imported.nix_Test_Pod import nix_Test_Pod
 from sods_packages.imported.nix_XXX import nix_XXX
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_YAML_PP import nix_YAML_PP
 
 nix_Pegex = package(
   name='Pegex',
@@ -27,6 +29,8 @@ nix_Pegex = package(
     nix_Tie_IxHash,
     nix_Test_Pod,
     nix_XXX,
+    nix_libxcrypt,
+    nix_YAML_PP,
   ),
   impure_host_toolchain=True,
   synopsis='Acmeist PEG Parser Framework',

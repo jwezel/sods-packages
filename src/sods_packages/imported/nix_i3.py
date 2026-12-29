@@ -33,6 +33,81 @@ from sods_packages.imported.nix_xrandr import nix_xrandr
 from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
 from sods.pkgs import which
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_WWW_RobotRules import nix_WWW_RobotRules
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_HTTP_Message import nix_HTTP_Message
+from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
+from sods_packages.imported.nix_Net_HTTP import nix_Net_HTTP
+from sods_packages.imported.nix_common_sense import nix_common_sense
+from sods_packages.imported.nix_XML_Simple import nix_XML_Simple
+from sods_packages.imported.nix_File_ShareDir_Install import nix_File_ShareDir_Install
+from sods_packages.imported.nix_LWP_MediaTypes import nix_LWP_MediaTypes
+from sods_packages.imported.nix_YAML_PP import nix_YAML_PP
+from sods_packages.imported.nix_HTTP_Cookies import nix_HTTP_Cookies
+from sods_packages.imported.nix_XML_TokeParser import nix_XML_TokeParser
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libunwind import nix_libunwind
+from sods_packages.imported.nix_libxshmfence import nix_libxshmfence
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_XML_Descent import nix_XML_Descent
+from sods_packages.imported.nix_XML_SAX_Base import nix_XML_SAX_Base
+from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_IO_HTML import nix_IO_HTML
+from sods_packages.imported.nix_MouseX_NativeTraits import nix_MouseX_NativeTraits
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_AnyEvent import nix_AnyEvent
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_glu import nix_glu
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_HTTP_Negotiate import nix_HTTP_Negotiate
+from sods_packages.imported.nix_libxfont_2 import nix_libxfont_2
+from sods_packages.imported.nix_libepoxy import nix_libepoxy
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_libwww_perl import nix_libwww_perl
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_XML_NamespaceSupport import nix_XML_NamespaceSupport
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_Encode_Locale import nix_Encode_Locale
+from sods_packages.imported.nix_Pegex import nix_Pegex
+from sods_packages.imported.nix_File_Listing import nix_File_Listing
+from sods_packages.imported.nix_Parse_RecDescent import nix_Parse_RecDescent
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
+from sods_packages.imported.nix_libpciaccess import nix_libpciaccess
+from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_TimeDate import nix_TimeDate
+from sods_packages.imported.nix_XS_Object_Magic import nix_XS_Object_Magic
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_XML_Parser import nix_XML_Parser
+from sods_packages.imported.nix_XML_SAX_Expat import nix_XML_SAX_Expat
+from sods_packages.imported.nix_URI import nix_URI
+from sods_packages.imported.nix_XML_SAX import nix_XML_SAX
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_Mouse import nix_Mouse
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_HTML_Parser import nix_HTML_Parser
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_Data_Dump import nix_Data_Dump
+from sods_packages.imported.nix_XXX import nix_XXX
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_HTTP_Date import nix_HTTP_Date
+from sods_packages.imported.nix_HTTP_CookieJar import nix_HTTP_CookieJar
+from sods_packages.imported.nix_IO_Tty import nix_IO_Tty
+from sods_packages.imported.nix_HTML_Tagset import nix_HTML_Tagset
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_Types_Serialiser import nix_Types_Serialiser
+from sods_packages.imported.nix_JSON_XS import nix_JSON_XS
+from sods_packages.imported.nix_Inline import nix_Inline
 
 nix_i3 = package(
   name='i3',
@@ -76,6 +151,81 @@ nix_i3 = package(
     nix_libxcb_util,
     which,
     nix_docbook_xsl_nons,
+    nix_WWW_RobotRules,
+    nix_libxcrypt,
+    nix_expat,
+    nix_HTTP_Message,
+    nix_Compress_Raw_Bzip2,
+    nix_Net_HTTP,
+    nix_common_sense,
+    nix_XML_Simple,
+    nix_File_ShareDir_Install,
+    nix_LWP_MediaTypes,
+    nix_YAML_PP,
+    nix_HTTP_Cookies,
+    nix_XML_TokeParser,
+    nix_brotli,
+    nix_libunwind,
+    nix_libxshmfence,
+    nix_gettext,
+    nix_XML_Descent,
+    nix_XML_SAX_Base,
+    nix_Compress_Raw_Zlib,
+    nix_harfbuzz,
+    nix_IO_HTML,
+    nix_MouseX_NativeTraits,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_AnyEvent,
+    nix_libglvnd,
+    nix_glu,
+    nix_dbus,
+    nix_HTTP_Negotiate,
+    nix_libxfont_2,
+    nix_libepoxy,
+    nix_Try_Tiny,
+    nix_libwww_perl,
+    nix_graphite2,
+    nix_systemd_minimal_libs,
+    nix_XML_NamespaceSupport,
+    nix_libxau,
+    nix_Encode_Locale,
+    nix_Pegex,
+    nix_File_Listing,
+    nix_Parse_RecDescent,
+    nix_fontconfig,
+    nix_IO_Compress,
+    nix_libpciaccess,
+    nix_MIME_Base32,
+    nix_libxrender,
+    nix_TimeDate,
+    nix_XS_Object_Magic,
+    nix_Clone,
+    nix_XML_Parser,
+    nix_XML_SAX_Expat,
+    nix_URI,
+    nix_XML_SAX,
+    nix_glib,
+    nix_xorgproto,
+    nix_Mouse,
+    nix_pixman,
+    nix_HTML_Parser,
+    nix_meson,
+    nix_Data_Dump,
+    nix_XXX,
+    nix_cairo,
+    nix_python3,
+    nix_HTTP_Date,
+    nix_HTTP_CookieJar,
+    nix_IO_Tty,
+    nix_HTML_Tagset,
+    nix_libpng_apng,
+    nix_ninja,
+    nix_libffi,
+    nix_Types_Serialiser,
+    nix_JSON_XS,
+    nix_Inline,
   ),
   impure_host_toolchain=True,
   synopsis='Tiling window manager',

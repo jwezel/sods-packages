@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Canary_Stability import nix_Canary_Stability
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_AnyEvent = package(
   name='AnyEvent',
@@ -21,6 +22,7 @@ nix_AnyEvent = package(
   inputs=(
     nix_perl,
     nix_Canary_Stability,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='DBI of event loop programming',

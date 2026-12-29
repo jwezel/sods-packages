@@ -9,6 +9,13 @@ from sods_packages.imported.nix_Test_Needs import nix_Test_Needs
 from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
 from sods_packages.imported.nix_Data_OptList import nix_Data_OptList
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Install import nix_Sub_Install
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
 
 nix_Class_Load = package(
   name='Class-Load',
@@ -27,6 +34,13 @@ nix_Class_Load = package(
     nix_Package_Stash,
     nix_Test_Fatal,
     nix_Data_OptList,
+    nix_libxcrypt,
+    nix_Sub_Install,
+    nix_Params_Util,
+    nix_Try_Tiny,
+    nix_Dist_CheckConflicts,
+    nix_Module_Runtime,
+    nix_Module_Implementation,
   ),
   impure_host_toolchain=True,
   synopsis='Working (require "Class::Name") and more',

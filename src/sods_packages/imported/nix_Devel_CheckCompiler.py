@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Module_Build import nix_Module_Build
 from sods_packages.imported.nix_Module_Build_Tiny import nix_Module_Build_Tiny
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_ExtUtils_Helpers import nix_ExtUtils_Helpers
+from sods_packages.imported.nix_ExtUtils_Config import nix_ExtUtils_Config
+from sods_packages.imported.nix_ExtUtils_InstallPaths import nix_ExtUtils_InstallPaths
 
 nix_Devel_CheckCompiler = package(
   name='Devel-CheckCompiler',
@@ -23,6 +27,10 @@ nix_Devel_CheckCompiler = package(
     nix_perl,
     nix_Module_Build,
     nix_Module_Build_Tiny,
+    nix_libxcrypt,
+    nix_ExtUtils_Helpers,
+    nix_ExtUtils_Config,
+    nix_ExtUtils_InstallPaths,
   ),
   impure_host_toolchain=True,
   synopsis="Check the compiler's availability",

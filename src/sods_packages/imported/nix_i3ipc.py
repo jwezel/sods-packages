@@ -13,6 +13,15 @@ from sods_packages.imported.nix_pytest_xvfb import nix_pytest_xvfb
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_i3 import nix_i3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pyvirtualdisplay import nix_pyvirtualdisplay
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_i3ipc = package(
   name='i3ipc',
@@ -36,6 +45,15 @@ nix_i3ipc = package(
     nix_pytest_asyncio,
     nix_python3,
     nix_i3,
+    nix_packaging,
+    nix_six,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pyvirtualdisplay,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Improved Python library to control i3wm and sway',

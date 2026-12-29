@@ -7,6 +7,8 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Needs import nix_Test_Needs
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 
 nix_Package_Stash_XS = package(
   name='Package-Stash-XS',
@@ -23,6 +25,8 @@ nix_Package_Stash_XS = package(
     nix_perl,
     nix_Test_Needs,
     nix_Test_Fatal,
+    nix_libxcrypt,
+    nix_Try_Tiny,
   ),
   impure_host_toolchain=True,
   synopsis='Faster and more correct implementation of the Package::Stash API',

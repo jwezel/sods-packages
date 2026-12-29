@@ -13,6 +13,10 @@ from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 from sods_packages.imported.nix_Test_Requires import nix_Test_Requires
 from sods_packages.imported.nix_Module_Build_XSUtil import nix_Module_Build_XSUtil
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_Capture_Tiny import nix_Capture_Tiny
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Devel_CheckCompiler import nix_Devel_CheckCompiler
+from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
 
 nix_Mouse = package(
   name='Mouse',
@@ -35,6 +39,10 @@ nix_Mouse = package(
     nix_Test_Requires,
     nix_Module_Build_XSUtil,
     nix_Test_Fatal,
+    nix_Capture_Tiny,
+    nix_libxcrypt,
+    nix_Devel_CheckCompiler,
+    nix_Sub_Uplevel,
   ),
   impure_host_toolchain=True,
   synopsis='Moose minus the antlers',

@@ -24,6 +24,15 @@ from sods_packages.imported.nix_Module_Runtime_Conflicts import nix_Module_Runti
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
 from sods_packages.imported.nix_Eval_Closure import nix_Eval_Closure
 from sods_packages.imported.nix_Data_OptList import nix_Data_OptList
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Identify import nix_Sub_Identify
+from sods_packages.imported.nix_Class_Load import nix_Class_Load
+from sods_packages.imported.nix_Sub_Name import nix_Sub_Name
+from sods_packages.imported.nix_Sub_Exporter_Progressive import nix_Sub_Exporter_Progressive
+from sods_packages.imported.nix_Sub_Install import nix_Sub_Install
+from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
 
 nix_Moose = package(
   name='Moose',
@@ -57,6 +66,15 @@ nix_Moose = package(
     nix_Test_Fatal,
     nix_Eval_Closure,
     nix_Data_OptList,
+    nix_libxcrypt,
+    nix_Sub_Identify,
+    nix_Class_Load,
+    nix_Sub_Name,
+    nix_Sub_Exporter_Progressive,
+    nix_Sub_Install,
+    nix_Package_Stash,
+    nix_Module_Runtime,
+    nix_Module_Implementation,
   ),
   impure_host_toolchain=True,
   synopsis='Postmodern object system for Perl 5',

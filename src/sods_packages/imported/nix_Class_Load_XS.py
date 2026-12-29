@@ -8,6 +8,15 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Class_Load import nix_Class_Load
 from sods_packages.imported.nix_Test_Needs import nix_Test_Needs
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Install import nix_Sub_Install
+from sods_packages.imported.nix_Params_Util import nix_Params_Util
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
+from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
+from sods_packages.imported.nix_Package_Stash import nix_Package_Stash
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
+from sods_packages.imported.nix_Module_Implementation import nix_Module_Implementation
+from sods_packages.imported.nix_Data_OptList import nix_Data_OptList
 
 nix_Class_Load_XS = package(
   name='Class-Load-XS',
@@ -25,6 +34,15 @@ nix_Class_Load_XS = package(
     nix_Class_Load,
     nix_Test_Needs,
     nix_Test_Fatal,
+    nix_libxcrypt,
+    nix_Sub_Install,
+    nix_Params_Util,
+    nix_Try_Tiny,
+    nix_Dist_CheckConflicts,
+    nix_Package_Stash,
+    nix_Module_Runtime,
+    nix_Module_Implementation,
+    nix_Data_OptList,
   ),
   impure_host_toolchain=True,
   synopsis='XS implementation of parts of Class::Load',

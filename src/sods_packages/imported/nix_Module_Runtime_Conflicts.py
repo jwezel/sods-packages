@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Dist_CheckConflicts import nix_Dist_CheckConflicts
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Module_Runtime import nix_Module_Runtime
 
 nix_Module_Runtime_Conflicts = package(
   name='Module-Runtime-Conflicts',
@@ -21,6 +23,8 @@ nix_Module_Runtime_Conflicts = package(
   inputs=(
     nix_perl,
     nix_Dist_CheckConflicts,
+    nix_libxcrypt,
+    nix_Module_Runtime,
   ),
   impure_host_toolchain=True,
   synopsis='Provide information on conflicts for Module::Runtime',

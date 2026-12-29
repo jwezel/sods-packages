@@ -9200,6 +9200,7 @@ from sods_packages.imported.nix_dbus_deviation import nix_dbus_deviation
 from sods_packages.imported.nix_dbus_fast import nix_dbus_fast
 from sods_packages.imported.nix_dbus_glib import nix_dbus_glib
 from sods_packages.imported.nix_dbus_java import nix_dbus_java
+from sods_packages.imported.nix_dbus_next import nix_dbus_next
 from sods_packages.imported.nix_dbus_python import nix_dbus_python
 from sods_packages.imported.nix_dbvisualizer import nix_dbvisualizer
 from sods_packages.imported.nix_dbxml import nix_dbxml
@@ -27600,8 +27601,33 @@ from sods_packages.imported.nix_svndumpsanitizer import nix_svndumpsanitizer
 from sods_packages.imported.nix_svrcore import nix_svrcore
 from sods_packages.imported.nix_svt_av1 import nix_svt_av1
 from sods_packages.imported.nix_svt_av1_hdr import nix_svt_av1_hdr
+from sods_packages.imported.nix_svt_vp9 import nix_svt_vp9
+from sods_packages.imported.nix_svtplay_dl import nix_svtplay_dl
+from sods_packages.imported.nix_svu import nix_svu
+from sods_packages.imported.nix_svxlink import nix_svxlink
+from sods_packages.imported.nix_swagger_codegen import nix_swagger_codegen
+from sods_packages.imported.nix_swagger_codegen3 import nix_swagger_codegen3
+from sods_packages.imported.nix_swagger_typescript_api import nix_swagger_typescript_api
 from sods_packages.imported.nix_swagger2 import nix_swagger2
 from sods_packages.imported.nix_swagger2_2_8_10 import nix_swagger2_2_8_10
+from sods_packages.imported.nix_swaggerhole import nix_swaggerhole
+from sods_packages.imported.nix_swaglyrics import nix_swaglyrics
+from sods_packages.imported.nix_swaks import nix_swaks
+from sods_packages.imported.nix_swappy import nix_swappy
+from sods_packages.imported.nix_swapspace import nix_swapspace
+from sods_packages.imported.nix_swaptop import nix_swaptop
+from sods_packages.imported.nix_swapview import nix_swapview
+from sods_packages.imported.nix_swarm import nix_swarm
+from sods_packages.imported.nix_sway import nix_sway
+from sods_packages.imported.nix_sway_assign_cgroups import nix_sway_assign_cgroups
+from sods_packages.imported.nix_sway_audio_idle_inhibit import nix_sway_audio_idle_inhibit
+from sods_packages.imported.nix_sway_easyfocus import nix_sway_easyfocus
+from sods_packages.imported.nix_sway_launcher_desktop import nix_sway_launcher_desktop
+from sods_packages.imported.nix_sway_new_workspace import nix_sway_new_workspace
+from sods_packages.imported.nix_sway_overfocus import nix_sway_overfocus
+from sods_packages.imported.nix_sway_scratch import nix_sway_scratch
+from sods_packages.imported.nix_sway_unwrapped import nix_sway_unwrapped
+from sods_packages.imported.nix_swaybg import nix_swaybg
 from sods_packages.imported.nix_swh_plugins import nix_swh_plugins
 from sods_packages.imported.nix_swhid_core import nix_swhid_core
 from sods_packages.imported.nix_swi_prolog import nix_swi_prolog
@@ -37839,6 +37865,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dbus-fast', nix_dbus_fast),
   ('dbus-glib', nix_dbus_glib),
   ('dbus-java', nix_dbus_java),
+  ('dbus-next', nix_dbus_next),
   ('dbus-python', nix_dbus_python),
   ('dbvisualizer', nix_dbvisualizer),
   ('dbxml', nix_dbxml),
@@ -56239,8 +56266,33 @@ PACKAGES: Map[str, Package] = Map([
   ('svrcore', nix_svrcore),
   ('svt-av1', nix_svt_av1),
   ('svt-av1-hdr', nix_svt_av1_hdr),
+  ('svt-vp9', nix_svt_vp9),
+  ('svtplay-dl', nix_svtplay_dl),
+  ('svu', nix_svu),
+  ('svxlink', nix_svxlink),
+  ('swagger-codegen', nix_swagger_codegen),
+  ('swagger-codegen3', nix_swagger_codegen3),
+  ('swagger-typescript-api', nix_swagger_typescript_api),
   ('swagger2', nix_swagger2),
   ('swagger2-2.8.10', nix_swagger2_2_8_10),
+  ('swaggerhole', nix_swaggerhole),
+  ('swaglyrics', nix_swaglyrics),
+  ('swaks', nix_swaks),
+  ('swappy', nix_swappy),
+  ('swapspace', nix_swapspace),
+  ('swaptop', nix_swaptop),
+  ('swapview', nix_swapview),
+  ('swarm', nix_swarm),
+  ('sway', nix_sway),
+  ('sway-assign-cgroups', nix_sway_assign_cgroups),
+  ('sway-audio-idle-inhibit', nix_sway_audio_idle_inhibit),
+  ('sway-easyfocus', nix_sway_easyfocus),
+  ('sway-launcher-desktop', nix_sway_launcher_desktop),
+  ('sway-new-workspace', nix_sway_new_workspace),
+  ('sway-overfocus', nix_sway_overfocus),
+  ('sway-scratch', nix_sway_scratch),
+  ('sway-unwrapped', nix_sway_unwrapped),
+  ('swaybg', nix_swaybg),
   ('swh-plugins', nix_swh_plugins),
   ('swhid_core', nix_swhid_core),
   ('swi-prolog', nix_swi_prolog),
