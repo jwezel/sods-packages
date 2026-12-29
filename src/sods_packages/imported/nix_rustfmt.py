@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_llvm import nix_llvm
 
 nix_rustfmt = package(
   name='rustfmt',
@@ -19,6 +20,7 @@ nix_rustfmt = package(
   inputs=(
     nix_rustc,
     nix_cargo,
+    nix_llvm,
   ),
   impure_host_toolchain=True,
   synopsis='Tool for formatting Rust code according to style guidelines',

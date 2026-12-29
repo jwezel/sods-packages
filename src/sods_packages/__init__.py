@@ -24575,7 +24575,30 @@ from sods_packages.imported.nix_rustc_bootstrap import nix_rustc_bootstrap
 from sods_packages.imported.nix_rustc_demangle import nix_rustc_demangle
 from sods_packages.imported.nix_rustcat import nix_rustcat
 from sods_packages.imported.nix_rustdesk import nix_rustdesk
+from sods_packages.imported.nix_rustdesk_server import nix_rustdesk_server
+from sods_packages.imported.nix_rustdress import nix_rustdress
+from sods_packages.imported.nix_rustfetch import nix_rustfetch
+from sods_packages.imported.nix_rustfinity import nix_rustfinity
 from sods_packages.imported.nix_rustfmt import nix_rustfmt
+from sods_packages.imported.nix_rustfs import nix_rustfs
+from sods_packages.imported.nix_rustfs_cli import nix_rustfs_cli
+from sods_packages.imported.nix_rusthound_ce import nix_rusthound_ce
+from sods_packages.imported.nix_rusti_cal import nix_rusti_cal
+from sods_packages.imported.nix_rustic import nix_rustic
+from sods_packages.imported.nix_rustical import nix_rustical
+from sods_packages.imported.nix_rustlens import nix_rustlens
+from sods_packages.imported.nix_rustlings import nix_rustlings
+from sods_packages.imported.nix_rustls_ffi import nix_rustls_ffi
+from sods_packages.imported.nix_rustls_libssl import nix_rustls_libssl
+from sods_packages.imported.nix_rustmission import nix_rustmission
+from sods_packages.imported.nix_rustnet import nix_rustnet
+from sods_packages.imported.nix_rustormy import nix_rustormy
+from sods_packages.imported.nix_rustplayer import nix_rustplayer
+from sods_packages.imported.nix_rustpython import nix_rustpython
+from sods_packages.imported.nix_rustscan import nix_rustscan
+from sods_packages.imported.nix_rustup import nix_rustup
+from sods_packages.imported.nix_rustup_toolchain_install_master import nix_rustup_toolchain_install_master
+from sods_packages.imported.nix_rustus import nix_rustus
 from sods_packages.imported.nix_rustworkx import nix_rustworkx
 from sods_packages.imported.nix_rusty_path_of_building import nix_rusty_path_of_building
 from sods_packages.imported.nix_rutabaga_gfx import nix_rutabaga_gfx
@@ -50619,7 +50642,30 @@ PACKAGES: Map[str, Package] = Map([
   ('rustc-demangle', nix_rustc_demangle),
   ('rustcat', nix_rustcat),
   ('rustdesk', nix_rustdesk),
+  ('rustdesk-server', nix_rustdesk_server),
+  ('rustdress', nix_rustdress),
+  ('rustfetch', nix_rustfetch),
+  ('rustfinity', nix_rustfinity),
   ('rustfmt', nix_rustfmt),
+  ('rustfs', nix_rustfs),
+  ('rustfs-cli', nix_rustfs_cli),
+  ('rusthound-ce', nix_rusthound_ce),
+  ('rusti-cal', nix_rusti_cal),
+  ('rustic', nix_rustic),
+  ('rustical', nix_rustical),
+  ('rustlens', nix_rustlens),
+  ('rustlings', nix_rustlings),
+  ('rustls-ffi', nix_rustls_ffi),
+  ('rustls-libssl', nix_rustls_libssl),
+  ('rustmission', nix_rustmission),
+  ('rustnet', nix_rustnet),
+  ('rustormy', nix_rustormy),
+  ('rustplayer', nix_rustplayer),
+  ('rustpython', nix_rustpython),
+  ('rustscan', nix_rustscan),
+  ('rustup', nix_rustup),
+  ('rustup-toolchain-install-master', nix_rustup_toolchain_install_master),
+  ('rustus', nix_rustus),
   ('rustworkx', nix_rustworkx),
   ('rusty-path-of-building', nix_rusty_path_of_building),
   ('rutabaga_gfx', nix_rutabaga_gfx),

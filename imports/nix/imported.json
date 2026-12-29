@@ -150902,16 +150902,157 @@
     "variable": "nix_rustcat"
   },
   "rustdesk": {
+    "aliases": [
+      "rustdesk-flutter"
+    ],
     "attr": "rustdesk",
     "module": "nix_rustdesk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rustdesk"
   },
+  "rustdesk-server": {
+    "attr": "rustdesk-server",
+    "module": "nix_rustdesk_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustdesk_server"
+  },
+  "rustdress": {
+    "attr": "rustdress",
+    "module": "nix_rustdress",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustdress"
+  },
+  "rustfetch": {
+    "attr": "rustfetch",
+    "module": "nix_rustfetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustfetch"
+  },
+  "rustfinity": {
+    "attr": "rustfinity",
+    "module": "nix_rustfinity",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustfinity"
+  },
   "rustfmt": {
-    "attr": "dependency:/nix/store/vfdn150xivzk3jma4d212dl6cppsal8n-rustfmt-1.99.1.drv",
+    "attr": "rustfmt",
     "module": "nix_rustfmt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rustfmt"
+  },
+  "rustfs": {
+    "attr": "rustfs",
+    "module": "nix_rustfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustfs"
+  },
+  "rustfs-cli": {
+    "attr": "rustfs-cli",
+    "module": "nix_rustfs_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustfs_cli"
+  },
+  "rusthound-ce": {
+    "attr": "rusthound-ce",
+    "module": "nix_rusthound_ce",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rusthound_ce"
+  },
+  "rusti-cal": {
+    "attr": "rusti-cal",
+    "module": "nix_rusti_cal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rusti_cal"
+  },
+  "rustic": {
+    "attr": "rustic",
+    "module": "nix_rustic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustic"
+  },
+  "rustical": {
+    "attr": "rustical",
+    "module": "nix_rustical",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustical"
+  },
+  "rustlens": {
+    "attr": "rustlens",
+    "module": "nix_rustlens",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustlens"
+  },
+  "rustlings": {
+    "attr": "rustlings",
+    "module": "nix_rustlings",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustlings"
+  },
+  "rustls-ffi": {
+    "attr": "rustls-ffi",
+    "module": "nix_rustls_ffi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustls_ffi"
+  },
+  "rustls-libssl": {
+    "attr": "rustls-libssl",
+    "module": "nix_rustls_libssl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustls_libssl"
+  },
+  "rustmission": {
+    "attr": "rustmission",
+    "module": "nix_rustmission",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustmission"
+  },
+  "rustnet": {
+    "attr": "rustnet",
+    "module": "nix_rustnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustnet"
+  },
+  "rustormy": {
+    "attr": "rustormy",
+    "module": "nix_rustormy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustormy"
+  },
+  "rustplayer": {
+    "attr": "rustplayer",
+    "module": "nix_rustplayer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustplayer"
+  },
+  "rustpython": {
+    "attr": "rustpython",
+    "module": "nix_rustpython",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustpython"
+  },
+  "rustscan": {
+    "attr": "rustscan",
+    "module": "nix_rustscan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustscan"
+  },
+  "rustup": {
+    "attr": "rustup",
+    "module": "nix_rustup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustup"
+  },
+  "rustup-toolchain-install-master": {
+    "attr": "rustup-toolchain-install-master",
+    "module": "nix_rustup_toolchain_install_master",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustup_toolchain_install_master"
+  },
+  "rustus": {
+    "attr": "rustus",
+    "module": "nix_rustus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_rustus"
   },
   "rustworkx": {
     "attr": "dependency:/nix/store/9qxdv50lvwhk1mhbm8v4xps7iprwzksb-python3.14-rustworkx-0.17.1.drv",

@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_llvm import nix_llvm
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_lld = package(
   name='lld',
@@ -23,6 +25,8 @@ nix_lld = package(
   inputs=(
     nix_llvm,
     nix_libxml2,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='LLVM linker (unwrapped)',
