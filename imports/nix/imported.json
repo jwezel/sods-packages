@@ -54379,6 +54379,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_dpkg"
   },
+  "dpkg-1.23.7": {
+    "attr": "dependency:/nix/store/3xyki7hh0xc0za2cw23a6lwfyhgg1b8p-dpkg-1.23.7.drv",
+    "module": "nix_dpkg_1_23_7",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_dpkg_1_23_7"
+  },
   "dpkt": {
     "attr": "dependency:/nix/store/8ily7858imf8r1rxni0wkg78si8119hf-python3.14-dpkt-1.9.8.drv",
     "module": "nix_dpkt",
@@ -141108,6 +141114,36 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qperf"
   },
+  "qpid-cpp": {
+    "attr": "qpid-cpp",
+    "module": "nix_qpid_cpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qpid_cpp"
+  },
+  "qpoases": {
+    "attr": "qpoases",
+    "module": "nix_qpoases",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qpoases"
+  },
+  "qprint": {
+    "attr": "qprint",
+    "module": "nix_qprint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qprint"
+  },
+  "qpwgraph": {
+    "attr": "qpwgraph",
+    "module": "nix_qpwgraph",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qpwgraph"
+  },
+  "qq": {
+    "attr": "qq",
+    "module": "nix_qq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qq"
+  },
   "qqc2-breeze-style": {
     "attr": "dependency:/nix/store/r9zy9l5br4qxpw3yndc9v8md6yi9h41c-qqc2-breeze-style-6.8.4.drv",
     "module": "nix_qqc2_breeze_style",
@@ -141120,35 +141156,89 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qqc2_desktop_style"
   },
+  "qqmusic": {
+    "attr": "qqmusic",
+    "module": "nix_qqmusic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qqmusic"
+  },
   "qqwing": {
-    "attr": "dependency:/nix/store/r50amy4y09dq3dyxya1zgyz3zbyncs7v-qqwing-1.3.4.drv",
+    "attr": "qqwing",
     "module": "nix_qqwing",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qqwing"
   },
+  "qr-backup": {
+    "attr": "qr-backup",
+    "module": "nix_qr_backup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qr_backup"
+  },
+  "qradiolink": {
+    "attr": "qradiolink",
+    "module": "nix_qradiolink",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qradiolink"
+  },
+  "qrc": {
+    "attr": "qrc",
+    "module": "nix_qrc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qrc"
+  },
   "qrcode": {
-    "attr": "dependency:/nix/store/j3rgmnan21mbf7wcmi1b6xabx1l8mrd7-python3.14-qrcode-8.2.drv",
+    "attr": "qrcode",
     "module": "nix_qrcode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qrcode"
   },
   "qrcodegen": {
-    "attr": "dependency:/nix/store/057apnz4isx1y8dbqg27r2rdm7qxhrzf-qrcodegen-1.8.0.drv",
+    "attr": "qrcodegen",
     "module": "nix_qrcodegen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qrcodegen"
   },
   "qrcodegencpp": {
-    "attr": "dependency:/nix/store/dggvj7jzibp47811mj00cfgxwhh4bsp3-qrcodegencpp-1.8.0.drv",
+    "attr": "qrcodegencpp",
     "module": "nix_qrcodegencpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qrcodegencpp"
   },
+  "qrcp": {
+    "attr": "qrcp",
+    "module": "nix_qrcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qrcp"
+  },
+  "qremotecontrol-server": {
+    "attr": "qremotecontrol-server",
+    "module": "nix_qremotecontrol_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qremotecontrol_server"
+  },
   "qrencode": {
-    "attr": "dependency:/nix/store/ffgkka09fzkj2b0z6gprkwydc7548y2f-qrencode-4.1.1.drv",
+    "attr": "qrencode",
     "module": "nix_qrencode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qrencode"
+  },
+  "qrq": {
+    "attr": "qrq",
+    "module": "nix_qrq",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qrq"
+  },
+  "qrrs": {
+    "attr": "qrrs",
+    "module": "nix_qrrs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qrrs"
+  },
+  "qrtool": {
+    "attr": "qrtool",
+    "module": "nix_qrtool",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qrtool"
   },
   "qrtr": {
     "attr": "dependency:local/qrtr-1.2",
@@ -141157,10 +141247,16 @@
     "variable": "nix_qrtr"
   },
   "qrupdate": {
-    "attr": "dependency:/nix/store/jyadz2cc46z2v9s0mhc0r89sb9hafmvw-qrupdate-1.3.1.drv",
+    "attr": "qrupdate",
     "module": "nix_qrupdate",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qrupdate"
+  },
+  "qsampler": {
+    "attr": "qsampler",
+    "module": "nix_qsampler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qsampler"
   },
   "qscintilla": {
     "attr": "dependency:/nix/store/71xc9fd7nnalg9arwax1w9khbj7b6xfi-python3.14-qscintilla-2.14.1.drv",
@@ -141179,6 +141275,24 @@
     "module": "nix_qscintilla_qt6",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_qscintilla_qt6"
+  },
+  "qscreenshot": {
+    "attr": "qscreenshot",
+    "module": "nix_qscreenshot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qscreenshot"
+  },
+  "qspeakers": {
+    "attr": "qspeakers",
+    "module": "nix_qspeakers",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qspeakers"
+  },
+  "qsreplace": {
+    "attr": "qsreplace",
+    "module": "nix_qsreplace",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_qsreplace"
   },
   "qt-color-widgets": {
     "attr": "dependency:/nix/store/b4fs7fcmq6h54b5w3gv1h0xi3jwx0nss-qt-color-widgets-2.2.0-unstable-2025-05-26.drv",
@@ -142106,6 +142220,12 @@
     "module": "nix_redland",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_redland"
+  },
+  "reedsolo": {
+    "attr": "dependency:/nix/store/0qssgk8zrbz86sh8ppyn6kgl96zn732q-python3.14-reedsolo-1.7.0.drv",
+    "module": "nix_reedsolo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_reedsolo"
   },
   "ref-tf": {
     "attr": "dependency:/nix/store/dn3yd6kybnixa6pxq6qiiyxv05ylhx1j-ref-tf-0.5.0.1.drv",

@@ -8944,6 +8944,7 @@ from sods_packages.imported.nix_doxygen_awesome_css import nix_doxygen_awesome_c
 from sods_packages.imported.nix_dpdk import nix_dpdk
 from sods_packages.imported.nix_dpic import nix_dpic
 from sods_packages.imported.nix_dpkg import nix_dpkg
+from sods_packages.imported.nix_dpkg_1_23_7 import nix_dpkg_1_23_7
 from sods_packages.imported.nix_dpkt import nix_dpkt
 from sods_packages.imported.nix_dpms_off import nix_dpms_off
 from sods_packages.imported.nix_dpp import nix_dpp
@@ -22975,18 +22976,36 @@ from sods_packages.imported.nix_qpaeq import nix_qpaeq
 from sods_packages.imported.nix_qpdf import nix_qpdf
 from sods_packages.imported.nix_qpdfview import nix_qpdfview
 from sods_packages.imported.nix_qperf import nix_qperf
+from sods_packages.imported.nix_qpid_cpp import nix_qpid_cpp
+from sods_packages.imported.nix_qpoases import nix_qpoases
+from sods_packages.imported.nix_qprint import nix_qprint
+from sods_packages.imported.nix_qpwgraph import nix_qpwgraph
+from sods_packages.imported.nix_qq import nix_qq
 from sods_packages.imported.nix_qqc2_breeze_style import nix_qqc2_breeze_style
 from sods_packages.imported.nix_qqc2_desktop_style import nix_qqc2_desktop_style
+from sods_packages.imported.nix_qqmusic import nix_qqmusic
 from sods_packages.imported.nix_qqwing import nix_qqwing
+from sods_packages.imported.nix_qr_backup import nix_qr_backup
+from sods_packages.imported.nix_qradiolink import nix_qradiolink
+from sods_packages.imported.nix_qrc import nix_qrc
 from sods_packages.imported.nix_qrcode import nix_qrcode
 from sods_packages.imported.nix_qrcodegen import nix_qrcodegen
 from sods_packages.imported.nix_qrcodegencpp import nix_qrcodegencpp
+from sods_packages.imported.nix_qrcp import nix_qrcp
+from sods_packages.imported.nix_qremotecontrol_server import nix_qremotecontrol_server
 from sods_packages.imported.nix_qrencode import nix_qrencode
+from sods_packages.imported.nix_qrq import nix_qrq
+from sods_packages.imported.nix_qrrs import nix_qrrs
+from sods_packages.imported.nix_qrtool import nix_qrtool
 from sods_packages.imported.nix_qrtr import nix_qrtr
 from sods_packages.imported.nix_qrupdate import nix_qrupdate
+from sods_packages.imported.nix_qsampler import nix_qsampler
 from sods_packages.imported.nix_qscintilla import nix_qscintilla
 from sods_packages.imported.nix_qscintilla_qt5 import nix_qscintilla_qt5
 from sods_packages.imported.nix_qscintilla_qt6 import nix_qscintilla_qt6
+from sods_packages.imported.nix_qscreenshot import nix_qscreenshot
+from sods_packages.imported.nix_qspeakers import nix_qspeakers
+from sods_packages.imported.nix_qsreplace import nix_qsreplace
 from sods_packages.imported.nix_qt_color_widgets import nix_qt_color_widgets
 from sods_packages.imported.nix_qt_jdenticon import nix_qt_jdenticon
 from sods_packages.imported.nix_qt3d import nix_qt3d
@@ -23140,6 +23159,7 @@ from sods_packages.imported.nix_recv import nix_recv
 from sods_packages.imported.nix_redis import nix_redis
 from sods_packages.imported.nix_redis_exporter import nix_redis_exporter
 from sods_packages.imported.nix_redland import nix_redland
+from sods_packages.imported.nix_reedsolo import nix_reedsolo
 from sods_packages.imported.nix_ref_tf import nix_ref_tf
 from sods_packages.imported.nix_refact import nix_refact
 from sods_packages.imported.nix_reference_fmus import nix_reference_fmus
@@ -33766,6 +33786,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dpdk', nix_dpdk),
   ('dpic', nix_dpic),
   ('dpkg', nix_dpkg),
+  ('dpkg-1.23.7', nix_dpkg_1_23_7),
   ('dpkt', nix_dpkt),
   ('dpms-off', nix_dpms_off),
   ('dpp', nix_dpp),
@@ -47797,18 +47818,36 @@ PACKAGES: Map[str, Package] = Map([
   ('qpdf', nix_qpdf),
   ('qpdfview', nix_qpdfview),
   ('qperf', nix_qperf),
+  ('qpid-cpp', nix_qpid_cpp),
+  ('qpoases', nix_qpoases),
+  ('qprint', nix_qprint),
+  ('qpwgraph', nix_qpwgraph),
+  ('qq', nix_qq),
   ('qqc2-breeze-style', nix_qqc2_breeze_style),
   ('qqc2-desktop-style', nix_qqc2_desktop_style),
+  ('qqmusic', nix_qqmusic),
   ('qqwing', nix_qqwing),
+  ('qr-backup', nix_qr_backup),
+  ('qradiolink', nix_qradiolink),
+  ('qrc', nix_qrc),
   ('qrcode', nix_qrcode),
   ('qrcodegen', nix_qrcodegen),
   ('qrcodegencpp', nix_qrcodegencpp),
+  ('qrcp', nix_qrcp),
+  ('qremotecontrol-server', nix_qremotecontrol_server),
   ('qrencode', nix_qrencode),
+  ('qrq', nix_qrq),
+  ('qrrs', nix_qrrs),
+  ('qrtool', nix_qrtool),
   ('qrtr', nix_qrtr),
   ('qrupdate', nix_qrupdate),
+  ('qsampler', nix_qsampler),
   ('qscintilla', nix_qscintilla),
   ('qscintilla-qt5', nix_qscintilla_qt5),
   ('qscintilla-qt6', nix_qscintilla_qt6),
+  ('qscreenshot', nix_qscreenshot),
+  ('qspeakers', nix_qspeakers),
+  ('qsreplace', nix_qsreplace),
   ('qt-color-widgets', nix_qt_color_widgets),
   ('qt-jdenticon', nix_qt_jdenticon),
   ('qt3d', nix_qt3d),
@@ -47962,6 +48001,7 @@ PACKAGES: Map[str, Package] = Map([
   ('redis', nix_redis),
   ('redis_exporter', nix_redis_exporter),
   ('redland', nix_redland),
+  ('reedsolo', nix_reedsolo),
   ('ref-tf', nix_ref_tf),
   ('refact', nix_refact),
   ('reference-fmus', nix_reference_fmus),
