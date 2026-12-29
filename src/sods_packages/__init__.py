@@ -24301,6 +24301,7 @@ from sods_packages.imported.nix_rpm import nix_rpm
 from sods_packages.imported.nix_rpm_ostree import nix_rpm_ostree
 from sods_packages.imported.nix_rpm_sequoia import nix_rpm_sequoia
 from sods_packages.imported.nix_rpm2targz import nix_rpm2targz
+from sods_packages.imported.nix_rpmextract import nix_rpmextract
 from sods_packages.imported.nix_rq import nix_rq
 from sods_packages.imported.nix_rqbit import nix_rqbit
 from sods_packages.imported.nix_rqlite import nix_rqlite
@@ -50328,6 +50329,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rpm-ostree', nix_rpm_ostree),
   ('rpm-sequoia', nix_rpm_sequoia),
   ('rpm2targz', nix_rpm2targz),
+  ('rpmextract', nix_rpmextract),
   ('rq', nix_rq),
   ('rqbit', nix_rqbit),
   ('rqlite', nix_rqlite),
