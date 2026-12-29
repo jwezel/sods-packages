@@ -20,6 +20,13 @@ from sods_packages.imported.nix_libxml2_2_15_4 import nix_libxml2_2_15_4
 from sods_packages.imported.nix_libheif import nix_libheif
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libhwy import nix_libhwy
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libxml2 import nix_libxml2
 
 nix_graphicsmagick = package(
   name='graphicsmagick',
@@ -50,6 +57,13 @@ nix_graphicsmagick = package(
     nix_libheif,
     nix_libjpeg_turbo,
     xz,
+    nix_gnum4,
+    nix_brotli,
+    nix_libhwy,
+    nix_lerc,
+    nix_xorgproto,
+    nix_libdeflate,
+    nix_libxml2,
   ),
   impure_host_toolchain=True,
   synopsis='Swiss army knife of image processing',

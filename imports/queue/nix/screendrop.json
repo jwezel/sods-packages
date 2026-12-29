@@ -1,0 +1,7 @@
+{
+  "attr": "screendrop",
+  "error": "nix eval failed for screendrop: unpacking 'github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6' into the Git cache...\nerror:\n       \u2026 while evaluating attribute 'attr'\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:636:7:\n          635|     {\n          636|       attr = effective.pname or effective.name or \"\";\n             |       ^\n          637|       name = effective.name or \"\";\n\n       \u2026 while evaluating a branch condition\n         at /home/j/sods-import/sods/imports/nix/eval-package.nix:404:9:\n          403|       effective =\n          404|         if hasFetchableSource direct then direct\n             |         ^\n          405|         else if sibling == null then direct\n\n       (stack trace truncated; use '--show-trace' to show the full, detailed trace)\n\n       error: Unsupported platform: x86_64-linux",
+  "metadata": null,
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -12,6 +12,12 @@ from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libwebp import nix_libwebp
 
 nix_podofo = package(
   name='podofo',
@@ -34,6 +40,12 @@ nix_podofo = package(
     nix_libpng_apng,
     nix_libxml2,
     nix_libjpeg_turbo,
+    nix_expat,
+    nix_brotli,
+    nix_lerc,
+    nix_cmake,
+    nix_libdeflate,
+    nix_libwebp,
   ),
   impure_host_toolchain=True,
   synopsis='Library to work with the PDF file format',

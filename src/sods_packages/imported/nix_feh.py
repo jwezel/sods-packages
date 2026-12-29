@@ -12,6 +12,18 @@ from sods_packages.imported.nix_libxt import nix_libxt
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
 
 nix_feh = package(
   name='feh',
@@ -34,6 +46,18 @@ nix_feh = package(
     nix_libpng_apng,
     nix_libjpeg_turbo,
     nix_libxinerama,
+    nix_krb5,
+    nix_libice,
+    nix_libsm,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_libssh2,
+    nix_libpsl,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_xorgproto,
+    nix_nghttp3,
   ),
   impure_host_toolchain=True,
   synopsis='Light-weight image viewer',

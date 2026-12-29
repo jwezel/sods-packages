@@ -154946,10 +154946,64 @@
     "variable": "nix_screego_server"
   },
   "screen": {
-    "attr": "dependency:/nix/store/wgxs1cbsd77zz3nxf34r6hk51qrf63xp-screen-5.0.3.drv",
+    "attr": "screen",
     "module": "nix_screen",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_screen"
+  },
+  "screen-message": {
+    "attr": "screen-message",
+    "module": "nix_screen_message",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_screen_message"
+  },
+  "screen-pipe": {
+    "attr": "screen-pipe",
+    "module": "nix_screen_pipe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_screen_pipe"
+  },
+  "screenconfig": {
+    "attr": "screenconfig",
+    "module": "nix_screenconfig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_screenconfig"
+  },
+  "screenfetch": {
+    "attr": "screenfetch",
+    "module": "nix_screenfetch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_screenfetch"
+  },
+  "screenkey": {
+    "attr": "screenkey",
+    "module": "nix_screenkey",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_screenkey"
+  },
+  "screenly-cli": {
+    "attr": "screenly-cli",
+    "module": "nix_screenly_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_screenly_cli"
+  },
+  "screentest": {
+    "attr": "screentest",
+    "module": "nix_screentest",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_screentest"
+  },
+  "scribus": {
+    "attr": "scribus",
+    "module": "nix_scribus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scribus"
+  },
+  "script-directory": {
+    "attr": "script-directory",
+    "module": "nix_script_directory",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_script_directory"
   },
   "script_exporter": {
     "attr": "prometheus-script-exporter",
@@ -154957,8 +155011,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_script_exporter"
   },
+  "scriptaculous": {
+    "attr": "scriptaculous",
+    "module": "nix_scriptaculous",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scriptaculous"
+  },
+  "scripthaus": {
+    "attr": "scripthaus",
+    "module": "nix_scripthaus",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scripthaus"
+  },
+  "scriptisto": {
+    "attr": "scriptisto",
+    "module": "nix_scriptisto",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scriptisto"
+  },
+  "scriv": {
+    "attr": "scriv",
+    "module": "nix_scriv",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scriv"
+  },
+  "scrolls": {
+    "attr": "scrolls",
+    "module": "nix_scrolls",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scrolls"
+  },
+  "scrot": {
+    "attr": "scrot",
+    "module": "nix_scrot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scrot"
+  },
+  "scrounge-ntfs": {
+    "attr": "scrounge-ntfs",
+    "module": "nix_scrounge_ntfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scrounge_ntfs"
+  },
+  "scrub": {
+    "attr": "scrub",
+    "module": "nix_scrub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scrub"
+  },
+  "scrutiny": {
+    "attr": "scrutiny",
+    "module": "nix_scrutiny",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scrutiny"
+  },
+  "scrutiny-collector": {
+    "attr": "scrutiny-collector",
+    "module": "nix_scrutiny_collector",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scrutiny_collector"
+  },
+  "scryer-prolog": {
+    "attr": "scryer-prolog",
+    "module": "nix_scryer_prolog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scryer_prolog"
+  },
   "scrypt": {
-    "attr": "dependency:/nix/store/pkp1x8k6cnvfdv2fv1b05gxqg7igvzng-scrypt-1.3.3.drv",
+    "attr": "scrypt",
     "module": "nix_scrypt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scrypt"
@@ -154968,6 +155088,12 @@
     "module": "nix_scrypt_0_9_4",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_scrypt_0_9_4"
+  },
+  "scs": {
+    "attr": "scs",
+    "module": "nix_scs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_scs"
   },
   "sd": {
     "attr": "dependency:/nix/store/p8nkzqxhx19xdqim2wsvccw1yjmgg1z6-sd-1.1.0.drv",

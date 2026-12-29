@@ -13,6 +13,7 @@ from sods_packages.imported.nix_icu4c import nix_icu4c
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_lcms2 import nix_lcms2
 from sods_packages.imported.nix_cppunit import nix_cppunit
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_libfreehand = package(
   name='libfreehand',
@@ -36,6 +37,7 @@ nix_libfreehand = package(
     nix_boost,
     nix_lcms2,
     nix_cppunit,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Adobe Freehand import library',

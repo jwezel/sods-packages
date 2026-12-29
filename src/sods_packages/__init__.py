@@ -25239,9 +25239,30 @@ from sods_packages.imported.nix_scrcpy import nix_scrcpy
 from sods_packages.imported.nix_scream import nix_scream
 from sods_packages.imported.nix_screego_server import nix_screego_server
 from sods_packages.imported.nix_screen import nix_screen
+from sods_packages.imported.nix_screen_message import nix_screen_message
+from sods_packages.imported.nix_screen_pipe import nix_screen_pipe
+from sods_packages.imported.nix_screenconfig import nix_screenconfig
+from sods_packages.imported.nix_screenfetch import nix_screenfetch
+from sods_packages.imported.nix_screenkey import nix_screenkey
+from sods_packages.imported.nix_screenly_cli import nix_screenly_cli
+from sods_packages.imported.nix_screentest import nix_screentest
+from sods_packages.imported.nix_scribus import nix_scribus
+from sods_packages.imported.nix_script_directory import nix_script_directory
 from sods_packages.imported.nix_script_exporter import nix_script_exporter
+from sods_packages.imported.nix_scriptaculous import nix_scriptaculous
+from sods_packages.imported.nix_scripthaus import nix_scripthaus
+from sods_packages.imported.nix_scriptisto import nix_scriptisto
+from sods_packages.imported.nix_scriv import nix_scriv
+from sods_packages.imported.nix_scrolls import nix_scrolls
+from sods_packages.imported.nix_scrot import nix_scrot
+from sods_packages.imported.nix_scrounge_ntfs import nix_scrounge_ntfs
+from sods_packages.imported.nix_scrub import nix_scrub
+from sods_packages.imported.nix_scrutiny import nix_scrutiny
+from sods_packages.imported.nix_scrutiny_collector import nix_scrutiny_collector
+from sods_packages.imported.nix_scryer_prolog import nix_scryer_prolog
 from sods_packages.imported.nix_scrypt import nix_scrypt
 from sods_packages.imported.nix_scrypt_0_9_4 import nix_scrypt_0_9_4
+from sods_packages.imported.nix_scs import nix_scs
 from sods_packages.imported.nix_sd import nix_sd
 from sods_packages.imported.nix_sdbus import nix_sdbus
 from sods_packages.imported.nix_sdbus_cpp import nix_sdbus_cpp
@@ -51894,9 +51915,30 @@ PACKAGES: Map[str, Package] = Map([
   ('scream', nix_scream),
   ('screego-server', nix_screego_server),
   ('screen', nix_screen),
+  ('screen-message', nix_screen_message),
+  ('screen-pipe', nix_screen_pipe),
+  ('screenconfig', nix_screenconfig),
+  ('screenfetch', nix_screenfetch),
+  ('screenkey', nix_screenkey),
+  ('screenly-cli', nix_screenly_cli),
+  ('screentest', nix_screentest),
+  ('scribus', nix_scribus),
+  ('script-directory', nix_script_directory),
   ('script_exporter', nix_script_exporter),
+  ('scriptaculous', nix_scriptaculous),
+  ('scripthaus', nix_scripthaus),
+  ('scriptisto', nix_scriptisto),
+  ('scriv', nix_scriv),
+  ('scrolls', nix_scrolls),
+  ('scrot', nix_scrot),
+  ('scrounge-ntfs', nix_scrounge_ntfs),
+  ('scrub', nix_scrub),
+  ('scrutiny', nix_scrutiny),
+  ('scrutiny-collector', nix_scrutiny_collector),
+  ('scryer-prolog', nix_scryer_prolog),
   ('scrypt', nix_scrypt),
   ('scrypt-0.9.4', nix_scrypt_0_9_4),
+  ('scs', nix_scs),
   ('sd', nix_sd),
   ('sdbus', nix_sdbus),
   ('sdbus-cpp', nix_sdbus_cpp),

@@ -23,6 +23,18 @@ from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_librsvg import nix_librsvg
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libhwy import nix_libhwy
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libspectre import nix_libspectre
+from sods_packages.imported.nix_libjxl import nix_libjxl
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libheif import nix_libheif
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_imlib2 = package(
   name='imlib2',
@@ -56,6 +68,18 @@ nix_imlib2 = package(
     nix_libxrender,
     nix_xorgproto,
     nix_libdeflate,
+    nix_librsvg,
+    nix_gettext,
+    nix_libhwy,
+    nix_libxcb,
+    nix_libspectre,
+    nix_libjxl,
+    nix_glib,
+    nix_pixman,
+    nix_cairo,
+    nix_gdk_pixbuf,
+    nix_libheif,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Image manipulation library',
