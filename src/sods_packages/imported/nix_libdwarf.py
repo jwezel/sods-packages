@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods.pkgs import zstd
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libdwarf = package(
   name='libdwarf',
@@ -22,6 +25,9 @@ nix_libdwarf = package(
   inputs=(
     zlib,
     zstd,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Library for reading DWARF2 and later DWARF',

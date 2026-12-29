@@ -8,6 +8,7 @@ from sods_packages.imported.nix_libunwind import nix_libunwind
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_libdwarf import nix_libdwarf
 from sods.pkgs import zstd
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_cpptrace = package(
   name='cpptrace',
@@ -25,6 +26,7 @@ nix_cpptrace = package(
     nix_gtest,
     nix_libdwarf,
     zstd,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Simple, portable, and self-contained stacktrace library for C++11 and newer',

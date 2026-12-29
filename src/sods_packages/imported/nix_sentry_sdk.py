@@ -24,6 +24,38 @@ from sods_packages.imported.nix_responses import nix_responses
 from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_docopt import nix_docopt
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_types_toml import nix_types_toml
+from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_hyperframe import nix_hyperframe
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_hpack import nix_hpack
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_types_pyyaml import nix_types_pyyaml
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_h2 import nix_h2
+from sods_packages.imported.nix_watchdog import nix_watchdog
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
 
 nix_sentry_sdk = package(
   name='sentry-sdk',
@@ -58,6 +90,38 @@ nix_sentry_sdk = package(
     nix_pytest_asyncio,
     nix_python3,
     nix_certifi,
+    nix_docopt,
+    nix_packaging,
+    nix_colorama,
+    nix_idna,
+    nix_h11,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_types_toml,
+    nix_werkzeug,
+    nix_hyperframe,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_hpack,
+    nix_jsonschema,
+    nix_iniconfig,
+    nix_attrs,
+    nix_types_pyyaml,
+    nix_markupsafe,
+    nix_referencing,
+    nix_pyyaml,
+    nix_installer,
+    nix_jsonschema_specifications,
+    nix_h2,
+    nix_watchdog,
+    nix_requests,
+    nix_ply,
+    nix_pytest,
+    nix_jsonpath_ng,
+    nix_rpds_py,
   ),
   impure_host_toolchain=True,
   synopsis='Official Python SDK for Sentry.io',

@@ -24,6 +24,7 @@ from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
 from sods_packages.imported.nix_pathspec import nix_pathspec
 from sods_packages.imported.nix_tomlkit import nix_tomlkit
 from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
 
 nix_filelock = package(
   name='filelock',
@@ -58,6 +59,7 @@ nix_filelock = package(
     nix_pathspec,
     nix_tomlkit,
     nix_pytest,
+    nix_typing_extensions,
   ),
   impure_host_toolchain=True,
   synopsis='Platform independent file lock for Python',

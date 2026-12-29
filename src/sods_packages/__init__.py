@@ -8415,6 +8415,7 @@ from sods_packages.imported.nix_cryptohash_md5 import nix_cryptohash_md5
 from sods_packages.imported.nix_cryptohash_sha1 import nix_cryptohash_sha1
 from sods_packages.imported.nix_cryptohash_sha256 import nix_cryptohash_sha256
 from sods_packages.imported.nix_cryptokit import nix_cryptokit
+from sods_packages.imported.nix_cryptokit_1_20_1 import nix_cryptokit_1_20_1
 from sods_packages.imported.nix_cryptolyzer import nix_cryptolyzer
 from sods_packages.imported.nix_cryptomator import nix_cryptomator
 from sods_packages.imported.nix_cryptomator_cli import nix_cryptomator_cli
@@ -9717,6 +9718,7 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_dune_action_plugin import nix_dune_action_plugin
 from sods_packages.imported.nix_dune_build_info import nix_dune_build_info
 from sods_packages.imported.nix_dune_configurator import nix_dune_configurator
+from sods_packages.imported.nix_dune_configurator_3_22_2 import nix_dune_configurator_3_22_2
 from sods_packages.imported.nix_dune_glob import nix_dune_glob
 from sods_packages.imported.nix_dune_private_libs import nix_dune_private_libs
 from sods_packages.imported.nix_dune_release import nix_dune_release
@@ -15765,6 +15767,7 @@ from sods_packages.imported.nix_kt import nix_kt
 from sods_packages.imported.nix_ktailctl import nix_ktailctl
 from sods_packages.imported.nix_ktextaddons import nix_ktextaddons
 from sods_packages.imported.nix_ktexteditor import nix_ktexteditor
+from sods_packages.imported.nix_ktexttemplate import nix_ktexttemplate
 from sods_packages.imported.nix_ktextwidgets import nix_ktextwidgets
 from sods_packages.imported.nix_ktfmt import nix_ktfmt
 from sods_packages.imported.nix_kthxbye import nix_kthxbye
@@ -20510,6 +20513,7 @@ from sods_packages.imported.nix_obsidian_headless import nix_obsidian_headless
 from sods_packages.imported.nix_obuild import nix_obuild
 from sods_packages.imported.nix_oc import nix_oc
 from sods_packages.imported.nix_ocaml import nix_ocaml
+from sods_packages.imported.nix_ocaml_4_12_1 import nix_ocaml_4_12_1
 from sods_packages.imported.nix_ocaml_4_14_5 import nix_ocaml_4_14_5
 from sods_packages.imported.nix_ocaml_5_2_1 import nix_ocaml_5_2_1
 from sods_packages.imported.nix_ocaml_5_3_0 import nix_ocaml_5_3_0
@@ -20527,6 +20531,9 @@ from sods_packages.imported.nix_ocaml_solo5 import nix_ocaml_solo5
 from sods_packages.imported.nix_ocaml_syntax_shims import nix_ocaml_syntax_shims
 from sods_packages.imported.nix_ocaml_top import nix_ocaml_top
 from sods_packages.imported.nix_ocaml_version import nix_ocaml_version
+from sods_packages.imported.nix_ocaml4_12_1_findlib import nix_ocaml4_12_1_findlib
+from sods_packages.imported.nix_ocaml4_12_1_num import nix_ocaml4_12_1_num
+from sods_packages.imported.nix_ocaml4_12_1_zarith import nix_ocaml4_12_1_zarith
 from sods_packages.imported.nix_ocaml4_14_5_astring import nix_ocaml4_14_5_astring
 from sods_packages.imported.nix_ocaml4_14_5_bap import nix_ocaml4_14_5_bap
 from sods_packages.imported.nix_ocaml4_14_5_bos import nix_ocaml4_14_5_bos
@@ -23344,6 +23351,7 @@ from sods_packages.imported.nix_pypdf3 import nix_pypdf3
 from sods_packages.imported.nix_pyperclip import nix_pyperclip
 from sods_packages.imported.nix_pyperf import nix_pyperf
 from sods_packages.imported.nix_pyphen import nix_pyphen
+from sods_packages.imported.nix_pyphotonfile import nix_pyphotonfile
 from sods_packages.imported.nix_pypi_mirror import nix_pypi_mirror
 from sods_packages.imported.nix_pypiserver import nix_pypiserver
 from sods_packages.imported.nix_pypng import nix_pypng
@@ -25931,6 +25939,11 @@ from sods_packages.imported.nix_skktools import nix_skktools
 from sods_packages.imported.nix_skopeo import nix_skopeo
 from sods_packages.imported.nix_skops import nix_skops
 from sods_packages.imported.nix_skribilo import nix_skribilo
+from sods_packages.imported.nix_skrive import nix_skrive
+from sods_packages.imported.nix_skrooge import nix_skrooge
+from sods_packages.imported.nix_sks import nix_sks
+from sods_packages.imported.nix_skydns import nix_skydns
+from sods_packages.imported.nix_skyemu import nix_skyemu
 from sods_packages.imported.nix_skylighting import nix_skylighting
 from sods_packages.imported.nix_skylighting_core import nix_skylighting_core
 from sods_packages.imported.nix_skylighting_format_ansi import nix_skylighting_format_ansi
@@ -25938,7 +25951,24 @@ from sods_packages.imported.nix_skylighting_format_blaze_html import nix_skyligh
 from sods_packages.imported.nix_skylighting_format_context import nix_skylighting_format_context
 from sods_packages.imported.nix_skylighting_format_latex import nix_skylighting_format_latex
 from sods_packages.imported.nix_skylighting_format_typst import nix_skylighting_format_typst
+from sods_packages.imported.nix_skypilot import nix_skypilot
+from sods_packages.imported.nix_skyscraper import nix_skyscraper
+from sods_packages.imported.nix_skytemple import nix_skytemple
+from sods_packages.imported.nix_skywalking_eyes import nix_skywalking_eyes
+from sods_packages.imported.nix_sl import nix_sl
+from sods_packages.imported.nix_sl1_to_photon import nix_sl1_to_photon
+from sods_packages.imported.nix_sla2pdf import nix_sla2pdf
+from sods_packages.imported.nix_slack import nix_slack
+from sods_packages.imported.nix_slack_cli import nix_slack_cli
+from sods_packages.imported.nix_slack_term import nix_slack_term
+from sods_packages.imported.nix_slackdump import nix_slackdump
+from sods_packages.imported.nix_slacky import nix_slacky
+from sods_packages.imported.nix_slade import nix_slade
 from sods_packages.imported.nix_slang import nix_slang
+from sods_packages.imported.nix_slang_format import nix_slang_format
+from sods_packages.imported.nix_slang_server import nix_slang_server
+from sods_packages.imported.nix_sledtool import nix_sledtool
+from sods_packages.imported.nix_sleek import nix_sleek
 from sods_packages.imported.nix_slepc import nix_slepc
 from sods_packages.imported.nix_sleqp import nix_sleqp
 from sods_packages.imported.nix_sleuthkit import nix_sleuthkit
@@ -35622,6 +35652,7 @@ PACKAGES: Map[str, Package] = Map([
   ('cryptohash-sha1', nix_cryptohash_sha1),
   ('cryptohash-sha256', nix_cryptohash_sha256),
   ('cryptokit', nix_cryptokit),
+  ('cryptokit-1.20.1', nix_cryptokit_1_20_1),
   ('cryptolyzer', nix_cryptolyzer),
   ('cryptomator', nix_cryptomator),
   ('cryptomator-cli', nix_cryptomator_cli),
@@ -36924,6 +36955,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dune-action-plugin', nix_dune_action_plugin),
   ('dune-build-info', nix_dune_build_info),
   ('dune-configurator', nix_dune_configurator),
+  ('dune-configurator-3.22.2', nix_dune_configurator_3_22_2),
   ('dune-glob', nix_dune_glob),
   ('dune-private-libs', nix_dune_private_libs),
   ('dune-release', nix_dune_release),
@@ -42972,6 +43004,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ktailctl', nix_ktailctl),
   ('ktextaddons', nix_ktextaddons),
   ('ktexteditor', nix_ktexteditor),
+  ('ktexttemplate', nix_ktexttemplate),
   ('ktextwidgets', nix_ktextwidgets),
   ('ktfmt', nix_ktfmt),
   ('kthxbye', nix_kthxbye),
@@ -47717,6 +47750,7 @@ PACKAGES: Map[str, Package] = Map([
   ('obuild', nix_obuild),
   ('oc', nix_oc),
   ('ocaml', nix_ocaml),
+  ('ocaml-4.12.1', nix_ocaml_4_12_1),
   ('ocaml-4.14.5', nix_ocaml_4_14_5),
   ('ocaml-5.2.1', nix_ocaml_5_2_1),
   ('ocaml-5.3.0', nix_ocaml_5_3_0),
@@ -47734,6 +47768,9 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml-syntax-shims', nix_ocaml_syntax_shims),
   ('ocaml-top', nix_ocaml_top),
   ('ocaml-version', nix_ocaml_version),
+  ('ocaml4.12.1-findlib', nix_ocaml4_12_1_findlib),
+  ('ocaml4.12.1-num', nix_ocaml4_12_1_num),
+  ('ocaml4.12.1-zarith', nix_ocaml4_12_1_zarith),
   ('ocaml4.14.5-astring', nix_ocaml4_14_5_astring),
   ('ocaml4.14.5-bap', nix_ocaml4_14_5_bap),
   ('ocaml4.14.5-bos', nix_ocaml4_14_5_bos),
@@ -50551,6 +50588,7 @@ PACKAGES: Map[str, Package] = Map([
   ('pyperclip', nix_pyperclip),
   ('pyperf', nix_pyperf),
   ('pyphen', nix_pyphen),
+  ('pyphotonfile', nix_pyphotonfile),
   ('pypi-mirror', nix_pypi_mirror),
   ('pypiserver', nix_pypiserver),
   ('pypng', nix_pypng),
@@ -53138,6 +53176,11 @@ PACKAGES: Map[str, Package] = Map([
   ('skopeo', nix_skopeo),
   ('skops', nix_skops),
   ('skribilo', nix_skribilo),
+  ('skrive', nix_skrive),
+  ('skrooge', nix_skrooge),
+  ('sks', nix_sks),
+  ('skydns', nix_skydns),
+  ('skyemu', nix_skyemu),
   ('skylighting', nix_skylighting),
   ('skylighting-core', nix_skylighting_core),
   ('skylighting-format-ansi', nix_skylighting_format_ansi),
@@ -53145,7 +53188,24 @@ PACKAGES: Map[str, Package] = Map([
   ('skylighting-format-context', nix_skylighting_format_context),
   ('skylighting-format-latex', nix_skylighting_format_latex),
   ('skylighting-format-typst', nix_skylighting_format_typst),
+  ('skypilot', nix_skypilot),
+  ('skyscraper', nix_skyscraper),
+  ('skytemple', nix_skytemple),
+  ('skywalking-eyes', nix_skywalking_eyes),
+  ('sl', nix_sl),
+  ('sl1-to-photon', nix_sl1_to_photon),
+  ('sla2pdf', nix_sla2pdf),
+  ('slack', nix_slack),
+  ('slack-cli', nix_slack_cli),
+  ('slack-term', nix_slack_term),
+  ('slackdump', nix_slackdump),
+  ('slacky', nix_slacky),
+  ('slade', nix_slade),
   ('slang', nix_slang),
+  ('slang-format', nix_slang_format),
+  ('slang-server', nix_slang_server),
+  ('sledtool', nix_sledtool),
+  ('sleek', nix_sleek),
   ('slepc', nix_slepc),
   ('sleqp', nix_sleqp),
   ('sleuthkit', nix_sleuthkit),

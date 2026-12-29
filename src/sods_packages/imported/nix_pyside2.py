@@ -19,6 +19,52 @@ from sods_packages.imported.nix_qtsvg import nix_qtsvg
 from sods_packages.imported.nix_qtscript import nix_qtscript
 from sods_packages.imported.nix_qtbase import nix_qtbase
 from sods_packages.imported.nix_qtwebsockets_5_15_19 import nix_qtwebsockets_5_15_19
+from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
+from sods_packages.imported.nix_libxslt import nix_libxslt
+from sods_packages.imported.nix_qtmultimedia import nix_qtmultimedia
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
+from sods_packages.imported.nix_qtcharts import nix_qtcharts
+from sods_packages.imported.nix_libxcb_image import nix_libxcb_image
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_lndir import nix_lndir
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_qtsensors import nix_qtsensors
+from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_qt3d import nix_qt3d
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_qtlocation import nix_qtlocation
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_qtwebsockets import nix_qtwebsockets
 
 nix_pyside2 = package(
   name='pyside2',
@@ -46,6 +92,52 @@ nix_pyside2 = package(
     nix_qtscript,
     nix_qtbase,
     nix_qtwebsockets_5_15_19,
+    nix_libxcb_wm,
+    nix_pcre2,
+    nix_libxcb_keysyms,
+    nix_libxslt,
+    nix_qtmultimedia,
+    nix_expat,
+    nix_libxcb_render_util,
+    nix_qtcharts,
+    nix_libxcb_image,
+    nix_brotli,
+    nix_gettext,
+    nix_libdrm,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxext,
+    nix_libxkbcommon,
+    nix_freetype,
+    nix_libx11,
+    nix_icu4c,
+    nix_libglvnd,
+    nix_dbus,
+    nix_libxcomposite,
+    nix_graphite2,
+    nix_lndir,
+    nix_systemd_minimal_libs,
+    nix_python3,
+    nix_libxau,
+    nix_qtsensors,
+    nix_qtdeclarative,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_qt3d,
+    nix_openssl,
+    nix_cmake,
+    nix_glib,
+    nix_xorgproto,
+    nix_libxi,
+    nix_qtlocation,
+    nix_libxfixes,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_libxcb_util,
+    nix_ninja,
+    nix_libffi,
+    nix_libjpeg_turbo,
+    nix_qtwebsockets,
   ),
   impure_host_toolchain=True,
   synopsis='LGPL-licensed Python bindings for Qt',

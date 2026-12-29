@@ -15,6 +15,7 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_wheel import nix_wheel
 from sods_packages.imported.nix_iniconfig import nix_iniconfig
 from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
 
 nix_pytest_asyncio = package(
   name='pytest-asyncio',
@@ -40,6 +41,7 @@ nix_pytest_asyncio = package(
     nix_wheel,
     nix_iniconfig,
     nix_installer,
+    nix_typing_extensions,
   ),
   impure_host_toolchain=True,
   synopsis='Library for testing asyncio code with pytest',
