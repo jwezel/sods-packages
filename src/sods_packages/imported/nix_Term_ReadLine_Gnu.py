@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods.pkgs import readline
 from sods.pkgs import ncurses
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Term_ReadLine_Gnu = package(
   name='Term-ReadLine-Gnu',
@@ -24,6 +25,7 @@ nix_Term_ReadLine_Gnu = package(
     nix_perl,
     readline,
     ncurses,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Perl extension for the GNU Readline/History Library',

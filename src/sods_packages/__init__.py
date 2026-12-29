@@ -143,6 +143,7 @@ from sods_packages.imported.nix_AtkSharp_3_24_24_34 import nix_AtkSharp_3_24_24_
 from sods_packages.imported.nix_AudibleApi import nix_AudibleApi
 from sods_packages.imported.nix_Authen_DecHpwd import nix_Authen_DecHpwd
 from sods_packages.imported.nix_Authen_Passphrase import nix_Authen_Passphrase
+from sods_packages.imported.nix_Authen_SASL import nix_Authen_SASL
 from sods_packages.imported.nix_Authen_Simple import nix_Authen_Simple
 from sods_packages.imported.nix_Authen_Simple_Passwd import nix_Authen_Simple_Passwd
 from sods_packages.imported.nix_AutoFixture import nix_AutoFixture
@@ -3244,6 +3245,7 @@ from sods_packages.imported.nix_Serilog_Sinks_Map import nix_Serilog_Sinks_Map
 from sods_packages.imported.nix_Serilog_Sinks_Seq import nix_Serilog_Sinks_Seq
 from sods_packages.imported.nix_SerilogAnalyzer import nix_SerilogAnalyzer
 from sods_packages.imported.nix_SerilogTracing import nix_SerilogTracing
+from sods_packages.imported.nix_Sharedown import nix_Sharedown
 from sods_packages.imported.nix_SharpAESCrypt import nix_SharpAESCrypt
 from sods_packages.imported.nix_SharpCompress import nix_SharpCompress
 from sods_packages.imported.nix_SharpCompress_0_32_2 import nix_SharpCompress_0_32_2
@@ -4032,6 +4034,7 @@ from sods_packages.imported.nix_Tavis_UriTemplates import nix_Tavis_UriTemplates
 from sods_packages.imported.nix_Template_Toolkit import nix_Template_Toolkit
 from sods_packages.imported.nix_Tencent_QCloud_Cos_Sdk import nix_Tencent_QCloud_Cos_Sdk
 from sods_packages.imported.nix_Term_ReadLine_Gnu import nix_Term_ReadLine_Gnu
+from sods_packages.imported.nix_Term_Shell import nix_Term_Shell
 from sods_packages.imported.nix_Term_Table import nix_Term_Table
 from sods_packages.imported.nix_Term_UI import nix_Term_UI
 from sods_packages.imported.nix_TermReadKey import nix_TermReadKey
@@ -4121,6 +4124,7 @@ from sods_packages.imported.nix_Testably_Abstractions_FileSystem_Interface impor
 from sods_packages.imported.nix_Testably_Abstractions_FileSystem_Interface_10_3_0 import nix_Testably_Abstractions_FileSystem_Interface_10_3_0
 from sods_packages.imported.nix_Testably_Abstractions_FileSystem_Interface_10_4_0 import nix_Testably_Abstractions_FileSystem_Interface_10_4_0
 from sods_packages.imported.nix_Testcontainers import nix_Testcontainers
+from sods_packages.imported.nix_Text_Autoformat import nix_Text_Autoformat
 from sods_packages.imported.nix_Text_BibTeX import nix_Text_BibTeX
 from sods_packages.imported.nix_Text_CSV import nix_Text_CSV
 from sods_packages.imported.nix_Text_CSV_XS import nix_Text_CSV_XS
@@ -4132,6 +4136,7 @@ from sods_packages.imported.nix_Text_Markdown import nix_Text_Markdown
 from sods_packages.imported.nix_Text_Markdown_Hoedown import nix_Text_Markdown_Hoedown
 from sods_packages.imported.nix_Text_NSP import nix_Text_NSP
 from sods_packages.imported.nix_Text_ParseWords import nix_Text_ParseWords
+from sods_packages.imported.nix_Text_Reform import nix_Text_Reform
 from sods_packages.imported.nix_Text_Roman import nix_Text_Roman
 from sods_packages.imported.nix_Text_Soundex import nix_Text_Soundex
 from sods_packages.imported.nix_Text_Sprintf_Named import nix_Text_Sprintf_Named
@@ -4260,6 +4265,7 @@ from sods_packages.imported.nix_Xunit_SkippableFact_1_4_13 import nix_Xunit_Skip
 from sods_packages.imported.nix_YAML import nix_YAML
 from sods_packages.imported.nix_YAML_LibYAML import nix_YAML_LibYAML
 from sods_packages.imported.nix_YAML_PP import nix_YAML_PP
+from sods_packages.imported.nix_YAML_Syck import nix_YAML_Syck
 from sods_packages.imported.nix_YAML_Tiny import nix_YAML_Tiny
 from sods_packages.imported.nix_YamlDotNet import nix_YamlDotNet
 from sods_packages.imported.nix_YamlDotNet_15_1_2 import nix_YamlDotNet_15_1_2
@@ -25601,11 +25607,30 @@ from sods_packages.imported.nix_shaq import nix_shaq
 from sods_packages.imported.nix_shards import nix_shards
 from sods_packages.imported.nix_share_preview import nix_share_preview
 from sods_packages.imported.nix_shared_mime_info import nix_shared_mime_info
+from sods_packages.imported.nix_sharefinder import nix_sharefinder
+from sods_packages.imported.nix_sharing import nix_sharing
 from sods_packages.imported.nix_shark import nix_shark
+from sods_packages.imported.nix_sharness import nix_sharness
+from sods_packages.imported.nix_sharpsat_td import nix_sharpsat_td
 from sods_packages.imported.nix_sharutils import nix_sharutils
+from sods_packages.imported.nix_shattered_pixel_dungeon import nix_shattered_pixel_dungeon
+from sods_packages.imported.nix_shavee import nix_shavee
+from sods_packages.imported.nix_shc import nix_shc
+from sods_packages.imported.nix_sheldon import nix_sheldon
+from sods_packages.imported.nix_shelfmark import nix_shelfmark
 from sods_packages.imported.nix_shell import nix_shell
 from sods_packages.imported.nix_shell_escape import nix_shell_escape
+from sods_packages.imported.nix_shell_genie import nix_shell_genie
+from sods_packages.imported.nix_shell_gpt import nix_shell_gpt
+from sods_packages.imported.nix_shell2http import nix_shell2http
+from sods_packages.imported.nix_shellcheck_sarif import nix_shellcheck_sarif
+from sods_packages.imported.nix_shellclear import nix_shellclear
+from sods_packages.imported.nix_shelldap import nix_shelldap
+from sods_packages.imported.nix_shellharden import nix_shellharden
+from sods_packages.imported.nix_shellhub_agent import nix_shellhub_agent
+from sods_packages.imported.nix_shellify import nix_shellify
 from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_shellnoob import nix_shellnoob
 from sods_packages.imported.nix_shellspec import nix_shellspec
 from sods_packages.imported.nix_shelly_exporter import nix_shelly_exporter
 from sods_packages.imported.nix_sherpa_onnx import nix_sherpa_onnx
@@ -27063,6 +27088,7 @@ PACKAGES: Map[str, Package] = Map([
   ('AudibleApi', nix_AudibleApi),
   ('Authen-DecHpwd', nix_Authen_DecHpwd),
   ('Authen-Passphrase', nix_Authen_Passphrase),
+  ('Authen-SASL', nix_Authen_SASL),
   ('Authen-Simple', nix_Authen_Simple),
   ('Authen-Simple-Passwd', nix_Authen_Simple_Passwd),
   ('AutoFixture', nix_AutoFixture),
@@ -30164,6 +30190,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Serilog.Sinks.Seq', nix_Serilog_Sinks_Seq),
   ('SerilogAnalyzer', nix_SerilogAnalyzer),
   ('SerilogTracing', nix_SerilogTracing),
+  ('Sharedown', nix_Sharedown),
   ('SharpAESCrypt', nix_SharpAESCrypt),
   ('SharpCompress', nix_SharpCompress),
   ('SharpCompress-0.32.2', nix_SharpCompress_0_32_2),
@@ -30952,6 +30979,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Template-Toolkit', nix_Template_Toolkit),
   ('Tencent.QCloud.Cos.Sdk', nix_Tencent_QCloud_Cos_Sdk),
   ('Term-ReadLine-Gnu', nix_Term_ReadLine_Gnu),
+  ('Term-Shell', nix_Term_Shell),
   ('Term-Table', nix_Term_Table),
   ('Term-UI', nix_Term_UI),
   ('TermReadKey', nix_TermReadKey),
@@ -31041,6 +31069,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Testably.Abstractions.FileSystem.Interface-10.3.0', nix_Testably_Abstractions_FileSystem_Interface_10_3_0),
   ('Testably.Abstractions.FileSystem.Interface-10.4.0', nix_Testably_Abstractions_FileSystem_Interface_10_4_0),
   ('Testcontainers', nix_Testcontainers),
+  ('Text-Autoformat', nix_Text_Autoformat),
   ('Text-BibTeX', nix_Text_BibTeX),
   ('Text-CSV', nix_Text_CSV),
   ('Text-CSV_XS', nix_Text_CSV_XS),
@@ -31052,6 +31081,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Text-Markdown-Hoedown', nix_Text_Markdown_Hoedown),
   ('Text-NSP', nix_Text_NSP),
   ('Text-ParseWords', nix_Text_ParseWords),
+  ('Text-Reform', nix_Text_Reform),
   ('Text-Roman', nix_Text_Roman),
   ('Text-Soundex', nix_Text_Soundex),
   ('Text-Sprintf-Named', nix_Text_Sprintf_Named),
@@ -31180,6 +31210,7 @@ PACKAGES: Map[str, Package] = Map([
   ('YAML', nix_YAML),
   ('YAML-LibYAML', nix_YAML_LibYAML),
   ('YAML-PP', nix_YAML_PP),
+  ('YAML-Syck', nix_YAML_Syck),
   ('YAML-Tiny', nix_YAML_Tiny),
   ('YamlDotNet', nix_YamlDotNet),
   ('YamlDotNet-15.1.2', nix_YamlDotNet_15_1_2),
@@ -52521,11 +52552,30 @@ PACKAGES: Map[str, Package] = Map([
   ('shards', nix_shards),
   ('share-preview', nix_share_preview),
   ('shared-mime-info', nix_shared_mime_info),
+  ('sharefinder', nix_sharefinder),
+  ('sharing', nix_sharing),
   ('shark', nix_shark),
+  ('sharness', nix_sharness),
+  ('sharpsat-td', nix_sharpsat_td),
   ('sharutils', nix_sharutils),
+  ('shattered-pixel-dungeon', nix_shattered_pixel_dungeon),
+  ('shavee', nix_shavee),
+  ('shc', nix_shc),
+  ('sheldon', nix_sheldon),
+  ('shelfmark', nix_shelfmark),
   ('shell', nix_shell),
   ('shell-escape', nix_shell_escape),
+  ('shell-genie', nix_shell_genie),
+  ('shell-gpt', nix_shell_gpt),
+  ('shell2http', nix_shell2http),
+  ('shellcheck-sarif', nix_shellcheck_sarif),
+  ('shellclear', nix_shellclear),
+  ('shelldap', nix_shelldap),
+  ('shellharden', nix_shellharden),
+  ('shellhub-agent', nix_shellhub_agent),
+  ('shellify', nix_shellify),
   ('shellingham', nix_shellingham),
+  ('shellnoob', nix_shellnoob),
   ('shellspec', nix_shellspec),
   ('shelly_exporter', nix_shelly_exporter),
   ('sherpa-onnx', nix_sherpa_onnx),

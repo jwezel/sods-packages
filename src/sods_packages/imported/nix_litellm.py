@@ -4,6 +4,86 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_pydantic_settings import nix_pydantic_settings
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_httpx2 import nix_httpx2
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_fsspec import nix_fsspec
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_aws_lc import nix_aws_lc
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_hyperframe import nix_hyperframe
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_truststore import nix_truststore
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_hpack import nix_hpack
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_botocore import nix_botocore
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_tiktoken import nix_tiktoken
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_pycryptodomex import nix_pycryptodomex
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_oniguruma import nix_oniguruma
+from sods_packages.imported.nix_python_dotenv import nix_python_dotenv
+from sods_packages.imported.nix_tokenizers import nix_tokenizers
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_maturin import nix_maturin
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_blobfile import nix_blobfile
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_httpcore2 import nix_httpcore2
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_sniffio import nix_sniffio
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_h2 import nix_h2
+from sods_packages.imported.nix_trustme import nix_trustme
+from sods_packages.imported.nix_pydantic import nix_pydantic
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_huggingface_hub import nix_huggingface_hub
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_jiter import nix_jiter
+from sods_packages.imported.nix_tqdm import nix_tqdm
+from sods_packages.imported.nix_openai import nix_openai
+from sods_packages.imported.nix_s3transfer import nix_s3transfer
+from sods_packages.imported.nix_boto3 import nix_boto3
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cargo import nix_cargo
+from sods_packages.imported.nix_filelock import nix_filelock
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_litellm = package(
   name='litellm',
@@ -17,6 +97,88 @@ nix_litellm = package(
   ),
   build_system=cargo_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_pydantic_settings,
+    nix_frozenlist,
+    nix_packaging,
+    nix_six,
+    nix_toml,
+    nix_anyio,
+    nix_regex,
+    nix_idna,
+    nix_httpx2,
+    nix_h11,
+    nix_fsspec,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_aws_lc,
+    nix_cryptography,
+    nix_httpcore,
+    nix_python_dateutil,
+    nix_multidict,
+    nix_hyperframe,
+    nix_nss_cacert,
+    nix_truststore,
+    nix_wheel,
+    nix_hpack,
+    nix_jsonschema,
+    nix_attrs,
+    nix_brotli,
+    nix_propcache,
+    nix_botocore,
+    nix_click,
+    nix_pycares,
+    nix_tiktoken,
+    nix_markupsafe,
+    nix_lxml,
+    nix_pycryptodomex,
+    nix_referencing,
+    nix_pyyaml,
+    nix_oniguruma,
+    nix_python_dotenv,
+    nix_tokenizers,
+    nix_installer,
+    nix_maturin,
+    nix_aiosignal,
+    nix_blobfile,
+    nix_jsonschema_specifications,
+    nix_httpx,
+    nix_zipp,
+    nix_httpcore2,
+    nix_rustc,
+    nix_jinja2,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_sniffio,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_aiohappyeyeballs,
+    nix_h2,
+    nix_trustme,
+    nix_pydantic,
+    nix_cffi,
+    nix_huggingface_hub,
+    nix_aiodns,
+    nix_aiohttp,
+    nix_jmespath,
+    nix_yarl,
+    nix_jiter,
+    nix_tqdm,
+    nix_openai,
+    nix_s3transfer,
+    nix_boto3,
+    nix_pyopenssl,
+    nix_requests,
+    nix_ply,
+    nix_python3,
+    nix_cargo,
+    nix_filelock,
+    nix_jsonpath_ng,
+    nix_rpds_py,
+    nix_certifi,
+    nix_pycparser,
+    nix_pydantic_core,
+  ),
   impure_host_toolchain=True,
   synopsis='Call LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging',
   home_page='https://github.com/BerriAI/litellm',

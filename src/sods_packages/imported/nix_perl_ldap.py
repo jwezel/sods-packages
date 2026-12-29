@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Text_Soundex import nix_Text_Soundex
 from sods_packages.imported.nix_Convert_ASN1 import nix_Convert_ASN1
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_perl_ldap = package(
   name='perl-ldap',
@@ -23,6 +24,7 @@ nix_perl_ldap = package(
     nix_perl,
     nix_Text_Soundex,
     nix_Convert_ASN1,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='LDAP client library',

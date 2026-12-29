@@ -31,6 +31,23 @@ from sods_packages.imported.nix_tasty_quickcheck import nix_tasty_quickcheck
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
 from sods_packages.imported.nix_tasty import nix_tasty
 from sods_packages.imported.nix_parallel import nix_parallel
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_primitive import nix_primitive
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_adjunctions import nix_adjunctions
+from sods_packages.imported.nix_OneTuple import nix_OneTuple
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_invariant import nix_invariant
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_vector_stream import nix_vector_stream
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_lens = package(
   name='lens',
@@ -70,6 +87,23 @@ nix_lens = package(
     nix_QuickCheck,
     nix_tasty,
     nix_parallel,
+    nix_prettyprinter_ansi_terminal,
+    nix_primitive,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_ansi_terminal,
+    nix_StateVar,
+    nix_adjunctions,
+    nix_OneTuple,
+    nix_splitmix,
+    nix_optparse_applicative,
+    nix_random,
+    nix_transformers_base,
+    nix_invariant,
+    nix_prettyprinter,
+    nix_vector_stream,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Lenses, Folds and Traversals',

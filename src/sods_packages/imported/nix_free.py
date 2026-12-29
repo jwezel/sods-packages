@@ -11,6 +11,16 @@ from sods_packages.imported.nix_transformers_base import nix_transformers_base
 from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
 from sods_packages.imported.nix_comonad import nix_comonad
 from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_contravariant import nix_contravariant
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
 
 nix_free = package(
   name='free',
@@ -30,6 +40,16 @@ nix_free = package(
     nix_semigroupoids,
     nix_comonad,
     nix_th_abstraction,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_StateVar,
+    nix_assoc,
+    nix_tagged,
+    nix_bifunctors,
+    nix_base_orphans,
+    nix_contravariant,
+    nix_hashable,
+    nix_unordered_containers,
   ),
   impure_host_toolchain=True,
   synopsis='Monads for free',

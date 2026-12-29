@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_boost import nix_boost
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_shark = package(
   name='shark',
@@ -21,6 +22,7 @@ nix_shark = package(
   inputs=(
     nix_boost,
     nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Fast, modular, general open-source C++ machine learning library',

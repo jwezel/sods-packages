@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Mozilla_CA import nix_Mozilla_CA
 from sods_packages.imported.nix_Net_SSLeay import nix_Net_SSLeay
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_IO_Socket_SSL = package(
   name='IO-Socket-SSL',
@@ -24,6 +25,7 @@ nix_IO_Socket_SSL = package(
     nix_perl,
     nix_Mozilla_CA,
     nix_Net_SSLeay,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Nearly transparent SSL encapsulation for IO::Socket::INET',

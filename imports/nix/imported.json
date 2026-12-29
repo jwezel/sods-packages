@@ -836,6 +836,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Authen_Passphrase"
   },
+  "Authen-SASL": {
+    "attr": "dependency:/nix/store/pdlii6d57jlq1zc9izyxdz815nxgvmlx-perl5.42.3-Authen-SASL-2.2100.drv",
+    "module": "nix_Authen_SASL",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Authen_SASL"
+  },
   "Authen-Simple": {
     "attr": "dependency:/nix/store/0l3lbqvmmslxihcp0lmnn687hv26d9z2-perl5.42.3-Authen-Simple-0.5.drv",
     "module": "nix_Authen_Simple",
@@ -19481,6 +19487,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_SerilogTracing"
   },
+  "Sharedown": {
+    "attr": "sharedown",
+    "module": "nix_Sharedown",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Sharedown"
+  },
   "SharpAESCrypt": {
     "attr": "dependency:/nix/store/zngl926pwmrxjwngs9ac21333gsdnq9f-SharpAESCrypt-3.0.0.drv",
     "module": "nix_SharpAESCrypt",
@@ -19596,6 +19608,10 @@
     "variable": "nix_SharpZipLib_1_4_2"
   },
   "ShellCheck": {
+    "aliases": [
+      "shellcheck",
+      "shellcheck-minimal"
+    ],
     "attr": "dependency:/nix/store/i1sn5kkyxnacvgfyryf6mff8yi1hf7km-ShellCheck-0.11.0.drv",
     "module": "nix_ShellCheck",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -24209,6 +24225,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Term_ReadLine_Gnu"
   },
+  "Term-Shell": {
+    "attr": "dependency:/nix/store/1w1wkl1ml5fy3j5qdq1dfxdan2l3x1w9-perl5.42.3-Term-Shell-0.13.drv",
+    "module": "nix_Term_Shell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Term_Shell"
+  },
   "Term-Table": {
     "attr": "dependency:/nix/store/dkgwxnmng3lygym5i2izzxjq8d9lpjpg-perl5.42.3-Term-Table-0.017.drv",
     "module": "nix_Term_Table",
@@ -24746,6 +24768,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Testcontainers"
   },
+  "Text-Autoformat": {
+    "attr": "dependency:/nix/store/kal894ssf3b4bgf02s7z3pcllr39q1i6-perl5.42.3-Text-Autoformat-1.75.drv",
+    "module": "nix_Text_Autoformat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Text_Autoformat"
+  },
   "Text-BibTeX": {
     "attr": "dependency:/nix/store/p8jdi8m016a6p7w8r4ywazdb7mgcpkbx-perl5.42.3-Text-BibTeX-0.91.drv",
     "module": "nix_Text_BibTeX",
@@ -24811,6 +24839,12 @@
     "module": "nix_Text_ParseWords",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Text_ParseWords"
+  },
+  "Text-Reform": {
+    "attr": "dependency:/nix/store/djpzj1cjvahcabia9zjjrb5agdvgkdz3-perl5.42.3-Text-Reform-1.20.drv",
+    "module": "nix_Text_Reform",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Text_Reform"
   },
   "Text-Roman": {
     "attr": "dependency:/nix/store/lyigg3fjjvn6j9b2hm1n7yfkrx6nhqln-perl5.42.3-Text-Roman-3.5.drv",
@@ -25579,6 +25613,12 @@
     "module": "nix_YAML_PP",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_YAML_PP"
+  },
+  "YAML-Syck": {
+    "attr": "dependency:/nix/store/3qidgkpzpaaq6jw974bsrq2q9ym4z09g-perl5.42.3-YAML-Syck-1.47.drv",
+    "module": "nix_YAML_Syck",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_YAML_Syck"
   },
   "YAML-Tiny": {
     "attr": "dependency:/nix/store/1q4vxqy64w7abvw1441asji5lj5ma355-perl5.42.3-YAML-Tiny-1.74.drv",
@@ -157173,22 +157213,76 @@
     "variable": "nix_share_preview"
   },
   "shared-mime-info": {
-    "attr": "dependency:/nix/store/d9l9gil5pmvw0d394rm7nkkk114gimak-shared-mime-info-2.5.1.drv",
+    "attr": "shared-mime-info",
     "module": "nix_shared_mime_info",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shared_mime_info"
   },
+  "sharefinder": {
+    "attr": "sharefinder",
+    "module": "nix_sharefinder",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sharefinder"
+  },
+  "sharing": {
+    "attr": "sharing",
+    "module": "nix_sharing",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sharing"
+  },
   "shark": {
-    "attr": "dependency:/nix/store/25lpc123bh6b7qj9n99i9mmn0256sljy-shark-4.0-unstable-2024-05-25.drv",
+    "attr": "shark",
     "module": "nix_shark",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shark"
   },
+  "sharness": {
+    "attr": "sharness",
+    "module": "nix_sharness",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sharness"
+  },
+  "sharpsat-td": {
+    "attr": "sharpsat-td",
+    "module": "nix_sharpsat_td",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sharpsat_td"
+  },
   "sharutils": {
-    "attr": "dependency:/nix/store/dsl1269miamc11qghd7mknh5y1kz8pkb-sharutils-4.15.2.drv",
+    "attr": "sharutils",
     "module": "nix_sharutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sharutils"
+  },
+  "shattered-pixel-dungeon": {
+    "attr": "shattered-pixel-dungeon",
+    "module": "nix_shattered_pixel_dungeon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shattered_pixel_dungeon"
+  },
+  "shavee": {
+    "attr": "shavee",
+    "module": "nix_shavee",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shavee"
+  },
+  "shc": {
+    "attr": "shc",
+    "module": "nix_shc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shc"
+  },
+  "sheldon": {
+    "attr": "sheldon",
+    "module": "nix_sheldon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sheldon"
+  },
+  "shelfmark": {
+    "attr": "shelfmark",
+    "module": "nix_shelfmark",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shelfmark"
   },
   "shell": {
     "attr": "dependency:/nix/store/2rpasv2hmhx2ij4llm5gi7f9zqpnb2w3-ocaml5.5.2-shell-0.17.0.drv",
@@ -157202,11 +157296,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shell_escape"
   },
+  "shell-genie": {
+    "attr": "shell-genie",
+    "module": "nix_shell_genie",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shell_genie"
+  },
+  "shell-gpt": {
+    "attr": "shell-gpt",
+    "module": "nix_shell_gpt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shell_gpt"
+  },
+  "shell2http": {
+    "attr": "shell2http",
+    "module": "nix_shell2http",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shell2http"
+  },
+  "shellcheck-sarif": {
+    "attr": "shellcheck-sarif",
+    "module": "nix_shellcheck_sarif",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shellcheck_sarif"
+  },
+  "shellclear": {
+    "attr": "shellclear",
+    "module": "nix_shellclear",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shellclear"
+  },
+  "shelldap": {
+    "attr": "shelldap",
+    "module": "nix_shelldap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shelldap"
+  },
+  "shellharden": {
+    "attr": "shellharden",
+    "module": "nix_shellharden",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shellharden"
+  },
+  "shellhub-agent": {
+    "attr": "shellhub-agent",
+    "module": "nix_shellhub_agent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shellhub_agent"
+  },
+  "shellify": {
+    "attr": "shellify",
+    "module": "nix_shellify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shellify"
+  },
   "shellingham": {
     "attr": "dependency:/nix/store/xn6zf5yr7v5jfb26k5r3sd4cnijdbj2n-python3.14-shellingham-1.5.4.drv",
     "module": "nix_shellingham",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_shellingham"
+  },
+  "shellnoob": {
+    "attr": "shellnoob",
+    "module": "nix_shellnoob",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_shellnoob"
   },
   "shellspec": {
     "attr": "dependency:/nix/store/mn3kpqwp1knqgi7jywfl020xv9f4qqrc-shellspec-0.28.1.drv",

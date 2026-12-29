@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods.pkgs import zlib
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Net_SSLeay = package(
   name='Net-SSLeay',
@@ -24,6 +25,7 @@ nix_Net_SSLeay = package(
     nix_perl,
     zlib,
     nix_openssl,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Perl bindings for OpenSSL and LibreSSL',

@@ -12,6 +12,18 @@ from sods_packages.imported.nix_invariant import nix_invariant
 from sods_packages.imported.nix_semigroupoids import nix_semigroupoids
 from sods_packages.imported.nix_free import nix_free
 from sods_packages.imported.nix_comonad import nix_comonad
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_StateVar import nix_StateVar
+from sods_packages.imported.nix_assoc import nix_assoc
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_bifunctors import nix_bifunctors
+from sods_packages.imported.nix_base_orphans import nix_base_orphans
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_indexed_traversable import nix_indexed_traversable
+from sods_packages.imported.nix_transformers_base import nix_transformers_base
+from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
 
 nix_kan_extensions = package(
   name='kan-extensions',
@@ -32,6 +44,18 @@ nix_kan_extensions = package(
     nix_semigroupoids,
     nix_free,
     nix_comonad,
+    nix_ghc,
+    nix_transformers_compat,
+    nix_StateVar,
+    nix_assoc,
+    nix_tagged,
+    nix_bifunctors,
+    nix_base_orphans,
+    nix_hashable,
+    nix_indexed_traversable,
+    nix_transformers_base,
+    nix_th_abstraction,
+    nix_unordered_containers,
   ),
   impure_host_toolchain=True,
   synopsis='Kan extensions, Kan lifts, the Yoneda lemma, and (co)density (co)monads',
