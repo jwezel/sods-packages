@@ -7,6 +7,11 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libyaml import nix_libyaml
 from sods.pkgs import flex
 from sods.pkgs import bison
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_swig import nix_swig
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_dtc = package(
   name='dtc',
@@ -23,6 +28,11 @@ nix_dtc = package(
     nix_libyaml,
     flex,
     bison,
+    nix_gnum4,
+    nix_swig,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Device Tree Compiler',

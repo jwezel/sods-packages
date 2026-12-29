@@ -18,6 +18,12 @@ from sods_packages.imported.nix_automake import nix_automake
 from sods_packages.imported.nix_glib import nix_glib
 from sods_packages.imported.nix_python3 import nix_python3
 from sods.pkgs import which
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gnumake import nix_gnumake
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_mono = package(
   name='mono',
@@ -43,6 +49,12 @@ nix_mono = package(
     nix_glib,
     nix_python3,
     which,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_gnumake,
+    nix_cmake,
+    nix_xorgproto,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Cross platform, open source .NET development framework',

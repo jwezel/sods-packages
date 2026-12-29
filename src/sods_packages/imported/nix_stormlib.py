@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods.pkgs import bzip2
 from sods.pkgs import zlib
 from sods_packages.imported.nix_libtomcrypt import nix_libtomcrypt
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_stormlib = package(
   name='stormlib',
@@ -23,6 +24,7 @@ nix_stormlib = package(
     bzip2,
     zlib,
     nix_libtomcrypt,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Open-source project that can work with Blizzard MPQ archives',
