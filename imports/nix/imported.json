@@ -144510,6 +144510,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_rebuilderd"
   },
+  "recaf-launcher": {
+    "attr": "recaf-launcher",
+    "module": "nix_recaf_launcher",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_recaf_launcher"
+  },
   "recaptcha": {
     "attr": "dependency:/nix/store/dc6ajxxhaswkdbr9wr3j6dx88xn8ap1f-recaptcha-0.1.0.4.drv",
     "module": "nix_recaptcha",

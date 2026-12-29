@@ -23532,6 +23532,7 @@ from sods_packages.imported.nix_rebar3 import nix_rebar3
 from sods_packages.imported.nix_rebase import nix_rebase
 from sods_packages.imported.nix_rebels_in_the_sky import nix_rebels_in_the_sky
 from sods_packages.imported.nix_rebuilderd import nix_rebuilderd
+from sods_packages.imported.nix_recaf_launcher import nix_recaf_launcher
 from sods_packages.imported.nix_recaptcha import nix_recaptcha
 from sods_packages.imported.nix_recastai import nix_recastai
 from sods_packages.imported.nix_reco import nix_reco
@@ -48896,6 +48897,7 @@ PACKAGES: Map[str, Package] = Map([
   ('rebase', nix_rebase),
   ('rebels-in-the-sky', nix_rebels_in_the_sky),
   ('rebuilderd', nix_rebuilderd),
+  ('recaf-launcher', nix_recaf_launcher),
   ('recaptcha', nix_recaptcha),
   ('recastai', nix_recastai),
   ('reco', nix_reco),
