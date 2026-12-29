@@ -26860,10 +26860,29 @@ from sods_packages.imported.nix_sphinxcontrib_youtube import nix_sphinxcontrib_y
 from sods_packages.imported.nix_sphinxext_opengraph import nix_sphinxext_opengraph
 from sods_packages.imported.nix_sphinxsearch import nix_sphinxsearch
 from sods_packages.imported.nix_sphinxygen import nix_sphinxygen
+from sods_packages.imported.nix_spi_tools import nix_spi_tools
 from sods_packages.imported.nix_spice import nix_spice
+from sods_packages.imported.nix_spice_autorandr import nix_spice_autorandr
+from sods_packages.imported.nix_spice_glib import nix_spice_glib
 from sods_packages.imported.nix_spice_gtk import nix_spice_gtk
 from sods_packages.imported.nix_spice_protocol import nix_spice_protocol
+from sods_packages.imported.nix_spice_up import nix_spice_up
+from sods_packages.imported.nix_spice_vdagent import nix_spice_vdagent
+from sods_packages.imported.nix_spicedb import nix_spicedb
+from sods_packages.imported.nix_spicetify_cli import nix_spicetify_cli
+from sods_packages.imported.nix_spicy import nix_spicy
+from sods_packages.imported.nix_spider import nix_spider
 from sods_packages.imported.nix_spidermonkey import nix_spidermonkey
+from sods_packages.imported.nix_spideroak import nix_spideroak
+from sods_packages.imported.nix_spiffe_helper import nix_spiffe_helper
+from sods_packages.imported.nix_spiffe_vault import nix_spiffe_vault
+from sods_packages.imported.nix_spigot import nix_spigot
+from sods_packages.imported.nix_spike import nix_spike
+from sods_packages.imported.nix_spin import nix_spin
+from sods_packages.imported.nix_spinshare import nix_spinshare
+from sods_packages.imported.nix_spip import nix_spip
+from sods_packages.imported.nix_spiped import nix_spiped
+from sods_packages.imported.nix_spire import nix_spire
 from sods_packages.imported.nix_spirv_cross import nix_spirv_cross
 from sods_packages.imported.nix_spirv_headers import nix_spirv_headers
 from sods_packages.imported.nix_spirv_tools import nix_spirv_tools
@@ -54884,10 +54903,29 @@ PACKAGES: Map[str, Package] = Map([
   ('sphinxext-opengraph', nix_sphinxext_opengraph),
   ('sphinxsearch', nix_sphinxsearch),
   ('sphinxygen', nix_sphinxygen),
+  ('spi-tools', nix_spi_tools),
   ('spice', nix_spice),
+  ('spice-autorandr', nix_spice_autorandr),
+  ('spice-glib', nix_spice_glib),
   ('spice-gtk', nix_spice_gtk),
   ('spice-protocol', nix_spice_protocol),
+  ('spice-up', nix_spice_up),
+  ('spice-vdagent', nix_spice_vdagent),
+  ('spicedb', nix_spicedb),
+  ('spicetify-cli', nix_spicetify_cli),
+  ('spicy', nix_spicy),
+  ('spider', nix_spider),
   ('spidermonkey', nix_spidermonkey),
+  ('spideroak', nix_spideroak),
+  ('spiffe-helper', nix_spiffe_helper),
+  ('spiffe-vault', nix_spiffe_vault),
+  ('spigot', nix_spigot),
+  ('spike', nix_spike),
+  ('spin', nix_spin),
+  ('spinshare', nix_spinshare),
+  ('spip', nix_spip),
+  ('spiped', nix_spiped),
+  ('spire', nix_spire),
   ('spirv-cross', nix_spirv_cross),
   ('spirv-headers', nix_spirv_headers),
   ('spirv-tools', nix_spirv_tools),

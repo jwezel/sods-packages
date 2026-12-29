@@ -24,6 +24,15 @@ from sods_packages.imported.nix_libxfixes import nix_libxfixes
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_gstreamer import nix_gstreamer
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_spice = package(
   name='spice',
@@ -55,6 +64,15 @@ nix_spice = package(
     nix_python3,
     nix_libjpeg_turbo,
     nix_libxinerama,
+    nix_gettext,
+    nix_libdrm,
+    nix_gstreamer,
+    nix_libx11,
+    nix_libxau,
+    nix_xorgproto,
+    nix_meson,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Complete open source solution for interaction with virtualized desktop devices',

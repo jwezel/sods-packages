@@ -164844,29 +164844,149 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sphinxygen"
   },
+  "spi-tools": {
+    "attr": "spi-tools",
+    "module": "nix_spi_tools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spi_tools"
+  },
   "spice": {
-    "attr": "dependency:/nix/store/fs6w61bl9b345q31km3h9xa86sfwgy90-spice-0.16.0.drv",
+    "attr": "spice",
     "module": "nix_spice",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_spice"
   },
+  "spice-autorandr": {
+    "attr": "spice-autorandr",
+    "module": "nix_spice_autorandr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spice_autorandr"
+  },
+  "spice-glib": {
+    "attr": "spice-glib",
+    "module": "nix_spice_glib",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spice_glib"
+  },
   "spice-gtk": {
-    "attr": "dependency:/nix/store/zx5z6lls37nv35mdhj40xd2j2rzx87pm-spice-gtk-0.43.drv",
+    "attr": "spice-gtk",
     "module": "nix_spice_gtk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_spice_gtk"
   },
   "spice-protocol": {
-    "attr": "dependency:/nix/store/cz9daw7sjsgd47v6w9xhchkkv7zbq3mg-spice-protocol-0.14.5.drv",
+    "attr": "spice-protocol",
     "module": "nix_spice_protocol",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_spice_protocol"
   },
+  "spice-up": {
+    "attr": "spice-up",
+    "module": "nix_spice_up",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spice_up"
+  },
+  "spice-vdagent": {
+    "attr": "spice-vdagent",
+    "module": "nix_spice_vdagent",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spice_vdagent"
+  },
+  "spicedb": {
+    "attr": "spicedb",
+    "module": "nix_spicedb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spicedb"
+  },
+  "spicetify-cli": {
+    "attr": "spicetify-cli",
+    "module": "nix_spicetify_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spicetify_cli"
+  },
+  "spicy": {
+    "aliases": [
+      "spicy-parser-generator"
+    ],
+    "attr": "spicy",
+    "module": "nix_spicy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spicy"
+  },
+  "spider": {
+    "attr": "spider",
+    "module": "nix_spider",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spider"
+  },
   "spidermonkey": {
+    "aliases": [
+      "spidermonkey_140"
+    ],
     "attr": "dependency:/nix/store/nqmnxrvgdrgw07yg8izacc78g3ps01ss-spidermonkey-140.17.0.drv",
     "module": "nix_spidermonkey",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_spidermonkey"
+  },
+  "spideroak": {
+    "attr": "spideroak",
+    "module": "nix_spideroak",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spideroak"
+  },
+  "spiffe-helper": {
+    "attr": "spiffe-helper",
+    "module": "nix_spiffe_helper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spiffe_helper"
+  },
+  "spiffe-vault": {
+    "attr": "spiffe-vault",
+    "module": "nix_spiffe_vault",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spiffe_vault"
+  },
+  "spigot": {
+    "attr": "spigot",
+    "module": "nix_spigot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spigot"
+  },
+  "spike": {
+    "attr": "spike",
+    "module": "nix_spike",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spike"
+  },
+  "spin": {
+    "attr": "spin",
+    "module": "nix_spin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spin"
+  },
+  "spinshare": {
+    "attr": "spinshare",
+    "module": "nix_spinshare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spinshare"
+  },
+  "spip": {
+    "attr": "spip",
+    "module": "nix_spip",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spip"
+  },
+  "spiped": {
+    "attr": "spiped",
+    "module": "nix_spiped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spiped"
+  },
+  "spire": {
+    "attr": "spire",
+    "module": "nix_spire",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_spire"
   },
   "spirv-cross": {
     "attr": "dependency:/nix/store/79a7g5da7b775lxc6gd42miz60rmagx6-spirv-cross-1.4.363.0.drv",
@@ -171523,6 +171643,9 @@
     "variable": "nix_zdbspSharp"
   },
   "zed": {
+    "aliases": [
+      "spicedb-zed"
+    ],
     "attr": "dependency:/nix/store/isppavql6jknsx0mgabgq3d84f2ja71v-ocaml4.14.5-zed-3.2.3.drv",
     "module": "nix_zed",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",

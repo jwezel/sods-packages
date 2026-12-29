@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_nss import nix_nss
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libcacard = package(
   name='libcacard',
@@ -20,6 +23,9 @@ nix_libcacard = package(
   inputs=(
     nix_nss,
     nix_glib,
+    nix_gettext,
+    nix_nspr,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Smart card emulation library',
