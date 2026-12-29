@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "shticker-book-unwritten",
   "error": "shticker_book_unwritten: missing source metadata",
+  "last_triage_at": "2026-12-29T16:31:03Z",
+  "last_triage_error": "hermes failed (exit 124) or build validation failed",
   "metadata": {
     "attr": "shticker_book_unwritten",
     "availableOnHost": true,
