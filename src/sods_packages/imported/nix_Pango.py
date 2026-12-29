@@ -8,6 +8,28 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_pango import nix_pango
 from sods_packages.imported.nix_Glib import nix_Glib
 from sods_packages.imported.nix_Cairo import nix_Cairo
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_ExtUtils_PkgConfig import nix_ExtUtils_PkgConfig
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_ExtUtils_Depends import nix_ExtUtils_Depends
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_Pango = package(
   name='Pango',
@@ -25,6 +47,28 @@ nix_Pango = package(
     nix_pango,
     nix_Glib,
     nix_Cairo,
+    nix_libxcrypt,
+    nix_expat,
+    nix_brotli,
+    nix_gettext,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_ExtUtils_PkgConfig,
+    nix_freetype,
+    nix_libx11,
+    nix_ExtUtils_Depends,
+    nix_graphite2,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_cairo,
+    nix_libpng_apng,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Layout and render international text',

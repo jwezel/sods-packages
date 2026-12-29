@@ -550,6 +550,7 @@ from sods_packages.imported.nix_Cake_Tool import nix_Cake_Tool
 from sods_packages.imported.nix_Cake_Tool_5_0_0 import nix_Cake_Tool_5_0_0
 from sods_packages.imported.nix_Canary_Stability import nix_Canary_Stability
 from sods_packages.imported.nix_Capture_Tiny import nix_Capture_Tiny
+from sods_packages.imported.nix_Carp_Always import nix_Carp_Always
 from sods_packages.imported.nix_Carp_Assert import nix_Carp_Assert
 from sods_packages.imported.nix_Carp_Clan import nix_Carp_Clan
 from sods_packages.imported.nix_Castle_Core import nix_Castle_Core
@@ -993,6 +994,8 @@ from sods_packages.imported.nix_Godot_SourceGenerators import nix_Godot_SourceGe
 from sods_packages.imported.nix_GodotSharp import nix_GodotSharp
 from sods_packages.imported.nix_GodotSharpEditor import nix_GodotSharpEditor
 from sods_packages.imported.nix_Gommon import nix_Gommon
+from sods_packages.imported.nix_GooCanvas2 import nix_GooCanvas2
+from sods_packages.imported.nix_GooCanvas2_CairoTypes import nix_GooCanvas2_CairoTypes
 from sods_packages.imported.nix_Google_Api_CommonProtos import nix_Google_Api_CommonProtos
 from sods_packages.imported.nix_Google_Api_Gax import nix_Google_Api_Gax
 from sods_packages.imported.nix_Google_Api_Gax_Grpc import nix_Google_Api_Gax_Grpc
@@ -1040,6 +1043,7 @@ from sods_packages.imported.nix_Grpc_Tools import nix_Grpc_Tools
 from sods_packages.imported.nix_Grpc_Tools_2_83_0_pre1 import nix_Grpc_Tools_2_83_0_pre1
 from sods_packages.imported.nix_GrpcDotNetNamedPipes import nix_GrpcDotNetNamedPipes
 from sods_packages.imported.nix_Gtk3 import nix_Gtk3
+from sods_packages.imported.nix_Gtk3_ImageView import nix_Gtk3_ImageView
 from sods_packages.imported.nix_Gtk3_SimpleList import nix_Gtk3_SimpleList
 from sods_packages.imported.nix_GtkSharp import nix_GtkSharp
 from sods_packages.imported.nix_GtkSharp_3_24_24_34 import nix_GtkSharp_3_24_24_34
@@ -2663,6 +2667,7 @@ from sods_packages.imported.nix_Nerdbank_Streams_2_12_87 import nix_Nerdbank_Str
 from sods_packages.imported.nix_Nerdbank_Streams_2_13_16 import nix_Nerdbank_Streams_2_13_16
 from sods_packages.imported.nix_Net_CIDR import nix_Net_CIDR
 from sods_packages.imported.nix_Net_CUPS import nix_Net_CUPS
+from sods_packages.imported.nix_Net_DBus import nix_Net_DBus
 from sods_packages.imported.nix_Net_DNS import nix_Net_DNS
 from sods_packages.imported.nix_Net_DNS_Native import nix_Net_DNS_Native
 from sods_packages.imported.nix_Net_DNS_Resolver_Mock import nix_Net_DNS_Resolver_Mock
@@ -2799,6 +2804,7 @@ from sods_packages.imported.nix_Nuget import nix_Nuget
 from sods_packages.imported.nix_Nullable import nix_Nullable
 from sods_packages.imported.nix_NumInstances import nix_NumInstances
 from sods_packages.imported.nix_NumSharp import nix_NumSharp
+from sods_packages.imported.nix_Number_Bytes_Human import nix_Number_Bytes_Human
 from sods_packages.imported.nix_Number_Compare import nix_Number_Compare
 from sods_packages.imported.nix_NunitXml_TestLogger import nix_NunitXml_TestLogger
 from sods_packages.imported.nix_OCR_A import nix_OCR_A
@@ -4235,6 +4241,7 @@ from sods_packages.imported.nix_WindowsShortcutFactory import nix_WindowsShortcu
 from sods_packages.imported.nix_WiseUnpacker import nix_WiseUnpacker
 from sods_packages.imported.nix_WmiLight import nix_WmiLight
 from sods_packages.imported.nix_X11 import nix_X11
+from sods_packages.imported.nix_X11_Protocol import nix_X11_Protocol
 from sods_packages.imported.nix_X11_XCB import nix_X11_XCB
 from sods_packages.imported.nix_XML_Descent import nix_XML_Descent
 from sods_packages.imported.nix_XML_LibXML import nix_XML_LibXML
@@ -4249,6 +4256,7 @@ from sods_packages.imported.nix_XML_SAX_Expat import nix_XML_SAX_Expat
 from sods_packages.imported.nix_XML_Simple import nix_XML_Simple
 from sods_packages.imported.nix_XML_TokeParser import nix_XML_TokeParser
 from sods_packages.imported.nix_XML_TreePP import nix_XML_TreePP
+from sods_packages.imported.nix_XML_Twig import nix_XML_Twig
 from sods_packages.imported.nix_XML_Writer import nix_XML_Writer
 from sods_packages.imported.nix_XML_XPath import nix_XML_XPath
 from sods_packages.imported.nix_XML_XPathEngine import nix_XML_XPathEngine
@@ -25685,11 +25693,33 @@ from sods_packages.imported.nix_shortscan import nix_shortscan
 from sods_packages.imported.nix_shortwave import nix_shortwave
 from sods_packages.imported.nix_shot_scraper import nix_shot_scraper
 from sods_packages.imported.nix_shotcut import nix_shotcut
+from sods_packages.imported.nix_shotgun import nix_shotgun
+from sods_packages.imported.nix_shotman import nix_shotman
+from sods_packages.imported.nix_shotwell import nix_shotwell
 from sods_packages.imported.nix_should_not_typecheck import nix_should_not_typecheck
+from sods_packages.imported.nix_shoutrrr import nix_shoutrrr
 from sods_packages.imported.nix_show import nix_show
 from sods_packages.imported.nix_show_combinators import nix_show_combinators
 from sods_packages.imported.nix_show_in_file_manager import nix_show_in_file_manager
+from sods_packages.imported.nix_show_midi import nix_show_midi
+from sods_packages.imported.nix_showmethekey import nix_showmethekey
+from sods_packages.imported.nix_showoff import nix_showoff
+from sods_packages.imported.nix_showtime import nix_showtime
+from sods_packages.imported.nix_shpool import nix_shpool
+from sods_packages.imported.nix_shrikhand import nix_shrikhand
+from sods_packages.imported.nix_shrinkray import nix_shrinkray
 from sods_packages.imported.nix_shtab import nix_shtab
+from sods_packages.imported.nix_shtk import nix_shtk
+from sods_packages.imported.nix_shtns import nix_shtns
+from sods_packages.imported.nix_shtris import nix_shtris
+from sods_packages.imported.nix_shuffledns import nix_shuffledns
+from sods_packages.imported.nix_shunit2_unresholved import nix_shunit2_unresholved
+from sods_packages.imported.nix_shutter import nix_shutter
+from sods_packages.imported.nix_sic import nix_sic
+from sods_packages.imported.nix_sideband import nix_sideband
+from sods_packages.imported.nix_sidekick import nix_sidekick
+from sods_packages.imported.nix_sidequest import nix_sidequest
+from sods_packages.imported.nix_sideswap import nix_sideswap
 from sods_packages.imported.nix_signal import nix_signal
 from sods_packages.imported.nix_silently import nix_silently
 from sods_packages.imported.nix_simde import nix_simde
@@ -27538,6 +27568,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Cake.Tool-5.0.0', nix_Cake_Tool_5_0_0),
   ('Canary-Stability', nix_Canary_Stability),
   ('Capture-Tiny', nix_Capture_Tiny),
+  ('Carp-Always', nix_Carp_Always),
   ('Carp-Assert', nix_Carp_Assert),
   ('Carp-Clan', nix_Carp_Clan),
   ('Castle.Core', nix_Castle_Core),
@@ -27981,6 +28012,8 @@ PACKAGES: Map[str, Package] = Map([
   ('GodotSharp', nix_GodotSharp),
   ('GodotSharpEditor', nix_GodotSharpEditor),
   ('Gommon', nix_Gommon),
+  ('GooCanvas2', nix_GooCanvas2),
+  ('GooCanvas2-CairoTypes', nix_GooCanvas2_CairoTypes),
   ('Google.Api.CommonProtos', nix_Google_Api_CommonProtos),
   ('Google.Api.Gax', nix_Google_Api_Gax),
   ('Google.Api.Gax.Grpc', nix_Google_Api_Gax_Grpc),
@@ -28028,6 +28061,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Grpc.Tools-2.83.0-pre1', nix_Grpc_Tools_2_83_0_pre1),
   ('GrpcDotNetNamedPipes', nix_GrpcDotNetNamedPipes),
   ('Gtk3', nix_Gtk3),
+  ('Gtk3-ImageView', nix_Gtk3_ImageView),
   ('Gtk3-SimpleList', nix_Gtk3_SimpleList),
   ('GtkSharp', nix_GtkSharp),
   ('GtkSharp-3.24.24.34', nix_GtkSharp_3_24_24_34),
@@ -29651,6 +29685,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Nerdbank.Streams-2.13.16', nix_Nerdbank_Streams_2_13_16),
   ('Net-CIDR', nix_Net_CIDR),
   ('Net-CUPS', nix_Net_CUPS),
+  ('Net-DBus', nix_Net_DBus),
   ('Net-DNS', nix_Net_DNS),
   ('Net-DNS-Native', nix_Net_DNS_Native),
   ('Net-DNS-Resolver-Mock', nix_Net_DNS_Resolver_Mock),
@@ -29787,6 +29822,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Nullable', nix_Nullable),
   ('NumInstances', nix_NumInstances),
   ('NumSharp', nix_NumSharp),
+  ('Number-Bytes-Human', nix_Number_Bytes_Human),
   ('Number-Compare', nix_Number_Compare),
   ('NunitXml.TestLogger', nix_NunitXml_TestLogger),
   ('OCR-A', nix_OCR_A),
@@ -31223,6 +31259,7 @@ PACKAGES: Map[str, Package] = Map([
   ('WiseUnpacker', nix_WiseUnpacker),
   ('WmiLight', nix_WmiLight),
   ('X11', nix_X11),
+  ('X11-Protocol', nix_X11_Protocol),
   ('X11-XCB', nix_X11_XCB),
   ('XML-Descent', nix_XML_Descent),
   ('XML-LibXML', nix_XML_LibXML),
@@ -31237,6 +31274,7 @@ PACKAGES: Map[str, Package] = Map([
   ('XML-Simple', nix_XML_Simple),
   ('XML-TokeParser', nix_XML_TokeParser),
   ('XML-TreePP', nix_XML_TreePP),
+  ('XML-Twig', nix_XML_Twig),
   ('XML-Writer', nix_XML_Writer),
   ('XML-XPath', nix_XML_XPath),
   ('XML-XPathEngine', nix_XML_XPathEngine),
@@ -52673,11 +52711,33 @@ PACKAGES: Map[str, Package] = Map([
   ('shortwave', nix_shortwave),
   ('shot-scraper', nix_shot_scraper),
   ('shotcut', nix_shotcut),
+  ('shotgun', nix_shotgun),
+  ('shotman', nix_shotman),
+  ('shotwell', nix_shotwell),
   ('should-not-typecheck', nix_should_not_typecheck),
+  ('shoutrrr', nix_shoutrrr),
   ('show', nix_show),
   ('show-combinators', nix_show_combinators),
   ('show-in-file-manager', nix_show_in_file_manager),
+  ('show-midi', nix_show_midi),
+  ('showmethekey', nix_showmethekey),
+  ('showoff', nix_showoff),
+  ('showtime', nix_showtime),
+  ('shpool', nix_shpool),
+  ('shrikhand', nix_shrikhand),
+  ('shrinkray', nix_shrinkray),
   ('shtab', nix_shtab),
+  ('shtk', nix_shtk),
+  ('shtns', nix_shtns),
+  ('shtris', nix_shtris),
+  ('shuffledns', nix_shuffledns),
+  ('shunit2-unresholved', nix_shunit2_unresholved),
+  ('shutter', nix_shutter),
+  ('sic', nix_sic),
+  ('sideband', nix_sideband),
+  ('sidekick', nix_sidekick),
+  ('sidequest', nix_sidequest),
+  ('sideswap', nix_sideswap),
   ('signal', nix_signal),
   ('silently', nix_silently),
   ('simde', nix_simde),

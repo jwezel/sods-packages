@@ -8,6 +8,19 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Warnings import nix_Test_Warnings
 from sods_packages.imported.nix_URI import nix_URI
 from sods_packages.imported.nix_HTML_Parser import nix_HTML_Parser
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_HTTP_Message import nix_HTTP_Message
+from sods_packages.imported.nix_Compress_Raw_Bzip2 import nix_Compress_Raw_Bzip2
+from sods_packages.imported.nix_LWP_MediaTypes import nix_LWP_MediaTypes
+from sods_packages.imported.nix_Compress_Raw_Zlib import nix_Compress_Raw_Zlib
+from sods_packages.imported.nix_IO_HTML import nix_IO_HTML
+from sods_packages.imported.nix_Encode_Locale import nix_Encode_Locale
+from sods_packages.imported.nix_IO_Compress import nix_IO_Compress
+from sods_packages.imported.nix_MIME_Base32 import nix_MIME_Base32
+from sods_packages.imported.nix_TimeDate import nix_TimeDate
+from sods_packages.imported.nix_Clone import nix_Clone
+from sods_packages.imported.nix_HTTP_Date import nix_HTTP_Date
+from sods_packages.imported.nix_HTML_Tagset import nix_HTML_Tagset
 
 nix_HTML_Form = package(
   name='HTML-Form',
@@ -25,6 +38,19 @@ nix_HTML_Form = package(
     nix_Test_Warnings,
     nix_URI,
     nix_HTML_Parser,
+    nix_libxcrypt,
+    nix_HTTP_Message,
+    nix_Compress_Raw_Bzip2,
+    nix_LWP_MediaTypes,
+    nix_Compress_Raw_Zlib,
+    nix_IO_HTML,
+    nix_Encode_Locale,
+    nix_IO_Compress,
+    nix_MIME_Base32,
+    nix_TimeDate,
+    nix_Clone,
+    nix_HTTP_Date,
+    nix_HTML_Tagset,
   ),
   impure_host_toolchain=True,
   synopsis='Class that represents an HTML form element',

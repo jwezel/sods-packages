@@ -8,6 +8,7 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Algorithm_Diff import nix_Algorithm_Diff
 from sods_packages.imported.nix_Spiffy import nix_Spiffy
 from sods_packages.imported.nix_Text_Diff import nix_Text_Diff
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Test_Base = package(
   name='Test-Base',
@@ -25,6 +26,7 @@ nix_Test_Base = package(
     nix_Algorithm_Diff,
     nix_Spiffy,
     nix_Text_Diff,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Data Driven Testing Framework',

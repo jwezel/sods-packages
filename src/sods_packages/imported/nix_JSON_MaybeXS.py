@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Needs import nix_Test_Needs
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_JSON_MaybeXS = package(
   name='JSON-MaybeXS',
@@ -21,6 +22,7 @@ nix_JSON_MaybeXS = package(
   inputs=(
     nix_perl,
     nix_Test_Needs,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Use Cpanel::JSON::XS with a fallback to JSON::XS and JSON::PP',

@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_File_Which import nix_File_Which
 from sods_packages.imported.nix_IPC_System_Simple import nix_IPC_System_Simple
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_File_BaseDir = package(
   name='File-BaseDir',
@@ -23,6 +24,7 @@ nix_File_BaseDir = package(
     nix_perl,
     nix_File_Which,
     nix_IPC_System_Simple,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Use the Freedesktop.org base directory specification',

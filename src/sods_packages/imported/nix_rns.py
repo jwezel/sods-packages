@@ -4,6 +4,17 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_pyserial import nix_pyserial
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_dbus_fast import nix_dbus_fast
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_netifaces import nix_netifaces
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_rns = package(
   name='rns',
@@ -16,6 +27,19 @@ nix_rns = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_cryptography,
+    nix_setuptools,
+    nix_wheel,
+    nix_pyserial,
+    nix_installer,
+    nix_dbus_fast,
+    nix_cffi,
+    nix_netifaces,
+    nix_python3,
+    nix_pycparser,
+  ),
   impure_host_toolchain=True,
   synopsis='Cryptography-based networking stack for wide-area networks',
   home_page='https://reticulum.network',

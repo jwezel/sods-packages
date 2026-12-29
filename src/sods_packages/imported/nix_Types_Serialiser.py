@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_common_sense import nix_common_sense
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Types_Serialiser = package(
   name='Types-Serialiser',
@@ -21,6 +22,7 @@ nix_Types_Serialiser = package(
   inputs=(
     nix_perl,
     nix_common_sense,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Simple data types for common serialisation formats',

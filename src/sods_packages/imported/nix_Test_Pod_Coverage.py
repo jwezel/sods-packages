@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Pod_Coverage import nix_Pod_Coverage
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Devel_Symdump import nix_Devel_Symdump
+from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
 
 nix_Test_Pod_Coverage = package(
   name='Test-Pod-Coverage',
@@ -21,6 +24,9 @@ nix_Test_Pod_Coverage = package(
   inputs=(
     nix_perl,
     nix_Pod_Coverage,
+    nix_libxcrypt,
+    nix_Devel_Symdump,
+    nix_Pod_Parser,
   ),
   impure_host_toolchain=True,
   synopsis='Check for pod coverage in your distribution',

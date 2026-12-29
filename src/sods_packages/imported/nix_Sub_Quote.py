@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Test_Fatal import nix_Test_Fatal
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Try_Tiny import nix_Try_Tiny
 
 nix_Sub_Quote = package(
   name='Sub-Quote',
@@ -21,6 +23,8 @@ nix_Sub_Quote = package(
   inputs=(
     nix_perl,
     nix_Test_Fatal,
+    nix_libxcrypt,
+    nix_Try_Tiny,
   ),
   impure_host_toolchain=True,
   synopsis='Efficient generation of subroutines via string eval',

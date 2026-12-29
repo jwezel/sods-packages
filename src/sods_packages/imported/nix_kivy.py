@@ -23,6 +23,32 @@ from sods_packages.imported.nix_docutils import nix_docutils
 from sods_packages.imported.nix_SDL2_ttf import nix_SDL2_ttf
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_flac import nix_flac
+from sods_packages.imported.nix_wavpack import nix_wavpack
+from sods_packages.imported.nix_game_music_emu import nix_game_music_emu
+from sods_packages.imported.nix_mpg123 import nix_mpg123
+from sods_packages.imported.nix_libxmp import nix_libxmp
+from sods_packages.imported.nix_libvorbis import nix_libvorbis
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libopus import nix_libopus
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_opusfile import nix_opusfile
+from sods_packages.imported.nix_libogg import nix_libogg
+from sods_packages.imported.nix_cython import nix_cython
+from sods_packages.imported.nix_smpeg2 import nix_smpeg2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_timidity import nix_timidity
+from sods_packages.imported.nix_fluidsynth import nix_fluidsynth
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_kivy = package(
   name='kivy',
@@ -56,6 +82,32 @@ nix_kivy = package(
     nix_SDL2_ttf,
     nix_requests,
     nix_python3,
+    nix_packaging,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_flac,
+    nix_wavpack,
+    nix_game_music_emu,
+    nix_mpg123,
+    nix_libxmp,
+    nix_libvorbis,
+    nix_gettext,
+    nix_libdrm,
+    nix_libopus,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_installer,
+    nix_opusfile,
+    nix_libogg,
+    nix_cython,
+    nix_smpeg2,
+    nix_urllib3,
+    nix_timidity,
+    nix_fluidsynth,
+    nix_glib,
+    nix_xorgproto,
+    nix_libffi,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Library for rapid development of hardware-accelerated multitouch applications',

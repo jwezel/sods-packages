@@ -9,6 +9,8 @@ from sods_packages.imported.nix_UNIVERSAL_can import nix_UNIVERSAL_can
 from sods_packages.imported.nix_Test_Exception import nix_Test_Exception
 from sods_packages.imported.nix_UNIVERSAL_isa import nix_UNIVERSAL_isa
 from sods_packages.imported.nix_Test_Warn import nix_Test_Warn
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Sub_Uplevel import nix_Sub_Uplevel
 
 nix_Test_MockObject = package(
   name='Test-MockObject',
@@ -27,6 +29,8 @@ nix_Test_MockObject = package(
     nix_Test_Exception,
     nix_UNIVERSAL_isa,
     nix_Test_Warn,
+    nix_libxcrypt,
+    nix_Sub_Uplevel,
   ),
   impure_host_toolchain=True,
   synopsis='Perl extension for emulating troublesome interfaces',

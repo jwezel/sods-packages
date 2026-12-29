@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_Devel_Symdump import nix_Devel_Symdump
 from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_Pod_Coverage = package(
   name='Pod-Coverage',
@@ -23,6 +24,7 @@ nix_Pod_Coverage = package(
     nix_perl,
     nix_Devel_Symdump,
     nix_Pod_Parser,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Checks if the documentation of a module is comprehensive',

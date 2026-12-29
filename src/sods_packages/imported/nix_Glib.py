@@ -8,6 +8,9 @@ from sods_packages.imported.nix_perl import nix_perl
 from sods_packages.imported.nix_ExtUtils_PkgConfig import nix_ExtUtils_PkgConfig
 from sods_packages.imported.nix_ExtUtils_Depends import nix_ExtUtils_Depends
 from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_Glib = package(
   name='Glib',
@@ -25,6 +28,9 @@ nix_Glib = package(
     nix_ExtUtils_PkgConfig,
     nix_ExtUtils_Depends,
     nix_glib,
+    nix_libxcrypt,
+    nix_gettext,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Perl wrappers for the GLib utility and Object libraries',

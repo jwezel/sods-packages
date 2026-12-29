@@ -9,6 +9,25 @@ from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject
 from sods_packages.imported.nix_Glib import nix_Glib
 from sods_packages.imported.nix_Cairo_GObject import nix_Cairo_GObject
 from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_ExtUtils_PkgConfig import nix_ExtUtils_PkgConfig
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_ExtUtils_Depends import nix_ExtUtils_Depends
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_Cairo import nix_Cairo
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_Glib_Object_Introspection = package(
   name='Glib-Object-Introspection',
@@ -27,6 +46,25 @@ nix_Glib_Object_Introspection = package(
     nix_Glib,
     nix_Cairo_GObject,
     nix_cairo,
+    nix_libxcrypt,
+    nix_expat,
+    nix_brotli,
+    nix_gettext,
+    nix_libxcb,
+    nix_libxext,
+    nix_ExtUtils_PkgConfig,
+    nix_freetype,
+    nix_libx11,
+    nix_ExtUtils_Depends,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_Cairo,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libpng_apng,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Dynamically create Perl language bindings',
