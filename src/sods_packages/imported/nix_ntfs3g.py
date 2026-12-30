@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_util_linux_minimal import nix_util_linux_minimal
 from sods_packages.imported.nix_gettext import nix_gettext
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_ntfs3g = package(
   name='ntfs3g',
@@ -25,6 +29,10 @@ nix_ntfs3g = package(
     nix_util_linux_minimal,
     nix_gettext,
     nix_libgcrypt,
+    nix_libtool,
+    nix_gnum4,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='FUSE-based NTFS driver with full write support',

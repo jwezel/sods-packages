@@ -28293,6 +28293,21 @@ from sods_packages.imported.nix_terraform_plugin_docs import nix_terraform_plugi
 from sods_packages.imported.nix_terraform_landscape import nix_terraform_landscape
 from sods_packages.imported.nix_terraform_local import nix_terraform_local
 from sods_packages.imported.nix_terraformer import nix_terraformer
+from sods_packages.imported.nix_terraforming import nix_terraforming
+from sods_packages.imported.nix_terragrunt import nix_terragrunt
+from sods_packages.imported.nix_terragrunt_atlantis_config import nix_terragrunt_atlantis_config
+from sods_packages.imported.nix_terramate import nix_terramate
+from sods_packages.imported.nix_terranix import nix_terranix
+from sods_packages.imported.nix_terrapin_scanner import nix_terrapin_scanner
+from sods_packages.imported.nix_terraria_server import nix_terraria_server
+from sods_packages.imported.nix_terrascan import nix_terrascan
+from sods_packages.imported.nix_terser import nix_terser
+from sods_packages.imported.nix_tes3cmd import nix_tes3cmd
+from sods_packages.imported.nix_teseq import nix_teseq
+from sods_packages.imported.nix_tesh import nix_tesh
+from sods_packages.imported.nix_tesla_auth import nix_tesla_auth
+from sods_packages.imported.nix_tessen import nix_tessen
+from sods_packages.imported.nix_tessera import nix_tessera
 from sods_packages.imported.nix_tesseract import nix_tesseract
 from sods_packages.imported.nix_tesseract_4_1_3 import nix_tesseract_4_1_3
 from sods_packages.imported.nix_test_drive import nix_test_drive
@@ -28304,6 +28319,8 @@ from sods_packages.imported.nix_test2ref import nix_test2ref
 from sods_packages.imported.nix_testcontainers import nix_testcontainers
 from sods_packages.imported.nix_testdisk import nix_testdisk
 from sods_packages.imported.nix_testfixtures import nix_testfixtures
+from sods_packages.imported.nix_testkube import nix_testkube
+from sods_packages.imported.nix_testlib import nix_testlib
 from sods_packages.imported.nix_testo import nix_testo
 from sods_packages.imported.nix_testo_diff import nix_testo_diff
 from sods_packages.imported.nix_testo_util import nix_testo_util
@@ -57495,6 +57512,21 @@ PACKAGES: Map[str, Package] = Map([
   ('terraform_landscape', nix_terraform_landscape),
   ('terraform_local', nix_terraform_local),
   ('terraformer', nix_terraformer),
+  ('terraforming', nix_terraforming),
+  ('terragrunt', nix_terragrunt),
+  ('terragrunt-atlantis-config', nix_terragrunt_atlantis_config),
+  ('terramate', nix_terramate),
+  ('terranix', nix_terranix),
+  ('terrapin-scanner', nix_terrapin_scanner),
+  ('terraria-server', nix_terraria_server),
+  ('terrascan', nix_terrascan),
+  ('terser', nix_terser),
+  ('tes3cmd', nix_tes3cmd),
+  ('teseq', nix_teseq),
+  ('tesh', nix_tesh),
+  ('tesla_auth', nix_tesla_auth),
+  ('tessen', nix_tessen),
+  ('tessera', nix_tessera),
   ('tesseract', nix_tesseract),
   ('tesseract-4.1.3', nix_tesseract_4_1_3),
   ('test-drive', nix_test_drive),
@@ -57506,6 +57538,8 @@ PACKAGES: Map[str, Package] = Map([
   ('testcontainers', nix_testcontainers),
   ('testdisk', nix_testdisk),
   ('testfixtures', nix_testfixtures),
+  ('testkube', nix_testkube),
+  ('testlib', nix_testlib),
   ('testo', nix_testo),
   ('testo-diff', nix_testo_diff),
   ('testo-util', nix_testo_util),
