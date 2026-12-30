@@ -29332,6 +29332,29 @@ from sods_packages.imported.nix_ttygif import nix_ttygif
 from sods_packages.imported.nix_ttylog import nix_ttylog
 from sods_packages.imported.nix_ttyper import nix_ttyper
 from sods_packages.imported.nix_ttyplot import nix_ttyplot
+from sods_packages.imported.nix_ttypr import nix_ttypr
+from sods_packages.imported.nix_ttysvr import nix_ttysvr
+from sods_packages.imported.nix_tu import nix_tu
+from sods_packages.imported.nix_tuba import nix_tuba
+from sods_packages.imported.nix_tubekit import nix_tubekit
+from sods_packages.imported.nix_tuc import nix_tuc
+from sods_packages.imported.nix_tuckr import nix_tuckr
+from sods_packages.imported.nix_tudu import nix_tudu
+from sods_packages.imported.nix_tuhi import nix_tuhi
+from sods_packages.imported.nix_tui_journal import nix_tui_journal
+from sods_packages.imported.nix_tuicam import nix_tuicam
+from sods_packages.imported.nix_tuicr import nix_tuicr
+from sods_packages.imported.nix_tuifeed import nix_tuifeed
+from sods_packages.imported.nix_tuifimanager import nix_tuifimanager
+from sods_packages.imported.nix_tuigreet import nix_tuigreet
+from sods_packages.imported.nix_tuios import nix_tuios
+from sods_packages.imported.nix_tuir import nix_tuir
+from sods_packages.imported.nix_tuisky import nix_tuisky
+from sods_packages.imported.nix_tuistash import nix_tuistash
+from sods_packages.imported.nix_tukai import nix_tukai
+from sods_packages.imported.nix_tuleap_cli import nix_tuleap_cli
+from sods_packages.imported.nix_tulip import nix_tulip
+from sods_packages.imported.nix_tuliprox import nix_tuliprox
 from sods_packages.imported.nix_tuple import nix_tuple
 from sods_packages.imported.nix_turbohtml import nix_turbohtml
 from sods_packages.imported.nix_turso import nix_turso
@@ -59363,6 +59386,29 @@ PACKAGES: Map[str, Package] = Map([
   ('ttylog', nix_ttylog),
   ('ttyper', nix_ttyper),
   ('ttyplot', nix_ttyplot),
+  ('ttypr', nix_ttypr),
+  ('ttysvr', nix_ttysvr),
+  ('tu', nix_tu),
+  ('tuba', nix_tuba),
+  ('tubekit', nix_tubekit),
+  ('tuc', nix_tuc),
+  ('tuckr', nix_tuckr),
+  ('tudu', nix_tudu),
+  ('tuhi', nix_tuhi),
+  ('tui-journal', nix_tui_journal),
+  ('tuicam', nix_tuicam),
+  ('tuicr', nix_tuicr),
+  ('tuifeed', nix_tuifeed),
+  ('tuifimanager', nix_tuifimanager),
+  ('tuigreet', nix_tuigreet),
+  ('tuios', nix_tuios),
+  ('tuir', nix_tuir),
+  ('tuisky', nix_tuisky),
+  ('tuistash', nix_tuistash),
+  ('tukai', nix_tukai),
+  ('tuleap-cli', nix_tuleap_cli),
+  ('tulip', nix_tulip),
+  ('tuliprox', nix_tuliprox),
   ('tuple', nix_tuple),
   ('turbohtml', nix_turbohtml),
   ('turso', nix_turso),

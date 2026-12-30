@@ -4,6 +4,9 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cargo_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_rustc import nix_rustc
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_trunk = package(
   name='trunk',
@@ -16,6 +19,11 @@ nix_trunk = package(
     directory=True,
   ),
   build_system=cargo_build_system,
+  inputs=(
+    nix_rustc,
+    nix_openssl,
+    nix_cargo,
+  ),
   impure_host_toolchain=True,
   synopsis='Build, bundle & ship your Rust WASM application to the web',
   home_page='https://github.com/trunk-rs/trunk',

@@ -21,6 +21,41 @@ from sods_packages.imported.nix_glib_networking import nix_glib_networking
 from sods_packages.imported.nix_libpeas import nix_libpeas
 from sods_packages.imported.nix_gst_plugins_bad import nix_gst_plugins_bad
 from sods_packages.imported.nix_vala import nix_vala
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_graphene import nix_graphene
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_vulkan_loader import nix_vulkan_loader
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_clapper_unwrapped = package(
   name='clapper-unwrapped',
@@ -52,6 +87,41 @@ nix_clapper_unwrapped = package(
     nix_libpeas,
     nix_gst_plugins_bad,
     nix_vala,
+    nix_wayland,
+    nix_expat,
+    nix_pango,
+    nix_brotli,
+    nix_gettext,
+    nix_libdrm,
+    nix_graphene,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_lerc,
+    nix_graphite2,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_libtiff,
+    nix_cmake,
+    nix_gsettings_desktop_schemas,
+    nix_vulkan_loader,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_meson,
+    nix_cairo,
+    nix_python3,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_gdk_pixbuf,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='GNOME media player built using GTK4 toolkit and powered by GStreamer with OpenGL rendering',
