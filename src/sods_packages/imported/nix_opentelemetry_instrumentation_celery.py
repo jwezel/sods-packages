@@ -12,6 +12,43 @@ from sods_packages.imported.nix_billiard import nix_billiard
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_opentelemetry_test_utils import nix_opentelemetry_test_utils
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_exceptiongroup import nix_exceptiongroup
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_click_didyoumean import nix_click_didyoumean
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_kombu import nix_kombu
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_vine import nix_vine
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_tzlocal import nix_tzlocal
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_amqp import nix_amqp
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_deprecated import nix_deprecated
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_opentelemetry_sdk import nix_opentelemetry_sdk
+from sods_packages.imported.nix_click_plugins import nix_click_plugins
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_opentelemetry_instrumentation_celery = package(
   name='opentelemetry-instrumentation-celery',
@@ -35,6 +72,43 @@ nix_opentelemetry_instrumentation_celery = package(
     nix_python3,
     nix_opentelemetry_test_utils,
     nix_hatchling,
+    nix_packaging,
+    nix_six,
+    nix_toml,
+    nix_exceptiongroup,
+    nix_idna,
+    nix_click_didyoumean,
+    nix_asgiref,
+    nix_wrapt,
+    nix_kombu,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_vine,
+    nix_setuptools,
+    nix_python_dateutil,
+    nix_nss_cacert,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_tzlocal,
+    nix_click,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_zipp,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_amqp,
+    nix_tzdata,
+    nix_deprecated,
+    nix_requests,
+    nix_tomlkit,
+    nix_pytest,
+    nix_opentelemetry_sdk,
+    nix_click_plugins,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Celery instrumentation for OpenTelemetry',

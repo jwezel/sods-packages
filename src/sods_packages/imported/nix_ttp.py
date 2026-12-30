@@ -68,6 +68,7 @@ from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pycparser import nix_pycparser
 from sods_packages.imported.nix_textfsm import nix_textfsm
 from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
+from sods_packages.imported.nix_cerberus import nix_cerberus
 
 nix_ttp = package(
   name='ttp',
@@ -146,6 +147,7 @@ nix_ttp = package(
     nix_pycparser,
     nix_textfsm,
     nix_pydantic_core,
+    nix_cerberus,
   ),
   impure_host_toolchain=True,
   synopsis='Template Text Parser',

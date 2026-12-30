@@ -33,6 +33,63 @@ from sods_packages.imported.nix_google_cloud_kms import nix_google_cloud_kms
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_regex import nix_regex
+from sods_packages.imported.nix_portalocker import nix_portalocker
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_joserfc import nix_joserfc
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_isodate import nix_isodate
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_msal import nix_msal
+from sods_packages.imported.nix_azure_nspkg import nix_azure_nspkg
+from sods_packages.imported.nix_pendulum import nix_pendulum
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_grpcio_status import nix_grpcio_status
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_botocore import nix_botocore
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_proto_plus import nix_proto_plus
+from sods_packages.imported.nix_pyjwt import nix_pyjwt
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_msal_extensions import nix_msal_extensions
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_azure_common import nix_azure_common
+from sods_packages.imported.nix_pyhcl import nix_pyhcl
+from sods_packages.imported.nix_redis import nix_redis
+from sods_packages.imported.nix_pybind11 import nix_pybind11
+from sods_packages.imported.nix_azure_core import nix_azure_core
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_grpcio import nix_grpcio
+from sods_packages.imported.nix_s3transfer import nix_s3transfer
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_lark import nix_lark
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_grpc_google_iam_v1 import nix_grpc_google_iam_v1
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_confluent_kafka = package(
   name='confluent-kafka',
@@ -76,6 +133,63 @@ nix_confluent_kafka = package(
     nix_requests,
     nix_python3,
     nix_certifi,
+    nix_pyasn1,
+    nix_packaging,
+    nix_six,
+    nix_anyio,
+    nix_regex,
+    nix_portalocker,
+    nix_idna,
+    nix_h11,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_re2,
+    nix_typing_extensions,
+    nix_joserfc,
+    nix_cryptography,
+    nix_isodate,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_python_dateutil,
+    nix_msal,
+    nix_azure_nspkg,
+    nix_pendulum,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_grpcio_status,
+    nix_iniconfig,
+    nix_icu4c,
+    nix_googleapis_common_protos,
+    nix_botocore,
+    nix_referencing,
+    nix_installer,
+    nix_jsonschema_specifications,
+    nix_proto_plus,
+    nix_pyjwt,
+    nix_urllib3,
+    nix_msal_extensions,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_azure_common,
+    nix_pyhcl,
+    nix_redis,
+    nix_pybind11,
+    nix_azure_core,
+    nix_jmespath,
+    nix_tzdata,
+    nix_pyasn1_modules,
+    nix_grpc,
+    nix_grpcio,
+    nix_s3transfer,
+    nix_ply,
+    nix_pytest,
+    nix_lark,
+    nix_jsonpath_ng,
+    nix_rpds_py,
+    nix_grpc_google_iam_v1,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis="Confluent's Apache Kafka client for Python",

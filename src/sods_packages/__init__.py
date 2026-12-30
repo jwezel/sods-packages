@@ -28413,9 +28413,30 @@ from sods_packages.imported.nix_teyjus import nix_teyjus
 from sods_packages.imported.nix_tf import nix_tf
 from sods_packages.imported.nix_tf_summarize import nix_tf_summarize
 from sods_packages.imported.nix_tfautomv import nix_tfautomv
+from sods_packages.imported.nix_tfctl import nix_tfctl
+from sods_packages.imported.nix_tfenv import nix_tfenv
+from sods_packages.imported.nix_tfk8s import nix_tfk8s
+from sods_packages.imported.nix_tflint import nix_tflint
+from sods_packages.imported.nix_tfmigrate import nix_tfmigrate
+from sods_packages.imported.nix_tfproviderdocs import nix_tfproviderdocs
+from sods_packages.imported.nix_tfsec import nix_tfsec
+from sods_packages.imported.nix_tfsort import nix_tfsort
+from sods_packages.imported.nix_tfswitch import nix_tfswitch
+from sods_packages.imported.nix_tft_cli import nix_tft_cli
+from sods_packages.imported.nix_tftp_hpa import nix_tftp_hpa
 from sods_packages.imported.nix_tftpy import nix_tftpy
+from sods_packages.imported.nix_tftui import nix_tftui
+from sods_packages.imported.nix_tfupdate import nix_tfupdate
+from sods_packages.imported.nix_tg import nix_tg
+from sods_packages.imported.nix_tg_archive import nix_tg_archive
+from sods_packages.imported.nix_tg_timer import nix_tg_timer
 from sods_packages.imported.nix_tg_owt import nix_tg_owt
 from sods_packages.imported.nix_tg_owt_0_unstable_2026_12_09 import nix_tg_owt_0_unstable_2026_12_09
+from sods_packages.imported.nix_tgeraser import nix_tgeraser
+from sods_packages.imported.nix_tgpt import nix_tgpt
+from sods_packages.imported.nix_tgrep import nix_tgrep
+from sods_packages.imported.nix_tgswitch import nix_tgswitch
+from sods_packages.imported.nix_tgt import nix_tgt
 from sods_packages.imported.nix_th_abstraction import nix_th_abstraction
 from sods_packages.imported.nix_th_compat import nix_th_compat
 from sods_packages.imported.nix_th_env import nix_th_env
@@ -28424,6 +28445,9 @@ from sods_packages.imported.nix_th_lift import nix_th_lift
 from sods_packages.imported.nix_th_lift_instances import nix_th_lift_instances
 from sods_packages.imported.nix_th_orphans import nix_th_orphans
 from sods_packages.imported.nix_th_reify_many import nix_th_reify_many
+from sods_packages.imported.nix_thanos import nix_thanos
+from sods_packages.imported.nix_thc_hydra import nix_thc_hydra
+from sods_packages.imported.nix_thc_ipv6 import nix_thc_ipv6
 from sods_packages.imported.nix_the_foundation import nix_the_foundation
 from sods_packages.imported.nix_the_neue_black import nix_the_neue_black
 from sods_packages.imported.nix_the_platinum_searcher import nix_the_platinum_searcher
@@ -57695,9 +57719,30 @@ PACKAGES: Map[str, Package] = Map([
   ('tf', nix_tf),
   ('tf-summarize', nix_tf_summarize),
   ('tfautomv', nix_tfautomv),
+  ('tfctl', nix_tfctl),
+  ('tfenv', nix_tfenv),
+  ('tfk8s', nix_tfk8s),
+  ('tflint', nix_tflint),
+  ('tfmigrate', nix_tfmigrate),
+  ('tfproviderdocs', nix_tfproviderdocs),
+  ('tfsec', nix_tfsec),
+  ('tfsort', nix_tfsort),
+  ('tfswitch', nix_tfswitch),
+  ('tft-cli', nix_tft_cli),
+  ('tftp-hpa', nix_tftp_hpa),
   ('tftpy', nix_tftpy),
+  ('tftui', nix_tftui),
+  ('tfupdate', nix_tfupdate),
+  ('tg', nix_tg),
+  ('tg-archive', nix_tg_archive),
+  ('tg-timer', nix_tg_timer),
   ('tg_owt', nix_tg_owt),
   ('tg_owt-0-unstable-2026-12-09', nix_tg_owt_0_unstable_2026_12_09),
+  ('tgeraser', nix_tgeraser),
+  ('tgpt', nix_tgpt),
+  ('tgrep', nix_tgrep),
+  ('tgswitch', nix_tgswitch),
+  ('tgt', nix_tgt),
   ('th-abstraction', nix_th_abstraction),
   ('th-compat', nix_th_compat),
   ('th-env', nix_th_env),
@@ -57706,6 +57751,9 @@ PACKAGES: Map[str, Package] = Map([
   ('th-lift-instances', nix_th_lift_instances),
   ('th-orphans', nix_th_orphans),
   ('th-reify-many', nix_th_reify_many),
+  ('thanos', nix_thanos),
+  ('thc-hydra', nix_thc_hydra),
+  ('thc-ipv6', nix_thc_ipv6),
   ('the-foundation', nix_the_foundation),
   ('the-neue-black', nix_the_neue_black),
   ('the_platinum_searcher', nix_the_platinum_searcher),

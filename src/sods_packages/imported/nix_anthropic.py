@@ -29,6 +29,64 @@ from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_opentelemetry_sdk import nix_opentelemetry_sdk
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_opentelemetry_semantic_conventions import nix_opentelemetry_semantic_conventions
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_truststore import nix_truststore
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_httpcore2 import nix_httpcore2
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_trustme import nix_trustme
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_deprecated import nix_deprecated
+from sods_packages.imported.nix_s3transfer import nix_s3transfer
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_anthropic = package(
   name='anthropic',
@@ -68,6 +126,64 @@ nix_anthropic = package(
     nix_python3,
     nix_opentelemetry_sdk,
     nix_hatchling,
+    nix_frozenlist,
+    nix_pyasn1,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_toml,
+    nix_idna,
+    nix_h11,
+    nix_wrapt,
+    nix_charset_normalizer,
+    nix_execnet,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_python_dateutil,
+    nix_multidict,
+    nix_opentelemetry_semantic_conventions,
+    nix_nss_cacert,
+    nix_editables,
+    nix_truststore,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_brotli,
+    nix_propcache,
+    nix_pycares,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_asttokens,
+    nix_trove_classifiers,
+    nix_aiosignal,
+    nix_pathspec,
+    nix_httpx,
+    nix_zipp,
+    nix_httpcore2,
+    nix_executing,
+    nix_urllib3,
+    nix_importlib_metadata,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_aiohappyeyeballs,
+    nix_pytz,
+    nix_trustme,
+    nix_cffi,
+    nix_aiodns,
+    nix_jmespath,
+    nix_yarl,
+    nix_pyasn1_modules,
+    nix_deprecated,
+    nix_s3transfer,
+    nix_pyopenssl,
+    nix_tomlkit,
+    nix_pytest,
+    nix_certifi,
+    nix_pycparser,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis="Anthropic's safety-first language model APIs",

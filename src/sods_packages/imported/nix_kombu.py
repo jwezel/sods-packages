@@ -28,6 +28,58 @@ from sods_packages.imported.nix_boto3 import nix_boto3
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_azure_servicebus import nix_azure_servicebus
 from sods_packages.imported.nix_pymongo import nix_pymongo
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_opentelemetry_api import nix_opentelemetry_api
+from sods_packages.imported.nix_google_api_core import nix_google_api_core
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_portalocker import nix_portalocker
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_isodate import nix_isodate
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_msal import nix_msal
+from sods_packages.imported.nix_opentelemetry_semantic_conventions import nix_opentelemetry_semantic_conventions
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_grpcio_status import nix_grpcio_status
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_botocore import nix_botocore
+from sods_packages.imported.nix_google_auth import nix_google_auth
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_proto_plus import nix_proto_plus
+from sods_packages.imported.nix_pyjwt import nix_pyjwt
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_msal_extensions import nix_msal_extensions
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_azure_core import nix_azure_core
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_deprecated import nix_deprecated
+from sods_packages.imported.nix_s3transfer import nix_s3transfer
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_opentelemetry_sdk import nix_opentelemetry_sdk
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_grpc_google_iam_v1 import nix_grpc_google_iam_v1
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_kombu = package(
   name='kombu',
@@ -66,6 +118,58 @@ nix_kombu = package(
     nix_python3,
     nix_azure_servicebus,
     nix_pymongo,
+    nix_pyasn1,
+    nix_sortedcontainers,
+    nix_six,
+    nix_toml,
+    nix_opentelemetry_api,
+    nix_google_api_core,
+    nix_greenlet,
+    nix_portalocker,
+    nix_idna,
+    nix_wrapt,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_re2,
+    nix_typing_extensions,
+    nix_cryptography,
+    nix_isodate,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_msal,
+    nix_opentelemetry_semantic_conventions,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_grpcio_status,
+    nix_iniconfig,
+    nix_attrs,
+    nix_icu4c,
+    nix_googleapis_common_protos,
+    nix_botocore,
+    nix_google_auth,
+    nix_installer,
+    nix_zipp,
+    nix_proto_plus,
+    nix_pyjwt,
+    nix_importlib_metadata,
+    nix_msal_extensions,
+    nix_dnspython,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_azure_core,
+    nix_jmespath,
+    nix_pyasn1_modules,
+    nix_grpc,
+    nix_deprecated,
+    nix_s3transfer,
+    nix_requests,
+    nix_pytest,
+    nix_opentelemetry_sdk,
+    nix_certifi,
+    nix_grpc_google_iam_v1,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Messaging library for Python',

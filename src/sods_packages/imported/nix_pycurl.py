@@ -13,6 +13,27 @@ from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_websockets import nix_websockets
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_bottle import nix_bottle
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_blinker import nix_blinker
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_itsdangerous import nix_itsdangerous
 
 nix_pycurl = package(
   name='pycurl',
@@ -36,6 +57,27 @@ nix_pycurl = package(
     nix_websockets,
     nix_python3,
     nix_bottle,
+    nix_packaging,
+    nix_krb5,
+    nix_publicsuffix_list,
+    nix_pygments,
+    nix_pluggy,
+    nix_brotli,
+    nix_werkzeug,
+    nix_wheel,
+    nix_iniconfig,
+    nix_blinker,
+    nix_click,
+    nix_libssh2,
+    nix_libpsl,
+    nix_markupsafe,
+    nix_installer,
+    nix_jinja2,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_nghttp3,
+    nix_pytest,
+    nix_itsdangerous,
   ),
   impure_host_toolchain=True,
   synopsis='Python Interface To The cURL library',

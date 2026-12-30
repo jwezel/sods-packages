@@ -8,6 +8,19 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_docker_7_2_0 import nix_docker_7_2_0
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_docker import nix_docker
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_pytest_docker_tools = package(
   name='pytest-docker-tools',
@@ -26,6 +39,19 @@ nix_pytest_docker_tools = package(
     nix_docker_7_2_0,
     nix_python3,
     nix_pytest,
+    nix_packaging,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_pygments,
+    nix_pluggy,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_docker,
+    nix_installer,
+    nix_urllib3,
+    nix_requests,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Opinionated helpers for creating py.test fixtures for Docker integration and smoke testing environments',

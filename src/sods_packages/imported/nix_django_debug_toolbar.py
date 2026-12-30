@@ -12,6 +12,20 @@ from sods_packages.imported.nix_django_6_1_4 import nix_django_6_1_4
 from sods_packages.imported.nix_jinja2 import nix_jinja2
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_django import nix_django
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_webencodings import nix_webencodings
 
 nix_django_debug_toolbar = package(
   name='django-debug-toolbar',
@@ -34,6 +48,20 @@ nix_django_debug_toolbar = package(
     nix_jinja2,
     nix_python3,
     nix_hatchling,
+    nix_packaging,
+    nix_six,
+    nix_asgiref,
+    nix_typing_extensions,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_markupsafe,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_django,
+    nix_tomlkit,
+    nix_webencodings,
   ),
   impure_host_toolchain=True,
   synopsis='Configurable set of panels that display debug information about the current request/response',

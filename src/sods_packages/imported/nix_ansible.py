@@ -76,6 +76,9 @@ from sods_packages.imported.nix_rpds_py import nix_rpds_py
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pycparser import nix_pycparser
 from sods_packages.imported.nix_textfsm import nix_textfsm
+from sods_packages.imported.nix_jsonschema import nix_jsonschema
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_cerberus import nix_cerberus
 
 nix_ansible = package(
   name='ansible',
@@ -161,6 +164,9 @@ nix_ansible = package(
     nix_certifi,
     nix_pycparser,
     nix_textfsm,
+    nix_jsonschema,
+    nix_jmespath,
+    nix_cerberus,
   ),
   impure_host_toolchain=True,
   synopsis='Radically simple IT automation',

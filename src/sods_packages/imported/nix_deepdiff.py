@@ -31,6 +31,7 @@ from sods_packages.imported.nix_tzdata import nix_tzdata
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pytest import nix_pytest
 from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
+from sods_packages.imported.nix_orderly_set import nix_orderly_set
 
 nix_deepdiff = package(
   name='deepdiff',
@@ -72,6 +73,7 @@ nix_deepdiff = package(
     nix_python3,
     nix_pytest,
     nix_pydantic_core,
+    nix_orderly_set,
   ),
   impure_host_toolchain=True,
   synopsis='Deep Difference and Search of any Python object/data',

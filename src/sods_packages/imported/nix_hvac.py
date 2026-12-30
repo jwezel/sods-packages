@@ -8,6 +8,14 @@ from sods_packages.imported.nix_pyhcl import nix_pyhcl
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_poetry_core import nix_poetry_core
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_hvac = package(
   name='hvac',
@@ -25,6 +33,14 @@ nix_hvac = package(
     nix_requests,
     nix_python3,
     nix_poetry_core,
+    nix_packaging,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_installer,
+    nix_urllib3,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='HashiCorp Vault API client',

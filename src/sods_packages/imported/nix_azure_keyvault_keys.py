@@ -11,6 +11,19 @@ from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_azure_common import nix_azure_common
 from sods_packages.imported.nix_azure_core import nix_azure_core
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_azure_nspkg import nix_azure_nspkg
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_azure_keyvault_keys = package(
   name='azure-keyvault-keys',
@@ -31,6 +44,19 @@ nix_azure_keyvault_keys = package(
     nix_azure_common,
     nix_azure_core,
     nix_python3,
+    nix_packaging,
+    nix_six,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_azure_nspkg,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_installer,
+    nix_urllib3,
+    nix_cffi,
+    nix_requests,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Microsoft Azure Key Vault Keys Client Library for Python',

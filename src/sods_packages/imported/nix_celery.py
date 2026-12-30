@@ -49,6 +49,101 @@ from sods_packages.imported.nix_pymongo import nix_pymongo
 from sods_packages.imported.nix_moto import nix_moto
 from sods_packages.imported.nix_click_plugins import nix_click_plugins
 from sods_packages.imported.nix_python_memcached import nix_python_memcached
+from sods_packages.imported.nix_google_resumable_media import nix_google_resumable_media
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_sphinxcontrib_applehelp import nix_sphinxcontrib_applehelp
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_google_api_core import nix_google_api_core
+from sods_packages.imported.nix_pystemmer import nix_pystemmer
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_portalocker import nix_portalocker
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_sphinxcontrib_websupport import nix_sphinxcontrib_websupport
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_c_ares import nix_c_ares
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_re2 import nix_re2
+from sods_packages.imported.nix_google_cloud_core import nix_google_cloud_core
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_google_crc32c import nix_google_crc32c
+from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
+from sods_packages.imported.nix_isodate import nix_isodate
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_pytest_docker_tools import nix_pytest_docker_tools
+from sods_packages.imported.nix_imagesize import nix_imagesize
+from sods_packages.imported.nix_msal import nix_msal
+from sods_packages.imported.nix_elasticsearch import nix_elasticsearch
+from sods_packages.imported.nix_types_toml import nix_types_toml
+from sods_packages.imported.nix_zope_event import nix_zope_event
+from sods_packages.imported.nix_werkzeug import nix_werkzeug
+from sods_packages.imported.nix_sphinxcontrib_jsmath import nix_sphinxcontrib_jsmath
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_grpcio_status import nix_grpcio_status
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_watchfiles import nix_watchfiles
+from sods_packages.imported.nix_sphinx import nix_sphinx
+from sods_packages.imported.nix_types_pyyaml import nix_types_pyyaml
+from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_starlette import nix_starlette
+from sods_packages.imported.nix_sphinxcontrib_serializinghtml import nix_sphinxcontrib_serializinghtml
+from sods_packages.imported.nix_googleapis_common_protos import nix_googleapis_common_protos
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_docker import nix_docker
+from sods_packages.imported.nix_google_auth import nix_google_auth
+from sods_packages.imported.nix_tenacity import nix_tenacity
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_sphinxcontrib_htmlhelp import nix_sphinxcontrib_htmlhelp
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_sphinxcontrib_devhelp import nix_sphinxcontrib_devhelp
+from sods_packages.imported.nix_httpx import nix_httpx
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_proto_plus import nix_proto_plus
+from sods_packages.imported.nix_uvicorn import nix_uvicorn
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_pyjwt import nix_pyjwt
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_geomet import nix_geomet
+from sods_packages.imported.nix_msal_extensions import nix_msal_extensions
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_typing_inspection import nix_typing_inspection
+from sods_packages.imported.nix_annotated_types import nix_annotated_types
+from sods_packages.imported.nix_xmltodict import nix_xmltodict
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_amqp import nix_amqp
+from sods_packages.imported.nix_azure_core import nix_azure_core
+from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_tzdata import nix_tzdata
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_debugpy import nix_debugpy
+from sods_packages.imported.nix_responses import nix_responses
+from sods_packages.imported.nix_grpc import nix_grpc
+from sods_packages.imported.nix_deprecated import nix_deprecated
+from sods_packages.imported.nix_alabaster import nix_alabaster
+from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_sphinxcontrib_qthelp import nix_sphinxcontrib_qthelp
+from sods_packages.imported.nix_s3transfer import nix_s3transfer
+from sods_packages.imported.nix_websockets import nix_websockets
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_zope_interface import nix_zope_interface
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_pydantic_core import nix_pydantic_core
 
 nix_celery = package(
   name='celery',
@@ -108,6 +203,101 @@ nix_celery = package(
     nix_moto,
     nix_click_plugins,
     nix_python_memcached,
+    nix_google_resumable_media,
+    nix_pyasn1,
+    nix_sphinxcontrib_applehelp,
+    nix_packaging,
+    nix_six,
+    nix_toml,
+    nix_anyio,
+    nix_colorama,
+    nix_google_api_core,
+    nix_pystemmer,
+    nix_greenlet,
+    nix_portalocker,
+    nix_idna,
+    nix_asgiref,
+    nix_sphinxcontrib_websupport,
+    nix_h11,
+    nix_wrapt,
+    nix_c_ares,
+    nix_charset_normalizer,
+    nix_re2,
+    nix_google_cloud_core,
+    nix_typing_extensions,
+    nix_google_crc32c,
+    nix_snowballstemmer,
+    nix_isodate,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_pytest_docker_tools,
+    nix_imagesize,
+    nix_msal,
+    nix_elasticsearch,
+    nix_types_toml,
+    nix_zope_event,
+    nix_werkzeug,
+    nix_sphinxcontrib_jsmath,
+    nix_protobuf,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_grpcio_status,
+    nix_iniconfig,
+    nix_watchfiles,
+    nix_sphinx,
+    nix_types_pyyaml,
+    nix_sqlparse,
+    nix_icu4c,
+    nix_starlette,
+    nix_sphinxcontrib_serializinghtml,
+    nix_googleapis_common_protos,
+    nix_click,
+    nix_docker,
+    nix_google_auth,
+    nix_tenacity,
+    nix_markupsafe,
+    nix_sphinxcontrib_htmlhelp,
+    nix_installer,
+    nix_sphinxcontrib_devhelp,
+    nix_httpx,
+    nix_zipp,
+    nix_proto_plus,
+    nix_uvicorn,
+    nix_jinja2,
+    nix_pyjwt,
+    nix_importlib_metadata,
+    nix_geomet,
+    nix_msal_extensions,
+    nix_dnspython,
+    nix_typing_inspection,
+    nix_annotated_types,
+    nix_xmltodict,
+    nix_cffi,
+    nix_abseil_cpp,
+    nix_amqp,
+    nix_azure_core,
+    nix_roman_numerals,
+    nix_jmespath,
+    nix_tzdata,
+    nix_pyasn1_modules,
+    nix_debugpy,
+    nix_responses,
+    nix_grpc,
+    nix_deprecated,
+    nix_alabaster,
+    nix_docutils,
+    nix_babel,
+    nix_psutil,
+    nix_sphinxcontrib_qthelp,
+    nix_s3transfer,
+    nix_websockets,
+    nix_requests,
+    nix_pytest,
+    nix_zope_interface,
+    nix_certifi,
+    nix_pycparser,
+    nix_pydantic_core,
   ),
   impure_host_toolchain=True,
   synopsis='Distributed task queue',

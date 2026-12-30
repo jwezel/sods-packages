@@ -10,6 +10,26 @@ from sods_packages.imported.nix_httpx import nix_httpx
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_anyio import nix_anyio
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_h11 import nix_h11
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_httpcore import nix_httpcore
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_asttokens import nix_asttokens
+from sods_packages.imported.nix_executing import nix_executing
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_certifi import nix_certifi
 
 nix_http_snapshot = package(
   name='http-snapshot',
@@ -30,6 +50,26 @@ nix_http_snapshot = package(
     nix_requests,
     nix_python3,
     nix_pytest,
+    nix_packaging,
+    nix_rich,
+    nix_anyio,
+    nix_idna,
+    nix_h11,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_httpcore,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_asttokens,
+    nix_executing,
+    nix_urllib3,
+    nix_certifi,
   ),
   impure_host_toolchain=True,
   synopsis='Pytest plugin that snapshots requests made with popular Python HTTP clients',

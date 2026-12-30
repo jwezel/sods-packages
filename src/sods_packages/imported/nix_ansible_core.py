@@ -71,6 +71,20 @@ from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
 from sods_packages.imported.nix_rpds_py import nix_rpds_py
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_yangson import nix_yangson
+from sods_packages.imported.nix_ansible import nix_ansible
+from sods_packages.imported.nix_ncclient import nix_ncclient
+from sods_packages.imported.nix_junit_xml import nix_junit_xml
+from sods_packages.imported.nix_resolvelib import nix_resolvelib
+from sods_packages.imported.nix_ansible_pylibssh import nix_ansible_pylibssh
+from sods_packages.imported.nix_configparser import nix_configparser
+from sods_packages.imported.nix_orderly_set import nix_orderly_set
+from sods_packages.imported.nix_netmiko import nix_netmiko
+from sods_packages.imported.nix_ttp import nix_ttp
+from sods_packages.imported.nix_scp import nix_scp
+from sods_packages.imported.nix_ntc_templates import nix_ntc_templates
+from sods_packages.imported.nix_jxmlease import nix_jxmlease
+from sods_packages.imported.nix_textfsm import nix_textfsm
 
 nix_ansible_core = package(
   name='ansible-core',
@@ -152,6 +166,20 @@ nix_ansible_core = package(
     nix_rpds_py,
     nix_certifi,
     nix_pycparser,
+    nix_yangson,
+    nix_ansible,
+    nix_ncclient,
+    nix_junit_xml,
+    nix_resolvelib,
+    nix_ansible_pylibssh,
+    nix_configparser,
+    nix_orderly_set,
+    nix_netmiko,
+    nix_ttp,
+    nix_scp,
+    nix_ntc_templates,
+    nix_jxmlease,
+    nix_textfsm,
   ),
   impure_host_toolchain=True,
   synopsis='Radically simple IT automation',
