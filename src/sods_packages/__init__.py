@@ -28648,12 +28648,33 @@ from sods_packages.imported.nix_tinygo import nix_tinygo
 from sods_packages.imported.nix_tinylid import nix_tinylid
 from sods_packages.imported.nix_tinymembench import nix_tinymembench
 from sods_packages.imported.nix_tinymist import nix_tinymist
+from sods_packages.imported.nix_tinyobjloader import nix_tinyobjloader
+from sods_packages.imported.nix_tinyprog import nix_tinyprog
+from sods_packages.imported.nix_tinyproxy import nix_tinyproxy
+from sods_packages.imported.nix_tinyscheme import nix_tinyscheme
 from sods_packages.imported.nix_tinysparql import nix_tinysparql
+from sods_packages.imported.nix_tinyssh import nix_tinyssh
+from sods_packages.imported.nix_tinystatus import nix_tinystatus
 from sods_packages.imported.nix_tinytag import nix_tinytag
+from sods_packages.imported.nix_tinywl import nix_tinywl
+from sods_packages.imported.nix_tinywm import nix_tinywm
 from sods_packages.imported.nix_tinyxml import nix_tinyxml
 from sods_packages.imported.nix_tinyxml2 import nix_tinyxml2
 from sods_packages.imported.nix_tinyxxd import nix_tinyxxd
+from sods_packages.imported.nix_tio import nix_tio
+from sods_packages.imported.nix_tipa import nix_tipa
+from sods_packages.imported.nix_tipidee import nix_tipidee
+from sods_packages.imported.nix_tipp10 import nix_tipp10
+from sods_packages.imported.nix_tippecanoe import nix_tippecanoe
+from sods_packages.imported.nix_tiptop import nix_tiptop
+from sods_packages.imported.nix_tiramisu import nix_tiramisu
+from sods_packages.imported.nix_tirith import nix_tirith
+from sods_packages.imported.nix_tiscamera import nix_tiscamera
+from sods_packages.imported.nix_titanion import nix_titanion
 from sods_packages.imported.nix_titlecase import nix_titlecase
+from sods_packages.imported.nix_titus import nix_titus
+from sods_packages.imported.nix_tiv import nix_tiv
+from sods_packages.imported.nix_tivodecode import nix_tivodecode
 from sods_packages.imported.nix_tk import nix_tk
 from sods_packages.imported.nix_tkimg import nix_tkimg
 from sods_packages.imported.nix_tkinter import nix_tkinter
@@ -58101,12 +58122,33 @@ PACKAGES: Map[str, Package] = Map([
   ('tinylid', nix_tinylid),
   ('tinymembench', nix_tinymembench),
   ('tinymist', nix_tinymist),
+  ('tinyobjloader', nix_tinyobjloader),
+  ('tinyprog', nix_tinyprog),
+  ('tinyproxy', nix_tinyproxy),
+  ('tinyscheme', nix_tinyscheme),
   ('tinysparql', nix_tinysparql),
+  ('tinyssh', nix_tinyssh),
+  ('tinystatus', nix_tinystatus),
   ('tinytag', nix_tinytag),
+  ('tinywl', nix_tinywl),
+  ('tinywm', nix_tinywm),
   ('tinyxml', nix_tinyxml),
   ('tinyxml2', nix_tinyxml2),
   ('tinyxxd', nix_tinyxxd),
+  ('tio', nix_tio),
+  ('tipa', nix_tipa),
+  ('tipidee', nix_tipidee),
+  ('tipp10', nix_tipp10),
+  ('tippecanoe', nix_tippecanoe),
+  ('tiptop', nix_tiptop),
+  ('tiramisu', nix_tiramisu),
+  ('tirith', nix_tirith),
+  ('tiscamera', nix_tiscamera),
+  ('titanion', nix_titanion),
   ('titlecase', nix_titlecase),
+  ('titus', nix_titus),
+  ('tiv', nix_tiv),
+  ('tivodecode', nix_tivodecode),
   ('tk', nix_tk),
   ('tkimg', nix_tkimg),
   ('tkinter', nix_tkinter),
