@@ -8,6 +8,27 @@ from sods.pkgs import bash
 from sods_packages.imported.nix_bdftopcf import nix_bdftopcf
 from sods_packages.imported.nix_bdf2psf import nix_bdf2psf
 from sods_packages.imported.nix_imagemagick import nix_imagemagick
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_fftw_double import nix_fftw_double
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_lcms2 import nix_lcms2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 
 nix_unifont = package(
   name='unifont',
@@ -26,6 +47,27 @@ nix_unifont = package(
     nix_bdftopcf,
     nix_bdf2psf,
     nix_imagemagick,
+    nix_krb5,
+    nix_libice,
+    nix_curl,
+    nix_libsm,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_freetype,
+    nix_libx11,
+    nix_libxt,
+    nix_libssh2,
+    nix_libpsl,
+    nix_libwebp,
+    nix_fftw_double,
+    nix_nghttp2,
+    nix_ngtcp2,
+    nix_lcms2,
+    nix_openssl,
+    nix_xorgproto,
+    nix_nghttp3,
+    nix_libpng_apng,
+    nix_libjpeg_turbo,
   ),
   impure_host_toolchain=True,
   synopsis='Unicode font for Base Multilingual Plane',

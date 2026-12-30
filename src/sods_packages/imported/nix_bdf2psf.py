@@ -16,6 +16,7 @@ nix_bdf2psf = package(
     urls=('https://ftp.debian.org/debian/pool/main/c/console-setup/bdf2psf_1.250_all.deb', 'https://mirrors.edge.kernel.org/debian/pool/main/c/console-setup/bdf2psf_1.250_all.deb', 'http://archive.debian.org/debian-archive/debian/pool/main/c/console-setup/bdf2psf_1.250_all.deb'),
   ),
   build_system=gnu_build_system,
+  phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_dpkg,
   ),

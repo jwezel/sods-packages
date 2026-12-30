@@ -1,0 +1,55 @@
+{
+  "attr": "uniscribe",
+  "error": "uniscribe: missing source metadata",
+  "metadata": {
+    "attr": "uniscribe",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/lpkr3xbqd80hky062z0irfaxjz24hzk7-uniscribe-1.7.0.drv": {
+        "attr": "uniscribe",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Explains Unicode characters/code points: Displays their name, category, and shows compositions",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/lpkr3xbqd80hky062z0irfaxjz24hzk7-uniscribe-1.7.0.drv",
+        "homepage": "https://github.com/janlelis/uniscribe",
+        "license": "MIT",
+        "name": "uniscribe-1.7.0",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "package",
+        "platforms": [],
+        "pname": "uniscribe",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "1.7.0"
+      }
+    },
+    "description": "Explains Unicode characters/code points: Displays their name, category, and shows compositions",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/lpkr3xbqd80hky062z0irfaxjz24hzk7-uniscribe-1.7.0.drv",
+    "homepage": "https://github.com/janlelis/uniscribe",
+    "license": "MIT",
+    "name": "uniscribe-1.7.0",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "package",
+    "platforms": [],
+    "pname": "uniscribe",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "1.7.0"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "needs-triage"
+}

@@ -52368,6 +52368,9 @@
     "variable": "nix_common_licenses"
   },
   "common-proxies": {
+    "aliases": [
+      "unifiedpush-common-proxies"
+    ],
     "attr": "common-proxies",
     "module": "nix_common_proxies",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -183150,23 +183153,131 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unidecode"
   },
+  "unidings": {
+    "attr": "unidings",
+    "module": "nix_unidings",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unidings"
+  },
+  "uniex": {
+    "attr": "uniex",
+    "module": "nix_uniex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uniex"
+  },
   "unifdef": {
-    "attr": "dependency:/nix/store/n26hbpvii8sjbgnk1y8v4fglmg4j1137-unifdef-2.12.drv",
+    "attr": "unifdef",
     "module": "nix_unifdef",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unifdef"
   },
+  "uniffi-bindgen": {
+    "attr": "uniffi-bindgen",
+    "module": "nix_uniffi_bindgen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uniffi_bindgen"
+  },
+  "unifi-controller": {
+    "attr": "unifi",
+    "module": "nix_unifi_controller",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unifi_controller"
+  },
+  "unifi-endpoint": {
+    "attr": "unifi-endpoint",
+    "module": "nix_unifi_endpoint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unifi_endpoint"
+  },
+  "unifi-protect-backup": {
+    "attr": "unifi-protect-backup",
+    "module": "nix_unifi_protect_backup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unifi_protect_backup"
+  },
   "unified-memory-framework": {
-    "attr": "dependency:/nix/store/bsx4q36p68mhr39x91hvhq3i7fx1dawz-unified-memory-framework-1.3.1.drv",
+    "attr": "unified-memory-framework",
     "module": "nix_unified_memory_framework",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unified_memory_framework"
   },
+  "unifly": {
+    "attr": "unifly",
+    "module": "nix_unifly",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unifly"
+  },
   "unifont": {
-    "attr": "dependency:/nix/store/n3w6cqqcz6cxkz6j40aldwxa08cb2zwy-unifont-18.0.02.drv",
+    "attr": "unifont",
     "module": "nix_unifont",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unifont"
+  },
+  "unifont-csur": {
+    "attr": "unifont-csur",
+    "module": "nix_unifont_csur",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unifont_csur"
+  },
+  "unifont_upper": {
+    "attr": "unifont_upper",
+    "module": "nix_unifont_upper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unifont_upper"
+  },
+  "unify": {
+    "attr": "unify",
+    "module": "nix_unify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unify"
+  },
+  "unigine-heaven": {
+    "attr": "unigine-heaven",
+    "module": "nix_unigine_heaven",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unigine_heaven"
+  },
+  "unigine-sanctuary": {
+    "attr": "unigine-sanctuary",
+    "module": "nix_unigine_sanctuary",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unigine_sanctuary"
+  },
+  "unigine-superposition": {
+    "attr": "unigine-superposition",
+    "module": "nix_unigine_superposition",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unigine_superposition"
+  },
+  "unigine-tropics": {
+    "attr": "unigine-tropics",
+    "module": "nix_unigine_tropics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unigine_tropics"
+  },
+  "unigine-valley": {
+    "attr": "unigine-valley",
+    "module": "nix_unigine_valley",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unigine_valley"
+  },
+  "unihan-database": {
+    "attr": "unihan-database",
+    "module": "nix_unihan_database",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unihan_database"
+  },
+  "unimap": {
+    "attr": "unimap",
+    "module": "nix_unimap",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unimap"
+  },
+  "unimatrix": {
+    "attr": "unimatrix",
+    "module": "nix_unimatrix",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unimatrix"
   },
   "union": {
     "attr": "dependency:/nix/store/nzpprj3j1ya8miwxd53r2j9g0zrxwf9w-union-6.8.4.drv",
@@ -183179,6 +183290,18 @@
     "module": "nix_unionFind",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unionFind"
+  },
+  "unionfs-fuse": {
+    "attr": "unionfs-fuse",
+    "module": "nix_unionfs_fuse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unionfs_fuse"
+  },
+  "unipicker": {
+    "attr": "unipicker",
+    "module": "nix_unipicker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unipicker"
   },
   "uniplate": {
     "attr": "dependency:/nix/store/cabl35j6b8x7yvqnczy766krwvzc59is-uniplate-1.6.13.drv",

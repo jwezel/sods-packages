@@ -29839,11 +29839,31 @@ from sods_packages.imported.nix_unicon_lang import nix_unicon_lang
 from sods_packages.imported.nix_unicorn import nix_unicorn
 from sods_packages.imported.nix_unidata_blocks import nix_unidata_blocks
 from sods_packages.imported.nix_unidecode import nix_unidecode
+from sods_packages.imported.nix_unidings import nix_unidings
+from sods_packages.imported.nix_uniex import nix_uniex
 from sods_packages.imported.nix_unifdef import nix_unifdef
+from sods_packages.imported.nix_uniffi_bindgen import nix_uniffi_bindgen
+from sods_packages.imported.nix_unifi_controller import nix_unifi_controller
+from sods_packages.imported.nix_unifi_endpoint import nix_unifi_endpoint
+from sods_packages.imported.nix_unifi_protect_backup import nix_unifi_protect_backup
 from sods_packages.imported.nix_unified_memory_framework import nix_unified_memory_framework
+from sods_packages.imported.nix_unifly import nix_unifly
 from sods_packages.imported.nix_unifont import nix_unifont
+from sods_packages.imported.nix_unifont_csur import nix_unifont_csur
+from sods_packages.imported.nix_unifont_upper import nix_unifont_upper
+from sods_packages.imported.nix_unify import nix_unify
+from sods_packages.imported.nix_unigine_heaven import nix_unigine_heaven
+from sods_packages.imported.nix_unigine_sanctuary import nix_unigine_sanctuary
+from sods_packages.imported.nix_unigine_superposition import nix_unigine_superposition
+from sods_packages.imported.nix_unigine_tropics import nix_unigine_tropics
+from sods_packages.imported.nix_unigine_valley import nix_unigine_valley
+from sods_packages.imported.nix_unihan_database import nix_unihan_database
+from sods_packages.imported.nix_unimap import nix_unimap
+from sods_packages.imported.nix_unimatrix import nix_unimatrix
 from sods_packages.imported.nix_union import nix_union
 from sods_packages.imported.nix_unionFind import nix_unionFind
+from sods_packages.imported.nix_unionfs_fuse import nix_unionfs_fuse
+from sods_packages.imported.nix_unipicker import nix_unipicker
 from sods_packages.imported.nix_uniplate import nix_uniplate
 from sods_packages.imported.nix_unittest_cpp import nix_unittest_cpp
 from sods_packages.imported.nix_unittest_xml_reporting import nix_unittest_xml_reporting
@@ -60276,11 +60296,31 @@ PACKAGES: Map[str, Package] = Map([
   ('unicorn', nix_unicorn),
   ('unidata-blocks', nix_unidata_blocks),
   ('unidecode', nix_unidecode),
+  ('unidings', nix_unidings),
+  ('uniex', nix_uniex),
   ('unifdef', nix_unifdef),
+  ('uniffi-bindgen', nix_uniffi_bindgen),
+  ('unifi-controller', nix_unifi_controller),
+  ('unifi-endpoint', nix_unifi_endpoint),
+  ('unifi-protect-backup', nix_unifi_protect_backup),
   ('unified-memory-framework', nix_unified_memory_framework),
+  ('unifly', nix_unifly),
   ('unifont', nix_unifont),
+  ('unifont-csur', nix_unifont_csur),
+  ('unifont_upper', nix_unifont_upper),
+  ('unify', nix_unify),
+  ('unigine-heaven', nix_unigine_heaven),
+  ('unigine-sanctuary', nix_unigine_sanctuary),
+  ('unigine-superposition', nix_unigine_superposition),
+  ('unigine-tropics', nix_unigine_tropics),
+  ('unigine-valley', nix_unigine_valley),
+  ('unihan-database', nix_unihan_database),
+  ('unimap', nix_unimap),
+  ('unimatrix', nix_unimatrix),
   ('union', nix_union),
   ('unionFind', nix_unionFind),
+  ('unionfs-fuse', nix_unionfs_fuse),
+  ('unipicker', nix_unipicker),
   ('uniplate', nix_uniplate),
   ('unittest-cpp', nix_unittest_cpp),
   ('unittest-xml-reporting', nix_unittest_xml_reporting),
