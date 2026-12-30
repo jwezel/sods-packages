@@ -15,6 +15,20 @@ from sods_packages.imported.nix_django_6_1_4 import nix_django_6_1_4
 from sods_packages.imported.nix_lz4_4_4_5 import nix_lz4_4_4_5
 from sods_packages.imported.nix_redis import nix_redis
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_hiredis import nix_hiredis
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_execnet import nix_execnet
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_django import nix_django
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_lz4 import nix_lz4
 
 nix_django_redis = package(
   name='django-redis',
@@ -40,6 +54,20 @@ nix_django_redis = package(
     nix_lz4_4_4_5,
     nix_redis,
     nix_python3,
+    nix_packaging,
+    nix_hiredis,
+    nix_asgiref,
+    nix_execnet,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_sqlparse,
+    nix_installer,
+    nix_django,
+    nix_pytest,
+    nix_lz4,
   ),
   impure_host_toolchain=True,
   synopsis='Full featured redis cache backend for Django',

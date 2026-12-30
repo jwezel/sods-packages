@@ -11,6 +11,17 @@ from sods_packages.imported.nix_pytz import nix_pytz
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_djangorestframework import nix_djangorestframework
 from sods_packages.imported.nix_poetry_core import nix_poetry_core
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_asgiref import nix_asgiref
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_sqlparse import nix_sqlparse
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_django import nix_django
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_django_timezone_field = package(
   name='django-timezone-field',
@@ -32,6 +43,17 @@ nix_django_timezone_field = package(
     nix_python3,
     nix_djangorestframework,
     nix_poetry_core,
+    nix_packaging,
+    nix_asgiref,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_sqlparse,
+    nix_installer,
+    nix_django,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Django app providing database, form and serializer fields for pytz timezone objects',

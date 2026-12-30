@@ -12,6 +12,24 @@ from sods_packages.imported.nix_tornado import nix_tornado
 from sods_packages.imported.nix_gevent import nix_gevent
 from sods_packages.imported.nix_twisted import nix_twisted
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_zope_event import nix_zope_event
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_incremental import nix_incremental
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_automat import nix_automat
+from sods_packages.imported.nix_hyperlink import nix_hyperlink
+from sods_packages.imported.nix_constantly import nix_constantly
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_zope_interface import nix_zope_interface
 
 nix_pika = package(
   name='pika',
@@ -34,6 +52,24 @@ nix_pika = package(
     nix_gevent,
     nix_twisted,
     nix_python3,
+    nix_toml,
+    nix_greenlet,
+    nix_idna,
+    nix_pygments,
+    nix_pluggy,
+    nix_zope_event,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
+    nix_zipp,
+    nix_incremental,
+    nix_importlib_metadata,
+    nix_automat,
+    nix_hyperlink,
+    nix_constantly,
+    nix_pytest,
+    nix_zope_interface,
   ),
   impure_host_toolchain=True,
   synopsis='Pure-Python implementation of the AMQP 0-9-1 protocol',

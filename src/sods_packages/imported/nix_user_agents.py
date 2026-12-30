@@ -7,6 +7,10 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_setuptools import nix_setuptools
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_ua_parser import nix_ua_parser
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_ua_parser_builtins import nix_ua_parser_builtins
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_user_agents = package(
   name='user-agents',
@@ -24,6 +28,10 @@ nix_user_agents = package(
     nix_setuptools,
     nix_python3,
     nix_ua_parser,
+    nix_packaging,
+    nix_wheel,
+    nix_ua_parser_builtins,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Python library to identify devices by parsing user agent strings',

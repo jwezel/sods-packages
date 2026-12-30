@@ -9482,6 +9482,7 @@ from sods_packages.imported.nix_curaengine import nix_curaengine
 from sods_packages.imported.nix_curie import nix_curie
 from sods_packages.imported.nix_curl import nix_curl
 from sods_packages.imported.nix_curl_1_3_8 import nix_curl_1_3_8
+from sods_packages.imported.nix_curl_8_10_0 import nix_curl_8_10_0
 from sods_packages.imported.nix_curl_cffi import nix_curl_cffi
 from sods_packages.imported.nix_curl_impersonate import nix_curl_impersonate
 from sods_packages.imported.nix_curlconverter import nix_curlconverter
@@ -31040,16 +31041,34 @@ from sods_packages.imported.nix_webdump import nix_webdump
 from sods_packages.imported.nix_webeep_sync import nix_webeep_sync
 from sods_packages.imported.nix_webencodings import nix_webencodings
 from sods_packages.imported.nix_webex import nix_webex
+from sods_packages.imported.nix_webfont_bundler import nix_webfont_bundler
+from sods_packages.imported.nix_webfs import nix_webfs
+from sods_packages.imported.nix_webhook import nix_webhook
 from sods_packages.imported.nix_webkitgtk import nix_webkitgtk
+from sods_packages.imported.nix_weblate import nix_weblate
+from sods_packages.imported.nix_webmesh import nix_webmesh
 from sods_packages.imported.nix_webob import nix_webob
+from sods_packages.imported.nix_webp_pixbuf_loader import nix_webp_pixbuf_loader
+from sods_packages.imported.nix_webpack_cli import nix_webpack_cli
 from sods_packages.imported.nix_webrtc_audio_processing import nix_webrtc_audio_processing
 from sods_packages.imported.nix_webrtc_audio_processing_0_3_1 import nix_webrtc_audio_processing_0_3_1
 from sods_packages.imported.nix_webrtcvad import nix_webrtcvad
+from sods_packages.imported.nix_websecprobe import nix_websecprobe
+from sods_packages.imported.nix_websocat import nix_websocat
 from sods_packages.imported.nix_websocket import nix_websocket
 from sods_packages.imported.nix_websocket_client import nix_websocket_client
+from sods_packages.imported.nix_websocketd import nix_websocketd
 from sods_packages.imported.nix_websockets import nix_websockets
 from sods_packages.imported.nix_websockets_0_13_0_0 import nix_websockets_0_13_0_0
+from sods_packages.imported.nix_websploit import nix_websploit
+from sods_packages.imported.nix_webssh import nix_webssh
+from sods_packages.imported.nix_webstorm import nix_webstorm
+from sods_packages.imported.nix_websurfx import nix_websurfx
 from sods_packages.imported.nix_webtest import nix_webtest
+from sods_packages.imported.nix_webtorrent_desktop import nix_webtorrent_desktop
+from sods_packages.imported.nix_webtunnel import nix_webtunnel
+from sods_packages.imported.nix_webull_desktop import nix_webull_desktop
+from sods_packages.imported.nix_webview import nix_webview
 from sods_packages.imported.nix_weigh import nix_weigh
 from sods_packages.imported.nix_werkzeug import nix_werkzeug
 from sods_packages.imported.nix_wf_config import nix_wf_config
@@ -40892,6 +40911,7 @@ PACKAGES: Map[str, Package] = Map([
   ('curie', nix_curie),
   ('curl', nix_curl),
   ('curl-1.3.8', nix_curl_1_3_8),
+  ('curl-8.10.0', nix_curl_8_10_0),
   ('curl-cffi', nix_curl_cffi),
   ('curl-impersonate', nix_curl_impersonate),
   ('curlconverter', nix_curlconverter),
@@ -62450,16 +62470,34 @@ PACKAGES: Map[str, Package] = Map([
   ('webeep-sync', nix_webeep_sync),
   ('webencodings', nix_webencodings),
   ('webex', nix_webex),
+  ('webfont-bundler', nix_webfont_bundler),
+  ('webfs', nix_webfs),
+  ('webhook', nix_webhook),
   ('webkitgtk', nix_webkitgtk),
+  ('weblate', nix_weblate),
+  ('webmesh', nix_webmesh),
   ('webob', nix_webob),
+  ('webp-pixbuf-loader', nix_webp_pixbuf_loader),
+  ('webpack-cli', nix_webpack_cli),
   ('webrtc-audio-processing', nix_webrtc_audio_processing),
   ('webrtc-audio-processing-0.3.1', nix_webrtc_audio_processing_0_3_1),
   ('webrtcvad', nix_webrtcvad),
+  ('websecprobe', nix_websecprobe),
+  ('websocat', nix_websocat),
   ('websocket++', nix_websocket),
   ('websocket-client', nix_websocket_client),
+  ('websocketd', nix_websocketd),
   ('websockets', nix_websockets),
   ('websockets-0.13.0.0', nix_websockets_0_13_0_0),
+  ('websploit', nix_websploit),
+  ('webssh', nix_webssh),
+  ('webstorm', nix_webstorm),
+  ('websurfx', nix_websurfx),
   ('webtest', nix_webtest),
+  ('webtorrent-desktop', nix_webtorrent_desktop),
+  ('webtunnel', nix_webtunnel),
+  ('webull-desktop', nix_webull_desktop),
+  ('webview', nix_webview),
   ('weigh', nix_weigh),
   ('werkzeug', nix_werkzeug),
   ('wf-config', nix_wf_config),

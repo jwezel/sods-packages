@@ -57528,6 +57528,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_curl_1_3_8"
   },
+  "curl-8.10.0": {
+    "attr": "dependency:/nix/store/pk1i08gcxf3v9x4r3mjj3wj730vmvzwc-curl-8.10.0.drv",
+    "module": "nix_curl_8_10_0",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_curl_8_10_0"
+  },
   "curl-cffi": {
     "attr": "dependency:/nix/store/yzz64wnq2cfmd874jplwb59imdsyj8g8-python3.14-curl-cffi-0.16.3.drv",
     "module": "nix_curl_cffi",
@@ -190541,11 +190547,48 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webex"
   },
+  "webfont-bundler": {
+    "aliases": [
+      "webfontkitgenerator"
+    ],
+    "attr": "webfont-bundler",
+    "module": "nix_webfont_bundler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webfont_bundler"
+  },
+  "webfs": {
+    "attr": "webfs",
+    "module": "nix_webfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webfs"
+  },
+  "webhook": {
+    "attr": "webhook",
+    "module": "nix_webhook",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webhook"
+  },
   "webkitgtk": {
+    "aliases": [
+      "webkitgtk_4_1",
+      "webkitgtk_6_0"
+    ],
     "attr": "dependency:/nix/store/q3yqmi2vfkm6lrsgzjhicnnp5bzpi5i4-webkitgtk-2.54.3+abi=6.0.drv",
     "module": "nix_webkitgtk",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webkitgtk"
+  },
+  "weblate": {
+    "attr": "weblate",
+    "module": "nix_weblate",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weblate"
+  },
+  "webmesh": {
+    "attr": "webmesh",
+    "module": "nix_webmesh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webmesh"
   },
   "webob": {
     "attr": "dependency:/nix/store/ig4wr0wxfn68zkz4szfgy89lz6n0f83l-python3.14-webob-1.8.10.drv",
@@ -190553,8 +190596,24 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webob"
   },
+  "webp-pixbuf-loader": {
+    "attr": "webp-pixbuf-loader",
+    "module": "nix_webp_pixbuf_loader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webp_pixbuf_loader"
+  },
+  "webpack-cli": {
+    "attr": "webpack-cli",
+    "module": "nix_webpack_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webpack_cli"
+  },
   "webrtc-audio-processing": {
-    "attr": "dependency:/nix/store/nhvasiq34bjhyyk5ydr6811qd32radv3-webrtc-audio-processing-2.1.drv",
+    "aliases": [
+      "webrtc-audio-processing_0_3",
+      "webrtc-audio-processing_1"
+    ],
+    "attr": "webrtc-audio-processing",
     "module": "nix_webrtc_audio_processing",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webrtc_audio_processing"
@@ -190571,7 +190630,22 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webrtcvad"
   },
+  "websecprobe": {
+    "attr": "websecprobe",
+    "module": "nix_websecprobe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_websecprobe"
+  },
+  "websocat": {
+    "attr": "websocat",
+    "module": "nix_websocat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_websocat"
+  },
   "websocket++": {
+    "aliases": [
+      "websocketpp"
+    ],
     "attr": "dependency:/nix/store/0wlcqglnx2r55nk47gki4jllyfy217b3-websocket++-0.8.2.drv",
     "module": "nix_websocket",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -190582,6 +190656,12 @@
     "module": "nix_websocket_client",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_websocket_client"
+  },
+  "websocketd": {
+    "attr": "websocketd",
+    "module": "nix_websocketd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_websocketd"
   },
   "websockets": {
     "attr": "dependency:/nix/store/vys1nsjy2zbhr77zrgaipdhlsnd8ncgh-python3.14-websockets-17.0.1.drv",
@@ -190595,11 +190675,59 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_websockets_0_13_0_0"
   },
+  "websploit": {
+    "attr": "websploit",
+    "module": "nix_websploit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_websploit"
+  },
+  "webssh": {
+    "attr": "webssh",
+    "module": "nix_webssh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webssh"
+  },
+  "webstorm": {
+    "attr": "webstorm",
+    "module": "nix_webstorm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webstorm"
+  },
+  "websurfx": {
+    "attr": "websurfx",
+    "module": "nix_websurfx",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_websurfx"
+  },
   "webtest": {
     "attr": "dependency:/nix/store/3szfgi9l5kkdbidj18ikzhhvcxixp0jb-python3.14-webtest-3.0.7.drv",
     "module": "nix_webtest",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_webtest"
+  },
+  "webtorrent-desktop": {
+    "attr": "webtorrent_desktop",
+    "module": "nix_webtorrent_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webtorrent_desktop"
+  },
+  "webtunnel": {
+    "attr": "webtunnel",
+    "module": "nix_webtunnel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webtunnel"
+  },
+  "webull-desktop": {
+    "attr": "webull-desktop",
+    "module": "nix_webull_desktop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webull_desktop"
+  },
+  "webview": {
+    "attr": "webview",
+    "module": "nix_webview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_webview"
   },
   "weigh": {
     "attr": "dependency:/nix/store/057kk7h1gkfs8v20vqmr68pq0vw2m8az-weigh-0.0.18.drv",
