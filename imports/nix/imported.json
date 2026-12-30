@@ -170972,6 +170972,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_system_preferences"
   },
+  "system-sendmail": {
+    "attr": "system-sendmail",
+    "module": "nix_system_sendmail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_system_sendmail"
+  },
   "system-syzygy": {
     "attr": "system-syzygy",
     "module": "nix_system_syzygy",

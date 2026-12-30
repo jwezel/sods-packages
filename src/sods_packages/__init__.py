@@ -27858,6 +27858,7 @@ from sods_packages.imported.nix_system_fileio import nix_system_fileio
 from sods_packages.imported.nix_system_filepath import nix_system_filepath
 from sods_packages.imported.nix_system_manager import nix_system_manager
 from sods_packages.imported.nix_system_preferences import nix_system_preferences
+from sods_packages.imported.nix_system_sendmail import nix_system_sendmail
 from sods_packages.imported.nix_system_syzygy import nix_system_syzygy
 from sods_packages.imported.nix_system76_firmware import nix_system76_firmware
 from sods_packages.imported.nix_system76_keyboard_configurator import nix_system76_keyboard_configurator
@@ -56820,6 +56821,7 @@ PACKAGES: Map[str, Package] = Map([
   ('system-filepath', nix_system_filepath),
   ('system-manager', nix_system_manager),
   ('system-preferences', nix_system_preferences),
+  ('system-sendmail', nix_system_sendmail),
   ('system-syzygy', nix_system_syzygy),
   ('system76-firmware', nix_system76_firmware),
   ('system76-keyboard-configurator', nix_system76_keyboard_configurator),
