@@ -27382,6 +27382,7 @@ from sods_packages.imported.nix_steam_play_none import nix_steam_play_none
 from sods_packages.imported.nix_steam_rom_manager import nix_steam_rom_manager
 from sods_packages.imported.nix_steam_tui import nix_steam_tui
 from sods_packages.imported.nix_steam_unwrapped import nix_steam_unwrapped
+from sods_packages.imported.nix_steam_with_millennium import nix_steam_with_millennium
 from sods_packages.imported.nix_steamback import nix_steamback
 from sods_packages.imported.nix_steamcmd import nix_steamcmd
 from sods_packages.imported.nix_steamguard_cli import nix_steamguard_cli
@@ -56487,6 +56488,7 @@ PACKAGES: Map[str, Package] = Map([
   ('steam-rom-manager', nix_steam_rom_manager),
   ('steam-tui', nix_steam_tui),
   ('steam-unwrapped', nix_steam_unwrapped),
+  ('steam-with-millennium', nix_steam_with_millennium),
   ('steamback', nix_steamback),
   ('steamcmd', nix_steamcmd),
   ('steamguard-cli', nix_steamguard_cli),

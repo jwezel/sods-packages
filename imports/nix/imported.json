@@ -168063,6 +168063,15 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_steam_unwrapped"
   },
+  "steam-with-millennium": {
+    "aliases": [
+      "steamWithMillennium"
+    ],
+    "attr": "steam-with-millennium",
+    "module": "nix_steam_with_millennium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_steam_with_millennium"
+  },
   "steamback": {
     "attr": "steamback",
     "module": "nix_steamback",
