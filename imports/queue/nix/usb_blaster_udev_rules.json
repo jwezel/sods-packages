@@ -1,6 +1,9 @@
 {
+  "attempts": 1,
   "attr": "usb-blaster-udev-rules",
   "error": "usb-blaster-udev-rules: missing source metadata",
+  "last_triage_at": "2026-12-30T14:14:47Z",
+  "last_triage_error": "usb-blaster-udev-rules is a source-less Nixpkgs recipe whose only source is the in-tree local file ./usb-blaster.rules (udevRules); no fetchable upstream URL/hash exists",
   "metadata": {
     "attr": "usb-blaster-udev-rules",
     "availableOnHost": true,
@@ -101,5 +104,5 @@
     "version": ""
   },
   "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-  "status": "needs-triage"
+  "status": "source-unavailable"
 }
