@@ -29976,8 +29976,10 @@ from sods_packages.imported.nix_urbackup_client import nix_urbackup_client
 from sods_packages.imported.nix_urban_cli import nix_urban_cli
 from sods_packages.imported.nix_urbanterror import nix_urbanterror
 from sods_packages.imported.nix_urbit import nix_urbit
+from sods_packages.imported.nix_urdf_viz import nix_urdf_viz
 from sods_packages.imported.nix_urdfdom import nix_urdfdom
 from sods_packages.imported.nix_urdfdom_headers import nix_urdfdom_headers
+from sods_packages.imported.nix_urh import nix_urh
 from sods_packages.imported.nix_uri import nix_uri
 from sods_packages.imported.nix_uri_bytestring import nix_uri_bytestring
 from sods_packages.imported.nix_uri_bytestring_aeson import nix_uri_bytestring_aeson
@@ -29988,11 +29990,29 @@ from sods_packages.imported.nix_uring import nix_uring
 from sods_packages.imported.nix_uriparser import nix_uriparser
 from sods_packages.imported.nix_uritemplate import nix_uritemplate
 from sods_packages.imported.nix_uritools import nix_uritools
+from sods_packages.imported.nix_urjtag import nix_urjtag
 from sods_packages.imported.nix_url import nix_url
+from sods_packages.imported.nix_url_parser import nix_url_parser
+from sods_packages.imported.nix_urlencode import nix_urlencode
+from sods_packages.imported.nix_urlfinder import nix_urlfinder
+from sods_packages.imported.nix_urlhunter import nix_urlhunter
 from sods_packages.imported.nix_urllib3 import nix_urllib3
 from sods_packages.imported.nix_urllib3_future import nix_urllib3_future
+from sods_packages.imported.nix_urlscan import nix_urlscan
+from sods_packages.imported.nix_urlwatch import nix_urlwatch
+from sods_packages.imported.nix_urn import nix_urn
+from sods_packages.imported.nix_urn_timer import nix_urn_timer
+from sods_packages.imported.nix_uro import nix_uro
+from sods_packages.imported.nix_uroboros import nix_uroboros
+from sods_packages.imported.nix_ursadb import nix_ursadb
+from sods_packages.imported.nix_urserver import nix_urserver
+from sods_packages.imported.nix_urweb import nix_urweb
 from sods_packages.imported.nix_urwid import nix_urwid
 from sods_packages.imported.nix_urwid_readline import nix_urwid_readline
+from sods_packages.imported.nix_urx import nix_urx
+from sods_packages.imported.nix_usacloud import nix_usacloud
+from sods_packages.imported.nix_usage import nix_usage
+from sods_packages.imported.nix_usb_modeswitch import nix_usb_modeswitch
 from sods_packages.imported.nix_usb_monitor import nix_usb_monitor
 from sods_packages.imported.nix_usbmuxd import nix_usbmuxd
 from sods_packages.imported.nix_usbredir import nix_usbredir
@@ -60513,8 +60533,10 @@ PACKAGES: Map[str, Package] = Map([
   ('urban-cli', nix_urban_cli),
   ('urbanterror', nix_urbanterror),
   ('urbit', nix_urbit),
+  ('urdf-viz', nix_urdf_viz),
   ('urdfdom', nix_urdfdom),
   ('urdfdom-headers', nix_urdfdom_headers),
+  ('urh', nix_urh),
   ('uri', nix_uri),
   ('uri-bytestring', nix_uri_bytestring),
   ('uri-bytestring-aeson', nix_uri_bytestring_aeson),
@@ -60525,11 +60547,29 @@ PACKAGES: Map[str, Package] = Map([
   ('uriparser', nix_uriparser),
   ('uritemplate', nix_uritemplate),
   ('uritools', nix_uritools),
+  ('urjtag', nix_urjtag),
   ('url', nix_url),
+  ('url-parser', nix_url_parser),
+  ('urlencode', nix_urlencode),
+  ('urlfinder', nix_urlfinder),
+  ('urlhunter', nix_urlhunter),
   ('urllib3', nix_urllib3),
   ('urllib3-future', nix_urllib3_future),
+  ('urlscan', nix_urlscan),
+  ('urlwatch', nix_urlwatch),
+  ('urn', nix_urn),
+  ('urn-timer', nix_urn_timer),
+  ('uro', nix_uro),
+  ('uroboros', nix_uroboros),
+  ('ursadb', nix_ursadb),
+  ('urserver', nix_urserver),
+  ('urweb', nix_urweb),
   ('urwid', nix_urwid),
   ('urwid-readline', nix_urwid_readline),
+  ('urx', nix_urx),
+  ('usacloud', nix_usacloud),
+  ('usage', nix_usage),
+  ('usb-modeswitch', nix_usb_modeswitch),
   ('usb-monitor', nix_usb_monitor),
   ('usbmuxd', nix_usbmuxd),
   ('usbredir', nix_usbredir),

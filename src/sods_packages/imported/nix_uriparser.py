@@ -5,6 +5,7 @@ from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gtest import nix_gtest
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_uriparser = package(
   name='uriparser',
@@ -19,6 +20,7 @@ nix_uriparser = package(
   build_system=cmake_build_system,
   inputs=(
     nix_gtest,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Strictly RFC 3986 compliant URI parsing library',
