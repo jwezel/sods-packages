@@ -29646,12 +29646,32 @@ from sods_packages.imported.nix_uefitool import nix_uefitool
 from sods_packages.imported.nix_uemacs import nix_uemacs
 from sods_packages.imported.nix_ueransim import nix_ueransim
 from sods_packages.imported.nix_uesave import nix_uesave
+from sods_packages.imported.nix_ueviewer import nix_ueviewer
+from sods_packages.imported.nix_ufetch import nix_ufetch
+from sods_packages.imported.nix_ufiformat import nix_ufiformat
+from sods_packages.imported.nix_ufmt import nix_ufmt
 from sods_packages.imported.nix_ufo2ft import nix_ufo2ft
+from sods_packages.imported.nix_ufoai import nix_ufoai
 from sods_packages.imported.nix_ufolib2 import nix_ufolib2
+from sods_packages.imported.nix_ufolint import nix_ufolint
 from sods_packages.imported.nix_ufomerge import nix_ufomerge
 from sods_packages.imported.nix_ufonormalizer import nix_ufonormalizer
 from sods_packages.imported.nix_ufoprocessor import nix_ufoprocessor
+from sods_packages.imported.nix_uftp import nix_uftp
+from sods_packages.imported.nix_uftpd import nix_uftpd
+from sods_packages.imported.nix_uftrace import nix_uftrace
+from sods_packages.imported.nix_ugdb import nix_ugdb
+from sods_packages.imported.nix_uget import nix_uget
+from sods_packages.imported.nix_uget_integrator import nix_uget_integrator
+from sods_packages.imported.nix_ugit import nix_ugit
+from sods_packages.imported.nix_uglify_js import nix_uglify_js
 from sods_packages.imported.nix_uglymemo import nix_uglymemo
+from sods_packages.imported.nix_ugm import nix_ugm
+from sods_packages.imported.nix_ugreen_leds_cli import nix_ugreen_leds_cli
+from sods_packages.imported.nix_ugrep import nix_ugrep
+from sods_packages.imported.nix_ugrep_indexer import nix_ugrep_indexer
+from sods_packages.imported.nix_ugs import nix_ugs
+from sods_packages.imported.nix_ugtrain import nix_ugtrain
 from sods_packages.imported.nix_uharfbuzz import nix_uharfbuzz
 from sods_packages.imported.nix_uhd import nix_uhd
 from sods_packages.imported.nix_uhdm import nix_uhdm
@@ -59928,12 +59948,32 @@ PACKAGES: Map[str, Package] = Map([
   ('uemacs', nix_uemacs),
   ('ueransim', nix_ueransim),
   ('uesave', nix_uesave),
+  ('ueviewer', nix_ueviewer),
+  ('ufetch', nix_ufetch),
+  ('ufiformat', nix_ufiformat),
+  ('ufmt', nix_ufmt),
   ('ufo2ft', nix_ufo2ft),
+  ('ufoai', nix_ufoai),
   ('ufolib2', nix_ufolib2),
+  ('ufolint', nix_ufolint),
   ('ufomerge', nix_ufomerge),
   ('ufonormalizer', nix_ufonormalizer),
   ('ufoprocessor', nix_ufoprocessor),
+  ('uftp', nix_uftp),
+  ('uftpd', nix_uftpd),
+  ('uftrace', nix_uftrace),
+  ('ugdb', nix_ugdb),
+  ('uget', nix_uget),
+  ('uget-integrator', nix_uget_integrator),
+  ('ugit', nix_ugit),
+  ('uglify-js', nix_uglify_js),
   ('uglymemo', nix_uglymemo),
+  ('ugm', nix_ugm),
+  ('ugreen-leds-cli', nix_ugreen_leds_cli),
+  ('ugrep', nix_ugrep),
+  ('ugrep-indexer', nix_ugrep_indexer),
+  ('ugs', nix_ugs),
+  ('ugtrain', nix_ugtrain),
   ('uharfbuzz', nix_uharfbuzz),
   ('uhd', nix_uhd),
   ('uhdm', nix_uhdm),

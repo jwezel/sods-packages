@@ -8,6 +8,7 @@ from sods.pkgs import zlib
 from sods_packages.imported.nix_capnproto import nix_capnproto
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_uhdm = package(
   name='uhdm',
@@ -25,6 +26,7 @@ nix_uhdm = package(
     nix_capnproto,
     nix_gtest,
     nix_openssl,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Universal Hardware Data Model',
