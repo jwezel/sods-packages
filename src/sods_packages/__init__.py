@@ -66,6 +66,7 @@ from sods_packages.imported.nix_AWSSDK_S3_3_7_304 import nix_AWSSDK_S3_3_7_304
 from sods_packages.imported.nix_AWSSDK_SecretsManager import nix_AWSSDK_SecretsManager
 from sods_packages.imported.nix_AWSSDK_SecretsManager_Caching import nix_AWSSDK_SecretsManager_Caching
 from sods_packages.imported.nix_Ace4896_DBus_Services_Secrets import nix_Ace4896_DBus_Services_Secrets
+from sods_packages.imported.nix_AcoustID_NET import nix_AcoustID_NET
 from sods_packages.imported.nix_AdvancedStringBuilder import nix_AdvancedStringBuilder
 from sods_packages.imported.nix_Alba_CsConsoleFormat import nix_Alba_CsConsoleFormat
 from sods_packages.imported.nix_Albatross import nix_Albatross
@@ -1047,36 +1048,50 @@ from sods_packages.imported.nix_Getopt_Tabular import nix_Getopt_Tabular
 from sods_packages.imported.nix_GioSharp import nix_GioSharp
 from sods_packages.imported.nix_GioSharp_3_24_24_34 import nix_GioSharp_3_24_24_34
 from sods_packages.imported.nix_GirCore_Adw_1 import nix_GirCore_Adw_1
+from sods_packages.imported.nix_GirCore_Adw_1_0_5_0 import nix_GirCore_Adw_1_0_5_0
 from sods_packages.imported.nix_GirCore_Adw_1_0_7_0 import nix_GirCore_Adw_1_0_7_0
 from sods_packages.imported.nix_GirCore_Cairo_1_0 import nix_GirCore_Cairo_1_0
+from sods_packages.imported.nix_GirCore_Cairo_1_0_0_5_0 import nix_GirCore_Cairo_1_0_0_5_0
 from sods_packages.imported.nix_GirCore_Cairo_1_0_0_7_0 import nix_GirCore_Cairo_1_0_0_7_0
 from sods_packages.imported.nix_GirCore_FreeType2_2_0 import nix_GirCore_FreeType2_2_0
+from sods_packages.imported.nix_GirCore_FreeType2_2_0_0_5_0 import nix_GirCore_FreeType2_2_0_0_5_0
 from sods_packages.imported.nix_GirCore_FreeType2_2_0_0_7_0 import nix_GirCore_FreeType2_2_0_0_7_0
 from sods_packages.imported.nix_GirCore_GLib_2_0 import nix_GirCore_GLib_2_0
+from sods_packages.imported.nix_GirCore_GLib_2_0_0_5_0 import nix_GirCore_GLib_2_0_0_5_0
 from sods_packages.imported.nix_GirCore_GLib_2_0_0_7_0 import nix_GirCore_GLib_2_0_0_7_0
 from sods_packages.imported.nix_GirCore_GObject_2_0 import nix_GirCore_GObject_2_0
+from sods_packages.imported.nix_GirCore_GObject_2_0_0_5_0 import nix_GirCore_GObject_2_0_0_5_0
 from sods_packages.imported.nix_GirCore_GObject_2_0_0_7_0 import nix_GirCore_GObject_2_0_0_7_0
 from sods_packages.imported.nix_GirCore_GObject_2_0_Integration import nix_GirCore_GObject_2_0_Integration
 from sods_packages.imported.nix_GirCore_Gdk_4_0 import nix_GirCore_Gdk_4_0
+from sods_packages.imported.nix_GirCore_Gdk_4_0_0_5_0 import nix_GirCore_Gdk_4_0_0_5_0
 from sods_packages.imported.nix_GirCore_Gdk_4_0_0_7_0 import nix_GirCore_Gdk_4_0_0_7_0
 from sods_packages.imported.nix_GirCore_GdkPixbuf_2_0 import nix_GirCore_GdkPixbuf_2_0
+from sods_packages.imported.nix_GirCore_GdkPixbuf_2_0_0_5_0 import nix_GirCore_GdkPixbuf_2_0_0_5_0
 from sods_packages.imported.nix_GirCore_GdkPixbuf_2_0_0_7_0 import nix_GirCore_GdkPixbuf_2_0_0_7_0
 from sods_packages.imported.nix_GirCore_Gio_2_0 import nix_GirCore_Gio_2_0
+from sods_packages.imported.nix_GirCore_Gio_2_0_0_5_0 import nix_GirCore_Gio_2_0_0_5_0
 from sods_packages.imported.nix_GirCore_Gio_2_0_0_7_0 import nix_GirCore_Gio_2_0_0_7_0
 from sods_packages.imported.nix_GirCore_Graphene_1_0 import nix_GirCore_Graphene_1_0
+from sods_packages.imported.nix_GirCore_Graphene_1_0_0_5_0 import nix_GirCore_Graphene_1_0_0_5_0
 from sods_packages.imported.nix_GirCore_Graphene_1_0_0_7_0 import nix_GirCore_Graphene_1_0_0_7_0
 from sods_packages.imported.nix_GirCore_Gsk_4_0 import nix_GirCore_Gsk_4_0
+from sods_packages.imported.nix_GirCore_Gsk_4_0_0_5_0 import nix_GirCore_Gsk_4_0_0_5_0
 from sods_packages.imported.nix_GirCore_Gsk_4_0_0_7_0 import nix_GirCore_Gsk_4_0_0_7_0
 from sods_packages.imported.nix_GirCore_Gst_1_0 import nix_GirCore_Gst_1_0
 from sods_packages.imported.nix_GirCore_GstApp_1_0 import nix_GirCore_GstApp_1_0
 from sods_packages.imported.nix_GirCore_GstBase_1_0 import nix_GirCore_GstBase_1_0
 from sods_packages.imported.nix_GirCore_Gtk_4_0 import nix_GirCore_Gtk_4_0
+from sods_packages.imported.nix_GirCore_Gtk_4_0_0_5_0 import nix_GirCore_Gtk_4_0_0_5_0
 from sods_packages.imported.nix_GirCore_Gtk_4_0_0_7_0 import nix_GirCore_Gtk_4_0_0_7_0
 from sods_packages.imported.nix_GirCore_HarfBuzz_0_0 import nix_GirCore_HarfBuzz_0_0
+from sods_packages.imported.nix_GirCore_HarfBuzz_0_0_0_5_0 import nix_GirCore_HarfBuzz_0_0_0_5_0
 from sods_packages.imported.nix_GirCore_HarfBuzz_0_0_0_7_0 import nix_GirCore_HarfBuzz_0_0_0_7_0
 from sods_packages.imported.nix_GirCore_Pango_1_0 import nix_GirCore_Pango_1_0
+from sods_packages.imported.nix_GirCore_Pango_1_0_0_5_0 import nix_GirCore_Pango_1_0_0_5_0
 from sods_packages.imported.nix_GirCore_Pango_1_0_0_7_0 import nix_GirCore_Pango_1_0_0_7_0
 from sods_packages.imported.nix_GirCore_PangoCairo_1_0 import nix_GirCore_PangoCairo_1_0
+from sods_packages.imported.nix_GirCore_PangoCairo_1_0_0_5_0 import nix_GirCore_PangoCairo_1_0_0_5_0
 from sods_packages.imported.nix_GirCore_PangoCairo_1_0_0_7_0 import nix_GirCore_PangoCairo_1_0_0_7_0
 from sods_packages.imported.nix_Git_Repository import nix_Git_Repository
 from sods_packages.imported.nix_Git_Version_Compare import nix_Git_Version_Compare
@@ -1258,6 +1273,7 @@ from sods_packages.imported.nix_Html2Markdown import nix_Html2Markdown
 from sods_packages.imported.nix_HtmlAgilityPack import nix_HtmlAgilityPack
 from sods_packages.imported.nix_HtmlAgilityPack_1_11_42 import nix_HtmlAgilityPack_1_11_42
 from sods_packages.imported.nix_HtmlAgilityPack_1_11_58 import nix_HtmlAgilityPack_1_11_58
+from sods_packages.imported.nix_HtmlAgilityPack_1_11_61 import nix_HtmlAgilityPack_1_11_61
 from sods_packages.imported.nix_HtmlAgilityPack_1_11_72 import nix_HtmlAgilityPack_1_11_72
 from sods_packages.imported.nix_HtmlAgilityPack_1_12_4 import nix_HtmlAgilityPack_1_12_4
 from sods_packages.imported.nix_HtmlAgilityPack_1_13_0 import nix_HtmlAgilityPack_1_13_0
@@ -1650,8 +1666,12 @@ from sods_packages.imported.nix_MessagePackAnalyzer_2_5_124 import nix_MessagePa
 from sods_packages.imported.nix_MessagePackAnalyzer_2_5_192 import nix_MessagePackAnalyzer_2_5_192
 from sods_packages.imported.nix_MessagePackAnalyzer_3_1_12 import nix_MessagePackAnalyzer_3_1_12
 from sods_packages.imported.nix_MetaBrainz_Common import nix_MetaBrainz_Common
+from sods_packages.imported.nix_MetaBrainz_Common_3_0_0 import nix_MetaBrainz_Common_3_0_0
 from sods_packages.imported.nix_MetaBrainz_Common_Json import nix_MetaBrainz_Common_Json
+from sods_packages.imported.nix_MetaBrainz_Common_Json_6_0_2 import nix_MetaBrainz_Common_Json_6_0_2
 from sods_packages.imported.nix_MetaBrainz_MusicBrainz import nix_MetaBrainz_MusicBrainz
+from sods_packages.imported.nix_MetaBrainz_MusicBrainz_6_1_0 import nix_MetaBrainz_MusicBrainz_6_1_0
+from sods_packages.imported.nix_MetaBrainz_MusicBrainz_CoverArt import nix_MetaBrainz_MusicBrainz_CoverArt
 from sods_packages.imported.nix_Meziantou_Framework_Win32_CredentialManager import nix_Meziantou_Framework_Win32_CredentialManager
 from sods_packages.imported.nix_MicroBuild_Core import nix_MicroBuild_Core
 from sods_packages.imported.nix_MicroBuild_Core_Sentinel import nix_MicroBuild_Core_Sentinel
@@ -2548,6 +2568,7 @@ from sods_packages.imported.nix_Microsoft_NETCore_Targets import nix_Microsoft_N
 from sods_packages.imported.nix_Microsoft_NETCore_Targets_1_0_1 import nix_Microsoft_NETCore_Targets_1_0_1
 from sods_packages.imported.nix_Microsoft_NETCore_Targets_1_1_3 import nix_Microsoft_NETCore_Targets_1_1_3
 from sods_packages.imported.nix_Microsoft_NETCore_Targets_2_0_0 import nix_Microsoft_NETCore_Targets_2_0_0
+from sods_packages.imported.nix_Microsoft_NETCore_Targets_5_0_0 import nix_Microsoft_NETCore_Targets_5_0_0
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies import nix_Microsoft_NETFramework_ReferenceAssemblies
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_1_0_0 import nix_Microsoft_NETFramework_ReferenceAssemblies_1_0_0
 from sods_packages.imported.nix_Microsoft_NETFramework_ReferenceAssemblies_net35 import nix_Microsoft_NETFramework_ReferenceAssemblies_net35
@@ -3461,6 +3482,7 @@ from sods_packages.imported.nix_SQLitePCLRaw_core_2_1_4 import nix_SQLitePCLRaw_
 from sods_packages.imported.nix_SQLitePCLRaw_core_2_1_6 import nix_SQLitePCLRaw_core_2_1_6
 from sods_packages.imported.nix_SQLitePCLRaw_core_3_0_5 import nix_SQLitePCLRaw_core_3_0_5
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlcipher import nix_SQLitePCLRaw_lib_e_sqlcipher
+from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlcipher_2_1_6 import nix_SQLitePCLRaw_lib_e_sqlcipher_2_1_6
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3 import nix_SQLitePCLRaw_lib_e_sqlite3
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3_2_1_13 import nix_SQLitePCLRaw_lib_e_sqlite3_2_1_13
 from sods_packages.imported.nix_SQLitePCLRaw_lib_e_sqlite3_2_1_2 import nix_SQLitePCLRaw_lib_e_sqlite3_2_1_2
@@ -3616,6 +3638,7 @@ from sods_packages.imported.nix_SixLabors_ImageSharp_1_0_3 import nix_SixLabors_
 from sods_packages.imported.nix_SixLabors_ImageSharp_1_0_4 import nix_SixLabors_ImageSharp_1_0_4
 from sods_packages.imported.nix_SixLabors_ImageSharp_3_1_11 import nix_SixLabors_ImageSharp_3_1_11
 from sods_packages.imported.nix_SixLabors_ImageSharp_3_1_12 import nix_SixLabors_ImageSharp_3_1_12
+from sods_packages.imported.nix_SixLabors_ImageSharp_3_1_4 import nix_SixLabors_ImageSharp_3_1_4
 from sods_packages.imported.nix_SixLabors_ImageSharp_3_1_5 import nix_SixLabors_ImageSharp_3_1_5
 from sods_packages.imported.nix_SixLabors_ImageSharp_3_1_7 import nix_SixLabors_ImageSharp_3_1_7
 from sods_packages.imported.nix_SixLabors_ImageSharp_Drawing import nix_SixLabors_ImageSharp_Drawing
@@ -4569,6 +4592,7 @@ from sods_packages.imported.nix_Time_Piece import nix_Time_Piece
 from sods_packages.imported.nix_TimeDate import nix_TimeDate
 from sods_packages.imported.nix_TinyBCSharp import nix_TinyBCSharp
 from sods_packages.imported.nix_Tmds_DBus import nix_Tmds_DBus
+from sods_packages.imported.nix_Tmds_DBus_0_15_0 import nix_Tmds_DBus_0_15_0
 from sods_packages.imported.nix_Tmds_DBus_0_22_0 import nix_Tmds_DBus_0_22_0
 from sods_packages.imported.nix_Tmds_DBus_Generator import nix_Tmds_DBus_Generator
 from sods_packages.imported.nix_Tmds_DBus_Protocol import nix_Tmds_DBus_Protocol
@@ -9933,6 +9957,7 @@ from sods_packages.imported.nix_dotnet_runtime_wrapped import nix_dotnet_runtime
 from sods_packages.imported.nix_dotnet_sdk import nix_dotnet_sdk
 from sods_packages.imported.nix_dotnet_sdk_10_0_404 import nix_dotnet_sdk_10_0_404
 from sods_packages.imported.nix_dotnet_sdk_11_0_100 import nix_dotnet_sdk_11_0_100
+from sods_packages.imported.nix_dotnet_sdk_8_0_134 import nix_dotnet_sdk_8_0_134
 from sods_packages.imported.nix_dotnet_sdk_9_0_124 import nix_dotnet_sdk_9_0_124
 from sods_packages.imported.nix_dotnet_sdk_wrapped import nix_dotnet_sdk_wrapped
 from sods_packages.imported.nix_dotnet_sdk_wrapped_10_0_115 import nix_dotnet_sdk_wrapped_10_0_115
@@ -27851,13 +27876,34 @@ from sods_packages.imported.nix_tabular import nix_tabular
 from sods_packages.imported.nix_tabularis import nix_tabularis
 from sods_packages.imported.nix_tabulate import nix_tabulate
 from sods_packages.imported.nix_tabview import nix_tabview
+from sods_packages.imported.nix_tacacsplus import nix_tacacsplus
+from sods_packages.imported.nix_tacent import nix_tacent
+from sods_packages.imported.nix_tacentview import nix_tacentview
+from sods_packages.imported.nix_tachyon import nix_tachyon
+from sods_packages.imported.nix_tack import nix_tack
+from sods_packages.imported.nix_taco import nix_taco
 from sods_packages.imported.nix_tag_expressions import nix_tag_expressions
+from sods_packages.imported.nix_tagainijisho import nix_tagainijisho
+from sods_packages.imported.nix_tageditor import nix_tageditor
 from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_tagger import nix_tagger
 from sods_packages.imported.nix_taglib import nix_taglib
 from sods_packages.imported.nix_taglib_0_3_10 import nix_taglib_0_3_10
 from sods_packages.imported.nix_taglib_2_2_1 import nix_taglib_2_2_1
 from sods_packages.imported.nix_taglib_extras import nix_taglib_extras
+from sods_packages.imported.nix_taglib_sharp import nix_taglib_sharp
+from sods_packages.imported.nix_tagparser import nix_tagparser
+from sods_packages.imported.nix_tagref import nix_tagref
 from sods_packages.imported.nix_tagsoup import nix_tagsoup
+from sods_packages.imported.nix_tagtime import nix_tagtime
+from sods_packages.imported.nix_tagutil import nix_tagutil
+from sods_packages.imported.nix_tahoe_lafs import nix_tahoe_lafs
+from sods_packages.imported.nix_tai_ahom import nix_tai_ahom
+from sods_packages.imported.nix_tail_tray import nix_tail_tray
+from sods_packages.imported.nix_tailcat import nix_tailcat
+from sods_packages.imported.nix_tailer import nix_tailer
+from sods_packages.imported.nix_tailor_gui import nix_tailor_gui
+from sods_packages.imported.nix_tailscale import nix_tailscale
 from sods_packages.imported.nix_tailscale_exporter import nix_tailscale_exporter
 from sods_packages.imported.nix_tailwindcss_3 import nix_tailwindcss_3
 from sods_packages.imported.nix_tailwindcss_4 import nix_tailwindcss_4
@@ -28765,6 +28811,7 @@ from sods_packages.imported.nix_yyjson import nix_yyjson
 from sods_packages.imported.nix_z3 import nix_z3
 from sods_packages.imported.nix_z3_4_14_0 import nix_z3_4_14_0
 from sods_packages.imported.nix_z440_atl_core import nix_z440_atl_core
+from sods_packages.imported.nix_z440_atl_core_5_25_0 import nix_z440_atl_core_5_25_0
 from sods_packages.imported.nix_z80e import nix_z80e
 from sods_packages.imported.nix_zarchive import nix_zarchive
 from sods_packages.imported.nix_zarr import nix_zarr
@@ -28895,6 +28942,7 @@ PACKAGES: Map[str, Package] = Map([
   ('AWSSDK.SecretsManager', nix_AWSSDK_SecretsManager),
   ('AWSSDK.SecretsManager.Caching', nix_AWSSDK_SecretsManager_Caching),
   ('Ace4896.DBus.Services.Secrets', nix_Ace4896_DBus_Services_Secrets),
+  ('AcoustID.NET', nix_AcoustID_NET),
   ('AdvancedStringBuilder', nix_AdvancedStringBuilder),
   ('Alba.CsConsoleFormat', nix_Alba_CsConsoleFormat),
   ('Albatross', nix_Albatross),
@@ -29876,36 +29924,50 @@ PACKAGES: Map[str, Package] = Map([
   ('GioSharp', nix_GioSharp),
   ('GioSharp-3.24.24.34', nix_GioSharp_3_24_24_34),
   ('GirCore.Adw-1', nix_GirCore_Adw_1),
+  ('GirCore.Adw-1-0.5.0', nix_GirCore_Adw_1_0_5_0),
   ('GirCore.Adw-1-0.7.0', nix_GirCore_Adw_1_0_7_0),
   ('GirCore.Cairo-1.0', nix_GirCore_Cairo_1_0),
+  ('GirCore.Cairo-1.0-0.5.0', nix_GirCore_Cairo_1_0_0_5_0),
   ('GirCore.Cairo-1.0-0.7.0', nix_GirCore_Cairo_1_0_0_7_0),
   ('GirCore.FreeType2-2.0', nix_GirCore_FreeType2_2_0),
+  ('GirCore.FreeType2-2.0-0.5.0', nix_GirCore_FreeType2_2_0_0_5_0),
   ('GirCore.FreeType2-2.0-0.7.0', nix_GirCore_FreeType2_2_0_0_7_0),
   ('GirCore.GLib-2.0', nix_GirCore_GLib_2_0),
+  ('GirCore.GLib-2.0-0.5.0', nix_GirCore_GLib_2_0_0_5_0),
   ('GirCore.GLib-2.0-0.7.0', nix_GirCore_GLib_2_0_0_7_0),
   ('GirCore.GObject-2.0', nix_GirCore_GObject_2_0),
+  ('GirCore.GObject-2.0-0.5.0', nix_GirCore_GObject_2_0_0_5_0),
   ('GirCore.GObject-2.0-0.7.0', nix_GirCore_GObject_2_0_0_7_0),
   ('GirCore.GObject-2.0.Integration', nix_GirCore_GObject_2_0_Integration),
   ('GirCore.Gdk-4.0', nix_GirCore_Gdk_4_0),
+  ('GirCore.Gdk-4.0-0.5.0', nix_GirCore_Gdk_4_0_0_5_0),
   ('GirCore.Gdk-4.0-0.7.0', nix_GirCore_Gdk_4_0_0_7_0),
   ('GirCore.GdkPixbuf-2.0', nix_GirCore_GdkPixbuf_2_0),
+  ('GirCore.GdkPixbuf-2.0-0.5.0', nix_GirCore_GdkPixbuf_2_0_0_5_0),
   ('GirCore.GdkPixbuf-2.0-0.7.0', nix_GirCore_GdkPixbuf_2_0_0_7_0),
   ('GirCore.Gio-2.0', nix_GirCore_Gio_2_0),
+  ('GirCore.Gio-2.0-0.5.0', nix_GirCore_Gio_2_0_0_5_0),
   ('GirCore.Gio-2.0-0.7.0', nix_GirCore_Gio_2_0_0_7_0),
   ('GirCore.Graphene-1.0', nix_GirCore_Graphene_1_0),
+  ('GirCore.Graphene-1.0-0.5.0', nix_GirCore_Graphene_1_0_0_5_0),
   ('GirCore.Graphene-1.0-0.7.0', nix_GirCore_Graphene_1_0_0_7_0),
   ('GirCore.Gsk-4.0', nix_GirCore_Gsk_4_0),
+  ('GirCore.Gsk-4.0-0.5.0', nix_GirCore_Gsk_4_0_0_5_0),
   ('GirCore.Gsk-4.0-0.7.0', nix_GirCore_Gsk_4_0_0_7_0),
   ('GirCore.Gst-1.0', nix_GirCore_Gst_1_0),
   ('GirCore.GstApp-1.0', nix_GirCore_GstApp_1_0),
   ('GirCore.GstBase-1.0', nix_GirCore_GstBase_1_0),
   ('GirCore.Gtk-4.0', nix_GirCore_Gtk_4_0),
+  ('GirCore.Gtk-4.0-0.5.0', nix_GirCore_Gtk_4_0_0_5_0),
   ('GirCore.Gtk-4.0-0.7.0', nix_GirCore_Gtk_4_0_0_7_0),
   ('GirCore.HarfBuzz-0.0', nix_GirCore_HarfBuzz_0_0),
+  ('GirCore.HarfBuzz-0.0-0.5.0', nix_GirCore_HarfBuzz_0_0_0_5_0),
   ('GirCore.HarfBuzz-0.0-0.7.0', nix_GirCore_HarfBuzz_0_0_0_7_0),
   ('GirCore.Pango-1.0', nix_GirCore_Pango_1_0),
+  ('GirCore.Pango-1.0-0.5.0', nix_GirCore_Pango_1_0_0_5_0),
   ('GirCore.Pango-1.0-0.7.0', nix_GirCore_Pango_1_0_0_7_0),
   ('GirCore.PangoCairo-1.0', nix_GirCore_PangoCairo_1_0),
+  ('GirCore.PangoCairo-1.0-0.5.0', nix_GirCore_PangoCairo_1_0_0_5_0),
   ('GirCore.PangoCairo-1.0-0.7.0', nix_GirCore_PangoCairo_1_0_0_7_0),
   ('Git-Repository', nix_Git_Repository),
   ('Git-Version-Compare', nix_Git_Version_Compare),
@@ -30087,6 +30149,7 @@ PACKAGES: Map[str, Package] = Map([
   ('HtmlAgilityPack', nix_HtmlAgilityPack),
   ('HtmlAgilityPack-1.11.42', nix_HtmlAgilityPack_1_11_42),
   ('HtmlAgilityPack-1.11.58', nix_HtmlAgilityPack_1_11_58),
+  ('HtmlAgilityPack-1.11.61', nix_HtmlAgilityPack_1_11_61),
   ('HtmlAgilityPack-1.11.72', nix_HtmlAgilityPack_1_11_72),
   ('HtmlAgilityPack-1.12.4', nix_HtmlAgilityPack_1_12_4),
   ('HtmlAgilityPack-1.13.0', nix_HtmlAgilityPack_1_13_0),
@@ -30479,8 +30542,12 @@ PACKAGES: Map[str, Package] = Map([
   ('MessagePackAnalyzer-2.5.192', nix_MessagePackAnalyzer_2_5_192),
   ('MessagePackAnalyzer-3.1.12', nix_MessagePackAnalyzer_3_1_12),
   ('MetaBrainz.Common', nix_MetaBrainz_Common),
+  ('MetaBrainz.Common-3.0.0', nix_MetaBrainz_Common_3_0_0),
   ('MetaBrainz.Common.Json', nix_MetaBrainz_Common_Json),
+  ('MetaBrainz.Common.Json-6.0.2', nix_MetaBrainz_Common_Json_6_0_2),
   ('MetaBrainz.MusicBrainz', nix_MetaBrainz_MusicBrainz),
+  ('MetaBrainz.MusicBrainz-6.1.0', nix_MetaBrainz_MusicBrainz_6_1_0),
+  ('MetaBrainz.MusicBrainz.CoverArt', nix_MetaBrainz_MusicBrainz_CoverArt),
   ('Meziantou.Framework.Win32.CredentialManager', nix_Meziantou_Framework_Win32_CredentialManager),
   ('MicroBuild.Core', nix_MicroBuild_Core),
   ('MicroBuild.Core.Sentinel', nix_MicroBuild_Core_Sentinel),
@@ -31377,6 +31444,7 @@ PACKAGES: Map[str, Package] = Map([
   ('Microsoft.NETCore.Targets-1.0.1', nix_Microsoft_NETCore_Targets_1_0_1),
   ('Microsoft.NETCore.Targets-1.1.3', nix_Microsoft_NETCore_Targets_1_1_3),
   ('Microsoft.NETCore.Targets-2.0.0', nix_Microsoft_NETCore_Targets_2_0_0),
+  ('Microsoft.NETCore.Targets-5.0.0', nix_Microsoft_NETCore_Targets_5_0_0),
   ('Microsoft.NETFramework.ReferenceAssemblies', nix_Microsoft_NETFramework_ReferenceAssemblies),
   ('Microsoft.NETFramework.ReferenceAssemblies-1.0.0', nix_Microsoft_NETFramework_ReferenceAssemblies_1_0_0),
   ('Microsoft.NETFramework.ReferenceAssemblies.net35', nix_Microsoft_NETFramework_ReferenceAssemblies_net35),
@@ -32290,6 +32358,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SQLitePCLRaw.core-2.1.6', nix_SQLitePCLRaw_core_2_1_6),
   ('SQLitePCLRaw.core-3.0.5', nix_SQLitePCLRaw_core_3_0_5),
   ('SQLitePCLRaw.lib.e_sqlcipher', nix_SQLitePCLRaw_lib_e_sqlcipher),
+  ('SQLitePCLRaw.lib.e_sqlcipher-2.1.6', nix_SQLitePCLRaw_lib_e_sqlcipher_2_1_6),
   ('SQLitePCLRaw.lib.e_sqlite3', nix_SQLitePCLRaw_lib_e_sqlite3),
   ('SQLitePCLRaw.lib.e_sqlite3-2.1.13', nix_SQLitePCLRaw_lib_e_sqlite3_2_1_13),
   ('SQLitePCLRaw.lib.e_sqlite3-2.1.2', nix_SQLitePCLRaw_lib_e_sqlite3_2_1_2),
@@ -32445,6 +32514,7 @@ PACKAGES: Map[str, Package] = Map([
   ('SixLabors.ImageSharp-1.0.4', nix_SixLabors_ImageSharp_1_0_4),
   ('SixLabors.ImageSharp-3.1.11', nix_SixLabors_ImageSharp_3_1_11),
   ('SixLabors.ImageSharp-3.1.12', nix_SixLabors_ImageSharp_3_1_12),
+  ('SixLabors.ImageSharp-3.1.4', nix_SixLabors_ImageSharp_3_1_4),
   ('SixLabors.ImageSharp-3.1.5', nix_SixLabors_ImageSharp_3_1_5),
   ('SixLabors.ImageSharp-3.1.7', nix_SixLabors_ImageSharp_3_1_7),
   ('SixLabors.ImageSharp.Drawing', nix_SixLabors_ImageSharp_Drawing),
@@ -33398,6 +33468,7 @@ PACKAGES: Map[str, Package] = Map([
   ('TimeDate', nix_TimeDate),
   ('TinyBCSharp', nix_TinyBCSharp),
   ('Tmds.DBus', nix_Tmds_DBus),
+  ('Tmds.DBus-0.15.0', nix_Tmds_DBus_0_15_0),
   ('Tmds.DBus-0.22.0', nix_Tmds_DBus_0_22_0),
   ('Tmds.DBus.Generator', nix_Tmds_DBus_Generator),
   ('Tmds.DBus.Protocol', nix_Tmds_DBus_Protocol),
@@ -38762,6 +38833,7 @@ PACKAGES: Map[str, Package] = Map([
   ('dotnet-sdk', nix_dotnet_sdk),
   ('dotnet-sdk-10.0.404', nix_dotnet_sdk_10_0_404),
   ('dotnet-sdk-11.0.100', nix_dotnet_sdk_11_0_100),
+  ('dotnet-sdk-8.0.134', nix_dotnet_sdk_8_0_134),
   ('dotnet-sdk-9.0.124', nix_dotnet_sdk_9_0_124),
   ('dotnet-sdk-wrapped', nix_dotnet_sdk_wrapped),
   ('dotnet-sdk-wrapped-10.0.115', nix_dotnet_sdk_wrapped_10_0_115),
@@ -56680,13 +56752,34 @@ PACKAGES: Map[str, Package] = Map([
   ('tabularis', nix_tabularis),
   ('tabulate', nix_tabulate),
   ('tabview', nix_tabview),
+  ('tacacsplus', nix_tacacsplus),
+  ('tacent', nix_tacent),
+  ('tacentview', nix_tacentview),
+  ('tachyon', nix_tachyon),
+  ('tack', nix_tack),
+  ('taco', nix_taco),
   ('tag-expressions', nix_tag_expressions),
+  ('tagainijisho', nix_tagainijisho),
+  ('tageditor', nix_tageditor),
   ('tagged', nix_tagged),
+  ('tagger', nix_tagger),
   ('taglib', nix_taglib),
   ('taglib-0.3.10', nix_taglib_0_3_10),
   ('taglib-2.2.1', nix_taglib_2_2_1),
   ('taglib-extras', nix_taglib_extras),
+  ('taglib-sharp', nix_taglib_sharp),
+  ('tagparser', nix_tagparser),
+  ('tagref', nix_tagref),
   ('tagsoup', nix_tagsoup),
+  ('tagtime', nix_tagtime),
+  ('tagutil', nix_tagutil),
+  ('tahoe-lafs', nix_tahoe_lafs),
+  ('tai-ahom', nix_tai_ahom),
+  ('tail-tray', nix_tail_tray),
+  ('tailcat', nix_tailcat),
+  ('tailer', nix_tailer),
+  ('tailor_gui', nix_tailor_gui),
+  ('tailscale', nix_tailscale),
   ('tailscale-exporter', nix_tailscale_exporter),
   ('tailwindcss_3', nix_tailwindcss_3),
   ('tailwindcss_4', nix_tailwindcss_4),
@@ -57594,6 +57687,7 @@ PACKAGES: Map[str, Package] = Map([
   ('z3', nix_z3),
   ('z3-4.14.0', nix_z3_4_14_0),
   ('z440.atl.core', nix_z440_atl_core),
+  ('z440.atl.core-5.25.0', nix_z440_atl_core_5_25_0),
   ('z80e', nix_z80e),
   ('zarchive', nix_zarchive),
   ('zarr', nix_zarr),

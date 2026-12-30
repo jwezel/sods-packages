@@ -4,6 +4,51 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_sortedcontainers import nix_sortedcontainers
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_service_identity import nix_service_identity
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_hypothesis import nix_hypothesis
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_humanize import nix_humanize
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_spake2 import nix_spake2
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_zipstream_ng import nix_zipstream_ng
+from sods_packages.imported.nix_noiseprotocol import nix_noiseprotocol
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_qrcode import nix_qrcode
+from sods_packages.imported.nix_incremental import nix_incremental
+from sods_packages.imported.nix_magic_wormhole_transit_relay import nix_magic_wormhole_transit_relay
+from sods_packages.imported.nix_automat import nix_automat
+from sods_packages.imported.nix_iterable_io import nix_iterable_io
+from sods_packages.imported.nix_hyperlink import nix_hyperlink
+from sods_packages.imported.nix_constantly import nix_constantly
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_autobahn import nix_autobahn
+from sods_packages.imported.nix_pynacl import nix_pynacl
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_txtorcon import nix_txtorcon
+from sods_packages.imported.nix_pytest_twisted import nix_pytest_twisted
+from sods_packages.imported.nix_tqdm import nix_tqdm
+from sods_packages.imported.nix_versioneer import nix_versioneer
+from sods_packages.imported.nix_twisted import nix_twisted
+from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
+from sods_packages.imported.nix_magic_wormhole_mailbox_server import nix_magic_wormhole_mailbox_server
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_txaio import nix_txaio
+from sods_packages.imported.nix_zope_interface import nix_zope_interface
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_magic_wormhole = package(
   name='magic-wormhole',
@@ -17,6 +62,53 @@ nix_magic_wormhole = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_pyasn1,
+    nix_sortedcontainers,
+    nix_packaging,
+    nix_greenlet,
+    nix_idna,
+    nix_service_identity,
+    nix_typing_extensions,
+    nix_hypothesis,
+    nix_cryptography,
+    nix_decorator,
+    nix_pygments,
+    nix_pluggy,
+    nix_setuptools,
+    nix_wheel,
+    nix_humanize,
+    nix_iniconfig,
+    nix_spake2,
+    nix_attrs,
+    nix_click,
+    nix_zipstream_ng,
+    nix_noiseprotocol,
+    nix_installer,
+    nix_qrcode,
+    nix_incremental,
+    nix_magic_wormhole_transit_relay,
+    nix_automat,
+    nix_iterable_io,
+    nix_hyperlink,
+    nix_constantly,
+    nix_cffi,
+    nix_autobahn,
+    nix_pynacl,
+    nix_pyasn1_modules,
+    nix_txtorcon,
+    nix_pytest_twisted,
+    nix_tqdm,
+    nix_versioneer,
+    nix_twisted,
+    nix_pyopenssl,
+    nix_magic_wormhole_mailbox_server,
+    nix_python3,
+    nix_pytest,
+    nix_txaio,
+    nix_zope_interface,
+    nix_pycparser,
+  ),
   impure_host_toolchain=True,
   synopsis='Securely transfer data between computers',
   home_page='https://magic-wormhole.readthedocs.io/',

@@ -14,6 +14,31 @@ from sods_packages.imported.nix_twisted import nix_twisted
 from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_zope_interface import nix_zope_interface
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_multipart import nix_multipart
+from sods_packages.imported.nix_incremental import nix_incremental
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_automat import nix_automat
+from sods_packages.imported.nix_hyperlink import nix_hyperlink
+from sods_packages.imported.nix_constantly import nix_constantly
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_pynacl import nix_pynacl
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_txaio import nix_txaio
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_magic_wormhole_mailbox_server = package(
   name='magic-wormhole-mailbox-server',
@@ -38,6 +63,31 @@ nix_magic_wormhole_mailbox_server = package(
     nix_pyopenssl,
     nix_python3,
     nix_zope_interface,
+    nix_pyasn1,
+    nix_packaging,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_cryptography,
+    nix_pygments,
+    nix_pluggy,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_multipart,
+    nix_incremental,
+    nix_urllib3,
+    nix_automat,
+    nix_hyperlink,
+    nix_constantly,
+    nix_cffi,
+    nix_pynacl,
+    nix_pyasn1_modules,
+    nix_requests,
+    nix_pytest,
+    nix_txaio,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Securely transfer data between computers',
