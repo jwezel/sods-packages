@@ -65865,6 +65865,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ersatztv_next"
   },
+  "erubi": {
+    "attr": "dependency:/nix/store/fncjk2d1aynrbg6s44lsff3cs74lnqzl-ruby3.4.13-erubi-1.13.0.drv",
+    "module": "nix_erubi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_erubi"
+  },
   "es": {
     "attr": "es",
     "module": "nix_es",
@@ -177123,23 +177129,155 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tmatrix"
   },
+  "tmaze": {
+    "attr": "tmaze",
+    "module": "nix_tmaze",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmaze"
+  },
+  "tmc-cli": {
+    "attr": "tmc-cli",
+    "module": "nix_tmc_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmc_cli"
+  },
+  "tml": {
+    "attr": "tml",
+    "module": "nix_tml",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tml"
+  },
+  "tmpi": {
+    "attr": "tmpi",
+    "module": "nix_tmpi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmpi"
+  },
+  "tmpmail": {
+    "attr": "tmpmail",
+    "module": "nix_tmpmail",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmpmail"
+  },
+  "tmpwatch": {
+    "attr": "tmpwatch",
+    "module": "nix_tmpwatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmpwatch"
+  },
+  "tmsu": {
+    "attr": "tmsu",
+    "module": "nix_tmsu",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmsu"
+  },
   "tmux": {
-    "attr": "dependency:/nix/store/pzngdsxcc0qk9nh87sl2ng43jjjg5i60-tmux-3.8.drv",
+    "attr": "tmux",
     "module": "nix_tmux",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tmux"
   },
+  "tmux-cssh": {
+    "attr": "tmux-cssh",
+    "module": "nix_tmux_cssh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmux_cssh"
+  },
+  "tmux-mem-cpu-load": {
+    "attr": "tmux-mem-cpu-load",
+    "module": "nix_tmux_mem_cpu_load",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmux_mem_cpu_load"
+  },
+  "tmux-sessionizer": {
+    "attr": "tmux-sessionizer",
+    "module": "nix_tmux_sessionizer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmux_sessionizer"
+  },
+  "tmux-xpanes": {
+    "attr": "tmux-xpanes",
+    "module": "nix_tmux_xpanes",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmux_xpanes"
+  },
+  "tmuxai": {
+    "attr": "tmuxai",
+    "module": "nix_tmuxai",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmuxai"
+  },
+  "tmuxifier": {
+    "attr": "tmuxifier",
+    "module": "nix_tmuxifier",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmuxifier"
+  },
+  "tmuxinator": {
+    "attr": "tmuxinator",
+    "module": "nix_tmuxinator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmuxinator"
+  },
+  "tmuxp": {
+    "attr": "tmuxp",
+    "module": "nix_tmuxp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tmuxp"
+  },
   "tmx2lua": {
-    "attr": "dependency:/nix/store/bl2ma1xzf3fpfdbn42yjm0mfsspa55qn-tmx2lua-1.0.1.drv",
+    "attr": "tmx2lua",
     "module": "nix_tmx2lua",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tmx2lua"
   },
+  "tnat64": {
+    "attr": "tnat64",
+    "module": "nix_tnat64",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tnat64"
+  },
+  "tncattach": {
+    "attr": "tncattach",
+    "module": "nix_tncattach",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tncattach"
+  },
+  "tnef": {
+    "attr": "tnef",
+    "module": "nix_tnef",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tnef"
+  },
   "tnt": {
-    "attr": "dependency:/nix/store/hzg9wvqs7c0cxxvh1vy6v821ap8f9yiq-tnt-3.0.12.drv",
+    "attr": "tnt",
     "module": "nix_tnt",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tnt"
+  },
+  "tntdb": {
+    "attr": "tntdb",
+    "module": "nix_tntdb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tntdb"
+  },
+  "tntnet": {
+    "attr": "tntnet",
+    "module": "nix_tntnet",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tntnet"
+  },
+  "to-html": {
+    "attr": "to-html",
+    "module": "nix_to_html",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_to_html"
+  },
+  "toast": {
+    "attr": "toast",
+    "module": "nix_toast",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_toast"
   },
   "todds": {
     "attr": "dependency:/nix/store/f2gxb22igh9jbb663fnr45habl37k4vs-todds-0.4.1.drv",
@@ -180295,6 +180433,12 @@
     "module": "nix_xdg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xdg"
+  },
+  "xdg-2.2.5": {
+    "attr": "dependency:/nix/store/qkv72yxs7l552aiv77kdifmrvnj94d6f-ruby3.4.13-xdg-2.2.5.drv",
+    "module": "nix_xdg_2_2_5",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xdg_2_2_5"
   },
   "xdg-6.0.0": {
     "attr": "dependency:/nix/store/cqfkg5bjf1hxvv4dw7yym2w48j1w5wn8-python3.14-xdg-6.0.0.drv",

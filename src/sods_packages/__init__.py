@@ -10833,6 +10833,7 @@ from sods_packages.imported.nix_errbot import nix_errbot
 from sods_packages.imported.nix_errcheck import nix_errcheck
 from sods_packages.imported.nix_ersatztv import nix_ersatztv
 from sods_packages.imported.nix_ersatztv_next import nix_ersatztv_next
+from sods_packages.imported.nix_erubi import nix_erubi
 from sods_packages.imported.nix_es import nix_es
 from sods_packages.imported.nix_es_de import nix_es_de
 from sods_packages.imported.nix_esbuild import nix_esbuild
@@ -28855,9 +28856,31 @@ from sods_packages.imported.nix_tmate import nix_tmate
 from sods_packages.imported.nix_tmate_ssh_server import nix_tmate_ssh_server
 from sods_packages.imported.nix_tmath import nix_tmath
 from sods_packages.imported.nix_tmatrix import nix_tmatrix
+from sods_packages.imported.nix_tmaze import nix_tmaze
+from sods_packages.imported.nix_tmc_cli import nix_tmc_cli
+from sods_packages.imported.nix_tml import nix_tml
+from sods_packages.imported.nix_tmpi import nix_tmpi
+from sods_packages.imported.nix_tmpmail import nix_tmpmail
+from sods_packages.imported.nix_tmpwatch import nix_tmpwatch
+from sods_packages.imported.nix_tmsu import nix_tmsu
 from sods_packages.imported.nix_tmux import nix_tmux
+from sods_packages.imported.nix_tmux_cssh import nix_tmux_cssh
+from sods_packages.imported.nix_tmux_mem_cpu_load import nix_tmux_mem_cpu_load
+from sods_packages.imported.nix_tmux_sessionizer import nix_tmux_sessionizer
+from sods_packages.imported.nix_tmux_xpanes import nix_tmux_xpanes
+from sods_packages.imported.nix_tmuxai import nix_tmuxai
+from sods_packages.imported.nix_tmuxifier import nix_tmuxifier
+from sods_packages.imported.nix_tmuxinator import nix_tmuxinator
+from sods_packages.imported.nix_tmuxp import nix_tmuxp
 from sods_packages.imported.nix_tmx2lua import nix_tmx2lua
+from sods_packages.imported.nix_tnat64 import nix_tnat64
+from sods_packages.imported.nix_tncattach import nix_tncattach
+from sods_packages.imported.nix_tnef import nix_tnef
 from sods_packages.imported.nix_tnt import nix_tnt
+from sods_packages.imported.nix_tntdb import nix_tntdb
+from sods_packages.imported.nix_tntnet import nix_tntnet
+from sods_packages.imported.nix_to_html import nix_to_html
+from sods_packages.imported.nix_toast import nix_toast
 from sods_packages.imported.nix_todds import nix_todds
 from sods_packages.imported.nix_tofu_ls import nix_tofu_ls
 from sods_packages.imported.nix_tokenize_rt import nix_tokenize_rt
@@ -29381,6 +29404,7 @@ from sods_packages.imported.nix_xcur2png import nix_xcur2png
 from sods_packages.imported.nix_xcursorgen import nix_xcursorgen
 from sods_packages.imported.nix_xdelta import nix_xdelta
 from sods_packages.imported.nix_xdg import nix_xdg
+from sods_packages.imported.nix_xdg_2_2_5 import nix_xdg_2_2_5
 from sods_packages.imported.nix_xdg_6_0_0 import nix_xdg_6_0_0
 from sods_packages.imported.nix_xdg_basedir import nix_xdg_basedir
 from sods_packages.imported.nix_xdg_desktop_portal import nix_xdg_desktop_portal
@@ -40471,6 +40495,7 @@ PACKAGES: Map[str, Package] = Map([
   ('errcheck', nix_errcheck),
   ('ersatztv', nix_ersatztv),
   ('ersatztv-next', nix_ersatztv_next),
+  ('erubi', nix_erubi),
   ('es', nix_es),
   ('es-de', nix_es_de),
   ('esbuild', nix_esbuild),
@@ -58493,9 +58518,31 @@ PACKAGES: Map[str, Package] = Map([
   ('tmate-ssh-server', nix_tmate_ssh_server),
   ('tmath', nix_tmath),
   ('tmatrix', nix_tmatrix),
+  ('tmaze', nix_tmaze),
+  ('tmc-cli', nix_tmc_cli),
+  ('tml', nix_tml),
+  ('tmpi', nix_tmpi),
+  ('tmpmail', nix_tmpmail),
+  ('tmpwatch', nix_tmpwatch),
+  ('tmsu', nix_tmsu),
   ('tmux', nix_tmux),
+  ('tmux-cssh', nix_tmux_cssh),
+  ('tmux-mem-cpu-load', nix_tmux_mem_cpu_load),
+  ('tmux-sessionizer', nix_tmux_sessionizer),
+  ('tmux-xpanes', nix_tmux_xpanes),
+  ('tmuxai', nix_tmuxai),
+  ('tmuxifier', nix_tmuxifier),
+  ('tmuxinator', nix_tmuxinator),
+  ('tmuxp', nix_tmuxp),
   ('tmx2lua', nix_tmx2lua),
+  ('tnat64', nix_tnat64),
+  ('tncattach', nix_tncattach),
+  ('tnef', nix_tnef),
   ('tnt', nix_tnt),
+  ('tntdb', nix_tntdb),
+  ('tntnet', nix_tntnet),
+  ('to-html', nix_to_html),
+  ('toast', nix_toast),
   ('todds', nix_todds),
   ('tofu-ls', nix_tofu_ls),
   ('tokenize-rt', nix_tokenize_rt),
@@ -59019,6 +59066,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xcursorgen', nix_xcursorgen),
   ('xdelta', nix_xdelta),
   ('xdg', nix_xdg),
+  ('xdg-2.2.5', nix_xdg_2_2_5),
   ('xdg-6.0.0', nix_xdg_6_0_0),
   ('xdg-basedir', nix_xdg_basedir),
   ('xdg-desktop-portal', nix_xdg_desktop_portal),

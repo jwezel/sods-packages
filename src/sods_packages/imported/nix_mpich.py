@@ -11,6 +11,9 @@ from sods_packages.imported.nix_automake_1_16_5 import nix_automake_1_16_5
 from sods_packages.imported.nix_libfabric import nix_libfabric
 from sods_packages.imported.nix_hwloc import nix_hwloc
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pciutils import nix_pciutils
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_mpich = package(
   name='mpich',
@@ -30,6 +33,9 @@ nix_mpich = package(
     nix_libfabric,
     nix_hwloc,
     nix_python3,
+    nix_pciutils,
+    nix_libxcrypt,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of the Message Passing Interface (MPI) standard',
