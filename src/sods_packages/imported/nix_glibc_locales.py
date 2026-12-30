@@ -7,10 +7,6 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs.phases import Phase, Phases, Shell
 from sods_packages.imported.nix_glibc import nix_glibc
-from sods_packages.imported.nix_linux_headers import nix_linux_headers
-from sods_packages.imported.nix_gnum4 import nix_gnum4
-from sods_packages.imported.nix_gettext import nix_gettext
-from sods_packages.imported.nix_python3_minimal import nix_python3_minimal
 
 # Nixpkgs builds glibc-locales with the glibc package's own localedef and
 # installs only lib/locale/locale-archive and share/i18n/SUPPORTED instead of
@@ -64,13 +60,6 @@ nix_glibc_locales = package(
     Phase('build', (Shell(_LOCALES),)),
   ),
   inputs=(nix_glibc,),
-  inputs=(
-    nix_linux_headers,
-    nix_gnum4,
-    nix_gettext,
-    nix_glibc,
-    nix_python3_minimal,
-  ),
   impure_host_toolchain=True,
   synopsis='Locale information for the GNU C Library',
   home_page='',

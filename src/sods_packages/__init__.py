@@ -29328,6 +29328,7 @@ from sods_packages.imported.nix_ttfb import nix_ttfb
 from sods_packages.imported.nix_tthsum import nix_tthsum
 from sods_packages.imported.nix_ttl import nix_ttl
 from sods_packages.imported.nix_ttl2c import nix_ttl2c
+from sods_packages.imported.nix_ttnn_visualizer import nix_ttnn_visualizer
 from sods_packages.imported.nix_ttop import nix_ttop
 from sods_packages.imported.nix_ttp import nix_ttp
 from sods_packages.imported.nix_ttp_templates import nix_ttp_templates
@@ -59512,6 +59513,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tthsum', nix_tthsum),
   ('ttl', nix_ttl),
   ('ttl2c', nix_ttl2c),
+  ('ttnn-visualizer', nix_ttnn_visualizer),
   ('ttop', nix_ttop),
   ('ttp', nix_ttp),
   ('ttp-templates', nix_ttp_templates),
