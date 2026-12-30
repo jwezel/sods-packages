@@ -63,7 +63,6 @@ nix_glibc_locales = package(
     Phase('unpack', (Shell(UNPACK_SCRIPT),)),
     Phase('build', (Shell(_LOCALES),)),
   ),
-  inputs=(nix_glibc,),
   inputs=(
     nix_linux_headers,
     nix_gnum4,

@@ -182516,6 +182516,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uhk_agent"
   },
+  "uhk-udev-rules": {
+    "attr": "uhk-udev-rules",
+    "module": "nix_uhk_udev_rules",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uhk_udev_rules"
+  },
   "uhttpd": {
     "attr": "uhttpd",
     "module": "nix_uhttpd",

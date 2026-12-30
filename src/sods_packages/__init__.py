@@ -29735,6 +29735,7 @@ from sods_packages.imported.nix_uhexen2 import nix_uhexen2
 from sods_packages.imported.nix_uhhyou_plugins import nix_uhhyou_plugins
 from sods_packages.imported.nix_uhhyou_plugins_juce import nix_uhhyou_plugins_juce
 from sods_packages.imported.nix_uhk_agent import nix_uhk_agent
+from sods_packages.imported.nix_uhk_udev_rules import nix_uhk_udev_rules
 from sods_packages.imported.nix_uhttpd import nix_uhttpd
 from sods_packages.imported.nix_uhttpmock import nix_uhttpmock
 from sods_packages.imported.nix_uhub import nix_uhub
@@ -60150,6 +60151,7 @@ PACKAGES: Map[str, Package] = Map([
   ('uhhyou-plugins', nix_uhhyou_plugins),
   ('uhhyou-plugins-juce', nix_uhhyou_plugins_juce),
   ('uhk-agent', nix_uhk_agent),
+  ('uhk-udev-rules', nix_uhk_udev_rules),
   ('uhttpd', nix_uhttpd),
   ('uhttpmock', nix_uhttpmock),
   ('uhub', nix_uhub),
