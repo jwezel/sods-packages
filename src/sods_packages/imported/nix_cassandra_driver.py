@@ -21,6 +21,58 @@ from sods_packages.imported.nix_gevent import nix_gevent
 from sods_packages.imported.nix_twisted import nix_twisted
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_scales import nix_scales
+from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_toml import nix_toml
+from sods_packages.imported.nix_jaraco_classes import nix_jaraco_classes
+from sods_packages.imported.nix_jaraco_collections import nix_jaraco_collections
+from sods_packages.imported.nix_greenlet import nix_greenlet
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_isodate import nix_isodate
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_zope_event import nix_zope_event
+from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_nest_asyncio import nix_nest_asyncio
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_zipp import nix_zipp
+from sods_packages.imported.nix_typer import nix_typer
+from sods_packages.imported.nix_incremental import nix_incremental
+from sods_packages.imported.nix_importlib_metadata import nix_importlib_metadata
+from sods_packages.imported.nix_automat import nix_automat
+from sods_packages.imported.nix_dnspython import nix_dnspython
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_more_itertools import nix_more_itertools
+from sods_packages.imported.nix_hyperlink import nix_hyperlink
+from sods_packages.imported.nix_constantly import nix_constantly
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_aiohttp import nix_aiohttp
+from sods_packages.imported.nix_mock import nix_mock
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_aenum import nix_aenum
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_zope_interface import nix_zope_interface
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_cassandra_driver = package(
   name='cassandra-driver',
@@ -52,6 +104,58 @@ nix_cassandra_driver = package(
     nix_twisted,
     nix_python3,
     nix_scales,
+    nix_jaraco_context,
+    nix_frozenlist,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_toml,
+    nix_jaraco_classes,
+    nix_jaraco_collections,
+    nix_greenlet,
+    nix_idna,
+    nix_wrapt,
+    nix_typing_extensions,
+    nix_isodate,
+    nix_pygments,
+    nix_pluggy,
+    nix_multidict,
+    nix_annotated_doc,
+    nix_zope_event,
+    nix_jaraco_text,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_brotli,
+    nix_propcache,
+    nix_click,
+    nix_pycares,
+    nix_jaraco_functools,
+    nix_mdurl,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_nest_asyncio,
+    nix_aiosignal,
+    nix_zipp,
+    nix_typer,
+    nix_incremental,
+    nix_importlib_metadata,
+    nix_automat,
+    nix_dnspython,
+    nix_aiohappyeyeballs,
+    nix_more_itertools,
+    nix_hyperlink,
+    nix_constantly,
+    nix_cffi,
+    nix_aiodns,
+    nix_aiohttp,
+    nix_mock,
+    nix_yarl,
+    nix_aenum,
+    nix_pytest,
+    nix_shellingham,
+    nix_zope_interface,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Python client driver for Apache Cassandra',

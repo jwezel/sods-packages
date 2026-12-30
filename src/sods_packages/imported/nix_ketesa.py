@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
+from sods_packages.imported.nix_yarn import nix_yarn
+from sods_packages.imported.nix_nodejs import nix_nodejs
 
 nix_ketesa = package(
   name='ketesa',
@@ -20,6 +22,8 @@ nix_ketesa = package(
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
     nix_nodejs_24_22_3,
+    nix_yarn,
+    nix_nodejs,
   ),
   impure_host_toolchain=True,
   synopsis='Admin UI for Matrix servers, formerly Synapse Admin. Drop-in replacement with extended features, multi-backend support, and visual customization',

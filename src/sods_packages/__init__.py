@@ -27717,11 +27717,33 @@ from sods_packages.imported.nix_sxhkd import nix_sxhkd
 from sods_packages.imported.nix_sxiv import nix_sxiv
 from sods_packages.imported.nix_syb import nix_syb
 from sods_packages.imported.nix_sybil import nix_sybil
+from sods_packages.imported.nix_sycl_info import nix_sycl_info
+from sods_packages.imported.nix_sydbox import nix_sydbox
+from sods_packages.imported.nix_syft import nix_syft
+from sods_packages.imported.nix_sylkserver import nix_sylkserver
+from sods_packages.imported.nix_symbola import nix_symbola
+from sods_packages.imported.nix_symbolic_preview import nix_symbolic_preview
+from sods_packages.imported.nix_symbolicator import nix_symbolicator
+from sods_packages.imported.nix_symcc import nix_symcc
+from sods_packages.imported.nix_symengine import nix_symengine
 from sods_packages.imported.nix_symex import nix_symex
+from sods_packages.imported.nix_symfony_cli import nix_symfony_cli
 from sods_packages.imported.nix_symfpu import nix_symfpu
 from sods_packages.imported.nix_symfpu_0_unstable_2019_05_17 import nix_symfpu_0_unstable_2019_05_17
+from sods_packages.imported.nix_symlinks import nix_symlinks
+from sods_packages.imported.nix_symmetrica import nix_symmetrica
+from sods_packages.imported.nix_sympa import nix_sympa
+from sods_packages.imported.nix_symphony import nix_symphony
+from sods_packages.imported.nix_symposium import nix_symposium
+from sods_packages.imported.nix_sympow import nix_sympow
 from sods_packages.imported.nix_sympy import nix_sympy
+from sods_packages.imported.nix_synadm import nix_synadm
+from sods_packages.imported.nix_synaesthesia import nix_synaesthesia
+from sods_packages.imported.nix_synapse import nix_synapse
+from sods_packages.imported.nix_synapse_admin import nix_synapse_admin
+from sods_packages.imported.nix_synapse_bt import nix_synapse_bt
 from sods_packages.imported.nix_synchronizer import nix_synchronizer
+from sods_packages.imported.nix_synchrony import nix_synchrony
 from sods_packages.imported.nix_syndication import nix_syndication
 from sods_packages.imported.nix_syndication_domination import nix_syndication_domination
 from sods_packages.imported.nix_synfig import nix_synfig
@@ -56440,11 +56462,33 @@ PACKAGES: Map[str, Package] = Map([
   ('sxiv', nix_sxiv),
   ('syb', nix_syb),
   ('sybil', nix_sybil),
+  ('sycl-info', nix_sycl_info),
+  ('sydbox', nix_sydbox),
+  ('syft', nix_syft),
+  ('sylkserver', nix_sylkserver),
+  ('symbola', nix_symbola),
+  ('symbolic-preview', nix_symbolic_preview),
+  ('symbolicator', nix_symbolicator),
+  ('symcc', nix_symcc),
+  ('symengine', nix_symengine),
   ('symex', nix_symex),
+  ('symfony-cli', nix_symfony_cli),
   ('symfpu', nix_symfpu),
   ('symfpu-0-unstable-2019-05-17', nix_symfpu_0_unstable_2019_05_17),
+  ('symlinks', nix_symlinks),
+  ('symmetrica', nix_symmetrica),
+  ('sympa', nix_sympa),
+  ('symphony', nix_symphony),
+  ('symposium', nix_symposium),
+  ('sympow', nix_sympow),
   ('sympy', nix_sympy),
+  ('synadm', nix_synadm),
+  ('synaesthesia', nix_synaesthesia),
+  ('synapse', nix_synapse),
+  ('synapse-admin', nix_synapse_admin),
+  ('synapse-bt', nix_synapse_bt),
   ('synchronizer', nix_synchronizer),
+  ('synchrony', nix_synchrony),
   ('syndication', nix_syndication),
   ('syndication-domination', nix_syndication_domination),
   ('synfig', nix_synfig),

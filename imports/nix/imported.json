@@ -39667,6 +39667,9 @@
     "variable": "nix_blink"
   },
   "blink-electron": {
+    "aliases": [
+      "sylk"
+    ],
     "attr": "blink-electron",
     "module": "nix_blink_electron",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -97084,6 +97087,9 @@
     "variable": "nix_ketch"
   },
   "ketesa": {
+    "aliases": [
+      "synapse-admin-etkecc"
+    ],
     "attr": "ketesa",
     "module": "nix_ketesa",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -170106,14 +170112,74 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sybil"
   },
+  "sycl-info": {
+    "attr": "sycl-info",
+    "module": "nix_sycl_info",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sycl_info"
+  },
+  "sydbox": {
+    "attr": "sydbox",
+    "module": "nix_sydbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sydbox"
+  },
+  "syft": {
+    "attr": "syft",
+    "module": "nix_syft",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_syft"
+  },
+  "sylkserver": {
+    "attr": "sylkserver",
+    "module": "nix_sylkserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sylkserver"
+  },
+  "symbola": {
+    "attr": "symbola",
+    "module": "nix_symbola",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_symbola"
+  },
+  "symbolic-preview": {
+    "attr": "symbolic-preview",
+    "module": "nix_symbolic_preview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_symbolic_preview"
+  },
+  "symbolicator": {
+    "attr": "symbolicator",
+    "module": "nix_symbolicator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_symbolicator"
+  },
+  "symcc": {
+    "attr": "symcc",
+    "module": "nix_symcc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_symcc"
+  },
+  "symengine": {
+    "attr": "symengine",
+    "module": "nix_symengine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_symengine"
+  },
   "symex": {
     "attr": "dependency:/nix/store/84r84k3q84qjsqzhrc4kgzg9yc3imqzd-ocaml5.4.1-symex-0.2.drv",
     "module": "nix_symex",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_symex"
   },
+  "symfony-cli": {
+    "attr": "symfony-cli",
+    "module": "nix_symfony_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_symfony_cli"
+  },
   "symfpu": {
-    "attr": "dependency:/nix/store/dbwn5qd4w05famax6alwib378bbafmsq-symfpu-1.2.0-unstable-2026-05-13.drv",
+    "attr": "symfpu",
     "module": "nix_symfpu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_symfpu"
@@ -170124,17 +170190,89 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_symfpu_0_unstable_2019_05_17"
   },
+  "symlinks": {
+    "attr": "symlinks",
+    "module": "nix_symlinks",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_symlinks"
+  },
+  "symmetrica": {
+    "attr": "symmetrica",
+    "module": "nix_symmetrica",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_symmetrica"
+  },
+  "sympa": {
+    "attr": "sympa",
+    "module": "nix_sympa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sympa"
+  },
+  "symphony": {
+    "attr": "symphony",
+    "module": "nix_symphony",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_symphony"
+  },
+  "symposium": {
+    "attr": "symposium",
+    "module": "nix_symposium",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_symposium"
+  },
+  "sympow": {
+    "attr": "sympow",
+    "module": "nix_sympow",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_sympow"
+  },
   "sympy": {
     "attr": "dependency:/nix/store/02y9j14na5rc86w08g5h7dnfdxivp9rm-python3.14-sympy-1.14.0.drv",
     "module": "nix_sympy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_sympy"
   },
+  "synadm": {
+    "attr": "synadm",
+    "module": "nix_synadm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synadm"
+  },
+  "synaesthesia": {
+    "attr": "synaesthesia",
+    "module": "nix_synaesthesia",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synaesthesia"
+  },
+  "synapse": {
+    "attr": "synapse",
+    "module": "nix_synapse",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synapse"
+  },
+  "synapse-admin": {
+    "attr": "synapse-admin",
+    "module": "nix_synapse_admin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synapse_admin"
+  },
+  "synapse-bt": {
+    "attr": "synapse-bt",
+    "module": "nix_synapse_bt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synapse_bt"
+  },
   "synchronizer": {
     "attr": "dependency:/nix/store/nsbj5zxs3aj7vjvbjb7w7l898h38f026-ocaml5.4.1-synchronizer-0.3.drv",
     "module": "nix_synchronizer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_synchronizer"
+  },
+  "synchrony": {
+    "attr": "synchrony",
+    "module": "nix_synchrony",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_synchrony"
   },
   "syndication": {
     "attr": "dependency:/nix/store/72nw2f2g0r45yvxg2xcljgfkbny28zni-syndication-6.33.0.drv",

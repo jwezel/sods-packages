@@ -24,6 +24,26 @@ from sods_packages.imported.nix_argon2_cffi import nix_argon2_cffi
 from sods_packages.imported.nix_txaio import nix_txaio
 from sods_packages.imported.nix_cbor2 import nix_cbor2
 from sods_packages.imported.nix_hatchling import nix_hatchling
+from sods_packages.imported.nix_pyasn1 import nix_pyasn1
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_editables import nix_editables
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_pathspec import nix_pathspec
+from sods_packages.imported.nix_pytest_asyncio import nix_pytest_asyncio
+from sods_packages.imported.nix_libpass import nix_libpass
+from sods_packages.imported.nix_argon2_cffi_bindings import nix_argon2_cffi_bindings
+from sods_packages.imported.nix_pyasn1_modules import nix_pyasn1_modules
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_autobahn = package(
   name='autobahn',
@@ -58,6 +78,26 @@ nix_autobahn = package(
     nix_txaio,
     nix_cbor2,
     nix_hatchling,
+    nix_pyasn1,
+    nix_packaging,
+    nix_idna,
+    nix_typing_extensions,
+    nix_pygments,
+    nix_pluggy,
+    nix_editables,
+    nix_wheel,
+    nix_iniconfig,
+    nix_attrs,
+    nix_installer,
+    nix_trove_classifiers,
+    nix_pathspec,
+    nix_pytest_asyncio,
+    nix_libpass,
+    nix_argon2_cffi_bindings,
+    nix_pyasn1_modules,
+    nix_tomlkit,
+    nix_pytest,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='WebSocket and WAMP in Python for Twisted and asyncio',

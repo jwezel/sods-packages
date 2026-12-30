@@ -13,6 +13,34 @@ from sods_packages.imported.nix_nest_asyncio import nix_nest_asyncio
 from sods_packages.imported.nix_aiohttp import nix_aiohttp
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_aenum import nix_aenum
+from sods_packages.imported.nix_docopt import nix_docopt
+from sods_packages.imported.nix_frozenlist import nix_frozenlist
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_multidict import nix_multidict
+from sods_packages.imported.nix_parse_type import nix_parse_type
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_humanize import nix_humanize
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_parse import nix_parse
+from sods_packages.imported.nix_propcache import nix_propcache
+from sods_packages.imported.nix_pycares import nix_pycares
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_aiosignal import nix_aiosignal
+from sods_packages.imported.nix_aiohappyeyeballs import nix_aiohappyeyeballs
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_aiodns import nix_aiodns
+from sods_packages.imported.nix_yarl import nix_yarl
+from sods_packages.imported.nix_colorful import nix_colorful
+from sods_packages.imported.nix_tag_expressions import nix_tag_expressions
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_gremlinpython = package(
   name='gremlinpython',
@@ -36,6 +64,34 @@ nix_gremlinpython = package(
     nix_aiohttp,
     nix_python3,
     nix_aenum,
+    nix_docopt,
+    nix_frozenlist,
+    nix_packaging,
+    nix_six,
+    nix_idna,
+    nix_pygments,
+    nix_pluggy,
+    nix_multidict,
+    nix_parse_type,
+    nix_wheel,
+    nix_humanize,
+    nix_iniconfig,
+    nix_attrs,
+    nix_brotli,
+    nix_parse,
+    nix_propcache,
+    nix_pycares,
+    nix_lxml,
+    nix_installer,
+    nix_aiosignal,
+    nix_aiohappyeyeballs,
+    nix_cffi,
+    nix_aiodns,
+    nix_yarl,
+    nix_colorful,
+    nix_tag_expressions,
+    nix_pytest,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Gremlin-Python implements Gremlin, the graph traversal language of Apache TinkerPop, within the Python language',
