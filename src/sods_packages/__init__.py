@@ -29082,7 +29082,25 @@ from sods_packages.imported.nix_tracexec import nix_tracexec
 from sods_packages.imported.nix_trackballs import nix_trackballs
 from sods_packages.imported.nix_trackma import nix_trackma
 from sods_packages.imported.nix_tractor import nix_tractor
+from sods_packages.imported.nix_tracy import nix_tracy
+from sods_packages.imported.nix_tradcpp import nix_tradcpp
+from sods_packages.imported.nix_traderepublic_portfolio_downloader import nix_traderepublic_portfolio_downloader
+from sods_packages.imported.nix_tradingview import nix_tradingview
+from sods_packages.imported.nix_traefik import nix_traefik
+from sods_packages.imported.nix_traefik_certs_dumper import nix_traefik_certs_dumper
+from sods_packages.imported.nix_trafficserver import nix_trafficserver
+from sods_packages.imported.nix_trafficserver10 import nix_trafficserver10
+from sods_packages.imported.nix_trailbase import nix_trailbase
 from sods_packages.imported.nix_traitlets import nix_traitlets
+from sods_packages.imported.nix_traitor import nix_traitor
+from sods_packages.imported.nix_trajan import nix_trajan
+from sods_packages.imported.nix_trak import nix_trak
+from sods_packages.imported.nix_tran import nix_tran
+from sods_packages.imported.nix_tranquil_frontend import nix_tranquil_frontend
+from sods_packages.imported.nix_tranquil_pds import nix_tranquil_pds
+from sods_packages.imported.nix_transcribe import nix_transcribe
+from sods_packages.imported.nix_transcrypt import nix_transcrypt
+from sods_packages.imported.nix_transfer_sh import nix_transfer_sh
 from sods_packages.imported.nix_transformers_base import nix_transformers_base
 from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
 from sods_packages.imported.nix_transmission import nix_transmission
@@ -58908,7 +58926,25 @@ PACKAGES: Map[str, Package] = Map([
   ('trackballs', nix_trackballs),
   ('trackma', nix_trackma),
   ('tractor', nix_tractor),
+  ('tracy', nix_tracy),
+  ('tradcpp', nix_tradcpp),
+  ('traderepublic-portfolio-downloader', nix_traderepublic_portfolio_downloader),
+  ('tradingview', nix_tradingview),
+  ('traefik', nix_traefik),
+  ('traefik-certs-dumper', nix_traefik_certs_dumper),
+  ('trafficserver', nix_trafficserver),
+  ('trafficserver10', nix_trafficserver10),
+  ('trailbase', nix_trailbase),
   ('traitlets', nix_traitlets),
+  ('traitor', nix_traitor),
+  ('trajan', nix_trajan),
+  ('trak', nix_trak),
+  ('tran', nix_tran),
+  ('tranquil-frontend', nix_tranquil_frontend),
+  ('tranquil-pds', nix_tranquil_pds),
+  ('transcribe', nix_transcribe),
+  ('transcrypt', nix_transcrypt),
+  ('transfer-sh', nix_transfer_sh),
   ('transformers-base', nix_transformers_base),
   ('transformers-compat', nix_transformers_compat),
   ('transmission', nix_transmission),

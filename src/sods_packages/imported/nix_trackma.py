@@ -4,6 +4,105 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_gobject_introspection_wrapped import nix_gobject_introspection_wrapped
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_curl import nix_curl
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxt import nix_libxt
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_urwid import nix_urwid
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_fftw_double import nix_fftw_double
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_pycairo import nix_pycairo
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_lcms2 import nix_lcms2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_pygobject import nix_pygobject
+from sods_packages.imported.nix_pydbus import nix_pydbus
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_poetry_core import nix_poetry_core
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_imagemagick import nix_imagemagick
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_librsvg import nix_librsvg
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_gtk_3 import nix_gtk_3
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
+from sods_packages.imported.nix_libxslt import nix_libxslt
+from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
+from sods_packages.imported.nix_libxcb_image import nix_libxcb_image
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_lndir import nix_lndir
+from sods_packages.imported.nix_qtquickcontrols import nix_qtquickcontrols
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_qtwayland import nix_qtwayland
+from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
+from sods_packages.imported.nix_pyqt5_sip import nix_pyqt5_sip
+from sods_packages.imported.nix_dbus_python import nix_dbus_python
+from sods_packages.imported.nix_qtsvg import nix_qtsvg
+from sods_packages.imported.nix_pyqt5 import nix_pyqt5
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_qtbase import nix_qtbase
 
 nix_trackma = package(
   name='trackma',
@@ -20,6 +119,107 @@ nix_trackma = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_packaging,
+    nix_krb5,
+    nix_gobject_introspection_wrapped,
+    nix_idna,
+    nix_libice,
+    nix_curl,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_libsm,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_gettext,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_freetype,
+    nix_libx11,
+    nix_libxt,
+    nix_libssh2,
+    nix_libpsl,
+    nix_installer,
+    nix_urwid,
+    nix_libwebp,
+    nix_urllib3,
+    nix_fftw_double,
+    nix_nghttp2,
+    nix_pycairo,
+    nix_ngtcp2,
+    nix_lcms2,
+    nix_openssl,
+    nix_glib,
+    nix_pygobject,
+    nix_pydbus,
+    nix_xorgproto,
+    nix_wcwidth,
+    nix_requests,
+    nix_python3,
+    nix_nghttp3,
+    nix_poetry_core,
+    nix_libpng_apng,
+    nix_libffi,
+    nix_certifi,
+    nix_libjpeg_turbo,
+    nix_imagemagick,
+    nix_wayland,
+    nix_libxdamage,
+    nix_expat,
+    nix_pango,
+    nix_librsvg,
+    nix_pillow,
+    nix_libxrandr,
+    nix_cups,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_gtk_3,
+    nix_lerc,
+    nix_libglvnd,
+    nix_libxcursor,
+    nix_dbus,
+    nix_at_spi2_core,
+    nix_gmp_with_cxx,
+    nix_libxcomposite,
+    nix_graphite2,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_fribidi,
+    nix_libtiff,
+    nix_gsettings_desktop_schemas,
+    nix_pixman,
+    nix_libxi,
+    nix_libxfixes,
+    nix_cairo,
+    nix_libdeflate,
+    nix_wayland_protocols,
+    nix_gdk_pixbuf,
+    nix_libxinerama,
+    nix_libxcb_wm,
+    nix_pcre2,
+    nix_libxcb_keysyms,
+    nix_libxslt,
+    nix_libxcb_render_util,
+    nix_libxcb_image,
+    nix_libdrm,
+    nix_libxkbcommon,
+    nix_icu4c,
+    nix_lndir,
+    nix_qtquickcontrols,
+    nix_systemd_minimal_libs,
+    nix_qtwayland,
+    nix_qtdeclarative,
+    nix_pyqt5_sip,
+    nix_dbus_python,
+    nix_qtsvg,
+    nix_pyqt5,
+    nix_libxml2,
+    nix_libxcb_util,
+    nix_qtbase,
+  ),
   impure_host_toolchain=True,
   synopsis='Open multi-site list manager for Unix-like systems (ex-wMAL)',
   home_page='https://github.com/z411/trackma',

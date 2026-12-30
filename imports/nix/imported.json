@@ -178490,22 +178490,140 @@
     "variable": "nix_trackballs"
   },
   "trackma": {
+    "aliases": [
+      "trackma-curses",
+      "trackma-gtk",
+      "trackma-qt"
+    ],
     "attr": "trackma",
     "module": "nix_trackma",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_trackma"
   },
   "tractor": {
-    "attr": "dependency:/nix/store/i1q6q90d3v5x2s9mgpqf450hf6zyxa9p-tractor-5.2.0.drv",
+    "attr": "tractor",
     "module": "nix_tractor",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tractor"
+  },
+  "tracy": {
+    "aliases": [
+      "tracy_0_11",
+      "tracy_0_12",
+      "tracy_0_13"
+    ],
+    "attr": "tracy",
+    "module": "nix_tracy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tracy"
+  },
+  "tradcpp": {
+    "attr": "tradcpp",
+    "module": "nix_tradcpp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tradcpp"
+  },
+  "traderepublic-portfolio-downloader": {
+    "attr": "traderepublic-portfolio-downloader",
+    "module": "nix_traderepublic_portfolio_downloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_traderepublic_portfolio_downloader"
+  },
+  "tradingview": {
+    "attr": "tradingview",
+    "module": "nix_tradingview",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tradingview"
+  },
+  "traefik": {
+    "attr": "traefik",
+    "module": "nix_traefik",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_traefik"
+  },
+  "traefik-certs-dumper": {
+    "attr": "traefik-certs-dumper",
+    "module": "nix_traefik_certs_dumper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_traefik_certs_dumper"
+  },
+  "trafficserver": {
+    "attr": "trafficserver",
+    "module": "nix_trafficserver",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trafficserver"
+  },
+  "trafficserver10": {
+    "attr": "trafficserver10",
+    "module": "nix_trafficserver10",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trafficserver10"
+  },
+  "trailbase": {
+    "attr": "trailbase",
+    "module": "nix_trailbase",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trailbase"
   },
   "traitlets": {
     "attr": "dependency:/nix/store/gvpmhli43i8w20128mdhrdx7d3hlhmam-python3.14-traitlets-5.15.1.drv",
     "module": "nix_traitlets",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_traitlets"
+  },
+  "traitor": {
+    "attr": "traitor",
+    "module": "nix_traitor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_traitor"
+  },
+  "trajan": {
+    "attr": "trajan",
+    "module": "nix_trajan",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trajan"
+  },
+  "trak": {
+    "attr": "trak",
+    "module": "nix_trak",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trak"
+  },
+  "tran": {
+    "attr": "tran",
+    "module": "nix_tran",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tran"
+  },
+  "tranquil-frontend": {
+    "attr": "tranquil-pds-frontend",
+    "module": "nix_tranquil_frontend",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tranquil_frontend"
+  },
+  "tranquil-pds": {
+    "attr": "tranquil-pds",
+    "module": "nix_tranquil_pds",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tranquil_pds"
+  },
+  "transcribe": {
+    "attr": "transcribe",
+    "module": "nix_transcribe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_transcribe"
+  },
+  "transcrypt": {
+    "attr": "transcrypt",
+    "module": "nix_transcrypt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_transcrypt"
+  },
+  "transfer-sh": {
+    "attr": "transfer-sh",
+    "module": "nix_transfer_sh",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_transfer_sh"
   },
   "transformers-base": {
     "attr": "dependency:/nix/store/ma4j2dmb9aamw5yx6g8rshlnrdp5cpyy-transformers-base-0.4.6.1.drv",
