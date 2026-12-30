@@ -49,6 +49,99 @@ from sods_packages.imported.nix_libiio import nix_libiio
 from sods_packages.imported.nix_qtbase import nix_qtbase
 from sods_packages.imported.nix_pygccxml import nix_pygccxml
 from sods_packages.imported.nix_spdlog import nix_spdlog
+from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_qttools import nix_qttools
+from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
+from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_qwt import nix_qwt
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_fmt import nix_fmt
+from sods_packages.imported.nix_colorama import nix_colorama
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
+from sods_packages.imported.nix_libxslt import nix_libxslt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_libxcb_image import nix_libxcb_image
+from sods_packages.imported.nix_libsm import nix_libsm
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_contourpy import nix_contourpy
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_zeromq import nix_zeromq
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_attrs import nix_attrs
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_click import nix_click
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_referencing import nix_referencing
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_libevent import nix_libevent
+from sods_packages.imported.nix_lndir import nix_lndir
+from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_volk import nix_volk
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_pyopengl import nix_pyopengl
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
+from sods_packages.imported.nix_pkg_config import nix_pkg_config
+from sods_packages.imported.nix_pyqt5_sip import nix_pyqt5_sip
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_pycairo import nix_pycairo
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_fribidi import nix_fribidi
+from sods_packages.imported.nix_cycler import nix_cycler
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_dbus_python import nix_dbus_python
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_tkinter import nix_tkinter
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_qtsvg import nix_qtsvg
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_ply import nix_ply
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_jsonpath_ng import nix_jsonpath_ng
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_rpds_py import nix_rpds_py
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
 
 nix_gnuradio = package(
   name='gnuradio',
@@ -108,6 +201,99 @@ nix_gnuradio = package(
     nix_qtbase,
     nix_pygccxml,
     nix_spdlog,
+    nix_libxcb_wm,
+    nix_qttools,
+    nix_kiwisolver,
+    nix_wayland,
+    nix_pcre2,
+    nix_qwt,
+    nix_packaging,
+    nix_six,
+    nix_fmt,
+    nix_colorama,
+    nix_libxdamage,
+    nix_libxcb_keysyms,
+    nix_libxslt,
+    nix_expat,
+    nix_libice,
+    nix_libxcb_render_util,
+    nix_typing_extensions,
+    nix_libxcb_image,
+    nix_libsm,
+    nix_pillow,
+    nix_contourpy,
+    nix_pygments,
+    nix_pluggy,
+    nix_brotli,
+    nix_gettext,
+    nix_python_dateutil,
+    nix_libdrm,
+    nix_fonttools,
+    nix_libxrandr,
+    nix_cups,
+    nix_zeromq,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_libxkbcommon,
+    nix_freetype,
+    nix_iniconfig,
+    nix_libx11,
+    nix_pyparsing,
+    nix_attrs,
+    nix_lerc,
+    nix_icu4c,
+    nix_click,
+    nix_libglvnd,
+    nix_libxcursor,
+    nix_dbus,
+    nix_at_spi2_core,
+    nix_gmp_with_cxx,
+    nix_libxcomposite,
+    nix_markupsafe,
+    nix_referencing,
+    nix_graphite2,
+    nix_libevent,
+    nix_lndir,
+    nix_jsonschema_specifications,
+    nix_volk,
+    nix_systemd_minimal_libs,
+    nix_pyopengl,
+    nix_libxau,
+    nix_qtdeclarative,
+    nix_pkg_config,
+    nix_pyqt5_sip,
+    nix_fontconfig,
+    nix_pycairo,
+    nix_libxrender,
+    nix_fribidi,
+    nix_cycler,
+    nix_libtiff,
+    nix_openssl,
+    nix_cmake,
+    nix_gsettings_desktop_schemas,
+    nix_dbus_python,
+    nix_glib,
+    nix_tkinter,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libxi,
+    nix_qtsvg,
+    nix_libxfixes,
+    nix_ply,
+    nix_libdeflate,
+    nix_wayland_protocols,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_gdk_pixbuf,
+    nix_libxcb_util,
+    nix_jsonpath_ng,
+    nix_libwebp,
+    nix_rpds_py,
+    nix_libffi,
+    nix_libjpeg_turbo,
+    nix_libxinerama,
   ),
   impure_host_toolchain=True,
   synopsis='Software Defined Radio (SDR) software',

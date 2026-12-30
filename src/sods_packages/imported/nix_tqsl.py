@@ -66,6 +66,7 @@ from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods.pkgs import xz
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_tqsl = package(
   name='tqsl',
@@ -139,6 +140,7 @@ nix_tqsl = package(
     nix_libjpeg_turbo,
     xz,
     nix_libxinerama,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Software for using the ARRL Logbook of the World',

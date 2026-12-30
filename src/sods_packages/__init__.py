@@ -24271,6 +24271,7 @@ from sods_packages.imported.nix_python_slugify import nix_python_slugify
 from sods_packages.imported.nix_python_socketio import nix_python_socketio
 from sods_packages.imported.nix_python_socks import nix_python_socks
 from sods_packages.imported.nix_python_swiftclient import nix_python_swiftclient
+from sods_packages.imported.nix_python_troveclient import nix_python_troveclient
 from sods_packages.imported.nix_python_ulid import nix_python_ulid
 from sods_packages.imported.nix_python_wayland_extra import nix_python_wayland_extra
 from sods_packages.imported.nix_python_xlib import nix_python_xlib
@@ -29195,10 +29196,27 @@ from sods_packages.imported.nix_trio_websocket import nix_trio_websocket
 from sods_packages.imported.nix_trippy import nix_trippy
 from sods_packages.imported.nix_triton import nix_triton
 from sods_packages.imported.nix_triton_llvm import nix_triton_llvm
+from sods_packages.imported.nix_trivy import nix_trivy
 from sods_packages.imported.nix_trlib import nix_trlib
+from sods_packages.imported.nix_trojan_go import nix_trojan_go
+from sods_packages.imported.nix_trojan_rs import nix_trojan_rs
 from sods_packages.imported.nix_trompeloeil import nix_trompeloeil
+from sods_packages.imported.nix_troubadix import nix_troubadix
 from sods_packages.imported.nix_trousers import nix_trousers
 from sods_packages.imported.nix_trove_classifiers import nix_trove_classifiers
+from sods_packages.imported.nix_trrntzip import nix_trrntzip
+from sods_packages.imported.nix_trucky import nix_trucky
+from sods_packages.imported.nix_truecrack import nix_truecrack
+from sods_packages.imported.nix_truehdd import nix_truehdd
+from sods_packages.imported.nix_truenas_incus_ctl import nix_truenas_incus_ctl
+from sods_packages.imported.nix_trueseeing import nix_trueseeing
+from sods_packages.imported.nix_trufflehog import nix_trufflehog
+from sods_packages.imported.nix_trunk import nix_trunk
+from sods_packages.imported.nix_trunk_io import nix_trunk_io
+from sods_packages.imported.nix_trunk_ng import nix_trunk_ng
+from sods_packages.imported.nix_trunk_recorder import nix_trunk_recorder
+from sods_packages.imported.nix_trurl import nix_trurl
+from sods_packages.imported.nix_trustedcoin import nix_trustedcoin
 from sods_packages.imported.nix_trustme import nix_trustme
 from sods_packages.imported.nix_truststore import nix_truststore
 from sods_packages.imported.nix_tsdl_image import nix_tsdl_image
@@ -54181,6 +54199,7 @@ PACKAGES: Map[str, Package] = Map([
   ('python-socketio', nix_python_socketio),
   ('python-socks', nix_python_socks),
   ('python-swiftclient', nix_python_swiftclient),
+  ('python-troveclient', nix_python_troveclient),
   ('python-ulid', nix_python_ulid),
   ('python-wayland-extra', nix_python_wayland_extra),
   ('python-xlib', nix_python_xlib),
@@ -59105,10 +59124,27 @@ PACKAGES: Map[str, Package] = Map([
   ('trippy', nix_trippy),
   ('triton', nix_triton),
   ('triton-llvm', nix_triton_llvm),
+  ('trivy', nix_trivy),
   ('trlib', nix_trlib),
+  ('trojan-go', nix_trojan_go),
+  ('trojan-rs', nix_trojan_rs),
   ('trompeloeil', nix_trompeloeil),
+  ('troubadix', nix_troubadix),
   ('trousers', nix_trousers),
   ('trove-classifiers', nix_trove_classifiers),
+  ('trrntzip', nix_trrntzip),
+  ('trucky', nix_trucky),
+  ('truecrack', nix_truecrack),
+  ('truehdd', nix_truehdd),
+  ('truenas-incus-ctl', nix_truenas_incus_ctl),
+  ('trueseeing', nix_trueseeing),
+  ('trufflehog', nix_trufflehog),
+  ('trunk', nix_trunk),
+  ('trunk-io', nix_trunk_io),
+  ('trunk-ng', nix_trunk_ng),
+  ('trunk-recorder', nix_trunk_recorder),
+  ('trurl', nix_trurl),
+  ('trustedcoin', nix_trustedcoin),
   ('trustme', nix_trustme),
   ('truststore', nix_truststore),
   ('tsdl-image', nix_tsdl_image),

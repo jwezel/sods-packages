@@ -26,6 +26,17 @@ from sods_packages.imported.nix_airspyhf_1_8_1 import nix_airspyhf_1_8_1
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libbladeRF import nix_libbladeRF
 from sods_packages.imported.nix_spdlog import nix_spdlog
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_fmt import nix_fmt
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_libevent import nix_libevent
+from sods_packages.imported.nix_volk import nix_volk
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_libusb import nix_libusb
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_airspy import nix_airspy
+from sods_packages.imported.nix_airspyhf import nix_airspyhf
 
 nix_gr_osmosdr = package(
   name='gr-osmosdr',
@@ -65,6 +76,17 @@ nix_gr_osmosdr = package(
     nix_python3,
     nix_libbladeRF,
     nix_spdlog,
+    nix_six,
+    nix_fmt,
+    nix_markupsafe,
+    nix_libevent,
+    nix_volk,
+    nix_systemd_minimal_libs,
+    nix_libusb,
+    nix_openssl,
+    nix_cmake,
+    nix_airspy,
+    nix_airspyhf,
   ),
   impure_host_toolchain=True,
   synopsis='Gnuradio block for OsmoSDR and rtl-sdr',

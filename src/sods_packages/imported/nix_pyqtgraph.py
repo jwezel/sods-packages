@@ -11,6 +11,15 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_scipy import nix_scipy
 from sods_packages.imported.nix_pyqt6 import nix_pyqt6
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pyqt6_sip import nix_pyqt6_sip
+from sods_packages.imported.nix_dbus_python import nix_dbus_python
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_pyqtgraph = package(
   name='pyqtgraph',
@@ -32,6 +41,15 @@ nix_pyqtgraph = package(
     nix_scipy,
     nix_pyqt6,
     nix_python3,
+    nix_packaging,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_installer,
+    nix_pyqt6_sip,
+    nix_dbus_python,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Scientific Graphics and GUI Library for Python',

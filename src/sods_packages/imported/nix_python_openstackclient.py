@@ -4,6 +4,93 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import pyproject_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_betamax import nix_betamax
+from sods_packages.imported.nix_jaraco_context import nix_jaraco_context
+from sods_packages.imported.nix_netaddr import nix_netaddr
+from sods_packages.imported.nix_sphinxcontrib_applehelp import nix_sphinxcontrib_applehelp
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_rich import nix_rich
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_rich_argparse import nix_rich_argparse
+from sods_packages.imported.nix_msgpack import nix_msgpack
+from sods_packages.imported.nix_jaraco_classes import nix_jaraco_classes
+from sods_packages.imported.nix_pystemmer import nix_pystemmer
+from sods_packages.imported.nix_jaraco_collections import nix_jaraco_collections
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_sphinxcontrib_websupport import nix_sphinxcontrib_websupport
+from sods_packages.imported.nix_wrapt import nix_wrapt
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_snowballstemmer import nix_snowballstemmer
+from sods_packages.imported.nix_cryptography import nix_cryptography
+from sods_packages.imported.nix_decorator import nix_decorator
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_imagesize import nix_imagesize
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_annotated_doc import nix_annotated_doc
+from sods_packages.imported.nix_sphinxcontrib_jsmath import nix_sphinxcontrib_jsmath
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_cmd2 import nix_cmd2
+from sods_packages.imported.nix_jaraco_text import nix_jaraco_text
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_pyperclip import nix_pyperclip
+from sods_packages.imported.nix_testtools import nix_testtools
+from sods_packages.imported.nix_stevedore import nix_stevedore
+from sods_packages.imported.nix_sphinx import nix_sphinx
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_sphinxcontrib_serializinghtml import nix_sphinxcontrib_serializinghtml
+from sods_packages.imported.nix_oauthlib import nix_oauthlib
+from sods_packages.imported.nix_jaraco_functools import nix_jaraco_functools
+from sods_packages.imported.nix_mdurl import nix_mdurl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_lxml import nix_lxml
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_prettytable import nix_prettytable
+from sods_packages.imported.nix_sphinxcontrib_htmlhelp import nix_sphinxcontrib_htmlhelp
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_markdown_it_py import nix_markdown_it_py
+from sods_packages.imported.nix_sphinxcontrib_devhelp import nix_sphinxcontrib_devhelp
+from sods_packages.imported.nix_distutils import nix_distutils
+from sods_packages.imported.nix_jsonpatch import nix_jsonpatch
+from sods_packages.imported.nix_typer import nix_typer
+from sods_packages.imported.nix_voluptuous import nix_voluptuous
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_rfc3986 import nix_rfc3986
+from sods_packages.imported.nix_pycodestyle import nix_pycodestyle
+from sods_packages.imported.nix_prompt_toolkit import nix_prompt_toolkit
+from sods_packages.imported.nix_mccabe import nix_mccabe
+from sods_packages.imported.nix_more_itertools import nix_more_itertools
+from sods_packages.imported.nix_pytz import nix_pytz
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_flake8 import nix_flake8
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_pbr import nix_pbr
+from sods_packages.imported.nix_roman_numerals import nix_roman_numerals
+from sods_packages.imported.nix_jmespath import nix_jmespath
+from sods_packages.imported.nix_python_manilaclient import nix_python_manilaclient
+from sods_packages.imported.nix_ddt import nix_ddt
+from sods_packages.imported.nix_requests_mock import nix_requests_mock
+from sods_packages.imported.nix_gssapi import nix_gssapi
+from sods_packages.imported.nix_fixtures import nix_fixtures
+from sods_packages.imported.nix_pysocks import nix_pysocks
+from sods_packages.imported.nix_pyflakes import nix_pyflakes
+from sods_packages.imported.nix_alabaster import nix_alabaster
+from sods_packages.imported.nix_docutils import nix_docutils
+from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_babel import nix_babel
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_sphinxcontrib_qthelp import nix_sphinxcontrib_qthelp
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_dulwich import nix_dulwich
+from sods_packages.imported.nix_shellingham import nix_shellingham
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_jsonpointer import nix_jsonpointer
 
 nix_python_openstackclient = package(
   name='python-openstackclient',
@@ -17,6 +104,95 @@ nix_python_openstackclient = package(
   ),
   build_system=pyproject_build_system,
   outputs=('out', 'dist'),
+  inputs=(
+    nix_betamax,
+    nix_jaraco_context,
+    nix_netaddr,
+    nix_sphinxcontrib_applehelp,
+    nix_packaging,
+    nix_rich,
+    nix_six,
+    nix_rich_argparse,
+    nix_msgpack,
+    nix_jaraco_classes,
+    nix_pystemmer,
+    nix_jaraco_collections,
+    nix_idna,
+    nix_sphinxcontrib_websupport,
+    nix_wrapt,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_snowballstemmer,
+    nix_cryptography,
+    nix_decorator,
+    nix_platformdirs,
+    nix_pygments,
+    nix_setuptools,
+    nix_imagesize,
+    nix_python_dateutil,
+    nix_annotated_doc,
+    nix_sphinxcontrib_jsmath,
+    nix_nss_cacert,
+    nix_cmd2,
+    nix_jaraco_text,
+    nix_wheel,
+    nix_pyperclip,
+    nix_testtools,
+    nix_stevedore,
+    nix_sphinx,
+    nix_pyparsing,
+    nix_sphinxcontrib_serializinghtml,
+    nix_oauthlib,
+    nix_jaraco_functools,
+    nix_mdurl,
+    nix_markupsafe,
+    nix_lxml,
+    nix_pyyaml,
+    nix_prettytable,
+    nix_sphinxcontrib_htmlhelp,
+    nix_installer,
+    nix_markdown_it_py,
+    nix_sphinxcontrib_devhelp,
+    nix_distutils,
+    nix_jsonpatch,
+    nix_typer,
+    nix_voluptuous,
+    nix_jinja2,
+    nix_urllib3,
+    nix_rfc3986,
+    nix_pycodestyle,
+    nix_prompt_toolkit,
+    nix_mccabe,
+    nix_more_itertools,
+    nix_pytz,
+    nix_cffi,
+    nix_flake8,
+    nix_krb5,
+    nix_pbr,
+    nix_roman_numerals,
+    nix_jmespath,
+    nix_python_manilaclient,
+    nix_ddt,
+    nix_requests_mock,
+    nix_gssapi,
+    nix_fixtures,
+    nix_pysocks,
+    nix_pyflakes,
+    nix_alabaster,
+    nix_docutils,
+    nix_wcwidth,
+    nix_babel,
+    nix_psutil,
+    nix_sphinxcontrib_qthelp,
+    nix_requests,
+    nix_tomlkit,
+    nix_python3,
+    nix_dulwich,
+    nix_shellingham,
+    nix_certifi,
+    nix_pycparser,
+    nix_jsonpointer,
+  ),
   impure_host_toolchain=True,
   synopsis='OpenStack Command-line Client',
   home_page='https://docs.openstack.org/python-openstackclient/latest/',
