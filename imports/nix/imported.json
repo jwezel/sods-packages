@@ -83982,6 +83982,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_guile"
   },
+  "guile-1.8.8": {
+    "attr": "dependency:/nix/store/sr41sa8lb6js1s0c66smpc9zwa0s71hw-guile-1.8.8.drv",
+    "module": "nix_guile_1_8_8",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_guile_1_8_8"
+  },
   "guile-aspell": {
     "attr": "guile-aspell",
     "module": "nix_guile_aspell",
@@ -118656,6 +118662,12 @@
     "module": "nix_misskey",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_misskey"
+  },
+  "misspellings": {
+    "attr": "dependency:/nix/store/f1mikik8y2d0kin0kza9bw2kk8si31af-misspellings-1.1.0.drv",
+    "module": "nix_misspellings",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_misspellings"
   },
   "mister-companion": {
     "attr": "mister-companion",
@@ -174042,7 +174054,15 @@
   },
   "texlive": {
     "aliases": [
-      "texliveConTeXt"
+      "texliveConTeXt",
+      "texliveFull",
+      "texliveFullWithDocs",
+      "texliveGUST",
+      "texliveInfraOnly",
+      "texliveMedium",
+      "texliveMinimal",
+      "texliveSmall",
+      "texliveTeTeX"
     ],
     "attr": "texliveBookPub",
     "module": "nix_texlive",
@@ -174055,11 +174075,47 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_texlive_bin"
   },
+  "texlyre": {
+    "attr": "texlyre",
+    "module": "nix_texlyre",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texlyre"
+  },
+  "texmacs": {
+    "attr": "texmacs",
+    "module": "nix_texmacs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texmacs"
+  },
+  "texmaker": {
+    "attr": "texmaker",
+    "module": "nix_texmaker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texmaker"
+  },
   "texmath": {
     "attr": "dependency:/nix/store/39pf64ndibjadflicnm5fm0n55acwgzq-texmath-0.13.2.2.drv",
     "module": "nix_texmath",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_texmath"
+  },
+  "texpresso": {
+    "attr": "texpresso",
+    "module": "nix_texpresso",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texpresso"
+  },
+  "texstudio": {
+    "attr": "texstudio",
+    "module": "nix_texstudio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texstudio"
+  },
+  "texsurgery": {
+    "attr": "texsurgery",
+    "module": "nix_texsurgery",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_texsurgery"
   },
   "text-ansi": {
     "attr": "dependency:/nix/store/glvnv9pqn73a2nchgj5x4n189cwic3vc-text-ansi-0.3.0.1.drv",
@@ -174090,6 +174146,12 @@
     "module": "nix_text_conversions",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_text_conversions"
+  },
+  "text-engine": {
+    "attr": "text-engine",
+    "module": "nix_text_engine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_text_engine"
   },
   "text-iso8601": {
     "attr": "dependency:/nix/store/rssaiqn7kcv7aqi3ygj7i8wn6x3pg50l-text-iso8601-0.1.1.2.drv",
@@ -174133,11 +174195,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_text_zipper"
   },
+  "textadept": {
+    "attr": "textadept",
+    "module": "nix_textadept",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textadept"
+  },
+  "textcompare": {
+    "attr": "textcompare",
+    "module": "nix_textcompare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textcompare"
+  },
+  "textfonts": {
+    "attr": "textfonts",
+    "module": "nix_textfonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textfonts"
+  },
   "textfsm": {
     "attr": "dependency:/nix/store/zpr6kh2skf1844wbys9sg12jsbndlmxm-python3.14-textfsm-2.1.1.drv",
     "module": "nix_textfsm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_textfsm"
+  },
+  "textlint": {
+    "attr": "textlint",
+    "module": "nix_textlint",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint"
+  },
+  "textlint-plugin-latex2e": {
+    "attr": "textlint-plugin-latex2e",
+    "module": "nix_textlint_plugin_latex2e",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_plugin_latex2e"
+  },
+  "textlint-plugin-org": {
+    "attr": "textlint-plugin-org",
+    "module": "nix_textlint_plugin_org",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_plugin_org"
+  },
+  "textlint-rule-abbr-within-parentheses": {
+    "attr": "textlint-rule-abbr-within-parentheses",
+    "module": "nix_textlint_rule_abbr_within_parentheses",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_abbr_within_parentheses"
+  },
+  "textlint-rule-alex": {
+    "attr": "textlint-rule-alex",
+    "module": "nix_textlint_rule_alex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_alex"
+  },
+  "textlint-rule-common-misspellings": {
+    "attr": "textlint-rule-common-misspellings",
+    "module": "nix_textlint_rule_common_misspellings",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_common_misspellings"
+  },
+  "textlint-rule-helper": {
+    "attr": "dependency:/nix/store/v8m7kr2z3q6p053i3n7zgy0hb8q64xrp-textlint-rule-helper-2.3.1.drv",
+    "module": "nix_textlint_rule_helper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_textlint_rule_helper"
   },
   "textstat": {
     "attr": "dependency:/nix/store/9v7ka715i25gj0v71zgwzgaa2y6q7bh4-python3.14-textstat-0.7.13.drv",

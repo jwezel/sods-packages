@@ -13730,6 +13730,7 @@ from sods_packages.imported.nix_guff import nix_guff
 from sods_packages.imported.nix_guglielmo import nix_guglielmo
 from sods_packages.imported.nix_gui_for_singbox import nix_gui_for_singbox
 from sods_packages.imported.nix_guile import nix_guile
+from sods_packages.imported.nix_guile_1_8_8 import nix_guile_1_8_8
 from sods_packages.imported.nix_guile_aspell import nix_guile_aspell
 from sods_packages.imported.nix_guile_avahi import nix_guile_avahi
 from sods_packages.imported.nix_guile_cairo import nix_guile_cairo
@@ -19344,6 +19345,7 @@ from sods_packages.imported.nix_missidentify import nix_missidentify
 from sods_packages.imported.nix_mission_center import nix_mission_center
 from sods_packages.imported.nix_mission_planner import nix_mission_planner
 from sods_packages.imported.nix_misskey import nix_misskey
+from sods_packages.imported.nix_misspellings import nix_misspellings
 from sods_packages.imported.nix_mister_companion import nix_mister_companion
 from sods_packages.imported.nix_mistral_inference import nix_mistral_inference
 from sods_packages.imported.nix_mistral_rs import nix_mistral_rs
@@ -28351,12 +28353,19 @@ from sods_packages.imported.nix_texinfo_interactive import nix_texinfo_interacti
 from sods_packages.imported.nix_texlab import nix_texlab
 from sods_packages.imported.nix_texlive import nix_texlive
 from sods_packages.imported.nix_texlive_bin import nix_texlive_bin
+from sods_packages.imported.nix_texlyre import nix_texlyre
+from sods_packages.imported.nix_texmacs import nix_texmacs
+from sods_packages.imported.nix_texmaker import nix_texmaker
 from sods_packages.imported.nix_texmath import nix_texmath
+from sods_packages.imported.nix_texpresso import nix_texpresso
+from sods_packages.imported.nix_texstudio import nix_texstudio
+from sods_packages.imported.nix_texsurgery import nix_texsurgery
 from sods_packages.imported.nix_text_ansi import nix_text_ansi
 from sods_packages.imported.nix_text_builder import nix_text_builder
 from sods_packages.imported.nix_text_builder_core import nix_text_builder_core
 from sods_packages.imported.nix_text_builder_linear import nix_text_builder_linear
 from sods_packages.imported.nix_text_conversions import nix_text_conversions
+from sods_packages.imported.nix_text_engine import nix_text_engine
 from sods_packages.imported.nix_text_iso8601 import nix_text_iso8601
 from sods_packages.imported.nix_text_manipulate import nix_text_manipulate
 from sods_packages.imported.nix_text_metrics import nix_text_metrics
@@ -28364,7 +28373,17 @@ from sods_packages.imported.nix_text_rope import nix_text_rope
 from sods_packages.imported.nix_text_short import nix_text_short
 from sods_packages.imported.nix_text_unidecode import nix_text_unidecode
 from sods_packages.imported.nix_text_zipper import nix_text_zipper
+from sods_packages.imported.nix_textadept import nix_textadept
+from sods_packages.imported.nix_textcompare import nix_textcompare
+from sods_packages.imported.nix_textfonts import nix_textfonts
 from sods_packages.imported.nix_textfsm import nix_textfsm
+from sods_packages.imported.nix_textlint import nix_textlint
+from sods_packages.imported.nix_textlint_plugin_latex2e import nix_textlint_plugin_latex2e
+from sods_packages.imported.nix_textlint_plugin_org import nix_textlint_plugin_org
+from sods_packages.imported.nix_textlint_rule_abbr_within_parentheses import nix_textlint_rule_abbr_within_parentheses
+from sods_packages.imported.nix_textlint_rule_alex import nix_textlint_rule_alex
+from sods_packages.imported.nix_textlint_rule_common_misspellings import nix_textlint_rule_common_misspellings
+from sods_packages.imported.nix_textlint_rule_helper import nix_textlint_rule_helper
 from sods_packages.imported.nix_textstat import nix_textstat
 from sods_packages.imported.nix_textual import nix_textual
 from sods_packages.imported.nix_textutils import nix_textutils
@@ -42968,6 +42987,7 @@ PACKAGES: Map[str, Package] = Map([
   ('guglielmo', nix_guglielmo),
   ('gui-for-singbox', nix_gui_for_singbox),
   ('guile', nix_guile),
+  ('guile-1.8.8', nix_guile_1_8_8),
   ('guile-aspell', nix_guile_aspell),
   ('guile-avahi', nix_guile_avahi),
   ('guile-cairo', nix_guile_cairo),
@@ -48582,6 +48602,7 @@ PACKAGES: Map[str, Package] = Map([
   ('mission-center', nix_mission_center),
   ('mission-planner', nix_mission_planner),
   ('misskey', nix_misskey),
+  ('misspellings', nix_misspellings),
   ('mister-companion', nix_mister_companion),
   ('mistral-inference', nix_mistral_inference),
   ('mistral-rs', nix_mistral_rs),
@@ -57589,12 +57610,19 @@ PACKAGES: Map[str, Package] = Map([
   ('texlab', nix_texlab),
   ('texlive', nix_texlive),
   ('texlive-bin', nix_texlive_bin),
+  ('texlyre', nix_texlyre),
+  ('texmacs', nix_texmacs),
+  ('texmaker', nix_texmaker),
   ('texmath', nix_texmath),
+  ('texpresso', nix_texpresso),
+  ('texstudio', nix_texstudio),
+  ('texsurgery', nix_texsurgery),
   ('text-ansi', nix_text_ansi),
   ('text-builder', nix_text_builder),
   ('text-builder-core', nix_text_builder_core),
   ('text-builder-linear', nix_text_builder_linear),
   ('text-conversions', nix_text_conversions),
+  ('text-engine', nix_text_engine),
   ('text-iso8601', nix_text_iso8601),
   ('text-manipulate', nix_text_manipulate),
   ('text-metrics', nix_text_metrics),
@@ -57602,7 +57630,17 @@ PACKAGES: Map[str, Package] = Map([
   ('text-short', nix_text_short),
   ('text-unidecode', nix_text_unidecode),
   ('text-zipper', nix_text_zipper),
+  ('textadept', nix_textadept),
+  ('textcompare', nix_textcompare),
+  ('textfonts', nix_textfonts),
   ('textfsm', nix_textfsm),
+  ('textlint', nix_textlint),
+  ('textlint-plugin-latex2e', nix_textlint_plugin_latex2e),
+  ('textlint-plugin-org', nix_textlint_plugin_org),
+  ('textlint-rule-abbr-within-parentheses', nix_textlint_rule_abbr_within_parentheses),
+  ('textlint-rule-alex', nix_textlint_rule_alex),
+  ('textlint-rule-common-misspellings', nix_textlint_rule_common_misspellings),
+  ('textlint-rule-helper', nix_textlint_rule_helper),
   ('textstat', nix_textstat),
   ('textual', nix_textual),
   ('textutils', nix_textutils),
