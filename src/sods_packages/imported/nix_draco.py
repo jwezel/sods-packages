@@ -9,6 +9,7 @@ from sods_packages.imported.nix_tinygltf import nix_tinygltf
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_eigen import nix_eigen
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_draco = package(
   name='draco',
@@ -27,6 +28,7 @@ nix_draco = package(
     nix_gtest,
     nix_eigen,
     nix_python3,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Library for compressing and decompressing 3D geometric meshes and point clouds',

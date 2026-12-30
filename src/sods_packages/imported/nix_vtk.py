@@ -130,6 +130,26 @@ from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
 from sods_packages.imported.nix_libwebp import nix_libwebp
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
+from sods_packages.imported.nix_mpi4py import nix_mpi4py
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_netcdf_mpi import nix_netcdf_mpi
+from sods_packages.imported.nix_matplotlib import nix_matplotlib
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_contourpy import nix_contourpy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_tk import nix_tk
+from sods_packages.imported.nix_hdf5_mpi import nix_hdf5_mpi
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_cycler import nix_cycler
+from sods_packages.imported.nix_tkinter import nix_tkinter
+from sods_packages.imported.nix_openmpi import nix_openmpi
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_tcl import nix_tcl
 
 nix_vtk = package(
   name='vtk',
@@ -267,6 +287,26 @@ nix_vtk = package(
     nix_libwebp,
     nix_libffi,
     nix_mesa_libgbm,
+    nix_kiwisolver,
+    nix_mpi4py,
+    nix_packaging,
+    nix_six,
+    nix_netcdf_mpi,
+    nix_matplotlib,
+    nix_pillow,
+    nix_contourpy,
+    nix_python_dateutil,
+    nix_fonttools,
+    nix_libxft,
+    nix_pyparsing,
+    nix_tk,
+    nix_hdf5_mpi,
+    nix_numpy,
+    nix_cycler,
+    nix_tkinter,
+    nix_openmpi,
+    nix_python3,
+    nix_tcl,
   ),
   impure_host_toolchain=True,
   synopsis='Open source libraries for 3D computer graphics, image processing and visualization',

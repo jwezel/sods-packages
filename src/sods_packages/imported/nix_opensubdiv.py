@@ -15,6 +15,12 @@ from sods_packages.imported.nix_libxxf86vm import nix_libxxf86vm
 from sods_packages.imported.nix_libxi import nix_libxi
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxinerama import nix_libxinerama
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
 
 nix_opensubdiv = package(
   name='opensubdiv',
@@ -40,6 +46,12 @@ nix_opensubdiv = package(
     nix_libxi,
     nix_python3,
     nix_libxinerama,
+    nix_libxext,
+    nix_libxau,
+    nix_libxrender,
+    nix_cmake,
+    nix_xorgproto,
+    nix_libxfixes,
   ),
   impure_host_toolchain=True,
   synopsis='Open-Source subdivision surface library',

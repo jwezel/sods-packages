@@ -6,6 +6,8 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_hdf5_cpp import nix_hdf5_cpp
 from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_hdf5_mpi import nix_hdf5_mpi
+from sods_packages.imported.nix_openmpi import nix_openmpi
 
 nix_cgns = package(
   name='cgns',
@@ -21,6 +23,8 @@ nix_cgns = package(
   inputs=(
     nix_hdf5_cpp,
     nix_cmake,
+    nix_hdf5_mpi,
+    nix_openmpi,
   ),
   impure_host_toolchain=True,
   synopsis='CFD General Notation System standard library',

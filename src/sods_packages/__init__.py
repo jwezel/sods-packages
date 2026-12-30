@@ -30751,14 +30751,29 @@ from sods_packages.imported.nix_vscodium import nix_vscodium
 from sods_packages.imported.nix_vsftpd import nix_vsftpd
 from sods_packages.imported.nix_vsh import nix_vsh
 from sods_packages.imported.nix_vsmartcard_pcsc_relay import nix_vsmartcard_pcsc_relay
+from sods_packages.imported.nix_vsmartcard_vpcd import nix_vsmartcard_vpcd
 from sods_packages.imported.nix_vsqlite import nix_vsqlite
+from sods_packages.imported.nix_vst2_sdk import nix_vst2_sdk
 from sods_packages.imported.nix_vswhere import nix_vswhere
+from sods_packages.imported.nix_vt_cli import nix_vt_cli
+from sods_packages.imported.nix_vt323 import nix_vt323
+from sods_packages.imported.nix_vtable_dumper import nix_vtable_dumper
 from sods_packages.imported.nix_vte import nix_vte
+from sods_packages.imported.nix_vtebench import nix_vtebench
+from sods_packages.imported.nix_vtfedit import nix_vtfedit
 from sods_packages.imported.nix_vtk import nix_vtk
+from sods_packages.imported.nix_vtk_dicom import nix_vtk_dicom
+from sods_packages.imported.nix_vtm import nix_vtm
+from sods_packages.imported.nix_vtracer import nix_vtracer
+from sods_packages.imported.nix_vtsls import nix_vtsls
+from sods_packages.imported.nix_vttest import nix_vttest
 from sods_packages.imported.nix_vttlib import nix_vttlib
 from sods_packages.imported.nix_vty import nix_vty
 from sods_packages.imported.nix_vty_crossplatform import nix_vty_crossplatform
 from sods_packages.imported.nix_vty_unix import nix_vty_unix
+from sods_packages.imported.nix_vue import nix_vue
+from sods_packages.imported.nix_vue_language_server import nix_vue_language_server
+from sods_packages.imported.nix_vuetorrent import nix_vuetorrent
 from sods_packages.imported.nix_vulkan import nix_vulkan
 from sods_packages.imported.nix_vulkan_extension_layer import nix_vulkan_extension_layer
 from sods_packages.imported.nix_vulkan_headers import nix_vulkan_headers
@@ -61935,14 +61950,29 @@ PACKAGES: Map[str, Package] = Map([
   ('vsftpd', nix_vsftpd),
   ('vsh', nix_vsh),
   ('vsmartcard-pcsc-relay', nix_vsmartcard_pcsc_relay),
+  ('vsmartcard-vpcd', nix_vsmartcard_vpcd),
   ('vsqlite', nix_vsqlite),
+  ('vst2-sdk', nix_vst2_sdk),
   ('vswhere', nix_vswhere),
+  ('vt-cli', nix_vt_cli),
+  ('vt323', nix_vt323),
+  ('vtable-dumper', nix_vtable_dumper),
   ('vte', nix_vte),
+  ('vtebench', nix_vtebench),
+  ('vtfedit', nix_vtfedit),
   ('vtk', nix_vtk),
+  ('vtk-dicom', nix_vtk_dicom),
+  ('vtm', nix_vtm),
+  ('vtracer', nix_vtracer),
+  ('vtsls', nix_vtsls),
+  ('vttest', nix_vttest),
   ('vttlib', nix_vttlib),
   ('vty', nix_vty),
   ('vty-crossplatform', nix_vty_crossplatform),
   ('vty-unix', nix_vty_unix),
+  ('vue', nix_vue),
+  ('vue-language-server', nix_vue_language_server),
+  ('vuetorrent', nix_vuetorrent),
   ('vulkan', nix_vulkan),
   ('vulkan-extension-layer', nix_vulkan_extension_layer),
   ('vulkan-headers', nix_vulkan_headers),

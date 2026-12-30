@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_openmpi import nix_openmpi
 from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_mpi4py import nix_mpi4py
+from sods_packages.imported.nix_numpy import nix_numpy
+from sods_packages.imported.nix_python3 import nix_python3
 
 nix_catalyst = package(
   name='catalyst',
@@ -21,6 +24,9 @@ nix_catalyst = package(
   inputs=(
     nix_openmpi,
     nix_cmake,
+    nix_mpi4py,
+    nix_numpy,
+    nix_python3,
   ),
   impure_host_toolchain=True,
   synopsis='In situ visualization and analysis library',

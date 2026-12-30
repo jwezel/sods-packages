@@ -15,6 +15,13 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_fmt import nix_fmt
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_llvm import nix_llvm
+from sods_packages.imported.nix_imath import nix_imath
+from sods_packages.imported.nix_clang import nix_clang
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
 
 nix_openshadinglanguage = package(
   name='openshadinglanguage',
@@ -39,6 +46,13 @@ nix_openshadinglanguage = package(
     bison,
     nix_libxml2,
     nix_python3,
+    nix_fmt,
+    nix_gnum4,
+    nix_llvm,
+    nix_imath,
+    nix_clang,
+    nix_cmake,
+    nix_libdeflate,
   ),
   impure_host_toolchain=True,
   synopsis='Advanced shading language for production GI renderers',
