@@ -185759,6 +185759,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_v2ray_geoip"
   },
+  "v2ray-rules-dat": {
+    "attr": "v2ray-rules-dat",
+    "module": "nix_v2ray_rules_dat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_v2ray_rules_dat"
+  },
   "v2raya": {
     "attr": "v2raya",
     "module": "nix_v2raya",

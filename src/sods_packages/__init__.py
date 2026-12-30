@@ -30266,6 +30266,7 @@ from sods_packages.imported.nix_v2ray_core import nix_v2ray_core
 from sods_packages.imported.nix_v2ray_domain_list_community import nix_v2ray_domain_list_community
 from sods_packages.imported.nix_v2ray_exporter import nix_v2ray_exporter
 from sods_packages.imported.nix_v2ray_geoip import nix_v2ray_geoip
+from sods_packages.imported.nix_v2ray_rules_dat import nix_v2ray_rules_dat
 from sods_packages.imported.nix_v2raya import nix_v2raya
 from sods_packages.imported.nix_v2rayn import nix_v2rayn
 from sods_packages.imported.nix_v4l_utils import nix_v4l_utils
@@ -61198,6 +61199,7 @@ PACKAGES: Map[str, Package] = Map([
   ('v2ray-domain-list-community', nix_v2ray_domain_list_community),
   ('v2ray-exporter', nix_v2ray_exporter),
   ('v2ray-geoip', nix_v2ray_geoip),
+  ('v2ray-rules-dat', nix_v2ray_rules_dat),
   ('v2raya', nix_v2raya),
   ('v2rayn', nix_v2rayn),
   ('v4l-utils', nix_v4l_utils),
