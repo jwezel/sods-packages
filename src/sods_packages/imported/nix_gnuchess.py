@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import bash
 from sods.pkgs import flex
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_gnuchess = package(
   name='gnuchess',
@@ -21,6 +22,7 @@ nix_gnuchess = package(
   inputs=(
     bash,
     flex,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='GNU Chess engine',

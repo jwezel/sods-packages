@@ -31632,8 +31632,25 @@ from sods_packages.imported.nix_xavs import nix_xavs
 from sods_packages.imported.nix_xavs2 import nix_xavs2
 from sods_packages.imported.nix_xawtv import nix_xawtv
 from sods_packages.imported.nix_xbacklight import nix_xbacklight
+from sods_packages.imported.nix_xbanish import nix_xbanish
+from sods_packages.imported.nix_xbase import nix_xbase
+from sods_packages.imported.nix_xbattbar import nix_xbattbar
+from sods_packages.imported.nix_xbill import nix_xbill
+from sods_packages.imported.nix_xbindkeys import nix_xbindkeys
 from sods_packages.imported.nix_xbitmaps import nix_xbitmaps
+from sods_packages.imported.nix_xboard import nix_xboard
+from sods_packages.imported.nix_xbomb import nix_xbomb
+from sods_packages.imported.nix_xborders import nix_xborders
+from sods_packages.imported.nix_xbps import nix_xbps
 from sods_packages.imported.nix_xbyak import nix_xbyak
+from sods_packages.imported.nix_xc import nix_xc
+from sods_packages.imported.nix_xc3sprog import nix_xc3sprog
+from sods_packages.imported.nix_xca import nix_xca
+from sods_packages.imported.nix_xcaddy import nix_xcaddy
+from sods_packages.imported.nix_xcalc import nix_xcalc
+from sods_packages.imported.nix_xcalib import nix_xcalib
+from sods_packages.imported.nix_xcape import nix_xcape
+from sods_packages.imported.nix_xcat import nix_xcat
 from sods_packages.imported.nix_xcb_imdkit import nix_xcb_imdkit
 from sods_packages.imported.nix_xcb_proto import nix_xcb_proto
 from sods_packages.imported.nix_xcb_util_xrm import nix_xcb_util_xrm
@@ -63537,8 +63554,25 @@ PACKAGES: Map[str, Package] = Map([
   ('xavs2', nix_xavs2),
   ('xawtv', nix_xawtv),
   ('xbacklight', nix_xbacklight),
+  ('xbanish', nix_xbanish),
+  ('xbase', nix_xbase),
+  ('xbattbar', nix_xbattbar),
+  ('xbill', nix_xbill),
+  ('xbindkeys', nix_xbindkeys),
   ('xbitmaps', nix_xbitmaps),
+  ('xboard', nix_xboard),
+  ('xbomb', nix_xbomb),
+  ('xborders', nix_xborders),
+  ('xbps', nix_xbps),
   ('xbyak', nix_xbyak),
+  ('xc', nix_xc),
+  ('xc3sprog', nix_xc3sprog),
+  ('xca', nix_xca),
+  ('xcaddy', nix_xcaddy),
+  ('xcalc', nix_xcalc),
+  ('xcalib', nix_xcalib),
+  ('xcape', nix_xcape),
+  ('xcat', nix_xcat),
   ('xcb-imdkit', nix_xcb_imdkit),
   ('xcb-proto', nix_xcb_proto),
   ('xcb-util-xrm', nix_xcb_util_xrm),
