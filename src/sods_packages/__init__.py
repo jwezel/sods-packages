@@ -29600,14 +29600,28 @@ from sods_packages.imported.nix_ucg import nix_ucg
 from sods_packages.imported.nix_uchardet import nix_uchardet
 from sods_packages.imported.nix_uchecker import nix_uchecker
 from sods_packages.imported.nix_uchess import nix_uchess
+from sods_packages.imported.nix_uchmviewer import nix_uchmviewer
 from sods_packages.imported.nix_uci import nix_uci
 from sods_packages.imported.nix_ucl import nix_ucl
+from sods_packages.imported.nix_uclibc_ng import nix_uclibc_ng
+from sods_packages.imported.nix_uclient import nix_uclient
 from sods_packages.imported.nix_ucode import nix_ucode
 from sods_packages.imported.nix_ucommon import nix_ucommon
+from sods_packages.imported.nix_ucon64 import nix_ucon64
+from sods_packages.imported.nix_ucs_fonts import nix_ucs_fonts
+from sods_packages.imported.nix_ucspi_tcp import nix_ucspi_tcp
 from sods_packages.imported.nix_ucto import nix_ucto
 from sods_packages.imported.nix_uctodata import nix_uctodata
 from sods_packages.imported.nix_ucx import nix_ucx
+from sods_packages.imported.nix_uddup import nix_uddup
 from sods_packages.imported.nix_udebug import nix_udebug
+from sods_packages.imported.nix_udev_block_notify import nix_udev_block_notify
+from sods_packages.imported.nix_udev_gothic import nix_udev_gothic
+from sods_packages.imported.nix_udev_gothic_nf import nix_udev_gothic_nf
+from sods_packages.imported.nix_udevil import nix_udevil
+from sods_packages.imported.nix_udftools import nix_udftools
+from sods_packages.imported.nix_udict import nix_udict
+from sods_packages.imported.nix_udig import nix_udig
 from sods_packages.imported.nix_udis86 import nix_udis86
 from sods_packages.imported.nix_udisks import nix_udisks
 from sods_packages.imported.nix_udns import nix_udns
@@ -59847,14 +59861,28 @@ PACKAGES: Map[str, Package] = Map([
   ('uchardet', nix_uchardet),
   ('uchecker', nix_uchecker),
   ('uchess', nix_uchess),
+  ('uchmviewer', nix_uchmviewer),
   ('uci', nix_uci),
   ('ucl', nix_ucl),
+  ('uclibc-ng', nix_uclibc_ng),
+  ('uclient', nix_uclient),
   ('ucode', nix_ucode),
   ('ucommon', nix_ucommon),
+  ('ucon64', nix_ucon64),
+  ('ucs-fonts', nix_ucs_fonts),
+  ('ucspi-tcp', nix_ucspi_tcp),
   ('ucto', nix_ucto),
   ('uctodata', nix_uctodata),
   ('ucx', nix_ucx),
+  ('uddup', nix_uddup),
   ('udebug', nix_udebug),
+  ('udev-block-notify', nix_udev_block_notify),
+  ('udev-gothic', nix_udev_gothic),
+  ('udev-gothic-nf', nix_udev_gothic_nf),
+  ('udevil', nix_udevil),
+  ('udftools', nix_udftools),
+  ('udict', nix_udict),
+  ('udig', nix_udig),
   ('udis86', nix_udis86),
   ('udisks', nix_udisks),
   ('udns', nix_udns),

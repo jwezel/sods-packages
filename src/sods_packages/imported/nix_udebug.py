@@ -8,6 +8,7 @@ from sods_packages.imported.nix_ubus import nix_ubus
 from sods_packages.imported.nix_json_c import nix_json_c
 from sods_packages.imported.nix_ucode import nix_ucode
 from sods_packages.imported.nix_libubox import nix_libubox
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_udebug = package(
   name='udebug',
@@ -28,6 +29,7 @@ nix_udebug = package(
     nix_json_c,
     nix_ucode,
     nix_libubox,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='OpenWrt debugging helper library/service',

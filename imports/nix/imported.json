@@ -172943,7 +172943,8 @@
   },
   "systemd-minimal-libs": {
     "aliases": [
-      "systemdLibs"
+      "systemdLibs",
+      "udev"
     ],
     "attr": "dependency:/nix/store/invm4qvc6cgnisygzm6c5g6ajw5dhcvb-systemd-minimal-libs-262.2.drv",
     "module": "nix_systemd_minimal_libs",
@@ -181696,53 +181697,137 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uchess"
   },
+  "uchmviewer": {
+    "attr": "uchmviewer",
+    "module": "nix_uchmviewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uchmviewer"
+  },
   "uci": {
-    "attr": "dependency:/nix/store/rqs1cip9h7d6dwwqk83bgv8p90bphw64-uci-0-unstable-2025-10-12.drv",
+    "attr": "uci",
     "module": "nix_uci",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uci"
   },
   "ucl": {
-    "attr": "dependency:/nix/store/4y1p00xgapqv7rz34n1p73bmchrwnv30-ucl-1.03.drv",
+    "attr": "ucl",
     "module": "nix_ucl",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ucl"
   },
+  "uclibc-ng": {
+    "attr": "uclibc-ng",
+    "module": "nix_uclibc_ng",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uclibc_ng"
+  },
+  "uclient": {
+    "attr": "uclient",
+    "module": "nix_uclient",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uclient"
+  },
   "ucode": {
-    "attr": "dependency:/nix/store/9ag4xiz5wf2mkvcwfakxarbl123b21zr-ucode-0.0.20250529.drv",
+    "attr": "ucode",
     "module": "nix_ucode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ucode"
   },
   "ucommon": {
-    "attr": "dependency:/nix/store/88qajxrydqi8ygl944ygjdip6ik3mvrw-ucommon-7.0.0.drv",
+    "attr": "ucommon",
     "module": "nix_ucommon",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ucommon"
   },
+  "ucon64": {
+    "attr": "ucon64",
+    "module": "nix_ucon64",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ucon64"
+  },
+  "ucs-fonts": {
+    "attr": "ucs-fonts",
+    "module": "nix_ucs_fonts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ucs_fonts"
+  },
+  "ucspi-tcp": {
+    "attr": "ucspi-tcp",
+    "module": "nix_ucspi_tcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ucspi_tcp"
+  },
   "ucto": {
-    "attr": "dependency:/nix/store/y14y6d4rxcz9fpnrr0yg928av7v7vvrl-ucto-0.37.drv",
+    "attr": "ucto",
     "module": "nix_ucto",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ucto"
   },
   "uctodata": {
-    "attr": "dependency:/nix/store/scbphhqxqph1hyf6yhrgyn0s188hm1x1-uctodata-0.11.drv",
+    "attr": "uctodata",
     "module": "nix_uctodata",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uctodata"
   },
   "ucx": {
-    "attr": "dependency:/nix/store/sp4qh749a5qxbjpd2azgzyps2wak2ix9-ucx-1.23.2.drv",
+    "attr": "ucx",
     "module": "nix_ucx",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ucx"
   },
+  "uddup": {
+    "attr": "uddup",
+    "module": "nix_uddup",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uddup"
+  },
   "udebug": {
-    "attr": "dependency:/nix/store/xwda70kcnik5nw5l2bxxnd6xswkng1zd-udebug-unstable-2025-09-28.drv",
+    "attr": "udebug",
     "module": "nix_udebug",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_udebug"
+  },
+  "udev-block-notify": {
+    "attr": "udev-block-notify",
+    "module": "nix_udev_block_notify",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udev_block_notify"
+  },
+  "udev-gothic": {
+    "attr": "udev-gothic",
+    "module": "nix_udev_gothic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udev_gothic"
+  },
+  "udev-gothic-nf": {
+    "attr": "udev-gothic-nf",
+    "module": "nix_udev_gothic_nf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udev_gothic_nf"
+  },
+  "udevil": {
+    "attr": "udevil",
+    "module": "nix_udevil",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udevil"
+  },
+  "udftools": {
+    "attr": "udftools",
+    "module": "nix_udftools",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udftools"
+  },
+  "udict": {
+    "attr": "udict",
+    "module": "nix_udict",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udict"
+  },
+  "udig": {
+    "attr": "udig",
+    "module": "nix_udig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_udig"
   },
   "udis86": {
     "attr": "dependency:/nix/store/43kmhrb02dlwrkv95pgysgn8kw941j58-udis86-1.7.2-unstable-2022-10-13.drv",

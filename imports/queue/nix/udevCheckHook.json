@@ -1,0 +1,55 @@
+{
+  "attr": "udevCheckHook",
+  "error": "udev-check-hook: Nix build hook (not a standalone package)",
+  "metadata": {
+    "attr": "udev-check-hook",
+    "availableOnHost": true,
+    "buildSystem": "gnu",
+    "dependencyGraph": {
+      "/nix/store/93f3332vbxr4wsnlm1bcyps09zkx6i5h-udev-check-hook.drv": {
+        "attr": "udev-check-hook",
+        "availableOnHost": true,
+        "buildSystem": "gnu",
+        "dependencies": [],
+        "description": "Check validity of udev rules in outputs",
+        "doCheck": false,
+        "dontInstallFonts": false,
+        "dontInstallWebfonts": false,
+        "drvPath": "/nix/store/93f3332vbxr4wsnlm1bcyps09zkx6i5h-udev-check-hook.drv",
+        "homepage": "",
+        "license": "MIT",
+        "name": "udev-check-hook",
+        "outputs": [
+          "out"
+        ],
+        "packageKind": "hook",
+        "platforms": [],
+        "pname": "udev-check-hook",
+        "source": null,
+        "sourceReason": "missing",
+        "sourceRoot": "",
+        "version": "26.05pre-git"
+      }
+    },
+    "description": "Check validity of udev rules in outputs",
+    "doCheck": false,
+    "dontInstallFonts": false,
+    "dontInstallWebfonts": false,
+    "drvPath": "/nix/store/93f3332vbxr4wsnlm1bcyps09zkx6i5h-udev-check-hook.drv",
+    "homepage": "",
+    "license": "MIT",
+    "name": "udev-check-hook",
+    "outputs": [
+      "out"
+    ],
+    "packageKind": "hook",
+    "platforms": [],
+    "pname": "udev-check-hook",
+    "source": null,
+    "sourceReason": "missing",
+    "sourceRoot": "",
+    "version": "26.05pre-git"
+  },
+  "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+  "status": "not-a-package"
+}

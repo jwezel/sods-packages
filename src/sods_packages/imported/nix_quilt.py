@@ -14,6 +14,7 @@ from sods_packages.imported.nix_gnugrep import nix_gnugrep
 from sods_packages.imported.nix_gnused import nix_gnused
 from sods.pkgs import patch
 from sods_packages.imported.nix_bash_interactive import nix_bash_interactive
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
 
 nix_quilt = package(
   name='quilt',
@@ -37,6 +38,7 @@ nix_quilt = package(
     nix_gnused,
     patch,
     nix_bash_interactive,
+    nix_libxcrypt,
   ),
   impure_host_toolchain=True,
   synopsis='Easily manage large numbers of patches',
