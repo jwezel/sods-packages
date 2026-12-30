@@ -82,6 +82,62 @@ from sods_packages.imported.nix_libxinerama import nix_libxinerama
 from sods_packages.imported.nix_libmad import nix_libmad
 from sods_packages.imported.nix_libmatroska import nix_libmatroska
 from sods_packages.imported.nix_libdc1394 import nix_libdc1394
+from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_libxdamage import nix_libxdamage
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_libxslt import nix_libxslt
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libice import nix_libice
+from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
+from sods_packages.imported.nix_libxcb_image import nix_libxcb_image
+from sods_packages.imported.nix_pango import nix_pango
+from sods_packages.imported.nix_attr import nix_attr
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libxrandr import nix_libxrandr
+from sods_packages.imported.nix_cups import nix_cups
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_gtk_3 import nix_gtk_3
+from sods_packages.imported.nix_speexdsp import nix_speexdsp
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_at_spi2_core import nix_at_spi2_core
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_libcap import nix_libcap
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_lndir import nix_lndir
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_qtquickcontrols import nix_qtquickcontrols
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_libusb import nix_libusb
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_qtdeclarative import nix_qtdeclarative
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
+from sods_packages.imported.nix_libtiff import nix_libtiff
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_gsettings_desktop_schemas import nix_gsettings_desktop_schemas
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_acl import nix_acl
+from sods_packages.imported.nix_gdk_pixbuf import nix_gdk_pixbuf
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_vlc = package(
   name='vlc',
@@ -175,6 +231,62 @@ nix_vlc = package(
     nix_libmad,
     nix_libmatroska,
     nix_libdc1394,
+    nix_libxcb_wm,
+    nix_pcre2,
+    nix_libxdamage,
+    nix_libtool,
+    nix_libxslt,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_expat,
+    nix_libice,
+    nix_libxcb_render_util,
+    nix_libxcb_image,
+    nix_pango,
+    nix_attr,
+    nix_brotli,
+    nix_gettext,
+    nix_libdrm,
+    nix_libxrandr,
+    nix_cups,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxkbcommon,
+    nix_gtk_3,
+    nix_speexdsp,
+    nix_libx11,
+    nix_lerc,
+    nix_icu4c,
+    nix_libxcursor,
+    nix_at_spi2_core,
+    nix_gmp_with_cxx,
+    nix_libxcomposite,
+    nix_libcap,
+    nix_graphite2,
+    nix_lndir,
+    nix_autoconf,
+    nix_qtquickcontrols,
+    nix_nettle,
+    nix_libusb,
+    nix_libxau,
+    nix_qtdeclarative,
+    nix_libxrender,
+    nix_abseil_cpp,
+    nix_libtiff,
+    nix_automake,
+    nix_openssl,
+    nix_gsettings_desktop_schemas,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libxi,
+    nix_libxfixes,
+    nix_libdeflate,
+    nix_acl,
+    nix_gdk_pixbuf,
+    nix_libxcb_util,
+    nix_libwebp,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Cross-platform media player and streaming server',

@@ -8,6 +8,7 @@ from sods.pkgs import flex
 from sods.pkgs import bison
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
 from sods_packages.imported.nix_libgpg_error import nix_libgpg_error
+from sods_packages.imported.nix_gnum4 import nix_gnum4
 
 nix_libaacs = package(
   name='libaacs',
@@ -24,6 +25,7 @@ nix_libaacs = package(
     bison,
     nix_libgcrypt,
     nix_libgpg_error,
+    nix_gnum4,
   ),
   impure_host_toolchain=True,
   synopsis='Library to access AACS protected Blu-Ray disks',

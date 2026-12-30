@@ -7,6 +7,28 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libkate import nix_libkate
 from sods_packages.imported.nix_pango import nix_pango
 from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_harfbuzz import nix_harfbuzz
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxft import nix_libxft
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_automake import nix_automake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_libtiger = package(
   name='libtiger',
@@ -22,6 +44,28 @@ nix_libtiger = package(
     nix_libkate,
     nix_pango,
     nix_cairo,
+    nix_libtool,
+    nix_gnum4,
+    nix_expat,
+    nix_brotli,
+    nix_gettext,
+    nix_harfbuzz,
+    nix_libxcb,
+    nix_libxft,
+    nix_libxext,
+    nix_freetype,
+    nix_libx11,
+    nix_graphite2,
+    nix_autoconf,
+    nix_libxau,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_automake,
+    nix_glib,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libpng_apng,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Rendering library for Kate streams using Pango and Cairo',

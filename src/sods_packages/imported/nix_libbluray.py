@@ -14,6 +14,10 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_openjdk import nix_openjdk
+from sods_packages.imported.nix_ant import nix_ant
+from sods_packages.imported.nix_libaacs import nix_libaacs
+from sods_packages.imported.nix_strip_nondeterminism import nix_strip_nondeterminism
 
 nix_libbluray = package(
   name='libbluray',
@@ -35,6 +39,10 @@ nix_libbluray = package(
     nix_libpng_apng,
     nix_libxml2,
     nix_ninja,
+    nix_openjdk,
+    nix_ant,
+    nix_libaacs,
+    nix_strip_nondeterminism,
   ),
   impure_host_toolchain=True,
   synopsis='Library to access Blu-Ray disks for video playback',

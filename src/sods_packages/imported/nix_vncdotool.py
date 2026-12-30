@@ -20,6 +20,13 @@ from sods_packages.imported.nix_automat import nix_automat
 from sods_packages.imported.nix_hyperlink import nix_hyperlink
 from sods_packages.imported.nix_constantly import nix_constantly
 from sods_packages.imported.nix_zope_interface import nix_zope_interface
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pexpect import nix_pexpect
+from sods_packages.imported.nix_ptyprocess import nix_ptyprocess
+from sods_packages.imported.nix_pyvirtualdisplay import nix_pyvirtualdisplay
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_vncdotool = package(
   name='vncdotool',
@@ -50,6 +57,13 @@ nix_vncdotool = package(
     nix_hyperlink,
     nix_constantly,
     nix_zope_interface,
+    nix_pygments,
+    nix_pluggy,
+    nix_iniconfig,
+    nix_pexpect,
+    nix_ptyprocess,
+    nix_pyvirtualdisplay,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Command line VNC client and Python library',
