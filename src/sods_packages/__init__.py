@@ -5007,6 +5007,7 @@ from sods_packages.imported.nix_aider_chat_help import nix_aider_chat_help
 from sods_packages.imported.nix_aider_chat_playwright import nix_aider_chat_playwright
 from sods_packages.imported.nix_aider_chat_playwright_browser_help_bedrock import nix_aider_chat_playwright_browser_help_bedrock
 from sods_packages.imported.nix_aiger import nix_aiger
+from sods_packages.imported.nix_aigpy import nix_aigpy
 from sods_packages.imported.nix_aiken import nix_aiken
 from sods_packages.imported.nix_aileron import nix_aileron
 from sods_packages.imported.nix_ain import nix_ain
@@ -28525,11 +28526,31 @@ from sods_packages.imported.nix_tibs import nix_tibs
 from sods_packages.imported.nix_tic_80 import nix_tic_80
 from sods_packages.imported.nix_ticcutils import nix_ticcutils
 from sods_packages.imported.nix_ticker import nix_ticker
+from sods_packages.imported.nix_tickrs import nix_tickrs
+from sods_packages.imported.nix_ticktick import nix_ticktick
+from sods_packages.imported.nix_tidal_dl import nix_tidal_dl
+from sods_packages.imported.nix_tidal_hifi import nix_tidal_hifi
 from sods_packages.imported.nix_tidalapi import nix_tidalapi
+from sods_packages.imported.nix_tiddit import nix_tiddit
+from sods_packages.imported.nix_tiddl import nix_tiddl
+from sods_packages.imported.nix_tiddlywiki import nix_tiddlywiki
+from sods_packages.imported.nix_tideways_cli import nix_tideways_cli
+from sods_packages.imported.nix_tideways_daemon import nix_tideways_daemon
+from sods_packages.imported.nix_tidy_viewer import nix_tidy_viewer
+from sods_packages.imported.nix_tidyp import nix_tidyp
 from sods_packages.imported.nix_tie import nix_tie
 from sods_packages.imported.nix_tifffile import nix_tifffile
+from sods_packages.imported.nix_tig import nix_tig
+from sods_packages.imported.nix_tigerbeetle import nix_tigerbeetle
+from sods_packages.imported.nix_tigerjython import nix_tigerjython
 from sods_packages.imported.nix_tigervnc import nix_tigervnc
+from sods_packages.imported.nix_tika import nix_tika
 from sods_packages.imported.nix_tiktoken import nix_tiktoken
+from sods_packages.imported.nix_tikz_editor import nix_tikz_editor
+from sods_packages.imported.nix_tikzit import nix_tikzit
+from sods_packages.imported.nix_tilda import nix_tilda
+from sods_packages.imported.nix_tile_downloader import nix_tile_downloader
+from sods_packages.imported.nix_tile38 import nix_tile38
 from sods_packages.imported.nix_tiledb import nix_tiledb
 from sods_packages.imported.nix_tilt import nix_tilt
 from sods_packages.imported.nix_timbl import nix_timbl
@@ -34374,6 +34395,7 @@ PACKAGES: Map[str, Package] = Map([
   ('aider-chat-playwright', nix_aider_chat_playwright),
   ('aider-chat-playwright-browser-help-bedrock', nix_aider_chat_playwright_browser_help_bedrock),
   ('aiger', nix_aiger),
+  ('aigpy', nix_aigpy),
   ('aiken', nix_aiken),
   ('aileron', nix_aileron),
   ('ain', nix_ain),
@@ -57892,11 +57914,31 @@ PACKAGES: Map[str, Package] = Map([
   ('tic-80', nix_tic_80),
   ('ticcutils', nix_ticcutils),
   ('ticker', nix_ticker),
+  ('tickrs', nix_tickrs),
+  ('ticktick', nix_ticktick),
+  ('tidal-dl', nix_tidal_dl),
+  ('tidal-hifi', nix_tidal_hifi),
   ('tidalapi', nix_tidalapi),
+  ('tiddit', nix_tiddit),
+  ('tiddl', nix_tiddl),
+  ('tiddlywiki', nix_tiddlywiki),
+  ('tideways-cli', nix_tideways_cli),
+  ('tideways-daemon', nix_tideways_daemon),
+  ('tidy-viewer', nix_tidy_viewer),
+  ('tidyp', nix_tidyp),
   ('tie', nix_tie),
   ('tifffile', nix_tifffile),
+  ('tig', nix_tig),
+  ('tigerbeetle', nix_tigerbeetle),
+  ('tigerjython', nix_tigerjython),
   ('tigervnc', nix_tigervnc),
+  ('tika', nix_tika),
   ('tiktoken', nix_tiktoken),
+  ('tikz-editor', nix_tikz_editor),
+  ('tikzit', nix_tikzit),
+  ('tilda', nix_tilda),
+  ('tile-downloader', nix_tile_downloader),
+  ('tile38', nix_tile38),
   ('tiledb', nix_tiledb),
   ('tilt', nix_tilt),
   ('timbl', nix_timbl),

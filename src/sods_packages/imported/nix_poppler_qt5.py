@@ -21,6 +21,51 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_openjpeg import nix_openjpeg
 from sods_packages.imported.nix_qtbase import nix_qtbase
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_libxcb_wm import nix_libxcb_wm
+from sods_packages.imported.nix_pcre2 import nix_pcre2
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_libxcb_keysyms import nix_libxcb_keysyms
+from sods_packages.imported.nix_libxslt import nix_libxslt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_libxcb_render_util import nix_libxcb_render_util
+from sods_packages.imported.nix_libxcb_image import nix_libxcb_image
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_libdrm import nix_libdrm
+from sods_packages.imported.nix_libxcb import nix_libxcb
+from sods_packages.imported.nix_libxext import nix_libxext
+from sods_packages.imported.nix_libxkbcommon import nix_libxkbcommon
+from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_lerc import nix_lerc
+from sods_packages.imported.nix_icu4c import nix_icu4c
+from sods_packages.imported.nix_libglvnd import nix_libglvnd
+from sods_packages.imported.nix_dbus import nix_dbus
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_libxcomposite import nix_libxcomposite
+from sods_packages.imported.nix_graphite2 import nix_graphite2
+from sods_packages.imported.nix_lndir import nix_lndir
+from sods_packages.imported.nix_systemd_minimal_libs import nix_systemd_minimal_libs
+from sods_packages.imported.nix_libxau import nix_libxau
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_nspr import nix_nspr
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
+from sods_packages.imported.nix_pixman import nix_pixman
+from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_libdeflate import nix_libdeflate
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_libxcb_util import nix_libxcb_util
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libwebp import nix_libwebp
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_poppler_qt5 = package(
   name='poppler-qt5',
@@ -50,6 +95,51 @@ nix_poppler_qt5 = package(
     nix_openjpeg,
     nix_qtbase,
     nix_libjpeg_turbo,
+    nix_libxcb_wm,
+    nix_pcre2,
+    nix_krb5,
+    nix_libxcb_keysyms,
+    nix_libxslt,
+    nix_expat,
+    nix_libxcb_render_util,
+    nix_libxcb_image,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_gettext,
+    nix_libdrm,
+    nix_libxcb,
+    nix_libxext,
+    nix_libxkbcommon,
+    nix_libx11,
+    nix_lerc,
+    nix_icu4c,
+    nix_libglvnd,
+    nix_dbus,
+    nix_libssh2,
+    nix_libpsl,
+    nix_libxcomposite,
+    nix_graphite2,
+    nix_lndir,
+    nix_systemd_minimal_libs,
+    nix_libxau,
+    nix_nghttp2,
+    nix_libxrender,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_cmake,
+    nix_nspr,
+    nix_xorgproto,
+    nix_pixman,
+    nix_libxi,
+    nix_libxfixes,
+    nix_nghttp3,
+    nix_libdeflate,
+    nix_libpng_apng,
+    nix_libxml2,
+    nix_libxcb_util,
+    nix_ninja,
+    nix_libwebp,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='PDF rendering library',

@@ -61,6 +61,25 @@ from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_font_util import nix_font_util
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_expat import nix_expat
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_freetype import nix_freetype
+from sods_packages.imported.nix_libxcursor import nix_libxcursor
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_fontconfig import nix_fontconfig
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_cairo import nix_cairo
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_libxinerama import nix_libxinerama
 
 nix_tigervnc = package(
   name='tigervnc',
@@ -131,6 +150,25 @@ nix_tigervnc = package(
     nix_ffmpeg,
     nix_font_util,
     nix_mesa_libgbm,
+    nix_krb5,
+    nix_gnum4,
+    nix_libxcrypt,
+    nix_expat,
+    nix_brotli,
+    nix_freetype,
+    nix_libxcursor,
+    nix_gmp_with_cxx,
+    nix_fontconfig,
+    nix_libxrender,
+    nix_cmake,
+    nix_glib,
+    nix_meson,
+    nix_cairo,
+    nix_python3,
+    nix_libpng_apng,
+    nix_ninja,
+    nix_libffi,
+    nix_libxinerama,
   ),
   impure_host_toolchain=True,
   synopsis='Fork of tightVNC, made in cooperation with VirtualGL',

@@ -30098,6 +30098,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_aiger"
   },
+  "aigpy": {
+    "attr": "dependency:/nix/store/cnf4qny58c078jvy9sh462ii0f5icwf2-python3.14-aigpy-2022.7.8.1.drv",
+    "module": "nix_aigpy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_aigpy"
+  },
   "aiken": {
     "attr": "aiken",
     "module": "nix_aiken",
@@ -175116,14 +175122,80 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ticker"
   },
+  "tickrs": {
+    "attr": "tickrs",
+    "module": "nix_tickrs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tickrs"
+  },
+  "ticktick": {
+    "attr": "ticktick",
+    "module": "nix_ticktick",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ticktick"
+  },
+  "tidal-dl": {
+    "attr": "tidal-dl",
+    "module": "nix_tidal_dl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tidal_dl"
+  },
+  "tidal-hifi": {
+    "attr": "tidal-hifi",
+    "module": "nix_tidal_hifi",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tidal_hifi"
+  },
   "tidalapi": {
     "attr": "dependency:/nix/store/h29633y2cikkxg83fg471d6k9b44scmb-python3.13-tidalapi-0.8.11.drv",
     "module": "nix_tidalapi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tidalapi"
   },
+  "tiddit": {
+    "attr": "tiddit",
+    "module": "nix_tiddit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tiddit"
+  },
+  "tiddl": {
+    "attr": "tiddl",
+    "module": "nix_tiddl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tiddl"
+  },
+  "tiddlywiki": {
+    "attr": "tiddlywiki",
+    "module": "nix_tiddlywiki",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tiddlywiki"
+  },
+  "tideways-cli": {
+    "attr": "tideways-cli",
+    "module": "nix_tideways_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tideways_cli"
+  },
+  "tideways-daemon": {
+    "attr": "tideways-daemon",
+    "module": "nix_tideways_daemon",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tideways_daemon"
+  },
+  "tidy-viewer": {
+    "attr": "tidy-viewer",
+    "module": "nix_tidy_viewer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tidy_viewer"
+  },
+  "tidyp": {
+    "attr": "tidyp",
+    "module": "nix_tidyp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tidyp"
+  },
   "tie": {
-    "attr": "dependency:/nix/store/a231qiq75h3855bwfffnl42yf7p6mb50-tie-2.4.drv",
+    "attr": "tie",
     "module": "nix_tie",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tie"
@@ -175134,17 +175206,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tifffile"
   },
+  "tig": {
+    "attr": "tig",
+    "module": "nix_tig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tig"
+  },
+  "tigerbeetle": {
+    "attr": "tigerbeetle",
+    "module": "nix_tigerbeetle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tigerbeetle"
+  },
+  "tigerjython": {
+    "attr": "tigerjython",
+    "module": "nix_tigerjython",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tigerjython"
+  },
   "tigervnc": {
-    "attr": "dependency:/nix/store/swv3nz7rf4zafhalfgi00qnh7h3a5i30-tigervnc-1.16.2.drv",
+    "attr": "tigervnc",
     "module": "nix_tigervnc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tigervnc"
+  },
+  "tika": {
+    "attr": "tika",
+    "module": "nix_tika",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tika"
   },
   "tiktoken": {
     "attr": "dependency:/nix/store/dxnd3zr3a81dcb6l6ag8iic5rkahwp5f-python3.14-tiktoken-0.12.0.drv",
     "module": "nix_tiktoken",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tiktoken"
+  },
+  "tikz-editor": {
+    "attr": "tikz-editor",
+    "module": "nix_tikz_editor",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tikz_editor"
+  },
+  "tikzit": {
+    "attr": "tikzit",
+    "module": "nix_tikzit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tikzit"
+  },
+  "tilda": {
+    "attr": "tilda",
+    "module": "nix_tilda",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tilda"
+  },
+  "tile-downloader": {
+    "attr": "tile-downloader",
+    "module": "nix_tile_downloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tile_downloader"
+  },
+  "tile38": {
+    "attr": "tile38",
+    "module": "nix_tile38",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tile38"
   },
   "tiledb": {
     "attr": "dependency:/nix/store/n5ja7156ga57xwf6slzi0khf7ixkyw10-tiledb-2.30.0.drv",
