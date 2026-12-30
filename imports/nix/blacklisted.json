@@ -2300,5 +2300,59 @@
       }
     },
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootRock64v2": {
+    "attr": "ubootRock64v2",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootRockPi4": {
+    "attr": "ubootRockPi4",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootRockPiE": {
+    "attr": "ubootRockPiE",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootRockPro64": {
+    "attr": "ubootRockPro64",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootSopine": {
+    "attr": "ubootSopine",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+  },
+  "ubootTuringRK1": {
+    "attr": "ubootTuringRK1",
+    "filter": {
+      "metadata.platforms": {
+        "startswith": "aarch"
+      }
+    },
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
   }
 }

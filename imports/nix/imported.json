@@ -49726,6 +49726,9 @@
     "variable": "nix_clib"
   },
   "click": {
+    "aliases": [
+      "ubports-click"
+    ],
     "attr": "click",
     "module": "nix_click",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -181594,8 +181597,50 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uboot_qemu_x86_defconfig"
   },
+  "uboot-tools-only_defconfig": {
+    "attr": "ubootTools",
+    "module": "nix_uboot_tools_only_defconfig",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uboot_tools_only_defconfig"
+  },
+  "ubpm": {
+    "attr": "ubpm",
+    "module": "nix_ubpm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ubpm"
+  },
+  "ubports-pdk": {
+    "attr": "ubports-pdk",
+    "module": "nix_ubports_pdk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ubports_pdk"
+  },
+  "ubridge": {
+    "attr": "ubridge",
+    "module": "nix_ubridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ubridge"
+  },
+  "ubuntu-classic": {
+    "attr": "ubuntu-classic",
+    "module": "nix_ubuntu_classic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ubuntu_classic"
+  },
+  "ubuntu-sans": {
+    "attr": "ubuntu-sans",
+    "module": "nix_ubuntu_sans",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ubuntu_sans"
+  },
+  "ubuntu-sans-mono": {
+    "attr": "ubuntu-sans-mono",
+    "module": "nix_ubuntu_sans_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ubuntu_sans_mono"
+  },
   "ubus": {
-    "attr": "dependency:/nix/store/2wxhq4gnhawvgqrc7vgqhjyf12ragk22-ubus-0-unstable-2025-10-17.drv",
+    "attr": "ubus",
     "module": "nix_ubus",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ubus"
@@ -181606,11 +181651,29 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uc_micro_py"
   },
+  "ucarp": {
+    "attr": "ucarp",
+    "module": "nix_ucarp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ucarp"
+  },
+  "ucblogo-code": {
+    "attr": "ucblogo",
+    "module": "nix_ucblogo_code",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ucblogo_code"
+  },
   "ucc": {
-    "attr": "dependency:/nix/store/0xphnsyqx77k16cymm5v544pvy3k0zlz-ucc-1.9.0.drv",
+    "attr": "ucc",
     "module": "nix_ucc",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ucc"
+  },
+  "ucg": {
+    "attr": "ucg",
+    "module": "nix_ucg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ucg"
   },
   "uchardet": {
     "aliases": [
@@ -181620,6 +181683,18 @@
     "module": "nix_uchardet",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_uchardet"
+  },
+  "uchecker": {
+    "attr": "uchecker",
+    "module": "nix_uchecker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uchecker"
+  },
+  "uchess": {
+    "attr": "uchess",
+    "module": "nix_uchess",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_uchess"
   },
   "uci": {
     "attr": "dependency:/nix/store/rqs1cip9h7d6dwwqk83bgv8p90bphw64-uci-0-unstable-2025-10-12.drv",

@@ -26,6 +26,27 @@ from sods_packages.imported.nix_cmake import nix_cmake
 from sods.pkgs import zstd
 from sods_packages.imported.nix_libtasn1 import nix_libtasn1
 from sods.pkgs import xz
+from sods_packages.imported.nix_Text_WrapI18N import nix_Text_WrapI18N
+from sods_packages.imported.nix_krb5 import nix_krb5
+from sods_packages.imported.nix_YAML_Tiny import nix_YAML_Tiny
+from sods_packages.imported.nix_libxcrypt import nix_libxcrypt
+from sods_packages.imported.nix_Class_Inspector import nix_Class_Inspector
+from sods_packages.imported.nix_publicsuffix_list import nix_publicsuffix_list
+from sods_packages.imported.nix_brotli import nix_brotli
+from sods_packages.imported.nix_MIME_Charset import nix_MIME_Charset
+from sods_packages.imported.nix_XS_Parse_Keyword import nix_XS_Parse_Keyword
+from sods_packages.imported.nix_SGMLSpm import nix_SGMLSpm
+from sods_packages.imported.nix_libssh2 import nix_libssh2
+from sods_packages.imported.nix_libpsl import nix_libpsl
+from sods_packages.imported.nix_Syntax_Keyword_Try import nix_Syntax_Keyword_Try
+from sods_packages.imported.nix_nghttp2 import nix_nghttp2
+from sods_packages.imported.nix_Text_CharWidth import nix_Text_CharWidth
+from sods_packages.imported.nix_Unicode_LineBreak import nix_Unicode_LineBreak
+from sods_packages.imported.nix_ngtcp2 import nix_ngtcp2
+from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nghttp3 import nix_nghttp3
+from sods_packages.imported.nix_File_ShareDir import nix_File_ShareDir
+from sods_packages.imported.nix_Pod_Parser import nix_Pod_Parser
 
 nix_apt = package(
   name='apt',
@@ -62,6 +83,27 @@ nix_apt = package(
     zstd,
     nix_libtasn1,
     xz,
+    nix_Text_WrapI18N,
+    nix_krb5,
+    nix_YAML_Tiny,
+    nix_libxcrypt,
+    nix_Class_Inspector,
+    nix_publicsuffix_list,
+    nix_brotli,
+    nix_MIME_Charset,
+    nix_XS_Parse_Keyword,
+    nix_SGMLSpm,
+    nix_libssh2,
+    nix_libpsl,
+    nix_Syntax_Keyword_Try,
+    nix_nghttp2,
+    nix_Text_CharWidth,
+    nix_Unicode_LineBreak,
+    nix_ngtcp2,
+    nix_openssl,
+    nix_nghttp3,
+    nix_File_ShareDir,
+    nix_Pod_Parser,
   ),
   impure_host_toolchain=True,
   synopsis='Command-line package management tools used on Debian-based systems',

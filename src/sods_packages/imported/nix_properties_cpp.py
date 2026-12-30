@@ -8,6 +8,7 @@ from sods_packages.imported.nix_doxygen import nix_doxygen
 from sods_packages.imported.nix_cmake_extras import nix_cmake_extras
 from sods_packages.imported.nix_gtest import nix_gtest
 from sods_packages.imported.nix_graphviz import nix_graphviz
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_properties_cpp = package(
   name='properties-cpp',
@@ -25,6 +26,7 @@ nix_properties_cpp = package(
     nix_cmake_extras,
     nix_gtest,
     nix_graphviz,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Very simple convenience library for handling properties and signals in C++11',

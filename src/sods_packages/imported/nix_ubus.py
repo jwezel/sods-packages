@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libjson import nix_libjson
 from sods_packages.imported.nix_libubox import nix_libubox
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_ubus = package(
   name='ubus',
@@ -24,6 +25,7 @@ nix_ubus = package(
   inputs=(
     nix_libjson,
     nix_libubox,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='OpenWrt system message/RPC bus',

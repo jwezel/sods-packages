@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_ustream_ssl import nix_ustream_ssl
 from sods_packages.imported.nix_json_c import nix_json_c
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_libubox = package(
   name='libubox',
@@ -24,6 +25,7 @@ nix_libubox = package(
   inputs=(
     nix_ustream_ssl,
     nix_json_c,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='C utility functions for OpenWrt',

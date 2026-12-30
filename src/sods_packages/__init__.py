@@ -29584,10 +29584,22 @@ from sods_packages.imported.nix_ubi_reader import nix_ubi_reader
 from sods_packages.imported.nix_ubidump import nix_ubidump
 from sods_packages.imported.nix_uboot_qemu_x86_64_defconfig import nix_uboot_qemu_x86_64_defconfig
 from sods_packages.imported.nix_uboot_qemu_x86_defconfig import nix_uboot_qemu_x86_defconfig
+from sods_packages.imported.nix_uboot_tools_only_defconfig import nix_uboot_tools_only_defconfig
+from sods_packages.imported.nix_ubpm import nix_ubpm
+from sods_packages.imported.nix_ubports_pdk import nix_ubports_pdk
+from sods_packages.imported.nix_ubridge import nix_ubridge
+from sods_packages.imported.nix_ubuntu_classic import nix_ubuntu_classic
+from sods_packages.imported.nix_ubuntu_sans import nix_ubuntu_sans
+from sods_packages.imported.nix_ubuntu_sans_mono import nix_ubuntu_sans_mono
 from sods_packages.imported.nix_ubus import nix_ubus
 from sods_packages.imported.nix_uc_micro_py import nix_uc_micro_py
+from sods_packages.imported.nix_ucarp import nix_ucarp
+from sods_packages.imported.nix_ucblogo_code import nix_ucblogo_code
 from sods_packages.imported.nix_ucc import nix_ucc
+from sods_packages.imported.nix_ucg import nix_ucg
 from sods_packages.imported.nix_uchardet import nix_uchardet
+from sods_packages.imported.nix_uchecker import nix_uchecker
+from sods_packages.imported.nix_uchess import nix_uchess
 from sods_packages.imported.nix_uci import nix_uci
 from sods_packages.imported.nix_ucl import nix_ucl
 from sods_packages.imported.nix_ucode import nix_ucode
@@ -59819,10 +59831,22 @@ PACKAGES: Map[str, Package] = Map([
   ('ubidump', nix_ubidump),
   ('uboot-qemu-x86_64_defconfig', nix_uboot_qemu_x86_64_defconfig),
   ('uboot-qemu-x86_defconfig', nix_uboot_qemu_x86_defconfig),
+  ('uboot-tools-only_defconfig', nix_uboot_tools_only_defconfig),
+  ('ubpm', nix_ubpm),
+  ('ubports-pdk', nix_ubports_pdk),
+  ('ubridge', nix_ubridge),
+  ('ubuntu-classic', nix_ubuntu_classic),
+  ('ubuntu-sans', nix_ubuntu_sans),
+  ('ubuntu-sans-mono', nix_ubuntu_sans_mono),
   ('ubus', nix_ubus),
   ('uc-micro-py', nix_uc_micro_py),
+  ('ucarp', nix_ucarp),
+  ('ucblogo-code', nix_ucblogo_code),
   ('ucc', nix_ucc),
+  ('ucg', nix_ucg),
   ('uchardet', nix_uchardet),
+  ('uchecker', nix_uchecker),
+  ('uchess', nix_uchess),
   ('uci', nix_uci),
   ('ucl', nix_ucl),
   ('ucode', nix_ucode),
