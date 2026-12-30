@@ -28308,6 +28308,7 @@ from sods_packages.imported.nix_terranix import nix_terranix
 from sods_packages.imported.nix_terrapin_scanner import nix_terrapin_scanner
 from sods_packages.imported.nix_terraria_server import nix_terraria_server
 from sods_packages.imported.nix_terrascan import nix_terrascan
+from sods_packages.imported.nix_terraspace import nix_terraspace
 from sods_packages.imported.nix_terser import nix_terser
 from sods_packages.imported.nix_tes3cmd import nix_tes3cmd
 from sods_packages.imported.nix_teseq import nix_teseq
@@ -57661,6 +57662,7 @@ PACKAGES: Map[str, Package] = Map([
   ('terrapin-scanner', nix_terrapin_scanner),
   ('terraria-server', nix_terraria_server),
   ('terrascan', nix_terrascan),
+  ('terraspace', nix_terraspace),
   ('terser', nix_terser),
   ('tes3cmd', nix_tes3cmd),
   ('teseq', nix_teseq),
