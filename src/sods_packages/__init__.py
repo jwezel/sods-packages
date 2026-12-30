@@ -5207,6 +5207,7 @@ from sods_packages.imported.nix_WmiLight import nix_WmiLight
 from sods_packages.imported.nix_X11 import nix_X11
 from sods_packages.imported.nix_X11_Protocol import nix_X11_Protocol
 from sods_packages.imported.nix_X11_XCB import nix_X11_XCB
+from sods_packages.imported.nix_XD import nix_XD
 from sods_packages.imported.nix_XML_DOM import nix_XML_DOM
 from sods_packages.imported.nix_XML_Descent import nix_XML_Descent
 from sods_packages.imported.nix_XML_Filter_BufferText import nix_XML_Filter_BufferText
@@ -31665,13 +31666,30 @@ from sods_packages.imported.nix_xclicker import nix_xclicker
 from sods_packages.imported.nix_xclip import nix_xclip
 from sods_packages.imported.nix_xclock import nix_xclock
 from sods_packages.imported.nix_xcmsdb import nix_xcmsdb
+from sods_packages.imported.nix_xcolor import nix_xcolor
+from sods_packages.imported.nix_xcompmgr import nix_xcompmgr
+from sods_packages.imported.nix_xcompose import nix_xcompose
+from sods_packages.imported.nix_xconq import nix_xconq
+from sods_packages.imported.nix_xconsole import nix_xconsole
+from sods_packages.imported.nix_xcowsay import nix_xcowsay
+from sods_packages.imported.nix_xcp import nix_xcp
+from sods_packages.imported.nix_xcpc import nix_xcpc
+from sods_packages.imported.nix_xcrawl3r import nix_xcrawl3r
+from sods_packages.imported.nix_xcruiser import nix_xcruiser
 from sods_packages.imported.nix_xcur2png import nix_xcur2png
+from sods_packages.imported.nix_xcursor_pro import nix_xcursor_pro
+from sods_packages.imported.nix_xcursor_themes import nix_xcursor_themes
+from sods_packages.imported.nix_xcursor_viewer import nix_xcursor_viewer
 from sods_packages.imported.nix_xcursorgen import nix_xcursorgen
+from sods_packages.imported.nix_xcwd import nix_xcwd
+from sods_packages.imported.nix_xdaliclock import nix_xdaliclock
+from sods_packages.imported.nix_xdcc_cli import nix_xdcc_cli
 from sods_packages.imported.nix_xdelta import nix_xdelta
 from sods_packages.imported.nix_xdg import nix_xdg
 from sods_packages.imported.nix_xdg_2_2_5 import nix_xdg_2_2_5
 from sods_packages.imported.nix_xdg_6_0_0 import nix_xdg_6_0_0
 from sods_packages.imported.nix_xdg_basedir import nix_xdg_basedir
+from sods_packages.imported.nix_xdg_dbus_proxy import nix_xdg_dbus_proxy
 from sods_packages.imported.nix_xdg_desktop_portal import nix_xdg_desktop_portal
 from sods_packages.imported.nix_xdg_desktop_portal_gtk import nix_xdg_desktop_portal_gtk
 from sods_packages.imported.nix_xdg_user_dirs import nix_xdg_user_dirs
@@ -37139,6 +37157,7 @@ PACKAGES: Map[str, Package] = Map([
   ('X11', nix_X11),
   ('X11-Protocol', nix_X11_Protocol),
   ('X11-XCB', nix_X11_XCB),
+  ('XD', nix_XD),
   ('XML-DOM', nix_XML_DOM),
   ('XML-Descent', nix_XML_Descent),
   ('XML-Filter-BufferText', nix_XML_Filter_BufferText),
@@ -63597,13 +63616,30 @@ PACKAGES: Map[str, Package] = Map([
   ('xclip', nix_xclip),
   ('xclock', nix_xclock),
   ('xcmsdb', nix_xcmsdb),
+  ('xcolor', nix_xcolor),
+  ('xcompmgr', nix_xcompmgr),
+  ('xcompose', nix_xcompose),
+  ('xconq', nix_xconq),
+  ('xconsole', nix_xconsole),
+  ('xcowsay', nix_xcowsay),
+  ('xcp', nix_xcp),
+  ('xcpc', nix_xcpc),
+  ('xcrawl3r', nix_xcrawl3r),
+  ('xcruiser', nix_xcruiser),
   ('xcur2png', nix_xcur2png),
+  ('xcursor-pro', nix_xcursor_pro),
+  ('xcursor-themes', nix_xcursor_themes),
+  ('xcursor-viewer', nix_xcursor_viewer),
   ('xcursorgen', nix_xcursorgen),
+  ('xcwd', nix_xcwd),
+  ('xdaliclock', nix_xdaliclock),
+  ('xdcc-cli', nix_xdcc_cli),
   ('xdelta', nix_xdelta),
   ('xdg', nix_xdg),
   ('xdg-2.2.5', nix_xdg_2_2_5),
   ('xdg-6.0.0', nix_xdg_6_0_0),
   ('xdg-basedir', nix_xdg_basedir),
+  ('xdg-dbus-proxy', nix_xdg_dbus_proxy),
   ('xdg-desktop-portal', nix_xdg_desktop_portal),
   ('xdg-desktop-portal-gtk', nix_xdg_desktop_portal_gtk),
   ('xdg-user-dirs', nix_xdg_user_dirs),
