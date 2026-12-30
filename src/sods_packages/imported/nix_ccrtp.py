@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_ucommon import nix_ucommon
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libgcrypt import nix_libgcrypt
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_nettle import nix_nettle
+from sods_packages.imported.nix_gnutls import nix_gnutls
 
 nix_ccrtp = package(
   name='ccrtp',
@@ -22,6 +25,9 @@ nix_ccrtp = package(
     nix_ucommon,
     nix_openssl,
     nix_libgcrypt,
+    nix_gmp_with_cxx,
+    nix_nettle,
+    nix_gnutls,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of the IETF real-time transport protocol (RTP)',

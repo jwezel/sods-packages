@@ -6,6 +6,10 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_asn1_encoding import nix_asn1_encoding
 from sods_packages.imported.nix_asn1_types import nix_asn1_types
+from sods_packages.imported.nix_hourglass import nix_hourglass
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_memory import nix_memory
+from sods_packages.imported.nix_basement import nix_basement
 
 nix_crypto_pubkey_types = package(
   name='crypto-pubkey-types',
@@ -20,6 +24,10 @@ nix_crypto_pubkey_types = package(
   inputs=(
     nix_asn1_encoding,
     nix_asn1_types,
+    nix_hourglass,
+    nix_ghc,
+    nix_memory,
+    nix_basement,
   ),
   impure_host_toolchain=True,
   synopsis='Generic cryptography Public keys algorithm types',

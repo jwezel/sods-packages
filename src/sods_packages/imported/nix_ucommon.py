@@ -5,6 +5,8 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_gnutls import nix_gnutls
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_nettle import nix_nettle
 
 nix_ucommon = package(
   name='ucommon',
@@ -18,6 +20,8 @@ nix_ucommon = package(
   build_system=gnu_build_system,
   inputs=(
     nix_gnutls,
+    nix_gmp_with_cxx,
+    nix_nettle,
   ),
   impure_host_toolchain=True,
   synopsis='C++ library to facilitate using C++ design patterns',

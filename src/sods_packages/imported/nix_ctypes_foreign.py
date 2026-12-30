@@ -12,6 +12,15 @@ from sods_packages.imported.nix_ounit2 import nix_ounit2
 from sods_packages.imported.nix_ocaml4_14_5_findlib import nix_ocaml4_14_5_findlib
 from sods_packages.imported.nix_ctypes import nix_ctypes
 from sods_packages.imported.nix_libffi import nix_libffi
+from sods_packages.imported.nix_lwt import nix_lwt
+from sods_packages.imported.nix_integers import nix_integers
+from sods_packages.imported.nix_ocaml import nix_ocaml
+from sods_packages.imported.nix_bigarray_compat import nix_bigarray_compat
+from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_libev import nix_libev
+from sods_packages.imported.nix_ocplib_endian import nix_ocplib_endian
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_ctypes_foreign = package(
   name='ctypes-foreign',
@@ -34,6 +43,15 @@ nix_ctypes_foreign = package(
     nix_ocaml4_14_5_findlib,
     nix_ctypes,
     nix_libffi,
+    nix_lwt,
+    nix_integers,
+    nix_ocaml,
+    nix_bigarray_compat,
+    nix_ocaml5_5_2_findlib,
+    nix_stdlib_shims,
+    nix_libev,
+    nix_ocplib_endian,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='Dynamic access to foreign C libraries using Ctypes',

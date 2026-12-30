@@ -5285,6 +5285,7 @@ from sods_packages.imported.nix_albert import nix_albert
 from sods_packages.imported.nix_albyhub import nix_albyhub
 from sods_packages.imported.nix_alcarin_tengwar import nix_alcarin_tengwar
 from sods_packages.imported.nix_alchemy import nix_alchemy
+from sods_packages.imported.nix_alcobar import nix_alcobar
 from sods_packages.imported.nix_alcom import nix_alcom
 from sods_packages.imported.nix_alcotest import nix_alcotest
 from sods_packages.imported.nix_alcotest_lwt import nix_alcotest_lwt
@@ -7267,6 +7268,7 @@ from sods_packages.imported.nix_byteable import nix_byteable
 from sods_packages.imported.nix_bytecode_viewer import nix_bytecode_viewer
 from sods_packages.imported.nix_byteorder import nix_byteorder
 from sods_packages.imported.nix_bytes import nix_bytes
+from sods_packages.imported.nix_bytesrw import nix_bytesrw
 from sods_packages.imported.nix_bytestring_lexing import nix_bytestring_lexing
 from sods_packages.imported.nix_bytestring_strict_builder import nix_bytestring_strict_builder
 from sods_packages.imported.nix_bytestring_to_vector import nix_bytestring_to_vector
@@ -7615,6 +7617,7 @@ from sods_packages.imported.nix_casa_types import nix_casa_types
 from sods_packages.imported.nix_casacore import nix_casacore
 from sods_packages.imported.nix_casacpp import nix_casacpp
 from sods_packages.imported.nix_casadi import nix_casadi
+from sods_packages.imported.nix_cascade import nix_cascade
 from sods_packages.imported.nix_cascadia_code import nix_cascadia_code
 from sods_packages.imported.nix_case_converter import nix_case_converter
 from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
@@ -14653,6 +14656,7 @@ from sods_packages.imported.nix_htmltest import nix_htmltest
 from sods_packages.imported.nix_htmlunit_driver_standalone import nix_htmlunit_driver_standalone
 from sods_packages.imported.nix_htmx_lsp import nix_htmx_lsp
 from sods_packages.imported.nix_htmx_lsp2 import nix_htmx_lsp2
+from sods_packages.imported.nix_htoml_megaparsec import nix_htoml_megaparsec
 from sods_packages.imported.nix_htop import nix_htop
 from sods_packages.imported.nix_htop_vim import nix_htop_vim
 from sods_packages.imported.nix_htpdate import nix_htpdate
@@ -15797,6 +15801,7 @@ from sods_packages.imported.nix_js_of_ocaml import nix_js_of_ocaml
 from sods_packages.imported.nix_js_of_ocaml_compiler import nix_js_of_ocaml_compiler
 from sods_packages.imported.nix_js_of_ocaml_lwt import nix_js_of_ocaml_lwt
 from sods_packages.imported.nix_js_of_ocaml_ppx import nix_js_of_ocaml_ppx
+from sods_packages.imported.nix_js_of_ocaml_toplevel import nix_js_of_ocaml_toplevel
 from sods_packages.imported.nix_jsbeautifier import nix_jsbeautifier
 from sods_packages.imported.nix_jsdoc import nix_jsdoc
 from sods_packages.imported.nix_jshint import nix_jshint
@@ -15855,6 +15860,7 @@ from sods_packages.imported.nix_jsonschema_cli import nix_jsonschema_cli
 from sods_packages.imported.nix_jsonschema_path import nix_jsonschema_path
 from sods_packages.imported.nix_jsonschema_rs import nix_jsonschema_rs
 from sods_packages.imported.nix_jsonschema_specifications import nix_jsonschema_specifications
+from sods_packages.imported.nix_jsont import nix_jsont
 from sods_packages.imported.nix_jsonwatch import nix_jsonwatch
 from sods_packages.imported.nix_jspecify import nix_jspecify
 from sods_packages.imported.nix_jst_config import nix_jst_config
@@ -21340,6 +21346,7 @@ from sods_packages.imported.nix_ocaml5_5_2_apron import nix_ocaml5_5_2_apron
 from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
 from sods_packages.imported.nix_ocaml5_5_2_b0 import nix_ocaml5_5_2_b0
 from sods_packages.imported.nix_ocaml5_5_2_bos import nix_ocaml5_5_2_bos
+from sods_packages.imported.nix_ocaml5_5_2_brr import nix_ocaml5_5_2_brr
 from sods_packages.imported.nix_ocaml5_5_2_camlidl import nix_ocaml5_5_2_camlidl
 from sods_packages.imported.nix_ocaml5_5_2_camlp5 import nix_ocaml5_5_2_camlp5
 from sods_packages.imported.nix_ocaml5_5_2_camlzip import nix_ocaml5_5_2_camlzip
@@ -29407,8 +29414,30 @@ from sods_packages.imported.nix_tuxguitar import nix_tuxguitar
 from sods_packages.imported.nix_tuxmux import nix_tuxmux
 from sods_packages.imported.nix_tuxpaint import nix_tuxpaint
 from sods_packages.imported.nix_tuxtype import nix_tuxtype
+from sods_packages.imported.nix_tuxvdmtool import nix_tuxvdmtool
+from sods_packages.imported.nix_tv import nix_tv
+from sods_packages.imported.nix_tvbrowser import nix_tvbrowser
+from sods_packages.imported.nix_tvm import nix_tvm
+from sods_packages.imported.nix_tvnamer import nix_tvnamer
+from sods_packages.imported.nix_tw import nix_tw
+from sods_packages.imported.nix_twa import nix_twa
 from sods_packages.imported.nix_twain import nix_twain
+from sods_packages.imported.nix_tweag_credential_helper import nix_tweag_credential_helper
+from sods_packages.imported.nix_tweak import nix_tweak
+from sods_packages.imported.nix_tweego import nix_tweego
+from sods_packages.imported.nix_tweeny import nix_tweeny
+from sods_packages.imported.nix_tweet_hs import nix_tweet_hs
+from sods_packages.imported.nix_twelf import nix_twelf
+from sods_packages.imported.nix_twemoji_color_font import nix_twemoji_color_font
+from sods_packages.imported.nix_twenty import nix_twenty
+from sods_packages.imported.nix_twig_language_server import nix_twig_language_server
+from sods_packages.imported.nix_twiggy import nix_twiggy
+from sods_packages.imported.nix_twilight import nix_twilight
+from sods_packages.imported.nix_twilight_kde import nix_twilight_kde
+from sods_packages.imported.nix_twilio_cli import nix_twilio_cli
 from sods_packages.imported.nix_twine import nix_twine
+from sods_packages.imported.nix_twingate import nix_twingate
+from sods_packages.imported.nix_twinkle import nix_twinkle
 from sods_packages.imported.nix_twisted import nix_twisted
 from sods_packages.imported.nix_twolame import nix_twolame
 from sods_packages.imported.nix_txaio import nix_txaio
@@ -29417,6 +29446,7 @@ from sods_packages.imported.nix_txt2tags import nix_txt2tags
 from sods_packages.imported.nix_txtorcon import nix_txtorcon
 from sods_packages.imported.nix_ty import nix_ty
 from sods_packages.imported.nix_typed_process import nix_typed_process
+from sods_packages.imported.nix_typegist import nix_typegist
 from sods_packages.imported.nix_typeguard import nix_typeguard
 from sods_packages.imported.nix_typer import nix_typer
 from sods_packages.imported.nix_typerep import nix_typerep
@@ -29976,6 +30006,7 @@ from sods_packages.imported.nix_xvidcore import nix_xvidcore
 from sods_packages.imported.nix_xwayland import nix_xwayland
 from sods_packages.imported.nix_xwininfo import nix_xwininfo
 from sods_packages.imported.nix_xxhash import nix_xxhash
+from sods_packages.imported.nix_xxhash_0_2 import nix_xxhash_0_2
 from sods_packages.imported.nix_xxhash_3_8_1 import nix_xxhash_3_8_1
 from sods_packages.imported.nix_xylib import nix_xylib
 from sods_packages.imported.nix_xyzservices import nix_xyzservices
@@ -35387,6 +35418,7 @@ PACKAGES: Map[str, Package] = Map([
   ('albyhub', nix_albyhub),
   ('alcarin-tengwar', nix_alcarin_tengwar),
   ('alchemy', nix_alchemy),
+  ('alcobar', nix_alcobar),
   ('alcom', nix_alcom),
   ('alcotest', nix_alcotest),
   ('alcotest-lwt', nix_alcotest_lwt),
@@ -37369,6 +37401,7 @@ PACKAGES: Map[str, Package] = Map([
   ('bytecode-viewer', nix_bytecode_viewer),
   ('byteorder', nix_byteorder),
   ('bytes', nix_bytes),
+  ('bytesrw', nix_bytesrw),
   ('bytestring-lexing', nix_bytestring_lexing),
   ('bytestring-strict-builder', nix_bytestring_strict_builder),
   ('bytestring-to-vector', nix_bytestring_to_vector),
@@ -37717,6 +37750,7 @@ PACKAGES: Map[str, Package] = Map([
   ('casacore', nix_casacore),
   ('casacpp', nix_casacpp),
   ('casadi', nix_casadi),
+  ('cascade', nix_cascade),
   ('cascadia-code', nix_cascadia_code),
   ('case-converter', nix_case_converter),
   ('case-insensitive', nix_case_insensitive),
@@ -44755,6 +44789,7 @@ PACKAGES: Map[str, Package] = Map([
   ('htmlunit-driver-standalone', nix_htmlunit_driver_standalone),
   ('htmx-lsp', nix_htmx_lsp),
   ('htmx-lsp2', nix_htmx_lsp2),
+  ('htoml-megaparsec', nix_htoml_megaparsec),
   ('htop', nix_htop),
   ('htop-vim', nix_htop_vim),
   ('htpdate', nix_htpdate),
@@ -45899,6 +45934,7 @@ PACKAGES: Map[str, Package] = Map([
   ('js_of_ocaml-compiler', nix_js_of_ocaml_compiler),
   ('js_of_ocaml-lwt', nix_js_of_ocaml_lwt),
   ('js_of_ocaml-ppx', nix_js_of_ocaml_ppx),
+  ('js_of_ocaml-toplevel', nix_js_of_ocaml_toplevel),
   ('jsbeautifier', nix_jsbeautifier),
   ('jsdoc', nix_jsdoc),
   ('jshint', nix_jshint),
@@ -45957,6 +45993,7 @@ PACKAGES: Map[str, Package] = Map([
   ('jsonschema-path', nix_jsonschema_path),
   ('jsonschema-rs', nix_jsonschema_rs),
   ('jsonschema-specifications', nix_jsonschema_specifications),
+  ('jsont', nix_jsont),
   ('jsonwatch', nix_jsonwatch),
   ('jspecify', nix_jspecify),
   ('jst-config', nix_jst_config),
@@ -51442,6 +51479,7 @@ PACKAGES: Map[str, Package] = Map([
   ('ocaml5.5.2-astring', nix_ocaml5_5_2_astring),
   ('ocaml5.5.2-b0', nix_ocaml5_5_2_b0),
   ('ocaml5.5.2-bos', nix_ocaml5_5_2_bos),
+  ('ocaml5.5.2-brr', nix_ocaml5_5_2_brr),
   ('ocaml5.5.2-camlidl', nix_ocaml5_5_2_camlidl),
   ('ocaml5.5.2-camlp5', nix_ocaml5_5_2_camlp5),
   ('ocaml5.5.2-camlzip', nix_ocaml5_5_2_camlzip),
@@ -59509,8 +59547,30 @@ PACKAGES: Map[str, Package] = Map([
   ('tuxmux', nix_tuxmux),
   ('tuxpaint', nix_tuxpaint),
   ('tuxtype', nix_tuxtype),
+  ('tuxvdmtool', nix_tuxvdmtool),
+  ('tv', nix_tv),
+  ('tvbrowser', nix_tvbrowser),
+  ('tvm', nix_tvm),
+  ('tvnamer', nix_tvnamer),
+  ('tw', nix_tw),
+  ('twa', nix_twa),
   ('twain', nix_twain),
+  ('tweag-credential-helper', nix_tweag_credential_helper),
+  ('tweak', nix_tweak),
+  ('tweego', nix_tweego),
+  ('tweeny', nix_tweeny),
+  ('tweet-hs', nix_tweet_hs),
+  ('twelf', nix_twelf),
+  ('twemoji-color-font', nix_twemoji_color_font),
+  ('twenty', nix_twenty),
+  ('twig-language-server', nix_twig_language_server),
+  ('twiggy', nix_twiggy),
+  ('twilight', nix_twilight),
+  ('twilight-kde', nix_twilight_kde),
+  ('twilio-cli', nix_twilio_cli),
   ('twine', nix_twine),
+  ('twingate', nix_twingate),
+  ('twinkle', nix_twinkle),
   ('twisted', nix_twisted),
   ('twolame', nix_twolame),
   ('txaio', nix_txaio),
@@ -59519,6 +59579,7 @@ PACKAGES: Map[str, Package] = Map([
   ('txtorcon', nix_txtorcon),
   ('ty', nix_ty),
   ('typed-process', nix_typed_process),
+  ('typegist', nix_typegist),
   ('typeguard', nix_typeguard),
   ('typer', nix_typer),
   ('typerep', nix_typerep),
@@ -60078,6 +60139,7 @@ PACKAGES: Map[str, Package] = Map([
   ('xwayland', nix_xwayland),
   ('xwininfo', nix_xwininfo),
   ('xxhash', nix_xxhash),
+  ('xxhash-0.2', nix_xxhash_0_2),
   ('xxhash-3.8.1', nix_xxhash_3_8_1),
   ('xylib', nix_xylib),
   ('xyzservices', nix_xyzservices),

@@ -11,6 +11,27 @@ from sods_packages.imported.nix_tagged import nix_tagged
 from sods_packages.imported.nix_test_framework import nix_test_framework
 from sods_packages.imported.nix_test_framework_quickcheck2 import nix_test_framework_quickcheck2
 from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_regex_posix import nix_regex_posix
+from sods_packages.imported.nix_hourglass import nix_hourglass
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_ansi_wl_pprint import nix_ansi_wl_pprint
+from sods_packages.imported.nix_hostname import nix_hostname
+from sods_packages.imported.nix_prettyprinter_compat_ansi_wl_pprint import nix_prettyprinter_compat_ansi_wl_pprint
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_memory import nix_memory
+from sods_packages.imported.nix_asn1_encoding import nix_asn1_encoding
+from sods_packages.imported.nix_entropy import nix_entropy
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_asn1_types import nix_asn1_types
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_regex_base import nix_regex_base
+from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_basement import nix_basement
+from sods_packages.imported.nix_xml import nix_xml
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_RSA = package(
   name='RSA',
@@ -30,6 +51,27 @@ nix_RSA = package(
     nix_test_framework,
     nix_test_framework_quickcheck2,
     nix_QuickCheck,
+    nix_regex_posix,
+    nix_hourglass,
+    nix_prettyprinter_ansi_terminal,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_ansi_wl_pprint,
+    nix_hostname,
+    nix_prettyprinter_compat_ansi_wl_pprint,
+    nix_splitmix,
+    nix_memory,
+    nix_asn1_encoding,
+    nix_entropy,
+    nix_random,
+    nix_asn1_types,
+    nix_prettyprinter,
+    nix_regex_base,
+    nix_cereal,
+    nix_basement,
+    nix_xml,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='Implementation of RSA, using the padding schemes of PKCS#1 v2.1.',

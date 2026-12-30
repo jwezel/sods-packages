@@ -8,6 +8,8 @@ from sods.pkgs import sqlite
 from sods_packages.imported.nix_pnpm_11_27_0 import nix_pnpm_11_27_0
 from sods.pkgs import zstd
 from sods_packages.imported.nix_nodejs_24_22_3 import nix_nodejs_24_22_3
+from sods_packages.imported.nix_pnpm import nix_pnpm
+from sods_packages.imported.nix_nodejs import nix_nodejs
 
 nix_svgo = package(
   name='svgo',
@@ -26,6 +28,8 @@ nix_svgo = package(
     nix_pnpm_11_27_0,
     zstd,
     nix_nodejs_24_22_3,
+    nix_pnpm,
+    nix_nodejs,
   ),
   impure_host_toolchain=True,
   synopsis='Node.js tool for optimizing SVG files',

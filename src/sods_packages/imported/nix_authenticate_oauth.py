@@ -14,6 +14,31 @@ from sods_packages.imported.nix_base64_bytestring import nix_base64_bytestring
 from sods_packages.imported.nix_random import nix_random
 from sods_packages.imported.nix_RSA import nix_RSA
 from sods_packages.imported.nix_blaze_builder import nix_blaze_builder
+from sods_packages.imported.nix_hourglass import nix_hourglass
+from sods_packages.imported.nix_crypto_api import nix_crypto_api
+from sods_packages.imported.nix_network_uri import nix_network_uri
+from sods_packages.imported.nix_appar import nix_appar
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_cookie import nix_cookie
+from sods_packages.imported.nix_streaming_commons import nix_streaming_commons
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_mime_types import nix_mime_types
+from sods_packages.imported.nix_hashable import nix_hashable
+from sods_packages.imported.nix_iproute import nix_iproute
+from sods_packages.imported.nix_async import nix_async
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_memory import nix_memory
+from sods_packages.imported.nix_asn1_encoding import nix_asn1_encoding
+from sods_packages.imported.nix_entropy import nix_entropy
+from sods_packages.imported.nix_asn1_types import nix_asn1_types
+from sods_packages.imported.nix_network import nix_network
+from sods_packages.imported.nix_cereal import nix_cereal
+from sods_packages.imported.nix_basement import nix_basement
+from sods_packages.imported.nix_unordered_containers import nix_unordered_containers
+from sods_packages.imported.nix_byteorder import nix_byteorder
+from sods_packages.imported.nix_th_compat import nix_th_compat
+from sods_packages.imported.nix_data_default_class import nix_data_default_class
+from sods_packages.imported.nix_case_insensitive import nix_case_insensitive
 
 nix_authenticate_oauth = package(
   name='authenticate-oauth',
@@ -36,6 +61,31 @@ nix_authenticate_oauth = package(
     nix_random,
     nix_RSA,
     nix_blaze_builder,
+    nix_hourglass,
+    nix_crypto_api,
+    nix_network_uri,
+    nix_appar,
+    nix_ghc,
+    nix_cookie,
+    nix_streaming_commons,
+    nix_tagged,
+    nix_mime_types,
+    nix_hashable,
+    nix_iproute,
+    nix_async,
+    nix_splitmix,
+    nix_memory,
+    nix_asn1_encoding,
+    nix_entropy,
+    nix_asn1_types,
+    nix_network,
+    nix_cereal,
+    nix_basement,
+    nix_unordered_containers,
+    nix_byteorder,
+    nix_th_compat,
+    nix_data_default_class,
+    nix_case_insensitive,
   ),
   impure_host_toolchain=True,
   synopsis='Library to authenticate with OAuth for Haskell web applications',

@@ -8,6 +8,19 @@ from sods_packages.imported.nix_hourglass import nix_hourglass
 from sods_packages.imported.nix_asn1_types import nix_asn1_types
 from sods_packages.imported.nix_tasty_quickcheck import nix_tasty_quickcheck
 from sods_packages.imported.nix_tasty import nix_tasty
+from sods_packages.imported.nix_prettyprinter_ansi_terminal import nix_prettyprinter_ansi_terminal
+from sods_packages.imported.nix_ghc import nix_ghc
+from sods_packages.imported.nix_ansi_terminal import nix_ansi_terminal
+from sods_packages.imported.nix_tagged import nix_tagged
+from sods_packages.imported.nix_splitmix import nix_splitmix
+from sods_packages.imported.nix_memory import nix_memory
+from sods_packages.imported.nix_optparse_applicative import nix_optparse_applicative
+from sods_packages.imported.nix_random import nix_random
+from sods_packages.imported.nix_prettyprinter import nix_prettyprinter
+from sods_packages.imported.nix_basement import nix_basement
+from sods_packages.imported.nix_QuickCheck import nix_QuickCheck
+from sods_packages.imported.nix_ansi_terminal_types import nix_ansi_terminal_types
+from sods_packages.imported.nix_colour import nix_colour
 
 nix_asn1_encoding = package(
   name='asn1-encoding',
@@ -24,6 +37,19 @@ nix_asn1_encoding = package(
     nix_asn1_types,
     nix_tasty_quickcheck,
     nix_tasty,
+    nix_prettyprinter_ansi_terminal,
+    nix_ghc,
+    nix_ansi_terminal,
+    nix_tagged,
+    nix_splitmix,
+    nix_memory,
+    nix_optparse_applicative,
+    nix_random,
+    nix_prettyprinter,
+    nix_basement,
+    nix_QuickCheck,
+    nix_ansi_terminal_types,
+    nix_colour,
   ),
   impure_host_toolchain=True,
   synopsis='ASN1 data reader and writer in RAW, BER and DER forms',
