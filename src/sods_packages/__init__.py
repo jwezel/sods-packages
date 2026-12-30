@@ -16247,6 +16247,7 @@ from sods_packages.imported.nix_krusader import nix_krusader
 from sods_packages.imported.nix_kryoflux import nix_kryoflux
 from sods_packages.imported.nix_kryoptic import nix_kryoptic
 from sods_packages.imported.nix_kryptor import nix_kryptor
+from sods_packages.imported.nix_ksanecore import nix_ksanecore
 from sods_packages.imported.nix_kscreenlocker import nix_kscreenlocker
 from sods_packages.imported.nix_kseexpr import nix_kseexpr
 from sods_packages.imported.nix_kservice import nix_kservice
@@ -17155,6 +17156,7 @@ from sods_packages.imported.nix_libjxl import nix_libjxl
 from sods_packages.imported.nix_libkate import nix_libkate
 from sods_packages.imported.nix_libkazv import nix_libkazv
 from sods_packages.imported.nix_libkcapi import nix_libkcapi
+from sods_packages.imported.nix_libkcddb import nix_libkcddb
 from sods_packages.imported.nix_libkdcraw import nix_libkdcraw
 from sods_packages.imported.nix_libkexiv2 import nix_libkexiv2
 from sods_packages.imported.nix_libkeyfinder import nix_libkeyfinder
@@ -17165,6 +17167,7 @@ from sods_packages.imported.nix_libkrun_sev import nix_libkrun_sev
 from sods_packages.imported.nix_libkrun_tdx import nix_libkrun_tdx
 from sods_packages.imported.nix_libkrunfw import nix_libkrunfw
 from sods_packages.imported.nix_libks import nix_libks
+from sods_packages.imported.nix_libksane import nix_libksane
 from sods_packages.imported.nix_libksba import nix_libksba
 from sods_packages.imported.nix_libkscreen import nix_libkscreen
 from sods_packages.imported.nix_libksi import nix_libksi
@@ -28175,12 +28178,27 @@ from sods_packages.imported.nix_telepathy_glib import nix_telepathy_glib
 from sods_packages.imported.nix_telepathy_idle import nix_telepathy_idle
 from sods_packages.imported.nix_telepathy_mission_control import nix_telepathy_mission_control
 from sods_packages.imported.nix_teleport import nix_teleport
+from sods_packages.imported.nix_telepresence import nix_telepresence
+from sods_packages.imported.nix_telepresence2 import nix_telepresence2
+from sods_packages.imported.nix_teleprompter import nix_teleprompter
+from sods_packages.imported.nix_teler import nix_teler
+from sods_packages.imported.nix_telescope import nix_telescope
+from sods_packages.imported.nix_television import nix_television
+from sods_packages.imported.nix_tell_me_your_secrets import nix_tell_me_your_secrets
+from sods_packages.imported.nix_teller import nix_teller
+from sods_packages.imported.nix_tellico import nix_tellico
+from sods_packages.imported.nix_temper_usb import nix_temper_usb
 from sods_packages.imported.nix_templ import nix_templ
 from sods_packages.imported.nix_templ_foks import nix_templ_foks
 from sods_packages.imported.nix_template_glib import nix_template_glib
 from sods_packages.imported.nix_template_haskell_compat_v0208 import nix_template_haskell_compat_v0208
 from sods_packages.imported.nix_template_haskell_lift import nix_template_haskell_lift
+from sods_packages.imported.nix_tempo import nix_tempo
 from sods_packages.imported.nix_tempora import nix_tempora
+from sods_packages.imported.nix_tempora_lgc import nix_tempora_lgc
+from sods_packages.imported.nix_temporal import nix_temporal
+from sods_packages.imported.nix_temporal_cli import nix_temporal_cli
+from sods_packages.imported.nix_temporal_ui_server import nix_temporal_ui_server
 from sods_packages.imported.nix_temporal_capi import nix_temporal_capi
 from sods_packages.imported.nix_temporary import nix_temporary
 from sods_packages.imported.nix_temurin_bin import nix_temurin_bin
@@ -45353,6 +45371,7 @@ PACKAGES: Map[str, Package] = Map([
   ('kryoflux', nix_kryoflux),
   ('kryoptic', nix_kryoptic),
   ('kryptor', nix_kryptor),
+  ('ksanecore', nix_ksanecore),
   ('kscreenlocker', nix_kscreenlocker),
   ('kseexpr', nix_kseexpr),
   ('kservice', nix_kservice),
@@ -46261,6 +46280,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libkate', nix_libkate),
   ('libkazv', nix_libkazv),
   ('libkcapi', nix_libkcapi),
+  ('libkcddb', nix_libkcddb),
   ('libkdcraw', nix_libkdcraw),
   ('libkexiv2', nix_libkexiv2),
   ('libkeyfinder', nix_libkeyfinder),
@@ -46271,6 +46291,7 @@ PACKAGES: Map[str, Package] = Map([
   ('libkrun-tdx', nix_libkrun_tdx),
   ('libkrunfw', nix_libkrunfw),
   ('libks', nix_libks),
+  ('libksane', nix_libksane),
   ('libksba', nix_libksba),
   ('libkscreen', nix_libkscreen),
   ('libksi', nix_libksi),
@@ -57281,12 +57302,27 @@ PACKAGES: Map[str, Package] = Map([
   ('telepathy-idle', nix_telepathy_idle),
   ('telepathy-mission-control', nix_telepathy_mission_control),
   ('teleport', nix_teleport),
+  ('telepresence', nix_telepresence),
+  ('telepresence2', nix_telepresence2),
+  ('teleprompter', nix_teleprompter),
+  ('teler', nix_teler),
+  ('telescope', nix_telescope),
+  ('television', nix_television),
+  ('tell-me-your-secrets', nix_tell_me_your_secrets),
+  ('teller', nix_teller),
+  ('tellico', nix_tellico),
+  ('temper-usb', nix_temper_usb),
   ('templ', nix_templ),
   ('templ-foks', nix_templ_foks),
   ('template-glib', nix_template_glib),
   ('template-haskell-compat-v0208', nix_template_haskell_compat_v0208),
   ('template-haskell-lift', nix_template_haskell_lift),
+  ('tempo', nix_tempo),
   ('tempora', nix_tempora),
+  ('tempora-lgc', nix_tempora_lgc),
+  ('temporal', nix_temporal),
+  ('temporal-cli', nix_temporal_cli),
+  ('temporal-ui-server', nix_temporal_ui_server),
   ('temporal_capi', nix_temporal_capi),
   ('temporary', nix_temporary),
   ('temurin-bin', nix_temurin_bin),

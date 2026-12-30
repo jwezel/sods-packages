@@ -4,6 +4,7 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import cmake_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_xdg_utils_cxx = package(
   name='xdg-utils-cxx',
@@ -16,6 +17,9 @@ nix_xdg_utils_cxx = package(
     directory=True,
   ),
   build_system=cmake_build_system,
+  inputs=(
+    nix_cmake,
+  ),
   impure_host_toolchain=True,
   synopsis='Implementation of the FreeDesktop specifications to be used in c++ projects',
   home_page='https://github.com/azubieta/xdg-utils-cxx',

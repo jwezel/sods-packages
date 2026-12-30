@@ -4,38 +4,52 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods.pkgs import bzip2
+from sods_packages.imported.nix_expat import nix_expat
 from sods.pkgs import zlib
+from sods_packages.imported.nix_brotli import nix_brotli
 from sods_packages.imported.nix_libxtst import nix_libxtst
 from sods_packages.imported.nix_libxext import nix_libxext
 from sods_packages.imported.nix_freetype import nix_freetype
 from sods_packages.imported.nix_libx11 import nix_libx11
 from sods_packages.imported.nix_gcc import nix_gcc
+from sods_packages.imported.nix_libxau import nix_libxau
 from sods_packages.imported.nix_fontconfig import nix_fontconfig
 from sods_packages.imported.nix_libxrender import nix_libxrender
 from sods_packages.imported.nix_alsa_lib import nix_alsa_lib
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 from sods_packages.imported.nix_libxi import nix_libxi
+from sods_packages.imported.nix_libxfixes import nix_libxfixes
+from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 
 nix_temurin_bin = package(
   name='temurin-bin',
-  version='11.0.32',
+  version='21.0.13.1',
   source=origin(
-    name='OpenJDK11U-jdk_x64_linux_hotspot_11.0.32.1_1.tar.gz',
-    sha256='1385iblxiq3k3naixk6nwz5gbwgmw41l6lxsabc3cp9jgj46hgsw',
-    url='https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.32.1%2B1/OpenJDK11U-jdk_x64_linux_hotspot_11.0.32.1_1.tar.gz',
+    name='OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz',
+    sha256='0bi2yry9rpgwga6mm627fjky2spjxzdqa7kj5cxnjykfmvwr72mv',
+    url='https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz',
   ),
   build_system=gnu_build_system,
   phases=gnu_build_system.phases.skip('check'),
   inputs=(
+    bzip2,
+    nix_expat,
     zlib,
+    nix_brotli,
     nix_libxtst,
     nix_libxext,
     nix_freetype,
     nix_libx11,
     nix_gcc,
+    nix_libxau,
     nix_fontconfig,
     nix_libxrender,
     nix_alsa_lib,
+    nix_xorgproto,
     nix_libxi,
+    nix_libxfixes,
+    nix_libpng_apng,
   ),
   impure_host_toolchain=True,
   synopsis='Eclipse Temurin, prebuilt OpenJDK binary',

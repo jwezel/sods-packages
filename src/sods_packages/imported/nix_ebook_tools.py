@@ -6,6 +6,7 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_libzip import nix_libzip
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_ebook_tools = package(
   name='ebook-tools',
@@ -20,6 +21,7 @@ nix_ebook_tools = package(
   inputs=(
     nix_libzip,
     nix_libxml2,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Tools and library for dealing with various ebook file formats',

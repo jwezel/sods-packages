@@ -11,6 +11,12 @@ from sods.pkgs import bison
 from sods_packages.imported.nix_glib_2_90_1 import nix_glib_2_90_1
 from sods_packages.imported.nix_gi_docgen import nix_gi_docgen
 from sods_packages.imported.nix_vala import nix_vala
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_glib import nix_glib
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
+from sods_packages.imported.nix_libffi import nix_libffi
 
 nix_template_glib = package(
   name='template-glib',
@@ -30,6 +36,12 @@ nix_template_glib = package(
     nix_glib_2_90_1,
     nix_gi_docgen,
     nix_vala,
+    nix_gnum4,
+    nix_glib,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
+    nix_libffi,
   ),
   impure_host_toolchain=True,
   synopsis='Library for template expansion which supports calling into GObject Introspection from templates',

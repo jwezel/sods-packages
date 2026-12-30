@@ -99389,6 +99389,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_kryptor"
   },
+  "ksanecore": {
+    "attr": "dependency:/nix/store/82fdabvpxrlpdf7jrlj1mvy9gy1p1q9s-ksanecore-26.12.0.drv",
+    "module": "nix_ksanecore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ksanecore"
+  },
   "kscreenlocker": {
     "attr": "dependency:/nix/store/6sc3msdmhf6lzi3nr4nhzm4qfx9f4miw-kscreenlocker-6.8.4.drv",
     "module": "nix_kscreenlocker",
@@ -105005,6 +105011,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libkcapi"
   },
+  "libkcddb": {
+    "attr": "dependency:/nix/store/6ig1a1m5bnfsni3xl6k1w470hi96bg7m-libkcddb-26.12.0.drv",
+    "module": "nix_libkcddb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libkcddb"
+  },
   "libkdcraw": {
     "attr": "dependency:/nix/store/0ri67m5n5151i61g6mdpq74nvrq9qb87-libkdcraw-26.12.0.drv",
     "module": "nix_libkdcraw",
@@ -105064,6 +105076,12 @@
     "module": "nix_libks",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_libks"
+  },
+  "libksane": {
+    "attr": "dependency:/nix/store/8kykgkzx6y3s729pgs5c4y3y1qvqy5c4-libksane-26.12.0.drv",
+    "module": "nix_libksane",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_libksane"
   },
   "libksba": {
     "attr": "libksba",
@@ -172929,13 +172947,76 @@
     "variable": "nix_telepathy_mission_control"
   },
   "teleport": {
+    "aliases": [
+      "teleport_18"
+    ],
     "attr": "teleport",
     "module": "nix_teleport",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_teleport"
   },
+  "telepresence": {
+    "attr": "telepresence",
+    "module": "nix_telepresence",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telepresence"
+  },
+  "telepresence2": {
+    "attr": "telepresence2",
+    "module": "nix_telepresence2",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telepresence2"
+  },
+  "teleprompter": {
+    "attr": "teleprompter",
+    "module": "nix_teleprompter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teleprompter"
+  },
+  "teler": {
+    "attr": "teler",
+    "module": "nix_teler",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teler"
+  },
+  "telescope": {
+    "attr": "telescope",
+    "module": "nix_telescope",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_telescope"
+  },
+  "television": {
+    "attr": "television",
+    "module": "nix_television",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_television"
+  },
+  "tell-me-your-secrets": {
+    "attr": "tell-me-your-secrets",
+    "module": "nix_tell_me_your_secrets",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tell_me_your_secrets"
+  },
+  "teller": {
+    "attr": "teller",
+    "module": "nix_teller",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_teller"
+  },
+  "tellico": {
+    "attr": "tellico",
+    "module": "nix_tellico",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tellico"
+  },
+  "temper-usb": {
+    "attr": "temper-usb",
+    "module": "nix_temper_usb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_temper_usb"
+  },
   "templ": {
-    "attr": "dependency:/nix/store/gbw5wwzpcxi044h61wbvipl2k7mfx9sp-templ-0.3.1118.drv",
+    "attr": "templ",
     "module": "nix_templ",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_templ"
@@ -172947,7 +173028,7 @@
     "variable": "nix_templ_foks"
   },
   "template-glib": {
-    "attr": "dependency:/nix/store/ngcx5jsz2d70rmn7mw70aq7pr294j3ri-template-glib-3.40.0.drv",
+    "attr": "template-glib",
     "module": "nix_template_glib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_template_glib"
@@ -172964,14 +173045,44 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_template_haskell_lift"
   },
+  "tempo": {
+    "attr": "tempo",
+    "module": "nix_tempo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tempo"
+  },
   "tempora": {
     "attr": "dependency:/nix/store/61pkqa1h03g6wzakxqqnfp9cbncsizsf-python3.14-tempora-5.8.1.drv",
     "module": "nix_tempora",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tempora"
   },
+  "tempora-lgc": {
+    "attr": "tempora_lgc",
+    "module": "nix_tempora_lgc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tempora_lgc"
+  },
+  "temporal": {
+    "attr": "temporal",
+    "module": "nix_temporal",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_temporal"
+  },
+  "temporal-cli": {
+    "attr": "temporal-cli",
+    "module": "nix_temporal_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_temporal_cli"
+  },
+  "temporal-ui-server": {
+    "attr": "temporal-ui-server",
+    "module": "nix_temporal_ui_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_temporal_ui_server"
+  },
   "temporal_capi": {
-    "attr": "dependency:/nix/store/ggdi0dijg85rvbmdcgij3ji3jiczili8-temporal_capi-0.2.6.drv",
+    "attr": "temporal_capi",
     "module": "nix_temporal_capi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_temporal_capi"
@@ -172984,10 +173095,13 @@
   },
   "temurin-bin": {
     "aliases": [
-      "openjdk17-bootstrap",
-      "openjdk8-bootstrap"
+      "temurin-bin-11",
+      "temurin-bin-17",
+      "temurin-bin-21",
+      "temurin-bin-25",
+      "temurin-bin-26"
     ],
-    "attr": "openjdk11-bootstrap",
+    "attr": "temurin-bin",
     "module": "nix_temurin_bin",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_temurin_bin"

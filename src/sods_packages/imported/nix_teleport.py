@@ -7,6 +7,7 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libfido2 import nix_libfido2
 from sods_packages.imported.nix_go_1_26_12 import nix_go_1_26_12
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_go import nix_go
 
 nix_teleport = package(
   name='teleport',
@@ -25,6 +26,7 @@ nix_teleport = package(
     nix_libfido2,
     nix_go_1_26_12,
     nix_openssl,
+    nix_go,
   ),
   impure_host_toolchain=True,
   synopsis='Certificate authority and access plane for SSH, Kubernetes, web applications, and databases',
