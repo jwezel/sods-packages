@@ -30982,10 +30982,33 @@ from sods_packages.imported.nix_waypaper import nix_waypaper
 from sods_packages.imported.nix_waypaper_engine import nix_waypaper_engine
 from sods_packages.imported.nix_waypipe import nix_waypipe
 from sods_packages.imported.nix_wayqt import nix_wayqt
+from sods_packages.imported.nix_wayscriber import nix_wayscriber
+from sods_packages.imported.nix_wayshot import nix_wayshot
+from sods_packages.imported.nix_wayst import nix_wayst
+from sods_packages.imported.nix_waytator import nix_waytator
+from sods_packages.imported.nix_waytrogen import nix_waytrogen
+from sods_packages.imported.nix_wayvnc import nix_wayvnc
+from sods_packages.imported.nix_wayvr import nix_wayvr
+from sods_packages.imported.nix_waywall import nix_waywall
+from sods_packages.imported.nix_wazero import nix_wazero
+from sods_packages.imported.nix_wb32_dfu_updater import nix_wb32_dfu_updater
+from sods_packages.imported.nix_wbg import nix_wbg
+from sods_packages.imported.nix_wbox import nix_wbox
+from sods_packages.imported.nix_wcalc import nix_wcalc
+from sods_packages.imported.nix_wcc import nix_wcc
+from sods_packages.imported.nix_wch_isp import nix_wch_isp
+from sods_packages.imported.nix_wchisp import nix_wchisp
 from sods_packages.imported.nix_wcmatch import nix_wcmatch
 from sods_packages.imported.nix_wcpg import nix_wcpg
 from sods_packages.imported.nix_wcslib import nix_wcslib
 from sods_packages.imported.nix_wcwidth import nix_wcwidth
+from sods_packages.imported.nix_wdiff import nix_wdiff
+from sods_packages.imported.nix_wdisplays import nix_wdisplays
+from sods_packages.imported.nix_wdt import nix_wdt
+from sods_packages.imported.nix_wealthfolio import nix_wealthfolio
+from sods_packages.imported.nix_wealthfolio_server import nix_wealthfolio_server
+from sods_packages.imported.nix_weasis import nix_weasis
+from sods_packages.imported.nix_weather import nix_weather
 from sods_packages.imported.nix_webadmin import nix_webadmin
 from sods_packages.imported.nix_webassets import nix_webassets
 from sods_packages.imported.nix_webauthn import nix_webauthn
@@ -62344,10 +62367,33 @@ PACKAGES: Map[str, Package] = Map([
   ('waypaper-engine', nix_waypaper_engine),
   ('waypipe', nix_waypipe),
   ('wayqt', nix_wayqt),
+  ('wayscriber', nix_wayscriber),
+  ('wayshot', nix_wayshot),
+  ('wayst', nix_wayst),
+  ('waytator', nix_waytator),
+  ('waytrogen', nix_waytrogen),
+  ('wayvnc', nix_wayvnc),
+  ('wayvr', nix_wayvr),
+  ('waywall', nix_waywall),
+  ('wazero', nix_wazero),
+  ('wb32-dfu-updater', nix_wb32_dfu_updater),
+  ('wbg', nix_wbg),
+  ('wbox', nix_wbox),
+  ('wcalc', nix_wcalc),
+  ('wcc', nix_wcc),
+  ('wch-isp', nix_wch_isp),
+  ('wchisp', nix_wchisp),
   ('wcmatch', nix_wcmatch),
   ('wcpg', nix_wcpg),
   ('wcslib', nix_wcslib),
   ('wcwidth', nix_wcwidth),
+  ('wdiff', nix_wdiff),
+  ('wdisplays', nix_wdisplays),
+  ('wdt', nix_wdt),
+  ('wealthfolio', nix_wealthfolio),
+  ('wealthfolio-server', nix_wealthfolio_server),
+  ('weasis', nix_weasis),
+  ('weather', nix_weather),
   ('webadmin', nix_webadmin),
   ('webassets', nix_webassets),
   ('webauthn', nix_webauthn),

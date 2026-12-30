@@ -15,6 +15,9 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
 from sods_packages.imported.nix_ffmpeg import nix_ffmpeg
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_gmp_with_cxx import nix_gmp_with_cxx
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_neatvnc = package(
   name='neatvnc',
@@ -39,6 +42,9 @@ nix_neatvnc = package(
     nix_libjpeg_turbo,
     nix_ffmpeg,
     nix_mesa_libgbm,
+    nix_gmp_with_cxx,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='VNC server library',

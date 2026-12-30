@@ -6,6 +6,10 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods.pkgs import zlib
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_libspng = package(
   name='libspng',
@@ -22,6 +26,10 @@ nix_libspng = package(
   inputs=(
     zlib,
     nix_libpng_apng,
+    nix_cmake,
+    nix_meson,
+    nix_python3,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Simple, modern libpng alternative',

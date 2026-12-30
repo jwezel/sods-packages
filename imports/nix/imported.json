@@ -190193,6 +190193,102 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wayqt"
   },
+  "wayscriber": {
+    "attr": "wayscriber",
+    "module": "nix_wayscriber",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayscriber"
+  },
+  "wayshot": {
+    "attr": "wayshot",
+    "module": "nix_wayshot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayshot"
+  },
+  "wayst": {
+    "attr": "wayst",
+    "module": "nix_wayst",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayst"
+  },
+  "waytator": {
+    "attr": "waytator",
+    "module": "nix_waytator",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waytator"
+  },
+  "waytrogen": {
+    "attr": "waytrogen",
+    "module": "nix_waytrogen",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waytrogen"
+  },
+  "wayvnc": {
+    "attr": "wayvnc",
+    "module": "nix_wayvnc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayvnc"
+  },
+  "wayvr": {
+    "attr": "wayvr",
+    "module": "nix_wayvr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayvr"
+  },
+  "waywall": {
+    "attr": "waywall",
+    "module": "nix_waywall",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waywall"
+  },
+  "wazero": {
+    "attr": "wazero",
+    "module": "nix_wazero",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wazero"
+  },
+  "wb32-dfu-updater": {
+    "attr": "wb32-dfu-updater",
+    "module": "nix_wb32_dfu_updater",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wb32_dfu_updater"
+  },
+  "wbg": {
+    "attr": "wbg",
+    "module": "nix_wbg",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wbg"
+  },
+  "wbox": {
+    "attr": "wbox",
+    "module": "nix_wbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wbox"
+  },
+  "wcalc": {
+    "attr": "wcalc",
+    "module": "nix_wcalc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wcalc"
+  },
+  "wcc": {
+    "attr": "wcc",
+    "module": "nix_wcc",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wcc"
+  },
+  "wch-isp": {
+    "attr": "wch-isp",
+    "module": "nix_wch_isp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wch_isp"
+  },
+  "wchisp": {
+    "attr": "wchisp",
+    "module": "nix_wchisp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wchisp"
+  },
   "wcmatch": {
     "attr": "dependency:/nix/store/cpvps6f37p05qjbwzkhaknsxdydjmhmq-python3.14-wcmatch-10.2.1.drv",
     "module": "nix_wcmatch",
@@ -190200,13 +190296,13 @@
     "variable": "nix_wcmatch"
   },
   "wcpg": {
-    "attr": "dependency:/nix/store/2vlk89pvxlb56drqcrizz74c223isdh5-wcpg-0.9.drv",
+    "attr": "wcpg",
     "module": "nix_wcpg",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wcpg"
   },
   "wcslib": {
-    "attr": "dependency:/nix/store/lr0wfbkarac4yrl81r0px9s7z2m38qwg-wcslib-8.10.drv",
+    "attr": "wcslib",
     "module": "nix_wcslib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wcslib"
@@ -190216,6 +190312,48 @@
     "module": "nix_wcwidth",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wcwidth"
+  },
+  "wdiff": {
+    "attr": "wdiff",
+    "module": "nix_wdiff",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wdiff"
+  },
+  "wdisplays": {
+    "attr": "wdisplays",
+    "module": "nix_wdisplays",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wdisplays"
+  },
+  "wdt": {
+    "attr": "wdt",
+    "module": "nix_wdt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wdt"
+  },
+  "wealthfolio": {
+    "attr": "wealthfolio",
+    "module": "nix_wealthfolio",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wealthfolio"
+  },
+  "wealthfolio-server": {
+    "attr": "wealthfolio-server",
+    "module": "nix_wealthfolio_server",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wealthfolio_server"
+  },
+  "weasis": {
+    "attr": "weasis",
+    "module": "nix_weasis",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weasis"
+  },
+  "weather": {
+    "attr": "weather",
+    "module": "nix_weather",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_weather"
   },
   "webadmin": {
     "attr": "stalwart-webadmin",
