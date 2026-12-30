@@ -178643,23 +178643,132 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_transformers_compat"
   },
+  "transgui": {
+    "attr": "transgui",
+    "module": "nix_transgui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_transgui"
+  },
+  "transifex-cli": {
+    "attr": "transifex-cli",
+    "module": "nix_transifex_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_transifex_cli"
+  },
+  "transito": {
+    "attr": "transito",
+    "module": "nix_transito",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_transito"
+  },
+  "translate-shell": {
+    "attr": "translate-shell",
+    "module": "nix_translate_shell",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_translate_shell"
+  },
+  "translatelocally": {
+    "attr": "translatelocally",
+    "module": "nix_translatelocally",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_translatelocally"
+  },
+  "translatepy": {
+    "attr": "translatepy",
+    "module": "nix_translatepy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_translatepy"
+  },
   "transmission": {
+    "aliases": [
+      "transmission_4",
+      "transmission_4-gtk",
+      "transmission_4-qt",
+      "transmission_4-qt5",
+      "transmission_4-qt6"
+    ],
     "attr": "libtransmission_4",
     "module": "nix_transmission",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_transmission"
   },
+  "transmission-remote-gtk": {
+    "attr": "transmission-remote-gtk",
+    "module": "nix_transmission_remote_gtk",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_transmission_remote_gtk"
+  },
+  "transmission-rss": {
+    "attr": "transmission-rss",
+    "module": "nix_transmission_rss",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_transmission_rss"
+  },
+  "transset": {
+    "attr": "transset",
+    "module": "nix_transset",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_transset"
+  },
   "trash-cli": {
-    "attr": "dependency:/nix/store/hjs9xnsfi7g3lidaj4y4vfb4qknrc6wk-trash-cli-0.26.9.29.drv",
+    "attr": "trash-cli",
     "module": "nix_trash_cli",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_trash_cli"
   },
+  "trashy": {
+    "attr": "trashy",
+    "module": "nix_trashy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trashy"
+  },
+  "traverso": {
+    "attr": "traverso",
+    "module": "nix_traverso",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_traverso"
+  },
+  "tray-tui": {
+    "attr": "tray-tui",
+    "module": "nix_tray_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tray_tui"
+  },
+  "trayscale": {
+    "attr": "trayscale",
+    "module": "nix_trayscale",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trayscale"
+  },
+  "trdl-client": {
+    "attr": "trdl-client",
+    "module": "nix_trdl_client",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trdl_client"
+  },
+  "trdsql": {
+    "attr": "trdsql",
+    "module": "nix_trdsql",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trdsql"
+  },
   "tre": {
-    "attr": "dependency:/nix/store/8piq5d2hgjr89bsb2vbmqachbcn0kyva-tre-0.9.0.drv",
+    "attr": "tre",
     "module": "nix_tre",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tre"
+  },
+  "tre-command": {
+    "attr": "tre-command",
+    "module": "nix_tre_command",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tre_command"
+  },
+  "trealla": {
+    "attr": "trealla",
+    "module": "nix_trealla",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_trealla"
   },
   "tree-sitter": {
     "attr": "dependency:/nix/store/dsy3cwd29f3fi5n8qwylzas16pd874gs-tree-sitter-0.27.1.drv",

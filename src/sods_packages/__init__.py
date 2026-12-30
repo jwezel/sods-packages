@@ -29104,9 +29104,26 @@ from sods_packages.imported.nix_transcrypt import nix_transcrypt
 from sods_packages.imported.nix_transfer_sh import nix_transfer_sh
 from sods_packages.imported.nix_transformers_base import nix_transformers_base
 from sods_packages.imported.nix_transformers_compat import nix_transformers_compat
+from sods_packages.imported.nix_transgui import nix_transgui
+from sods_packages.imported.nix_transifex_cli import nix_transifex_cli
+from sods_packages.imported.nix_transito import nix_transito
+from sods_packages.imported.nix_translate_shell import nix_translate_shell
+from sods_packages.imported.nix_translatelocally import nix_translatelocally
+from sods_packages.imported.nix_translatepy import nix_translatepy
 from sods_packages.imported.nix_transmission import nix_transmission
+from sods_packages.imported.nix_transmission_remote_gtk import nix_transmission_remote_gtk
+from sods_packages.imported.nix_transmission_rss import nix_transmission_rss
+from sods_packages.imported.nix_transset import nix_transset
 from sods_packages.imported.nix_trash_cli import nix_trash_cli
+from sods_packages.imported.nix_trashy import nix_trashy
+from sods_packages.imported.nix_traverso import nix_traverso
+from sods_packages.imported.nix_tray_tui import nix_tray_tui
+from sods_packages.imported.nix_trayscale import nix_trayscale
+from sods_packages.imported.nix_trdl_client import nix_trdl_client
+from sods_packages.imported.nix_trdsql import nix_trdsql
 from sods_packages.imported.nix_tre import nix_tre
+from sods_packages.imported.nix_tre_command import nix_tre_command
+from sods_packages.imported.nix_trealla import nix_trealla
 from sods_packages.imported.nix_tree_sitter import nix_tree_sitter
 from sods_packages.imported.nix_tree_sitter_0_25_2 import nix_tree_sitter_0_25_2
 from sods_packages.imported.nix_tree_sitter_html import nix_tree_sitter_html
@@ -58949,9 +58966,26 @@ PACKAGES: Map[str, Package] = Map([
   ('transfer-sh', nix_transfer_sh),
   ('transformers-base', nix_transformers_base),
   ('transformers-compat', nix_transformers_compat),
+  ('transgui', nix_transgui),
+  ('transifex-cli', nix_transifex_cli),
+  ('transito', nix_transito),
+  ('translate-shell', nix_translate_shell),
+  ('translatelocally', nix_translatelocally),
+  ('translatepy', nix_translatepy),
   ('transmission', nix_transmission),
+  ('transmission-remote-gtk', nix_transmission_remote_gtk),
+  ('transmission-rss', nix_transmission_rss),
+  ('transset', nix_transset),
   ('trash-cli', nix_trash_cli),
+  ('trashy', nix_trashy),
+  ('traverso', nix_traverso),
+  ('tray-tui', nix_tray_tui),
+  ('trayscale', nix_trayscale),
+  ('trdl-client', nix_trdl_client),
+  ('trdsql', nix_trdsql),
   ('tre', nix_tre),
+  ('tre-command', nix_tre_command),
+  ('trealla', nix_trealla),
   ('tree-sitter', nix_tree_sitter),
   ('tree-sitter-0.25.2', nix_tree_sitter_0_25_2),
   ('tree-sitter-html', nix_tree_sitter_html),
