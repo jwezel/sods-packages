@@ -5045,6 +5045,10 @@ from sods_packages.imported.nix_Vezel_Cathode import nix_Vezel_Cathode
 from sods_packages.imported.nix_Vezel_Cathode_Common import nix_Vezel_Cathode_Common
 from sods_packages.imported.nix_Vezel_Cathode_Extensions import nix_Vezel_Cathode_Extensions
 from sods_packages.imported.nix_Vezel_Zig_Toolsets_linux_x64 import nix_Vezel_Zig_Toolsets_linux_x64
+from sods_packages.imported.nix_Vial import nix_Vial
+from sods_packages.imported.nix_VictoriaLogs import nix_VictoriaLogs
+from sods_packages.imported.nix_VictoriaMetrics import nix_VictoriaMetrics
+from sods_packages.imported.nix_VictoriaTraces import nix_VictoriaTraces
 from sods_packages.imported.nix_Vortice_D3DCompiler import nix_Vortice_D3DCompiler
 from sods_packages.imported.nix_Vortice_DXGI import nix_Vortice_DXGI
 from sods_packages.imported.nix_Vortice_Direct3D11 import nix_Vortice_Direct3D11
@@ -30445,7 +30449,27 @@ from sods_packages.imported.nix_vhdl_ls import nix_vhdl_ls
 from sods_packages.imported.nix_vhost_device_sound import nix_vhost_device_sound
 from sods_packages.imported.nix_vhost_device_vsock import nix_vhost_device_vsock
 from sods_packages.imported.nix_vhs import nix_vhs
+from sods_packages.imported.nix_vi_mongo import nix_vi_mongo
+from sods_packages.imported.nix_via import nix_via
+from sods_packages.imported.nix_viber import nix_viber
+from sods_packages.imported.nix_vibrantLinux import nix_vibrantLinux
+from sods_packages.imported.nix_vice import nix_vice
+from sods_packages.imported.nix_viceroy import nix_viceroy
+from sods_packages.imported.nix_vicinae import nix_vicinae
+from sods_packages.imported.nix_victor_mono import nix_victor_mono
 from sods_packages.imported.nix_vid_stab import nix_vid_stab
+from sods_packages.imported.nix_vidcutter import nix_vidcutter
+from sods_packages.imported.nix_viddy import nix_viddy
+from sods_packages.imported.nix_video_compare import nix_video_compare
+from sods_packages.imported.nix_video_downloader import nix_video_downloader
+from sods_packages.imported.nix_video_trimmer import nix_video_trimmer
+from sods_packages.imported.nix_video2x import nix_video2x
+from sods_packages.imported.nix_vidmerger import nix_vidmerger
+from sods_packages.imported.nix_viennarna import nix_viennarna
+from sods_packages.imported.nix_viewnior_gtk3 import nix_viewnior_gtk3
+from sods_packages.imported.nix_viewres import nix_viewres
+from sods_packages.imported.nix_vifm import nix_vifm
+from sods_packages.imported.nix_vifm_full import nix_vifm_full
 from sods_packages.imported.nix_vigra import nix_vigra
 from sods_packages.imported.nix_vim import nix_vim
 from sods_packages.imported.nix_vim_full import nix_vim_full
@@ -35953,6 +35977,10 @@ PACKAGES: Map[str, Package] = Map([
   ('Vezel.Cathode.Common', nix_Vezel_Cathode_Common),
   ('Vezel.Cathode.Extensions', nix_Vezel_Cathode_Extensions),
   ('Vezel.Zig.Toolsets.linux-x64', nix_Vezel_Zig_Toolsets_linux_x64),
+  ('Vial', nix_Vial),
+  ('VictoriaLogs', nix_VictoriaLogs),
+  ('VictoriaMetrics', nix_VictoriaMetrics),
+  ('VictoriaTraces', nix_VictoriaTraces),
   ('Vortice.D3DCompiler', nix_Vortice_D3DCompiler),
   ('Vortice.DXGI', nix_Vortice_DXGI),
   ('Vortice.Direct3D11', nix_Vortice_Direct3D11),
@@ -61353,7 +61381,27 @@ PACKAGES: Map[str, Package] = Map([
   ('vhost-device-sound', nix_vhost_device_sound),
   ('vhost-device-vsock', nix_vhost_device_vsock),
   ('vhs', nix_vhs),
+  ('vi-mongo', nix_vi_mongo),
+  ('via', nix_via),
+  ('viber', nix_viber),
+  ('vibrantLinux', nix_vibrantLinux),
+  ('vice', nix_vice),
+  ('viceroy', nix_viceroy),
+  ('vicinae', nix_vicinae),
+  ('victor-mono', nix_victor_mono),
   ('vid.stab', nix_vid_stab),
+  ('vidcutter', nix_vidcutter),
+  ('viddy', nix_viddy),
+  ('video-compare', nix_video_compare),
+  ('video-downloader', nix_video_downloader),
+  ('video-trimmer', nix_video_trimmer),
+  ('video2x', nix_video2x),
+  ('vidmerger', nix_vidmerger),
+  ('viennarna', nix_viennarna),
+  ('viewnior-gtk3', nix_viewnior_gtk3),
+  ('viewres', nix_viewres),
+  ('vifm', nix_vifm),
+  ('vifm-full', nix_vifm_full),
   ('vigra', nix_vigra),
   ('vim', nix_vim),
   ('vim-full', nix_vim_full),

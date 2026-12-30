@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_glibc_locales import nix_glibc_locales
 from sods_packages.imported.nix_catch2_3_16_1 import nix_catch2_3_16_1
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_catch2 import nix_catch2
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_numen = package(
   name='numen',
@@ -21,6 +24,9 @@ nix_numen = package(
   inputs=(
     nix_glibc_locales,
     nix_catch2_3_16_1,
+    nix_cmake,
+    nix_catch2,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Natural language calculator library',

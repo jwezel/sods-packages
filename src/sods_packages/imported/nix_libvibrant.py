@@ -7,6 +7,9 @@ from sods.pkgs.package import package
 from sods_packages.imported.nix_libXNVCtrl import nix_libXNVCtrl
 from sods_packages.imported.nix_libxrandr import nix_libxrandr
 from sods_packages.imported.nix_libx11 import nix_libx11
+from sods_packages.imported.nix_libxrender import nix_libxrender
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_xorgproto import nix_xorgproto
 
 nix_libvibrant = package(
   name='libvibrant',
@@ -23,6 +26,9 @@ nix_libvibrant = package(
     nix_libXNVCtrl,
     nix_libxrandr,
     nix_libx11,
+    nix_libxrender,
+    nix_cmake,
+    nix_xorgproto,
   ),
   impure_host_toolchain=True,
   synopsis='Simple library to adjust color saturation of X11 outputs',

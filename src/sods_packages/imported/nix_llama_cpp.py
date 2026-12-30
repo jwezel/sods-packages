@@ -6,6 +6,9 @@ from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_nodejs_26_15_0 import nix_nodejs_26_15_0
 from sods_packages.imported.nix_openssl import nix_openssl
+from sods_packages.imported.nix_nodejs import nix_nodejs
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_llama_cpp = package(
   name='llama-cpp',
@@ -22,6 +25,9 @@ nix_llama_cpp = package(
   inputs=(
     nix_nodejs_26_15_0,
     nix_openssl,
+    nix_nodejs,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis="Inference of Meta's LLaMA model (and others) in pure C/C++",

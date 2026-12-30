@@ -30303,6 +30303,30 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_Vezel_Zig_Toolsets_linux_x64"
   },
+  "Vial": {
+    "attr": "vial",
+    "module": "nix_Vial",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_Vial"
+  },
+  "VictoriaLogs": {
+    "attr": "victorialogs",
+    "module": "nix_VictoriaLogs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_VictoriaLogs"
+  },
+  "VictoriaMetrics": {
+    "attr": "victoriametrics",
+    "module": "nix_VictoriaMetrics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_VictoriaMetrics"
+  },
+  "VictoriaTraces": {
+    "attr": "victoriatraces",
+    "module": "nix_VictoriaTraces",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_VictoriaTraces"
+  },
   "Vortice.D3DCompiler": {
     "attr": "dependency:/nix/store/avi352i1rf84n9rahxkcm045394qz7dq-Vortice.D3DCompiler-2.4.2.drv",
     "module": "nix_Vortice_D3DCompiler",
@@ -186869,11 +186893,134 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vhs"
   },
+  "vi-mongo": {
+    "attr": "vi-mongo",
+    "module": "nix_vi_mongo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vi_mongo"
+  },
+  "via": {
+    "attr": "via",
+    "module": "nix_via",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_via"
+  },
+  "viber": {
+    "attr": "viber",
+    "module": "nix_viber",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_viber"
+  },
+  "vibrantLinux": {
+    "attr": "vibrantlinux",
+    "module": "nix_vibrantLinux",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vibrantLinux"
+  },
+  "vice": {
+    "attr": "vice",
+    "module": "nix_vice",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vice"
+  },
+  "viceroy": {
+    "attr": "viceroy",
+    "module": "nix_viceroy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_viceroy"
+  },
+  "vicinae": {
+    "attr": "vicinae",
+    "module": "nix_vicinae",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vicinae"
+  },
+  "victor-mono": {
+    "attr": "victor-mono",
+    "module": "nix_victor_mono",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_victor_mono"
+  },
   "vid.stab": {
+    "aliases": [
+      "vid-stab"
+    ],
     "attr": "dependency:/nix/store/rzhv65j4n4dkqwx3hzj28jdxwb2ycqg3-vid.stab-1.1.2.drv",
     "module": "nix_vid_stab",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vid_stab"
+  },
+  "vidcutter": {
+    "attr": "vidcutter",
+    "module": "nix_vidcutter",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vidcutter"
+  },
+  "viddy": {
+    "attr": "viddy",
+    "module": "nix_viddy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_viddy"
+  },
+  "video-compare": {
+    "attr": "video-compare",
+    "module": "nix_video_compare",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_video_compare"
+  },
+  "video-downloader": {
+    "attr": "video-downloader",
+    "module": "nix_video_downloader",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_video_downloader"
+  },
+  "video-trimmer": {
+    "attr": "video-trimmer",
+    "module": "nix_video_trimmer",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_video_trimmer"
+  },
+  "video2x": {
+    "attr": "video2x",
+    "module": "nix_video2x",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_video2x"
+  },
+  "vidmerger": {
+    "attr": "vidmerger",
+    "module": "nix_vidmerger",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vidmerger"
+  },
+  "viennarna": {
+    "attr": "viennarna",
+    "module": "nix_viennarna",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_viennarna"
+  },
+  "viewnior-gtk3": {
+    "attr": "viewnior",
+    "module": "nix_viewnior_gtk3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_viewnior_gtk3"
+  },
+  "viewres": {
+    "attr": "viewres",
+    "module": "nix_viewres",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_viewres"
+  },
+  "vifm": {
+    "attr": "vifm",
+    "module": "nix_vifm",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vifm"
+  },
+  "vifm-full": {
+    "attr": "vifm-full",
+    "module": "nix_vifm_full",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vifm_full"
   },
   "vigra": {
     "attr": "dependency:/nix/store/46c82kicic7m51l97nq7r1q1wm4ih0q4-vigra-1.12.3.drv",

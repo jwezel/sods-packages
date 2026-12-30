@@ -9,6 +9,8 @@ from sods_packages.imported.nix_ffmpeg_headless import nix_ffmpeg_headless
 from sods_packages.imported.nix_sdl2_compat import nix_sdl2_compat
 from sods.pkgs import which
 from sods_packages.imported.nix_llama_cpp import nix_llama_cpp
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_whisper_cpp = package(
   name='whisper-cpp',
@@ -27,6 +29,8 @@ nix_whisper_cpp = package(
     nix_sdl2_compat,
     which,
     nix_llama_cpp,
+    nix_cmake,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis="Port of OpenAI's Whisper model in C/C++",
