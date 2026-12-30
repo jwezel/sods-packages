@@ -98486,6 +98486,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_json5"
   },
+  "json_pure": {
+    "attr": "json_pure",
+    "module": "nix_json_pure",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_json_pure"
+  },
   "jsonargparse": {
     "attr": "dependency:/nix/store/wglbzvcgglyi4vqfrwj429nw8mpfqrqp-python3.14-jsonargparse-4.51.0.drv",
     "module": "nix_jsonargparse",
@@ -187675,6 +187681,12 @@
     "module": "nix_vimer",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_vimer"
+  },
+  "vimgolf": {
+    "attr": "vimgolf",
+    "module": "nix_vimgolf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_vimgolf"
   },
   "vimhjkl": {
     "attr": "vimhjkl",

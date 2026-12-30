@@ -16110,6 +16110,7 @@ from sods_packages.imported.nix_json2ts import nix_json2ts
 from sods_packages.imported.nix_json2tsv import nix_json2tsv
 from sods_packages.imported.nix_json2yaml import nix_json2yaml
 from sods_packages.imported.nix_json5 import nix_json5
+from sods_packages.imported.nix_json_pure import nix_json_pure
 from sods_packages.imported.nix_jsonargparse import nix_jsonargparse
 from sods_packages.imported.nix_jsoncons import nix_jsoncons
 from sods_packages.imported.nix_jsoncpp import nix_jsoncpp
@@ -30577,6 +30578,7 @@ from sods_packages.imported.nix_vimb import nix_vimb
 from sods_packages.imported.nix_vimcats import nix_vimcats
 from sods_packages.imported.nix_vimdoc_language_server import nix_vimdoc_language_server
 from sods_packages.imported.nix_vimer import nix_vimer
+from sods_packages.imported.nix_vimgolf import nix_vimgolf
 from sods_packages.imported.nix_vimhjkl import nix_vimhjkl
 from sods_packages.imported.nix_vimiv_qt import nix_vimiv_qt
 from sods_packages.imported.nix_vimix_cursors import nix_vimix_cursors
@@ -47292,6 +47294,7 @@ PACKAGES: Map[str, Package] = Map([
   ('json2tsv', nix_json2tsv),
   ('json2yaml', nix_json2yaml),
   ('json5', nix_json5),
+  ('json_pure', nix_json_pure),
   ('jsonargparse', nix_jsonargparse),
   ('jsoncons', nix_jsoncons),
   ('jsoncpp', nix_jsoncpp),
@@ -61759,6 +61762,7 @@ PACKAGES: Map[str, Package] = Map([
   ('vimcats', nix_vimcats),
   ('vimdoc-language-server', nix_vimdoc_language_server),
   ('vimer', nix_vimer),
+  ('vimgolf', nix_vimgolf),
   ('vimhjkl', nix_vimhjkl),
   ('vimiv-qt', nix_vimiv_qt),
   ('vimix-cursors', nix_vimix_cursors),
