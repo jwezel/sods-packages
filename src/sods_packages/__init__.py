@@ -29896,12 +29896,31 @@ from sods_packages.imported.nix_unordered_containers import nix_unordered_contai
 from sods_packages.imported.nix_unordered_dense import nix_unordered_dense
 from sods_packages.imported.nix_unp import nix_unp
 from sods_packages.imported.nix_unpackelf import nix_unpackelf
+from sods_packages.imported.nix_unpackerr import nix_unpackerr
 from sods_packages.imported.nix_unpaddedbase64 import nix_unpaddedbase64
+from sods_packages.imported.nix_unpaper import nix_unpaper
+from sods_packages.imported.nix_unparam import nix_unparam
+from sods_packages.imported.nix_unpfs import nix_unpfs
+from sods_packages.imported.nix_unpoller import nix_unpoller
+from sods_packages.imported.nix_unqlite import nix_unqlite
 from sods_packages.imported.nix_unrar import nix_unrar
+from sods_packages.imported.nix_unrar_free import nix_unrar_free
+from sods_packages.imported.nix_unrar_wrapper import nix_unrar_wrapper
+from sods_packages.imported.nix_unrpa import nix_unrpa
+from sods_packages.imported.nix_unrtf import nix_unrtf
+from sods_packages.imported.nix_unscd import nix_unscd
+from sods_packages.imported.nix_unscii import nix_unscii
 from sods_packages.imported.nix_unshield import nix_unshield
+from sods_packages.imported.nix_unshieldv3 import nix_unshieldv3
+from sods_packages.imported.nix_unsilence import nix_unsilence
 from sods_packages.imported.nix_unstick import nix_unstick
 from sods_packages.imported.nix_unstrctrd import nix_unstrctrd
+from sods_packages.imported.nix_unstructured_api import nix_unstructured_api
+from sods_packages.imported.nix_unsure import nix_unsure
 from sods_packages.imported.nix_untangle import nix_untangle
+from sods_packages.imported.nix_untex import nix_untex
+from sods_packages.imported.nix_untie import nix_untie
+from sods_packages.imported.nix_untrunc_anthwlock import nix_untrunc_anthwlock
 from sods_packages.imported.nix_unzip import nix_unzip
 from sods_packages.imported.nix_uopt import nix_uopt
 from sods_packages.imported.nix_update_checker import nix_update_checker
@@ -60370,12 +60389,31 @@ PACKAGES: Map[str, Package] = Map([
   ('unordered_dense', nix_unordered_dense),
   ('unp', nix_unp),
   ('unpackelf', nix_unpackelf),
+  ('unpackerr', nix_unpackerr),
   ('unpaddedbase64', nix_unpaddedbase64),
+  ('unpaper', nix_unpaper),
+  ('unparam', nix_unparam),
+  ('unpfs', nix_unpfs),
+  ('unpoller', nix_unpoller),
+  ('unqlite', nix_unqlite),
   ('unrar', nix_unrar),
+  ('unrar-free', nix_unrar_free),
+  ('unrar-wrapper', nix_unrar_wrapper),
+  ('unrpa', nix_unrpa),
+  ('unrtf', nix_unrtf),
+  ('unscd', nix_unscd),
+  ('unscii', nix_unscii),
   ('unshield', nix_unshield),
+  ('unshieldv3', nix_unshieldv3),
+  ('unsilence', nix_unsilence),
   ('unstick', nix_unstick),
   ('unstrctrd', nix_unstrctrd),
+  ('unstructured-api', nix_unstructured_api),
+  ('unsure', nix_unsure),
   ('untangle', nix_untangle),
+  ('untex', nix_untex),
+  ('untie', nix_untie),
+  ('untrunc-anthwlock', nix_untrunc_anthwlock),
   ('unzip', nix_unzip),
   ('uopt', nix_uopt),
   ('update-checker', nix_update_checker),

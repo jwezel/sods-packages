@@ -182061,6 +182061,9 @@
     "variable": "nix_ucl"
   },
   "uclibc-ng": {
+    "aliases": [
+      "uclibc"
+    ],
     "attr": "uclibc-ng",
     "module": "nix_uclibc_ng",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -182778,6 +182781,9 @@
     "variable": "nix_ums"
   },
   "umu-launcher-unwrapped": {
+    "aliases": [
+      "umu-launcher"
+    ],
     "attr": "umu-launcher-unwrapped",
     "module": "nix_umu_launcher_unwrapped",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -183498,26 +183504,110 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unpackelf"
   },
+  "unpackerr": {
+    "attr": "unpackerr",
+    "module": "nix_unpackerr",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unpackerr"
+  },
   "unpaddedbase64": {
     "attr": "dependency:/nix/store/r8vaapvq1qxhi1v1nh3xpfxp8ryjzss6-python3.14-unpaddedbase64-2.1.0.drv",
     "module": "nix_unpaddedbase64",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unpaddedbase64"
   },
+  "unpaper": {
+    "attr": "unpaper",
+    "module": "nix_unpaper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unpaper"
+  },
+  "unparam": {
+    "attr": "unparam",
+    "module": "nix_unparam",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unparam"
+  },
+  "unpfs": {
+    "attr": "unpfs",
+    "module": "nix_unpfs",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unpfs"
+  },
+  "unpoller": {
+    "attr": "unpoller",
+    "module": "nix_unpoller",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unpoller"
+  },
+  "unqlite": {
+    "attr": "unqlite",
+    "module": "nix_unqlite",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unqlite"
+  },
   "unrar": {
-    "attr": "dependency:/nix/store/nxsiy7wvpfq7hhmf0mfdj82zsn8ip1wl-unrar-7.3.3.drv",
+    "attr": "unrar",
     "module": "nix_unrar",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unrar"
   },
+  "unrar-free": {
+    "attr": "unrar-free",
+    "module": "nix_unrar_free",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unrar_free"
+  },
+  "unrar-wrapper": {
+    "attr": "unrar-wrapper",
+    "module": "nix_unrar_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unrar_wrapper"
+  },
+  "unrpa": {
+    "attr": "unrpa",
+    "module": "nix_unrpa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unrpa"
+  },
+  "unrtf": {
+    "attr": "unrtf",
+    "module": "nix_unrtf",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unrtf"
+  },
+  "unscd": {
+    "attr": "unscd",
+    "module": "nix_unscd",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unscd"
+  },
+  "unscii": {
+    "attr": "unscii",
+    "module": "nix_unscii",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unscii"
+  },
   "unshield": {
-    "attr": "dependency:/nix/store/5myn5ba7g1gx361ividb3al0g5il5p2l-unshield-1.6.2.drv",
+    "attr": "unshield",
     "module": "nix_unshield",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unshield"
   },
+  "unshieldv3": {
+    "attr": "unshieldv3",
+    "module": "nix_unshieldv3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unshieldv3"
+  },
+  "unsilence": {
+    "attr": "unsilence",
+    "module": "nix_unsilence",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unsilence"
+  },
   "unstick": {
-    "attr": "dependency:/nix/store/hcpg69bzx1k1naqpmsg3rj6zxvss25ds-unstick-0.1.0.drv",
+    "attr": "unstick",
     "module": "nix_unstick",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unstick"
@@ -183528,11 +183618,41 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_unstrctrd"
   },
+  "unstructured-api": {
+    "attr": "unstructured-api",
+    "module": "nix_unstructured_api",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unstructured_api"
+  },
+  "unsure": {
+    "attr": "unsure",
+    "module": "nix_unsure",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_unsure"
+  },
   "untangle": {
     "attr": "dependency:/nix/store/md55a2h150wqnwx8syj5v8adz20gqpr0-python3.14-untangle-1.2.1.drv",
     "module": "nix_untangle",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_untangle"
+  },
+  "untex": {
+    "attr": "untex",
+    "module": "nix_untex",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_untex"
+  },
+  "untie": {
+    "attr": "untie",
+    "module": "nix_untie",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_untie"
+  },
+  "untrunc-anthwlock": {
+    "attr": "untrunc-anthwlock",
+    "module": "nix_untrunc_anthwlock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_untrunc_anthwlock"
   },
   "unzip": {
     "attr": "dependency:/nix/store/lgz7w7qijcpc24p4hgpbgyq5w7iq4d9x-unzip-6.0.drv",
