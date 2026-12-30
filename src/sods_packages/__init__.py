@@ -28034,6 +28034,7 @@ from sods_packages.imported.nix_tarmac import nix_tarmac
 from sods_packages.imported.nix_tarsnap import nix_tarsnap
 from sods_packages.imported.nix_tarsnapper import nix_tarsnapper
 from sods_packages.imported.nix_tarssh import nix_tarssh
+from sods_packages.imported.nix_tarsum import nix_tarsum
 from sods_packages.imported.nix_tartan import nix_tartan
 from sods_packages.imported.nix_tarts import nix_tarts
 from sods_packages.imported.nix_tartube import nix_tartube
@@ -57113,6 +57114,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tarsnap', nix_tarsnap),
   ('tarsnapper', nix_tarsnapper),
   ('tarssh', nix_tarssh),
+  ('tarsum', nix_tarsum),
   ('tartan', nix_tartan),
   ('tarts', nix_tarts),
   ('tartube', nix_tartube),
