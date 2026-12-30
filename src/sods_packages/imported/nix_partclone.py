@@ -18,6 +18,10 @@ from sods_packages.imported.nix_xxhash import nix_xxhash
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods.pkgs import zstd
 from sods_packages.imported.nix_docbook_xsl_nons import nix_docbook_xsl_nons
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_partclone = package(
   name='partclone',
@@ -46,6 +50,10 @@ nix_partclone = package(
     nix_openssl,
     zstd,
     nix_docbook_xsl_nons,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Utilities to save and restore used blocks on a partition',

@@ -12,6 +12,11 @@ from sods_packages.imported.nix_xxhash import nix_xxhash
 from sods.pkgs import zstd
 from sods_packages.imported.nix_libdeflate import nix_libdeflate
 from sods.pkgs import xz
+from sods_packages.imported.nix_libtool import nix_libtool
+from sods_packages.imported.nix_gnum4 import nix_gnum4
+from sods_packages.imported.nix_gettext import nix_gettext
+from sods_packages.imported.nix_autoconf import nix_autoconf
+from sods_packages.imported.nix_automake import nix_automake
 
 nix_erofs_utils = package(
   name='erofs-utils',
@@ -33,6 +38,11 @@ nix_erofs_utils = package(
     zstd,
     nix_libdeflate,
     xz,
+    nix_libtool,
+    nix_gnum4,
+    nix_gettext,
+    nix_autoconf,
+    nix_automake,
   ),
   impure_host_toolchain=True,
   synopsis='Userspace utilities for linux-erofs file system',
