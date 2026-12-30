@@ -31804,6 +31804,11 @@ from sods_packages.imported.nix_xf86_video_sunffb import nix_xf86_video_sunffb
 from sods_packages.imported.nix_xf86_video_sunleo import nix_xf86_video_sunleo
 from sods_packages.imported.nix_xf86_video_tdfx import nix_xf86_video_tdfx
 from sods_packages.imported.nix_xf86_video_trident import nix_xf86_video_trident
+from sods_packages.imported.nix_xf86_video_v4l import nix_xf86_video_v4l
+from sods_packages.imported.nix_xf86_video_vbox import nix_xf86_video_vbox
+from sods_packages.imported.nix_xf86_video_vesa import nix_xf86_video_vesa
+from sods_packages.imported.nix_xf86_video_vmware import nix_xf86_video_vmware
+from sods_packages.imported.nix_xf86_video_voodoo import nix_xf86_video_voodoo
 from sods_packages.imported.nix_xfce4_dev_tools import nix_xfce4_dev_tools
 from sods_packages.imported.nix_xfce4_panel import nix_xfce4_panel
 from sods_packages.imported.nix_xfconf import nix_xfconf
@@ -63856,6 +63861,11 @@ PACKAGES: Map[str, Package] = Map([
   ('xf86-video-sunleo', nix_xf86_video_sunleo),
   ('xf86-video-tdfx', nix_xf86_video_tdfx),
   ('xf86-video-trident', nix_xf86_video_trident),
+  ('xf86-video-v4l', nix_xf86_video_v4l),
+  ('xf86-video-vbox', nix_xf86_video_vbox),
+  ('xf86-video-vesa', nix_xf86_video_vesa),
+  ('xf86-video-vmware', nix_xf86_video_vmware),
+  ('xf86-video-voodoo', nix_xf86_video_voodoo),
   ('xfce4-dev-tools', nix_xfce4_dev_tools),
   ('xfce4-panel', nix_xfce4_panel),
   ('xfconf', nix_xfconf),

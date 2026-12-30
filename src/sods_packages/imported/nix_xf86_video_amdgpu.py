@@ -24,6 +24,8 @@ from sods_packages.imported.nix_pixman import nix_pixman
 from sods_packages.imported.nix_python3 import nix_python3
 from sods.pkgs import xz
 from sods_packages.imported.nix_mesa_libgbm import nix_mesa_libgbm
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_xf86_video_amdgpu = package(
   name='xf86-video-amdgpu',
@@ -57,6 +59,8 @@ nix_xf86_video_amdgpu = package(
     nix_python3,
     xz,
     nix_mesa_libgbm,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Xorg driver for AMD Radeon GPUs using the amdgpu kernel driver',

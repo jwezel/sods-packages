@@ -195008,102 +195008,153 @@
     "variable": "nix_xeyes"
   },
   "xf86-input-evdev": {
+    "aliases": [
+      "xf86inputevdev"
+    ],
     "attr": "xf86-input-evdev",
     "module": "nix_xf86_input_evdev",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_input_evdev"
   },
   "xf86-input-joystick": {
+    "aliases": [
+      "xf86inputjoystick"
+    ],
     "attr": "xf86-input-joystick",
     "module": "nix_xf86_input_joystick",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_input_joystick"
   },
   "xf86-input-libinput": {
+    "aliases": [
+      "xf86inputlibinput"
+    ],
     "attr": "xf86-input-libinput",
     "module": "nix_xf86_input_libinput",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_input_libinput"
   },
   "xf86-input-synaptics": {
+    "aliases": [
+      "xf86inputsynaptics"
+    ],
     "attr": "xf86-input-synaptics",
     "module": "nix_xf86_input_synaptics",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_input_synaptics"
   },
   "xf86-input-vmmouse": {
+    "aliases": [
+      "xf86inputvmmouse"
+    ],
     "attr": "xf86-input-vmmouse",
     "module": "nix_xf86_input_vmmouse",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_input_vmmouse"
   },
   "xf86-input-void": {
+    "aliases": [
+      "xf86inputvoid"
+    ],
     "attr": "xf86-input-void",
     "module": "nix_xf86_input_void",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_input_void"
   },
   "xf86-input-wacom": {
+    "aliases": [
+      "xf86_input_wacom"
+    ],
     "attr": "xf86-input-wacom",
     "module": "nix_xf86_input_wacom",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_input_wacom"
   },
   "xf86-video-amdgpu": {
+    "aliases": [
+      "xf86videoamdgpu"
+    ],
     "attr": "xf86-video-amdgpu",
     "module": "nix_xf86_video_amdgpu",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_amdgpu"
   },
   "xf86-video-apm": {
+    "aliases": [
+      "xf86videoapm"
+    ],
     "attr": "xf86-video-apm",
     "module": "nix_xf86_video_apm",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_apm"
   },
   "xf86-video-ark": {
+    "aliases": [
+      "xf86videoark"
+    ],
     "attr": "xf86-video-ark",
     "module": "nix_xf86_video_ark",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_ark"
   },
   "xf86-video-ast": {
+    "aliases": [
+      "xf86videoast"
+    ],
     "attr": "xf86-video-ast",
     "module": "nix_xf86_video_ast",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_ast"
   },
   "xf86-video-ati": {
+    "aliases": [
+      "xf86videoati"
+    ],
     "attr": "xf86-video-ati",
     "module": "nix_xf86_video_ati",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_ati"
   },
   "xf86-video-chips": {
+    "aliases": [
+      "xf86videochips"
+    ],
     "attr": "xf86-video-chips",
     "module": "nix_xf86_video_chips",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_chips"
   },
   "xf86-video-cirrus": {
+    "aliases": [
+      "xf86videocirrus"
+    ],
     "attr": "xf86-video-cirrus",
     "module": "nix_xf86_video_cirrus",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_cirrus"
   },
   "xf86-video-dummy": {
+    "aliases": [
+      "xf86videodummy"
+    ],
     "attr": "xf86-video-dummy",
     "module": "nix_xf86_video_dummy",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_dummy"
   },
   "xf86-video-fbdev": {
+    "aliases": [
+      "xf86videofbdev"
+    ],
     "attr": "xf86-video-fbdev",
     "module": "nix_xf86_video_fbdev",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_fbdev"
   },
   "xf86-video-geode": {
+    "aliases": [
+      "xf86videogeode"
+    ],
     "attr": "xf86-video-geode",
     "module": "nix_xf86_video_geode",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -195140,6 +195191,9 @@
     "variable": "nix_xf86_video_neomagic"
   },
   "xf86-video-nested": {
+    "aliases": [
+      "xf86_video_nested"
+    ],
     "attr": "xf86-video-nested",
     "module": "nix_xf86_video_nested",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
@@ -195240,6 +195294,36 @@
     "module": "nix_xf86_video_trident",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_xf86_video_trident"
+  },
+  "xf86-video-v4l": {
+    "attr": "xf86-video-v4l",
+    "module": "nix_xf86_video_v4l",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_v4l"
+  },
+  "xf86-video-vbox": {
+    "attr": "xf86-video-vbox",
+    "module": "nix_xf86_video_vbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_vbox"
+  },
+  "xf86-video-vesa": {
+    "attr": "xf86-video-vesa",
+    "module": "nix_xf86_video_vesa",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_vesa"
+  },
+  "xf86-video-vmware": {
+    "attr": "xf86-video-vmware",
+    "module": "nix_xf86_video_vmware",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_vmware"
+  },
+  "xf86-video-voodoo": {
+    "attr": "xf86-video-voodoo",
+    "module": "nix_xf86_video_voodoo",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_xf86_video_voodoo"
   },
   "xfce4-dev-tools": {
     "attr": "dependency:/nix/store/ck5ar3bhbh0z2kr4dy4ava2f3xf5d2cp-xfce4-dev-tools-4.20.0.drv",
