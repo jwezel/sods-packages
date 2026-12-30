@@ -53009,6 +53009,12 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_coq2html"
   },
+  "coqui-tts": {
+    "attr": "tts",
+    "module": "nix_coqui_tts",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_coqui_tts"
+  },
   "cordova": {
     "attr": "cordova",
     "module": "nix_cordova",
@@ -179886,8 +179892,35 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ttf_envy_code_r"
   },
+  "ttf-indic": {
+    "attr": "ttf-indic",
+    "module": "nix_ttf_indic",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttf_indic"
+  },
+  "ttf-mkfontdir": {
+    "attr": "ttmkfdir",
+    "module": "nix_ttf_mkfontdir",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttf_mkfontdir"
+  },
+  "ttf-tw-moe": {
+    "attr": "ttf-tw-moe",
+    "module": "nix_ttf_tw_moe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttf_tw_moe"
+  },
+  "ttf2pt1": {
+    "attr": "ttf2pt1",
+    "module": "nix_ttf2pt1",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttf2pt1"
+  },
   "ttfautohint": {
-    "attr": "dependency:/nix/store/fxhr5wg6midm65qmd3vvwqsh6yllnpnb-ttfautohint-1.8.4.drv",
+    "aliases": [
+      "ttfautohint-nox"
+    ],
+    "attr": "ttfautohint",
     "module": "nix_ttfautohint",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ttfautohint"
@@ -179898,8 +179931,38 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ttfautohint_py"
   },
+  "ttfb": {
+    "attr": "ttfb",
+    "module": "nix_ttfb",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttfb"
+  },
+  "tthsum": {
+    "attr": "tthsum",
+    "module": "nix_tthsum",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tthsum"
+  },
+  "ttl": {
+    "attr": "ttl",
+    "module": "nix_ttl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttl"
+  },
+  "ttl2c": {
+    "attr": "ttl2c",
+    "module": "nix_ttl2c",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttl2c"
+  },
+  "ttop": {
+    "attr": "ttop",
+    "module": "nix_ttop",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttop"
+  },
   "ttp": {
-    "attr": "dependency:/nix/store/rfm4sp2lybz5c2fnr6ck5cygk3mnk9nk-python3.14-ttp-0.10.1.drv",
+    "attr": "ttp",
     "module": "nix_ttp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ttp"
@@ -179910,11 +179973,71 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ttp_templates"
   },
+  "tts-mod-vault": {
+    "attr": "tts-mod-vault",
+    "module": "nix_tts_mod_vault",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tts_mod_vault"
+  },
+  "ttt": {
+    "attr": "ttt",
+    "module": "nix_ttt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttt"
+  },
+  "ttwatch": {
+    "attr": "ttwatch",
+    "module": "nix_ttwatch",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttwatch"
+  },
+  "tty-clock": {
+    "attr": "tty-clock",
+    "module": "nix_tty_clock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tty_clock"
+  },
+  "tty-share": {
+    "attr": "tty-share",
+    "module": "nix_tty_share",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tty_share"
+  },
+  "tty-solitaire": {
+    "attr": "tty-solitaire",
+    "module": "nix_tty_solitaire",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tty_solitaire"
+  },
   "ttyd": {
-    "attr": "dependency:/nix/store/nv43apzxsagdhh90n6549v38sllp7dpg-ttyd-1.7.7.drv",
+    "attr": "ttyd",
     "module": "nix_ttyd",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ttyd"
+  },
+  "ttygif": {
+    "attr": "ttygif",
+    "module": "nix_ttygif",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttygif"
+  },
+  "ttylog": {
+    "attr": "ttylog",
+    "module": "nix_ttylog",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttylog"
+  },
+  "ttyper": {
+    "attr": "ttyper",
+    "module": "nix_ttyper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttyper"
+  },
+  "ttyplot": {
+    "attr": "ttyplot",
+    "module": "nix_ttyplot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ttyplot"
   },
   "tuple": {
     "attr": "dependency:/nix/store/1r4pgnim0wdm9w6b6085sff71gkpb7v3-tuple-0.3.0.2.drv",

@@ -17,6 +17,7 @@ from sods_packages.imported.nix_rustc import nix_rustc
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_cargo_1_99_1 import nix_cargo_1_99_1
 from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_cargo import nix_cargo
 
 nix_hf_xet = package(
   name='hf-xet',
@@ -45,6 +46,7 @@ nix_hf_xet = package(
     nix_python3,
     nix_cargo_1_99_1,
     nix_pytest,
+    nix_cargo,
   ),
   impure_host_toolchain=True,
   synopsis='Xet client tech, used in huggingface_hub',

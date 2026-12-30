@@ -11,6 +11,13 @@ from sods_packages.imported.nix_pytest_timeout import nix_pytest_timeout
 from sods_packages.imported.nix_jsonargparse import nix_jsonargparse
 from sods_packages.imported.nix_tomlkit import nix_tomlkit
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_pytest import nix_pytest
 
 nix_lightning_utilities = package(
   name='lightning-utilities',
@@ -32,6 +39,13 @@ nix_lightning_utilities = package(
     nix_jsonargparse,
     nix_tomlkit,
     nix_python3,
+    nix_pygments,
+    nix_pluggy,
+    nix_wheel,
+    nix_iniconfig,
+    nix_pyyaml,
+    nix_installer,
+    nix_pytest,
   ),
   impure_host_toolchain=True,
   synopsis='Common Python utilities and GitHub Actions in Lightning Ecosystem',

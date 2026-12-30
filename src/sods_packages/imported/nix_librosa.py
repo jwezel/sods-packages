@@ -21,6 +21,41 @@ from sods_packages.imported.nix_scipy import nix_scipy
 from sods_packages.imported.nix_pooch import nix_pooch
 from sods_packages.imported.nix_soxr_1_1_0 import nix_soxr_1_1_0
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_kiwisolver import nix_kiwisolver
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_six import nix_six
+from sods_packages.imported.nix_idna import nix_idna
+from sods_packages.imported.nix_charset_normalizer import nix_charset_normalizer
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_samplerate import nix_samplerate
+from sods_packages.imported.nix_pillow import nix_pillow
+from sods_packages.imported.nix_platformdirs import nix_platformdirs
+from sods_packages.imported.nix_contourpy import nix_contourpy
+from sods_packages.imported.nix_pygments import nix_pygments
+from sods_packages.imported.nix_pluggy import nix_pluggy
+from sods_packages.imported.nix_python_dateutil import nix_python_dateutil
+from sods_packages.imported.nix_fonttools import nix_fonttools
+from sods_packages.imported.nix_nss_cacert import nix_nss_cacert
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_iniconfig import nix_iniconfig
+from sods_packages.imported.nix_pyparsing import nix_pyparsing
+from sods_packages.imported.nix_threadpoolctl import nix_threadpoolctl
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_llvmlite import nix_llvmlite
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_urllib3 import nix_urllib3
+from sods_packages.imported.nix_lz4 import nix_lz4
+from sods_packages.imported.nix_cffi import nix_cffi
+from sods_packages.imported.nix_cycler import nix_cycler
+from sods_packages.imported.nix_soxr import nix_soxr
+from sods_packages.imported.nix_tkinter import nix_tkinter
+from sods_packages.imported.nix_psutil import nix_psutil
+from sods_packages.imported.nix_requests import nix_requests
+from sods_packages.imported.nix_pytest import nix_pytest
+from sods_packages.imported.nix_narwhals import nix_narwhals
+from sods_packages.imported.nix_certifi import nix_certifi
+from sods_packages.imported.nix_pycparser import nix_pycparser
 
 nix_librosa = package(
   name='librosa',
@@ -55,6 +90,41 @@ nix_librosa = package(
     nix_pooch,
     nix_soxr_1_1_0,
     nix_python3,
+    nix_kiwisolver,
+    nix_packaging,
+    nix_six,
+    nix_idna,
+    nix_charset_normalizer,
+    nix_typing_extensions,
+    nix_samplerate,
+    nix_pillow,
+    nix_platformdirs,
+    nix_contourpy,
+    nix_pygments,
+    nix_pluggy,
+    nix_python_dateutil,
+    nix_fonttools,
+    nix_nss_cacert,
+    nix_wheel,
+    nix_iniconfig,
+    nix_pyparsing,
+    nix_threadpoolctl,
+    nix_markupsafe,
+    nix_installer,
+    nix_llvmlite,
+    nix_jinja2,
+    nix_urllib3,
+    nix_lz4,
+    nix_cffi,
+    nix_cycler,
+    nix_soxr,
+    nix_tkinter,
+    nix_psutil,
+    nix_requests,
+    nix_pytest,
+    nix_narwhals,
+    nix_certifi,
+    nix_pycparser,
   ),
   impure_host_toolchain=True,
   synopsis='Python library for audio and music analysis',

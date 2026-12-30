@@ -12,6 +12,20 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods.pkgs import which
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_sympy import nix_sympy
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_fsspec import nix_fsspec
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_mpmath import nix_mpmath
+from sods_packages.imported.nix_networkx import nix_networkx
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_triton import nix_triton
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_pybind11 import nix_pybind11
+from sods_packages.imported.nix_filelock import nix_filelock
 
 nix_torchvision = package(
   name='torchvision',
@@ -34,6 +48,20 @@ nix_torchvision = package(
     nix_libpng_apng,
     which,
     nix_libjpeg_turbo,
+    nix_sympy,
+    nix_packaging,
+    nix_fsspec,
+    nix_typing_extensions,
+    nix_mpmath,
+    nix_networkx,
+    nix_setuptools,
+    nix_wheel,
+    nix_markupsafe,
+    nix_triton,
+    nix_installer,
+    nix_jinja2,
+    nix_pybind11,
+    nix_filelock,
   ),
   impure_host_toolchain=True,
   synopsis='PyTorch vision library',

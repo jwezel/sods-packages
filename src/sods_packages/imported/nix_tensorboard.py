@@ -15,6 +15,12 @@ from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_absl_py import nix_absl_py
 from sods_packages.imported.nix_grpcio import nix_grpcio
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_protobuf import nix_protobuf
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_abseil_cpp import nix_abseil_cpp
 
 nix_tensorboard = package(
   name='tensorboard',
@@ -39,6 +45,12 @@ nix_tensorboard = package(
     nix_absl_py,
     nix_grpcio,
     nix_python3,
+    nix_typing_extensions,
+    nix_protobuf,
+    nix_wheel,
+    nix_markupsafe,
+    nix_installer,
+    nix_abseil_cpp,
   ),
   impure_host_toolchain=True,
   synopsis="TensorFlow's Visualization Toolkit",

@@ -44,6 +44,7 @@ from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_filelock import nix_filelock
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_hf_xet import nix_hf_xet
 
 nix_huggingface_hub = package(
   name='huggingface-hub',
@@ -98,6 +99,7 @@ nix_huggingface_hub = package(
     nix_filelock,
     nix_certifi,
     nix_pycparser,
+    nix_hf_xet,
   ),
   impure_host_toolchain=True,
   synopsis='Download and publish models and other files on the huggingface.co hub',

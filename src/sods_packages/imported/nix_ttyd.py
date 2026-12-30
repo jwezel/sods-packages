@@ -9,6 +9,7 @@ from sods_packages.imported.nix_libuv import nix_libuv
 from sods.pkgs import zlib
 from sods_packages.imported.nix_openssl import nix_openssl
 from sods_packages.imported.nix_libwebsockets import nix_libwebsockets
+from sods_packages.imported.nix_cmake import nix_cmake
 
 nix_ttyd = package(
   name='ttyd',
@@ -28,6 +29,7 @@ nix_ttyd = package(
     zlib,
     nix_openssl,
     nix_libwebsockets,
+    nix_cmake,
   ),
   impure_host_toolchain=True,
   synopsis='Share your terminal over the web',

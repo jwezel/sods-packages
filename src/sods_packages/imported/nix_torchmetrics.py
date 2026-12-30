@@ -9,6 +9,22 @@ from sods_packages.imported.nix_lightning_utilities import nix_lightning_utiliti
 from sods_packages.imported.nix_numpy import nix_numpy
 from sods_packages.imported.nix_torch import nix_torch
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_sympy import nix_sympy
+from sods_packages.imported.nix_fsspec import nix_fsspec
+from sods_packages.imported.nix_typing_extensions import nix_typing_extensions
+from sods_packages.imported.nix_mpmath import nix_mpmath
+from sods_packages.imported.nix_networkx import nix_networkx
+from sods_packages.imported.nix_setuptools import nix_setuptools
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_markupsafe import nix_markupsafe
+from sods_packages.imported.nix_triton import nix_triton
+from sods_packages.imported.nix_pyyaml import nix_pyyaml
+from sods_packages.imported.nix_installer import nix_installer
+from sods_packages.imported.nix_jinja2 import nix_jinja2
+from sods_packages.imported.nix_pybind11 import nix_pybind11
+from sods_packages.imported.nix_jsonargparse import nix_jsonargparse
+from sods_packages.imported.nix_tomlkit import nix_tomlkit
+from sods_packages.imported.nix_filelock import nix_filelock
 
 nix_torchmetrics = package(
   name='torchmetrics',
@@ -28,6 +44,22 @@ nix_torchmetrics = package(
     nix_numpy,
     nix_torch,
     nix_python3,
+    nix_sympy,
+    nix_fsspec,
+    nix_typing_extensions,
+    nix_mpmath,
+    nix_networkx,
+    nix_setuptools,
+    nix_wheel,
+    nix_markupsafe,
+    nix_triton,
+    nix_pyyaml,
+    nix_installer,
+    nix_jinja2,
+    nix_pybind11,
+    nix_jsonargparse,
+    nix_tomlkit,
+    nix_filelock,
   ),
   impure_host_toolchain=True,
   synopsis='Machine learning metrics for distributed, scalable PyTorch applications (used in pytorch-lightning)',

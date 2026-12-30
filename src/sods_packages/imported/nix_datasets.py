@@ -56,6 +56,7 @@ from sods_packages.imported.nix_pyopenssl import nix_pyopenssl
 from sods_packages.imported.nix_requests import nix_requests
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_hf_xet import nix_hf_xet
 
 nix_datasets = package(
   name='datasets',
@@ -122,6 +123,7 @@ nix_datasets = package(
     nix_requests,
     nix_certifi,
     nix_pycparser,
+    nix_hf_xet,
   ),
   impure_host_toolchain=True,
   synopsis='Open-access datasets and evaluation metrics for natural language processing',

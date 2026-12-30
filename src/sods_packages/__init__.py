@@ -8741,6 +8741,7 @@ from sods_packages.imported.nix_coq import nix_coq
 from sods_packages.imported.nix_coq_jupyter import nix_coq_jupyter
 from sods_packages.imported.nix_coq_jupyter_deps import nix_coq_jupyter_deps
 from sods_packages.imported.nix_coq2html import nix_coq2html
+from sods_packages.imported.nix_coqui_tts import nix_coqui_tts
 from sods_packages.imported.nix_cordova import nix_cordova
 from sods_packages.imported.nix_core import nix_core
 from sods_packages.imported.nix_core_0_16_2 import nix_core_0_16_2
@@ -29307,11 +29308,30 @@ from sods_packages.imported.nix_ttconv import nix_ttconv
 from sods_packages.imported.nix_ttdl import nix_ttdl
 from sods_packages.imported.nix_ttf_bitstream_vera import nix_ttf_bitstream_vera
 from sods_packages.imported.nix_ttf_envy_code_r import nix_ttf_envy_code_r
+from sods_packages.imported.nix_ttf_indic import nix_ttf_indic
+from sods_packages.imported.nix_ttf_mkfontdir import nix_ttf_mkfontdir
+from sods_packages.imported.nix_ttf_tw_moe import nix_ttf_tw_moe
+from sods_packages.imported.nix_ttf2pt1 import nix_ttf2pt1
 from sods_packages.imported.nix_ttfautohint import nix_ttfautohint
 from sods_packages.imported.nix_ttfautohint_py import nix_ttfautohint_py
+from sods_packages.imported.nix_ttfb import nix_ttfb
+from sods_packages.imported.nix_tthsum import nix_tthsum
+from sods_packages.imported.nix_ttl import nix_ttl
+from sods_packages.imported.nix_ttl2c import nix_ttl2c
+from sods_packages.imported.nix_ttop import nix_ttop
 from sods_packages.imported.nix_ttp import nix_ttp
 from sods_packages.imported.nix_ttp_templates import nix_ttp_templates
+from sods_packages.imported.nix_tts_mod_vault import nix_tts_mod_vault
+from sods_packages.imported.nix_ttt import nix_ttt
+from sods_packages.imported.nix_ttwatch import nix_ttwatch
+from sods_packages.imported.nix_tty_clock import nix_tty_clock
+from sods_packages.imported.nix_tty_share import nix_tty_share
+from sods_packages.imported.nix_tty_solitaire import nix_tty_solitaire
 from sods_packages.imported.nix_ttyd import nix_ttyd
+from sods_packages.imported.nix_ttygif import nix_ttygif
+from sods_packages.imported.nix_ttylog import nix_ttylog
+from sods_packages.imported.nix_ttyper import nix_ttyper
+from sods_packages.imported.nix_ttyplot import nix_ttyplot
 from sods_packages.imported.nix_tuple import nix_tuple
 from sods_packages.imported.nix_turbohtml import nix_turbohtml
 from sods_packages.imported.nix_turso import nix_turso
@@ -38752,6 +38772,7 @@ PACKAGES: Map[str, Package] = Map([
   ('coq-jupyter', nix_coq_jupyter),
   ('coq-jupyter-deps', nix_coq_jupyter_deps),
   ('coq2html', nix_coq2html),
+  ('coqui-tts', nix_coqui_tts),
   ('cordova', nix_cordova),
   ('core', nix_core),
   ('core-0.16.2', nix_core_0_16_2),
@@ -59318,11 +59339,30 @@ PACKAGES: Map[str, Package] = Map([
   ('ttdl', nix_ttdl),
   ('ttf-bitstream-vera', nix_ttf_bitstream_vera),
   ('ttf-envy-code-r', nix_ttf_envy_code_r),
+  ('ttf-indic', nix_ttf_indic),
+  ('ttf-mkfontdir', nix_ttf_mkfontdir),
+  ('ttf-tw-moe', nix_ttf_tw_moe),
+  ('ttf2pt1', nix_ttf2pt1),
   ('ttfautohint', nix_ttfautohint),
   ('ttfautohint-py', nix_ttfautohint_py),
+  ('ttfb', nix_ttfb),
+  ('tthsum', nix_tthsum),
+  ('ttl', nix_ttl),
+  ('ttl2c', nix_ttl2c),
+  ('ttop', nix_ttop),
   ('ttp', nix_ttp),
   ('ttp-templates', nix_ttp_templates),
+  ('tts-mod-vault', nix_tts_mod_vault),
+  ('ttt', nix_ttt),
+  ('ttwatch', nix_ttwatch),
+  ('tty-clock', nix_tty_clock),
+  ('tty-share', nix_tty_share),
+  ('tty-solitaire', nix_tty_solitaire),
   ('ttyd', nix_ttyd),
+  ('ttygif', nix_ttygif),
+  ('ttylog', nix_ttylog),
+  ('ttyper', nix_ttyper),
+  ('ttyplot', nix_ttyplot),
   ('tuple', nix_tuple),
   ('turbohtml', nix_turbohtml),
   ('turso', nix_turso),

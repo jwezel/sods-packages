@@ -74,6 +74,7 @@ from sods_packages.imported.nix_semantic_version import nix_semantic_version
 from sods_packages.imported.nix_filelock import nix_filelock
 from sods_packages.imported.nix_certifi import nix_certifi
 from sods_packages.imported.nix_pycparser import nix_pycparser
+from sods_packages.imported.nix_hf_xet import nix_hf_xet
 
 nix_tokenizers = package(
   name='tokenizers',
@@ -159,6 +160,7 @@ nix_tokenizers = package(
     nix_filelock,
     nix_certifi,
     nix_pycparser,
+    nix_hf_xet,
   ),
   impure_host_toolchain=True,
   synopsis='Fast State-of-the-Art Tokenizers optimized for Research and Production',

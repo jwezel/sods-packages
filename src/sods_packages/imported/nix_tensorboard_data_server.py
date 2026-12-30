@@ -5,6 +5,9 @@ from sods.pkgs.buildsystems import gnu_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
 from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_packaging import nix_packaging
+from sods_packages.imported.nix_wheel import nix_wheel
+from sods_packages.imported.nix_installer import nix_installer
 
 nix_tensorboard_data_server = package(
   name='tensorboard-data-server',
@@ -19,6 +22,9 @@ nix_tensorboard_data_server = package(
   outputs=('out', 'dist'),
   inputs=(
     nix_python3,
+    nix_packaging,
+    nix_wheel,
+    nix_installer,
   ),
   impure_host_toolchain=True,
   synopsis='Fast data loading for TensorBoard',
