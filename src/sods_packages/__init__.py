@@ -30956,10 +30956,31 @@ from sods_packages.imported.nix_waydroid import nix_waydroid
 from sods_packages.imported.nix_waydroid_helper import nix_waydroid_helper
 from sods_packages.imported.nix_wayfarer import nix_wayfarer
 from sods_packages.imported.nix_wayfire import nix_wayfire
+from sods_packages.imported.nix_wayfreeze import nix_wayfreeze
+from sods_packages.imported.nix_wayidle import nix_wayidle
 from sods_packages.imported.nix_wayland import nix_wayland
+from sods_packages.imported.nix_wayland_2_3 import nix_wayland_2_3
+from sods_packages.imported.nix_wayland_bongocat import nix_wayland_bongocat
+from sods_packages.imported.nix_wayland_colorbar import nix_wayland_colorbar
+from sods_packages.imported.nix_wayland_logout import nix_wayland_logout
+from sods_packages.imported.nix_wayland_pipewire_idle_inhibit import nix_wayland_pipewire_idle_inhibit
 from sods_packages.imported.nix_wayland_protocols import nix_wayland_protocols
+from sods_packages.imported.nix_wayland_proxy_virtwl import nix_wayland_proxy_virtwl
 from sods_packages.imported.nix_wayland_scanner import nix_wayland_scanner
+from sods_packages.imported.nix_wayland_utils import nix_wayland_utils
 from sods_packages.imported.nix_waylandpp import nix_waylandpp
+from sods_packages.imported.nix_wayle import nix_wayle
+from sods_packages.imported.nix_waylevel import nix_waylevel
+from sods_packages.imported.nix_waylock import nix_waylock
+from sods_packages.imported.nix_waylogout import nix_waylogout
+from sods_packages.imported.nix_waylyrics import nix_waylyrics
+from sods_packages.imported.nix_waymore import nix_waymore
+from sods_packages.imported.nix_wayneko import nix_wayneko
+from sods_packages.imported.nix_waynergy import nix_waynergy
+from sods_packages.imported.nix_wayout import nix_wayout
+from sods_packages.imported.nix_waypaper import nix_waypaper
+from sods_packages.imported.nix_waypaper_engine import nix_waypaper_engine
+from sods_packages.imported.nix_waypipe import nix_waypipe
 from sods_packages.imported.nix_wayqt import nix_wayqt
 from sods_packages.imported.nix_wcmatch import nix_wcmatch
 from sods_packages.imported.nix_wcpg import nix_wcpg
@@ -62297,10 +62318,31 @@ PACKAGES: Map[str, Package] = Map([
   ('waydroid-helper', nix_waydroid_helper),
   ('wayfarer', nix_wayfarer),
   ('wayfire', nix_wayfire),
+  ('wayfreeze', nix_wayfreeze),
+  ('wayidle', nix_wayidle),
   ('wayland', nix_wayland),
+  ('wayland-2.3', nix_wayland_2_3),
+  ('wayland-bongocat', nix_wayland_bongocat),
+  ('wayland-colorbar', nix_wayland_colorbar),
+  ('wayland-logout', nix_wayland_logout),
+  ('wayland-pipewire-idle-inhibit', nix_wayland_pipewire_idle_inhibit),
   ('wayland-protocols', nix_wayland_protocols),
+  ('wayland-proxy-virtwl', nix_wayland_proxy_virtwl),
   ('wayland-scanner', nix_wayland_scanner),
+  ('wayland-utils', nix_wayland_utils),
   ('waylandpp', nix_waylandpp),
+  ('wayle', nix_wayle),
+  ('waylevel', nix_waylevel),
+  ('waylock', nix_waylock),
+  ('waylogout', nix_waylogout),
+  ('waylyrics', nix_waylyrics),
+  ('waymore', nix_waymore),
+  ('wayneko', nix_wayneko),
+  ('waynergy', nix_waynergy),
+  ('wayout', nix_wayout),
+  ('waypaper', nix_waypaper),
+  ('waypaper-engine', nix_waypaper_engine),
+  ('waypipe', nix_waypipe),
   ('wayqt', nix_wayqt),
   ('wcmatch', nix_wcmatch),
   ('wcpg', nix_wcpg),

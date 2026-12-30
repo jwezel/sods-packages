@@ -9,6 +9,18 @@ from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_mdx import nix_mdx
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_logs import nix_logs
+from sods_packages.imported.nix_ocaml5_5_2_uchar import nix_ocaml5_5_2_uchar
+from sods_packages.imported.nix_cmdliner import nix_cmdliner
+from sods_packages.imported.nix_result import nix_result
+from sods_packages.imported.nix_uutf import nix_uutf
+from sods_packages.imported.nix_ocaml_version import nix_ocaml_version
+from sods_packages.imported.nix_camlp_streams import nix_camlp_streams
+from sods_packages.imported.nix_stdlib_shims import nix_stdlib_shims
+from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
+from sods_packages.imported.nix_ocaml5_5_2_astring import nix_ocaml5_5_2_astring
+from sods_packages.imported.nix_re import nix_re
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_thread_table = package(
   name='thread-table',
@@ -26,6 +38,18 @@ nix_thread_table = package(
     nix_mdx,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_logs,
+    nix_ocaml5_5_2_uchar,
+    nix_cmdliner,
+    nix_result,
+    nix_uutf,
+    nix_ocaml_version,
+    nix_camlp_streams,
+    nix_stdlib_shims,
+    nix_ocaml5_5_2_fmt,
+    nix_ocaml5_5_2_astring,
+    nix_re,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='Lock-free thread-safe integer keyed hash table',

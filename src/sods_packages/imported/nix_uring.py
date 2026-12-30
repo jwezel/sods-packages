@@ -11,6 +11,7 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
 from sods_packages.imported.nix_optint import nix_optint
 from sods_packages.imported.nix_cstruct import nix_cstruct
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_uring = package(
   name='uring',
@@ -31,6 +32,7 @@ nix_uring = package(
     nix_ocaml5_5_2_fmt,
     nix_optint,
     nix_cstruct,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='Bindings to io_uring for OCaml',

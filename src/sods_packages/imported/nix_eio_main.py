@@ -10,6 +10,21 @@ from sods_packages.imported.nix_eio_linux import nix_eio_linux
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_eio_posix import nix_eio_posix
+from sods_packages.imported.nix_psq import nix_psq
+from sods_packages.imported.nix_uring import nix_uring
+from sods_packages.imported.nix_iomux import nix_iomux
+from sods_packages.imported.nix_hmap import nix_hmap
+from sods_packages.imported.nix_ocaml5_5_2_mtime import nix_ocaml5_5_2_mtime
+from sods_packages.imported.nix_eio import nix_eio
+from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
+from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
+from sods_packages.imported.nix_optint import nix_optint
+from sods_packages.imported.nix_thread_table import nix_thread_table
+from sods_packages.imported.nix_logs import nix_logs
+from sods_packages.imported.nix_lwt_dllist import nix_lwt_dllist
+from sods_packages.imported.nix_cstruct import nix_cstruct
+from sods_packages.imported.nix_csexp import nix_csexp
+from sods_packages.imported.nix_domain_local_await import nix_domain_local_await
 
 nix_eio_main = package(
   name='eio_main',
@@ -29,6 +44,21 @@ nix_eio_main = package(
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
     nix_eio_posix,
+    nix_psq,
+    nix_uring,
+    nix_iomux,
+    nix_hmap,
+    nix_ocaml5_5_2_mtime,
+    nix_eio,
+    nix_bigstringaf,
+    nix_ocaml5_5_2_fmt,
+    nix_optint,
+    nix_thread_table,
+    nix_logs,
+    nix_lwt_dllist,
+    nix_cstruct,
+    nix_csexp,
+    nix_domain_local_await,
   ),
   impure_host_toolchain=True,
   synopsis='Effects-Based Parallel IO for OCaml',

@@ -9,6 +9,9 @@ from sods_packages.imported.nix_libevdev import nix_libevdev
 from sods_packages.imported.nix_doctest import nix_doctest
 from sods_packages.imported.nix_python3 import nix_python3
 from sods_packages.imported.nix_libxml2 import nix_libxml2
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_wf_config = package(
   name='wf-config',
@@ -27,6 +30,9 @@ nix_wf_config = package(
     nix_doctest,
     nix_python3,
     nix_libxml2,
+    nix_cmake,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='Library for managing configuration files, written for Wayfire',

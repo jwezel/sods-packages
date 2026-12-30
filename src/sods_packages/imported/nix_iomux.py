@@ -8,6 +8,7 @@ from sods_packages.imported.nix_dune_configurator import nix_dune_configurator
 from sods_packages.imported.nix_dune import nix_dune
 from sods_packages.imported.nix_ocaml import nix_ocaml
 from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
+from sods_packages.imported.nix_csexp import nix_csexp
 
 nix_iomux = package(
   name='iomux',
@@ -25,6 +26,7 @@ nix_iomux = package(
     nix_dune,
     nix_ocaml,
     nix_ocaml5_5_2_findlib,
+    nix_csexp,
   ),
   impure_host_toolchain=True,
   synopsis='IO Multiplexers for OCaml',

@@ -12,6 +12,16 @@ from sods_packages.imported.nix_ocaml5_5_2_findlib import nix_ocaml5_5_2_findlib
 from sods_packages.imported.nix_eio import nix_eio
 from sods_packages.imported.nix_ocaml5_5_2_fmt import nix_ocaml5_5_2_fmt
 from sods_packages.imported.nix_logs import nix_logs
+from sods_packages.imported.nix_psq import nix_psq
+from sods_packages.imported.nix_hmap import nix_hmap
+from sods_packages.imported.nix_ocaml5_5_2_mtime import nix_ocaml5_5_2_mtime
+from sods_packages.imported.nix_bigstringaf import nix_bigstringaf
+from sods_packages.imported.nix_optint import nix_optint
+from sods_packages.imported.nix_thread_table import nix_thread_table
+from sods_packages.imported.nix_lwt_dllist import nix_lwt_dllist
+from sods_packages.imported.nix_cstruct import nix_cstruct
+from sods_packages.imported.nix_csexp import nix_csexp
+from sods_packages.imported.nix_domain_local_await import nix_domain_local_await
 
 nix_eio_linux = package(
   name='eio_linux',
@@ -33,6 +43,16 @@ nix_eio_linux = package(
     nix_eio,
     nix_ocaml5_5_2_fmt,
     nix_logs,
+    nix_psq,
+    nix_hmap,
+    nix_ocaml5_5_2_mtime,
+    nix_bigstringaf,
+    nix_optint,
+    nix_thread_table,
+    nix_lwt_dllist,
+    nix_cstruct,
+    nix_csexp,
+    nix_domain_local_await,
   ),
   impure_host_toolchain=True,
   synopsis='Effects-Based Parallel IO for OCaml',

@@ -190029,34 +190029,163 @@
     "variable": "nix_wayfarer"
   },
   "wayfire": {
+    "aliases": [
+      "wayfire-with-plugins"
+    ],
     "attr": "wayfire",
     "module": "nix_wayfire",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wayfire"
   },
+  "wayfreeze": {
+    "attr": "wayfreeze",
+    "module": "nix_wayfreeze",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayfreeze"
+  },
+  "wayidle": {
+    "attr": "wayidle",
+    "module": "nix_wayidle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayidle"
+  },
   "wayland": {
-    "attr": "dependency:/nix/store/0i6d46c824lpxr3yw74cqjhsiinmjfmf-wayland-1.26.0.drv",
+    "attr": "wayland",
     "module": "nix_wayland",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wayland"
   },
+  "wayland-2.3": {
+    "attr": "dependency:/nix/store/ssdrmxppqk6wlnm5gk559dw902401ccn-ocaml5.5.2-wayland-2.3.drv",
+    "module": "nix_wayland_2_3",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayland_2_3"
+  },
+  "wayland-bongocat": {
+    "attr": "wayland-bongocat",
+    "module": "nix_wayland_bongocat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayland_bongocat"
+  },
+  "wayland-colorbar": {
+    "attr": "wayland-colorbar",
+    "module": "nix_wayland_colorbar",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayland_colorbar"
+  },
+  "wayland-logout": {
+    "attr": "wayland-logout",
+    "module": "nix_wayland_logout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayland_logout"
+  },
+  "wayland-pipewire-idle-inhibit": {
+    "attr": "wayland-pipewire-idle-inhibit",
+    "module": "nix_wayland_pipewire_idle_inhibit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayland_pipewire_idle_inhibit"
+  },
   "wayland-protocols": {
-    "attr": "dependency:/nix/store/xkxzi9r9vl9hw14r2bb4cmrixf4ry5in-wayland-protocols-1.50.drv",
+    "attr": "wayland-protocols",
     "module": "nix_wayland_protocols",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wayland_protocols"
   },
+  "wayland-proxy-virtwl": {
+    "attr": "wayland-proxy-virtwl",
+    "module": "nix_wayland_proxy_virtwl",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayland_proxy_virtwl"
+  },
   "wayland-scanner": {
-    "attr": "dependency:/nix/store/6jxgs50if7bs4x30nv8ny1yaaa1mpjc1-wayland-scanner-1.26.0.drv",
+    "attr": "wayland-scanner",
     "module": "nix_wayland_scanner",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wayland_scanner"
   },
+  "wayland-utils": {
+    "attr": "wayland-utils",
+    "module": "nix_wayland_utils",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayland_utils"
+  },
   "waylandpp": {
-    "attr": "dependency:/nix/store/1jz3ciwrrlzswj7gw7liqbv86cjn5d7f-waylandpp-1.0.1.drv",
+    "attr": "waylandpp",
     "module": "nix_waylandpp",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_waylandpp"
+  },
+  "wayle": {
+    "attr": "wayle",
+    "module": "nix_wayle",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayle"
+  },
+  "waylevel": {
+    "attr": "waylevel",
+    "module": "nix_waylevel",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waylevel"
+  },
+  "waylock": {
+    "attr": "waylock",
+    "module": "nix_waylock",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waylock"
+  },
+  "waylogout": {
+    "attr": "waylogout",
+    "module": "nix_waylogout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waylogout"
+  },
+  "waylyrics": {
+    "attr": "waylyrics",
+    "module": "nix_waylyrics",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waylyrics"
+  },
+  "waymore": {
+    "attr": "waymore",
+    "module": "nix_waymore",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waymore"
+  },
+  "wayneko": {
+    "attr": "wayneko",
+    "module": "nix_wayneko",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayneko"
+  },
+  "waynergy": {
+    "attr": "waynergy",
+    "module": "nix_waynergy",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waynergy"
+  },
+  "wayout": {
+    "attr": "wayout",
+    "module": "nix_wayout",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wayout"
+  },
+  "waypaper": {
+    "attr": "waypaper",
+    "module": "nix_waypaper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waypaper"
+  },
+  "waypaper-engine": {
+    "attr": "waypaper-engine",
+    "module": "nix_waypaper_engine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waypaper_engine"
+  },
+  "waypipe": {
+    "attr": "waypipe",
+    "module": "nix_waypipe",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_waypipe"
   },
   "wayqt": {
     "attr": "dependency:/nix/store/anqiby9hmkxq3f3xrl56n7h3vszi3fch-wayqt-0.3.0-unstable-2026-03-03.drv",

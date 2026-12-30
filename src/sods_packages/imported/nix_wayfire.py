@@ -46,6 +46,10 @@ from sods_packages.imported.nix_libpng_apng import nix_libpng_apng
 from sods_packages.imported.nix_libxml2 import nix_libxml2
 from sods_packages.imported.nix_libffi import nix_libffi
 from sods_packages.imported.nix_libjpeg_turbo import nix_libjpeg_turbo
+from sods_packages.imported.nix_wlroots import nix_wlroots
+from sods_packages.imported.nix_cmake import nix_cmake
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_wayfire = package(
   name='wayfire',
@@ -105,6 +109,10 @@ nix_wayfire = package(
     nix_libxml2,
     nix_libffi,
     nix_libjpeg_turbo,
+    nix_wlroots,
+    nix_cmake,
+    nix_meson,
+    nix_ninja,
   ),
   impure_host_toolchain=True,
   synopsis='3D Wayland compositor',
