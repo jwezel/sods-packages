@@ -31285,8 +31285,26 @@ from sods_packages.imported.nix_wiggle import nix_wiggle
 from sods_packages.imported.nix_wiiload import nix_wiiload
 from sods_packages.imported.nix_wiimms_iso_tools import nix_wiimms_iso_tools
 from sods_packages.imported.nix_wiiuse import nix_wiiuse
+from sods_packages.imported.nix_wike import nix_wike
+from sods_packages.imported.nix_wiki_go import nix_wiki_go
+from sods_packages.imported.nix_wiki_js import nix_wiki_js
+from sods_packages.imported.nix_wiki_tui import nix_wiki_tui
+from sods_packages.imported.nix_wikicurses import nix_wikicurses
+from sods_packages.imported.nix_wikiman import nix_wikiman
+from sods_packages.imported.nix_wikit import nix_wikit
+from sods_packages.imported.nix_wild_unwrapped import nix_wild_unwrapped
+from sods_packages.imported.nix_wild_unwrapped_wrapper import nix_wild_unwrapped_wrapper
+from sods_packages.imported.nix_wildcard import nix_wildcard
+from sods_packages.imported.nix_wildergarden_maim import nix_wildergarden_maim
 from sods_packages.imported.nix_wildmidi import nix_wildmidi
+from sods_packages.imported.nix_wiliwili import nix_wiliwili
+from sods_packages.imported.nix_wily import nix_wily
+from sods_packages.imported.nix_wimboot import nix_wimboot
 from sods_packages.imported.nix_wimlib import nix_wimlib
+from sods_packages.imported.nix_win2xcur import nix_win2xcur
+from sods_packages.imported.nix_winboat import nix_winboat
+from sods_packages.imported.nix_winbox import nix_winbox
+from sods_packages.imported.nix_windmill import nix_windmill
 from sods_packages.imported.nix_wine import nix_wine
 from sods_packages.imported.nix_wine_staging import nix_wine_staging
 from sods_packages.imported.nix_wine_wow64 import nix_wine_wow64
@@ -62916,8 +62934,26 @@ PACKAGES: Map[str, Package] = Map([
   ('wiiload', nix_wiiload),
   ('wiimms-iso-tools', nix_wiimms_iso_tools),
   ('wiiuse', nix_wiiuse),
+  ('wike', nix_wike),
+  ('wiki-go', nix_wiki_go),
+  ('wiki-js', nix_wiki_js),
+  ('wiki-tui', nix_wiki_tui),
+  ('wikicurses', nix_wikicurses),
+  ('wikiman', nix_wikiman),
+  ('wikit', nix_wikit),
+  ('wild-unwrapped', nix_wild_unwrapped),
+  ('wild-unwrapped-wrapper', nix_wild_unwrapped_wrapper),
+  ('wildcard', nix_wildcard),
+  ('wildergarden-maim', nix_wildergarden_maim),
   ('wildmidi', nix_wildmidi),
+  ('wiliwili', nix_wiliwili),
+  ('wily', nix_wily),
+  ('wimboot', nix_wimboot),
   ('wimlib', nix_wimlib),
+  ('win2xcur', nix_win2xcur),
+  ('winboat', nix_winboat),
+  ('winbox', nix_winbox),
+  ('windmill', nix_windmill),
   ('wine', nix_wine),
   ('wine-staging', nix_wine_staging),
   ('wine-wow64', nix_wine_wow64),

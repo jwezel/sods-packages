@@ -192030,22 +192030,134 @@
     "variable": "nix_wiimms_iso_tools"
   },
   "wiiuse": {
-    "attr": "dependency:/nix/store/281p7g1x0bjnz3vxrcxr0q8gfaf3k0qw-wiiuse-0.16.0.drv",
+    "attr": "wiiuse",
     "module": "nix_wiiuse",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wiiuse"
   },
+  "wike": {
+    "attr": "wike",
+    "module": "nix_wike",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wike"
+  },
+  "wiki-go": {
+    "attr": "wiki-go",
+    "module": "nix_wiki_go",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiki_go"
+  },
+  "wiki-js": {
+    "attr": "wiki-js",
+    "module": "nix_wiki_js",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiki_js"
+  },
+  "wiki-tui": {
+    "attr": "wiki-tui",
+    "module": "nix_wiki_tui",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiki_tui"
+  },
+  "wikicurses": {
+    "attr": "wikicurses",
+    "module": "nix_wikicurses",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wikicurses"
+  },
+  "wikiman": {
+    "attr": "wikiman",
+    "module": "nix_wikiman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wikiman"
+  },
+  "wikit": {
+    "attr": "wikit",
+    "module": "nix_wikit",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wikit"
+  },
+  "wild-unwrapped": {
+    "attr": "wild-unwrapped",
+    "module": "nix_wild_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wild_unwrapped"
+  },
+  "wild-unwrapped-wrapper": {
+    "attr": "wild",
+    "module": "nix_wild_unwrapped_wrapper",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wild_unwrapped_wrapper"
+  },
+  "wildcard": {
+    "attr": "wildcard",
+    "module": "nix_wildcard",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wildcard"
+  },
+  "wildergarden-maim": {
+    "attr": "wildergarden-maim",
+    "module": "nix_wildergarden_maim",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wildergarden_maim"
+  },
   "wildmidi": {
-    "attr": "dependency:/nix/store/g9wdq4k88zlnwkyl43misgc228chz5d0-wildmidi-0.5.0.drv",
+    "attr": "wildmidi",
     "module": "nix_wildmidi",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wildmidi"
   },
+  "wiliwili": {
+    "attr": "wiliwili",
+    "module": "nix_wiliwili",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wiliwili"
+  },
+  "wily": {
+    "attr": "wily",
+    "module": "nix_wily",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wily"
+  },
+  "wimboot": {
+    "attr": "wimboot",
+    "module": "nix_wimboot",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_wimboot"
+  },
   "wimlib": {
-    "attr": "dependency:/nix/store/bklmk518vw0qlx353hs96scrwzagbzm1-wimlib-1.14.5.drv",
+    "attr": "wimlib",
     "module": "nix_wimlib",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_wimlib"
+  },
+  "win2xcur": {
+    "attr": "win2xcur",
+    "module": "nix_win2xcur",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_win2xcur"
+  },
+  "winboat": {
+    "attr": "winboat",
+    "module": "nix_winboat",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_winboat"
+  },
+  "winbox": {
+    "aliases": [
+      "winbox3",
+      "winbox4"
+    ],
+    "attr": "winbox",
+    "module": "nix_winbox",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_winbox"
+  },
+  "windmill": {
+    "attr": "windmill",
+    "module": "nix_windmill",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_windmill"
   },
   "wine": {
     "attr": "dependency:/nix/store/28whlyg235vn3p8m2ak0l3sypwa0645h-wine-11.0.drv",
