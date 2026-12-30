@@ -28930,6 +28930,7 @@ from sods_packages.imported.nix_tock import nix_tock
 from sods_packages.imported.nix_tockloader import nix_tockloader
 from sods_packages.imported.nix_tocpdf import nix_tocpdf
 from sods_packages.imported.nix_todds import nix_todds
+from sods_packages.imported.nix_todesk import nix_todesk
 from sods_packages.imported.nix_todo import nix_todo
 from sods_packages.imported.nix_todo_txt_cli import nix_todo_txt_cli
 from sods_packages.imported.nix_todofi_sh import nix_todofi_sh
@@ -58774,6 +58775,7 @@ PACKAGES: Map[str, Package] = Map([
   ('tockloader', nix_tockloader),
   ('tocpdf', nix_tocpdf),
   ('todds', nix_todds),
+  ('todesk', nix_todesk),
   ('todo', nix_todo),
   ('todo.txt-cli', nix_todo_txt_cli),
   ('todofi.sh', nix_todofi_sh),
