@@ -175020,17 +175020,101 @@
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_thunar_vcs_plugin"
   },
+  "thunar-volman": {
+    "attr": "thunar-volman",
+    "module": "nix_thunar_volman",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thunar_volman"
+  },
+  "thunderbird-bin": {
+    "aliases": [
+      "thunderbird-esr-bin",
+      "thunderbird-esr-bin-unwrapped",
+      "thunderbird-latest-bin",
+      "thunderbird-latest-bin-unwrapped"
+    ],
+    "attr": "thunderbird-bin",
+    "module": "nix_thunderbird_bin",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thunderbird_bin"
+  },
+  "thunderbird-cli": {
+    "attr": "thunderbird-cli",
+    "module": "nix_thunderbird_cli",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thunderbird_cli"
+  },
+  "thunderbird-cli-bridge": {
+    "attr": "thunderbird-cli-bridge",
+    "module": "nix_thunderbird_cli_bridge",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thunderbird_cli_bridge"
+  },
+  "thunderbird-cli-mcp": {
+    "attr": "thunderbird-cli-mcp",
+    "module": "nix_thunderbird_cli_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thunderbird_cli_mcp"
+  },
+  "thunderbird-mcp": {
+    "attr": "thunderbird-mcp",
+    "module": "nix_thunderbird_mcp",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thunderbird_mcp"
+  },
+  "thunderbird-unwrapped": {
+    "attr": "thunderbird-unwrapped",
+    "module": "nix_thunderbird_unwrapped",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thunderbird_unwrapped"
+  },
+  "thunderbolt": {
+    "attr": "thunderbolt",
+    "module": "nix_thunderbolt",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thunderbolt"
+  },
+  "thunderhub": {
+    "attr": "thunderhub",
+    "module": "nix_thunderhub",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thunderhub"
+  },
+  "thunderkittens": {
+    "attr": "thunderkittens",
+    "module": "nix_thunderkittens",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_thunderkittens"
+  },
+  "tibetan-machine": {
+    "attr": "tibetan-machine",
+    "module": "nix_tibetan_machine",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tibetan_machine"
+  },
   "tibs": {
     "attr": "dependency:/nix/store/5d35bnvm4kssdsz55d9nbzzvm4s1wdcl-python3.14-tibs-2.0.2.drv",
     "module": "nix_tibs",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_tibs"
   },
+  "tic-80": {
+    "attr": "tic-80",
+    "module": "nix_tic_80",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_tic_80"
+  },
   "ticcutils": {
-    "attr": "dependency:/nix/store/8hvkga4b42q7w4y838wr74h9x4cdxyxj-ticcutils-0.38.drv",
+    "attr": "ticcutils",
     "module": "nix_ticcutils",
     "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "variable": "nix_ticcutils"
+  },
+  "ticker": {
+    "attr": "ticker",
+    "module": "nix_ticker",
+    "nixpkgs_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "variable": "nix_ticker"
   },
   "tidalapi": {
     "attr": "dependency:/nix/store/h29633y2cikkxg83fg471d6k9b44scmb-python3.13-tidalapi-0.8.11.drv",

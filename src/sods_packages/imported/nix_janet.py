@@ -4,6 +4,9 @@ from __future__ import annotations
 from sods.pkgs.buildsystems import meson_build_system
 from sods.pkgs.origin import origin
 from sods.pkgs.package import package
+from sods_packages.imported.nix_meson import nix_meson
+from sods_packages.imported.nix_python3 import nix_python3
+from sods_packages.imported.nix_ninja import nix_ninja
 
 nix_janet = package(
   name='janet',
@@ -16,6 +19,11 @@ nix_janet = package(
     directory=True,
   ),
   build_system=meson_build_system,
+  inputs=(
+    nix_meson,
+    nix_python3,
+    nix_ninja,
+  ),
   impure_host_toolchain=True,
   synopsis='Janet programming language',
   home_page='https://janet-lang.org/',

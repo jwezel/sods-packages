@@ -28510,8 +28510,21 @@ from sods_packages.imported.nix_thunar_dropbox import nix_thunar_dropbox
 from sods_packages.imported.nix_thunar_media_tags_plugin import nix_thunar_media_tags_plugin
 from sods_packages.imported.nix_thunar_shares_plugin import nix_thunar_shares_plugin
 from sods_packages.imported.nix_thunar_vcs_plugin import nix_thunar_vcs_plugin
+from sods_packages.imported.nix_thunar_volman import nix_thunar_volman
+from sods_packages.imported.nix_thunderbird_bin import nix_thunderbird_bin
+from sods_packages.imported.nix_thunderbird_cli import nix_thunderbird_cli
+from sods_packages.imported.nix_thunderbird_cli_bridge import nix_thunderbird_cli_bridge
+from sods_packages.imported.nix_thunderbird_cli_mcp import nix_thunderbird_cli_mcp
+from sods_packages.imported.nix_thunderbird_mcp import nix_thunderbird_mcp
+from sods_packages.imported.nix_thunderbird_unwrapped import nix_thunderbird_unwrapped
+from sods_packages.imported.nix_thunderbolt import nix_thunderbolt
+from sods_packages.imported.nix_thunderhub import nix_thunderhub
+from sods_packages.imported.nix_thunderkittens import nix_thunderkittens
+from sods_packages.imported.nix_tibetan_machine import nix_tibetan_machine
 from sods_packages.imported.nix_tibs import nix_tibs
+from sods_packages.imported.nix_tic_80 import nix_tic_80
 from sods_packages.imported.nix_ticcutils import nix_ticcutils
+from sods_packages.imported.nix_ticker import nix_ticker
 from sods_packages.imported.nix_tidalapi import nix_tidalapi
 from sods_packages.imported.nix_tie import nix_tie
 from sods_packages.imported.nix_tifffile import nix_tifffile
@@ -57864,8 +57877,21 @@ PACKAGES: Map[str, Package] = Map([
   ('thunar-media-tags-plugin', nix_thunar_media_tags_plugin),
   ('thunar-shares-plugin', nix_thunar_shares_plugin),
   ('thunar-vcs-plugin', nix_thunar_vcs_plugin),
+  ('thunar-volman', nix_thunar_volman),
+  ('thunderbird-bin', nix_thunderbird_bin),
+  ('thunderbird-cli', nix_thunderbird_cli),
+  ('thunderbird-cli-bridge', nix_thunderbird_cli_bridge),
+  ('thunderbird-cli-mcp', nix_thunderbird_cli_mcp),
+  ('thunderbird-mcp', nix_thunderbird_mcp),
+  ('thunderbird-unwrapped', nix_thunderbird_unwrapped),
+  ('thunderbolt', nix_thunderbolt),
+  ('thunderhub', nix_thunderhub),
+  ('thunderkittens', nix_thunderkittens),
+  ('tibetan-machine', nix_tibetan_machine),
   ('tibs', nix_tibs),
+  ('tic-80', nix_tic_80),
   ('ticcutils', nix_ticcutils),
+  ('ticker', nix_ticker),
   ('tidalapi', nix_tidalapi),
   ('tie', nix_tie),
   ('tifffile', nix_tifffile),
